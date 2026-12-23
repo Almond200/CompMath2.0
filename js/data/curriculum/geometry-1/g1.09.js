@@ -67,7 +67,11 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 
 {{item:p-sum}}
 
-{{item:p-cube8}}
+{{item:p-glue}}
+
+{{item:p-wood}}
+
+{{item:p-can}}
 
 {{item:p-ratio}}
 
@@ -75,9 +79,17 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 
 {{item:p-aqua}}
 
+{{item:p-bottle}}
+
 {{item:p-corner}}
 
-{{item:p-glue}}
+{{item:p-lid}}
+
+{{item:p-dim}}
+
+{{item:p-two25}}
+
+{{item:p-cube8}}
 
 {{item:p-slice}}
 
@@ -87,8 +99,6 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 
 {{item:p-num}}
 
-{{item:p-wood}}
-
 {{item:p-sheet}}
 
 {{item:p-ten}}
@@ -97,17 +107,7 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 
 {{item:p-fort}}
 
-{{item:p-lid}}
-
-{{item:p-dim}}
-
-{{item:p-can}}
-
 {{item:p-nine}}
-
-{{item:p-two25}}
-
-{{item:p-bottle}}
 
 {{item:p-thirteen}}`
     },
@@ -174,31 +174,31 @@ If all lengths of a solid are multiplied by $k$, then all areas are multiplied b
 
 {{item:p-goofy}}
 
-{{item:p-coin}}
-
 {{item:p-bowl}}
+
+{{item:p-1440}}
+
+{{item:p-coin}}
 
 {{item:p-pour}}
 
 {{item:p-half}}
 
+{{item:p-santa}}
+
+{{item:p-hem}}
+
 {{item:p-cor6}}
 
 {{item:p-amc98}}
 
-{{item:p-santa}}
-
 {{item:p-252}}
-
-{{item:p-hem}}
 
 {{item:p-filter}}
 
 {{item:p-abcd}}
 
 {{item:p-eight}}
-
-{{item:p-1440}}
 
 {{item:p-tube}}
 
@@ -248,15 +248,19 @@ Three habits help.
 
 {{item:p-longest}}
 
-{{item:p-pq}}
+{{item:p-mid}}
+
+{{item:p-seven}}
+
+{{item:p-ball}}
 
 {{item:p-volume}}
 
-{{item:p-mid}}
-
 {{item:p-perp}}
 
-{{item:p-seven}}
+{{item:p-faces}}
+
+{{item:p-pq}}
 
 {{item:p-22}}
 
@@ -266,17 +270,13 @@ Three habits help.
 
 {{item:p-eq}}
 
-{{item:p-faces}}
-
 {{item:p-far}}
+
+{{item:p-27}}
 
 {{item:p-angles}}
 
 {{item:p-box13}}
-
-{{item:p-27}}
-
-{{item:p-ball}}
 
 {{item:p-beesfly}}
 
@@ -327,25 +327,25 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 
 {{item:p-planes}}
 
-{{item:p-tank}}
-
-{{item:p-water}}
-
 {{item:p-oneball}}
 
 {{item:p-scoop}}
-
-{{item:p-smt}}
-
-{{item:p-insc}}
-
-{{item:p-mids}}
 
 {{item:p-dist3}}
 
 {{item:p-octmn}}
 
 {{item:p-octhex}}
+
+{{item:p-tank}}
+
+{{item:p-water}}
+
+{{item:p-smt}}
+
+{{item:p-insc}}
+
+{{item:p-mids}}
 
 {{item:p-pqr}}
 
@@ -387,29 +387,29 @@ With volumes and surfaces, two more questions come up.
 
 {{item:p-melt}}
 
+{{item:p-dual}}
+
 {{item:p-lamp}}
 
 {{item:p-yule}}
 
 {{item:p-kiss}}
 
-{{item:p-thirdslice}}
-
 {{item:p-tetra8}}
-
-{{item:p-drain}}
-
-{{item:p-23}}
 
 {{item:p-paint}}
 
 {{item:p-water2}}
 
-{{item:p-bmt4}}
+{{item:p-thirdslice}}
 
-{{item:p-dual}}
+{{item:p-drain}}
+
+{{item:p-23}}
 
 {{item:p-oct27}}
+
+{{item:p-bmt4}}
 
 {{item:p-mmaths}}`
     },
@@ -442,19 +442,19 @@ For nets of a cube, imagine folding them, with one square as the floor. A net fa
 
 ### Practice
 
+{{item:p-tower}}
+
 {{item:p-pattern}}
 
 {{item:p-top}}
 
-{{item:p-jun}}
-
 {{item:p-helix}}
-
-{{item:p-tower}}
 
 {{item:p-stairs}}
 
 {{item:p-oct2}}
+
+{{item:p-jun}}
 
 {{item:p-stripe}}
 
@@ -512,7 +512,17 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 
 {{item:p-row}}
 
+{{item:p-663}}
+
+{{item:p-red10}}
+
+{{item:p-tunnel}}
+
 {{item:p-sevenc}}
+
+{{item:p-cut3}}
+
+{{item:p-oranges}}
 
 {{item:p-sixc}}
 
@@ -522,10 +532,6 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 
 {{item:p-map}}
 
-{{item:p-cut3}}
-
-{{item:p-663}}
-
 {{item:p-1000}}
 
 {{item:p-cake}}
@@ -534,11 +540,7 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 
 {{item:p-roll}}
 
-{{item:p-oranges}}
-
 {{item:p-white}}
-
-{{item:p-red10}}
 
 {{item:p-ring}}
 
@@ -547,8 +549,6 @@ The inside is a cube with edge $n-2$, because one layer is taken away on each si
 {{item:p-towerc}}
 
 {{item:p-long}}
-
-{{item:p-tunnel}}
 
 {{item:p-see}}`
     }
@@ -1949,5 +1949,5 @@ So $13R=12\,CM-5R$, which gives $R=\frac23CM\approx38.49$. The closest choice is
     }
   },
   review: { title: "Review Problems", items: ["r-diag", "r-areas", "r-notch", "r-green", "r-arch", "r-3r3", "r-iris", "r-84", "r-42", "r-path", "r-half", "r-room", "r-tetra"] },
-  challenge: { title: "Challenge Problems", items: ["ch-wood", "ch-half", "ch-leash", "ch-cube200", "ch-spheres", "ch-tetra", "ch-cones"] }
+  challenge: { title: "Challenge Problems", items: ["ch-half", "ch-cube200", "ch-spheres", "ch-cones", "ch-wood", "ch-leash", "ch-tetra"] }
 };

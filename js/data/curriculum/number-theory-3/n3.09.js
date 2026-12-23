@@ -17,11 +17,9 @@ Counting by columns uses floors, $\left\lfloor\frac{3x}4\right\rfloor$, and coun
 
 Section 2 counts fractions with bounded denominators in the same way and finds the least denominator between two fractions. Section 3 maximizes a remainder, or counts distinct floors, by grouping the values of $k$ that give the same quotient. Section 4 returns to the least representatives of N3.6.5 for pieces given by a formula. Section 5 is a laboratory whose problems do not say which tool they need.
 
-### From the earlier chapters
+### What you need
 
 The chapter uses the floor identities of A2.7.4, the least representatives of N3.6.5 and the two-coin bound of N2.8.2.
-
-### What you need
 
 - $\lfloor x+n\rfloor=\lfloor x\rfloor+n$ for every integer $n$, and $\lfloor x\rfloor+\lfloor-x\rfloor$ is $0$ when $x$ is an integer and $-1$ otherwise (A2.7.4).
 - The number of multiples of $d$ among $1,\dots,N$ is $\left\lfloor\frac Nd\right\rfloor$ (N1.1.4).
@@ -111,7 +109,7 @@ __Proof.__ 1. For each $b$ the admissible $a$ are $1,\dots,\lfloor\alpha b\rfloo
 $$\begin{aligned}\frac1{bd}=\frac cd-\frac ab&=\left(\frac cd-\frac xy\right)+\left(\frac xy-\frac ab\right)\\&\ge\frac1{dy}+\frac1{by}=\frac{b+d}{bdy},\end{aligned}$$
 so $y\ge b+d$. Equality forces $bx-ay=1$ and $cy-dx=1$; solving this linear system, whose determinant is $bc-ad=1$, gives $x=a+c$ and $y=b+d$.
 
-Part 1 is the recursion of N3.4 for coprime pairs, with a sloping boundary in place of a square. Part 3 says that two fractions with determinant $1$ are neighbours: nothing with a smaller denominator lies between them. The neighbours of $\frac pq$ among fractions with denominator at most $n$ are found from $bp-aq=\pm1$ with the largest allowed denominator.
+Part 1 is the recursion of N3.4 for coprime pairs, with a sloping boundary in place of a square. Part 3 says that two fractions with determinant $1$ are neighbors: nothing with a smaller denominator lies between them. The neighbors of $\frac pq$ among fractions with denominator at most $n$ are found from $bp-aq=\pm1$ with the largest allowed denominator.
 
 {{item:e-farey}}
 
@@ -195,6 +193,8 @@ __Empty classes.__ If every piece is a multiple of $d$, so is every sum, and a c
 
 An existence question has two halves. A congruence, a parity or a size bound rules out small cases. A construction settles the first case that survives. Neither half alone is an answer, and an obstruction that fails to apply is not evidence that a construction exists.
 
+### Practice
+
 {{item:p-table}}
 
 {{item:p-lehigh20}}
@@ -244,7 +244,7 @@ This chapter ends Number Theory III. The same habits run through the book: an in
 - [[floor-sum-reciprocity]] The sum of $\left\lfloor\frac{ka}m\right\rfloor$ over a full period.
 - [[floor-multiples]] Counting multiples with floors.
 - [[group-equal-floors]] Runs of equal floors.
-- [[farey-sequences]] Neighbouring fractions and the mediant.
+- [[farey-sequences]] Neighboring fractions and the mediant.
 - [[chicken-mcnugget]] The largest amount two coins cannot pay.`
   },
   items: {
@@ -389,25 +389,27 @@ __A check.__ $R(5)=7$ lists $\frac12,\frac13,\frac23,\frac14,\frac15,\frac25,\fr
     "p-amc11": {
       kind: "practice",
       slug: "2011-amc-10b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__Lattice points as fractions.__ For $0<x\le100$, the line $y=mx+2$ passes through a lattice point above $x$ exactly when $mx$ is an integer, that is, when $m=\frac kx$ for an integer $k$. So the slopes to avoid are the fractions with denominator at most $100$, and $a$ is the least such fraction greater than $\frac12$.
 
-__The neighbour of $\frac12$.__ A fraction $\frac cd>\frac12$ with $2c-d=1$ has nothing with denominator below $d+2$ between it and $\frac12$ (part 3 of {{ref:farey}}). With $d\le100$, the largest choice is $d=99$, $c=50$, and $d+2=101$ exceeds $100$. So no fraction with denominator at most $100$ lies strictly between $\frac12$ and $\frac{50}{99}$, while $\frac{50}{99}$ itself is one. The answer is $a=\frac{50}{99}$: $\boxed{\textbf{(B)}}$.`
+__The neighbor of $\frac12$.__ A fraction $\frac cd>\frac12$ with $2c-d=1$ has nothing with denominator below $d+2$ between it and $\frac12$ (part 3 of {{ref:farey}}). With $d\le100$, the largest choice is $d=99$, $c=50$, and $d+2=101$ exceeds $100$. So no fraction with denominator at most $100$ lies strictly between $\frac12$ and $\frac{50}{99}$, while $\frac{50}{99}$ itself is one. The answer is $a=\frac{50}{99}$: $\boxed{\textbf{(B)}}$.`
     },
     "p-amc21": {
       kind: "practice",
       slug: "2021-spring-amc-10b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`__The count at $m=\frac23$.__ The number of points of $S$ on or below $y=mx$ is $\sum_{x=1}^{30}\min\left(30,\lfloor mx\rfloor\right)$. For $m=\frac23$ every $\frac{2x}3\le20$, and for $x=3k+1,3k+2,3k+3$ the floors are $2k,2k+1,2k+2$, adding to $6k+3$. So the count is $\sum_{k=0}^9(6k+3)=300$, as {{ref:fig:grid}} shows.
 
-__The interval.__ The count changes only when $m$ passes a slope $\frac yx$ of a point of $S$. Just below $\frac23$ the ten points on $y=\frac{2x}3$ drop out, so the interval starts at $\frac23$. It ends at the next slope $\frac yx$ above $\frac23$ with $x,y\le30$. By part 3 of {{ref:farey}}, the neighbour $\frac cd$ with $3c-2d=1$ and the largest $d\le30$ is $\frac{19}{28}$, and nothing with $x\le30$ lies between. So the interval is $\left[\frac23,\frac{19}{28}\right)$, of length $\frac{57-56}{84}=\frac1{84}$, and $a+b=85$: $\boxed{\textbf{(E)}}$.`
+__The interval.__ The count changes only when $m$ passes a slope $\frac yx$ of a point of $S$. Just below $\frac23$ the ten points on $y=\frac{2x}3$ drop out, so the interval starts at $\frac23$. It ends at the next slope $\frac yx$ above $\frac23$ with $x,y\le30$. By part 3 of {{ref:farey}}, the neighbor $\frac cd$ with $3c-2d=1$ and the largest $d\le30$ is $\frac{19}{28}$, and nothing with $x\le30$ lies between. So the interval is $\left[\frac23,\frac{19}{28}\right)$, of length $\frac{57-56}{84}=\frac1{84}$, and $a+b=85$: $\boxed{\textbf{(E)}}$.`
     },
     "p-count": {
       kind: "practice",
       title: "Between one third and one half",
       answer: "7",
       problem: String.raw`How many reduced fractions with denominator at most $12$ lie strictly between $\frac13$ and $\frac12$?`,
-      solution: String.raw`__The neighbours.__ $1\cdot3-1\cdot2=1$, so by part 3 of {{ref:farey}} the least denominator in the window is $5$, with $\frac25$. Then, for each denominator $b$, the numerators lie strictly between $\frac b3$ and $\frac b2$.
+      solution: String.raw`__The neighbors.__ $1\cdot3-1\cdot2=1$, so by part 3 of {{ref:farey}} the least denominator in the window is $5$, with $\frac25$. Then, for each denominator $b$, the numerators lie strictly between $\frac b3$ and $\frac b2$.
 
 __By denominator.__
 - $b=5$: $\frac25$. $b=6$: none.
@@ -599,6 +601,7 @@ __Nothing earlier.__ For $i\le296$, $S(n)\le\frac{i(i+1)(i+2)}3$ and $n\ge i^2$,
     "p-amc26": {
       kind: "practice",
       slug: "2026-amc-10a-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__The possible counts.__ A list of $L$ consecutive integers contains $\left\lfloor\frac L2\right\rfloor$ or $\left\lceil\frac L2\right\rceil$ multiples of $2$ and $\left\lfloor\frac L3\right\rfloor$ or $\left\lceil\frac L3\right\rceil$ multiples of $3$, depending on where it starts. The start modulo $2$ and modulo $3$ can be chosen independently, so every combination occurs.
 

@@ -17,13 +17,13 @@ The first problems are at the level of the AMC 8. The last ones are full AMC 10 
 
 ### Another kind of difficulty
 
-The arithmetic in this book is easy. What's hard is to say exactly what we count. Do two results differ if the same people sit in other chairs? Does the order matter? Can a result be reached in two ways? A wrong answer in combinatorics usually looks just as good as the right one. So the book asks the same three questions again and again.
+The arithmetic in this book is easy. What is hard is to say exactly what we count. Do two results differ if the same people sit in other chairs? Does the order matter? Can a result be reached in two ways? A wrong answer in combinatorics usually looks just as good as the right one. So the book asks the same three questions again and again.
 
 - __What is one outcome?__ Write one down before you calculate.
 - __Is each outcome counted, and only once?__ Try the method on a case so small that you can list everything.
 - __Are the outcomes equally likely?__ Only then is a probability a quotient of numbers.
 
-There's hardly ever only one way. Many solutions show a second one, and if both give the same number, you can trust it.
+There is hardly ever only one way. Many solutions show a second one, and if both give the same number, you can trust it.
 
 ### The idea of the book
 
@@ -32,7 +32,7 @@ There's hardly ever only one way. Many solutions show a second one, and if both 
 - __Probability__ (Chapters C1.5 to C1.7): equally likely outcomes, conditions and independence, averages of data, lengths and areas, and expected values.
 - __Step by step__ (Chapter C1.8): paths, recurrences, graphs and states.
 - __Choosing the method__ (Chapter C1.9): mixed problems without a label.
-- __Logic__ (Chapter C1.10): what follows from the conditions, and how do we know that there's no second solution?
+- __Logic__ (Chapter C1.10): what follows from the conditions, and how do we know that there is no second solution?
 
 ### The problems
 
@@ -95,7 +95,7 @@ Read the chapters in order the first time. If you know some of the material alre
 - Chapter C1.7 (expected value) uses Chapter C1.5 and the weighted mean from Section C1.6.1.
 - Chapter C1.8 (paths and states) uses Chapter C1.2, Pascal's triangle from Section C1.4.1, and the trees from Section C1.5.3.
 - Chapter C1.9 uses Chapters C1.1 to C1.8.
-- Chapter C1.10 (logic) can be read at any time. It's a good change after a long chapter.` },
+- Chapter C1.10 (logic) can be read at any time. It is a good change after a long chapter.` },
 
     { slug: "prerequisites", title: "Prerequisites", body: String.raw`The book needs arithmetic and the beginning of algebra. Each chapter's Introduction lists what that chapter needs, and this page collects the list.
 
@@ -116,7 +116,7 @@ Read the chapters in order the first time. If you know some of the material alre
 
 ### Geometry
 
-Sections C1.6.3 and C1.6.4 find probabilities as quotients of lengths and areas. They use the areas of triangles, trapezoids and circles (G1.5 and G1.7) and the coordinate plane (G1.8). If you don't know these yet, leave the two sections for later. Only a few problems of Chapter C1.9 depend on them.
+Sections C1.6.3 and C1.6.4 find probabilities as quotients of lengths and areas. They use the areas of triangles, trapezoids and circles (G1.5 and G1.7) and the coordinate plane (G1.8). If you do not know these yet, leave the two sections for later. Only a few problems of Chapter C1.9 depend on them.
 
 ### Self-check
 
@@ -146,7 +146,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
 
 | Notation | Meaning |
 |---|---|
-| $\{a,b,c\}$ | A set. The order doesn't matter, and nothing occurs twice. |
+| $\{a,b,c\}$ | A set. The order does not matter, and nothing occurs twice. |
 | $(a,b,c)$ | An ordered list. The order matters, and an entry may occur twice. |
 | $x\in A$ | $x$ is an element of $A$ |
 | $A\subseteq B$ | $A$ is a subset of $B$, perhaps equal to it |
@@ -163,7 +163,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
 - __Dice__ have six faces with the numbers $1$ to $6$, and dice and coins are fair, unless the text says otherwise.
 - __"At random"__ means that all possible choices are equally likely.
 - __People__ are always different from each other. Balls of the same color are equal if we count arrangements. For probabilities we may still give them numbers, so that all outcomes are equally likely.
-- __Digits.__ The first digit of a number isn't $0$. For codes and license plates $0$ is allowed in the first place.
+- __Digits.__ The first digit of a number is not $0$. For codes and license plates $0$ is allowed in the first place.
 - __Circles.__ Two seatings around a table are the same if one is a rotation of the other. If the chairs have numbers, they are different.
 - __"Or"__ includes the case that both are true.
 - __Choices.__ A solution of a multiple-choice problem ends with the letter of the choice.` }
@@ -195,7 +195,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
       answer: "14",
       solution: String.raw`$7\cdot14=98$ is the last one. So there are $14$.` },
     "pre-square": { kind: "checkpoint",
-      q: String.raw`What's the coefficient of $xy$ in $(2x+3y)^2$?`,
+      q: String.raw`What is the coefficient of $xy$ in $(2x+3y)^2$?`,
       answer: "12",
       solution: String.raw`$(2x+3y)^2=4x^2+2\cdot2x\cdot3y+9y^2=4x^2+12xy+9y^2$. The middle term is often forgotten.` },
     "pre-equation": { kind: "checkpoint",
@@ -205,7 +205,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     "pre-inequality": { kind: "checkpoint",
       q: String.raw`How many integers $n$ satisfy $-3\le n<5$?`,
       answer: "8",
-      solution: String.raw`The integers are $-3,-2,-1,0,1,2,3,4$. That's $8$. The number $0$ counts, and $5$ doesn't.` },
+      solution: String.raw`The integers are $-3,-2,-1,0,1,2,3,4$. That is $8$. The number $0$ counts, and $5$ does not.` },
     "pre-area": { kind: "checkpoint",
       q: String.raw`A square has the side length $1$. A right triangle with two legs of length $\frac13$ is cut off at one corner. What area is left?`,
       answer: "17/18",
@@ -213,37 +213,37 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
   },
 
   glossary: [
-    { term: "Addition principle", def: String.raw`If a set is split into cases that don't overlap, the numbers of the cases are added.`, at: "C1.1:thm-add", card: "casework-method" },
+    { term: "Addition principle", def: String.raw`If a set is split into cases that do not overlap, the numbers of the cases are added.`, at: "C1.1:thm-add", card: "casework-method" },
     { term: "Arrangement", def: String.raw`Objects in an order, or in places that are different from each other.`, at: ["C1.2.1", "C1.2.3"], card: "permutations-combinations" },
     { term: "Bernoulli trial", def: String.raw`An experiment with two results, success and failure.`, at: "C1.7.6", card: "binomial-probability" },
     { term: "Bijection", def: String.raw`A matching of the elements of two sets in which each element has exactly one partner. Then the sets have equally many elements.`, at: "C1.4.4", card: "bijection-method" },
-    { term: "Binomial coefficient", def: String.raw`The number $\binom nk$. It's also the coefficient of $a^{n-k}b^k$ in $(a+b)^n$.`, at: ["C1.2:def-choose", "C1.4:thm-bin"], card: "binomial-theorem" },
+    { term: "Binomial coefficient", def: String.raw`The number $\binom nk$. It is also the coefficient of $a^{n-k}b^k$ in $(a+b)^n$.`, at: ["C1.2:def-choose", "C1.4:thm-bin"], card: "binomial-theorem" },
     { term: "Block", def: String.raw`Objects that must stay together. We treat them as one object and count the orders inside.`, at: "C1.3.1", card: "counting-blocks" },
     { term: "Branch", def: String.raw`One of the cases into which we split a puzzle when nothing is forced.`, at: "C1.10.4", card: "casework-method" },
-    { term: "Casework", def: String.raw`A count by cases that don't overlap and leave nothing out.`, at: "C1.1.3", card: "casework-method" },
-    { term: "Combination", def: String.raw`A choice of $k$ objects in which the order doesn't matter.`, at: "C1.2:def-choose", card: "permutations-combinations" },
-    { term: "Complement", def: String.raw`All elements of the universe that aren't in the set.`, at: ["C1.1:def-ops", "C1.3.4"], card: "complementary-counting" },
+    { term: "Casework", def: String.raw`A count by cases that do not overlap and leave nothing out.`, at: "C1.1.3", card: "casework-method" },
+    { term: "Combination", def: String.raw`A choice of $k$ objects in which the order does not matter.`, at: "C1.2:def-choose", card: "permutations-combinations" },
+    { term: "Complement", def: String.raw`All elements of the universe that are not in the set.`, at: ["C1.1:def-ops", "C1.3.4"], card: "complementary-counting" },
     { term: "Conditional probability", def: String.raw`The probability of an event if we know that another one happened.`, at: "C1.5:def-cond", card: "conditional-probability" },
     { term: "Contrapositive", def: String.raw`For "if $P$, then $Q$" the statement "if not $Q$, then not $P$". It says the same.`, at: "C1.10:def-contra", card: "if-then-statements" },
     { term: "Converse", def: String.raw`For "if $P$, then $Q$" the statement "if $Q$, then $P$". It can be false when the first one is true.`, at: ["C1.1.1", "C1.10:def-contra"], card: "if-then-statements" },
     { term: "Counterexample", def: String.raw`A single case in which a general statement is false. One is enough.`, at: "C1.1.1", card: "disproof-by-counterexample" },
-    { term: "Disjoint", def: String.raw`Two sets without a common element, or two events that can't happen together.`, at: ["C1.1.3", "C1.5.4"] },
+    { term: "Disjoint", def: String.raw`Two sets without a common element, or two events that cannot happen together.`, at: ["C1.1.3", "C1.5.4"] },
     { term: "Distribution", def: String.raw`A table with all values of a random variable and their probabilities.`, at: "C1.7:def-rv" },
     { term: "Double counting", def: String.raw`Counting the same set in two ways, which proves that two expressions are equal.`, at: "C1.4.4", card: "double-counting" },
     { term: "Equally likely", def: String.raw`Outcomes with the same probability. Only then is a probability a quotient of numbers.`, at: "C1.5:def-uniform", card: "basic-probability" },
     { term: "Event", def: String.raw`A set of outcomes.`, at: "C1.5.1", card: "basic-probability" },
     { term: "Expected value", def: String.raw`The average of the values of a random variable, weighted with their probabilities.`, at: "C1.7:def-ev", card: "expected-value" },
-    { term: "Factorial", def: String.raw`The product $n!=1\cdot2\cdot3\cdots n$. It's the number of orders of $n$ different objects.`, at: "C1.2:def-fact", card: "permutations-combinations" },
+    { term: "Factorial", def: String.raw`The product $n!=1\cdot2\cdot3\cdots n$. It is the number of orders of $n$ different objects.`, at: "C1.2:def-fact", card: "permutations-combinations" },
     { term: "Fair game", def: String.raw`A game in which the expected gain is $0$.`, at: "C1.7.2", card: "expected-value" },
     { term: "Frequency", def: String.raw`How often a value occurs in a list of data.`, at: "C1.6.1", card: "mean-median-mode" },
     { term: "Gap", def: String.raw`A place between objects or at the ends of a row. Objects that must stay apart go into different gaps.`, at: "C1.3.1", card: "gap-method" },
     { term: "Geometric probability", def: String.raw`A probability as a quotient of two lengths or two areas.`, at: "C1.6:def-geo", card: "geometric-probability" },
     { term: "Graph", def: String.raw`Points, some of which are joined by edges.`, at: "C1.8:def-graph", card: "walk-counting-dp" },
-    { term: "Independent events", def: String.raw`Two events with $P(A\cap B)=P(A)\cdot P(B)$. Knowing one doesn't change the probability of the other.`, at: "C1.5:def-ind", card: "independent-events" },
+    { term: "Independent events", def: String.raw`Two events with $P(A\cap B)=P(A)\cdot P(B)$. Knowing one does not change the probability of the other.`, at: "C1.5:def-ind", card: "independent-events" },
     { term: "Indicator", def: String.raw`A random variable that is $1$ if an event happens and $0$ if not. Its expected value is the probability of the event.`, at: "C1.7:def-ind", card: "expected-value" },
     { term: "Intersection", def: String.raw`The elements that are in both sets.`, at: "C1.1:def-ops" },
     { term: "Inverse", def: String.raw`For "if $P$, then $Q$" the statement "if not $P$, then not $Q$". It says the same as the converse.`, at: "C1.10:def-contra", card: "if-then-statements" },
-    { term: "Linearity", def: String.raw`The expected value of a sum is the sum of the expected values, even if the parts aren't independent.`, at: "C1.7:thm-lin", card: "expected-value" },
+    { term: "Linearity", def: String.raw`The expected value of a sum is the sum of the expected values, even if the parts are not independent.`, at: "C1.7:thm-lin", card: "expected-value" },
     { term: "Magic square", def: String.raw`A square of numbers in which all rows, all columns and both diagonals have the same sum.`, at: "C1.10.4", card: "magic-squares" },
     { term: "Mean", def: String.raw`The sum of all values divided by their number.`, at: "C1.6:def-mean", card: "mean-median-mode" },
     { term: "Median", def: String.raw`The value in the middle of an ordered list, or the mean of the two middle ones.`, at: "C1.6:def-mean", card: "mean-median-mode" },
@@ -253,7 +253,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Negation", def: String.raw`The statement that is true exactly when the given one is false.`, at: "C1.10.1", card: "if-then-statements" },
     { term: "Ordered list", def: String.raw`Objects in a fixed order. Two lists are equal only if they agree in each place. Also called a tuple.`, at: "C1.1:def-set" },
     { term: "Outcome", def: String.raw`One possible result of an experiment.`, at: "C1.5.1", card: "basic-probability" },
-    { term: "Overcounting", def: String.raw`Counting each object more than once. If it's equally often for all, we divide.`, at: ["C1.2.2", "C1.2.5"], card: "uniform-overcount" },
+    { term: "Overcounting", def: String.raw`Counting each object more than once. If it is equally often for all, we divide.`, at: ["C1.2.2", "C1.2.5"], card: "uniform-overcount" },
     { term: "Pairing", def: String.raw`A division of a group into pairs. Each member belongs to exactly one pair.`, at: "C1.2:thm-match" },
     { term: "Pascal's triangle", def: String.raw`The binomial coefficients in rows. Each number is the sum of the two above it.`, at: "C1.4:thm-pascal", card: "pascals-identity" },
     { term: "Permutation", def: String.raw`An arrangement of different objects in a row.`, at: "C1.2:def-perm", card: "permutations-combinations" },
@@ -263,7 +263,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Recurrence", def: String.raw`A rule that gives each number of a sequence from the ones before it.`, at: "C1.8:def-rec", card: "recursive-counting" },
     { term: "Rotation", def: String.raw`Turning a circle. Seatings that become equal by turning are counted once.`, at: "C1.3:thm-ring", card: "circular-permutations" },
     { term: "Sample space", def: String.raw`The set of all outcomes of an experiment.`, at: "C1.5.1", card: "basic-probability" },
-    { term: "Set", def: String.raw`A collection of different objects. The order doesn't matter.`, at: "C1.1:def-set" },
+    { term: "Set", def: String.raw`A collection of different objects. The order does not matter.`, at: "C1.1:def-set" },
     { term: "Shortest path", def: String.raw`A path in a grid with steps in only two directions, for example right and up.`, at: "C1.8:thm-grid", card: "grid-paths" },
     { term: "Stars and bars", def: String.raw`A row of equal stars that is cut by bars. It counts the ways to divide equal objects among different boxes.`, at: "C1.3:thm-bars", card: "stars-and-bars" },
     { term: "State", def: String.raw`What we must remember about the past to know how it can go on.`, at: "C1.8:def-state", card: "states-recursion-prob" },
@@ -410,6 +410,6 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "walks in a graph", at: ["C1.8.3"] },
     { term: "weighted mean", at: ["C1.6.1"] },
     { term: "words", see: "letters, arrangements of" },
-    { term: "zero, numbers can't start with", at: ["C1.2.3"] }
+    { term: "zero, numbers cannot start with", at: ["C1.2.3"] }
   ]
 };

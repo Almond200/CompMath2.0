@@ -44,7 +44,7 @@ reg = {}
 for x in range(1, 1001):
     key = tuple(x % p == 0 for p in (2, 3, 5)); reg[key] = reg.get(key, 0) + 1
 assert reg[(True, True, True)] == 33 and sum(v for k, v in reg.items() if sum(k) == 2) == 233
-f = Fig("venn235", "Three overlapping circles labelled divisible by 2, by 3 and by 5 inside a rectangle. The counts in the regions are: only 2, 267; only 3, 134; only 5, 67; 2 and 3 only, 133; 2 and 5 only, 67; 3 and 5 only, 33; all three, 33; outside, 266",
+f = Fig("venn235", "Three overlapping circles labeled divisible by 2, by 3 and by 5 inside a rectangle. The counts in the regions are: only 2, 267; only 3, 134; only 5, 67; 2 and 3 only, 133; 2 and 5 only, 67; 3 and 5 only, 33; all three, 33; outside, 266",
         "The integers from $1$ to $1000$ by divisibility by $2$, $3$ and $5$. The regions in exactly two circles hold $133+67+33=233$ integers.",
         (-3.2, 3.2, -3.0, 3.3), width=360)
 C2, C3, C5 = (-0.75, 0.55), (0.75, 0.55), (0.0, -0.75)
@@ -102,8 +102,8 @@ def order(comp):
         path.append(cur); nxt = [w for w in adj[cur] if w != prev]; prev, cur = cur, (nxt[0] if nxt else None)
     return path
 rows = [order(c) for c in sorted(comps, key=lambda c: (-len(c), min(c)))]
-f = Fig("paths", "Five paths of numbers. 17, 7, 9, 15, 1; 18, 6, 10, 14, 2; 19, 5, 11, 13, 3; 20, 4, 12; and 16, 8. Consecutive numbers in a path have sum 24 (orange) or sum 16 (in the book's colour), alternating",
-        "The pairs with sum $16$ (in the book's colour) and with sum $24$ (orange) form five paths in which the two kinds alternate. A set needs one edge of each kind.",
+f = Fig("paths", "Five paths of numbers. 17, 7, 9, 15, 1; 18, 6, 10, 14, 2; 19, 5, 11, 13, 3; 20, 4, 12; and 16, 8. Consecutive numbers in a path have sum 24 (orange) or sum 16 (in the book's color), alternating",
+        "The pairs with sum $16$ (in the book's color) and with sum $24$ (orange) form five paths in which the two kinds alternate. A set needs one edge of each kind.",
         (-0.6, 9.0, -5.2, 0.6), width=420)
 for i, row in enumerate(rows):
     y = -1.2 * i
@@ -170,8 +170,8 @@ keep(f)
 
 # ---- chairs ----
 names = ["A", "B", "C", "D", "E", "F"]
-f = Fig("chairs", "A row of six chairs with Ayako, Billy, Carlos, Dahlia, Ehuang and Frank, labelled A to F, seated in order before the break",
-        "Before the break: $A,B,C,D,E,F$ in that order. The five pairs of neighbours may not be neighbours afterwards.",
+f = Fig("chairs", "A row of six chairs with Ayako, Billy, Carlos, Dahlia, Ehuang and Frank, labeled A to F, seated in order before the break",
+        "Before the break: $A,B,C,D,E,F$ in that order. The five pairs of neighbors may not be neighbors afterwards.",
         (-0.3, 6.3, -0.3, 1.3), width=300)
 grid(f, 0, 0, 1, 6, [names], size=17)
 keep(f)
@@ -179,7 +179,7 @@ keep(f)
 # ---- board3 ----
 G = [[0, 0, 0], [1, 0, 2], [2, 0, 1]]
 assert G[0][0] == G[0][1] == G[0][2] and G[0][1] == G[1][1] == G[2][1]
-f = Fig("board3", "A 3 by 3 board colored with three colors, labelled 1, 2 and 3: the top row is all color 1 and the middle column is all color 1",
+f = Fig("board3", "A 3 by 3 board colored with three colors, labeled 1, 2 and 3: the top row is all color 1 and the middle column is all color 1",
         "One coloring that counts: the top row and the middle column are each one color (here the same one).",
         (-0.3, 3.3, -0.3, 3.3), width=150)
 grid(f, 0, 0, 3, 3, [[str(v + 1) for v in r] for r in G], shade=[(0, 0), (0, 1), (0, 2), (1, 1), (2, 1)])

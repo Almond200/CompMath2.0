@@ -35,7 +35,7 @@ This chapter is about such pictures. We learn to go from a rule to its picture, 
 
 A rule that gives exactly one output for every allowed input is called a __function__. We give it a name, often $f$, and write $f(5)=10$. This is read "$f$ of $5$ is $10$". For a general input $x$ the rule is
 $$f(x)=x^2-3x.$$
-The parentheses don't mean multiplication. They hold the input.
+The parentheses do not mean multiplication. They hold the input.
 
 ### Two different questions
 
@@ -45,7 +45,7 @@ The parentheses don't mean multiplication. They hold the input.
 
 The input can be a whole expression. Then replace every $x$ and keep the parentheses:
 $$f(x+1)=(x+1)^2-3(x+1)=x^2-x-2.$$
-This is not $f(x)+1$, and it isn't $f(x)+f(1)$.
+This is not $f(x)+1$, and it is not $f(x)+f(1)$.
 
 ### New symbols
 
@@ -64,7 +64,7 @@ Can we find the input from the output? Doubling can be undone: take half. With s
 
 {{fig:arrows}}
 
-On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows meet. From the output $4$ we go back to $2$. On the right the inputs are $-2,\ldots,2$. The output $4$ has two arrows, so "the input for $4$" doesn't exist. To go backwards through several steps, undo the last step first, and at every step ask for all possible inputs.
+On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows meet. From the output $4$ we go back to $2$. On the right the inputs are $-2,\ldots,2$. The output $4$ has two arrows, so "the input for $4$" does not exist. To go backwards through several steps, undo the last step first, and at every step ask for all possible inputs.
 
 {{item:c-fn}}
 
@@ -82,13 +82,13 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-98f}}
 
-{{item:p-99l}}
-
 {{item:p-15c}}
 
 {{item:p-23f}}
 
 {{item:p-12p}}
+
+{{item:p-99l}}
 
 {{item:p-22c}}
 
@@ -96,15 +96,37 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-26b}}
 
+{{item:p-17b}}
+
+{{item:p-10x}}
+
+{{item:p-24z}}
+
+{{item:p-19f}}
+
+{{item:p-21f}}
+
+{{item:p-18s}}
+
 {{item:p-10h}}
 
 {{item:p-07s}}
+
+{{item:p-04c}}
 
 {{item:p-10a}}
 
 {{item:p-15d}}
 
 {{item:p-05d}}
+
+{{item:p-02e}}
+
+{{item:p-93o}}
+
+{{item:p-16l}}
+
+{{item:p-18f}}
 
 {{item:p-53h}}
 
@@ -114,36 +136,14 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-96f}}
 
-{{item:p-17b}}
-
-{{item:p-02e}}
-
-{{item:p-93o}}
-
 {{item:p-68o}}
 
-{{item:p-10x}}
-
-{{item:p-24z}}
-
-{{item:p-16l}}
-
-{{item:p-19f}}
-
-{{item:p-21f}}
-
-{{item:p-18f}}
-
-{{item:p-04c}}
-
-{{item:p-67t}}
-
-{{item:p-18s}}`
+{{item:p-67t}}`
     },
     "A1.6.2": {
       body: String.raw`The __graph__ of a function $f$ is the set of all points $(x,f(x))$. So the point $(a,b)$ lies on the graph exactly when $f(a)=b$. This one sentence does most of the work in this section. It turns "the graph passes through $(2,3)$" into the equation $f(2)=3$.
 
-A graph of a function never has two points above each other, because each input has only one output. A circle isn't the graph of a function.
+A graph of a function never has two points above each other, because each input has only one output. A circle is not the graph of a function.
 
 ### Straight lines
 
@@ -217,13 +217,23 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-23y}}
 
+{{item:p-16v}}
+
+{{item:p-17p}}
+
 {{item:p-15y}}
 
 {{item:p-17a}}
 
 {{item:p-02m}}
 
+{{item:p-11w}}
+
 {{item:p-05l}}
+
+{{item:p-24m}}
+
+{{item:p-04v}}
 
 {{item:p-50r}}
 
@@ -233,17 +243,13 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-13u}}
 
+{{item:p-17q}}
+
 {{item:p-97m}}
 
 {{item:p-04l}}
 
-{{item:p-24m}}
-
 {{item:p-64g}}
-
-{{item:p-16v}}
-
-{{item:p-17p}}
 
 {{item:p-57l}}
 
@@ -253,15 +259,9 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-52m}}
 
-{{item:p-11w}}
-
-{{item:p-04v}}
-
 {{item:p-62p}}
 
-{{item:p-10u}}
-
-{{item:p-17q}}`
+{{item:p-10u}}`
     },
     "A1.6.3": {
       body: String.raw`Take $f(x)=x^2$ and compare it with $g(x)=(x-3)^2+1$. What does $g$ do with the graph?
@@ -332,13 +332,13 @@ If $f(-x)=f(x)$ for all $x$, the graph is its own reflection in the $y$-axis. Su
 
 {{item:p-o34}}
 
-{{item:p-54g}}
-
-{{item:p-12b}}
-
 {{item:p-16o}}
 
 {{item:p-18l}}
+
+{{item:p-54g}}
+
+{{item:p-12b}}
 
 {{item:pf-even}}`
     },
@@ -372,9 +372,9 @@ The $x$-coordinates of the common points of the graphs of $f$ and $g$ are exactl
 
 {{fig:cross}}
 
-Where do $y=\sqrt x$ and $y=x-2$ meet? Square $\sqrt x=x-2$: $x=x^2-4x+4$, so $x^2-5x+4=0$ and $x=1$ or $x=4$. {{ref:fig:cross}} shows only one common point, at $x=4$. What about $x=1$? There the line has the height $-1$. It meets the other half of the sideways parabola $x=y^2$, and this half doesn't belong to the graph of $\sqrt x$. Squaring had added it.
+Where do $y=\sqrt x$ and $y=x-2$ meet? Square $\sqrt x=x-2$: $x=x^2-4x+4$, so $x^2-5x+4=0$ and $x=1$ or $x=4$. {{ref:fig:cross}} shows only one common point, at $x=4$. What about $x=1$? There the line has the height $-1$. It meets the other half of the sideways parabola $x=y^2$, and this half does not belong to the graph of $\sqrt x$. Squaring had added it.
 
-So a picture and an equation check each other. The picture shows how many solutions to expect and roughly where. The equation gives the exact numbers. Don't trust the picture for exact values, and don't trust an equation whose domain you forgot.
+So a picture and an equation check each other. The picture shows how many solutions to expect and roughly where. The equation gives the exact numbers. Do not trust the picture for exact values, and do not trust an equation whose domain you forgot.
 
 {{item:c-dom}}
 
@@ -390,15 +390,15 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 ### Practice
 
-{{item:p-63g}}
-
-{{item:p-18v}}
-
 {{item:p-13d}}
 
 {{item:p-02r}}
 
 {{item:p-16f}}
+
+{{item:p-18v}}
+
+{{item:p-63g}}
 
 {{item:p-o41}}
 
@@ -408,35 +408,35 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 {{item:p-o43}}
 
+{{item:p-19c}}
+
+{{item:p-60c}}
+
+{{item:p-19s}}
+
+{{item:p-23t}}
+
 {{item:p-11s}}
 
 {{item:p-02i}}
 
 {{item:p-09d}}
 
-{{item:p-57d}}
-
 {{item:p-07b}}
 
 {{item:p-06s}}
 
-{{item:p-25d}}
+{{item:p-57d}}
 
-{{item:p-19c}}
+{{item:p-25d}}
 
 {{item:p-51r}}
 
 {{item:p-55l}}
 
-{{item:p-53x}}
-
-{{item:p-60c}}
-
 {{item:p-10y}}
 
-{{item:p-19s}}
-
-{{item:p-23t}}
+{{item:p-53x}}
 
 {{item:p-23m}}`
     },
@@ -453,7 +453,7 @@ This is __one__ function. The input decides which line is used.
 
 {{fig:fare}}
 
-The point where the rules change belongs to exactly one of them. Here it doesn't matter which one, because $2\cdot2+1=5$ too. The two pieces of the graph fit together. If they don't fit, the graph has a jump. Then draw a full dot for the point that belongs to the graph and an open circle for the one that doesn't.
+The point where the rules change belongs to exactly one of them. Here it does not matter which one, because $2\cdot2+1=5$ too. The two pieces of the graph fit together. If they do not fit, the graph has a jump. Then draw a full dot for the point that belongs to the graph and an open circle for the one that does not.
 
 ### Backwards
 
@@ -529,7 +529,7 @@ Divide by $q-p$. $\square$
 
 So a line has the same slope everywhere. For a parabola the rate depends on where we measure it. For $x^2$ it is $1$ from $0$ to $1$, then $3$ from $1$ to $2$, then $5$ from $2$ to $3$.
 
-An average speed isn't the average of the speeds. The car above drove $60$ km per hour whenever it moved. It is the total distance divided by the total time, and rests count.
+An average speed is not the average of the speeds. The car above drove $60$ km per hour whenever it moved. It is the total distance divided by the total time, and rests count.
 
 ### Three equations that a graph can show
 
@@ -567,27 +567,27 @@ The number changes only at special heights: at the highest and lowest points of 
 
 {{item:p-17t}}
 
-{{item:p-09b}}
-
-{{item:p-05r}}
-
-{{item:p-11b}}
-
-{{item:p-90a}}
-
-{{item:p-15m}}
-
-{{item:p-15v}}
-
 {{item:p-01w}}
 
 {{item:p-04n}}
 
+{{item:p-09b}}
+
+{{item:p-19m}}
+
+{{item:p-11b}}
+
+{{item:p-15m}}
+
 {{item:p-93c}}
+
+{{item:p-90a}}
+
+{{item:p-15v}}
 
 {{item:p-89g}}
 
-{{item:p-19m}}
+{{item:p-05r}}
 
 {{item:p-06j}}
 
@@ -632,12 +632,12 @@ The number changes only at special heights: at the highest and lowest points of 
 - Carrying out $g(f(x))$ from left to right. The inner function is first.
 - Shifting $f(x-3)$ to the left.
 - Taking the outputs at the two ends as the least and greatest values, although the vertex lies between them.
-- Keeping a solution that isn't in the domain, or that belongs to the interval of another rule.
+- Keeping a solution that is not in the domain, or that belongs to the interval of another rule.
 - Averaging speeds instead of dividing the total distance by the total time.
 
 ### Where this goes next
 
-A forbidden input appeared here only on the side. In the next chapter it moves to the center. A fraction with $x$ in its denominator has places where it isn't defined, and simplifying can hide them. We learn to calculate with such fractions, to solve equations with them, and to see on the graph what happens near a forbidden input.`
+A forbidden input appeared here only on the side. In the next chapter it moves to the center. A fraction with $x$ in its denominator has places where it is not defined, and simplifying can hide them. We learn to calculate with such fractions, to solve equations with them, and to see on the graph what happens near a forbidden input.`
   },
   items: {
     "c-open": {
@@ -650,9 +650,9 @@ A forbidden input appeared here only on the side. In the next chapter it moves t
     "c-fn": {
       kind: "checkpoint",
       q: String.raw`A function has $f(2)=7$ and $f(6)=7$. What follows?`,
-      choices: [String.raw`$f(7)$ is $2$ or $6$.`, String.raw`$f$ isn't a function after all.`, String.raw`From the output $7$ alone we can't tell the input.`, String.raw`$f(4)=7$`],
+      choices: [String.raw`$f(7)$ is $2$ or $6$.`, String.raw`$f$ is not a function after all.`, String.raw`From the output $7$ alone we cannot tell the input.`, String.raw`$f(4)=7$`],
       answer: "C",
-      solution: String.raw`Each input must have one output. But two inputs may share an output, so nothing is wrong with $f$. The output $7$ has at least the two inputs $2$ and $6$, so we can't go back from it. About $f(7)$ and $f(4)$ we know nothing. In particular, $f(4)$ doesn't have to be between $f(2)$ and $f(6)$.`
+      solution: String.raw`Each input must have one output. But two inputs may share an output, so nothing is wrong with $f$. The output $7$ has at least the two inputs $2$ and $6$, so we cannot go back from it. About $f(7)$ and $f(4)$ we know nothing. In particular, $f(4)$ does not have to be between $f(2)$ and $f(6)$.`
     },
     "ex-two": {
       kind: "example",
@@ -662,7 +662,7 @@ A forbidden input appeared here only on the side. In the next chapter it moves t
 $$9x^2-12x+4=3x^2-2,\qquad 6x^2-12x+6=0.$$
 This is $6(x-1)^2=0$, so only $x=1$ works.
 
-Check: $f(1)=1$ and $g(1)=1$. Both machines give $1$ back, so the order can't matter there. For $x=2$ the results are $10$ and $16$.`
+Check: $f(1)=1$ and $g(1)=1$. Both machines give $1$ back, so the order cannot matter there. For $x=2$ the results are $10$ and $16$.`
     },
     "ex-16a": {
       kind: "example", slug: "2016-amc-8-10",
@@ -676,7 +676,7 @@ We can also go backwards. $2\ast(\text{something})=6-\text{something}=1$, so the
     "ex-95s": {
       kind: "example", slug: "1995-ahsme-14",
       title: "Which parts change with the sign",
-      solution: String.raw`We don't know $a$ and $b$, and one equation can't determine them. But we compare the inputs $3$ and $-3$. The parts $ax^4$ and $-bx^2$ are the same for both, and so is $5$. Only $x$ changes, from $-3$ to $3$. So
+      solution: String.raw`We do not know $a$ and $b$, and one equation cannot determine them. But we compare the inputs $3$ and $-3$. The parts $ax^4$ and $-bx^2$ are the same for both, and so is $5$. Only $x$ changes, from $-3$ to $3$. So
 $$f(3)-f(-3)=6,$$
 and $f(3)=2+6=8$, choice (E).`
     },
@@ -685,7 +685,7 @@ and $f(3)=2+6=8$, choice (E).`
       title: "Two steps back",
       solution: String.raw`Let $m=f(n)$. First find all $m$ with $f(m)=8$.
 
-- If $m$ is even, $m-1=8$ gives $m=9$. This isn't even, so throw it away.
+- If $m$ is even, $m-1=8$ gives $m=9$. This is not even, so throw it away.
 - If $m$ is odd, $m^2-1=8$ gives $m=3$ or $m=-3$. Both are odd.
 
 Now find all $n$ with $f(n)=3$ or $f(n)=-3$.
@@ -849,7 +849,7 @@ So $t=\pm4$. For a positive $x$ take $t=4$ and $x=6$. The other value is $x=-2$.
       q: String.raw`The graph of $y=ax^2+bx+c$ passes through $(1,5)$ and $(9,5)$, and $a\ne0$. What is certain?`,
       choices: [String.raw`The vertex has the height $5$.`, String.raw`$b=-10a$`, String.raw`$a>0$`, String.raw`The zeros are $1$ and $9$.`],
       answer: "B",
-      solution: String.raw`Two points with the same height lie symmetric to the axis. So the axis is $x=\frac{1+9}2=5$. The axis is also $x=-\frac b{2a}$, and this gives $b=-10a$. The parabola may open upwards or downwards, so $a>0$ isn't certain. The vertex is lower or higher than $5$, never at $5$. And $1$ and $9$ are the inputs for the height $5$, not for the height $0$.`
+      solution: String.raw`Two points with the same height lie symmetric to the axis. So the axis is $x=\frac{1+9}2=5$. The axis is also $x=-\frac b{2a}$, and this gives $b=-10a$. The parabola may open upwards or downwards, so $a>0$ is not certain. The vertex is lower or higher than $5$, never at $5$. And $1$ and $9$ are the inputs for the height $5$, not for the height $0$.`
     },
     "ex-rec": {
       kind: "example",
@@ -883,7 +883,7 @@ Now go through the choices. $a$ is negative, $bc$ is negative, and $ab^2$ is neg
     },
     "ex-95l": {
       kind: "example", slug: "1995-ahsme-12",
-      title: "A line that can't go anywhere",
+      title: "A line that cannot go anywhere",
       solution: String.raw`Let $f(x)=mx+b$. From $f(1)\le f(2)$ we get $m\ge0$. From $f(3)\ge f(4)$ we get $m\le0$. So $m=0$, and the graph is a horizontal line. Since $f(5)=5$, every output is $5$. In particular $f(0)=5$, choice (D).
 
 A linear function has the same direction everywhere. This is why facts about the inputs from $1$ to $4$ tell us something about $5$ and $0$.`
@@ -895,7 +895,7 @@ A linear function has the same direction everywhere. This is why facts about the
 $$B(200)=\frac5{12}\cdot90=37.5.$$
 Choice (D).
 
-We didn't need the number $b$ of $mx+b$. It is easier to start at the point $(110,0)$ and go $90$ steps.`
+We did not need the number $b$ of $mx+b$. It is easier to start at the point $(110,0)$ and go $90$ steps.`
     },
     "p-18k": {
       kind: "practice", slug: "2018-fermat-contest-8", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1035,7 +1035,7 @@ The others are possible: $(0,1997)$ with $b=1997$, $(0,-1997)$ with $b=-1997$, a
     "p-17q": {
       kind: "practice", slug: "2017-columbus-state-tournament-15", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What is $x^2-(x-1)^2$?`],
-      solution: String.raw`Subtract the terms separately: $s\left(x^2-(x-1)^2\right)+t\left(x-(x-1)\right)=s(2x-1)+t$. This is $4x+1$ for all $x$. So $2s=4$ and $t-s=1$, choice (A). The question is already answered, and we don't need $t=3$.`
+      solution: String.raw`Subtract the terms separately: $s\left(x^2-(x-1)^2\right)+t\left(x-(x-1)\right)=s(2x-1)+t$. This is $4x+1$ for all $x$. So $2s=4$ and $t-s=1$, choice (A). The question is already answered, and we do not need $t=3$.`
     },
     "c-tr": {
       kind: "checkpoint",
@@ -1080,7 +1080,7 @@ The change inside acts only on the domain. The changes outside act only on the r
 $$\begin{aligned}f(x)&=a(x-h-5)^2+k,\\g(x)&=-a(x-h+5)^2-k.\end{aligned}$$
 Add. The numbers $k$ cancel, and with $t=x-h$
 $$a\left((t-5)^2-(t+5)^2\right)=-20at.$$
-So $(f+g)(x)=-20a(x-h)$. Since $a\ne0$, this is a line that isn't horizontal, choice (D). If the shifts are made in the other directions, only the sign changes.`
+So $(f+g)(x)=-20a(x-h)$. Since $a\ne0$, this is a line that is not horizontal, choice (D). If the shifts are made in the other directions, only the sign changes.`
     },
     "ex-25t": {
       kind: "example", slug: "2025-amc-10a-9",
@@ -1138,7 +1138,7 @@ $$f(t)=100t(t-1)(t-2).$$
     },
     "p-54g": {
       kind: "practice", slug: "1954-ahsme-17", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The graph of $x^3$ goes up to the right and down to the left. Stretching the heights by $2$ and moving everything down by $7$ doesn't change this. Choice (A).`
+      solution: String.raw`The graph of $x^3$ goes up to the right and down to the left. Stretching the heights by $2$ and moving everything down by $7$ does not change this. Choice (A).`
     },
     "p-12b": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-25", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1184,7 +1184,7 @@ So the outputs from $4$ up to just below $5$ come from two inputs, and the outpu
     "ex-06d": {
       kind: "example", slug: "2006-columbus-state-tournament-7",
       title: "Two sides with different domains",
-      solution: String.raw`The left side is $\sqrt{(x+4)(x-1)}$. It needs a product that isn't negative: both factors $\ge0$ or both $\le0$. So $x\ge1$ or $x\le-4$.
+      solution: String.raw`The left side is $\sqrt{(x+4)(x-1)}$. It needs a product that is not negative: both factors $\ge0$ or both $\le0$. So $x\ge1$ or $x\le-4$.
 
 The right side needs $x+4\ge0$ and $x-1\ge0$. So $x\ge1$.
 
@@ -1197,7 +1197,7 @@ For $x\ge1$ both sides exist and they are equal, by the rule for the root of a p
 $$\frac{2x+3}{x+2}=\frac{2(x+2)-1}{x+2}=2-\frac1{x+2}.$$
 Let $x$ grow from $0$. Then $\frac1{x+2}$ shrinks from $\frac12$, and the value grows from $\frac32$. It comes as close to $2$ as we like, but it never gets there, because $\frac1{x+2}$ is never $0$.
 
-So $S$ consists of all $y$ with $\frac32\le y<2$. The number $m=\frac32$ belongs to $S$ and $M=2$ doesn't. Choice (A).`
+So $S$ consists of all $y$ with $\frac32\le y<2$. The number $m=\frac32$ belongs to $S$ and $M=2$ does not. Choice (A).`
     },
     "ex-08k": {
       kind: "example", slug: "2008-fermat-contest-22",
@@ -1223,7 +1223,7 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-18v": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-35", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x-3x^2=x(1-3x)\ge0$. For $x<0$ the product is negative, and also for $x>\frac13$. Between them, and at the ends, it isn't. So the domain is $\left[0,\frac13\right]$, choice (A).`
+      solution: String.raw`$x-3x^2=x(1-3x)\ge0$. For $x<0$ the product is negative, and also for $x>\frac13$. Between them, and at the ends, it is not. So the domain is $\left[0,\frac13\right]$, choice (A).`
     },
     "p-13d": {
       kind: "practice", slug: "2013-columbus-state-tournament-3", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1231,7 +1231,7 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-02r": {
       kind: "practice", slug: "2002-columbus-state-tournament-34", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Ask backwards: $y(3-2x)=6x+1$ gives $x(6+2y)=3y-1$. For $y\ne-3$ we can divide and find an $x$. It isn't the forbidden $\frac32$, because this would give $0=10$ in the first equation. For $y=-3$ we get $0=-10$, so there is no $x$. The range is everything except $-3$, choice (A).`
+      solution: String.raw`Ask backwards: $y(3-2x)=6x+1$ gives $x(6+2y)=3y-1$. For $y\ne-3$ we can divide and find an $x$. It is not the forbidden $\frac32$, because this would give $0=10$ in the first equation. For $y=-3$ we get $0=-10$, so there is no $x$. The range is everything except $-3$, choice (A).`
     },
     "p-16f": {
       kind: "practice", slug: "2016-columbus-state-tournament-4", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1324,10 +1324,10 @@ The second factor is $(x-1)^2+3$ and never $0$. Only $x=0$ remains, choice (C).`
     },
     "c-pw": {
       kind: "checkpoint",
-      q: String.raw`Which of these rules doesn't define a function?`,
+      q: String.raw`Which of these rules does not define a function?`,
       choices: [String.raw`$f(x)=4$ for all $x$`, String.raw`$f(x)=x$ for $x<1$ and $f(x)=2x$ for $x\ge1$`, String.raw`$f(x)=x$ for $x\le1$ and $f(x)=2x$ for $x\ge1$`, String.raw`$f(x)=x$ for $x\le1$ and $f(x)=2-x$ for $x\ge1$`],
       answer: "C",
-      solution: String.raw`The third rule gives the input $1$ two different outputs, $1$ and $2$. This isn't allowed. In the second rule the input $1$ belongs only to the second line. The graph has a jump there, but a jump is no problem. In the last rule $1$ appears twice, but both lines give $1$. A function may also give the same output for every input.`
+      solution: String.raw`The third rule gives the input $1$ two different outputs, $1$ and $2$. This is not allowed. In the second rule the input $1$ belongs only to the second line. The graph has a jump there, but a jump is no problem. In the last rule $1$ appears twice, but both lines give $1$. A function may also give the same output for every input.`
     },
     "ex-mach": {
       kind: "example",
@@ -1423,12 +1423,12 @@ How many solutions does $f(x)=3$ have?`,
     },
     "p-99g": {
       kind: "practice", slug: "1999-lehigh-math-contest-11", answer: "0.6", prompt: "Enter a number.",
-      solution: String.raw`For a positive input we may go one step back until the input isn't positive any more. So $f(2.4)=f(1.4)=f(0.4)=f(-0.6)=0.6$ and $f(2)=f(1)=f(0)=0$. The difference is $0.6$.`
+      solution: String.raw`For a positive input we may go one step back until the input is not positive any more. So $f(2.4)=f(1.4)=f(0.4)=f(-0.6)=0.6$ and $f(2)=f(1)=f(0)=0$. The difference is $0.6$.`
     },
     "p-05c": {
       kind: "practice", slug: "2005-columbus-state-tournament-36", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What is $\sqrt{t^2}$ if $t\le0$?`],
-      solution: String.raw`$g(f(x))=-2+\sqrt{(x+2)^2-1+1}=-2+|x+2|$. Here $x\le-2$, so $x+2$ isn't positive, and $|x+2|=-x-2$. The result is $-x-4$, choice (A).`
+      solution: String.raw`$g(f(x))=-2+\sqrt{(x+2)^2-1+1}=-2+|x+2|$. Here $x\le-2$, so $x+2$ is not positive, and $|x+2|=-x-2$. The result is $-x-4$, choice (A).`
     },
     "p-80m": {
       kind: "practice", slug: "1980-ahsme-22", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1439,7 +1439,7 @@ How many solutions does $f(x)=3$ have?`,
       q: String.raw`The average rate of change of $f$ from $x=1$ to $x=5$ is $0$. What follows?`,
       choices: [String.raw`$f(1)=f(5)$`, String.raw`$f$ is constant between $1$ and $5$.`, String.raw`$f(3)=0$`, String.raw`$f(1)=0$`],
       answer: "A",
-      solution: String.raw`The numerator $f(5)-f(1)$ must be $0$. This is all we know. Between the two inputs the function may go up and down as it likes. The function $(x-1)(x-5)$ has the rate $0$ from $1$ to $5$, but it isn't constant, and $f(3)=-4$. A walker who comes back to the start is another example.`
+      solution: String.raw`The numerator $f(5)-f(1)$ must be $0$. This is all we know. Between the two inputs the function may go up and down as it likes. The function $(x-1)(x-5)$ has the rate $0$ from $1$ to $5$, but it is not constant, and $f(3)=-4$. A walker who comes back to the start is another example.`
     },
     "ex-int": {
       kind: "example",
@@ -1506,7 +1506,7 @@ The highest point shows the most money, not the highest rate.`
     },
     "p-11b": {
       kind: "practice", slug: "2011-amc-8-9", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`She rides $35$ miles in $7$ hours. The average is $5$ miles per hour, choice (E). The bends don't matter.`
+      solution: String.raw`She rides $35$ miles in $7$ hours. The average is $5$ miles per hour, choice (E). The bends do not matter.`
     },
     "p-90a": {
       kind: "practice", slug: "1990-ajhsme-23", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1522,7 +1522,7 @@ The highest point shows the most money, not the highest rate.`
     },
     "p-01w": {
       kind: "practice", slug: "2001-pascal-contest-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Walking at a constant rate gives a straight rising piece. Resting gives a horizontal piece, because the distance doesn't change any more. Choice (D).`
+      solution: String.raw`Walking at a constant rate gives a straight rising piece. Resting gives a horizontal piece, because the distance does not change any more. Choice (D).`
     },
     "p-04n": {
       kind: "practice", slug: "2004-pascal-contest-13", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1583,7 +1583,7 @@ It was enough to measure all rates from one fixed point.`
     },
     "r-16b": {
       kind: "practice", slug: "2016-lehigh-math-contest-10", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`Follow the rules backwards from $2016$. Halving an even input doesn't change the output. Five times gives $63$. For the odd number $63=2\cdot31+1$ the output is $1$ more than for $31$. So we count $63,31,15,7,3,1$. These are six odd numbers until we reach $0$, and $f(0)=0$. The value is $6$.`
+      solution: String.raw`Follow the rules backwards from $2016$. Halving an even input does not change the output. Five times gives $63$. For the odd number $63=2\cdot31+1$ the output is $1$ more than for $31$. So we count $63,31,15,7,3,1$. These are six odd numbers until we reach $0$, and $f(0)=0$. The value is $6$.`
     },
     "r-22f": {
       kind: "practice", slug: "2022-lehigh-math-contest-3", answer: "-1/2", prompt: "Enter a fraction.",
@@ -1649,7 +1649,7 @@ For $a=1$ it is $0$. For $a=2$ it is positive. So the maximum is $2-6=-4$, choic
     },
     "r-01m": {
       kind: "practice", slug: "2001-fermat-contest-20", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $P=(p,5p+3)$. Then $M=\left(\frac{p+3}2,\frac{5p+1}2\right)$. With $x=\frac{p+3}2$ we have $p=2x-3$, and $y=\frac{5(2x-3)+1}2=5x-7$. This is choice (E). The new line has the same slope, because halving all distances from $Q$ doesn't turn a line.`
+      solution: String.raw`Let $P=(p,5p+3)$. Then $M=\left(\frac{p+3}2,\frac{5p+1}2\right)$. With $x=\frac{p+3}2$ we have $p=2x-3$, and $y=\frac{5(2x-3)+1}2=5x-7$. This is choice (E). The new line has the same slope, because halving all distances from $Q$ does not turn a line.`
     },
     "ch-22p": {
       kind: "practice", slug: "2022-aime-i-1", answer: "116", prompt: "Enter a number.",
@@ -1679,7 +1679,7 @@ In the language of A1.6.3: the graph is an odd function, moved $3$ to the right 
 
 The zeros of $f$ are $2a$ and $-3$. Half of their distance is $\left|\frac{2a+3}2\right|$. The greatest value of $f$ is taken in the middle, where both factors are equal. It is
 $$\left(\frac{2a+3}2\right)^2=2b.$$
-A square isn't negative, so $b=8$ and $\frac{2a+3}2=\pm4$. This gives $a=\frac52$ or $a=-\frac{11}2$. The second one has the larger square: $a^2b=\frac{121}4\cdot8=242$.`
+A square is not negative, so $b=8$ and $\frac{2a+3}2=\pm4$. This gives $a=\frac52$ or $a=-\frac{11}2$. The second one has the larger square: $a^2b=\frac{121}4\cdot8=242$.`
     },
     "ch-22c": {
       kind: "practice", slug: "2022-girls-in-math-at-yale-individual-3", answer: "21", prompt: "Enter a number.",
@@ -1699,7 +1699,7 @@ The three smallest numbers are $5$, $7$ and $9$, with the sum $21$.`
       hints: [String.raw`Find $L(m)$ with a minus sign and a root.`, String.raw`The numerator is a difference of two roots. What did we do with such differences in A1.4?`],
       solution: String.raw`From $x^2-6=m$ the left solution is $L(m)=-\sqrt{6+m}$. Also $L(-m)=-\sqrt{6-m}$. So
 $$r=\frac{\sqrt{6+m}-\sqrt{6-m}}m.$$
-For $m$ close to $0$ the numerator is close to $0$ too, and we can't see anything. Multiply the numerator and the denominator by the sum of the roots. The numerator becomes $(6+m)-(6-m)=2m$, and
+For $m$ close to $0$ the numerator is close to $0$ too, and we cannot see anything. Multiply the numerator and the denominator by the sum of the roots. The numerator becomes $(6+m)-(6-m)=2m$, and
 $$r=\frac2{\sqrt{6+m}+\sqrt{6-m}}.$$
 Now let $m$ come close to $0$. The denominator comes close to $2\sqrt6$, and $r$ comes close to $\frac1{\sqrt6}$, choice (B).`
     },
@@ -1733,9 +1733,9 @@ The discriminant is $0$ when $k^2(3-2k)^2=(1+k^2)\left((3-2k)^2-4\right)$. The t
 $$(3-2k)^2=4+4k^2,\qquad 5=12k.$$
 So it touches for $k=\frac5{12}$, and there is only one common point. Two common points exist for $\frac5{12}<k\le\frac34$, choice (E).
 
-In {{ref:fig:semi}} we see why one end of the interval is included and the other isn't.`
+In {{ref:fig:semi}} we see why one end of the interval is included and the other is not.`
     }
   },
   review: { title: "Review Problems", items: ["r-16b", "r-22f", "r-20c", "r-24d", "r-17m", "r-09s", "r-13a", "r-14p", "r-18a", "r-20p", "r-70l", "r-19v", "r-96k", "r-08r", "r-16t", "r-01m"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22p", "ch-24q", "ch-25r", "ch-24v", "ch-22c", "ch-69l", "ch-17r", "ch-09h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-24v", "ch-22c", "ch-09h", "ch-25r", "ch-17r", "ch-24q", "ch-22p", "ch-69l"] }
 };

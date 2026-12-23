@@ -64,11 +64,9 @@ The first example finds a right angle that nobody mentioned.
 
 {{item:p-cayley13}}
 
-{{item:p-minn}}
-
 {{item:p-cayley04}}
 
-{{item:p-aime06}}
+{{item:p-minn}}
 
 {{item:p-lehigh03}}
 
@@ -79,6 +77,8 @@ The first example finds a right angle that nobody mentioned.
 {{item:p-canteen}}
 
 {{item:p-amc08}}
+
+{{item:p-aime06}}
 
 {{item:p-acute}}`
     },
@@ -122,23 +122,23 @@ In {{ref:fig:hmed}}, $MN$ is a midsegment, so it is parallel to $BC$ and perpend
 
 {{item:p-lehigh10}}
 
+{{item:p-bmmt22}}
+
 {{item:p-ahsme60}}
 
 {{item:p-utah19}}
 
 {{item:p-ahsme59}}
 
-{{item:p-bmmt22}}
+{{item:p-umd01}}
+
+{{item:p-hmmt14}}
 
 {{item:p-amc05}}
 
 {{item:p-amc22}}
 
-{{item:p-umd01}}
-
 {{item:p-lehigh08}}
-
-{{item:p-hmmt14}}
 
 {{item:p-ahsme53}}
 
@@ -174,6 +174,8 @@ Choose by what is given. With the two legs, use $h=\frac{ab}c$, which needs neit
 
 {{item:p-amc14}}
 
+{{item:p-mbmt17}}
+
 {{item:p-ahsme54}}
 
 {{item:p-amc09b}}
@@ -182,15 +184,13 @@ Choose by what is given. With the two legs, use $h=\frac{ab}c$, which needs neit
 
 {{item:p-amc15}}
 
-{{item:p-ahsme84}}
-
 {{item:p-hmmt03}}
+
+{{item:p-ahsme84}}
 
 {{item:p-ahsme56}}
 
-{{item:p-smt21}}
-
-{{item:p-mbmt17}}`
+{{item:p-smt21}}`
     },
     "G1.4.4": {
       body: String.raw`All right triangles with an angle of, say, $40^\circ$ are similar. So the ratio of two of their sides depends only on the angle, not on the size. These ratios have names.
@@ -264,15 +264,15 @@ Sometimes no subtraction is needed, because a symmetric figure shows where the c
 
 ### Practice
 
-{{item:p-ahsme64}}
-
-{{item:p-amc12-09}}
-
 {{item:p-cayley05}}
 
 {{item:p-fermat12}}
 
+{{item:p-ahsme64}}
+
 {{item:p-lehigh13}}
+
+{{item:p-amc12-09}}
 
 {{item:p-ahsme54b}}
 
@@ -399,7 +399,7 @@ $AC^2=18^2+21^2=324+441=765$. Keep the square: $AD^2=AC^2+14^2=765+196=961=31^2$
 
 {{fig:canteen}}
 
-$FK=400-x$, so $300^2+(400-x)^2=x^2$. The $x^2$ cancels: $250000=800x$ and $x=312.5$ rods. This isn't among the first four choices, so the answer is (E).`
+$FK=400-x$, so $300^2+(400-x)^2=x^2$. The $x^2$ cancels: $250000=800x$ and $x=312.5$ rods. This is not among the first four choices, so the answer is (E).`
     },
     "p-amc08": {
       kind: "practice", slug: "2008-amc-10b-15", answer: "A", prompt: "Enter the letter of your choice.",
@@ -522,7 +522,7 @@ $CH$ is an altitude and a bisector in triangle $ACM$, so triangles $ACH$ and $MC
       q: String.raw`The hypotenuse of a right triangle is $10$ and the altitude to it is $6$. What is the area of the triangle?`,
       choices: [String.raw`$30$`, String.raw`$24$`, String.raw`There is no such triangle.`],
       answer: "C",
-      solution: String.raw`The formula $\frac12\cdot10\cdot6=30$ is right for any triangle with this base and height, but the triangle can't have a right angle opposite the base. The median to the hypotenuse is $5$ ({{ref:cor-hmed}}), and the altitude is the shortest way from the vertex to the hypotenuse, so it is at most $5$.`
+      solution: String.raw`The formula $\frac12\cdot10\cdot6=30$ is right for any triangle with this base and height, but the triangle cannot have a right angle opposite the base. The median to the hypotenuse is $5$ ({{ref:cor-hmed}}), and the altitude is the shortest way from the vertex to the hypotenuse, so it is at most $5$.`
     },
     "ex-amc18": {
       kind: "example", slug: "2018-amc-10a-16",
@@ -676,7 +676,7 @@ Let $HB=x$ and $AH=h$. The right triangles $AHB$ and $AHC$ give
 $$x^2+h^2=100,\qquad(x+9)^2+h^2=289.$$
 Subtract the first from the second: $18x+81=189$, so $x=6$. Then $h^2=100-36=64$ and $h=8$.
 
-What if we hadn't noticed the obtuse angle? With the foot between $B$ and $C$ at distance $x$ from $B$, the second equation would be $(9-x)^2+h^2=289$, and subtracting gives $x=-6$. The minus sign says that the foot is on the other side of $B$.`
+What if we had not noticed the obtuse angle? With the foot between $B$ and $C$ at distance $x$ from $B$, the second equation would be $(9-x)^2+h^2=289$, and subtracting gives $x=-6$. The minus sign says that the foot is on the other side of $B$.`
     },
     "c-foot": {
       kind: "checkpoint",
@@ -924,5 +924,5 @@ The third sides have squares $p^2+q^2=\frac74q^2$ and $q^2-p^2=\frac14q^2$. The 
     }
   },
   review: { title: "Review Problems", items: ["r-amc8-02", "r-bmmt12", "r-ahsme59", "r-bead", "r-ahsme95", "r-amc11", "r-amc09m", "r-proof", "r-gates", "r-fermat24", "r-lehigh11", "r-ahsme96", "r-amc04", "r-lehigh16"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc10", "ch-amc24", "ch-amc07", "ch-amc25", "ch-pascal08", "ch-chmmc25", "ch-amc19b", "ch-amc19a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pascal08", "ch-amc24", "ch-chmmc25", "ch-amc10", "ch-amc07", "ch-amc25", "ch-amc19b", "ch-amc19a"] }
 };

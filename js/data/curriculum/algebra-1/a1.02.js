@@ -74,10 +74,6 @@ So when we clear a denominator that contains $x$, we get candidates. We check ea
 
 {{item:p-19p}}
 
-{{item:p-85}}
-
-{{item:p-20a}}
-
 {{item:p-14c}}
 
 {{item:p-13c}}
@@ -86,13 +82,17 @@ So when we clear a denominator that contains $x$, we get candidates. We check ea
 
 {{item:p-17f}}
 
-{{item:p-05a}}
-
-{{item:p-22m}}
-
 {{item:p-00f}}
 
 {{item:p-07f}}
+
+{{item:p-20a}}
+
+{{item:p-22m}}
+
+{{item:p-85}}
+
+{{item:p-05a}}
 
 {{item:p-01a}}
 
@@ -160,11 +160,15 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 
 ### Practice
 
+{{item:p-11p}}
+
+{{item:p-21j}}
+
+{{item:p-08b}}
+
 {{item:p-07o}}
 
 {{item:p-02s}}
-
-{{item:p-11p}}
 
 {{item:p-10m}}
 
@@ -174,13 +178,9 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 
 {{item:p-24g}}
 
-{{item:p-21j}}
-
 {{item:p-15i}}
 
 {{item:p-22n}}
-
-{{item:p-08b}}
 
 {{item:p-23z}}
 
@@ -252,7 +252,7 @@ Two lines can cross once, be parallel, or be the same line ({{ref:fig:cases}}). 
 The system $ax+by=e$, $cx+dy=f$ has exactly one solution if $ad-bc\ne0$. If $ad-bc=0$, it has no solution or infinitely many (as long as $a,b$ are not both $0$ and $c,d$ are not both $0$).
 :::
 
-Why? Multiply the first equation by $d$, the second by $b$, and subtract: $(ad-bc)x=ed-bf$. In the same way $(ad-bc)y=af-ce$. If $ad-bc\ne0$, this gives one value of $x$ and one of $y$, and inserting them shows that they fit. If $ad-bc=0$, the left sides are multiples of each other. Then the right sides fit together or they don't.
+Why? Multiply the first equation by $d$, the second by $b$, and subtract: $(ad-bc)x=ed-bf$. In the same way $(ad-bc)y=af-ce$. If $ad-bc\ne0$, this gives one value of $x$ and one of $y$, and inserting them shows that they fit. If $ad-bc=0$, the left sides are multiples of each other. Then the right sides fit together or they do not.
 
 ### Ask what is wanted
 
@@ -270,9 +270,17 @@ In the opening Checkpoint the question was about one pen and one pencil together
 
 ### Practice
 
+{{item:p-06p}}
+
+{{item:p-16r}}
+
+{{item:p-06k}}
+
 {{item:p-06f}}
 
 {{item:p-03g}}
+
+{{item:p-04u}}
 
 {{item:p-81}}
 
@@ -283,8 +291,6 @@ In the opening Checkpoint the question was about one pen and one pencil together
 {{item:p-02q}}
 
 {{item:p-90b}}
-
-{{item:p-04u}}
 
 {{item:p-00c}}
 
@@ -300,10 +306,6 @@ In the opening Checkpoint the question was about one pen and one pencil together
 
 {{item:p-59y}}
 
-{{item:p-06p}}
-
-{{item:p-16r}}
-
 {{item:p-86}}
 
 {{item:p-20u}}
@@ -313,8 +315,6 @@ In the opening Checkpoint the question was about one pen and one pencil together
 {{item:p-50}}
 
 {{item:p-75}}
-
-{{item:p-06k}}
 
 {{item:p-64}}
 
@@ -354,7 +354,13 @@ The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it 
 
 ### Practice
 
+{{item:p-06c}}
+
+{{item:p-25c}}
+
 {{item:p-77}}
+
+{{item:p-97}}
 
 {{item:p-04a}}
 
@@ -364,27 +370,21 @@ The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it 
 
 {{item:p-11b}}
 
-{{item:p-85b}}
-
-{{item:p-97}}
-
-{{item:p-96}}
-
-{{item:p-06c}}
-
-{{item:p-54b}}
-
 {{item:p-20s}}
 
 {{item:p-03s}}
+
+{{item:p-85b}}
+
+{{item:p-96}}
+
+{{item:p-54b}}
 
 {{item:p-18a}}
 
 {{item:p-50s}}
 
-{{item:p-58}}
-
-{{item:p-25c}}`
+{{item:p-58}}`
     },
     "A1.2.5": {
       body: String.raw`A theater sells tickets for $7$ and for $4$ dollars. One evening it takes in $100$ dollars. How many tickets of each kind were sold?
@@ -420,11 +420,11 @@ If we also know that $19$ tickets were sold, only $(8,11)$ is left. If we hear t
 
 ### Practice
 
-{{item:p-09b}}
-
 {{item:p-12p}}
 
 {{item:p-19b}}
+
+{{item:p-09b}}
 
 {{item:p-shop}}
 
@@ -436,9 +436,9 @@ If we also know that $19$ tickets were sold, only $(8,11)$ is left. If we hear t
 
 {{item:p-19l}}
 
-{{item:p-23s}}
+{{item:p-10u}}
 
-{{item:p-10u}}`
+{{item:p-23s}}`
     },
     "A1.2.6": {
       body: String.raw`Three friends step on a scale in pairs. The scale shows $90$, $100$ and $110$ kilograms. How heavy are the three together?
@@ -489,13 +489,13 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 ### Practice
 
-{{item:p-24s}}
-
 {{item:p-98c}}
 
-{{item:p-08w}}
+{{item:p-24p}}
 
-{{item:p-12m}}
+{{item:p-24s}}
+
+{{item:p-08w}}
 
 {{item:p-22r}}
 
@@ -503,9 +503,9 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 {{item:p-13a}}
 
-{{item:p-24p}}
-
 {{item:p-14g}}
+
+{{item:p-12m}}
 
 {{item:p-02a}}
 
@@ -515,13 +515,13 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 {{item:p-red}}
 
-{{item:p-73}}
-
 {{item:p-64z}}
 
 {{item:p-03i}}
 
 {{item:p-78}}
+
+{{item:p-73}}
 
 {{item:pf-comb}}`
     }
@@ -1563,5 +1563,5 @@ and $S_6=508$.`
     }
   },
   review: { title: "Review Problems", items: ["r-56", "r-23", "r-75", "r-55", "r-98", "r-86", "r-par", "r-20", "r-68", "r-63", "r-09", "r-69", "r-11", "r-avg"] },
-  challenge: { title: "Challenge Problems", items: ["ch-76", "ch-86", "ch-67", "ch-22", "ch-09", "ch-08", "ch-12"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-86", "ch-09", "ch-12", "ch-76", "ch-67", "ch-08"] }
 };

@@ -323,6 +323,7 @@ __No angle.__ None of these is the cosine of a real angle, as expected: $\cos4\t
     "p-ahsme75": {
       kind: "practice",
       slug: "1975-ahsme-30",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$\cos36^\circ=-\cos144^\circ$, so $x=-\left(\cos144^\circ+\cos72^\circ\right)$. These two cosines are the roots of $4u^2+2u-1$, whose roots add to $-\frac12$. So $x=\frac12$, choice $\boxed{\text{(B)}}$.`
     },
@@ -368,6 +369,7 @@ __Evaluate.__ $f(-1)=-1-\frac12+\frac12+\frac18=\boxed{-\dfrac78}$.`
     "p-amc23": {
       kind: "practice",
       slug: "2023-amc-12a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       hints: [String.raw`Which formula gives $\cos nx$ and $\sin nx$ together?`],
       solution: String.raw`With $t=\tan x$ and $n=2023$, de Moivre's formula (Section A2.20.3) gives $\cos nx+i\sin nx=\cos^nx\,(1+it)^n$. So $\tan nx$ is the imaginary part of $(1+it)^n$ divided by its real part. The real part has constant term $1$, matching the denominator in the problem, and the uniqueness the problem states lets us read off the coefficients. The top coefficient comes from $(it)^{2023}=i^{2023}t^{2023}=-i\,t^{2023}$, since $2023\equiv3\pmod4$. So $a_{2023}=-1$, choice $\boxed{\text{(C)}}$.`
@@ -391,6 +393,7 @@ __Check by the polynomial.__ In $u=\cos x$ the equation is $T_5(u)=T_3(u)$, of d
     "p-columbus20": {
       kind: "practice",
       slug: "2020-columbus-state-tournament-39",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__Solve.__ $\cot3x=\tan\left(\frac\pi2-3x\right)$, and tangents are equal exactly when the angles differ by a multiple of $\pi$: $\frac x2=\frac\pi2-3x+k\pi$, so $x=\frac{(2k+1)\pi}7$. In $[0,2\pi]$ that gives $k=0,\ldots,6$, seven values.
 
@@ -434,6 +437,7 @@ __Answer.__ $\theta=\frac37\cdot180^\circ=\frac{540}7$ degrees, and $p+q=\boxed{
     "p-amc25b": {
       kind: "practice",
       slug: "2025-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       hints: [String.raw`On which interval of $x$ can the two sides be equal? How often can the logarithm cross one half-wave of the sine there, and what happens near $x=1$?`],
       solution: String.raw`__Where to look.__ The sine lies in $[-1,1]$, so a solution has $\frac1{20}\le x\le20$. The sine has period $\frac1{10}$, with positive half-waves on $\left(\frac k{10},\frac k{10}+\frac1{20}\right)$ and negative ones on $\left(\frac k{10}+\frac1{20},\frac{k+1}{10}\right)$.
@@ -460,7 +464,7 @@ __Total.__ $9\cdot2+1+1+1+189\cdot2=399$, choice $\boxed{\text{(D)}}$. {{ref:fig
 
 __The second equation.__ The same steps give $4t-1+t^2=1+t^2$, so $4t=2$ and $t=\frac12$: $\theta=2\arctan\frac12$. But at $\theta=\pi$ the left side is $0+1=1$. So $\theta=\pi$ is a second solution, invisible to $t$.
 
-__How to notice.__ In the second equation the $t^2$ terms cancelled, and the degree fell from $2$ to $1$. A root lost this way has gone off to $t=\infty$, which is $\theta=\pi$. Whenever the degree drops, or simply always, test $\theta=\pi$ by hand.`
+__How to notice.__ In the second equation the $t^2$ terms canceled, and the degree fell from $2$ to $1$. A root lost this way has gone off to $t=\infty$, which is $\theta=\pi$. Whenever the degree drops, or simply always, test $\theta=\pi$ by hand.`
     },
     "c-miss": {
       kind: "checkpoint",
@@ -490,18 +494,21 @@ __The values actually taken.__ The excluded angles $A=\frac{n\pi}2$ are exactly 
     "p-ahsme88": {
       kind: "practice",
       slug: "1988-ahsme-13",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`$\cos x\ne0$, since otherwise $\sin x=0$ too. So $\tan x=3$, and with $\theta=2x$ in {{ref:half}}, $\sin x\cos x=\frac12\sin2x=\dfrac{\tan x}{1+\tan^2x}=\dfrac3{10}$, choice $\boxed{\text{(E)}}$.`
     },
     "p-utah17": {
       kind: "practice",
       slug: "2017-utah-state-math-contest-senior-7",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Squaring, $1+2\sin\theta\cos\theta=\frac25$, so $\sin\theta\cos\theta=-\frac3{10}$. Then $\dfrac ab+\dfrac ba=\tan\theta+\cot\theta=\dfrac{\sin^2\theta+\cos^2\theta}{\sin\theta\cos\theta}=-\dfrac{10}3$, choice $\boxed{\text{(b)}}$.`
     },
     "p-utah20": {
       kind: "practice",
       slug: "2020-utah-state-math-contest-senior-35",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`The condition gives $\sin\theta=-\frac12$, so $\cos\theta\ne0$. Then
 $$\begin{aligned}(\sec\theta-\tan\theta)^2&=\frac{(1-\sin\theta)^2}{\cos^2\theta}\\&=\frac{(1-\sin\theta)^2}{(1-\sin\theta)(1+\sin\theta)}\\&=\frac{1-\sin\theta}{1+\sin\theta}=3,\end{aligned}$$
@@ -519,6 +526,7 @@ __Climb down.__ With $w=\frac xy+\frac yx$: $\frac{x^2}{y^2}+\frac{y^2}{x^2}=w^2
     "p-amc10": {
       kind: "practice",
       slug: "2010-amc-12b-20",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`__The condition.__ A geometric sequence has $a_2^2=a_1a_3$: $\cos^2x=\sin x\tan x$, so $\cos^3x=\sin^2x=1-\cos^2x$. Hence $\cos^2x(1+\cos x)=1$, that is, $1+\cos x=\dfrac1{\cos^2x}$, and $\cos x>0$.
 
@@ -555,6 +563,7 @@ __The limit.__ $3^N\sin\frac\pi{2\cdot3^N}\to\frac\pi2$, since $\frac{\sin y}y\t
     "p-columbus17": {
       kind: "practice",
       slug: "2017-columbus-state-tournament-36",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`$2\cos(2k-1)^\circ\sin1^\circ=\sin2k^\circ-\sin(2k-2)^\circ$, so the sum from $k=1$ to $15$ telescopes: $2S\sin1^\circ=\sin30^\circ=\frac12$. So $S\sin1^\circ=\frac14$, choice $\boxed{\text{(D)}}$.`
     },
@@ -606,7 +615,7 @@ __The limit.__ The product of $\cos\frac\pi{2^k}$ for $k\ge2$ is the halving pro
       answer: "40",
       solution: String.raw`__The signs.__ With $T_k=\frac{k(k-1)}2$, $\cos(T_k\pi)=(-1)^{T_k}$, and $T_k$ is even when $k\equiv0,1\pmod4$ and odd when $k\equiv2,3\pmod4$. So $A_k=\pm T_k$ with the signs $-,+,+,-,-,+,+,\ldots$ starting at $k=19$.
 
-__Pair neighbours.__ Since $T_{k+1}-T_k=k$, the pairs $(19,20),(21,22),\ldots,(97,98)$ give $+19,-21,+23,-25,\ldots,-97$. These $40$ terms form $20$ pairs, each $-2$, so the sum is $-40$ and its absolute value is $\boxed{40}$.`
+__Pair neighbors.__ Since $T_{k+1}-T_k=k$, the pairs $(19,20),(21,22),\ldots,(97,98)$ give $+19,-21,+23,-25,\ldots,-97$. These $40$ terms form $20$ pairs, each $-2$, so the sum is $-40$ and its absolute value is $\boxed{40}$.`
     },
     "e-amc06": {
       kind: "example",
@@ -673,6 +682,7 @@ __The range__ is $\left[0,\frac43\right]$. The ends are reached: $m=0$ at $t=-1$
     "r-ahsme79": {
       kind: "practice",
       slug: "1979-ahsme-20",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`$b+1=\frac43$, so $b=\frac13$. Then $\tan(\operatorname{Arctan}a+\operatorname{Arctan}b)=\dfrac{\frac12+\frac13}{1-\frac16}=1$, and both angles lie in $\left(0,\frac\pi4\right)$, so the sum is $\frac\pi4$, choice $\boxed{\text{(C)}}$.`
     },
@@ -685,12 +695,14 @@ __The range__ is $\left[0,\frac43\right]$. The ends are reached: $m=0$ at $t=-1$
     "r-ahsme80": {
       kind: "practice",
       slug: "1980-ahsme-18",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`$\sin x=b^a$, so $\cos x=\sqrt{1-b^{2a}}$ (positive), and $\log_b\cos x=\frac12\log_b\left(1-b^{2a}\right)$, choice $\boxed{\text{(D)}}$.`
     },
     "r-umd17": {
       kind: "practice",
       slug: "2017-umd-hsmc-part-i-10",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`$\cos(180^\circ-k^\circ)=-\cos k^\circ$, so the denominator, read from its last term back, is the numerator with every sign changed. The numerator is not $0$ (every term is positive), so the ratio is $-1$, choice $\boxed{\text{(A)}}$.`
     },

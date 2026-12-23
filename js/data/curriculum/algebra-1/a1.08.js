@@ -10,13 +10,13 @@ window.MATH_CURRICULUM["algebra-1/A1.8"] = {
 $$\frac6x<2.$$
 An equation would be easy: multiply by $x$. Let us try the same here. We get $6<2x$, and so $x>3$.
 
-Now test some numbers. For $x=4$ we have $\frac64=1.5<2$, as expected. For $x=2$ we have $3<2$, which is false, also as expected. But for $x=-1$ we have $-6<2$. This is true, and $-1$ isn't greater than $3$. We lost some solutions.
+Now test some numbers. For $x=4$ we have $\frac64=1.5<2$, as expected. For $x=2$ we have $3<2$, which is false, also as expected. But for $x=-1$ we have $-6<2$. This is true, and $-1$ is not greater than $3$. We lost some solutions.
 
 {{fig:open}}
 
 {{ref:fig:open}} shows all of them. The graph of $\frac6x$ is below the line $y=2$ for $x>3$, and also for every negative $x$. The multiplication by $x$ was the mistake, because for a negative $x$ it turns the inequality round.
 
-An equation has a few solutions, and we can test them all. An inequality usually has infinitely many, so we can't. We need rules that we trust. This chapter collects them. Then it uses them for absolute values, for largest and smallest values, and for regions in the plane.
+An equation has a few solutions, and we can test them all. An inequality usually has infinitely many, so we cannot. We need rules that we trust. This chapter collects them. Then it uses them for absolute values, for largest and smallest values, and for regions in the plane.
 
 {{item:c-open}}
 
@@ -63,15 +63,15 @@ $$4\ge x>-1,\qquad\text{or}\qquad -1<x\le4.$$
 
 {{fig:line}}
 
-In {{ref:fig:line}} the full dot at $4$ says that $4$ is a solution. The open circle at $-1$ says that $-1$ isn't one. Every step can be undone, so we have found all solutions and no wrong ones.
+In {{ref:fig:line}} the full dot at $4$ says that $4$ is a solution. The open circle at $-1$ says that $-1$ is not one. Every step can be undone, so we have found all solutions and no wrong ones.
 
-### What isn't allowed
+### What is not allowed
 
-Three steps look harmless, but they aren't.
+Three steps look harmless, but they are not.
 
 - __Subtracting two inequalities.__ We have $5<9$ and $1<7$, but $5-1=4$ is greater than $9-7=2$. If you need a difference, turn one inequality round first. From $1<7$ we get $-7<-1$, and this may be added to $5<9$. The result is $-2<8$.
 - __Squaring.__ We have $-3<2$, but $9>4$. The last of the {{ref:thm-ord}} needs positive numbers.
-- __Multiplying by an unknown number.__ You don't know whether the sign has to turn. This was the mistake in the opening.
+- __Multiplying by an unknown number.__ You do not know whether the sign has to turn. This was the mistake in the opening.
 
 ### Ranges with negative numbers
 
@@ -103,29 +103,11 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 
 {{item:p-05p}}
 
-{{item:p-54a}}
-
 {{item:p-01c}}
 
 {{item:p-08j}}
 
-{{item:p-74a}}
-
 {{item:p-24p}}
-
-{{item:p-17a}}
-
-{{item:p-07j}}
-
-{{item:p-51a}}
-
-{{item:p-66a}}
-
-{{item:p-56a}}
-
-{{item:p-10a}}
-
-{{item:p-07b}}
 
 {{item:p-08o}}
 
@@ -136,6 +118,24 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 {{item:p-08c}}
 
 {{item:p-98f}}
+
+{{item:p-54a}}
+
+{{item:p-74a}}
+
+{{item:p-17a}}
+
+{{item:p-66a}}
+
+{{item:p-07j}}
+
+{{item:p-51a}}
+
+{{item:p-56a}}
+
+{{item:p-10a}}
+
+{{item:p-07b}}
 
 {{item:p-70a}}`
     },
@@ -159,7 +159,7 @@ This works for every product and every fraction.
 
 ### Factors that occur twice
 
-A simple factor changes the sign when $x$ passes its zero. A square doesn't, because $(x-1)^2$ is positive on both sides of $1$. So $(x-1)^2(x-4)$ is negative for $x<1$ and also for $1<x<4$. The solutions of $(x-1)^2(x-4)<0$ are all $x<4$ except $1$.
+A simple factor changes the sign when $x$ passes its zero. A square does not, because $(x-1)^2$ is positive on both sides of $1$. So $(x-1)^2(x-4)$ is negative for $x<1$ and also for $1<x<4$. The solutions of $(x-1)^2(x-4)<0$ are all $x<4$ except $1$.
 
 ### Quadratic expressions
 
@@ -177,19 +177,19 @@ Let $f(x)=ax^2+bx+c$ with $a>0$, and let $D=b^2-4ac$.
 
 __Proof.__ In the first case $f(x)=a(x-r)(x-s)$. The two factors have different signs exactly between $r$ and $s$. For the other cases we complete the square:
 $$f(x)=a\left(x+\frac b{2a}\right)^2-\frac D{4a}.$$
-The square isn't negative. If $D=0$, then $f(x)$ is $0$ only where the square is $0$. If $D<0$, then the last term $-\frac D{4a}$ is positive, so $f(x)>0$. $\square$
+The square is not negative. If $D=0$, then $f(x)$ is $0$ only where the square is $0$. If $D<0$, then the last term $-\frac D{4a}$ is positive, so $f(x)>0$. $\square$
 
 If $a<0$, multiply the inequality by $-1$ first and turn the sign round.
 
 ### Fractions
 
-Now we can solve the inequality of the opening correctly. We don't multiply by $x$. We bring the $2$ to the left:
+Now we can solve the inequality of the opening correctly. We do not multiply by $x$. We bring the $2$ to the left:
 $$\frac6x-2<0,\qquad\frac{6-2x}x<0.$$
 The marked numbers are $3$ and $0$. For $x<0$ the numerator is positive and the denominator negative, so the fraction is negative. Between $0$ and $3$ it is positive, and for $x>3$ it is negative again. The solutions are $x<0$ and $x>3$.
 
 There is one rule about the marked numbers. A zero of the denominator is never a solution, not even for $\le$ and $\ge$. For example,
 $$\frac{x+1}{x-2}\ge2\qquad\text{gives}\qquad\frac{5-x}{x-2}\ge0,$$
-and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ doesn't.
+and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ does not.
 
 {{item:c-sign}}
 
@@ -203,15 +203,15 @@ and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ doesn't.
 
 ### Practice
 
-{{item:p-19b}}
+{{item:p-00j}}
 
-{{item:p-65a}}
+{{item:p-19b}}
 
 {{item:p-62a}}
 
-{{item:p-71a}}
+{{item:p-65a}}
 
-{{item:p-00j}}
+{{item:p-71a}}
 
 {{item:p-rat}}
 
@@ -223,6 +223,8 @@ and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ doesn't.
 
 {{item:p-odd}}
 
+{{item:p-16c}}
+
 {{item:p-67b}}
 
 {{item:p-80a}}
@@ -231,12 +233,10 @@ and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ doesn't.
 
 {{item:p-14b}}
 
-{{item:p-68a}}
-
-{{item:p-16c}}`
+{{item:p-68a}}`
     },
     "A1.8.3": {
-      body: String.raw`The absolute value $|x|$ is the distance from $x$ to $0$. In the same way $|x-a|$ is the distance between $x$ and $a$. The order doesn't matter, so $|x-a|=|a-x|$. For $|x+2|$ write $|x-(-2)|$. This is the distance from $x$ to $-2$.
+      body: String.raw`The absolute value $|x|$ is the distance from $x$ to $0$. In the same way $|x-a|$ is the distance between $x$ and $a$. The order does not matter, so $|x-a|=|a-x|$. For $|x+2|$ write $|x-(-2)|$. This is the distance from $x$ to $-2$.
 
 So $|x-3|<2$ asks for all numbers whose distance from $3$ is less than $2$.
 
@@ -257,9 +257,9 @@ __Proof.__ If $x\ge a$, then $|x-a|=x-a$, and this is less than $r$ exactly when
 
 ### Removing the bars
 
-If the distance picture doesn't help, go back to the definition. The value of $|A|$ is $A$ or $-A$, and the sign of $A$ decides which one.
+If the distance picture does not help, go back to the definition. The value of $|A|$ is $A$ or $-A$, and the sign of $A$ decides which one.
 
-Solve $|x-3|=2x$. If $x\ge3$, the equation is $x-3=2x$, so $x=-3$. This isn't at least $3$, so it is not a solution. If $x<3$, the equation is $3-x=2x$, so $x=1$. This is less than $3$ and is the only solution. As in A1.7, a candidate has to be tested, here against its own case.
+Solve $|x-3|=2x$. If $x\ge3$, the equation is $x-3=2x$, so $x=-3$. This is not at least $3$, so it is not a solution. If $x<3$, the equation is $3-x=2x$, so $x=1$. This is less than $3$ and is the only solution. As in A1.7, a candidate has to be tested, here against its own case.
 
 Three short forms are useful.
 
@@ -289,7 +289,7 @@ __Proof.__ Neither side is negative, so we may compare their squares:
 $$\left(|a|+|b|\right)^2-(a+b)^2=2|ab|-2ab.$$
 This is $0$ if $ab\ge0$, and it is $-4ab>0$ if $ab<0$. $\square$
 
-With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ isn't shorter if we go through $y$. This is where the name comes from.
+With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ is not shorter if we go through $y$. This is where the name comes from.
 
 {{item:c-abs}}
 
@@ -305,9 +305,11 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-21b}}
 
-{{item:p-24b}}
-
 {{item:p-02u}}
+
+{{item:p-18l}}
+
+{{item:p-24b}}
 
 {{item:p-60b}}
 
@@ -323,15 +325,19 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-22a}}
 
-{{item:p-78a}}
-
-{{item:p-74b}}
-
 {{item:p-20a}}
 
-{{item:p-18l}}
-
 {{item:p-20u}}
+
+{{item:p-21f}}
+
+{{item:p-23b}}
+
+{{item:p-78a}}
+
+{{item:p-17h}}
+
+{{item:p-74b}}
 
 {{item:p-58b}}
 
@@ -341,22 +347,16 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-00h}}
 
-{{item:p-21f}}
-
-{{item:p-23b}}
-
 {{item:p-19g}}
 
-{{item:p-79a}}
-
-{{item:p-17h}}`
+{{item:p-79a}}`
     },
     "A1.8.4": {
       body: String.raw`A square of a real number is never negative. This simple fact gives most of the bounds in this book. We write
 $$x^2-6x+10=(x-3)^2+1\ge1.$$
 So the expression is at least $1$ for every $x$. And for $x=3$ it is equal to $1$. Therefore $1$ is its least value.
 
-We need both parts. The inequality $x^2+5\ge1$ is true for every $x$, but $1$ isn't the least value of $x^2+5$, because it is never reached. A __bound__ is a number that the values can't pass. It is the least or the greatest value only if some allowed $x$ reaches it.
+We need both parts. The inequality $x^2+5\ge1$ is true for every $x$, but $1$ is not the least value of $x^2+5$, because it is never reached. A __bound__ is a number that the values cannot pass. It is the least or the greatest value only if some allowed $x$ reaches it.
 
 ### Only some x are allowed
 
@@ -364,9 +364,9 @@ How small and how large is $x^2-6x+10$ for $5\le x\le7$?
 
 {{fig:restrict}}
 
-Now $x=3$ isn't allowed. But the expression is $(x-3)^2+1$, and $(x-3)^2$ is larger when $x$ is farther from $3$. The nearest allowed number is $5$, and the farthest is $7$. So the least value is $5$ and the greatest is $17$ ({{ref:fig:restrict}}).
+Now $x=3$ is not allowed. But the expression is $(x-3)^2+1$, and $(x-3)^2$ is larger when $x$ is farther from $3$. The nearest allowed number is $5$, and the farthest is $7$. So the least value is $5$ and the greatest is $17$ ({{ref:fig:restrict}}).
 
-In general, look first whether the $x$ of the vertex is allowed. If it isn't, take the end that is nearer to it. The other extreme value is at the end that is farther away.
+In general, look first whether the $x$ of the vertex is allowed. If it is not, take the end that is nearer to it. The other extreme value is at the end that is farther away.
 
 ### A fixed sum
 
@@ -389,7 +389,7 @@ __Proof.__ We have $(a+b)^2-4ab=(a-b)^2\ge0$, and this is $0$ exactly for $a=b$.
 
 For example, $x+\frac1x\ge2$ for positive $x$, because the product of the two numbers is $1$. We saw this in A1.7.
 
-Sometimes $a=b$ isn't possible, for example because $a$ and $b$ have to be different, or because they are integers with an odd sum. Then go back to $(a-b)^2$ and ask how small it can really be.
+Sometimes $a=b$ is not possible, for example because $a$ and $b$ have to be different, or because they are integers with an odd sum. Then go back to $(a-b)^2$ and ask how small it can really be.
 
 ### More than one square
 
@@ -419,9 +419,13 @@ The first is $(a-b)^2\ge0$ again. For the second add $a^2+b^2$ to both sides of 
 
 {{item:p-prod}}
 
-{{item:p-53a}}
+{{item:p-07a}}
 
 {{item:p-18s}}
+
+{{item:p-02c}}
+
+{{item:p-53a}}
 
 {{item:p-18j}}
 
@@ -431,11 +435,7 @@ The first is $(a-b)^2\ge0$ again. For the second add $a^2+b^2$ to both sides of 
 
 {{item:p-18h}}
 
-{{item:p-07a}}
-
 {{item:p-12s}}
-
-{{item:p-02c}}
 
 {{item:p-21c}}
 
@@ -498,13 +498,17 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 
 ### Practice
 
+{{item:p-04c}}
+
 {{item:p-90a}}
 
 {{item:p-57b}}
 
-{{item:p-73a}}
-
 {{item:p-11u}}
+
+{{item:p-12c}}
+
+{{item:p-73a}}
 
 {{item:p-12u}}
 
@@ -513,8 +517,6 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 {{item:p-04u}}
 
 {{item:p-05h}}
-
-{{item:p-04c}}
 
 {{item:p-15l}}
 
@@ -528,20 +530,18 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 
 {{item:p-17v}}
 
+{{item:p-14p}}
+
 {{item:p-65b}}
 
-{{item:p-12c}}
-
-{{item:p-74c}}
-
-{{item:p-14p}}`
+{{item:p-74c}}`
     },
     "A1.8.6": {
       body: String.raw`The line $3x+4y=12$ cuts the plane into two parts. The point $(0,0)$ gives $3\cdot0+4\cdot0=0<12$, and the point $(4,3)$ gives $24>12$. What about the other points? Take a point of the line and go up. Then $x$ stays the same and $y$ grows, so $3x+4y$ becomes greater than $12$. If we go down, it becomes less.
 
 {{fig:half}}
 
-So the inequality $3x+4y<12$ describes exactly one side of the line, a __half-plane__ ({{ref:fig:half}}). To find the right side, test one point that isn't on the line. We draw the line dashed for $<$ and $>$, because its points don't belong to the region. For $\le$ and $\ge$ we draw it solid.
+So the inequality $3x+4y<12$ describes exactly one side of the line, a __half-plane__ ({{ref:fig:half}}). To find the right side, test one point that is not on the line. We draw the line dashed for $<$ and $>$, because its points do not belong to the region. For $\le$ and $\ge$ we draw it solid.
 
 Several inequalities describe the part that belongs to all the half-planes. A corner of this region is the common point of two of the lines. Solve the two equations, and then check that the point satisfies the other inequalities.
 
@@ -549,7 +549,7 @@ Several inequalities describe the part that belongs to all the half-planes. A co
 
 Take the region with $x\ge0$, $y\ge0$, $y\le3$ and $x+y\le4$. Its corners are $(0,0)$, $(4,0)$, $(1,3)$ and $(0,3)$. How large can $2x+3y$ be there?
 
-At the corners the values are $0$, $8$, $11$ and $9$. On the side from $(4,0)$ to $(1,3)$ the midpoint is $(2.5,1.5)$, and its value is $9.5$. This is the average of $8$ and $11$. It can't be greater than both. The same happens on every segment.
+At the corners the values are $0$, $8$, $11$ and $9$. On the side from $(4,0)$ to $(1,3)$ the midpoint is $(2.5,1.5)$, and its value is $9.5$. This is the average of $8$ and $11$. It cannot be greater than both. The same happens on every segment.
 
 :::theorem thm-vert | Extreme values at corners | theorem on corners
 Let a region be a polygon with its inside, described by inequalities of the form $ax+by\le c$. Then a linear expression $px+qy$ takes its greatest and its least value on the region at a corner.
@@ -559,13 +559,13 @@ __Proof.__ Take a segment from $Q$ to $R$, and go the fraction $t$ of the way fr
 $$(1-t)\cdot(\text{value at }Q)+t\cdot(\text{value at }R).$$
 This is a weighted average, so it lies between the values at $Q$ and $R$.
 
-Now let $P$ be any point of the region. Draw a line through $P$. It leaves the region at two points $Q$ and $R$ of the boundary, and the value at $P$ isn't greater than the larger of their values. But $Q$ is on a side of the polygon, so its value isn't greater than the larger of the values at the two corners of this side. The same is true for $R$. So some corner has at least the value of $P$. For the least value the argument is the same. $\square$
+Now let $P$ be any point of the region. Draw a line through $P$. It leaves the region at two points $Q$ and $R$ of the boundary, and the value at $P$ is not greater than the larger of their values. But $Q$ is on a side of the polygon, so its value is not greater than the larger of the values at the two corners of this side. The same is true for $R$. So some corner has at least the value of $P$. For the least value the argument is the same. $\square$
 
 If two neighboring corners have the same greatest value, every point of the side between them has it too.
 
 ### Regions with absolute values
 
-The region $|x|+|y|\le3$ doesn't change when we reflect it in one of the axes, because the signs of $x$ and $y$ have no influence. So it is enough to look at $x\ge0$ and $y\ge0$. There we have $x+y\le3$, a triangle with the area $\frac{3\cdot3}2=\frac92$.
+The region $|x|+|y|\le3$ does not change when we reflect it in one of the axes, because the signs of $x$ and $y$ have no influence. So it is enough to look at $x\ge0$ and $y\ge0$. There we have $x+y\le3$, a triangle with the area $\frac{3\cdot3}2=\frac92$.
 
 {{fig:diamond}}
 
@@ -573,7 +573,7 @@ The whole region is a square that stands on a corner ({{ref:fig:diamond}}). Its 
 
 ### Only integer points
 
-Often $x$ and $y$ count something, and only integers are allowed. Then the region is a set of separate points, and a corner with fractions isn't allowed any more. It seems natural to round the best corner. This can fail in two ways: the rounded point may lie outside the region, or a point farther away may be better. The value at the best corner is still useful. It is a bound that no integer point can pass.
+Often $x$ and $y$ count something, and only integers are allowed. Then the region is a set of separate points, and a corner with fractions is not allowed any more. It seems natural to round the best corner. This can fail in two ways: the rounded point may lie outside the region, or a point farther away may be better. The value at the best corner is still useful. It is a bound that no integer point can pass.
 
 {{item:c-half}}
 
@@ -587,8 +587,6 @@ Often $x$ and $y$ count something, and only integers are allowed. Then the regio
 
 ### Practice
 
-{{item:p-61a}}
-
 {{item:p-66b}}
 
 {{item:p-05u}}
@@ -597,13 +595,15 @@ Often $x$ and $y$ count something, and only integers are allowed. Then the regio
 
 {{item:p-14u}}
 
-{{item:p-05a}}
+{{item:p-24s}}
 
-{{item:p-12l}}
+{{item:p-61a}}
+
+{{item:p-05a}}
 
 {{item:p-12v}}
 
-{{item:p-24s}}
+{{item:p-12l}}
 
 {{item:p-pts}}
 
@@ -630,11 +630,11 @@ Often $x$ and $y$ count something, and only integers are allowed. Then the regio
 - $|x-a|$ is a distance ({{ref:thm-dist}}), and $|a+b|\le|a|+|b|$ ({{ref:thm-tri}}).
 - For a fixed sum the product is largest when the numbers are equal, and for a fixed product the sum is then smallest ({{ref:thm-prod}}).
 - The sum of the distances from $x$ to two points is smallest everywhere between them ({{ref:thm-two}}).
-- On a polygon a linear expression is extreme at a corner ({{ref:thm-vert}}). For integer points a rounded corner isn't always the best.
+- On a polygon a linear expression is extreme at a corner ({{ref:thm-vert}}). For integer points a rounded corner is not always the best.
 
 ### Signals to look for
 
-- An unknown in the denominator of an inequality: don't multiply, bring everything to one side.
+- An unknown in the denominator of an inequality: do not multiply, bring everything to one side.
 - "For all real $x$" with a quadratic: look at the discriminant.
 - $\sqrt{(x-a)^2}$ or $|x-a|$: think of a distance.
 - $|x-a|+|x-b|$: compare with the distance of $a$ and $b$.
@@ -712,7 +712,7 @@ So a limit of $65$ or $70$ is too low. With $75$ it is possible, for example for
     },
     "p-25f": {
       kind: "practice", slug: "2025-fermat-contest-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The integers are $3,4,\dots,13$. These are $13-3+1=11$ numbers, choice (E). The ends $2$ and $14$ don't count.`
+      solution: String.raw`The integers are $3,4,\dots,13$. These are $13-3+1=11$ numbers, choice (E). The ends $2$ and $14$ do not count.`
     },
     "p-18f": {
       kind: "practice", slug: "2018-fermat-contest-4", answer: "B", prompt: "Enter the letter of your choice.",
@@ -736,11 +736,11 @@ So a limit of $65$ or $70$ is too low. With $75$ it is possible, for example for
     },
     "p-74a": {
       kind: "practice", slug: "1974-ahsme-14", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`(A) is true: for $x<0$ the square is positive, so it is greater than $x$. The others fail. For (B) and (C) take $x=-1$: $x^2=1$ is greater than $0$ and than $x$, but $x$ isn't positive. For (D) take $x=2$, and for (E) take $x=-1$. The answer is (A).`
+      solution: String.raw`(A) is true: for $x<0$ the square is positive, so it is greater than $x$. The others fail. For (B) and (C) take $x=-1$: $x^2=1$ is greater than $0$ and than $x$, but $x$ is not positive. For (D) take $x=2$, and for (E) take $x=-1$. The answer is (A).`
     },
     "p-24p": {
       kind: "practice", slug: "2024-pascal-contest-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $x^2<x$ we see that $x$ is positive, because a square isn't negative. So we may divide by $x$. The second statement gives $x<1$, and $\frac x2<x^2$ gives $\frac12<x$. The only choice between $\frac12$ and $1$ is $\frac34$, choice (C).`
+      solution: String.raw`From $x^2<x$ we see that $x$ is positive, because a square is not negative. So we may divide by $x$. The second statement gives $x<1$, and $\frac x2<x^2$ gives $\frac12<x$. The only choice between $\frac12$ and $1$ is $\frac34$, choice (C).`
     },
     "p-17a": {
       kind: "practice", slug: "2017-amc-10b-3", answer: "E", prompt: "Enter the letter of your choice.",
@@ -756,7 +756,7 @@ So a limit of $65$ or $70$ is too low. With $75$ it is possible, for example for
     },
     "p-66a": {
       kind: "practice", slug: "1966-ahsme-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Subtract $x$ in the first inequality: $-y>0$, so $y<0$. Subtract $y$ in the second: $x<0$. Both numbers are negative, choice (D). We don't know which of them is greater.`
+      solution: String.raw`Subtract $x$ in the first inequality: $-y>0$, so $y<0$. Subtract $y$ in the second: $x<0$. Both numbers are negative, choice (D). We do not know which of them is greater.`
     },
     "p-56a": {
       kind: "practice", slug: "1956-ahsme-44", answer: "B", prompt: "Enter the letter of your choice.",
@@ -799,14 +799,14 @@ So a limit of $65$ or $70$ is too low. With $75$ it is possible, for example for
 - (C) For $p=1$, $q=-2$ we have $-\frac qp=2$, and $1>2$ is false.
 - (D) For $p=2$, $q=1$ we have $\frac qp=\frac12$, and $1<\frac12$ is false.
 
-So the answer is (E). In (C) and (D) we would have to divide by $p$, and we don't know its sign.`
+So the answer is (E). In (C) and (D) we would have to divide by $p$, and we do not know its sign.`
     },
     "c-sign": {
       kind: "checkpoint",
       q: String.raw`Compare the solutions of $\dfrac{x-5}{x-2}\le0$ with the solutions of $(x-5)(x-2)\le0$.`,
       choices: [String.raw`They are the same.`, String.raw`The product has one more solution.`, String.raw`The fraction has one more solution.`, String.raw`The product has infinitely many more solutions.`],
       answer: "B",
-      solution: String.raw`A fraction and a product of the same two numbers have the same sign. So between $2$ and $5$ both are negative, and outside both are positive. At $5$ both are $0$. At $2$ the product is $0$, but the fraction isn't defined. The product has the solutions $2\le x\le5$, and the fraction has $2<x\le5$.`
+      solution: String.raw`A fraction and a product of the same two numbers have the same sign. So between $2$ and $5$ both are negative, and outside both are positive. At $5$ both are $0$. At $2$ the product is $0$, but the fraction is not defined. The product has the solutions $2\le x\le5$, and the fraction has $2<x\le5$.`
     },
     "ex-57a": {
       kind: "example", slug: "1957-ahsme-29",
@@ -815,7 +815,7 @@ So the answer is (E). In (C) and (D) we would have to divide by $p$, and we don'
 
 If $x\ne0$, then $x^2$ is positive, and only $x^2-1\ge0$ counts. This is true for $x\le-1$ and for $x\ge1$.
 
-If $x=0$, then the product is $0$, and $0\ge0$ is true. So $0$ is a solution, although all its neighbors aren't. Together this is choice (D).
+If $x=0$, then the product is $0$, and $0\ge0$ is true. So $0$ is a solution, although all its neighbors are not. Together this is choice (D).
 
 If we divide by $x^2$ without thinking, we lose the solution $0$.`
     },
@@ -830,7 +830,7 @@ The marked numbers are $0$, $\frac12$ and $1$.
 |---|---|---|---|---|
 | sign | $-$ | $+$ | $-$ | $+$ |
 
-At $\frac12$ and $1$ the fraction is $0$, so they are solutions. At $0$ it isn't defined. The solutions are $0<x\le\frac12$ and $x\ge1$.
+At $\frac12$ and $1$ the fraction is $0$, so they are solutions. At $0$ it is not defined. The solutions are $0<x\le\frac12$ and $x\ge1$.
 
 Test: for $x=\frac14$ we have $4+\frac12\ge3$, which is true. For $x=\frac34$ we have $\frac43+\frac32=\frac{17}6$, which is less than $3$.`
     },
@@ -885,7 +885,7 @@ In general $x<\frac1x$ means $\frac{(x-1)(x+1)}x<0$, so $x<-1$ or $0<x<1$.`
       kind: "practice", slug: "1958-ahsme-34", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The question compares two linear expressions: $6x+1>7-4x$. This gives $10x>6$ and $x>\frac35$. With the given range we get $\frac35<x\le2$, choice (A).
 
-The question isn't when the fraction is greater than $1$. For $x=2$ the numerator $13$ is greater than the denominator $-1$, but the fraction is negative.`
+The question is not when the fraction is greater than $1$. For $x=2$ the numerator $13$ is greater than the denominator $-1$, but the fraction is negative.`
     },
     "p-disc": {
       kind: "practice", answer: "11", prompt: "Enter a number.",
@@ -899,7 +899,7 @@ The question isn't when the fraction is greater than $1$. For $x=2$ the numerato
     "p-odd": {
       kind: "practice", answer: "9", prompt: "Enter a number.",
       problem: String.raw`How many integers $n$ satisfy $(n+6)^2(n+2)(n-1)^2(n-5)\le0$?`,
-      solution: String.raw`The squares don't change the sign. If neither square is $0$, we need $(n+2)(n-5)\le0$, so $-2\le n\le5$. The number $1$ lies in this range and is a solution as well, because the product is $0$ there. These are $8$ integers. Then $n=-6$ also gives $0$. Altogether there are $9$.`
+      solution: String.raw`The squares do not change the sign. If neither square is $0$, we need $(n+2)(n-5)\le0$, so $-2\le n\le5$. The number $1$ lies in this range and is a solution as well, because the product is $0$ there. These are $8$ integers. Then $n=-6$ also gives $0$. Altogether there are $9$.`
     },
     "p-67b": {
       kind: "practice", slug: "1967-ahsme-18", answer: "B", prompt: "Enter the letter of your choice.",
@@ -947,7 +947,7 @@ The question is about points on the number line: the distance from $x$ to $-2$ i
     "ex-17a": {
       kind: "example", slug: "2017-amc-8-21",
       title: "Only the signs matter",
-      solution: String.raw`Each fraction $\frac a{|a|}$ is $1$ or $-1$ and tells the sign. The sum $a+b+c$ is $0$, so the three numbers can't all have the same sign.
+      solution: String.raw`Each fraction $\frac a{|a|}$ is $1$ or $-1$ and tells the sign. The sum $a+b+c$ is $0$, so the three numbers cannot all have the same sign.
 
 - One number is negative: the first three fractions have the sum $1+1-1=1$. The product $abc$ is negative, so the last fraction is $-1$. The total is $0$.
 - Two numbers are negative: the first three have the sum $1-1-1=-1$. The product is positive, so the last fraction is $1$. The total is $0$.
@@ -963,7 +963,7 @@ If $x\le30$, the inner part is $60-2x$, and the equation is $x=|4x-60|$. Then $x
 
 If $x>30$, the inner part is $2x-60$. Then $2x-(2x-60)=60$, and the equation is $x=60$. This is greater than $30$.
 
-The right side of the original equation is an absolute value, so $x$ can't be negative. Our solutions are all positive. The sum is $12+20+60=92$, choice (C).`
+The right side of the original equation is an absolute value, so $x$ cannot be negative. Our solutions are all positive. The sum is $12+20+60=92$, choice (C).`
     },
     "ex-88a": {
       kind: "example", slug: "1988-ahsme-17",
@@ -1052,7 +1052,7 @@ Its solution is $x=\frac{32}5$, $y=-\frac{14}5$, and the signs fit. So $x+y=\fra
     },
     "p-00h": {
       kind: "practice", slug: "2000-hmmt-february-algebra-1", answer: "2", prompt: "Enter a number.",
-      solution: String.raw`The first condition is $|x|<2$, so $x$ is $-1$, $0$ or $1$. The second one asks for a distance greater than $2$ from $3$. The numbers $-1$ and $0$ have the distances $4$ and $3$, but $1$ has the distance $2$, which isn't enough. So there are $2$ integers.`
+      solution: String.raw`The first condition is $|x|<2$, so $x$ is $-1$, $0$ or $1$. The second one asks for a distance greater than $2$ from $3$. The numbers $-1$ and $0$ have the distances $4$ and $3$, but $1$ has the distance $2$, which is not enough. So there are $2$ integers.`
     },
     "p-21f": {
       kind: "practice", slug: "2021-fall-amc-10b-4", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1084,7 +1084,7 @@ The sum is $\frac1{2017}-1=-\frac{2016}{2017}$.`
     "c-sq": {
       kind: "checkpoint",
       q: String.raw`For every real $x$ the inequality $x^2+4x+9\ge3$ is true. What does this say about the least value of $x^2+4x+9$?`,
-      choices: [String.raw`The least value is $3$.`, String.raw`The least value isn't $3$, it is a larger number.`, String.raw`The least value is smaller than $3$.`, String.raw`There is no least value.`],
+      choices: [String.raw`The least value is $3$.`, String.raw`The least value is not $3$, it is a larger number.`, String.raw`The least value is smaller than $3$.`, String.raw`There is no least value.`],
       answer: "B",
       solution: String.raw`$x^2+4x+9=(x+2)^2+5$. So the least value is $5$, reached for $x=-2$. The bound $3$ is true, but no $x$ reaches it. A true bound is not yet a least value.`
     },
@@ -1096,20 +1096,20 @@ The sum is $\frac1{2017}-1=-\frac{2016}{2017}$.`
 
 For real numbers $(a-b)^2$ can be $0$. Then $a=b=\frac{21}2$, and the product is $\frac{441}4=110.25$.
 
-For integers this isn't possible. If $a-b$ were even, then $a+b=(a-b)+2b$ would be even, too. But $21$ is odd. So $a-b$ is odd and $(a-b)^2\ge1$. This gives $4ab\le440$ and $ab\le110$. The pair $10,11$ reaches it. The largest product is $110$.
+For integers this is not possible. If $a-b$ were even, then $a+b=(a-b)+2b$ would be even, too. But $21$ is odd. So $a-b$ is odd and $(a-b)^2\ge1$. This gives $4ab\le440$ and $ab\le110$. The pair $10,11$ reaches it. The largest product is $110$.
 
-The first bound, $110.25$, is also true for integers. But it isn't reached, so we had to repair it.`
+The first bound, $110.25$, is also true for integers. But it is not reached, so we had to repair it.`
     },
     "ex-04c": {
       kind: "example", slug: "2004-columbus-state-tournament-48",
       title: "Two vertices outside the allowed range",
-      solution: String.raw`The two unknowns don't influence each other, so we look at them one by one:
+      solution: String.raw`The two unknowns do not influence each other, so we look at them one by one:
 $$x^2-4x=(x-2)^2-4,\qquad y^2+6y=(y+3)^2-9.$$
 Without restrictions we would take $x=2$ and $y=-3$, but neither is allowed. The nearest allowed numbers are $x=1$ and $y=0$. They give $1-4=-3$ and $0$. So the least value is $-3$, choice (C).`
     },
     "ex-21a": {
       kind: "example", slug: "2021-spring-amc-10a-9",
-      title: "Two squares that can't both be zero",
+      title: "Two squares that cannot both be zero",
       solution: String.raw`Both squares would be $0$ if $xy=1$ and $x+y=0$. But then $y=-x$ and $-x^2=1$, which is impossible for real numbers. So the least value is greater than $0$, and we need another form. Multiply out:
 $$\begin{aligned}(xy-1)^2+(x+y)^2&=x^2y^2+1+x^2+y^2\\&\ge1.\end{aligned}$$
 The terms $-2xy$ and $+2xy$ cancel. Now the bound is reached for $x=y=0$. The least value is $1$, choice (D).`
@@ -1138,12 +1138,12 @@ This is $(T-10)(T-38)\le0$, so $10\le T\le38$. Both ends are reached with $B=M$:
     "p-rest": {
       kind: "practice", answer: "3", prompt: "Enter a number.",
       problem: String.raw`What is the least value of $x^2-6x+11$ for $-1\le x\le2$?`,
-      solution: String.raw`$x^2-6x+11=(x-3)^2+2$. The vertex $3$ isn't allowed. The nearest allowed number is $2$, and it gives $1+2=3$.`
+      solution: String.raw`$x^2-6x+11=(x-3)^2+2$. The vertex $3$ is not allowed. The nearest allowed number is $2$, and it gives $1+2=3$.`
     },
     "p-prod": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
       problem: String.raw`Two different positive integers have the product $36$. What is the smallest possible value of their sum?`,
-      solution: String.raw`For a fixed product the sum is small when the numbers are close together, because $(a+b)^2=144+(a-b)^2$. Equal numbers $6,6$ aren't allowed. The next pair is $4\cdot9$ with the sum $13$. The other pairs $3\cdot12$, $2\cdot18$ and $1\cdot36$ have larger sums.`
+      solution: String.raw`For a fixed product the sum is small when the numbers are close together, because $(a+b)^2=144+(a-b)^2$. Equal numbers $6,6$ are not allowed. The next pair is $4\cdot9$ with the sum $13$. The other pairs $3\cdot12$, $2\cdot18$ and $1\cdot36$ have larger sums.`
     },
     "p-53a": {
       kind: "practice", slug: "1953-ahsme-45", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1151,7 +1151,7 @@ This is $(T-10)(T-38)\le0$, so $10\le T\le38$. Both ends are reached with $B=M$:
     },
     "p-18s": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the two equal sides have the length $x$ feet. The side opposite the house has $100-2x$ feet, and the area is $x(100-2x)=2\cdot x(50-x)$. The numbers $x$ and $50-x$ have the fixed sum $50$, so $x=25$ is the best. The other side is $50$ feet, choice (D). The best rectangle isn't a square here, because the house replaces one side.`
+      solution: String.raw`Let the two equal sides have the length $x$ feet. The side opposite the house has $100-2x$ feet, and the area is $x(100-2x)=2\cdot x(50-x)$. The numbers $x$ and $50-x$ have the fixed sum $50$, so $x=25$ is the best. The other side is $50$ feet, choice (D). The best rectangle is not a square here, because the house replaces one side.`
     },
     "p-18j": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-30", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1246,7 +1246,7 @@ The left part gives $S\ge1$, and the right part gives $S\le7$. Both are reached:
 
 Both conditions hold for $1\le x\le2$. The end $1$ comes from the second condition, and the first one admits it because $-2<1\le2$. The end $2$ comes from the first condition, and the second one admits it. So the integers are $1$ and $2$.
 
-At least one condition holds for $-2<x<4$. The number $-2$ isn't a solution: the first condition excludes it, and the second one doesn't help. The same is true for $4$. But all numbers between them are covered. The integers are $-1,0,1,2,3$.`
+At least one condition holds for $-2<x<4$. The number $-2$ is not a solution: the first condition excludes it, and the second one does not help. The same is true for $4$. But all numbers between them are covered. The integers are $-1,0,1,2,3$.`
     },
     "ex-64a": {
       kind: "example", slug: "1964-ahsme-27",
@@ -1287,7 +1287,7 @@ The sum has $1010$ odd numbers. Put the first and the last together, the second 
     },
     "p-57b": {
       kind: "practice", slug: "1957-ahsme-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-2x+1=(x-1)^2$ and $x^2+2x+1=(x+1)^2$. The root of a square is an absolute value, so $y=|x-1|+|x+1|$, choice (D). For large $x$ this is $2x$, but between $-1$ and $1$ it is $2$. So (A) isn't right for all $x$.`
+      solution: String.raw`$x^2-2x+1=(x-1)^2$ and $x^2+2x+1=(x+1)^2$. The root of a square is an absolute value, so $y=|x-1|+|x+1|$, choice (D). For large $x$ this is $2x$, but between $-1$ and $1$ it is $2$. So (A) is not right for all $x$.`
     },
     "p-73a": {
       kind: "practice", slug: "1973-ahsme-22", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1313,7 +1313,7 @@ The sum has $1010$ odd numbers. Put the first and the last together, the second 
       kind: "practice", slug: "2005-hmmt-february-algebra-1", answer: "2", prompt: "Enter a number.",
       solution: String.raw`The breakpoints are $1$, $2$ and $3$.
 
-- $x<1$: $1-x=5-2x$ gives $x=4$, which doesn't fit.
+- $x<1$: $1-x=5-2x$ gives $x=4$, which does not fit.
 - $1\le x\le2$: $x-1=5-2x$ gives $x=2$.
 - $2\le x\le3$: $x-1=1$ gives $x=2$ again.
 - $x>3$: $x-1=2x-5$ gives $x=4$.
@@ -1376,16 +1376,16 @@ The smallest sum uses $d=1,2,\dots,12$: $9\cdot40+42+44+48=494$.`
     "c-half": {
       kind: "checkpoint",
       q: String.raw`The region is described by $x>0$, $y>0$ and $x+y<5$. Does $x+y$ have a greatest value on it?`,
-      choices: [String.raw`Yes, $5$.`, String.raw`No. The values come as near to $5$ as we like but never reach it.`, String.raw`Yes, $4$.`, String.raw`No, because the region isn't bounded.`],
+      choices: [String.raw`Yes, $5$.`, String.raw`No. The values come as near to $5$ as we like but never reach it.`, String.raw`Yes, $4$.`, String.raw`No, because the region is not bounded.`],
       answer: "B",
-      solution: String.raw`Every value is less than $5$. And no value is the greatest: if $x+y=5-d$ with $d>0$, then the point $\left(x+\frac d2,y\right)$ is in the region and has a greater value. So $5$ is a bound that isn't reached. The {{ref:thm-vert}} needs $\le$, so that the sides and the corners belong to the region. For integers $x$ and $y$ the greatest value would be $4$.`
+      solution: String.raw`Every value is less than $5$. And no value is the greatest: if $x+y=5-d$ with $d>0$, then the point $\left(x+\frac d2,y\right)$ is in the region and has a greater value. So $5$ is a bound that is not reached. The {{ref:thm-vert}} needs $\le$, so that the sides and the corners belong to the region. For integers $x$ and $y$ the greatest value would be $4$.`
     },
     "ex-07c": {
       kind: "example", slug: "2007-columbus-state-tournament-7",
       title: "Calculate the corners",
       solution: String.raw`{{fig:poly}}
 
-{{ref:fig:poly}} shows the region. Three of its corners lie on the axes. The line $2x+y=10$ meets the $x$-axis at $(5,0)$, and $6x+5y=40$ meets the $y$-axis at $(0,8)$. The points $\left(\frac{20}3,0\right)$ and $(0,10)$ aren't corners, because they don't satisfy the other condition.
+{{ref:fig:poly}} shows the region. Three of its corners lie on the axes. The line $2x+y=10$ meets the $x$-axis at $(5,0)$, and $6x+5y=40$ meets the $y$-axis at $(0,8)$. The points $\left(\frac{20}3,0\right)$ and $(0,10)$ are not corners, because they do not satisfy the other condition.
 
 For the last corner solve both equations. With $y=10-2x$ we get $6x+50-10x=40$, so $x=2.5$ and $y=5$.
 
@@ -1414,7 +1414,7 @@ Now $x$ and $y$ are integers. Next to the best corner, $(5,2)$, $(5,1)$, $(4,2)$
 | largest $x$ | $6$ | $5$ | $3$ | $2$ | $0$ |
 | income | $300$ | $330$ | $310$ | $340$ | $320$ |
 
-The best is $340$ dollars, with $2$ tonnes of wheat flour and $3$ tonnes of spelt flour. This point isn't next to the best corner, so rounding doesn't find it.`
+The best is $340$ dollars, with $2$ tonnes of wheat flour and $3$ tonnes of spelt flour. This point is not next to the best corner, so rounding does not find it.`
     },
     "ex-08a": {
       kind: "example", slug: "2008-amc-12a-14",
@@ -1455,7 +1455,7 @@ Between two neighboring corners no term changes its sign, so the boundary is str
     },
     "p-14u": {
       kind: "practice", slug: "2014-umd-hsmc-part-i-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The region is $|u|+|v|\le10$, moved to the center $(3,6)$. Moving doesn't change the area. The four triangles have the legs $10$ and $10$, so the area is $4\cdot50=200$, choice (D).`
+      solution: String.raw`The region is $|u|+|v|\le10$, moved to the center $(3,6)$. Moving does not change the area. The four triangles have the legs $10$ and $10$, so the area is $4\cdot50=200$, choice (D).`
     },
     "p-05a": {
       kind: "practice", slug: "2005-amc-12b-7", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1506,7 +1506,7 @@ For $b=1.5$ both conditions must be equalities, so $p=3.5$, choice (A). It is th
 | largest $x$ | $6$ | $5$ | $3$ | $1$ |
 | $3x+7y$ | $18$ | $22$ | $23$ | $24$ |
 
-For $y\ge4$ we would have $5y\ge20>17$. The greatest value is $24$. For real numbers the best corner is $\left(\frac{13}3,\frac53\right)$ with the value $\frac{74}3$, and the best integer point isn't next to it.`
+For $y\ge4$ we would have $5y\ge20>17$. The greatest value is $24$. For real numbers the best corner is $\left(\frac{13}3,\frac53\right)$ with the value $\frac{74}3$, and the best integer point is not next to it.`
     },
     "p-09c": {
       kind: "practice", slug: "2009-cayley-contest-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1514,7 +1514,7 @@ For $y\ge4$ we would have $5y\ge20>17$. The greatest value is $24$. For real num
     },
     "p-23f": {
       kind: "practice", slug: "2023-fermat-contest-7", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For the juice, $3j\ge17$ gives $j\ge5.67$, so he needs $6$ packs. For the apples, $5a\ge17$ gives $a\ge3.4$, so he needs $4$ bags. The two conditions don't influence each other. The cost is $6\cdot2+4\cdot4=28$ dollars, choice (B).`
+      solution: String.raw`For the juice, $3j\ge17$ gives $j\ge5.67$, so he needs $6$ packs. For the apples, $5a\ge17$ gives $a\ge3.4$, so he needs $4$ bags. The two conditions do not influence each other. The cost is $6\cdot2+4\cdot4=28$ dollars, choice (B).`
     },
     "p-18a": {
       kind: "practice", slug: "2018-amc-12a-2", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1579,11 +1579,11 @@ The set is $\{-4,0,4\}$, choice (B).`
     },
     "r-85a": {
       kind: "practice", slug: "1985-ahsme-8", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The solutions are $-\frac ba$ and $-\frac{b'}{a'}$. The condition is $-\frac ba<-\frac{b'}{a'}$. Multiply by $-1$ and turn the sign round: $\frac ba>\frac{b'}{a'}$. This is choice (E). We can't clear the denominators, because we don't know the signs of $a$ and $a'$. So (A) and (B) aren't right in all cases.`
+      solution: String.raw`The solutions are $-\frac ba$ and $-\frac{b'}{a'}$. The condition is $-\frac ba<-\frac{b'}{a'}$. Multiply by $-1$ and turn the sign round: $\frac ba>\frac{b'}{a'}$. This is choice (E). We cannot clear the denominators, because we do not know the signs of $a$ and $a'$. So (A) and (B) are not right in all cases.`
     },
     "r-97b": {
       kind: "practice", slug: "1997-ahsme-7", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All seven can't be larger than $13$, because their sum would be positive. Six are possible: take six times the number $14$ and the seventh number $-85$. The sum is $84-85=-1$. The answer is $6$, choice (D).`
+      solution: String.raw`All seven cannot be larger than $13$, because their sum would be positive. Six are possible: take six times the number $14$ and the seventh number $-85$. The sum is $84-85=-1$. The answer is $6$, choice (D).`
     },
     "r-24a": {
       kind: "practice", slug: "2024-amc-10b-5", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1625,7 +1625,7 @@ This gives $6n>250$ and $n>41.6\ldots$, so $n=42$, choice (C).`
       kind: "practice", slug: "1984-ahsme-20", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The equation means $x-|2x+1|=3$ or $x-|2x+1|=-3$.
 
-First case: $|2x+1|=x-3$. The right side must not be negative, so $x\ge3$. Then $2x+1=x-3$ gives $x=-4$, which doesn't fit. No solution.
+First case: $|2x+1|=x-3$. The right side must not be negative, so $x\ge3$. Then $2x+1=x-3$ gives $x=-4$, which does not fit. No solution.
 
 Second case: $|2x+1|=x+3$. Now $2x+1=x+3$ gives $x=2$, and $-(2x+1)=x+3$ gives $x=-\frac43$. In both cases $x+3$ is positive, so both are solutions.
 
@@ -1662,7 +1662,7 @@ None of them always holds, choice (A).`
 
 Let Elgin have $e$ dollars, and let $A-B=19$ and $D-E=4$. Then $D=e+4$, $C=D-5=e-1$, $B=C-7=e-8$ and $A=B+19=e+11$. The sum is $5e+6=56$, so $e=10$.
 
-With the opposite signs the sum would be $5e-6=56$, and $e$ wouldn't be an integer. So Elgin had $10$ dollars, choice (E).`
+With the opposite signs the sum would be $5e-6=56$, and $e$ would not be an integer. So Elgin had $10$ dollars, choice (E).`
     },
     "ch-87a": {
       kind: "practice", slug: "1987-ahsme-17", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1675,7 +1675,7 @@ Now $a-d=b-c$ from the equation, so also $b>c$. The last inequality and $c\ge0$ 
     },
     "ch-19h": {
       kind: "practice", slug: "2019-hmmt-november-general-5", answer: "7/2", prompt: "Enter a fraction.",
-      hints: [String.raw`The expression doesn't change if all three numbers are multiplied by the same number. Which value can you choose for $a$?`, String.raw`With $a=1$ the number $b$ lies between $1$ and $c$. What is the sign of $(b-1)(b-c)$?`],
+      hints: [String.raw`The expression does not change if all three numbers are multiplied by the same number. Which value can you choose for $a$?`, String.raw`With $a=1$ the number $b$ lies between $1$ and $c$. What is the sign of $(b-1)(b-c)$?`],
       solution: String.raw`If we divide $a$, $b$ and $c$ by $a$, nothing changes. So let $a=1$ and $1\le b\le c\le2$. The expression is
 $$b+\frac cb+\frac1c.$$
 
@@ -1694,7 +1694,7 @@ We want a small $r$. Since $r\ge3b$, we need a small $b$.
 
 From the first condition $w\le2b$. So $55\le w+b\le3b$ and $b\ge18\frac13$. The number of chips is an integer, so $b\ge19$ and $r\ge57$.
 
-It is possible: $b=19$, $w=36$, $r=57$ satisfy $19\ge18$, $19\le19$ and $55\ge55$. The minimum is $57$, choice (E). Without the step to integers we would get $55$, which isn't possible.`
+It is possible: $b=19$, $w=36$, $r=57$ satisfy $19\ge18$, $19\le19$ and $55\ge55$. The minimum is $57$, choice (E). Without the step to integers we would get $55$, which is not possible.`
     },
     "ch-25b": {
       kind: "practice", slug: "2025-amc-10b-9", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1753,5 +1753,5 @@ In the last two conditions, for $k=2021$ and $k=2022$, both terms are negative. 
     }
   },
   review: { title: "Review Problems", items: ["r-96a", "r-72a", "r-15m", "r-76a", "r-00u", "r-77a", "r-85a", "r-97b", "r-24a", "r-20c", "r-09a", "r-01j", "r-63a", "r-10b", "r-84a", "r-13l", "r-24f", "r-75a", "r-97c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-87a", "ch-19h", "ch-71b", "ch-25b", "ch-88b", "ch-24h", "ch-22h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-87a", "ch-24h", "ch-71b", "ch-88b", "ch-22h"] }
 };

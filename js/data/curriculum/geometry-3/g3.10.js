@@ -285,7 +285,7 @@ Each side moves inward by $r$, and the possible centers form a smaller polygon, 
 
 ### A bound from weights
 
-:::theorem weights | Bounds from cancelling normals | weight bound
+:::theorem weights | Bounds from canceling normals | weight bound
 Let $K$ be the convex polygon $n_i\cdot X\le c_i$ with outward unit normals $n_i$, and let $\lambda_i\ge0$, not all $0$, satisfy $\sum_i\lambda_in_i=0$. Every disk inside $K$ has radius
 $$r\le\frac{\sum_i\lambda_ic_i}{\sum_i\lambda_i}.$$
 Equality holds for a disk exactly when its center satisfies $n_i\cdot X+r=c_i$ for every $i$ with $\lambda_i>0$.
@@ -769,6 +769,7 @@ Both bounds are attained. The three vertices of an equilateral triangle with $20
     "p-ahsme72": {
       kind: "practice",
       slug: "1972-ahsme-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`A disk contains a polygon exactly when it contains its vertices, so only the eight corners matter. Put the bottom squares on $[0,2]\times[0,1]$ and the top square on $\left[\tfrac12,\tfrac32\right]\times[1,2]$. By symmetry try a center $(1,k)$ equidistant from the bottom corners $(0,0)$, $(2,0)$ and the top corners $\left(\tfrac12,2\right)$, $\left(\tfrac32,2\right)$:
 $$1+k^2=\tfrac14+(2-k)^2,\qquad k=\tfrac{13}{16}.$$
@@ -854,7 +855,7 @@ For every $b$, the largest radius is the smaller of $2$ and $\dfrac{10-b}{2+\sqr
 $$XE^2=(2-x)^2+(2-y)^2\le2(2-r)^2.$$
 So $1+r\le\sqrt2\,(2-r)$, which gives $r\le\dfrac{2\sqrt2-1}{1+\sqrt2}=5-3\sqrt2$. The disk with center $(r,r)$ and $r=5-3\sqrt2$ touches the two sides at $N$ and the quarter circle, since $(2-r)\sqrt2=1+r$, so the bound is attained. The answer is $\boxed{5-3\sqrt2}$ ({{ref:fig:hmmt98}}).
 
-The cut-out is a circle, not a side, so the bound came from the distance to $E$ rather than from cancelling normals. The active constraints are still what gave it: the two sides at $N$ and the quarter circle.
+The cut-out is a circle, not a side, so the bound came from the distance to $E$ rather than from canceling normals. The active constraints are still what gave it: the two sides at $N$ and the quarter circle.
 
 {{fig:hmmt98}}`
     },
@@ -1010,6 +1011,7 @@ The problem asserts that a maximal triangle exists. The height bounds show it mu
     "p-umd06": {
       kind: "practice",
       slug: "2006-umd-hsmc-part-i-23",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The area is $\tfrac12ab\sin C\le\tfrac12ab\le\tfrac12\cdot1\cdot2=1$. This product bound is sharp only if all three equalities hold at once: $a=1$, $b=2$ and a right angle between them. Then $c=\sqrt5\approx2.24$, which satisfies $2\le c\le3$, so the triangle is admissible ({{ref:fig:umd06}}). The answer is $1$, choice $\boxed{\text{(A)}}$.
 
@@ -1183,6 +1185,7 @@ and the least value is $\boxed{\sqrt7}$.
     "r-amc23": {
       kind: "practice",
       slug: "2023-amc-12b-11",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Let the short base be $b$ and the long one $2b$. Each leg of length $1$ spans a horizontal distance $\tfrac b2$, so the height is $h=\sqrt{1-\tfrac{b^2}4}$ and the area is $\tfrac{3b}2h$ ({{ref:fig:amc23}}). Then
 $$\text{area}^2=\frac{9b^2}4\left(1-\frac{b^2}4\right)=9u(1-u),\qquad u=\frac{b^2}4,$$
@@ -1193,6 +1196,7 @@ and $u(1-u)\le\tfrac14$ by AM-GM, with equality at $u=\tfrac12$, that is $b=\sqr
     "r-ahsme50": {
       kind: "practice",
       slug: "1950-ahsme-9",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Put the half-disk in the rectangle $-r\le x\le r$, $0\le y\le r$. A triangle in the half-disk lies in the rectangle, and by {{ref:corners}} a triangle in a rectangle has area at most that of a triangle on three of its corners, which is half the rectangle, $r^2$. The triangle with vertices $(-r,0)$, $(r,0)$, $(0,r)$ lies in the half-disk and has area $r^2$ ({{ref:fig:ahsme50}}). The answer is choice $\boxed{\text{(A)}}$.
 
@@ -1209,6 +1213,7 @@ and $u(1-u)\le\tfrac14$ by AM-GM, with equality at $u=\tfrac12$, that is $b=\sqr
     "r-ahsme95": {
       kind: "practice",
       slug: "1995-ahsme-18",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`By the law of sines in triangle $OAB$,
 $$OB=\frac{AB\sin\angle OAB}{\sin30^\circ}=2\sin\angle OAB\le2.$$

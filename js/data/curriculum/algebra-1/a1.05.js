@@ -41,9 +41,9 @@ So $x=2$ or $x=3$. Both are solutions.
 
 ### Zero on one side
 
-This works only with $0$. From $(x-2)(x-3)=2$ we can't conclude anything about the factors, because $2$ is a product in very many ways. First bring everything to one side: $x^2-5x+4=0$, so $(x-1)(x-4)=0$, and $x=1$ or $x=4$.
+This works only with $0$. From $(x-2)(x-3)=2$ we cannot conclude anything about the factors, because $2$ is a product in very many ways. First bring everything to one side: $x^2-5x+4=0$, so $(x-1)(x-4)=0$, and $x=1$ or $x=4$.
 
-Don't divide by an expression with $x$. In $x^2=5x$ division by $x$ leaves only $x=5$. Bring $5x$ to the left and factor: $x(x-5)=0$. There is a second solution, $x=0$.
+Do not divide by an expression with $x$. In $x^2=5x$ division by $x$ leaves only $x=5$. Bring $5x$ to the left and factor: $x(x-5)=0$. There is a second solution, $x=0$.
 
 ### When the first coefficient is not 1
 
@@ -51,11 +51,11 @@ To factor $3x^2-10x+8$, look for two numbers with the product $3\cdot8=24$ and t
 $$\begin{aligned}3x^2-4x-6x+8&=x(3x-4)-2(3x-4)\\&=(x-2)(3x-4).\end{aligned}$$
 Why does it work? In $(px+q)(rx+s)$ the two middle terms are $psx$ and $qrx$. Their coefficients have the product $pr\cdot qs$, and this is the first coefficient times the last one.
 
-If you don't find integers after a short search, stop. Perhaps there are none, and the next section has a method that always works.
+If you do not find integers after a short search, stop. Perhaps there are none, and the next section has a method that always works.
 
 ### Quadratics in disguise
 
-The equation $A^2=B^2$ means $(A-B)(A+B)=0$. So $A=B$ or $A=-B$. We don't expand anything.
+The equation $A^2=B^2$ means $(A-B)(A+B)=0$. So $A=B$ or $A=-B$. We do not expand anything.
 
 In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5t+4=0$, and $t=1$ or $t=4$. At the end go back to $x$: $x=\pm1$ or $x=\pm2$. In this last step solutions can be lost or won. A value of $t$ may give two values of $x$, or one, or none.
 
@@ -73,8 +73,6 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 ### Practice
 
-{{item:p-14s}}
-
 {{item:p-17f}}
 
 {{item:p-05f}}
@@ -87,17 +85,25 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 {{item:p-03c}}
 
-{{item:p-64r}}
-
 {{item:p-17m}}
 
 {{item:p-24f}}
 
-{{item:p-78o}}
+{{item:p-02c}}
+
+{{item:p-14s}}
 
 {{item:p-11c}}
 
-{{item:p-02c}}
+{{item:p-08c}}
+
+{{item:p-22m}}
+
+{{item:p-99f}}
+
+{{item:p-64r}}
+
+{{item:p-78o}}
 
 {{item:p-19c}}
 
@@ -111,17 +117,11 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 {{item:p-26l}}
 
-{{item:p-06l}}
-
 {{item:p-19u}}
 
-{{item:p-82e}}
+{{item:p-06l}}
 
-{{item:p-08c}}
-
-{{item:p-22m}}
-
-{{item:p-99f}}`
+{{item:p-82e}}`
     },
     "A1.5.2": {
       body: String.raw`Solve $x^2+6x=7$ without factoring. {{ref:fig:square}} shows the left side as an area.
@@ -152,7 +152,7 @@ Let $a\ne0$ and $b^2-4ac\ge0$. The real solutions of $ax^2+bx+c=0$ are
 $$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}.$$
 :::
 
-The root of $4a^2$ is $2|a|$ and not always $2a$. This doesn't matter here, because both signs are taken anyway.
+The root of $4a^2$ is $2|a|$ and not always $2a$. This does not matter here, because both signs are taken anyway.
 
 Which method is best? Factor if you see the factors. Complete the square if $a=1$ and $b$ is even. Use the formula for the rest.
 
@@ -180,11 +180,23 @@ A sum of squares is $0$ only if every square is $0$. So a single equation can de
 
 ### Practice
 
+{{item:p-16c}}
+
 {{item:p-11m}}
+
+{{item:p-17n}}
+
+{{item:p-16f}}
 
 {{item:p-97a}}
 
-{{item:p-16c}}
+{{item:p-10u}}
+
+{{item:p-13n}}
+
+{{item:p-21q}}
+
+{{item:p-18c}}
 
 {{item:p-70a}}
 
@@ -194,33 +206,21 @@ A sum of squares is $0$ only if every square is $0$. So a single equation can de
 
 {{item:p-12u}}
 
-{{item:p-55e}}
-
 {{item:p-64a}}
 
-{{item:p-50l}}
+{{item:p-09p}}
+
+{{item:p-55e}}
 
 {{item:p-14l}}
 
 {{item:p-11u}}
 
-{{item:p-10u}}
-
-{{item:p-17n}}
-
-{{item:p-13n}}
-
-{{item:p-09p}}
+{{item:p-50l}}
 
 {{item:p-67d}}
 
 {{item:p-64d}}
-
-{{item:p-21q}}
-
-{{item:p-18c}}
-
-{{item:p-16f}}
 
 {{item:pf-rect}}`
     },
@@ -253,7 +253,7 @@ Look at $ax^2-4x+1=0$. Here $D=16-4a$. So there are two solutions for $a<4$? Not
 
 ### Lines and parabolas
 
-A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So the number of common points is the number of solutions of $x^2-4x-k=0$. We don't need a picture for this. The graphs themselves come in the next chapter.
+A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So the number of common points is the number of solutions of $x^2-4x-k=0$. We do not need a picture for this. The graphs themselves come in the next chapter.
 
 {{item:c-disc}}
 
@@ -269,21 +269,41 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 ### Practice
 
-{{item:p-13g}}
-
-{{item:p-55d}}
-
 {{item:p-15f}}
 
-{{item:p-11p}}
+{{item:p-17b}}
 
-{{item:p-54k}}
+{{item:p-16k}}
 
-{{item:p-64p}}
+{{item:p-10c}}
+
+{{item:p-03f}}
+
+{{item:p-13g}}
 
 {{item:p-09u}}
 
+{{item:p-98u}}
+
+{{item:p-22u}}
+
+{{item:p-15c}}
+
+{{item:p-16r}}
+
+{{item:p-55d}}
+
+{{item:p-11p}}
+
+{{item:p-64p}}
+
 {{item:p-16u}}
+
+{{item:p-05u}}
+
+{{item:p-03l}}
+
+{{item:p-54k}}
 
 {{item:p-58k}}
 
@@ -291,23 +311,11 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 {{item:p-56e}}
 
-{{item:p-17b}}
-
 {{item:p-02u}}
 
 {{item:p-51d}}
 
-{{item:p-16k}}
-
-{{item:p-10c}}
-
-{{item:p-98u}}
-
-{{item:p-05u}}
-
 {{item:p-63k}}
-
-{{item:p-22u}}
 
 {{item:p-10m}}
 
@@ -317,12 +325,6 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 {{item:p-18s}}
 
-{{item:p-15c}}
-
-{{item:p-16r}}
-
-{{item:p-03l}}
-
 {{item:p-00u}}
 
 {{item:p-03u}}
@@ -330,8 +332,6 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 {{item:p-13s}}
 
 {{item:p-20p}}
-
-{{item:p-03f}}
 
 {{item:p-50f}}
 
@@ -352,16 +352,16 @@ The product is $\frac{b^2-D}{4a^2}=\frac{4ac}{4a^2}=\frac ca$. For the converse,
 
 It follows that $ax^2+bx+c=a(x-r)(x-s)$ for all $x$. Compare the coefficients.
 
-Mind the signs. The sum is __minus__ $\frac ba$, and the product has no minus sign. And if $a\ne1$, don't forget to divide.
+Mind the signs. The sum is __minus__ $\frac ba$, and the product has no minus sign. And if $a\ne1$, do not forget to divide.
 
 ### Calculating without the roots
 
-For $x^2-4x+1=0$ the roots are $2\pm\sqrt3$. What is the sum of their squares? We don't have to square them:
+For $x^2-4x+1=0$ the roots are $2\pm\sqrt3$. What is the sum of their squares? We do not have to square them:
 $$r^2+s^2=(r+s)^2-2rs=16-2=14.$$
 
 ### Counting
 
-Vieta counts a double root twice. The equation $x^2-6x+9=0$ has the only solution $3$, but the sum is $3+3=6$. If a problem asks for the sum of all __different__ solutions, look at $D$ first. Also check that the roots are real if this matters. The formulas alone don't tell you. We come back to this in A1.5.7.
+Vieta counts a double root twice. The equation $x^2-6x+9=0$ has the only solution $3$, but the sum is $3+3=6$. If a problem asks for the sum of all __different__ solutions, look at $D$ first. Also check that the roots are real if this matters. The formulas alone do not tell you. We come back to this in A1.5.7.
 
 ### Integer roots
 
@@ -383,9 +383,25 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-14c}}
 
-{{item:p-50s}}
+{{item:p-25b}}
+
+{{item:p-06c}}
+
+{{item:p-17w}}
 
 {{item:p-57h}}
+
+{{item:p-22b}}
+
+{{item:p-04u}}
+
+{{item:p-60k}}
+
+{{item:p-63p}}
+
+{{item:p-14r}}
+
+{{item:p-50s}}
 
 {{item:p-55r}}
 
@@ -397,27 +413,15 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-55s}}
 
-{{item:p-04u}}
-
-{{item:p-25b}}
-
 {{item:p-24s}}
 
-{{item:p-22b}}
+{{item:p-69n}}
 
-{{item:p-06c}}
+{{item:p-19s}}
 
-{{item:p-17w}}
+{{item:p-14g}}
 
 {{item:p-68m}}
-
-{{item:p-60k}}
-
-{{item:p-63p}}
-
-{{item:p-14r}}
-
-{{item:p-69n}}
 
 {{item:p-17u}}
 
@@ -425,22 +429,18 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-52m}}
 
-{{item:p-65s}}
-
-{{item:p-19s}}
-
 {{item:p-07a}}
 
-{{item:p-78c}}
+{{item:p-65s}}
 
-{{item:p-14g}}`
+{{item:p-78c}}`
     },
     "A1.5.5": {
       body: String.raw`Return to $\sqrt{x+4}=x$ from the last chapter. Squaring gives $x^2-x-4=0$, and
 $$x=\frac{1\pm\sqrt{17}}2.$$
 The left side of the original equation is not negative. So we need $x\ge0$, and only $\frac{1+\sqrt{17}}2$ survives.
 
-It isn't always the smaller root that has to go, and sometimes both stay. So test each candidate and don't use a habit.
+It is not always the smaller root that has to go, and sometimes both stay. So test each candidate and do not use a habit.
 
 ### From words to a quadratic
 
@@ -475,11 +475,23 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
 
 ### Practice
 
+{{item:p-23b}}
+
 {{item:p-23u}}
+
+{{item:p-05r}}
 
 {{item:p-25u}}
 
-{{item:p-23b}}
+{{item:p-15r}}
+
+{{item:p-02r}}
+
+{{item:p-06r}}
+
+{{item:p-09r}}
+
+{{item:p-13x}}
 
 {{item:p-09b}}
 
@@ -488,6 +500,10 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
 {{item:p-15b}}
 
 {{item:p-08s}}
+
+{{item:p-59x}}
+
+{{item:p-21p}}
 
 {{item:p-51w}}
 
@@ -503,30 +519,14 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
 
 {{item:p-55x}}
 
-{{item:p-59x}}
-
-{{item:p-15r}}
-
-{{item:p-05r}}
-
-{{item:p-09r}}
-
-{{item:p-13x}}
-
-{{item:p-02r}}
-
-{{item:p-06r}}
-
-{{item:p-21p}}
-
 {{item:p-03h}}
 
 {{item:p-26h}}`
     },
     "A1.5.6": {
-      body: String.raw`Two numbers have the sum $5$ and the product $3$. What can we say about them without finding them? Here the unknown roots are $r$ and $s$, and we want expressions that don't change when $r$ and $s$ are exchanged:
+      body: String.raw`Two numbers have the sum $5$ and the product $3$. What can we say about them without finding them? Here the unknown roots are $r$ and $s$, and we want expressions that do not change when $r$ and $s$ are exchanged:
 $$\begin{aligned}r^2+s^2&=(r+s)^2-2rs=25-6=19,\\(r-s)^2&=(r+s)^2-4rs=25-12=13,\\r^3+s^3&=(r+s)^3-3rs(r+s)=125-45=80,\\\frac1r+\frac1s&=\frac{r+s}{rs}=\frac53.\end{aligned}$$
-Each line is an identity from A1.1. The last one needs $rs\ne0$. If the sum is $5$ and the product is $0$, the numbers are $5$ and $0$. Then the first three lines are still right, but $\frac1r+\frac1s$ doesn't exist.
+Each line is an identity from A1.1. The last one needs $rs\ne0$. If the sum is $5$ and the product is $0$, the numbers are $5$ and $0$. Then the first three lines are still right, but $\frac1r+\frac1s$ does not exist.
 
 ### The distance between the roots
 
@@ -574,19 +574,21 @@ If $r^2-r-3=0$, then $r^2=r+3$. With this every higher power of $r$ becomes an e
 
 {{item:p-cub}}
 
-{{item:p-03a}}
+{{item:p-05k}}
 
 {{item:p-62d}}
+
+{{item:p-20l}}
+
+{{item:p-56r}}
+
+{{item:p-03a}}
 
 {{item:p-70p}}
 
 {{item:p-71h}}
 
-{{item:p-56r}}
-
 {{item:p-63r}}
-
-{{item:p-20l}}
 
 {{item:p-10s}}
 
@@ -595,8 +597,6 @@ If $r^2-r-3=0$, then $r^2=r+3$. With this every higher power of $r$ becomes an e
 {{item:p-59s}}
 
 {{item:p-23p}}
-
-{{item:p-05k}}
 
 {{item:p-19f}}
 
@@ -659,7 +659,13 @@ The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginnin
 
 {{item:p-17c}}
 
+{{item:p-18i}}
+
 {{item:p-09i}}
+
+{{item:p-18z}}
+
+{{item:p-17z}}
 
 {{item:p-65i}}
 
@@ -669,15 +675,9 @@ The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginnin
 
 {{item:p-57i}}
 
-{{item:p-18i}}
-
-{{item:p-18z}}
-
 {{item:p-59i}}
 
 {{item:p-72q}}
-
-{{item:p-17z}}
 
 {{item:pf-conj}}`
     }
@@ -694,7 +694,7 @@ The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginnin
 ### Signals to look for
 
 - Two numbers with a known sum and product: they are the roots of a quadratic.
-- A sum of roots, or an expression that doesn't change when they are exchanged: use Vieta, not the formula.
+- A sum of roots, or an expression that does not change when they are exchanged: use Vieta, not the formula.
 - "Touches", "exactly one solution", "equal roots": $D=0$.
 - An expression and its square: give it a name.
 - Two equations with a common root: subtract them.
@@ -702,7 +702,7 @@ The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginnin
 
 ### Common mistakes
 
-- Using the factors although the other side isn't $0$.
+- Using the factors although the other side is not $0$.
 - Dividing by $x$ and losing the solution $0$.
 - Losing the factor in front when completing the square: $2x^2+12x$ is $2(x+3)^2-18$ and not $2(x+3)^2-9$.
 - Using the discriminant when the first coefficient can be $0$.
@@ -739,7 +739,7 @@ The question is about $2x$ and not about $x$. The factor $2x-1$ gives it directl
     "ex-02f": {
       kind: "example", slug: "2002-amc-10a-10",
       title: "A common factor",
-      solution: String.raw`Don't expand. Both products contain $2x+3$. Take it out:
+      solution: String.raw`Do not expand. Both products contain $2x+3$. Take it out:
 $$\begin{aligned}(2x+3)\left((x-4)+(x-6)\right)&=0,\\(2x+3)(2x-10)&=0.\end{aligned}$$
 The roots are $-\frac32$ and $5$. Their sum is $\frac72$, choice (A).
 
@@ -752,14 +752,14 @@ Dividing by $2x+3$ would lose the first root, and we would get $5$. This is choi
 $$x=3,\ -3,\ 1,\ -1.$$
 There are $4$ solutions, choice (D).
 
-Look at both steps where a square root is taken. With $x^2-5=-6$ the second equation would have no real solution. So don't count before the end.`
+Look at both steps where a square root is taken. With $x^2-5=-6$ the second equation would have no real solution. So do not count before the end.`
     },
     "ex-07c": {
       kind: "example", slug: "2007-columbus-state-tournament-8",
       title: "A common root",
       solution: String.raw`Let $x$ be the common root. Both equations are true for this number, so we may subtract them. The terms $x^2$ cancel:
 $$(x^2-2x+p)-(x^2-3x+4p)=x-3p=0.$$
-So the common root is $x=3p$. Insert it into the first equation: $9p^2-6p+p=0$, or $p(9p-5)=0$. For $p=0$ the common root would be $0$, and this isn't allowed. So $p=\frac59$, choice (B).
+So the common root is $x=3p$. Insert it into the first equation: $9p^2-6p+p=0$, or $p(9p-5)=0$. For $p=0$ the common root would be $0$, and this is not allowed. So $p=\frac59$, choice (B).
 
 Check: the common root is $\frac53$. The second equation gives $\frac{25}9-5+\frac{20}9=0$.`
     },
@@ -810,7 +810,7 @@ Here both values of $t$ are positive. A negative $t$ would give no $x$.`
     },
     "p-24f": {
       kind: "practice", slug: "2024-fermat-contest-13", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The constant term is $mn=-12$. So $m$ is a divisor of $12$. The number $5$ isn't one, choice (E).`
+      solution: String.raw`The constant term is $mn=-12$. So $m$ is a divisor of $12$. The number $5$ is not one, choice (E).`
     },
     "p-78o": {
       kind: "practice", slug: "1978-ahsme-1", answer: "B", prompt: "Enter the letter of your choice.",
@@ -837,13 +837,13 @@ Here both values of $t$ are positive. A negative $t$ would give no $x$.`
       solution: String.raw`Two squares are equal in two cases.
 
 - $x^2+4x-2=5x^2-1$ gives $4x^2-4x+1=(2x-1)^2=0$, so $x=\frac12$.
-- $x^2+4x-2=1-5x^2$ gives $6x^2+4x-3=0$. For $x=0$ the left side is negative, and for $x=\pm2$ it is positive. So there is one root on each side of $0$. The number $\frac12$ isn't one of them, since $\frac64+2-3\ne0$.
+- $x^2+4x-2=1-5x^2$ gives $6x^2+4x-3=0$. For $x=0$ the left side is negative, and for $x=\pm2$ it is positive. So there is one root on each side of $0$. The number $\frac12$ is not one of them, since $\frac64+2-3\ne0$.
 
 Together there are $3$ numbers, choice (B).`
     },
     "p-13u": {
       kind: "practice", slug: "2013-utah-state-math-contest-junior-30", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Subtract the equations at the common root: $4x-2k=0$, so $k=2x$. Insert it into the first: $x^2-3x=0$. The root isn't $0$, so $x=3$ and $k=6$. The set in (A) contains $6$.`
+      solution: String.raw`Subtract the equations at the common root: $4x-2k=0$, so $k=2x$. Insert it into the first: $x^2-3x=0$. The root is not $0$, so $x=3$ and $k=6$. The set in (A) contains $6$.`
     },
     "p-76n": {
       kind: "practice", slug: "1976-ahsme-6", answer: "C", prompt: "Enter the letter of your choice.",
@@ -886,7 +886,7 @@ Positive $c$ are small: $c=mn\le16$, since $m=-4+d$ and $n=-4-d$ give $c=16-d^2$
       q: String.raw`Which expression equals $2x^2+12x$ for all $x$?`,
       choices: [String.raw`$2(x+3)^2-9$`, String.raw`$2(x+3)^2-18$`, String.raw`$2(x+6)^2-72$`, String.raw`$(2x+3)^2-9$`],
       answer: "B",
-      solution: String.raw`Take out the $2$ first: $2(x^2+6x)=2\left((x+3)^2-9\right)=2(x+3)^2-18$. The $9$ stands inside the parentheses and is doubled. For $x=0$ all four expressions are $0$ except the first. So one test value isn't enough here. For $x=-6$ the value should be $72-72=0$. The third gives $-72$ and the last $81-9=72$.`
+      solution: String.raw`Take out the $2$ first: $2(x^2+6x)=2\left((x+3)^2-9\right)=2(x+3)^2-18$. The $9$ stands inside the parentheses and is doubled. For $x=0$ all four expressions are $0$ except the first. So one test value is not enough here. For $x=-6$ the value should be $72-72=0$. The third gives $-72$ and the last $81-9=72$.`
     },
     "ex-52a": {
       kind: "example", slug: "1952-ahsme-6",
@@ -915,14 +915,14 @@ In the last step the numerator and the denominator were divided by $l^2$. So $t^
 $$t=\frac{-1\pm\sqrt{1+4}}2.$$
 A ratio of squares is positive. So $t=\frac{\sqrt5-1}2$, choice (C).
 
-The size of the rectangle isn't given and isn't needed. Only the ratio matters. Working with $t$ and not with $\frac sl$ keeps the equation quadratic.`
+The size of the rectangle is not given and is not needed. Only the ratio matters. Working with $t$ and not with $\frac sl$ keeps the equation quadratic.`
     },
     "ex-59a": {
       kind: "example", slug: "1959-ahsme-8",
       title: "The least value",
       solution: String.raw`$x^2-6x+13=(x-3)^2-9+13=(x-3)^2+4$. The square is at least $0$. So the value is at least $4$, and for $x=3$ it is $4$. Choice (A).
 
-Both halves of the argument are necessary. The value is also never less than $1$, but this isn't the best bound. The bound $4$ is best, because the value $4$ is really taken.`
+Both halves of the argument are necessary. The value is also never less than $1$, but this is not the best bound. The bound $4$ is best, because the value $4$ is really taken.`
     },
     "ex-14u": {
       kind: "example", slug: "2014-utah-state-math-contest-junior-8",
@@ -1044,7 +1044,7 @@ If the area $A=xy$ is given, then $m^2\ge A$, so $m\ge\sqrt A$. The perimeter is
       q: String.raw`For which real $a$ does $ax^2+6x+3=0$ have exactly one real solution?`,
       choices: [String.raw`only for $a=3$`, String.raw`only for $a=0$`, String.raw`for $a=0$ and for $a=3$`, String.raw`for all $a\le3$`],
       answer: "C",
-      solution: String.raw`If $a\ne0$, the discriminant $36-12a$ must be $0$, so $a=3$. Then $3(x+1)^2=0$. But $a=0$ is allowed as well. The equation is then $6x+3=0$, and it has the one solution $-\frac12$. The discriminant is $36$ in this case, and it would tell us "two solutions". It doesn't know that the equation is no longer quadratic.`
+      solution: String.raw`If $a\ne0$, the discriminant $36-12a$ must be $0$, so $a=3$. Then $3(x+1)^2=0$. But $a=0$ is allowed as well. The equation is then $6x+3=0$, and it has the one solution $-\frac12$. The discriminant is $36$ in this case, and it would tell us "two solutions". It does not know that the equation is no longer quadratic.`
     },
     "ex-05a": {
       kind: "example", slug: "2005-amc-10a-10",
@@ -1060,7 +1060,7 @@ Check both: $4x^2+12x+9=(2x+3)^2$ and $4x^2-12x+9=(2x-3)^2$. The sum could be se
       title: "A parameter in front of the square",
       solution: String.raw`Bring the equation to the standard form:
 $$K^2x^2-(3K^2+1)x+2K^2=0.$$
-For $K=0$ it isn't quadratic. It says $x=0$, and this is a real root. For $K\ne0$ look at the discriminant:
+For $K=0$ it is not quadratic. It says $x=0$, and this is a real root. For $K\ne0$ look at the discriminant:
 $$(3K^2+1)^2-8K^4=K^4+6K^2+1.$$
 This is positive for every $K$. So there are real roots for all values of $K$, choice (E).`
     },
@@ -1202,7 +1202,7 @@ This means $a<-1$, choice (A). For $a=-1$ there is the double root $1$. That exc
     },
     "p-00u": {
       kind: "practice", slug: "2000-umd-hsmc-part-i-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A single root is $-\frac b{2a}$, and for integers this is rational. So (D) can't occur. The others can: $(x-1)^2$, $(x+1)^2$ and $x^2+x+1$.`
+      solution: String.raw`A single root is $-\frac b{2a}$, and for integers this is rational. So (D) cannot occur. The others can: $(x-1)^2$, $(x+1)^2$ and $x^2+x+1$.`
     },
     "p-03u": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1254,7 +1254,7 @@ We used only the sum. The product then gave $k$.`
     "ex-53w": {
       kind: "example", slug: "1953-ahsme-44",
       title: "Two wrong equations",
-      solution: String.raw`A mistake in the constant term doesn't change the sum of the roots. So the first student has the right sum, $8+2=10$. A mistake in the middle coefficient doesn't change the product. So the second student has the right product, $(-9)(-1)=9$. The correct equation is
+      solution: String.raw`A mistake in the constant term does not change the sum of the roots. So the first student has the right sum, $8+2=10$. A mistake in the middle coefficient does not change the product. So the second student has the right product, $(-9)(-1)=9$. The correct equation is
 $$x^2-10x+9=0,$$
 choice (A). Its roots are $1$ and $9$.`
     },
@@ -1282,7 +1282,7 @@ Vieta gives the same. After expanding, the equation is $2x^2-(a+2b+c)x+\ldots=0$
     },
     "p-50s": {
       kind: "practice", slug: "1950-ahsme-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sort: $4x^2-8x+5=0$. The sum is $\frac84=2$. It isn't among the first four choices, so (E).`
+      solution: String.raw`Sort: $4x^2-8x+5=0$. The sum is $\frac84=2$. It is not among the first four choices, so (E).`
     },
     "p-57h": {
       kind: "practice", slug: "1957-ahsme-2", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1400,7 +1400,7 @@ Let $a=2m$. The average is $m(m+1)-\frac{(m+1)(2m+1)}6=\frac{(m+1)(4m-1)}6$. It 
       q: String.raw`Squaring the equation $\sqrt{x+6}=-x$ gives $x^2-x-6=0$ with the roots $3$ and $-2$. Which of them solve the original equation?`,
       choices: [String.raw`only $3$`, String.raw`only $-2$`, String.raw`both`, String.raw`neither`],
       answer: "B",
-      solution: String.raw`The left side isn't negative. So $-x\ge0$, and only $x=-2$ can be right. Check: $\sqrt4=2=-(-2)$. For $x=3$ the left side is $3$ and the right side is $-3$. This time the negative root survives. The number $3$ belongs to the other equation, $\sqrt{x+6}=x$.`
+      solution: String.raw`The left side is not negative. So $-x\ge0$, and only $x=-2$ can be right. Check: $\sqrt4=2=-(-2)$. For $x=3$ the left side is $3$ and the right side is $-3$. This time the negative root survives. The number $3$ belongs to the other equation, $\sqrt{x+6}=x$.`
     },
     "ex-07r": {
       kind: "example", slug: "2007-columbus-state-tournament-3",
@@ -1409,7 +1409,7 @@ Let $a=2m$. The average is $m(m+1)-\frac{(m+1)(2m+1)}6=\frac{(m+1)(4m-1)}6$. It 
 $$8x+5=x^2+4x+4,\qquad x^2-4x-1=0.$$
 So $(x-2)^2=5$ and $x=2\pm\sqrt5$. Now test the condition. Since $\sqrt5<3$, the smaller root is greater than $-1$. Both roots fulfill $x\ge-2$. So both are solutions, choice (D).
 
-The decimal numbers in the other choices are only rounded values. They don't solve the equation exactly.`
+The decimal numbers in the other choices are only rounded values. They do not solve the equation exactly.`
     },
     "ex-24a": {
       kind: "example", slug: "2024-aime-i-1",
@@ -1507,7 +1507,7 @@ So $r=2\pm\sqrt3$. The two roots are the two ratios $\frac ab$ and $\frac ba$. T
     },
     "p-55x": {
       kind: "practice", slug: "1955-ahsme-30", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first equation has the roots $\pm3$. The second means $2x-1=\pm(x-1)$, so $x=0$ or $x=\frac23$. The third gives $x^2-x-6=0$ with $3$ and $-2$. Only $3$ is a root, because $\sqrt{-3}$ isn't real for $x=-2$. No root is greater than $3$, choice (B). The other statements fail for at least one equation.`
+      solution: String.raw`The first equation has the roots $\pm3$. The second means $2x-1=\pm(x-1)$, so $x=0$ or $x=\frac23$. The third gives $x^2-x-6=0$ with $3$ and $-2$. Only $3$ is a root, because $\sqrt{-3}$ is not real for $x=-2$. No root is greater than $3$, choice (B). The other statements fail for at least one equation.`
     },
     "p-59x": {
       kind: "practice", slug: "1959-ahsme-38", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1547,7 +1547,7 @@ Square and divide by $y^2$. With $t=\frac xy$ this gives $t^2-t-1=0$ and $t=\fra
       kind: "practice", slug: "2003-hmmt-february-geometry-2", answer: "4", prompt: "Enter a number.",
       solution: String.raw`The triangle $UNC$ has half the area of $MNH$. Both triangles have the angle at $N$. So the areas have the ratio of the products of the two sides at $N$:
 $$6\cdot20=\frac12(6+s)(20+s).$$
-This gives $s^2+26s-120=(s-4)(s+30)=0$, and $s=4$. The length $25$ isn't needed.`
+This gives $s^2+26s-120=(s-4)(s+30)=0$, and $s=4$. The length $25$ is not needed.`
     },
     "p-26h": {
       kind: "practice", slug: "2026-hmmt-november-theme-6", answer: "sqrt(21)-2", prompt: "Enter an exact value.",
@@ -1563,7 +1563,7 @@ So $3t^2+12t-51=0$, or $t^2+4t-17=0$, and $(t+2)^2=21$. The positive root is $\s
       q: String.raw`Let $b$ and $c$ be real. When are both roots of $x^2+bx+c=0$ real and positive?`,
       choices: [String.raw`exactly if $b<0$ and $c>0$`, String.raw`exactly if $b<0$, $c>0$ and $b^2\ge4c$`, String.raw`exactly if $c>0$ and $b^2\ge4c$`, String.raw`exactly if $b^2\ge4c$`],
       answer: "B",
-      solution: String.raw`Two positive roots have a positive sum $-b$ and a positive product $c$, and the discriminant can't be negative. Conversely, if the roots are real with $c>0$, they have the same sign, and $-b>0$ makes it the positive one. The first choice forgets the discriminant: $x^2-2x+5$ has no real roots. The third allows two negative roots, as in $x^2+3x+2$. The last also allows different signs.`
+      solution: String.raw`Two positive roots have a positive sum $-b$ and a positive product $c$, and the discriminant cannot be negative. Conversely, if the roots are real with $c>0$, they have the same sign, and $-b>0$ makes it the positive one. The first choice forgets the discriminant: $x^2-2x+5$ has no real roots. The third allows two negative roots, as in $x^2+3x+2$. The last also allows different signs.`
     },
     "ex-t3": {
       kind: "example",
@@ -1573,7 +1573,7 @@ So $3t^2+12t-51=0$, or $t^2+4t-17=0$, and $(t+2)^2=21$. The positive root is $\s
 $$t^2-16=9,\qquad t=5\ \text{ or }\ t=-5.$$
 For $t=5$ the roots are $1$ and $4$. For $t=-5$ they are $-1$ and $-4$. Both values answer the first question. Positive roots have a positive sum $t$, so only $t=5$ answers the second one.
 
-We didn't solve the equation with the parameter. The square of the difference has no sign, and so it gives both values of $t$ at the same time.`
+We did not solve the equation with the parameter. The square of the difference has no sign, and so it gives both values of $t$ at the same time.`
     },
     "ex-58d": {
       kind: "example", slug: "1958-ahsme-33",
@@ -1637,7 +1637,7 @@ The two values of $r$ are $\frac{1\pm\sqrt{41}}2$. For both the result is the sa
     },
     "p-71h": {
       kind: "practice", slug: "1971-ahsme-20", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2+2hx-3=0$ gives $4h^2+6=10$, so $h^2=1$ and $|h|=1$. This isn't among the first four choices, so (E).`
+      solution: String.raw`$x^2+2hx-3=0$ gives $4h^2+6=10$, so $h^2=1$ and $|h|=1$. This is not among the first four choices, so (E).`
     },
     "p-56r": {
       kind: "practice", slug: "1956-ahsme-7", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1657,7 +1657,7 @@ The two values of $r$ are $\frac{1\pm\sqrt{41}}2$. For both the result is the sa
     },
     "p-67p": {
       kind: "practice", slug: "1967-ahsme-17", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$|r_1+r_2|=|p|$, and different real roots need $p^2>32$. So $|p|>4\sqrt2$, choice (A). The signs aren't known, so (D) isn't certain. The roots $1$ and $8$ show that (C) isn't certain either.`
+      solution: String.raw`$|r_1+r_2|=|p|$, and different real roots need $p^2>32$. So $|p|>4\sqrt2$, choice (A). The signs are not known, so (D) is not certain. The roots $1$ and $8$ show that (C) is not certain either.`
     },
     "p-59s": {
       kind: "practice", slug: "1959-ahsme-44", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1695,7 +1695,7 @@ If $p=2$ and $q=6$, then $x$ and $y$ solve $z^2-2z+6=0$. This has no real root. 
 - Show that $x$ is a root of $ax^2+bx+c=0$ exactly when $\frac1x$ is a root of $cx^2+bx+a=0$.
 - Find an equation with integer coefficients whose roots are the reciprocals of the roots of $x^2-5x+3=0$.
 - Let $a=c$. What follows for the two roots of $ax^2+bx+a=0$?`,
-      solution: String.raw`Since $c\ne0$, the number $0$ isn't a root of the first equation. So we may divide by $x^2$:
+      solution: String.raw`Since $c\ne0$, the number $0$ is not a root of the first equation. So we may divide by $x^2$:
 $$a+\frac bx+\frac c{x^2}=0.$$
 With $y=\frac1x$ this is $cy^2+by+a=0$. All steps can be reversed by multiplying with $x^2\ne0$.
 
@@ -1708,7 +1708,7 @@ If $a=c$, the product of the two roots is $\frac ca=1$. So the two roots are rec
       q: String.raw`Which equation has only real coefficients and has the root $2-i$?`,
       choices: [String.raw`$x^2-4x+5=0$`, String.raw`$x^2+4x+5=0$`, String.raw`$x^2-4x+3=0$`, String.raw`$x^2-(2-i)x=0$`],
       answer: "A",
-      solution: String.raw`With real coefficients $2+i$ is a root as well. The sum is $4$ and the product is $2^2+1^2=5$. So the equation is $x^2-4x+5=0$. The third equation uses the product $4-1$. This is the mistake $i^2=1$. The last equation has the root $2-i$, but its coefficients are not all real, and $2+i$ isn't a root.`
+      solution: String.raw`With real coefficients $2+i$ is a root as well. The sum is $4$ and the product is $2^2+1^2=5$. So the equation is $x^2-4x+5=0$. The third equation uses the product $4-1$. This is the mistake $i^2=1$. The last equation has the root $2-i$, but its coefficients are not all real, and $2+i$ is not a root.`
     },
     "ex-62i": {
       kind: "example", slug: "1962-ahsme-21",
@@ -1722,11 +1722,11 @@ The same way, $-\frac r2=6$ gives $r=-12$. One nonreal root determines both unkn
     "ex-11p": {
       kind: "example", slug: "2011-pumac-division-b-algebra-2",
       title: "Powers without the roots",
-      solution: String.raw`The roots are $1\pm2i$, but we don't need them. We have $a+b=2$ and $ab=5$. Square three times:
+      solution: String.raw`The roots are $1\pm2i$, but we do not need them. We have $a+b=2$ and $ab=5$. Square three times:
 $$\begin{aligned}a^2+b^2&=2^2-2\cdot5=-6,\\a^4+b^4&=(-6)^2-2\cdot5^2=-14,\\a^8+b^8&=(-14)^2-2\cdot5^4=-1054.\end{aligned}$$
 The absolute value is $1054$.
 
-The sum of the squares is negative. For real numbers this is impossible. It is another sign that the roots aren't real.`
+The sum of the squares is negative. For real numbers this is impossible. It is another sign that the roots are not real.`
     },
     "ex-80p": {
       kind: "example", slug: "1980-ahsme-17",
@@ -1744,7 +1744,7 @@ The values are $1$, $-4$ and $-4$.`
 $$z=\frac{3i\pm\sqrt{40k-9}}{20}.$$
 If $k$ is a negative real number, $40k-9$ is negative and its root has the form $ti$ with a real $t$. Then both solutions are real multiples of $i$. So (B) is true.
 
-For $k=1$ the root is $\sqrt{31}$ and $z$ isn't pure imaginary, so (A) is false. In (E) take $k=0$: then $z=0$ is a root. For (C) and (D) let $k=ti$ with $t\ne0$ and suppose that $z$ is real. The real part of the equation says $10z^2=0$. So $z=0$ and then $k=0$, a contradiction. The roots aren't real. Note that here the roots aren't conjugates of each other in general: one coefficient isn't real.`
+For $k=1$ the root is $\sqrt{31}$ and $z$ is not pure imaginary, so (A) is false. In (E) take $k=0$: then $z=0$ is a root. For (C) and (D) let $k=ti$ with $t\ne0$ and suppose that $z$ is real. The real part of the equation says $10z^2=0$. So $z=0$ and then $k=0$, a contradiction. The roots are not real. Note that here the roots are not conjugates of each other in general: one coefficient is not real.`
     },
     "p-17i": {
       kind: "practice", slug: "2017-columbus-state-tournament-3", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1768,7 +1768,7 @@ For $k=1$ the root is $\sqrt{31}$ and $z$ isn't pure imaginary, so (A) is false.
     },
     "p-09i": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-36", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\sqrt{(-1)(-1)}$ is $1$, but $\sqrt{-1}\cdot\sqrt{-1}$ is $-1$. The rule for products of roots isn't true for negative numbers. The mistake is in step $4$, choice (c).`
+      solution: String.raw`$\sqrt{(-1)(-1)}$ is $1$, but $\sqrt{-1}\cdot\sqrt{-1}$ is $-1$. The rule for products of roots is not true for negative numbers. The mistake is in step $4$, choice (c).`
     },
     "p-65i": {
       kind: "practice", slug: "1965-ahsme-11", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1776,7 +1776,7 @@ For $k=1$ the root is $\sqrt{31}$ and $z$ isn't pure imaginary, so (A) is false.
     },
     "p-70f": {
       kind: "practice", slug: "1970-ahsme-5", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The numerator is $i^4+i^2=1-1=0$. The denominator $i+1$ isn't $0$. The value is $0$, choice (D).`
+      solution: String.raw`The numerator is $i^4+i^2=1-1=0$. The denominator $i+1$ is not $0$. The value is $0$, choice (D).`
     },
     "p-72x": {
       kind: "practice", slug: "1972-ahsme-3", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1819,7 +1819,7 @@ The second line is the conjugate of the first.
 
 It follows that $\overline{z^n}=\overline z^{\,n}$ for every power. A real number $a$ is its own conjugate, so $\overline{az^n}=a\overline z^{\,n}$. Add all terms of $f(z)$: the conjugate of $f(z)$ is $f(\overline z)$. If $f(z)=0$, then $f(\overline z)=\overline0=0$.
 
-For $x^2-ix$ the coefficient $-i$ isn't its own conjugate. So $\overline{-iz}$ is $i\overline z$ and not $-i\overline z$.`
+For $x^2-ix$ the coefficient $-i$ is not its own conjugate. So $\overline{-iz}$ is $i\overline z$ and not $-i\overline z$.`
     },
     "r-12q": {
       kind: "practice", slug: "2012-fermat-contest-21", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1971,5 +1971,5 @@ Together there are $2+1+1=4$ polynomials, choice (B).`
     }
   },
   review: { title: "Review Problems", items: ["r-12q", "r-25p", "r-24t", "r-50e", "r-15d", "r-18m", "r-17q", "r-23x", "r-25a", "r-02t", "r-65p", "r-14t", "r-21t", "r-77c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-14", "ch-11", "ch-07", "ch-13", "ch-22", "ch-17", "ch-21", "ch-19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-07", "ch-13", "ch-14", "ch-11", "ch-22", "ch-17", "ch-21", "ch-19"] }
 };

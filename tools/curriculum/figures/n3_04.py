@@ -28,7 +28,7 @@ assert len(col) == sum(N // a for a in range(1, s + 1)) == 22 == len(row)
 assert all(p[0] <= s or p[1] <= s for p in pts)                         # a, b > 3 would give ab >= 16 > 12
 assert len([p for p in pts if p[0] <= s and p[1] <= s]) == s * s == 9
 assert 2 * 22 - 9 == 35
-f = Fig("hyper", "A grid of dots in the first quadrant: the lattice points (a, b) with a b at most 12, under the curve a b = 12. A vertical strip over a = 1, 2, 3 is shaded, and a horizontal strip over b = 1, 2, 3 is shaded in a second colour. They overlap in a 3 by 3 square at the corner. Every dot lies in one of the strips",
+f = Fig("hyper", "A grid of dots in the first quadrant: the lattice points (a, b) with a b at most 12, under the curve a b = 12. A vertical strip over a = 1, 2, 3 is shaded, and a horizontal strip over b = 1, 2, 3 is shaded in a second color. They overlap in a 3 by 3 square at the corner. Every dot lies in one of the strips",
         "The $35$ lattice points with $ab\\le12$, one for each divisor $a$ of each $n=ab\\le12$. The strip $a\\le3$ and the strip $b\\le3$ each hold $12+6+4=22$ points and cover all of them; the $3\\times3$ square is counted twice. So $\\sum_{n\\le12}\\tau(n)=2\\cdot22-9=35$.",
         (-0.9, 13.2, -0.9, 13.2), width=440)
 f.poly([(0.5, 0.5), (s + 0.5, 0.5), (s + 0.5, N + 0.5), (0.5, N + 0.5)])

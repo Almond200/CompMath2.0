@@ -6,7 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-1/N1.2"] = {
   title: "Primes and Unique Factorization",
   opening: {
-    body: String.raw`Which number takes longer to split: $323$ or $360$? With $360$ everybody finds something at once. It is $36\cdot10$, or $4\cdot90$, or $18\cdot20$. With $323$ we have to search for a while, until we find $17\cdot19$. After that the search is over, because $17$ and $19$ can't be split any further.
+    body: String.raw`Which number takes longer to split: $323$ or $360$? With $360$ everybody finds something at once. It is $36\cdot10$, or $4\cdot90$, or $18\cdot20$. With $323$ we have to search for a while, until we find $17\cdot19$. After that the search is over, because $17$ and $19$ cannot be split any further.
 
 Now split $360$ as far as possible, in two different ways.
 
@@ -30,7 +30,7 @@ It does, and this is the most important fact about whole numbers. A number like 
       body: String.raw`Every positive integer $n$ has the divisors $1$ and $n$. Some numbers have others, too.
 
 :::definition def-prime | Prime and composite | definition of prime and composite numbers
-An integer $p>1$ is __prime__ if its only positive divisors are $1$ and $p$. An integer $n>1$ that isn't prime is __composite__. Then $n=ab$ with integers $a,b$ greater than $1$.
+An integer $p>1$ is __prime__ if its only positive divisors are $1$ and $p$. An integer $n>1$ that is not prime is __composite__. Then $n=ab$ with integers $a,b$ greater than $1$.
 :::
 
 The number $1$ is neither prime nor composite. There is a good reason for this. We want to split numbers into last pieces, and a factor $1$ could be added as often as we like. Then no number would have a fixed collection of pieces.
@@ -51,7 +51,7 @@ Every composite number $n$ has a prime factor $p$ with $p\le\sqrt n$.
 
 __Proof.__ Among the divisors of $n$ that are greater than $1$ let $p$ be the smallest. Then $p$ is prime, because a smaller divisor of $p$ greater than $1$ would also divide $n$. Since $n$ is composite, $p<n$, and $n=pm$ with $m>1$. The number $m$ is a divisor of $n$, too, so $m\ge p$. Then $n=pm\ge p^2$, and $p\le\sqrt n$. $\square$
 
-So a number below $100$ is prime if $2$, $3$, $5$ and $7$ don't divide it. Below $400$ we need the primes up to $19$.
+So a number below $100$ is prime if $2$, $3$, $5$ and $7$ do not divide it. Below $400$ we need the primes up to $19$.
 
 If we want all primes up to $100$, we can cross out instead of testing. Cross out all multiples of $2$ except $2$ itself, then those of $3$, of $5$ and of $7$. What is left is prime. This method is the __sieve of Eratosthenes__.
 
@@ -65,7 +65,7 @@ The figure has six columns. Do you see where the primes stand? After the first r
 Every prime greater than $3$ is one more or one less than a multiple of $6$.
 :::
 
-The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, but it isn't prime. The rule can only exclude numbers.
+The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, but it is not prime. The rule can only exclude numbers.
 
 {{item:c-prime}}
 
@@ -152,7 +152,7 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 {{item:a-94a}}`
     },
     "N1.2.2": {
-      body: String.raw`Split a composite number into two factors. If one of them is composite, split it, too. The factors become smaller and smaller, so this can't go on forever. At the end all pieces are prime. So every integer greater than $1$ is a product of primes.
+      body: String.raw`Split a composite number into two factors. If one of them is composite, split it, too. The factors become smaller and smaller, so this cannot go on forever. At the end all pieces are prime. So every integer greater than $1$ is a product of primes.
 
 The opening showed something more. Whichever way we split $360$, we get the same primes.
 
@@ -162,9 +162,9 @@ $$n=p_1^{a_1}p_2^{a_2}\cdots p_k^{a_k}$$
 with different primes $p_i$ and positive integers $a_i$. Up to the order of the factors there is only one such product.
 :::
 
-We have just seen that a product exists. The second part, that there is only one, needs a fact that sounds clear but isn't: if a prime divides $ab$, then it divides $a$ or $b$. We will prove this in N1.3.3 with greatest common divisors. Until then we use the theorem. Our proof there won't use anything from this chapter that depends on it.
+We have just seen that a product exists. The second part, that there is only one, needs a fact that sounds clear but is not: if a prime divides $ab$, then it divides $a$ or $b$. We will prove this in N1.3.3 with greatest common divisors. Until then we use the theorem. Our proof there will not use anything from this chapter that depends on it.
 
-The product is the __prime factorization__ of $n$. The exponent of $p$ in it tells us how many times we can divide $n$ by $p$. If $p$ doesn't occur, the exponent is $0$.
+The product is the __prime factorization__ of $n$. The exponent of $p$ in it tells us how many times we can divide $n$ by $p$. If $p$ does not occur, the exponent is $0$.
 
 ### Divisors in the prime factorization
 
@@ -174,7 +174,7 @@ Let $d\mid n$, so $n=dk$. The prime factors of $d$ and $k$ together are the prim
 A positive integer $d$ divides $n$ exactly when for every prime the exponent in $d$ is at most the exponent in $n$.
 :::
 
-So $2^2\cdot5$ divides $2^3\cdot3^2\cdot5$, but $2\cdot3^3$ doesn't.
+So $2^2\cdot5$ divides $2^3\cdot3^2\cdot5$, but $2\cdot3^3$ does not.
 
 ### Useful numbers
 
@@ -346,11 +346,11 @@ In {{ref:fig:sieve}} the primes become rarer. Do they stop at some point? This q
 There are infinitely many primes.
 :::
 
-__Proof.__ Take any finite list of primes $p_1,p_2,\dots,p_k$. We find a prime that isn't on the list. Let
+__Proof.__ Take any finite list of primes $p_1,p_2,\dots,p_k$. We find a prime that is not on the list. Let
 $$N=p_1p_2\cdots p_k+1.$$
-The number $N$ is greater than $1$, so it has a prime factor $q$. If $q$ were on the list, it would divide $p_1p_2\cdots p_k$ and $N$, and then their difference $1$. This is impossible. So $q$ isn't on the list. No finite list contains all primes. $\square$
+The number $N$ is greater than $1$, so it has a prime factor $q$. If $q$ were on the list, it would divide $p_1p_2\cdots p_k$ and $N$, and then their difference $1$. This is impossible. So $q$ is not on the list. No finite list contains all primes. $\square$
 
-The proof doesn't say that $N$ itself is prime. For $2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031$ we get $59\cdot509$. But $59$ is a prime that wasn't on the list.
+The proof does not say that $N$ itself is prime. For $2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031$ we get $59\cdot509$. But $59$ is a prime that was not on the list.
 
 {{item:c-euc}}
 
@@ -407,13 +407,13 @@ The same idea gives long stretches without any prime.
 - By which smallest number to get a cube? The exponent of $3$ must grow from $2$ to $3$. The multiplier $3$ gives $216=6^3$.
 - By which smallest number to get both at once?
 
-The last question isn't answered by $2\cdot3$. The number $72\cdot6=432=2^4\cdot3^3$ is neither a square nor a cube.
+The last question is not answered by $2\cdot3$. The number $72\cdot6=432=2^4\cdot3^3$ is neither a square nor a cube.
 
 {{item:ex-72}}
 
 {{fig:both}}
 
-In {{ref:fig:both}} each column is one prime. For every goal we fill the columns up to the next allowed height. The columns don't influence each other. This is why we may treat every prime alone.
+In {{ref:fig:both}} each column is one prime. For every goal we fill the columns up to the next allowed height. The columns do not influence each other. This is why we may treat every prime alone.
 
 What about a number that already is what we want? For $64=2^6$ all three multipliers are $1$. The question "smallest multiplier" always includes the possibility that nothing is missing.
 
@@ -553,7 +553,7 @@ A1.9 shows the same identity as a geometric sum. We only need the divisor.
 
 ### Where this goes next
 
-Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest number that divides both? We can read it from the exponents. But if the numbers are large and can't be factored easily, there is a much faster way that needs no primes at all. It is in N1.3, and it also gives the missing proof for this chapter.`
+Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest number that divides both? We can read it from the exponents. But if the numbers are large and cannot be factored easily, there is a much faster way that needs no primes at all. It is in N1.3, and it also gives the missing proof for this chapter.`
   },
   items: {
     "c-open": {
@@ -561,28 +561,28 @@ Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest num
       q: String.raw`Two more people split $720$ as $72\cdot10$ and as $16\cdot45$ and go on until nothing can be split. What do they find?`,
       choices: [String.raw`Both find four times $2$, twice $3$ and once $5$.`, String.raw`The first one finds more pieces, because $72$ is greater than $45$.`, String.raw`Both find six pieces, but different ones.`, String.raw`The second one never finds a $5$, because $16$ has none.`],
       answer: "A",
-      solution: String.raw`$72\cdot10=(2^3\cdot3^2)(2\cdot5)$ and $16\cdot45=2^4\cdot(3^2\cdot5)$. Both give $2^4\cdot3^2\cdot5$, which are seven pieces. It is also just one more factor $2$ than in $360$. The size of the first two factors doesn't matter.`
+      solution: String.raw`$72\cdot10=(2^3\cdot3^2)(2\cdot5)$ and $16\cdot45=2^4\cdot(3^2\cdot5)$. Both give $2^4\cdot3^2\cdot5$, which are seven pieces. It is also just one more factor $2$ than in $360$. The size of the first two factors does not matter.`
     },
     "ex-11a": {
       kind: "example", slug: "2011-amc-8-24",
       title: "One of them must be 2",
-      solution: String.raw`The sum $10001$ is odd. So one of the primes is even and one is odd. The only even prime is $2$, so the other number is $9999$. But $9999=9\cdot1111$ isn't prime. There is no way at all, choice (A).
+      solution: String.raw`The sum $10001$ is odd. So one of the primes is even and one is odd. The only even prime is $2$, so the other number is $9999$. But $9999=9\cdot1111$ is not prime. There is no way at all, choice (A).
 
 We had to check one number and not five thousand.`
     },
     "c-prime": {
       kind: "checkpoint",
       q: String.raw`Which statement is true?`,
-      choices: [String.raw`Every odd number between $30$ and $40$ that isn't divisible by $3$ is prime.`, String.raw`The number $1$ is prime, because it has only the divisor $1$.`, String.raw`If $n<121$ is composite, then $2$, $3$, $5$ or $7$ divides $n$.`, String.raw`The number $119$ is prime, because $119=6\cdot20-1$.`],
+      choices: [String.raw`Every odd number between $30$ and $40$ that is not divisible by $3$ is prime.`, String.raw`The number $1$ is prime, because it has only the divisor $1$.`, String.raw`If $n<121$ is composite, then $2$, $3$, $5$ or $7$ divides $n$.`, String.raw`The number $119$ is prime, because $119=6\cdot20-1$.`],
       answer: "C",
-      solution: String.raw`A composite number below $121$ has a prime factor below $11$ by the {{ref:thm-root}}. So the third statement is true. The first one fails for $35$. The last one is tempting, but $119=7\cdot17$. The position next to a multiple of $6$ is necessary for a prime greater than $3$, but it isn't enough.`
+      solution: String.raw`A composite number below $121$ has a prime factor below $11$ by the {{ref:thm-root}}. So the third statement is true. The first one fails for $35$. The last one is tempting, but $119=7\cdot17$. The position next to a multiple of $6$ is necessary for a prime greater than $3$, but it is not enough.`
     },
     "ex-02b": {
       kind: "example", slug: "2002-amc-10b-15",
       title: "Four primes at once",
-      solution: String.raw`The numbers $A-B$ and $A+B$ have the same parity. They are primes. If both were $2$, then $B$ would be $0$. So they are odd, which means that one of $A$ and $B$ is even. This one is $2$. It can't be $A$, because $A-B$ is positive and $B\ge2$. So $B=2$.
+      solution: String.raw`The numbers $A-B$ and $A+B$ have the same parity. They are primes. If both were $2$, then $B$ would be $0$. So they are odd, which means that one of $A$ and $B$ is even. This one is $2$. It cannot be $A$, because $A-B$ is positive and $B\ge2$. So $B=2$.
 
-Now $A-2$, $A$ and $A+2$ are primes. Their distances are $2$ and $4$, so they leave three different remainders on division by $3$. One of them is a multiple of $3$, and the only prime multiple of $3$ is $3$ itself. If $A=3$, then $A-2=1$ isn't prime. So $A-2=3$, and the primes are $3,5,7$.
+Now $A-2$, $A$ and $A+2$ are primes. Their distances are $2$ and $4$, so they leave three different remainders on division by $3$. One of them is a multiple of $3$, and the only prime multiple of $3$ is $3$ itself. If $A=3$, then $A-2=1$ is not prime. So $A-2=3$, and the primes are $3,5,7$.
 
 The four primes are $5,2,3,7$, and their sum is $17$. It is prime, choice (E).`
     },
@@ -596,15 +596,15 @@ The four primes are $5,2,3,7$, and their sum is $17$. It is prime, choice (E).`
     },
     "a-12c": {
       kind: "practice", slug: "2012-calgary-junior-math-contest-1", answer: "2, 3, 7", prompt: "Enter the three numbers, separated by commas.",
-      solution: String.raw`Three odd primes have an odd sum. So $2$ is one of them. The others have the sum $10$ and are different, so they are $3$ and $7$, because $5+5$ isn't allowed. The numbers are $2,3,7$.`
+      solution: String.raw`Three odd primes have an odd sum. So $2$ is one of them. The others have the sum $10$ and are different, so they are $3$ and $7$, because $5+5$ is not allowed. The numbers are $2,3,7$.`
     },
     "a-21f": {
       kind: "practice", slug: "2021-fermat-contest-5", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We look for a prime. We have $6=2\cdot3$, $27=3\cdot9$, $39=3\cdot13$ and $77=7\cdot11$. The number $53$ isn't divisible by $2,3,5,7$, so it is prime. This is choice (C).`
+      solution: String.raw`We look for a prime. We have $6=2\cdot3$, $27=3\cdot9$, $39=3\cdot13$ and $77=7\cdot11$. The number $53$ is not divisible by $2,3,5,7$, so it is prime. This is choice (C).`
     },
     "a-20f": {
       kind: "practice", slug: "2020-fermat-contest-6", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The numbers $12$ and $21$ are multiples of $3$, and $16$ is a square. The digit sum of $26$ is $8$, which isn't prime. The digit sum of $14$ is $5$. So the answer is choice (B).`
+      solution: String.raw`The numbers $12$ and $21$ are multiples of $3$, and $16$ is a square. The digit sum of $26$ is $8$, which is not prime. The digit sum of $14$ is $5$. So the answer is choice (B).`
     },
     "a-02f": {
       kind: "practice", slug: "2002-fermat-contest-4", answer: "C", prompt: "Enter the letter of your choice.",
@@ -612,7 +612,7 @@ The four primes are $5,2,3,7$, and their sum is $17$. It is prime, choice (E).`
     },
     "a-07p": {
       kind: "practice", slug: "2007-pascal-contest-13", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both primes are odd, because $10-2=8$ isn't prime. The sums are $3+7$ and $5+5$, and the primes are different. So the product is $21$, choice (B).`
+      solution: String.raw`Both primes are odd, because $10-2=8$ is not prime. The sums are $3+7$ and $5+5$, and the primes are different. So the product is $21$, choice (B).`
     },
     "a-03p": {
       kind: "practice", slug: "2003-pascal-contest-9", answer: "C", prompt: "Enter the letter of your choice.",
@@ -646,7 +646,7 @@ The four primes are $5,2,3,7$, and their sum is $17$. It is prime, choice (E).`
       kind: "practice", slug: "2007-fermat-contest-13", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The number $0$ is joined to $M$ and $R$. So these are primes themselves, and only $5$ and $7$ are left. Since $R+2$ is prime, $R=5$ and $M=7$.
 
-For the other corners there are $1,4,6$. The number $Q$ is joined to $3$, and $3+1$ and $3+6$ aren't prime, so $Q=4$. The number $P$ is joined to $2$, so $P$ is odd and $P=1$. Then $N=6$. The sums $6+7$, $6+1$, $6+5$, $4+7$ and $4+1$ are prime, too.
+For the other corners there are $1,4,6$. The number $Q$ is joined to $3$, and $3+1$ and $3+6$ are not prime, so $Q=4$. The number $P$ is joined to $2$, so $P$ is odd and $P=1$. Then $N=6$. The sums $6+7$, $6+1$, $6+5$, $4+7$ and $4+1$ are prime, too.
 
 The sum is $7+6+1+4=18$, choice (C).`
     },
@@ -680,11 +680,11 @@ For the largest prime begin at the top: $97$ is prime and $9+7=16$. For the smal
     },
     "a-20b": {
       kind: "practice", slug: "2020-amc-10b-4", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We have $a+b=90$. Test small primes for $b$: $2\to88$, $3\to87$, $5\to85$, $7\to83$. The first three partners aren't prime, but $83$ is. The answer is $7$, choice (D).`
+      solution: String.raw`We have $a+b=90$. Test small primes for $b$: $2\to88$, $3\to87$, $5\to85$, $7\to83$. The first three partners are not prime, but $83$ is. The answer is $7$, choice (D).`
     },
     "a-24a": {
       kind: "practice", slug: "2024-amc-10a-3", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A sum with $2$ and four odd primes is even. So all five primes are odd. The smallest sum is $3+5+7+11+13=39$, which isn't prime. If we change it as little as possible, $13$ becomes $17$, and the sum is $43$. A sum of $41$ isn't possible, because there is no prime $15$. The number $43$ is prime, and its digit sum is $7$, choice (B).`
+      solution: String.raw`A sum with $2$ and four odd primes is even. So all five primes are odd. The smallest sum is $3+5+7+11+13=39$, which is not prime. If we change it as little as possible, $13$ becomes $17$, and the sum is $43$. A sum of $41$ is not possible, because there is no prime $15$. The number $43$ is prime, and its digit sum is $7$, choice (B).`
     },
     "a-24u": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-8", answer: "D", prompt: "Enter the letter of your choice.",
@@ -716,11 +716,11 @@ For the largest prime begin at the top: $97$ is prime and $9+7=16$. For the smal
     },
     "a-73a": {
       kind: "practice", slug: "1973-ahsme-3", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For a large difference one prime must be small. Test $126-p$: $3\to123=3\cdot41$, $5\to121=11^2$, $7\to119=7\cdot17$, $11\to115=5\cdot23$, $13\to113$. The number $113$ is prime, because $2,3,5,7$ don't divide it. The difference is $113-13=100$, choice (B).`
+      solution: String.raw`For a large difference one prime must be small. Test $126-p$: $3\to123=3\cdot41$, $5\to121=11^2$, $7\to119=7\cdot17$, $11\to115=5\cdot23$, $13\to113$. The number $113$ is prime, because $2,3,5,7$ do not divide it. The difference is $113-13=100$, choice (B).`
     },
     "a-02a": {
       kind: "practice", slug: "2002-amc-10a-15", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A prime with two digits can't end in $2,4,6$ or $5$. So these are the tens digits, and $1,3,7,9$ are the units digits. The sum is $10(2+4+5+6)+(1+3+7+9)=190$, choice (E). For example $23+41+59+67=190$.`
+      solution: String.raw`A prime with two digits cannot end in $2,4,6$ or $5$. So these are the tens digits, and $1,3,7,9$ are the units digits. The sum is $10(2+4+5+6)+(1+3+7+9)=190$, choice (E). For example $23+41+59+67=190$.`
     },
     "a-15b": {
       kind: "practice", slug: "2015-amc-10b-11", answer: "B", prompt: "Enter the letter of your choice.",
@@ -735,7 +735,7 @@ If the smallest number is $11$, the others must have a sum of at most $31$ and a
     "a-06a": {
       kind: "practice", slug: "2006-amc-8-25", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What do the parities of the three visible numbers say?`],
-      solution: String.raw`The visible numbers $44$ and $38$ are even, and $59$ is odd. The three sums are equal. So the prime behind $59$ has another parity than the other two. Two different primes behind $44$ and $38$ can't both be $2$. So the prime behind $59$ is $2$, and the sum is $61$. The other primes are $61-44=17$ and $61-38=23$. The average is $\frac{2+17+23}3=14$, choice (B).`
+      solution: String.raw`The visible numbers $44$ and $38$ are even, and $59$ is odd. The three sums are equal. So the prime behind $59$ has another parity than the other two. Two different primes behind $44$ and $38$ cannot both be $2$. So the prime behind $59$ is $2$, and the sum is $61$. The other primes are $61-44=17$ and $61-38=23$. The average is $\frac{2+17+23}3=14$, choice (B).`
     },
     "a-13u": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-16", answer: "A", prompt: "Enter the letter of your choice.",
@@ -746,12 +746,12 @@ And $11$ are enough. If they pick these primes, every composite number up to $10
     },
     "a-01l": {
       kind: "practice", slug: "2001-lehigh-math-contest-16", answer: "7", prompt: "Enter a number.",
-      solution: String.raw`Small differences occur: $1=3-2$, $2=5-3$, $3=5-2$, $4=7-3$, $5=7-2$, $6=11-5$. For $7$ one of the primes is even, so the primes are $2$ and $9$. But $9$ isn't prime. The answer is $7$.`
+      solution: String.raw`Small differences occur: $1=3-2$, $2=5-3$, $3=5-2$, $4=7-3$, $5=7-2$, $6=11-5$. For $7$ one of the primes is even, so the primes are $2$ and $9$. But $9$ is not prime. The answer is $7$.`
     },
     "a-02c": {
       kind: "practice", slug: "2002-amc-12a-17", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which digits can't stand at the end?`],
-      solution: String.raw`The digits $4$, $6$ and $8$ can't be units digits of a prime. So each of them contributes at least $40$, $60$ and $80$. The other digits contribute at least their own value. So the sum is at least $180+1+2+3+5+7+9=207$. The set $\{41,67,89,2,3,5\}$ reaches it. The answer is choice (B).`
+      hints: [String.raw`Which digits cannot stand at the end?`],
+      solution: String.raw`The digits $4$, $6$ and $8$ cannot be units digits of a prime. So each of them contributes at least $40$, $60$ and $80$. The other digits contribute at least their own value. So the sum is at least $180+1+2+3+5+7+9=207$. The set $\{41,67,89,2,3,5\}$ reaches it. The answer is choice (B).`
     },
     "a-94a": {
       kind: "practice", slug: "1994-ahsme-21", answer: "C", prompt: "Enter the letter of your choice.",
@@ -762,7 +762,7 @@ And $11$ are enough. If they pick these primes, every composite number up to $10
       title: "A block that repeats",
       solution: String.raw`Let $B$ be the number with the first three digits. Then $Z=1000B+B=1001B=7\cdot11\cdot13\cdot B$. So $7$, $11$ and $13$ divide $Z$, and of the choices only $11$ is one of these.
 
-The other choices don't always divide. For $B=100$ the number is $100100=1001\cdot100=2^2\cdot5^2\cdot7\cdot11\cdot13$. It has no factor $19$, $101$ or $37$, and $1111=11\cdot101$. The answer is choice (A).`
+The other choices do not always divide. For $B=100$ the number is $100100=1001\cdot100=2^2\cdot5^2\cdot7\cdot11\cdot13$. It has no factor $19$, $101$ or $37$, and $1111=11\cdot101$. The answer is choice (A).`
     },
     "ex-07t": {
       kind: "example", slug: "2007-amc-10a-22",
@@ -843,7 +843,7 @@ The sum of the factors is $5$. It is also $30-(a+b+c+d+e)$. So the sum is $25$, 
     },
     "b-99c": {
       kind: "practice", slug: "1999-cayley-contest-17", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2000=2^4\cdot5^3$. The three factors $5$ must be three digits $5$. The rest $2^4=16$ isn't a digit, so we need at least two more digits. The pairs are $2,8$ and $4,4$. (With $1$ we would need more digits.) The smallest number begins with $2$: it is $25558$. The digit sum is $25$, choice (C).`
+      solution: String.raw`$2000=2^4\cdot5^3$. The three factors $5$ must be three digits $5$. The rest $2^4=16$ is not a digit, so we need at least two more digits. The pairs are $2,8$ and $4,4$. (With $1$ we would need more digits.) The smallest number begins with $2$: it is $25558$. The digit sum is $25$, choice (C).`
     },
     "b-03f": {
       kind: "practice", slug: "2003-fermat-contest-16", answer: "C", prompt: "Enter the letter of your choice.",
@@ -889,7 +889,7 @@ The factor with $29$ is $29$ or $87$. If it were $29$, the other two would have 
     },
     "b-13h": {
       kind: "practice", slug: "2013-hmmt-november-general-1", answer: "24", prompt: "Enter a number.",
-      solution: String.raw`The smallest product of four primes is $2^4=16$, and it is a square. The next one replaces a $2$ by a $3$: $2^3\cdot3=24$. It isn't a square. The answer is $24$.`
+      solution: String.raw`The smallest product of four primes is $2^4=16$, and it is a square. The next one replaces a $2$ by a $3$: $2^3\cdot3=24$. It is not a square. The answer is $24$.`
     },
     "b-18a": {
       kind: "practice", slug: "2018-amc-8-14", answer: "D", prompt: "Enter the letter of your choice.",
@@ -917,13 +917,13 @@ The factor with $29$ is $29$ or $87$. If it were $29$, the other two would have 
     },
     "b-18r": {
       kind: "practice", slug: "2018-arml-individual-1", answer: "23", prompt: "Enter a number.",
-      solution: String.raw`Don't multiply. Take out common factors:
+      solution: String.raw`Do not multiply. Take out common factors:
 $$\begin{aligned}N&=517(2018+2812)+666(2812+2018)\\&=4830\cdot1183.\end{aligned}$$
 Here $4830=2\cdot3\cdot5\cdot7\cdot23$ and $1183=7\cdot169=7\cdot13^2$. The greatest prime factor is $23$.`
     },
     "b-05a": {
       kind: "practice", slug: "2005-amc-12a-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2005=5\cdot401$, and $401$ is prime, because $2,3,5,7,11,13,17,19$ don't divide it. The digit sum is at most $27$, so it is $5$ and the number is $401$. (The digit sum $1$ would need the number $2005$.) Indeed $4+0+1=5$. So $A=4$, choice (D).`
+      solution: String.raw`$2005=5\cdot401$, and $401$ is prime, because $2,3,5,7,11,13,17,19$ do not divide it. The digit sum is at most $27$, so it is $5$ and the number is $401$. (The digit sum $1$ would need the number $2005$.) Indeed $4+0+1=5$. So $A=4$, choice (D).`
     },
     "b-11a": {
       kind: "practice", slug: "2011-amc-10a-10", answer: "B", prompt: "Enter the letter of your choice.",
@@ -944,7 +944,7 @@ The factor $140+x$ is between $140$ and $280$. The divisors of $4002$ are $1,2,3
 - $6$ and $3$: the others have the product $8$, so $2,4$. The sum is $15$.
 - $3$ and $3$: the others have the product $16$, so $4,4$. The sum is $14$.
 
-The sum $18$ doesn't occur, choice (E).`
+The sum $18$ does not occur, choice (E).`
     },
     "b-06b": {
       kind: "practice", slug: "2006-amc-10b-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -957,7 +957,7 @@ For $11$ we would need $4B=11-5J$, which is $6$ or $1$. Both fail. For $23$ we h
       q: String.raw`Which number is a perfect cube?`,
       choices: [String.raw`$2^3\cdot3^2$`, String.raw`$3\cdot3\cdot3\cdot3$`, String.raw`$9^2\cdot3$`, String.raw`$4^3\cdot9^3$`],
       answer: "D",
-      solution: String.raw`$4^3\cdot9^3=36^3$. Written with primes it is $2^6\cdot3^6$, with multiples of $3$ as exponents. In the first choice the exponent $2$ is wrong. The second one is $3^4$ and the third one is $3^5$. It isn't enough to see the digit $3$ somewhere.`
+      solution: String.raw`$4^3\cdot9^3=36^3$. Written with primes it is $2^6\cdot3^6$, with multiples of $3$ as exponents. In the first choice the exponent $2$ is wrong. The second one is $3^4$ and the third one is $3^5$. It is not enough to see the digit $3$ somewhere.`
     },
     "ex-02p": {
       kind: "example", slug: "2002-pascal-contest-23",
@@ -1036,9 +1036,9 @@ There are $8$ triples, choice (B).`
     "pf-dup": {
       kind: "practice", proof: true,
       problem: String.raw`Show that $a^2=2b^2$ has no solution in positive integers $a$ and $b$.`,
-      solution: String.raw`Look at the exponent of $2$ on both sides. In $a^2$ it is even, and in $b^2$ it is even, too. In $2b^2$ it is one more, so it is odd. But a number has only one prime factorization. So the two sides can't be equal.
+      solution: String.raw`Look at the exponent of $2$ on both sides. In $a^2$ it is even, and in $b^2$ it is even, too. In $2b^2$ it is one more, so it is odd. But a number has only one prime factorization. So the two sides cannot be equal.
 
-We didn't have to make any number smaller or test cases. One exponent decides.`
+We did not have to make any number smaller or test cases. One exponent decides.`
     },
     "d-18r": {
       kind: "practice", slug: "2018-arml-individual-2", answer: "28", prompt: "Enter a number.",
@@ -1054,7 +1054,7 @@ We didn't have to make any number smaller or test cases. One exponent decides.`
       title: "How often can we divide?",
       solution: String.raw`$4000=2^5\cdot5^3$, so
 $$4000\left(\frac25\right)^n=2^{5+n}\cdot5^{3-n}.$$
-This is an integer exactly when both exponents are at least $0$. Since $2$ and $5$ are different primes, a missing $5$ can't be replaced by factors $2$. So $n\ge-5$ and $n\le3$. These are the $9$ integers from $-5$ to $3$, choice (E).`
+This is an integer exactly when both exponents are at least $0$. Since $2$ and $5$ are different primes, a missing $5$ cannot be replaced by factors $2$. So $n\ge-5$ and $n\le3$. These are the $9$ integers from $-5$ to $3$, choice (E).`
     },
     "c-euc": {
       kind: "checkpoint",
@@ -1078,7 +1078,7 @@ This is an integer exactly when both exponents are at least $0$. Since $2$ and $
     },
     "f-03c": {
       kind: "practice", slug: "2003-columbus-state-tournament-30", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$6x^2-5x+1=(2x-1)(3x-1)$. One factor must be $1$ or $-1$. If $2x-1=1$, then $x=1$ and the value is $1\cdot2=2$. If $2x-1=-1$ or $3x-1=-1$, then $x=0$ and the value is $1$. The case $3x-1=1$ isn't possible. So $2$ is the only prime value, choice (C).`
+      solution: String.raw`$6x^2-5x+1=(2x-1)(3x-1)$. One factor must be $1$ or $-1$. If $2x-1=1$, then $x=1$ and the value is $1\cdot2=2$. If $2x-1=-1$ or $3x-1=-1$, then $x=0$ and the value is $1$. The case $3x-1=1$ is not possible. So $2$ is the only prime value, choice (C).`
     },
     "f-24c": {
       kind: "practice", slug: "2024-calgary-junior-math-contest-6", answer: "25", prompt: "Enter a number.",
@@ -1162,7 +1162,7 @@ Now use the last expression: $2\cdot55p+550p=660p$ and $8\cdot55p+12\cdot55=440p
     },
     "f-69a": {
       kind: "practice", slug: "1969-ahsme-23", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The numbers are $n!+k$ with $k=2,3,\dots,n-1$. The number $k$ is one of the factors of $n!$. So $k$ divides $n!$ and $n!+k$. Since $n!+k>k$, it isn't prime. There are $0$ primes, choice (A).`
+      solution: String.raw`The numbers are $n!+k$ with $k=2,3,\dots,n-1$. The number $k$ is one of the factors of $n!$. So $k$ divides $n!$ and $n!+k$. Since $n!+k>k$, it is not prime. There are $0$ primes, choice (A).`
     },
     "f-80a": {
       kind: "practice", slug: "1980-ahsme-15", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1255,7 +1255,7 @@ For $s=1,2$ the number $13s-1$ is $12,25$. So $m=5$. For $t=1,2,3$ the number $1
     "ex-12a": {
       kind: "example", slug: "2012-amc-8-18",
       title: "Composite, but well hidden",
-      solution: String.raw`A composite number that isn't a square and has no prime factor below $50$ is a product of at least two primes from $53,59,61,\dots$ The smallest product of two different ones is $53\cdot59=3127$. Two equal ones give a square, and three factors give much more.
+      solution: String.raw`A composite number that is not a square and has no prime factor below $50$ is a product of at least two primes from $53,59,61,\dots$ The smallest product of two different ones is $53\cdot59=3127$. Two equal ones give a square, and three factors give much more.
 
 So the answer is $3127$, choice (A). A person who tests only the primes up to $50$ would believe that this number is prime.`
     },
@@ -1269,14 +1269,14 @@ We are told that there are at most two prime factors. So these two are the prime
     "ex-21f": {
       kind: "example", slug: "2021-fall-amc-10b-8",
       title: "The square root is close",
-      solution: String.raw`$16383=2^{14}-1=(2^7-1)(2^7+1)=127\cdot129$, and $129=3\cdot43$. The number $127$ is prime, because $2,3,5,7,11$ don't divide it. So the greatest prime factor is $127$, with the digit sum $10$, choice (C).`
+      solution: String.raw`$16383=2^{14}-1=(2^7-1)(2^7+1)=127\cdot129$, and $129=3\cdot43$. The number $127$ is prime, because $2,3,5,7,11$ do not divide it. So the greatest prime factor is $127$, with the digit sum $10$, choice (C).`
     },
     "c-test": {
       kind: "checkpoint",
       q: String.raw`A student wants to know if $2^{15}-1$ is prime. Which argument is correct?`,
-      choices: [String.raw`It is odd and doesn't end in $5$, so it is prime.`, String.raw`It is prime, because $2^3-1=7$ and $2^5-1=31$ are prime.`, String.raw`It is composite, because $2^{15}-1=(2^3)^5-1$ is divisible by $7$.`, String.raw`It is composite, because $15$ is odd.`],
+      choices: [String.raw`It is odd and does not end in $5$, so it is prime.`, String.raw`It is prime, because $2^3-1=7$ and $2^5-1=31$ are prime.`, String.raw`It is composite, because $2^{15}-1=(2^3)^5-1$ is divisible by $7$.`, String.raw`It is composite, because $15$ is odd.`],
       answer: "C",
-      solution: String.raw`By the {{ref:thm-anbn}} with $a=2^3=8$ and $b=1$ the number $7$ divides $8^5-1$. Indeed $32767=7\cdot4681$. A few prime examples don't prove anything about the next one. And $2^7-1=127$ is prime, although $7$ is odd.`
+      solution: String.raw`By the {{ref:thm-anbn}} with $a=2^3=8$ and $b=1$ the number $7$ divides $8^5-1$. Indeed $32767=7\cdot4681$. A few prime examples do not prove anything about the next one. And $2^7-1=127$ is prime, although $7$ is odd.`
     },
     "k-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-5", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1284,11 +1284,11 @@ We are told that there are at most two prime factors. So these two are the prime
     },
     "k-09c": {
       kind: "practice", slug: "2009-columbus-state-tournament-14", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Factor each pair: $2009^2-2008^2=2009+2008$, and so on down to $3^2-2^2=3+2$. So $n=2+3+\dots+2009=\frac{2008\cdot2011}2=1004\cdot2011=2^2\cdot251\cdot2011$. (There are $2008$ terms, and the first and the last have the sum $2011$.) The number $512$ doesn't divide it, choice (E).`
+      solution: String.raw`Factor each pair: $2009^2-2008^2=2009+2008$, and so on down to $3^2-2^2=3+2$. So $n=2+3+\dots+2009=\frac{2008\cdot2011}2=1004\cdot2011=2^2\cdot251\cdot2011$. (There are $2008$ terms, and the first and the last have the sum $2011$.) The number $512$ does not divide it, choice (E).`
     },
     "k-15c": {
       kind: "practice", slug: "2015-columbus-state-tournament-4", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Factor: $2015(2015^4-1)=2015(2015-1)(2015+1)(2015^2+1)$. Count the factors $2$. We have $2014=2\cdot1007$ and $2016=2^5\cdot63$. The number $2015^2+1$ is even, but a square of an odd number is $1$ more than a multiple of $4$, so it has only one factor $2$. Together there are $1+5+1=7$. So $16$ and $32$ divide the number, and $256=2^8$ and $512$ don't. The answer is choice (E).`
+      solution: String.raw`Factor: $2015(2015^4-1)=2015(2015-1)(2015+1)(2015^2+1)$. Count the factors $2$. We have $2014=2\cdot1007$ and $2016=2^5\cdot63$. The number $2015^2+1$ is even, but a square of an odd number is $1$ more than a multiple of $4$, so it has only one factor $2$. Together there are $1+5+1=7$. So $16$ and $32$ divide the number, and $256=2^8$ and $512$ do not. The answer is choice (E).`
     },
     "k-18p": {
       kind: "practice", slug: "2018-pumac-division-b-number-theory-1", answer: "127", prompt: "Enter a number.",
@@ -1300,7 +1300,7 @@ We are told that there are at most two prime factors. So these two are the prime
     },
     "k-24m": {
       kind: "practice", slug: "2024-mbmt-upper-number-theory-5", answer: "257", prompt: "Enter a number.",
-      solution: String.raw`Write everything with $2$: $16^2=2^8$ and $4^4=2^8$. So $x=2^{16}+2\cdot2^8+1=(2^8+1)^2=257^2$. The number $257$ is prime, because $2,3,5,7,11,13$ don't divide it and $17^2=289$. The answer is $257$.`
+      solution: String.raw`Write everything with $2$: $16^2=2^8$ and $4^4=2^8$. So $x=2^{16}+2\cdot2^8+1=(2^8+1)^2=257^2$. The number $257$ is prime, because $2,3,5,7,11,13$ do not divide it and $17^2=289$. The answer is $257$.`
     },
     "k-11p": {
       kind: "practice", slug: "2011-pumac-division-b-number-theory-1", answer: "31", prompt: "Enter a number.",
@@ -1359,7 +1359,7 @@ Both factors must be prime. The pairs are $39,41$; $49,51$; $59,61$; $69,71$; $7
     },
     "k-11l": {
       kind: "practice", slug: "2011-lehigh-math-contest-33", answer: "7,37", prompt: "Enter all primes, separated by commas.",
-      solution: String.raw`Factor in pairs: $x^2(x-11)-107(x-11)=(x-11)(x^2-107)$. One factor must be $1$ or $-1$. If $x^2-107=\pm1$, then $x^2$ is $108$ or $106$, which aren't squares. So $x=12$ or $x=10$. The values are $1\cdot37$ and $(-1)\cdot(-7)$. The primes are $7$ and $37$.`
+      solution: String.raw`Factor in pairs: $x^2(x-11)-107(x-11)=(x-11)(x^2-107)$. One factor must be $1$ or $-1$. If $x^2-107=\pm1$, then $x^2$ is $108$ or $106$, which are not squares. So $x=12$ or $x=10$. The values are $1\cdot37$ and $(-1)\cdot(-7)$. The primes are $7$ and $37$.`
     },
     "k-11u": {
       kind: "practice", slug: "2011-umd-hsmc-part-i-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1415,7 +1415,7 @@ The last two factors are $65$ and $63$. So these numbers divide it, choice (C).`
     },
     "r-19b": {
       kind: "practice", slug: "2019-amc-10b-2", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A counterexample is a number $n$ that isn't prime and for which $n-2$ isn't prime, either. The numbers $11$ and $19$ are prime. For $15$ and $21$ we get the primes $13$ and $19$. For $27$ we get $25$, which isn't prime. The answer is choice (E).`
+      solution: String.raw`A counterexample is a number $n$ that is not prime and for which $n-2$ is not prime, either. The numbers $11$ and $19$ are prime. For $15$ and $21$ we get the primes $13$ and $19$. For $27$ we get $25$, which is not prime. The answer is choice (E).`
     },
     "r-11a": {
       kind: "practice", slug: "2011-amc-8-17", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1424,15 +1424,15 @@ The last two factors are $65$ and $63$. So these numbers divide it, choice (C).`
     "r-20l": {
       kind: "practice", slug: "2020-lehigh-math-contest-14", answer: "4,5,6", prompt: "Enter all values, separated by commas.",
       hints: [String.raw`What remainder can a square leave on division by $5$?`],
-      solution: String.raw`A square leaves the remainder $0$, $1$ or $4$ on division by $5$, because $0^2,1^2,2^2,3^2,4^2$ leave $0,1,4,4,1$, and adding $5$ to $n$ doesn't change the remainder of $n^2$.
+      solution: String.raw`A square leaves the remainder $0$, $1$ or $4$ on division by $5$, because $0^2,1^2,2^2,3^2,4^2$ leave $0,1,4,4,1$, and adding $5$ to $n$ does not change the remainder of $n^2$.
 
-So $5q=n^2$, $5q=n^2-1=(n-1)(n+1)$ or $5q=n^2-4=(n-2)(n+2)$ with the prime $q=\lfloor\frac{n^2}5\rfloor$. In the first case $n=5$ and $q=5$. In the other two cases one of the factors is $5$ or $1$, because $5q$ has only the prime factors $5$ and $q$. For $(n-1)(n+1)$: $n-1=5$ gives $q=7$, $n+1=5$ gives $q=3$, and $n-1=1$ gives $3$, which isn't a multiple of $5$. For $(n-2)(n+2)$: $n-2=5$ gives $q=9$, $n+2=5$ gives $q=1$, and $n-2=1$ gives $q=1$. These aren't prime.
+So $5q=n^2$, $5q=n^2-1=(n-1)(n+1)$ or $5q=n^2-4=(n-2)(n+2)$ with the prime $q=\lfloor\frac{n^2}5\rfloor$. In the first case $n=5$ and $q=5$. In the other two cases one of the factors is $5$ or $1$, because $5q$ has only the prime factors $5$ and $q$. For $(n-1)(n+1)$: $n-1=5$ gives $q=7$, $n+1=5$ gives $q=3$, and $n-1=1$ gives $3$, which is not a multiple of $5$. For $(n-2)(n+2)$: $n-2=5$ gives $q=9$, $n+2=5$ gives $q=1$, and $n-2=1$ gives $q=1$. These are not prime.
 
 So $n$ is $4$, $5$ or $6$.`
     },
     "r-19u": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-6", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number is a product of at least two primes greater than $100$, and they aren't equal, because it isn't a square. The smallest is $101\cdot103=10403$. The digit sum is $8$, choice (B).`
+      solution: String.raw`The number is a product of at least two primes greater than $100$, and they are not equal, because it is not a square. The smallest is $101\cdot103=10403$. The digit sum is $8$, choice (B).`
     },
     "r-18u": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-10", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1446,7 +1446,7 @@ So $n$ is $4$, $5$ or $6$.`
     "r-claim": {
       kind: "practice", answer: "D", prompt: "Enter the letter of the true statement.",
       problem: String.raw`Let $n$ be an integer greater than $1$. Which statement is always true? (A) If $n^2$ is divisible by $12$, then $n$ is divisible by $12$. (B) If $n$ has no prime factor below $10$, then $n$ is prime. (C) If $n$ is odd, then $n$ or $n+2$ is prime. (D) If $n^2$ is divisible by $12$, then $n$ is divisible by $6$. (E) If $n$ is a cube, then $3$ divides $n$.`,
-      solution: String.raw`Let $12=2^2\cdot3$ divide $n^2$. Then $2$ and $3$ occur in $n^2$, so they occur in $n$, and $6\mid n$. This is (D). For $n=6$ we have $36$, so (A) is false. The number $121$ is a counterexample to (B). For (C) take $n=25$, because $27$ isn't prime. For (E) take $n=8$. The true statement is (D).`
+      solution: String.raw`Let $12=2^2\cdot3$ divide $n^2$. Then $2$ and $3$ occur in $n^2$, so they occur in $n$, and $6\mid n$. This is (D). For $n=6$ we have $36$, so (A) is false. The number $121$ is a counterexample to (B). For (C) take $n=25$, because $27$ is not prime. For (E) take $n=8$. The true statement is (D).`
     },
     "r-22b": {
       kind: "practice", slug: "2022-amc-10b-13", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1456,7 +1456,7 @@ So $m^2=5184=2^6\cdot3^4$ and $m=72$. The primes are $71$ and $73$. The next pri
     },
     "r-14b": {
       kind: "practice", slug: "2014-amc-10b-12", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The largest divisors belong to the smallest ones: the divisor $d$ has the partner $\frac nd$. The number is $2014\cdot10^6$. The digit sum is $7$, so $3$ doesn't divide it, and then $6$ doesn't, either. Also $7$ doesn't, because $2014=2\cdot19\cdot53$. So the smallest divisors are $1,2,4,5,8$, and the fifth-largest one is $\frac{2014000000}8=251750000$, choice (C).`
+      solution: String.raw`The largest divisors belong to the smallest ones: the divisor $d$ has the partner $\frac nd$. The number is $2014\cdot10^6$. The digit sum is $7$, so $3$ does not divide it, and then $6$ does not, either. Also $7$ does not, because $2014=2\cdot19\cdot53$. So the smallest divisors are $1,2,4,5,8$, and the fifth-largest one is $\frac{2014000000}8=251750000$, choice (C).`
     },
     "r-06l": {
       kind: "practice", slug: "2006-lehigh-math-contest-9", answer: "159", prompt: "Enter a number.",
@@ -1476,7 +1476,7 @@ So $d\ge6$. Then $a$ is odd and $a\ne3$, because $a+d$ would be a multiple of $3
       hints: [String.raw`Can you see a square that contains $n^4$ and $400$?`],
       solution: String.raw`Make a square with $n^4$ and $400$: $(n^2+20)^2=n^4+40n^2+400$. So
 $$\begin{aligned}f(n)&=(n^2+20)^2-400n^2\\&=(n^2-20n+20)(n^2+20n+20).\end{aligned}$$
-The second factor is greater than $1$. So the first one must be $1$: $n^2-20n+19=(n-1)(n-19)=0$. For $n=1$ we get $41$, a prime. For $n=19$ we get $361+380+20=761$. It isn't divisible by $2,3,5,7,11,13,17,19,23$, and $29^2=841$. So it is prime. The sum is $802$, choice (E).`
+The second factor is greater than $1$. So the first one must be $1$: $n^2-20n+19=(n-1)(n-19)=0$. For $n=1$ we get $41$, a prime. For $n=19$ we get $361+380+20=761$. It is not divisible by $2,3,5,7,11,13,17,19,23$, and $29^2=841$. So it is prime. The sum is $802$, choice (E).`
     },
     "ch-02h": {
       kind: "practice", slug: "2002-hmmt-february-algebra-2", answer: "2", prompt: "Enter a number.",
@@ -1487,10 +1487,10 @@ Now $(y-x)(y+x)=12$ with two even factors, so they are $2$ and $6$. Then $x=2$, 
     },
     "ch-95a": {
       kind: "practice", slug: "1995-aime-10", answer: "215", prompt: "Enter a number.",
-      hints: [String.raw`Which numbers can't be reached if you subtract $42$ several times?`, String.raw`How do five of these differences behave on division by $5$?`],
+      hints: [String.raw`Which numbers cannot be reached if you subtract $42$ several times?`, String.raw`How do five of these differences behave on division by $5$?`],
       solution: String.raw`Let $n$ be such a number. Then $n-42$, $n-84$, $n-126$, … are never composite. As long as they are positive, they are prime or $1$.
 
-Suppose that $n>210$. Then the five numbers $n-42,n-84,\dots,n-210$ are positive. Two of them differ by $42j$ with $1\le j\le4$, and this isn't a multiple of $5$. So the five numbers leave different remainders on division by $5$. One of them is a multiple of $5$, and as it isn't composite, it is $5$. So $n=5+42k$ with $k\le5$, and $n\le215$.
+Suppose that $n>210$. Then the five numbers $n-42,n-84,\dots,n-210$ are positive. Two of them differ by $42j$ with $1\le j\le4$, and this is not a multiple of $5$. So the five numbers leave different remainders on division by $5$. One of them is a multiple of $5$, and as it is not composite, it is $5$. So $n=5+42k$ with $k\le5$, and $n\le215$.
 
 Is $n=215$ really possible? The differences are $173$, $131$, $89$, $47$ and $5$, and all are prime. So the answer is $215$.`
     },
@@ -1505,7 +1505,7 @@ Is $340=2^2\cdot5\cdot17$ possible? Then $n$ is a multiple of $2^2\cdot5\cdot17\
     },
     "ch-13a": {
       kind: "practice", slug: "2013-amc-10a-21", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What fraction of the treasure does the last pirate get?`, String.raw`Which primes must be cancelled, and how often?`],
+      hints: [String.raw`What fraction of the treasure does the last pirate get?`, String.raw`Which primes must be canceled, and how often?`],
       solution: String.raw`After the $k$th pirate the fraction $\frac{12-k}{12}$ of the coins is left. If $N$ is the number of coins, the 12th pirate takes everything that remains:
 $$N\cdot\frac{11}{12}\cdot\frac{10}{12}\cdots\frac1{12}=N\cdot\frac{11!}{12^{11}}.$$
 Now $11!=2^8\cdot3^4\cdot5^2\cdot7\cdot11$ and $12^{11}=2^{22}\cdot3^{11}$. So the number is
@@ -1521,7 +1521,7 @@ A denominator $1\cdot2\cdots j$ has only factors that $1925\cdot12^j$ contains: 
       hints: [String.raw`How can you write both sums with $c$ alone?`],
       solution: String.raw`The numbers are $c-2,\dots,c+2$. So $b+c+d=3c$ is a square and $a+b+c+d+e=5c$ is a cube.
 
-Let $c=3^x5^y\cdots$. For the prime $3$: $x+1$ is even and $3\mid x$, so $x\ge3$. For the prime $5$: $y$ is even and $3\mid y+1$, so $y\ge2$. Other primes aren't needed. So $c=27\cdot25=675$. Check: $3c=2025=45^2$ and $5c=3375=15^3$.`
+Let $c=3^x5^y\cdots$. For the prime $3$: $x+1$ is even and $3\mid x$, so $x\ge3$. For the prime $5$: $y$ is even and $3\mid y+1$, so $y\ge2$. Other primes are not needed. So $c=27\cdot25=675$. Check: $3c=2025=45^2$ and $5c=3375=15^3$.`
     },
     "ch-16h": {
       kind: "practice", slug: "2016-hmmt-february-algebra-2", answer: "1,2,4", prompt: "Enter all values, separated by commas.",

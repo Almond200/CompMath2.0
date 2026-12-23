@@ -6,15 +6,15 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-1/C1.5"] = {
   title: "Finite Probability and Conditional Events",
   opening: {
-    body: String.raw`Two dice are thrown and the numbers are added. The sum can be $2,3,4,\dots,12$. That's eleven possible sums. "So the sum is $7$ with a chance of one in eleven," says Tom. "And it's $12$ with the same chance."
+    body: String.raw`Two dice are thrown and the numbers are added. The sum can be $2,3,4,\dots,12$. That is eleven possible sums. "So the sum is $7$ with a chance of one in eleven," says Tom. "And it is $12$ with the same chance."
 
-Lena has thrown two dice many times while playing board games. She has seen many sevens and only a few twelves. Who's right, and what's wrong with the other argument?
+Lena has thrown two dice many times while playing board games. She has seen many sevens and only a few twelves. Who is right, and what is wrong with the other argument?
 
 {{fig:dice}}
 
-{{ref:fig:dice}} shows a red die and a blue die. Each of the $36$ squares is one way the two dice can fall. There's no reason why one square should come up more often than another. Six squares have the sum $7$, but only one has the sum $12$. So a $7$ is six times as likely as a $12$. The eleven sums are all possible, but they aren't equally likely.
+{{ref:fig:dice}} shows a red die and a blue die. Each of the $36$ squares is one way the two dice can fall. There is no reason why one square should come up more often than another. Six squares have the sum $7$, but only one has the sum $12$. So a $7$ is six times as likely as a $12$. The eleven sums are all possible, but they are not equally likely.
 
-This is the main question of the chapter: which results are equally likely? If we know that, probability is counting, and we've learned to count in the first four chapters.
+This is the main question of the chapter: which results are equally likely? If we know that, probability is counting, and we have learned to count in the first four chapters.
 
 {{item:c-open}}
 
@@ -34,11 +34,11 @@ If a sample space has $n$ outcomes and all are equally likely, then an event $E$
 $$P(E)=\frac kn=\frac{\text{number of outcomes in }E}{\text{number of all outcomes}}.$$
 :::
 
-The word "fair" for a coin or a die, and the words "at random" for a choice, tell us that the outcomes are equally likely. A probability is always between $0$ and $1$. An event with probability $0$ can't happen, and an event with probability $1$ always happens.
+The word "fair" for a coin or a die, and the words "at random" for a choice, tell us that the outcomes are equally likely. A probability is always between $0$ and $1$. An event with probability $0$ cannot happen, and an event with probability $1$ always happens.
 
 ### Choose the outcomes well
 
-We may often choose how much detail an outcome has. For two coins we can list $HH,HT,TH,TT$. These four are equally likely. If we list "two heads, one head, no head", the middle result is twice as likely as the others, because it's made of $HT$ and $TH$. It doesn't matter whether the coins look the same or not. We may always imagine that one is red and one is blue. The coins fall in the same way.
+We may often choose how much detail an outcome has. For two coins we can list $HH,HT,TH,TT$. These four are equally likely. If we list "two heads, one head, no head", the middle result is twice as likely as the others, because it is made of $HT$ and $TH$. It does not matter whether the coins look the same or not. We may always imagine that one is red and one is blue. The coins fall in the same way.
 
 So before we divide, we ask: is each outcome in my list as likely as every other one? For things that are drawn at random without looking, each set of objects is as likely as every other set of the same size. So equal objects must be told apart when we count, as if they had numbers.
 
@@ -115,7 +115,7 @@ Sometimes two events are equally likely because we can exchange the roles of two
 {{item:a-02}}`
     },
     "C1.5.2": {
-      body: String.raw`An event and its opposite share all outcomes between them. We write $\overline A$ for the event that $A$ doesn't happen. It's the complement, which we called $A^{c}$ in Section C1.1.1. For events the bar is more common. As with sets, $A\cup B$ means "A or B or both", and $A\cap B$ means "both A and B". The rules are the counting rules of Section C1.3.4, divided by the number of all outcomes.
+      body: String.raw`An event and its opposite share all outcomes between them. We write $\overline A$ for the event that $A$ does not happen. It is the complement, which we called $A^{c}$ in Section C1.1.1. For events the bar is more common. As with sets, $A\cup B$ means "A or B or both", and $A\cap B$ means "both A and B". The rules are the counting rules of Section C1.3.4, divided by the number of all outcomes.
 
 :::theorem thm-rules | Complement and union | the rules for complement and union
 For any events $A$ and $B$ of an experiment,
@@ -123,19 +123,19 @@ $$P(\overline A)=1-P(A),$$
 $$P(A\cup B)=P(A)+P(B)-P(A\cap B).$$
 :::
 
-If $A$ and $B$ can't happen together, the last term is $0$. Then we call them __disjoint__ or __mutually exclusive__, and their probabilities simply add.
+If $A$ and $B$ cannot happen together, the last term is $0$. Then we call them __disjoint__ or __mutually exclusive__, and their probabilities simply add.
 
 These rules hold for all experiments, not only for equally likely outcomes. In general each outcome has its own probability, and all of them have the sum $1$. The probability of an event is the sum over its outcomes. In $P(A)+P(B)$ the outcomes in both events are added twice, so we subtract them once.
 
 ### "At least one"
 
-"At least one six in four throws" has many cases. Its opposite is "no six", and that's a single count: $5^4$ of the $6^4$ outcomes. So the probability is $1-\frac{625}{1296}=\frac{671}{1296}$, a little more than one half.
+"At least one six in four throws" has many cases. Its opposite is "no six", and that is a single count: $5^4$ of the $6^4$ outcomes. So the probability is $1-\frac{625}{1296}=\frac{671}{1296}$, a little more than one half.
 
 {{item:ex-22}}
 
 {{item:ex-18}}
 
-### What the two probabilities don't tell us
+### What the two probabilities do not tell us
 
 {{item:ex-83}}
 
@@ -186,9 +186,9 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
     "C1.5.3": {
       body: String.raw`Someone throws two dice behind a screen and tells us: "The sum is $10$ or more." How likely is it now that both dice show the same number?
 
-We look at the $36$ squares again. The message leaves only six of them: $(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)$. They're still equally likely among themselves. Two of them have equal numbers. So the probability is now $\frac26=\frac13$. Without the message it was $\frac16$.
+We look at the $36$ squares again. The message leaves only six of them: $(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)$. They are still equally likely among themselves. Two of them have equal numbers. So the probability is now $\frac26=\frac13$. Without the message it was $\frac16$.
 
-Information removes outcomes. What's left becomes the new sample space. We write $P(A\mid B)$ for the probability of $A$ when we know that $B$ has happened, and we read it "the probability of $A$ given $B$".
+Information removes outcomes. What is left becomes the new sample space. We write $P(A\mid B)$ for the probability of $A$ when we know that $B$ has happened, and we read it "the probability of $A$ given $B$".
 
 :::definition def-cond | Conditional probability | conditional probability
 If $P(B)>0$, then
@@ -223,7 +223,7 @@ In Section C1.2.3 we found the $12$ words made of the letters $A,A,B,C$. Six beg
 
 {{fig:words}}
 
-In both cases somebody tells us that the word doesn't begin with $C$. How likely is it now that it begins with $A$? In the first experiment nine equally likely words are left, and six begin with $A$: $\frac69=\frac23$. In the second experiment $A$ and $B$ are left with equal weights $\frac13$, so it's $\frac12$. {{ref:fig:words}} shows the weights. The words are the same and the message is the same, but the way of choosing isn't. So we always ask how the outcome was chosen.
+In both cases somebody tells us that the word does not begin with $C$. How likely is it now that it begins with $A$? In the first experiment nine equally likely words are left, and six begin with $A$: $\frac69=\frac23$. In the second experiment $A$ and $B$ are left with equal weights $\frac13$, so it is $\frac12$. {{ref:fig:words}} shows the weights. The words are the same and the message is the same, but the way of choosing is not. So we always ask how the outcome was chosen.
 
 {{item:c-cond}}
 
@@ -292,9 +292,9 @@ In both cases somebody tells us that the word doesn't begin with $C$. How likely
 {{item:c-09l}}`
     },
     "C1.5.4": {
-      body: String.raw`We toss a coin and it shows heads. Does this change the chance of heads on the next toss? No, the coin has no memory. We draw a card and it's an ace. Does this change the chance that the next card is an ace? If we put the first card back, no. If we keep it, yes: only $3$ aces are left among $51$ cards.
+      body: String.raw`We toss a coin and it shows heads. Does this change the chance of heads on the next toss? No, the coin has no memory. We draw a card and it is an ace. Does this change the chance that the next card is an ace? If we put the first card back, no. If we keep it, yes: only $3$ aces are left among $51$ cards.
 
-If knowing $B$ doesn't change the probability of $A$, then $P(A\mid B)=P(A)$. With {{ref:def-cond}} this means $P(A\cap B)=P(A)P(B)$.
+If knowing $B$ does not change the probability of $A$, then $P(A\mid B)=P(A)$. With {{ref:def-cond}} this means $P(A\cap B)=P(A)P(B)$.
 
 :::definition def-ind | Independent events | independence
 The events $A$ and $B$ are independent if
@@ -305,9 +305,9 @@ In the same way we multiply for several tosses, throws or draws with replacement
 
 {{item:ex-stripe}}
 
-### Independent isn't the same as disjoint
+### Independent is not the same as disjoint
 
-In the last Example we used both words. They mean very different things. Suppose $A$ and $B$ are disjoint and both are possible. If $B$ happens, $A$ is impossible. So $B$ tells us a lot about $A$, and the events aren't independent. In fact $P(A\cap B)=0$, but $P(A)P(B)>0$.
+In the last Example we used both words. They mean very different things. Suppose $A$ and $B$ are disjoint and both are possible. If $B$ happens, $A$ is impossible. So $B$ tells us a lot about $A$, and the events are not independent. In fact $P(A\cap B)=0$, but $P(A)P(B)>0$.
 
 {{item:ex-arml}}
 
@@ -388,13 +388,13 @@ Both give a "random sum" from $2$ to $12$. In the second experiment every sum ha
 
 ### Independent, though the sum contains the die
 
-Let $A$ be the event "the red die shows $3$". Let $B$ be "the sum is $7$" and $C$ "the sum is $8$". Are $A$ and $B$ independent? The sum contains the red die, so we expect that they aren't. We calculate:
+Let $A$ be the event "the red die shows $3$". Let $B$ be "the sum is $7$" and $C$ "the sum is $8$". Are $A$ and $B$ independent? The sum contains the red die, so we expect that they are not. We calculate:
 $$P(A)=\tfrac16,\quad P(B)=\tfrac6{36}=\tfrac16,\quad P(A\cap B)=\tfrac1{36}.$$
-So $P(A\cap B)=P(A)P(B)$, and $A$ and $B$ __are__ independent. There's a simple reason. Whatever the red die shows, exactly one number on the blue die completes the sum $7$.
+So $P(A\cap B)=P(A)P(B)$, and $A$ and $B$ __are__ independent. There is a simple reason. Whatever the red die shows, exactly one number on the blue die completes the sum $7$.
 
-For $C$ it's different: $P(C)=\frac5{36}$, but $P(A\cap C)=\frac1{36}$ isn't $\frac16\cdot\frac5{36}$. If the red die shows a $1$, the sum $8$ is impossible. So a $3$ makes the sum $8$ a bit more likely.
+For $C$ it is different: $P(C)=\frac5{36}$, but $P(A\cap C)=\frac1{36}$ is not $\frac16\cdot\frac5{36}$. If the red die shows a $1$, the sum $8$ is impossible. So a $3$ makes the sum $8$ a bit more likely.
 
-So events can overlap and be independent, or overlap and not be independent. We can't see it from the words. We have to check the product.
+So events can overlap and be independent, or overlap and not be independent. We cannot see it from the words. We have to check the product.
 
 {{item:ex-01}}
 
@@ -447,15 +447,15 @@ So events can overlap and be independent, or overlap and not be independent. We 
 ### Signals to look for
 
 - "At least one": the complement.
-- "Given that", "if it's known that", "the ball drawn is red": cross out the outcomes that don't fit.
+- "Given that", "if it is known that", "the ball drawn is red": cross out the outcomes that do not fit.
 - Several steps where the second depends on the first: a tree.
 - "Independently" or "with replacement": multiply.
 - "Drawn until …": imagine that the drawing goes on to the end.
-- Two people or two colors with the same role: exchange them, and halve what's left after the ties.
+- Two people or two colors with the same role: exchange them, and halve what is left after the ties.
 
 ### Common mistakes
 
-- Dividing by the number of results that aren't equally likely, such as the eleven sums of two dice.
+- Dividing by the number of results that are not equally likely, such as the eleven sums of two dice.
 - Adding probabilities of events that can happen together.
 - Taking "disjoint" for "independent".
 - Forgetting the weights when paths have different lengths.
@@ -479,9 +479,9 @@ Some experiments have infinitely many outcomes, such as a point chosen on a squa
       solution: String.raw`The numbers of Al, Bill and Cal are a list of three different numbers from $1$ to $10$. All $10\cdot9\cdot8=720$ lists are equally likely.
 
 Let Cal's number be $c$, Bill's $b$ and Al's $a$. We need $b$ to be a multiple of $c$, and $a$ a multiple of $b$, and all three are different.
-- For $c=1$: $b=2$ allows $a=4,6,8,10$. Then $b=3$ allows $6,9$, $b=4$ allows $8$, and $b=5$ allows $10$. That's $8$ lists.
+- For $c=1$: $b=2$ allows $a=4,6,8,10$. Then $b=3$ allows $6,9$, $b=4$ allows $8$, and $b=5$ allows $10$. That is $8$ lists.
 - For $c=2$: $b=4$ and $a=8$. Any other $b$ is at least $6$, and its next multiple is too large.
-- For $c\ge3$ we'd have $b\ge6$ and $a\ge12$.
+- For $c\ge3$ we would have $b\ge6$ and $a\ge12$.
 
 So there are $9$ lists, and the probability is $\frac9{720}=\frac1{80}$, choice (C).`
     },
@@ -491,10 +491,10 @@ So there are $9$ lists, and the probability is $\frac9{720}=\frac1{80}$, choice 
       solution: String.raw`We give the beads numbers in our mind. All $6!$ orders are equally likely, and each color pattern comes from $3!\cdot2!\cdot1!=12$ of them. So the $\frac{6!}{12}=60$ color patterns are equally likely, too.
 
 No two red beads may be neighbors. The three red places can be $135$, $136$, $146$ or $246$. The other three places get the two white beads and the blue one.
-- For $135$ and $246$ the other places aren't neighbors of each other. The blue bead can go to any of them: $3$ ways each.
+- For $135$ and $246$ the other places are not neighbors of each other. The blue bead can go to any of them: $3$ ways each.
 - For $136$ the others are $2,4,5$. The white beads may not take both $4$ and $5$, so the blue one is at $4$ or $5$: $2$ ways. The same holds for $146$.
 
-That's $3+3+2+2=10$ patterns. The probability is $\frac{10}{60}=\frac16$, choice (C).`
+That is $3+3+2+2=10$ patterns. The probability is $\frac{10}{60}=\frac16$, choice (C).`
     },
     "ex-10": {
       kind: "example", slug: "2010-amc-10a-18",
@@ -503,7 +503,7 @@ That's $3+3+2+2=10$ patterns. The probability is $\frac{10}{60}=\frac16$, choice
 
 If Bernardo has the $9$, he wins, since Silvia's number begins with at most $8$. There are $\binom82=28$ such sets, so $28\cdot56$ pairs.
 
-If he doesn't have the $9$, he also chooses from $1$ to $8$, just like Silvia. That's $56\cdot56$ pairs. In $56$ of them the numbers are equal. In the other $56\cdot55$ pairs each of the two is the larger one equally often, so Bernardo wins in $28\cdot55$.
+If he does not have the $9$, he also chooses from $1$ to $8$, just like Silvia. That is $56\cdot56$ pairs. In $56$ of them the numbers are equal. In the other $56\cdot55$ pairs each of the two is the larger one equally often, so Bernardo wins in $28\cdot55$.
 
 Together $28\cdot56+28\cdot55=28\cdot111$. The probability is $\frac{28\cdot111}{84\cdot56}=\frac{37}{56}$, choice (B).`
     },
@@ -544,7 +544,7 @@ Together $28\cdot56+28\cdot55=28\cdot111$. The probability is $\frac{28\cdot111}
     },
     "a-24b": {
       kind: "practice", slug: "2024-bmmt-individual-8", answer: "35/128", prompt: "Enter a fraction.",
-      solution: String.raw`It doesn't matter who tosses. Seven tosses have $2^7=128$ outcomes, and $\binom73=35$ of them have three heads: $\frac{35}{128}$.`
+      solution: String.raw`It does not matter who tosses. Seven tosses have $2^7=128$ outcomes, and $\binom73=35$ of them have three heads: $\frac{35}{128}$.`
     },
     "a-16b": {
       kind: "practice", slug: "2016-bmmt-individual-11", answer: "1/10", prompt: "Enter a fraction.",
@@ -614,7 +614,7 @@ Together $28\cdot56+28\cdot55=28\cdot111$. The probability is $\frac{28\cdot111}
     },
     "a-05b": {
       kind: "practice", slug: "2005-amc-10b-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $\binom82=28$ pairs of bills. A twenty with any other bill is enough: $1$ pair of twenties and $2\cdot6=12$ pairs with one twenty. Without a twenty only the two tens fit. That's $14$ pairs, so $\frac12$, choice (D).`
+      solution: String.raw`There are $\binom82=28$ pairs of bills. A twenty with any other bill is enough: $1$ pair of twenties and $2\cdot6=12$ pairs with one twenty. Without a twenty only the two tens fit. That is $14$ pairs, so $\frac12$, choice (D).`
     },
     "a-07w": {
       kind: "practice", slug: "2007-amc-10b-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -635,7 +635,7 @@ In the columns $1$ and $3$ the shaded rows are $1$ and $3$: three of the six num
 - $15$: never.
 - $19$: for even $n$, so $10$ exponents.
 
-That's $40$ of $100$ pairs: $\frac25$, choice (E).`
+That is $40$ of $100$ pairs: $\frac25$, choice (E).`
     },
     "a-02": {
       kind: "practice", slug: "2002-amc-10a-24", answer: "A", prompt: "Enter the letter of your choice.",
@@ -645,9 +645,9 @@ That's $40$ of $100$ pairs: $\frac25$, choice (E).`
     "ex-22": {
       kind: "example", slug: "2022-amc-10b-12",
       title: "How often do we need to try?",
-      solution: String.raw`In one roll of the pair, the sum is $7$ for $6$ of $36$ outcomes. So it isn't $7$ for $\frac56$ of them. In $n$ rolls there are $36^n$ outcomes, and $30^n$ of them have no $7$ at all. So the probability of at least one $7$ is $1-\left(\frac56\right)^n$.
+      solution: String.raw`In one roll of the pair, the sum is $7$ for $6$ of $36$ outcomes. So it is not $7$ for $\frac56$ of them. In $n$ rolls there are $36^n$ outcomes, and $30^n$ of them have no $7$ at all. So the probability of at least one $7$ is $1-\left(\frac56\right)^n$.
 
-We need $\left(\frac56\right)^n<\frac12$. For $n=3$ it's $\frac{125}{216}$, which is more than a half. For $n=4$ it's $\frac{625}{1296}$, which is less than $\frac{648}{1296}=\frac12$. So $n=4$, choice (C).`
+We need $\left(\frac56\right)^n<\frac12$. For $n=3$ it is $\frac{125}{216}$, which is more than a half. For $n=4$ it is $\frac{625}{1296}$, which is less than $\frac{648}{1296}=\frac12$. So $n=4$, choice (C).`
     },
     "ex-18": {
       kind: "example", slug: "2018-duke-math-meet-individual-5",
@@ -662,13 +662,13 @@ So $70+70-15=125$ sets fail and $85$ are good. The probability is $\frac{85}{210
     "ex-83": {
       kind: "example", slug: "1983-ahsme-26",
       title: "The smallest and the largest overlap",
-      solution: String.raw`From {{ref:thm-rules}}, $p=\frac34+\frac23-P(A\cup B)$. The union has a probability of at most $1$. So $p\ge\frac{17}{12}-1=\frac5{12}$. On the other hand, "both" can't be more likely than $B$ alone, so $p\le\frac23$.
+      solution: String.raw`From {{ref:thm-rules}}, $p=\frac34+\frac23-P(A\cup B)$. The union has a probability of at most $1$. So $p\ge\frac{17}{12}-1=\frac5{12}$. On the other hand, "both" cannot be more likely than $B$ alone, so $p\le\frac23$.
 
 Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and eight in $B$. If $B$ lies inside $A$, then $p=\frac8{12}$. If together they cover all twelve, then $5$ are in both. So the interval is $\left[\frac5{12},\frac23\right]$, choice (D).`
     },
     "c-uni2": {
       kind: "checkpoint",
-      q: String.raw`On a school day it rains with probability $0.5$, and the bus is late with probability $0.3$. With probability $0.2$ both happen. What is the probability that it doesn't rain and the bus isn't late?`,
+      q: String.raw`On a school day it rains with probability $0.5$, and the bus is late with probability $0.3$. With probability $0.2$ both happen. What is the probability that it does not rain and the bus is not late?`,
       choices: [String.raw`$0.4$`, String.raw`$0.2$`, String.raw`$0.35$`, String.raw`$0.8$`],
       answer: "A",
       solution: String.raw`At least one of the two happens with probability $0.5+0.3-0.2=0.6$. So neither happens with probability $0.4$. The answer $0.2$ comes from $1-0.5-0.3$, which subtracts the days with both twice. The answer $0.35=0.5\cdot0.7$ would need more than we know.`
@@ -695,7 +695,7 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-16b": {
       kind: "practice", slug: "2016-bmmt-individual-16", answer: "37/72", prompt: "Enter a fraction.",
-      solution: String.raw`We count the $6^4=1296$ outcomes in which no number of Alice is one of Bob's. If Alice has two equal numbers, $6$ outcomes, Bob has $5\cdot5=25$. If she has two different ones, $30$ outcomes, Bob has $4\cdot4=16$. That's $150+480=630$. So the probability is $\frac{666}{1296}=\frac{37}{72}$.`
+      solution: String.raw`We count the $6^4=1296$ outcomes in which no number of Alice is one of Bob's. If Alice has two equal numbers, $6$ outcomes, Bob has $5\cdot5=25$. If she has two different ones, $30$ outcomes, Bob has $4\cdot4=16$. That is $150+480=630$. So the probability is $\frac{666}{1296}=\frac{37}{72}$.`
     },
     "b-15": {
       kind: "practice", slug: "2015-amc-8-7", answer: "E", prompt: "Enter the letter of your choice.",
@@ -711,7 +711,7 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-14", answer: "175/256", prompt: "Enter a fraction.",
-      solution: String.raw`In one turn a pair of heads fails to appear in $3$ of $4$ outcomes. In four turns it's $3^4=81$ of $256$. So $\frac{256-81}{256}=\frac{175}{256}$.`
+      solution: String.raw`In one turn a pair of heads fails to appear in $3$ of $4$ outcomes. In four turns it is $3^4=81$ of $256$. So $\frac{256-81}{256}=\frac{175}{256}$.`
     },
     "b-91": {
       kind: "practice", slug: "1991-ahsme-13", answer: "D", prompt: "Enter the letter of your choice.",
@@ -719,15 +719,15 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-01": {
       kind: "practice", slug: "2001-amc-8-18", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The product isn't a multiple of $5$ if no die shows a $5$: $25$ of $36$ pairs. So $\frac{11}{36}$, choice (D).`
+      solution: String.raw`The product is not a multiple of $5$ if no die shows a $5$: $25$ of $36$ pairs. So $\frac{11}{36}$, choice (D).`
     },
     "b-02": {
       kind: "practice", slug: "2002-amc-12b-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The product isn't a multiple of $3$ if neither number is one. The eight-sided die has $6$ such numbers and the other one has $4$: $\frac{6\cdot4}{48}=\frac12$. So the answer is $\frac12$, choice (C).`
+      solution: String.raw`The product is not a multiple of $3$ if neither number is one. The eight-sided die has $6$ such numbers and the other one has $4$: $\frac{6\cdot4}{48}=\frac12$. So the answer is $\frac12$, choice (C).`
     },
     "b-20": {
       kind: "practice", slug: "2020-bmt-discrete-math-2", answer: "3", prompt: "Enter a number.",
-      solution: String.raw`There are $\binom{100}2=4950$ pairs. The product isn't a multiple of $4$ if both numbers are odd, $\binom{50}2=1225$ pairs, or if one is odd and the other one is even but not a multiple of $4$, $50\cdot25=1250$ pairs. Together $2475$, exactly half. So the probability is $\frac12$ and $m+n=3$.`
+      solution: String.raw`There are $\binom{100}2=4950$ pairs. The product is not a multiple of $4$ if both numbers are odd, $\binom{50}2=1225$ pairs, or if one is odd and the other one is even but not a multiple of $4$, $50\cdot25=1250$ pairs. Together $2475$, exactly half. So the probability is $\frac12$ and $m+n=3$.`
     },
     "b-09c": {
       kind: "practice", slug: "2009-amc-10b-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -735,40 +735,40 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-21f": {
       kind: "practice", slug: "2021-fall-amc-10b-14", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The product isn't a multiple of $4$ in two cases. All six numbers are odd: $3^6$ outcomes. Or exactly one is even, and it's $2$ or $6$: $6\cdot2\cdot3^5=4\cdot3^6$ outcomes. Together $5\cdot3^6$ of $6^6$, which is $\frac5{64}$. So the probability is $\frac{59}{64}$, choice (C).`
+      solution: String.raw`The product is not a multiple of $4$ in two cases. All six numbers are odd: $3^6$ outcomes. Or exactly one is even, and it is $2$ or $6$: $6\cdot2\cdot3^5=4\cdot3^6$ outcomes. Together $5\cdot3^6$ of $6^6$, which is $\frac5{64}$. So the probability is $\frac{59}{64}$, choice (C).`
     },
     "b-18a": {
       kind: "practice", slug: "2018-amc-8-23", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $\binom83=56$ triangles. A triangle without a side of the octagon has three vertices without neighbors. We count these with one fixed vertex, as in Section C1.3.1: for a fixed vertex the other two come from $5$ vertices in a row and aren't neighbors, $\binom42=6$ ways. For all $8$ vertices that's $48$, and each triangle is counted three times: $16$. So $\frac{40}{56}=\frac57$, choice (D).`
+      solution: String.raw`There are $\binom83=56$ triangles. A triangle without a side of the octagon has three vertices without neighbors. We count these with one fixed vertex, as in Section C1.3.1: for a fixed vertex the other two come from $5$ vertices in a row and are not neighbors, $\binom42=6$ ways. For all $8$ vertices that is $48$, and each triangle is counted three times: $16$. So $\frac{40}{56}=\frac57$, choice (D).`
     },
     "b-12": {
       kind: "practice", slug: "2012-amc-12b-13", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Set the two expressions equal. When does the equation have no solution?`],
-      solution: String.raw`$x^2+ax+b=x^2+cx+d$ means $(a-c)x=d-b$. If $a\ne c$, there's a solution. If $a=c$, there's one only if $b=d$. So the parabolas don't meet when $a=c$ and $b\ne d$. That's $6\cdot1$ of $36$ pairs $(a,c)$ and $30$ of $36$ pairs $(b,d)$: $\frac16\cdot\frac56=\frac5{36}$. The answer is $\frac{31}{36}$, choice (D).`
+      solution: String.raw`$x^2+ax+b=x^2+cx+d$ means $(a-c)x=d-b$. If $a\ne c$, there is a solution. If $a=c$, there is one only if $b=d$. So the parabolas do not meet when $a=c$ and $b\ne d$. That is $6\cdot1$ of $36$ pairs $(a,c)$ and $30$ of $36$ pairs $(b,d)$: $\frac16\cdot\frac56=\frac5{36}$. The answer is $\frac{31}{36}$, choice (D).`
     },
     "b-19s": {
       kind: "practice", slug: "2019-smt-general-18", answer: "893/1020", prompt: "Enter a fraction.",
-      hints: [String.raw`Which numbers of colors aren't allowed?`],
+      hints: [String.raw`Which numbers of colors are not allowed?`],
       solution: String.raw`There are $\binom{18}4=3060$ sets. One color: $0+\binom44+\binom54+\binom64=1+5+15=21$ sets. Four colors: one of each, $3\cdot4\cdot5\cdot6=360$ sets. So $3060-381=2679$ sets are allowed. The probability is $\frac{2679}{3060}=\frac{893}{1020}$.`
     },
     "b-09": {
       kind: "practice", slug: "2009-amc-10a-24", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`When does the plane miss the inside of the cube?`],
-      solution: String.raw`The plane misses the inside only if the three vertices lie on one face. {{ref:fig:cube}} shows a triple on a face and a triple that isn't. Each of the $6$ faces has $\binom43=4$ triples, and no triple lies on two faces. So $24$ of $\binom83=56$ triples miss it. The probability is $\frac{32}{56}=\frac47$, choice (C).
+      solution: String.raw`The plane misses the inside only if the three vertices lie on one face. {{ref:fig:cube}} shows a triple on a face and a triple that is not. Each of the $6$ faces has $\binom43=4$ triples, and no triple lies on two faces. So $24$ of $\binom83=56$ triples miss it. The probability is $\frac{32}{56}=\frac47$, choice (C).
 
 {{fig:cube}}`
     },
     "ex-73": {
       kind: "example", slug: "1973-ahsme-23",
       title: "Two cards, but how many outcomes?",
-      solution: String.raw`It's tempting to say: the card is either red-red or red-blue, so the chance is $\frac12$. But the message "the upper side is red" isn't equally likely for the two cards.
+      solution: String.raw`It is tempting to say: the card is either red-red or red-blue, so the chance is $\frac12$. But the message "the upper side is red" is not equally likely for the two cards.
 
 We take the four __sides__ as outcomes. Each side is on top with the same probability $\frac14$. Three sides are red, and we know that one of these is on top. Two of the three belong to the red-red card. So the probability is $\frac23$, choice (D).`
     },
     "ex-05s": {
       kind: "example", slug: "2005-amc-10a-18",
       title: "Outcomes with different weights",
-      solution: String.raw`We write the winners in order, such as $ABAA$. A series with $4$ games has the probability $\frac1{16}$ and one with $5$ games $\frac1{32}$. So the series don't have the same weight.
+      solution: String.raw`We write the winners in order, such as $ABAA$. A series with $4$ games has the probability $\frac1{16}$ and one with $5$ games $\frac1{32}$. So the series do not have the same weight.
 
 We know that $B$ won the second game and $A$ won the series. The possible series are
 - $ABAA$ with the weight $\frac1{16}=\frac2{32}$,
@@ -796,7 +796,7 @@ Box 3 then has five marbles, two gold ones in the first case and one in the seco
       solution: String.raw`In {{ref:fig:tree}} two paths end with a red ball. The path through $A$ has the probability $\frac12\cdot\frac23=\frac13$, and the path through $B$ has $\frac12\cdot\frac14=\frac18$. We know that one of these two paths happened. So we compare them:
 $$P(A\mid\text{red})=\frac{\frac13}{\frac13+\frac18}=\frac{8}{8+3}=\frac8{11}.$$
 
-What if we put all balls in one bag and draw a red one? Then two of the three red balls come from $A$, and the chance is $\frac23$. That's a different experiment. In the bag all seven balls are equally likely. With the two boxes a ball in $A$ is drawn with the probability $\frac16$ and a ball in $B$ only with $\frac18$.`
+What if we put all balls in one bag and draw a red one? Then two of the three red balls come from $A$, and the chance is $\frac23$. That is a different experiment. In the bag all seven balls are equally likely. With the two boxes a ball in $A$ is drawn with the probability $\frac16$ and a ball in $B$ only with $\frac18$.`
     },
     "c-cond": {
       kind: "checkpoint",
@@ -808,9 +808,9 @@ What if we put all balls in one bag and draw a red one? Then two of the three re
     "ex-test": {
       kind: "example", slug: "2010-columbus-state-tournament-45",
       title: "A good test and a rare disease",
-      solution: String.raw`We think of $1000$ people. About $10$ of them have the disease and $990$ don't. The test finds $9$ of the $10$. It's also wrong for $10\%$ of the $990$ healthy people, and that's $99$ people.
+      solution: String.raw`We think of $1000$ people. About $10$ of them have the disease and $990$ do not. The test finds $9$ of the $10$. It is also wrong for $10\%$ of the $990$ healthy people, and that is $99$ people.
 
-So $108$ people get the message that they have the disease, but only $9$ of them do: $\frac9{108}\approx8\%$, choice (D). The test isn't bad. But there are so many more healthy people that even a small share of them is more than all the sick ones.`
+So $108$ people get the message that they have the disease, but only $9$ of them do: $\frac9{108}\approx8\%$, choice (D). The test is not bad. But there are so many more healthy people that even a small share of them is more than all the sick ones.`
     },
     "c-07": {
       kind: "practice", slug: "2007-columbus-state-tournament-10", answer: "C", prompt: "Enter the letter of your choice.",
@@ -834,7 +834,7 @@ So $108$ people get the message that they have the disease, but only $9$ of them
     },
     "c-15m": {
       kind: "practice", slug: "2015-mbmt-lower-counting-7", answer: "13/50", prompt: "Enter a fraction.",
-      solution: String.raw`After two cards that aren't spades are seen, the first card is one of the other $50$ cards, all equally likely. All $13$ spades are among them. So $\frac{13}{50}$.`
+      solution: String.raw`After two cards that are not spades are seen, the first card is one of the other $50$ cards, all equally likely. All $13$ spades are among them. So $\frac{13}{50}$.`
     },
     "c-24l": {
       kind: "practice", slug: "2024-lehigh-math-contest-5", answer: "3/10", prompt: "Enter a fraction.",
@@ -858,7 +858,7 @@ So $108$ people get the message that they have the disease, but only $9$ of them
     },
     "c-20f": {
       kind: "practice", slug: "2020-fermat-contest-20", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $27$ dots. The face with $n$ dots loses one with the probability $\frac n{27}$. The top face is odd if it's one of $3,5,7$ and lost no dot, or one of $2,4,6$ and lost one. The three odd faces give $3-\frac{3+5+7}{27}$ and the three even ones give $\frac{2+4+6}{27}$, and each face is on top with $\frac16$:
+      solution: String.raw`There are $27$ dots. The face with $n$ dots loses one with the probability $\frac n{27}$. The top face is odd if it is one of $3,5,7$ and lost no dot, or one of $2,4,6$ and lost one. The three odd faces give $3-\frac{3+5+7}{27}$ and the three even ones give $\frac{2+4+6}{27}$, and each face is on top with $\frac16$:
 $$\frac16\left(3-\frac{15}{27}+\frac{12}{27}\right)=\frac16\cdot\frac{78}{27}=\frac{13}{27}.$$
 This is choice (C).`
     },
@@ -876,7 +876,7 @@ This is choice (C).`
     },
     "c-word": {
       kind: "practice", answer: "2/3", prompt: "Enter a fraction.",
-      problem: String.raw`A word made of the letters A, A, B, C is chosen at random from the $12$ different words. It doesn't begin with A. What is the probability that it ends with A?`,
+      problem: String.raw`A word made of the letters A, A, B, C is chosen at random from the $12$ different words. It does not begin with A. What is the probability that it ends with A?`,
       solution: String.raw`Three words begin with $B$ and three with $C$. After $B$ come the letters $A,A,C$ in some order: $AAC,ACA,CAA$. Two of these end with $A$. The same holds for $C$. So $4$ of $6$ words end with $A$, and the probability is $\frac23$.`
     },
     "c-19m": {
@@ -891,7 +891,7 @@ The term for $n=3$ is $10\cdot216=2160$. So the probability is $\frac{2160}{1680
     },
     "c-09a": {
       kind: "practice", slug: "2009-amc-10a-18", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Of $100$ children $60$ play soccer, and $24$ of these swim. So $36$ play soccer and don't swim. In all $70$ don't swim. $\frac{36}{70}\approx51\%$, choice (D).`
+      solution: String.raw`Of $100$ children $60$ play soccer, and $24$ of these swim. So $36$ play soccer and do not swim. In all $70$ do not swim. $\frac{36}{70}\approx51\%$, choice (D).`
     },
     "c-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-32", answer: "E", prompt: "Enter the letter of your choice.",
@@ -899,7 +899,7 @@ The term for $n=3$ is $10\cdot216=2160$. So the probability is $\frac{2160}{1680
     },
     "c-13h": {
       kind: "practice", slug: "2013-hmmt-february-combinatorics-2", answer: "2/7", prompt: "Enter a fraction.",
-      solution: String.raw`Let $s$ be the probability that she sings on Saturday. She sings on Sunday only if she didn't sing on Saturday: $(1-s)\cdot\frac7{10}=\frac12$. So $1-s=\frac57$ and $s=\frac27$.`
+      solution: String.raw`Let $s$ be the probability that she sings on Saturday. She sings on Sunday only if she did not sing on Saturday: $(1-s)\cdot\frac7{10}=\frac12$. So $1-s=\frac57$ and $s=\frac27$.`
     },
     "c-16h": {
       kind: "practice", slug: "2016-hmmt-november-general-2", answer: "1/63", prompt: "Enter a fraction.",
@@ -936,7 +936,7 @@ In the first case the other two phones work half of the time and always, so the 
     "c-11a": {
       kind: "practice", slug: "2011-amc-10a-21", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`In which cases do the two pairs weigh the same?`],
-      solution: String.raw`Two genuine coins weigh the same as two genuine coins. A mixed pair weighs the same as another mixed pair. Two counterfeit coins can't be matched. So there are two cases.
+      solution: String.raw`Two genuine coins weigh the same as two genuine coins. A mixed pair weighs the same as another mixed pair. Two counterfeit coins cannot be matched. So there are two cases.
 - Both pairs genuine: $\binom82\binom62=28\cdot15=420$ ways.
 - Both pairs mixed: $2\cdot8$ ways for the first pair and $1\cdot7$ for the second one: $112$ ways.
 
@@ -973,9 +973,9 @@ A cube is put in randomly, so its painted face is a hidden one with the probabil
     "c-ind": {
       kind: "checkpoint",
       q: String.raw`Two events $A$ and $B$ have $P(A)=\frac12$ and $P(B)=\frac13$. Which statement must be true?`,
-      choices: [String.raw`If they're disjoint, they're independent.`, String.raw`If they're independent, they can happen together.`, String.raw`$P(A\cap B)=\frac16$`, String.raw`$P(A\cup B)=\frac56$`],
+      choices: [String.raw`If they are disjoint, they are independent.`, String.raw`If they are independent, they can happen together.`, String.raw`$P(A\cap B)=\frac16$`, String.raw`$P(A\cup B)=\frac56$`],
       answer: "B",
-      solution: String.raw`For independent events $P(A\cap B)=\frac16>0$, so both can happen together. That's the second statement. The third one holds only for independent events, and the fourth one only for disjoint events. The first one is false: for disjoint events $P(A\cap B)=0$, not $\frac16$.`
+      solution: String.raw`For independent events $P(A\cap B)=\frac16>0$, so both can happen together. That is the second statement. The third one holds only for independent events, and the fourth one only for disjoint events. The first one is false: for disjoint events $P(A\cap B)=0$, not $\frac16$.`
     },
     "d-23": {
       kind: "practice", slug: "2023-mbmt-lower-counting-4", answer: "1/256", prompt: "Enter a fraction.",
@@ -1015,7 +1015,7 @@ A cube is put in randomly, so its painted face is a hidden one with the probabil
     },
     "d-13a": {
       kind: "practice", slug: "2021-fall-amc-10a-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A ball needs at least three of the other five to have the other color. So each color must occur at least three times, which means three of each. Then the condition really holds. That's $\binom63=20$ of $64$ colorings: $\frac5{16}$, choice (D).`
+      solution: String.raw`A ball needs at least three of the other five to have the other color. So each color must occur at least three times, which means three of each. Then the condition really holds. That is $\binom63=20$ of $64$ colorings: $\frac5{16}$, choice (D).`
     },
     "d-89": {
       kind: "practice", slug: "1989-ajhsme-25", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1097,7 +1097,7 @@ So $m+n=71$.`
     "d-88": {
       kind: "practice", slug: "1988-ahsme-28", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Find one value of $p$ first. Then think about what happens when $p$ comes close to $1$.`],
-      solution: String.raw`$10p^3(1-p)^2=\frac{144}{625}$ means $p^3(1-p)^2=\frac{72}{3125}$. For $p=\frac25$ we get $\frac8{125}\cdot\frac9{25}=\frac{72}{3125}$, which fits. For $p=\frac35$ we get $\frac{108}{3125}$, which is too large, and for $p=\frac45$ we get $\frac{64}{3125}$, which is too small. So there's another solution between $\frac35$ and $\frac45$. So $p$ isn't determined, choice (D).`
+      solution: String.raw`$10p^3(1-p)^2=\frac{144}{625}$ means $p^3(1-p)^2=\frac{72}{3125}$. For $p=\frac25$ we get $\frac8{125}\cdot\frac9{25}=\frac{72}{3125}$, which fits. For $p=\frac35$ we get $\frac{108}{3125}$, which is too large, and for $p=\frac45$ we get $\frac{64}{3125}$, which is too small. So there is another solution between $\frac35$ and $\frac45$. So $p$ is not determined, choice (D).`
     },
     "ex-01": {
       kind: "example", slug: "2001-amc-10-23",
@@ -1115,18 +1115,18 @@ So we only need the probability that the fifth chip is red. Every chip is equall
 
 There are $\binom{12}2=66$ pairs. The sum $7$ comes from $1+6$, $2+5$ and $3+4$, and each number exists twice: $3\cdot2\cdot2=12$ pairs. So the probability is $\frac{12}{66}=\frac2{11}$, choice (D).
 
-With two normal dice it would be $\frac16$. Here it's a little more, because two equal numbers are less likely now, and they never have the sum $7$.`
+With two normal dice it would be $\frac16$. Here it is a little more, because two equal numbers are less likely now, and they never have the sum $7$.`
     },
     "c-space": {
       kind: "checkpoint",
       q: String.raw`A coin is tossed until it shows heads for the first time, but at most three times. The possible results are $H$, $TH$, $TTH$ and $TTT$. What is the probability of $TTH$?`,
       choices: [String.raw`$\frac18$`, String.raw`$\frac14$`, String.raw`$\frac13$`, String.raw`$\frac38$`],
       answer: "A",
-      solution: String.raw`The results have the probabilities $\frac12,\frac14,\frac18,\frac18$. Their sum is $1$. They aren't equally likely, so $\frac14$ is wrong. We can also imagine that the coin is always tossed three times. Then $H$ stands for four outcomes, $TH$ for two, and $TTH$ for one of eight.`
+      solution: String.raw`The results have the probabilities $\frac12,\frac14,\frac18,\frac18$. Their sum is $1$. They are not equally likely, so $\frac14$ is wrong. We can also imagine that the coin is always tossed three times. Then $H$ stands for four outcomes, $TH$ for two, and $TTH$ for one of eight.`
     },
     "e-23": {
       kind: "practice", slug: "2023-pascal-contest-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`At first $\frac4{16}=\frac14$ are red. Now it's $\frac12$. If $r$ red clips are left, there must be $2r$ clips in all, so $16-k=2r$ with $r\le4$. So $k$ is $8,10,12$ or $14$. Only $12$ is a choice: two red and two others are left. That's choice (C).`
+      solution: String.raw`At first $\frac4{16}=\frac14$ are red. Now it is $\frac12$. If $r$ red clips are left, there must be $2r$ clips in all, so $16-k=2r$ with $r\le4$. So $k$ is $8,10,12$ or $14$. Only $12$ is a choice: two red and two others are left. That is choice (C).`
     },
     "e-90": {
       kind: "practice", slug: "1990-ajhsme-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1143,7 +1143,7 @@ With two normal dice it would be $\frac16$. Here it's a little more, because two
     "e-ind": {
       kind: "practice", answer: "2", prompt: "Enter a number.",
       problem: String.raw`Two dice are thrown, a red one and a blue one. Let $A$ be "the red die shows an even number". How many of these three events are independent of $A$: "the sum is even", "the sum is $7$", "the sum is at least $11$"?`,
-      solution: String.raw`The sum is even with $\frac12$. Given that the red die is even, the blue one must be even, too, so it's still $\frac12$. Independent. The sum is $7$ with $\frac16$, whatever the red die shows. Independent. The sum is at least $11$ for $(5,6),(6,5),(6,6)$, so with $\frac3{36}=\frac1{12}$. Given that the red die is even, it's $\frac2{18}=\frac19$. Not independent. So two of the events are.`
+      solution: String.raw`The sum is even with $\frac12$. Given that the red die is even, the blue one must be even, too, so it is still $\frac12$. Independent. The sum is $7$ with $\frac16$, whatever the red die shows. Independent. The sum is at least $11$ for $(5,6),(6,5),(6,6)$, so with $\frac3{36}=\frac1{12}$. Given that the red die is even, it is $\frac2{18}=\frac19$. Not independent. So two of the events are.`
     },
     "e-21c": {
       kind: "practice", slug: "2021-cayley-contest-23", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1159,7 +1159,7 @@ With two normal dice it would be $\frac16$. Here it's a little more, because two
     },
     "e-15": {
       kind: "practice", slug: "2015-amc-12a-9", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`It doesn't matter who takes first. Cheryl's two marbles are a random pair of the six: $3$ of $\binom62=15$ pairs have the same color. So $\frac15$, choice (C).`
+      solution: String.raw`It does not matter who takes first. Cheryl's two marbles are a random pair of the six: $3$ of $\binom62=15$ pairs have the same color. So $\frac15$, choice (C).`
     },
     "e-18": {
       kind: "practice", slug: "2018-amc-10b-9", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1170,7 +1170,7 @@ With two normal dice it would be $\frac16$. Here it's a little more, because two
       problem: String.raw`A red die and a blue die are thrown. Prove that $7$ is the only sum $s$ from $2$ to $12$ for which "the sum is $s$" and "the red die shows $3$" are independent.`,
       solution: String.raw`Let $A$ be "the red die shows $3$" and $S$ "the sum is $s$". If $s$ is from $4$ to $9$, exactly one outcome belongs to both, namely the blue die shows $s-3$. So $P(A\cap S)=\frac1{36}$. The events are independent if $\frac1{36}=\frac16P(S)$, so if $P(S)=\frac16$. That means that the sum $s$ has six outcomes, and only $s=7$ has six.
 
-If $s$ is $2$, $3$, $10$, $11$ or $12$, no outcome belongs to both, so $P(A\cap S)=0$. But $P(A)P(S)>0$. So the events aren't independent. The only sum is $7$.`
+If $s$ is $2$, $3$, $10$, $11$ or $12$, no outcome belongs to both, so $P(A\cap S)=0$. But $P(A)P(S)>0$. So the events are not independent. The only sum is $7$.`
     },
     "e-78": {
       kind: "practice", slug: "1978-ahsme-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1231,7 +1231,7 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
 (C) If $A$ and $B$ are independent, then $A$ and "not $B$" are independent, too.
 
 (D) If two coins are tossed and at least one shows heads, both show heads with probability $\frac12$.`,
-      solution: String.raw`(A) is false. The sum $1.3$ is more than $1$, so they overlap with at least $0.3$. (B) is false. The tosses are independent. (C) is true: $P(A\cap\overline B)=P(A)-P(A)P(B)=P(A)(1-P(B))$. (D) is false. $HH,HT,TH$ are left, so it's $\frac13$. The answer is (C).`
+      solution: String.raw`(A) is false. The sum $1.3$ is more than $1$, so they overlap with at least $0.3$. (B) is false. The tosses are independent. (C) is true: $P(A\cap\overline B)=P(A)-P(A)P(B)=P(A)(1-P(B))$. (D) is false. $HH,HT,TH$ are left, so it is $\frac13$. The answer is (C).`
     },
     "r-03": {
       kind: "practice", slug: "2003-amc-12b-19", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1259,7 +1259,7 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
     },
     "r-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-23", answer: "697/2048", prompt: "Enter a fraction.",
-      solution: String.raw`$A$ lies in $B$ if no element is in $A$ but not in $B$. For each element that's $3$ of $4$ cases, so $\left(\frac34\right)^6=\frac{729}{4096}$. The same holds for $B$ in $A$. Both hold if $A=B$: $\frac{64}{4096}$. So $\frac{2\cdot729-64}{4096}=\frac{1394}{4096}=\frac{697}{2048}$.`
+      solution: String.raw`$A$ lies in $B$ if no element is in $A$ but not in $B$. For each element that is $3$ of $4$ cases, so $\left(\frac34\right)^6=\frac{729}{4096}$. The same holds for $B$ in $A$. Both hold if $A=B$: $\frac{64}{4096}$. So $\frac{2\cdot729-64}{4096}=\frac{1394}{4096}=\frac{697}{2048}$.`
     },
     "r-84": {
       kind: "practice", slug: "1984-ahsme-19", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1273,31 +1273,31 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
 - Two, one, one and none: $4\cdot3=12$ ways to choose the rows with two and with none, and $3\cdot3$ ways for the others: $108$.
 - Two rows with two: $\binom42=6$.
 
-That's $195$ sets. So the probability is $\frac{300}{495}=\frac{20}{33}$, choice (C).`
+That is $195$ sets. So the probability is $\frac{300}{495}=\frac{20}{33}$, choice (C).`
     },
     "ch-20": {
       kind: "practice", slug: "2020-mmaths-individual-6", answer: "17", prompt: "Enter a number.",
       hints: [String.raw`Let there be $r$ red and $g$ green balls. Compare the numbers of pairs, and look for a square.`],
-      solution: String.raw`Different colors: $rg$ pairs. The same color: $\binom r2+\binom g2$ pairs. So $r(r-1)+g(g-1)=2rg$, which is $(r-g)^2=r+g$. So the number $n=r+g$ of balls must be a square $k^2$. Every square works: $r=\frac{k^2+k}2$ and $g=\frac{k^2-k}2$ are integers. Between $200$ and $1000$ there are $15^2=225$ up to $31^2=961$. That's $17$ values.`
+      solution: String.raw`Different colors: $rg$ pairs. The same color: $\binom r2+\binom g2$ pairs. So $r(r-1)+g(g-1)=2rg$, which is $(r-g)^2=r+g$. So the number $n=r+g$ of balls must be a square $k^2$. Every square works: $r=\frac{k^2+k}2$ and $g=\frac{k^2-k}2$ are integers. Between $200$ and $1000$ there are $15^2=225$ up to $31^2=961$. That is $17$ values.`
     },
     "ch-23": {
       kind: "practice", slug: "2023-hmmt-february-combinatorics-1", answer: "99/101", prompt: "Enter a fraction.",
       hints: [String.raw`How many marbles are left in the bag, and how many of each color must be there at least?`],
-      solution: String.raw`After $699$ draws $101$ marbles are left. Anna hasn't stopped, so no color is complete outside. So each of the $100$ colors still has at least one marble in the bag. That leaves one more marble. So $99$ colors have exactly one marble in the bag and one color has two.
+      solution: String.raw`After $699$ draws $101$ marbles are left. Anna has not stopped, so no color is complete outside. So each of the $100$ colors still has at least one marble in the bag. That leaves one more marble. So $99$ colors have exactly one marble in the bag and one color has two.
 
-She stops if the next marble is the last one of its color. That's true for $99$ of the $101$ marbles: $\frac{99}{101}$.`
+She stops if the next marble is the last one of its color. That is true for $99$ of the $101$ marbles: $\frac{99}{101}$.`
     },
     "ch-02": {
       kind: "practice", slug: "2002-lehigh-math-contest-19", answer: "8", prompt: "Enter a number.",
       hints: [String.raw`If $r$ socks are red, write the condition with $r(r-1)$ and $n(n-1)$. What must divide $n(n-1)$?`],
-      solution: String.raw`$\frac{r(r-1)}{n(n-1)}=\frac5{14}$. So $n(n-1)$ is a multiple of $14$, because $5$ and $14$ have no common factor. $7$ must divide $n$ or $n-1$, so $n\ge7$. For $n=7$ we'd need $r(r-1)=\frac{5\cdot42}{14}=15$, which isn't a product of two neighbors. For $n=8$ we need $r(r-1)=20=5\cdot4$, so $r=5$. The smallest value is $8$.`
+      solution: String.raw`$\frac{r(r-1)}{n(n-1)}=\frac5{14}$. So $n(n-1)$ is a multiple of $14$, because $5$ and $14$ have no common factor. $7$ must divide $n$ or $n-1$, so $n\ge7$. For $n=7$ we would need $r(r-1)=\frac{5\cdot42}{14}=15$, which is not a product of two neighbors. For $n=8$ we need $r(r-1)=20=5\cdot4$, so $r=5$. The smallest value is $8$.`
     },
     "ch-96": {
       kind: "practice", slug: "1996-ahsme-26", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Write the four numbers of selections with $r,w,b,g$ and compare each one with the next.`],
       solution: String.raw`The numbers of selections are $\binom r4$, $w\binom r3$, $wb\binom r2$ and $wbgr$. All are equal and not $0$. We divide neighbors:
 $$\frac{r-3}4=w,\qquad\frac{r-2}3=b,\qquad\frac{r-1}2=g.$$
-So $r$ leaves the remainder $3$ on division by $4$, $2$ on division by $3$ and $1$ on division by $2$. In other words, $r+1$ is a multiple of $12$. The smallest value is $r=11$, and then $w=2$, $b=3$, $g=5$. That's $21$ marbles, choice (B).`
+So $r$ leaves the remainder $3$ on division by $4$, $2$ on division by $3$ and $1$ on division by $2$. In other words, $r+1$ is a multiple of $12$. The smallest value is $r=11$, and then $w=2$, $b=3$, $g=5$. That is $21$ marbles, choice (B).`
     },
     "ch-14": {
       kind: "practice", slug: "2014-hmmt-february-combinatorics-1", answer: "19/165", prompt: "Enter a fraction.",
@@ -1309,14 +1309,14 @@ So $r$ leaves the remainder $3$ on division by $4$, $2$ on division by $3$ and $
       hints: [String.raw`Count the pairs of neighboring squares in the rows, and then in the columns.`],
       solution: String.raw`Each row has $n-1$ pairs of neighbors, and so has each column: $2n(n-1)$ pairs. There are $\binom{n^2}2=\frac{n^2(n^2-1)}2$ pairs of squares. The quotient is
 $$\frac{4n(n-1)}{n^2(n-1)(n+1)}=\frac4{n(n+1)}.$$
-It's less than $\frac1{2015}$ for $n(n+1)>8060$. $89\cdot90=8010$ is too small and $90\cdot91=8190$ is enough. So $n=90$.`
+It is less than $\frac1{2015}$ for $n(n+1)>8060$. $89\cdot90=8010$ is too small and $90\cdot91=8190$ is enough. So $n=90$.`
     },
     "ch-21": {
       kind: "practice", slug: "2021-fall-amc-10b-20", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Whatever the rerolls bring, what do you know about the winner's first roll?`, String.raw`Which of the four players wins? Is one of them more likely than the others, if you only know the highest first roll?`],
       solution: String.raw`The winner always has the highest first roll, because only these players roll again. If we only know what the highest first roll was, all four players have the same chance to win. So "Hugo wins" is independent of the highest first roll.
 
-So the probability that Hugo's first roll was a $5$, given that he won, is the probability that the highest of four rolls is $5$. All rolls are at most $5$ in $5^4=625$ outcomes, and at most $4$ in $4^4=256$. So it's $\frac{625-256}{6^4}=\frac{369}{1296}=\frac{41}{144}$, choice (C).`
+So the probability that Hugo's first roll was a $5$, given that he won, is the probability that the highest of four rolls is $5$. All rolls are at most $5$ in $5^4=625$ outcomes, and at most $4$ in $4^4=256$. So it is $\frac{625-256}{6^4}=\frac{369}{1296}=\frac{41}{144}$, choice (C).`
     },
     "ch-91": {
       kind: "practice", slug: "1991-aime-10", answer: "532", prompt: "Enter a number.",
@@ -1328,12 +1328,12 @@ So the probability that Hugo's first roll was a $5$, given that he won, is the p
 
 The first place with different letters decides. So
 $$\begin{aligned}p&=\frac49+\frac49\cdot\frac49+\left(\frac49\right)^2\cdot\frac49\\&=\frac{324+144+64}{729}=\frac{532}{729}.\end{aligned}$$
-$532$ isn't a multiple of $3$, so the fraction is in lowest terms. The numerator is $532$.`
+$532$ is not a multiple of $3$, so the fraction is in lowest terms. The numerator is $532$.`
     },
     "ch-06": {
       kind: "practice", slug: "2006-aime-ii-5", answer: "29", prompt: "Enter a number.",
       hints: [String.raw`By how much is $F$ too likely? The opposite face is too unlikely by the same amount.`],
-      solution: String.raw`All probabilities have the sum $1$, and four faces have $\frac16$. So $F$ and its opposite face have $\frac16+x$ and $\frac16-x$ with $x>0$. A sum of $7$ means that the two dice show opposite faces. For the other two pairs of opposite faces that's $4\cdot\frac1{36}$, and for $F$ and its opposite it's $2\left(\frac16+x\right)\left(\frac16-x\right)=\frac2{36}-2x^2$. So
+      solution: String.raw`All probabilities have the sum $1$, and four faces have $\frac16$. So $F$ and its opposite face have $\frac16+x$ and $\frac16-x$ with $x>0$. A sum of $7$ means that the two dice show opposite faces. For the other two pairs of opposite faces that is $4\cdot\frac1{36}$, and for $F$ and its opposite it is $2\left(\frac16+x\right)\left(\frac16-x\right)=\frac2{36}-2x^2$. So
 $$\frac16-2x^2=\frac{47}{288},\qquad2x^2=\frac1{288},\qquad x=\frac1{24}.$$
 So $F$ has the probability $\frac4{24}+\frac1{24}=\frac5{24}$ and $m+n=29$.`
     },
@@ -1351,5 +1351,5 @@ Could another sum have the same probability? From the smallest sum $n$ to the mi
     }
   },
   review: { title: "Review Problems", items: ["r-97", "r-07", "r-10", "r-o1", "r-08", "r-claim", "r-03", "r-05", "r-11", "r-93", "r-19", "r-00", "r-19l", "r-84", "r-24"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-96", "ch-14", "ch-15", "ch-21", "ch-91", "ch-06", "ch-94", "ch-92"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-96", "ch-14", "ch-21", "ch-94", "ch-15", "ch-91", "ch-06", "ch-92"] }
 };

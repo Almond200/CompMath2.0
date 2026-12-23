@@ -18,7 +18,7 @@ The problems begin at the level of the AMC 8. By the end of the book they are fu
 In most of school mathematics, the problem tells you what to do. In geometry it shows you a figure, and the useful part of the figure is often missing. Three habits make the difference, and every chapter practices them.
 
 - __Reading the figure honestly.__ What was given, and what only looks true? A figure is evidence for nothing. Two segments that look equal may differ, and contest writers count on it.
-- __Giving a reason for each step.__ Not because somebody asks for a formal proof, but because a chain of reasons can be checked, and a feeling can't. The proofs in this book are short, and most of the methods for solving problems are the proofs with numbers in them.
+- __Giving a reason for each step.__ Not because somebody asks for a formal proof, but because a chain of reasons can be checked, and a feeling cannot. The proofs in this book are short, and most of the methods for solving problems are the proofs with numbers in them.
 - __Adding the missing line.__ A radius, an altitude, a parallel, a second copy of a triangle: one good line often turns a hard figure into two easy ones. The book collects such lines, and says each time what suggested it.
 
 ### The idea of the book

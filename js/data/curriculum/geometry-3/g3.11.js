@@ -514,6 +514,7 @@ The formula needs no coordinates and does not check that the tetrahedron exists.
     "p-amc24b": {
       kind: "practice",
       slug: "2024-amc-12b-23",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Let $O$ be the center of the octagon, so $\overrightarrow{OV}$ is perpendicular to the base and has length $h$. Then
 $$\begin{aligned}\overrightarrow{VA}\cdot\overrightarrow{VD}&=\bigl(\overrightarrow{OA}-\overrightarrow{OV}\bigr)\cdot\bigl(\overrightarrow{OD}-\overrightarrow{OV}\bigr)\\&=\overrightarrow{OA}\cdot\overrightarrow{OD}+h^2,\end{aligned}$$
@@ -619,6 +620,7 @@ The circumcenter is inside the base because the base is acute ($20^2+20^2>24^2$)
     "p-ahsme73": {
       kind: "practice",
       slug: "1973-ahsme-32",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The equal lateral edges put the apex above the center of the base. An equilateral triangle of side $6$ has circumradius $\tfrac6{\sqrt3}=2\sqrt3$, so the height is $\sqrt{15-12}=\sqrt3$ ({{ref:fig:ahsme73}}). The base has area $\tfrac{\sqrt3}4\cdot36=9\sqrt3$, and the volume is $\tfrac13\cdot9\sqrt3\cdot\sqrt3=9$, choice $\boxed{\text{(A)}}$.
 
@@ -627,6 +629,7 @@ The circumcenter is inside the base because the base is acute ($20^2+20^2>24^2$)
     "p-ahsme88": {
       kind: "practice",
       slug: "1988-ahsme-23",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__The faces at $AB$.__ The faces $ABC$ and $ABD$ each contain $AB=41$, so the other two sides of each must add to more than $41$. Among $7$, $13$, $18$, $27$, $36$, the pairs with sum above $41$ are $36$ with any other, and $18+27$. Two disjoint such pairs must be $\{18,27\}$ and $\{36,x\}$ with $x\in\{7,13\}$, so $CD$ is $13$ or $7$.
 
@@ -714,6 +717,7 @@ $$\begin{aligned}\tfrac12(25+25-36)&=7,\\\tfrac12(36+25-25)&=18,\ \text{and }18\
     "p-amc24a": {
       kind: "practice",
       slug: "2024-amc-12a-24",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__The faces are acute.__ A disphenoid has equal opposite edges, so by {{ref:box}} its face must be acute; conversely every acute triangle is the face of one. So the question is the least area of an acute scalene triangle with integer sides $a<b<c$.
 
@@ -730,6 +734,7 @@ The tempting $3$, $4$, $5$ triangle is right, and its box is flat, as in {{ref:c
     "p-amc08": {
       kind: "practice",
       slug: "2008-amc-12a-18",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Let the vertices be $(a,0,0)$, $(0,b,0)$, $(0,0,c)$. The sides give
 $$\begin{aligned}a^2+b^2&=25,\\b^2+c^2&=36,\\a^2+c^2&=49.\end{aligned}$$
@@ -742,6 +747,7 @@ choice $\boxed{\text{(C)}}$. The triangle $5$, $6$, $7$ is acute, which is why a
     "p-amc19": {
       kind: "practice",
       slug: "2019-amc-10a-21",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The plane of the triangle cuts the sphere in a circle, and a side tangent to the sphere touches it at a point of that circle, so the circle is tangent to the three sides: it is the incircle ({{ref:fig:amc19}}). The triangle $15$, $15$, $24$ has height $\sqrt{225-144}=9$, area $108$ and semiperimeter $27$, so its inradius is $4$. The center $O$ is above the incenter, at distance $\sqrt{6^2-4^2}=2\sqrt5$ from the plane, choice $\boxed{\text{(D)}}$.
 
@@ -953,6 +959,7 @@ The middle section is larger than the ends, so the twisted prism is larger than 
     "p-amc25": {
       kind: "practice",
       slug: "2025-amc-12a-20",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`By symmetry the top edge of length $7$ is centered over the $13\times8$ base: put the base at $[0,13]\times[0,8]$ and the top edge from $(3,4,h)$ to $(10,4,h)$. The edge from $(0,0,0)$ to $(3,4,h)$ has length $13$, so $9+16+h^2=169$ and $h=12$.
 
@@ -1010,6 +1017,7 @@ __The witness.__ Put the four centers at the vertices of the reduced tetrahedron
     "p-ahsme80": {
       kind: "practice",
       slug: "1980-ahsme-26",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`The centers form a regular tetrahedron of edge $2$, with inradius $\tfrac{2\sqrt6}{12}=\tfrac{\sqrt6}6$. Each face of the large tetrahedron touches three of the balls, so it is at distance $1$ from three centers on the same side, and it is the plane of those centers moved outward by $1$. As in {{ref:reduce}}, run backward, the large tetrahedron is the tetrahedron of centers dilated about the common center to inradius $\tfrac{\sqrt6}6+1$ ({{ref:fig:ahsme80}}). Edge and inradius are in the ratio $\tfrac{12}{\sqrt6}=2\sqrt6$, so
 $$s=2\sqrt6\left(\tfrac{\sqrt6}6+1\right)=2+2\sqrt6,$$
@@ -1020,6 +1028,7 @@ choice $\boxed{\text{(E)}}$.
     "p-amc14": {
       kind: "practice",
       slug: "2014-amc-12a-17",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Put the box at $[0,4]\times[0,4]\times[0,h]$. Each small sphere touches three faces at a corner, so the centers are $(1,1,1)$ and its images. The large sphere has radius $2$, half the width, so its center is on the line $x=y=2$, and tangency to the four lower and the four upper small spheres puts it at the middle height $\tfrac h2$.
 
@@ -1099,6 +1108,7 @@ The unsigned data looked like {{ref:e-aime23}}, which has two solids. Each sign 
     "r-amc22": {
       kind: "practice",
       slug: "2022-amc-12a-12",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Take edge $1$. $MC$ and $MD$ are medians of equilateral faces, of length $\tfrac{\sqrt3}2$, and $CD=1$ ({{ref:fig:amc22}}). By the law of cosines,
 $$\cos\angle CMD=\frac{\frac34+\frac34-1}{2\cdot\frac34}=\frac13,$$
@@ -1119,6 +1129,7 @@ and $m+n+k=15+95+8=\boxed{118}$.
     "r-ahsme93": {
       kind: "practice",
       slug: "1993-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`With box edges $x$, $y$, $z$ the face diagonals have squares $x^2+y^2$, $y^2+z^2$ and $z^2+x^2$, and any two of these add to more than the third: $(x^2+y^2)+(y^2+z^2)-(z^2+x^2)=2y^2>0$ ({{ref:fig:ahsme93}}). So the three diagonals form an acute triangle. In $\{4,5,7\}$, $16+25<49$, so it cannot occur, choice $\boxed{\text{(B)}}$.
 
@@ -1129,6 +1140,7 @@ Conversely, the other four sets are acute ($4,5,6$; $4,6,7$; $5,6,7$; $5,7,8$ al
     "r-amc12b": {
       kind: "practice",
       slug: "2012-amc-10b-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Put the cube at $[0,1]^3$, with the two vertices of the bottom face at $(1,0,0)$ and $(0,1,0)$. The top vertices not adjacent to either are $(0,0,1)$ and $(1,1,1)$, and either choice cuts off a corner tetrahedron with three unit legs; take $(0,0,1)$, so the cut is the plane $x+y+z=1$ and the discarded corner is at the origin ({{ref:fig:amc12b}}). The remaining solid rests on the triangle, and its height is the distance from the plane to its farthest vertex $(1,1,1)$:
 $$\frac{3-1}{\sqrt3}=\frac{2\sqrt3}3,$$
@@ -1153,6 +1165,7 @@ Since $318=2\cdot3\cdot53$, $m+n=5+318=\boxed{323}$.
     "r-amc16": {
       kind: "practice",
       slug: "2016-amc-12b-23",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The two solids are octahedra centered at $(0,0,0)$ and $(0,0,1)$. A common point needs $|z|\le1$ and $|z-1|\le1$, so $0\le z\le1$, and there the conditions are $|x|+|y|\le1-z$ and $|x|+|y|\le z$. So the section at height $z$ is the square $|x|+|y|\le\min(z,1-z)$ ({{ref:fig:amc16}}). The region is two square pyramids with apexes at $(0,0,0)$ and $(0,0,1)$ and the common base $|x|+|y|\le\tfrac12$ at $z=\tfrac12$, a square of area $\tfrac12$. The volume is
 $$2\cdot\tfrac13\cdot\tfrac12\cdot\tfrac12=\tfrac16,$$
@@ -1197,6 +1210,7 @@ __The witness.__ The sphere of radius $1+\tfrac{\sqrt6}2$ about the common cente
     "r-ahsme90": {
       kind: "practice",
       slug: "1990-ahsme-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Put the cube at $[0,1]^3$. A corner sphere touches the three faces at the origin, so its center is $(r,r,r)$, on the space diagonal. Its distance from the center $\left(\tfrac12,\tfrac12,\tfrac12\right)$ is $\sqrt3\left(\tfrac12-r\right)$, and tangency to the central sphere makes it $2r$ ({{ref:fig:ahsme90}}):
 $$\begin{aligned}&\sqrt3\left(\tfrac12-r\right)=2r,\\&r=\frac{\sqrt3}{2\left(2+\sqrt3\right)}=\frac{2\sqrt3-3}2,\end{aligned}$$
@@ -1207,6 +1221,7 @@ choice $\boxed{\text{(B)}}$. The central sphere, of the same radius $r\approx0.2
     "r-amc05": {
       kind: "practice",
       slug: "2005-amc-12a-22",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`The box has $a+b+c=\tfrac{112}4=28$ and $ab+bc+ca=\tfrac{384}2=192$. A box inscribed in a sphere has its vertices on the sphere, so its space diagonal is a diameter ({{ref:fig:amc05}}):
 $$(2r)^2=a^2+b^2+c^2=28^2-2\cdot192=400.$$
@@ -1230,6 +1245,7 @@ The octahedron has volume $\tfrac43$, and the tetrahedron is the cube minus four
     "r-amc12": {
       kind: "practice",
       slug: "2012-amc-12b-19",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Put $P_1$ at the origin with $P_2$, $P_3$, $P_4$ on the axes, so $P_1'=(1,1,1)$ and $P_2'=(0,1,1)$, and so on. By symmetry the vertices are $(t,0,0)$, $(0,t,0)$, $(0,0,t)$ and $(1-t,1,1)$, $(1,1-t,1)$, $(1,1,1-t)$ for one $t$. The first three form an equilateral triangle of side $t\sqrt2$, a face of the octahedron. In a regular octahedron each vertex is joined to all but the opposite one, so $(t,0,0)$ is joined to $(1,1-t,1)$ ({{ref:fig:amc12}}):
 $$(1-t)^2+(1-t)^2+1=2t^2,$$

@@ -35,7 +35,7 @@ keep(f)
 # ---- hexagons: 2012 Lehigh 20 ----
 H = [2 + e(pi * k / 3) for k in range(6)]
 assert close(prod(abs(z) for z in H), 63)
-f = Fig("hexes", "A regular hexagon with centre 2 and vertices at 1 and 3 on the real axis, and six segments from 0 to its vertices.",
+f = Fig("hexes", "A regular hexagon with center 2 and vertices at 1 and 3 on the real axis, and six segments from 0 to its vertices.",
         r"The hexagon with center $2$ and a vertex at $3$. The six distances from $0$ multiply to $2^6-1=63$. Seen from the hexagon's center, $0$ is a point at distance $2$, the greatest distance allowed in the 2022 PUMaC problem.",
         (-0.3, 3.4, -1.2, 1.2), width=360)
 f.circle((2, 0), 1); cyc([P(z) for z in H], f, "key2")
@@ -58,14 +58,14 @@ keep(f)
 def W(z): return 1 / (1 - z)
 for t in (0.3, 1.1, 2.9, 4.4):
     assert close(W(e(t)).real, 0.5) and close(abs(W(2 * e(t)) + 1 / 3), 2 / 3) and close(abs(W(1j * tan(t)) - 0.5) if (tan := math.tan) else 0, 0.5)
-f = Fig("image", "The w-plane with the points 0 and 1, the vertical line Re w = 1/2, and the circle with centre -1/3 and radius 2/3 crossing the real axis at -1 and 1/3.",
+f = Fig("image", "The w-plane with the points 0 and 1, the vertical line Re w = 1/2, and the circle with center -1/3 and radius 2/3 crossing the real axis at -1 and 1/3.",
         r"The images under $w=\frac1{1-z}$. The unit circle goes to the line of points equally far from $0$ and $1$. The circle $|z|=2$ goes to the circle of points twice as far from $1$ as from $0$.",
         (-1.3, 1.4, -1.05, 1.05), width=460)
 f.seg((-1.25, 0), (1.35, 0)); f.seg((0.5, -1), (0.5, 1), "key"); f.circle((-1 / 3, 0), 2 / 3, "key2")
 for x, t, a in ((0, "0", -90), (1, "1", -90), (-1, "−1", -135), (1 / 3, "⅓", -135)): f.dot((x, 0)); f.tag((x, 0), t, at=a)
 keep(f)
 
-f = Fig("hole", "The circle with centre 1/2 and radius 1/2 through 0 and 1, with an open dot at 0.",
+f = Fig("hole", "The circle with center 1/2 and radius 1/2 through 0 and 1, with an open dot at 0.",
         r"The image of the imaginary axis under $w=\frac1{1-z}$: the circle with diameter from $0$ to $1$, without the point $0$. The points $z=0$ and $z=\pm i$ go to $1$ and $\frac{1\pm i}2$.",
         (-0.35, 1.35, -0.7, 0.7), width=300)
 f.seg((-0.3, 0), (1.3, 0)); f.circle((0.5, 0), 0.5, "key")
@@ -179,7 +179,7 @@ for z in V17: f.dot(P(z), 3.6)
 keep(f)
 
 # ---- ownwalk (p-own-walk) ----
-f = Fig("ownwalk", "A regular pentagon with one vertex named A and two arrows along the sides from A to its neighbours",
+f = Fig("ownwalk", "A regular pentagon with one vertex named A and two arrows along the sides from A to its neighbors",
         "From each vertex the bug has two moves, one each way around. Mode $r$ is multiplied by $2\\cos\\frac{2\\pi r}5$ in each move.", (-1.3, 1.3, -1.1, 1.4), width=200)
 P5 = [(cos(pi / 2 + 2 * pi * k / 5), sin(pi / 2 + 2 * pi * k / 5)) for k in range(5)]
 cyc(P5, f, "given"); f.arrow(P5[0], lerp(P5[0], P5[1], 0.55), "key"); f.arrow(P5[0], lerp(P5[0], P5[4], 0.55), "key")

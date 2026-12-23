@@ -23,7 +23,7 @@ def short(a, b, k=0.32):
 seq = [pow(12, n, 320) for n in range(12)]
 assert seq[:7] == [1, 12, 144, 128, 256, 192, 64] and seq[7] == seq[3]
 assert all(seq[n + 4] == seq[n] for n in range(3, 8)) and seq[2] != seq[6]          # onset 3, period 4
-f = Fig("rho", "Seven labelled dots. Three dots in a row, labelled 1, 12 and 144, are joined by arrows from left to right; the last arrow enters a loop of four dots labelled 128, 256, 192 and 64, joined by arrows around the loop and back to 128",
+f = Fig("rho", "Seven labeled dots. Three dots in a row, labeled 1, 12 and 144, are joined by arrows from left to right; the last arrow enters a loop of four dots labeled 128, 256, 192 and 64, joined by arrows around the loop and back to 128",
         "The powers $12^n$ modulo $320$: a tail of three terms ($n=0,1,2$), then a cycle of four from $12^3\\equiv128$. The onset is $3$ and the period is $4$.",
         (-0.6, 8.4, -2.4, 2.4), width=460)
 tail = [(0, 0), (1.7, 0), (3.4, 0)]
@@ -45,7 +45,7 @@ keep(f)
 assert pow(4, 5, 20) == 4 and pow(3, 4, 100) == 81 and pow(2, 81, 1000) == 352
 assert pow(3, 4 ** 5, 100) == 81                                                          # 3^(4^5) = 3^4 mod 100
 assert pow(2, 3 ** (4 ** 5), 1000) == 352
-f = Fig("ladder", "Three boxes stacked vertically. Top: base 2, modulus 1000, onset 3, period 100. Middle: base 3, modulus 100, onset 0, period 20. Bottom: 4 to the 5th modulo 20 equals 4. Dashed arrows on the left point down, labelled exponent mod 100 and exponent mod 20; arrows on the right point up, labelled 3 to the 4th is 81 and 2 to the 81st is 352",
+f = Fig("ladder", "Three boxes stacked vertically. Top: base 2, modulus 1000, onset 3, period 100. Middle: base 3, modulus 100, onset 0, period 20. Bottom: 4 to the 5th modulo 20 equals 4. Dashed arrows on the left point down, labeled exponent mod 100 and exponent mod 20; arrows on the right point up, labeled 3 to the 4th is 81 and 2 to the 81st is 352",
         "Down the left: each level asks for the exponent modulo its period. Up the right: each answer is the exponent of the level above. The size of each exponent is far above the onset.",
         (-0.4, 11.0, -0.6, 6.2), width=480)
 rows = [5.2, 2.9, 0.6]

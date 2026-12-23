@@ -12,9 +12,9 @@ After some attempts we find $27$ small boxes and one large box: $27\cdot7+11=200
 
 {{fig:pack}}
 
-In {{ref:fig:pack}} each dot stands for a number of small and a number of large boxes. Along the line there are infinitely many points, but only three of them have integer coordinates that aren't negative. How can we be sure that no fourth way is hidden between them?
+In {{ref:fig:pack}} each dot stands for a number of small and a number of large boxes. Along the line there are infinitely many points, but only three of them have integer coordinates that are not negative. How can we be sure that no fourth way is hidden between them?
 
-This is the subject of the chapter. The unknowns are integers, and we don't want just one solution. We want all of them, together with a reason why the list is complete.
+This is the subject of the chapter. The unknowns are integers, and we do not want just one solution. We want all of them, together with a reason why the list is complete.
 
 {{item:c-open}}
 
@@ -30,7 +30,7 @@ This is the subject of the chapter. The unknowns are integers, and we don't want
     "N1.8.1": {
       body: String.raw`An equation for which we look only for integer solutions is called a __Diophantine equation__. The simplest ones have the form $ax+by=c$. We know from N1.3.5 when there is a solution: exactly if $\gcd(a,b)$ divides $c$. Now we want all of them.
 
-Let's look at $6x+10y=52$. We divide by $2$ and get $3x+5y=26$. One solution is $x=2$, $y=4$. If $(x,y)$ is another one, then
+Let us look at $6x+10y=52$. We divide by $2$ and get $3x+5y=26$. One solution is $x=2$, $y=4$. If $(x,y)$ is another one, then
 $$\begin{aligned}3x+5y&=3\cdot2+5\cdot4,\\3(x-2)&=5(4-y).\end{aligned}$$
 So $5$ divides $3(x-2)$. By Euclid's lemma $5$ divides $x-2$. We write $x=2+5t$ and find $y=4-3t$. Each integer $t$ gives a solution, and there are no others.
 
@@ -115,7 +115,7 @@ How do we find a first solution? With small numbers a remainder is enough: in $7
 
 {{fig:muffins}}
 
-The eaten part has $a+b-1$ muffins, so $ab=2(a+b-1)$. This equation isn't linear. But we can look at what is left in {{ref:fig:muffins}}: a rectangle with $(a-1)(b-1)$ muffins. A product of two integers is a much better thing than a sum, because an integer has only finitely many divisors. So we try to write the whole equation as a product. We bring all terms to one side and look for numbers that complete it:
+The eaten part has $a+b-1$ muffins, so $ab=2(a+b-1)$. This equation is not linear. But we can look at what is left in {{ref:fig:muffins}}: a rectangle with $(a-1)(b-1)$ muffins. A product of two integers is a much better thing than a sum, because an integer has only finitely many divisors. So we try to write the whole equation as a product. We bring all terms to one side and look for numbers that complete it:
 $$\begin{aligned}ab-2a-2b&=-2\\ab-2a-2b+4&=2\\(a-2)(b-2)&=2.\end{aligned}$$
 Now we only need the factors of $2$.
 
@@ -242,7 +242,7 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
     "N1.8.3": {
       body: String.raw`Sometimes there is no useful product. Then size can help. We show that one unknown can take only a few values and test them.
 
-Which positive integers satisfy $\frac1a+\frac1b+\frac1c=1$? The order of the three doesn't matter, so let $a\le b\le c$. Then $\frac1a$ is the largest of the three fractions. It is less than $1$, so $a\ge2$. And it is at least a third of the sum, so $a\le3$. Now two unknowns are left, and we do the same again.
+Which positive integers satisfy $\frac1a+\frac1b+\frac1c=1$? The order of the three does not matter, so let $a\le b\le c$. Then $\frac1a$ is the largest of the three fractions. It is less than $1$, so $a\ge2$. And it is at least a third of the sum, so $a\le3$. Now two unknowns are left, and we do the same again.
 
 - $a=2$: $\frac1b+\frac1c=\frac12$, so $2<b\le4$. $b=3$ gives $c=6$, and $b=4$ gives $c=4$.
 - $a=3$: $\frac1b+\frac1c=\frac23$ with $b\ge3$. The sum of two fractions is at most $\frac23$, and this needs $b=c=3$.
@@ -262,10 +262,10 @@ __Proof.__ $\frac1a$ is less than the whole sum $s$, so $a>\frac1s$. Each of the
 Another kind of bound uses gaps. Between $n^2$ and $(n+1)^2$ there is no other square.
 
 :::theorem thm-gap | Gaps between squares | gap rule for squares
-If $n\ge0$ is an integer and $n^2<N<(n+1)^2$, then $N$ isn't a perfect square. For example, $n(n+1)$ is never a square for $n\ge1$.
+If $n\ge0$ is an integer and $n^2<N<(n+1)^2$, then $N$ is not a perfect square. For example, $n(n+1)$ is never a square for $n\ge1$.
 :::
 
-__Proof.__ From $N=k^2$ with $k\ge0$ we'd get $n<k<n+1$, and there is no such integer. For $n\ge1$ we have $n^2<n^2+n<n^2+2n+1$. $\square$
+__Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no such integer. For $n\ge1$ we have $n^2<n^2+n<n^2+2n+1$. $\square$
 
 {{item:ex-23a}}
 
@@ -344,7 +344,7 @@ Positive integers with $a^2+b^2=c^2$ form a __Pythagorean triple__. It is __prim
 
 Every triple is a multiple of a primitive one. For example, $(9,12,15)$ is three times $(3,4,5)$. And in a primitive triple any two of the numbers are relatively prime, because a common prime factor of two of them divides the third one, too.
 
-But $8,15,17$ isn't in the list from the border. Here $17-15=2$. So we need all factorizations and not only those with the factor $1$.
+But $8,15,17$ is not in the list from the border. Here $17-15=2$. So we need all factorizations and not only those with the factor $1$.
 
 :::theorem thm-triples | All primitive triples | formula for primitive triples
 In a primitive triple exactly one of the legs is even. If $b$ is the even leg, then there are relatively prime integers $m>n>0$, one odd and one even, with
@@ -352,7 +352,7 @@ $$a=m^2-n^2,\quad b=2mn,\quad c=m^2+n^2.$$
 Conversely, all such $m$ and $n$ give a primitive triple.
 :::
 
-__Proof.__ Both legs can't be even. If both were odd, then $c^2\equiv1+1=2\pmod4$, which is impossible for a square. So one is even, say $b$, and $a$ and $c$ are odd. Now
+__Proof.__ Both legs cannot be even. If both were odd, then $c^2\equiv1+1=2\pmod4$, which is impossible for a square. So one is even, say $b$, and $a$ and $c$ are odd. Now
 $$\left(\frac b2\right)^2=\frac{c+a}2\cdot\frac{c-a}2.$$
 Both factors on the right are integers. A common divisor would divide their sum $c$ and their difference $a$, so they are relatively prime. Their product is a square. So each prime factor occurs in only one of them, and there with an even exponent. This means that both are squares: $\frac{c+a}2=m^2$ and $\frac{c-a}2=n^2$. Adding and subtracting gives $c$ and $a$, and $\frac b2=mn$. The numbers $m$ and $n$ are relatively prime, and since $c=m^2+n^2$ is odd, one of them is even.
 
@@ -369,7 +369,7 @@ The first pairs $(m,n)$ give these triples:
 - $(5,2)$: $21,20,29$
 - $(5,4)$: $9,40,41$
 
-{{ref:fig:triple}} shows the general triangle. With $m=3$, $n=1$ both numbers are odd. We get $8,6,10$. This is a right triangle, too, but it's twice $4,3,5$.
+{{ref:fig:triple}} shows the general triangle. With $m=3$, $n=1$ both numbers are odd. We get $8,6,10$. This is a right triangle, too, but it is twice $4,3,5$.
 
 {{item:ex-60}}
 
@@ -408,18 +408,18 @@ The first pairs $(m,n)$ give these triples:
 {{item:d-15a}}`
     },
     "N1.8.5": {
-      body: String.raw`Now we use the family of solutions under restrictions. Let's take $4x+6y=100$, so $2x+3y=50$. All solutions are
+      body: String.raw`Now we use the family of solutions under restrictions. Let us take $4x+6y=100$, so $2x+3y=50$. All solutions are
 $$x=1+3t,\qquad y=16-2t.$$
 
 How many of them have $0<x\le20$? We translate both bounds into bounds for $t$. $0<1+3t$ means $t>-\frac13$, and $1+3t\le20$ means $t\le\frac{19}3$. So $t=0,1,\dots,6$, and there are seven solutions.
 
 {{fig:steps}}
 
-{{ref:fig:steps}} shows that the endpoints don't have to be integers. And it shows why no solution is lost: from $t$ to $t+1$ the number $x$ jumps by $3$, and between two integers $t$ there's nothing.
+{{ref:fig:steps}} shows that the endpoints do not have to be integers. And it shows why no solution is lost: from $t$ to $t+1$ the number $x$ jumps by $3$, and between two integers $t$ there is nothing.
 
 What changes with $1<x<4$? This means $0<t<1$, and there is no integer. The equation still has infinitely many solutions, but none in this interval.
 
-And if $y$ must also be a multiple of $5$? Then $16-2t\equiv0\pmod5$, so $2t\equiv1$ and $t\equiv3\pmod5$. From $t=0,\dots,6$ only $t=3$ is left, with $x=y=10$. We didn't have to write down the other pairs.
+And if $y$ must also be a multiple of $5$? Then $16-2t\equiv0\pmod5$, so $2t\equiv1$ and $t\equiv3\pmod5$. From $t=0,\dots,6$ only $t=3$ is left, with $x=y=10$. We did not have to write down the other pairs.
 
 :::theorem thm-count | Integers between two bounds | counting rule
 Let $A\le B$ be real numbers. The integers $t$ with $A\le t\le B$ go from the first integer that is at least $A$ to the last integer that is at most $B$. If these are $u$ and $v$ with $u\le v$, their number is $v-u+1$. If $u>v$, there are none.
@@ -500,7 +500,7 @@ The integers in question are $u,u+1,u+2,\dots,u+(v-u)$, so there is one more tha
 
 ### Where this goes next
 
-In N1.9 there is no new method. The problems mix factors, remainders, digits and bounds, and no heading tells you which one to use. You'll choose the tool yourself, and you'll have to show that nothing was forgotten.`
+In N1.9 there is no new method. The problems mix factors, remainders, digits and bounds, and no heading tells you which one to use. You will choose the tool yourself, and you will have to show that nothing was forgotten.`
   },
   items: {
     "c-open": {
@@ -610,7 +610,7 @@ There are two ways, and in both he has $2$ dimes, choice (D).`
     },
     "a-24l": {
       kind: "practice", slug: "2024-lehigh-math-contest-4", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`We go through the number of touchdowns. With $0$ we reach all multiples of $3$. With one we reach $7,10,13,\dots$, so all numbers from $7$ on that leave $1$ on division by $3$. With two we reach $14,17,\dots$, the numbers from $14$ on that leave $2$. What's missing is $1,4$ and $2,5,8,11$. These are $6$ scores.`
+      solution: String.raw`We go through the number of touchdowns. With $0$ we reach all multiples of $3$. With one we reach $7,10,13,\dots$, so all numbers from $7$ on that leave $1$ on division by $3$. With two we reach $14,17,\dots$, the numbers from $14$ on that leave $2$. What is missing is $1,4$ and $2,5,8,11$. These are $6$ scores.`
     },
     "a-12u": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-4", answer: "D", prompt: "Enter the letter of your choice.",
@@ -725,7 +725,7 @@ In each case the sum of the factors is a multiple of $4$, so $m$ is an integer. 
     },
     "b-24b": {
       kind: "practice", slug: "2024-bmmt-individual-7", answer: "24", prompt: "Enter a number.",
-      solution: String.raw`$(x-1)(y-1)=105$. The numbers $x-1$ are $0,1,3,7,15,31,\dots$ The products $1\cdot105$, $3\cdot35$ and $5\cdot21$ don't fit, but $7\cdot15$ does. So the numbers are $8$ and $16$, and the sum is $24$.`
+      solution: String.raw`$(x-1)(y-1)=105$. The numbers $x-1$ are $0,1,3,7,15,31,\dots$ The products $1\cdot105$, $3\cdot35$ and $5\cdot21$ do not fit, but $7\cdot15$ does. So the numbers are $8$ and $16$, and the sum is $24$.`
     },
     "b-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-8", answer: "3", prompt: "Enter a number.",
@@ -770,7 +770,7 @@ In each case the sum of the factors is a multiple of $4$, so $m$ is an integer. 
     "b-13f": {
       kind: "practice", slug: "2013-fermat-contest-22", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Add the coins of both. How many coins are there per race?`],
-      solution: String.raw`In each race $x+y$ coins are given out, together $77$. Let Megan win $w$ races. Then $(w+2)(x+y)=77$. So the number of races and $x+y$ are $7$ and $11$ in some order. (Only one race or $77$ races don't fit, because $x+y\ge3$ and there are more than one race.) Shana has $2x+wy=35$.
+      solution: String.raw`In each race $x+y$ coins are given out, together $77$. Let Megan win $w$ races. Then $(w+2)(x+y)=77$. So the number of races and $x+y$ are $7$ and $11$ in some order. (Only one race or $77$ races do not fit, because $x+y\ge3$ and there are more than one race.) Shana has $2x+wy=35$.
 
 - $11$ races, $x+y=7$: $2x+9y=35$ gives $14+7y=35$, so $y=3$ and $x=4$.
 - $7$ races, $x+y=11$: $2x+5y=35$ gives $22+3y=35$, which is impossible.
@@ -784,7 +784,7 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     "b-11c": {
       kind: "practice", slug: "2011-columbus-state-tournament-23", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Give names to the two denominators.`],
-      solution: String.raw`Let $u=x+2010$ and $v=y+2011$. Then $\frac1u+\frac{2011}v=1$, so $v+2011u=uv$ and $(u-1)(v-2011)=2011$. The number $2011$ is prime, so there are four factor pairs. For $u-1=-1$, $v-2011=-2011$ we get $u=v=0$, and this isn't allowed. So there are $3$ solutions, choice (C).`
+      solution: String.raw`Let $u=x+2010$ and $v=y+2011$. Then $\frac1u+\frac{2011}v=1$, so $v+2011u=uv$ and $(u-1)(v-2011)=2011$. The number $2011$ is prime, so there are four factor pairs. For $u-1=-1$, $v-2011=-2011$ we get $u=v=0$, and this is not allowed. So there are $3$ solutions, choice (C).`
     },
     "b-26l": {
       kind: "practice", slug: "2026-lehigh-math-contest-6", answer: "2", prompt: "Enter a number.",
@@ -824,7 +824,7 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-61a": {
       kind: "practice", slug: "1961-ahsme-33", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$(2^x-3^y)(2^x+3^y)=55$. First, $x$ and $y$ can't be negative: for $y<0$ the number $9^y$ is less than $1$, and $4^x$ would lie strictly between $55$ and $56$, which no power of $4$ does. For $x<0$ the left side is less than $1$. So both factors are integers. $1\cdot55$ gives $2^x=28$, which isn't a power of $2$. $5\cdot11$ gives $2^x=8$ and $3^y=3$. So there is $1$ solution, choice (B).`
+      solution: String.raw`$(2^x-3^y)(2^x+3^y)=55$. First, $x$ and $y$ cannot be negative: for $y<0$ the number $9^y$ is less than $1$, and $4^x$ would lie strictly between $55$ and $56$, which no power of $4$ does. For $x<0$ the left side is less than $1$. So both factors are integers. $1\cdot55$ gives $2^x=28$, which is not a power of $2$. $5\cdot11$ gives $2^x=8$ and $3^y=3$. So there is $1$ solution, choice (B).`
     },
     "b-66a": {
       kind: "practice", slug: "1966-ahsme-26", answer: "C", prompt: "Enter the letter of your choice.",
@@ -836,7 +836,7 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-14p": {
       kind: "practice", slug: "2014-pumac-division-a-number-theory-4", answer: "7", prompt: "Enter a number.",
-      solution: String.raw`$3\cdot2^x=(n-1)(n+1)$, and $x\ge1$. The product is even, so both factors are even: $n-1=2u$ and $n+1=2(u+1)$. Then $u(u+1)=3\cdot2^{x-2}$. One of the neighbors $u$ and $u+1$ is odd, so it is $1$ or $3$. $1\cdot2$ isn't a multiple of $3$. $2\cdot3=3\cdot2^1$ gives $x=3$, and $3\cdot4=3\cdot2^2$ gives $x=4$. Check: $24=5^2-1$ and $48=7^2-1$. The sum is $7$.`
+      solution: String.raw`$3\cdot2^x=(n-1)(n+1)$, and $x\ge1$. The product is even, so both factors are even: $n-1=2u$ and $n+1=2(u+1)$. Then $u(u+1)=3\cdot2^{x-2}$. One of the neighbors $u$ and $u+1$ is odd, so it is $1$ or $3$. $1\cdot2$ is not a multiple of $3$. $2\cdot3=3\cdot2^1$ gives $x=3$, and $3\cdot4=3\cdot2^2$ gives $x=4$. Check: $24=5^2-1$ and $48=7^2-1$. The sum is $7$.`
     },
     "b-19d": {
       kind: "practice", slug: "2019-columbus-state-tournament-42", answer: "D", prompt: "Enter the letter of your choice.",
@@ -844,14 +844,14 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-16a": {
       kind: "practice", slug: "2016-amc-12b-10", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We'll find the case in {{ref:fig:rect}}. The vector from $P$ to $Q$ is $(b-a,a-b)$ and has the length $(a-b)\sqrt2$. From $Q$ to $R$ it is $(-a-b,-a-b)$ with the length $(a+b)\sqrt2$. The two sides have slopes $-1$ and $1$, so they are perpendicular. The area is $2(a-b)(a+b)=16$, so $(a-b)(a+b)=8$. Both factors have the same parity: $2\cdot4$. So $a+b=4$, choice (A), with $a=3$ and $b=1$.
+      solution: String.raw`We will find the case in {{ref:fig:rect}}. The vector from $P$ to $Q$ is $(b-a,a-b)$ and has the length $(a-b)\sqrt2$. From $Q$ to $R$ it is $(-a-b,-a-b)$ with the length $(a+b)\sqrt2$. The two sides have slopes $-1$ and $1$, so they are perpendicular. The area is $2(a-b)(a+b)=16$, so $(a-b)(a+b)=8$. Both factors have the same parity: $2\cdot4$. So $a+b=4$, choice (A), with $a=3$ and $b=1$.
 
 {{fig:rect}}`
     },
     "b-15h": {
       kind: "practice", slug: "2015-hmmt-november-theme-2", answer: "88", prompt: "Enter a number.",
       hints: [String.raw`Write the sum of the four products as one product. Then add the four numbers.`],
-      solution: String.raw`Let the rows be $a,b$ and $c,d$. The products have the sum $ab+cd+ac+bd=(a+d)(b+c)$. Let $s=a+d$ and $t=b+c$. The eight numbers have the sum $s+t+st=2015$, so $(s+1)(t+1)=2016$. For a small sum the factors should be close together. $44^2<2016<45^2$, and $44$ and $43$ aren't divisors, but $42\cdot48=2016$. So the smallest value of $s+t$ is $90-2=88$. It is possible, for example with $a=1,d=40,b=1,c=46$.`
+      solution: String.raw`Let the rows be $a,b$ and $c,d$. The products have the sum $ab+cd+ac+bd=(a+d)(b+c)$. Let $s=a+d$ and $t=b+c$. The eight numbers have the sum $s+t+st=2015$, so $(s+1)(t+1)=2016$. For a small sum the factors should be close together. $44^2<2016<45^2$, and $44$ and $43$ are not divisors, but $42\cdot48=2016$. So the smallest value of $s+t$ is $90-2=88$. It is possible, for example with $a=1,d=40,b=1,c=46$.`
     },
     "b-18m": {
       kind: "practice", slug: "2018-mmaths-individual-6", answer: "50", prompt: "Enter a number.",
@@ -880,7 +880,7 @@ The first factor is positive and one of $1,37,53,1961$. $2x^2$ would be $-2,34,5
     "b-24u": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-15", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What does Vieta say about the two solutions? Eliminate $a$.`],
-      solution: String.raw`Let the solutions be $p$ and $q$. Then $p+q=2024-a$ and $pq=a$. So $pq+p+q=2024$ and $(p+1)(q+1)=2025=3^4\cdot5^2$. There are $15$ positive divisors, so $8$ unordered pairs of positive factors (one of them is $45\cdot45$) and $8$ of negative ones. Each unordered pair gives one $a=pq$. Two different pairs can't give the same $a$, because then they'd have the same sum and the same product. So there are $16$ numbers, choice (B).`
+      solution: String.raw`Let the solutions be $p$ and $q$. Then $p+q=2024-a$ and $pq=a$. So $pq+p+q=2024$ and $(p+1)(q+1)=2025=3^4\cdot5^2$. There are $15$ positive divisors, so $8$ unordered pairs of positive factors (one of them is $45\cdot45$) and $8$ of negative ones. Each unordered pair gives one $a=pq$. Two different pairs cannot give the same $a$, because then they would have the same sum and the same product. So there are $16$ numbers, choice (B).`
     },
     "b-05a": {
       kind: "practice", slug: "2005-amc-10a-24", answer: "B", prompt: "Enter the letter of your choice.",
@@ -913,11 +913,11 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
       q: String.raw`We want all positive integers $x\le y$ with $\frac1x+\frac1y=\frac5{12}$. Which values of $x$ do we have to test?`,
       choices: [String.raw`$1,2,3,\dots,12$`, String.raw`only $3$`, String.raw`$1,2,3,4$`, String.raw`$3$ and $4$`],
       answer: "D",
-      solution: String.raw`$\frac1s=\frac{12}5=2.4$ and $\frac2s=4.8$. So $x=3$ or $x=4$, and we get $(3,12)$ and $(4,6)$. The values $1$ and $2$ are impossible, because $\frac12$ alone is already more than $\frac5{12}$. The first choice isn't wrong as a method, but it tests much too much.`
+      solution: String.raw`$\frac1s=\frac{12}5=2.4$ and $\frac2s=4.8$. So $x=3$ or $x=4$, and we get $(3,12)$ and $(4,6)$. The values $1$ and $2$ are impossible, because $\frac12$ alone is already more than $\frac5{12}$. The first choice is not wrong as a method, but it tests much too much.`
     },
     "c-10c": {
       kind: "practice", slug: "2010-cayley-contest-14", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The larger square is at least $25$ and at most $49$. $49+1$ and $25+25$ work, but $36+14$ doesn't. So the pairs are $(1,7),(7,1),(5,5)$. There are $3$, choice (C).`
+      solution: String.raw`The larger square is at least $25$ and at most $49$. $49+1$ and $25+25$ work, but $36+14$ does not. So the pairs are $(1,7),(7,1),(5,5)$. There are $3$, choice (C).`
     },
     "c-23b": {
       kind: "practice", slug: "2023-bmmt-individual-3", answer: "12", prompt: "Enter a number.",
@@ -953,7 +953,7 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     },
     "c-06f": {
       kind: "practice", slug: "2006-fermat-contest-24", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The left side is $\frac{11}{6a}$. So $6a=11b(b-2)$, and $b(b-2)$ is a multiple of $6$. Then $b$ is even, and $b$ or $b-2$ is a multiple of $3$. $b=2$ isn't allowed, because the denominator would be $0$. For $b=4$ we get $8$, and for $b=6$ we get $24$. So $a=44$. Larger values of $b$ give larger $a$. The smallest sum is $50$, choice (E).`
+      solution: String.raw`The left side is $\frac{11}{6a}$. So $6a=11b(b-2)$, and $b(b-2)$ is a multiple of $6$. Then $b$ is even, and $b$ or $b-2$ is a multiple of $3$. $b=2$ is not allowed, because the denominator would be $0$. For $b=4$ we get $8$, and for $b=6$ we get $24$. So $a=44$. Larger values of $b$ give larger $a$. The smallest sum is $50$, choice (E).`
     },
     "c-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-8", answer: "1000", prompt: "Enter a number.",
@@ -977,7 +977,7 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     },
     "c-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-34", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`An integer root divides $b$, and it is negative, because all coefficients are positive. So it is $-1$ or $-b$. For $-1$ we get $a+b=c$. All three can't be odd, so $a=2$, and the primes are $2,3,5$. For $-b$ we divide by $b$: $ab-c+1=0$, so $c=ab+1$. With $a=2,b=3$ this would be $7$, not $5$. If $a$ is odd, then $ab+1$ is even and can't be the prime $c$. So only $b=3$ is possible. There is $1$ value, choice (B).`
+      solution: String.raw`An integer root divides $b$, and it is negative, because all coefficients are positive. So it is $-1$ or $-b$. For $-1$ we get $a+b=c$. All three cannot be odd, so $a=2$, and the primes are $2,3,5$. For $-b$ we divide by $b$: $ab-c+1=0$, so $c=ab+1$. With $a=2,b=3$ this would be $7$, not $5$. If $a$ is odd, then $ab+1$ is even and cannot be the prime $c$. So only $b=3$ is possible. There is $1$ value, choice (B).`
     },
     "c-21l": {
       kind: "practice", slug: "2021-lehigh-math-contest-4", answer: "4", prompt: "Enter a number.",
@@ -991,7 +991,7 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     "c-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-38", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Compare $x^3-x^2$ with $y^2-y^3$. When are these numbers positive?`],
-      solution: String.raw`$x^2(x-1)=y^2(1-y)$. If both numbers are $0$ or $1$, both sides are $0$, and these are $4$ solutions. Otherwise one of the sides isn't $0$. By symmetry let $x\ge2$. Then the left side is positive, so $y<0$. We write $y=-t$ with $t\ge1$: $x^3-x^2=t^3+t^2$, so $x^3-t^3=x^2+t^2$. Then $x>t$, and
+      solution: String.raw`$x^2(x-1)=y^2(1-y)$. If both numbers are $0$ or $1$, both sides are $0$, and these are $4$ solutions. Otherwise one of the sides is not $0$. By symmetry let $x\ge2$. Then the left side is positive, so $y<0$. We write $y=-t$ with $t\ge1$: $x^3-x^2=t^3+t^2$, so $x^3-t^3=x^2+t^2$. Then $x>t$, and
 $$x^3-t^3=(x-t)(x^2+xt+t^2)>x^2+t^2.$$
 This is a contradiction. (If $x<0$, then $x^2(x-1)<0$ and so $y>1$, the same case with the names exchanged.) There are $4$ pairs, choice (D).`
     },
@@ -1002,7 +1002,7 @@ This is a contradiction. (If $x<0$, then $x^2(x-1)<0$ and so $y>1$, the same cas
     "c-21h": {
       kind: "practice", slug: "2021-hmmt-november-general-2", answer: "117", prompt: "Enter a number.",
       hints: [String.raw`Collect the powers of $a$ and $b$ on one side.`],
-      solution: String.raw`$\frac{a^ab^b}{a^bb^a}=\frac{27}8$, so $\left(\frac ab\right)^{a-b}=\left(\frac32\right)^3$. The equation doesn't change if we exchange $a$ and $b$ in this form, so let $a>b$ and $d=a-b$. If $\frac ab=\frac uv$ is reduced, then $u^d=3^3$ and $v^d=2^3$. So $d=1$ or $d=3$. For $d=1$ we'd have $\frac ab=\frac{27}8$, but then $a-b$ is a multiple of $19$. For $d=3$ we get $\frac ab=\frac32$ and $a=9$, $b=6$. So $a^2+b^2=117$.`
+      solution: String.raw`$\frac{a^ab^b}{a^bb^a}=\frac{27}8$, so $\left(\frac ab\right)^{a-b}=\left(\frac32\right)^3$. The equation does not change if we exchange $a$ and $b$ in this form, so let $a>b$ and $d=a-b$. If $\frac ab=\frac uv$ is reduced, then $u^d=3^3$ and $v^d=2^3$. So $d=1$ or $d=3$. For $d=1$ we would have $\frac ab=\frac{27}8$, but then $a-b$ is a multiple of $19$. For $d=3$ we get $\frac ab=\frac32$ and $a=9$, $b=6$. So $a^2+b^2=117$.`
     },
     "c-22m": {
       kind: "practice", slug: "2022-mbmt-upper-number-theory-8", answer: "7", prompt: "Enter a number.",
@@ -1021,7 +1021,7 @@ This is a contradiction. (If $x<0$, then $x^2(x-1)<0$ and so $y>1$, the same cas
 - $x=1$: the right side is $\frac{78}{97}$, but the bound is $\frac12\cdot\frac43=\frac23$.
 - $x=2$: $\frac{59}{97}$, but the bound is $\frac13\cdot\frac54$.
 - $x=3$: $\frac{40}{97}$, but the bound is $\frac14\cdot\frac65=\frac3{10}$.
-- $x=4$: $\frac{21}{97}$. For $y\ge6$ the left side is at most $\frac16\cdot\frac87=\frac4{21}$, which is too small. For $y=5$ we'd need $\frac{z+1}z=\frac{105}{97}$, so $z=\frac{97}8$.
+- $x=4$: $\frac{21}{97}$. For $y\ge6$ the left side is at most $\frac16\cdot\frac87=\frac4{21}$, which is too small. For $y=5$ we would need $\frac{z+1}z=\frac{105}{97}$, so $z=\frac{97}8$.
 - $x=5$: $\frac{z+1}{yz}=\frac2{97}$. Here $97(z+1)=2yz$. The numbers $z$ and $z+1$ have no common factor, so $z$ divides $97$, and $z=97$. Then $y=49$.
 
 So $x-y+z=5-49+97=53$, and the last digit is $3$, choice (C).`
@@ -1058,7 +1058,7 @@ The minimum is $13$.`
       kind: "example",
       title: "All triangles up to a perimeter",
       problem: String.raw`How many different right triangles with integer sides have a perimeter of at most $60$?`,
-      solution: String.raw`For a primitive triple the perimeter is $m^2-n^2+2mn+m^2+n^2=2m(m+n)$. We need $m(m+n)\le30$. $m=2$ gives $n=1$, $m=3$ gives $n=2$, $m=4$ gives $n=1$ or $n=3$. For $m=5$ we'd need $n\le1$, but $n=1$ is odd like $5$. So the primitive perimeters are $12,30,40,56$.
+      solution: String.raw`For a primitive triple the perimeter is $m^2-n^2+2mn+m^2+n^2=2m(m+n)$. We need $m(m+n)\le30$. $m=2$ gives $n=1$, $m=3$ gives $n=2$, $m=4$ gives $n=1$ or $n=3$. For $m=5$ we would need $n\le1$, but $n=1$ is odd like $5$. So the primitive perimeters are $12,30,40,56$.
 
 Now the multiples. $12$ fits five times into $60$, $30$ twice, $40$ and $56$ once. A triangle belongs to only one primitive triple. So there are $5+2+1+1=9$ triangles.`
     },
@@ -1069,14 +1069,14 @@ Now the multiples. $12$ fits five times into $60$, $30$ twice, $40$ and $56$ onc
 $$\frac{a^2b^2}{36}-\frac{abp}3+p^2=p^2-2ab.$$
 The two $p^2$ cancel, and we may divide by $\frac{ab}{36}$: $ab-12p+72=0$. So
 $$(a-12)(b-12)=72.$$
-Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with the legs $4$ and $3$. But then $c=\frac{12}6-7$ is negative. With positive factors $ab=12p-72$ gives $c=2p-12-p=p-12>0$, so all of them count. $72$ has $12$ divisors, and the order of the legs doesn't matter. There are $6$ triangles, choice (A).`
+Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with the legs $4$ and $3$. But then $c=\frac{12}6-7$ is negative. With positive factors $ab=12p-72$ gives $c=2p-12-p=p-12>0$, so all of them count. $72$ has $12$ divisors, and the order of the legs does not matter. There are $6$ triangles, choice (A).`
     },
     "c-prim": {
       kind: "checkpoint",
       q: String.raw`Which triple can the {{ref:thm-triples}} not give with any $m$ and $n$, although it is a Pythagorean triple?`,
       choices: [String.raw`$20,21,29$`, String.raw`$9,12,15$`, String.raw`$12,35,37$`, String.raw`$8,15,17$`],
       answer: "B",
-      solution: String.raw`$9,12,15$ isn't primitive. It is $3$ times $3,4,5$. And no $m,n$ give it even if we allow all of them: $2mn=12$ means $mn=6$, so $m^2+n^2$ would be $37$ or $13$. The others belong to $(5,2)$, $(6,1)$ and $(4,1)$. So for all triples we need the formula and a common factor.`
+      solution: String.raw`$9,12,15$ is not primitive. It is $3$ times $3,4,5$. And no $m,n$ give it even if we allow all of them: $2mn=12$ means $mn=6$, so $m^2+n^2$ would be $37$ or $13$. The others belong to $(5,2)$, $(6,1)$ and $(4,1)$. So for all triples we need the formula and a common factor.`
     },
     "d-25f": {
       kind: "practice", slug: "2025-fermat-contest-21", answer: "15", prompt: "Enter a number.",
@@ -1101,9 +1101,9 @@ Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with t
     },
     "d-21l": {
       kind: "practice", slug: "2021-lehigh-math-contest-1", answer: "0", prompt: "Enter a number.",
-      solution: String.raw`Let the legs be primes $p\le q$. Then $p^2=(c-q)(c+q)$. The factors are different, so $c-q=1$ and $c+q=p^2$. In the same way $c-p=1$. So $p=q=c-1$, and $c^2=2(c-1)^2$. But $\sqrt2$ isn't rational. So there are $0$ such triangles.
+      solution: String.raw`Let the legs be primes $p\le q$. Then $p^2=(c-q)(c+q)$. The factors are different, so $c-q=1$ and $c+q=p^2$. In the same way $c-p=1$. So $p=q=c-1$, and $c^2=2(c-1)^2$. But $\sqrt2$ is not rational. So there are $0$ such triangles.
 
-It's even shorter with the {{ref:thm-triples}}: if $p\ne q$, the triple is primitive, and the even leg is a multiple of $4$. If $p=q$, then $c^2=2p^2$ again.`
+It is even shorter with the {{ref:thm-triples}}: if $p\ne q$, the triple is primitive, and the even leg is a multiple of $4$. If $p=q$, then $c^2=2p^2$ again.`
     },
     "d-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-30", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1206,7 +1206,7 @@ It gets smaller only for $t\ge3$. Then $y=-1-3t\le-10$, so Bill needs at least $
     },
     "e-52a": {
       kind: "practice", slug: "1952-ahsme-38", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The two bases have the sum $\frac{2\cdot1400}{50}=56$. With $8x$ and $8y$ we get $x+y=7$. The order doesn't matter, so let $x<y$. Then $x=1,2,3$. There are $3$ solutions, choice (D).`
+      solution: String.raw`The two bases have the sum $\frac{2\cdot1400}{50}=56$. With $8x$ and $8y$ we get $x+y=7$. The order does not matter, so let $x<y$. Then $x=1,2,3$. There are $3$ solutions, choice (D).`
     },
     "e-16a": {
       kind: "practice", slug: "2016-amc-10a-14", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1261,7 +1261,7 @@ Let $N=15q+s$ with $0\le s\le14$. For $t\le q-1$ the condition holds, because $3
     },
     "r-13b": {
       kind: "practice", slug: "2013-bmmt-individual-5", answer: "3", prompt: "Enter a number.",
-      solution: String.raw`$4c+3t+6s=24$ with $c>t>s$. The number $t$ is even. For $t=2$ we get $4c+6s=18$ with $s\le1$, so $s=1$ and $c=3$. For $t\ge4$ we'd need $c\ge5$, and these are too many wheels. So there are $3$ cars.`
+      solution: String.raw`$4c+3t+6s=24$ with $c>t>s$. The number $t$ is even. For $t=2$ we get $4c+6s=18$ with $s\le1$, so $s=1$ and $c=3$. For $t\ge4$ we would need $c\ge5$, and these are too many wheels. So there are $3$ cars.`
     },
     "r-05f": {
       kind: "practice", slug: "2005-fermat-contest-18", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1281,11 +1281,11 @@ Let $N=15q+s$ with $0\le s\le14$. For $t\le q-1$ the condition holds, because $3
     },
     "r-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$n^2+81n-2020=(n+101)(n-20)$. For a prime one factor must be $\pm1$. The two factors differ by $121$. So the other one is $\pm122$ or $\pm120$, which isn't prime. There are $0$ such integers, choice (A).`
+      solution: String.raw`$n^2+81n-2020=(n+101)(n-20)$. For a prime one factor must be $\pm1$. The two factors differ by $121$. So the other one is $\pm122$ or $\pm120$, which is not prime. There are $0$ such integers, choice (A).`
     },
     "r-01a": {
       kind: "practice", slug: "2001-amc-8-22", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With $c$ correct answers the scores go from $5c$ to $5c+(20-c)$. For $c=18$ these are $90,91,92$, for $c=19$ they are $95$ and $96$, and for $c=20$ there is only $100$. With $17$ the maximum is $88$. So $97$ isn't possible, choice (E).`
+      solution: String.raw`With $c$ correct answers the scores go from $5c$ to $5c+(20-c)$. For $c=18$ these are $90,91,92$, for $c=19$ they are $95$ and $96$, and for $c=20$ there is only $100$. With $17$ the maximum is $88$. So $97$ is not possible, choice (E).`
     },
     "r-16c": {
       kind: "practice", slug: "2016-cmimc-number-theory-1", answer: "299", prompt: "Enter a number.",
@@ -1293,7 +1293,7 @@ Let $N=15q+s$ with $0\le s\le14$. For $t\le q-1$ the condition holds, because $3
     },
     "r-17c": {
       kind: "practice", slug: "2017-columbus-state-tournament-50", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$a^3+b^3+c^3=2017-1729=288$. All five cubes are different, so $1$ isn't allowed. If $c\le5$, the sum is at most $125+64+27<288$. So $c=6$, and $a^3+b^3=72=8+64$. The numbers are $2,4,6$, and $\frac{2-4+6}2=2$, choice (C).`
+      solution: String.raw`$a^3+b^3+c^3=2017-1729=288$. All five cubes are different, so $1$ is not allowed. If $c\le5$, the sum is at most $125+64+27<288$. So $c=6$, and $a^3+b^3=72=8+64$. The numbers are $2,4,6$, and $\frac{2-4+6}2=2$, choice (C).`
     },
     "r-02u": {
       kind: "practice", slug: "2002-umd-hsmc-part-i-15", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1319,7 +1319,7 @@ For $4k+3$ we take the factors $1$ and $4k+3$: $x=\frac{1+4k+3}2=2k+2$ and $y=2k
     "r-13p": {
       kind: "practice", slug: "2013-pumac-division-a-algebra-2", answer: "180", prompt: "Enter a number.",
       hints: [String.raw`Compare $n^2+n+C$ with $(n+k)^2$ for $k=1,2,3,\dots$`],
-      solution: String.raw`Let $n^2+n+C=(n+k)^2$ with $k\ge1$. Then $C=(2k-1)n+k^2\le100$. So for each $k$ the number of $n$ is $\left\lfloor\frac{100-k^2}{2k-1}\right\rfloor$. For $k=1,\dots,9$ these are $99,32,18,12,8,5,3,2,1$. For $k=10$ there's no positive $n$. The sum is $180$.`
+      solution: String.raw`Let $n^2+n+C=(n+k)^2$ with $k\ge1$. Then $C=(2k-1)n+k^2\le100$. So for each $k$ the number of $n$ is $\left\lfloor\frac{100-k^2}{2k-1}\right\rfloor$. For $k=1,\dots,9$ these are $99,32,18,12,8,5,3,2,1$. For $k=10$ there is no positive $n$. The sum is $180$.`
     },
     "r-06a": {
       kind: "practice", slug: "2020-pumac-division-b-number-theory-2", answer: "53", prompt: "Enter a number.",
@@ -1346,7 +1346,7 @@ Modulo $5$ we have $337\equiv2$ and $3\equiv2^3$. So $2^i\cdot3^j\cdot337^k\equi
 - $j=1$: $i+k\equiv0$, so $i+k$ is $0$ or $4$, two ways.
 - $j=2$: $i+k\equiv1$, so $i+k=1$, two ways.
 
-These are $6$ divisors. $d=2022$ isn't one of them, so with $a<b$ there are $3$ solutions, choice (D).`
+These are $6$ divisors. $d=2022$ is not one of them, so with $a<b$ there are $3$ solutions, choice (D).`
     },
     "h-13f": {
       kind: "practice", slug: "2013-fermat-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1355,7 +1355,7 @@ These are $6$ divisors. $d=2022$ isn't one of them, so with $a<b$ there are $3$ 
 
 If $4m^2=k+4$, then $k$ would be even. So the other order holds: $4m^2=3m^2+n^2+k$ and $m^2-n^2+4=k+4$. Both say
 $$k=m^2-n^2=(m-n)(m+n).$$
-So we need the odd $k<100$ with exactly two factorizations $k=uv$, $u<v$. (For $u=v$ we'd have $n=0$.) Then $k$ has $4$ or $5$ divisors.
+So we need the odd $k<100$ with exactly two factorizations $k=uv$, $u<v$. (For $u=v$ we would have $n=0$.) Then $k$ has $4$ or $5$ divisors.
 
 Four divisors: a product of two different odd primes, or a cube of a prime. With $3$ these are $15,21,33,39,51,57,69,87,93$, with $5$ then $35,55,65,85,95$, with $7$ then $77,91$, and the cube is $27$. These are $17$ numbers. Five divisors: only $3^4=81$. Together there are $18$, choice (D).`
     },
@@ -1375,7 +1375,7 @@ This gives $a^2+ab+ac=bc$, and so $(b-a)(c-a)=2a^2$. For each $a$ we count the f
 $$2(D-Z)=(a-b)^2+(a-1)^2+(b-1)^2\ge0,$$
 so the fraction is at most $1$, and it is $1$ only for $a=b=1$. In the same way
 $$2(D+Z)=(a+b)^2+(a+1)^2+(b+1)^2>0,$$
-because $a=b=-1$ doesn't make the first square $0$. So the fraction is greater than $-1$. The only other integer value is $0$. Then $ab+a+b=0$, so $(a+1)(b+1)=1$, with $(0,0)$ and $(-2,-2)$. There are $3$ pairs.`
+because $a=b=-1$ does not make the first square $0$. So the fraction is greater than $-1$. The only other integer value is $0$. Then $ab+a+b=0$, so $(a+1)(b+1)=1$, with $(0,0)$ and $(-2,-2)$. There are $3$ pairs.`
     },
     "h-20d": {
       kind: "practice", slug: "2020-duke-math-meet-individual-5", answer: "2500", prompt: "Enter a number.",
@@ -1386,7 +1386,7 @@ $101$ is prime. The factors $101\cdot101$ give $s=0$ and $n=0$. So they are $1$ 
     },
     "h-13a": {
       kind: "practice", slug: "2013-aime-ii-7", answer: "945", prompt: "Enter a number.",
-      hints: [String.raw`Let $n$ clerks begin and $k$ leave each time. Write down the number of files as an equation.`, String.raw`Don't forget that the number of clerks can't be negative.`],
+      hints: [String.raw`Let $n$ clerks begin and $k$ leave each time. Write down the number of files as an equation.`, String.raw`Do not forget that the number of clerks cannot be negative.`],
       solution: String.raw`In the first three hours the clerks sort $30n+30(n-k)+30(n-2k)$ files, and in the last ten minutes $5(n-3k)$. So $95n-105k=1775$, or $19n-21k=355$. Modulo $19$ this is $-2k\equiv13\equiv-6$, so $k\equiv3$. $k=3$ gives $n=22$. The next solution is $k=22$, $n=43$, but then $n-3k$ would be negative. So in the first $90$ minutes they sort $30\cdot22+15\cdot19=945$ files.`
     },
     "h-04a": {
@@ -1418,5 +1418,5 @@ This gives $\frac1n+\frac1m=\frac16$, and $(n-6)(m-6)=36$. The value of $n$ is l
     }
   },
   review: { title: "Review Problems", items: ["r-14c", "r-13b", "r-05f", "r-15h", "r-12c", "r-00a", "r-20c", "r-01a", "r-16c", "r-17c", "r-02u", "r-o1", "r-o2", "r-pf", "r-13p", "r-06a"] },
-  challenge: { title: "Challenge Problems", items: ["h-17p", "h-22c", "h-13f", "h-10c", "h-21c", "h-20d", "h-13a", "h-04a", "h-97a", "h-97b"] }
+  challenge: { title: "Challenge Problems", items: ["h-22c", "h-17p", "h-13f", "h-21c", "h-10c", "h-20d", "h-13a", "h-97a", "h-04a", "h-97b"] }
 };

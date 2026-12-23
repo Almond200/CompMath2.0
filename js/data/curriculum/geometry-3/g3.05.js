@@ -144,7 +144,7 @@ where the turns are measured between the rays from $A$ through the named points.
 
 Write $D=B+k(C-B)$ and $w=\det(B-A,C-A)$, which is not $0$ because $A$ is off the line. Then
 $$\begin{aligned}\det(B-A,D-A)&=\det\big(B-A,\,k(C-B)\big)\\&=kw,\\ \det(D-A,C-A)&=w+k\det(C-B,C-A)\\&=(1-k)w.\end{aligned}$$
-The ratio of the two determinants is $k/(1-k)=BD/DC$. Writing each determinant as $|u||v|\sin\angle(u,v)$ and cancelling $AD$ gives the formula.
+The ratio of the two determinants is $k/(1-k)=BD/DC$. Writing each determinant as $|u||v|\sin\angle(u,v)$ and canceling $AD$ gives the formula.
 
 {{item:e-ratio}}
 
@@ -532,6 +532,7 @@ Cancel $x^2$ and the factor $10-x$, which is not zero because $E$ is strictly be
     "p-amc13": {
       kind: "practice",
       slug: "2013-amc-12a-12",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Angles in arithmetic progression have middle angle $60^\circ$. Place the $60^\circ$ angle opposite each side in turn and use the law of cosines.
 
@@ -689,6 +690,7 @@ The $120^\circ$ angle is the largest, so the side opposite it is the longest. If
     "p-umd21": {
       kind: "practice",
       slug: "2021-umd-hsmc-part-i-21",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Place $C$ and the ray $CB$ first. The point $B$ lies on that ray at distance $c$ from $A$, so it is an intersection of the ray with the circle about $A$ of radius $c$ ({{ref:fig:umd21}}). The distance from $A$ to the line of the ray is $10\sin30^\circ=5$. For $c<5$ there is no intersection and for $c=5$ only the tangent point. For $5<c<10$ the circle meets the ray twice, both on the ray beyond $C$, giving two triangles. For $c\ge10$ the second intersection is at $C$ or behind it, leaving one triangle. So $(a,b)=(5,10)$ and $b-a=5$, choice A.
 
@@ -697,6 +699,7 @@ The $120^\circ$ angle is the largest, so the side opposite it is the longest. If
     "p-umd15": {
       kind: "practice",
       slug: "2015-umd-hsmc-part-i-18",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The points $C$ with $\angle ACB\ge90^\circ$ lie in the closed disk on diameter $AB$, without $A$ and $B$, and that disk reaches distance $\tfrac12AB$ from line $AB$ only at the top and bottom of its circle ({{ref:fig:umd15}}). A point with $CH\ge\tfrac12AB$ therefore has $\angle ACB\le90^\circ$, with equality only for the isosceles right triangle. The largest value is $90^\circ$ and it is attained, choice D.
 
@@ -843,6 +846,7 @@ $$[ABCDEF]=\tfrac{\sqrt3}4\big(12^2-2^2-3^2-4^2\big)=\tfrac{115\sqrt3}4.$$`
     "p-amc21": {
       kind: "practice",
       slug: "2021-fall-amc-12a-14",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`Let the side be $s$. The three acute angles are apexes of isosceles triangles with legs $s$ and apex $30^\circ$, each of area $\tfrac12s^2\sin30^\circ=\tfrac{s^2}4$. Their bases form an equilateral triangle in the middle, of side $2s\sin15^\circ$. The hexagon is the middle triangle with the three isosceles triangles attached, so its area is
 $$\begin{aligned}&\frac{3s^2}4+\frac{\sqrt3}4\cdot4s^2\sin^215^\circ\\&\quad=\frac{3s^2}4+\frac{\sqrt3(2-\sqrt3)s^2}4=\frac{\sqrt3s^2}2.\end{aligned}$$
@@ -851,6 +855,7 @@ Setting this equal to $6\sqrt3$ gives $s^2=12$, so $s=2\sqrt3$ and the perimeter
     "p-amc18": {
       kind: "practice",
       slug: "2018-amc-10b-17",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Let the side be $s$. Then $AP=BQ=\tfrac{8-s}2$, and by symmetry $QC=DR=\tfrac{6-s}2$. The side $BC$ is the hypotenuse of the corner triangle at $Q$ ({{ref:fig:amc18}}), so
 $$\Big(\frac{8-s}2\Big)^2+\Big(\frac{6-s}2\Big)^2=s^2.$$
@@ -903,6 +908,7 @@ So $\tfrac{1-t^2}{1+t^2}=\tfrac7{25}$, which gives $32t^2=18$ and $t=\tfrac34$, 
     "r-amc03": {
       kind: "practice",
       slug: "2003-amc-12b-21",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The angle of triangle $ABC$ at $B$ is $\pi-\alpha$ ({{ref:fig:amc03}}), so by the law of cosines
 $$AC^2=64+25-80\cos(\pi-\alpha)=89+80\cos\alpha.$$
@@ -923,6 +929,7 @@ Then $s^2=2116$ and $AB=\boxed{46}$.
     "r-amc12": {
       kind: "practice",
       slug: "2012-amc-12b-21",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Let the square have side $s$ and let $\theta=\angle BAX$. Every angle of the hexagon is $120^\circ$, so $\angle ZAF=30^\circ-\theta$.
 
@@ -936,6 +943,7 @@ and $s=29\sqrt3$, choice A.`
     "r-amc24": {
       kind: "practice",
       slug: "2024-amc-12b-22",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`By the law of sines $b=2a\cos A$, and the law of cosines $a^2=b^2+c^2-2bc\cos A=b^2+c^2-\tfrac{b^2c}a$ rearranges to $a(a-c)(a+c)=b^2(a-c)$. If $a=c$ then $A=C$ and $B=2A$ makes the triangle a right isosceles one, which has no integer sides. So
 $$b^2=a(a+c),\qquad a<b<2a,$$
@@ -954,6 +962,7 @@ The right angle at $B$ gives $AB^2+BC^2=CA^2$, so $232+6x=100+10x$ and $x=\boxed
     "r-ahsme85": {
       kind: "practice",
       slug: "1985-ahsme-28",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`By the law of sines, $\tfrac{\sin3A}{\sin A}=\tfrac{48}{27}=\tfrac{16}9$, and $\tfrac{\sin3A}{\sin A}=3-4\sin^2A$. So $\sin^2A=\tfrac{11}{36}$, and $\cos A=\tfrac56$ because $4A<180^\circ$ makes $A$ acute. Then $\cos2A=2\cdot\tfrac{25}{36}-1=\tfrac7{18}$. Since $B=180^\circ-4A$,
 $$\begin{aligned}b&=a\cdot\frac{\sin4A}{\sin A}=27\cdot4\cos A\cos2A\\&=27\cdot4\cdot\frac56\cdot\frac7{18}=35,\end{aligned}$$
@@ -972,6 +981,7 @@ With $\tfrac1{200}+\tfrac1{240}+\tfrac1{300}=\tfrac{6+5+4}{1200}=\tfrac1{80}$, t
     "r-amc13b": {
       kind: "practice",
       slug: "2013-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       hints: [String.raw`Which line cuts the three side lines of triangle $ANC$ in points you know?`],
       solution: String.raw`Let $BN=x$ and $AN=m$. Menelaus' theorem in triangle $ANC$ with the line through $B$, $X$, $M$, and $CM=MA$, gives $\tfrac{AB}{BN}\cdot\tfrac{NX}{XC}=1$, that is $\tfrac{m+x}x\cdot\tfrac{x}{NC-x}=1$, so $NC=m+2x$ ({{ref:fig:amc13b}}). The equilateral triangle makes $\angle BNC=60^\circ$ and $\angle ANC=120^\circ$. The law of cosines in $ANC$ and $BNC$ gives
@@ -987,6 +997,7 @@ choice A.
     "r-amc21": {
       kind: "practice",
       slug: "2021-spring-amc-12a-24",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       hints: [String.raw`At what angle is the chord $QR$ of $\Omega$ seen from $P$, and what does that fix?`],
       solution: String.raw`By {{ref:chord}}, $QR=2r\sin60^\circ$ gives the radius $r=3$ of $\Omega$. Put the center $O$ of $\Gamma$ at the origin and $P=(p,0)$, so $\Omega$ has center $O'=(p,3)$ ({{ref:fig:amc21s}}). The common chord $QR$ is perpendicular to $OO'$, at distance $\sqrt{49-\tfrac{27}4}=\tfrac{13}2$ from $O$ and $\sqrt{9-\tfrac{27}4}=\tfrac32$ from $O'$. So $OO'=5$ or $8$. Then $p^2+9=25$ or $64$, and $p^2=55$ puts $P$ off the diameter, so $p=4$.

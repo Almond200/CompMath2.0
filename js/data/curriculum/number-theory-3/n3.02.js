@@ -11,11 +11,9 @@ The calculator adds $20$ to the remainder for a reason. Returning the last two d
 
 This chapter is about such cycles: where they begin, how long they are, and how to use them when the exponent is itself a power. Number Theory II proved that the powers of any integer are eventually periodic modulo $m$ (N2.2.4), defined the order of a unit and tested it (N2.2.3, N2.3.2), and used primitive roots, Wilson's theorem and the product of all units (N2.3). Section 1 finds the exact start and the exact length of the cycle of $a^n$ modulo $m$, and when a power can be $-1$. Section 2 computes towers such as $2^{3^{4^5}}$ modulo $1000$. Section 3 samples a periodic sequence at every $d$th term and reads one digit of it. Section 4 counts the solutions of $x^k\equiv c$ in a modulus with a generator, and Section 5 multiplies all the units. Section 6, an extension, finds one exponent that sends every unit to $1$.
 
-### From the earlier chapters
+### What you need
 
 The chapter uses N2.2 and N2.3 throughout: the order and its divisibility property (N2.2.3), the eventual periodicity of powers (N2.2.4), Euler's theorem (N2.2.5), the order of a power (N2.3.2), primitive roots and indices (N2.3.3–4) and the product of all units (N2.3.5). Section 3 uses the decimal delay of N2.10.1, and Sections 1 and 5 use the counts of roots of $x^2\equiv1$ from N2.1.6 and N3.1.
-
-### What you need
 
 - If $\operatorname{ord}_m(a)=d$, then $a^k\equiv1$ exactly when $d\mid k$, and $d\mid\varphi(m)$ (N2.2.3, N2.2.5).
 - $\operatorname{ord}_m\!\left(a^k\right)=d/\gcd(d,k)$ (N2.3.2).
@@ -37,7 +35,7 @@ Let $m\ge2$ and write $m=m_0m_1$, where $m_0$ is the product of the prime powers
 
 __Proof.__ By the Chinese remainder theorem, $a^{n+t'}\equiv a^n\pmod m$ exactly when it holds modulo $m_1$ and modulo each $p^e\parallel m_0$.
 
-Modulo $m_1$, $a$ is a unit, so cancelling $a^n$ shows that the relation holds for one $n$ exactly when $a^{t'}\equiv1$, that is, when $t\mid t'$. Modulo $p^e\parallel m_0$, $a^n\equiv0$ for $n\ge s_p$, and $a^n\not\equiv0$ for $n<s_p$.
+Modulo $m_1$, $a$ is a unit, so canceling $a^n$ shows that the relation holds for one $n$ exactly when $a^{t'}\equiv1$, that is, when $t\mid t'$. Modulo $p^e\parallel m_0$, $a^n\equiv0$ for $n\ge s_p$, and $a^n\not\equiv0$ for $n<s_p$.
 
 So $a^{n+t}\equiv a^n$ for every $n\ge s$: both sides are $0$ modulo $m_0$, and they agree modulo $m_1$. No smaller $t'$ works, even for a single $n$, since $t\mid t'$ is needed modulo $m_1$. And no smaller onset works. If $s\ge1$, choose $p$ with $s_p=s$; at $n=s-1$ the left side $a^{s-1+t'}$ is $0$ modulo $p^e$ (its exponent is at least $s$), but $a^{s-1}$ is not.
 
@@ -76,6 +74,8 @@ The useful form is about an odd prime $p$ that divides $a^n+1$: the order of $a$
 {{item:e-aime21}}
 
 {{item:c-minus}}
+
+### Practice
 
 {{item:p-period}}
 
@@ -128,6 +128,8 @@ Three special cases need care.
 
 {{item:c-tower}}
 
+### Practice
+
 {{item:p-tower3}}
 
 {{item:p-amc08}}
@@ -162,6 +164,8 @@ A record of the whole state $x_n$ repeats with the full period. One digit of it,
 The digits of a fraction are another record of powers. If $a/q$ is in lowest terms and $q=2^\alpha5^\beta q'$ with $\gcd(q',10)=1$, the decimal of $a/q$ has $\max(\alpha,\beta)$ digits before its repeating block, and the block has $\operatorname{ord}_{q'}(10)$ digits (N2.10.1). In the language of this chapter, the state after $k$ digits is the remainder $a\cdot10^k\bmod q$, and the onset and period of $10^k$ modulo $q$ from {{ref:eventual}} are exactly the delay and the length of the block. A far digit, or a sum of digits, is a question about this record.
 
 {{item:c-decimal}}
+
+### Practice
 
 {{item:p-stride}}
 
@@ -204,6 +208,8 @@ Without a generator the counts change. Modulo $15$ there are $8$ units, and ever
 
 {{item:e-lehigh}}
 
+### Practice
+
 {{item:p-image}}
 
 {{item:p-intersect}}
@@ -217,9 +223,9 @@ Without a generator the counts change. Modulo $15$ there are $8$ units, and ever
 
 Pair each unit with its inverse. A unit whose inverse is a different unit contributes $u\cdot u^{-1}=1$ to the product of all units, so that product is the product of the self-inverse units, the roots of $x^2\equiv1$. Number Theory II showed that the product is $-1$ when there are exactly two roots and $1$ otherwise (N2.3.5). Here the same answer is derived one prime power at a time, which also explains where the extra roots come from.
 
-__The roots modulo $2^k$.__ Let $k\ge3$ and $x$ odd. The neighbours $x-1$ and $x+1$ are consecutive even numbers, so one of them is $2$ modulo $4$, with exactly one factor $2$. If $2^k\mid(x-1)(x+1)$, the other neighbour must carry $2^{k-1}$. So $x\equiv\pm1\pmod{2^{k-1}}$, and modulo $2^k$ the roots are
+__The roots modulo $2^k$.__ Let $k\ge3$ and $x$ odd. The neighbors $x-1$ and $x+1$ are consecutive even numbers, so one of them is $2$ modulo $4$, with exactly one factor $2$. If $2^k\mid(x-1)(x+1)$, the other neighbor must carry $2^{k-1}$. So $x\equiv\pm1\pmod{2^{k-1}}$, and modulo $2^k$ the roots are
 $$x\equiv1,\quad-1,\quad1+2^{k-1},\quad-1+2^{k-1}.$$
-All four work: $\left(\pm1+2^{k-1}\right)^2=1\pm2^k+2^{2k-2}\equiv1$. Modulo $2$ and $4$ there are $1$ and $2$ roots, and modulo an odd prime power only $\pm1$, since $p$ cannot divide both neighbours.
+All four work: $\left(\pm1+2^{k-1}\right)^2=1\pm2^k+2^{2k-2}\equiv1$. Modulo $2$ and $4$ there are $1$ and $2$ roots, and modulo an odd prime power only $\pm1$, since $p$ cannot divide both neighbors.
 
 :::theorem crtprod | The product of the units, one factor at a time | power of a component
 Let $P(m)$ be the product of the units modulo $m$, and let $m=m_1m_2$ with $\gcd(m_1,m_2)=1$. Then
@@ -245,6 +251,8 @@ $$(p-1-k)!\;k!\equiv(-1)^{k+1}\pmod p.$$
 
 {{item:e-hmmt16}}
 
+### Practice
+
 {{item:p-fact}}
 
 {{item:p-prod2}}
@@ -254,7 +262,9 @@ $$(p-1-k)!\;k!\equiv(-1)^{k+1}\pmod p.$$
 {{item:p-cmimc16}}`
     },
     "N3.2.6": {
-      body: String.raw`### One exponent for every unit
+      body: String.raw`__Optional.__ This section is an extension. Nothing later in this book depends on it.
+
+### One exponent for every unit
 
 Euler's theorem gives one exponent, $\varphi(m)$, that sends every unit to $1$. The least such exponent is the __Carmichael exponent__ $\lambda(m)$: the least $L\ge1$ with $a^L\equiv1\pmod m$ for every unit $a$. Since $a^L\equiv1$ exactly when the order of $a$ divides $L$, $\lambda(m)$ is the least common multiple of the orders of all the units. Every order divides it, and it divides $\varphi(m)$.
 
@@ -300,6 +310,8 @@ __Proof.__ If $p^2\mid n$, take $a=p$: $p^n\equiv0\pmod{p^2}$, but $p\not\equiv0
 A composite $n$ with this property is a __Carmichael number__. The least is $561=3\cdot11\cdot17$: $560$ is divisible by $2$, $10$ and $16$.
 
 {{item:e-smt19}}
+
+### Practice
 
 {{item:p-lambda}}
 
@@ -407,6 +419,7 @@ Check: $1376\equiv0\pmod8$, $\equiv1\pmod{25}$ and $\equiv4\pmod7$.`
     "p-amc26": {
       kind: "practice",
       slug: "2026-amc-12b-23",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`$R(N,2^k)$ is the number formed by the last $k$ binary digits of $N$, and it is at least $2^{k-1}$ exactly when the $k$th binary digit from the right is $1$. So the conditions say that the last $200$ binary digits of $N$ are all $1$, and the least such $N$ is $2^{200}-1$.
 
@@ -519,6 +532,7 @@ All three values occur, and their sum is $25+7+43=\boxed{75}$.`
     "p-amc08": {
       kind: "practice",
       slug: "2008-amc-10a-24",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The powers of $2$ modulo $10$ have onset $1$ and period $4$: $2,4,8,6,\dots$. Since $2008\equiv0\pmod4$, $2^{2008}$ ends in $6$, and $2008^2$ ends in $4$, so $k$ ends in $0$ and $k^2$ ends in $0$. Also $k=2008^2+2^{2008}\equiv0\pmod4$ and $k\ge1$, so $2^k$ ends in $6$. The units digit of $k^2+2^k$ is $6$: $\boxed{\textbf{(D)}}$.`
     },
@@ -597,6 +611,7 @@ __Combine.__ The numerator is $\equiv536-1-25185\equiv350\pmod{2500}$, so the su
     "p-amc16": {
       kind: "practice",
       slug: "2016-amc-12b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Write $a_n=2^{e_n/19}$. Then $e_0=0$, $e_1=1$ and $e_n=e_{n-1}+2e_{n-2}$, so $e_n=\frac{2^n-(-1)^n}3$. The product $a_1\cdots a_k$ is $2^{S_k/19}$ with
 $$S_k=e_1+\dots+e_k=\frac{2^{k+1}-2+[k\text{ odd}]}3,$$
@@ -842,6 +857,7 @@ __Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence
     "r-umd10": {
       kind: "practice",
       slug: "2010-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`The order of $10$ modulo $101$ is $4$, since $10^2=100\equiv-1$. As $2010\equiv2\pmod4$, $10^{2010}\equiv-1\pmod{101}$. So $q=\frac{10^{2010}+1}{101}$ is an integer, and $\frac{10^{2010}}{101}=q-\frac1{101}$, so the smallest integer above it is $n=q$. Then $101n=10^{2010}+1$ ends in $1$, and $101n\equiv n\pmod{10}$, so $n$ ends in $1$: $\boxed{\textbf{(B)}}$.`
     },
@@ -873,7 +889,7 @@ __Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence
       kind: "practice",
       answer: "180",
       problem: String.raw`Find the least $L\ge1$ such that $a^{n+L}\equiv a^n\pmod{2700}$ for every integer $a$ and every $n\ge3$.`,
-      solution: String.raw`For units, $n$ can be cancelled, so $L$ must be a multiple of every order: $\lambda(2700)\mid L$. Conversely, for every $a$ the onset is at most $3$ (the largest exponent in $2700=2^2\cdot3^3\cdot5^2$), and the period divides $\lambda(2700)$. So $L=\lambda(2700)=\operatorname{lcm}(2,18,20)=\boxed{180}$.`
+      solution: String.raw`For units, $n$ can be canceled, so $L$ must be a multiple of every order: $\lambda(2700)\mid L$. Conversely, for every $a$ the onset is at most $3$ (the largest exponent in $2700=2^2\cdot3^3\cdot5^2$), and the period divides $\lambda(2700)$. So $L=\lambda(2700)=\operatorname{lcm}(2,18,20)=\boxed{180}$.`
     },
     "h-aime23": {
       kind: "practice",

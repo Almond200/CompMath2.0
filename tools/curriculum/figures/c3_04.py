@@ -74,7 +74,7 @@ gaps = [(chosen[(i + 1) % 6] - chosen[i]) % 15 - 1 for i in range(6)]
 assert sum(gaps) == 9 and all(0 <= g <= 2 for g in gaps)
 assert all(i in chosen or (i - 1) % 15 in chosen or (i + 1) % 15 in chosen for i in range(15))
 f = Fig("handouts", "Fifteen seats in a circle. Six of them, filled in, hold handouts; between consecutive filled seats there are 2, 1, 2, 1, 2 and 1 empty seats",
-        "One distribution: six handouts (filled) among fifteen seats. Each gap holds at most two freshmen without a handout, so each of them has a neighbour with one.",
+        "One distribution: six handouts (filled) among fifteen seats. Each gap holds at most two freshmen without a handout, so each of them has a neighbor with one.",
         (-1.5, 1.5, -1.5, 1.5), width=220)
 for k in range(15):
     p = (1.15 * math.cos(math.radians(90 - 24 * k)), 1.15 * math.sin(math.radians(90 - 24 * k)))

@@ -12,9 +12,9 @@ window.MATH_CURRICULUM["combinatorics-1/C1.4"] = {
 
 We can see a lot in {{ref:fig:pascal}}. Each row reads the same from both sides. The sums of the rows are $1,2,4,8,16,32,64$. Each number inside is the sum of the two numbers above it: $15=5+10$. If we begin at the edge and add the numbers $1,3,6,10$ along a slanted line, we get $20$, and $20$ stands just below the last one.
 
-Is this true for all rows, or only for the first seven? A picture can't tell us. In this chapter we prove these patterns, and we mostly prove them without calculation. We describe one set of objects and count it in two ways. Since both counts are right, they must be equal.
+Is this true for all rows, or only for the first seven? A picture cannot tell us. In this chapter we prove these patterns, and we mostly prove them without calculation. We describe one set of objects and count it in two ways. Since both counts are right, they must be equal.
 
-The same numbers appear in algebra. If we multiply out $(a+b)^4$, we get $a^4+4a^3b+6a^2b^2+4ab^3+b^4$, and that's row $4$ of the triangle. That's no accident either.
+The same numbers appear in algebra. If we multiply out $(a+b)^4$, we get $a^4+4a^3b+6a^2b^2+4ab^3+b^4$, and that is row $4$ of the triangle. That is no accident either.
 
 {{item:c-open}}
 
@@ -41,7 +41,7 @@ $$\binom nk=\binom{n-1}{k-1}+\binom{n-1}k.$$
 
 __Why.__ We choose $k$ objects from $n$ and mark one of the $n$ objects. The selections with the marked object need $k-1$ more objects from the other $n-1$. The selections without it need all $k$ objects from the other $n-1$. Every selection is of exactly one of the two kinds.
 
-For $k=n$ the last number is $\binom{n-1}n$. No $n$ objects can be chosen from $n-1$, so it's $0$, and the identity still holds: $1=1+0$.
+For $k=n$ the last number is $\binom{n-1}n$. No $n$ objects can be chosen from $n-1$, so it is $0$, and the identity still holds: $1=1+0$.
 
 This proves what we saw in the triangle. The edge numbers are $\binom n0=\binom nn=1$, and every number inside is the sum of the two above it. The triangle is called __Pascal's triangle__. The top row is row $0$.
 
@@ -82,14 +82,14 @@ In general, the numbers in a row grow up to the middle and then fall again. For 
 $$aaa,\ aab,\ aba,\ abb,\ baa,\ bab,\ bba,\ bbb.$$
 Three of them are equal to $a^2b$, because the one $b$ can come from any of the three factors. So $(a+b)^3=a^3+3a^2b+3ab^2+b^3$.
 
-For $(a+b)^n$ it's the same. We get $a^{n-k}b^k$ whenever we take $b$ from exactly $k$ of the $n$ factors. These $k$ factors can be chosen in $\binom nk$ ways.
+For $(a+b)^n$ it is the same. We get $a^{n-k}b^k$ whenever we take $b$ from exactly $k$ of the $n$ factors. These $k$ factors can be chosen in $\binom nk$ ways.
 
 :::theorem thm-bin | The binomial theorem | the binomial theorem
 For every integer $n\ge0$,
 $$\begin{aligned}(a+b)^n=\ &\tbinom n0a^n+\tbinom n1a^{n-1}b+\tbinom n2a^{n-2}b^2+\cdots\\&+\tbinom n{n-1}ab^{n-1}+\tbinom nnb^n.\end{aligned}$$
 :::
 
-That's why the numbers $\binom nk$ are called __binomial coefficients__. We can write the sum as $\sum_{k=0}^n\binom nka^{n-k}b^k$. The sign $\sum$ means that we add the terms for $k=0,1,\dots,n$. The term $\binom nka^{n-k}b^k$ is called the general term. It's often all we need.
+That is why the numbers $\binom nk$ are called __binomial coefficients__. We can write the sum as $\sum_{k=0}^n\binom nka^{n-k}b^k$. The sign $\sum$ means that we add the terms for $k=0,1,\dots,n$. The term $\binom nka^{n-k}b^k$ is called the general term. It is often all we need.
 
 {{item:ex-11}}
 
@@ -182,7 +182,7 @@ $$\binom n0+\binom n1+\binom n2+\cdots+\binom nn=2^n.$$
 
 The binomial theorem with $a=b=1$ says the same. With $a=1$ and $b=-1$ we get, for $n\ge1$,
 $$\binom n0-\binom n1+\binom n2-\cdots=0.$$
-So a set with at least one element has as many subsets of even size as subsets of odd size, $2^{n-1}$ of each. In Section C1.4.4 we'll see this without algebra.
+So a set with at least one element has as many subsets of even size as subsets of odd size, $2^{n-1}$ of each. In Section C1.4.4 we will see this without algebra.
 
 {{item:ex-22}}
 
@@ -220,7 +220,7 @@ The same sum adds the sizes of all subsets. There are $2^n$ subsets, so their av
 {{item:pf-sub}}`
     },
     "C1.4.4": {
-      body: String.raw`We have used two ideas several times now. It's worth giving them names.
+      body: String.raw`We have used two ideas several times now. It is worth giving them names.
 
 __Double counting.__ We count the same objects in two ways. The two results are equal.
 
@@ -228,7 +228,7 @@ __Matching.__ We match the objects of one kind with the objects of another kind,
 
 ### Counting pairs from both sides
 
-At a party with girls and boys, each girl danced with $3$ boys and each boy danced with $4$ girls. There were $20$ girls. How many boys were there? We count the pairs (girl, boy) that danced. From the girls' side there are $20\cdot3=60$, and from the boys' side there are $4$ for each boy. So there were $15$ boys. We didn't need to know who danced with whom.
+At a party with girls and boys, each girl danced with $3$ boys and each boy danced with $4$ girls. There were $20$ girls. How many boys were there? We count the pairs (girl, boy) that danced. From the girls' side there are $20\cdot3=60$, and from the boys' side there are $4$ for each boy. So there were $15$ boys. We did not need to know who danced with whom.
 
 {{item:ex-05}}
 
@@ -248,7 +248,7 @@ For $n=3$ the pairs are $\{\}$ and $\{1\}$, $\{2\}$ and $\{1,2\}$, $\{3\}$ and $
 
 {{fig:stairs}}
 
-The shaded squares in {{ref:fig:stairs}} form a staircase with $1+2+3+4+5$ squares. The other squares form the same staircase turned around. Together they fill a rectangle with $5\cdot6$ squares. So twice the sum is $30$. For a staircase with $n$ steps, $1+2+\cdots+n=\frac{n(n+1)}2=\binom{n+1}2$. Why does a number of pairs appear? We'll answer this in Section C1.4.7.
+The shaded squares in {{ref:fig:stairs}} form a staircase with $1+2+3+4+5$ squares. The other squares form the same staircase turned around. Together they fill a rectangle with $5\cdot6$ squares. So twice the sum is $30$. For a staircase with $n$ steps, $1+2+\cdots+n=\frac{n(n+1)}2=\binom{n+1}2$. Why does a number of pairs appear? We will answer this in Section C1.4.7.
 
 ### Practice
 
@@ -285,11 +285,11 @@ $$\begin{aligned}\binom{m+n}r=&\binom m0\binom nr+\binom m1\binom n{r-1}\\&+\cdo
 In particular, $\binom n0^2+\binom n1^2+\cdots+\binom nn^2=\binom{2n}n$.
 :::
 
-This is called __Vandermonde's identity__. Terms in which we'd choose more people than there are count as $0$. For the second part we take $m=r=n$. The product $\binom nk\binom n{n-k}$ is $\binom nk^2$.
+This is called __Vandermonde's identity__. Terms in which we would choose more people than there are count as $0$. For the second part we take $m=r=n$. The product $\binom nk\binom n{n-k}$ is $\binom nk^2$.
 
 ### The same with algebra
 
-We multiply out $(1+x)^m(1+x)^n=(1+x)^{m+n}$ and compare the coefficients of $x^r$. On the right it's $\binom{m+n}r$. On the left we need a term $x^k$ from the first factor and $x^{r-k}$ from the second one. Their coefficients are $\binom mk$ and $\binom n{r-k}$. We add over all $k$ and get the identity again.
+We multiply out $(1+x)^m(1+x)^n=(1+x)^{m+n}$ and compare the coefficients of $x^r$. On the right it is $\binom{m+n}r$. On the left we need a term $x^k$ from the first factor and $x^{r-k}$ from the second one. Their coefficients are $\binom mk$ and $\binom n{r-k}$. We add over all $k$ and get the identity again.
 
 Two polynomials are equal for all $x$ only if they have the same coefficients. So we can always compare coefficients in this way.
 
@@ -372,11 +372,11 @@ For $0\le r\le n$,
 $$\tbinom rr+\tbinom{r+1}r+\tbinom{r+2}r+\cdots+\tbinom nr=\tbinom{n+1}{r+1}.$$
 :::
 
-__First proof.__ We choose $r+1$ numbers from $1,2,\dots,n+1$ and sort by the largest one. If it's $j+1$, the other $r$ numbers come from $1,\dots,j$, in $\binom jr$ ways. Here $j$ goes from $r$ to $n$.
+__First proof.__ We choose $r+1$ numbers from $1,2,\dots,n+1$ and sort by the largest one. If it is $j+1$, the other $r$ numbers come from $1,\dots,j$, in $\binom jr$ ways. Here $j$ goes from $r$ to $n$.
 
 __Second proof.__ By {{ref:thm-pascal}}, $\binom jr=\binom{j+1}{r+1}-\binom j{r+1}$. We add these equations for $j=r,r+1,\dots,n$. Each number $\binom j{r+1}$ in the middle appears once with plus and once with minus. Only $\binom{n+1}{r+1}$ and $-\binom r{r+1}=0$ are left.
 
-For $r=1$ we get $1+2+\cdots+n=\binom{n+1}2$. That's the staircase of Section C1.4.4, and now we see the pairs: the square in column $j$ says which smaller number goes with the larger number $j+1$.
+For $r=1$ we get $1+2+\cdots+n=\binom{n+1}2$. That is the staircase of Section C1.4.4, and now we see the pairs: the square in column $j$ says which smaller number goes with the larger number $j+1$.
 
 {{item:ex-86}}
 
@@ -426,7 +426,7 @@ For $r=1$ we get $1+2+\cdots+n=\binom{n+1}2$. That's the staircase of Section C1
 - Losing the sign in $(a-b)^n$.
 - Mixing up the number of terms with the sum of the coefficients.
 - Stopping after one pattern when several patterns give the same power.
-- Adding along a slanted line that doesn't begin at the edge.
+- Adding along a slanted line that does not begin at the edge.
 
 ### Where this goes next
 
@@ -443,7 +443,7 @@ We can count selections, arrangements and distributions now. In Chapter C1.5 we 
     "ex-25": {
       kind: "example", slug: "2025-amc-10b-3",
       title: "Another triangle with the same rule",
-      solution: String.raw`We don't need the numbers themselves, only the sum of each row. Each number in a row is used twice for the next row, once to the left below and once to the right below. The only exceptions are the ends. The $10$ on the left gives the first number $10$ of the next row and is also part of the second number. So it's used twice, too. The same holds for the $1$ on the right.
+      solution: String.raw`We do not need the numbers themselves, only the sum of each row. Each number in a row is used twice for the next row, once to the left below and once to the right below. The only exceptions are the ends. The $10$ on the left gives the first number $10$ of the next row and is also part of the second number. So it is used twice, too. The same holds for the $1$ on the right.
 
 So the sum doubles from one row to the next. This is true from the second row on, whose sum is $10+1=11$. The $11$th row has the sum $11\cdot2^9=5632$. The digits of $5632$ have the sum $16$, choice (D).`
     },
@@ -488,7 +488,7 @@ We divide by $n$ and multiply by $6$: $6n-6=6+n^2-3n+2$, so $n^2-9n+14=0$ and $(
       hints: [String.raw`Write $\frac{n-2k-1}{k+1}$ as a difference of two fractions. One of them is $\frac{n-k}{k+1}$.`],
       solution: String.raw`We have $n-2k-1=(n-k)-(k+1)$. So
 $$\begin{aligned}\frac{n-2k-1}{k+1}\binom nk&=\frac{n-k}{k+1}\binom nk-\binom nk\\&=\binom n{k+1}-\binom nk.\end{aligned}$$
-This is a difference of two integers, so it's always an integer, choice (A).`
+This is a difference of two integers, so it is always an integer, choice (A).`
     },
     "a-88": {
       kind: "practice", slug: "1988-ahsme-14", answer: "A", prompt: "Enter the letter of your choice.",
@@ -519,7 +519,7 @@ The coefficient is $240$. The number $2$ belongs to the base and is raised to th
     "ex-77": {
       kind: "example", slug: "1977-ahsme-10",
       title: "The sum of the coefficients",
-      solution: String.raw`We don't multiply out. For $x=1$ the right side is $a_7+a_6+\cdots+a_0$, and the left side is $(3-1)^7=2^7=128$, choice (E).`
+      solution: String.raw`We do not multiply out. For $x=1$ the right side is $a_7+a_6+\cdots+a_0$, and the left side is $(3-1)^7=2^7=128$, choice (E).`
     },
     "ex-14": {
       kind: "example", slug: "2014-smt-algebra-2",
@@ -533,7 +533,7 @@ So the given sum is $10^6-1=999999$.`
       title: "One digit of a large number",
       solution: String.raw`$101^{20}=(100+1)^{20}$. The last digits come from the terms with small powers of $100$:
 $$\begin{aligned}&1+20\cdot10^2+190\cdot10^4\\&+1140\cdot10^6+4845\cdot10^8+\cdots\end{aligned}$$
-All further terms are multiples of $10^{10}$, so they don't touch the ninth digit, which counts the $10^8$. The first four terms have the sum $1141902001$. Adding $484500000000$ gives $485641902001$. The ninth digit from the right is $6$.`
+All further terms are multiples of $10^{10}$, so they do not touch the ninth digit, which counts the $10^8$. The first four terms have the sum $1141902001$. Adding $484500000000$ gives $485641902001$. The ninth digit from the right is $6$.`
     },
     "b-17": {
       kind: "practice", slug: "2017-columbus-state-tournament-24", answer: "E", prompt: "Enter the letter of your choice.",
@@ -549,7 +549,7 @@ All further terms are multiples of $10^{10}$, so they don't touch the ninth digi
     },
     "b-05": {
       kind: "practice", slug: "2005-columbus-state-tournament-22", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If we take $\frac1{x^3}$ from $k$ factors, the power is $2(2005-k)-3k=4010-5k$. It's $0$ for $k=802$. So the coefficient is $\binom{2005}{802}=\frac{2005!}{802!\,1203!}$, choice (A).`
+      solution: String.raw`If we take $\frac1{x^3}$ from $k$ factors, the power is $2(2005-k)-3k=4010-5k$. It is $0$ for $k=802$. So the coefficient is $\binom{2005}{802}=\frac{2005!}{802!\,1203!}$, choice (A).`
     },
     "b-18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-6", answer: "A", prompt: "Enter the letter of your choice.",
@@ -569,7 +569,7 @@ All further terms are multiples of $10^{10}$, so they don't touch the ninth digi
     },
     "b-09": {
       kind: "practice", slug: "2009-columbus-state-tournament-18", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $-\frac1{\sqrt a}$ be taken $k$ times. The power of $a$ is $2009-k-\frac k2=2009-\frac{3k}2$. It's $-1003$ for $\frac{3k}2=3012$, so $k=2008$. The coefficient is $\binom{2009}{2008}(-1)^{2008}=2009$, choice (A).`
+      solution: String.raw`Let $-\frac1{\sqrt a}$ be taken $k$ times. The power of $a$ is $2009-k-\frac k2=2009-\frac{3k}2$. It is $-1003$ for $\frac{3k}2=3012$, so $k=2008$. The coefficient is $\binom{2009}{2008}(-1)^{2008}=2009$, choice (A).`
     },
     "b-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-senior-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -593,7 +593,7 @@ All further terms are multiples of $10^{10}$, so they don't touch the ninth digi
     },
     "b-17v": {
       kind: "practice", slug: "2017-utah-state-math-contest-junior-12", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$11^2=121$, $11^3=1331$ and $11^4=14641$ are palindromes, and so is $11$. The next one is $11^5=161051$, which isn't a palindrome, choice (D). Row $5$ is $1,5,10,10,5,1$, and the two tens carry over.`
+      solution: String.raw`$11^2=121$, $11^3=1331$ and $11^4=14641$ are palindromes, and so is $11$. The next one is $11^5=161051$, which is not a palindrome, choice (D). Row $5$ is $1,5,10,10,5,1$, and the two tens carry over.`
     },
     "b-17p": {
       kind: "practice", slug: "2017-pumac-division-b-algebra-2", answer: "672", prompt: "Enter a number.",
@@ -626,11 +626,11 @@ All further terms are multiples of $10^{10}$, so they don't touch the ninth digi
     },
     "b-60": {
       kind: "practice", slug: "1960-ahsme-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The power of $x$ is $2(8-k)-k=16-3k$, and it's $7$ for $k=3$. The coefficient is $\binom83\cdot\frac1{2^5}\cdot(-2)^3=-\frac{56\cdot8}{32}=-14$, choice (D).`
+      solution: String.raw`The power of $x$ is $2(8-k)-k=16-3k$, and it is $7$ for $k=3$. The coefficient is $\binom83\cdot\frac1{2^5}\cdot(-2)^3=-\frac{56\cdot8}{32}=-14$, choice (D).`
     },
     "b-75": {
       kind: "practice", slug: "1975-ahsme-5", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The second term is $9x^8y$ and the third one is $36x^7y^2$. So $9p^8q=36p^7q^2$. We divide by $9p^7q$, which isn't $0$: $p=4q$. With $p+q=1$ we get $p=\frac45$, choice (B).`
+      solution: String.raw`The second term is $9x^8y$ and the third one is $36x^7y^2$. So $9p^8q=36p^7q^2$. We divide by $9p^7q$, which is not $0$: $p=4q$. With $p+q=1$ we get $p=\frac45$, choice (B).`
     },
     "b-21": {
       kind: "practice", slug: "2021-fall-amc-12a-12", answer: "C", prompt: "Enter the letter of your choice.",
@@ -648,13 +648,13 @@ All further terms are multiples of $10^{10}$, so they don't touch the ninth digi
     "b-71": {
       kind: "practice", slug: "1971-ahsme-13", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How large is the third term of $(1+0.0025)^{10}$? And the fourth?`],
-      solution: String.raw`The terms are $1$, then $10\cdot0.0025=0.025$, then $45\cdot0.0025^2=0.00028125$, and then $120\cdot0.0025^3=0.000001875$. The next one, $210\cdot0.0025^4$, is less than $0.00000001$, and the others are even smaller. The sum is about $1.0252831$. Correct to five decimal places that's $1.02528$, so the fifth decimal is $8$, choice (E).`
+      solution: String.raw`The terms are $1$, then $10\cdot0.0025=0.025$, then $45\cdot0.0025^2=0.00028125$, and then $120\cdot0.0025^3=0.000001875$. The next one, $210\cdot0.0025^4$, is less than $0.00000001$, and the others are even smaller. The sum is about $1.0252831$. Correct to five decimal places that is $1.02528$, so the fifth decimal is $8$, choice (E).`
     },
     "b-69": {
       kind: "practice", slug: "1969-ahsme-16", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The second and the third term are $-na^{n-1}b$ and $\frac{n(n-1)}2a^{n-2}b^2$. With $a=kb$ their sum is
 $$n\,k^{n-2}b^n\left(-k+\frac{n-1}2\right).$$
-It's $0$ for $k=\frac{n-1}2$, so $n=2k+1$, choice (E).`
+It is $0$ for $k=\frac{n-1}2$, so $n=2k+1$, choice (E).`
     },
     "b-00": {
       kind: "practice", slug: "2000-aime-i-3", answer: "667", prompt: "Enter a number.",
@@ -666,7 +666,7 @@ It's $0$ for $k=\frac{n-1}2$, so $n=2k+1$, choice (E).`
       title: "Count the first pass",
       solution: String.raw`Suppose the first pass picks up the cards $1,2,\dots,k$ and the second pass the cards $k+1,\dots,13$. Then the cards $1$ to $k$ stand in increasing order in the row, and so do the cards $k+1$ to $13$. So the ordering is fixed as soon as we know which $k$ places hold the cards $1$ to $k$: $\binom{13}k$ choices.
 
-But the first pass must stop after the card $k$. So the card $k+1$ must stand before the card $k$. There's only one choice of places in which it stands behind: then the whole row is $1,2,\dots,13$. So there are $\binom{13}k-1$ orderings for each $k$ from $1$ to $12$.
+But the first pass must stop after the card $k$. So the card $k+1$ must stand before the card $k$. There is only one choice of places in which it stands behind: then the whole row is $1,2,\dots,13$. So there are $\binom{13}k-1$ orderings for each $k$ from $1$ to $12$.
 
 The sum of $\binom{13}k$ for $k=1,\dots,12$ is $2^{13}-2=8190$. So there are $8190-12=8178$ orderings, choice (D).`
     },
@@ -685,14 +685,14 @@ For $n=3$ the first count is $3+6+3=12$, and the second one is $3\cdot4=12$.`
       title: "Say what is counted",
       solution: String.raw`$\binom{2009}m\binom mn$ chooses $m$ people from $2009$ and then $n$ of these $m$. For example, $m$ people come to a party and $n$ of them dance. We add over all possible $m$ and $n$. So the sum counts all possible parties.
 
-Now we count them person by person. Each of the $2009$ people stays at home, comes without dancing, or comes and dances. That's $3$ choices for each person, so the sum is $3^{2009}$.`
+Now we count them person by person. Each of the $2009$ people stays at home, comes without dancing, or comes and dances. That is $3$ choices for each person, so the sum is $3^{2009}$.`
     },
     "c-row": {
       kind: "checkpoint",
       q: String.raw`Ten people form a committee of any size, with at least one member. One member is the chair, and one member is the treasurer. The same person may do both. How many ways are there?`,
       choices: [String.raw`$10\cdot2^9$`, String.raw`$90\cdot2^8$`, String.raw`$10\cdot2^9+90\cdot2^8$`, String.raw`$100\cdot2^9$`],
       answer: "C",
-      solution: String.raw`If one person does both, there are $10$ ways to choose this person and $2^9$ ways for the rest. If two different people do it, there are $10\cdot9$ ways to choose them and $2^8$ ways for the rest. The two cases don't overlap, so we add. The last answer gives $2^9$ choices for the rest in every case, but with two different officers only $8$ people are left.`
+      solution: String.raw`If one person does both, there are $10$ ways to choose this person and $2^9$ ways for the rest. If two different people do it, there are $10\cdot9$ ways to choose them and $2^8$ ways for the rest. The two cases do not overlap, so we add. The last answer gives $2^9$ choices for the rest in every case, but with two different officers only $8$ people are left.`
     },
     "c-12": {
       kind: "practice", slug: "2012-columbus-state-tournament-21", answer: "C", prompt: "Enter the letter of your choice.",
@@ -701,12 +701,12 @@ Now we count them person by person. Each of the $2009$ people stays at home, com
     "c-size": {
       kind: "practice", answer: "1024", prompt: "Enter a number.",
       problem: String.raw`What is the sum of the sizes of all subsets of a set with $8$ elements?`,
-      solution: String.raw`By {{ref:thm-chair}}, it's $8\cdot2^7=1024$. Or each of the $8$ elements lies in $2^7$ subsets, so it's counted $128$ times.`
+      solution: String.raw`By {{ref:thm-chair}}, it is $8\cdot2^7=1024$. Or each of the $8$ elements lies in $2^7$ subsets, so it is counted $128$ times.`
     },
     "c-two": {
       kind: "practice", answer: "480", prompt: "Enter a number.",
       problem: String.raw`From six people we choose a committee of any size. One member is the chair, and a different member is the secretary. In how many ways can this be done?`,
-      solution: String.raw`We choose the chair and the secretary first, in $6\cdot5=30$ ways. The other four people join or don't join: $2^4=16$ ways. So there are $480$ ways.`
+      solution: String.raw`We choose the chair and the secretary first, in $6\cdot5=30$ ways. The other four people join or do not join: $2^4=16$ ways. So there are $480$ ways.`
     },
     "c-half": {
       kind: "practice", answer: "386", prompt: "Enter a number.",
@@ -722,7 +722,7 @@ $$\binom92+\binom95+\binom98=36+126+9=171.$$`
     "c-13": {
       kind: "practice", slug: "2013-smt-general-22", answer: "55", prompt: "Enter a number.",
       hints: [String.raw`If a competent set contains a number that is smaller than its size, can you find a smaller competent set inside it?`],
-      solution: String.raw`Let $S$ be competent with $n$ elements, so $n\in S$. If $S$ contained a number $m<n$, then $m$ and any $m-1$ other elements of $S$ would form a smaller competent set. So in a minimally competent set $n$ is the smallest element. And then it's really minimal, because a smaller subset with $m<n$ elements would have to contain $m$.
+      solution: String.raw`Let $S$ be competent with $n$ elements, so $n\in S$. If $S$ contained a number $m<n$, then $m$ and any $m-1$ other elements of $S$ would form a smaller competent set. So in a minimally competent set $n$ is the smallest element. And then it is really minimal, because a smaller subset with $m<n$ elements would have to contain $m$.
 
 So we choose the other $n-1$ elements from the numbers $n+1,\dots,10$: $\binom{10-n}{n-1}$ ways. The sum for $n=1,\dots,5$ is $\binom90+\binom81+\binom72+\binom63+\binom54=1+8+21+20+5=55$.`
     },
@@ -738,7 +738,7 @@ and by {{ref:thm-bin}} this number is $\left(\frac{1+x}2\right)^{100}$. It shoul
       problem: String.raw`Let $0\le m\le k\le n$. Prove without a calculation that $\binom nk\binom km=\binom nm\binom{n-m}{k-m}$.`,
       solution: String.raw`We count the ways to choose a committee of $k$ people from $n$ and to give a badge to $m$ of its members.
 
-First way: we choose the committee in $\binom nk$ ways and then the $m$ members with a badge in $\binom km$ ways. Second way: we choose the $m$ people with a badge first, in $\binom nm$ ways. The committee needs $k-m$ more people without a badge, and they come from the other $n-m$ people. That's $\binom{n-m}{k-m}$ ways. Both ways build each committee with its badges exactly once. So the products are equal.`
+First way: we choose the committee in $\binom nk$ ways and then the $m$ members with a badge in $\binom km$ ways. Second way: we choose the $m$ people with a badge first, in $\binom nm$ ways. The committee needs $k-m$ more people without a badge, and they come from the other $n-m$ people. That is $\binom{n-m}{k-m}$ ways. Both ways build each committee with its badges exactly once. So the products are equal.`
     },
     "ex-05": {
       kind: "example", slug: "2005-amc-10a-17",
@@ -755,7 +755,7 @@ Someone who sits out a game plays the next one, because the loser is replaced by
     "c-dc": {
       kind: "checkpoint",
       q: String.raw`Each corner of a solid belongs to exactly $3$ edges, and the solid has $20$ corners. How many edges does it have?`,
-      choices: [String.raw`$30$`, String.raw`$60$`, String.raw`$20$`, String.raw`It can't be decided.`],
+      choices: [String.raw`$30$`, String.raw`$60$`, String.raw`$20$`, String.raw`It cannot be decided.`],
       answer: "A",
       solution: String.raw`We count the pairs (corner, edge) where the corner is an end of the edge. From the corners there are $20\cdot3=60$. Each edge has two ends, so $2E=60$ and $E=30$. The answer $60$ counts each edge from both ends.`
     },
@@ -763,7 +763,7 @@ Someone who sits out a game plays the next one, because the loser is replaced by
       kind: "example",
       title: "Even and odd subsets",
       problem: String.raw`Match the subsets of $\{1,2,\dots,n\}$ with an even number of elements with those with an odd number of elements, for $n\ge1$.`,
-      solution: String.raw`We look only at the element $1$. If a subset contains it, we take it out. If not, we put it in. This changes the size by one, so an even subset becomes an odd one and the other way around. If we do the same step again, we're back at the start. So different subsets go to different subsets, and every subset is reached. The match is one to one, and there are $2^{n-1}$ subsets of each kind.`
+      solution: String.raw`We look only at the element $1$. If a subset contains it, we take it out. If not, we put it in. This changes the size by one, so an even subset becomes an odd one and the other way around. If we do the same step again, we are back at the start. So different subsets go to different subsets, and every subset is reached. The match is one to one, and there are $2^{n-1}$ subsets of each kind.`
     },
     "ex-15": {
       kind: "example", slug: "2015-duke-math-meet-individual-8",
@@ -791,7 +791,7 @@ If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ 
     },
     "d-99": {
       kind: "practice", slug: "1999-amc-8-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The five numbers have the sum $35$. If $c$ is the number in the middle, the row and the column together have the sum $35+c$, because $c$ is counted twice. So one of them has the sum $\frac{35+c}2$. This is largest for $c=13$, which gives $24$. It's possible: $1+13+10=24$ and $4+13+7=24$. The answer is choice (D).`
+      solution: String.raw`The five numbers have the sum $35$. If $c$ is the number in the middle, the row and the column together have the sum $35+c$, because $c$ is counted twice. So one of them has the sum $\frac{35+c}2$. This is largest for $c=13$, which gives $24$. It is possible: $1+13+10=24$ and $4+13+7=24$. The answer is choice (D).`
     },
     "d-20": {
       kind: "practice", slug: "2020-amc-8-16", answer: "E", prompt: "Enter the letter of your choice.",
@@ -804,7 +804,7 @@ If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ 
     },
     "pf-seven": {
       kind: "practice", proof: true,
-      problem: String.raw`Seven people are in a club. Prove that it's impossible that each of them is friends with exactly three others. (Friendship goes both ways.)`,
+      problem: String.raw`Seven people are in a club. Prove that it is impossible that each of them is friends with exactly three others. (Friendship goes both ways.)`,
       solution: String.raw`We count the pairs (person, friend of that person). If each person had exactly three friends, there would be $7\cdot3=21$ of them. But each friendship between two people $P$ and $Q$ gives exactly two pairs, $(P,Q)$ and $(Q,P)$. So the number of pairs is even. $21$ is odd, so this is impossible.`
     },
     "ex-12": {
@@ -812,7 +812,7 @@ If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ 
       title: "The same number of rows and columns",
       solution: String.raw`Every two of the points must be joined by a line with positive slope. So all $x$-coordinates are different, all $y$-coordinates are different, and if we order the points by $x$, the $y$-coordinates increase, too. So a set with $k$ points is fixed by the $k$ numbers used for $x$ and the $k$ numbers used for $y$. They are then matched in increasing order.
 
-There are $\binom7k$ ways for the $x$ and $\binom7k$ ways for the $y$. So the answer is $\binom70^2+\binom71^2+\cdots+\binom77^2$. By {{ref:thm-van}} it's $\binom{14}7=3432$. The empty set and the sets with one point are included.`
+There are $\binom7k$ ways for the $x$ and $\binom7k$ ways for the $y$. So the answer is $\binom70^2+\binom71^2+\cdots+\binom77^2$. By {{ref:thm-van}} it is $\binom{14}7=3432$. The empty set and the sets with one point are included.`
     },
     "ex-shift": {
       kind: "example",
@@ -837,7 +837,7 @@ A check: $1\cdot6+6\cdot15+15\cdot20+20\cdot15+15\cdot6+6\cdot1=792$.`
     "e-same": {
       kind: "practice", answer: "252", prompt: "Enter a number.",
       problem: String.raw`In a class there are $5$ girls and $5$ boys. In how many ways can the teacher choose a group with as many girls as boys? The empty group counts, too.`,
-      solution: String.raw`The number is $\binom50^2+\binom51^2+\cdots+\binom55^2=\binom{10}5=252$. There's also a direct match. We choose any $5$ of the ten children. The girls among them and the boys who were __not__ chosen are equally many, because $k$ girls come with $5-k$ chosen boys, so $k$ boys are left.`
+      solution: String.raw`The number is $\binom50^2+\binom51^2+\cdots+\binom55^2=\binom{10}5=252$. There is also a direct match. We choose any $5$ of the ten children. The girls among them and the boys who were __not__ chosen are equally many, because $k$ girls come with $5-k$ chosen boys, so $k$ boys are left.`
     },
     "e-7": {
       kind: "practice", answer: "5005", prompt: "Enter a number.",
@@ -859,16 +859,16 @@ A check: $1\cdot6+6\cdot15+15\cdot20+20\cdot15+15\cdot6+6\cdot1=792$.`
     "pf-van": {
       kind: "practice", proof: true,
       problem: String.raw`Let $m\le n$. Prove that $\binom m0\binom n0+\binom m1\binom n1+\cdots+\binom mm\binom nm=\binom{m+n}m$.`,
-      solution: String.raw`We choose $m$ people from a group of $m$ girls and $n$ boys. That's $\binom{m+n}m$ ways.
+      solution: String.raw`We choose $m$ people from a group of $m$ girls and $n$ boys. That is $\binom{m+n}m$ ways.
 
-Now we sort by the number $k$ of girls who are __not__ chosen, $0\le k\le m$. There are $\binom mk$ ways to say which girls aren't chosen. Then $m-k$ girls are chosen, so $k$ boys must be chosen, in $\binom nk$ ways. So there are $\binom mk\binom nk$ ways for each $k$, and the sum of these is the total $\binom{m+n}m$.`
+Now we sort by the number $k$ of girls who are __not__ chosen, $0\le k\le m$. There are $\binom mk$ ways to say which girls are not chosen. Then $m-k$ girls are chosen, so $k$ boys must be chosen, in $\binom nk$ ways. So there are $\binom mk\binom nk$ ways for each $k$, and the sum of these is the total $\binom{m+n}m$.`
     },
     "c-terms": {
       kind: "checkpoint",
       q: String.raw`The power $(a+b+c)^4$ is multiplied out and equal terms are collected. How many different terms are there, and what is the sum of their coefficients?`,
       choices: [String.raw`$81$ terms, sum $15$`, String.raw`$15$ terms, sum $15$`, String.raw`$12$ terms, sum $81$`, String.raw`$15$ terms, sum $81$`],
       answer: "D",
-      solution: String.raw`The exponents are three numbers $\ge0$ with the sum $4$: $\binom62=15$ terms. For $a=b=c=1$ we get the sum of the coefficients: $3^4=81$. That's also the number of ways to take one letter from each factor.`
+      solution: String.raw`The exponents are three numbers $\ge0$ with the sum $4$: $\binom62=15$ terms. For $a=b=c=1$ we get the sum of the coefficients: $3^4=81$. That is also the number of ways to take one letter from each factor.`
     },
     "ex-tri": {
       kind: "example",
@@ -944,7 +944,7 @@ For the smallest result the middle block gets the number $1$, the side blocks ge
       title: "Change the letter, then collect",
       solution: String.raw`$y=x+1$, so $x=y-1$ and $-x=1-y$. The polynomial is
 $$1+(1-y)+(1-y)^2+\cdots+(1-y)^{17}.$$
-The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+\cdots+\binom{17}2$. By {{ref:thm-stick}} it's $\binom{18}3=816$.`
+The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+\cdots+\binom{17}2$. By {{ref:thm-stick}} it is $\binom{18}3=816$.`
     },
     "ex-pile": {
       kind: "example",
@@ -969,7 +969,7 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     "g-715": {
       kind: "practice", answer: "715", prompt: "Enter a number.",
       problem: String.raw`Compute $\binom33+\binom43+\binom53+\cdots+\binom{12}3$.`,
-      solution: String.raw`By {{ref:thm-stick}}, it's $\binom{13}4=715$.`
+      solution: String.raw`By {{ref:thm-stick}}, it is $\binom{13}4=715$.`
     },
     "g-3080": {
       kind: "practice", answer: "3080", prompt: "Enter a number.",
@@ -979,7 +979,7 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     "g-165": {
       kind: "practice", answer: "165", prompt: "Enter a number.",
       problem: String.raw`How many lists $(i,j,k)$ of integers satisfy $1\le i\le j\le k\le9$?`,
-      solution: String.raw`For $k$ fixed, we choose $i\le j$ from $1,\dots,k$. For each $j$ there are $j$ values of $i$, so that's $1+2+\cdots+k=\binom{k+1}2$ ways. The sum for $k=1,\dots,9$ is $\binom22+\cdots+\binom{10}2=\binom{11}3=165$. Or we use the numbers $i<j+1<k+2$, which are any three different numbers from $1$ to $11$.`
+      solution: String.raw`For $k$ fixed, we choose $i\le j$ from $1,\dots,k$. For each $j$ there are $j$ values of $i$, so that is $1+2+\cdots+k=\binom{k+1}2$ ways. The sum for $k=1,\dots,9$ is $\binom22+\cdots+\binom{10}2=\binom{11}3=165$. Or we use the numbers $i<j+1<k+2$, which are any three different numbers from $1$ to $11$.`
     },
     "g-21": {
       kind: "practice", slug: "2021-smt-algebra-6", answer: "6160", prompt: "Enter a number.",
@@ -995,9 +995,9 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     "pf-stick": {
       kind: "practice", proof: true,
       problem: String.raw`Let $1\le r\le n$. Prove by sorting subsets that $\binom nr=\binom{n-1}{r-1}+\binom{n-2}{r-1}+\cdots+\binom{r-1}{r-1}$. Then say how this is related to the hockey-stick identity.`,
-      solution: String.raw`We choose $r$ numbers from $1,2,\dots,n$ and sort by the __smallest__ one. If it's $s$, the other $r-1$ numbers come from the $n-s$ numbers $s+1,\dots,n$, in $\binom{n-s}{r-1}$ ways. The smallest number can be $1,2,\dots,n-r+1$, because $r-1$ larger numbers must exist. So $\binom nr$ is the sum of $\binom{n-s}{r-1}$ for $s=1,\dots,n-r+1$. The first term is $\binom{n-1}{r-1}$ and the last one is $\binom{r-1}{r-1}$.
+      solution: String.raw`We choose $r$ numbers from $1,2,\dots,n$ and sort by the __smallest__ one. If it is $s$, the other $r-1$ numbers come from the $n-s$ numbers $s+1,\dots,n$, in $\binom{n-s}{r-1}$ ways. The smallest number can be $1,2,\dots,n-r+1$, because $r-1$ larger numbers must exist. So $\binom nr$ is the sum of $\binom{n-s}{r-1}$ for $s=1,\dots,n-r+1$. The first term is $\binom{n-1}{r-1}$ and the last one is $\binom{r-1}{r-1}$.
 
-It's the same identity as {{ref:thm-stick}}, with $r-1$ in place of $r$ and $n-1$ in place of $n$, and with the terms in the other order.`
+It is the same identity as {{ref:thm-stick}}, with $r-1$ in place of $r$ and $n-1$ in place of $n$, and with the terms in the other order.`
     },
     "r-12": {
       kind: "practice", slug: "2012-lehigh-math-contest-7", answer: "19", prompt: "Enter a number.",
@@ -1047,7 +1047,7 @@ It's the same identity as {{ref:thm-stick}}, with $r-1$ in place of $r$ and $n-1
     "r-o5": {
       kind: "practice", answer: "220", prompt: "Enter a number.",
       problem: String.raw`A cable car has $12$ seats in a row, numbered $1$ to $12$. Three tickets are sold for three different seats. Compute $\binom22+\binom32+\cdots+\binom{11}2$, and say what this sum has to do with the tickets.`,
-      solution: String.raw`The three seats can be chosen in $\binom{12}3=220$ ways. If the largest seat number is $m$, the other two seats come from $1,\dots,m-1$, in $\binom{m-1}2$ ways. So the sum sorts the choices by the largest seat number, and it's $220$.`
+      solution: String.raw`The three seats can be chosen in $\binom{12}3=220$ ways. If the largest seat number is $m$, the other two seats come from $1,\dots,m-1$, in $\binom{m-1}2$ ways. So the sum sorts the choices by the largest seat number, and it is $220$.`
     },
     "r-o6": {
       kind: "practice", answer: "120", prompt: "Enter a number.",
@@ -1062,26 +1062,26 @@ It's the same identity as {{ref:thm-stick}}, with $r-1$ in place of $r$ and $n-1
     "r-o8": {
       kind: "practice", answer: "1792", prompt: "Enter a number.",
       problem: String.raw`What is the coefficient of $x^2$ in $(x+2)^8$?`,
-      solution: String.raw`$\binom82\cdot2^6=28\cdot64=1792$. It's also the number of words with $8$ letters from $A,B,C$ that have exactly two $A$s: we choose the places of the $A$s, and each other place has two choices.`
+      solution: String.raw`$\binom82\cdot2^6=28\cdot64=1792$. It is also the number of words with $8$ letters from $A,B,C$ that have exactly two $A$s: we choose the places of the $A$s, and each other place has two choices.`
     },
     "r-pf": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that $\binom{2n}2=2\binom n2+n^2$ for $n\ge2$, without the formula for $\binom n2$.`,
-      solution: String.raw`We choose two people from $n$ girls and $n$ boys. That's $\binom{2n}2$ ways. Either both are girls, in $\binom n2$ ways, or both are boys, in $\binom n2$ ways, or there's one girl and one boy, in $n\cdot n$ ways. These cases don't overlap, and there are no others. So $\binom{2n}2=2\binom n2+n^2$.`
+      solution: String.raw`We choose two people from $n$ girls and $n$ boys. That is $\binom{2n}2$ ways. Either both are girls, in $\binom n2$ ways, or both are boys, in $\binom n2$ ways, or there is one girl and one boy, in $n\cdot n$ ways. These cases do not overlap, and there are no others. So $\binom{2n}2=2\binom n2+n^2$.`
     },
     "r-06": {
       kind: "practice", slug: "2006-lehigh-math-contest-13", answer: "9", prompt: "Enter a number.",
       hints: [String.raw`Which round number is close to $99999989999$, and how far away is it?`],
       solution: String.raw`The number is $10^{11}-10001$. Its square is $10^{22}-20002\cdot10^{11}+10001^2$. Here $20002\cdot10^{11}=2000200000000000$ and $10001^2=100020001$. So we get
 $$\begin{aligned}&9999997999800000000000+100020001\\&=9999997999800100020001.\end{aligned}$$
-It begins with six nines, then a $7$, then three nines. That's $9$ nines.`
+It begins with six nines, then a $7$, then three nines. That is $9$ nines.`
     },
     "ch-10": {
       kind: "practice", slug: "2010-fermat-contest-24", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What is the sum of all numbers in one layer?`, String.raw`Reach a sphere from the top by a word with three letters. Which words lead to an internal sphere?`],
-      solution: String.raw`From each sphere we can step down to three spheres, in three directions $a$, $b$, $c$. The number on a sphere is the number of ways to reach it from the top. In layer $m+1$ we've made $m$ steps, so we've written a word with $m$ letters from $\{a,b,c\}$. The sphere depends only on how often each letter occurs.
+      solution: String.raw`From each sphere we can step down to three spheres, in three directions $a$, $b$, $c$. The number on a sphere is the number of ways to reach it from the top. In layer $m+1$ we have made $m$ steps, so we have written a word with $m$ letters from $\{a,b,c\}$. The sphere depends only on how often each letter occurs.
 
-A sphere lies on an outer face if one of the letters doesn't occur. An internal sphere belongs to words in which all three letters occur. So in layer $m+1$ the internal spheres have as sum the number of these words. There are $3^m$ words in all. For $m\ge1$, three of them use only one letter, and $3(2^m-2)$ use exactly two. So the number of words with all three letters is $3^m-3\cdot2^m+3$.
+A sphere lies on an outer face if one of the letters does not occur. An internal sphere belongs to words in which all three letters occur. So in layer $m+1$ the internal spheres have as sum the number of these words. There are $3^m$ words in all. For $m\ge1$, three of them use only one letter, and $3(2^m-2)$ use exactly two. So the number of words with all three letters is $3^m-3\cdot2^m+3$.
 
 We add for $m=1,\dots,12$. The powers of $3$ give $\frac{3^{13}-3}2=797160$. The powers of $2$ give $2^{13}-2=8190$, so we subtract $24570$. The last terms give $36$. The sum is $797160-24570+36=772626$, choice (E).`
     },
@@ -1122,7 +1122,7 @@ The number is $165+165+3+1+1=335$.`
     "ch-18": {
       kind: "practice", slug: "2018-cmimc-number-theory-5", answer: "5021", prompt: "Enter a number.",
       hints: [String.raw`The numbers $m_k$ increase, so $m_k\ge k-1$. How large can $m_{100}$ be?`, String.raw`Take the largest possible $m_{100}$, then the largest possible $m_{99}$, and so on. The sum must reach $2018$, and the choice is unique.`],
-      solution: String.raw`The numbers $m_k$ are increasing and $m_1\ge0$, so $m_k\ge k-1$. We have $\binom{k-1}k=0$, $\binom kk=1$ and $\binom{k+1}k=k+1$. Since the numbers are unique, it's enough to find one solution. We start at the top and always take as much as fits.
+      solution: String.raw`The numbers $m_k$ are increasing and $m_1\ge0$, so $m_k\ge k-1$. We have $\binom{k-1}k=0$, $\binom kk=1$ and $\binom{k+1}k=k+1$. Since the numbers are unique, it is enough to find one solution. We start at the top and always take as much as fits.
 
 $\binom{102}{100}=5151$ is too large, so we take $m_{100}=101$, which gives $101$. The next number must be smaller, so we take $m_{99}=100$, which gives $\binom{100}{99}=100$. We go on with $99,98,\dots$ as long as the sum stays below $2018$. For $22$ steps we get $101+100+\cdots+80=\frac{22\cdot181}2=1991$. So $27$ is missing.
 
@@ -1132,7 +1132,7 @@ So $m_k$ is $k+1$ for $22$ values, $k$ for $27$ values and $k-1$ for $51$ values
     },
     "ch-01": {
       kind: "practice", slug: "2001-lehigh-math-contest-39", answer: "3995", prompt: "Enter a number.",
-      hints: [String.raw`Don't add up the costs press by press. How often does the last digit flip in all? And the one before it?`],
+      hints: [String.raw`Do not add up the costs press by press. How often does the last digit flip in all? And the one before it?`],
       solution: String.raw`We count the flips digit by digit instead of press by press. The last digit flips on every press: $2001$ times. The digit before it flips when the last digit goes back to $0$, so on every second press: $1000$ times. The next one flips on every fourth press, $500$ times, and so on. Each time we divide $2001$ by the next power of $2$ and drop the remainder:
 $$\begin{aligned}&2001+1000+500+250+125+62\\&+31+15+7+3+1=3995.\end{aligned}$$`
     },
@@ -1148,25 +1148,25 @@ From $t^3-1=(t-1)(t^2+t+1)$ with $t=\sqrt[3]9$ we get $(\sqrt[3]9-1)(\sqrt[3]{81
       hints: [String.raw`What can you say about the sizes $|x_1|,|x_2|,\dots$?`, String.raw`How many ways are there to choose the signs?`],
       solution: String.raw`All the squares $x_i^2$ are equal to the same product. So all $|x_i|$ are equal to one number $t\ge0$. Then the product has the absolute value $t^k$, and it must be $t^2$. Since $k\ge3$, this means $t=0$ or $t=1$.
 
-For $t=0$ there's one tuple. For $t=1$ all numbers are $1$ or $-1$, and the product must be $1$. So the number of $-1$s is even. The places of the $-1$s are a subset of even size, and there are $2^{k-1}$ of these.
+For $t=0$ there is one tuple. For $t=1$ all numbers are $1$ or $-1$, and the product must be $1$. So the number of $-1$s is even. The places of the $-1$s are a subset of even size, and there are $2^{k-1}$ of these.
 
 We need $2^{k-1}+1\ge2009$. Since $2^{10}=1024$ and $2^{11}=2048$, the smallest value is $k-1=11$, so $k=12$.`
     },
     "ch-30": {
       kind: "practice", slug: "1991-ahsme-30", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`A set with $m$ elements has $2^m$ subsets. When is a sum of three such powers again a power of $2$?`, String.raw`How many elements of the union are missing in $A$, in $B$ and in $C$?`],
-      solution: String.raw`Let $C$ have $c$ elements and the union $u$. Then $2^{100}+2^{100}+2^c=2^u$, so $2^{101}+2^c=2^u$. If $c$ were different from $101$, we could take out the smaller power and get an odd number greater than $1$ as the other factor. That isn't a power of $2$. So $c=101$ and $u=102$.
+      solution: String.raw`Let $C$ have $c$ elements and the union $u$. Then $2^{100}+2^{100}+2^c=2^u$, so $2^{101}+2^c=2^u$. If $c$ were different from $101$, we could take out the smaller power and get an odd number greater than $1$ as the other factor. That is not a power of $2$. So $c=101$ and $u=102$.
 
-In the union of $102$ elements, $2$ are missing in $A$, $2$ in $B$ and $1$ in $C$. An element of the union is in all three sets if it isn't missing in any. At most $5$ elements are missing somewhere. So at least $97$ are in all three sets. If the five missing elements are all different, it's exactly $97$, and then every element still lies in some set. The answer is choice (B).`
+In the union of $102$ elements, $2$ are missing in $A$, $2$ in $B$ and $1$ in $C$. An element of the union is in all three sets if it is not missing in any. At most $5$ elements are missing somewhere. So at least $97$ are in all three sets. If the five missing elements are all different, it is exactly $97$, and then every element still lies in some set. The answer is choice (B).`
     },
     "ch-p9": {
       kind: "practice", slug: "2009-pumac-division-a-combinatorics-5", answer: "9", prompt: "Enter a number.",
       hints: [String.raw`Leave out two people. How many matches do we lose? Compare what happens when only one of the two is changed.`, String.raw`Suppose one person has played against $v$ but not against $w$. What about the other people?`],
-      solution: String.raw`Let $e$ be the number of matches played and $d(u)$ the number of matches of the player $u$. If we leave out $u$ and $v$, we lose $d(u)+d(v)$ matches, or one fewer if they've played each other. So $d(u)+d(v)-a(u,v)$ is the same number for all pairs, where $a(u,v)$ is $1$ if they've played and $0$ if not.
+      solution: String.raw`Let $e$ be the number of matches played and $d(u)$ the number of matches of the player $u$. If we leave out $u$ and $v$, we lose $d(u)+d(v)$ matches, or one fewer if they have played each other. So $d(u)+d(v)-a(u,v)$ is the same number for all pairs, where $a(u,v)$ is $1$ if they have played and $0$ if not.
 
-For $n=3$ the number of matches among one person is $0$, which isn't a power of $3$. So $n\ge4$. Suppose that someone has played $v$ but not $w$. We compare the pairs $(u,v)$ and $(u,w)$ for any third person $u$: $d(v)-d(w)=a(u,v)-a(u,w)$. For the person above this is $1$. So it's $1$ for every other person $u$, too. So all $n-2$ others have played $v$ and none of them has played $w$. This gives $d(v)-d(w)=n-2\ge2$, which contradicts $d(v)-d(w)=1$.
+For $n=3$ the number of matches among one person is $0$, which is not a power of $3$. So $n\ge4$. Suppose that someone has played $v$ but not $w$. We compare the pairs $(u,v)$ and $(u,w)$ for any third person $u$: $d(v)-d(w)=a(u,v)-a(u,w)$. For the person above this is $1$. So it is $1$ for every other person $u$, too. So all $n-2$ others have played $v$ and none of them has played $w$. This gives $d(v)-d(w)=n-2\ge2$, which contradicts $d(v)-d(w)=1$.
 
-So each person has played either everybody or nobody. If someone has played nobody, then nobody has played everybody, and there are no matches at all. That's impossible, because $3^k\ge1$. So all matches have been played, and $\binom{n-2}2=3^k$. This means $(n-2)(n-3)=2\cdot3^k$. The two neighbors $n-3$ and $n-2$ have no common prime factor. So one of them is a power of $3$ and the other one is twice a power of $3$, and since only one can be a multiple of $3$, one of them is $1$ or $2$. The pairs are $1,2$ and $2,3$. So $n=4$ or $n=5$, and the sum is $9$.`
+So each person has played either everybody or nobody. If someone has played nobody, then nobody has played everybody, and there are no matches at all. That is impossible, because $3^k\ge1$. So all matches have been played, and $\binom{n-2}2=3^k$. This means $(n-2)(n-3)=2\cdot3^k$. The two neighbors $n-3$ and $n-2$ have no common prime factor. So one of them is a power of $3$ and the other one is twice a power of $3$, and since only one can be a multiple of $3$, one of them is $1$ or $2$. The pairs are $1,2$ and $2,3$. So $n=4$ or $n=5$, and the sum is $9$.`
     }
   },
   review: { title: "Review Problems", items: ["r-12", "r-o1", "r-15", "r-11", "r-o2", "r-o3", "r-claim", "r-o4", "r-o5", "r-o6", "r-o7", "r-o8", "r-pf", "r-06"] },

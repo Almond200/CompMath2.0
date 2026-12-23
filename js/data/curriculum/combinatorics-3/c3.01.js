@@ -484,6 +484,7 @@ $$\begin{aligned}&120-(1\cdot24+1\cdot6+3\cdot2+13\cdot1)\\&\quad=120-49=\boxed{
     "p-amc13": {
       kind: "practice",
       slug: "2013-amc-12a-20",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__On a circle.__ Place $1,\dots,19$ around a circle. Then $a\succ b$ means that $a-b$ leaves remainder between $1$ and $9$ on division by $19$: if $a>b$ this is $0<a-b\le9$, and if $a<b$ it is $b-a\ge10$, that is $a-b+19\le9$.
 
@@ -591,6 +592,7 @@ $$\begin{aligned}&\binom{15}3-\binom53-\binom63-\binom73\\&\quad=455-10-20-35=\b
     "p-amc17": {
       kind: "practice",
       slug: "2017-amc-10a-23",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`There are $\binom{25}3=2300$ triples ({{ref:fig:grid5}}). Count the collinear ones by direction. Rows and columns: $10$ lines of five points, $10\binom53=100$. Slopes $\pm1$: in each direction diagonals of $3,4,5,4,3$ points, $1+4+10+4+1=20$, so $40$. Slopes $\pm2$ and $\pm\frac12$: a triple $A$, $A+w$, $A+2w$ with $w=(1,2)$ fits in $3$ positions, so $3$ lines of three points for each of the four directions, $12$. Every other displacement that fits in the grid has $\gcd$ equal to $1$, so it has no point between. The total is $152$, and the answer is $2300-152=2148$, $\boxed{\text{(B)}}$. By {{ref:collinear}} the same $152$ is the sum of $\gcd-1$ over the pairs.`
     },
@@ -675,9 +677,9 @@ __The probability.__ $\frac{1920}{10395}=\frac{128}{693}$, so $m+n=\boxed{821}$.
       kind: "example",
       slug: "2002-hmmt-february-advanced-topics-6",
       answer: "4004",
-      solution: String.raw`__Split on the cell holding $1$.__ By part 2 of {{ref:forced}} we may first choose where $1$ goes: $2002$ vertices. Its two neighbours differ from $1$ by at most $2$, so they are $2$ and $3$, in one of $2$ orders.
+      solution: String.raw`__Split on the cell holding $1$.__ By part 2 of {{ref:forced}} we may first choose where $1$ goes: $2002$ vertices. Its two neighbors differ from $1$ by at most $2$, so they are $2$ and $3$, in one of $2$ orders.
 
-__Propagation.__ Suppose the numbers $1,\dots,m$ (with $3\le m<2002$) are placed on a run of consecutive vertices, with $m-1$ and $m$ at its two ends. The empty neighbour of the end holding $m-1$ needs a value within $2$ of $m-1$, and every such value except $m+1$ is already used. So it is $m+1$ (part 1 of {{ref:forced}}), and the ends now hold $m$ and $m+1$. By induction the odd numbers run along one side from $1$ and the even numbers along the other, as in {{ref:fig:zigzag}}. The last two numbers, $2001$ and $2002$, meet and differ by $1$, so the arrangement closes up correctly.
+__Propagation.__ Suppose the numbers $1,\dots,m$ (with $3\le m<2002$) are placed on a run of consecutive vertices, with $m-1$ and $m$ at its two ends. The empty neighbor of the end holding $m-1$ needs a value within $2$ of $m-1$, and every such value except $m+1$ is already used. So it is $m+1$ (part 1 of {{ref:forced}}), and the ends now hold $m$ and $m+1$. By induction the odd numbers run along one side from $1$ and the even numbers along the other, as in {{ref:fig:zigzag}}. The last two numbers, $2001$ and $2002$, meet and differ by $1$, so the arrangement closes up correctly.
 
 Every choice of position and order gives exactly one arrangement: $2002\cdot2=\boxed{4004}$. Choosing to split on the position of $1$ left every other cell forced.`
     },
@@ -686,7 +688,7 @@ Every choice of position and order gives exactly one arrangement: $2002\cdot2=\b
       answer: "C",
       q: String.raw`For the octagon version of {{ref:e-hmmt02}} (numbers $1$ to $8$, adjacent numbers differing by at most $2$), four consecutive vertices read $2,1,3,4$. Which statement is true?`,
       choices: [String.raw`The start breaks a constraint already.`, String.raw`It has exactly two completions, one for each direction around the octagon.`, String.raw`It breaks no constraint, but it has no completion.`, String.raw`Whether it has a completion depends on the numbers placed last.`],
-      solution: String.raw`(C). The differences $1$, $2$, $1$ are allowed, so nothing is broken yet, and (A) is false. The empty neighbour of $2$ needs a value within $2$ of $2$: $1$, $3$ and $4$ are used, so no value remains. By part 3 of {{ref:forced}} the start has no completion, whatever is placed later, which rules out (B) and (D).`
+      solution: String.raw`(C). The differences $1$, $2$, $1$ are allowed, so nothing is broken yet, and (A) is false. The empty neighbor of $2$ needs a value within $2$ of $2$: $1$, $3$ and $4$ are used, so no value remains. By part 3 of {{ref:forced}} the start has no completion, whatever is placed later, which rules out (B) and (D).`
     },
     "e-qi": {
       kind: "example",
@@ -694,7 +696,7 @@ Every choice of position and order gives exactly one arrangement: $2002\cdot2=\b
       answer: "486",
       solution: String.raw`__Split on the position of the largest number.__ By part 2 of {{ref:forced}} we may split on where $n$ goes instead of filling positions from left to right.
 
-__Removing $n$.__ In a quasi-increasing permutation of $1,\dots,n$, the term after $n$ (if any) is at least $n-2$. Removing $n$ joins its neighbours $x$ and $y$; since $y\ge n-2$ and $x\le n-1$, $x\le y+2$ still holds. So removing $n$ gives a quasi-increasing permutation of $1,\dots,n-1$.
+__Removing $n$.__ In a quasi-increasing permutation of $1,\dots,n$, the term after $n$ (if any) is at least $n-2$. Removing $n$ joins its neighbors $x$ and $y$; since $y\ge n-2$ and $x\le n-1$, $x\le y+2$ still holds. So removing $n$ gives a quasi-increasing permutation of $1,\dots,n-1$.
 
 __Inserting $n$.__ Conversely, in a quasi-increasing permutation of $1,\dots,n-1$, the number $n$ can be put at the end, or immediately before $n-1$, or immediately before $n-2$. In each case $n\le y+2$ for the next term $y$, and the term before $n$ is at most $n+2$. In any other position $n$ would precede a term below $n-2$. For $n\ge3$ these are $3$ different permutations.
 
@@ -805,7 +807,7 @@ __The complement.__ None of the cycles is divisible by $7$ exactly when all thre
 
 {{fig:gon24}}
 
-__Propagation on a cycle.__ On a cycle of even length at least $4$, once one segment is chosen the neighbouring vertices are forced in turn (part 1 of {{ref:forced}}), so there are exactly $2$ perfect matchings. A cycle of odd length has none. For $k=12$ each vertex has one opposite vertex, and there is $1$ way.
+__Propagation on a cycle.__ On a cycle of even length at least $4$, once one segment is chosen the neighboring vertices are forced in turn (part 1 of {{ref:forced}}), so there are exactly $2$ perfect matchings. A cycle of odd length has none. For $k=12$ each vertex has one opposite vertex, and there is $1$ way.
 
 __The sum.__ For $k=1,\dots,11$ the counts $2^g$ (or $0$ when $24/g$ is odd) are $2,4,8,16,2,64,2,0,8,4,2$, and $k=12$ adds $1$:
 $$\begin{aligned}&2+4+8+16+2+64+2+0+8+4+2+1\\&\quad=\boxed{113}.\end{aligned}$$`
@@ -827,14 +829,14 @@ The record is a bijection onto triples of permutation patterns, $3!^3=\boxed{216
       kind: "practice",
       slug: "2021-hmmt-february-combinatorics-8",
       answer: "1076",
-      hints: [String.raw`Look at the $M$s alone: every $2\times2$ block holds exactly two. If some row has two equal neighbours (both $M$ or both not), what happens in the rows above and below?`, String.raw`Then look at the cells that are not $M$, two in each block. When must two of them be different letters?`],
+      hints: [String.raw`Look at the $M$s alone: every $2\times2$ block holds exactly two. If some row has two equal neighbors (both $M$ or both not), what happens in the rows above and below?`, String.raw`Then look at the cells that are not $M$, two in each block. When must two of them be different letters?`],
       solution: String.raw`__The $M$s.__ Mark the $M$s with $1$ and the other cells with $0$ ({{ref:fig:hmmt8}}). Every $2\times2$ block sums to $2$. If two adjacent cells of a row are equal, the cells below them in the next row are both the other value, and so on: those two columns alternate down the grid. Then in each pair of rows the next column has cells summing to $1$, so it alternates too, and so does every column. So either every row alternates (rows of the form $1010\cdots$ or $0101\cdots$, chosen independently) or every column does. The checkerboards are both.
 
 {{fig:hmmt8}}
 
 __The other letters.__ Each block contains exactly two non-$M$ cells, which must be $H$ and $T$.
-- Checkerboards ($2$ patterns): the two non-$M$ cells of a block are diagonal neighbours and must differ. Diagonal steps connect all $32$ non-$M$ cells and change the row by one, so the letter of every cell is fixed by the parity of its row once one cell is chosen: $2$ ways each, $4$.
-- Alternating rows, not a checkerboard: each block holds one non-$M$ cell from each of its two rows. If two adjacent rows have the same pattern, the non-$M$ cells are stacked and each must differ from the one below. If they have opposite patterns, each non-$M$ cell differs from both diagonal neighbours below, which forces both rows to be constant. If all rows have the same pattern ($2$ patterns), the first row's four letters are free and the rest follow: $2\cdot16=32$. Otherwise ($2^8-4=252$ patterns) some adjacent pair is opposite, so all rows are constant and the first letter decides: $252\cdot2=504$. Together $536$.
+- Checkerboards ($2$ patterns): the two non-$M$ cells of a block are diagonal neighbors and must differ. Diagonal steps connect all $32$ non-$M$ cells and change the row by one, so the letter of every cell is fixed by the parity of its row once one cell is chosen: $2$ ways each, $4$.
+- Alternating rows, not a checkerboard: each block holds one non-$M$ cell from each of its two rows. If two adjacent rows have the same pattern, the non-$M$ cells are stacked and each must differ from the one below. If they have opposite patterns, each non-$M$ cell differs from both diagonal neighbors below, which forces both rows to be constant. If all rows have the same pattern ($2$ patterns), the first row's four letters are free and the rest follow: $2\cdot16=32$. Otherwise ($2^8-4=252$ patterns) some adjacent pair is opposite, so all rows are constant and the first letter decides: $252\cdot2=504$. Together $536$.
 - Alternating columns, not a checkerboard: $536$ by symmetry.
 
 The total is $4+536+536=\boxed{1076}$.`

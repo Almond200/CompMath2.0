@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["algebra-3/A3.7"] = {
 
 Write each $a_k$ as a difference and collect the terms that multiply each $S_k$:
 $$\sum_{k=1}^nk\,(S_k-S_{k-1})=nS_n-\left(S_1+S_2+\cdots+S_{n-1}\right).$$
-Each $S_k$ with $k<n$ appears once with weight $k$ and once with weight $-(k+1)$, so only the difference of neighbouring weights survives.
+Each $S_k$ with $k<n$ appears once with weight $k$ and once with weight $-(k+1)$, so only the difference of neighboring weights survives.
 
 {{item:c-open}}
 
@@ -150,7 +150,7 @@ If $\lvert r\rvert<1$ and $P$ is a polynomial, then $P(n)\,r^n\to0$ as $n\to\inf
 
 __Proof.__ The ratio of consecutive terms is $\dfrac{P(n+1)}{P(n)}\,r$ (for $n$ past the roots of $P$), and $\dfrac{P(n+1)}{P(n)}\to1$. So past some $N$ the ratio has absolute value at most $q=\frac{1+\lvert r\rvert}2<1$, and then $\lvert P(n)r^n\rvert\le\lvert P(N)r^N\rvert q^{n-N}$. The terms are bounded by a convergent geometric series.
 
-So the infinite sum is the limit of the finite formula: the tail goes to $0$ and $\sum_{k\ge0}kr^k=\dfrac r{(1-r)^2}$. Two values of $r$ need separate treatment. At $r=1$ the formula divides by $0$, and the sum is $\frac{n(n+1)}2$. At $r=-1$ the formula is fine for finite $n$, but the terms do not shrink and the infinite sum diverges; pairing neighbours is the quickest way to the finite sum.
+So the infinite sum is the limit of the finite formula: the tail goes to $0$ and $\sum_{k\ge0}kr^k=\dfrac r{(1-r)^2}$. Two values of $r$ need separate treatment. At $r=1$ the formula divides by $0$, and the sum is $\frac{n(n+1)}2$. At $r=-1$ the formula is fine for finite $n$, but the terms do not shrink and the infinite sum diverges; pairing neighbors is the quickest way to the finite sum.
 
 {{item:c-alt}}
 
@@ -190,7 +190,7 @@ For $r\ne0$ the factors $\omega^{-r}$ and $\omega^{-2r}$ rotate the two complex 
 
 ### Pairing
 
-An alternating sum $\sum(-1)^kt_k$ can often be evaluated by adding neighbours in pairs, $t_{2j}-t_{2j-1}$, when those differences are simpler than the terms. When $t_k$ is itself a sum of two parts, the parts may cancel across neighbours, as in a telescoping sum.
+An alternating sum $\sum(-1)^kt_k$ can often be evaluated by adding neighbors in pairs, $t_{2j}-t_{2j-1}$, when those differences are simpler than the terms. When $t_k$ is itself a sum of two parts, the parts may cancel across neighbors, as in a telescoping sum.
 
 ### Practice
 
@@ -231,8 +231,8 @@ As $n$ grows, the partial products decrease to $\frac12$, and the error is exact
   },
   close: { body: String.raw`### What this chapter established
 
-- __Summation by parts.__ A weighted sum can be computed from running totals; only differences of neighbouring weights appear, with a boundary term at each end ({{ref:parts}}).
-- __Differences.__ A sum telescopes once each term is a difference of neighbours or near neighbours; factorials and arctangents have their own differences.
+- __Summation by parts.__ A weighted sum can be computed from running totals; only differences of neighboring weights appear, with a boundary term at each end ({{ref:parts}}).
+- __Differences.__ A sum telescopes once each term is a difference of neighbors or near neighbors; factorials and arctangents have their own differences.
 - __The binomial basis.__ A polynomial written through $\binom xk$ sums at once, with coefficients read from the difference table ({{ref:antidiff}}); antidifferences are unique up to a constant, and identities between polynomials extend beyond the integers.
 - __Inversion.__ Reversing the double sum inverts a binomial transform; only the diagonal survives ({{ref:invert}}).
 - __Geometric weights.__ Shift and subtract, keeping the tail; a polynomial times $r^n$ with $\lvert r\rvert<1$ tends to $0$ ({{ref:decay}}).
@@ -254,7 +254,7 @@ Chapter A3.8 sums trigonometric functions, where products of sines telescope thr
 
 ### Reference cards
 
-- [[telescoping]] Writing a term as a difference of neighbours.
+- [[telescoping]] Writing a term as a difference of neighbors.
 - [[geometric-series]] Finite and infinite geometric sums.
 - [[arithmetico-geometric]] Shift and subtract for $\sum k\,r^k$.
 - [[roots-of-unity-filter]] Selecting terms by residue class.
@@ -305,6 +305,7 @@ __Why the gap form matters.__ Adding the terms with the tangent addition formula
     "p-ahsme74": {
       kind: "practice",
       slug: "1974-ahsme-20",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Rationalize each term: $\dfrac1{\sqrt{k+1}-\sqrt k}=\sqrt{k+1}+\sqrt k$. With $3=\sqrt9$ and $2=\sqrt4$, the alternating signs make the sum telescope:
 $$\begin{aligned}&(\sqrt9+\sqrt8)-(\sqrt8+\sqrt7)+(\sqrt7+\sqrt6)\\&\quad-(\sqrt6+\sqrt5)+(\sqrt5+\sqrt4)=3+2=5.\end{aligned}$$
@@ -336,6 +337,7 @@ __Telescope.__ The partial sum to $N$ is $16\left(x+\frac{x^2}2-\frac{x^{N+1}}{N
     "p-amc16": {
       kind: "practice",
       slug: "2016-amc-12b-21",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       hints: [String.raw`Put $D$ at the origin with $\overline{DC}$ on the $x$-axis. If $Q_i=(q,0)$, where is $Q_{i+1}$?`],
       solution: String.raw`__Coordinates.__ Take $D=(0,0)$, $C=(1,0)$, $A=(0,1)$, so $\overline{BD}$ is $y=x$. If $Q_i=(q,0)$, the line $AQ_i$ is $y=1-\frac xq$, and it meets $y=x$ at $P_i=\left(\frac q{1+q},\frac q{1+q}\right)$. So $Q_{i+1}=\left(\frac q{1+q},0\right)$. Starting from $q=\frac12$, the reciprocal $\frac1q$ goes up by $1$ each step, so $Q_i=\left(\frac1{i+1},0\right)$ and $P_i=\left(\frac1{i+2},\frac1{i+2}\right)$ ({{ref:fig:amc16}}).
@@ -386,12 +388,14 @@ __The answer.__ $P_7(-3)+P_6(-4)=129-794=\boxed{-665}$.`
     "p-ahsme84": {
       kind: "practice",
       slug: "1984-ahsme-12",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$a_{100}=a_1+2(1+2+\cdots+99)=2+99\cdot100=9902$, choice $\boxed{\text{(B)}}$.`
     },
     "p-ahsme72": {
       kind: "practice",
       slug: "1972-ahsme-19",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The $k$th term is $2^k-1$. The sum of the first $n$ is $(2+4+\cdots+2^n)-n=2^{n+1}-2-n$, choice $\boxed{\text{(D)}}$.`
     },
@@ -461,7 +465,7 @@ The terms are positive, so the regrouping is safe. So $p(x)=\dfrac{x^4}{36}$; it
       kind: "checkpoint",
       q: String.raw`Evaluate $-1+2-3+4-\cdots-99+100$.`,
       answer: "50",
-      solution: String.raw`Pair neighbours: $(-1+2)+(-3+4)+\cdots+(-99+100)$ is $50$ pairs, each equal to $1$. The total is $50$.`
+      solution: String.raw`Pair neighbors: $(-1+2)+(-3+4)+\cdots+(-99+100)$ is $50$ pairs, each equal to $1$. The total is $50$.`
     },
     "e-lehigh15": {
       kind: "example",
@@ -515,7 +519,7 @@ __Check.__ $1+120+210+10=341$.`
       title: "Alternating squares",
       answer: "5050",
       problem: String.raw`Evaluate $-1^2+2^2-3^2+4^2-\cdots-99^2+100^2$.`,
-      solution: String.raw`Pair neighbours: $(2j)^2-(2j-1)^2=4j-1$. The sum is $\sum_{j=1}^{50}(4j-1)=4\cdot1275-50=\boxed{5050}$. It equals $1+2+\cdots+100$, because each pair is $(2j)+(2j-1)$.`
+      solution: String.raw`Pair neighbors: $(2j)^2-(2j-1)^2=4j-1$. The sum is $\sum_{j=1}^{50}(4j-1)=4\cdot1275-50=\boxed{5050}$. It equals $1+2+\cdots+100$, because each pair is $(2j)+(2j-1)$.`
     },
     "p-aime14": {
       kind: "practice",
@@ -523,7 +527,7 @@ __Check.__ $1+120+210+10=341$.`
       answer: "21",
       solution: String.raw`__The terms.__ $\cos\pi k=(-1)^k$ and $x^2+3x+2=(x+1)(x+2)$, so $\log_{10}f(k)=(-1)^k\bigl(\log(k+1)+\log(k+2)\bigr)$, with logarithms to base $10$.
 
-__Pair neighbours.__ For $k=2j$, the pair of terms $k=2j-1$ and $k=2j$ is $\log(2j+2)-\log(2j)$: the shared $\log(2j+1)$ cancels. These pairs telescope.
+__Pair neighbors.__ For $k=2j$, the pair of terms $k=2j-1$ and $k=2j$ is $\log(2j+2)-\log(2j)$: the shared $\log(2j+1)$ cancels. These pairs telescope.
 - For even $n$, the sum is $\log(n+2)-\log2=\log\dfrac{n+2}2$. It is positive, and equals $1$ when $n=18$.
 - For odd $n$, subtract the last term: $\log\dfrac{n+1}2-\log(n+1)-\log(n+2)=-\log\bigl(2(n+2)\bigr)$. Its absolute value is $1$ when $2(n+2)=10$, so $n=3$.
 
@@ -569,6 +573,7 @@ Since $\alpha>1$, this tends to $1+\alpha=4+\sqrt{10}$. So $m=4$, $n=10$ and $10
     "p-amc25": {
       kind: "practice",
       slug: "2025-amc-10a-18",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Each factor $kx^2-4x-3$ has discriminant $16+12k>0$, so it has two real roots, and none is $0$. By Vieta's formulas the reciprocals of its roots add to $\dfrac{\text{sum}}{\text{product}}=\dfrac{4/k}{-3/k}=-\dfrac43$, whatever $k$ is. The $4050$ reciprocals add to $2025\cdot\left(-\frac43\right)=-2700$, so the harmonic mean is $\dfrac{4050}{-2700}=-\dfrac32$, choice $\boxed{\text{(B)}}$.`
     },
@@ -586,6 +591,7 @@ The fractions are a harmonic series, so the ant would reach the end of any strip
     "p-ahsme71": {
       kind: "practice",
       slug: "1971-ahsme-32",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Let $x=2^{-1/32}$, so the factors are $1+x,1+x^2,1+x^4,1+x^8,1+x^{16}$. Multiplying by $1-x$ collapses the product step by step: $(1-x)(1+x)=1-x^2$, then $(1-x^2)(1+x^2)=1-x^4$, and so on to $1-x^{32}=1-\frac12=\frac12$. So $s=\dfrac12\left(1-2^{-1/32}\right)^{-1}$, choice $\boxed{\text{(A)}}$.`
     },
@@ -605,6 +611,7 @@ The fractions are a harmonic series, so the ant would reach the end of any strip
     "p-amc26": {
       kind: "practice",
       slug: "2026-amc-12a-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__The product.__ As in {{ref:p-hmmt01}}, the product equals $\dfrac1{1-x}$, since $0<x<1$.
 
@@ -642,6 +649,7 @@ So $c-a=1$, $b=c$ and $2a=b$, giving $a=1$, $b=c=2$. Check: $(1-x)(x^2+2x+2)=2-x
     "r-ahsme92": {
       kind: "practice",
       slug: "1992-ahsme-21",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The running totals of the new sequence are $1$, then $1+S_1,1+S_2,\ldots,1+S_{99}$. Their sum is $100+(S_1+\cdots+S_{99})=100+99\cdot1000=99100$, and the Cesàro sum is $991$, choice $\boxed{\text{(A)}}$.`
     },
@@ -657,6 +665,7 @@ __Telescope.__ The sum is $P_1-P_{12346}$. The product $P_{12346}$ contains the 
     "h-amc15": {
       kind: "practice",
       slug: "2015-amc-12b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       hints: [String.raw`Which complex number describes each flight?`, String.raw`Each term is a weight times a power. Which step of Section A3.7.4 removes the weight?`],
       solution: String.raw`__Complex numbers.__ With $w=e^{i\pi/6}$, the bee's flights are $1,2w,3w^2,\ldots$, so $P_{2015}$ is

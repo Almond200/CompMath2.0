@@ -309,23 +309,23 @@ For example $1-10+45-120+210=126=\binom94$.`
     },
     "e-noadj": {
       kind: "example",
-      title: "No two neighbours",
+      title: "No two neighbors",
       answer: "-1",
       problem: String.raw`Compute $\sum(-1)^{|S|}$ over all subsets $S$ of $\{1,2,\dots,20\}$ (including the empty set) that contain no two consecutive integers.`,
       solution: String.raw`__The order.__ Group the elements in threes, $\{1,2,3\},\{4,5,6\},\dots$, and look only at the elements $3t+1$ and $3t+2$ ({{ref:fig:noadj}}). For a valid set $S$, let $t$ be the least $t\ge0$ with $3t+1\le20$ and $3t+2\notin S$, and toggle $3t+1$.
 
-__The toggle is allowed.__ The neighbours of $3t+1$ are $3t+2$, which is not in $S$, and $3t$. If $t\ge1$ then $3(t-1)+2=3t-1\in S$ by the choice of $t$, so its neighbour $3t$ is not in $S$. So adding or removing $3t+1$ keeps $S$ free of neighbours.
+__The toggle is allowed.__ The neighbors of $3t+1$ are $3t+2$, which is not in $S$, and $3t$. If $t\ge1$ then $3(t-1)+2=3t-1\in S$ by the choice of $t$, so its neighbor $3t$ is not in $S$. So adding or removing $3t+1$ keeps $S$ free of neighbors.
 
 __The defect is still first.__ The toggle changes no element of the form $3s+2$, so the least $t$ with $3t+2\notin S$ is the same for the new set, and toggling again restores $S$. The sign flips each time.
 
-__The survivors.__ A set is fixed when $3t+2\in S$ for every $t$ with $3t+1\le20$, that is for $t=0,\dots,6$: $S\supseteq\{2,5,8,11,14,17,20\}$. These elements have the neighbours $1,3,4,6,\dots,19$, so $S$ is exactly this set, with $7$ elements. The sum is $(-1)^7=\boxed{-1}$.
+__The survivors.__ A set is fixed when $3t+2\in S$ for every $t$ with $3t+1\le20$, that is for $t=0,\dots,6$: $S\supseteq\{2,5,8,11,14,17,20\}$. These elements have the neighbors $1,3,4,6,\dots,19$, so $S$ is exactly this set, with $7$ elements. The sum is $(-1)^7=\boxed{-1}$.
 
 In general the sum for $\{1,\dots,n\}$ is $0$ when $n\equiv1\pmod3$ (then $3t+2$ fails to exist for the last $t$), and otherwise $(-1)^{T+1}$ with $T=\lfloor(n-1)/3\rfloor$; the values repeat with period $6$: $1,0,-1,-1,0,1$ for $n=0,1,\dots,5$.`
     },
     "c-first": {
       kind: "checkpoint",
       answer: "C",
-      q: String.raw`In {{ref:e-noadj}}, a tempting rule is "toggle the smallest element whose toggle leaves the set free of neighbours". Take $n=3$ and apply this rule twice, starting from $S=\{2\}$. Which set do you reach?`,
+      q: String.raw`In {{ref:e-noadj}}, a tempting rule is "toggle the smallest element whose toggle leaves the set free of neighbors". Take $n=3$ and apply this rule twice, starting from $S=\{2\}$. Which set do you reach?`,
       choices: [String.raw`$\{2\}$`, String.raw`$\varnothing$`, String.raw`$\{1\}$`, String.raw`$\{1,3\}$`],
       solution: String.raw`(C). From $\{2\}$, toggling $1$ gives $\{1,2\}$, which is not allowed, so the rule removes $2$ and reaches $\varnothing$. From $\varnothing$ the smallest allowed toggle is $1$, giving $\{1\}$. The rule does not undo itself, so it is not an involution: the first allowed place moved after the toggle. (A) is what an involution would give, and (B) stops after one step.`
     },
@@ -463,7 +463,7 @@ __The answer.__ $\sum|I|=10\cdot1000+976=10976$, and the expected number is $\bo
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^4(-1)^k\binom5k\binom5{4-k}$.`,
       solution: String.raw`__By the theorem.__ {{ref:signed}} with $n=5$ and $m=4$: the survivors are the pairs ($A$, $A$) with $|A|=2$, so the sum is $(-1)^2\binom52=\boxed{10}$.
 
-__Check.__ The terms are $5-50+100-50+5=10$. The cancellation is between objects, not between terms: a pair with $|A|=k$ is matched with a pair with $|A|=k\pm1$, so the objects of one term are spread over its neighbours.`
+__Check.__ The terms are $5-50+100-50+5=10$. The cancellation is between objects, not between terms: a pair with $|A|=k$ is matched with a pair with $|A|=k\pm1$, so the objects of one term are spread over its neighbors.`
     },
     "c-odd": {
       kind: "checkpoint",
@@ -707,8 +707,8 @@ $$20\cdot20-15\cdot15=\boxed{175}.$$
       title: "Around a circle",
       answer: "-1",
       hints: [String.raw`What is left of $S$ when seat $1$ is in it, and when it is not? Compare with the row of {{ref:e-noadj}}.`],
-      problem: String.raw`Twenty seats are arranged in a circle, and seats $1$ and $20$ are neighbours. Compute $\sum(-1)^{|S|}$ over all sets $S$ of seats (including the empty set) that contain no two neighbouring seats.`,
-      solution: String.raw`__Splitting at seat 1.__ Let $f(n)$ be the sum for $n$ seats in a row, computed in {{ref:e-noadj}}. If $1\notin S$, then $S$ is a set without neighbours in the row $2,\dots,20$: these contribute $f(19)$. If $1\in S$, then $2,20\notin S$, and $S\setminus\{1\}$ is a set without neighbours in the row $3,\dots,19$ of length $17$, with one element fewer: these contribute $-f(17)$.
+      problem: String.raw`Twenty seats are arranged in a circle, and seats $1$ and $20$ are neighbors. Compute $\sum(-1)^{|S|}$ over all sets $S$ of seats (including the empty set) that contain no two neighboring seats.`,
+      solution: String.raw`__Splitting at seat 1.__ Let $f(n)$ be the sum for $n$ seats in a row, computed in {{ref:e-noadj}}. If $1\notin S$, then $S$ is a set without neighbors in the row $2,\dots,20$: these contribute $f(19)$. If $1\in S$, then $2,20\notin S$, and $S\setminus\{1\}$ is a set without neighbors in the row $3,\dots,19$ of length $17$, with one element fewer: these contribute $-f(17)$.
 
 __The values.__ The period-$6$ values $1,0,-1,-1,0,1$ give $f(19)=f(1)=0$ and $f(17)=f(5)=1$. The sum is $0-1=\boxed{-1}$.`
     },

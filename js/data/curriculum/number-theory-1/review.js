@@ -39,7 +39,7 @@ It would also work without a formula: long division of $24$ ones by $1111$ gives
 - The lcm is $240$. Then $n$ is a divisor of $240$ with three digits and not $240$ itself. The next smaller divisors are $120$ and $80$. So $n=120$.
 - The lcm is $n$. Then $n$ is a multiple of $240$ with three digits and not $240$: $480$, $720$ or $960$.
 
-The sum is $120+480+720+960=2280$, choice (D). The word "distinct" excludes $n=240$. Whoever overlooks it gets $2520$, which isn't among the choices.`
+The sum is $120+480+720+960=2280$, choice (D). The word "distinct" excludes $n=240$. Whoever overlooks it gets $2520$, which is not among the choices.`
     },
     "rv-stops": {
       kind: "review", uses: ["N1.1", "N1.5"],
@@ -77,7 +77,7 @@ This {{go:N1.5:thm-rep|repeating decimal}} is $\frac{12}{99}=\frac4{33}$, in low
     "rv-fours": {
       kind: "review", slug: "2023-bmt-discrete-math-3", uses: ["N1.5", "N1.9"],
       answer: "1111", prompt: "Enter a number.",
-      solution: String.raw`What changes from $n$ to $n+1$? If $n$ ends in some nines, they become zeros, and the digit before them grows by $1$. All other digits stay. Nines and zeros aren't fours. So the number of fours grows exactly when the digit that grows was a $3$.
+      solution: String.raw`What changes from $n$ to $n+1$? If $n$ ends in some nines, they become zeros, and the digit before them grows by $1$. All other digits stay. Nines and zeros are not fours. So the number of fours grows exactly when the digit that grows was a $3$.
 
 So $n$ ends in a $3$ and then some nines, perhaps none. We count by the number of nines:
 
@@ -86,15 +86,15 @@ So $n$ ends in a $3$ and then some nines, perhaps none. We count by the number o
 - ending $399$: $10$ numbers,
 - $3999$: one number.
 
-The cases don't overlap. The sum is $1111$.`
+The cases do not overlap. The sum is $1111$.`
     },
     "rv-boxes": {
       kind: "review", uses: ["N1.3", "N1.8"],
       problem: String.raw`A shop sells pencils in closed boxes of $9$ and of $15$. In how many ways can it deliver exactly $300$ pencils if it uses at least one box of each kind?`,
       answer: "6", prompt: "Enter a number.",
-      solution: String.raw`$9x+15y=300$ becomes $3x+5y=100$ after division by the gcd $3$. (If the gcd didn't divide $300$, we could stop here.) Modulo $3$ this says $2y\equiv1$, so $y\equiv2$. So $y=2+3t$ and $x=30-5t$.
+      solution: String.raw`$9x+15y=300$ becomes $3x+5y=100$ after division by the gcd $3$. (If the gcd did not divide $300$, we could stop here.) Modulo $3$ this says $2y\equiv1$, so $y\equiv2$. So $y=2+3t$ and $x=30-5t$.
 
-Both are at least $1$. This means $t\ge0$ and $30-5t\ge1$, so $t\le5$. These are $6$ ways, from $30$ small and $2$ large boxes to $5$ small and $17$ large ones. At $t=6$ there would be no small box, and this isn't allowed.`
+Both are at least $1$. This means $t\ge0$ and $30-5t\ge1$, so $t\le5$. These are $6$ ways, from $30$ small and $2$ large boxes to $5$ small and $17$ large ones. At $t=6$ there would be no small box, and this is not allowed.`
     },
     "rv-sum": {
       kind: "review", slug: "2026-amc-12b-9", uses: ["N1.7", "N1.8"],
@@ -128,14 +128,14 @@ So $N$ is a divisor of $45$. But a remainder is smaller than the divisor, so $N>
 - $(4,3)$: $2^4\cdot3^3=432$ or $2^3\cdot3^4=648$.
 - $(4,1,1)$: the $3$ needs the exponent $4$, so the smallest is $2\cdot3^4\cdot5=810$.
 
-The smallest number is $432$. Without the condition about $18$ it would be $2^4\cdot3\cdot5=240$. But $240$ isn't a multiple of $9$.`
+The smallest number is $432$. Without the condition about $18$ it would be $2^4\cdot3\cdot5=240$. But $240$ is not a multiple of $9$.`
     },
     "rv-erase": {
       kind: "review", slug: "2007-umd-hsmc-part-i-22", uses: ["N1.6", "N1.9"],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The choices are intervals, so an example may be enough. Products become large quickly. If the small numbers are gone, the product of two remaining ones is greater than $2007$. $44\cdot45=1980$ is still possible, but $45\cdot46=2070$ isn't. So Mary erases $2,3,\dots,44$. The number $1$ can stay: it would only give $1\cdot k=k$, and this isn't a product of two __other__ numbers.
+      solution: String.raw`The choices are intervals, so an example may be enough. Products become large quickly. If the small numbers are gone, the product of two remaining ones is greater than $2007$. $44\cdot45=1980$ is still possible, but $45\cdot46=2070$ is not. So Mary erases $2,3,\dots,44$. The number $1$ can stay: it would only give $1\cdot k=k$, and this is not a product of two __other__ numbers.
 
-So $43$ erased numbers are enough. The smallest number $x$ is at most $43$, and so $x<50$, choice (A). We don't need to know $x$ exactly.`
+So $43$ erased numbers are enough. The smallest number $x$ is at most $43$, and so $x<50$, choice (A). We do not need to know $x$ exactly.`
     },
     "rv-factorial": {
       kind: "review", uses: ["N1.2", "N1.4"],
@@ -149,7 +149,7 @@ We need $3k\le56$ and $k\le28$. The first condition gives $k\le18$, and it is th
       kind: "review", uses: ["N1.1", "N1.2"],
       problem: String.raw`Let $p$ and $p+2$ both be prime, and $p>3$. Show that their sum is a multiple of $12$.`,
       proof: true,
-      solution: String.raw`Every prime greater than $3$ is a {{go:N1.2:thm-six|neighbor of a multiple of 6}}, so it leaves $1$ or $5$ on division by $6$. If $p$ left $1$, then $p+2$ would leave $3$ and would be a multiple of $3$. It is greater than $3$, so it wouldn't be prime. So $p=6k+5$ with an integer $k\ge0$. The sum is
+      solution: String.raw`Every prime greater than $3$ is a {{go:N1.2:thm-six|neighbor of a multiple of 6}}, so it leaves $1$ or $5$ on division by $6$. If $p$ left $1$, then $p+2$ would leave $3$ and would be a multiple of $3$. It is greater than $3$, so it would not be prime. So $p=6k+5$ with an integer $k\ge0$. The sum is
 $$p+(p+2)=2(6k+5)+2=12(k+1).$$
 This is a multiple of $12$. $\square$
 
@@ -177,10 +177,10 @@ __Without a list.__ $40=8\cdot5$, and $8$ and $5$ are relatively prime. $12^{60}
       answer: "2,29,31", prompt: "Enter the three primes, separated by commas.",
       solution: String.raw`Three primes with $p+q=r$: two odd primes would have an even sum greater than $2$. So $p=2$ or $q=2$. The expression is $(r-p)(q-p)-27p=q(q-p)-27p$.
 
-- $q=2$: we get $4-2p-27p=4-29p$, and this is negative. So it isn't a square.
+- $q=2$: we get $4-2p-27p=4-29p$, and this is negative. So it is not a square.
 - $p=2$: we get $q^2-2q-54=(q-1)^2-55$. Let this be $s^2$. Then $(q-1-s)(q-1+s)=55$.
 
-The factor pairs are $1\cdot55$ and $5\cdot11$. Half of the sum is $q-1$, so $q-1=28$ or $q-1=8$. Only $q=29$ is prime ($9$ isn't). Then $r=31$ is prime, too, and $28^2-55=729=27^2$. So the only set is $\{2,29,31\}$.`
+The factor pairs are $1\cdot55$ and $5\cdot11$. Half of the sum is $q-1$, so $q-1=28$ or $q-1=8$. Only $q=29$ is prime ($9$ is not). Then $r=31$ is prime, too, and $28^2-55=729=27^2$. So the only set is $\{2,29,31\}$.`
     },
     "rv-halves": {
       kind: "review", slug: "1999-lehigh-math-contest-39", uses: ["N1.3", "N1.5"],
@@ -262,7 +262,7 @@ Now both sides of the second equation can be factored, and the first gives one f
 $$H^2+HD+D^2=D^2-DT+T^2.$$
 So $H(H+D)=T(T-D)$. With $T=2H-3D$ the right side is $(2H-3D)(2H-4D)$. This gives $3H^2-15HD+12D^2=0$, or
 $$(H-D)(H-4D)=0.$$
-$H=D$ would give $T=-D$, and this isn't an age. So $H=4D$ and $T=5D$. All ages are multiples of $D$, and they are relatively prime. So $D=1$, and the ages are $1,4,5$. The sum of the squares is $1+16+25=42$, choice (A).`
+$H=D$ would give $T=-D$, and this is not an age. So $H=4D$ and $T=5D$. All ages are multiples of $D$, and they are relatively prime. So $D=1$, and the ages are $1,4,5$. The sum of the squares is $1+16+25=42$, choice (A).`
     },
     "rv-squarish": {
       kind: "review", slug: "1980-ahsme-30", uses: ["N1.5", "N1.6"],

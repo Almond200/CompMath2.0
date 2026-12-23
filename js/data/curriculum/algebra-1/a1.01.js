@@ -60,6 +60,12 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 
 ### Practice
 
+{{item:p-mb}}
+
+{{item:p-11}}
+
+{{item:p-12}}
+
 {{item:p-89}}
 
 {{item:p-23}}
@@ -74,21 +80,15 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 
 {{item:p-85}}
 
-{{item:p-mb}}
-
-{{item:p-11}}
-
 {{item:p-09}}
 
 {{item:p-92}}
 
-{{item:p-12}}
+{{item:p-col}}
 
 {{item:p-898}}
 
 {{item:p-91}}
-
-{{item:p-col}}
 
 {{item:p-cal}}
 
@@ -100,11 +100,11 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 
 {{item:p-par}}
 
+{{item:p-095}}
+
 {{item:p-855}}
 
-{{item:p-796}}
-
-{{item:p-095}}`
+{{item:p-796}}`
     },
     "A1.1.2": {
       body: String.raw`"Think of a number, double it, and add $3$." We cannot calculate the result, because we do not know the number. But we can write it down: if the number is $x$, the result is $2x+3$.
@@ -159,25 +159,25 @@ A good name can do half of the work.
 
 {{item:p-06}}
 
-{{item:p-852}}
-
 {{item:p-04}}
 
 {{item:p-20}}
+
+{{item:p-17f}}
+
+{{item:p-21}}
+
+{{item:p-852}}
 
 {{item:p-17}}
 
 {{item:p-86}}
 
-{{item:p-17f}}
-
 {{item:p-921}}
 
-{{item:p-21}}
+{{item:p-brick}}
 
 {{item:p-79}}
-
-{{item:p-brick}}
 
 {{item:pf-rev}}`
     },
@@ -224,7 +224,7 @@ It connects three quantities: the sum, the sum of the squares, and the sum of th
 
 ### Cubes
 
-Is there something like $(a-b)(a+b)=a^2-b^2$ for cubes? We start with $a-b$ and look for a second factor that makes the middle terms disappear. From $a\cdot a^2$ comes $a^3$, and $-b\cdot a^2$ has to be cancelled by $a\cdot ab$. Then $-b\cdot ab$ has to be cancelled by $a\cdot b^2$. So the second factor is $a^2+ab+b^2$:
+Is there something like $(a-b)(a+b)=a^2-b^2$ for cubes? We start with $a-b$ and look for a second factor that makes the middle terms disappear. From $a\cdot a^2$ comes $a^3$, and $-b\cdot a^2$ has to be canceled by $a\cdot ab$. Then $-b\cdot ab$ has to be canceled by $a\cdot b^2$. So the second factor is $a^2+ab+b^2$:
 $$\begin{aligned}(a-b)(a^2+ab+b^2)&=a^3+a^2b+ab^2\\&\quad-a^2b-ab^2-b^3\\&=a^3-b^3.\end{aligned}$$
 With $-b$ in place of $b$ this becomes a formula for $a^3+b^3$. The cube of a sum comes from multiplying $a^2+2ab+b^2$ by $a+b$.
 
@@ -244,23 +244,13 @@ In the first two lines the middle term is $ab$, not $2ab$, and its sign is oppos
 
 ### Practice
 
-{{item:p-57}}
-
-{{item:p-87}}
-
 {{item:p-20f}}
 
 {{item:p-13p}}
 
-{{item:p-07a}}
+{{item:p-08f}}
 
 {{item:p-10b}}
-
-{{item:p-024}}
-
-{{item:p-20b}}
-
-{{item:p-08f}}
 
 {{item:p-15m}}
 
@@ -268,21 +258,31 @@ In the first two lines the middle term is $ab$, not $2ab$, and its sign is oppos
 
 {{item:p-99f}}
 
-{{item:p-58}}
+{{item:p-03}}
 
-{{item:p-84}}
+{{item:p-57}}
+
+{{item:p-87}}
+
+{{item:p-024}}
+
+{{item:p-20b}}
 
 {{item:p-bmt}}
 
+{{item:p-58}}
+
 {{item:p-18m}}
 
-{{item:p-03}}
+{{item:p-duke}}
+
+{{item:p-07a}}
+
+{{item:p-84}}
 
 {{item:p-53}}
 
 {{item:p-21s}}
-
-{{item:p-duke}}
 
 {{item:pf-two}}`
     },
@@ -349,9 +349,9 @@ $$\begin{aligned}x^4+4&=(x^2+2)^2-(2x)^2\\&=(x^2-2x+2)(x^2+2x+2).\end{aligned}$$
 
 {{item:p-sim}}
 
-{{item:p-15}}
-
 {{item:p-03c}}
+
+{{item:p-15}}
 
 {{item:p-51}}
 
@@ -368,9 +368,9 @@ $$\begin{aligned}x^4+4&=(x^2+2)^2-(2x)^2\\&=(x^2-2x+2)(x^2+2x+2).\end{aligned}$$
     "A1.1.5": {
       body: String.raw`Are $\dfrac{x^2-1}{x-1}$ and $x+1$ the same? For $x=3$ both are $4$, and for $x=0$ both are $1$. In general the numerator is $(x-1)(x+1)$, and the factor $x-1$ cancels. But for $x=1$ the first expression is $\frac00$, which has no meaning, while the second is $2$.
 
-So the two expressions are equal for all $x$ except $1$. The numbers for which an expression has a meaning form its __domain__. Cancelling makes the form simpler, but the excluded number stays excluded.
+So the two expressions are equal for all $x$ except $1$. The numbers for which an expression has a meaning form its __domain__. Canceling makes the form simpler, but the excluded number stays excluded.
 
-:::theorem thm-cancel | Cancelling in algebraic fractions | cancellation rule
+:::theorem thm-cancel | Canceling in algebraic fractions | cancellation rule
 Let $B$ and $K$ be expressions. For all values of the letters with $B\ne0$ and $K\ne0$,
 $$\frac{AK}{BK}=\frac AB.$$
 Only a factor of the whole numerator and the whole denominator cancels, never a term.
@@ -395,13 +395,25 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 
 ### Practice
 
-{{item:p-5516}}
-
 {{item:p-21f}}
 
 {{item:p-14f}}
 
+{{item:p-04c}}
+
+{{item:p-06f}}
+
+{{item:p-18c}}
+
+{{item:p-02co}}
+
 {{item:p-20a}}
+
+{{item:p-10f}}
+
+{{item:p-cal18}}
+
+{{item:p-5516}}
 
 {{item:p-81}}
 
@@ -411,21 +423,9 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 
 {{item:p-792}}
 
-{{item:p-04c}}
-
 {{item:p-17a}}
 
-{{item:p-06f}}
-
 {{item:p-917}}
-
-{{item:p-18c}}
-
-{{item:p-10f}}
-
-{{item:p-cal18}}
-
-{{item:p-02co}}
 
 {{item:p-18co}}
 
@@ -484,19 +484,19 @@ Before you calculate, compare what is given with what is asked.
 
 {{item:p-15o}}
 
+{{item:p-11o}}
+
+{{item:p-20f22}}
+
 {{item:p-08h}}
 
 {{item:p-18u}}
 
 {{item:p-67}}
 
-{{item:p-11o}}
-
 {{item:p-5830}}
 
-{{item:p-00a}}
-
-{{item:p-20f22}}`
+{{item:p-00a}}`
     }
   },
   close: {
@@ -520,7 +520,7 @@ Before you calculate, compare what is given with what is asked.
 ### Common mistakes
 
 - Writing $(a+b)^2=a^2+b^2$. The middle term $2ab$ is missing.
-- Cancelling a term, as in $\frac{x+2}{x+5}$.
+- Canceling a term, as in $\frac{x+2}{x+5}$.
 - Losing a sign after a minus in front of parentheses.
 - Dividing by an expression that can be $0$, such as $a-b$ when $a=b$.
 - Giving one value for $a+b$ when only its square is known.
@@ -1185,7 +1185,7 @@ choice (B).`
       kind: "practice", slug: "2002-columbus-state-tournament-7", answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Dividing means multiplying by the reciprocal. Factor everything:
 $$\frac{x+y}{x(x-1)}\cdot\frac{x^2(x-1)}{(x-y)(x+y)}=\frac x{x-y}.$$
-This is choice (B). The statement excludes exactly the values for which a cancelled or remaining factor is $0$.`
+This is choice (B). The statement excludes exactly the values for which a canceled or remaining factor is $0$.`
     },
     "p-18co": {
       kind: "practice", slug: "2018-columbus-state-tournament-11", answer: "C", prompt: "Enter the letter of your choice.",

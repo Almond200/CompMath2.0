@@ -38,7 +38,7 @@ class Gallery:
     def draw(self, name, title, caption, points, given='', key='', key2='', aux='',
              circles=(), right='', ticks='', lengths=(), angles=(), width=460, prefs=None):
         # Each word is a chain of vertices. Include the closing vertex to close a polygon.
-        # Uppercase names are marked and labelled; lowercase names are unmarked ends of lines.
+        # Uppercase names are marked and labeled; lowercase names are unmarked ends of lines.
         assert name not in self.figs
         extent = list(points.values())
         for o, r, role in circles:

@@ -327,6 +327,7 @@ At $x=1$ this is $2\cdot(-1)\cdot4\cdot(-3)-1=\boxed{23}$. The four values alone
     "p-amc10": {
       kind: "practice",
       slug: "2010-amc-10b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__What the first four values say.__ $P(x)-a=(x-1)(x-3)(x-5)(x-7)Q(x)$, where $Q$ has integer coefficients because the divisor is monic.
 
@@ -400,7 +401,7 @@ __The other rule.__ Now the coefficients are $s,t,-s,-t,s,t,-s,-t$, and $P(1)=P(
     "e-aime22": {
       kind: "example",
       slug: "2022-aime-ii-8",
-      solution: String.raw`__When two integers give the same reading.__ Each of the three floors never decreases as $n$ grows. So if $n$ shares its reading with some other integer, it shares it with every integer in between, in particular with $n-1$ or $n+1$. It is enough to look at the neighbours.
+      solution: String.raw`__When two integers give the same reading.__ Each of the three floors never decreases as $n$ grows. So if $n$ shares its reading with some other integer, it shares it with every integer in between, in particular with $n-1$ or $n+1$. It is enough to look at the neighbors.
 
 __When the reading changes.__ The reading of $n$ differs from that of $n-1$ exactly when $n$ is a multiple of $4$, $5$ or $6$. So $n$ is determined exactly when both $n$ and $n+1$ are multiples of at least one of $4,5,6$.
 
@@ -482,7 +483,7 @@ __The repair.__ For $x\ne1$ the left side is $\frac{x^2-1}{x-1}=x+1$, so $x^2-x-
       kind: "checkpoint",
       q: String.raw`With $t=\tan\frac\theta2$ the equation $\cos\theta+\sin\theta=-1$ becomes $1-t^2+2t=-1-t^2$, so $t=-1$. How many solutions does the original equation have with $0\le\theta<2\pi$?`,
       answer: "2",
-      solution: String.raw`$t=-1$ gives $\theta=\frac{3\pi}2$. The substitution misses $\theta=\pi$ (A3.8.3), and $\cos\pi+\sin\pi=-1$, so that is a second solution. The sign that something is missing: the $t^2$ terms cancelled, so an expected quadratic had only one root.`
+      solution: String.raw`$t=-1$ gives $\theta=\frac{3\pi}2$. The substitution misses $\theta=\pi$ (A3.8.3), and $\cos\pi+\sin\pi=-1$, so that is a second solution. The sign that something is missing: the $t^2$ terms canceled, so an expected quadratic had only one root.`
     },
     "c-false": {
       kind: "checkpoint",
@@ -519,6 +520,7 @@ $$\boxed{r<\tfrac{49}{27}\ \text{ or }\ r>3}.$$`
     "p-amc21": {
       kind: "practice",
       slug: "2021-fall-amc-12b-21",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Let $z=\cos x+i\sin x$. The equation is $1+z-z^2+z^3=0$, or $1+z=z^2(1-z)$. Taking absolute values with $|z|=1$, $|1+z|=|1-z|$, so $z$ is equally far from $1$ and $-1$, and $z=\pm i$.
 
@@ -610,6 +612,7 @@ The least $n$ is $\boxed8$: $x^4-8x+63=\left(x^2+4x+9\right)\left(x^2-4x+7\right
     "p-amc05": {
       kind: "practice",
       slug: "2005-amc-12a-24",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__What divisibility means.__ $P(x)$ divides $P(Q(x))$ exactly when $Q(1),Q(2),Q(3)$ are all roots of $P$, that is, all in $\{1,2,3\}$. The quotient has degree $3$ exactly when $P(Q(x))$ has degree $6$, so $Q$ must be a quadratic.
 
@@ -674,7 +677,7 @@ where $p_2,p_3,p_4,p_5$ are $2,3,4,5$ in some order.
 __The sign $+$.__ The difference $p_5-p_2$ is odd.
 - If it is $3$, then $(p_2,p_5)=(2,5)$ and $p_4-p_3=1$ works with $(3,4)$: the identity.
 - If it is $1$, then $p_4=p_3$, impossible.
-- If it is $-1$, then $p_4-p_3=-1$, so the four numbers split into two pairs of neighbours, $\{2,3\}$ and $\{4,5\}$, in $2$ ways.
+- If it is $-1$, then $p_4-p_3=-1$, so the four numbers split into two pairs of neighbors, $\{2,3\}$ and $\{4,5\}$, in $2$ ways.
 - If it is $-3$, then $p_4-p_3=-2$, but $3$ and $4$ differ by $1$.
 
 That is $3$ permutations. The sign $-$ gives $3$ more, by replacing every $p$ by $7-p$.

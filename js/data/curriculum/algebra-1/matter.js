@@ -15,11 +15,11 @@ The first problems are at the level of the AMC 8. The last ones are full AMC 10 
 
 ### Algebra is a language
 
-With a letter we can speak about a number that we don't know, or about all numbers at once. This is useful only if three things go well, and every chapter practices them.
+With a letter we can speak about a number that we do not know, or about all numbers at once. This is useful only if three things go well, and every chapter practices them.
 
 - __Translate.__ A sentence becomes an equation. Say first what each letter means, with its unit.
 - __Change the form, and know what you may do.__ Each step must keep the solutions, or you must say what it adds and test the results. Dividing by $x$, squaring and multiplying by a denominator are the usual places where something goes wrong.
-- __Look before you calculate.__ Contest problems rarely ask for everything. If only $x+y$ is asked, you often don't need $x$ and $y$.
+- __Look before you calculate.__ Contest problems rarely ask for everything. If only $x+y$ is asked, you often do not need $x$ and $y$.
 
 The third habit saves the most time. Many Examples show two ways: one that always works, and a shorter one that somebody found by looking at the question first.
 
@@ -211,10 +211,10 @@ Ten short problems without any algebra. Work without a calculator. If two or mor
     { term: "Arithmetic sequence", def: String.raw`A sequence in which the difference between neighboring terms is always the same. This number is the common difference.`, at: "A1.9.1" },
     { term: "Asymptote", def: String.raw`A line that a graph approaches as closely as we like, far away or near a forbidden number.`, at: "A1.7.4" },
     { term: "Average rate of change", def: String.raw`The change of the output divided by the change of the input. It is the slope of the line through two points of the graph.`, at: "A1.6.6" },
-    { term: "Average speed", def: String.raw`The whole distance divided by the whole time. In general it isn't the average of the speeds.`, at: ["A1.3.2", "A1.3.6"] },
+    { term: "Average speed", def: String.raw`The whole distance divided by the whole time. In general it is not the average of the speeds.`, at: ["A1.3.2", "A1.3.6"] },
     { term: "Axis of a parabola", def: String.raw`The vertical line through the vertex. The parabola is symmetric to it.`, at: "A1.6.2" },
     { term: "Base and exponent", def: String.raw`In the power $a^n$ the number $a$ is the base and $n$ is the exponent.`, at: "A1.4.1" },
-    { term: "Bound", def: String.raw`A number that an expression can't pass. It is the largest or smallest value only if the expression really reaches it.`, at: "A1.8.4" },
+    { term: "Bound", def: String.raw`A number that an expression cannot pass. It is the largest or smallest value only if the expression really reaches it.`, at: "A1.8.4" },
     { term: "Breakpoint", def: String.raw`A number at which the expression between the bars of an absolute value changes its sign. The graph has a corner there.`, at: "A1.8.5" },
     { term: "Coefficient", def: String.raw`The number in front of a power or a product of letters, such as $5$ in $5x^2$.`, at: ["A1.1.2", "A1.10.1"] },
     { term: "Completing the square", def: String.raw`Writing $ax^2+bx+c$ in the form $a(x-h)^2+k$. It shows the solutions, and the least or greatest value.`, at: "A1.5.2" },
@@ -224,7 +224,7 @@ Ten short problems without any algebra. Work without a calculator. If two or mor
     { term: "Constant term", def: String.raw`The term of a polynomial without $x$. It is the value at $x=0$.`, at: "A1.10.1" },
     { term: "Continuous", def: String.raw`Without a jump or a hole. The graph of such a function is one unbroken curve.`, at: "A1.7.4" },
     { term: "Cube root", def: String.raw`The number whose cube is the given number. A negative number has a cube root, too: $\sqrt[3]{-8}=-2$.`, at: "A1.4.2" },
-    { term: "Degree", def: String.raw`The largest exponent of $x$ in a polynomial, among the terms whose coefficient isn't $0$.`, at: "A1.10.1" },
+    { term: "Degree", def: String.raw`The largest exponent of $x$ in a polynomial, among the terms whose coefficient is not $0$.`, at: "A1.10.1" },
     { term: "Denesting", def: String.raw`Writing a root of a root expression without the root inside, as in $\sqrt{3+2\sqrt2}=1+\sqrt2$.`, at: "A1.4.3" },
     { term: "Differences of a sequence", def: String.raw`The numbers $a_{n+1}-a_n$. For the values of a polynomial of degree $n$, the $n$th differences are constant.`, at: ["A1.9.3", "A1.10.1"], card: "finite-differences" },
     { term: "Directly proportional", def: String.raw`Two quantities with a constant quotient: $y=kx$. If one is doubled, so is the other.`, at: "A1.3.1" },
@@ -241,7 +241,7 @@ Ten short problems without any algebra. Work without a calculator. If two or mor
     { term: "Extraneous solution", def: String.raw`A number that solves a later form of an equation, but not the original one. Squaring or multiplying by a denominator can create it.`, at: "A1.7.3" },
     { term: "Factor", def: String.raw`One part of a product. To factor a sum means to write it as a product.`, at: ["A1.1.2", "A1.1.4"] },
     { term: "Feasible", def: String.raw`Possible under all conditions of the problem, for example positive, whole or not too large.`, at: "A1.2.5" },
-    { term: "Fixed number, fixed point", def: String.raw`An input that a rule doesn't change: $f(x)=x$.`, at: ["A1.6.6", "A1.9.4"] },
+    { term: "Fixed number, fixed point", def: String.raw`An input that a rule does not change: $f(x)=x$.`, at: ["A1.6.6", "A1.9.4"] },
     { term: "Function", def: String.raw`A rule that gives exactly one output for each allowed input.`, at: "A1.6.1" },
     { term: "Fundamental theorem of algebra", def: String.raw`Every polynomial of degree $n\ge1$ is a product of a number and $n$ factors $x-r$ with complex $r$.`, at: "A1.10.2" },
     { term: "Geometric sequence", def: String.raw`A sequence in which each term is the one before times a fixed number, the common ratio.`, at: "A1.9.2" },
@@ -255,7 +255,7 @@ Ten short problems without any algebra. Work without a calculator. If two or mor
     { term: "Least common denominator", def: String.raw`The simplest expression that all denominators divide.`, at: "A1.7.1" },
     { term: "Like terms", def: String.raw`Terms with the same letters and the same exponents. Only they can be collected into one term.`, at: "A1.1.2" },
     { term: "Limit", def: String.raw`The value that a function or a sum approaches as closely as we like, whether it is reached or not.`, at: ["A1.7.4", "A1.9.5"] },
-    { term: "Linear equation", def: String.raw`An equation that can be written as $ax=b$. The unknown has no exponent and isn't in a denominator.`, at: "A1.2.1" },
+    { term: "Linear equation", def: String.raw`An equation that can be written as $ax=b$. The unknown has no exponent and is not in a denominator.`, at: "A1.2.1" },
     { term: "Linear function", def: String.raw`A function $f(x)=mx+b$. Its graph is a line.`, at: "A1.6.2" },
     { term: "Monic", def: String.raw`Having the leading coefficient $1$.`, at: "A1.10.1" },
     { term: "Parabola", def: String.raw`The graph of a quadratic function $ax^2+bx+c$ with $a\ne0$.`, at: "A1.6.2", card: "vertex-form" },
@@ -276,7 +276,7 @@ Ten short problems without any algebra. Work without a calculator. If two or mor
     { term: "Square root", def: String.raw`For $a\ge0$, the number $\sqrt a\ge0$ whose square is $a$.`, at: "A1.4.2" },
     { term: "State", def: String.raw`Everything that decides how a sequence goes on. When a state comes back, the sequence repeats from there.`, at: "A1.9.4", card: "periodic-sequences" },
     { term: "Substitution", def: String.raw`Replacing an expression by another one of the same value, or by a new letter. At the end, go back to the old letter.`, at: ["A1.2.3", "A1.7.2", "A1.10.3"] },
-    { term: "Symmetric expression", def: String.raw`An expression that doesn't change when its letters are exchanged, such as $x^2+xy+y^2$.`, at: "A1.10.3" },
+    { term: "Symmetric expression", def: String.raw`An expression that does not change when its letters are exchanged, such as $x^2+xy+y^2$.`, at: "A1.10.3" },
     { term: "Synthetic division", def: String.raw`A short form of the division by $x-a$ that writes only the coefficients.`, at: "A1.10.5", card: "polynomial-division" },
     { term: "System of equations", def: String.raw`Two or more equations that must be true at the same time.`, at: "A1.2.3" },
     { term: "Telescoping", def: String.raw`A sum in which neighboring terms cancel, so that only the first and the last parts are left. Products can telescope, too.`, at: ["A1.4.3", "A1.7.1", "A1.9.3"], card: "telescoping" },
@@ -306,7 +306,7 @@ Ten short problems without any algebra. Work without a calculator. If two or mor
     { term: "block, hidden", at: ["A1.10.3"] },
     { term: "bound", at: ["A1.2.5", "A1.8.4", "A1.8.6"] },
     { term: "breakpoint", find: String.raw`breakpoints?` },
-    { term: "cancelling in fractions", at: ["A1.1.5", "A1.7.1", "A1.7.4"] },
+    { term: "canceling in fractions", at: ["A1.1.5", "A1.7.1", "A1.7.4"] },
     { term: "clearing denominators", find: String.raw`thm-clear|clear the denominators` },
     { term: "clock hands", find: String.raw`hour hand|minute hand|hands of a clock` },
     { term: "coefficient", at: ["A1.1.2", "A1.10.1"] },

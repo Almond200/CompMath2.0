@@ -6,7 +6,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["number-theory-1/N1.9"] = {
   title: "Integrated Integer Problem Solving",
   opening: {
-    body: String.raw`On an old locker there's a note: "The code has four digits. The first two are equal, and the last two are equal. And the code is a perfect square." What's the code?
+    body: String.raw`On an old locker there is a note: "The code has four digits. The first two are equal, and the last two are equal. And the code is a perfect square." What is the code?
 
 There are $90$ codes of the form $aabb$, and $68$ perfect squares with four digits. We could go through one of the lists. But the three facts in the note are about different things, and each of them tells us something.
 
@@ -16,7 +16,7 @@ There are $90$ codes of the form $aabb$, and $68$ perfect squares with four digi
 
 {{fig:codes}}
 
-Only $7744$ is left, the marked cell with $a=7$ in {{ref:fig:codes}}. But all of our steps only excluded codes. So we have to look once more: $7744=88^2$. Now we're sure.
+Only $7744$ is left, the marked cell with $a=7$ in {{ref:fig:codes}}. But all of our steps only excluded codes. So we have to look once more: $7744=88^2$. Now we are sure.
 
 In this chapter there is no new method. You decide yourself what a condition is about, which tool comes first, and when the answer is really proved.
 
@@ -80,7 +80,7 @@ Many problems have two of these words. Then it helps to begin with the condition
 {{item:a-13l}}`
     },
     "N1.9.2": {
-      body: String.raw`A step like "a square is $0$ or $1$ modulo $4$" excludes numbers. It doesn't prove that a number is a square. We have to keep these two directions apart.
+      body: String.raw`A step like "a square is $0$ or $1$ modulo $4$" excludes numbers. It does not prove that a number is a square. We have to keep these two directions apart.
 
 :::definition def-necessary | Two directions | definition of necessary and sufficient
 Let $A$ and $B$ be conditions on a number. $B$ is __necessary__ for $A$ if every number with $A$ also has $B$. $B$ is __sufficient__ for $A$ if every number with $B$ also has $A$. If both hold, the numbers with $A$ are exactly the numbers with $B$.
@@ -125,11 +125,11 @@ When we solve a problem, we collect necessary conditions until only a few candid
 
 {{fig:dial}}
 
-We could follow the path in {{ref:fig:dial}}: $2\to10\to6\to2$. After three presses it is back at the start. So it's at $6$ after $2,5,8,\dots,20$ presses, and these are seven. We could also calculate: $2+8k\equiv6\pmod{12}$ gives $8k\equiv4$, then $2k\equiv1\pmod3$ and $k\equiv2\pmod3$. Both ways show why there are several answers already among the first twelve presses: $\gcd(8,12)=4$, so the path repeats before all $12$ numbers are visited.
+We could follow the path in {{ref:fig:dial}}: $2\to10\to6\to2$. After three presses it is back at the start. So it is at $6$ after $2,5,8,\dots,20$ presses, and these are seven. We could also calculate: $2+8k\equiv6\pmod{12}$ gives $8k\equiv4$, then $2k\equiv1\pmod3$ and $k\equiv2\pmod3$. Both ways show why there are several answers already among the first twelve presses: $\gcd(8,12)=4$, so the path repeats before all $12$ numbers are visited.
 
 And if the target is $7$? The counter always stands at an even number. So it never happens.
 
-When a problem has more than one condition, we often split it into cases. The cases must satisfy two rules. They cover everything, so that no solution is lost. And they don't overlap, so that nothing is counted twice.
+When a problem has more than one condition, we often split it into cases. The cases must satisfy two rules. They cover everything, so that no solution is lost. And they do not overlap, so that nothing is counted twice.
 
 :::recall
 Good cases come from something that has only a few values: the last digit, the remainder modulo $3$, the smallest prime factor, or the number of digits.
@@ -168,9 +168,9 @@ Good cases come from something that has only a few values: the last digit, the r
 {{item:c-21p}}`
     },
     "N1.9.4": {
-      body: String.raw`We've solved a problem with special numbers. What happens for other numbers? Often the solution already contains the general theorem.
+      body: String.raw`We have solved a problem with special numbers. What happens for other numbers? Often the solution already contains the general theorem.
 
-In how many ways is $15$ a sum of consecutive positive integers? We find $7+8$, $4+5+6$ and $1+2+3+4+5$. With $16$ we find nothing. Why? Let's take $k$ consecutive integers beginning with $a$. Two copies of the stairs make a rectangle:
+In how many ways is $15$ a sum of consecutive positive integers? We find $7+8$, $4+5+6$ and $1+2+3+4+5$. With $16$ we find nothing. Why? Let us take $k$ consecutive integers beginning with $a$. Two copies of the stairs make a rectangle:
 
 {{fig:stairs}}
 
@@ -227,7 +227,7 @@ __First way: remainders first.__ We write down the multiples of $4$ from $12$ to
 
 __Second way: digits first.__ $10a+b-(10b+a)=9(a-b)=18$, so $a=b+2$. The number is $11b+20$ with $0\le b\le7$. Now the remainder: $11b+20\equiv3b\pmod4$, so $b=0$ or $b=4$. This gives $20$ and $64$.
 
-Both ways are complete. The first tests a finite list, the second has a family with one parameter. The second also shows what happens if we change the numbers. A difference of $20$ is impossible, since $9$ doesn't divide it. And if we ask for a multiple of $11$, then $11$ divides $11b+20$, so it divides $20$. So no such number exists.
+Both ways are complete. The first tests a finite list, the second has a family with one parameter. The second also shows what happens if we change the numbers. A difference of $20$ is impossible, since $9$ does not divide it. And if we ask for a multiple of $11$, then $11$ divides $11b+20$, so it divides $20$. So no such number exists.
 
 The same is true for divisors. "What is the smallest number that is a multiple of $20$ and has exactly $15$ divisors?" A list would be long. But $15=5\cdot3$ allows only the forms $p^{14}$ and $p^4q^2$. With the factors $2$ and $5$ we get $2^4\cdot5^2=400$ and $2^2\cdot5^4=2500$. So it is $400$.
 
@@ -271,14 +271,14 @@ The same is true for divisors. "What is the smallest number that is a multiple o
 - Necessary conditions reduce the candidates. Only a check in the original problem proves that a candidate works.
 - Cases must cover everything and must not overlap.
 - The number of ways to write $N$ as a sum of two or more consecutive positive integers is the number of odd divisors of $N$ greater than $1$.
-- $2(n-1)!$ is a multiple of $n+1$ exactly when $n+1$ isn't an odd prime.
+- $2(n-1)!$ is a multiple of $n+1$ exactly when $n+1$ is not an odd prime.
 - A number that is a square and a cube is a sixth power.
 
 ### Signals to look for
 
 - $aabb$, $abab$, $abba$ and sums with the reversed number: a fixed factor like $11$, $101$ or $9$.
 - A number close to a power of $10$: a difference of powers.
-- A process that is repeated many times: look for something that doesn't change, such as the parity.
+- A process that is repeated many times: look for something that does not change, such as the parity.
 - "Smallest number with exactly … divisors": exponents first, then primes.
 - Two kinds of objects are counted together: subtract those that belong to both.
 
@@ -292,15 +292,15 @@ The same is true for divisors. "What is the smallest number that is a multiple o
 
 ### Where this goes next
 
-Here Number Theory I ends. In Number Theory II the ideas come back with more power. Linear congruences get an exact calculus with inverses (N2.1), powers get theorems that give the period without a list (N2.2), and several congruences are combined in one step. Everything there uses the tools you've practiced here: the gcd, prime exponents, remainders and complete lists.`
+Here Number Theory I ends. In Number Theory II the ideas come back with more power. Linear congruences get an exact calculus with inverses (N2.1), powers get theorems that give the period without a list (N2.2), and several congruences are combined in one step. Everything there uses the tools you have practiced here: the gcd, prime exponents, remainders and complete lists.`
   },
   items: {
     "c-open": {
       kind: "checkpoint",
-      q: String.raw`On another locker the code has the form $abab$ with $a\ne0$, and again it's supposed to be a perfect square. What can you say?`,
+      q: String.raw`On another locker the code has the form $abab$ with $a\ne0$, and again it is supposed to be a perfect square. What can you say?`,
       choices: [String.raw`There is exactly one such code`, String.raw`There are several such codes`, String.raw`There is no such code`, String.raw`The code must be a multiple of $11$`],
       answer: "C",
-      solution: String.raw`$abab=101\cdot(10a+b)$, and $101$ is prime. A square that is a multiple of $101$ is a multiple of $101^2$, so $101$ would divide the two-digit number $10a+b$. That's impossible. The factor $11$ belongs to the form $aabb$ and not to $abab$.`
+      solution: String.raw`$abab=101\cdot(10a+b)$, and $101$ is prime. A square that is a multiple of $101$ is a multiple of $101^2$, so $101$ would divide the two-digit number $10a+b$. That is impossible. The factor $11$ belongs to the form $aabb$ and not to $abab$.`
     },
     "ex-14s": {
       kind: "example", slug: "2014-smt-general-19",
@@ -319,7 +319,7 @@ So $s+f=16+601=617$.`
     "ex-22h": {
       kind: "example", slug: "2022-hmmt-november-theme-3",
       title: "Parity decides what happens",
-      solution: String.raw`If a number is even, she subtracts $2$, and it stays even. If it's odd, its smallest prime divisor is odd, and after one step the number is even. So after the first second only twos are subtracted. After $2022$ seconds the number is even and prime, so it is $2$.
+      solution: String.raw`If a number is even, she subtracts $2$, and it stays even. If it is odd, its smallest prime divisor is odd, and after one step the number is even. So after the first second only twos are subtracted. After $2022$ seconds the number is even and prime, so it is $2$.
 
 - The first number $n$ is even: $n-2022\cdot2=2$, so $n=4046$.
 - $n$ is odd with the smallest prime divisor $p$: $n-p-2021\cdot2=2$, so $n=p+4044$. Since $p$ divides $n$, it divides $4044=2^2\cdot3\cdot337$. For $p=3$ we get $4047=3\cdot19\cdot71$, and $3$ really is the smallest prime divisor. For $p=337$ we get $4381=13\cdot337$, and here $13$ is smaller. So this fails.
@@ -328,7 +328,7 @@ The sum is $4046+4047=8093$.`
     },
     "c-first": {
       kind: "checkpoint",
-      q: String.raw`A number has three digits, and all of them are equal. It's also the sum $1+2+\cdots+n$ for some $n$. Which first step helps the most?`,
+      q: String.raw`A number has three digits, and all of them are equal. It is also the sum $1+2+\cdots+n$ for some $n$. Which first step helps the most?`,
       choices: [String.raw`Write the number as $111d=3\cdot37\cdot d$, so $37$ divides $n(n+1)$`, String.raw`Test all $n$ from $1$ to $999$`, String.raw`The number is odd, so $n$ is odd`, String.raw`The digit sum is $3d$, so $n$ is a multiple of $3$`],
       answer: "A",
       solution: String.raw`The factor $37$ is large. Since $n\le44$, only $n=36$ and $n=37$ remain, and $36\cdot37\div2=666$ fits. The second choice would work but takes long. The third is false, because $d$ can be even. In the fourth, $3$ divides the product $n(n+1)$, but this can come from $n+1$, too.`
@@ -364,11 +364,11 @@ The sum is $4046+4047=8093$.`
     "a-13f": {
       kind: "practice", slug: "2013-fermat-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which primes must be missing completely? Then compare the exponents of $2$.`],
-      solution: String.raw`The product of all nine numbers is $9!=2^7\cdot3^4\cdot5\cdot7$. $5$ and $7$ occur only once, so they aren't chosen. One more number $k$ is left out, and $\frac{2^7\cdot3^4}k$ must be a square. So $k$ is an odd power of $2$ times a square: $k=2$ or $k=8$. The squares are $2^6\cdot3^4=72^2$ and $2^4\cdot3^4=36^2$. So $m+n=108$, choice (A).`
+      solution: String.raw`The product of all nine numbers is $9!=2^7\cdot3^4\cdot5\cdot7$. $5$ and $7$ occur only once, so they are not chosen. One more number $k$ is left out, and $\frac{2^7\cdot3^4}k$ must be a square. So $k$ is an odd power of $2$ times a square: $k=2$ or $k=8$. The squares are $2^6\cdot3^4=72^2$ and $2^4\cdot3^4=36^2$. So $m+n=108$, choice (A).`
     },
     "a-17p": {
       kind: "practice", slug: "2017-pumac-division-b-number-theory-1", answer: "1074", prompt: "Enter a number.",
-      solution: String.raw`For $n\le9$ it's the number $n$ itself, with the sum $45$. For $n=10,\dots,18$ we take a $9$ at the end and the rest in front: $19,29,\dots,99$ with the sum $9\cdot59=531$. For $19$ and $20$ we need two nines: $199$ and $299$. The total is $45+531+498=1074$.`
+      solution: String.raw`For $n\le9$ it is the number $n$ itself, with the sum $45$. For $n=10,\dots,18$ we take a $9$ at the end and the rest in front: $19,29,\dots,99$ with the sum $9\cdot59=531$. For $19$ and $20$ we need two nines: $199$ and $299$. The total is $45+531+498=1074$.`
     },
     "a-19h": {
       kind: "practice", slug: "2019-hmmt-november-theme-5", answer: "17", prompt: "Enter a number.",
@@ -378,12 +378,12 @@ So one factor $7$ disappears in four steps. For four of them we need $16$ steps,
     },
     "a-24l": {
       kind: "practice", slug: "2024-lehigh-math-contest-17", answer: "12", prompt: "Enter a number.",
-      solution: String.raw`Taking $\frac12$ removes a factor $2$. Taking $\frac13$ replaces a factor $3$ by a factor $2$. So from $2^a3^b$ (times other factors that don't help) at most $a+2b$ people can take candy: each $3$ is used twice. We want $a+2b$ large with $2^a3^b<1000$. A $3$ counts for two and is smaller than $2^2$. $3^6=729$ gives $12$. For $13$ we'd need for example $2\cdot3^6=1458$, and every other choice is larger. So the answer is $12$.`
+      solution: String.raw`Taking $\frac12$ removes a factor $2$. Taking $\frac13$ replaces a factor $3$ by a factor $2$. So from $2^a3^b$ (times other factors that do not help) at most $a+2b$ people can take candy: each $3$ is used twice. We want $a+2b$ large with $2^a3^b<1000$. A $3$ counts for two and is smaller than $2^2$. $3^6=729$ gives $12$. For $13$ we would need for example $2\cdot3^6=1458$, and every other choice is larger. So the answer is $12$.`
     },
     "a-17l": {
       kind: "practice", slug: "2017-lehigh-math-contest-20", answer: "77,78,79", prompt: "Enter an exact value.",
       hints: [String.raw`How many factors can there be if the last digit is $4$?`],
-      solution: String.raw`A product of five or more consecutive integers is a multiple of $10$. A product of two neighbors ends in $0$, $2$ or $6$. So there are three or four factors. Four: $24\cdot25\cdot26\cdot27$ ends in $0$, and so does $25\cdot26\cdot27\cdot28$. The first is $421200$ and the second is $491400$, so nothing lies between. Three: the middle one is near the cube root of $474000$, which is about $78$. $77\cdot78\cdot79=474474$ fits, and the neighbors $76\cdot77\cdot78=456456$ and $78\cdot79\cdot80=492960$ don't. So the integers are $77,78,79$.`
+      solution: String.raw`A product of five or more consecutive integers is a multiple of $10$. A product of two neighbors ends in $0$, $2$ or $6$. So there are three or four factors. Four: $24\cdot25\cdot26\cdot27$ ends in $0$, and so does $25\cdot26\cdot27\cdot28$. The first is $421200$ and the second is $491400$, so nothing lies between. Three: the middle one is near the cube root of $474000$, which is about $78$. $77\cdot78\cdot79=474474$ fits, and the neighbors $76\cdot77\cdot78=456456$ and $78\cdot79\cdot80=492960$ do not. So the integers are $77,78,79$.`
     },
     "a-17m": {
       kind: "practice", slug: "2017-lehigh-math-contest-37", answer: "180", prompt: "Enter a number.",
@@ -393,7 +393,7 @@ So one factor $7$ disappears in four steps. For four of them we need $16$ steps,
     "a-13l": {
       kind: "practice", slug: "2013-lehigh-math-contest-39", answer: "41", prompt: "Enter a number.",
       hints: [String.raw`Let the remaining square be $a^2$. How far is $n^2$ from $(10a)^2$?`],
-      solution: String.raw`Let $n^2=100a^2+r$ with $0\le r\le99$. Then $n\ge10a$, and since $n$ isn't a multiple of $10$, $n\ge10a+1$. So $r\ge20a+1$. This must be at most $99$, so $a\le4$. For $a=4$ we have $41^2=1681$, which works, and $42^2=1764$ doesn't. So $n=41$.`
+      solution: String.raw`Let $n^2=100a^2+r$ with $0\le r\le99$. Then $n\ge10a$, and since $n$ is not a multiple of $10$, $n\ge10a+1$. So $r\ge20a+1$. This must be at most $99$, so $a\le4$. For $a=4$ we have $41^2=1681$, which works, and $42^2=1764$ does not. So $n=41$.`
     },
     "ex-02c": {
       kind: "example", slug: "2002-cayley-contest-25",
@@ -412,9 +412,9 @@ The left side is a multiple of $10$. So $n^2+6n$ ends in $5$, and $n$ is odd. Fo
     "c-dir": {
       kind: "checkpoint",
       q: String.raw`An integer $n$ satisfies $n^2\equiv1\pmod8$. Which statement is correct?`,
-      choices: [String.raw`$n\equiv1\pmod8$ is necessary for this`, String.raw`$n\equiv1\pmod8$ is sufficient, but not necessary`, String.raw`$n$ odd is necessary, but not sufficient`, String.raw`$n\equiv3\pmod8$ can't happen`],
+      choices: [String.raw`$n\equiv1\pmod8$ is necessary for this`, String.raw`$n\equiv1\pmod8$ is sufficient, but not necessary`, String.raw`$n$ odd is necessary, but not sufficient`, String.raw`$n\equiv3\pmod8$ cannot happen`],
       answer: "B",
-      solution: String.raw`If $n\equiv1$, then $n^2\equiv1$, so it's sufficient. But $3^2=9\equiv1$, too, so it isn't necessary. "Odd" is both necessary and sufficient, because every odd square leaves $1$ on division by $8$.`
+      solution: String.raw`If $n\equiv1$, then $n^2\equiv1$, so it is sufficient. But $3^2=9\equiv1$, too, so it is not necessary. "Odd" is both necessary and sufficient, because every odd square leaves $1$ on division by $8$.`
     },
     "b-15c": {
       kind: "practice", slug: "2015-cayley-contest-21", answer: "D", prompt: "Enter the letter of your choice.",
@@ -430,7 +430,7 @@ The left side is a multiple of $10$. So $n^2+6n$ ends in $5$, and $n$ is odd. Fo
     },
     "b-13d": {
       kind: "practice", slug: "2013-duke-math-meet-individual-1", answer: "9", prompt: "Enter a number.",
-      solution: String.raw`$r>2$ is odd, so $p^q$ is even and $p=2$. If $q$ is odd, then $2^q+1\equiv-1+1=0\pmod3$, and it's larger than $3$, so it isn't prime. So $q=2$ and $r=5$. This works. The sum is $9$.`
+      solution: String.raw`$r>2$ is odd, so $p^q$ is even and $p=2$. If $q$ is odd, then $2^q+1\equiv-1+1=0\pmod3$, and it is larger than $3$, so it is not prime. So $q=2$ and $r=5$. This works. The sum is $9$.`
     },
     "b-11u": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-28", answer: "B", prompt: "Enter the letter of your choice.",
@@ -441,16 +441,16 @@ This is a square, so $11$ divides $(a-b)(a+b)$. Since $a-b<11$, we have $a+b=11$
     "b-11p": {
       kind: "practice", slug: "2011-pumac-division-b-algebra-3", answer: "2", prompt: "Enter a number.",
       hints: [String.raw`Find an integer root first.`],
-      solution: String.raw`$f(1)=0$, so $f(x)=(x-1)(x^2-6x+10)$. The second factor is $(x-3)^2+1\ge1$. For a prime value one factor must be $1$ (the first can't be negative). $x-1=1$ gives $f(2)=2$. $(x-3)^2+1=1$ gives $x=3$ and $f(3)=2$. So $2$ is the only prime value, and the sum is $2$.`
+      solution: String.raw`$f(1)=0$, so $f(x)=(x-1)(x^2-6x+10)$. The second factor is $(x-3)^2+1\ge1$. For a prime value one factor must be $1$ (the first cannot be negative). $x-1=1$ gives $f(2)=2$. $(x-3)^2+1=1$ gives $x=3$ and $f(3)=2$. So $2$ is the only prime value, and the sum is $2$.`
     },
     "b-07l": {
       kind: "practice", slug: "2007-lehigh-math-contest-30", answer: "111888", prompt: "Enter a number.",
-      solution: String.raw`Since $1000\equiv1\pmod{999}$, the sum of the blocks of three digits is a multiple of $999$. With one block we have only $999$ itself. With two blocks $A$ and $B$ we have $A+B=999$ (the sum $1998$ would need two times $999$). So there's no carry, and the digits in the same place add up to $9$. No digit is $9$, so none is $0$. The smallest $A$ is $111$, and $B=888$. The number is $111888=999\cdot112$.`
+      solution: String.raw`Since $1000\equiv1\pmod{999}$, the sum of the blocks of three digits is a multiple of $999$. With one block we have only $999$ itself. With two blocks $A$ and $B$ we have $A+B=999$ (the sum $1998$ would need two times $999$). So there is no carry, and the digits in the same place add up to $9$. No digit is $9$, so none is $0$. The smallest $A$ is $111$, and $B=888$. The number is $111888=999\cdot112$.`
     },
     "b-22l": {
       kind: "practice", slug: "2022-lehigh-math-contest-18", answer: "228888", prompt: "Enter a number.",
       hints: [String.raw`Look at the sum of the blocks of two digits. Which multiples of $99$ can it be?`],
-      solution: String.raw`Modulo $99$ the number is congruent to the sum of its blocks of two digits, since $100\equiv1$. All digits are even, so the sum of the blocks is even. So it's at least $198$. Each block is at most $88$. So we need at least three blocks, and the first one is at least $198-2\cdot88=22$. The number $228888$ has only even digits, and $22+88+88=198$. So it is the smallest.`
+      solution: String.raw`Modulo $99$ the number is congruent to the sum of its blocks of two digits, since $100\equiv1$. All digits are even, so the sum of the blocks is even. So it is at least $198$. Each block is at most $88$. So we need at least three blocks, and the first one is at least $198-2\cdot88=22$. The number $228888$ has only even digits, and $22+88+88=198$. So it is the smallest.`
     },
     "b-91a": {
       kind: "practice", slug: "1991-ahsme-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -458,26 +458,26 @@ This is a square, so $11$ divides $(a-b)(a+b)$. Since $a-b<11$, we have $a+b=11$
     },
     "b-23p": {
       kind: "practice", slug: "2023-pumac-division-a-number-theory-2", answer: "447", prompt: "Enter a number.",
-      hints: [String.raw`Write both sums with a number in the middle. Which products appear?`, String.raw`One of the candidates doesn't come from four positive integers.`],
+      hints: [String.raw`Write both sums with a number in the middle. Which products appear?`, String.raw`One of the candidates does not come from four positive integers.`],
       solution: String.raw`With the middle number $m$ we have $G=(m-1)^2+m^2+(m+1)^2=3m^2+2$. For the four numbers $n-1,n,n+1,n+2$ we have $E=4n^2+4n+6=(2n+1)^2+5$. So $3G-E=2025$ becomes
 $$(3m)^2-(2n+1)^2=2024=2^3\cdot11\cdot23.$$
 The two factors $3m-(2n+1)$ and $3m+(2n+1)$ have the same parity, so both are even: $2\cdot1012$, $4\cdot506$, $22\cdot92$ or $44\cdot46$. Half of the sum is $3m=507,255,57,45$. These are all multiples of $3$, with $m=169,85,19,15$. Half of the difference is $2n+1=505,251,35,1$.
 
-Now we check the candidates. The last one has $n=0$, and the four numbers would begin with $-1$. So it's excluded. The others have $n\ge2$. So
+Now we check the candidates. The last one has $n=0$, and the four numbers would begin with $-1$. So it is excluded. The others have $n\ge2$. So
 $$\begin{aligned}S&=3(169^2+85^2+19^2)+6\\&=3\cdot36147+6=108447.\end{aligned}$$
 The remainder is $447$.`
     },
     "pf-converse": {
       kind: "practice", proof: true,
       problem: String.raw`Someone says: "If $n^2$ is a multiple of $12$, then $n$ is a multiple of $12$." Give a counterexample. Then find the exact condition on $n$, and prove both directions.`,
-      solution: String.raw`$n=6$ is a counterexample: $36$ is a multiple of $12$, but $6$ isn't.
+      solution: String.raw`$n=6$ is a counterexample: $36$ is a multiple of $12$, but $6$ is not.
 
 The exact condition is that $n$ is a multiple of $6$. Necessary: if $12$ divides $n^2$, then $2$ and $3$ divide $n^2$. They are prime, so they divide $n$, and so does $6$. Sufficient: if $n=6k$, then $n^2=36k^2$ is a multiple of $12$.`
     },
     "ex-23p": {
       kind: "example", slug: "2023-pumac-division-b-number-theory-2",
       title: "One condition contains the other",
-      solution: String.raw`The palindrome is $1001a+110b=11(91a+10b)$. It should be a multiple of $11b$, so $b$ divides $91a+10b$, and this means $b\mid91a$. Then it's a multiple of $b$, too, so the first condition gives nothing new. The digit $b$ isn't $0$. We go through its values and count the digits $a$ from $1$ to $9$:
+      solution: String.raw`The palindrome is $1001a+110b=11(91a+10b)$. It should be a multiple of $11b$, so $b$ divides $91a+10b$, and this means $b\mid91a$. Then it is a multiple of $b$, too, so the first condition gives nothing new. The digit $b$ is not $0$. We go through its values and count the digits $a$ from $1$ to $9$:
 
 - $b=1$ and $b=7$: all $9$, since $7$ divides $91$.
 - $b=2,3,4,5,6,8,9$: here $\gcd(b,91)=1$, so $b\mid a$. These are $4,3,2,1,1,1,1$ digits.
@@ -494,14 +494,14 @@ The sum is $18+13=31$.`
 - three digits: $1+2+4$,
 - four digits: $1+2+3+4=10$.
 
-The empty set has the sum $0$ and doesn't work. So there are $6$, choice (C): $15,45,135,345,1245,12345$.`
+The empty set has the sum $0$ and does not work. So there are $6$, choice (C): $15,45,135,345,1245,12345$.`
     },
     "c-dial": {
       kind: "checkpoint",
       q: String.raw`On the same dial with $12$ numbers a counter starts at $3$, and each press moves it $9$ places. Which numbers can it reach?`,
       choices: [String.raw`All numbers`, String.raw`Only the odd numbers`, String.raw`Only $3$ and $0$`, String.raw`$0$, $3$, $6$ and $9$`],
       answer: "D",
-      solution: String.raw`$3+9k$ is always a multiple of $3$, so nothing else is possible. And all four are reached: $3,0,9,6,3$. The parity isn't constant here, because $9$ is odd. If we stop after one press, we see only $3$ and $0$.`
+      solution: String.raw`$3+9k$ is always a multiple of $3$, so nothing else is possible. And all four are reached: $3,0,9,6,3$. The parity is not constant here, because $9$ is odd. If we stop after one press, we see only $3$ and $0$.`
     },
     "c-o1": {
       kind: "practice", answer: "6", prompt: "Enter a number.",
@@ -513,7 +513,7 @@ The empty set has the sum $0$ and doesn't work. So there are $6$, choice (C): $1
       hints: [String.raw`Which digit connects the square and the cube? Make a case for each of its values.`],
       solution: String.raw`The first three digits are a square from $10^2$ to $31^2$, and the last four are a cube from $10^3$ to $21^3$. The only connection is the last digit $u$, which must be the same for both. We count for each $u$ the squares and the cubes:
 $$\begin{array}{c|cccccc}u&0&1&4&5&6&9\\\hline\text{squares}&3&5&4&2&4&4\\\text{cubes}&2&2&1&1&1&1\end{array}$$
-Other last digits don't occur for squares. So there are $3\cdot2+5\cdot2+4+2+4+4=30$ numbers.`
+Other last digits do not occur for squares. So there are $3\cdot2+5\cdot2+4+2+4+4=30$ numbers.`
     },
     "c-25c": {
       kind: "practice", slug: "2025-cayley-contest-22", answer: "11", prompt: "Enter a number.",
@@ -521,23 +521,23 @@ Other last digits don't occur for squares. So there are $3\cdot2+5\cdot2+4+2+4+4
     },
     "c-26l": {
       kind: "practice", slug: "2026-lehigh-math-contest-3", answer: "8", prompt: "Enter a number.",
-      solution: String.raw`$C=A+B$, $D=A+2B$ and $E=2A+3B$. Only $E\le9$ matters, because $E$ is the largest digit. For $B=0$ we get $A\le4$, for $B=1$ we get $A\le3$, for $B=2$ we get $A=1$. For $B=3$ there's no $A\ge1$. So there are $4+3+1=8$ numbers.`
+      solution: String.raw`$C=A+B$, $D=A+2B$ and $E=2A+3B$. Only $E\le9$ matters, because $E$ is the largest digit. For $B=0$ we get $A\le4$, for $B=1$ we get $A\le3$, for $B=2$ we get $A=1$. For $B=3$ there is no $A\ge1$. So there are $4+3+1=8$ numbers.`
     },
     "c-97a": {
       kind: "practice", slug: "1997-ajhsme-23", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`No digit is $0$, because the digits increase. We want as many digits as possible. Five different digits have the sum of squares at least $1+4+9+16+25=55$. So there are at most four. With four digits, the first three give at least $1+4+9=14$, so the last digit satisfies $d^2\le36$. With $d=6$ the others must give exactly $14$, so they are $1,2,3$. The last digit can't be $4$, because $1+4+9+16=30$. With $d=5$ the others give $25$, but no three of $1,2,3,4$ do ($14,21,26,29$). So $1236$ is the only one, and the product is $36$, choice (C).`
+      solution: String.raw`No digit is $0$, because the digits increase. We want as many digits as possible. Five different digits have the sum of squares at least $1+4+9+16+25=55$. So there are at most four. With four digits, the first three give at least $1+4+9=14$, so the last digit satisfies $d^2\le36$. With $d=6$ the others must give exactly $14$, so they are $1,2,3$. The last digit cannot be $4$, because $1+4+9+16=30$. With $d=5$ the others give $25$, but no three of $1,2,3,4$ do ($14,21,26,29$). So $1236$ is the only one, and the product is $36$, choice (C).`
     },
     "c-13a": {
       kind: "practice", slug: "2013-arml-individual-1", answer: "10112369", prompt: "Enter a number.",
       hints: [String.raw`How small can the eighth digit be, and how small a ninth?`, String.raw`With the length fixed, make the digits as large as possible from the left. After each choice, compute how small the last digit can still be.`],
       solution: String.raw`The first two digits are at least $1$ and $0$. Then the next ones are at least $1,1,2,3,5,8,13$. So a ninth digit is impossible, and the greatest number has eight digits, if there is room for a larger start:
 
-- The first digit is $1$: after $2,0$ we'd need at least $2,2,4,6,10$.
-- The second is $0$: after $1,1$ we'd need at least $2,3,5,8,13$.
-- The third is $1$: after $1,0,2$ we'd need at least $2,4,6,10$.
-- The fourth is $1$: after $1,0,1,2$ we'd need at least $3,5,8,13$.
-- The fifth is $2$: after $1,0,1,1,3$ we'd need at least $4,7,11$.
-- The sixth is $3$: after $1,0,1,1,2,4$ we'd need at least $6,10$.
+- The first digit is $1$: after $2,0$ we would need at least $2,2,4,6,10$.
+- The second is $0$: after $1,1$ we would need at least $2,3,5,8,13$.
+- The third is $1$: after $1,0,2$ we would need at least $2,4,6,10$.
+- The fourth is $1$: after $1,0,1,2$ we would need at least $3,5,8,13$.
+- The fifth is $2$: after $1,0,1,1,3$ we would need at least $4,7,11$.
+- The sixth is $3$: after $1,0,1,1,2,4$ we would need at least $6,10$.
 - The seventh can be at most $9-3=6$. Then the eighth is $9$.
 
 So the number is $10112369$.`
@@ -572,13 +572,13 @@ So the answer is $79$.`
     "c-16u": {
       kind: "practice", slug: "2016-umd-hsmc-part-i-21", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What must be true for the digit sum of a balanced number? How does the digit sum change from $a$ to $a+1$?`],
-      solution: String.raw`The digit sum of a balanced number is even. If $a$ doesn't end in $9$, the digit sum grows by $1$ and can't stay even. If $a$ ends in $99$, but not in $999$, it changes by $1-18$, and this is odd, too. So with at most three digits $a=\overline{xy9}$ with $y\le8$, or $a$ has two digits. Balanced numbers with two digits are $11,22,\dots,99$, and no two of them are neighbors ($100$ isn't balanced either).
+      solution: String.raw`The digit sum of a balanced number is even. If $a$ does not end in $9$, the digit sum grows by $1$ and cannot stay even. If $a$ ends in $99$, but not in $999$, it changes by $1-18$, and this is odd, too. So with at most three digits $a=\overline{xy9}$ with $y\le8$, or $a$ has two digits. Balanced numbers with two digits are $11,22,\dots,99$, and no two of them are neighbors ($100$ is not balanced either).
 
 So let $a=\overline{xy9}$. One group contains the $9$. If it contains another digit, then the third digit alone is at least $9$, so it is $9$, and the other is $0$. In all cases $x+y=9$. Then $a+1$ has the digits $x,\ y+1,\ 0$ and is balanced exactly for $x=y+1$. So $y=4$, $x=5$: $549$ and $550$. So $a=549$, choice (E).`
     },
     "c-21p": {
       kind: "practice", slug: "2021-pumac-division-a-number-theory-2", answer: "576", prompt: "Enter a number.",
-      solution: String.raw`All digits must be prime: $2,3,5,7$. Two digits side by side must form a prime. An even digit or a $5$ at the end is excluded, so the second digit is $3$ or $7$: $23,37,53,73$ ($27,33,57,77$ aren't prime). Three digits consist of two such pairs: $237$, $373$, $537$ and $737$. $237$ and $537$ are multiples of $3$, and $737=11\cdot67$. $373$ is prime. Four digits would need $373$ twice in a row, shifted by one place, and this doesn't fit. So the sum is
+      solution: String.raw`All digits must be prime: $2,3,5,7$. Two digits side by side must form a prime. An even digit or a $5$ at the end is excluded, so the second digit is $3$ or $7$: $23,37,53,73$ ($27,33,57,77$ are not prime). Three digits consist of two such pairs: $237$, $373$, $537$ and $737$. $237$ and $537$ are multiples of $3$, and $737=11\cdot67$. $373$ is prime. Four digits would need $373$ twice in a row, shifted by one place, and this does not fit. So the sum is
 $$\begin{aligned}&2+3+5+7\\&+23+37+53+73+373=576.\end{aligned}$$`
     },
     "ex-73a": {
@@ -593,14 +593,14 @@ $$\begin{aligned}&2+3+5+7\\&+23+37+53+73+373=576.\end{aligned}$$`
 $$\frac{n!}{n(n+1)/2}=\frac{2(n-1)!}{n+1}.$$
 For which $n$ is this an integer? If $n+1$ is an odd prime, it divides neither $2$ nor any factor of $(n-1)!$. So the answer is no. This happens for $n=28$ with $n+1=29$.
 
-If $n+1$ isn't prime, then $n+1=rs$ with $2\le r\le s$. Both factors are smaller than $n$. If they are different, both occur in $(n-1)!$. If $n+1=r^2$ with $r\ge3$, then $r$ and $2r$ both occur, because $2r\le r^2-2$ holds for $r\ge3$. For $n+1=4$ we get $\frac{2\cdot2!}4=1$. So the answer is yes. The other choices belong to $8,15,22,36$, and none of them is prime. So $28$ isn't possible, choice (D).`
+If $n+1$ is not prime, then $n+1=rs$ with $2\le r\le s$. Both factors are smaller than $n$. If they are different, both occur in $(n-1)!$. If $n+1=r^2$ with $r\ge3$, then $r$ and $2r$ both occur, because $2r\le r^2-2$ holds for $r\ge3$. For $n+1=4$ we get $\frac{2\cdot2!}4=1$. So the answer is yes. The other choices belong to $8,15,22,36$, and none of them is prime. So $28$ is not possible, choice (D).`
     },
     "c-gen": {
       kind: "checkpoint",
       q: String.raw`For which of these numbers is there exactly one way to write it as a sum of two or more consecutive positive integers?`,
       choices: [String.raw`$32$`, String.raw`$28$`, String.raw`$45$`, String.raw`$9$`],
       answer: "B",
-      solution: String.raw`$28=2^2\cdot7$ has the single odd divisor $7$ greater than $1$, and $1+2+\cdots+7=28$. $32$ has none. $45$ has five, and $9$ has two: $4+5$ and $2+3+4$. So an odd prime factor isn't enough. It must be the only one, with the exponent $1$.`
+      solution: String.raw`$28=2^2\cdot7$ has the single odd divisor $7$ greater than $1$, and $1+2+\cdots+7=28$. $32$ has none. $45$ has five, and $9$ has two: $4+5$ and $2+3+4$. So an odd prime factor is not enough. It must be the only one, with the exponent $1$.`
     },
     "d-02c": {
       kind: "practice", slug: "2002-cayley-contest-22", answer: "E", prompt: "Enter the letter of your choice.",
@@ -628,7 +628,7 @@ If $n+1$ isn't prime, then $n+1=rs$ with $2\le r\le s$. Both factors are smaller
     },
     "d-09c": {
       kind: "practice", slug: "2009-columbus-state-tournament-16", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$1001\cdot M=1000M+M$. We add $M$ to a copy that is shifted by three places. The digits are $1$ or $2$, so there's no carry. Without carries the digit sum is the sum of both digit sums, $2222$, choice (E).`
+      solution: String.raw`$1001\cdot M=1000M+M$. We add $M$ to a copy that is shifted by three places. The digits are $1$ or $2$, so there is no carry. Without carries the digit sum is the sum of both digit sums, $2222$, choice (E).`
     },
     "d-11u": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-35", answer: "C", prompt: "Enter the letter of your choice.",
@@ -683,11 +683,11 @@ This gives $672+8=680$. (No number of the set occurs twice among these cubes.)`
     },
     "e-08f": {
       kind: "practice", slug: "2008-fermat-contest-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$c+f$ ends in $0$ and isn't $0$, so $c+f=10$. With the carry $b+e+1$ ends in $0$, so $b+e=9$. (The value $19$ is impossible for $b+e+1=20$.) In the same way $a+d+1=10$. The sum is $10+9+9=28$, choice (D).`
+      solution: String.raw`$c+f$ ends in $0$ and is not $0$, so $c+f=10$. With the carry $b+e+1$ ends in $0$, so $b+e=9$. (The value $19$ is impossible for $b+e+1=20$.) In the same way $a+d+1=10$. The sum is $10+9+9=28$, choice (D).`
     },
     "e-99c": {
       kind: "practice", slug: "1999-cayley-contest-19", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A two-digit number $n$ lies between a square $n\pm1$ and a prime. The squares from $9$ to $100$ are $9,16,25,36,49,64,81,100$. We need a prime at distance $2$ from the square, so the square is odd (or the prime would be $2$). $9$: $11$ is prime, so $10$. ($7$ gives $8$, which has only one digit.) $25$: $23$ is prime, so $24$, and $27$ isn't. $49$: $47$ is prime, so $48$, and $51$ isn't. $81$: $79$ and $83$ are prime, so $80$ and $82$. There are $5$ numbers, choice (E).`
+      solution: String.raw`A two-digit number $n$ lies between a square $n\pm1$ and a prime. The squares from $9$ to $100$ are $9,16,25,36,49,64,81,100$. We need a prime at distance $2$ from the square, so the square is odd (or the prime would be $2$). $9$: $11$ is prime, so $10$. ($7$ gives $8$, which has only one digit.) $25$: $23$ is prime, so $24$, and $27$ is not. $49$: $47$ is prime, so $48$, and $51$ is not. $81$: $79$ and $83$ are prime, so $80$ and $82$. There are $5$ numbers, choice (E).`
     },
     "e-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-5", answer: "D", prompt: "Enter the letter of your choice.",
@@ -698,7 +698,7 @@ This gives $672+8=680$. (No number of the set occurs twice among these cubes.)`
       hints: [String.raw`The answer is a little above $1000$. Count the perfect powers up to there, each of them once.`],
       solution: String.raw`Up to $1088=33^2-1$ there are $32$ squares. The cubes are $1^3,\dots,10^3$, and $1,64,729$ are squares, too. So we have $7$ new numbers. The fifth powers give the new numbers $32$ and $243$ ($4^5=1024$ is a square). The seventh powers give $128$. Even exponents give squares, multiples of $3$ give cubes, and $2^{11}$ is too large. Together these are $32+7+2+1=42$ perfect powers, with $1$ among them. The largest of them is $1024$.
 
-So among the numbers up to $1042$ there are exactly $1000$ that aren't perfect powers, and $1042$ is one of them. The sum of the squares of its digits is $1+0+16+4=21$, choice (E).`
+So among the numbers up to $1042$ there are exactly $1000$ that are not perfect powers, and $1042$ is one of them. The sum of the squares of its digits is $1+0+16+4=21$, choice (E).`
     },
     "e-19c": {
       kind: "practice", slug: "2019-calgary-junior-math-contest-9", answer: "26", prompt: "Enter a number.",
@@ -715,16 +715,16 @@ So among the numbers up to $1042$ there are exactly $1000$ that aren't perfect p
     },
     "e-19h": {
       kind: "practice", slug: "2019-hmmt-february-algebra-and-number-theory-1", answer: "21", prompt: "Enter a number.",
-      solution: String.raw`The numbers from $1$ to $9$ and the multiples of $11$ are palindromes. $10=9+1$, and $11=11+0$. The numbers from $12$ to $20$ are $11+1$ to $11+9$. For $21$ we'd need a palindrome from $\{0,\dots,9,11\}$ and a second one. $21-11=10$ isn't a palindrome, and two numbers up to $9$ have the sum at most $18$. So the smallest is $21$.`
+      solution: String.raw`The numbers from $1$ to $9$ and the multiples of $11$ are palindromes. $10=9+1$, and $11=11+0$. The numbers from $12$ to $20$ are $11+1$ to $11+9$. For $21$ we would need a palindrome from $\{0,\dots,9,11\}$ and a second one. $21-11=10$ is not a palindrome, and two numbers up to $9$ have the sum at most $18$. So the smallest is $21$.`
     },
     "e-24a": {
       kind: "practice", slug: "2024-amc-10a-19", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What is the product $ab$?`, String.raw`List the possible odd parts of $b$. For each of them there's a smallest suitable power of $2$.`],
+      hints: [String.raw`What is the product $ab$?`, String.raw`List the possible odd parts of $b$. For each of them there is a smallest suitable power of $2$.`],
       solution: String.raw`In a geometric sequence $ab=720^2=2^8\cdot3^4\cdot5^2$. So $b$ is a divisor of this number and greater than $720$. Every such divisor belongs to an $a<720$. We look at the odd part $m$ of $b$, a divisor of $3^4\cdot5^2$, and take the smallest $2^k\cdot m$ above $720$:
 $$\begin{array}{c|ccccc}m&1&3&5&9&15\\\hline b&1024&768&1280&1152&960\end{array}$$
 $$\begin{array}{c|ccccc}m&25&27&45&75&81\\\hline b&800&864&1440&1200&1296\end{array}$$
 $$\begin{array}{c|ccccc}m&135&225&405&675&2025\\\hline b&1080&900&810&1350&2025\end{array}$$
-The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, isn't even a divisor.) The digit sum is $7+6+8=21$, choice (E).`
+The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, is not even a divisor.) The digit sum is $7+6+8=21$, choice (E).`
     },
     "e-o2": {
       kind: "practice", answer: "21,42,63,84", prompt: "Enter all of them, separated by commas.",
@@ -770,7 +770,7 @@ The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, isn't even a diviso
     },
     "r-14s": {
       kind: "practice", slug: "2014-smt-general-5", answer: "113", prompt: "Enter a number.",
-      solution: String.raw`Every digit can stand at the end. So only $1,3,7,9$ are possible (a $2$ or $5$ at the end isn't prime). The smallest numbers are $111=3\cdot37$ and $113$. The permutations $113,131,311$ are all prime. So the answer is $113$.`
+      solution: String.raw`Every digit can stand at the end. So only $1,3,7,9$ are possible (a $2$ or $5$ at the end is not prime). The smallest numbers are $111=3\cdot37$ and $113$. The permutations $113,131,311$ are all prime. So the answer is $113$.`
     },
     "r-12c": {
       kind: "practice", slug: "2012-cayley-contest-20", answer: "E", prompt: "Enter the letter of your choice.",
@@ -778,11 +778,11 @@ The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, isn't even a diviso
     },
     "r-12d": {
       kind: "practice", slug: "2012-calgary-junior-math-contest-5", answer: "2120", prompt: "Enter a number.",
-      solution: String.raw`The year is a multiple of $4$. After $2012$ with the first digit $2$ the other digits have the sum $3$: $2021,2030,2102,2111,2120$. The first multiple of $4$ among them is $2120$, because $21,30,2,11$ aren't multiples of $4$.`
+      solution: String.raw`The year is a multiple of $4$. After $2012$ with the first digit $2$ the other digits have the sum $3$: $2021,2030,2102,2111,2120$. The first multiple of $4$ among them is $2120$, because $21,30,2,11$ are not multiples of $4$.`
     },
     "r-21p": {
       kind: "practice", slug: "2021-pumac-division-b-number-theory-2", answer: "42", prompt: "Enter a number.",
-      solution: String.raw`The smallest divisor is $1$, so $d_2+d_3=56$. $d_2$ is the smallest prime $p$ in $n$. If $d_3$ isn't prime, it has a divisor between $1$ and $d_3$, and this can only be $p$. So $d_3$ is either $p^2$ or another prime $q$.
+      solution: String.raw`The smallest divisor is $1$, so $d_2+d_3=56$. $d_2$ is the smallest prime $p$ in $n$. If $d_3$ is not prime, it has a divisor between $1$ and $d_3$, and this can only be $p$. So $d_3$ is either $p^2$ or another prime $q$.
 
 - $d_3=p^2$: $p(p+1)=56$, so $p=7$. For example, $n=343$ works.
 - $d_3=q$: $56=3+53=13+43=19+37$ are the only sums of two primes. With $n=pq$ all of them work.
@@ -803,33 +803,33 @@ The sum is $260$.`
     "r-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-8", answer: "10.5", prompt: "Enter an exact value.",
       hints: [String.raw`First find a number with a small ratio. Then show that no number has a smaller one.`],
-      solution: String.raw`Let $N=100a+10b+c$. The ratio is small if the first digit is small and the last digit is large. $189\div18=10.5$ is a good candidate. Now we prove that it's the smallest. We need
+      solution: String.raw`Let $N=100a+10b+c$. The ratio is small if the first digit is small and the last digit is large. $189\div18=10.5$ is a good candidate. Now we prove that it is the smallest. We need
 $$100a+10b+c\ge10.5\,(a+b+c),$$
 and this means $89.5a\ge0.5b+9.5c$. The digits $b$ and $c$ are different. So the right side is at most $0.5\cdot8+9.5\cdot9=89.5$. The left side is at least $89.5$. So the inequality always holds, with equality only for $a=1$, $b=8$, $c=9$. The answer is $10.5$.`
     },
     "r-o1": {
       kind: "practice", answer: "6", prompt: "Enter a number.",
       problem: String.raw`How many positive integers $n\le1000$ are multiples of $6$ and perfect squares, or multiples of $6$ and perfect cubes?`,
-      solution: String.raw`A square that is a multiple of $6$ is $(6k)^2=36k^2$. From $36k^2\le1000$ we get $k\le5$, so $5$ squares. A cube is $216k^3$, and only $216$ is at most $1000$. ($8\cdot216=1728$.) $216$ isn't a square. So there are $6$.`
+      solution: String.raw`A square that is a multiple of $6$ is $(6k)^2=36k^2$. From $36k^2\le1000$ we get $k\le5$, so $5$ squares. A cube is $216k^3$, and only $216$ is at most $1000$. ($8\cdot216=1728$.) $216$ is not a square. So there are $6$.`
     },
     "r-pf": {
       kind: "practice", proof: true,
-      problem: String.raw`Let $n$ be an integer that isn't a multiple of $2$ or $3$. Show that $n^2-1$ is a multiple of $24$. Is the converse true?`,
-      solution: String.raw`$n$ is odd, so $n^2\equiv1\pmod8$. $n$ isn't a multiple of $3$, so $n^2\equiv1\pmod3$. So $n^2-1$ is a multiple of $8$ and of $3$, and these are relatively prime. So $24$ divides it.
+      problem: String.raw`Let $n$ be an integer that is not a multiple of $2$ or $3$. Show that $n^2-1$ is a multiple of $24$. Is the converse true?`,
+      solution: String.raw`$n$ is odd, so $n^2\equiv1\pmod8$. $n$ is not a multiple of $3$, so $n^2\equiv1\pmod3$. So $n^2-1$ is a multiple of $8$ and of $3$, and these are relatively prime. So $24$ divides it.
 
 The converse is true, too. If $24$ divides $n^2-1$, then $n^2$ leaves $1$ modulo $2$ and modulo $3$. So neither $2$ nor $3$ divides $n$.`
     },
     "h-07p": {
       kind: "practice", slug: "2007-pascal-contest-25", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Multiply by $3$ digit by digit from the right. Which carries are allowed?`, String.raw`How many ways are there to continue after a carry of $0$, and after a carry of $2$?`],
-      solution: String.raw`A digit $d$ of $x$ with the carry $c$ from the right gives $3d+c$. The last digit of this is even only if $c$ is even, since $3d$ is even. So all carries must be $0$ or $2$, and also the carry at the very front, because it's the first digit of $3x$.
+      solution: String.raw`A digit $d$ of $x$ with the carry $c$ from the right gives $3d+c$. The last digit of this is even only if $c$ is even, since $3d$ is even. So all carries must be $0$ or $2$, and also the carry at the very front, because it is the first digit of $3x$.
 
-- After the carry $0$: $d=0,2$ give $0,6$ and the new carry $0$. $d=8$ gives $24$ and the carry $2$. $d=4,6$ give $12,18$ with the carry $1$, so they're forbidden.
+- After the carry $0$: $d=0,2$ give $0,6$ and the new carry $0$. $d=8$ gives $24$ and the carry $2$. $d=4,6$ give $12,18$ with the carry $1$, so they are forbidden.
 - After the carry $2$: $d=0,2$ give $2,8$ and the carry $0$. $d=6,8$ give $20,26$ and the carry $2$. $d=4$ gives $14$ and is forbidden.
 
 {{fig:carries}}
 
-{{ref:fig:carries}} shows the number of ways between the two carries. We begin with the carry $0$. After one digit there are $2$ ways with the carry $0$ and $1$ with the carry $2$. After two digits there are $2\cdot2+2\cdot1=6$ and $1\cdot2+2\cdot1=4$. After three there are $2\cdot6+2\cdot4=20$ and $6+2\cdot4=14$. The first digit isn't $0$. So after the carry $0$ there are $2$ choices ($2,8$), and after the carry $2$ there are $3$ ($2,6,8$). Together $20\cdot2+14\cdot3=82$, choice (A).`
+{{ref:fig:carries}} shows the number of ways between the two carries. We begin with the carry $0$. After one digit there are $2$ ways with the carry $0$ and $1$ with the carry $2$. After two digits there are $2\cdot2+2\cdot1=6$ and $1\cdot2+2\cdot1=4$. After three there are $2\cdot6+2\cdot4=20$ and $6+2\cdot4=14$. The first digit is not $0$. So after the carry $0$ there are $2$ choices ($2,8$), and after the carry $2$ there are $3$ ($2,6,8$). Together $20\cdot2+14\cdot3=82$, choice (A).`
     },
     "h-23c": {
       kind: "practice", slug: "2023-cayley-contest-25", answer: "24", prompt: "Enter a number.",
@@ -845,7 +845,7 @@ __Three primes in $N$.__ Then exactly one factor is a product of two primes. $N$
 - $63$: there are two $3$s and two $7$s, so the product is $3\cdot7$. One set.
 - $75$: like $45$ with the $5$. Five sets.
 
-__Four primes in $N$.__ Only $81=3^4$. If $7,11,13$ were in fewer than three factors, we'd need at least three factors that are powers of $3$, and $3\cdot9\cdot27=3^6$ is too large. So $7,11,13$ are in three factors, and two are powers of $3$. These are $3,27$ (one set) or $3,9$, and the last $3$ goes to $7$, $11$ or $13$ (three sets). So we have four sets.
+__Four primes in $N$.__ Only $81=3^4$. If $7,11,13$ were in fewer than three factors, we would need at least three factors that are powers of $3$, and $3\cdot9\cdot27=3^6$ is too large. So $7,11,13$ are in three factors, and two are powers of $3$. These are $3,27$ (one set) or $3,9$, and the last $3$ goes to $7$, $11$ or $13$ (three sets). So we have four sets.
 
 The sum is $8+12+4=24$.`
     },
@@ -889,14 +889,14 @@ So $A$ is a digit from $1$ to $7$. $B$ consists of the first $k$ decimals of $\f
       hints: [String.raw`Negative integers are allowed. How does the count from the section change?`, String.raw`Which exponents give the required number of odd divisors with the smallest product?`],
       solution: String.raw`We need the number of all $k\ge2$ with $2n=k(2a+k-1)$, where $a$ is any integer. Now $k$ may also be the larger factor. So each factorization of $2n$ into an odd and an even factor gives two values of $k$. If $n$ has $t$ odd divisors, there are $2t$ values, and we take away $k=1$. So $2t-1=2019$ and $t=1010=2\cdot5\cdot101$.
 
-For the smallest $n$ there's no factor $2$, and the exponents plus $1$ have the product $1010$. The best choice gives the largest exponent to the smallest prime: $n=3^{100}\cdot5^4\cdot7$. If we put two of the factors together, for example $3^{201}\cdot5^4$, the number becomes larger. So $k=100+4+1=105$.`
+For the smallest $n$ there is no factor $2$, and the exponents plus $1$ have the product $1010$. The best choice gives the largest exponent to the smallest prime: $n=3^{100}\cdot5^4\cdot7$. If we put two of the factors together, for example $3^{201}\cdot5^4$, the number becomes larger. So $k=100+4+1=105$.`
     },
     "h-21s": {
       kind: "practice", slug: "2021-smt-algebra-2", answer: "2", prompt: "Enter a number.",
       hints: [String.raw`Find a square of a quadratic polynomial that is close to the expression.`, String.raw`For large $|x|$ the expression lies between two neighboring squares. Which $x$ are left?`],
       solution: String.raw`Let $y=x^2+3x+1$. Then $y^2=x^4+6x^3+11x^2+6x+1$. So the expression is $N=y^2-3x+15$.
 
-For $x=5$ we have $N=y^2=41^2$. For $x>5$ we have $N<y^2$, and $N>(y-1)^2$, because $2y-1=2x^2+6x+1$ is larger than $3x-15$. So $N$ isn't a square. For $x<5$ we have $N>y^2$. And $N<(y+1)^2$ holds if $2y+1>15-3x$, so if $2x^2+9x-12>0$. This is true for $x\ge2$ and for $x\le-6$. (At $x=1$ and $x=-5$ the value is $-1$ and $-7$.) So $x=2,3,4$ and all $x\le-6$ are excluded, too.
+For $x=5$ we have $N=y^2=41^2$. For $x>5$ we have $N<y^2$, and $N>(y-1)^2$, because $2y-1=2x^2+6x+1$ is larger than $3x-15$. So $N$ is not a square. For $x<5$ we have $N>y^2$. And $N<(y+1)^2$ holds if $2y+1>15-3x$, so if $2x^2+9x-12>0$. This is true for $x\ge2$ and for $x\le-6$. (At $x=1$ and $x=-5$ the value is $-1$ and $-7$.) So $x=2,3,4$ and all $x\le-6$ are excluded, too.
 
 For $x=-5,-4,\dots,1$ the values are $151,52,25,22,19,16,37$. The squares are $25$ for $x=-3$ and $16$ for $x=0$. So the possible integers are $5,-3,0$, and their sum is $2$.`
     },
@@ -913,5 +913,5 @@ So we count the divisors $a$ of $1995^2$ with $a<1995$. We have $1995^2=3^2\cdot
     }
   },
   review: { title: "Review Problems", items: ["r-79a", "r-02a", "r-14c", "r-24l", "r-90a", "r-13c", "r-18u", "r-19c", "r-14s", "r-12c", "r-12d", "r-21p", "r-16h", "r-16l", "r-o1", "r-pf"] },
-  challenge: { title: "Challenge Problems", items: ["h-07p", "h-23c", "h-19c", "h-24h", "h-20c", "h-06u", "h-19p", "h-21s", "h-95a"] }
+  challenge: { title: "Challenge Problems", items: ["h-07p", "h-19c", "h-23c", "h-24h", "h-20c", "h-06u", "h-21s", "h-19p", "h-95a"] }
 };

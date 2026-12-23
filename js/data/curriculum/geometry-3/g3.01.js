@@ -19,7 +19,7 @@ In G2.12 you saw what a rotation can bring together and what a reflection can st
 
 A familiar method can also cost you time. In Section G3.1.4 rotations solve two problems. In one of them a single equation does the same job. Try to spot what makes that shorter route available in just one picture.
 
-A construction earns its place by doing a particular job. Before adding anything to a crowded diagram, try completing the sentence “I could finish if I had …” with a pair of similar triangles, a product of lengths or a path that could be straightened. Sometimes the best choice is to turn the diagram and put a different line on the horizontal axis.
+A construction earns its place by doing a particular job. Before adding anything to a crowded diagram, try completing the sentence "I could finish if I had …" with a pair of similar triangles, a product of lengths or a path that could be straightened. Sometimes the best choice is to turn the diagram and put a different line on the horizontal axis.
 
 ### What you need
 
@@ -188,7 +188,7 @@ Before moving on, compare the last two problems. In each, mark the point where t
     "G3.1.6": {
       body: String.raw`__Optional.__ This section is a second pass. Nothing later in this book depends on it; Section G3.10.2 develops its own argument for weighted sums of distances.
 
-The final Challenge Problem of G2.5 used Ptolemy’s inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
+The final Challenge Problem of G2.5 used Ptolemy's inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
 
 The straight path in {{ref:ex-sum}} suggests a way to minimize a sum of distances. But a lower bound is only half a solution. The point where equality would hold might be forbidden.
 
@@ -324,7 +324,7 @@ What if you know the right triangles to compare but there are too many ratios to
       problem: String.raw`The directions of two lines from the positive horizontal are $147^\circ$ and $22^\circ$, in that order. What is their directed angle in $[0^\circ,180^\circ)$? What is their acute angle? The two colored rays in {{ref:fig:rays}} show the specified directions.
 
 {{fig:rays}}`,
-      solution: String.raw`Subtract in the order “destination minus start.” The turn is $22^\circ-147^\circ=-125^\circ$, represented by $55^\circ$. The acute angle is also $55^\circ$. On reversing the order, the directed answer becomes $125^\circ$ but the acute angle stays $55^\circ$. Taking the absolute difference too early loses precisely that distinction.`
+      solution: String.raw`Subtract in the order "destination minus start." The turn is $22^\circ-147^\circ=-125^\circ$, represented by $55^\circ$. The acute angle is also $55^\circ$. On reversing the order, the directed answer becomes $125^\circ$ but the acute angle stays $55^\circ$. Taking the absolute difference too early loses precisely that distinction.`
     },
     "ex-exterior": {
       kind: "example", title: "A crossing beyond the circle",

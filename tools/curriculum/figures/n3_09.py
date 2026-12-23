@@ -25,7 +25,7 @@ on = [(x, y) for x, y in pts if 4 * y == 3 * x]
 assert len(pts) == 24 and on == [(4, 3), (8, 6)]
 assert sum(3 * x // 4 for x in range(1, 9)) == 24 == sum(8 - (-(-4 * y // 3)) + 1 for y in range(1, 7))
 f = Fig("layers", "Axes with x from 0 to 8 and y from 0 to 6, and the line y equals three quarters x from the origin. Dots mark the 24 lattice points with x from 1 to 8 and y at least 1 on or below the line: none in column 1, then 1, 2, 3, 3, 4, 5 and 6 dots in columns 2 to 8. The two dots on the line, (4, 3) and (8, 6), are ringed in orange",
-        "The $24$ lattice points with $1\\le x\\le8$ and $1\\le y\\le\\frac{3x}4$. Column $x$ holds $\\left\\lfloor\\frac{3x}4\\right\\rfloor$ of them, and row $y$ holds $9-\\left\\lceil\\frac{4y}3\\right\\rceil$. The line, in the book's colour, passes through the two points ringed in orange, which a strict inequality would remove.",
+        "The $24$ lattice points with $1\\le x\\le8$ and $1\\le y\\le\\frac{3x}4$. Column $x$ holds $\\left\\lfloor\\frac{3x}4\\right\\rfloor$ of them, and row $y$ holds $9-\\left\\lceil\\frac{4y}3\\right\\rceil$. The line, in the book's color, passes through the two points ringed in orange, which a strict inequality would remove.",
         (-0.8, 9.0, -1.0, 7.0), width=380)
 f.seg((0, 0), (8.6, 0)); f.seg((0, 0), (0, 6.6))
 f.seg((0, 0), (8.6, 8.6 * 0.75), "key")
@@ -61,7 +61,7 @@ keep(f)
 below = [(x, y) for x in range(1, 31) for y in range(1, 31) if 3 * y <= 2 * x]
 assert len(below) == 300 and sum(1 for x, y in below if 3 * y == 2 * x) == 10
 f = Fig("grid", "A dashed square outline around the 30 by 30 grid of points from (1, 1) to (30, 30), and the line y equals two thirds x from the lower left, reaching height 20 at the right side. The 300 lattice points of the grid on or below the line are drawn as small dots, filling the triangle under the line",
-        "The $300$ points of $\\{1,\\dots,30\\}^2$ on or below $y=\\frac{2x}3$ (the line in the book's colour); the dashed square outlines the whole grid. Ten of the points lie on the line.",
+        "The $300$ points of $\\{1,\\dots,30\\}^2$ on or below $y=\\frac{2x}3$ (the line in the book's color); the dashed square outlines the whole grid. Ten of the points lie on the line.",
         (-1.5, 32.0, -1.5, 32.0), width=340)
 f.seg((0.5, 0.5), (30.5, 0.5), "aux"); f.seg((30.5, 0.5), (30.5, 30.5), "aux"); f.seg((30.5, 30.5), (0.5, 30.5), "aux"); f.seg((0.5, 30.5), (0.5, 0.5), "aux")
 f.seg((0.75, 0.5), (30.75, 20.5), "key")

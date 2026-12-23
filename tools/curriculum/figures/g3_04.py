@@ -217,7 +217,7 @@ draw('aime13','Similar triangles shrinking toward $A$','Each triangle $B_{n-1}C_
 
 # == Figures added in the volume review (2026-12-22) ==
 # 2020 AMC 10B 23, p-side and p-contact
-draw('amc20','The square of the transformations','The square $ABCD$ and the two axes of the reflections. Each of the four transformations moves every vertex to a neighbouring corner.',
+draw('amc20','The square of the transformations','The square $ABCD$ and the two axes of the reflections. Each of the four transformations moves every vertex to a neighboring corner.',
      dict(A=(1,1),B=(-1,1),C=(-1,-1),D=(1,-1),a=(-1.5,0),b=(1.5,0),c=(0,-1.5),d=(0,1.5)),'ABCDA','','','ab cd',width=230)
 As,Bs,Es,Cs,Ds,Fs=(0,0),(2,0),(0,1),(1,1),(1,5),(3,1)
 assert close(dist(Cs,Fs),2*dist(As,Es)) and close(dist(Ds,Fs),2*dist(Bs,Es)) and close(dist(Cs,Ds),2*dist(As,Bs))

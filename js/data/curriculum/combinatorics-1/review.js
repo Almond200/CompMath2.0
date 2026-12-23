@@ -38,20 +38,20 @@ Direct counting gives the same: a first roll $k$ allows $k$ second rolls, and $1
       kind: "review", uses: ["C1.1", "C1.3"],
       problem: String.raw`Eight identical cookies are given to three children. Each child gets at least one cookie and at most four. In how many ways can this be done?`,
       answer: "12", prompt: "Enter a number.",
-      solution: String.raw`The cookies are identical and the children aren't. So a result is a triple of numbers with the sum $8$. By the rule for {{go:C1.3:thm-pos|positive solutions}} there are $\binom72=21$ triples if we ignore the upper limit.
+      solution: String.raw`The cookies are identical and the children are not. So a result is a triple of numbers with the sum $8$. By the rule for {{go:C1.3:thm-pos|positive solutions}} there are $\binom72=21$ triples if we ignore the upper limit.
 
-Now we take away the triples in which somebody has at least $5$. Give this child $4$ cookies in advance. Then $4$ cookies are left for three children who each still get at least one: $\binom32=3$ ways. Two children can't both have $5$. So $3\cdot3=9$ triples are bad, and $21-9=12$ are left.
+Now we take away the triples in which somebody has at least $5$. Give this child $4$ cookies in advance. Then $4$ cookies are left for three children who each still get at least one: $\binom32=3$ ways. Two children cannot both have $5$. So $3\cdot3=9$ triples are bad, and $21-9=12$ are left.
 
 The small list is a test: $4,3,1$ in $6$ orders, and $4,2,2$ and $3,3,2$ in $3$ orders each.`
     },
     "rv-tile": {
       kind: "review", slug: "2008-amc-8-24", uses: ["C1.1", "C1.5"],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $10\cdot6=60$ equally likely pairs of a tile and a roll. We go through the six rolls, since that's the shorter list. For a roll of $1$ or $4$ the tile itself must be a square: $1,4,9$. For a roll of $2$ the tile must be $2$ or $8$. For $3$, $5$ and $6$ only the same number on the tile works. (The next ones, $12$, $20$ and $24$, are too large.) So $3+3+2+1+1+1=11$ pairs, and the probability is $\frac{11}{60}$, choice (C).`
+      solution: String.raw`There are $10\cdot6=60$ equally likely pairs of a tile and a roll. We go through the six rolls, since that is the shorter list. For a roll of $1$ or $4$ the tile itself must be a square: $1,4,9$. For a roll of $2$ the tile must be $2$ or $8$. For $3$, $5$ and $6$ only the same number on the tile works. (The next ones, $12$, $20$ and $24$, are too large.) So $3+3+2+1+1+1=11$ pairs, and the probability is $\frac{11}{60}$, choice (C).`
     },
     "rv-bags": {
       kind: "review", uses: ["C1.1", "C1.5"],
-      problem: String.raw`Bag I holds three red marbles and one blue one. Bag II holds one red marble and two blue ones. Lena rolls a die. With a $1$ or a $2$ she takes Bag I, otherwise Bag II. Then she draws a marble at random from her bag. It's blue. What's the probability that she had Bag I?`,
+      problem: String.raw`Bag I holds three red marbles and one blue one. Bag II holds one red marble and two blue ones. Lena rolls a die. With a $1$ or a $2$ she takes Bag I, otherwise Bag II. Then she draws a marble at random from her bag. It is blue. What is the probability that she had Bag I?`,
       answer: "3/19", prompt: "Enter a fraction.",
       solution: String.raw`We know the result and ask for what came before it. So this is a conditional probability, and we need the two ways to a blue marble. Along the {{go:C1.5:thm-tree|branches of a tree}}:
 $$\begin{aligned}\text{Bag I, then blue:}&\quad\tfrac13\cdot\tfrac14=\tfrac3{36},\\\text{Bag II, then blue:}&\quad\tfrac23\cdot\tfrac23=\tfrac{16}{36}.\end{aligned}$$
@@ -65,14 +65,14 @@ Counting blue marbles alone would give $\frac13$. This is wrong, because neither
 
 - Cleo lives directly to the right of the house with the dog.
 - Ben has the fish.
-- The cat is in house $1$, and it isn't Ana's.
-- Ana doesn't live next to Ben.
+- The cat is in house $1$, and it is not Ana's.
+- Ana does not live next to Ben.
 
 In which house does Ana live?`,
       answer: "2", prompt: "Enter a number.",
-      solution: String.raw`Begin with the hint that leaves the fewest cases. House $1$ has the cat. Its owner isn't Ana, and not Ben, who has the fish. It isn't Cleo either, since nobody lives to the left of house $1$. So Dan lives there.
+      solution: String.raw`Begin with the hint that leaves the fewest cases. House $1$ has the cat. Its owner is not Ana, and not Ben, who has the fish. It is not Cleo either, since nobody lives to the left of house $1$. So Dan lives there.
 
-Ana, Ben and Cleo have the houses $2$, $3$, $4$. Ana and Ben aren't neighbors, so Cleo is between them in house $3$. The dog is in house $2$. Ben has the fish, so he isn't in house $2$. So Ana lives in house $2$ with the dog, and Ben in house $4$. For Cleo the bird is left.
+Ana, Ben and Cleo have the houses $2$, $3$, $4$. Ana and Ben are not neighbors, so Cleo is between them in house $3$. The dog is in house $2$. Ben has the fish, so he is not in house $2$. So Ana lives in house $2$ with the dog, and Ben in house $4$. For Cleo the bird is left.
 
 All hints fit, and no step had a second possibility. So the answer is certainly $2$.`
     },
@@ -81,13 +81,13 @@ All hints fit, and no step had a second possibility. So the answer is certainly 
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`All elements are powers of $2$ with the exponents $-8,-5,-2,1,4,7,10$. A product of elements belongs to the sum of the exponents. The exponents grow in steps of $3$, so we may number them from $1$ to $7$ and look at the sums of three different numbers from $1$ to $7$.
 
-The smallest sum is $1+2+3=6$, the largest is $5+6+7=18$. Every number between them occurs too: as long as the three numbers aren't $5,6,7$, one of them can be raised by $1$. So there are $13$ products, choice (E).
+The smallest sum is $1+2+3=6$, the largest is $5+6+7=18$. Every number between them occurs too: as long as the three numbers are not $5,6,7$, one of them can be raised by $1$. So there are $13$ products, choice (E).
 
-There are $\binom73=35$ ways to choose three elements, but that's choice (A), the number of choices and not of results.`
+There are $\binom73=35$ ways to choose three elements, but that is choice (A), the number of choices and not of results.`
     },
     "rv-class": {
       kind: "review", uses: ["C1.5", "C1.6"],
-      problem: String.raw`The average result of a class in a test is $72$ points. Four new students with an average of $85$ points join the class, and now the average is $74$. Two students of the enlarged class are picked at random. What's the probability that both are new?`,
+      problem: String.raw`The average result of a class in a test is $72$ points. Four new students with an average of $85$ points join the class, and now the average is $74$. Two students of the enlarged class are picked at random. What is the probability that both are new?`,
       answer: "6/325", prompt: "Enter a fraction.",
       solution: String.raw`First we need the size of the class. The four new students are $11$ points above the new average, together $44$ points. Each old student is $2$ points below it. The mean is the {{go:C1.6:thm-balance|point of balance}}, so there are $44\div2=22$ old students and now $26$ students altogether.
 
@@ -96,7 +96,7 @@ Two of $26$ can be picked in $\binom{26}2=325$ ways, and two new ones in $\binom
     "rv-subsets": {
       kind: "review", slug: "2023-amc-12b-8", uses: ["C1.1", "C1.2"],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The size and the smallest element are the same number $k$. So we sort by $k$. If $k$ is the smallest element, the other $k-1$ elements are chosen from the $12-k$ numbers $k+1,\dots,12$. That's $\binom{12-k}{k-1}$ sets. ($k=0$ is impossible, since a set with the element $0$ isn't empty.) We need $k-1\le12-k$, so $k\le6$:
+      solution: String.raw`The size and the smallest element are the same number $k$. So we sort by $k$. If $k$ is the smallest element, the other $k-1$ elements are chosen from the $12-k$ numbers $k+1,\dots,12$. That is $\binom{12-k}{k-1}$ sets. ($k=0$ is impossible, since a set with the element $0$ is not empty.) We need $k-1\le12-k$, so $k\le6$:
 $$\begin{aligned}&\tbinom{11}0+\tbinom{10}1+\tbinom92+\tbinom83+\tbinom74+\tbinom65\\&\quad=1+10+36+56+35+6=144.\end{aligned}$$
 Choice (D).`
     },
@@ -109,15 +109,15 @@ Choice (D).`
 - Before the 8th pick, $3$ of the $8$ people who are left go. Both of the others must stay: $\binom63\div\binom83=\frac{20}{56}=\frac5{14}$. He takes one of them.
 - Before the 10th pick, one of the last $4$ people goes, and it must not be the one he still needs: $\frac34$.
 
-The product is $\frac{21}{55}\cdot\frac5{14}\cdot\frac34=\frac9{88}$. It doesn't matter in which order he takes the three, because the others choose without looking at that.`
+The product is $\frac{21}{55}\cdot\frac5{14}\cdot\frac34=\frac9{88}$. It does not matter in which order he takes the three, because the others choose without looking at that.`
     },
     "rv-dice": {
       kind: "review", slug: "2022-amc-12b-12", uses: ["C1.1", "C1.5"],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`"At least one" and "at least two" together: we count what fails. Each die shows $1,2$ (low), $3,4$ (middle) or $5,6$ (high). There are $6^4=1296$ rolls. A roll fails in one of two ways that can't both happen.
+      solution: String.raw`"At least one" and "at least two" together: we count what fails. Each die shows $1,2$ (low), $3,4$ (middle) or $5,6$ (high). There are $6^4=1296$ rolls. A roll fails in one of two ways that cannot both happen.
 
 - No die is high: $4^4=256$ rolls.
-- There's a high die, but only one die isn't low. So one die is high and three are low: $4\cdot2\cdot2^3=64$ rolls.
+- There is a high die, but only one die is not low. So one die is high and three are low: $4\cdot2\cdot2^3=64$ rolls.
 
 Together $320$, and $\frac{320}{1296}=\frac{20}{81}$. The probability is $1-\frac{20}{81}=\frac{61}{81}$, choice (D).`
     },
@@ -136,15 +136,15 @@ The sum is $35$, choice (E). If we went around the square instead, the last one 
     "rv-hats": {
       kind: "review", slug: "2025-mbmt-upper-counting-8", uses: ["C1.1", "C1.3", "C1.5"],
       answer: "55/2048", prompt: "Enter a fraction.",
-      solution: String.raw`There are $16$ subsets, so $16^3=4096$ equally likely triples. For a chain of sets it's better to ask each element than each set: in which sets does it lie? In a chain $D\subseteq L\subseteq H$ there are $4$ answers: in none, only in $H$, in $L$ and $H$, or in all three. So $4^4=256$ chains.
+      solution: String.raw`There are $16$ subsets, so $16^3=4096$ equally likely triples. For a chain of sets it is better to ask each element than each set: in which sets does it lie? In a chain $D\subseteq L\subseteq H$ there are $4$ answers: in none, only in $H$, in $L$ and $H$, or in all three. So $4^4=256$ chains.
 
-Equal neighbors aren't allowed. With $D=L$ each element has $3$ answers: $3^4=81$ chains. With $L=H$ it's $81$, too. With both, $2^4=16$ chains. By the rule for {{go:C1.3:thm-two|two overlapping sets}} there are
+Equal neighbors are not allowed. With $D=L$ each element has $3$ answers: $3^4=81$ chains. With $L=H$ it is $81$, too. With both, $2^4=16$ chains. By the rule for {{go:C1.3:thm-two|two overlapping sets}} there are
 $$256-81-81+16=110$$
 chains with proper subsets. The probability is $\frac{110}{4096}=\frac{55}{2048}$.`
     },
     "rv-tosses": {
       kind: "review", uses: ["C1.4", "C1.5"],
-      problem: String.raw`A fair coin is tossed three times. Then as many dice are rolled as there were heads. What's the probability that no die shows a six? (With no heads no die is rolled, and there's no six.)`,
+      problem: String.raw`A fair coin is tossed three times. Then as many dice are rolled as there were heads. What is the probability that no die shows a six? (With no heads no die is rolled, and there is no six.)`,
       answer: "1331/1728", prompt: "Enter a fraction.",
       solution: String.raw`The number of dice is random, so we split by it. $k$ heads have the probability $\binom3k\cdot\frac18$, and then no six appears with the probability $\left(\frac56\right)^k$. The sum is
 $$\tfrac18\left(1+3\cdot\tfrac56+3\cdot\tfrac{25}{36}+\tfrac{125}{216}\right).$$
@@ -158,9 +158,9 @@ This form shows a shorter way. Think of a die for each toss. A toss brings a six
       solution: String.raw`We write down the occupied desks after each student. An arrangement counts only if it can really arise.
 
 - One student: $5$ arrangements.
-- Two students: the second one always finds a desk that isn't next to the first one. All $6$ pairs without neighbors are possible: $13,14,15,24,25,35$.
-- Three students: from $13$, $15$ or $35$ we get $135$. From $14$ each empty desk has one neighbor: $124$, $134$, $145$. From $24$ the desk $3$ has two neighbors, so we get $124$ or $245$. From $25$ we get $125$, $235$, $245$. That's $7$ different ones. The missing ones are $123$, $234$ and $345$.
-- Four students: exactly one desk is empty. To reach $1234$ we'd have to begin with $124$ or $134$ (the others don't arise). But then desk $5$ has only one neighbor, and the student goes there. So desk $5$ isn't the empty one, and by symmetry desk $1$ isn't either. The desks $2$, $3$ and $4$ can stay empty, for example from $145$, $125$ and $235$. So $3$.
+- Two students: the second one always finds a desk that is not next to the first one. All $6$ pairs without neighbors are possible: $13,14,15,24,25,35$.
+- Three students: from $13$, $15$ or $35$ we get $135$. From $14$ each empty desk has one neighbor: $124$, $134$, $145$. From $24$ the desk $3$ has two neighbors, so we get $124$ or $245$. From $25$ we get $125$, $235$, $245$. That is $7$ different ones. The missing ones are $123$, $234$ and $345$.
+- Four students: exactly one desk is empty. To reach $1234$ we would have to begin with $124$ or $134$ (the others do not arise). But then desk $5$ has only one neighbor, and the student goes there. So desk $5$ is not the empty one, and by symmetry desk $1$ is not either. The desks $2$, $3$ and $4$ can stay empty, for example from $145$, $125$ and $235$. So $3$.
 - Five students: $1$.
 
 The sum is $5+6+7+3+1=22$, choice (D).`
@@ -171,7 +171,7 @@ The sum is $5+6+7+3+1=22$, choice (D).`
       answer: "4", prompt: "Enter a number.",
       solution: String.raw`"On average" and a number that we count: we use {{go:C1.7:def-ind|indicators}}, one for each of the $7$ places between two cards. The cards there are two random cards of the eight. Of the $\binom82=28$ pairs, $4\cdot4=16$ have different colors. So each place has the probability $\frac{16}{28}=\frac47$, and the average is $7\cdot\frac47=4$.
 
-The places aren't independent, but the {{go:C1.7:thm-lin|sum of expected values}} doesn't need that. With eight tosses of a coin each place would have the probability $\frac12$, and the average would be $3.5$. With cards it's a little more, because after a red card fewer red ones are left.`
+The places are not independent, but the {{go:C1.7:thm-lin|sum of expected values}} does not need that. With eight tosses of a coin each place would have the probability $\frac12$, and the average would be $3.5$. With cards it is a little more, because after a red card fewer red ones are left.`
     },
     "rv-queens": {
       kind: "review", slug: "2012-smt-advanced-4", uses: ["C1.2", "C1.4", "C1.5"],
@@ -179,37 +179,37 @@ The places aren't independent, but the {{go:C1.7:thm-lin|sum of expected values}
       solution: String.raw`There are $\binom{64}2=2016$ pairs of squares. In how many are both squares on the same line? We count for each line the pairs on it. Two squares have at most one line in common, so nothing is counted twice.
 
 - $8$ rows and $8$ columns with $\binom82=28$ pairs each: $16\cdot28=448$.
-- In each of the two diagonal directions there's one diagonal of length $8$ and two each of the lengths $2$ to $7$. By the {{go:C1.4:thm-stick|hockey-stick identity}} $\binom22+\binom32+\dots+\binom72=\binom83=56$. So $28+2\cdot56=140$ pairs in each direction, together $280$.
+- In each of the two diagonal directions there is one diagonal of length $8$ and two each of the lengths $2$ to $7$. By the {{go:C1.4:thm-stick|hockey-stick identity}} $\binom22+\binom32+\dots+\binom72=\binom83=56$. So $28+2\cdot56=140$ pairs in each direction, together $280$.
 
 The probability is $\frac{448+280}{2016}=\frac{728}{2016}=\frac{13}{36}$.`
     },
     "rv-chords": {
       kind: "review", slug: "2021-hmmt-november-general-5", uses: ["C1.2", "C1.6"],
       answer: "115", prompt: "Enter a number.",
-      solution: String.raw`We could choose the points one after another. But it's easier to imagine that all six points lie on the circle first, and that we then decide at random which ones belong together. (The probability that two points coincide is $0$.) There are $5\cdot3=15$ {{go:C1.2:thm-match|pairings}} of six points, all equally likely.
+      solution: String.raw`We could choose the points one after another. But it is easier to imagine that all six points lie on the circle first, and that we then decide at random which ones belong together. (The probability that two points coincide is $0$.) There are $5\cdot3=15$ {{go:C1.2:thm-match|pairings}} of six points, all equally likely.
 
-A piece that is a triangle has three sides on the three chords. So any two of the chords must cross inside the circle. This happens only if each point is joined to the opposite one, with two points on each side of the chord. That's $1$ pairing. If any two of three chords cross, they really form a triangle, unless all three go through one point, and this has the probability $0$.
+A piece that is a triangle has three sides on the three chords. So any two of the chords must cross inside the circle. This happens only if each point is joined to the opposite one, with two points on each side of the chord. That is $1$ pairing. If any two of three chords cross, they really form a triangle, unless all three go through one point, and this has the probability $0$.
 
 So the probability is $\frac1{15}$, and the answer is $100+15=115$.`
     },
     "rv-robot": {
       kind: "review", uses: ["C1.3", "C1.8"],
-      problem: String.raw`A robot moves from $(0,0)$ to $(5,3)$ in steps of length $1$ to the right or up. It can never take two steps up one after the other, and it can't visit the point $(3,1)$. How many routes does it have?
+      problem: String.raw`A robot moves from $(0,0)$ to $(5,3)$ in steps of length $1$ to the right or up. It can never take two steps up one after the other, and it cannot visit the point $(3,1)$. How many routes does it have?
 
 {{fig:review-grid}}`,
       answer: "10", prompt: "Enter a number.",
       solution: String.raw`{{fig:review-robot}}
 
-The five steps to the right leave $6$ gaps, numbered $0$ to $5$: gap $k$ is the place after $k$ steps to the right. There's at most one step up in each gap, as in {{go:C1.3:thm-gap|choosing without neighbors}}. So without the forbidden point there are $\binom63=20$ routes, one for each choice of three gaps.
+The five steps to the right leave $6$ gaps, numbered $0$ to $5$: gap $k$ is the place after $k$ steps to the right. There is at most one step up in each gap, as in {{go:C1.3:thm-gap|choosing without neighbors}}. So without the forbidden point there are $\binom63=20$ routes, one for each choice of three gaps.
 
-When does the route avoid $(3,1)$? It arrives at $x=3$ after the gaps $0$, $1$, $2$. If only one of them is used, it arrives at height $1$, which is forbidden. If none is used, all three steps up are in the gaps $3$, $4$, $5$, and the route goes up from $(3,0)$ to $(3,1)$. That's forbidden as well. So at least two of the first three gaps are used:
+When does the route avoid $(3,1)$? It arrives at $x=3$ after the gaps $0$, $1$, $2$. If only one of them is used, it arrives at height $1$, which is forbidden. If none is used, all three steps up are in the gaps $3$, $4$, $5$, and the route goes up from $(3,0)$ to $(3,1)$. That is forbidden as well. So at least two of the first three gaps are used:
 $$\tbinom32\tbinom31+\tbinom33=9+1=10.$$
 
 A count from point to point confirms this. After a step up only a step to the right is allowed, so each point needs two numbers: the routes that arrive from the left, and those that arrive from below. The figure shows them in this order. At $(5,3)$ there are $7+3=10$.`
     },
     "rv-mirror": {
       kind: "review", uses: ["C1.4", "C1.7"],
-      problem: String.raw`For every nonempty subset of $\{1,2,\dots,n\}$ we write down the sum of its smallest and its largest element. (For a set with one element $x$ that's $x+x$.) Prove that the average of all these numbers is $n+1$.`,
+      problem: String.raw`For every nonempty subset of $\{1,2,\dots,n\}$ we write down the sum of its smallest and its largest element. (For a set with one element $x$ that is $x+x$.) Prove that the average of all these numbers is $n+1$.`,
       proof: true,
       solution: String.raw`We exchange every number $x$ for $n+1-x$. This turns a subset $S$ into a subset $S'$ of the same set $\{1,\dots,n\}$. If we do it twice, we have $S$ again. So $S\to S'$ is a bijection of the nonempty subsets.
 
@@ -225,7 +225,7 @@ Now we add this over all nonempty subsets $S$. On the left we get the sum of all
 
 Let $x\lt y\lt z$. If $x=0$, the condition $xy\gt z$ fails. If $x=1$, it says $y\gt z$, and it fails as well. So $x\ge2$. Then $xz\gt y$ and $yz\gt x$ are true anyway, since $z$ is the largest number. Only $xy\gt z$ is left.
 
-There are $\binom73=35$ sets with numbers from $2$ to $8$. The condition fails if $xy\le z\le8$. For $2,3$ this means $z=6,7,8$, for $2,4$ it's $z=8$, and all other products are larger than $8$. So $35-4=31$ sets and $31\cdot6=186$ triples, choice (C).`
+There are $\binom73=35$ sets with numbers from $2$ to $8$. The condition fails if $xy\le z\le8$. For $2,3$ this means $z=6,7,8$, for $2,4$ it is $z=8$, and all other products are larger than $8$. So $35-4=31$ sets and $31\cdot6=186$ triples, choice (C).`
     },
     "rv-tables": {
       kind: "review", slug: "2010-lehigh-math-contest-27", uses: ["C1.1", "C1.7"],
@@ -242,7 +242,7 @@ If we do the exchange twice, we have the old table again. No table stays the sam
       answer: "8640", prompt: "Enter a number.",
       solution: String.raw`The small cubes are the corners of a cube, and two are adjacent if they are joined by an edge. For the first cube there are $8$ choices, and for the second one $3$. The third one is joined to one of these two: $2+2=4$ choices.
 
-Now we have a path of three corners, say $a$, $b$, $c$ with $b$ in the middle. Let $d$ be the fourth corner of their face, and let $a',b',c',d'$ be the opposite corners. Of the five that are left, $d$, $a'$, $b'$ and $c'$ are already joined to a placed cube. They can come at any time. Only $d'$ isn't. It needs one of its neighbors $a'$, $c'$ or $d$ before it.
+Now we have a path of three corners, say $a$, $b$, $c$ with $b$ in the middle. Let $d$ be the fourth corner of their face, and let $a',b',c',d'$ be the opposite corners. Of the five that are left, $d$, $a'$, $b'$ and $c'$ are already joined to a placed cube. They can come at any time. Only $d'$ is not. It needs one of its neighbors $a'$, $c'$ or $d$ before it.
 
 So of the $5!$ orders of the last five cubes, only those are bad in which $d'$ comes before $a'$, $c'$ and $d$. Among these four cubes each one comes first equally often. So $\frac14$ of the orders are bad, and $\frac34\cdot120=90$ are good. Together $8\cdot3\cdot4\cdot90=8640$.`
     },
@@ -264,13 +264,13 @@ choice (B).`
       kind: "review", slug: "2026-hmmt-february-combinatorics-3", uses: ["C1.2", "C1.10"],
       answer: "324", prompt: "Enter a number.",
       hints: [String.raw`A swap without $4$ never moves a number past $4$. Which numbers stand to the left of $4$ at the end?`],
-      solution: String.raw`A swap without the $4$ can't bring a number from one side of the $4$ to the other. At the end $1,2,3$ are on the left and $5,6,7$ on the right.
+      solution: String.raw`A swap without the $4$ cannot bring a number from one side of the $4$ to the other. At the end $1,2,3$ are on the left and $5,6,7$ on the right.
 
 __The 4 is in no swap.__ Then the same numbers were on each side from the beginning: $3!\cdot3!=36$ orderings. Each side can be sorted by itself, so all of them work.
 
-__The 4 is in one swap.__ It moves by one place. At the end it's in the fourth place, so it began in the third or in the fifth. If it began in the third place, it's swapped with a number $x$ that comes from the right to the left. At the end $1,2,3$ are on the left, so the two numbers there at the beginning were two of these three, and $x$ is the third one. We can choose the two numbers and their order in $3\cdot2=6$ ways and the order of the four on the right in $4!=24$ ways. All of them work: we bring $x$ next to the $4$ first. So $144$ orderings. By symmetry there are $144$ with the $4$ in the fifth place.
+__The 4 is in one swap.__ It moves by one place. At the end it is in the fourth place, so it began in the third or in the fifth. If it began in the third place, it is swapped with a number $x$ that comes from the right to the left. At the end $1,2,3$ are on the left, so the two numbers there at the beginning were two of these three, and $x$ is the third one. We can choose the two numbers and their order in $3\cdot2=6$ ways and the order of the four on the right in $4!=24$ ways. All of them work: we bring $x$ next to the $4$ first. So $144$ orderings. By symmetry there are $144$ with the $4$ in the fifth place.
 
-The cases don't overlap, because the $4$ begins at different places. The sum is $36+144+144=324$.`
+The cases do not overlap, because the $4$ begins at different places. The sum is $36+144+144=324$.`
     },
     "rv-faces": {
       kind: "review", slug: "2021-spring-amc-12b-19", uses: ["C1.5", "C1.10"],
@@ -280,7 +280,7 @@ The cases don't overlap, because the $4$ begins at different places. The sum is 
 
 With large dice a sum of $10$ would have $9$ pairs: $(1,9),(2,8),\dots,(9,1)$. Exactly one of them is missing. If $a=7$, already two would be missing, $(8,2)$ and $(9,1)$. If $a\ge9$, none is missing. So $a=8$, and $b\ge9$, since otherwise $(1,9)$ would be missing, too.
 
-For a sum of $12$ the first die shows $1$ to $8$, and the second one $11$ to $4$. There must be $\frac{8b}{12}=\frac{2b}3$ pairs. For $b=9$ there are the $6$ pairs with $4$ to $9$ on the second die, and $\frac{2\cdot9}3=6$. This works. A smaller $b$ isn't possible. So the smallest number of faces is $8+9=17$, choice (B).`
+For a sum of $12$ the first die shows $1$ to $8$, and the second one $11$ to $4$. There must be $\frac{8b}{12}=\frac{2b}3$ pairs. For $b=9$ there are the $6$ pairs with $4$ to $9$ on the second die, and $\frac{2\cdot9}3=6$. This works. A smaller $b$ is not possible. So the smallest number of faces is $8+9=17$, choice (B).`
     },
     "rv-lines": {
       kind: "review", slug: "2022-pumac-division-a-combinatorics-2", uses: ["C1.1", "C1.10"],

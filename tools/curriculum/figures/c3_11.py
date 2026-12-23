@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Figures for combinatorics-3/C3.11 (Combinatorial Synthesis: Late AIME and Beyond):
-rings - the three rotation classes of 6-site rings with exactly two black neighbouring pairs;
+rings - the three rotation classes of 6-site rings with exactly two black neighboring pairs;
 fano  - the seven positions of 2026 AIME II 15 and its seven triples drawn as a Fano plane.
 Each figure asserts what it shows. Output: js/data/curriculum/combinatorics-3/c3.11-figures.js.
 
@@ -25,7 +25,7 @@ WORDS = ["000111", "010111", "011011"]
 pairs = lambda w: sum(1 for i in range(6) if w[i] == w[(i + 1) % 6] == "1")
 assert all(pairs(w) == 2 for w in WORDS)
 f = Fig("rings", "Three rings of six beads. Left: three white then three black. Middle: white, black, white, black, black, black. Right: white, black, black, white, black, black. Filled beads are black",
-        "The three classes with exactly two black neighbouring pairs. The left and middle classes have $6$ colorings each; the right one repeats after $3$ beads and has $3$.",
+        "The three classes with exactly two black neighboring pairs. The left and middle classes have $6$ colorings each; the right one repeats after $3$ beads and has $3$.",
         (-1.5, 8.5, -1.45, 1.45), width=420)
 for cx, w in zip((0, 3.5, 7), WORDS):
     pts = [add((cx, 0), deg(90 - 60 * k)) for k in range(6)]

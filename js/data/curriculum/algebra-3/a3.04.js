@@ -382,12 +382,14 @@ __Proof.__ $32-x(6-x)^2=-(x-2)^2(x-8)=(x-2)^2(8-x)\ge0$ for $x\le8$, so on $[0,6
     "p-amc24": {
       kind: "practice",
       slug: "2024-amc-12b-13",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Adding the equations, $h+k=2x^2+2y^2-16x-4y=2(x-4)^2+2(y-1)^2-34$. Every real $x$, $y$ gives some $h$ and $k$, so the smallest value is $-34$, at $x=4$, $y=1$: choice $\boxed{\text{(C)}}$.`
     },
     "p-ahsme93": {
       kind: "practice",
       slug: "1993-ahsme-26",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`__Domain.__ $8x-x^2\ge0$ means $0\le x\le8$, and $14x-x^2-48=(x-6)(8-x)\ge0$ means $6\le x\le8$. So $6\le x\le8$.
 
@@ -396,6 +398,7 @@ __The function falls.__ $f(x)=\sqrt{8-x}\left(\sqrt x-\sqrt{x-6}\right)$. On $[6
     "p-amc11": {
       kind: "practice",
       slug: "2011-amc-12a-18",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__The curve.__ The numbers $\lvert x+y\rvert$ and $\lvert x-y\rvert$ are, in some order, $\lvert x\rvert+\lvert y\rvert$ and $\bigl\lvert\lvert x\rvert-\lvert y\rvert\bigr\rvert$, so their sum is $2\max(\lvert x\rvert,\lvert y\rvert)$. The condition says $\max(\lvert x\rvert,\lvert y\rvert)=1$: the boundary of the square with vertices $(\pm1,\pm1)$.
 
@@ -464,6 +467,7 @@ attained at $x=\frac83$, $y=\frac{56}{17}$, $z=\frac{28}5$ ({{ref:fig:chmmc10}})
     "p-utah14": {
       kind: "practice",
       slug: "2014-utah-state-math-contest-senior-5",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`The given inequality is a supporting line of the exponential at $x=e$, and its right side is $\frac xe$. So $e^{x/e-1}\ge\frac xe$, that is $e^{x/e}\ge x$. For $x>0$, raising both sides to the power $\frac1x$ gives $e^{1/e}\ge x^{1/x}$. Equality in the given fact holds only at $x=e$, so $\sqrt[x]x$ is largest at $x=e$, choice $\boxed{\text{(E)}}$.`
     },
@@ -518,6 +522,7 @@ __Equality.__ Both averaging steps are equalities when $x_1=\dots=x_{16}=-\frac1
     "p-ahsme72": {
       kind: "practice",
       slug: "1972-ahsme-33",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`For the digits $a$, $b$, $c$ (hundreds, tens, units),
 $$\frac{100a+10b+c}{a+b+c}=1+\frac{9(11a+b)}{a+b+c}.$$
@@ -526,6 +531,7 @@ For fixed $a$ and $b$, a larger $c$ makes this smaller, so $c=9$. Then with $a=1
     "p-umd06": {
       kind: "practice",
       slug: "2006-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       hints: [String.raw`When $p$ grows, $x$ falls. What happens to $x$ when the part below $q$ grows, and when the part below $r$ grows?`],
       solution: String.raw`__Alternating directions.__ Write $x=\dfrac1{p+\frac1{T_q}}$, where $T_q=q+\frac1{T_r}$, $T_r=r+\frac1{T_s}$ and $T_s=s+\frac1t$. Making $p$ larger makes $x$ smaller. Making $T_q$ larger makes $\frac1{T_q}$ smaller and $x$ larger. In the same way $x$ increases with $T_s$ and decreases with $T_r$. So $x$ falls as $p$, $r$ or $t$ grows and rises as $q$ or $s$ grows.
@@ -578,6 +584,7 @@ __The two ends are different in kind.__ At $r=0$ the cubic is $X(X^2-5X+4)=X(X-1
     "p-umd21": {
       kind: "practice",
       slug: "2021-umd-hsmc-part-i-16",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`__Necessary.__ Two distinct real roots each need $a^2>4b$ and $b^2>4a$. Then $a^4>16b^2>64a$, so $a^3>64$ and $a>4$.
 
@@ -616,6 +623,7 @@ The symmetric guess $p=q$ is right here, but only because $t$ is monotonic in $u
     "p-ahsme84": {
       kind: "practice",
       slug: "1984-ahsme-24",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`Real roots need $a^2\ge8b$ and $4b^2\ge4a$, that is $b^2\ge a$. Then $a^4\ge64b^2\ge64a$, so $a\ge4$, and $b\ge\sqrt a\ge2$. Hence $a+b\ge6$. Both equalities hold at $a=4$, $b=2$, where $16=8\cdot2$ and $4=4$. The smallest value is $6$, choice $\boxed{\text{(E)}}$.`
     },
@@ -679,6 +687,7 @@ __The objective is linear in $c$.__ $\sum x_i^3=-a+b+8c=-(40-c)+(59-3c)+8c=19+6c
     "p-amc05": {
       kind: "practice",
       slug: "2005-amc-12b-20",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`__Balance.__ The eight numbers add to $8$. If one group adds to $u$, the value is $u^2+(8-u)^2=2(u-4)^2+32$, smallest when $u$ is as close to $4$ as possible.
 
@@ -773,6 +782,7 @@ using $P\le\frac{s^2}3=\frac13$. If $4P<1$, then $P-2r\le P<\frac14<\frac7{27}$.
     "r-amc10": {
       kind: "practice",
       slug: "2010-amc-12b-14",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`The sums $a+b$, $c+d$ and $d+e$ are each at most $M$, and together they cover $a+b+c+d+e=2010$ with $d$ counted twice. So $2010<(a+b)+(c+d)+(d+e)\le3M$, and $M\ge671$. The list $670,1,670,1,668$ has sum $2010$ and largest adjacent sum $671$. The answer is $671$, choice $\boxed{\text{(B)}}$.`
     },
@@ -786,6 +796,7 @@ using $P\le\frac{s^2}3=\frac13$. If $4P<1$, then $P-2r\le P<\frac14<\frac7{27}$.
     "r-umd07": {
       kind: "practice",
       slug: "2007-umd-hsmc-part-i-24",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Let $T=x_1+\dots+x_{2007}$ and let $k$ be the number of nonzero $x_i$. Then $T^2=k+2S$, so $S=\frac{T^2-k}2\ge\frac{-2007}2$, and since $S$ is a whole number, $S\ge-1003$. Taking $1003$ entries $1$, $1003$ entries $-1$ and one $0$ gives $T=0$, $k=2006$ and $S=-1003$, choice $\boxed{\text{(A)}}$.`
     },

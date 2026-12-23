@@ -393,7 +393,7 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       kind: "example",
       slug: "2006-hmmt-february-combinatorics-5",
       answer: "125",
-      solution: String.raw`__The gaps.__ Mark the six freshmen with handouts. A freshman without one can read a neighbour's exactly when the run of freshmen without handouts containing them has length at most $2$. So the condition is that each of the six gaps between consecutive handouts, around the circle, has size $0$, $1$ or $2$ ({{ref:fig:handouts}}).
+      solution: String.raw`__The gaps.__ Mark the six freshmen with handouts. A freshman without one can read a neighbor's exactly when the run of freshmen without handouts containing them has length at most $2$. So the condition is that each of the six gaps between consecutive handouts, around the circle, has size $0$, $1$ or $2$ ({{ref:fig:handouts}}).
 
 __Mark and compose.__ Count pairs (distribution, marked freshman with a handout). Put the mark on any of the $15$ seats; reading the gaps clockwise from it gives $h_1+\cdots+h_6=9$ with $0\le h_i\le2$, which by {{ref:caps}} has
 $$\begin{aligned}&\binom{14}5-6\binom{11}5+15\binom85-20\binom55\\&\quad=2002-2772+840-20=50\end{aligned}$$
@@ -409,7 +409,7 @@ __Divide by the marks.__ Each distribution has six marks, so the count is $\frac
     },
     "p-circ": {
       kind: "practice",
-      title: "No two neighbours at a round table",
+      title: "No two neighbors at a round table",
       answer: "105",
       problem: String.raw`In how many ways can $4$ of the $12$ seats at a round table be chosen so that no two chosen seats are next to each other?`,
       solution: String.raw`{{ref:cyclic}} with $n=12$, $k=4$, $g=1$: $\frac{12}4\binom{7}3=3\cdot35=\boxed{105}$. {{ref:fig:circ12}} shows one of the choices.
@@ -437,7 +437,7 @@ __Divide by the marks.__ Each distribution has six marks, so the count is $\frac
       answer: "235",
       solution: String.raw`__Compress the pair.__ In a subset with exactly one consecutive pair $\{p,p+1\}$, merge the pair into one element $p$ and shift every larger element down by one. The result is a subset of $\{1,\dots,9\}$ with no two consecutive elements and one marked element; expanding the marked element back reverses the map.
 
-__Count.__ A $j$-element subset of $\{1,\dots,9\}$ without neighbours, with a marked element, can be chosen in $j\binom{10-j}j$ ways. Over $j=1,\dots,5$: $9+56+105+60+5=\boxed{235}$.`
+__Count.__ A $j$-element subset of $\{1,\dots,9\}$ without neighbors, with a marked element, can be chosen in $j\binom{10-j}j$ ways. Over $j=1,\dots,5$: $9+56+105+60+5=\boxed{235}$.`
     },
     "p-amc06": {
       kind: "practice",
@@ -559,7 +559,7 @@ The total is $2520+672+315=\boxed{3507}$.`
       kind: "practice",
       slug: "1990-aime-9",
       answer: "73",
-      solution: String.raw`A sequence with $k$ heads and no two consecutive is a choice of $k$ of the $10$ positions with no two neighbours, $\binom{11-k}k$ ways by the staircase. Over $k=0,\dots,5$: $1+10+36+56+35+6=144$. The probability is $\frac{144}{1024}=\frac9{64}$, and $i+j=\boxed{73}$.`
+      solution: String.raw`A sequence with $k$ heads and no two consecutive is a choice of $k$ of the $10$ positions with no two neighbors, $\binom{11-k}k$ ways by the staircase. Over $k=0,\dots,5$: $1+10+36+56+35+6=144$. The probability is $\frac{144}{1024}=\frac9{64}$, and $i+j=\boxed{73}$.`
     },
     "r-amc08": {
       kind: "practice",

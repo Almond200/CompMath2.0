@@ -17,7 +17,7 @@ The pattern says $8$. But draw it: you never get more than $7$.
 The same reason works for every cut. The $n$th cut crosses at most $n-1$ older cuts. It has at most $n$ parts, and it adds at most $n$ pieces. If no two cuts are parallel and no three pass through one point, it adds exactly $n$. So the largest numbers are
 $$\begin{aligned}&1,\quad1+1=2,\quad2+2=4,\\&4+3=7,\quad7+4=11.\end{aligned}$$
 
-The first three numbers fit two rules, "double it" and "add $n$". Numbers alone can't tell us which rule is right. We need a reason. This is the main point of the chapter: a pattern is a good guess, and the reason comes from the way in which the sequence is made.
+The first three numbers fit two rules, "double it" and "add $n$". Numbers alone cannot tell us which rule is right. We need a reason. This is the main point of the chapter: a pattern is a good guess, and the reason comes from the way in which the sequence is made.
 
 When we know the rule, a new question comes up. How many pieces do $100$ cuts give? Nobody wants to add a hundred numbers. We look for formulas that jump directly to the term or to the sum that we need.
 
@@ -100,25 +100,27 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 ### Practice
 
-{{item:p-88j}}
-
-{{item:p-15t}}
-
-{{item:p-22j}}
-
 {{item:p-16c}}
 
 {{item:p-02c}}
 
 {{item:p-04c}}
 
-{{item:p-10u}}
+{{item:p-88j}}
 
 {{item:p-04d}}
+
+{{item:p-15t}}
+
+{{item:p-22j}}
+
+{{item:p-10u}}
 
 {{item:p-19u}}
 
 {{item:p-16j}}
+
+{{item:p-05f}}
 
 {{item:p-04t}}
 
@@ -136,15 +138,13 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-12a}}
 
-{{item:p-70a}}
-
 {{item:p-61a}}
+
+{{item:p-70a}}
 
 {{item:p-97a}}
 
 {{item:p-90a}}
-
-{{item:p-05f}}
 
 {{item:p-86i}}
 
@@ -159,9 +159,9 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 {{item:p-23j}}`
     },
     "A1.9.2": {
-      body: String.raw`A sheet of paper is folded again and again. Each fold doubles the number of layers: $1,2,4,8,16,\dots$ Here neighboring terms don't have the same difference, but they have the same ratio.
+      body: String.raw`A sheet of paper is folded again and again. Each fold doubles the number of layers: $1,2,4,8,16,\dots$ Here neighboring terms do not have the same difference, but they have the same ratio.
 
-A sequence is __geometric__ if its first term isn't $0$ and each term is the term before it times a fixed number $r\ne0$. This number is the __common ratio__. From the first term to the $n$th there are again $n-1$ steps, so
+A sequence is __geometric__ if its first term is not $0$ and each term is the term before it times a fixed number $r\ne0$. This number is the __common ratio__. From the first term to the $n$th there are again $n-1$ steps, so
 $$a_n=a_1r^{n-1}.$$
 
 {{fig:grow}}
@@ -203,9 +203,9 @@ If $n$ is odd, then also
 $$\begin{aligned}a^n+b^n=(a+b)(&a^{n-1}-a^{n-2}b+\dots\\&-ab^{n-2}+b^{n-1}).\end{aligned}$$
 :::
 
-__Proof.__ Multiply out the first right side. The factor $a$ gives $a^n+a^{n-1}b+\dots+ab^{n-1}$. The factor $-b$ gives $-a^{n-1}b-\dots-ab^{n-1}-b^n$. Everything between $a^n$ and $-b^n$ cancels. This also covers $b=0$, where we couldn't divide. For the second line replace $b$ by $-b$. If $n$ is odd, then $(-b)^n=-b^n$. $\square$
+__Proof.__ Multiply out the first right side. The factor $a$ gives $a^n+a^{n-1}b+\dots+ab^{n-1}$. The factor $-b$ gives $-a^{n-1}b-\dots-ab^{n-1}-b^n$. Everything between $a^n$ and $-b^n$ cancels. This also covers $b=0$, where we could not divide. For the second line replace $b$ by $-b$. If $n$ is odd, then $(-b)^n=-b^n$. $\square$
 
-For $n=2$ and $n=3$ these are the factorizations of A1.1. For an even $n$ the second line is wrong. For example, $2^2+1^2=5$ isn't a multiple of $2+1=3$.
+For $n=2$ and $n=3$ these are the factorizations of A1.1. For an even $n$ the second line is wrong. For example, $2^2+1^2=5$ is not a multiple of $2+1=3$.
 
 {{item:c-gp}}
 
@@ -221,15 +221,21 @@ For $n=2$ and $n=3$ these are the factorizations of A1.1. For an even $n$ the se
 
 ### Practice
 
+{{item:g-04c}}
+
+{{item:g-11f}}
+
 {{item:g-04t}}
 
 {{item:g-99u}}
 
-{{item:g-04c}}
-
 {{item:g-22j}}
 
+{{item:g-13l}}
+
 {{item:g-08j}}
+
+{{item:g-24m}}
 
 {{item:g-11b}}
 
@@ -237,23 +243,17 @@ For $n=2$ and $n=3$ these are the factorizations of A1.1. For an even $n$ the se
 
 {{item:g-09a}}
 
-{{item:g-50a}}
-
 {{item:g-03b}}
+
+{{item:g-50a}}
 
 {{item:g-64a}}
 
-{{item:g-11f}}
-
 {{item:g-09b}}
-
-{{item:g-13l}}
 
 {{item:g-11r}}
 
 {{item:g-02b}}
-
-{{item:g-24m}}
 
 {{item:g-20m}}
 
@@ -356,9 +356,29 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 ### Practice
 
+{{item:t-12c}}
+
+{{item:t-06c}}
+
+{{item:t-21b}}
+
+{{item:t-02f}}
+
 {{item:t-85j}}
 
 {{item:t-08a}}
+
+{{item:t-23m}}
+
+{{item:t-22s}}
+
+{{item:t-10c}}
+
+{{item:t-11c}}
+
+{{item:t-11d}}
+
+{{item:t-14c}}
 
 {{item:t-97j}}
 
@@ -366,25 +386,11 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 {{item:t-59a}}
 
-{{item:t-12c}}
-
-{{item:t-06c}}
-
 {{item:t-00l}}
 
 {{item:t-22j}}
 
 {{item:t-19j}}
-
-{{item:t-23m}}
-
-{{item:t-21b}}
-
-{{item:t-02f}}
-
-{{item:t-22s}}
-
-{{item:t-10c}}
 
 {{item:t-57a}}
 
@@ -394,13 +400,7 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 {{item:t-16m}}
 
-{{item:t-11c}}
-
-{{item:t-11d}}
-
 {{item:t-26a}}
-
-{{item:t-14c}}
 
 {{item:t-79a}}
 
@@ -452,7 +452,7 @@ For $r=1$ the rule is $a_{n+1}=a_n+s$, and the sequence is arithmetic.
 Many rules lead back to numbers that we have seen already. Then the sequence runs in a circle, and we can calculate a far term from a remainder. But we have to be careful about what must repeat. Here are three rules.
 
 - The next term depends only on the last term. If one number occurs a second time, everything after it repeats.
-- The next term depends on the last two terms. Then one number isn't enough. A pair of neighboring terms must occur again.
+- The next term depends on the last two terms. Then one number is not enough. A pair of neighboring terms must occur again.
 - The rule changes from step to step. For example, double in the first step, subtract $6$ in the second, double in the third, and so on. If we start with $4$, we get $4,8,2,4,-2,-4,-10,\dots$ The number $4$ comes back, but nothing repeats. After the first $4$ we double, and after the second $4$ we subtract.
 
 The __state__ is everything that we need to know to continue. In the three cases it is the last number, the last two numbers, and the last number together with the kind of the next step.
@@ -484,25 +484,29 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-15c}}
 
-{{item:s-21g}}
-
-{{item:s-66a}}
-
 {{item:s-06f}}
-
-{{item:s-94a}}
-
-{{item:s-13a}}
 
 {{item:s-05c}}
 
 {{item:s-06c}}
 
+{{item:s-22f}}
+
+{{item:s-25c}}
+
+{{item:s-21g}}
+
+{{item:s-66a}}
+
+{{item:s-94a}}
+
+{{item:s-13a}}
+
+{{item:s-17a}}
+
 {{item:s-70a}}
 
 {{item:s-58a}}
-
-{{item:s-22f}}
 
 {{item:s-11a}}
 
@@ -510,13 +514,11 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-17u}}
 
-{{item:s-25c}}
+{{item:s-25a}}
 
 {{item:s-95a}}
 
 {{item:s-05b}}
-
-{{item:s-17a}}
 
 {{item:s-23b}}
 
@@ -527,8 +529,6 @@ If there are only finitely many states, then one of them must come back at last,
 {{item:s-24a}}
 
 {{item:s-21a}}
-
-{{item:s-25a}}
 
 {{item:s-93a}}`
     },
@@ -541,27 +541,27 @@ The colored area in {{ref:fig:half}} is
 $$\frac12+\frac14+\frac18+\frac1{16}+\cdots$$
 After $n$ steps the uncolored part is $\frac1{2^n}$, so the sum of the first $n$ terms is $1-\frac1{2^n}$. It never becomes $1$. But it comes as near to $1$ as we like, and it stays there. We say that the infinite sum is $1$.
 
-So an infinite sum isn't a very long addition. It is the number that the sums $S_1,S_2,S_3,\dots$ approach. If there is no such number, then the infinite sum doesn't exist.
+So an infinite sum is not a very long addition. It is the number that the sums $S_1,S_2,S_3,\dots$ approach. If there is no such number, then the infinite sum does not exist.
 
 ### Small powers
 
 For a geometric sequence we know $S_n$. For $r\ne1$ we write it in two parts:
 $$S_n=a_1\cdot\frac{1-r^n}{1-r}=\frac{a_1}{1-r}-\frac{a_1}{1-r}\cdot r^n.$$
-The first part doesn't depend on $n$. The second part is the error, and everything depends on $r^n$.
+The first part does not depend on $n$. The second part is the error, and everything depends on $r^n$.
 
 Do the powers of $0.9$ really become as small as we like? They shrink slowly: $0.9^7\approx0.478$. But this is less than $\frac12$. So every seven steps halve the power at least once more, and $0.9^{70}<\frac1{2^{10}}<\frac1{1000}$.
 
 :::theorem thm-inf | Infinite geometric sums | theorem on infinite geometric sums
 Let $a_1\ne0$. If $|r|<1$, then
 $$a_1+a_1r+a_1r^2+\cdots=\frac{a_1}{1-r}.$$
-If $|r|\ge1$, then the infinite sum doesn't exist.
+If $|r|\ge1$, then the infinite sum does not exist.
 :::
 
 __Proof.__ Let $0<|r|<1$. Then $\frac1{|r|}=1+h$ with some $h>0$. We have $(1+h)^2=1+2h+h^2\ge1+2h$. Each further factor $1+h$ adds at least $h$, because it multiplies a number that is at least $1$. So $(1+h)^m\ge1+mh$ for every positive integer $m$. Choose $m$ so large that $mh\ge1$. Then $(1+h)^m\ge2$, which means $|r|^m\le\frac12$. Each block of $m$ more factors halves the power at least, so $|r|^n$ becomes smaller than every positive number. The error disappears, and $\frac{a_1}{1-r}$ is left. For $r=0$ the sum is $a_1$.
 
-Now let $|r|\ge1$. Then no term is nearer to $0$ than $a_1$. So neighboring sums always differ by at least $|a_1|$, and they can't all come close to one number. $\square$
+Now let $|r|\ge1$. Then no term is nearer to $0$ than $a_1$. So neighboring sums always differ by at least $|a_1|$, and they cannot all come close to one number. $\square$
 
-For $r=1$ the sums are $a_1,2a_1,3a_1,\dots$ For $r=-1$ they jump between $a_1$ and $0$. Someone may write $S=1-1+1-1+\cdots$, note that $1-S=S$, and get $S=\frac12$. This calculation assumes that $S$ is a number. But the sum doesn't exist, so it proves nothing. The formula may be used only after the test $|r|<1$.
+For $r=1$ the sums are $a_1,2a_1,3a_1,\dots$ For $r=-1$ they jump between $a_1$ and $0$. Someone may write $S=1-1+1-1+\cdots$, note that $1-S=S$, and get $S=\frac12$. This calculation assumes that $S$ is a number. But the sum does not exist, so it proves nothing. The formula may be used only after the test $|r|<1$.
 
 ### Repeating decimals
 
@@ -569,11 +569,11 @@ The decimal $0.272727\dots$ is an infinite geometric sum with $a_1=\frac{27}{100
 $$0.\overline{27}=\frac{0.27}{1-0.01}=\frac{27}{99}=\frac3{11}.$$
 If the period starts later, split the number. For example, $0.1\overline{36}=\frac1{10}+\frac1{10}\cdot\frac{36}{99}=\frac1{10}+\frac2{55}=\frac3{22}$.
 
-In the same way $0.\overline9=\frac{0.9}{1-0.1}=1$. This isn't "almost $1$". It is another way to write $1$.
+In the same way $0.\overline9=\frac{0.9}{1-0.1}=1$. This is not "almost $1$". It is another way to write $1$.
 
 ### Several sums in one
 
-Many infinite sums aren't geometric, but they consist of geometric sums. Look for one of these ways.
+Many infinite sums are not geometric, but they consist of geometric sums. Look for one of these ways.
 
 - Separate the terms with odd and even index.
 - Take groups of two or three terms. The groups may form a geometric sequence.
@@ -601,17 +601,23 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 {{item:i-62b}}
 
+{{item:i-23h}}
+
+{{item:i-15l}}
+
+{{item:i-19m}}
+
+{{item:i-09d}}
+
 {{item:i-51a}}
 
 {{item:i-53a}}
 
-{{item:i-23h}}
+{{item:i-11u}}
+
+{{item:i-10c}}
 
 {{item:i-25j}}
-
-{{item:i-15l}}
-
-{{item:i-11u}}
 
 {{item:i-51b}}
 
@@ -619,15 +625,9 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 {{item:i-59a}}
 
-{{item:i-19m}}
-
 {{item:i-67a}}
 
-{{item:i-09d}}
-
 {{item:i-52b}}
-
-{{item:i-10c}}
 
 {{item:i-11s}}
 
@@ -635,9 +635,9 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 {{item:i-52a}}
 
-{{item:i-70a}}
-
 {{item:i-62a}}
+
+{{item:i-70a}}
 
 {{item:i-05i}}
 
@@ -662,7 +662,7 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 - The same percentage in each step: a geometric sequence.
 - Sums of $10$, $20$, $30$ terms: compare blocks.
 - A denominator that is a product with a fixed gap: split it into a difference.
-- Long products of fractions: write a few factors and look for cancelling.
+- Long products of fractions: write a few factors and look for canceling.
 - A rule with "the term before it" and a very large index: calculate some terms and look for a repeating state.
 - "Forever", "without end" or three dots at the end: an infinite sum. Test $|r|<1$ first.
 
@@ -671,7 +671,7 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 - Using $n$ steps where there are $n-1$.
 - Continuing a pattern without a reason.
 - Forgetting the negative ratio when $r^2$ is known.
-- Cancelling in a telescoping sum without writing the last two terms.
+- Canceling in a telescoping sum without writing the last two terms.
 - Believing that a sequence repeats because one number comes back.
 - Forgetting the terms before the repeating part when you calculate the remainder.
 - Counting the first drop of a bouncing ball twice.
@@ -693,7 +693,7 @@ In this chapter the sum $1+r+\dots+r^{n-1}$ factored $r^n-1$. This is an identit
       q: String.raw`An arithmetic sequence has $10$ terms. We keep the first term and make the common difference larger by $1$. How much larger does the sum become?`,
       choices: [String.raw`$9$`, String.raw`$10$`, String.raw`$45$`, String.raw`$55$`],
       answer: "C",
-      solution: String.raw`The first term doesn't change. The second grows by $1$, the third by $2$, and the tenth by $9$, because there are $9$ steps up to it. Together this is $1+2+\dots+9=45$.`
+      solution: String.raw`The first term does not change. The second grows by $1$, the third by $2$, and the tenth by $9$, because there are $9$ steps up to it. Together this is $1+2+\dots+9=45$.`
     },
     "ex-09a": {
       kind: "example", slug: "2009-amc-12a-7",
@@ -731,7 +731,7 @@ If only positive integers were allowed, the answer would be smaller. Then $b\ge 
 $$n^2=836-715=121,\qquad n=11.$$
 The number of terms is odd, so the middle term is the average $\frac{715}{11}=65$. The average of the first and the last term is also $65$, so their sum is $130$. Together this is $195$.
 
-We never found the common difference. The problem doesn't tell us enough to do so, and we don't need it.`
+We never found the common difference. The problem does not tell us enough to do so, and we do not need it.`
     },
     "p-88j": {
       kind: "practice", slug: "1988-ajhsme-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -763,7 +763,7 @@ We never found the common difference. The problem doesn't tell us enough to do s
     },
     "p-04d": {
       kind: "practice", slug: "2004-columbus-state-tournament-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take out common factors. The numerator is $3(1-2+3-\dots-668)$, because $2004=3\cdot668$. The denominator is $7(1-2+3-\dots-668)$, because $4676=7\cdot668$. The brackets are equal. They aren't $0$, because each of the $334$ pairs $1-2$, $3-4$, … gives $-1$. So the quotient is $\frac37$, choice (D).`
+      solution: String.raw`Take out common factors. The numerator is $3(1-2+3-\dots-668)$, because $2004=3\cdot668$. The denominator is $7(1-2+3-\dots-668)$, because $4676=7\cdot668$. The brackets are equal. They are not $0$, because each of the $334$ pairs $1-2$, $3-4$, … gives $-1$. So the quotient is $\frac37$, choice (D).`
     },
     "p-19u": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-9", answer: "C", prompt: "Enter the letter of your choice.",
@@ -867,7 +867,7 @@ From $a_2=a_1+17\le20$ we get $a_1\le3$. From $a_{15}=a_1+238\ge241$ we get $a_1
     "c-gp": {
       kind: "checkpoint",
       q: String.raw`Three numbers, none of them $0$, are neighboring terms of an arithmetic sequence. In the same order they are neighboring terms of a geometric sequence. What follows?`,
-      choices: [String.raw`All three numbers are equal.`, String.raw`The ratio is $2$.`, String.raw`The numbers have different signs.`, String.raw`Such numbers don't exist.`],
+      choices: [String.raw`All three numbers are equal.`, String.raw`The ratio is $2$.`, String.raw`The numbers have different signs.`, String.raw`Such numbers do not exist.`],
       answer: "A",
       solution: String.raw`Let the numbers be $a,b,c$. Then $b=\frac{a+c}2$ and $b^2=ac$. Together $(a+c)^2=4ac$, which means $(a-c)^2=0$. So $a=c$, and then $b=a$. Equal numbers such as $5,5,5$ have the difference $0$ and the ratio $1$.`
     },
@@ -903,7 +903,7 @@ If we only think of growing sequences, we miss the second solution.`
     "ex-11g": {
       kind: "example", slug: "2011-aime-ii-5",
       title: "Blocks of 2011 terms",
-      solution: String.raw`We can't find the first term and the ratio with such an index, and we don't need them. Look at blocks of $2011$ terms.
+      solution: String.raw`We cannot find the first term and the ratio with such an index, and we do not need them. Look at blocks of $2011$ terms.
 
 The first block has the sum $200$. The first two blocks together have the sum $380$, so the second block has the sum $180$. The block sums form a geometric sequence with the ratio $\frac{180}{200}=\frac9{10}$. So the third block has the sum $162$.
 
@@ -935,7 +935,7 @@ This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then the {{ref:
     },
     "g-22j": {
       kind: "practice", slug: "2022-amc-8-9", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The difference to the room is $212-68=144$ degrees at the start. After $15$ minutes it has been halved three times: $\frac{144}8=18$. So the temperature is $68+18=86$ degrees, choice (B). The temperature itself isn't halved.`
+      solution: String.raw`The difference to the room is $212-68=144$ degrees at the start. After $15$ minutes it has been halved three times: $\frac{144}8=18$. So the temperature is $68+18=86$ degrees, choice (B). The temperature itself is not halved.`
     },
     "g-08j": {
       kind: "practice", slug: "2008-amc-8-12", answer: "C", prompt: "Enter the letter of your choice.",
@@ -963,7 +963,7 @@ This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then the {{ref:
     },
     "g-64a": {
       kind: "practice", slug: "1964-ahsme-6", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We need $(2x+2)^2=x(3x+3)$, so $4(x+1)^2=3x(x+1)$. One solution is $x=-1$. But then the second and the third number are $0$, which isn't allowed in a geometric sequence. Otherwise divide by $x+1$: $4x+4=3x$, so $x=-4$. The terms are $-4,-6,-9$ with the ratio $\frac32$. The fourth term is $-13\frac12$, choice (B).`
+      solution: String.raw`We need $(2x+2)^2=x(3x+3)$, so $4(x+1)^2=3x(x+1)$. One solution is $x=-1$. But then the second and the third number are $0$, which is not allowed in a geometric sequence. Otherwise divide by $x+1$: $4x+4=3x$, so $x=-4$. The terms are $-4,-6,-9$ with the ratio $\frac32$. The fourth term is $-13\frac12$, choice (B).`
     },
     "g-11f": {
       kind: "practice", slug: "2011-fermat-contest-20", answer: "A", prompt: "Enter the letter of your choice.",
@@ -975,7 +975,7 @@ This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then the {{ref:
     },
     "g-13l": {
       kind: "practice", slug: "2013-lehigh-math-contest-13", answer: "3", prompt: "Enter a number.",
-      solution: String.raw`Think of two blocks with five terms each. The second block is $r^5$ times the first one. So the sum of ten terms is $1+r^5$ times the first block. (The first block isn't $0$. Otherwise $r^5=1$, so $r=1$, and then the sum of equal terms would be $0$.) From $1+r^5=244$ we get $r^5=243$ and $r=3$.`
+      solution: String.raw`Think of two blocks with five terms each. The second block is $r^5$ times the first one. So the sum of ten terms is $1+r^5$ times the first block. (The first block is not $0$. Otherwise $r^5=1$, so $r=1$, and then the sum of equal terms would be $0$.) From $1+r^5=244$ we get $r^5=243$ and $r=3$.`
     },
     "g-11r": {
       kind: "practice", slug: "2011-arml-individual-3", answer: "4/17", prompt: "Enter a fraction.",
@@ -993,7 +993,7 @@ The sequence is increasing, so $d\ne0$ and $d=a$. The last number is $4a$, and t
     },
     "g-20m": {
       kind: "practice", slug: "2020-mmaths-individual-2", answer: "75", prompt: "Enter a number.",
-      solution: String.raw`From the first sequence $c=2b-1$, and from the second $b=c^2$. So $c=2c^2-1$, or $(2c+1)(c-1)=0$. For $c=1$ we get $b=1$, which isn't allowed. So $c=-\frac12$ and $b=\frac14$, and $100(b-c)=100\cdot\frac34=75$.`
+      solution: String.raw`From the first sequence $c=2b-1$, and from the second $b=c^2$. So $c=2c^2-1$, or $(2c+1)(c-1)=0$. For $c=1$ we get $b=1$, which is not allowed. So $c=-\frac12$ and $b=\frac14$, and $100(b-c)=100\cdot\frac34=75$.`
     },
     "g-18s": {
       kind: "practice", slug: "2018-smt-algebra-2", answer: "12", prompt: "Enter a number.",
@@ -1013,7 +1013,7 @@ The sequence is increasing, so $d\ne0$ and $d=a$. The last number is $4a$, and t
     },
     "g-12i": {
       kind: "practice", slug: "2012-aime-ii-2", answer: "363", prompt: "Enter a number.",
-      solution: String.raw`Let $r$ be the common ratio. From $27r^{14}=99r^{10}$ we get $r^4=\frac{99}{27}=\frac{11}3$. We need $a_9=27r^8=27\cdot\frac{121}9=363$. The number $r$ itself isn't needed.`
+      solution: String.raw`Let $r$ be the common ratio. From $27r^{14}=99r^{10}$ we get $r^4=\frac{99}{27}=\frac{11}3$. We need $a_9=27r^8=27\cdot\frac{121}9=363$. The number $r$ itself is not needed.`
     },
     "g-07d": {
       kind: "practice", slug: "2007-duke-math-meet-individual-5", answer: "128/255", prompt: "Enter a fraction.",
@@ -1064,7 +1064,7 @@ The left side becomes smaller when $k$ grows. For $k+1=1999$ it is $\frac1{1999}
       title: "Look for the difference",
       solution: String.raw`Here $n!$ means $1\cdot2\cdot3\cdots n$. For example, $3!=6$ and $4!=24$. So $(k+1)!=(k+1)\cdot k!$.
 
-The term $\frac k{(k+1)!}$ isn't a difference yet. The $k$ above is almost $k+1$, so write $k=(k+1)-1$:
+The term $\frac k{(k+1)!}$ is not a difference yet. The $k$ above is almost $k+1$, so write $k=(k+1)-1$:
 $$\frac{(k+1)-1}{(k+1)!}=\frac1{k!}-\frac1{(k+1)!}.$$
 Now the sum for $k=1,\dots,2021$ telescopes to $\frac1{1!}-\frac1{2022!}$. So $a=1$ and $b=2022$, and $a+b=2023$, choice (D).`
     },
@@ -1222,7 +1222,7 @@ The {{ref:thm-one}} confirms it: for $n=0$ we get $2$, and $2(5\cdot2^n-3)+3=5\c
 
 After six steps it shows $5\cdot64-3=317$.
 
-A number $T$ occurs exactly when $\frac{T+3}5$ is one of the numbers $1,2,4,8,\dots$ For $T=1277$ we get $\frac{1280}5=256=2^8$, so the machine shows $1277$ after eight steps. For $T=1278$ the quotient $\frac{1281}5$ isn't an integer, so $1278$ never occurs.
+A number $T$ occurs exactly when $\frac{T+3}5$ is one of the numbers $1,2,4,8,\dots$ For $T=1277$ we get $\frac{1280}5=256=2^8$, so the machine shows $1277$ after eight steps. For $T=1278$ the quotient $\frac{1281}5$ is not an integer, so $1278$ never occurs.
 
 A list of numbers would answer the question about $1277$, too. But only the formula gives a test for every $T$.`
     },
@@ -1259,7 +1259,7 @@ The next term depends on two terms, and the pair $1,3$ has come back. So the per
 
 The sum of one period is $1+3+2-1-3-2=0$. We have $100=16\cdot6+4$, so $16$ complete periods add $0$. The last four terms are $1,3,2,-1$. Their sum is $5$, choice (A).
 
-The period doesn't depend on the start. From $x,y$ we get $y-x,-x,-y,x-y$ and then $x,y$ again.`
+The period does not depend on the start. From $x,y$ we get $y-x,-x,-y,x-y$ and then $x,y$ again.`
     },
     "ex-12l": {
       kind: "example", slug: "2012-lehigh-math-contest-10",
@@ -1390,7 +1390,7 @@ For $m=45$ this is $1+45\cdot44=1981$. The next climb goes to $46$ and takes $45
     "c-inf": {
       kind: "checkpoint",
       q: String.raw`A student says: "Every sum $\frac12+\frac14+\dots+\frac1{2^n}$ is less than $1$. So the infinite sum is less than $1$, too." What do you answer?`,
-      choices: [String.raw`The student is right.`, String.raw`The infinite sum is the number that the finite sums approach, and this is $1$.`, String.raw`The infinite sum is a little greater than $1$.`, String.raw`The infinite sum doesn't exist, because the addition never ends.`],
+      choices: [String.raw`The student is right.`, String.raw`The infinite sum is the number that the finite sums approach, and this is $1$.`, String.raw`The infinite sum is a little greater than $1$.`, String.raw`The infinite sum does not exist, because the addition never ends.`],
       answer: "B",
       solution: String.raw`The finite sums are $1-\frac1{2^n}$. They are all less than $1$, but no smaller number works: they pass $0.999$ and every other number below $1$. The number that they approach is $1$, and this is what "infinite sum" means.`
     },
@@ -1410,14 +1410,14 @@ If you take $\dfrac{40}{1-\frac34}=160$ and double it, you count the first drop 
     "ex-75i": {
       kind: "example", slug: "1975-ahsme-16",
       title: "Integers decide",
-      solution: String.raw`Let the first term be $a$ and the ratio $\frac1n$. If $n=1$, the sum doesn't exist, so $n\ge2$. The {{ref:thm-inf}} gives
+      solution: String.raw`Let the first term be $a$ and the ratio $\frac1n$. If $n=1$, the sum does not exist, so $n\ge2$. The {{ref:thm-inf}} gives
 $$\frac a{1-\frac1n}=3,\qquad\text{so}\qquad a=3-\frac3n.$$
 Since $a$ is an integer, $n$ is a divisor of $3$. So $n=3$ and $a=2$. The first two terms have the sum $2+\frac23=\frac83$, choice (C).`
     },
     "ex-08c": {
       kind: "example", slug: "2008-columbus-state-tournament-47",
       title: "A sum of geometric sums",
-      solution: String.raw`The terms aren't geometric, because of the factors $1,2,3,\dots$ But $3a^3$ is $a^3+a^3+a^3$. Write the terms in rows:
+      solution: String.raw`The terms are not geometric, because of the factors $1,2,3,\dots$ But $3a^3$ is $a^3+a^3+a^3$. Write the terms in rows:
 $$\begin{aligned}&a+a^2+a^3+a^4+\cdots\\&\phantom{a+{}}a^2+a^3+a^4+\cdots\\&\phantom{a+a^2+{}}a^3+a^4+\cdots\end{aligned}$$
 and so on. The column with $a^k$ has $k$ entries, as it should. The rows are geometric with the ratio $a$, and their sums are
 $$\frac a{1-a},\quad\frac{a^2}{1-a},\quad\frac{a^3}{1-a},\quad\dots$$
@@ -1480,7 +1480,7 @@ There is also a way without the infinite sum. In every round the three parts hav
     },
     "i-50a": {
       kind: "practice", slug: "1950-ahsme-43", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take pairs: $\frac17+\frac2{49}=\frac9{49}$. Each pair is $\frac1{49}$ of the pair before it. The sum is $\frac9{49}\div\frac{48}{49}=\frac9{48}=\frac3{16}$. This isn't one of the first four choices, so the answer is (E).`
+      solution: String.raw`Take pairs: $\frac17+\frac2{49}=\frac9{49}$. Each pair is $\frac1{49}$ of the pair before it. The sum is $\frac9{49}\div\frac{48}{49}=\frac9{48}=\frac3{16}$. This is not one of the first four choices, so the answer is (E).`
     },
     "i-59a": {
       kind: "practice", slug: "1959-ahsme-49", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1668,7 +1668,7 @@ For $k=486$ the other factor is $3^6=729$. This gives $2a=729-485=244$ and $a=12
 $$\frac{a_{11}}{b_{11}}=\frac{S_{21}}{T_{21}}=\frac{7\cdot21+1}{4\cdot21+27}=\frac{148}{111}=\frac43.$$
 The answer is choice (A).
 
-It isn't allowed to put $n=11$ into the ratio. This gives the ratio of two sums and not of two terms.`
+It is not allowed to put $n=11$ into the ratio. This gives the ratio of two sums and not of two terms.`
     },
     "ch-10r": {
       kind: "practice", slug: "2010-arml-individual-7", answer: "61", prompt: "Enter a number.",
@@ -1738,5 +1738,5 @@ So $n=4$ and $z=\frac1{12}$. The amount is $x=4\left(4+\frac1{12}\right)=\frac{4
     }
   },
   review: { title: "Review Problems", items: ["r-96j", "r-66b", "r-79a", "r-17a", "r-01u", "r-59b", "r-20t", "r-05l", "r-24b", "r-60a", "r-25t", "r-14a", "r-63a", "r-73a", "r-80a", "r-58a", "r-08l", "r-18f", "r-22b", "r-02a", "r-96a", "r-14t"] },
-  challenge: { title: "Challenge Problems", items: ["ch-87i", "ch-69a", "ch-10r", "ch-16h", "ch-19b", "ch-20m", "ch-17h", "ch-19h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-19b", "ch-16h", "ch-69a", "ch-87i", "ch-10r", "ch-20m", "ch-17h", "ch-19h"] }
 };

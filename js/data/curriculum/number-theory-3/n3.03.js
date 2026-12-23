@@ -11,11 +11,9 @@ What decides the gain is not the zeros but the digits in front of them. Write $x
 
 This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing else in this chapter before the Challenge Problems depends on Section 6, and of those only {{ref:h-aime25}} uses it; N3.5.3 builds on its lifting rule.
 
-### From the earlier chapters
+### What you need
 
 The chapter leans on N2.5 throughout, on the order of a unit (N2.2.3) and on N3.2's results on $a^n\equiv-1$ and on the product of the units.
-
-### What you need
 
 - $v_p(ab)=v_p(a)+v_p(b)$, and $v_p(a+b)=\min\big(v_p(a),v_p(b)\big)$ when the two valuations differ (N2.5.1).
 - Legendre's formula: $v_p(n!)=\sum_{i\ge1}\lfloor n/p^i\rfloor=\dfrac{n-s_p(n)}{p-1}$, where $s_p(n)$ is the sum of the base-$p$ digits of $n$ (N2.5.2).
@@ -70,6 +68,8 @@ The same idea answers questions about $L_nH_n$, where $L_n=\operatorname{lcm}(1,
 
 {{item:e-cancel}}
 
+### Practice
+
 {{item:p-umd21}}
 
 {{item:p-lehigh02}}
@@ -117,6 +117,8 @@ For two or more borrows the same column-by-column count works, carrying the borr
 {{fig:borrow}}
 
 {{item:c-borrow}}
+
+### Practice
 
 {{item:p-amc13}}
 
@@ -172,6 +174,8 @@ For example $s=3$ for $a=3$ (as $3^2-1=8$) and $s=2$ for $a=5$, so both have ord
 
 {{item:c-seven}}
 
+### Practice
+
 {{item:p-least}}
 
 {{item:p-period}}
@@ -217,6 +221,8 @@ A prime $q\nmid a$ divides $a^n-1$ exactly when its order divides $n$, and $a^n+
 {{item:e-fermat}}
 
 {{item:e-smt25}}
+
+### Practice
 
 {{item:p-lehigh08}}
 
@@ -272,6 +278,8 @@ The values of $k$ that reach the maximum are counted column by column, as in {{r
 
 {{item:e-maxcarry}}
 
+### Practice
+
 {{item:p-lehigh01}}
 
 {{item:p-row2026}}`
@@ -305,6 +313,8 @@ The other way to count is through a generator. Modulo an odd prime power the uni
 {{item:c-cube}}
 
 {{item:e-fifth}}
+
+### Practice
 
 {{item:p-lift}}
 
@@ -428,6 +438,7 @@ __The lesson.__ Before assigning a finite valuation to $x^n+y^n$, check whether 
     "p-umd21": {
       kind: "practice",
       slug: "2021-umd-hsmc-part-i-11",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Factor out $n!$:
 $$n!\left(1+(n+1)+(n+1)(n+2)\right)=n!\,(n+2)^2.$$
@@ -507,12 +518,14 @@ __The rest.__ $17-12-4=\boxed{1}$ entry is divisible by $9$. It is $k=8=022_3$: 
     "p-amc13": {
       kind: "practice",
       slug: "2013-amc-12b-9",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`By Legendre's formula, $12!=2^{10}3^55^27\cdot11$. The largest square divisor is $2^{10}3^45^2$, with square root $2^53^25$. The exponents add up to $5+2+1=8$, $\boxed{\textbf{(C)}}$.`
     },
     "p-ahsme77": {
       kind: "practice",
       slug: "1977-ahsme-25",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`The fives are scarcer than the twos, so $n=v_5(1005!)=201+40+8+1=250$. This is not among (A) to (D), so the answer is $\boxed{\textbf{(E)}}$.`
     },
@@ -527,18 +540,21 @@ Here the twos are scarcer: the product ends in $\boxed{161}$ zeros.`
     "p-amc8": {
       kind: "practice",
       slug: "2026-amc-8-24",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`We need $\sum_{k=1}^{51}v_7(k!)=\sum_{k=1}^{51}\left(\lfloor k/7\rfloor+\lfloor k/49\rfloor\right)$. The value $\lfloor k/7\rfloor=q$ occurs for seven values of $k$ when $1\le q\le6$, and for $k=49,50,51$ when $q=7$: $7\cdot21+3\cdot7=168$. The term $\lfloor k/49\rfloor$ adds $3$. The total is $171$, $\boxed{\textbf{(E)}}$.`
     },
     "p-ahsme65": {
       kind: "practice",
       slug: "1965-ahsme-33",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`$v_2(15!)=7+3+1=11$, $v_3(15!)=5+1=6$ and $v_5(15!)=3$. In base $12=2^2\cdot3$ the number of zeros is $\min\left(\lfloor11/2\rfloor,6\right)=5$, and in base $10$ it is $\min(11,3)=3$. So $k+h=8$, $\boxed{\textbf{(D)}}$.`
     },
     "p-umd18": {
       kind: "practice",
       slug: "2018-umd-hsmc-part-i-23",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$f(n)=v_5(n!)$ is nondecreasing, starts at $f(1)=0$ and ends at $f(2018)=403+80+16+3=502$. It changes only at multiples of $5$, by $v_5(n)$, so at $n$ it skips $v_5(n)-1$ values. The skipped values number
 $$\sum_{5\mid n\le2018}\left(v_5(n)-1\right)=80+16+3=99,$$
@@ -679,6 +695,7 @@ __Count.__ For $k\le2025$, $v_2(k)$ takes the values $0,1,\dots,10$, since $2^{1
     "p-umd04": {
       kind: "practice",
       slug: "2004-umd-hsmc-part-i-25",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`As for repunits in general, $\gcd(R_m,R_n)=R_{\gcd(m,n)}$, because $9R_m=10^m-1$. Here $\gcd(2004,666)=6$, so the gcd is $111111$, $\boxed{\textbf{(C)}}$.`
     },
@@ -730,6 +747,7 @@ __The answer.__ The least $n$ is $\max(104,105)=\boxed{105}$. Both primes need $
     "p-umd01": {
       kind: "practice",
       slug: "2001-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`By {{ref:leastfact}}, $n=2m$ with $m$ least such that $m+v_2(m!)=2m-s_2(m)\ge2001$. At $m=1003=1111101011_2$ this is $2006-8=1998$, and at $m=1004=1111101100_2$ it is $2008-7=2001$. So $n=2008$, $\boxed{\textbf{(D)}}$.`
     },
@@ -742,8 +760,9 @@ __The answer.__ The least $n$ is $\max(104,105)=\boxed{105}$. Both primes need $
     "p-amc13b": {
       kind: "practice",
       slug: "2013-amc-10b-20",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
-      solution: String.raw`$2013=3\cdot11\cdot61$. The prime $61$ must appear in some $a_i!$, so $a_1\ge61$. If $a_1\ge61$, the prime $59$ divides $a_1!$ but not $2013$, so it must be cancelled: $b_1\ge59$. So $a_1+b_1\ge120$, and both bounds are reached:
+      solution: String.raw`$2013=3\cdot11\cdot61$. The prime $61$ must appear in some $a_i!$, so $a_1\ge61$. If $a_1\ge61$, the prime $59$ divides $a_1!$ but not $2013$, so it must be canceled: $b_1\ge59$. So $a_1+b_1\ge120$, and both bounds are reached:
 $$2013=\frac{61!\cdot11!\cdot3!}{59!\cdot10!\cdot5!},$$
 since $61\cdot60\cdot11/20=2013$. So $a_1=61$, $b_1=59$ and $|a_1-b_1|=2$, $\boxed{\textbf{(B)}}$.`
     },
@@ -863,6 +882,7 @@ The total is $54+162+81=\boxed{297}$.`
     "r-ahsme98": {
       kind: "practice",
       slug: "1998-ahsme-30",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       hints: [String.raw`What must be true of the factors $2$ and $5$ of $a_k$ for its last nonzero digit to be odd?`],
       solution: String.raw`__The condition.__ $a_k=k(k+1)\cdots(k+9)$. Its last nonzero digit is odd exactly when $v_2(a_k)\le v_5(a_k)$.
@@ -878,6 +898,7 @@ The odd digit that is $4$ modulo $5$ is $9$, $\boxed{\textbf{(E)}}$.`
     "r-amc10": {
       kind: "practice",
       slug: "2010-amc-12b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       hints: [String.raw`$2010=2\cdot3\cdot5\cdot67$. Which of the four primes is scarcest in the product, and which $n$ contribute a factor $67$ at all?`],
       solution: String.raw`__The prime $67$.__ $\operatorname{pow}(n)$ is a power of $67$ exactly when $67$ is the largest prime of $n$, so $n=67s$ with every prime of $s$ at most $67$ and $s\le5300/67$, that is $s\le79$. That excludes $s=71,73,79$, leaving $76$ values. One of them, $s=67$, gives $n=67^2$ and contributes $2$; the other $75$ contribute $1$. So $v_{67}=77$.

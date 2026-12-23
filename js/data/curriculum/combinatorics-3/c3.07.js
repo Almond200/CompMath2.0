@@ -154,7 +154,7 @@ When the colors are all different, only the identity fixes a coloring, every orb
     "C3.7.5": {
       body: String.raw`### Symmetry with adjacency restrictions
 
-When neighbouring positions may not share a color, or may not both be chosen, a fixed coloring must be constant on each cycle of the symmetry and must also obey the restriction. Both conditions can be read from a smaller graph.
+When neighboring positions may not share a color, or may not both be chosen, a fixed coloring must be constant on each cycle of the symmetry and must also obey the restriction. Both conditions can be read from a smaller graph.
 
 :::theorem quotient | Fixed colorings with restrictions | rebuild the adjacency on the cycles of the symmetry
 Let $g$ be a symmetry that preserves the adjacency of the positions. Form the __quotient graph__: one vertex for each cycle of $g$, an edge between two cycles when some position of one is adjacent to some position of the other, and a __loop__ at a cycle that contains two adjacent positions. Then the colorings fixed by $g$ that obey a restriction on adjacent positions correspond to the colorings of the quotient graph that obey the same restriction, with a loop requiring a color to be allowed next to itself.
@@ -162,7 +162,7 @@ Let $g$ be a symmetry that preserves the adjacency of the positions. Form the __
 
 __Proof.__ A fixed coloring is the same as a color for each cycle. Two adjacent positions lie in the same cycle or in two cycles joined by an edge, so the restriction on all adjacent pairs is exactly the restriction on the edges and loops of the quotient.
 
-A loop is the usual way that a symmetry fixes nothing: if adjacent beads must differ and a rotation's cycle contains two neighbours, it fixes no coloring at all.
+A loop is the usual way that a symmetry fixes nothing: if adjacent beads must differ and a rotation's cycle contains two neighbors, it fixes no coloring at all.
 
 {{item:e-ring6}}
 
@@ -184,7 +184,7 @@ A loop is the usual way that a symmetry fixes nothing: if adjacent beads must di
 
 - __Orbits.__ The size of a class times the number of symmetries fixing one member is the size of the group; on a ring, a word's class has as many members as its least period, and necklaces are counted period by period.
 - __Burnside.__ The number of classes is the average number of fixed colorings, and the same average of a weight sums the weight over the classes. A rotation by $r$ of an $n$-ring has $\gcd(r,n)$ cycles.
-- __Reflections and solids.__ Axes through beads and between beads have different cycles; necklaces minus bracelets count chiral pairs. The cube has $24$ rotations in five types, found by placing one face and a neighbour.
+- __Reflections and solids.__ Axes through beads and between beads have different cycles; necklaces minus bracelets count chiral pairs. The cube has $24$ rotations in five types, found by placing one face and a neighbor.
 - __Restrictions.__ Check that every symmetry preserves every condition. A fixed coloring with an adjacency restriction is a coloring of the quotient graph on the cycles, and a loop usually forces zero.
 
 ### Looking ahead
@@ -250,6 +250,7 @@ __The answer.__ The probability is $\frac{93+22}{256}=\frac{115}{256}$, and $m+n
     "p-umd24": {
       kind: "practice",
       slug: "2024-umd-hsmc-part-i-19",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`(B). The rotations of the quilt move each of the $16$ squares around a cycle of $4$ (there is no central square), so the squares fall into $4$ classes, and a quilt that looks the same after each rotation is constant on each class: $3^4=81$ quilts. Removing those that miss a color by inclusion and exclusion, $81-3\cdot2^4+3=\boxed{36}$. {{ref:fig:umd24}} shows the four classes.
 
@@ -297,6 +298,7 @@ Dividing $924$ by $12$ would not even give an integer.`
     "p-umd14": {
       kind: "practice",
       slug: "2014-umd-hsmc-part-i-24",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`(B). By {{ref:rings}}, the identity fixes $\binom84=70$ colorings; the rotations by $1,3,5,7$ (one cycle of $8$) fix none; the rotations by $2$ and $6$ ($2$ cycles of $4$) fix $\binom21=2$ each; the rotation by $4$ ($4$ cycles of $2$) fixes $\binom42=6$. By {{ref:burnside}}, $\frac{70+2+2+6}8=\boxed{10}$. {{ref:fig:umd14}} shows colorings fixed by rotations.
 
@@ -373,12 +375,14 @@ $$\frac{729+162+243+72+162}{24}=\frac{1368}{24}=\boxed{57}.$$`
     "p-amc00": {
       kind: "practice",
       slug: "2000-amc-12-25",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`(E). The octahedron has as many rotations as the cube, $24$ (its faces correspond to the cube's vertices). With eight different colors no rotation but the identity fixes a coloring, so the count is $\frac{8!}{24}=\boxed{1680}$.`
     },
     "p-amc21": {
       kind: "practice",
       slug: "2021-fall-amc-10b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`(A). The unit cubes sit at the $8$ vertices of the large cube, so use the vertex cycles. The identity fixes $\binom84=70$; each quarter turn (two $4$-cycles) $2$; each face half turn (four $2$-cycles) $\binom42=6$; each vertex turn (cycles $1,1,3,3$) $4$, since four whites are one fixed vertex and one $3$-cycle; each edge half turn $6$. By {{ref:burnside}}, $\frac{70+6\cdot2+3\cdot6+8\cdot4+6\cdot6}{24}=\frac{168}{24}=\boxed7$. {{ref:fig:amc21}} shows one of the constructions.
 
@@ -397,7 +401,7 @@ $$\frac{729+162+243+72+162}{24}=\frac{1368}{24}=\boxed{57}.$$`
       title: "No two adjacent ones",
       answer: "5",
       problem: String.raw`Binary words on a ring of $6$ positions with no two adjacent $1$'s number $18$. How many are there up to rotation, and up to rotation and reflection?`,
-      solution: String.raw`__The quotients.__ By {{ref:quotient}}, use the cycles of each rotation. The rotations by $1$ and $5$ have one cycle containing neighbours, so it has a loop and must be $0$: only the all-$0$ word, $1$ each. The rotations by $2$ and $4$ have the cycles $\{0,2,4\}$ and $\{1,3,5\}$, joined by an edge: at most one of them is $1$, $3$ each. The rotation by $3$ has the cycles $\{0,3\},\{1,4\},\{2,5\}$, which form a triangle ({{ref:fig:quotient}}): at most one is $1$, $4$ words.
+      solution: String.raw`__The quotients.__ By {{ref:quotient}}, use the cycles of each rotation. The rotations by $1$ and $5$ have one cycle containing neighbors, so it has a loop and must be $0$: only the all-$0$ word, $1$ each. The rotations by $2$ and $4$ have the cycles $\{0,2,4\}$ and $\{1,3,5\}$, joined by an edge: at most one of them is $1$, $3$ each. The rotation by $3$ has the cycles $\{0,3\},\{1,4\},\{2,5\}$, which form a triangle ({{ref:fig:quotient}}): at most one is $1$, $4$ words.
 
 __Rotations.__ $\frac{18+1+1+3+3+4}6=\frac{30}6=\boxed5$: the words $000000$, $100000$, $101000$, $100100$, $101010$ up to rotation.
 
@@ -407,13 +411,13 @@ __Reflections.__ Each of these five reads the same backwards up to rotation, so 
       kind: "checkpoint",
       answer: "9",
       q: String.raw`On a ring of $9$ positions, the words with no two adjacent $1$'s fall into $10$ classes up to rotation. Each reflection fixes one position and swaps four pairs; its quotient graph is a path of five cycles with a loop at the far end. How many classes are there up to rotation and reflection?`,
-      solution: String.raw`There are $76$ such words. A reflection's quotient is the path (fixed bead)$-\{1,8\}-\{2,7\}-\{3,6\}-\{4,5\}$, and the loop at $\{4,5\}$ (positions $4$ and $5$ are neighbours) forces it to be $0$; the first four vertices form a path, with $8$ choices of no two adjacent $1$'s. So each of the $9$ reflections fixes $8$ words, and the rotations fix $10\cdot9=90$ words in total. By {{ref:burnside}}, $\frac{90+72}{18}=\boxed9$. One chiral pair appears at this length: $101001000$ and its mirror image.`
+      solution: String.raw`There are $76$ such words. A reflection's quotient is the path (fixed bead)$-\{1,8\}-\{2,7\}-\{3,6\}-\{4,5\}$, and the loop at $\{4,5\}$ (positions $4$ and $5$ are neighbors) forces it to be $0$; the first four vertices form a path, with $8$ choices of no two adjacent $1$'s. So each of the $9$ reflections fixes $8$ words, and the rotations fix $10\cdot9=90$ words in total. By {{ref:burnside}}, $\frac{90+72}{18}=\boxed9$. One chiral pair appears at this length: $101001000$ and its mirror image.`
     },
     "e-proper6": {
       kind: "example",
-      title: "Three colors, no equal neighbours",
+      title: "Three colors, no equal neighbors",
       answer: "14",
-      problem: String.raw`How many ways are there to color a ring of $6$ beads with $3$ colors so that neighbours differ, up to rotation?`,
+      problem: String.raw`How many ways are there to color a ring of $6$ beads with $3$ colors so that neighbors differ, up to rotation?`,
       solution: String.raw`__Labeled colorings.__ The proper colorings of a cycle of length $m$ with $3$ colors number $2^m+2(-1)^m$ (C3.5.4 with $a=0$, $b=1$): $66$ for $m=6$.
 
 __Fixed counts.__ By {{ref:quotient}}: the rotations by $1$ and $5$ have a single cycle with a loop, so they fix $0$. The rotations by $2$ and $4$ have two cycles joined by an edge: $3\cdot2=6$ each. The rotation by $3$ has three cycles forming a triangle: $3\cdot2\cdot1=6$.
@@ -438,7 +442,7 @@ The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{r
       kind: "practice",
       title: "Four colors on a ring of six",
       answer: "130",
-      problem: String.raw`How many ways are there to color a ring of $6$ beads with $4$ colors so that neighbours differ, up to rotation?`,
+      problem: String.raw`How many ways are there to color a ring of $6$ beads with $4$ colors so that neighbors differ, up to rotation?`,
       solution: String.raw`The proper colorings of a cycle of length $m$ with $4$ colors number $3^m+3(-1)^m$: $732$ for $m=6$. By {{ref:quotient}}, the rotations by $1$ and $5$ fix $0$; by $2$ and $4$, an edge: $4\cdot3=12$ each; by $3$, a triangle: $4\cdot3\cdot2=24$. The count is $\frac{732+24+24}6=\boxed{130}$.`
     },
     "r-neck4": {
@@ -465,6 +469,7 @@ The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{r
     "r-amc20": {
       kind: "practice",
       slug: "2020-amc-12b-20",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`(D). Two independent random colorings look alike when they lie in the same class, so the probability is $\frac{\sum|O|^2}{64^2}$ over the classes $O$. By {{ref:r-cube2}}'s list, the class sizes are $1,6,12,3,8,12,12,3,6,1$ (for $0$ to $6$ black faces, two classes each for $2,3,4$). Then $\sum|O|^2=1+36+144+9+64+144+144+9+36+1=588$, and $\frac{588}{4096}=\boxed{\frac{147}{1024}}$. The classes are not equally likely, which is why their number, $10$, is not the denominator.`
     },
@@ -503,7 +508,7 @@ The average is $\frac{5796+3\cdot540+2\cdot36}6=\frac{7488}6=\boxed{1248}$.
       problem: String.raw`In how many ways can the faces of a cube be colored with $4$ colors so that faces sharing an edge have different colors, up to rotation?`,
       solution: String.raw`__Labeled colorings.__ Faces from different pairs of opposite faces are adjacent, so the three pairs use disjoint sets of colors. With $4$ colors, either every pair is one color ($4\cdot3\cdot2=24$ colorings) or exactly one pair uses two colors and the other two pairs one color each ($3$ choices of the pair, $4\cdot3$ for its two faces, $2$ for the others: $72$). In all $96$.
 
-__Fixed counts.__ By {{ref:quotient}}: a quarter turn's $4$-cycle of side faces contains neighbours, so $0$; a vertex turn's $3$-cycles contain neighbours, so $0$; an edge half turn swaps two adjacent faces, so $0$. A face half turn swaps opposite side faces in two pairs $X$, $Y$ and fixes top $T$ and bottom $U$; the quotient has edges $XY$, $XT$, $XU$, $YT$, $YU$ but not $TU$: $4\cdot3$ for $X,Y$, then $2$ each for $T$ and $U$, $48$.
+__Fixed counts.__ By {{ref:quotient}}: a quarter turn's $4$-cycle of side faces contains neighbors, so $0$; a vertex turn's $3$-cycles contain neighbors, so $0$; an edge half turn swaps two adjacent faces, so $0$. A face half turn swaps opposite side faces in two pairs $X$, $Y$ and fixes top $T$ and bottom $U$; the quotient has edges $XY$, $XT$, $XU$, $YT$, $YU$ but not $TU$: $4\cdot3$ for $X,Y$, then $2$ each for $T$ and $U$, $48$.
 
 The average is $\frac{96+3\cdot48}{24}=\frac{240}{24}=\boxed{10}$. {{ref:fig:quot4}} is this quotient graph.
 
@@ -514,7 +519,7 @@ The average is $\frac{96+3\cdot48}{24}=\frac{240}{24}=\boxed{10}$. {{ref:fig:quo
       slug: "2023-smt-discrete-10",
       answer: "405",
       hints: [String.raw`The die has $12$ rotations: $6$ about the long axis and $6$ half turns that swap the two pyramids. Adjacent faces on different pyramids may share a color. What does each rotation's quotient look like?`],
-      solution: String.raw`__Labeled colorings.__ Each pyramid's six faces form a ring in which neighbours differ, and the two rings are independent: $(2^6+2)^2=66^2=4356$, as in {{ref:e-proper6}}.
+      solution: String.raw`__Labeled colorings.__ Each pyramid's six faces form a ring in which neighbors differ, and the two rings are independent: $(2^6+2)^2=66^2=4356$, as in {{ref:e-proper6}}.
 
 __Fixed counts.__ By {{ref:quotient}}, ring by ring: the turns by $60^\circ$ and $300^\circ$ fix $0$ (a loop); the turns by $120^\circ$ and $240^\circ$ fix $6^2=36$ each (an edge on each ring); the turn by $180^\circ$ fixes $6^2=36$ (a triangle on each ring). A half turn swapping the pyramids pairs each upper face with a lower face. Faces on different pyramids are never restricted, even when they share an edge, so a fixed coloring is any proper coloring of the upper ring with the lower ring as its image: $66$ each.
 

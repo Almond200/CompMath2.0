@@ -70,7 +70,7 @@ keep(f)
 a = [2, 6, 10, 14, 17]
 i, j, k = a[1] - 1, a[3] - a[1] - 1, 19 - a[3]
 assert (i, j, k) == (5, 7, 5) and i + j + k == 17 and 1 <= a[0] < a[1] < a[2] < a[3] < a[4] <= 19
-f = Fig("dividers", "Nineteen positions in a row. Positions 6 and 14 are dividers, drawn as vertical bars; positions 2, 10 and 17 are marked with filled dots; the other positions are small open circles. Below, the three blocks are labelled 5, 7 and 5",
+f = Fig("dividers", "Nineteen positions in a row. Positions 6 and 14 are dividers, drawn as vertical bars; positions 2, 10 and 17 are marked with filled dots; the other positions are small open circles. Below, the three blocks are labeled 5, 7 and 5",
         "The $5$-element set $\\{2,6,10,14,17\\}$ of $\\{1,\\dots,19\\}$: the dividers $6$ and $14$ cut the other $17$ positions into blocks of sizes $5$, $7$, $5$, and $2$, $10$, $17$ are the marks.",
         (0.2, 19.8, -1.2, 1.0), width=520)
 for x in range(1, 20):
@@ -91,7 +91,7 @@ S = S[:2 * N + 1]
 assert K == 2 and min(S) == -1 and last == [2, 3, 9, 10]
 good = [i0 for i0 in range(N) if all(sum(x[(i0 + s) % N] for s in range(m + 1)) > 0 for m in range(N))]
 assert good == [2, 3]
-f = Fig("levels", "A walk plotted for t from 0 to 14 with heights 0, 1, -1, 0, 1, 2, 1, 2, 3, 1, 2, 3, 4, 3, 4. Dashed horizontal lines mark the levels -1 and 0. The points at t = 2, 3, 9 and 10 are drawn larger and labelled",
+f = Fig("levels", "A walk plotted for t from 0 to 14 with heights 0, 1, -1, 0, 1, 2, 1, 2, 3, 1, 2, 3, 4, 3, 4. Dashed horizontal lines mark the levels -1 and 0. The points at t = 2, 3, 9 and 10 are drawn larger and labeled",
         "The partial sums of $(1,-2,1,1,1,-1,1)$ over two periods. The last visits to the levels $-1,0,1,2$ are at $t=2,3,9,10$; the good starts in one period are $2$ and $3$.",
         (-0.8, 14.8, -1.8, 4.8), width=460)
 f.seg((0, -1.5), (0, 4.5)); f.seg((-0.5, 0), (14.5, 0))
@@ -134,7 +134,7 @@ keep(f)
 # ---- rotate ----
 moves = {(1, 0): (1, 1), (-1, 0): (-1, -1), (0, 1): (1, -1), (0, -1): (-1, 1)}
 assert all((mx + my, mx - my) == uv for (mx, my), uv in moves.items()) and sorted(moves.values()) == sorted((s1, s2) for s1 in (1, -1) for s2 in (1, -1))
-f = Fig("rotate", "Coordinate axes with the lines y = x and y = -x drawn heavier. Four arrows from the origin of length one point east, west, north and south, labelled with the changes in (u, v): east (+1,+1), west (-1,-1), north (+1,-1), south (-1,+1)",
+f = Fig("rotate", "Coordinate axes with the lines y = x and y = -x drawn heavier. Four arrows from the origin of length one point east, west, north and south, labeled with the changes in (u, v): east (+1,+1), west (-1,-1), north (+1,-1), south (-1,+1)",
         "With $u=x+y$ and $v=x-y$, the four moves change $(u,v)$ by every pair of signs once. The lines $|y|=|x|$ are $u=0$ and $v=0$.",
         (-3.0, 3.0, -2.6, 2.6), width=300)
 f.seg((-2.6, 0), (2.6, 0)); f.seg((0, -2.3), (0, 2.3))

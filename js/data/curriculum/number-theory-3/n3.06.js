@@ -15,11 +15,9 @@ The search finds eight pairs below $1000$ and suggests a rule: each pair $(x,y)$
 
 The other sections make the same demand on finite problems. A count of solutions of a linear equation needs exact endpoints (Section 1). A reciprocal equation is classified by divisors without listing them (Section 2). A quadratic form is parametrized completely, including the point the parametrization misses (Section 3). The largest sum that several coin values cannot make is certified by a table that proves its own minimality (Section 5). Section 6 uses orders and valuations to cut an exponential equation down to a finite search.
 
-### From the earlier chapters
+### What you need
 
 The chapter uses linear Diophantine equations (N1.8), the factoring and bounding of N2.8, the rational line through a point of a conic (N2.7), Vieta's formulas (A2.6), and orders and valuations (N3.2, N3.3).
-
-### What you need
 
 - If $g=\gcd(a,b)$ divides $n$, then $ax+by=n$ has integer solutions, and any two differ by a multiple of $\left(\frac bg,-\frac ag\right)$ (N1.8).
 - An equation that can be written as $XY=N$ has one solution for each way of writing $N$ as a product of two factors (N2.8).
@@ -76,6 +74,8 @@ With three variables, fix one of them and count the solutions of the two-variabl
 
 {{item:c-3var}}
 
+### Practice
+
 {{item:p-hmmt15}}
 
 {{item:p-aime09}}`
@@ -115,6 +115,8 @@ The test is decided prime by prime, as the divisor counts of N3.4 were. A diviso
 ### Other factorizations
 
 The same three questions come with every product equation. What is the product? Which sign and size conditions make each factor positive, or force it to be small? Which congruence must each factor satisfy? An identity produces the product: $a^3+b^3+c^3-3abc=(a+b+c)\left(a^2+b^2+c^2-ab-bc-ca\right)$, a difference of squares, or a quadratic form that splits over the integers.
+
+### Practice
 
 {{item:p-mbmt17}}
 
@@ -163,6 +165,8 @@ So each unordered triangle comes from one pair with $m\not\equiv n$, giving $(x,
 
 The same steps work for $x^2+2y^2=z^2$, through the point $(-1,0)$ of $X^2+2Y^2=1$. There the common factor is $2$, and it appears when $m$ is even.
 
+### Practice
+
 {{item:p-x2y2}}
 
 {{item:p-aime11}}`
@@ -205,6 +209,8 @@ With three variables, each variable has its own move. In Markov's equation $x^2+
 
 A finite solution set calls for two parts. The bound must be complete: it covers every case, including every ordering of the variables. Only then does a search finish the problem, and the search checks every surviving candidate. Useful bounds come from comparing a product with a sum, from the AM-GM inequality (A2.11.1), and from the ordering of the variables.
 
+### Practice
+
 {{item:p-hmmt09}}
 
 {{item:p-gimy}}`
@@ -242,6 +248,8 @@ The certificate is a finite check: one inequality for each class and each genera
 ### Classes without a closed set of generators
 
 The idea of least representatives in each class works even when the set of usable numbers is not all sums of a few generators. In 1984 AIME 14 the usable numbers are the odd composites, and the classes are taken modulo $6$.
+
+### Practice
 
 {{item:p-aime84}}
 
@@ -399,6 +407,7 @@ $$13+11+10+8+7+5+4+2+1=\boxed{61}.$$`
     "p-amc26": {
       kind: "practice",
       slug: "2026-amc-12b-9",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Divide by $2$: $10a+13b=1013$. Modulo $10$, $3b\equiv3$, so $b\equiv1\pmod{10}$. Then $a+b=\frac{1013-13b}{10}+b=\frac{1013-3b}{10}$, which is least when $b$ is largest. Positivity of $a$ needs $13b\le1003$, so $b\le77$, and the largest $b\equiv1\pmod{10}$ is $71$. Then $a=\frac{1013-923}{10}=9$ and $a+b=80$, answer $\boxed{\text{(B)}}$.`
     },
@@ -510,6 +519,7 @@ __$a=3$.__ $b=78$ gives $D=6084-6078=6$, and $c=\frac{2026\cdot6084}6=2054364$. 
     "p-umd18": {
       kind: "practice",
       slug: "2018-umd-hsmc-part-i-25",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__Factor.__ $3x^2+16xy+21y^2=(3x+7y)(x+3y)$. Put $u=3x+7y$ and $v=x+3y$; the determinant of this change is $9-7=2$, and solving gives $x=\frac{3u-7v}2$, $y=\frac{3v-u}2$.
 
@@ -520,6 +530,7 @@ __Count.__ $6\cdot7\cdot2=84$ choices, each giving one pair $(x,y)$: answer $\bo
     "p-ahsme99": {
       kind: "practice",
       slug: "1999-ahsme-30",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__The identity.__ With $c=-33$, $m^3+n^3+c^3-3mnc=m^3+n^3-33^3+99mn$, so the equation says $m^3+n^3+c^3-3mnc=0$. This factors as $(m+n+c)\,Q=0$, where
 $$Q=\tfrac12\left[(m-n)^2+(n-c)^2+(c-m)^2\right].$$
@@ -843,6 +854,7 @@ So $n\in\{-1,0,1,4\}$.`
     "p-umd10": {
       kind: "practice",
       slug: "2010-umd-hsmc-part-i-25",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`__Divide by $4^{37}$.__ The number is a square exactly when $N=1+2^{1926}+2^{2m}$ is, where $m=n-37$.
 
@@ -976,6 +988,7 @@ __Count.__ $a_3=0$ allows every $a_1\le99$: $100$. $a_3=1$ needs $10a_1\le1010$:
     "r-amc18": {
       kind: "practice",
       slug: "2018-amc-10b-23",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__The gcd.__ Let $d=\gcd(a,b)$, $a=dx$, $b=dy$ with $\gcd(x,y)=1$, so $\operatorname{lcm}(a,b)=dxy$. The equation is $d^2xy+63=20dxy+12d$, so $d\mid63$, and $xy\cdot d(d-20)=12d-63$.
 

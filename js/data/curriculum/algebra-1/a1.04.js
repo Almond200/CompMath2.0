@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["algebra-1/A1.4"] = {
   opening: {
     body: String.raw`{{item:c-open}}
 
-A calculator says that $\sqrt{50}$ is $7.071067812$. It isn't. The square of this decimal ends in a digit that is not $0$, so it can't be $50$. The symbol $\sqrt{50}$ is better than the decimal: it says exactly which number is meant, and we can calculate with it.
+A calculator says that $\sqrt{50}$ is $7.071067812$. It is not. The square of this decimal ends in a digit that is not $0$, so it cannot be $50$. The symbol $\sqrt{50}$ is better than the decimal: it says exactly which number is meant, and we can calculate with it.
 
 This chapter is about such exact calculation. Powers are short names for repeated multiplication, and roots undo powers. Both have a few laws. All of them follow from counting factors, and it is worth seeing why. Then you know also when they stop: with a negative number under a root, or with a zero in a denominator.
 
@@ -48,7 +48,7 @@ Two warnings about notation. The exponent belongs only to what stands directly b
 
 ### One base
 
-What is $2^{15}\div8^3$? The bases are different, but $8=2^3$. So $8^3=2^9$ and the quotient is $2^6=64$. If the bases are powers of one number, write everything with this number. If they aren't, split them into prime factors: $6^5=2^5\cdot3^5$.
+What is $2^{15}\div8^3$? The bases are different, but $8=2^3$. So $8^3=2^9$ and the quotient is $2^6=64$. If the bases are powers of one number, write everything with this number. If they are not, split them into prime factors: $6^5=2^5\cdot3^5$.
 
 ### Sums of powers
 
@@ -95,12 +95,6 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-09f}}
 
-{{item:p-15b}}
-
-{{item:p-00t}}
-
-{{item:p-92s}}
-
 {{item:p-98t}}
 
 {{item:p-10f}}
@@ -111,15 +105,39 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-08p}}
 
+{{item:p-09g}}
+
+{{item:p-03c}}
+
+{{item:p-11q}}
+
+{{item:p-12f}}
+
+{{item:p-05g}}
+
+{{item:p-16z}}
+
+{{item:p-00m}}
+
+{{item:p-15b}}
+
+{{item:p-10y}}
+
+{{item:p-99w}}
+
+{{item:p-07n}}
+
+{{item:p-00t}}
+
+{{item:p-92s}}
+
 {{item:p-88n}}
 
 {{item:p-23b}}
 
-{{item:p-09g}}
+{{item:p-05p}}
 
 {{item:p-13h}}
-
-{{item:p-03c}}
 
 {{item:p-93q}}
 
@@ -129,59 +147,41 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-21n}}
 
-{{item:p-11q}}
-
 {{item:p-26t}}
-
-{{item:p-98k}}
-
-{{item:p-12f}}
 
 {{item:p-04l}}
 
-{{item:p-10y}}
-
-{{item:p-05g}}
-
-{{item:p-16z}}
+{{item:p-98k}}
 
 {{item:p-82x}}
 
+{{item:p-02r}}
+
 {{item:p-02p}}
+
+{{item:p-14u}}
+
+{{item:p-05u}}
+
+{{item:p-12z}}
 
 {{item:p-87f}}
 
 {{item:p-51n}}
 
-{{item:p-71k}}
-
 {{item:p-55f}}
 
 {{item:p-56q}}
 
-{{item:p-00m}}
-
 {{item:p-93d}}
 
-{{item:p-02r}}
+{{item:p-71k}}
 
 {{item:p-57c}}
 
-{{item:p-14u}}
-
-{{item:p-99w}}
-
-{{item:p-07n}}
-
-{{item:p-05u}}
-
 {{item:p-04z}}
 
-{{item:p-05p}}
-
 {{item:p-92x}}
-
-{{item:p-12z}}
 
 {{item:pf-neg}}`
     },
@@ -201,7 +201,7 @@ $$\sqrt{x^2}=|x|.$$
 
 ### Other roots
 
-A cube can be negative: $(-2)^3=-8$. So every real number has exactly one real __cube root__, and $\sqrt[3]{-8}=-2$. For a positive integer $n$ the __$n$th root__ $\sqrt[n]a$ is the real number with $n$th power $a$. If $n$ is even, we need $a\ge0$ and take the root that isn't negative.
+A cube can be negative: $(-2)^3=-8$. So every real number has exactly one real __cube root__, and $\sqrt[3]{-8}=-2$. For a positive integer $n$ the __$n$th root__ $\sqrt[n]a$ is the real number with $n$th power $a$. If $n$ is even, we need $a\ge0$ and take the root that is not negative.
 
 That such a number exists is a property of the real numbers that we use without proof. That there is only one positive $n$th root of a positive number follows from the {{ref:thm-cmp}}: two different positive numbers have different $n$th powers.
 
@@ -210,7 +210,7 @@ For $a\ge0$ and $b>0$ and every positive integer $n$:
 $$\sqrt[n]{ab}=\sqrt[n]a\cdot\sqrt[n]b,\qquad\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}.$$
 :::
 
-The right side of the first equation isn't negative, and its $n$th power is $ab$. There is only one such number, and $\sqrt[n]{ab}$ is its name. The second equation is proved in the same way.
+The right side of the first equation is not negative, and its $n$th power is $ab$. There is only one such number, and $\sqrt[n]{ab}$ is its name. The second equation is proved in the same way.
 
 {{fig:eight}}
 
@@ -264,23 +264,13 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 
 ### Practice
 
-{{item:p-88}}
-
 {{item:p-08q}}
-
-{{item:p-89}}
 
 {{item:p-10r}}
 
-{{item:p-01n}}
-
-{{item:p-26a}}
-
-{{item:p-17m}}
-
 {{item:p-11n}}
 
-{{item:p-20m}}
+{{item:p-17m}}
 
 {{item:p-24c}}
 
@@ -288,17 +278,37 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 
 {{item:p-18l}}
 
+{{item:p-03q}}
+
+{{item:p-13a}}
+
+{{item:p-19r}}
+
+{{item:p-88}}
+
+{{item:p-10q}}
+
+{{item:p-89}}
+
+{{item:p-01n}}
+
+{{item:p-26a}}
+
+{{item:p-20m}}
+
 {{item:p-90q}}
 
-{{item:p-59v}}
-
-{{item:p-65n}}
-
 {{item:p-16u}}
+
+{{item:p-59v}}
 
 {{item:p-20s}}
 
 {{item:p-08x}}
+
+{{item:p-09u}}
+
+{{item:p-65n}}
 
 {{item:p-98n}}
 
@@ -306,23 +316,13 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 
 {{item:p-56n}}
 
-{{item:p-09u}}
-
-{{item:p-03q}}
-
-{{item:p-10q}}
-
 {{item:p-54v}}
 
 {{item:p-86s}}
 
-{{item:p-13a}}
-
 {{item:p-06b}}
 
 {{item:p-10n}}
-
-{{item:p-19r}}
 
 {{item:p-93r}}
 
@@ -376,7 +376,7 @@ $$\begin{aligned}\sqrt{a+b+2\sqrt{ab}}&=\sqrt a+\sqrt b,\\\sqrt{a+b-2\sqrt{ab}}&
 
 Square the right sides to see it. Both right sides are not negative. For the second one we need $a\ge b$: the larger number comes first.
 
-The factor $2$ must stand in front of the inner root. If it isn't there, create it: $\sqrt{40}=2\sqrt{10}$. Most nested roots can't be simplified like this. For $\sqrt{7+2\sqrt5}$ we would need two numbers with the sum $7$ and the product $5$, and these are not integers.
+The factor $2$ must stand in front of the inner root. If it is not there, create it: $\sqrt{40}=2\sqrt{10}$. Most nested roots cannot be simplified like this. For $\sqrt{7+2\sqrt5}$ we would need two numbers with the sum $7$ and the product $5$, and these are not integers.
 
 ### Comparing coefficients
 
@@ -398,15 +398,7 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 ### Practice
 
-{{item:p-62r}}
-
-{{item:p-50n}}
-
 {{item:p-15x}}
-
-{{item:p-58x}}
-
-{{item:p-20d}}
 
 {{item:p-19d}}
 
@@ -418,29 +410,37 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 {{item:p-12t}}
 
-{{item:p-22p}}
-
 {{item:p-16d}}
 
 {{item:p-14d}}
 
-{{item:p-73n}}
-
 {{item:p-05r}}
+
+{{item:p-13f}}
+
+{{item:p-12s}}
+
+{{item:p-21c}}
+
+{{item:p-62r}}
+
+{{item:p-20d}}
+
+{{item:p-50n}}
+
+{{item:p-58x}}
+
+{{item:p-22p}}
+
+{{item:p-73n}}
 
 {{item:p-18u}}
 
 {{item:p-53r}}
 
-{{item:p-52t}}
-
-{{item:p-13f}}
-
 {{item:p-77t}}
 
-{{item:p-12s}}
-
-{{item:p-21c}}
+{{item:p-52t}}
 
 {{item:p-76n}}
 
@@ -453,7 +453,7 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 {{item:pf-den}}`
     },
     "A1.4.4": {
-      body: String.raw`Between which integers does $\sqrt{50}$ lie? We don't need a calculator: $49<50<64$, so $7<\sqrt{50}<8$. It is much closer to $7$. We can go on: $7.07^2=49.9849$ and $7.08^2=50.1264$, so $7.07<\sqrt{50}<7.08$. Every such statement is exact, although it contains decimals.
+      body: String.raw`Between which integers does $\sqrt{50}$ lie? We do not need a calculator: $49<50<64$, so $7<\sqrt{50}<8$. It is much closer to $7$. We can go on: $7.07^2=49.9849$ and $7.08^2=50.1264$, so $7.07<\sqrt{50}<7.08$. Every such statement is exact, although it contains decimals.
 
 ### Square and compare
 
@@ -482,7 +482,7 @@ By the {{ref:thm-conj}} the middle is $\frac1{\sqrt{n+1}+\sqrt n}$. The denomina
 
 ### Add the small partner
 
-The number $(1+\sqrt2)^4$ isn't an integer. But add $(1-\sqrt2)^4$, and all roots cancel. $(1\pm\sqrt2)^2=3\pm2\sqrt2$, and the squares of these are $17\pm12\sqrt2$. The sum is $34$. The partner $17-12\sqrt2=\frac1{17+12\sqrt2}$ is positive and less than $\frac1{30}$. So $(1+\sqrt2)^4$ is just below $34$.
+The number $(1+\sqrt2)^4$ is not an integer. But add $(1-\sqrt2)^4$, and all roots cancel. $(1\pm\sqrt2)^2=3\pm2\sqrt2$, and the squares of these are $17\pm12\sqrt2$. The sum is $34$. The partner $17-12\sqrt2=\frac1{17+12\sqrt2}$ is positive and less than $\frac1{30}$. So $(1+\sqrt2)^4$ is just below $34$.
 
 {{item:c-cmp}}
 
@@ -522,11 +522,11 @@ The number $(1+\sqrt2)^4$ isn't an integer. But add $(1-\sqrt2)^4$, and all root
 
 {{item:p-04u}}
 
+{{item:p-98u}}
+
 {{item:p-11l}}
 
 {{item:p-78}}
-
-{{item:p-98u}}
 
 {{item:p-16w}}
 
@@ -567,7 +567,7 @@ With two roots, isolate one of them and square. If a root is still there, isolat
 
 In $8^x=32$ write both sides with the base $2$: $2^{3x}=2^5$. By the {{ref:thm-rat}} the exponents are equal, so $x=\frac53$. For this step the base must be the same on both sides, positive, and not $1$.
 
-If the bases can't be made equal, you may still need only another power of the same number. If $3^x=5$, we can't write down $x$ yet. But $9^x=(3^x)^2=25$ and $3^{x-1}=\frac53$.
+If the bases cannot be made equal, you may still need only another power of the same number. If $3^x=5$, we cannot write down $x$ yet. But $9^x=(3^x)^2=25$ and $3^{x-1}=\frac53$.
 
 ### The unknown in the base
 
@@ -597,10 +597,6 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-25c}}
 
-{{item:p-81s}}
-
-{{item:p-95s}}
-
 {{item:p-16n}}
 
 {{item:p-00c}}
@@ -609,9 +605,11 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-05q}}
 
-{{item:p-76r}}
+{{item:p-20n}}
 
-{{item:p-01t}}
+{{item:p-01e}}
+
+{{item:p-99o}}
 
 {{item:p-25m}}
 
@@ -619,35 +617,13 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-02q}}
 
-{{item:p-55z}}
-
-{{item:p-56z}}
-
-{{item:p-21s}}
-
-{{item:p-20n}}
-
 {{item:p-14n}}
 
 {{item:p-13n}}
 
-{{item:p-16x}}
-
-{{item:p-62e}}
-
-{{item:p-01e}}
-
-{{item:p-99o}}
-
 {{item:p-06f}}
 
 {{item:p-02f}}
-
-{{item:p-13p}}
-
-{{item:p-56e}}
-
-{{item:p-56t}}
 
 {{item:p-11e}}
 
@@ -655,51 +631,75 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-17l}}
 
+{{item:p-26m}}
+
+{{item:p-03m}}
+
+{{item:p-18m}}
+
+{{item:p-81s}}
+
+{{item:p-95s}}
+
+{{item:p-16x}}
+
 {{item:p-21g}}
 
 {{item:p-14l}}
 
 {{item:p-19u}}
 
-{{item:p-26m}}
+{{item:p-17u}}
 
-{{item:p-10a}}
+{{item:p-16l}}
+
+{{item:p-76r}}
+
+{{item:p-01t}}
+
+{{item:p-13p}}
 
 {{item:p-16e}}
 
-{{item:p-68e}}
-
 {{item:p-18s}}
+
+{{item:p-65c}}
+
+{{item:p-55z}}
+
+{{item:p-56z}}
+
+{{item:p-21s}}
+
+{{item:p-66i}}
+
+{{item:p-04q}}
+
+{{item:p-62e}}
+
+{{item:p-56e}}
+
+{{item:p-56t}}
+
+{{item:p-68e}}
 
 {{item:p-57e}}
 
-{{item:p-58e}}
+{{item:p-11z}}
 
-{{item:p-66i}}
+{{item:p-10a}}
+
+{{item:p-58e}}
 
 {{item:p-66s}}
 
 {{item:p-64s}}
 
-{{item:p-65c}}
-
-{{item:p-17u}}
-
-{{item:p-03m}}
-
-{{item:p-18m}}
-
-{{item:p-16l}}
-
-{{item:p-04q}}
-
-{{item:p-11z}}
-
-{{item:p-01z}}
-
 {{item:p-76p}}
 
 {{item:p-52s}}
+
+{{item:p-01z}}
 
 {{item:pf-ext}}`
     }
@@ -712,7 +712,7 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 - The conjugate removes a root from a denominator, makes sums telescope and turns a small difference into a reciprocal ({{ref:thm-conj}}).
 - Some nested roots are squares in disguise ({{ref:thm-den}}).
 - Positive numbers are in the same order as their powers ({{ref:thm-cmp}}). Neighboring roots move closer together ({{ref:thm-gap}}).
-- Squaring an equation needs a sign condition or a check, cubing doesn't ({{ref:thm-eq}}).
+- Squaring an equation needs a sign condition or a check, cubing does not ({{ref:thm-eq}}).
 
 ### Signals to look for
 
@@ -783,7 +783,7 @@ choice (E). A shorter view: the numerator is the denominator with every exponent
 $$10^8=100^4,\quad5^{12}=125^4,\quad2^{24}=64^4.$$
 By the {{ref:thm-cmp}} the order is that of the bases: $64<100<125$. So $2^{24}<10^8<5^{12}$, choice (A).
 
-Equal bases are impossible here, since $2$, $5$ and $10$ aren't powers of one integer. Then look for equal exponents.`
+Equal bases are impossible here, since $2$, $5$ and $10$ are not powers of one integer. Then look for equal exponents.`
     },
     "ex-20": {
       kind: "example", slug: "2010-cayley-contest-20",
@@ -828,7 +828,7 @@ Equal bases are impossible here, since $2$, $5$ and $10$ aren't powers of one in
     },
     "p-21f": {
       kind: "practice", slug: "2021-fermat-contest-10", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$3^{x+2}=3^x\cdot3^2=5\cdot9=45$, choice (E). Here $x$ isn't an integer, but the exponent law still holds. A1.4.2 explains why.`
+      solution: String.raw`$3^{x+2}=3^x\cdot3^2=5\cdot9=45$, choice (E). Here $x$ is not an integer, but the exponent law still holds. A1.4.2 explains why.`
     },
     "p-25d": {
       kind: "practice", slug: "2025-fermat-contest-14", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1038,7 +1038,7 @@ $$\begin{aligned}-2=(-8)^{1/3}&=(-8)^{2/6}\\&=\left((-8)^2\right)^{1/6}=64^{1/6}
 Which equals sign is wrong?`,
       choices: [String.raw`the first`, String.raw`the second`, String.raw`the third`, String.raw`the fourth`, String.raw`the fifth`],
       answer: "C",
-      solution: String.raw`$(-2)^3=-8$, so the first is right. The second is right, since $\frac26$ is first reduced to $\frac13$. The fourth and the fifth are right, too: $(-8)^2=64$ and $2^6=64$. The third one uses the law $a^{mn}=(a^m)^n$ with a negative base. The square loses the sign, and the even root can't bring it back. The {{ref:thm-rat}} allows this step only for positive bases.`
+      solution: String.raw`$(-2)^3=-8$, so the first is right. The second is right, since $\frac26$ is first reduced to $\frac13$. The fourth and the fifth are right, too: $(-8)^2=64$ and $2^6=64$. The third one uses the law $a^{mn}=(a^m)^n$ with a negative base. The square loses the sign, and the even root cannot bring it back. The {{ref:thm-rat}} allows this step only for positive bases.`
     },
     "ex-u26": {
       kind: "example", slug: "2026-umd-hsmc-part-i-3",
@@ -1232,7 +1232,7 @@ For $x\ne0$ the numbers $x^4+1$ and $2x^2$ are positive. The root is $\frac{x^4+
     },
     "p-58r": {
       kind: "practice", slug: "1958-ahsme-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Use the fact that a root of an integer is irrational if it isn't an integer (N1.6).
+      solution: String.raw`Use the fact that a root of an integer is irrational if it is not an integer (N1.6).
 
 - $\sqrt{\pi^2}=\pi$ is irrational.
 - $\sqrt[3]{0.8}=\sqrt[3]{\frac{100}{125}}=\frac{\sqrt[3]{100}}5$ is irrational.
@@ -1293,7 +1293,7 @@ Everything cancels except the first and the last root: $\sqrt{1369}-\sqrt1=37-1=
 $$(A+B)(A-B)=(49-x^2)-(25-x^2)=24.$$
 So $A+B=\frac{24}3=8$, choice (A).
 
-We didn't need $x$. But does it exist? From $A+B=8$ and $A-B=3$ we get $A=\frac{11}2$ and $x^2=49-\frac{121}4=\frac{75}4$. This is less than $25$, so everything is real.`
+We did not need $x$. But does it exist? From $A+B=8$ and $A-B=3$ we get $A=\frac{11}2$ and $x^2=49-\frac{121}4=\frac{75}4$. This is less than $25$, so everything is real.`
     },
     "ex-84": {
       kind: "example", slug: "1984-ahsme-13",
@@ -1447,12 +1447,12 @@ The sum from $a=2$ to $b=32$ telescopes to $32\sqrt{32}-2\sqrt2=128\sqrt2-2\sqrt
 
 - Show that $a+b=s$ and $ab=p$.
 - Show that $s^2-4p$ is a square.
-- Use this to show that $\sqrt{8+2\sqrt{10}}$ can't be written as $\sqrt a+\sqrt b$ with integers $a$ and $b$.`,
+- Use this to show that $\sqrt{8+2\sqrt{10}}$ cannot be written as $\sqrt a+\sqrt b$ with integers $a$ and $b$.`,
       solution: String.raw`Square both sides: $s+2\sqrt p=a+b+2\sqrt{ab}$. Then $\sqrt{ab}=\sqrt p+r$ with the rational number $r=\frac{s-a-b}2$. Square again: $ab=p+r^2+2r\sqrt p$. If $r\ne0$, then $\sqrt p$ would be rational. But $p$ is not a square, so $\sqrt p$ is irrational. So $r=0$. This means $a+b=s$, and then $ab=p$.
 
 Now $s^2-4p=(a+b)^2-4ab=(a-b)^2$, a square.
 
-For $s=8$ and $p=10$ we get $64-40=24$. This isn't a square.`
+For $s=8$ and $p=10$ we get $64-40=24$. This is not a square.`
     },
     "c-cmp": {
       kind: "checkpoint",
@@ -1631,7 +1631,7 @@ Squaring once more would give $x-1=(x-1)^2$ with $x=1$ and $x=2$. For $x=2$ the 
       title: "Do not divide by a root",
       solution: String.raw`Bring everything to one side and factor: $(1-x)\sqrt{5-x}=0$. A product is $0$ if one factor is $0$. So $x=1$ or $x=5$. Both are allowed, since $5-x\ge0$. There are $2$ roots, choice (C).
 
-If we divide by $\sqrt{5-x}$, the solution $x=5$ is lost. Dividing by an expression is safe only if it isn't $0$.`
+If we divide by $\sqrt{5-x}$, the solution $x=5$ is lost. Dividing by an expression is safe only if it is not $0$.`
     },
     "ex-06t": {
       kind: "example", slug: "2006-amc-10a-10",
@@ -1675,7 +1675,7 @@ This is $49x^2=14x$. For $x\ne0$ divide by $49x$: $x=\frac{14}{49}=\frac27$, cho
     },
     "p-81s": {
       kind: "practice", slug: "1981-ahsme-1", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x+2=4$, so $(x+2)^2=16$, choice (E). It isn't necessary to find $x$.`
+      solution: String.raw`$x+2=4$, so $(x+2)^2=16$, choice (E). It is not necessary to find $x$.`
     },
     "p-95s": {
       kind: "practice", slug: "1995-ahsme-2", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1723,7 +1723,7 @@ This is $49x^2=14x$. For $x\ne0$ divide by $49x$: $x=\frac{14}{49}=\frac27$, cho
     },
     "p-56z": {
       kind: "practice", slug: "1956-ahsme-42", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x+4$ is larger than $x-3$. So $\sqrt{x+4}-\sqrt{x-3}$ is positive wherever both roots are real, and adding $1$ can't give $0$. There is no real root.
+      solution: String.raw`$x+4$ is larger than $x-3$. So $\sqrt{x+4}-\sqrt{x-3}$ is positive wherever both roots are real, and adding $1$ cannot give $0$. There is no real root.
 
 For the choices with imaginary roots, square: from $\sqrt{x+4}+1=\sqrt{x-3}$ we get $x+5+2\sqrt{x+4}=x-3$ and $\sqrt{x+4}=-4$. A principal root is never $-4$. Choice (A).`
     },
@@ -1809,7 +1809,7 @@ For the choices with imaginary roots, square: from $\sqrt{x+4}+1=\sqrt{x-3}$ we 
     },
     "p-10a": {
       kind: "practice", slug: "2010-arml-local-individual-7", answer: "12", prompt: "Enter a number.",
-      solution: String.raw`When nothing changes, $N=\sqrt[4]{2010N}$. So $N^4=2010N$, and since $N\ne0$, $N^3=2010$. Now $12^3=1728$ and $13^3=2197$. So $N$ lies between $12$ and $13$, and $\lfloor N\rfloor$, the greatest integer that isn't larger than $N$, is $12$.
+      solution: String.raw`When nothing changes, $N=\sqrt[4]{2010N}$. So $N^4=2010N$, and since $N\ne0$, $N^3=2010$. Now $12^3=1728$ and $13^3=2197$. So $N$ lies between $12$ and $13$, and $\lfloor N\rfloor$, the greatest integer that is not larger than $N$, is $12$.
 
 That the numbers really settle can be seen, too. If the current number is $N\cdot c$, the next one is $N\cdot\sqrt[4]c$, and repeated fourth roots bring every positive $c$ to $1$.`
     },
@@ -1891,7 +1891,7 @@ In {{ref:fig:tree}} the diameter grows more and more slowly, although each ring 
       kind: "practice", slug: "1952-ahsme-47", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The second equation is $2^z=2^{1+2x}$, so $z=2x+1$. The first is $z^x=(y^2)^x$. If the bases are equal, $z=y^2$ and $x=\frac{y^2-1}2$. Insert both into the sum and multiply by $2$: $3y^2+2y-33=0$, or $(y-3)(3y+11)=0$. The integral solution is $y=3$, $z=9$, $x=4$. In the order $x,y,z$ this is $4,3,9$, choice (D).
 
-Equal powers have equal bases only if the exponent isn't $0$. For $x=0$ the first equation says $1=1$, and we get another solution, $x=0$, $z=1$, $y=15$. It isn't among the choices.`
+Equal powers have equal bases only if the exponent is not $0$. For $x=0$ the first equation says $1=1$, and we get another solution, $x=0$, $z=1$, $y=15$. It is not among the choices.`
     },
     "pf-ext": {
       kind: "practice", proof: true,
@@ -2020,7 +2020,7 @@ The sum is $15+18+18+15+20=86$.`
       solution: String.raw`A power is $1$ in three cases.
 
 - The base is $1$: $x^2-5x+4=0$, so $x=1$ or $x=4$.
-- The exponent is $0$ and the base isn't: $x^2+4x-60=(x+10)(x-6)=0$. For $x=6$ the base is $11$ and for $x=-10$ it is $155$. Both are allowed.
+- The exponent is $0$ and the base is not: $x^2+4x-60=(x+10)(x-6)=0$. For $x=6$ the base is $11$ and for $x=-10$ it is $155$. Both are allowed.
 - The base is $-1$ and the exponent is an even integer: $x^2-5x+6=0$, so $x=2$ or $x=3$. For $x=2$ the exponent is $-48$, even. For $x=3$ it is $-39$, odd, and the power is $-1$.
 
 For other bases the absolute value is not $1$, and no other power is $1$. The sum is $1+4+6-10+2=3$, choice (B).`
@@ -2083,5 +2083,5 @@ The other $1995-1785=210$ numbers have $f(n)=7$, since $7.5^4>3000$. They give $
     }
   },
   review: { title: "Review Problems", items: ["r-19q", "r-03k", "r-sum", "r-22p", "r-61g", "r-50x", "r-10u", "r-15b", "r-22t", "r-17b", "r-09m", "r-22b", "r-09c", "r-19c", "r-15m", "r-25f"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-06", "ch-80", "ch-18", "ch-09", "ch-87", "ch-95"] }
+  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-18", "ch-09", "ch-95", "ch-06", "ch-80", "ch-87"] }
 };

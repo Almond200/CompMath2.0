@@ -150,19 +150,21 @@ For circles tangent from outside, the external tangent segment is $\sqrt{(R+r)^2
 
 {{item:p-leh7}}
 
+{{item:p-mbmt16}}
+
+{{item:p-bm19}}
+
 {{item:p-73}}
 
 {{item:p-18b}}
-
-{{item:p-mbmt16}}
 
 {{item:p-8ann}}
 
 {{item:p-04}}
 
-{{item:p-69}}
-
 {{item:p-08sag}}
+
+{{item:p-69}}
 
 {{item:p-lens}}
 
@@ -173,8 +175,6 @@ For circles tangent from outside, the external tangent segment is $\sqrt{(R+r)^2
 {{item:p-52}}
 
 {{item:p-53}}
-
-{{item:p-bm19}}
 
 {{item:p-06hex}}
 
@@ -230,13 +230,13 @@ The points outside a convex polygon with perimeter $P$, at distance at most $r$ 
 
 {{item:p-10}}
 
-{{item:p-50}}
-
 {{item:p-85}}
 
-{{item:p-08c}}
-
 {{item:p-belt}}
+
+{{item:p-50}}
+
+{{item:p-08c}}
 
 {{item:p-87}}
 
@@ -252,15 +252,15 @@ The points outside a convex polygon with perimeter $P$, at distance at most $r$ 
 
 {{item:p-spot}}
 
+{{item:p-25key}}
+
 {{item:p-walk}}
 
 {{item:p-refl}}
 
 {{item:p-99}}
 
-{{item:p-06b}}
-
-{{item:p-25key}}`
+{{item:p-06b}}`
     },
     "G1.7.4": {
       body: String.raw`Take three points $A$, $B$, $P$ on a circle. The angle $\angle APB$ is an __inscribed angle__. It cuts out the arc $AB$ that lies inside the angle, on the side away from $P$. We say that $P$ __sees__ this arc. How does the angle compare with the central angle of the arc?
@@ -301,13 +301,15 @@ Before you halve, mark the arc away from the vertex. If the angle is obtuse, tha
 
 ### Practice
 
-{{item:p-10b}}
-
 {{item:p-fermat24}}
+
+{{item:p-10b}}
 
 {{item:p-66}}
 
 {{item:p-23}}
+
+{{item:p-98}}
 
 {{item:p-13}}
 
@@ -317,19 +319,17 @@ Before you halve, mark the arc away from the vertex. If the angle is obtuse, tha
 
 {{item:p-58}}
 
-{{item:p-98}}
+{{item:p-69a}}
+
+{{item:p-mma}}
 
 {{item:p-94}}
-
-{{item:p-69a}}
 
 {{item:p-83}}
 
 {{item:p-54q}}
 
 {{item:p-52k}}
-
-{{item:p-mma}}
 
 {{item:p-par}}`
     },
@@ -378,9 +378,9 @@ For a tangent outside, use the third line in place of an inscribed angle in the 
 
 {{item:p-pt}}
 
-{{item:p-95}}
-
 {{item:p-umd12}}
+
+{{item:p-95}}
 
 {{item:p-smt12}}`
     },
@@ -1382,5 +1382,5 @@ $$R=\frac{\sqrt7}{\sqrt3}=\frac{\sqrt{21}}3.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-forgot", "r-61", "r-92", "r-hm98", "r-02", "r-93", "r-57", "r-18roll", "r-hm99", "r-hm23", "r-26", "r-arc", "r-circ", "r-24p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-twice", "ch-hm21", "ch-15", "ch-hm22", "ch-pu20", "ch-leh19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-twice", "ch-hm21", "ch-pu20", "ch-15", "ch-hm22", "ch-leh19"] }
 };

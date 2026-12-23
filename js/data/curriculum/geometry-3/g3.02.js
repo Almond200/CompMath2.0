@@ -129,7 +129,7 @@ $$R^2-OP^2=\beta\gamma\,a^2+\gamma\alpha\,b^2+\alpha\beta\,c^2.$$
 
 The right side uses only side lengths and weights, so no vertex coordinates are needed. At $I$ it is $abc(a+b+c)/(2s)^2=abc/(2s)$. With $abc=4RK$ and $K=rs$ (G2.7.7) this is $2Rr$.
 
-:::theorem euler | Euler’s incenter relation | incenter relation
+:::theorem euler | Euler's incenter relation | incenter relation
 For every nondegenerate triangle, $OI^2=R(R-2r)$. In particular $R\ge2r$, with equality exactly for an equilateral triangle.
 :::
 

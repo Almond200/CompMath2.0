@@ -155,7 +155,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
 | $\omega=e^{2\pi i/m}$ | A primitive $m$th root of unity (Section C3.6.4) |
 | $A^n$; $\operatorname{tr}A$ | The powers of a transfer matrix; its trace, the sum of the diagonal entries |
 | $G$; $G\cdot x$; $\operatorname{Stab}(x)$; $\operatorname{Fix}(g)$ | In Chapter C3.7, a group of symmetries; the orbit of $x$; the symmetries fixing $x$; the colorings fixed by $g$ |
-| $N(S)$ | The set of neighbours of a set $S$ of vertices (Section C3.8.2) |
+| $N(S)$ | The set of neighbors of a set $S$ of vertices (Section C3.8.2) |
 | $P(G,k)$; $G-e$, $G/e$ | The chromatic polynomial; the graph with the edge $e$ deleted or contracted (Section C3.8.4) |
 | $K_n$; $C_n$ | The complete graph and the cycle on $n$ vertices |
 | $P(A)$; $P(A\mid B)$ | Probability; conditional probability |
@@ -255,7 +255,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "First return", def: String.raw`A closed walk from a vertex that does not visit the vertex between its ends. Every closed walk is a sequence of first returns.`, at: "C3.8:firstret" },
     { term: "Hall's condition", def: String.raw`Every set $S$ of applicants is acceptable to at least $|S|$ slots between them. By Hall's theorem it holds exactly when every applicant can be placed.`, at: "C3.8:hall", card: "halls-marriage" },
     { term: "Deficiency", def: String.raw`The largest value of $|S|-|N(S)|$ over the sets $S$ of applicants. The largest matching leaves out exactly that many applicants.`, at: "C3.8:deficiency" },
-    { term: "Prüfer code", def: String.raw`The sequence of $n-2$ labels obtained from a tree on $n$ labeled vertices by deleting the least leaf and recording its neighbour, over and over. It is a bijection, and it proves that there are $n^{n-2}$ trees.`, at: "C3.8:pruefer", card: "cayleys-formula" },
+    { term: "Prüfer code", def: String.raw`The sequence of $n-2$ labels obtained from a tree on $n$ labeled vertices by deleting the least leaf and recording its neighbor, over and over. It is a bijection, and it proves that there are $n^{n-2}$ trees.`, at: "C3.8:pruefer", card: "cayleys-formula" },
     { term: "Chromatic polynomial", def: String.raw`The number $P(G,k)$ of proper colorings of a graph $G$ with $k$ colors, a polynomial in $k$.`, at: "C3.8:delcon" },
     { term: "Deletion and contraction", def: String.raw`The rule $P(G,k)=P(G-e,k)-P(G/e,k)$, which splits the colorings of $G-e$ by whether the ends of $e$ get the same color.`, at: "C3.8:delcon" },
     { term: "Mantel's theorem", def: String.raw`A graph on $n$ vertices with no triangle has at most $\left\lfloor\frac{n^2}4\right\rfloor$ edges, with equality for the balanced complete bipartite graph.`, at: "C3.8:mantel", card: "turans-theorem" },

@@ -16,7 +16,7 @@ The same calculation gives $x+2=4$ and $x=2$. But for $x=2$ the fraction is $\fr
 
 {{fig:gap}}
 
-{{ref:fig:gap}} shows the reason. The graph of the fraction is the line $y=x+2$ without one point. At the height $5$ we find the graph, but at the height $4$ there is only the hole. The calculation didn't notice it, because the simplified form $x+2$ has forgotten that $2$ was forbidden.
+{{ref:fig:gap}} shows the reason. The graph of the fraction is the line $y=x+2$ without one point. At the height $5$ we find the graph, but at the height $4$ there is only the hole. The calculation did not notice it, because the simplified form $x+2$ has forgotten that $2$ was forbidden.
 
 This chapter is about fractions with $x$ in the denominator. We calculate with them, solve equations with them and draw their graphs. In each case the forbidden numbers need care.
 
@@ -24,7 +24,7 @@ This chapter is about fractions with $x$ in the denominator. We calculate with t
 
 ### What you need
 
-- Factoring and cancelling in algebraic fractions (A1.1).
+- Factoring and canceling in algebraic fractions (A1.1).
 - Linear equations, and the rules for changing an equation without changing its solutions (A1.2).
 - Rates and equal ratios (A1.3).
 - Quadratic equations, the discriminant and Vieta's formulas (A1.5).
@@ -44,7 +44,7 @@ The product $x(x-1)(x+1)$ is the __least common denominator__. To find it, facto
 
 Calculate
 $$\begin{aligned}\frac1{x-1}-\frac2{x^2-1}&=\frac{x+1-2}{(x-1)(x+1)}\\&=\frac{x-1}{(x-1)(x+1)}=\frac1{x+1}.\end{aligned}$$
-A factor cancelled after the subtraction. The result has the value $\frac12$ for $x=1$, but the original has no value there. So write the forbidden numbers down at the beginning, here $1$ and $-1$, and keep them to the end.
+A factor canceled after the subtraction. The result has the value $\frac12$ for $x=1$, but the original has no value there. So write the forbidden numbers down at the beginning, here $1$ and $-1$, and keep them to the end.
 
 ### Equal fractions
 
@@ -52,9 +52,9 @@ A factor cancelled after the subtraction. The result has the value $\frac12$ for
 Let $b\ne0$ and $d\ne0$. Then $\dfrac ab=\dfrac cd$ exactly when $ad=bc$.
 :::
 
-__Proof.__ If the fractions are equal, multiply both by $bd$ and get $ad=bc$. If $ad=bc$, divide both sides by $bd$, which isn't $0$, and get $\frac ab=\frac cd$. $\square$
+__Proof.__ If the fractions are equal, multiply both by $bd$ and get $ad=bc$. If $ad=bc$, divide both sides by $bd$, which is not $0$, and get $\frac ab=\frac cd$. $\square$
 
-The theorem is often used to find a ratio. Let $\dfrac{a+2b}{a-b}=4$. Then $a+2b=4a-4b$, so $3a=6b$ and $a=2b$. We don't know $a$ and $b$, but the ratio is enough for every fraction in which all terms have the same degree. For example,
+The theorem is often used to find a ratio. Let $\dfrac{a+2b}{a-b}=4$. Then $a+2b=4a-4b$, so $3a=6b$ and $a=2b$. We do not know $a$ and $b$, but the ratio is enough for every fraction in which all terms have the same degree. For example,
 $$\frac{a^2+b^2}{ab}=\frac{4b^2+b^2}{2b^2}=\frac52.$$
 
 ### Taking a fraction apart
@@ -85,8 +85,6 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 
 {{item:p-13c}}
 
-{{item:p-58a}}
-
 {{item:p-04f}}
 
 {{item:p-08f}}
@@ -94,6 +92,8 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 {{item:p-15f}}
 
 {{item:p-14c}}
+
+{{item:p-58a}}
 
 {{item:p-17c}}
 
@@ -107,8 +107,6 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 
 {{item:p-int}}
 
-{{item:p-62a}}
-
 {{item:p-04k}}
 
 {{item:p-16f}}
@@ -116,6 +114,8 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 {{item:p-22y}}
 
 {{item:p-17o}}
+
+{{item:p-62a}}
 
 {{item:p-04l}}`
     },
@@ -156,17 +156,17 @@ Let $x\ne0$ be real and $u=x+\frac1x$.
 - $u\ge2$ or $u\le-2$. Conversely, every such number $u$ comes from a real $x$, namely from a solution of $x^2-ux+1=0$.
 :::
 
-__Proof.__ The first two formulas follow by squaring. The square $\left(x-\frac1x\right)^2$ isn't negative, so $u^2\ge4$. Now let $u$ be a number with $u^2\ge4$. The equation $x^2-ux+1=0$ has the discriminant $u^2-4\ge0$, so it has a real solution. The solution isn't $0$, because $0$ would give $1=0$. Divide by $x$ and get $x+\frac1x=u$. $\square$
+__Proof.__ The first two formulas follow by squaring. The square $\left(x-\frac1x\right)^2$ is not negative, so $u^2\ge4$. Now let $u$ be a number with $u^2\ge4$. The equation $x^2-ux+1=0$ has the discriminant $u^2-4\ge0$, so it has a real solution. The solution is not $0$, because $0$ would give $1=0$. Divide by $x$ and get $x+\frac1x=u$. $\square$
 
 ### A substitution
 
 The coefficients of the equation
 $$2x^4-9x^3+14x^2-9x+2=0$$
-read the same in both directions. The number $0$ isn't a solution, so we may divide by $x^2$ and put the partners together:
+read the same in both directions. The number $0$ is not a solution, so we may divide by $x^2$ and put the partners together:
 $$2\left(x^2+\frac1{x^2}\right)-9\left(x+\frac1x\right)+14=0.$$
 With $u=x+\frac1x$ this is $2(u^2-2)-9u+14=0$, or $2u^2-9u+10=0$. So $(2u-5)(u-2)=0$. From $u=\frac52$ we get $x=2$ or $x=\frac12$, and from $u=2$ we get $x=1$.
 
-A value of $u$ isn't yet a solution. Check that it is allowed, and then go back to $x$.
+A value of $u$ is not yet a solution. Check that it is allowed, and then go back to $x$.
 
 The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\dfrac ba$ is its reciprocal.
 
@@ -188,11 +188,23 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 
 {{item:p-00p}}
 
-{{item:p-09a}}
-
 {{item:p-18a}}
 
+{{item:p-09a}}
+
 {{item:p-22a}}
+
+{{item:p-09c}}
+
+{{item:p-11d}}
+
+{{item:p-09d}}
+
+{{item:p-14b}}
+
+{{item:p-08c}}
+
+{{item:p-23f}}
 
 {{item:p-75a}}
 
@@ -200,21 +212,15 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 
 {{item:p-84a}}
 
-{{item:p-14b}}
-
-{{item:p-09c}}
-
-{{item:p-11d}}
+{{item:p-12u}}
 
 {{item:p-58b}}
 
-{{item:p-09d}}
-
-{{item:p-12u}}
-
-{{item:p-08c}}
-
 {{item:p-03u}}
+
+{{item:p-19u}}
+
+{{item:p-15m}}
 
 {{item:p-07a}}
 
@@ -222,15 +228,9 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 
 {{item:p-52b}}
 
-{{item:p-53a}}
-
-{{item:p-19u}}
-
 {{item:p-68a}}
 
-{{item:p-23f}}
-
-{{item:p-15m}}`
+{{item:p-53a}}`
     },
     "A1.7.3": {
       body: String.raw`Solve
@@ -248,7 +248,7 @@ What went wrong? Nothing, but we multiplied by $x-3$, and for $x=3$ this is a mu
 Multiply both sides of an equation by its least common denominator $M$. The solutions of the original equation are exactly the solutions of the new equation for which $M\ne0$.
 :::
 
-__Proof.__ Let $x$ be a number with $M\ne0$. Then no denominator is $0$. Multiplying by $M$ doesn't change whether the equation is true, because we can divide by $M$ again. Now let $M=0$ for some $x$. Then a factor of $M$ is $0$. This factor occurs in one of the denominators, so that denominator is $0$, and $x$ is forbidden. $\square$
+__Proof.__ Let $x$ be a number with $M\ne0$. Then no denominator is $0$. Multiplying by $M$ does not change whether the equation is true, because we can divide by $M$ again. Now let $M=0$ for some $x$. Then a factor of $M$ is $0$. This factor occurs in one of the denominators, so that denominator is $0$, and $x$ is forbidden. $\square$
 
 So solve the new equation and throw away the forbidden numbers. A number that solves only the multiplied equation is an __extraneous solution__, as in A1.4.
 
@@ -258,7 +258,7 @@ Multiplying everything out can be long. Look first.
 
 - A block occurs again and again: give it a name. In $\left(\frac x{x+1}\right)^2-\frac{5x}{x+1}+6=0$ the name $t=\frac x{x+1}$ gives $t^2-5t+6=0$.
 - The unknowns occur only as $\frac1x$ and $\frac1y$: solve for the reciprocals first. The system $\frac1x+\frac1y=5$, $\frac1x-\frac1y=1$ gives $\frac1x=3$ and $\frac1y=2$.
-- Two fractions on each side: add the fractions on each side separately. Often the two numerators have a common factor. Don't divide by this factor. It can be $0$, and then it gives a solution.
+- Two fractions on each side: add the fractions on each side separately. Often the two numerators have a common factor. Do not divide by this factor. It can be $0$, and then it gives a solution.
 
 ### Times and speeds
 
@@ -284,21 +284,31 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 
 {{item:p-03c}}
 
+{{item:p-03o}}
+
+{{item:p-11c}}
+
+{{item:p-14o}}
+
+{{item:p-09o}}
+
+{{item:p-24b}}
+
+{{item:p-04c}}
+
 {{item:p-18u}}
+
+{{item:p-19v}}
+
+{{item:p-52c}}
+
+{{item:p-18l}}
 
 {{item:p-63a}}
 
 {{item:p-12a}}
 
-{{item:p-03o}}
-
-{{item:p-11c}}
-
 {{item:p-16u}}
-
-{{item:p-14o}}
-
-{{item:p-09o}}
 
 {{item:p-69a}}
 
@@ -306,13 +316,9 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 
 {{item:p-74a}}
 
-{{item:p-19v}}
-
 {{item:p-10u}}
 
 {{item:p-08a}}
-
-{{item:p-52c}}
 
 {{item:p-99u}}
 
@@ -332,12 +338,6 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 
 {{item:p-18s}}
 
-{{item:p-18l}}
-
-{{item:p-24b}}
-
-{{item:p-04c}}
-
 {{item:p-80a}}`
     },
     "A1.7.4": {
@@ -353,7 +353,7 @@ If a positive $x$ comes close to $0$, then $y$ gets larger than any number you n
 
 The graph comes closer and closer to the two axes without meeting them. Such a line is called an __asymptote__. Here $x=0$ is a vertical asymptote and $y=0$ is a horizontal one.
 
-A point $(x,y)$ is on this graph exactly when $xy=1$. This equation doesn't change when $x$ and $y$ are exchanged, or when both change their signs. So the graph is symmetric to the line $y=x$, and it is symmetric about the origin.
+A point $(x,y)$ is on this graph exactly when $xy=1$. This equation does not change when $x$ and $y$ are exchanged, or when both change their signs. So the graph is symmetric to the line $y=x$, and it is symmetric about the origin.
 
 ### Moving the hyperbola
 
@@ -365,7 +365,7 @@ Let $a\ne0$ and $f(x)=\dfrac a{x-h}+k$.
 - If $a>0$, the graph falls on each branch. If $a<0$, it rises on each branch.
 :::
 
-__Proof.__ The equation $\frac a{x-h}+k=c$ means $\frac a{x-h}=c-k$. For $c=k$ it has no solution, because $a\ne0$. For $c\ne k$ the only solution is $x=h+\frac a{c-k}$. The graph is the graph of $y=\frac ax$, moved by $h$ to the right and by $k$ up (A1.6.3), so asymptotes and symmetry move with it. For the last part it's enough to look at $\frac ax$. Let $p<q$ be both positive or both negative. Then
+__Proof.__ The equation $\frac a{x-h}+k=c$ means $\frac a{x-h}=c-k$. For $c=k$ it has no solution, because $a\ne0$. For $c\ne k$ the only solution is $x=h+\frac a{c-k}$. The graph is the graph of $y=\frac ax$, moved by $h$ to the right and by $k$ up (A1.6.3), so asymptotes and symmetry move with it. For the last part it is enough to look at $\frac ax$. Let $p<q$ be both positive or both negative. Then
 $$\frac ap-\frac aq=\frac{a(q-p)}{pq}$$
 has the sign of $a$, because $pq>0$. $\square$
 
@@ -385,7 +385,7 @@ In the first fraction the factor $x-1$ cancels completely from the denominator. 
 
 {{fig:hole}}
 
-So simplify first, as in {{ref:fig:hole}}, and then look at every forbidden number. If the simplified denominator isn't $0$ there, the graph has a hole. Its height is the value of the simplified form. This height is called the __limit__ of the fraction. If we fill the hole with it, the graph has no gap there, and the function is called __continuous__ at this place.
+So simplify first, as in {{ref:fig:hole}}, and then look at every forbidden number. If the simplified denominator is not $0$ there, the graph has a hole. Its height is the value of the simplified form. This height is called the __limit__ of the fraction. If we fill the hole with it, the graph has no gap there, and the function is called __continuous__ at this place.
 
 ### Common points with a line
 
@@ -451,7 +451,7 @@ In {{ref:fig:sum}} we see the graph of $y=x+\frac1x$. For large $x$ the part $\f
 - Two fractions are equal exactly when the cross products are equal ({{ref:thm-eq}}).
 - In a fraction with fractions inside, multiply numerator and denominator by a common multiple of all small denominators.
 - For real $x$ the number $x+\frac1x$ is at least $2$ or at most $-2$, and its square gives $x^2+\frac1{x^2}$ ({{ref:thm-u}}).
-- After clearing denominators, keep only the solutions that aren't forbidden ({{ref:thm-clear}}).
+- After clearing denominators, keep only the solutions that are not forbidden ({{ref:thm-clear}}).
 - The graph of $\frac a{x-h}+k$ has the asymptotes $x=h$ and $y=k$ ({{ref:thm-hyp}}). A factor that cancels completely leaves a hole.
 
 ### Signals to look for
@@ -483,7 +483,7 @@ We compared the sizes of $\frac ap$ and $\frac aq$, and the sign of $pq$ decided
       q: String.raw`For which $k$ does the equation $\dfrac{x^2-9}{x-3}=k$ have no real solution?`,
       choices: [String.raw`For no $k$. We always get $x=k-3$.`, String.raw`Only for $k=3$`, String.raw`Only for $k=6$`, String.raw`Only for $k=0$`],
       answer: "C",
-      solution: String.raw`For $x\ne3$ the left side is $x+3$, so the only candidate is $x=k-3$. It is a solution unless it is the forbidden number $3$. This happens for $k=6$. For $k=3$ the solution is $x=0$, and for $k=0$ it is $x=-3$. Multiplying by $x-3$ alone doesn't show the exception: $x=3$ makes both sides $0$ for every $k$.`
+      solution: String.raw`For $x\ne3$ the left side is $x+3$, so the only candidate is $x=k-3$. It is a solution unless it is the forbidden number $3$. This happens for $k=6$. For $k=3$ the solution is $x=0$, and for $k=0$ it is $x=-3$. Multiplying by $x-3$ alone does not show the exception: $x=3$ makes both sides $0$ for every $k$.`
     },
     "c-frac": {
       kind: "checkpoint",
@@ -500,7 +500,7 @@ We compared the sizes of $\frac ap$ and $\frac aq$, and the sign of $pq$ decided
 $$x(x-1)+2(x-3)=x^2+x-6=(x-2)(x+3).$$
 The factor $x-2$ cancels. The sum is
 $$\frac{x+3}{(x-1)(x-3)}\qquad(x\ne1,2,3).$$
-For $x=2$ the result has the value $-5$, but the original isn't defined. This is the only difference, because $1$ and $3$ are forbidden in both forms.
+For $x=2$ the result has the value $-5$, but the original is not defined. This is the only difference, because $1$ and $3$ are forbidden in both forms.
 
 Test with $x=0$: the original is $0+\frac22=1$, and the result is $\frac33=1$.`
     },
@@ -555,7 +555,7 @@ The "suitable restrictions" are $a+b+c\ne0$ and $a+c\ne b$.`
     },
     "p-15f": {
       kind: "practice", slug: "2015-fermat-contest-17", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Multiply by $a-b$, which isn't $0$: $a+b=3a-3b$. So $4b=2a$ and $a=2b$. Here $b\ne0$, because otherwise $a=b=0$. The ratio is $2$, choice (D).`
+      solution: String.raw`Multiply by $a-b$, which is not $0$: $a+b=3a-3b$. So $4b=2a$ and $a=2b$. Here $b\ne0$, because otherwise $a=b=0$. The ratio is $2$, choice (D).`
     },
     "p-14c": {
       kind: "practice", slug: "2014-columbus-state-tournament-16", answer: "A", prompt: "Enter the letter of your choice.",
@@ -625,14 +625,14 @@ The discriminant of $2a^2-3a-8$ is $73$, so $a$ is irrational. Since $p$ and $q$
     },
     "p-04l": {
       kind: "practice", slug: "2004-lehigh-math-contest-17", answer: "2", prompt: "Enter a number.",
-      solution: String.raw`The fraction is $1$ or $-1$. If it is $1$, then $a-ab=b-ab$, so $a=b$, and this isn't allowed. If it is $-1$, then $a-ab=-b+ab$, so $a+b=2ab$. Here $ab\ne0$, because $b$ is a factor of the denominator, and $a=0$ would make the fraction $0$. So $\frac{a+b}{ab}=2$.`
+      solution: String.raw`The fraction is $1$ or $-1$. If it is $1$, then $a-ab=b-ab$, so $a=b$, and this is not allowed. If it is $-1$, then $a-ab=-b+ab$, so $a+b=2ab$. Here $ab\ne0$, because $b$ is a factor of the denominator, and $a=0$ would make the fraction $0$. So $\frac{a+b}{ab}=2$.`
     },
     "c-rec": {
       kind: "checkpoint",
       q: String.raw`A student is told that $x+\frac1x=1$ for a real number $x$, and has to find $x^2+\frac1{x^2}$. What is the right answer?`,
       choices: [String.raw`$-1$, by squaring`, String.raw`$1$, because both numbers must be $1$`, String.raw`There is no such real number $x$.`, String.raw`$3$, by squaring`],
       answer: "C",
-      solution: String.raw`The formula gives $u^2-2=-1$. But a sum of two squares of real numbers can't be negative, so something is wrong. The value $u=1$ is between $-2$ and $2$. By the {{ref:thm-u}} no real $x$ has this sum. In fact, $x^2-x+1=0$ has the discriminant $-3$.`
+      solution: String.raw`The formula gives $u^2-2=-1$. But a sum of two squares of real numbers cannot be negative, so something is wrong. The value $u=1$ is between $-2$ and $2$. By the {{ref:thm-u}} no real $x$ has this sum. In fact, $x^2-x+1=0$ has the discriminant $-3$.`
     },
     "ex-57a": {
       kind: "example", slug: "1957-ahsme-3",
@@ -641,7 +641,7 @@ The discriminant of $2a^2-3a-8$ is $73$, so $a$ is irrational. Since $p$ and $q$
 $$1+\frac a{1-a}=\frac{1-a+a}{1-a}=\frac1{1-a}.$$
 Its reciprocal is $1-a$, so the whole expression is $1-(1-a)=a$.
 
-The result $a$ is defined for every number, but the original isn't. The inner denominator $1-a$ must not be $0$. The next denominator is $\frac1{1-a}$, and this is never $0$. So the only condition is $a\ne1$, choice (E).`
+The result $a$ is defined for every number, but the original is not. The inner denominator $1-a$ must not be $0$. The next denominator is $\frac1{1-a}$, and this is never $0$. So the only condition is $a\ne1$, choice (E).`
     },
     "ex-63a": {
       kind: "example", slug: "1963-ahsme-17",
@@ -687,7 +687,7 @@ The next term is $\frac1{1-x}$ again. So the terms repeat after three steps. Sin
     },
     "p-00p": {
       kind: "practice", slug: "2000-pascal-contest-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Here $y=\frac{37}6$, so $\frac1y=\frac6{37}$, choice (A). It isn't $\frac16+6$. The reciprocal of a sum is not the sum of the reciprocals.`
+      solution: String.raw`Here $y=\frac{37}6$, so $\frac1y=\frac6{37}$, choice (A). It is not $\frac16+6$. The reciprocal of a sum is not the sum of the reciprocals.`
     },
     "p-09a": {
       kind: "practice", slug: "2009-amc-10a-3", answer: "C", prompt: "Enter the letter of your choice.",
@@ -711,7 +711,7 @@ The next term is $\frac1{1-x}$ again. So the terms repeat after three steps. Sin
     },
     "p-84a": {
       kind: "practice", slug: "1984-ahsme-2", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The numerator is $\frac{xy-1}y$ and the denominator is $\frac{xy-1}x$. The factor $xy-1$ isn't $0$, because $y\ne\frac1x$. So it cancels, and the value is $\frac xy$, choice (B).`
+      solution: String.raw`The numerator is $\frac{xy-1}y$ and the denominator is $\frac{xy-1}x$. The factor $xy-1$ is not $0$, because $y\ne\frac1x$. So it cancels, and the value is $\frac xy$, choice (B).`
     },
     "p-14b": {
       kind: "practice", slug: "2014-amc-10b-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -789,9 +789,9 @@ In the parentheses we have $(y^2-2)+y-4=y^2+y-6$. This is choice (D).`
     "c-eq": {
       kind: "checkpoint",
       q: String.raw`The equation $E$ has the least common denominator $x(x-3)$. After multiplying by it, we get $x^2-x-6=0$. How many solutions does $E$ have?`,
-      choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`We can't know this without seeing $E$.`],
+      choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`We cannot know this without seeing $E$.`],
       answer: "B",
-      solution: String.raw`The quadratic equation has the solutions $3$ and $-2$. The number $3$ makes the denominator $0$, so it is forbidden. The number $-2$ isn't forbidden, so it is a solution of $E$ by the {{ref:thm-clear}}. We don't need the original equation, only its forbidden numbers.`
+      solution: String.raw`The quadratic equation has the solutions $3$ and $-2$. The number $3$ makes the denominator $0$, so it is forbidden. The number $-2$ is not forbidden, so it is a solution of $E$ by the {{ref:thm-clear}}. We do not need the original equation, only its forbidden numbers.`
     },
     "ex-54a": {
       kind: "example", slug: "1954-ahsme-2",
@@ -817,7 +817,7 @@ The solution set is $\left\{\frac78\right\}$, choice (D). The value $t=1$ is los
 $$\begin{aligned}12x-mx-2m&=-x-1,\\(13-m)x&=2m-1.\end{aligned}$$
 For $m=13$ this is $0=25$, and there is no solution. So the answer is $m=13$, choice (E).
 
-But this isn't the whole story. For $m\ne13$ there is one candidate, $x=\frac{2m-1}{13-m}$. It may be forbidden.
+But this is not the whole story. For $m\ne13$ there is one candidate, $x=\frac{2m-1}{13-m}$. It may be forbidden.
 
 - $3x+1=0$: then $3(2m-1)=-(13-m)$, so $m=-2$.
 - $6x-m=0$: then $6(2m-1)=m(13-m)$, so $m^2-m-6=0$, and $m=3$ or $m=-2$.
@@ -923,7 +923,7 @@ So $s=\frac1{60}$. Superman needs $60$ minutes, choice (A).`
     },
     "p-67a": {
       kind: "practice", slug: "1967-ahsme-8", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The amount of acid is $\frac{m^2}{100}$ ounces, before and after. So $m\cdot m=(m-10)(m+x)$. This gives $0=(m-10)x-10m$ and $x=\frac{10m}{m-10}$, choice (A). Since $m>25$, the denominator isn't $0$.`
+      solution: String.raw`The amount of acid is $\frac{m^2}{100}$ ounces, before and after. So $m\cdot m=(m-10)(m+x)$. This gives $0=(m-10)x-10m$ and $x=\frac{10m}{m-10}$, choice (A). Since $m>25$, the denominator is not $0$.`
     },
     "p-08b": {
       kind: "practice", slug: "2008-amc-10b-18", answer: "B", prompt: "Enter the letter of your choice.",
@@ -933,7 +933,7 @@ Multiply by $90$: $10h+9h-900=18h$. So $h=900$, choice (B).`
     },
     "p-12s": {
       kind: "practice", slug: "2012-smt-general-2", answer: "240", prompt: "Enter a number.",
-      solution: String.raw`The first document takes Nick $5$ minutes less than Moor. In the second round they finish together, so the $1200$ extra words take Nick exactly these $5$ minutes. The speed is $\frac{1200}5=240$ words per minute. The length of the document and Moor's speed aren't needed.`
+      solution: String.raw`The first document takes Nick $5$ minutes less than Moor. In the second round they finish together, so the $1200$ extra words take Nick exactly these $5$ minutes. The speed is $\frac{1200}5=240$ words per minute. The length of the document and Moor's speed are not needed.`
     },
     "p-13u": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-13", answer: "A", prompt: "Enter the letter of your choice.",
@@ -981,7 +981,7 @@ Either $5x-13=0$, or we may divide by this factor and get $(x-3)(x-2)=6$. The se
       q: String.raw`Let $f(x)=\dfrac1{x-3}$. Which statement is true?`,
       choices: [String.raw`If $a<b$, then $f(a)>f(b)$, for all allowed $a$ and $b$.`, String.raw`If $3<a<b$, then $f(a)>f(b)$.`, String.raw`For very large $x$ the value $f(x)$ is $0$.`, String.raw`$f(3)$ is the largest value of $f$.`],
       answer: "B",
-      solution: String.raw`On the right branch the graph falls, so the second statement is true. The first statement is wrong when $a$ and $b$ are on different sides of $3$: $f(2)=-1$ and $f(4)=1$. For large $x$ the values are close to $0$, but never $0$. And $f(3)$ doesn't exist.`
+      solution: String.raw`On the right branch the graph falls, so the second statement is true. The first statement is wrong when $a$ and $b$ are on different sides of $3$: $f(2)=-1$ and $f(4)=1$. For large $x$ the values are close to $0$, but never $0$. And $f(3)$ does not exist.`
     },
     "ex-shape": {
       kind: "example",
@@ -1038,7 +1038,7 @@ The point $P(3,2)$ is the midpoint of $AB$.`
     },
     "p-11k": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-24", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Directly proportional means that $\frac yx$ is constant, and inversely proportional means that $xy$ is constant. The choices (a), (d) and (e) are lines through the origin. In (c) the product $xy$ is constant. The line in (b) doesn't pass through the origin, so neither is true. The answer is choice (b).`
+      solution: String.raw`Directly proportional means that $\frac yx$ is constant, and inversely proportional means that $xy$ is constant. The choices (a), (d) and (e) are lines through the origin. In (c) the product $xy$ is constant. The line in (b) does not pass through the origin, so neither is true. The answer is choice (b).`
     },
     "p-miss": {
       kind: "practice", answer: "2", prompt: "Enter a number.",
@@ -1063,7 +1063,7 @@ For $x=-1$ the simplified form is $\frac3{-2}=-\frac32$, choice (E).`
     "p-vert": {
       kind: "practice", answer: "2", prompt: "Enter a number.",
       problem: String.raw`How many vertical asymptotes does the graph of $y=\dfrac{x^2-4x+3}{x^3-x}$ have?`,
-      solution: String.raw`Factor: $\frac{(x-1)(x-3)}{x(x-1)(x+1)}$. The forbidden numbers are $0$, $1$ and $-1$. The factor $x-1$ cancels, so at $1$ there is a hole. At $0$ and $-1$ a factor stays in the denominator and the numerator isn't $0$. So there are $2$ vertical asymptotes.`
+      solution: String.raw`Factor: $\frac{(x-1)(x-3)}{x(x-1)(x+1)}$. The forbidden numbers are $0$, $1$ and $-1$. The factor $x-1$ cancels, so at $1$ there is a hole. At $0$ and $-1$ a factor stays in the denominator and the numerator is not $0$. So there are $2$ vertical asymptotes.`
     },
     "p-09f": {
       kind: "practice", slug: "2009-fermat-contest-11", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1123,7 +1123,7 @@ So $3x-1$ divides $8$. The divisors of $8$ of the form $3x-1$ are $2$, $8$, $-1$
 
 {{fig:three}}
 
-In {{ref:fig:three}} we count common points. For $x>0$ the values at $x=\frac14$, $1$, $2$ are $4,1,\frac12$ for the hyperbola and $\frac{63}{16},3,0$ for the parabola. So the hyperbola is above, then below, then above. There are two common points. More aren't possible on this side, because the hyperbola bends upwards and the parabola bends downwards. For $x<0$ the hyperbola is near $0$ at the far left and falls without end near $0$. The parabola rises from far below up to $4$. They meet once. Together there are $3$ solutions.`
+In {{ref:fig:three}} we count common points. For $x>0$ the values at $x=\frac14$, $1$, $2$ are $4,1,\frac12$ for the hyperbola and $\frac{63}{16},3,0$ for the parabola. So the hyperbola is above, then below, then above. There are two common points. More are not possible on this side, because the hyperbola bends upwards and the parabola bends downwards. For $x<0$ the hyperbola is near $0$ at the far left and falls without end near $0$. The parabola rises from far below up to $4$. They meet once. Together there are $3$ solutions.`
     },
     "r-97u": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-13", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1143,7 +1143,7 @@ In {{ref:fig:three}} we count common points. For $x>0$ the values at $x=\frac14$
     },
     "r-17b": {
       kind: "practice", slug: "2017-bmmt-individual-17", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`The first condition is $\frac{8A+4B}{32k}=\frac12$, so $2A+B=4k$. The second is $\frac{3A+B}{3k}=\frac{13}6$, so $3A+B=\frac{13}2k$. Subtract: $A=\frac52k$. Then $B=-k$. For $k=2$ we get $A=5$, $B=-2$, and the greatest common divisor is $1$. A larger even $k$ gives a common factor $\frac k2$, and an odd $k$ doesn't give an integer $A$. The sum is $5-2+2=5$.`
+      solution: String.raw`The first condition is $\frac{8A+4B}{32k}=\frac12$, so $2A+B=4k$. The second is $\frac{3A+B}{3k}=\frac{13}6$, so $3A+B=\frac{13}2k$. Subtract: $A=\frac52k$. Then $B=-k$. For $k=2$ we get $A=5$, $B=-2$, and the greatest common divisor is $1$. A larger even $k$ gives a common factor $\frac k2$, and an odd $k$ does not give an integer $A$. The sum is $5-2+2=5$.`
     },
     "r-59a": {
       kind: "practice", slug: "1959-ahsme-24", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1162,7 +1162,7 @@ Multiply by $100(m+x)$: $m^2+100x=2m^2+2mx$. So $x=\frac{m^2}{100-2m}$, choice (
     "r-hole": {
       kind: "practice", answer: "7/2", prompt: "Enter a fraction.",
       problem: String.raw`There are two real numbers $k$ for which the equation $\dfrac{x^2-x-6}{x^2-4x+3}=k$ has no real solution. Find their sum. Give your answer as a fraction.`,
-      solution: String.raw`Factor: $\frac{(x-3)(x+2)}{(x-3)(x-1)}$. For $x\ne1,3$ this is $\frac{x+2}{x-1}=1+\frac3{x-1}$. The hyperbola never has the height $1$, so $k=1$ is one number. Every other height occurs exactly once. But at $x=3$ the graph has a hole at the height $\frac52$, and this height doesn't occur at another place. So the second number is $\frac52$. The sum is $\frac72$.`
+      solution: String.raw`Factor: $\frac{(x-3)(x+2)}{(x-3)(x-1)}$. For $x\ne1,3$ this is $\frac{x+2}{x-1}=1+\frac3{x-1}$. The hyperbola never has the height $1$, so $k=1$ is one number. Every other height occurs exactly once. But at $x=3$ the graph has a hole at the height $\frac52$, and this height does not occur at another place. So the second number is $\frac52$. The sum is $\frac72$.`
     },
     "r-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-senior-33", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1185,7 +1185,7 @@ So $r^2-2r-1=0$, and $r=1+\sqrt2\approx2.41$. The closest value is $2.5$, choice
     },
     "r-08p": {
       kind: "practice", slug: "2008-pumac-division-a-algebra-6", answer: "-13", prompt: "Enter a number.",
-      solution: String.raw`The number $0$ isn't a root. Divide the equation by $x$: $x^3-2009=-\frac1x$. So the wanted number is $-x$.
+      solution: String.raw`The number $0$ is not a root. Divide the equation by $x$: $x^3-2009=-\frac1x$. So the wanted number is $-x$.
 
 Now locate the largest root. Let $g(x)=x(x^3-2009)+1$. Since $12.5^3\approx1953$, $g(12.5)$ is negative. Since $13^3=2197$, $g(x)$ is positive for all $x\ge13$. So the largest root is between $12.5$ and $13$, and the nearest integer to $-x$ is $-13$.`
     },
@@ -1221,14 +1221,14 @@ Both numerators are $N=(a+b)x-(a^2+b^2)$. Here $a+b\ne0$, because $|a|\ne|b|$. T
 - $N=0$: $x=\frac{a^2+b^2}{a+b}$.
 - $N\ne0$: $(x-a)(x-b)=ab$, so $x^2-(a+b)x=0$ and $x=0$ or $x=a+b$.
 
-None of them is $a$ or $b$. For example, $\frac{a^2+b^2}{a+b}=a$ would give $b^2=ab$, so $a=b$. Are they different? The first isn't $0$, and it is $a+b$ only for $a^2+b^2=(a+b)^2$, that is $ab=0$. So there are $3$ solutions, choice (D).`
+None of them is $a$ or $b$. For example, $\frac{a^2+b^2}{a+b}=a$ would give $b^2=ab$, so $a=b$. Are they different? The first is not $0$, and it is $a+b$ only for $a^2+b^2=(a+b)^2$, that is $ab=0$. So there are $3$ solutions, choice (D).`
     },
     "ch-14u": {
       kind: "practice", slug: "2014-columbus-state-tournament-46", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Can you write $x-y$ with the help of the other two numbers?`, String.raw`What happens when you multiply three such equations?`],
       solution: String.raw`From the first equality, $x-y=\frac1z-\frac1y=\frac{y-z}{yz}$. In the same way,
 $$y-z=\frac{z-x}{zx},\qquad z-x=\frac{x-y}{xy}.$$
-Multiply the three equations. The product $(x-y)(y-z)(z-x)$ appears on both sides, and it isn't $0$ because the numbers are different. What remains is
+Multiply the three equations. The product $(x-y)(y-z)(z-x)$ appears on both sides, and it is not $0$ because the numbers are different. What remains is
 $$1=\frac1{yz\cdot zx\cdot xy}=\frac1{x^2y^2z^2}.$$
 So the value is $1$, choice (A).
 
@@ -1237,7 +1237,7 @@ Such numbers exist, for example $x=1$, $y=-\frac12$, $z=-2$. All three sums are 
     "ch-51a": {
       kind: "practice", slug: "1951-ahsme-44", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How do the equations look when you take reciprocals on both sides?`],
-      solution: String.raw`Take reciprocals. This is allowed because $a,b,c$ aren't $0$:
+      solution: String.raw`Take reciprocals. This is allowed because $a,b,c$ are not $0$:
 $$\begin{aligned}\frac1x+\frac1y&=\frac1a,\\\frac1x+\frac1z&=\frac1b,\\\frac1y+\frac1z&=\frac1c.\end{aligned}$$
 Add the first two and subtract the third:
 $$\frac2x=\frac1a+\frac1b-\frac1c=\frac{bc+ac-ab}{abc}.$$
@@ -1246,7 +1246,7 @@ So $x=\frac{2abc}{ac+bc-ab}$, choice (E).`
     "ch-92a": {
       kind: "practice", slug: "1992-ahsme-16", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Equal ratios can be added. Which sum makes $z$ disappear?`],
-      solution: String.raw`By the theorem on equal ratios (A1.3.1), adding all numerators and all denominators doesn't change the common value. The denominators have the sum $(x-z)+z+y=x+y$, which isn't $0$. The numerators have the sum $y+(x+y)+x=2(x+y)$. So the common value is $2$, and $\frac xy=2$, choice (E).
+      solution: String.raw`By the theorem on equal ratios (A1.3.1), adding all numerators and all denominators does not change the common value. The denominators have the sum $(x-z)+z+y=x+y$, which is not $0$. The numerators have the sum $y+(x+y)+x=2(x+y)$. So the common value is $2$, and $\frac xy=2$, choice (E).
 
 Such numbers exist: $x=4$, $y=2$, $z=3$ gives $\frac21=\frac63=\frac42$.`
     },
@@ -1274,5 +1274,5 @@ Now test $\frac{2(n+5)}{(n-1)(n-3)}$. It is $1$ for $n=-1$, $\frac{10}3$ for $0$
     }
   },
   review: { title: "Review Problems", items: ["r-97u", "r-18u", "r-17t", "r-03u", "r-17b", "r-59a", "r-19p", "r-14a", "r-hole", "r-09u", "r-05c", "r-98u", "r-08p", "r-21l", "r-02h", "r-17j"] },
-  challenge: { title: "Challenge Problems", items: ["ch-66a", "ch-14u", "ch-51a", "ch-92a", "ch-22c", "ch-99f"] }
+  challenge: { title: "Challenge Problems", items: ["ch-99f", "ch-22c", "ch-14u", "ch-66a", "ch-51a", "ch-92a"] }
 };

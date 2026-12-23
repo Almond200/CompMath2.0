@@ -302,7 +302,7 @@ Two circles tangent to each other and to a line touch the line at points $2\sqrt
 
 Lines are linear equations; they are parallel or perpendicular according to their normal vectors ({{ref:thm-lines}}). The distance from a point to a line is $\tfrac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}$ ({{ref:thm-point-line}}), and reflection in a line has an explicit formula ({{ref:thm-reflect}}). A circle is $(x-a)^2+(y-b)^2=r^2$, and substituting a point gives its power ({{ref:thm-point-circle}}). The positions of a line and a circle, and of two circles, are decided by comparing a distance with radii; subtracting two circle equations gives their common chord. The midpoints of chords through a point lie on a circle ({{ref:thm-midpoints}}). Extremes on a circle come from tangent lines. Common tangents have lengths $\sqrt{d^2-(r_1\mp r_2)^2}$ ({{ref:thm-common-tangent}}).
 
-### Choosing between methods
+### Signals to look for
 
 - A figure with natural axes (a right angle, a symmetric shape, given coordinates): coordinates.
 - A question about a whole family of positions, or an extreme value: coordinates, with the geometry of distances and slopes.

@@ -255,7 +255,7 @@ The unit cube goes to the parallelepiped on $\mathbf a$, $\mathbf b$, $\mathbf c
 {{item:p-compose}}`
     },
     "G2.14.7": {
-      body: String.raw`This section is a second pass: it returns to spheres with coordinates. The sphere with center $C$ and radius $R$ is the set of points $X$ with $|X-C|=R$, in coordinates $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; the solid __ball__ is $|X-C|\le R$. The difference matters when a problem counts points or measures a region.
+      body: String.raw`__Optional.__ This section is a second pass: it returns to spheres with coordinates. The sphere with center $C$ and radius $R$ is the set of points $X$ with $|X-C|=R$, in coordinates $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; the solid __ball__ is $|X-C|\le R$. The difference matters when a problem counts points or measures a region.
 
 ### Plane sections
 

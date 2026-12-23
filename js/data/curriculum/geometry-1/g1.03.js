@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["geometry-1/G1.3"] = {
   opening: {
     body: String.raw`{{item:c-open}}
 
-How tall is a tree you can't climb? Measure its shadow, and at the same moment measure your own. If your shadow is two thirds of your height, then the tree's shadow is two thirds of its height. Two triangles, one small enough to measure and one too large, have the same shape, and a ratio found in one is true in the other.
+How tall is a tree you cannot climb? Measure its shadow, and at the same moment measure your own. If your shadow is two thirds of your height, then the tree's shadow is two thirds of its height. Two triangles, one small enough to measure and one too large, have the same shape, and a ratio found in one is true in the other.
 
 Congruence, the subject of the last chapter, carries lengths from one triangle to an equal one. Similarity carries __ratios__ from a triangle to a larger or smaller one of the same shape. That is a much more common situation, because every line parallel to a side of a triangle produces it. The equations are easy. What takes practice is matching the right sides, and seeing which parallel line to draw when none is given.
 
@@ -56,17 +56,17 @@ In a problem, similarity takes three steps.
 
 ### Practice
 
+{{item:p-bmmt13}}
+
 {{item:p-ahsme88}}
 
 {{item:p-umd08}}
 
 {{item:p-cayley20}}
 
-{{item:p-ahsme64}}
-
 {{item:p-cmimc17}}
 
-{{item:p-bmmt13}}
+{{item:p-ahsme64}}
 
 {{item:p-ahsme86}}`
     },
@@ -108,6 +108,8 @@ In {{ref:fig:bow}} the angles at $P$ are vertical, and $\angle PAB=\angle PDC$ a
 
 {{item:p-mbmt16}}
 
+{{item:p-fermat14}}
+
 {{item:p-lehigh01}}
 
 {{item:p-umd00}}
@@ -115,8 +117,6 @@ In {{ref:fig:bow}} the angles at $P$ are vertical, and $\angle PAB=\angle PDC$ a
 {{item:p-ahsme35}}
 
 {{item:p-ahsme37}}
-
-{{item:p-fermat14}}
 
 {{item:p-amc02}}
 
@@ -162,11 +162,11 @@ The same is true for similar polygons, which can be cut into similar triangles, 
 
 {{item:p-amc8-18}}
 
+{{item:p-ahsme59}}
+
 {{item:p-ahsme71}}
 
-{{item:p-ahsme67}}
-
-{{item:p-ahsme59}}`
+{{item:p-ahsme67}}`
     },
     "G1.3.4": {
       body: String.raw`In an isosceles triangle the bisector of the vertex angle hits the midpoint of the base. If one side is longer than the other, the bisector leans. Which way, and by how much?
@@ -370,7 +370,7 @@ The distance $100$ was never used: moving the poles apart stretches the figure s
     "ex-amc13": {
       kind: "example", slug: "2013-amc-10a-12",
       title: "Parallels and an isosceles triangle",
-      solution: String.raw`The point $E$ can be anywhere on $BC$, so we shouldn't expect to find the separate sides. Look for lengths that can be moved.
+      solution: String.raw`The point $E$ can be anywhere on $BC$, so we should not expect to find the separate sides. Look for lengths that can be moved.
 
 $DE\parallel AC$, so $\angle DEB=\angle C$. The triangle is isosceles, so $\angle C=\angle B$. So triangle $DBE$ has equal angles at $B$ and $E$, and $DE=DB$. In the same way $FE=FC$.
 
@@ -436,7 +436,7 @@ The other diagonal does the same for $PS$ and $QR$. The shape of the quadrilater
     "c-perim": {
       kind: "checkpoint",
       q: String.raw`Two similar triangles have areas $4$ and $100$. The perimeter of the smaller one is $10$. What is the perimeter of the larger one?`,
-      choices: [String.raw`$50$`, String.raw`$250$`, String.raw`It can't be found from this.`],
+      choices: [String.raw`$50$`, String.raw`$250$`, String.raw`It cannot be found from this.`],
       answer: "A",
       solution: String.raw`The areas have ratio $25=k^2$, so $k=5$. The perimeter is a length, so it is multiplied by $5$ and not by $25$. It is $50$.`
     },
@@ -577,7 +577,7 @@ The vertex changed from $A$ to $D$, and with it the lengths that are compared: $
     },
     "ex-miss": {
       kind: "example",
-      title: "The parallel that isn't there",
+      title: "The parallel that is not there",
       problem: String.raw`In triangle $ABC$, $BC=12$. $D$ is on $AB$ with $AD:DB=2:1$, and $E$ is on $AC$ with $AE:EC=1:2$. The line $ED$ meets the line $BC$ at $X$. Find $BX$.
 
 {{fig:miss}}`,
@@ -801,5 +801,5 @@ So $AC$ can be anything between $3$ and $15$, and $m+n=18$, choice (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-mbmt18", "r-lehigh11", "r-amc10-16", "r-cayley13", "r-ahsme65", "r-cayley03", "r-amc8-23", "r-amc03", "r-ahsme51", "r-amc07", "r-ahsme50", "r-cor", "r-cayley05", "r-columbus06"] },
-  challenge: { title: "Challenge Problems", items: ["ch-ahsme75", "ch-amc00", "ch-amc21", "ch-amc01", "ch-amc22", "ch-amc18", "ch-amc09"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc22", "ch-amc21", "ch-ahsme75", "ch-amc00", "ch-amc01", "ch-amc18", "ch-amc09"] }
 };

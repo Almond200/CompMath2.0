@@ -500,7 +500,7 @@ The perpendicular from $O$ to chord $BB'$ lands at its midpoint, which is the fi
       kind: "example",
       slug: "2025-hmmt-november-general-8",
       title: String.raw`Symmetry supplies the second equation`,
-      solution: String.raw`Line $PQ$ is the radical axis. It meets $\ell_1$ at the midpoint $M$ of $U_1V_1$ and $\ell_2$ at the midpoint $N$ of $U_2V_2$, by {{ref:midtan}}. In {{ref:fig:hmmtgen}} the contacts are labelled $U,V$ on $\ell_1$ and $W,Z$ on $\ell_2$.
+      solution: String.raw`Line $PQ$ is the radical axis. It meets $\ell_1$ at the midpoint $M$ of $U_1V_1$ and $\ell_2$ at the midpoint $N$ of $U_2V_2$, by {{ref:midtan}}. In {{ref:fig:hmmtgen}} the contacts are labeled $U,V$ on $\ell_1$ and $W,Z$ on $\ell_2$.
 
 {{fig:hmmtgen}}
 
@@ -811,6 +811,7 @@ Thus the distance from $A$ to line $MP$ is $5$. Since $MA=MP=17/2$, the distance
     },
     "p-umd": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       slug: "2019-umd-hsmc-part-i-20",
       solution: String.raw`Let $\omega$ have radius $r$. By {{ref:chain}} its contact is $2\sqrt r$ from $A$ and $8\sqrt r$ from $B$. If $\omega$ is between the two circles, $2\sqrt r+8\sqrt r=20$ and $r=4$. If it is beyond $C_1$, then $8\sqrt r-2\sqrt r=20$ and $r=100/9$. Beyond $C_2$ would need $2\sqrt r=8\sqrt r+20$, which is impossible. The sum is $4+100/9=136/9$, choice (B).`
@@ -855,6 +856,7 @@ using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M
     },
     "p-amc06": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       slug: "2006-amc-10a-23",
       solution: String.raw`$E$ is the internal center of similarity, so $AE:EB=3:8$ by {{ref:hom}}. The radius $AC$ is perpendicular to the tangent, so $CE=\sqrt{25-9}=4$. Triangles $ACE$ and $BDE$ are similar with ratio $3:8$, so $DE=32/3$ and $CD=4+32/3=44/3$, choice (B).`
@@ -955,6 +957,7 @@ Subtracting, $c_1^2-c_2^2=8R$. Since $c_1^2-c_2^2=4\sqrt3\,(2c_1-4\sqrt3)$, this
     },
     "r-amc09": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       slug: "2009-amc-12a-16",
       solution: String.raw`The center is $(r,r)$, at distance $r+1$ from $(3,0)$: $(r-3)^2+r^2=(r+1)^2$, so $r^2-8r+8=0$. Both roots $4\pm2\sqrt2$ are positive and give real circles ({{ref:fig:amc09}}), and their sum is $8$, choice (D).
@@ -1026,6 +1029,7 @@ The origin is outside the ellipse, so the smallest positive slope of a line $y=a
     },
     "h-amc15": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       slug: "2015-amc-12a-25",
       hints: [String.raw`With $s=1/\sqrt r$, how is the $s$ of a new circle related to its two neighbors?`],

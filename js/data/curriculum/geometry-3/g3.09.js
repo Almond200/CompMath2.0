@@ -452,6 +452,7 @@ So $AD/BC=\boxed{\tfrac89}$. The positions of the circles and the angle between 
     "p-ahsme83": {
       kind: "practice",
       slug: "1983-ahsme-17",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`By {{ref:c-recip}}, $1/F$ is the inverse of $F$ in the unit circle, reflected in the real axis. The point $F$ is outside the unit circle in the first quadrant. Its inverse is inside the circle in the first quadrant, and the reflection puts it inside the circle in the fourth quadrant. The only marked point there is $C$, choice $\boxed{\text{(C)}}$.`
     },
@@ -894,6 +895,7 @@ By {{ref:descartes}} the fourth curvature is $\tfrac76\pm\tfrac43$, that is, $\t
     "r-ahsme65": {
       kind: "practice",
       slug: "1965-ahsme-39",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`The hole, of radius $\tfrac32$, encloses the others, so its curvature is $-\tfrac23$. The plugs have radii $1$ and $\tfrac12$, so curvatures $1$ and $2$. Then $-\tfrac23+2-\tfrac43=0$, so by the formula of {{ref:e-amc25}} the curvature of each gauge is $-\tfrac23+1+2=\tfrac73$. The two gauges are the double root, one on each side. The diameter is $\tfrac67\approx0.857$, choice $\boxed{\text{(B)}}$.`
     },

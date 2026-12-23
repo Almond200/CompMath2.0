@@ -78,10 +78,10 @@ The witness $S$ is part of the answer: it shows that nothing better is possible.
 __Cayley's formula__ says that there are $n^{n-2}$ trees on the labeled vertices $1,\dots,n$. A code proves it and counts trees by their degrees.
 
 :::theorem pruefer | The Prüfer code | trees on n labels correspond to sequences of length n-2, each vertex appearing one fewer time than its degree
-To code a tree on $\{1,\dots,n\}$ ($n\ge2$), repeatedly delete the leaf with the least label and record its neighbour, until two vertices remain. This gives a bijection from the trees to the sequences of length $n-2$ with entries in $\{1,\dots,n\}$, in which each vertex $v$ appears exactly $\deg v-1$ times.
+To code a tree on $\{1,\dots,n\}$ ($n\ge2$), repeatedly delete the leaf with the least label and record its neighbor, until two vertices remain. This gives a bijection from the trees to the sequences of length $n-2$ with entries in $\{1,\dots,n\}$, in which each vertex $v$ appears exactly $\deg v-1$ times.
 :::
 
-__Proof.__ A vertex is recorded once each time one of its neighbours is deleted while it remains; it is deleted itself only when it has become a leaf, or it is one of the last two, so it is recorded $\deg v-1$ times. In particular the leaves of the tree are the labels absent from the sequence. To decode, rebuild the deletions in order: the first deleted leaf is the least label absent from the whole sequence, joined to the first entry; remove that leaf from the labels and the first entry from the sequence, and repeat, each time taking the least remaining label that does not appear in the rest of the sequence. At the end join the two labels that remain. Each step is forced, so every sequence comes from exactly one tree, and the decoded graph has $n-1$ edges and no cycle.
+__Proof.__ A vertex is recorded once each time one of its neighbors is deleted while it remains; it is deleted itself only when it has become a leaf, or it is one of the last two, so it is recorded $\deg v-1$ times. In particular the leaves of the tree are the labels absent from the sequence. To decode, rebuild the deletions in order: the first deleted leaf is the least label absent from the whole sequence, joined to the first entry; remove that leaf from the labels and the first entry from the sequence, and repeat, each time taking the least remaining label that does not appear in the rest of the sequence. At the end join the two labels that remain. Each step is forced, so every sequence comes from exactly one tree, and the decoded graph has $n-1$ edges and no cycle.
 
 :::corollary degrees | Trees with given degrees | a multinomial coefficient
 The number of trees on $\{1,\dots,n\}$ with $\deg v=d_v$ for each $v$, where $\sum_v(d_v-1)=n-2$, is $\dfrac{(n-2)!}{\prod_v(d_v-1)!}$. In particular there are $n^{n-2}$ trees in all.
@@ -106,7 +106,7 @@ The code describes vertices, not edges. For a condition on an edge, symmetry wor
     "C3.8.4": {
       body: String.raw`### Colorings, Ramsey and Mantel
 
-Let $P(G,k)$, the __chromatic polynomial__ of $G$, be the number of ways to color the vertices of $G$ with $k$ colors so that adjacent vertices differ. It is a polynomial in $k$: by {{ref:delcon}} and induction on the number of edges, since a graph with no edges has $P=k^n$. For an edge $e=uv$, $G-e$ deletes it and $G/e$ merges $u$ and $v$ into one vertex adjacent to all their neighbours.
+Let $P(G,k)$, the __chromatic polynomial__ of $G$, be the number of ways to color the vertices of $G$ with $k$ colors so that adjacent vertices differ. It is a polynomial in $k$: by {{ref:delcon}} and induction on the number of edges, since a graph with no edges has $P=k^n$. For an edge $e=uv$, $G-e$ deletes it and $G/e$ merges $u$ and $v$ into one vertex adjacent to all their neighbors.
 
 :::theorem delcon | Deletion and contraction | split the colorings of G - e by whether u and v agree
 $P(G,k)=P(G-e,k)-P(G/e,k)$. A loop makes $P=0$, and a repeated edge can be replaced by a single one. For the cycle of length $n\ge2$, $P(C_n,k)=(k-1)^n+(-1)^n(k-1)$.
@@ -140,7 +140,7 @@ A graph on $n$ vertices with no triangle has at most $\left\lfloor\frac{n^2}4\ri
 
 __Proof.__ For an edge $uv$, no vertex is adjacent to both, so $\deg u+\deg v\le n$. Adding this over the $m$ edges, each vertex $w$ appears $\deg w$ times: $\sum_w(\deg w)^2\le nm$. By the inequality of the means, $\sum_w(\deg w)^2\ge\frac{(2m)^2}n$. So $\frac{4m^2}n\le nm$ and $m\le\frac{n^2}4$; since $m$ is a whole number, $m\le\left\lfloor\frac{n^2}4\right\rfloor$. The complete bipartite graph has no triangle (a triangle would need two of its vertices on the same side) and $\lfloor\frac n2\rfloor\lceil\frac n2\rceil=\left\lfloor\frac{n^2}4\right\rfloor$ edges.
 
-For even $n$ nothing else attains the bound. Equality forces every inequality above to be an equality: all degrees are $\frac n2$. Take a vertex $u$ and its set $N$ of $\frac n2$ neighbours. No two vertices of $N$ are joined (with $u$ they would form a triangle), so each vertex of $N$ has all $\frac n2$ of its neighbours among the $\frac n2$ vertices outside $N$, that is, it is joined to all of them. Then each vertex outside $N$ already has its $\frac n2$ neighbours in $N$, and the graph is complete bipartite.
+For even $n$ nothing else attains the bound. Equality forces every inequality above to be an equality: all degrees are $\frac n2$. Take a vertex $u$ and its set $N$ of $\frac n2$ neighbors. No two vertices of $N$ are joined (with $u$ they would form a triangle), so each vertex of $N$ has all $\frac n2$ of its neighbors among the $\frac n2$ vertices outside $N$, that is, it is joined to all of them. Then each vertex outside $N$ already has its $\frac n2$ neighbors in $N$, and the graph is complete bipartite.
 
 {{item:c-mantel}}
 
@@ -280,7 +280,7 @@ __Directly.__ At times $1,2,3,4$ the walk is at one of the other three vertices,
       problem: String.raw`Five workers $0,\dots,4$ are assigned to five tasks $0,\dots,4$, one each. Worker $i$ cannot do task $i$ or task $i+1$ (modulo $5$). In how many ways can this be done?`,
       solution: String.raw`__Existence.__ Each worker has $3$ allowed tasks and each task $3$ allowed workers, so any $s$ workers have at least $s$ allowed tasks (they reach $3s$ allowed cells, and each task takes at most $3$ of them), and {{ref:hall}} says an assignment exists. It does not say how many.
 
-__The count.__ Use inclusion and exclusion over the $10$ forbidden cells. A set of $j$ forbidden cells can be used together only if no two share a row or a column; the forbidden cells form a cycle of length $10$ in which neighbours share a row or a column ({{ref:fig:forbid}}), so such a set is $j$ cells of the cycle with no two adjacent: $\frac{10}j\binom{9-j}{j-1}$ ways for $j\ge1$, by C3.4.4 with gaps of at least $1$. With $(5-j)!$ ways to finish,
+__The count.__ Use inclusion and exclusion over the $10$ forbidden cells. A set of $j$ forbidden cells can be used together only if no two share a row or a column; the forbidden cells form a cycle of length $10$ in which neighbors share a row or a column ({{ref:fig:forbid}}), so such a set is $j$ cells of the cycle with no two adjacent: $\frac{10}j\binom{9-j}{j-1}$ ways for $j\ge1$, by C3.4.4 with gaps of at least $1$. With $(5-j)!$ ways to finish,
 $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{13}.\end{aligned}$$
 
 {{fig:forbid}}`
@@ -506,10 +506,10 @@ There are $4+4+1=\boxed9$ lists.`
       kind: "practice",
       slug: "2024-hmmt-february-combinatorics-5",
       answer: "875",
-      hints: [String.raw`Pick a city $v$ and its three neighbours. Two of the neighbours are both joined to $v$, so they have $2$ common neighbours. Are neighbours of $v$ joined to each other?`],
-      solution: String.raw`__With a triangle.__ Call two cities joined by a road neighbours, and suppose $v,a,b$ are pairwise neighbours. Then $v$ and $a$ share the neighbour $b$, so they share exactly two, $b$ and a third city $c$. Likewise $v$ and $b$ share $a$ and one more neighbour of $v$, which can only be $c$. So $v,a,b,c$ are pairwise joined, each has used its $3$ roads, and the other four cities are pairwise joined too: two disjoint groups of four.
+      hints: [String.raw`Pick a city $v$ and its three neighbors. Two of the neighbors are both joined to $v$, so they have $2$ common neighbors. Are neighbors of $v$ joined to each other?`],
+      solution: String.raw`__With a triangle.__ Call two cities joined by a road neighbors, and suppose $v,a,b$ are pairwise neighbors. Then $v$ and $a$ share the neighbor $b$, so they share exactly two, $b$ and a third city $c$. Likewise $v$ and $b$ share $a$ and one more neighbor of $v$, which can only be $c$. So $v,a,b,c$ are pairwise joined, each has used its $3$ roads, and the other four cities are pairwise joined too: two disjoint groups of four.
 
-__Without a triangle.__ Take a city $v$ with neighbours $a,b,c$. Each two of these share $v$, so they share exactly one more city: $x$ for $a,b$, then $y$ for $b,c$ and $z$ for $c,a$. These are different: if $x=y$, then $x$ is joined to $a,b,c$ and shares three neighbours with $v$. Now $a$ has the neighbours $v,x,z$, $b$ has $v,x,y$ and $c$ has $v,y,z$. Each of $x,y,z$ needs one more road, not to each other (for example $x$ and $y$ would form a triangle with $b$), so all three go to the eighth city. This is the graph of the cube, and it satisfies the condition ({{ref:fig:hmmt}}).
+__Without a triangle.__ Take a city $v$ with neighbors $a,b,c$. Each two of these share $v$, so they share exactly one more city: $x$ for $a,b$, then $y$ for $b,c$ and $z$ for $c,a$. These are different: if $x=y$, then $x$ is joined to $a,b,c$ and shares three neighbors with $v$. Now $a$ has the neighbors $v,x,z$, $b$ has $v,x,y$ and $c$ has $v,y,z$. Each of $x,y,z$ needs one more road, not to each other (for example $x$ and $y$ would form a triangle with $b$), so all three go to the eighth city. This is the graph of the cube, and it satisfies the condition ({{ref:fig:hmmt}}).
 
 __The count.__ Two disjoint $K_4$'s: $\frac12\binom84=35$. Cube graphs: the cube has $48$ symmetries, so $\frac{8!}{48}=840$ labelings. In all $35+840=\boxed{875}$.
 

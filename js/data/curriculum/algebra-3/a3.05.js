@@ -248,7 +248,7 @@ __Proof.__ By {{ref:sqrt-bij}}, $f$ is a bijection. A continuous one-to-one func
 
 ### Pieces must fit after iteration
 
-A function defined in pieces raises two checks. Each piece must send its inputs where the next application can handle them, and neighbouring pieces must agree where they meet. Iterates of piecewise-linear functions often settle into a pattern; find the pattern on a small case before trusting a formula.
+A function defined in pieces raises two checks. Each piece must send its inputs where the next application can handle them, and neighboring pieces must agree where they meet. Iterates of piecewise-linear functions often settle into a pattern; find the pattern on a small case before trusting a formula.
 
 {{item:e-pumac13}}
 
@@ -356,6 +356,7 @@ $$\frac{f(n)}n=\frac22+\frac33+\frac55+\frac77=\boxed{4}.$$`
     "p-ahsme78": {
       kind: "practice",
       slug: "1978-ahsme-17",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The given rule says $f(x^2+1)=k^{1/\sqrt x}$ for every $x>0$. Now $\dfrac{9+y^2}{y^2}=1+\left(\dfrac3y\right)^2$, which is $x^2+1$ with $x=\dfrac3y$. So the base is $k^{\sqrt{y/3}}$, and the exponent $\sqrt{12/y}$ multiplies $\sqrt{y/3}$ to give $\sqrt4=2$. The value is $k^2$, choice $\boxed{\text{(D)}}$.`
     },
@@ -497,12 +498,14 @@ __Iterate.__ Start at $y_0=2011^{2011}$. The values $y_0$, $T(y_0)$, $T(T(y_0))$
     "p-ahsme84": {
       kind: "practice",
       slug: "1984-ahsme-11",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`One square followed by one reciprocal sends $x^e$ to $x^{2e}$ and then to $x^{-2e}$: the exponent is multiplied by $-2$. After $n$ rounds the exponent is $(-2)^n$, so $y=x^{(-2)^n}$, choice $\boxed{\text{(A)}}$.`
     },
     "p-amc11b": {
       kind: "practice",
       slug: "2011-amc-12b-17",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$h_1(x)=\log_{10}\dfrac{10^{10x}}{10}=10x-1$. Its fixed point is $\frac19$, and $h_1(x)-\frac19=10\left(x-\frac19\right)$, so $h_n(x)-\frac19=10^n\left(x-\frac19\right)$. Then
 $$\begin{aligned}h_{2011}(1)&=\frac19+\frac89\cdot10^{2011}\\&=\frac{8\cdot10^{2011}+1}9=88\cdots89,\end{aligned}$$
@@ -644,6 +647,7 @@ $$2\sum_{n=1}^{10}\frac{n(n+1)}2=2\cdot220=\boxed{440}.$$`
     "p-amc12": {
       kind: "practice",
       slug: "2012-amc-10b-20",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`__Two turns at a time.__ A round (Bernardo, then Silvia) is $x\mapsto2x+50$. Starting from $N$, Bernardo's $k$th number is $2^kN+50\left(2^k-2\right)$ and Silvia's is $2^kN+50\left(2^k-1\right)$.
 
@@ -652,6 +656,7 @@ __Bernardo wins in round $k$__ when his $k$th number is below $1000$ and Silvia'
     "p-amc21": {
       kind: "practice",
       slug: "2021-fall-amc-10a-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__Where the iterates go.__ For $n\le50$ the number of divisors is at most $10$, so $f_1(n)$ is an even number at most $20$. On those values: $2\to4\to6\to8\to8$, $10\to8$, $14\to8$, $16\to10\to8$, and $12\to12$, $18\to12$, $20\to12$. So $8$ and $12$ are fixed points, and every orbit reaches one of them within four steps.
 
@@ -689,6 +694,7 @@ Then $2^{100}h=8$ gives $h=2^{-97}$, so $S=2h=2^{-96}$ and $\lvert\log_2S\rvert=
     "r-amc11a": {
       kind: "practice",
       slug: "2011-amc-12a-23",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       hints: [String.raw`$g\circ g$ is $f$ applied four times. Which orders can $f$ have?`],
       solution: String.raw`__The order of $f$.__ The matrix of $f$ is $\begin{pmatrix}1&a\\1&b\end{pmatrix}$, and $g\circ g$ is $f$ applied four times, so $f^4$ is the identity. Then $b\ne a$ (otherwise $f$ is constant) and $f$ is not the identity, so $f$ has order $2$ or $4$. The test $\dfrac{(a+d)^2}{ad-bc}$ works with complex entries too.
@@ -708,11 +714,12 @@ So $\lvert b\rvert$ ranges from $1$ to $\sqrt3$, and the difference is $\sqrt3-1
 
 __No other cycles.__ Every $s$ reaches $1$, so the only cycle of $f$ is the fixed point $1$. Conversely, if $f(1)=1$ and every element eventually reaches $1$, the path from $s$ to $1$ passes through distinct elements other than $1$, so it has at most $5$ steps and $f^5(s)=1$.
 
-__Count.__ Such an $f$ is a tree on the six elements with every edge pointing toward $1$. By Cayley's formula, proved in Chapter C3.8, there are $6^{6-2}=\boxed{1296}$ trees on six labelled vertices, and each gives exactly one such $f$.`
+__Count.__ Such an $f$ is a tree on the six elements with every edge pointing toward $1$. By Cayley's formula, proved in Chapter C3.8, there are $6^{6-2}=\boxed{1296}$ trees on six labeled vertices, and each gives exactly one such $f$.`
     },
     "h-amc24": {
       kind: "practice",
       slug: "2024-amc-12a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       hints: [String.raw`What does reflection in $y=x$ turn a function into?`],
       solution: String.raw`__Symmetry means involution.__ Reflecting in $y=x$ swaps the roles of $x$ and $y$, so the graph is symmetric exactly when the function equals its inverse.
@@ -729,10 +736,10 @@ __Total.__ $120+1172=1292$, choice $\boxed{\text{(B)}}$.`
       kind: "practice",
       slug: "2020-aime-ii-8",
       answer: "101",
-      hints: [String.raw`List the zeros of $f_2$, $f_3$ and $f_4$. What shape does each list have, and where is it centred?`],
+      hints: [String.raw`List the zeros of $f_2$, $f_3$ and $f_4$. What shape does each list have, and where is it centered?`],
       solution: String.raw`__How zeros arise.__ $x$ is a zero of $f_n$ exactly when $\lvert x-n\rvert$ is a zero of $f_{n-1}$. So each nonnegative zero $z$ of $f_{n-1}$ gives the zeros $n\pm z$ of $f_n$, and negative zeros of $f_{n-1}$ give nothing. The zeros of $f_n$ are symmetric about $n$, so their sum is $n$ times their number.
 
-__The pattern.__ The zeros of $f_1$, $f_2$, $f_3$ are $\{1\}$, $\{1,3\}$, $\{0,2,4,6\}$. Let $T_m=\frac{m(m+1)}2$. Claim: for $n\ge2$ the zeros of $f_n$ are the numbers from $n-T_{n-1}$ to $n+T_{n-1}=T_n$ in steps of $2$, and the smallest is at most $1$. If this holds for $f_{n-1}$, its nonnegative zeros are the numbers from $0$ or $1$ up to $T_{n-1}$ in steps of $2$, and $n\pm$ these fill the numbers from $n-T_{n-1}$ to $n+T_{n-1}$ in steps of $2$, the centre included or straddled. The smallest, $n-T_{n-1}$, is at most $1$ for every $n\ge2$.
+__The pattern.__ The zeros of $f_1$, $f_2$, $f_3$ are $\{1\}$, $\{1,3\}$, $\{0,2,4,6\}$. Let $T_m=\frac{m(m+1)}2$. Claim: for $n\ge2$ the zeros of $f_n$ are the numbers from $n-T_{n-1}$ to $n+T_{n-1}=T_n$ in steps of $2$, and the smallest is at most $1$. If this holds for $f_{n-1}$, its nonnegative zeros are the numbers from $0$ or $1$ up to $T_{n-1}$ in steps of $2$, and $n\pm$ these fill the numbers from $n-T_{n-1}$ to $n+T_{n-1}$ in steps of $2$, the center included or straddled. The smallest, $n-T_{n-1}$, is at most $1$ for every $n\ge2$.
 
 __Count.__ There are $T_{n-1}+1$ zeros, so their sum is $n\left(\frac{n(n-1)}2+1\right)$. For $n=100$ this is $495100$, and for $n=101$ it is $510151$. The least $n$ is $\boxed{101}$.`
     },

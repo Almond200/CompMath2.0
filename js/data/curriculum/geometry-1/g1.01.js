@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["geometry-1/G1.1"] = {
 
 A geometry problem usually comes with a picture, and the picture is a mixture of two things. Some of what you see was given: a length, a right-angle mark, an arrowhead. The rest is only how somebody happened to draw it. A contest figure is often drawn wrong on purpose, and "it looks parallel" is worth no points.
 
-So how do you find an angle you can't measure? You start from what is marked and move one step at a time, each step with a reason: these two angles make a straight line, so they add to $180^\circ$; those lines are parallel, so these two angles are equal. This is called __angle chasing__. It needs only a handful of facts, and this chapter proves nearly all of them. The hard part is choosing which angle to go to next, and sometimes noticing that the line you need isn't in the figure yet.
+So how do you find an angle you cannot measure? You start from what is marked and move one step at a time, each step with a reason: these two angles make a straight line, so they add to $180^\circ$; those lines are parallel, so these two angles are equal. This is called __angle chasing__. It needs only a handful of facts, and this chapter proves nearly all of them. The hard part is choosing which angle to go to next, and sometimes noticing that the line you need is not in the figure yet.
 
 ### What you need
 
@@ -46,15 +46,15 @@ Often a problem gives words and no figure, and the first job is to draw what the
 
 ### Practice
 
-{{item:p-turn}}
-
 {{item:p-supp}}
-
-{{item:p-protractor}}
 
 {{item:p-fan}}
 
+{{item:p-turn}}
+
 {{item:p-ratio}}
+
+{{item:p-protractor}}
 
 {{item:p-four}}`
     },
@@ -159,18 +159,18 @@ Half angles also appear inside triangles. The next example has only one number i
 
 ### Practice
 
-{{item:p-ahsme86}}
-
 {{item:p-pascal21}}
 
 {{item:p-columbus}}
 
-{{item:p-pascal16}}`
+{{item:p-pascal16}}
+
+{{item:p-ahsme86}}`
     },
     "G1.1.4": {
       body: String.raw`A theorem has two parts: what is given, the __hypothesis__, and what follows, the __conclusion__. "If two lines are perpendicular to a third, then they are parallel" has its hypothesis after the "if" and its conclusion after the "then". A __proof__ is a chain of statements that starts at the hypothesis and ends at the conclusion, where every link has a reason: it was given, it is a definition, or it is a fact already proved.
 
-Here is a chase the way it might be muttered at a whiteboard, about the angle outside a triangle: "This outside angle, it's a straight line with $B$. And $A$, $C$ and $B$ make $180^\circ$ too. So it's just $A$ plus $C$."
+Here is a chase the way it might be muttered at a whiteboard, about the angle outside a triangle: "This outside angle, it is a straight line with $B$. And $A$, $C$ and $B$ make $180^\circ$ too. So it is just $A$ plus $C$."
 
 {{fig:exterior}}
 
@@ -187,7 +187,7 @@ Written out, with a reason for each line:
 - Both sums equal $180^\circ$, so $\angle CBD+\angle CBA=\angle A+\angle C+\angle CBA$.
 - Subtract $\angle CBA$: $\angle CBD=\angle A+\angle C$.
 
-A good proof names its angles so that a reader can follow without watching your finger, gives the reason at the step where it is used, and stops when it reaches the conclusion. It doesn't need special formats or long words. Prose is fine.
+A good proof names its angles so that a reader can follow without watching your finger, gives the reason at the step where it is used, and stops when it reaches the conclusion. It does not need special formats or long words. Prose is fine.
 
 ### Converses and counterexamples
 
@@ -238,13 +238,13 @@ Before you finish, put the values back into the figure and check that every tria
 
 {{item:p-fermat05}}
 
+{{item:p-pascal03}}
+
 {{item:p-ajhsme97}}
 
 {{item:p-amc11}}
 
-{{item:p-ahsme94}}
-
-{{item:p-pascal03}}`
+{{item:p-ahsme94}}`
     }
   },
   close: {
@@ -268,7 +268,7 @@ Vertical angles are equal ({{ref:thm-vert}}). Corresponding angles are equal exa
 
 ### Where this goes next
 
-Angles alone can't tell you a length. Two triangles with the same three angles can have very different sizes. The next chapter asks how much information pins a triangle down, and uses it to carry both lengths and angles from one triangle to another.`
+Angles alone cannot tell you a length. Two triangles with the same three angles can have very different sizes. The next chapter asks how much information pins a triangle down, and uses it to carry both lengths and angles from one triangle to another.`
   },
   items: {
     "c-open": {
@@ -325,7 +325,7 @@ This is {{ref:ex-line}} again with turning in place of sliding: add when the pie
     },
     "p-fan": {
       kind: "practice", slug: "2020-fermat-contest-7", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The five angles fill the straight angle at $X$, so their sum is $180$ and their average is $180\div5=36$, choice (B). The separate values can't be found, and they aren't needed.`
+      solution: String.raw`The five angles fill the straight angle at $X$, so their sum is $180$ and their average is $180\div5=36$, choice (B). The separate values cannot be found, and they are not needed.`
     },
     "p-ratio": {
       kind: "practice", slug: "2023-fermat-contest-10", answer: "B", prompt: "Enter the letter of your choice.",
@@ -357,13 +357,13 @@ The same pair of parallels was used twice with two different transversals. When 
 {{fig:unmarked}}`,
       choices: [String.raw`$\angle1=\angle3$`, String.raw`$\angle2+\angle3=180^\circ$`, String.raw`$\angle3=\angle4$`],
       answer: "C",
-      solution: String.raw`Angles 3 and 4 are alternate interior angles, one at each line, and their being equal proves the lines parallel ({{ref:thm-alt}}). The first two facts are true for __any__ crossing: angles 1 and 3 are vertical, and angles 2 and 3 make a straight angle. They involve only the upper line, so they can't say anything about the lower one.`
+      solution: String.raw`Angles 3 and 4 are alternate interior angles, one at each line, and their being equal proves the lines parallel ({{ref:thm-alt}}). The first two facts are true for __any__ crossing: angles 1 and 3 are vertical, and angles 2 and 3 make a straight angle. They involve only the upper line, so they cannot say anything about the lower one.`
     },
     "ex-sides": {
       kind: "example",
       title: "Same numbers, different sides",
       problem: String.raw`Four points satisfy $\angle ABC=50^\circ$ and $\angle BCD=50^\circ$. Must $AB$ be parallel to $CD$?`,
-      solution: String.raw`Segment $BC$ is a transversal of the lines $AB$ and $CD$. The words don't say on which side of $BC$ the points $A$ and $D$ lie, so there are two figures ({{ref:fig:sides}}).
+      solution: String.raw`Segment $BC$ is a transversal of the lines $AB$ and $CD$. The words do not say on which side of $BC$ the points $A$ and $D$ lie, so there are two figures ({{ref:fig:sides}}).
 
 {{fig:sides}}
 
@@ -375,7 +375,7 @@ So the answer is no. Equal angles prove lines parallel only when the angles are 
     },
     "ex-zig": {
       kind: "example",
-      title: "A line that wasn't there",
+      title: "A line that was not there",
       problem: String.raw`In {{ref:fig:zig}} the lines through $P$ and $R$ are parallel. Find $\angle PQR$.
 
 {{fig:zig}}`,
@@ -428,7 +428,7 @@ $MN=MB+BC+CN$, and by the definition of a midpoint $MB=\frac12AB$ and $CN=\frac1
 $$MN=\tfrac12AB+BC+\tfrac12CD.$$
 The given sums are $AC=AB+BC=10$ and $BD=BC+CD=12$. Adding them counts $AB$ and $CD$ once and $BC$ twice, which is exactly twice $MN$. So $MN=\frac12(10+12)=11$.
 
-A specific case is a good check: with $BC=4$ we get $AB=6$, $CD=8$ and $MN=3+4+4=11$. When a problem won't let you find the pieces, ask whether the answer needs them.`
+A specific case is a good check: with $BC=4$ we get $AB=6$, $CD=8$ and $MN=3+4+4=11$. When a problem will not let you find the pieces, ask whether the answer needs them.`
     },
     "ex-pair": {
       kind: "example",
@@ -442,12 +442,12 @@ The ray $OB$ lies between $OX$ and $OY$, so
 $$\angle XOY=\tfrac12\angle AOB+\tfrac12\angle BOC,$$
 which is half of $\angle AOB+\angle BOC$. These two make a straight angle, so $\angle XOY=\frac12\cdot180^\circ=90^\circ$.
 
-So the bisectors of two supplementary neighbors are always perpendicular. As in {{ref:ex-mids}}, half of each part gives half of the whole, and the whole was known even though the parts weren't.`
+So the bisectors of two supplementary neighbors are always perpendicular. As in {{ref:ex-mids}}, half of each part gives half of the whole, and the whole was known even though the parts were not.`
     },
     "ex-incenter": {
       kind: "example", slug: "2018-pascal-contest-18",
       title: "One angle is enough",
-      solution: String.raw`The target $\angle PSR$ is in triangle $PSR$, whose other two angles are half of $\angle QPR$ and half of $\angle QRP$. We know neither. But we don't need them separately: we need their sum.
+      solution: String.raw`The target $\angle PSR$ is in triangle $PSR$, whose other two angles are half of $\angle QPR$ and half of $\angle QRP$. We know neither. But we do not need them separately: we need their sum.
 
 In triangle $PQR$, $\angle QPR+\angle QRP=180^\circ-120^\circ=60^\circ$. So $\angle SPR+\angle SRP=\frac12\cdot60^\circ=30^\circ$, and
 $$\angle PSR=180^\circ-30^\circ=150^\circ,$$
@@ -473,7 +473,7 @@ As a check, {{ref:ex-incenter}} says that the angle is $90^\circ+\frac12\angle C
     },
     "p-pascal16": {
       kind: "practice", slug: "2016-pascal-contest-20", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`You can't find $x$ or $y$. What can you say about $x+y$?`],
+      hints: [String.raw`You cannot find $x$ or $y$. What can you say about $x+y$?`],
       solution: String.raw`On the line $PS$, the angles of triangle $WQR$ at $Q$ and $R$ are $(180-2x)^\circ$ and $(180-2y)^\circ$. The angle sum gives
 $$38+(180-2x)+(180-2y)=180,$$
 so $2x+2y=218$ and $x+y=109$.
@@ -513,7 +513,7 @@ Calling the angles $2\alpha$ and $2\beta$, instead of $\alpha$ and $\beta$, kept
     },
     "p-exist": {
       kind: "practice", slug: "1991-ahsme-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`An obtuse angle and a right angle already add to more than $180^\circ$, so an obtuse right triangle can't exist: choice (C). To be sure that the other four can, give an example of each. Angles $40^\circ,70^\circ,70^\circ$ and $45^\circ,45^\circ,90^\circ$ serve for the two isosceles triangles, and $30^\circ,60^\circ,90^\circ$ and $20^\circ,40^\circ,120^\circ$ for the two scalene ones. (Chapter G1.2 proves that equal angles go with equal sides.)`
+      solution: String.raw`An obtuse angle and a right angle already add to more than $180^\circ$, so an obtuse right triangle cannot exist: choice (C). To be sure that the other four can, give an example of each. Angles $40^\circ,70^\circ,70^\circ$ and $45^\circ,45^\circ,90^\circ$ serve for the two isosceles triangles, and $30^\circ,60^\circ,90^\circ$ and $20^\circ,40^\circ,120^\circ$ for the two scalene ones. (Chapter G1.2 proves that equal angles go with equal sides.)`
     },
     "p-boomerang": {
       kind: "practice", slug: "1987-ahsme-6", answer: "A", prompt: "Enter the letter of your choice.",
@@ -577,7 +577,7 @@ From triangle $ABC$, whose exterior angle at $C$ is $\angle ACD$: $2x+y=100$ ({{
 
 Subtract the first from the second: $x=20$, choice (E). Then $y=60$. Check with the big triangle $ABD$: $40+20+120=180$.
 
-We could have used triangle $ABD$ from the start, $3x+2y=180$, instead of either equation. It is just the sum of the two we used, so it brings nothing new. A third triangle doesn't always mean a third piece of information.`
+We could have used triangle $ABD$ from the start, $3x+2y=180$, instead of either equation. It is just the sum of the two we used, so it brings nothing new. A third triangle does not always mean a third piece of information.`
     },
     "ex-star": {
       kind: "example", slug: "1999-amc-8-21",
@@ -669,7 +669,7 @@ The lines would be parallel exactly if the angle at $Q$ were the sum of the othe
       kind: "practice", slug: "1995-ajhsme-13", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`In right triangle $BED$ the equal angles are $45^\circ$ each, so $\angle AED=40^\circ+45^\circ=85^\circ$.
 
-Lines $AE$ and $CD$ are both perpendicular to $AC$, so they are parallel. With transversal $ED$, $\angle AED$ and $\angle CDE$ are same-side interior angles, so $\angle CDE=180^\circ-85^\circ=95^\circ$, choice (E). The figure looks like a rectangle at $E$ and $D$. It isn't one.`
+Lines $AE$ and $CD$ are both perpendicular to $AC$, so they are parallel. With transversal $ED$, $\angle AED$ and $\angle CDE$ are same-side interior angles, so $\angle CDE=180^\circ-85^\circ=95^\circ$, choice (E). The figure looks like a rectangle at $E$ and $D$. It is not one.`
     },
     "r-arml10": {
       kind: "practice", slug: "2010-arml-local-individual-2", answer: "60", prompt: "Enter a number of degrees.",
@@ -681,7 +681,7 @@ In triangle $FXH$: $\angle FHX=180^\circ-107^\circ=73^\circ$, so $\angle FXH=180
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that if the bisectors of two angles of a triangle were perpendicular to each other, the third angle would be $0^\circ$, and conclude that two angle bisectors of a triangle are never perpendicular.`,
-      solution: String.raw`Let the bisectors of $\angle A$ and $\angle B$ meet at $I$. In triangle $AIB$ the angles at $A$ and $B$ are $\frac12\angle A$ and $\frac12\angle B$. If $\angle AIB=90^\circ$, the angle sum gives $\frac12\angle A+\frac12\angle B=90^\circ$, so $\angle A+\angle B=180^\circ$ and $\angle C=0^\circ$. A triangle has no angle of $0^\circ$, so this can't happen. The bisectors are never perpendicular.
+      solution: String.raw`Let the bisectors of $\angle A$ and $\angle B$ meet at $I$. In triangle $AIB$ the angles at $A$ and $B$ are $\frac12\angle A$ and $\frac12\angle B$. If $\angle AIB=90^\circ$, the angle sum gives $\frac12\angle A+\frac12\angle B=90^\circ$, so $\angle A+\angle B=180^\circ$ and $\angle C=0^\circ$. A triangle has no angle of $0^\circ$, so this cannot happen. The bisectors are never perpendicular.
 
 Compare {{ref:ex-coint}}: there the two sides that would have met at $C$ are parallel, they never meet, and the bisectors are perpendicular.`
     },
@@ -750,5 +750,5 @@ So $\angle DCB=(26+y)^\circ$ and $\angle DBC=180^\circ-78^\circ-(26+y)^\circ=(76
     }
   },
   review: { title: "Review Problems", items: ["r-amc17", "r-fermat09", "r-fermat01", "r-ajhsme94", "r-bend", "r-fermat15", "r-cayley12", "r-mbmt22", "r-lehigh17", "r-fermat03", "r-pascal23", "r-ajhsme95", "r-arml10", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-ahsme61", "ch-chmmc", "ch-hmmt", "ch-ahsme54", "ch-ahsme72", "ch-lehigh11", "ch-lehigh12"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt", "ch-lehigh11", "ch-chmmc", "ch-ahsme61", "ch-ahsme54", "ch-ahsme72", "ch-lehigh12"] }
 };

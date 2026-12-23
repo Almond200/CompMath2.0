@@ -291,7 +291,7 @@ A pairing gives real solutions easily, because every value of $v$ above the mini
 - __Economy.__ When the requested quantity is the same for all inputs above one intermediate value, it is computed from the intermediate values alone; a count of positive inputs also needs the product of the lifts.
 - __Pairing.__ Four shifted factors with a common midpoint become a quadratic in a quadratic ({{ref:pair}}); integer solutions need a square discriminant as well.
 
-### Choosing a substitution
+### Signals to look for
 
 Look for an expression that appears more than once, or two quantities with a fixed relation (a product, a difference of squares, a common block). Before solving in the new variable, find its range. After solving, decide what the question needs: every input, a statistic of the inputs above each value, or nothing more.
 
@@ -426,7 +426,7 @@ Both values of $\ell$ give the same answer, because it depends only on $s$. So $
       kind: "example",
       slug: "2011-hmmt-november-general-5",
       answer: "257/16",
-      solution: String.raw`__What signalled the method.__ Each denominator is a sum of two radicals whose squares differ by $2$. Multiplying by the conjugate turns each fraction into a difference of radicals:
+      solution: String.raw`__What signaled the method.__ Each denominator is a sum of two radicals whose squares differ by $2$. Multiplying by the conjugate turns each fraction into a difference of radicals:
 $$\begin{aligned}\frac1{\sqrt x+\sqrt{x-2}}&=\frac{\sqrt x-\sqrt{x-2}}2,\\\frac1{\sqrt{x+2}+\sqrt x}&=\frac{\sqrt{x+2}-\sqrt x}2.\end{aligned}$$
 The sum telescopes, and the equation becomes $\sqrt{x+2}-\sqrt{x-2}=\frac12$.
 
@@ -456,18 +456,21 @@ __Choosing the root.__ The quadratic factor has discriminant $9-24<0$, so the on
     "p-utah": {
       kind: "practice",
       slug: "2017-utah-state-math-contest-junior-38",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Let $a=\sqrt[3]{2\sqrt{13}+5}$ and $b=\sqrt[3]{2\sqrt{13}-5}$, so $a^3-b^3=10$ and $ab=\sqrt[3]{52-25}=3$. With $d=a-b$, $d^3=a^3-b^3-3ab\,d=10-9d$, so $d^3+9d-10=(d-1)\left(d^2+d+10\right)=0$. The quadratic has no real root, so $d=1$, choice $\boxed{\text{(D)}}$.`
     },
     "p-ahsme63": {
       kind: "practice",
       slug: "1963-ahsme-40",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Let $a=\sqrt[3]{x+9}$ and $b=\sqrt[3]{x-9}$. Then $a-b=3$ and $a^3-b^3=18$. Since $a^3-b^3=(a-b)^3+3ab(a-b)$, $18=27+9ab$ and $ab=-1$. So $\sqrt[3]{x^2-81}=-1$ and $x^2=80$, between $75$ and $85$: choice $\boxed{\text{(C)}}$.`
     },
     "p-ahsme81": {
       kind: "practice",
       slug: "1981-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       hints: [String.raw`Which two equations link $x$ and $\sqrt{a+x}$?`],
       solution: String.raw`__A hidden variable.__ Let $y=\sqrt{a+x}\ge0$. A solution has $x\ge0$, $x^2=a-y$ and $y^2=a+x$. Subtracting, $y^2-x^2=x+y$, so $(y-x)(y+x)=x+y$. If $x+y=0$ then $x=y=0$ and $a=0$, which is excluded, so $y=x+1$.
@@ -477,6 +480,7 @@ __Back to $x$.__ Then $x^2=a-x-1$, that is $x^2+x+1-a=0$, whose only nonnegative
     "p-umd18": {
       kind: "practice",
       slug: "2018-umd-hsmc-part-i-24",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       hints: [String.raw`The sum of the two cube roots is an integer. How large can it be when both cube roots are real?`],
       solution: String.raw`__Sum and product.__ Let $a=\sqrt[3]{2+x}$ and $b=\sqrt[3]{2-x}$, with $s=a+b$ and $p=ab=\sqrt[3]{4-x^2}$. Then $a^3+b^3=4$ gives $s^3-3ps=4$. For $x>0$, $2+x>|2-x|$, so $a>|b|$ and $s>0$; then $p=\frac{s^3-4}{3s}$.
@@ -496,7 +500,7 @@ __Recovering $x$.__ For $s=1$, $p=-1$ and $4-x^2=-1$, so $x=\sqrt5$. For $s=2$, 
       title: "Two equations of degree two",
       answer: "4",
       problem: String.raw`How many ordered pairs of real numbers $(x,y)$ satisfy $x^2+xy+y^2=7$ and $x^2-2xy+6y^2=21$?`,
-      solution: String.raw`__What signalled the method.__ Both left sides are homogeneous of degree $2$ and both constants are nonzero, so part 1 of {{ref:hom}} applies: a combination that cancels the constants leaves a homogeneous equation.
+      solution: String.raw`__What signaled the method.__ Both left sides are homogeneous of degree $2$ and both constants are nonzero, so part 1 of {{ref:hom}} applies: a combination that cancels the constants leaves a homogeneous equation.
 
 __The direction.__ Three times the first equation minus the second gives
 $$2x^2+5xy-3y^2=(2x-y)(x+3y)=0.$$
@@ -594,6 +598,7 @@ Squaring the original equation would give a quartic that also contains the roots
     "p-umd08": {
       kind: "practice",
       slug: "2008-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Let $y=\sqrt x\ge0$. The right side $y^2-1$ must be nonnegative, so $y\ge1$. Squaring, $1+y=\left(y^2-1\right)^2=(y-1)^2(y+1)^2$, and dividing by $y+1>0$ gives $(y-1)^2(y+1)=1$. For $y\ge1$ the left side is a product of increasing nonnegative factors, rising from $0$ without bound, so it equals $1$ exactly once. On $y\ge1$ the squaring step was reversible, because both sides of $\sqrt{1+y}=y^2-1$ are nonnegative there. There is one solution, choice $\boxed{\text{(B)}}$.`
     },
@@ -676,7 +681,7 @@ Expanding to a quartic and minimizing it would need the methods of a later chapt
       kind: "example",
       slug: "2009-lehigh-math-contest-38",
       answer: "4034036",
-      solution: String.raw`__What signalled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1296=36^2$. Let $v=2000\cdot2017=4034000$. Then $2008\cdot2009=4034072=v+72$, so the radicand is
+      solution: String.raw`__What signaled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1296=36^2$. Let $v=2000\cdot2017=4034000$. Then $2008\cdot2009=4034072=v+72$, so the radicand is
 $$v(v+72)+36^2=(v+36)^2.$$
 The square root is $v+36=\boxed{4034036}$.
 
@@ -735,12 +740,14 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
     "r-amc02": {
       kind: "practice",
       slug: "2002-amc-12a-13",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`A positive number differing from its reciprocal by $1$ satisfies $a-\frac1a=1$ or $\frac1a-a=1$. Each equation has one positive root, since the roots of $a^2-a-1$ and of $a^2+a-1$ have product $-1$: they are $\frac{1+\sqrt5}2$ and $\frac{\sqrt5-1}2$. The two numbers are different, and their sum is $\sqrt5$, choice $\boxed{\text{(C)}}$.`
     },
     "r-ahsme57": {
       kind: "practice",
       slug: "1957-ahsme-22",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The equation says $\sqrt{x+1}-\sqrt{x-1}=1$. The squares differ by $2$, so the sum of the radicals is $2$, and $\sqrt{x+1}=\frac32$. Then $x=\frac54$, which satisfies $\sqrt{x-1}=\frac12$, and $4x=5$: choice $\boxed{\text{(A)}}$.`
     },
@@ -753,6 +760,7 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
     "r-ahsme54": {
       kind: "practice",
       slug: "1954-ahsme-40",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Let $s=a+\frac1a$, so $s^2=3$. Then $a^3+\frac1{a^3}=s^3-3s=s\left(s^2-3\right)=0$, choice $\boxed{\text{(C)}}$, for either sign of $s$. Here $|s|=\sqrt3<2$, so by {{ref:lifts}} $a$ is not real; the identity holds for complex numbers all the same.`
     },
@@ -766,12 +774,14 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
     "r-ahsme70": {
       kind: "practice",
       slug: "1970-ahsme-18",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`Since $3\pm2\sqrt2=\left(\sqrt2\pm1\right)^2$, the expression is $\left(\sqrt2+1\right)-\left(\sqrt2-1\right)=2$, choice $\boxed{\text{(A)}}$. Squaring the difference gives the same: $6-2\sqrt{9-8}=4$.`
     },
     "r-umd25": {
       kind: "practice",
       slug: "2025-umd-hsmc-part-i-17",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Let $a=\sqrt[3]{x+1}$ and $b=\sqrt[3]{x+2}$. Then $a^3+b^3=2x+3$, so the equation says $a+b=\sqrt[3]{a^3+b^3}$, that is $(a+b)^3=a^3+b^3$, or $3ab(a+b)=0$. So $a=0$, $b=0$ or $b=-a$, giving $x=-1$, $x=-2$ and $x=-\frac32$. Cubing is reversible for real numbers, so all three are solutions: choice $\boxed{\text{(B)}}$.`
     },
@@ -785,12 +795,14 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
     "r-amc24": {
       kind: "practice",
       slug: "2024-amc-10b-13",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Here $1183=7\cdot13^2$, so the equation is $\sqrt x+\sqrt y=13\sqrt7$. Then $x=\left(13\sqrt7-\sqrt y\right)^2=1183+y-26\sqrt{7y}$, so $\sqrt{7y}$ is rational, hence an integer, and $y=7b^2$; likewise $x=7a^2$, with $a+b=13$ and $a,b\ge1$. Then $x+y=7\left(a^2+b^2\right)$ is least when $a$ and $b$ are $6$ and $7$: $7\cdot85=595$, choice $\boxed{\text{(B)}}$.`
     },
     "r-umd15": {
       kind: "practice",
       slug: "2015-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`For a real $t$ let $\varphi(t)=t+\sqrt{t^2+1}>0$. Its conjugate is $\sqrt{t^2+1}-t=\frac1{\varphi(t)}$, so $\varphi(t)-\frac1{\varphi(t)}=2t$, and $\varphi(-t)=\frac1{\varphi(t)}$. The equation says $\varphi(y)=\frac1{\varphi(x)}=\varphi(-x)$. Applying $t=\frac12\left(\varphi-\frac1\varphi\right)$ to both sides gives $y=-x$. So $x+y=0$ always, and (A) is too strong, since $x=1$, $y=-1$ works: choice $\boxed{\text{(B)}}$.`
     },
@@ -816,6 +828,7 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
     "h-umd09": {
       kind: "practice",
       slug: "2009-umd-hsmc-part-i-24",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       hints: [String.raw`How are the two radicands related?`],
       solution: String.raw`__The domain.__ For $x<0$ the radicands need $-1\le x<0$, and then the right side is nonnegative while $x$ is negative. So $x\ge1$.
@@ -840,6 +853,7 @@ __The lifts.__ The equation $x^2-9x+14=w$ has discriminant $81-4(14-w)=25+4w$. F
     "h-umd19": {
       kind: "practice",
       slug: "2019-umd-hsmc-part-i-25",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       hints: [String.raw`What are the cubic terms in terms of $x+y$ and $x-y$?`],
       solution: String.raw`__New coordinates.__ The cubic terms are $x^3-y^3+x^2y-xy^2=(x-y)(x+y)^2$. Let $s=x+y$ and $d=x-y$, so $x=\frac{s+d}2$ and $y=\frac{s-d}2$. Then

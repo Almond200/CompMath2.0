@@ -151,11 +151,11 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-15a}}
 
+{{item:a-11p}}
+
 {{item:a-98a}}
 
 {{item:a-23h}}
-
-{{item:a-11p}}
 
 {{item:a-17i}}
 
@@ -168,12 +168,12 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 {{item:a-19c}}`
     },
     "N1.3.2": {
-      body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We don't know the prime factors. But we know from N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
+      body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We do not know the prime factors. But we know from N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
 
 Why is nothing lost on the way?
 
 :::theorem thm-euclid | Euclidean algorithm | Euclidean algorithm
-Let $a=qb+r$ with integers. Then $\gcd(a,b)=\gcd(b,r)$. If we divide with remainder again and again, the last remainder that isn't $0$ is $\gcd(a,b)$.
+Let $a=qb+r$ with integers. Then $\gcd(a,b)=\gcd(b,r)$. If we divide with remainder again and again, the last remainder that is not $0$ is $\gcd(a,b)$.
 :::
 
 __Proof.__ If $d$ divides $a$ and $b$, then it divides $a-qb=r$. So it is a common divisor of $b$ and $r$. If $d$ divides $b$ and $r$, then it divides $qb+r=a$. So the two pairs have exactly the same common divisors, and also the same greatest one.
@@ -185,7 +185,7 @@ The remainders become smaller in each step and are never negative, so at some po
 {{ref:fig:euclid}} shows the steps for $360$ and $84$. We cut off squares that are as large as possible. The numbers of equal squares are $4$, $3$ and $2$, and the last square is the largest tile:
 $$\begin{aligned}360&=4\cdot84+24,\\84&=3\cdot24+12,\\24&=2\cdot12+0.\end{aligned}$$
 
-This proof doesn't use prime factors. We will need this in the next section.
+This proof does not use prime factors. We will need this in the next section.
 
 {{item:c-euc}}
 
@@ -201,8 +201,6 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 
 ### Practice
 
-{{item:b-54a}}
-
 {{item:b-06c}}
 
 {{item:b-17c}}
@@ -211,13 +209,15 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 
 {{item:b-11c}}
 
+{{item:b-18p}}
+
+{{item:b-54a}}
+
 {{item:b-10c}}
 
 {{item:b-14u}}
 
 {{item:b-08c}}
-
-{{item:b-18p}}
 
 {{item:b-17u}}
 
@@ -255,7 +255,7 @@ For positive integers $a$ and $b$ there are integers $s$ and $t$ with
 $$sa+tb=\gcd(a,b).$$
 :::
 
-__Proof.__ We show that every number in the {{ref:thm-euclid}} is a linear combination of $a$ and $b$. The first two are: $a=1\cdot a+0\cdot b$ and $b=0\cdot a+1\cdot b$. Each new remainder has the form $r=u-qv$, where $u$ and $v$ are the two numbers before it. If $u$ and $v$ are linear combinations, then $u-qv$ is one, too. So in the end this is also true for the last remainder that isn't $0$, and this is the gcd. $\square$
+__Proof.__ We show that every number in the {{ref:thm-euclid}} is a linear combination of $a$ and $b$. The first two are: $a=1\cdot a+0\cdot b$ and $b=0\cdot a+1\cdot b$. Each new remainder has the form $r=u-qv$, where $u$ and $v$ are the two numbers before it. If $u$ and $v$ are linear combinations, then $u-qv$ is one, too. So in the end this is also true for the last remainder that is not $0$, and this is the gcd. $\square$
 
 One consequence: a common divisor $d$ of $a$ and $b$ divides $sa+tb$. So every common divisor divides $\gcd(a,b)$. In N1.3.1 we read this from the exponents. Now we have it without prime factors.
 
@@ -267,13 +267,13 @@ Let $c\mid ab$ and $\gcd(a,c)=1$. Then $c\mid b$. In particular, if a prime $p$ 
 
 __Proof.__ There are integers $s,t$ with $sa+tc=1$. Multiply by $b$: $sab+tcb=b$. The number $c$ divides $ab$ and $c$, so it divides both terms on the left. So $c\mid b$.
 
-Now let $p$ be prime with $p\mid ab$ and $p\nmid a$. The gcd of $p$ and $a$ divides $p$, so it is $1$ or $p$. It isn't $p$. So it is $1$, and by the first part $p\mid b$. $\square$
+Now let $p$ be prime with $p\mid ab$ and $p\nmid a$. The gcd of $p$ and $a$ divides $p$, so it is $1$ or $p$. It is not $p$. So it is $1$, and by the first part $p\mid b$. $\square$
 
 If $p$ divides a product of more than two factors, we use the lemma several times: $p$ divides at least one of them.
 
 ### Only one prime factorization
 
-In N1.2.2 we split every number into primes, but we didn't prove that there is only one result. Now we can.
+In N1.2.2 we split every number into primes, but we did not prove that there is only one result. Now we can.
 
 :::theorem thm-unique | Uniqueness of the prime factorization | uniqueness theorem
 If $p_1p_2\cdots p_k=q_1q_2\cdots q_m$ with primes on both sides, then the same primes stand on both sides, each equally often.
@@ -318,7 +318,7 @@ Nothing in N1.1, in the {{ref:thm-euclid}} or in this section used the uniquenes
 Two integers $a$ and $b$ are __relatively prime__ or __coprime__ if $\gcd(a,b)=1$. Several integers are __pairwise__ coprime if every two of them are.
 :::
 
-Coprime numbers don't have to be prime: $8$ and $15$ are coprime. It only means that no prime divides both.
+Coprime numbers do not have to be prime: $8$ and $15$ are coprime. It only means that no prime divides both.
 
 For three numbers we must look closely. The numbers $6,10,15$ have no common factor: $\gcd(6,10,15)=1$. But no two of them are coprime. {{ref:fig:venn}} shows why. Each pair shares one prime, and no prime is in all three.
 
@@ -365,9 +365,9 @@ Every common divisor of two numbers divides their difference. So consecutive int
     "N1.3.5": {
       body: String.raw`Two weights of $84$ g and $30$ g are given, as many as we like of each. On a scale with two pans we may put them on both sides. Which differences can we weigh? A weight on the left counts positive and one on the right negative. So the question is: which numbers have the form $84x+30y$ with integers $x$ and $y$?
 
-On an old note we find three lines. In each of them one number can't be read any more:
+On an old note we find three lines. In each of them one number cannot be read any more:
 $$\begin{aligned}84\cdot1+30\cdot\square&=24,\\84\cdot2+30\cdot\square&=42,\\84\cdot2+30\cdot\square&=40.\end{aligned}$$
-In the first line the missing number is $\frac{24-84}{30}=-2$. In the second line it would have to be $-\frac{126}{30}$, which isn't an integer. So the line is wrong. But maybe the first number is wrong, and $42$ is possible with another one? Indeed $84\cdot3-30\cdot7=252-210=42$. In the third line no change helps. Both $84$ and $30$ are multiples of $6$, and $40$ isn't.
+In the first line the missing number is $\frac{24-84}{30}=-2$. In the second line it would have to be $-\frac{126}{30}$, which is not an integer. So the line is wrong. But maybe the first number is wrong, and $42$ is possible with another one? Indeed $84\cdot3-30\cdot7=252-210=42$. In the third line no change helps. Both $84$ and $30$ are multiples of $6$, and $40$ is not.
 
 So there are two different kinds of "no". One belongs to a single line, the other one to the target.
 
@@ -383,7 +383,7 @@ __Proof.__ The number $g$ divides $a$ and $b$, so it divides $ax+by$. In the oth
 
 ### No negative numbers any more
 
-Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The number $18$ was possible, but now it is smaller than both weights, so it isn't.
+Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The number $18$ was possible, but now it is smaller than both weights, so it is not.
 
 {{fig:line}}
 
@@ -446,7 +446,7 @@ Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The numbe
 - Canceling a factor in $c\mid ab$ without checking $\gcd(a,c)=1$.
 - Stopping the algorithm one step too early.
 - Taking $\gcd(a,b,c)=1$ for pairwise coprime.
-- Using the gcd test for a question where negative numbers aren't allowed.
+- Using the gcd test for a question where negative numbers are not allowed.
 
 ### Where this goes next
 
@@ -458,7 +458,7 @@ We know the factorization $360=2^3\cdot3^2\cdot5$. How many divisors does $360$ 
       q: String.raw`Which square tiles cover a floor of $90$ cm by $126$ cm without cutting, and are as large as possible?`,
       choices: [String.raw`$9$ cm`, String.raw`$6$ cm`, String.raw`$18$ cm`, String.raw`$630$ cm`],
       answer: "C",
-      solution: String.raw`$90=2\cdot3^2\cdot5$ and $126=2\cdot3^2\cdot7$. Both have $2\cdot3^2=18$. Tiles of $6$ cm or $9$ cm would fit, too, but they aren't the largest. The number $630$ is the smallest length that is a multiple of $90$ and $126$. That is another question.`
+      solution: String.raw`$90=2\cdot3^2\cdot5$ and $126=2\cdot3^2\cdot7$. Both have $2\cdot3^2=18$. Tiles of $6$ cm or $9$ cm would fit, too, but they are not the largest. The number $630$ is the smallest length that is a multiple of $90$ and $126$. That is another question.`
     },
     "ex-22a": {
       kind: "example", slug: "2022-amc-10a-7",
@@ -481,7 +481,7 @@ The value $330$ is possible: then $xy=3$, and the numbers are $330$ and $990$. T
     "ex-21f": {
       kind: "example", slug: "2021-fall-amc-12a-8",
       title: "What does a new number add?",
-      solution: String.raw`We don't calculate $M$. An lcm grows only when a new number has a prime with a higher exponent than before. In $M$ we have $2^4$ from $16$, $3^3$ from $27$, $5^2$ from $25$, $7$ from $14$, and the primes $11,13,17,19,23,29$.
+      solution: String.raw`We do not calculate $M$. An lcm grows only when a new number has a prime with a higher exponent than before. In $M$ we have $2^4$ from $16$, $3^3$ from $27$, $5^2$ from $25$, $7$ from $14$, and the primes $11,13,17,19,23,29$.
 
 - $32=2^5$ adds one factor $2$.
 - $33,34,35,36,38,39,40$ add nothing.
@@ -562,7 +562,7 @@ So $\frac NM=2\cdot37=74$, choice (D).`
     },
     "a-26l": {
       kind: "practice", slug: "2026-mbmt-lower-number-theory-5", answer: "61", prompt: "Enter a number.",
-      solution: String.raw`If we take away one card, the number is a multiple of $3$, $4$ and $5$. So it is a multiple of $60$. The smallest deck has $61$ cards. (A deck of $1$ card can't be dealt out.)`
+      solution: String.raw`If we take away one card, the number is a multiple of $3$, $4$ and $5$. So it is a multiple of $60$. The smallest deck has $61$ cards. (A deck of $1$ card cannot be dealt out.)`
     },
     "a-25m": {
       kind: "practice", slug: "2025-mbmt-lower-number-theory-6", answer: "793", prompt: "Enter a number.",
@@ -613,7 +613,7 @@ Now $\operatorname{lcm}(2,c)=42$, so $c$ is $21$ or $42$. Since $\gcd(30,c)=3$, 
     },
     "a-18b": {
       kind: "practice", slug: "2018-bmmt-individual-17", answer: "599", prompt: "Enter a number.",
-      solution: String.raw`$16500=2^2\cdot3\cdot5^3\cdot11$ and $990=2\cdot3^2\cdot5\cdot11$. So $ab=2^2\cdot3^2\cdot5^3\cdot11$. Since $a$ and $b$ have no common factor, each prime power belongs completely to one of them. $b\mid990$ can't have $2^2$ or $5^3$, so these belong to $a$. And $a\mid16500$ can't have $3^2$, so it belongs to $b$. Only $11$ is free.
+      solution: String.raw`$16500=2^2\cdot3\cdot5^3\cdot11$ and $990=2\cdot3^2\cdot5\cdot11$. So $ab=2^2\cdot3^2\cdot5^3\cdot11$. Since $a$ and $b$ have no common factor, each prime power belongs completely to one of them. $b\mid990$ cannot have $2^2$ or $5^3$, so these belong to $a$. And $a\mid16500$ cannot have $3^2$, so it belongs to $b$. Only $11$ is free.
 
 The possible sums are $500+99=599$ and $5500+9$. The minimum is $599$.`
     },
@@ -661,13 +661,13 @@ choice (E).`
     },
     "a-22p": {
       kind: "practice", slug: "2022-pumac-division-b-number-theory-1", answer: "3600", prompt: "Enter a number.",
-      solution: String.raw`Let $n=120m$. Since $5040=120\cdot42$, we need $\gcd(m,42)=1$. So $m$ isn't divisible by $2$, $3$ or $7$. The smallest values are $1,5,11,13$ with the sum $30$. So the answer is $120\cdot30=3600$.`
+      solution: String.raw`Let $n=120m$. Since $5040=120\cdot42$, we need $\gcd(m,42)=1$. So $m$ is not divisible by $2$, $3$ or $7$. The smallest values are $1,5,11,13$ with the sum $30$. So the answer is $120\cdot30=3600$.`
     },
     "a-26m": {
       kind: "practice", slug: "2026-mbmt-upper-number-theory-7", answer: "64", prompt: "Enter a number.",
       solution: String.raw`The lcm stays the same when $n+1$ brings no new factor. It changes exactly when $n+1$ is a power of a prime: if $n+1$ has two different primes, it is a product of two smaller numbers without a common factor, and these are already there.
 
-So we count the numbers from $2$ to $100$ that aren't powers of a prime. There are $99$ numbers. Among them are $25$ primes and the powers $4,8,16,32,64,9,27,81,25,49$. The answer is $99-35=64$.`
+So we count the numbers from $2$ to $100$ that are not powers of a prime. There are $99$ numbers. Among them are $25$ primes and the powers $4,8,16,32,64,9,27,81,25,49$. The answer is $99-35=64$.`
     },
     "a-15a": {
       kind: "practice", slug: "2015-pumac-division-a-number-theory-2", answer: "17", prompt: "Enter a number.",
@@ -683,7 +683,7 @@ Let $n$ be odd. Then $n^2$ has no factor $2$, and the lcm is $2n^2$. We get $n^2
       kind: "practice", slug: "2023-hmmt-february-algebra-and-number-theory-2", answer: "43", prompt: "Enter a number.",
       solution: String.raw`In the lcm the exponent of $3$ is the larger one of $2$ and the exponent in $n$. It is even if $n$ has the exponent $0$, $1$, $2$ or another even number. All other exponents of $n$ must be even.
 
-So $n$ is a square or $n=3m^2$ with $3\nmid m$. There are $31$ squares up to $1000$. From $3m^2\le1000$ we get $m\le18$, and $12$ of these numbers aren't multiples of $3$. Together there are $43$.`
+So $n$ is a square or $n=3m^2$ with $3\nmid m$. There are $31$ squares up to $1000$. From $3m^2\le1000$ we get $m\le18$, and $12$ of these numbers are not multiples of $3$. Together there are $43$.`
     },
     "a-11p": {
       kind: "practice", slug: "2011-pumac-division-a-number-theory-2", answer: "972", prompt: "Enter a number.",
@@ -703,7 +703,7 @@ If $g=1$, then $xy=104=2^3\cdot13$. Without a common factor the pairs are $1,104
     "a-22c": {
       kind: "practice", slug: "2022-cmimc-algebra-and-number-theory-division-1-1", answer: "33", prompt: "Enter a number.",
       hints: [String.raw`Which one of the ten numbers can be the missing one?`],
-      solution: String.raw`Exactly one number from $1$ to $10$ doesn't divide $n$. It can't be $1,2,3,4$ or $5$, because then $2\cdot5=10$ and so on (a multiple) would be missing, too. It can't be $6$ or $10$, because $6\mid n$ follows from $2$ and $3$, and $10\mid n$ from $2$ and $5$. So it is $7$, $8$ or $9$.
+      solution: String.raw`Exactly one number from $1$ to $10$ does not divide $n$. It cannot be $1,2,3,4$ or $5$, because then $2\cdot5=10$ and so on (a multiple) would be missing, too. It cannot be $6$ or $10$, because $6\mid n$ follows from $2$ and $3$, and $10\mid n$ from $2$ and $5$. So it is $7$, $8$ or $9$.
 
 - Without $7$: $n$ is a multiple of $8\cdot9\cdot5=360$. From $1080$ to $9720$ there are $25$, and $3$ of them are multiples of $2520$. So there are $22$.
 - Without $8$: $n$ is a multiple of $4\cdot9\cdot5\cdot7=1260$, but not of $2520$. So it is $1260$ times $1,3,5,7$. There are $4$.
@@ -774,7 +774,7 @@ So $d$ divides $3$. For $n=3$ we have $f(3)=15$ and $f(4)=24$ with the gcd $3$. 
       hints: [String.raw`What stays the same when a machine is used?`],
       solution: String.raw`None of the machines changes the gcd: A only exchanges the numbers, and B and C add a multiple of $n$ to $m$. At the beginning $\gcd(0,1)=1$. So every pair that she gets has the gcd $1$.
 
-$2009=7^2\cdot41$. The number $1008=7\cdot144$ is a multiple of $7$, so this pair is impossible. The other second numbers $1016$, $1004$, $1002$ and $1032$ aren't multiples of $7$ or $41$. The answer is choice (D).`
+$2009=7^2\cdot41$. The number $1008=7\cdot144$ is a multiple of $7$, so this pair is impossible. The other second numbers $1016$, $1004$, $1002$ and $1032$ are not multiples of $7$ or $41$. The answer is choice (D).`
     },
     "b-11c": {
       kind: "practice", slug: "2011-columbus-state-tournament-27", answer: "A", prompt: "Enter the letter of your choice.",
@@ -811,7 +811,7 @@ There are $1+3+4+2+2+1=13$, choice (E).`
     },
     "b-17u": {
       kind: "practice", slug: "2017-utah-state-math-contest-junior-25", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $X=1234321234321$. The first number is $100X$, and the second is $2\cdot10^6X+15$. We take away $20000\cdot100X$, and $15$ is left. So the gcd is $\gcd(100X,15)$. The number $100X$ is a multiple of $5$. The digit sum of $X$ is $31$, so $3$ doesn't divide it. The gcd is $5$, choice (C).`
+      solution: String.raw`Let $X=1234321234321$. The first number is $100X$, and the second is $2\cdot10^6X+15$. We take away $20000\cdot100X$, and $15$ is left. So the gcd is $\gcd(100X,15)$. The number $100X$ is a multiple of $5$. The digit sum of $X$ is $31$, so $3$ does not divide it. The gcd is $5$, choice (C).`
     },
     "b-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-38", answer: "D", prompt: "Enter the letter of your choice.",
@@ -881,7 +881,7 @@ So the sum is a multiple of $10$, and of the choices only $2010$ is one, choice 
       problem: String.raw`Let $\gcd(a,b)=1$, $a\mid n$ and $b\mid n$. Show that $ab\mid n$. Why does it fail without the first condition?`,
       solution: String.raw`Let $n=ak$. Then $b\mid ak$ and $\gcd(a,b)=1$, so $b\mid k$ by the {{ref:thm-lemma}}. With $k=bm$ we have $n=abm$.
 
-For $a=4$ and $b=6$ the number $12$ is divisible by both, but not by $24$. The lemma isn't allowed there, because $\gcd(4,6)=2$.
+For $a=4$ and $b=6$ the number $12$ is divisible by both, but not by $24$. The lemma is not allowed there, because $\gcd(4,6)=2$.
 
 In N1.1 we could use this only when we already knew multiples of $a$ and $b$ that differ by $1$. The {{ref:thm-bezout}} says that these always exist.`
     },
@@ -890,7 +890,7 @@ In N1.1 we could use this only when we already knew multiples of $a$ and $b$ tha
       q: String.raw`Which conclusion uses the {{ref:thm-lemma}} correctly?`,
       choices: [String.raw`From $10\mid6n$ it follows that $10\mid n$.`, String.raw`From $15\mid10n$ it follows that $15\mid n$.`, String.raw`From $9\mid ab$ it follows that $9\mid a$ or $9\mid b$.`, String.raw`From $10\mid7n$ it follows that $10\mid n$.`],
       answer: "D",
-      solution: String.raw`Only $\gcd(10,7)=1$ is right. For $10\mid6n$ we may only conclude that $5\mid n$, for example $n=5$. For $15\mid10n$ it is $3\mid n$. The third choice looks like the statement about primes, but $9$ isn't prime: take $a=b=3$.`
+      solution: String.raw`Only $\gcd(10,7)=1$ is right. For $10\mid6n$ we may only conclude that $5\mid n$, for example $n=5$. For $15\mid10n$ it is $3\mid n$. The third choice looks like the statement about primes, but $9$ is not prime: take $a=b=3$.`
     },
     "d-inv": {
       kind: "practice", answer: "73", prompt: "Enter a number.",
@@ -899,7 +899,7 @@ In N1.1 we could use this only when we already knew multiples of $a$ and $b$ tha
     },
     "d-20p": {
       kind: "practice", slug: "2020-pascal-contest-13", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let there be $a$ apples and $b$ bananas. Then $2a=3b$, so $3\mid a$ by the {{ref:thm-lemma}}: $a=3k$ and $b=2k$. The total is $5k$. Of the choices only $72$ isn't a multiple of $5$, choice (E).`
+      solution: String.raw`Let there be $a$ apples and $b$ bananas. Then $2a=3b$, so $3\mid a$ by the {{ref:thm-lemma}}: $a=3k$ and $b=2k$. The total is $5k$. Of the choices only $72$ is not a multiple of $5$, choice (E).`
     },
     "d-63": {
       kind: "practice", answer: "200", prompt: "Enter a number.",
@@ -910,7 +910,7 @@ In N1.1 we could use this only when we already knew multiples of $a$ and $b$ tha
       kind: "practice", slug: "2005-umd-hsmc-part-i-12", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let there be $a$ pigs with $2$ loops and $b$ with $3$ loops. Then $3b=100-2a$ is even, so $2\mid b$ by the {{ref:thm-lemma}}. So the number of pigs with $3$ loops is even, choice (E).
 
-The others aren't sure: $b=0,a=50$ gives an even total, $b=2,a=47$ an odd one, and $47$ is prime.`
+The others are not sure: $b=0,a=50$ gives an even total, $b=2,a=47$ an odd one, and $47$ is prime.`
     },
     "d-13a": {
       kind: "practice", slug: "2013-amc-8-16", answer: "E", prompt: "Enter the letter of your choice.",
@@ -998,7 +998,7 @@ Let $k=35j$ with $j\le84$ and $3\nmid j$, $7\nmid j$. If $j$ is odd: of the $42$
       hints: [String.raw`Mark the places for $11$ equal pieces and for $12$ equal pieces on the edge of the cake.`],
       solution: String.raw`Cut the cake at all places that divide the edge into $11$ equal parts, and at all places for $12$ equal parts, with one common first cut. The numbers $11$ and $12$ are coprime, so no other cuts are the same. This gives $11+12-1=22$ slices, and they can be put together for both cases.
 
-Fewer slices aren't enough. Think of $11$ plates for the first case and $12$ plates for the second. Each slice belongs to one plate of the first kind and one of the second, so it connects two plates. Start at one plate and collect everything connected with it: $p$ plates of the first kind and $q$ of the second. They hold the same cake, so $\frac p{11}=\frac q{12}$ and $12p=11q$. Then $11\mid p$, so $p=11$ and $q=12$. All $23$ plates are connected. If we begin with one plate, each slice can connect at most one new plate. So we need at least $22$ slices.`
+Fewer slices are not enough. Think of $11$ plates for the first case and $12$ plates for the second. Each slice belongs to one plate of the first kind and one of the second, so it connects two plates. Start at one plate and collect everything connected with it: $p$ plates of the first kind and $q$ of the second. They hold the same cake, so $\frac p{11}=\frac q{12}$ and $12p=11q$. Then $11\mid p$, so $p=11$ and $q=12$. All $23$ plates are connected. If we begin with one plate, each slice can connect at most one new plate. So we need at least $22$ slices.`
     },
     "f-23p": {
       kind: "practice", slug: "2023-pumac-division-b-number-theory-1", answer: "7", prompt: "Enter a number.",
@@ -1025,7 +1025,7 @@ So $\gcd(c,210)=1$ exactly when $\gcd(a,14)=1$ and $\gcd(b,15)=1$. This is state
       hints: [String.raw`What do the parities of $a,b,c$ say about the three gcds?`],
       solution: String.raw`The sum $23$ is odd. So one of the numbers is odd or all three are. If only one is odd, the gcd of the two even numbers is even and the other two gcds are odd. Then their sum is even, but it should be $9$. So all three numbers are odd, and so are the three gcds. Three odd numbers with the sum $9$ are $7,1,1$ or $5,3,1$ or $3,3,3$.
 
-- $3,3,3$: all numbers are multiples of $3$, but $23$ isn't.
+- $3,3,3$: all numbers are multiples of $3$, but $23$ is not.
 - $7,1,1$: two numbers are $7i$ and $7j$. Both are odd and the sum is less than $23$, so they are $7$ and $7$. The third is $9$. This works, and the sum of the squares is $49+49+81=179$.
 - $5,3,1$: one number is a multiple of $5$ and $3$, so it is $15$. The other two have the sum $8$. One is a multiple of $3$ and one of $5$: $3$ and $5$. This works, and we get $225+9+25=259$.
 
@@ -1033,20 +1033,20 @@ The sum of the values is $438$, choice (B).`
     },
     "pf-imo": {
       kind: "practice", proof: true,
-      problem: String.raw`Show that the fraction $\frac{21n+4}{14n+3}$ can't be reduced for any positive integer $n$.`,
+      problem: String.raw`Show that the fraction $\frac{21n+4}{14n+3}$ cannot be reduced for any positive integer $n$.`,
       solution: String.raw`Let $d$ be a common divisor. Then $d$ divides every linear combination of the two numbers. We choose one in which $n$ disappears:
 $$3(14n+3)-2(21n+4)=9-8=1.$$
 So $d\mid1$, and the fraction is in lowest terms.`
     },
     "ex-18": {
       kind: "example",
-      title: "One target is possible, one isn't",
+      title: "One target is possible, one is not",
       problem: String.raw`Can you write $18$ and $20$ as $84x+30y$ with integers $x$ and $y$?`,
       solution: String.raw`We have $84=2\cdot30+24$ and $30=24+6$, so $\gcd(84,30)=6$. Going backward, $6=30-24=30-(84-2\cdot30)=3\cdot30-84$.
 
 $18=3\cdot6$, so we take everything three times: $18=9\cdot30-3\cdot84=270-252$.
 
-The number $20$ isn't a multiple of $6$. So it is impossible, and we don't have to try anything.`
+The number $20$ is not a multiple of $6$. So it is impossible, and we do not have to try anything.`
     },
     "ex-06a": {
       kind: "example", slug: "2006-amc-10a-22",
@@ -1055,10 +1055,10 @@ The number $20$ isn't a multiple of $6$. So it is impossible, and we don't have 
     },
     "c-comb": {
       kind: "checkpoint",
-      q: String.raw`Which sum can be paid with coins of $15$ and $21$ if the shop has coins, too, and gives change, but can't be paid without change?`,
+      q: String.raw`Which sum can be paid with coins of $15$ and $21$ if the shop has coins, too, and gives change, but cannot be paid without change?`,
       choices: [String.raw`$20$`, String.raw`$36$`, String.raw`$27$`, String.raw`$45$`],
       answer: "C",
-      solution: String.raw`The gcd is $3$, so $20$ is impossible in both cases. $36=15+21$ and $45=3\cdot15$ don't need change. For $27$ we would need $27-21=6$ or $27-15=12$ from coins of $15$, so without change it fails. With change it works, because $3\mid27$. For example, $27=6\cdot15-3\cdot21=90-63$.`
+      solution: String.raw`The gcd is $3$, so $20$ is impossible in both cases. $36=15+21$ and $45=3\cdot15$ do not need change. For $27$ we would need $27-21=6$ or $27-15=12$ from coins of $15$, so without change it fails. With change it works, because $3\mid27$. For example, $27=6\cdot15-3\cdot21=90-63$.`
     },
     "h-24m": {
       kind: "practice", slug: "2024-mbmt-lower-algebra-1", answer: "4", prompt: "Enter a number.",
@@ -1066,7 +1066,7 @@ The number $20$ isn't a multiple of $6$. So it is impossible, and we don't have 
     },
     "h-12b": {
       kind: "practice", slug: "2012-bmmt-individual-2", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`The positions are $220x-125y$. $\gcd(220,125)=5$, so the smallest positive number is $5$. It is possible because of the {{ref:thm-bezout}}. The numbers of jumps can't be negative, but we can add $25$ to $x$ and $44$ to $y$ as often as we like, and the position doesn't change.`
+      solution: String.raw`The positions are $220x-125y$. $\gcd(220,125)=5$, so the smallest positive number is $5$. It is possible because of the {{ref:thm-bezout}}. The numbers of jumps cannot be negative, but we can add $25$ to $x$ and $44$ to $y$ as often as we like, and the position does not change.`
     },
     "h-13b": {
       kind: "practice", slug: "2013-bmmt-individual-18", answer: "2012", prompt: "Enter a number.",
@@ -1101,7 +1101,7 @@ We have $41=2\cdot13+3\cdot5$, $59=3\cdot13+4\cdot5$, $61=2\cdot13+7\cdot5$, $66
     "h-26h": {
       kind: "practice", slug: "2026-hmmt-november-theme-2", answer: "3500", prompt: "Enter a number.",
       hints: [String.raw`Which part of $102a+103b$ already is a multiple of $100$?`],
-      solution: String.raw`The total is $102a+103b=100(a+b)+(2a+3b)$. So $2a+3b$ must be a multiple of $100$, and it isn't $0$. For $2a+3b=100$ the number $a+b$ is smallest when $b$ is as large as possible: $b$ is even, so $b=32$ and $a=2$. The total is $100\cdot34+100=3500$.
+      solution: String.raw`The total is $102a+103b=100(a+b)+(2a+3b)$. So $2a+3b$ must be a multiple of $100$, and it is not $0$. For $2a+3b=100$ the number $a+b$ is smallest when $b$ is as large as possible: $b$ is even, so $b=32$ and $a=2$. The total is $100\cdot34+100=3500$.
 
 For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The answer is $3500$.`
     },
@@ -1180,17 +1180,17 @@ The pairs are $(30,1)$, $(15,2)$, $(10,3)$ and $(6,5)$ with the differences $29,
     },
     "ch-17c": {
       kind: "practice", slug: "2017-cayley-contest-25", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Why can't there be another multiple of $x$ up to $n$?`, String.raw`Which numbers aren't a product of two smaller coprime numbers?`],
+      hints: [String.raw`Why can there not be another multiple of $x$ up to $n$?`, String.raw`Which numbers are not a product of two smaller coprime numbers?`],
       solution: String.raw`If $2x\le n$, then $2x$ would divide $m$, and then $x$, too. (Only $2x=x+1$, so $x=1$, would be different, but $1$ divides $m$.) So $2x>n$.
 
 If $x$ is a product of two coprime numbers greater than $1$, both divide $m$, because they are smaller than $x$. Then $x\mid m$. So $x$ must be a power of a prime. The same is true for $x+1$. (Two coprime factors of $x+1$ that are greater than $1$ are at most $\frac{x+1}2<x$, so they divide $m$.) One of $x$ and $x+1$ is even, so it is a power of $2$.
 
-Now let $x$ and $x+1$ be prime powers with $x+1\le n<2x$. Then we can take $m$ as the lcm of all the other numbers up to $n$. No other number up to $n$ is a multiple of $x$ or $x+1$, so $m$ isn't a multiple of $x$ or $x+1$. So $n$ is a Nella number.
+Now let $x$ and $x+1$ be prime powers with $x+1\le n<2x$. Then we can take $m$ as the lcm of all the other numbers up to $n$. No other number up to $n$ is a multiple of $x$ or $x+1$, so $m$ is not a multiple of $x$ or $x+1$. So $n$ is a Nella number.
 
 We need pairs with $n$ between $50$ and $2017$, so $x\ge26$. The powers of $2$ are $32,64,128,256,512,1024,2048$. Their neighbors are:
 
-- $31$ is prime. $33$, $63$, $65$ aren't prime powers.
-- $127$ is prime, $129=3\cdot43$. $255$ isn't a prime power, and $257$ is prime.
+- $31$ is prime. $33$, $63$, $65$ are not prime powers.
+- $127$ is prime, $129=3\cdot43$. $255$ is not a prime power, and $257$ is prime.
 - $511=7\cdot73$, $513=27\cdot19$, $1023=3\cdot341$, $1025=25\cdot41$, and $2047>2017$.
 
 So the pairs are $31,32$ with $32\le n\le61$; $127,128$ with $128\le n\le253$; $256,257$ with $257\le n\le511$. From $50$ on these are $12+126+255=393$ numbers, choice (A).`
@@ -1217,7 +1217,7 @@ For $2025,81,25$ the middle exponents are $4$ and $2$, as needed. The answer is 
     },
     "ch-12l": {
       kind: "practice", slug: "2012-lehigh-math-contest-26", answer: "24", prompt: "Enter a number.",
-      hints: [String.raw`If all numbers up to $k$ divide $n$, how large is $n$ at least? How large may it be if $k+1$ isn't in the list?`],
+      hints: [String.raw`If all numbers up to $k$ divide $n$, how large is $n$ at least? How large may it be if $k+1$ is not in the list?`],
       solution: String.raw`Let $k$ be the largest integer with $k^2+4\le n$. Then all numbers $1,\dots,k$ divide $n$, and $n<(k+1)^2+4$.
 
 For $k=4$ we have $20\le n<29$, and $n$ is a multiple of $\operatorname{lcm}(1,2,3,4)=12$. So $n=24$ is possible.

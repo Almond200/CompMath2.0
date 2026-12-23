@@ -328,7 +328,7 @@ __Count.__ The numbers up to $2014<2^{11}$ with no two consecutive $1$'s in at m
       kind: "example",
       slug: "2016-aime-ii-12",
       answer: "732",
-      solution: String.raw`__The ring.__ The six sections form a cycle ({{ref:fig:ring6}}), and a coloring is a rooted cyclic word in $4$ colors with no two neighbours equal. With the color as the state, the matrix has $0$ on the diagonal and $1$ elsewhere, and the count is its trace of the sixth power: each coloring is one closed history, started at its own first color.
+      solution: String.raw`__The ring.__ The six sections form a cycle ({{ref:fig:ring6}}), and a coloring is a rooted cyclic word in $4$ colors with no two neighbors equal. With the color as the state, the matrix has $0$ on the diagonal and $1$ elsewhere, and the count is its trace of the sixth power: each coloring is one closed history, started at its own first color.
 
 __The trace by merging.__ Fix the color of section $1$; the other colors play the same part, so record only whether the current section has the same color as section $1$ ($S$) or not ($D$). From $S$ the next section goes to $D$ in $3$ ways; from $D$ it goes to $S$ in $1$ way and stays in $D$ in $2$. Starting from $(S,D)=(1,0)$, the weights after $1,\dots,6$ steps are $(0,3)$, $(3,6)$, $(6,21)$, $(21,60)$, $(60,183)$, $(183,546)$. A ring returns to $S$ at step $6$: $183$ colorings for each of the $4$ first colors, $4\cdot183=\boxed{732}$. Section C3.5.4 gives the closed form $3^6+3(-1)^6$ for this trace.`
     },
@@ -353,7 +353,7 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       kind: "practice",
       title: "Seven beads, three colors",
       answer: "126",
-      problem: String.raw`Seven beads in a fixed ring (the positions are labeled) are colored with $3$ colors so that no two neighbours share a color. In how many ways can this be done?`,
+      problem: String.raw`Seven beads in a fixed ring (the positions are labeled) are colored with $3$ colors so that no two neighbors share a color. In how many ways can this be done?`,
       solution: String.raw`As in {{ref:e-aime16}}, fix the first color and record whether the current bead matches it ($S$) or not ($D$): from $S$ the next bead goes to $D$ in $2$ ways, from $D$ to $S$ in $1$ way or to $D$ in $1$. From $(1,0)$ the weights at $S$ after $1,\dots,7$ steps are $0,2,2,6,10,22,42$, so there are $42$ rings for each first color and $3\cdot42=\boxed{126}$ in all. {{ref:fig:ring7}} shows one coloring.
 
 {{fig:ring7}}`
@@ -362,7 +362,7 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       kind: "practice",
       title: "Tiling a ring",
       answer: "123",
-      problem: String.raw`A ring of $10$ cells (cell $10$ next to cell $1$) is tiled by squares covering one cell and dominoes covering two neighbouring cells; a domino may cover cells $10$ and $1$. How many tilings are there?`,
+      problem: String.raw`A ring of $10$ cells (cell $10$ next to cell $1$) is tiled by squares covering one cell and dominoes covering two neighboring cells; a domino may cover cells $10$ and $1$. How many tilings are there?`,
       solution: String.raw`Read the cells $1,\dots,10$ with the state "the previous cell was the first half of a domino" or not. The matrix is $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ (from a free cell, place a square or start a domino; after a first half, finish it). Each tiling gives one closed history, the state at cell $1$ telling whether a domino covers cells $10$ and $1$. So the count is $\operatorname{tr}\begin{pmatrix}1&1\\1&0\end{pmatrix}^{10}=L_{10}=\boxed{123}$, the Lucas number, where $L_n=L_{n-1}+L_{n-2}$ with $L_1=1$, $L_2=3$.`
     },
     "e-stress": {
@@ -403,7 +403,7 @@ __The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=
       kind: "example",
       slug: "2023-aime-ii-10",
       answer: "144",
-      solution: String.raw`__Residues.__ Only the residues modulo $3$ matter for the condition, and each residue is used by exactly $4$ of the numbers, so $N=R\cdot(4!)^3$, where $R$ is the number of ways to fill the grid with residues, four of each, with neighbours different.
+      solution: String.raw`__Residues.__ Only the residues modulo $3$ matter for the condition, and each residue is used by exactly $4$ of the numbers, so $N=R\cdot(4!)^3$, where $R$ is the number of ways to fill the grid with residues, four of each, with neighbors different.
 
 __A column state with a marker.__ Each column holds two different residues, so it misses exactly one residue. From a column $(a,b)$ (top, bottom), the next column $(c,d)$ needs $c\ne a$, $d\ne b$, $c\ne d$: it is $(b,a)$, $(b,e)$ or $(e,a)$, where $e$ is the third residue, and these miss $e$, $a$ and $b$ respectively. So given the first column, the missing residues of the later columns can be chosen freely, each choice determining its column. Mark each column by the residue it misses: the condition "four of each residue" is "each residue missed exactly twice".
 
@@ -508,7 +508,7 @@ __The other pattern.__ For $HHT$ the same method gives $48$ rings. Avoiding $HHT
       answer: "82",
       solution: String.raw`__The inner edges as the state.__ The four inner segments (the cross in the middle) are each shared by two squares. Choose their colors; each square then needs its two outer segments to supply the missing reds. A square whose two inner segments contain $i$ reds has $\binom2{2-i}$ choices for its outer pair: $1$, $2$, $1$ for $i=0,1,2$.
 
-__A ring of four.__ Going around the centre, the four inner segments and the four squares alternate, each square seeing the two inner segments beside it. So the count is a sum over colorings $(c_1,c_2,c_3,c_4)$ of the inner segments of $F(c_1+c_2)F(c_2+c_3)F(c_3+c_4)F(c_4+c_1)$, with $c_i=1$ for red and $F(0)=1$, $F(1)=2$, $F(2)=1$: the trace of $M^4$ for $M=\begin{pmatrix}1&2\\2&1\end{pmatrix}$. By {{ref:modes}}, $\operatorname{tr}M^4=3^4+(-1)^4=\boxed{82}$.`
+__A ring of four.__ Going around the center, the four inner segments and the four squares alternate, each square seeing the two inner segments beside it. So the count is a sum over colorings $(c_1,c_2,c_3,c_4)$ of the inner segments of $F(c_1+c_2)F(c_2+c_3)F(c_3+c_4)F(c_4+c_1)$, with $c_i=1$ for red and $F(0)=1$, $F(1)=2$, $F(2)=1$: the trace of $M^4$ for $M=\begin{pmatrix}1&2\\2&1\end{pmatrix}$. By {{ref:modes}}, $\operatorname{tr}M^4=3^4+(-1)^4=\boxed{82}$.`
     },
     "r-k4": {
       kind: "practice",

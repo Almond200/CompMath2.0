@@ -15,11 +15,9 @@ So the right side $28$ gives two solutions, $9$ gives six, $27$ gives none and $
 
 Two other questions run through the chapter. Which right sides have square roots at all, modulo a large prime, without a table of squares? Sections 1 and 4 answer it with the quadratic character and quadratic reciprocity. And how does a general quadratic $ax^2+bx+c$ reduce to a square, when $2a$ cannot be divided out? Section 2 answers that. Section 5 puts the tools together to prove that an equation has no solutions, or to find its least one.
 
-### From the earlier chapters
+### What you need
 
 The chapter uses the squares modulo a prime and the root bound of N2.6, orders and Fermat's theorem (N2.2), primitive roots (N2.3), the Chinese remainder theorem (N2.1), and in Section 3 the lifting of N3.3.
-
-### What you need
 
 - A polynomial of degree $2$ has at most two roots modulo a prime, and exactly $\frac{p-1}2$ of the nonzero residues modulo an odd prime $p$ are squares (N2.6).
 - If $p\nmid a$, then $a^{p-1}\equiv1\pmod p$, and the order of $a$ divides $p-1$ (N2.2).

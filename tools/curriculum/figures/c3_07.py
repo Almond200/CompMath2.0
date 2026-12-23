@@ -75,7 +75,7 @@ assert all(cls[k] == cls[(k + 3) % 6] for k in range(6))
 quot_edges = {frozenset((cls[k], cls[(k + 1) % 6])) for k in range(6)}
 assert quot_edges == {frozenset("ab"), frozenset("bc"), frozenset("ca")}
 f = Fig("quotient", "Left: a ring of six positions labeled a, b, c, a, b, c in order. Right: a triangle with corners a, b, c",
-        "The rotation by $3$ pairs opposite positions into the cycles $a$, $b$, $c$. Neighbours on the ring lie in different cycles, and every two cycles contain neighbours, so the quotient graph is a triangle.",
+        "The rotation by $3$ pairs opposite positions into the cycles $a$, $b$, $c$. Neighbors on the ring lie in different cycles, and every two cycles contain neighbors, so the quotient graph is a triangle.",
         (-1.5, 5.2, -1.45, 1.45), width=360)
 for k in range(6): f.seg(ring[k], ring[(k + 1) % 6], "aux")
 for k in range(6): f.point(ring[k], cls[k], toward=(0, 0))
@@ -108,12 +108,12 @@ def octagon(f, cx, B, r=0.13):
     for k in range(8): bead(f, pts[k], k in B, r)
 B8 = {0, 1, 4, 5}; rot = lambda B, r: {(b + r) % 8 for b in B}
 assert not B8 & rot(B8, 2) and B8 | rot(B8, 2) == set(range(8)) and rot(B8, 4) == B8
-f = Fig("aime24", "Two regular octagons. In the left one, two neighbouring vertices at the top and the two opposite ones are filled. The right one is the same coloring turned a quarter turn: the other four vertices are filled",
+f = Fig("aime24", "Two regular octagons. In the left one, two neighboring vertices at the top and the two opposite ones are filled. The right one is the same coloring turned a quarter turn: the other four vertices are filled",
         "Left: a coloring with four blue vertices (filled). Right: after a quarter turn the blue vertices stand where the red ones were.",
         (-1.3, 4.3, -1.25, 1.25), width=360)
 octagon(f, 0, B8); octagon(f, 3, rot(B8, 2)); keep(f)
 E8 = {0, 2, 4, 6}; assert rot(E8, 2) == E8 and rot(B8, 2) != B8
-f = Fig("umd14", "Two regular octagons. Left: every other vertex is filled. Right: two neighbouring vertices and the two opposite ones are filled",
+f = Fig("umd14", "Two regular octagons. Left: every other vertex is filled. Right: two neighboring vertices and the two opposite ones are filled",
         "Red vertices are filled. Left: fixed by the rotations by $2$, $4$ and $6$ places. Right: fixed only by the rotation by $4$.",
         (-1.3, 4.3, -1.25, 1.25), width=360)
 octagon(f, 0, E8); octagon(f, 3, B8); keep(f)
@@ -153,7 +153,7 @@ keep(f)
 PIT = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"]
 CH = [0, 4, 7]; CH2 = [(c + 2) % 12 for c in CH]
 assert [PIT[c] for c in CH] == ["C", "E", "G"] and [PIT[c] for c in CH2] == ["D", "F♯", "A"]
-f = Fig("pitches", "Twelve points on a circle labelled with the twelve pitches in order. One triangle joins C, E and G; a second, the first turned by two places, joins D, F sharp and A",
+f = Fig("pitches", "Twelve points on a circle labeled with the twelve pitches in order. One triangle joins C, E and G; a second, the first turned by two places, joins D, F sharp and A",
         "The chord $\\{C,E,G\\}$ and its transposition by two pitches, $\\{D,F\\sharp,A\\}$: a rotation of the ring by two places.",
         (-1.45, 1.45, -1.4, 1.4), width=260)
 RP = [deg(90 - 30 * k) for k in range(12)]
@@ -214,7 +214,7 @@ f.dot(top, 3); f.dot(bot, 3); keep(f)
 # ---- quot4 (h-cube4) ----
 QV = {"X": (-1, 0), "Y": (1, 0), "T": (0, 1), "U": (0, -1)}
 f = Fig("quot4", "Four points X, Y, T, U. X and Y are joined, and each of them is joined to T and to U. T and U are not joined",
-        "The quotient of the face half turn: $X$ and $Y$ are the two pairs of side faces, and top $T$ and bottom $U$ are not neighbours.",
+        "The quotient of the face half turn: $X$ and $Y$ are the two pairs of side faces, and top $T$ and bottom $U$ are not neighbors.",
         (-1.6, 1.6, -1.5, 1.5), width=200)
 for e in ("XY", "XT", "XU", "YT", "YU"): f.seg(QV[e[0]], QV[e[1]])
 for k, p in QV.items(): f.point(p, k, toward=(0, 0))

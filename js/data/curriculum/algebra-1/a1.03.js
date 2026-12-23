@@ -48,11 +48,11 @@ A larger $x$ gives a smaller $y$: this alone does not make an inverse proportion
 
 ### Two steps through one unit
 
-Four pumps empty a pool in $6$ hours. How long do $3$ pumps need? The whole job is $4\cdot6=24$ pump-hours. Three pumps need $24\div3=8$ hours. Such a product as pump-hours, worker-days or cow-days is the size of a job. It assumes that all pumps are equal and don't disturb each other.
+Four pumps empty a pool in $6$ hours. How long do $3$ pumps need? The whole job is $4\cdot6=24$ pump-hours. Three pumps need $24\div3=8$ hours. Such a product as pump-hours, worker-days or cow-days is the size of a job. It assumes that all pumps are equal and do not disturb each other.
 
 ### Ratios
 
-The __ratio__ $a:b$ is the quotient $\frac ab$. If $a:b=2:3$, we don't know $a$ and $b$, but we can write $a=2k$ and $b=3k$ with the same $k$. The whole is $5k$, so $a$ is $\frac25$ of it. This also works for three quantities: $x:y:z=2:3:5$ means $x=2k$, $y=3k$, $z=5k$.
+The __ratio__ $a:b$ is the quotient $\frac ab$. If $a:b=2:3$, we do not know $a$ and $b$, but we can write $a=2k$ and $b=3k$ with the same $k$. The whole is $5k$, so $a$ is $\frac25$ of it. This also works for three quantities: $x:y:z=2:3:5$ means $x=2k$, $y=3k$, $z=5k$.
 
 :::theorem thm-eqr | Equal ratios can be added | theorem on equal ratios
 If $\frac ab=\frac cd=k$ and $b+d\ne0$, then $\frac{a+c}{b+d}=k$.
@@ -80,11 +80,15 @@ For $a=kb$ and $c=kd$ give $a+c=k(b+d)$. The condition is important: only __equa
 
 {{item:p-08m}}
 
-{{item:p-99f}}
-
 {{item:p-23f}}
 
 {{item:p-22u}}
+
+{{item:p-19c}}
+
+{{item:p-19h}}
+
+{{item:p-99f}}
 
 {{item:p-51y}}
 
@@ -93,10 +97,6 @@ For $a=kb$ and $c=kd$ give $a+c=k(b+d)$. The condition is important: only __equa
 {{item:p-57p}}
 
 {{item:p-92w}}
-
-{{item:p-19c}}
-
-{{item:p-19h}}
 
 {{item:p-09r}}
 
@@ -193,6 +193,14 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 
 {{item:p-20l}}
 
+{{item:p-89c}}
+
+{{item:p-23c}}
+
+{{item:p-01u}}
+
+{{item:p-23n}}
+
 {{item:p-04p}}
 
 {{item:p-18b}}
@@ -201,13 +209,7 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 
 {{item:p-16l}}
 
-{{item:p-89c}}
-
 {{item:p-51c}}
-
-{{item:p-23c}}
-
-{{item:p-01u}}
 
 {{item:p-14s}}
 
@@ -217,19 +219,17 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 
 {{item:p-96m}}
 
-{{item:p-56c}}
+{{item:p-95b}}
 
-{{item:p-50b}}
+{{item:p-56c}}
 
 {{item:p-24d}}
 
+{{item:p-50b}}
+
 {{item:p-52p}}
 
-{{item:p-23n}}
-
 {{item:p-62c}}
-
-{{item:p-95b}}
 
 {{item:p-54w}}
 
@@ -246,7 +246,7 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 
 Count the sugar and not the percentages. The first juice contains $0.2$ liters of sugar and the second $0.9$ liters. In the mixture there are $1.1$ liters of sugar in $5$ liters, and $\frac{1.1}5=22\%$. The mixture is closer to $30\%$, because there is more of the second juice.
 
-What doesn't change when we mix is the amount of the pure substance. So we translate every percentage into an amount, add, and only then divide.
+What does not change when we mix is the amount of the pure substance. So we translate every percentage into an amount, add, and only then divide.
 
 :::theorem thm-mix | Weighted average | theorem on weighted averages
 Quantities $m$ and $n$ (positive) have the values $p$ and $q$ per unit. Together they have the value
@@ -289,17 +289,19 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-11o}}
 
-{{item:p-04o}}
-
 {{item:p-06t}}
 
 {{item:p-88w}}
 
-{{item:p-73d}}
-
 {{item:p-16h}}
 
 {{item:p-13e}}
+
+{{item:p-12s}}
+
+{{item:p-04o}}
+
+{{item:p-73d}}
 
 {{item:p-00b}}
 
@@ -313,8 +315,6 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-14q}}
 
-{{item:p-02j}}
-
 {{item:p-13f}}
 
 {{item:p-03y}}
@@ -325,13 +325,13 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-21s}}
 
+{{item:p-02j}}
+
 {{item:p-79j}}
 
 {{item:p-73a}}
 
 {{item:p-08a}}
-
-{{item:p-12s}}
 
 {{item:p-09m}}
 
@@ -355,7 +355,7 @@ $$49.5\le v<50.5.$$
 
 {{fig:round}}
 
-We use the usual convention: a number exactly in the middle is rounded up. So the left end in {{ref:fig:round}} belongs to the interval and the right end doesn't. In $3$ hours the distance is then at least $148.5$ and less than $151.5$ kilometers. The error of the distance is three times the error of the speed.
+We use the usual convention: a number exactly in the middle is rounded up. So the left end in {{ref:fig:round}} belongs to the interval and the right end does not. In $3$ hours the distance is then at least $148.5$ and less than $151.5$ kilometers. The error of the distance is three times the error of the speed.
 
 :::theorem thm-range | Ranges of results | theorem on ranges
 Let $a_1\le a\le a_2$ and $b_1\le b\le b_2$ with all numbers positive. Then
@@ -364,7 +364,7 @@ Let $a_1\le a\le a_2$ and $b_1\le b\le b_2$ with all numbers positive. Then
 - $a_1-b_2\le a-b\le a_2-b_1$ and $\frac{a_1}{b_2}\le\frac ab\le\frac{a_2}{b_1}$.
 :::
 
-A sum or a product grows if any part grows. A difference grows if $a$ grows or $b$ __shrinks__, and so does a quotient. So the largest difference uses the largest $a$ and the smallest $b$. Errors in a difference don't cancel. They can add up.
+A sum or a product grows if any part grows. A difference grows if $a$ grows or $b$ __shrinks__, and so does a quotient. So the largest difference uses the largest $a$ and the smallest $b$. Errors in a difference do not cancel. They can add up.
 
 ### Absolute and relative error
 
@@ -396,19 +396,19 @@ An error of $1$ centimeter is bad for a pencil and excellent for a road. The __a
 
 {{item:p-93p}}
 
-{{item:p-23j}}
-
 {{item:p-00d}}
 
 {{item:p-14g}}
 
 {{item:p-21w}}
 
+{{item:p-11t}}
+
+{{item:p-23j}}
+
 {{item:p-95j}}
 
 {{item:p-84d}}
-
-{{item:p-11t}}
 
 {{item:p-bus}}
 
@@ -416,9 +416,9 @@ An error of $1$ centimeter is bad for a pencil and excellent for a road. The __a
 
 {{item:p-51e}}
 
-{{item:p-13c}}
-
 {{item:p-53r}}
+
+{{item:p-13c}}
 
 {{item:p-70t}}
 
@@ -482,13 +482,13 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 
 ### Practice
 
-{{item:p-05t}}
-
 {{item:p-14m}}
 
-{{item:p-26s}}
-
 {{item:p-03b}}
+
+{{item:p-05t}}
+
+{{item:p-26s}}
 
 {{item:p-07s}}
 
@@ -499,6 +499,10 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 {{item:p-93b}}
 
 {{item:p-94c}}
+
+{{item:p-07i}}
+
+{{item:p-10c}}
 
 {{item:p-69i}}
 
@@ -516,11 +520,15 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 
 {{item:p-83c}}
 
-{{item:p-07i}}
-
 {{item:p-06m}}
 
 {{item:p-13b}}
+
+{{item:p-19s}}
+
+{{item:p-15s}}
+
+{{item:p-03g}}
 
 {{item:p-55d}}
 
@@ -530,17 +538,9 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 
 {{item:p-50m}}
 
-{{item:p-19s}}
-
-{{item:p-10c}}
-
 {{item:p-53d}}
 
 {{item:p-52i}}
-
-{{item:p-15s}}
-
-{{item:p-03g}}
 
 {{item:pf-pct}}`
     },
@@ -583,7 +583,7 @@ A boat has the speed $b$ in still water, and the river flows with speed $c<b$. M
 
 Half the sum of the two speeds is $b$, and half the difference is $c$, by the sum-and-difference rule of A1.2.3. An escalator or a moving walkway is a river, too. There the unit can be a step. In the time in which a person takes $s$ steps, the escalator adds or removes its own steps.
 
-We may also choose to measure everything from the water. Then the river stands still, a raft doesn't move, and the boat has the speed $b$ in both directions. Such a choice is called a __frame of reference__. The time until two boats meet is the same in every frame. The distances are not, so one calculation must not mix them.
+We may also choose to measure everything from the water. Then the river stands still, a raft does not move, and the boat has the speed $b$ in both directions. Such a choice is called a __frame of reference__. The time until two boats meet is the same in every frame. The distances are not, so one calculation must not mix them.
 
 {{item:c-avg}}
 
@@ -601,11 +601,11 @@ We may also choose to measure everything from the water. Then the river stands s
 
 ### Practice
 
-{{item:p-56j}}
-
 {{item:p-85w}}
 
 {{item:p-15c}}
+
+{{item:p-56j}}
 
 {{item:p-57a}}
 
@@ -621,15 +621,17 @@ We may also choose to measure everything from the water. Then the river stands s
 
 {{item:p-17s}}
 
+{{item:p-16a}}
+
+{{item:p-21b}}
+
 {{item:p-54b}}
 
 {{item:p-10h}}
 
-{{item:p-71b}}
-
 {{item:p-99j}}
 
-{{item:p-16a}}
+{{item:p-71b}}
 
 {{item:p-13a}}
 
@@ -638,8 +640,6 @@ We may also choose to measure everything from the water. Then the river stands s
 {{item:p-91j}}
 
 {{item:p-25m}}
-
-{{item:p-21b}}
 
 {{item:p-15b}}
 
@@ -871,7 +871,7 @@ So $x=4$, $y=6$, $z=8$. Check: $20-6+8=22$.`
       q: String.raw`One tap fills a tank in $4$ hours, another tap in $6$ hours. Both are opened. Which statement is right without any exact calculation?`,
       choices: [String.raw`They need $10$ hours.`, String.raw`They need $5$ hours, the mean of the two times.`, String.raw`They need between $2$ and $3$ hours.`, String.raw`They need between $3$ and $4$ hours.`],
       answer: "C",
-      solution: String.raw`Two taps as fast as the first would need $2$ hours. Two taps as slow as the second would need $3$ hours. The true time lies between. The exact value is $\frac{4\cdot6}{4+6}=2.4$ hours. A result above $4$ hours can't be right, since the first tap alone is faster than that.`
+      solution: String.raw`Two taps as fast as the first would need $2$ hours. Two taps as slow as the second would need $3$ hours. The true time lies between. The exact value is $\frac{4\cdot6}{4+6}=2.4$ hours. A result above $4$ hours cannot be right, since the first tap alone is faster than that.`
     },
     "ex-73": {
       kind: "example", slug: "1973-ahsme-14",
@@ -1069,7 +1069,7 @@ In words: two copies of the faster worker would need $\frac a2$, and two copies 
       q: String.raw`In one class the mean score is $70$ points, in another $80$ points. For all students of the two classes together the mean is $73$. What follows?`,
       choices: [String.raw`This is impossible, because the mean must be $75$.`, String.raw`The class with the mean $70$ has more students.`, String.raw`The class with the mean $80$ has more students.`, String.raw`Both classes have the same number of students.`],
       answer: "B",
-      solution: String.raw`The common mean is a weighted average, and the weights are the numbers of students. It lies closer to the larger class. The distances are $3$ and $7$, so the class sizes are in the ratio $7:3$. We can't find the sizes themselves, but we can say that the first class has at least $7$ students.`
+      solution: String.raw`The common mean is a weighted average, and the weights are the numbers of students. It lies closer to the larger class. The distances are $3$ and $7$, so the class sizes are in the ratio $7:3$. We cannot find the sizes themselves, but we can say that the first class has at least $7$ students.`
     },
     "ex-83a": {
       kind: "example", slug: "1983-ahsme-9",
@@ -1256,13 +1256,13 @@ If $m$ grows, only the denominator changes, and the fraction becomes smaller. So
 
 In $2\frac34$ hours the distance is between $75\cdot2\frac34=206.25$ and $85\cdot2\frac34=233.75$ kilometers. The number $230$ lies in this range. So it is possible, with a speed of about $83.6$.
 
-In $2\frac23$ hours the distance is less than $85\cdot2\frac23\approx226.7$ kilometers. So the bus can't arrive after $2$ hours $40$ minutes, if the timetable is right.
+In $2\frac23$ hours the distance is less than $85\cdot2\frac23\approx226.7$ kilometers. So the bus cannot arrive after $2$ hours $40$ minutes, if the timetable is right.
 
 With the exact speed $80$ the bus would need $2$ hours $52\frac12$ minutes. Without the range we would call both arrivals impossible.`
     },
     "ex-03m": {
       kind: "example", slug: "2003-amc-10b-5",
-      title: "Units that don't fit together",
+      title: "Units that do not fit together",
       solution: String.raw`The data have feet, inches and feet per hour. The swath counts only $28-4=24$ inches, because $4$ inches are cut twice. This is $2$ feet. Now everything is in feet.
 
 The lawn has $90\cdot150=13{,}500$ square feet. With a strip $2$ feet wide Moe has to walk $6750$ feet. At $5000$ feet per hour this takes $1.35$ hours, choice (C).
@@ -1626,7 +1626,7 @@ The swimmer and the rower share only the river. So we find $c$ from the swimmer 
     "ex-11r": {
       kind: "example", slug: "2011-amc-12a-12",
       title: "Look from the raft",
-      solution: String.raw`Measure everything from the water. In this frame the raft doesn't move at all. The boat drives away from it, turns, and comes back with the same speed. So the way out and the way back take the same time. Together they take $9$ hours, and the boat needed $4.5$ hours to reach $B$, choice (D).
+      solution: String.raw`Measure everything from the water. In this frame the raft does not move at all. The boat drives away from it, turns, and comes back with the same speed. So the way out and the way back take the same time. Together they take $9$ hours, and the boat needed $4.5$ hours to reach $B$, choice (D).
 
 From the bank it is longer. Let the boat have the speed $b$, the river $c$, and let the boat need $t$ hours to $B$. At $B$ the boat is $(b+c)t-ct=bt$ ahead of the raft. After that the gap shrinks at the rate $(b-c)+c=b$. So it takes $t$ hours again. The current disappears from every gap.`
     },
@@ -1637,7 +1637,7 @@ From the bank it is longer. Let the boat have the speed $b$, the river $c$, and 
 $$n=40+40e,\qquad n=20+50e.$$
 The difference gives $20=10e$, so $e=2$ and $n=120$.
 
-The first person takes $1$ step per second and the second $0.4$ steps per second. We didn't need these speeds. In each equation we only count who has done how many of the $n$ steps.`
+The first person takes $1$ step per second and the second $0.4$ steps per second. We did not need these speeds. In each equation we only count who has done how many of the $n$ steps.`
     },
     "ex-55t": {
       kind: "example", slug: "1955-ahsme-41",
@@ -1835,7 +1835,7 @@ Take $3$, $4$ and $5$ people. The average is $\frac{111+92+205}{12}=34$, choice 
       solution: String.raw`After $t$ seconds Al is at $6t$. Bob moves $6+4=10$ feet per second and is at $10(t-2)$. Cy walks beside the walkway and is at $8(t-4)$. The middle person is at half the sum of the other two.
 
 - Al in the middle: $12t=18t-52$, so $t=\frac{26}3$.
-- Bob in the middle: $20t-40=14t-32$, so $t=\frac43$. Then Bob and Cy haven't started yet.
+- Bob in the middle: $20t-40=14t-32$, so $t=\frac43$. Then Bob and Cy have not started yet.
 - Cy in the middle: $16t-64=16t-20$, impossible.
 
 So $t=\frac{26}3$, and Al is at $6t=52$ feet. Bob is then at $66\frac23$, still on the walkway.`
@@ -1858,7 +1858,7 @@ choice (D).`
       kind: "practice", slug: "1966-ahsme-27", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $b$ be the usual rate and $c$ the current. The difference of the two times is $\frac{15}{b-c}-\frac{15}{b+c}=\frac{30c}{b^2-c^2}$. So
 $$30c=5(b^2-c^2),\qquad30c=4b^2-c^2,$$
-where the second equation has $2b$ instead of $b$. The first gives $b^2=c^2+6c$. Insert this: $30c=4c^2+24c-c^2$, so $6c=3c^2$. The current isn't $0$, so $c=2$, choice (A).`
+where the second equation has $2b$ instead of $b$. The first gives $b^2=c^2+6c$. Insert this: $30c=4c^2+24c-c^2$, so $6c=3c^2$. The current is not $0$, so $c=2$, choice (A).`
     },
     "r-08": {
       kind: "practice", slug: "2008-amc-10b-25", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1873,7 +1873,7 @@ where the second equation has $2b$ instead of $b$. The first gives $b^2=c^2+6c$.
 - In the fifth round it grows to $100$ and falls to $-50$: second meeting.
 - In the sixth round it grows from $-50$ to $50$ and falls to $-100$: two more meetings.
 - In the seventh round it grows from $-100$ exactly to $0$ and falls again: fifth meeting.
-- After that it doesn't reach $0$ any more.
+- After that it does not reach $0$ any more.
 
 They meet $5$ times, choice (B).`
     },
@@ -1965,5 +1965,5 @@ units. For the last quarter we need $w$ workers with $\frac{1000}w\le\frac{23}{3
     }
   },
   review: { title: "Review Problems", items: ["r-price", "r-10", "r-61", "r-98", "r-72", "r-54", "r-90", "r-88", "r-07", "r-20", "r-90x", "r-66", "r-08", "r-12", "r-87"] },
-  challenge: { title: "Challenge Problems", items: ["ch-18", "ch-08", "ch-85", "ch-15", "ch-13", "ch-14", "ch-04"] }
+  challenge: { title: "Challenge Problems", items: ["ch-18", "ch-08", "ch-15", "ch-13", "ch-85", "ch-14", "ch-04"] }
 };
