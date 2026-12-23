@@ -36,12 +36,30 @@ Every section has worked Examples and Practice Problems, and every chapter ends 
 
 The book assumes Number Theory II and the parts of the other second volumes listed under {{go:front/prerequisites|Prerequisites}}, which also has a short self-check.` },
 
-    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### The parts of a chapter
+    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### Who this book is for
+
+The levels below are ratings on the scale that this app uses for its problems and, in Arena, for you. Read them against your rating in number theory, not your overall one: most students are stronger in one subject than in another.
+
+| Your rating | What to expect |
+|---|---|
+| Below 1800 | __Too early.__ Most Practice Problems would be out of reach. Read Number Theory II first; this book uses all of it. |
+| 1800 to 2100 | __A stretch.__ You solve AMC 12 number theory, but proofs about primes are new. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 2100 to 2600 | __The best fit.__ You solve the first half of AIME number theory and can follow a written proof. Read everything, and work most of the problems. |
+| 2600 to 2900 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 2900 | __Probably too easy.__ Lifting the exponent, quadratic residues and Vieta jumping are already routine. Work on olympiad number theory; use this book as a reference. |
+
+Half of the contest problems in this book are rated between 2100 and 2800; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+
+__Finding your rating.__ Arena's placement gives you a first rating in each subject, and every Arena round after it makes the rating more exact. Without a rating, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
+
+__When the book does not match.__ The bands are advice, not a rule. A lower rating matters less if you know what the Prerequisites page lists, and a high one does not mean that you know every method here. The levels also differ between subjects, so the same volume of another subject may ask for more or less. A good companion to read beside this one is Algebra III.
+
+### The parts of a chapter
 
 Every chapter has the same parts, each on its own page.
 
 - __Introduction.__ A question that the methods of Number Theory II answer only partly, the chapter's plan, and a list headed "What you need" that names the earlier results the chapter uses.
-- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements with their proofs, worked Examples, short Checkpoints, and Practice Problems.
+- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered statements with their proofs, worked Examples, short Checkpoints, and Practice Problems. Just above the Practice Problems, "About this lesson" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that build on it.
 - __Summary and next steps.__ The chapter's results in one place, with reference cards for the facts it uses most.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
 
@@ -102,7 +120,7 @@ Three sections are extensions: Section N3.2.6 (the Carmichael exponent), Section
 ### From the other volumes
 
 - The number of multiples of $d$ up to $N$ (N1.1.4), and the integer solutions of $ax+by=n$ (N1.8).
-- The sum and product of the roots of a quadratic (A2.6), the floor function and its identities (A2.7), and the inequality of arithmetic and geometric means (A2.11).
+- The sum and product of the roots of a quadratic (A1.5), the floor function and its identities (A2.7), and the inequality of arithmetic and geometric means (A2.11).
 - Inclusion and exclusion (C2.2), Vandermonde's identity (C2.3), linear recurrences, states and the Fibonacci numbers (C2.5), and the Catalan numbers (C2.7).
 
 ### Self-check

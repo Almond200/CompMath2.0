@@ -34,7 +34,7 @@ For integers $a$ and $b$, $m\ge1$ and $n\ge0$, write
 $$f(a,b,m,n)=\sum_{x=0}^{n-1}\left\lfloor\frac{ax+b}m\right\rfloor.$$
 When $0\le b<m$ and $a\ge0$, each term counts the integers $y$ with $1\le y\le\frac{ax+b}m$, so the sum counts lattice points under the line $y=\frac{ax+b}m$ above the column $x$. Counting the same points by rows gives the second half of the next theorem.
 
-:::theorem floorsum | Floor sums by the Euclidean algorithm | normalize, exchange the axes, repeat with a smaller denominator
+:::theorem floorsum | Floor sums by the Euclidean algorithm
 Let $m\ge1$ and $n\ge0$.
 1. __Normalize.__ If $a=qm+a'$ and $b=rm+b'$ with $0\le a',b'<m$, then $f(a,b,m,n)=q\binom n2+rn+f(a',b',m,n)$.
 2. __Exchange.__ If $1\le a<m$ and $0\le b<m$, let $Y=\left\lfloor\frac{a(n-1)+b}m\right\rfloor$. Then
@@ -91,7 +91,7 @@ The exchange turns a sum of $n$ terms into a sum of $Y\approx\frac{an}m$ terms, 
 
 A fraction $\frac ab$ with $b\le n$ and $\frac ab\le\alpha$ is a lattice point $(b,a)$ on or below the line $a=\alpha b$. Counting all of them is a floor sum. Counting only the reduced ones needs one more step: every fraction reduces to exactly one reduced fraction, with a smaller denominator.
 
-:::theorem farey | Fractions with bounded denominators | count by floors, remove the multiples, and bound the denominator in a window
+:::theorem farey | Fractions with bounded denominators
 Let $\alpha>0$ and $n\ge1$.
 1. The number of pairs $(a,b)$ with $1\le b\le n$, $a\ge1$ and $\frac ab\le\alpha$ is $F(n)=\sum_{b=1}^n\lfloor\alpha b\rfloor$. If $R(n)$ counts those with $\gcd(a,b)=1$, then
 
@@ -136,7 +136,7 @@ Part 1 is the recursion of N3.4 for coprime pairs, with a sloping boundary in pl
 
 As $k$ runs from $1$ to $N$, the quotient $\left\lfloor\frac Nk\right\rfloor$ stays constant on long runs. A statistic that depends on $k$ and on the quotient can be optimized one run at a time, and inside a run it is usually monotone.
 
-:::theorem blocks | Optimizing over blocks of equal quotients | the runs of a quotient, the best endpoint, and residue restrictions
+:::theorem blocks | Optimizing over blocks of equal quotients
 Let $N\ge1$.
 1. $\left\lfloor\frac Nk\right\rfloor=q$ exactly for $\frac N{q+1}<k\le\frac Nq$. There are at most $2\sqrt N$ distinct values of $\left\lfloor\frac Nk\right\rfloor$ for $1\le k\le N$.
 2. On the block where $\left\lfloor\frac Nk\right\rfloor=q$, the remainder $N-qk$ decreases as $k$ increases. Its largest value on the block is at the left end $k=\left\lfloor\frac N{q+1}\right\rfloor+1$.

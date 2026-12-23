@@ -29,7 +29,7 @@ Let $m\ge2$ and let $a$ be any integer. The residues of $a^0,a^1,a^2,\dots$ modu
 $$a^{n+t}\equiv a^n\pmod m\quad\text{for every }n\ge s,$$
 and the __period__ is the least such $t$. For a unit the onset is $0$ and the period is the order. For a base that shares a factor with $m$, Number Theory II split the modulus into a part where the powers become $0$ and a part where they cycle. Here we prove that this split gives the onset and the period exactly, not just some tail and some period.
 
-:::theorem eventual | Onset and period of the powers of $a$ | largest saturation, unit order
+:::theorem eventual | Onset and period of the powers of $a$
 Let $m\ge2$ and write $m=m_0m_1$, where $m_0$ is the product of the prime powers $p^e\parallel m$ with $p\mid a$, and $\gcd(m_1,a)=1$. For each $p^e\parallel m_0$ let $s_p=\lceil e/v_p(a)\rceil$, the least $n$ with $p^e\mid a^n$. Then the onset of $a^n$ modulo $m$ is $s=\max_p s_p$, and the period is $t=\operatorname{ord}_{m_1}(a)$. An empty part counts as $1$: if $m_0=1$ then $s=0$, and if $m_1=1$ then $t=1$.
 :::
 
@@ -51,7 +51,7 @@ Two consequences are used all the time. The onset is at most the largest exponen
 
 Number Theory II tested a primitive root by checking one power for each prime factor of $p-1$ (N2.3.3). The same test certifies any order.
 
-:::theorem exact | Testing an exact order | one power per prime factor
+:::theorem exact | Testing an exact order
 Let $a$ be a unit modulo $m$ and $d\ge1$. Then $\operatorname{ord}_m(a)=d$ if and only if $a^d\equiv1$ and $a^{d/q}\not\equiv1$ for every prime $q\mid d$.
 :::
 
@@ -63,7 +63,7 @@ So an order $d=2^2\cdot5^2$ is certified by three powers, $a^{100}$, $a^{50}$ an
 
 ### When a power is $-1$
 
-:::theorem minus | When a power is $-1$ | half the order, odd multiple
+:::theorem minus | When a power is $-1$
 Let $m\ge3$ and let $a$ be a unit of order $d$ modulo $m$. If $a^n\equiv-1\pmod m$, then $d$ is even and $n\equiv d/2\pmod d$. If moreover $\pm1$ are the only roots of $x^2\equiv1$ modulo $m$ (for instance if $m$ is prime), then conversely $a^n\equiv-1$ for every $n\equiv d/2\pmod d$.
 :::
 
@@ -94,7 +94,7 @@ The useful form is about an odd prime $p$ that divides $a^n+1$: the order of $a$
     "N3.2.2": {
       body: String.raw`A __power tower__ $b_1^{b_2^{\cdot^{\cdot^{b_k}}}}$ is read from the top: $b_{k-1}^{b_k}$ is the exponent of $b_{k-2}$, and so on. Its exponent is far too large to write down. By {{ref:eventual}}, the residue of $a^E$ modulo $m$ needs only two facts about $E$: its residue modulo the period $t$, and whether $E$ is at least the onset $s$.
 
-:::theorem tower | Reducing an exponent | keep the residue and the size
+:::theorem tower | Reducing an exponent
 Let $s$ and $t$ be the onset and period of $a^n$ modulo $m$. If $E\ge s$, $E'\ge s$ and $E\equiv E'\pmod t$, then $a^E\equiv a^{E'}\pmod m$. In particular, if $E\ge s$, then $a^E\equiv a^{E^*}$, where $E^*$ is the unique integer with $s\le E^*<s+t$ and $E^*\equiv E\pmod t$. If $E<s$, then $E$ itself is needed.
 :::
 
@@ -141,7 +141,7 @@ Three special cases need care.
 
 Let $(x_n)_{n\ge0}$ be eventually periodic with onset $s$ and period $t$. An observer records only every $d$th term, starting at index $c$: $y_j=x_{c+dj}$ for $j\ge0$. The record is again eventually periodic, and its onset and period come from an index congruence.
 
-:::theorem decimate | Sampling every $d$th term | period t/gcd(t,d)
+:::theorem decimate | Sampling every $d$th term
 Let $g=\gcd(t,d)$ and $j_0=\max\!\left(0,\lceil(s-c)/d\rceil\right)$. Then $y_{j+t/g}=y_j$ for every $j\ge j_0$, so the record has onset at most $j_0$ and a period dividing $t/g$. For the powers $x_n=a^n\bmod m$ both are exact: the onset is $j_0$ and the period is $t/g$.
 :::
 
@@ -188,7 +188,7 @@ A unit $g$ modulo $m$ is a __generator__, or primitive root, if its powers $g^0,
 
 With a generator $g$ and $n=\varphi(m)$, every unit is $g^u$ for exactly one $u$ modulo $n$, and multiplying units adds their exponents modulo $n$. A question about powers of units becomes a linear congruence in the exponents.
 
-:::theorem image | Power maps with a generator | image n/gcd, each value gcd times
+:::theorem image | Power maps with a generator
 Let $g$ be a generator modulo $m$, $n=\varphi(m)$, $k\ge1$ and $e=\gcd(n,k)$. On the units, the map $x\mapsto x^k$ takes exactly $n/e$ values, and each value is taken by exactly $e$ units. A unit $c$ is a value exactly when $c^{n/e}\equiv1$.
 :::
 
@@ -227,7 +227,7 @@ __The roots modulo $2^k$.__ Let $k\ge3$ and $x$ odd. The neighbors $x-1$ and $x+
 $$x\equiv1,\quad-1,\quad1+2^{k-1},\quad-1+2^{k-1}.$$
 All four work: $\left(\pm1+2^{k-1}\right)^2=1\pm2^k+2^{2k-2}\equiv1$. Modulo $2$ and $4$ there are $1$ and $2$ roots, and modulo an odd prime power only $\pm1$, since $p$ cannot divide both neighbors.
 
-:::theorem crtprod | The product of the units, one factor at a time | power of a component
+:::theorem crtprod | The product of the units, one factor at a time
 Let $P(m)$ be the product of the units modulo $m$, and let $m=m_1m_2$ with $\gcd(m_1,m_2)=1$. Then
 $$P(m)\equiv P(m_1)^{\varphi(m_2)}\pmod{m_1}.$$
 :::
@@ -268,7 +268,7 @@ $$(p-1-k)!\;k!\equiv(-1)^{k+1}\pmod p.$$
 
 Euler's theorem gives one exponent, $\varphi(m)$, that sends every unit to $1$. The least such exponent is the __Carmichael exponent__ $\lambda(m)$: the least $L\ge1$ with $a^L\equiv1\pmod m$ for every unit $a$. Since $a^L\equiv1$ exactly when the order of $a$ divides $L$, $\lambda(m)$ is the least common multiple of the orders of all the units. Every order divides it, and it divides $\varphi(m)$.
 
-:::theorem lambda | The Carmichael exponent | lcm over the prime powers
+:::theorem lambda | The Carmichael exponent
 (i) $\lambda(m)=\operatorname{lcm}\{\lambda(p^e):p^e\parallel m\}$.
 (ii) For an odd prime power, $\lambda(p^e)=\varphi(p^e)=p^{e-1}(p-1)$.
 (iii) $\lambda(2)=1$, $\lambda(4)=2$, and $\lambda(2^k)=2^{k-2}$ for $k\ge3$, where $5$ has order exactly $2^{k-2}$.
@@ -301,7 +301,7 @@ By {{ref:eventual}}, the onset is at most $e_{\max}$, and the period divides $\l
 
 ### Korselt's criterion
 
-:::theorem korselt | When $a^n\equiv a$ for every $a$ | squarefree, and p−1 divides n−1
+:::theorem korselt | When $a^n\equiv a$ for every $a$
 Let $n\ge2$. Then $a^n\equiv a\pmod n$ for every integer $a$ if and only if $n$ is squarefree and $(p-1)\mid(n-1)$ for every prime $p\mid n$.
 :::
 

@@ -1,5 +1,13 @@
 # Changelog
 
+**Every lesson has "About this lesson" above its Practice Problems; every book says who it is for (Claude, 2026-12-23; owner's requests).**
+- *About this lesson* stands between the teaching and Practice in all 812 sections, under a heading of the same size. It gives what the lesson teaches (topics, cards, numbered results), what to know first (lessons and cards), its numbers (problems, contests, ratings, time, Examples, hints, proofs), and the later lessons that build on it. The prerequisite lessons and cards of every section were tagged by hand; the rest is counted from the chapter.
+- *One Practice heading per lesson, after all the teaching.* 25 lessons were changed: Practice Problems that stood among the teaching moved under the heading, and four lessons gained the heading. Six lessons had no Practice Problem and now have two each, written for them (A2.1.7, G2.7.1, C3.8.6, C3.10.7, C3.10.8, C3.11.3). `check-chapters.cjs` now fails if a lesson departs from this.
+- *How to Use This Book* opens with "Who this book is for": ratings that are too early, a stretch, the best fit, useful in parts and too easy, set for each book from the ratings of its own problems.
+- *References to theorems read as sentences.* A long gloss no longer stands in for a theorem's name; the name is used where the sentence has an article for it, and "Theorem 10.7 (Title)" elsewhere.
+- *N2.10.5* had no Example with digits before the repeating block; it has one now (5/12 in base 2).
+- About 20 references to a wrong chapter or section corrected, in A1, G1, G3, N1, N3 and C1. No answer key changed.
+
 **In a textbook on a phone, the top bar scrolls away and the book's search stays (Claude, 2026-12-23; owner's request).** The page menu with its arrows and Search this book stay at the top while reading; the app's top bar comes back at the top of the page. The pinned part is about 107px high, where it was 170px. The search results list is shorter on a phone, so it ends above the keyboard. Wide screens are unchanged.
 
 **Covers on the shelf no longer say how many chapters and sections a book has (Claude, 2026-12-23; owner's request).** The count stays on the large cover on a book's own page.

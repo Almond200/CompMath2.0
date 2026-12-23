@@ -31,7 +31,7 @@ The rule for sums says that when one term has a strictly smaller valuation than 
 
 {{item:c-share}}
 
-:::theorem tie | Terms tied at the minimum | divide out, test the unit sum
+:::theorem tie | Terms tied at the minimum
 Let $x_1,\dots,x_r$ be nonzero rational numbers, let $m=\min_iv_p(x_i)$, and let $T$ be the set of indices with $v_p(x_i)=m$. Write $u_i=x_i/p^m$ for $i\in T$, so that $v_p(u_i)=0$. Then
 $$v_p\Big(\sum_ix_i\Big)\ge m,$$
 with equality exactly when $\sum_{i\in T}u_i$ is not divisible by $p$. In particular, equality holds when $T$ has one element. More generally, for every $j\ge1$, $v_p\left(\sum_ix_i\right)\ge m+j$ if and only if
@@ -52,7 +52,7 @@ Two habits follow. First, an equation $\sum x_i=0$ makes every valuation true at
 
 Write $H_n=1+\frac12+\dots+\frac1n$. Its terms have valuations $-v_p(k)$, and the smallest is $-e$ where $p^e\le n<p^{e+1}$. The tied terms are $\frac1{p^ej}$ for $1\le j\le\lfloor n/p^e\rfloor$, which is less than $p$.
 
-:::theorem harm | The top power of $p$ in a harmonic sum | tied terms $1/(p^ej)$
+:::theorem harm | The top power of $p$ in a harmonic sum
 Let $p^e\le n<p^{e+1}$ and $t=\lfloor n/p^e\rfloor$, so $1\le t\le p-1$. Then $v_p(H_n)\ge-e$, with equality exactly when $p$ does not divide the numerator of $H_t$. For $p=2$, $t=1$, so $v_2(H_n)=-\lfloor\log_2n\rfloor$, and $H_n$ is not an integer for $n\ge2$.
 :::
 
@@ -84,7 +84,7 @@ The same idea answers questions about $L_nH_n$, where $L_n=\operatorname{lcm}(1,
 Legendre's formula counts the factors $p$ in $n!$. What is left after they are removed is a unit modulo $p$, and its residue is what a question about the last nonzero digit needs. For a prime $p$ write
 $$n!=p^{v_p(n!)}\,\mathrm{u}_p(n),\qquad p\nmid\mathrm{u}_p(n).$$
 
-:::theorem strip | The stripped unit of $n!$ | blocks of $p-1$ units, then recurse
+:::theorem strip | The stripped unit of $n!$
 For a prime $p$ and $n\ge0$, with $n=pq+r$ and $0\le r<p$,
 $$\mathrm{u}_p(n)\equiv(-1)^q\,r!\,\mathrm{u}_p(q)\pmod p.$$
 :::
@@ -103,7 +103,7 @@ __The last nonzero digit.__ The number $n!/10^z$ with $z=v_5(n!)$ is an integer,
 
 Lucas's theorem counts the entries of row $n$ of Pascal's triangle that $p$ does not divide: $\prod_j(n_j+1)$ over the base-$p$ digits $n_j$ of $n$. The entries with a given valuation can be counted in the same way, digit by digit. Kummer's theorem counts carries when $k$ and $n-k$ are added. Equivalently, it counts __borrows__ when $k$ is subtracted from $n$: column $j$ borrows when $k_j$ plus the borrow coming in exceeds $n_j$ ({{ref:fig:borrow}}). The subtraction has no borrow left over at the top exactly when $k\le n$: a final borrow of zero is the condition $0\le k\le n$.
 
-:::theorem borrow | Counting a row by borrows | one borrow, adjacent columns
+:::theorem borrow | Counting a row by borrows
 Let $n$ have base-$p$ digits $n_0,n_1,\dots,n_L$ (from the right). The number of $k$ with $0\le k\le n$ and $v_p\binom nk=1$ is
 $$\sum_{j=0}^{L-1}(p-1-n_j)\,n_{j+1}\prod_{i\ne j,\,j+1}(n_i+1).$$
 :::
@@ -139,7 +139,7 @@ For two or more borrows the same column-by-column count works, carrying the borr
 
 If $a$ is a unit modulo $p$, its order modulo $p^k$ is a multiple of its order $d$ modulo $p$: from $a^e\equiv1\pmod{p^k}$ follows $a^e\equiv1\pmod p$. The lifting lemma says by how much it grows.
 
-:::theorem olift | Orders modulo powers of an odd prime | the order gains a factor $p$ per level
+:::theorem olift | Orders modulo powers of an odd prime
 Let $p$ be an odd prime, $a$ a unit modulo $p$ with order $d$ modulo $p$, and $s=v_p\left(a^d-1\right)\ge1$. Then
 $$\operatorname{ord}_{p^k}(a)=\begin{cases}d,&1\le k\le s,\\dp^{\,k-s},&k\ge s.\end{cases}$$
 :::
@@ -160,7 +160,7 @@ Usually $s=1$, and the order is $dp^{k-1}$ for every $k$. When $s\ge2$ the order
 
 For $p=2$ the lifting lemma has its separate form, and the order of an odd number modulo $2^k$ depends on its residue modulo $4$.
 
-:::theorem olift2 | Orders modulo powers of two | split by the residue modulo 4
+:::theorem olift2 | Orders modulo powers of two
 Let $a$ be odd, $a\ne\pm1$.
 1. If $a\equiv1\pmod4$, let $s=v_2(a-1)\ge2$. Then $\operatorname{ord}_{2^k}(a)=1$ for $k\le s$ and $2^{k-s}$ for $k\ge s$.
 2. If $a\equiv3\pmod4$, let $s=v_2\left(a^2-1\right)\ge3$. Then $\operatorname{ord}_{2^k}(a)=2$ for $2\le k\le s$ and $2^{k-s+1}$ for $k\ge s$.
@@ -189,7 +189,7 @@ For example $s=3$ for $a=3$ (as $3^2-1=8$) and $s=2$ for $a=5$, so both have ord
 
 Number Theory II proved $\gcd\left(a^m-1,a^n-1\right)=a^{\gcd(m,n)}-1$ by comparing orders (N2.4.3). Sums of powers behave differently, because $a^m\equiv-1$ pins down the power of $2$ in $m$ (N3.2.1): if $a$ has order $d$ modulo $q$ and $a^m\equiv-1\pmod q$, then $d$ is even and $m\equiv d/2\pmod d$, so $v_2(m)=v_2(d)-1$.
 
-:::theorem gcdsum | Common factors of $a^m\pm1$ and $a^n+1$ | compare $v_2(m)$ and $v_2(n)$
+:::theorem gcdsum | Common factors of $a^m\pm1$ and $a^n+1$
 Let $a\ge2$, $m,n\ge1$ and $g=\gcd(m,n)$.
 1. If $v_2(m)=v_2(n)$, then $\gcd\left(a^m+1,a^n+1\right)=a^g+1$.
 2. If $v_2(m)\ne v_2(n)$, then $\gcd\left(a^m+1,a^n+1\right)$ is $1$ for even $a$ and $2$ for odd $a$.
@@ -239,7 +239,7 @@ A prime $q\nmid a$ divides $a^n-1$ exactly when its order divides $n$, and $a^n+
 
 A condition such as "$p^e$ divides $n!$" holds for every $n$ beyond some point: $v_p(n!)$ never decreases as $n$ grows. So the least $n$ is a threshold, and several such conditions hold together from the largest of their thresholds on.
 
-:::theorem leastfact | The least factorial divisible by $p^e$ | a multiple of $p$; the largest threshold
+:::theorem leastfact | The least factorial divisible by $p^e$
 Let $p$ be prime and $e\ge1$. The least $n$ with $v_p(n!)\ge e$ is $n=pm$, where $m$ is the least integer with $m+v_p(m!)\ge e$. The least $n$ with $N\mid n!$ is the largest of the least values for the prime powers $p^e\parallel N$.
 :::
 
@@ -251,21 +251,11 @@ The prime that sets the answer is the one whose supply grows slowest compared wi
 
 {{item:c-least}}
 
-{{item:p-umd01}}
-
-{{item:p-hmmt04}}
-
-{{item:p-amc13b}}
-
-{{item:p-aime90}}
-
-{{item:p-arml19}}
-
 ### A row is not monotone
 
 Along a row of Pascal's triangle the valuation jumps up and down. Row $8$ for $p=2$ reads $0,3,2,3,1,3,2,3,0$: the least $k$ with $4\mid\binom8k$ is $k=1$, but $\binom84=70$ is not divisible by $4$. So "least $k$" questions about a row are not threshold questions; they are answered by the digits. The largest valuation in a row has a clean answer.
 
-:::theorem maxcarry | The most carries in a row | trailing digits $p-1$ block carries
+:::theorem maxcarry | The most carries in a row
 For a prime $p$ and $n\ge1$,
 $$\max_{0\le k\le n}v_p\binom nk=\left\lfloor\log_p(n+1)\right\rfloor-v_p(n+1).$$
 :::
@@ -280,6 +270,16 @@ The values of $k$ that reach the maximum are counted column by column, as in {{r
 
 ### Practice
 
+{{item:p-umd01}}
+
+{{item:p-hmmt04}}
+
+{{item:p-amc13b}}
+
+{{item:p-aime90}}
+
+{{item:p-arml19}}
+
 {{item:p-lehigh01}}
 
 {{item:p-row2026}}`
@@ -291,7 +291,7 @@ __Extension.__ The rest of this chapter does not use this section, apart from {{
 
 Suppose $x$ solves $x^j\equiv c\pmod{p^k}$. Which of the $p$ numbers $x+tp^k$, $0\le t<p$, solve it modulo $p^{k+1}$?
 
-:::theorem lift | Lifting a solution of $x^j\equiv c$ | unit slope: one lift; zero slope: all or none
+:::theorem lift | Lifting a solution of $x^j\equiv c$
 Let $p$ be prime, $k\ge1$, $j\ge2$. For all integers $x$ and $t$,
 $$(x+tp^k)^j\equiv x^j+jx^{j-1}tp^k\pmod{p^{k+1}}.$$
 1. If $p\nmid jx^{j-1}$, every solution of $x^j\equiv c\pmod{p^k}$ has exactly one lift $x+tp^k$, $0\le t<p$, that solves it modulo $p^{k+1}$.

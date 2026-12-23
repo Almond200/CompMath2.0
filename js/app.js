@@ -11628,7 +11628,10 @@
   // names, practice links, the reader's history, and the app's own dialogs, icons and rail. The books
   // keep their own rendering, answer checking and storage ("mq-learn2").
   Textbooks.use({
-    problem: slug => { const p = PROBLEM_BY_SLUG[slug]; return p ? { slug: p.slug, ref: p.ref, short: refShort(p.ref), hasStatement: hasProblemStatement(p), url: p.url || null, fam: p.fam, year: p.year, cname: p.cname, num: p.num } : null; },
+    problem: slug => { const p = PROBLEM_BY_SLUG[slug]; return p ? { slug: p.slug, ref: p.ref, short: refShort(p.ref), hasStatement: hasProblemStatement(p), url: p.url || null, fam: p.fam, year: p.year, cname: p.cname, num: p.num, elo: p.elo } : null; },
+    // A topic's name, linked to its page, and the minutes Arena allows a problem of a given rating.
+    topicLink: id => TOPIC_NODES.has(id) ? `<a data-topic-preview="${id}" href="${topicHash(id)}">${topicHtml(TOPIC_NODES.get(id))}</a>` : "",
+    minutes: elo => window.Arena.problemMinutes(elo),
     // The credit line a contest's statements carry (the References page of a book).
     credit: slug => { const p = PROBLEM_BY_SLUG[slug]; if (!p) return null; if (MAA_RE.test(p.ref)) return MAA_CREDIT; const a = archiveStatement(p); return a && a.credit || null; },
     fillStatement: (slug, el) => { const p = PROBLEM_BY_SLUG[slug]; if (p && hasProblemStatement(p)) showStatement(p, el, false, false); },

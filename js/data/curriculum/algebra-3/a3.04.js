@@ -53,9 +53,9 @@ When a solution combines several inequalities, each one has its own equality cas
 
 {{item:e-mbmt}}
 
-{{item:p-own-cube}}
-
 ### Practice
+
+{{item:p-own-cube}}
 
 {{item:p-amc24}}
 
@@ -153,9 +153,9 @@ Often the useful step is only to sort the unknowns. Once $x_1\le x_2\le\dots\le 
 
 {{item:e-aime22}}
 
-{{item:p-own-order}}
-
 ### Practice
+
+{{item:p-own-order}}
 
 {{item:p-hmmt00}}
 

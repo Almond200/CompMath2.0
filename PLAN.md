@@ -17,9 +17,11 @@
 3. The figure pass, **deferred by the owner to the very end of development (2026-12-23):** problems with a visual element that have no diagram (G2 533, G1 296, G3 68; candidates in other books listed in the [audit findings](curriculum/reviews/consistency-audit.md)).
 4. Glossaries and subject indexes below AUTHORING-STANDARD §15.1's size in A3, C3, N3, C1, N1 and A1.
 5. Smaller open findings, each in the findings file: nine Volume II closes with more than seven reference cards, the specification's four spellings of "(extension)" in section titles (a change request), and three possible proof gaps (G2.9, G3.4, a G3.9 hint).
-6. Later (owner, 2026-12-17): each book's Prerequisites page gives the estimated rating (Elo) a student should have (see "The road ahead").
+6. **Next, queued by the owner (2026-12-23): references to earlier theorems in normal prose.** Read the books for sentences bent around a linked theorem name, write them as ordinary sentences, and drop the link where it does not help; not every mention of a past topic needs one. The mechanical part is done (how a citation prints, `citeText` in `js/textbooks.js`).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit to AUTHORING-STANDARD (§16 for house style), check only what a change touches, push, open a pull request with a description, merge it yourself, and look at GitHub's checks once afterwards.
+
+**About this lesson, one Practice heading, and who each book is for (Claude, 2026-12-23; owner's requests).** *Done:* every section has "About this lesson" above its one Practice heading, every How to Use This Book opens with rating bands, and wrong chapter references were corrected ([changelog](CHANGELOG.md); CONVENTIONS §14; AUTHORING-STANDARD §16.1). *Next action:* item 6 of the list above.
 
 **The twelve textbooks replace the old ones (Claude, 2026-12-23; owner's request "Incorporate textbooks into main app, remove all references to old textbooks").** *What changed:* `#/learn` shows the twelve books; Home, the main search, topic pages, card pages, Practice review, Arena, Settings, Statistics and Special:Book use their sections, from generated data (`js/data/textbook-summary.js`, `js/data/problems/lesson-links.js`; topics of each section in `curriculum/data/section-links.json`). An old book's address opens the new book of its subject (AMC to Volume I, AIME to Volume II, Olympiad to Volume III). `#/preview` no longer exists. The line above each page stays, reworded, with **All textbooks** as the way out. Old answers and notes stay in the browser and in Export, and Arena still skips contest problems met in the old books. Rules: CONVENTIONS §14. Entries below that say "in preview" date from before this.
 
@@ -273,7 +275,7 @@ The model (the owner's blueprint, "Learn + Practice for Competition Math Referen
 4. The release: all twelve books replaced the old ones in the app (owner, 2026-12-23).
 5. The final consistency audit of all twelve books (2026-12-23): done ([findings](curriculum/reviews/consistency-audit.md)). What is left is the list under "Start here" at the top of "Current state"; the figure pass waits for the very end of development (owner, 2026-12-23).
 
-**Later (owner, 2026-12-17; not now):** each book's Prerequisites section (the front matter in `js/data/curriculum/<book>/matter.js` and the volume's `curriculum/books/<book>/README.md`) should also give the estimated rating (Elo) a student should have to attempt the book, on the same scale as the problems' difficulty ratings ([DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md)).
+**Estimated rating for each book (owner, 2026-12-17 and 2026-12-23): done.** It is "Who this book is for" on each book's How to Use This Book page.
 
 ### Done (2026-10-31; `CHANGELOG.md` has the detail)
 - **L0 to L4:** the plan trimmed; the owner's decisions (LQ1 to LQ10 in `QUESTIONS.md`); the shelf outline (`archive/old-textbooks/docs/LEARN-OUTLINE.md`); the content model and addresses (CONVENTIONS §14); the Learn button and the Lists move.

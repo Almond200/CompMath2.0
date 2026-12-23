@@ -32,7 +32,7 @@ Throughout this chapter $p$ is an odd prime and $h=\frac{p-1}2$. Number Theory I
 $$\left(\frac ap\right)=\begin{cases}0&\text{if }p\mid a,\\1&\text{if }a\text{ is a nonzero square},\\-1&\text{otherwise}.\end{cases}$$
 This is the __Legendre symbol__, or __quadratic character__, of $a$ modulo $p$. A nonzero square is a __quadratic residue__, and a unit that is not a square is a __non-residue__.
 
-:::theorem char | The quadratic character | multiplicative; $x^2\equiv a$ has $1+\left(\frac ap\right)$ roots
+:::theorem char | The quadratic character
 Let $p$ be an odd prime and $h=\frac{p-1}2$.
 1. $\left(\frac ap\right)\equiv a^h\pmod p$ for every integer $a$, and $\left(\frac{ab}p\right)=\left(\frac ap\right)\left(\frac bp\right)$.
 2. The congruence $x^2\equiv a\pmod p$ has exactly $1+\left(\frac ap\right)$ solutions.
@@ -60,7 +60,7 @@ Part 4 holds information about all the residues at once. Its constant term says 
 
 Part 2 turns a count of solutions into a sum of characters: the number of $x$ with $x^2\equiv a$ is $1+\left(\frac ap\right)$. Counting the solutions of a two-variable equation becomes a matter of adding such terms.
 
-:::theorem conic | Solutions of $ax^2+by^2\equiv c$ | $p-\left(\frac{-ab}p\right)$ of them when $p\nmid c$
+:::theorem conic | Solutions of $ax^2+by^2\equiv c$
 Let $p$ be an odd prime and $p\nmid ab$.
 1. If $p\nmid c$, the congruence $ax^2+by^2\equiv c\pmod p$ has exactly $p-\left(\frac{-ab}p\right)$ solutions $(x,y)$. In particular $x^2-y^2\equiv c$ has $p-1$.
 2. If $p\mid c$, it has $1+(p-1)\left(1+\left(\frac{-ab}p\right)\right)$ solutions.
@@ -108,7 +108,7 @@ Modulo an odd prime $p\nmid a$, the congruence $ax^2+bx+c\equiv0$ is solved by c
 
 Modulo $12$ with $a=3$, or modulo a power of $2$ with any $a$, there is no $1/(2a)$. Multiply by $4a$ instead, and move the factor $4a$ into the modulus.
 
-:::theorem complete | Completing the square modulo $m$ | $y=2ax+b$ and $y^2\equiv D\pmod{4|a|m}$
+:::theorem complete | Completing the square modulo $m$
 Let $a\ne0$, $m\ge1$ and $D=b^2-4ac$. Then $m\mid ax^2+bx+c$ exactly when $y=2ax+b$ satisfies
 $$y^2\equiv D\pmod{4|a|m}.$$
 As $x$ runs over the residues modulo $m$, $y$ runs exactly once over the residues modulo $2|a|m$ that are $\equiv b\pmod{2|a|}$, and $y^2$ modulo $4|a|m$ depends only on $y$ modulo $2|a|m$. So the number of solutions modulo $m$ equals the number of $y$ modulo $2|a|m$ with $y\equiv b\pmod{2|a|}$ and $y^2\equiv D\pmod{4|a|m}$.
@@ -143,7 +143,7 @@ Over a prime $p\nmid 2a$, the values of $ax^2+bx+c$ are the $c'$ with $\left(\fr
 
 N3.3.6 lifted a solution of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ by expanding $(x+tp^k)^j$: when the slope $jx^{j-1}$ is a unit, the next digit $t$ is unique. For $j=2$ and odd $p$ the slope is $2x$, a unit exactly when $p\nmid x$. So a root of a unit $b$ has exactly one lift at each step, and $x^2\equiv b\pmod{p^k}$ has $1+\left(\frac bp\right)$ solutions for every $k$. (The fourth-power Challenge of N2.11 lifted a root digit by digit in the same way, with one choice at each step.) The interesting cases are the right sides divisible by $p$, where the slope vanishes.
 
-:::theorem oddlift | Counting square roots modulo $p^k$ | $(1+\left(\frac up\right))p^t$ roots of $p^{2t}u$
+:::theorem oddlift | Counting square roots modulo $p^k$
 Let $p$ be an odd prime, $k\ge1$, and $b=p^vu$ with $p\nmid u$.
 1. If $v\ge k$ (that is, $b\equiv0$), then $x^2\equiv b\pmod{p^k}$ has $p^{\lfloor k/2\rfloor}$ solutions: the multiples of $p^{\lceil k/2\rceil}$.
 2. If $v<k$ and $v$ is odd, it has none.
@@ -166,7 +166,7 @@ The $p^t$ extra roots are not duplicates of each other: they are different resid
 
 At $p=2$ the slope $2x$ is never a unit, and the lifting rule of N3.3.6 decides nothing. Pair the lifts instead.
 
-:::theorem twolift | Square roots of an odd number modulo $2^k$ | $4$ roots when $b\equiv1\pmod8$, $k\ge3$
+:::theorem twolift | Square roots of an odd number modulo $2^k$
 Let $b$ be odd.
 1. Modulo $2$ the congruence $x^2\equiv b$ has $1$ solution, and modulo $4$ it has $2$ solutions if $b\equiv1\pmod4$ and none otherwise.
 2. For $k\ge3$ it has $4$ solutions modulo $2^k$ if $b\equiv1\pmod8$, namely $\pm x_0$ and $\pm x_0+2^{k-1}$ for any one solution $x_0$, and none otherwise.
@@ -212,7 +212,7 @@ Euler's criterion decides whether $a$ is a residue by computing $a^h$. Gauss fou
 
 The number of negative signs is even, and $3$ is a residue modulo $13$, since $4^2=16\equiv3$. That is no accident.
 
-:::theorem gauss | Gauss's lemma | count the negative signed residues of $a,2a,\dots,ha$
+:::theorem gauss | Gauss's lemma
 Let $p$ be an odd prime, $h=\frac{p-1}2$ and $p\nmid a$. If $\mu$ of the signed residues of $a,2a,\dots,ha$ are negative, then $\left(\frac ap\right)=(-1)^\mu$.
 :::
 
@@ -222,7 +222,7 @@ Cancel $h!$, which is prime to $p$, and use part 1 of {{ref:char}}. $\square$
 
 ### The supplementary laws
 
-:::theorem supp | The characters of $-1$ and $2$ | $-1$: $p\equiv1\pmod4$; $2$: $p\equiv\pm1\pmod8$
+:::theorem supp | The characters of $-1$ and $2$
 For an odd prime $p$,
 $$\left(\frac{-1}p\right)=(-1)^{\frac{p-1}2},\qquad\left(\frac2p\right)=(-1)^{\frac{p^2-1}8}.$$
 So $-1$ is a residue exactly when $p\equiv1\pmod4$, and $2$ exactly when $p\equiv\pm1\pmod8$.
@@ -238,7 +238,7 @@ For distinct odd primes $p$ and $q$, compare the two symbols $\left(\frac pq\rig
 
 The three opposite pairs, $\{3,7\}$, $\{3,11\}$ and $\{7,11\}$, are exactly the pairs in which both primes are $\equiv3\pmod4$. The symbols are tied together in this way for all odd primes. The proof below counts lattice points, and it needs one step first: for odd $a$, the parity of Gauss's $\mu$ is the parity of a sum of floors.
 
-:::theorem recip | Quadratic reciprocity | $\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$
+:::theorem recip | Quadratic reciprocity
 1. If $p$ is an odd prime and $a$ is odd with $p\nmid a$, then $\left(\frac ap\right)=(-1)^{S}$, where $S=\sum_{k=1}^{h}\left\lfloor\frac{ka}p\right\rfloor$.
 2. For distinct odd primes $p$ and $q$, $\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$: the two symbols are equal unless $p\equiv q\equiv3\pmod4$, when they are opposite.
 :::

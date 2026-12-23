@@ -36,7 +36,7 @@ Throughout, $D$ is a positive integer that is not a square, so $\sqrt D$ is irra
 $$\alpha=x+y\sqrt D,\qquad\bar\alpha=x-y\sqrt D,$$
 and call $\bar\alpha$ the __conjugate__ and $N(\alpha)=\alpha\bar\alpha=x^2-Dy^2$ the __norm__ of $\alpha$. The number $\alpha$ determines $x$ and $y$: if $x+y\sqrt D=x'+y'\sqrt D$ with $y\ne y'$, then $\sqrt D=\frac{x-x'}{y'-y}$ would be rational. So the integer solutions of $x^2-Dy^2=n$ are the same thing as the numbers $\alpha$ with $N(\alpha)=n$. A __unit__ is an $\alpha$ with $N(\alpha)=\pm1$.
 
-:::theorem norm | Norms multiply | a norm-one unit permutes the solutions of $N(\alpha)=n$
+:::theorem norm | Norms multiply
 Let $D$ be a positive integer that is not a square.
 1. $\overline{\alpha\beta}=\bar\alpha\,\bar\beta$ and $N(\alpha\beta)=N(\alpha)N(\beta)$.
 2. $N(\alpha)=0$ only for $\alpha=0$.
@@ -65,7 +65,7 @@ Each solution $(x,y)$ comes with $(-x,-y)$, which is $-\alpha$. For $\alpha\ne0$
 
 Part 4 needs a unit $\varepsilon>1$. Here is what such units look like.
 
-:::theorem unitpos | Units greater than one | positive coordinates, both increasing with the unit
+:::theorem unitpos | Units greater than one
 Let $\eta=x+y\sqrt D$ be a unit with $\eta>1$. Then $x\ge1$ and $y\ge1$. Of two different units greater than $1$, the larger one has the larger $x$ and the larger $y$.
 :::
 
@@ -92,7 +92,7 @@ So the units between $1$ and a bound $B$ are found by a finite search: $y\sqrt D
 
 A positive solution of $x^2-Dy^2=1$ exists for every non-square $D$; N2.9 produced one from the period of the continued fraction of $\sqrt D$. Among the solutions with $y\ge1$ take the one with the least $y$, and call $\varepsilon_1=x_1+y_1\sqrt D$ the __fundamental unit__ of norm $1$. By {{ref:unitpos}} it is also the least norm-one unit greater than $1$.
 
-:::theorem fund | The fundamental unit | every unit is a power of the least one, up to sign
+:::theorem fund | The fundamental unit
 Let $D$ be a positive integer that is not a square, and let $\varepsilon_1$ be the least norm-one unit greater than $1$.
 1. Every $\eta$ with $N(\eta)=1$ is $\pm\varepsilon_1^k$ for exactly one sign and one integer $k$.
 2. If some unit has norm $-1$, let $\varepsilon_0$ be the least unit greater than $1$. Then $N(\varepsilon_0)=-1$, every unit is $\pm\varepsilon_0^k$, and $\varepsilon_1=\varepsilon_0^2$.
@@ -136,7 +136,7 @@ One more warning. N2.9 found solutions of $x^2-Dy^2=\pm1$ among the convergents 
 
 Fix $n\ne0$ and a norm-one unit $\varepsilon>1$, usually $\varepsilon_1$. Call the set $\left\{\alpha\varepsilon^k:k\in\mathbb Z\right\}$ of a positive solution $\alpha$ of $N(\alpha)=n$ its __chain__. By {{ref:norm}} every member of a chain is a solution.
 
-:::theorem seeds | Seeds of $x^2-Dy^2=n$ | each chain has one member in $[1,\varepsilon)$, and the seeds lie in a finite box
+:::theorem seeds | Seeds of $x^2-Dy^2=n$
 Let $n\ne0$ and let $\varepsilon>1$ have norm $1$.
 1. Each chain of positive solutions of $N(\alpha)=n$ has exactly one member $\sigma$ with $1\le\sigma<\varepsilon$, its __seed__. Different chains have different seeds.
 2. A seed $\sigma=x+y\sqrt D$ satisfies $|x|<\frac{\varepsilon+|n|}2$ and $|y|\sqrt D<\frac{\varepsilon+|n|}2$.
@@ -178,7 +178,7 @@ Signs follow from the conjugate. For a positive solution $\alpha=x+y\sqrt D$, $\
 
 The coordinates of a chain grow by a factor of about $\varepsilon$ at each step, but they satisfy a linear recurrence with integer coefficients, and that recurrence is what one reduces modulo $m$. For the powers of $3+2\sqrt2$ the $x$-coordinates are $1,3,17,99,\dots$, and $17=6\cdot3-1$, $99=6\cdot17-3$: the multiplier $6$ is $2\cdot3$.
 
-:::theorem trace | The trace recurrence | a chain's coordinates satisfy $u_{k+1}=2au_k-u_{k-1}$, purely periodic modulo $m$
+:::theorem trace | The trace recurrence
 Let $\varepsilon=a+b\sqrt D$ have norm $1$, let $\sigma$ be a solution of $N(\sigma)=n$, and write $\sigma\varepsilon^k=x_k+y_k\sqrt D$ for every integer $k$.
 1. $x_{k+1}=2ax_k-x_{k-1}$ and $y_{k+1}=2ay_k-y_{k-1}$.
 2. For every $m\ge2$ the pairs $\left(x_k,y_k\right)$ modulo $m$ repeat with a period $p$, and the repetition is pure: $\left(x_p,y_p\right)\equiv\left(x_0,y_0\right)$.
@@ -204,7 +204,7 @@ A term divisible by $m$ is not a return. For the chain of $1$, $y_0=0$, and the 
 
 A chain also has an invariant: $x_{k+1}x_{k-1}-x_k^2$ is the same for every $k$. For $1,3,17,99$ it is $17\cdot1-3^2=8$ and $99\cdot3-17^2=8$. Contest problems often give the invariant and hide the recurrence. The step back is the same elimination.
 
-:::theorem inv | Recurrences from an invariant | a constant $a_{n+1}a_{n-1}-a_n^2$ forces a linear recurrence
+:::theorem inv | Recurrences from an invariant
 Let $a_0,a_1,a_2,\dots$ be nonzero numbers.
 1. If $a_{n+1}a_{n-1}-a_n^2=c$ for every $n\ge1$, then $a_{n+1}+a_{n-1}=ta_n$ for every $n\ge1$, with $t=\frac{a_2+a_0}{a_1}$.
 2. If $a_{n+1}a_{n-1}-a_n^2=(-1)^nc$ for every $n\ge1$, then $a_{n+1}-a_{n-1}=ta_n$, with $t=\frac{a_2-a_0}{a_1}$.
@@ -233,7 +233,7 @@ A congruence condition on the solutions becomes a condition on the index $k$ in 
 
 N2.9 measured how well $\frac xy$ approximates $\sqrt D$ through the continued fraction. The norm gives a second measure, exact and elementary.
 
-:::theorem approx | Approximations and norms | the error of $\frac xy$ is $\frac N{y\left(x+y\sqrt D\right)}$, with the sign of $N$
+:::theorem approx | Approximations and norms
 Let $x$ and $y$ be positive integers and $N=x^2-Dy^2$.
 1. $\displaystyle\frac xy-\sqrt D=\frac N{y\left(x+y\sqrt D\right)}$. So $\frac xy>\sqrt D$ exactly when $N>0$.
 2. If $\left|\frac xy-\sqrt D\right|<\frac c{y^2}$, then $|N|<c\left(\frac xy+\sqrt D\right)$.
@@ -249,11 +249,11 @@ Since $\frac xy$ is close to $\sqrt D$, part 2 bounds $|N|$ by about $2c\sqrt D$
 
 {{item:c-sign}}
 
-{{item:p-below}}
-
 The same idea works for a window cut out by a sequence of inequalities rather than by one, as long as the window shrinks fast.
 
 ### Practice
+
+{{item:p-below}}
 
 {{item:p-aime98}}`
     },
@@ -264,7 +264,7 @@ The Fibonacci numbers $F_0=0$, $F_1=1$, $F_{n+1}=F_n+F_{n-1}$ form the chain of 
 $$1,1,2,3,5,8,13,21,34,55,89,144$$
 the even terms are $F_3,F_6,F_9,F_{12}$ and the multiples of $3$ are $F_4,F_8,F_{12}$. And $\gcd\left(F_9,F_{12}\right)=\gcd(34,144)=2=F_3$, where $3=\gcd(9,12)$.
 
-:::theorem fibdiv | Fibonacci divisibility | the addition formula, strong divisibility, the first zero index and doubling
+:::theorem fibdiv | Fibonacci divisibility
 1. $F_{m+n}=F_mF_{n+1}+F_{m-1}F_n$ for $m\ge1$ and $n\ge0$.
 2. $\gcd\left(F_m,F_n\right)=F_{\gcd(m,n)}$.
 3. For $M\ge2$ let $z(M)$ be the least $k\ge1$ with $M\mid F_k$. Then $M\mid F_n$ exactly when $z(M)\mid n$.

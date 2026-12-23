@@ -25,7 +25,7 @@ Section 1 turns every report into a likelihood by counting the histories that pr
 
 A __report__ is anything we learn about the outcome: an inspection, an announcement, a count. To use it, describe the mechanism that produced it, list the possible __histories__ (the hidden state together with every random choice the mechanism made), and weight each history by its probability.
 
-:::theorem report | The likelihood of a report | posterior weight is prior weight times the chance of this exact report
+:::theorem report | The likelihood of a report
 Let the hidden state be one of $H_1,\dots,H_m$ with prior probabilities $P(H_i)$, and let $L_i$ be the probability that the mechanism produces the report actually received when the state is $H_i$. If some $L_i>0$, then
 $$P(H_i\mid\text{report})=\frac{P(H_i)\,L_i}{\sum_jP(H_j)\,L_j}.$$
 :::
@@ -42,7 +42,7 @@ Three things follow, and each is a common trap. First, $L_i$ belongs to the mech
 
 The ring shows a second difference between models. A uniform word reaches each rotation class in proportion to its size; a uniform class followed by a uniform rotation does not.
 
-:::theorem sizebias | Size-biased classes | a uniform object lands in a class in proportion to its size
+:::theorem sizebias | Size-biased classes
 If $N$ equally likely objects are split into classes, a uniformly random object lies in the class $C$ with probability $\frac{|C|}N$, while a uniformly random class is $C$ with probability $\frac1k$, where $k$ is the number of classes.
 :::
 
@@ -69,7 +69,7 @@ An urn holds $N$ balls, $K$ of them red. Draw $n$ without replacement, and let $
 $$p_k=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}.$$
 This is the __hypergeometric__ distribution of C2.9.2. Its terms are awkward to compare directly, but neighboring terms have a simple ratio.
 
-:::theorem ratio | The ratio of neighbors | the mode is the floor of (n+1)(K+1)/(N+2)
+:::theorem ratio | The ratio of neighbors
 When $p_k$ and $p_{k+1}$ are both positive,
 $$\frac{p_{k+1}}{p_k}=\frac{(K-k)(n-k)}{(k+1)(N-K-n+k+1)},$$
 and $p_{k+1}\ge p_k$ exactly when $(k+1)(N+2)\le(K+1)(n+1)$. So the probabilities rise and then fall, the largest is at $k=\left\lfloor\frac{(K+1)(n+1)}{N+2}\right\rfloor$, and two neighbors tie for the largest exactly when $\frac{(K+1)(n+1)}{N+2}$ is a whole number.
@@ -106,7 +106,7 @@ The same ratio, read in $N$ instead of $k$, finds an unknown population.
 
 Choose a uniformly random $j$-element subset of $\{1,\dots,n\}$ and list it as $x_1<x_2<\cdots<x_j$. The $k$th smallest, $x_k$, is an __order statistic__.
 
-:::theorem kth | The kth smallest | split at the chosen value; the gaps are exchangeable
+:::theorem kth | The kth smallest
 For $1\le k\le j\le n$ and $k\le m\le n-j+k$,
 $$\begin{gathered}P(x_k=m)=\frac{\binom{m-1}{k-1}\binom{n-m}{j-k}}{\binom nj},\\E[x_k]=\frac{k(n+1)}{j+1}.\end{gathered}$$
 :::
@@ -138,7 +138,7 @@ Draws __with__ replacement can repeat, and then the $k$th smallest is not a clea
 
 Two independent uniform numbers $X,Y$ in $[0,1]$ give a uniform point of the unit square. Their smaller and larger values $(U,V)$ lie in the triangle $0\le u\le v\le1$, and folding the square along its diagonal lays both halves on that triangle.
 
-:::theorem fold | Folding the square | the ordered pair is uniform on a triangle of area 1/2
+:::theorem fold | Folding the square
 The pair $(U,V)=(\min(X,Y),\max(X,Y))$ is uniform on the triangle $0\le u\le v\le1$: the probability of a region in the triangle is twice its area.
 :::
 
@@ -165,7 +165,7 @@ Uniformity is a property of the procedure, not of the region. If $X$ is uniform 
 
 A random process with a partial record is handled like a report: keep the weight of every history that is compatible with the record, carry the weights forward step by step without dividing, and divide once at the end.
 
-:::theorem hist | Divide at the end | condition on a record by its total weight
+:::theorem hist | Divide at the end
 If the histories $h$ have probabilities $w(h)$ and $R$ is a set of histories with $w(R)>0$, then for any event $A$,
 $$P(A\mid R)=\frac{w(A\cap R)}{w(R)}.$$
 Both weights can be built step by step: the weight of a partial history is the product of the probabilities of its steps.

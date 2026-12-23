@@ -135,9 +135,9 @@ The same reduction works for a figure drawn flat. In {{ref:fig:routes}} there is
 
 {{fig:routes}}
 
-{{item:p-paths}}
-
 ### Practice
+
+{{item:p-paths}}
 
 {{item:p-amc04}}
 

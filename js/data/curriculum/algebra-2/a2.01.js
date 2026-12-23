@@ -260,7 +260,13 @@ Some sets are elements of themselves (the set of all sets with more than one ele
 
 {{item:c-russell}}
 
-The same knot appears in the barber of a village who shaves exactly those villagers who do not shave themselves: does he shave himself? Either answer contradicts the rule, so no such barber exists. Mathematicians resolved the paradox by restricting how sets may be formed: a set-builder condition must select elements from a set already known to exist, as in $\{x\in\mathbb R: x^2<2\}$. That is one reason the part before the colon matters.`
+The same knot appears in the barber of a village who shaves exactly those villagers who do not shave themselves: does he shave himself? Either answer contradicts the rule, so no such barber exists. Mathematicians resolved the paradox by restricting how sets may be formed: a set-builder condition must select elements from a set already known to exist, as in $\{x\in\mathbb R: x^2<2\}$. That is one reason the part before the colon matters.
+
+### Practice
+
+{{item:p-diag}}
+
+{{item:pp-diag}}`
     }
   },
   close: {
@@ -627,6 +633,22 @@ Each of (A)–(D) would allow some $x$ with $x\ne\tfrac1x$, and with it a contra
       problem: String.raw`The function $f(x)=\dfrac{2x+1}{x-3}$, on its natural domain, takes every real value except one. Which?`,
       answer: "2",
       solution: String.raw`A value $y$ is in the range when $\dfrac{2x+1}{x-3}=y$ has a solution $x\ne3$. Clearing the denominator, $x(y-2)=3y+1$. For $y\ne2$ this gives $x=\dfrac{3y+1}{y-2}$, which is never $3$ (that would need $3y+1=3y-6$). For $y=2$ it reads $0=7$, with no solution. So the range is $\mathbb R\setminus\{2\}$.`
+    },
+    "p-diag": {
+      kind: "practice",
+      problem: String.raw`Each element $x$ of $A=\{1,2,3,4\}$ is given a subset $f(x)$ of $A$: $f(1)=\{2,3\}$, $f(2)=\{2,4\}$, $f(3)=\{1,2,3\}$ and $f(4)=\{1,2,3\}$. Let $D$ be the set of all $x$ in $A$ with $x\notin f(x)$. Find the sum of the elements of $D$.`,
+      answer: "5",
+      prompt: "Enter the number.",
+      solution: String.raw`Test each element against its own set. $1\notin\{2,3\}$, so $1\in D$. $2\in\{2,4\}$ and $3\in\{1,2,3\}$, so neither is in $D$. $4\notin\{1,2,3\}$, so $4\in D$. Hence $D=\{1,4\}$, with sum $5$. Notice that $D$ is none of the four sets $f(1),\dots,f(4)$.`
+    },
+    "pp-diag": {
+      kind: "practice", proof: true,
+      problem: String.raw`Let $A$ be any set, and let $f$ give each element $x$ of $A$ a subset $f(x)$ of $A$. Show that the set $D=\{x\in A: x\notin f(x)\}$ is not equal to $f(d)$ for any $d$ in $A$.`,
+      solution: String.raw`Suppose $D=f(d)$ for some $d$ in $A$, and ask whether $d$ is in $D$.
+
+If $d\in D$, then $d$ satisfies the condition that defines $D$, so $d\notin f(d)=D$. If $d\notin D$, then $d\notin f(d)$, so $d$ satisfies the condition and $d\in D$. Both are impossible, so no such $d$ exists. $\square$
+
+This is Russell's argument again, with one difference: $D$ selects its elements from a set $A$ that is already known to exist, so $D$ is a set, and the contradiction falls on the assumption $D=f(d)$. It says that no list of subsets of $A$ indexed by the elements of $A$ is complete. For a finite $A$ with $n$ elements we knew this already, because $2^n>n$.`
     },
     "c-russell": {
       kind: "checkpoint",

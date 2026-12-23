@@ -17,12 +17,12 @@ The other sections make the same demand on finite problems. A count of solutions
 
 ### What you need
 
-The chapter uses linear Diophantine equations (N1.8), the factoring and bounding of N2.8, the rational line through a point of a conic (N2.7), Vieta's formulas (A2.6), and orders and valuations (N3.2, N3.3).
+The chapter uses linear Diophantine equations (N1.8), the factoring and bounding of N2.8, the rational line through a point of a conic (N2.7), Vieta's formulas (A1.5.4), and orders and valuations (N3.2, N3.3).
 
 - If $g=\gcd(a,b)$ divides $n$, then $ax+by=n$ has integer solutions, and any two differ by a multiple of $\left(\frac bg,-\frac ag\right)$ (N1.8).
 - An equation that can be written as $XY=N$ has one solution for each way of writing $N$ as a product of two factors (N2.8).
 - The primitive Pythagorean triples come from a rational line through a point of the unit circle (N2.7).
-- The roots of $x^2-sx+q$ add to $s$ and multiply to $q$ (A2.6).
+- The roots of $x^2-sx+q$ add to $s$ and multiply to $q$ (A1.5.4).
 - For coprime coins $a$ and $b$, the largest amount that cannot be paid is $ab-a-b$ (N2.8).`
   },
   sections: {
@@ -31,7 +31,7 @@ The chapter uses linear Diophantine equations (N1.8), the factoring and bounding
 
 Number Theory II solved $ax+by=n$ (N2.8, and N3.1 for the inverse that produces a first solution). Every solution comes from one solution by a single integer parameter. A count of the solutions that meet extra conditions is therefore a count of integers $t$. The work is to turn each condition into a condition on $t$.
 
-:::theorem lin | Linear families | each condition on a solution becomes an interval or a residue class of the parameter
+:::theorem lin | Linear families
 Let $a$ and $b$ be positive integers, $g=\gcd(a,b)$, $g\mid n$, and $(x_0,y_0)$ one integer solution of $ax+by=n$. Put $a'=\frac ag$ and $b'=\frac bg$.
 1. The integer solutions are $x=x_0+b't$, $y=y_0-a't$, one for each integer $t$.
 2. A bound on $x$ or on $y$ is an interval for $t$. The positive solutions are the integers $t$ with $\frac{1-x_0}{b'}\le t\le\frac{y_0-1}{a'}$.
@@ -50,8 +50,6 @@ Part 2 says that $y$ falls as $x$ rises: the step in $y$ is $-a'$. An exact coun
 
 {{item:c-lin}}
 
-{{item:p-amc26}}
-
 ### Residue conditions and empty intersections
 
 A residue condition on $x$ selects one class of $t$, and a residue condition on $y$ selects another. Whether both can hold together is a question about the modulus, not about the size of the interval.
@@ -66,8 +64,6 @@ A residue condition on $x$ selects one class of $t$, and a residue condition on 
 
 The same parametrization answers the reverse question: how large must $n$ be before the family has enough room? The residue class of $t$ is fixed by $n$ modulo the moduli involved, and the interval has length roughly $\frac n{ab}$. So the least feasible $n$ is found by testing the few $n$ just above a size estimate.
 
-{{item:p-first}}
-
 ### More than two variables
 
 With three variables, fix one of them and count the solutions of the two-variable equation that remains. The count is a sum of interval lengths, and the parity or residue of the fixed variable decides which interval applies.
@@ -75,6 +71,10 @@ With three variables, fix one of them and count the solutions of the two-variabl
 {{item:c-3var}}
 
 ### Practice
+
+{{item:p-amc26}}
+
+{{item:p-first}}
 
 {{item:p-hmmt15}}
 
@@ -87,7 +87,7 @@ N2.8 cleared the denominators in $\frac1x+\frac1y=\frac1n$ and found $(x-n)(y-n)
 $$\begin{gathered}mn(x+y)=m^2xy,\\(mx-n)(my-n)=n^2.\end{gathered}$$
 The product is the same $n^2$, but now each factor must also be $\equiv-n\pmod m$, since $mx-n\equiv-n$.
 
-:::theorem recip | Reciprocal pairs | solutions of $\frac1x+\frac1y=\frac mn$ match divisors $d\equiv-n\pmod m$ of $n^2$
+:::theorem recip | Reciprocal pairs
 Let $m$ and $n$ be coprime positive integers.
 1. Positive integers $x$ and $y$ satisfy $\frac1x+\frac1y=\frac mn$ exactly when $d=mx-n$ and $e=my-n$ are positive and $de=n^2$.
 2. So the ordered solutions match the divisors $d$ of $n^2$ with $d\equiv-n\pmod m$, by $x=\frac{d+n}m$ and $y=\frac{n^2/d+n}m$. The test on $d$ forces the same test on $\frac{n^2}d$.
@@ -110,13 +110,13 @@ The test is decided prime by prime, as the divisor counts of N3.4 were. A diviso
 
 {{item:c-m1}}
 
-{{item:p-five}}
-
 ### Other factorizations
 
 The same three questions come with every product equation. What is the product? Which sign and size conditions make each factor positive, or force it to be small? Which congruence must each factor satisfy? An identity produces the product: $a^3+b^3+c^3-3abc=(a+b+c)\left(a^2+b^2+c^2-ab-bc-ca\right)$, a difference of squares, or a quadratic form that splits over the integers.
 
 ### Practice
+
+{{item:p-five}}
 
 {{item:p-mbmt17}}
 
@@ -139,7 +139,7 @@ Try two lines through $(-1,0)$. The line of slope $\frac12$ meets the conic agai
 
 {{fig:conic}}
 
-:::theorem eis | Triangles with a $120^\circ$ angle | primitive ones from coprime $m>n$ with $m\not\equiv n\pmod3$
+:::theorem eis | Triangles with a $120^\circ$ angle
 1. The line through $(-1,0)$ with slope $t$ meets $X^2+XY+Y^2=1$ again at $X=\frac{1-t^2}{1+t+t^2}$, $Y=\frac{t(2+t)}{1+t+t^2}$. Every rational point other than $(-1,0)$ and $(-1,1)$ comes from exactly one rational $t$; the point $(-1,1)$ lies on the vertical line, which has no slope.
 2. Let $m>n>0$ be coprime. The numbers $m^2-n^2$, $2mn+n^2$ and $m^2+mn+n^2$ have greatest common divisor $3$ if $m\equiv n\pmod3$ and $1$ otherwise.
 3. The primitive solutions of $x^2+xy+y^2=z^2$ in positive integers, with $\{x,y\}$ unordered, are exactly $\{x,y\}=\left\{m^2-n^2,2mn+n^2\right\}$ and $z=m^2+mn+n^2$ for coprime $m>n>0$ with $m\not\equiv n\pmod3$, each triangle once. The perimeter is $(2m+n)(m+n)$.
@@ -174,9 +174,9 @@ The same steps work for $x^2+2y^2=z^2$, through the point $(-1,0)$ of $X^2+2Y^2=
     "N3.6.4": {
       body: String.raw`### The other root
 
-A symmetric quadratic equation in $x$ and $y$ is a quadratic in each variable. Fix $x$, and $y$ is a root of a quadratic with integer coefficients. Its other root, by Vieta's formulas (A2.6), is an integer expression in $x$ and $y$, and it is a second solution. The opening's rule $(x,y)\to(y,3y-x)$ is this move.
+A symmetric quadratic equation in $x$ and $y$ is a quadratic in each variable. Fix $x$, and $y$ is a root of a quadratic with integer coefficients. Its other root, by Vieta's formulas (A1.5.4), is an integer expression in $x$ and $y$, and it is a second solution. The opening's rule $(x,y)\to(y,3y-x)$ is this move.
 
-:::theorem jump | Vieta descent | the other root of the larger variable gives a smaller solution
+:::theorem jump | Vieta descent
 Let $k$ and $c$ be integers.
 1. If $(x,y)$ is an integer solution of $x^2-kxy+y^2+c=0$, so is $(x,kx-y)$, and $y(kx-y)=x^2+c$.
 2. If $x<y$ are positive integers with $x^2+y^2+1=kxy$, then $y'=kx-y$ satisfies $1\le y'\le x$. So $(y',x)$ is a positive solution whose larger entry is smaller than $y$.
@@ -195,8 +195,6 @@ Three facts made the descent work, and each must be checked again in a new equat
 
 {{item:e-hmmt17}}
 
-{{item:p-k2}}
-
 ### Three variables and fixed roots
 
 With three variables, each variable has its own move. In Markov's equation $x^2+y^2+z^2=3xyz$, replacing $z$ by the other root $z'=3xy-z$ keeps a solution. Descent replaces the largest entry, and the seeds are the solutions where that replacement does not make it smaller.
@@ -211,6 +209,8 @@ A finite solution set calls for two parts. The bound must be complete: it covers
 
 ### Practice
 
+{{item:p-k2}}
+
 {{item:p-hmmt09}}
 
 {{item:p-gimy}}`
@@ -220,7 +220,7 @@ A finite solution set calls for two parts. The bound must be complete: it covers
 
 N2.8 found the largest amount that two coprime coins cannot pay, $ab-a-b$. For more coins it suggested a method: in each remainder class modulo the smallest coin, find the first amount that can be paid. A search finds such a table quickly. The question here is how to prove the table correct, since a search shows only that each entry can be paid, not that nothing smaller in its class can.
 
-:::theorem apery | Least representatives | a table of least sums in each class modulo the smallest generator settles every gap
+:::theorem apery | Least representatives
 Let $g_1<g_2<\dots<g_k$ be positive integers with $\gcd$ equal to $1$, let $a=g_1$, and let $S$ be the set of sums of the $g_i$, with repetition, including $0$.
 1. For each residue $r$ modulo $a$ let $m_r$ be the least element of $S$ in the class of $r$. Then $n\in S$ exactly when $n\ge m_{n\bmod a}$. The largest integer not in $S$ is $\max_r m_r-a$, and the number of positive integers not in $S$ is $\sum_r\left\lfloor\frac{m_r}a\right\rfloor$.
 2. (A certificate.) Suppose $M_0=0,M_1,\dots,M_{a-1}$ satisfy $M_r\equiv r\pmod a$ and $M_r\in S$, and $M_r+g_i\ge M_{(r+g_i)\bmod a}$ for every $r$ and every $i$. Then $M_r=m_r$ for every $r$.
@@ -243,13 +243,13 @@ The certificate is a finite check: one inequality for each class and each genera
 
 {{item:e-common}}
 
-{{item:p-8}}
-
 ### Classes without a closed set of generators
 
 The idea of least representatives in each class works even when the set of usable numbers is not all sums of a few generators. In 1984 AIME 14 the usable numbers are the odd composites, and the classes are taken modulo $6$.
 
 ### Practice
+
+{{item:p-8}}
 
 {{item:p-aime84}}
 
@@ -272,21 +272,23 @@ The order step often needs a second modulus. A residue class of the exponent fix
 
 {{item:e-v2}}
 
-{{item:p-17}}
-
 {{item:c-plus}}
 
 ### Valuations and size together
 
 {{item:e-cmimc18}}
 
-{{item:p-umd10}}
-
-{{item:p-pumac25}}
-
 ### Choosing the filter
 
-Given an unfamiliar equation, list the available filters before using any of them: parity, residues modulo small primes and prime powers, a factorization, valuations, and size. Then ask which one cuts the search most. A filter that leaves infinitely many candidates is only a first step. The work is done when a complete bound leaves a finite list, and every member of the list has been checked.`
+Given an unfamiliar equation, list the available filters before using any of them: parity, residues modulo small primes and prime powers, a factorization, valuations, and size. Then ask which one cuts the search most. A filter that leaves infinitely many candidates is only a first step. The work is done when a complete bound leaves a finite list, and every member of the list has been checked.
+
+### Practice
+
+{{item:p-17}}
+
+{{item:p-umd10}}
+
+{{item:p-pumac25}}`
     }
   },
   close: {
@@ -832,7 +834,7 @@ The sum is $1+2+3+4=\boxed{10}$.`
     "c-plus": {
       kind: "checkpoint",
       answer: "1",
-      q: String.raw`Change the sign: find the largest positive integer $n$ such that $2^n$ divides $17^n+1$.`,
+      q: String.raw`Now a plus sign: find the largest positive integer $n$ such that $2^n$ divides $17^n+1$.`,
       solution: String.raw`$17^n\equiv1\pmod4$, so $17^n+1\equiv2\pmod4$ and $v_2\left(17^n+1\right)=1$ for every $n$. Only $n=\boxed{1}$ works.`
     },
     "e-cmimc18": {

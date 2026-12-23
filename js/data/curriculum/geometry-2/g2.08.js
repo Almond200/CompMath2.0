@@ -716,7 +716,7 @@ $$\begin{aligned}OI^2&=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^
       title: "Three distances fix the triangle",
       solution: String.raw`Distances from an interior point to the three sides of an equilateral triangle: their sum is the height, wherever the point is.
 
-__The height.__ By the {{ref:thm-viviani}}, the height is $1+2+4=7$ ({{ref:fig:hmmt19}}).
+__The height.__ By {{ref:thm-viviani}}, the height is $1+2+4=7$ ({{ref:fig:hmmt19}}).
 
 {{fig:hmmt19}}
 
@@ -733,7 +733,7 @@ Let $D'$, $E'$, $F'$ be the feet of the perpendiculars from $P$ to $BC$, $CA$, $
 $$\begin{gathered}BD'=BD+PD'\cot\theta,\\CE'=CE+PE'\cot\theta,\\AF'=AF+PF'\cot\theta,\end{gathered}$$
 the second and third in the same way, measuring from $E$ toward $A$ and from $F$ toward $B$, the sides of the angles $AEP$ and $BFP$.
 
-Add the three equations. The left side is $\frac32\cdot55$ by the {{ref:thm-feet}}, and $PD'+PE'+PF'$ is the height $\frac{55\sqrt3}2$ by the {{ref:thm-viviani}}:
+Add the three equations. The left side is $\frac32\cdot55$ by the {{ref:thm-feet}}, and $PD'+PE'+PF'$ is the height $\frac{55\sqrt3}2$ by {{ref:thm-viviani}}:
 $$\tfrac{165}2=(7+30+40)+\cot\theta\cdot\tfrac{55\sqrt3}2.$$
 So $\cot\theta=\frac{11/2}{55\sqrt3/2}=\frac1{5\sqrt3}$. It is positive, so $\theta$ is acute, as the figure suggests, and $\tan^2\theta=75$.
 
@@ -762,7 +762,7 @@ With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which
       kind: "practice",
       problem: String.raw`A point $P$ inside a triangle with sides $13$, $14$, $15$ is at distance $2$ from the side $13$ and at distance $4$ from the side $15$. How far is it from the side $14$?`,
       answer: "41/7", prompt: "Enter the distance.",
-      solution: String.raw`The area is $84$, so by the {{ref:thm-viviani}} $13\cdot2+14d+15\cdot4=168$, and $d=\frac{82}{14}=\frac{41}7$.`
+      solution: String.raw`The area is $84$, so by {{ref:thm-viviani}} $13\cdot2+14d+15\cdot4=168$, and $d=\frac{82}{14}=\frac{41}7$.`
     },
     "c-sym": {
       kind: "checkpoint",

@@ -328,4 +328,23 @@ assert (V["e-open"], V["e-hhh"], V["e-delete"], V["e-fixed"], V["e-mix"], V["e-b
         V["e-reroll"], V["e-three"], V["e-lab"], V["e-chords"], V["e-visits"], V["e-redblack"]) == \
        (1, 1, 13, 1, F(65, 8), 2, 42, F(8, 3), F(4, 5), F(23, 6), F(14, 3), 2, F(28, 3), 8, F(2, 3))
 
+# C3.10.7: all pairings of six points; the expected number of regions
+def pairings(pts):
+    if not pts: yield []; return
+    for i_ in range(1, len(pts)):
+        for rest in pairings(pts[1:i_] + pts[i_ + 1:]): yield [(pts[0], pts[i_])] + rest
+allp = list(pairings(list(range(6)))); assert len(allp) == 15
+crosses = lambda p_, q_: p_[0] < q_[0] < p_[1] < q_[1] or q_[0] < p_[0] < q_[1] < p_[1]
+V["p-nocross"] = F(sum(1 for P_ in allp if not any(crosses(a_, b_) for a_, b_ in combinations(P_, 2))), 15)
+V["p-fifty"] = next(c_ for c_ in range(1, 99) if 1 + c_ + F(comb(c_, 2), 3) > 50)
+# C3.10.8: the fundamental matrix on 1, 2, 3; the return time of the pointer by first-step equations
+h_ = sp.Rational(1, 2); Q_ = sp.Matrix([[0, h_, 0], [h_, 0, h_], [0, h_, 0]]); N_ = (sp.eye(3) - Q_).inv()
+V["p-visits"] = N_[0, 2]; assert list(N_[0, :]) == [sp.Rational(3, 2), 1, h_]
+A_ = sp.eye(9)
+for i_ in range(1, 10):
+    for d_, pr_ in ((1, sp.Rational(1, 3)), (2, sp.Rational(2, 3))):
+        j_ = (i_ + d_) % 10
+        if j_: A_[i_ - 1, j_ - 1] -= pr_
+T_ = A_.LUsolve(sp.ones(9, 1)); V["p-pointer"] = 1 + T_[0] / 3 + 2 * T_[1] / 3; assert V["p-pointer"] == 10
+
 finish("combinatorics-3/C3.10", V, LETTER)

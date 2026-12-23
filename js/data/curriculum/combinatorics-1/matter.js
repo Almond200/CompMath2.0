@@ -40,12 +40,30 @@ Every section has worked Examples and Practice Problems, and every chapter ends 
 
 You need arithmetic and a little algebra, listed under {{go:front/prerequisites|Prerequisites}} with a short self-check. The next volume, Combinatorics & Probability II, starts where this one ends.` },
 
-    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### The parts of a chapter
+    { slug: "how-to-use", title: "How to Use This Book", body: String.raw`### Who this book is for
+
+The levels below are ratings on the scale that this app uses for its problems and, in Arena, for you. Read them against your rating in combinatorics and probability, not your overall one: most students are stronger in one subject than in another.
+
+| Your rating | What to expect |
+|---|---|
+| Below 500 | __Too early.__ Most Practice Problems would be out of reach. Read Chapter A1.1 of Algebra I first, and start here as soon as fractions are no trouble. |
+| 500 to 800 | __A stretch.__ You can list outcomes, but multiplying and dividing counts is new. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 800 to 1400 | __The best fit.__ You solve the easier counting problems of an AMC 8 or AMC 10 and miscount the others. Read everything, and work most of the problems. |
+| 1400 to 1700 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 1700 | __Probably too easy.__ You move between cases, complements and combinations without help. Go to Combinatorics & Probability II. |
+
+Half of the contest problems in this book are rated between 900 and 1600; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+
+__Finding your rating.__ Arena's placement gives you a first rating in each subject, and every Arena round after it makes the rating more exact. Without a rating, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
+
+__When the book does not match.__ The bands are advice, not a rule. A lower rating matters less if you know what the Prerequisites page lists, and a high one does not mean that you know every method here. The levels also differ between subjects, so the same volume of another subject may ask for more or less. A good companion to read beside this one is Algebra I.
+
+### The parts of a chapter
 
 Every chapter has the same parts, each on its own page.
 
 - __Introduction.__ A first question, the chapter's idea, and a list headed "What you need" that names what the chapter uses.
-- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered Theorems with their proofs, worked Examples, a Checkpoint, and Practice Problems.
+- __Sections.__ Each teaches one idea: an explanation that starts from a question or a small case, the numbered Theorems with their proofs, worked Examples, a Checkpoint, and Practice Problems. Just above the Practice Problems, "About this lesson" lists the topics, cards and results of the section, what to know before it, its numbers, and the sections that build on it.
 - __Summary and next steps.__ The chapter's results in one place, the signals that call for them, the usual mistakes, and where the ideas are used next.
 - __Review Problems and Challenge Problems.__ Two problem sets that close the chapter.
 
@@ -110,7 +128,7 @@ Read the chapters in order the first time. If you know some of the material alre
 
 - Calculating with letters and multiplying out sums (A1.1). This matters most in Chapter C1.4.
 - Linear equations (A1.2), and simple inequalities.
-- The sum $1+2+\dots+n$ (A1.3).
+- The sum $1+2+\dots+n$ (A1.9).
 - Rules for powers (A1.4).
 - The sum of an infinite geometric series (A1.9), in the last section of Chapter C1.7 and in two problems of Chapter C1.5.
 

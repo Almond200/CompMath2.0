@@ -18,7 +18,7 @@ We never needed the large numbers. Only their remainders on division by $7$ matt
 
 ### What you need
 
-- Division with remainder, also for negative numbers (N1.1.4, N1.6.1), and parity (N1.1.2).
+- Division with remainder, also for negative numbers (N1.1.1, N1.6.1), and parity (N1.1.2).
 - The gcd, the Bézout identity and Euclid's lemma (N1.3.3), and the lcm (N1.3.1).
 - Factorials and their prime factors (N1.4.3).
 - Systems of two linear equations (A1.2.3).`

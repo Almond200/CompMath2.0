@@ -47,6 +47,15 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   // sections
   const want = ch.sections.map(s => s.id), have = Object.keys(data.sections || {});
   if (want.join() !== have.join()) err(`sections ${have.join(",")} do not match the specification ${want.join(",")}`);
+  // Every section teaches first and ends with one Practice heading over its Practice Problems (owner, 2026-12-23):
+  // js/textbooks.js puts "About this lesson" at that heading.
+  for (const id of have) {
+    const parts = String(data.sections[id].body || "").split(/^### Practice[ \t]*$/m), kinds = t => [...t.matchAll(/\{\{item:([\w-]+)\}\}/g)].map(m => ((data.items || {})[m[1]] || {}).kind);
+    if (parts.length !== 2) { err(`${id}: ${parts.length - 1} "### Practice" headings, not one`); continue; }
+    if (kinds(parts[0]).includes("practice")) err(`${id}: a Practice Problem stands before the Practice heading`);
+    if (!kinds(parts[1]).includes("practice")) err(`${id}: no Practice Problem under the Practice heading`);
+    if (/^#{2,4} /m.test(parts[1])) err(`${id}: another heading follows Practice`);
+  }
   // texts and item uses
   const texts = [["opening", data.opening && data.opening.body], ...have.map(s => [s, data.sections[s].body]), ["close", data.close && data.close.body]];
   for (const [id, it] of Object.entries(data.items || {})) for (const f of ["q", "problem", "solution"]) if (it[f]) texts.push([id + "." + f, it[f]]);

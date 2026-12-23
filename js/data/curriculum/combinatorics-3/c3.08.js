@@ -24,7 +24,7 @@ A group of players with too few slots between them blocks a schedule even when e
 
 A walk that starts and ends at a vertex $v$ may pass through $v$ in the middle. Split it at its first return.
 
-:::theorem firstret | Splitting at the first return | all returns are sequences of first returns
+:::theorem firstret | Splitting at the first return
 Let $r_n$ be the number of walks of length $n$ from $v$ to $v$ (with $r_0=1$), and $f_n$ the number of those that do not visit $v$ between their ends (with $f_0=0$). Then $r_n=\sum_{k=1}^nf_kr_{n-k}$ for $n\ge1$, that is,
 $$R(x)=\frac1{1-F(x)},\qquad F(x)=1-\frac1{R(x)}.$$
 :::
@@ -48,13 +48,13 @@ When $A$ is the adjacency matrix, $r_n=(A^n)_{vv}$, so the matrix power gives $R
 
 Let a bipartite graph have applicants $A$ on one side and slots $B$ on the other. A __matching__ pairs some applicants with distinct eligible slots. For a set $S\subseteq A$, let $N(S)$ be the set of slots eligible for at least one member of $S$.
 
-:::theorem hall | Hall's theorem | every applicant can be placed exactly when no group is short of slots
+:::theorem hall | Hall's theorem
 There is a matching that places every applicant if and only if $|N(S)|\ge|S|$ for every $S\subseteq A$.
 :::
 
 __Proof.__ If every applicant is placed, the members of $S$ occupy $|S|$ distinct slots of $N(S)$. Conversely, suppose the condition holds and take a matching $M$ of largest size; suppose an applicant $a$ is unplaced. Call a path from $a$ __alternating__ if its edges alternate between edges outside $M$ and edges of $M$. Let $S$ and $T$ be the applicants and slots reachable from $a$ by alternating paths. Every slot in $T$ is taken: otherwise the alternating path to it, with its edges switched in and out of $M$, would place one more applicant. Its partner is reachable one step further, so it lies in $S$. Conversely every applicant of $S$ other than $a$ was reached through its own slot, which is in $T$. So $M$ pairs $T$ with $S\setminus\{a\}$, and $|T|=|S|-1$. But every slot eligible for a member of $S$ is reachable, so $N(S)=T$ and $|N(S)|<|S|$, contradicting the condition. $\square$
 
-:::corollary deficiency | The deficiency | the largest matching leaves out exactly the worst shortfall
+:::corollary deficiency | The deficiency
 The largest matching places $|A|-d$ applicants, where $d=\max_S\bigl(|S|-|N(S)|\bigr)$ over all $S\subseteq A$, including $S=\varnothing$.
 :::
 
@@ -77,13 +77,13 @@ The witness $S$ is part of the answer: it shows that nothing better is possible.
 
 __Cayley's formula__ says that there are $n^{n-2}$ trees on the labeled vertices $1,\dots,n$. A code proves it and counts trees by their degrees.
 
-:::theorem pruefer | The Prüfer code | trees on n labels correspond to sequences of length n-2, each vertex appearing one fewer time than its degree
+:::theorem pruefer | The Prüfer code
 To code a tree on $\{1,\dots,n\}$ ($n\ge2$), repeatedly delete the leaf with the least label and record its neighbor, until two vertices remain. This gives a bijection from the trees to the sequences of length $n-2$ with entries in $\{1,\dots,n\}$, in which each vertex $v$ appears exactly $\deg v-1$ times.
 :::
 
 __Proof.__ A vertex is recorded once each time one of its neighbors is deleted while it remains; it is deleted itself only when it has become a leaf, or it is one of the last two, so it is recorded $\deg v-1$ times. In particular the leaves of the tree are the labels absent from the sequence. To decode, rebuild the deletions in order: the first deleted leaf is the least label absent from the whole sequence, joined to the first entry; remove that leaf from the labels and the first entry from the sequence, and repeat, each time taking the least remaining label that does not appear in the rest of the sequence. At the end join the two labels that remain. Each step is forced, so every sequence comes from exactly one tree, and the decoded graph has $n-1$ edges and no cycle. $\square$
 
-:::corollary degrees | Trees with given degrees | a multinomial coefficient
+:::corollary degrees | Trees with given degrees
 The number of trees on $\{1,\dots,n\}$ with $\deg v=d_v$ for each $v$, where $\sum_v(d_v-1)=n-2$, is $\dfrac{(n-2)!}{\prod_v(d_v-1)!}$. In particular there are $n^{n-2}$ trees in all.
 :::
 
@@ -108,7 +108,7 @@ The code describes vertices, not edges. For a condition on an edge, symmetry wor
 
 Let $P(G,k)$, the __chromatic polynomial__ of $G$, be the number of ways to color the vertices of $G$ with $k$ colors so that adjacent vertices differ. It is a polynomial in $k$: by {{ref:delcon}} and induction on the number of edges, since a graph with no edges has $P=k^n$. For an edge $e=uv$, $G-e$ deletes it and $G/e$ merges $u$ and $v$ into one vertex adjacent to all their neighbors.
 
-:::theorem delcon | Deletion and contraction | split the colorings of G - e by whether u and v agree
+:::theorem delcon | Deletion and contraction
 $P(G,k)=P(G-e,k)-P(G/e,k)$. A loop makes $P=0$, and a repeated edge can be replaced by a single one. For the cycle of length $n\ge2$, $P(C_n,k)=(k-1)^n+(-1)^n(k-1)$.
 :::
 
@@ -124,7 +124,7 @@ Counting edges answers a different question. A planar graph with $V\ge3$ vertice
 
 Now color edges instead. In any red and blue coloring of the edges of a complete graph, a __monochromatic triangle__ has all three edges one color.
 
-:::theorem ramsey | Six people | every coloring of K6 has a monochromatic triangle; K5 need not
+:::theorem ramsey | Six people
 Every red and blue coloring of the edges of $K_6$ has a monochromatic triangle, and some coloring of $K_5$ has none. So $R(3,3)=6$.
 :::
 
@@ -134,7 +134,7 @@ __Proof.__ In $K_6$, a vertex $v$ has $5$ edges, so by pigeonhole three of them,
 
 {{item:e-k5}}
 
-:::theorem mantel | Mantel's theorem | a triangle-free graph on n vertices has at most n^2/4 edges
+:::theorem mantel | Mantel's theorem
 A graph on $n$ vertices with no triangle has at most $\left\lfloor\frac{n^2}4\right\rfloor$ edges, and the complete bipartite graph with parts of sizes $\lfloor\frac n2\rfloor$ and $\lceil\frac n2\rceil$ attains it.
 :::
 
@@ -157,7 +157,7 @@ For even $n$ nothing else attains the bound. Equality forces every inequality ab
 
 Label the vertices of a graph with $1,\dots,n$ and let $M$ be the sum of $|a-b|$ over the edges. For $1\le k\le n-1$, let $S_k$ be the set of vertices with the $k$ largest labels and $c_k$ the number of edges between $S_k$ and the rest: a __cut__.
 
-:::theorem threshold | Differences as thresholds | each edge is counted once for every threshold it crosses
+:::theorem threshold | Differences as thresholds
 $M=c_1+c_2+\cdots+c_{n-1}$.
 :::
 
@@ -186,7 +186,7 @@ So any upper bound on the cuts bounds $M$: $c_k$ is at most the number of edges,
 
 In a __round robin__ every two of $n$ players play once and there are no ties. The __score__ of a player is the number of games won. Which lists of scores can occur?
 
-:::theorem landau | Landau's theorem | the k weakest players won at least the games among themselves
+:::theorem landau | Landau's theorem
 A list $s_1\le s_2\le\cdots\le s_n$ of nonnegative integers is the score list of a round robin if and only if
 $$\begin{aligned}s_1+\cdots+s_k&\ge\binom k2\quad(1\le k\le n),\\s_1+\cdots+s_n&=\binom n2.\end{aligned}$$
 :::
@@ -199,7 +199,13 @@ __Proof.__ The conditions are necessary: the $k$ weakest players won at least th
 
 The winner slots model a round robin, where every pair plays once. In a knockout bracket, who plays whom depends on earlier results, and the slot model answers the wrong question; there the structure of the rounds must be followed.
 
-{{item:c-bracket}}`
+{{item:c-bracket}}
+
+### Practice
+
+{{item:p-top4}}
+
+{{item:p-tie}}`
     }
   },
   close: {
@@ -505,6 +511,24 @@ __Five players.__ By {{ref:landau}}, the list $s_1\le\cdots\le s_5$ adds up to $
 - $s_1=2$: all five are at least $2$ and add up to $10$: only $(2,2,2,2,2)$.
 
 There are $4+4+1=\boxed9$ lists.`
+    },
+    "p-top4": {
+      kind: "practice",
+      title: "An unbeaten player",
+      answer: "4",
+      problem: String.raw`In a round robin of $5$ players, one player wins every game. How many score lists (sorted) are possible?`,
+      solution: String.raw`The unbeaten player has score $4$. Remove this player: each of the others loses one game that did not count in their score, so the four remaining scores are the score list of a round robin of $4$ players, and every such list can be completed by an unbeaten fifth player. By {{ref:e-scores5}} there are $\boxed4$ of them: $(0,1,2,3)$, $(0,2,2,2)$, $(1,1,1,3)$ and $(1,1,2,2)$.`
+    },
+    "p-tie": {
+      kind: "practice",
+      title: "Four tied leaders",
+      answer: "4,5",
+      problem: String.raw`Eight players play a round robin. Exactly four of them tie for the highest score $x$. Find all possible values of $x$.`,
+      solution: String.raw`The scores add up to $\binom82=28$, so the other four add up to $28-4x$, and each of them is at most $x-1$.
+
+__Bounds.__ From $28-4x\le4(x-1)$ we get $x\ge4$. The four weakest players won at least the $\binom42=6$ games among themselves, so $28-4x\ge6$ and $x\le5$.
+
+__Both occur.__ For $x=4$ take $(3,3,3,3,4,4,4,4)$, with partial sums $3,6,9,12,16,20,24,28$. For $x=5$ take $(2,2,2,2,5,5,5,5)$, with partial sums $2,4,6,8,13,18,23,28$. In both lists the partial sums are at least $0,1,3,6,10,15,21,28$, so by {{ref:landau}} each is a score list. The values are $\boxed{4,5}$.`
     },
     "c-landau": {
       kind: "checkpoint",

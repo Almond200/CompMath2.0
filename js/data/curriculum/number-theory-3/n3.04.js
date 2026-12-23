@@ -28,7 +28,7 @@ The chapter uses N2.4 throughout, the residues of powers (N2.2) and the bounding
 
 A divisor sum $F(n)=\sum_{d\mid n}f(d)$ is a product over the primes of $n$ when $f$ is multiplicative. The reason is the product formula below. Read backwards, it recovers $f$ from $F$ one prime power at a time.
 
-:::theorem prodform | The product formula and its inverse | expand the product; difference at prime powers
+:::theorem prodform | The product formula and its inverse
 Let $f$ be multiplicative and $n=\prod_{i=1}^rp_i^{e_i}$. Then
 $$\sum_{d\mid n}f(d)=\prod_{i=1}^r\Big(1+f(p_i)+\dots+f\big(p_i^{e_i}\big)\Big).$$
 Conversely, if $F(n)=\sum_{d\mid n}f(d)$ for all $n$, with $f$ and $F$ multiplicative, then $f(1)=1$ and
@@ -85,7 +85,7 @@ The 2026 AIME I problem 8 (Number Theory II, N2.11) is the same count: the prime
 
 Add up $\tau(1)+\tau(2)+\dots+\tau(N)$. Each term counts divisors, so the sum counts the pairs $(d,n)$ with $d\mid n\le N$. Count the same pairs by $d$ first: $d$ divides $\lfloor N/d\rfloor$ of the numbers up to $N$. So the sum is $\sum_{d\le N}\lfloor N/d\rfloor$. The same exchange works with a weight on each divisor.
 
-:::theorem swap | Reversing a summatory divisor sum | sum over divisors, then over multiples
+:::theorem swap | Reversing a summatory divisor sum
 For any function $g$ and $N\ge1$,
 $$\sum_{n=1}^N\sum_{d\mid n}g(d)=\sum_{d=1}^Ng(d)\left\lfloor\frac Nd\right\rfloor.$$
 :::
@@ -102,7 +102,7 @@ The theorem is used in both directions. Read left to right, it turns a sum of $\
 
 The pairs $(d,n)$ with $d\mid n\le N$ are the lattice points $(a,b)=(d,n/d)$ with $ab\le N$, under the hyperbola $ab=N$ ({{ref:fig:hyper}}). Counting them by columns gives $\sum_a\lfloor N/a\rfloor$, which has $N$ terms. Most of the columns are short. Count the tall part by columns and the long part by rows.
 
-:::theorem hyper | The hyperbola split | two strips minus the overlap square
+:::theorem hyper | The hyperbola split
 Let $s=\left\lfloor\sqrt N\right\rfloor$. Then
 $$\sum_{n=1}^N\tau(n)=2\sum_{a=1}^s\left\lfloor\frac Na\right\rfloor-s^2.$$
 More generally, for functions $f$ and $g$ with $F(x)=\sum_{a\le x}f(a)$ and $G(x)=\sum_{b\le x}g(b)$,
@@ -148,7 +148,7 @@ Multiplying $d$ by $n/d$ over all $\tau(n)$ divisors $d$ gives $n^{\tau(n)}$, an
 
 How many ordered pairs $(a,b)$ with $1\le a,b\le M$ are coprime? Call the number $C(M)$. For one fixed number $n$ the count of $k\le n$ prime to $n$ is $\varphi(n)$, found by inclusion–exclusion over the primes of $n$. Here there is no fixed $n$: the two coordinates range independently, and every prime up to $M$ can be a common factor. A table of prime factors cannot be multiplied either: $a$ and $b$ are not divisors of one fixed number, so their exponents at different primes are not chosen independently (with $a\le M$, a large power of $2$ in $a$ leaves room only for small powers of $3$). Sort all $M^2$ pairs by their gcd instead.
 
-:::theorem gcdclass | Exact gcd classes | every pair is its gcd times a coprime pair
+:::theorem gcdclass | Exact gcd classes
 For $M\ge1$, the pairs in $[1,M]^2$ with gcd exactly $g$ are the pairs $(ga',gb')$ with $(a',b')$ coprime in $\left[1,\lfloor M/g\rfloor\right]^2$. Hence
 $$M^2=\sum_{g=1}^MC\left(\left\lfloor\frac Mg\right\rfloor\right),$$
 $$C(M)=M^2-\sum_{g=2}^MC\left(\left\lfloor\frac Mg\right\rfloor\right).$$
@@ -195,7 +195,7 @@ The recurrence of {{ref:gcdclass}} can be solved once and for all. Look for the 
 $$\sum_{d\mid n}\mu(d)=[n=1],$$
 where $[n=1]$ is $1$ for $n=1$ and $0$ otherwise. The right side is multiplicative, so by {{ref:prodform}} the multiplicative solution has $\mu\left(p^e\right)=[p^e=1]-[p^{e-1}=1]$: that is $\mu(p)=-1$ and $\mu\left(p^e\right)=0$ for $e\ge2$. So $\mu(n)=(-1)^r$ when $n$ is a product of $r$ distinct primes, and $\mu(n)=0$ when a square greater than $1$ divides $n$. The divisor sum also determines $\mu$ completely, one $n$ at a time, since $\mu(n)=[n=1]-\sum_{d\mid n,\,d<n}\mu(d)$. So this is the only solution, multiplicative or not. The inclusion–exclusion sign $(-1)^{\omega(d)}$ over squarefree $d$ in the previous section is $\mu(d)$.
 
-:::theorem mobius | Möbius inversion | exchange the order of a double divisor sum
+:::theorem mobius | Möbius inversion
 For any functions $f$ and $F$ on the positive integers,
 $$\begin{gathered}F(n)=\sum_{d\mid n}f(d)\ \text{for all }n\\\iff f(n)=\sum_{d\mid n}\mu\!\left(\frac nd\right)F(d)\ \text{for all }n.\end{gathered}$$
 :::
@@ -222,7 +222,7 @@ This solves the recurrence of {{ref:gcdclass}} in closed form. The same indicato
 
 Some problems define $f$ by a divisor sum of $f$ with itself, $\sum_{d\mid n}f(d)f(n/d)=G(n)$. Such an equation determines $f(n)$ from the values at smaller divisors, once $f(1)$ is chosen: the terms $d=1$ and $d=n$ give $2f(1)f(n)$ and the others are known.
 
-:::theorem root | The square root of the constant $1$ | Vandermonde's identity at $-\frac12$
+:::theorem root | The square root of the constant $1$
 There is exactly one function $h$ with $h(1)=1$ and $\sum_{d\mid n}h(d)h(n/d)=1$ for every $n$. It is multiplicative, with
 $$h\left(p^e\right)=\binom{2e}e\Big/4^e.$$
 :::
@@ -247,7 +247,7 @@ Vandermonde's identity (C2.3.3), $\sum_i\binom si\binom t{e-i}=\binom{s+t}e$, ho
 
 To find the least $n$ with $\tau(n)=k$, two moves improve any candidate without changing $\tau$.
 
-:::theorem least | The least integer with $\tau(n)=k$ | primes in order, exponents weakly decreasing
+:::theorem least | The least integer with $\tau(n)=k$
 Let $n=p_1^{e_1}\cdots p_r^{e_r}$ be the least integer with $\tau(n)=k$, with $e_i\ge1$ and $p_1<\dots<p_r$. Then $p_1,\dots,p_r$ are the first $r$ primes, and $e_1\ge e_2\ge\dots\ge e_r$. So $n=2^{e_1}3^{e_2}5^{e_3}\cdots$, where $(e_1+1)(e_2+1)\cdots=k$ is a factorization of $k$ into factors at least $2$, written in decreasing order.
 :::
 

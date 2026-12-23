@@ -392,22 +392,6 @@ The repair is to combine the two rules. Split the outcomes into cases in which t
 
 Both rules count the same tree. The multiplication principle is the shortcut when all branches at a level have the same size. The addition principle splits the tree into parts. A useful habit is to say in words what each factor or each term counts. "Or" between disjoint cases usually means adding. "And then" between steps usually means multiplying. But the words alone do not decide it: the structure of the choices does.
 
-### Practice
-
-{{item:f-16m5}}
-
-{{item:f-25mm5}}
-
-{{item:f-15m4}}
-
-{{item:f-14bm15}}
-
-{{item:f-15col}}
-
-{{item:f-24cal5}}
-
-{{item:f-11a13}}
-
 ### Pairs and pigeonholes
 
 Choose some numbers from $1$ to $10$. How many must we choose to be sure that two of them add up to $11$?
@@ -431,6 +415,20 @@ A question that asks how many objects "guarantee" something has two parts. First
 {{item:ex-19a4}}
 
 ### Practice
+
+{{item:f-16m5}}
+
+{{item:f-25mm5}}
+
+{{item:f-15m4}}
+
+{{item:f-14bm15}}
+
+{{item:f-15col}}
+
+{{item:f-24cal5}}
+
+{{item:f-11a13}}
 
 {{item:f-25bm4}}
 

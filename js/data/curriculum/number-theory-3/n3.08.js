@@ -32,7 +32,7 @@ The chapter uses numerals as polynomials in the base, digit-sum tests and decima
 
 Write numbers in base $b$ with digits indexed from the units: column $0$ is the units, column $j$ has place value $b^j$. When numbers are added, each column passes a carry to the next.
 
-:::theorem column | Column equations and carry bounds | each column balances, and every carry is less than the number of summands
+:::theorem column | Column equations and carry bounds
 Let $k\ge2$ numbers be added in base $b$. Let $\sigma_j$ be the sum of their digits in column $j$, let $z_j$ be the digit of the total in column $j$, and let $c_j$ be the carry into column $j$, with $c_0=0$.
 1. $\sigma_j+c_j=z_j+b\,c_{j+1}$ for every $j$, with $0\le z_j\le b-1$.
 2. $0\le c_j\le k-1$ for every $j$.
@@ -73,7 +73,7 @@ The grid problem needed the backward reading of part 3 twice: the row sum fixed 
 
 Let $N$ have $n$ digits $d_{n-1}\dots d_1d_0$, with $d_{n-1}\ge1$, and let $R$ be its reversal $d_0d_1\dots d_{n-1}$ (its leading digit $d_0$ may be $0$). In the sum $N+R$, column $j$ holds $d_j$ and $d_{n-1-j}$, so columns $j$ and $n-1-j$ hold the same pair of digits.
 
-:::theorem reverse | Adding a numeral to its reversal | paired columns, the seam and the central column
+:::theorem reverse | Adding a numeral to its reversal
 Let $s_j=d_j+d_{n-1-j}$, so $s_j=s_{n-1-j}$. Let $t_j$ be the digits of a target $T$, and $c_j$ the carries of $N+R$, with $c_0=0$. Then $N+R=T$ exactly when, for every $j<n$,
 $$s_j+c_j=t_j+10c_{j+1},$$
 and $T$ has $c_n$ as its digit in column $n$ (with no digit above it).
@@ -99,9 +99,9 @@ The same pairing works for $N-R$. Grouping place values, a four-digit $N$ gives
 $$N-R=999(d_3-d_0)+90(d_2-d_1).$$
 Each difference of a pair is between $-9$ and $9$, and the size of the result bounds them at once.
 
-{{item:p-arml10}}
-
 ### Practice
+
+{{item:p-arml10}}
 
 {{item:p-rev4}}
 
@@ -116,7 +116,7 @@ N2.10.3 proved that adding two numbers lowers the digit sum by $b-1$ for each ca
 $$A(x)=x_0-x_1+x_2-x_3+\cdots$$
 for its alternating digit sum read from the units digit, so that $A(x)\equiv x\pmod{11}$.
 
-:::theorem carrysum | Carries in the digit sum | the loss in the digit sum counts carries, and the alternating sum sees their positions
+:::theorem carrysum | Carries in the digit sum
 Let $x^{(1)},\dots,x^{(k)}$ be added in base $10$ with carries $c_1,c_2,\dots$ (carry $c_{j+1}$ leaves column $j$), and let $z$ be the total.
 1. $S\left(x^{(1)}\right)+\dots+S\left(x^{(k)}\right)-S(z)=9\left(c_1+c_2+\cdots\right)$.
 2. $A\left(x^{(1)}\right)+\dots+A\left(x^{(k)}\right)-A(z)=11\left(c_1-c_2+c_3-\cdots\right)$.
@@ -162,7 +162,7 @@ Part 3 describes how digit sums move along consecutive integers: up by one, exce
 
 N2.10.4 showed that the repeating block of $\frac1n$ is $\frac{10^k-1}n$ and that rotating a repeating block multiplies the fraction by a power of $10$. Here the block itself is the object. A __word__ of length $k$ in base $b$ is a string of $k$ digits, leading zeros allowed. Its value $W$ satisfies $0\le W\le b^k-1$. Moving the first digit to the end is the __rotation__ of the word.
 
-:::theorem rotate | Rotation is multiplication modulo $b^k-1$ | orbits, least periods and primitive words
+:::theorem rotate | Rotation is multiplication modulo $b^k-1$
 Let $W$ be the value of a word of length $k$ in base $b$, and $M=b^k-1$.
 1. The rotation has value $bW-M\cdot d$, where $d$ is the first digit. So it is $\equiv bW\pmod M$, and for $0<W<M$ it is the remainder of $bW$ on division by $M$.
 2. The words $0\dots0$ (value $0$) and $(b-1)\dots(b-1)$ (value $M$) are fixed by rotation. For any other word, the least $r\ge1$ with $r$ rotations returning the word is the order of $b$ modulo $\frac M{\gcd(W,M)}$, and $r\mid k$.
@@ -198,9 +198,9 @@ Part 2 removes the common factor before taking the order. A word that looks long
 
 A number whose last digit moves to the front is rotated the other way. If $N$ has $k$ digits and last digit $d$, moving it to the front gives $\frac{N-d}{10}+d\cdot10^{k-1}$. A condition such as "the moved number is $4N$" becomes a congruence for the length $k$.
 
-{{item:p-front}}
-
 ### Practice
+
+{{item:p-front}}
 
 {{item:p-rot17}}
 
@@ -211,7 +211,7 @@ A number whose last digit moves to the front is rotated the other way. If $N$ ha
 
 To count numerals with a divisibility condition, read the digits from the left and keep the remainder of the part read so far. Appending a digit $d$ to a prefix of value $P$ gives $bP+d$, so the new remainder depends only on the old remainder and $d$.
 
-:::theorem states | Counting by states | merge prefixes that agree on everything the rest can see
+:::theorem states | Counting by states
 Let $m\ge2$, and count numerals of a fixed length in base $b$ subject to conditions on the digits and on the remainder modulo $m$.
 1. If two prefixes of the same length have the same remainder modulo $m$, and the same value of any other quantity the remaining conditions depend on (the digits already used, a digit sum), then they have the same number of completions. So the count is a sum over states of (number of prefixes in the state) $\times$ (number of completions from it).
 2. When digits are chosen in outer pairs, as in a palindrome or a numeral tied to its reversal, the pair $\left(d_{n-1-j},d_j\right)$ contributes $d_{n-1-j}b^{n-1-j}+d_jb^j$, so its effect on the remainder uses both place weights.
@@ -253,7 +253,7 @@ When the question asks for the least numeral with a property, the states are exp
 
 A numeral with digits $d_k\dots d_0$ names a number in every base larger than its digits, namely $P(b)$ for the polynomial $P(x)=d_kx^k+\dots+d_1x+d_0$. When the base is unknown, the numeral is an equation in $b$.
 
-:::theorem base | Numerals in an unknown base | validity, monotonicity, size and remainders
+:::theorem base | Numerals in an unknown base
 Let $P(x)=d_kx^k+\dots+d_0$ with integer digits $d_i\ge0$, $d_k\ge1$ and $k\ge1$.
 1. The numeral is valid in base $b$ exactly when $b$ is larger than every digit. On valid bases $P(b)$ is strictly increasing, so $P(b)=N$ has at most one solution.
 2. In a valid base, $b^k\le P(b)<b^{k+1}$.
@@ -281,11 +281,11 @@ Part 1 often settles a problem by itself: a numeral read in a smaller base names
 
 A two-digit palindrome $dd$ in base $b$ is $d(b+1)$. A three-digit palindrome $ded$ is $d\left(b^2+1\right)+eb$. So a number that is a palindrome in two bases solves a small system, and part 2 says which lengths are possible.
 
+### Practice
+
 {{item:p-arml14}}
 
 {{item:p-aime23}}
-
-### Practice
 
 {{item:p-ahsme67}}
 

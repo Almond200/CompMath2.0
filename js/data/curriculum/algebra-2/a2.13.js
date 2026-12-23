@@ -196,7 +196,7 @@ __A cube root as a root.__ To evaluate $\sqrt[3]{A+\sqrt B}+\sqrt[3]{A-\sqrt B}$
     "A2.13.5": {
       body: String.raw`The factor theorem says $x-a$ divides $P(x)-P(a)$. With integer coefficients, that divisibility survives when $x$ is an integer, and it gives a test that every integer root must pass.
 
-:::theorem thm-diff | Differences of values | a - b divides P(a) - P(b)
+:::theorem thm-diff | Differences of values | differences of values
 1. For every polynomial $P$ and number $a$, $P(x)-P(a)=(x-a)Q(x)$ for a polynomial $Q$.
 2. If $P$ has integer coefficients, then $Q$ does too, and $a-b\mid P(a)-P(b)$ for all integers $a\ne b$.
 :::

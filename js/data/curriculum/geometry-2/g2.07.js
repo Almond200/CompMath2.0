@@ -41,7 +41,13 @@ So before computing anything, a solver asks two questions: do the data determine
 
 Data can also fail by being redundant: two pieces of information that look independent but are tied by a relation.
 
-{{item:ex-ahsme67}}`
+{{item:ex-ahsme67}}
+
+### Practice
+
+{{item:p-sss}}
+
+{{item:p-ssa}}`
     },
     "G2.7.2": {
       body: String.raw`The area of a triangle is half a base times a height. When the height is not given, it is a side times the sine of an angle.
@@ -423,6 +429,22 @@ Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here
       q: String.raw`A triangle has sides $7$ and $10$, and the angle between them is $150^\circ$. What is its area?`,
       answer: "35/2",
       solution: String.raw`Extend the side of length $10$ beyond the vertex of the $150^\circ$ angle. The side of length $7$ makes an angle of $180^\circ-150^\circ=30^\circ$ with that extension, so the perpendicular from its far end to the line is $7\sin30^\circ=\frac72$, a $30^\circ$–$60^\circ$–$90^\circ$ triangle. The area is $\frac12\cdot10\cdot\frac72=\frac{35}2$.`
+    },
+    "p-sss": {
+      kind: "practice",
+      problem: String.raw`Two sides of a triangle are $7$ and $10$, and the third side is an integer. How many triangles, no two congruent, fit these data?`,
+      answer: "13",
+      prompt: "Enter the number.",
+      solution: String.raw`Three sides describe a triangle exactly when each is less than the sum of the other two, and then they determine it. So the third side $c$ must satisfy $10-7<c<10+7$, that is, $4\le c\le16$. That is $13$ values, and each gives one triangle.`
+    },
+    "p-ssa": {
+      kind: "practice",
+      problem: String.raw`In triangle $ABC$, $\angle A=30^\circ$ and $AC=10$. For how many integers $a$ are there two triangles, not congruent to each other, with $BC=a$?`,
+      answer: "4",
+      prompt: "Enter the number.",
+      solution: String.raw`Draw $AC=10$ and the ray from $A$ at $30^\circ$ to it. The vertex $B$ is a point of the ray at distance $a$ from $C$, so the triangles are the points where the circle with center $C$ and radius $a$ meets the ray.
+
+The distance from $C$ to the line of the ray is the leg opposite $30^\circ$ in a right triangle with hypotenuse $10$, which is $5$. For $a<5$ there is no point, and for $a=5$ there is one. For $a>5$ the circle meets the line twice, on both sides of the foot of the perpendicular. Both points are on the ray, apart from $A$ itself, exactly when $A$ is outside the circle, that is, when $a<10$. So there are two triangles for $5<a<10$: $a=6,7,8,9$, which is $4$ values.`
     },
     "c-data": {
       kind: "checkpoint",

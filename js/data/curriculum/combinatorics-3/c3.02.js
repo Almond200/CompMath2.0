@@ -28,7 +28,7 @@ Let $A_1,\dots,A_n$ be events (subsets) of a finite set $X$. For $x\in X$ let $v
 
 The marked count $S_j$ counts pairs $(x,J)$ in which $J$ is a set of $j$ events containing $x$: a choice of $j$ of the events that $x$ satisfies. So $x$ contributes $\binom{v(x)}j$ to $S_j$.
 
-:::theorem marked | Marked counts determine exact counts | $S_j=\sum_k\binom kje_k$, and it inverts with alternating signs
+:::theorem marked | Marked counts determine exact counts
 With the notation above:
 1. $S_j=\sum_k\binom kje_k$ for every $j\ge0$.
 2. $e_k=\sum_{j\ge k}(-1)^{j-k}\binom jkS_j$ for every $k\ge0$.
@@ -67,7 +67,7 @@ Setting $z=0$ in part 3 gives the familiar $e_0=S_0-S_1+S_2-\cdots$, and $z=1$ g
 
 Put $n$ distinguishable balls into $k$ distinguishable boxes. Inclusion and exclusion over the empty boxes counts the distributions with no empty box. A finer question asks how many boxes receive exactly one ball. Mark a set of such boxes: the marked count is easy, because a marked box takes one ball that no other box may take.
 
-:::theorem singletons | Boxes with exactly one ball | mark singleton boxes, give them distinct balls, distribute the rest freely
+:::theorem singletons | Boxes with exactly one ball
 Distribute $n$ distinguishable balls into $k$ distinguishable boxes in all $k^n$ ways. Call a box a __singleton__ if it receives exactly one ball.
 1. The number of distributions with no empty box is $\sum_j(-1)^j\binom kj(k-j)^n$.
 2. The number of pairs (distribution, set of $j$ boxes that are all singletons) is
@@ -104,7 +104,7 @@ Part 4 is a check on part 3: the alternating sum for $m=n-1$ must come out to $0
 
 A permutation can be forbidden more than one kind of structure. To count permutations of $\{1,\dots,5\}$ with no two-cycle and a given number of fixed points, mark both: a set of fixed points and a set of disjoint two-cycles.
 
-:::theorem cycles2 | Marking fixed points and two-cycles | the marked count is $n!/(i!\,j!\,2^j)$; invert in each kind of mark
+:::theorem cycles2 | Marking fixed points and two-cycles
 Let $n\ge1$, and for $i,j\ge0$ with $i+2j\le n$ let $M(i,j)$ be the number of triples $(\sigma,I,J)$ where $\sigma$ is a permutation of $\{1,\dots,n\}$, $I$ is a set of $i$ fixed points of $\sigma$ and $J$ is a set of $j$ two-cycles of $\sigma$.
 1. $M(i,j)=\dfrac{n!}{i!\,j!\,2^j}$.
 2. The number of permutations with exactly $a$ fixed points and exactly $b$ two-cycles is
@@ -139,7 +139,7 @@ The factor $j!\,2^j$ is the internal exchange inside each pair and the order of 
 
 A permutation $\sigma$ of $\{1,\dots,n\}$ is a set of $n$ cells $(i,\sigma(i))$ of an $n\times n$ board with one in each row and column: $n$ rooks, no two attacking. A set $B$ of forbidden cells turns the question "how many permutations avoid $B$" into a question about placing rooks on $B$. The __rook number__ $r_k(B)$ is the number of ways to place $k$ rooks on cells of $B$ with no two in a row or a column, and $R_B(x)=\sum_kr_k(B)x^k$ is the __rook polynomial__.
 
-:::theorem rook | Rook numbers and forbidden boards | delete a cell or use it; independent boards multiply; marked hits invert
+:::theorem rook | Rook numbers and forbidden boards
 Let $B$ be a set of cells of an $n\times n$ board.
 1. For a cell $c$ of $B$, let $B-c$ be $B$ without $c$, and $B_c$ the cells of $B$ outside the row and the column of $c$. Then $R_B(x)=R_{B-c}(x)+xR_{B_c}(x)$.
 2. If $B=B_1\cup B_2$ and no row or column meets both $B_1$ and $B_2$, then $R_B(x)=R_{B_1}(x)R_{B_2}(x)$.
@@ -181,7 +181,7 @@ Derangements are the board of the $n$ diagonal cells, with $r_k=\binom nk$; part
 
 In the examples so far, the marked count $\left|\bigcap_{i\in J}A_i\right|$ depended only on the size of $J$. Often it does not: two sets of events of the same size can overlap in different ways. Then each $S_j$ must be computed by sorting the sets $J$ by their __pattern__ (how the chosen events sit together), counting the sets of each pattern, and multiplying by the common intersection size.
 
-:::lemma pattern | Marked counts by pattern | group the sets of events by how they overlap
+:::lemma pattern | Marked counts by pattern
 Suppose each set $J$ of events has a pattern $\pi(J)$ such that $\left|\bigcap_{i\in J}A_i\right|=a(\pi)$ depends only on the pattern. Then
 $$S_j=\sum_{\pi}N_j(\pi)\,a(\pi),$$
 where $N_j(\pi)$ is the number of $j$-element sets $J$ with pattern $\pi$.

@@ -26,7 +26,7 @@ The subtraction in {{ref:e-open}} works because a pair of paths that meet can be
 
 A __signed set__ is a finite set $X$ together with a sign $\varepsilon(x)\in\{+1,-1\}$ for each $x\in X$. Many alternating sums are signed sums $\sum_{x\in X}\varepsilon(x)$ in disguise: $\sum_k(-1)^k\binom nk$ is the signed sum over the subsets of $\{1,\dots,n\}$, with sign $(-1)^{|S|}$.
 
-:::theorem involution | Sign-reversing involutions | the signed sum equals the signed sum over the fixed points
+:::theorem involution | Sign-reversing involutions
 Let $X$ be a signed set and $\iota:X\to X$ a map with $\iota(\iota(x))=x$ for every $x$, such that $\varepsilon(\iota(x))=-\varepsilon(x)$ whenever $\iota(x)\ne x$. Let $F$ be the set of $x$ with $\iota(x)=x$. Then
 $$\sum_{x\in X}\varepsilon(x)=\sum_{x\in F}\varepsilon(x).$$
 :::
@@ -69,7 +69,7 @@ A bijection between two sets proves that they have the same size, but only once 
 
 An __incidence structure__ is a finite set of points, a finite list of blocks, and the relation "point $p$ lies in block $b$". Write $d(p)$ for the number of blocks containing $p$ and $\lambda(p,q)$ for the number of blocks containing both $p$ and $q$. Counting the same pairs from the two sides gives two identities.
 
-:::theorem incidence | Two counts of incidences | count (point, block) once, then count (two marked points, block) by whether the marks coincide
+:::theorem incidence | Two counts of incidences
 1. $\sum_pd(p)=\sum_b|b|$.
 2. $\sum_b|b|^2=\sum_pd(p)+\sum_{p\ne q}\lambda(p,q)$, the last sum over ordered pairs of different points. Equivalently $\sum_b|b|(|b|-1)=\sum_{p\ne q}\lambda(p,q)$.
 3. If a block is chosen uniformly at random and $X$ is its size, then $E[X(X-1)]$ is the number of triples (block, ordered pair of different points in it) divided by the number of blocks.
@@ -95,7 +95,7 @@ The mean $E[X]$ counts one mark; the second factorial moment $E[X(X-1)]$ counts 
 
 When the blocks are known only through their sizes, the second identity still gives a bound. The number of pairs inside blocks is smallest when the sizes are as equal as possible.
 
-:::theorem balance | Balancing | $\sum\binom{d_i}2$ with a fixed total is least when the $d_i$ differ by at most one
+:::theorem balance | Balancing
 Let $d_1,\dots,d_m$ be nonnegative integers with $d_1+\cdots+d_m=D$, and write $D=qm+r$ with $0\le r<m$. Then
 $$\sum_i\binom{d_i}2\ge(m-r)\binom q2+r\binom{q+1}2,$$
 with equality exactly when every $d_i$ is $q$ or $q+1$.
@@ -122,7 +122,7 @@ A balancing bound is finished only when the equality pattern is shown to occur. 
 
 Vandermonde's identity $\sum_k\binom nk\binom n{m-k}=\binom{2n}m$ counts pairs ($A$, $B$) of subsets of $\{1,\dots,n\}$ with $|A|+|B|=m$ (C2.3.3): choose $A$ from one copy of the set and $B$ from another. Put the sign $(-1)^{|A|}$ on each pair. Then the switch of Section 1 applies.
 
-:::theorem signed | The signed convolution | match at the first singly selected index; the survivors have $A=B$
+:::theorem signed | The signed convolution
 For $n\ge0$ and $m\ge0$,
 $$\begin{aligned}&\sum_k(-1)^k\binom nk\binom n{m-k}\\&\quad=\begin{cases}(-1)^{m/2}\binom n{m/2}&m\text{ even},\\0&m\text{ odd}.\end{cases}\end{aligned}$$
 In particular $\sum_k(-1)^k\binom nk^2=(-1)^{n/2}\binom n{n/2}$ for even $n$ and $0$ for odd $n$.
@@ -161,7 +161,7 @@ A sign makes terms cancel; to count only some of the objects, combine the unsign
 
 C2.7.6 counted lattice paths that stay above a line by reflecting the part before the first bad step. A second argument counts the cyclic shifts of a sequence that keep every partial sum positive, and it works for steps that are not all $\pm1$.
 
-:::theorem cycle | The cycle lemma | steps at most one, total $k\ge1$: exactly $k$ cyclic shifts keep every partial sum positive
+:::theorem cycle | The cycle lemma
 Let $x_1,\dots,x_n$ be integers, each at most $1$, with $x_1+\cdots+x_n=k\ge1$. For $0\le i<n$, the cyclic shift starting after position $i$ is $(x_{i+1},\dots,x_n,x_1,\dots,x_i)$. Exactly $k$ of these $n$ shifts have all $n$ partial sums positive.
 :::
 
@@ -177,7 +177,7 @@ Every step rises by at most $1$, so the walk cannot skip a level on the way up: 
 
 Counting good starting positions over all sequences, with multiplicity, turns the cycle lemma into a formula.
 
-:::corollary ballot | Ballot counts | strict: $\frac{a-b}{a+b}\binom{a+b}a$; weak: $\frac{a-b+1}{a+1}\binom{a+b}a$
+:::corollary ballot | Ballot counts
 Consider sequences of $a$ steps $+1$ and $b$ steps $-1$.
 1. If $a>b$, the number with every partial sum positive is $\frac{a-b}{a+b}\binom{a+b}a$.
 2. If $a\ge b$, the number with every partial sum at least $0$ is $\frac{a-b+1}{a+1}\binom{a+b}a$. For $a=b$ this is the Catalan number $\frac1{a+1}\binom{2a}a$.
@@ -221,7 +221,7 @@ The reflection principle of C2.7.2 counts the walks that reach a level. Combined
 
 Return to {{ref:e-open}}. The paths there run in a directed graph with no cycles: from each lattice point a step goes east or north. In such a graph write $e(a,b)$ for the number of directed paths from $a$ to $b$.
 
-:::theorem switch | Switching tails | straight disjoint pairs minus crossed disjoint pairs equals $e(a_1,b_1)e(a_2,b_2)-e(a_1,b_2)e(a_2,b_1)$
+:::theorem switch | Switching tails
 In a finite directed graph with no directed cycles, let $a_1,a_2$ be two starting vertices and $b_1,b_2$ two ending vertices. Let $D$ be the number of pairs (path $a_1\to b_1$, path $a_2\to b_2$) that share no vertex, and $D'$ the number of pairs (path $a_1\to b_2$, path $a_2\to b_1$) that share no vertex. Then
 $$D-D'=\det\begin{pmatrix}e(a_1,b_1)&e(a_1,b_2)\\e(a_2,b_1)&e(a_2,b_2)\end{pmatrix}.$$
 :::
@@ -230,7 +230,7 @@ __Proof.__ The determinant counts all straight pairs with sign $+1$ and all cros
 
 It remains to check that $v$ is still the first vertex of $P'$ on $Q'$. The vertices of $P'$ before $v$ are those of $P$ before $v$; none lies on $Q$ (by the choice of $v$), and none lies on $P$ after $v$ (a path in a graph with no directed cycles never returns to a vertex). So none lies on $Q'$, and $v$ does. Switching again at $v$ restores ($P$, $Q$), so by {{ref:involution}} only the pairs that share no vertex are left, with sign $+1$ for straight and $-1$ for crossed. $\square$
 
-:::corollary planar | Disjoint pairs in the plane | if every crossed pair must meet, the determinant counts the disjoint straight pairs
+:::corollary planar | Disjoint pairs in the plane
 If every path from $a_1$ to $b_2$ meets every path from $a_2$ to $b_1$, then $D'=0$ and $D$ is the determinant.
 :::
 

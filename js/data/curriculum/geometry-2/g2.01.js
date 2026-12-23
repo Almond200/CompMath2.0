@@ -475,7 +475,7 @@ __Why it is worth remembering.__ The dodecagon fills $\frac3\pi\approx95\%$ of i
       answer: "4+2sqrt(3)", prompt: "Enter the ratio.",
       solution: String.raw`__Both dodecagons are regular.__ By symmetry, the twelve outer apexes $B_i$ are all at the same distance from the center, and so are the inner apexes $C_i$; so the ratio of areas is the square of the ratio of these distances.
 
-__The apothem.__ In the decomposition of {{ref:thm-dodec}}(a), the perpendicular from the center to an outer side of a square crosses the central hexagon (its apothem $\frac{\sqrt3}2$) and then the square (side $1$): the dodecagon's apothem is $a=1+\frac{\sqrt3}2$.
+__The apothem.__ In the decomposition of part (a) of {{ref:thm-dodec}}, the perpendicular from the center to an outer side of a square crosses the central hexagon (its apothem $\frac{\sqrt3}2$) and then the square (side $1$): the dodecagon's apothem is $a=1+\frac{\sqrt3}2$.
 
 __The distances.__ Each apex lies on the perpendicular bisector of its side, at the height $\frac{\sqrt3}2$ of an equilateral triangle of side $1$, beyond the side or before it. So the outer apexes are at $a+\frac{\sqrt3}2=1+\sqrt3$ from the center and the inner ones at $a-\frac{\sqrt3}2=1$.
 
@@ -706,7 +706,7 @@ __The distance to one line.__ Let $N$ be the foot of the perpendicular from $O$ 
 
 {{fig:pumac08}}
 
-__The ratio.__ With side $1$, the outer apothem is $1+\frac{\sqrt3}2$: in the decomposition of {{ref:thm-dodec}}(a), the perpendicular from the center to an outer side crosses the hexagon (its apothem $\frac{\sqrt3}2$) and then a square of side $1$. The ratio of the apothems is $\frac{1/2}{1+\sqrt3/2}=\frac1{2+\sqrt3}=2-\sqrt3$, and the ratio of the areas is $(2-\sqrt3)^2=7-4\sqrt3$.`
+__The ratio.__ With side $1$, the outer apothem is $1+\frac{\sqrt3}2$: in the decomposition of part (a) of {{ref:thm-dodec}}, the perpendicular from the center to an outer side crosses the hexagon (its apothem $\frac{\sqrt3}2$) and then a square of side $1$. The ratio of the apothems is $\frac{1/2}{1+\sqrt3/2}=\frac1{2+\sqrt3}=2-\sqrt3$, and the ratio of the areas is $(2-\sqrt3)^2=7-4\sqrt3$.`
     },
     "ch-hmmt22": {
       kind: "practice", slug: "2022-hmmt-november-general-6",

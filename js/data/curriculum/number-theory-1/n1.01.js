@@ -24,7 +24,7 @@ In this chapter we use three questions about whole numbers. Is it a multiple of 
 
 - Calculating with letters, taking out a common factor, and $a^2-b^2=(a-b)(a+b)$ (A1.1).
 - Simple equations (A1.2).
-- Sums of consecutive integers. We only use that the average is the middle (A1.3).
+- Sums of consecutive integers. We only use that the average is the middle (A1.9).
 - Long division with a remainder from school.`
   },
   sections: {
