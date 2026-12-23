@@ -35,7 +35,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 | [A1.7](books/algebra-1/A1.07-rational-expressions-and-rational-equations.md) | Rational Expressions and Rational Equations | Proposed | 4 | S4 | [Packet](packets/A1.7.md) · Written and checked in preview (2026-12-22). |
 | [A1.8](books/algebra-1/A1.08-inequalities-absolute-value-and-bounds.md) | Inequalities, Absolute Value and Bounds | Proposed | 6 | S4 | [Packet](packets/A1.8.md) · Written and checked in preview (2026-12-22). |
 | [A1.9](books/algebra-1/A1.09-sequences-series-and-patterns.md) | Sequences, Series and Patterns | Proposed | 5 | S4 | [Packet](packets/A1.9.md) · Written and checked in preview (2026-12-22). |
-| [A1.10](books/algebra-1/A1.10-polynomial-structure-and-algebraic-synthesis.md) | Polynomial Structure and Algebraic Synthesis | Proposed | 5 | S0 |  |
+| [A1.10](books/algebra-1/A1.10-polynomial-structure-and-algebraic-synthesis.md) | Polynomial Structure and Algebraic Synthesis | Proposed | 5 | S4 | [Packet](packets/A1.10.md) · Written and checked in preview (2026-12-22). |
 
 ## Algebra II — Advanced Algebra and Precalculus
 
