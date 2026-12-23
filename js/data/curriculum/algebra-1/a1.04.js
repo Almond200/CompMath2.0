@@ -34,7 +34,7 @@ There is also a reason that works for every base. We want $a^m\cdot a^n=a^{m+n}$
 $$a^0=1,\qquad a^{-n}=\frac1{a^n}.$$
 A negative exponent makes a reciprocal, not a negative number: $2^{-3}=\frac18$. The symbol $0^{-2}$ has no meaning, since it would be $\frac10$.
 
-:::theorem thm-int | Exponent laws | theorem on the exponent laws
+:::theorem thm-int | Exponent laws
 For all numbers $a,b\ne0$ and all integers $m,n$:
 
 - $a^m\cdot a^n=a^{m+n}$ and $\frac{a^m}{a^n}=a^{m-n}$,
@@ -58,7 +58,7 @@ In a fraction such a large power often cancels, and small numbers are left.
 
 ### Comparing without evaluating
 
-:::theorem thm-cmp | Comparing powers | theorem on comparing powers
+:::theorem thm-cmp | Comparing powers
 Let $a$ and $b$ be positive.
 
 - For every positive integer $n$: $a<b$ exactly when $a^n<b^n$.
@@ -203,9 +203,9 @@ $$\sqrt{x^2}=|x|.$$
 
 A cube can be negative: $(-2)^3=-8$. So every real number has exactly one real __cube root__, and $\sqrt[3]{-8}=-2$. For a positive integer $n$ the __$n$th root__ $\sqrt[n]a$ is the real number with $n$th power $a$. If $n$ is even, we need $a\ge0$ and take the root that is not negative.
 
-That such a number exists is a property of the real numbers that we use without proof. That there is only one positive $n$th root of a positive number follows from the {{ref:thm-cmp}}: two different positive numbers have different $n$th powers.
+That such a number exists is a property of the real numbers that we use without proof. That there is only one positive $n$th root of a positive number follows from {{ref:thm-cmp}}: two different positive numbers have different $n$th powers.
 
-:::theorem thm-rad | Roots of products | theorem on roots of products
+:::theorem thm-rad | Roots of products
 For $a\ge0$ and $b>0$ and every positive integer $n$:
 $$\sqrt[n]{ab}=\sqrt[n]a\cdot\sqrt[n]b,\qquad\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}.$$
 :::
@@ -225,7 +225,7 @@ $$a^{m/n}=\left(\sqrt[n]a\right)^m.$$
 
 A fraction can be written in many ways. Does $a^{2/6}$ equal $a^{1/3}$? For $a>0$ it does. The number $\left(\sqrt[6]a\right)^2$ is positive, and its cube is $\left(\sqrt[6]a\right)^6=a$. So it is $\sqrt[3]a$. The same argument works for every common factor.
 
-:::theorem thm-rat | Rational exponents | theorem on rational exponents
+:::theorem thm-rat | Rational exponents
 For positive bases, the exponent laws hold for all rational exponents. For positive $a$ and $b$ and rational $p$ and $q$ we have also:
 
 - If $p>0$: $a<b$ exactly when $a^p<b^p$.
@@ -234,9 +234,9 @@ For positive bases, the exponent laws hold for all rational exponents. For posit
 
 __Proof.__ Write both exponents with a common denominator, $p=\frac mN$ and $q=\frac kN$, and let $c=\sqrt[N]a$. Then everything is an integer power of $c$:
 $$a^p\cdot a^q=c^m\cdot c^k=c^{m+k}=a^{p+q}.$$
-The quotient is similar. For $(a^p)^q$ let $p=\frac mN$, $q=\frac kM$ and $c=\sqrt[NM]a$. Then $a^p=c^{mM}$. The $M$th root of this is $c^m$, because $c^m$ is positive and has the right power. So $(a^p)^q=c^{mk}=a^{pq}$. The laws for $ab$ and $\frac ab$ come from the {{ref:thm-rad}}.
+The quotient is similar. For $(a^p)^q$ let $p=\frac mN$, $q=\frac kM$ and $c=\sqrt[NM]a$. Then $a^p=c^{mM}$. The $M$th root of this is $c^m$, because $c^m$ is positive and has the right power. So $(a^p)^q=c^{mk}=a^{pq}$. The laws for $ab$ and $\frac ab$ come from {{ref:thm-rad}}.
 
-For the comparison use the {{ref:thm-cmp}}. By it, taking $N$th roots keeps the order, and so does raising to the positive power $m$. In the second line $a>1$ gives $c>1$, and then $m<k$ means $c^m<c^k$. If $0<a<1$, look at the reciprocal $\frac1a$. $\square$
+For the comparison use {{ref:thm-cmp}}. By it, taking $N$th roots keeps the order, and so does raising to the positive power $m$. In the second line $a>1$ gives $c>1$, and then $m<k$ means $c^m<c^k$. If $0<a<1$, look at the reciprocal $\frac1a$. $\square$
 
 Now nested roots become a sum of exponents. From the inside to the outside:
 $$\sqrt{x\sqrt x}=\left(x\cdot x^{1/2}\right)^{1/2}=\left(x^{3/2}\right)^{1/2}=x^{3/4}.$$
@@ -348,7 +348,7 @@ $$\frac1{\sqrt3+1}=\frac{\sqrt3-1}{(\sqrt3+1)(\sqrt3-1)}=\frac{\sqrt3-1}{3-1}=\f
 
 The numbers $\sqrt a+\sqrt b$ and $\sqrt a-\sqrt b$ are __conjugates__ of each other.
 
-:::theorem thm-conj | Conjugates | theorem on conjugates
+:::theorem thm-conj | Conjugates
 For $a,b\ge0$ we have $(\sqrt a+\sqrt b)(\sqrt a-\sqrt b)=a-b$. If $a\ne b$, then
 $$\begin{aligned}\frac1{\sqrt a+\sqrt b}&=\frac{\sqrt a-\sqrt b}{a-b},\\[4pt]\frac1{\sqrt a-\sqrt b}&=\frac{\sqrt a+\sqrt b}{a-b}.\end{aligned}$$
 :::
@@ -369,7 +369,7 @@ is the way from $\sqrt1$ to $\sqrt9$, that is $2$. In the middle every root appe
 
 Square a sum of two roots: $(\sqrt5+\sqrt2)^2=5+2+2\sqrt{10}$. So $\sqrt{7+2\sqrt{10}}=\sqrt5+\sqrt2$. To go this way, we need two numbers with the sum $7$ and the product $10$.
 
-:::theorem thm-den | Denesting | theorem on denesting
+:::theorem thm-den | Denesting
 For $a\ge b\ge0$:
 $$\begin{aligned}\sqrt{a+b+2\sqrt{ab}}&=\sqrt a+\sqrt b,\\\sqrt{a+b-2\sqrt{ab}}&=\sqrt a-\sqrt b.\end{aligned}$$
 :::
@@ -457,7 +457,7 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 ### Square and compare
 
-Which is larger, $5\sqrt2$ or $4\sqrt3$? Both numbers are positive. By the {{ref:thm-cmp}} they are in the same order as their squares $50$ and $48$. So $5\sqrt2$ is larger.
+Which is larger, $5\sqrt2$ or $4\sqrt3$? Both numbers are positive. By {{ref:thm-cmp}} they are in the same order as their squares $50$ and $48$. So $5\sqrt2$ is larger.
 
 For different roots take a common power. To compare $\sqrt3$ and $\sqrt[3]5$, take the sixth power: $3^3=27$ and $5^2=25$. So $\sqrt3>\sqrt[3]5$.
 
@@ -473,12 +473,12 @@ Two roots of neighboring integers are very close, and a decimal for the differen
 $$\sqrt{101}-\sqrt{100}=\frac1{\sqrt{101}+\sqrt{100}}.$$
 The denominator is a bit more than $20$, so the difference is a bit less than $0.05$. This is the general rule: change the expression exactly as long as possible, and round only at the end.
 
-:::theorem thm-gap | Gaps between roots | theorem on gaps between roots
+:::theorem thm-gap | Gaps between roots
 For every $n>0$:
 $$\frac1{2\sqrt{n+1}}<\sqrt{n+1}-\sqrt n<\frac1{2\sqrt n}.$$
 :::
 
-__Proof.__ By the {{ref:thm-conj}} the middle is $\frac1{\sqrt{n+1}+\sqrt n}$. The denominator lies between $2\sqrt n$ and $2\sqrt{n+1}$. For positive numbers, a larger denominator means a smaller fraction. $\square$
+__Proof.__ By {{ref:thm-conj}} the middle is $\frac1{\sqrt{n+1}+\sqrt n}$. The denominator lies between $2\sqrt n$ and $2\sqrt{n+1}$. For positive numbers, a larger denominator means a smaller fraction. $\square$
 
 In {{ref:fig:tele}} you can see that the steps get shorter.
 
@@ -547,7 +547,7 @@ And $\sqrt[3]{2x+1}=-3$? A cube root may be negative. We cube: $2x+1=-27$ and $x
 
 The difference is this. From $A=B$ follows $A^2=B^2$, but from $A^2=B^2$ follows only $A=B$ or $A=-B$. So squaring keeps all solutions, but it can add wrong ones. Cubing adds nothing, since every number has only one cube root.
 
-:::theorem thm-eq | Powers of an equation | theorem on powers of an equation
+:::theorem thm-eq | Powers of an equation
 For real $A$ and $B$:
 
 - $\sqrt A=B$ exactly when $B\ge0$ and $A=B^2$.
@@ -567,7 +567,7 @@ With two roots, isolate one of them and square. If a root is still there, isolat
 
 ### The unknown in the exponent
 
-In $8^x=32$ write both sides with the base $2$: $2^{3x}=2^5$. By the {{ref:thm-rat}} the exponents are equal, so $x=\frac53$. For this step the base must be the same on both sides, positive, and not $1$.
+In $8^x=32$ write both sides with the base $2$: $2^{3x}=2^5$. By {{ref:thm-rat}} the exponents are equal, so $x=\frac53$. For this step the base must be the same on both sides, positive, and not $1$.
 
 If the bases cannot be made equal, you may still need only another power of the same number. If $3^x=5$, we cannot write down $x$ yet. But $9^x=(3^x)^2=25$ and $3^{x-1}=\frac53$.
 
@@ -791,7 +791,7 @@ choice (E). A shorter view: the numerator is the denominator with every exponent
       title: "Make the exponents equal",
       solution: String.raw`The exponents $8$, $12$, $24$ are all divisible by $4$. So write each number as a fourth power:
 $$10^8=100^4,\quad5^{12}=125^4,\quad2^{24}=64^4.$$
-By the {{ref:thm-cmp}} the order is that of the bases: $64<100<125$. So $2^{24}<10^8<5^{12}$, choice (A).
+By {{ref:thm-cmp}} the order is that of the bases: $64<100<125$. So $2^{24}<10^8<5^{12}$, choice (A).
 
 Equal bases are impossible here, since $2$, $5$ and $10$ are not powers of one integer. Then look for equal exponents.`
     },
@@ -838,7 +838,7 @@ Equal bases are impossible here, since $2$, $5$ and $10$ are not powers of one i
     },
     "p-21f": {
       kind: "practice", slug: "2021-fermat-contest-10", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$3^{x+2}=3^x\cdot3^2=5\cdot9=45$, choice (E). Here $x$ is not an integer, but the exponent law still holds. A1.4.2 explains why.`
+      solution: String.raw`$3^{x+2}=3^x\cdot3^2=5\cdot9=45$, choice (E). Here $x$ is not an integer, but the exponent law still holds. Section A1.4.2 explains why.`
     },
     "p-25d": {
       kind: "practice", slug: "2025-fermat-contest-14", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1048,12 +1048,12 @@ $$\begin{aligned}-2=(-8)^{1/3}&=(-8)^{2/6}\\&=\left((-8)^2\right)^{1/6}=64^{1/6}
 Which equals sign is wrong?`,
       choices: [String.raw`the first`, String.raw`the second`, String.raw`the third`, String.raw`the fourth`, String.raw`the fifth`],
       answer: "C",
-      solution: String.raw`$(-2)^3=-8$, so the first is right. The second is right, since $\frac26$ is first reduced to $\frac13$. The fourth and the fifth are right, too: $(-8)^2=64$ and $2^6=64$. The third one uses the law $a^{mn}=(a^m)^n$ with a negative base. The square loses the sign, and the even root cannot bring it back. The {{ref:thm-rat}} allows this step only for positive bases.`
+      solution: String.raw`$(-2)^3=-8$, so the first is right. The second is right, since $\frac26$ is first reduced to $\frac13$. The fourth and the fifth are right, too: $(-8)^2=64$ and $2^6=64$. The third one uses the law $a^{mn}=(a^m)^n$ with a negative base. The square loses the sign, and the even root cannot bring it back. {{ref:thm-rat}} allows this step only for positive bases.`
     },
     "ex-u26": {
       kind: "example", slug: "2026-umd-hsmc-part-i-3",
       title: "One root for the product",
-      solution: String.raw`By the {{ref:thm-rad}} put everything under one root and split it into primes:
+      solution: String.raw`By {{ref:thm-rad}} put everything under one root and split it into primes:
 $$x=\sqrt{(2\cdot3)(2\cdot7)(3\cdot5)(5\cdot7)}=\sqrt{2^2\cdot3^2\cdot5^2\cdot7^2}.$$
 Every prime appears twice. So $x=2\cdot3\cdot5\cdot7=210$, and $200<x<225$, choice (C).
 
@@ -1283,7 +1283,7 @@ choice (A). An estimate as a check: $1-0.37-1.37=-0.74$, and $1-\sqrt3$ is about
     "ex-18f": {
       kind: "example", slug: "2018-fermat-contest-18",
       title: "Create the factor two",
-      solution: String.raw`Write the inner root with a factor $2$: $\sqrt{48}=2\sqrt{12}$. We need two numbers with the sum $7$ and the product $12$. They are $4$ and $3$. By the {{ref:thm-den}}
+      solution: String.raw`Write the inner root with a factor $2$: $\sqrt{48}=2\sqrt{12}$. We need two numbers with the sum $7$ and the product $12$. They are $4$ and $3$. By {{ref:thm-den}}
 $$\sqrt{7+2\sqrt{12}}=\sqrt4+\sqrt3=2+\sqrt3.$$
 So $m=2$, $n=3$ works, and $m^2+n^2=13$, choice (E).
 
@@ -1292,7 +1292,7 @@ Is this the only pair? If $m+\sqrt n=2+\sqrt3$, then $\sqrt n=(2-m)+\sqrt3$. Squ
     "ex-14t": {
       kind: "example", slug: "2014-pumac-division-b-algebra-1",
       title: "A sum that collapses",
-      solution: String.raw`Every denominator is a sum of neighboring roots. By the {{ref:thm-conj}} the term with $k$ and $k+1$ is $\sqrt{k+1}-\sqrt k$. So the sum is
+      solution: String.raw`Every denominator is a sum of neighboring roots. By {{ref:thm-conj}} the term with $k$ and $k+1$ is $\sqrt{k+1}-\sqrt k$. So the sum is
 $$(\sqrt2-\sqrt1)+(\sqrt3-\sqrt2)+\cdots+(\sqrt{1369}-\sqrt{1368}).$$
 Everything cancels except the first and the last root: $\sqrt{1369}-\sqrt1=37-1=36$.`
     },
@@ -1614,7 +1614,7 @@ For the second part we must compare $a+b+2\sqrt{ab}$ with $2a+2b$. The differenc
     "pf-gap": {
       kind: "practice", proof: true,
       problem: String.raw`Show for every positive integer $n$ that $\sqrt{n+1}-\sqrt n<\sqrt n-\sqrt{n-1}$. Conclude that $\sqrt{n+1}+\sqrt{n-1}<2\sqrt n$.`,
-      solution: String.raw`By the {{ref:thm-conj}} the inequality says
+      solution: String.raw`By {{ref:thm-conj}} the inequality says
 $$\frac1{\sqrt{n+1}+\sqrt n}<\frac1{\sqrt n+\sqrt{n-1}}.$$
 The left denominator is larger, because $n+1>n-1$. So the left fraction is smaller. Add $\sqrt n+\sqrt{n-1}$ to both sides of the first inequality to get the second one.`
     },
@@ -1655,7 +1655,7 @@ For each $k$ from $0$ to $10$ there is exactly one $x=(120-k^2)^2$. Different $k
       title: "One base, then the exponents",
       solution: String.raw`Write everything with the base $5$. The left side is $5^{-4}$. On the right the exponents are subtracted:
 $$\frac{48}x-\frac{26}x-\frac{34}x=-\frac{12}x.$$
-By the {{ref:thm-rat}} the exponents are equal: $-4=-\frac{12}x$ and $x=3$, choice (B).`
+By {{ref:thm-rat}} the exponents are equal: $-4=-\frac{12}x$ and $x=3$, choice (B).`
     },
     "ex-60t": {
       kind: "example", slug: "1960-ahsme-18",
@@ -1739,7 +1739,7 @@ For the choices with imaginary roots, square: from $\sqrt{x+4}+1=\sqrt{x-3}$ we 
     },
     "p-21s": {
       kind: "practice", slug: "2021-spring-amc-12a-2", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-eq}} the equation means $a+b\ge0$ and $a^2+b^2=(a+b)^2$. The second condition is $2ab=0$. Both together are choice (D). The pair $a=-1$, $b=0$ shows that $ab=0$ alone is not enough.`
+      solution: String.raw`By {{ref:thm-eq}} the equation means $a+b\ge0$ and $a^2+b^2=(a+b)^2$. The second condition is $2ab=0$. Both together are choice (D). The pair $a=-1$, $b=0$ shows that $ab=0$ alone is not enough.`
     },
     "p-20n": {
       kind: "practice", slug: "2020-fermat-contest-8", answer: "B", prompt: "Enter the letter of your choice.",

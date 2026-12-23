@@ -29,7 +29,7 @@ First we look at a question that seems to be quite different, the average of man
 
 The bars in {{ref:fig:books}} show how often each number occurs. This is called its __frequency__. For example, five students read one book.
 
-:::definition def-mean | Mean, median, mode and range | the four summaries
+:::definition def-mean | Mean, median, mode and range | ; the four summaries
 For a list of $n$ numbers
 - the __mean__ or average is the sum divided by $n$,
 - the __median__ is the number in the middle when the list is in order, and for even $n$ it is the mean of the two numbers in the middle,
@@ -51,7 +51,7 @@ Suppose that the bar for three books is hidden by a coffee stain. We can still f
 
 If we know the means of two groups, we find both sums, add them, and divide by the number of all members.
 
-:::theorem thm-weighted | Weighted mean | the weighted mean
+:::theorem thm-weighted | Weighted mean | ; the weighted mean
 If a group with $m$ members has the mean $a$ and another group with $n$ members has the mean $b$, then all $m+n$ members together have the mean
 $$\frac{ma+nb}{m+n}=\frac m{m+n}\cdot a+\frac n{m+n}\cdot b.$$
 :::

@@ -27,13 +27,13 @@ And yet there is a method that finds the answer in three short divisions. It is 
   },
   sections: {
     "N1.3.1": {
-      body: String.raw`:::definition def-gcd | Greatest common divisor and least common multiple | definition of gcd and lcm
+      body: String.raw`:::definition def-gcd | Greatest common divisor and least common multiple | ; definition of gcd and lcm
 Let $a$ and $b$ be positive integers. The __greatest common divisor__ $\gcd(a,b)$ is the largest integer that divides both. The __least common multiple__ $\operatorname{lcm}(a,b)$ is the smallest positive integer that is a multiple of both. For three or more numbers we use the same words.
 :::
 
-From N1.2 we know when one number divides another: we compare the exponents of each prime. So the exponents of a common divisor are at most the smaller of the two exponents, and those of a common multiple are at least the larger one.
+From Chapter N1.2 we know when one number divides another: we compare the exponents of each prime. So the exponents of a common divisor are at most the smaller of the two exponents, and those of a common multiple are at least the larger one.
 
-:::theorem thm-minmax | GCD and LCM from exponents | exponent rule for gcd and lcm
+:::theorem thm-minmax | GCD and LCM from exponents | ; exponent rule for gcd and lcm
 For each prime, take its exponents in $a$ and $b$. The smaller one is its exponent in $\gcd(a,b)$, and the larger one is its exponent in $\operatorname{lcm}(a,b)$. The common divisors of $a$ and $b$ are exactly the divisors of $\gcd(a,b)$, and the common multiples are exactly the multiples of $\operatorname{lcm}(a,b)$.
 :::
 
@@ -43,7 +43,7 @@ For each prime, take its exponents in $a$ and $b$. The smaller one is its expone
 
 For one prime let the exponents be $x$ and $y$. One of them is the smaller and the other one the larger. So $\min(x,y)+\max(x,y)=x+y$. This is true for every prime, so we get a useful equation.
 
-:::theorem thm-prod | Product of gcd and lcm | product rule for gcd and lcm
+:::theorem thm-prod | Product of gcd and lcm | ; product rule for gcd and lcm
 For positive integers $a$ and $b$ we have $\gcd(a,b)\cdot\operatorname{lcm}(a,b)=ab$.
 :::
 
@@ -55,11 +55,11 @@ Check it: $12\cdot2520=30240=360\cdot84$. For three numbers it is false. For $2,
 
 Divide $360$ and $84$ by their gcd. We get $30$ and $7$, and these have no common factor any more. This is always so.
 
-:::theorem thm-gxgy | Splitting off the gcd | rule for splitting off the gcd
+:::theorem thm-gxgy | Splitting off the gcd
 Let $g=\gcd(a,b)$ and write $a=gx$ and $b=gy$. Then $\gcd(x,y)=1$, $\operatorname{lcm}(a,b)=gxy$ and $ab=g^2xy$.
 :::
 
-__Proof.__ If $d$ divides $x$ and $y$, then $gd$ divides $a$ and $b$. The greatest common divisor is $g$, so $d=1$. The rest follows from the {{ref:thm-prod}}: $\operatorname{lcm}(a,b)=\frac{ab}g=gxy$. $\square$
+__Proof.__ If $d$ divides $x$ and $y$, then $gd$ divides $a$ and $b$. The greatest common divisor is $g$, so $d=1$. The rest follows from {{ref:thm-prod}}: $\operatorname{lcm}(a,b)=\frac{ab}g=gxy$. $\square$
 
 So instead of two unknown numbers we have $g$ and two numbers without a common factor. This helps in almost every problem with an unknown pair.
 
@@ -168,7 +168,7 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 {{item:a-19c}}`
     },
     "N1.3.2": {
-      body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We do not know the prime factors. But we know from N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
+      body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We do not know the prime factors. But we know from Chapter N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
 
 Why is nothing lost on the way?
 
@@ -250,18 +250,18 @@ Check: $1000-999=1$.
 
 A number of the form $sa+tb$ with integers $s$ and $t$ is a __linear combination__ of $a$ and $b$. The coefficients may be negative or $0$.
 
-:::theorem thm-bezout | Bézout's identity | Bézout identity
+:::theorem thm-bezout | Bézout's identity | Bézout's identity
 For positive integers $a$ and $b$ there are integers $s$ and $t$ with
 $$sa+tb=\gcd(a,b).$$
 :::
 
 __Proof.__ We show that every number in the {{ref:thm-euclid}} is a linear combination of $a$ and $b$. The first two are: $a=1\cdot a+0\cdot b$ and $b=0\cdot a+1\cdot b$. Each new remainder has the form $r=u-qv$, where $u$ and $v$ are the two numbers before it. If $u$ and $v$ are linear combinations, then $u-qv$ is one, too. So in the end this is also true for the last remainder that is not $0$, and this is the gcd. $\square$
 
-One consequence: a common divisor $d$ of $a$ and $b$ divides $sa+tb$. So every common divisor divides $\gcd(a,b)$. In N1.3.1 we read this from the exponents. Now we have it without prime factors.
+One consequence: a common divisor $d$ of $a$ and $b$ divides $sa+tb$. So every common divisor divides $\gcd(a,b)$. In Section N1.3.1 we read this from the exponents. Now we have it without prime factors.
 
 ### The lemma that was missing
 
-:::theorem thm-lemma | Euclid's lemma | lemma of Euclid
+:::theorem thm-lemma | Euclid's lemma | Euclid's lemma
 Let $c\mid ab$ and $\gcd(a,c)=1$. Then $c\mid b$. In particular, if a prime $p$ divides $ab$, then $p$ divides $a$ or $b$.
 :::
 
@@ -273,7 +273,7 @@ If $p$ divides a product of more than two factors, we use the lemma several time
 
 ### Only one prime factorization
 
-In N1.2.2 we split every number into primes, but we did not prove that there is only one result. Now we can.
+In Section N1.2.2 we split every number into primes, but we did not prove that there is only one result. Now we can.
 
 :::theorem thm-unique | Uniqueness of the prime factorization | uniqueness theorem
 If $p_1p_2\cdots p_k=q_1q_2\cdots q_m$ with primes on both sides, then the same primes stand on both sides, each equally often.
@@ -283,7 +283,7 @@ __Proof.__ The prime $p_1$ divides the right side. By the {{ref:thm-lemma}} it d
 
 The two sides end at the same time. If only one side were empty, we would have $1$ on one side and a product of primes, which is greater than $1$, on the other. So each prime on the left has its partner on the right. $\square$
 
-Nothing in N1.1, in the {{ref:thm-euclid}} or in this section used the uniqueness. So there is no circle.
+Nothing in Chapter N1.1, in the {{ref:thm-euclid}} or in this section used the uniqueness. So there is no circle.
 
 {{item:ex-11c}}
 
@@ -314,7 +314,7 @@ Nothing in N1.1, in the {{ref:thm-euclid}} or in this section used the uniquenes
 {{item:pf-power}}`
     },
     "N1.3.4": {
-      body: String.raw`:::definition def-coprime | Relatively prime | definition of relatively prime integers
+      body: String.raw`:::definition def-coprime | Relatively prime | ; definition of relatively prime integers
 Two integers $a$ and $b$ are __relatively prime__ or __coprime__ if $\gcd(a,b)=1$. Several integers are __pairwise__ coprime if every two of them are.
 :::
 
@@ -371,7 +371,7 @@ In the first line the missing number is $\frac{24-84}{30}=-2$. In the second lin
 
 So there are two different kinds of "no". One belongs to a single line, the other one to the target.
 
-:::theorem thm-comb | All linear combinations | theorem on linear combinations
+:::theorem thm-comb | All linear combinations
 Let $a$ and $b$ be positive integers and $g=\gcd(a,b)$. An integer $n$ has the form $n=ax+by$ with integers $x$ and $y$ exactly when $g\mid n$.
 :::
 
@@ -616,7 +616,7 @@ Together there are $1+6+4=11$, choice (C).`
     },
     "a-15b": {
       kind: "practice", slug: "2015-bmmt-individual-12", answer: "1260", prompt: "Enter a number.",
-      solution: String.raw`By the {{ref:thm-prod}} $ab=2\cdot30=60$. The number $a$ divides $42$ and $30$, so $a\mid6$, and $2\mid a$. The number $b$ is a multiple of $2$ and $3$. If $3\mid a$, then $3$ would divide $\gcd(a,b)$. So $a=2$ and $b=30$.
+      solution: String.raw`By {{ref:thm-prod}} $ab=2\cdot30=60$. The number $a$ divides $42$ and $30$, so $a\mid6$, and $2\mid a$. The number $b$ is a multiple of $2$ and $3$. If $3\mid a$, then $3$ would divide $\gcd(a,b)$. So $a=2$ and $b=30$.
 
 Now $\operatorname{lcm}(2,c)=42$, so $c$ is $21$ or $42$. Since $\gcd(30,c)=3$, $c$ is odd, so $c=21$. The product is $60\cdot21=1260$.`
     },
@@ -892,7 +892,7 @@ So the sum is a multiple of $10$, and of the choices only $2010$ is one, choice 
 
 For $a=4$ and $b=6$ the number $12$ is divisible by both, but not by $24$. The lemma is not allowed there, because $\gcd(4,6)=2$.
 
-In N1.1 we could use this only when we already knew multiples of $a$ and $b$ that differ by $1$. The {{ref:thm-bezout}} says that these always exist.`
+In Chapter N1.1 we could use this only when we already knew multiples of $a$ and $b$ that differ by $1$. The {{ref:thm-bezout}} says that these always exist.`
     },
     "c-lem": {
       kind: "checkpoint",
@@ -1125,7 +1125,7 @@ For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The a
     "r-15p": {
       kind: "practice", answer: "36", prompt: "Enter a number.",
       problem: String.raw`The product of two positive integers is $1296$ and their lcm is $36$. What is their gcd?`,
-      solution: String.raw`By the {{ref:thm-prod}} the gcd is $\frac{1296}{36}=36$. So both numbers are $36$.`
+      solution: String.raw`By {{ref:thm-prod}} the gcd is $\frac{1296}{36}=36$. So both numbers are $36$.`
     },
     "a-11a": {
       kind: "practice", slug: "2011-amc-12b-5", answer: "A", prompt: "Enter the letter of your choice.",

@@ -133,6 +133,8 @@
     else { const R = reviewOf(b); if (R) R.order.forEach(id => add(id, "review", "review")); }
     return out;
   }
+  // A title that is a name by itself: "Burnside's lemma".
+  const OWN_NAME = /^[A-Z]\S*['\u2019]s? (?:theorem|lemma|inequality|identity|formula|criterion|principle|rule)$/;
   function computeLabels(b, ch, data) {
     const labels = {}, pageOfRef = {}, names = {}, titles = {}, aliases = {}, stmts = [], examples = [], items = [];
     const n = chapterNum(ch), count = {};
@@ -145,11 +147,11 @@
         else if (m[2]) { if (!labels["fig:" + m[2]]) { labels["fig:" + m[2]] = `Figure ${n}.${next("fig")}`; pageOfRef["fig:" + m[2]] = page; } }
         else {
           labels[m[4]] = `${STATEMENT[m[3]]} ${n}.${next("statement")}`; pageOfRef[m[4]] = page;
-          // "name in prose; other names": the text cites the first, the book's search finds them all.
+          // "name in prose; other names": the text cites the first (none if it is empty), the book's search finds them all.
           const known = (m[6] || "").trim();
           titles[m[4]] = (m[5] || "").trim();
-          names[m[4]] = known.split(";")[0].trim() || titles[m[4]] || labels[m[4]];
-          if (known) aliases[m[4]] = known;
+          names[m[4]] = known.split(";")[0].trim() || (OWN_NAME.test(titles[m[4]]) ? titles[m[4]] : "");
+          if (known) aliases[m[4]] = known.replace(/^= ?/, "");
           stmts.push({ id: m[4], kind: m[3], page });
         }
       }
@@ -171,35 +173,37 @@
     });
     return { labels, pageOfRef, names, titles, aliases, stmts, examples, items };
   }
-  // How the text cites a theorem, corollary, lemma or definition, so that it reads as English
-  // wherever it stands (owner, 2026-12-23): by its name after an article ("by the law of cosines"), in
-  // parentheses of its own, or when the name needs no article ("Ptolemy's theorem"); otherwise by its
-  // number and title, as its heading prints them ("By Theorem 10.7 (Expansions in base $b$)").
+  // How the text cites a theorem, corollary, lemma or definition, so that it reads as ordinary English
+  // (owner, 2026-12-23): by its name if it has one and the sentence takes a name there, otherwise by
+  // its number alone ("By Theorem 10.7"). The title is never pushed into the sentence; it shows on hover.
+  // A name is written in one of three ways: "the law of cosines" brings its article where the sentence
+  // has none; "= Abel summation" and "Ptolemy's theorem" need none; "chord-product formula" is used
+  // only after an article of the sentence ("by the chord-product formula").
   function citeText(id, before) {
-    const label = labels[id], name = names[id], title = titles[id], known = aliases[id];
+    const label = labels[id], name = (names[id] || "").replace(/^= ?/, "");
+    if (!name) return label;
     // A list of results shares its first article: "by the {{ref:a}} and {{ref:b}}".
     const lead = before.replace(/<[^>]*>|[\u0001\u0002]/g, "").replace(/\$[^$]*\$/g, "x").replace(/(?:\{\{ref:[\w-]+\}\}(?:,? and |,? or |, ))+$/, "");
-    const own = /\(\s*$/.test(lead), inside = lead.split("(").length > lead.split(")").length;
-    if (known && (own || /\b(?:the|an?|this|that|our|its|same|general|are)\s+$/i.test(lead) || /^(?:the|an?) /.test(name) || /^[A-Z][^ ]*['\u2019]s? /.test(name))) return name;
-    if (!title) return label;
-    return own ? `${label}, ${title}` : inside ? label : `${label} (${title})`;
+    const bare = name.replace(/^the /, ""), article = /\b(?:the|an?|this|that|our|its|same|general)\s+$/i.test(lead);
+    if (/\(\s*$/.test(lead)) return lead.slice(-300).toLowerCase().includes(bare.toLowerCase().replace(/s$/, "")) ? label : bare;
+    if (article) return bare;
+    if (name !== bare) return /(?:^|[.!?])\s*$/.test(lead) ? "The " + bare : name;
+    return /^= /.test(names[id]) || /^(?:an?) /.test(name) || /^[A-Z][^ ]*['\u2019]s? /.test(name) ? name : label;
   }
   function refHtml(id, before) {
     const label = labels[id];
     if (!label) return `[${esc(id)}]`;
-    const anchor = "cp-" + id.replace(/^fig:/, "fig-");
-    // Items and figures are cited by their label; a statement by its name or its number and title.
-    const cite = names[id] ? citeText(id, before || "") : label;
-    // A cited statement is a link only while the result is new (owner, 2026-11-28): at its first
-    // mention on a page, on the statement's own page and the next two. After that the reader has
-    // used it enough, and the citation is plain text. A bare number is always a link.
-    if (cite !== label) {
+    const anchor = "cp-" + id.replace(/^fig:/, "fig-"), stated = id in titles;
+    // Items and figures are cited by their label, always a link. A statement is a link at its first
+    // mention on a page, and by its name only while the result is new: on its own page and the next
+    // two (owner, 2026-11-28). Every other mention is plain text, with the title or number on hover.
+    const cite = stated ? citeText(id, before || "") : label, hint = !stated ? "" : cite === label ? plain(titles[id] || "") : label;
+    if (stated) {
       const order = pagesOf(chap), at = order.indexOf(curPage), home = order.indexOf(pageOfRef[id]);
-      const fresh = isSection(curPage) || curPage === "" ? at - home <= 2 : false;
-      if (!fresh || linkedHere.has(id)) return `<span class="cp-name">${inline(cite)}</span>`;
+      const fresh = cite === label || (isSection(curPage) || curPage === "") && at - home <= 2;
+      if (!fresh || linkedHere.has(id)) return `<span class="cp-name"${hint ? ` title="${esc(hint)}"` : ""}>${cite === label ? esc(cite) : inline(cite)}</span>`;
       linkedHere.add(id);
     }
-    const hint = cite === label ? names[id] ? plain(titles[id] || "") : "" : label;
     return `<a class="cp-ref" href="${hashFor(book, chap, pageOfRef[id])}" data-cp-anchor="${anchor}"${hint ? ` title="${esc(hint)}"` : ""}>${cite === label ? esc(label) : inline(cite)}</a>`;
   }
 
@@ -218,7 +222,7 @@
         const L = labelsOf(b, ch); if (!L || !L.labels[m[3]]) return null;
         const page = L.pageOfRef[m[3]];
         const sec = isSection(page) ? ch.sections[+page - 1] : null;
-        return { href: hashFor(b, ch, page), anchor: "cp-" + m[3].replace(/^fig:/, "fig-"), label: L.labels[m[3]], name: L.names[m[3]], title: L.titles[m[3]], ch, page, section: sec ? sec.id : null };
+        return { href: hashFor(b, ch, page), anchor: "cp-" + m[3].replace(/^fig:/, "fig-"), label: L.labels[m[3]], name: L.names[m[3]] || L.titles[m[3]] || L.labels[m[3]], title: L.titles[m[3]], ch, page, section: sec ? sec.id : null };
       }
       if (m[2]) { const sec = ch.sections[+m[2] - 1]; return sec ? { href: hashFor(b, ch, m[2]), label: `Section ${sec.id}`, title: sec.title, ch, page: m[2], section: sec.id } : null; }
       return { href: hashFor(b, ch, ""), label: `Chapter ${ch.id}`, title: ch.title, ch, page: "" };

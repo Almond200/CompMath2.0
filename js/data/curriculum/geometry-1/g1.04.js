@@ -92,7 +92,7 @@ Two other right triangles are decided by their angles.
 
 {{fig:special}}
 
-:::theorem thm-special | Special right triangles | special right triangles
+:::theorem thm-special | Special right triangles | ; special right triangles
 - With angles $45^\circ,45^\circ,90^\circ$ the sides have the ratio $1:1:\sqrt2$.
 - With angles $30^\circ,60^\circ,90^\circ$ the sides opposite them have the ratio $1:\sqrt3:2$.
 - An equilateral triangle with side $s$ has height $\frac{\sqrt3}2s$ and area $\frac{\sqrt3}4s^2$.
@@ -205,7 +205,7 @@ $$\tan A=\frac{\text{opposite}}{\text{adjacent}}.$$
 
 The adjacent side is the __leg__ next to the angle ({{ref:fig:trig}}). For the other acute angle, "opposite" and "adjacent" trade places, so $\cos A=\sin(90^\circ-A)$.
 
-The two triangles of G1.4.2 give the values to remember:
+The two triangles of Section G1.4.2 give the values to remember:
 $$\begin{array}{c|ccc}&30^\circ&45^\circ&60^\circ\\\hline\sin&\frac12&\frac{\sqrt2}2&\frac{\sqrt3}2\\\cos&\frac{\sqrt3}2&\frac{\sqrt2}2&\frac12\\\tan&\frac{\sqrt3}3&1&\sqrt3\end{array}$$
 
 The names let us write a side in one step: with hypotenuse $20$ and $\sin A=\frac35$, the opposite leg is $20\cdot\frac35=12$. The tangent measures steepness. The __angle of elevation__ of a treetop is the angle between the level ground and the line of sight, and its tangent is height divided by level distance.

@@ -25,9 +25,9 @@ We never needed the large numbers. Only their remainders on division by $7$ matt
   },
   sections: {
     "N1.7.1": {
-      body: String.raw`In N1.1.1 we saw that two integers leave the same remainder on division by $m$ exactly when their difference is a multiple of $m$. This happens so often that it has its own sign.
+      body: String.raw`In Section N1.1.1 we saw that two integers leave the same remainder on division by $m$ exactly when their difference is a multiple of $m$. This happens so often that it has its own sign.
 
-:::definition def-cong | Congruence | definition of congruence
+:::definition def-cong | Congruence
 Let $m$ be a positive integer. Two integers $a$ and $b$ are __congruent modulo__ $m$ if $m$ divides $a-b$. We write
 $$a\equiv b\pmod m.$$
 :::
@@ -137,7 +137,7 @@ The first list is a cycle that contains the start $1$. The second ends in zeros.
 
 {{ref:fig:paths}} shows the three lists as paths. From each remainder exactly one arrow leads on: multiply by $a$ and reduce. So a path can never split, and when it meets an old point, it must repeat.
 
-:::theorem thm-cycle | Powers repeat | cycle rule for powers
+:::theorem thm-cycle | Powers repeat | ; cycle rule for powers
 Let $a^i\equiv a^j\pmod m$ with $0\le i<j$. Then $a^{k+(j-i)}\equiv a^k\pmod m$ for all $k\ge i$. There is always such a pair with $j\le m$.
 :::
 
@@ -235,7 +235,7 @@ Now we solve congruences with an unknown. For a small modulus we could try all c
 
 Now we change the $5$ to a $6$: is there a solution of $6x\equiv3\pmod{12}$? The remainders of $6x$ are $0,6,0,6,\dots$ A longer list does not help, because it repeats. And the reason is clear: $6x-3$ is odd and cannot be a multiple of $12$.
 
-:::theorem thm-lin | Linear congruences | test for linear congruences
+:::theorem thm-lin | Linear congruences | ; test for linear congruences
 The congruence $ax\equiv b\pmod m$ has a solution exactly when $\gcd(a,m)$ divides $b$.
 :::
 
@@ -298,7 +298,7 @@ What does the whole solution look like if the gcd is larger than $1$? We take $6
 
 A square $x^2$ depends only on the class of $x$. So we only need to square the numbers from $0$ to $m-1$, and because of $(-x)^2=x^2$ even half of them is enough.
 
-:::theorem thm-sq | Squares modulo 3, 4 and 8 | square table
+:::theorem thm-sq | Squares modulo 3, 4 and 8 | ; square table
 For every integer $x$,
 
 - $x^2$ leaves $0$ or $1$ on division by $3$,
@@ -380,7 +380,7 @@ An obstruction works only in one direction. If both sides disagree modulo $m$, t
 
 For which $n$ do they agree? We compare one full block. The digits agree for $n\equiv0$ and $n\equiv2\pmod4$, so for all even $n$. We do not have to look any further, because after a block both lists start again together.
 
-:::theorem thm-units | Last digits of powers | rule for last digits
+:::theorem thm-units | Last digits of powers
 For every integer $a$ and every $n\ge1$, the numbers $a^{n+4}$ and $a^n$ have the same last digit.
 :::
 

@@ -73,7 +73,7 @@ starting from $a_2=k(k-1)$: in a row of two squares the ends are the two neighbo
 
 Each $a_n$ is $2$ away from a power of $2$: $6=4+2$, $6=8-2$, $18=16+2$, $30=32-2$, $66=64+2$. The power is $2^n=(k-1)^n$, and the correction $\pm2=\pm(k-1)$ alternates in sign.
 
-:::theorem thm-ring | Colorings of a ring | ring-coloring formula
+:::theorem thm-ring | Colorings of a ring | the ring-coloring formula
 The number of ways to color a ring of $n\ge2$ sectors with $k$ colors so that neighboring sectors differ is
 $$a_n=(k-1)^n+(-1)^n(k-1).$$
 :::
@@ -107,7 +107,7 @@ Look at the last step of a path. A right/up path that ends at $(2,2)$ arrives ei
 
 The count at a point is the sum of the counts at the points one step before it. Nothing in that sentence uses the formula, so it still holds when the grid is changed. A blocked point is reached by no path, so its count is $0$, and the points after it simply receive nothing from it. An extra kind of step adds one more point to look back to.
 
-:::theorem thm-grid | Counting paths point by point | sum rule for paths
+:::theorem thm-grid | Counting paths point by point | the sum rule for paths
 Paths start at a point $S$ and use a fixed set of steps, each of which increases $i+j$; some points are blocked. Let $F(P)$ be the number of paths from $S$ to $P$ that avoid the blocked points. Then $F(S)=1$, $F(P)=0$ at a blocked point, and at every other point
 $$F(P)=\sum F(Q),$$
 the sum over the points $Q$ from which one allowed step leads to $P$.
@@ -213,7 +213,7 @@ The same tables work for probabilities, with one change: each step's count is we
     "C2.5.6": {
       body: String.raw`A __derangement__ of $n$ objects is a permutation that moves every object: no letter in its own envelope. Chapter C2.2 counted derangements by inclusion–exclusion. A recurrence gives the same numbers by a different route.
 
-:::theorem thm-derange | Derangements | derangement recurrence
+:::theorem thm-derange | Derangements | the derangement recurrence
 The number $D_n$ of derangements of $n$ objects satisfies
 $$\begin{gathered}D_n=(n-1)\left(D_{n-1}+D_{n-2}\right)\quad(n\ge2),\\D_0=1,\ D_1=0,\end{gathered}$$
 and also $D_n=nD_{n-1}+(-1)^n$.
@@ -246,7 +246,7 @@ Inclusion–exclusion gives a formula, $D_n=n!\sum_{k=0}^n\frac{(-1)^k}{k!}$; th
     "C2.5.7": {
       body: String.raw`The strings $001110$ and $010101$ both have three ones, but they look very different. The first has three __runs__ (maximal blocks of equal symbols: $00$, $111$, $0$) and two __switches__ (places where the symbol changes); the second has six runs and five switches. Counting by runs, rather than by positions, turns many string problems into counting compositions.
 
-:::lemma lem-runs | Strings by their runs | run-length description
+:::lemma lem-runs | Strings by their runs | ; run-length description
 A binary string is determined by its first symbol and its run lengths, which alternate between the two symbols. The number of ways to write $m$ as an ordered sum of $r$ positive parts is $\dbinom{m-1}{r-1}$.
 :::
 
@@ -287,7 +287,7 @@ A recurrence is a case split on the first or last piece that is disjoint, exhaus
 
 ### Where this goes next
 
-Chapter C2.6 makes the table a general method: it asks what must be recorded at each step, proves that the table counts correctly, and applies it to patterns, tilings, regions and running totals. Chapter C2.7 counts paths with global restrictions by formulas (Catalan numbers, reflection). Chapter C2.8 turns recurrences into generating functions, and A2.10 solves linear recurrences in closed form.
+Chapter C2.6 makes the table a general method: it asks what must be recorded at each step, proves that the table counts correctly, and applies it to patterns, tilings, regions and running totals. Chapter C2.7 counts paths with global restrictions by formulas (Catalan numbers, reflection). Chapter C2.8 turns recurrences into generating functions, and Chapter A2.10 solves linear recurrences in closed form.
 
 ### Reference cards
 

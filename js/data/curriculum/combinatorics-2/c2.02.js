@@ -72,7 +72,7 @@ $$k-\binom k2+\binom k3=\begin{cases}1-0+0=1,&k=1,\\2-1+0=1,&k=2,\\3-3+1=1,&k=3.
 
 {{fig:venn}}
 
-:::theorem thm-three | Inclusion–exclusion for three sets | three-set inclusion–exclusion
+:::theorem thm-three | Inclusion–exclusion for three sets | ; three-set inclusion–exclusion
 For finite sets $A$, $B$ and $C$,
 $$\begin{aligned}|A\cup B\cup C|={}&|A|+|B|+|C|\\&-|A\cap B|-|B\cap C|-|C\cap A|\\&+|A\cap B\cap C|.\end{aligned}$$
 :::
@@ -143,7 +143,7 @@ Start with two bad properties, where the corollary is the complement form of Sec
 
 With $k$ boxes the bad properties are "box $i$ is empty", one for each box.
 
-:::corollary cor-onto | Onto functions | the count of onto functions
+:::corollary cor-onto | Onto functions
 The number of functions from an $n$-element set onto a $k$-element set (every element of the second set is used) is
 $$\sum_{j=0}^{k}(-1)^j\binom kj(k-j)^n.$$
 :::
@@ -190,7 +190,7 @@ A problem can hide the complement inside a definition.
 {{item:p-hmmt01}}`
     },
     "C2.2.5": {
-      body: String.raw`:::definition def-phi | Euler's function | Euler's function
+      body: String.raw`:::definition def-phi | Euler's function | ; Euler's function
 For a positive integer $n$, $\varphi(n)$ is the number of integers $k$ with $1\le k\le n$ and $\gcd(k,n)=1$.
 :::
 
@@ -217,7 +217,7 @@ The formula depends only on which primes divide $n$, not on their exponents beyo
 
 The pairing in {{ref:c-phiodd}} also gives a sum. If $k$ is coprime to $n$, so is $n-k$, and the coprime numbers in $1,\dots,n$ split into pairs $\{k,n-k\}$ with sum $n$ (for $n\ge3$ no number is its own partner).
 
-:::theorem thm-phisum | Sum of the coprime numbers | the sum of coprime residues
+:::theorem thm-phisum | Sum of the coprime numbers | ; the sum of coprime residues
 For $n\ge2$, the integers $k$ with $1\le k\le n$ and $\gcd(k,n)=1$ have sum $\dfrac{n\,\varphi(n)}2$.
 :::
 
@@ -229,7 +229,7 @@ The totient turns up wherever a fraction must be in lowest terms: "$\frac kn$ in
 
 {{item:ex-aime14}}
 
-Why $\varphi(mn)=\varphi(m)\varphi(n)$ for coprime $m$ and $n$, and the theorem $a^{\varphi(n)}\equiv1\pmod n$, are number theory, in N2.4; this section needs only the count.
+Why $\varphi(mn)=\varphi(m)\varphi(n)$ for coprime $m$ and $n$, and the theorem $a^{\varphi(n)}\equiv1\pmod n$, are number theory, in Chapter N2.4; this section needs only the count.
 
 ### Practice
 
@@ -300,7 +300,7 @@ Overlapping counts are corrected by inclusion–exclusion: add the single sets, 
 
 ### Where this goes next
 
-Chapter C2.3 counts one set through another by a one-to-one correspondence, and two ways at once by double counting, the idea behind every contribution argument here. Section C2.5.6 gives derangements their recurrences. In probability (C2.9) the same principle computes the chance that at least one of several events happens. N2.4 takes $\varphi$ further, to multiplicativity and Euler's theorem.
+Chapter C2.3 counts one set through another by a one-to-one correspondence, and two ways at once by double counting, the idea behind every contribution argument here. Section C2.5.6 gives derangements their recurrences. In probability (C2.9) the same principle computes the chance that at least one of several events happens. Chapter N2.4 takes $\varphi$ further, to multiplicativity and Euler's theorem.
 
 ### Reference cards
 
@@ -416,7 +416,7 @@ and $x=11$.`
       kind: "practice",
       problem: String.raw`A hundred lamps, numbered $1$ to $100$, are all off. One person presses the switch of every lamp whose number is a multiple of $2$, a second every multiple of $3$, a third every multiple of $5$. Each press changes a lamp from off to on or from on to off. How many lamps are on at the end?`,
       answer: "51",
-      solution: String.raw`A lamp is on when it was pressed an odd number of times, that is, when its number is in exactly $1$ or exactly $3$ of the sets of multiples. With $S_1=50+33+20=103$, $S_2=16+10+6=32$ and $S_3=3$, {{ref:thm-exactly}} gives
+      solution: String.raw`A lamp is on when it was pressed an odd number of times, that is, when its number is in exactly $1$ or exactly $3$ of the sets of multiples. With $S_1=50+33+20=103$, $S_2=16+10+6=32$ and $S_3=3$, {{ref:thm-exactly}} give
 $$\begin{aligned}E_1+E_3&=(S_1-2S_2+3S_3)+S_3\\&=103-64+12=51.\end{aligned}$$`
     },
     "p-amc02": {

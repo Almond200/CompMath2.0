@@ -23,7 +23,7 @@ But every rule of the trick is needed. What happens if negative coefficients are
 
 ### What you need
 
-- Multiplying out and the factorizations of A1.1.
+- Multiplying out and the factorizations of Chapter A1.1.
 - Complex numbers and Vieta's formulas for quadratic equations (A1.5).
 - Common points of graphs (A1.6).
 - Substitution and forbidden numbers (A1.7).
@@ -50,7 +50,7 @@ $$(2x^2-x+3)(x+4)=2x^3+7x^2-x+12.$$
 
 Often we need only one coefficient. Then we do not fill the table. The term with $x^2$ comes from $2x^2\cdot4$ and from $(-x)\cdot x$, so its coefficient is $8-1=7$.
 
-:::theorem thm-deg | Degree of a product | theorem on degrees
+:::theorem thm-deg | Degree of a product
 Let $P$ have the degree $m$ and $Q$ the degree $n$. Then $PQ$ has the degree $m+n$. Its leading coefficient is the product of the two leading coefficients, and its constant term is the product of the two constant terms.
 :::
 
@@ -79,7 +79,7 @@ This gives two ways to find unknown coefficients in an identity. Take $x^2+3x+c=
 
 ### Differences
 
-In A1.9 we made the differences of a sequence. Do it with the cubes, and then again with the differences:
+In Chapter A1.9 we made the differences of a sequence. Do it with the cubes, and then again with the differences:
 
 | cubes | $1$ | $8$ | $27$ | $64$ | $125$ |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ In A1.9 we made the differences of a sequence. Do it with the cubes, and then ag
 
 The third differences are all the same. This is not an accident.
 
-:::theorem thm-dif | Differences of a polynomial | theorem on differences
+:::theorem thm-dif | Differences of a polynomial
 If $P$ has the degree $n\ge1$, then $P(x+1)-P(x)$ is a polynomial of degree $n-1$.
 :::
 
@@ -166,7 +166,7 @@ $$P(x)=(x-a)Q(x)+P(a).$$
 So the remainder on division by $x-a$ is the value $P(a)$.
 :::
 
-__Proof.__ In $P(x)-P(a)$ the constant terms cancel. What is left is a sum of terms $a_k(x^k-a^k)$ with $k\ge1$. Each of them has the factor $x-a$, by the theorem on equal powers (A1.9). Take this factor out, and $Q$ is left. Its degree is $n-1$ by the {{ref:thm-deg}}. If $P(x)=(x-a)Q(x)+r$ is any such equation, put $x=a$: then $r=P(a)$. $\square$
+__Proof.__ In $P(x)-P(a)$ the constant terms cancel. What is left is a sum of terms $a_k(x^k-a^k)$ with $k\ge1$. Each of them has the factor $x-a$, by the theorem on equal powers (A1.9). Take this factor out, and $Q$ is left. Its degree is $n-1$ by {{ref:thm-deg}}. If $P(x)=(x-a)Q(x)+r$ is any such equation, put $x=a$: then $r=P(a)$. $\square$
 
 So we find a remainder without dividing. For $x+3$ we have $a=-3$.
 
@@ -186,20 +186,20 @@ If even $(x-a)^2$ is a factor of $P(x)$, we call $a$ a __double root__. Near suc
 
 {{ref:fig:cubic}} shows both cases. At a simple root the graph crosses the axis. At a double root it only touches it.
 
-:::theorem thm-root | Number of roots | theorem on the number of roots
+:::theorem thm-root | Number of roots
 A polynomial of degree $n$ has at most $n$ different roots. So if two polynomials of degree at most $n$ have the same values at $n+1$ different numbers, then they have the same coefficients.
 :::
 
-__Proof.__ If there were $n+1$ different roots, then the product of $n+1$ factors $x-a_i$ would be a factor of $P(x)$. By the {{ref:thm-deg}} the degree of $P$ would be at least $n+1$. For the second statement look at the difference of the two polynomials. It has at least $n+1$ roots. If it had any coefficient other than $0$, its degree would be at most $n$, and it could have only $n$ roots. So all its coefficients are $0$. $\square$
+__Proof.__ If there were $n+1$ different roots, then the product of $n+1$ factors $x-a_i$ would be a factor of $P(x)$. By {{ref:thm-deg}} the degree of $P$ would be at least $n+1$. For the second statement look at the difference of the two polynomials. It has at least $n+1$ roots. If it had any coefficient other than $0$, its degree would be at most $n$, and it could have only $n$ roots. So all its coefficients are $0$. $\square$
 
 This is the promised proof: two polynomials that agree for all $x$ have the same coefficients. It also corrects the trick of the opening. Two values do not determine a polynomial if we know nothing about its coefficients. But if we know that the degree is at most $1$, two values are enough.
 
 ### Roots and coefficients
 
-In A1.5 we read the sum and the product of two roots from a quadratic equation. For three roots multiply out:
+In Chapter A1.5 we read the sum and the product of two roots from a quadratic equation. For three roots multiply out:
 $$\begin{aligned}(x-r)(x-s)(x-t)=x^3&-(r+s+t)x^2\\&+(rs+rt+st)x-rst.\end{aligned}$$
 
-:::theorem thm-cub | Roots and coefficients | theorem on roots and coefficients
+:::theorem thm-cub | Roots and coefficients
 Let $r,s,t$ be the three roots of $ax^3+bx^2+cx+d$ with $a\ne0$. Then
 $$\begin{aligned}r+s+t&=-\frac ba,\\rs+rt+st&=\frac ca,\\rst&=-\frac da.\end{aligned}$$
 In every degree $n$ the sum of the $n$ roots is $-\frac{a_{n-1}}{a_n}$.
@@ -207,13 +207,13 @@ In every degree $n$ the sum of the $n$ roots is $-\frac{a_{n-1}}{a_n}$.
 
 __Proof.__ The polynomial is $a(x-r)(x-s)(x-t)$. Compare its coefficients with the product above. For the degree $n$ multiply out $a_n(x-r_1)\cdots(x-r_n)$. A term with $x^{n-1}$ takes $x$ from all brackets except one, and $-r_i$ from this one. So the coefficient of $x^{n-1}$ is $-a_n(r_1+\dots+r_n)$. $\square$
 
-Here a double root counts twice. In A1.5 we saw that some quadratic equations have only complex solutions. With complex numbers every polynomial of degree $n\ge1$ can be written as $a_n(x-r_1)\cdots(x-r_n)$. This is the __fundamental theorem of algebra__. Its proof needs tools from outside algebra, and we use it without proof. So "all solutions" of an equation of degree $5$ are always five solutions, if we count double roots twice and include complex ones. The complete formulas for higher degrees follow in A2.13.
+Here a double root counts twice. In Chapter A1.5 we saw that some quadratic equations have only complex solutions. With complex numbers every polynomial of degree $n\ge1$ can be written as $a_n(x-r_1)\cdots(x-r_n)$. This is the __fundamental theorem of algebra__. Its proof needs tools from outside algebra, and we use it without proof. So "all solutions" of an equation of degree $5$ are always five solutions, if we count double roots twice and include complex ones. The complete formulas for higher degrees follow in Chapter A2.13.
 
 ### Finding a first root
 
 How do we find a root of $x^3-4x^2+x+6$? If all coefficients are integers, there are only a few integers to test.
 
-:::theorem thm-int | Integer roots | theorem on integer roots
+:::theorem thm-int | Integer roots
 Let $P$ have integer coefficients. Then every integer root of $P$ is a divisor of the constant term $a_0$.
 :::
 
@@ -322,7 +322,7 @@ $$x^2+y^2=s^2-2p,\qquad\frac1x+\frac1y=\frac sp.$$
 
 For higher powers there is a rule that needs only the two values before.
 
-:::theorem thm-pow | Power sums | theorem on power sums
+:::theorem thm-pow | Power sums
 Let $x+y=s$, $xy=p$ and $S_n=x^n+y^n$. Then for all $n\ge1$
 $$S_{n+1}=s\,S_n-p\,S_{n-1},$$
 with $S_0=2$ and $S_1=s$ (for $x,y\ne0$).
@@ -340,7 +340,7 @@ To jump quickly to the exponents $2,4,8,\dots$, square again and again: from $x^
 
 Not every value of $s$ is possible. For real $x$ we have $s\ge2$ or $s\le-2$ (A1.7). If $s=1$, then $x$ is complex, but the formulas are still true.
 
-Some equations have the same coefficients from left and from right. We solved $2x^4-9x^3+14x^2-9x+2=0$ in A1.7.2: divide by $x^2$, put the partners together and use $s=x+\frac1x$. The four solutions there are $1$ (twice), $2$ and $\frac12$. The two different values $2$ and $\frac12$ belong to the same $s$, because the equation does not change when $x$ is replaced by $\frac1x$.
+Some equations have the same coefficients from left and from right. We solved $2x^4-9x^3+14x^2-9x+2=0$ in Section A1.7.2: divide by $x^2$, put the partners together and use $s=x+\frac1x$. The four solutions there are $1$ (twice), $2$ and $\frac12$. The two different values $2$ and $\frac12$ belong to the same $s$, because the equation does not change when $x$ is replaced by $\frac1x$.
 
 ### Moving the variable
 
@@ -486,7 +486,7 @@ Each change of the representation can lose or add solutions. After squaring we m
 {{item:m-00a}}`
     },
     "A1.10.5": {
-      body: String.raw`In A1.10.2 we divided by $x-a$. Now we divide by any polynomial. It works like the long division of numbers. In each step we look only at the leading terms.
+      body: String.raw`In Section A1.10.2 we divided by $x-a$. Now we divide by any polynomial. It works like the long division of numbers. In each step we look only at the leading terms.
 
 Divide $x^3-2x+1$ by $x-1$. Write the missing power as $0x^2$, so that equal powers stay in one column.
 $$\begin{array}{r|rrrr}&x^3&+0x^2&-2x&+1\\x^2\cdot(x-1)&x^3&-x^2&&\\\hline&&x^2&-2x&+1\\x\cdot(x-1)&&x^2&-x&\\\hline&&&-x&+1\\-1\cdot(x-1)&&&-x&+1\\\hline&&&&0\end{array}$$
@@ -499,7 +499,7 @@ So $x^3-2x+1=(x-1)(x^2+x-1)$. The test is quick: the value at $x=1$ is $1-2+1=0$
 
 We stop as soon as the rest has a smaller degree than the divisor. When we divide by $x^2+1$, the remainder can still contain $x$.
 
-:::theorem thm-div | Division with remainder | theorem on division
+:::theorem thm-div | Division with remainder
 Let $P$ and $D$ be polynomials, and let $D$ have the degree $d\ge1$. Then there is exactly one pair of polynomials $Q$, $R$ with
 $$P(x)=D(x)Q(x)+R(x),$$
 where $R$ is $0$ or has a degree smaller than $d$. If all coefficients of $P$ and $D$ are rational, then so are those of $Q$ and $R$.
@@ -805,7 +805,7 @@ With four equations for $a,b,c,d$ we would get the same result, but with much mo
     "ex-10a": {
       kind: "example", slug: "2010-amc-10a-21",
       title: "Roots that divide the constant term",
-      solution: String.raw`By the {{ref:thm-cub}} the product of the zeros is $2010$ and their sum is $a$. We have $2010=2\cdot3\cdot5\cdot67$. One of the zeros is a multiple of $67$. If it is $67$, the other two have the product $30$, and their sum is smallest for $5$ and $6$. This gives $67+5+6=78$. If it is at least $134$, the sum is larger.
+      solution: String.raw`By {{ref:thm-cub}} the product of the zeros is $2010$ and their sum is $a$. We have $2010=2\cdot3\cdot5\cdot67$. One of the zeros is a multiple of $67$. If it is $67$, the other two have the product $30$, and their sum is smallest for $5$ and $6$. This gives $67+5+6=78$. If it is at least $134$, the sum is larger.
 
 So the smallest $a$ is $78$, choice (A). For the zeros $5,6,67$ the coefficient $b$ is $30+335+402=767$, so such a polynomial exists.`
     },

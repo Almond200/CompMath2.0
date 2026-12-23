@@ -33,7 +33,7 @@ Now walk once around the polygon, as in {{ref:fig:turn}}. At every corner we tur
 
 {{fig:turn}}
 
-:::theorem thm-poly | Angles of a polygon | polygon angle sums
+:::theorem thm-poly | Angles of a polygon | ; polygon angle sums
 In a convex polygon with $n$ sides,
 
 - the interior angles have the sum $(n-2)\cdot180^\circ$;
@@ -52,7 +52,7 @@ The regular hexagon is special. Its triangles have the angle $60^\circ$ at $O$, 
 
 {{fig:hexa}}
 
-:::theorem thm-hexa | The regular hexagon | regular hexagon facts
+:::theorem thm-hexa | The regular hexagon | ; regular hexagon facts
 A regular hexagon with side $s$ is made of six equilateral triangles with side $s$. Its long diagonals are $2s$, its circumradius is $s$, its apothem is $\frac{\sqrt3}2s$, and its area is $\frac{3\sqrt3}2s^2$.
 :::
 
@@ -112,7 +112,7 @@ Let $M$ be a point of a chord $AB$ in a circle with center $O$ and radius $R$, a
 
 So through a point $P$ inside the circle, other than $O$, there is exactly one chord with midpoint $P$: the one perpendicular to $OP$. And the closer a chord is to the center, the longer it is.
 
-A line can also just touch the circle. From G1.6.2 we know both directions: a tangent is perpendicular to the radius at the contact point, and a line perpendicular to a radius at its end on the circle is a tangent.
+A line can also just touch the circle. From Section G1.6.2 we know both directions: a tangent is perpendicular to the radius at the contact point, and a line perpendicular to a radius at its end on the circle is a tangent.
 
 ### Two circles
 
@@ -128,7 +128,7 @@ Next take a line that touches both circles, with both on the same side: a __comm
 
 In {{ref:fig:ext}} we slide $AB$ along the radii until it goes through $P$. That makes a rectangle $ABPK$ and a right triangle $OKP$ with one leg $R-r$.
 
-:::theorem thm-two | Two circles | two-circle facts
+:::theorem thm-two | Two circles | ; two-circle facts
 Let two circles have radii $R\ge r$ and centers $d$ apart.
 
 - If they are tangent from outside, $d=R+r$. If one is inside the other and tangent to it, $d=R-r$. In both cases the centers and the contact point are on one line.
@@ -279,7 +279,7 @@ This is worth reading slowly. The size of $\angle APB$ does not depend on where 
 
 {{fig:same}}
 
-:::corollary cor-same | Angles on the same chord | same-chord angles
+:::corollary cor-same | Angles on the same chord | ; same-chord angles
 Let $AB$ be a chord of a circle.
 
 - All points on the same side of $AB$ see the chord under the same angle.
@@ -387,7 +387,7 @@ For a tangent outside, use the third line in place of an inscribed angle in the 
     "G1.7.6": {
       body: String.raw`From a vertex of a triangle, the two tangent segments to the incircle are equal (G1.6.2). The triangle had no part in that. For any point $P$ outside a circle, with contact points $A$ and $B$, the right triangles $OAP$ and $OBP$ in {{ref:fig:ptan}} share the hypotenuse $OP$ and have equal legs $OA$ and $OB$.
 
-:::theorem thm-from | Tangents from a point | tangents from a point
+:::theorem thm-from | Tangents from a point | ; tangents from a point
 The two tangent segments from a point $P$ to a circle are equal, and the line $OP$ halves the angle between them. If the radius is $r$, their length is $\sqrt{OP^2-r^2}$.
 :::
 
@@ -945,7 +945,7 @@ The angle sees the arc from $10$ to $12$. Two hours are $\frac2{12}$ of the circ
 
 The other sides are $\frac35\cdot6=3.6$ and $\frac45\cdot6=4.8$, and the area is $\frac12\cdot3.6\cdot4.8=8.64$, choice (A).
 
-Thales' theorem is used backward here. We already met this direction in G1.6.1.`
+Thales' theorem is used backward here. We already met this direction in Section G1.6.1.`
     },
     "p-10b": {
       kind: "practice", slug: "2010-amc-10b-6", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1357,7 +1357,7 @@ The arrow points up again when $3\theta=360^\circ$. So $\theta=120^\circ$, which
 
 {{fig:hmmt22}}
 
-So $OM_1=20$, $OM_2=15$ and $M_1M_2=25$. Let $F$ be the foot of the perpendicular from $O$ to $M_1M_2$. By the altitude theorem of G1.4.3, $M_1F=\frac{400}{25}=16$ and $M_2F=\frac{225}{25}=9$.
+So $OM_1=20$, $OM_2=15$ and $M_1M_2=25$. Let $F$ be the foot of the perpendicular from $O$ to $M_1M_2$. By the altitude theorem (G1.4.3), $M_1F=\frac{400}{25}=16$ and $M_2F=\frac{225}{25}=9$.
 
 $F$ is also the midpoint of the chord $AB$, so $FA=FB$. Therefore
 $$BM_2-AM_1=(FB-9)-(FA-16)=7.$$

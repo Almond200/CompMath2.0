@@ -24,7 +24,7 @@ The equations of this chapter are short. The work comes before them: which quant
 
 Twelve cookies are shared. With $2$ children each gets $6$, with $3$ children $4$, and with $6$ children $2$. If the number of children is doubled, each share is halved. Here the product is always $12$.
 
-:::theorem thm-var | Direct, inverse and joint variation | theorem on variation
+:::theorem thm-var | Direct, inverse and joint variation
 Let $k$ be a constant that is not $0$.
 
 - $y$ is __directly proportional__ to $x$ if $y=kx$. Then $\frac yx=k$ for all pairs with $x\ne0$. If $x$ is multiplied by $c$, so is $y$.
@@ -56,7 +56,7 @@ Four pumps empty a pool in $6$ hours. How long do $3$ pumps need? The whole job 
 
 The __ratio__ $a:b$ is the quotient $\frac ab$. If $a:b=2:3$, we do not know $a$ and $b$, but we can write $a=2k$ and $b=3k$ with the same $k$. The whole is $5k$, so $a$ is $\frac25$ of it. This also works for three quantities: $x:y:z=2:3:5$ means $x=2k$, $y=3k$, $z=5k$.
 
-:::theorem thm-eqr | Equal ratios can be added | theorem on equal ratios
+:::theorem thm-eqr | Equal ratios can be added
 If $\frac ab=\frac cd=k$ and $b+d\ne0$, then $\frac{a+c}{b+d}=k$.
 :::
 
@@ -144,7 +144,7 @@ Ann paints a fence in $6$ hours, Ben in $3$ hours. Together they do __not__ need
 
 {{fig:work}}
 
-:::theorem thm-work | Working together | theorem on work
+:::theorem thm-work | Working together
 Alone, one worker needs $a$ hours for a job and another $b$ hours. If both keep their rates, they finish the fraction $\frac1a+\frac1b$ of the job per hour together, and they need
 $$\frac1{\frac1a+\frac1b}=\frac{ab}{a+b}$$
 hours.
@@ -156,7 +156,7 @@ A leak is a worker with a negative rate. A pipe that fills a tank in $4$ hours a
 
 Two people move on the same road. It is often easier to look at the distance between them than at the two positions.
 
-:::theorem thm-gap | Relative speed | theorem on the gap
+:::theorem thm-gap | Relative speed
 Two people move on a line with speeds $u>v$.
 
 - If they move toward each other, the gap shrinks at the rate $u+v$.
@@ -252,7 +252,7 @@ Count the sugar and not the percentages. The first juice contains $0.2$ liters o
 
 What does not change when we mix is the amount of the pure substance. So we translate every percentage into an amount, add, and only then divide.
 
-:::theorem thm-mix | Weighted average | theorem on weighted averages
+:::theorem thm-mix | Weighted average
 Quantities $m$ and $n$ (positive) have the values $p$ and $q$ per unit. Together they have the value
 $$w=\frac{mp+nq}{m+n}$$
 per unit. If $p<q$, then $p<w<q$, and
@@ -361,7 +361,7 @@ $$49.5\le v<50.5.$$
 
 We use the usual convention: a number exactly in the middle is rounded up. So the left end in {{ref:fig:round}} belongs to the interval and the right end does not. In $3$ hours the distance is then at least $148.5$ and less than $151.5$ kilometers. The error of the distance is three times the error of the speed.
 
-:::theorem thm-range | Ranges of results | theorem on ranges
+:::theorem thm-range | Ranges of results
 Let $a_1\le a\le a_2$ and $b_1\le b\le b_2$ with all numbers positive. Then
 
 - $a_1+b_1\le a+b\le a_2+b_2$ and $a_1b_1\le ab\le a_2b_2$,
@@ -445,7 +445,7 @@ After the first change it is $120$ dollars. The second change takes $20\%$ of $1
 
 The two percentages have different bases ({{ref:fig:pct}}). It is easier to think in factors. "$20\%$ more" means "times $1.2$", and "$20\%$ less" means "times $0.8$".
 
-:::theorem thm-pct | Percent changes multiply | theorem on percent changes
+:::theorem thm-pct | Percent changes multiply
 A change by $+p\%$ multiplies a quantity by $1+\frac p{100}$, and a change by $-p\%$ multiplies it by $1-\frac p{100}$. Changes one after another multiply their factors, and the order has no influence on the result.
 :::
 
@@ -551,7 +551,7 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 {{item:pf-pct}}`
     },
     "A1.3.6": {
-      body: String.raw`In A1.3.2 every person had one speed. Now the speed changes on the way, or the ground itself moves.
+      body: String.raw`In Section A1.3.2 every person had one speed. Now the speed changes on the way, or the ground itself moves.
 
 A bus drives $60$ kilometers at $20$ kilometers per hour on a bad road, and then $60$ kilometers at $60$ on a good one. Make a table, one line per stage, with distance, speed and time:
 
@@ -563,13 +563,13 @@ The average speed is $30$ kilometers per hour and not $40$. The slow stage lasts
 
 {{fig:legs}}
 
-:::theorem thm-avg | Average of two speeds | theorem on average speed
+:::theorem thm-avg | Average of two speeds
 If the speeds $u$ and $v$ last for equal __times__, the average speed is $\frac{u+v}2$. If they are used for equal __distances__, the average speed is $\frac{2uv}{u+v}$.
 :::
 
 __Proof.__ For equal times $t$ the distance is $ut+vt$ in the time $2t$. For equal distances $d$ the time is $\frac du+\frac dv=\frac{d(u+v)}{uv}$ for the distance $2d$. Divide, and $d$ goes away. $\square$
 
-In fact the average speed is the weighted average of A1.3.3, and the weights are the times.
+In fact the average speed is the weighted average of Section A1.3.3, and the weights are the times.
 
 ### Stages and waiting
 
@@ -585,11 +585,11 @@ A swimmer who does nothing is carried along by the river. So speeds have to be a
 
 {{fig:river}}
 
-:::theorem thm-cur | Speeds with a current | theorem on currents
+:::theorem thm-cur | Speeds with a current
 A boat has the speed $b$ in still water, and the river flows with speed $c<b$. Measured from the bank, the boat has the speed $b+c$ downstream and $b-c$ upstream.
 :::
 
-Half the sum of the two speeds is $b$, and half the difference is $c$, by the sum-and-difference rule of A1.2.3. An escalator or a moving walkway is a river, too. There the unit can be a step. In the time in which a person takes $s$ steps, the escalator adds or removes its own steps.
+Half the sum of the two speeds is $b$, and half the difference is $c$, by the sum-and-difference rule (A1.2.3). An escalator or a moving walkway is a river, too. There the unit can be a step. In the time in which a person takes $s$ steps, the escalator adds or removes its own steps.
 
 We may also choose to measure everything from the water. Then the river stands still, a raft does not move, and the boat has the speed $b$ in both directions. Such a choice is called a __frame of reference__. The time until two boats meet is the same in every frame. The distances are not, so one calculation must not mix them.
 
@@ -902,7 +902,7 @@ So $x=4$, $y=6$, $z=8$. Check: $20-6+8=22$.`
 
 Subtract the second from the first: $b=\frac13$. Subtract the third from the first: $a=\frac12$. So $a+b=\frac56$, and the time is $\frac65=1.2$ hours, choice (C).
 
-As in A1.2.6, the target needed only a combination of the equations.`
+As in Section A1.2.6, the target needed only a combination of the equations.`
     },
     "ex-05j": {
       kind: "example", slug: "2005-amc-10a-7",
@@ -1076,7 +1076,7 @@ Multiply by all denominators: $2x(2x+7)=(x+6)(x+1)$. This gives $3x^2+7x-6=0$, o
     "pf-work": {
       kind: "practice", proof: true,
       problem: String.raw`One worker needs $a$ hours for a job, another $b$ hours, and $a<b$. Show that together they need more than $\frac a2$ and less than $\frac b2$ hours.`,
-      solution: String.raw`The time together is $T=\frac{ab}{a+b}$ by the {{ref:thm-work}}.
+      solution: String.raw`The time together is $T=\frac{ab}{a+b}$ by {{ref:thm-work}}.
 
 From $a<b$ we get $a+b<2b$. A smaller denominator makes the fraction larger, so $T>\frac{ab}{2b}=\frac a2$. In the same way $a+b>2a$ gives $T<\frac{ab}{2a}=\frac b2$.
 
@@ -1254,7 +1254,7 @@ On Friday it is more than $\frac34$ for the first time, choice (D).`
 
 - Show that $w-p=\frac{n(q-p)}{m+n}$.
 - Now $m$ becomes larger, while $p$, $q$ and $n$ stay. What happens to $w$? Can $w$ become equal to $p$?`,
-      solution: String.raw`By the {{ref:thm-mix}} $w=\frac{mp+nq}{m+n}$. Subtract $p=\frac{mp+np}{m+n}$:
+      solution: String.raw`By {{ref:thm-mix}} $w=\frac{mp+nq}{m+n}$. Subtract $p=\frac{mp+np}{m+n}$:
 $$w-p=\frac{nq-np}{m+n}=\frac{n(q-p)}{m+n}.$$
 
 If $m$ grows, only the denominator changes, and the fraction becomes smaller. So $w$ moves toward $p$. But the numerator $n(q-p)$ is positive, so $w-p$ is always positive. The common average never reaches $p$, however large the first group is.`
@@ -1417,7 +1417,7 @@ true minutes. The $26$ extra minutes are paid at $6$ dollars per hour, that is $
       problem: String.raw`Two positive quantities $A$ and $B$ are measured, and each measured value lies between $0.99$ and $1.01$ times the true value. Show that the product of the measured values differs from $AB$ by at most $2.01\%$, and the quotient from $\frac AB$ by less than $2.1\%$.`,
       solution: String.raw`Let the measured values be $aA$ and $bB$ with $0.99\le a,b\le1.01$.
 
-The product is $ab\cdot AB$. By the {{ref:thm-range}} $ab$ lies between $0.99^2=0.9801$ and $1.01^2=1.0201$. So it differs from $1$ by at most $0.0201$.
+The product is $ab\cdot AB$. By {{ref:thm-range}} $ab$ lies between $0.99^2=0.9801$ and $1.01^2=1.0201$. So it differs from $1$ by at most $0.0201$.
 
 The quotient is $\frac ab\cdot\frac AB$, and $\frac ab$ lies between $\frac{0.99}{1.01}$ and $\frac{1.01}{0.99}$. Now
 $$\begin{aligned}\frac{1.01}{0.99}&=1+\frac2{99}<1.021,\\\frac{0.99}{1.01}&=1-\frac2{101}>0.979.\end{aligned}$$
@@ -1628,7 +1628,7 @@ In the other order the same two factors are multiplied. The result is the same.`
       title: "The simplest round trip",
       solution: String.raw`The distance is not given, so choose one that makes the times easy: $20$ miles up and $20$ miles down. Up takes $2$ hours and down $1$ hour. These are $40$ miles in $3$ hours, and the average is $13\frac13$ mph, choice (B).
 
-The {{ref:thm-avg}} gives $\frac{2\cdot10\cdot20}{30}=\frac{40}3$ as well. Choice (D) is the mean of the speeds. The true value is closer to the slower speed, because the car spent more time with it.`
+{{ref:thm-avg}} gives $\frac{2\cdot10\cdot20}{30}=\frac{40}3$ as well. Choice (D) is the mean of the speeds. The true value is closer to the slower speed, because the car spent more time with it.`
     },
     "ex-06s": {
       kind: "example", slug: "2006-hmmt-february-algebra-1",

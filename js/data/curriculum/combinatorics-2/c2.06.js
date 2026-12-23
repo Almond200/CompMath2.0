@@ -17,13 +17,13 @@ That repair is the whole chapter. Every count in it is made by building the obje
 - The sum rule for paths and the walk recursion on a graph (C2.5.3), and recurrences from the last piece (C2.5.1).
 - First- and last-step recursion (C1.8); organized casework (C2.1).
 - Probability as a ratio of equally likely outcomes (C1.5).
-- Matrix multiplication (A2.21) for the last part of C2.6.6 only.`
+- Matrix multiplication (A2.21) for the last part of Section C2.6.6 only.`
   },
   sections: {
     "C2.6.1": {
       body: String.raw`Build an object one step at a time: a string letter by letter, a path step by step, a tiling column by column. In every construction in this chapter each object is built by exactly one sequence of steps, so counting objects is counting step sequences.
 
-:::definition def-state | State | state; state graph; transition
+:::definition def-state | State | ; state; state graph; transition
 A __state__ for a step-by-step construction is a label attached to every partial object such that (i) which steps may come next, and the label after each of them, depend only on the label; and (ii) whether the partial object is already a finished object depends only on the label. The __state graph__ has a vertex for each label and, for each label $s$ and each step allowed from $s$, an arrow (a __transition__) from $s$ to the label after that step. The label of the empty object is the __start__, and the labels of finished objects are __accepting__.
 :::
 
@@ -38,7 +38,7 @@ In the opening problem the point reached is not a state: $RRU$ and $RUR$ have th
 
 The first entry at a point is the total at the point to its left (any path may continue with $R$); the second is the first entry at the point below (only a path that ended with $R$ may continue with $U$; the start, with no last step, counts as ending in $R$). At $(4,4)$ there are $1+4=5$ paths, as the opening found by placing the $U$ steps in gaps.
 
-:::theorem thm-state | Counting by states | state recursion; counting by states
+:::theorem thm-state | Counting by states | ; state recursion; counting by states
 For a construction with a state, let $N_k(t)$ be the number of partial objects built in $k$ steps whose state is $t$. Then $N_0$ is $1$ at the start and $0$ elsewhere,
 $$N_{k+1}(t)=\sum_{\text{arrows }s\to t}N_k(s),$$
 and the number of finished objects built in $k$ steps is the sum of $N_k(t)$ over the accepting states $t$.
@@ -46,7 +46,7 @@ and the number of finished objects built in $k$ steps is the sum of $N_k(t)$ ove
 
 __Proof.__ Send a partial object built by the steps $\sigma_1,\dots,\sigma_k$ to the walk in the state graph that begins at the start and whose $i$-th arrow is the arrow for $\sigma_i$ out of the vertex reached so far. By induction on $i$, the vertex reached after $i-1$ arrows is the state of the object after $i-1$ steps; then, by (i), $\sigma_i$ is allowed there and its arrow leads to the state after $i$ steps. So the image is a walk, and it ends at the object's state. Different step sequences give different walks, since at the first step where they differ they use different arrows out of the same vertex. Every walk from the start arises, since reading its arrows in order gives steps that are allowed one after another, by (i) again. So the partial objects with $k$ steps and state $t$ correspond one-to-one to the walks of $k$ arrows from the start to $t$. Sorting those walks by their last arrow $s\to t$, each is a walk of $k$ arrows to $s$ followed by that arrow, which gives the sum. By (ii) the finished objects are those whose state is accepting. $\square$
 
-The sum rule for paths of C2.5.3 is the case in which the state is the point, and the walk recursion of C2.5.3 is the case in which the state graph is the graph itself. What is new is the freedom to choose the label, and with it the obligation to check (i) and (ii); the proof shows that once they hold, the table cannot be wrong.
+The sum rule for paths of Section C2.5.3 is the case in which the state is the point, and the walk recursion (C2.5.3) is the case in which the state graph is the graph itself. What is new is the freedom to choose the label, and with it the obligation to check (i) and (ii); the proof shows that once they hold, the table cannot be wrong.
 
 {{item:c-letter}}
 
@@ -69,7 +69,7 @@ The sum rule for paths of C2.5.3 is the case in which the state is the point, an
 
 ### Too little information
 
-:::theorem thm-future | Same state, same future | same state, same future
+:::theorem thm-future | Same state, same future | ; same state, same future
 If a labeling is a state, then two partial objects with the same state can be finished by exactly the same sequences of steps.
 :::
 
@@ -85,7 +85,7 @@ So to show that a proposed label is __not__ a state, it is enough to find two pa
 
 In the row of seven squares the state "last color" has three values, but each of them sends exactly two arrows, so the three can be counted as one. The general rule:
 
-:::theorem thm-merge | Merging states | merging states
+:::theorem thm-merge | Merging states | ; merging states
 Split the states of a state graph into groups. Suppose that whenever $s$ and $s'$ lie in the same group $H$, then for every group $G$ the number of arrows from $s$ into $G$ equals the number from $s'$ into $G$ (call it $a(H,G)$), and $s$ and $s'$ are both accepting or both not. Let $M_k(G)$ be the sum of $N_k(t)$ over the states $t$ in $G$. Then
 $$M_{k+1}(G)=\sum_{H}a(H,G)\,M_k(H).$$
 :::
@@ -119,7 +119,7 @@ The groups behave like states of a smaller graph, with $a(H,G)$ arrows from $H$ 
 
 The words $HH$ and $HT$ have the same length and give very different counts ($55$ against $9$ for length $8$). The difference is how each word overlaps itself, and the state shows it. To avoid a word, remember how much of the word you are in the middle of.
 
-:::theorem thm-pattern | States for a forbidden word | prefix state; forbidden-word automaton
+:::theorem thm-pattern | States for a forbidden word | ; prefix state; forbidden-word automaton
 Let $w$ be a word of length $m$. For a string $s$ that does not contain $w$, let $u(s)$ be the longest ending of $s$ that is also a beginning of $w$ (possibly empty; its length is less than $m$). Then $u$ is a state for building strings that avoid $w$ letter by letter. Adding the letter $c$ is forbidden exactly when $u(s)\,c=w$, and otherwise $u(sc)$ is the longest ending of $u(s)\,c$ that is a beginning of $w$.
 :::
 
@@ -177,7 +177,7 @@ The same idea handles boards with other pieces. The pieces decide which profiles
 
 {{item:c-diag}}
 
-The numbers on the diagonal, $1,1,2,5,14$, are the __Catalan numbers__. They count paths that stay on one side of a diagonal, and also ballot sequences in which one candidate is never behind, as in the score sequences of C2.5.4. Their formula, and the many other objects they count, are in Sections C2.7.3 and C2.7.5; here they are only computed. A reflection argument gives a formula when the region is a half-plane. The table works for any region.
+The numbers on the diagonal, $1,1,2,5,14$, are the __Catalan numbers__. They count paths that stay on one side of a diagonal, and also ballot sequences in which one candidate is never behind, as in the score sequences of Section C2.5.4. Their formula, and the many other objects they count, are in Sections C2.7.3 and C2.7.5; here they are only computed. A reflection argument gives a formula when the region is a half-plane. The table works for any region.
 
 ### Paths in a strip
 
@@ -214,7 +214,7 @@ For every $k\ge0$, $N_k=N_0T^k$, and the entry $(T^k)_{st}$ is the number of wal
 
 __Proof.__ {{ref:thm-state}} says $N_{k+1}(t)=\sum_s N_k(s)\,T_{st}$, which is the row vector $N_k$ times $T$; by induction $N_k=N_0T^k$. Taking $N_0$ to be $1$ at $s$ and $0$ elsewhere, $N_k(t)$ counts walks of $k$ arrows from $s$ to $t$ (the construction whose start is $s$), and it equals $(N_0T^k)_t=(T^k)_{st}$. Summing the diagonal entries counts the closed walks from each state. $\square$
 
-The table of the earlier sections is this product computed one row at a time, and by hand that is usually the best way to compute it. The matrix form is useful for two things. First, rings: a coloring of a ring of $n$ positions under a rule about neighbors is a closed walk of $n$ arrows in the state graph, so ring counts are traces. With $k$ colors and neighbors different, $T$ is the $k\times k$ matrix with $0$ on the diagonal and $1$ elsewhere, and $\operatorname{tr}T^n$ is the ring count $(k-1)^n+(-1)^n(k-1)$ of C2.5.2; the eigenvalues of $T$ (A2.21) give that formula directly. Second, recurrences: each state count satisfies one linear recurrence, which can be found by eliminating states.
+The table of the earlier sections is this product computed one row at a time, and by hand that is usually the best way to compute it. The matrix form is useful for two things. First, rings: a coloring of a ring of $n$ positions under a rule about neighbors is a closed walk of $n$ arrows in the state graph, so ring counts are traces. With $k$ colors and neighbors different, $T$ is the $k\times k$ matrix with $0$ on the diagonal and $1$ elsewhere, and $\operatorname{tr}T^n$ is the ring count $(k-1)^n+(-1)^n(k-1)$ of Section C2.5.2; the eigenvalues of $T$ (A2.21) give that formula directly. Second, recurrences: each state count satisfies one linear recurrence, which can be found by eliminating states.
 
 {{item:c-matrix}}
 
@@ -493,7 +493,7 @@ __The table.__ $a$ stays $1$ (only the all-$T$ string), and from $(b,c)=(0,0)$:
 | $b$ | $1$ | $2$ | $4$ | $7$ | $12$ | $20$ | $33$ | $54$ | $88$ | $143$ | $232$ |
 | $c$ | $0$ | $1$ | $2$ | $4$ | $7$ | $12$ | $20$ | $33$ | $54$ | $88$ | $143$ |
 
-So $143$ sequences of $11$ flips end in state $HT$, and the probability is $\dfrac{143}{2^{12}}=\dfrac{143}{4096}$. Random processes of this kind, and their expected waiting times, are the subject of C2.10.`
+So $143$ sequences of $11$ flips end in state $HT$, and the probability is $\dfrac{143}{2^{12}}=\dfrac{143}{4096}$. Random processes of this kind, and their expected waiting times, are the subject of Chapter C2.10.`
     },
     "p-mbmt24": {
       kind: "practice", slug: "2024-mbmt-upper-counting-8",

@@ -19,7 +19,7 @@ Section 1 sets up the column equations and the bounds on carries for any number 
 
 ### What you need
 
-The chapter uses numerals as polynomials in the base, digit-sum tests and decimal periods (N2.10.1–3), the carries of N2.5.3, and the Möbius inversion of N3.4.4.
+The chapter uses numerals as polynomials in the base, digit-sum tests and decimal periods (N2.10.1–3), the carries of Section N2.5.3, and the Möbius inversion of Section N3.4.4.
 
 - The numeral $\left(d_k\dots d_1d_0\right)_b$ has the value $d_kb^k+\dots+d_1b+d_0$ (N2.10.2).
 - $n\equiv S(n)\pmod9$ and $n\equiv A(n)\pmod{11}$, where $S(n)$ is the digit sum and $A(n)=d_0-d_1+d_2-\cdots$ the alternating digit sum (N2.10.2).
@@ -112,7 +112,7 @@ Each difference of a pair is between $-9$ and $9$, and the size of the result bo
     "N3.8.3": {
       body: String.raw`### Summing the column equations
 
-N2.10.3 proved that adding two numbers lowers the digit sum by $b-1$ for each carry. Summing the column equations of {{ref:column}} with different weights gives that fact for any number of summands, and a second fact for the alternating digit sum. Write $S(x)$ for the digit sum of $x$ in base $10$, and
+Section N2.10.3 proved that adding two numbers lowers the digit sum by $b-1$ for each carry. Summing the column equations of {{ref:column}} with different weights gives that fact for any number of summands, and a second fact for the alternating digit sum. Write $S(x)$ for the digit sum of $x$ in base $10$, and
 $$A(x)=x_0-x_1+x_2-x_3+\cdots$$
 for its alternating digit sum read from the units digit, so that $A(x)\equiv x\pmod{11}$.
 
@@ -160,7 +160,7 @@ Part 3 describes how digit sums move along consecutive integers: up by one, exce
     "N3.8.4": {
       body: String.raw`### Rotating a block
 
-N2.10.4 showed that the repeating block of $\frac1n$ is $\frac{10^k-1}n$ and that rotating a repeating block multiplies the fraction by a power of $10$. Here the block itself is the object. A __word__ of length $k$ in base $b$ is a string of $k$ digits, leading zeros allowed. Its value $W$ satisfies $0\le W\le b^k-1$. Moving the first digit to the end is the __rotation__ of the word.
+Section N2.10.4 showed that the repeating block of $\frac1n$ is $\frac{10^k-1}n$ and that rotating a repeating block multiplies the fraction by a power of $10$. Here the block itself is the object. A __word__ of length $k$ in base $b$ is a string of $k$ digits, leading zeros allowed. Its value $W$ satisfies $0\le W\le b^k-1$. Moving the first digit to the end is the __rotation__ of the word.
 
 :::theorem rotate | Rotation is multiplication modulo $b^k-1$
 Let $W$ be the value of a word of length $k$ in base $b$, and $M=b^k-1$.

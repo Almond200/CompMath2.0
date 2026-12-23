@@ -6,18 +6,18 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-2/A2.16"] = {
   title: "Trigonometric Identities I",
   opening: {
-    body: String.raw`A wheel of radius $1$ turns about its center. A marker on the rim starts level with the center, on the right, and the wheel turns counterclockwise. After $40^\circ$ of turning the marker is $\sin40^\circ$ above the center, by the unit quarter circle of A2.15.1. After $140^\circ$ it is again $\sin40^\circ$ above the center, on the other side, by symmetry; after $220^\circ$ it is $\sin40^\circ$ below. After $400^\circ$ it is exactly where it was at $40^\circ$. The height is a function of the angle turned, defined for every angle, positive or negative, and the sine of A2.15 is its first quarter.
+    body: String.raw`A wheel of radius $1$ turns about its center. A marker on the rim starts level with the center, on the right, and the wheel turns counterclockwise. After $40^\circ$ of turning the marker is $\sin40^\circ$ above the center, by the unit quarter circle of Section A2.15.1. After $140^\circ$ it is again $\sin40^\circ$ above the center, on the other side, by symmetry; after $220^\circ$ it is $\sin40^\circ$ below. After $400^\circ$ it is exactly where it was at $40^\circ$. The height is a function of the angle turned, defined for every angle, positive or negative, and the sine of Chapter A2.15 is its first quarter.
 
 {{item:open-wheel}}
 
-This chapter defines that function and its companions for every angle and works out how they behave when angles are added. A2.16.1 measures angles as rotations, of any size and either sign, in degrees and in radians. A2.16.2 defines sine, cosine and tangent through the unit circle and reads off their signs. A2.16.3 collects the identities between the functions of one angle, and the reduction formulas, which bring any angle back to an acute one. A2.16.4–A2.16.6 prove the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and $\tan(\alpha\pm\beta)$ and use them forwards and backwards. A2.16.7 and A2.16.8 apply them: a sum $a\sin x+b\cos x$ with special coefficients becomes a single shifted sine, and two equations in two angles give the cosine of their difference. A2.16.9, an optional extension, bounds trigonometric expressions in an angle or in a triangle.
+This chapter defines that function and its companions for every angle and works out how they behave when angles are added. Section A2.16.1 measures angles as rotations, of any size and either sign, in degrees and in radians. Section A2.16.2 defines sine, cosine and tangent through the unit circle and reads off their signs. Section A2.16.3 collects the identities between the functions of one angle, and the reduction formulas, which bring any angle back to an acute one. Sections A2.16.4–A2.16.6 prove the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and $\tan(\alpha\pm\beta)$ and use them forwards and backwards. Sections A2.16.7 and A2.16.8 apply them: a sum $a\sin x+b\cos x$ with special coefficients becomes a single shifted sine, and two equations in two angles give the cosine of their difference. Section A2.16.9, an optional extension, bounds trigonometric expressions in an angle or in a triangle.
 
 ### What you need
 
 - The six ratios of an acute angle, the special values and the Pythagorean identities (A2.15).
 - Arcs and sectors (G1.7); the distance formula and rotations about the origin (G1.8).
 - Periodic, odd and even functions (A2.5).
-- Quadratic equations and Vieta's formulas (A1.5); AM–GM and power means (A2.11, A2.12.3), for A2.16.9.`
+- Quadratic equations and Vieta's formulas (A1.5); AM–GM and power means (A2.11, A2.12.3), for Section A2.16.9.`
   },
   sections: {
     "A2.16.1": {
@@ -35,7 +35,7 @@ A radian measure is written as a plain number: $\sin2$ is the sine of $2$ radian
 
 {{fig:rad}}
 
-:::theorem thm-arc | Arc length and sector area | radian measure
+:::theorem thm-arc | Arc length and sector area | ; radian measure
 On a circle of radius $r$, a central angle of $\theta$ radians, $0<\theta\le2\pi$, cuts off an arc of length $r\theta$ and a sector of area $\frac12r^2\theta$.
 :::
 
@@ -52,17 +52,17 @@ In degrees the same facts read $\frac{\pi r\theta}{180}$ and $\frac{\pi r^2\thet
 {{item:pp-seg}}`
     },
     "A2.16.2": {
-      body: String.raw`In A2.15.1 an acute angle $\theta$ put the point $(\cos\theta,\sin\theta)$ on the unit circle. The definition for every angle keeps that picture and lets the ray turn as far as it likes.
+      body: String.raw`In Section A2.15.1 an acute angle $\theta$ put the point $(\cos\theta,\sin\theta)$ on the unit circle. The definition for every angle keeps that picture and lets the ray turn as far as it likes.
 
-:::definition def-trig | Sine, cosine and tangent of any angle | sine and cosine of any angle
+:::definition def-trig | Sine, cosine and tangent of any angle | ; sine and cosine of any angle
 Let the terminal side of an angle $\theta$ in standard position meet the unit circle at $P=(x,y)$. Then
 $$\cos\theta=x,\quad\sin\theta=y,\quad\tan\theta=\frac yx\ \ (x\ne0).$$
 The reciprocals are $\sec\theta=\frac1x$ $(x\ne0)$, $\csc\theta=\frac1y$ $(y\ne0)$ and $\cot\theta=\frac xy$ $(y\ne0)$.
 :::
 
-For an acute angle, $P$ is the point of the unit quarter circle and these are the ratios of A2.15, so nothing old changes. The angle may be measured in degrees or in radians: $\sin90^\circ=\sin\frac\pi2=1$. The tangent is the slope of the terminal side, so it is undefined exactly when that side is vertical, at $90^\circ+180^\circ k$. Coterminal angles have the same point $P$, so
+For an acute angle, $P$ is the point of the unit quarter circle and these are the ratios of Chapter A2.15, so nothing old changes. The angle may be measured in degrees or in radians: $\sin90^\circ=\sin\frac\pi2=1$. The tangent is the slope of the terminal side, so it is undefined exactly when that side is vertical, at $90^\circ+180^\circ k$. Coterminal angles have the same point $P$, so
 $$\sin\left(\theta+360^\circ k\right)=\sin\theta,\qquad\cos\left(\theta+360^\circ k\right)=\cos\theta$$
-for every integer $k$: in the language of A2.5.5, sine and cosine are periodic with period $360^\circ$, or $2\pi$.
+for every integer $k$: in the language of Section A2.5.5, sine and cosine are periodic with period $360^\circ$, or $2\pi$.
 
 {{fig:circle}}
 
@@ -99,16 +99,16 @@ __Ranges.__ Since $x^2+y^2=1$, both coordinates lie in $[-1,1]$, and each value 
 {{item:p-amc06}}`
     },
     "A2.16.3": {
-      body: String.raw`Because $P=(\cos\theta,\sin\theta)$ lies on the unit circle, the identities of A2.15.4 hold for every angle.
+      body: String.raw`Because $P=(\cos\theta,\sin\theta)$ lies on the unit circle, the identities of Section A2.15.4 hold for every angle.
 
-:::theorem thm-pyth | The same-angle identities | Pythagorean identities
+:::theorem thm-pyth | The same-angle identities | the Pythagorean identities
 For every angle $\theta$, wherever the functions involved are defined,
 $$\begin{gathered}\sin^2\theta+\cos^2\theta=1,\qquad\tan\theta\cot\theta=1,\\1+\tan^2\theta=\sec^2\theta,\qquad1+\cot^2\theta=\csc^2\theta,\\\tan\theta=\frac{\sin\theta}{\cos\theta},\qquad\cot\theta=\frac{\cos\theta}{\sin\theta}.\end{gathered}$$
 :::
 
 __Proof.__ The point $(\cos\theta,\sin\theta)$ is at distance $1$ from $O$, which is the first identity. Dividing it by $\cos^2\theta$, where $\cos\theta\ne0$, or by $\sin^2\theta$, where $\sin\theta\ne0$, gives the next two. The quotients are the definitions. $\square$
 
-An identity decides the size of a value from another value, never its sign: $\sin\theta=\frac35$ gives $\cos\theta=\pm\frac45$, and only the quadrant chooses. Two devices of A2.15.4 return with a sign attached. The product $(\sec\theta-\tan\theta)(\sec\theta+\tan\theta)=\sec^2\theta-\tan^2\theta=1$ turns either factor into the other. And $(\sin\theta+\cos\theta)^2=1+2\sin\theta\cos\theta$ gives $\sin\theta\cos\theta$ from $\sin\theta+\cos\theta$, but gives $\sin\theta+\cos\theta$ from $\sin\theta\cos\theta$ only up to sign. Since $2|\sin\theta\cos\theta|\le\sin^2\theta+\cos^2\theta=1$, also $|\sin\theta\cos\theta|\le\frac12$ and $|\sin\theta+\cos\theta|\le\sqrt2$.
+An identity decides the size of a value from another value, never its sign: $\sin\theta=\frac35$ gives $\cos\theta=\pm\frac45$, and only the quadrant chooses. Two devices of Section A2.15.4 return with a sign attached. The product $(\sec\theta-\tan\theta)(\sec\theta+\tan\theta)=\sec^2\theta-\tan^2\theta=1$ turns either factor into the other. And $(\sin\theta+\cos\theta)^2=1+2\sin\theta\cos\theta$ gives $\sin\theta\cos\theta$ from $\sin\theta+\cos\theta$, but gives $\sin\theta+\cos\theta$ from $\sin\theta\cos\theta$ only up to sign. Since $2|\sin\theta\cos\theta|\le\sin^2\theta+\cos^2\theta=1$, also $|\sin\theta\cos\theta|\le\frac12$ and $|\sin\theta+\cos\theta|\le\sqrt2$.
 
 __Symmetries of the circle.__ Each symmetry of the unit circle relates the functions at two angles ({{ref:fig:sym}}). Let $P=(x,y)$ be the point at angle $\theta$.
 
@@ -120,7 +120,7 @@ __Symmetries of the circle.__ Each symmetry of the unit circle relates the funct
 
 {{fig:sym}}
 
-:::theorem thm-red | Reduction formulas | reduction formulas
+:::theorem thm-red | Reduction formulas | the reduction formulas
 For every angle $\theta$ and integer $k$, the sine, cosine and tangent of $-\theta$, $180^\circ\pm\theta$, $90^\circ\pm\theta$ and $\theta+360^\circ k$ are given by the table below, wherever the tangents are defined.
 :::
 
@@ -138,7 +138,7 @@ __Proof.__ Each row reads off the coordinates of a point above. For instance, th
 In radians, replace $180^\circ$ by $\pi$, $90^\circ$ by $\frac\pi2$ and $360^\circ$ by $2\pi$. Three consequences are worth naming.
 
 - __Parity.__ Cosine is even, and sine and tangent are odd (A2.5.2).
-- __Periods.__ Sine and cosine have least period $360^\circ$: sine equals $1$ only at $90^\circ+360^\circ k$, so no shorter shift preserves it, and cosine is sine shifted by $90^\circ$. The tangent has the shorter period $180^\circ$, by the third row, and it is increasing on $\left(-90^\circ,90^\circ\right)$: A2.15.3 proves this on $\left(0^\circ,90^\circ\right)$, $\tan0^\circ=0$, and the tangent is odd. So $\tan u=\tan v$ exactly when $u-v$ is a multiple of $180^\circ$.
+- __Periods.__ Sine and cosine have least period $360^\circ$: sine equals $1$ only at $90^\circ+360^\circ k$, so no shorter shift preserves it, and cosine is sine shifted by $90^\circ$. The tangent has the shorter period $180^\circ$, by the third row, and it is increasing on $\left(-90^\circ,90^\circ\right)$: Section A2.15.3 proves this on $\left(0^\circ,90^\circ\right)$, $\tan0^\circ=0$, and the tangent is odd. So $\tan u=\tan v$ exactly when $u-v$ is a multiple of $180^\circ$.
 - __The procedure.__ To evaluate a function at any angle, add or subtract a multiple of $360^\circ$, then use the table to reach the reference angle. The size of the answer is the value at the reference angle; its sign comes from the quadrant.
 
 {{item:c-red}}
@@ -176,7 +176,7 @@ after expanding and using $\sin^2+\cos^2=1$ for each angle. Since $PQ^2=1$, the 
 $$\begin{aligned}&\cos100^\circ\cos40^\circ+\sin100^\circ\sin40^\circ\\&\quad=\cos\left(100^\circ-40^\circ\right).\end{aligned}$$
 None of the four values on the left is special, yet the combination is. The proof below makes the same comparison with letters in place of $100^\circ$ and $40^\circ$, and a rotation in place of the equilateral triangle.
 
-:::lemma thm-dist | The cosine of a difference | cosine difference formula
+:::lemma thm-dist | The cosine of a difference | the cosine difference formula
 For all angles $\alpha$ and $\beta$,
 $$\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta.$$
 :::
@@ -191,7 +191,7 @@ The proof never asks where $P$ and $Q$ lie, so the lemma holds for all angles, i
 
 {{fig:dist}}
 
-:::theorem thm-sin | Sine of a sum and of a difference | sine addition formula
+:::theorem thm-sin | Sine of a sum and of a difference | the sine addition formula
 For all angles $\alpha$ and $\beta$,
 $$\begin{gathered}\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta,\\\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta.\end{gathered}$$
 :::
@@ -202,7 +202,7 @@ Replacing $\beta$ by $-\beta$, with $\cos(-\beta)=\cos\beta$ and $\sin(-\beta)=-
 
 __Forwards.__ The formula makes new exact values from old ones. For example,
 $$\begin{aligned}\sin105^\circ&=\sin60^\circ\cos45^\circ+\cos60^\circ\sin45^\circ\\&=\frac{\sqrt3}2\cdot\frac{\sqrt2}2+\frac12\cdot\frac{\sqrt2}2=\frac{\sqrt6+\sqrt2}4,\end{aligned}$$
-the value A2.15.2 found for $\cos15^\circ=\sin75^\circ=\sin105^\circ$ by a construction. With $\beta=\alpha$ the formula gives $\sin2\alpha=2\sin\alpha\cos\alpha$, which A2.17.1 develops.
+the value Section A2.15.2 found for $\cos15^\circ=\sin75^\circ=\sin105^\circ$ by a construction. With $\beta=\alpha$ the formula gives $\sin2\alpha=2\sin\alpha\cos\alpha$, which Section A2.17.1 develops.
 
 __Backwards.__ An expression of the form $\sin a\cos b\pm\cos a\sin b$ is a single sine, and recognizing that form is half the use of the formula. Often a reduction formula must first turn a cosine into a sine, or the reverse.
 
@@ -223,7 +223,7 @@ __Backwards.__ An expression of the form $\sin a\cos b\pm\cos a\sin b$ is a sing
 {{item:pp-120}}`
     },
     "A2.16.5": {
-      body: String.raw`:::theorem thm-cos | Cosine of a sum and of a difference | cosine addition formula
+      body: String.raw`:::theorem thm-cos | Cosine of a sum and of a difference | the cosine addition formula
 For all angles $\alpha$ and $\beta$,
 $$\begin{gathered}\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\\\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta.\end{gathered}$$
 :::
@@ -232,7 +232,7 @@ __Proof.__ The second formula is {{ref:thm-dist}}. Replacing $\beta$ by $-\beta$
 
 The signs are the usual trap: the cosine of a sum has a minus sign. A check at $\alpha=\beta=45^\circ$: $\cos90^\circ=\frac12-\frac12=0$.
 
-__Forwards and backwards.__ $\cos75^\circ=\cos45^\circ\cos30^\circ-\sin45^\circ\sin30^\circ=\frac{\sqrt6-\sqrt2}4$, and $\cos15^\circ=\cos\left(45^\circ-30^\circ\right)=\frac{\sqrt6+\sqrt2}4$, the values of A2.15.2. Read backwards, $\cos a\cos b-\sin a\sin b$ is $\cos(a+b)$ and $\cos a\cos b+\sin a\sin b$ is $\cos(a-b)$.
+__Forwards and backwards.__ $\cos75^\circ=\cos45^\circ\cos30^\circ-\sin45^\circ\sin30^\circ=\frac{\sqrt6-\sqrt2}4$, and $\cos15^\circ=\cos\left(45^\circ-30^\circ\right)=\frac{\sqrt6+\sqrt2}4$, the values of Section A2.15.2. Read backwards, $\cos a\cos b-\sin a\sin b$ is $\cos(a+b)$ and $\cos a\cos b+\sin a\sin b$ is $\cos(a-b)$.
 
 __A product.__ Multiplying the two formulas and using $\sin^2=1-\cos^2$,
 $$\begin{aligned}&\cos(\alpha+\beta)\cos(\alpha-\beta)\\&\quad=\cos^2\alpha\cos^2\beta-\sin^2\alpha\sin^2\beta\\&\quad=\cos^2\alpha\left(1-\sin^2\beta\right)-\left(1-\cos^2\alpha\right)\sin^2\beta\\&\quad=\cos^2\alpha-\sin^2\beta.\end{aligned}$$
@@ -240,7 +240,7 @@ The same computation with the sine formulas gives $\sin(\alpha+\beta)\sin(\alpha
 
 __Rotations.__ The formulas also say what a rotation does to coordinates.
 
-:::theorem thm-rot | Rotating a point | rotation formula
+:::theorem thm-rot | Rotating a point | the rotation formula
 Rotating the point $(x,y)$ about the origin through the angle $\theta$ gives the point
 $$\left(x\cos\theta-y\sin\theta,\ x\sin\theta+y\cos\theta\right).$$
 :::
@@ -249,7 +249,7 @@ __Proof.__ The origin stays fixed, and the formula gives $(0,0)$ for it. Otherwi
 $$\begin{aligned}&\left(r\cos(\varphi+\theta),\ r\sin(\varphi+\theta)\right)\\&\quad=\bigl(r\cos\varphi\cos\theta-r\sin\varphi\sin\theta,\\&\qquad\quad r\sin\varphi\cos\theta+r\cos\varphi\sin\theta\bigr),\end{aligned}$$
 which is $\left(x\cos\theta-y\sin\theta,\ y\cos\theta+x\sin\theta\right)$. $\square$
 
-For $\theta=90^\circ$ the formula gives $(-y,x)$, the quarter-turn of G1.8.
+For $\theta=90^\circ$ the formula gives $(-y,x)$, the quarter-turn of Chapter G1.8.
 
 {{item:c-cos}}
 
@@ -266,7 +266,7 @@ For $\theta=90^\circ$ the formula gives $(-y,x)$, the quarter-turn of G1.8.
 {{item:pp-prod}}`
     },
     "A2.16.6": {
-      body: String.raw`:::theorem thm-tan | Tangent of a sum and of a difference | tangent addition formula
+      body: String.raw`:::theorem thm-tan | Tangent of a sum and of a difference | the tangent addition formula
 If $\tan\alpha$, $\tan\beta$ and $\tan(\alpha\pm\beta)$ are defined, then
 $$\tan(\alpha\pm\beta)=\frac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta}.$$
 :::
@@ -277,7 +277,7 @@ The new denominator is $\dfrac{\cos(\alpha+\beta)}{\cos\alpha\cos\beta}$, which 
 
 If $\tan\alpha\tan\beta=1$, then $\cos(\alpha+\beta)=0$: the angle $\alpha+\beta$ is $90^\circ+180^\circ k$ and its tangent is undefined.
 
-__Forwards and backwards.__ $\tan15^\circ=\tan\left(45^\circ-30^\circ\right)=\dfrac{1-\frac{\sqrt3}3}{1+\frac{\sqrt3}3}=\dfrac{3-\sqrt3}{3+\sqrt3}=2-\sqrt3$, as A2.15.2 found by construction. Read backwards, with $\tan45^\circ=1$ and $\tan60^\circ=\sqrt3$,
+__Forwards and backwards.__ $\tan15^\circ=\tan\left(45^\circ-30^\circ\right)=\dfrac{1-\frac{\sqrt3}3}{1+\frac{\sqrt3}3}=\dfrac{3-\sqrt3}{3+\sqrt3}=2-\sqrt3$, as Section A2.15.2 found by construction. Read backwards, with $\tan45^\circ=1$ and $\tan60^\circ=\sqrt3$,
 $$\begin{gathered}\frac{1+\tan x}{1-\tan x}=\tan\left(45^\circ+x\right),\\\frac{\sqrt3-\tan x}{1+\sqrt3\tan x}=\tan\left(60^\circ-x\right).\end{gathered}$$
 
 __Pairs that add to $45^\circ$.__ If $\alpha+\beta=45^\circ$, then $\tan\alpha+\tan\beta=1-\tan\alpha\tan\beta$, which rearranges to
@@ -312,7 +312,7 @@ and the acute angle $\varphi$ between the lines has $\tan\varphi=\left|\dfrac{m_
 $$\begin{aligned}\tfrac12\sin x+\tfrac{\sqrt3}2\cos x&=\sin x\cos60^\circ+\cos x\sin60^\circ\\&=\sin\left(x+60^\circ\right),\\\tfrac12\sin x+\tfrac{\sqrt3}2\cos x&=\cos x\cos30^\circ+\sin x\sin30^\circ\\&=\cos\left(x-30^\circ\right).\end{aligned}$$
 In general, if the coefficients are $\cos\varphi$ and $\sin\varphi$ for one angle $\varphi$, then $\cos\varphi\sin x+\sin\varphi\cos x=\sin(x+\varphi)$. When they are not, take out a factor first. In $\sqrt3\sin x+\cos x$ the factor is $2=\sqrt{\left(\sqrt3\right)^2+1^2}$:
 $$\begin{aligned}\sqrt3\sin x+\cos x&=2\left(\tfrac{\sqrt3}2\sin x+\tfrac12\cos x\right)\\&=2\sin\left(x+30^\circ\right).\end{aligned}$$
-The factor to take out of $a\sin x+b\cos x$ is $\sqrt{a^2+b^2}$: after dividing by it, the squares of the coefficients add to $1$, so the coefficients are the cosine and the sine of one angle (A2.16.2). This section uses only coefficients for which that angle is special; A2.17.6 does the general case. The common ones are
+The factor to take out of $a\sin x+b\cos x$ is $\sqrt{a^2+b^2}$: after dividing by it, the squares of the coefficients add to $1$, so the coefficients are the cosine and the sine of one angle (A2.16.2). This section uses only coefficients for which that angle is special; Section A2.17.6 does the general case. The common ones are
 $$\begin{gathered}\sin x\pm\cos x=\sqrt2\sin\left(x\pm45^\circ\right),\\\sqrt3\sin x\pm\cos x=2\sin\left(x\pm30^\circ\right),\\\sin x\pm\sqrt3\cos x=2\sin\left(x\pm60^\circ\right).\end{gathered}$$
 
 Once a combination is a single sine, its range, its largest value and its equations can be read off. For example, $2\sin\left(x+30^\circ\right)$ takes every value in $[-2,2]$ and reaches $2$ exactly when $x+30^\circ=90^\circ+360^\circ k$.
@@ -362,7 +362,7 @@ Two cautions. Squaring loses signs, so a value found this way must be checked ag
     "A2.16.9": {
       body: String.raw`__Optional.__ Nothing later depends on this section.
 
-A bound on a trigonometric expression comes from three sources: the ranges, $|\sin x|\le1$ and $|\cos x|\le1$; the identities, which turn an expression in one angle into a function of a single quantity, such as $\tan x$ or $\sin x+\cos x$; and the inequalities of A2.11 and A2.12, applied to that quantity. In every case the bound is the answer only if some angle attains it, in the stated range or in an actual triangle.
+A bound on a trigonometric expression comes from three sources: the ranges, $|\sin x|\le1$ and $|\cos x|\le1$; the identities, which turn an expression in one angle into a function of a single quantity, such as $\tan x$ or $\sin x+\cos x$; and the inequalities of Chapters A2.11 and A2.12, applied to that quantity. In every case the bound is the answer only if some angle attains it, in the stated range or in an actual triangle.
 
 {{item:c-ext}}
 
@@ -395,7 +395,7 @@ Sine and cosine are now functions of every angle, read from the unit circle, wit
 
 ### Where this goes next
 
-A2.17 takes $\beta=\alpha$ and $\beta=-\alpha$ in the sum formulas and derives everything else: the double-, half- and triple-angle formulas, products and sums of sines and cosines, the general auxiliary angle, and telescoping sums and products. A2.18 draws the graphs and A2.19 solves equations completely, with the inverse functions. G2.7 uses A2.16.2 for the triangle laws, and A2.20 writes the rotation formula as multiplication by $\cos\theta+i\sin\theta$.
+Chapter A2.17 takes $\beta=\alpha$ and $\beta=-\alpha$ in the sum formulas and derives everything else: the double-, half- and triple-angle formulas, products and sums of sines and cosines, the general auxiliary angle, and telescoping sums and products. Chapter A2.18 draws the graphs and Chapter A2.19 solves equations completely, with the inverse functions. Chapter G2.7 uses Section A2.16.2 for the triangle laws, and Chapter A2.20 writes the rotation formula as multiplication by $\cos\theta+i\sin\theta$.
 
 ### Reference cards
 
@@ -521,7 +521,7 @@ The same question, with the choices in another order, is 2008 UMD HSMC 16.`
     "ex-hmmt98": {
       kind: "example", slug: "1998-hmmt-february-advanced-topics-1",
       title: "Large angles",
-      solution: String.raw`The angles are $2235^\circ$ and $345^\circ$. Subtract whole turns: $2235^\circ-6\cdot360^\circ=75^\circ$, and $345^\circ=360^\circ-15^\circ$, so $\sin345^\circ=-\sin15^\circ$. With the values of A2.15.2,
+      solution: String.raw`The angles are $2235^\circ$ and $345^\circ$. Subtract whole turns: $2235^\circ-6\cdot360^\circ=75^\circ$, and $345^\circ=360^\circ-15^\circ$, so $\sin345^\circ=-\sin15^\circ$. With the values of Section A2.15.2,
 $$\begin{aligned}\sin2235^\circ\sin345^\circ&=-\sin75^\circ\sin15^\circ\\&=-\frac{\sqrt6+\sqrt2}4\cdot\frac{\sqrt6-\sqrt2}4\\&=-\frac{6-2}{16}=-\frac14.\end{aligned}$$`
     },
     "ex-ahsme78": {
@@ -660,7 +660,7 @@ and $\beta$, being acute, is $60^\circ$.`
       kind: "practice",
       problem: String.raw`Find $\cos^252.5^\circ-\sin^27.5^\circ$.`,
       answer: "sqrt(2)/4", prompt: "Enter the exact value.",
-      solution: String.raw`By the product formula of A2.16.5, $\cos^2\alpha-\sin^2\beta=\cos(\alpha+\beta)\cos(\alpha-\beta)$. With $\alpha=52.5^\circ$ and $\beta=7.5^\circ$, this is $\cos60^\circ\cos45^\circ=\frac12\cdot\frac{\sqrt2}2=\frac{\sqrt2}4$.`
+      solution: String.raw`By the product formula (A2.16.5), $\cos^2\alpha-\sin^2\beta=\cos(\alpha+\beta)\cos(\alpha-\beta)$. With $\alpha=52.5^\circ$ and $\beta=7.5^\circ$, this is $\cos60^\circ\cos45^\circ=\frac12\cdot\frac{\sqrt2}2=\frac{\sqrt2}4$.`
     },
     "c-tan": {
       kind: "checkpoint",
@@ -865,7 +865,7 @@ __Even $n=2k$.__ With $a=\sin^2x$ and $b=\cos^2x$, $a+b=1$ and $a,b\ge0$. By the
       answer: "2sqrt(2)-1", prompt: "Enter the minimum.",
       solution: String.raw`Let $s=\sin x$, $c=\cos x$ and $t=s+c$; the expression is defined when $sc\ne0$, and then $sc=\frac{t^2-1}2$, so $t\ne\pm1$. Now $\tan x+\cot x=\frac{s^2+c^2}{sc}=\frac1{sc}$ and $\sec x+\csc x=\frac{s+c}{sc}=\frac t{sc}$, so the expression inside the absolute value is
 $$E=t+\frac{1+t}{sc}=t+\frac{2(1+t)}{(t-1)(t+1)}=t+\frac2{t-1}.$$
-By A2.16.7, $t=\sqrt2\sin\left(x+45^\circ\right)$ takes every value in $\left[-\sqrt2,\sqrt2\right]$; so $u=t-1$ ranges over $\left[-1-\sqrt2,\sqrt2-1\right]$, except $u=0$ and $u=-2$, and $E=1+u+\frac2u$.
+Combining the two terms (A2.16.7), $t=\sqrt2\sin\left(x+45^\circ\right)$ takes every value in $\left[-\sqrt2,\sqrt2\right]$; so $u=t-1$ ranges over $\left[-1-\sqrt2,\sqrt2-1\right]$, except $u=0$ and $u=-2$, and $E=1+u+\frac2u$.
 
 If $u>0$, then $u\le\sqrt2-1$ and $E>\frac2u\ge\frac2{\sqrt2-1}>4$. If $u<0$, then by AM–GM $|u|+\frac2{|u|}\ge2\sqrt2$, so $E\le1-2\sqrt2<0$ and $|E|\ge2\sqrt2-1$, with equality at $u=-\sqrt2$, that is, $t=1-\sqrt2$, which is allowed. So the minimum is $2\sqrt2-1\approx1.83$.`
     },
@@ -1023,7 +1023,7 @@ __The area.__ The right triangle $BDE$ has hypotenuse $10$ and a $45^\circ$ angl
       kind: "practice", slug: "2018-hmmt-february-algebra-and-number-theory-6",
       hints: [String.raw`With $\alpha$ on the other side, how long can the vector $(\cos\beta+\cos\gamma,\ \sin\beta+\sin\gamma)$ be?`, String.raw`What condition on $\sin\alpha+\cos\alpha$ does that give? How small can $\cos\alpha$ be under it?`],
       answer: "(-1-sqrt(7))/4", prompt: "Enter the exact value.",
-      solution: String.raw`__A necessary condition.__ By A2.16.8, $(\cos\beta+\cos\gamma)^2+(\sin\beta+\sin\gamma)^2=2+2\cos(\beta-\gamma)\le4$. The equations make this $(1-\cos\alpha)^2+(1-\sin\alpha)^2=3-2(\sin\alpha+\cos\alpha)$, so
+      solution: String.raw`__A necessary condition.__ Squaring and adding (A2.16.8), $(\cos\beta+\cos\gamma)^2+(\sin\beta+\sin\gamma)^2=2+2\cos(\beta-\gamma)\le4$. The equations make this $(1-\cos\alpha)^2+(1-\sin\alpha)^2=3-2(\sin\alpha+\cos\alpha)$, so
 $$\sin\alpha+\cos\alpha\ge-\frac12.$$
 
 __The smallest cosine.__ Let $c=\cos\alpha$. If $c<-\frac12$, the condition needs $\sin\alpha\ge-\frac12-c>0$, and the largest sine available is $\sqrt{1-c^2}$. So $1-c^2\ge\left(\frac12+c\right)^2$, that is, $8c^2+4c-3\le0$, which gives $c\ge\frac{-1-\sqrt7}4\approx-0.91$.
@@ -1048,7 +1048,7 @@ $$\begin{aligned}&\cos^2\alpha+\cos^2\beta+\cos^2\gamma\\&\quad+2\cos\alpha\cos\
       hints: [String.raw`What is $\cos\gamma$ in terms of $\alpha$ and $\beta$? Which two terms contain it?`],
       solution: String.raw`By the reduction formula for $180^\circ-\theta$, $\cos\gamma=-\cos(\alpha+\beta)$. The two terms containing $\cos\gamma$ are
 $$\begin{aligned}&\cos^2\gamma+2\cos\alpha\cos\beta\cos\gamma\\&\quad=\cos(\alpha+\beta)\left(\cos(\alpha+\beta)-2\cos\alpha\cos\beta\right)\\&\quad=-\cos(\alpha+\beta)\left(\cos\alpha\cos\beta+\sin\alpha\sin\beta\right)\\&\quad=-\cos(\alpha+\beta)\cos(\alpha-\beta),\end{aligned}$$
-using {{ref:thm-cos}} twice. By the product formula of A2.16.5 this is $-\cos^2\alpha+\sin^2\beta$. Adding $\cos^2\alpha+\cos^2\beta$ leaves $\sin^2\beta+\cos^2\beta=1$.`
+using {{ref:thm-cos}} twice. By the product formula (A2.16.5) this is $-\cos^2\alpha+\sin^2\beta$. Adding $\cos^2\alpha+\cos^2\beta$ leaves $\sin^2\beta+\cos^2\beta=1$.`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme99", "r-umd26", "r-ahsme83", "r-lehigh07", "r-lehigh10", "r-aime96", "r-amc24", "r-smt21", "r-pumac14", "r-aime91", "r-aime95", "r-arml10", "r-arml16", "rp-tri"] },

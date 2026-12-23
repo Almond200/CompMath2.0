@@ -12,24 +12,24 @@ window.MATH_CURRICULUM["algebra-2/A2.17"] = {
 
 Drop the altitude $B'F$ to $AB$. Twice the area of $ABB'$ is $BB'\cdot AC=6\cdot4=24$, and it is also $AB\cdot B'F=5\cdot B'F$, so $B'F=\frac{24}5$, and in the right triangle $AFB'$,
 $$\sin2\alpha=\frac{B'F}{AB'}=\frac{24}{25}.$$
-The answer is $2\sin\alpha\cos\alpha=2\cdot\frac35\cdot\frac45$. That is no accident: it is the sine addition formula of A2.16.4 with $\beta=\alpha$.
+The answer is $2\sin\alpha\cos\alpha=2\cdot\frac35\cdot\frac45$. That is no accident: it is the sine addition formula (A2.16.4) with $\beta=\alpha$.
 
 {{item:open-dbl}}
 
-A2.16 proved the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and $\tan(\alpha\pm\beta)$. This chapter derives everything else from them. A2.17.1–A2.17.3 take equal angles: the double-, half- and triple-angle formulas, with the sign of a half angle chosen by its quadrant and $\cos20^\circ$ as the root of a cubic. A2.17.4 uses them to lower powers, and A2.17.5 turns products into sums and sums into products. A2.17.6 writes any $a\sin x+b\cos x$ as a single shifted sine, which gives its range. A2.17.7 collapses long sums and products: an equally spaced sum after multiplying by $2\sin\frac d2$, a product of cosines by repeated doubling.
+Chapter A2.16 proved the formulas for $\sin(\alpha\pm\beta)$, $\cos(\alpha\pm\beta)$ and $\tan(\alpha\pm\beta)$. This chapter derives everything else from them. Sections A2.17.1–A2.17.3 take equal angles: the double-, half- and triple-angle formulas, with the sign of a half angle chosen by its quadrant and $\cos20^\circ$ as the root of a cubic. Section A2.17.4 uses them to lower powers, and Section A2.17.5 turns products into sums and sums into products. Section A2.17.6 writes any $a\sin x+b\cos x$ as a single shifted sine, which gives its range. Section A2.17.7 collapses long sums and products: an equally spaced sum after multiplying by $2\sin\frac d2$, a product of cosines by repeated doubling.
 
 ### What you need
 
 - The functions of any angle, the reduction formulas and the sum and difference formulas (A2.16).
 - The values at the special angles, including $18^\circ$ and $36^\circ$ (A2.15).
 - Quadratics on an interval (A2.6), Vieta's formulas and the rational root theorem for cubics (A1.5, A2.13).
-- Telescoping and induction (A2.9.2, A2.10.1, A2.14.6); Cauchy–Schwarz (A2.12), once, in A2.17.6.`
+- Telescoping and induction (A2.9.2, A2.10.1, A2.14.6); Cauchy–Schwarz (A2.12), once, in Section A2.17.6.`
   },
   sections: {
     "A2.17.1": {
-      body: String.raw`Put $\beta=\alpha$ in the sum formulas of A2.16.4–A2.16.6.
+      body: String.raw`Put $\beta=\alpha$ in the sum formulas (A2.16.4–A2.16.6).
 
-:::theorem thm-dbl | Double-angle formulas | double-angle formulas
+:::theorem thm-dbl | Double-angle formulas | the double-angle formulas
 For every angle $\theta$,
 $$\begin{gathered}\sin2\theta=2\sin\theta\cos\theta,\\\cos2\theta=\cos^2\theta-\sin^2\theta\\=2\cos^2\theta-1=1-2\sin^2\theta,\end{gathered}$$
 and
@@ -37,7 +37,7 @@ $$\tan2\theta=\frac{2\tan\theta}{1-\tan^2\theta}$$
 whenever $\tan\theta$ and $\tan2\theta$ are both defined.
 :::
 
-__Proof.__ With $\beta=\alpha=\theta$, the sine formula gives $\sin2\theta=\sin\theta\cos\theta+\cos\theta\sin\theta$ and the cosine formula gives $\cos2\theta=\cos^2\theta-\sin^2\theta$. Replacing $\sin^2\theta$ by $1-\cos^2\theta$, or $\cos^2\theta$ by $1-\sin^2\theta$ (A2.16.3), gives the other two forms. The tangent formula of A2.16.6 with $\beta=\alpha$ needs $\tan\theta$ to be defined and $1-\tan^2\theta\ne0$; the second condition says $\theta\ne45^\circ+90^\circ k$, which is exactly the condition that $\tan2\theta$ is defined. $\square$
+__Proof.__ With $\beta=\alpha=\theta$, the sine formula gives $\sin2\theta=\sin\theta\cos\theta+\cos\theta\sin\theta$ and the cosine formula gives $\cos2\theta=\cos^2\theta-\sin^2\theta$. Replacing $\sin^2\theta$ by $1-\cos^2\theta$, or $\cos^2\theta$ by $1-\sin^2\theta$ (A2.16.3), gives the other two forms. The tangent formula (A2.16.6) with $\beta=\alpha$ needs $\tan\theta$ to be defined and $1-\tan^2\theta\ne0$; the second condition says $\theta\ne45^\circ+90^\circ k$, which is exactly the condition that $\tan2\theta$ is defined. $\square$
 
 The three forms of $\cos2\theta$ are used according to what is known: $\cos\theta$ alone, $\sin\theta$ alone, or both. Read backwards, the formulas compress: $2\sin\theta\cos\theta$ is $\sin2\theta$; $1+\cos2\theta=2\cos^2\theta$ and $1-\cos2\theta=2\sin^2\theta$ remove a square (A2.17.4); and squaring a sum or difference gives
 $$(\sin\theta\pm\cos\theta)^2=1\pm\sin2\theta.$$
@@ -66,7 +66,7 @@ So $\sin2\theta$ and $\sin\theta+\cos\theta$ determine each other up to a sign, 
     "A2.17.2": {
       body: String.raw`Read the forms of $\cos2\theta$ with $\theta$ replaced by $\frac\theta2$: $\cos\theta=1-2\sin^2\frac\theta2=2\cos^2\frac\theta2-1$. Solving for the squares gives the half-angle formulas.
 
-:::theorem thm-half | Half-angle formulas | half-angle formulas
+:::theorem thm-half | Half-angle formulas | the half-angle formulas
 For every angle $\theta$,
 $$\sin^2\frac\theta2=\frac{1-\cos\theta}2,\qquad\cos^2\frac\theta2=\frac{1+\cos\theta}2.$$
 So $\sin\frac\theta2=\pm\sqrt{\frac{1-\cos\theta}2}$ and $\cos\frac\theta2=\pm\sqrt{\frac{1+\cos\theta}2}$, where each sign is the sign of the function at $\frac\theta2$. Moreover
@@ -78,17 +78,17 @@ __Proof.__ The squares are {{ref:thm-dbl}} at the angle $\frac\theta2$. For the 
 $$\frac{\sin\theta}{1+\cos\theta}=\frac{2sc}{2c^2}=\frac sc,\qquad\frac{1-\cos\theta}{\sin\theta}=\frac{2s^2}{2sc}=\frac sc.$$
 The first quotient needs $c\ne0$, that is, $\cos\theta\ne-1$; the second needs $sc\ne0$, that is, $\sin\theta\ne0$. $\square$
 
-The square roots carry a sign to be chosen; the tangent formulas do not, because $\sin\theta$ and $1\pm\cos\theta$ carry it already. For an acute $\theta$ the first tangent formula is the halving construction of A2.15.2, and {{ref:fig:half}} shows it for any $\theta$: the inscribed angle $PAO$ is half the central angle $POH$, and the right triangle $AHP$ has legs $1+\cos\theta$ and $\sin\theta$.
+The square roots carry a sign to be chosen; the tangent formulas do not, because $\sin\theta$ and $1\pm\cos\theta$ carry it already. For an acute $\theta$ the first tangent formula is the halving construction (A2.15.2), and {{ref:fig:half}} shows it for any $\theta$: the inscribed angle $PAO$ is half the central angle $POH$, and the right triangle $AHP$ has legs $1+\cos\theta$ and $\sin\theta$.
 
 {{fig:half}}
 
 The formulas produce nested radicals, which sometimes simplify:
 $$\begin{gathered}\cos15^\circ=\sqrt{\frac{1+\frac{\sqrt3}2}2}=\frac{\sqrt{2+\sqrt3}}2=\frac{\sqrt6+\sqrt2}4,\\\cos22.5^\circ=\frac{\sqrt{2+\sqrt2}}2.\end{gathered}$$
-The first agrees with A2.16.5, since $\left(\sqrt6+\sqrt2\right)^2=8+4\sqrt3=4\left(2+\sqrt3\right)$; the second does not simplify.
+The first agrees with Section A2.16.5, since $\left(\sqrt6+\sqrt2\right)^2=8+4\sqrt3=4\left(2+\sqrt3\right)$; the second does not simplify.
 
 __Everything from the tangent of the half angle.__ If $t=\tan\frac\theta2$ is defined, then
 $$\begin{gathered}\sin\theta=\frac{2t}{1+t^2},\qquad\cos\theta=\frac{1-t^2}{1+t^2},\\\tan\theta=\frac{2t}{1-t^2}.\end{gathered}$$
-Indeed $\sin\theta=2sc=\frac{2sc}{c^2+s^2}$ and $\cos\theta=\frac{c^2-s^2}{c^2+s^2}$; divide the numerator and the denominator by $c^2$. All three are rational in $t$, which is why the substitution $t=\tan\frac\theta2$ turns a trigonometric equation into an algebraic one. A3.8 uses it as a strategy; here it is a computation.
+Indeed $\sin\theta=2sc=\frac{2sc}{c^2+s^2}$ and $\cos\theta=\frac{c^2-s^2}{c^2+s^2}$; divide the numerator and the denominator by $c^2$. All three are rational in $t$, which is why the substitution $t=\tan\frac\theta2$ turns a trigonometric equation into an algebraic one. Chapter A3.8 uses it as a strategy; here it is a computation.
 
 {{item:c-half}}
 
@@ -113,7 +113,7 @@ Indeed $\sin\theta=2sc=\frac{2sc}{c^2+s^2}$ and $\cos\theta=\frac{c^2-s^2}{c^2+s
     "A2.17.3": {
       body: String.raw`Write $3\theta=2\theta+\theta$ and use the sum formulas with {{ref:thm-dbl}}.
 
-:::theorem thm-tri | Triple-angle formulas | triple-angle formulas
+:::theorem thm-tri | Triple-angle formulas | the triple-angle formulas
 For every angle $\theta$,
 $$\begin{gathered}\sin3\theta=3\sin\theta-4\sin^3\theta,\\\cos3\theta=4\cos^3\theta-3\cos\theta,\end{gathered}$$
 and, writing $t=\tan\theta$,
@@ -131,7 +131,7 @@ By the rational root theorem (A2.13) the only possible rational roots are $\pm1,
 
 The same idea finds $\cos36^\circ$ again. Since $3\cdot36^\circ=180^\circ-2\cdot36^\circ$, the number $c=\cos36^\circ$ satisfies $4c^3-3c=-\left(2c^2-1\right)$, that is,
 $$4c^3+2c^2-3c-1=(c+1)\left(4c^2-2c-1\right)=0,$$
-and $c>0$ gives $c=\frac{1+\sqrt5}4$, as in A2.15.2.
+and $c>0$ gives $c=\frac{1+\sqrt5}4$, as in Section A2.15.2.
 
 {{item:c-tri}}
 
@@ -154,7 +154,7 @@ and $c>0$ gives $c=\frac{1+\sqrt5}4$, as in A2.15.2.
     "A2.17.4": {
       body: String.raw`Solved for the powers, the double- and triple-angle formulas replace a power by a function of a multiple angle.
 
-:::theorem thm-pow | Power-reduction formulas | power-reduction formulas
+:::theorem thm-pow | Power-reduction formulas | the power-reduction formulas
 For every angle $\theta$,
 $$\begin{gathered}\cos^2\theta=\frac{1+\cos2\theta}2,\qquad\sin^2\theta=\frac{1-\cos2\theta}2,\\\sin\theta\cos\theta=\frac12\sin2\theta,\end{gathered}$$
 $$\begin{gathered}\cos^3\theta=\frac{3\cos\theta+\cos3\theta}4,\\\sin^3\theta=\frac{3\sin\theta-\sin3\theta}4.\end{gathered}$$
@@ -185,9 +185,9 @@ In the reduced form the range and the period can be read off, and sums over many
 {{item:pp-low}}`
     },
     "A2.17.5": {
-      body: String.raw`Adding and subtracting the sum and difference formulas of A2.16.4–A2.16.5 isolates their products.
+      body: String.raw`Adding and subtracting the sum and difference formulas (A2.16.4–A2.16.5) isolates their products.
 
-:::theorem thm-ps | Product-to-sum formulas | product-to-sum formulas
+:::theorem thm-ps | Product-to-sum formulas | the product-to-sum formulas
 For all angles $\alpha$ and $\beta$,
 $$\begin{aligned}\sin\alpha\cos\beta&=\tfrac12\left[\sin(\alpha+\beta)+\sin(\alpha-\beta)\right],\\\cos\alpha\cos\beta&=\tfrac12\left[\cos(\alpha-\beta)+\cos(\alpha+\beta)\right],\\\sin\alpha\sin\beta&=\tfrac12\left[\cos(\alpha-\beta)-\cos(\alpha+\beta)\right].\end{aligned}$$
 :::
@@ -196,14 +196,14 @@ __Proof.__ Adding $\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$ a
 
 Now put $\alpha=\frac{A+B}2$ and $\beta=\frac{A-B}2$, so that $\alpha+\beta=A$ and $\alpha-\beta=B$, and multiply by $2$.
 
-:::theorem thm-sp | Sum-to-product formulas | sum-to-product formulas
+:::theorem thm-sp | Sum-to-product formulas | the sum-to-product formulas
 For all angles $A$ and $B$,
 $$\begin{aligned}\sin A+\sin B&=2\sin\tfrac{A+B}2\cos\tfrac{A-B}2,\\\sin A-\sin B&=2\cos\tfrac{A+B}2\sin\tfrac{A-B}2,\\\cos A+\cos B&=2\cos\tfrac{A+B}2\cos\tfrac{A-B}2,\\\cos A-\cos B&=-2\sin\tfrac{A+B}2\sin\tfrac{A-B}2.\end{aligned}$$
 :::
 
 __Proof.__ The first, third and fourth lines are {{ref:thm-ps}} with the substitution above. The second is the first applied to $\sin A+\sin(-B)$. $\square$
 
-The two directions do different jobs. A sum turned into a product can be factored, so its zeros and its sign can be read off, and two terms placed symmetrically about a middle angle combine into one factor at that angle. A product turned into a sum can be added up term by term, which is how the sums of A2.17.7 telescope. In a long expression, pair the terms whose angles have a convenient half-sum.
+The two directions do different jobs. A sum turned into a product can be factored, so its zeros and its sign can be read off, and two terms placed symmetrically about a middle angle combine into one factor at that angle. A product turned into a sum can be added up term by term, which is how the sums of Section A2.17.7 telescope. In a long expression, pair the terms whose angles have a convenient half-sum.
 
 {{item:c-ps}}
 
@@ -222,7 +222,7 @@ The two directions do different jobs. A sum turned into a product can be factore
 {{item:p-chmmc10}}`
     },
     "A2.17.6": {
-      body: String.raw`A2.16.7 combined $a\sin x+b\cos x$ when $a$ and $b$ were proportional to the sine and cosine of a special angle. The same works for any coefficients. If $(a,b)\ne(0,0)$ and $R=\sqrt{a^2+b^2}$, the point $\left(\frac aR,\frac bR\right)$ lies on the unit circle, so it is $(\cos\varphi,\sin\varphi)$ for some angle $\varphi$ ({{ref:fig:aux}}).
+      body: String.raw`Section A2.16.7 combined $a\sin x+b\cos x$ when $a$ and $b$ were proportional to the sine and cosine of a special angle. The same works for any coefficients. If $(a,b)\ne(0,0)$ and $R=\sqrt{a^2+b^2}$, the point $\left(\frac aR,\frac bR\right)$ lies on the unit circle, so it is $(\cos\varphi,\sin\varphi)$ for some angle $\varphi$ ({{ref:fig:aux}}).
 
 {{fig:aux}}
 
@@ -232,11 +232,11 @@ $$a\sin x+b\cos x=R\sin(x+\varphi).$$
 Consequently $-R\le a\sin x+b\cos x\le R$. The value $R$ is attained exactly when $x+\varphi=90^\circ+360^\circ k$, and $-R$ exactly when $x+\varphi=-90^\circ+360^\circ k$.
 :::
 
-__Proof.__ $R\sin(x+\varphi)=R\sin x\cos\varphi+R\cos x\sin\varphi=a\sin x+b\cos x$ by A2.16.4. The sine takes the value $1$ exactly at $90^\circ+360^\circ k$ and $-1$ exactly at $-90^\circ+360^\circ k$. $\square$
+__Proof.__ $R\sin(x+\varphi)=R\sin x\cos\varphi+R\cos x\sin\varphi=a\sin x+b\cos x$ by the addition formula (A2.16.4). The sine takes the value $1$ exactly at $90^\circ+360^\circ k$ and $-1$ exactly at $-90^\circ+360^\circ k$. $\square$
 
 The angle $\varphi$ is often not a special angle, and it is rarely needed: the bound $R$ and the fact that it is attained are what most problems use. The bound alone also follows from Cauchy–Schwarz (A2.12): $(a\sin x+b\cos x)^2\le\left(a^2+b^2\right)\left(\sin^2x+\cos^2x\right)=R^2$, with equality when $(\sin x,\cos x)$ is a multiple of $(a,b)$.
 
-__Sinusoids.__ If $A\ne0$ and $\omega\ne0$, then as $x$ runs over all real numbers so does $\omega x+\varphi$, so $A\sin(\omega x+\varphi)+C$ takes exactly the values in $\left[C-|A|,\,C+|A|\right]$ and has period $\frac{2\pi}{|\omega|}$ (A2.5). A2.18 draws these graphs. On a restricted domain, find the interval that $\omega x+\varphi$ runs over and read the range of the sine on it, as for a quadratic on an interval (A2.6): the extreme values $\pm1$ may lie outside it.
+__Sinusoids.__ If $A\ne0$ and $\omega\ne0$, then as $x$ runs over all real numbers so does $\omega x+\varphi$, so $A\sin(\omega x+\varphi)+C$ takes exactly the values in $\left[C-|A|,\,C+|A|\right]$ and has period $\frac{2\pi}{|\omega|}$ (A2.5). Chapter A2.18 draws these graphs. On a restricted domain, find the interval that $\omega x+\varphi$ runs over and read the range of the sine on it, as for a quadratic on an interval (A2.6): the extreme values $\pm1$ may lie outside it.
 
 __Quadratic forms.__ By {{ref:thm-pow}}, $p\sin^2x+q\sin x\cos x+r\cos^2x$ is
 $$\frac{p+r}2+\frac q2\sin2x+\frac{r-p}2\cos2x,$$
@@ -265,7 +265,7 @@ a constant plus a combination of $\sin2x$ and $\cos2x$, so its extreme values ar
 
 __Equally spaced angles.__ In $S=\sin a+\sin(a+d)+\dots+\sin(a+(n-1)d)$ the angles step by $d$. Multiply each term by $2\sin\frac d2$ and use {{ref:thm-ps}}:
 $$\begin{aligned}&2\sin(a+kd)\sin\tfrac d2\\&\quad=\cos\left(a+\left(k-\tfrac12\right)d\right)-\cos\left(a+\left(k+\tfrac12\right)d\right).\end{aligned}$$
-The second term for $k$ cancels the first term for $k+1$, since both are $\cos\left(a+\left(k+\frac12\right)d\right)$; so every middle term cancels, and the sum telescopes (A2.10.1) to the first term for $k=0$ minus the second for $k=n-1$, $\cos\left(a-\frac d2\right)-\cos\left(a+\left(n-\frac12\right)d\right)$, which {{ref:thm-sp}} turns back into a product.
+The second term for $k$ cancels the first term for $k+1$, since both are $\cos\left(a+\left(k+\frac12\right)d\right)$; so every middle term cancels, and the sum telescopes (A2.10.1) to the first term for $k=0$ minus the second for $k=n-1$, $\cos\left(a-\frac d2\right)-\cos\left(a+\left(n-\frac12\right)d\right)$, which the {{ref:thm-sp}} turn back into a product.
 
 :::theorem thm-ap | Sums of equally spaced sines and cosines | equally spaced sines and cosines
 If $\sin\frac d2\ne0$, then
@@ -312,7 +312,7 @@ wherever both sides are defined. For the first two, $2\cot2x=\frac{\cos^2x-\sin^
   close: {
     body: String.raw`### What this chapter established
 
-Every identity of this chapter came from the sum formulas of A2.16: equal angles gave the double-, half- and triple-angle formulas; solving them for powers gave power reduction; adding and subtracting gave products and sums; reading $a\sin x+b\cos x$ as a point gave the auxiliary angle; and multiplying by the right factor made sums and products telescope.
+Every identity of this chapter came from the sum formulas (A2.16): equal angles gave the double-, half- and triple-angle formulas; solving them for powers gave power reduction; adding and subtracting gave products and sums; reading $a\sin x+b\cos x$ as a point gave the auxiliary angle; and multiplying by the right factor made sums and products telescope.
 
 ### Signals to look for
 
@@ -328,7 +328,7 @@ Every identity of this chapter came from the sum formulas of A2.16: equal angles
 
 ### Where this goes next
 
-A2.18 draws the graphs of the sinusoids $A\sin(\omega x+\varphi)+C$ and of the tangent, and A2.19 solves trigonometric equations completely, with the inverse functions. A2.20 recovers the multiple-angle formulas from de Moivre's formula and sums $\cos k\theta$ with roots of unity. A3.7 and A3.8 return to harder telescoping and to identities that are hidden in an algebraic problem, including the substitution $t=\tan\frac\theta2$ as a strategy and products such as $\prod\sin\frac{k\pi}n$. G2.7 uses the half-angle formulas in triangles.
+Chapter A2.18 draws the graphs of the sinusoids $A\sin(\omega x+\varphi)+C$ and of the tangent, and Chapter A2.19 solves trigonometric equations completely, with the inverse functions. Chapter A2.20 recovers the multiple-angle formulas from de Moivre's formula and sums $\cos k\theta$ with roots of unity. Chapters A3.7 and A3.8 return to harder telescoping and to identities that are hidden in an algebraic problem, including the substitution $t=\tan\frac\theta2$ as a strategy and products such as $\prod\sin\frac{k\pi}n$. Chapter G2.7 uses the half-angle formulas in triangles.
 
 ### Reference cards
 
@@ -834,7 +834,7 @@ by {{ref:thm-ps}}. $\square$`
       kind: "practice", slug: "2000-aime-ii-15",
       hints: [String.raw`Can $\frac{\sin1^\circ}{\sin k^\circ\sin(k+1)^\circ}$ be written as a difference of two values of one function?`, String.raw`Only every other such difference appears. Which of the remaining terms cancel in pairs?`],
       answer: "1", prompt: "Enter $n$.",
-      solution: String.raw`By the third cotangent identity of A2.17.7, $\frac1{\sin k^\circ\sin(k+1)^\circ}=\frac{\cot k^\circ-\cot(k+1)^\circ}{\sin1^\circ}$. So $\sin1^\circ$ times the sum is
+      solution: String.raw`By the third cotangent identity (A2.17.7), $\frac1{\sin k^\circ\sin(k+1)^\circ}=\frac{\cot k^\circ-\cot(k+1)^\circ}{\sin1^\circ}$. So $\sin1^\circ$ times the sum is
 $$\begin{aligned}&\sum_{j=45}^{134}(-1)^{j-45}\cot j^\circ\\&\quad=\cot45^\circ-\cot46^\circ+\cot47^\circ\\&\qquad-\dots+\cot133^\circ-\cot134^\circ.\end{aligned}$$
 For $46\le j\le134$ the partner $180-j$ is also in the range, with $(j-45)+(135-j)=90$ even, so both terms have the same sign, and $\cot\left(180^\circ-j^\circ\right)=-\cot j^\circ$ makes them cancel ($j=90$ pairs with itself and $\cot90^\circ=0$). Only $\cot45^\circ=1$ remains. So the sum is $\frac1{\sin1^\circ}$ and $n=1$.`
     },

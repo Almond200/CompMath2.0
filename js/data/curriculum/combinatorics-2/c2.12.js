@@ -12,7 +12,7 @@ The argument had two halves. Four points can avoid it, and five cannot, because 
 
 Every finite configuration can be asked about in three ways. __How many__ are there? __Must__ one exist? __Can__ one be built, or improved? Most of this volume answered the first question, and Chapter C2.4 began on the other two. This chapter puts all three together in problems that carry no label. Nothing in a contest problem says "use inclusion–exclusion" or "find an invariant"; the work of choosing the method is part of the problem.
 
-Sections C2.12.1 and C2.12.2 return to the pigeonhole principle and to invariants. They add no new theory: the theorems are those of C2.4, and the sections are about recognizing when a problem needs them. Section C2.12.3 mixes the counting and probability methods of C2.1–C2.10 and asks which one fits. Section C2.12.4 is about conjectures: computing small cases, guessing, and then proving or refuting the guess; its one theorem, the number of regions cut out by the chords of $n$ points on a circle, is a warning against guessing too soon. Section C2.12.5 is a laboratory of four problems, each solved twice and checked on small cases.
+Sections C2.12.1 and C2.12.2 return to the pigeonhole principle and to invariants. They add no new theory: the theorems are those of Chapter C2.4, and the sections are about recognizing when a problem needs them. Section C2.12.3 mixes the counting and probability methods of Chapters C2.1–C2.10 and asks which one fits. Section C2.12.4 is about conjectures: computing small cases, guessing, and then proving or refuting the guess; its one theorem, the number of regions cut out by the chords of $n$ points on a circle, is a warning against guessing too soon. Section C2.12.5 is a laboratory of four problems, each solved twice and checked on small cases.
 
 ### What you need
 
@@ -24,7 +24,7 @@ Sections C2.12.1 and C2.12.2 return to the pigeonhole principle and to invariant
   },
   sections: {
     "C2.12.1": {
-      body: String.raw`This section has no new theory. Everything in it is the pigeonhole principle and the averaging principle of C2.4.1, used on problems that do not say so.
+      body: String.raw`This section has no new theory. Everything in it is the pigeonhole principle and the averaging principle (C2.4.1), used on problems that do not say so.
 
 ### Objects, boxes and a reason
 
@@ -46,7 +46,7 @@ For points in a region, the boxes are pieces of the region, small enough that tw
 
 {{item:ex-hmmt15}}
 
-Both answers have two halves, as in C2.4.6: a configuration that does as well as claimed, and a pigeonhole bound that nothing does better. In {{ref:ex-lehigh17}} the cut of {{ref:fig:tri4}} gave the bound; in {{ref:ex-hmmt15}} the blocks of three did, and the residue class gave the construction. Neither half alone answers a "largest" or "smallest" question.
+Both answers have two halves, as in Section C2.4.6: a configuration that does as well as claimed, and a pigeonhole bound that nothing does better. In {{ref:ex-lehigh17}} the cut of {{ref:fig:tri4}} gave the bound; in {{ref:ex-hmmt15}} the blocks of three did, and the residue class gave the construction. Neither half alone answers a "largest" or "smallest" question.
 
 ### Existence is not counting
 
@@ -75,7 +75,7 @@ A probability can be $0$ because the event is impossible, and proving impossibil
 {{item:p-coprime}}`
     },
     "C2.12.2": {
-      body: String.raw`This section also has no new theory. It uses the invariants and monovariants of C2.4.4 on processes that do not name them. Three habits make them easier to find.
+      body: String.raw`This section also has no new theory. It uses the invariants and monovariants of Section C2.4.4 on processes that do not name them. Three habits make them easier to find.
 
 ### An invariant proves impossibility; a sequence of moves proves possibility
 
@@ -149,7 +149,7 @@ The lemma in that Example, that two rectangles are disjoint exactly when one of 
 
 ### Conditions and Venn regions
 
-A "given that" in a problem about overlapping properties is two problems in sequence: fill in the Venn diagram of C2.2 from the data, then condition on the right region.
+A "given that" in a problem about overlapping properties is two problems in sequence: fill in the Venn diagram of Chapter C2.2 from the data, then condition on the right region.
 
 {{item:ex-aime14}}
 
@@ -190,7 +190,7 @@ A condition on the digit sum turns a random number into a random way to share a 
 
 Put $n$ points on a circle, in general position: no three of the chords between them pass through one point inside the circle. Draw all the chords and count the regions of the disk. For $n=1,2,3,4,5$ the counts are $1,2,4,8,16$, and the guess $2^{n-1}$ is hard to resist. It is wrong.
 
-:::theorem thm-regions | Regions of a disk cut by chords | chords of a circle; regions of a circle; Moser's circle problem
+:::theorem thm-regions | Regions of a disk cut by chords | ; chords of a circle; regions of a circle; Moser's circle problem
 If $n\ge2$ points on a circle are in general position, the chords between them cut the disk into
 $$\binom n4+\binom n2+1$$
 regions.
@@ -200,7 +200,7 @@ __Proof.__ Turn the drawing into a plane graph (C2.11.5). Its vertices are the $
 
 The edges are the $n$ arcs of the circle between neighboring points, and the pieces of the chords. A chord crossed at $k$ points is cut into $k+1$ pieces. Each crossing lies on two chords, so the pieces number $\binom n2+2\binom n4$. In all,
 $$E=n+\binom n2+2\binom n4.$$
-The graph is connected, since the circle passes through every point and every crossing lies on a chord. When $n=2$, or when a chord joins neighboring points, two edges (an arc and a chord) join the same pair of vertices. The proof of Euler's formula in C2.11.5 applies unchanged, because two such edges form a closed curve, which is all the proof used of a cycle. So $V-E+F=2$, and
+The graph is connected, since the circle passes through every point and every crossing lies on a chord. When $n=2$, or when a chord joins neighboring points, two edges (an arc and a chord) join the same pair of vertices. The proof of Euler's formula in Section C2.11.5 applies unchanged, because two such edges form a closed curve, which is all the proof used of a cycle. So $V-E+F=2$, and
 $$F=2-V+E=\binom n4+\binom n2+2.$$
 One face is the outside of the circle; the rest are the regions of the disk. $\square$
 
@@ -241,7 +241,7 @@ When a problem has a size in it, solve the same problem for small sizes by hand 
 
 ### Inclusion–exclusion or a recurrence
 
-C2.5.2 counted the colorings of a ring by a recurrence. The same count falls to inclusion–exclusion over the places where neighbors agree.
+Section C2.5.2 counted the colorings of a ring by a recurrence. The same count falls to inclusion–exclusion over the places where neighbors agree.
 
 {{item:ex-ring}}
 
@@ -292,7 +292,7 @@ Any configuration can be asked three questions: how many, must one exist, and ca
 
 ### Where this goes next
 
-Suppose you split six people into two groups of three. Choosing the first group gives $20$ choices, and swapping the groups counts each split twice. Can you get the same answer without dividing? Name one person and choose that person's two partners in $\binom52=10$ ways. Each split now has exactly one description. C3.1 starts by asking how to find such a description when the number of repeats varies.
+Suppose you split six people into two groups of three. Choosing the first group gives $20$ choices, and swapping the groups counts each split twice. Can you get the same answer without dividing? Name one person and choose that person's two partners in $\binom52=10$ ways. Each split now has exactly one description. Chapter C3.1 starts by asking how to find such a description when the number of repeats varies.
 
 This chapter ends Volume II. Volume III takes each thread further: Ramsey's theorem for triangles and Mantel's edge bound grow out of the pigeonhole principle, threshold invariants out of the parity and coloring arguments, and the counting methods of this volume meet orbit counting with Burnside's lemma, harder generating functions and absorbing Markov chains. The problems will again carry no labels.
 
@@ -731,9 +731,9 @@ The sum $2^{n-1}=\sum_{k=0}^{n-1}\binom{n-1}k$ has the same first five terms. Fo
     },
     "ex-ring": {
       kind: "example",
-      problem: String.raw`In how many ways can the $6$ sectors of a ring be colored with $4$ colors so that neighboring sectors have different colors? Answer by the recurrence of C2.5.2 and by inclusion–exclusion, and check both on a ring of $3$ sectors.`,
+      problem: String.raw`In how many ways can the $6$ sectors of a ring be colored with $4$ colors so that neighboring sectors have different colors? Answer by the recurrence of Section C2.5.2 and by inclusion–exclusion, and check both on a ring of $3$ sectors.`,
       title: "Ring colorings two ways",
-      solution: String.raw`__By the recurrence.__ C2.5.2 gives $(k-1)^n+(-1)^n(k-1)$ colorings of a ring of $n$ sectors with $k$ colors: $3^6+3=732$.
+      solution: String.raw`__By the recurrence.__ Section C2.5.2 gives $(k-1)^n+(-1)^n(k-1)$ colorings of a ring of $n$ sectors with $k$ colors: $3^6+3=732$.
 
 __By inclusion–exclusion.__ Let $E_i$ be "sectors $i$ and $i+1$ agree", for the $6$ pairs of neighbors around the ring. Choose $j$ of the pairs to agree. If $j<6$, the chosen pairs glue the sectors into $6-j$ blocks (each agreement joins two neighboring blocks, and with $j<6$ no cycle is closed), and the blocks can be colored freely: $4^{6-j}$ colorings. If $j=6$, all sectors agree: $4$ colorings, not $4^0$. So
 $$\sum_{j=0}^{5}(-1)^j\binom6j4^{6-j}+4=(4-1)^6-1+4=732,$$
@@ -796,7 +796,7 @@ __Comparison.__ A count of grids would have been hopeless; the answer came from 
 $$Q_n=\sum_{j=0}^{n-1}(-1)^j\binom{n-1}j(n-j)!,$$
 and $Q_6=720-5\cdot120+10\cdot24-10\cdot6+5\cdot2-1=309$.
 
-__Derangements.__ By C2.2, $D_n=\sum_j(-1)^j\binom nj(n-j)!$. Splitting $\binom nj=\binom{n-1}j+\binom{n-1}{j-1}$,
+__Derangements.__ By inclusion–exclusion (C2.2), $D_n=\sum_j(-1)^j\binom nj(n-j)!$. Splitting $\binom nj=\binom{n-1}j+\binom{n-1}{j-1}$,
 $$\begin{aligned}D_n&=Q_n+\sum_{j\ge1}(-1)^j\binom{n-1}{j-1}(n-j)!\\&=Q_n-\sum_{i\ge0}(-1)^i\binom{n-1}i(n-1-i)!\\&=Q_n-D_{n-1}.\end{aligned}$$
 So $Q_n=D_n+D_{n-1}$, and $Q_6=D_6+D_5=265+44=309$.
 

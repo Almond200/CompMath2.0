@@ -34,11 +34,11 @@ Try a few more pairs.
 
 The average is never the smaller of the two, and the gap closes only when the numbers are equal. The checkpoint's solution suggests why: there the gap was half the square of $\sqrt{18}-\sqrt2$, and a square is never negative. The same holds in every row: $\frac12\left(\sqrt{16}-\sqrt1\right)^2=4.5$ and $\frac12\left(\sqrt9-\sqrt4\right)^2=0.5$.
 
-:::definition def-means | Arithmetic and geometric means | arithmetic mean
+:::definition def-means | Arithmetic and geometric means | ; arithmetic mean
 The __arithmetic mean__ of numbers $a_1,\dots,a_n$ is $\dfrac{a_1+\dots+a_n}n$. The __geometric mean__ of nonnegative numbers $a_1,\dots,a_n$ is $\sqrt[n]{a_1a_2\cdots a_n}$.
 :::
 
-:::theorem thm-amgm2 | AM–GM for two numbers | AM–GM inequality
+:::theorem thm-amgm2 | AM–GM for two numbers | the AM–GM inequality
 For nonnegative $a$ and $b$,
 $$\frac{a+b}2\ge\sqrt{ab},$$
 with equality exactly when $a=b$.
@@ -54,7 +54,7 @@ With $a=x^2$ and $b=y^2$ this is $x^2+y^2\ge2xy$, which holds for all real $x,y$
 
 ### Any number of terms
 
-:::theorem thm-amgm | AM–GM for $n$ numbers | AM–GM inequality
+:::theorem thm-amgm | AM–GM for $n$ numbers | the AM–GM inequality
 For nonnegative $a_1,\dots,a_n$,
 $$\frac{a_1+\dots+a_n}n\ge\sqrt[n]{a_1a_2\cdots a_n},$$
 with equality exactly when $a_1=a_2=\dots=a_n$.
@@ -87,11 +87,11 @@ The equality case is often the whole problem.
 
 {{item:c-means}}
 
-:::definition def-hm | Harmonic and quadratic means | harmonic mean
+:::definition def-hm | Harmonic and quadratic means | ; harmonic mean
 For positive $a_1,\dots,a_n$, the __harmonic mean__ is the reciprocal of the mean of the reciprocals, $\dfrac n{\frac1{a_1}+\dots+\frac1{a_n}}$; for two numbers it is $\dfrac{2ab}{a+b}$. The __quadratic mean__ (root mean square) is $\sqrt{\dfrac{a_1^2+\dots+a_n^2}n}$.
 :::
 
-:::theorem thm-chain | The chain of means | mean inequality chain
+:::theorem thm-chain | The chain of means | the mean inequality chain
 For positive $a_1,\dots,a_n$,
 $$HM\le GM\le AM\le QM,$$
 and each inequality is an equality exactly when all the numbers are equal.
@@ -124,7 +124,7 @@ __A picture for two numbers.__ In {{ref:fig:means}}, the diameter $AB$ is split 
     "A2.11.3": {
       body: String.raw`{{item:c-x9}}
 
-:::theorem thm-opt | Fixed sum, fixed product | maximum product with fixed sum
+:::theorem thm-opt | Fixed sum, fixed product | ; maximum product with fixed sum
 Let $a_1,\dots,a_n\ge0$.
 
 1. If $a_1+\dots+a_n=s$, then $a_1\cdots a_n\le\left(\frac sn\right)^n$, with equality only when every $a_i=\frac sn$.
@@ -202,7 +202,7 @@ The substitution turned denominators that are sums into single letters, and then
 
 {{item:ex-col18}}
 
-__When AM–GM is not enough.__ Each AM–GM is an equality only when its terms are equal, so a sum of AM–GMs is sharp only at points where the right quantities coincide. Some true inequalities are sharp elsewhere as well. Schur's inequality, $a(a-b)(a-c)+b(b-c)(b-a)+c(c-a)(c-b)\ge0$ for nonnegative $a,b,c$, is an equality at $a=b=c$ and also at $a=b$, $c=0$. If it were a sum of AM–GM differences, each of them would have to vanish at $(1,1,0)$ too, so AM–GMs that are equalities only when $a=b=c$ cannot prove it. A2.12 adds Cauchy–Schwarz, weighted means and rearrangement, and A3.4 returns to choosing a bound whose equality case is the right one.
+__When AM–GM is not enough.__ Each AM–GM is an equality only when its terms are equal, so a sum of AM–GMs is sharp only at points where the right quantities coincide. Some true inequalities are sharp elsewhere as well. Schur's inequality, $a(a-b)(a-c)+b(b-c)(b-a)+c(c-a)(c-b)\ge0$ for nonnegative $a,b,c$, is an equality at $a=b=c$ and also at $a=b$, $c=0$. If it were a sum of AM–GM differences, each of them would have to vanish at $(1,1,0)$ too, so AM–GMs that are equalities only when $a=b=c$ cannot prove it. Chapter A2.12 adds Cauchy–Schwarz, weighted means and rearrangement, and Chapter A3.4 returns to choosing a bound whose equality case is the right one.
 
 ### Practice
 
@@ -235,7 +235,7 @@ For nonnegative numbers the arithmetic mean is at least the geometric mean, with
 
 ### Where this goes next
 
-A2.12 adds the Cauchy–Schwarz inequality, weighted means and rearrangement. A3.4 returns to inequalities at the olympiad level: choosing equality cases, tangent-line bounds and Schur's inequality.
+Chapter A2.12 adds the Cauchy–Schwarz inequality, weighted means and rearrangement. Chapter A3.4 returns to inequalities at the olympiad level: choosing equality cases, tangent-line bounds and Schur's inequality.
 
 ### Reference cards
 

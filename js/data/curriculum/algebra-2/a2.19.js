@@ -10,20 +10,20 @@ window.MATH_CURRICULUM["algebra-2/A2.19"] = {
 
 {{item:open-first}}
 
-So two questions that sound alike are different. "What is the angle whose sine is $s$?" asks for the one angle the key chooses. "Which angles have sine $s$?" asks for all of them. A2.19.1 defines the chosen angles, $\arcsin$, $\arccos$ and $\arctan$, and draws their graphs. A2.19.2 evaluates compositions such as $\cos(\arcsin x)$ and adds arctangents. A2.19.3 writes every solution of $\sin x=s$, $\cos x=c$ and $\tan x=t$, and A2.19.4 reduces harder equations to these. A2.19.5 recovers angles from slopes, vectors, triangles and periodic models.
+So two questions that sound alike are different. "What is the angle whose sine is $s$?" asks for the one angle the key chooses. "Which angles have sine $s$?" asks for all of them. Section A2.19.1 defines the chosen angles, $\arcsin$, $\arccos$ and $\arctan$, and draws their graphs. Section A2.19.2 evaluates compositions such as $\cos(\arcsin x)$ and adds arctangents. Section A2.19.3 writes every solution of $\sin x=s$, $\cos x=c$ and $\tan x=t$, and Section A2.19.4 reduces harder equations to these. Section A2.19.5 recovers angles from slopes, vectors, triangles and periodic models.
 
 ### What you need
 
 - The graphs of sine, cosine and tangent, where each rises and falls, and counting solutions on an interval (A2.18).
 - The reduction, addition, double-angle, half-angle and product formulas (A2.16–A2.17).
 - Inverse functions and their graphs (A2.8).
-- The law of sines and its ambiguous case (G2.7) and the dot product (G2.13), in A2.19.5.`
+- The law of sines and its ambiguous case (G2.7) and the dot product (G2.13), in Section A2.19.5.`
   },
   sections: {
     "A2.19.1": {
       body: String.raw`On $\left[-\frac\pi2,\frac\pi2\right]$ the sine increases from $-1$ to $1$ (A2.18.1), so it takes each value at most once. It takes every value in $[-1,1]$: the point $\left(\sqrt{1-s^2},s\right)$ lies on the right half of the unit circle, at an angle in $\left[-\frac\pi2,\frac\pi2\right]$ whose sine is $s$. In the same way the cosine decreases on $[0,\pi]$ and the point $\left(c,\sqrt{1-c^2}\right)$ of the upper half circle has an angle in $[0,\pi]$; the tangent increases on $\left(-\frac\pi2,\frac\pi2\right)$ and takes every real value there (A2.18.1). Restricted to these intervals the three functions are one-to-one, so they have inverses (A2.8).
 
-:::definition def-inv | The inverse trigonometric functions | arcsin, arccos, arctan
+:::definition def-inv | The inverse trigonometric functions | ; arcsin, arccos, arctan
 - For $-1\le s\le1$, $\arcsin s$ is the angle in $\left[-\frac\pi2,\frac\pi2\right]$ whose sine is $s$.
 - For $-1\le c\le1$, $\arccos c$ is the angle in $[0,\pi]$ whose cosine is $c$.
 - For every real $t$, $\arctan t$ is the angle in $\left(-\frac\pi2,\frac\pi2\right)$ whose tangent is $t$.
@@ -33,13 +33,13 @@ These intervals are the __principal ranges__, and the values are __principal val
 
 For example, $\arcsin\frac12=\frac\pi6$, $\arccos\left(-\frac12\right)=\frac{2\pi}3$ and $\arctan(-1)=-\frac\pi4$: each is the one angle in its range with the given value. Two more appear in problems. For $|y|\ge1$, $\sec^{-1}y=\arccos\frac1y$, the angle in $[0,\pi]$ whose secant is $y$; for $y>0$, $\cot^{-1}y=\arctan\frac1y$, the angle in $\left(0,\frac\pi2\right)$ whose cotangent is $y$.
 
-:::theorem thm-inv | Principal values | principal value
+:::theorem thm-inv | Principal values | ; principal value
 - $\sin(\arcsin s)=s$, $\cos(\arccos c)=c$ and $\tan(\arctan t)=t$ wherever they are defined.
 - $\arcsin(\sin x)=x$ exactly when $-\frac\pi2\le x\le\frac\pi2$; $\arccos(\cos x)=x$ exactly when $0\le x\le\pi$; $\arctan(\tan x)=x$ exactly when $-\frac\pi2<x<\frac\pi2$.
 - $\arcsin$ and $\arctan$ are increasing and odd, and $\arccos$ is decreasing. The graph of each is the graph of the restricted function reflected in the line $y=x$. The graph of $\arctan$ has the horizontal asymptotes $y=\pm\frac\pi2$.
 :::
 
-__Proof.__ The first two statements say that the restricted function and its inverse undo each other (A2.8); and $\arcsin(\sin x)$ lies in $\left[-\frac\pi2,\frac\pi2\right]$, so it cannot equal an $x$ outside that interval, and likewise for the others. An increasing function has an increasing inverse and a decreasing function a decreasing one, and the reflection is A2.8's. Since $-\theta$ lies in the principal range of sine with $\theta$ and $\sin(-\theta)=-\sin\theta$, $\arcsin(-s)=-\arcsin s$; the same holds for $\arctan$. Finally $\arctan t<\frac\pi2$ always, and $\arctan t>\frac\pi2-\varepsilon$ as soon as $t>\tan\left(\frac\pi2-\varepsilon\right)$, however small $\varepsilon>0$ is: the asymptote. $\square$
+__Proof.__ The first two statements say that the restricted function and its inverse undo each other (A2.8); and $\arcsin(\sin x)$ lies in $\left[-\frac\pi2,\frac\pi2\right]$, so it cannot equal an $x$ outside that interval, and likewise for the others. An increasing function has an increasing inverse and a decreasing function a decreasing one, and the reflection is the one in $y=x$ (A2.8). Since $-\theta$ lies in the principal range of sine with $\theta$ and $\sin(-\theta)=-\sin\theta$, $\arcsin(-s)=-\arcsin s$; the same holds for $\arctan$. Finally $\arctan t<\frac\pi2$ always, and $\arctan t>\frac\pi2-\varepsilon$ as soon as $t>\tan\left(\frac\pi2-\varepsilon\right)$, however small $\varepsilon>0$ is: the asymptote. $\square$
 
 {{ref:fig:arcs}} shows $\arcsin$ and $\arccos$, and {{ref:fig:atan}} shows $\arctan$.
 
@@ -72,7 +72,7 @@ In the same way, $\arccos(\cos x)=|x-2k\pi|$ for $(2k-1)\pi\le x\le(2k+1)\pi$. B
     "A2.19.2": {
       body: String.raw`To evaluate $\cos(\arcsin x)$, name the angle: $\theta=\arcsin x$ has $\sin\theta=x$ and lies in $\left[-\frac\pi2,\frac\pi2\right]$, where the cosine is not negative. So $\cos\theta$ is the root of $\cos^2\theta=1-x^2$ that is not negative, $\sqrt{1-x^2}$. For $0<x<1$ a right triangle with hypotenuse $1$ and a leg $x$ opposite $\theta$ shows the same, with the other leg $\sqrt{1-x^2}$. The triangle suggests the formula, and the principal range settles the sign, for negative $x$ as well.
 
-:::theorem thm-comp | Compositions | compositions of inverse trigonometric functions
+:::theorem thm-comp | Compositions | ; compositions of inverse trigonometric functions
 - $\cos(\arcsin x)=\sin(\arccos x)=\sqrt{1-x^2}$ for $-1\le x\le1$, and $\tan(\arcsin x)=\dfrac x{\sqrt{1-x^2}}$ for $-1<x<1$.
 - $\cos(\arctan x)=\dfrac1{\sqrt{1+x^2}}$ and $\sin(\arctan x)=\dfrac x{\sqrt{1+x^2}}$ for every real $x$.
 :::
@@ -83,7 +83,7 @@ __Proof.__ The first is above; for $\sin(\arccos x)$ the angle lies in $[0,\pi]$
 
 The principal ranges also tie the three functions to each other.
 
-:::theorem thm-sym | Symmetries | arcsin x + arccos x
+:::theorem thm-sym | Symmetries | ; arcsin x + arccos x
 For $-1\le x\le1$,
 $$\begin{gathered}\arcsin(-x)=-\arcsin x,\\ \arccos(-x)=\pi-\arccos x,\\ \arcsin x+\arccos x=\frac\pi2.\end{gathered}$$
 For every real $x$, $\arctan(-x)=-\arctan x$; and for $x>0$, $\arctan x+\arctan\frac1x=\frac\pi2$.
@@ -91,9 +91,9 @@ For every real $x$, $\arctan(-x)=-\arctan x$; and for $x>0$, $\arctan x+\arctan\
 
 __Proof.__ Each statement checks that an angle lies in the right range and has the right value. The angle $-\arcsin x$ lies in $\left[-\frac\pi2,\frac\pi2\right]$ and has sine $-x$. The angle $\pi-\arccos x$ lies in $[0,\pi]$ and has cosine $-\cos(\arccos x)=-x$. The angle $\frac\pi2-\arccos x$ lies in $\left[-\frac\pi2,\frac\pi2\right]$ and has sine $\cos(\arccos x)=x$ (A2.16.3), so it is $\arcsin x$. For $x>0$, $\frac\pi2-\arctan x$ lies in $\left(0,\frac\pi2\right)$ and has tangent $\cot(\arctan x)=\frac1x$. $\square$
 
-For $x<0$ the last sum is $-\frac\pi2$, by oddness. Adding two arctangents needs the same care: A2.16's formula gives the tangent of the sum, and the principal ranges decide which angle has that tangent.
+For $x<0$ the last sum is $-\frac\pi2$, by oddness. Adding two arctangents needs the same care: the addition formula (A2.16) gives the tangent of the sum, and the principal ranges decide which angle has that tangent.
 
-:::theorem thm-atan | Adding arctangents | arctangent addition
+:::theorem thm-atan | Adding arctangents | ; arctangent addition
 Let $a$ and $b$ be real with $ab\ne1$. Then
 $$\arctan a+\arctan b=\arctan\frac{a+b}{1-ab}+k\pi,$$
 where $k=0$ if $ab<1$, $k=1$ if $ab>1$ and $a>0$, and $k=-1$ if $ab>1$ and $a<0$.
@@ -128,18 +128,18 @@ and sums of such arctangents collapse.
 {{item:pp-machin}}`
     },
     "A2.19.3": {
-      body: String.raw`A2.18 counted the solutions of $\sin x=\frac13$; now we name them. For $-1<s<1$ the horizontal line $y=s$ meets the unit circle in two points, at the angles $a=\arcsin s$ and $\pi-a$ ({{ref:fig:circle}}). Every angle with sine $s$ ends at one of them.
+      body: String.raw`Chapter A2.18 counted the solutions of $\sin x=\frac13$; now we name them. For $-1<s<1$ the horizontal line $y=s$ meets the unit circle in two points, at the angles $a=\arcsin s$ and $\pi-a$ ({{ref:fig:circle}}). Every angle with sine $s$ ends at one of them.
 
 {{fig:circle}}
 
-:::theorem thm-solve | Complete solutions | general solution of a trigonometric equation
+:::theorem thm-solve | Complete solutions | ; general solution of a trigonometric equation
 Let $k$ run over the integers.
 - For $-1\le s\le1$: $\sin x=s$ exactly when $x=\arcsin s+2k\pi$ or $x=\pi-\arcsin s+2k\pi$.
 - For $-1\le c\le1$: $\cos x=c$ exactly when $x=\pm\arccos c+2k\pi$.
 - For every real $t$: $\tan x=t$ exactly when $x=\arctan t+k\pi$.
 :::
 
-__Proof.__ The listed angles have the right values, by A2.16.3. Conversely, suppose $\sin x=s$ and let $a=\arcsin s$. The point at angle $x$ lies on the unit circle at height $s$, so it is the point at angle $a$ or the point at angle $\pi-a$, the only points of the circle at that height; and angles that end at the same point differ by a multiple of $2\pi$ (A2.16.1). For the cosine, the vertical line through $(c,0)$ meets the circle at the angles $\pm\arccos c$. For the tangent, the angles with tangent $t$ end where the line $y=tx$ meets the circle, at the angles $\arctan t$ and $\arctan t+\pi$. $\square$
+__Proof.__ The listed angles have the right values, by the reduction formulas (A2.16.3). Conversely, suppose $\sin x=s$ and let $a=\arcsin s$. The point at angle $x$ lies on the unit circle at height $s$, so it is the point at angle $a$ or the point at angle $\pi-a$, the only points of the circle at that height; and angles that end at the same point differ by a multiple of $2\pi$ (A2.16.1). For the cosine, the vertical line through $(c,0)$ meets the circle at the angles $\pm\arccos c$. For the tangent, the angles with tangent $t$ end where the line $y=tx$ meets the circle, at the angles $\arctan t$ and $\arctan t+\pi$. $\square$
 
 When $s=\pm1$ the two families for the sine are one family, since $\arcsin1=\frac\pi2=\pi-\frac\pi2$; when $c=\pm1$ the same happens for the cosine. To count solutions on an interval, list the members of each family that lie in it, and count only once a number that belongs to two families.
 
@@ -147,14 +147,14 @@ When $s=\pm1$ the two families for the sine are one family, since $\arcsin1=\fra
 
 Equations of the form $\sin u=\sin v$ come up constantly, often after a reduction formula has turned $\cos v$ into $\sin\left(\frac\pi2-v\right)$.
 
-:::theorem thm-same | Equal values | sin u = sin v
+:::theorem thm-same | Equal values | ; sin u = sin v
 Let $u$ and $v$ be real, and let $k$ run over the integers.
 - $\sin u=\sin v$ exactly when $u=v+2k\pi$ or $u=\pi-v+2k\pi$.
 - $\cos u=\cos v$ exactly when $u=v+2k\pi$ or $u=-v+2k\pi$.
 - If $\tan u$ and $\tan v$ are defined, $\tan u=\tan v$ exactly when $u=v+k\pi$.
 :::
 
-__Proof.__ By A2.17.5,
+__Proof.__ By the sum-to-product formulas (A2.17.5),
 $$\begin{gathered}\sin u-\sin v=2\cos\frac{u+v}2\sin\frac{u-v}2,\\ \cos u-\cos v=-2\sin\frac{u+v}2\sin\frac{u-v}2.\end{gathered}$$
 The first is zero exactly when $\frac{u-v}2=k\pi$ or $\frac{u+v}2=\frac\pi2+k\pi$, and the second exactly when $\frac{u-v}2=k\pi$ or $\frac{u+v}2=k\pi$. For the tangent, $\tan u-\tan v=\frac{\sin(u-v)}{\cos u\cos v}$ (A2.16.4), which is zero exactly when $u-v=k\pi$. $\square$
 
@@ -177,12 +177,12 @@ The first is zero exactly when $\frac{u-v}2=k\pi$ or $\frac{u+v}2=\frac\pi2+k\pi
 {{item:p-umd24}}`
     },
     "A2.19.4": {
-      body: String.raw`Most equations reduce to the forms of A2.19.3 in a few moves, and each move has its own way to go wrong.
+      body: String.raw`Most equations reduce to the forms of Section A2.19.3 in a few moves, and each move has its own way to go wrong.
 
 - __Substitute.__ If the equation involves one function of one angle, put $u=\sin x$ (or $\cos x$, or $\tan x$) and solve for $u$. Keep only values the function takes: $|u|\le1$ for the sine and the cosine. The sum $u=\sin x+\cos x$ satisfies $|u|\le\sqrt2$ (A2.17.6) and $\sin x\cos x=\frac{u^2-1}2$.
 - __Factor; do not divide.__ Dividing both sides by $\sin x$ loses every solution with $\sin x=0$. Move everything to one side, factor, and set each factor equal to zero.
 - __Whole arguments first.__ For $\sin3x=\frac12$, solve for $3x$, getting $3x=\frac\pi6+2k\pi$ or $3x=\frac{5\pi}6+2k\pi$, and divide by $3$ last. On $[0,2\pi]$ there are three times as many solutions as for $\sin x=\frac12$.
-- __Products and sums.__ A2.17.5 turns a sum of sines or cosines into a product, which can be factored.
+- __Products and sums.__ Section A2.17.5 turns a sum of sines or cosines into a product, which can be factored.
 - __Check the domain.__ A tangent, a cotangent, a secant or a denominator excludes some angles, and squaring both sides can add solutions. Check every candidate in the original equation.
 
 {{item:c-div}}
@@ -212,7 +212,7 @@ The first is zero exactly when $\frac{u-v}2=k\pi$ or $\frac{u+v}2=\frac\pi2+k\pi
 
 __Slopes.__ A line with slope $m$ makes the angle $\arctan m$, in $\left(-\frac\pi2,\frac\pi2\right)$, with the positive $x$-axis: its inclination.
 
-:::theorem thm-lines | The angle between two lines | angle between two lines
+:::theorem thm-lines | The angle between two lines | ; angle between two lines
 Two lines with slopes $m_1\ne m_2$ and $m_1m_2\ne-1$ meet at an acute angle $\theta$ with
 $$\tan\theta=\left|\frac{m_2-m_1}{1+m_1m_2}\right|.$$
 If $m_1m_2=-1$, they are perpendicular.
@@ -268,7 +268,7 @@ The inverse functions name the one angle that a calculator, a slope or a dot pro
 
 ### Where this goes next
 
-A2.20 writes the point at angle $\theta$ on the unit circle as the complex number $\cos\theta+i\sin\theta$. Adding angles becomes multiplying numbers, and the families of solutions reappear as the $n$th roots of a complex number. Volume III uses the inverse functions in harder telescoping sums (A3.7.1) and substitutions (A3.8).
+Chapter A2.20 writes the point at angle $\theta$ on the unit circle as the complex number $\cos\theta+i\sin\theta$. Adding angles becomes multiplying numbers, and the families of solutions reappear as the $n$th roots of a complex number. Volume III uses the inverse functions in harder telescoping sums (A3.7.1) and substitutions (A3.8).
 
 ### Reference cards
 
@@ -471,7 +471,7 @@ __Whole arguments.__ Since $2\cos^2x=1+\cos2x$, the equation says $\cos2x=-\cos3
       title: "Factor, do not divide",
       solution: String.raw`Expanding, $\sin^23x-\sin3x\cos x=\sin^2x-\sin x\cos3x$, so
 $$\sin^23x-\sin^2x=\sin3x\cos x-\cos3x\sin x=\sin2x$$
-(A2.16.4). By A2.17.5, $\sin3x-\sin x=2\cos2x\sin x$ and $\sin3x+\sin x=2\sin2x\cos x$, so
+(A2.16.4). By the sum-to-product formulas (A2.17.5), $\sin3x-\sin x=2\cos2x\sin x$ and $\sin3x+\sin x=2\sin2x\cos x$, so
 $$\begin{aligned}\sin^23x-\sin^2x&=(2\sin x\cos x)(2\sin2x\cos2x)\\ &=\sin2x\sin4x.\end{aligned}$$
 The equation is $\sin2x\sin4x=\sin2x$, that is $\sin2x\,(\sin4x-1)=0$; dividing by $\sin2x$ would lose four solutions. From $\sin2x=0$: $x=0,\frac\pi2,\pi,\frac{3\pi}2$, with sum $3\pi$. From $\sin4x=1$: $4x=\frac\pi2+2k\pi$, $x=\frac\pi8,\frac{5\pi}8,\frac{9\pi}8,\frac{13\pi}8$, with sum $\frac{7\pi}2$. No number is in both (where $\sin2x=0$, $\sin4x=0$). The total is $\frac{13\pi}2$: (D).`
     },
@@ -498,7 +498,7 @@ On $[0,2\pi)$: $\cos\frac{5x}2=0$ gives $x=\frac{(2k+1)\pi}5$, that is $\frac\pi
       kind: "practice", slug: "2026-amc-12a-19",
       hints: [String.raw`What do $\sin x+\sin3x$ and $1+\cos2x$ become as products?`],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By A2.17.5, $\sin x+\sin3x=2\sin2x\cos x$, so the left side is $\sin2x\,(2\cos x+1)$. On the right, $1+\cos2x=2\cos^2x$, so the right side is $\cos x\,(1+2\cos x)$. The equation becomes
+      solution: String.raw`By the sum-to-product formulas (A2.17.5), $\sin x+\sin3x=2\sin2x\cos x$, so the left side is $\sin2x\,(2\cos x+1)$. On the right, $1+\cos2x=2\cos^2x$, so the right side is $\cos x\,(1+2\cos x)$. The equation becomes
 $$\begin{aligned}(2\cos x+1)(\sin2x-\cos x)&=0,\\ (2\cos x+1)\cos x\,(2\sin x-1)&=0.\end{aligned}$$
 On $[0,2\pi]$: $\cos x=-\frac12$ at $\frac{2\pi}3,\frac{4\pi}3$; $\cos x=0$ at $\frac\pi2,\frac{3\pi}2$; $\sin x=\frac12$ at $\frac\pi6,\frac{5\pi}6$. Six values: (D).`
     },
@@ -513,7 +513,7 @@ so the equation reads $2^A-2^B=\frac{B-A}2$. If $A>B$ the left side is positive 
     "ex-smt11": {
       kind: "example", slug: "2011-smt-algebra-4",
       title: "A substitution inside the logarithm",
-      solution: String.raw`Put $u=\ln x$; then $x>1$ means $u>0$. By A2.17.5, $2\cos3u\sin2u=\sin5u-\sin u$, so the equation is $\sin5u=0$: $u=\frac{k\pi}5$. The positive values are $\frac{k\pi}5$ for $k=1,2,\dots$, in increasing order, so the $2011$th smallest $x$ is $e^{2011\pi/5}$.`
+      solution: String.raw`Put $u=\ln x$; then $x>1$ means $u>0$. By the product-to-sum formulas (A2.17.5), $2\cos3u\sin2u=\sin5u-\sin u$, so the equation is $\sin5u=0$: $u=\frac{k\pi}5$. The positive values are $\frac{k\pi}5$ for $k=1,2,\dots$, in increasing order, so the $2011$th smallest $x$ is $e^{2011\pi/5}$.`
     },
     "p-cmimc20": {
       kind: "practice", slug: "2020-cmimc-algebra-and-number-theory-4",
@@ -548,7 +548,7 @@ $$\frac{-2-2\sqrt3}{4\sqrt2}=-\frac{\sqrt2+\sqrt6}4=-\cos\frac\pi{12}=\cos\frac{
     },
     "ex-wheel30": {
       kind: "example",
-      problem: String.raw`The Ferris wheel of A2.18 has height $h(t)=22-20\cos\frac{\pi t}4$ meters after $t$ minutes. Find every time in the first $16$ minutes at which the car is $30$ m above the ground.`,
+      problem: String.raw`The Ferris wheel of Chapter A2.18 has height $h(t)=22-20\cos\frac{\pi t}4$ meters after $t$ minutes. Find every time in the first $16$ minutes at which the car is $30$ m above the ground.`,
       title: "Every time a level is reached",
       solution: String.raw`$h(t)=30$ when $\cos\frac{\pi t}4=-\frac25$. Let $b=\arccos\left(-\frac25\right)$, an angle in $\left(\frac\pi2,\pi\right)$ ($b\approx1.98$). By {{ref:thm-solve}}, $\frac{\pi t}4=\pm b+2k\pi$, that is $t=\pm\frac{4b}\pi+8k$. In $[0,16]$ these are
 $$\begin{gathered}\frac{4b}\pi\approx2.52,\qquad8-\frac{4b}\pi\approx5.48,\\ 8+\frac{4b}\pi\approx10.52,\qquad16-\frac{4b}\pi\approx13.48:\end{gathered}$$
@@ -603,7 +603,7 @@ $$\tan\theta=\frac{\sin\varphi}{1+\cos\varphi}=\frac{\frac35}{\frac95}=\frac13.$
     "r-smt22": {
       kind: "practice", slug: "2022-smt-algebra-6",
       answer: "25/23", prompt: "Enter a fraction.",
-      solution: String.raw`$1+\sum_{k=1}^n2k=1+n(n+1)$. For $y>0$, $\cot^{-1}y=\arctan\frac1y$, so the $n$th term is $\arctan\frac1{1+n(n+1)}=\arctan(n+1)-\arctan n$ (A2.19.2). The sum collapses to $\arctan24-\arctan1=\arctan24-\frac\pi4$, and by A2.16.6
+      solution: String.raw`$1+\sum_{k=1}^n2k=1+n(n+1)$. For $y>0$, $\cot^{-1}y=\arctan\frac1y$, so the $n$th term is $\arctan\frac1{1+n(n+1)}=\arctan(n+1)-\arctan n$ (A2.19.2). The sum collapses to $\arctan24-\arctan1=\arctan24-\frac\pi4$, and by the tangent formula (A2.16.6)
 $$\tan\left(\arctan24-\frac\pi4\right)=\frac{24-1}{1+24}=\frac{23}{25}.$$
 The cotangent is $\frac{25}{23}$.`
     },
@@ -666,7 +666,7 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
       kind: "practice", slug: "2009-amc-12b-24",
       hints: [String.raw`What is $\cos^{-1}(\cos x)$ for $x$ in $[0,\pi]$? Which values can the left side take?`, String.raw`On $\left[0,\frac\pi2\right]$, what is $\sin^{-1}(\sin6x)$ on each piece of the zigzag in {{ref:fig:saw}}?`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $x$ in $[0,\pi]$, $\cos^{-1}(\cos x)=x$. The left side lies in $\left[-\frac\pi2,\frac\pi2\right]$, so $x\le\frac\pi2$. Put $u=6x$, in $[0,3\pi]$. By the zigzag formula of A2.19.1, $\sin^{-1}(\sin u)$ is $u$ on $\left[0,\frac\pi2\right]$, $\pi-u$ on $\left[\frac\pi2,\frac{3\pi}2\right]$, $u-2\pi$ on $\left[\frac{3\pi}2,\frac{5\pi}2\right]$ and $3\pi-u$ on $\left[\frac{5\pi}2,3\pi\right]$. Setting each equal to $x=\frac u6$: $u=\frac u6$ gives $u=0$; $\pi-u=\frac u6$ gives $u=\frac{6\pi}7$; $u-2\pi=\frac u6$ gives $u=\frac{12\pi}5$; $3\pi-u=\frac u6$ gives $u=\frac{18\pi}7$. Each lies in its own piece, so there are four solutions, $x=0,\frac\pi7,\frac{2\pi}5,\frac{3\pi}7$: (B).`
+      solution: String.raw`For $x$ in $[0,\pi]$, $\cos^{-1}(\cos x)=x$. The left side lies in $\left[-\frac\pi2,\frac\pi2\right]$, so $x\le\frac\pi2$. Put $u=6x$, in $[0,3\pi]$. By the zigzag formula (A2.19.1), $\sin^{-1}(\sin u)$ is $u$ on $\left[0,\frac\pi2\right]$, $\pi-u$ on $\left[\frac\pi2,\frac{3\pi}2\right]$, $u-2\pi$ on $\left[\frac{3\pi}2,\frac{5\pi}2\right]$ and $3\pi-u$ on $\left[\frac{5\pi}2,3\pi\right]$. Setting each equal to $x=\frac u6$: $u=\frac u6$ gives $u=0$; $\pi-u=\frac u6$ gives $u=\frac{6\pi}7$; $u-2\pi=\frac u6$ gives $u=\frac{12\pi}5$; $3\pi-u=\frac u6$ gives $u=\frac{18\pi}7$. Each lies in its own piece, so there are four solutions, $x=0,\frac\pi7,\frac{2\pi}5,\frac{3\pi}7$: (B).`
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-12b-25",
@@ -678,7 +678,7 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
       kind: "practice", slug: "2006-aime-i-12",
       hints: [String.raw`Is $2\cos4x\cos x$ related to the other two cosines in the equation?`, String.raw`If $a^3+b^3=(a+b)^3$, what can you say about $a$, $b$ and $a+b$?`],
       answer: "906", prompt: "Enter the sum.",
-      solution: String.raw`By A2.17.5, $2\cos4x\cos x=\cos5x+\cos3x$, so with $a=\cos3x$ and $b=\cos5x$ the equation is $a^3+b^3=(a+b)^3$, that is $3ab(a+b)=0$. So $\cos3x=0$, $\cos5x=0$ or $\cos4x\cos x=0$. In degrees, for $100<x<200$: $\cos3x=0$ gives $x=30+60k$, that is $150$; $\cos5x=0$ gives $x=18+36k$, that is $126$, $162$, $198$; $\cos4x=0$ gives $x=22.5+45k$, that is $112.5$, $157.5$; $\cos x=0$ gives none. The six values are different, and their sum is $906$.`
+      solution: String.raw`By the product-to-sum formulas (A2.17.5), $2\cos4x\cos x=\cos5x+\cos3x$, so with $a=\cos3x$ and $b=\cos5x$ the equation is $a^3+b^3=(a+b)^3$, that is $3ab(a+b)=0$. So $\cos3x=0$, $\cos5x=0$ or $\cos4x\cos x=0$. In degrees, for $100<x<200$: $\cos3x=0$ gives $x=30+60k$, that is $150$; $\cos5x=0$ gives $x=18+36k$, that is $126$, $162$, $198$; $\cos4x=0$ gives $x=22.5+45k$, that is $112.5$, $157.5$; $\cos x=0$ gives none. The six values are different, and their sum is $906$.`
     },
     "ch-aime03": {
       kind: "practice", slug: "2003-aime-i-11",
@@ -690,7 +690,7 @@ For $x=-\frac12$ the left side is $2\left(-\frac\pi6\right)=-\frac\pi3$, which i
       kind: "practice", slug: "2009-arml-individual-10",
       hints: [String.raw`With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$, what does the equation say about $3\alpha$ and $2\beta$?`, String.raw`How many values of $x^2$ does that relation allow? Which of them fits the sizes of the angles?`],
       answer: "(15-8sqrt(3))/33", prompt: "Enter the exact value.",
-      solution: String.raw`The left side increases with $x$ and is $0$ at $x=0$, so there is exactly one solution, and it is positive. With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$ in $\left(0,\frac\pi2\right)$, the equation says $3\alpha=\frac\pi2-2\beta$, so $\tan3\alpha=\cot2\beta$. By A2.17.1 and A2.17.3,
+      solution: String.raw`The left side increases with $x$ and is $0$ at $x=0$, so there is exactly one solution, and it is positive. With $\alpha=\tan^{-1}x$ and $\beta=\tan^{-1}3x$ in $\left(0,\frac\pi2\right)$, the equation says $3\alpha=\frac\pi2-2\beta$, so $\tan3\alpha=\cot2\beta$. By the double- and triple-angle formulas (A2.17.1, A2.17.3),
 $$\begin{gathered}\frac{3x-x^3}{1-3x^2}=\frac{1-9x^2}{6x},\\ \text{so}\quad33x^4-30x^2+1=0,\qquad x^2=\frac{15\pm8\sqrt3}{33}.\end{gathered}$$
 Taking tangents can add a root. If $x^2=\frac{15+8\sqrt3}{33}\approx0.87$, then $x>\frac1{\sqrt3}$, so $\alpha>\frac\pi6$ and $\beta>\frac\pi3$, and the left side is more than $6\cdot\frac\pi6+4\cdot\frac\pi3>\pi$. So $x^2=\frac{15-8\sqrt3}{33}$.`
     },

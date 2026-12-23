@@ -18,7 +18,7 @@ Algebra uses this idea with letters. A letter stands for a number that we do not
 - Negative numbers.
 - The area of a rectangle. Two later problems also use the Pythagorean theorem (G1.4).
 
-The first section repairs what is rusty. Try the first five Practice Problems of A1.1.1. If they are easy for you, read the section quickly and go on.`
+The first section repairs what is rusty. Try the first five Practice Problems of Section A1.1.1. If they are easy for you, read the section quickly and go on.`
   },
   sections: {
     "A1.1.1": {
@@ -38,7 +38,7 @@ Parentheses come first, then powers, then multiplication and division from left 
 
 ### Make the calculation shorter
 
-:::theorem thm-comp | Rules for exact computation | rules for exact computation
+:::theorem thm-comp | Rules for exact computation
 - $a-(-b)=a+b$ and $(-a)(-b)=ab$.
 - $\dfrac{ak}{bk}=\dfrac ab$ for $b,k\ne0$. A common __factor__ of numerator and denominator cancels.
 - $\dfrac ab\div\dfrac cd=\dfrac ab\cdot\dfrac dc$ for $b,c,d\ne0$.
@@ -216,7 +216,7 @@ For three terms we draw a square with nine parts, as in {{ref:fig:tri}}.
 
 {{fig:tri}}
 
-:::theorem thm-three | The square of a sum of three terms | three-term square
+:::theorem thm-three | The square of a sum of three terms | ; three-term square
 $$(a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca).$$
 :::
 
@@ -447,7 +447,7 @@ $$u^3-v^3=2\cdot(34+15)=98.$$
 
 Now change the question: what is $u+v$? We have $(u+v)^2=34+30=64$, so $u+v$ is $8$ or $-8$. Both happen, with $u=5,\ v=3$ and with $u=-3,\ v=-5$. The data decide $u^3-v^3$, but not $u+v$.
 
-:::theorem thm-link | Sum, difference, product, squares | sum-and-product relations
+:::theorem thm-link | Sum, difference, product, squares | ; sum-and-product relations
 For all numbers $a$ and $b$,
 $$\begin{aligned}a^2+b^2&=(a+b)^2-2ab\\&=(a-b)^2+2ab,\\(a+b)^2-(a-b)^2&=4ab,\\a^3+b^3&=(a+b)^3-3ab(a+b),\\a^3-b^3&=(a-b)^3+3ab(a-b).\end{aligned}$$
 :::
@@ -846,7 +846,7 @@ The second number has fourteen digits $5$ and then a $4$. Multiplying by $10^{15
     "ex-mean": {
       kind: "example", slug: "2024-amc-10b-9",
       title: "Products from squares",
-      solution: String.raw`The data say $a+b+c=0$ and $a^2+b^2+c^2=30$. The question is about $ab+bc+ca$. The {{ref:thm-three}} contains exactly these three quantities:
+      solution: String.raw`The data say $a+b+c=0$ and $a^2+b^2+c^2=30$. The question is about $ab+bc+ca$. {{ref:thm-three}} contains exactly these three quantities:
 $$0^2=30+2(ab+bc+ca).$$
 So $ab+bc+ca=-15$, and the mean of the three products is $-5$, choice (A).
 
@@ -1381,7 +1381,7 @@ In (D) we have $x=z$ and $y=x+1$, which fits. In (A) the difference $x-y$ can be
     "r-xyz": {
       kind: "practice", slug: "2021-columbus-state-tournament-3", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which identity contains $x^3+y^3+z^3$ and $xyz$? You proved it in a Practice Problem.`],
-      solution: String.raw`From the {{ref:thm-three}}, $9=19+2(xy+yz+zx)$, so $xy+yz+zx=-5$. By the identity in {{ref:p-03}},
+      solution: String.raw`From {{ref:thm-three}}, $9=19+2(xy+yz+zx)$, so $xy+yz+zx=-5$. By the identity in {{ref:p-03}},
 $$\begin{aligned}&x^3+y^3+z^3-3xyz\\&=(x+y+z)\big(19-(-5)\big)=72.\end{aligned}$$
 So $3xyz=84-72=12$ and $xyz=4$, choice (D).`
     },

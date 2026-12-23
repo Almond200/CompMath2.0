@@ -138,7 +138,7 @@ Now let $\triangle ABC\sim\triangle DEF$ with scale factor $k$. The base is mult
 In {{ref:fig:obtuse}} the right triangles $ACH$ and $DFK$ have equal angles at $C$ and $F$, so they are similar as well, and $\frac{DK}{AH}=\frac{DF}{AC}=k$. The same argument works when the altitude is inside. So the height is also multiplied by $k$, and
 $$[DEF]=\tfrac12(kb)(kh)=k^2[ABC].$$
 
-:::theorem thm-area | Areas of similar figures | area ratio of similar figures
+:::theorem thm-area | Areas of similar figures | ; area ratio of similar figures
 If two triangles are similar with scale factor $k$, then their perimeters have ratio $k$, and so do their altitudes, medians and any other matching lengths. Their areas have ratio $k^2$.
 :::
 

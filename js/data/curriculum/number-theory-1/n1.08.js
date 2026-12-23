@@ -28,13 +28,13 @@ This is the subject of the chapter. The unknowns are integers, and we do not wan
   },
   sections: {
     "N1.8.1": {
-      body: String.raw`An equation for which we look only for integer solutions is called a __Diophantine equation__. The simplest ones have the form $ax+by=c$. We know from N1.3.5 when there is a solution: exactly if $\gcd(a,b)$ divides $c$. Now we want all of them.
+      body: String.raw`An equation for which we look only for integer solutions is called a __Diophantine equation__. The simplest ones have the form $ax+by=c$. We know from Section N1.3.5 when there is a solution: exactly if $\gcd(a,b)$ divides $c$. Now we want all of them.
 
 Let us look at $6x+10y=52$. We divide by $2$ and get $3x+5y=26$. One solution is $x=2$, $y=4$. If $(x,y)$ is another one, then
 $$\begin{aligned}3x+5y&=3\cdot2+5\cdot4,\\3(x-2)&=5(4-y).\end{aligned}$$
 So $5$ divides $3(x-2)$. By Euclid's lemma $5$ divides $x-2$. We write $x=2+5t$ and find $y=4-3t$. Each integer $t$ gives a solution, and there are no others.
 
-:::theorem thm-family | All solutions of a linear equation | family of solutions
+:::theorem thm-family | All solutions of a linear equation | ; family of solutions
 Let $a$ and $b$ be positive integers, $g=\gcd(a,b)$, and let $(x_0,y_0)$ be one integer solution of $ax+by=c$. Then all integer solutions are
 $$x=x_0+\frac bg\,t,\qquad y=y_0-\frac ag\,t$$
 with an integer $t$.
@@ -137,7 +137,7 @@ If two squares occur, their difference is a product: $x^2-y^2=(x-y)(x+y)$. The t
 
 {{item:ex-12a}}
 
-:::theorem thm-diff | Differences of two squares | rule for differences of squares
+:::theorem thm-diff | Differences of two squares
 A positive integer $N$ is a difference $x^2-y^2$ of two integer squares exactly when $N$ is odd or a multiple of $4$. Each way to write $N=uv$ with $u\le v$ of the same parity gives one pair $x=\frac{u+v}2$, $y=\frac{v-u}2$ of nonnegative numbers.
 :::
 
@@ -249,7 +249,7 @@ Which positive integers satisfy $\frac1a+\frac1b+\frac1c=1$? The order of the th
 
 So there are three solutions: $(2,3,6),(2,4,4),(3,3,3)$. Outside of these bounds nothing can exist, and this is a proof.
 
-:::theorem thm-largest | The largest of several fractions | bound for the smallest denominator
+:::theorem thm-largest | The largest of several fractions | ; bound for the smallest denominator
 Let $a\le b\le c$ be positive integers with $\frac1a+\frac1b+\frac1c=s$. Then
 $$\frac1s<a\le\frac3s.$$
 In the same way, $\frac1a+\frac1b=s$ with $a\le b$ gives $\frac1s<a\le\frac2s$.
@@ -261,7 +261,7 @@ __Proof.__ $\frac1a$ is less than the whole sum $s$, so $a>\frac1s$. Each of the
 
 Another kind of bound uses gaps. Between $n^2$ and $(n+1)^2$ there is no other square.
 
-:::theorem thm-gap | Gaps between squares | gap rule for squares
+:::theorem thm-gap | Gaps between squares | ; gap rule for squares
 If $n\ge0$ is an integer and $n^2<N<(n+1)^2$, then $N$ is not a perfect square. For example, $n(n+1)$ is never a square for $n\ge1$.
 :::
 
@@ -332,13 +332,13 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 {{item:c-01h}}`
     },
     "N1.8.4": {
-      body: String.raw`The numbers $3$, $4$, $5$ are the sides of a right triangle, because $3^2+4^2=5^2$. How can we find more such triples? The differences of squares in N1.8.2 give an idea. We write $3^2=5^2-4^2$ and look at the difference of two neighboring squares.
+      body: String.raw`The numbers $3$, $4$, $5$ are the sides of a right triangle, because $3^2+4^2=5^2$. How can we find more such triples? The differences of squares in Section N1.8.2 give an idea. We write $3^2=5^2-4^2$ and look at the difference of two neighboring squares.
 
 {{fig:gnomon}}
 
 In {{ref:fig:gnomon}} a square with side $4$ grows to one with side $5$. The new border has $2\cdot4+1=9$ cells, and $9$ is a square itself. So each odd square gives a triple: $25=2\cdot12+1$ gives $5,12,13$, and $49=2\cdot24+1$ gives $7,24,25$.
 
-:::definition def-triple | Pythagorean triples | definition of a primitive triple
+:::definition def-triple | Pythagorean triples
 Positive integers with $a^2+b^2=c^2$ form a __Pythagorean triple__. It is __primitive__ if $a$, $b$ and $c$ have no common divisor greater than $1$.
 :::
 
@@ -346,7 +346,7 @@ Every triple is a multiple of a primitive one. For example, $(9,12,15)$ is three
 
 But $8,15,17$ is not in the list from the border. Here $17-15=2$. So we need all factorizations and not only those with the factor $1$.
 
-:::theorem thm-triples | All primitive triples | formula for primitive triples
+:::theorem thm-triples | All primitive triples | ; formula for primitive triples
 In a primitive triple exactly one of the legs is even. If $b$ is the even leg, then there are relatively prime integers $m>n>0$, one odd and one even, with
 $$a=m^2-n^2,\quad b=2mn,\quad c=m^2+n^2.$$
 Conversely, all such $m$ and $n$ give a primitive triple.
@@ -667,7 +667,7 @@ There are two ways, and in both he has $2$ dimes, choice (D).`
       kind: "practice", proof: true,
       problem: String.raw`Let $a$ and $b$ be relatively prime positive integers and $c>ab$. Show that $ax+by=c$ has a solution in positive integers.`,
       hints: [String.raw`In all solutions, $x$ runs through one class modulo $b$. Which member of this class is best?`],
-      solution: String.raw`Since $\gcd(a,b)=1$, there are integer solutions, and in the {{ref:thm-family}} $x$ runs through one class modulo $b$. So one solution has $1\le x\le b$. For it
+      solution: String.raw`Since $\gcd(a,b)=1$, there are integer solutions, and in {{ref:thm-family}} $x$ runs through one class modulo $b$. So one solution has $1\le x\le b$. For it
 $$by=c-ax\ge c-ab>0,$$
 and so $y$ is positive, too.`
     },
@@ -800,7 +800,7 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-26l": {
       kind: "practice", slug: "2026-lehigh-math-contest-6", answer: "2", prompt: "Enter a number.",
-      solution: String.raw`Let $n+p=a^2$ and $n+7p=b^2$. Then $b^2-a^2=6p$. By the {{ref:thm-diff}}, $6p$ is odd or a multiple of $4$. So $p$ is even, and $p=2$. It works: $12=4^2-2^2$, with $n=2$. The answer is $2$.`
+      solution: String.raw`Let $n+p=a^2$ and $n+7p=b^2$. Then $b^2-a^2=6p$. By {{ref:thm-diff}}, $6p$ is odd or a multiple of $4$. So $p$ is even, and $p=2$. It works: $12=4^2-2^2$, with $n=2$. The answer is $2$.`
     },
     "b-10u": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-14", answer: "A", prompt: "Enter the letter of your choice.",
@@ -907,7 +907,7 @@ The factors are $1\cdot69$ or $3\cdot23$. The sum of the factors is $4x+14=70$ o
     "ex-08f": {
       kind: "example", slug: "2008-fermat-contest-24",
       title: "First ordered, then all orders",
-      solution: String.raw`Let $a\le b\le c$ first. By the {{ref:thm-largest}}, $\frac43<a\le4$.
+      solution: String.raw`Let $a\le b\le c$ first. By {{ref:thm-largest}}, $\frac43<a\le4$.
 
 - $a=2$: $\frac1b+\frac1c=\frac14$. So $(b-4)(c-4)=16$, with $(5,20),(6,12),(8,8)$.
 - $a=3$: $\frac1b+\frac1c=\frac5{12}$, so $b\le\frac{24}5$. $b=3$ gives $c=12$, and $b=4$ gives $c=6$.
@@ -918,7 +918,7 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     "ex-23a": {
       kind: "example", slug: "2023-amc-10b-14",
       title: "A square between two squares",
-      solution: String.raw`We add $mn$ on both sides: $(m+n)^2=m^2n^2+mn$. With $k=mn$ the right side is $k(k+1)$, and it is a square. For $k\ge1$ this is impossible by the {{ref:thm-gap}}. For $k\le-2$ we have $k(k+1)=|k|(|k|-1)$, again a product of two neighbors and not a square. So $k=0$ or $k=-1$. In both cases $(m+n)^2=0$, so $n=-m$. For $mn=0$ this gives $(0,0)$, and for $mn=-1$ it gives $(1,-1)$ and $(-1,1)$. There are $3$ pairs, choice (C).`
+      solution: String.raw`We add $mn$ on both sides: $(m+n)^2=m^2n^2+mn$. With $k=mn$ the right side is $k(k+1)$, and it is a square. For $k\ge1$ this is impossible by {{ref:thm-gap}}. For $k\le-2$ we have $k(k+1)=|k|(|k|-1)$, again a product of two neighbors and not a square. So $k=0$ or $k=-1$. In both cases $(m+n)^2=0$, so $n=-m$. For $mn=0$ this gives $(0,0)$, and for $mn=-1$ it gives $(1,-1)$ and $(-1,1)$. There are $3$ pairs, choice (C).`
     },
     "c-bound": {
       kind: "checkpoint",
@@ -1085,7 +1085,7 @@ Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with t
     },
     "c-prim": {
       kind: "checkpoint",
-      q: String.raw`Which triple can the {{ref:thm-triples}} not give with any $m$ and $n$, although it is a Pythagorean triple?`,
+      q: String.raw`Which triple can {{ref:thm-triples}} not give with any $m$ and $n$, although it is a Pythagorean triple?`,
       choices: [String.raw`$20,21,29$`, String.raw`$9,12,15$`, String.raw`$12,35,37$`, String.raw`$8,15,17$`],
       answer: "B",
       solution: String.raw`$9,12,15$ is not primitive. It is $3$ times $3,4,5$. And no $m,n$ give it even if we allow all of them: $2mn=12$ means $mn=6$, so $m^2+n^2$ would be $37$ or $13$. The others belong to $(5,2)$, $(6,1)$ and $(4,1)$. So for all triples we need the formula and a common factor.`
@@ -1096,7 +1096,7 @@ Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with t
     },
     "d-03c": {
       kind: "practice", slug: "2003-columbus-state-tournament-50", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each Pythagorean triple gives a point $\left(\frac ac,\frac bc\right)$ on the circle, because $\left(\frac ac\right)^2+\left(\frac bc\right)^2=1$. Different primitive triples give different points, since the fractions are reduced. By the {{ref:thm-triples}} there are infinitely many primitive triples, for example all with $m=n+1$. So it is choice (E).`
+      solution: String.raw`Each Pythagorean triple gives a point $\left(\frac ac,\frac bc\right)$ on the circle, because $\left(\frac ac\right)^2+\left(\frac bc\right)^2=1$. Different primitive triples give different points, since the fractions are reduced. By {{ref:thm-triples}} there are infinitely many primitive triples, for example all with $m=n+1$. So it is choice (E).`
     },
     "d-o2": {
       kind: "practice", answer: "4", prompt: "Enter a number.",
@@ -1115,7 +1115,7 @@ Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with t
       kind: "practice", slug: "2021-lehigh-math-contest-1", answer: "0", prompt: "Enter a number.",
       solution: String.raw`Let the legs be primes $p\le q$. Then $p^2=(c-q)(c+q)$. The factors are different, so $c-q=1$ and $c+q=p^2$. In the same way $c-p=1$. So $p=q=c-1$, and $c^2=2(c-1)^2$. But $\sqrt2$ is not rational. So there are $0$ such triangles.
 
-It is even shorter with the {{ref:thm-triples}}: if $p\ne q$, the triple is primitive, and the even leg is a multiple of $4$. If $p=q$, then $c^2=2p^2$ again.`
+It is even shorter with {{ref:thm-triples}}: if $p\ne q$, the triple is primitive, and the even leg is a multiple of $4$. If $p=q$, then $c^2=2p^2$ again.`
     },
     "d-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-30", answer: "C", prompt: "Enter the letter of your choice.",

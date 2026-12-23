@@ -14,7 +14,7 @@ A list made in no particular order is hard to check. The list in the solution is
 
 Section C2.1.1 orders lists like a dictionary and finds the position of an object without writing the list. Section C2.1.2 draws the choices as a tree when each choice depends on the earlier ones. Section C2.1.3 counts the pieces of a figure by sorting them by size, shape and position, or forgets the shape and keeps only the connections. Section C2.1.4 splits a problem into cases that do not overlap and decides which choice to make first. Section C2.1.5 counts how often a digit is written, one position at a time.
 
-In C1.1 you could check a short list by crossing out repeats. What makes a long list safe to count? For instance, a choice of two different numbers from $1$ through $10$ has a unique smaller member. Give each pair to that member and the rows have lengths $9,8,\ldots,1$. Every pair has a row, and none can occur in two rows. Look for the feature that plays the same role in the coin list.
+In Chapter C1.1 you could check a short list by crossing out repeats. What makes a long list safe to count? For instance, a choice of two different numbers from $1$ through $10$ has a unique smaller member. Give each pair to that member and the rows have lengths $9,8,\ldots,1$. Every pair has a row, and none can occur in two rows. Look for the feature that plays the same role in the coin list.
 
 ### What you need
 
@@ -26,7 +26,7 @@ In C1.1 you could check a short list by crossing out repeats. What makes a long 
     "C2.1.1": {
       body: String.raw`A dictionary puts words in order by their first letter, then, among words with the same first letter, by the second, and so on. The same rule orders any strings of symbols once the symbols themselves are ordered.
 
-:::definition def-lex | Lexicographic order | lexicographic order; dictionary order
+:::definition def-lex | Lexicographic order | ; lexicographic order; dictionary order
 Strings of the same length are in __lexicographic order__ when they are sorted by their first symbol, then by the second among strings that agree in the first, and so on.
 :::
 
@@ -48,7 +48,7 @@ Running the same count the other way finds the entry at a given position: divide
 
 A number whose digits strictly increase from left to right is decided by its set of digits: there is only one increasing order. Conversely, each nonempty set of digits from $1$ to $9$ gives such a number. The number $0$ cannot be a digit, since it would have to come first.
 
-:::theorem thm-increasing | Increasing strings are subsets | increasing digits; subsets and increasing strings
+:::theorem thm-increasing | Increasing strings are subsets | ; increasing digits; subsets and increasing strings
 A string of distinct symbols in increasing order corresponds to exactly one set of symbols, and every set gives exactly one such string. So the number of increasing strings of length $k$ from $n$ ordered symbols is $\binom nk$.
 :::
 
@@ -93,7 +93,7 @@ The order in which the choices are made is up to us, and it decides how uniform 
 
 {{item:ex-amc19}}
 
-Merging alike nodes is the seed of the recursive counting in C2.5: there, the number of completions from a node is given a name and an equation.
+Merging alike nodes is the seed of the recursive counting in Chapter C2.5: there, the number of completions from a node is given a name and an equation.
 
 ### Practice
 
@@ -193,7 +193,7 @@ For occurrences, it pays to make every position look alike. Try the smallest cas
 
 So pad the numbers with leading zeros. The strings $000$ to $999$ are all $1000$ strings of three digits, and in each position each digit appears in exactly $100$ of them.
 
-:::theorem thm-positions | Digits in each position | digit occurrences; position counting
+:::theorem thm-positions | Digits in each position | ; digit occurrences; position counting
 Among all $10^k$ strings of $k$ digits, each digit appears exactly $10^{k-1}$ times in each position, so $k\cdot10^{k-1}$ times in all.
 :::
 
@@ -241,7 +241,7 @@ An organized list counts each object once. Lexicographic order makes the list sy
 
 ### Where this goes next
 
-C2.2 counts what is left when sets overlap, the problem behind every complement in this chapter. C2.3 turns the correspondence between increasing strings and subsets into a general method, bijection. C2.5 gives the merged nodes of a tree names and equations, and C3.1 counts digits below a bound with a state for each prefix.
+Chapter C2.2 counts what is left when sets overlap, the problem behind every complement in this chapter. Chapter C2.3 turns the correspondence between increasing strings and subsets into a general method, bijection. Chapter C2.5 gives the merged nodes of a tree names and equations, and Chapter C3.1 counts digits below a bound with a state for each prefix.
 
 ### Reference cards
 

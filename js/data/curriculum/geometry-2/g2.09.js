@@ -28,7 +28,7 @@ This chapter moves between the two descriptions of each curve, the distance cond
 $$x^2+(y-p)^2=(y+p)^2\quad\Longleftrightarrow\quad x^2=4py.$$
 Squaring is reversible here because both sides are distances, never negative, so no extra points appear.
 
-:::theorem thm-parabola | The parabola | focus–directrix equation
+:::theorem thm-parabola | The parabola | ; focus–directrix equation
 The set of points equidistant from the focus $(0,p)$ and the directrix $y=-p$ is the parabola $x^2=4py$. Its vertex is the origin, halfway between focus and directrix. A point $(x,y)$ of the parabola is at distance $y+p$ from the focus.
 :::
 
@@ -71,7 +71,7 @@ When the data are a focal distance and a distance to the vertex, put the vertex 
 
 Put the foci at $(\pm c,0)$ with $0\le c<a$. On the $x$-axis the curve is at $x=\pm a$ (the distances are $a+c$ and $a-c$). On the $y$-axis each distance is $a$, so the height there is $b=\sqrt{a^2-c^2}$, the leg of the right triangle in {{ref:fig:ellipse}}. A natural guess is that the curve is $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, which passes through those four points, and it is right.
 
-:::theorem thm-ellipse | The ellipse | ellipse equation
+:::theorem thm-ellipse | The ellipse | ; ellipse equation
 Let $0\le c<a$ and $b=\sqrt{a^2-c^2}$. The points $P$ with $PF_1+PF_2=2a$, where $F_{1,2}=(\mp c,0)$, form the ellipse
 $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=1.$$
 On it the focal distances are $PF_1=a+ex$ and $PF_2=a-ex$, where $e=\frac ca$ is the __eccentricity__.
@@ -114,7 +114,7 @@ The two readings answer different questions. The focal one is for distances to t
 
 On the $x$-axis the curve has the points $(\pm a,0)$. It has no points on the $y$-axis, where the two distances are equal. Its points with $PF_1-PF_2=2a$ lie nearer $F_2$ and form one __branch__; those with $PF_2-PF_1=2a$ form the other. The same algebra as for the ellipse, with $c>a$, gives the equation; the only change is that $a^2-c^2$ is now negative, so $b$ is defined by $b^2=c^2-a^2$.
 
-:::theorem thm-hyperbola | The hyperbola | hyperbola equation
+:::theorem thm-hyperbola | The hyperbola | ; hyperbola equation
 Let $0<a<c$ and $b=\sqrt{c^2-a^2}$. The points $P$ with $|PF_1-PF_2|=2a$, where $F_{1,2}=(\mp c,0)$, form the hyperbola
 $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1.$$
 On it $PF_1=|ex+a|$ and $PF_2=|ex-a|$ with $e=\frac ca>1$; on the right branch ($x\ge a$) these are $ex+a$ and $ex-a$.
@@ -177,7 +177,7 @@ Some equations of higher degree split into conics. If an expression factors, or 
 
 A line meeting a conic in exactly one point, without crossing it, is __tangent__. For a line and an ellipse (or a circle) the count of meeting points is exactly the count of real roots, so tangency is a zero discriminant. Carrying out the substitution once in general gives a formula worth remembering.
 
-:::theorem thm-tangent-line | Tangent lines by the discriminant | tangency condition
+:::theorem thm-tangent-line | Tangent lines by the discriminant | ; tangency condition
 The line $y=mx+k$ is tangent to the ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ exactly when $k^2=a^2m^2+b^2$, and to the hyperbola $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$ (with $m^2\ne\frac{b^2}{a^2}$) exactly when $k^2=a^2m^2-b^2$. It is tangent to the parabola $x^2=4py$ exactly when $k=-pm^2$.
 :::
 
@@ -218,7 +218,7 @@ Take the ellipse with foci $F_1$, $F_2$ and a point $P$ on it, with tangent line
 
 {{fig:reflect}}
 
-:::theorem thm-reflect | The reflective property | reflective property of the ellipse
+:::theorem thm-reflect | The reflective property | the reflective property of the ellipse
 At each point $P$ of an ellipse, the lines $PF_1$ and $PF_2$ make equal angles with the tangent at $P$. Equivalently, the reflection of one focus in any tangent line lies on the line through the other focus and the point of tangency, at distance $2a$ from the other focus.
 :::
 

@@ -15,11 +15,11 @@ Start with a count below a sloping line, done in two directions.
 
 Counting by columns uses floors, $\left\lfloor\frac{3x}4\right\rfloor$, and counting by rows uses ceilings, $\left\lceil\frac{4y}3\right\rceil$. The two totals agree because they count the same points. The points on the line, $(4,3)$ and $(8,6)$ in {{ref:fig:layers}}, are the ones a change from $\le$ to $<$ removes, and a careless exchange of axes counts them in the wrong set. Section 1 turns the exchange into an algorithm: the sum over columns becomes a sum over rows with the roles of slope and denominator swapped, and the new denominator is smaller, as in the Euclidean algorithm.
 
-Section 2 counts fractions with bounded denominators in the same way and finds the least denominator between two fractions. Section 3 maximizes a remainder, or counts distinct floors, by grouping the values of $k$ that give the same quotient. Section 4 returns to the least representatives of N3.6.5 for pieces given by a formula. Section 5 is a laboratory whose problems do not say which tool they need.
+Section 2 counts fractions with bounded denominators in the same way and finds the least denominator between two fractions. Section 3 maximizes a remainder, or counts distinct floors, by grouping the values of $k$ that give the same quotient. Section 4 returns to the least representatives (N3.6.5) for pieces given by a formula. Section 5 is a laboratory whose problems do not say which tool they need.
 
 ### What you need
 
-The chapter uses the floor identities of A2.7.4, the least representatives of N3.6.5 and the two-coin bound of N2.8.2.
+The chapter uses the floor identities (A2.7.4), the least representatives (N3.6.5) and the two-coin bound (N2.8.2).
 
 - $\lfloor x+n\rfloor=\lfloor x\rfloor+n$ for every integer $n$, and $\lfloor x\rfloor+\lfloor-x\rfloor$ is $0$ when $x$ is an integer and $-1$ otherwise (A2.7.4).
 - The number of multiples of $d$ among $1,\dots,N$ is $\left\lfloor\frac Nd\right\rfloor$ (N1.1.4).
@@ -109,7 +109,7 @@ __Proof.__ 1. For each $b$ the admissible $a$ are $1,\dots,\lfloor\alpha b\rfloo
 $$\begin{aligned}\frac1{bd}=\frac cd-\frac ab&=\left(\frac cd-\frac xy\right)+\left(\frac xy-\frac ab\right)\\&\ge\frac1{dy}+\frac1{by}=\frac{b+d}{bdy},\end{aligned}$$
 so $y\ge b+d$. Equality forces $bx-ay=1$ and $cy-dx=1$; solving this linear system, whose determinant is $bc-ad=1$, gives $x=a+c$ and $y=b+d$. $\square$
 
-Part 1 is the recursion of N3.4 for coprime pairs, with a sloping boundary in place of a square. Part 3 says that two fractions with determinant $1$ are neighbors: nothing with a smaller denominator lies between them. The neighbors of $\frac pq$ among fractions with denominator at most $n$ are found from $bp-aq=\pm1$ with the largest allowed denominator.
+Part 1 is the recursion of Chapter N3.4 for coprime pairs, with a sloping boundary in place of a square. Part 3 says that two fractions with determinant $1$ are neighbors: nothing with a smaller denominator lies between them. The neighbors of $\frac pq$ among fractions with denominator at most $n$ are found from $bp-aq=\pm1$ with the largest allowed denominator.
 
 {{item:e-farey}}
 
@@ -175,11 +175,11 @@ The method is: write the objective on each block, take the endpoint that part 2 
 
 Number Theory II found the largest amount that two coprime coins cannot pay (N2.8.2), and Section N3.6.5 proved that a table of least representatives settles the question for any set of pieces. This section is a second pass: it uses that table where the pieces come from a formula or a rule, and where some classes are empty.
 
-__The table, recalled.__ Let $A$ be a set of positive integers with least element $a$, and let $M$ be the set of sums of elements of $A$, with repetition and with $0$. For each residue $r$ modulo $a$ let $t_r$ be the least element of $M$ in the class of $r$, when the class meets $M$. By the least representatives of N3.6.5:
+__The table, recalled.__ Let $A$ be a set of positive integers with least element $a$, and let $M$ be the set of sums of elements of $A$, with repetition and with $0$. For each residue $r$ modulo $a$ let $t_r$ be the least element of $M$ in the class of $r$, when the class meets $M$. By the least representatives (N3.6.5):
 - an integer $n\ge0$ is in $M$ exactly when its class has an entry $t_r$ and $n\ge t_r$;
-- if every class has an entry, the largest integer not in $M$ is $\max_rt_r-a$, and the number of positive integers not in $M$ is $\sum_r\frac{t_r-r}a$, which is N3.6.5's $\sum_r\left\lfloor\frac{t_r}a\right\rfloor$.
+- if every class has an entry, the largest integer not in $M$ is $\max_rt_r-a$, and the number of positive integers not in $M$ is $\sum_r\frac{t_r-r}a$, which agrees with the formula of Section N3.6.5, $\sum_r\left\lfloor\frac{t_r}a\right\rfloor$.
 
-__Building it.__ The table is found by a short search: start from $t_0=0$, add each piece to each entry found so far, and keep the least value in each class. The certificate of N3.6.5 proves the result least: each entry plus each piece is at least the entry of the class it lands in. When there are infinitely many pieces, as with the numbers $n^2-1$ or the factorials, only the pieces below the largest entry matter, since a sum that uses a larger piece exceeds the entry of its class.
+__Building it.__ The table is found by a short search: start from $t_0=0$, add each piece to each entry found so far, and keep the least value in each class. The certificate of Section N3.6.5 proves the result least: each entry plus each piece is at least the entry of the class it lands in. When there are infinitely many pieces, as with the numbers $n^2-1$ or the factorials, only the pieces below the largest entry matter, since a sum that uses a larger piece exceeds the entry of its class.
 
 __Empty classes.__ If every piece is a multiple of $d$, so is every sum, and a class modulo $a$ that holds no multiple of $d$ has no entry. Such a class is an obstruction: no integer in it is a sum, however large. An unreached class is not yet an empty one, though. The pieces $3$ and $8$ lie in the classes $0$ and $2$ modulo $3$, but $8+8=16$ reaches the class of $1$. A size bound obstructs in another way, since a sum of $k$ pieces is at least $k$ times the least piece.
 
@@ -211,7 +211,7 @@ The problems in this section do not say which section they belong to. Before com
 - __What is periodic, and from where?__ A power modulo $m$ may enter its cycle only after a transient, when the base shares a factor with $m$. The period is found for the part of the modulus coprime to the base, and the representative exponent must lie in the cycle.
 - __Is there a cheap shortcut, and is it valid?__ Pairing terms, a symmetry or a monotonicity argument may replace a long count, but only after checking that it applies to every case, the boundary cases included.
 
-Algebra II met such a shortcut in A2.7, where opposite terms of a floor sum were paired: every pair contributed $-1$ except the few whose terms were integers, and finding those few was the whole proof.
+Algebra II met such a shortcut in Chapter A2.7, where opposite terms of a floor sum were paired: every pair contributed $-1$ except the few whose terms were integers, and finding those few was the whole proof.
 
 The first Example pairs the divisors of a common multiple.
 
@@ -234,7 +234,7 @@ The first Example pairs the divisors of a common multiple.
 - __Floor sums.__ Normalizing and exchanging the axes shortens a floor sum like a step of the Euclidean algorithm; reciprocity counts a full period, and the exchange for a curve counts the points on it once.
 - __Fractions.__ Reduced fractions below a line are counted by subtracting the scaled copies; a strict inequality at $\frac pq$ loses one reduced fraction, and $\left\lfloor\frac nq\right\rfloor$ of all the pairs; two fractions with determinant $1$ have nothing with a smaller denominator between them.
 - __Blocks.__ The quotient $\left\lfloor\frac Nk\right\rfloor$ has at most $2\sqrt N$ values; on each block the remainder is monotone, so an endpoint wins, and a residue restriction moves to the nearest allowed endpoint.
-- __Representability.__ The least representatives of N3.6.5, built by a search, decide which integers are sums of the pieces; when the pieces are infinitely many, only those below the largest entry matter, and an empty class or a size bound is an obstruction.
+- __Representability.__ The least representatives (N3.6.5), built by a search, decide which integers are sums of the pieces; when the pieces are infinitely many, only those below the largest entry matter, and an empty class or a size bound is an obstruction.
 - __Choosing a tool.__ Identify the count, the period and its transient, and test any shortcut on the boundary before using it.
 
 ### Signals to look for
@@ -497,7 +497,7 @@ __The answer.__ $p_N\le\frac{27}{100}$, with equality exactly when $10\mid N$. S
       kind: "checkpoint",
       answer: "23",
       q: String.raw`Build the residue table of $\{5,7\}$ modulo $5$, and find the largest integer that is not a sum of $5$s and $7$s.`,
-      solution: String.raw`The least sums in the classes $0,1,2,3,4$ are $0,21,7,28,14$ (multiples of $7$). By the least representatives of N3.6.5, the largest missing integer is $28-5=\boxed{23}$, and the number missing is $\frac{0+20+5+25+10}5=12$, which agrees with $\frac{(5-1)(7-1)}2$ from N2.8.`
+      solution: String.raw`The least sums in the classes $0,1,2,3,4$ are $0,21,7,28,14$ (multiples of $7$). By the least representatives (N3.6.5), the largest missing integer is $28-5=\boxed{23}$, and the number missing is $\frac{0+20+5+25+10}5=12$, which agrees with $\frac{(5-1)(7-1)}2$ from Chapter N2.8.`
     },
     "c-empty": {
       kind: "checkpoint",
@@ -514,7 +514,7 @@ __The answer.__ $p_N\le\frac{27}{100}$, with equality exactly when $10\mid N$. S
 $$\begin{array}{c|cccccccc}r&0&1&2&3&4&5&6&7\\\hline t_r&0&9&18&19&28&37&38&47\end{array}$$
 For example $37=19+18$ beats $9\cdot5=45$, and $47=19+19+9$.
 
-__The missing scores.__ By the least representatives of N3.6.5, in class $r$ the missing scores are $t_r-8,t_r-16,\dots$ down to $r$. The largest are $47-8=39$, then $47-16=31$ in the same class, then $38-8=30$ and $37-8=29$. So the two greatest are $39$ and $31$, and their product is $\boxed{1209}$.
+__The missing scores.__ By the least representatives (N3.6.5), in class $r$ the missing scores are $t_r-8,t_r-16,\dots$ down to $r$. The largest are $47-8=39$, then $47-16=31$ in the same class, then $38-8=30$ and $37-8=29$. So the two greatest are $39$ and $31$, and their product is $\boxed{1209}$.
 
 The second largest comes from the same class as the largest. Taking the top entry of each class would give $30$, which is wrong.`
     },
@@ -523,7 +523,7 @@ The second largest comes from the same class as the largest. Taking the top entr
       title: "Three coins",
       answer: "29",
       problem: String.raw`What is the largest integer that cannot be written as $6x+10y+15z$ with $x,y,z\ge0$?`,
-      solution: String.raw`Work modulo $6$, with $10\equiv4$ and $15\equiv3$. The least sums in the classes $0,\dots,5$ are $0$, $25=10+15$, $20$, $15$, $10$ and $35=10+10+15$. By the least representatives of N3.6.5 the answer is $35-6=\boxed{29}$. No two of the coins are coprime, but the three together are, which is why every class is reached.`
+      solution: String.raw`Work modulo $6$, with $10\equiv4$ and $15\equiv3$. The least sums in the classes $0,\dots,5$ are $0$, $25=10+15$, $20$, $15$, $10$ and $35=10+10+15$. By the least representatives (N3.6.5) the answer is $35-6=\boxed{29}$. No two of the coins are coprime, but the three together are, which is why every class is reached.`
     },
     "p-lehigh20": {
       kind: "practice",
@@ -681,7 +681,7 @@ Then the quotients $\left\lfloor\frac{30}d\right\rfloor$ for $d=2,\dots,15$ are 
       title: "Sevens, tens and twelves",
       answer: "25",
       problem: String.raw`What is the largest integer that is not a sum of $7$s, $10$s and $12$s?`,
-      solution: String.raw`Modulo $7$, $10\equiv3$ and $12\equiv5$. The sums of $10$s and $12$s up to $36$ give the least entries $t_0=0$, $t_1=22$, $t_2=30$, $t_3=10$, $t_4=32$, $t_5=12$, $t_6=20$. By the least representatives of N3.6.5 the answer is $32-7=\boxed{25}$.`
+      solution: String.raw`Modulo $7$, $10\equiv3$ and $12\equiv5$. The sums of $10$s and $12$s up to $36$ give the least entries $t_0=0$, $t_1=22$, $t_2=30$, $t_3=10$, $t_4=32$, $t_5=12$, $t_6=20$. By the least representatives (N3.6.5) the answer is $32-7=\boxed{25}$.`
     },
     "r-last": {
       kind: "practice",

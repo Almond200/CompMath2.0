@@ -22,7 +22,7 @@ Section A2.7.1 treats piecewise functions in general: their graphs, the number o
   },
   sections: {
     "A2.7.1": {
-      body: String.raw`:::definition def-piecewise | Piecewise function | piecewise function
+      body: String.raw`:::definition def-piecewise | Piecewise function | ; piecewise function
 A function is __piecewise__ defined when its domain is split into parts, usually intervals, with a separate formula on each part, as in
 $$f(x)=\begin{cases}x^2,&x<0,\\2x+1,&x\ge0.\end{cases}$$
 The points where the rule changes are the __breakpoints__. Each input lies in exactly one part, so it has exactly one value.
@@ -42,7 +42,7 @@ __Solving $f(x)=k$.__ Solve the equation on each piece separately, and keep a so
 
 Each piece may be increasing while the whole function is not: the right piece can start below where the left piece ends. The condition is at the breakpoint.
 
-:::theorem thm-pw-incr | Increasing piecewise functions | piecewise function, increasing
+:::theorem thm-pw-incr | Increasing piecewise functions | ; piecewise function, increasing
 Let $f(x)=g(x)$ for $x<c$ and $f(x)=h(x)$ for $x\ge c$, where $g$ is increasing on $(-\infty,c)$ and $h$ is increasing on $[c,\infty)$.
 1. $f$ is increasing on $\mathbb R$ exactly when $g(x)<h(c)$ for every $x<c$.
 2. If the formula for $g$ is defined and increasing on $(-\infty,c]$ and its graph has no break at $c$, the condition in part 1 is $g(c)\le h(c)$.
@@ -67,7 +67,7 @@ For part 2, if $g(c)\le h(c)$ then every $x<c$ has $g(x)<g(c)\le h(c)$. If inste
     "A2.7.2": {
       body: String.raw`The absolute value is the simplest piecewise function: $|x|=x$ for $x\ge0$ and $|x|=-x$ for $x<0$. Volume I read $|x-a|$ as the distance from $x$ to $a$ (A1.8.3) and solved equations with two absolute values by cutting the line at their breakpoints (A1.8.5). This section builds graphs out of absolute values, and minimizes sums of any number of distances.
 
-:::theorem thm-absgraph | Graphs built from absolute values | absolute value, graphs
+:::theorem thm-absgraph | Graphs built from absolute values | ; absolute value, graphs
 Let $f$ be a function.
 1. The graph of $y=|f(x)|$ is the graph of $y=f(x)$ with every part below the $x$-axis reflected in the $x$-axis; the rest is unchanged.
 2. The graph of $y=f(|x|)$ is the part of the graph of $y=f(x)$ with $x\ge0$, together with its reflection in the $y$-axis. In particular $f(|x|)$ is an even function.
@@ -89,7 +89,7 @@ Nested absolute values are built one layer at a time: shift, take the absolute v
 
 A sum of absolute values of linear expressions is piecewise linear: between consecutive breakpoints each term is linear, so the sum is too. Its slope changes only at the breakpoints, and the least value is where the slope changes sign.
 
-:::theorem thm-median | Sums of distances | sum of distances, median
+:::theorem thm-median | Sums of distances | ; sum of distances, median
 Let $a_1\le a_2\le\dots\le a_n$ and $S(x)=|x-a_1|+|x-a_2|+\dots+|x-a_n|$.
 1. On an interval containing no $a_i$, $S$ is linear with slope $L-R$, where $L$ is the number of $a_i$ less than $x$ and $R$ the number greater than $x$.
 2. If $n=2m-1$ is odd, $S$ takes its least value exactly at the median $a_m$. If $n=2m$ is even, $S$ takes its least value at every point of $[a_m,a_{m+1}]$ and nowhere else.
@@ -128,7 +128,7 @@ For example, $\lfloor 2.7\rfloor=2$, $\lceil 2.7\rceil=3$ and $\{2.7\}=0.7$, whi
 
 The negative examples are where errors happen: the floor of $-2.7$ is $-3$, not $-2$, because $-3$ is the greatest integer below $-2.7$, and its fractional part is $-2.7-(-3)=0.3$, not $0.7$.
 
-:::theorem thm-floorbasic | The defining inequalities | floor function, inequalities
+:::theorem thm-floorbasic | The defining inequalities | ; floor function, inequalities
 For a real number $x$ and an integer $n$:
 1. $\lfloor x\rfloor=n$ exactly when $n\le x<n+1$, and exactly when $x-1<n\le x$.
 2. $\lceil x\rceil=n$ exactly when $n-1<x\le n$, and exactly when $x\le n<x+1$.
@@ -155,7 +155,7 @@ To find $\lfloor x\rfloor$ for a complicated $x$, it is enough to trap $x$ betwe
 {{item:p-ahsme70}}`
     },
     "A2.7.4": {
-      body: String.raw`:::theorem thm-floorprops | Properties of the floor function | floor function, properties
+      body: String.raw`:::theorem thm-floorprops | Properties of the floor function | ; floor function, properties
 For real numbers $x$ and $y$ and an integer $n$:
 1. $\lfloor x+n\rfloor=\lfloor x\rfloor+n$ and $\{x+n\}=\{x\}$.
 2. $\lfloor -x\rfloor=-\lceil x\rceil$. Hence $\lfloor x\rfloor+\lfloor -x\rfloor$ is $0$ if $x$ is an integer and $-1$ otherwise.
@@ -198,7 +198,7 @@ In an equation that contains $\lfloor x\rfloor$, give the floor a name, $n=\lflo
 
 {{fig:stairs}}
 
-:::theorem thm-stair | Staircases and sawtooth | floor function, graph
+:::theorem thm-stair | Staircases and sawtooth | ; floor function, graph
 1. The graph of $y=\lfloor x\rfloor$ has the value $k$ on $[k,k+1)$ and jumps up by $1$ at each integer. The ceiling has the value $k$ on $(k-1,k]$. The fractional part is a sawtooth: on each $[k,k+1)$, $\{x\}=x-k$, rising from $0$ toward $1$, and $\{x\}$ is periodic with period $1$.
 2. If $g$ is increasing on an interval $I$, then for each integer $k$ the inputs in $I$ with $\lfloor g(x)\rfloor=k$, namely those with $k\le g(x)<k+1$, form an interval (possibly empty), and these intervals come in the order of $k$.
 3. For a positive integer $m$, $\lfloor\sqrt n\rfloor=m$ exactly for the $2m+1$ integers $n$ with $m^2\le n\le m^2+2m$.
@@ -231,7 +231,7 @@ Two methods come from the theorem. On each tooth $[n,n+1)$ the fractional part i
     "A2.7.6": {
       body: String.raw`For functions $f$ and $g$, the function $M(x)=\max\big(f(x),g(x)\big)$ takes, at each $x$, the larger of the two values: its graph is the __upper envelope__ of the two graphs. Likewise $m(x)=\min\big(f(x),g(x)\big)$ has the __lower envelope__ as its graph. Both are piecewise, with breakpoints where $f(x)=g(x)$.
 
-:::theorem thm-maxmin | The larger and the smaller of two numbers | maximum and minimum
+:::theorem thm-maxmin | The larger and the smaller of two numbers | ; maximum and minimum
 For real numbers $a$ and $b$:
 1. $\max(a,b)=\dfrac{a+b+|a-b|}2$ and $\min(a,b)=\dfrac{a+b-|a-b|}2$.
 2. $\max(a,b)+\min(a,b)=a+b$, $\max(a,b)-\min(a,b)=|a-b|$ and $\max(a,b)\cdot\min(a,b)=ab$.
@@ -240,7 +240,7 @@ For real numbers $a$ and $b$:
 
 __Proof.__ If $a\ge b$, then $|a-b|=a-b$, and the two formulas give $a$ and $b$; if $a<b$, they give $b$ and $a$. Either way $\{\max(a,b),\min(a,b)\}=\{a,b\}$, which gives part 2. Part 3 is the definition. $\square$
 
-:::theorem thm-minmax | The lowest point of an upper envelope | upper envelope
+:::theorem thm-minmax | The lowest point of an upper envelope | ; upper envelope
 Let $f$ be decreasing and $g$ increasing on an interval $I$, with $f(c)=g(c)$ for some $c$ in $I$. Then on $I$, $\max\big(f(x),g(x)\big)$ is least at $x=c$ and only there, with least value $f(c)$; and $\min\big(f(x),g(x)\big)$ is greatest at $x=c$ and only there, with greatest value $f(c)$.
 :::
 

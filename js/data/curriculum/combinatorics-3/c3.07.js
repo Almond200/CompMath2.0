@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.7"] = {
   title: "Symmetry, Burnside’s Lemma and Counting up to Equivalence",
   opening: {
-    body: String.raw`C2.3.4 counted classes of equal size by dividing, and named Burnside's lemma. This chapter proves the lemma for classes of different sizes and asks the question that every application turns on: for this symmetry, with these restrictions, which colorings does it fix?
+    body: String.raw`Section C2.3.4 counted classes of equal size by dividing, and named Burnside's lemma. This chapter proves the lemma for classes of different sizes and asks the question that every application turns on: for this symmetry, with these restrictions, which colorings does it fix?
 
 {{item:e-open}}
 
@@ -139,7 +139,7 @@ __Proof.__ A rotation is determined by where it sends one face, say the top, and
 
 {{item:c-vertex}}
 
-When the colors are all different, only the identity fixes a coloring, every orbit has $|G|$ members, and dividing is correct; this is the case of C2.3.4.
+When the colors are all different, only the identity fixes a coloring, every orbit has $|G|$ members, and dividing is correct; this is the case of Section C2.3.4.
 
 ### Practice
 

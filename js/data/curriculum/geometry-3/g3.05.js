@@ -32,7 +32,7 @@ Geometry II proved the law of sines with the circumradius, the law of cosines, C
     "G3.5.1": {
       body: String.raw`A __shared chord__ is a segment that is a chord of two circles at once. Each circle sees it at an inscribed angle, and the law of sines turns each view into a length. So the chord passes a scale from one circle to the next.
 
-:::theorem chord | One chord seen from two circles | shared chord
+:::theorem chord | One chord seen from two circles | ; shared chord
 Let $XY$ be a chord of a circle of radius $R$, and let $P$ be a point of the circle other than $X$ and $Y$. Then $XY=2R\sin\angle XPY$. If $XY$ is also a chord of a circle of radius $R'$ seen from a point $Q$ of that circle at $\angle XQY$, then
 $$R\sin\angle XPY=R'\sin\angle XQY.$$
 :::
@@ -51,7 +51,7 @@ Suppose triangles $PA_1A_2$, $PA_2A_3$, $\dots$, $PA_nA_{n+1}$ share the point $
 $$\frac{PA_{i+1}}{PA_i}=\frac{\sin\angle PA_iA_{i+1}}{\sin\angle PA_{i+1}A_i}.$$
 Multiplying these ratios for $i=1,\dots,n$ gives $PA_{n+1}/PA_1$.
 
-:::theorem cycle | Sines around a common vertex | sine product around a point
+:::theorem cycle | Sines around a common vertex | ; sine product around a point
 If the fan of triangles $PA_iA_{i+1}$ closes up, so that $A_{n+1}=A_1$, then
 $$\prod_{i=1}^n\sin\angle PA_iA_{i+1}=\prod_{i=1}^n\sin\angle PA_{i+1}A_i.$$
 :::
@@ -101,7 +101,7 @@ When we divided by $AD-BC$ there was a choice. The data excluded $AD=BC$, and th
 
 An equation $p\cos A+q\sin A=r$ mixes a sine and a cosine of one angle. Squaring to remove a square root creates extra roots, and taking an arcsine loses the obtuse ones. One substitution avoids both problems.
 
-:::theorem half | The tangent half-angle substitution | tangent half-angle substitution
+:::theorem half | The tangent half-angle substitution | ; tangent half-angle substitution
 For $0^\circ<A<180^\circ$ put $t=\tan\tfrac A2$. Then $t>0$, and
 $$\sin A=\frac{2t}{1+t^2},\qquad\cos A=\frac{1-t^2}{1+t^2}.$$
 Each $t>0$ comes from exactly one angle $A$ with $0^\circ<A<180^\circ$.
@@ -136,7 +136,7 @@ For a point $D$ on line $BC$ other than $B$ and $C$, the __signed ratio__ $BD/DC
 
 For rays from a common point we measure the __turn__ $\angle(u,v)$, the counterclockwise angle from ray $u$ to ray $v$, defined modulo $360^\circ$. Its sine is positive when $v$ lies counterclockwise of $u$ within half a turn and negative otherwise. Recall $\det(u,v)=|u||v|\sin\angle(u,v)$ (G2.13.4).
 
-:::theorem ratio | The directed ratio lemma | directed ratio lemma
+:::theorem ratio | The directed ratio lemma | the directed ratio lemma
 Let $A$ be a point not on line $BC$, and let $D\ne B,C$ lie on line $BC$. Then
 $$\frac{BD}{DC}=\frac{AB\,\sin\angle(AB,AD)}{AC\,\sin\angle(AD,AC)},$$
 where the turns are measured between the rays from $A$ through the named points.
@@ -154,7 +154,7 @@ For two lines through $A$ that make equal angles with the bisector of $\angle A$
 
 ### Ceva with signs
 
-:::theorem ceva | Ceva's theorem with signs | Ceva's theorem, signed
+:::theorem ceva | Ceva's theorem with signs | Ceva's theorem
 Let $D$, $E$, $F$ lie on lines $BC$, $CA$, $AB$, none at a vertex. Then
 $$\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1$$
 if and only if the lines $AD$, $BE$, $CF$ pass through one point or are all parallel. In sine form the product is
@@ -175,7 +175,7 @@ For the converse, let the product be $1$. If $AD$ and $BE$ meet at a point $P$, 
 
 ### Menelaus with signs
 
-:::theorem menelaus | Menelaus' theorem with signs | Menelaus' theorem, signed
+:::theorem menelaus | Menelaus' theorem with signs | Menelaus' theorem
 Let $D$, $E$, $F$ lie on lines $BC$, $CA$, $AB$, none at a vertex. They are collinear if and only if
 $$\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=-1.$$
 :::
@@ -234,7 +234,7 @@ The answer to a maximum question is the largest value that some triangle attains
 
 On one circle the bookkeeping is simplest. A chord with central angle $\varphi$, measured on the arc that does not contain the rest of the figure, has length $2R\sin\tfrac\varphi2$.
 
-:::theorem cyclic | Adjacent chords of one circle | adjacent chords
+:::theorem cyclic | Adjacent chords of one circle | ; adjacent chords
 Let $A$, $B$, $C$ lie on a circle of radius $R$ in that order, and let the arcs $AB$ and $BC$ not containing the third point have central angles $\varphi_1$ and $\varphi_2$ with $\varphi_1+\varphi_2<360^\circ$. Then
 $$\begin{aligned}\angle ABC&=180^\circ-\tfrac12(\varphi_1+\varphi_2),\\ AC&=2R\sin\tfrac12(\varphi_1+\varphi_2).\end{aligned}$$
 :::
@@ -251,7 +251,7 @@ So in a cyclic polygon two consecutive sides can be replaced by one diagonal, wi
 
 A __path__ $V_0V_1\dots V_n$ takes steps of lengths $\ell_1,\dots,\ell_n$. Write $\theta_k$ for the direction of step $k$, so the step is the vector $\ell_ku(\theta_k)$ with $u(\theta)=(\cos\theta,\sin\theta)$. The __turn__ at $V_k$ is $\tau_k=\theta_{k+1}-\theta_k$.
 
-:::theorem closure | Closing a path | closure of a path
+:::theorem closure | Closing a path | ; closure of a path
 The path ends at
 $$\begin{aligned}V_n&=V_0+\sum_{k=1}^n\ell_k\,u(\theta_k),\\ \theta_k&=\theta_1+\tau_1+\dots+\tau_{k-1}.\end{aligned}$$
 It closes, $V_n=V_0$, exactly when $\sum\ell_k\cos\theta_k=0$ and $\sum\ell_k\sin\theta_k=0$.
@@ -274,7 +274,7 @@ Chapter G3.8 writes $u(\theta_k)$ as a complex number, and then the sum becomes 
     "G3.5.6": {
       body: String.raw`A polygon is __equiangular__ when its interior angles are all equal and __equilateral__ when its sides are. Problems about polygons with prescribed directions are easiest when the edges themselves are the unknowns.
 
-:::theorem edges | Edges with prescribed directions | edge vectors of a polygon
+:::theorem edges | Edges with prescribed directions | ; edge vectors of a polygon
 Let a polygon $V_0V_1\dots V_{n-1}$ have edge vectors $e_i=V_i-V_{i-1}$, with $V_n=V_0$, and write $e_i=s_iu_i$ with $u_i$ a unit vector. Then
 $$\begin{gathered}\sum_{i=1}^ne_i=0,\\2[V_0V_1\dots V_{n-1}]=\sum_{1\le i<j\le n}\det(e_i,e_j),\end{gathered}$$
 where the area is signed, positive when the vertices run counterclockwise.

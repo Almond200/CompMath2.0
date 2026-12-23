@@ -28,7 +28,7 @@ The rearrangement in the display is summation by parts, which Section A3.4.3 use
   sections: {
     "A3.7.1": { body: String.raw`### Summation by parts
 
-:::theorem parts | Summation by parts | summation by parts
+:::theorem parts | Summation by parts | = summation by parts
 For numbers $a_k$ and $B_k$ and integers $m<n$,
 $$\begin{aligned}\sum_{k=m+1}^na_k\left(B_k-B_{k-1}\right)&=a_nB_n-a_{m+1}B_m\\&\quad-\sum_{k=m+1}^{n-1}\left(a_{k+1}-a_k\right)B_k.\end{aligned}$$
 :::
@@ -71,7 +71,7 @@ By the subtraction formula, $\arctan u-\arctan v=\arctan\dfrac{u-v}{1+uv}$ whene
 
 For each $k\ge0$, $\dbinom xk=\dfrac{x(x-1)\cdots(x-k+1)}{k!}$ is a polynomial in $x$ of degree $k$. Pascal's rule $\dbinom{x+1}{k+1}-\dbinom x{k+1}=\dbinom xk$ is a polynomial identity, true for every $x$ because it is true for every positive integer $x$. Write $\Delta P(x)=P(x+1)-P(x)$.
 
-:::theorem antidiff | Summing in the binomial basis | binomial antidifference
+:::theorem antidiff | Summing in the binomial basis | ; binomial antidifference
 Every polynomial $P$ of degree $d$ can be written as $P(x)=\sum_{k=0}^dc_k\dbinom xk$ with $c_k=\Delta^kP(0)$, the entries of the left edge of the difference table of $P(0),P(1),\ldots,P(d)$. Then
 $$\sum_{j=0}^{n-1}P(j)=\sum_{k=0}^dc_k\binom n{k+1}.$$
 :::
@@ -115,7 +115,7 @@ A sum over pairs $(i,j)$ with $i<j$ can be added row by row or column by column.
 
 Suppose $f(n)=\sum_{k=0}^n\binom nkg(k)$ for every $n\ge0$. Then $f$ is known from $g$; the question is how to recover $g$ from $f$.
 
-:::theorem invert | Binomial inversion | binomial inversion
+:::theorem invert | Binomial inversion | = binomial inversion
 If $f(n)=\sum_{k=0}^n\binom nkg(k)$ for every $n\ge0$, then $g(n)=\sum_{k=0}^n(-1)^{n-k}\binom nkf(k)$ for every $n\ge0$.
 :::
 
@@ -144,7 +144,7 @@ So $T_n=\dfrac{r-(n+1)r^{n+1}+nr^{n+2}}{(1-r)^2}$. The terms with $r^{n+1}$ and 
 
 ### Polynomial times geometric decays
 
-:::theorem decay | A polynomial loses to a geometric factor | polynomial times geometric
+:::theorem decay | A polynomial loses to a geometric factor | ; polynomial times geometric
 If $\lvert r\rvert<1$ and $P$ is a polynomial, then $P(n)\,r^n\to0$ as $n\to\infty$, and $\sum_kP(k)\,r^k$ converges.
 :::
 
@@ -173,7 +173,7 @@ For $A(x)=(1+x)^n$ with $n\ge1$, both are $2^{n-1}$.
 
 Let $\omega=-\frac12+\frac{\sqrt3}2i$, a cube root of unity (Section A2.20.4): $\omega^3=1$ and $1+\omega+\omega^2=0$. Then $1+\omega^m+\omega^{2m}$ is $3$ when $3$ divides $m$ and $0$ otherwise, because for $3\nmid m$ the number $\omega^m$ is $\omega$ or $\omega^2$.
 
-:::theorem filter | Selecting a residue class modulo 3 | roots-of-unity filter
+:::theorem filter | Selecting a residue class modulo 3 | the roots-of-unity filter
 For a polynomial $A(x)=\sum a_kx^k$ and $r\in\{0,1,2\}$,
 $$\begin{aligned}&\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k\\&\quad=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).\end{aligned}$$
 :::

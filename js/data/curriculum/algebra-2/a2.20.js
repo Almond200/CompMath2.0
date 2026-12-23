@@ -6,11 +6,11 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-2/A2.20"] = {
   title: "Complex Numbers and Roots of Unity",
   opening: {
-    body: String.raw`The equation $x^2-2x+2=0$ has discriminant $4-8=-4$, so it has no real root: $x^2-2x+2=(x-1)^2+1$ is at least $1$. A1.5.7 gave a way out: a number $i$ with $i^2=-1$ that obeys the usual rules of arithmetic. Then $x=1+i$ gives $(x-1)^2+1=i^2+1=0$, and $1-i$ works as well. Let us calculate with this number a little further:
+    body: String.raw`The equation $x^2-2x+2=0$ has discriminant $4-8=-4$, so it has no real root: $x^2-2x+2=(x-1)^2+1$ is at least $1$. Section A1.5.7 gave a way out: a number $i$ with $i^2=-1$ that obeys the usual rules of arithmetic. Then $x=1+i$ gives $(x-1)^2+1=i^2+1=0$, and $1-i$ works as well. Let us calculate with this number a little further:
 
 {{item:open-first}}
 
-Nothing went wrong, and something useful happened: a power of a number that is not real came out real. This chapter shows that the new numbers are consistent, that they are points of the plane, and that multiplying them turns the plane. A2.20.1 does the arithmetic and uses conjugates to divide and to pair the roots of real polynomials. A2.20.2 places the numbers in the plane and proves that a product multiplies distances from $0$ and adds angles. A2.20.3 raises to powers with de Moivre's formula and finds all $n$th roots. A2.20.4 studies the roots of $1$, which add up to $0$. A2.20.5 writes $\cos\theta+i\sin\theta$ as $e^{i\theta}$, solves $z^n=w$ and equations with conjugates, and finishes A2.10's recurrences with complex characteristic roots.
+Nothing went wrong, and something useful happened: a power of a number that is not real came out real. This chapter shows that the new numbers are consistent, that they are points of the plane, and that multiplying them turns the plane. Section A2.20.1 does the arithmetic and uses conjugates to divide and to pair the roots of real polynomials. Section A2.20.2 places the numbers in the plane and proves that a product multiplies distances from $0$ and adds angles. Section A2.20.3 raises to powers with de Moivre's formula and finds all $n$th roots. Section A2.20.4 studies the roots of $1$, which add up to $0$. Section A2.20.5 writes $\cos\theta+i\sin\theta$ as $e^{i\theta}$, solves $z^n=w$ and equations with conjugates, and finishes the recurrences with complex characteristic roots (A2.10).
 
 ### What you need
 
@@ -18,13 +18,13 @@ Nothing went wrong, and something useful happened: a power of a number that is n
 - The factor theorem and the count of roots of a polynomial (A1.10.2, A2.13.3).
 - The addition formulas and the rotation formula (A2.16.4–A2.16.5); the double- and triple-angle formulas (A2.17.1, A2.17.3).
 - Sums of equally spaced cosines (A2.17.7) and the graphs of sine and cosine (A2.18.1).
-- Infinite geometric series (A1.9) and linear recurrences (A2.10.4), in A2.20.5.`
+- Infinite geometric series (A1.9) and linear recurrences (A2.10.4), in Section A2.20.5.`
   },
   sections: {
     "A2.20.1": {
-      body: String.raw`A1.5.7 used these numbers to solve quadratics. Here is the definition in full, and a check that nothing breaks.
+      body: String.raw`Section A1.5.7 used these numbers to solve quadratics. Here is the definition in full, and a check that nothing breaks.
 
-:::definition def-cx | Complex numbers | complex number, imaginary unit, conjugate, modulus
+:::definition def-cx | Complex numbers | ; complex number, imaginary unit, conjugate, modulus
 A __complex number__ is an expression $z=a+bi$ with $a$ and $b$ real. Two complex numbers are equal when their real parts and their imaginary parts are equal: $a+bi=c+di$ means $a=c$ and $b=d$. They are added and multiplied as polynomials in $i$, with $i^2=-1$:
 $$\begin{gathered}(a+bi)+(c+di)=(a+c)+(b+d)i,\\ (a+bi)(c+di)=(ac-bd)+(ad+bc)i.\end{gathered}$$
 - $a=\operatorname{Re}z$ is the __real part__ and $b=\operatorname{Im}z$ the __imaginary part__; the numbers with $b=0$ are the real numbers, and $i$ is the __imaginary unit__.
@@ -36,7 +36,7 @@ These operations obey the commutative, associative and distributive laws, becaus
 $$\begin{aligned}\frac1{c+di}&=\frac{c-di}{(c+di)(c-di)}\\&=\frac{c-di}{c^2+d^2}\qquad(c+di\ne0).\end{aligned}$$
 So every nonzero complex number has a reciprocal, and the four operations work as they do for real numbers.
 
-:::theorem thm-conj | Rules for conjugates and moduli | conjugate, rules; modulus, rules
+:::theorem thm-conj | Rules for conjugates and moduli | ; conjugate, rules; modulus, rules
 For complex numbers $z$ and $w$:
 1. $\overline{z+w}=\bar z+\bar w$ and $\overline{zw}=\bar z\,\bar w$.
 2. $z\bar z=|z|^2$, $z+\bar z=2\operatorname{Re}z$ and $z-\bar z=2i\operatorname{Im}z$; $z$ is real exactly when $z=\bar z$.
@@ -49,11 +49,11 @@ and moduli are not negative. Dividing, $|z|=\left|\frac zw\right||w|$. $\square$
 
 {{item:c-div}}
 
-The quadratic formula now always applies. If $b^2-4ac<0$, then $\sqrt{b^2-4ac}=i\sqrt{4ac-b^2}$ and $ax^2+bx+c=0$ has the two roots $\frac{-b\pm i\sqrt{4ac-b^2}}{2a}$, which are conjugates; Vieta's formulas (A1.5) hold for them, with the same proof. For example $x^2+1=(x-i)(x+i)$, which A2.14 avoided, and A2.14's cover-up rule applies to $\frac1{x^2+1}=\frac{i/2}{x+i}-\frac{i/2}{x-i}$.
+The quadratic formula now always applies. If $b^2-4ac<0$, then $\sqrt{b^2-4ac}=i\sqrt{4ac-b^2}$ and $ax^2+bx+c=0$ has the two roots $\frac{-b\pm i\sqrt{4ac-b^2}}{2a}$, which are conjugates; Vieta's formulas (A1.5) hold for them, with the same proof. For example $x^2+1=(x-i)(x+i)$, which Chapter A2.14 avoided, and the cover-up rule applies to $\frac1{x^2+1}=\frac{i/2}{x+i}-\frac{i/2}{x-i}$.
 
 Conjugate roots come in pairs for every polynomial with real coefficients, not only for quadratics.
 
-:::theorem thm-pairs | Conjugate roots of a real polynomial | conjugate root theorem
+:::theorem thm-pairs | Conjugate roots of a real polynomial | the conjugate root theorem
 Let $P$ have real coefficients. If $P(z)=0$, then $P(\bar z)=0$. If $z$ is not real, $P(x)$ has the factor $(x-z)(x-\bar z)=x^2-2\operatorname{Re}(z)\,x+|z|^2$, a quadratic with real coefficients.
 :::
 
@@ -61,13 +61,13 @@ __Proof.__ By {{ref:thm-conj}}, conjugation respects sums and products and leave
 
 {{item:c-pairs}}
 
-A2.13.3 promised that a polynomial of degree $n$ has exactly $n$ roots among the complex numbers. That is the following theorem, which we state without proof; its proofs use ideas beyond this course.
+Section A2.13.3 promised that a polynomial of degree $n$ has exactly $n$ roots among the complex numbers. That is the following theorem, which we state without proof; its proofs use ideas beyond this course.
 
-:::theorem thm-fta | The fundamental theorem of algebra | fundamental theorem of algebra
+:::theorem thm-fta | The fundamental theorem of algebra | the fundamental theorem of algebra
 Every polynomial of degree $n\ge1$ with complex coefficients has a complex root. Hence it factors as $c(x-z_1)(x-z_2)\cdots(x-z_n)$, with $n$ roots counted with multiplicity.
 :::
 
-The second sentence follows from the first by the factor theorem, one root at a time. With {{ref:thm-pairs}} it says that a polynomial with real coefficients is a product of real linear factors and real quadratic factors with negative discriminant. A2.13.3's count of roots holds with complex coefficients, by the same proof. Problems that ask for "the roots" of a polynomial now mean all $n$ of them, so Vieta's formulas (A2.13.1) apply with every root included.
+The second sentence follows from the first by the factor theorem, one root at a time. With {{ref:thm-pairs}} it says that a polynomial with real coefficients is a product of real linear factors and real quadratic factors with negative discriminant. The count of roots (A2.13.3) holds with complex coefficients, by the same proof. Problems that ask for "the roots" of a polynomial now mean all $n$ of them, so Vieta's formulas (A2.13.1) apply with every root included.
 
 {{item:ex-amc25}}
 
@@ -106,7 +106,7 @@ What does a product do to the two numbers that describe a point, its distance fr
 
 The moduli multiplied, which {{ref:thm-conj}} already proved. The angles added, and that is new. It always happens.
 
-:::theorem thm-mult | Multiplying in polar form | polar form, product; argument of a product
+:::theorem thm-mult | Multiplying in polar form | ; polar form, product; argument of a product
 $$\begin{gathered}r(\cos\alpha+i\sin\alpha)\cdot s(\cos\beta+i\sin\beta)\\=rs\left(\cos(\alpha+\beta)+i\sin(\alpha+\beta)\right).\end{gathered}$$
 So $|zw|=|z|\,|w|$ and $\arg(zw)=\arg z+\arg w$, up to a multiple of $2\pi$. If $w\ne0$, then $\left|\frac zw\right|=\frac{|z|}{|w|}$ and $\arg\frac zw=\arg z-\arg w$.
 :::
@@ -117,7 +117,7 @@ For the quotient, $\frac zw$ is the number whose product with $w$ is $z$, and th
 
 {{ref:fig:mult}} shows the theorem. Multiplying by a number of modulus $1$, $\cos\theta+i\sin\theta$, turns every point about $0$ through the angle $\theta$; written out in coordinates,
 $$\begin{aligned}&(x+iy)(\cos\theta+i\sin\theta)\\&=(x\cos\theta-y\sin\theta)+i(x\sin\theta+y\cos\theta),\end{aligned}$$
-which is A2.16.5's rotation formula. Multiplying by $i$ turns through $90^\circ$, and multiplying by $-1$ through $180^\circ$. To turn $z$ about a point $c$ instead, move $c$ to $0$, turn, and move back: $c+(z-c)(\cos\theta+i\sin\theta)$.
+which is the rotation formula (A2.16.5). Multiplying by $i$ turns through $90^\circ$, and multiplying by $-1$ through $180^\circ$. To turn $z$ about a point $c$ instead, move $c$ to $0$, turn, and move back: $c+(z-c)(\cos\theta+i\sin\theta)$.
 
 {{fig:mult}}
 
@@ -155,13 +155,13 @@ __Proof.__ For $n\ge1$, by induction: the case $n=1$ is clear, and multiplying t
 
 {{item:c-dm}}
 
-A2.17 promised that the multiple-angle formulas follow from this. Write $c=\cos\theta$ and $s=\sin\theta$ and expand the cube:
+Chapter A2.17 promised that the multiple-angle formulas follow from this. Write $c=\cos\theta$ and $s=\sin\theta$ and expand the cube:
 $$\begin{aligned}\cos3\theta+i\sin3\theta&=(c+is)^3\\&=c^3+3ic^2s-3cs^2-is^3\\&=\left(c^3-3cs^2\right)+i\left(3c^2s-s^3\right).\end{aligned}$$
-Equal complex numbers have equal real and imaginary parts, so $\cos3\theta=c^3-3cs^2=4c^3-3c$ and $\sin3\theta=3c^2s-s^3=3s-4s^3$, the triple-angle formulas of A2.17.3, now without any clever grouping. The same expansion of $(c+is)^n$ by the binomial theorem gives $\cos n\theta$ and $\sin n\theta$ for every $n$.
+Equal complex numbers have equal real and imaginary parts, so $\cos3\theta=c^3-3cs^2=4c^3-3c$ and $\sin3\theta=3c^2s-s^3=3s-4s^3$, the triple-angle formulas (A2.17.3), now without any clever grouping. The same expansion of $(c+is)^n$ by the binomial theorem gives $\cos n\theta$ and $\sin n\theta$ for every $n$.
 
 Roots come from reading de Moivre's formula backwards.
 
-:::theorem thm-roots | The $n$th roots of a complex number | nth roots of a complex number
+:::theorem thm-roots | The $n$th roots of a complex number | ; nth roots of a complex number
 Let $w=R(\cos\varphi+i\sin\varphi)\ne0$ and $n\ge1$. The equation $z^n=w$ has exactly $n$ solutions,
 $$z_k=\sqrt[n]R\left(\cos\frac{\varphi+2k\pi}n+i\sin\frac{\varphi+2k\pi}n\right),$$
 for $k=0,1,\dots,n-1$. They lie on the circle $|z|=\sqrt[n]R$, a fraction $\frac{2\pi}n$ of a turn apart: for $n\ge3$, at the vertices of a regular $n$-gon centered at $0$.
@@ -202,7 +202,7 @@ For example, $8i=8\left(\cos90^\circ+i\sin90^\circ\right)$, so its cube roots ha
     "A2.20.4": {
       body: String.raw`The roots of $z^n=1$ deserve their own name, because their sums and products collapse.
 
-:::definition def-unity | Roots of unity | roots of unity, primitive root of unity
+:::definition def-unity | Roots of unity | ; roots of unity, primitive root of unity
 For $n\ge1$, the $n$th __roots of unity__ are the $n$ solutions of $z^n=1$. By {{ref:thm-roots}} they are $1,\zeta,\zeta^2,\dots,\zeta^{n-1}$, where
 $$\zeta=\cos\frac{2\pi}n+i\sin\frac{2\pi}n.$$
 For $n=3$ we write $\omega=\cos120^\circ+i\sin120^\circ=\frac{-1+i\sqrt3}2$, so the cube roots of unity are $1$, $\omega$ and $\omega^2=\bar\omega$. A root of unity $\varepsilon$ is a __primitive__ $n$th root when $\varepsilon^n=1$ but $\varepsilon^m\ne1$ for $1\le m<n$.
@@ -211,7 +211,7 @@ For $n=3$ we write $\omega=\cos120^\circ+i\sin120^\circ=\frac{-1+i\sqrt3}2$, so 
 Exponents of $\zeta$ can be reduced modulo $n$, since $\zeta^n=1$. Every root of unity has modulus $1$, so its conjugate is its reciprocal: $\overline{\zeta^k}=\zeta^{-k}=\zeta^{n-k}$. By {{ref:thm-fta}}, since the $n$ roots of $z^n-1$ are different,
 $$z^n-1=(z-1)(z-\zeta)(z-\zeta^2)\cdots(z-\zeta^{n-1}).$$
 
-:::theorem thm-cancel | Sums of roots of unity | roots of unity, sum of
+:::theorem thm-cancel | Sums of roots of unity | ; roots of unity, sum of
 If $\varepsilon^n=1$ and $\varepsilon\ne1$, then
 $$1+\varepsilon+\varepsilon^2+\cdots+\varepsilon^{n-1}=0.$$
 Hence, for every integer $m$, $\sum_{k=0}^{n-1}\zeta^{mk}$ is $n$ if $n$ divides $m$ and $0$ otherwise.
@@ -219,7 +219,7 @@ Hence, for every integer $m$, $\sum_{k=0}^{n-1}\zeta^{mk}$ is $n$ if $n$ divides
 
 __Proof.__ The geometric sum is $\frac{\varepsilon^n-1}{\varepsilon-1}=\frac0{\varepsilon-1}=0$. For the second statement, take $\varepsilon=\zeta^m$, which is $1$ exactly when $n$ divides $m$; if it is $1$, each of the $n$ terms is $1$. $\square$
 
-{{ref:fig:unity}} shows the case $n=5$: adding the five roots head to tail, each arrow turns $72^\circ$ from the one before, and the path closes. Taking real and imaginary parts, $\sum_{k=0}^{n-1}\cos\frac{2k\pi}n=0$ and $\sum_{k=0}^{n-1}\sin\frac{2k\pi}n=0$ for $n\ge2$, sums that A2.17.7 found with a telescoping product.
+{{ref:fig:unity}} shows the case $n=5$: adding the five roots head to tail, each arrow turns $72^\circ$ from the one before, and the path closes. Taking real and imaginary parts, $\sum_{k=0}^{n-1}\cos\frac{2k\pi}n=0$ and $\sum_{k=0}^{n-1}\sin\frac{2k\pi}n=0$ for $n\ge2$, sums that Section A2.17.7 found with a telescoping product.
 
 {{fig:unity}}
 
@@ -255,7 +255,7 @@ Three more facts follow from the factorization.
     "A2.20.5": {
       body: String.raw`The rule $\cos\alpha+i\sin\alpha$ times $\cos\beta+i\sin\beta$ equals $\cos(\alpha+\beta)+i\sin(\alpha+\beta)$ has the shape of the law of exponents $a^\alpha a^\beta=a^{\alpha+\beta}$. That suggests a shorter name.
 
-:::definition def-exp | The notation $e^{i\theta}$ | exponential form, e^(i theta)
+:::definition def-exp | The notation $e^{i\theta}$ | ; exponential form, e^(i theta)
 For a real number $\theta$, $e^{i\theta}$ means $\cos\theta+i\sin\theta$. A nonzero complex number is then $z=re^{i\theta}$ with $r=|z|$ and $\theta=\arg z$.
 :::
 
@@ -263,13 +263,13 @@ In this course this is a definition, a name for a point of the unit circle. That
 $$\begin{gathered}e^{i\alpha}e^{i\beta}=e^{i(\alpha+\beta)},\qquad\left(e^{i\theta}\right)^n=e^{in\theta},\\ \overline{e^{i\theta}}=e^{-i\theta}=\frac1{e^{i\theta}},\end{gathered}$$
 by {{ref:thm-mult}} and {{ref:thm-dm}}. Adding and subtracting $e^{i\theta}$ and $e^{-i\theta}$ recovers the cosine and the sine:
 $$\cos\theta=\frac{e^{i\theta}+e^{-i\theta}}2,\qquad\sin\theta=\frac{e^{i\theta}-e^{-i\theta}}{2i}.$$
-For example, $e^{i\pi}=-1$, $e^{2\pi i/n}$ is the $\zeta$ of A2.20.4, and the roots of $z^n=w$ are $\sqrt[n]R\,e^{i(\varphi+2k\pi)/n}$.
+For example, $e^{i\pi}=-1$, $e^{2\pi i/n}$ is the $\zeta$ of Section A2.20.4, and the roots of $z^n=w$ are $\sqrt[n]R\,e^{i(\varphi+2k\pi)/n}$.
 
 {{item:c-exp}}
 
 __Equations with conjugates and moduli.__ When an equation mixes $z$, $\bar z$ and powers, take moduli first. For instance, $z^n=\bar z$ gives $|z|^n=|z|$, so $|z|=0$ or $|z|=1$; on the unit circle $\bar z=\frac1z$, and the equation becomes $z^{n+1}=1$. Then {{ref:thm-roots}} counts the solutions, and the case $z=0$ is counted separately.
 
-__Recurrences with complex characteristic roots.__ A2.10.4 solved $a_{n+2}=pa_{n+1}+qa_n$ through the roots of $r^2-pr-q=0$ and left aside a negative discriminant. The proof of A2.10.4's theorem used only the arithmetic of the roots, so it holds for complex roots. If $p$ and $q$ are real and the roots are $\rho e^{\pm i\theta}$ with $\sin\theta\ne0$, then
+__Recurrences with complex characteristic roots.__ Section A2.10.4 solved $a_{n+2}=pa_{n+1}+qa_n$ through the roots of $r^2-pr-q=0$ and left aside a negative discriminant. The proof there used only the arithmetic of the roots, so it holds for complex roots. If $p$ and $q$ are real and the roots are $\rho e^{\pm i\theta}$ with $\sin\theta\ne0$, then
 $$\begin{aligned}a_n&=A\rho^ne^{in\theta}+B\rho^ne^{-in\theta}\\&=\rho^n\left(C\cos n\theta+D\sin n\theta\right),\end{aligned}$$
 with $C=A+B$ and $D=i(A-B)$. For a real sequence $C$ and $D$ are real: $n=0$ gives $C=a_0$, and $n=1$ gives $a_1=\rho\left(C\cos\theta+D\sin\theta\right)$, so $D=\dfrac{a_1/\rho-a_0\cos\theta}{\sin\theta}$, real since $a_0$, $a_1$, $\rho$ and $\theta$ are. (In the first form $A$ and $B$ are conjugates, $B=\bar A$, because the roots are conjugates and the sequence is real; then $C=A+\bar A=2\operatorname{Re}A$ and $D=i\left(A-\bar A\right)=-2\operatorname{Im}A$, and the two conjugate terms add up to a real number.) The sequence turns through $\theta$ at each step while its size changes by the factor $\rho$; when $\rho=1$ and $\theta$ is a rational multiple of $\pi$, it is periodic.
 
@@ -315,7 +315,7 @@ A complex number is a point of the plane, and multiplying by it turns and stretc
 
 ### Where this goes next
 
-A2.21 writes linear rules, such as the turn $z\mapsto(\cos\theta+i\sin\theta)z$ and the step of a recurrence, as matrices, which can be multiplied like the numbers of this chapter. Volume III returns to complex numbers in roots-of-unity filters, in counting with generating functions and in geometry done with coordinates in the complex plane.
+Chapter A2.21 writes linear rules, such as the turn $z\mapsto(\cos\theta+i\sin\theta)z$ and the step of a recurrence, as matrices, which can be multiplied like the numbers of this chapter. Volume III returns to complex numbers in roots-of-unity filters, in counting with generating functions and in geometry done with coordinates in the complex plane.
 
 ### Reference cards
 
@@ -618,7 +618,7 @@ With $x=a-b$ and $y=b-c$ this is $x^2+xy+y^2=\frac12\left(x^2+y^2+(x+y)^2\right)
       kind: "practice", slug: "2021-pumac-division-a-algebra-3",
       hints: [String.raw`What is $(1-x)f(x)$, and what is left of it at a fifth root of unity?`],
       answer: "125", prompt: "Enter the integer answer.",
-      solution: String.raw`Multiplying out, $(1-x)f(x)=1+x+x^2+x^3+x^4-5x^5$. At $x=\zeta^k$ with $1\le k\le4$, the first five terms add to $0$ ({{ref:thm-cancel}}) and $x^5=1$, so $f\left(\zeta^k\right)=\frac{-5}{1-\zeta^k}$. By A2.20.4, $\prod_{k=1}^4\left(1-\zeta^k\right)=5$, so the product is $\frac{(-5)^4}5=125$.`
+      solution: String.raw`Multiplying out, $(1-x)f(x)=1+x+x^2+x^3+x^4-5x^5$. At $x=\zeta^k$ with $1\le k\le4$, the first five terms add to $0$ ({{ref:thm-cancel}}) and $x^5=1$, so $f\left(\zeta^k\right)=\frac{-5}{1-\zeta^k}$. The denominators multiply to $\prod_{k=1}^4\left(1-\zeta^k\right)=5$ (A2.20.4), so the product is $\frac{(-5)^4}5=125$.`
     },
     "c-exp": {
       kind: "checkpoint",
@@ -640,7 +640,7 @@ With $x=a-b$ and $y=b-c$ this is $x^2+xy+y^2=\frac12\left(x^2+y^2+(x+y)^2\right)
       kind: "example",
       problem: String.raw`The sequence $a_0=a_1=2$, $a_{n+1}=2a_n-4a_{n-1}$ for $n\ge1$ begins $2,2,-4,-16,-16,32,\dots$. Find $a_{30}$.`,
       title: "Complex characteristic roots",
-      solution: String.raw`The characteristic equation $r^2-2r+4=0$ has roots $1\pm\sqrt3\,i=2e^{\pm i\pi/3}$. By A2.20.5, $a_n=2^n\left(C\cos\frac{n\pi}3+D\sin\frac{n\pi}3\right)$. From $a_0=2$, $C=2$; from $a_1=2\left(1+\frac{\sqrt3}2D\right)=2$, $D=0$. So
+      solution: String.raw`The characteristic equation $r^2-2r+4=0$ has roots $1\pm\sqrt3\,i=2e^{\pm i\pi/3}$. So $a_n=2^n\left(C\cos\frac{n\pi}3+D\sin\frac{n\pi}3\right)$ (A2.20.5). From $a_0=2$, $C=2$; from $a_1=2\left(1+\frac{\sqrt3}2D\right)=2$, $D=0$. So
 $$a_n=2^{n+1}\cos\frac{n\pi}3,$$
 which gives $2,2,-4,-16,-16,32$ as listed. Then $a_{30}=2^{31}\cos10\pi=2^{31}$. The terms repeat their signs with period $6$, because each step turns through $60^\circ$, while the size doubles.`
     },
@@ -652,7 +652,7 @@ which gives $2,2,-4,-16,-16,32$ as listed. Then $a_{30}=2^{31}\cos10\pi=2^{31}$.
     "ex-amc20": {
       kind: "example", slug: "2020-amc-12a-22",
       title: "A real sum as part of a complex series",
-      solution: String.raw`For a real $a$ and $b$, $\operatorname{Im}(a+bi)^2=2ab$, so $a_nb_n=\frac12\operatorname{Im}(2+i)^{2n}=\frac12\operatorname{Im}(3+4i)^n$. The ratio $q=\frac{3+4i}7$ has $|q|=\frac57<1$, so $|q|^N\to0$ and the partial sums $\frac{1-q^N}{1-q}$ of $\sum q^n$ tend to $\frac1{1-q}$, as in A1.9. Hence
+      solution: String.raw`For a real $a$ and $b$, $\operatorname{Im}(a+bi)^2=2ab$, so $a_nb_n=\frac12\operatorname{Im}(2+i)^{2n}=\frac12\operatorname{Im}(3+4i)^n$. The ratio $q=\frac{3+4i}7$ has $|q|=\frac57<1$, so $|q|^N\to0$ and the partial sums $\frac{1-q^N}{1-q}$ of $\sum q^n$ tend to $\frac1{1-q}$, as in Chapter A1.9. Hence
 $$\begin{aligned}\sum_{n\ge0}\frac{a_nb_n}{7^n}&=\frac12\operatorname{Im}\frac1{1-q}=\frac12\operatorname{Im}\frac7{4-4i}\\&=\frac12\operatorname{Im}\frac{7(1+i)}8=\frac7{16}:\end{aligned}$$
 (B).`
     },
@@ -787,7 +787,7 @@ The roots of $z^2-z+1$ divide $z^3+1=(z+1)\left(z^2-z+1\right)$, so they are $e^
       kind: "practice", slug: "2010-pumac-division-a-algebra-7",
       hints: [String.raw`How is $2\sin\frac{k\pi}{90}$ related to the $90$th roots of unity?`, String.raw`How are the sines for $k$ and $90-k$ related?`],
       answer: "192", prompt: "Enter the integer answer.",
-      solution: String.raw`Let $\zeta=e^{2\pi i/90}$. By A2.20.4, $\prod_{k=1}^{89}\left|1-\zeta^k\right|=90$, and $\left|1-\zeta^k\right|=2\sin\frac{k\pi}{90}$ (the chord subtending the angle $\frac{2k\pi}{90}$ at the center), so $\prod_{k=1}^{89}\sin\frac{k\pi}{90}=\frac{90}{2^{89}}$. Since $\sin\frac{(90-k)\pi}{90}=\sin\frac{k\pi}{90}$ and $\sin\frac\pi2=1$, this product is $P^2$ with $P=\prod_{k=1}^{44}\sin2k^\circ>0$. So
+      solution: String.raw`Let $\zeta=e^{2\pi i/90}$. For the roots of unity (A2.20.4), $\prod_{k=1}^{89}\left|1-\zeta^k\right|=90$, and $\left|1-\zeta^k\right|=2\sin\frac{k\pi}{90}$ (the chord subtending the angle $\frac{2k\pi}{90}$ at the center), so $\prod_{k=1}^{89}\sin\frac{k\pi}{90}=\frac{90}{2^{89}}$. Since $\sin\frac{(90-k)\pi}{90}=\sin\frac{k\pi}{90}$ and $\sin\frac\pi2=1$, this product is $P^2$ with $P=\prod_{k=1}^{44}\sin2k^\circ>0$. So
 $$P=\frac{\sqrt{90}}{2^{89/2}}=\frac{3\sqrt{10}}{2^{44}\sqrt2}=\frac{3\sqrt5}{2^{44}}=\frac{192\sqrt5}{2^{50}},$$
 and multiplying by $\sin90^\circ=1$ changes nothing: $p=192$.`
     },

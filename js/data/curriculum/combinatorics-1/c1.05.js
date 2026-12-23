@@ -29,7 +29,7 @@ This is the main question of the chapter: which results are equally likely? If w
     "C1.5.1": {
       body: String.raw`When we throw a die or draw a card, we call what we do an __experiment__. Each result that we tell apart is an __outcome__. All outcomes together form the __sample space__. An __event__ is a set of outcomes. The event happens if the actual outcome belongs to it.
 
-:::definition def-uniform | Probability with equally likely outcomes | the counting rule for probability
+:::definition def-uniform | Probability with equally likely outcomes | ; the counting rule for probability
 If a sample space has $n$ outcomes and all are equally likely, then an event $E$ with $k$ outcomes has the probability
 $$P(E)=\frac kn=\frac{\text{number of outcomes in }E}{\text{number of all outcomes}}.$$
 :::
@@ -190,7 +190,7 @@ We look at the $36$ squares again. The message leaves only six of them: $(4,6),(
 
 Information removes outcomes. What is left becomes the new sample space. We write $P(A\mid B)$ for the probability of $A$ when we know that $B$ has happened, and we read it "the probability of $A$ given $B$".
 
-:::definition def-cond | Conditional probability | conditional probability
+:::definition def-cond | Conditional probability | ; conditional probability
 If $P(B)>0$, then
 $$P(A\mid B)=\frac{P(A\cap B)}{P(B)}.$$
 :::
@@ -296,7 +296,7 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 
 If knowing $B$ does not change the probability of $A$, then $P(A\mid B)=P(A)$. With {{ref:def-cond}} this means $P(A\cap B)=P(A)P(B)$.
 
-:::definition def-ind | Independent events | independence
+:::definition def-ind | Independent events | ; independence
 The events $A$ and $B$ are independent if
 $$P(A\cap B)=P(A)\cdot P(B).$$
 :::

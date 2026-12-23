@@ -31,7 +31,7 @@ A number like these $2$ dollars is called an expected value. In this chapter we 
     "C1.7.1": {
       body: String.raw`In many experiments we do not care for the outcome itself, only for a number that belongs to it: the sum of two dice, the number of heads, the money that we get.
 
-:::definition def-rv | Random variable and distribution | the distribution of a random variable
+:::definition def-rv | Random variable and distribution | ; the distribution of a random variable
 A __random variable__ gives a number to each outcome of an experiment. Its __distribution__ is the list of all its possible values with their probabilities.
 :::
 
@@ -72,7 +72,7 @@ In {{ref:fig:sum}} the numbers of outcomes are $1,2,3,4,5,6,5,4,3,2,1$. Their su
     "C1.7.2": {
       body: String.raw`How large is a random variable on average? Suppose we repeat an experiment many times. If a value $x$ has the probability $p$, we expect it in about the share $p$ of all repetitions. So the mean of all results is close to the weighted mean of the values, with the probabilities as weights.
 
-:::definition def-ev | Expected value | the expected value
+:::definition def-ev | Expected value | ; the expected value
 If a random variable $X$ has the values $x_1,x_2,\dots,x_n$ with the probabilities $p_1,p_2,\dots,p_n$, then its expected value is
 $$E[X]=x_1p_1+x_2p_2+\cdots+x_np_n.$$
 :::
@@ -128,7 +128,7 @@ Nowhere did we need that $X$ and $Y$ are independent. This is what makes the the
 
 If $X$ is a count, we write it as a sum of small pieces. Each piece asks one question: does it happen at this place? It is $1$ for yes and $0$ for no.
 
-:::definition def-ind | Indicator | the indicator of an event
+:::definition def-ind | Indicator | ; the indicator of an event
 The indicator of an event $A$ is the random variable that is $1$ if $A$ happens and $0$ otherwise. Its expected value is $1\cdot P(A)=P(A)$.
 :::
 
@@ -278,7 +278,7 @@ If independent trials succeed with the probability $p>0$, the expected number of
 
 ### When the trials are not independent
 
-From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each ball back, the number of red balls follows the first formula of {{ref:thm-bern}} with $p=\frac12$. If we keep the balls, the chances change from draw to draw. Then we count sets as in Section C1.5.1. The probability of exactly two red balls is $\frac{\binom52\binom51}{\binom{10}3}=\frac5{12}$ and not $\frac38$. The expected number of red balls is $\frac32$ in both cases, by linearity.
+From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each ball back, the number of red balls follows the first of {{ref:thm-bern}} with $p=\frac12$. If we keep the balls, the chances change from draw to draw. Then we count sets as in Section C1.5.1. The probability of exactly two red balls is $\frac{\binom52\binom51}{\binom{10}3}=\frac5{12}$ and not $\frac38$. The expected number of red balls is $\frac32$ in both cases, by linearity.
 
 {{item:c-bern}}
 

@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["number-theory-2/N2.9"] = {
   opening: {
     body: String.raw`{{item:open-sqrt2}}
 
-The fractions $\frac75$ and $\frac{10}7$ come within about $0.0143$ of $\sqrt2$, and deciding which is closer took an exact comparison. This chapter explains why such good fractions exist and how to find them without trying every denominator. Two fractions are __neighbors__ when no fraction with a smaller denominator fits between them. A __continued fraction__ is the Euclidean algorithm written as one fraction, and its __convergents__ are especially good approximations to a number. For $\sqrt D$ the convergents do more: the equation $x^2-Dy^2=1$ says that $\frac xy$ is extremely close to $\sqrt D$, so the convergents find the smallest solution of Pell's equation, and N2.8.3's multiplication produces the rest.
+The fractions $\frac75$ and $\frac{10}7$ come within about $0.0143$ of $\sqrt2$, and deciding which is closer took an exact comparison. This chapter explains why such good fractions exist and how to find them without trying every denominator. Two fractions are __neighbors__ when no fraction with a smaller denominator fits between them. A __continued fraction__ is the Euclidean algorithm written as one fraction, and its __convergents__ are especially good approximations to a number. For $\sqrt D$ the convergents do more: the equation $x^2-Dy^2=1$ says that $\frac xy$ is extremely close to $\sqrt D$, so the convergents find the smallest solution of Pell's equation, and its powers produce the rest (N2.8.3).
 
 ### What you need
 
@@ -22,7 +22,7 @@ The fractions $\frac75$ and $\frac{10}7$ come within about $0.0143$ of $\sqrt2$,
 $$\frac ab<\frac cd\iff ad<bc,\qquad \frac cd-\frac ab=\frac{bc-ad}{bd}.$$
 The number $bc-ad$ measures how far apart the two fractions are, in units of $\frac1{bd}$. When it equals $1$, they are as close as two fractions with those denominators can be.
 
-:::theorem thm-mediant | The mediant | mediant of two fractions
+:::theorem thm-mediant | The mediant | ; mediant of two fractions
 If $b,d>0$ and $\frac ab<\frac cd$, then
 $$\frac ab<\frac{a+c}{b+d}<\frac cd.$$
 :::
@@ -33,7 +33,7 @@ The __mediant__ $\frac{a+c}{b+d}$ is not the average. It is pulled toward the fr
 
 Call $\frac ab<\frac cd$ (with $b,d>0$) __neighbors__ if $bc-ad=1$. Neighbors are automatically reduced, since a common factor of $a$ and $b$ divides $bc-ad=1$.
 
-:::theorem thm-neighbors | Neighbors | Farey neighbors
+:::theorem thm-neighbors | Neighbors | ; Farey neighbors
 Let $\frac ab<\frac cd$ with $b,d>0$ and $bc-ad=1$.
 
 1. If $\frac pq$ with $q>0$ lies strictly between them, then $q\ge b+d$, with equality only for the mediant $\frac{a+c}{b+d}$.
@@ -81,7 +81,7 @@ The integers $1,4,5$ are the quotients of the Euclidean algorithm on $26$ and $2
 
 Write $[a_0;a_1,\dots,a_n]$ for $a_0+\cfrac1{a_1+\cfrac1{\ddots+\cfrac1{a_n}}}$, so $\frac{26}{21}=[1;4,5]$. The terms $a_1,\dots,a_n$ are positive integers; $a_0$ is any integer, the integer part.
 
-:::theorem thm-finite | Finite continued fractions | continued fraction of a rational number
+:::theorem thm-finite | Finite continued fractions | ; continued fraction of a rational number
 Every rational number has an expansion $[a_0;a_1,\dots,a_n]$ with $a_1,\dots,a_n$ positive integers; the $a_i$ are the quotients of the Euclidean algorithm. If $n\ge1$ and the last term is required to be at least $2$, the expansion is unique. The only other expansion replaces the last term $a_n$ by the two terms $a_n-1,\,1$.
 :::
 
@@ -91,7 +91,7 @@ For uniqueness, take $[a_0;a_1,\dots,a_n]$ with $n\ge1$ and $a_n\ge2$, and let $
 
 __Convergents.__ Cutting the expansion off after $a_k$ gives the __convergent__ $\frac{p_k}{q_k}=[a_0;a_1,\dots,a_k]$. The numerators and denominators follow one rule.
 
-:::theorem thm-conv | Convergents | convergents of a continued fraction
+:::theorem thm-conv | Convergents | ; convergents of a continued fraction
 Let $p_{-2}=0$, $p_{-1}=1$, $q_{-2}=1$, $q_{-1}=0$, and for $k\ge0$
 $$p_k=a_kp_{k-1}+p_{k-2},\qquad q_k=a_kq_{k-1}+q_{k-2}.$$
 1. For every real $t>0$, $[a_0;a_1,\dots,a_k,t]=\dfrac{tp_k+p_{k-1}}{tq_k+q_{k-1}}$.
@@ -112,7 +112,7 @@ In a table, each new entry is the term above it times the entry to its left, plu
 | $p_k$ | $0$ | $1$ | $1$ | $5$ | $26$ |
 | $q_k$ | $1$ | $0$ | $1$ | $4$ | $21$ |
 
-Part 3 for $k=2$ says $26\cdot4-5\cdot21=-1$. So the last two columns solve $26x-21y=\pm1$: this table is the extended Euclidean algorithm of N1.3.3, written so that no back-substitution is needed.
+Part 3 for $k=2$ says $26\cdot4-5\cdot21=-1$. So the last two columns solve $26x-21y=\pm1$: this table is the extended Euclidean algorithm (N1.3.3), written so that no back-substitution is needed.
 
 {{item:c-cf}}
 
@@ -141,7 +141,7 @@ The convergents are $\frac11,\frac32,\frac75,\frac{17}{12},\frac{41}{29},\dots$,
 
 {{fig:sqrt2}}
 
-:::theorem thm-alternate | Errors of the convergents | error of a convergent
+:::theorem thm-alternate | Errors of the convergents | ; error of a convergent
 Let $x$ be irrational with convergents $\frac{p_k}{q_k}$ and complete quotients $x_{k+1}$. Then
 $$x-\frac{p_k}{q_k}=\frac{(-1)^k}{q_k\left(x_{k+1}q_k+q_{k-1}\right)}.$$
 So the convergents are alternately below ($k$ even) and above ($k$ odd) $x$, and
@@ -180,17 +180,17 @@ Neither statement says that a convergent beats fractions with larger denominator
 {{item:p-err}}`
     },
     "N2.9.4": {
-      body: String.raw`N2.8.3 showed that one solution of
+      body: String.raw`Section N2.8.3 showed that one solution of
 $$x^2-Dy^2=1\qquad(D>0\text{ not a square})$$
 generates infinitely many. The norm $x^2-Dy^2$ of $x+y\sqrt D$ is multiplicative, so every power of a solution is a solution: from $3+2\sqrt2$ for $D=2$,
 $$\left(3+2\sqrt2\right)^2=17+12\sqrt2,\qquad 17^2-2\cdot12^2=1.$$
-What N2.8.3 left open is how to find the first solution. Continued fractions find it.
+What Section N2.8.3 left open is how to find the first solution. Continued fractions find it.
 
 __Solutions are convergents.__ Let $x,y>0$ with $x^2-Dy^2=1$. Then $x>y\sqrt D$, and
 $$\begin{aligned}0<\frac xy-\sqrt D&=\frac{x^2-Dy^2}{y\left(x+y\sqrt D\right)}=\frac1{y\left(x+y\sqrt D\right)}\\&<\frac1{2y^2\sqrt D}<\frac1{2y^2}.\end{aligned}$$
 So every solution gives a fraction $\frac xy$ just above $\sqrt D$, and by Legendre's theorem (N2.9.3) $\frac xy$ is a convergent of $\sqrt D$. The search for solutions is a search among convergents, and the following theorem says exactly where to look.
 
-:::theorem thm-pellcf | Pell's equation and continued fractions | Pell's equation, fundamental solution
+:::theorem thm-pellcf | Pell's equation and continued fractions | ; Pell's equation, fundamental solution
 Let $D>0$ not be a square, and let $\sqrt D=\left[a_0;\overline{a_1,\dots,a_r}\right]$ with period $r$ as short as possible. Then
 $$p_{r-1}^2-Dq_{r-1}^2=(-1)^r.$$
 - If $r$ is even, $\left(p_{r-1},q_{r-1}\right)$ is the smallest positive solution of $x^2-Dy^2=1$, and $x^2-Dy^2=-1$ has no solutions.
@@ -208,7 +208,7 @@ The smallest positive solution is the __fundamental solution__. For small $D$:
 | $6$ | $\left[2;\overline{2,4}\right]$ | $2$ | $(5,2)$ |
 | $7$ | $\left[2;\overline{1,1,1,4}\right]$ | $4$ | $(8,3)$ |
 
-What is proved and what is quoted should stay apart. The calculation above proves that solutions lie close to $\sqrt D$; Legendre's theorem, quoted, makes them convergents; and {{ref:thm-pellcf}}, quoted, says which convergent comes first and that its powers give everything. For $D=2$ completeness was proved by descent in N2.8.3, and when a problem needs only a few small solutions, a direct check of the small cases replaces the quoted part.
+What is proved and what is quoted should stay apart. The calculation above proves that solutions lie close to $\sqrt D$; Legendre's theorem, quoted, makes them convergents; and {{ref:thm-pellcf}}, quoted, says which convergent comes first and that its powers give everything. For $D=2$ completeness was proved by descent in Section N2.8.3, and when a problem needs only a few small solutions, a direct check of the small cases replaces the quoted part.
 
 {{item:c-pell12}}
 
@@ -229,7 +229,7 @@ What is proved and what is quoted should stay apart. The calculation above prove
 
 __Triangular squares.__ When is $\frac{n(n+1)}2=m^2$? Multiply by $8$ and complete the square:
 $$4n^2+4n=8m^2\iff(2n+1)^2-2(2m)^2=1.$$
-So $x=2n+1$, $y=2m$ solve $x^2-2y^2=1$. Reverse the step: every solution with $y>0$ has $x$ odd, since $x^2=1+2y^2$, and $y$ even, since $x^2\equiv1\pmod8$ forces $2y^2\equiv0\pmod8$. So every solution gives $n=\frac{x-1}2$, $m=\frac y2$, and by the completeness proved in N2.8.3 these are all:
+So $x=2n+1$, $y=2m$ solve $x^2-2y^2=1$. Reverse the step: every solution with $y>0$ has $x$ odd, since $x^2=1+2y^2$, and $y$ even, since $x^2\equiv1\pmod8$ forces $2y^2\equiv0\pmod8$. So every solution gives $n=\frac{x-1}2$, $m=\frac y2$, and by the completeness proved in Section N2.8.3 these are all:
 
 | $(x,y)$ | $(3,2)$ | $(17,12)$ | $(99,70)$ | $(577,408)$ | $(3363,2378)$ |
 | $n$ | $1$ | $8$ | $49$ | $288$ | $1681$ |
@@ -241,7 +241,7 @@ Each solution is the previous one times $3+2\sqrt2$: $x'=3x+4y$, $y'=2x+3y$. A s
 
 __Consecutive legs.__ When are $a$ and $a+1$ the legs of a right triangle with integer hypotenuse $b$? From $a^2+(a+1)^2=b^2$, multiply by $2$: $(2a+1)^2+1=2b^2$, so $x=2a+1$ solves the __negative Pell equation__
 $$x^2-2b^2=-1.$$
-Every solution has $x$ odd, so it gives $a=\frac{x-1}2$. All solutions are found as follows: if $x^2-2b^2=-1$ with $x,b>0$, then $(x+b\sqrt2)(1+\sqrt2)=(x+2b)+(x+b)\sqrt2$ has norm $(-1)(-1)=1$, so it is a power $\left(3+2\sqrt2\right)^j=\left(1+\sqrt2\right)^{2j}$ by N2.8.3. Hence $x+b\sqrt2=\left(1+\sqrt2\right)^{2j-1}$, an odd power: $(1,1)$, $(7,5)$, $(41,29)$, $(239,169)$, $(1393,985)$, giving $a=0,3,20,119,696$.
+Every solution has $x$ odd, so it gives $a=\frac{x-1}2$. All solutions are found as follows: if $x^2-2b^2=-1$ with $x,b>0$, then $(x+b\sqrt2)(1+\sqrt2)=(x+2b)+(x+b)\sqrt2$ has norm $(-1)(-1)=1$, so it is a power $\left(3+2\sqrt2\right)^j=\left(1+\sqrt2\right)^{2j}$ as we saw for Pell's equation (N2.8.3). Hence $x+b\sqrt2=\left(1+\sqrt2\right)^{2j-1}$, an odd power: $(1,1)$, $(7,5)$, $(41,29)$, $(239,169)$, $(1393,985)$, giving $a=0,3,20,119,696$.
 
 A negative Pell equation need not have solutions. $x^2-3y^2=-1$ has none, because $-1$ is not a square modulo $3$; for $D=34$ there is no such obstruction, and still none, because the period of $\sqrt{34}=\left[5;\overline{1,4,1,10}\right]$ is even ({{ref:thm-pellcf}}).
 
@@ -288,7 +288,7 @@ so this is an integer, and $\left(x+y\sqrt D\right)^n$ falls just short of it. F
 
 ### Where this goes next
 
-Compare two expansions of $1/7$. The Euclidean algorithm stops at once with the finite continued fraction $[0;7]$. Long division keeps going. Its successive nonzero remainders are $1,3,2,6,4,5,1$, starting with the numerator. Each step multiplies by $10$ and reduces modulo $7$, so the return time is the order of $10$ modulo $7$. N2.10 asks what happens when the denominator shares a factor with the base.
+Compare two expansions of $1/7$. The Euclidean algorithm stops at once with the finite continued fraction $[0;7]$. Long division keeps going. Its successive nonzero remainders are $1,3,2,6,4,5,1$, starting with the numerator. Each step multiplies by $10$ and reduces modulo $7$, so the return time is the order of $10$ modulo $7$. Chapter N2.10 asks what happens when the denominator shares a factor with the base.
 
 Number Theory III proves that powers of the fundamental solution give every solution of Pell's equation, solves $x^2-Dy^2=k$ for other values of $k$, and uses rational approximation as a tool for integer bounds (N3.7).
 
@@ -427,7 +427,7 @@ __All solutions.__ They are $x=4+27t$, $y=9+61t$ (N1.8), so the smallest positiv
     "ex-utah14s": {
       kind: "example", slug: "2014-utah-state-math-contest-senior-9",
       title: "The expansion of a square root",
-      solution: String.raw`Follow the steps of N2.9.3. Since $3<\sqrt{10}<4$, $a_0=3$. Then
+      solution: String.raw`Follow the steps of Section N2.9.3. Since $3<\sqrt{10}<4$, $a_0=3$. Then
 $$x_1=\frac1{\sqrt{10}-3}=\frac{\sqrt{10}+3}{10-9}=\sqrt{10}+3,$$
 so $a_1=6$, and $x_2=\frac1{\sqrt{10}+3-6}=\frac1{\sqrt{10}-3}=x_1$. From here it repeats: $\sqrt{10}=\left[3;\overline6\right]$, choice (B). Only (B) and (E) start with $a_1=6$, and (E) then continues with $4$, where the expansion repeats $6$.`
     },
@@ -487,7 +487,7 @@ with integer parts $1,1,1,4$; then $x_5=x_1$. So $\sqrt7=\left[2;\overline{1,1,1
 
 __The fundamental solution.__ The convergents are $\frac21,\frac31,\frac52,\frac83$. The period is even, so by {{ref:thm-pellcf}} the fundamental solution is $\left(p_3,q_3\right)=(8,3)$: $64-63=1$. A check of $y=1,2$ ($8$ and $29$, not squares) confirms that nothing smaller works.
 
-__The next one.__ By N2.8.3 and the completeness in {{ref:thm-pellcf}}, the next solution is the square:
+__The next one.__ All solutions are powers of the least one ({{ref:thm-pellcf}}), so the next solution is the square:
 $$\left(8+3\sqrt7\right)^2=64+63+48\sqrt7=127+48\sqrt7.$$
 Check: $127^2-7\cdot48^2=16129-16128=1$. The answer is $127$.
 
@@ -503,7 +503,7 @@ __The expansion.__ $\sqrt{13}=\left[3;\overline{1,1,1,1,6}\right]$ (the complete
 
 __The odd period.__ Here $r=5$, so by {{ref:thm-pellcf}} $\left(p_4,q_4\right)=(18,5)$ solves the negative equation: $324-325=-1$. Its square solves the positive one:
 $$\begin{aligned}\left(18+5\sqrt{13}\right)^2&=324+325+180\sqrt{13}\\&=649+180\sqrt{13}.\end{aligned}$$
-So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first period, but with the wrong sign. The same number appeared in N2.8.3, where the solution $649+180\sqrt{13}$ was given and only its powers were computed.`
+So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first period, but with the wrong sign. The same number appeared in Section N2.8.3, where the solution $649+180\sqrt{13}$ was given and only its powers were computed.`
     },
     "p-pell10": {
       kind: "practice",
@@ -533,7 +533,7 @@ So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first peri
     "ex-amc22": {
       kind: "example", slug: "2022-amc-12a-16",
       title: "The fourth triangular square",
-      solution: String.raw`__What signals the method.__ "Triangular and square" is $\frac{n(n+1)}2=m^2$, which N2.9.5 turned into $x^2-2y^2=1$ with $x=2n+1$, $y=2m$.
+      solution: String.raw`__What signals the method.__ "Triangular and square" is $\frac{n(n+1)}2=m^2$, which Section N2.9.5 turned into $x^2-2y^2=1$ with $x=2n+1$, $y=2m$.
 
 __The solutions.__ $t_1,t_8,t_{49}$ come from $(3,2)$, $(17,12)$, $(99,70)$. The next is $(99+70\sqrt2)(3+2\sqrt2)=577+408\sqrt2$, so $n=288$, $m=204$, and
 $$t_{288}=\frac{288\cdot289}2=41616=204^2.$$
@@ -544,7 +544,7 @@ Guessing a pattern from $1,8,49$ (for instance "multiply by about $6$") gives $n
     "ex-pumac10": {
       kind: "example", slug: "2010-pumac-division-a-number-theory-8",
       title: "Consecutive legs",
-      solution: String.raw`As in N2.9.5 and {{ref:fig:legs}}, $a^2+(a+1)^2=b^2$ becomes $(2a+1)^2-2b^2=-1$, and the solutions are the odd powers of $1+\sqrt2$:
+      solution: String.raw`As in Section N2.9.5 and {{ref:fig:legs}}, $a^2+(a+1)^2=b^2$ becomes $(2a+1)^2-2b^2=-1$, and the solutions are the odd powers of $1+\sqrt2$:
 $$\begin{gathered}1+\sqrt2,\quad 7+5\sqrt2,\\41+29\sqrt2,\quad 239+169\sqrt2,\dots\end{gathered}$$
 The first gives $a=0$, not positive. The next three give $a=3$, $20$, $119$: the triples $(3,4,5)$, $(20,21,29)$, $(119,120,169)$. The third is $a=119$. Check: $119^2+120^2=14161+14400=28561=169^2$.`
     },
@@ -562,7 +562,7 @@ Expanding $\left(\sqrt3+\sqrt2\right)^6$ by the binomial theorem gives $485+198\
     "p-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-38",
       answer: "49,288", prompt: "Enter all values, separated by commas.",
-      solution: String.raw`$1+\cdots+n=\frac{n(n+1)}2=m^2$ means $(2n+1)^2-2(2m)^2=1$ (N2.9.5). The solutions $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$ give $n=1,8,49,288$, and by N2.8.3 there are no others in between. The next two are $49$ and $288$.`
+      solution: String.raw`$1+\cdots+n=\frac{n(n+1)}2=m^2$ means $(2n+1)^2-2(2m)^2=1$ (N2.9.5). The solutions $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$ give $n=1,8,49,288$, and since every solution is in this list (N2.8.3), there are no others in between. The next two are $49$ and $288$.`
     },
     "p-near": {
       kind: "practice",
@@ -587,7 +587,7 @@ Each $n$ is about $5.83$ times the last. Eight values are at most $10^6$.`
     "r-utah14": {
       kind: "practice", slug: "2014-utah-state-math-contest-senior-7",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $x=2$ the relation is $\sqrt2=1+\frac1{1+\sqrt2}$. Substituting it into itself, $1+\sqrt2=2+\frac1{1+\sqrt2}$, so every term after the first is $2$: $\sqrt2=[1;2,2,2,\dots]$, choice (A), as in N2.9.3.`
+      solution: String.raw`For $x=2$ the relation is $\sqrt2=1+\frac1{1+\sqrt2}$. Substituting it into itself, $1+\sqrt2=2+\frac1{1+\sqrt2}$, so every term after the first is $2$: $\sqrt2=[1;2,2,2,\dots]$, choice (A), as in Section N2.9.3.`
     },
     "r-amc21": {
       kind: "practice", slug: "2021-spring-amc-12b-3",
@@ -602,7 +602,7 @@ Each $n$ is about $5.83$ times the last. Eight values are at most $10^6$.`
     "r-mbmt16": {
       kind: "practice", slug: "2016-mbmt-lower-number-theory-7",
       answer: "0", prompt: "Enter the number.",
-      solution: String.raw`If $b$ is odd, $b^2\equiv1\pmod8$, so $a^2=1+2b^2\equiv3\pmod8$, but squares are $0$, $1$ or $4$ modulo $8$. There are $0$ pairs. This is the parity step of N2.9.5: in $x^2-2y^2=1$, $y$ is always even.`
+      solution: String.raw`If $b$ is odd, $b^2\equiv1\pmod8$, so $a^2=1+2b^2\equiv3\pmod8$, but squares are $0$, $1$ or $4$ modulo $8$. There are $0$ pairs. This is the parity step of Section N2.9.5: in $x^2-2y^2=1$, $y$ is always even.`
     },
     "r-umd10": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-17",
@@ -655,7 +655,7 @@ __The product.__ The possible values are $\frac12,\frac23,\dots,\frac{2014}{2015
 
 __Modulo $10$.__ $s_{n+1}\equiv5s_{n-1}\pmod{10}$, and $s_1=30\equiv0$, $s_2=890\equiv0$, so $s_n\equiv0\pmod{10}$ for every $n\ge1$.
 
-__The answer.__ $u^{19}+u^{82}=s_{19}+s_{82}-\left(v^{19}+v^{82}\right)$, and $0<v^{19}+v^{82}<1$. So the number is just below the multiple of $10$ $s_{19}+s_{82}$, and its integer part ends in $9$: choice (D). This is the near-integer idea of N2.9.5 with $uv=5$ instead of $1$; it still works because $v<1$.`
+__The answer.__ $u^{19}+u^{82}=s_{19}+s_{82}-\left(v^{19}+v^{82}\right)$, and $0<v^{19}+v^{82}<1$. So the number is just below the multiple of $10$ $s_{19}+s_{82}$, and its integer part ends in $9$: choice (D). This is the near-integer idea of Section N2.9.5 with $uv=5$ instead of $1$; it still works because $v<1$.`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-b-number-theory-7",
@@ -664,7 +664,7 @@ __The answer.__ $u^{19}+u^{82}=s_{19}+s_{82}-\left(v^{19}+v^{82}\right)$, and $0
       solution: String.raw`__The equation.__ With $T_j=\frac{j(j+1)}2$ and $1^3+\cdots+j^3=T_j^2$, the condition is $T_n^2-T_k^2=3T_k^2$, so $T_n=2T_k$, that is, $n(n+1)=2k(k+1)$. Multiply by $4$ and add $1$ and $2$:
 $$(2n+1)^2-2(2k+1)^2=-1.$$
 
-__The solutions.__ By N2.9.5 the positive solutions $(X,Y)$ of $X^2-2Y^2=-1$ are the odd powers of $1+\sqrt2$, and both coordinates are always odd, so each gives integers $n=\frac{X-1}2$, $k=\frac{Y-1}2$:
+__The solutions.__ The positive solutions $(X,Y)$ of $X^2-2Y^2=-1$ are the odd powers of $1+\sqrt2$, and both coordinates are always odd, so each gives integers $n=\frac{X-1}2$, $k=\frac{Y-1}2$:
 $$\begin{gathered}(X,Y)=(7,5),\ (41,29),\ (239,169),\\(1393,985),\ (8119,5741),\ \dots\end{gathered}$$
 give $k=2,14,84,492,2870,\dots$ with $n=3,20,119,696,\dots>k$. (The solution $(1,1)$ gives $k=0$.)
 

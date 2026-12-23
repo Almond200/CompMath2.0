@@ -108,7 +108,7 @@ __Proof.__ Write $r=\frac mn$ with $m>n\ge1$. The AM–GM inequality for the $m$
 $$\frac{n\,t^r+(m-n)}m\ge\left(t^{rn}\right)^{1/m}=t.$$
 Multiplying by $\frac mn=r$ gives $t^r+r-1\ge rt$, which is the claim. Equality in AM–GM needs all $m$ numbers equal, so $t^r=1$ and $t=1$. $\square$
 
-:::theorem means | Power means | power-mean inequality
+:::theorem means | Power means | the power-mean inequality
 If $0<p<q$ with $\frac qp$ rational, then $M_p\le M_q$, with equality exactly when all the $x_i$ are equal.
 :::
 
@@ -131,7 +131,7 @@ The rearrangement inequality (A2.12.4) compares two orders of one list. Here is 
 $$(5-4)w_1+(2-3)w_2+(2-2)w_3=w_1-w_2\ge0.$$
 The first list moved one unit from the second place to the first, where the weight is at least as large. To see this in general, keep a running balance.
 
-:::theorem parts | Summation by parts | Abel summation
+:::theorem parts | Summation by parts | = Abel summation
 For numbers $w_i$, $a_i$, $b_i$ ($1\le i\le n$), let $D_0=0$ and $D_j=\sum_{i=1}^j(a_i-b_i)$. Then
 $$\begin{aligned}\sum_{i=1}^nw_i(a_i-b_i)&=w_nD_n\\&\quad+\sum_{i=1}^{n-1}(w_i-w_{i+1})D_i.\end{aligned}$$
 Consequently, if $w_1\ge w_2\ge\dots\ge w_n$, the totals are equal ($D_n=0$) and every running balance $D_1,\dots,D_{n-1}$ is at least $0$, then $\sum w_ia_i\ge\sum w_ib_i$. Equality holds exactly when $D_i=0$ at every $i$ with $w_i>w_{i+1}$.
@@ -170,7 +170,7 @@ where $r$ is their product (A3.2.1). Changing $r$ moves the graph of this cubic 
 $$\begin{gathered}X^3-sX^2+PX-r=z^3+pz+q,\\ p=P-\frac{s^2}3,\qquad q=\frac{sP}3-\frac{2s^3}{27}-r.\end{gathered}$$
 So $p$ does not depend on $r$, and $q$ falls by exactly as much as $r$ rises.
 
-:::theorem disc | The discriminant of a cubic | discriminant
+:::theorem disc | The discriminant of a cubic | ; discriminant
 Let $z^3+pz+q$ have real coefficients and roots $z_1$, $z_2$, $z_3$. Then
 $$\begin{aligned}\Delta&=\left[(z_1-z_2)(z_2-z_3)(z_3-z_1)\right]^2\\&=-4p^3-27q^2,\end{aligned}$$
 and all three roots are real exactly when $\Delta\ge0$.
@@ -188,7 +188,7 @@ At either end $\Delta=0$, so two roots are equal. If $p>0$ there are no real tri
 
 {{fig:band}}
 
-:::theorem prodrange | The range of the product | product interval
+:::theorem prodrange | The range of the product | ; product interval
 Let $s\ge0$ and $P\ge0$ with $s^2\ge3P$. The products of the nonnegative triples with sum $s$ and sum of products $P$ are exactly the numbers $r\ge0$ in the interval $\left[m-2h^3,\;m+2h^3\right]$. At an end of this interval two of the numbers are equal; at $r=0$ one of them is $0$.
 :::
 
@@ -236,7 +236,7 @@ Two whole numbers add to $8$. The pair $2,6$ has squares adding to $40$; moving 
 
 Let $f$ be a function on the integers and put $d_j=f(j+1)-f(j)$, the cost of raising an entry from $j$ to $j+1$. Say that $f$ has __increasing differences__ if $d_0<d_1<d_2<\cdots$. For $f(j)=j^2$, $d_j=2j+1$.
 
-:::theorem balance | Balancing integer entries | discrete smoothing
+:::theorem balance | Balancing integer entries | ; discrete smoothing
 Let $f$ have increasing differences. Among all lists of $m$ nonnegative integers with a fixed total $N$, the sum $f(n_1)+\dots+f(n_m)$ is least exactly for the lists whose entries differ pairwise by at most $1$. Writing $N=mk+e$ with $0\le e<m$, these are the lists with $e$ entries equal to $k+1$ and the rest equal to $k$.
 :::
 

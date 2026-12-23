@@ -350,7 +350,7 @@ We have explained it for a figure like this one. A proof for every polygon comes
 
 From $(0,0)$ to $(6,4)$ we go $6$ to the right and $4$ up. The step can be divided by $2$ and still has whole numbers, $(3,2)$, but not by more. So the segment in {{ref:fig:steps}} has two equal steps and three lattice points.
 
-:::theorem thm-gcd | Lattice points on a segment | lattice segment count
+:::theorem thm-gcd | Lattice points on a segment | ; lattice segment count
 Let a segment join two lattice points, and let the differences of the coordinates be $a$ and $b$ (without sign). Then it consists of $\gcd(a,b)$ steps from one lattice point to the next. So it contains $\gcd(a,b)+1$ lattice points, both ends included.
 :::
 
@@ -400,7 +400,7 @@ $$K=I+\frac B2-1.$$
     "G1.8.7": {
       body: String.raw`Fold a sheet of paper so that the point $A$ lands on the point $P$. The part that moves is reflected in the __crease__. So the crease lies on the perpendicular bisector of $AP$.
 
-:::theorem thm-fold | Folding | folding facts
+:::theorem thm-fold | Folding | ; folding facts
 A sheet is folded so that $A$ lands on $P$.
 
 - Every point $X$ of the crease satisfies $XA=XP$, and the crease is perpendicular to $AP$ at its midpoint.
@@ -1429,7 +1429,7 @@ From $A$ to $O$ the step is $(-2,-2)$, so from $A'$ it is $(-3,-3)$, and $O'=(5-
 
 Let $BD=x$ and let $h$ be the height of $A'$ over $BD$, with foot $H$. The half-turn around the center of the rectangle and the reflection show that $H$ is as far from $B$ as the foot of $C$ is from $D$. The two feet are $\frac x3$ apart, so $BH=\frac x3$ and $HD=\frac{2x}3$.
 
-The angle $BA'D$ is right, so by the altitude theorem of G1.4.3
+The angle $BA'D$ is right, so by the altitude theorem (G1.4.3)
 $$h^2=\frac x3\cdot\frac{2x}3,\qquad h=\frac{\sqrt2}3x.$$
 The rectangle has twice the area of triangle $ABD$, so its area is $xh=\frac{\sqrt2}3x^2=27\sqrt2$. Hence $x^2=81$ and $BD=9$.`
     },

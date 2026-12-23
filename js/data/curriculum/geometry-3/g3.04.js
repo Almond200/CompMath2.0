@@ -42,7 +42,7 @@ where $t$ is a fixed vector: a rotation and a dilation about the origin, then a 
 $$kR_\theta=\begin{pmatrix}p&-q\\ q&p\end{pmatrix},\qquad p=k\cos\theta,\ q=k\sin\theta,$$
 so a direct similarity is known once we know $p$, $q$ and $t$.
 
-:::theorem direct | The map of one ordered segment onto another | direct similarity
+:::theorem direct | The map of one ordered segment onto another | ; direct similarity
 Let $AB$ and $CD$ be nonzero ordered segments with scale $k$ and turn $\theta$. Exactly one direct similarity takes $A$ to $C$ and $B$ to $D$, namely
 $$f(X)=C+kR_\theta(X-A).$$
 :::
@@ -90,7 +90,7 @@ and the turn from ray $SA$ to ray $SC$ is $\theta$, as is the turn from ray $SB$
 
 The angle conditions give the most convenient pair. Suppose lines $AB$ and $CD$ meet at a single point $X$. The map turns line $AB$ to line $CD$, so the directed angle $\angle(XA,XC)$ equals $\theta$ modulo $180^\circ$. The same is true of $\angle(SA,SC)$. By the concyclicity test for directed angles (G3.1.1), $S$ lies on the circle through $A$, $C$ and $X$. In the same way it lies on the circle through $B$, $D$ and $X$.
 
-:::theorem center | Locating a spiral center | spiral center
+:::theorem center | Locating a spiral center | ; spiral center
 Let $f$ be a direct similarity taking $A$ to $C$ and $B$ to $D$ that is not a translation, and let lines $AB$ and $CD$ meet at a single point $X$. Then the center of $f$ lies on the circle through $A$, $C$, $X$ and on the circle through $B$, $D$, $X$. It is the second common point of these circles, or $X$ itself if the circles are tangent at $X$.
 :::
 
@@ -129,7 +129,7 @@ The matrix $I-M$ has entries $1-p$, $q$, $-q$, $1-p$ with $p=k\cos\theta$ and $q
 $$\begin{aligned}\det(I-M)&=(1-k\cos\theta)^2+(k\sin\theta)^2\\&=1-2k\cos\theta+k^2.\end{aligned}$$
 A sum of two squares is zero only when both squares are, here when $k\cos\theta=1$ and $k\sin\theta=0$. That forces $k=1$ and $\theta=0$.
 
-:::theorem fixed | Fixed points of a direct similarity | fixed point of a similarity
+:::theorem fixed | Fixed points of a direct similarity | ; fixed point of a similarity
 The direct similarity $X\mapsto kR_\theta X+t$ has exactly one fixed point unless $k=1$ and $\theta\equiv0$. In that case it is the translation by $t$: it fixes no point when $t\ne0$ and every point when $t=0$.
 :::
 
@@ -145,7 +145,7 @@ Now the opening map is easy. The copy sends $A=(0,0)$ to $E=(8,2)$ with scale $\
 
 A spiral similarity about $S$ comes with a partner. If $S$ takes $A$ to $C$ and $B$ to $D$, look at the triangles $SAB$ and $SCD$.
 
-:::theorem second | The second spiral similarity | second spiral similarity
+:::theorem second | The second spiral similarity | ; second spiral similarity
 Let a spiral similarity about $S$ take $A$ to $C$ and $B$ to $D$, where $S$ is none of the four points. Then the spiral similarity about $S$ taking $A$ to $B$ also takes $C$ to $D$. Its scale is $SB/SA$ and its turn is the turn from ray $SA$ to ray $SB$.
 :::
 
@@ -179,7 +179,7 @@ Write the first map as $X\mapsto kR_\alpha X+t_1$ and the second as $X\mapsto mR
 $$\begin{aligned}X&\mapsto mR_\beta\big(kR_\alpha X+t_1\big)+t_2\\&=kmR_{\alpha+\beta}X+\big(mR_\beta t_1+t_2\big),\end{aligned}$$
 because the product of two rotation matrices about the origin is the rotation by the sum of the angles (A2.21.4).
 
-:::theorem compose | Composing similarities about different centers | composition of similarities
+:::theorem compose | Composing similarities about different centers | ; composition of similarities
 The composition of two direct similarities with scales $k,m$ and turns $\alpha,\beta$ is a direct similarity with scale $km$ and turn $\alpha+\beta$. It is a spiral similarity about one center unless $km=1$ and $\alpha+\beta\equiv0$, in which case it is a translation.
 :::
 
@@ -212,7 +212,7 @@ A rotation about a vertex of an equilateral triangle or a square is the commones
 
 Given ordered segments $AB$ and $CD$, the direct map $f$ of {{ref:direct}} is one similarity taking $A\to C$ and $B\to D$. Reflecting in line $AB$ first fixes $A$ and $B$, so $f\circ\sigma_{AB}$ is a second one, where $\sigma_{AB}$ is the reflection in line $AB$.
 
-:::theorem indirect | The two similarities on a pair of segments | indirect similarity
+:::theorem indirect | The two similarities on a pair of segments | ; indirect similarity
 Let $AB$ and $CD$ be nonzero ordered segments and $f$ the direct similarity taking $A$ to $C$ and $B$ to $D$. The similarities taking $A$ to $C$ and $B$ to $D$ are exactly $f$ and $f\circ\sigma_{AB}$. The image of a point off line $AB$ tells them apart: $f$ keeps it on the same side of the image line as the original is of $AB$, and $f\circ\sigma_{AB}$ puts it on the other side.
 :::
 
@@ -251,7 +251,7 @@ The square of an indirect similarity is direct, with the scale squared. A glide 
 
 - __Two similar triangles with a common vertex.__ If $SAC\sim SBD$ with the same orientation, the spiral similarity about $S$ takes $A,B$ to $C,D$, and {{ref:second}} supplies the partner pair $SAB\sim SCD$.
 - __Two segments meeting at a point with equal or proportional lengths.__ Equal chords of a circle, the sides of two squares or two equilateral triangles at a common vertex: the rotation about the center or the common vertex carries one onto the other.
-- __Two circles through a common point.__ If circles meet at $X$ and $S$, a line through $X$ cuts them at $A$ and $C$, and another line through $X$ cuts them at $B$ and $D$, then $S$ is the center of the map taking $A,B$ to $C,D$. This is {{ref:center}} read backwards, and it is the Miquel point of G3.3.6 in disguise.
+- __Two circles through a common point.__ If circles meet at $X$ and $S$, a line through $X$ cuts them at $A$ and $C$, and another line through $X$ cuts them at $B$ and $D$, then $S$ is the center of the map taking $A,B$ to $C,D$. This is {{ref:center}} read backwards, and it is the Miquel point of Section G3.3.6 in disguise.
 - __Two circles that touch, or two circles and their common tangents.__ The relevant maps are the homotheties about the centers of similarity (G3.3.8).
 
 Once a correspondence is chosen, check it against the statement. A map that fits two pairs of points by length can still be the mirror image of the right one, so test a third point, or a side or angle condition, before relying on it.

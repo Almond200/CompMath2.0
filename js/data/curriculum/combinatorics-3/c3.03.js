@@ -159,9 +159,9 @@ A sign makes terms cancel; to count only some of the objects, combine the unsign
     "C3.3.4": {
       body: String.raw`### The cycle lemma
 
-C2.7.6 counted lattice paths that stay above a line by reflecting the part before the first bad step. A second argument counts the cyclic shifts of a sequence that keep every partial sum positive, and it works for steps that are not all $\pm1$.
+Section C2.7.6 counted lattice paths that stay above a line by reflecting the part before the first bad step. A second argument counts the cyclic shifts of a sequence that keep every partial sum positive, and it works for steps that are not all $\pm1$.
 
-:::theorem cycle | The cycle lemma
+:::theorem cycle | The cycle lemma | the cycle lemma
 Let $x_1,\dots,x_n$ be integers, each at most $1$, with $x_1+\cdots+x_n=k\ge1$. For $0\le i<n$, the cyclic shift starting after position $i$ is $(x_{i+1},\dots,x_n,x_1,\dots,x_i)$. Exactly $k$ of these $n$ shifts have all $n$ partial sums positive.
 :::
 
@@ -204,7 +204,7 @@ The strict and weak conditions differ by one step in front, and confusing them i
 
 ### Reflection and the lowest point
 
-The reflection principle of C2.7.2 counts the walks that reach a level. Combined with a tail sum, it gives the distribution of the lowest point.
+The reflection principle (C2.7.2) counts the walks that reach a level. Combined with a tail sum, it gives the distribution of the lowest point.
 
 {{item:e-hmmt23}}
 
@@ -569,13 +569,13 @@ __Which ones.__ The partial sums are $S_0,\dots,S_7=0,1,-1,0,1,2,1,2$, and conti
       title: "Steps of one up and two down",
       answer: "12",
       problem: String.raw`How many sequences of seven steps $+1$ and three steps $-2$ have every partial sum positive?`,
-      solution: String.raw`Every step is at most $1$, and the total is $7-6=1$. There are $N=\binom{10}3=120$ arrangements of length $n=10$, so by {{ref:ballot}}, part 3, the count is $\frac1{10}\cdot120=\boxed{12}$. The reflection of C2.7.2 does not apply here: a step $-2$ can jump over the level where the reflection would be made.`
+      solution: String.raw`Every step is at most $1$, and the total is $7-6=1$. There are $N=\binom{10}3=120$ arrangements of length $n=10$, so by {{ref:ballot}}, part 3, the count is $\frac1{10}\cdot120=\boxed{12}$. The reflection of Section C2.7.2 does not apply here: a step $-2$ can jump over the level where the reflection would be made.`
     },
     "c-mult": {
       kind: "checkpoint",
       answer: "1",
       q: String.raw`The sequence $(1,1,-1,1,1,-1)$ has total $2$, so it has exactly two good starting positions. How many different words are its good cyclic shifts?`,
-      solution: String.raw`The shifts starting at the first and the fourth term are good, and both are the word $(1,1,-1,1,1,-1)$ itself, because the sequence repeats with period $3$. So there is $\boxed1$ word. The cycle lemma counts starting positions; distinct rotated words are counted differently, as C3.7 will show.`
+      solution: String.raw`The shifts starting at the first and the fourth term are good, and both are the word $(1,1,-1,1,1,-1)$ itself, because the sequence repeats with period $3$. So there is $\boxed1$ word. The cycle lemma counts starting positions; distinct rotated words are counted differently, as Chapter C3.7 will show.`
     },
     "e-hmmt23": {
       kind: "example",

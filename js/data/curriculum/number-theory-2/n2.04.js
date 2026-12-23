@@ -20,7 +20,7 @@ Chapter N2.2 showed that the number of units modulo $m$ is an exponent that send
   },
   sections: {
     "N2.4.1": {
-      body: String.raw`:::definition def-phi | Euler's totient function | totient
+      body: String.raw`:::definition def-phi | Euler's totient function | ; totient
 For a positive integer $n$, $\varphi(n)$ is the number of integers $k$ with $1\le k\le n$ and $\gcd(k,n)=1$. So $\varphi(1)=1$, and for $n\ge2$, $\varphi(n)$ is the number of units modulo $n$.
 :::
 
@@ -28,7 +28,7 @@ For a prime, every $k$ from $1$ to $p-1$ counts, so $\varphi(p)=p-1$. For a prim
 
 {{refresh:C2.2.3|Count the numbers from $1$ to $30$ divisible by $2$, $3$ or $5$. After subtracting the pairwise overlaps, how many times have you counted $30$?|Three counts and three subtractions leave zero copies of $30$. Add it back once. The union has $15+10+6-5-3-2+1=22$ members, leaving $8$ numbers coprime to $30$.}}
 
-:::theorem thm-phiformula | The totient formula | totient formula
+:::theorem thm-phiformula | The totient formula | the totient formula
 If the distinct primes dividing $n$ are $p_1,\dots,p_r$, then
 $$\varphi(n)=n\left(1-\frac1{p_1}\right)\left(1-\frac1{p_2}\right)\cdots\left(1-\frac1{p_r}\right).$$
 In particular $\varphi\left(p^e\right)=p^{e-1}(p-1)$.
@@ -71,13 +71,13 @@ If $n=p_1^{e_1}\cdots p_r^{e_r}$, then $n$ has $\tau(n)=(e_1+1)\cdots(e_r+1)$ di
 
 All three formulas, for $\varphi$, $\tau$ and $\sigma$, are products of one factor per prime. That shape has a name.
 
-:::definition def-multfn | Multiplicative function | multiplicative
+:::definition def-multfn | Multiplicative function | ; multiplicative
 A function $f$ on the positive integers with $f(1)=1$ is __multiplicative__ if $f(mn)=f(m)f(n)$ whenever $\gcd(m,n)=1$. It is __completely multiplicative__ if this holds for all $m,n$.
 :::
 
 A multiplicative function is fixed by its values on prime powers: $f\left(p_1^{e_1}\cdots p_r^{e_r}\right)=f\left(p_1^{e_1}\right)\cdots f\left(p_r^{e_r}\right)$.
 
-:::theorem thm-multfn | φ, τ and σ are multiplicative | multiplicativity of φ, τ and σ
+:::theorem thm-multfn | φ, τ and σ are multiplicative | ; multiplicativity of φ, τ and σ
 The functions $\varphi$, $\tau$ and $\sigma$ are multiplicative. None of them is completely multiplicative.
 :::
 
@@ -118,7 +118,7 @@ With $f(d)=1$ this gives $\tau$, and with $f(d)=d$ it gives $\sigma$. Problems a
 {{item:p-pumac22}}`
     },
     "N2.4.3": {
-      body: String.raw`Euler's theorem was proved in N2.2.5 by multiplying the units by $a$, which permutes them.
+      body: String.raw`Euler's theorem was proved in Section N2.2.5 by multiplying the units by $a$, which permutes them.
 
 :::recall | Euler's theorem (N2.2.5)
 If $m\ge2$ and $\gcd(a,m)=1$, then $a^{\varphi(m)}\equiv1\pmod m$, and so $\operatorname{ord}_m(a)\mid\varphi(m)$.
@@ -130,7 +130,7 @@ With {{ref:thm-phiformula}} the exponent is now available for every modulus: $a^
 
 The CRT splits Euler's theorem as it split $\varphi$. A unit modulo $mn$ is a unit modulo each prime power part, and there each prime power part has its own Euler exponent.
 
-:::theorem thm-lcmexp | A common exponent from the prime power parts | lcm exponent
+:::theorem thm-lcmexp | A common exponent from the prime power parts | ; lcm exponent
 Let $n=q_1\cdots q_r$ with the $q_i$ powers of distinct primes, and let $L=\operatorname{lcm}\big(\varphi(q_1),\dots,\varphi(q_r)\big)$. Then $a^L\equiv1\pmod n$ for every $a$ coprime to $n$, and every order modulo $n$ divides $L$.
 :::
 
@@ -146,7 +146,7 @@ $L$ divides $\varphi(n)=\varphi(q_1)\cdots\varphi(q_r)$ and is usually much smal
 
 Modulo a prime, a primitive root settles exactly how the units are spread over the possible orders.
 
-:::theorem thm-ordcount | Units of each order modulo a prime | number of residues of each order
+:::theorem thm-ordcount | Units of each order modulo a prime
 Let $p$ be prime and $d\mid p-1$. Exactly $\varphi(d)$ residues modulo $p$ have order $d$. In particular there are $\varphi(p-1)$ primitive roots.
 :::
 
@@ -175,7 +175,7 @@ Modulo $13$: one residue of order $1$, one of order $2$, and $2,2,2,4$ of orders
 
 {{fig:gcdsplit}}
 
-:::theorem thm-gauss | The divisor sum of φ | sum of φ over divisors
+:::theorem thm-gauss | The divisor sum of φ | ; sum of φ over divisors
 For every positive integer $n$, $\displaystyle\sum_{d\mid n}\varphi(d)=n$.
 :::
 
@@ -189,7 +189,7 @@ The sorting by gcd is the useful part. Any sum over $k=1,\dots,n$ that depends o
 
 The units modulo $n$ come in pairs $k$ and $n-k$, since $\gcd(n-k,n)=\gcd(k,n)$.
 
-:::theorem thm-unitsum | Sum of the numbers coprime to n | sum of the units
+:::theorem thm-unitsum | Sum of the numbers coprime to n | ; sum of the units
 For $n\ge2$, the integers $k$ with $1\le k\le n$ and $\gcd(k,n)=1$ add up to $\dfrac{n\,\varphi(n)}2$. For $n\ge3$, $\varphi(n)$ is even.
 :::
 
@@ -253,7 +253,7 @@ $\varphi(n)=n\prod_{p\mid n}\left(1-\frac1p\right)$, by inclusion and exclusion 
 
 ### Where this goes next
 
-Chapter N2.5 follows single prime exponents, $v_p$, through factorials and expressions such as $a^n-b^n$; N2.10 uses the order of $10$ modulo $n$, which divides the exponent of {{ref:thm-lcmexp}}, for decimal periods.
+Chapter N2.5 follows single prime exponents, $v_p$, through factorials and expressions such as $a^n-b^n$; Chapter N2.10 uses the order of $10$ modulo $n$, which divides the exponent of {{ref:thm-lcmexp}}, for decimal periods.
 
 ### Reference cards
 
@@ -290,7 +290,7 @@ Directly: up to $2021$ there are $47$ multiples of $43$ and $43$ multiples of $4
 
 $2015=5\cdot13\cdot31$, so $\varphi(2015)=4\cdot12\cdot30=1440$ numbers from $1$ to $2014$ are coprime to $2015$. The map $k\mapsto2015-k$ pairs each one at most $1007$ with one at least $1008$, and both are coprime or neither. So exactly half lie in $1\le k\le1007$: the answer is $720$.
 
-The symmetry $k\leftrightarrow n-k$ will return in N2.4.4 as the sum of the units.`
+The symmetry $k\leftrightarrow n-k$ will return in Section N2.4.4 as the sum of the units.`
     },
     "p-mbmt24": {
       kind: "practice", slug: "2024-mbmt-lower-number-theory-4",

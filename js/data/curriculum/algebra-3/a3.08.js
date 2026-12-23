@@ -42,7 +42,7 @@ An identity between polynomials holds for every number, not only for numbers in 
 
 {{item:c-lead}}
 
-:::theorem compose | Composition | composition of Chebyshev polynomials
+:::theorem compose | Composition | ; composition of Chebyshev polynomials
 For all $m,n\ge0$, $T_m\bigl(T_n(u)\bigr)=T_{mn}(u)$.
 :::
 
@@ -123,7 +123,7 @@ The map $\theta\mapsto2\theta$ is $T_2$ in disguise: $\cos2\theta=T_2(\cos\theta
 
 Number Theory II found every rational point of the unit circle by drawing lines through $(-1,0)$ (Section N2.7.4). The slope of that line is a half-angle tangent.
 
-:::theorem half | The half-angle tangent | half-angle tangent substitution
+:::theorem half | The half-angle tangent | ; half-angle tangent substitution
 Let $\theta$ not be an odd multiple of $\pi$, and let $t=\tan\frac\theta2$. Then
 $$\begin{gathered}\cos\theta=\frac{1-t^2}{1+t^2},\qquad\sin\theta=\frac{2t}{1+t^2},\\\tan\theta=\frac{2t}{1-t^2}\ (t\ne\pm1).\end{gathered}$$
 The line through $(-1,0)$ and $(\cos\theta,\sin\theta)$ has slope $t$. Every real $t$ arises from exactly one point of the circle other than $(-1,0)$, and $(-1,0)$ itself, $\theta=\pi$, has no $t$.
@@ -174,7 +174,7 @@ The same care applies to any substitution. Writing $p=\sin\theta+\cos\theta$ tur
 
 Equally spaced angles $\theta,\theta+\frac{2\pi}n,\ldots,\theta+\frac{2\pi(n-1)}n$ all have $n$ times the angle equal to $n\theta$ up to multiples of $2\pi$. So their cosines are roots of the single equation $T_n(u)=\cos n\theta$, and a product over them is the value of a polynomial.
 
-:::theorem samples | Cosines of equally spaced angles | product over equally spaced cosines
+:::theorem samples | Cosines of equally spaced angles | ; product over equally spaced cosines
 For every $n\ge1$, every $\theta$ and every $u$,
 $$\prod_{k=0}^{n-1}\left(u-\cos\Bigl(\theta+\frac{2\pi k}n\Bigr)\right)=\frac{T_n(u)-\cos n\theta}{2^{n-1}}.$$
 :::

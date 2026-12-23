@@ -21,7 +21,7 @@ The terms were one less than powers of $2$, and seeing that turned a hundred ste
   },
   sections: {
     "A2.10.1": {
-      body: String.raw`:::definition def-recurrence | Recurrence | recurrence relation
+      body: String.raw`:::definition def-recurrence | Recurrence | ; recurrence relation
 A __recurrence__ (or recurrence relation) for a sequence $a_1,a_2,a_3,\dots$ is a rule that gives each term from earlier ones. It has __order__ $k$ if each term is given from the $k$ terms just before it, as in $a_{n+1}=2a_n+1$ (order $1$) or $a_{n+2}=a_{n+1}+a_n$ (order $2$). A __closed form__ is a formula for $a_n$ in terms of $n$ alone.
 :::
 
@@ -97,7 +97,7 @@ The odd-numbered terms form a second sequence of the same kind, with the two rul
 
 {{item:c-normal}}
 
-:::theorem thm-normal | Dividing by the product of the coefficients | normalization
+:::theorem thm-normal | Dividing by the product of the coefficients | ; normalization
 Let $a_{n+1}=p_na_n+q_n$ for $n\ge0$, with every $p_n\ne0$. Put $P_0=1$ and $P_n=p_0p_1\cdots p_{n-1}$. Then $b_n=\dfrac{a_n}{P_n}$ satisfies $b_{n+1}=b_n+\dfrac{q_n}{P_{n+1}}$, so
 $$a_n=P_n\left(a_0+\sum_{k=0}^{n-1}\frac{q_k}{P_{k+1}}\right).$$
 :::
@@ -171,7 +171,7 @@ A problem may give only one initial term and a condition on the whole sequence, 
 
 ### Systems and closed forms read backward
 
-Two sequences defined together, such as $a_{n+1}=-b_n$ and $b_{n+1}=2a_n-3b_n$, become one recurrence of order two when one sequence is eliminated: here $b_{n+2}=2a_{n+1}-3b_{n+1}=-2b_n-3b_{n+1}$. In the other direction, a closed form $Ar_1^{\,n}+Br_2^{\,n}$ tells us the recurrence: the one whose characteristic roots are $r_1$ and $r_2$. The characteristic roots can be complex. The theorem still holds then, with the complex numbers of A2.20, and the sequence may be periodic, as in A2.5.6.
+Two sequences defined together, such as $a_{n+1}=-b_n$ and $b_{n+1}=2a_n-3b_n$, become one recurrence of order two when one sequence is eliminated: here $b_{n+2}=2a_{n+1}-3b_{n+1}=-2b_n-3b_{n+1}$. In the other direction, a closed form $Ar_1^{\,n}+Br_2^{\,n}$ tells us the recurrence: the one whose characteristic roots are $r_1$ and $r_2$. The characteristic roots can be complex. The theorem still holds then, with the complex numbers of Chapter A2.20, and the sequence may be periodic, as in Section A2.5.6.
 
 ### Practice
 
@@ -246,7 +246,7 @@ In each model, the recurrence came from a statement about one step: the largest 
     "A2.10.7": {
       body: String.raw`__Optional.__ A second-pass section. Section A2.10.8 uses its results, so read the two together.
 
-Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
+Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts Chapter A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
 
 {{item:c-conv}}
 
@@ -329,7 +329,7 @@ A recurrence and its initial terms determine a sequence, and a closed form is pr
 
 ### Where this goes next
 
-Chapter C2.5 sets up recurrences from counting problems. A2.11 turns to inequalities. A3.6 returns to recurrences of higher order, generating functions and nonlinear dynamics, and A2.21 views a linear recurrence of order two as a power of a matrix.
+Chapter C2.5 sets up recurrences from counting problems. Chapter A2.11 turns to inequalities. Chapter A3.6 returns to recurrences of higher order, generating functions and nonlinear dynamics, and Chapter A2.21 views a linear recurrence of order two as a power of a matrix.
 
 ### Reference cards
 

@@ -33,7 +33,7 @@ For a triangle $T$ with circumcenter $O$, circumradius $R$ and signed area $[T]_
 $$\sigma_T(P)=\frac{4R^2\,[P_T]_s}{[T]_s}.$$
 The pedal area formula says exactly that $\sigma_T(P)=R^2-OP^2$. The right side is minus the power of $P$ with respect to the circumcircle. So a normalized pedal area is a power in disguise, and two of them can be compared by comparing two powers.
 
-:::theorem twopedal | Two pedal triangles | equal normalized pedal areas
+:::theorem twopedal | Two pedal triangles | ; equal normalized pedal areas
 Let $T_1$ and $T_2$ be triangles with circumcircles $\Gamma_1$, $\Gamma_2$, centers $O_1$, $O_2$ and radii $R_1$, $R_2$. Write $p_i(P)=O_iP^2-R_i^2$ for the power of $P$ with respect to $\Gamma_i$. Then for every point $P$,
 $$\sigma_1(P)-\sigma_2(P)=p_2(P)-p_1(P).$$
 Hence, if $O_1\ne O_2$, the equation $\sigma_1(P)=\sigma_2(P)$ holds exactly on the radical axis of $\Gamma_1$ and $\Gamma_2$. If $O_1=O_2$, it holds at every point when $R_1=R_2$ and at no point when $R_1\ne R_2$. Finally, with $M$ the midpoint of $O_1O_2$, the equation $\sigma_1(P)=-\sigma_2(P)$ holds exactly when
@@ -93,9 +93,9 @@ A problem about areas usually means ordinary areas, which are absolute values. T
 
 ### A balance carried into space
 
-The balance certificate of G3.10.2 was proved in the plane, but its proof used only one inequality. For a point $A$, a point $P\ne A$ and the unit vector $u$ from $P$ toward $A$, every point $X$ satisfies $XA\ge(A-X)\cdot u=PA+(P-X)\cdot u$, because the length of a vector is at least its component along a unit vector. That inequality holds in space, so the theorem does too.
+The balance certificate (G3.10.2) was proved in the plane, but its proof used only one inequality. For a point $A$, a point $P\ne A$ and the unit vector $u$ from $P$ toward $A$, every point $X$ satisfies $XA\ge(A-X)\cdot u=PA+(P-X)\cdot u$, because the length of a vector is at least its component along a unit vector. That inequality holds in space, so the theorem does too.
 
-:::corollary space | Balanced unit vectors in space | spatial balance
+:::corollary space | Balanced unit vectors in space | ; spatial balance
 Let $A_1,\dots,A_n$ be points in space with positive weights $w_i$, and let $P$ be a point different from all of them, with $u_i$ the unit vector from $P$ toward $A_i$. If $\sum_iw_iu_i=0$, then $P$ minimizes $\sum_iw_i\,XA_i$ over all points $X$ of space.
 :::
 
@@ -127,7 +127,7 @@ A solid of revolution, or a configuration with a plane of symmetry, is often dec
 
 Projection to the floor keeps incidence: lines go to lines, parallel lines stay parallel, midpoints stay midpoints and a closed path stays closed. It does not keep lengths. A tilted plane has its own metric, and a planar test, such as whether four points form a square or what square encloses a figure, must be run in that metric, not on the floor.
 
-:::lemma shadow | Lengths from a shadow | shadow metric
+:::lemma shadow | Lengths from a shadow | ; shadow metric
 Let $\Pi$ be the plane $z=x\tan\theta$ with $0\le\theta<90^\circ$, so the point of $\Pi$ above $(x,y)$ is $(x,y,x\tan\theta)$. The distance in $\Pi$ between the points above $(x_1,y_1)$ and $(x_2,y_2)$ is
 $$\sqrt{(x_1-x_2)^2\sec^2\theta+(y_1-y_2)^2},$$
 and the area of a region of $\Pi$ is $\sec\theta$ times the area of its shadow.
@@ -585,7 +585,7 @@ With $u=R^2$ this is $44-2u=2\sqrt{(u-1)(u-4)}$. Squaring, $(22-u)^2=u^2-5u+4$, 
 $$d^2=\left(\frac7{8\sqrt2}\right)^2+7\left(\frac1{8\sqrt2}\right)^2=\frac{49+7}{128}=\frac7{16},$$
 and $d=\boxed{\dfrac{\sqrt7}4}$.
 
-The same computation for $n+1$ vertices gives $d^2=\dfrac n{2(n+1)}$: $\tfrac13$ for the triangle and $\tfrac38$ for the regular tetrahedron, as in G3.11.`
+The same computation for $n+1$ vertices gives $d^2=\dfrac n{2(n+1)}$: $\tfrac13$ for the triangle and $\tfrac38$ for the regular tetrahedron, as in Chapter G3.11.`
     },
     "p-tilt": {
       kind: "practice",

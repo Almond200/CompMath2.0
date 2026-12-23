@@ -26,7 +26,7 @@ with $n$ a fixed positive integer. Multiply by $nxy$: $ny+nx=xy$, that is, $xy-n
 $$(x-n)(y-n)=n^2.$$
 Each step can be undone as long as $x,y\ne0$, so the two equations have the same solutions with $x,y\ne0$.
 
-:::theorem thm-recip | Reciprocal sums | reciprocal equation $1/x+1/y=1/n$
+:::theorem thm-recip | Reciprocal sums | ; reciprocal equation $1/x+1/y=1/n$
 Let $n$ be a positive integer.
 
 1. The solutions of $\frac1x+\frac1y=\frac1n$ in positive integers are $x=n+d$, $y=n+\frac{n^2}d$, one for each positive divisor $d$ of $n^2$. There are $\tau\left(n^2\right)$ of them.
@@ -54,11 +54,11 @@ __Proof.__ For positive solutions, $\frac1x<\frac1n$, so $x>n$, and likewise $y>
 {{item:p-smt18}}`
     },
     "N2.8.2": {
-      body: String.raw`The equation $ax+by=n$ with $\gcd(a,b)=1$ was solved in N1.8: from one solution $(x_0,y_0)$, all solutions are $x=x_0+bt$, $y=y_0-at$. With coins, stamps or packages, the unknowns cannot be negative, and the question changes from "which solutions?" to "which totals are possible at all?"
+      body: String.raw`The equation $ax+by=n$ with $\gcd(a,b)=1$ was solved in Chapter N1.8: from one solution $(x_0,y_0)$, all solutions are $x=x_0+bt$, $y=y_0-at$. With coins, stamps or packages, the unknowns cannot be negative, and the question changes from "which solutions?" to "which totals are possible at all?"
 
 Fix coprime positive integers $a$ and $b$, and call $n$ __representable__ if $n=ax+by$ with $x,y\ge0$. Sort the numbers by their remainder modulo $a$. Adding $a$ keeps a number representable, so once a remainder class contains a representable number, everything above it in that class is representable too. The question is where each class starts.
 
-:::theorem thm-frob | Two coins | Frobenius number; coin problem
+:::theorem thm-frob | Two coins | ; Frobenius number; coin problem
 Let $a,b$ be coprime positive integers. The largest integer that is not of the form $ax+by$ with $x,y\ge0$ is
 $$ab-a-b.$$
 Exactly $\frac{(a-1)(b-1)}2$ positive integers are not of this form.
@@ -102,9 +102,9 @@ For integers $a,b,c,d$ and any $D$,
 $$\begin{aligned}\left(a^2-Db^2\right)\left(c^2-Dd^2\right)&=(ac+Dbd)^2\\&\quad-D(ad+bc)^2.\end{aligned}$$
 :::
 
-__Proof.__ Expand both sides; each equals $a^2c^2+D^2b^2d^2-Da^2d^2-Db^2c^2$. In terms of $\sqrt D$, the identity says that $\left(a+b\sqrt D\right)\left(c+d\sqrt D\right)=(ac+Dbd)+(ad+bc)\sqrt D$ has norm equal to the product of the two norms. For $D=-1$ this is the identity of N2.7.2. $\square$
+__Proof.__ Expand both sides; each equals $a^2c^2+D^2b^2d^2-Da^2d^2-Db^2c^2$. In terms of $\sqrt D$, the identity says that $\left(a+b\sqrt D\right)\left(c+d\sqrt D\right)=(ac+Dbd)+(ad+bc)\sqrt D$ has norm equal to the product of the two norms. For $D=-1$ this is the identity of Section N2.7.2. $\square$
 
-:::theorem thm-pell | Generating solutions | Pell's equation
+:::theorem thm-pell | Generating solutions | ; Pell's equation
 If $(x_1,y_1)$ is a solution of $x^2-Dy^2=1$ in positive integers, then so is every $(x_k,y_k)$ defined by
 $$\begin{gathered}x_k+y_k\sqrt D=\left(x_1+y_1\sqrt D\right)^k,\\k=1,2,3,\dots\end{gathered}$$
 These solutions are all different and increase, and they satisfy
@@ -115,9 +115,9 @@ __Proof.__ The recurrence is the multiplication $\left(x_k+y_k\sqrt D\right)\lef
 
 {{fig:pell2}}
 
-For $D=2$, starting from $3+2\sqrt2$: $(3+2\sqrt2)^2=17+12\sqrt2$, then $99+70\sqrt2$, then $577+408\sqrt2$. {{ref:fig:pell2}} shows the first points; they lie ever closer to the line $y=x/\sqrt2$, which is why N2.9 meets them again as approximations to $\sqrt2$.
+For $D=2$, starting from $3+2\sqrt2$: $(3+2\sqrt2)^2=17+12\sqrt2$, then $99+70\sqrt2$, then $577+408\sqrt2$. {{ref:fig:pell2}} shows the first points; they lie ever closer to the line $y=x/\sqrt2$, which is why Chapter N2.9 meets them again as approximations to $\sqrt2$.
 
-__Generation is not completeness.__ {{ref:thm-pell}} produces infinitely many solutions; it does not say that there are no others. For $D=2$ there are none, by a descent. If $x^2-2y^2=1$ with $y\ge1$, then $(x',y')=(3x-4y,\,3y-2x)$ is again a solution (multiply by $3-2\sqrt2$, which has norm $1$), and one checks from $x^2=2y^2+1$ that $0\le y'<y$ and $x'>0$. Repeating reaches $y=0$, that is, $(1,0)$, in finitely many steps; reversing the steps shows that $(x,y)$ was a power of $3+2\sqrt2$. For general $D$, the same is true with $x_1+y_1\sqrt D$ the smallest solution, the __fundamental solution__. That fact, and the way to find the fundamental solution, belong to N2.9 and Number Theory III; here it is quoted, not used without saying so.
+__Generation is not completeness.__ {{ref:thm-pell}} produces infinitely many solutions; it does not say that there are no others. For $D=2$ there are none, by a descent. If $x^2-2y^2=1$ with $y\ge1$, then $(x',y')=(3x-4y,\,3y-2x)$ is again a solution (multiply by $3-2\sqrt2$, which has norm $1$), and one checks from $x^2=2y^2+1$ that $0\le y'<y$ and $x'>0$. Repeating reaches $y=0$, that is, $(1,0)$, in finitely many steps; reversing the steps shows that $(x,y)$ was a power of $3+2\sqrt2$. For general $D$, the same is true with $x_1+y_1\sqrt D$ the smallest solution, the __fundamental solution__. That fact, and the way to find the fundamental solution, belong to Chapter N2.9 and Number Theory III; here it is quoted, not used without saying so.
 
 __Congruences restrict.__ The equation $x^2-Dy^2=-1$ (the negative Pell equation) can be impossible. Modulo any prime $p\mid D$ it says $x^2\equiv-1$, which needs $p=2$ or $p\equiv1\pmod4$ (N2.6.3). So $x^2-3y^2=-1$ has no solutions, while $x^2-2y^2=-1$ has $(1,1)$ and $(7,5)$.
 
@@ -138,7 +138,7 @@ __Congruences restrict.__ The equation $x^2-Dy^2=-1$ (the negative Pell equation
 {{item:p-pellcount}}`
     },
     "N2.8.4": {
-      body: String.raw`When an equation is symmetric in its unknowns, order them: assume $x\le y\le z$. Then the smallest unknown is usually trapped. In $\frac1x+\frac1y+\frac1z=1$ with $x\le y\le z$, the largest term is $\frac1x$, so $1\le\frac3x$ and $x\le3$; also $x\ge2$. Each value of $x$ leaves a two-variable equation, which N2.8.1 finishes, and the solutions are $(3,3,3)$, $(2,4,4)$ and $(2,3,6)$.
+      body: String.raw`When an equation is symmetric in its unknowns, order them: assume $x\le y\le z$. Then the smallest unknown is usually trapped. In $\frac1x+\frac1y+\frac1z=1$ with $x\le y\le z$, the largest term is $\frac1x$, so $1\le\frac3x$ and $x\le3$; also $x\ge2$. Each value of $x$ leaves a two-variable equation, which Section N2.8.1 finishes, and the solutions are $(3,3,3)$, $(2,4,4)$ and $(2,3,6)$.
 
 The pattern has three parts, and a complete solution needs all three.
 
@@ -146,7 +146,7 @@ The pattern has three parts, and a complete solution needs all three.
 2. __Bound.__ Find a bound on the smallest unknown, from the fact that the other terms cannot make up the difference.
 3. __Cover.__ For each case under the bound, solve completely, often by factoring. The cases together must cover every possibility.
 
-A second kind of bound traps a polynomial between consecutive powers. If $k^3<P(k)<(k+1)^3$ for all large $k$, then $P(k)$ is never a cube for large $k$, and only the small $k$ remain. The same argument with squares appeared in N2.7.1.
+A second kind of bound traps a polynomial between consecutive powers. If $k^3<P(k)<(k+1)^3$ for all large $k$, then $P(k)$ is never a cube for large $k$, and only the small $k$ remain. The same argument with squares appeared in Section N2.7.1.
 
 {{item:c-egypt}}
 
@@ -165,7 +165,7 @@ A second kind of bound traps a polynomial between consecutive powers. If $k^3<P(
 {{item:p-pumac09}}`
     },
     "N2.8.5": {
-      body: String.raw`A __reversible transformation__ turns an equation into an equivalent one: every step can be undone, so the two have exactly the same solutions. Then solving the new equation, which may be a divisor list, solves the old one with no further checking. The standard case is Simon's factoring trick from N1.8.
+      body: String.raw`A __reversible transformation__ turns an equation into an equivalent one: every step can be undone, so the two have exactly the same solutions. Then solving the new equation, which may be a divisor list, solves the old one with no further checking. The standard case is Simon's factoring trick from Chapter N1.8.
 
 :::theorem thm-sfft | Completing the product | Simon's factoring trick
 For integers $a,b,c$,
@@ -206,7 +206,7 @@ The same idea works for equations that are not linear in $x$ and $y$ separately,
 {{item:p-aime97}}`
     },
     "N2.8.6": {
-      body: String.raw`__Second-pass extension.__ Nothing later depends on this section. It reuses the shift of N2.8.1 for unequal numerators and for counting questions.
+      body: String.raw`__Second-pass extension.__ Nothing later depends on this section. It reuses the shift of Section N2.8.1 for unequal numerators and for counting questions.
 
 For $\frac ax+\frac by=c$ with positive integers $a,b,c$, multiply by $xy$ and then by $c$:
 $$\begin{aligned}&cxy-bcx-acy=0\\&\quad\iff(cx-a)(cy-b)=ab.\end{aligned}$$
@@ -278,7 +278,7 @@ Keep the necessary conditions apart from the solution. "$m$ must be even" is a n
 
 ### Where this goes next
 
-N2.9 finds the fundamental solution of Pell's equation with continued fractions and uses Pell equations for triangular squares and similar questions. Number Theory III proves that the fundamental solution generates every solution and returns to coin problems and harder bounds.
+Chapter N2.9 finds the fundamental solution of Pell's equation with continued fractions and uses Pell equations for triangular squares and similar questions. Number Theory III proves that the fundamental solution generates every solution and returns to coin problems and harder bounds.
 
 ### Reference cards
 
@@ -667,7 +667,7 @@ The solutions are the arrangements of $\{1,1,6\}$ (three) and of $\{-1,-1,2\}$ (
       kind: "practice", slug: "2020-bmt-discrete-math-7",
       answer: "15", prompt: "Enter the number.",
       hints: [String.raw`What do $a-1$, $b-1$ and $c-1$ have to do with the equation?`],
-      solution: String.raw`The equation says $abc-(ab+bc+ca)-(a+b+c)+1=0$. Since $(a-1)(b-1)(c-1)=abc-(ab+bc+ca)+(a+b+c)-1$, the left side equals $(a-1)(b-1)(c-1)-2(a+b+c)+2$, so $(a-1)(b-1)(c-1)=2(a+b+c)-2$. With $x=a-1$ etc.: $xyz=2(x+y+z)+4$. Here $x,y,z\ge0$, and if one of them is $0$ the left side is $0$ while the right side is at least $4$. So $x,y,z\ge1$, and this is the equation of the PUMaC example in N2.8.4, which has $15$ ordered triples.`
+      solution: String.raw`The equation says $abc-(ab+bc+ca)-(a+b+c)+1=0$. Since $(a-1)(b-1)(c-1)=abc-(ab+bc+ca)+(a+b+c)-1$, the left side equals $(a-1)(b-1)(c-1)-2(a+b+c)+2$, so $(a-1)(b-1)(c-1)=2(a+b+c)-2$. With $x=a-1$ etc.: $xyz=2(x+y+z)+4$. Here $x,y,z\ge0$, and if one of them is $0$ the left side is $0$ while the right side is at least $4$. So $x,y,z\ge1$, and this is the equation of the PUMaC example in Section N2.8.4, which has $15$ ordered triples.`
     },
     "r-aime84": {
       kind: "practice", slug: "1984-aime-10",

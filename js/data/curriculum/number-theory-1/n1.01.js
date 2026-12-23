@@ -31,7 +31,7 @@ In this chapter we use three questions about whole numbers. Is it a multiple of 
     "N1.1.1": {
       body: String.raw`Take $12$ and $60$. We can write $60=12\cdot5$, so $60$ is made of five full twelves. Now take $12$ and $62$. Five twelves are too few and six are too many, so no integer $k$ gives $62=12k$.
 
-:::definition def-div | Divisibility | definition of divisibility
+:::definition def-div | Divisibility
 Let $a$ and $b$ be integers with $a\ne0$. We say that $a$ __divides__ $b$ and write $a\mid b$ if there is an integer $k$ with $b=ak$. Then $a$ is a __divisor__ or __factor__ of $b$, and $b$ is a __multiple__ of $a$. If there is no such integer, we write $a\nmid b$.
 :::
 
@@ -41,7 +41,7 @@ The sign $\mid$ is a statement and not a number. The statement $12\mid60$ is tru
 
 If $12$ divides a number, then $4$ divides it, too, because each twelve consists of three fours. And if two numbers consist of full sevens, then their sum, their difference and all their multiples consist of full sevens.
 
-:::theorem thm-div | Rules for divisors | rules for divisors
+:::theorem thm-div | Rules for divisors
 Let $a,b,c,x,y$ be integers.
 
 - If $a\mid b$ and $b\mid c$, then $a\mid c$.
@@ -72,11 +72,11 @@ In {{ref:fig:steps}} every window of three neighboring numbers catches exactly o
 
 Divide $47$ and $83$ by $12$. We get $47=3\cdot12+11$ and $83=6\cdot12+11$. The remainders are equal. In the difference $83-47=36$ the remainder disappears, and only full twelves are left.
 
-:::theorem thm-rem | Equal remainders | theorem on equal remainders
+:::theorem thm-rem | Equal remainders
 Let $d$ be a positive integer. Two nonnegative integers leave the same remainder on division by $d$ exactly when $d$ divides their difference.
 :::
 
-__Proof.__ Let the numbers be $m=dq+r$ and $n=ds+t$, where the remainders $r$ and $t$ are at least $0$ and less than $d$. Then $m-n=d(q-s)+(r-t)$. If $r=t$, then $d\mid m-n$. For the other direction let $d\mid m-n$. Then $d$ also divides $r-t$ by the {{ref:thm-div}}. But $r-t$ is greater than $-d$ and less than $d$, and the only multiple of $d$ in this range is $0$. So $r=t$. $\square$
+__Proof.__ Let the numbers be $m=dq+r$ and $n=ds+t$, where the remainders $r$ and $t$ are at least $0$ and less than $d$. Then $m-n=d(q-s)+(r-t)$. If $r=t$, then $d\mid m-n$. For the other direction let $d\mid m-n$. Then $d$ also divides $r-t$ by {{ref:thm-div}}. But $r-t$ is greater than $-d$ and less than $d$, and the only multiple of $d$ in this range is $0$. So $r=t$. $\square$
 
 We can use this to find an unknown divisor. We do not need the remainder for it.
 
@@ -127,7 +127,7 @@ If a number $n$ leaves the remainder $r$ on division by $d$, then $d$ divides $n
     "N1.1.2": {
       body: String.raw`The opening used only two kinds of integers. We now describe them with letters, so that we can calculate with them.
 
-:::definition def-par | Even and odd | definition of even and odd
+:::definition def-par | Even and odd
 An integer is __even__ if it has the form $2k$, and __odd__ if it has the form $2k+1$, where $k$ is an integer. Being even or odd is the __parity__ of the number.
 :::
 
@@ -160,7 +160,7 @@ Even and odd are the two possible remainders on division by $2$. For another div
 
 The classes help in the same way as parity. What remainder does a square leave on division by $3$? We only have to check three cases:
 $$\begin{aligned}(3k)^2&=3\cdot3k^2,\\(3k+1)^2&=3(3k^2+2k)+1,\\(3k+2)^2&=3(3k^2+4k+1)+1.\end{aligned}$$
-So a square leaves the remainder $0$ or $1$, and never $2$. Without any calculation we know that $2026^2+1$ is not a multiple of $3$. In N1.7 we will calculate with whole classes.
+So a square leaves the remainder $0$ or $1$, and never $2$. Without any calculation we know that $2026^2+1$ is not a multiple of $3$. In Chapter N1.7 we will calculate with whole classes.
 
 ### When parity is not enough
 
@@ -251,7 +251,7 @@ The digit sum does not only tell us whether $9$ divides $n$, it also gives the r
 
 Is a number divisible by $6$ if it is divisible by $2$ and by $3$? Yes. Is a number divisible by $24$ if it is divisible by $4$ and by $6$? No, take $12$. What is the difference?
 
-:::theorem thm-both | Two divisors together | theorem on two divisors
+:::theorem thm-both | Two divisors together
 Suppose that some multiple of $a$ and some multiple of $b$ differ by $1$. If $a\mid n$ and $b\mid n$, then $ab\mid n$.
 :::
 
@@ -259,7 +259,7 @@ __Proof.__ Let $sa-tb=1$ and let $n=ak$ and $n=bm$. Multiply $1=sa-tb$ by $n$, a
 $$\begin{aligned}n&=sa\cdot n-tb\cdot n\\&=sa\cdot bm-tb\cdot ak=ab(sm-tk).\end{aligned}$$
 So $ab\mid n$. $\square$
 
-For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9$ we have $10-9=1$, for $5$ and $7$ we have $15-14=1$, and for $9$ and $11$ we have $45-44=1$. So we test $36$ with $4$ and $9$, $45$ with $5$ and $9$, $72$ with $8$ and $9$, and $99$ with $9$ and $11$. The multiples of $4$ and $6$ are all even, so they never differ by $1$. In N1.3 we will see that this happens exactly when $a$ and $b$ have no common divisor except $1$.
+For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9$ we have $10-9=1$, for $5$ and $7$ we have $15-14=1$, and for $9$ and $11$ we have $45-44=1$. So we test $36$ with $4$ and $9$, $45$ with $5$ and $9$, $72$ with $8$ and $9$, and $99$ with $9$ and $11$. The multiples of $4$ and $6$ are all even, so they never differ by $1$. In Chapter N1.3 we will see that this happens exactly when $a$ and $b$ have no common divisor except $1$.
 
 {{item:c-test}}
 
@@ -362,11 +362,11 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
     "N1.1.4": {
       body: String.raw`Put $17$ apples into bags of five. You get $3$ full bags, and $2$ apples are left over. The number of full bags has its own notation.
 
-:::definition def-floor | Floor | definition of the floor
+:::definition def-floor | Floor
 For a real number $x$ the __floor__ $\lfloor x\rfloor$ is the greatest integer that is at most $x$.
 :::
 
-So $\lfloor\frac{17}5\rfloor=\lfloor3.4\rfloor=3$, $\lfloor4\rfloor=4$ and $\lfloor\frac{99}{100}\rfloor=0$. For positive numbers we simply cut off the part after the decimal point. Negative numbers follow in N1.6.
+So $\lfloor\frac{17}5\rfloor=\lfloor3.4\rfloor=3$, $\lfloor4\rfloor=4$ and $\lfloor\frac{99}{100}\rfloor=0$. For positive numbers we simply cut off the part after the decimal point. Negative numbers follow in Chapter N1.6.
 
 Among the numbers $1,2,\dots,17$ the multiples of $5$ are $5,10,15$. Each one finishes a full group of five. So the number of multiples is the number of full groups, $\lfloor\frac{17}5\rfloor$.
 
@@ -397,7 +397,7 @@ How many integers from $1$ to $60$ are divisible by $3$ or by $4$? There are $20
 
 {{ref:fig:block}} shows the numbers from $1$ to $12$. Only $12$ is a multiple of both. After $12$ everything repeats: if we add $12$ to a number, its divisibility by $3$ and by $4$ does not change. So the common multiples are $12,24,36,48,60$. We counted these $5$ numbers twice, so the answer is $20+15-5=30$.
 
-In general let $m$ be the smallest positive common multiple of $a$ and $b$. Then every common multiple $n$ is a multiple of $m$. Why? Divide $n$ by $m$. The remainder $n-qm$ is a common multiple, too, by the {{ref:thm-div}}. But it is smaller than $m$, so it must be $0$.
+In general let $m$ be the smallest positive common multiple of $a$ and $b$. Then every common multiple $n$ is a multiple of $m$. Why? Divide $n$ by $m$. The remainder $n-qm$ is a common multiple, too, by {{ref:thm-div}}. But it is smaller than $m$, so it must be $0$.
 
 Three questions sound similar, and each needs the common multiples.
 
@@ -488,13 +488,13 @@ In {{ref:fig:line}} the number $0$ is a multiple like all the others. So a probl
 
 ### From a fraction to a divisor
 
-When is $\frac{2n+7}{n+1}$ an integer? The number $n$ occurs above and below. The {{ref:thm-div}} help: $n+1$ divides $2(n+1)=2n+2$ anyway. So it divides $2n+7$ exactly when it divides the difference $5$. Now there are only four cases: $n+1$ is $1,-1,5$ or $-5$, which gives $n=0,-2,4,-6$.
+When is $\frac{2n+7}{n+1}$ an integer? The number $n$ occurs above and below. {{ref:thm-div}} helps: $n+1$ divides $2(n+1)=2n+2$ anyway. So it divides $2n+7$ exactly when it divides the difference $5$. Now there are only four cases: $n+1$ is $1,-1,5$ or $-5$, which gives $n=0,-2,4,-6$.
 
-:::theorem thm-fix | Splitting off the whole part | rule for splitting off the whole part
+:::theorem thm-fix | Splitting off the whole part
 Let $n+a$ divide an expression $c(n+a)+r$, where $a$, $c$ and $r$ are fixed integers. This happens exactly when $n+a\mid r$. If $r\ne0$, there are only finitely many such $n$, because a divisor of $r$ is at most $|r|$ in size.
 :::
 
-__Proof.__ The two numbers $c(n+a)+r$ and $r$ differ by a multiple of $n+a$. So by the {{ref:thm-div}} $n+a$ divides both or neither. If $r=dk$ and $r\ne0$, then $|k|\ge1$, so $|d|\le|r|$. $\square$
+__Proof.__ The two numbers $c(n+a)+r$ and $r$ differ by a multiple of $n+a$. So by {{ref:thm-div}} $n+a$ divides both or neither. If $r=dk$ and $r\ne0$, then $|k|\ge1$, so $|d|\le|r|$. $\square$
 
 With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same idea in another notation.
 
@@ -589,7 +589,7 @@ We have often written numbers as products, for example $105=3\cdot5\cdot7$ or $2
       q: String.raw`Suppose that $6\mid a$ and $6\mid b$. Which statement is always true?`,
       choices: [String.raw`$12\mid a+b$`, String.raw`$6\mid a-5b$`, String.raw`$36\mid a+b$`, String.raw`$12\mid a-b$`],
       answer: "B",
-      solution: String.raw`The number $a-5b$ is $a\cdot1+b\cdot(-5)$, so the {{ref:thm-div}} give $6\mid a-5b$. For the others take $a=6$ and $b=12$. Then $a+b=18$ and $a-b=-6$, and neither $12$ nor $36$ divides them. Two sixes do not make a multiple of $12$, unless we know more about the numbers.`
+      solution: String.raw`The number $a-5b$ is $a\cdot1+b\cdot(-5)$, so {{ref:thm-div}} gives $6\mid a-5b$. For the others take $a=6$ and $b=12$. Then $a+b=18$ and $a-b=-6$, and neither $12$ nor $36$ divides them. Two sixes do not make a multiple of $12$, unless we know more about the numbers.`
     },
     "ex-lin": {
       kind: "example",
@@ -889,7 +889,7 @@ The smallest number has as few digits as possible: nine fours and one $9$, toget
     },
     "d-99p": {
       kind: "practice", slug: "1999-pascal-contest-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The last two digits $52$ are a multiple of $4$, so $4$ divides the number for every $k$. For $3$ the digit sum $14+k$ must be a multiple of $3$: $k=1,4,7$. By the {{ref:thm-both}} $12$ divides these three numbers. The answer is $3$, choice (D).`
+      solution: String.raw`The last two digits $52$ are a multiple of $4$, so $4$ divides the number for every $k$. For $3$ the digit sum $14+k$ must be a multiple of $3$: $k=1,4,7$. By {{ref:thm-both}} $12$ divides these three numbers. The answer is $3$, choice (D).`
     },
     "d-12f": {
       kind: "practice", slug: "2012-fermat-contest-11", answer: "E", prompt: "Enter the letter of your choice.",
@@ -897,7 +897,7 @@ The smallest number has as few digits as possible: nine fours and one $9$, toget
     },
     "d-21f": {
       kind: "practice", slug: "2021-fermat-contest-12", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If $3\mid n$, then $n=3k$ and $n^2=9k^2$. If $3\nmid n$, then $n^2$ leaves the remainder $1$ on division by $3$, as we saw in N1.1.2. So $9\mid n^2$ exactly for the multiples of $3$. These are $3,6,\dots,18$, six numbers, choice (E).`
+      solution: String.raw`If $3\mid n$, then $n=3k$ and $n^2=9k^2$. If $3\nmid n$, then $n^2$ leaves the remainder $1$ on division by $3$, as we saw in Section N1.1.2. So $9\mid n^2$ exactly for the multiples of $3$. These are $3,6,\dots,18$, six numbers, choice (E).`
     },
     "d-16b": {
       kind: "practice", slug: "2016-bmmt-individual-6", answer: "2020", prompt: "Enter a number.",
@@ -905,7 +905,7 @@ The smallest number has as few digits as possible: nine fours and one $9$, toget
     },
     "d-15b": {
       kind: "practice", slug: "2015-bmmt-individual-7", answer: "735", prompt: "Enter a number.",
-      solution: String.raw`The number is a multiple of $5$ and $7$. The digit sum $15$ shows that $3$ divides it, too. So $105$ divides it, by the {{ref:thm-both}} for $35$ and $3$ (because $36-35=1$). The three-digit multiples of $105$ are $105,210,315,420,525,630,735,840,945$. Only $735$ has the digit sum $15$.`
+      solution: String.raw`The number is a multiple of $5$ and $7$. The digit sum $15$ shows that $3$ divides it, too. So $105$ divides it, by {{ref:thm-both}} for $35$ and $3$ (because $36-35=1$). The three-digit multiples of $105$ are $105,210,315,420,525,630,735,840,945$. Only $735$ has the digit sum $15$.`
     },
     "d-17m": {
       kind: "practice", slug: "2017-mbmt-lower-number-theory-5", answer: "18", prompt: "Enter a number.",
@@ -1070,7 +1070,7 @@ Now $9\mid12+3B$ gives $3\mid4+B$, so $B$ is $2$, $5$ or $8$. The numbers $26$, 
     },
     "d-05l": {
       kind: "practice", slug: "2005-lehigh-math-contest-36", answer: "285,600,915", prompt: "Enter all numbers, separated by commas.",
-      solution: String.raw`Since $5$ and $9$ divide the number, $45$ does. And $45$ and $7$ give $315$, because $13\cdot7-2\cdot45=1$ (see the {{ref:thm-both}}).
+      solution: String.raw`Since $5$ and $9$ divide the number, $45$ does. And $45$ and $7$ give $315$, because $13\cdot7-2\cdot45=1$ (see {{ref:thm-both}}).
 
 Divide: $579000=1838\cdot315+30$. So the first multiple after $579000$ is $579000+285$. The next ones are $315$ greater each time. This gives $285$, $600$ and $915$.`
     },
@@ -1374,7 +1374,7 @@ The divisors of $20$ are $1,2,4,5,10,20$. We need $k^2=0,1,3,4,9,19$. The square
     },
     "r-17l": {
       kind: "practice", slug: "2017-lehigh-math-contest-9", answer: "840", prompt: "Enter a number.",
-      solution: String.raw`The primes with one digit are $2,3,5,7$. A number divisible by all of them is a multiple of $210$. (Use the {{ref:thm-both}} for $2$ and $3$, for $6$ and $5$, and for $30$ and $7$.) The multiples are $210,420,630,840,\dots$ The first three contain a prime digit $2$ or $3$. In $840$ there is none. The answer is $840$.`
+      solution: String.raw`The primes with one digit are $2,3,5,7$. A number divisible by all of them is a multiple of $210$. (Use {{ref:thm-both}} for $2$ and $3$, for $6$ and $5$, and for $30$ and $7$.) The multiples are $210,420,630,840,\dots$ The first three contain a prime digit $2$ or $3$. In $840$ there is none. The answer is $840$.`
     },
     "r-18u": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-14", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1396,7 +1396,7 @@ The digit sum is $2+1+2+2+1+1+2=11$, choice (B).`
     },
     "r-03j": {
       kind: "practice", slug: "2003-amc-8-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A multiple of $15$ and $20$ is a multiple of $60$: $20$ gives the factor $4$, and $15$ gives $3$ and $5$. Because of $25$ we need the factor $25$ and not only $5$. So the number is a multiple of $4\cdot3\cdot25=300$. (Use the {{ref:thm-both}} for $3$ and $4$ and then for $12$ and $25$, where $25-24=1$.) Between $1000$ and $2000$ there are $1200$, $1500$ and $1800$. The answer is $3$, choice (C).`
+      solution: String.raw`A multiple of $15$ and $20$ is a multiple of $60$: $20$ gives the factor $4$, and $15$ gives $3$ and $5$. Because of $25$ we need the factor $25$ and not only $5$. So the number is a multiple of $4\cdot3\cdot25=300$. (Use {{ref:thm-both}} for $3$ and $4$ and then for $12$ and $25$, where $25-24=1$.) Between $1000$ and $2000$ there are $1200$, $1500$ and $1800$. The answer is $3$, choice (C).`
     },
     "r-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-36", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1501,7 +1501,7 @@ So $5$ is not one of the ages, choice (B). The number is then divisible by $1,2,
       hints: [String.raw`What does the first condition say about $x-y$?`, String.raw`How do two divisors of the same number combine here?`],
       solution: String.raw`Both fractions are integers. So $y\mid x$ and $y+1\mid x+1$. Take away $y$ and $y+1$: then $y\mid x-y$ and $y+1\mid x-y$.
 
-The numbers $y$ and $y+1$ differ by $1$. So by the {{ref:thm-both}} $y(y+1)\mid x-y$. In the other direction, if $x=y+k\,y(y+1)$, then both conditions hold. Since $y<x$, we have $k\ge1$, and $x\le100$ means
+The numbers $y$ and $y+1$ differ by $1$. So by {{ref:thm-both}} $y(y+1)\mid x-y$. In the other direction, if $x=y+k\,y(y+1)$, then both conditions hold. Since $y<x$, we have $k\ge1$, and $x\le100$ means
 $$k\,y(y+1)\le100-y.$$
 So for each $y$ there are $\left\lfloor\frac{100-y}{y(y+1)}\right\rfloor$ values of $x$.
 

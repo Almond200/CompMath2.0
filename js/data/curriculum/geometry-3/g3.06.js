@@ -80,7 +80,7 @@ The map $(x,y)\mapsto(x/a,\,y/b)$ sends the ellipse $\tfrac{x^2}{a^2}+\tfrac{y^2
     "G3.6.2": {
       body: String.raw`For the parabola $y=x^2$, tangency needs no calculus. A line $y=mx+c$ meets the parabola where $x^2-mx-c=0$, and it touches the parabola when this quadratic has a double root.
 
-:::theorem parabtangent | Tangents to $y=x^2$ | tangent to a parabola
+:::theorem parabtangent | Tangents to $y=x^2$ | ; tangent to a parabola
 A line $y=mx+c$ is tangent to $y=x^2$ exactly when $m^2+4c=0$, and then it touches at $x=\tfrac m2$. The tangent at $(s,s^2)$ is
 $$y=2sx-s^2.$$
 A vertical line meets the parabola once but is not tangent.
@@ -92,7 +92,7 @@ The tangent at $(s,s^2)$ passes through a point $(u,v)$ exactly when $v=2su-s^2$
 $$s^2-2us+v=0.$$
 This is the equation of contact. Read it as a quadratic in $s$, and its roots are the contact points of the tangents through $(u,v)$.
 
-:::theorem contact | The chord of contact | chord of contact
+:::theorem contact | The chord of contact | ; chord of contact
 Let $P=(u,v)$.
 1. If $v<u^2$, exactly two tangents of $y=x^2$ pass through $P$, and their contact points lie on the line $y=2ux-v$.
 2. If $v=u^2$, the only tangent through $P$ is the tangent at $P$, which is the line $y=2ux-v$.
@@ -130,7 +130,7 @@ The same double-root test works for a circle centered on the axis of the parabol
 
 The tangent to $x^2+y^2=r^2$ at the point $(p,q)$ of the circle is $px+qy=r^2$, because the radius to $(p,q)$ is perpendicular to the tangent (G2.6.4).
 
-:::theorem polar | The polar of a point | polar
+:::theorem polar | The polar of a point | ; polar
 For the circle $x^2+y^2=r^2$ and a point $P=(u,v)$ other than the center, the __polar__ of $P$ is the line
 $$ux+vy=r^2.$$
 1. If $P$ is outside the circle, the polar is the chord of contact of the two tangents from $P$.
@@ -158,7 +158,7 @@ The symmetry is called __reciprocity__, and it is the useful half of the theorem
 
 The stretch $x=aX$, $y=bY$ sends the unit circle $X^2+Y^2=1$ to the ellipse $\tfrac{x^2}{a^2}+\tfrac{y^2}{b^2}=1$. It sends lines to lines and tangents to tangents, so it sends the polar of a point for the circle to the polar of its image for the ellipse.
 
-:::theorem ellpolar | The polar for an ellipse | polar of an ellipse
+:::theorem ellpolar | The polar for an ellipse | ; polar of an ellipse
 For the ellipse $\tfrac{x^2}{a^2}+\tfrac{y^2}{b^2}=1$ and a point $(u,v)$ other than the center, the tangents from $(u,v)$, when there are two, touch at the points of the line
 $$\frac{ux}{a^2}+\frac{vy}{b^2}=1.$$
 :::
@@ -182,7 +182,7 @@ A stretch keeps tangency but not right angles. The normal to the ellipse at a po
     "G3.6.4": {
       body: String.raw`Let $O$ be a point and let $\ell$ and $m$ be two lines, neither through $O$. The __projection__ from $O$ sends a point $X$ of $\ell$ to the point where line $OX$ meets $m$. Projection changes lengths and ratios of lengths. One combination of four points survives.
 
-:::theorem projection | Projection between two lines | central projection
+:::theorem projection | Projection between two lines | ; central projection
 Give $\ell$ and $m$ parameters, $X(t)=A+t\,\mathbf d$ and $Y(s)=B+s\,\mathbf e$. The projection from $O$ sends the point with parameter $t$ to the point with parameter
 $$s=\frac{\alpha t+\beta}{\gamma t+\delta},\qquad \alpha\delta-\beta\gamma\ne0.$$
 The point of $\ell$ with $\gamma t+\delta=0$ has no image, and the point of $m$ with $s=\tfrac\alpha\gamma$ is not an image.
@@ -228,7 +228,7 @@ and with $q=\tfrac{h^2}p$ the second factor is $\tfrac{h-p}{h+p}$, so the produc
 
 Projection from a point of a circle sends the circle onto a line. Two such projections onto the same chord are tied together by a constant.
 
-:::theorem quotient | Projecting a circle onto a chord from two of its points | projection from a circle
+:::theorem quotient | Projecting a circle onto a chord from two of its points | ; projection from a circle
 Let $A$, $B$, $C$, $D$ be points of a circle, with $C$ and $D$ on the same arc $AB$. For a point $P$ of the other arc, let $PC$ and $PD$ meet $AB$ at $P_1$ and $P_2$. Then
 $$\frac{AP_1}{P_1B}\bigg/\frac{AP_2}{P_2B}=\frac{CA\cdot DB}{CB\cdot DA},$$
 the same for every $P$ on that arc.
@@ -255,7 +255,7 @@ Dividing this identity for two points $P$ and $Q$ of the arc shows that the cros
 
 Return to the family of the opening, $y=2t^2x-t^4$ with $-1\le t\le1$. Write $a=t^2$. Then the member is $y=2ax-a^2$, the tangent to $y=x^2$ at $(a,a^2)$, and $a$ runs over $[0,1]$. A member is determined by its slope $2a$, so distinct values of $a$ give distinct lines, while each $a>0$ comes from two parameters $t=\pm\sqrt a$ and $a=0$ from one.
 
-:::theorem count | Members of the tangent family through a point | restricted tangent family
+:::theorem count | Members of the tangent family through a point | ; restricted tangent family
 The members $y=2ax-a^2$, $0\le a\le1$, through the point $(X,Y)$ correspond to the roots in $[0,1]$ of
 $$a^2-2Xa+Y=0.$$
 The number of distinct members through $(X,Y)$ is
@@ -289,7 +289,7 @@ To prove that a point is counted correctly we need both directions: each admissi
 
 ### Pull back, and use the symmetry
 
-The image of a curve under a motion $T$ is the set of points $P$ with $T^{-1}(P)$ on the curve, as in G3.6.1. Its common points with the original curve are the points $P$ with both $P$ and $T^{-1}(P)$ on the curve. If the motion is a rotation and the curve has an axis of symmetry, the rotation is the product of two reflections, one of them in that axis, so the image is also the reflection of the curve in a second line. Then the common points either lie on that line or come in pairs swapped by the reflection. Both kinds must be kept.
+The image of a curve under a motion $T$ is the set of points $P$ with $T^{-1}(P)$ on the curve, as in Section G3.6.1. Its common points with the original curve are the points $P$ with both $P$ and $T^{-1}(P)$ on the curve. If the motion is a rotation and the curve has an axis of symmetry, the rotation is the product of two reflections, one of them in that axis, so the image is also the reflection of the curve in a second line. Then the common points either lie on that line or come in pairs swapped by the reflection. Both kinds must be kept.
 
 {{item:e-aime25}}
 
@@ -297,7 +297,7 @@ The image of a curve under a motion $T$ is the set of points $P$ with $T^{-1}(P)
 
 If $f=0$ and $g=0$ are two curves, every common point also satisfies $f+\lambda g=0$ for every $\lambda$. The curves $f+\lambda g=0$ form the __pencil__ of the two curves. For two conics we look for a $\lambda$ that makes $f+\lambda g$ a product of two linear factors.
 
-:::theorem pencil | Splitting a pencil of conics | pencil of conics
+:::theorem pencil | Splitting a pencil of conics | ; pencil of conics
 Write the conic $ax^2+bxy+cy^2+dx+ey+f=0$ with the symmetric matrix
 $$M=\begin{pmatrix}a&b/2&d/2\\b/2&c&e/2\\d/2&e/2&f\end{pmatrix}.$$
 If the conic is a pair of lines, then $\det M=0$. So for two conics $F$ and $G$, the values of $\lambda$ for which $F+\lambda G$ can split are among the roots of $\det(M_F+\lambda M_G)=0$, a cubic in $\lambda$.
@@ -740,7 +740,7 @@ The count of lines and the count of parameters differ, and a question has to say
       kind: "practice",
       answer: "1/12",
       problem: String.raw`Find the area of the set of points that lie on exactly two distinct lines of the family $y=2t^2x-t^4$, $-1\le t\le1$.`,
-      solution: String.raw`By {{ref:count}}, the points are those with $0<X<1$, $Y<X^2$, $Y\ge0$ and $Y\ge2X-1$. This is the region under the arc $y=x^2$ from $x=0$ to $x=1$, minus the part under the line $y=2x-1$ ({{ref:fig:region}}). The region under the arc is the triangle with vertices $(0,0)$, $(1,0)$, $(1,1)$, of area $\tfrac12$, minus the parabolic segment cut off by $y=x$, of area $\tfrac16$ by the segment formula of G3.6.2. So it has area $\tfrac13$. The part removed is the triangle with vertices $(\tfrac12,0)$, $(1,0)$, $(1,1)$, of area $\tfrac14$. So the area is $\tfrac13-\tfrac14=\tfrac1{12}$.
+      solution: String.raw`By {{ref:count}}, the points are those with $0<X<1$, $Y<X^2$, $Y\ge0$ and $Y\ge2X-1$. This is the region under the arc $y=x^2$ from $x=0$ to $x=1$, minus the part under the line $y=2x-1$ ({{ref:fig:region}}). The region under the arc is the triangle with vertices $(0,0)$, $(1,0)$, $(1,1)$, of area $\tfrac12$, minus the parabolic segment cut off by $y=x$, of area $\tfrac16$ by the segment formula (G3.6.2). So it has area $\tfrac13$. The part removed is the triangle with vertices $(\tfrac12,0)$, $(1,0)$, $(1,1)$, of area $\tfrac14$. So the area is $\tfrac13-\tfrac14=\tfrac1{12}$.
 
 {{fig:region}}`
     },

@@ -30,7 +30,7 @@ For numbers $x$, $y$, $z$ write
 $$\begin{gathered}e_1=x+y+z,\qquad e_2=xy+yz+zx,\\ e_3=xyz,\end{gathered}$$
 the __elementary symmetric values__. By Vieta's formulas (A2.13.1), $x$, $y$, $z$ are the roots of $t^3-e_1t^2+e_2t-e_3$. That is the whole reason a symmetric system is solved in the $e_k$: knowing them is the same as knowing the triple up to order.
 
-:::theorem triples | Triples from symmetric data | reconstruction of a triple
+:::theorem triples | Triples from symmetric data | ; reconstruction of a triple
 Let $e_1$, $e_2$, $e_3$ be given numbers and let $f(t)=t^3-e_1t^2+e_2t-e_3$.
 1. The ordered triples of complex numbers with these elementary symmetric values are exactly the orderings of the roots of $f$, counted with multiplicity: $6$ triples if the roots are distinct, $3$ if exactly two are equal, $1$ if all three are equal.
 2. When the $e_k$ are real, there is a real triple exactly when all three roots of $f$ are real. Otherwise $f$ has one real root and a pair of complex conjugate roots.
@@ -121,7 +121,7 @@ A cyclic system usually changes one letter at a time. Subtracting two of its equ
 
 In Chapter A3.1 the numbers $2^x$ and $2^{-x}$ were one variable on a curve. In a system, $2^x$ and $2^y$ are two independent positive numbers, and the useful combinations are again their sum and product. The question is which pairs (sum, product) can occur.
 
-:::theorem posimage | Positive pairs from a sum and a product | positive image of the sum and product
+:::theorem posimage | Positive pairs from a sum and a product | ; positive image of the sum and product
 Real numbers $p,q>0$ with $p+q=s$ and $pq=m$ exist exactly when $s>0$, $m>0$ and $s^2\ge4m$; then $\{p,q\}$ is determined, and $p=q$ exactly when $s^2=4m$. If $b>0$ and $b\ne1$, each such pair gives exactly one pair $(x,y)$ with $b^x=p$ and $b^y=q$.
 :::
 
@@ -164,7 +164,7 @@ Consider two equations in $x$ and $y$, the first a monic quadratic in $y$:
 $$y^2+P\,y+Q=0,$$
 where $P$ and $Q$ are polynomials in $x$. Using the first equation to replace $y^2$ (and higher powers of $y$) in the second equation reduces the second to the form $U\,y+V=0$, with $U$ and $V$ polynomials in $x$. For a fixed $x$, the two equations have a common root $y$ exactly when one of the two roots $y_1$, $y_2$ of the quadratic satisfies $Uy+V=0$. Multiplying over both roots and using Vieta's formulas removes $y$ altogether.
 
-:::theorem resultant | Eliminating a variable with a quadratic | reduced resultant
+:::theorem resultant | Eliminating a variable with a quadratic | ; reduced resultant
 Let $y_1$, $y_2$ be the roots of $y^2+Py+Q$ for a fixed value of $x$, and put
 $$\begin{aligned}R&=V^2-P\,UV+Q\,U^2\\&=(Uy_1+V)(Uy_2+V).\end{aligned}$$
 1. $R=0$ exactly when the two equations have a common (possibly complex) root $y$.

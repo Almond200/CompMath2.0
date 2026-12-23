@@ -73,7 +73,7 @@ Four points need not lie in one plane either. Three points that are not collinea
 $$\begin{gathered}u_1n_1+u_2n_2+u_3n_3=0,\\v_1n_1+v_2n_2+v_3n_3=0,\end{gathered}$$
 for three unknowns, so the answer is a whole line of vectors. Eliminating $n_3$ (multiply the first equation by $v_3$ and the second by $u_3$, and subtract) gives $(u_1v_3-u_3v_1)n_1=(u_3v_2-u_2v_3)n_2$. One solution is therefore $n_1=u_2v_3-u_3v_2$ and $n_2=u_3v_1-u_1v_3$, and the second equation then gives $n_3=u_1v_2-u_2v_1$. Each coordinate is a $2\times2$ determinant of the other two coordinates of $\mathbf u$ and $\mathbf v$, the quantity of Section G2.13.4.
 
-:::definition def-cross | Cross product | cross product
+:::definition def-cross | Cross product | ; cross product
 The __cross product__ of $\mathbf u=(u_1,u_2,u_3)$ and $\mathbf v=(v_1,v_2,v_3)$ is the vector $\mathbf u\times\mathbf v=(u_2v_3-u_3v_2,\;u_3v_1-u_1v_3,\;u_1v_2-u_2v_1)$.
 :::
 
@@ -238,7 +238,7 @@ the three-dimensional version of $K=rs$ for a triangle.
 {{item:p-aime22}}`
     },
     "G2.14.6": {
-      body: String.raw`__Optional.__ Nothing later in this book depends on this section. It uses the $2\times2$ matrices of A2.21.
+      body: String.raw`__Optional.__ Nothing later in this book depends on this section. It uses the $2\times2$ matrices of Chapter A2.21.
 
 A map of space that sends sums to sums and multiples to multiples is determined by where it sends the three unit vectors $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$: if they go to $\mathbf a$, $\mathbf b$, $\mathbf c$, then $(x,y,z)=x\mathbf e_1+y\mathbf e_2+z\mathbf e_3$ goes to $x\mathbf a+y\mathbf b+z\mathbf c$. Writing $\mathbf a$, $\mathbf b$, $\mathbf c$ as the columns of a $3\times3$ matrix $M$, the image of $(x,y,z)$ is the matrix product $M(x,y,z)^T$. Doing one map and then another multiplies their matrices, as in two dimensions.
 
@@ -311,7 +311,7 @@ Vectors, the dot product and projections work in space exactly as in the plane. 
 
 ### Where this goes next
 
-Before going further into space, look back at a plane through a sphere's center. A chord $AB$ that is shorter than the diameter subtends angles at $P$ and $Q$ on the circle. Move $Q$ from the arc containing $P$ to the other arc. The angles were equal. Now they sum to $180^\circ$. Can a single statement cover both pictures? G3.1 uses directed angles to do just that.
+Before going further into space, look back at a plane through a sphere's center. A chord $AB$ that is shorter than the diameter subtends angles at $P$ and $Q$ on the circle. Move $Q$ from the arc containing $P$ to the other arc. The angles were equal. Now they sum to $180^\circ$. Can a single statement cover both pictures? Chapter G3.1 uses directed angles to do just that.
 
 Geometry III returns to space for harder metric problems, where the tools are the same and the work is in choosing coordinates and in seeing a hidden plane, sphere or symmetry.
 

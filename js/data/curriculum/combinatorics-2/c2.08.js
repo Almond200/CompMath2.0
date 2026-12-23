@@ -25,7 +25,7 @@ Nothing here needs calculus or convergence. A generating function is a way of wr
   },
   sections: {
     "C2.8.1": {
-      body: String.raw`:::definition def-gf | Generating function | generating function; formal power series; coefficient extraction
+      body: String.raw`:::definition def-gf | Generating function | ; generating function; formal power series; coefficient extraction
 The __generating function__ of a sequence $a_0,a_1,a_2,\dots$ is the formal power series
 $$F(x)=\sum_{n\ge0}a_nx^n=a_0+a_1x+a_2x^2+\cdots.$$
 The coefficient $a_n$ is written $[x^n]F(x)$. Two formal power series are equal when all their coefficients are equal; they are added term by term and multiplied as polynomials are, by collecting the terms of each degree. When only finitely many $a_n$ are nonzero, $F$ is a polynomial.
@@ -33,7 +33,7 @@ The coefficient $a_n$ is written $[x^n]F(x)$. Two formal power series are equal 
 
 In counting, $a_n$ is the number of objects of size $n$: the value of a set of coins, the total of some dice, the sum of a subset. A single die is $x+x^2+x^3+x^4+x^5+x^6$: one way to show each total from $1$ to $6$. A choice of $0$, $1$ or $2$ identical units is $1+x+x^2$.
 
-:::theorem thm-encode | Independent choices multiply | product rule for generating functions; independent choices multiply
+:::theorem thm-encode | Independent choices multiply | ; product rule for generating functions; independent choices multiply
 Suppose an object is made by choosing one option from each of several lists, independently, and its size is the sum of the sizes of the options chosen. If $F_i(x)=\sum(\text{options of size }s\text{ in list }i)\,x^s$, then the objects of size $n$ number
 $$[x^n]\,F_1(x)F_2(x)\cdots F_k(x).$$
 :::
@@ -54,7 +54,7 @@ The coefficient counts combinations of choices; it is not the value of anything 
 
 Sometimes a sum of coefficients is wanted, and then $x$ is given a value. For a polynomial $F(x)=\sum a_nx^n$:
 
-:::theorem thm-eval | Evaluating a generating function | sum of coefficients; parity filter; F(1) and F(-1)
+:::theorem thm-eval | Evaluating a generating function | ; sum of coefficients; parity filter; F(1) and F(-1)
 $F(1)=\sum a_n$ is the total number of objects. $F(-1)=\sum(-1)^na_n$ is the number of objects of even size minus the number of odd size, so the objects of even size number $\frac{F(1)+F(-1)}{2}$ and those of odd size $\frac{F(1)-F(-1)}{2}$.
 :::
 
@@ -85,7 +85,7 @@ Splitting by residues modulo $3$ or more uses the cube roots of unity in place o
     "C2.8.2": {
       body: String.raw`The product of two generating functions has a coefficient formula, and it is worth stating, because it says what the product counts.
 
-:::theorem thm-conv | Convolution | convolution; product of generating functions
+:::theorem thm-conv | Convolution | ; convolution; product of generating functions
 If $A(x)=\sum a_nx^n$ and $B(x)=\sum b_nx^n$, then
 $$[x^n]\,A(x)B(x)=\sum_{k=0}^{n}a_kb_{n-k}.$$
 If $a_k$ counts objects of one kind of size $k$ and $b_m$ objects of another kind of size $m$, this counts the pairs whose sizes add up to $n$.
@@ -101,7 +101,7 @@ The series $1+x+x^2+\cdots$ times $1-x$ is $1$: every coefficient of degree $n\g
 $$\frac{1}{1-x}=\sum_{n\ge0}x^n,\qquad 1+x+\cdots+x^c=\frac{1-x^{c+1}}{1-x},$$
 the second because $(1-x)(1+x+\cdots+x^c)=1-x^{c+1}$. A factor $\frac1{1-x}$ is "any number of units"; a factor $\frac{1-x^{c+1}}{1-x}$ is "at most $c$ units".
 
-:::theorem thm-neg | Stars and bars by generating functions | negative binomial series; 1/(1-x)^m
+:::theorem thm-neg | Stars and bars by generating functions | ; negative binomial series; 1/(1-x)^m
 For $m\ge1$,
 $$\frac{1}{(1-x)^m}=\sum_{n\ge0}\binom{n+m-1}{m-1}x^n.$$
 :::
@@ -110,9 +110,9 @@ __Proof.__ By {{ref:thm-encode}} applied to $m$ copies of $\frac1{1-x}=1+x+x^2+\
 
 {{item:c-neg}}
 
-With caps, the generating function is a product of finite geometric sums, and {{ref:thm-neg}} turns it into the inclusion–exclusion of C2.7.1. For $k$ variables with $0\le x_i\le c$,
+With caps, the generating function is a product of finite geometric sums, and {{ref:thm-neg}} turns it into the inclusion–exclusion of Section C2.7.1. For $k$ variables with $0\le x_i\le c$,
 $$\Bigl(\frac{1-x^{c+1}}{1-x}\Bigr)^k=(1-x^{c+1})^k\cdot\frac1{(1-x)^k},$$
-and the convolution of the binomial expansion of $(1-x^{c+1})^k$ with {{ref:thm-neg}} is exactly the bounded stars and bars formula of C2.7.1. The algebra explains the signs: they are the signs of $(1-x^{c+1})^k$.
+and the convolution of the binomial expansion of $(1-x^{c+1})^k$ with {{ref:thm-neg}} is exactly the bounded stars and bars formula (C2.7.1). The algebra explains the signs: they are the signs of $(1-x^{c+1})^k$.
 
 {{item:ex-dice12}}
 
@@ -178,7 +178,7 @@ since the coefficient of $x^{n+1}$ in $xC(x)^2$ is $\sum_kC_kC_{n-k}$ by {{ref:t
 {{item:p-pf}}`
     },
     "C2.8.4": {
-      body: String.raw`A __partition__ of $n$ is a way of writing $n$ as a sum of positive integers, its __parts__, in which the order does not matter: $4=3+1=1+3$ is one partition. Write $p(n)$ for the number of partitions of $n$, with $p(0)=1$. Unlike the compositions of C1.3.3, partitions have no simple formula; generating functions are how they are counted.
+      body: String.raw`A __partition__ of $n$ is a way of writing $n$ as a sum of positive integers, its __parts__, in which the order does not matter: $4=3+1=1+3$ is one partition. Write $p(n)$ for the number of partitions of $n$, with $p(0)=1$. Unlike the compositions of Section C1.3.3, partitions have no simple formula; generating functions are how they are counted.
 
 A partition is decided by how many times each size $k$ is used, and these multiplicities are independent choices. Using the part $k$ some $m$ times contributes $mk$ to the total, so the list for size $k$ is $1+x^k+x^{2k}+\cdots=\frac1{1-x^k}$.
 
@@ -201,7 +201,7 @@ Draw a partition as rows of dots, one row per part, longest first: its __Ferrers
 
 {{fig:ferrers}}
 
-:::theorem thm-conj | Conjugation | conjugate partition; Ferrers diagram; at most k parts
+:::theorem thm-conj | Conjugation | ; conjugate partition; Ferrers diagram; at most k parts
 The partitions of $n$ into at most $k$ parts are as many as the partitions of $n$ with every part at most $k$. Their generating function is $\prod_{j=1}^{k}\frac1{1-x^j}$.
 :::
 
@@ -447,7 +447,7 @@ $$T(x)=\frac1{1-2x-3x^2}=\frac{1}{(1-3x)(1+x)}.$$
 
 __Partial fractions.__ $\frac1{(1-3x)(1+x)}=\frac{3/4}{1-3x}+\frac{1/4}{1+x}$ (check at $x=0$: $\frac34+\frac14=1$). Each term is a geometric series, so
 $$t_n=\frac34\cdot3^n+\frac14(-1)^n=\frac{3^{n+1}+(-1)^n}{4}.$$
-Check: $t_0=1$, $t_1=2$, $t_2=7$ ($4$ square pairs and $3$ dominoes). The roots $3$ and $-1$ are the roots of the characteristic equation $t^2=2t+3$ of A2.10.
+Check: $t_0=1$, $t_1=2$, $t_2=7$ ($4$ square pairs and $3$ dominoes). The roots $3$ and $-1$ are the roots of the characteristic equation $t^2=2t+3$ of Chapter A2.10.
 
 {{fig:last-tile}}`
     },
@@ -455,7 +455,7 @@ Check: $t_0=1$, $t_1=2$, $t_2=7$ ($4$ square pairs and $3$ dominoes). The roots 
       kind: "example",
       title: "A generating function from a state graph",
       problem: String.raw`Find the generating function of the number of strings of $H$ and $T$ of length $n$ with no two consecutive $H$'s.`,
-      solution: String.raw`__States.__ As in C2.6.3, the state is whether the string ends in $H$. Let $A(x)$ count the strings ending in $T$, together with the empty string, and $B(x)$ those ending in $H$. A $T$ may follow anything; an $H$ may follow only a string in $A$. So
+      solution: String.raw`__States.__ As in Section C2.6.3, the state is whether the string ends in $H$. Let $A(x)$ count the strings ending in $T$, together with the empty string, and $B(x)$ those ending in $H$. A $T$ may follow anything; an $H$ may follow only a string in $A$. So
 $$A=1+x(A+B),\qquad B=xA.$$
 
 __Solve.__ Substituting, $A=1+xA+x^2A$, so $A=\frac1{1-x-x^2}$ and $B=\frac{x}{1-x-x^2}$. The answer is

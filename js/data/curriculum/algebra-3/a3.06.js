@@ -33,7 +33,7 @@ A first-order linear recurrence has the form
 $$x_{n+1}=c_nx_n+d_n.$$
 When $c_n$ is a constant, Chapter A2.10 solves it. When $c_n$ changes with $n$, divide by the product of the multipliers so far.
 
-:::theorem normalize | Normalizing by a product | integrating factor
+:::theorem normalize | Normalizing by a product | ; integrating factor
 Suppose $c_0,c_1,c_2,\ldots$ are all nonzero, and put $P_0=1$ and $P_n=c_0c_1\cdots c_{n-1}$. Then $y_n=\dfrac{x_n}{P_n}$ satisfies $y_{n+1}=y_n+\dfrac{d_n}{P_{n+1}}$, so
 $$x_n=P_n\left(x_0+\sum_{k=0}^{n-1}\frac{d_k}{P_{k+1}}\right).$$
 :::
@@ -133,7 +133,7 @@ $$a_{n+1}^2-c\,a_na_{n+1}+a_n^2=k.$$
 Fix $n$. The relation at the pair $(a_{n-1},a_n)$ and at the pair $(a_n,a_{n+1})$ says that both $a_{n-1}$ and $a_{n+1}$ are roots of
 $$t^2-c\,a_nt+\left(a_n^2-k\right)=0.$$
 
-:::theorem neighbors | Two neighbors as two roots | conserved quadratic relation
+:::theorem neighbors | Two neighbors as two roots | ; conserved quadratic relation
 If consecutive terms satisfy $a_{n+1}^2-c\,a_na_{n+1}+a_n^2=k$ and $a_{n-1}\ne a_{n+1}$, then
 $$\begin{gathered}a_{n+1}+a_{n-1}=c\,a_n\\\text{and}\quad a_{n+1}a_{n-1}=a_n^2-k.\end{gathered}$$
 :::
@@ -159,7 +159,7 @@ The hypothesis $a_{n-1}\ne a_{n+1}$ matters. The relation alone allows the seque
 
 A __state__ is whatever information determines the future: for a recurrence of order $3$ it is three consecutive terms. When the terms are residues modulo $m$, there are only finitely many states.
 
-:::theorem repeat | Finite states repeat | eventual periodicity
+:::theorem repeat | Finite states repeat | ; eventual periodicity
 Let $T$ map a finite set $S$ to itself, and let $s_{n+1}=T(s_n)$. Then the sequence is eventually periodic: for some $N$ and $p\ge1$, $s_{n+p}=s_n$ for all $n\ge N$. If $T$ is a bijection, it is periodic from the start.
 :::
 

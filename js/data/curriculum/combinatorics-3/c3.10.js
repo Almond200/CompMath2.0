@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.10"] = {
   title: "Advanced Expectation, Random Processes and Games",
   opening: {
-    body: String.raw`C2.10 computed expectations by linearity, waited for events by first-step analysis, measured spread by variance and split averages over cases. This chapter asks three sharper questions. How long does a process take on the paths where it succeeds? Is it certain to stop at all? And when we choose what to do along the way, which choice is best, and how do we know?
+    body: String.raw`Chapter C2.10 computed expectations by linearity, waited for events by first-step analysis, measured spread by variance and split averages over cases. This chapter asks three sharper questions. How long does a process take on the paths where it succeeds? Is it certain to stop at all? And when we choose what to do along the way, which choice is best, and how do we know?
 
 {{item:e-open}}
 

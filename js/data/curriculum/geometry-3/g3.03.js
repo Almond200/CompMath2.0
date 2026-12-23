@@ -42,7 +42,7 @@ p_1-p_2&=(x^2+y^2-r_1^2)\\
 &=2dx-d^2-r_1^2+r_2^2.
 \end{aligned}$$
 
-:::theorem axis | The difference of two powers | difference of powers
+:::theorem axis | The difference of two powers | ; difference of powers
 For two circles with distinct centers $d$ apart, set
 $$h=\frac{d^2+r_1^2-r_2^2}{2d}.$$
 In coordinates with the first center at the origin and the second at $(d,0)$,
@@ -83,7 +83,7 @@ Two known powers are worth a distance. In the next example the unknown circle is
     "G3.3.2": {
       body: String.raw`Three circles give three radical axes, one for each pair. If a point has $p_1=p_2$ and $p_2=p_3$, then $p_1=p_3$ as well, so any point on two of the axes is on the third. The question is whether two of the axes meet at all.
 
-:::theorem center | Radical center | radical center
+:::theorem center | Radical center | ; radical center
 Let three circles have noncollinear centers. Then their three radical axes pass through one point, the __radical center__, and it is the only point with equal power with respect to all three circles.
 :::
 
@@ -122,9 +122,9 @@ So the equation of the third axis is the sum of the other two equations, provide
 {{item:p-pumac5}}`
     },
     "G3.3.3": {
-      body: String.raw`A tangent segment from a point $P$ to a circle has squared length equal to the power of $P$. So a tangency is already an equal-power statement, and a common tangent of two circles gives two of them at once. We use the tangent lengths from G2.6.10 without deriving them again: for centers $d$ apart, an external common tangent has length $\sqrt{d^2-(r_1-r_2)^2}$, and an internal one has length $\sqrt{d^2-(r_1+r_2)^2}$.
+      body: String.raw`A tangent segment from a point $P$ to a circle has squared length equal to the power of $P$. So a tangency is already an equal-power statement, and a common tangent of two circles gives two of them at once. We use the tangent lengths from Section G2.6.10 without deriving them again: for centers $d$ apart, an external common tangent has length $\sqrt{d^2-(r_1-r_2)^2}$, and an internal one has length $\sqrt{d^2-(r_1+r_2)^2}$.
 
-:::theorem midtan | Midpoints of common tangents | midpoint of a common tangent
+:::theorem midtan | Midpoints of common tangents | ; midpoint of a common tangent
 Let a common tangent touch two circles at distinct points $M$ and $N$. Then the midpoint $K$ of $MN$ lies on the radical axis of the two circles.
 :::
 
@@ -159,7 +159,7 @@ In problems with several tangent lines, it pays to find the line of centers or t
     "G3.3.4": {
       body: String.raw`The converse of power of a point (G2.4.4) builds a circle from equal products. To use it outside the simplest pictures, we need signs. Fix an orientation on each line through $P$ and write $[PA]$ for the signed distance from $P$ to $A$. Then the product $[PA][PB]$ is negative exactly when $P$ lies between $A$ and $B$.
 
-:::theorem signed | Concyclic points from signed products | signed products
+:::theorem signed | Concyclic points from signed products | ; signed products
 Let lines $AB$ and $CD$ be distinct and meet at $P$, where $P$ is none of $A,B,C,D$. If $[PA][PB]=[PC][PD]$, then $A,B,C,D$ lie on one circle.
 :::
 
@@ -192,7 +192,7 @@ The next example has a tempting order that turns out to be impossible.
     "G3.3.5": {
       body: String.raw`Circles that touch a line and each other form chains, and a chain is controlled by one distance.
 
-:::theorem chain | Two touching circles on a line | contact distance
+:::theorem chain | Two touching circles on a line | ; contact distance
 Two circles of radii $a$ and $b$ lie on the same side of a line, touch it, and touch each other externally. Then their points of contact with the line are $2\sqrt{ab}$ apart.
 :::
 
@@ -234,7 +234,7 @@ that is, $k_3=k_1+k_2+2\sqrt{k_1k_2}$ for two circles, a line and the circle in 
 
 For four mutually touching circles, __Descartes' theorem__ states
 $$(k_1+k_2+k_3+k_4)^2=2(k_1^2+k_2^2+k_3^2+k_4^2),$$
-where a circle that encloses the other three gets negative curvature. A proof by inversion appears in G3.9. Solving for $k_4$ gives two roots,
+where a circle that encloses the other three gets negative curvature. A proof by inversion appears in Chapter G3.9. Solving for $k_4$ gives two roots,
 $$k_4=k_1+k_2+k_3\pm2\sqrt{k_1k_2+k_2k_3+k_3k_1}.$$
 With a line as one of the four, say $k_3=0$, this becomes $k_4=k_1+k_2\pm2\sqrt{k_1k_2}$, which is the chain relation together with its far-side partner.
 
@@ -259,7 +259,7 @@ Let $D,E,F$ lie on lines $BC,CA,AB$, distinct from the vertices. Suppose the cir
 
 {{fig:miquel}}
 
-__Proof.__ We use directed angles from G3.1.1, so the proof does not depend on where the points lie. In {{ref:fig:miquel}}, the lines $EA$ and $EC$ are the same line, and so are $FA,FB$ and $DB,DC$. Equal directed angles on the same chord of a circle give
+__Proof.__ We use directed angles from Section G3.1.1, so the proof does not depend on where the points lie. In {{ref:fig:miquel}}, the lines $EA$ and $EC$ are the same line, and so are $FA,FB$ and $DB,DC$. Equal directed angles on the same chord of a circle give
 
 $$\begin{aligned}
 \measuredangle MEC&=\measuredangle MEA\\
@@ -269,7 +269,7 @@ $$\begin{aligned}
 &=\measuredangle MDC.
 \end{aligned}$$
 
-The second equality uses the circle $AEFM$ and the fourth uses the circle $BFDM$. The chord $MC$ is therefore seen at the same directed angle from $E$ and from $D$, so $M,C,E,D$ are concyclic by G3.1.1. $\square$
+The second equality uses the circle $AEFM$ and the fourth uses the circle $BFDM$. The chord $MC$ is therefore seen at the same directed angle from $E$ and from $D$, so $M,C,E,D$ are concyclic (G3.1.1). $\square$
 
 The excluded coincidences behave differently. If $M=D$, for example, the circle $AEF$ already passes through $D$, and the claim says only that $D$ is on circle $CDE$. Each such case is checked directly rather than by the angle chain, which would use a line through two equal points.
 
@@ -294,7 +294,7 @@ Because the proof used directed angles, it holds when $D,E,F$ lie on the extensi
     "G3.3.7": {
       body: String.raw`Write a circle in normalized form $F(x,y)=x^2+y^2+Dx+Ey+G=0$ and a line as $L(x,y)=ax+by+c=0$ with $a,b$ not both zero. For each real number $t$, the equation $F+tL=0$ is again normalized, so it describes a circle, a single point or nothing.
 
-:::theorem coaxial | Circles sharing an axis | coaxial family
+:::theorem coaxial | Circles sharing an axis | ; coaxial family
 Every member of $F+tL=0$ with $t\ne0$ has radical axis $L=0$ with $F=0$. Conversely, if a second normalized equation $F'=0$, different from $F=0$, has radical axis $L=0$ with $F=0$, then $F'=F+tL$ for some $t\ne0$.
 :::
 
@@ -340,7 +340,7 @@ Squaring a center-distance equation gives $u^2+v^2$ plus lower terms, and every 
 
 ### Centers of similarity
 
-:::theorem hom | Where common tangents meet | centers of similarity
+:::theorem hom | Where common tangents meet | ; centers of similarity
 Let two circles have centers $O_1,O_2$ and different radii $r_1,r_2$. The external common tangents meet at the point $E$ of line $O_1O_2$ outside the segment with $EO_1:EO_2=r_1:r_2$. The internal common tangents meet at the point $I$ of the segment with $IO_1:IO_2=r_1:r_2$.
 :::
 
@@ -350,7 +350,7 @@ __Proof.__ On a common tangent through $E$, drop perpendiculars from both center
 
 These are the centers of the two homotheties (G2.12.1) taking one circle to the other. For equal radii the external tangents are parallel and $E$ does not exist, while $I$ is the midpoint of $O_1O_2$.
 
-Locating a center of similarity is often faster than computing distances directly, because one ratio replaces a pair of right triangles. The next chapter, G3.4, builds a whole theory of such maps.
+Locating a center of similarity is often faster than computing distances directly, because one ratio replaces a pair of right triangles. The next chapter, Chapter G3.4, builds a whole theory of such maps.
 
 ### Practice
 

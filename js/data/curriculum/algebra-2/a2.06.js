@@ -24,7 +24,7 @@ Section A2.6.1 sets out the four forms of a quadratic and what each one shows. S
     "A2.6.1": {
       body: String.raw`A quadratic function is $f(x)=ax^2+bx+c$ with $a\ne0$. Its graph is a parabola (A1.6.2), and three numbers determine it. There are several useful ways to choose the three numbers, and each puts different information in plain view.
 
-:::theorem thm-forms | Forms of a quadratic | forms of a quadratic
+:::theorem thm-forms | Forms of a quadratic | ; forms of a quadratic
 Let $f(x)=ax^2+bx+c$ with $a\ne0$, and let $\Delta=b^2-4ac$.
 1. (Vertex form) $f(x)=a(x-h)^2+k$, where $h=-\dfrac b{2a}$ and $k=f(h)=-\dfrac{\Delta}{4a}$.
 2. (Factored form) $f(x)=a(x-r_1)(x-r_2)$ with real numbers $r_1$, $r_2$ exactly when $\Delta\ge0$, and then $r_1$ and $r_2$ are the roots of $f$.
@@ -73,7 +73,7 @@ The graph shows the four forms of one function ({{ref:fig:forms}}). A problem ab
     "A2.6.2": {
       body: String.raw`The vertex form shows the whole shape of the graph: a parabola falls to its vertex and then rises (or the reverse), and two inputs at the same distance from the axis give the same value. Section A2.5.1 gives the words for this.
 
-:::theorem thm-vertex | Monotonicity of a quadratic | monotonicity of a quadratic
+:::theorem thm-vertex | Monotonicity of a quadratic | the monotonicity of a quadratic
 Let $f(x)=a(x-h)^2+k$ with $a>0$.
 1. $f$ is decreasing on $(-\infty,h]$ and increasing on $[h,\infty)$. Its least value is $k=f(h)$, and it has no greatest value.
 2. For any $u$ and $v$, $f(u)<f(v)$ exactly when $|u-h|<|v-h|$: of two inputs, the one nearer the axis gives the smaller value.
@@ -87,7 +87,7 @@ __Proof.__ Write $f(x)=a\,|x-h|^2+k$. The function $d\mapsto ad^2$ is increasing
 
 ### Extreme values on an interval
 
-:::corollary cor-interval | Extreme values on an interval | extreme values of a quadratic on an interval
+:::corollary cor-interval | Extreme values on an interval | ; extreme values of a quadratic on an interval
 Let $f(x)=a(x-h)^2+k$ with $a>0$, on an interval $[m,n]$.
 1. If $h$ lies in $[m,n]$, the least value is $k=f(h)$; otherwise it is the value at the endpoint nearer to $h$.
 2. The greatest value is the value at the endpoint farther from $h$ (at both, if they are equally far).
@@ -121,7 +121,7 @@ When an expression is a quadratic in some other quantity $u$, the vertex still d
 
 Many problems ask not for the roots but for where they are: on which side of a number, or inside an interval. The sign of $f$ at that number decides.
 
-:::theorem thm-loc | Locating the roots | location of the roots of a quadratic
+:::theorem thm-loc | Locating the roots | ; location of the roots of a quadratic
 Let $f(x)=ax^2+bx+c$ with $a>0$, let $h=-\dfrac b{2a}$, and let $m<n$.
 1. $f(m)<0$ exactly when $f$ has two real roots $r_1<r_2$ with $r_1<m<r_2$.
 2. Both roots are real and greater than $m$ (equal roots allowed) exactly when $\Delta\ge0$, $h>m$ and $f(m)>0$.
@@ -157,7 +157,7 @@ A number between the roots is a number where the graph is below the axis ({{ref:
     "A2.6.3": {
       body: String.raw`When the coefficients are integers and the roots, or the values, must be integers too, the algebra of quadratics meets the number theory of Volume I.
 
-:::theorem thm-int | Rational and integer roots | rational and integer roots of a quadratic
+:::theorem thm-int | Rational and integer roots | ; rational and integer roots of a quadratic
 Let $f(x)=ax^2+bx+c$ with integers $a\ne0$, $b$, $c$.
 1. The roots of $f$ are rational exactly when $\Delta=b^2-4ac$ is a perfect square.
 2. If $a=1$ and one root is an integer, so is the other.
@@ -181,7 +181,7 @@ Three methods do most of the work.
 
 A quadratic can take an integer value at every integer without having integer coefficients: $\frac{x(x-1)}2=\frac12x^2-\frac12x$ counts pairs and is always an integer.
 
-:::theorem thm-intval | Integer-valued quadratics | integer-valued quadratic
+:::theorem thm-intval | Integer-valued quadratics | ; integer-valued quadratic
 For $f(x)=ax^2+bx+c$ with real coefficients, the following are equivalent:
 1. $f(n)$ is an integer for every integer $n$;
 2. $f(-1)$, $f(0)$ and $f(1)$ are integers;
@@ -215,7 +215,7 @@ The quadratic $x^2+x+41$ is prime at $x=0,1,\dots,39$, but $40^2+40+41=41^2$. No
     "A2.6.4": {
       body: String.raw`A quadratic can be an instrument rather than the object of a problem: build one from the data, and use what is true of every quadratic.
 
-:::theorem thm-nonneg | Nonnegative quadratics | nonnegative quadratic
+:::theorem thm-nonneg | Nonnegative quadratics | ; nonnegative quadratic
 Let $f(x)=ax^2+bx+c$ with real coefficients and $\Delta=b^2-4ac$. Then $f(x)\ge0$ for every real $x$ exactly when either $a>0$ and $\Delta\le0$, or $a=b=0$ and $c\ge0$. When $a>0$, $f(x)>0$ for every $x$ exactly when $\Delta<0$.
 :::
 

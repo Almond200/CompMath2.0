@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.5"] = {
   title: "Advanced Recurrences, State Models and Transfer Matrices",
   opening: {
-    body: String.raw`C2.5 and C2.6 built recurrences from states: enough information about the past to decide what may come next, merged when two states behave alike, and on a ring counted by the trace of a matrix. This chapter asks what a state model must remember when the count carries a weight, when the history closes up on itself, and when two states are merged into one.
+    body: String.raw`Chapters C2.5 and C2.6 built recurrences from states: enough information about the past to decide what may come next, merged when two states behave alike, and on a ring counted by the trace of a matrix. This chapter asks what a state model must remember when the count carries a weight, when the history closes up on itself, and when two states are merged into one.
 
 {{item:e-open}}
 

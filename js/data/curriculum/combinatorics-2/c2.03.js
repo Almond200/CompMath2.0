@@ -23,7 +23,7 @@ This chapter is about two such moves. Section C2.3.1 makes the matching precise:
   },
   sections: {
     "C2.3.1": {
-      body: String.raw`:::definition def-bij | Bijection | bijection; one-to-one correspondence
+      body: String.raw`:::definition def-bij | Bijection | ; bijection; one-to-one correspondence
 A __bijection__ from a set $A$ to a set $B$ is a mapping $f:A\to B$ such that every element of $B$ is the image of exactly one element of $A$.
 :::
 
@@ -39,7 +39,7 @@ Both conditions are needed. The first alone shows that $f$ never merges two elem
 
 The opening's matching works for any $n$ and $k$. Section C1.3.1 counted these sets by placing the chosen numbers in the gaps; here the two maps are explicit.
 
-:::theorem thm-shift | Subsets with no two consecutive elements | the shift bijection
+:::theorem thm-shift | Subsets with no two consecutive elements | ; the shift bijection
 The $k$-element subsets of $\{1,\dots,n\}$ with no two consecutive elements are in bijection with all $k$-element subsets of $\{1,\dots,n-k+1\}$. There are $\binom{n-k+1}k$ of them.
 :::
 
@@ -49,7 +49,7 @@ The same shift with the signs reversed turns repetition into distinctness.
 
 {{item:c-msets}}
 
-In general, adding $0,1,\dots,k-1$ to the entries of $a_1\le a_2\le\dots\le a_k$ matches the $k$-element multisets from $\{1,\dots,n\}$ with the $k$-element subsets of $\{1,\dots,n+k-1\}$. This gives the stars-and-bars count $\binom{n+k-1}k$ of C1.3.3 a second time.
+In general, adding $0,1,\dots,k-1$ to the entries of $a_1\le a_2\le\dots\le a_k$ matches the $k$-element multisets from $\{1,\dots,n\}$ with the $k$-element subsets of $\{1,\dots,n+k-1\}$. This gives the stars-and-bars count $\binom{n+k-1}k$ of Section C1.3.3 a second time.
 
 A bijection often hides inside a strange-looking count. The first step is to say what is being counted.
 
@@ -80,7 +80,7 @@ The inverse map is where the work is when the forward map is obvious. In the nex
     "C2.3.2": {
       body: String.raw`The second way to avoid a direct count is to count one collection twice. Suppose every pair in some collection joins an element of a set $A$ to an element of a set $B$: a student and a club the student belongs to, a line and a point on it. The collection can be counted from either side.
 
-:::theorem thm-double | Double counting | double counting
+:::theorem thm-double | Double counting | ; double counting
 Let $R$ be a set of pairs $(a,b)$ with $a\in A$ and $b\in B$. For $a\in A$ let $r(a)$ be the number of pairs in $R$ whose first entry is $a$, and for $b\in B$ let $c(b)$ be the number whose second entry is $b$. Then
 $$\sum_{a\in A}r(a)=|R|=\sum_{b\in B}c(b).$$
 :::
@@ -169,7 +169,7 @@ The square has $4$ rotations, but $6/4$ is not even a whole number. The patterns
 
 When is the division right? Call a set of motions of a figure a __group__ when it contains the identity and the inverse of each of its motions, and the composite of any two of its motions. The rotations of a square are a group, and so are its rotations and reflections together.
 
-:::theorem thm-classes | Classes when nothing is fixed | equal classes
+:::theorem thm-classes | Classes when nothing is fixed | ; equal classes
 Let $G$ be a finite group of motions acting on a set $X$ of configurations. If no motion other than the identity fixes any configuration, then every class has exactly $|G|$ members, and the number of classes is $|X|/|G|$.
 :::
 
@@ -202,7 +202,7 @@ For $1\le k\le n$, $\displaystyle k\binom nk=n\binom{n-1}{k-1}$.
 
 __Proof.__ Count the $k$-person committees from $n$ people with one member marked as chair. Choosing the committee and then its chair gives $\binom nk\cdot k$. Choosing the chair from all $n$ people and then the other $k-1$ members from the remaining $n-1$ gives $n\binom{n-1}{k-1}$. $\square$
 
-:::corollary cor-ksum | Total size of all subsets | the total size of all subsets
+:::corollary cor-ksum | Total size of all subsets | ; the total size of all subsets
 For $n\ge1$, $\displaystyle\sum_{k=0}^{n}k\binom nk=n\,2^{n-1}$.
 :::
 
@@ -245,7 +245,7 @@ Every permutation of a finite set splits the set into disjoint cycles. The cycle
 
 __Proof.__ The cycle through $i$ is the set of numbers $i,\sigma(i),\sigma^2(i),\dots$, which returns to $i$ as shown above. If $j$ lies in the cycle through $i$, then following $\sigma$ from $j$ runs through the same cycle, so the cycle through $j$ is the cycle through $i$. So two cycles are equal or disjoint, and every number lies in one. The cycle through $i$ is forced, one entry after another, by $\sigma$. $\square$
 
-:::theorem thm-order | Order of a permutation | the order of a permutation
+:::theorem thm-order | Order of a permutation | ; the order of a permutation
 The least $k\ge1$ with $\sigma^k$ equal to the identity is the least common multiple of the lengths of the cycles of $\sigma$.
 :::
 
@@ -257,7 +257,7 @@ __Proof.__ On a cycle of length $L$, $\sigma$ moves each number one place around
 
 The __cycle type__ of a permutation lists how many cycles it has of each length.
 
-:::theorem thm-type | Permutations of a given cycle type | the cycle-type count
+:::theorem thm-type | Permutations of a given cycle type | ; the cycle-type count
 If $m_j$ is the number of cycles of length $j$, with $\sum jm_j=n$, then the number of permutations of $\{1,\dots,n\}$ of that type is
 $$\frac{n!}{\prod_j j^{m_j}\,m_j!}.$$
 :::

@@ -26,6 +26,7 @@ No textbook work is running (2026-12-23). All twelve books are written, audited 
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | References to earlier theorems and lessons as ordinary sentences, all twelve books | [#693](https://github.com/Almond200/CompMath2.0/pull/693) | 2026-12-23 |
 | Claude | "About this lesson" and one Practice heading in every lesson, prerequisites tagged for all 812, who each book is for, wrong chapter references | [#691](https://github.com/Almond200/CompMath2.0/pull/691) | 2026-12-23 |
 | Claude | The twelve textbooks replace the thirteen old ones in the app; the old ones move to `archive/old-textbooks/`; `#/preview` removed | #687 | 2026-12-23 |
 | Claude | Final consistency audit of all twelve books: spelling, register, prompts, closes, reference cards, proofs, Optional markers, hints, order of difficulty ([findings](curriculum/reviews/consistency-audit.md)) | [#683](https://github.com/Almond200/CompMath2.0/pull/683), [#685](https://github.com/Almond200/CompMath2.0/pull/685) | 2026-12-23 |

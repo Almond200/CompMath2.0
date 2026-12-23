@@ -154,7 +154,8 @@
 .cp-refresher details { margin-bottom: .5em; }
 .cp-toc-d .cp-ref { font-weight: 600; }
 .cp-toc-matter .lb-lessons { padding-left: calc(2.2em + 10px); }
-@media (max-width: 760px) { .cp-toc-d { padding-left: 1.2em; } .cp-toc-matter .lb-lessons { padding-left: var(--sp-1); } }
+/* Room for a two-digit chapter number (C3.10) beside its title. */
+@media (max-width: 760px) { .cp-toc .bk-toc-chh { grid-template-columns: 3em minmax(0, 1fr); } .cp-toc-d { padding-left: 1.2em; } .cp-toc-matter .lb-lessons { padding-left: var(--sp-1); } }
 /* Glossary, indexes and sources: a letter bar, letter headings, and compact rows. */
 .cp-az { margin: 4px 0 6px; line-height: 2; }
 .cp-az .cp-ref { display: inline-block; min-width: 1.4em; text-align: center; }

@@ -29,7 +29,7 @@ Geometry II gave you mass points, Ceva, Stewart, the nine-point circle and the s
 
 - Mass points, Ceva and Menelaus, Stewart and the cevian ratio sum (G2.8.2–5).
 - Inscribed angles and power of a point (G2.2.1–5), the extended sine law and the cosine law (G2.7.3–5), area and radius relations (G2.7.7).
-- Triangle centers (G2.8.1), distances to the sides and the symmedian (G2.8.7–8). The second pass in G2.8.6 meets the Euler line, the nine-point circle and the excircles; it helps, but this chapter rebuilds what it uses.
+- Triangle centers (G2.8.1), distances to the sides and the symmedian (G2.8.7–8). The second pass in Section G2.8.6 meets the Euler line, the nine-point circle and the excircles; it helps, but this chapter rebuilds what it uses.
 - Vectors, dot products, projections and area by determinants (G2.13.1–5).
 - Directed angles and chords (G3.1.1), a ratio carried by a parallel (G3.1.2) and a circle found from two right angles (G3.1.3).
 - The double-angle formulas (A2.17.1, A2.17.5).`
@@ -40,7 +40,7 @@ Geometry II gave you mass points, Ceva, Stewart, the nine-point circle and the s
 
 {{fig:line}}
 
-The mass-point rule from G2.8.2 puts masses at $B$ and $C$ inversely proportional to $BD$ and $DC$. Between the endpoints, $BD=4$ and $DC=2$ give masses $1$ and $2$, so $D=\tfrac13B+\tfrac23C$. Now try the same rule for the point $E$ beyond $C$ in {{ref:fig:line}}, where $BE=8$ and $EC=2$. Masses $2$ and $8$ give the average $\tfrac15B+\tfrac45C$, which is $4.8$ units from $B$. That point is between $B$ and $C$, but $E$ is not. Positive masses can only produce points between their endpoints, so the rule has quietly put the point in the wrong order.
+The mass-point rule from Section G2.8.2 puts masses at $B$ and $C$ inversely proportional to $BD$ and $DC$. Between the endpoints, $BD=4$ and $DC=2$ give masses $1$ and $2$, so $D=\tfrac13B+\tfrac23C$. Now try the same rule for the point $E$ beyond $C$ in {{ref:fig:line}}, where $BE=8$ and $EC=2$. Masses $2$ and $8$ give the average $\tfrac15B+\tfrac45C$, which is $4.8$ units from $B$. That point is between $B$ and $C$, but $E$ is not. Positive masses can only produce points between their endpoints, so the rule has quietly put the point in the wrong order.
 
 ### Signed division
 
@@ -62,7 +62,7 @@ The same numbers come from areas. Join both points to a vertex $A$ off the line.
 
 A point $P$ in the plane is described the same way, with one more weight.
 
-:::definition weights | Signed area coordinates | area coordinates
+:::definition weights | Signed area coordinates | ; area coordinates
 For a nondegenerate triangle $ABC$ and any point $P$, set
 $$\alpha=\frac{[PBC]_s}{[ABC]_s},\quad \beta=\frac{[PCA]_s}{[ABC]_s},\quad \gamma=\frac{[PAB]_s}{[ABC]_s},$$
 using oriented areas in the order written. The triple $(\alpha,\beta,\gamma)$ is the triple of __area coordinates__ (normalized barycentric coordinates) of $P$.
@@ -72,7 +72,7 @@ using oriented areas in the order written. The triple $(\alpha,\beta,\gamma)$ is
 
 The three small triangles in {{ref:fig:weights}} fill $ABC$ when $P$ is inside, so the weights are positive and add to one. Outside, one or two of the areas change orientation and the matching weights become negative, but the sum is still one, because the three oriented areas always add to $[ABC]_s$ (G2.13.4).
 
-:::theorem recon | Reconstruction from area coordinates | reconstruction
+:::theorem recon | Reconstruction from area coordinates | ; reconstruction
 Every point satisfies $P=\alpha A+\beta B+\gamma C$ with $\alpha+\beta+\gamma=1$. Conversely, if $P=\alpha' A+\beta' B+\gamma' C$ with $\alpha'+\beta'+\gamma'=1$, then $(\alpha',\beta',\gamma')$ are the area coordinates of $P$.
 :::
 
@@ -91,7 +91,7 @@ Four special cases deserve separate words.
 
 {{fig:parallel}}
 
-Look at the point with weights $(1,1,-1)$ in {{ref:fig:parallel}}. It is $P=A+B-C$, so the displacement from $A$ to $P$ equals the displacement from $C$ to $B$. A search for where $AP$ crosses $BC$ would fail, and the zero pair sum warns us in advance. Notice that the weights of $P$ still add to one: $P$ is an honest point and only the cevian direction is special. In G3.7.2 we will meet triples whose total is zero, and there the triple itself is a direction rather than a point. Until then every triple in this book adds to one.
+Look at the point with weights $(1,1,-1)$ in {{ref:fig:parallel}}. It is $P=A+B-C$, so the displacement from $A$ to $P$ equals the displacement from $C$ to $B$. A search for where $AP$ crosses $BC$ would fail, and the zero pair sum warns us in advance. Notice that the weights of $P$ still add to one: $P$ is an honest point and only the cevian direction is special. In Section G3.7.2 we will meet triples whose total is zero, and there the triple itself is a direction rather than a point. Until then every triple in this book adds to one.
 
 {{item:c-pair}}
 
@@ -122,14 +122,14 @@ So $I$ has area coordinates $(a,b,c)/(2s)$. The useful idea is to put the origin
 
 Take any point $P$ with area coordinates $(\alpha,\beta,\gamma)$. In $R^2-|P|^2$ write $R^2$ as $R^2(\alpha+\beta+\gamma)^2$ and $|P|^2$ as $|\alpha A+\beta B+\gamma C|^2$. The squared terms cancel because $|A|^2=R^2$. The coefficient of $2\beta\gamma$ is $R^2-B\cdot C$, and $2R^2-2B\cdot C=|B-C|^2=a^2$. The other two pairs work the same way.
 
-:::theorem leibniz | Distance from the circumcenter | circumcenter distance
+:::theorem leibniz | Distance from the circumcenter | ; circumcenter distance
 If $P$ has area coordinates $(\alpha,\beta,\gamma)$, then
 $$R^2-OP^2=\beta\gamma\,a^2+\gamma\alpha\,b^2+\alpha\beta\,c^2.$$
 :::
 
 The right side uses only side lengths and weights, so no vertex coordinates are needed. At $I$ it is $abc(a+b+c)/(2s)^2=abc/(2s)$. With $abc=4RK$ and $K=rs$ (G2.7.7) this is $2Rr$.
 
-:::theorem euler | Euler's incenter relation | incenter relation
+:::theorem euler | Euler's incenter relation | ; incenter relation
 For every nondegenerate triangle, $OI^2=R(R-2r)$. In particular $R\ge2r$, with equality exactly for an equilateral triangle.
 :::
 
@@ -153,7 +153,7 @@ This is the exradius formula (recalled in G2.8.6 for readers of that second pass
 
 $$R^2-OJ^2=\frac{-abc}{2(s-a)}=-2Rr_a.$$
 
-:::theorem euler-ex | The excenter relation | excenter relation
+:::theorem euler-ex | The excenter relation | ; excenter relation
 The excenter $I_a$ opposite $A$ (the point $J$ above) satisfies $OI_a^2=R^2+2Rr_a$.
 :::
 
@@ -174,7 +174,7 @@ We first look at one special pedal triangle, the one belonging to the orthocente
 
 ### Feet as midpoints
 
-There is a circle through the three altitude feet, the nine-point circle; if you read the second pass of G2.8.6 you have met it. We build it here from the reflections. A midpoint is easier to put on a circle than a foot, because a midpoint suggests a dilation of factor $1/2$. Can we make each foot a midpoint?
+There is a circle through the three altitude feet, the nine-point circle; if you read the second pass of Section G2.8.6 you have met it. We build it here from the reflections. A midpoint is easier to put on a circle than a foot, because a midpoint suggests a dilation of factor $1/2$. Can we make each foot a midpoint?
 
 {{fig:nine}}
 
@@ -182,7 +182,7 @@ Reflect $H$ across $BC$ to $T$, as in {{ref:fig:nine}}. The foot $D$ is the midp
 
 {{item:c-half}}
 
-:::theorem nine | Nine points by a half-scale map | half-scale construction
+:::theorem nine | Nine points by a half-scale map | ; half-scale construction
 In a nondegenerate triangle the dilation about $H$ with factor $1/2$ sends the circumcircle to a circle with center $N$, the midpoint of $OH$, and radius $R/2$. The image circle passes through the altitude feet, the three side midpoints and the midpoints of $AH,BH,CH$. Some of these points can coincide.
 :::
 
@@ -192,7 +192,7 @@ __Proof.__ The reflected points give the feet, and the vertices give the midpoin
 
 Now let $P$ be any point with area coordinates $(\alpha,\beta,\gamma)$. Keep the order $D,E,F$ even when a foot falls on an extension, and measure each distance to a side with a sign.
 
-:::definition height | Signed height | signed height
+:::definition height | Signed height | ; signed height
 Let $d_a$ be the distance from $P$ to line $BC$, taken positive on the side containing $A$ and negative on the other side. Define $d_b$ and $d_c$ the same way.
 :::
 
@@ -214,7 +214,7 @@ $$d_bd_c\sin A=\frac{4K^2\beta\gamma}{bc}\cdot\frac{a}{2R}=\frac{K\beta\gamma a^
 
 Add the three terms and use {{ref:leibniz}}.
 
-:::theorem pedal | Signed pedal area | pedal area formula
+:::theorem pedal | Signed pedal area | the pedal area formula
 For any point $P$, the pedal triangle $DEF$ satisfies
 $$\frac{[DEF]_s}{[ABC]_s}=\frac{R^2-OP^2}{4R^2}.$$
 :::
@@ -275,7 +275,7 @@ The two points on the line, $4$ and $12$, are the ends of a diameter. That is no
 
 Take any $P$ off the line with $PA/PB=2$, as in {{ref:fig:apol}}. The internal bisector of $\angle APB$ meets $AB$ at a point dividing it in the ratio $PA:PB=2:1$ (the bisector theorem). That is the fixed point $L=4$. The external bisector at $P$ meets line $AB$ at a point $T$ with $TA:TB=2:1$, which is the fixed point $12$. The two bisectors are perpendicular, so $\angle LPT=90^\circ$ and $P$ lies on the circle with diameter $LT$.
 
-:::theorem locus | Apollonius circle | ratio locus
+:::theorem locus | Apollonius circle | ; ratio locus
 For distinct points $A,B$ and $k>0$ with $k\ne1$, the points $P$ with $PA/PB=k$ form the circle whose diameter has endpoints dividing $AB$ internally and externally in the ratio $k:1$. For $k=1$ the locus is the perpendicular bisector of $AB$.
 :::
 
@@ -327,7 +327,7 @@ PB^2+PC^2&=|v-u|^2+|v+u|^2\\
 PB^2-PC^2&=-4\,u\cdot v.
 \end{aligned}$$
 
-The first line is the median identity of G2.5.5. It says that a fixed sum of squares puts $P$ on a circle about $M$, which shrinks to $M$ at the smallest possible sum and is empty below it. The second says a fixed difference puts $P$ on a line perpendicular to $BC$, because $u\cdot v$ is a multiple of the projection of $v$ onto $BC$.
+The first line is the median identity (G2.5.5). It says that a fixed sum of squares puts $P$ on a circle about $M$, which shrinks to $M$ at the smallest possible sum and is empty below it. The second says a fixed difference puts $P$ on a line perpendicular to $BC$, because $u\cdot v$ is a multiple of the projection of $v$ onto $BC$.
 
 {{item:e-projection}}
 
@@ -360,7 +360,7 @@ $$EF=a\cos A,$$
 
 and the altitude from $A$ to $EF$ is $\cos A$ times the altitude $AD$. So a ratio of two altitudes from $A$ is enough to recover $\cos A$.
 
-:::theorem orthic-perimeter | Perimeter of the orthic triangle | orthic perimeter
+:::theorem orthic-perimeter | Perimeter of the orthic triangle | ; orthic perimeter
 In an acute triangle the orthic triangle has sides $a\cos A$, $b\cos B$, $c\cos C$ and perimeter $2K/R$.
 :::
 
@@ -439,12 +439,12 @@ $$\frac{BD}{DC}=\frac{c\sin\angle BAD}{b\sin\angle DAC},\qquad \frac{BE}{EC}=\fr
 
 Since $\angle BAD=\angle EAC$ and $\angle DAC=\angle BAE$, the sines cancel in the product.
 
-:::theorem isogonal-product | Product of isogonal ratios | isogonal ratio product
+:::theorem isogonal-product | Product of isogonal ratios | ; isogonal ratio product
 If $D$ and $E$ lie on segment $BC$ and $AD,AE$ are isogonal, then
 $$\frac{BD}{DC}\cdot\frac{BE}{EC}=\frac{c^2}{b^2}.$$
 :::
 
-With $D$ the midpoint, $E$ is the foot of the symmedian and $BE/EC=c^2/b^2$, the ratio from G2.8.8. With $D$ on the bisector, $E=D$ and the ratio is $c/b$, as it should be. Several cevians that are conjugate to each other at once wait until G3.7.4.
+With $D$ the midpoint, $E$ is the foot of the symmedian and $BE/EC=c^2/b^2$, the ratio from Section G2.8.8. With $D$ on the bisector, $E=D$ and the ratio is $c/b$, as it should be. Several cevians that are conjugate to each other at once wait until Section G3.7.4.
 
 {{item:e-sym}}
 

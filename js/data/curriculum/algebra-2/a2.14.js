@@ -42,7 +42,7 @@ __Proof.__ Parts 1 and 2 hold because the canceled factors are nonzero at every 
 $$|f(x)|\ge\frac{|P_1(a)|}{4|R(a)|}\cdot\frac1{|x-a|^m},$$
 which exceeds any given number when $|x-a|$ is small enough. $\square$
 
-__Signs.__ On the domain, $\dfrac{P_1}{Q_1}=\dfrac{P_1Q_1}{Q_1^2}$ has the sign of the polynomial $P_1Q_1$. So the sign chart of A2.13.6 applies to the product: the sign changes at a zero or a pole of odd multiplicity and not at one of even multiplicity. To solve $\dfrac{P}{Q}>0$, do not multiply by $Q$, whose sign varies; read the sign of $P_1Q_1$ and remove the excluded points.
+__Signs.__ On the domain, $\dfrac{P_1}{Q_1}=\dfrac{P_1Q_1}{Q_1^2}$ has the sign of the polynomial $P_1Q_1$. So the sign chart of Section A2.13.6 applies to the product: the sign changes at a zero or a pole of odd multiplicity and not at one of even multiplicity. To solve $\dfrac{P}{Q}>0$, do not multiply by $Q$, whose sign varies; read the sign of $P_1Q_1$ and remove the excluded points.
 
 {{item:c-hole}}
 
@@ -102,7 +102,7 @@ The sign of $\dfrac{R(x)}{Q(x)}$ for large $x$ says on which side of the asympto
 $$\frac1{x(x+1)}=\frac1x-\frac1{x+1}.$$
 When the denominator is a product of different linear factors, the split always exists, and there is a quick way to find it.
 
-:::theorem thm-pf | Partial fractions with distinct linear factors | partial fractions
+:::theorem thm-pf | Partial fractions with distinct linear factors | ; partial fractions
 Let $a_1,\dots,a_n$ be different numbers and $P$ a polynomial of degree less than $n$. There are unique numbers $A_1,\dots,A_n$ such that, for every $x$ other than the $a_i$,
 $$\begin{aligned}&\frac{P(x)}{(x-a_1)(x-a_2)\cdots(x-a_n)}\\&\quad=\frac{A_1}{x-a_1}+\dots+\frac{A_n}{x-a_n},\end{aligned}$$
 namely
@@ -136,7 +136,7 @@ The formula is the __cover-up rule__: to find the numerator over $x-a_i$, cover 
     "A2.14.4": {
       body: String.raw`The fraction $\dfrac1{x(x+1)^2}$ is not $\dfrac Ax+\dfrac B{x+1}$ for any numbers $A$, $B$: that sum is $\dfrac{A(x+1)+Bx}{x(x+1)}$, and it equals $\dfrac1{x(x+1)^2}$ only if $\left(A(x+1)+Bx\right)(x+1)=1$ for every $x$, which no linear numerator can do (the left side is $0$ at $x=-1$). A repeated factor needs one term for each power.
 
-:::theorem thm-pf2 | Partial fractions with repeated factors | repeated factor
+:::theorem thm-pf2 | Partial fractions with repeated factors | ; repeated factor
 Let $\dfrac PQ$ be proper and $Q(x)=(x-a_1)^{m_1}\cdots(x-a_r)^{m_r}$ with different $a_i$. Then $\dfrac PQ$ is a sum of terms $\dfrac{A}{(x-a_i)^j}$ with $1\le j\le m_i$: one constant for each power of each factor. The top constant for $x-a_i$, over $(x-a_i)^{m_i}$, is $\dfrac{P(a_i)}{T_i(a_i)}$, where $T_i=\dfrac{Q}{(x-a_i)^{m_i}}$.
 :::
 
@@ -210,7 +210,7 @@ __How many preimages.__ The same equation counts solutions. Here $k=0$ has one p
     "A2.14.6": {
       body: String.raw`A partial fraction decomposition turns each term of a sum into a difference, and a sum of differences collapses. Volume I telescoped sums whose differences were visible (A1.9.3). Here the difference must first be found, and its two parts may be several steps apart.
 
-:::theorem thm-tele | Telescoping at a gap | telescoping at a gap
+:::theorem thm-tele | Telescoping at a gap | ; telescoping at a gap
 For any function $g$ on the positive integers and any positive integers $N$ and $d$,
 $$\begin{aligned}&\sum_{k=1}^{N}\left(g(k)-g(k+d)\right)\\&\quad=g(1)+\dots+g(d)\\&\qquad-g(N+1)-\dots-g(N+d).\end{aligned}$$
 If $g(k)$ becomes as small as we like as $k$ grows, the infinite sum is $g(1)+g(2)+\dots+g(d)$.
@@ -264,7 +264,7 @@ The domain of $\dfrac PQ$ is read before canceling; after canceling, a root of t
 
 ### Where this goes next
 
-C2.8 uses partial fractions on generating functions, where a fraction such as $\dfrac1{(1-x)(1-2x)}$ splits into geometric series. A2.15 begins trigonometry, whose multiple-angle identities lead back to polynomial and rational relations. A3.7 returns to harder sums: factorial and trigonometric telescoping and double sums.
+Chapter C2.8 uses partial fractions on generating functions, where a fraction such as $\dfrac1{(1-x)(1-2x)}$ splits into geometric series. Chapter A2.15 begins trigonometry, whose multiple-angle identities lead back to polynomial and rational relations. Chapter A3.7 returns to harder sums: factorial and trigonometric telescoping and double sums.
 
 ### Reference cards
 
@@ -477,7 +477,7 @@ With $h(n)=n^2-2n+2=(n-1)^2+1$, the second factor is $(n+1)^2+1=h(n+2)$: a gap o
     },
     "c-holeval": {
       kind: "checkpoint",
-      q: String.raw`The function $f(x)=\dfrac{x^3-2x-1}{x^2-x-2}$ of A2.14.2 has a hole at $\left(-1,-\frac13\right)$. Is $-\frac13$ a value of $f$?`,
+      q: String.raw`The function $f(x)=\dfrac{x^3-2x-1}{x^2-x-2}$ of Section A2.14.2 has a hole at $\left(-1,-\frac13\right)$. Is $-\frac13$ a value of $f$?`,
       choices: [String.raw`No: the hole means $f$ never equals $-\frac13$.`, String.raw`Yes: $f(x)=-\frac13$ at another $x$ in the domain.`, String.raw`Yes: $f(-1)=-\frac13$.`, String.raw`It cannot be decided without drawing the graph.`],
       answer: "B",
       solution: String.raw`In lowest terms $f(x)=\dfrac{x^2-x-1}{x-2}$, and $f(x)=-\frac13$ means $3\left(x^2-x-1\right)=-(x-2)$, that is, $3x^2-2x-5=(3x-5)(x+1)=0$. The root $-1$ is excluded, but $x=\frac53$ is in the domain, so $f\left(\frac53\right)=-\frac13$. A hole removes one point of the graph, not necessarily a value.`

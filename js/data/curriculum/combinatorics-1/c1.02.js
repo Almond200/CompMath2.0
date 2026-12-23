@@ -27,13 +27,13 @@ This chapter is about that difference. An __arrangement__ puts objects in order.
     "C1.2.1": {
       body: String.raw`To arrange objects in a row, fill the places from left to right. The first place can take any of the objects, the second any object not used yet, and so on. The number of choices for each place does not depend on which objects were used before, only on how many. So the multiplication principle of Section C1.1.4 applies.
 
-:::definition def-fact | Factorial | definition of the factorial
+:::definition def-fact | Factorial
 For a positive integer $n$, the __factorial__ of $n$ is $n!=n\cdot(n-1)\cdots2\cdot1$. We also set $0!=1$.
 :::
 
 So $1!=1$, $2!=2$, $3!=6$, $4!=24$, $5!=120$, $6!=720$, $7!=5040$. Factorials grow very fast, and they cancel well: $\dfrac{10!}{7!}=10\cdot9\cdot8$, because the product $7!$ is the tail of $10!$. The value $0!=1$ says that there is exactly one way to arrange nothing; it makes the formulas below work for $k=n$.
 
-:::definition def-perm | Permutations | definition of permutations
+:::definition def-perm | Permutations
 An ordered list of $k$ different objects chosen from $n$ objects is a __permutation__ of $k$ from $n$. Their number is written $P(n,k)$. A permutation of all $n$ objects is simply called a permutation of the $n$ objects.
 :::
 
@@ -116,7 +116,7 @@ The $n!$ permutations of $n$ letters can be listed in dictionary order, as in Se
 
 Every set $\{x,y\}$ appears twice, as $xy$ and as $yx$. So the $12$ ordered pairs are exactly $2$ copies of each set, and there are $12/2=6$ sets. The same grouping works for any size.
 
-:::definition def-choose | Combinations | definition of combinations
+:::definition def-choose | Combinations
 A set of $k$ objects chosen from $n$ different objects is a __combination__ of $k$ from $n$. Their number is written $\binom nk$ and read "$n$ choose $k$".
 :::
 
@@ -442,7 +442,7 @@ Every pairing is made exactly once in this way. Given a finished pairing, the fi
 
 Compare a tempting count: choose the first pair in $\binom62=15$ ways, the second in $\binom42=6$ ways, the third in $1$ way, for $90$. This builds every pairing $3!=6$ times, once for each order in which its three pairs are chosen. It is the right count if the teams are labeled, for example if they play on courts $1$, $2$ and $3$. For unlabeled teams, $90/6=15$.
 
-:::theorem thm-match | Counting pairings | the number of pairings
+:::theorem thm-match | Counting pairings
 Let $M_n$ be the number of ways to split $2n$ people into $n$ unlabeled pairs. Then $M_1=1$ and $M_n=(2n-1)M_{n-1}$, so
 $$M_n=(2n-1)(2n-3)\cdots3\cdot1=\frac{(2n)!}{2^n\,n!}.$$
 :::

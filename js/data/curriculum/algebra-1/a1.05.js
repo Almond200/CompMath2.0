@@ -31,13 +31,13 @@ This small calculation contains the whole chapter. We found two unknown numbers 
 
 Take $x^2-5x+6=0$. Factor the left side: $(x-2)(x-3)=0$. When is a product $0$?
 
-:::theorem thm-zero | Zero products | theorem on zero products
+:::theorem thm-zero | Zero products | zero-product rule
 A product of real numbers is $0$ exactly when at least one factor is $0$.
 :::
 
 __Proof.__ If a factor is $0$, so is the product. Conversely let $pq=0$ and $p\ne0$. Then we may divide by $p$, and $q=0$. $\square$
 
-You know this rule from A1.1.4. The whole section rests on it.
+You know this rule from Section A1.1.4. The whole section rests on it.
 
 So $x=2$ or $x=3$. Both are solutions.
 
@@ -134,7 +134,7 @@ The square has the side $x$. Cut the $6x$ into two strips of width $3$ and put t
 $$x^2+6x+9=16,\qquad(x+3)^2=16.$$
 Now $x+3=4$ or $x+3=-4$, and $x=1$ or $x=-7$. The picture shows only the positive solution. The calculation finds both.
 
-:::theorem thm-sq | Completing the square | theorem on completing the square
+:::theorem thm-sq | Completing the square
 For all $x$ and $b$:
 $$x^2+bx=\left(x+\frac b2\right)^2-\frac{b^2}4.$$
 :::
@@ -237,7 +237,7 @@ For $c=0$ they are $0$ and $4$. For $c=3$ they are $1$ and $3$. For $c=4$ they m
 
 In the quadratic formula the decision is made under the root. The number $D=b^2-4ac$ is called the __discriminant__.
 
-:::theorem thm-disc | Discriminant | theorem on the discriminant
+:::theorem thm-disc | Discriminant
 Let $a$, $b$, $c$ be real, $a\ne0$, and $D=b^2-4ac$. The equation $ax^2+bx+c=0$ has
 
 - two different real solutions if $D>0$,
@@ -344,7 +344,7 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
     "A1.5.4": {
       body: String.raw`The equation $x^2-10x+22=0$ has the solutions $5+\sqrt3$ and $5-\sqrt3$. Add them: $10$. Multiply them: $25-3=22$. The two numbers were already in the equation.
 
-:::theorem thm-vieta | Vieta's formulas | theorem of Vieta
+:::theorem thm-vieta | Vieta's formulas | Vieta's formulas
 Let $r$ and $s$ be the two roots of $ax^2+bx+c=0$, where a double root is counted twice. Then
 $$r+s=-\frac ba,\qquad rs=\frac ca.$$
 Conversely, two numbers with the sum $p$ and the product $q$ are the roots of $x^2-px+q=0$.
@@ -365,7 +365,7 @@ $$r^2+s^2=(r+s)^2-2rs=16-2=14.$$
 
 ### Counting
 
-Vieta counts a double root twice. The equation $x^2-6x+9=0$ has the only solution $3$, but the sum is $3+3=6$. If a problem asks for the sum of all __different__ solutions, look at $D$ first. Also check that the roots are real if this matters. The formulas alone do not tell you. We come back to this in A1.5.7.
+Vieta counts a double root twice. The equation $x^2-6x+9=0$ has the only solution $3$, but the sum is $3+3=6$. If a problem asks for the sum of all __different__ solutions, look at $D$ first. Also check that the roots are real if this matters. The formulas alone do not tell you. We come back to this in Section A1.5.7.
 
 ### Integer roots
 
@@ -530,7 +530,7 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
     "A1.5.6": {
       body: String.raw`Two numbers have the sum $5$ and the product $3$. What can we say about them without finding them? Here the unknown roots are $r$ and $s$, and we want expressions that do not change when $r$ and $s$ are exchanged:
 $$\begin{aligned}r^2+s^2&=(r+s)^2-2rs=25-6=19,\\(r-s)^2&=(r+s)^2-4rs=25-12=13,\\r^3+s^3&=(r+s)^3-3rs(r+s)=125-45=80,\\\frac1r+\frac1s&=\frac{r+s}{rs}=\frac53.\end{aligned}$$
-Each line is an identity from A1.1. The last one needs $rs\ne0$. If the sum is $5$ and the product is $0$, the numbers are $5$ and $0$. Then the first three lines are still right, but $\frac1r+\frac1s$ does not exist.
+Each line is an identity from Chapter A1.1. The last one needs $rs\ne0$. If the sum is $5$ and the product is $0$, the numbers are $5$ and $0$. Then the first three lines are still right, but $\frac1r+\frac1s$ does not exist.
 
 ### The distance between the roots
 
@@ -538,7 +538,7 @@ Each line is an identity from A1.1. The last one needs $rs\ne0$. If the sum is $
 
 The roots lie symmetrically around $-\frac b{2a}$, as {{ref:fig:axis}} shows. Their distance comes directly from the discriminant.
 
-:::theorem thm-diff | Difference of the roots | theorem on the difference of the roots
+:::theorem thm-diff | Difference of the roots
 If $ax^2+bx+c=0$ has the roots $r$ and $s$ and $D=b^2-4ac$, then
 $$(r-s)^2=\frac D{a^2}.$$
 For $D\ge0$ the distance of the roots is $\frac{\sqrt D}{|a|}$.
@@ -623,7 +623,7 @@ It does.
 
 The numbers $p+qi$ and $p-qi$ are __conjugates__. Their sum $2p$ and their product $p^2+q^2$ are real.
 
-:::theorem thm-cx | Complex roots | theorem on complex roots
+:::theorem thm-cx | Complex roots
 Let $a$, $b$, $c$ be real and $a\ne0$. If $D=b^2-4ac<0$, then $ax^2+bx+c=0$ has two complex solutions. They are conjugates:
 $$x=\frac{-b\pm i\sqrt{-D}}{2a}.$$
 The {{ref:thm-vieta}} holds for them, too.
@@ -639,7 +639,7 @@ For negative numbers the rule $\sqrt a\sqrt b=\sqrt{ab}$ is false. We have $\sqr
 
 And the conjugate is also a root only if the coefficients are real. The equation $x^2-ix=0$ has the roots $0$ and $i$, but not $-i$.
 
-The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginning. So $i^n$ depends only on the remainder of $n$ in the division by $4$. Complex numbers as points of a plane come in A2.20.
+The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginning. So $i^n$ depends only on the remainder of $n$ in the division by $4$. Complex numbers as points of a plane come in Chapter A2.20.
 
 {{item:c-cx}}
 
@@ -1582,7 +1582,7 @@ So $3t^2+12t-51=0$, or $t^2+4t-17=0$, and $(t+2)^2=21$. The positive root is $\s
       kind: "example",
       title: "Roots at a given distance",
       problem: String.raw`For which real $t$ do the roots of $x^2-tx+4=0$ differ by $3$? For which of these $t$ are both roots positive?`,
-      solution: String.raw`By the {{ref:thm-diff}} the square of the difference is the discriminant $t^2-16$. So
+      solution: String.raw`By {{ref:thm-diff}} the square of the difference is the discriminant $t^2-16$. So
 $$t^2-16=9,\qquad t=5\ \text{ or }\ t=-5.$$
 For $t=5$ the roots are $1$ and $4$. For $t=-5$ they are $-1$ and $-4$. Both values answer the first question. Positive roots have a positive sum $t$, so only $t=5$ answers the second one.
 

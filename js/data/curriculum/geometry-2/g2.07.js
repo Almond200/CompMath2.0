@@ -201,7 +201,7 @@ Two angles are especially common in contests because their cosines are $\pm\frac
 
 A circle meets a ray in zero, one or two points, and the picture shows which. The distance from $C$ to the ray's line is $h=b\sin A$.
 
-:::theorem thm-ssa | The ambiguous case | SSA rule
+:::theorem thm-ssa | The ambiguous case | the SSA rule
 Given an acute angle $A$ and sides $b=AC$, $a=BC$, let $h=b\sin A$. There is no triangle if $a<h$; one (right-angled at $B$) if $a=h$; two if $h<a<b$; one if $a\ge b$. If $A$ is right or obtuse, there is one triangle if $a>b$ and none otherwise.
 :::
 
@@ -237,7 +237,7 @@ With $a+b+c=2s$, the factors are $2(s-b)$, $2(s-c)$, $2(s-a)$ and $2s$, so $16K^
 
 Three formulas now connect the area to the triangle's two circles:
 $$\begin{gathered}K=\sqrt{s(s-a)(s-b)(s-c)},\\K=rs,\qquad K=\frac{abc}{4R}.\end{gathered}$$
-The second is G1.6.2 (three triangles from the incenter), the third is the {{ref:cor-abc}}. Given the sides, all three of $K$, $r$ and $R$ follow.
+The second was proved in Section G1.6.2 (three triangles from the incenter), the third is the {{ref:cor-abc}}. Given the sides, all three of $K$, $r$ and $R$ follow.
 
 {{item:ex-heron}}
 
@@ -293,7 +293,7 @@ The first two terms factor as in the proof of {{ref:thm-heron}}: $\left((b+c)^2-
 
 {{fig:bretschneider}}
 
-:::corollary cor-cyclicmax | The cyclic quadrilateral has the largest area | cyclic maximum
+:::corollary cor-cyclicmax | The cyclic quadrilateral has the largest area | ; cyclic maximum
 Among convex quadrilaterals with given side lengths, the area is greatest exactly when the quadrilateral is cyclic, and the greatest area is $\sqrt{(s-a)(s-b)(s-c)(s-d)}$.
 :::
 
@@ -351,7 +351,7 @@ Apply the ratio lemma to each cevian. On $AD$, $\frac{BD}{DC}=\frac cb\cdot\frac
 
 {{fig:ceva}}
 
-:::theorem thm-trigceva | Trigonometric Ceva | trigonometric form of Ceva's theorem
+:::theorem thm-trigceva | Trigonometric Ceva | the trigonometric form of Ceva's theorem
 If $M$ is a point inside triangle $ABC$, then
 $$\frac{\sin\angle BAM}{\sin\angle MAC}\cdot\frac{\sin\angle ACM}{\sin\angle MCB}\cdot\frac{\sin\angle CBM}{\sin\angle MBA}=1.$$
 Conversely, if segments from $A$, $B$, $C$ to points inside the opposite sides split the three angles so that the same product of sines is $1$, the three segments pass through one point.
@@ -701,7 +701,7 @@ The law of sines also works: it gives $\sin A=\frac{12\sqrt2\sin45^\circ}{13}=\f
 - Opposite $20$, between $17$ and $x$: $400=289+x^2-17x$, so $x^2-17x-111=0$, which has one positive root.
 - Opposite $17$, between $20$ and $x$: $289=400+x^2-20x$, so $x^2-20x+111=0$, with discriminant $400-444<0$: no triangle.
 
-A $60^\circ$ angle opposite the third side is the first case. The two triangles found have different third sides ($\sqrt{349}\approx18.7$ and $\frac{17+\sqrt{733}}2\approx22.0$), so there are $2$. In {{ref:thm-ssa}} terms, the third case fails because $17<20\sin60^\circ$.`
+A $60^\circ$ angle opposite the third side is the first case. The two triangles found have different third sides ($\sqrt{349}\approx18.7$ and $\frac{17+\sqrt{733}}2\approx22.0$), so there are $2$. By {{ref:thm-ssa}}, the third case fails because $17<20\sin60^\circ$.`
     },
     "p-lehigh04": {
       kind: "practice", slug: "2004-lehigh-math-contest-28",
@@ -780,7 +780,7 @@ __A bound.__ Suppose first that $ABCD$ is convex and a circle of radius $r$ with
 $$\begin{aligned}K&=\tfrac12\left(AB\cdot h_1+BC\cdot h_2+CD\cdot h_3+DA\cdot h_4\right)\\&\ge r\cdot s,\end{aligned}$$
 where the $h_i$ are the four distances and $s=21$. So $r\le\frac Ks$. If $ABCD$ is not convex, reflecting its reflex vertex across the diagonal through its two neighbors gives a convex quadrilateral with the same sides that contains it, so the convex case is enough.
 
-__The largest area.__ By the {{ref:cor-cyclicmax}}, $K\le\sqrt{(21-14)(21-9)(21-7)(21-12)}=\sqrt{7\cdot12\cdot14\cdot9}=42\sqrt6$. So $r\le\frac{42\sqrt6}{21}=2\sqrt6$.
+__The largest area.__ By {{ref:cor-cyclicmax}}, $K\le\sqrt{(21-14)(21-9)(21-7)(21-12)}=\sqrt{7\cdot12\cdot14\cdot9}=42\sqrt6$. So $r\le\frac{42\sqrt6}{21}=2\sqrt6$.
 
 __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$. It also has an incircle, because $AB+CD=14+7=21=BC+DA$. That is the converse of Pitot's theorem (G1.7.6), which has a short proof: the circle tangent to $AB$, $BC$ and $DA$ (its center is where the bisectors of $A$ and $B$ meet) has a second tangent from $D$, meeting line $BC$ at $C'$. In the tangential quadrilateral $ABC'D$, $AB+C'D=BC'+DA$; comparing with $AB+CD=BC+DA$ gives $|CD-C'D|=CC'$, which the triangle inequality in triangle $DCC'$ allows only when $C'=C$. The incircle's radius is $\frac Ks=2\sqrt6$, so the bound is attained: choice (C) ({{ref:fig:amc11}}).
 

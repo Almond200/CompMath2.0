@@ -20,7 +20,7 @@ Undoing worked there because each step could be undone, in reverse order. Not ev
   },
   sections: {
     "A2.8.1": {
-      body: String.raw`:::definition def-compose | Composite function | composite
+      body: String.raw`:::definition def-compose | Composite function | ; composite
 The __composite__ of $f$ and $g$ is the function $g\circ f$ ("$g$ after $f$") given by
 $$(g\circ f)(x)=g\bigl(f(x)\bigr).$$
 Its domain is the set of $x$ in the domain of $f$ for which $f(x)$ is in the domain of $g$.
@@ -104,7 +104,7 @@ A __fixed point__ of $f$ (Section A2.6.4) is a number $c$ with $f(c)=c$: every i
     "A2.8.3": {
       body: String.raw`{{item:c-reverse}}
 
-:::definition def-inverse | Inverse function | inverse
+:::definition def-inverse | Inverse function | ; inverse
 Let $f$ be one-to-one with domain $D$ and range $R$. The __inverse__ of $f$ is the function $f^{-1}$ with domain $R$ defined by
 $$f^{-1}(y)=x\quad\text{exactly when}\quad f(x)=y.$$
 Then $f^{-1}\bigl(f(x)\bigr)=x$ for every $x$ in $D$ and $f\bigl(f^{-1}(y)\bigr)=y$ for every $y$ in $R$.
@@ -165,7 +165,7 @@ A function with $f\bigl(f(x)\bigr)=x$ for every $x$ in its domain is its own inv
 
 {{item:c-selfinv}}
 
-:::theorem thm-selfinv | Self-inverse fractions | self-inverse fractional linear functions
+:::theorem thm-selfinv | Self-inverse fractions | ; self-inverse fractional linear functions
 Let $f(x)=\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$. Then $f\bigl(f(x)\bigr)=x$ for every $x$ in the domain of $f$ exactly when either
 - $a+d=0$, or
 - $b=c=0$ and $a=d$, in which case $f(x)=x$ is the identity.
@@ -240,7 +240,7 @@ A composite $g\circ f$ applies $f$ first; its domain needs both $x$ in the domai
 
 ### Where this goes next
 
-Chapter A2.9 turns the question around: given an equation that a function satisfies, such as $f(x)+2f(1-x)=x$, find the function. Repeated composition returns in A2.10 as recursive sequences, where $a_{n+1}=f(a_n)$.
+Chapter A2.9 turns the question around: given an equation that a function satisfies, such as $f(x)+2f(1-x)=x$, find the function. Repeated composition returns in Chapter A2.10 as recursive sequences, where $a_{n+1}=f(a_n)$.
 
 ### Reference cards
 

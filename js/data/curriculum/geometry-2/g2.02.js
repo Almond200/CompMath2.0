@@ -247,7 +247,7 @@ In every case so far the rule reads the same way: along a line through $P$, mult
 
 {{ref:fig:power-cases}} shows the three cases. The three lines are one expression, $OP^2-r^2$, up to sign. This suggests giving that number its own name.
 
-:::definition def-power | Power of a point | definition of power
+:::definition def-power | Power of a point
 The __power__ of a point $P$ with respect to a circle with center $O$ and radius $r$ is
 $$\operatorname{pow}(P)=OP^2-r^2.$$
 :::
@@ -260,7 +260,7 @@ The power is negative when $P$ is inside the circle, zero when $P$ is on it, and
 
 The sign of the power is not decoration. It records which side of $P$ the two intersection points lie on: from an inside point, $A$ and $B$ are on opposite sides of $P$; from an outside point, on the same side. A signed product keeps that information.
 
-:::definition def-signed | Signed product | signed product
+:::definition def-signed | Signed product | ; signed product
 Let $A$ and $B$ be points on a line through $P$. Their __signed product__ from $P$ is
 $$\overrightarrow{PA}\cdot\overrightarrow{PB}=\begin{cases}PA\cdot PB&\text{same side of }P,\\-PA\cdot PB&\text{opposite sides,}\\0&A=P\text{ or }B=P.\end{cases}$$
 :::

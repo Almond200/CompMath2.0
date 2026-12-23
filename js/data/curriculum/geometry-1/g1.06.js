@@ -46,7 +46,7 @@ It is tempting to draw $O$ inside the triangle. Often it is not there.
 
 In {{ref:fig:three}} the angle on top grows from acute to right to obtuse. In a right triangle, the midpoint of the hypotenuse is equally far from all three vertices (G1.4.2), so it is the circumcenter. An obtuse angle pushes $O$ across the longest side, to the outside.
 
-:::theorem thm-loc | Place of the circumcenter | place of the circumcenter
+:::theorem thm-loc | Place of the circumcenter | ; place of the circumcenter
 - In an acute triangle, $O$ is inside.
 - In a right triangle, $O$ is the midpoint of the hypotenuse $c$, and $R=\frac12c$.
 - In an obtuse triangle, $O$ is outside, beyond the side opposite the obtuse angle.
@@ -100,7 +100,7 @@ In {{ref:fig:equi}}, $O$, the midpoint of a side and a vertex form a $30$-$60$-$
 {{item:p-rmid}}`
     },
     "G1.6.2": {
-      body: String.raw`Now ask for a point equally far from the three sides. The distance from a point to a line is measured along the perpendicular, and that gives right triangles. We met the answer for two sides in G1.2.5, and here is the reason again.
+      body: String.raw`Now ask for a point equally far from the three sides. The distance from a point to a line is measured along the perpendicular, and that gives right triangles. We met the answer for two sides in Section G1.2.5, and here is the reason again.
 
 In {{ref:fig:bisloc}} the point $P$ is inside the angle at $A$, with perpendiculars $PE$ and $PF$ to the sides.
 
@@ -108,7 +108,7 @@ In {{ref:fig:bisloc}} the point $P$ is inside the angle at $A$, with perpendicul
 
 The right triangles $AEP$ and $AFP$ share the hypotenuse $AP$. If $P$ is on the bisector, they also share an acute angle at $A$, so they are congruent by AAS and $PE=PF$. If instead $PE=PF$, they are congruent by HL, so the angles at $A$ are equal and $P$ is on the bisector.
 
-:::theorem thm-bisl | Points on an angle bisector | angle bisector locus
+:::theorem thm-bisl | Points on an angle bisector | ; angle bisector locus
 A point inside an angle lies on its bisector exactly when it is equally far from the two sides.
 :::
 
@@ -134,7 +134,7 @@ We call $I$ the __incenter__, the circle the __incircle__, and $r$ the __inradiu
 
 In {{ref:fig:inc}} the incircle touches the sides at $D$, $E$ and $F$. The right triangles $AEI$ and $AFI$ share $AI$ and have $IE=IF$, so they are congruent by HL and $AE=AF$. The same happens at $B$ and at $C$.
 
-:::theorem thm-tan | Equal tangent lengths | equal tangent lengths
+:::theorem thm-tan | Equal tangent lengths | ; equal tangent lengths
 The two segments from a vertex to the contact points beside it are equal. With $AE=AF=x$, $BF=BD=y$ and $CD=CE=z$,
 $$x+y=c,\quad y+z=a,\quad z+x=b.$$
 With $s=\frac12(a+b+c)$, half the perimeter, this gives $x=s-a$, $y=s-b$, $z=s-c$.
@@ -150,7 +150,7 @@ Adding the three equations gives $x+y+z=s$, and subtracting $y+z=a$ leaves $x=s-
 
 Join $I$ to the vertices. The triangle splits into $IBC$, $ICA$ and $IAB$, with bases $a$, $b$, $c$ and all three heights equal to $r$. So $K=\frac12ar+\frac12br+\frac12cr$.
 
-:::theorem thm-rs | Area from the inradius | area $K=rs$
+:::theorem thm-rs | Area from the inradius | ; area $K=rs$
 A triangle with semiperimeter $s$ and inradius $r$ has area $K=rs$. If the triangle has a right angle between legs $a$ and $b$, then also $r=\dfrac{a+b-c}2$.
 :::
 
@@ -219,12 +219,12 @@ $$AG=2\,GD,\quad BG=2\,GE,\quad CG=2\,GF.$$
 
 We call $G$ the __centroid__. Every triangle can be balanced on this point.
 
-In G1.5.4 we saw that $[GAB]=[GBC]=[GCA]=\frac13[ABC]$, and each median halves a triangle. So the three medians cut a triangle into six small triangles of equal area.
+In Section G1.5.4 we saw that $[GAB]=[GBC]=[GCA]=\frac13[ABC]$, and each median halves a triangle. So the three medians cut a triangle into six small triangles of equal area.
 
 Heights behave just as simply. Suppose the triangle lies above a line, and $A$, $B$, $C$ have heights $p$, $q$, $t$ over it. The midpoint $D$ of $BC$ has height $\frac{q+t}2$. Going one third of the way from $D$ to $A$ gives
 $$\tfrac23\cdot\tfrac{q+t}2+\tfrac13p=\tfrac{p+q+t}3.$$
 
-:::corollary cor-avg | The centroid is an average | centroid average
+:::corollary cor-avg | The centroid is an average | ; centroid average
 The height of the centroid above any line is the average of the heights of the three vertices. In particular, both coordinates of the centroid are the averages of the coordinates of the vertices.
 :::
 
