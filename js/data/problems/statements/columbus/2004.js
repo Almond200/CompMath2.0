@@ -24,7 +24,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 (A) $12$  (B) $14$  (C) $8$  (D) $6$  (E) $10$`, u: "https://www.columbusstate.edu/math/_docs/tournament/04Writtenfd.pdf" },
 "2004-columbus-state-tournament-8": { s: String.raw`Which of the following is the same as $\dfrac{3-6+9-12+15-18+21-\ldots-2004}{7-14+21-28+35-42+49-\ldots-4676}$ ?
 
-(A) $\frac67$  (B) $1$  (C) $4$  (D) $-1$  (E) $\frac37$`, u: "https://www.columbusstate.edu/math/_docs/tournament/04Writtenfd.pdf" },
+(A) $1$  (B) $4$  (C) $-1$  (D) $\frac37$  (E) $\frac67$`, u: "https://www.columbusstate.edu/math/_docs/tournament/04Writtenfd.pdf" },
 "2004-columbus-state-tournament-9": { s: String.raw`What is the area (in square units) of a triangle formed by the points $(-5,11)$, $(-2,3)$, $(8,3)$ on the $xy$ plane?
 
 @@fig:columbus/2004/9.png@@

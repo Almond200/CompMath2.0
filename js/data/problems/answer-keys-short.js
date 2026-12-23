@@ -676,6 +676,7 @@ window.MATH_SHORT_ANSWER_KEYS = {
     "2022-cmimc-algebra-and-number-theory-division-1-6": "Organizer ruling. The organizers excluded the question from scoring after finding an error in the original answer.",
   },
   notes: {
+    "2004-columbus-state-tournament-8": "In the posted paper the choice labels slipped by one place: (A) stands before an empty space, and 6/7 has no label. The official solution gets 3/7 and marks it (D), so the choices are shown here in the order that this key needs. Pair the terms: the numerator is 334·(−3) and the denominator is 334·(−7).",
     "2022-smt-algebra-1": "The app's key was √1262, a transcription error; SMT's official answer is 126√2. Each fraction (a + b + √(ab))/(√a + √b) with b = a + 1 equals b√b − a√a, so the sum collapses to 32√32 − 2√2 = 128√2 − 2√2 = 126√2, about 178.2.",
     "2016-mbmt-upper-geometry-3": "The app's key was √1445, a transcription error; MBMT's official answer is 144√5. The altitude satisfies CD² = 20·16 = 320, so CD = 8√5 and the area is (1/2)·36·8√5 = 144√5.",
     "2022-bmmt-individual-7": "The app's key was √33, a transcription error; BmMT's official answer is 3√3. Triangle AFE has a third of the base BC and the same height, so its area is a third of 9√3.",

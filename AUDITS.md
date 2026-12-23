@@ -4905,3 +4905,14 @@ While choosing problems for A1.4, Claude found that the key of 2022 SMT Algebra 
 | 2020 SMT General #19 | −74√3 | 7 − 4√3 |
 
 The other radical, $\pi$ and long integer keys of these contests were read against their statements, and none looked wrong. Lost minus signs or fraction bars in keys without a radical were not searched for. Ratings and cards are unchanged. The Mark your mistake follow-up was written only for 2022 SMT Algebra 1, the one a book uses.
+
+## Two statements repaired for A1.9 (2026-12-23)
+
+Found by recomputing the keys while choosing problems for A1.9. Both keys were right, and the statements were wrong.
+
+| Problem | Repair | Evidence |
+|---|---|---|
+| 2002 Fermat #21 | The whole product stands under a square root. Without it the answer would be $4$, not $40$ | The official solution squares the equation: the product is $81$, so $n=40$, (C) |
+| 2004 Columbus #8 | The choices are $1$, $4$, $-1$, $\frac37$, $\frac67$. The posted paper has an empty (A) and prints each value one label too late | The official solution gets $\frac37$ and marks (D). A grading note explains it |
+
+Ratings and cards are unchanged. Neither problem gets a Mark your mistake follow-up.
