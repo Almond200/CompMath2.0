@@ -151,8 +151,6 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-15a}}
 
-{{item:a-26a}}
-
 {{item:a-98a}}
 
 {{item:a-23h}}
@@ -676,16 +674,6 @@ So we count the numbers from $2$ to $100$ that aren't powers of a prime. There a
       solution: String.raw`Let $n$ be even. Then $2n\mid n^2$, and the lcm is $n^2$. The equation $n^2-14n+24=0$ gives $(n-2)(n-12)=0$. Both solutions are even.
 
 Let $n$ be odd. Then $n^2$ has no factor $2$, and the lcm is $2n^2$. We get $n^2-7n+12=(n-3)(n-4)=0$, and only $3$ is odd. The sum is $2+12+3=17$.`
-    },
-    "a-26a": {
-      kind: "practice", slug: "2026-amc-10a-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If one of the six numbers is the lcm, all the others divide it. So it is the largest number. This is $240$ or $n$.
-
-If it is $240$, then $n\mid240$. The three-digit divisors are $120$ and $240$, and $240$ is already used. So $n=120$.
-
-If it is $n$, then $n$ is a multiple of $240$ (and then also of $2,5,24,60$). So $n$ is $480$, $720$ or $960$.
-
-The sum is $120+480+720+960=2280$, choice (D).`
     },
     "a-98a": {
       kind: "practice", slug: "1998-aime-1", answer: "25", prompt: "Enter a number.",
