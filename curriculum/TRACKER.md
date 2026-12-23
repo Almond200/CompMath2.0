@@ -191,7 +191,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability I — Counting Models and Finite Probability
 
-[Volume file](books/combinatorics-1/README.md) · 10 chapters · 53 concept sections · **Not started.** The plan (CR-13) was approved on 2026-12-17; the book will be written as its own task when the owner starts Volume I (order G1, A1, N1, C1; owner, 2026-12-20).
+[Volume file](books/combinatorics-1/README.md) · 10 chapters · 53 concept sections · **Not started.** The plan (CR-13) was approved on 2026-12-17; a separate Claude Duet task writes the book (owner, 2026-12-23; draft [Batch 31](batches/B31-combinatorics-i.md)).
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

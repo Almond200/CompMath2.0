@@ -18,9 +18,9 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
-| Claude | Number Theory I, then Combinatorics & Probability I: every chapter, front and back matter, the Review and the read-through of each ([plan](curriculum/batches/B30-number-theory-i.md)) | `claude/clever-goodall-4l3odz` | 2026-12-23 | In progress; each chapter is merged as it is finished ([tracker](curriculum/TRACKER.md)). |
+| Claude | Number Theory I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B30-number-theory-i.md)) | `claude/clever-goodall-4l3odz` | 2026-12-23 | In progress; each chapter is merged as it is finished ([tracker](curriculum/TRACKER.md)). |
 
-**Not started:** nothing. The four third volumes are written and wait for the owner's review.
+**Handed over, not started:** Combinatorics & Probability I. The owner gives it to a Claude Duet task (owner, 2026-12-23), which adds its own row here when it starts. The Number Theory I task doesn't work on it. The four third volumes are written and wait for the owner's review.
 
 ## Finished
 
