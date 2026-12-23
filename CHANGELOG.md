@@ -1,5 +1,7 @@
 # Changelog
 
+**Combinatorics & Probability I · C1.7 (Claude, 2026-12-23).** *Expected Value and Simple Distributions* is written and checked in preview ([packet](curriculum/packets/C1.7.md)): expected value by linearity, the two trial models and goals other than the mean. 6 sections; 15 Examples, 7 Checkpoints, 68 Practice, 11 Review, 10 Challenge Problems; 1 proof problem; hints on 21; 6 figures; 89 archive problems. No key changed.
+
 **Combinatorics & Probability I · C1.6 (Claude, 2026-12-23).** *Statistics, Weighted Averages and Geometric Probability* is written and checked in preview ([packet](curriculum/packets/C1.6.md)): means as sums, weighted means, medians by cases, shifting and scaling a list, probability by length and area, and two random times as one point in a square. 4 sections; 11 Examples, 5 Checkpoints, 95 Practice, 13 Review, 15 Challenge Problems; 2 proof problems; hints on 38; 15 figures; 126 archive problems. No key changed.
 
 **Combinatorics & Probability I · C1.5 (Claude, 2026-12-23).** *Finite Probability and Conditional Events* is written and checked in preview ([packet](curriculum/packets/C1.5.md)): equally likely outcomes, complement and union, conditional probability by removing outcomes, trees read forwards and backwards, two ways to choose the same word, independence against disjointness, and repeated trials. 5 sections; 16 Examples, 6 Checkpoints, 121 Practice, 15 Review, 11 Challenge Problems; 1 proof problem; hints on 25; 7 figures; 156 archive problems. No key changed.
