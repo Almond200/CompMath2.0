@@ -8,7 +8,7 @@
 //   items carry an answer or are proofs, hints follow AUTHORING-STANDARD §14 (at most two, never on
 //   Examples or Checkpoints), and every archive problem is listed in the book's packets;
 // - the generated pages (theorem index, sources) have no unresolved links.
-// It uses the preview's own resolver (js/curriculum-preview.js), so what passes here is what the page shows.
+// It uses the app's own resolver (js/textbooks.js), so what passes here is what the page shows.
 //
 // usage: node tools/curriculum/check-matter.cjs [--list]   (--list prints each index term's links)
 "use strict";
@@ -28,8 +28,8 @@ for (const b of shelf.books) {
   if (!fs.existsSync(path.join(ROOT, dir, "matter.js"))) continue;
   for (const f of fs.readdirSync(path.join(ROOT, dir)).sort()) if (/\.js$/.test(f)) load(`${dir}/${f}`);
 }
-load("js/curriculum-preview.js");
-const P = win.CurriculumPreview.matter;
+load("js/data/textbook-summary.js"); load("js/textbooks.js");
+const P = win.Textbooks.matter;
 
 // Card ids, as the app builds BY_ID: every object with an id and a name in the card data files.
 const cards = new Set();

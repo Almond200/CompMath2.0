@@ -17,16 +17,16 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The twelve new textbooks become the app's Learn section in place of the thirteen earlier ones, which move to `archive/old-textbooks/` (owner, 2026-12-23): routes, covers, search, topic and card pages, Home, Practice, Arena, Settings, Statistics, progress, checks and documents | `claude/clever-goodall-4l3odz` | 2026-12-23 | Working. First the data (each section's cards and topics), then the switch, the archive and the documents. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 
-No textbook work is running (2026-12-23). All twelve books are written and audited; PLAN.md, "Current state", "Start here", lists what is left.
+No textbook work is running (2026-12-23). All twelve books are written, audited and live in the app; PLAN.md, "Current state", "Start here", lists what is left.
 
 
 ## Finished
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The twelve textbooks replace the thirteen old ones in the app; the old ones move to `archive/old-textbooks/`; `#/preview` removed | PRNUM | 2026-12-23 |
 | Claude | Final consistency audit of all twelve books: spelling, register, prompts, closes, reference cards, proofs, Optional markers, hints, order of difficulty ([findings](curriculum/reviews/consistency-audit.md)) | [#683](https://github.com/Almond200/CompMath2.0/pull/683), [#685](https://github.com/Almond200/CompMath2.0/pull/685) | 2026-12-23 |
 | Claude | Textbook search: core elements, contest names, lessons by description, looser matching, at most 12 results | [#684](https://github.com/Almond200/CompMath2.0/pull/684) | 2026-12-23 |
 | Claude | Combinatorics & Probability I, the whole book: C1.1 to C1.10, front and back matter, the Combinatorics & Probability I Review and the read-through ([findings](curriculum/reviews/C1-review.md)) | [#659](https://github.com/Almond200/CompMath2.0/pull/659), [#661](https://github.com/Almond200/CompMath2.0/pull/661), [#663](https://github.com/Almond200/CompMath2.0/pull/663), [#671](https://github.com/Almond200/CompMath2.0/pull/671) to [#682](https://github.com/Almond200/CompMath2.0/pull/682) | 2026-12-23 |
@@ -67,17 +67,17 @@ No textbook work is running (2026-12-23). All twelve books are written and audit
 
 ## Standing arrangements
 
-- **Branches and merges.** Claude works on `claude/` branches and Codex on `codex/` branches. Each push goes with a pull request that has a description. Each agent merges its own pull request into `main` right after each chapter (or other finished piece of work), so that pull requests do not pile up and clash in the shared files (owner, 2026-12-22). Before merging: pull `main` into the branch, settle any conflict by keeping both sides, and run the checks that apply to the change. Then push and merge right away, without waiting for GitHub's checks; look at them once later, on `main`, and fix anything red before other work (owner, 2026-12-22). No change waits for GitHub, and no session spends more than five minutes waiting on its own checks ([CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session"). Never merge another agent's pull request. After merging, bring the branch up to date with `main` before the next chapter. The owner still reviews the books, and only the owner decides a release from the preview.
+- **Branches and merges.** Claude works on `claude/` branches and Codex on `codex/` branches. Each push goes with a pull request that has a description. Each agent merges its own pull request into `main` right after each chapter (or other finished piece of work), so that pull requests do not pile up and clash in the shared files (owner, 2026-12-22). Before merging: pull `main` into the branch, settle any conflict by keeping both sides, and run the checks that apply to the change. Then push and merge right away, without waiting for GitHub's checks; look at them once later, on `main`, and fix anything red before other work (owner, 2026-12-22). No change waits for GitHub, and no session spends more than five minutes waiting on its own checks ([CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session"). Never merge another agent's pull request. After merging, bring the branch up to date with `main` before the next chapter. The owner still reviews the books, which are live in the app since 2026-12-23.
 - **Checks.** Check only what changed (owner, 2026-12-22; [CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session").
 - **Shared files.** Any agent may edit `PLAN.md`, `CHANGELOG.md`, `curriculum/TRACKER.md`, `QUESTIONS.md` and the `?v=` numbers in `index.html`. When branches meet, keep both sides' changes (CONTRIBUTING, "Shared files and merges").
 - **Textbook work goes to Claude** (owner, 2026-12-17). Codex takes no book, chapter or review of the new curriculum unless the owner hands one over by name.
 - **When books are being written,** two book tasks run at once, each its own task, and each book ends with a read-through of the whole book (owner, 2026-12-20). No agent restarts work on its own after a usage limit resets (owner, 2026-12-18). The details are in [CLAUDE.md](CLAUDE.md), "Standing preferences".
 - **Problems found in the database.** The agent that finds a wrong answer key, statement, tag or figure fixes it and marks it; a changed key always gets a grading note (curriculum/AUTHORING-STANDARD.md §11; CLAUDE.md, item 5).
-- **The 13 live books** (`js/data/learn/**`) stay as they are.
+- **The textbooks in the app** are the twelve of the curriculum (owner, 2026-12-23). The thirteen old ones are kept in `archive/old-textbooks/`; nobody edits, loads or links to them.
 
 ## Earlier arrangements (history only)
 
-- **Until 2026-11-27:** both agents worked on the repository. Codex did problem-database audits (BMT, PUMaC and others) and the revision of the live books; Claude did cards, the topic tree and the app.
+- **Until 2026-11-27:** both agents worked on the repository. Codex did problem-database audits (BMT, PUMaC and others) and the revision of the old textbooks; Claude did cards, the topic tree and the app.
 - **2026-11-27 (D2):** Claude became the sole author of the new twelve-book curriculum (curriculum/REVIEW-NOTES.md §3).
 - **2026-12-06:** Codex stopped, and Claude took over its open database questions.
 - **2026-12-13:** Claude was the only worker.

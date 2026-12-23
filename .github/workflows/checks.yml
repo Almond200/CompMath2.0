@@ -28,12 +28,9 @@ jobs:
           GATES_BASE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || '' }}
           GATES_FULL: ${{ github.event_name == 'pull_request' && '0' || '1' }}
         run: ./tools/gates.sh
-      - name: Generated files are current
-        run: |
-          node tools/build-book-notes.cjs --check
       - name: Unit tests
         run: |
-          for t in answer-keys short-answer-keys practice-sessions mock-contests problem-difficulty card-text book-search curriculum-search; do
+          for t in answer-keys short-answer-keys practice-sessions mock-contests problem-difficulty card-text search-index textbook-search; do
             echo "== $t"; node tests/$t.cjs
           done
   arena-browser:
@@ -67,12 +64,12 @@ jobs:
           COMPMATH_URL=http://127.0.0.1:8765 NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-ui-buttons.cjs
       # Phone-width and desktop rendering of the Algebra II chapters changed by the teaching read, and of the
       # book's contents, front and back pages, where the search box now sits in the header bars (owner, 2026-12-12).
-      - name: Check the preview pages of the Algebra II teaching-read chapters
+      - name: Check the pages of the Algebra II teaching-read chapters
         env:
           CHAPTERS: A2.3,A2.9,A2.10,A2.11,A2.13,A2.16,A2.20,algebra-2 matter
           COMPMATH_URL: http://127.0.0.1:8765
         run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/preview-http.log 2>&1 &
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/pages-http.log 2>&1 &
           trap 'kill "$!"' EXIT
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
-          NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/curriculum/check-preview.cjs
+          NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/curriculum/check-pages.cjs

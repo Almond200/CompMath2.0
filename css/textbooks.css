@@ -1,12 +1,10 @@
-/* The new curriculum's preview pages (curriculum/PREVIEW-PLAN.md). Loaded only with a #/preview
-   address, by js/curriculum-preview.js. The pages use the live books' own markup and styles
-   (.bk-view, .bk-rail, .bk-bars, .lp-body, .lp-prob, .lp-sol, .lc-result); this file adds only
-   what those cannot show (curriculum/AUTHORING-STANDARD.md §7–§9): the four subjects' book
-   colours, the preview note, numbered statements, a checkpoint's faint rule and answer row, the
-   choices of a conceptual checkpoint, an example's given problem, tables, and the figures. Every
-   rule is scoped under .cp-root so nothing here reaches the live app. */
+/* The textbooks' pages (js/textbooks.js). They use the book view of css/styles.css (.bk-view, .bk-rail,
+   .bk-bars, .lp-body, .lp-prob, .lp-sol, .lc-result); this file adds what it does not have
+   (curriculum/AUTHORING-STANDARD.md §7–§9): the four subjects' colours and covers, the line above a
+   page, numbered statements, a checkpoint's faint rule and answer row, the choices of a conceptual
+   checkpoint, an example's given problem, tables, and the figures. */
 
-/* The four subjects take the colours of the matching live books. */
+/* The four subjects' colours. */
 .cp-root.cp-algebra { --bk-a: #e0566a; --bk-b: #8f1f33; }
 .cp-root.cp-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; --bk-button-mix: 30%; }
 .cp-root.cp-combinatorics { --bk-a: #2f9e8f; --bk-b: #145249; --bk-button-mix: 60%; }
@@ -14,7 +12,6 @@
 .cp-root { --cp-second: #c8711f; }
 :root[data-theme="dark"] .cp-root { --cp-second: #f0a35e; }
 
-/* No cover in the header bars: the new books have none yet. */
 .cp-root .cp-bars { grid-template-columns: minmax(0, 1fr); }
 .cp-note { margin: 0 0 14px; font-size: var(--fs-ui); line-height: 1.5; color: var(--text-faint); }
 .cp-note a, .cp-root .cp-ref { color: var(--accent); text-decoration: none; font-weight: 600; }
@@ -122,10 +119,7 @@
 .cp-root .cp-fig .ff2 { fill: var(--cp-second); fill-opacity: .17; }
 .cp-prob .cp-fig svg text, .cp-given .cp-fig svg text { stroke: var(--bg-card); }
 
-/* The shelf and the chapter lists */
-.cp-shelf .bk-toc-part h4 { color: var(--text); }
-.cp-unwritten .bk-toc-t { color: var(--text-dim); }
-.cp-root .lb-soon { font-size: var(--fs-sm); color: var(--text-faint); }
+/* The chapter lists */
 .cp-read { margin-left: auto; color: var(--bk-ink); }
 @media (max-width: 600px) {
   .cp-input { flex: 1 1 100%; }
@@ -144,11 +138,9 @@
 .cp-hint-btn:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
 .cp-hint.is-open .cp-hint-btn { font-style: italic; }
 
-/* Front and back matter (B6 §5). The header bars carry the book search beside the two bars, as in
-   the live books; below 1000px wide the live rule gives them two columns, on a phone none. */
+/* Front and back matter (B6 §5). The header bars carry the book search beside the two bars;
+   below 1000px wide css/styles.css gives them two columns, on a phone none. */
 .cp-root .cp-bars.cp-has-search { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
-.cp-book-link { color: inherit; text-decoration: none; }
-.cp-book-link:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 /* The contents page: the detailed view lists each section's Theorems and Examples beneath it. */
 .cp-toc-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; margin: 30px 0 4px; }
 .cp-toc-top .bk-toc-h { margin: 0; }
@@ -182,7 +174,7 @@
 .cp-src-row { white-space: nowrap; }
 .cp-missing { color: #c0392b; }
 
-/* Covers (owner, 2026-12-05): the live books' cover (styles.css .bk-cover) in each subject's colours,
+/* Covers (owner, 2026-12-05): css/styles.css's .bk-cover in each subject's colours,
    lighter for Volume I and darker for Volume III. */
 .bk-cover.cp-bk-algebra { --bk-a: #e0566a; --bk-b: #8f1f33; }
 .bk-cover.cp-bk-number-theory { --bk-a: #d6a021; --bk-b: #7a5508; }
@@ -193,9 +185,14 @@
 .cp-shelf-grid { margin: 8px 0 26px; }
 /* One row per subject: its three volumes side by side. */
 @media (min-width: 600px) { .cp-shelf-grid.bk-shelf-m { grid-template-columns: repeat(3, minmax(0, 200px)); } }
+/* On a wide page two subjects share a row, so the lists below stay near. */
+@media (min-width: 1000px) { .cp-shelf-grid.bk-shelf-m { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cp-shelf-grid .bk-cover { padding: 14px 8px 12px 18px; }
+  .cp-shelf-grid .bk-name-long { font-size: var(--fs-md); } }
+.cp-bk .bk-size span { white-space: nowrap; }
 .cp-root .bk-hero .bk-cover { flex: 0 0 200px; width: 200px; }
 @media (max-width: 760px) { .cp-root .bk-hero .bk-cover { width: 130px; flex-basis: auto; } }
-/* The header bars hold the small cover at their left, as the live books do. */
+/* The header bars hold the small cover at their left. */
 .cp-root .cp-bars.cp-has-cover { grid-template-columns: 40px minmax(0, 1fr); }
 .cp-root .cp-bars.cp-has-cover.cp-has-search { grid-template-columns: 40px minmax(0, 1fr) minmax(0, 1fr); }
 @media (max-width: 1000px) {

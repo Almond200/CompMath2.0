@@ -1,7 +1,7 @@
 // Geometry II: the front matter's written pages, the Prerequisites self-check, and the glossary and
 // subject-index terms (curriculum/batches/B6-geometry-ii-review.md §5). The back matter's other pages
 // (the theorem and formula index, the references) and the index's links are generated from the
-// chapters by js/curriculum-preview.js; tools/curriculum/check-matter.cjs checks every location here,
+// chapters by js/textbooks.js; tools/curriculum/check-matter.cjs checks every location here,
 // and tools/curriculum/verify/g2_front.py every self-check answer.
 //
 // Locations ("at"): "G2.7" a chapter, "G2.7.3" a section, "G2.7:id" a statement, item or figure of
@@ -65,7 +65,7 @@ A few of the hardest Practice, Review and Challenge Problems have one or two hin
 
 Type an answer in the box and press Check, or Enter. Answers are exact: type $2\sqrt3$ as 2sqrt(3), $\frac{3}{4}$ as 3/4, and $7\pi$ as 7pi. Any equivalent form is accepted, so 6/8 and 0.75 both count for $\frac34$. A multiple-choice problem from a contest takes its letter. A problem whose answer is an expression in a variable says so, and any equivalent expression is accepted. A proof problem has a box for your argument instead, and its solution can be opened once something is written.
 
-Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser, apart from the current books' progress.
+Show Solution opens the solution under the problem, and a correct answer opens it by itself. Your answers, the solutions you opened and the pages you have read are saved in this browser.
 
 ### Routes through the book
 
@@ -298,7 +298,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "Frustum", def: String.raw`The part of a cone or pyramid between its base and a plane parallel to the base.`, at: "G2.14.5", card: "frustum-volume" },
     { term: "Inscribed sphere", def: String.raw`A sphere tangent to every face of a solid, or to a cone's base and lateral surface.`, at: "G2.14.5", card: "insphere-radius" }
   ],
-  // The subject index: each term's pattern ("find") locates it; the preview links the sections where
+  // The subject index: each term's pattern ("find") locates it; the app links the sections where
   // it is taught or used most, and the Examples whose titles name it.
   index: [
     { term: "acute triangle", find: String.raw`\bacute triangle` },

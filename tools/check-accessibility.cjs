@@ -17,7 +17,7 @@ const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.
     const context = await browser.newContext({ viewport:{ width, height:950 }, hasTouch:width === 375, isMobile:width === 375 });
     await context.addInitScript(t => {
       localStorage.setItem('theme', t);
-      localStorage.setItem('mq-recent', JSON.stringify(['l:S5.1','b:amc-geometry','l:S6.1','l:S4.1','l:S4.5','l:R5.4',
+      localStorage.setItem('mq-recent', JSON.stringify(['l:G1.5.1','b:geometry-1','l:G1.6.1','l:G1.4.1','l:G1.4.5','l:C1.5.4',
         'p:2025-amc-8-2','p:2020-amc-8-22','p:2025-amc-10a-12','p:2019-hmmt-february-geometry-10','p:2019-hmmt-february-geometry-9','p:2005-aime-ii-2']));
       if (!localStorage.getItem('mq-lists')) localStorage.setItem('mq-lists', JSON.stringify({ items:[
         { id:'starred', builtin:true, name:'Starred', ids:[] },
@@ -336,9 +336,9 @@ const contrast = (a, b) => (Math.max(luminance(a), luminance(b)) + .05) / (Math.
         }, { x, y }));
       }
       await navigate('#/settings', '.settings-head');
-      await page.getByRole('radio', { name: 'Opens in the lesson', exact: true }).click();
-      await navigate('#/learn/amc-geometry/s5/6', '.lp-body');
-      await page.locator('.lp-body a[data-card="circle-in-angle"]').first().click();
+      await page.getByRole('radio', { name: 'Opens beside the page', exact: true }).click();
+      await navigate('#/learn/geometry-2/g2.2/close', '.lp-body');
+      await page.locator('.lp-body a[data-card="power-of-a-point"]').first().click();
       const drawer = page.locator('.lp-drawer');
       await activateExpandedCorner(drawer.getByRole('button', { name: 'Close the card' }), 24, 22);
       await drawer.waitFor({ state: 'hidden' });

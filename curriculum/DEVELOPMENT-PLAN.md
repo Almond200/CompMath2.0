@@ -87,6 +87,8 @@ Combinatorics & Probability II and Number Theory II were planned the same way: b
 
 ## Phase 5: Test and migrate (roadmap Stage 5)
 
+**Decided 2026-12-23 (owner):** all twelve volumes were released together, in place of one volume at a time, and all thirteen old books were retired to `archive/old-textbooks/`, the five Olympiad books included (this settles D7). Old book addresses open the new book of the same subject. What may still need writing is in [WRITE-LATER.md](WRITE-LATER.md). Step 1 below is still open; steps 2 to 4 are superseded.
+
 1. Pilot with learners: first steps, misconception contrasts, independent solutions and delayed transfer (S6).
 2. Validate shelf generation, internal links, redirects and saved progress (T3, T9, T10).
 3. Release **one coherent volume at a time**, with the owner's approval for each. Keep the old URLs working, then retire the old chapters' visibility once their redirects pass. A live book is replaced only when all of its mapped content has a released destination.
@@ -96,4 +98,4 @@ Combinatorics & Probability II and Number Theory II were planned the same way: b
 
 - Every finished step updates README.md "Current state" and the relevant TRACKER.md rows, then commits and pushes; the repository's PLAN.md "Current state" and CHANGELOG.md get the same step (CLAUDE.md, item 2).
 - REVIEW-NOTES.md §4 records changes to the specification and the owner's approvals; a batch's work is recorded in its plan in `batches/` and the chapters' packets.
-- The work reaches `main` through pull requests, and each agent merges its own right after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)); the new books stay in the preview until a release decision.
+- The work reaches `main` through pull requests, and each agent merges its own right after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)) and is live as soon as it is merged.

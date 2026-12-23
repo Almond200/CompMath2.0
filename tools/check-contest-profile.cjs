@@ -33,7 +33,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  for(const id of ['pythagorean-theorem','casework-method']){
   const pf=await open(id),e=expected(id);
   const stats=await pf.locator('.pf-stat:not(.pf-odds)').evaluateAll(xs=>xs.map(x=>[x.querySelector('b').textContent,x.querySelector('span').textContent]));
-  assert.equal(stats.length,4);assert.deepEqual(stats[0],[String(e.n),'problems']);
+  assert.equal(stats.length,4);assert.deepEqual(stats[0],[e.n.toLocaleString('en-US'),'problems']);
   assert.match(stats[1][0],/^\d+(st|nd|rd|th)$/);assert.match(stats[1][1],/^most used of \d+ (formula|method|pattern)s$/);
   assert.deepEqual(stats[2],[String(e.med),'median rating']);assert.deepEqual(stats[3],[e.years.join('–'),'years seen']);
   // The odds are given per contest, not as one figure across contests of different sizes.
@@ -86,11 +86,10 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   const cards=rowOf(tp,'Cards').locator('tbody tr');assert.equal(await cards.count(),6);assert.equal(await cards.first().locator('td').nth(1).innerText(),String(Math.max(...Object.values(cited))));
   assert.match(await cards.first().locator('a').getAttribute('href'),/^#\/f\/[\w-]+$/);assert.equal(await rowOf(tp,'Difficulty').locator('.elo-chart a.elo-bar').count(),NB);
   // It folds away and stays folded on the next topic; the problems keep their own heading below it.
-  const hasLessons=await page.evaluate(id=>Object.values(window.MATH_LESSON_TOPICS).some(selected=>selected.includes(id)),id);
-  assert.deepEqual(await page.locator('.browse-main .pp-h').allInnerTexts(),['Topic profile',...(hasLessons?['Lessons']:[]),'Problems']);
+  const hasLessons=await page.evaluate(id=>!!(window.MATH_LESSON_LINKS.topic[id]||[]).length,id);
+  assert.deepEqual(await page.locator('.browse-main .pp-h').allInnerTexts(),['Topic profile',...(hasLessons?['Textbook sections']:[]),'Problems']);
   if(hasLessons){
    const lesson=page.locator('.topic-lessons a[data-lesson-preview]').first();
-   assert.equal(await page.locator('.topic-lessons ul').count(),0);
    assert.equal(await lesson.evaluate(link=>getComputedStyle(link).textDecorationLine),'none');
    assert.equal(await page.locator('.topic-lessons h3').evaluate(h=>getComputedStyle(h).fontSize),
      await page.locator('.tp-problems-h').evaluate(h=>getComputedStyle(h).fontSize));

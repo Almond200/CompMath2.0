@@ -5,8 +5,7 @@ set -e
 python3 tools/scan-conventions.py > /tmp/gate-scan.txt || { tail -30 /tmp/gate-scan.txt; exit 1; }
 python3 tools/check-topics.py > /tmp/gate-topics.txt || { tail /tmp/gate-topics.txt; exit 1; }
 python3 tools/check-lists.py > /tmp/gate-lists.txt || { tail /tmp/gate-lists.txt; exit 1; }
-python3 tools/build-learn-shelf.py --check || exit 1   # the Learn shelf matches LEARN-OUTLINE.md
-node tools/build-learn-summary.cjs --check
+node tools/curriculum/build-summary.cjs --check || exit 1   # the section list the app loads matches the textbooks
 node tools/build-problem-catalog.cjs --check
 node tests/problem-catalog.cjs
 node tests/learning-activity.cjs
@@ -21,8 +20,8 @@ python3 tools/check-diagrams.py > /tmp/gate-diag.txt || { tail -20 /tmp/gate-dia
 python3 tools/check-statements.py > /tmp/gate-stmt.txt || { tail -20 /tmp/gate-stmt.txt; exit 1; }   # not piped: a pipe would hide its exit code
 tail -2 /tmp/gate-stmt.txt && ./tools/check-lab.sh > /dev/null
 $JSC tools/validate-problem-db.js > /tmp/gate-db.txt 2>&1; tail -2 /tmp/gate-db.txt | cut -c1-300; grep -q '^OK' /tmp/gate-db.txt || { grep -i violation /tmp/gate-db.txt | head; exit 1; }
-# The new curriculum (curriculum/, js/data/curriculum/): specification, shelf, figures, chapter data and
-# front and back matter (check-matter.cjs), and the independent verification of every answer. The browser check is tools/curriculum/check-preview.cjs.
+# The textbooks (curriculum/, js/data/curriculum/): specification, shelf, figures, chapter data and
+# front and back matter (check-matter.cjs), and the independent verification of every answer. The browser check is tools/curriculum/check-pages.cjs.
 python3 tools/curriculum/check-spec.py > /tmp/gate-cspec.txt || { grep -v NOTE /tmp/gate-cspec.txt | tail; exit 1; }
 python3 tools/curriculum/build-curriculum.py --check --allow-edits > /tmp/gate-cbuild.txt || { tail /tmp/gate-cbuild.txt; exit 1; }
 python3 tools/curriculum/build-shelf.py --check || exit 1

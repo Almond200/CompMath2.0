@@ -2,7 +2,7 @@
 
 # Authoring standard for the new textbooks
 
-Adopted 2026-11-27 under the owner's decisions D4, D5, D6, D9 and D11 (REVIEW-NOTES.md §3). It governs the twelve new books only; CONVENTIONS §14 continues to govern the 13 live books. Where this file and the specification (`spec/authoring-standards.md`, `spec/teaching-pilots.md`) differ, this file wins, because it records the owner's decisions on the specification's proposals. Who is writing which book is recorded only in [WHO-DOES-WHAT.md](../WHO-DOES-WHAT.md); every agent, Claude or Codex, adds its row there when it starts a chapter or volume and updates it when it finishes or stops (owner, 2026-12-14). §15 records the finished Geometry II as the model volume (owner, 2026-12-05).
+Adopted 2026-11-27 under the owner's decisions D4, D5, D6, D9 and D11 (REVIEW-NOTES.md §3). It governs the twelve textbooks; CONVENTIONS §14 says how the app uses them. Where this file and the specification (`spec/authoring-standards.md`, `spec/teaching-pilots.md`) differ, this file wins, because it records the owner's decisions on the specification's proposals. Who is writing which book is recorded only in [WHO-DOES-WHAT.md](../WHO-DOES-WHAT.md); every agent, Claude or Codex, adds its row there when it starts a chapter or volume and updates it when it finishes or stops (owner, 2026-12-14). §15 records the finished Geometry II as the model volume (owner, 2026-12-05).
 
 **The central priority.** Each chapter is a genuine teaching resource, not an explanatory encyclopedia. A learner who reads it in order should meet a question they understand, see why familiar tools are not enough, discover and justify the new idea, use it, see where it stops working, and be able to choose it later without being told. Explain how an approach is *found*, not only how it is executed.
 
@@ -60,7 +60,7 @@ A chapter reaches S5 in TRACKER.md only when: every section's purpose in the pac
 
 ## 7. Naming and numbering (owner, 2026-11-28)
 
-These rules are implemented once, in `js/curriculum-preview.js`, so every chapter follows them without restating them. A chapter's data names each item's *kind*; it never writes a label or a number.
+These rules are implemented once, in `js/textbooks.js`, so every chapter follows them without restating them. A chapter's data names each item's *kind*; it never writes a label or a number.
 
 **One vocabulary.** Every instructional element is exactly one of these, and the label is the same in every chapter of every book:
 
@@ -101,7 +101,7 @@ Across chapters: a concept by its ID in parentheses, "(G1.7.4)", or a chapter as
 - $PA$ is always an ordinary length, never negative. A sign appears only through an explicitly defined signed quantity, introduced in a Definition. G2.2 uses the signed product $\overrightarrow{PA}\cdot\overrightarrow{PB}$ (Definition 2.6), which later becomes the dot product.
 - Do not write $\overline{PA}$ for a directed length: contest statements in the same chapters use $\overline{PA}$ for the segment.
 - Angles are $\angle ABC$ with the vertex in the middle; an angle's measure is in degrees unless radians are stated. Similar triangles are written with corresponding vertices in the same order, and the correspondence is stated ($A\leftrightarrow D$).
-- Long display equations are broken with `aligned` or `gathered` so that no display is wider than a 375 px phone (checked by `check-preview.cjs`).
+- Long display equations are broken with `aligned` or `gathered` so that no display is wider than a 375 px phone (checked by `check-pages.cjs`).
 
 **Worked solutions.** A solution is prose, in short paragraphs. Its stages may open with a bold run-in phrase that says what the stage does ("**The equation.**", "**Checking the configuration.**"), chosen for that problem, not a fixed template. Each Example says what in the problem signalled the method; at least one Example in a section shows an alternative route or a tempting error. Every answer is checked: by substitution, by a second route, or by confirming that the configuration exists and that rejected roots are inadmissible.
 
@@ -126,7 +126,7 @@ Across chapters: a concept by its ID in parentheses, "(G1.7.4)", or a chapter as
 3. **Labels.** Every point the text or the solution names is labelled, with the same letter; every length the text uses is labelled at its segment (upright numerals, or an italic variable); every angle the text uses is marked and labelled. Nothing is labelled that the text does not use. Labels are never placed by hand: the library tries positions until a label is clear of every other label, dot, line and arc and inside the drawing, and a figure that cannot place a label fails to build.
 4. **Marks.** Equal angles carry the same number of arcs (and the same colour); a right angle is a small square; equal lengths carry the same number of ticks.
 5. **No empty margins, no clipped strokes.** The library trims each figure to its drawing plus a small margin and shows it at its natural size, so a generous hand-set box leaves no blank band above or below. A figure whose drawing touches the edge of its box fails to build unless it declares that it shows only part of a circle on purpose.
-6. **Readable on a phone.** At most 460 units wide, point labels at 24 units and lengths at 20, so on a 375 px phone a point label is about 17 px; `check-preview.cjs` fails a page whose smallest figure label renders below 11 px.
+6. **Readable on a phone.** At most 460 units wide, point labels at 24 units and lengths at 20, so on a 375 px phone a point label is about 17 px; `check-pages.cjs` fails a page whose smallest figure label renders below 11 px.
 7. **Captions and numbers.** Each figure is numbered ("Figure 2.7") and the text cites it by number. The caption says what is shown and what each style means when it matters ("Dashed: the radius $OT$"); it may state the relation, but never the answer to a problem that has not been solved yet.
 8. **Where new figures go.** A new figure accompanies every proof that uses a configuration, every Example whose solution names points or lengths that neither the statement nor its diagram shows, and every Challenge solution that introduces auxiliary points. A figure that would reveal an answer goes inside the solution, never before the problem.
 
@@ -242,7 +242,7 @@ The app-wide rule against hints was set for the thousands of archive problems in
 - **What a hint says.** It is minimally suggestive: it points at what to look at, not what to do with it. It names an object or a question ("Which two segments from $A$ are equal, and at what angle?", "Look at the triangle $PP'C$."), never the first computation, the auxiliary line drawn and used, or the answer. A second hint may be more specific than the first, but still leaves the main step to the learner. A hint does not name the section or the theorem when the problem's purpose is to recognize it.
 - **Forms that fail** (a pass over all 204 hints, 2026-12-05, rewrote 129 of them). A hint that opens with a verb of action is a method, not a pointer: "Reflect $C$ in…", "Put the origin at the centroid", "Write both areas with the sine formula", "Apply Ptolemy's inequality to…". So is one that hands over numbers the learner should produce ("the pieces have product $42^2-18^2$ and sum $78$"). Rewrite each as the object or the question that leads there: "Where is the reflection of $C$, and what does it see?", "Which point makes the coordinates symmetric?", "The two areas share an angle. What do they have in common?". Read every hint against this list before a chapter goes to review.
 - **How it looks** (owner, 2026-11-29). Each hint is a line of text under the problem statement and above the answer box, reading **Hint** in the books' link style; a problem with two hints has two such lines. Clicking a line shows the hint in place after the word, which turns italic ("*Hint*: …"); clicking **Hint** again hides it and the word returns to plain text. The lines open and close independently, and opening a hint does not affect the answer check or Show Solution.
-- **How it is written.** An item carries `hints: [String.raw`…`]` with one or two entries, inline markup only. The renderer (`js/curriculum-preview.js`) draws the lines and keeps which are open with the problem's progress. `check-chapters.cjs` rejects a hint on an Example or Checkpoint, more than two hints, and a hint that states the answer; `check-preview.cjs` tests the lines, opening and closing each one, the italic word, and persistence. Implemented 2026-11-29; hints are written chapter by chapter in the Geometry II review (batch 6).
+- **How it is written.** An item carries `hints: [String.raw`…`]` with one or two entries, inline markup only. The renderer (`js/textbooks.js`) draws the lines and keeps which are open with the problem's progress. `check-chapters.cjs` rejects a hint on an Example or Checkpoint, more than two hints, and a hint that states the answer; `check-pages.cjs` tests the lines, opening and closing each one, the italic word, and persistence. Implemented 2026-11-29; hints are written chapter by chapter in the Geometry II review (batch 6).
 
 
 ## 15. The model volume: Geometry II (owner, 2026-12-05)
@@ -265,7 +265,7 @@ The owner approved Geometry II as a complete textbook on 2026-12-05, after the v
   - *Subject index*: about 250 curated terms (Geometry II: 269) for concepts, techniques and problem types. Each term has a search pattern from which its places are generated, curated places where the pattern alone would mislead, and "see" entries where a reader would look under another word.
 - **Book search** over section titles, statements, Examples and the glossary and index terms. The glossary and the indexes link into the text; the text does not link glossary terms automatically.
 
-Where it lives: `js/data/curriculum/<book>/matter.js` (front pages, self-check, glossary and index terms) and `review.js` (the review set); `tools/curriculum/verify/<v>_front.py` and `<v>_review.py` recompute every answer; `tools/curriculum/check-matter.cjs` (in `gates.sh`) checks every link, place, card, index term and review item, and `check-preview.cjs` renders every matter page at both widths and in both themes.
+Where it lives: `js/data/curriculum/<book>/matter.js` (front pages, self-check, glossary and index terms) and `review.js` (the review set); `tools/curriculum/verify/<v>_front.py` and `<v>_review.py` recompute every answer; `tools/curriculum/check-matter.cjs` (in `gates.sh`) checks every link, place, card, index term and review item, and `check-pages.cjs` renders every matter page at both widths and in both themes.
 
 ### 15.2 How a volume is finished
 
@@ -321,7 +321,7 @@ Each chapter is read as a student who has read only the earlier chapters and the
 
 **Geometry III.** Check both parts of [§12.1](#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14) in the packet. Read the later problems without their solutions and check that the text, diagram and hints leave the first substantial decision to the student.
 
-**Records.** The packet (changes and counts), TRACKER, `verify/` and `figures/` are updated, and every gate and `check-preview.cjs` passes.
+**Records.** The packet (changes and counts), TRACKER, `verify/` and `figures/` are updated, and every gate and `check-pages.cjs` passes.
 
 ### 15.4 The volume pass
 
@@ -333,7 +333,7 @@ Each chapter is read as a student who has read only the earlier chapters and the
 
 ### 15.5 The technical and visual review
 
-In headless Chromium at 375 px and 1280 px, in light and dark themes, beyond `check-preview.cjs`:
+In headless Chromium at 375 px and 1280 px, in light and dark themes, beyond `check-pages.cjs`:
 - every stored answer is entered on its page and accepted (Geometry II: 682 keys);
 - every link resolves, and every cross-page link lands on its target on a phone; previous and next are right on every page;
 - every figure sits by its first citation, with labels of at least 11 px;

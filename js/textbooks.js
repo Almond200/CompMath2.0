@@ -1,9 +1,10 @@
-// The new curriculum's preview (curriculum/PREVIEW-PLAN.md): the twelve-book shelf and the
-// chapters written so far, at #/preview addresses that nothing in the normal interface links to.
-// Loaded on demand with the "preview" asset group. Its pages use the live books' own markup and
-// styles (the rail, the header bars, the lesson body, the problem box), so a new chapter reads as
-// a CompMath textbook page. It owns its answer checking and its storage ("mq-learn2"), so the live
-// textbooks' progress is untouched. From the app it uses only the read-only services in `kit`.
+// The textbooks: the twelve books of the Learn section, at #/learn/<book> addresses.
+// The shelf (js/data/curriculum/shelf.js) and the summary (js/data/textbook-summary.js) come with the
+// app and name every book, chapter, section and page; a chapter's own files (js/data/curriculum/<book>/)
+// load when one of its pages opens, and the whole book only for what needs all of it: the generated back
+// matter, the contents page's sections and examples, and "Search this book...". needs() below says
+// which files a page still lacks, and the app's render() loads them first.
+// This file owns answer checking and storage ("mq-learn2"); from the app it uses only the services in `kit`.
 //
 // The editorial conventions it implements are in curriculum/AUTHORING-STANDARD.md §7–§9:
 // - One vocabulary for every chapter: Example, Checkpoint, Practice Problem, Review Problem,
@@ -49,7 +50,7 @@
           }
         }
       })) return;
-      if (shown && location.hash === shown.hash) render(shown.$content, shown.hash, kit);
+      if (shown && location.hash === shown.at.hash) render(shown.$content, shown.at);
       kit.toast(`${esc(b.title)} is reset.`);
     });
   }
@@ -60,16 +61,12 @@
   const pagesOf = ch => ch.matter ? ch.pages.map(p => p.slug) : ["", ...ch.sections.map((s, i) => String(i + 1)), "close", "review", "challenge"];
   const isSection = page => /^\d+$/.test(page);
   const chapterNum = ch => ch.matter ? ch.tab : ch.id.split(".")[1];
-  const hashFor = (b, ch, page) => ch.matter ? `#/preview/${b.id}/${ch.id}/${page || ch.pages[0].slug}`
-    : `#/preview/${b.id}/${ch.id.toLowerCase()}${page ? "/" + page : ""}`;
+  const hashFor = (b, ch, page) => ch.matter ? `#/learn/${b.id}/${ch.id}/${page || ch.pages[0].slug}`
+    : `#/learn/${b.id}/${ch.id.toLowerCase()}${page ? "/" + page : ""}`;
   // A chapter's "sections" as the contents pages count them (owner, 2026-12-05): every page of it, the
-  // introduction, the numbered sections, the summary and the two problem sets. An unwritten chapter
-  // will have the same parts.
-  function pageCount(b, ch) {
-    const data = chapterData(b, ch);
-    return data ? pagesOf(ch).filter(pg => pageInfo(data, ch, pg)).length : ch.sections.length + 4;
-  }
-  const contentsHash = b => `#/preview/${b.id}`;
+  // introduction, the numbered sections, the summary and the two problem sets.
+  const pageCount = (b, ch) => ch.matter ? ch.pages.length : ch.sections.length + 4;
+  const contentsHash = b => `#/learn/${b.id}`;
   const unitName = ch => ch.matter ? ch.title : `${ch.id} ${ch.title}`;
   function chapterData(b, ch) { return ch.matter ? matterOf(b) : (root.MATH_CURRICULUM || {})[b.id + "/" + ch.id] || null; }
 
@@ -81,31 +78,33 @@
   const reviewOf = b => (root.MATH_CURRICULUM_REVIEW || {})[b.id] || null;
   const BACK = [["glossary", "Glossary"], ["theorems", "Theorem and formula index"], ["index", "Subject index"], ["sources", "References and problem sources"]];
   const unitCache = new Map();
+  // The names of the matter's pages come from the summary, so they need no book file.
   function matterUnits(b) {
     if (unitCache.has(b)) return unitCache.get(b);
-    const M = matterOf(b), R = reviewOf(b);
-    const u = { front: null, back: null };
-    if (M && M.front && M.front.length) u.front = { id: "front", matter: "front", tab: "F", title: "Front matter", pages: M.front.map(p => ({ slug: p.slug, title: p.title })) };
-    if (M) u.back = { id: "back", matter: "back", tab: "B", title: "Back matter",
-      pages: [...(R ? [{ slug: "review", title: R.title }] : []), ...BACK.map(([slug, title]) => ({ slug, title }))] };
+    const m = root.MATH_TEXTBOOK_SUMMARY.books[b.id];
+    const u = {
+      front: { id: "front", matter: "front", tab: "F", title: "Front matter", pages: m.front.map(([slug, title]) => ({ slug, title })) },
+      back: { id: "back", matter: "back", tab: "B", title: "Back matter", pages: [["review", m.review], ...BACK].map(([slug, title]) => ({ slug, title })) }
+    };
     unitCache.set(b, u);
     return u;
   }
   // The rail's units in reading order: the front matter, the chapters, the back matter.
   const unitsOf = b => { const u = matterUnits(b); return [u.front, ...b.chapters, u.back].filter(Boolean); };
+  // A page's number, title and, once its chapter is loaded, its text or its problems.
   function pageInfo(data, ch, page) {
     if (ch.matter) { const p = ch.pages.find(x => x.slug === page); return p ? { code: "", title: p.title, matter: ch.matter } : null; }
-    if (!data) return page === "" ? { code: ch.id, title: ch.title, body: null } : null;
     // The introduction is section 0, so every page of a chapter has a number (owner, 2026-12-12).
-    if (page === "") return { code: `${ch.id}.0`, title: "Introduction", body: data.opening.body };
+    if (page === "") return { code: `${ch.id}.0`, title: "Introduction", body: data && data.opening.body };
     if (isSection(page)) {
       const s = ch.sections[+page - 1];
-      return s && data.sections[s.id] ? { code: s.id, title: s.title, body: data.sections[s.id].body } : null;
+      return s ? { code: s.id, title: s.title, body: data && data.sections[s.id].body } : null;
     }
     // The close and the two problem sets follow the last section, numbered on from it (owner, 2026-11-28).
     const after = k => `${ch.id}.${ch.sections.length + k}`;
-    if (page === "close") return { code: after(1), title: "Summary and next steps", body: data.close.body };
-    if (page === "review" || page === "challenge") return data[page] ? { code: after(page === "review" ? 2 : 3), title: data[page].title, items: data[page].items } : null;
+    if (page === "close") return { code: after(1), title: "Summary and next steps", body: data && data.close.body };
+    if (page === "review") return { code: after(2), title: "Review Problems", items: data ? data.review.items : [] };
+    if (page === "challenge") return { code: after(3), title: "Challenge Problems", items: data ? data.challenge.items : [] };
     return null;
   }
 
@@ -275,9 +274,7 @@
   }
   // Optional self-checks have no saved attempt or score.
   function refresherHtml(section, question, answer) {
-    const shelf = root.MATH_CURRICULUM_SHELF;
-    const chapterId = section.slice(0, section.lastIndexOf("."));
-    const target = shelf.books.find(b => shelf.written.includes(b.id + "/" + chapterId));
+    const target = root.MATH_CURRICULUM_SHELF.books.find(b => section.startsWith(b.prefix + "."));
     const link = target && resolveLoc(target, section);
     const review = link ? '<a class="cp-ref" data-cp-review href="' + link.href + '">Review ' + section + ' · ' + esc(link.title) + '</a>' : "";
     return '<aside class="cp-refresher" id="cp-review-' + section + '"><p><strong>Quick check</strong> ' + inline(question) + '</p>' +
@@ -331,7 +328,7 @@
     const open = isOpen(saved), res = saved.ok === true ? "right" : saved.a && saved.ok === false ? "wrong" : "";
     const show = `<button type="button" class="hp-btn hp-btn-soft cp-show${open ? " is-open" : ""}" data-cp-show="${id}" aria-expanded="${open}"${saved.a || open ? "" : " disabled"}>${solveLabel(open)}</button>`;
     // A proof problem has no answer to check: the student writes the argument, and the solution
-    // becomes available once something is written (as in the live books' problems).
+    // becomes available once something is written.
     if (it.proof) {
       return `<div class="cp-work cp-work-proof">
           <span class="learn-note" id="proof-help-${id}">Self-check only. Compare your proof with the solution and check that each step follows from the givens or an earlier result.</span>
@@ -410,19 +407,11 @@
     return `<div class="lp-prob cp-prob" id="cp-${id}">${head}${givenHtml(it)}${hintHtml(id, it)}${prompt}${answerBlock(id, it)}</div>`;
   }
 
-  // ---------- the book view, as the live books draw it ----------
+  // ---------- the book view ----------
   const PAGE_KIND = { "": "Introduction", close: "Summary", review: "Problems", challenge: "Problems" };
-  // Every page of the book in reading order: the front matter, a written chapter's pages or an
-  // unwritten chapter's one page, then the back matter.
-  function bookPages(b) {
-    const out = [];
-    unitsOf(b).forEach(ch => {
-      const data = chapterData(b, ch);
-      (data ? pagesOf(ch) : [""]).forEach(page => { const info = pageInfo(data, ch, page); if (info) out.push({ ch, page, info }); });
-    });
-    return out;
-  }
-  const pageLabel = x => x.label ? x.label : x.ch.matter ? x.info.title : x.info.body === null && !x.info.items ? `${x.ch.id} ${x.ch.title}` : x.info.code ? `${x.info.code} ${x.info.title}` : `${x.ch.id} ${x.info.title}`;
+  // Every page of the book in reading order: the front matter, each chapter's pages, the back matter.
+  const bookPages = b => unitsOf(b).flatMap(ch => pagesOf(ch).map(page => ({ ch, page, info: pageInfo(null, ch, page) })));
+  const pageLabel = x => x.label || (x.info.code ? `${x.info.code} ${x.info.title}` : x.info.title);
   const hrefOf = (b, x) => x.hash || hashFor(b, x.ch, x.page || "");
   const plain = t => String(t).replace(/\$/g, "").replace(/\\[a-z]+/gi, "").replace(/[{}]/g, "");
   function arrow(b, x, dir) {
@@ -449,35 +438,35 @@
     const here = at >= 0 ? pages[at] : TOC, prev = at > 0 ? pages[at - 1] : at === 0 ? TOC : null, next = at < 0 ? pages[0] : pages[at + 1] || null;
     const units = unitsOf(b), ci = ch ? units.indexOf(ch) : -1, pc = ci > 0 ? units[ci - 1] : null, nc = ch ? units[ci + 1] : units[0];
     const bar = (cls, label, title, l, r) => `<div class="bk-bar ${cls}"><span class="bk-bar-k">${label}</span>${title}<span class="bk-arrows">${l}${r}</span></div>`;
-    const num = ch && chapterNum(ch), unwritten = !!ch && here.info.body === null && !here.info.items && !ch.matter;
+    const num = ch && chapterNum(ch);
     const bar1 = !ch ? bar("bk-bar1", "Book", `<span class="bk-bar-t">${esc(b.title)}</span>`, "", "")
-      : bar("bk-bar1", ch.matter ? "Book" : `Chapter ${num}`, `<a class="bk-bar-t" href="${hashFor(b, ch, "")}">${esc(ch.matter ? ch.title : ch.title)}</a>`,
+      : bar("bk-bar1", ch.matter ? "Book" : `Chapter ${num}`, `<a class="bk-bar-t" href="${hashFor(b, ch, "")}">${esc(ch.title)}</a>`,
         arrow(b, pc && { ch: pc }, -1), arrow(b, nc && { ch: nc }, 1));
     const kind = !ch ? "Page" : ch.matter ? (page === "review" ? "Problems" : ch.matter === "front" ? "Front matter" : "Back matter")
-      : unwritten ? "Chapter" : isSection(page) ? "Section" : PAGE_KIND[page];
+      : isSection(page) ? "Section" : PAGE_KIND[page];
     const bar2 = bar("bk-bar2", kind, `<span class="bk-bar-t">${esc(pageLabel(here))}</span>`, arrow(b, prev, -1), arrow(b, next, 1));
     const foot = (x, dir) => x ? `<a class="bk-foot-link bk-foot-${dir < 0 ? "prev" : "next"}" href="${hrefOf(b, x)}" aria-label="${dir < 0 ? "Previous" : "Next"}: ${esc(plain(pageLabel(x)))}">${dir < 0 ? `<span class="bk-foot-a">${kit.icon("chevron-left")}</span>` : ""}<span class="bk-foot-t">${esc(pageLabel(x))}</span>${dir > 0 ? `<span class="bk-foot-a">${kit.icon("chevron-right")}</span>` : ""}</a>` : "<span></span>";
     const where = !ch ? "Contents" : ch.matter ? `${ch.title} &middot; ${esc(here.info.title)}`
-      : `Chapter ${num} &middot; ${esc(unwritten ? "Not written yet" : `Page ${pages.filter(x => x.ch === ch).indexOf(here) + 1} of ${pageCount(b, ch)}`)}`;
+      : `Chapter ${num} &middot; ${`Page ${pages.filter(x => x.ch === ch).indexOf(here) + 1} of ${pageCount(b, ch)}`}`;
     const step = (x, dir) => x ? `<a class="bk-mnav-step" href="${hrefOf(b, x)}" aria-label="${dir < 0 ? "Previous" : "Next"} page">${kit.chevron(dir)}</a>` : `<span class="bk-mnav-step is-off" aria-hidden="true">${kit.chevron(dir)}</span>`;
     const mnav = `<nav class="bk-mnav" aria-label="Chapters and sections">
         <div class="bk-mnav-k"><span class="bk-mnav-book">${esc(b.title)}</span> &middot; ${where}</div>
         <div class="bk-mnav-row">${step(prev, -1)}
           <select class="bk-mnav-sel" data-cp-go aria-label="Go to a chapter or page">
-            <option value="#/preview">All new books</option>
+            <option value="#/learn">All textbooks</option>
             <option value="${contentsHash(b)}"${!ch ? " selected" : ""}>Contents</option>
             ${units.map(c => `<optgroup label="${c.matter ? esc(c.title) : `Chapter ${esc(chapterNum(c))}: ${esc(c.title)}`}">${pages.filter(x => x.ch === c).map(x => `<option value="${hashFor(b, c, x.page)}"${x === here ? " selected" : ""}>${esc(plain(pageLabel(x)))}</option>`).join("")}</optgroup>`).join("")}
           </select>${step(next, 1)}</div>
       </nav>`;
     // Book search (B6 §5.3) is in the header bars on every page of the book, the contents page
     // included, and above the page on a phone, so it stays in one place from page to page (owner, 2026-12-12).
-    const search = matterOf(b) ? bookSearchHtml("header") : "";
+    const search = bookSearchHtml("header");
     return `<div class="learn-page lesson-page bk-view cp-root cp-${b.id.replace(/-\d$/, "")}" data-chapter="${esc(b.id + "/" + (ch ? ch.id : "contents"))}">
         ${railHtml(b, ch, pages)}
         <div class="bk-body">
           ${mnav}
-          ${search ? `<div class="book-search-mobile">${bookSearchHtml("mobile")}</div>` : ""}
-          <header class="bk-bars cp-bars cp-has-cover${search ? " cp-has-search" : ""}"><a class="bk-bars-cover cp-bars-cover" href="${contentsHash(b)}" aria-label="${esc(b.title)}: contents">${coverHtml(b, "s")}</a><div class="bk-bars-navigation">${bar1}${bar2}</div>${search}</header>
+          <div class="book-search-mobile">${bookSearchHtml("mobile")}</div>
+          <header class="bk-bars cp-bars cp-has-cover cp-has-search"><a class="bk-bars-cover cp-bars-cover" href="${contentsHash(b)}" aria-label="${esc(b.title)}: contents">${coverHtml(b, "s")}</a><div class="bk-bars-navigation">${bar1}${bar2}</div>${search}</header>
           <div class="lp-grid">
             <article class="lp-main">${main}<nav class="bk-foot">${foot(prev, -1)}<a class="bk-foot-top" href="#" data-bk-top>Back to top</a>${foot(next, 1)}</nav></article>
             <aside class="lp-drawer" aria-label="Card" hidden></aside>
@@ -486,9 +475,9 @@
       </div>`;
   }
   // ---------- covers (owner, 2026-12-05) ----------
-  // The live books' cover (app.js bookCoverHtml): a gradient book with a spine, a small series line
-  // ("Volume II"), the subject, a line-drawn motif and the book's size. The subject keeps the live
-  // AMC book's colours; Volume I is lighter and Volume III darker, and each volume has its own motif.
+  // A gradient book with a spine, a small series line ("Volume II"), the subject, a line-drawn motif
+  // and the book's size. Each subject has its colours; Volume I is lighter and Volume III darker, and
+  // each volume has its own motif.
   const f1 = x => x.toFixed(1);
   const ring = (n, r, cx = 50, cy = 50, start = 0) => Array.from({ length: n }, (_, k) => [cx + r * Math.sin(start + 2 * Math.PI * k / n), cy - r * Math.cos(start + 2 * Math.PI * k / n)]);
   const dotAt = ([x, y], r = 4.5, cls = "mf") => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${r}" class="${cls}" />`;
@@ -510,52 +499,47 @@
       `<path d="M14 50 L50 28 M14 50 L50 72 M50 28 L86 16 M50 28 L86 40 M50 72 L86 60 M50 72 L86 84" />${[[14, 50], [50, 28], [50, 72], [86, 16], [86, 40], [86, 60], [86, 84]].map(q => dotAt(q, 4)).join("")}`,
       `<circle cx="38" cy="40" r="22" /><circle cx="62" cy="40" r="22" /><circle cx="50" cy="61" r="22" />`]
   };
+  const ROMAN = ["I", "II", "III"];
+  const volumeOf = b => +b.id.slice(-1);
   function coverHtml(b, size) {
-    const subject = b.id.replace(/-\d$/, ""), vol = +(b.id.match(/-(\d)$/) || [0, 1])[1];
-    const roman = ["I", "II", "III"][vol - 1] || String(vol), name = b.title.replace(/\s+[IV]+$/, "");
+    const subject = b.id.replace(/-\d$/, ""), vol = volumeOf(b), roman = ROMAN[vol - 1], name = b.title.replace(/\s+[IV]+$/, "");
     const motif = (COVER_MOTIFS[subject] || COVER_MOTIFS.geometry)[vol - 1] || "";
     const sections = b.chapters.reduce((n, c) => n + pageCount(b, c), 0);
     return `<span class="bk-cover cp-bk cp-bk-${subject} cp-bkv${vol} bk-${size}" aria-hidden="true">
         <span class="bk-series">Volume ${roman}</span>
         <span class="bk-name${/ & /.test(name) ? " bk-name-amp" : ""}${/\S{12,}/.test(name) ? " bk-name-long" : ""}">${esc(name).replace(/ &amp; /g, "\u00a0&amp; ")}</span>
         <svg class="bk-motif" viewBox="0 0 100 100">${motif}</svg>
-        ${size === "s" ? "" : `<span class="bk-size">${b.chapters.length} chapters &middot; ${sections} sections</span>`}
+        ${size === "s" ? "" : `<span class="bk-size"><span>${b.chapters.length} chapters &middot;</span> <span>${sections} sections</span></span>`}
       </span>`;
   }
-  const note = `<p class="cp-note">A preview of the new textbooks, not yet released. Progress here is kept apart from the current books. <a href="#/preview">All new books</a></p>`;
+  // The line above every page of a book: the way back to the other books (owner, 2026-12-23). Its text has
+  // one length on every page, so the link is always in the same place.
+  const note = `<p class="cp-note">One of twelve textbooks in four subjects. Your answers and reading progress are saved in this browser. <a href="#/learn">All textbooks</a></p>`;
 
-  function shelfHtml(shelf) {
-    const written = new Set(shelf.written || []);
-    const books = shelf.books.map(b => `
-          <li class="bk-toc-part"><h4>${matterOf(b) ? `<a class="cp-book-link" href="${contentsHash(b)}">${esc(b.title)}</a>` : esc(b.title)}: ${esc(b.subtitle || "")}</h4></li>
-          ${b.chapters.map(c => written.has(b.id + "/" + c.id)
-            ? `<li class="bk-toc-ch"><a class="bk-toc-chh" href="#/preview/${b.id}/${c.id.toLowerCase()}"><span class="lb-code">${esc(c.id)}</span><span class="bk-toc-t">${esc(c.title)}</span><span class="bk-toc-meta"><span class="lb-n">${pageCount(b, c)} sections</span></span></a></li>`
-            : `<li class="bk-toc-ch cp-unwritten"><a class="bk-toc-chh" href="#/preview/${b.id}/${c.id.toLowerCase()}"><span class="lb-code">${esc(c.id)}</span><span class="bk-toc-t">${esc(c.title)}</span><span class="bk-toc-meta"><span class="lb-soon">Not written yet</span></span></a></li>`).join("")}`).join("");
-    return `<div class="learn-page bk-contents cp-root cp-shelf">
-        <div class="back-row"><a class="back-link" href="#/learn">${kit.icon("arrow-left")} Learn</a></div>
-        <h1 class="learn-h">The new textbooks</h1>
-        ${note}
-        <p class="learn-note">Twelve books in four subjects, three volumes each. Each cover opens the book's contents; written chapters open as lessons, and the others list the sections they will have.</p>
-        <div class="bk-shelf bk-shelf-m cp-shelf-grid">${shelf.books.map(b => `<a class="bk-tile" href="${contentsHash(b)}" aria-label="${esc(b.title)}">${coverHtml(b, "m")}<span class="bk-tile-role">${esc(b.subtitle || "")}.</span></a>`).join("")}</div>
-        <ol class="bk-toc">${books}</ol>
-      </div>`;
-  }
+  // The shelf on the Learn page: one row per subject, its three volumes side by side (owner, 2026-12-05).
+  const shelfHtml = () => `<div class="bk-shelf bk-shelf-m cp-shelf-grid">${root.MATH_CURRICULUM_SHELF.books.map(b => `<a class="bk-tile" href="${contentsHash(b)}" aria-label="${esc(b.title)}">${coverHtml(b, "m")}<span class="bk-tile-role">${esc(b.subtitle)}.</span></a>`).join("")}</div>`;
 
   // ---------- the book's contents page ----------
   // Front matter, the chapters with their sections, and the back matter. "Show sections and
   // examples" adds, under each section, its Theorems and its Examples by title (B6 §5.1).
+  // The page read most recently, in one book or in all of them, to continue from.
+  function continueIn(only) {
+    let last = null;
+    for (const [k, t] of Object.entries(progress().read)) if ((!only || k.startsWith(only.id + "/")) && (!last || t > last.t)) last = { k, t };
+    if (!last) return null;
+    const [bookId, unit, page] = last.k.split("/");
+    const b = root.MATH_CURRICULUM_SHELF.books.find(x => x.id === bookId), ch = b && unitsOf(b).find(c => c.id === unit);
+    const info = ch && pageInfo(null, ch, page === "intro" ? "" : page);
+    return info ? { b, ch, page: page === "intro" ? "" : page, info, href: hashFor(b, ch, page === "intro" ? "" : page) } : null;
+  }
+  // The titles of a chapter's statements and Examples come from its own file: until the book is
+  // loaded, "Show sections and examples" has nothing to add and waits for it.
   function contentsHtml(b) {
     const units = unitsOf(b), detailed = !!progress().tocDetail;
     const read = progress().read;
-    // The page read most recently, to continue from.
-    let last = null;
-    for (const [k, t] of Object.entries(read)) if (k.startsWith(b.id + "/") && (!last || t > last.t)) last = { k, t };
-    let start = { href: hashFor(b, units[0], ""), label: `Start with ${units[0].matter ? units[0].pages[0].title : units[0].id}` };
-    if (last) {
-      const [, u, pg] = last.k.slice(b.id.length).split("/");
-      const ch = units.find(c => c.id === u);
-      if (ch) { const page = pg === "intro" ? "" : pg, info = pageInfo(chapterData(b, ch), ch, page); if (info) start = { href: hashFor(b, ch, page), label: `Continue with ${plain(pageLabel({ ch, page, info }))}` }; }
-    }
+    const at = continueIn(b);
+    const start = at ? { href: at.href, label: `Continue with ${plain(pageLabel(at))}` }
+      : { href: hashFor(b, units[0], ""), label: `Start with ${units[0].pages[0].title}` };
     const sectionDetail = (ch, L, k) => {
       if (!L) return "";
       const page = String(k + 1);
@@ -567,12 +551,12 @@
     const unit = c => {
       if (c.matter) return `<li class="bk-toc-ch cp-toc-matter"><a class="bk-toc-chh" href="${hashFor(b, c, "")}"><span class="lb-code">${esc(c.tab)}</span><span class="bk-toc-t">${esc(c.title)}</span></a>
           <ol class="lb-lessons">${c.pages.map(p => `<li class="lb-lesson"><a href="${hashFor(b, c, p.slug)}"><span class="lb-title">${esc(p.title)}</span>${read[b.id + "/" + c.id + "/" + p.slug] ? '<span class="lb-n cp-read">Read</span>' : ""}</a></li>`).join("")}</ol></li>`;
-      const data = chapterData(b, c), L = data ? labelsOf(b, c) : null;
-      return `<li class="bk-toc-ch${data ? "" : " cp-unwritten"}"><a class="bk-toc-chh" href="${hashFor(b, c, "")}"><span class="lb-code">${esc(c.id)}</span><span class="bk-toc-t">${esc(c.title)}</span><span class="bk-toc-meta"><span class="lb-n">${pageCount(b, c)} sections</span></span></a>
-          <ol class="lb-lessons">${data ? pagesOf(c).map(pg => {
-            const x = pageInfo(data, c, pg); if (!x) return "";
-            return `<li class="lb-lesson cp-toc-s"><a href="${hashFor(b, c, pg)}">${x.code ? `<span class="lb-code">${esc(x.code)}</span>` : ""}<span class="lb-title">${esc(x.title)}</span>${read[b.id + "/" + c.id + "/" + (pg || "intro")] ? '<span class="lb-n cp-read">Read</span>' : ""}</a>${isSection(pg) ? sectionDetail(c, L, +pg - 1) : ""}</li>`;
-          }).join("") : c.sections.map(s => `<li class="lb-lesson cp-toc-s"><span><span class="lb-code">${esc(s.id)}</span><span class="lb-title">${esc(s.title)}</span></span></li>`).join("")}</ol></li>`;
+      const L = labelsOf(b, c);
+      return `<li class="bk-toc-ch"><a class="bk-toc-chh" href="${hashFor(b, c, "")}"><span class="lb-code">${esc(c.id)}</span><span class="bk-toc-t">${esc(c.title)}</span><span class="bk-toc-meta"><span class="lb-n">${pageCount(b, c)} sections</span></span></a>
+          <ol class="lb-lessons">${pagesOf(c).map(pg => {
+            const x = pageInfo(null, c, pg);
+            return `<li class="lb-lesson cp-toc-s"><a href="${hashFor(b, c, pg)}"><span class="lb-code">${esc(x.code)}</span><span class="lb-title">${esc(x.title)}</span>${read[b.id + "/" + c.id + "/" + (pg || "intro")] ? '<span class="lb-n cp-read">Read</span>' : ""}</a>${isSection(pg) ? sectionDetail(c, L, +pg - 1) : ""}</li>`;
+          }).join("")}</ol></li>`;
     };
     const nSec = b.chapters.reduce((a, c) => a + pageCount(b, c), 0);
     return `${note}<div class="bk-hero">${coverHtml(b, "l")}<div class="bk-hero-text">
@@ -726,11 +710,6 @@
   function mainHtml(b, ch, page, info) {
     if (ch.matter) return matterHtml(b, ch, page, info);
     const num = chapterNum(ch);
-    if (info.body === null && !info.items) {
-      return `${note}<h1 class="learn-h"><span class="lb-code">${esc(ch.id)}</span> ${esc(ch.title)}</h1>
-        <p class="learn-note">This chapter is not written yet. Its sections will be:</p>
-        <ol class="lb-lessons lb-chapter-page">${ch.sections.map(s => `<li class="lb-lesson"><span class="lb-code">${esc(s.id)}</span><span class="lb-title">${esc(s.title)}</span></li>`).join("")}</ol>`;
-    }
     if (page === "") {
       const read = progress().read;
       const rows = pagesOf(ch).slice(1).map(pg => {
@@ -748,85 +727,150 @@
       return `${note}<h1 class="learn-h">${esc(info.title)}</h1><p class="learn-note">${lead}</p>
         <div class="detail-body lp-body">${info.items.map(itemHtml).join("")}</div>`;
     }
-    return `${note}<h1 class="learn-h">${info.code ? `<span class="lb-code">${esc(info.code)}</span> ` : ""}${esc(info.title)}</h1>
-      <div class="detail-body lp-body">${text(info.body)}</div>`;
+    return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1>
+      <div class="detail-body lp-body">${text(info.body)}</div>${isSection(page) ? kit.practiceHtml(info.code) : ""}`;
   }
 
-  // The stylesheet sits in index.html's inert template (so versioning tools see it) and is
-  // attached the first time a preview page renders.
-  function ensureStyles() {
-    if (document.querySelector("link[data-preview-css-live]")) return;
-    const tpl = document.getElementById("on-demand-scripts");
-    const src = tpl && tpl.content.querySelector("link[data-preview-css]");
-    if (!src) return;
-    const link = document.createElement("link");
-    link.rel = "stylesheet"; link.href = src.getAttribute("href"); link.dataset.previewCssLive = "";
-    document.head.appendChild(link);
+  // ---------- addresses ----------
+  // #/learn/<book> (its contents), #/learn/<book>/<chapter>[/<n>|/close|/review|/challenge],
+  // #/learn/<book>/front/<page> and #/learn/<book>/back/<page>. An address that names nothing
+  // gives null; redirect() then finds the nearest page.
+  const HASH = /^#\/learn\/([a-z0-9-]+)(?:\/(front|back|[a-z]\d\.\d+)(?:\/([\w-]+))?)?\/?$/;
+  function parse(hash) {
+    const m = hash.match(HASH), b = m && root.MATH_CURRICULUM_SHELF.books.find(x => x.id === m[1]);
+    if (!b) return null;
+    if (!m[2]) return route(b, null, "");
+    const ch = unitsOf(b).find(c => c.id.toLowerCase() === m[2]);
+    return ch && pageInfo(null, ch, m[3] || "") ? route(b, ch, m[3] || "") : null;
   }
+  function route(b, ch, page) {
+    const info = ch && pageInfo(null, ch, page), hash = ch ? hashFor(b, ch, page) : contentsHash(b);
+    return { type: "learn", key: hash.slice(8), hash, book: b, unit: ch, page, code: info ? info.code : "",
+      label: ch ? info.code || info.title : b.title, title: ch ? `${pageLabel({ ch, page, info })} · ${b.title}` : b.title };
+  }
+  // The earlier textbooks' addresses open the book of the same subject.
+  function redirect(hash) {
+    if (hash === "#/learn" || parse(hash)) return null;
+    let m;
+    if ((m = hash.match(/^#\/learn\/(amc|aime|olympiad)-([a-z-]+)/))) {
+      const id = (m[2] === "counting" ? "combinatorics" : m[2]) + "-" + ({ amc: 1, aime: 2, olympiad: 3 })[m[1]];
+      return parse("#/learn/" + id) ? "#/learn/" + id : "#/learn";
+    }
+    if (!(m = hash.match(/^#\/learn\/([a-z0-9-]+)(?:\/([^/]+))?/))) return null;
+    return [`#/learn/${m[1]}/${m[2]}`, `#/learn/${m[1]}`].find(parse) || "#/learn";
+  }
+  // A page by its number: "A1.2.3", or "A1.2.0" for the chapter's introduction.
+  const codes = new Map();
+  function byCode(code) {
+    if (!codes.size) root.MATH_CURRICULUM_SHELF.books.forEach(b => b.chapters.forEach(ch => pagesOf(ch).forEach(page => {
+      const info = pageInfo(null, ch, page); codes.set(info.code, { b, c: ch, page, code: info.code, title: info.title, href: hashFor(b, ch, page) });
+    })));
+    return codes.get(code);
+  }
+
+  // ---------- the files a page needs ----------
+  const fileOf = ch => ch.id.toLowerCase().replace(/\.(\d)$/, ".0$1");
+  const missing = (b, unit) => root.AppAssets.missingTextbook(b.id, unit);
+  const wholeBook = b => missing(b);
+  function needs({ book: b, unit: ch, page }) {
+    if (!ch) return [];
+    if (!ch.matter) return missing(b, fileOf(ch));
+    if (ch.matter === "back" && page !== "review") return wholeBook(b);
+    // The written matter pages cite places by label ("Theorem 2.3"), which their chapters' files give.
+    const files = [...missing(b, "matter"), ...missing(b, "review")];
+    if (files.length) return files;
+    const src = JSON.stringify(ch.matter === "front" ? [matterOf(b).front.find(x => x.slug === page), matterOf(b).items] : reviewOf(b));
+    const cited = new Set([...src.matchAll(/\{\{go:([A-Z]\d\.\d+):/g)].map(x => x[1]));
+    return b.chapters.filter(c => cited.has(c.id)).flatMap(c => missing(b, fileOf(c)));
+  }
+  const loadBook = b => Promise.all(wholeBook(b).map(root.AppAssets.loadAsset));
+
   let pendingAnchor = null, pendingFlash = false;
   let reviewTrip = null;
   let shown = null;   // the last render's place and hash, so a reset can draw the page again
-  function render($content, hash, appKit) {
+  const use = appKit => { kit = Object.freeze(appKit); };
+  function render($content, at) {
+    const hash = at.hash;
     if (reviewTrip && hash !== reviewTrip.target) reviewTrip = null;
-    kit = appKit; shown = { $content, hash };
-    ensureStyles();
+    shown = { $content, at };
     if (!bound) bind();
     flushProofs();
     records().refresh();
-    const shelf = root.MATH_CURRICULUM_SHELF || { books: [] };
-    // #/preview (the shelf), #/preview/<book> (its contents), #/preview/<book>/<chapter>[/<page>],
-    // #/preview/<book>/front/<page> and #/preview/<book>/back/<page>.
-    const m = hash.match(/^#\/preview(?:\/([a-z0-9-]+)(?:\/(front|back|[a-z]\d\.\d+)(?:\/([\w-]+))?)?)?\/?$/);
-    book = m && m[1] && shelf.books.find(b => b.id === m[1]);
-    if (!book) { $content.innerHTML = shelfHtml(shelf); typeset($content); return; }
-    if (!m[2]) {
-      chap = null; chapter = null; chapterKey = book.id; curPage = ""; linkedHere = new Set();
+    book = at.book; chap = at.unit;
+    curPage = at.page; linkedHere = new Set();
+    if (!chap) {
+      chapter = null; chapterKey = book.id;
       labels = {}; pageOfRef = {}; names = {};
       $content.innerHTML = shellHtml(book, null, "", contentsHtml(book));
       const art = $content.querySelector(".cp-root");
       kit.wireRail(art); typeset(art);
-      const target = pendingAnchor && document.getElementById(pendingAnchor);
-      pendingAnchor = null;
-      if (target) landOn(target, pendingFlash);
-      pendingFlash = false;
-      return;
+      if (progress().tocDetail) fillDetail();
+    } else {
+      chapterKey = book.id + "/" + chap.id;
+      const data = chapterData(book, chap), page = curPage;
+      // On a page of the matter the items are the self-check's (front) or the volume review's (back).
+      chapter = chap.matter ? { items: chap.matter === "front" ? data.items || {} : reviewOf(book).items } : data;
+      const info = pageInfo(data, chap, page);
+      buildLabels(book, chap);
+      $content.innerHTML = shellHtml(book, chap, page, mainHtml(book, chap, page, info));
+      const art = $content.querySelector(".cp-root");
+      if (reviewTrip) {
+        const back = document.createElement("a");
+        back.className = "cp-ref";
+        back.href = reviewTrip.source;
+        back.dataset.cpAnchor = reviewTrip.anchor;
+        back.textContent = "← Return to " + reviewTrip.label;
+        art.querySelector(".learn-h").before(back);
+      }
+      kit.wireRail(art);
+      watchStatements(art);
+      art.querySelectorAll("[data-cp-statement]").forEach(el => kit.fillStatement(el.dataset.cpStatement, el));
+      typeset(art);
+      const key = chapterKey + "/" + (page || "intro"), last = continueIn();
+      const again = progress().read[key] && last && last.ch === chap && last.page === page;
+      progress().read[key] = Date.now();
+      noteSeen(info);
+      save();
+      if (info.code && !info.items) kit.opened(info.code, !again);
     }
-    const units = matterUnits(book);
-    chap = m[2] === "front" || m[2] === "back" ? units[m[2]] : book.chapters.find(c => c.id.toLowerCase() === m[2]);
-    if (!chap) { location.replace(contentsHash(book)); return; }
-    chapterKey = book.id + "/" + chap.id;
-    const data = chapterData(book, chap);
-    // On a page of the matter the items are the self-check's (front) or the volume review's (back).
-    chapter = chap.matter ? { items: chap.matter === "front" ? data.items || {} : (reviewOf(book) || { items: {} }).items } : data;
-    const page = m[3] || "";
-    const info = pageInfo(data, chap, page);
-    if (!info) { location.replace(hashFor(book, chap, "")); return; }
-    if (data) buildLabels(book, chap);
-    curPage = page; linkedHere = new Set();
-    $content.innerHTML = shellHtml(book, chap, page, mainHtml(book, chap, page, info));
-    const art = $content.querySelector(".cp-root");
-    if (reviewTrip) {
-      const back = document.createElement("a");
-      back.className = "cp-ref";
-      back.href = reviewTrip.source;
-      back.dataset.cpAnchor = reviewTrip.anchor;
-      back.textContent = "← Return to " + reviewTrip.label;
-      art.querySelector(".learn-h").before(back);
-    }
-    kit.wireRail(art);
-    watchStatements(art);
-    art.querySelectorAll("[data-cp-statement]").forEach(el => kit.fillStatement(el.dataset.cpStatement, el));
-    typeset(art);
-    if (data) { progress().read[chapterKey + "/" + (page || "intro")] = Date.now(); save(); }
     const target = pendingAnchor && document.getElementById(pendingAnchor);
     pendingAnchor = null;
     if (target) landOn(target, pendingFlash);
     pendingFlash = false;
   }
+  // The contest problems the learner has met here, so Arena and Practice do not offer them as new: one
+  // whose answer was checked or whose solution was opened, and one worked as an Example on an opened page.
+  function noteSeen(info) {
+    const p = progress(), seen = p.problems, checks = p.checks;
+    const note = (it, t) => { if (it && it.slug && !seen[it.slug]) seen[it.slug] = t; };
+    for (const [id, it] of Object.entries(chapter.items)) {
+      const c = it.slug && checks[answerKey(id)];
+      if (c && (c.a || c.open)) note(it, Date.now());
+    }
+    if (info.body) info.body.replace(/\{\{item:([\w-]+)\}\}/g, (m, id) => { if ((chapter.items[id] || {}).kind === "example") note(chapter.items[id], Date.now()); });
+  }
+  // "Show sections and examples" reads every chapter's file.
+  function fillDetail() {
+    const b = book;
+    if (!wholeBook(b).length) return;
+    loadBook(b).then(() => { if (shown.at.book === b && !shown.at.unit && location.hash === shown.at.hash && progress().tocDetail) render(shown.$content, shown.at); },
+      () => kit.toast("The sections and examples couldn't load. Check your connection and try again."));
+  }
+  // A chapter page's markup alone, for the textbook screen in Settings.
+  function previewHtml(at, drawer) {
+    const was = [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names];
+    book = at.book; chap = at.unit; curPage = at.page; linkedHere = new Set();
+    chapterKey = book.id + "/" + chap.id; chapter = chapterData(book, chap);
+    buildLabels(book, chap);
+    // The app's page has its own main heading.
+    const html = shellHtml(book, chap, curPage, mainHtml(book, chap, curPage, pageInfo(chapter, chap, curPage))).replace(/<(\/?)h1\b/g, "<$1h2");
+    [book, chap, chapter, chapterKey, curPage, linkedHere, labels, pageOfRef, names] = was;
+    return drawer ? html.replace('<div class="lp-grid">', '<div class="lp-grid has-drawer">').replace('<aside class="lp-drawer" aria-label="Card" hidden></aside>', () => `<aside class="lp-drawer" aria-label="Card">${drawer}</aside>`) : html;
+  }
   // A cross-reference opens its page at the target. Archive statements, figures and math above the
   // target finish loading after the first scroll and push it down, so the scroll is repeated while
   // the page settles, and stops as soon as the reader scrolls for themselves.
-  // A search result (or an index's "see" reference) is also marked with the live books' band: a
+  // A search result (or an index's "see" reference) is also marked with a band: a
   // light blue field behind the entry, held for a moment and then faded (owner, 2026-12-15), and
   // the entry is brought to the middle of the screen, clear of the header bars.
   function landOn(el, mark) {
@@ -902,6 +946,8 @@
       : !!(root.LearnAnswer && root.LearnAnswer.same(a, it.answer));
     const key = answerKey(id);
     progress().checks[key] = Object.assign({}, progress().checks[key], { a, ok });
+    if (it.slug) progress().problems[it.slug] ||= Date.now();
+    kit.answered(key, ok);
     const res = art.querySelector(`[data-cp-result="${id}"]`);
     res.hidden = false;
     res.className = "lc-result lc-" + (ok ? "right" : "wrong");
@@ -947,10 +993,12 @@
     if (btn) { btn.textContent = solveLabel(open); btn.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", String(open)); }
     const key = answerKey(id);
     progress().checks[key] = Object.assign({}, progress().checks[key], { open });
+    const slug = chapter.items[id].slug;
+    if (open && slug) { progress().problems[slug] ||= Date.now(); kit.solutionShown(slug); }
     save();
   }
   // ---------- book search (B6 §5.3) ----------
-  // The live books' "Search this book..." field and its list, over the new book's chapters,
+  // The "Search this book..." field and its list, over the book's chapters,
   // sections, numbered statements, core elements, glossary and subject index, and its front and back
   // matter pages (searchEntries below says what each entry carries).
   let searchSerial = 0;
@@ -1067,7 +1115,7 @@
   // The book's letter and volume, "a3", which a search may put before a label ("a3 theorem 6.6").
   const searchCode = b => ((b.chapters[0] || { id: "" }).id.split(".")[0] || "").toLowerCase();
   const KIND_RANK = { chapter: 6, section: 5, page: 5, statement: 4, glossary: 3, index: 2, item: 1, figure: 0 };
-  // Typos (owner, 2026-12-12): like the settings search and the live books' search, a word of four
+  // Typos (owner, 2026-12-12): like the settings search, a word of four
   // letters or more may be one edit off (two from eight letters, three from eleven) if its first
   // letter is right, and words under six letters must also share their second letter. Word endings fall
   // away ("triangles" finds "triangle"), and the word still being typed matches the start of a word,
@@ -1290,9 +1338,17 @@
   const searchState = new WeakMap();
   function searchUpdate(box) {
     const input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');
-    const results = book ? searchBook(book, input.value) : [];
-    searchState.set(box, { results, active: 0 });
     if (!input.value.trim()) { searchClose(box); return; }
+    if (wholeBook(book).length) {
+      const b = book;
+      list.innerHTML = '<div class="set-find-none" role="status">Loading this book\'s search…</div>';
+      list.hidden = false; input.setAttribute("aria-expanded", "true");
+      loadBook(b).then(() => { if (box.isConnected && book === b && box.contains(document.activeElement)) searchUpdate(box); },
+        () => { list.innerHTML = '<div class="set-find-none">The search couldn\'t load. Check your connection and try again.</div>'; });
+      return;
+    }
+    const results = searchBook(book, input.value);
+    searchState.set(box, { results, active: 0 });
     list.innerHTML = results.length ? results.map((r, i) => `<button type="button" class="set-find-opt book-search-option" role="option" id="${list.id}-${i}" data-i="${i}" aria-selected="${i === 0}"><span class="bks-main"><span>${inline(r.title)}</span>${r.snip ? `<small class="bks-snip">${inline(r.snip)}</small>` : ""}</span><span class="set-find-group">${esc(r.group)}</span></button>`).join("")
       : '<div class="set-find-none">Nothing in this book matches. Try a topic, a label such as Theorem 2.3, or a contest such as 2019 AIME I 5.</div>';
     list.hidden = false; input.setAttribute("aria-expanded", "true");
@@ -1330,8 +1386,8 @@
     });
     document.addEventListener("focusin", e => {
       const box = e.target.closest && e.target.closest(".cp-root .cp-search");
-      // The book's search entries are built once, when the field first gets focus.
-      if (box && book && !searchCache.has(book)) setTimeout(() => { if (book) searchEntries(book); }, 0);
+      // The book's files load and its search entries are built once, when the field first gets focus.
+      if (box && !searchCache.has(book)) { const b = book; loadBook(b).then(() => searchEntries(b), () => {}); }
       if (box && e.target.matches("input") && e.target.value.trim()) searchUpdate(box);
     });
     document.addEventListener("focusout", e => {
@@ -1358,7 +1414,7 @@
         const on = !progress().tocDetail; progress().tocDetail = on; save();
         det.setAttribute("aria-pressed", String(on)); det.textContent = `${on ? "Hide" : "Show"} sections and examples`;
         const toc = art.querySelector(".cp-toc"); if (toc) toc.classList.toggle("is-detailed", on);
-        if (on) keepShortMath(toc);
+        if (on) { keepShortMath(toc); fillDetail(); }
         return;
       }
       const view = e.target.closest("[data-cp-view]");
@@ -1431,6 +1487,7 @@
     });
   }
 
-  // The back matter's lookups, for tools/curriculum/check-matter.cjs.
-  root.CurriculumPreview = { render, STORE, matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm } };
+  root.Textbooks = { parse, redirect, byCode, needs, use, render, previewHtml, progress, shelfHtml, coverHtml, contentsHash, continueIn, pageLabel, pageCount, volumeOf, STORE,
+    // For tools/curriculum/check-matter.cjs and tests/curriculum-search.cjs.
+    matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm } };
 })(window);

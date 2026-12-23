@@ -33,7 +33,7 @@ await require("./check-progress.cjs")(browser,base);
 for(const theme of ['light','dark']){
   // 1. Textbook layout: centered text, the rail to its left, its own setting.
   for(const width of [1100,1280,1700])for(const [sidebars,rail] of [['hide','hide'],['hide','show'],['show','hide'],['show','show']])
-  for(const url of ['#/learn/amc-geometry/s5/5','#/preview/algebra-2/a2.1/1']){
+  for(const url of ['#/learn/geometry-1/g1.5/5','#/learn/algebra-2/a2.1/1']){
     const page=await open(browser,{width,theme,prefs:{studySidebars:sidebars,bookRail:rail}});
     await page.goto(base+'/'+url);await page.locator('.bk-body').waitFor();await page.waitForTimeout(300);
     const where=`${url} ${width}px ${theme}, study sidebars ${sidebars}, rail ${rail}`;
@@ -130,7 +130,7 @@ for(const theme of ['light','dark']){
   {
     const page=await open(browser,{theme});
     const stored=k=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)||'null'),k);
-    await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').waitFor();
+    await page.goto(base+'/#/learn/algebra-2');await page.locator('.bk-reset').waitFor();
     await page.evaluate(()=>localStorage.setItem('mq-learn2',JSON.stringify({v:1,tocDetail:true,read:{'algebra-2/A2.1/1':Date.now(),'other-book/x1.1/1':1},checks:{'algebra-2/A2.1#e1':{a:'3',ok:true},'algebra-2#f1':{a:'x'},'other-book/x1.1#e1':{a:'1'}}})));
     await page.reload();const reset=page.locator('.bk-reset');await reset.waitFor();
     ok(/^Continue with/.test(await page.locator('.bk-start').innerText()),`the seeded book offers Continue (${theme})`);
@@ -151,15 +151,13 @@ for(const theme of ['light','dark']){
     assert.deepEqual(Object.keys(after.checks),['other-book/x1.1#e1'],'Reset forgets only this book\'s answers');checks++;
     eq(after.tocDetail,true,`Reset keeps the contents display choice (${theme})`);
     ok(/^Start with/.test(await page.locator('.bk-start').innerText()),`after Reset the book starts from the beginning (${theme})`);
-    // A book of the first Learn shelf: its lesson checks go, contest problem work stays.
-    await page.goto(base+'/#/learn/amc-geometry');await page.locator('.bk-reset').waitFor();
-    const code=(await page.locator('.bk-toc .lb-lesson a .lb-code').first().innerText()).trim();
-    await page.evaluate(c=>localStorage.setItem('mq-learn',JSON.stringify({v:1,last:c,read:{},checks:{[c+'#1']:{a:'2',ok:true},'ZZ9.9#1':{a:'1'}},problems:{'2018-amc-10a-1':{notes:'kept'}}})),code);
+    // The earlier textbooks' record is not touched, and contest problems met stay noted.
+    const earlier={v:1,last:'S1.1',read:{},checks:{'S1.1#1':{a:'2',ok:true}},problems:{'2018-amc-10a-1':{notes:'kept'}}};
+    await page.evaluate(e=>{localStorage.setItem('mq-learn',JSON.stringify(e));const r=JSON.parse(localStorage.getItem('mq-learn2'));r.problems={'2018-amc-10a-1':1};r.checks['algebra-2/A2.1#e1']={a:'3',ok:true};localStorage.setItem('mq-learn2',JSON.stringify(r));},earlier);
     await page.reload();await page.locator('.bk-reset').click();dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     await dlg.locator('button[value="ok"]').click();await dlg.waitFor({state:'detached'});await page.waitForTimeout(200);
-    const live=await stored('mq-learn');
-    assert.deepEqual(Object.keys(live.checks),['ZZ9.9#1'],'Reset forgets only this book\'s lesson checks');checks++;
-    ok(!live.last&&live.problems['2018-amc-10a-1'].notes==='kept',`Reset clears the last lesson and keeps contest problem work (${theme})`);
+    assert.deepEqual(await stored('mq-learn'),earlier,'Reset leaves the earlier record alone');checks++;
+    ok((await stored('mq-learn2')).problems['2018-amc-10a-1']===1,`Reset keeps the contest problems met (${theme})`);
     assert.deepEqual(page.errors,[]);await page.close();
   }
   // 9. Button leftovers (owner, 2026-12-13): Copy and add-to-list have the usual 9px corners;
@@ -193,7 +191,7 @@ for(const theme of ['light','dark']){
     eq(await page.evaluate(()=>getComputedStyle(document.activeElement).outlineStyle),'none',`a mouse press leaves no focus ring (${theme})`);
     await page.keyboard.press('Escape');await page.keyboard.press('Tab');await page.waitForTimeout(100);
     ok(await page.evaluate(()=>document.activeElement!==document.body&&getComputedStyle(document.activeElement).outlineStyle!=='none'),`the keyboard brings the focus ring back (${theme})`);
-    await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').click();const dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
+    await page.goto(base+'/#/learn/algebra-2');await page.locator('.bk-reset').click();const dlg=page.locator('dialog.app-confirm');await dlg.waitFor();
     const x=dlg.locator('.app-dialog-x');ok(await x.isVisible(),`a confirmation has an X (${theme})`);
     eq(await x.getAttribute('aria-label'),'Close',`the X is named Close (${theme})`);
     eq(await dlg.evaluate(d=>getComputedStyle(d,'::backdrop').backgroundColor),await varColor(page,'--backdrop'),`popups share one backdrop (${theme})`);
@@ -239,9 +237,9 @@ for(const theme of ['light','dark']){
   // 12. The owner's UI asks of 2026-12-15.
   {
     const page=await open(browser,{theme});
-    // No raw LaTeX in a textbook's links: M2.6's Practice this more names "Minimizing $\frac{y-a}{x-b}$ as a Slope".
+    // No raw LaTeX in a textbook's links: A1.4.3's Practice this more names "Denesting $\sqrt{a \pm \sqrt{b}}$".
     const rawLinks=()=>page.evaluate(()=>[...document.querySelectorAll('#content a')].map(a=>a.textContent).filter(t=>/\$[^$]+\$/.test(t)));
-    for(const url of ['#/learn/amc-number-theory/m2/6','#/learn/aime-algebra/a5','#/preview/algebra-2/a2.1/1','#/preview/algebra-2/back/glossary']){
+    for(const url of ['#/learn/algebra-1/a1.4/3','#/learn/algebra-3/a3.5','#/learn/algebra-2/a2.1/1','#/learn/algebra-2/back/glossary']){
       await page.goto(base+'/'+url);await page.locator('#content .lp-main, #content .bk-body').first().waitFor();await page.waitForTimeout(500);
       assert.deepEqual(await rawLinks(),[],`no link on ${url} shows raw LaTeX (${theme})`);checks++;
     }
@@ -251,7 +249,7 @@ for(const theme of ['light','dark']){
       ok(await page.locator('.topic-header h1 .katex').count()===1&&!/\$/.test(await page.locator('.topic-header h1').innerText()),`Special:${cmd}'s heading typesets the card's math (${theme})`);
       assert.deepEqual(await rawLinks(),[],`no link on Special:${cmd} shows raw LaTeX (${theme})`);checks++;
     }
-    await page.goto(base+'/#/learn/amc-number-theory/m2/6');await page.locator('.lesson-practice').waitFor();await page.waitForTimeout(300);
+    await page.goto(base+'/#/learn/algebra-1/a1.4/3');await page.locator('.lesson-practice').waitFor();await page.waitForTimeout(300);
     ok(await page.locator('.lesson-practice a .katex').count()>0,`the lesson's Practice this more links typeset their math (${theme})`);
     // The button under a card's contest sections that folds the extra contests says so.
     await page.goto(base+'/#/f/dirichlet-convolution');const more=page.locator('.contest-refs .fam-more-btn');await more.waitFor();
@@ -294,12 +292,12 @@ for(const theme of ['light','dark']){
     await nl.locator('.app-dialog-x').click();await nl.waitFor({state:'detached'});
     // The new books' search marks a glossary or index entry with the live books' fading blue band.
     for(const [q,group,sel] of [['Union and intersection','Glossary','.cp-gl-e'],['absolute value','Index','.cp-ix li']]){
-      await page.goto(base+'/#/preview/algebra-2');const inp=page.locator('.cp-search input:visible').first();await inp.waitFor();
+      await page.goto(base+'/#/learn/algebra-2');const inp=page.locator('.cp-search input:visible').first();await inp.waitFor();
       await inp.fill(q);await page.locator('.cp-search .book-search-option:visible',{has:page.locator('.set-find-group',{hasText:new RegExp('^'+group+'$')})}).first().click();
       const found=page.locator(sel+'.bks-found');await found.waitFor();
       ok((await found.innerText()).toLowerCase().includes(q.toLowerCase()),`the ${group.toLowerCase()} result is marked (${theme})`);
       const band=await found.evaluate(el=>{const b=getComputedStyle(el,'::before');return {bg:b.backgroundColor,anim:b.animationName,top:b.top,left:b.left};});
-      ok(band.anim==='bks-glow'&&/91, 140, 255/.test(band.bg),`the ${group.toLowerCase()} band is the live books' blue (${theme}): ${JSON.stringify(band)}`);
+      ok(band.anim==='bks-glow'&&/91, 140, 255/.test(band.bg),`the ${group.toLowerCase()} band is the app's blue (${theme}): ${JSON.stringify(band)}`);
       ok(band.top==='-4px'&&band.left==='-8px',`the band stays close to its entry (${theme}): ${JSON.stringify(band)}`);
       await page.waitForTimeout(1800);
       const y=await found.evaluate(el=>{const r=el.getBoundingClientRect();return {top:Math.round(r.top),bottom:Math.round(r.bottom),h:innerHeight,scroll:Math.round(scrollY)};});
@@ -345,15 +343,14 @@ for(const theme of ['light','dark']){
     const c=await page.evaluate(a=>{const s=document.createElement('button');s.className='hp-btn';s.style.cssText=`background:var(--c-${a});color:var(--btn-on);border:0`;s.textContent='Go';document.querySelector('#cx').appendChild(s);return s.outerHTML;},a);
     const r=await contrast(page.locator('#cx button.hp-btn').last());ok(r>=4.5,`a filled ${a} button reads at 4.5:1 (${theme}): ${r}`);
   }
-  // Use the book palettes with the live and preview button selectors in both themes.
-  await page.goto(base+'/#/preview/algebra-2');
+  // Use the subjects' palettes with the books' button selectors in both themes.
+  await page.goto(base+'/#/learn/algebra-2');
   await page.locator('.bk-reset').waitFor();
   await page.evaluate(()=>{
     const sample=document.createElement('div');
     sample.id='book-colors';
-    sample.innerHTML=['amc-number-theory','amc-counting','aime-algebra','aime-number-theory','aime-geometry','olympiad-algebra']
-      .map(id=>`<div class="learn-page bk-contents bk-${id}"><a class="bk-start">Start</a></div>`).join('')+
-      ['number-theory','combinatorics'].map(id=>`<div class="cp-root cp-${id}"><button class="hp-btn cp-go">Check</button></div>`).join('');
+    sample.innerHTML=['algebra','geometry','number-theory','combinatorics']
+      .map(id=>`<div class="cp-root cp-${id}"><a class="bk-start">Start</a><button class="hp-btn cp-go">Check</button></div>`).join('');
     document.body.append(sample);
   });
   for (const btn of await page.locator('#book-colors .bk-start, #book-colors .cp-go').all()) {
@@ -362,7 +359,7 @@ for(const theme of ['light','dark']){
   }
   await page.locator('#book-colors').evaluate(el=>el.remove());
   // The red action of a confirmation (Reset textbook).
-  await page.goto(base+'/#/preview/algebra-2');await page.locator('.bk-reset').click();
+  await page.goto(base+'/#/learn/algebra-2');await page.locator('.bk-reset').click();
   const del=page.locator('dialog.app-confirm .app-confirm-danger');await del.waitFor();
   const dc=await contrast(del);ok(dc>=4.5,`a confirmation's red action reads at 4.5:1 (${theme}): ${dc}`);
   eq(await style(del,'backgroundColor'),await page.evaluate(()=>{const d=document.createElement('span');d.style.color='var(--danger)';document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c;}),`the red action uses the danger color (${theme})`);
@@ -401,7 +398,7 @@ for(const theme of ['light','dark']){
   await page.keyboard.press('Escape');ok(!(await tip.isVisible()),'Escape closes the hover label');
   // A textbook check with an empty box says what to do.
   const chk=page.locator('[data-cp-check]').first();
-  for(let n=1;n<=8;n++){await page.goto(base+'/#/preview/algebra-2/a2.1/'+n);await page.locator('.cp-root').first().waitFor();await page.waitForTimeout(300);if(await chk.count())break;}
+  for(let n=1;n<=8;n++){await page.goto(base+'/#/learn/algebra-2/a2.1/'+n);await page.locator('.cp-root').first().waitFor();await page.waitForTimeout(300);if(await chk.count())break;}
   await chk.waitFor();
   const id=await chk.getAttribute('data-cp-check');await page.locator(`[data-cp-input="${id}"]`).fill('');await chk.click();
   const res=page.locator(`[data-cp-result="${id}"]`);
@@ -508,5 +505,5 @@ for(const theme of ['light','dark']){
   ok(/not a simple polygon/.test(await cap()),'a crossed polygon is not called its area');
   assert.deepEqual(page.errors,[]);await page.close();
 }
-console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the new books' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers, the math tools and their edge cases, the geometry widgets: ${checks} checks passed`);
+console.log(`textbook centering and rail, Study sidebars, app-wide blue controls, answer choices, filter chips, page tools, the contest box, Reset textbook, hover labels, checkboxes, popups, focus rings, the settings previews' area colors, link math, Browse by Tag, New list, the textbooks' search band, text contrast, toasts, popup names, the command suggestions, Statistics, hover labels, empty answers, the math tools and their edge cases, the geometry widgets: ${checks} checks passed`);
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

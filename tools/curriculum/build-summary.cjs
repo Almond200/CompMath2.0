@@ -1,5 +1,5 @@
 // Build js/data/textbook-summary.js, what the app knows about the textbooks before any chapter
-// loads: each book's front matter and volume review, and each section's opening lines, the
+// loads: each book's front matter, volume review and counts, and each section's opening lines, the
 // reference cards it teaches or mentions and the topics it covers.
 //
 // The cards and topics come from curriculum/data/section-links.json, which is edited by hand: every
@@ -27,7 +27,7 @@ const topics = new Set(w.MATH_TOPIC_TREE.map(row => row[0]));
 function leadOf(body) {
   const paragraphs = String(body).replace(/^:::[\s\S]*?^:::$/gm, '').split(/\n\s*\n/).map(p => p.trim().replace(/\s+/g, ' '))
     .filter(p => p && !/^(#|\{\{|\||- |\d+\. |\$\$|:::)/.test(p) && !/\{\{|\[\[/.test(p));
-  const lead = (paragraphs[0] || '').replace(/__/g, '');
+  const lead = (paragraphs[0] || '').replace(/__/g, '').replace(/\$\$/g, () => '$');
   if (lead.length <= 360) return lead;
   // Whole sentences only, and never a cut inside math.
   let cut = 0, dollars = 0;
@@ -43,13 +43,21 @@ for (const book of shelf.books) {
   const dir = 'js/data/curriculum/' + book.id + '/';
   load(dir + 'matter.js');
   load(dir + 'review.js');
-  books[book.id] = { front: w.MATH_CURRICULUM_MATTER[book.id].front.map(p => [p.slug, p.title]), review: w.MATH_CURRICULUM_REVIEW[book.id].title };
+  const review = w.MATH_CURRICULUM_REVIEW[book.id];
+  const counts = { checkpoints: 0, examples: 0, problems: 0, contest: 0 };
+  const count = items => Object.values(items).forEach(it => {
+    counts[{ checkpoint: 'checkpoints', example: 'examples' }[it.kind] || 'problems']++;
+    if (it.slug) counts.contest++;
+  });
+  count(review.items);
+  books[book.id] = { front: w.MATH_CURRICULUM_MATTER[book.id].front.map(p => [p.slug, p.title]), review: review.title, counts };
   for (const chapter of book.chapters) {
     const [prefix, number] = chapter.id.split('.');
     load(`${dir}${prefix.toLowerCase()}.${number.padStart(2, '0')}.js`);
     const data = w.MATH_CURRICULUM[book.id + '/' + chapter.id];
     const listed = [...data.close.body.matchAll(/^- \[\[([\w-]+)\]\]/gm)].map(m => m[1]);
     const placed = new Set();
+    count(data.items);
     for (const section of chapter.sections) {
       const link = links[section.id];
       assert(link, `curriculum/data/section-links.json has no entry for ${section.id}`);

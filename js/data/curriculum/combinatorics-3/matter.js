@@ -1,7 +1,7 @@
 // Combinatorics & Probability III: the front matter's written pages, the Prerequisites self-check, and the
 // glossary and subject-index terms (curriculum/batches/B27-combinatorics-iii.md; AUTHORING-STANDARD §15.1).
 // The back matter's other pages (the theorem and formula index, the references) and the index's links are
-// generated from the chapters by js/curriculum-preview.js; tools/curriculum/check-matter.cjs checks every
+// generated from the chapters by js/textbooks.js; tools/curriculum/check-matter.cjs checks every
 // location here, and tools/curriculum/verify/c3_front.py every self-check answer.
 //
 // Locations ("at"): "C3.7" a chapter, "C3.7.3" a section, "C3.7:id" a statement, item or figure of

@@ -12,7 +12,7 @@ async function check(browser) {
   const session = {id:'placement', updated:1500, focus:'mixed', pace:'matched', length:6,
     placement:true, closed:false, last:null, slot:{slug:nextProblem, identity:nextProblem, draft:'B'}};
   const oldArena = {version:1, events:[attempt], session};
-  const lesson = {id:'lesson-open', source:'learn', type:'exposure', kind:'lesson', item:'S1.5', outcome:'opened', at:2000};
+  const lesson = {id:'lesson-open', source:'learn', type:'exposure', kind:'lesson', item:'G1.1.5', outcome:'opened', at:2000};
   const previouslyOpened = {id:'archive-open', source:'archive', type:'exposure', kind:'problem',
     item:'2026-amc-12b-19', outcome:'opened', at:3000};
   const oldActivity = {version:1, events:[lesson,previouslyOpened]};

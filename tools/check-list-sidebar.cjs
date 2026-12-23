@@ -28,7 +28,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  if(width===1280)for(const [sidebars,rail] of [['hide','hide'],['hide','show'],['show','hide'],['show','show']]){
   const page=await browser.newPage({viewport:{width,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);
   await page.addInitScript(([t,sb,br])=>{localStorage.setItem('theme',t);const s=JSON.parse(localStorage.getItem('mq-settings')||'{}');s.prefs=Object.assign(s.prefs||{},{studySidebars:sb,bookRail:br});localStorage.setItem('mq-settings',JSON.stringify(s));},[theme,sidebars,rail]);
-  await page.goto(base+'/#/learn/amc-geometry/s5/5');await page.locator('.bk-body').waitFor();
+  await page.goto(base+'/#/learn/geometry-1/g1.5/5');await page.locator('.bk-body').waitFor();
   assert.equal(await page.locator('.bk-rail').isVisible(),rail==='show',`the chapter rail follows its own setting (${rail}, study sidebars ${sidebars})`);
   const box=await page.evaluate(()=>{const r=e=>e.getBoundingClientRect(),v=r(document.querySelector('.bk-view')),b=r(document.querySelector('.bk-body')),k=document.querySelector('.bk-rail');return{view:(l=>(l.left+l.right)/2)(document.querySelector('.layout').getBoundingClientRect()),body:(b.left+b.right)/2,left:b.left,rail:k&&k.offsetParent?r(k).right:null};});
   assert(Math.abs(box.view-box.body)<=2,`the text is centered on the page: ${JSON.stringify(box)}`);

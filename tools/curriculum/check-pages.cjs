@@ -1,12 +1,12 @@
-// Browser checks for the new curriculum's preview (curriculum/PREVIEW-PLAN.md §5).
-//   CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/curriculum/check-preview.cjs [shotsDir]
+// Browser checks for the textbooks' pages (the Learn section, js/textbooks.js).
+//   CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/curriculum/check-pages.cjs [shotsDir]
 // 1. Every page of every written chapter at 1280 and 375 px, light and dark: no KaTeX errors, no raw "$", no
 //    horizontal overflow, no page or console errors, every figure and archive statement present.
 // 2. Checkpoints and problems: wrong and right answers, the solution only
-//    after an attempt, persistence across reload, and no write to the live textbooks' "mq-learn".
+//    after an attempt, persistence across reload, and no write to the earlier textbooks' "mq-learn".
 // 3. Export carries "mq-learn2" and Import restores it.
-// 4. Legacy regressions: the Learn page, a live lesson, search, Practice and the home page still
-//    render without errors, and none of them links to #/preview.
+// 4. The rest of the app: Home, a card, a topic and the search lead to the textbooks, and the old
+//    textbooks' addresses open the matching new book.
 const { chromium } = require("playwright");
 const fs = require("fs");
 const BASE = process.env.COMPMATH_URL || "http://localhost:8765";
@@ -16,7 +16,7 @@ global.window = {}; require("../../js/data/curriculum/shelf.js");
 const SHELF = window.MATH_CURRICULUM_SHELF;
 const CHAPTERS = SHELF.written.map(key => {
   const [bookId, chId] = key.split("/"), ch = SHELF.books.find(b => b.id === bookId).chapters.find(c => c.id === chId);
-  const base = `#/preview/${bookId}/${chId.toLowerCase()}`, n = chId.split(".")[1];
+  const base = `#/learn/${bookId}/${chId.toLowerCase()}`, n = chId.split(".")[1];
   return { chId, n, pages: ["", ...ch.sections.map((_, i) => "/" + (i + 1)), "/close", "/review", "/challenge"].map(x => base + x),
     // AUTHORING-STANDARD §7: the only instructional labels, numbered by chapter.
     label: new RegExp(`^(?:(?:Example|Checkpoint|Practice Problem|Review Problem|Challenge Problem|Theorem|Corollary|Lemma|Definition|Figure) ${n}\\.\\d+\\.?|Recall)$`) };
@@ -29,16 +29,16 @@ const MATTER = SHELF.books.filter(b => fs.existsSync(`${__dirname}/../../js/data
   const M = window.MATH_CURRICULUM_MATTER[b.id], R = (window.MATH_CURRICULUM_REVIEW || {})[b.id];
   const back = [...(R ? ["review"] : []), "glossary", "theorems", "index", "sources"];
   return { chId: b.id + " matter", n: "", matter: true, label: /^(?:Checkpoint|Review Problem) \d+$/,
-    pages: [`#/preview/${b.id}`, ...M.front.map(p => `#/preview/${b.id}/front/${p.slug}`), ...back.map(x => `#/preview/${b.id}/back/${x}`)] };
+    pages: [`#/learn/${b.id}`, ...M.front.map(p => `#/learn/${b.id}/front/${p.slug}`), ...back.map(x => `#/learn/${b.id}/back/${x}`)] };
 });
 const ONLY = process.env.CHAPTERS ? process.env.CHAPTERS.split(",") : null;   // e.g. CHAPTERS=G2.3,G2.4 to check some chapters only; "algebra-2 matter" adds a book's contents, front and back pages
 const RUN = CHAPTERS.filter(c => !ONLY || ONLY.includes(c.chId));
 // A name that matches nothing would check nothing and still pass, so it stops the run.
 const UNKNOWN = (ONLY || []).filter(x => ![...CHAPTERS, ...MATTER].some(c => c.chId === x));
-if (UNKNOWN.length) { console.error("CHAPTERS names nothing in the preview: " + UNKNOWN.join(", ")); process.exit(1); }
+if (UNKNOWN.length) { console.error("CHAPTERS names nothing in the textbooks: " + UNKNOWN.join(", ")); process.exit(1); }
 // PART=pages runs only section 1 and PART=app only sections 2 to 4, so that the two can run side by side.
 const PART = process.env.PART || "all";
-const PAGES = [["#/preview", null], ...RUN.flatMap(c => c.pages.map(p => [p, c])), ...MATTER.filter(c => !ONLY || ONLY.includes(c.chId)).flatMap(c => c.pages.map(p => [p, c]))];
+const PAGES = [...RUN.flatMap(c => c.pages.map(p => [p, c])), ...MATTER.filter(c => !ONLY || ONLY.includes(c.chId)).flatMap(c => c.pages.map(p => [p, c]))];
 const fails = [];
 const fail = m => { fails.push(m); console.log("FAIL", m); };
 
@@ -89,7 +89,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
         // check without the reader's path, so their math is measured only when a reader opens one.
         split: [...document.querySelectorAll(".cp-root .katex")].filter(k => !k.closest(".katex-display, .cp-sol") && k.getClientRects().length > 1)
           .filter(k => { let w = 0; for (const b of k.querySelectorAll(".katex-html > .base")) w += b.getBoundingClientRect().width;
-            // The same threshold as keepShortMath in js/curriculum-preview.js: a formula longer than that may break.
+            // The same threshold as keepShortMath in js/textbooks.js: a formula longer than that may break.
             const col = (k.closest(".lp-body") || document.body).clientWidth;
             return w <= Math.min(Math.max(160, 0.25 * col), 0.45 * col); }).map(k => k.textContent.slice(0, 30)),
         wide: [...document.querySelectorAll(".cp-display, .cp-root .katex-display")].filter(e => !e.closest(".prob-statement") && e.scrollWidth > e.clientWidth + 1).map(e => e.textContent.slice(0, 40)) }));
@@ -140,7 +140,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     const res = document.querySelector(`[data-cp-result="${id}"]`), sol = document.querySelector(`[data-cp-sol="${id}"]`), btn = document.querySelector(`[data-cp-show="${id}"]`);
     return { cls: res.className, resHidden: res.hidden, solHidden: sol.hidden, showDisabled: btn.disabled, value: document.querySelector(`[data-cp-input="${id}"]`).value };
   }, id);
-  await go("#/preview/geometry-2/g2.2/2");
+  await go("#/learn/geometry-2/g2.2/2");
   let s = await state("c-basic");
   if (!s.solHidden || !s.showDisabled) fail("the explanation is available before any attempt");
   await answer("c-basic", "7"); s = await state("c-basic");
@@ -152,30 +152,30 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (kept.math && !kept.kept) fail("an opened solution's short formulas are not kept on one line: " + JSON.stringify(kept));
   await answer("p-hmmt07", "2"); s = await state("p-hmmt07");
   if (!/lc-right/.test(s.cls) || s.solHidden) fail("the archive problem's answer is not accepted: " + JSON.stringify(s));
-  await go("#/preview/geometry-2/g2.2/3");
+  await go("#/learn/geometry-2/g2.2/3");
   await answer("p-smt24", "√7/14"); s = await state("p-smt24");
   if (!/lc-right/.test(s.cls)) fail("the practice problem after the 2020 AMC 12B 10 example rejects √7/14");
   await answer("p-ahsme59", "c"); s = await state("p-ahsme59");
   if (!/lc-right/.test(s.cls)) fail("a multiple-choice letter answer (lower case) is not accepted");
   await answer("p-ahsme59", "D"); s = await state("p-ahsme59");
   if (!/lc-wrong/.test(s.cls)) fail("a wrong letter is accepted");
-  await go("#/preview/geometry-2/g2.2/review");
+  await go("#/learn/geometry-2/g2.2/review");
   await answer("r6", "4sqrt(2)"); s = await state("r6");
   if (!/lc-right/.test(s.cls)) fail("review problem 6 rejects 4sqrt(2)");
   await pg.click('[data-cp-show="r1"]').catch(() => {});
   if (!(await state("r1")).solHidden) fail("a solution opened without an attempt");
-  await go("#/preview/geometry-2/g2.2/2");
+  await go("#/learn/geometry-2/g2.2/2");
   s = await state("c-basic");
   if (s.value !== "8" || !/lc-right/.test(s.cls) || s.solHidden) fail("progress did not persist across reload: " + JSON.stringify(s));
   const stored = JSON.parse(await pg.evaluate(() => localStorage.getItem("mq-learn2")));
   if (!stored.checks["geometry-2/G2.2#c-basic"] || stored.checks["geometry-2/G2.2#c-basic"].ok !== true) fail("mq-learn2 lacks the checkpoint result");
   if (!stored.read["geometry-2/G2.2/2"]) fail("mq-learn2 lacks the page-read record");
   const legacyAfter = await pg.evaluate(() => localStorage.getItem("mq-learn"));
-  if (legacyAfter !== legacyBefore) fail("the preview wrote to the live textbooks' mq-learn");
+  if (legacyAfter !== legacyBefore) fail("the textbooks wrote to the earlier textbooks' mq-learn");
   // A shown solution can be hidden again, and stays hidden after a reload.
   await pg.click('[data-cp-show="c-basic"]'); s = await state("c-basic");
   if (!s.solHidden || await pg.textContent('[data-cp-show="c-basic"]') !== "Show Solution") fail("Hide Solution did not hide the solution");
-  await go("#/preview/geometry-2/g2.2/2"); s = await state("c-basic");
+  await go("#/learn/geometry-2/g2.2/2"); s = await state("c-basic");
   if (!s.solHidden) fail("a hidden solution reopened after reload");
   await pg.click('[data-cp-show="c-basic"]'); s = await state("c-basic");
   if (s.solHidden || await pg.textContent('[data-cp-show="c-basic"]') !== "Hide Solution") fail("Show Solution did not reopen the solution");
@@ -192,7 +192,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   const unpicked = await pg.evaluate(() => ({ res: document.querySelector('[data-cp-result="ch-rotate"]').hidden, show: document.querySelector('[data-cp-show="ch-rotate"]').disabled,
     pressed: [...document.querySelectorAll('[data-cp-pick="ch-rotate"][aria-pressed="true"]')].length }));
   if (c.right.length || c.wrong.length || !c.sol || !unpicked.res || !unpicked.show || unpicked.pressed) fail("double-clicking the chosen answer did not clear it: " + JSON.stringify([c, unpicked]));
-  await go("#/preview/geometry-2/g2.2/2"); c = await cstate("ch-rotate");
+  await go("#/learn/geometry-2/g2.2/2"); c = await cstate("ch-rotate");
   if (c.right.length || c.wrong.length) fail("a cleared choice came back after reload");
   await pg.dblclick('[data-cp-pick="ch-rotate"][data-choice="A"]'); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
   if (c.wrong.join() !== "A") fail("double-clicking a new choice did not choose it: " + JSON.stringify(c));
@@ -202,7 +202,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   // line shows its hint with "Hint" in italics; clicking again hides it and restores the plain word. Each line is
   // independent, the open state survives a reload, and another problem's hints stay closed.
   if (SHELF.written.includes("geometry-2/G2.14")) {
-    await go("#/preview/geometry-2/g2.14/challenge");
+    await go("#/learn/geometry-2/g2.14/challenge");
     const hs = () => pg.evaluate(() => { const box = document.getElementById("cp-ch-aime16");
       const lines = [...box.querySelectorAll(".cp-hint")], input = box.querySelector("[data-cp-input]");
       return { n: lines.length, words: lines.map(l => l.querySelector(".cp-hint-btn").textContent),
@@ -219,57 +219,57 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     await pg.click('[data-cp-hint="ch-aime16"][data-k="1"]'); await pg.waitForTimeout(150); h = await hs();
     if (h.open.join() !== "true,false" || h.italic.join() !== "true,false") fail("clicking Hint again did not hide the hint and restore the plain word: " + JSON.stringify(h));
     if (h.other !== 0) fail("opening one problem's hints opened another's");
-    await go("#/preview/geometry-2/g2.14/challenge"); h = await hs();
+    await go("#/learn/geometry-2/g2.14/challenge"); h = await hs();
     if (h.open.join() !== "true,false") fail("the open hints were not kept across reload: " + JSON.stringify(h));
     const katexErr = await pg.evaluate(() => document.querySelectorAll("#cp-ch-aime16 .cp-hint .katex-error").length);
     if (katexErr) fail("a hint's math did not render");
     await pg.click('[data-cp-hint="ch-aime16"][data-k="0"]');
-    await go("#/preview/geometry-2/g2.2/2");
+    await go("#/learn/geometry-2/g2.2/2");
   }
   // Exercise a cross-book detour, including the return to the block that sent us there.
   if (RUN.some(ch => ch.chId === "C2.6")) {
-    await go("#/preview/combinatorics-2/c2.6/6");
+    await go("#/learn/combinatorics-2/c2.6/6");
     await pg.locator("[data-cp-review]").click();
-    await pg.waitForURL("**/#/preview/algebra-2/a2.21/1");
+    await pg.waitForURL("**/#/learn/algebra-2/a2.21/1");
     await pg.locator('a[data-cp-anchor="cp-review-A2.21.1"]').click();
-    await pg.waitForURL("**/#/preview/combinatorics-2/c2.6/6");
+    await pg.waitForURL("**/#/learn/combinatorics-2/c2.6/6");
     await pg.locator(".cp-refresher").waitFor();
   }
   // A proof problem: Show Solution waits for a written attempt, and the text survives a reload.
   if (SHELF.written.includes("geometry-2/G2.3")) {
-    await go("#/preview/geometry-2/g2.3/3");
+    await go("#/learn/geometry-2/g2.3/3");
     if (!await pg.locator("#proof-help-pp-trapezoid").isVisible()) fail("missing proof self-check guidance");
     const dis = await pg.evaluate(() => document.querySelector('[data-cp-show="pp-trapezoid"]').disabled);
     if (!dis) fail("a proof's solution is available before anything is written");
     await pg.fill('[data-cp-proof="pp-trapezoid"]', "The base angles are equal."); await pg.waitForTimeout(600);
     await pg.click('[data-cp-show="pp-trapezoid"]'); await pg.waitForTimeout(200);
     if (await pg.evaluate(() => document.querySelector('[data-cp-sol="pp-trapezoid"]').hidden)) fail("a proof's solution did not open after writing");
-    await go("#/preview/geometry-2/g2.3/3");
+    await go("#/learn/geometry-2/g2.3/3");
     const kept = await pg.evaluate(() => document.querySelector('[data-cp-proof="pp-trapezoid"]').value);
     if (kept !== "The base angles are equal.") fail("a written proof was not kept across reload: " + JSON.stringify(kept));
-    await go("#/preview/geometry-2/g2.2/2");
+    await go("#/learn/geometry-2/g2.2/2");
   }
   // An answer that is an expression in a variable is compared by value at sample points (LearnAnswer.sameExpression).
   if (SHELF.written.includes("algebra-2/A2.8")) {
-    await go("#/preview/algebra-2/a2.8/3");
+    await go("#/learn/algebra-2/a2.8/3");
     await answer("p-smt21", "(1+3x)/(1+4x)");
     if (!/lc-right/.test((await state("p-smt21")).cls)) fail("an equivalent expression answer in x is not accepted");
     await answer("p-smt21", "(3x+1)/(4x)");
     if (/lc-right/.test((await state("p-smt21")).cls)) fail("a wrong expression answer in x is accepted");
-    await go("#/preview/geometry-2/g2.2/2");
+    await go("#/learn/geometry-2/g2.2/2");
   }
   // A cross-reference names its target and opens its page.
   // A statement is cited by its name, with its number as the link's title.
   const ref = await pg.evaluate(() => [...document.querySelectorAll(".cp-ref[title]")].map(a => [a.textContent, a.title]));
   if (!ref.some(([t, n]) => t === "intersecting chords theorem" && /^Theorem 2\.\d+$/.test(n))) fail("no named theorem reference on G2.2.2: " + JSON.stringify(ref));
-  await go("#/preview/geometry-2/g2.2");
+  await go("#/learn/geometry-2/g2.2");
   const read = await pg.evaluate(() => document.querySelectorAll(".lb-chapter-page .cp-read").length);
   if (read < 1) fail("the chapter's contents shows no read marks");
   // The volume review set: a Review Problem is answered like any problem and stored under the book's back
   // matter; only its hardest problems have hints, and a page's links all have text.
   if (MATTER.some(m => m.chId === "geometry-2 matter") && window.MATH_CURRICULUM_REVIEW && window.MATH_CURRICULUM_REVIEW["geometry-2"]) {
     const R = window.MATH_CURRICULUM_REVIEW["geometry-2"];
-    await go("#/preview/geometry-2/back/review");
+    await go("#/learn/geometry-2/back/review");
     const head = await pg.evaluate(() => ({ title: document.querySelector(".learn-h").textContent, labels: [...document.querySelectorAll(".cp-root .lp-prob-n, .cp-root .cp-k")].map(e => e.textContent.trim()),
       hints: document.querySelectorAll(".cp-root .cp-hint").length }));
     if (head.title !== R.title) fail("the review page's title is " + head.title);
@@ -280,21 +280,21 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     if (!/lc-wrong/.test(s.cls)) fail("a wrong Review Problem answer is accepted");
     await answer("rv-ships", "4sqrt(5)"); s = await state("rv-ships");
     if (!/lc-right/.test(s.cls) || s.solHidden) fail("a right Review Problem answer is not accepted: " + JSON.stringify(s));
-    await go("#/preview/geometry-2/back/review"); s = await state("rv-ships");
+    await go("#/learn/geometry-2/back/review"); s = await state("rv-ships");
     if (!/lc-right/.test(s.cls)) fail("a Review Problem's answer did not persist across reload");
     // The contents page lists the front and back matter and links to the review set.
-    await go("#/preview/geometry-2");
+    await go("#/learn/geometry-2");
     const toc = await pg.evaluate(() => [...document.querySelectorAll(".cp-root a[href]")].map(a => a.getAttribute("href")));
-    for (const h of ["#/preview/geometry-2/front/preface", "#/preview/geometry-2/back/review", "#/preview/geometry-2/back/index"]) if (!toc.includes(h)) fail("the contents page does not link to " + h);
+    for (const h of ["#/learn/geometry-2/front/preface", "#/learn/geometry-2/back/review", "#/learn/geometry-2/back/index"]) if (!toc.includes(h)) fail("the contents page does not link to " + h);
     // The book search box is in the header bars on the contents page, as on every other page, and
     // nowhere under the title (owner, 2026-12-12).
     const boxes = await pg.evaluate(() => ({ bars: document.querySelectorAll(".cp-bars .cp-search").length, hero: document.querySelectorAll(".bk-hero .cp-search").length }));
     if (boxes.bars !== 1 || boxes.hero) fail("the contents page's search box is not in the header bars: " + JSON.stringify(boxes));
     // A2.22 is shelved (owner, 2026-12-12): Algebra II's contents shows no sign of it.
-    await go("#/preview/algebra-2");
+    await go("#/learn/algebra-2");
     const a2 = await pg.evaluate(() => document.querySelector(".cp-root").textContent);
     if (/A2\.22|Limits, Continuity/.test(a2) || !/21 chapters/.test(a2)) fail("Algebra II's contents still shows A2.22, or its count is not 21 chapters");
-    await go("#/preview/geometry-2/g2.2/2");
+    await go("#/learn/geometry-2/g2.2/2");
   }
   console.log("interactions, persistence and isolation checked");
 
@@ -314,28 +314,31 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   await pg.waitForTimeout(1500);
   const back = await pg.evaluate(() => localStorage.getItem("mq-learn2"));
   if (!back || !JSON.parse(back).checks["geometry-2/G2.2#c-basic"]) fail("Import did not restore mq-learn2");
-  await go("#/preview/geometry-2/g2.2/2"); s = await state("c-basic");
+  await go("#/learn/geometry-2/g2.2/2"); s = await state("c-basic");
   if (s.value !== "8") fail("the imported progress does not show on the page");
   console.log("export and import checked");
 
-  // ---------- 4. legacy regressions ----------
-  for (const h of ["#/learn", "#/learn/amc-geometry/s5/2", "#/practice", "#/", "#/f/power-of-a-point"]) {
+  // ---------- 4. the rest of the app ----------
+  // The textbooks are reached from Home, a card, a topic and the search; nothing leads to the old
+  // books' lessons, and their addresses open the matching new book.
+  for (const h of ["#/learn", "#/practice", "#/", "#/f/power-of-a-point", "#/browse/topics/geo.circ.power.pop"]) {
     await pg.goto(BASE + "/" + h); await pg.waitForTimeout(2500);
-    const r = await pg.evaluate(() => ({ preview: document.querySelectorAll('a[href^="#/preview"]').length, cp: document.querySelectorAll(".cp-root").length,
-      katex: document.querySelectorAll(".katex-error").length, len: document.querySelector("#content, main")?.textContent.length || 0 }));
-    if (r.preview || r.cp) fail(`${h}: links to or shows the preview`);
+    const r = await pg.evaluate(() => ({ old: document.querySelectorAll('a[href^="#/learn/amc-"], a[href^="#/learn/aime-"], a[href^="#/learn/olympiad-"]').length,
+      books: document.querySelectorAll('a[href^="#/learn/"]').length, katex: document.querySelectorAll(".katex-error").length, len: document.querySelector("#content, main")?.textContent.length || 0 }));
+    if (r.old) fail(`${h}: links to an old textbook address`);
+    if (!r.books && h !== "#/practice") fail(`${h}: does not link to a textbook`);
+    if (r.katex) fail(`${h}: KaTeX errors`);
     if (r.len < 200) fail(`${h}: the page looks empty`);
   }
-  await pg.goto(BASE + "/#/"); await pg.waitForTimeout(1500);
-  const box = await pg.$("input[type=search], #search");
-  if (box) {
-    await box.fill("power of a point"); await pg.waitForTimeout(2000);
-    const n = await pg.evaluate(() => document.querySelectorAll('a[href^="#/preview"]').length);
-    if (n) fail("search results link to the preview");
+  for (const [from, to] of [["#/learn/amc-geometry/s5/5", "#/learn/geometry-1"],
+    ["#/learn/aime-counting", "#/learn/combinatorics-2"], ["#/learn/olympiad-algebra", "#/learn/algebra-3"]]) {
+    await pg.goto(BASE + "/" + from); await pg.waitForFunction(h => location.hash === h, to, { timeout: 8000 }).catch(async () => fail(`${from} opens ${await pg.evaluate(() => location.hash)}, not ${to}`));
   }
-  if (errs.length) fail("page errors during interaction and legacy checks: " + JSON.stringify(errs.slice(0, 3)));
-  console.log("legacy regressions checked");
+  await pg.goto(BASE + "/#/"); await pg.waitForTimeout(500); await pg.fill("#search-input", "power of a point");
+  await pg.waitForFunction(() => document.querySelector('.card-result .badge-lesson'), null, { timeout: 8000 }).catch(() => fail("the search does not find the section on power of a point"));
+  if (errs.length) fail("page errors during interaction and app checks: " + JSON.stringify(errs.slice(0, 3)));
+  console.log("links, old addresses and search checked");
   await browser.close();
-  console.log(fails.length ? `${fails.length} failure(s)` : "ALL PREVIEW CHECKS PASSED");
+  console.log(fails.length ? `${fails.length} failure(s)` : "ALL TEXTBOOK CHECKS PASSED");
   process.exit(fails.length ? 1 : 0);
 })();
