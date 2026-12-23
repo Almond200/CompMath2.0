@@ -310,6 +310,126 @@ for X_ in (Ah, Fh, Nh): f.seg(Dh, X_, "key")
 for X_, n, at in ((Ah, "A", 90), (Bh, "B", 150), (Ch, "C", 30), (Dh, "D", 20), (Eh, "E", 160), (Fh, "F", 180), (Nh, "N", 0), (Oh, "O", 0)): f.point(X_, n, at=at)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def named(pts, names): return dict(zip(names, pts))
+H = named(ngon(6, 1, 120), "ABCDEF"); H["O"] = (0.0, 0.0)          # A at the upper left, then counterclockwise
+hexg = "ABCDEFA"
+a_ = math.sqrt(3) / 2
+keep(draw("p-utah11", "A regular hexagon with its inscribed and circumscribed circles", "The inscribed circle has radius $OM$, the apothem. The circumscribed circle has radius $OC$.",
+          {**H, "M": mid(H["C"], H["D"])}, given=hexg, key="OC", key2="OM", circ=[("O", 1, "given"), ("O", a_, "given")], hide="ABDEF", at={"O": 90, "M": 200}))
+assert near(polyarea([H[x] for x in "ACE"]) * 2, polyarea([H[x] for x in "ABCDEF"]))
+star = {f"~{i}": meet(H["ACE"[i // 2]], H["CEA"[i // 2]], H["BDF"[j // 2]], H["DFB"[j // 2]]) for i, j in ()}
+X6 = [meet(H[p], H[q], H[r], H[s]) for p, q, r, s in ("ACBF", "ACBD", "CEBD", "CEDF", "EADF", "EABF")]
+assert near(polyarea(X6) * 3, polyarea([H[x] for x in "ABCDEF"]))
+keep(draw("p-bmt15", "A regular hexagon with triangles ACE and BDF, whose overlap is a smaller regular hexagon", "The overlap (shaded) is $6$ of the $9$ small triangles in $ACE$.",
+          {**H, **{f"{k}": p for k, p in zip("uvwxyz", X6)}}, given=hexg, key="ACEA", key2="BDFB", aux="ux vy wz", fill="uvwxyz", hide="Ouvwxyz"))
+P_ = {**H, "P": meet(H["A"], H["C"], H["O"], H["B"])}
+assert near(polyarea([P_[x] for x in "OPCD"]), 3 * math.sqrt(3) / 8)
+keep(draw("p-bmt14", "A regular hexagon with center O; AC and OB meet at P, and quadrilateral OPCD is shaded", "The quadrilateral $OPCD$ is triangle $OPC$ and the equilateral triangle $OCD$.",
+          P_, given=hexg, key="OPCDO", aux="OC AP PB OA", fill="OPCD", at={"O": 0, "P": 80}))
+T = tri(13, 12, 11); T["D"] = lerp(T["A"], T["B"], 1 / 3); T["E"] = mid(T["A"], T["C"])
+keep(draw("c-shared", "Triangle ABC with D on AB and E on AC; triangle ADE is shaded", "$AD$ is a third of $AB$, and $AE$ is half of $AC$.", T, given="ABCA", key="DE", fill="ADE"))
+T = tri(13, 12, 11); T["E"] = mid(T["A"], T["C"]); T["D"] = lerp(T["B"], T["A"], .3)
+keep(draw("p-lehigh14b", "Triangle ABC with median BE and D on AB; triangle BED is shaded", "The median $BE$ halves the area. $BD$ is $\\frac3{10}$ of $BA$.", T, given="ABCA", key="BE", key2="ED", fill="BED"))
+T = tri(3.2, 3.6, 3.6); u = unit(sub(T["C"], T["A"])); T["D"] = pt(T["A"], unit(sub(T["B"], T["A"])), 1.2); T["E"] = pt(T["A"], u, 10.8)
+keep(draw("p-ahsme59", "Isosceles triangle ABC with D on AB and E on ray AC beyond C; triangle AED is shaded", "Triangles $AED$ and $ABC$ share the angle at $A$.", T, given="ABCA", key="DE", aux="CE", fill="AED", lens="AD=1.2", at={"A": 90, "C": 30, "D": 180}))
+D12 = ngon(12, 1, 75); s_ = dist(D12[0], D12[1])
+def apex(p, q, out):
+    m = mid(p, q); return add(m, mul(unit(m), out * s_ * math.sqrt(3) / 2))
+Bq = [apex(D12[i], D12[(i + 1) % 12], 1) for i in range(12)]; Cq = [apex(D12[i], D12[(i + 1) % 12], -1) for i in range(12)]
+assert near((norm(Bq[0]) / norm(Cq[0])) ** 2, 4 + 2 * math.sqrt(3))
+pp = {**{f"a{i}": D12[i] for i in range(12)}, **{f"b{i}": Bq[i] for i in range(12)}, **{f"c{i}": Cq[i] for i in range(12)}}
+ring = lambda k: "-".join(f"{k}{i % 12}" for i in range(13))
+keep(draw("p-smt23g", "A regular dodecagon with an equilateral triangle built outward and one built inward on each side; the outer tips form one dodecagon and the inner tips another",
+          "On each side of the middle dodecagon stand two equilateral triangles. Their tips form the two dodecagons to compare.", pp, given=ring("a"), key=ring("b"), key2=ring("c"),
+          aux=" ".join(f"a{i}-b{i}-a{(i + 1) % 12}-c{i}-a{i}" for i in range(12)), hide=" ".join(pp), width=320))
+O8 = named(ngon(8, 1, 112.5), "ABCDEFGH")
+assert near(polyarea([O8[x] for x in "ACEG"]) / polyarea([O8[x] for x in "ABCDEFGH"]), math.sqrt(2) / 2)
+keep(draw("p-amc20", "A regular octagon with the square ACEG formed by every other vertex", "The square $ACEG$ has diagonal $2R$. The octagon is $8$ triangles like $OAB$.", {**O8, "O": (0.0, 0.0)}, given="ABCDEFGHA", key="ACEGA", aux="OA OB AE", fill="ACEG", fill2="OAB", at={"O": 0}))
+Oc = named(ngon(8, 1, 247.5), "ABCDEFGH"); Oc["P"] = rot(Oc["B"], Oc["A"], 60)
+assert near(angle_at(Oc["P"], Oc["A"], Oc["C"]), 112.5)
+keep(draw("p-lehigh09", "A regular octagon with an equilateral triangle ABP inside on side AB, and segment PC", "$BP=BA=BC$, so triangle $PBC$ is isosceles.", Oc, given="ABCDEFGHA", key="ABPA", key2="PC", ticks="AB BC BP", at={"P": 90}))
+P5a = named(ngon(5, 1, 90), "AEDCB"); tips = [meet(P5a["ABCDE"[i]], P5a["ABCDE"[(i + 1) % 5]], P5a["ABCDE"[(i + 2) % 5]], P5a["ABCDE"[(i + 3) % 5]]) for i in range(5)]
+f5 = {**P5a, **{f"t{i}": tips[i] for i in range(5)}}
+keep(draw("p-amc13", "A pentagon ABCDE and the five-pointed star formed by extending its sides", "Each tip stands on a side of the pentagon, with base angles $72^\\circ$.", f5, given="ABCDEA", key="B-t0-C C-t1-D D-t2-E E-t3-A A-t4-B", fill="B-t0-C",
+          ang="B:C-t0 C:B-t0", hide="t0 t1 t2 t3 t4"))
+P5b = named(ngon(5, 1, 90), "AEDCB"); lo, hi = 0.0, 1.0
+for _ in range(80):
+    m = (lo + hi) / 2; F_ = lerp(P5b["B"], P5b["C"], m); G_ = (-F_[0], F_[1])
+    if angle_at(P5b["A"], F_, G_) > 60: lo = m
+    else: hi = m
+P5b["F"], P5b["G"] = F_, G_; assert near(angle_at(F_, P5b["A"], P5b["B"]), 48)
+keep(draw("p-smt18", "A regular pentagon ABCDE with an equilateral triangle AFG inside, F on BC and G on DE", "Triangle $AFG$ is equilateral, and the figure is symmetric about the line through $A$ and the midpoint of $CD$.", P5b, given="ABCDEA", key="AFGA", ang="A:FG=60°", ang2="A:BF A:GE"))
+def through(c, a): return (sub(c, deg(a)), add(c, deg(a)))
+L5 = [through((0, 0), 20), through((0, 0), 60), through((0, 0), 150), through((1.4, 0), 100), through((0, -1), 165)]
+pts5 = {}
+for i in range(5):
+    for j in range(i + 1, 5):
+        q = meet(*L5[i], *L5[j])
+        if not any(dist(q, r) < 1e-9 for r in pts5.values()): pts5[f"p{len(pts5)}"] = q
+assert len(pts5) == 8
+lin = {}
+for i in range(5):                                                      # each line runs a little past its outermost crossings
+    p, q = L5[i]; u = unit(sub(q, p)); tt = [dot(sub(r, p), u) for r in pts5.values() if near(dist(r, foot(r, p, q)), 0)]
+    lin[f"a{i}"], lin[f"z{i}"] = pt(p, u, min(tt) - .5), pt(p, u, max(tt) + .5)
+f = draw("c-concurrent", "Five lines, three of them through one point, with all the crossing points marked", "Three lines pass through one point, which replaces three separate crossings.", lin, given="a3-z3 a4-z4", key="a0-z0 a1-z1 a2-z2", hide=" ".join(lin),
+         circ=[(q, .06, "given") for q in pts5.values()])
+keep(f)
+C4 = [(-.75, 0.0), (-.25, 0.0), (.25, 0.0), (.75, 0.0)]
+keep(draw("p-amc02b", "Four equal circles with centers on a segment, every two crossing twice", "Four equal circles whose centers are close together: each of the $6$ pairs crosses at $2$ points.", {str(i): c for i, c in enumerate(C4)}, circ=[(str(i), 1.2, "given") for i in range(4)], hide="0123"))
+T6 = {"A": (0.0, math.sqrt(3)), "B": (-1.0, 0.0), "C": (1.0, 0.0)}; c0 = (0.0, math.sqrt(3) / 3)
+for n, (p, q) in zip("PQR", (("A", "B"), ("B", "C"), ("C", "A"))): m = mid(T6[p], T6[q]); T6[n] = add(m, mul(unit(sub(m, c0)), .16))
+assert all(angle_at(T6[v], T6[a], T6[b]) < 90 for v, a, b in ("ARP", "BPQ", "CQR")) and all(90 < angle_at(T6[v], T6[a], T6[b]) < 180 for v, a, b in ("PAB", "QBC", "RCA"))
+keep(draw("r-ahsme99b", "A convex hexagon with three acute angles, made from an equilateral triangle by pushing the midpoints of its sides outward", "Each midpoint of the dashed triangle is pushed slightly outward. The three marked angles are acute.", T6, given="APBQCRA", aux="ABCA", ang="A:PR B:PQ C:QR", hide="ABCPQR"))
+# r-lehigh14: five sides of a regular decagon and three of a regular hexagon on the same diameter AF
+A_, F_ = (-1.0, 0.0), (1.0, 0.0); dec = [mul(deg(180 - 36 * k), 1) for k in range(6)]; hx = [mul(deg(180 + 60 * k), 1) for k in range(4)]
+s10, s6 = dist(dec[0], dec[1]), dist(hx[0], hx[1])
+Oh = {n: p for n, p in zip("ABCDEF", dec)}; Oh["H"], Oh["G"] = hx[1], hx[2]
+assert near(angle_at(Oh["A"], Oh["C"], Oh["H"]), 114)
+keep(draw("r-lehigh14", "An octagon ABCDEFGH whose upper five sides are half of a regular decagon and whose lower three sides are half of a regular hexagon", "Above the diameter $AF$ is half of a regular decagon, and below it half of a regular hexagon.", Oh, given="ABCDEFGHA", key="CAH", aux="AF", ang="A:CH"))
+r2 = math.sqrt(2); W8 = dict(zip("ABCDEFGH", [(r2, 0), (2 + r2, 0), (2 + 2 * r2, r2), (2 + 2 * r2, 2 + r2), (2 + r2, 2 + 2 * r2), (r2, 2 + 2 * r2), (0, 2 + r2), (0, r2)]))
+assert near(polyarea([W8[x] for x in "ADG"]), 4 + 3 * r2)
+W8["Q"] = (r2, 2 + r2)
+keep(draw("r-amc02", "A regular octagon with triangle ADG and the vertical height from A to DG", "$DG$ is horizontal and spans the octagon. The dashed height from $A$ has length $2+\\sqrt2$.", W8, given="ABCDEFGHA", key="ADGA", aux="AQ", fill="ADG", right="Q:AD", hide="Q"))
+c1, c2 = (-1.6, 0.0), (1.6, 0.0); si = 2 / 3.2; co = math.sqrt(1 - si * si); l_ = 2.9
+keep(draw("r-lehigh99", "Two separate circles of equal radius with their four common tangent lines", "Two disjoint coins have four common tangents: two outside (solid) and two that cross between them.",
+          {"p": (-l_, 1), "q": (l_, 1), "r": (-l_, -1), "s": (l_, -1), "t": (-2.5, -2.5 * si / co), "u": (2.5, 2.5 * si / co), "v": (-2.5, 2.5 * si / co), "w": (2.5, -2.5 * si / co)},
+          key="pq rs", key2="tu vw", circ=[(c1, 1, "given"), (c2, 1, "given")], hide="pqrstuvw"))
+Q8 = {n: p for n, p in zip("abcdefgh", [(.5, 0), (1.5, 0), (2, .5), (2, 1.5), (1.5, 2), (.5, 2), (0, 1.5), (0, .5)])}; Q8.update(w=(0, 0), x=(2, 0), y=(2, 2), z=(0, 2))
+assert near(polyarea([Q8[k] for k in "abcdefgh"]), 3.5)
+keep(draw("r-amc05", "An equiangular octagon inside a square of side 2, with four isosceles right corners cut off", "The four corners have legs $\\frac12$, and the square has side $2$.", Q8, given="abcdefgha", aux="wxyzw", fill2="awh bxc dye fzg", lens="ab=1; bx=½; cd=1", hide="abcdefghwxyz"))
+Hp = {**H, "P": mid(H["A"], H["B"]), "Q": mid(H["C"], H["D"]), "R": mid(H["E"], H["F"])}; assert near(polyarea([Hp[x] for x in "PQR"]) / polyarea([H[x] for x in "ABCDEF"]), 3 / 8)
+keep(draw("r-smt13", "A regular hexagon with the triangle PQR joining the midpoints of alternate sides", "$OP$, $OQ$ and $OR$ are apothems, $120^\\circ$ apart.", Hp, given=hexg, key="PQRP", aux="OP OQ OR", fill="PQR", at={"O": 90}))
+o1 = ngon(8, 1, 22.5); o2 = [mid(o1[i], o1[(i + 1) % 8]) for i in range(8)]; o8 = {**{f"a{i}": o1[i] for i in range(8)}, **{f"b{i}": o2[i] for i in range(8)}, "O": (0.0, 0.0)}
+o8["R"] = o1[1]; o8["M"] = o2[1]
+assert near(polyarea(o2) / polyarea(o1), .5 + math.sqrt(2) / 4)
+keep(draw("r-umd01", "A regular octagon and the smaller regular octagon joining the midpoints of its sides", "The outer octagon has circumradius $OR$. The inner one has circumradius $OM$, the outer apothem.", o8,
+          given="-".join(f"a{i % 8}" for i in range(9)), key="-".join(f"b{i % 8}" for i in range(9)), aux="OR", key2="OM", right="M:O-R", hide=" ".join([f"a{i}" for i in range(8)] + [f"b{i}" for i in range(8)]), at={"O": 200}))
+P5c = named(ngon(5, 1, 90), "AEDCB")
+keep(draw("r-proof", "A regular pentagon ABCDE with the diagonal BE", "Triangle $ABE$ is isosceles with base angles $36^\\circ$. The marked angles at $B$ and $C$ add to $180^\\circ$.", P5c, given="ABCDEA", key="BE", ang="B:EC C:BD*2", ang2="B:AE E:AB"))
+# ch-amc10: the equiangular hexagon with sides 1, r, 1, r, 1, r inside its triangle, for r = 2
+def equi(sides, start=0.0):
+    p = [(0.0, 0.0)]
+    for i, L_ in enumerate(sides[:-1]): p.append(add(p[-1], mul(deg(start + 60 * i), L_)))
+    assert near(dist(p[-1], p[0]), sides[-1]); return p
+E6 = named(equi([1, 2, 1, 2, 1, 2]), "ABCDEF")
+E6["X"], E6["Y"], E6["Z"] = meet(E6["A"], E6["B"], E6["C"], E6["D"]), meet(E6["C"], E6["D"], E6["E"], E6["F"]), meet(E6["E"], E6["F"], E6["A"], E6["B"])
+assert near(dist(E6["X"], E6["Y"]), 5)
+keep(draw("ch-amc10", "An equiangular hexagon ABCDEF inside the equilateral triangle formed by extending AB, CD and EF, with triangle ACE drawn", "Extending $AB$, $CD$ and $EF$ gives an equilateral triangle of side $2r+1$.", E6, given="ABCDEFA", key="ACEA", aux="BXC DYE FZA", hide="XYZ", lens="AB=1; BC=r; CD=1; DE=r; EF=1; FA=r"))
+E7 = named(equi([3, 2, 4, 1.5, 3.5, 2.5]), "ABCDEF")
+E7["X"], E7["Y"], E7["Z"] = meet(E7["A"], E7["B"], E7["C"], E7["D"]), meet(E7["C"], E7["D"], E7["E"], E7["F"]), meet(E7["E"], E7["F"], E7["A"], E7["B"])
+E7["U"], E7["V"], E7["W"] = meet(E7["B"], E7["C"], E7["D"], E7["E"]), meet(E7["D"], E7["E"], E7["F"], E7["A"]), meet(E7["F"], E7["A"], E7["B"], E7["C"])
+assert near(dist(E7["X"], E7["Z"]), 3 + 2 + 2.5) and near(dist(E7["W"], E7["U"]), 3 + 2 + 4)
+keep(draw("ch-amc21", "An equiangular hexagon with the two equilateral triangles formed by extending its sides", "The two triangles together make a star around the hexagon.", E7, given="ABCDEFA", key="BXC DYE FZA", key2="AWB CUD EVF", fill="BXC DYE FZA", fill2="AWB CUD EVF", hide="XYZUVW"))
+s3 = math.sqrt(3); a, b, c = 5.5, 5.0, math.sqrt(72 - 30.25 - 25)
+TT = {"A": (6.0, 6 * s3), "B": (0.0, 0.0), "C": (12.0, 0.0), "O": (6.0, 2 * s3)}
+def onto(p, q, d): return pt(TT[p], unit(sub(TT[q], TT[p])), d)
+TT["A₁"], TT["A₂"], TT["B₁"], TT["B₂"], TT["C₁"], TT["C₂"] = onto("A", "C", a), onto("A", "B", a), onto("B", "A", b), onto("B", "C", b), onto("C", "B", c), onto("C", "A", c)
+TT["A₃"], TT["B₃"], TT["C₃"] = mid(TT["A₁"], TT["A₂"]), mid(TT["B₁"], TT["B₂"]), mid(TT["C₁"], TT["C₂"])
+assert near(polyarea([TT[x] for x in ("A₁", "A₂", "B₁", "B₂", "C₁", "C₂")]), 18 * s3)
+keep(draw("ch-smt23", "Equilateral triangle ABC with three corner triangles cut off, its center O, and the midpoints of the three cuts joined to O", "The segments from $O$ to the midpoints $A_3$, $B_3$, $C_3$ cut the hexagon into three pentagons. One is shaded.", TT, given="ABCA A₁A₂ B₁B₂ C₁C₂", key="OA₃ OB₃ OC₃", aux="AA₃ BB₃", fill="OA₃A₂B₁B₃", hide="A₁A₂B₁B₂C₁C₂", at={"O": 0}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_01.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

@@ -326,7 +326,9 @@ __The area, two ways.__ By $\frac12Pa$: $\frac12\cdot24\cdot2\sqrt3=24\sqrt3$. B
     "p-utah11": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-15",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The inscribed circle has radius equal to the apothem, $\frac{\sqrt3}2s$, and the circumscribed circle radius $s$ ({{ref:thm-hex}}). The ratio of areas is the square of the ratio of radii: $\frac34$, choice (e).`
+      solution: String.raw`The inscribed circle has radius equal to the apothem, $\frac{\sqrt3}2s$, and the circumscribed circle radius $s$ ({{ref:thm-hex}}) ({{ref:fig:p-utah11}}). The ratio of areas is the square of the ratio of radii: $\frac34$, choice (e).
+
+{{fig:p-utah11}}`
     },
     "p-amc09": {
       kind: "practice", slug: "2009-amc-12a-19",
@@ -396,7 +398,9 @@ __The hexagon.__ $\frac{3\sqrt3}2s^2=\frac32\cdot126=189$. The position of $P$ i
     "p-bmt15": {
       kind: "practice", slug: "2015-bmt-geometry-2",
       answer: "1/3", prompt: "Enter the ratio.",
-      solution: String.raw`The triangles $ACE$ and $BDF$ form a six-pointed star. The sides of $BDF$ cut each side of $ACE$ into three equal parts, so $ACE$ is cut into $9$ small equilateral triangles: the overlap is $6$ of them and the three star points are the other $3$. Triangle $ACE$ is half the hexagon, because the three triangles $ABC$, $CDE$, $EFA$ cut off it are each the reflection of one third of $ACE$ in a side. So the overlap is $\frac69\cdot\frac12=\frac13$ of the hexagon.`
+      solution: String.raw`The triangles $ACE$ and $BDF$ form a six-pointed star ({{ref:fig:p-bmt15}}). The sides of $BDF$ cut each side of $ACE$ into three equal parts, so $ACE$ is cut into $9$ small equilateral triangles: the overlap is $6$ of them and the three star points are the other $3$. Triangle $ACE$ is half the hexagon, because the three triangles $ABC$, $CDE$, $EFA$ cut off it are each the reflection of one third of $ACE$ in a side. So the overlap is $\frac69\cdot\frac12=\frac13$ of the hexagon.
+
+{{fig:p-bmt15}}`
     },
     "p-ahsme96": {
       kind: "practice", slug: "1996-ahsme-19",
@@ -406,13 +410,17 @@ __The hexagon.__ $\frac{3\sqrt3}2s^2=\frac32\cdot126=189$. The position of $P$ i
     "p-bmt14": {
       kind: "practice", slug: "2014-bmt-geometry-2",
       answer: "3sqrt(3)/2", prompt: "Enter the area.",
-      solution: String.raw`$OABC$ is a rhombus of side $2$ (two equilateral triangles), so its diagonals $OB$ and $AC$ bisect each other: $P$ is the midpoint of $OB$. Then $[OPC]=\frac12[OBC]=\frac{\sqrt3}2$ and $[OCD]=\sqrt3$ (equilateral, side $2$). The quadrilateral $OPCD$ is their union: $\frac{3\sqrt3}2$.`
+      solution: String.raw`$OABC$ is a rhombus of side $2$ (two equilateral triangles), so its diagonals $OB$ and $AC$ bisect each other: $P$ is the midpoint of $OB$ ({{ref:fig:p-bmt14}}). Then $[OPC]=\frac12[OBC]=\frac{\sqrt3}2$ and $[OCD]=\sqrt3$ (equilateral, side $2$). The quadrilateral $OPCD$ is their union: $\frac{3\sqrt3}2$.
+
+{{fig:p-bmt14}}`
     },
     "c-shared": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has area $30$. $D$ is on $AB$ with $AD=\frac13AB$ and $E$ on $AC$ with $AE=\frac12AC$. What is the area of triangle $ADE$?`,
       answer: "5",
-      solution: String.raw`$\frac13\cdot\frac12\cdot30=5$ ({{ref:thm-shared}}).`
+      solution: String.raw`$\frac13\cdot\frac12\cdot30=5$ ({{ref:thm-shared}}) ({{ref:fig:c-shared}}).
+
+{{fig:c-shared}}`
     },
     "ex-lehigh17": {
       kind: "example", slug: "2017-lehigh-math-contest-27",
@@ -430,12 +438,16 @@ __Total.__ $[DEF]=1+6+3+8=18$. The figure is not drawn to scale, and nothing in 
     "p-lehigh14b": {
       kind: "practice", slug: "2014-lehigh-math-contest-27",
       answer: "3/20", prompt: "Enter the ratio.",
-      solution: String.raw`The median $BE$ splits $ABC$ into two triangles of equal area, so $[ABE]=\frac12[ABC]$. Triangle $BED$ shares the angle at $B$ with $ABE$, and $BD=\frac3{10}BA$ while $BE$ is common: $[BED]=\frac3{10}[ABE]=\frac3{20}[ABC]$.`
+      solution: String.raw`The median $BE$ splits $ABC$ into two triangles of equal area, so $[ABE]=\frac12[ABC]$ ({{ref:fig:p-lehigh14b}}). Triangle $BED$ shares the angle at $B$ with $ABE$, and $BD=\frac3{10}BA$ while $BE$ is common: $[BED]=\frac3{10}[ABE]=\frac3{20}[ABC]$.
+
+{{fig:p-lehigh14b}}`
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-10",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$E$ is on ray $AC$ beyond $C$, so triangles $AED$ and $ABC$ share the angle at $A$. Equal areas means $AD\cdot AE=AB\cdot AC$ ({{ref:thm-shared}}): $1.2\cdot AE=3.6\cdot3.6$, so $AE=10.8$, choice (D).`
+      solution: String.raw`$E$ is on ray $AC$ beyond $C$, so triangles $AED$ and $ABC$ share the angle at $A$ ({{ref:fig:p-ahsme59}}). Equal areas means $AD\cdot AE=AB\cdot AC$ ({{ref:thm-shared}}): $1.2\cdot AE=3.6\cdot3.6$, so $AE=10.8$, choice (D).
+
+{{fig:p-ahsme59}}`
     },
     "p-reverse": {
       kind: "practice",
@@ -471,13 +483,15 @@ __Why it is worth remembering.__ The dodecagon fills $\frac3\pi\approx95\%$ of i
         String.raw`How far from the center are the apexes $B_1$ and $C_1$, measured along the perpendicular bisector of $A_1A_2$?`
       ],
       answer: "4+2sqrt(3)", prompt: "Enter the ratio.",
-      solution: String.raw`__Both dodecagons are regular.__ By symmetry, the twelve outer apexes $B_i$ are all at the same distance from the center, and so are the inner apexes $C_i$; so the ratio of areas is the square of the ratio of these distances.
+      solution: String.raw`__Both dodecagons are regular.__ By symmetry, the twelve outer apexes $B_i$ are all at the same distance from the center, and so are the inner apexes $C_i$; so the ratio of areas is the square of the ratio of these distances ({{ref:fig:p-smt23g}}).
 
 __The apothem.__ In the decomposition of part (a) of {{ref:thm-dodec}}, the perpendicular from the center to an outer side of a square crosses the central hexagon (its apothem $\frac{\sqrt3}2$) and then the square (side $1$): the dodecagon's apothem is $a=1+\frac{\sqrt3}2$.
 
 __The distances.__ Each apex lies on the perpendicular bisector of its side, at the height $\frac{\sqrt3}2$ of an equilateral triangle of side $1$, beyond the side or before it. So the outer apexes are at $a+\frac{\sqrt3}2=1+\sqrt3$ from the center and the inner ones at $a-\frac{\sqrt3}2=1$.
 
-__The ratio.__ $(1+\sqrt3)^2=4+2\sqrt3$.`
+__The ratio.__ $(1+\sqrt3)^2=4+2\sqrt3$.
+
+{{fig:p-smt23g}}`
     },
     "ex-amc01": {
       kind: "example", slug: "2001-amc-10-20",
@@ -491,7 +505,9 @@ $s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rationalizing.`
     "p-amc20": {
       kind: "practice", slug: "2020-amc-12a-14",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the circumradius be $R$. The square $ACEG$ has diagonal $2R$, so area $2R^2$. The octagon is $8$ central triangles with two sides $R$ and a $45^\circ$ angle between them; with one side as base, the height is $\frac R{\sqrt2}$, so each has area $\frac{R^2}{2\sqrt2}$ and the octagon $2\sqrt2R^2$. The ratio is $\frac{2R^2}{2\sqrt2R^2}=\frac{\sqrt2}2$, choice (B).`
+      solution: String.raw`Let the circumradius be $R$ ({{ref:fig:p-amc20}}). The square $ACEG$ has diagonal $2R$, so area $2R^2$. The octagon is $8$ central triangles with two sides $R$ and a $45^\circ$ angle between them; with one side as base, the height is $\frac R{\sqrt2}$, so each has area $\frac{R^2}{2\sqrt2}$ and the octagon $2\sqrt2R^2$. The ratio is $\frac{2R^2}{2\sqrt2R^2}=\frac{\sqrt2}2$, choice (B).
+
+{{fig:p-amc20}}`
     },
     "p-amc03": {
       kind: "practice", slug: "2003-amc-10b-23",
@@ -501,7 +517,9 @@ $s=\frac{2000}{1+\sqrt2}=2000(\sqrt2-1)$, choice (B), after rationalizing.`
     "p-lehigh09": {
       kind: "practice", slug: "2009-lehigh-math-contest-11",
       answer: "112.5", prompt: "Enter the angle in degrees.",
-      solution: String.raw`$BP=BA=BC$, so triangle $PBC$ is isosceles. Its apex angle is $\angle PBC=135^\circ-60^\circ=75^\circ$, so its base angles are $52.5^\circ$. Then $\angle APC=\angle APB+\angle BPC=60^\circ+52.5^\circ=112.5^\circ$.`
+      solution: String.raw`$BP=BA=BC$, so triangle $PBC$ is isosceles ({{ref:fig:p-lehigh09}}). Its apex angle is $\angle PBC=135^\circ-60^\circ=75^\circ$, so its base angles are $52.5^\circ$. Then $\angle APC=\angle APB+\angle BPC=60^\circ+52.5^\circ=112.5^\circ$.
+
+{{fig:p-lehigh09}}`
     },
     "c-similar": {
       kind: "checkpoint",
@@ -548,14 +566,18 @@ The sum is $\frac1\varphi+1+\varphi=1+\sqrt5$, using $\varphi+\frac1\varphi=\sqr
         String.raw`Look at one tip triangle of the star. What are its angles?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each tip of the star stands on one side of the pentagon. The pentagon is equiangular, so every exterior angle is $72^\circ$, and each tip triangle has base angles $72^\circ$ and apex angle $36^\circ$, whatever the length $L$ of its side. That is the shape of triangle $ACD$ in a regular pentagon, whose legs are diagonals and whose base is a side, so its legs are $\varphi L$ ({{ref:thm-golden}}).
+      solution: String.raw`Each tip of the star stands on one side of the pentagon ({{ref:fig:p-amc13}}). The pentagon is equiangular, so every exterior angle is $72^\circ$, and each tip triangle has base angles $72^\circ$ and apex angle $36^\circ$, whatever the length $L$ of its side. That is the shape of triangle $ACD$ in a regular pentagon, whose legs are diagonals and whose base is a side, so its legs are $\varphi L$ ({{ref:thm-golden}}).
 
-The star's perimeter is the sum of all the legs, $\sum2\varphi L=2\varphi\cdot1=1+\sqrt5$, whatever the individual sides. The perimeter is constant, so the difference is $0$, choice (A).`
+The star's perimeter is the sum of all the legs, $\sum2\varphi L=2\varphi\cdot1=1+\sqrt5$, whatever the individual sides. The perimeter is constant, so the difference is $0$, choice (A).
+
+{{fig:p-amc13}}`
     },
     "p-smt18": {
       kind: "practice", slug: "2018-smt-general-12",
       answer: "48", prompt: "Enter the angle in degrees.",
-      solution: String.raw`The figure is symmetric about the line through $A$ and the midpoint of $CD$, so $\angle BAF=\angle EAG$. These two and $\angle FAG=60^\circ$ make up $\angle BAE=108^\circ$, so $\angle BAF=24^\circ$. In triangle $ABF$, $\angle ABF=108^\circ$, so $\angle AFB=180^\circ-108^\circ-24^\circ=48^\circ$.`
+      solution: String.raw`The figure is symmetric about the line through $A$ and the midpoint of $CD$, so $\angle BAF=\angle EAG$ ({{ref:fig:p-smt18}}). These two and $\angle FAG=60^\circ$ make up $\angle BAE=108^\circ$, so $\angle BAF=24^\circ$. In triangle $ABF$, $\angle ABF=108^\circ$, so $\angle AFB=180^\circ-108^\circ-24^\circ=48^\circ$.
+
+{{fig:p-smt18}}`
     },
     "ex-ahsme99": {
       kind: "example", slug: "1999-ahsme-23",
@@ -588,7 +610,9 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
       kind: "checkpoint",
       q: String.raw`Five lines, no two parallel, are drawn so that exactly three of them pass through one point and no other three are concurrent. How many distinct intersection points are there?`,
       answer: "8",
-      solution: String.raw`$\binom52=10$ pairs, of which $\binom32=3$ meet at one point: $10-3+1=8$.`
+      solution: String.raw`$\binom52=10$ pairs, of which $\binom32=3$ meet at one point: $10-3+1=8$ ({{ref:fig:c-concurrent}}).
+
+{{fig:c-concurrent}}`
     },
     "p-lehigh05": {
       kind: "practice", slug: "2005-lehigh-math-contest-18",
@@ -598,7 +622,9 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     "p-amc02b": {
       kind: "practice", slug: "2002-amc-10b-18",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Two circles meet in at most $2$ points, and there are $\binom42=6$ pairs: at most $12$ points. Twelve is attained by four equal circles with centers on a short segment, every pair meeting twice at different points. Choice (D).`
+      solution: String.raw`Two circles meet in at most $2$ points, and there are $\binom42=6$ pairs: at most $12$ points ({{ref:fig:p-amc02b}}). Twelve is attained by four equal circles with centers on a short segment, every pair meeting twice at different points. Choice (D).
+
+{{fig:p-amc02b}}`
     },
     "p-hmmt16": {
       kind: "practice", slug: "2016-hmmt-february-combinatorics-1",
@@ -623,21 +649,27 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     "r-ahsme99b": {
       kind: "practice", slug: "1999-ahsme-7",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`An acute interior angle has an exterior angle greater than $90^\circ$, and the exterior angles of a convex polygon sum to $360^\circ$, so at most $3$ can be acute. Three is possible: start with an equilateral triangle and push the midpoint of each side slightly outward, making it a new vertex. The result is a convex hexagon whose three new angles are just under $180^\circ$ and whose three old corners are still close to $60^\circ$. Choice (B).`
+      solution: String.raw`An acute interior angle has an exterior angle greater than $90^\circ$, and the exterior angles of a convex polygon sum to $360^\circ$, so at most $3$ can be acute ({{ref:fig:r-ahsme99b}}). Three is possible: start with an equilateral triangle and push the midpoint of each side slightly outward, making it a new vertex. The result is a convex hexagon whose three new angles are just under $180^\circ$ and whose three old corners are still close to $60^\circ$. Choice (B).
+
+{{fig:r-ahsme99b}}`
     },
     "r-lehigh14": {
       kind: "practice", slug: "2014-lehigh-math-contest-16",
       answer: "114", prompt: "Enter the angle in degrees.",
-      solution: String.raw`The angles at $B,C,D,E$ are $144^\circ$ (decagon) and at $G,H$ are $120^\circ$ (hexagon). The octagon's angles sum to $1080^\circ$, so $\angle A+\angle F=1080^\circ-576^\circ-240^\circ=264^\circ$; the figure is symmetric about the perpendicular bisector of $AF$, so $\angle A=132^\circ$. Triangle $ABC$ is isosceles with apex $144^\circ$, so $\angle BAC=18^\circ$, and $\angle CAH=132^\circ-18^\circ=114^\circ$.`
+      solution: String.raw`The angles at $B,C,D,E$ are $144^\circ$ (decagon) and at $G,H$ are $120^\circ$ (hexagon) ({{ref:fig:r-lehigh14}}). The octagon's angles sum to $1080^\circ$, so $\angle A+\angle F=1080^\circ-576^\circ-240^\circ=264^\circ$; the figure is symmetric about the perpendicular bisector of $AF$, so $\angle A=132^\circ$. Triangle $ABC$ is isosceles with apex $144^\circ$, so $\angle BAC=18^\circ$, and $\angle CAH=132^\circ-18^\circ=114^\circ$.
+
+{{fig:r-lehigh14}}`
     },
     "r-amc02": {
       kind: "practice", slug: "2002-amc-10b-17",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The frame.__ Extend alternate sides to the square of side $2+2\sqrt2$ ({{ref:thm-oct}}) and place it as $[0,2+2\sqrt2]^2$, with $AB$ on the bottom edge: $A=(\sqrt2,0)$, $B=(2+\sqrt2,0)$, $C=(2+2\sqrt2,\sqrt2)$, $D=(2+2\sqrt2,2+\sqrt2)$, and going on, $G=(0,2+\sqrt2)$.
+      solution: String.raw`__The frame.__ Extend alternate sides to the square of side $2+2\sqrt2$ ({{ref:thm-oct}}) and place it as $[0,2+2\sqrt2]^2$, with $AB$ on the bottom edge: $A=(\sqrt2,0)$, $B=(2+\sqrt2,0)$, $C=(2+2\sqrt2,\sqrt2)$, $D=(2+2\sqrt2,2+\sqrt2)$, and going on, $G=(0,2+\sqrt2)$ ({{ref:fig:r-amc02}}).
 
 __Base and height.__ $D$ and $G$ have the same height $2+\sqrt2$, so $DG$ is horizontal, of length $2+2\sqrt2$ (a "middle" diagonal), and the height from $A$ to it is $2+\sqrt2$.
 
-__The area.__ $\frac12(2+2\sqrt2)(2+\sqrt2)=(1+\sqrt2)(2+\sqrt2)=4+3\sqrt2$, choice (C).`
+__The area.__ $\frac12(2+2\sqrt2)(2+\sqrt2)=(1+\sqrt2)(2+\sqrt2)=4+3\sqrt2$, choice (C).
+
+{{fig:r-amc02}}`
     },
     "r-utah16": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-40",
@@ -647,7 +679,9 @@ __The area.__ $\frac12(2+2\sqrt2)(2+\sqrt2)=(1+\sqrt2)(2+\sqrt2)=4+3\sqrt2$, cho
     "r-lehigh99": {
       kind: "practice", slug: "1999-lehigh-math-contest-16",
       answer: "112", prompt: "Enter the number of lines.",
-      solution: String.raw`Two disjoint circles, neither inside the other, have exactly $4$ common tangent lines (two external, two internal). No line is tangent to three coins, so each tangent line is counted by exactly one pair: $4\binom82=112$.`
+      solution: String.raw`Two disjoint circles, neither inside the other, have exactly $4$ common tangent lines (two external, two internal) ({{ref:fig:r-lehigh99}}). No line is tangent to three coins, so each tangent line is counted by exactly one pair: $4\binom82=112$.
+
+{{fig:r-lehigh99}}`
     },
     "r-pumac09": {
       kind: "practice", slug: "2009-pumac-division-a-geometry-4",
@@ -666,12 +700,16 @@ An accurate drawing suggests $30^\circ$, and that is how $Z$ can be found: an in
     "r-amc05": {
       kind: "practice", slug: "2005-amc-10a-20",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`As for a regular octagon, extend the four sides of length $1$: they form a square. The sides of length $\frac{\sqrt2}2$ are hypotenuses of cut-off isosceles right triangles with legs $\frac12$, so the square has side $\frac12+1+\frac12=2$, and the octagon's area is $4-4\cdot\frac18=\frac72$, choice (A).`
+      solution: String.raw`As for a regular octagon, extend the four sides of length $1$: they form a square ({{ref:fig:r-amc05}}). The sides of length $\frac{\sqrt2}2$ are hypotenuses of cut-off isosceles right triangles with legs $\frac12$, so the square has side $\frac12+1+\frac12=2$, and the octagon's area is $4-4\cdot\frac18=\frac72$, choice (A).
+
+{{fig:r-amc05}}`
     },
     "r-smt13": {
       kind: "practice", slug: "2013-smt-general-15",
       answer: "3/8", prompt: "Enter the probability.",
-      solution: String.raw`With side $1$, the midpoints $P,Q,R$ of alternate sides are at the apothem $\frac{\sqrt3}2$ from the center and $120^\circ$ apart, so $PQR$ is equilateral with side $\sqrt3\cdot\frac{\sqrt3}2=\frac32$ and area $\frac{9\sqrt3}{16}$. The hexagon has area $\frac{3\sqrt3}2$, and the ratio is $\frac38$.`
+      solution: String.raw`With side $1$, the midpoints $P,Q,R$ of alternate sides are at the apothem $\frac{\sqrt3}2$ from the center and $120^\circ$ apart, so $PQR$ is equilateral with side $\sqrt3\cdot\frac{\sqrt3}2=\frac32$ and area $\frac{9\sqrt3}{16}$ ({{ref:fig:r-smt13}}). The hexagon has area $\frac{3\sqrt3}2$, and the ratio is $\frac38$.
+
+{{fig:r-smt13}}`
     },
     "r-ahsme61": {
       kind: "practice", slug: "1961-ahsme-32",
@@ -681,16 +719,20 @@ An accurate drawing suggests $30^\circ$, and that is how $Z$ can be found: an in
     "r-umd01": {
       kind: "practice", slug: "2001-umd-hsmc-part-i-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The midpoints of the sides are at distance $a$ (the apothem) from the center and evenly spaced around it, so they form a regular octagon with circumradius $a$: the outer one scaled by $\frac aR$, with area $\left(\frac aR\right)^2$.
+      solution: String.raw`The midpoints of the sides are at distance $a$ (the apothem) from the center and evenly spaced around it, so they form a regular octagon with circumradius $a$: the outer one scaled by $\frac aR$, with area $\left(\frac aR\right)^2$ ({{ref:fig:r-umd01}}).
 
 Take the side to be $2$. The square of {{ref:thm-oct}} has side $2+2\sqrt2$, so $a=1+\sqrt2$, and $R^2=a^2+1=4+2\sqrt2$ ({{ref:thm-center}}). Then
 $$\begin{aligned}\frac{a^2}{R^2}&=\frac{3+2\sqrt2}{4+2\sqrt2}=\frac{(3+2\sqrt2)(4-2\sqrt2)}8\\&=\frac{4+2\sqrt2}8=\frac12+\frac{\sqrt2}4,\end{aligned}$$
-choice (D).`
+choice (D).
+
+{{fig:r-umd01}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that in a regular pentagon $ABCDE$, the diagonal $BE$ is parallel to the side $CD$.`,
-      solution: String.raw`Triangle $ABE$ is isosceles with apex angle $108^\circ$, so $\angle ABE=36^\circ$ and $\angle EBC=108^\circ-36^\circ=72^\circ$. Then $\angle EBC+\angle BCD=72^\circ+108^\circ=180^\circ$: the co-interior angles on the transversal $BC$ are supplementary, so $BE\parallel CD$.`
+      solution: String.raw`Triangle $ABE$ is isosceles with apex angle $108^\circ$, so $\angle ABE=36^\circ$ and $\angle EBC=108^\circ-36^\circ=72^\circ$ ({{ref:fig:r-proof}}). Then $\angle EBC+\angle BCD=72^\circ+108^\circ=180^\circ$: the co-interior angles on the transversal $BC$ are supplementary, so $BE\parallel CD$.
+
+{{fig:r-proof}}`
     },
     "ch-pumac08": {
       kind: "practice", slug: "2008-pumac-division-a-geometry-3",
@@ -726,11 +768,13 @@ __The area.__ $(2+\sqrt3)\pi$. Finding the center first replaced a three-point c
         String.raw`What figure do the lines $AB$, $CD$ and $EF$ make?`
       ],
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The hexagon.__ Extending $AB$, $CD$, $EF$ gives an equilateral triangle of side $r+1+r=2r+1$ with corners of side $r$ ({{ref:thm-equi}}): its area is $\frac{\sqrt3}4\bigl((2r+1)^2-3r^2\bigr)=\frac{\sqrt3}4(r^2+4r+1)$.
+      solution: String.raw`__The hexagon.__ Extending $AB$, $CD$, $EF$ gives an equilateral triangle of side $r+1+r=2r+1$ with corners of side $r$ ({{ref:thm-equi}}): its area is $\frac{\sqrt3}4\bigl((2r+1)^2-3r^2\bigr)=\frac{\sqrt3}4(r^2+4r+1)$ ({{ref:fig:ch-amc10}}).
 
 __Triangle $ACE$.__ It is the hexagon minus three congruent triangles such as $ABC$, which has sides $1$ and $r$ with a $120^\circ$ angle between them. Its height from $C$ to line $AB$ is $\frac{\sqrt3}2r$, because $BC$ makes a $60^\circ$ angle with the extension of $AB$ beyond $B$ (a $30^\circ$–$60^\circ$–$90^\circ$ triangle with hypotenuse $r$). So its area is $\frac{\sqrt3}4r$. So $[ACE]=\frac{\sqrt3}4(r^2+r+1)$.
 
-__The condition.__ $r^2+r+1=\frac7{10}(r^2+4r+1)$ gives $r^2-6r+1=0$. Both roots are positive, and their sum is $6$, choice (E).`
+__The condition.__ $r^2+r+1=\frac7{10}(r^2+4r+1)$ gives $r^2-6r+1=0$. Both roots are positive, and their sum is $6$, choice (E).
+
+{{fig:ch-amc10}}`
     },
     "ch-amc21": {
       kind: "practice", slug: "2021-spring-amc-10a-21",
@@ -738,11 +782,13 @@ __The condition.__ $r^2+r+1=\frac7{10}(r^2+4r+1)$ gives $r^2-6r+1=0$. Both roots
         String.raw`How is each side of the two triangles made up of sides of the hexagon?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The two triangles.__ Areas $192\sqrt3$ and $324\sqrt3$ mean sides $16\sqrt3$ and $36$. By {{ref:thm-equi}}, each side of the first triangle is a sum $a_6+a_1+a_2$, $a_2+a_3+a_4$, $a_4+a_5+a_6$, and each side of the second a sum $a_1+a_2+a_3$, $a_3+a_4+a_5$, $a_5+a_6+a_1$.
+      solution: String.raw`__The two triangles.__ Areas $192\sqrt3$ and $324\sqrt3$ mean sides $16\sqrt3$ and $36$ ({{ref:fig:ch-amc21}}). By {{ref:thm-equi}}, each side of the first triangle is a sum $a_6+a_1+a_2$, $a_2+a_3+a_4$, $a_4+a_5+a_6$, and each side of the second a sum $a_1+a_2+a_3$, $a_3+a_4+a_5$, $a_5+a_6+a_1$.
 
 __Add everything.__ The three sides of the first triangle total $P+(a_2+a_4+a_6)$ and those of the second $P+(a_1+a_3+a_5)$, where $P$ is the perimeter. Adding, $3\cdot16\sqrt3+3\cdot36=3P$, so $P=36+16\sqrt3$.
 
-$m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the perimeter is.`
+$m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the perimeter is.
+
+{{fig:ch-amc21}}`
     },
     "ch-smt23": {
       kind: "practice", slug: "2023-smt-geometry-5",
@@ -751,11 +797,13 @@ $m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the per
         String.raw`How does that pentagon differ from triangle $OAB$ near $A$, and near $B$?`
       ],
       answer: "64sqrt(3)", prompt: "Enter abc.",
-      solution: String.raw`__The cut triangles.__ Their areas total $\frac{\sqrt3}4(a^2+b^2+c^2)=18\sqrt3$, so $a^2+b^2+c^2=72$, and the hexagon has area $36\sqrt3-18\sqrt3=18\sqrt3$.
+      solution: String.raw`__The cut triangles.__ Their areas total $\frac{\sqrt3}4(a^2+b^2+c^2)=18\sqrt3$, so $a^2+b^2+c^2=72$, and the hexagon has area $36\sqrt3-18\sqrt3=18\sqrt3$ ({{ref:fig:ch-smt23}}).
 
 __One pentagon.__ The pentagon between $OA_3$ and $OB_3$ is one third of the big triangle (the triangle $OAB$, area $12\sqrt3$) minus half of each of the corner triangles at $A$ and $B$, since $OA_3$ bisects the corner at $A$: area $12\sqrt3-\frac{\sqrt3}8(a^2+b^2)$.
 
-__The ratio.__ The three pentagons total $18\sqrt3$ in the ratio $5:6:7$, so they are $5\sqrt3$, $6\sqrt3$, $7\sqrt3$, and the pairs $a^2+b^2$, $b^2+c^2$, $c^2+a^2$ are $56$, $48$, $40$ in some order. Then $\{a^2,b^2,c^2\}=\{24,32,16\}$, all below $36$ as required, and $abc=\sqrt{24\cdot32\cdot16}=64\sqrt3$.`
+__The ratio.__ The three pentagons total $18\sqrt3$ in the ratio $5:6:7$, so they are $5\sqrt3$, $6\sqrt3$, $7\sqrt3$, and the pairs $a^2+b^2$, $b^2+c^2$, $c^2+a^2$ are $56$, $48$, $40$ in some order. Then $\{a^2,b^2,c^2\}=\{24,32,16\}$, all below $36$ as required, and $abc=\sqrt{24\cdot32\cdot16}=64\sqrt3$.
+
+{{fig:ch-smt23}}`
     },
     "ch-pumac21": {
       kind: "practice", slug: "2021-pumac-division-a-combinatorics-1",

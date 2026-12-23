@@ -205,7 +205,9 @@ Chapter G2.5 replaces many of these angle chases with single equations among len
       kind: "checkpoint",
       q: String.raw`Points $A$, $B$, $C$, $D$ satisfy $DA=DB=DC$, and $\angle ADB=80^\circ$. Point $C$ is on the same side of line $AB$ as $D$. Find $\angle ACB$ in degrees.`,
       answer: "40",
-      solution: String.raw`$A$, $B$, $C$ lie on the circle with center $D$. The central angle on arc $AB$ is $80^\circ$, and $C$ is on the other arc (the side of the center), so $\angle ACB=40^\circ$.`
+      solution: String.raw`$A$, $B$, $C$ lie on the circle with center $D$ ({{ref:fig:c-hidden}}). The central angle on arc $AB$ is $80^\circ$, and $C$ is on the other arc (the side of the center), so $\angle ACB=40^\circ$.
+
+{{fig:c-hidden}}`
     },
     "ex-columbus10": {
       kind: "example", slug: "2010-columbus-state-tournament-48",
@@ -232,7 +234,9 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
       ],
       kind: "practice", slug: "1998-ahsme-26",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The right angles at $B$ and $D$ make $AC$ a diameter of a circle through all four points, so $AC$ is the hypotenuse of right triangle $ABC$; we need $BC$. Extend $BA$ beyond $A$ and $CD$ beyond $D$ to meet at $E$. In triangle $ADE$ the angle at $D$ is $90^\circ$ and $\angle DAE=180^\circ-120^\circ=60^\circ$, so it is a $30$–$60$–$90$ triangle with $AE=2\cdot AD=92$. Then $BE=92+13=105$, and in right triangle $EBC$ the angle at $E$ is $30^\circ$, so $BC=\dfrac{105}{\sqrt3}=35\sqrt3$. Finally $AC^2=13^2+(35\sqrt3)^2=169+3675=3844$, and $AC=62$, choice (B).`
+      solution: String.raw`The right angles at $B$ and $D$ make $AC$ a diameter of a circle through all four points, so $AC$ is the hypotenuse of right triangle $ABC$; we need $BC$ ({{ref:fig:p-ahsme98}}). Extend $BA$ beyond $A$ and $CD$ beyond $D$ to meet at $E$. In triangle $ADE$ the angle at $D$ is $90^\circ$ and $\angle DAE=180^\circ-120^\circ=60^\circ$, so it is a $30$–$60$–$90$ triangle with $AE=2\cdot AD=92$. Then $BE=92+13=105$, and in right triangle $EBC$ the angle at $E$ is $30^\circ$, so $BC=\dfrac{105}{\sqrt3}=35\sqrt3$. Finally $AC^2=13^2+(35\sqrt3)^2=169+3675=3844$, and $AC=62$, choice (B).
+
+{{fig:p-ahsme98}}`
     },
     "p-umd12": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-23",
@@ -242,7 +246,9 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
     "pp-equilateral": {
       kind: "practice", proof: true,
       problem: String.raw`$O$ is the center of equilateral triangle $ABC$, and $P\ne O$ is a point inside the triangle with $\angle BPC=120^\circ$. Prove that $B$, $P$, $O$, $C$ are concyclic.`,
-      solution: String.raw`$O$ is the circumcenter of $ABC$, so $\angle BOC$ is the central angle on arc $BC$, twice the inscribed angle $\angle BAC=60^\circ$: $\angle BOC=120^\circ$. Both $O$ and $P$ are inside the triangle, so they lie on the same side of $BC$ as $A$, and they see $BC$ under the same angle, $120^\circ$. By the equal-angle test, $B$, $P$, $O$, $C$ are concyclic. (The condition $P\ne O$ makes these four distinct points; for $P=O$ there are only three, which always lie on a circle.)`
+      solution: String.raw`$O$ is the circumcenter of $ABC$, so $\angle BOC$ is the central angle on arc $BC$, twice the inscribed angle $\angle BAC=60^\circ$: $\angle BOC=120^\circ$ ({{ref:fig:pp-equilateral}}). Both $O$ and $P$ are inside the triangle, so they lie on the same side of $BC$ as $A$, and they see $BC$ under the same angle, $120^\circ$. By the equal-angle test, $B$, $P$, $O$, $C$ are concyclic. (The condition $P\ne O$ makes these four distinct points; for $P=O$ there are only three, which always lie on a circle.)
+
+{{fig:pp-equilateral}}`
     },
     "c-limit": {
       kind: "checkpoint",
@@ -288,7 +294,9 @@ The central angle on that arc is $\angle DOE=80^\circ$. (The arc inside $\angle 
     "p-amc11": {
       kind: "practice", slug: "2011-amc-12b-6",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The arcs are $144^\circ$ and $216^\circ$. By the {{ref:thm-tc}}, each tangent makes an angle of $\tfrac12\cdot144^\circ=72^\circ$ with chord $BC$, so in triangle $ABC$, $\angle BAC=180^\circ-2\cdot72^\circ=36^\circ$, choice (C). (Equivalently, quadrilateral $ABOC$ has right angles at $B$ and $C$, so $\angle A=180^\circ-144^\circ$.)`
+      solution: String.raw`The arcs are $144^\circ$ and $216^\circ$ ({{ref:fig:p-amc11}}). By the {{ref:thm-tc}}, each tangent makes an angle of $\tfrac12\cdot144^\circ=72^\circ$ with chord $BC$, so in triangle $ABC$, $\angle BAC=180^\circ-2\cdot72^\circ=36^\circ$, choice (C). (Equivalently, quadrilateral $ABOC$ has right angles at $B$ and $C$, so $\angle A=180^\circ-144^\circ$.)
+
+{{fig:p-amc11}}`
     },
     "p-ahsme90": {
       kind: "practice", slug: "1990-ahsme-14",
@@ -298,7 +306,9 @@ The central angle on that arc is $\angle DOE=80^\circ$. (The arc inside $\angle 
     "pp-tangent-parallel": {
       kind: "practice", proof: true,
       problem: String.raw`In acute triangle $ABC$, $BE$ and $CF$ are altitudes. Prove that the tangent at $A$ to the circumcircle of $ABC$ is parallel to $EF$.`,
-      solution: String.raw`Let $t$ be the tangent at $A$, and $X$ a point of $t$ on the other side of line $AC$ from $B$. By the {{ref:thm-tc}} (chord $AC$, with $B$ on the other side), $\angle XAC=\angle ABC$. The right angles $\angle BEC=\angle BFC$ put $B$, $C$, $E$, $F$ on the circle with diameter $BC$, so $\angle AEF=\angle ABC$ (the exterior angle of the cyclic quadrilateral $BCEF$ at $E$; Section G2.3.4). Hence $\angle XAE=\angle XAC=\angle AEF$. These are alternate angles for the lines $t$ and $EF$ cut by line $AC$, because $X$ and $F$ are on opposite sides of $AC$ ($F$ is on side $AB$, on $B$'s side). So $t\parallel EF$.`
+      solution: String.raw`Let $t$ be the tangent at $A$, and $X$ a point of $t$ on the other side of line $AC$ from $B$ ({{ref:fig:pp-tangent-parallel}}). By the {{ref:thm-tc}} (chord $AC$, with $B$ on the other side), $\angle XAC=\angle ABC$. The right angles $\angle BEC=\angle BFC$ put $B$, $C$, $E$, $F$ on the circle with diameter $BC$, so $\angle AEF=\angle ABC$ (the exterior angle of the cyclic quadrilateral $BCEF$ at $E$; Section G2.3.4). Hence $\angle XAE=\angle XAC=\angle AEF$. These are alternate angles for the lines $t$ and $EF$ cut by line $AC$, because $X$ and $F$ are on opposite sides of $AC$ ($F$ is on side $AB$, on $B$'s side). So $t\parallel EF$.
+
+{{fig:pp-tangent-parallel}}`
     },
     "c-arcs": {
       kind: "checkpoint",
@@ -310,11 +320,13 @@ The central angle on that arc is $\angle DOE=80^\circ$. (The arc inside $\angle 
       kind: "example",
       title: "The radius from four pieces",
       problem: String.raw`Chords $AC$ and $BD$ of a circle are perpendicular and meet at $P$, with $PA=2$, $PC=8$ and $PB=4$. Find the radius.`,
-      solution: String.raw`__The missing piece.__ Power of a point at $P$ gives $PB\cdot PD=PA\cdot PC=16$, so $PD=4$.
+      solution: String.raw`__The missing piece.__ Power of a point at $P$ gives $PB\cdot PD=PA\cdot PC=16$, so $PD=4$ ({{ref:fig:ex-perp}}).
 
 __The theorem.__ The right angles at $P$ give $AB^2=2^2+4^2=20$ and $CD^2=8^2+4^2=80$, and by the {{ref:thm-perp}}, $4R^2=AB^2+CD^2=100$. So $R=5$.
 
-__A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also add to $100$. In general $4R^2=PA^2+PB^2+PC^2+PD^2$ for perpendicular chords.`
+__A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also add to $100$. In general $4R^2=PA^2+PB^2+PC^2+PD^2$ for perpendicular chords.
+
+{{fig:ex-perp}}`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-46",
@@ -370,12 +382,16 @@ __Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triang
       kind: "practice",
       problem: String.raw`Lines $AB$ and $CD$ meet at a point $P$ outside both segments, with $A$ between $P$ and $B$ and $C$ between $P$ and $D$. Given $PA=2$, $AB=10$ and $PC=3$, find the length $CD$ for which $A$, $B$, $C$, $D$ are concyclic.`,
       answer: "5",
-      solution: String.raw`Power of a point (Chapter G2.2) shows the condition below is necessary, and the {{ref:thm-outside}} that it is sufficient: they are concyclic exactly when $PC\cdot PD=PA\cdot PB=2\cdot12=24$, so $PD=8$ and $CD=8-3=5$.`
+      solution: String.raw`Power of a point (Chapter G2.2) shows the condition below is necessary, and the {{ref:thm-outside}} that it is sufficient: they are concyclic exactly when $PC\cdot PD=PA\cdot PB=2\cdot12=24$, so $PD=8$ and $CD=8-3=5$ ({{ref:fig:pp-converse}}).
+
+{{fig:pp-converse}}`
     },
     "pp-midpoint": {
       kind: "practice", proof: true,
       problem: String.raw`Two circles meet at $P$ and $Q$. A common tangent touches the first circle at $M$ and the second at $N$, and line $PQ$ meets segment $MN$ at $K$. Prove that $K$ is the midpoint of $MN$.`,
-      solution: String.raw`Line $KPQ$ meets both circles at $P$ and $Q$, so $KP\cdot KQ$ is the power of $K$ with respect to each of them. With respect to the first circle the power is also $KM^2$, since $KM$ lies along the tangent at $M$; with respect to the second it is $KN^2$. Hence $KM^2=KP\cdot KQ=KN^2$, so $KM=KN$, and $K$, which lies on segment $MN$, is its midpoint. (The line $PQ$ is the radical axis of the two circles; Chapter G2.6 returns to it.)`
+      solution: String.raw`Line $KPQ$ meets both circles at $P$ and $Q$, so $KP\cdot KQ$ is the power of $K$ with respect to each of them ({{ref:fig:pp-midpoint}}). With respect to the first circle the power is also $KM^2$, since $KM$ lies along the tangent at $M$; with respect to the second it is $KN^2$. Hence $KM^2=KP\cdot KQ=KN^2$, so $KM=KN$, and $K$, which lies on segment $MN$, is its midpoint. (The line $PQ$ is the radical axis of the two circles; Chapter G2.6 returns to it.)
+
+{{fig:pp-midpoint}}`
     },
     "pp-tangent-test": {
       kind: "practice", proof: true,
@@ -399,7 +415,9 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
     "pp-two-tangents": {
       kind: "practice", proof: true,
       problem: String.raw`Two circles meet at $A$ and $B$. The tangent to the first circle at $A$ meets the second circle again at $C$, and the tangent to the second circle at $A$ meets the first circle again at $D$. Prove that $AB^2=BC\cdot BD$.`,
-      solution: String.raw`$AC$ is tangent to the first circle at $A$ and $AB$ is a chord of it, so by the {{ref:thm-tc}} $\angle BAC=\angle ADB$, the inscribed angle on $AB$ in the first circle. Likewise $AD$ is tangent to the second circle at $A$, so $\angle BAD=\angle ACB$. Triangles $ABC$ and $DBA$ therefore have two pairs of equal angles ($\angle BAC=\angle BDA$, $\angle BCA=\angle BAD$), so $ABC\sim DBA$ with $A\leftrightarrow D$, $B\leftrightarrow B$, $C\leftrightarrow A$. Hence $\dfrac{AB}{DB}=\dfrac{BC}{BA}$, that is, $AB^2=BC\cdot BD$.`
+      solution: String.raw`$AC$ is tangent to the first circle at $A$ and $AB$ is a chord of it, so by the {{ref:thm-tc}} $\angle BAC=\angle ADB$, the inscribed angle on $AB$ in the first circle ({{ref:fig:pp-two-tangents}}). Likewise $AD$ is tangent to the second circle at $A$, so $\angle BAD=\angle ACB$. Triangles $ABC$ and $DBA$ therefore have two pairs of equal angles ($\angle BAC=\angle BDA$, $\angle BCA=\angle BAD$), so $ABC\sim DBA$ with $A\leftrightarrow D$, $B\leftrightarrow B$, $C\leftrightarrow A$. Hence $\dfrac{AB}{DB}=\dfrac{BC}{BA}$, that is, $AB^2=BC\cdot BD$.
+
+{{fig:pp-two-tangents}}`
     },
     "pp-ratio": {
       kind: "practice",
@@ -413,13 +431,15 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
       ],
       kind: "practice", slug: "2024-girls-in-math-at-yale-individual-9",
       answer: "231", prompt: "Enter the perimeter.",
-      solution: String.raw`__A parallel.__ Call the circle $\omega$. It is tangent to $BC$ at $D$, so by the {{ref:thm-tc}} the angle between $DB$ and the chord $DE$ equals the inscribed angle on $DE$ from $A$: $\angle BDE=\angle DAE=\angle BAD=\angle ACB$. Equal corresponding angles give $DE\parallel CA$.
+      solution: String.raw`__A parallel.__ Call the circle $\omega$ ({{ref:fig:p-gmy24}}). It is tangent to $BC$ at $D$, so by the {{ref:thm-tc}} the angle between $DB$ and the chord $DE$ equals the inscribed angle on $DE$ from $A$: $\angle BDE=\angle DAE=\angle BAD=\angle ACB$. Equal corresponding angles give $DE\parallel CA$.
 
 __An isosceles trapezoid.__ So $AEDF$ is a cyclic quadrilateral with $DE\parallel AF$: an isosceles trapezoid (Section G2.3.2), and $DF=AE=11$.
 
 __Similar triangles at $P$.__ $PD$ is tangent to $\omega$ and $PEF$ is a secant, so triangles $PDE$ and $PFD$ share the angle at $P$, and $\angle PDE=\angle PFD$ (the {{ref:thm-tc}} again, on chord $DE$). Hence $\dfrac{PD}{PF}=\dfrac{PE}{PD}=\dfrac{DE}{FD}=\dfrac{10}{11}$. With $PE=x$: $PD=\tfrac{11}{10}x$ and $PF=\tfrac{121}{100}x$, and $PF-PE=EF=20$ gives $\tfrac{21}{100}x=20$, so $x=\tfrac{2000}{21}$.
 
-__The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
+__The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.
+
+{{fig:p-gmy24}}`
     },
     "r-tc": {
       kind: "practice",
@@ -431,13 +451,17 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
       kind: "practice",
       problem: String.raw`The tangents at $B$ and $C$ to the circumcircle of acute triangle $ABC$ meet at $T$, and $\angle BTC=40^\circ$. Find $\angle BAC$ in degrees.`,
       answer: "70",
-      solution: String.raw`By the {{ref:thm-tc}}, each tangent makes the angle $\angle BAC$ with the chord $BC$: $\angle TBC=\angle TCB=\angle BAC$. The angles of triangle $TBC$ give $2\angle BAC+40^\circ=180^\circ$, so $\angle BAC=70^\circ$.`
+      solution: String.raw`By the {{ref:thm-tc}}, each tangent makes the angle $\angle BAC$ with the chord $BC$: $\angle TBC=\angle TCB=\angle BAC$ ({{ref:fig:r-vertex}}). The angles of triangle $TBC$ give $2\angle BAC+40^\circ=180^\circ$, so $\angle BAC=70^\circ$.
+
+{{fig:r-vertex}}`
     },
     "r-perp": {
       kind: "practice",
       problem: String.raw`$ABCD$ is a cyclic quadrilateral whose diagonals are perpendicular, and $\angle ABD=52^\circ$. Find $\angle BDC$ in degrees.`,
       answer: "38",
-      solution: String.raw`Let the diagonals meet at $P$. Triangle $ABP$ has a right angle at $P$, so $\angle BAC=90^\circ-52^\circ=38^\circ$. $\angle BDC$ and $\angle BAC$ stand on the same arc $BC$, so $\angle BDC=38^\circ$. (By arcs: $\angle ABD=52^\circ$ makes arc $AD=104^\circ$, and the {{ref:thm-perp}} gives arc $BC=76^\circ$.)`
+      solution: String.raw`Let the diagonals meet at $P$ ({{ref:fig:r-perp}}). Triangle $ABP$ has a right angle at $P$, so $\angle BAC=90^\circ-52^\circ=38^\circ$. $\angle BDC$ and $\angle BAC$ stand on the same arc $BC$, so $\angle BDC=38^\circ$. (By arcs: $\angle ABD=52^\circ$ makes arc $AD=104^\circ$, and the {{ref:thm-perp}} gives arc $BC=76^\circ$.)
+
+{{fig:r-perp}}`
     },
     "r-converse": {
       kind: "practice",
@@ -456,24 +480,32 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
       kind: "practice",
       problem: String.raw`Convex quadrilateral $ABCD$ has $\angle ABC=\angle ADC=90^\circ$ and $\angle BAC=25^\circ$. Find $\angle BDC$ in degrees.`,
       answer: "25",
-      solution: String.raw`The right angles stand on $AC$, so $A$, $B$, $C$, $D$ lie on the circle with diameter $AC$. $\angle BDC$ and $\angle BAC$ stand on the same arc $BC$, from the same side, so $\angle BDC=25^\circ$.`
+      solution: String.raw`The right angles stand on $AC$, so $A$, $B$, $C$, $D$ lie on the circle with diameter $AC$ ({{ref:fig:r-right}}). $\angle BDC$ and $\angle BAC$ stand on the same arc $BC$, from the same side, so $\angle BDC=25^\circ$.
+
+{{fig:r-right}}`
     },
     "r-strategy": {
       kind: "practice",
       problem: String.raw`Triangle $ABC$ has $AB=AC$ and $\angle A=40^\circ$. $D$ is a point of its circumcircle on the arc $BC$ not containing $A$. Find $\angle BDC$ in degrees.`,
       answer: "140",
-      solution: String.raw`$ABDC$ is a cyclic quadrilateral with $A$ and $D$ opposite, so $\angle BDC=180^\circ-40^\circ=140^\circ$. (The isosceles data is not needed.)`
+      solution: String.raw`$ABDC$ is a cyclic quadrilateral with $A$ and $D$ opposite, so $\angle BDC=180^\circ-40^\circ=140^\circ$ ({{ref:fig:r-strategy}}). (The isosceles data is not needed.)
+
+{{fig:r-strategy}}`
     },
     "r-two-tangents": {
       kind: "practice",
       problem: String.raw`Tangents from $P$ touch a circle at $A$ and $B$, and $\angle APB=50^\circ$. $C$ is a point on the major arc $AB$. Find $\angle ACB$ in degrees.`,
       answer: "65",
-      solution: String.raw`Triangle $PAB$ is isosceles (equal tangents), so $\angle PAB=65^\circ$. By the {{ref:thm-tc}}, this is the inscribed angle on $AB$ from the other side: $\angle ACB=65^\circ$.`
+      solution: String.raw`Triangle $PAB$ is isosceles (equal tangents), so $\angle PAB=65^\circ$ ({{ref:fig:r-two-tangents}}). By the {{ref:thm-tc}}, this is the inscribed angle on $AB$ from the other side: $\angle ACB=65^\circ$.
+
+{{fig:r-two-tangents}}`
     },
     "r-parallel-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Two circles touch externally at $T$. A line through $T$ meets the first circle again at $A$ and the second again at $B$. Prove that the tangents at $A$ and $B$ are parallel.`,
-      solution: String.raw`Let $t$ be the common tangent at $T$, $a$ the tangent at $A$ and $b$ the tangent at $B$. In the first circle, the angle between $a$ and the chord $AT$ and the angle between $t$ and $TA$ are both half the arc $AT$ between them, by the {{ref:thm-tc}}; so they are equal (the two tangents at the ends of a chord make an isosceles triangle with it). Likewise, in the second circle, $b$ and $t$ make equal angles with the chord $TB$. The angles that $t$ makes with $TA$ and with $TB$, on the two sides of $T$, are vertical angles. So $a$ and $b$ make equal angles with line $AB$, at $A$ and $B$, on opposite sides of it: they are alternate angles, and $a\parallel b$.`
+      solution: String.raw`Let $t$ be the common tangent at $T$, $a$ the tangent at $A$ and $b$ the tangent at $B$ ({{ref:fig:r-parallel-proof}}). In the first circle, the angle between $a$ and the chord $AT$ and the angle between $t$ and $TA$ are both half the arc $AT$ between them, by the {{ref:thm-tc}}; so they are equal (the two tangents at the ends of a chord make an isosceles triangle with it). Likewise, in the second circle, $b$ and $t$ make equal angles with the chord $TB$. The angles that $t$ makes with $TA$ and with $TB$, on the two sides of $T$, are vertical angles. So $a$ and $b$ make equal angles with line $AB$, at $A$ and $B$, on opposite sides of it: they are alternate angles, and $a\parallel b$.
+
+{{fig:r-parallel-proof}}`
     },
     "r-ahsme56": {
       kind: "practice", slug: "1956-ahsme-49",
@@ -488,7 +520,9 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
     "r-mbmt25": {
       kind: "practice", slug: "2025-mbmt-upper-geometry-7",
       answer: "64", prompt: "Enter the perimeter.",
-      solution: String.raw`The bisector of $\angle A$ meets the circumcircle at the midpoint of arc $BC$, so $PB=PC$. In the isosceles triangle $PBC$, the perpendicular from $P$ meets $BC$ at its midpoint: $BY=15$. Then $PB=\sqrt{15^2+8^2}=17$, and the perimeter is $17+17+30=64$.`
+      solution: String.raw`The bisector of $\angle A$ meets the circumcircle at the midpoint of arc $BC$, so $PB=PC$ ({{ref:fig:r-mbmt25}}). In the isosceles triangle $PBC$, the perpendicular from $P$ meets $BC$ at its midpoint: $BY=15$. Then $PB=\sqrt{15^2+8^2}=17$, and the perimeter is $17+17+30=64$.
+
+{{fig:r-mbmt25}}`
     },
     "ch-hmmt14": {
       hints: [
@@ -510,13 +544,15 @@ Finally, $\angle ACD=\angle A'CD$ (reflection), and $\angle A'CD=\angle CDB$ (al
       ],
       kind: "practice", slug: "2019-smt-geometry-4",
       answer: "6", prompt: String.raw`Enter $QM^2$.`,
-      solution: String.raw`__The midpoint.__ Line $PQ$ meets $MN$ at its midpoint $X$ ({{ref:pp-midpoint}}). Write $XM=XN=t$ and $XQ=q$, so $XP=q+3$ and $t^2=q(q+3)$ (power of $X$).
+      solution: String.raw`__The midpoint.__ Line $PQ$ meets $MN$ at its midpoint $X$ ({{ref:pp-midpoint}}) ({{ref:fig:ch-smt19}}). Write $XM=XN=t$ and $XQ=q$, so $XP=q+3$ and $t^2=q(q+3)$ (power of $X$).
 
 __A similarity.__ $XN^2=XQ\cdot XP$ says $\dfrac{XN}{XQ}=\dfrac{XP}{XN}$, and triangles $XNQ$ and $XPN$ share the angle at $X$, so they are similar: $\dfrac{NQ}{PN}=\dfrac{XN}{XP}$. With $NQ=2$ and $PN=MN=2t$: $\dfrac{2}{2t}=\dfrac{t}{q+3}$, so $t^2=q+3$.
 
 __Solving.__ $q(q+3)=q+3$ gives $q=1$, $t=2$: $XM=XN=2$ and $XQ=1$.
 
-__The length.__ Put $X$ at the origin and $MN$ on the $x$-axis, $M=(-2,0)$, $N=(2,0)$, and $Q=(x,y)$. Then $x^2+y^2=1$ and $(x-2)^2+y^2=4$ give $x=\tfrac14$, and $QM^2=(x+2)^2+y^2=1+4x+4=6$.`
+__The length.__ Put $X$ at the origin and $MN$ on the $x$-axis, $M=(-2,0)$, $N=(2,0)$, and $Q=(x,y)$. Then $x^2+y^2=1$ and $(x-2)^2+y^2=4$ give $x=\tfrac14$, and $QM^2=(x+2)^2+y^2=1+4x+4=6$.
+
+{{fig:ch-smt19}}`
     },
     "ch-hmmt24": {
       hints: [
@@ -524,13 +560,15 @@ __The length.__ Put $X$ at the origin and $MN$ on the $x$-axis, $M=(-2,0)$, $N=(
       ],
       kind: "practice", slug: "2024-hmmt-november-general-7",
       answer: "40sqrt(3)/39", prompt: "Enter the radius.",
-      solution: String.raw`__Setup.__ Drop the perpendicular from $A$ to $BC$: with $\angle B=60^\circ$ its foot is $\tfrac52$ from $B$ and its length is $\tfrac{5\sqrt3}2$, so $AC^2=\left(\tfrac{11}2\right)^2+\tfrac{75}4=49$ and $AC=7$. Let $\omega$ touch $BC$ at $W$; equal tangents give $BZ=BW=t$, and the center lies on the bisector of $\angle B$, so the radius is $r=t\tan30^\circ=\tfrac{t}{\sqrt3}$.
+      solution: String.raw`__Setup.__ Drop the perpendicular from $A$ to $BC$: with $\angle B=60^\circ$ its foot is $\tfrac52$ from $B$ and its length is $\tfrac{5\sqrt3}2$, so $AC^2=\left(\tfrac{11}2\right)^2+\tfrac{75}4=49$ and $AC=7$ ({{ref:fig:ch-hmmt24}}). Let $\omega$ touch $BC$ at $W$; equal tangents give $BZ=BW=t$, and the center lies on the bisector of $\angle B$, so the radius is $r=t\tan30^\circ=\tfrac{t}{\sqrt3}$.
 
 __The parallel.__ $ZY\parallel BC$, so triangle $AZY$ is similar to triangle $ABC$: $AY=AC\cdot\dfrac{AZ}{AB}=\dfrac{7(5-t)}{5}$. Power of $A$: $AZ^2=AX\cdot AY$, so $AX=\dfrac{(5-t)^2}{AY}=\dfrac{5(5-t)}{7}$.
 
 __Power of $C$.__ $CW^2=CY\cdot CX$: $(8-t)^2=\left(7-\tfrac{7(5-t)}5\right)\left(7-\tfrac{5(5-t)}7\right)=\dfrac{7t}{5}\cdot\dfrac{24+5t}{7}$. So $5(8-t)^2=t(24+5t)$, which simplifies to $320-80t=24t$ and $t=\tfrac{40}{13}$.
 
-__The radius.__ $r=\dfrac{40}{13\sqrt3}=\dfrac{40\sqrt3}{39}$. Check: $AY=\tfrac{35}{13}$ and $AX=\tfrac{125}{91}$ lie between $0$ and $7$ in the order $C,Y,X,A$.`
+__The radius.__ $r=\dfrac{40}{13\sqrt3}=\dfrac{40\sqrt3}{39}$. Check: $AY=\tfrac{35}{13}$ and $AX=\tfrac{125}{91}$ lie between $0$ and $7$ in the order $C,Y,X,A$.
+
+{{fig:ch-hmmt24}}`
     },
     "ch-pumac25": {
       hints: [
@@ -538,11 +576,13 @@ __The radius.__ $r=\dfrac{40}{13\sqrt3}=\dfrac{40\sqrt3}{39}$. Check: $AY=\tfrac
       ],
       kind: "practice", slug: "2025-pumac-division-a-geometry-3",
       answer: "138", prompt: "Enter the sum.",
-      solution: String.raw`__The chord through $M$.__ Line $MN$ is the midline of the trapezoid, of length $\tfrac12(20+22)=21$, and by symmetry it meets the circle at $K$ (beyond $M$) and at $K'$ (beyond $N$) with $NK'=MK$. Let $MK=k$ and $AM=m$. $M$ is inside the circle, on chord $AD$ with $MA=MD=m$, so power of $M$ gives $k(k+21)=m^2$.
+      solution: String.raw`__The chord through $M$.__ Line $MN$ is the midline of the trapezoid, of length $\tfrac12(20+22)=21$, and by symmetry it meets the circle at $K$ (beyond $M$) and at $K'$ (beyond $N$) with $NK'=MK$ ({{ref:fig:ch-pumac25}}). Let $MK=k$ and $AM=m$. $M$ is inside the circle, on chord $AD$ with $MA=MD=m$, so power of $M$ gives $k(k+21)=m^2$.
 
 __Integers.__ Multiply by $4$: $(2k+21)^2-(2m)^2=441$, so $(2k+21-2m)(2k+21+2m)=441=3^2\cdot7^2$. The factor pairs $(u,v)$ with $u<v$ are $(1,441)$, $(3,147)$, $(7,63)$, $(9,49)$, giving $2k+21=\tfrac{u+v}2=221,75,35,29$ and $k=100,27,7,4$ (with $m=110,36,14,10$). Each gives a real trapezoid, since a leg $2m$ of at least $20$ exceeds the horizontal offset $1$.
 
-The sum asked for is $100+27+7+4=138$.`
+The sum asked for is $100+27+7+4=138$.
+
+{{fig:ch-pumac25}}`
     },
     "ch-tangents": {
       hints: [
@@ -550,7 +590,9 @@ The sum asked for is $100+27+7+4=138$.`
       ],
       kind: "practice", proof: true,
       problem: String.raw`Two circles meet at $P$ and $Q$. A line through $P$ meets the first circle again at $A$ and the second again at $B$, with $P$ between $A$ and $B$. The tangents at $A$ (to the first circle) and at $B$ (to the second) meet at $T$. Prove that $A$, $T$, $B$, $Q$ are concyclic.`,
-      solution: String.raw`By the {{ref:thm-tc}} in the first circle, the angle between the tangent $AT$ and the chord $AP$ equals the inscribed angle on $AP$ from $Q$: $\angle TAB=\angle TAP=\angle AQP$. In the second circle, $\angle TBA=\angle TBP=\angle BQP$. So in triangle $ATB$, $\angle ATB=180^\circ-\angle TAB-\angle TBA=180^\circ-(\angle AQP+\angle PQB)=180^\circ-\angle AQB$. $T$ and $Q$ lie on opposite sides of line $AB$, so in quadrilateral $ATBQ$ the opposite angles at $T$ and $Q$ add to $180^\circ$, and it is cyclic by the opposite-angle test.`
+      solution: String.raw`By the {{ref:thm-tc}} in the first circle, the angle between the tangent $AT$ and the chord $AP$ equals the inscribed angle on $AP$ from $Q$: $\angle TAB=\angle TAP=\angle AQP$ ({{ref:fig:ch-tangents}}). In the second circle, $\angle TBA=\angle TBP=\angle BQP$. So in triangle $ATB$, $\angle ATB=180^\circ-\angle TAB-\angle TBA=180^\circ-(\angle AQP+\angle PQB)=180^\circ-\angle AQB$. $T$ and $Q$ lie on opposite sides of line $AB$, so in quadrilateral $ATBQ$ the opposite angles at $T$ and $Q$ add to $180^\circ$, and it is cyclic by the opposite-angle test.
+
+{{fig:ch-tangents}}`
     }
   },
   review: { title: "Review Problems", items: ["r-tc", "r-strategy", "r-right", "r-perp", "r-vertex", "r-ahsme56", "r-two-tangents", "r-converse", "r-ahsme72", "r-tangent-num", "r-mbmt25", "r-parallel-proof"] },

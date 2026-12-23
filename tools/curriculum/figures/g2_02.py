@@ -486,6 +486,75 @@ f.point(O1, "O", at=0); f.point(O2, "O'", at=0)
 f.length(P, A, "4", -1); f.length(A, B, "5", -1); f.length(P, O1, "10", 1); f.length(P, O2, "7", -1)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0)
+Z = {"O": O, **cyc("ABC", (-145, -35, 80))}; assert near(angle_at(Z["C"], Z["A"], Z["B"]), 55)
+keep(draw("c-central", "A circle with center O, central angle AOB and inscribed angle ACB on the same arc", "The inscribed angle $ACB$ and the central angle $AOB$ stand on the same arc.", Z, given="AOB", key="ACB", circ=[("O", 1, "given")], ang2="O:AB=110°", ang="C:AB", at={"O": 90}))
+Z = {"O": O, **cyc("ABCQ", (-145, -35, 80, -75))}; assert near(angle_at(Z["Q"], Z["A"], Z["B"]), 125)
+keep(draw("c-other-arc", "A circle with inscribed angles ACB and AQB on opposite sides of the chord AB", "$C$ and $Q$ see the chord $AB$ from opposite sides.", Z, given="ACB", key="AQB", aux="AOB", circ=[("O", 1, "given")], ang="Q:AB", ang2="C:AB", at={"O": 90}))
+P = (6.0, 0.0); a, b = chord(P, 90, 10)
+keep(draw("c-shortest", "A circle of radius 10 with a point P at distance 6 from the center O, the diameter through P and the chord perpendicular to it", "The shortest chord through $P$ is perpendicular to $OP$, so $P$ is its midpoint.", {"O": O, "P": P, "A": a, "B": b, "E": (-10.0, 0.0), "F": (10.0, 0.0)},
+          given="EF", key="AB", aux="OA", circ=[("O", 10, "given")], right="P:OA", lens="OP=6; OA=10", at={"O": -90, "P": -35}, hide="EF"))
+r_ = 5.2; d_ = math.sqrt(r_ ** 2 - 8); P = (0.0, -d_)
+def by_len(P, L, r):                                                  # a chord through P with its nearer piece equal to L
+    return lambda ang: abs(dist(P, chord(P, ang, r)[0])) - L
+aa = bisect(by_len(P, 1, 5.2), -90, 0); C_, A_ = chord(P, aa, 5.2) if False else chord(P, aa, 5.2)
+bb = bisect(by_len(P, 2, 5.2), 180, 270); B_, D_ = chord(P, bb, 5.2)
+assert near(dist(P, A_) * dist(P, C_), 8) and near(dist(B_, D_), 6) and near(dist(P, A_), 8)
+keep(draw("p-hmmt07", "Chords AC and BD of a circle crossing at P", "The chords cross at $P$. The two pieces of $BD$ have sum $6$.", {"A": A_, "B": B_, "C": C_, "D": D_, "P": P}, key="AC", key2="BD", circ=[(O, 5.2, "given")], lens="AP=8; PC=1", at={"P": 90}))
+r_ = 6.0; d_ = math.sqrt(36 + 60); P = (-d_, 0.0)
+al = bisect(lambda t: dist(P, chord(P, t, 6)[0]) - 5, 0.01, math.degrees(math.asin(6 / d_)) - 1e-6); be = -bisect(lambda t: dist(P, chord(P, t, 6)[0]) - 4, 0.0001, 37.7)
+Z = {"P": P, **dict(zip("AB", chord(P, al, 6))), **dict(zip("CD", chord(P, be, 6)))}; assert near(dist(Z["P"], Z["A"]), 5) and near(dist(Z["C"], Z["D"]), 11)
+keep(draw("c-secants", "Two secants from an outside point P, meeting the circle at A and B and at C and D", "Two secants from $P$.", Z, key="PB", key2="PD", circ=[(O, 6, "given")], lens="PA=5; AB=7; PC=4", at={"P": 180}))
+Z = {"P": (-6.5 + 4, 0.0), **dict(zip("AB", ((-6.5, 0.0), (6.5, 0.0)))), "O": O}; Z["C"], Z["D"] = chord(Z["P"], 90, 6.5)
+assert near(dist(Z["C"], Z["D"]), 12)
+keep(draw("r5", "A circle with diameter AB and a chord CD perpendicular to it at P", "$P$ is the midpoint of $CD$, so $OP\\perp CD$ and $AB$ passes through the center.", Z, given="AB", key="CD", circ=[("O", 6.5, "given")], right="P:BC", ticks="PC PD", lens="AP=4; PB=9", at={"O": -90, "P": 135, "C": 90, "D": -90}))
+Z = cyc("ABCD", (170, 250, 330, 10)); Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(angle_at(Z["P"], Z["A"], Z["B"]), 60)
+keep(draw("pp-arcs", "Chords AC and BD of a circle crossing at P, with chord BC drawn", "Arc $AB$ measures $80^\\circ$ and arc $CD$ measures $40^\\circ$. $\\angle APB$ is an exterior angle of triangle $PBC$.", Z, given="AC BD", aux="BC", circ=[(O, 1, "given")], ang="P:AB", ang2="B:CD C:AB", at={"P": 90}))
+P = (9.0, 0.0); Z = {"O": O, "P": P, "E": (-15.0, 0.0), "F": (15.0, 0.0), **dict(zip("AB", chord(P, 90, 15))), **dict(zip("CD", chord(P, 52, 15))), **dict(zip("GH", chord(P, -52, 15)))}
+assert near(dist(Z["C"], Z["D"]), dist(Z["G"], Z["H"]))
+keep(draw("p-ahsme91", "A circle of radius 15 with a point P at distance 9 from the center, and several chords through P", "The diameter through $P$ is the longest chord and the perpendicular chord the shortest. Every length between them occurs twice, once on each side.", Z, given="CD GH", key="AB", key2="EF", circ=[("O", 15, "given")], hide="ABCDEFGH", at={"O": -90, "P": -20}))
+h_ = math.sqrt(15); y_ = math.sqrt(21); Z = {"O": O, "A": (-1.0, h_), "B": (1.0, h_), "C": (-y_, h_), "D": (y_, h_), "M": (0.0, h_)}
+keep(draw("p-hmmt14c", "Two concentric circles; the chord AB of the small circle extended to the chord CD of the large one", "The line $AB$ is a chord of both circles, and the perpendicular from $O$ meets it at the midpoint of both chords.", Z, given="CD", key="AB", aux="OM OA OD", circ=[("O", 4, "given"), ("O", 6, "given")], right="M:OD", lens="OA=4; OD=6", at={"O": -90, "A": 120, "B": 60, "M": 90}, hide="M"))
+H = dict(zip("ABCDEF", ngon(6, 1, 120))); H["M"] = mid(H["B"], H["C"]); H["N"] = mid(H["A"], H["B"]); a_ = math.sqrt(3) / 2
+u = unit(sub(H["M"], H["A"])); t_ = min(line_circle(H["A"], u, O, a_)); H["P"] = pt(H["A"], u, t_); assert near(t_, math.sqrt(7) / 14)
+keep(draw("p-smt24", "A regular hexagon with its inscribed circle; segment AM meets the circle at P and M, and N is the midpoint of AB", "The circle touches $AB$ at its midpoint $N$ and $BC$ at its midpoint $M$.", H, given="ABCDEFA", key="AM", key2="AN", circ=[(O, a_, "given")], at={"P": 20, "N": 170}))
+Z = {"O": O, "A": (5 / 3, 0.0)}; Z["T"] = tangents(Z["A"], O, 1)[0]; Z["N"] = (1.0, 0.0)
+if Z["T"][1] < 0: Z["T"] = tangents(Z["A"], O, 1)[1]
+assert near(dist(Z["A"], Z["T"]), 4 / 3)
+keep(draw("p-ahsme59", "A circle with center O, a tangent AT from an outside point A, and the segment OA meeting the circle at N", "The nearest point of the circle to $A$ is $N$, on $OA$.", Z, given="OT AT", aux="ON", key="AN", circ=[("O", 1, "given")], right="T:OA", lens="OT=r; AT=l", at={"O": -100, "N": -60, "T": 70}))
+Z = {"O": O, "A": (-18.0, 0.0), "B": (18.0, 0.0), "C": (18.0, 18 * math.sqrt(5))}; Z["D"] = second(Z["C"], Z["A"], O); assert near(dist(Z["A"], Z["D"]), 24)
+keep(draw("p-smt12", "A circle with diameter AB, the tangent BC at B, and AC meeting the circle again at D", "Both $\\angle ABC$ and $\\angle ADB$ are right angles.", Z, given="AB AC", key="BC", aux="BD", circ=[("O", 18, "given")], right="B:AC D:AB", lens="AD=24", at={"O": -90, "D": 110}))
+Z = {"C": (0.0, 0.0), "B": (-9.0, 0.0), "A": (0.0, 4.0), "D": (16 / 9, 0.0)}; Z["O"] = mid(Z["A"], Z["B"]); assert near(dot(sub(Z["A"], Z["O"]), sub(Z["D"], Z["A"])), 0)
+keep(draw("p-bmmt25", "A circle through A, B and C with a right angle at C; BC extended meets the tangent at A in D", "$AC$ is perpendicular to $BD$, and $AD$ is a tangent.", Z, given="AB BD AC", key="AD", circ=[("O", dist(Z["O"], Z["A"]), "given")], right="C:AD", lens="BC=9; AC!=4", hide="O", at={"C": -110}))
+r_ = 33.5; h_ = math.sqrt(r_ ** 2 - 100); Z = {"O": (0.0, 0.0), "A": (-10.0, -h_), "B": (10.0, -h_), "C": (26.0, -h_)}
+T1, T2 = tangents(Z["C"], O, r_); Z["D"] = max(T1, T2, key=lambda q: q[1]); assert near(dist(Z["C"], Z["D"]), 24)
+u_ = 78; near_, far_ = chord(Z["C"], 108, r_); Z["X"], Z["Y"] = near_, far_
+keep(draw("p-mbmt16", "A circle with the secant CBA, another secant from C, and the tangent CD", "As the ray from $C$ turns outward, its nearest point moves away from $C$, up to the point of tangency $D$.", Z, given="AC", aux="CY", key="CD", circ=[("O", r_, "given")], lens="AB=20; BC=16", hide="XYO", at={"C": -40}))
+Z = {"A": (-4.0, -3.0), "C": (4.0, -3.0), "B": (-3.0, -3.0), "O": O, "M": (0.0, -3.0)}; Z["E"], Z["F"] = mul(deg(45), 5), mul(deg(225), 5)
+assert near(angle_at(Z["B"], Z["C"], Z["O"]), 45)
+keep(draw("p-chmmc14", "A circle with a chord AC meeting a diameter at B at a 45 degree angle, and the perpendicular OM to the chord", "$M$ is the midpoint of $AC$, and triangle $OMB$ is an isosceles right triangle.", Z, given="EF", key="AC", aux="OM OA", circ=[("O", 5, "given")], right="M:OC", ang2="B:CO=45°", lens="OA=r", width=400, hide="EF", at={"O": 90, "B": -80, "M": -90}))
+Z = {"P": (-13.0, 0.0), "O": O}; al = bisect(lambda t: dist(Z["P"], chord(Z["P"], t, 5)[0]) - 9, 0.01, 22.6); Z["Q"], Z["R"] = chord(Z["P"], al, 5); assert near(dist(Z["Q"], Z["R"]), 7)
+keep(draw("rv-ahsme54", "A secant from P meeting a circle at Q and R, and the segment from P to the center O", "The secant $PQR$ and the distance $OP$.", Z, key="PR", aux="PO OQ", circ=[("O", 5, "given")], lens="PQ=9; QR=7; PO=13; OQ=r", at={"P": 180, "O": -30}))
+Z = {"A": (0.0, 8.0), "B": (0.0, 0.0), "C": (8.0, 0.0), "D": (8.0, 8.0), "T": (4.0, 0.0), "O": (4.0, 5.0), "M": (4.0, 8.0)}; assert near(dist(Z["O"], Z["A"]), 5)
+keep(draw("rv-ahsme62", "Square ABCD with a circle through A and D touching BC at T; the center O lies on the line from T to the midpoint M of AD", "$OT=OA=r$ and $OM=8-r$.", Z, given="ABCDA", key="OT OA", aux="OM", circ=[("O", 5, "given")], right="M:AO", lens="OT=r; OA=r", at={"O": 0, "M": 70, "T": -90}))
+Z = {"O": O, "A": (-12.0, 9.0), "B": (12.0, 9.0), "C": (40.0, 9.0)}; assert near(dist(O, Z["C"]), 41)
+keep(draw("rv-hmmt02", "A circle with center O, the chord AB, and C on ray AB outside the circle", "Line $AB$ is a secant through $C$.", Z, given="AC OA", key="OC", circ=[("O", 15, "given")], lens="AB!=24; BC=28; OA=15", at={"O": -90, "C": 0}))
+Z = {"P": (0.0, 0.0), "D": (4.0, 0.0), "F": mul(deg(60), 2), "E": mul(deg(60), 8)}; c_ = circum(Z["D"], Z["F"], Z["E"]); assert near(c_[0], 4) and near(dist(c_, Z["D"]), 2 * math.sqrt(3)); Z["N"] = (2.0, 0.0)
+keep(draw("rv-hmmt11", "A tangent PD and a secant PFE at 60 degrees; DE is a diameter and DF is perpendicular to PE", "Here $\\angle P=60^\\circ$. Triangle $PFN$ is equilateral, so $DF\\perp PE$ and $DE$ is a diameter.", Z, given="PE PD", key="DE", aux="DF FN", circ=[(c_, dist(c_, Z["D"]), "given")], right="F:DE D:PE", ang2="P:DF", lens="PF=2", at={"D": -60, "N": -90, "P": 200}))
+C0 = (0.0, 0.0); cd = 225.0; ac = 15.0
+ac = bisect(lambda t: t * (240 - t) - 900, 0.1, 100); Z = {"A": (-120.0, 0.0), "D": (120.0, 0.0), "C": (-120 + ac, 0.0), "O": O}; Z["B"] = (Z["C"][0], 30.0); assert near(dist(O, Z["B"]), 120)
+Zs = {"A": (-1.0, 0.0), "D": (1.0, 0.0), "O": O, "B": deg(130)}; Zs["C"] = (Zs["B"][0], 0.0)
+keep(draw("rv-pumac18", "A circle with diameter AD, a point B on it and the perpendicular BC to AD", "Not to scale. $BC$ is the altitude of the right triangle $ABD$.", Zs, given="AD AB", key="BC", aux="BD", circ=[("O", 1, "given")], right="C:BD B:AD", lens="BC+=30", at={"O": -90, "C": -90}))
+a_, b_ = 4.0, 9.0; d_ = 6.0; Z = {"A": (0.0, 0.0), "B": (d_, 0.0), "D": (0.0, a_), "C": (d_, b_)}; Z["X"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(dist(Z["X"], (3, 0)), 3) and near(d_ * d_, a_ * b_)
+keep(draw("rv-ahsme67", "A circle with diameter AB, tangents AD and BC, and AC and BD crossing at a point X of the circle", "$AC$ and $BD$ meet at $X$ on the circle, where $\\angle AXB$ is a right angle.", Z, given="AB AC BD", key="AD", key2="BC", circ=[((3.0, 0.0), 3, "given")], right="X:AB A:DB B:CA", lens="AD=a; BC=b"))
+r_ = 32 / 49; e_ = math.sqrt(2 * r_ - 1); Z = {"A": (0.0, 0.0), "B": (1.0, 0.0), "C": (1.0, 1.0), "D": (0.0, 1.0), "E": (e_, 0.0), "O": (e_, r_)}; assert near(dist(Z["O"], Z["D"]), r_) and near(dist(Z["D"], Z["E"]), 8 / 7)
+keep(draw("rv-hmmt21", "A unit square ABCD with a circle through D touching AB at E, and its center O", "The circle has center $O$ and touches $AB$ at $E$.", Z, given="ABCDA", key="DE", aux="OD OE", circ=[("O", r_, "given")], right="E:OB", lens="OD=r; OE=r", at={"O": 0, "E": -90, "A": 225, "B": -45}))
+Z = {"P": (-10.0, 0.0), "O": O}; Z["A"], Z["B"] = chord(Z["P"], bisect(lambda t: dist(Z["P"], chord(Z["P"], t, 6)[1]) - 2 * dist(Z["P"], chord(Z["P"], t, 6)[0]), 1, 36.8), 6); Z["M"] = mid(Z["A"], Z["B"])
+assert near(dist(Z["P"], Z["A"]), 4 * math.sqrt(2))
+keep(draw("r6", "A secant from P meeting a circle at A and B with PA equal to AB, and the perpendicular OM", "$A$ is the midpoint of $PB$. $M$ is the midpoint of the chord.", Z, key="PB", aux="PO OM", circ=[("O", 6, "given")], right="M:OA", lens="PO=10; PA=x; AB=x", at={"P": 180, "O": -30, "M": 110}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_02.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"geometry-2/G2.2\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")
