@@ -1,5 +1,7 @@
 # Changelog
 
+**Combinatorics & Probability I · handed off (Claude, 2026-12-23; owner's request).** The owner moved the rest of C1 to the Claude Code chat that writes Number Theory I. C1.1 stays merged. The half-written C1.2 (opening, all section bodies, close, C1.2.1 items, a 12-figure script) and the full list of chosen problems with checked keys are in [the draft folder](curriculum/batches/B31-drafts/C1.2/README.md), which the app doesn't load. No key changed.
+
 **Number Theory I · N1.4 (Claude, 2026-12-23).** *Divisors, Factorials and Prime Exponents* is written and checked in preview ([packet](curriculum/packets/N1.4.md)): Lockers open the chapter: tables of exponents count, add and multiply the divisors; factorials, smallest numbers with a given divisor count, and ordered products with dots and bars.. 6 sections; 15 Examples, 7 Checkpoints, 144 Practice, 14 Review, 8 Challenge Problems; 2 proof problems; hints on 19; 4 figures; 172 archive problems. No key changed.
 
 **Number Theory I · N1.3 (Claude, 2026-12-23).** *Greatest Common Divisors and Least Common Multiples* is written and checked in preview ([packet](curriculum/packets/N1.3.md)): exponents and gx, gy, the Euclidean algorithm with numbers and letters, Bézout's identity, Euclid's lemma and the uniqueness of prime factorization, coprime numbers and lowest terms, and which totals a linear combination can reach. 5 sections; 13 Examples, 6 Checkpoints, 100 Practice, 14 Review, 8 Challenge Problems; 4 proof problems; hints on 20; 5 figures; 120 archive problems. No key changed.

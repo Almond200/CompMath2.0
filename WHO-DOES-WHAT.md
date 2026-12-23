@@ -19,7 +19,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 |---|---|---|---|---|
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 | Claude | Number Theory I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B30-number-theory-i.md)) | `claude/clever-goodall-4l3odz` | 2026-12-23 | In progress; each chapter is merged as it is finished ([tracker](curriculum/TRACKER.md)). |
-| Claude | Combinatorics & Probability I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B31-combinatorics-i.md)) | `claude/combinatorics-i` | 2026-12-23 | In progress; each chapter is merged as it is finished ([tracker](curriculum/TRACKER.md)). |
+| Claude | Combinatorics & Probability I: every chapter, front and back matter, the Review and the read-through ([plan](curriculum/batches/B31-combinatorics-i.md)) | `claude/combinatorics-i` | 2026-12-23 | Handed off on 2026-12-23 to the owner's Claude Code chat that writes Number Theory I. C1.1 is merged; C1.2 is half written in [the draft folder](curriculum/batches/B31-drafts/C1.2/README.md), which says what is left. |
 
 
 ## Finished
