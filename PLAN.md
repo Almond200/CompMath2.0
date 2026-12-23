@@ -13,7 +13,7 @@
 
 **Combinatorics & Probability I is being written (Claude, started 2026-12-23).** Written and merged in preview: C1.1 ([batch plan](curriculum/batches/B31-combinatorics-i.md)). On 2026-12-23 the owner handed the rest of C1 from the separate Claude Duet task to the Claude Code chat that writes Number Theory I. C1.2 is half written: the opening, every section body, the close, the C1.2.1 items and a finished figure script are in [the draft folder](curriculum/batches/B31-drafts/C1.2/README.md), with every problem chosen and its key checked. *Next:* finish C1.2 from that folder, then C1.3 to C1.10, the front and back matter, the Review and the read-through, then stop.
 
-**Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 to N1.4 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.5, then the rest of the book in order, then stop. No book is released from the preview.
+**Number Theory I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: N1.1 to N1.5 ([batch plan](curriculum/batches/B30-number-theory-i.md)). *Next:* N1.6, then the rest of the book in order, then stop. No book is released from the preview.
 
 **Algebra I is complete in preview (Claude, 2026-12-23).** A1.1 to A1.10, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B29-algebra-i.md)), and the whole book was read through ([findings](curriculum/reviews/A1-review.md)). Volumes II and III wait for the owner's review.
 
@@ -253,7 +253,7 @@ The model (the owner's blueprint, "Learn + Practice for Competition Math Referen
 **The current work (updated 2026-12-22): the new twelve-book curriculum** (`curriculum/README.md`; "Current state" above). The live books' track below is finished or paused: the live-book revision stopped on 2026-11-27 and the problem diagnostics on 2026-12-06. Where the order stands:
 1. Volume II (Geometry II, Algebra II, Combinatorics & Probability II, Number Theory II): done, approved by the owner (2026-12-05 and 2026-12-17).
 2. Volume III (Geometry III, Algebra III, Number Theory III, Combinatorics & Probability III): done in preview (2026-12-22), waiting for the owner's review.
-3. Volume I, in the order G1, A1, N1, C1, then stop (owner, 2026-12-20): G1 and A1 are complete in preview; N1 and C1 are being written, each as its own task (owner, 2026-12-23).
+3. Volume I, in the order G1, A1, N1, C1, then stop (owner, 2026-12-20): G1 and A1 are complete in preview; N1 and then C1 are being written by the Claude Code chat on `claude/clever-goodall-4l3odz` (owner, 2026-12-23).
 
 **Later (owner, 2026-12-17; not now):** each book's Prerequisites section (the front matter in `js/data/curriculum/<book>/matter.js` and the volume's `curriculum/books/<book>/README.md`) should also give the estimated rating (Elo) a student should have to attempt the book, on the same scale as the problems' difficulty ratings ([DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md)).
 

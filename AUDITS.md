@@ -4916,3 +4916,17 @@ Found by recomputing the keys while choosing problems for A1.9. Both keys were r
 | 2004 Columbus #8 | The choices are $1$, $4$, $-1$, $\frac37$, $\frac67$. The posted paper has an empty (A) and prints each value one label too late | The official solution gets $\frac37$ and marks (D). A grading note explains it |
 
 Ratings and cards are unchanged. Neither problem gets a Mark your mistake follow-up.
+
+## One official count and three statements corrected for N1.5 (2026-12-23)
+
+Found by recomputing the keys while choosing problems for N1.5, and compared with the official PDFs.
+
+| Problem | Correction | Evidence |
+|---|---|---|
+| 2026 MBMT Lower Number Theory #8 and Upper Number Theory #6 | Key $99\to100$, with a grading note | $n-S(n)$ takes one value for each block of ten. The blocks from 10–19 to 1000–1009 give 100 different positive values, from 9 to 999. The official solution lists these values and counts 99 |
+| 2025 HMMT February Algebra and Number Theory #2 | The changed expression is $a\sqrt{bcd}$, not $a\sqrt{bc}$ | The official paper prints $a\sqrt{bcd}$. With $a\sqrt{bc}$ no four-digit number works; with $a\sqrt{bcd}$ only 3375 does. The key was right |
+| 2013 HMMT November Theme #6 and #7 | The first statement read "1201201-4" where the paper has $1201201_{-4}$. The paper's introduction to base $-4$ (digits 0 to 3, powers of $-4$) is now in both statements | The official paper; both keys were right |
+
+The derivation: $n-S(n)=10m-S(m)$ for the tens part $m$. It rises strictly from 9 at $m=1$ through 972 at $m=99$ to 999 at $m=100$, and it is 1008 at $m=101$. A direct search agrees.
+
+Ratings and cards are unchanged. No Mark your mistake follow-up is added, so the review register has no entry for them.
