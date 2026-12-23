@@ -22,13 +22,13 @@ Section A2.4.1 defines the logarithmic function, proves its monotonicity and use
   },
   sections: {
     "A2.4.1": {
-      body: String.raw`:::definition def-logfn | Logarithmic function | logarithmic function
+      body: String.raw`:::definition def-logfn | Logarithmic function | ; logarithmic function
 For a base $b>0$ with $b\ne1$, the __logarithmic function__ with base $b$ is $f(x)=\log_bx$. Its domain is $(0,\infty)$ and its range is all of $\mathbb R$.
 :::
 
 The domain is the set of positive numbers because only positive numbers have logarithms (Section A2.3.1). The range is all of $\mathbb R$ because every real $y$ is a value: $y=\log_b\left(b^y\right)$.
 
-:::theorem thm-mono | Monotonicity of logarithmic functions | monotonicity of logarithms
+:::theorem thm-mono | Monotonicity of logarithmic functions | the monotonicity of logarithms
 Let $b>0$, $b\ne1$, and let $M>0$, $N>0$.
 1. If $b>1$, then $\log_bM<\log_bN$ exactly when $M<N$. If $0<b<1$, then $\log_bM<\log_bN$ exactly when $M>N$.
 2. For every real $c$: if $b>1$, then $\log_bM>c$ exactly when $M>b^c$; if $0<b<1$, then $\log_bM>c$ exactly when $M<b^c$.
@@ -134,7 +134,7 @@ Many arguments need a rough bound rather than a value. For $b\ge1$, $\log_{10}b<
     "A2.4.3": {
       body: String.raw`An inequality between logarithms in one base is an inequality between their arguments, kept or reversed by the base.
 
-:::corollary cor-ineq | Logarithmic inequalities | logarithmic inequalities
+:::corollary cor-ineq | Logarithmic inequalities | ; logarithmic inequalities
 Let $b>0$, $b\ne1$. If $b>1$, then $\log_bf<\log_bg$ exactly when $0<f<g$. If $0<b<1$, then $\log_bf<\log_bg$ exactly when $f>g>0$.
 :::
 
@@ -190,7 +190,7 @@ An equation such as $x^{\log x}=c$ has the unknown in two places. Taking the log
 
 {{item:c-four}}
 
-:::theorem thm-digits | Number of digits | digit count formula
+:::theorem thm-digits | Number of digits | the digit count formula
 Let $b\ge2$ be an integer. A positive integer $n$ has exactly $d$ digits in base $b$ exactly when
 $$b^{d-1}\le n<b^d,\quad\text{that is,}\quad d-1\le\log_bn<d.$$
 So $n$ has $\lfloor\log_bn\rfloor+1$ digits in base $b$.

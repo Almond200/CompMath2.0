@@ -38,13 +38,13 @@ Move the origin by a vector $\mathbf t$. Each $P_i$ becomes $P_i-\mathbf t$, and
 $$\sum\lambda_iP_i-\Bigl(\sum\lambda_i\Bigr)\mathbf t.$$
 If $\sum\lambda_i=1$ this is the same point seen from the new origin. If $\sum\lambda_i=0$ it is the same arrow. For any other total the answer changes with the origin.
 
-:::definition affine | Affine combinations | affine combination
+:::definition affine | Affine combinations | ; affine combination
 A combination $\sum\lambda_iP_i$ of points is an __affine combination__ if $\sum\lambda_i=1$; it names a point. It is a __displacement__ if $\sum\lambda_i=0$; it names a vector. Either kind is independent of the origin.
 :::
 
 {{fig:combo}}
 
-In {{ref:fig:combo}} the point $P=\tfrac12A+\tfrac13B+\tfrac16C$ has weights adding to $1$, and the arrow $M-A=-\tfrac12A+\tfrac12B$ has weights adding to $0$. The weights of $P$ are its area coordinates from G3.2.1.
+In {{ref:fig:combo}} the point $P=\tfrac12A+\tfrac13B+\tfrac16C$ has weights adding to $1$, and the arrow $M-A=-\tfrac12A+\tfrac12B$ has weights adding to $0$. The weights of $P$ are its area coordinates from Section G3.2.1.
 
 {{item:c-sum}}
 
@@ -52,7 +52,7 @@ In {{ref:fig:combo}} the point $P=\tfrac12A+\tfrac13B+\tfrac16C$ has weights add
 
 A displacement has a length. The useful fact is that this length can be computed from the distances between the points, with no origin and no coordinates.
 
-:::theorem zero-sum | Length of a zero-sum combination | zero-sum identity
+:::theorem zero-sum | Length of a zero-sum combination | the zero-sum identity
 If $\lambda_1+\dots+\lambda_n=0$, then
 $$\Bigl|\sum_i\lambda_iP_i\Bigr|^2=-\sum_{i<j}\lambda_i\lambda_j\,P_iP_j^2.$$
 In particular, if $P=\sum\alpha_iA_i$ with $\sum\alpha_i=1$, then for every point $Q$
@@ -65,7 +65,7 @@ which is $|\sum\lambda_iP_i|^2$. For the second form apply the first to $P-Q=\su
 
 With three points the second form reads
 $$\begin{aligned}QP^2&=\alpha QA^2+\beta QB^2+\gamma QC^2\\&\quad-(\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2).\end{aligned}$$
-Taking $Q=O$, the circumcenter, gives the circumcenter distance formula $R^2-OP^2=\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2$ of G3.2.2. Taking $Q=A$ gives the length of a cevian, and with two points instead of three it is Stewart's theorem.
+Taking $Q=O$, the circumcenter, gives the circumcenter distance formula $R^2-OP^2=\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2$ of Section G3.2.2. Taking $Q=A$ gives the length of a cevian, and with two points instead of three it is Stewart's theorem.
 
 For the opening, $G=\tfrac13(A+B+C)$ and $Q=A$:
 $$\begin{aligned}AG^2&=\tfrac13(c^2+b^2)-\tfrac19(a^2+b^2+c^2)\\&=\tfrac13(169+225)-\tfrac19\cdot590=\tfrac{592}9.\end{aligned}$$
@@ -97,7 +97,7 @@ For a closed polygon the edge vectors add to zero (G3.5.6). A diagonal is then a
 
 ### Homogeneous triples
 
-:::definition bary | Barycentric coordinates | barycentric coordinates
+:::definition bary | Barycentric coordinates | ; barycentric coordinates
 A __barycentric triple__ $(x:y:z)$ is a triple of real numbers, not all zero, up to a common nonzero factor. If $x+y+z\ne0$ it names the point with area coordinates
 $$\Bigl(\frac x{x+y+z},\frac y{x+y+z},\frac z{x+y+z}\Bigr).$$
 If $x+y+z=0$ it names no point. It names the direction of the displacement $xA+yB+zC$.
@@ -111,7 +111,7 @@ So $(0:1:2)$ is the point $\tfrac13B+\tfrac23C$, and $(1:1:1)$ is the centroid. 
 
 ### Area as a determinant
 
-:::theorem area-det | Area from three rows of weights | area determinant
+:::theorem area-det | Area from three rows of weights | ; area determinant
 If $P_i$ has area coordinates $(x_i,y_i,z_i)$ for $i=1,2,3$, then
 $$\frac{[P_1P_2P_3]}{[ABC]}=\det\begin{pmatrix}x_1&y_1&z_1\\x_2&y_2&z_2\\x_3&y_3&z_3\end{pmatrix},$$
 with signed areas. For unnormalized triples, divide the determinant by the product of the three row sums.
@@ -131,7 +131,7 @@ The same computation can be done by subtracting the first row from the other two
 
 Three points are collinear exactly when the area they span is zero. A common factor in a row does not change whether the determinant vanishes, so homogeneous triples may be used directly.
 
-:::theorem line | The line through two points | line equation
+:::theorem line | The line through two points | ; line equation
 The line through the points $P=(p_1:p_2:p_3)$ and $Q=(q_1:q_2:q_3)$ consists of the points $(x:y:z)$ with
 $$\det\begin{pmatrix}x&y&z\\p_1&p_2&p_3\\q_1&q_2&q_3\end{pmatrix}=0,$$
 a linear equation $ux+vy+wz=0$. Every line has such an equation, and two lines meet at the triple solving both equations.
@@ -155,7 +155,7 @@ The displacement between two points with area coordinates is a triple with sum z
 
 Three points in general position form a frame. A fourth point is an affine combination of them, and that is a relation among four points.
 
-:::theorem four | Four points in a plane | four-point relation
+:::theorem four | Four points in a plane | ; four-point relation
 Any four points $P_1,\dots,P_4$ of the plane satisfy a relation
 $$\begin{gathered}\lambda_1P_1+\lambda_2P_2+\lambda_3P_3+\lambda_4P_4=0,\\\sum\lambda_i=0,\end{gathered}$$
 with the $\lambda_i$ not all zero. If $\lambda_1+\lambda_2\ne0$, the lines $P_1P_2$ and $P_3P_4$ meet at $\dfrac{\lambda_1P_1+\lambda_2P_2}{\lambda_1+\lambda_2}$. If $\lambda_1+\lambda_2=0$, they are parallel.
@@ -198,7 +198,7 @@ A displacement $\mathbf u=u_1A+u_2B+u_3C$ with $u_1+u_2+u_3=0$ has, by {{ref:zer
 $$|\mathbf u|^2=-(a^2u_2u_3+b^2u_3u_1+c^2u_1u_2).$$
 The dot product of two vectors is recovered from lengths by $\mathbf u\cdot\mathbf v=\tfrac12\bigl(|\mathbf u+\mathbf v|^2-|\mathbf u|^2-|\mathbf v|^2\bigr)$. This is called __polarization__.
 
-:::theorem dot | Dot product in weights | dot product in barycentrics
+:::theorem dot | Dot product in weights | ; dot product in barycentrics
 For displacements $\mathbf u=(u_1,u_2,u_3)$ and $\mathbf v=(v_1,v_2,v_3)$, each with sum zero,
 $$\begin{aligned}-2\,\mathbf u\cdot\mathbf v={}&a^2(u_2v_3+u_3v_2)\\&+b^2(u_3v_1+u_1v_3)\\&+c^2(u_1v_2+u_2v_1).\end{aligned}$$
 In particular $\mathbf u\perp\mathbf v$ exactly when the right side is $0$.
@@ -210,9 +210,9 @@ __Proof.__ Apply the length formula to $\mathbf u+\mathbf v$, $\mathbf u$ and $\
 
 ### The circumcircle
 
-By the circumcenter distance formula of G3.2.2, a point with area coordinates $(\alpha,\beta,\gamma)$ satisfies $R^2-OP^2=\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2$. With a homogeneous triple, replace $\alpha$ by $x/(x+y+z)$ and so on.
+By the circumcenter distance formula (G3.2.2), a point with area coordinates $(\alpha,\beta,\gamma)$ satisfies $R^2-OP^2=\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2$. With a homogeneous triple, replace $\alpha$ by $x/(x+y+z)$ and so on.
 
-:::theorem circum | The circumcircle in weights | circumcircle equation
+:::theorem circum | The circumcircle in weights | ; circumcircle equation
 For a point $P=(x:y:z)$ with $x+y+z\ne0$,
 $$R^2-OP^2=\frac{a^2yz+b^2zx+c^2xy}{(x+y+z)^2}.$$
 So $P$ is on the circumcircle exactly when $a^2yz+b^2zx+c^2xy=0$, inside it when the expression is positive, and outside when it is negative.
@@ -254,7 +254,7 @@ $$D=(0:y:z),\quad E=(x:0:z),\quad F=(x:y:0).$$
 
 Reflect $D$ in the midpoint of $BC$. That swaps the two weights, so the image is $D'=(0:z:y)$. Likewise $E'=(z:0:x)$ and $F'=(y:x:0)$.
 
-:::theorem isotomic | Isotomic conjugate | isotomic conjugate
+:::theorem isotomic | Isotomic conjugate | ; isotomic conjugate
 The lines $AD'$, $BE'$, $CF'$ meet at the point
 $$P^{t}=\Bigl(\frac1x:\frac1y:\frac1z\Bigr),$$
 provided $\frac1x+\frac1y+\frac1z\ne0$. This point is the __isotomic conjugate__ of $P$. Applying the map twice returns $P$.
@@ -270,11 +270,11 @@ The case $P=(2:3:4)$ is drawn in {{ref:fig:isotomic}}.
 
 ### Reflecting the cevians
 
-Now reflect the line $AP$ in the bisector of angle $A$, and likewise at $B$ and $C$. By the product of isogonal ratios in G3.2.7, if $AD$ cuts $BC$ with $BD/DC=z/y$, its reflection cuts $BC$ at $D^{\ast}$ with
+Now reflect the line $AP$ in the bisector of angle $A$, and likewise at $B$ and $C$. By the product of isogonal ratios in Section G3.2.7, if $AD$ cuts $BC$ with $BD/DC=z/y$, its reflection cuts $BC$ at $D^{\ast}$ with
 $$\frac{BD^{\ast}}{D^{\ast}C}=\frac{c^2}{b^2}\cdot\frac yz=\frac{c^2/z}{b^2/y}.$$
-That theorem was proved for cevians meeting segment $BC$. With the directed ratio lemma of G3.5.3 the same product holds for signed ratios, so it applies to every $P$ off the side lines.
+That theorem was proved for cevians meeting segment $BC$. With the directed ratio lemma (G3.5.3) the same product holds for signed ratios, so it applies to every $P$ off the side lines.
 
-:::theorem isogonal | Isogonal conjugate | isogonal conjugate
+:::theorem isogonal | Isogonal conjugate | ; isogonal conjugate
 The reflections of $AP$, $BP$, $CP$ in the bisectors at $A$, $B$, $C$ meet at
 $$P^{\ast}=\Bigl(\frac{a^2}x:\frac{b^2}y:\frac{c^2}z\Bigr),$$
 provided $\frac{a^2}x+\frac{b^2}y+\frac{c^2}z\ne0$. This point is the __isogonal conjugate__ of $P$. Applying the map twice returns $P$.
@@ -347,7 +347,7 @@ The metric information in such a problem has a different job. It may decide whet
 
 ### What a stretch keeps
 
-The opposite question is also useful. Before moving a problem to a nicer triangle, check every quantity in the question. Ratios along one line survive; ratios along two different directions do not. An area ratio survives; a single area is multiplied by the determinant of the map. Angles, perpendicularity and distances survive only in special cases. This is the same check that G3.6.1 made before stretching an ellipse into a circle.
+The opposite question is also useful. Before moving a problem to a nicer triangle, check every quantity in the question. Ratios along one line survive; ratios along two different directions do not. An area ratio survives; a single area is multiplied by the determinant of the map. Angles, perpendicularity and distances survive only in special cases. This is the same check that Section G3.6.1 made before stretching an ellipse into a circle.
 
 The next example is drawn before and after a stretch in {{ref:fig:stretch}}.
 

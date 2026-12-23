@@ -29,7 +29,7 @@ $$\begin{aligned}2x+3&=x+8\\x+3&=8\\x&=5.\end{aligned}$$
 
 An __equation__ says that two expressions have the same value. A number for which it is true is a __solution__, and to __solve__ an equation is to find all solutions. Two equations are __equivalent__ if they have exactly the same solutions. The three lines above are equivalent, because each step can be undone.
 
-:::theorem thm-equiv | Equivalent equations | rules for equivalent equations
+:::theorem thm-equiv | Equivalent equations
 An equation keeps exactly the same solutions if
 
 - the same expression is added to or subtracted from both sides,
@@ -48,7 +48,7 @@ so $x=12$. Always test the result in the first equation: $4+3=7$.
 - $3x+1=3x+5$ becomes $0=4$. This is false for every $x$, so there is no solution.
 - $2(x+3)=2x+6$ becomes $0=0$. This is true for every $x$. The equation is an identity.
 
-:::theorem thm-one | The equation ax = b | theorem on $ax=b$
+:::theorem thm-one | The equation ax = b
 If $a\ne0$, the equation $ax=b$ has exactly one solution, $x=\frac ba$. If $a=0$ and $b\ne0$, it has none. If $a=0$ and $b=0$, every number is a solution.
 :::
 
@@ -248,7 +248,7 @@ Two lines can cross once, be parallel, or be the same line ({{ref:fig:cases}}). 
 - $x+y=5$ and $2x+2y=12$: the first one doubled is $2x+2y=10$. The conditions contradict each other. There is no solution.
 - $x+y=5$ and $2x+2y=10$: the second says the same as the first. Every pair on the line is a solution.
 
-:::theorem thm-sys | Two linear equations | theorem on two linear equations
+:::theorem thm-sys | Two linear equations
 The system $ax+by=e$, $cx+dy=f$ has exactly one solution if $ad-bc\ne0$. If $ad-bc=0$, it has no solution or infinitely many (as long as $a,b$ are not both $0$ and $c,d$ are not both $0$).
 :::
 
@@ -342,7 +342,7 @@ Suppose that $5a=8b$, where $a$ and $b$ are positive integers. Then $8b$ is a mu
 
 ### Two-digit numbers
 
-The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it is $10b+a$. The difference is $9(a-b)$ and the sum is $11(a+b)$, as in A1.1.2. So a condition about exchanged digits is a linear equation with very few candidates.
+The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it is $10b+a$. The difference is $9(a-b)$ and the sum is $11(a+b)$, as in Section A1.1.2. So a condition about exchanged digits is a linear equation with very few candidates.
 
 {{item:c-int}}
 
@@ -445,7 +445,7 @@ If we also know that $19$ tickets were sold, only $(8,11)$ is left. If we hear t
 
 We could name the weights $x,y,z$ and solve. But each friend stood on the scale exactly twice. So $90+100+110=300$ is twice the total, and together they weigh $150$ kilograms. Now each single weight is one step away: the friend who is missing in the pair with $90$ weighs $150-90=60$.
 
-:::theorem thm-pair | Sums of pairs | rule for sums of pairs
+:::theorem thm-pair | Sums of pairs
 If the sums $x+y$, $y+z$ and $z+x$ are known, then $x+y+z$ is half of their sum. Each number is this total minus the sum of the other two.
 :::
 
@@ -469,7 +469,7 @@ And if the last equation were $z-x=3$? Then it would contradict the others, and 
 
 In this example $x$, $y$ and $z$ are not determined. But $z-x=2$ is, and so is $x+2y+z=12$, the sum of the two equations.
 
-:::theorem thm-comb | Linear combinations | principle of linear combinations
+:::theorem thm-comb | Linear combinations
 Multiply equations by numbers and add them. The result is true for every solution of the system. So a target that can be built in this way has one value, even if the unknowns have not.
 :::
 
@@ -580,7 +580,7 @@ Many models compare quantities by a factor: kilometers per hour, percent, parts 
       q: String.raw`Lena solves $x(x-3)=2(x-3)$. She divides both sides by $x-3$ and gets $x=2$. What is true?`,
       choices: [String.raw`Her solution is complete.`, String.raw`The number $2$ is a solution, but another solution was lost.`, String.raw`The number $2$ is not a solution.`, String.raw`The equation has no solution.`],
       answer: "B",
-      solution: String.raw`For $x=3$ both sides are $0$, so $3$ is a solution, too. Dividing by $x-3$ is only allowed when $x-3\ne0$. Safe is this: bring everything to one side, $(x-2)(x-3)=0$, and use the zero-product rule from A1.1.4.`
+      solution: String.raw`For $x=3$ both sides are $0$, so $3$ is a solution, too. Dividing by $x-3$ is only allowed when $x-3\ne0$. Safe is this: bring everything to one side, $(x-2)(x-3)=0$, and use the zero-product rule from Section A1.1.4.`
     },
     "ex-86n": {
       kind: "example", slug: "2007-cayley-contest-14",
@@ -605,7 +605,7 @@ The only candidate fails, so the equation has no solutions, choice (D). Where di
       title: "Letters as coefficients",
       solution: String.raw`We solve for $x$, and $a$ and $b$ are fixed numbers that we do not know. Bring the terms with $x$ to the left:
 $$3x-bx=1+5-a,\quad\text{or}\quad(3-b)x=6-a.$$
-By the {{ref:thm-one}} there is exactly one solution when the coefficient $3-b$ is not $0$. So the condition is $b\ne3$, choice (E). The number $a$ has no influence on this.
+By {{ref:thm-one}} there is exactly one solution when the coefficient $3-b$ is not $0$. So the condition is $b\ne3$, choice (E). The number $a$ has no influence on this.
 
 What happens for $b=3$? Then the equation is $0=6-a$. It has no solution if $a\ne6$, and every $x$ is a solution if $a=6$.`
     },
@@ -703,7 +703,7 @@ For positive $N$ the denominator is larger than $1$, so $x$ is positive and less
       problem: String.raw`The numbers $a,b,c,d$ are given. Show that the equation $ax+b=cx+d$ has exactly one solution if $a\ne c$. What happens if $a=c$?`,
       solution: String.raw`Subtract $cx$ and $b$ on both sides. The equation is equivalent to $(a-c)x=d-b$.
 
-If $a\ne c$, the coefficient is not $0$, and by the {{ref:thm-one}} there is exactly one solution, $x=\frac{d-b}{a-c}$.
+If $a\ne c$, the coefficient is not $0$, and by {{ref:thm-one}} there is exactly one solution, $x=\frac{d-b}{a-c}$.
 
 If $a=c$, the equation says $0=d-b$. For $b\ne d$ there is no solution. For $b=d$ both sides of the original equation are the same expression, and every number is a solution.`
     },
@@ -1255,7 +1255,7 @@ For smaller $c$ there is even more room for $u$, so nothing is missing there. In
     "ex-12n": {
       kind: "example", slug: "2012-amc-10a-8",
       title: "Add all the pairs",
-      solution: String.raw`In the sum $12+17+19=48$ each number is counted twice. So the three numbers have the sum $24$. By the {{ref:thm-pair}} they are
+      solution: String.raw`In the sum $12+17+19=48$ each number is counted twice. So the three numbers have the sum $24$. By {{ref:thm-pair}} they are
 $$24-19=5,\quad24-17=7,\quad24-12=12.$$
 The middle one is $7$, choice (D).
 
@@ -1478,7 +1478,7 @@ Multiply by $18$: $9-36x=4-4x$, so $32x=5$ and $x=\frac5{32}$. The fraction is i
 (b) Show that the sums never determine $a$, even though there are four equations.`,
       solution: String.raw`(a) $(a+b)+(c+d)$ and $(b+c)+(d+a)$ are both $a+b+c+d$. So the first and the third sum together must equal the second and the fourth together. For example, the sums $1,2,3,5$ are impossible.
 
-(b) Let $(a,b,c,d)$ be a solution, and let $t$ be any number. Then $(a+t,b-t,c+t,d-t)$ is a solution, too, because in each sum one number grows by $t$ and its neighbor falls by $t$. So $a$ can have any value. For three numbers around a circle this does not work, and there the {{ref:thm-pair}} finds all of them.`
+(b) Let $(a,b,c,d)$ be a solution, and let $t$ be any number. Then $(a+t,b-t,c+t,d-t)$ is a solution, too, because in each sum one number grows by $t$ and its neighbor falls by $t$. So $a$ can have any value. For three numbers around a circle this does not work, and there {{ref:thm-pair}} finds all of them.`
     },
     "ch-76": {
       kind: "practice", slug: "1976-ahsme-29", answer: "B", prompt: "Enter the letter of your choice.",

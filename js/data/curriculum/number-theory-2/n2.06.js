@@ -14,17 +14,17 @@ Can $2027$ be written as a sum of two squares? Trying all $x$ up to $45$ would s
 
 - Congruences and the Chinese remainder theorem (N1.7, N2.1.3–N2.1.6).
 - Fermat's little theorem and Euler's theorem (N2.2.2, N2.2.5), and orders (N2.2.3).
-- Primitive roots, used in one Example of N2.6.3 and one Review Problem (N2.3.3–4).`
+- Primitive roots, used in one Example of Section N2.6.3 and one Review Problem (N2.3.3–4).`
   },
   sections: {
     "N2.6.1": {
-      body: String.raw`:::definition def-qr | Quadratic residue | quadratic residue
+      body: String.raw`:::definition def-qr | Quadratic residue | ; quadratic residue
 Let $m\ge2$. An integer $a$ is a __square modulo $m$__ if $x^2\equiv a\pmod m$ has a solution. For an odd prime $p$ and $p\nmid a$, such an $a$ is called a __quadratic residue__ modulo $p$, and a nonzero $a$ that is not a square modulo $p$ is a __quadratic non-residue__.
 :::
 
 To list the squares modulo $m$ it is enough to square $0,1,\dots,\left\lfloor\frac m2\right\rfloor$, since $(-x)^2=x^2$. The tables used most often are these.
 
-:::theorem thm-tables | Squares modulo small numbers | squares modulo small numbers
+:::theorem thm-tables | Squares modulo small numbers | ; squares modulo small numbers
 A perfect square leaves remainder
 - $0$ or $1$ modulo $3$ and modulo $4$;
 - $0$, $1$ or $4$ modulo $5$ and modulo $8$, and an odd square is $\equiv1\pmod8$;
@@ -38,19 +38,19 @@ __Proof.__ Square the residues up to half the modulus. Modulo $8$: $0,1,4,9,16\e
 
 Modulo a prime the pairing $x\leftrightarrow-x$ is exact.
 
-:::theorem thm-half | Half the units are squares | count of quadratic residues
+:::theorem thm-half | Half the units are squares
 Let $p$ be an odd prime. Then $x^2\equiv y^2\pmod p$ exactly when $x\equiv\pm y$. So the nonzero squares modulo $p$ are $1^2,2^2,\dots,\left(\frac{p-1}2\right)^2$, they are distinct, and there are $\frac{p-1}2$ quadratic residues and $\frac{p-1}2$ non-residues. Each residue has exactly two square roots.
 :::
 
 __Proof.__ $x^2-y^2=(x-y)(x+y)$, and a prime divides a product only if it divides a factor. For $1\le x<y\le\frac{p-1}2$, neither $y-x$ nor $x+y$ is a multiple of $p$, so the squares listed are distinct; every nonzero $x$ is $\pm$ one of $1,\dots,\frac{p-1}2$. $\square$
 
-N2.3.4 found the same count through a primitive root.
+Section N2.3.4 found the same count through a primitive root.
 
 {{fig:sqmap}}
 
 Modulo $11$ ({{ref:fig:sqmap}}) the residues are $1,3,4,5,9$, each reached twice, and $2,6,7,8,10$ are never reached. The tables give the first obstructions directly.
 
-:::corollary cor-sums | Sums of squares modulo 4 and 8 | sums of squares modulo 4 and 8
+:::corollary cor-sums | Sums of squares modulo 4 and 8 | ; sums of squares modulo 4 and 8
 A sum of two squares is never $\equiv3\pmod4$, and is never $\equiv3,6,7\pmod8$. A sum of three squares is never $\equiv7\pmod8$.
 :::
 
@@ -83,7 +83,7 @@ __Proof.__ Add the possible values $0,1,4$ modulo $8$: two of them give $0,1,2,4
     "N2.6.2": {
       body: String.raw`To solve a quadratic congruence modulo $m$, solve it modulo each prime power of $m$ and combine by the CRT: the number of solutions modulo $m$ is the product of the numbers modulo the prime powers (N2.1.6). The simplest case already shows how a composite modulus differs from a prime.
 
-:::theorem thm-sq1 | Square roots of 1 | square roots of one
+:::theorem thm-sq1 | Square roots of 1 | ; square roots of one
 1. If $p$ is an odd prime and $k\ge1$, then $x^2\equiv1\pmod{p^k}$ has exactly the two solutions $x\equiv\pm1$.
 2. Modulo $2$, $4$ and $2^k$ with $k\ge3$ it has $1$, $2$ and $4$ solutions; for $k\ge3$ they are $\pm1$ and $\pm1+2^{k-1}$.
 3. So if $m$ has $r$ distinct odd prime factors, $x^2\equiv1\pmod m$ has $2^r$, $2^r$, $2^{r+1}$ or $2^{r+2}$ solutions according as $v_2(m)$ is $0$ or $1$, $2$, or at least $3$.
@@ -118,7 +118,7 @@ So modulo $24=8\cdot3$ there are $4\cdot2=8$ square roots of $1$, and in fact ev
     "N2.6.3": {
       body: String.raw`Tables do not scale: to decide whether $5$ is a square modulo $1009$ nobody lists $504$ squares. Fermat's little theorem gives a test, and a theorem about polynomials makes it exact.
 
-:::theorem thm-lagrange | Lagrange's theorem on roots modulo a prime | Lagrange's theorem on polynomial roots
+:::theorem thm-lagrange | Lagrange's theorem on roots modulo a prime | Lagrange's theorem
 Let $p$ be prime and $f(x)=c_dx^d+\dots+c_0$ a polynomial with integer coefficients and $p\nmid c_d$. Then $f(x)\equiv0\pmod p$ has at most $d$ solutions modulo $p$.
 :::
 
@@ -135,7 +135,7 @@ __Proof.__ Let $h=\frac{p-1}2$. If $a\equiv x^2$, then $a^h\equiv x^{p-1}\equiv1
 
 Two consequences follow at once.
 
-:::corollary cor-minus1 | When −1 is a square | minus one as a quadratic residue
+:::corollary cor-minus1 | When −1 is a square | ; minus one as a quadratic residue
 Let $p$ be an odd prime.
 1. $-1$ is a quadratic residue modulo $p$ exactly when $p\equiv1\pmod4$. So every odd prime factor of $n^2+1$ is $\equiv1\pmod4$.
 2. The product of two residues, or of two non-residues, is a residue; the product of a residue and a non-residue is a non-residue.
@@ -168,7 +168,7 @@ Euler's criterion is a test, not a construction. It says $5$ is a square modulo 
 - __Make powers take few values.__ Squares take few values modulo $3,4,5,8$; higher powers take even fewer modulo the right number, by the next lemma.
 - __Use two moduli for two kinds of term.__ A sum of a power of $2$ and a power of $3$ is tested modulo $3$ (which sees the $2$s) and modulo $4$ (which sees the $3$s).
 
-:::lemma lem-powres | Cubes and fourth powers modulo small numbers | cubes and fourth powers modulo small numbers
+:::lemma lem-powres | Cubes and fourth powers modulo small numbers | ; cubes and fourth powers modulo small numbers
 A cube is $\equiv0$ or $\pm1$ modulo $7$ and modulo $9$. A fourth power is $\equiv0$ or $1$ modulo $5$ and modulo $16$.
 :::
 
@@ -234,7 +234,7 @@ Squares take only a few values modulo small numbers ({{ref:thm-tables}}), and ex
 
 ### Where this goes next
 
-N2.7 decides exactly which numbers are sums of two squares and counts the ways; Pell's equation comes in N2.8 and N2.9. Quadratic reciprocity, which predicts residues modulo different primes from each other, is not needed in this volume.
+Chapter N2.7 decides exactly which numbers are sums of two squares and counts the ways; Pell's equation comes in Chapters N2.8 and N2.9. Quadratic reciprocity, which predicts residues modulo different primes from each other, is not needed in this volume.
 
 ### Reference cards
 
@@ -567,7 +567,7 @@ The argument works because the equation is homogeneous (every term has degree $2
       kind: "practice",
       problem: String.raw`How many $x$ with $0\le x<37$ satisfy $x^3\equiv1\pmod{37}$?`,
       answer: "3",
-      solution: String.raw`At most $3$ by {{ref:thm-lagrange}}. Since $3\mid36$, N2.3.4 gives exactly $\gcd(3,36)=3$: $1$, $10$ and $26$.`
+      solution: String.raw`At most $3$ by {{ref:thm-lagrange}}. Since $3\mid36$, Section N2.3.4 gives exactly $\gcd(3,36)=3$: $1$, $10$ and $26$.`
     },
     "r-p101": {
       kind: "practice",

@@ -48,7 +48,7 @@ A factor canceled after the subtraction. The result has the value $\frac12$ for 
 
 ### Equal fractions
 
-:::theorem thm-eq | Equal fractions | theorem on equal fractions
+:::theorem thm-eq | Equal fractions
 Let $b\ne0$ and $d\ne0$. Then $\dfrac ab=\dfrac cd$ exactly when $ad=bc$.
 :::
 
@@ -149,7 +149,7 @@ A number and its reciprocal give the same sum. The least value in the table is $
 When we square the sum, the product $x\cdot\frac1x=1$ has no $x$ any more:
 $$\left(x+\frac1x\right)^2=x^2+2+\frac1{x^2}.$$
 
-:::theorem thm-u | A number plus its reciprocal | theorem on $x+\frac1x$
+:::theorem thm-u | A number plus its reciprocal
 Let $x\ne0$ be real and $u=x+\frac1x$.
 
 - $x^2+\frac1{x^2}=u^2-2$ and $\left(x-\frac1x\right)^2=u^2-4$.
@@ -244,13 +244,13 @@ Now solve $\dfrac x{x-3}=2+\dfrac3{x-3}$ in the same way. Multiplying by $x-3$ g
 
 What went wrong? Nothing, but we multiplied by $x-3$, and for $x=3$ this is a multiplication by $0$. It turns every equation into a true one.
 
-:::theorem thm-clear | Clearing denominators | theorem on clearing denominators
+:::theorem thm-clear | Clearing denominators
 Multiply both sides of an equation by its least common denominator $M$. The solutions of the original equation are exactly the solutions of the new equation for which $M\ne0$.
 :::
 
 __Proof.__ Let $x$ be a number with $M\ne0$. Then no denominator is $0$. Multiplying by $M$ does not change whether the equation is true, because we can divide by $M$ again. Now let $M=0$ for some $x$. Then a factor of $M$ is $0$. This factor occurs in one of the denominators, so that denominator is $0$, and $x$ is forbidden. $\square$
 
-So solve the new equation and throw away the forbidden numbers. A number that solves only the multiplied equation is an __extraneous solution__, as in A1.4.
+So solve the new equation and throw away the forbidden numbers. A number that solves only the multiplied equation is an __extraneous solution__, as in Chapter A1.4.
 
 ### Before you multiply
 
@@ -357,7 +357,7 @@ A point $(x,y)$ is on this graph exactly when $xy=1$. This equation does not cha
 
 ### Moving the hyperbola
 
-:::theorem thm-hyp | The graph of a/(x − h) + k | theorem on hyperbolas
+:::theorem thm-hyp | The graph of a/(x − h) + k
 Let $a\ne0$ and $f(x)=\dfrac a{x-h}+k$.
 
 - The input $h$ is forbidden, and the output $k$ never occurs. Every other output occurs exactly once.
@@ -393,7 +393,7 @@ For $m\ne0$ the equation $\frac kx=mx+c$ becomes a quadratic equation after mult
 
 {{fig:sum}}
 
-In {{ref:fig:sum}} we see the graph of $y=x+\frac1x$. For large $x$ the part $\frac1x$ is tiny, and the graph comes close to the line $y=x$. This line is a __slant asymptote__. A horizontal line at the height $u$ meets the graph exactly when $u\ge2$ or $u\le-2$. This is the {{ref:thm-u}} as a picture.
+In {{ref:fig:sum}} we see the graph of $y=x+\frac1x$. For large $x$ the part $\frac1x$ is tiny, and the graph comes close to the line $y=x$. This line is a __slant asymptote__. A horizontal line at the height $u$ meets the graph exactly when $u\ge2$ or $u\le-2$. This is {{ref:thm-u}} as a picture.
 
 {{item:c-graph}}
 
@@ -567,7 +567,7 @@ The "suitable restrictions" are $a+b+c\ne0$ and $a+c\ne b$.`
     },
     "p-14c": {
       kind: "practice", slug: "2014-columbus-state-tournament-16", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-eq}}, $13(5a+3b)=11(3a+5b)$. So $65a+39b=33a+55b$, which gives $32a=16b$ and $b=2a$. Then
+      solution: String.raw`By {{ref:thm-eq}}, $13(5a+3b)=11(3a+5b)$. So $65a+39b=33a+55b$, which gives $32a=16b$ and $b=2a$. Then
 $$\frac{7a+4b}{4a+7b}=\frac{15a}{18a}=\frac56,$$
 choice (A).`
     },
@@ -640,7 +640,7 @@ The discriminant of $2a^2-3a-8$ is $73$, so $a$ is irrational. Since $p$ and $q$
       q: String.raw`A student is told that $x+\frac1x=1$ for a real number $x$, and has to find $x^2+\frac1{x^2}$. What is the right answer?`,
       choices: [String.raw`$-1$, by squaring`, String.raw`$1$, because both numbers must be $1$`, String.raw`There is no such real number $x$.`, String.raw`$3$, by squaring`],
       answer: "C",
-      solution: String.raw`The formula gives $u^2-2=-1$. But a sum of two squares of real numbers cannot be negative, so something is wrong. The value $u=1$ is between $-2$ and $2$. By the {{ref:thm-u}} no real $x$ has this sum. In fact, $x^2-x+1=0$ has the discriminant $-3$.`
+      solution: String.raw`The formula gives $u^2-2=-1$. But a sum of two squares of real numbers cannot be negative, so something is wrong. The value $u=1$ is between $-2$ and $2$. By {{ref:thm-u}} no real $x$ has this sum. In fact, $x^2-x+1=0$ has the discriminant $-3$.`
     },
     "ex-57a": {
       kind: "example", slug: "1957-ahsme-3",
@@ -757,7 +757,7 @@ In the same way, $f(f(f(x)))=\frac{8x}{1-6x-8x}=\frac{8x}{1-14x}$, choice (a).`
     },
     "p-03u": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-18", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-u}}, $\left(a-\frac1a\right)^2=3^2-4=5$. So the absolute value is $\sqrt5$, choice (A).`
+      solution: String.raw`By {{ref:thm-u}}, $\left(a-\frac1a\right)^2=3^2-4=5$. So the absolute value is $\sqrt5$, choice (A).`
     },
     "p-07a": {
       kind: "practice", slug: "2007-amc-10a-20", answer: "D", prompt: "Enter the letter of your choice.",
@@ -787,7 +787,7 @@ In the parentheses we have $(y^2-2)+y-4=y^2+y-6$. This is choice (D).`
     },
     "p-23f": {
       kind: "practice", slug: "2023-fermat-contest-22", answer: "05", prompt: "Enter a number.",
-      solution: String.raw`Write the right side as one fraction: $\frac1{x+y}=\frac{y-x}{xy}$. So $xy=y^2-x^2$. Divide by $xy$: $\frac yx-\frac xy=1$. With $t=\frac yx$ this is $t-\frac1t=1$. By the {{ref:thm-u}}, $\left(t+\frac1t\right)^2=1+4=5$.`
+      solution: String.raw`Write the right side as one fraction: $\frac1{x+y}=\frac{y-x}{xy}$. So $xy=y^2-x^2$. Divide by $xy$: $\frac yx-\frac xy=1$. With $t=\frac yx$ this is $t-\frac1t=1$. By {{ref:thm-u}}, $\left(t+\frac1t\right)^2=1+4=5$.`
     },
     "p-15m": {
       kind: "practice", slug: "2015-mbmt-upper-algebra-8", answer: "(5+sqrt(21))/2", prompt: "Enter an exact value.",
@@ -799,12 +799,12 @@ In the parentheses we have $(y^2-2)+y-4=y^2+y-6$. This is choice (D).`
       q: String.raw`The equation $E$ has the least common denominator $x(x-3)$. After multiplying by it, we get $x^2-x-6=0$. How many solutions does $E$ have?`,
       choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`We cannot know this without seeing $E$.`],
       answer: "B",
-      solution: String.raw`The quadratic equation has the solutions $3$ and $-2$. The number $3$ makes the denominator $0$, so it is forbidden. The number $-2$ is not forbidden, so it is a solution of $E$ by the {{ref:thm-clear}}. We do not need the original equation, only its forbidden numbers.`
+      solution: String.raw`The quadratic equation has the solutions $3$ and $-2$. The number $3$ makes the denominator $0$, so it is forbidden. The number $-2$ is not forbidden, so it is a solution of $E$ by {{ref:thm-clear}}. We do not need the original equation, only its forbidden numbers.`
     },
     "ex-54a": {
       kind: "example", slug: "1954-ahsme-2",
       title: "A candidate falls out",
-      solution: String.raw`The new equation $x^2-5x+4=0$ has the solutions $4$ and $1$. In the original equation $x-1$ is a denominator, so $1$ is forbidden. What about $4$? By the {{ref:thm-clear}} it is a solution. Check it:
+      solution: String.raw`The new equation $x^2-5x+4=0$ has the solutions $4$ and $1$. In the original equation $x-1$ is a denominator, so $1$ is forbidden. What about $4$? By {{ref:thm-clear}} it is a solution. Check it:
 $$\frac{32}3-\frac{15}3+\frac{4-24}3+1=\frac{-3}3+1=0.$$
 So the only root is $4$, choice (C).`
     },
@@ -843,7 +843,7 @@ We solved this equation at the beginning of the section: $r=1\pm\sqrt2$. The run
     },
     "p-06c": {
       kind: "practice", slug: "2006-cayley-contest-7", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-eq}}, $12=3(x+1)$. So $x=3$, choice (C).`
+      solution: String.raw`By {{ref:thm-eq}}, $12=3(x+1)$. So $x=3$, choice (C).`
     },
     "p-07p": {
       kind: "practice", slug: "2007-pascal-contest-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -855,7 +855,7 @@ We solved this equation at the beginning of the section: $r=1\pm\sqrt2$. The run
     },
     "p-18u": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-eq}}, $a(b+6)=b(a+48)$. The products $ab$ cancel, and $6a=48b$. So $\frac ab=8$, choice (c).`
+      solution: String.raw`By {{ref:thm-eq}}, $a(b+6)=b(a+48)$. The products $ab$ cancel, and $6a=48b$. So $\frac ab=8$, choice (c).`
     },
     "p-63a": {
       kind: "practice", slug: "1963-ahsme-3", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1117,7 +1117,7 @@ So $3x-1$ divides $8$. The divisors of $8$ of the form $3x-1$ are $2$, $8$, $-1$
     "p-16c": {
       kind: "practice", slug: "2016-columbus-state-tournament-24", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The numerator is a square plus $1$. Which square?`],
-      solution: String.raw`The numerator is $(2-x)^2+1$. With $t=2-x$ we have $f(x)=t+\frac1t$, and $t>0$ because $x<2$. By the {{ref:thm-u}} this is at least $2$. The value $2$ occurs for $t=1$, that is $x=1$. The minimum is $2$, choice (C).`
+      solution: String.raw`The numerator is $(2-x)^2+1$. With $t=2-x$ we have $f(x)=t+\frac1t$, and $t>0$ because $x<2$. By {{ref:thm-u}} this is at least $2$. The value $2$ occurs for $t=1$, that is $x=1$. The minimum is $2$, choice (C).`
     },
     "p-low": {
       kind: "practice", answer: "6", prompt: "Enter a number.",

@@ -7,7 +7,7 @@ window.MATH_CURRICULUM["geometry-3/G3.8"] = {
 
 {{fig:open}}
 
-Look at {{ref:fig:open}} before reading on. Segment $EG$ and the median $AM$ seem to be related, and the relation is not one of the facts that G3.7 makes easy. A square is a quarter turn, and a quarter turn is costly in weights or in ordinary coordinates.
+Look at {{ref:fig:open}} before reading on. Segment $EG$ and the median $AM$ seem to be related, and the relation is not one of the facts that Chapter G3.7 makes easy. A square is a quarter turn, and a quarter turn is costly in weights or in ordinary coordinates.
 
 {{item:c-open}}
 
@@ -19,7 +19,7 @@ This chapter uses that trade. Complex numbers make rotation, scaling and the cir
 
 ### From Geometry II to Geometry III
 
-Geometry II handled turns with angle chasing and handled lengths with vectors (G2.13). G3.4 built spiral similarities from circles and composed them about different centers. G3.7 gave each point weights that made incidence easy. Here each point gets one complex number. Turning, scaling and reflecting become arithmetic, and the circumcircle becomes the set where $\bar z=1/z$.
+Geometry II handled turns with angle chasing and handled lengths with vectors (G2.13). Chapter G3.4 built spiral similarities from circles and composed them about different centers. Chapter G3.7 gave each point weights that made incidence easy. Here each point gets one complex number. Turning, scaling and reflecting become arithmetic, and the circumcircle becomes the set where $\bar z=1/z$.
 
 ### What you need
 
@@ -35,7 +35,7 @@ Geometry II handled turns with angle chasing and handled lengths with vectors (G
 
 ### Quotients measure angles
 
-:::theorem quotient | The quotient of two displacements | complex quotient
+:::theorem quotient | The quotient of two displacements | ; complex quotient
 If $A\ne B$ and $A\ne C$, then
 $$\frac{c-a}{b-a}=\frac{AC}{AB}\,e^{i\theta},$$
 where $\theta$ is the counterclockwise angle that turns ray $AB$ onto ray $AC$.
@@ -98,7 +98,7 @@ Every test above uses only differences and quotients, so they hold for any origi
 
 ### Circles and lines
 
-:::theorem circle-line | Circles and lines in z and its conjugate | circle equation
+:::theorem circle-line | Circles and lines in z and its conjugate | ; circle equation
 Every circle has an equation
 $$z\bar z+\bar\beta z+\beta\bar z+\gamma=0,$$
 with $\gamma$ real and $|\beta|^2>\gamma$. Its center is $-\beta$ and its radius is $\sqrt{|\beta|^2-\gamma}$. Every line has an equation
@@ -116,7 +116,7 @@ A modulus condition such as $|z-p|=|z-q|$ is a line, because the $z\bar z$ terms
 
 Scale and move so that the circle is $|z|=1$. For a point $a$ on it, $a\bar a=1$, so $\bar a=1/a$. This replaces the conjugate of a point on the circle, and of nothing else.
 
-:::theorem chord | Chords and tangents of the unit circle | chord equation
+:::theorem chord | Chords and tangents of the unit circle | ; chord equation
 Let $a$ and $b$ be distinct points with $|a|=|b|=1$. The line through them is
 $$z+ab\,\bar z=a+b.$$
 The tangent at $a$ is $z+a^2\bar z=2a$.
@@ -140,7 +140,7 @@ In {{ref:fig:chord}} the point $p$ is on the chord but not on the circle. Its co
 
 Two chord equations are a linear system in $z$ and $\bar z$. Eliminate $\bar z$.
 
-:::theorem meet | Where two chords meet | chord intersection
+:::theorem meet | Where two chords meet | ; chord intersection
 Let $a$, $b$, $c$, $d$ be on the unit circle, with $a\ne b$ and $c\ne d$. If $ab\ne cd$, the lines $AB$ and $CD$ meet at
 $$z=\frac{ab(c+d)-cd(a+b)}{ab-cd}.$$
 If $ab=cd$, the lines are parallel or equal. The tangents at distinct points $a$ and $b$ with $a\ne-b$ meet at $\dfrac{2ab}{a+b}$.
@@ -173,7 +173,7 @@ The four tests also find circles. A condition saying that a quotient is real put
 
 ### Reflecting in a chord
 
-:::theorem reflect | Reflection in a chord | reflection formula
+:::theorem reflect | Reflection in a chord | the reflection formula
 Let $a$ and $b$ be distinct points of the unit circle. The reflection of $z$ in line $AB$ is
 $$a+b-ab\,\bar z,$$
 and the foot of the perpendicular from $z$ to $AB$ is $\tfrac12\bigl(z+a+b-ab\,\bar z\bigr)$.
@@ -187,7 +187,7 @@ Test the formula on a point off the circle. The reflection of the center $0$ is 
 
 ### The orthocenter
 
-:::theorem orth | The orthocenter and the nine-point center | orthocenter formula
+:::theorem orth | The orthocenter and the nine-point center | the orthocenter formula
 Let $a$, $b$, $c$ be distinct points of the unit circle, so that the circumcenter of $ABC$ is $0$. Then
 - the orthocenter is $h=a+b+c$;
 - the nine-point center is $\tfrac12(a+b+c)$;
@@ -210,7 +210,7 @@ The unit circle is a choice of scale. If the circumradius is $R$, divide every c
 $$|a-b|^2=2-(a\bar b+\bar ab),$$
 so
 $$\begin{aligned}|a+b+c|^2&=3+\sum(a\bar b+\bar ab)\\&=9-(AB^2+BC^2+CA^2).\end{aligned}$$
-At radius $R$ this is $OH^2=9R^2-(AB^2+BC^2+CA^2)$, the formula G3.2.3 found with vectors.
+At radius $R$ this is $OH^2=9R^2-(AB^2+BC^2+CA^2)$, the formula Section G3.2.3 found with vectors.
 
 {{item:e-cmimc16}}
 
@@ -233,11 +233,11 @@ The point where two chords cross is usually off the circle. It satisfies both ch
 {{item:p-pumac15}}`
     },
     "G3.8.4": {
-      body: String.raw`G3.4 found spiral centers with circles and composed similarities by tracking angles and ratios. Complex numbers turn each of those constructions into a formula. The formulas do not replace the pictures. They are a way to compute an answer that the picture has already explained.
+      body: String.raw`Chapter G3.4 found spiral centers with circles and composed similarities by tracking angles and ratios. Complex numbers turn each of those constructions into a formula. The formulas do not replace the pictures. They are a way to compute an answer that the picture has already explained.
 
 ### Two kinds of similarity
 
-:::theorem similarity | Similarities as formulas | complex similarity
+:::theorem similarity | Similarities as formulas | ; complex similarity
 For a nonzero complex number $u$ and any $v$, the map $z\mapsto uz+v$ is a direct similarity with ratio $|u|$ that turns by $\arg u$, and $z\mapsto u\bar z+v$ is an indirect similarity with ratio $|u|$. Every similarity of the plane has one of these two forms.
 
 If $a\ne b$, exactly one direct similarity sends $a$ to $a'$ and $b$ to $b'$. Its multiplier is
@@ -249,7 +249,7 @@ __Proof.__ A direct similarity multiplies every displacement by the same ratio a
 
 For the spiral similarity taking $A$ to $C$ and $B$ to $D$, put $u=(d-c)/(b-a)$ and $v=c-ua$. The center is
 $$s=\frac{v}{1-u}=\frac{ad-bc}{a+d-b-c}.$$
-The denominator is zero exactly when $d-c=b-a$. Then $u=1$, the map is the translation by $c-a$, and there is no center. This is the translation exception of G3.4.3. In {{ref:fig:spiral}} the center $s$ sees $AB$ and $CD$ as similar figures, so triangles $SAB$ and $SCD$ are similar.
+The denominator is zero exactly when $d-c=b-a$. Then $u=1$, the map is the translation by $c-a$, and there is no center. This is the translation exception (G3.4.3). In {{ref:fig:spiral}} the center $s$ sees $AB$ and $CD$ as similar figures, so triangles $SAB$ and $SCD$ are similar.
 
 {{fig:spiral}}
 
@@ -267,9 +267,9 @@ The first uses the direct similarity and the second the indirect one. They are m
 
 ### Composition
 
-Composing two direct maps multiplies their multipliers: $u'(uz+v)+v'=u'u\,z+(u'v+v')$. This is the rule of G3.4.4 that ratios multiply and angles add. Two indirect maps compose to a direct one, because the two conjugations cancel:
+Composing two direct maps multiplies their multipliers: $u'(uz+v)+v'=u'u\,z+(u'v+v')$. This is the rule of Section G3.4.4 that ratios multiply and angles add. Two indirect maps compose to a direct one, because the two conjugations cancel:
 $$u'\,\overline{(u\bar z+v)}+v'=u'\bar u\,z+(u'\bar v+v').$$
-For instance, the reflection in the real axis is $z\mapsto\bar z$, and the reflection in the line $y=x$ is $z\mapsto i\bar z$. Doing the first and then the second gives $z\mapsto iz$, a quarter turn about $0$. The lines meet at $45^\circ$, and G3.4 predicts a turn through twice that angle.
+For instance, the reflection in the real axis is $z\mapsto\bar z$, and the reflection in the line $y=x$ is $z\mapsto i\bar z$. Doing the first and then the second gives $z\mapsto iz$, a quarter turn about $0$. The lines meet at $45^\circ$, and Chapter G3.4 predicts a turn through twice that angle.
 
 {{item:c-compose}}
 
@@ -290,7 +290,7 @@ For instance, the reflection in the real axis is $z\mapsto\bar z$, and the refle
 
 ### Sums over the vertices
 
-:::theorem cancel | Cancellation over the vertices | roots of unity cancellation
+:::theorem cancel | Cancellation over the vertices | ; roots of unity cancellation
 Let $\zeta=e^{2\pi i/n}$ and let $m$ be an integer. Then
 $$\sum_{k=0}^{n-1}\zeta^{mk}=\begin{cases}n,&n\mid m,\\0,&\text{otherwise.}\end{cases}$$
 Consequently, for weights $w_k$ on the vertices $v_k=\zeta^k$ and any point $p$,
@@ -298,7 +298,7 @@ $$\sum_k w_k|p-v_k|^2=W(|p|^2+1)-2\operatorname{Re}\bigl(\bar p\,S\bigr),$$
 where $W=\sum w_k$ and $S=\sum w_kv_k$.
 :::
 
-__Proof.__ The first statement is A2.20.4. For the second, expand $|p-v_k|^2=|p|^2+1-(\bar pv_k+p\bar v_k)$ and add with the weights. $\square$
+__Proof.__ The first statement was proved in Section A2.20.4. For the second, expand $|p-v_k|^2=|p|^2+1-(\bar pv_k+p\bar v_k)$ and add with the weights. $\square$
 
 The only term that depends on the direction of $p$ is $-2\operatorname{Re}(\bar pS)$, and $S$ is a weighted sum of vertices. With equal weights, $S=0$ by the first statement, so
 $$\sum_k|p-v_k|^2=n\bigl(|p|^2+1\bigr)$$
@@ -330,7 +330,7 @@ Squares of chord lengths behave in the same way. For two vertices, $|v_j-v_k|^2=
 
 ### Products over the vertices
 
-:::theorem product | Products of distances to the vertices | distance product
+:::theorem product | Products of distances to the vertices | ; distance product
 For every complex number $z$,
 $$z^n-1=\prod_{k=0}^{n-1}\bigl(z-\zeta^k\bigr).$$
 So $\prod_k|p-\zeta^k|=|p^n-1|$ for every point $p$, and
@@ -777,7 +777,7 @@ The condition $|4z-2|=1$ says $|z-\tfrac12|=\tfrac14$: $z$ is on the circle of r
       kind: "example",
       slug: "2023-pumac-division-a-geometry-6",
       title: String.raw`Two circumcenters related by the same similarity`,
-      solution: String.raw`The sides of $AB'C'$ are $\tfrac{\sqrt6}2$ times those of $ABC$. The problem intends the two triangles to have the same orientation, so there is a spiral similarity about $A$, with multiplier $u=\tfrac{\sqrt6}2e^{i\cdot75^\circ}$, taking $B$ to $B'$ and $C$ to $C'$. The same center also takes $B$ to $C$ and $B'$ to $C'$ (G3.4.3). Lines $BB'$ and $CC'$ meet at $D$, so by G3.4.2 the center $A$ lies on the circles $BCD$ and $B'C'D$ ({{ref:fig:pumac23}}).
+      solution: String.raw`The sides of $AB'C'$ are $\tfrac{\sqrt6}2$ times those of $ABC$. The problem intends the two triangles to have the same orientation, so there is a spiral similarity about $A$, with multiplier $u=\tfrac{\sqrt6}2e^{i\cdot75^\circ}$, taking $B$ to $B'$ and $C$ to $C'$. The same center also takes $B$ to $C$ and $B'$ to $C'$ (G3.4.3). Lines $BB'$ and $CC'$ meet at $D$, so the center $A$ lies on the circles $BCD$ and $B'C'D$ (G3.4.2; {{ref:fig:pumac23}}).
 
 So $O$ is the circumcenter of $ABC$ and $O'$ the circumcenter of $AB'C'$, which is the image of $O$: $o'-a=u(o-a)$. Hence
 $$OO'=|u-1|\cdot AO.$$

@@ -51,7 +51,7 @@ A cap of $0$ needs no special case: the event $x_i\ge1$ removes every solution w
 
 ### Variables at their caps
 
-Sometimes the question is how many variables sit exactly at their caps. Mark equalities instead of violations. Fix a set $J$ and set $x_i=c_i$ for $i\in J$; the other variables keep their caps and may also be at them. These marked counts are the $S_j$ of C3.2.1, and inverting them gives the exact counts.
+Sometimes the question is how many variables sit exactly at their caps. Mark equalities instead of violations. Fix a set $J$ and set $x_i=c_i$ for $i\in J$; the other variables keep their caps and may also be at them. These marked counts are the $S_j$ of Section C3.2.1, and inverting them gives the exact counts.
 
 {{item:e-sat}}
 
@@ -182,7 +182,7 @@ __Proof.__ 1. The numbers $s_i-i$ are nondecreasing in $i$ and lie between $0$ a
 
 4. The sets without $n$ are counted by $c(n-1,k,s)$, and removing $n$ from the others leaves a $(k-1)$-element subset of $\{1,\dots,n-1\}$ with sum $s-n$. $\square$
 
-So $\sum_S q^{\text{sum}(S)}$ over the $k$-element subsets is $q^{k(k+1)/2}G_{k,n-k}(q)$. Setting $q=-1$ counts the sets by the parity of their sum, as in C3.3.3; whether the parity of the sum is that of the area depends on the parity of the shift.
+So $\sum_S q^{\text{sum}(S)}$ over the $k$-element subsets is $q^{k(k+1)/2}G_{k,n-k}(q)$. Setting $q=-1$ counts the sets by the parity of their sum, as in Section C3.3.3; whether the parity of the sum is that of the area depends on the parity of the shift.
 
 {{item:e-sum}}
 
@@ -301,7 +301,7 @@ __The terms.__ $(j,l)=(0,0)$: $\binom{15}3=455$. $(1,0)$: $-2\binom{11}3=-330$. 
       solution: String.raw`__Marked counts.__ Let $f(m,t)$ be the number of solutions of a sum $t$ in $m$ variables between $0$ and $4$. Then $f(3,8)=\binom{10}2-3\binom52=15$, $f(2,4)=5$ and $f(1,0)=1$. Setting a chosen set of $j$ variables equal to $4$ and letting the others be anything allowed gives
 $$\begin{aligned}S_1&=4f(3,8)=60,&S_2&=6f(2,4)=30,\\S_3&=4f(1,0)=4,&S_4&=0.\end{aligned}$$
 
-__Inversion.__ By C3.2.1, the number with exactly one variable at $4$ is
+__Inversion.__ Marked counts determine the exact ones (C3.2.1): the number with exactly one variable at $4$ is
 $$S_1-2S_2+3S_3-4S_4=60-60+12-0=\boxed{12}.$$
 Directly: one variable is $4$ and the other three, each at most $3$, sum to $8$; the only patterns are $(3,3,2)$ in some order, so $4\cdot3=12$.`
     },
@@ -478,7 +478,7 @@ __Count.__ A $j$-element subset of $\{1,\dots,9\}$ without neighbors, with a mar
 
 __Signed and unsigned.__ There are $\binom{32}{16}$ subsets. Counted with the sign $(-1)^{\text{sum}}$, the subsets of size $16$ are the coefficient of $x^{16}$ in $\prod_{i=1}^{32}(1+(-1)^ix)=(1-x)^{16}(1+x)^{16}=(1-x^2)^{16}$, which is $(-1)^8\binom{16}8$.
 
-__The answer.__ As in C3.3.3, half the sum of the two counts is the number with even sum:
+__The answer.__ As in Section C3.3.3, half the sum of the two counts is the number with even sum:
 $$\boxed{\frac{\binom{32}{16}+\binom{16}8}2}.$$
 A second route pairs $2j-1$ with $2j$: swapping them in a subset that contains exactly one of the pair changes the sum by one, so only the subsets that are unions of whole pairs survive the signed count, and there are $\binom{16}8$ of them, each with even sum.`
     },

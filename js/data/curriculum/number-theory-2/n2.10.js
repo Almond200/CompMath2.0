@@ -14,7 +14,7 @@ The decimal of $\frac1{27}$ repeats after three digits, the decimal of $\frac1{1
 
 - Place value, digit sums and turning a repeating decimal into a fraction (N1.5); arithmetic in other bases (N1.5.1, N1.6.3).
 - Orders and the order divisibility theorem (N2.2.3); primitive roots (N2.3).
-- The Chinese remainder theorem (N2.1) and the carry count of N2.5.3.`
+- The Chinese remainder theorem (N2.1) and the carry count (N2.5.3).`
   },
   sections: {
     "N2.10.1": {
@@ -29,26 +29,26 @@ So the digits repeat once a remainder repeats. Conversely, if the digits after p
 
 {{item:c-long13}}
 
-:::theorem thm-period | The period is an order | decimal period
+:::theorem thm-period | The period is an order | ; decimal period
 Let $q>1$ be coprime to $10$, and let $0<a<q$ with $\gcd(a,q)=1$. The decimal of $\frac aq$ repeats from the first digit after the point, and its repeating block has $d=\operatorname{ord}_q(10)$ digits. If $B$ is the block, read as a whole number, then
 $$\frac aq=\frac B{10^d-1}.$$
 :::
 
-__Proof.__ Since $a$ and $10$ are units modulo $q$, $r_j=r_k$ for $j<k$ exactly when $a\cdot10^j\left(10^{k-j}-1\right)\equiv0$, that is, when $10^{k-j}\equiv1\pmod q$. By N2.2.3 this happens exactly when $d\mid k-j$. So $r_0,r_1,\dots,r_{d-1}$ are distinct and $r_d=r_0$: the remainders, and with them the digits, repeat from the start with period $d$ and no shorter one. If $x=0.\overline{B}$, then $10^dx=B+x$, so $x=\frac B{10^d-1}$. $\square$
+__Proof.__ Since $a$ and $10$ are units modulo $q$, $r_j=r_k$ for $j<k$ exactly when $a\cdot10^j\left(10^{k-j}-1\right)\equiv0$, that is, when $10^{k-j}\equiv1\pmod q$. This happens exactly when $d\mid k-j$ (N2.2.3). So $r_0,r_1,\dots,r_{d-1}$ are distinct and $r_d=r_0$: the remainders, and with them the digits, repeat from the start with period $d$ and no shorter one. If $x=0.\overline{B}$, then $10^dx=B+x$, so $x=\frac B{10^d-1}$. $\square$
 
 Read backward, the formula says $q\mid10^d-1$. The reduced fractions whose decimals repeat every $d$ digits are those whose denominators divide $10^d-1$. For a denominator with two coprime factors, the periods combine.
 
-:::theorem thm-perprod | Periods of coprime factors | period of a product
+:::theorem thm-perprod | Periods of coprime factors | ; period of a product
 If $m$ and $n$ are coprime, and both are coprime to $10$, then $\operatorname{ord}_{mn}(10)=\operatorname{lcm}\big(\operatorname{ord}_m(10),\operatorname{ord}_n(10)\big)$.
 :::
 
-__Proof.__ Since $m$ and $n$ are coprime, $mn\mid10^k-1$ exactly when $m\mid10^k-1$ and $n\mid10^k-1$. By N2.2.3 that holds exactly when both orders divide $k$. The least such $k$ is their lcm. $\square$
+__Proof.__ Since $m$ and $n$ are coprime, $mn\mid10^k-1$ exactly when $m\mid10^k-1$ and $n\mid10^k-1$. That holds exactly when both orders divide $k$ (N2.2.3). The least such $k$ is their lcm. $\square$
 
 For example $\frac1{21}$ has period $\operatorname{lcm}(1,6)=6$, and indeed $\frac1{21}=0.\overline{047619}$.
 
 __Factors of $2$ and $5$.__ The order of $10$ modulo $28$ does not exist, because $10$ is not a unit modulo $28$. Such a denominator delays the repetition.
 
-:::theorem thm-preperiod | The delay before the repeat | preperiod of a decimal
+:::theorem thm-preperiod | The delay before the repeat | ; preperiod of a decimal
 Let $\frac aq$ be in lowest terms with $0<a<q$, and write $q=2^\alpha5^\beta q'$ with $q'$ coprime to $10$. The decimal of $\frac aq$ has exactly $t=\max(\alpha,\beta)$ digits before its repeating block, and the block has $\operatorname{ord}_{q'}(10)$ digits. If $q'=1$, the decimal ends after exactly $t$ digits.
 :::
 
@@ -89,7 +89,7 @@ __Using it.__ Remove the factors $2$ and $5$ first. The delay is the larger of t
 
 In base $10$ these give the tests for $3$ and $9$ (digit sum) and for $11$ (alternating sum). Since $1000\equiv-1\pmod{1001}$ and $1001=7\cdot11\cdot13$, the alternating sum of three-digit blocks tests $7$, $11$ and $13$ at once.
 
-:::theorem thm-basetest | Which tests a base allows | divisibility tests in base b
+:::theorem thm-basetest | Which tests a base allows | ; divisibility tests in base b
 Let $b\ge2$ and $m\ge2$.
 1. $n\equiv s_b(n)\pmod m$ for every $n$ exactly when $m\mid b-1$.
 2. $n\equiv d_0-d_1+d_2-\cdots\pmod m$ for every $n$ exactly when $m\mid b+1$.
@@ -119,7 +119,7 @@ __Where a test fails.__ In base $8$ the digit sum does not test $3$, since $3\nm
 {{item:p-aime25}}`
     },
     "N2.10.3": {
-      body: String.raw`N2.5.3 counted the carries when two numbers are added in a prime base. The argument never used that the base is prime. In base $b$, each carry replaces a column total $c\ge b$ by $c-b$ and adds $1$ to the next column, which lowers the digit sum by $b-1$. So for all $x,y\ge0$,
+      body: String.raw`Section N2.5.3 counted the carries when two numbers are added in a prime base. The argument never used that the base is prime. In base $b$, each carry replaces a column total $c\ge b$ by $c-b$ and adds $1$ to the next column, which lowers the digit sum by $b-1$. So for all $x,y\ge0$,
 $$\begin{gathered}s_b(x)+s_b(y)-s_b(x+y)\\=(b-1)\cdot(\text{number of carries}).\end{gathered}$$
 {{ref:fig:carry}} shows a base-ten case.
 
@@ -154,7 +154,7 @@ __Place-value equations.__ When the same digits appear in two bases, write each 
     "N2.10.4": {
       body: String.raw`The formula $\frac aq=\frac B{10^d-1}$ of {{ref:thm-period}} turns any repeating block into a fraction, in any base.
 
-:::theorem thm-block | Repeating blocks as fractions | repeating block formula
+:::theorem thm-block | Repeating blocks as fractions | the repeating block formula
 In base $b$, let $B$ be a block of $k$ digits and $A$ a block of $j$ digits, each read as a base-$b$ whole number. Then
 $$0.\overline{B}_b=\frac{B}{b^k-1},\qquad 0.A\overline{B}_b=\frac{A\left(b^k-1\right)+B}{b^j\left(b^k-1\right)}.$$
 :::
@@ -171,7 +171,7 @@ For example $0.4\overline{81}=\frac{4\cdot99+81}{10\cdot99}=\frac{477}{990}=\fra
 
 __Rotating the block.__ Multiplying $\frac17=0.\overline{142857}$ by $10$ moves the point one place: $\frac{10}7=1.\overline{428571}$, whose fractional part $\frac37$ has the block $142857$ rotated by one digit.
 
-:::theorem thm-rotate | Rotation is multiplication | rotation of a repeating block
+:::theorem thm-rotate | Rotation is multiplication | ; rotation of a repeating block
 Let $q>1$ be coprime to $b$, let $d=\operatorname{ord}_q(b)$ and $0<a<q$, and let $B$ be the $d$-digit block of $\frac aq$ in base $b$, leading zeros kept. Moving the first digit of $B$ to the end gives the block of $\frac{a'}q$, where $a'=ba\bmod q$. As numbers, the new block is $bB\bmod\left(b^d-1\right)$.
 :::
 
@@ -198,7 +198,7 @@ The signal is a number that changes in a simple way when a digit moves from one 
     "N2.10.5": {
       body: String.raw`Nothing in the theory of repeating decimals depends on the base being $10$. In base $b$ the primes that divide $b$ play the part of $2$ and $5$: they decide how many digits come before the repeating block, and the rest of the denominator decides how long the block is.
 
-:::theorem thm-baseperiod | Expansions in base b | period and preperiod in base b
+:::theorem thm-baseperiod | Expansions in base b | ; period and preperiod in base b
 Let $b\ge2$, let $\frac aq$ be in lowest terms with $0<a<q$, and write $q=q_1q'$, where $q_1$ collects the prime powers of $q$ for the primes that divide $b$, and $\gcd(q',b)=1$. Then the base-$b$ expansion of $\frac aq$ has
 $$t=\max_{p\mid q_1}\left\lceil\frac{v_p(q)}{v_p(b)}\right\rceil$$
 digits before its repeating block ($t=0$ if $q_1=1$), and the block has $\operatorname{ord}_{q'}(b)$ digits. If $q'=1$, the expansion ends after exactly $t$ digits.
@@ -210,7 +210,7 @@ __Proof.__ $q_1\mid b^s$ exactly when $s\,v_p(b)\ge v_p(q)$ for every prime $p\m
 
 {{item:c-base6}}
 
-__Recovering the denominator.__ The theorem also runs backward. A purely periodic expansion with a block of $d$ digits equals $\frac B{b^d-1}$, so its reduced denominator $q$ divides $b^d-1$. The block has exactly $d$ digits when, in addition, $q\nmid b^e-1$ for every proper divisor $e$ of $d$. By N2.2.3 it is enough to check $e=\frac dp$ for the primes $p\mid d$. So "which denominators give period $d$" is a count of divisors of $b^d-1$, with the divisors of the smaller $b^e-1$ removed.
+__Recovering the denominator.__ The theorem also runs backward. A purely periodic expansion with a block of $d$ digits equals $\frac B{b^d-1}$, so its reduced denominator $q$ divides $b^d-1$. The block has exactly $d$ digits when, in addition, $q\nmid b^e-1$ for every proper divisor $e$ of $d$. It is enough to check $e=\frac dp$ for the primes $p\mid d$ (N2.2.3). So "which denominators give period $d$" is a count of divisors of $b^d-1$, with the divisors of the smaller $b^e-1$ removed.
 
 {{item:ex-amc19}}
 
@@ -250,7 +250,7 @@ __Recovering the denominator.__ The theorem also runs backward. A purely periodi
 
 ### Where this goes next
 
-N2.11 brings the whole volume together: counting, construction, valuations and congruences in problems that need several chapters at once. Number Theory III returns to orders and towers of powers (N3.2), to the growth of orders modulo prime powers (N3.3.3) and to harder digit, base and carry problems (N3.8).
+Chapter N2.11 brings the whole volume together: counting, construction, valuations and congruences in problems that need several chapters at once. Number Theory III returns to orders and towers of powers (N3.2), to the growth of orders modulo prime powers (N3.3.3) and to harder digit, base and carry problems (N3.8).
 
 ### Reference cards
 

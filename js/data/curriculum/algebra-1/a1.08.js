@@ -36,7 +36,7 @@ An equation has a few solutions, and we can test them all. An inequality usually
 
 Start with $3<5$. Adding $4$ gives $7<9$, and multiplying by $2$ gives $6<10$. Both are true. Now multiply by $-2$. The numbers become $-6$ and $-10$, and $-6>-10$. The sign $<$ has turned around. The multiplication by $-1$ reflects the number line at $0$, so it exchanges left and right.
 
-:::theorem thm-ord | Rules for inequalities | rules for inequalities
+:::theorem thm-ord | Rules for inequalities
 Let $a<b$.
 
 - $a+c<b+c$ for every real $c$.
@@ -70,7 +70,7 @@ In {{ref:fig:line}} the full dot at $4$ says that $4$ is a solution. The open ci
 Three steps look harmless, but they are not.
 
 - __Subtracting two inequalities.__ We have $5<9$ and $1<7$, but $5-1=4$ is greater than $9-7=2$. If you need a difference, turn one inequality round first. From $1<7$ we get $-7<-1$, and this may be added to $5<9$. The result is $-2<8$.
-- __Squaring.__ We have $-3<2$, but $9>4$. The last of the {{ref:thm-ord}} needs positive numbers.
+- __Squaring.__ We have $-3<2$, but $9>4$. Squaring keeps the order only for positive numbers.
 - __Multiplying by an unknown number.__ You do not know whether the sign has to turn. This was the mistake in the opening.
 
 ### Ranges with negative numbers
@@ -167,7 +167,7 @@ A simple factor changes the sign when $x$ passes its zero. A square does not, be
 
 For $a>0$ the graph of $ax^2+bx+c$ is a parabola that opens upwards. {{ref:fig:para}} shows the three positions that it can have. So we can read the sign without a table.
 
-:::theorem thm-quad | Sign of a quadratic expression | theorem on the sign of a quadratic
+:::theorem thm-quad | Sign of a quadratic expression
 Let $f(x)=ax^2+bx+c$ with $a>0$, and let $D=b^2-4ac$.
 
 - If $D>0$ and $r<s$ are the roots, then $f(x)<0$ exactly for $r<x<s$, and $f(x)>0$ exactly for $x<r$ and for $x>s$.
@@ -244,7 +244,7 @@ So $|x-3|<2$ asks for all numbers whose distance from $3$ is less than $2$.
 
 {{ref:fig:dist}} gives the answer without a calculation: $1<x<5$. And $|x-3|>2$ is true for $x<1$ and for $x>5$.
 
-:::theorem thm-dist | Distance inequalities | theorem on distances
+:::theorem thm-dist | Distance inequalities
 Let $r>0$.
 
 - $|x-a|<r$ exactly when $a-r<x<a+r$.
@@ -259,7 +259,7 @@ __Proof.__ If $x\ge a$, then $|x-a|=x-a$, and this is less than $r$ exactly when
 
 If the distance picture does not help, go back to the definition. The value of $|A|$ is $A$ or $-A$, and the sign of $A$ decides which one.
 
-Solve $|x-3|=2x$. If $x\ge3$, the equation is $x-3=2x$, so $x=-3$. This is not at least $3$, so it is not a solution. If $x<3$, the equation is $3-x=2x$, so $x=1$. This is less than $3$ and is the only solution. As in A1.7, a candidate has to be tested, here against its own case.
+Solve $|x-3|=2x$. If $x\ge3$, the equation is $x-3=2x$, so $x=-3$. This is not at least $3$, so it is not a solution. If $x<3$, the equation is $3-x=2x$, so $x=1$. This is less than $3$ and is the only solution. As in Chapter A1.7, a candidate has to be tested, here against its own case.
 
 Three short forms are useful.
 
@@ -372,11 +372,11 @@ In general, look first whether the $x$ of the vertex is allowed. If it is not, t
 
 {{fig:rects}}
 
-The rectangles in {{ref:fig:rects}} all have the perimeter $20$, so the sum of the sides is $10$. The areas are $16$, $24$ and $25$. The area grows when the sides come closer together. The relation from A1.1 explains this:
+The rectangles in {{ref:fig:rects}} all have the perimeter $20$, so the sum of the sides is $10$. The areas are $16$, $24$ and $25$. The area grows when the sides come closer together. The relation from Chapter A1.1 explains this:
 $$4ab=(a+b)^2-(a-b)^2.$$
 When the sum is fixed, only $(a-b)^2$ can change. It should be small, and $0$ is the best.
 
-:::theorem thm-prod | Sum and product | theorem on sum and product
+:::theorem thm-prod | Sum and product
 For all real numbers $a$ and $b$ we have $4ab\le(a+b)^2$, with equality exactly when $a=b$. For positive $a$ and $b$ this means:
 
 - If the sum $a+b=s$ is fixed, the largest product is $\dfrac{s^2}4$.
@@ -387,7 +387,7 @@ Both are reached for $a=b$ and for no other pair.
 
 __Proof.__ We have $(a+b)^2-4ab=(a-b)^2\ge0$, and this is $0$ exactly for $a=b$. If $a+b=s$, then $ab\le\frac{s^2}4$, and $a=b=\frac s2$ reaches it. If $ab=p$, then $(a+b)^2\ge4p$. Both sides are positive, so $a+b\ge2\sqrt p$, and $a=b=\sqrt p$ reaches it. $\square$
 
-For example, $x+\frac1x\ge2$ for positive $x$, because the product of the two numbers is $1$. We saw this in A1.7.
+For example, $x+\frac1x\ge2$ for positive $x$, because the product of the two numbers is $1$. We saw this in Chapter A1.7.
 
 Sometimes $a=b$ is not possible, for example because $a$ and $b$ have to be different, or because they are integers with an odd sum. Then go back to $(a-b)^2$ and ask how small it can really be.
 
@@ -464,17 +464,17 @@ In the first case $5-2x=5$ gives $x=0$, and $0<1$ fits. In the middle the sum is
 
 {{ref:fig:trough}} shows the graph. Between the breakpoints it is flat. The distance picture explains this: if $x$ is between $1$ and $4$, the two distances together are the whole way from $1$ to $4$. Outside, we have to add a part twice.
 
-:::theorem thm-two | Two distances | theorem on two distances
+:::theorem thm-two | Two distances
 Let $a<b$. Then $|x-a|+|x-b|\ge b-a$ for every real $x$. Equality holds exactly for $a\le x\le b$.
 :::
 
-__Proof.__ By the triangle inequality of A1.8.3,
+__Proof.__ By the triangle inequality (A1.8.3),
 $$|x-a|+|b-x|\ge|(x-a)+(b-x)|=b-a.$$
 Equality holds exactly when $(x-a)(b-x)\ge0$. This means $a\le x\le b$. $\square$
 
 ### More points
 
-Where is $|x-1|+|x-2|+|x-6|$ smallest? Put the outer points together. By the {{ref:thm-two}}, $|x-1|+|x-6|\ge5$, and $5$ is reached for all $x$ from $1$ to $6$. The remaining distance $|x-2|$ is smallest for $x=2$, and $2$ lies between $1$ and $6$. So the least value is $5$, and only $x=2$ gives it.
+Where is $|x-1|+|x-2|+|x-6|$ smallest? Put the outer points together. By {{ref:thm-two}}, $|x-1|+|x-6|\ge5$, and $5$ is reached for all $x$ from $1$ to $6$. The remaining distance $|x-2|$ is smallest for $x=2$, and $2$ lies between $1$ and $6$. So the least value is $5$, and only $x=2$ gives it.
 
 This always works. Take the two outermost points as a pair, then the next two, and so on. With an odd number of points one point remains in the middle, and it is the best place. With an even number every point between the two middle ones is equally good.
 
@@ -551,7 +551,7 @@ Take the region with $x\ge0$, $y\ge0$, $y\le3$ and $x+y\le4$. Its corners are $(
 
 At the corners the values are $0$, $8$, $11$ and $9$. On the side from $(4,0)$ to $(1,3)$ the midpoint is $(2.5,1.5)$, and its value is $9.5$. This is the average of $8$ and $11$. It cannot be greater than both. The same happens on every segment.
 
-:::theorem thm-vert | Extreme values at corners | theorem on corners
+:::theorem thm-vert | Extreme values at corners
 Let a region be a polygon with its inside, described by inequalities of the form $ax+by\le c$. Then a linear expression $px+qy$ takes its greatest and its least value on the region at a corner.
 :::
 
@@ -1387,7 +1387,7 @@ The smallest sum uses $d=1,2,\dots,12$: $9\cdot40+42+44+48=494$.`
       q: String.raw`The region is described by $x>0$, $y>0$ and $x+y<5$. Does $x+y$ have a greatest value on it?`,
       choices: [String.raw`Yes, $5$.`, String.raw`No. The values come as near to $5$ as we like but never reach it.`, String.raw`Yes, $4$.`, String.raw`No, because the region is not bounded.`],
       answer: "B",
-      solution: String.raw`Every value is less than $5$. And no value is the greatest: if $x+y=5-d$ with $d>0$, then the point $\left(x+\frac d2,y\right)$ is in the region and has a greater value. So $5$ is a bound that is not reached. The {{ref:thm-vert}} needs $\le$, so that the sides and the corners belong to the region. For integers $x$ and $y$ the greatest value would be $4$.`
+      solution: String.raw`Every value is less than $5$. And no value is the greatest: if $x+y=5-d$ with $d>0$, then the point $\left(x+\frac d2,y\right)$ is in the region and has a greater value. So $5$ is a bound that is not reached. {{ref:thm-vert}} needs $\le$, so that the sides and the corners belong to the region. For integers $x$ and $y$ the greatest value would be $4$.`
     },
     "ex-07c": {
       kind: "example", slug: "2007-columbus-state-tournament-7",
@@ -1402,7 +1402,7 @@ For the last corner solve both equations. With $y=10-2x$ we get $6x+50-10x=40$, 
 |---|---|---|---|---|
 | $240x+160y$ | $0$ | $1200$ | $1400$ | $1280$ |
 
-By the {{ref:thm-vert}} the greatest value is $1400$, choice (A).`
+By {{ref:thm-vert}} the greatest value is $1400$, choice (A).`
     },
     "ex-mill": {
       kind: "example",
@@ -1597,7 +1597,7 @@ The set is $\{-4,0,4\}$, choice (B).`
     "r-24a": {
       kind: "practice", slug: "2024-amc-10b-5", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The sum of the first $k$ odd numbers is a square. How large does the sum of the changed numbers have to be?`],
-      solution: String.raw`The sum $1+3+\dots+99$ is $50^2=2500$: the $25$ pairs $1+99$, $3+97$ and so on are $100$ each. In general the first $k$ odd numbers have the sum $k^2$, which A1.9.1 proves. If the changed numbers have the sum $C$, the new value is $2500-2C$. So we need $C>1250$. To use few numbers, change the largest ones.
+      solution: String.raw`The sum $1+3+\dots+99$ is $50^2=2500$: the $25$ pairs $1+99$, $3+97$ and so on are $100$ each. In general the first $k$ odd numbers have the sum $k^2$, which Section A1.9.1 proves. If the changed numbers have the sum $C$, the new value is $2500-2C$. So we need $C>1250$. To use few numbers, change the largest ones.
 
 If we change the $k$ largest, the other $50-k$ numbers are the first odd numbers, and their sum is $(50-k)^2$. So we need $2500-(50-k)^2>1250$, or $(50-k)^2<1250$. Since $35^2=1225$ and $36^2=1296$, this means $50-k\le35$. So $k\ge15$, choice (B).`
     },

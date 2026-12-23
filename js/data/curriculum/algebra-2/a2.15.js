@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["algebra-2/A2.15"] = {
 
 {{item:open-ratio}}
 
-This chapter turns that observation into a tool. It names the six ratios of an acute angle (A2.15.1) and finds them exactly for $30^\circ$, $45^\circ$, $60^\circ$ and, by two constructions, for $15^\circ$, $18^\circ$, $36^\circ$ and their relatives (A2.15.2). It proves how the ratios grow and shrink as the angle grows (A2.15.3) and how any one of them determines all the others (A2.15.4). Then it uses them to solve right triangles, including figures that become right triangles once an altitude is drawn (A2.15.5), and to measure heights and distances (A2.15.6). Throughout, angles are measured in degrees and are acute, apart from the two endpoint values at $0^\circ$ and $90^\circ$; A2.16 defines the functions for every angle.
+This chapter turns that observation into a tool. It names the six ratios of an acute angle (A2.15.1) and finds them exactly for $30^\circ$, $45^\circ$, $60^\circ$ and, by two constructions, for $15^\circ$, $18^\circ$, $36^\circ$ and their relatives (A2.15.2). It proves how the ratios grow and shrink as the angle grows (A2.15.3) and how any one of them determines all the others (A2.15.4). Then it uses them to solve right triangles, including figures that become right triangles once an altitude is drawn (A2.15.5), and to measure heights and distances (A2.15.6). Throughout, angles are measured in degrees and are acute, apart from the two endpoint values at $0^\circ$ and $90^\circ$; Chapter A2.16 defines the functions for every angle.
 
 ### What you need
 
@@ -68,11 +68,11 @@ To find all six ratios from one, draw any right triangle with that ratio, comple
 | $60^\circ$ | $\frac{\sqrt3}2$ | $\frac12$ | $\sqrt3$ |
 | $90^\circ$ | $1$ | $0$ | undefined |
 
-The rows for $0^\circ$ and $90^\circ$ are not ratios of a triangle, which has no zero or right acute angle. They are the natural values from {{ref:fig:unit}}: as $\theta$ shrinks to $0^\circ$ the point $P$ moves to $(1,0)$, and as $\theta$ grows to $90^\circ$ it moves to $(0,1)$, where the ray never meets the line $x=1$. We use them as definitions: $\sin0^\circ=\cos90^\circ=0$, $\cos0^\circ=\sin90^\circ=1$, $\tan0^\circ=0$. A2.16 confirms them as the values of the functions of any angle.
+The rows for $0^\circ$ and $90^\circ$ are not ratios of a triangle, which has no zero or right acute angle. They are the natural values from {{ref:fig:unit}}: as $\theta$ shrinks to $0^\circ$ the point $P$ moves to $(1,0)$, and as $\theta$ grows to $90^\circ$ it moves to $(0,1)$, where the ray never meets the line $x=1$. We use them as definitions: $\sin0^\circ=\cos90^\circ=0$, $\cos0^\circ=\sin90^\circ=1$, $\tan0^\circ=0$. Chapter A2.16 confirms them as the values of the functions of any angle.
 
 There is no need to memorize the table: the two triangles produce it in a moment. Other angles take a construction.
 
-:::theorem thm-half | Halving an angle | half-angle construction
+:::theorem thm-half | Halving an angle | ; half-angle construction
 In a right triangle $ABC$ with the right angle at $C$, let $\theta=\angle A$, and extend $CA$ beyond $A$ to the point $D$ with $AD=AB$. Then $\angle ADB=\dfrac\theta2$, and
 $$\tan\frac\theta2=\frac{BC}{AC+AB}=\frac{\sin\theta}{1+\cos\theta}.$$
 :::
@@ -114,7 +114,7 @@ The ratio $\frac{1}{x}=\frac{1+\sqrt5}2$ is the golden ratio, which is why $ABC$
     "A2.15.3": {
       body: String.raw`How do the ratios change as the angle grows? In {{ref:fig:unit}}, as $\theta$ increases the point $P$ climbs the quarter circle, so $\sin\theta$ should increase and $\cos\theta$ decrease. The cleanest proof goes through the tangent.
 
-:::theorem thm-mono | Monotonicity and ranges | monotonicity of trigonometric ratios
+:::theorem thm-mono | Monotonicity and ranges | the monotonicity of trigonometric ratios
 On $0^\circ<\theta<90^\circ$, the sine and the tangent are increasing, and the cosine and the cotangent are decreasing. The values of $\sin\theta$ and $\cos\theta$ are exactly the numbers strictly between $0$ and $1$; the values of $\tan\theta$ and $\cot\theta$ are exactly the positive numbers.
 :::
 
@@ -151,23 +151,23 @@ Two inequalities follow from the triangle itself. Since $\cos\theta<1$, $\tan\th
     "A2.15.4": {
       body: String.raw`In the unit quarter circle, $P=(\cos\theta,\sin\theta)$ is at distance $1$ from $O$. That single fact, with the definitions, ties all six ratios together.
 
-:::theorem thm-pyth | The Pythagorean identities | Pythagorean identity
+:::theorem thm-pyth | The Pythagorean identities | the Pythagorean identity
 For every acute angle $\theta$,
 $$\begin{gathered}\sin^2\theta+\cos^2\theta=1,\\1+\tan^2\theta=\sec^2\theta,\qquad1+\cot^2\theta=\csc^2\theta.\end{gathered}$$
 They also hold at $0^\circ$ and $90^\circ$, wherever both sides are defined.
 :::
 
-__Proof.__ In a right triangle with legs $a$ (opposite $\theta$), $b$ (adjacent) and hypotenuse $c$, $a^2+b^2=c^2$. Divide by $c^2$, by $b^2$ and by $a^2$ in turn. At the endpoints, check the table of A2.15.2. $\square$
+__Proof.__ In a right triangle with legs $a$ (opposite $\theta$), $b$ (adjacent) and hypotenuse $c$, $a^2+b^2=c^2$. Divide by $c^2$, by $b^2$ and by $a^2$ in turn. At the endpoints, check the table of Section A2.15.2. $\square$
 
-Here $\sin^2\theta$ means $(\sin\theta)^2$. Together with $\tan\theta=\frac{\sin\theta}{\cos\theta}$, the reciprocal relations and the complementary-angle relations of A2.15.1, these identities let us rewrite any expression in the ratios of one angle in terms of a single ratio. The complementary-angle relations, collected:
+Here $\sin^2\theta$ means $(\sin\theta)^2$. Together with $\tan\theta=\frac{\sin\theta}{\cos\theta}$, the reciprocal relations and the complementary-angle relations (A2.15.1), these identities let us rewrite any expression in the ratios of one angle in terms of a single ratio. The complementary-angle relations, collected:
 
-:::theorem thm-co | Complementary angles | cofunction identities
+:::theorem thm-co | Complementary angles | the cofunction identities
 For $0^\circ\le\theta\le90^\circ$, wherever both sides are defined,
 $$\begin{gathered}\sin\left(90^\circ-\theta\right)=\cos\theta,\qquad\cos\left(90^\circ-\theta\right)=\sin\theta,\\\tan\left(90^\circ-\theta\right)=\cot\theta,\qquad\sec\left(90^\circ-\theta\right)=\csc\theta.\end{gathered}$$
 In particular $\tan\theta\tan\left(90^\circ-\theta\right)=1$.
 :::
 
-__Proof.__ For acute $\theta$, swap the roles of the two legs as in A2.15.1; at $0^\circ$ and $90^\circ$, read the table. $\square$
+__Proof.__ For acute $\theta$, swap the roles of the two legs as in Section A2.15.1; at $0^\circ$ and $90^\circ$, read the table. $\square$
 
 Four ways to use them:
 
@@ -232,7 +232,7 @@ __Bisectors and isosceles triangles.__ The bisector of an angle of a right trian
 
 To model a situation: draw the vertical and horizontal lines, mark the right angles, put each given angle at its vertex, and name the right triangles. A height is shared by every triangle that stands on it, and that shared side is usually the unknown to solve for.
 
-:::theorem thm-two | Two sightings | angle of elevation
+:::theorem thm-two | Two sightings | ; angle of elevation
 From two points $P$ and $Q$ on level ground, in line with the foot $F$ of a tower and on the same side of it, with $PQ=d$ and $Q$ nearer the tower, the angles of elevation of the top are $\alpha$ and $\beta$. Then $\alpha<\beta$ and the height of the tower is
 $$h=\frac d{\cot\alpha-\cot\beta}.$$
 :::
@@ -277,7 +277,7 @@ A ratio of two sides of a right triangle depends only on the acute angle ({{ref:
 
 ### Where this goes next
 
-A2.16 defines sine and cosine for every angle through the whole unit circle, in degrees and radians, and proves the addition formulas, which make the constructions of A2.15.2 into calculations. A2.17 derives the double-, half- and triple-angle formulas from them; the half-angle formula $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}$ is {{ref:thm-half}} again. G2.7 uses the ratios for the law of sines, the law of cosines and the area $\frac12ab\sin C$ in any triangle.
+Chapter A2.16 defines sine and cosine for every angle through the whole unit circle, in degrees and radians, and proves the addition formulas, which make the constructions of Section A2.15.2 into calculations. Chapter A2.17 derives the double-, half- and triple-angle formulas from them; the half-angle formula $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}$ is {{ref:thm-half}} again. Chapter G2.7 uses the ratios for the law of sines, the law of cosines and the area $\frac12ab\sin C$ in any triangle.
 
 ### Reference cards
 
@@ -361,7 +361,7 @@ The area of the equilateral triangle is $\frac{\sqrt3}4AE^2=2\sqrt3-3$: choice (
       answer: "1/4", prompt: "Enter the exact value.",
       solution: String.raw`$\sin15^\circ\cos15^\circ=\dfrac{\left(\sqrt6-\sqrt2\right)\left(\sqrt6+\sqrt2\right)}{16}=\dfrac{6-2}{16}=\dfrac14$.
 
-In {{ref:fig:half}}, $\sin15^\circ\cos15^\circ=\frac{BC\cdot CD}{BD^2}$, and twice the area of triangle $BCD$ over $BD^2$ is the same product. A2.17 will read the answer as $\frac12\sin30^\circ$.`
+In {{ref:fig:half}}, $\sin15^\circ\cos15^\circ=\frac{BC\cdot CD}{BD^2}$, and twice the area of triangle $BCD$ over $BD^2$ is the same product. Chapter A2.17 will read the answer as $\frac12\sin30^\circ$.`
     },
     "pp-gold": {
       kind: "practice",
@@ -532,7 +532,7 @@ choice (B). The same problem appears as 2015 Columbus State 44.`
 $$\pi\left(\frac3\pi\right)^2\cdot6\sin\theta=\frac{54\sin\theta}{\pi}=6,\qquad\sin\theta=\frac\pi9,$$
 choice (A).
 
-This assumes $\angle ABC$ is acute, as it is in the rhombus drawn with $\overline{AB}$ and $\overline{DC}$ to be taped. If it were obtuse, the height would use the acute angle $\angle BAD=180^\circ-\angle ABC$, and A2.16 shows that the two angles have the same sine, so the answer is the same.`
+This assumes $\angle ABC$ is acute, as it is in the rhombus drawn with $\overline{AB}$ and $\overline{DC}$ to be taped. If it were obtuse, the height would use the acute angle $\angle BAD=180^\circ-\angle ABC$, and Chapter A2.16 shows that the two angles have the same sine, so the answer is the same.`
     },
     "p-ahsme73": {
       kind: "practice", slug: "1973-ahsme-15",
@@ -660,7 +660,7 @@ taking the positive root since both are positive. Adding and subtracting, $\sin\
       kind: "practice",
       problem: String.raw`A right triangle has hypotenuse $10$ and an acute angle of $15^\circ$. Find its area.`,
       answer: "25/2", prompt: "Enter the exact value.",
-      solution: String.raw`The legs are $10\sin15^\circ$ and $10\cos15^\circ$, so the area is $50\sin15^\circ\cos15^\circ=50\cdot\frac14=\frac{25}2$, using the product found in A2.15.2.
+      solution: String.raw`The legs are $10\sin15^\circ$ and $10\cos15^\circ$, so the area is $50\sin15^\circ\cos15^\circ=50\cdot\frac14=\frac{25}2$, using the product found in Section A2.15.2.
 
 Another way: the altitude to the hypotenuse is $10\sin15^\circ\cos15^\circ=\frac52$, and $\frac12\cdot10\cdot\frac52=\frac{25}2$.`
     },
@@ -732,7 +732,7 @@ So $m+n+p=4+11+3=18$.`
       problem: String.raw`Find positive integers $a>b>c$ and $d$ with $\tan7.5^\circ=\sqrt a-\sqrt b+\sqrt c-d$, and give $a+b+c+d$.`,
       hints: [String.raw`Which angle is $7.5^\circ$ half of, and what do you know about that angle's sine and cosine?`],
       answer: "13", prompt: "Enter the integer.",
-      solution: String.raw`With $\theta=15^\circ$ in $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$ (proved in {{ref:rp-half}}) and the values of A2.15.2,
+      solution: String.raw`With $\theta=15^\circ$ in $\tan\frac\theta2=\frac{1-\cos\theta}{\sin\theta}$ (proved in {{ref:rp-half}}) and the values of Section A2.15.2,
 $$\tan7.5^\circ=\frac{1-\frac{\sqrt6+\sqrt2}4}{\frac{\sqrt6-\sqrt2}4}=\frac{4-\sqrt6-\sqrt2}{\sqrt6-\sqrt2}.$$
 Multiply the numerator and the denominator by $\sqrt6+\sqrt2$; the denominator becomes $6-2=4$, and
 $$\begin{aligned}&\left(4-\sqrt6-\sqrt2\right)\left(\sqrt6+\sqrt2\right)\\&\quad=4\sqrt6+4\sqrt2-\left(\sqrt6+\sqrt2\right)^2\\&\quad=4\sqrt6+4\sqrt2-8-4\sqrt3.\end{aligned}$$

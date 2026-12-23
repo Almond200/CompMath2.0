@@ -6,19 +6,19 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["algebra-2/A2.21"] = {
   title: "Matrices, Linear Systems and Linear Transformations",
   opening: {
-    body: String.raw`A2.16.5 turned the point $(x,y)$ through an angle $\theta$ about the origin with the rule
+    body: String.raw`Section A2.16.5 turned the point $(x,y)$ through an angle $\theta$ about the origin with the rule
 $$(x,y)\mapsto(x\cos\theta-y\sin\theta,\;x\sin\theta+y\cos\theta),$$
-and A2.10.4 moved the pair of terms $(a_n,a_{n-1})$ of a recurrence $a_{n+1}=pa_n+qa_{n-1}$ one step forward to $(pa_n+qa_{n-1},\,a_n)$. Both rules send $(x,y)$ to two expressions $ax+by$ and $cx+dy$, with no constant terms. Apply such a rule twice:
+and Section A2.10.4 moved the pair of terms $(a_n,a_{n-1})$ of a recurrence $a_{n+1}=pa_n+qa_{n-1}$ one step forward to $(pa_n+qa_{n-1},\,a_n)$. Both rules send $(x,y)$ to two expressions $ax+by$ and $cx+dy$, with no constant terms. Apply such a rule twice:
 
 {{item:open-first}}
 
-The rule applied twice is again a rule of the same kind, and its four coefficients come from the four we started with. This chapter records such a rule by its four coefficients, arranged in a square called a matrix, and finds the coefficients of a combined rule by multiplying matrices. A2.21.1 defines matrices and their product. A2.21.2 shows that one number, the determinant, measures how a rule changes areas. A2.21.3 undoes a rule and solves systems of two equations. A2.21.4 writes rotations and reflections as matrices and composes them. A2.21.5 takes powers, for recurrences and for counting walks in a graph. The extension sections A2.21.6 and A2.21.7 solve larger systems by elimination and compute $3\times3$ determinants.
+The rule applied twice is again a rule of the same kind, and its four coefficients come from the four we started with. This chapter records such a rule by its four coefficients, arranged in a square called a matrix, and finds the coefficients of a combined rule by multiplying matrices. Section A2.21.1 defines matrices and their product. Section A2.21.2 shows that one number, the determinant, measures how a rule changes areas. Section A2.21.3 undoes a rule and solves systems of two equations. Section A2.21.4 writes rotations and reflections as matrices and composes them. Section A2.21.5 takes powers, for recurrences and for counting walks in a graph. In the extension, Sections A2.21.6 and A2.21.7 solve larger systems by elimination and compute $3\times3$ determinants.
 
 ### What you need
 
 - Functions, composite functions and inverse functions (A2.1.5–A2.1.6, A2.8).
 - Linear systems in two and three unknowns (A1.2.3, A1.2.6).
-- Vectors and the determinant of two vectors as a signed area (G2.13.1, G2.13.4); in A2.21.7, the cross product and the volume of a parallelepiped (G2.14.2, G2.14.6).
+- Vectors and the determinant of two vectors as a signed area (G2.13.1, G2.13.4); in Section A2.21.7, the cross product and the volume of a parallelepiped (G2.14.2, G2.14.6).
 - The addition formulas and the rotation formula (A2.16.4–A2.16.5), and the double-angle formulas (A2.17.1).
 - Second-order linear recurrences (A2.10.4), and multiplication of complex numbers in polar form (A2.20.2).`
   },
@@ -32,9 +32,9 @@ $$A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}ax+by\\cx+dy\end{pmatrix}.$$
 A map $T$ of the plane is __linear__ when $T(\mathbf u+\mathbf v)=T(\mathbf u)+T(\mathbf v)$ and $T(k\mathbf v)=kT(\mathbf v)$ for all vectors $\mathbf u$, $\mathbf v$ and every number $k$.
 :::
 
-Each entry of $A\mathbf v$ is a row of $A$ times $\mathbf v$: the first row $(a,b)$ gives $ax+by$, the second $cx+dy$. The rule in {{ref:open-first}} is $\mathbf v\mapsto\begin{pmatrix}2&1\\1&1\end{pmatrix}\mathbf v$, and A2.16.5's turn is $\mathbf v\mapsto\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pmatrix}\mathbf v$.
+Each entry of $A\mathbf v$ is a row of $A$ times $\mathbf v$: the first row $(a,b)$ gives $ax+by$, the second $cx+dy$. The rule in {{ref:open-first}} is $\mathbf v\mapsto\begin{pmatrix}2&1\\1&1\end{pmatrix}\mathbf v$, and the turn through $\theta$ is $\mathbf v\mapsto\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pmatrix}\mathbf v$.
 
-:::theorem thm-columns | Linear maps are matrices | linear map, matrix of
+:::theorem thm-columns | Linear maps are matrices | ; linear map, matrix of
 A map $T$ of the plane is linear exactly when $T(\mathbf v)=A\mathbf v$ for some matrix $A$. The columns of $A$ are then $T(\mathbf e_1)$ and $T(\mathbf e_2)$.
 :::
 
@@ -54,7 +54,7 @@ So a linear map is known as soon as we know where it sends $\mathbf e_1$ and $\m
 
 Apply a matrix $B$ and then a matrix $A$. The combined map $\mathbf v\mapsto A(B\mathbf v)$ is linear, because each step is, so by {{ref:thm-columns}} it has a matrix, and its columns are the images of $\mathbf e_1$ and $\mathbf e_2$: $A$ times the first column of $B$, and $A$ times the second.
 
-:::definition def-product | The product of two matrices | product of matrices; identity matrix; power of a matrix
+:::definition def-product | The product of two matrices | ; product of matrices; identity matrix; power of a matrix
 The __product__ $AB$ is the matrix of the map $\mathbf v\mapsto A(B\mathbf v)$: first $B$, then $A$. Its columns are $A$ times the columns of $B$, so the entry in row $i$ and column $j$ of $AB$ is row $i$ of $A$ times column $j$ of $B$:
 $$\begin{pmatrix}a&b\\c&d\end{pmatrix}\begin{pmatrix}p&q\\r&s\end{pmatrix}=\begin{pmatrix}ap+br&aq+bs\\cp+dr&cq+ds\end{pmatrix}.$$
 The __identity__ $I=\begin{pmatrix}1&0\\0&1\end{pmatrix}$ is the matrix of the map that moves nothing. $A^n$ is $A$ applied $n$ times, and $A^0=I$.
@@ -64,14 +64,14 @@ For the opening's matrix,
 $$\begin{pmatrix}2&1\\1&1\end{pmatrix}^2=\begin{pmatrix}4+1&2+1\\2+1&1+1\end{pmatrix}=\begin{pmatrix}5&3\\3&2\end{pmatrix},$$
 the rule $(x,y)\mapsto(5x+3y,\,3x+2y)$ found in {{ref:open-first}}. Matrices of the same size are added entry by entry, and $kA$ multiplies every entry by $k$.
 
-:::theorem thm-rules | Rules for products | product of matrices, rules
+:::theorem thm-rules | Rules for products | ; product of matrices, rules
 For $2\times2$ matrices: $(AB)C=A(BC)$; $A(B+C)=AB+AC$ and $(A+B)C=AC+BC$; $AI=IA=A$; and $(kA)B=A(kB)=k(AB)$. In general $AB\ne BA$.
 :::
 
 __Proof.__ $(AB)C$ and $A(BC)$ are both the matrix of $\mathbf v\mapsto A(B(C\mathbf v))$, so they are equal by {{ref:thm-columns}}. For the first distributive law, $A\big((B+C)\mathbf v\big)=A(B\mathbf v+C\mathbf v)=AB\mathbf v+AC\mathbf v$ for every $\mathbf v$, by linearity; the second, and the rules for $I$ and $k$, are checked the same way. For the last statement one pair suffices: the shear $S=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ and the quarter turn $R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ give
 $$SR=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad RS=\begin{pmatrix}0&-1\\1&1\end{pmatrix}. \qquad\square$$
 
-{{ref:fig:order}} shows the two orders acting on the unit square. As with composite functions in A2.8, the order is read from right to left, and changing it usually changes the result. Some pairs do commute: every matrix commutes with $I$, with every multiple $kI$, and with its own powers.
+{{ref:fig:order}} shows the two orders acting on the unit square. As with composite functions in Chapter A2.8, the order is read from right to left, and changing it usually changes the result. Some pairs do commute: every matrix commutes with $I$, with every multiple $kI$, and with its own powers.
 
 {{fig:order}}
 
@@ -83,7 +83,7 @@ $$SR=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad RS=\begin{pmatrix}0&-1\\1&1\en
 
 A matrix with $m$ rows and $n$ columns, an $m\times n$ matrix, acts on a column of $n$ numbers and gives a column of $m$ numbers, each entry a row times the column. The product $AB$ is defined when $A$ has as many columns as $B$ has rows, by the same row-times-column rule. A system of $m$ linear equations in $n$ unknowns is a single equation $A\mathbf x=\mathbf b$: for example,
 $$\begin{gathered}2x+y-z=1,\quad x-3y+4z=0\\ \text{is}\quad\begin{pmatrix}2&1&-1\\1&-3&4\end{pmatrix}\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}.\end{gathered}$$
-A2.21.3 solves the square systems with two unknowns, and A2.21.6 the others.
+Section A2.21.3 solves the square systems with two unknowns, and Section A2.21.6 the others.
 
 ### Practice
 
@@ -96,7 +96,7 @@ A2.21.3 solves the square systems with two unknowns, and A2.21.6 the others.
 {{item:p-nilp}}`
     },
     "A2.21.2": {
-      body: String.raw`By {{ref:thm-columns}}, the matrix $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ sends the unit square, with corners $\mathbf 0$, $\mathbf e_1$, $\mathbf e_1+\mathbf e_2$, $\mathbf e_2$, to the parallelogram with corners $\mathbf 0$, $(a,c)$, $(a+b,c+d)$, $(b,d)$. G2.13.4 computed the area of such a parallelogram.
+      body: String.raw`By {{ref:thm-columns}}, the matrix $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ sends the unit square, with corners $\mathbf 0$, $\mathbf e_1$, $\mathbf e_1+\mathbf e_2$, $\mathbf e_2$, to the parallelogram with corners $\mathbf 0$, $(a,c)$, $(a+b,c+d)$, $(b,d)$. Section G2.13.4 computed the area of such a parallelogram.
 
 {{refresh:G2.13.4|The vectors $(3,0)$ and $(1,2)$ span a parallelogram. What changes if you list them in reverse order?|The base is $3$ and the height is $2$, so the area stays $6$. The signed area changes from $3\cdot2-0\cdot1=6$ to $1\cdot0-2\cdot3=-6$ because the orientation reverses.}}
 
@@ -108,7 +108,7 @@ The __determinant__ of $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ is $\det A=ad-bc
 
 The image of the unit square has area $|\det A|$. Every other figure is scaled by the same factor.
 
-:::theorem thm-area | The determinant scales area | determinant, area scale factor; orientation, reversed by a negative determinant
+:::theorem thm-area | The determinant scales area | ; determinant, area scale factor; orientation, reversed by a negative determinant
 For every matrix $A$ and all vectors $\mathbf u$, $\mathbf v$,
 $$\det(A\mathbf u,A\mathbf v)=\det A\cdot\det(\mathbf u,\mathbf v).$$
 Hence the map $\mathbf v\mapsto A\mathbf v$ multiplies the area of every triangle and every polygon by $|\det A|$. When $\det A>0$ it keeps the direction in which the vertices of a triangle run, and when $\det A<0$ it reverses it. When $\det A=0$ it sends the whole plane into one line through $\mathbf 0$, or to $\mathbf 0$ alone.
@@ -116,7 +116,7 @@ Hence the map $\mathbf v\mapsto A\mathbf v$ multiplies the area of every triangl
 
 __Proof.__ Let $\mathbf u=(p,r)$ and $\mathbf v=(q,s)$. Then $A\mathbf u=(ap+br,\,cp+dr)$ and $A\mathbf v=(aq+bs,\,cq+ds)$, and
 $$\begin{aligned}\det(A\mathbf u,A\mathbf v)&=(ap+br)(cq+ds)\\&\quad-(aq+bs)(cp+dr)\\&=ad(ps-qr)+bc(rq-sp)\\&=(ad-bc)(ps-qr),\end{aligned}$$
-since the terms $acpq$ and $bdrs$ cancel. A triangle with vertices $P$, $Q$, $R$ goes to the triangle $AP$, $AQ$, $AR$, whose sides from $AP$ are $A(Q-P)$ and $A(R-P)$. By G2.13.4 its signed area is $\frac12\det\big(A(Q-P),A(R-P)\big)=\det A\cdot\frac12\det(Q-P,R-P)$, which is the old signed area times $\det A$; the sign gives the direction of the vertices. A polygon is cut into triangles. If $\det A=0$, the two columns are parallel (G2.13.4), so every $A\mathbf v=x\,(a,c)+y\,(b,d)$ lies on the line through $\mathbf 0$ that contains them, or is $\mathbf 0$ if both columns are $\mathbf 0$. $\square$
+since the terms $acpq$ and $bdrs$ cancel. A triangle with vertices $P$, $Q$, $R$ goes to the triangle $AP$, $AQ$, $AR$, whose sides from $AP$ are $A(Q-P)$ and $A(R-P)$. Its signed area (G2.13.4) is $\frac12\det\big(A(Q-P),A(R-P)\big)=\det A\cdot\frac12\det(Q-P,R-P)$, which is the old signed area times $\det A$; the sign gives the direction of the vertices. A polygon is cut into triangles. If $\det A=0$, the two columns are parallel (G2.13.4), so every $A\mathbf v=x\,(a,c)+y\,(b,d)$ lies on the line through $\mathbf 0$ that contains them, or is $\mathbf 0$ if both columns are $\mathbf 0$. $\square$
 
 A region bounded by a curve, such as a disk, is approximated from inside and outside by polygons, so its area is multiplied by $|\det A|$ as well. This is the same assumption about area that is made for the disk.
 
@@ -124,7 +124,7 @@ A region bounded by a curve, such as a disk, is approximated from inside and out
 
 Composition multiplies the scale factors.
 
-:::theorem thm-detprod | The determinant of a product | determinant of a product
+:::theorem thm-detprod | The determinant of a product | ; determinant of a product
 For $2\times2$ matrices, $\det(AB)=\det A\cdot\det B$.
 :::
 
@@ -155,7 +155,7 @@ satisfies $AA^{-1}=A^{-1}A=I$, and $\mathbf v\mapsto A^{-1}\mathbf v$ is the inv
 
 __Proof.__ Multiplying out, both products are $\frac1{ad-bc}\begin{pmatrix}ad-bc&0\\0&ad-bc\end{pmatrix}=I$. Then $A(A^{-1}\mathbf v)=\mathbf v$ and $A^{-1}(A\mathbf v)=\mathbf v$, so the two maps undo each other. If $\det A=0$ and $AB=I$, then $\det A\det B=\det I=1$ by {{ref:thm-detprod}}, which is impossible; the same holds for $BA$. By {{ref:thm-area}} every image lies on one line, so the map is not onto. Finally $A\begin{pmatrix}d\\-c\end{pmatrix}=\begin{pmatrix}ad-bc\\0\end{pmatrix}$ and $A\begin{pmatrix}b\\-a\end{pmatrix}=\begin{pmatrix}0\\bc-ad\end{pmatrix}$, and both are $\mathbf 0$. If $A$ is not the zero matrix, one of these two vectors is not $\mathbf 0$; if $A$ is the zero matrix, every vector is sent to $\mathbf 0$. $\square$
 
-To undo two maps, undo the last one first: $(AB)^{-1}=B^{-1}A^{-1}$, as for functions in A2.8.4.
+To undo two maps, undo the last one first: $(AB)^{-1}=B^{-1}A^{-1}$, as for functions in Section A2.8.4.
 
 {{item:c-inv}}
 
@@ -163,7 +163,7 @@ To undo two maps, undo the last one first: $(AB)^{-1}=B^{-1}A^{-1}$, as for func
 
 The system $ax+by=e$, $cx+dy=f$ is the single equation $A\mathbf v=\mathbf w$ with $\mathbf w=(e,f)$.
 
-:::theorem thm-sys | Two linear equations in two unknowns | linear system, two equations; Cramer's rule
+:::theorem thm-sys | Two linear equations in two unknowns | ; linear system, two equations; Cramer's rule
 If $ad-bc\ne0$, the system $ax+by=e$, $cx+dy=f$ has exactly one solution,
 $$x=\frac{ed-bf}{ad-bc},\qquad y=\frac{af-ce}{ad-bc}.$$
 If $ad-bc=0$, it has no solution or infinitely many.
@@ -198,11 +198,11 @@ $$R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pma
 Moreover $R_\alpha R_\beta=R_{\alpha+\beta}$, $R_\theta^{-1}=R_{-\theta}$ and $\det R_\theta=1$.
 :::
 
-__Proof.__ The columns are as found above, and a rotation is linear: it carries the parallelogram that adds two vectors to the parallelogram on their images, and stretches a vector by $k$ only along its own line. (Equivalently, A2.16.5's formula has the form of {{ref:def-matrix}}.) Turning through $\beta$ and then through $\alpha$ is turning through $\alpha+\beta$, so $R_\alpha R_\beta=R_{\alpha+\beta}$, and $R_\theta R_{-\theta}=R_0=I$. The determinant is $\cos^2\theta+\sin^2\theta=1$. $\square$
+__Proof.__ The columns are as found above, and a rotation is linear: it carries the parallelogram that adds two vectors to the parallelogram on their images, and stretches a vector by $k$ only along its own line. (Equivalently, the rotation formula (A2.16.5) has the form of {{ref:def-matrix}}.) Turning through $\beta$ and then through $\alpha$ is turning through $\alpha+\beta$, so $R_\alpha R_\beta=R_{\alpha+\beta}$, and $R_\theta R_{-\theta}=R_0=I$. The determinant is $\cos^2\theta+\sin^2\theta=1$. $\square$
 
 Multiplying out $R_\alpha R_\beta$ and comparing its first column with that of $R_{\alpha+\beta}$ gives
 $$\begin{aligned}\cos(\alpha+\beta)&=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\\ \sin(\alpha+\beta)&=\sin\alpha\cos\beta+\cos\alpha\sin\beta:\end{aligned}$$
-A2.16's addition formulas are the product of two rotation matrices, entry by entry. Rotations about $\mathbf 0$ commute, as their angles add.
+The addition formulas (A2.16) are the product of two rotation matrices, entry by entry. Rotations about $\mathbf 0$ commute, as their angles add.
 
 Reflection in the $x$-axis is $F_0=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$. To reflect in the line $\ell$ through $\mathbf 0$ at the angle $\varphi$, turn $\ell$ onto the $x$-axis, reflect, and turn back: $F_\varphi=R_\varphi F_0R_{-\varphi}$ ({{ref:fig:refl}}).
 
@@ -219,13 +219,13 @@ $$\begin{aligned}F_0R_{-\varphi}&=\begin{pmatrix}c&s\\s&-c\end{pmatrix},\\ R_\va
 which is the stated matrix by the double-angle formulas (A2.17.1). Its determinant is $-\cos^22\varphi-\sin^22\varphi=-1$. Reflecting twice moves nothing, so $F_\varphi^2=I$. Finally, put $a=2\alpha$ and $b=2\beta$ and multiply $F_\alpha F_\beta$ entry by entry. The diagonal entries are $\cos a\cos b+\sin a\sin b=\cos(a-b)$ and $\sin a\sin b+\cos a\cos b=\cos(a-b)$; the lower-left entry is $\sin a\cos b-\cos a\sin b=\sin(a-b)$, and the upper-right entry is its negative. So
 $$F_\alpha F_\beta=\begin{pmatrix}\cos(a-b)&-\sin(a-b)\\ \sin(a-b)&\cos(a-b)\end{pmatrix}=R_{a-b}.\qquad\square$$
 
-The determinant separates the two kinds of map: a rotation keeps the direction in which a triangle's vertices run ($\det=1$) and a reflection reverses it ($\det=-1$). G2.12.4 found the same composition rule by geometry: two reflections in lines meeting at an angle $\gamma$ make a rotation through $2\gamma$.
+The determinant separates the two kinds of map: a rotation keeps the direction in which a triangle's vertices run ($\det=1$) and a reflection reverses it ($\det=-1$). Section G2.12.4 found the same composition rule by geometry: two reflections in lines meeting at an angle $\gamma$ make a rotation through $2\gamma$.
 
 {{item:c-refl}}
 
 Two other families are the __scalings__ $\begin{pmatrix}p&0\\0&q\end{pmatrix}$, which stretch the axes by $p$ and $q$, and the __shears__ $\begin{pmatrix}1&k\\0&1\end{pmatrix}$, which slide each horizontal line sideways by $k$ times its height. Neither keeps lengths in general. The maps that keep every length are exactly the two families above.
 
-:::theorem thm-iso | Linear maps that keep lengths | isometry, linear
+:::theorem thm-iso | Linear maps that keep lengths | ; isometry, linear
 A linear map of the plane keeps all lengths exactly when it is a rotation $R_\theta$ or a reflection $F_\varphi$.
 :::
 
@@ -277,7 +277,7 @@ Taking determinants, $F_{n+1}F_{n-1}-F_n^2=\det(Q^n)=(\det Q)^n=(-1)^n$ by {{ref
 
 A power of a matrix can be found without multiplying it out step by step.
 
-:::theorem thm-ch | The quadratic equation of a matrix | Cayley–Hamilton theorem, 2 by 2; trace of a matrix
+:::theorem thm-ch | The quadratic equation of a matrix | the Cayley–Hamilton theorem; trace of a matrix
 Let $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, with __trace__ $t=a+d$ and determinant $\Delta=ad-bc$. Then
 $$A^2=tA-\Delta I.$$
 Hence $A^n=p_nA-\Delta p_{n-1}I$ for $n\ge1$, where $p_0=0$, $p_1=1$ and $p_{n+1}=tp_n-\Delta p_{n-1}$.
@@ -300,7 +300,7 @@ The matrix $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ sends $(x,y)$ to $(ax-by,\,bx
 
 A __graph__ is a set of vertices, some pairs of which are joined by edges (C2.11 studies graphs in general). A __walk__ of length $k$ is a sequence of $k$ steps, each along an edge, and it may repeat vertices and edges. Number the vertices $1,2,\dots,m$. The __adjacency matrix__ is the $m\times m$ matrix whose entry in row $i$ and column $j$ is $1$ if $i$ and $j$ are joined and $0$ if not. Square matrices of any size multiply by the same row-times-column rule.
 
-:::theorem thm-walk | Counting walks with powers | walks, counted by matrix powers; adjacency matrix
+:::theorem thm-walk | Counting walks with powers | ; walks, counted by matrix powers; adjacency matrix
 Let $A$ be the adjacency matrix of a graph. For $k\ge1$, the entry in row $i$ and column $j$ of $A^k$ is the number of walks of length $k$ from vertex $i$ to vertex $j$.
 :::
 
@@ -329,7 +329,7 @@ Finding such directions in general belongs to a later course; no problem in this
     "A2.21.6": {
       body: String.raw`__Optional.__ A second-pass section: nothing later in this volume depends on it.
 
-A1.2.6 solved three equations in three unknowns by elimination. Here the same steps are written as operations on a table of numbers, so that we can say in advance how many solutions there are. The __augmented matrix__ of a system lists the coefficients of each equation in a row, with the constant after a bar:
+Section A1.2.6 solved three equations in three unknowns by elimination. Here the same steps are written as operations on a table of numbers, so that we can say in advance how many solutions there are. The __augmented matrix__ of a system lists the coefficients of each equation in a row, with the constant after a bar:
 $$\begin{gathered}x+y+z=1,\quad x+2y+3z=2\\ \leftrightarrow\ \left(\begin{array}{ccc|c}1&1&1&1\\1&2&3&2\end{array}\right).\end{gathered}$$
 Three __row operations__ change a system into one with the same solutions, because each can be undone by another of the same kind: swap two rows; multiply a row by a nonzero number; add a multiple of one row to another.
 
@@ -341,7 +341,7 @@ Bring the augmented matrix of a system in $n$ unknowns to echelon form, and let 
 
 __Proof.__ The row operations do not change the set of solutions. A row $0=c$ with $c\ne0$ cannot hold. Otherwise, work up from the last nonzero row. Each row determines its pivot unknown from the unknowns to its right, all of which are either free or already found, and it places no other condition on them. So every choice of the free unknowns extends in exactly one way. $\square$
 
-The number $r$ is the __rank__. Different sequences of row operations always give the same $r$, a fact we do not need: the count of solutions, which is what the theorem decides, does not depend on how we got there. For a square system of three equations, A2.21.7 states that the $3\times3$ determinant decides the count: exactly one solution when it is not $0$, and otherwise none or infinitely many. A system whose constants are all $0$ always has the solution $x=y=z=0$, so it has another solution exactly when $r<n$.
+The number $r$ is the __rank__. Different sequences of row operations always give the same $r$, a fact we do not need: the count of solutions, which is what the theorem decides, does not depend on how we got there. For a square system of three equations, Section A2.21.7 states that the $3\times3$ determinant decides the count: exactly one solution when it is not $0$, and otherwise none or infinitely many. A system whose constants are all $0$ always has the solution $x=y=z=0$, so it has another solution exactly when $r<n$.
 
 {{item:c-rank}}
 
@@ -366,13 +366,13 @@ Cramer's rule extends to three unknowns, with $3\times3$ determinants in place o
     "A2.21.7": {
       body: String.raw`__Optional.__ A second-pass section: nothing later in this volume depends on it.
 
-G2.14.6 defined the determinant of a $3\times3$ matrix $M$ with columns $\mathbf a$, $\mathbf b$, $\mathbf c$ as the triple product $\mathbf a\cdot(\mathbf b\times\mathbf c)$: the factor by which $M$ multiplies volumes, with a sign for orientation. Writing out the cross product (G2.14.2) gives the formula in the entries. With $M=\begin{pmatrix}a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3\end{pmatrix}$,
+Section G2.14.6 defined the determinant of a $3\times3$ matrix $M$ with columns $\mathbf a$, $\mathbf b$, $\mathbf c$ as the triple product $\mathbf a\cdot(\mathbf b\times\mathbf c)$: the factor by which $M$ multiplies volumes, with a sign for orientation. Writing out the cross product (G2.14.2) gives the formula in the entries. With $M=\begin{pmatrix}a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3\end{pmatrix}$,
 $$\begin{aligned}\det M&=a_1\begin{vmatrix}b_2&c_2\\b_3&c_3\end{vmatrix}-a_2\begin{vmatrix}b_1&c_1\\b_3&c_3\end{vmatrix}+a_3\begin{vmatrix}b_1&c_1\\b_2&c_2\end{vmatrix}\\&=a_1b_2c_3+a_2b_3c_1+a_3b_1c_2\\&\quad-a_1b_3c_2-a_2b_1c_3-a_3b_2c_1.\end{aligned}$$
 This is the __expansion__ down the first column. Each entry is multiplied by the $2\times2$ determinant left when its row and column are deleted, its __minor__, with the signs $+,-,+$. Each of the six products takes one entry from each row and one from each column.
 
 {{item:c-det3}}
 
-:::theorem thm-rowops | Rules for 3×3 determinants | determinant, row operations; transpose of a matrix; cofactor expansion
+:::theorem thm-rowops | Rules for 3×3 determinants | ; determinant, row operations; transpose of a matrix; cofactor expansion
 Let $M$ be a $3\times3$ matrix, and $M^{\mathsf T}$ its __transpose__, whose rows are the columns of $M$. Then:
 1. $\det M^{\mathsf T}=\det M$, so every rule for columns is also a rule for rows;
 2. swapping two columns changes the sign of the determinant;
@@ -393,7 +393,7 @@ Two more facts are stated without proof. First, $\det(MN)=\det M\det N$, because
 
 Turn the axes through $\theta$, so that the new unit vectors are the columns of $R_\theta$. A point with new coordinates $(X,Y)$ is then $X(\cos\theta,\sin\theta)+Y(-\sin\theta,\cos\theta)$, that is
 $$\begin{pmatrix}x\\y\end{pmatrix}=R_\theta\begin{pmatrix}X\\Y\end{pmatrix}.$$
-Substituting into a quadratic expression $ax^2+bxy+cy^2$ gives another quadratic expression in $X$ and $Y$. By A2.17.1, the term in $XY$ disappears when $\tan2\theta=\frac b{a-c}$ (or $\theta=45^\circ$ if $a=c$). The curve $ax^2+bxy+cy^2=k$ is then a familiar ellipse or hyperbola in the turned axes. Geometry III studies these curves.
+Substituting into a quadratic expression $ax^2+bxy+cy^2$ gives another quadratic expression in $X$ and $Y$. By the double-angle formulas (A2.17.1), the term in $XY$ disappears when $\tan2\theta=\frac b{a-c}$ (or $\theta=45^\circ$ if $a=c$). The curve $ax^2+bxy+cy^2=k$ is then a familiar ellipse or hyperbola in the turned axes. Geometry III studies these curves.
 
 {{item:ex-smt24}}
 
@@ -425,9 +425,9 @@ A linear rule of the plane is a matrix, and its columns are the images of $\math
 
 ### Where this goes next
 
-Try hiding a matrix calculation in an expression. For $x\ne0$, put $s=x+1/x$ and $u_n=x^n+x^{-n}$. Multiplication gives $su_n=u_{n+1}+u_{n-1}$, so the pair $(u_n,u_{n-1})$ advances to $(su_n-u_{n-1},u_n)$. Starting from $(s,2)$ gives $u_2=s^2-2$. In A3.1 the challenge comes one step earlier. Which combination of the given quantities should you call $s$?
+Try hiding a matrix calculation in an expression. For $x\ne0$, put $s=x+1/x$ and $u_n=x^n+x^{-n}$. Multiplication gives $su_n=u_{n+1}+u_{n-1}$, so the pair $(u_n,u_{n-1})$ advances to $(su_n-u_{n-1},u_n)$. Starting from $(s,2)$ gives $u_2=s^2-2$. In Chapter A3.1 the challenge comes one step earlier. Which combination of the given quantities should you call $s$?
 
-Volume III's A3.9.5 compares matrices with complex multiplication for repeated transformations, and C2.11.6 and Volume III's counting chapters count walks and states with matrices.
+Volume III's Section A3.9.5 compares matrices with complex multiplication for repeated transformations, and Section C2.11.6 and Volume III's counting chapters count walks and states with matrices.
 
 ### Reference cards
 
@@ -504,7 +504,7 @@ Comparing entries: $a=a+c$ gives $c=0$; $a+b=b+d$ gives $a=d$; the others then a
       kind: "checkpoint",
       q: String.raw`The matrix $\begin{pmatrix}3&1\\1&2\end{pmatrix}$ sends the unit square to a parallelogram. Find its area.`,
       answer: "5",
-      solution: String.raw`The parallelogram is spanned by the columns $(3,1)$ and $(1,2)$. By G2.13.4 its area is $|3\cdot2-1\cdot1|=5$.`
+      solution: String.raw`The parallelogram is spanned by the columns $(3,1)$ and $(1,2)$. Its area is $|3\cdot2-1\cdot1|=5$ (G2.13.4).`
     },
     "ex-ellipse": {
       kind: "example",
@@ -589,7 +589,7 @@ and $C=B+D$ is in the first quadrant automatically. So we count triples of posit
       kind: "checkpoint",
       q: String.raw`The point $(5,0)$ is reflected in the line $y=2x$. Find the $y$-coordinate of its image.`,
       answer: "4",
-      solution: String.raw`The line makes the angle $\varphi$ with $\tan\varphi=2$, so by A2.17.1 $\cos2\varphi=\frac{1-4}{1+4}=-\frac35$ and $\sin2\varphi=\frac{2\cdot2}{1+4}=\frac45$. The image of $(5,0)$ is $5$ times the first column of $F_\varphi$: $(-3,4)$. Check: the midpoint $(1,2)$ is on the line, and $(-8,4)$ is perpendicular to $(1,2)$.`
+      solution: String.raw`The line makes the angle $\varphi$ with $\tan\varphi=2$, so by the double-angle formulas (A2.17.1) $\cos2\varphi=\frac{1-4}{1+4}=-\frac35$ and $\sin2\varphi=\frac{2\cdot2}{1+4}=\frac45$. The image of $(5,0)$ is $5$ times the first column of $F_\varphi$: $(-3,4)$. Check: the midpoint $(1,2)$ is on the line, and $(-8,4)$ is perpendicular to $(1,2)$.`
     },
     "ex-amc24": {
       kind: "example", slug: "2024-amc-10a-13",
@@ -775,7 +775,7 @@ So $k=1$ or $k=-2$, and their sum is $-1$. For $k=1$ all three equations are $x+
     "p-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-38",
       answer: "sqrt(5)", prompt: "Enter the exact value.",
-      solution: String.raw`Write $(x,y)=(\cos\varphi,\sin\varphi)$. By A2.17.1, $x^2-y^2=\cos2\varphi$ and $4xy=2\sin2\varphi$, so the expression is $\cos2\varphi+2\sin2\varphi$, whose largest value is $\sqrt{1^2+2^2}=\sqrt5$ (A2.17.6). In turned axes with $\tan2\theta=\frac4{1-(-1)}=2$, the expression becomes $\sqrt5X^2-\sqrt5Y^2$, and the maximum on the unit circle is the coefficient $\sqrt5$, at $(X,Y)=(1,0)$.`
+      solution: String.raw`Write $(x,y)=(\cos\varphi,\sin\varphi)$. By the double-angle formulas (A2.17.1), $x^2-y^2=\cos2\varphi$ and $4xy=2\sin2\varphi$, so the expression is $\cos2\varphi+2\sin2\varphi$, whose largest value is $\sqrt{1^2+2^2}=\sqrt5$ (A2.17.6). In turned axes with $\tan2\theta=\frac4{1-(-1)}=2$, the expression becomes $\sqrt5X^2-\sqrt5Y^2$, and the maximum on the unit circle is the coefficient $\sqrt5$, at $(X,Y)=(1,0)$.`
     },
     "r-amc19": {
       kind: "practice", slug: "2019-amc-12b-3",
@@ -865,7 +865,7 @@ The sum is $260+580+328=1168$.`
       kind: "practice", slug: "2022-amc-10b-18",
       hints: [String.raw`Is it easier to count the systems with only the zero solution? When do three rows, as vectors, give only that?`, String.raw`Once two different nonzero rows are chosen, which vectors with entries $0$ and $1$ lie in the plane they span?`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By A2.21.6, a nonzero solution exists exactly when the three rows, as vectors in space, lie in a plane through the origin (or a line). Count the other systems. The first row is any of the $7$ nonzero vectors, and the second is any of the $6$ others. The two span a plane, and the third row must avoid the $0$–$1$ vectors in it: $\mathbf 0$, the two rows, and in most cases exactly one more. If the rows have disjoint supports (the positions of their ones), the fourth is their sum; if one support contains the other, it is their difference. Only when both rows have two ones and share one position, such as $(1,1,0)$ and $(0,1,1)$, is there no fourth vector: then $\alpha\mathbf r_1+\beta\mathbf r_2$ has entries $\alpha$, $\alpha+\beta$, $\beta$, which are $0$ or $1$ only for the three obvious choices. There are $6$ such ordered pairs and $42-6=36$ others, so
+      solution: String.raw`A nonzero solution exists exactly when the three rows, as vectors in space, lie in a plane through the origin or on a line (A2.21.6). Count the other systems. The first row is any of the $7$ nonzero vectors, and the second is any of the $6$ others. The two span a plane, and the third row must avoid the $0$–$1$ vectors in it: $\mathbf 0$, the two rows, and in most cases exactly one more. If the rows have disjoint supports (the positions of their ones), the fourth is their sum; if one support contains the other, it is their difference. Only when both rows have two ones and share one position, such as $(1,1,0)$ and $(0,1,1)$, is there no fourth vector: then $\alpha\mathbf r_1+\beta\mathbf r_2$ has entries $\alpha$, $\alpha+\beta$, $\beta$, which are $0$ or $1$ only for the three obvious choices. There are $6$ such ordered pairs and $42-6=36$ others, so
 $$6\cdot(8-3)+36\cdot(8-4)=30+144=174$$
 systems have only the zero solution, and $2^9-174=338$ have another: (B).`
     },
@@ -892,7 +892,7 @@ $M$ is not a multiple of $I$ (its lower left entry is $1$), so we need $t^2=\Del
       solution: String.raw`Day $n$'s walk is $\mathbf w_n=M^{n-1}\mathbf w_1$ with $\mathbf w_1=(5,0)$ and $M=\frac12R_{60^\circ}$. The partial sums satisfy $(I-M)(I+M+\cdots+M^{n-1})=I-M^n$, and $M^n=2^{-n}R_{60n^\circ}$ tends to $O$, so $P=(I-M)^{-1}\mathbf w_1$. Here
 $$I-M=\begin{pmatrix}\frac34&\frac{\sqrt3}4\\-\frac{\sqrt3}4&\frac34\end{pmatrix},$$
 $$\det(I-M)=\tfrac9{16}+\tfrac3{16}=\tfrac34.$$
-$I-M$ is $\sqrt{3/4}$ times a rotation, so $|(I-M)^{-1}\mathbf w_1|^2=\frac{|\mathbf w_1|^2}{3/4}=\frac{100}3$. So $OP^2=\frac{100}3$ and $m+n=103$. This is the complex geometric series $5\sum\left(\frac12e^{i\pi/3}\right)^k$ of A2.20, written with matrices.`
+$I-M$ is $\sqrt{3/4}$ times a rotation, so $|(I-M)^{-1}\mathbf w_1|^2=\frac{|\mathbf w_1|^2}{3/4}=\frac{100}3$. So $OP^2=\frac{100}3$ and $m+n=103$. This is the complex geometric series $5\sum\left(\frac12e^{i\pi/3}\right)^k$ of Chapter A2.20, written with matrices.`
     },
     "ch-pell": {
       kind: "practice", proof: true,

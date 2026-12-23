@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.6"] = {
   title: "Advanced Generating Functions and Coefficient Methods",
   opening: {
-    body: String.raw`C2.8 stored counts as the coefficients of a power series, multiplied series for independent choices, evaluated at $1$ and $-1$, used partial fractions and a second marker, and proved Euler's theorem by canceling factors. This chapter asks what a coefficient method is allowed to do: which substitutions keep the objects counted, when a series can be inverted, which cancellations are legal when only a remainder is wanted, and what a division costs.
+    body: String.raw`Chapter C2.8 stored counts as the coefficients of a power series, multiplied series for independent choices, evaluated at $1$ and $-1$, used partial fractions and a second marker, and proved Euler's theorem by canceling factors. This chapter asks what a coefficient method is allowed to do: which substitutions keep the objects counted, when a series can be inverted, which cancellations are legal when only a remainder is wanted, and what a division costs.
 
 {{item:e-open}}
 
@@ -38,7 +38,7 @@ $$a_{n,k}=\sum_j(-1)^{j-k}\binom jkN_{n,j}.$$
 
 __Proof.__ 1. Setting $y=1$ replaces each $y^k$ by $1$; setting $y=0$ keeps only the terms with $k=0$. 2. By the binomial theorem $(1+y)^k=\sum_j\binom kjy^j$, and $\binom kj$ is the number of ways to mark $j$ of the $k$ hits. For the converse, $F(x,y)=F\bigl(x,1+(y-1)\bigr)=\sum N_{n,j}x^n(y-1)^j$, and $[y^k](y-1)^j=(-1)^{j-k}\binom jk$. 3. Differentiating $y^k$ $r$ times gives $k(k-1)\cdots(k-r+1)y^{k-r}$; divided by $r!$ and evaluated at $y=1$ it is $\binom kr$. $\square$
 
-Part 2 is the inversion of marked counts from C3.2.1 written as a change of variable: the marked counts $N_{n,j}$ are easy because a marked hit is placed first and the rest is free, and the exact counts come back by substituting $y-1$.
+Part 2 is the inversion of marked counts from Section C3.2.1 written as a change of variable: the marked counts $N_{n,j}$ are easy because a marked hit is placed first and the rest is free, and the exact counts come back by substituting $y-1$.
 
 {{item:e-fixed}}
 
@@ -117,7 +117,7 @@ Let $f_1,f_2,\dots$ be series with $f_k=1+(\text{terms of degree at least }k)$. 
 
 __Proof.__ For $N\ge n$, $f_1\cdots f_{N+1}=f_1\cdots f_N+f_1\cdots f_N\,(f_{N+1}-1)$, and every term of the second product has degree at least $N+1>n$. $\square$
 
-C2.8 used this to cancel $\prod(1+x^k)=\prod\frac{1-x^{2k}}{1-x^k}$. The same cancellation with $d$ in place of $2$ gives a family of identities.
+Chapter C2.8 used this to cancel $\prod(1+x^k)=\prod\frac{1-x^{2k}}{1-x^k}$. The same cancellation with $d$ in place of $2$ gives a family of identities.
 
 :::theorem glaisher | Parts not divisible by d
 For each $d\ge2$ and $n$, the partitions of $n$ with no part divisible by $d$ are as many as the partitions of $n$ in which no part appears $d$ or more times. A bijection sends a part $m$ (with $d\nmid m$) appearing $e$ times, where $e=\sum_ie_id^i$ in base $d$, to the parts $md^i$ appearing $e_i$ times each.
@@ -133,7 +133,7 @@ The bijection does not keep the number of parts. A part $m$ appearing $e$ times 
 
 {{item:c-glaisher}}
 
-A product formula can also be checked against a recursion. C3.4.2 drew a partition with at most $a$ parts, each at most $b$, in an $a\times b$ rectangle, and proved that the area polynomials satisfy $G_{a,b}=G_{a,b-1}+q^bG_{a-1,b}$ with $G_{0,b}=G_{a,0}=1$.
+A product formula can also be checked against a recursion. Section C3.4.2 drew a partition with at most $a$ parts, each at most $b$, in an $a\times b$ rectangle, and proved that the area polynomials satisfy $G_{a,b}=G_{a,b-1}+q^bG_{a-1,b}$ with $G_{0,b}=G_{a,0}=1$.
 
 :::theorem gauss | The rectangle product
 $$G_{a,b}(q)=\prod_{i=1}^a\frac{1-q^{b+i}}{1-q^i}.$$
@@ -143,7 +143,7 @@ __Proof.__ Call the product $H_{a,b}$; then $H_{0,b}=1$ (an empty product) and $
 $$\begin{aligned}&H_{a,b}-H_{a,b-1}\\&\quad=\frac{\prod_{i=2}^a(1-q^{b+i-1})\cdot\bigl((1-q^{a+b})-(1-q^b)\bigr)}{\prod_{i=1}^a(1-q^i)}.\end{aligned}$$
 The last bracket is $q^b(1-q^a)$, and canceling $1-q^a$ leaves $q^b\prod_{i=1}^{a-1}\frac{1-q^{b+i}}{1-q^i}=q^bH_{a-1,b}$. So $H$ satisfies the recursion and the boundary values of $G$, and the two agree by induction on $a+b$. $\square$
 
-For $a=b=3$, the product $\frac{(1-q^4)(1-q^5)(1-q^6)}{(1-q)(1-q^2)(1-q^3)}$ expands to the polynomial $1+q+2q^2+3q^3+3q^4+3q^5+3q^6+2q^7+q^8+q^9$ found in C3.4 by the recursion. At $q=1$ each factor tends to $\frac{b+i}i$, and the product becomes $\binom{a+b}a$, the number of lattice paths.
+For $a=b=3$, the product $\frac{(1-q^4)(1-q^5)(1-q^6)}{(1-q)(1-q^2)(1-q^3)}$ expands to the polynomial $1+q+2q^2+3q^3+3q^4+3q^5+3q^6+2q^7+q^8+q^9$ found in Chapter C3.4 by the recursion. At $q=1$ each factor tends to $\frac{b+i}i$, and the product becomes $\binom{a+b}a$, the number of lattice paths.
 
 {{item:e-dice}}
 
@@ -166,7 +166,7 @@ The remainder of $F(x)$ on division by $x^m-1$ is $\sum_{r=0}^{m-1}S_rx^r$. The 
 
 __Proof.__ $x^k-x^r$ is divisible by $x^m-1$ when $k\equiv r\pmod m$, because $x^m\equiv1$ gives $x^k\equiv x^r$. So $F\equiv\sum_rS_rx^r$, and a polynomial of degree less than $m$ is its own remainder. For products, if $F\equiv R$ and $G\equiv T$ then $FG-RT=F(G-T)+(F-R)T$ is divisible by $x^m-1$. $\square$
 
-:::theorem filter | The roots-of-unity filter
+:::theorem filter | The roots-of-unity filter | the roots-of-unity filter
 Let $\omega=e^{2\pi i/m}$. Then
 $$S_r=\frac1m\sum_{j=0}^{m-1}\omega^{-jr}F(\omega^j).$$
 :::
@@ -188,7 +188,7 @@ Let $p$ be prime. For polynomials with integer coefficients, $(F+G)^p\equiv F^p+
 $$\binom nk\equiv\prod_i\binom{n_i}{k_i}\pmod p.$$
 :::
 
-__Proof.__ The binomial coefficients $\binom pj$ with $0<j<p$ are divisible by $p$, since $p$ divides $p!$ but not $j!(p-j)!$; this gives the first statement, and by induction on the number of terms $(\sum c_ix^i)^p\equiv\sum c_i^px^{ip}\equiv\sum c_ix^{ip}$, using $c^p\equiv c$ (Fermat). Then $(1+x)^n=\prod_i\bigl((1+x)^{p^i}\bigr)^{n_i}\equiv\prod_i(1+x^{p^i})^{n_i}$. Choosing $x^{k_ip^i}$ from the $i$-th factor, with $0\le k_i\le n_i<p$, gives each exponent $k$ at most once, because base-$p$ expansions are unique; so the coefficient of $x^k$ is $\prod\binom{n_i}{k_i}$, or $0$ if some digit $k_i$ exceeds $n_i$. This is the argument of N2.5.6. $\square$
+__Proof.__ The binomial coefficients $\binom pj$ with $0<j<p$ are divisible by $p$, since $p$ divides $p!$ but not $j!(p-j)!$; this gives the first statement, and by induction on the number of terms $(\sum c_ix^i)^p\equiv\sum c_i^px^{ip}\equiv\sum c_ix^{ip}$, using $c^p\equiv c$ (Fermat). Then $(1+x)^n=\prod_i\bigl((1+x)^{p^i}\bigr)^{n_i}\equiv\prod_i(1+x^{p^i})^{n_i}$. Choosing $x^{k_ip^i}$ from the $i$-th factor, with $0\le k_i\le n_i<p$, gives each exponent $k$ at most once, because base-$p$ expansions are unique; so the coefficient of $x^k$ is $\prod\binom{n_i}{k_i}$, or $0$ if some digit $k_i$ exceeds $n_i$. This is the argument of Section N2.5.6. $\square$
 
 Now the two methods can be compared. Modulo a prime $p$ that divides $m$, the filter's last step, dividing by $m$, is impossible; reducing modulo $x^m-1$ and modulo $p$ together is always possible, because it only multiplies and adds. One more rule: do not cancel a factor. Modulo $x^m-1$, the polynomial $1+x$ can be a factor of zero (for even $m$, $(1+x)(1-x+x^2-\cdots-x^{m-1})=1-x^m\equiv0$), so $(1+x)A\equiv(1+x)B$ does not give $A\equiv B$.
 

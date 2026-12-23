@@ -23,7 +23,7 @@ The two devices report the same kind of number, and the numbers they can report 
     "C3.11.1": {
       body: String.raw`### Choosing the sample space
 
-A ring of $n$ sites is colored, and rotations act on the colorings. C3.9.1 showed that a uniform coloring lands in a class with probability proportional to the class's size. To get a uniform class from uniform colorings, give each coloring a weight.
+A ring of $n$ sites is colored, and rotations act on the colorings. Section C3.9.1 showed that a uniform coloring lands in a class with probability proportional to the class's size. To get a uniform class from uniform colorings, give each coloring a weight.
 
 :::theorem orbitweight | Weights for uniform classes
 Let a group $G$ act on a finite set $X$ with $k$ orbits, and write $O(x)$ for the orbit of $x$. Then
@@ -235,7 +235,7 @@ In all $2+1+2+8=\boxed{13}$.`
       title: "Two routes to one count",
       answer: "579",
       problem: String.raw`Seven workers $0,\dots,6$ are assigned to seven tasks $0,\dots,6$, one each. Worker $i$ cannot do task $i$ or task $i+1$ (modulo $7$). In how many ways can this be done? Check your count modulo $7$ by a second route.`,
-      solution: String.raw`__The count.__ As in C3.8.2, the $14$ forbidden cells form a cycle in which neighbors share a row or a column. A set of $j\ge1$ of them can be used together in $\frac{14}j\binom{13-j}{j-1}$ ways, which is $14,77,210,294,196,49,2$ for $j=1,\dots,7$. With $(7-j)!$ ways to finish,
+      solution: String.raw`__The count.__ As in Section C3.8.2, the $14$ forbidden cells form a cycle in which neighbors share a row or a column. A set of $j\ge1$ of them can be used together in $\frac{14}j\binom{13-j}{j-1}$ ways, which is $14,77,210,294,196,49,2$ for $j=1,\dots,7$. With $(7-j)!$ ways to finish,
 $$\begin{aligned}N&=5040-14\cdot720+77\cdot120-210\cdot24\\&\quad+294\cdot6-196\cdot2+49\cdot1-2\cdot1\\&=\boxed{579}.\end{aligned}$$
 
 __The second route.__ Raise every worker's number and every task's number by $1$ modulo $7$. The rule does not change, so this turns each assignment into an assignment. Repeating it groups the assignments into sets of $7$, except for those that do not change at all, in which worker $i$ does task $i+c$ for one fixed $c$. The rule allows $c=2,3,4,5,6$, so there are $5$ of these and $N\equiv5\pmod7$. Indeed $579=7\cdot82+5$. An error in one term of the long sum would very likely fail this test.`
@@ -244,7 +244,7 @@ __The second route.__ Raise every worker's number and every task's number by $1$
       kind: "checkpoint",
       answer: "0",
       q: String.raw`Five students are to sit in five chairs, one each. Students $1$, $2$ and $3$ may use only chairs $1$ and $2$; students $4$ and $5$ may use any chair. In how many ways can they sit?`,
-      solution: String.raw`Three students share two chairs, so by C3.8.2 no seating exists: $\boxed0$, before any counting.`
+      solution: String.raw`Three students share two chairs, so by Hall's theorem (C3.8.2) no seating exists: $\boxed0$, before any counting.`
     },
     "e-modp": {
       kind: "example",
@@ -307,7 +307,7 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
       kind: "practice",
       title: "A changed rule",
       answer: "4/3",
-      problem: String.raw`Play the red and black game of C3.10.9 with $2$ red and $2$ black cards, but before you start you are told that the bottom card is black. What is the value of the game now, played well? Is the policy of C3.10.9 still right?`,
+      problem: String.raw`Play the red and black game of Section C3.10.9 with $2$ red and $2$ black cards, but before you start you are told that the bottom card is black. What is the value of the game now, played well? Is the policy of Section C3.10.9 still right?`,
       solution: String.raw`The known black card at the bottom is never worth turning, so the game is the same game played on the top three cards, $2$ red and $1$ black in random order. Its value is $V(2,1)=\boxed{\frac43}$, against $\frac23$ without the information. The old policy, which may turn the last card, is no longer optimal: the new state must record that the last card is known.`
     },
     "r-weight": {

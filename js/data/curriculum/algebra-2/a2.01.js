@@ -14,7 +14,7 @@ Sixteen pairs gave only eleven values. The pairs are a list, in which $(1,1)$ an
 
 Sections A2.1.1 and A2.1.2 say what a set is and how to write one down. Sections A2.1.3 and A2.1.4 compare sets and combine them; the one idea that runs through both is to decide, element by element, where each element goes. Sections A2.1.5 and A2.1.6 match the elements of one set with those of another, which is what a function is. The language is used by every later chapter of this book, starting with the next one.
 
-Think of the graph of $y=x^2$ from A1.6. A horizontal line at height $4$ meets it twice. If the inputs are $-2$ and $2$, how many outputs should you list? The answer depends on whether you are recording the two input-output pairs or just the set of values.
+Think of the graph of $y=x^2$ from Chapter A1.6. A horizontal line at height $4$ meets it twice. If the inputs are $-2$ and $2$, how many outputs should you list? The answer depends on whether you are recording the two input-output pairs or just the set of values.
 
 ### What you need
 
@@ -85,7 +85,7 @@ The part before the colon is easy to overlook. A careful solution writes the sol
 
 Listing the subsets of $\{a,b,c\}$ is easiest in an order that makes the pattern visible: first those without $c$, which are the four subsets of $\{a,b\}$, and then the same four with $c$ added. Adding one element to a set doubles its number of subsets. The same observation, made for every element at once, is the reason.
 
-:::theorem thm-subsets | Number of subsets | subset count
+:::theorem thm-subsets | Number of subsets | ; subset count
 A set with $n$ elements has exactly $2^n$ subsets. Of these, $2^n-1$ are proper, and when $n\ge1$, $2^n-2$ are nonempty and proper.
 :::
 
@@ -143,7 +143,7 @@ In words: "not (this or that)" is "not this and not that". Complements turn unio
 
 The numbers in {{ref:c-venn}} fit the diagram: the elements of $A\cup B$ fall into three disjoint regions, $x$ elements only in $A$, $y$ in both and $z$ only in $B$.
 
-:::theorem thm-union | Size of a union | union count
+:::theorem thm-union | Size of a union | ; union count
 For finite sets $A$ and $B$,
 $$|A\cup B|=|A|+|B|-|A\cap B|.$$
 In particular $|A\cup B|=|A|+|B|$ when $A$ and $B$ are disjoint.
@@ -178,7 +178,7 @@ The element-by-element idea of Section A2.1.3 extends to two sets. For two subse
     "A2.1.5": {
       body: String.raw`To compare two sets, we match their elements.
 
-:::definition def-mapping | Mapping | mapping
+:::definition def-mapping | Mapping | ; mapping
 A __mapping__ (or function) $f:A\to B$ from a set $A$ to a set $B$ assigns to each element $a$ of $A$ exactly one element $f(a)$ of $B$, its __image__. The set $A$ is the __domain__ of $f$. The __image__ of $f$ is the set $f(A)=\{f(a): a\in A\}$ of all values. For $b\in B$, the __preimage__ of $b$ is the set of all $a$ with $f(a)=b$.
 
 - $f$ is __one-to-one__ if different elements have different images: $f(a)=f(a')$ only when $a=a'$.
@@ -196,7 +196,7 @@ A __mapping__ (or function) $f:A\to B$ from a set $A$ to a set $B$ assigns to ea
 
 {{item:c-maps}}
 
-:::theorem thm-maps | Number of mappings | mapping count
+:::theorem thm-maps | Number of mappings | ; mapping count
 Let $|A|=m$ and $|B|=n$. There are $n^m$ mappings $A\to B$. If $m\le n$, exactly $n(n-1)(n-2)\cdots(n-m+1)$ of them are one-to-one; in particular there are $n!$ one-to-one correspondences from a set of $n$ elements to itself.
 :::
 
@@ -480,7 +480,7 @@ $$\begin{aligned}\sum_{a=1}^{6}2^{12-2a}&=2^{10}+2^8+2^6+2^4+2^2+2^0\\&=1365.\en
       title: "Neither one nor the other",
       solution: String.raw`"Subsets of neither $P=\{1,2,3,4,5\}$ nor $Q=\{4,5,6,7,8\}$" is a complement. Let $U$ be the set of all $2^8=256$ subsets of $\{1,\dots,8\}$, and let $\mathcal A$ and $\mathcal B$ be the families of subsets of $P$ and of $Q$. We want $|(\mathcal A\cup\mathcal B)^c|$.
 
-__The union.__ $|\mathcal A|=|\mathcal B|=2^5=32$. A set is a subset of both $P$ and $Q$ exactly when it is a subset of $P\cap Q=\{4,5\}$, so $|\mathcal A\cap\mathcal B|=2^2=4$. By the {{ref:thm-union}}, $|\mathcal A\cup\mathcal B|=32+32-4=60$.
+__The union.__ $|\mathcal A|=|\mathcal B|=2^5=32$. A set is a subset of both $P$ and $Q$ exactly when it is a subset of $P\cap Q=\{4,5\}$, so $|\mathcal A\cap\mathcal B|=2^2=4$. By {{ref:thm-union}}, $|\mathcal A\cup\mathcal B|=32+32-4=60$.
 
 The subsets of neither number $256-60=196$.
 
@@ -530,7 +530,7 @@ Dividing by $2$ is right only because no pair has $A=B$; in {{ref:ch-aime93}} th
     "p-amc19": {
       kind: "practice", slug: "2019-amc-10a-11",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$201^9=3^9\cdot67^9$, and its divisors are $3^a67^b$ with $0\le a,b\le9$. A divisor is a square when $a,b$ are even ($5\cdot5=25$ of them), a cube when $a,b\in\{0,3,6,9\}$ ($16$), and both when $a,b\in\{0,6\}$ ($4$). By the {{ref:thm-union}}, $25+16-4=37$, choice (C).`
+      solution: String.raw`$201^9=3^9\cdot67^9$, and its divisors are $3^a67^b$ with $0\le a,b\le9$. A divisor is a square when $a,b$ are even ($5\cdot5=25$ of them), a cube when $a,b\in\{0,3,6,9\}$ ($16$), and both when $a,b\in\{0,6\}$ ($4$). By {{ref:thm-union}}, $25+16-4=37$, choice (C).`
     },
     "c-image": {
       kind: "checkpoint",
@@ -785,7 +785,7 @@ So $a=0$ and $a=-4$: two values, choice (C).`
 __Counting.__ Choose $c$ ($7$ ways) and $K=I\setminus\{c\}$ with $|K|=k$ ($\binom6k$ ways). The $6-k$ elements outside $I$ go into $I=K\cup\{c\}$, and each element of $K$ must be hit by at least one of them. Let $g(k)$ count those choices.
 - $k=0$: all six go to $c$: $g=1$.
 - $k=1$: five elements into $\{c,u\}$, not all to $c$: $2^5-1=31$.
-- $k=2$: four elements into $\{c,u,v\}$, hitting both $u$ and $v$. The maps missing $u$ and those missing $v$ number $2^4$ each, and $1$ misses both, so by the {{ref:thm-union}} $3^4-(16+16-1)=50$.
+- $k=2$: four elements into $\{c,u,v\}$, hitting both $u$ and $v$. The maps missing $u$ and those missing $v$ number $2^4$ each, and $1$ misses both, so by {{ref:thm-union}} $3^4-(16+16-1)=50$.
 - $k=3$: three elements must hit three targets: $3!=6$.
 - $k\ge4$: fewer outside elements than elements of $K$; impossible.
 

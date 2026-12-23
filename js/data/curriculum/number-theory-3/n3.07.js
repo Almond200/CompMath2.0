@@ -21,7 +21,7 @@ So the solutions of $x^2-2y^2=7$ form at least two chains. Section 3 proves that
 
 ### What you need
 
-The chapter continues Pell's equation from N2.8.3 and N2.9.4, and uses the periods of N3.2.3 and the linear recurrences of C2.5.1.
+The chapter continues Pell's equation from Sections N2.8.3 and N2.9.4, and uses the periods of Section N3.2.3 and the linear recurrences of Section C2.5.1.
 
 - For a positive integer $D$ that is not a square, $x^2-Dy^2=1$ has a least solution in positive integers, which the continued fraction of $\sqrt D$ finds (N2.9.4).
 - $\left(x^2-Dy^2\right)\left(u^2-Dv^2\right)=(xu+Dyv)^2-D(xv+yu)^2$, so the product of two solutions is a solution (N2.8.3).
@@ -90,7 +90,7 @@ So the units between $1$ and a bound $B$ are found by a finite search: $y\sqrt D
     "N3.7.2": {
       body: String.raw`### The least unit generates
 
-A positive solution of $x^2-Dy^2=1$ exists for every non-square $D$; N2.9 produced one from the period of the continued fraction of $\sqrt D$. Among the solutions with $y\ge1$ take the one with the least $y$, and call $\varepsilon_1=x_1+y_1\sqrt D$ the __fundamental unit__ of norm $1$. By {{ref:unitpos}} it is also the least norm-one unit greater than $1$.
+A positive solution of $x^2-Dy^2=1$ exists for every non-square $D$; Chapter N2.9 produced one from the period of the continued fraction of $\sqrt D$. Among the solutions with $y\ge1$ take the one with the least $y$, and call $\varepsilon_1=x_1+y_1\sqrt D$ the __fundamental unit__ of norm $1$. By {{ref:unitpos}} it is also the least norm-one unit greater than $1$.
 
 :::theorem fund | The fundamental unit
 Let $D$ be a positive integer that is not a square, and let $\varepsilon_1$ be the least norm-one unit greater than $1$.
@@ -123,7 +123,7 @@ Part 2 also decides whether $x^2-Dy^2=-1$ has a solution, without the period: it
 
 {{item:e-34}}
 
-One more warning. N2.9 found solutions of $x^2-Dy^2=\pm1$ among the convergents of $\sqrt D$. A solution of $x^2-Dy^2=n$ with a larger $|n|$ need not be a convergent: $(3,1)$ solves $x^2-2y^2=7$, but the convergents of $\sqrt2$ are $1,\frac32,\frac75,\dots$, and $3$ is not among them. Section 3 finds those solutions by a different finite search.
+One more warning. Chapter N2.9 found solutions of $x^2-Dy^2=\pm1$ among the convergents of $\sqrt D$. A solution of $x^2-Dy^2=n$ with a larger $|n|$ need not be a convergent: $(3,1)$ solves $x^2-2y^2=7$, but the convergents of $\sqrt2$ are $1,\frac32,\frac75,\dots$, and $3$ is not among them. Section 3 finds those solutions by a different finite search.
 
 ### Practice
 
@@ -231,7 +231,7 @@ A congruence condition on the solutions becomes a condition on the index $k$ in 
     "N3.7.5": {
       body: String.raw`### The error of an approximation
 
-N2.9 measured how well $\frac xy$ approximates $\sqrt D$ through the continued fraction. The norm gives a second measure, exact and elementary.
+Chapter N2.9 measured how well $\frac xy$ approximates $\sqrt D$ through the continued fraction. The norm gives a second measure, exact and elementary.
 
 :::theorem approx | Approximations and norms
 Let $x$ and $y$ be positive integers and $N=x^2-Dy^2$.
@@ -775,7 +775,7 @@ __Modulo $216=8\cdot27$.__ The period of the pairs is $12$ modulo $8$ ($z(8)=6$,
       answer: "748",
       solution: String.raw`__The ninth term.__ $a_3=a_1+a_2$, and so on, give $a_9=F_7a_1+F_8a_2=13a_1+21a_2$. The sequence is nondecreasing exactly when $1\le a_1\le a_2$.
 
-__Two sequences.__ By the linear-family theorem of N3.6, the solutions of $13a_1+21a_2=k$ are $\left(a_1+21t,\ a_2-13t\right)$. Two solutions with $1\le a_1\le a_2$ differ by at least one step, so the smaller $a_1$ comes with $a_2\ge a_1+21+13=a_1+34$.
+__Two sequences.__ By the linear-family theorem (N3.6), the solutions of $13a_1+21a_2=k$ are $\left(a_1+21t,\ a_2-13t\right)$. Two solutions with $1\le a_1\le a_2$ differ by at least one step, so the smaller $a_1$ comes with $a_2\ge a_1+21+13=a_1+34$.
 
 __The least $k$.__ $a_1=1$ and $a_2=35$ give $k=13+735=\boxed{748}$, with the second sequence starting $22,22$.`
     },

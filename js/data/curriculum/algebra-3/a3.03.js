@@ -30,7 +30,7 @@ The chapter starts from what Algebra II proved about polynomials: Vieta's formul
 
 __Transform the roots.__ If a quantity is a sum or product over the roots of the same expression $g(r)$, find the polynomial whose roots are the numbers $g(r)$; the quantity is then a coefficient.
 
-:::theorem thm-transform | Polynomials with transformed roots | root transformations
+:::theorem thm-transform | Polynomials with transformed roots | ; root transformations
 Let $P(x)=\prod_{i=1}^n(x-r_i)$. Then
 - $P(x-h)$ has roots $r_i+h$;
 - $x^nP(1/x)=\prod(1-r_ix)$ has roots $\frac1{r_i}$ for the nonzero $r_i$; its degree is $n$ minus the number of $r_i$ equal to $0$;
@@ -40,7 +40,7 @@ Let $P(x)=\prod_{i=1}^n(x-r_i)$. Then
 
 Each part is a substitution: $y$ is a root of the new polynomial exactly when the corresponding $x$ is a root of $P$. For the squares, $P(\sqrt x)P(-\sqrt x)=\prod(\sqrt x-r_i)(-\sqrt x-r_i)=\prod(r_i^2-x)$, which is $(-1)^n\prod(x-r_i^2)$; it is a polynomial in $x$ because it is unchanged when $\sqrt x$ is replaced by $-\sqrt x$. For the general case, $Q(y)=\prod_i\bigl((\alpha-r_i\gamma)y+(\beta-r_i\delta)\bigr)$. A factor with $r_i\ne\frac\alpha\gamma$ is linear and vanishes exactly at the $y$ with $h(y)=r_i$. A factor with $r_i=\frac\alpha\gamma$ is the nonzero constant $\beta-r_i\delta$ (it is zero only if $\alpha\delta=\beta\gamma$), so it contributes no root and lowers the degree.
 
-__Restrictions.__ The theorem says exactly which roots survive, and the practical check is the degree. Clearing denominators never __adds__ a root in these cases. At the pole $y=-\frac\delta\gamma$, every factor is $\beta-\frac{\alpha\delta}\gamma\ne0$, so $Q$ does not vanish there. But clearing denominators can __lose__ roots: an $r_i$ that $h$ cannot reach (for $y=\frac1x$, the root $r_i=0$) simply disappears. So if the new polynomial has degree less than $n$, some $r_i$ was excluded, and a sum over "all the $g(r_i)$" is not defined for it. Other substitutions behave differently. Squaring to remove a radical, as in A3.3.6, __can__ add roots: the new equation also holds where the radical takes its other sign. Then the extra roots must be identified and set aside.
+__Restrictions.__ The theorem says exactly which roots survive, and the practical check is the degree. Clearing denominators never __adds__ a root in these cases. At the pole $y=-\frac\delta\gamma$, every factor is $\beta-\frac{\alpha\delta}\gamma\ne0$, so $Q$ does not vanish there. But clearing denominators can __lose__ roots: an $r_i$ that $h$ cannot reach (for $y=\frac1x$, the root $r_i=0$) simply disappears. So if the new polynomial has degree less than $n$, some $r_i$ was excluded, and a sum over "all the $g(r_i)$" is not defined for it. Other substitutions behave differently. Squaring to remove a radical, as in Section A3.3.6, __can__ add roots: the new equation also holds where the radical takes its other sign. Then the extra roots must be identified and set aside.
 
 {{item:ex-hmmt09}}
 
@@ -94,7 +94,7 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 {{item:p-hmmt03}}` },
     "A3.3.2": { body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
 
-:::theorem thm-parity | Crossing and touching | odd and even multiplicity
+:::theorem thm-parity | Crossing and touching | ; odd and even multiplicity
 Let $r$ be a real root of multiplicity $m$ of a polynomial $P$ with real coefficients. If $m$ is odd, $P$ changes sign at $r$: the graph crosses the axis. If $m$ is even, $P$ has the same sign on both sides of $r$, close to $r$: the graph touches the axis without crossing.
 :::
 
@@ -104,7 +104,7 @@ So "repeated root" and "touching" are not the same. A double root touches ({{ref
 
 {{fig:touch}}
 
-:::theorem thm-double | Detecting a repeated root | double root by comparing coefficients
+:::theorem thm-double | Detecting a repeated root | ; double root by comparing coefficients
 $r$ is a root of multiplicity at least $2$ of $P$ exactly when $P(x)=(x-r)^2S(x)$ for a polynomial $S$. Equivalently, writing $P(x)=(x-r)Q(x)$, both $P(r)=0$ and $Q(r)=0$.
 :::
 
@@ -133,14 +133,14 @@ __When equality has two explanations.__ On $0\le x\le2$ the polynomial $x(x-1)^2
 {{item:p-own-k}}` },
     "A3.3.3": { body: String.raw`A polynomial of degree at most $n$ is pinned down by its values at $n+1$ points. Two consequences carry most problems: an unknown polynomial can be rebuilt from values, and the difference of two candidates is a polynomial with many known roots.
 
-:::theorem thm-interp | Lagrange interpolation | Lagrange interpolation
+:::theorem thm-interp | Lagrange interpolation | = Lagrange interpolation
 Given distinct $x_0,\dots,x_n$ and any $y_0,\dots,y_n$, there is exactly one polynomial $P$ of degree at most $n$ with $P(x_i)=y_i$ for every $i$, namely
 $$P(x)=\sum_{i=0}^ny_i\prod_{j\ne i}\frac{x-x_j}{x_i-x_j}.$$
 :::
 
 Each product is $1$ at $x_i$ and $0$ at the other nodes, so the sum takes the right values. If $P$ and $\tilde P$ both work, $P-\tilde P$ has degree at most $n$ and $n+1$ roots, so it is the zero polynomial.
 
-In contests the formula is rarely evaluated. The useful move is the second half of the proof, already met in A2.13.3: __build a polynomial that vanishes at the nodes__. If $P(m)=y_m$ for many $m$ and the $y_m$ follow a pattern $g(m)$, look at $Q(x)=P(x)-g(x)$ or a variant that is a polynomial, write $Q$ as a constant times $\prod(x-m)$, and find the constant from one more fact.
+In contests the formula is rarely evaluated. The useful move is the second half of the proof, already met in Section A2.13.3: __build a polynomial that vanishes at the nodes__. If $P(m)=y_m$ for many $m$ and the $y_m$ follow a pattern $g(m)$, look at $Q(x)=P(x)-g(x)$ or a variant that is a polynomial, write $Q$ as a constant times $\prod(x-m)$, and find the constant from one more fact.
 
 An extra value tests the data. A quadratic taking $1,2,5$ at $0,1,2$ must equal $x^2+1$. A report of $11$ at $3$ contradicts the degree bound. Adding a cubic term could fit the report but would change the question.
 
@@ -150,7 +150,7 @@ An extra value tests the data. A quadratic taking $1,2,5$ at $0,1,2$ must equal 
 
 For equally spaced arguments, take differences: $\Delta f(x)=f(x+1)-f(x)$, and $\Delta^{j+1}f=\Delta(\Delta^jf)$.
 
-:::theorem thm-diff | Differences of a polynomial | finite differences
+:::theorem thm-diff | Differences of a polynomial | ; finite differences
 Let $f$ be a polynomial of degree $d\ge1$ with leading coefficient $a$, and use step $1$. Then $\Delta f$ is a polynomial of degree $d-1$ with leading coefficient $da$. So $\Delta^df$ is the constant $d!\,a\ne0$, and every higher difference is $0$. Conversely, if a sequence $u_1,u_2,\dots$ has $\Delta^{d+1}u_n=0$ for all $n$, then
 $$u_n=\sum_{j=0}^d\binom{n-1}j\Delta^ju_1,$$
 a polynomial in $n$ of degree at most $d$, of degree exactly $d$ when the constant $\Delta^du$ is not $0$.
@@ -179,7 +179,7 @@ __A spare measurement.__ Three values determine a polynomial of degree at most t
 {{item:p-lehigh08}}` },
     "A3.3.4": { body: String.raw`Polynomials can be reduced modulo a polynomial just as integers are reduced modulo an integer: $A\equiv B\pmod D$ means $D$ divides $A-B$. Every $A$ is congruent to exactly one remainder of degree less than $\deg D$.
 
-:::theorem thm-rem | Remainders from roots | remainder theorem, general form
+:::theorem thm-rem | Remainders from roots | the remainder theorem
 Let $D$ have degree $k\ge1$ and $k$ __distinct__ roots $d_1,\dots,d_k$, complex roots included; that is, $D$ has no repeated root. Then the remainder of $A$ on division by $D$ is the unique polynomial $R$ of degree less than $k$ with $R(d_i)=A(d_i)$ for every $i$. In particular $D$ divides $A$ exactly when $A(d_i)=0$ for every $i$.
 :::
 
@@ -225,7 +225,7 @@ Subtract two proposed answers in the last example. The difference must have a do
 {{item:p-amc17}}` },
     "A3.3.5": { body: String.raw`An identity between polynomials, true for all $x$, can be used in three ways: plug in well-chosen values, compare degrees and leading coefficients, or compare all coefficients. Behind all three is one fact.
 
-:::theorem thm-zero | Polynomials with too many roots | identity principle
+:::theorem thm-zero | Polynomials with too many roots | the identity principle
 A polynomial of degree at most $n$ with more than $n$ roots is the zero polynomial. Hence two polynomials that agree at infinitely many points (or at more points than their degrees) are identical, coefficient by coefficient.
 :::
 
@@ -244,7 +244,7 @@ The usual order of attack on an identity such as $P(P(x))=\dots$:
 
 ### The freedom in a shift
 
-For $P(x+1)-P(x)=2x+1$, the degree drop in A3.3.3 forces a quadratic. Subtract $x^2$ and the difference becomes zero. The residual polynomial is constant, since a positive degree would give a nonzero difference. Thus every $x^2+C$ works. For arbitrary real functions we can add any function of period one, such as $\cos(2\pi x)$. Conversely subtracting $x^2$ forces exactly that periodicity.
+For $P(x+1)-P(x)=2x+1$, the degree drop in Section A3.3.3 forces a quadratic. Subtract $x^2$ and the difference becomes zero. The residual polynomial is constant, since a positive degree would give a nonzero difference. Thus every $x^2+C$ works. For arbitrary real functions we can add any function of period one, such as $\cos(2\pi x)$. Conversely subtracting $x^2$ forces exactly that periodicity.
 
 {{item:period}}
 
@@ -263,7 +263,7 @@ To find a polynomial with rational (or integer) coefficients having $\alpha=\sqr
 
 Squaring produces __a__ polynomial with root $\alpha$. It is the polynomial of least degree only if no polynomial of smaller degree with rational coefficients has $\alpha$ as a root. That has to be shown, and squaring can add roots (here the other sign choices $\pm\sqrt a\pm\sqrt b$). The tool is the following fact.
 
-:::lemma lem-indep | Square roots of two primes | independence of 1, √p, √q, √(pq)
+:::lemma lem-indep | Square roots of two primes | ; independence of 1, √p, √q, √(pq)
 Let $p$ and $q$ be different primes. If $u+v\sqrt p+w\sqrt q+t\sqrt{pq}=0$ with $u,v,w,t$ rational, then $u=v=w=t=0$.
 :::
 

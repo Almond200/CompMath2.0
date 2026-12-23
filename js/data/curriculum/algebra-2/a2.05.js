@@ -36,7 +36,7 @@ Increasing in this book always means strictly increasing. The definition is a st
 
 Few functions are proved monotonic from the definition. Most are built from ones already known.
 
-:::theorem thm-rules | Rules for monotonic functions | rules for monotonic functions
+:::theorem thm-rules | Rules for monotonic functions
 Let $f$ and $g$ be defined on an interval $I$.
 1. If $f$ and $g$ are increasing on $I$, so is $f+g$; and $cf$ is increasing for every constant $c>0$.
 2. If $f$ is increasing on $I$, then $-f$ is decreasing on $I$; if moreover $f>0$ on $I$, then $\dfrac1f$ is decreasing on $I$.
@@ -51,7 +51,7 @@ The theorem says nothing about $f-g$ or $fg$, and they need not be monotonic: $x
 
 ### Three uses
 
-:::theorem thm-once | What monotonicity gives | uses of monotonicity
+:::theorem thm-once | What monotonicity gives | ; uses of monotonicity
 Let $f$ be monotonic on an interval $I$, and let $u$ and $v$ be in $I$.
 1. If $f(u)=f(v)$, then $u=v$. So $f$ takes each value at most once on $I$.
 2. If $f$ is increasing on $I$, then $f(u)<f(v)$ exactly when $u<v$. If $f$ is decreasing on $I$, then $f(u)<f(v)$ exactly when $u>v$.
@@ -84,7 +84,7 @@ A composite is handled by part 3 of {{ref:thm-rules}}: find where the inner func
 
 The values at $x$ and $-x$ were opposite because every term of $x^3+5x$ has an odd power. For $x^4-3x^2$ they would be equal. These two behaviors have names.
 
-:::definition def-parity | Even and odd functions | even function
+:::definition def-parity | Even and odd functions | ; even function
 Let $f$ have a domain $D$ that is symmetric about $0$: whenever $x$ is in $D$, so is $-x$. Then $f$ is __even__ if $f(-x)=f(x)$ for every $x$ in $D$, and __odd__ if $f(-x)=-f(x)$ for every $x$ in $D$.
 :::
 
@@ -98,7 +98,7 @@ The graph shows each property at a glance ({{ref:fig:parity}}). A point $(x,y)$ 
 
 {{fig:parity}}
 
-:::theorem thm-parity | Algebra of even and odd functions | algebra of parity
+:::theorem thm-parity | Algebra of even and odd functions | ; algebra of parity
 Let $f$ and $g$ have the same domain, symmetric about $0$.
 1. A sum of even functions is even and a sum of odd functions is odd.
 2. A product of two even functions or of two odd functions is even; a product of an even and an odd function is odd.
@@ -131,7 +131,7 @@ Parity relates the value at $-x$ to the value at $x$, so a value at one point gi
 
 The other half, $\dfrac{(x+1)^3-(1-x)^3}2=x^3+3x$, is odd, and the two halves add up to $(x+1)^3$. Nothing in that computation used the cube.
 
-:::theorem thm-decomp | Even and odd parts | even and odd parts
+:::theorem thm-decomp | Even and odd parts | ; even and odd parts
 Let $f$ have a domain $D$ symmetric about $0$. Then $f=E+O$, where
 $$\begin{gathered}E(x)=\frac{f(x)+f(-x)}2\quad\text{is even,}\\O(x)=\frac{f(x)-f(-x)}2\quad\text{is odd.}\end{gathered}$$
 This is the only way to write $f$ as an even function plus an odd function on $D$.
@@ -143,7 +143,7 @@ The proof is the method: to separate the parts, write the equation at $x$ and at
 
 For a polynomial the even part is the sum of its even-power terms and the odd part the sum of its odd-power terms, by {{ref:thm-parity}}, part 3, and uniqueness. Two consequences are used constantly.
 
-:::corollary cor-coef | Even and odd coefficients | coefficient sums
+:::corollary cor-coef | Even and odd coefficients | ; coefficient sums
 Let $p(x)=a_0+a_1x+\dots+a_nx^n$.
 1. $a_0+a_2+a_4+\cdots=\dfrac{p(1)+p(-1)}2$ and $a_1+a_3+a_5+\cdots=\dfrac{p(1)-p(-1)}2$.
 2. $p$ is an even function exactly when every odd-power coefficient is $0$, and an odd function exactly when every even-power coefficient is $0$.
@@ -180,7 +180,7 @@ When a problem gives $f+g$ with $f$ even and $g$ odd, the substitution $x\to-x$ 
 
 The reflection in the vertical line $x=a$ sends a point $(x,y)$ to $(2a-x,y)$: the same height, and the same distance from the line on the other side. The half-turn about the point $(a,b)$ sends $(x,y)$ to $(2a-x,2b-y)$, since $(a,b)$ is the midpoint of the two.
 
-:::theorem thm-sym | Symmetry about a line and a point | symmetry of a graph
+:::theorem thm-sym | Symmetry about a line and a point | ; symmetry of a graph
 Let $f$ be defined on a domain $D$ that is symmetric about $a$: whenever $a+t$ is in $D$, so is $a-t$.
 1. The graph of $f$ is symmetric in the line $x=a$ exactly when $f(a+t)=f(a-t)$ for every $t$, that is, $f(2a-x)=f(x)$ for every $x$ in $D$. Equivalently, $g(t)=f(a+t)$ is even.
 2. The graph of $f$ is symmetric about the point $(a,b)$ exactly when $f(a+t)+f(a-t)=2b$ for every $t$, that is, $f(x)+f(2a-x)=2b$. Equivalently, $g(t)=f(a+t)-b$ is odd.
@@ -194,7 +194,7 @@ A shift turns the general case into the one at the origin, so everything in Sect
 
 Every quadratic has an axis. Every cubic has a center.
 
-:::corollary cor-cubic | Center of a cubic | center of a cubic
+:::corollary cor-cubic | Center of a cubic | ; center of a cubic
 Let $f(x)=ax^3+bx^2+cx+d$ with $a\ne0$, and let $h=-\dfrac b{3a}$. Then the graph of $f$ is symmetric about the point $(h,f(h))$.
 :::
 
@@ -239,7 +239,7 @@ The condition on the domain says that the domain is unchanged by shifts of $T$; 
 
 ### Combining periods
 
-:::theorem thm-periods | Periods combine | combining periods
+:::theorem thm-periods | Periods combine | ; combining periods
 Let $f$ be periodic.
 1. If $T$ is a period, then $f(x+nT)=f(x)$ for every integer $n$ and every $x$ in the domain; so every positive multiple of $T$ is a period.
 2. If $S$ and $T$ are periods with $S>T$, then $S+T$ and $S-T$ are periods.
@@ -273,7 +273,7 @@ The last observation in that Example, that an even function with period $4$ is a
 
 {{item:c-rel}}
 
-:::theorem thm-rel | Relations that force a period | relations that force a period
+:::theorem thm-rel | Relations that force a period | ; relations that force a period
 Let $f$ be defined for all real $x$, and let $a<b$.
 1. If $f(x+k)=-f(x)$ for every $x$, where $k>0$, then $2k$ is a period. The same holds if $f$ is never $0$ and $f(x+k)=\dfrac1{f(x)}$ for every $x$.
 2. If the graph of $f$ is symmetric in the lines $x=a$ and $x=b$, then $2(b-a)$ is a period.

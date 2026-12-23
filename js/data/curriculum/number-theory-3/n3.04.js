@@ -15,7 +15,7 @@ Number Theory II proved that $\varphi$, $\tau$ and $\sigma$ are multiplicative, 
 
 ### What you need
 
-The chapter uses N2.4 throughout, the residues of powers (N2.2) and the bounding of N2.8.4.
+The chapter builds on Chapter N2.4 throughout, the residues of powers (N2.2) and the bounding of Section N2.8.4.
 
 - A function $f$ on the positive integers is __multiplicative__ when $f(1)=1$ and $f(mn)=f(m)f(n)$ for coprime $m,n$. Then $f$ is known from its values at prime powers.
 - For $n=\prod p_i^{e_i}$: $\tau(n)=\prod(e_i+1)$, $\sigma(n)=\prod\big(1+p_i+\dots+p_i^{e_i}\big)$ and $\varphi(n)=n\prod\left(1-\frac1{p_i}\right)$ (N2.4.1, N2.4.2).
@@ -58,7 +58,7 @@ For example, modulo $4$ every odd prime is $\pm1$, so an odd divisor $\prod p_i^
 
 __Split the modulus.__ A number is $\equiv1\pmod{12}$ exactly when it is $\equiv1\pmod3$ and $\equiv1\pmod4$, since $3$ and $4$ are coprime. Each prime then contributes a sign modulo $3$ and a sign modulo $4$: modulo $12$ the primes $5,7,11$ give the pairs $(-1,1)$, $(1,-1)$ and $(-1,-1)$, so $5^a7^b11^c\equiv1\pmod{12}$ exactly when $a+c$ and $b+c$ are both even, that is, when $a,b,c$ have the same parity. The count depends on how many even and odd exponents each range offers, not only on its length.
 
-__Residue states.__ When no such shortcut appears, count by states. Start with one way of reaching the residue $1$. For each prime in turn, multiply every state by each allowed power of the prime and add the counts that land on the same residue. Different exponent choices with the same residue still count separately, and at the end the count at the target residue is the answer. This is the state counting of C2.5, with residues as the states.
+__Residue states.__ When no such shortcut appears, count by states. Start with one way of reaching the residue $1$. For each prime in turn, multiply every state by each allowed power of the prime and add the counts that land on the same residue. Different exponent choices with the same residue still count separately, and at the end the count at the target residue is the answer. This is the state counting of Chapter C2.5, with residues as the states.
 
 {{item:c-crt}}
 
@@ -189,13 +189,13 @@ With $h(d)=1$ this is $\sum_{d\mid n}\varphi(d)=n$ again. With $h(d)=d$ the sum 
     "N3.4.4": {
       body: String.raw`### The Möbius function
 
-Section 5 does not use this section, but N3.8 uses Möbius inversion ({{ref:mobius}}) to count primitive words.
+Section 5 does not use this section, but Chapter N3.8 uses Möbius inversion ({{ref:mobius}}) to count primitive words.
 
 The recurrence of {{ref:gcdclass}} can be solved once and for all. Look for the function $\mu$ whose divisor sum is as simple as possible:
 $$\sum_{d\mid n}\mu(d)=[n=1],$$
 where $[n=1]$ is $1$ for $n=1$ and $0$ otherwise. The right side is multiplicative, so by {{ref:prodform}} the multiplicative solution has $\mu\left(p^e\right)=[p^e=1]-[p^{e-1}=1]$: that is $\mu(p)=-1$ and $\mu\left(p^e\right)=0$ for $e\ge2$. So $\mu(n)=(-1)^r$ when $n$ is a product of $r$ distinct primes, and $\mu(n)=0$ when a square greater than $1$ divides $n$. The divisor sum also determines $\mu$ completely, one $n$ at a time, since $\mu(n)=[n=1]-\sum_{d\mid n,\,d<n}\mu(d)$. So this is the only solution, multiplicative or not. The inclusion–exclusion sign $(-1)^{\omega(d)}$ over squarefree $d$ in the previous section is $\mu(d)$.
 
-:::theorem mobius | Möbius inversion
+:::theorem mobius | Möbius inversion | = Möbius inversion
 For any functions $f$ and $F$ on the positive integers,
 $$\begin{gathered}F(n)=\sum_{d\mid n}f(d)\ \text{for all }n\\\iff f(n)=\sum_{d\mid n}\mu\!\left(\frac nd\right)F(d)\ \text{for all }n.\end{gathered}$$
 :::

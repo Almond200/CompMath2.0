@@ -106,7 +106,7 @@ Since all $2^n$ strings are equally likely, $P(n)=1-\frac{a_n}{2^n}$, and $P(n)\
     "rv-hmmt23": {
       kind: "review", slug: "2023-hmmt-february-combinatorics-4", uses: ["C2.7", "C2.12"],
       answer: "1680", prompt: "Enter the number of colorings.",
-      solution: String.raw`"No matter which route" is a statement about every path at once. The way in is to compare two routes that differ as little as possible: that forces a structure on the coloring, and the count follows with a {{go:C2.7:thm-multi|multinomial coefficient}}. Proving the structure is exactly the step from examples to a statement that C2.12.4 is about.
+      solution: String.raw`"No matter which route" is a statement about every path at once. The way in is to compare two routes that differ as little as possible: that forces a structure on the coloring, and the count follows with a {{go:C2.7:thm-multi|multinomial coefficient}}. Proving the structure is exactly the step from examples to a statement that Section C2.12.4 is about.
 
 __Two neighbors across a corner have one color.__ Take cells $A=(r+1,c)$ and $B=(r,c+1)$ (row, column, counted from the bottom-left), both in the grid. Then $(r,c)$ and $(r+1,c+1)$ are in the grid too. Some route reaches $(r,c)$, goes through $A$ to $(r+1,c+1)$ and on to the end; changing its two steps there to go through $B$ gives a second route that differs only in that one cell. The two routes see the same colors, so $A$ and $B$ have the same color.
 

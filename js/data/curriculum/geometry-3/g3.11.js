@@ -11,7 +11,7 @@ The faces $ABC$ and $ABD$ are rigid, and they can only turn about their common e
 
 {{fig:open}}
 
-In Geometry II a solid was given, usually in coordinates, and the triple product measured it. This chapter starts from six distances and no coordinates. Section 1 recovers every dot product from the distances and rebuilds the solid. Section 2 turns the reconstruction into a test: a Gram determinant decides whether the data describe a solid, a flat figure or nothing at all. Section 3 places the incenter and circumcenter, and uses a box for tetrahedra whose opposite edges are equal. Section 4 relates face areas, dihedral angles and volume. Sections 5 and 6 compute volumes from cross-sections, by Cavalieri's principle and by the prismatoid formula. Section 7 proves bounds for packings with supporting planes, the spatial form of the bound and witness of G3.10. Section 8 reconstructs a solid from data that do not fix the signs of its dot products.
+In Geometry II a solid was given, usually in coordinates, and the triple product measured it. This chapter starts from six distances and no coordinates. Section 1 recovers every dot product from the distances and rebuilds the solid. Section 2 turns the reconstruction into a test: a Gram determinant decides whether the data describe a solid, a flat figure or nothing at all. Section 3 places the incenter and circumcenter, and uses a box for tetrahedra whose opposite edges are equal. Section 4 relates face areas, dihedral angles and volume. Sections 5 and 6 compute volumes from cross-sections, by Cavalieri's principle and by the prismatoid formula. Section 7 proves bounds for packings with supporting planes, the spatial form of the bound and witness of Chapter G3.10. Section 8 reconstructs a solid from data that do not fix the signs of its dot products.
 
 ### From Geometry II to Geometry III
 
@@ -33,7 +33,7 @@ Geometry II gave the dot product and its angles (G2.13.2), projections (G2.13.3)
 
 Expanding $|\mathbf v-\mathbf u|^2$ gives every dot product.
 
-:::lemma polar | Dot products from lengths | polarization
+:::lemma polar | Dot products from lengths | ; polarization
 For edges $\mathbf u=\overrightarrow{AB}$ and $\mathbf v=\overrightarrow{AC}$ from a common vertex,
 $$\mathbf u\cdot\mathbf v=\tfrac12\left(AB^2+AC^2-BC^2\right).$$
 :::
@@ -86,7 +86,7 @@ Often the coordinates are not needed. A length, an angle or a volume that the pr
 Let $M$ be the matrix whose columns are $\mathbf u$, $\mathbf v$, $\mathbf w$. Its determinant is the triple product, $\det M=\mathbf u\cdot(\mathbf v\times\mathbf w)$, and $|\det M|$ is the volume of the parallelepiped on the three edges (G2.14.2). The entry in row $i$ and column $j$ of $M^{\mathsf T}M$ is the dot product of the $i$th and $j$th columns, so $M^{\mathsf T}M=G$, and since a matrix and its transpose have the same determinant,
 $$\det G=\det\left(M^{\mathsf T}\right)\det M=(\det M)^2.$$
 
-:::theorem gram | Volume from the Gram matrix | Gram volume
+:::theorem gram | Volume from the Gram matrix | ; Gram volume
 Let $G$ be the Gram matrix of the edges $\mathbf u$, $\mathbf v$, $\mathbf w$ at a vertex of a tetrahedron. Then the parallelepiped on these edges has squared volume $\det G$, and the tetrahedron has
 $$V^2=\frac{\det G}{36}.$$
 :::
@@ -150,14 +150,14 @@ A triangle that passes with equality is a collinear triple. Every triple can pas
 
 ### Heights as weights
 
-In G3.2.1 a point of the plane was written with area coordinates, and its signed distance to a side was its weight times the opposite height. The same holds in space. Write $P=\alpha A+\beta B+\gamma C+\delta D$ with $\alpha+\beta+\gamma+\delta=1$. The signed distance from a point to the plane $BCD$ is an affine function of the point: it is $0$ at $B$, $C$, $D$ and $h_A$ at $A$, where $h_A$ is the height from $A$. So the distance from $P$ to the face $BCD$ is $\alpha h_A$, and similarly for the other faces.
+In Section G3.2.1 a point of the plane was written with area coordinates, and its signed distance to a side was its weight times the opposite height. The same holds in space. Write $P=\alpha A+\beta B+\gamma C+\delta D$ with $\alpha+\beta+\gamma+\delta=1$. The signed distance from a point to the plane $BCD$ is an affine function of the point: it is $0$ at $B$, $C$, $D$ and $h_A$ at $A$, where $h_A$ is the height from $A$. So the distance from $P$ to the face $BCD$ is $\alpha h_A$, and similarly for the other faces.
 
-:::theorem heights | Face distances as weights | face-distance weights
+:::theorem heights | Face distances as weights | ; face-distance weights
 Let $P=\alpha A+\beta B+\gamma C+\delta D$ with weights adding to $1$, and let $S_A$, $h_A$ be the area of the face opposite $A$ and the height onto it, and similarly for $B$, $C$, $D$. Then the signed distance from $P$ to the face opposite $A$ is $\alpha h_A=\dfrac{3V\alpha}{S_A}$, and similarly for the other faces. For $P$ inside, with distances $d_A$, $d_B$, $d_C$, $d_D$ to the faces,
 $$S_Ad_A+S_Bd_B+S_Cd_C+S_Dd_D=3V.$$
 :::
 
-The last line follows by adding $\alpha=\dfrac{S_Ad_A}{3V}$ and its partners. It is also the statement that the four pyramids with apex $P$ on the faces fill the tetrahedron. The point with all four distances equal to $r$ is the __incenter__: $r=\dfrac{3V}{S}$ with $S$ the total area, as in G2.14.5, and its weights are proportional to the face areas,
+The last line follows by adding $\alpha=\dfrac{S_Ad_A}{3V}$ and its partners. It is also the statement that the four pyramids with apex $P$ on the faces fill the tetrahedron. The point with all four distances equal to $r$ is the __incenter__: $r=\dfrac{3V}{S}$ with $S$ the total area, as in Section G2.14.5, and its weights are proportional to the face areas,
 $$I=\frac{S_AA+S_BB+S_CC+S_DD}{S}.$$
 
 {{item:c-weights}}
@@ -171,7 +171,7 @@ $$\begin{aligned}&(u,v,w),\quad(u,-v,-w),\\&(-u,v,-w),\quad(-u,-v,w).\end{aligne
 Its edges are the face diagonals, with $a^2=4(v^2+w^2)$, $b^2=4(u^2+w^2)$, $c^2=4(u^2+v^2)$ for the three pairs. Solving,
 $$\begin{aligned}4u^2&=\tfrac12\left(b^2+c^2-a^2\right),\\4v^2&=\tfrac12\left(a^2+c^2-b^2\right),\\4w^2&=\tfrac12\left(a^2+b^2-c^2\right).\end{aligned}$$
 
-:::theorem box | Equal opposite edges | box model
+:::theorem box | Equal opposite edges | ; box model
 Four points whose opposite distances are equal in pairs, $a$, $b$, $c$, form a tetrahedron exactly when the triangle with sides $a$, $b$, $c$ is acute. They are then the vertices of a box with squared edges $\tfrac12(b^2+c^2-a^2)$, $\tfrac12(a^2+c^2-b^2)$, $\tfrac12(a^2+b^2-c^2)$; every face of the tetrahedron is congruent to the triangle $a$, $b$, $c$; and
 $$V=\tfrac13\cdot(\text{volume of the box}).$$
 The center of the box is both the incenter and the circumcenter.
@@ -296,7 +296,7 @@ The level $t$ in {{ref:e-cube}} is not a distance. The plane $x+y+z=t$ is at dis
 
 A __prismatoid__ is a convex polyhedron whose vertices all lie in two parallel planes. The faces in those planes are its two ends; an end may be a polygon, a segment or a single point.
 
-:::theorem prismatoid | Three sections give the volume | prismatoid formula
+:::theorem prismatoid | Three sections give the volume | the prismatoid formula
 Let a prismatoid have ends of areas $A_0$ and $A_1$ in planes a distance $h$ apart, and let $A_m$ be the area of its section halfway between them. Then
 $$V=\frac h6\bigl(A_0+4A_m+A_1\bigr).$$
 :::
@@ -317,7 +317,7 @@ Every point of a prismatoid is an average of points of its ends, weighted by its
 
 For a frustum whose upper end is the lower one scaled by $k$, the middle section is scaled by $\tfrac{1+k}2$, so
 $$\begin{aligned}V&=\frac h6A_0\bigl(1+(1+k)^2+k^2\bigr)\\&=\frac h3\bigl(A_0+\sqrt{A_0A_1}+A_1\bigr),\end{aligned}$$
-the frustum formula of G2.14.5.
+the frustum formula (G2.14.5).
 
 The formula needs every vertex in one of the two planes. A regular octahedron of edge $1$ standing on a vertex has its vertices at three levels; the ends are points and the middle section is a unit square, so the formula would give $\tfrac{\sqrt2}6\cdot4=\tfrac{2\sqrt2}3$, twice the true $\tfrac{\sqrt2}3$. Split at each intermediate vertex level and apply the formula to each piece: the two square pyramids of height $\tfrac{\sqrt2}2$ give $2\cdot\tfrac{\sqrt2}{12}\bigl(1+4\cdot\tfrac14\bigr)=\tfrac{\sqrt2}3$.
 
@@ -338,13 +338,13 @@ The formula needs every vertex in one of the two planes. A regular octahedron of
 {{item:p-smt18}}`
     },
     "G3.11.7": {
-      body: String.raw`G3.10.5 bounded a disk inside a polygon by its distances to the sides, and G3.10.4 certified the smallest enclosing disk. The same ideas work in space, with planes in place of lines.
+      body: String.raw`Section G3.10.5 bounded a disk inside a polygon by its distances to the sides, and Section G3.10.4 certified the smallest enclosing disk. The same ideas work in space, with planes in place of lines.
 
 ### Containment and separation
 
 A convex polyhedron is the set of points on the inner side of each of its face planes. So a ball of radius $r$ with center $X$ lies inside it exactly when $X$ is at distance at least $r$ inside every face plane, and two balls of radius $r$ do not overlap exactly when their centers are at least $2r$ apart. A packing problem is a set of such inequalities on the centers, and a bound comes from the inequalities alone, with no assumption about where the balls sit.
 
-:::lemma reduce | The region of centers | inner tetrahedron
+:::lemma reduce | The region of centers | ; inner tetrahedron
 Let a tetrahedron have incenter $I$ and inradius $\rho$, and let $0<r<\rho$. The centers of the balls of radius $r$ inside it are exactly the points of the tetrahedron obtained by dilating it about $I$ with ratio $\dfrac{\rho-r}\rho$.
 :::
 
@@ -362,7 +362,7 @@ The largest distance between two points of a tetrahedron is its longest edge. Fo
 
 A sphere that contains a box contains two opposite corners, so its diameter is at least the space diagonal. The sphere about the center of the box with the diagonal as a diameter contains all eight corners, which are at equal distances from the center, and so the whole box. The smallest sphere containing a box with edges $a$, $b$, $c$ has radius
 $$\begin{aligned}&\tfrac12\sqrt{a^2+b^2+c^2}\\&\quad=\tfrac12\sqrt{(a+b+c)^2-2(ab+bc+ca)}.\end{aligned}$$
-When the boxes vary with $ab+bc+ca$ and $abc$ fixed, the question becomes the largest value of $a+b+c$, and G3.10.8 found it at a repeated root. A sphere that must contain every box of a family needs the largest of these radii, and the extreme box is then a witness that no smaller sphere works.
+When the boxes vary with $ab+bc+ca$ and $abc$ fixed, the question becomes the largest value of $a+b+c$, and Section G3.10.8 found it at a repeated root. A sphere that must contain every box of a family needs the largest of these radii, and the extreme box is then a witness that no smaller sphere works.
 
 ### Practice
 
@@ -387,7 +387,7 @@ The face does not say which diagonal is $\mathbf u+\mathbf v$, so the sign of ea
 
 There are eight patterns of signs for $\mathbf u\cdot\mathbf v$, $\mathbf u\cdot\mathbf w$, $\mathbf v\cdot\mathbf w$. Replacing $\mathbf u$ by $-\mathbf u$ describes the same solid from the neighboring vertex along $\mathbf u$, and it changes the signs of the two dot products that involve $\mathbf u$. The product of the three signs is unchanged, and any two patterns with the same product are related by such replacements. So there are two classes: the product $+1$, represented by $(+,+,+)$, and the product $-1$, represented by $(-,-,-)$.
 
-:::theorem rhombic | Two classes of rhombic parallelepipeds | rhombic parallelepipeds
+:::theorem rhombic | Two classes of rhombic parallelepipeds | ; rhombic parallelepipeds
 Let the edges $\mathbf u$, $\mathbf v$, $\mathbf w$ have squared length $a$ and pairwise dot products $\pm c$, with $0<c<a$. If the product of the three signs is $+1$, the Gram determinant is $(a-c)^2(a+2c)>0$. If it is $-1$, the Gram determinant is $(a+c)^2(a-2c)$: there is a solid when $a>2c$, a flat figure when $a=2c$, and nothing when $a<2c$.
 :::
 
@@ -1200,7 +1200,7 @@ The box has volume $\sqrt{\tfrac{63\cdot99\cdot35}{16}}=\tfrac{\sqrt{81\cdot49\c
       answer: "1+sqrt(6)/2",
       solution: String.raw`The centers form a regular tetrahedron of edge $2$, whose circumradius is $\tfrac{\sqrt6}4\cdot2=\tfrac{\sqrt6}2$.
 
-__The bound.__ A sphere of radius $R$ about $X$ contains a unit ball about $P$ only if $XP\le R-1$. So the center $X$ is within $R-1$ of all four centers, and $R-1$ is at least the radius of the smallest sphere containing the four centers. With $O$ the common center and $R_0=\tfrac{\sqrt6}2$, the weighted-center identity of G3.10.1 gives $XP_1^2+\dots+XP_4^2=4R_0^2+4\,XO^2\ge4R_0^2$ for the four centers $P_i$, so one of them is at least $R_0$ from $X$. So $R\ge1+\tfrac{\sqrt6}2$.
+__The bound.__ A sphere of radius $R$ about $X$ contains a unit ball about $P$ only if $XP\le R-1$. So the center $X$ is within $R-1$ of all four centers, and $R-1$ is at least the radius of the smallest sphere containing the four centers. With $O$ the common center and $R_0=\tfrac{\sqrt6}2$, the weighted-center identity (G3.10.1) gives $XP_1^2+\dots+XP_4^2=4R_0^2+4\,XO^2\ge4R_0^2$ for the four centers $P_i$, so one of them is at least $R_0$ from $X$. So $R\ge1+\tfrac{\sqrt6}2$.
 
 __The witness.__ The sphere of radius $1+\tfrac{\sqrt6}2$ about the common center contains each ball, whose farthest point is $\tfrac{\sqrt6}2+1$ away ({{ref:fig:lehigh11}}). The answer is $\boxed{1+\tfrac{\sqrt6}2}$.
 

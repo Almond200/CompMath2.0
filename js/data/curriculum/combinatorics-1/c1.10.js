@@ -44,7 +44,7 @@ We mark the orders that a statement allows with $+$ and the others with $-$.
 $$\begin{array}{c|cccccc}&ABC&ACB&BAC&BCA&CAB&CBA\\\hline(1)&-&+&+&+&+&+\\(2)&+&+&+&+&-&+\\(3)&+&+&+&+&-&+\\(4)&-&+&+&+&+&+\end{array}$$
 Rows (1) and (4) are equal, and so are rows (2) and (3).
 
-:::definition def-contra | Contrapositive and inverse | the contrapositive
+:::definition def-contra | Contrapositive and inverse | ; the contrapositive
 For the statement "if $P$, then $Q$" we call
 
 - "if not $Q$, then not $P$" the __contrapositive__,

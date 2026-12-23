@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["geometry-2/G2.4"] = {
 
 {{item:open-choose}}
 
-It also adds the tools the tests were missing. A tangent line carries angle information into a circle exactly as a chord does, through the tangent–chord angle (Section G2.4.2). Perpendicular chords split the circle into arcs with a fixed sum (Section G2.4.3). And the crossing-product test of G2.3 extends to lines that meet outside the circle and to tangents (Section G2.4.4), so that lengths, not just angles, can prove a circle exists. Section G2.4.5 puts everything together.
+It also adds the tools the tests were missing. A tangent line carries angle information into a circle exactly as a chord does, through the tangent–chord angle (Section G2.4.2). Perpendicular chords split the circle into arcs with a fixed sum (Section G2.4.3). And the crossing-product test (G2.3) extends to lines that meet outside the circle and to tangents (Section G2.4.4), so that lengths, not just angles, can prove a circle exists. Section G2.4.5 puts everything together.
 
 ### What you need
 

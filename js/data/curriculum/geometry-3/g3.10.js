@@ -15,7 +15,7 @@ This chapter develops a few reasons why a bound holds, each tied to the constrai
 
 ### From Geometry II to Geometry III
 
-Geometry II found shortest paths by reflection (G2.12.3), the largest area of a quadrilateral with given sides (G2.7), and the triangle inequality in many forms. G3.1.5 asked for a witness after a bound, and G3.5 found which angles a triangle can have. Those were particular bounds, each with its own trick. Here the bound comes from the active constraints, combined with nonnegative weights so that everything else cancels. The same pattern proves a center, a radius and an area optimal, and G3.11 uses it again with planes in space.
+Geometry II found shortest paths by reflection (G2.12.3), the largest area of a quadrilateral with given sides (G2.7), and the triangle inequality in many forms. Section G3.1.5 asked for a witness after a bound, and Chapter G3.5 found which angles a triangle can have. Those were particular bounds, each with its own trick. Here the bound comes from the active constraints, combined with nonnegative weights so that everything else cancels. The same pattern proves a center, a radius and an area optimal, and Chapter G3.11 uses it again with planes in space.
 
 ### What you need
 
@@ -27,7 +27,7 @@ Geometry II found shortest paths by reflection (G2.12.3), the largest area of a 
   },
   sections: {
     "G3.10.1": {
-      body: String.raw`The simplest distances to minimize are squared ones, because a squared distance is a quadratic function of the moving point and the quadratic parts combine. G3.7.1 already contains the identity that does the work.
+      body: String.raw`The simplest distances to minimize are squared ones, because a squared distance is a quadratic function of the moving point and the quadratic parts combine. Section G3.7.1 already contains the identity that does the work.
 
 ### The weighted center
 
@@ -42,7 +42,7 @@ Let $A_1,\dots,A_n$ be points with weights $\alpha_i$ whose total $w$ is not $0$
 $$\sum_i\alpha_i\,PA_i^2=\sum_i\alpha_i\,GA_i^2+w\,PG^2.$$
 :::
 
-The first sum on the right does not depend on $P$. So when $w>0$, minimizing $f$ over any set of admissible points means finding the admissible point nearest to $G$, and when $w<0$ it means finding the admissible point farthest from $G$ ({{ref:fig:wcenter}}). The constant is computed by the zero-sum identity of G3.7.1: with $P=G$ and weights summing to $1$,
+The first sum on the right does not depend on $P$. So when $w>0$, minimizing $f$ over any set of admissible points means finding the admissible point nearest to $G$, and when $w<0$ it means finding the admissible point farthest from $G$ ({{ref:fig:wcenter}}). The constant is computed by the zero-sum identity (G3.7.1): with $P=G$ and weights summing to $1$,
 $$\sum_i\alpha_i\,GA_i^2=\frac1w\sum_{i<j}\alpha_i\alpha_j\,A_iA_j^2.$$
 For equal weights on the vertices of a triangle this says that the squared distances from the centroid add to one third of the sum of the squared sides.
 
@@ -51,7 +51,7 @@ For equal weights on the vertices of a triangle this says that the squared dista
 If $w=0$ there is no weighted center. Expanding $PA_i^2=|P|^2-2P\cdot A_i+|A_i|^2$ with any origin, the $|P|^2$ terms cancel:
 $$\begin{aligned}&\sum_i\alpha_i\,PA_i^2=\sum_i\alpha_i|A_i|^2-2P\cdot v,\\&v=\sum_i\alpha_iA_i.\end{aligned}$$
 
-:::corollary zero | Zero total weight | zero-total case
+:::corollary zero | Zero total weight | ; zero-total case
 If the weights total $0$, then $\sum\alpha_i\,PA_i^2$ is a linear function of $P$: constant along each line perpendicular to $v=\sum\alpha_iA_i$, and constant everywhere when $v=0$. On a segment it is least at an endpoint, and on a convex polygon it is least at a vertex.
 :::
 
@@ -61,7 +61,7 @@ __Proof.__ A linear function changes at a constant rate along a segment, so it i
 
 ### Nearest feasible points
 
-So far $P$ could be anywhere. When $P$ is restricted, {{ref:center}} turns the problem into finding the admissible point nearest to $G$, and that is a projection question from G2.13.3. For a line, the nearest point is the perpendicular foot. For a segment, it is the foot if the foot lies on the segment, and otherwise the nearer endpoint. For a disk, it is $G$ itself if $G$ is inside, and otherwise the point where the segment from $G$ to the center crosses the circle.
+So far $P$ could be anywhere. When $P$ is restricted, {{ref:center}} turns the problem into finding the admissible point nearest to $G$, and that is a projection question from Section G2.13.3. For a line, the nearest point is the perpendicular foot. For a segment, it is the foot if the foot lies on the segment, and otherwise the nearer endpoint. For a disk, it is $G$ itself if $G$ is inside, and otherwise the point where the segment from $G$ to the center crosses the circle.
 
 {{item:e-smt14}}
 
@@ -95,7 +95,7 @@ $$\begin{aligned}XA_i\ge(A_i-X)\cdot u_i&=(A_i-P)\cdot u_i+(P-X)\cdot u_i\\&=PA_
 Multiply by $w_i$ and add:
 $$\sum_iw_i\,XA_i\ge\sum_iw_i\,PA_i+(P-X)\cdot\sum_iw_iu_i.$$
 
-:::theorem balance | Balanced unit vectors | balance certificate
+:::theorem balance | Balanced unit vectors | ; balance certificate
 Let $A_1,\dots,A_n$ be points with positive weights $w_i$, and let $P$ be a point different from all of them, with $u_i$ the unit vector from $P$ toward $A_i$. If
 $$\sum_iw_i\,u_i=0,$$
 then $P$ minimizes $\sum_iw_i\,XA_i$ over all points $X$ of the plane.
@@ -127,9 +127,9 @@ Take three points with equal weights. Three unit vectors with $u_1+u_2+u_3=0$ sa
 
 At the vertex $A$, the site test asks whether $|u_B+u_C|\le1$, where $u_B$ and $u_C$ point along the sides from $A$. Since $|u_B+u_C|^2=2+2\cos A$, the test holds exactly when $\cos A\le-\tfrac12$, that is, when $A\ge120^\circ$.
 
-If every angle is less than $120^\circ$, a balancing point exists. The points $P$ on the same side of $BC$ as $A$ with $\angle BPC=120^\circ$ form an arc from $B$ to $C$, which misses $A$ because $\angle BAC\ne120^\circ$. As $P$ moves along it from near $B$ to near $C$, the angle $\angle APB$ changes continuously from more than $120^\circ$ to less than $120^\circ$. Near $C$ it is close to $\angle ACB<120^\circ$. Near $B$ it is close to $180^\circ-|\angle ABC-60^\circ|>120^\circ$, because the arc leaves $B$ at $60^\circ$ to $BC$. So at some point $P$ of the arc $\angle APB=120^\circ$. Ray $PA$ cannot point along $PC$: then $A$ would lie on line $PC$, on the same side of $P$ as $C$, and the triangle with the $120^\circ$ angle at $P$ would make $\angle BAC$ or $\angle ACB$ greater than $120^\circ$. So ray $PA$ makes $120^\circ$ with both $PB$ and $PC$, and the three unit vectors from $P$ balance. This recovers the threshold of G3.1.6 without its construction.
+If every angle is less than $120^\circ$, a balancing point exists. The points $P$ on the same side of $BC$ as $A$ with $\angle BPC=120^\circ$ form an arc from $B$ to $C$, which misses $A$ because $\angle BAC\ne120^\circ$. As $P$ moves along it from near $B$ to near $C$, the angle $\angle APB$ changes continuously from more than $120^\circ$ to less than $120^\circ$. Near $C$ it is close to $\angle ACB<120^\circ$. Near $B$ it is close to $180^\circ-|\angle ABC-60^\circ|>120^\circ$, because the arc leaves $B$ at $60^\circ$ to $BC$. So at some point $P$ of the arc $\angle APB=120^\circ$. Ray $PA$ cannot point along $PC$: then $A$ would lie on line $PC$, on the same side of $P$ as $C$, and the triangle with the $120^\circ$ angle at $P$ would make $\angle BAC$ or $\angle ACB$ greater than $120^\circ$. So ray $PA$ makes $120^\circ$ with both $PB$ and $PC$, and the three unit vectors from $P$ balance. This recovers the threshold of Section G3.1.6 without its construction.
 
-:::theorem threshold | Three equal weights | 120-degree threshold
+:::theorem threshold | Three equal weights | ; 120-degree threshold
 In triangle $ABC$, if $\angle A\ge120^\circ$ then $A$ minimizes $PA+PB+PC$. If every angle is less than $120^\circ$, the minimizer is the point $F$ inside the triangle with $\angle BFC=\angle CFA=\angle AFB=120^\circ$.
 :::
 
@@ -199,7 +199,7 @@ So the disk with center $M$ and radius $\sqrt{r^2-\tfrac14PQ^2}<r$ also contains
 
 {{fig:lens}}
 
-:::theorem unique | Uniqueness | uniqueness of the smallest disk
+:::theorem unique | Uniqueness | ; uniqueness of the smallest disk
 A nonempty finite set has exactly one smallest enclosing disk.
 :::
 

@@ -57,7 +57,7 @@ In {{ref:fig:gaps}} five objects stand in a row. They make $6$ gaps, counting bo
 
 Often only places are chosen, for example $3$ of $10$ chairs so that no two chosen chairs are next to each other. We write X for a chosen place and O for the others. Then the $n-k$ letters O stand in a row, and the $k$ letters X go into different gaps.
 
-:::theorem thm-gap | Choosing without neighbors | the count of choices without neighbors
+:::theorem thm-gap | Choosing without neighbors
 There are
 $$\binom{n-k+1}k$$
 ways to choose $k$ of the numbers $1,2,\dots,n$ so that no two chosen numbers are consecutive.
@@ -126,7 +126,7 @@ In a row there would be $6!=720$. Now we read the names around the table clockwi
 
 There is a second way, and it is often better. Ana sits down first. All chairs are alike, so it does not matter where she sits. From her place we can number the other chairs $1$ to $5$ clockwise. They are different now, and the five others take them in $5!=120$ ways.
 
-:::theorem thm-ring | Seatings around a circle | the count of circular seatings
+:::theorem thm-ring | Seatings around a circle
 $n$ different objects can be arranged around a circle in
 $$\frac{n!}n=(n-1)!$$
 ways, if two arrangements count as the same when one is a rotation of the other.
@@ -200,7 +200,7 @@ __Proof.__ A solution is a row of $n$ stars and $k-1$ bars, where $x_1$ is the n
 
 Now every box must get at least one object. We simply put one object into each box first. The rest is distributed freely.
 
-:::theorem thm-pos | Positive solutions | the count of positive solutions
+:::theorem thm-pos | Positive solutions
 For $n\ge k\ge1$ the equation $x_1+x_2+\cdots+x_k=n$ has
 $$\binom{n-1}{k-1}$$
 solutions in positive integers.

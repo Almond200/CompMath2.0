@@ -119,7 +119,7 @@ Several lines visited in a given order are handled by reflecting several times, 
     "G2.12.4": {
       body: String.raw`Doing one transformation after another gives a new transformation. Which one? Start with two reflections. If the lines $\ell_1$ and $\ell_2$ meet at $O$ at the angle $\theta$, reflecting in $\ell_1$ and then in $\ell_2$ keeps every distance from $O$ and turns every ray from $O$ by twice the angle between the lines ({{ref:fig:two-reflections}}). The angle of $OP$ from $\ell_1$ is reversed by the first reflection and then measured again from $\ell_2$, and the two parts add to $2\theta$.
 
-:::theorem thm-two-reflections | Two reflections | composition of two reflections
+:::theorem thm-two-reflections | Two reflections | ; composition of two reflections
 Reflecting in $\ell_1$ and then in $\ell_2$ is
 - the rotation about their intersection point through twice the angle from $\ell_1$ to $\ell_2$, if the lines meet;
 - the translation through twice the distance between them, perpendicular to them, if the lines are parallel.

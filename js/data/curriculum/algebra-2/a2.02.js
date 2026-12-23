@@ -22,7 +22,7 @@ A function in which the base varies and the exponent is fixed is a __power funct
   },
   sections: {
     "A2.2.1": {
-      body: String.raw`:::definition def-power | Power function | power function
+      body: String.raw`:::definition def-power | Power function | ; power function
 A __power function__ is a function $f(x)=x^\alpha$, where the exponent $\alpha$ is a fixed real number.
 :::
 
@@ -58,7 +58,7 @@ To the right of $x=1$ the larger exponent gives the higher graph; between $0$ an
 
 {{item:c-order}}
 
-:::theorem thm-power | Powers on the positive numbers | monotonicity of powers
+:::theorem thm-power | Powers on the positive numbers | the monotonicity of powers
 Let $\alpha$ and $\beta$ be real numbers.
 1. On $(0,\infty)$, $x^\alpha$ is increasing when $\alpha>0$ and decreasing when $\alpha<0$.
 2. If $\alpha>\beta$, then $x^\alpha>x^\beta$ for every $x>1$, and $x^\alpha<x^\beta$ for every $0<x<1$.
@@ -125,12 +125,12 @@ Raising both sides of an inequality to a power preserves it only when both sides
     "A2.2.4": {
       body: String.raw`Chapter A1.4 established the exponent laws for rational exponents. They hold for real exponents as well, provided the base is positive.
 
-:::theorem thm-laws | The exponent laws | exponent laws
+:::theorem thm-laws | The exponent laws | the exponent laws
 For $a>0$, $b>0$ and all real $r$ and $s$:
 $$\begin{gathered}a^ra^s=a^{r+s},\qquad \frac{a^r}{a^s}=a^{r-s},\qquad (a^r)^s=a^{rs},\\ (ab)^r=a^rb^r,\qquad a^{-r}=\frac1{a^r},\qquad a^0=1.\end{gathered}$$
 :::
 
-For rational $r$ and $s$ these are proved in A1.4, and they carry over to real exponents through the same limits (stated without proof). The condition $a>0$ is not decoration.
+For rational $r$ and $s$ these are proved in Chapter A1.4, and they carry over to real exponents through the same limits (stated without proof). The condition $a>0$ is not decoration.
 
 {{item:c-negbase}}
 
@@ -167,7 +167,7 @@ The laws apply just as well when the exponents are themselves expressions, and t
 {{item:p-lehigh99}}`
     },
     "A2.2.5": {
-      body: String.raw`:::definition def-exp | Exponential function | exponential function
+      body: String.raw`:::definition def-exp | Exponential function | ; exponential function
 An __exponential function__ is a function $f(x)=b^x$, where the base $b$ is a fixed number with $b>0$ and $b\ne1$, and $x$ ranges over all real numbers. More generally $f(x)=a\,b^x$ with $a\ne0$ is a scaled exponential function.
 :::
 
@@ -193,7 +193,7 @@ Suppose one dollar earns interest at $100\%$ a year. Paid once at the end of the
 
 The values increase with $n$ but do not grow without bound: they approach the number
 $$e=2.718281828\ldots$$
-We state this as a fact; its proof belongs to the theory of limits. The exponential function $e^x$ is the natural exponential, and $e$ appears throughout the rest of mathematics, beginning with the natural logarithm in A2.3.
+We state this as a fact; its proof belongs to the theory of limits. The exponential function $e^x$ is the natural exponential, and $e$ appears throughout the rest of mathematics, beginning with the natural logarithm in Chapter A2.3.
 
 {{item:c-compound}}
 
@@ -210,7 +210,7 @@ We state this as a fact; its proof belongs to the theory of limits. The exponent
 
 Every exponential function $b^x$ has domain $\mathbb R$ and range $(0,\infty)$; its graph passes through $(0,1)$ and approaches the $x$-axis on one side without reaching it. The graph of $\left(\tfrac1b\right)^x$ is the reflection of the graph of $b^x$ in the $y$-axis.
 
-:::theorem thm-exp | Monotonicity of exponential functions | monotonicity of exponentials
+:::theorem thm-exp | Monotonicity of exponential functions | the monotonicity of exponentials
 Let $b>0$, $b\ne1$.
 1. If $b>1$, then $b^u<b^v$ exactly when $u<v$. If $0<b<1$, then $b^u<b^v$ exactly when $u>v$.
 2. In particular $b^u=b^v$ exactly when $u=v$.

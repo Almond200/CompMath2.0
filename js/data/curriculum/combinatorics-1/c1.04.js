@@ -176,7 +176,7 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
     "C1.4.3": {
       body: String.raw`A set with $n$ elements has $2^n$ subsets. For each element we decide yes or no. We can also sort the subsets by their size: there are $\binom nk$ subsets with $k$ elements. Both counts are about the same subsets, so they agree.
 
-:::theorem thm-row | The sum of a row | the row sum
+:::theorem thm-row | The sum of a row | ; the row sum
 $$\binom n0+\binom n1+\binom n2+\cdots+\binom nn=2^n.$$
 :::
 
@@ -190,7 +190,7 @@ So a set with at least one element has as many subsets of even size as subsets o
 
 {{item:ex-comm}}
 
-:::theorem thm-chair | The weighted sum of a row | the weighted row sum
+:::theorem thm-chair | The weighted sum of a row | ; the weighted row sum
 For $n\ge1$,
 $$\begin{aligned}1\binom n1+2\binom n2+3\binom n3+\cdots+n\binom nn&\\=n\cdot2^{n-1}&.\end{aligned}$$
 :::

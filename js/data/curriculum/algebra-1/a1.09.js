@@ -56,7 +56,7 @@ In each column the sum is $39$. There are $6$ columns, so twice the sum is $6\cd
 
 This always works. When we go one column to the right, the upper number grows by $d$ and the lower number shrinks by $d$, so the column sum stays the same. {{ref:fig:stair}} shows it with two equal staircases that form a rectangle.
 
-:::theorem thm-ap | Arithmetic sequences | theorem on arithmetic sequences
+:::theorem thm-ap | Arithmetic sequences
 Let $a_1,a_2,a_3,\dots$ be an arithmetic sequence with the common difference $d$.
 
 - $a_n=a_1+(n-1)d$. More generally, $a_n=a_m+(n-m)d$.
@@ -174,7 +174,7 @@ Add $S=3+6+12+24+48$. If we multiply by the ratio $2$, every term becomes the ne
 $$\begin{aligned}2S&=\phantom{3+{}}6+12+24+48+96,\\S&=3+6+12+24+48.\end{aligned}$$
 Now subtract. Almost everything disappears, and $S=96-3=93$.
 
-:::theorem thm-gp | Geometric sequences | theorem on geometric sequences
+:::theorem thm-gp | Geometric sequences
 Let $a_1,a_2,a_3,\dots$ be a geometric sequence with the common ratio $r$.
 
 - $a_n=a_1r^{n-1}$. More generally, $a_n=a_mr^{n-m}$.
@@ -196,7 +196,7 @@ Take the sum of the first ten terms, then the sum of the next ten, and so on. Ea
 
 Put $a_1=1$ and read the formula from right to left: $r^n-1=(r-1)(r^{n-1}+\dots+r+1)$. With $r=\frac ab$, multiply by $b^n$. We write $b^n=b\cdot b^{n-1}$ and give one factor $b$ to the first bracket and $b^{n-1}$ to the second.
 
-:::theorem thm-fac | Differences and sums of equal powers | theorem on equal powers
+:::theorem thm-fac | Differences and sums of equal powers
 For all real $a,b$ and every positive integer $n$
 $$\begin{aligned}a^n-b^n=(a-b)(&a^{n-1}+a^{n-2}b+\dots\\&+ab^{n-2}+b^{n-1}).\end{aligned}$$
 If $n$ is odd, then also
@@ -205,7 +205,7 @@ $$\begin{aligned}a^n+b^n=(a+b)(&a^{n-1}-a^{n-2}b+\dots\\&-ab^{n-2}+b^{n-1}).\end
 
 __Proof.__ Multiply out the first right side. The factor $a$ gives $a^n+a^{n-1}b+\dots+ab^{n-1}$. The factor $-b$ gives $-a^{n-1}b-\dots-ab^{n-1}-b^n$. Everything between $a^n$ and $-b^n$ cancels. This also covers $b=0$, where we could not divide. For the second line replace $b$ by $-b$. If $n$ is odd, then $(-b)^n=-b^n$. $\square$
 
-For $n=2$ and $n=3$ these are the factorizations of A1.1. For an even $n$ the second line is wrong. For example, $2^2+1^2=5$ is not a multiple of $2+1=3$.
+For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n$ the second line is wrong. For example, $2^2+1^2=5$ is not a multiple of $2+1=3$.
 
 {{item:c-gp}}
 
@@ -288,7 +288,7 @@ Write the first three terms and the last two in this form:
 $$\begin{aligned}&\left(1-\tfrac12\right)+\left(\tfrac12-\tfrac13\right)+\left(\tfrac13-\tfrac14\right)+\cdots\\&\quad+\left(\tfrac1{n-1}-\tfrac1n\right)+\left(\tfrac1n-\tfrac1{n+1}\right).\end{aligned}$$
 Each number that is subtracted is added in the next bracket. Only the first and the last number survive, so the sum is $1-\frac1{n+1}=\frac n{n+1}$. Such a sum is called __telescoping__, because it collapses like an old telescope.
 
-:::theorem thm-tel | Telescoping sums and products | theorem on telescoping
+:::theorem thm-tel | Telescoping sums and products
 - If $t_k=b_k-b_{k+1}$ for all $k$, then $t_1+t_2+\dots+t_n=b_1-b_{n+1}$.
 - If $q_k=\dfrac{b_{k+1}}{b_k}$ for all $k$ and no $b_k$ is $0$, then $q_1q_2\cdots q_n=\dfrac{b_{n+1}}{b_1}$.
 :::
@@ -332,7 +332,7 @@ $$(n+1)^3-1=3Q+3\cdot\frac{n(n+1)}2+n.$$
 Solve for $Q$:
 $$\begin{aligned}3Q&=(n+1)^3-(n+1)-\tfrac32n(n+1)\\&=(n+1)\left(n^2+2n-\tfrac32n\right)\\&=\frac{n(n+1)(2n+1)}2.\end{aligned}$$
 
-:::theorem thm-pow | Sums of squares and cubes | theorem on sums of powers
+:::theorem thm-pow | Sums of squares and cubes
 $$\begin{aligned}1^2+2^2+\dots+n^2&=\frac{n(n+1)(2n+1)}6,\\1^3+2^3+\dots+n^3&=\left(\frac{n(n+1)}2\right)^2.\end{aligned}$$
 :::
 
@@ -342,7 +342,7 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 {{fig:cubes}}
 
-{{ref:fig:cubes}} shows the second line for $n=4$. The square with the side $1+2+3+4=10$ is cut into L-shaped strips, and the strip with the width $k$ has the area $k^3$. A3.7 treats higher powers.
+{{ref:fig:cubes}} shows the second line for $n=4$. The square with the side $1+2+3+4=10$ is cut into L-shaped strips, and the strip with the width $k$ has the area $k^3$. Chapter A3.7 treats higher powers.
 
 {{item:c-tel}}
 
@@ -419,7 +419,7 @@ Before we write a formula, we need three pieces of information.
 
 A rule that calculates each term from earlier ones is called a __recursion__. Here the terms are $50,60,80,120,200,\dots$ The start and the rule fix everything that follows.
 
-:::theorem thm-one | One start, one sequence | principle of one start
+:::theorem thm-one | One start, one sequence
 Two sequences that have the same start and follow the same rule are equal.
 :::
 
@@ -437,7 +437,7 @@ Why $40$? Because $2\cdot40-40=40$. With $40$ grams the mass would stay the same
 
 {{ref:fig:fix}} shows that every step doubles the distance from the fixed number. If the baker starts with less than $40$ grams, the sourdough disappears after some days.
 
-:::theorem thm-lin | Multiply and add | theorem on multiply and add
+:::theorem thm-lin | Multiply and add
 Let $a_{n+1}=ra_n+s$ with $r\ne1$, and let $c$ be the number with $c=rc+s$. Then
 $$a_{n+1}-c=r(a_n-c).$$
 So the numbers $a_n-c$ are multiplied by $r$ in each step.
@@ -457,12 +457,12 @@ Many rules lead back to numbers that we have seen already. Then the sequence run
 
 The __state__ is everything that we need to know to continue. In the three cases it is the last number, the last two numbers, and the last number together with the kind of the next step.
 
-:::theorem thm-cyc | When a state repeats | theorem on repeating states
+:::theorem thm-cyc | When a state repeats
 If the state at the place $p$ is the same as the state at the later place $q$, then from the place $p$ on the sequence repeats with the period $q-p$:
 $$a_{n+(q-p)}=a_n\qquad\text{for all }n\ge p.$$
 :::
 
-__Proof.__ From the place $p$ and from the place $q$ on, the sequence has the same start and follows the same rule. By the {{ref:thm-one}} both parts are equal. $\square$
+__Proof.__ From the place $p$ and from the place $q$ on, the sequence has the same start and follows the same rule. By {{ref:thm-one}} both parts are equal. $\square$
 
 If there are only finitely many states, then one of them must come back at last, and the sequence repeats from there on. This happens for example when all terms are digits.
 
@@ -551,7 +551,7 @@ The first part does not depend on $n$. The second part is the error, and everyth
 
 Do the powers of $0.9$ really become as small as we like? They shrink slowly: $0.9^7\approx0.478$. But this is less than $\frac12$. So every seven steps halve the power at least once more, and $0.9^{70}<\frac1{2^{10}}<\frac1{1000}$.
 
-:::theorem thm-inf | Infinite geometric sums | theorem on infinite geometric sums
+:::theorem thm-inf | Infinite geometric sums
 Let $a_1\ne0$. If $|r|<1$, then
 $$a_1+a_1r+a_1r^2+\cdots=\frac{a_1}{1-r}.$$
 If $|r|\ge1$, then the infinite sum does not exist.
@@ -928,7 +928,7 @@ For the sum we need odd exponents. We have $2^{15}+1=32^3+1^3$, a multiple of $3
 
 Test: $7\cdot31\cdot151=32767$ and $3\cdot11\cdot993=32769$.
 
-This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then the {{ref:thm-fac}} can be used with $a^k$ instead of $a$.`
+This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then {{ref:thm-fac}} can be used with $a^k$ instead of $a$.`
     },
     "g-04t": {
       kind: "practice", slug: "2004-amc-10b-3", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1227,7 +1227,7 @@ This gives $11385+69j=11638+46j$, so $23j=253$ and $j=11$. The answer is $n=264$
 Which number does it show after six steps? Can it ever show $1277$? Can it ever show $1278$? Find a test that works for every positive integer.`,
       solution: String.raw`The first numbers are $2,7,17,37,\dots$ The fixed number satisfies $c=2c+3$, so $c=-3$. The distance from $-3$ is the number plus $3$: $5,10,20,40,\dots$ It doubles in each step. So after $n$ steps the machine shows
 $$5\cdot2^n-3.$$
-The {{ref:thm-one}} confirms it: for $n=0$ we get $2$, and $2(5\cdot2^n-3)+3=5\cdot2^{n+1}-3$.
+{{ref:thm-one}} confirms it: for $n=0$ we get $2$, and $2(5\cdot2^n-3)+3=5\cdot2^{n+1}-3$.
 
 After six steps it shows $5\cdot64-3=317$.
 
@@ -1315,7 +1315,7 @@ The first term is $1$ and not $2$, so the tail matters here.`
     },
     "s-05c": {
       kind: "practice", slug: "2005-columbus-state-tournament-28", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We only have to test the start and the rule. $a_0=3$ and $a_1=7$ exclude (B), (D), and (E). With $a_2=3\cdot7-2\cdot3=15$ also (A) falls. For (C) test the rule: $3(2^{n+1}-1)-2(2^n-1)=3\cdot2^{n+1}-2^{n+1}-1=2^{n+2}-1$. By the {{ref:thm-one}} the answer is choice (C).`
+      solution: String.raw`We only have to test the start and the rule. $a_0=3$ and $a_1=7$ exclude (B), (D), and (E). With $a_2=3\cdot7-2\cdot3=15$ also (A) falls. For (C) test the rule: $3(2^{n+1}-1)-2(2^n-1)=3\cdot2^{n+1}-2^{n+1}-1=2^{n+2}-1$. By {{ref:thm-one}} the answer is choice (C).`
     },
     "s-06c": {
       kind: "practice", slug: "2006-columbus-state-tournament-45", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1419,7 +1419,7 @@ If you take $\dfrac{40}{1-\frac34}=160$ and double it, you count the first drop 
     "ex-75i": {
       kind: "example", slug: "1975-ahsme-16",
       title: "Integers decide",
-      solution: String.raw`Let the first term be $a$ and the ratio $\frac1n$. If $n=1$, the sum does not exist, so $n\ge2$. The {{ref:thm-inf}} gives
+      solution: String.raw`Let the first term be $a$ and the ratio $\frac1n$. If $n=1$, the sum does not exist, so $n\ge2$. {{ref:thm-inf}} gives
 $$\frac a{1-\frac1n}=3,\qquad\text{so}\qquad a=3-\frac3n.$$
 Since $a$ is an integer, $n$ is a divisor of $3$. So $n=3$ and $a=2$. The first two terms have the sum $2+\frac23=\frac83$, choice (C).`
     },

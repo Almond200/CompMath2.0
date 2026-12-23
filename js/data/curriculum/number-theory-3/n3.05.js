@@ -17,7 +17,7 @@ Two other questions run through the chapter. Which right sides have square roots
 
 ### What you need
 
-The chapter uses the squares modulo a prime and the root bound of N2.6, orders and Fermat's theorem (N2.2), primitive roots (N2.3), the Chinese remainder theorem (N2.1), and in Section 3 the lifting of N3.3.
+The chapter uses the squares modulo a prime and the root bound (N2.6), orders and Fermat's theorem (N2.2), primitive roots (N2.3), the Chinese remainder theorem (N2.1), and in Section 3 the lifting of Chapter N3.3.
 
 - A polynomial of degree $2$ has at most two roots modulo a prime, and exactly $\frac{p-1}2$ of the nonzero residues modulo an odd prime $p$ are squares (N2.6).
 - If $p\nmid a$, then $a^{p-1}\equiv1\pmod p$, and the order of $a$ divides $p-1$ (N2.2).
@@ -141,7 +141,7 @@ Over a prime $p\nmid 2a$, the values of $ax^2+bx+c$ are the $c'$ with $\left(\fr
     "N3.5.3": {
       body: String.raw`### Roots modulo $p^k$ for odd $p$
 
-N3.3.6 lifted a solution of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ by expanding $(x+tp^k)^j$: when the slope $jx^{j-1}$ is a unit, the next digit $t$ is unique. For $j=2$ and odd $p$ the slope is $2x$, a unit exactly when $p\nmid x$. So a root of a unit $b$ has exactly one lift at each step, and $x^2\equiv b\pmod{p^k}$ has $1+\left(\frac bp\right)$ solutions for every $k$. (The fourth-power Challenge of N2.11 lifted a root digit by digit in the same way, with one choice at each step.) The interesting cases are the right sides divisible by $p$, where the slope vanishes.
+Section N3.3.6 lifted a solution of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ by expanding $(x+tp^k)^j$: when the slope $jx^{j-1}$ is a unit, the next digit $t$ is unique. For $j=2$ and odd $p$ the slope is $2x$, a unit exactly when $p\nmid x$. So a root of a unit $b$ has exactly one lift at each step, and $x^2\equiv b\pmod{p^k}$ has $1+\left(\frac bp\right)$ solutions for every $k$. (The fourth-power Challenge of N2.11 lifted a root digit by digit in the same way, with one choice at each step.) The interesting cases are the right sides divisible by $p$, where the slope vanishes.
 
 :::theorem oddlift | Counting square roots modulo $p^k$
 Let $p$ be an odd prime, $k\ge1$, and $b=p^vu$ with $p\nmid u$.
@@ -164,7 +164,7 @@ The $p^t$ extra roots are not duplicates of each other: they are different resid
 
 ### Roots modulo $2^k$
 
-At $p=2$ the slope $2x$ is never a unit, and the lifting rule of N3.3.6 decides nothing. Pair the lifts instead.
+At $p=2$ the slope $2x$ is never a unit, and the lifting rule (N3.3.6) decides nothing. Pair the lifts instead.
 
 :::theorem twolift | Square roots of an odd number modulo $2^k$
 Let $b$ be odd.
@@ -238,7 +238,7 @@ For distinct odd primes $p$ and $q$, compare the two symbols $\left(\frac pq\rig
 
 The three opposite pairs, $\{3,7\}$, $\{3,11\}$ and $\{7,11\}$, are exactly the pairs in which both primes are $\equiv3\pmod4$. The symbols are tied together in this way for all odd primes. The proof below counts lattice points, and it needs one step first: for odd $a$, the parity of Gauss's $\mu$ is the parity of a sum of floors.
 
-:::theorem recip | Quadratic reciprocity
+:::theorem recip | Quadratic reciprocity | = quadratic reciprocity
 1. If $p$ is an odd prime and $a$ is odd with $p\nmid a$, then $\left(\frac ap\right)=(-1)^{S}$, where $S=\sum_{k=1}^{h}\left\lfloor\frac{ka}p\right\rfloor$.
 2. For distinct odd primes $p$ and $q$, $\left(\frac pq\right)\left(\frac qp\right)=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}$: the two symbols are equal unless $p\equiv q\equiv3\pmod4$, when they are opposite.
 :::
@@ -839,7 +839,7 @@ So the lift is a solution exactly when $2(xs+yt)\equiv-\frac{x^2+y^2-1}{17}\pmod
 
 That makes $8\cdot272=\boxed{2176}$.
 
-The lifting is the two-variable form of the rule of N3.3.6: a point where the coefficients $2x,2y$ of the linear congruence are not both $0$ modulo $p$ lifts to exactly $p$ points at each step.`
+The lifting is the two-variable form of the rule of Section N3.3.6: a point where the coefficients $2x,2y$ of the linear congruence are not both $0$ modulo $p$ lifts to exactly $p$ points at each step.`
     },
     "h-pumac18": {
       kind: "practice",

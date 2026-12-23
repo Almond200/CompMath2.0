@@ -32,7 +32,7 @@ This chapter is about the exact line between integers and all other numbers. Whi
 $$\lfloor x\rfloor\le x<\lfloor x\rfloor+1.$$
 Sometimes we need the next integer to the right.
 
-:::definition def-ceil | Ceiling | definition of the ceiling
+:::definition def-ceil | Ceiling
 The __ceiling__ $\lceil x\rceil$ is the least integer that is at least $x$.
 :::
 
@@ -56,7 +56,7 @@ In the same way $\lfloor x+m\rfloor=\lfloor x\rfloor+m$ for every integer $m$. W
 
 ### Counting in any interval
 
-In N1.1.4 we counted the multiples of $d$ in a range of positive numbers. The floor counts them everywhere.
+In Section N1.1.4 we counted the multiples of $d$ in a range of positive numbers. The floor counts them everywhere.
 
 :::theorem thm-int | Multiples in an interval | interval rule
 Let $d$ be a positive integer and $a\le b$. The number of multiples of $d$ that are greater than $a$ and at most $b$ is $\lfloor\frac bd\rfloor-\lfloor\frac ad\rfloor$.
@@ -143,7 +143,7 @@ Each row of {{ref:fig:blocks}} is one block. In a sum or a count with $\lfloor\s
     "N1.6.2": {
       body: String.raw`A fraction of integers is an exact number. But is every number such a fraction?
 
-:::definition def-rat | Rational and irrational | definition of rational numbers
+:::definition def-rat | Rational and irrational
 A real number is __rational__ if it equals $\frac ab$ for integers $a$ and $b\ne0$. Otherwise it is __irrational__.
 :::
 
@@ -151,7 +151,7 @@ Every integer is rational, and so is every terminating or repeating decimal: we 
 
 Take a square with the side $12$. Its diagonal $d$ satisfies $d^2=2\cdot144=288$, and $17^2=289$. So $\frac{17}{12}$ is almost $\sqrt2$. With $\frac{99}{70}$ we also miss by only one: $99^2=9801$ and $2\cdot70^2=9800$. Can we hit it exactly with larger numbers?
 
-:::theorem thm-two | The square root of 2 | irrationality of $\sqrt2$
+:::theorem thm-two | The square root of 2 | ; irrationality of $\sqrt2$
 The number $\sqrt2$ is irrational.
 :::
 
@@ -272,11 +272,11 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 {{item:b-16d}}`
     },
     "N1.6.3": {
-      body: String.raw`In N1.5.1 we calculated in a given base. Now we turn the task around. We see a finished calculation, and something is missing: the base, a digit or a whole column. The columns tell us what fits.
+      body: String.raw`In Section N1.5.1 we calculated in a given base. Now we turn the task around. We see a finished calculation, and something is missing: the base, a digit or a whole column. The columns tell us what fits.
 
 Multiplying by a single digit works from right to left. We multiply each digit, add the carry, write the remainder on division by $b$ and pass the quotient on. How large can a carry be?
 
-:::theorem thm-mult | Carries in a multiplication | carry bound for multiplication
+:::theorem thm-mult | Carries in a multiplication | ; carry bound for multiplication
 If a number is multiplied by a single digit $m$ in base $b$, every carry is at most $m-1$.
 :::
 

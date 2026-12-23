@@ -7,15 +7,15 @@ window.MATH_CURRICULUM["geometry-3/G3.9"] = {
 
 {{fig:open}}
 
-In {{ref:fig:open}} the chain circles shrink as they climb. G3.3 can find each radius from tangency equations, but every new circle needs new distances, and nothing computed for one circle is reused for the next. Suppose instead that the two fixed circles were two parallel lines.
+In {{ref:fig:open}} the chain circles shrink as they climb. Chapter G3.3 can find each radius from tangency equations, but every new circle needs new distances, and nothing computed for one circle is reused for the next. Suppose instead that the two fixed circles were two parallel lines.
 
 {{item:c-open}}
 
-Between two parallel lines every circle of the chain has the same radius, and the centers are evenly spaced. This chapter builds a map that turns the two fixed circles into two parallel lines and every chain circle into a circle, solves the easy picture, and carries the answer back. The map is inversion. Section 1 defines it and finds how it changes distances. Section 2 finds the images of lines, circles and the regions they bound. Section 3 follows tangencies and chains, and proves Descartes' relation from G3.3.5. Section 4 chooses the pole and the radius. Section 5 uses circles that the map keeps in place and proves Ptolemy's inequality for any four points. Section 6 returns from the image to the original figure.
+Between two parallel lines every circle of the chain has the same radius, and the centers are evenly spaced. This chapter builds a map that turns the two fixed circles into two parallel lines and every chain circle into a circle, solves the easy picture, and carries the answer back. The map is inversion. Section 1 defines it and finds how it changes distances. Section 2 finds the images of lines, circles and the regions they bound. Section 3 follows tangencies and chains, and proves Descartes' relation from Section G3.3.5. Section 4 chooses the pole and the radius. Section 5 uses circles that the map keeps in place and proves Ptolemy's inequality for any four points. Section 6 returns from the image to the original figure.
 
 ### From Geometry II to Geometry III
 
-Geometry II measured tangent circles with right triangles and the power of a point (G2.2), and moved figures by isometries and dilations (G2.12). G3.3 compared powers and found radical axes, and G3.4 composed similarities. Every one of those maps sends lines to lines. Inversion is the first map in the course that can turn a circle into a line, and it is used to make a crowded figure simple.
+Geometry II measured tangent circles with right triangles and the power of a point (G2.2), and moved figures by isometries and dilations (G2.12). Chapter G3.3 compared powers and found radical axes, and Chapter G3.4 composed similarities. Every one of those maps sends lines to lines. Inversion is the first map in the course that can turn a circle into a line, and it is used to make a crowded figure simple.
 
 ### What you need
 
@@ -57,7 +57,7 @@ and in the complex plane it is $z\mapsto k^2/\bar z$, because $k^2/\bar z=k^2z/|
 
 An inversion does not keep distances. But it changes them in a way that depends only on the two distances to the pole.
 
-:::theorem distance | Distances under inversion | inversion distance formula
+:::theorem distance | Distances under inversion | the inversion distance formula
 If $P'$ and $Q'$ are the images of $P$ and $Q$ under inversion with pole $O$ and radius $k$, then
 $$P'Q'=\frac{k^2\,PQ}{OP\cdot OQ}.$$
 :::
@@ -200,7 +200,7 @@ A finite chain that is allowed to come back is a different problem. It may stop 
 
 ### Descartes' relation
 
-G3.3.5 stated Descartes' relation for four mutually tangent circles and promised a proof. Signed curvature is $1/r$ for an ordinary circle, $-1/r$ for a circle that encloses the other three, and $0$ for a line.
+Section G3.3.5 stated Descartes' relation for four mutually tangent circles and promised a proof. Signed curvature is $1/r$ for an ordinary circle, $-1/r$ for a circle that encloses the other three, and $0$ for a line.
 
 :::theorem descartes | Descartes' relation | Descartes' theorem
 If four circles, or three circles and a line, touch each other at six different points, their signed curvatures satisfy
@@ -242,7 +242,7 @@ Given three of the curvatures, the relation is a quadratic in the fourth. Its tw
 
 ### A circle mapped to itself
 
-:::theorem selfmap | A circle mapped to itself | inversion fixing a circle
+:::theorem selfmap | A circle mapped to itself | ; inversion fixing a circle
 Let $O$ have power $p$ with respect to a circle $\omega$.
 - If $p>0$, the inversion with pole $O$ and radius $\sqrt p$ maps $\omega$ to itself. It swaps the two points of $\omega$ on each line through $O$ and fixes the points of contact of the tangents from $O$.
 - If $p<0$, the inversion with radius $\sqrt{-p}$ followed by the half-turn about $O$ maps $\omega$ to itself, again swapping the two points of $\omega$ on each line through $O$.
@@ -260,7 +260,7 @@ The composite of the second case is called __inversion of negative power__ $-k^2
 
 The formula of {{ref:images}} says more than where the image circle is. Its center is $\frac{k^2}{d}\overrightarrow{OC}$ and its radius is $\frac{k^2}{|d|}r$, which is what the homothety with center $O$ and ratio $k^2/d$ does to the circle.
 
-:::theorem homothety | A circle and its image are homothetic | inversion and homothety
+:::theorem homothety | A circle and its image are homothetic | ; inversion and homothety
 A circle that misses the pole and its image under inversion of radius $k$ are images of each other under the homothety with center $O$ and ratio $k^2/d$, where $d$ is the power of $O$. The ratio is negative when $O$ is inside the circle.
 :::
 
@@ -291,7 +291,7 @@ When the pole is a vertex $A$ of the figure, the radius can often be chosen to s
 
 Two circles are __orthogonal__ if they cross and their tangent lines at a crossing point are perpendicular. By symmetry in the line of centers, the angle is the same at both crossings.
 
-:::theorem orth | Orthogonal circles | orthogonal circles
+:::theorem orth | Orthogonal circles | ; orthogonal circles
 Let $\omega$ have center $C$ and radius $r$. These are equivalent:
 - $\omega$ is orthogonal to the circle of inversion (center $O$, radius $k$);
 - $OC^2=r^2+k^2$;
@@ -312,9 +312,9 @@ Such a circle is kept as a set but not point by point. Only the circle of invers
 
 ### Ptolemy for any four points
 
-G2.5.2 proved Ptolemy's inequality for a convex quadrilateral by building an auxiliary triangle. With the pole at one of the four points, the inequality becomes the triangle inequality, and the convexity assumption disappears.
+Section G2.5.2 proved Ptolemy's inequality for a convex quadrilateral by building an auxiliary triangle. With the pole at one of the four points, the inequality becomes the triangle inequality, and the convexity assumption disappears.
 
-:::theorem ptolemy | Ptolemy's inequality by inversion | Ptolemy inequality for four points
+:::theorem ptolemy | Ptolemy's inequality by inversion | ; Ptolemy inequality for four points
 For any four distinct points $A$, $B$, $C$, $D$,
 $$AB\cdot CD+AD\cdot BC\ge AC\cdot BD.$$
 Equality holds exactly when the four points lie on one circle or one line, with $A$ and $C$ separating $B$ and $D$.

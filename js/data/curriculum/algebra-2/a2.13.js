@@ -91,7 +91,7 @@ Power sums have a recurrence; other symmetric expressions are rewritten by hand,
     "A2.13.2": {
       body: String.raw`Sometimes the quantity we want is symmetric in new numbers made from the roots: their reciprocals, their squares, the roots shifted by a constant. Rather than transform each root, transform the polynomial.
 
-:::theorem thm-transform | Transforming the roots | root transformations
+:::theorem thm-transform | Transforming the roots | ; root transformations
 Let $P$ have degree $n$ and roots $r_1,\dots,r_n$ (with multiplicity).
 
 1. __Shift.__ $P(x-c)$ has roots $r_i+c$.
@@ -123,13 +123,13 @@ __The cautions.__ If $0$ is a root, it has no reciprocal: $x^nP\left(\frac1x\rig
     "A2.13.3": {
       body: String.raw`How much information fixes a polynomial? Two points fix a line, three a parabola. The general statement comes from counting roots.
 
-:::theorem thm-roots | Counting roots | roots of a polynomial, number of
+:::theorem thm-roots | Counting roots | ; roots of a polynomial, number of
 A nonzero polynomial of degree $n$ has at most $n$ different roots.
 :::
 
 __Proof.__ By induction on $n$. A nonzero constant has no root. If $P$ has degree $n\ge1$ and a root $r$, the factor theorem (A1.10.2) gives $P(x)=(x-r)Q(x)$ with $Q$ nonzero of degree $n-1$. Any other root $s\ne r$ makes $(s-r)Q(s)=0$, so $Q(s)=0$; by induction $Q$ has at most $n-1$ different roots, so $P$ has at most $n$. $\square$
 
-:::theorem thm-identity | Determination by values | identity principle
+:::theorem thm-identity | Determination by values | the identity principle
 1. If two polynomials of degree at most $n$ agree at $n+1$ different numbers, they are the same polynomial.
 2. For any $n+1$ different numbers $x_0,\dots,x_n$ and any values $y_0,\dots,y_n$, exactly one polynomial of degree at most $n$ takes the value $y_i$ at $x_i$ for every $i$.
 :::
@@ -159,7 +159,7 @@ __Make the unknown polynomial vanish.__ When the values of $f$ follow a pattern,
     "A2.13.4": {
       body: String.raw`When the coefficients are integers, the roots are constrained before we find them.
 
-:::theorem thm-rrt | The rational root theorem | rational root theorem
+:::theorem thm-rrt | The rational root theorem | the rational root theorem
 Let $P(x)=a_nx^n+\dots+a_1x+a_0$ have integer coefficients, $a_n\ne0$. If $\frac pq$ is a root in lowest terms, then $p\mid a_0$ and $q\mid a_n$. In particular, if $P$ is monic, every rational root is an integer that divides $a_0$.
 :::
 
@@ -169,7 +169,7 @@ Every term but the last is a multiple of $p$, so $p\mid a_0q^n$; since $\gcd(p,q
 
 The theorem gives a finite list of candidates, and the factor theorem tests them. Vieta gives more when all the roots are integers: their product and their sums are then fixed integers, so the roots come from the factorizations of a known number.
 
-:::theorem thm-conj | Conjugate radicals | conjugate root theorem
+:::theorem thm-conj | Conjugate radicals | the conjugate root theorem
 Let $P$ have rational coefficients, and let $a$, $b$, $d$ be rational with $b\ne0$ and $\sqrt d$ irrational. If $a+b\sqrt d$ is a root of $P$, so is $a-b\sqrt d$, with the same multiplicity.
 :::
 
@@ -196,7 +196,7 @@ __A cube root as a root.__ To evaluate $\sqrt[3]{A+\sqrt B}+\sqrt[3]{A-\sqrt B}$
     "A2.13.5": {
       body: String.raw`The factor theorem says $x-a$ divides $P(x)-P(a)$. With integer coefficients, that divisibility survives when $x$ is an integer, and it gives a test that every integer root must pass.
 
-:::theorem thm-diff | Differences of values | differences of values
+:::theorem thm-diff | Differences of values | ; differences of values
 1. For every polynomial $P$ and number $a$, $P(x)-P(a)=(x-a)Q(x)$ for a polynomial $Q$.
 2. If $P$ has integer coefficients, then $Q$ does too, and $a-b\mid P(a)-P(b)$ for all integers $a\ne b$.
 :::
@@ -215,7 +215,7 @@ So an integer root $r$ of $P$ makes $r-b$ divide $P(b)$ for every integer $b$: e
 
 The factor theorem works in several variables. Treat $P(x,y,z)$ as a polynomial in $x$ whose coefficients are polynomials in $y$ and $z$. Dividing by the monic $x-y$ leaves a remainder that does not contain $x$, and it equals $P(y,y,z)$. So:
 
-:::theorem thm-multi | A factor from a substitution | factor theorem in several variables
+:::theorem thm-multi | A factor from a substitution | ; factor theorem in several variables
 If $P(x,y,z)=0$ whenever $x=y$, then $P(x,y,z)=(x-y)Q(x,y,z)$ for a polynomial $Q$.
 :::
 
@@ -236,11 +236,11 @@ __Proof.__ An expression that changes sign when two variables are swapped vanish
 {{item:p-aime86}}`
     },
     "A2.13.6": {
-      body: String.raw`This section reads the graph of a polynomial from its factored form. Its sign charts are used again for rational functions in A2.14.
+      body: String.raw`This section reads the graph of a polynomial from its factored form. Its sign charts are used again for rational functions in Chapter A2.14.
 
 If $P(x)=(x-r)^mQ(x)$ with $Q(r)\ne0$, the root $r$ has __multiplicity__ $m$; a root of multiplicity $1$ is __simple__, of multiplicity $2$ __double__.
 
-:::theorem thm-mult | Crossing and touching | multiplicity of a root
+:::theorem thm-mult | Crossing and touching | ; multiplicity of a root
 Let $r$ be a root of multiplicity $m$ of a real polynomial $P$.
 
 1. If $m$ is odd, $P$ changes sign at $r$: the graph crosses the axis.
@@ -255,7 +255,7 @@ __End behavior.__ For large $|x|$ the leading term $a_nx^n$ outweighs the rest, 
 
 __The sign chart.__ Mark the real roots on a line. Start at the right end, where $P$ has the sign of $a_n$, and move left; the sign changes at each root of odd multiplicity and stays at each root of even multiplicity. This solves polynomial inequalities without testing points ({{ref:fig:mult}}).
 
-__How many roots.__ {{ref:thm-roots}} bounds the number of different roots by the degree. Counted with multiplicity, a polynomial of degree $n$ has exactly $n$ roots among the complex numbers: this is the __fundamental theorem of algebra__, which we state without proof (A2.20 says more). It does not say that any root is real; real roots come from sign changes, as in A2.6.4 and A3.3.7.
+__How many roots.__ {{ref:thm-roots}} bounds the number of different roots by the degree. Counted with multiplicity, a polynomial of degree $n$ has exactly $n$ roots among the complex numbers: this is the __fundamental theorem of algebra__, which we state without proof (A2.20 says more). It does not say that any root is real; real roots come from sign changes, as in Sections A2.6.4 and A3.3.7.
 
 {{item:c-sign}}
 
@@ -280,7 +280,7 @@ The form was engineered: $\left(x^2+2\right)^2$ supplies $x^4+4$ and a middle te
 
 {{item:c-germ}}
 
-:::theorem thm-factor | Engineered factorizations | Sophie Germain identity
+:::theorem thm-factor | Engineered factorizations | the Sophie Germain identity
 1. $a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\dots+b^{n-1}\right)$ for every $n\ge1$.
 2. $a^n+b^n=(a+b)\left(a^{n-1}-a^{n-2}b+\dots+b^{n-1}\right)$ for every odd $n$.
 3. (Sophie Germain) $a^4+4b^4=\left(a^2-2ab+2b^2\right)\left(a^2+2ab+2b^2\right)$.
@@ -338,7 +338,7 @@ The coefficients of a polynomial are, up to sign, the elementary symmetric sums 
 
 ### Where this goes next
 
-A2.14 divides one polynomial by another. A2.20 supplies the complex roots that the fundamental theorem counts, conjugate pairs of complex roots, and roots of unity. A3.3 uses Newton sums and transformed roots strategically, builds interpolating polynomials by Lagrange's formula and finite differences, and locates real roots. N2.5 returns to $a^n-b^n$ for divisibility.
+Chapter A2.14 divides one polynomial by another. Chapter A2.20 supplies the complex roots that the fundamental theorem counts, conjugate pairs of complex roots, and roots of unity. Chapter A3.3 uses Newton sums and transformed roots strategically, builds interpolating polynomials by Lagrange's formula and finite differences, and locates real roots. Chapter N2.5 returns to $a^n-b^n$ for divisibility.
 
 ### Reference cards
 

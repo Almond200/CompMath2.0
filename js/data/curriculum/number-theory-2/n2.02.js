@@ -87,7 +87,7 @@ The same reasoning shows that $p\mid n^k-n$ for all $n$ exactly when $(p-1)\mid(
     "N2.2.3": {
       body: String.raw`Fermat says $a^{p-1}\equiv1$, but $1$ often comes back sooner. Modulo $7$ the powers of $2$ are $2,4,1,2,4,1,\dots$: the cycle has length $3$, a divisor of $6$. Modulo $101$ the powers of $10$ are $10,\ 100\equiv-1,\ -10,\ 1$: length $4$, a divisor of $100$.
 
-:::definition def-order | Multiplicative order | order of a modulo m
+:::definition def-order | Multiplicative order | ; order of a modulo m
 Let $\gcd(a,m)=1$. The __order__ of $a$ modulo $m$, written $\operatorname{ord}_m(a)$, is the smallest positive integer $d$ with $a^d\equiv1\pmod m$.
 :::
 
@@ -173,7 +173,7 @@ Euler's exponent is a period, but rarely the shortest. Three refinements, in inc
 
 - __Split the modulus.__ Modulo $100=4\cdot25$, every unit satisfies $a^2\equiv1\pmod4$ (by Euler, $\varphi(4)=2$) and $a^{20}\equiv1\pmod{25}$ ($\varphi(25)=20$). Since $2\mid20$, $a^{20}\equiv1$ modulo both, hence modulo $100$. So every unit modulo $100$ has order dividing $20$, half of Euler's $40$.
 - __Test the divisors.__ For one particular base, test the divisors of the period you have, as in the {{ref:cor-ordp}}.
-- __Handle nonunits separately.__ For a base sharing a factor with $m$, work modulo the prime-power parts as in N2.2.4: there the powers vanish, and the period comes only from the unit part.
+- __Handle nonunits separately.__ For a base sharing a factor with $m$, work modulo the prime-power parts as in Section N2.2.4: there the powers vanish, and the period comes only from the unit part.
 
 An exponent reduction is only as good as the period behind it: $a^n\equiv a^{n\bmod 40}\pmod{100}$ is true for units and false for $a=2$, where $2^{40}\not\equiv1$.
 
@@ -210,7 +210,7 @@ Repeated squaring computes any power modulo $m$ in about $2\log_2 n$ multiplicat
 
 ### Where this goes next
 
-Chapter N2.3 uses inverse pairs to prove Wilson's theorem and studies residues whose order is as large as possible (primitive roots); N2.4 finds the formula for $\varphi(m)$ and the full Euler theorem; N2.5 sharpens the powers of a prime dividing $a^n-1$.
+Chapter N2.3 uses inverse pairs to prove Wilson's theorem and studies residues whose order is as large as possible (primitive roots); Chapter N2.4 finds the formula for $\varphi(m)$ and the full Euler theorem; Chapter N2.5 sharpens the powers of a prime dividing $a^n-1$.
 
 ### Reference cards
 
@@ -472,7 +472,7 @@ Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\eq
       kind: "practice",
       problem: String.raw`Find the smallest positive integer $k$ such that $a^k\equiv1\pmod{100}$ for every integer $a$ coprime to $100$.`,
       answer: "20",
-      solution: String.raw`The split in N2.2.5 shows $k=20$ works. It is the smallest: $k$ must be a multiple of every order, and $\operatorname{ord}_{100}(3)=20$, since $3^{20}\equiv1$ while $3^{10}=59049\equiv49$ and $3^4=81$ are not $1$ (the divisors $10$ and $4$ cover every proper divisor of $20$).`
+      solution: String.raw`The split in Section N2.2.5 shows $k=20$ works. It is the smallest: $k$ must be a multiple of every order, and $\operatorname{ord}_{100}(3)=20$, since $3^{20}\equiv1$ while $3^{10}=59049\equiv49$ and $3^4=81$ are not $1$ (the divisors $10$ and $4$ cover every proper divisor of $20$).`
     },
     "p-1003": {
       kind: "practice",

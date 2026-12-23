@@ -13,7 +13,7 @@ The record is one of many problems in this chapter where an integer, or a fracti
 
 ### What you need
 
-The chapter uses the whole of N2.1: inverses and the test for a unit (N2.1.1), the general linear congruence (N2.1.2), the Chinese remainder theorem and its construction (N2.1.3, N2.1.5), the compatibility condition for moduli that share a factor (N2.1.4), and the count of polynomial roots factor by factor (N2.1.6). Section 3 traps an unknown divisor among the divisors of a fixed number, as the reciprocal equations of N2.8.1 did, and Section 5 uses the cross-multiplication of N2.9.1.
+The chapter uses the whole of Chapter N2.1: inverses and the test for a unit (N2.1.1), the general linear congruence (N2.1.2), the Chinese remainder theorem and its construction (N2.1.3, N2.1.5), the compatibility condition for moduli that share a factor (N2.1.4), and the count of polynomial roots factor by factor (N2.1.6). Section 3 traps an unknown divisor among the divisors of a fixed number, as the reciprocal equations of Section N2.8.1 did, and Section 5 uses the cross-multiplication of Section N2.9.1.
 
 - A residue $k$ has an inverse modulo $m$ exactly when $\gcd(k,m)=1$ (N2.1.1).
 - $kx\equiv c\pmod m$ is solvable exactly when $\gcd(k,m)\mid c$ (N2.1.2).
@@ -33,7 +33,7 @@ When the moduli are coprime, every pair of residues, one from each set, gives ex
 Let $R_1$ be a set of residues modulo $m_1$ and $R_2$ a set of residues modulo $m_2$, and let $g=\gcd(m_1,m_2)$ and $L=\operatorname{lcm}(m_1,m_2)$. The residues $x$ modulo $L$ with $x\bmod m_1\in R_1$ and $x\bmod m_2\in R_2$ correspond one to one with the pairs $(r_1,r_2)\in R_1\times R_2$ with $r_1\equiv r_2\pmod g$. The pair belonging to $x$ is $(x\bmod m_1,\ x\bmod m_2)$.
 :::
 
-Both $m_1$ and $m_2$ divide $L$, so a residue $x$ modulo $L$ has well-defined residues modulo $m_1$ and $m_2$, and these agree modulo $g$ because $g$ divides both moduli. So every solution gives a compatible pair from $R_1\times R_2$. Conversely, for a compatible pair the two single congruences $x\equiv r_1\pmod{m_1}$ and $x\equiv r_2\pmod{m_2}$ have exactly one common solution modulo $L$ (N2.1.4). Two different pairs cannot come from the same residue modulo $L$, since that residue determines its pair, and one pair cannot come from two residues, by the uniqueness in N2.1.4. So the correspondence is one to one in both directions.
+Both $m_1$ and $m_2$ divide $L$, so a residue $x$ modulo $L$ has well-defined residues modulo $m_1$ and $m_2$, and these agree modulo $g$ because $g$ divides both moduli. So every solution gives a compatible pair from $R_1\times R_2$. Conversely, for a compatible pair the two single congruences $x\equiv r_1\pmod{m_1}$ and $x\equiv r_2\pmod{m_2}$ have exactly one common solution modulo $L$ (N2.1.4). Two different pairs cannot come from the same residue modulo $L$, since that residue determines its pair, and one pair cannot come from two residues, by the uniqueness in Section N2.1.4. So the correspondence is one to one in both directions.
 
 In practice: reduce every element of both sets modulo $g$, sort each set into groups by that residue, and pair only inside groups with the same residue. Each pair is one class.
 
@@ -96,7 +96,7 @@ The count is a quick check on a merge done by hand: the list of classes must hav
 
 To write down the class of a compatible pair, solve $x=r_1+m_1t$ with $m_1t\equiv r_2-r_1\pmod{m_2}$. Since $g$ divides $r_2-r_1$, divide through by $g$:
 $$\frac{m_1}g\,t\equiv\frac{r_2-r_1}g\pmod{\frac{m_2}g},$$
-and $m_1/g$ is a unit modulo $m_2/g$. So $t$ is one class modulo $m_2/g$, and $x$ is one class modulo $m_1m_2/g=L$. This is the construction of N2.1.5, done once per pair.
+and $m_1/g$ is a unit modulo $m_2/g$. So $t$ is one class modulo $m_2/g$, and $x$ is one class modulo $m_1m_2/g=L$. This is the construction of Section N2.1.5, done once per pair.
 
 {{item:e-aime23}}
 
@@ -179,7 +179,7 @@ $$ka\equiv kb\pmod m\iff a\equiv b\pmod{m/d}.$$
 Consequently $kx\equiv c\pmod m$ is solvable exactly when $d\mid c$, and then its solutions are one class modulo $m/d$, which is $d$ classes modulo $m$.
 :::
 
-Write $k=dk'$ and $m=dm'$ with $\gcd(k',m')=1$. Then $m\mid k(a-b)$ exactly when $m'\mid k'(a-b)$, and since $k'$ is a unit modulo $m'$ this happens exactly when $m'\mid a-b$. For the second statement, $d$ divides $kx$ and $m$, so a solution forces $d\mid c$. If $d\mid c$, dividing by $d$ gives $k'x\equiv c/d\pmod{m'}$, which has the single solution $x_0\equiv(c/d)(k')^{-1}$ modulo $m'$. Above it lie the $d$ residues $x_0,\ x_0+m',\ \dots,\ x_0+(d-1)m'$ modulo $m$. The second statement is the linear-congruence theorem of N2.1.2; the first says that the same division works on both sides of any congruence, not only a linear one.
+Write $k=dk'$ and $m=dm'$ with $\gcd(k',m')=1$. Then $m\mid k(a-b)$ exactly when $m'\mid k'(a-b)$, and since $k'$ is a unit modulo $m'$ this happens exactly when $m'\mid a-b$. For the second statement, $d$ divides $kx$ and $m$, so a solution forces $d\mid c$. If $d\mid c$, dividing by $d$ gives $k'x\equiv c/d\pmod{m'}$, which has the single solution $x_0\equiv(c/d)(k')^{-1}$ modulo $m'$. Above it lie the $d$ residues $x_0,\ x_0+m',\ \dots,\ x_0+(d-1)m'$ modulo $m$. The second statement is the linear-congruence theorem (N2.1.2); the first says that the same division works on both sides of any congruence, not only a linear one.
 
 {{item:c-cancel}}
 
@@ -216,7 +216,7 @@ In a count of solutions modulo a prime power, the units and the nonunits are cou
 
 Suppose $a/b$ and $a'/b'$ both do. Then $a\equiv rb$ and $a'\equiv rb'$, so
 $$ab'-a'b\equiv rbb'-rb'b=0\pmod m.$$
-This is the cross product of N2.9.1, and here it is divisible by $m$. It is also small: $|ab'-a'b|\le|a|b'+|a'|b\le2AB$. If $2AB<m$, a multiple of $m$ that small must be $0$.
+This is the cross product (N2.9.1), and here it is divisible by $m$. It is also small: $|ab'-a'b|\le|a|b'+|a'|b\le2AB$. If $2AB<m$, a multiple of $m$ that small must be $0$.
 
 :::theorem recon | One residue determines a small fraction
 Let $m\ge2$, let $r$ be a residue modulo $m$, and let $A\ge0$ and $B\ge1$ be integers with $2AB<m$. There is at most one fraction $a/b$ in lowest terms with $|a|\le A$, $1\le b\le B$, $\gcd(b,m)=1$ and $a\equiv rb\pmod m$. The inequality cannot be weakened to $2AB\le m$.
@@ -405,7 +405,7 @@ Modulo $9$: $n(n+1)\equiv0$, and the factors are coprime, so $n\equiv0$ or $8$. 
       slug: "2026-amc-12a-25",
       prompt: "Enter the letter of your choice.",
       answer: "B",
-      solution: String.raw`For $m>1$ the number of $x$ with $1\le x<m$ and $m\mid x^2-1$ is the number of roots of $x^2\equiv1$ modulo $m$, since $x=0$ is not a root. By N2.1.6 it is the product of the counts for the prime powers in $m$: $2$ for an odd prime power, and $1$, $2$, $4$ for $2$, $4$ and $2^e$ with $e\ge3$. The count is a power of $2$, so at least $50$ means at least $64=2^6$.
+      solution: String.raw`For $m>1$ the number of $x$ with $1\le x<m$ and $m\mid x^2-1$ is the number of roots of $x^2\equiv1$ modulo $m$, since $x=0$ is not a root. It is the product of the counts for the prime powers in $m$ (N2.1.6): $2$ for an odd prime power, and $1$, $2$, $4$ for $2$, $4$ and $2^e$ with $e\ge3$. The count is a power of $2$, so at least $50$ means at least $64=2^6$.
 
 Odd prime powers cost the same number of roots whatever the exponent, so use distinct small primes to the first power. The cheapest ways to reach $2^6$:
 $$\begin{aligned}&8\cdot3\cdot5\cdot7\cdot11=9240,\\&4\cdot3\cdot5\cdot7\cdot11\cdot13=60060,\\&3\cdot5\cdot7\cdot11\cdot13\cdot17.\end{aligned}$$

@@ -27,7 +27,7 @@ So the first question of counting is not "how many?" It is "what is one outcome,
     "C1.1.1": {
       body: String.raw`A count always counts some kind of object: numbers, words, committees, routes. Before we count, we must know exactly what one object is. Two ways of collecting things are used again and again.
 
-:::definition def-set | Sets and ordered lists | definition of sets and ordered lists
+:::definition def-set | Sets and ordered lists
 A __set__ is a collection of objects, its __elements__. Only membership matters: $\{1,2\}$, $\{2,1\}$ and $\{1,2,2\}$ are the same set. The number of elements of a set $S$ is written $|S|$.
 
 An __ordered list__ (or __tuple__) records objects in positions. Order matters and entries may repeat: $(1,2)$, $(2,1)$ and $(2,2)$ are three different ordered pairs.
@@ -43,7 +43,7 @@ The opening used both. Ana's outcomes are ordered pairs (red, blue). Ben's outco
 
 Most counting questions pick out some objects from a fixed collection, for example the numbers from $1$ to $100$ or the students of a school. This fixed collection is the __universe__, and the objects we want form a set inside it.
 
-:::definition def-ops | Union, intersection and complement | definition of union, intersection and complement
+:::definition def-ops | Union, intersection and complement
 Let $A$ and $B$ be sets inside a universe $U$.
 
 - The __union__ $A\cup B$ is the set of objects in $A$ or in $B$ or in both.

@@ -82,7 +82,7 @@ Many problems have two of these words. Then it helps to begin with the condition
     "N1.9.2": {
       body: String.raw`A step like "a square is $0$ or $1$ modulo $4$" excludes numbers. It does not prove that a number is a square. We have to keep these two directions apart.
 
-:::definition def-necessary | Two directions | definition of necessary and sufficient
+:::definition def-necessary | Two directions
 Let $A$ and $B$ be conditions on a number. $B$ is __necessary__ for $A$ if every number with $A$ also has $B$. $B$ is __sufficient__ for $A$ if every number with $B$ also has $A$. If both hold, the numbers with $A$ are exactly the numbers with $B$.
 :::
 
@@ -178,7 +178,7 @@ One side of the rectangle in {{ref:fig:stairs}} is $k$, and the other is the fir
 $$2N=k\,(2a+k-1).$$
 The two factors differ by $2a-1$, which is odd. So one of them is odd, and the other is even. This is the key.
 
-:::theorem thm-consecutive | Sums of consecutive integers | rule for consecutive sums
+:::theorem thm-consecutive | Sums of consecutive integers
 Let $N$ be a positive integer. The number of ways to write $N$ as a sum of two or more consecutive positive integers is the number of odd divisors of $N$ that are greater than $1$.
 :::
 
@@ -659,7 +659,7 @@ These are the digits $99\dots98$ with $k-1$ nines, then zeros and a $1$. The sum
     "pf-cons": {
       kind: "practice", proof: true,
       problem: String.raw`Show that a power of $2$ is never the sum of two or more consecutive integers whose first number is positive. Why does the statement become false if negative numbers are allowed?`,
-      solution: String.raw`By the {{ref:thm-consecutive}} the number of ways is the number of odd divisors greater than $1$. A power of $2$ has no such divisor.
+      solution: String.raw`By {{ref:thm-consecutive}} the number of ways is the number of odd divisors greater than $1$. A power of $2$ has no such divisor.
 
 With negative numbers we may take $-(N-1),\dots,N-1,N$. Everything except $N$ cancels. So $4=-3-2-1+0+1+2+3+4$.`
     },

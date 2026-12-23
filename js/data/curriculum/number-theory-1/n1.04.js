@@ -27,7 +27,7 @@ So the whole question is: which numbers have an odd number of divisors? For this
   },
   sections: {
     "N1.4.1": {
-      body: String.raw`We make a divisor of $360=2^3\cdot3^2\cdot5$. For the exponent of $2$ we choose $0,1,2$ or $3$. For the exponent of $3$ we choose $0,1$ or $2$, and for $5$ we choose $0$ or $1$. Each choice is free. Whatever we took for $2$, there are three possibilities for $3$, and after that two for $5$. So there are $4\cdot3\cdot2=24$ choices. By the test for divisors in N1.2 every divisor comes from such a choice, and different choices give different numbers.
+      body: String.raw`We make a divisor of $360=2^3\cdot3^2\cdot5$. For the exponent of $2$ we choose $0,1,2$ or $3$. For the exponent of $3$ we choose $0,1$ or $2$, and for $5$ we choose $0$ or $1$. Each choice is free. Whatever we took for $2$, there are three possibilities for $3$, and after that two for $5$. So there are $4\cdot3\cdot2=24$ choices. By the test for divisors in Chapter N1.2 every divisor comes from such a choice, and different choices give different numbers.
 
 :::theorem thm-tau | Number of divisors | divisor counting formula
 Let $n=p_1^{e_1}p_2^{e_2}\cdots p_k^{e_k}$ with different primes. The number of positive divisors of $n$ is
@@ -46,7 +46,7 @@ The formula is not the main thing. The main thing is the free choice of each exp
 
 The product $(e_1+1)\cdots(e_k+1)$ is odd only if every factor is odd. Then all exponents are even, and $n$ is a square. The pairs $d,\frac nd$ show the same: two divisors belong together, unless $d=\frac nd$, and this happens only for $d=\sqrt n$.
 
-:::theorem thm-oddtau | Odd number of divisors | rule for an odd number of divisors
+:::theorem thm-oddtau | Odd number of divisors
 A positive integer has an odd number of divisors exactly when it is a perfect square.
 :::
 
@@ -182,7 +182,7 @@ Let $n=p_1^{e_1}\cdots p_k^{e_k}$. The sum of all positive divisors of $n$ is
 $$\begin{aligned}\sigma(n)={}&(1+p_1+\cdots+p_1^{e_1})\\&\cdots(1+p_k+\cdots+p_k^{e_k}).\end{aligned}$$
 :::
 
-The letter $\sigma$ is the Greek "sigma". For a long bracket we can use the factoring of $a^n-b^n$ from N1.2.6: $1+p+\cdots+p^e=\frac{p^{e+1}-1}{p-1}$. For powers of $2$ this is simply $2^{e+1}-1$.
+The letter $\sigma$ is the Greek "sigma". For a long bracket we can use the factoring of $a^n-b^n$ from Section N1.2.6: $1+p+\cdots+p^e=\frac{p^{e+1}-1}{p-1}$. For powers of $2$ this is simply $2^{e+1}-1$.
 
 {{item:ex-21b}}
 
@@ -259,7 +259,7 @@ __Proof.__ Write the divisors in a row, and below each $d$ its partner $\frac nd
     "N1.4.3": {
       body: String.raw`How many zeros does $100!=1\cdot2\cdot3\cdots100$ have at its end? Each zero needs one factor $2$ and one factor $5$. We must know how often these primes occur.
 
-:::definition def-val | Exponent of a prime | exponent notation
+:::definition def-val | Exponent of a prime | ; exponent notation
 For a prime $p$ and a positive integer $n$ we write $v_p(n)$ for the exponent of $p$ in $n$. So $p^{v_p(n)}$ divides $n$, but the next power does not.
 :::
 
@@ -269,7 +269,7 @@ For a product we add: $v_p(ab)=v_p(a)+v_p(b)$. So $v_5(100!)$ is the number of f
 
 {{ref:fig:legendre}} shows it for the factors $2$ in $16!$. Above each number stand as many boxes as it has factors $2$. We do not add the columns, but the rows: $8+4+2+1=15$.
 
-:::theorem thm-legendre | Exponent of a prime in a factorial | Legendre formula
+:::theorem thm-legendre | Exponent of a prime in a factorial | Legendre's formula
 For a prime $p$ and a positive integer $n$ we have
 $$v_p(n!)=\left\lfloor\frac np\right\rfloor+\left\lfloor\frac n{p^2}\right\rfloor+\left\lfloor\frac n{p^3}\right\rfloor+\cdots$$
 At some point $p^j>n$, and from then on all terms are $0$.
@@ -453,7 +453,7 @@ In {{ref:fig:dots}} the dots are the factors $2$, and the two bars separate the 
 
 In general we have $e$ dots and $k-1$ bars, so $e+k-1$ places, and we choose $k-1$ of them for the bars. If we choose one after the other, the numbers of possibilities are $e+k-1$, $e+k-2$, and so on. In this way every choice is counted once for each order of the $k-1$ bars, which is $(k-1)!$ times.
 
-:::theorem thm-stars | Distributing equal factors | counting rule with dots and bars
+:::theorem thm-stars | Distributing equal factors | ; counting rule with dots and bars
 There are
 $$\begin{aligned}&\binom{e+k-1}{k-1}\\&=\frac{(e+k-1)(e+k-2)\cdots(e+1)}{(k-1)!}\end{aligned}$$
 ways to put $e$ equal objects into $k$ different boxes, where boxes may be empty.
@@ -479,7 +479,7 @@ It is tempting to divide by $6$, because three numbers can be written in $6$ ord
 
 How many ordered pairs $(a,b)$ have the lcm $n=p^e\cdots$? For the prime $p$ the larger of the two exponents must be $e$. If $a$ has $e$, then $b$ has $0,1,\dots,e$. If $b$ has $e$, then $a$ has $0,\dots,e$. The case that both have $e$ was counted twice. So there are $2(e+1)-1=2e+1$ possibilities.
 
-:::theorem thm-lcmpairs | Pairs with a given lcm | rule for pairs with a given lcm
+:::theorem thm-lcmpairs | Pairs with a given lcm
 The number of ordered pairs of positive integers with the least common multiple $p_1^{e_1}\cdots p_m^{e_m}$ is $(2e_1+1)\cdots(2e_m+1)$.
 :::
 
@@ -1364,7 +1364,7 @@ If we multiply out $(3+2)(3+3)(3+5)$, each pair $(a,b)$ appears with its gcd. So
     "pf-lcm": {
       kind: "practice", proof: true,
       problem: String.raw`Show that the number of ordered pairs $(a,b)$ of positive integers with $\operatorname{lcm}(a,b)=n$ is equal to the number of divisors of $n^2$.`,
-      solution: String.raw`Let $n=p_1^{e_1}\cdots p_m^{e_m}$. By the {{ref:thm-lcmpairs}} there are $(2e_1+1)\cdots(2e_m+1)$ pairs. The number $n^2$ has the exponents $2e_1,\dots,2e_m$. So by the {{ref:thm-tau}} it has exactly $(2e_1+1)\cdots(2e_m+1)$ divisors.`
+      solution: String.raw`Let $n=p_1^{e_1}\cdots p_m^{e_m}$. By {{ref:thm-lcmpairs}} there are $(2e_1+1)\cdots(2e_m+1)$ pairs. The number $n^2$ has the exponents $2e_1,\dots,2e_m$. So by the {{ref:thm-tau}} it has exactly $(2e_1+1)\cdots(2e_m+1)$ divisors.`
     },
     "k-19a": {
       kind: "practice", slug: "2019-amc-10b-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1516,7 +1516,7 @@ The number is $1\cdot3+4\cdot5+6\cdot7+4\cdot9+1\cdot11=112$, choice (A).`
       hints: [String.raw`For each of the primes $2$, $3$ and $5$ alone, which number must have the highest power?`],
       solution: String.raw`$72=2^3\cdot3^2$, $600=2^3\cdot3\cdot5^2$ and $900=2^2\cdot3^2\cdot5^2$.
 
-- Prime $2$: $y$ and $z$ have at most $2$. So $x$ has $3$. The larger exponent of $y$ and $z$ is $2$, which gives $2\cdot2+1=5$ possibilities, as in the {{ref:thm-lcmpairs}}.
+- Prime $2$: $y$ and $z$ have at most $2$. So $x$ has $3$. The larger exponent of $y$ and $z$ is $2$, which gives $2\cdot2+1=5$ possibilities, as in {{ref:thm-lcmpairs}}.
 - Prime $3$: $x$ and $z$ have at most $1$, so $y$ has $2$. The larger exponent of $x$ and $z$ is $1$: $3$ possibilities.
 - Prime $5$: $x$ and $y$ have $0$, so $z$ has $2$: $1$ possibility.
 

@@ -17,7 +17,7 @@ The other sections make the same demand on finite problems. A count of solutions
 
 ### What you need
 
-The chapter uses linear Diophantine equations (N1.8), the factoring and bounding of N2.8, the rational line through a point of a conic (N2.7), Vieta's formulas (A1.5.4), and orders and valuations (N3.2, N3.3).
+The chapter uses linear Diophantine equations (N1.8), the factoring and bounding of Chapter N2.8, the rational line through a point of a conic (N2.7), Vieta's formulas (A1.5.4), and orders and valuations (N3.2, N3.3).
 
 - If $g=\gcd(a,b)$ divides $n$, then $ax+by=n$ has integer solutions, and any two differ by a multiple of $\left(\frac bg,-\frac ag\right)$ (N1.8).
 - An equation that can be written as $XY=N$ has one solution for each way of writing $N$ as a product of two factors (N2.8).
@@ -83,7 +83,7 @@ With three variables, fix one of them and count the solutions of the two-variabl
     "N3.6.2": {
       body: String.raw`### Clearing denominators with a coefficient
 
-N2.8 cleared the denominators in $\frac1x+\frac1y=\frac1n$ and found $(x-n)(y-n)=n^2$. With a numerator $m>1$ the same move needs one more factor. Let $m$ and $n$ be coprime positive integers, and multiply $\frac1x+\frac1y=\frac mn$ by $mnxy$:
+Chapter N2.8 cleared the denominators in $\frac1x+\frac1y=\frac1n$ and found $(x-n)(y-n)=n^2$. With a numerator $m>1$ the same move needs one more factor. Let $m$ and $n$ be coprime positive integers, and multiply $\frac1x+\frac1y=\frac mn$ by $mnxy$:
 $$\begin{gathered}mn(x+y)=m^2xy,\\(mx-n)(my-n)=n^2.\end{gathered}$$
 The product is the same $n^2$, but now each factor must also be $\equiv-n\pmod m$, since $mx-n\equiv-n$.
 
@@ -100,7 +100,7 @@ __Proof.__ 1. The identity above gives $de=n^2$. Positivity: $\frac1x<\frac mn$,
 
 3. $n\equiv-n\pmod m$ means $m\mid2n$, and as $\gcd(m,n)=1$, $m\mid2$. $\square$
 
-The test is decided prime by prime, as the divisor counts of N3.4 were. A divisor $d$ of $n^2$ is a product of prime powers, and its residue modulo $m$ is the product of their residues. When each prime of $n$ has a small order modulo $m$, the test becomes a condition on the exponents, and the count needs no list.
+The test is decided prime by prime, as the divisor counts of Chapter N3.4 were. A divisor $d$ of $n^2$ is a product of prime powers, and its residue modulo $m$ is the product of their residues. When each prime of $n$ has a small order modulo $m$, the test becomes a condition on the exponents, and the count needs no list.
 
 {{item:e-egypt}}
 
@@ -131,7 +131,7 @@ The same three questions come with every product equation. What is the product? 
     "N3.6.3": {
       body: String.raw`### A rational line through a known point
 
-N2.7 found every Pythagorean triple from one rational point on the unit circle: a line through $(-1,0)$ with rational slope meets the circle again at a rational point, and every rational point arises this way. The method works for any conic with one known rational point, but two steps need care on other conics. The first is the point the family of lines misses. The second is the common factor that may appear when denominators are cleared.
+Chapter N2.7 found every Pythagorean triple from one rational point on the unit circle: a line through $(-1,0)$ with rational slope meets the circle again at a rational point, and every rational point arises this way. The method works for any conic with one known rational point, but two steps need care on other conics. The first is the point the family of lines misses. The second is the common factor that may appear when denominators are cleared.
 
 The conic here is $X^2+XY+Y^2=1$. By the law of cosines, a triangle with sides $x$, $y$ and $z$ and a $120^\circ$ angle between $x$ and $y$ has $z^2=x^2+xy+y^2$, so the integer solutions are the integer triangles with a $120^\circ$ angle. Dividing by $z^2$ gives a rational point $(X,Y)=\left(\frac xz,\frac yz\right)$ on the conic.
 
@@ -218,7 +218,7 @@ A finite solution set calls for two parts. The bound must be complete: it covers
     "N3.6.5": {
       body: String.raw`### Least representatives
 
-N2.8 found the largest amount that two coprime coins cannot pay, $ab-a-b$. For more coins it suggested a method: in each remainder class modulo the smallest coin, find the first amount that can be paid. A search finds such a table quickly. The question here is how to prove the table correct, since a search shows only that each entry can be paid, not that nothing smaller in its class can.
+Chapter N2.8 found the largest amount that two coprime coins cannot pay, $ab-a-b$. For more coins it suggested a method: in each remainder class modulo the smallest coin, find the first amount that can be paid. A search finds such a table quickly. The question here is how to prove the table correct, since a search shows only that each entry can be paid, not that nothing smaller in its class can.
 
 :::theorem apery | Least representatives
 Let $g_1<g_2<\dots<g_k$ be positive integers with $\gcd$ equal to $1$, let $a=g_1$, and let $S$ be the set of sums of the $g_i$, with repetition, including $0$.

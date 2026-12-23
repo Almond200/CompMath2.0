@@ -21,7 +21,7 @@ Two well-chosen inputs gave two equations in two unknowns. This chapter is about
   },
   sections: {
     "A2.9.1": {
-      body: String.raw`:::definition def-implication | Implication, converse and contrapositive | implication
+      body: String.raw`:::definition def-implication | Implication, converse and contrapositive | ; implication
 A statement "if $P$, then $Q$", written $P\Rightarrow Q$, says that $Q$ holds in every case in which $P$ holds. Its __converse__ is "if $Q$, then $P$", and its __contrapositive__ is "if not $Q$, then not $P$".
 :::
 
@@ -58,7 +58,7 @@ The opposite mistake is a condition that says too much. A condition that holds "
 
 The pattern $1$, $4$, $9$, $16$, … is convincing, but checking cases does not prove a statement about every $n$. Induction does.
 
-:::theorem thm-induction | The principle of induction | mathematical induction
+:::theorem thm-induction | The principle of induction | = mathematical induction
 Let $P(n)$ be a statement about each integer $n\ge n_0$. Suppose that
 - $P(n_0)$ is true (the __base case__), and
 - for every $n\ge n_0$, if $P(n)$ is true then $P(n+1)$ is true (the __induction step__).
@@ -117,7 +117,7 @@ When an equation links $f(x)$ with $f\bigl(u(x)\bigr)$ for a fixed function $u$,
 
 {{item:ex-smt13}}
 
-If instead $u$ returns to $x$ after three steps, a cycle of the kind met in A2.8.2, three substitutions close the system ({{ref:fig:cycle}}).
+If instead $u$ returns to $x$ after three steps, a cycle of the kind met in Section A2.8.2, three substitutions close the system ({{ref:fig:cycle}}).
 
 {{fig:cycle}}
 
@@ -204,7 +204,7 @@ A chain of inequalities that starts and ends at the same quantity works the same
 
 {{item:c-commute}}
 
-:::theorem thm-ff | Applying f to both sides | applying a function to both sides
+:::theorem thm-ff | Applying f to both sides | ; applying a function to both sides
 If $f\bigl(f(x)\bigr)=g(x)$ for every $x$, then $f\bigl(g(x)\bigr)=g\bigl(f(x)\bigr)$ for every $x$.
 :::
 
@@ -276,7 +276,7 @@ The answer $23$ is $2\cdot3\cdot4-1$, which is no accident.
 
 The questions asked there have names.
 
-:::definition def-operation | Properties of an operation | binary operation
+:::definition def-operation | Properties of an operation | ; binary operation
 Let $\ast$ be an operation on a set $S$, so that $a\ast b$ is defined for all $a$ and $b$ in $S$. The operation is __closed__ on $S$ if $a\ast b$ is always in $S$, __commutative__ if $a\ast b=b\ast a$ for all $a,b$, and __associative__ if $(a\ast b)\ast c=a\ast(b\ast c)$ for all $a,b,c$. An element $e$ is a __left identity__ if $e\ast a=a$ for every $a$, a __right identity__ if $a\ast e=a$ for every $a$, and an __identity__ if it is both. If $\ast$ has an identity $e$, then $b$ is an __inverse__ of $a$ when $a\ast b=b\ast a=e$.
 :::
 
@@ -404,7 +404,7 @@ __Step.__ Assume the formula for some $n\ge1$. Adding $r^n$ to both sides,
 $$\begin{aligned}&1+r+\dots+r^{n-1}+r^n\\&\quad=\frac{r^n-1}{r-1}+r^n=\frac{r^n-1+r^{n+1}-r^n}{r-1}\\&\quad=\frac{r^{n+1}-1}{r-1},\end{aligned}$$
 which is the formula for $n+1$. By {{ref:thm-induction}}, it holds for every $n\ge1$.
 
-__What induction does and does not do.__ A1.9 found this formula by multiplying the sum by $r$ and subtracting. Induction could not have found it; it can only confirm a formula once one is known.`
+__What induction does and does not do.__ Chapter A1.9 found this formula by multiplying the sum by $r$ and subtracting. Induction could not have found it; it can only confirm a formula once one is known.`
     },
     "ex-amc02": {
       kind: "example", slug: "2002-amc-10b-23",

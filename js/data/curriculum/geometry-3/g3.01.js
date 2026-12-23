@@ -15,7 +15,7 @@ Now slide $C$ a little along ray $AC$, keeping the triangle acute. One foot stay
 
 ### From Geometry II to Geometry III
 
-In G2.12 you saw what a rotation can bring together and what a reflection can straighten. Here you will often have to invent the figure you want to end up with. Suppose you need three lengths to form a triangle. Which length will you leave in place? Where must an endpoint land? Even after you choose a center and an angle, the two directions of turn can give very different results.
+In Chapter G2.12 you saw what a rotation can bring together and what a reflection can straighten. Here you will often have to invent the figure you want to end up with. Suppose you need three lengths to form a triangle. Which length will you leave in place? Where must an endpoint land? Even after you choose a center and an angle, the two directions of turn can give very different results.
 
 A familiar method can also cost you time. In Section G3.1.4 rotations solve two problems. In one of them a single equation does the same job. Try to spot what makes that shorter route available in just one picture.
 
@@ -38,7 +38,7 @@ A construction earns its place by doing a particular job. Before adding anything
 
 At $X$ the turn is $60^\circ$ counterclockwise. At $Y$ it is $120^\circ$ clockwise. The answers differ by half a turn. That is exactly what we can afford to forget when all we need is the direction of a line.
 
-:::definition turn | Directed angle between lines | directed angle convention
+:::definition turn | Directed angle between lines | ; directed angle convention
 Write $\measuredangle(l,m)$ for the counterclockwise turn from line $l$ to line $m$, measured modulo $180^\circ$. Thus two values represent the same turn if their difference is an integer multiple of $180^\circ$. Write $\measuredangle AXB$ for $\measuredangle(XA,XB)$, using the lines through the indicated points.
 :::
 
@@ -132,7 +132,7 @@ In both pictures the directed statements and the product survive. To report an o
 {{item:p-bisect}}`
     },
     "G3.1.4": {
-      body: String.raw`The opening of G2.12 used a turn to make a triangle out of $8,6,10$. Try to reconstruct that move from the end result. Suppose $P$ lies inside equilateral $ABC$ and you want a triangle with side lengths $PA,PB,PC$. This time keep $PB$ in place. Call the missing vertex $Q$. Before choosing a motion, write down the two requirements:
+      body: String.raw`The opening of Chapter G2.12 used a turn to make a triangle out of $8,6,10$. Try to reconstruct that move from the end result. Suppose $P$ lies inside equilateral $ABC$ and you want a triangle with side lengths $PA,PB,PC$. This time keep $PB$ in place. Call the missing vertex $Q$. Before choosing a motion, write down the two requirements:
 
 $$PQ=PA,\qquad BQ=PC.$$
 
@@ -190,7 +190,7 @@ Before moving on, compare the last two problems. In each, mark the point where t
     "G3.1.6": {
       body: String.raw`__Optional.__ This section is a second pass. Nothing later in this book depends on it; Section G3.10.2 develops its own argument for weighted sums of distances.
 
-The final Challenge Problem of G2.5 used Ptolemy's inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
+The final Challenge Problem of Chapter G2.5 used Ptolemy's inequality to bound a sum of three distances. It identified where equality would have to occur. Here we will construct that point, prove it lies in the permitted region and find out what happens when it reaches a vertex.
 
 The straight path in {{ref:ex-sum}} suggests a way to minimize a sum of distances. But a lower bound is only half a solution. The point where equality would hold might be forbidden.
 
@@ -210,7 +210,7 @@ The endpoints are fixed. Equality requires $C,P,Q,K$ in that order, allowing coi
 
 {{item:c-boundary}}
 
-:::theorem fermat | Three-distance minimum | three-distance minimum
+:::theorem fermat | Three-distance minimum | ; three-distance minimum
 For a nondegenerate triangle with every angle below $120^\circ$, the minimizing point is interior and its three angles between successive rays to the vertices are $120^\circ$. This is the __Fermat point__ in the interior case. The minimum equals $CK$ with $K$ constructed outside as in {{ref:fig:path}}. If an angle is at least $120^\circ$, its vertex minimizes the sum.
 :::
 
@@ -641,7 +641,7 @@ As a check, a cosine-law computation uses sides $3,4$ and included angle $150^\c
       problem: String.raw`Triangle $ABC$ has $CA=3$ and $CB=4$, and the third side $AB=d$ can be any length with $1<d<7$, as in {{ref:fig:threshold}}. Find the least $d$ for which the vertex $C$ minimizes $PA+PB+PC$ over the closed triangle.
 
 {{fig:threshold}}`,
-      solution: String.raw`By the {{ref:fermat}}, a vertex wins exactly when its angle is at least $120^\circ$. When every angle is below $120^\circ$ the minimizing point is the interior point we constructed, and the uniqueness argument showed that no other point, $C$ included, reaches $CK$. So we need $\angle C\ge120^\circ$, which by the cosine law means
+      solution: String.raw`By {{ref:fermat}}, a vertex wins exactly when its angle is at least $120^\circ$. When every angle is below $120^\circ$ the minimizing point is the interior point we constructed, and the uniqueness argument showed that no other point, $C$ included, reaches $CK$. So we need $\angle C\ge120^\circ$, which by the cosine law means
 $$d^2=9+16-24\cos C\ge9+16+12=37.$$
 The least value is $d=\sqrt{37}$, inside the allowed range since $37<49$. For $\sqrt{37}\le d<7$ the minimum is $PA+PB+PC=3+4=7$ at $C$, even though $C$ is the vertex opposite the longest side.
 

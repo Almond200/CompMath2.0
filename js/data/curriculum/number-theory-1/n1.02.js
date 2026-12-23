@@ -29,7 +29,7 @@ It does, and this is the most important fact about whole numbers. A number like 
     "N1.2.1": {
       body: String.raw`Every positive integer $n$ has the divisors $1$ and $n$. Some numbers have others, too.
 
-:::definition def-prime | Prime and composite | definition of prime and composite numbers
+:::definition def-prime | Prime and composite
 An integer $p>1$ is __prime__ if its only positive divisors are $1$ and $p$. An integer $n>1$ that is not prime is __composite__. Then $n=ab$ with integers $a,b$ greater than $1$.
 :::
 
@@ -61,7 +61,7 @@ There are $25$ primes in {{ref:fig:sieve}}. It pays to know them by heart. Three
 
 The figure has six columns. Do you see where the primes stand? After the first row they are only in the first and in the fifth column. The reason is simple. The numbers in the other columns have the form $6k+2$, $6k+3$, $6k+4$ or $6k+6$, so they are divisible by $2$ or $3$.
 
-:::theorem thm-six | Neighbors of multiples of 6 | neighbor rule for primes
+:::theorem thm-six | Neighbors of multiples of 6 | ; neighbor rule for primes
 Every prime greater than $3$ is one more or one less than a multiple of $6$.
 :::
 
@@ -162,7 +162,7 @@ $$n=p_1^{a_1}p_2^{a_2}\cdots p_k^{a_k}$$
 with different primes $p_i$ and positive integers $a_i$. Up to the order of the factors there is only one such product.
 :::
 
-We have just seen that a product exists. The second part, that there is only one, needs a fact that sounds clear but is not: if a prime divides $ab$, then it divides $a$ or $b$. We will prove this in N1.3.3 with greatest common divisors. Until then we use the theorem. Our proof there will not use anything from this chapter that depends on it.
+We have just seen that a product exists. The second part, that there is only one, needs a fact that sounds clear but is not: if a prime divides $ab$, then it divides $a$ or $b$. We will prove this in Section N1.3.3 with greatest common divisors. Until then we use the theorem. Our proof there will not use anything from this chapter that depends on it.
 
 The product is the __prime factorization__ of $n$. The exponent of $p$ in it tells us how many times we can divide $n$ by $p$. If $p$ does not occur, the exponent is $0$.
 
@@ -170,7 +170,7 @@ The product is the __prime factorization__ of $n$. The exponent of $p$ in it tel
 
 Let $d\mid n$, so $n=dk$. The prime factors of $d$ and $k$ together are the prime factors of $n$. So no prime occurs in $d$ more often than in $n$. In the other direction, if every exponent of $d$ is at most the exponent of $n$, then the missing primes form the factor $k$.
 
-:::theorem thm-divexp | Divisors and exponents | exponent test for divisors
+:::theorem thm-divexp | Divisors and exponents | ; exponent test for divisors
 A positive integer $d$ divides $n$ exactly when for every prime the exponent in $d$ is at most the exponent in $n$.
 :::
 
@@ -342,7 +342,7 @@ If $p$ is prime and $p=xy$ with positive integers, then one of $x$ and $y$ is $1
 
 In {{ref:fig:sieve}} the primes become rarer. Do they stop at some point? This question was answered more than two thousand years ago.
 
-:::theorem thm-inf | Euclid's theorem | theorem of Euclid
+:::theorem thm-inf | Euclid's theorem
 There are infinitely many primes.
 :::
 
@@ -470,7 +470,7 @@ So $a-b\mid a^n-b^n$. If $n$ is odd, then also $a+b\mid a^n+b^n$ (for $a+b\ne0$)
 
 __Proof.__ Multiply the long bracket by $a$: we get $a^n+a^{n-1}b+\cdots+ab^{n-1}$. Multiply it by $b$: we get $a^{n-1}b+\cdots+ab^{n-1}+b^n$. In the difference only $a^n-b^n$ is left. For the last statement put $-b$ in place of $b$. For odd $n$ we have $(-b)^n=-b^n$. $\square$
 
-A1.9 shows the same identity as a geometric sum. We only need the divisor.
+Chapter A1.9 shows the same identity as a geometric sum. We only need the divisor.
 
 {{item:ex-01h}}
 
@@ -529,7 +529,7 @@ A1.9 shows the same identity as a geometric sum. We only need the divisor.
     body: String.raw`### What this chapter established
 
 - A composite number has a prime factor up to its square root ({{ref:thm-root}}). Primes above $3$ stand next to multiples of $6$ ({{ref:thm-six}}).
-- Every integer greater than $1$ has one prime factorization ({{ref:thm-fta}}). The proof that there is only one follows in N1.3.
+- Every integer greater than $1$ has one prime factorization ({{ref:thm-fta}}). The proof that there is only one follows in Chapter N1.3.
 - Divisors have smaller or equal exponents ({{ref:thm-divexp}}), and $k$th powers have exponents that are multiples of $k$ ({{ref:thm-power}}).
 - There are infinitely many primes ({{ref:thm-inf}}), and still there are gaps of any length.
 - $a-b$ divides $a^n-b^n$ ({{ref:thm-anbn}}).

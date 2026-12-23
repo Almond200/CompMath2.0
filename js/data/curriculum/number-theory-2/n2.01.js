@@ -12,7 +12,7 @@ The two buses meet at minute $31$, and after that every $35$ minutes: $31, 66, 1
 
 {{fig:meet}}
 
-In N1.7 you could test the five possible remainders of $t$ in $x=3+7t$ to see which one also gives a departure of bus B. What if the second bus came every $1009$ minutes? For the original schedule, solving $3+7t\equiv1\pmod5$ for $t$ means dividing by $7$ modulo $5$, so the chapter starts with division: when it is possible, and how to do it. Then it builds the meeting point of any number of progressions whose steps share no factor (the Chinese remainder theorem), handles steps that do share a factor (where progressions may never meet), and ends by counting solutions of congruences such as $x^2\equiv x$ modulo a composite number.
+In Chapter N1.7 you could test the five possible remainders of $t$ in $x=3+7t$ to see which one also gives a departure of bus B. What if the second bus came every $1009$ minutes? For the original schedule, solving $3+7t\equiv1\pmod5$ for $t$ means dividing by $7$ modulo $5$, so the chapter starts with division: when it is possible, and how to do it. Then it builds the meeting point of any number of progressions whose steps share no factor (the Chinese remainder theorem), handles steps that do share a factor (where progressions may never meet), and ends by counting solutions of congruences such as $x^2\equiv x$ modulo a composite number.
 
 ### What you need
 
@@ -24,13 +24,13 @@ In N1.7 you could test the five possible remainders of $t$ in $x=3+7t$ to see wh
     "N2.1.1": {
       body: String.raw`In ordinary arithmetic, dividing by $3$ means multiplying by $\tfrac13$, the number whose product with $3$ is $1$. Modulo $7$ there is such a number among the integers: $3\cdot5=15\equiv1$, so multiplying by $5$ undoes multiplying by $3$.
 
-:::definition def-inverse | Modular inverse | inverse modulo m
+:::definition def-inverse | Modular inverse | ; inverse modulo m
 An integer $b$ is an __inverse__ of $a$ modulo $m$ if $ab\equiv1\pmod m$. We write $b\equiv a^{-1}\pmod m$, and $a$ is then called a __unit__ modulo $m$.
 :::
 
 Not every nonzero residue has one. Modulo $6$, the multiples of $4$ are $0,4,2,0,4,2,\dots$; they never reach $1$.
 
-:::theorem thm-unit | Which residues have inverses | inverse exists iff coprime
+:::theorem thm-unit | Which residues have inverses | ; inverse exists iff coprime
 The integer $a$ has an inverse modulo $m$ if and only if $\gcd(a,m)=1$. The inverse is then unique modulo $m$.
 :::
 
@@ -65,7 +65,7 @@ For small moduli, trying multiples is quick. For larger ones, run the Euclidean 
     "N2.1.2": {
       body: String.raw`When $\gcd(a,m)=1$, the congruence $ax\equiv b\pmod m$ has the single solution $x\equiv a^{-1}b$. When $a$ and $m$ share a factor, two things can happen: no solution at all, or several.
 
-:::theorem thm-linear | Linear congruences | solving ax ≡ b (mod m)
+:::theorem thm-linear | Linear congruences | ; solving ax ≡ b (mod m)
 Let $d=\gcd(a,m)$. The congruence $ax\equiv b\pmod m$ has a solution if and only if $d\mid b$. In that case, writing $a=da'$, $b=db'$, $m=dm'$, it is equivalent to $a'x\equiv b'\pmod{m'}$, whose solutions form one class modulo $m'$; that class is $d$ different classes modulo $m$.
 :::
 
@@ -84,7 +84,7 @@ __Proof.__ If $x$ is a solution, then $ax-b$ is a multiple of $m$, so $d$ divide
     "N2.1.3": {
       body: String.raw`Now the main question: several conditions $x\equiv a_i\pmod{m_i}$ at once. When the moduli are pairwise coprime, there is always exactly one answer modulo their product.
 
-:::theorem thm-crt | The Chinese remainder theorem | CRT
+:::theorem thm-crt | The Chinese remainder theorem | the Chinese remainder theorem
 Let $m_1,\dots,m_k$ be pairwise coprime positive integers and $M=m_1m_2\cdots m_k$. For any integers $a_1,\dots,a_k$ the system
 $$x\equiv a_1\pmod{m_1},\quad\dots,\quad x\equiv a_k\pmod{m_k}$$
 has a solution, and any two solutions are congruent modulo $M$.
@@ -128,7 +128,7 @@ In practice the fastest method is to satisfy the conditions one at a time. To so
 
 {{item:ex-incompat}}
 
-:::theorem thm-compat | Moduli that are not coprime | compatibility condition
+:::theorem thm-compat | Moduli that are not coprime | ; compatibility condition
 The system $x\equiv a\pmod m$, $x\equiv b\pmod n$ has a solution if and only if $a\equiv b\pmod{\gcd(m,n)}$. Its solutions then form one class modulo $\operatorname{lcm}(m,n)$.
 :::
 
@@ -177,7 +177,7 @@ Some systems hide a shortcut: when $x\equiv-2$ modulo several of the moduli, or 
     "N2.1.6": {
       body: String.raw`The Chinese remainder theorem also counts. Because a residue modulo $m=m_1m_2$ (coprime) is the same thing as a pair of residues, a condition on $x$ that can be checked modulo $m_1$ and modulo $m_2$ separately has as many solutions modulo $m$ as the product of the two counts.
 
-:::theorem thm-mult | Counting solutions factor by factor | multiplicativity of solution counts
+:::theorem thm-mult | Counting solutions factor by factor | ; multiplicativity of solution counts
 Let $f$ be a polynomial with integer coefficients and let $N(m)$ be the number of residues $x$ modulo $m$ with $f(x)\equiv0\pmod m$. If $\gcd(m_1,m_2)=1$, then $N(m_1m_2)=N(m_1)\,N(m_2)$.
 :::
 
@@ -185,7 +185,7 @@ __Proof.__ $f(x)\equiv0\pmod{m_1m_2}$ holds exactly when it holds modulo $m_1$ a
 
 So it is enough to count modulo prime powers. For the congruence $x^2\equiv x$ that is easy.
 
-:::theorem thm-idem | Solutions of x² ≡ x | idempotents modulo m
+:::theorem thm-idem | Solutions of x² ≡ x | ; idempotents modulo m
 If $m>1$ has exactly $k$ distinct prime factors, then $x^2\equiv x\pmod m$ has exactly $2^k$ solutions modulo $m$.
 :::
 
@@ -225,7 +225,7 @@ An integer has an inverse modulo $m$ exactly when it is coprime to $m$, and the 
 
 ### Where this goes next
 
-Chapter N2.2 uses the CRT to compute powers modulo composite numbers, N2.4 uses it to prove that $\varphi$ and $\tau$ are multiplicative, and N2.6 counts square roots of $1$ modulo $m$.
+Chapter N2.2 uses the CRT to compute powers modulo composite numbers, Chapter N2.4 uses it to prove that $\varphi$ and $\tau$ are multiplicative, and Chapter N2.6 counts square roots of $1$ modulo $m$.
 
 ### Reference cards
 
@@ -652,7 +652,7 @@ __Achieving $-25$.__ Look for $P(x)=-25+px+qx(x+10)$: $P(-10)=-25-10p=145$ gives
 
 __Which factorization?__ $N_3$ must divide $1000$, so $N_3\in\{1,2\}$. If $N_3=1$, then $N_{11}N_{61}=1000$ needs $N_{61}\ge1000/11>61$: impossible. So $N_3=2$ and $N_{11}N_{61}=500$, which with $N_{11}\le11$ and $N_{61}\le61$ forces $N_{11}=10$, $N_{61}=50$.
 
-__A bridge: roots modulo a prime.__ A monic polynomial $f$ of degree $n\ge1$ with integer coefficients has at most $n$ roots modulo a prime $p$. This is Lagrange's theorem, developed in N2.6; here is the proof, by induction on $n$. For $n=1$, $x+c\equiv0$ has one root. Suppose $f$ has degree $n$; if it has no root there is nothing to prove, so let $a$ be a root. Dividing by the monic $x-a$ gives $f(x)=(x-a)g(x)+f(a)$ with $g$ monic of degree $n-1$ and integer coefficients, so $f(x)\equiv(x-a)g(x)\pmod p$. If $b\not\equiv a$ is another root, then $p\mid(b-a)g(b)$ with $p\nmid b-a$, so $p\mid g(b)$ (Euclid's lemma; this is where $p$ must be prime). So every root other than $a$ is a root of $g$, and there are at most $1+(n-1)=n$. For a composite modulus the bound fails: $x^2\equiv1\pmod8$ has the four roots $1,3,5,7$.
+__A bridge: roots modulo a prime.__ A monic polynomial $f$ of degree $n\ge1$ with integer coefficients has at most $n$ roots modulo a prime $p$. This is Lagrange's theorem, developed in Chapter N2.6; here is the proof, by induction on $n$. For $n=1$, $x+c\equiv0$ has one root. Suppose $f$ has degree $n$; if it has no root there is nothing to prove, so let $a$ be a root. Dividing by the monic $x-a$ gives $f(x)=(x-a)g(x)+f(a)$ with $g$ monic of degree $n-1$ and integer coefficients, so $f(x)\equiv(x-a)g(x)\pmod p$. If $b\not\equiv a$ is another root, then $p\mid(b-a)g(b)$ with $p\nmid b-a$, so $p\mid g(b)$ (Euclid's lemma; this is where $p$ must be prime). So every root other than $a$ is a root of $g$, and there are at most $1+(n-1)=n$. For a composite modulus the bound fails: $x^2\equiv1\pmod8$ has the four roots $1,3,5,7$.
 
 __The degree.__ By the bridge, $N_{61}=50$ needs $n\ge50$. Degree $50$ is enough. Since $x^2+1$ has no roots modulo $3$ or $11$, the monic polynomials $x(x-1)(x^2+1)^{24}$, $\prod_{j=1}^{10}(x-j)\cdot(x^2+1)^{20}$ and $\prod_{j=1}^{50}(x-j)$ have degree $50$ and exactly $2$, $10$ and $50$ roots modulo $3$, $11$ and $61$. Choosing each coefficient of $P$ by the CRT to match all three gives one monic integer polynomial of degree $50$. So $n=50$.`
     }

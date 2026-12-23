@@ -20,18 +20,18 @@ This chapter has no new theorems. Its problems need two or more chapters of this
 | an equation in integers | factoring, size bounds, descent | N2.8, N2.9 |
 | digits, a base, a repeating decimal | place value, orders of the base | N2.10 |
 
-N2.11.1 counts integers that satisfy several conditions at once. N2.11.2 builds the least integer with prescribed properties and proves that nothing smaller works. N2.11.3 puts valuations and residues side by side and shows what each can and cannot see. N2.11.4 compares two solutions of the same problem and repairs arguments that lost a hypothesis. N2.11.5 is an investigation: four short problems, each answered with a reason why its list is complete and a second check.
+Section N2.11.1 counts integers that satisfy several conditions at once. Section N2.11.2 builds the least integer with prescribed properties and proves that nothing smaller works. Section N2.11.3 puts valuations and residues side by side and shows what each can and cannot see. Section N2.11.4 compares two solutions of the same problem and repairs arguments that lost a hypothesis. Section N2.11.5 is an investigation: four short problems, each answered with a reason why its list is complete and a second check.
 
 ### What you need
 
-- The whole of this volume, N2.1 to N2.10, cited by section where it is used.
+- The whole of this volume, Chapters N2.1 to N2.10, cited by section where it is used.
 - Inclusion and exclusion (C2.2; Combinatorics I does two sets, C1.3.4) and the floor count of multiples (N1.1.4, N1.6.1).`
   },
   sections: {
     "N2.11.1": {
       body: String.raw`The opening's second method rests on one fact, which the Chinese remainder theorem extends to several conditions at once.
 
-:::theorem thm-periodic | Counting in blocks | periodic counting
+:::theorem thm-periodic | Counting in blocks | ; periodic counting
 Suppose a condition on an integer $n$ depends only on $n\bmod m$, and exactly $k$ of the residues modulo $m$ satisfy it. Then every $m$ consecutive integers contain exactly $k$ that satisfy it, and $1,2,\dots,N$ contain
 $$k\left\lfloor\frac Nm\right\rfloor+k',$$
 where $k'$ is the number of $n$ from $1$ to $N\bmod m$ that satisfy it.
@@ -40,7 +40,7 @@ If conditions modulo pairwise coprime $m_1,\dots,m_r$ are satisfied by $k_1,\dot
 
 __Proof.__ Any $m$ consecutive integers contain exactly one from each residue class modulo $m$, so exactly $k$ of them satisfy the condition. Split $1,\dots,N$ into $\lfloor N/m\rfloor$ full blocks and a last stretch, which has the same residues as $1,\dots,N\bmod m$. For several conditions, the Chinese remainder theorem (N2.1) matches each choice of one good residue modulo every $m_i$ with exactly one residue modulo the product. $\square$
 
-Being coprime to $30$ is three conditions: odd, not a multiple of $3$, not a multiple of $5$. They are satisfied by $1$, $2$ and $4$ residues modulo $2$, $3$ and $5$, so by $1\cdot2\cdot4=8=\varphi(30)$ residues modulo $30$, as N2.4 found by another route.
+Being coprime to $30$ is three conditions: odd, not a multiple of $3$, not a multiple of $5$. They are satisfied by $1$, $2$ and $4$ residues modulo $2$, $3$ and $5$, so by $1\cdot2\cdot4=8=\varphi(30)$ residues modulo $30$, as Chapter N2.4 found by another route.
 
 {{item:c-crt}}
 
@@ -69,7 +69,7 @@ __When to use blocks.__ The signal is a condition that is periodic: it depends o
     "N2.11.2": {
       body: String.raw`A construction problem asks for an integer with prescribed properties, usually the least one. The work has two halves: find a candidate, and prove that nothing smaller works. The second half is easiest when the conditions separate prime by prime.
 
-:::theorem thm-least | Least integer with exponent conditions | least integer, exponent conditions
+:::theorem thm-least | Least integer with exponent conditions | ; least integer, exponent conditions
 Suppose a condition on a positive integer $n=\prod p^{e_p}$ is a separate condition on each exponent $e_p$, and for each prime $p$ the allowed exponents include $0$ except for finitely many primes. Then the least such $n$ takes, for every prime, the least allowed exponent.
 :::
 
@@ -203,7 +203,7 @@ In each Example the completeness step was a divisibility: the modulus split by t
 
 ### Where this goes next
 
-Suppose $x\equiv2\pmod6$ and $x\equiv5\pmod9$. Both give remainder $2$ modulo $3$. Substituting $x=2+6t$ gives $6t\equiv3\pmod9$, hence $2t\equiv1\pmod3$. Thus $x\equiv14\pmod{18}$. Changing $5$ to $4$ makes the two original conditions incompatible modulo $3$. Now suppose $100<x<120$. Only $14+5\cdot18=104$ fits. In N3.1 you will have to decide which conditions narrow the interval fastest, sometimes before you know the modulus.
+Suppose $x\equiv2\pmod6$ and $x\equiv5\pmod9$. Both give remainder $2$ modulo $3$. Substituting $x=2+6t$ gives $6t\equiv3\pmod9$, hence $2t\equiv1\pmod3$. Thus $x\equiv14\pmod{18}$. Changing $5$ to $4$ makes the two original conditions incompatible modulo $3$. Now suppose $100<x<120$. Only $14+5\cdot18=104$ fits. In Chapter N3.1 you will have to decide which conditions narrow the interval fastest, sometimes before you know the modulus.
 
 This chapter ends Number Theory II. Number Theory III returns to each of its threads at contest strength: strategic modular arithmetic and simultaneous constraints (N3.1), orders and towers of powers (N3.2), valuations and exponent lifting (N3.3), arithmetic functions (N3.4), quadratic residues (N3.5) and harder digit and base problems (N3.8).
 

@@ -33,14 +33,14 @@ In {{ref:fig:fail}} the two sides cannot reach each other, since $4+5<10$. If $B
 Each side of a triangle is shorter than the other two sides together. In the other direction, if three positive lengths have this property, then there is a triangle with those sides.
 :::
 
-The first half says that a straight path is shorter than one with a corner. You have relied on it all your life, but it can be proved from the angle facts of G1.1, and we do that in G1.2.3. The second half is the circle construction: when each length is less than the sum of the other two, the circles do cross.
+The first half says that a straight path is shorter than one with a corner. You have relied on it all your life, but it can be proved from the angle facts of Chapter G1.1, and we do that in Section G1.2.3. The second half is the circle construction: when each length is less than the sum of the other two, the circles do cross.
 
 Two ways to use it save time.
 
 - To __test__ three lengths, check only the longest: it must be less than the sum of the other two. The other two checks are automatic.
 - If two sides are $a$ and $b$ with $a\ge b$, the third side is strictly between $a-b$ and $a+b$. Every value in between is possible.
 
-By its sides a triangle is scalene, isosceles or equilateral, as in G1.1.2. When you count isosceles triangles, include the equilateral ones unless the problem says otherwise: three equal sides certainly include two equal sides.
+By its sides a triangle is scalene, isosceles or equilateral, as in Section G1.1.2. When you count isosceles triangles, include the equilateral ones unless the problem says otherwise: three equal sides certainly include two equal sides.
 
 {{item:c-degen}}
 
@@ -137,7 +137,7 @@ An equilateral triangle is isosceles in three ways, so its three angles are equa
 
 What if the sides are not equal?
 
-:::theorem thm-larger | Longer side, larger angle | larger angle opposite the longer side
+:::theorem thm-larger | Longer side, larger angle | ; larger angle opposite the longer side
 In a triangle, if $AC>AB$ then $\angle B>\angle C$, and if $\angle B>\angle C$ then $AC>AB$.
 :::
 
@@ -145,7 +145,7 @@ In a triangle, if $AC>AB$ then $\angle B>\angle C$, and if $\angle B>\angle C$ t
 
 __Proof.__ On the longer side $AC$ mark $D$ with $AD=AB$ ({{ref:fig:bigger}}). Triangle $ABD$ is isosceles, so $\angle ABD=\angle ADB$. The whole angle $\angle ABC$ is larger than $\angle ABD$. And $\angle ADB$ is an exterior angle of triangle $BCD$, so it is larger than $\angle C$. Together, $\angle ABC>\angle C$. For the other direction, if $\angle B>\angle C$ then $AC=AB$ is impossible, since it would make the angles equal, and $AC<AB$ is impossible, since it would make $\angle B$ the smaller one. Only $AC>AB$ is left. $\square$
 
-This proves the triangle inequality promised in G1.2.1. Extend $BA$ past $A$ to $D$ with $AD=AC$.
+This proves the triangle inequality promised in Section G1.2.1. Extend $BA$ past $A$ to $D$ with $AD=AC$.
 
 {{fig:ineq}}
 
@@ -230,7 +230,7 @@ __Proof.__ If $P$ is on the perpendicular bisector ({{ref:fig:pbis}}), then $AM=
 
 There is a twin statement for angles, about distances to two __lines__. The distance from a point to a line is measured along the perpendicular, because that is the shortest way: in a right triangle the hypotenuse is opposite the largest angle, so it is longer than either leg.
 
-:::theorem thm-sides | Angle bisector and distances | equal distances from the sides of an angle
+:::theorem thm-sides | Angle bisector and distances | ; equal distances from the sides of an angle
 A point inside an angle is on the bisector of the angle exactly when its distances to the two sides are equal.
 :::
 
@@ -333,7 +333,7 @@ Congruent triangles have the same shape and the same size. Chapter G1.3 keeps th
       q: String.raw`You and a friend each draw a triangle from the same description, without looking at each other's paper. For which description must your two triangles be exact copies?`,
       choices: [String.raw`Its angles are $50^\circ$, $60^\circ$ and $70^\circ$.`, String.raw`Its sides are $4$, $5$ and $6$.`, String.raw`It has a side of length $5$ and an angle of $40^\circ$.`],
       answer: "B",
-      solution: String.raw`With three given sides there is only one triangle, apart from turning it or flipping it over: G1.2.1 shows how the third vertex is forced. For (A), a small and a large triangle can have the same three angles, because angles say nothing about size. For (C) there is far too much freedom: the other side of the $40^\circ$ angle can have any length.`
+      solution: String.raw`With three given sides there is only one triangle, apart from turning it or flipping it over: Section G1.2.1 shows how the third vertex is forced. For (A), a small and a large triangle can have the same three angles, because angles say nothing about size. For (C) there is far too much freedom: the other side of the $40^\circ$ angle can have any length.`
     },
     "c-degen": {
       kind: "checkpoint",
@@ -466,7 +466,7 @@ The equal side $MA$ is between the two equal angles of the first triangle, and $
       answer: "A",
       solution: String.raw`Let the bisector meet $BC$ at $D$. Triangles $ABD$ and $ACD$ have equal angles at $A$, a shared side $AD$ and right angles at $D$. ASA gives $AB=AC$. Any isosceles triangle has this property, whatever $\angle A$ is, so (B) and (C) need not be true.
 
-In fact any segment from $A$ that does two of the three jobs (bisector, median, altitude) makes the triangle isosceles. The pair bisector and median needs a new idea, and it comes back in G1.2.5.`
+In fact any segment from $A$ that does two of the three jobs (bisector, median, altitude) makes the triangle isosceles. The pair bisector and median needs a new idea, and it comes back in Section G1.2.5.`
     },
     "ex-cases": {
       kind: "example", slug: "2009-amc-8-19",

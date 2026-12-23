@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.9"] = {
   title: "Advanced Conditional Probability and Distributions",
   opening: {
-    body: String.raw`C2.9 updated a probability on evidence with a tree, drew with and without replacement, measured continuous choices by length and area, and waited for a first success. In each problem the evidence was an outcome. In this chapter the evidence is a report, and how the report was produced matters as much as what it says.
+    body: String.raw`Chapter C2.9 updated a probability on evidence with a tree, drew with and without replacement, measured continuous choices by length and area, and waited for a first success. In each problem the evidence was an outcome. In this chapter the evidence is a report, and how the report was produced matters as much as what it says.
 
 {{item:e-open}}
 
@@ -67,7 +67,7 @@ So the two models agree only when all classes have the same size. Rotation class
 
 An urn holds $N$ balls, $K$ of them red. Draw $n$ without replacement, and let $p_k$ be the probability of exactly $k$ red:
 $$p_k=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}.$$
-This is the __hypergeometric__ distribution of C2.9.2. Its terms are awkward to compare directly, but neighboring terms have a simple ratio.
+This is the __hypergeometric__ distribution (C2.9.2). Its terms are awkward to compare directly, but neighboring terms have a simple ratio.
 
 :::theorem ratio | The ratio of neighbors
 When $p_k$ and $p_{k+1}$ are both positive,

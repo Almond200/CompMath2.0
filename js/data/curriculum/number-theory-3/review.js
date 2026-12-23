@@ -381,7 +381,7 @@ with $G$ values $1,6,1,1,1,8,6,4,1,1,1,1,3,1,2,2,1,1,1,1,1,0,0$, which add up to
 
 Let $f_n(x)=\prod_k(x-k)$ over the units $k$ modulo $n$, so the question is when $f_n\equiv x^{\varphi(n)}-1\pmod n$.
 
-__The constant term.__ For $n\ge3$, $\varphi(n)$ is even, so $f_n(0)$ is the product of the units, and it must be $\equiv-1$. By N3.2.5 that happens only for $n=4$, $p^a$ and $2p^a$ with $p$ an odd prime. Otherwise the product is $\equiv1\not\equiv-1$.
+__The constant term.__ For $n\ge3$, $\varphi(n)$ is even, so $f_n(0)$ is the product of the units, and it must be $\equiv-1$. That happens only for $n=4$, $p^a$ and $2p^a$ with $p$ an odd prime (N3.2.5). Otherwise the product is $\equiv1\not\equiv-1$.
 
 __Primes and $4$.__ For a prime $p$, the $p-1$ units are the roots of $x^{p-1}-1$ modulo $p$, so $x^{p-1}-1\equiv f_p$; and $n=2$ works too. For $n=4$, $(x-1)(x-3)=x^2-4x+3\equiv x^2-1$.
 

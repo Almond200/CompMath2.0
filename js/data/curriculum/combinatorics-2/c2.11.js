@@ -24,24 +24,24 @@ Section C2.11.1 sets up the language and proves the handshake lemma. Section C2.
   },
   sections: {
     "C2.11.1": {
-      body: String.raw`:::definition def-graph | Graph | simple graph; vertex; edge; adjacent; neighbor; degree
+      body: String.raw`:::definition def-graph | Graph | ; simple graph; vertex; edge; adjacent; neighbor; degree
 A __graph__ $G$ consists of a finite set $V$ of __vertices__ and a set $E$ of __edges__, each edge an unordered pair $\{u,v\}$ of distinct vertices, written $uv$. Then $u$ and $v$ are __adjacent__, or __neighbors__, and the edge $uv$ is __incident__ to each of them. The __degree__ $\deg v$ of a vertex $v$ is the number of edges incident to it, that is, the number of its neighbors.
 :::
 
-These graphs are __simple__: no edge joins a vertex to itself (a __loop__), and no two edges join the same pair (__multiple edges__). When a problem needs multiple edges, two roads between the same two towns, we say __multigraph__. In a __directed graph__ each edge is an ordered pair, drawn as an arrow, as in the state graphs of C2.6. Unless we say otherwise, a graph is simple.
+These graphs are __simple__: no edge joins a vertex to itself (a __loop__), and no two edges join the same pair (__multiple edges__). When a problem needs multiple edges, two roads between the same two towns, we say __multigraph__. In a __directed graph__ each edge is an ordered pair, drawn as an arrow, as in the state graphs of Chapter C2.6. Unless we say otherwise, a graph is simple.
 
 A graph is a model, and the first step in a graph problem is to choose it: what the vertices are, and when two are joined. A problem is a graph problem when its question depends only on which pairs are related.
 
-:::theorem thm-handshake | The handshake lemma | handshaking lemma; degree sum formula; sum of the degrees
+:::theorem thm-handshake | The handshake lemma | the handshaking lemma; degree sum formula; sum of the degrees
 In every graph,
 $$\sum_{v\in V}\deg v=2|E|.$$
 :::
 
 __Proof.__ Count the pairs $(v,e)$ in which $v$ is a vertex and $e$ an edge incident to $v$ (C2.3.2). Each vertex $v$ is in $\deg v$ such pairs, so there are $\sum_v\deg v$ of them. Each edge has exactly two ends, so there are $2|E|$ of them. $\square$
 
-C2.3 proved this for handshakes; the graph version applies to every symmetric relation.
+Chapter C2.3 proved this for handshakes; the graph version applies to every symmetric relation.
 
-:::corollary cor-odd | Odd vertices come in pairs | odd-degree vertices; parity of the degrees
+:::corollary cor-odd | Odd vertices come in pairs | ; odd-degree vertices; parity of the degrees
 Every graph has an even number of vertices of odd degree.
 :::
 
@@ -67,7 +67,7 @@ Passing to the complement turns a crowded graph into a sparse one, which is usua
 
 The pigeonhole principle gives one more general fact.
 
-:::lemma lem-samedeg | Two equal degrees | equal degrees; pigeonhole on degrees
+:::lemma lem-samedeg | Two equal degrees | ; equal degrees; pigeonhole on degrees
 Every graph with at least two vertices has two vertices of the same degree.
 :::
 
@@ -90,23 +90,23 @@ __Proof.__ With $n$ vertices, every degree is one of $0,1,\dots,n-1$. A vertex o
     "C2.11.2": {
       body: String.raw`To travel in a graph is to move along edges. The words for the possible routes are worth fixing, because problems turn on them.
 
-:::definition def-walk | Walks, trails, paths and cycles | walk; trail; path; cycle; closed walk; length of a walk
+:::definition def-walk | Walks, trails, paths and cycles | ; walk; trail; path; cycle; closed walk; length of a walk
 A __walk__ of __length__ $k$ is a sequence of vertices $v_0,v_1,\dots,v_k$ in which every $v_{i-1}v_i$ is an edge. It goes from $v_0$ to $v_k$, and it is __closed__ if $v_k=v_0$. A __trail__ is a walk that uses no edge twice. A __path__ is a walk in which no vertex is repeated. A __cycle__ is a closed walk of length at least $3$ whose vertices $v_0,\dots,v_{k-1}$ are distinct; the word also means the graph formed by those vertices and edges.
 :::
 
 Every path is a trail and every trail is a walk. A cycle of length $k$ can be traversed from any of its $k$ vertices and in either direction, and these $2k$ closed walks are the same cycle.
 
-:::lemma lem-walkpath | Walks contain paths | shortening a walk; a walk contains a path
+:::lemma lem-walkpath | Walks contain paths | ; shortening a walk; a walk contains a path
 If there is a walk from $u$ to $v$, there is a path from $u$ to $v$ that is no longer.
 :::
 
 __Proof.__ Take a shortest walk from $u$ to $v$. If it repeated a vertex, $v_i=v_j$ with $i<j$, deleting $v_{i+1},\dots,v_j$ would leave a shorter walk from $u$ to $v$. So it repeats no vertex. $\square$
 
-:::definition def-conn | Connected graph, component and distance | connected; component; connected component; distance in a graph
+:::definition def-conn | Connected graph, component and distance | ; connected; component; connected component; distance in a graph
 A graph is __connected__ if every two of its vertices are joined by a walk, or equivalently by {{ref:lem-walkpath}} a path. Being joined by a walk is an equivalence relation (reverse a walk, or join two walks end to end), and its classes are the __components__ of the graph: the largest connected pieces. The __distance__ $d(u,v)$ between two vertices of the same component is the length of a shortest walk from $u$ to $v$, which is a path.
 :::
 
-Distances from one vertex $u$ are found in layers, as in the walk tables of C2.5.3: layer $0$ is $\{u\}$, and layer $k+1$ consists of the vertices outside the earlier layers that are adjacent to layer $k$. Layer $k$ is exactly the set of vertices at distance $k$. An edge never joins two layers more than one apart, because $|d(u,x)-d(u,y)|\le1$ when $x$ and $y$ are adjacent.
+Distances from one vertex $u$ are found in layers, as in the walk tables of Section C2.5.3: layer $0$ is $\{u\}$, and layer $k+1$ consists of the vertices outside the earlier layers that are adjacent to layer $k$. Layer $k$ is exactly the set of vertices at distance $k$. An edge never joins two layers more than one apart, because $|d(u,x)-d(u,y)|\le1$ when $x$ and $y$ are adjacent.
 
 {{item:c-dist}}
 
@@ -116,11 +116,11 @@ Distances from one vertex $u$ are found in layers, as in the walk tables of C2.5
 
 Can a figure be drawn without lifting the pencil and without drawing any line twice? In graph language: is there a trail that uses every edge?
 
-:::definition def-euler | Euler trail and Euler circuit | Eulerian trail; Eulerian circuit; Euler tour
+:::definition def-euler | Euler trail and Euler circuit | ; Eulerian trail; Eulerian circuit; Euler tour
 An __Euler trail__ in a graph or multigraph is a trail that uses every edge. A closed Euler trail is an __Euler circuit__.
 :::
 
-:::theorem thm-eulernec | Euler trails: the necessary conditions | parity condition for Euler trails; degrees on a trail
+:::theorem thm-eulernec | Euler trails: the necessary conditions | ; parity condition for Euler trails; degrees on a trail
 If a graph or multigraph has an Euler circuit, every vertex has even degree. If it has an Euler trail from $u$ to a different vertex $v$, then $u$ and $v$ have odd degree and every other vertex has even degree. In both cases all the edges lie in one component.
 :::
 
@@ -136,7 +136,7 @@ Section C2.11.7 proves the converse: when the edges lie in one component, the co
 
 ### Visiting every vertex
 
-:::definition def-ham | Hamilton path and Hamilton cycle | Hamiltonian path; Hamiltonian cycle
+:::definition def-ham | Hamilton path and Hamilton cycle | ; Hamiltonian path; Hamiltonian cycle
 A __Hamilton path__ is a path that visits every vertex of the graph. A __Hamilton cycle__ is a cycle that does.
 :::
 
@@ -151,17 +151,17 @@ Euler's question is about the edges, and its answer is a test that takes a momen
     "C2.11.3": {
       body: String.raw`How few edges can a connected graph have, and what does it look like when it has that few?
 
-:::definition def-tree | Tree, forest and leaf | tree; forest; leaf; acyclic graph
+:::definition def-tree | Tree, forest and leaf | ; tree; forest; leaf; acyclic graph
 A __forest__ is a graph with no cycle. A __tree__ is a connected forest. A __leaf__ is a vertex of degree $1$.
 :::
 
-:::lemma lem-leaves | A tree has two leaves | leaves of a tree; longest path in a tree
+:::lemma lem-leaves | A tree has two leaves | ; leaves of a tree; longest path in a tree
 Every tree with at least two vertices has at least two leaves.
 :::
 
 __Proof.__ Take a longest path $v_0v_1\dots v_k$ in the tree (C2.4.3); since the tree is connected and has an edge, $k\ge1$. Every neighbor of $v_0$ lies on the path, since otherwise the path could be extended. A neighbor $v_i$ with $i\ge2$ would close the cycle $v_0v_1\dots v_iv_0$. So $v_1$ is the only neighbor of $v_0$, and $v_0$ is a leaf. By the same argument, so is $v_k$. $\square$
 
-:::theorem thm-tree | Edges of a tree | a tree has n-1 edges; leaf removal
+:::theorem thm-tree | Edges of a tree | ; a tree has n-1 edges; leaf removal
 A tree with $n$ vertices has $n-1$ edges.
 :::
 
@@ -169,7 +169,7 @@ __Proof.__ By induction on $n$; a tree with one vertex has no edge. For $n\ge2$,
 
 Removing leaves one at a time is the standard way to argue about trees by induction. For graphs that may be disconnected, counting the components gives more.
 
-:::theorem thm-forest | Edges and components | edges and components; forest edge count; a graph with c components
+:::theorem thm-forest | Edges and components | ; edges and components; forest edge count; a graph with c components
 A graph with $n$ vertices and $c$ components has at least $n-c$ edges, and exactly $n-c$ if and only if it has no cycle.
 :::
 
@@ -177,7 +177,7 @@ __Proof.__ Start from the $n$ vertices with no edges, which form $n$ components,
 $$c=n-(\text{number of merging edges})\ge n-|E|.$$
 Equality holds when every edge merges. Then the graph has no cycle, because the last edge of a cycle to be added had its ends already joined by the rest of the cycle. And if some edge does not merge, the graph has a cycle. $\square$
 
-:::corollary cor-treechar | Ways to recognize a tree | characterizations of trees; unique path
+:::corollary cor-treechar | Ways to recognize a tree | ; characterizations of trees; unique path
 For a graph $G$ with $n$ vertices, the following are equivalent.
 1. $G$ is a tree.
 2. $G$ is connected and has $n-1$ edges.
@@ -191,7 +191,7 @@ For the fourth, suppose $G$ is a tree. A path joins every two vertices $u$ and $
 
 {{item:c-forest}}
 
-:::theorem thm-spanning | Spanning trees | spanning tree; cycle rank
+:::theorem thm-spanning | Spanning trees | ; spanning tree; cycle rank
 Every connected graph contains a __spanning tree__: a tree made of all its vertices and some of its edges. If the graph has $n$ vertices and $m$ edges, the spanning tree keeps $n-1$ of the edges and leaves out $m-n+1$.
 :::
 
@@ -207,7 +207,7 @@ So a network that must stay connected can lose exactly $m-n+1$ of its links and 
 
 ### Rooted trees
 
-Choosing a vertex $r$ of a tree as its __root__ orders the tree. Every other vertex $v$ has a unique path to $r$ ({{ref:cor-treechar}}), and its next vertex on that path is the __parent__ of $v$; the vertices whose parent is $v$ are its __children__. A family tree, the bracket of a knockout tournament and a formation in which everyone follows one leader are rooted trees. Removing the root leaves one smaller rooted tree for each child, so rooted trees are counted by the recursions of C2.5, as the Catalan and Motzkin numbers were in C2.7.
+Choosing a vertex $r$ of a tree as its __root__ orders the tree. Every other vertex $v$ has a unique path to $r$ ({{ref:cor-treechar}}), and its next vertex on that path is the __parent__ of $v$; the vertices whose parent is $v$ are its __children__. A family tree, the bracket of a knockout tournament and a formation in which everyone follows one leader are rooted trees. Removing the root leaves one smaller rooted tree for each child, so rooted trees are counted by the recursions of Chapter C2.5, as the Catalan and Motzkin numbers were in Chapter C2.7.
 
 ### Practice
 
@@ -218,7 +218,7 @@ Choosing a vertex $r$ of a tree as its __root__ orders the tree. Every other ver
 {{item:p-amc26a}}`
     },
     "C2.11.4": {
-      body: String.raw`:::definition def-bip | Bipartite graph | bipartite; sides of a bipartite graph; complete bipartite graph; two-coloring
+      body: String.raw`:::definition def-bip | Bipartite graph | ; bipartite; sides of a bipartite graph; complete bipartite graph; two-coloring
 A graph is __bipartite__ if its vertices can be split into two sets $X$ and $Y$, its __sides__, so that every edge joins a vertex of $X$ to a vertex of $Y$. Equivalently, its vertices can be colored black and white so that adjacent vertices have different colors. The __complete bipartite graph__ $K_{a,b}$ has sides of sizes $a$ and $b$ and all $ab$ edges between them.
 :::
 
@@ -228,13 +228,13 @@ Grids are bipartite. Color the point or cell $(i,j)$ by the parity of $i+j$, as 
 
 Odd cycles are the obstruction: going around a cycle alternates the sides, so a bipartite graph has only even cycles. The theorem is that nothing else can go wrong. It needs a lemma about walks.
 
-:::lemma lem-oddwalk | Odd closed walks contain odd cycles | odd closed walk; shortest odd closed walk
+:::lemma lem-oddwalk | Odd closed walks contain odd cycles | ; odd closed walk; shortest odd closed walk
 If a graph has a closed walk of odd length, it has a cycle of odd length.
 :::
 
 __Proof.__ Among the closed walks of odd length in the graph, take a shortest, $v_0v_1\dots v_k$ with $v_k=v_0$. If two of $v_0,\dots,v_{k-1}$ were equal, say $v_i=v_j$ with $i<j$, the walk would split into the closed walks $v_iv_{i+1}\dots v_j$ and $v_jv_{j+1}\dots v_kv_1\dots v_i$, whose lengths $j-i$ and $k-(j-i)$ are positive and add up to the odd number $k$; one of them would be odd and shorter. So $v_0,\dots,v_{k-1}$ are distinct. A closed walk of length $1$ would need a loop, so $k\ge3$ and the walk is a cycle. $\square$
 
-:::theorem thm-bip | Bipartite means no odd cycle | bipartite characterization; Kőnig's theorem on odd cycles
+:::theorem thm-bip | Bipartite means no odd cycle | ; bipartite characterization; Kőnig's theorem on odd cycles
 A graph is bipartite if and only if it has no cycle of odd length.
 :::
 
@@ -248,19 +248,19 @@ The proof shows how to find the sides: in each component, the parity of the dist
 
 ### Coloring
 
-:::definition def-color | Proper coloring and chromatic number | proper coloring; chromatic number; clique
+:::definition def-color | Proper coloring and chromatic number | ; proper coloring; chromatic number; clique
 A __proper coloring__ of a graph with $k$ colors gives each vertex one of $k$ colors so that adjacent vertices have different colors. The __chromatic number__ $\chi(G)$ is the least $k$ for which one exists. A __clique__ is a set of vertices that are pairwise adjacent.
 :::
 
 So $\chi(G)\le2$ exactly when $G$ is bipartite. A lower bound for $\chi(G)$ comes from a small piece that already needs many colors: a clique of $k$ vertices needs $k$ colors, and an odd cycle needs $3$. An upper bound comes from a coloring that you exhibit, or from the following bound, which costs nothing.
 
-:::theorem thm-greedy | The greedy bound | greedy coloring; chromatic number at most maximum degree plus one
+:::theorem thm-greedy | The greedy bound | ; greedy coloring; chromatic number at most maximum degree plus one
 If every vertex of $G$ has degree at most $\Delta$, then $\chi(G)\le\Delta+1$.
 :::
 
 __Proof.__ Color the vertices one at a time, in any order, from $\Delta+1$ colors. When a vertex's turn comes, its at most $\Delta$ neighbors use at most $\Delta$ colors, so a color is free for it. $\square$
 
-The bound can be far from the truth: a star with one center and $100$ leaves has $\Delta=100$ and $\chi=2$. Finding $\chi(G)$ means matching a lower bound with a coloring. Counting the colorings is a different question, already answered for a ring of positions in C2.5.2.
+The bound can be far from the truth: a star with one center and $100$ leaves has $\Delta=100$ and $\chi=2$. Finding $\chi(G)$ means matching a lower bound with a coloring. Counting the colorings is a different question, already answered for a ring of positions in Section C2.5.2.
 
 {{item:c-chrom}}
 
@@ -268,19 +268,19 @@ The bound can be far from the truth: a star with one center and $100$ leaves has
 
 ### Matchings
 
-:::definition def-match | Matching | matching; perfect matching; covered vertex
+:::definition def-match | Matching | ; matching; perfect matching; covered vertex
 A __matching__ is a set of edges no two of which share a vertex. It __covers__ the vertices it touches, and it is __perfect__ if it covers every vertex.
 :::
 
 A tiling of a board by dominoes is a perfect matching of the grid graph of its cells. Assigning people to tasks, each to a task they can do, is a matching in the bipartite graph whose sides are the people and the tasks.
 
-:::lemma lem-match | The neighbor count | neighborhood condition for matchings; obstruction to a perfect matching
+:::lemma lem-match | The neighbor count | ; neighborhood condition for matchings; obstruction to a perfect matching
 Let $G$ be bipartite with sides $X$ and $Y$. If a matching covers $X$, then every set $S\subseteq X$ has at least $|S|$ neighbors in $Y$. In particular, a perfect matching requires $|X|=|Y|$.
 :::
 
 __Proof.__ The matching pairs the vertices of $S$ with $|S|$ different vertices of $Y$, all neighbors of $S$. For a perfect matching, take $S=X$ and the same argument from $Y$'s side. $\square$
 
-This is the chessboard argument of C2.4.4: a board with two opposite corners removed has $32$ cells of one color and $30$ of the other, so its grid graph has no perfect matching. The converse of the lemma, that the neighbor condition always allows a matching covering $X$, is Hall's theorem; Volume III proves it.
+This is the chessboard argument (C2.4.4): a board with two opposite corners removed has $32$ cells of one color and $30$ of the other, so its grid graph has no perfect matching. The converse of the lemma, that the neighbor condition always allows a matching covering $X$, is Hall's theorem; Volume III proves it.
 
 {{item:ex-hmmt03}}
 
@@ -291,7 +291,7 @@ This is the chessboard argument of C2.4.4: a board with two opposite corners rem
 {{item:p-amc11}}`
     },
     "C2.11.5": {
-      body: String.raw`:::definition def-plane | Plane drawing, planar graph and face | plane drawing; planar graph; face; outer face; length of a face
+      body: String.raw`:::definition def-plane | Plane drawing, planar graph and face | ; plane drawing; planar graph; face; outer face; length of a face
 A __plane drawing__ of a graph places its vertices at distinct points of the plane and each edge as a curve joining its two ends, so that two edges meet only at a common end. A graph is __planar__ if it has a plane drawing. A plane drawing cuts the rest of the plane into connected regions, its __faces__; exactly one of them, the __outer face__, is unbounded. The __length__ of a face is the number of edges on its boundary, an edge with the face on both of its sides counted twice.
 :::
 
@@ -299,7 +299,7 @@ Being planar is a property of the graph; faces belong to a drawing. The complete
 
 {{fig:faces}}
 
-:::lemma lem-facesum | Face lengths | face-length sum; handshake lemma for faces
+:::lemma lem-facesum | Face lengths | ; face-length sum; handshake lemma for faces
 In a plane drawing, the lengths of the faces add up to $2|E|$.
 :::
 
@@ -342,7 +342,7 @@ Otherwise every face has length at least $3$. The boundary of a face is traced b
 $$2=V-E+F\le V-E+\tfrac23E,$$
 so $E\le3V-6$. If there is no triangle, a face of length $3$ would be bounded by a closed walk of length $3$, which in a simple graph is a triangle; so every face has length at least $4$, $4F\le2E$, and the same computation gives $E\le2V-4$. $\square$
 
-:::corollary cor-k5 | Two nonplanar graphs | K5 is not planar; K3,3 is not planar; three utilities problem
+:::corollary cor-k5 | Two nonplanar graphs | ; K5 is not planar; K3,3 is not planar; three utilities problem
 The complete graph $K_5$ and the complete bipartite graph $K_{3,3}$ are not planar.
 :::
 
@@ -363,7 +363,7 @@ Three houses cannot each be joined to three utilities by nine lines that do not 
 {{item:p-deg5}}`
     },
     "C2.11.6": {
-      body: String.raw`Section C2.5.3 counted walks on a graph step by step, and C2.6.6 packed the step into a matrix. For a graph, the matrix has its own name.
+      body: String.raw`Section C2.5.3 counted walks on a graph step by step, and Section C2.6.6 packed the step into a matrix. For a graph, the matrix has its own name.
 
 :::definition def-adj | Adjacency matrix | adjacency matrix
 The __adjacency matrix__ of a graph with vertices $v_1,\dots,v_n$ is the $n\times n$ matrix $A$ with $A_{ij}=1$ if $v_iv_j$ is an edge and $A_{ij}=0$ otherwise.
@@ -371,7 +371,7 @@ The __adjacency matrix__ of a graph with vertices $v_1,\dots,v_n$ is the $n\time
 
 $A$ is symmetric, its diagonal is zero, and its row sums are the degrees.
 
-:::theorem thm-adjwalks | Powers count walks | walks and matrix powers; powers of the adjacency matrix
+:::theorem thm-adjwalks | Powers count walks | ; walks and matrix powers; powers of the adjacency matrix
 For every $k\ge0$, the entry $(A^k)_{ij}$ is the number of walks of length $k$ from $v_i$ to $v_j$.
 :::
 
@@ -381,7 +381,7 @@ __Proof.__ $A$ is the transfer matrix (C2.6.6) of the state graph whose states a
 
 The diagonal entries count closed walks, and the short ones see the structure of the graph.
 
-:::corollary cor-trace | Traces count edges and triangles | trace of A squared; trace of A cubed; counting triangles
+:::corollary cor-trace | Traces count edges and triangles | ; trace of A squared; trace of A cubed; counting triangles
 $(A^2)_{ii}=\deg v_i$, so $\operatorname{tr}A^2=2|E|$. $(A^3)_{ii}$ is twice the number of triangles containing $v_i$, so $\operatorname{tr}A^3$ is six times the number of triangles.
 :::
 
@@ -389,7 +389,7 @@ __Proof.__ A closed walk of length $2$ from $v_i$ goes to a neighbor and back, o
 
 {{item:c-octa3}}
 
-:::theorem thm-oddclosed | Bipartite graphs and closed walks | no odd closed walks; diagonal of odd powers
+:::theorem thm-oddclosed | Bipartite graphs and closed walks | ; no odd closed walks; diagonal of odd powers
 A graph is bipartite if and only if it has no closed walk of odd length, that is, $(A^k)_{ii}=0$ for every $i$ and every odd $k$.
 :::
 
@@ -397,7 +397,7 @@ __Proof.__ In a bipartite graph every step changes sides, so a walk returns to i
 
 ### Three ways to count walks
 
-1. __A table__, one column for each step, as in C2.5.3. It is the matrix product computed one row at a time, and on a small graph it is the fastest by hand.
+1. __A table__, one column for each step, as in Section C2.5.3. It is the matrix product computed one row at a time, and on a small graph it is the fastest by hand.
 2. __Merging by symmetry__ (C2.6.2). On the cube, for instance, every vertex at the same distance from the start has the same count, so four classes replace eight vertices.
 3. __Algebra with $A$__, when $A$ has a pattern.
 
@@ -405,7 +405,7 @@ Here is the third way for the complete graph $K_n$. Its adjacency matrix is $A=J
 $$\begin{aligned}(J-I)^k&=(-1)^kI+\sum_{m=1}^{k}\binom km n^{m-1}(-1)^{k-m}J\\&=(-1)^kI+\frac{(n-1)^k-(-1)^k}{n}J.\end{aligned}$$
 So in $K_n$ the number of closed walks of length $k$ from a vertex, and of walks of length $k$ between two different vertices, are
 $$\frac{(n-1)^k+(n-1)(-1)^k}{n},\qquad\frac{(n-1)^k-(-1)^k}{n}.$$
-A closed walk of length $k$ in $K_n$ is the same as a coloring of a ring of $k$ positions with $n$ colors, neighbors different, and indeed $n$ times the first count is the ring formula of C2.5.2.
+A closed walk of length $k$ in $K_n$ is the same as a coloring of a ring of $k$ positions with $n$ colors, neighbors different, and indeed $n$ times the first count is the ring formula (C2.5.2).
 
 {{item:ex-smt11}}
 
@@ -420,7 +420,7 @@ A closed walk of length $k$ in $K_n$ is the same as a coloring of a ring of $k$ 
     "C2.11.7": {
       body: String.raw`Section C2.11.2 showed that an Euler trail forces conditions on the degrees. Now the converse.
 
-:::theorem thm-euler | Euler's theorem | Euler's theorem on trails; existence of an Euler circuit; existence of an Euler trail
+:::theorem thm-euler | Euler's theorem | Euler's theorem; existence of an Euler circuit; existence of an Euler trail
 Let $G$ be a graph or multigraph whose edges all lie in one component. Then $G$ has an Euler circuit if and only if every vertex has even degree, and $G$ has an Euler trail from $u$ to a different vertex $v$ if and only if $u$ and $v$ are the only vertices of odd degree.
 :::
 
@@ -438,7 +438,7 @@ __Two odd vertices.__ If exactly $u$ and $v$ have odd degree, add a new vertex $
 
 {{item:ex-aime98}}
 
-:::corollary cor-strokes | The fewest trails | covering edges by trails; number of pencil strokes
+:::corollary cor-strokes | The fewest trails | ; covering edges by trails; number of pencil strokes
 If a connected graph has $2k$ vertices of odd degree, $k\ge1$, its edges can be split into $k$ trails, and not into fewer.
 :::
 
@@ -450,13 +450,13 @@ Enough: add a new vertex $z$ joined to all $2k$ odd vertices. Every degree is no
 
 There is no degree test for Hamilton paths. The cube has every degree equal to $3$, so it has no Euler trail at all, yet it has a Hamilton cycle. To show that a Hamilton path exists, exhibit one; to show that none exists, find an obstruction. The two that contests use most are a count of colors and a count of pieces.
 
-:::lemma lem-hamimb | Color count for Hamilton paths | bipartite imbalance; color count for Hamilton paths
+:::lemma lem-hamimb | Color count for Hamilton paths | ; bipartite imbalance; color count for Hamilton paths
 Let $G$ be bipartite with sides $X$ and $Y$. A Hamilton cycle requires $|X|=|Y|$. A Hamilton path requires $\bigl||X|-|Y|\bigr|\le1$; if $|X|=|Y|+1$ it starts and ends in $X$, and if $|X|=|Y|$ it starts and ends on different sides.
 :::
 
 __Proof.__ A path alternates sides, so its vertices in order lie in $X,Y,X,Y,\dots$ or $Y,X,Y,X,\dots$. A path through all $|X|+|Y|$ vertices therefore takes equally many from each side, or one more from the side where it starts and ends. A Hamilton cycle is a Hamilton path whose ends are adjacent, so they lie on different sides, and $|X|=|Y|$. $\square$
 
-:::lemma lem-hamcut | Piece count for Hamilton paths | deleting vertices; toughness obstruction
+:::lemma lem-hamcut | Piece count for Hamilton paths | ; deleting vertices; toughness obstruction
 If deleting some $k$ vertices of $G$ leaves more than $k$ components, $G$ has no Hamilton cycle. If it leaves more than $k+1$, $G$ has no Hamilton path.
 :::
 
@@ -477,11 +477,11 @@ Neither lemma is a test: a graph can pass both and still have no Hamilton path. 
     "C2.11.8": {
       body: String.raw`Record every game of a round robin as an arrow from the winner to the loser.
 
-:::definition def-tour | Tournament and score | tournament; round robin; score sequence
+:::definition def-tour | Tournament and score | ; tournament; round robin; score sequence
 A __tournament__ on $n$ players records a round robin without draws: between every two players there is one arrow, from the winner of their game to the loser. The __score__ $s_v$ of a player $v$ is the number of games $v$ won, the number of arrows out of $v$.
 :::
 
-:::theorem thm-scores | Scores of a tournament | sum of scores; score conditions; Landau's condition
+:::theorem thm-scores | Scores of a tournament | ; sum of scores; score conditions; Landau's condition
 In a tournament on $n$ players the scores add up to $\binom n2$. Any $k$ of the players have scores adding up to at least $\binom k2$.
 :::
 
@@ -497,7 +497,7 @@ These are the first things to check when a list of scores is proposed. Landau's 
 
 A __cyclic triangle__ is a set of three players each of whom beat one of the others: $a$ beat $b$, $b$ beat $c$, $c$ beat $a$. A set of three players that is not cyclic is __transitive__: one of the three beat both others.
 
-:::theorem thm-cyclic | Counting cyclic triangles | cyclic triangles in a tournament; transitive triples
+:::theorem thm-cyclic | Counting cyclic triangles | ; cyclic triangles in a tournament; transitive triples
 A tournament on $n$ players with scores $s_1,\dots,s_n$ has exactly
 $$\binom n3-\sum_{i=1}^n\binom{s_i}2$$
 cyclic triangles.
@@ -507,7 +507,7 @@ __Proof.__ A transitive triple has exactly one player who beat the other two, an
 
 {{item:ex-amc16}}
 
-:::theorem thm-transitive | Tournaments without cycles | transitive tournament; no cyclic triangle; ranking
+:::theorem thm-transitive | Tournaments without cycles | ; transitive tournament; no cyclic triangle; ranking
 For a tournament on $n$ players, the following are equivalent.
 1. It has no cyclic triangle.
 2. The players can be ranked so that each beat every player below it.
@@ -759,7 +759,7 @@ So there were at most $200-10=190$ cables before the last one, and $190$ is poss
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`A formation is a rooted tree in which each bird has $0$, $1$ or $2$ followers, the two subflocks of a bird with two followers being ordered. Let $f(n)$ be the number of formations of $n$ birds whose leader may have any number of followers. Removing the leader leaves nothing, one formation, or an ordered pair of formations, so
 $$\begin{gathered}f(n)=f(n-1)+\sum_{a=1}^{n-2}f(a)f(n-1-a),\\f(1)=1.\end{gathered}$$
-This gives the Motzkin numbers of C2.7: $f(1),\dots,f(6)=1,1,2,4,9,21$. The leader of the flock has exactly two followers, with $7$ birds behind it split into two nonempty subflocks:
+This gives the Motzkin numbers of Chapter C2.7: $f(1),\dots,f(6)=1,1,2,4,9,21$. The leader of the flock has exactly two followers, with $7$ birds behind it split into two nonempty subflocks:
 $$\begin{aligned}\sum_{a=1}^{6}f(a)f(7-a)&=21+9+8+8+9+21\\&=76.\end{aligned}$$
 The answer is (C).`
     },
@@ -795,7 +795,7 @@ __The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bi
     "p-amc11": {
       kind: "practice", slug: "2011-amc-10a-22",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$ ({{ref:fig:pentagon}}). So we count proper colorings of a ring of $5$ positions with $6$ colors, and by C2.5.2 this is
+      solution: String.raw`The diagonals of the pentagon are $AC$, $CE$, $EB$, $BD$, $DA$, which form a cycle $A,C,E,B,D$ of length $5$ ({{ref:fig:pentagon}}). So we count proper colorings of a ring of $5$ positions with $6$ colors, and by the formula for a ring (C2.5.2) this is
 $$(6-1)^5+(-1)^5(6-1)=3125-5=3120,$$
 which is (C).
 
@@ -1064,7 +1064,7 @@ which is $\frac{29}{31}\cdot\frac{12+264}{435}=\frac{92}{155}$. Then $m+n=247$.`
     "r-aime12": {
       kind: "practice", slug: "2012-aime-ii-14",
       answer: "16", prompt: "Enter the remainder.",
-      solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
+      solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in Section C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
 $$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20160+5040+4536+280=30016,\end{aligned}$$
 and the remainder is $16$.`
     },

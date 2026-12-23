@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["combinatorics-2/C2.10"] = {
 
 The long way is to find the whole distribution: the probability that exactly $k$ people get their own hat is a derangement count (C2.2.6) divided by $10!$, and the expected value is $\sum_k k\,P(\text{exactly }k)$. That works, and it gives $1$. But the answer is $1$ for every number of people, which asks for a reason, and the solution above gives it: the number of matches is $X_1+\dots+X_{10}$, and the expected value of a sum is the sum of the expected values, although the $X_i$ are far from independent.
 
-This chapter is about computing averages without computing distributions. Two tools do almost all of the work. The first is __linearity__: split the quantity into simple pieces, often one piece for each place where something can happen, and add their averages. The second is __conditioning on the first step__: when a process runs until something happens, the expected remaining time from each situation satisfies an equation, and the situations are the states of C2.6.
+This chapter is about computing averages without computing distributions. Two tools do almost all of the work. The first is __linearity__: split the quantity into simple pieces, often one piece for each place where something can happen, and add their averages. The second is __conditioning on the first step__: when a process runs until something happens, the expected remaining time from each situation satisfies an equation, and the situations are the states of Chapter C2.6.
 
 Section C2.10.1 proves linearity and counts with indicator variables. Section C2.10.2 computes waiting times: the geometric wait $1/p$, the tail-sum formula and the first-step equation. Section C2.10.3 solves processes with several states for the probability of each ending and the expected time, and gives the test that makes those equations trustworthy. Section C2.10.4 measures spread with the variance and shows where independence, unnecessary for expectations, is needed. Section C2.10.5 waits for patterns such as $HH$. Section C2.10.6 conditions on information, collects coupons and follows an average through a process.
 
@@ -25,7 +25,7 @@ Section C2.10.1 proves linearity and counts with indicator variables. Section C2
     "C2.10.1": {
       body: String.raw`An experiment has outcomes, and a __random variable__ $X$ assigns a number to each outcome. We allow finitely many or countably many outcomes, since a process that can run forever (flip until a head appears) has infinitely many.
 
-:::definition def-exp | Expected value | expectation; mean; average value
+:::definition def-exp | Expected value | ; expectation; mean; average value
 The __expected value__ of a random variable $X$ is
 $$E[X]=\sum_{\omega}X(\omega)\,P(\omega),$$
 the sum over all outcomes $\omega$, provided the series converges absolutely. Grouping the outcomes by the value of $X$ gives the equivalent form $E[X]=\sum_x x\,P(X=x)$.
@@ -33,7 +33,7 @@ the sum over all outcomes $\omega$, provided the series converges absolutely. Gr
 
 When the outcomes are equally likely, $E[X]$ is the plain average of $X$ over the outcomes. That is why "the average number of pairs over all subsets" and "the expected number of pairs in a random subset" are the same question.
 
-:::theorem thm-linear | Linearity of expectation | linearity; expectation of a sum; additivity of expectation
+:::theorem thm-linear | Linearity of expectation | = linearity of expectation; expectation of a sum; additivity of expectation
 Let $X$ and $Y$ be random variables on the same experiment with finite expected values, and let $a,b$ be constants. Then
 $$E[aX+bY]=a\,E[X]+b\,E[Y].$$
 In particular $E[X_1+\dots+X_n]=E[X_1]+\dots+E[X_n]$. No independence is needed.
@@ -45,11 +45,11 @@ The proof never multiplies two probabilities, which is why independence plays no
 
 {{item:c-dice}}
 
-:::definition def-ind | Indicator variable | indicator; zero-one variable; characteristic variable
+:::definition def-ind | Indicator variable | ; indicator; zero-one variable; characteristic variable
 The __indicator__ of an event $A$ is the random variable $\mathbf 1_A$ that equals $1$ on the outcomes in $A$ and $0$ on the others.
 :::
 
-:::theorem thm-ind | Counting with indicators | indicator method; expected number of events; sum of probabilities
+:::theorem thm-ind | Counting with indicators | the indicator method; expected number of events; sum of probabilities
 For every event $A$, $E[\mathbf 1_A]=P(A)$. Consequently, if $N$ is the number of the events $A_1,\dots,A_m$ that happen, then
 $$E[N]=P(A_1)+P(A_2)+\dots+P(A_m).$$
 :::
@@ -68,13 +68,13 @@ The method has three steps. First, write the count as a sum over the __places__ 
 
 The opening problem is the case $n=10$ of a general fact.
 
-:::theorem thm-fixed | Fixed points of a random permutation | expected number of fixed points; matches; hat-check problem
+:::theorem thm-fixed | Fixed points of a random permutation | ; expected number of fixed points; matches; hat-check problem
 For a uniformly random permutation $\sigma$ of $\{1,\dots,n\}$, the expected number of fixed points (values $i$ with $\sigma(i)=i$) is $1$.
 :::
 
 __Proof.__ For each $i$, the value $\sigma(i)$ is equally likely to be each of the $n$ numbers, because the $(n-1)!$ permutations with $\sigma(i)=j$ are equally many for every $j$. So $P(\sigma(i)=i)=\frac1n$, and by {{ref:thm-ind}} the expected number of fixed points is $n\cdot\frac1n=1$. $\square$
 
-:::theorem thm-occ | Occupied boxes | expected number of nonempty boxes; distinct values seen; empty boxes
+:::theorem thm-occ | Occupied boxes | ; expected number of nonempty boxes; distinct values seen; empty boxes
 Place $k$ balls independently, each in one of $n$ boxes chosen uniformly. The expected number of empty boxes is $n\bigl(1-\frac1n\bigr)^k$, and the expected number of occupied boxes is $n\Bigl(1-\bigl(1-\frac1n\bigr)^k\Bigr)$.
 :::
 
@@ -107,9 +107,9 @@ So to show that a coloring, an arrangement or a choice with few bad features exi
 {{item:p-lehigh22}}`
     },
     "C2.10.2": {
-      body: String.raw`A process runs until something happens: a six is rolled, a head appears, every face has been seen. The number of steps it takes is a random variable, its __waiting time__. The simplest case was met in C2.9.6. In independent trials that each succeed with probability $p$, the trial $T$ of the first success has $P(T=k)=(1-p)^{k-1}p$ for $k=1,2,\dots$
+      body: String.raw`A process runs until something happens: a six is rolled, a head appears, every face has been seen. The number of steps it takes is a random variable, its __waiting time__. The simplest case was met in Section C2.9.6. In independent trials that each succeed with probability $p$, the trial $T$ of the first success has $P(T=k)=(1-p)^{k-1}p$ for $k=1,2,\dots$
 
-:::theorem thm-geomexp | Expected waiting time | mean of the geometric distribution; expected number of trials; one over p
+:::theorem thm-geomexp | Expected waiting time | ; mean of the geometric distribution; expected number of trials; one over p
 In independent trials that each succeed with probability $p>0$, the number $T$ of trials up to and including the first success has $E[T]=\dfrac1p$. The number of failures before the first success has expected value $\dfrac{1-p}{p}$.
 :::
 
@@ -121,7 +121,7 @@ so $S=\dfrac1{(1-x)^2}$. With $x=1-p$, $E[T]=\sum_kk(1-p)^{k-1}p=p\cdot\dfrac1{p
 
 A second formula turns an expected value into a sum of probabilities, and it is often the shorter route.
 
-:::theorem thm-tail | Tail-sum formula | tail sum; expected value as a sum of probabilities; layer-cake formula
+:::theorem thm-tail | Tail-sum formula | the tail-sum formula; tail sum; expected value as a sum of probabilities; layer-cake formula
 If $X$ takes values in $\{0,1,2,\dots\}$, then
 $$E[X]=\sum_{k\ge1}P(X\ge k).$$
 :::
@@ -136,13 +136,13 @@ For the geometric wait, $P(T\ge k)=(1-p)^{k-1}$ (the first $k-1$ trials fail), a
 
 Now the third method, which generalizes furthest. It needs the expected value of $X$ when we know that an event $B$ has happened.
 
-:::definition def-condexp | Conditional expectation | expectation given an event; conditional mean
+:::definition def-condexp | Conditional expectation | ; expectation given an event; conditional mean
 For an event $B$ with $P(B)>0$, the __conditional expectation__ of $X$ given $B$ is
 $$E[X\mid B]=\sum_x x\,P(X=x\mid B),$$
 the expected value computed with the conditional probabilities. With equally likely outcomes it is the average of $X$ over the outcomes in $B$.
 :::
 
-:::theorem thm-totalexp | Law of total expectation | total expectation; conditioning on cases; averaging over a partition
+:::theorem thm-totalexp | Law of total expectation | the law of total expectation; total expectation; conditioning on cases; averaging over a partition
 Let $B_1,B_2,\dots$ be a partition of the sample space (finitely or countably many events) with every $P(B_i)>0$, and let $E[X]$ be finite. Then
 $$E[X]=\sum_iP(B_i)\,E[X\mid B_i].$$
 :::
@@ -168,7 +168,7 @@ Solving gives $E[T]=\frac1p$, in one line. There is one gap. The equation was so
 {{item:p-hmmt07}}`
     },
     "C2.10.3": {
-      body: String.raw`A frog hops between lily pads; a game is at deuce; a walker wanders on a grid. In each case the future depends on the past only through a __state__: the pad, the score difference, the square. These are the states of C2.6, now with probabilities on the transitions.
+      body: String.raw`A frog hops between lily pads; a game is at deuce; a walker wanders on a grid. In each case the future depends on the past only through a __state__: the pad, the score difference, the square. These are the states of Chapter C2.6, now with probabilities on the transitions.
 
 A __finite-state process__ has finitely many states. Some are __terminal__: the process stops there. From each other state $s$ it moves to state $t$ with a probability $P(s,t)$ that does not depend on how it reached $s$. Two questions are asked: which terminal state is reached, and how long it takes.
 
@@ -182,7 +182,7 @@ __Proof.__ Partition by the first step. If it goes to $t$, which happens with pr
 
 Writing equations is easy. Knowing that they describe the process is the other half, and two things can go wrong: the process might never stop, and the equations might have several solutions, of which only one is the answer. One test rules out both.
 
-:::lemma lem-finite | Termination test | finiteness check; geometric bound on the waiting time; the process ends with probability 1
+:::lemma lem-finite | Termination test | ; finiteness check; geometric bound on the waiting time; the process ends with probability 1
 Suppose there are a whole number $L\ge1$ and a probability $c>0$ such that from every nonterminal state the process stops within $L$ steps with probability at least $c$. Then for the number $T$ of steps,
 $$P(T>jL)\le(1-c)^j\quad\text{for }j=0,1,2,\dots,$$
 so the process stops with probability $1$ and $E[T]\le\dfrac Lc$. Moreover, each system of equations in {{ref:thm-absorb}} has exactly one solution.
@@ -192,11 +192,11 @@ __Proof.__ Cut time into blocks of $L$ steps. Whatever state the process is in a
 $$\begin{aligned}E[T]&=\sum_{k\ge1}P(T\ge k)\\&\le\sum_{j\ge0}L\,P(T>jL)\\&\le L\sum_{j\ge0}(1-c)^j\\&=\frac Lc.\end{aligned}$$
 For uniqueness, let two solutions of the same system differ by $d_s$. Subtracting the equations, $d_s=\sum_tP(s,t)\,d_t$ with $d_t=0$ at terminal states. Applying this $L$ times expresses $d_s$ as an average of the values of $d$ at the states reached after $L$ steps, in which the terminal states, of total weight at least $c$, contribute $0$. So $|d_s|\le(1-c)M$, where $M$ is the largest $|d_t|$. Taking $s$ with $|d_s|=M$ gives $M\le(1-c)M$, so $M=0$. $\square$
 
-The recipe is therefore: choose the states, write the equations of {{ref:thm-absorb}}, check the hypothesis of {{ref:lem-finite}} (usually by naming a short run of steps that ends the process from anywhere), and solve. Symmetry merges states, as in C2.6.
+The recipe is therefore: choose the states, write the equations of {{ref:thm-absorb}}, check the hypothesis of {{ref:lem-finite}} (usually by naming a short run of steps that ends the process from anywhere), and solve. Symmetry merges states, as in Chapter C2.6.
 
 The most important example has a name.
 
-:::theorem thm-ruin | Fair gambler's ruin | gambler's ruin; fair walk between two barriers; expected duration of a walk
+:::theorem thm-ruin | Fair gambler's ruin | ; gambler's ruin; fair walk between two barriers; expected duration of a walk
 A walk on $0,1,\dots,N$ moves from each $k$ with $0<k<N$ to $k+1$ or $k-1$ with probability $\frac12$ each, and stops at $0$ or $N$. Starting from $k$, it reaches $N$ before $0$ with probability $\dfrac kN$, and the expected number of steps is $k(N-k)$.
 :::
 
@@ -233,15 +233,15 @@ When the walk is not fair, or its probabilities change from state to state, ther
 {{item:p-aime19b}}`
     },
     "C2.10.4": {
-      body: String.raw`__Optional.__ This section is an extension. Nothing later in this book depends on it; C3.10 builds on it.
+      body: String.raw`__Optional.__ This section is an extension. Nothing later in this book depends on it; Chapter C3.10 builds on it.
 
 Two games can have the same average and feel completely different: winning one dollar every time, or a hundred dollars once in a hundred times. The expected value does not see the difference; the variance does.
 
-:::definition def-var | Variance and standard deviation | variance; spread; standard deviation; second moment
+:::definition def-var | Variance and standard deviation | ; variance; spread; standard deviation; second moment
 Let $X$ have mean $\mu=E[X]$. The __variance__ of $X$ is $\operatorname{Var}(X)=E\bigl[(X-\mu)^2\bigr]$, the expected squared distance from the mean, and the __standard deviation__ is $\sqrt{\operatorname{Var}(X)}$.
 :::
 
-:::theorem thm-varform | Computing a variance | variance formula; second moment minus square of the mean; shift and scale
+:::theorem thm-varform | Computing a variance | the variance formula; second moment minus square of the mean; shift and scale
 If $E[X^2]$ is finite, then $\operatorname{Var}(X)=E[X^2]-E[X]^2$. For constants $a$ and $b$, $\operatorname{Var}(aX+b)=a^2\operatorname{Var}(X)$.
 :::
 
@@ -253,17 +253,17 @@ A variance is an expected square, so it is never negative: $E[X^2]\ge E[X]^2$, w
 
 For sums, the variance needs one more ingredient: how the pieces move together.
 
-:::definition def-cov | Covariance | covariance; uncorrelated variables
+:::definition def-cov | Covariance | ; covariance; uncorrelated variables
 The __covariance__ of $X$ and $Y$ is $\operatorname{Cov}(X,Y)=E\bigl[(X-E[X])(Y-E[Y])\bigr]=E[XY]-E[X]\,E[Y]$, the second form by expanding as in {{ref:thm-varform}}. The variables are __uncorrelated__ when $\operatorname{Cov}(X,Y)=0$.
 :::
 
-:::theorem thm-indprod | Independent variables multiply | expectation of a product; independence and covariance
+:::theorem thm-indprod | Independent variables multiply | ; expectation of a product; independence and covariance
 If $X$ and $Y$ are independent, meaning $P(X=x,\,Y=y)=P(X=x)\,P(Y=y)$ for all values $x,y$, and have finite expected values, then $E[XY]=E[X]\,E[Y]$, so $\operatorname{Cov}(X,Y)=0$.
 :::
 
 __Proof.__ $E[XY]=\sum_{x,y}xy\,P(X=x)\,P(Y=y)=\Bigl(\sum_xx\,P(X=x)\Bigr)\Bigl(\sum_yy\,P(Y=y)\Bigr)$; for countably many values the double series converges absolutely and the factorization is allowed. $\square$
 
-:::theorem thm-varsum | Variance of a sum | covariance expansion; variances add for independent variables
+:::theorem thm-varsum | Variance of a sum | ; covariance expansion; variances add for independent variables
 For random variables $X_1,\dots,X_n$ with finite $E[X_i^2]$,
 $$\begin{aligned}\operatorname{Var}\Bigl(\sum_iX_i\Bigr)&=\sum_i\operatorname{Var}(X_i)\\&\quad+2\sum_{i<j}\operatorname{Cov}(X_i,X_j).\end{aligned}$$
 If the $X_i$ are independent in pairs, the variance of the sum is the sum of the variances.
@@ -273,7 +273,7 @@ __Proof.__ Let $\mu_i=E[X_i]$. The sum minus its mean is $\sum_i(X_i-\mu_i)$; it
 
 Here is the contrast the section is about. Expectations add always; variances add when the covariances vanish, which independence guarantees. The converse fails: uncorrelated variables can be dependent, as {{ref:p-sumdiff}} shows. And dependence can push the variance either way: positively related pieces spread the sum out, negatively related pieces ({{ref:p-boxvar}}) pull it in.
 
-:::corollary cor-stdvar | Variances of standard counts | variance of an indicator; binomial variance; variance of the fixed points; geometric variance
+:::corollary cor-stdvar | Variances of standard counts | ; variance of an indicator; binomial variance; variance of the fixed points; geometric variance
 (a) An indicator of an event with probability $p$ has variance $p(1-p)$.
 
 (b) The number of successes in $n$ independent trials with success probability $p$ has variance $np(1-p)$.
@@ -312,7 +312,7 @@ The number of fixed points has mean $1$ and variance $1$ for every $n\ge2$: the 
 
 Wait for two heads in a row. After a tail, or at the start, nothing useful has happened. After a head, the next toss can finish. So two states are needed: $\varnothing$ (no progress) and $H$ (the last toss was a head). The general rule for choosing states is this.
 
-:::theorem thm-pattern | Waiting for a pattern | pattern waiting time; longest suffix that is a prefix; overlap states
+:::theorem thm-pattern | Waiting for a pattern | ; pattern waiting time; longest suffix that is a prefix; overlap states
 Letters are drawn independently with fixed probabilities from an alphabet, until a given word $w$ of length $L$ appears as a block of consecutive letters; every letter of $w$ has positive probability. Take as the state the longest final block of the letters drawn so far that is a beginning of $w$ (possibly empty). Then:
 
 (a) the new state after a letter depends only on the old state and that letter, so {{ref:thm-absorb}} applies with $w$ itself as the terminal state;
@@ -320,7 +320,7 @@ Letters are drawn independently with fixed probabilities from an alphabet, until
 (b) the waiting time $T$ has $P(T>jL)\le(1-\pi)^j$, where $\pi>0$ is the probability that $L$ given letters spell $w$; in particular $E[T]$ is finite and the equations have one solution.
 :::
 
-__Proof.__ (a) This is the sufficiency check of C2.6. Let $u$ be the state and $x$ the next letter. Any final block of the new string that begins $w$, with its last letter $x$ removed, is a final block of the old string that begins $w$; so it has length at most $|u|$ and is a final block of $u$. Hence the new state is the longest final block of $ux$ that begins $w$, which depends only on $u$ and $x$. (b) The letters in the $j$ disjoint blocks of positions $1$ to $L$, $L+1$ to $2L$, and so on are independent, and $w$ has not appeared by time $jL$ only if none of these blocks spells $w$. This gives the bound, and {{ref:lem-finite}} with $c=\pi$ gives the rest. $\square$
+__Proof.__ (a) This is the sufficiency check (C2.6). Let $u$ be the state and $x$ the next letter. Any final block of the new string that begins $w$, with its last letter $x$ removed, is a final block of the old string that begins $w$; so it has length at most $|u|$ and is a final block of $u$. Hence the new state is the longest final block of $ux$ that begins $w$, which depends only on $u$ and $x$. (b) The letters in the $j$ disjoint blocks of positions $1$ to $L$, $L+1$ to $2L$, and so on are independent, and $w$ has not appeared by time $jL$ only if none of these blocks spells $w$. This gives the bound, and {{ref:lem-finite}} with $c=\pi$ gives the rest. $\square$
 
 {{item:ex-hh}}
 
@@ -347,7 +347,7 @@ Two patterns can also race. The same states answer which comes first, now as an 
 {{item:p-pumac17}}`
     },
     "C2.10.6": {
-      body: String.raw`The law of total expectation ({{ref:thm-totalexp}}) was used in C2.10.2 and C2.10.3 with the first step as the partition. This section uses it three more ways: to average given information, to add waiting times stage by stage, and to follow an average through a process.
+      body: String.raw`The law of total expectation ({{ref:thm-totalexp}}) was used in Sections C2.10.2 and C2.10.3 with the first step as the partition. This section uses it three more ways: to average given information, to add waiting times stage by stage, and to follow an average through a process.
 
 __Averaging given information.__ In a uniform model, conditioning on an event $B$ leaves the outcomes in $B$ equally likely (C2.9.3), so $E[X\mid B]$ is the plain average of $X$ over $B$.
 
@@ -357,7 +357,7 @@ __Averaging given information.__ In a uniform model, conditioning on an event $B
 
 __Waiting in stages.__ When a process passes through stages in order, its waiting time is the sum of the waits in each stage, and linearity adds their expected values.
 
-:::theorem thm-coupon | Coupon collector | collecting every type; harmonic numbers; expected time to see every face
+:::theorem thm-coupon | Coupon collector | ; collecting every type; harmonic numbers; expected time to see every face
 Each draw shows one of $n$ types, uniformly and independently. The expected number of draws until every type has appeared is
 $$n\Bigl(1+\frac12+\frac13+\dots+\frac1n\Bigr).$$
 :::
@@ -372,7 +372,7 @@ The last few types take most of the time: of the $14.7$ rolls needed on average 
 
 __Random sums.__ When the number of terms in a sum is itself random, condition on it.
 
-:::theorem thm-randsum | Expected value of a random sum | random number of terms; Wald's identity for independent counts
+:::theorem thm-randsum | Expected value of a random sum | ; random number of terms; Wald's identity for independent counts
 Let $N$ be a random variable with values in $\{0,1,2,\dots\}$ and finite mean, and let $X_1,X_2,\dots$ each have mean $\mu$ and be independent of $N$. Then $E[X_1+\dots+X_N]=\mu\,E[N]$.
 :::
 
@@ -761,7 +761,7 @@ __Finiteness.__ By part (b) of {{ref:thm-pattern}} both waits have finite expect
       title: "Until MM",
       solution: String.raw`__Merge letters.__ Only whether a letter is $M$ matters, and $P(M)=\frac12$, so $H$ and $T$ can be merged into one letter "not $M$" of probability $\frac12$. The process is then the wait for $HH$ with a fair coin.
 
-__Answer.__ By {{ref:ex-hh}} the expected length is $6$. Merging letters is the merging of states of C2.6: the transitions from each state are the same for $H$ and $T$.`
+__Answer.__ By {{ref:ex-hh}} the expected length is $6$. Merging letters is the merging of states of Chapter C2.6: the transitions from each state are the same for $H$ and $T$.`
     },
     "ex-hmmt04": {
       kind: "example", slug: "2004-hmmt-february-combinatorics-4",

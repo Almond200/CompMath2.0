@@ -22,7 +22,7 @@ AM–GM cannot answer this: nothing here is a product, and nothing is a fixed su
     "A2.12.1": {
       body: String.raw`{{item:c-lag}}
 
-:::theorem thm-cs | The Cauchy–Schwarz inequality | Cauchy–Schwarz inequality
+:::theorem thm-cs | The Cauchy–Schwarz inequality | the Cauchy–Schwarz inequality
 For real numbers $a_1,\dots,a_n$ and $b_1,\dots,b_n$,
 $$\left(\sum_{i=1}^na_ib_i\right)^2\le\left(\sum_{i=1}^na_i^2\right)\left(\sum_{i=1}^nb_i^2\right),$$
 with equality exactly when one list is a multiple of the other: every $a_i=0$, or there is a number $t$ with $b_i=ta_i$ for every $i$.
@@ -79,7 +79,7 @@ with equality exactly when all $a_i$ are equal. This is $AM\le QM$ from the chai
 
 {{item:c-engel}}
 
-:::theorem thm-engel | Cauchy–Schwarz in Engel form | Engel form
+:::theorem thm-engel | Cauchy–Schwarz in Engel form | the Engel form
 For real $x_1,\dots,x_n$ and positive $y_1,\dots,y_n$,
 $$\frac{x_1^2}{y_1}+\dots+\frac{x_n^2}{y_n}\ge\frac{(x_1+\dots+x_n)^2}{y_1+\dots+y_n},$$
 with equality exactly when $\dfrac{x_1}{y_1}=\dots=\dfrac{x_n}{y_n}$.
@@ -114,7 +114,7 @@ To use it, write each term as a square over a positive denominator, so that the 
 
 AM–GM applied to $x$, $x$, $y$ gives $x^2y\le\left(\frac{2x+y}3\right)^3$, which is useless here, since $2x+y$ is not fixed. Applied to $\frac x2$, $\frac x2$, $y$, whose sum is $x+y$, it gives exactly what we need. Splitting $x$ into two equal parts gave $x$ twice the weight of $y$.
 
-:::theorem thm-wamgm | Weighted AM–GM | weighted AM–GM
+:::theorem thm-wamgm | Weighted AM–GM | = weighted AM–GM
 Let $a_1,\dots,a_n\ge0$, and let $w_1,\dots,w_n$ be positive rational numbers with $w_1+\dots+w_n=1$. Then
 $$w_1a_1+\dots+w_na_n\ge a_1^{w_1}a_2^{w_2}\cdots a_n^{w_n},$$
 with equality exactly when $a_1=a_2=\dots=a_n$.
@@ -122,11 +122,11 @@ with equality exactly when $a_1=a_2=\dots=a_n$.
 
 __Proof.__ Write the weights over a common denominator, $w_i=\frac{p_i}N$ with positive integers $p_i$ adding up to $N$. Apply AM–GM for $N$ numbers (A2.11.1) to the $N$ numbers in which $a_i$ is repeated $p_i$ times: their mean is $\frac{p_1a_1+\dots+p_na_n}N=\sum w_ia_i$, and their geometric mean is $\sqrt[N]{a_1^{p_1}\cdots a_n^{p_n}}=\prod a_i^{w_i}$. Equality holds exactly when the $N$ numbers are equal. $\square$
 
-The inequality also holds for irrational weights, by approximating them with rational ones; that needs limits, and we do not use it. In practice the theorem is used as in {{ref:c-w}}: __split each term into equal parts, choosing the numbers of parts so that the product of all the parts is constant__. The numbers of parts are the weights. A2.11.3 already did this in 2022 SMT Algebra 5, by splitting $12y^2$ in two.
+The inequality also holds for irrational weights, by approximating them with rational ones; that needs limits, and we do not use it. In practice the theorem is used as in {{ref:c-w}}: __split each term into equal parts, choosing the numbers of parts so that the product of all the parts is constant__. The numbers of parts are the weights. Section A2.11.3 already did this in 2022 SMT Algebra 5, by splitting $12y^2$ in two.
 
 {{item:ex-x2y}}
 
-__A bound that is true but not sharp.__ Since $xy\le\frac{s^2}4$ and $x\le s$, also $x^2y\le\frac{s^3}4$. That is a true bound, and larger than $\frac{4s^3}{27}$. It is never attained, because its two steps are equalities at different points, $x=y$ and $x=s$: the same failure as in A2.11.4. The weighted form puts all the work into one inequality with one equality case.
+__A bound that is true but not sharp.__ Since $xy\le\frac{s^2}4$ and $x\le s$, also $x^2y\le\frac{s^3}4$. That is a true bound, and larger than $\frac{4s^3}{27}$. It is never attained, because its two steps are equalities at different points, $x=y$ and $x=s$: the same failure as in Section A2.11.4. The weighted form puts all the work into one inequality with one equality case.
 
 {{item:ex-lehigh26}}
 
@@ -136,13 +136,13 @@ For positive $a_1,\dots,a_n$ and a positive integer $p$, the __power mean__ of o
 $$M_p=\left(\frac{a_1^p+\dots+a_n^p}n\right)^{1/p}.$$
 So $M_1$ is the arithmetic mean and $M_2$ the quadratic mean.
 
-:::theorem thm-pm | Doubling the order of a power mean | power mean inequality
+:::theorem thm-pm | Doubling the order of a power mean | the power mean inequality
 For positive $a_1,\dots,a_n$ and a positive integer $p$, $M_p\le M_{2p}$, with equality exactly when all the numbers are equal.
 :::
 
 __Proof.__ By the quadratic-mean case of {{ref:thm-cs}} applied to $a_1^p,\dots,a_n^p$: $\left(\sum a_i^p\right)^2\le n\sum a_i^{2p}$. Divide by $n^2$ and take the $2p$th root. $\square$
 
-So $M_1\le M_2\le M_4\le M_8\le\cdots$. In fact $M_p\le M_q$ whenever $0<p<q$, and $M_p$ tends to the geometric mean as $p$ tends to $0$; these facts need more than this chapter proves, and A3.4 returns to them.
+So $M_1\le M_2\le M_4\le M_8\le\cdots$. In fact $M_p\le M_q$ whenever $0<p<q$, and $M_p$ tends to the geometric mean as $p$ tends to $0$; these facts need more than this chapter proves, and Chapter A3.4 returns to them.
 
 ### Practice
 
@@ -155,7 +155,7 @@ So $M_1\le M_2\le M_4\le M_8\le\cdots$. In fact $M_p\le M_q$ whenever $0<p<q$, a
     "A2.12.4": {
       body: String.raw`{{item:c-rearr}}
 
-:::theorem thm-rearr | The rearrangement inequality | rearrangement inequality
+:::theorem thm-rearr | The rearrangement inequality | the rearrangement inequality
 Let $a_1\le a_2\le\dots\le a_n$ and $b_1\le b_2\le\dots\le b_n$, and let $c_1,\dots,c_n$ be the numbers $b_1,\dots,b_n$ in any order. Then
 $$\begin{aligned}a_1b_n+a_2b_{n-1}+\dots+a_nb_1&\le a_1c_1+\dots+a_nc_n\\&\le a_1b_1+\dots+a_nb_n.\end{aligned}$$
 The sum of products is largest when the two lists are ordered the same way, and smallest when they are ordered oppositely.
@@ -237,9 +237,9 @@ The Cauchy–Schwarz inequality $\left(\sum a_ib_i\right)^2\le\left(\sum a_i^2\r
 
 ### Where this goes next
 
-What does the gap in an inequality tell you about roots? For real $u,v$, Cauchy–Schwarz gives $(u+v)^2\le 2(u^2+v^2)$. The gap is $(u-v)^2=(u+v)^2-4uv$. If $u,v$ are the roots of a monic quadratic, that last expression is its discriminant. A2.13 asks how much more you can learn about roots from the coefficients alone.
+What does the gap in an inequality tell you about roots? For real $u,v$, Cauchy–Schwarz gives $(u+v)^2\le 2(u^2+v^2)$. The gap is $(u-v)^2=(u+v)^2-4uv$. If $u,v$ are the roots of a monic quadratic, that last expression is its discriminant. Chapter A2.13 asks how much more you can learn about roots from the coefficients alone.
 
-A2.14.5 uses AM–GM and the discriminant method to find the ranges of rational functions. A2.16 returns to the form $a\cos x+b\sin x\le\sqrt{a^2+b^2}$, which is Cauchy–Schwarz for the lists $(a,b)$ and $(\cos x,\sin x)$. A3.4 treats weighted bounds and tangent lines, Chebyshev and rearrangement in proofs, and the general power mean inequality.
+Section A2.14.5 uses AM–GM and the discriminant method to find the ranges of rational functions. Chapter A2.16 returns to the form $a\cos x+b\sin x\le\sqrt{a^2+b^2}$, which is Cauchy–Schwarz for the lists $(a,b)$ and $(\cos x,\sin x)$. Chapter A3.4 treats weighted bounds and tangent lines, Chebyshev and rearrangement in proofs, and the general power mean inequality.
 
 ### Reference cards
 
@@ -366,7 +366,7 @@ At $w=\frac{25}2$, $S=\frac{25}2$ and equality needs $x=y+2=z+2=\frac{S+4}3=\fra
 $$\frac a{b+c}+\frac b{c+a}+\frac c{a+b}\ge\frac{(a+b+c)^2}{2(ab+bc+ca)}\ge\frac32,$$
 the last step being $(a+b+c)^2\ge3(ab+bc+ca)$ (A2.11.4). Both steps are equalities when $a=b=c$.
 
-A2.11 needed a substitution and three AM–GMs. Here the work is in the choice of numerators.`
+Chapter A2.11 needed a substitution and three AM–GMs. Here the work is in the choice of numerators.`
     },
     "ex-cyc": {
       kind: "example",

@@ -147,19 +147,19 @@ A graph of a function never has two points above each other, because each input 
 
 ### Straight lines
 
-The graph of $f(x)=mx+b$ is a line. We know it from G1.8: $b$ is the height where the line crosses the $y$-axis, and $m$ is the slope. If $x$ grows by $1$, the output grows by $m$. If $x$ grows by $5$, the output grows by $5m$. A function of this form is called __linear__.
+The graph of $f(x)=mx+b$ is a line. We know it from Chapter G1.8: $b$ is the height where the line crosses the $y$-axis, and $m$ is the slope. If $x$ grows by $1$, the output grows by $m$. If $x$ grows by $5$, the output grows by $5m$. A function of this form is called __linear__.
 
 Two points determine a line. So two values determine a linear function. If $f(2)=7$ and $f(6)=15$, four steps bring $8$, so $m=2$ and $f(x)=2x+3$.
 
 ### Parabolas
 
-The graph of a quadratic function $f(x)=ax^2+bx+c$ is called a __parabola__. Complete the square as in A1.5.2 and write
+The graph of a quadratic function $f(x)=ax^2+bx+c$ is called a __parabola__. Complete the square as in Section A1.5.2 and write
 $$f(x)=a(x-h)^2+k,\qquad h=-\frac b{2a}.$$
 {{ref:fig:open}} shows what $a$ does. The larger $|a|$ is, the narrower is the parabola.
 
 {{fig:open}}
 
-:::theorem thm-par | Shape of a parabola | theorem on parabolas
+:::theorem thm-par | Shape of a parabola
 Let $f(x)=a(x-h)^2+k$ with $a\ne0$.
 
 - If $a>0$, the graph opens upwards and $(h,k)$ is its lowest point. If $a<0$, it opens downwards and $(h,k)$ is its highest point.
@@ -272,7 +272,7 @@ Follow some points. The outputs $0$, $1$, $4$ of $f$ belong to the inputs $0$, $
 
 The minus sign in $(x-3)^2$ surprises many people. It says "to the right" because $g$ has to __wait__: the input must be larger by $3$ before the rule sees the same number.
 
-:::theorem thm-tr | Moving a graph | theorem on moving a graph
+:::theorem thm-tr | Moving a graph
 Start with the graph of $y=f(x)$. The point $(u,v)$ on it goes to the place shown.
 
 - $y=f(x)+k$: up by $k$, to $(u,v+k)$.
@@ -366,7 +366,7 @@ Another way is to ask backwards: for which $y$ does $y=f(x)$ have an allowed sol
 
 A common point $(x,y)$ of the graphs of $f$ and $g$ has $y=f(x)$ and $y=g(x)$.
 
-:::theorem thm-cut | Common points | theorem on common points
+:::theorem thm-cut | Common points
 The $x$-coordinates of the common points of the graphs of $f$ and $g$ are exactly the solutions of $f(x)=g(x)$ that belong to both domains.
 :::
 
@@ -516,7 +516,7 @@ In general, for a function $f$ and two inputs $p\ne q$,
 $$\frac{f(q)-f(p)}{q-p}$$
 is called the __average rate of change__ of $f$ from $p$ to $q$. It is the slope of the line through two points of the graph.
 
-:::theorem thm-rate | Rates of linear and quadratic functions | theorem on rates
+:::theorem thm-rate | Rates of linear and quadratic functions
 Let $p\ne q$.
 
 - For $f(x)=mx+b$ the average rate of change from $p$ to $q$ is always $m$.
@@ -1675,7 +1675,7 @@ The two quadratics themselves are never needed.`
 $$q(x)=(x-3)^3-9(x-3)+27.$$
 Let $t=x-3$. In $q(3+t)+q(3-t)$ the odd powers of $t$ cancel, and $54$ remains. The sum of the $7$ pairs is $7\cdot54=378$.
 
-In the language of A1.6.3: the graph is an odd function, moved $3$ to the right and $27$ up.`
+In the language of Section A1.6.3: the graph is an odd function, moved $3$ to the right and $27$ up.`
     },
     "ch-25r": {
       kind: "practice", slug: "2025-bmt-algebra-4", answer: "-27/2", prompt: "Enter a fraction.",

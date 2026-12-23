@@ -14,7 +14,7 @@ For how long during each turn is the car more than $32$ m above the ground?
 
 The car passes $32$ m going up at $t=\frac83$ and, by the symmetry of the turn, going down at $t=8-\frac83=\frac{16}3$. Between those times it is higher, so it spends $\frac{16}3-\frac83=\frac83$ minutes, a third of each turn, above $32$ m. The question was really about the graph of $h$: where it lies above the line $h=32$.
 
-A2.16 and A2.17 asked for values, identities and extremes over all angles. This chapter looks at the trigonometric functions as functions. A2.18.1 reads the graphs of sine, cosine and tangent off the unit circle and proves $\sin x<x<\tan x$. A2.18.2 stretches and shifts them into $A\sin(\omega x+\varphi)+C$. A2.18.3 counts the solutions of an equation by comparing two graphs. A2.18.4 finds extremes when the angle, or the value of $\sin x$ or $\cos x$, is restricted. A2.18.5 models periodic motion, and A2.18.6 draws cotangent, secant and cosecant. Naming every solution of an equation exactly, with the inverse functions, is A2.19's.
+Chapters A2.16 and A2.17 asked for values, identities and extremes over all angles. This chapter looks at the trigonometric functions as functions. Section A2.18.1 reads the graphs of sine, cosine and tangent off the unit circle and proves $\sin x<x<\tan x$. Section A2.18.2 stretches and shifts them into $A\sin(\omega x+\varphi)+C$. Section A2.18.3 counts the solutions of an equation by comparing two graphs. Section A2.18.4 finds extremes when the angle, or the value of $\sin x$ or $\cos x$, is restricted. Section A2.18.5 models periodic motion, and Section A2.18.6 draws cotangent, secant and cosecant. Naming every solution of an equation exactly, with the inverse functions, comes in Chapter A2.19.
 
 ### What you need
 
@@ -29,14 +29,14 @@ A2.16 and A2.17 asked for values, identities and extremes over all angles. This 
 
 {{fig:sincos}}
 
-:::theorem thm-graph | The graphs of sine, cosine and tangent | graphs of the trigonometric functions
+:::theorem thm-graph | The graphs of sine, cosine and tangent | ; graphs of the trigonometric functions
 Let $k$ be any integer.
 - __Sine__ is defined for all $x$, with values in $[-1,1]$, period $2\pi$, and $\sin(-x)=-\sin x$. Its zeros are the numbers $k\pi$; it equals $1$ exactly at $\frac\pi2+2k\pi$ and $-1$ exactly at $-\frac\pi2+2k\pi$. It increases on $\left[-\frac\pi2+2k\pi,\frac\pi2+2k\pi\right]$ and decreases on $\left[\frac\pi2+2k\pi,\frac{3\pi}2+2k\pi\right]$.
 - __Cosine__ satisfies $\cos x=\sin\left(x+\frac\pi2\right)$, so its graph is the sine graph moved left by $\frac\pi2$. It is even, its zeros are $\frac\pi2+k\pi$, it equals $1$ exactly at $2k\pi$ and $-1$ exactly at $\pi+2k\pi$, and it decreases on $[2k\pi,\pi+2k\pi]$.
 - __Tangent__ is defined except at $\frac\pi2+k\pi$, takes every real value, has period $\pi$, is odd, has zeros $k\pi$, and increases on each interval $\left(-\frac\pi2+k\pi,\frac\pi2+k\pi\right)$.
 :::
 
-__Proof.__ The period, the parity and the shift come from the reduction formulas (A2.16.3). The height of $P$ is $0$ exactly at $(\pm1,0)$, $1$ exactly at $(0,1)$ and $-1$ exactly at $(0,-1)$. For $-\frac\pi2\le a<b\le\frac\pi2$, A2.17.5 gives
+__Proof.__ The period, the parity and the shift come from the reduction formulas (A2.16.3). The height of $P$ is $0$ exactly at $(\pm1,0)$, $1$ exactly at $(0,1)$ and $-1$ exactly at $(0,-1)$. For $-\frac\pi2\le a<b\le\frac\pi2$, Section A2.17.5 gives
 $$\sin b-\sin a=2\cos\frac{a+b}2\sin\frac{b-a}2>0,$$
 since $\frac{a+b}2$ lies strictly between $-\frac\pi2$ and $\frac\pi2$ and $0<\frac{b-a}2\le\frac\pi2$. So sine increases on $\left[-\frac\pi2,\frac\pi2\right]$; it decreases on $\left[\frac\pi2,\frac{3\pi}2\right]$ because $\sin(\pi-x)=\sin x$ reflects that interval onto the first. The cosine statements follow from the shift. For $-\frac\pi2<a<b<\frac\pi2$, both cosines are positive and
 $$\tan b-\tan a=\frac{\sin(b-a)}{\cos a\cos b}>0.$$
@@ -48,7 +48,7 @@ Near an excluded point $\frac\pi2+k\pi$ the cosine is close to $0$ and the sine 
 
 One comparison is used throughout the chapter: near $0$, $\sin x$ is close to $x$, and never larger.
 
-:::theorem thm-sinx | Sine, angle and tangent | sin x < x < tan x
+:::theorem thm-sinx | Sine, angle and tangent | ; sin x < x < tan x
 For $0<x<\frac\pi2$,
 $$\sin x<x<\tan x.$$
 Hence $|\sin x|\le|x|$ for every real $x$, with equality only at $x=0$.
@@ -75,7 +75,7 @@ __Proof.__ Let $O$ be the center of the unit circle, $A=(1,0)$, $P$ the point at
     "A2.18.2": {
       body: String.raw`The height of the Ferris wheel car was a cosine stretched and shifted. Every such function can be read off the sine graph.
 
-:::theorem thm-sinus | Amplitude, period and phase | sinusoid, amplitude, period
+:::theorem thm-sinus | Amplitude, period and phase | ; sinusoid, amplitude, period
 Let $A\ne0$ and $\omega>0$, and let $f(x)=A\sin(\omega x+\varphi)+C$. Then
 - the values of $f$ fill the interval $[C-|A|,C+|A|]$;
 - the least positive period of $f$ is $\dfrac{2\pi}\omega$;
@@ -92,7 +92,7 @@ __Proof.__ Put $u=\omega x+\varphi$. As $x$ runs over all reals so does $u$, and
 
 Sums and products of periodic functions are periodic when the periods fit together.
 
-:::theorem thm-commonp | A common period | common period
+:::theorem thm-commonp | A common period | ; common period
 If $f$ has period $p$, $g$ has period $q$, and $L$ is a common multiple of $p$ and $q$ (that is, $L=mp=nq$ for positive integers $m$ and $n$), then $f+g$, $f-g$ and $fg$ have period $L$.
 :::
 
@@ -128,7 +128,7 @@ The count rests on two facts about graphs, which we use without proof (both are 
 - __No breaks.__ Each function in this chapter, built from polynomials, roots, exponentials, logarithms, sine, cosine and tangent by arithmetic and composition, has a graph without breaks on every interval inside its domain. So if $h$ is such a function on $[a,b]$ and $h(a)$, $h(b)$ have opposite signs, then $h(x)=0$ somewhere between $a$ and $b$.
 - __Arches bend one way.__ Between consecutive zeros the sine graph is an arch. Above the axis it bends downward, below the axis upward. A line, or a graph that bends the opposite way to the arch (such as an upward parabola against an arch above the axis), meets one arch in at most two points.
 
-:::lemma lem-mono | One rises, one falls | monotone pieces
+:::lemma lem-mono | One rises, one falls | ; monotone pieces
 If $f$ increases and $g$ decreases on an interval (or one of them is constant), then $f(x)=g(x)$ has at most one solution there.
 :::
 
@@ -162,7 +162,7 @@ On the line $y=\frac x{10}$: solutions have $|x|\le10$; for $0<x\le10$ the sine 
 {{item:p-negline}}`
     },
     "A2.18.4": {
-      body: String.raw`A2.17.6 found the extremes of $a\sin x+b\cos x$ over all $x$. Two things change that answer: a restriction on the angle, and an expression with more than one frequency. In both, the method is to write the expression in one quantity $t$ (such as $\sin x$, $\cos x$, $\tan x$ or $\sin x+\cos x$) and find exactly which values $t$ can take.
+      body: String.raw`Section A2.17.6 found the extremes of $a\sin x+b\cos x$ over all $x$. Two things change that answer: a restriction on the angle, and an expression with more than one frequency. In both, the method is to write the expression in one quantity $t$ (such as $\sin x$, $\cos x$, $\tan x$ or $\sin x+\cos x$) and find exactly which values $t$ can take.
 
 - If $x$ runs over all reals, $\sin x$ and $\cos x$ fill $[-1,1]$, $\tan x$ fills all reals and $\sin x+\cos x=\sqrt2\sin\left(x+\frac\pi4\right)$ fills $\left[-\sqrt2,\sqrt2\right]$.
 - If $x$ is restricted, the graph gives the values: for $0\le x\le\frac\pi3$, $\tan x$ fills $\left[0,\sqrt3\right]$ because tangent increases there; for $0<x<\pi$, $\sin x$ fills $(0,1]$.
@@ -213,7 +213,7 @@ To read a formula such as $y=3\sin\left(2x-\frac\pi3\right)+1$, factor the frequ
 $$\cot x=\frac{\cos x}{\sin x},\qquad\sec x=\frac1{\cos x},\qquad\csc x=\frac1{\sin x}.$$
 Each graph is drawn from the graph it comes from. Mark first where the denominator is $0$: those are the asymptotes. Then the sign is the sign of the original function, and where the original is small the reciprocal is large.
 
-:::theorem thm-recip | Cotangent, secant and cosecant | reciprocal trigonometric functions
+:::theorem thm-recip | Cotangent, secant and cosecant | ; reciprocal trigonometric functions
 Let $k$ be any integer.
 - __Cotangent__ is defined except at $k\pi$, takes every real value, has period $\pi$, is odd, and decreases on each interval $(k\pi,(k+1)\pi)$; in fact $\cot x=-\tan\left(x-\frac\pi2\right)$.
 - __Secant__ is defined except at $\frac\pi2+k\pi$, is even, has period $2\pi$, and $|\sec x|\ge1$, with $\sec x=1$ exactly at $2k\pi$ and $-1$ exactly at $\pi+2k\pi$.
@@ -228,7 +228,7 @@ __Proof.__ $-\tan\left(x-\frac\pi2\right)=-\dfrac{\sin\left(x-\frac\pi2\right)}{
 
 One more comparison counts the solutions of $\tan x=x+c$. On a branch of the tangent, the tangent rises faster than any line of slope $1$.
 
-:::theorem thm-tanline | Tangent against a line | tan x - x increasing
+:::theorem thm-tanline | Tangent against a line | ; tan x - x increasing
 If $a<b$ lie in the same interval $\left(-\frac\pi2+k\pi,\frac\pi2+k\pi\right)$, then $\tan b-\tan a>b-a$. So $\tan x-x$ increases on each branch, and for every real $c$ the equation $\tan x=x+c$ has exactly one solution on each branch.
 :::
 
@@ -275,7 +275,7 @@ The unit circle drew all six graphs: sine and cosine from the coordinates of a t
 
 ### Where this goes next
 
-Counting the solutions of $\sin x=\frac13$ on an interval did not name them. A2.19 does: it restricts each function to an interval where it is one-to-one, defines $\arcsin$, $\arccos$ and $\arctan$, and writes the complete solution of every elementary trigonometric equation. A2.20 represents the turning point as the complex number $\cos x+i\sin x$. Geometry II traces curves by their parameter (G2.10) and in polar coordinates (G2.11).
+Counting the solutions of $\sin x=\frac13$ on an interval did not name them. Chapter A2.19 does: it restricts each function to an interval where it is one-to-one, defines $\arcsin$, $\arccos$ and $\arctan$, and writes the complete solution of every elementary trigonometric equation. Chapter A2.20 represents the turning point as the complex number $\cos x+i\sin x$. Geometry II traces curves by their parameter (G2.10) and in polar coordinates (G2.11).
 
 ### Reference cards
 
@@ -326,7 +326,7 @@ Since $s<0.01$, $\frac s4>s^2=A$. The order from smallest to largest is $B,A,D,C
       kind: "practice", proof: true,
       hints: [String.raw`Can $\sin(\cos x)$ be written as a cosine too? On which interval does cosine decrease?`],
       problem: String.raw`Prove that $\cos(\sin x)>\sin(\cos x)$ for every real $x$.`,
-      solution: String.raw`Since cosine is even, $\cos(\sin x)=\cos|\sin x|$, and $\sin(\cos x)=\cos\left(\frac\pi2-\cos x\right)$. Both $|\sin x|$ and $\frac\pi2-\cos x$ lie in $[0,\pi]$: the first in $[0,1]$, the second in $\left[\frac\pi2-1,\frac\pi2+1\right]$. Cosine decreases on $[0,\pi]$ ({{ref:thm-graph}}), so it suffices to show $|\sin x|<\frac\pi2-\cos x$, that is, $|\sin x|+\cos x<\frac\pi2$. By A2.17.6, $|\sin x|+\cos x\le\sqrt2$, and $\sqrt2<1.42<\frac\pi2$. $\square$`
+      solution: String.raw`Since cosine is even, $\cos(\sin x)=\cos|\sin x|$, and $\sin(\cos x)=\cos\left(\frac\pi2-\cos x\right)$. Both $|\sin x|$ and $\frac\pi2-\cos x$ lie in $[0,\pi]$: the first in $[0,1]$, the second in $\left[\frac\pi2-1,\frac\pi2+1\right]$. Cosine decreases on $[0,\pi]$ ({{ref:thm-graph}}), so it suffices to show $|\sin x|<\frac\pi2-\cos x$, that is, $|\sin x|+\cos x<\frac\pi2$. Written as a single sine (A2.17.6), $|\sin x|+\cos x\le\sqrt2$, and $\sqrt2<1.42<\frac\pi2$. $\square$`
     },
     "c-amp": {
       kind: "checkpoint",
@@ -561,7 +561,7 @@ that is, $314.15\ldots<\frac n2<314.94\ldots$, and the answer is $314$.`
       title: "The domain decides the period",
       solution: String.raw`First the domain. $\cot\frac x2$ must be defined and nonzero (it is a denominator), and $\tan\frac x2$ defined: together these exclude exactly $x=k\pi$.
 
-On the domain, with the half-angle forms of A2.17.2, $\dfrac{1+\cos x}{\cot\frac x2}=(1+\cos x)\tan\frac x2=\sin x$ and $\sin^2x\tan\frac x2=\sin x(1-\cos x)$. So
+On the domain, with the half-angle forms of Section A2.17.2, $\dfrac{1+\cos x}{\cot\frac x2}=(1+\cos x)\tan\frac x2=\sin x$ and $\sin^2x\tan\frac x2=\sin x(1-\cos x)$. So
 $$\begin{aligned}f(x)&=\sin x-\sin x+\sin x\cos x\\ &=\tfrac12\sin2x\qquad(x\ne k\pi).\end{aligned}$$
 The number $\pi$ is a period: the domain is unchanged by adding $\pi$, and $\frac12\sin2x$ has period $\pi$. A period $p$ must also carry the domain to itself, so it carries the excluded point $0$ to an excluded point: $p$ is a multiple of $\pi$. The least period is $\pi$: (b).`
     },

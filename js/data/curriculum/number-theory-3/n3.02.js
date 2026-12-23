@@ -13,7 +13,7 @@ This chapter is about such cycles: where they begin, how long they are, and how 
 
 ### What you need
 
-The chapter uses N2.2 and N2.3 throughout: the order and its divisibility property (N2.2.3), the eventual periodicity of powers (N2.2.4), Euler's theorem (N2.2.5), the order of a power (N2.3.2), primitive roots and indices (N2.3.3–4) and the product of all units (N2.3.5). Section 3 uses the decimal delay of N2.10.1, and Sections 1 and 5 use the counts of roots of $x^2\equiv1$ from N2.1.6 and N3.1.
+The chapter builds on Chapters N2.2 and N2.3 throughout: the order and its divisibility property (N2.2.3), the eventual periodicity of powers (N2.2.4), Euler's theorem (N2.2.5), the order of a power (N2.3.2), primitive roots and indices (N2.3.3–4) and the product of all units (N2.3.5). Section 3 uses the decimal delay (N2.10.1), and Sections 1 and 5 use the counts of roots of $x^2\equiv1$ from Section N2.1.6 and Chapter N3.1.
 
 - If $\operatorname{ord}_m(a)=d$, then $a^k\equiv1$ exactly when $d\mid k$, and $d\mid\varphi(m)$ (N2.2.3, N2.2.5).
 - $\operatorname{ord}_m\!\left(a^k\right)=d/\gcd(d,k)$ (N2.3.2).
@@ -194,7 +194,7 @@ Let $g$ be a generator modulo $m$, $n=\varphi(m)$, $k\ge1$ and $e=\gcd(n,k)$. On
 
 __Proof.__ With $x=g^u$ and $c=g^v$, the equation $x^k\equiv c$ says $ku\equiv v\pmod n$. This has exactly $e$ solutions $u$ when $e\mid v$, and none otherwise (N2.1.2). So the values are the $g^v$ with $e\mid v$, which are $n/e$ units, each taken $e$ times. And $c^{n/e}=g^{vn/e}\equiv1$ exactly when $n\mid vn/e$, that is, when $e\mid v$. $\square$
 
-For a prime modulus this is the count of $k$th roots in N2.3.4. The new points are that any modulus with a generator behaves the same way, and that the test $c^{n/e}\equiv1$ needs no index.
+For a prime modulus this is the count of $k$th roots in Section N2.3.4. The new points are that any modulus with a generator behaves the same way, and that the test $c^{n/e}\equiv1$ needs no index.
 
 {{item:e-power}}
 
@@ -202,7 +202,7 @@ For a prime modulus this is the count of $k$th roots in N2.3.4. The new points a
 
 ### Two conditions on one unknown
 
-Two conditions $x^a\equiv1$ and $x^b\equiv1$ hold together exactly when $x^{\gcd(a,b)}\equiv1$, in any modulus: both say that the order of $x$ divides $a$ and $b$. With a generator the number of such units is $\gcd(n,a,b)$, by {{ref:image}}. Conditions with other right sides become two linear congruences $au\equiv v$, $bu\equiv w$ in the exponent $u$ modulo $n$, which are merged as in N3.1.
+Two conditions $x^a\equiv1$ and $x^b\equiv1$ hold together exactly when $x^{\gcd(a,b)}\equiv1$, in any modulus: both say that the order of $x$ divides $a$ and $b$. With a generator the number of such units is $\gcd(n,a,b)$, by {{ref:image}}. Conditions with other right sides become two linear congruences $au\equiv v$, $bu\equiv w$ in the exponent $u$ modulo $n$, which are merged as in Chapter N3.1.
 
 Without a generator the counts change. Modulo $15$ there are $8$ units, and every one of them satisfies $x^4\equiv1$, since $x^2\equiv1\pmod3$ and $x^4\equiv1\pmod5$. That is $8$ solutions, while a modulus with a generator and $8$ units would have $\gcd(8,4)=4$. The safe method splits the modulus into prime powers, counts with a generator in each, and multiplies the counts.
 
@@ -668,7 +668,7 @@ __The case $a\equiv1$ or $b\equiv1$.__ If $a=1$, then $(*)$ says $b^{n+9}(b-1)\e
 
 __Otherwise $a=b$.__ Let $g_n=a^n(a-1)$ and $h_n=b^{n+9}(b-1)$, so $g_n\equiv-h_n$, with $g_{n+1}=ag_n$ and $h_{n+1}=bh_n$. Then $ag_n\equiv-bh_n\equiv bg_n$, and $g_n$ is a unit, so $a=b$. Now $(*)$ reads $a^n(a-1)\left(1+a^9\right)\equiv0$, so $a^9\equiv-1$.
 
-__Solve $a^9\equiv-1$.__ By {{ref:minus}} the order $d$ of $a$ is even with $9\equiv d/2\pmod d$, and $d\mid12$. That leaves $d=2$ ($9\equiv1\pmod2$) and $d=6$ ($9\equiv3\pmod6$), and rules out $d=4$ and $d=12$. The element of order $2$ is $12$. Since $4^3=64\equiv-1$, $4$ has order $6$. Its powers $1,4,3,12,9,10$ are all $\gcd(12,6)=6$ roots of $x^6\equiv1$ ({{ref:image}}), so every unit of order $6$ is among them, and by N2.3.2 only $4$ and $4^5\equiv10$ have order $6$. So $a\in\{4,10,12\}$.
+__Solve $a^9\equiv-1$.__ By {{ref:minus}} the order $d$ of $a$ is even with $9\equiv d/2\pmod d$, and $d\mid12$. That leaves $d=2$ ($9\equiv1\pmod2$) and $d=6$ ($9\equiv3\pmod6$), and rules out $d=4$ and $d=12$. The element of order $2$ is $12$. Since $4^3=64\equiv-1$, $4$ has order $6$. Its powers $1,4,3,12,9,10$ are all $\gcd(12,6)=6$ roots of $x^6\equiv1$ ({{ref:image}}), so every unit of order $6$ is among them, and only $4$ and $4^5\equiv10$ have order $6$ (N2.3.2). So $a\in\{4,10,12\}$.
 
 __Sum.__ The pairs are $(1,1),(4,4),(10,10),(12,12)$, and the first coordinates sum to $\boxed{27}$.`
     },
@@ -747,7 +747,7 @@ The total is $2+18+10=\boxed{30}$.`
       slug: "2016-cmimc-number-theory-8",
       answer: "12",
       hints: [String.raw`Every denominator $y\le70$ is a unit modulo $71$. What is $\sum_{x=1}^{70}x^y$ modulo $71$?`],
-      solution: String.raw`__Reduce the double sum.__ Let $T$ be the double sum. Its denominators $y\le70$ are units modulo $71$, so $T$ has a residue modulo $71$, and $m=67!\,T$ is congruent modulo $71$ to $67!$ times that residue. By the power sums of N2.3, $\sum_{x=1}^{70}x^y\equiv-1$ if $70\mid y$ and $\equiv0$ otherwise. Only $y=70$ survives:
+      solution: String.raw`__Reduce the double sum.__ Let $T$ be the double sum. Its denominators $y\le70$ are units modulo $71$, so $T$ has a residue modulo $71$, and $m=67!\,T$ is congruent modulo $71$ to $67!$ times that residue. By the power sums (N2.3), $\sum_{x=1}^{70}x^y\equiv-1$ if $70\mid y$ and $\equiv0$ otherwise. Only $y=70$ survives:
 $$T\equiv\frac{-1}{70}\equiv\frac{-1}{-1}=1\pmod{71}.$$
 
 __The factorial.__ By Wilson's theorem $70!\equiv-1$, and $70\cdot69\cdot68\equiv(-1)(-2)(-3)=-6$. So
@@ -908,7 +908,7 @@ __Count.__ $j=1,\dots,250$ and $250=3\cdot83+1$, so the number of $j\not\equiv0\
       slug: "2017-hmmt-february-algebra-and-number-theory-9",
       answer: "256",
       hints: [String.raw`The condition says that the pair $(F_m,F_{m+1})$ is back at $(F_0,F_1)$. Of what object is the least such $m$ an order, and which exponents are worth testing?`],
-      solution: String.raw`__An order.__ With $Q=\begin{pmatrix}1&1\\1&0\end{pmatrix}$, $Q^m=\begin{pmatrix}F_{m+1}&F_m\\F_m&F_{m-1}\end{pmatrix}$. If $F_m\equiv0$ and $F_{m+1}\equiv1$, then $F_{m-1}=F_{m+1}-F_m\equiv1$, so the condition is $Q^m\equiv I\pmod{127}$. The least such $m$ is the order of $Q$, and as in N2.2.3 every $m$ with $Q^m\equiv I$ is a multiple of it.
+      solution: String.raw`__An order.__ With $Q=\begin{pmatrix}1&1\\1&0\end{pmatrix}$, $Q^m=\begin{pmatrix}F_{m+1}&F_m\\F_m&F_{m-1}\end{pmatrix}$. If $F_m\equiv0$ and $F_{m+1}\equiv1$, then $F_{m-1}=F_{m+1}-F_m\equiv1$, so the condition is $Q^m\equiv I\pmod{127}$. The least such $m$ is the order of $Q$, and as in Section N2.2.3 every $m$ with $Q^m\equiv I$ is a multiple of it.
 
 __Doubling.__ $F_{2n}=F_n\left(2F_{n+1}-F_n\right)$ and $F_{2n+1}=F_n^2+F_{n+1}^2$. Starting from $(F_1,F_2)=(1,1)$, the pairs $\left(F_{2^k},F_{2^k+1}\right)$ modulo $127$ are
 $$\begin{array}{c|cccccccc}2^k&1&2&4&8&16&32&64&128\\\hline F&1&1&3&21&98&5&80&0\\F_{+1}&1&2&5&34&73&74&40&126\end{array}$$

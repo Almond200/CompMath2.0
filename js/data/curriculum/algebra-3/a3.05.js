@@ -38,7 +38,7 @@ so $v=-3$ and $f(-1)=-3$. The same works for every pair $x$, $-x$, and at $x=0$ 
 
 Two rules were at work. One moves the input: $x\mapsto-x$. The other moves the value: $v\mapsto 2v+3$. The inputs reached from $x$ by the first rule form the __orbit__ of $x$. We apply the second rule once for each step of the orbit, and when the orbit returns to its start, the value must return to its start too.
 
-:::theorem circuit | Going once around a circuit | circuit condition
+:::theorem circuit | Going once around a circuit | ; circuit condition
 Suppose a functional equation says $f(x_{i+1})=a_if(x_i)+b_i$ for $i=0,1,\ldots,m-1$, where $x_0,\ldots,x_{m-1}$ are distinct and $x_m=x_0$. Compose the updates: $v\mapsto Av+B$ is the result of applying $v\mapsto a_0v+b_0$, then $v\mapsto a_1v+b_1$, and so on. Then the possible values of $f(x_0)$ are the solutions $v$ of $Av+B=v$. So:
 - if $A\ne1$, the value $f(x_0)$ is forced: $v=\dfrac{B}{1-A}$;
 - if $A=1$ and $B\ne0$, there is no solution;
@@ -84,7 +84,7 @@ Some equations do not move the input along an orbit but split it into pieces. Fo
 
 Return to the magician. A shuffle is a __permutation__: a bijection from a set of positions to itself. The question is which permutations are squares $g\circ g$ of other permutations. First, a fact that holds on any set, finite or not.
 
-:::theorem sqrt-bij | A square that is a bijection | bijective square
+:::theorem sqrt-bij | A square that is a bijection | ; bijective square
 If $g$ maps a set $S$ to itself and $g\circ g$ is a bijection of $S$, then $g$ is a bijection of $S$.
 :::
 
@@ -96,7 +96,7 @@ The same two lines prove more. If $f(f(x))=x+1$ for all real $x$, then $f$ is a 
 
 Write a permutation as a product of disjoint cycles, as in Section C2.3.6. Squaring moves each element two steps along its own cycle, so the cycles of $g$ can be squared one at a time.
 
-:::theorem square-cycles | The square of a cycle | squaring a cycle
+:::theorem square-cycles | The square of a cycle | ; squaring a cycle
 Let $c$ be a cycle of length $m$. If $m$ is odd, $c\circ c$ is again a cycle of length $m$. If $m=2k$ is even, $c\circ c$ is a product of two disjoint cycles of length $k$.
 :::
 
@@ -133,7 +133,7 @@ The proof also counts square roots. Each way to split the cycles into single odd
 
 A __fractional-linear map__ is $f(x)=\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$. (If $ad-bc=0$, the map is constant wherever it is defined.) Record it by the matrix $\begin{pmatrix}a&b\\c&d\end{pmatrix}$; multiplying all four entries by the same nonzero number gives the same map.
 
-:::theorem compose | Composing fractional-linear maps | matrix of a composite
+:::theorem compose | Composing fractional-linear maps | ; matrix of a composite
 If $f$ has matrix $M$ and $g$ has matrix $N$, then $f\circ g$ has matrix $MN$, wherever $f(g(x))$ is defined.
 :::
 
@@ -147,7 +147,7 @@ So the $n$th iterate $f^n=f\circ f\circ\cdots\circ f$ has matrix $M^n$, and $f^n
 
 The __fixed points__ of $f$ are the solutions of $f(x)=x$, that is, of $cx^2+(d-a)x-b=0$. Iterating a map is easiest in a coordinate in which the map becomes simple, and the fixed points supply that coordinate.
 
-:::theorem conjugacy | Two fixed points | multiplier at two fixed points
+:::theorem conjugacy | Two fixed points | ; multiplier at two fixed points
 Let $f(x)=\dfrac{ax+b}{cx+d}$ with $c\ne0$, and suppose $f$ has two distinct fixed points $p$ and $q$. Then there is a constant $k=\dfrac{a-cp}{a-cq}$ such that
 $$\frac{f(x)-p}{f(x)-q}=k\cdot\frac{x-p}{x-q},$$
 so $\dfrac{f^n(x)-p}{f^n(x)-q}=k^n\cdot\dfrac{x-p}{x-q}$ wherever $f^n(x)$ is defined.
@@ -240,7 +240,7 @@ To construct a function with a given iterate, decide what happens on one point o
 
 The construction is far from the first thing one tries. A natural guess is a single formula, such as $f(x)=\dfrac{-1}{x}$ or $f(x)=1-x$, but $\dfrac{-1}{-1/x}=x$ and $1-(1-x)=x$: each is an involution, and the second application undoes the first instead of producing $-x$. A guess must be tested on the second iterate, not just on the first. In fact no continuous function works.
 
-:::theorem no-cont | No continuous solution | no continuous square root of negation
+:::theorem no-cont | No continuous solution | ; no continuous square root of negation
 There is no continuous function $f$ from the real numbers to the real numbers with $f(f(x))=-x$ for all $x$.
 :::
 

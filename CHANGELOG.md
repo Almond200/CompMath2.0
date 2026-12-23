@@ -1,5 +1,11 @@
 # Changelog
 
+**References to earlier theorems and lessons read as ordinary sentences, in all twelve books (Claude, 2026-12-23; owner's request).**
+- *Theorems.* Sentences bent around an invented name ("by the theorem on moving the terms") now say "by Theorem 4.6". Results with a real name are cited by it, with its article: "by the AM–GM inequality", "by Burnside's lemma". The title shows on hover instead of standing in the sentence, and a result is a link only at its first mention on a page.
+- *Lessons.* A lesson's code no longer serves as a noun. "By A2.17.5" is now "By the sum-to-product formulas (A2.17.5)"; elsewhere the text says "Section A2.17.5" or "Chapter A2.17". About 50 were reworded by hand and 520 by a script whose output was sampled.
+- *On a phone,* a two-digit chapter number (C3.10) no longer touches its title on the contents page.
+- No statement, answer key or figure changed.
+
 **Every lesson has "About this lesson" above its Practice Problems; every book says who it is for (Claude, 2026-12-23; owner's requests).**
 - *About this lesson* stands between the teaching and Practice in all 812 sections, under a heading of the same size. It gives what the lesson teaches (topics, cards, numbered results), what to know first (lessons and cards), its numbers (problems, contests, ratings, time, Examples, hints, proofs), and the later lessons that expand on it. The prerequisite lessons and cards of every section were tagged by hand; the rest is counted from the chapter.
 - *One Practice heading per lesson, after all the teaching.* 25 lessons were changed: Practice Problems that stood among the teaching moved under the heading, and four lessons gained the heading. Six lessons had no Practice Problem and now have two each, written for them (A2.1.7, G2.7.1, C3.8.6, C3.10.7, C3.10.8, C3.11.3). `check-chapters.cjs` now fails if a lesson departs from this.

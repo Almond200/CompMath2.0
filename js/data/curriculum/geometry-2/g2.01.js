@@ -29,7 +29,7 @@ There is a second way to see familiar pieces here. Join the center to all twelve
 
 For a square the center is plain: the diagonals cross at a point equally far from all four vertices. For a regular heptagon no such pair of diagonals exists, and it is not obvious that any point is equally far from all seven vertices. The angle bisectors find one.
 
-:::theorem thm-center | The center of a regular polygon | center, circumradius and apothem
+:::theorem thm-center | The center of a regular polygon | ; center, circumradius and apothem
 Every regular polygon has a __center__ $O$ that is equally far from all its vertices and equally far from all its sides. The common distance $R$ to the vertices is the __circumradius__ and the common distance $a$ to the sides is the __apothem__. If the polygon has $n$ sides of length $s$ and perimeter $P=ns$, then
 $$\text{Area}=\tfrac12Pa\qquad\text{and}\qquad R^2=a^2+\left(\tfrac s2\right)^2.$$
 :::
@@ -53,7 +53,7 @@ So every regular polygon is inscribed in a circle of radius $R$ and circumscribe
     "G2.1.2": {
       body: String.raw`Three kinds of angle belong to a regular $n$-gon: the interior angle at a vertex, the exterior angle (the turn made at each vertex when walking around the boundary) and the central angle $\angle A_iOA_{i+1}$.
 
-:::theorem thm-angles | Angles of a regular polygon | interior, exterior and central angles
+:::theorem thm-angles | Angles of a regular polygon | ; interior, exterior and central angles
 In a regular $n$-gon, each interior angle is $\dfrac{(n-2)\cdot180^\circ}n$, and each exterior angle and each central angle is $\dfrac{360^\circ}n$. More generally, for any three vertices $A_i,A_j,A_k$, the angle $\angle A_iA_jA_k$ is $\dfrac{180^\circ}n$ times the number of sides on the arc from $A_i$ to $A_k$ that does not contain $A_j$.
 :::
 
@@ -78,7 +78,7 @@ Angle information also runs backward. The exterior angle $\frac{360^\circ}n$ det
     "G2.1.3": {
       body: String.raw`The regular hexagon is the most common polygon in contests, because it is made of equilateral triangles.
 
-:::theorem thm-hex | The regular hexagon | hexagon facts
+:::theorem thm-hex | The regular hexagon | ; hexagon facts
 The segments from the center to the vertices of a regular hexagon with side $s$ cut it into six equilateral triangles of side $s$. Hence $R=s$, the apothem is $\frac{\sqrt3}2s$, the area is $\frac{3\sqrt3}2s^2$, the long diagonals (through the center) have length $2s$, the short diagonals have length $\sqrt3\,s$, and opposite sides are parallel at distance $\sqrt3\,s$.
 :::
 
@@ -140,7 +140,7 @@ The second picture starts from a regular hexagon of side $s$ with a square of si
 
 {{item:c-dodec}}
 
-:::theorem thm-dodec | The regular dodecagon | two decompositions
+:::theorem thm-dodec | The regular dodecagon | ; two decompositions
 (a) A regular dodecagon of side $s$ is the union of a regular hexagon of side $s$, six squares of side $s$ on the hexagon's sides, and six equilateral triangles of side $s$ in the gaps; its area is $(6+3\sqrt3)s^2$.
 (b) A regular dodecagon inscribed in a circle of radius $r$ has area $3r^2$.
 :::
@@ -165,7 +165,7 @@ $$s^2=\frac{3r^2}{6+3\sqrt3}=(2-\sqrt3)r^2.$$
     "G2.1.6": {
       body: String.raw`The regular octagon has interior angles of $135^\circ$, so its sides make angles of $45^\circ$ with each other. Extending four alternate sides gives a square: the octagon is a square with its four corners cut off as isosceles right triangles ({{ref:fig:octagon}}).
 
-:::theorem thm-oct | The regular octagon | square minus corners
+:::theorem thm-oct | The regular octagon | ; square minus corners
 A regular octagon of side $s$ is a square of side $(1+\sqrt2)s$ with four isosceles right triangles of legs $\frac s{\sqrt2}$ removed. Its area is $2(1+\sqrt2)s^2$.
 :::
 
@@ -218,7 +218,7 @@ The pentagram inside is again a regular pentagon with its own pentagram, scaled 
 
 A hexagon with all angles $120^\circ$ need not have equal sides. Extend three alternate sides: the exterior angles are $60^\circ$, so the cut-off corners are equilateral triangles, and the three lines form an equilateral triangle ({{ref:fig:equiangular}}).
 
-:::theorem thm-equi | Equiangular hexagons | extend to an equilateral triangle
+:::theorem thm-equi | Equiangular hexagons | ; extend to an equilateral triangle
 Let $a_1,\dots,a_6$ be the consecutive sides of a hexagon with all angles $120^\circ$. The lines of $a_1,a_3,a_5$ form an equilateral triangle of side $a_6+a_1+a_2=a_2+a_3+a_4=a_4+a_5+a_6$, and the hexagon is that triangle minus equilateral corners of sides $a_2,a_4,a_6$. Consequently $a_1-a_4=a_3-a_6=a_5-a_2$.
 :::
 
@@ -286,7 +286,7 @@ A regular polygon has a center from which it splits into congruent isosceles tri
 
 ### Where this goes next
 
-G2.2–G2.4 find circles hidden in figures and measure with them; G2.5 adds Ptolemy's theorem, which gives the pentagon's golden ratio in one line; G2.7 replaces the special-triangle computations here by the laws of sines and cosines for any angle.
+Chapters G2.2–G2.4 find circles hidden in figures and measure with them; Chapter G2.5 adds Ptolemy's theorem, which gives the pentagon's golden ratio in one line; Chapter G2.7 replaces the special-triangle computations here by the laws of sines and cosines for any angle.
 
 ### Reference cards
 

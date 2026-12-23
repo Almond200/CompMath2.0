@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["number-theory-2/N2.7"] = {
   opening: {
     body: String.raw`{{item:open-sq}}
 
-Three old questions meet in this chapter. Which numbers are differences of two squares? Which are sums of two squares? Which right triangles have whole-number sides? The first has a one-line answer from factoring. The second ended N2.6 with a puzzle: $2026$ and $21$ pass every small modulus, yet only $2026=45^2+1^2$ is a sum of two squares. Here the reason is found, and it is a statement about primes: a prime $p\equiv3\pmod4$ can divide $a^2+b^2$ only by dividing both $a$ and $b$. With that, and one product identity, the sums of two squares are known exactly and can be counted, which also counts lattice points on circles and integer right triangles with a given side.
+Three old questions meet in this chapter. Which numbers are differences of two squares? Which are sums of two squares? Which right triangles have whole-number sides? The first has a one-line answer from factoring. The second ended Chapter N2.6 with a puzzle: $2026$ and $21$ pass every small modulus, yet only $2026=45^2+1^2$ is a sum of two squares. Here the reason is found, and it is a statement about primes: a prime $p\equiv3\pmod4$ can divide $a^2+b^2$ only by dividing both $a$ and $b$. With that, and one product identity, the sums of two squares are known exactly and can be counted, which also counts lattice points on circles and integer right triangles with a given side.
 
 The last section turns to equations like $x^2+xy+y^2=28$. When the quadratic part is a sum of squares in disguise, the variables are bounded and a finite search, cut down by congruences, finishes the problem.
 
@@ -20,12 +20,12 @@ The last section turns to equations like $x^2+xy+y^2=28$. When the quadratic par
   },
   sections: {
     "N2.7.1": {
-      body: String.raw`Consecutive squares are $2x+1$ apart: $(x+1)^2-x^2=2x+1$. So between $x^2$ and $(x+1)^2$ there is no square, and a number squeezed strictly between two consecutive squares is not a square. This is the simplest square test, and it combines with the residue tests of N2.6. Most questions in this section, though, are about the factorization
+      body: String.raw`Consecutive squares are $2x+1$ apart: $(x+1)^2-x^2=2x+1$. So between $x^2$ and $(x+1)^2$ there is no square, and a number squeezed strictly between two consecutive squares is not a square. This is the simplest square test, and it combines with the residue tests (N2.6). Most questions in this section, though, are about the factorization
 $$x^2-y^2=(x-y)(x+y).$$
 
 The two factors $x-y$ and $x+y$ differ by $2y$, so they have the same parity: both odd, or both even. That one observation decides everything; {{ref:fig:gnomon}} shows the factorization as a cut-and-paste of areas.
 
-:::theorem thm-diff | Differences of two squares | difference of two squares
+:::theorem thm-diff | Differences of two squares | ; difference of two squares
 An integer $n$ is a difference of two squares of integers exactly when $n\not\equiv2\pmod4$, that is, when $n$ is odd or a multiple of $4$.
 
 More precisely, for $n\ge1$ the pairs $x>y\ge0$ (or $x\ge y\ge0$) with $x^2-y^2=n$ correspond one to one to the factorizations $n=de$ with $1\le d\le e$ and $d\equiv e\pmod2$, by
@@ -61,7 +61,7 @@ So the number of representations is a divisor count. For odd $n$ every factor pa
     "N2.7.2": {
       body: String.raw`Sums of two squares are closed under multiplication, and the identity that shows it is the main construction tool.
 
-:::theorem thm-bf | The two-squares product identity | Brahmagupta–Fibonacci identity
+:::theorem thm-bf | The two-squares product identity | the Brahmagupta–Fibonacci identity
 For all integers $a,b,c,d$,
 $$\begin{aligned}\left(a^2+b^2\right)\left(c^2+d^2\right)&=(ac-bd)^2+(ad+bc)^2\\&=(ac+bd)^2+(ad-bc)^2.\end{aligned}$$
 :::
@@ -72,13 +72,13 @@ For example, $5=1^2+2^2$ and $13=2^2+3^2$ give $65=(2-6)^2+(3+4)^2=4^2+7^2$ and 
 
 The obstruction goes the other way. Modulo $4$, sums of two squares miss $3$. Modulo a prime $p\equiv3\pmod4$ they miss nothing, but they can be $0$ only in a trivial way.
 
-:::theorem thm-p3 | Primes 3 mod 4 dividing a sum of two squares | prime 3 mod 4 dividing a sum of two squares
+:::theorem thm-p3 | Primes 3 mod 4 dividing a sum of two squares | ; prime 3 mod 4 dividing a sum of two squares
 Let $p$ be a prime with $p\equiv3\pmod4$. If $p\mid a^2+b^2$, then $p\mid a$ and $p\mid b$.
 :::
 
 __Proof.__ Suppose $p\nmid b$. Then $b$ has an inverse $\bar b$ modulo $p$, and $a^2\equiv-b^2$ gives $\left(a\bar b\right)^2\equiv-1\pmod p$. But $-1$ is not a square modulo a prime $p\equiv3\pmod4$ (N2.6.3). So $p\mid b$, and then $p\mid a^2$, so $p\mid a$. $\square$
 
-:::corollary cor-even | Even exponents | prime 3 mod 4 in a sum of two squares
+:::corollary cor-even | Even exponents | ; prime 3 mod 4 in a sum of two squares
 If $n=a^2+b^2$ and $p\equiv3\pmod4$ divides $n$, then $p^2\mid n$ and $\frac n{p^2}=\left(\frac ap\right)^2+\left(\frac bp\right)^2$. Repeating, every prime $p\equiv3\pmod4$ divides $n$ to an even power, and divides $a$ and $b$ to half that power.
 :::
 
@@ -107,7 +107,7 @@ Every prime $p\equiv1\pmod4$ is a sum of two squares of integers.
 
 __Optional proof.__ Since $p\equiv1\pmod4$, there is an $x$ with $x^2\equiv-1\pmod p$ (N2.6.3). Let $k=\left\lfloor\sqrt p\right\rfloor$, so $k<\sqrt p<k+1$ ($p$ is not a square). The $(k+1)^2>p$ numbers $u+xv$ with $0\le u,v\le k$ cannot all be different modulo $p$, so two of them agree: $u_1+xv_1\equiv u_2+xv_2$. Put $a=u_1-u_2$ and $b=v_1-v_2$; they are not both $0$, and $a\equiv-xb$, so $a^2\equiv x^2b^2\equiv-b^2$, that is, $p\mid a^2+b^2$. Also $|a|,|b|\le k<\sqrt p$, so $0<a^2+b^2<2p$. The only multiple of $p$ there is $p$ itself, so $a^2+b^2=p$. $\square$
 
-:::theorem thm-two-sq | Which numbers are sums of two squares | sum of two squares theorem
+:::theorem thm-two-sq | Which numbers are sums of two squares | the sum of two squares theorem
 A positive integer $n$ is a sum of two squares of integers exactly when every prime $p\equiv3\pmod4$ divides $n$ to an even power.
 :::
 
@@ -115,7 +115,7 @@ __Proof.__ Necessity is {{ref:cor-even}}. For sufficiency, write $n$ as a produc
 
 The same factorization also counts the representations. We state the count; its proof uses unique factorization in the Gaussian integers $a+bi$, which is beyond this book.
 
-:::theorem thm-r2 | Counting representations | number of representations as a sum of two squares
+:::theorem thm-r2 | Counting representations
 Write $n=2^a\,p_1^{e_1}\cdots p_k^{e_k}\,m$, where the $p_i$ are the primes $\equiv1\pmod4$ and $m$ is the part made of primes $\equiv3\pmod4$. If $m$ is a perfect square, the number of ordered pairs of integers $(x,y)$ with $x^2+y^2=n$ is
 $$4\,(e_1+1)(e_2+1)\cdots(e_k+1).$$
 If $m$ is not a perfect square, there are none.
@@ -154,7 +154,7 @@ If $t$ is rational, so is $P$; and if $P\ne A$ is rational, so is the slope $t$ 
 
 Writing $t=\frac nm$ in lowest terms gives $P=\left(\frac{m^2-n^2}{m^2+n^2},\frac{2mn}{m^2+n^2}\right)$, and so the triple $\left(m^2-n^2,\,2mn,\,m^2+n^2\right)$. A triple is __primitive__ when $\gcd(a,b,c)=1$.
 
-:::theorem thm-ppt | Primitive Pythagorean triples | primitive Pythagorean triples
+:::theorem thm-ppt | Primitive Pythagorean triples | ; primitive Pythagorean triples
 The primitive triples $a^2+b^2=c^2$ with $a,b,c>0$ and $b$ even are exactly
 $$a=m^2-n^2,\qquad b=2mn,\qquad c=m^2+n^2,$$
 with $m>n>0$, $\gcd(m,n)=1$ and $m-n$ odd. Every triple is a multiple $k(a,b,c)$ of a primitive one.
@@ -193,7 +193,7 @@ Congruences then cut the list. In $(2x+y)^2+3y^2=112$, an odd $y$ makes $2x+y$ o
 
 {{item:ex-fermat15}}
 
-When the quadratic part takes both signs, as in $x^2-2y^2=1$, no bound exists: $(3,2)$, $(17,12)$, $(99,70)$ are the start of an infinite list. Such equations are Pell equations. N2.8 shows how one solution generates the rest, and N2.9 finds the first one with continued fractions.
+When the quadratic part takes both signs, as in $x^2-2y^2=1$, no bound exists: $(3,2)$, $(17,12)$, $(99,70)$ are the start of an infinite list. Such equations are Pell equations. Chapter N2.8 shows how one solution generates the rest, and Chapter N2.9 finds the first one with continued fractions.
 
 ### Practice
 
@@ -220,7 +220,7 @@ A number is a difference of two squares exactly when it is not $\equiv2\pmod4$, 
 
 ### Where this goes next
 
-N2.8 combines these tools with bounding and factoring for harder Diophantine equations, and introduces Pell equations such as $x^2-2y^2=1$, where one solution generates infinitely many. N2.9 finds the first solution with continued fractions.
+Chapter N2.8 combines these tools with bounding and factoring for harder Diophantine equations, and introduces Pell equations such as $x^2-2y^2=1$, where one solution generates infinitely many. Chapter N2.9 finds the first solution with continued fractions.
 
 ### Reference cards
 

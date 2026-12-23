@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.8"] = {
   title: "Advanced Graph-Based Counting and Discrete Structures",
   opening: {
-    body: String.raw`C2.11 set up graphs, trees, matchings and round robins, counted walks with the adjacency matrix, and left the proof of Hall's theorem for this volume. Graph problems ask two different questions: does a structure exist, and how many are there? This chapter keeps them apart, and for existence it always gives two things: a bound that nothing can beat, and a construction that meets it.
+    body: String.raw`Chapter C2.11 set up graphs, trees, matchings and round robins, counted walks with the adjacency matrix, and left the proof of Hall's theorem for this volume. Graph problems ask two different questions: does a structure exist, and how many are there? This chapter keeps them apart, and for existence it always gives two things: a bound that nothing can beat, and a construction that meets it.
 
 {{item:e-open}}
 
@@ -60,7 +60,7 @@ The largest matching places $|A|-d$ applicants, where $d=\max_S\bigl(|S|-|N(S)|\
 
 __Proof.__ Any matching leaves at least $|S|-|N(S)|$ members of $S$ unplaced, so at most $|A|-d$ are placed. Add $d$ new slots eligible for everyone; now every group gains $d$ slots and the condition of {{ref:hall}} holds, so everyone can be placed. Removing the $d$ new slots unplaces at most $d$ applicants. $\square$
 
-The witness $S$ is part of the answer: it shows that nothing better is possible. Existence and counting are different questions. Hall's theorem says whether an assignment exists; the number of assignments needs a count, row by row or by inclusion and exclusion over forbidden cells, as in C3.2.
+The witness $S$ is part of the answer: it shows that nothing better is possible. Existence and counting are different questions. Hall's theorem says whether an assignment exists; the number of assignments needs a count, row by row or by inclusion and exclusion over forbidden cells, as in Chapter C3.2.
 
 {{item:c-def}}
 
@@ -304,7 +304,7 @@ __Directly.__ At times $1,2,3,4$ the walk is at one of the other three vertices,
       problem: String.raw`Five workers $0,\dots,4$ are assigned to five tasks $0,\dots,4$, one each. Worker $i$ cannot do task $i$ or task $i+1$ (modulo $5$). In how many ways can this be done?`,
       solution: String.raw`__Existence.__ Each worker has $3$ allowed tasks and each task $3$ allowed workers, so any $s$ workers have at least $s$ allowed tasks (they reach $3s$ allowed cells, and each task takes at most $3$ of them), and {{ref:hall}} says an assignment exists. It does not say how many.
 
-__The count.__ Use inclusion and exclusion over the $10$ forbidden cells. A set of $j$ forbidden cells can be used together only if no two share a row or a column; the forbidden cells form a cycle of length $10$ in which neighbors share a row or a column ({{ref:fig:forbid}}), so such a set is $j$ cells of the cycle with no two adjacent: $\frac{10}j\binom{9-j}{j-1}$ ways for $j\ge1$, by C3.4.4 with gaps of at least $1$. With $(5-j)!$ ways to finish,
+__The count.__ Use inclusion and exclusion over the $10$ forbidden cells. A set of $j$ forbidden cells can be used together only if no two share a row or a column; the forbidden cells form a cycle of length $10$ in which neighbors share a row or a column ({{ref:fig:forbid}}), so such a set is $j$ cells of the cycle with no two adjacent: $\frac{10}j\binom{9-j}{j-1}$ ways for $j\ge1$, as circular selections with gaps of at least $1$ (C3.4.4). With $(5-j)!$ ways to finish,
 $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{13}.\end{aligned}$$
 
 {{fig:forbid}}`

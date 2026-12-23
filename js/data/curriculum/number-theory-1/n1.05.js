@@ -31,7 +31,7 @@ Digits belong to the way of writing and not to the number. That is why questions
     "N1.5.1": {
       body: String.raw`We write $5072$ for $5\cdot10^3+0\cdot10^2+7\cdot10+2$. Every digit has a place, and the place says by which power of ten we multiply it. With another number $b\ge2$ instead of ten it works in the same way.
 
-:::definition def-base | Base | base notation
+:::definition def-base | Base | ; base notation
 Let $b\ge2$ be an integer. With digits from $0$ to $b-1$ we write
 $$(d_kd_{k-1}\dots d_1d_0)_b=d_kb^k+\cdots+d_1b+d_0.$$
 The number $b$ is the __base__. Without an index we mean the base ten.
@@ -191,7 +191,7 @@ The middle digit has no influence on this difference.
 
 $58+67=125$. The digit sums are $13$ and $13$, but the sum has the digit sum $8$, and not $26$. Where are the missing $18$? In the units we had $15$. We wrote $5$ and carried $1$. So $10$ became $1$, and the digit sum lost $9$. The same happened in the next column.
 
-:::theorem thm-carrysum | Digit sum and carries | carry rule for digit sums
+:::theorem thm-carrysum | Digit sum and carries | ; carry rule for digit sums
 Let $s(n)$ be the digit sum of $n$. If the addition $m+n$ has $c$ carries, counted with their size, then
 $$s(m+n)=s(m)+s(n)-9c.$$
 :::
@@ -301,7 +301,7 @@ For large numbers we often see the digits best if we compare with a power of ten
 
 When does the decimal end? If it has $k$ places, the fraction is $\frac m{10^k}$. The denominator $10^k$ has only the primes $2$ and $5$.
 
-:::theorem thm-term | Terminating decimals | rule for terminating decimals
+:::theorem thm-term | Terminating decimals
 A fraction $\frac pq$ in lowest terms has a terminating decimal exactly when $q$ has no prime factors except $2$ and $5$. If $q=2^a5^b$, the number of decimal places is the larger one of $a$ and $b$.
 :::
 
@@ -517,7 +517,7 @@ The formula also shows where a prefix comes from. The zeros in the denominator b
 
 In base $b$ the places after the point are $\frac1b,\frac1{b^2},\dots$ So $0.6_{12}=\frac6{12}=\frac12$. The proof of the rule for decimals works again, with $b$ instead of $10$.
 
-:::theorem thm-termb | Termination in base b | termination rule for base $b$
+:::theorem thm-termb | Termination in base b | ; termination rule for base $b$
 A fraction $\frac pq$ in lowest terms terminates in base $b$ exactly when every prime factor of $q$ also divides $b$.
 :::
 
@@ -550,7 +550,7 @@ A fraction $\frac pq$ in lowest terms terminates in base $b$ exactly when every 
 {{item:g-99a}}`
     },
     "N1.5.6": {
-      body: String.raw`In N1.1 we saw that a number and its digit sum leave the same remainder on division by $9$. Why $9$? Because $10^k-1=99\dots9$ is a multiple of $9$. In base $b$ the number $b-1$ takes this role. By the factoring of $a^n-b^n$ (N1.2.6) we have
+      body: String.raw`In Chapter N1.1 we saw that a number and its digit sum leave the same remainder on division by $9$. Why $9$? Because $10^k-1=99\dots9$ is a multiple of $9$. In base $b$ the number $b-1$ takes this role. By the factoring of $a^n-b^n$ (N1.2.6) we have
 $$b^k-1=(b-1)(b^{k-1}+\cdots+b+1).$$
 
 :::theorem thm-ds | Digit sums in base b | digit sum rule
@@ -619,7 +619,7 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
   close: {
     body: String.raw`### What this chapter established
 
-- A digit gets its value from its place. The {{ref:def-base}} works for each base, and the digits come from repeated division.
+- A digit gets its value from its place. {{ref:def-base}} works for each base, and the digits come from repeated division.
 - In an addition of two numbers every carry is $0$ or $1$ ({{ref:thm-carry}}). Each carry lowers the digit sum by $9$ ({{ref:thm-carrysum}}).
 - The {{ref:thm-rev}} turn questions about exchanged digits into multiples of $9$, $11$ and $99$.
 - Fractions terminate or repeat. The denominator decides ({{ref:thm-term}}, {{ref:thm-termb}}), and shifting by a block gives the fraction back ({{ref:thm-rep}}, {{ref:thm-pre}}).
@@ -1613,7 +1613,7 @@ For $m=0$ the value is $0$, which is not positive. For $m=99$ it is $990-18=972$
     "h-24h": {
       kind: "practice", slug: "2024-hmmt-november-theme-2", answer: "49", prompt: "Enter a number.",
       hints: [String.raw`How do carries change the digit sum?`],
-      solution: String.raw`If both piles have a digit sum of at most $6$, then by the {{ref:thm-carrysum}} the whole pile has at most $12$. Since $49$ has the digit sum $13$, he cannot divide $49$ in this way.
+      solution: String.raw`If both piles have a digit sum of at most $6$, then by {{ref:thm-carrysum}} the whole pile has at most $12$. Since $49$ has the digit sum $13$, he cannot divide $49$ in this way.
 
 Every smaller pile $n=10a+b$ can be divided. For $n\le48$ we have $a+b\le12$.
 

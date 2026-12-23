@@ -32,7 +32,7 @@ This chapter is about that bookkeeping. A new variable can hide several inputs u
 
 Fix a real number $a$ and look at the map $x\mapsto x+\frac ax$ on the nonzero real numbers. A real number $x\ne0$ with $x+\frac ax=u$ is a __preimage__ of $u$. Multiplying by $x$ gives $x^2-ux+a=0$, but before using it we should ask whether clearing the denominator was safe: could the quadratic have the root $0$, which is not an input? Its roots have product $a$, so when $a\ne0$ neither root is $0$, and every real root is an input.
 
-:::theorem lifts | Preimages of a reciprocal map | preimage count of $x+\frac ax$
+:::theorem lifts | Preimages of a reciprocal map | ; preimage count of $x+\frac ax$
 Let $a\ne0$. The equation $x+\frac ax=u$ has two nonzero real solutions, one, or none, according as $u^2-4a$ is positive, zero or negative. When there are two, their product is $a$ and their sum is $u$.
 - If $a<0$, every real $u$ has exactly two preimages, one positive and one negative.
 - If $a>0$, the values with a preimage are $u\ge2\sqrt a$ and $u\le-2\sqrt a$; the values $u=\pm2\sqrt a$ have one preimage each, $x=\pm\sqrt a$.
@@ -52,7 +52,7 @@ For $a>0$ the two preimages of $u$ are partners: $x$ and $\frac ax$. They coinci
 
 Now compose. Suppose $u=f(x)$ and $t=g(u)$, and we want the number of real $x$ with $g(f(x))=t$. Each input $x$ has exactly one intermediate value $f(x)$, so the inputs are sorted into disjoint groups by their intermediate values. That gives the rule we shall use throughout the chapter.
 
-:::theorem compose | Counting through a composition | counting rule for a composition
+:::theorem compose | Counting through a composition | ; counting rule for a composition
 Let $f$ and $g$ be functions and $t$ a value. The number of inputs $x$ with $g(f(x))=t$ is the sum, over the distinct values $u$ with $g(u)=t$, of the number of preimages of $u$ under $f$.
 :::
 
@@ -93,7 +93,7 @@ Solve $\sqrt{x+7}-\sqrt x=3$. The usual method moves a radical across and square
 
 The two radicals $P=\sqrt{x+h}$ and $Q=\sqrt x$ are linked by $P^2-Q^2=h$, a number that does not depend on $x$. So their difference determines their sum, and the two together determine both radicals.
 
-:::theorem conj | Conjugate radicals | conjugate-radical inverse
+:::theorem conj | Conjugate radicals | ; conjugate-radical inverse
 Let $h>0$. For $x\ge0$ put $P=\sqrt{x+h}$ and $Q=\sqrt x$, so that $P^2-Q^2=h$.
 1. If $P-Q=d$, then $d>0$ and $P+Q=\frac hd$, so $P=\frac12\left(\frac hd+d\right)$ and $Q=\frac12\left(\frac hd-d\right)$.
 2. The equation $\sqrt{x+h}-\sqrt x=d$ has a solution $x\ge0$ exactly when $0<d\le\sqrt h$, and then it has one: $x=\left(\dfrac{h-d^2}{2d}\right)^2$.
@@ -142,7 +142,7 @@ An expression such as $x^2-3xy+y^2$ is __homogeneous__ of degree $2$: every term
 
 The quotient in {{ref:c-ratio}} worked because both left sides had degree $2$, so their ratio depended only on the direction $t=\frac yx$. This is the general mechanism.
 
-:::theorem hom | Direction and scale | direction-and-scale reduction
+:::theorem hom | Direction and scale | ; direction-and-scale reduction
 Let $F$ and $G$ be homogeneous polynomials in $x$ and $y$ of degrees $m\le n$, and let $a,b$ be nonzero numbers. Every solution of $F(x,y)=a$, $G(x,y)=b$ with $x\ne0$ has the form $(x,tx)$, where
 $$x^mF(1,t)=a\quad\text{and}\quad x^nG(1,t)=b.$$
 1. If $m=n$, the direction satisfies the homogeneous equation $bF(1,t)-aG(1,t)=0$, and each admissible $t$ gives $x^m=\frac a{F(1,t)}$.
@@ -178,7 +178,7 @@ Raise the second degree from $3$ to $4$. The difference $k=2$ is now even, and e
 
 The numbers $p=2^x$ and $q=2^{-x}$ look like two unknowns, but they always satisfy $pq=1$, so the point $(p,q)$ lies on one branch of a hyperbola. An expression that treats $p$ and $q$ alike is a function of $u=p+q$ alone: for instance $4^x+4^{-x}=p^2+q^2=u^2-2$. So an equation in $4^x$, $2^x$ and their reciprocals may become a quadratic in $u$. But $u$ is a number plus its reciprocal, so {{ref:lifts}} with $a=1$ already tells us which values of $u$ occur and how often.
 
-:::theorem expo | Exponential pairs | preimages of $b^x\pm b^{-x}$
+:::theorem expo | Exponential pairs | ; preimages of $b^x\pm b^{-x}$
 Let $b>0$ and $b\ne1$.
 1. The equation $b^x+b^{-x}=u$ has two real solutions if $u>2$, one ($x=0$) if $u=2$, and none if $u<2$. The two solutions are $x$ and $-x$.
 2. The equation $b^x-b^{-x}=v$ has exactly one real solution for every real $v$.
@@ -248,7 +248,7 @@ Asking for the number of positive solutions instead of their sum changes what ea
 
 A product of four linear factors is a quartic, but it can sometimes be written as a quadratic in a quadratic. The product $(x+1)(x+4)=x^2+5x+4$ and the product $(x+2)(x+3)=x^2+5x+6$ differ by the constant $2$, because the two pairs have the same sum of shifts, $1+4=2+3$. With $v=x^2+5x+4$ the product of all four factors is $v(v+2)$.
 
-:::theorem pair | Pairing shifted factors | midpoint criterion for four factors
+:::theorem pair | Pairing shifted factors | ; midpoint criterion for four factors
 Let $a,b,c,d$ be numbers with $a+d=b+c$, and let $m=\frac{a+d}2$ be the common midpoint of the two pairs. Then with $y=x+m$,
 $$\begin{gathered}(x+a)(x+b)(x+c)(x+d)\\=\left(y^2-p^2\right)\left(y^2-q^2\right),\\p=\frac{d-a}2,\quad q=\frac{c-b}2.\end{gathered}$$
 Equivalently, with $v=(x+a)(x+d)$ the product is $v\,(v+bc-ad)$. If no two of the shifts have the same sum as the other two, no pairing of the factors gives two quadratics that differ by a constant.

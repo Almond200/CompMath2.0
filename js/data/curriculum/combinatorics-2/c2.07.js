@@ -12,7 +12,7 @@ Stars and bars (C1.3.3) counts distributions with a lower bound on each share: s
 
 This chapter is about such global restrictions: a cap on every share, a line a path may not cross, a rule that one candidate is never behind. Each is handled the same way. Count without the restriction, then count the objects that break it by a bijection with something easy, and subtract. For caps the bijection is a shift, and inclusion–exclusion (C2.2) corrects for objects that break several caps. For paths it is a reflection, which turns every path that touches a forbidden line into an unrestricted path from a different start.
 
-The paths that never cross the diagonal are counted by the __Catalan numbers__, which C2.6.5 computed by a table. Here they get a formula, a recurrence, and a list of objects they count: bracketings, non-crossing handshakes, triangulations, stack sorts. The chapter ends with set partitions, where the objects are labeled and the boxes are not, and with the Stirling numbers that count them.
+The paths that never cross the diagonal are counted by the __Catalan numbers__, which Section C2.6.5 computed by a table. Here they get a formula, a recurrence, and a list of objects they count: bracketings, non-crossing handshakes, triangulations, stack sorts. The chapter ends with set partitions, where the objects are labeled and the boxes are not, and with the Stirling numbers that count them.
 
 ### What you need
 
@@ -29,7 +29,7 @@ The paths that never cross the diagonal are counted by the __Catalan numbers__, 
 
 An upper bound $x_i\le c$ is broken by the solutions with $x_i\ge c+1$, and that is a lower bound, which a shift removes. Several caps can be broken at once, so the broken sets overlap, and inclusion–exclusion counts their union.
 
-:::theorem thm-cap | Bounded stars and bars | bounded stars and bars; stars and bars with upper bounds; capped distribution
+:::theorem thm-cap | Bounded stars and bars | ; bounded stars and bars; stars and bars with upper bounds; capped distribution
 The number of solutions of $x_1+x_2+\dots+x_k=n$ in integers with $0\le x_i\le c$ is
 $$\sum_{j\ge0}(-1)^j\binom kj\binom{n-j(c+1)+k-1}{k-1},$$
 where the sum stops at the last $j$ with $j(c+1)\le n$.
@@ -66,11 +66,11 @@ When the total is close to the largest possible total $kc$, the substitution $x_
 {{item:p-pumac19}}`
     },
     "C2.7.2": {
-      body: String.raw`A lattice path uses unit steps $R=(1,0)$ and $U=(0,1)$; from $(a,b)$ to $(c,d)$ with $c\ge a$ and $d\ge b$ there are $\binom{(c-a)+(d-b)}{c-a}$ of them (C2.5.3). The table of C2.5.3 and C2.6.5 counts paths that avoid any set of points: give the forbidden points $0$. This section counts paths that must stay on one side of a line of slope $1$ by a formula. The count of all paths is easy; the paths that touch the forbidden line are matched with all paths from a different start.
+      body: String.raw`A lattice path uses unit steps $R=(1,0)$ and $U=(0,1)$; from $(a,b)$ to $(c,d)$ with $c\ge a$ and $d\ge b$ there are $\binom{(c-a)+(d-b)}{c-a}$ of them (C2.5.3). The table of Sections C2.5.3 and C2.6.5 counts paths that avoid any set of points: give the forbidden points $0$. This section counts paths that must stay on one side of a line of slope $1$ by a formula. The count of all paths is easy; the paths that touch the forbidden line are matched with all paths from a different start.
 
 The reflection in the line $L:\ y=x+t$ sends $(a,b)$ to $(b-t,\,a+t)$, and it swaps the two step directions: a step $R$ becomes a step $U$ and a step $U$ becomes a step $R$. So it sends lattice paths to lattice paths, and points of $L$ stay where they are.
 
-:::theorem thm-reflect | The reflection principle | reflection principle; reflection method; André's reflection
+:::theorem thm-reflect | The reflection principle | the reflection principle; reflection method; André's reflection
 Let $L$ be the line $y=x+t$ with $t$ an integer, and let $A$ and $B$ be lattice points not on $L$. Let $A'$ be the reflection of $A$ in $L$. The lattice paths from $A$ to $B$ that touch $L$ correspond one to one with the lattice paths from $A'$ to $B$ that touch $L$. If $A$ and $B$ are strictly on opposite sides of $L$, every path from $A'$ to $B$ touches $L$, so the paths from $A$ to $B$ that touch $L$ are as many as all paths from $A'$ to $B$.
 :::
 
@@ -101,9 +101,9 @@ A path can also be the boundary of a region. The next problem looks like a game,
 {{item:p-aime24}}`
     },
     "C2.7.3": {
-      body: String.raw`The paths from $(0,0)$ to $(n,n)$ that never go above the diagonal $y=x$ were counted in C2.6.5 by a table: $1,1,2,5,14$. This section names them, decomposes them, and finds them inside other problems.
+      body: String.raw`The paths from $(0,0)$ to $(n,n)$ that never go above the diagonal $y=x$ were counted in Section C2.6.5 by a table: $1,1,2,5,14$. This section names them, decomposes them, and finds them inside other problems.
 
-:::definition def-catalan | Catalan numbers | Catalan number; Dyck path; balanced parentheses
+:::definition def-catalan | Catalan numbers | ; Catalan number; Dyck path; balanced parentheses
 A __Dyck path__ of semilength $n$ is a lattice path from $(0,0)$ to $(n,n)$ that never goes above the line $y=x$. The __Catalan number__ $C_n$ is the number of Dyck paths of semilength $n$; $C_0=1$ (the empty path).
 :::
 
@@ -145,7 +145,7 @@ A new family of objects is counted by the Catalan numbers when you can prove it,
 {{item:p-prime}}`
     },
     "C2.7.4": {
-      body: String.raw`Multinomial choices were met in C1.4.6. They return here because many distribution problems are multinomial counts in disguise, and the disguise is the point.
+      body: String.raw`Multinomial choices were met in Section C1.4.6. They return here because many distribution problems are multinomial counts in disguise, and the disguise is the point.
 
 :::theorem thm-multi | Multinomial coefficient | multinomial coefficient; words with repeated letters; multinomial theorem
 Let $n=n_1+n_2+\dots+n_k$ with every $n_i\ge0$. The following numbers are all equal to
@@ -197,7 +197,7 @@ $$\begin{gathered}\binom{2n}{n-1}=\binom{2n}{n}\cdot\frac{n}{n+1},\\ \binom{2n}n
 
 The proof used two facts about the boundary: which line is touched by a bad path ($y=x+1$), and where the start reflects to ($(-1,1)$). When the boundary moves, both change, and the subtraction changes with them.
 
-:::corollary cor-shift | Shifted boundary | shifted boundary; paths staying within s of the diagonal
+:::corollary cor-shift | Shifted boundary | ; shifted boundary; paths staying within s of the diagonal
 For $s\ge0$, the paths from $(0,0)$ to $(n,n)$ that never go more than $s$ above the diagonal (never above $y=x+s$) number $\binom{2n}{n}-\binom{2n}{n-s-1}$. More generally, the paths from $(0,0)$ to $(m,n)$ with $n\le m+s$ that never go above $y=x+s$ number $\binom{m+n}{n}-\binom{m+n}{n-s-1}$.
 :::
 
@@ -218,7 +218,7 @@ With $s=0$ and $m=n$ this is {{ref:thm-catalan}}. With $s=0$ and $m\ge n$ it giv
     "C2.7.6": {
       body: String.raw`A vote count is a path: a vote for $A$ is a step $R$, a vote for $B$ a step $U$, and "after every vote" is "at every point of the path". The reflection of {{ref:thm-reflect}} counts the orders in which one candidate leads; this section collects the forms the question takes, because the boundary conventions decide which line is reflected in.
 
-:::theorem thm-ballot | Ballot theorem | ballot theorem; ballot problem; Bertrand's ballot theorem
+:::theorem thm-ballot | Ballot theorem | the ballot theorem; ballot problem; Bertrand's ballot theorem
 Suppose $A$ receives $a$ votes and $B$ receives $b$ votes, with $a\ge b$, and the votes are counted one at a time.
 (a) The orders in which $A$ is never behind $B$ number $\binom{a+b}{b}-\binom{a+b}{b-1}=\frac{a-b+1}{a+1}\binom{a+b}{b}$.
 (b) If $a>b$, the orders in which $A$ is strictly ahead after every vote number $\binom{a+b-1}{b}-\binom{a+b-1}{b-1}=\frac{a-b}{a+b}\binom{a+b}{a}$.
@@ -258,7 +258,7 @@ The difference between "never behind" and "strictly ahead" is one vote. A sequen
 
 The two answers differ because of what is forgotten. Named rooms remember which group is which; unnamed groups forget it. Every split into two unnamed nonempty groups comes from exactly $2!$ assignments to named rooms, and the count of assignments is the count of onto functions, so dividing by $2!$ is exact.
 
-:::definition def-stirling | Stirling numbers of the second kind | Stirling number of the second kind; set partition; Bell number
+:::definition def-stirling | Stirling numbers of the second kind | ; Stirling number of the second kind; set partition; Bell number
 A __partition__ of a set is a collection of nonempty, pairwise disjoint subsets, its __blocks__, whose union is the set. The __Stirling number of the second kind__ $S(n,k)$ is the number of partitions of an $n$-element set into $k$ blocks. The __Bell number__ $B_n=\sum_k S(n,k)$ counts all partitions of an $n$-element set.
 :::
 
@@ -270,7 +270,7 @@ __Proof.__ Look at the last element, $n$. Either it is a block by itself, and re
 
 For the onto functions: an onto function to $\{1,\dots,k\}$ determines a partition of the domain into $k$ blocks, the sets of elements with the same value, and labels the blocks by the values, all different. Conversely a partition into $k$ blocks and an assignment of the $k$ values to the $k$ blocks, in $k!$ ways, give an onto function. So there are $k!\,S(n,k)$. $\square$
 
-Comparing with the inclusion–exclusion count of onto functions in C2.2.3 gives a formula, $S(n,k)=\frac1{k!}\sum_j(-1)^j\binom kj(k-j)^n$, but for small cases the recurrence is quicker:
+Comparing with the inclusion–exclusion count of onto functions in Section C2.2.3 gives a formula, $S(n,k)=\frac1{k!}\sum_j(-1)^j\binom kj(k-j)^n$, but for small cases the recurrence is quicker:
 
 | $n$ | $k=1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $B_n$ |
 | $1$ | $1$ | | | | | | | $1$ |
@@ -293,7 +293,7 @@ Putting $n$ objects into $k$ boxes with no box empty has four versions, accordin
 | labeled | unlabeled | set partitions | $S(n,k)$ | $7$ |
 | identical | unlabeled | integer partitions of $n$ into $k$ parts | no simple formula | $2$ |
 
-Distinct objects in unlabeled groups is not stars and bars, which is for identical objects. Integer partitions, the last row, are counted by generating functions in C2.8.4. Allowing empty boxes adds up the rows for $1,2,\dots,k$ nonempty boxes when the boxes are unlabeled; when they are labeled, it is stars and bars ($\binom{n+k-1}{k-1}$) or all functions ($k^n$).
+Distinct objects in unlabeled groups is not stars and bars, which is for identical objects. Integer partitions, the last row, are counted by generating functions in Section C2.8.4. Allowing empty boxes adds up the rows for $1,2,\dots,k$ nonempty boxes when the boxes are unlabeled; when they are labeled, it is stars and bars ($\binom{n+k-1}{k-1}$) or all functions ($k^n$).
 
 {{item:ex-lehigh12}}
 
@@ -580,7 +580,7 @@ The remainder is $16$.`
       kind: "checkpoint",
       q: String.raw`Compute $C_6$ from the formula.`,
       answer: "132",
-      solution: String.raw`$C_6=\frac17\binom{12}6=\frac{924}{7}=132$, as in the table of C2.7.3.`
+      solution: String.raw`$C_6=\frac17\binom{12}6=\frac{924}{7}=132$, as in the table of Section C2.7.3.`
     },
     "ex-shift": {
       kind: "example",

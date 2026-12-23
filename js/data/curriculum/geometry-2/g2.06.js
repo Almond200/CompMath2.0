@@ -69,7 +69,7 @@ __Proof.__ If $B=0$ the line is vertical, $x=-\tfrac CA$, and the distance is $\
 
 For the origin and $3x+4y-12=0$ it gives $\tfrac{|-12|}{5}=\tfrac{12}5$, as in {{ref:c-origin}}.
 
-:::corollary cor-parallel | Distance between parallel lines | parallel-line distance
+:::corollary cor-parallel | Distance between parallel lines | ; parallel-line distance
 The parallel lines $Ax+By+C_1=0$ and $Ax+By+C_2=0$ are $\dfrac{\left|C_1-C_2\right|}{\sqrt{A^2+B^2}}$ apart.
 :::
 
@@ -236,7 +236,7 @@ The midpoint $(1,-1)$ is at distance $1$ from $(1,0)$, the midpoint of the segme
 
 {{fig:chord-midpoints}}
 
-:::theorem thm-midpoints | The midpoints of chords through a point | chord-midpoint locus
+:::theorem thm-midpoints | The midpoints of chords through a point | ; chord-midpoint locus
 Let $P$ be a point inside a circle with center $C$, $P\ne C$. The midpoints of the chords through $P$ form the circle with diameter $CP$.
 :::
 
@@ -317,7 +317,7 @@ Lines are linear equations; they are parallel or perpendicular according to thei
 
 ### Where this goes next
 
-Put $A=(0,0)$ and $B=(c,0)$. If $AC=b$ and $\angle BAC=\theta$ is acute, choose $C=(b\cos\theta,b\sin\theta)$ above the axis. The distance formula gives $BC^2=(c-b\cos\theta)^2+b^2\sin^2\theta$. Expanding gives $BC^2=b^2+c^2-2bc\cos\theta$. What changes when the foot of the altitude moves past $A$? G2.7 explains how the sign of the projection takes care of that case.
+Put $A=(0,0)$ and $B=(c,0)$. If $AC=b$ and $\angle BAC=\theta$ is acute, choose $C=(b\cos\theta,b\sin\theta)$ above the axis. The distance formula gives $BC^2=(c-b\cos\theta)^2+b^2\sin^2\theta$. Expanding gives $BC^2=b^2+c^2-2bc\cos\theta$. What changes when the foot of the altitude moves past $A$? Chapter G2.7 explains how the sign of the projection takes care of that case.
 
 Chapter G2.7 extends trigonometric ratios to all triangles: the laws of sines and cosines. Chapter G3.3 uses common tangents and the radical axis strategically.
 
@@ -384,7 +384,7 @@ __Solving.__ With $b=a$: $a+10=5a-2$, so $a=3$ and $c=13$, choice (E). (Check: $
       title: "A parallel line at a given distance",
       solution: String.raw`__The form.__ A line parallel to $y=\tfrac34x+6$ is $y=\tfrac34x+c$. Write both in general form with the same coefficients: $3x-4y+24=0$ and $3x-4y+4c=0$.
 
-__The distance.__ By the {{ref:cor-parallel}}, $\dfrac{|24-4c|}{5}=4$, so $|6-c|=5$ and $c=1$ or $c=11$. Only $c=1$ is offered: choice (A).
+__The distance.__ By {{ref:cor-parallel}}, $\dfrac{|24-4c|}{5}=4$, so $|6-c|=5$ and $c=1$ or $c=11$. Only $c=1$ is offered: choice (A).
 
 {{fig:ahsme63}}
 
@@ -600,7 +600,7 @@ __A check.__ The circle meets the axis at $(2,0)$ and $(6,0)$; for both, the dis
     "p-ahsme75": {
       kind: "practice", slug: "1975-ahsme-11",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-midpoints}}, the midpoints form the whole circle with diameter $CP$, where $C$ is the center of $K$: choice (E). (The chord perpendicular to $CP$ has midpoint $P$, and the diameter through $P$ has midpoint $C$, so no point is missing.)`
+      solution: String.raw`By {{ref:thm-midpoints}}, the midpoints form the whole circle with diameter $CP$, where $C$ is the center of $K$: choice (E). (The chord perpendicular to $CP$ has midpoint $P$, and the diameter through $P$ has midpoint $C$, so no point is missing.)`
     },
     "p-midlocus": {
       kind: "practice",

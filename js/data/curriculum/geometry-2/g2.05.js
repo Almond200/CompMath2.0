@@ -98,7 +98,7 @@ The inequality gives a bound, and the cyclic case shows the bound is reached. Th
     "G2.5.3": {
       body: String.raw`Section G2.5.2 found that equality in Ptolemy's inequality comes exactly when the auxiliary point $E$ lands on the diagonal. So suppose the six lengths of a convex quadrilateral satisfy Ptolemy's equation. Must it be cyclic?
 
-:::theorem thm-ptolemy-converse | Converse of Ptolemy's theorem | Ptolemy test
+:::theorem thm-ptolemy-converse | Converse of Ptolemy's theorem | converse of Ptolemy's theorem
 If a convex quadrilateral $ABCD$ satisfies $AC\cdot BD=AB\cdot CD+AD\cdot BC$, then it is cyclic.
 :::
 

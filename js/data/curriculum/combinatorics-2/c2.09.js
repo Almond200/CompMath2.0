@@ -27,7 +27,7 @@ Section C2.9.1 turns a staged experiment into a tree and proves the two rules fo
 
 A family of events $H_1,\dots,H_k$ is a __partition__ of the sample space if the events are disjoint and their union is everything: exactly one of them happens. In a tree, the first-stage branches form a partition.
 
-:::theorem thm-total | Total probability | law of total probability; partition of the sample space; conditioning on the first stage
+:::theorem thm-total | Total probability | the law of total probability; partition of the sample space; conditioning on the first stage
 Let $H_1,\dots,H_k$ be a partition of the sample space with every $P(H_i)>0$. For every event $E$,
 $$P(E)=\sum_{i=1}^{k}P(E\mid H_i)\,P(H_i).$$
 :::
@@ -36,7 +36,7 @@ __Proof.__ The events $E\cap H_i$ are disjoint, since the $H_i$ are, and their u
 
 In words: average the conditional probabilities, weighted by the probabilities of the cases. On a tree, add the products along the paths that end in $E$.
 
-:::theorem thm-bayes | Bayes' theorem | Bayes; prior; likelihood; posterior; inverse probability
+:::theorem thm-bayes | Bayes' theorem | Bayes' theorem; prior; likelihood; posterior; inverse probability
 Let $H_1,\dots,H_k$ be a partition with every $P(H_i)>0$, and let $P(E)>0$. Then for each $j$,
 $$P(H_j\mid E)=\frac{P(E\mid H_j)\,P(H_j)}{\sum_{i=1}^{k}P(E\mid H_i)\,P(H_i)}.$$
 :::
@@ -78,16 +78,16 @@ Total probability can also be read backwards. When one of the conditional probab
 
 A sequence of __Bernoulli trials__ is a sequence of independent trials, each a success with the same probability $p$ and a failure with probability $q=1-p$: tosses of one coin, rolls of one die watching for a six, draws from an urn with the ball put back each time.
 
-:::theorem thm-binom | Binomial distribution | binomial probability; Bernoulli trials; exactly k successes
+:::theorem thm-binom | Binomial distribution | ; binomial probability; Bernoulli trials; exactly k successes
 In $n$ Bernoulli trials with success probability $p$, the number $X$ of successes satisfies
 $$P(X=k)=\binom nk p^k q^{n-k}\qquad(k=0,1,\dots,n).$$
 :::
 
 __Proof.__ An outcome is a string of $n$ letters S and F. By independence, a string with $k$ letters S has probability $p^kq^{n-k}$, whatever the positions of the S's. There are $\binom nk$ such strings and they are disjoint outcomes, so their probabilities add. $\square$
 
-The probabilities add up to $(p+q)^n=1$ by the binomial theorem; in the language of C2.8, $(q+px)^n$ is the generating function of $X$. The ratio of consecutive terms is what most problems need.
+The probabilities add up to $(p+q)^n=1$ by the binomial theorem; in the language of Chapter C2.8, $(q+px)^n$ is the generating function of $X$. The ratio of consecutive terms is what most problems need.
 
-:::corollary cor-ratio | Consecutive binomial probabilities | ratio of binomial probabilities; most likely number of successes; mode
+:::corollary cor-ratio | Consecutive binomial probabilities | ; ratio of binomial probabilities; most likely number of successes; mode
 For $0\le k<n$ and $0<p<1$,
 $$\frac{P(X=k+1)}{P(X=k)}=\frac{n-k}{k+1}\cdot\frac pq.$$
 So $P(X=k+1)>P(X=k)$ exactly when $k<(n+1)p-1$: the probabilities rise and then fall, and the most likely number of successes is $\lfloor(n+1)p\rfloor$ (two values tie when $(n+1)p$ is an integer).
@@ -103,7 +103,7 @@ __Proof.__ Divide the two formulas of {{ref:thm-binom}}: $\binom n{k+1}\big/\bin
 
 When the draws are made __without replacement__ the trials are no longer independent: after a red ball is drawn, red is less likely. The count of successes then has a different distribution.
 
-:::theorem thm-hyper | Hypergeometric distribution | sampling without replacement; drawing a handful; lottery
+:::theorem thm-hyper | Hypergeometric distribution | ; sampling without replacement; drawing a handful; lottery
 An urn holds $N$ balls, $K$ of them red. If $n$ balls are drawn without replacement, the number $X$ of red balls drawn satisfies
 $$P(X=k)=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}.$$
 :::
@@ -116,7 +116,7 @@ The two models are easy to confuse because they agree on average: in both, the e
 
 Without replacement the counts are more concentrated near the average: a red draw makes the next red draw less likely, and a blue draw makes it more likely, so extreme counts are rarer. When the urn is large compared with the number of draws, removing a few balls hardly changes the proportions, and the two models nearly agree.
 
-Conditioning on a count works as in C2.9.1, with the counts of {{ref:thm-hyper}} in place of a tree.
+Conditioning on a count works as in Section C2.9.1, with the counts of {{ref:thm-hyper}} in place of a tree.
 
 {{item:ex-aime24}}
 
@@ -133,7 +133,7 @@ Conditioning on a count works as in C2.9.1, with the counts of {{ref:thm-hyper}}
     "C2.9.3": {
       body: String.raw`When the outcomes of an experiment are equally likely, conditioning keeps them equally likely, and a conditional probability becomes a count.
 
-:::theorem thm-condcount | Conditioning a uniform model | conditional probability as a ratio of counts; restricting the sample space
+:::theorem thm-condcount | Conditioning a uniform model | ; conditional probability as a ratio of counts; restricting the sample space
 Let the sample space $\Omega$ be finite with all outcomes equally likely, and let $B\subseteq\Omega$ be nonempty. Given $B$, every outcome in $B$ has probability $\frac1{|B|}$, and for every event $A$,
 $$P(A\mid B)=\frac{|A\cap B|}{|B|}.$$
 :::
@@ -144,7 +144,7 @@ The theorem is only as good as the choice of $\Omega$. Given that three dice tot
 
 The second tool is symmetry between positions.
 
-:::theorem thm-exch | Exchangeable positions | symmetry of positions; random order; the k-th draw is like the first
+:::theorem thm-exch | Exchangeable positions | ; symmetry of positions; random order; the k-th draw is like the first
 Put a finite collection of objects, some possibly alike, in a uniformly random order.
 
 (a) For any $k$ positions $i_1,\dots,i_k$, the objects found in those positions, read in that order, have the same distribution as the objects in positions $1,\dots,k$.
@@ -160,7 +160,7 @@ Drawing balls one at a time without replacement is putting them in a random orde
 
 A third tool removes the trials that do not matter.
 
-:::lemma lem-first | The first relevant outcome | ignoring irrelevant trials; first occurrence among several outcomes; races
+:::lemma lem-first | The first relevant outcome | ; ignoring irrelevant trials; first occurrence among several outcomes; races
 Repeat an experiment independently until an outcome in the event $A$ occurs, where $P(A)>0$. For $B\subseteq A$, the probability that this first outcome in $A$ lies in $B$ is
 $$\frac{P(B)}{P(A)}.$$
 :::
@@ -186,7 +186,7 @@ So the trials outside $A$ can be ignored: what decides the question is a single 
     "C2.9.4": {
       body: String.raw`A number chosen at random from an interval, or a point chosen at random in a region, is a continuous choice: each single value has probability $0$, and probability is length, area or volume instead of a count.
 
-:::definition def-uniform | Uniform choice in a region | geometric probability; uniform distribution; area ratio
+:::definition def-uniform | Uniform choice in a region | ; geometric probability; uniform distribution; area ratio
 A point is chosen __uniformly at random__ in a region $R$ of positive, finite area if, for every region $A\subseteq R$,
 $$P(\text{the point lies in }A)=\frac{\operatorname{area}(A)}{\operatorname{area}(R)}.$$
 On an interval or a curve, length takes the place of area; in space, volume.
@@ -225,9 +225,9 @@ The next examples show the area method, and then one question with three differe
 {{item:p-amc03}}`
     },
     "C2.9.5": {
-      body: String.raw`In C2.9.1 the evidence was one outcome. Often it is several: a die is chosen and rolled twice, a box is chosen and two balls are drawn. The hidden source (the die, the box) is a partition $H_1,\dots,H_k$ with prior probabilities, and the evidence $O$ is the whole record of what was seen.
+      body: String.raw`In Section C2.9.1 the evidence was one outcome. Often it is several: a die is chosen and rolled twice, a box is chosen and two balls are drawn. The hidden source (the die, the box) is a partition $H_1,\dots,H_k$ with prior probabilities, and the evidence $O$ is the whole record of what was seen.
 
-:::theorem thm-update | Updating on several observations | sequential updating; posterior after repeated draws; predictive probability
+:::theorem thm-update | Updating on several observations | ; sequential updating; posterior after repeated draws; predictive probability
 Let $H_1,\dots,H_k$ be a partition with every $P(H_i)>0$, and let $O=O_1\cap\cdots\cap O_t$ be observations with $P(O)>0$.
 
 (a) $P(H_j\mid O)$ is proportional to $P(H_j)\,P(O\mid H_j)$. If the observations are independent given each $H_j$, then $P(O\mid H_j)=P(O_1\mid H_j)\cdots P(O_t\mid H_j)$.
@@ -266,9 +266,9 @@ As a final check on any such computation, the posterior probabilities of the hyp
 {{item:p-hmmt19}}`
     },
     "C2.9.6": {
-      body: String.raw`In C2.9.2 the number of trials was fixed and the number of successes random. Now turn it around: repeat Bernoulli trials until a success, or until the $r$th success, and ask how many trials it takes.
+      body: String.raw`In Section C2.9.2 the number of trials was fixed and the number of successes random. Now turn it around: repeat Bernoulli trials until a success, or until the $r$th success, and ask how many trials it takes.
 
-:::theorem thm-geom | Geometric distribution | waiting for the first success; first success; memoryless
+:::theorem thm-geom | Geometric distribution | ; waiting for the first success; first success; memoryless
 In Bernoulli trials with success probability $p>0$, let $T$ be the number of the trial on which the first success occurs. Then
 $$\begin{gathered}P(T=k)=q^{k-1}p\quad(k\ge1),\\ P(T>k)=q^k\quad(k\ge0),\end{gathered}$$
 and $T$ is __memoryless__: $P(T>m+n\mid T>m)=P(T>n)$ for all $m,n\ge0$.
@@ -280,7 +280,7 @@ Read the prompt carefully. "The number of rolls" is $T$, which starts at $1$; "t
 
 {{item:c-geo}}
 
-:::theorem thm-negbin | Negative binomial distribution | waiting for the r-th success; trial of the r-th success; first to n wins
+:::theorem thm-negbin | Negative binomial distribution | ; waiting for the r-th success; trial of the r-th success; first to n wins
 In Bernoulli trials with success probability $p$, let $T_r$ be the number of the trial on which the $r$th success occurs. Then
 $$P(T_r=k)=\binom{k-1}{r-1}p^rq^{k-r}\qquad(k\ge r),$$
 and $T_r\le k$ exactly when the first $k$ trials contain at least $r$ successes.
@@ -298,7 +298,7 @@ A __series__ in which the first team to win $n$ games wins is the race of two ne
 
 {{item:ex-aime09b}}
 
-When two players take turns until someone succeeds, {{ref:lem-first}} applied to whole rounds decides it in one line: ignore the rounds in which nobody succeeds. The expected number of trials, $\frac1p$ for the first success, is a question about expectation and belongs to C2.10.
+When two players take turns until someone succeeds, {{ref:lem-first}} applied to whole rounds decides it in one line: ignore the rounds in which nobody succeeds. The expected number of trials, $\frac1p$ for the first success, is a question about expectation and belongs to Chapter C2.10.
 
 ### Practice
 
@@ -333,7 +333,7 @@ A staged experiment is a tree whose path probabilities are products. The probabi
 
 ### Where this goes next
 
-Chapter C2.10 adds expectation: indicators and linearity give averages without distributions, and expected waiting times use the states of C2.6. Volume III returns to conditional samples and Bayesian reasoning (C3.9) and to absorbing Markov chains (C3.10).
+Chapter C2.10 adds expectation: indicators and linearity give averages without distributions, and expected waiting times use the states of Chapter C2.6. Volume III returns to conditional samples and Bayesian reasoning (C3.9) and to absorbing Markov chains (C3.10).
 
 ### Reference cards
 

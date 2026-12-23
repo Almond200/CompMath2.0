@@ -152,7 +152,7 @@ __Proof.__ 1. A placement of $k$ rooks either avoids $c$ (a placement on $B-c$) 
 
 3. Mark $k$ of the cells of $B$ that a permutation uses: a placement of $k$ non-attacking rooks on $B$ ($r_k(B)$ ways) completed to a permutation in $(n-k)!$ ways. So the marked count is $S_k=r_k(B)(n-k)!$, and part 2 of {{ref:marked}} gives the exact counts. $\square$
 
-Derangements are the board of the $n$ diagonal cells, with $r_k=\binom nk$; part 3 then gives the formula of C2.2.6.
+Derangements are the board of the $n$ diagonal cells, with $r_k=\binom nk$; part 3 then gives the formula of Section C2.2.6.
 
 {{item:e-hmmt04}}
 

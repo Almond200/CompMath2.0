@@ -9,11 +9,11 @@ What decides the gain is not the zeros but the digits in front of them. Write $x
 
 {{item:c-open}}
 
-This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing else in this chapter before the Challenge Problems depends on Section 6, and of those only {{ref:h-aime25}} uses it; N3.5.3 builds on its lifting rule.
+This chapter is about the exact power of a prime that divides a number: its __valuation__. Number Theory II proved the rules for $v_p$ of a product and of a sum with distinct valuations, Legendre's formula for $v_p(n!)$, Kummer's theorem on carries, Lucas's theorem and the lifting lemma for $v_p\left(a^n-b^n\right)$ (N2.5). Here we go one step further each time. Section 1 handles sums whose smallest valuations tie, including fractions such as $1+\frac12+\dots+\frac1n$. Section 2 finds the unit left in $n!$ after the primes $p$ are removed, which gives the last nonzero digit, and counts the entries of a row of Pascal's triangle by their valuation. Section 3 turns the lifting lemma into the exact order of a unit modulo $p^k$. Section 4 finds the common factors of $a^m+1$ and $a^n+1$. Section 5 optimizes over factorials and binomial coefficients, and Section 6, an extension, lifts solutions of $x^j\equiv c$ from $p^k$ to $p^{k+1}$ and counts them. Nothing else in this chapter before the Challenge Problems depends on Section 6, and of those only {{ref:h-aime25}} uses it; Section N3.5.3 builds on its lifting rule.
 
 ### What you need
 
-The chapter leans on N2.5 throughout, on the order of a unit (N2.2.3) and on N3.2's results on $a^n\equiv-1$ and on the product of the units.
+The chapter builds on Chapter N2.5 throughout, on the order of a unit (N2.2.3) and on the results of Chapter N3.2 on $a^n\equiv-1$ and on the product of the units.
 
 - $v_p(ab)=v_p(a)+v_p(b)$, and $v_p(a+b)=\min\big(v_p(a),v_p(b)\big)$ when the two valuations differ (N2.5.1).
 - Legendre's formula: $v_p(n!)=\sum_{i\ge1}\lfloor n/p^i\rfloor=\dfrac{n-s_p(n)}{p-1}$, where $s_p(n)$ is the sum of the base-$p$ digits of $n$ (N2.5.2).
@@ -287,7 +287,7 @@ The values of $k$ that reach the maximum are counted column by column, as in {{r
     "N3.3.6": {
       body: String.raw`### One more digit
 
-__Extension.__ The rest of this chapter does not use this section, apart from {{ref:h-aime25}}. N3.5.3 builds on its lifting rule to count square roots modulo $p^k$.
+__Extension.__ The rest of this chapter does not use this section, apart from {{ref:h-aime25}}. Section N3.5.3 builds on its lifting rule to count square roots modulo $p^k$.
 
 Suppose $x$ solves $x^j\equiv c\pmod{p^k}$. Which of the $p$ numbers $x+tp^k$, $0\le t<p$, solve it modulo $p^{k+1}$?
 
@@ -304,7 +304,7 @@ Case 1 is the usual situation for a unit $x$ and $p\nmid j$, and then the number
 
 ### Images and fibres
 
-The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has: the size of its __fibre__, the set of $x$ that map to it. These are different questions: the image can be small while each fibre is large.
+The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then Section N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has: the size of its __fibre__, the set of $x$ that map to it. These are different questions: the image can be small while each fibre is large.
 
 {{item:e-cube}}
 

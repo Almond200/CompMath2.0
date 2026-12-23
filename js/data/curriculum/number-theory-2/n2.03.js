@@ -26,7 +26,7 @@ Chapter N2.2 looked at the powers of one residue at a time. This chapter looks a
     "N2.3.1": {
       body: String.raw`The pairing in the opening needs one fact: which residues are their own inverses.
 
-:::lemma lem-selfinv | Self-inverse residues modulo a prime | self-inverse residues
+:::lemma lem-selfinv | Self-inverse residues modulo a prime | ; self-inverse residues
 If $p$ is prime, then $x^2\equiv1\pmod p$ exactly when $x\equiv1$ or $x\equiv-1\pmod p$.
 :::
 
@@ -73,7 +73,7 @@ If $p$ is an odd prime and $0\le k\le p-1$, then $k!\,(p-1-k)!\equiv(-1)^{k+1}\p
 $$\begin{aligned}&2^0,2^1,\dots,2^{11}\\&\qquad\equiv1,\ 2,\ 4,\ 8,\ 3,\ 6,\ 12,\ 11,\ 9,\ 5,\ 10,\ 7,\end{aligned}$$
 so $2$ has order $12$. Its square $4$ runs through every second term and returns after $6$ steps; $2^3=8$ returns after $4$; $2^8=9$ after $3$, because $8\cdot3=24$ is the first multiple of $8$ that $12$ divides.
 
-:::theorem thm-ordpow | Order of a power | order of a power
+:::theorem thm-ordpow | Order of a power | ; order of a power
 If $\operatorname{ord}_m(a)=d$, then $\operatorname{ord}_m\!\left(a^k\right)=\dfrac d{\gcd(d,k)}$ for every $k\ge1$.
 :::
 
@@ -87,7 +87,7 @@ In particular $a^k$ has the same order $d$ as $a$ exactly when $\gcd(k,d)=1$, an
 
 Orders control which primes can divide $a^n-1$ or $a^n+1$. If a prime $q\nmid a$ divides $a^n-1$, then $\operatorname{ord}_q(a)\mid n$, and also $\operatorname{ord}_q(a)\mid q-1$ by Fermat.
 
-:::corollary cor-primediv | Primes dividing a^(2^k) + 1 | prime divisors of a power plus one
+:::corollary cor-primediv | Primes dividing a^(2^k) + 1 | ; prime divisors of a power plus one
 Let $q$ be an odd prime with $q\mid a^{2^k}+1$. Then $\operatorname{ord}_q(a)=2^{k+1}$, and so $q\equiv1\pmod{2^{k+1}}$.
 :::
 
@@ -112,19 +112,19 @@ The same reasoning applies to any exponent: a prime $q$ with $\operatorname{ord}
     "N2.3.3": {
       body: String.raw`Modulo $7$ the powers of $3$ are $3,2,6,4,5,1$: every unit appears. Modulo $13$ the powers of $2$ above also reach all $12$ units. A residue whose powers reach every unit is the most useful residue there is, because every unit can then be written as a power of it.
 
-Later chapters use such a residue: N2.4.3 counts the residues of each order modulo a prime, N2.6.3 finds which primes divide $n^2+n+1$, and N2.10.4 explains the rotations of a repeating decimal block. Each of them needs only the definition and {{ref:thm-primroot}}.
+Later chapters use such a residue: Section N2.4.3 counts the residues of each order modulo a prime, Section N2.6.3 finds which primes divide $n^2+n+1$, and Section N2.10.4 explains the rotations of a repeating decimal block. Each of them needs only the definition and {{ref:thm-primroot}}.
 
-:::definition def-primroot | Primitive root | primitive root
+:::definition def-primroot | Primitive root | ; primitive root
 Let $p$ be prime. A __primitive root__ modulo $p$ is an integer $g$ with $\operatorname{ord}_p(g)=p-1$. Then $g^0,g^1,\dots,g^{p-2}$ are the $p-1$ units modulo $p$, each once.
 :::
 
 The powers are all different because $g^i\equiv g^j$ forces $i\equiv j\pmod{p-1}$ (N2.2.3), and there are $p-1$ of them. Not every modulus has such an element. Modulo $8$ the units are $1,3,5,7$, and each squares to $1$; no unit has order $4$. For primes, the answer is always yes.
 
-:::theorem thm-primroot | Every prime has a primitive root | existence of primitive roots
+:::theorem thm-primroot | Every prime has a primitive root | ; existence of primitive roots
 For every prime $p$ there is a primitive root modulo $p$. If $g$ is one, the primitive roots are exactly the $g^k$ with $1\le k\le p-1$ and $\gcd(k,p-1)=1$.
 :::
 
-The existence is a theorem of algebra whose proof is outside this curriculum; we use it as a stated result. The second sentence follows from the {{ref:thm-ordpow}}: $g^k$ has order $\frac{p-1}{\gcd(p-1,k)}$, which is $p-1$ exactly when $\gcd(k,p-1)=1$. So modulo $13$ there are four primitive roots, $2^1,2^5,2^7,2^{11}\equiv2,6,11,7$, and Chapter N2.4 names the count $\varphi(p-1)$.
+The existence is a theorem of algebra whose proof is outside this curriculum; we use it as a stated result. The second sentence follows from {{ref:thm-ordpow}}: $g^k$ has order $\frac{p-1}{\gcd(p-1,k)}$, which is $p-1$ exactly when $\gcd(k,p-1)=1$. So modulo $13$ there are four primitive roots, $2^1,2^5,2^7,2^{11}\equiv2,6,11,7$, and Chapter N2.4 names the count $\varphi(p-1)$.
 
 ### Testing a candidate
 
@@ -142,7 +142,7 @@ __Proof.__ If $g$ is a primitive root, no exponent below $p-1$ gives $1$. Conver
 
 {{item:c-mod15}}
 
-A primitive root also finishes a question left open in N2.2.2. If $(p-1)\nmid(k-1)$, then $g^{k-1}\not\equiv1$, so $p\nmid g^k-g$: a prime divides $n^k-n$ for every $n$ only when $(p-1)\mid(k-1)$.
+A primitive root also finishes a question left open in Section N2.2.2. If $(p-1)\nmid(k-1)$, then $g^{k-1}\not\equiv1$, so $p\nmid g^k-g$: a prime divides $n^k-n$ for every $n$ only when $(p-1)\mid(k-1)$.
 
 ### Practice
 
@@ -151,7 +151,7 @@ A primitive root also finishes a question left open in N2.2.2. If $(p-1)\nmid(k-
 {{item:p-pr41}}`
     },
     "N2.3.4": {
-      body: String.raw`Fix a primitive root $g$ modulo $p$. Every unit $a$ is $g^t$ for exactly one $t$ in $0\le t\le p-2$; this $t$ is the __index__ (or discrete logarithm) of $a$, written $\operatorname{ind}_g a$. Modulo $13$ with $g=2$, the table of powers in N2.3.2 read backward gives the indices:
+      body: String.raw`Fix a primitive root $g$ modulo $p$. Every unit $a$ is $g^t$ for exactly one $t$ in $0\le t\le p-2$; this $t$ is the __index__ (or discrete logarithm) of $a$, written $\operatorname{ind}_g a$. Modulo $13$ with $g=2$, the table of powers in Section N2.3.2 read backward gives the indices:
 $$\begin{gathered}\begin{array}{c|cccccc}a&1&2&3&4&5&6\\\hline\operatorname{ind}_2a&0&1&4&2&9&5\end{array}\\[8pt]\begin{array}{c|cccccc}a&7&8&9&10&11&12\\\hline\operatorname{ind}_2a&11&3&8&10&7&6\end{array}\end{gathered}$$
 
 Since $g^sg^t=g^{s+t}$ and exponents of $g$ matter only modulo $p-1$,
@@ -160,13 +160,13 @@ Multiplication modulo $p$ becomes addition modulo $p-1$, as logarithms turn prod
 
 ### Solving $x^k\equiv a$
 
-Write $x=g^t$ and $a=g^s$. Then $x^k\equiv a$ becomes the linear congruence $kt\equiv s\pmod{p-1}$, which N2.1.2 solves completely.
+Write $x=g^t$ and $a=g^s$. Then $x^k\equiv a$ becomes the linear congruence $kt\equiv s\pmod{p-1}$, which Section N2.1.2 solves completely.
 
-:::theorem thm-kth | Solutions of x^k ≡ a modulo a prime | counting k-th roots
+:::theorem thm-kth | Solutions of x^k ≡ a modulo a prime | ; counting k-th roots
 Let $p$ be prime, $p\nmid a$, and $e=\gcd(k,p-1)$. The congruence $x^k\equiv a\pmod p$ has exactly $e$ solutions if $e\mid\operatorname{ind}_ga$, and none otherwise. In particular $x^k\equiv1$ has exactly $e$ solutions, there are $\frac{p-1}e$ nonzero $k$-th powers modulo $p$, and if $\gcd(k,p-1)=1$ every residue has exactly one $k$-th root.
 :::
 
-__Proof.__ A solution is a unit, $x=g^t$, so the solutions correspond to the solutions $t$ modulo $p-1$ of $kt\equiv\operatorname{ind}a$, which number $e$ or $0$ by N2.1.2. For $a=1$ the index is $0$ and $e\mid0$. The nonzero $k$-th powers are the $a$ with $e\mid\operatorname{ind}a$: one index in every $e$. The residue $x\equiv0$ is a solution only of $x^k\equiv0$, and is counted separately. $\square$
+__Proof.__ A solution is a unit, $x=g^t$, so the solutions correspond to the solutions $t$ modulo $p-1$ of $kt\equiv\operatorname{ind}a$, which number $e$ or $0$ (N2.1.2). For $a=1$ the index is $0$ and $e\mid0$. The nonzero $k$-th powers are the $a$ with $e\mid\operatorname{ind}a$: one index in every $e$. The residue $x\equiv0$ is a solution only of $x^k\equiv0$, and is counted separately. $\square$
 
 {{item:ex-x3}}
 
@@ -176,7 +176,7 @@ __Proof.__ A solution is a unit, $x=g^t$, so the solutions correspond to the sol
 
 A primitive root also evaluates sums of powers over all residues.
 
-:::theorem thm-powersum | Sums of k-th powers modulo p | power sums
+:::theorem thm-powersum | Sums of k-th powers modulo p | ; power sums
 Let $p$ be prime and $k\ge1$. Then
 $$\begin{aligned}&1^k+2^k+\dots+(p-1)^k\\&\qquad\equiv\begin{cases}-1&\text{if }(p-1)\mid k,\\0&\text{otherwise}\end{cases}\pmod p.\end{aligned}$$
 :::
@@ -196,11 +196,11 @@ __Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv
     "N2.3.5": {
       body: String.raw`Wilson's theorem is the product of all units modulo a prime. For a composite modulus the same pairing works, but more residues can be their own inverses. Modulo $8$ every unit is: $1\cdot3\cdot5\cdot7=105\equiv1$, not $-1$. Modulo $9$ the units are $1,2,4,5,7,8$, and only $1$ and $8$ square to $1$; the product is $\equiv-1$.
 
-:::theorem thm-unitprod | The product of all units | product of the units
+:::theorem thm-unitprod | The product of all units | ; product of the units
 Let $m>2$ and let $s$ be the number of solutions of $x^2\equiv1\pmod m$. The product of all units modulo $m$ is $\equiv-1$ if $s=2$ and $\equiv1$ if $s>2$.
 :::
 
-__Proof.__ Units that are not their own inverses pair off with product $1$, as in Wilson's theorem, so the product of all units is the product of the $s$ solutions of $x^2\equiv1$. These pair off as $\{x,-x\}$: $-x$ is also a solution, and $x\not\equiv-x$, since $2x\equiv0$ would make $x\equiv\frac m2$ (or $0$), which is not a unit for $m>2$. Each pair has product $-x^2\equiv-1$, so the product is $(-1)^{s/2}$. By N2.1.6, $s$ is the product of the counts for the prime powers of $m$: $2$ for each odd prime power, $1,2,4$ for $2,4,2^j$ ($j\ge3$). So $s$ is a power of $2$, and if $s>2$ then $\frac s2$ is even. $\square$
+__Proof.__ Units that are not their own inverses pair off with product $1$, as in Wilson's theorem, so the product of all units is the product of the $s$ solutions of $x^2\equiv1$. These pair off as $\{x,-x\}$: $-x$ is also a solution, and $x\not\equiv-x$, since $2x\equiv0$ would make $x\equiv\frac m2$ (or $0$), which is not a unit for $m>2$. Each pair has product $-x^2\equiv-1$, so the product is $(-1)^{s/2}$. The number $s$ is the product of the counts for the prime powers of $m$ (N2.1.6): $2$ for each odd prime power, $1,2,4$ for $2,4,2^j$ ($j\ge3$). So $s$ is a power of $2$, and if $s>2$ then $\frac s2$ is even. $\square$
 
 So the product is $-1$ exactly when $s=2$, that is for $m=4$, $p^j$ and $2p^j$ ($p$ an odd prime); for every other $m>2$ it is $1$.
 
@@ -242,7 +242,7 @@ Modulo a prime only $\pm1$ are their own inverses ({{ref:lem-selfinv}}), so pair
 
 ### Where this goes next
 
-Chapter N2.4 counts the units, $\varphi(m)$, and names the number of primitive roots $\varphi(p-1)$; N2.6 studies the case $k=2$ of {{ref:thm-kth}}, the quadratic residues, through Euler's criterion; N2.10 uses the order of $10$ for decimal periods.
+Chapter N2.4 counts the units, $\varphi(m)$, and names the number of primitive roots $\varphi(p-1)$; Chapter N2.6 studies the case $k=2$ of {{ref:thm-kth}}, the quadratic residues, through Euler's criterion; Chapter N2.10 uses the order of $10$ for decimal periods.
 
 ### Reference cards
 

@@ -28,7 +28,7 @@ That is the idea of this chapter. We build a large problem from smaller ones of 
     "C1.8.1": {
       body: String.raw`A route from $A$ to $B$ is a word. We write E for a block east and N for a block north. The route in {{ref:fig:bike}} is EENENNE. Every route has four letters E and three letters N, and every such word gives exactly one route. So we only choose the places of the letters N among seven places: $\binom73=35$. Kim needs $35$ days.
 
-:::theorem thm-grid | Shortest paths in a grid | the count of shortest grid paths
+:::theorem thm-grid | Shortest paths in a grid
 The number of shortest paths in a grid from a crossing to the crossing $a$ blocks east and $b$ blocks north is $\binom{a+b}a$.
 :::
 
@@ -111,7 +111,7 @@ A __recurrence__ says how to find a number of a sequence from the numbers before
     "C1.8.3": {
       body: String.raw`A map of towns and roads, a cube with its edges, letters in a pattern: in all of these there are places and connections. We draw a point for each place and a line for each connection.
 
-:::definition def-graph | Graph, walk and path | walks and paths
+:::definition def-graph | Graph, walk and path | ; walks and paths
 A __graph__ consists of points, called vertices, and connections between some of them, called edges. A __walk__ goes from vertex to vertex along edges and may visit a vertex or an edge several times. A walk that visits no vertex twice is a __simple path__. The __length__ is the number of edges we use.
 :::
 
@@ -178,7 +178,7 @@ We start with $s_1=2$ and $d_1=0$.
 $$\begin{array}{c|ccccc}n&1&2&3&4&5\\\hline s_n&2&2&4&6&10\\d_n&0&2&2&4&6\\\hline\text{all}&2&4&6&10&16\end{array}$$
 Let us check it. For $n=3$ only $000$ and $111$ are missing: $8-2=6$. For $n=4$ the words $0000,0001,1000$ and the three with exchanged digits are missing: $16-6=10$. That is right.
 
-:::definition def-state | State | the idea of a state
+:::definition def-state | State
 A __state__ says as much about the past as we need to know what may happen next. Two histories in the same state must have the same possible continuations.
 :::
 
@@ -268,7 +268,7 @@ The same question comes up for tiles. How many ways are there to cover a board w
     body: String.raw`### What this chapter established
 
 - Shortest grid paths are words with two letters ({{ref:thm-grid}}). Parts of a path multiply if every first part fits together with every second part.
-- We sort by the last step and get a recurrence ({{ref:def-rec}}), as in the staircase rule ({{ref:thm-stairs}}).
+- We sort by the last step and get a recurrence, as in {{ref:thm-stairs}}.
 - For walks in a graph, the new number at a vertex is the sum of the old numbers at its neighbors ({{ref:def-graph}}).
 - A state contains what we must remember, and nothing more ({{ref:def-state}}). With probabilities as weights the same table describes a random process.
 - The empty way counts once, and impossible positions count $0$.

@@ -34,7 +34,7 @@ Contest problems rarely ask where a center is. They use what a center does to an
 
 The answer depended only on $A$, and the reason is visible in the computation: the angles at $B$ and $C$ entered only through their sum, which is $180^\circ-A$. The same small triangle, built on the side $BC$ with the center as apex, gives the angle at each center ({{ref:fig:center-angles}}).
 
-:::theorem thm-center-angles | Angles at the centers | center angles
+:::theorem thm-center-angles | Angles at the centers | ; center angles
 Let $ABC$ be a triangle with incenter $I$, circumcenter $O$ and orthocenter $H$.
 - $\angle BIC=90^\circ+\frac A2$, always.
 - $\angle BOC=2A$ if $A$ is acute, and $360^\circ-2A$ if $A$ is obtuse; if $A$ is right, $O$ is the midpoint of $BC$.
@@ -104,7 +104,7 @@ When two cevians cross, the bisector theorem gives one ratio on each, and the qu
 
 The tool behind it is the section formula: the point $P$ of segment $XY$ with $XP:PY=q:p$ is $P=\frac{pX+qY}{p+q}$, in coordinates. Indeed $P=X+\frac q{p+q}(Y-X)$. The heavier end is nearer.
 
-:::theorem thm-mass | Mass points | mass-point theorem
+:::theorem thm-mass | Mass points | the mass-point theorem
 Let $m_A$, $m_B$, $m_C$ be positive numbers. Let $D$ on $BC$, $E$ on $CA$ and $F$ on $AB$ satisfy $\dfrac{BD}{DC}=\dfrac{m_C}{m_B}$, $\dfrac{CE}{EA}=\dfrac{m_A}{m_C}$ and $\dfrac{AF}{FB}=\dfrac{m_B}{m_A}$. Then $AD$, $BE$ and $CF$ pass through one point $G$, and
 $$\begin{gathered}\frac{AG}{GD}=\frac{m_B+m_C}{m_A},\qquad\frac{BG}{GE}=\frac{m_C+m_A}{m_B},\\\frac{CG}{GF}=\frac{m_A+m_B}{m_C}.\end{gathered}$$
 :::
@@ -218,7 +218,7 @@ The first is the area form of a ratio on a line: if $P$ is on cevian $AD$, the t
 
 At the centroid each fraction is $\frac13$ (the centroid is two thirds of the way down each median), and the sum is again $1$.
 
-:::theorem thm-ratio-sum | The cevian ratio sum | cevian ratio sum
+:::theorem thm-ratio-sum | The cevian ratio sum | ; cevian ratio sum
 Let $AD$, $BE$, $CF$ be cevians of triangle $ABC$ through an interior point $P$. Then
 $$\begin{gathered}\frac{PD}{AD}=\frac{[PBC]}{[ABC]},\quad\text{so}\\\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}=1.\end{gathered}$$
 Equivalently, $\dfrac{AP}{PD}=\dfrac{[PAB]+[PCA]}{[PBC]}$.
@@ -381,7 +381,7 @@ Isogonal lines behave well together. If cevians $AP$, $BP$, $CP$ meet at $P$, th
   close: {
     body: String.raw`### What this chapter established
 
-The centers carry angle facts, $\angle BIC=90^\circ+\frac A2$, $\angle BOC=2A$, $\angle BHC=180^\circ-A$, and the incircle carries the tangent lengths $s-a$, $s-b$, $s-c$ ({{ref:thm-center-angles}}, {{ref:thm-tangent}}). Both bisectors divide the opposite side in the ratio of the adjacent sides ({{ref:thm-bisector}}). Masses at the vertices locate crossing points and their ratios ({{ref:thm-mass}}). {{ref:thm-ceva}} tests three cevians, and {{ref:thm-menelaus}} tests three points on a line. Stewart's theorem gives cevian lengths, $AD^2=bc-BD\cdot DC$ for a bisector ({{ref:thm-bislength}}). Areas give the {{ref:thm-ratio-sum}}. With the circumcenter as origin, $H=A+B+C$, so $O$, $G$, $H$ are collinear ({{ref:thm-euler}}), and the {{ref:thm-ninepoint}} has center the midpoint of $OH$. Excircles have tangent length $s$ and radius $\frac K{s-a}$ ({{ref:thm-excircle}}). Distances to the sides add up by area ({{ref:thm-viviani}}), and feet add up by squares ({{ref:thm-feet}}). The symmedian divides the opposite side as $c^2:b^2$ and passes through the tangent point ({{ref:thm-symmedian}}).
+The centers carry angle facts, $\angle BIC=90^\circ+\frac A2$, $\angle BOC=2A$, $\angle BHC=180^\circ-A$, and the incircle carries the tangent lengths $s-a$, $s-b$, $s-c$ ({{ref:thm-center-angles}}, {{ref:thm-tangent}}). Both bisectors divide the opposite side in the ratio of the adjacent sides ({{ref:thm-bisector}}). Masses at the vertices locate crossing points and their ratios ({{ref:thm-mass}}). {{ref:thm-ceva}} tests three cevians, and {{ref:thm-menelaus}} tests three points on a line. Stewart's theorem gives cevian lengths, $AD^2=bc-BD\cdot DC$ for a bisector ({{ref:thm-bislength}}). Areas give {{ref:thm-ratio-sum}}. With the circumcenter as origin, $H=A+B+C$, so $O$, $G$, $H$ are collinear ({{ref:thm-euler}}), and the {{ref:thm-ninepoint}} has center the midpoint of $OH$. Excircles have tangent length $s$ and radius $\frac K{s-a}$ ({{ref:thm-excircle}}). Distances to the sides add up by area ({{ref:thm-viviani}}), and feet add up by squares ({{ref:thm-feet}}). The symmedian divides the opposite side as $c^2:b^2$ and passes through the tangent point ({{ref:thm-symmedian}}).
 
 ### Signals to look for
 
@@ -646,7 +646,7 @@ __Not special to equilateral triangles.__ Nothing used the angles: the ratio is 
         String.raw`What do the three fractions add up to? What survives when the denominators are cleared?`
       ],
       answer: "441", prompt: "Enter abc.",
-      solution: String.raw`By the {{ref:thm-ratio-sum}}, $\frac d{a+d}+\frac d{b+d}+\frac d{c+d}=1$ with $d=3$. Clearing denominators,
+      solution: String.raw`By {{ref:thm-ratio-sum}}, $\frac d{a+d}+\frac d{b+d}+\frac d{c+d}=1$ with $d=3$. Clearing denominators,
 $$\begin{aligned}&3\big[(b+3)(c+3)+(c+3)(a+3)\\&\qquad+(a+3)(b+3)\big]\\&\quad=(a+3)(b+3)(c+3).\end{aligned}$$
 The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+ca)+9(a+b+c)+27$. The products of pairs cancel, and $abc=9(a+b+c)+54=9\cdot43+54=441$.`
     },
@@ -656,7 +656,7 @@ The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+c
         String.raw`With $x=\frac{AO}{OA'}$, what is $\frac{OA'}{AA'}$, and what do the three such fractions add up to?`
       ],
       answer: "94", prompt: "Enter the product.",
-      solution: String.raw`Write $x=\frac{AO}{OA'}$, so $\frac{OA'}{AA'}=\frac1{x+1}$, and similarly $y$, $z$. The {{ref:thm-ratio-sum}} gives $\frac1{x+1}+\frac1{y+1}+\frac1{z+1}=1$. Clearing denominators, $(y+1)(z+1)+(z+1)(x+1)+(x+1)(y+1)=(x+1)(y+1)(z+1)$, which simplifies to $xyz=x+y+z+2=92+2=94$.`
+      solution: String.raw`Write $x=\frac{AO}{OA'}$, so $\frac{OA'}{AA'}=\frac1{x+1}$, and similarly $y$, $z$. {{ref:thm-ratio-sum}} gives $\frac1{x+1}+\frac1{y+1}+\frac1{z+1}=1$. Clearing denominators, $(y+1)(z+1)+(z+1)(x+1)+(x+1)(y+1)=(x+1)(y+1)(z+1)$, which simplifies to $xyz=x+y+z+2=92+2=94$.`
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-10b-23",

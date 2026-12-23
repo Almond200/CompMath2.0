@@ -61,7 +61,7 @@ Often a problem gives words and no figure, and the first job is to draw what the
     "G1.1.2": {
       body: String.raw`Draw two crossing lines and mark one of the four angles $50^\circ$. Without measuring, you know the other three. Its two neighbors each complete a straight angle with it, so they are $130^\circ$. The one opposite completes a straight angle with a neighbor, so it is $180^\circ-130^\circ=50^\circ$ again. Nothing here depended on the number $50$.
 
-:::theorem thm-vert | Vertical angles | vertical angles
+:::theorem thm-vert | Vertical angles | ; vertical angles
 When two lines cross, the angles opposite each other are equal. They are called __vertical angles__.
 :::
 
@@ -176,7 +176,7 @@ Here is a chase the way it might be muttered at a whiteboard, about the angle ou
 
 It is right, and only a few words short of a proof. If the side $AB$ of a triangle is extended past $B$ to $D$, then $\angle CBD$ is an __exterior angle__ of the triangle ({{ref:fig:exterior}}), and the two angles of the triangle that are not at $B$ are its __remote interior angles__.
 
-:::theorem thm-ext | Exterior angle of a triangle | exterior angle
+:::theorem thm-ext | Exterior angle of a triangle | ; exterior angle
 An exterior angle of a triangle equals the sum of its two remote interior angles.
 :::
 

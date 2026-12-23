@@ -18,7 +18,7 @@ Listing works for $30!$, but not for $1000!$, and not for $\binom{200}{100}$ or 
   },
   sections: {
     "N2.5.1": {
-      body: String.raw`:::definition def-val | The p-adic valuation | valuation
+      body: String.raw`:::definition def-val | The p-adic valuation | ; valuation
 For a prime $p$ and a nonzero integer $n$, $v_p(n)$ is the largest $e\ge0$ with $p^e\mid n$. So $n=p^{v_p(n)}m$ with $p\nmid m$.
 :::
 
@@ -138,7 +138,7 @@ __Proof.__ There is no carry exactly when the digits of $k$ and $n-k$ add to tho
     "N2.5.4": {
       body: String.raw`Factor first. $a^n-b^n=(a-b)\left(a^{n-1}+a^{n-2}b+\dots+b^{n-1}\right)$, and for even $n$ also $a^n-b^n=\left(a^{n/2}-b^{n/2}\right)\left(a^{n/2}+b^{n/2}\right)$. Often these factorizations alone settle the exponent, as in $13^4-11^4=(13-11)(13+11)\left(13^2+11^2\right)=2\cdot24\cdot290$, with $v_2=1+3+1=5$. When the exponent is large, a formula is needed, and it holds only under stated hypotheses.
 
-:::lemma lem-ltestep | The two steps of lifting the exponent | lifting the exponent steps
+:::lemma lem-ltestep | The two steps of lifting the exponent | ; lifting the exponent steps
 Let $p$ be an odd prime and $a\ne b$ integers with $p\mid a-b$ and $p\nmid ab$.
 1. If $p\nmid n$, then $v_p\left(a^n-b^n\right)=v_p(a-b)$.
 2. $v_p\left(a^p-b^p\right)=v_p(a-b)+1$.
@@ -150,7 +150,7 @@ In (2), write $a=b+t$ with $p\mid t$. Modulo $p^2$, $a^j\equiv b^j+jtb^{j-1}$ (t
 $$\begin{aligned}S&=\sum_{j=0}^{p-1}a^jb^{p-1-j}\\&\equiv pb^{p-1}+tb^{p-2}\left(0+1+\dots+(p-1)\right)\\&=pb^{p-1}+tb^{p-2}\cdot\frac{p(p-1)}2\pmod{p^2}.\end{aligned}$$
 Since $p$ is odd, $\frac{p-1}2$ is an integer, so the last term is a multiple of $tp$, hence of $p^2$. So $S\equiv pb^{p-1}\pmod{p^2}$, and $v_p(S)=1$. $\square$
 
-:::theorem thm-lte | Lifting the exponent for odd primes | lifting the exponent
+:::theorem thm-lte | Lifting the exponent for odd primes | ; lifting the exponent
 Let $p$ be an odd prime and $a\ne b$ integers with $p\mid a-b$ and $p\nmid ab$. Then for every $n\ge1$, $v_p\left(a^n-b^n\right)=v_p(a-b)+v_p(n)$.
 :::
 
@@ -158,7 +158,7 @@ __Proof.__ Write $n=p^km$ with $p\nmid m$. Applying {{ref:lem-ltestep}} (2) $k$ 
 
 Each hypothesis matters. Without $p\mid a-b$ it fails ($v_5\left(3^4-1\right)=v_5(80)=1$, while the formula would give $0$); without $p\nmid ab$ it fails ($v_3\left(6^3-3^3\right)=v_3(189)=3$, not $v_3(3)+v_3(3)=2$); and for $p=2$ the step (2) fails ($v_2\left(3^2-1\right)=3$, not $2$). The even prime needs its own statement.
 
-:::theorem thm-lte2 | Lifting the exponent for p = 2 | lifting the exponent for 2
+:::theorem thm-lte2 | Lifting the exponent for p = 2 | ; lifting the exponent for 2
 Let $a,b$ be odd with $a\ne\pm b$. If $n$ is odd, $v_2\left(a^n-b^n\right)=v_2(a-b)$. If $n$ is even,
 $$\begin{aligned}v_2\left(a^n-b^n\right)&=v_2(a-b)+v_2(a+b)\\&\quad+v_2(n)-1.\end{aligned}$$
 :::
@@ -184,7 +184,7 @@ An odd square is $\equiv1\pmod 8$, so every factor $a^{2^j}+b^{2^j}$ with $j\ge1
 {{item:p-mmaths14}}`
     },
     "N2.5.5": {
-      body: String.raw`The tools of N2.5.2 and N2.5.3 answer every question about the exponent of a prime in a ratio of factorials. One computation shows the whole method.
+      body: String.raw`The tools of Sections N2.5.2 and N2.5.3 answer every question about the exponent of a prime in a ratio of factorials. One computation shows the whole method.
 
 {{item:ex-ten}}
 
@@ -211,7 +211,7 @@ The valuations of the summands decide $v_p(a+b)$ only when they differ ({{ref:th
     "N2.5.6": {
       body: String.raw`Look at row $5$ of Pascal's triangle modulo $5$: $1,5,10,10,5,1\equiv1,0,0,0,0,1$. So $(1+x)^5\equiv1+x^5\pmod5$, coefficient by coefficient.
 
-:::theorem thm-frosh | Interior binomial coefficients of a prime row | binomial coefficients of a prime row
+:::theorem thm-frosh | Interior binomial coefficients of a prime row | ; binomial coefficients of a prime row
 For a prime $p$ and $0<k<p$, $p\mid\binom pk$. Consequently $(1+x)^p\equiv1+x^p$, and by induction $(1+x)^{p^i}\equiv1+x^{p^i}$, coefficient by coefficient modulo $p$.
 :::
 
@@ -261,7 +261,7 @@ Valuations add over products, and over sums they give the smaller value when the
 
 ### Where this goes next
 
-N2.6 turns from exponents to residues of squares. Lucas's theorem returns in C3.6.4, for reducing polynomials modulo a prime.
+Chapter N2.6 turns from exponents to residues of squares. Lucas's theorem returns in Section C3.6.4, for reducing polynomials modulo a prime.
 
 ### Reference cards
 

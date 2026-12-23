@@ -24,7 +24,7 @@ Section A2.3.1 defines logarithms and the conditions they need. Section A2.3.2 t
   },
   sections: {
     "A2.3.1": {
-      body: String.raw`:::definition def-log | Logarithm | logarithm
+      body: String.raw`:::definition def-log | Logarithm | ; logarithm
 Let $b>0$ with $b\ne1$, and let $a>0$. The __logarithm of $a$ to the base $b$__, written $\log_ba$, is the exponent $x$ for which $b^x=a$:
 $$\log_ba=x\quad\text{exactly when}\quad b^x=a.$$
 :::
@@ -76,7 +76,7 @@ A logarithm of a logarithm is undone from the outside in: each layer, rewritten 
     "A2.3.2": {
       body: String.raw`The exponent in $b^x=a$ is unique, and that single fact becomes a method for equations.
 
-:::theorem thm-one | One-to-one property | one-to-one property of logarithms
+:::theorem thm-one | One-to-one property | the one-to-one property of logarithms
 Let $b>0$, $b\ne1$.
 1. For real $u$ and $v$: $b^u=b^v$ exactly when $u=v$.
 2. For $M>0$ and $N>0$: $\log_bM=\log_bN$ exactly when $M=N$.
@@ -127,7 +127,7 @@ Part 3 finishes equations that Chapter A2.2 could only finish when the right sid
 
 {{item:c-discover}}
 
-:::theorem thm-laws | Laws of logarithms | laws of logarithms
+:::theorem thm-laws | Laws of logarithms | the laws of logarithms
 Let $b>0$, $b\ne1$, let $M>0$ and $N>0$, and let $k$ be real. Then
 1. $\log_b(MN)=\log_bM+\log_bN$;
 2. $\log_b\dfrac MN=\log_bM-\log_bN$;
@@ -205,7 +205,7 @@ By unique factorization, different products of prime powers are different number
 
 {{item:c-base8}}
 
-:::theorem thm-cob | Change of base | change of base formula
+:::theorem thm-cob | Change of base | the change of base formula
 Let $a$ and $c$ be positive and different from $1$, and let $b>0$. Then
 $$\log_ab=\frac{\log_cb}{\log_ca}.$$
 :::
@@ -214,7 +214,7 @@ __Proof.__ Let $x=\log_ab$, so $a^x=b$. Equal positive numbers have equal logari
 
 So every logarithm is a ratio of two logarithms in any base we like, and three consequences follow by writing everything in one base.
 
-:::corollary cor-cob | Consequences of change of base | change-of-base consequences
+:::corollary cor-cob | Consequences of change of base | ; change-of-base consequences
 Let $a$, $b$, $c$ be positive, with $a\ne1$, and $b\ne1$ wherever $b$ is a base.
 1. $\log_ab\cdot\log_ba=1$: the logarithms of $a$ and $b$ to each other's base are reciprocals.
 2. $\log_ab\cdot\log_bc=\log_ac$: a chain collapses to its first base and its last argument.

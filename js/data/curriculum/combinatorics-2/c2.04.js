@@ -26,7 +26,7 @@ Section C2.4.1 makes that argument precise and shows how to design the boxes. Se
     "C2.4.1": {
       body: String.raw`Put $N$ objects into $k$ boxes. If $N>k$, some box holds at least two, since $k$ boxes with at most one each hold at most $k$ objects. The same count gives a sharper statement. Write $\lceil x\rceil$ for the least integer that is at least $x$.
 
-:::theorem thm-php | The pigeonhole principle | pigeonhole principle
+:::theorem thm-php | The pigeonhole principle | the pigeonhole principle
 If $N$ objects are placed in $k$ boxes, some box contains at least $\left\lceil\frac Nk\right\rceil$ objects.
 :::
 
@@ -34,7 +34,7 @@ __Proof.__ Suppose every box contains at most $\lceil N/k\rceil-1$ objects. Sinc
 
 The proof is about averages: the $k$ box counts add up to $N$, so they cannot all be below their average $N/k$. The same argument applies to any real numbers.
 
-:::corollary cor-avg | Averaging | averaging principle
+:::corollary cor-avg | Averaging | the averaging principle
 If $k$ real numbers have sum $T$, at least one of them is at least $\frac Tk$, and at least one is at most $\frac Tk$.
 :::
 
@@ -79,7 +79,7 @@ So a block of consecutive terms with sum divisible by $m$ is the same thing as t
 
 The three partial sums with remainder $3$ give three blocks, one for each pair of them. With $n$ terms there are $n+1$ partial sums $S_0,\dots,S_n$ but only $n$ remainders modulo $n$, so two of them must agree.
 
-:::theorem thm-block | A block with sum divisible by n | zero-sum block
+:::theorem thm-block | A block with sum divisible by n | ; zero-sum block
 Any $n$ integers $a_1,\dots,a_n$, in a row, contain a block of one or more consecutive terms whose sum is divisible by $n$.
 :::
 
@@ -112,7 +112,7 @@ Asking for a fixed number of terms with sum divisible by $m$, in any order, is a
     "C2.4.3": {
       body: String.raw`Another way to prove that something exists is to pick an object that is largest, smallest or closest of its kind, and show that it has the property. Such a choice must be possible.
 
-:::theorem thm-ext | Extreme elements exist | extremal principle
+:::theorem thm-ext | Extreme elements exist | the extremal principle
 A finite nonempty set of real numbers has a largest and a smallest element. A nonempty set of positive integers has a smallest element.
 :::
 
@@ -153,13 +153,13 @@ An extremal quantity can also be computed for every object, as a label. Then the
 
 Every final number was $46$, whatever was chosen. Each move takes away two numbers and adds one, so the count of numbers drops by $1$. The sum drops by $1$ as well: $a+b$ is replaced by $a+b-1$. So the sum minus the count never changes. At the start it is $55-10=45$. At the end one number $x$ remains, and $x-1=45$.
 
-:::definition def-inv | Invariant and monovariant | invariant; monovariant
+:::definition def-inv | Invariant and monovariant | ; invariant; monovariant
 An __invariant__ of a process is a quantity that no move changes. A __monovariant__ is a quantity that every move changes in the same direction, for example one that every move decreases.
 :::
 
 An invariant proves impossibility. A position whose value differs from the starting value cannot be reached. It never proves possibility: a position with the right value may still be out of reach, and that needs a construction. A monovariant proves that a process stops.
 
-:::theorem thm-mono | A decreasing integer quantity | monovariant termination
+:::theorem thm-mono | A decreasing integer quantity | ; monovariant termination
 If every move of a process decreases a quantity that is always a nonnegative integer, the process stops after at most as many moves as the quantity's starting value.
 :::
 
@@ -276,7 +276,7 @@ A bound and a construction that meet are a complete answer. When they do not mee
 
 ### Where this goes next
 
-How many squares can you mark in a row of $n$ squares if neighbors cannot both be marked? Pairing consecutive squares gives an upper bound of $\lceil n/2\rceil$, attained by marking alternate squares. Now ask how many legal markings there are, including the empty one. The last square is either blank, leaving $n-1$ free squares, or marked, forcing its neighbor blank and leaving $n-2$. If $a_n$ counts the markings, then $a_n=a_{n-1}+a_{n-2}$ for $n\ge2$, with $a_0=1$ and $a_1=2$. This split by the last choice is a method you will use in C2.5.
+How many squares can you mark in a row of $n$ squares if neighbors cannot both be marked? Pairing consecutive squares gives an upper bound of $\lceil n/2\rceil$, attained by marking alternate squares. Now ask how many legal markings there are, including the empty one. The last square is either blank, leaving $n-1$ free squares, or marked, forcing its neighbor blank and leaving $n-2$. If $a_n$ counts the markings, then $a_n=a_{n-1}+a_{n-2}$ for $n\ge2$, with $a_0=1$ and $a_1=2$. This split by the last choice is a method you will use in Chapter C2.5.
 
 Chapter C2.5 builds objects step by step and counts them with recurrences, and Chapter C2.6 makes the step-by-step method general. Graph language, used informally here for tournaments and enemies, is developed in Chapter C2.11. Chapter C2.12 returns to pigeonhole, invariants and extremal arguments in mixed problems without labels, and Volume III extends them to edge colorings that force a one-color triangle (C3.8.4) and to threshold invariants and games (C3.8.5).
 

@@ -24,7 +24,7 @@ We write $[ABC]$ for the area of triangle $ABC$, and $[ABCD]$ for the area of a 
   },
   sections: {
     "G1.5.1": {
-      body: String.raw`In G1.3.3 we doubled a triangle to a parallelogram and found the area $\frac12bh$. Any side can be the base, and the height is the distance from the third vertex to the line of that side.
+      body: String.raw`In Section G1.3.3 we doubled a triangle to a parallelogram and found the area $\frac12bh$. Any side can be the base, and the height is the distance from the third vertex to the line of that side.
 
 Now keep the base $BC$ fixed and move the vertex. In {{ref:fig:slide}} the vertex slides from $A$ to $P$ along a line parallel to $BC$.
 
@@ -40,7 +40,7 @@ Next keep the vertex and cut the base. In {{ref:fig:share}} the point $D$ cuts t
 
 With $BD=8$ and $DC=12$, the areas are $4h$ and $6h$. Whatever $h$ is, their ratio is $2:3$.
 
-:::theorem thm-share | Shared bases and shared heights | shared heights
+:::theorem thm-share | Shared bases and shared heights | ; shared heights
 - Triangles with the same height have areas in the ratio of their bases. In particular, if $D$ is on side $BC$, then $\dfrac{[ABD]}{[ADC]}=\dfrac{BD}{DC}$.
 - Triangles with the same base have areas in the ratio of their heights.
 - If $AP\parallel BC$, then $[ABC]=[PBC]$.
@@ -108,7 +108,7 @@ __Proof.__ If the opposite sides are equal, then $\triangle ABC\cong\triangle CD
 
 The diagonals also tell the special parallelograms apart.
 
-:::theorem thm-diag | Diagonals of rectangles and rhombuses | diagonals of rectangles and rhombuses
+:::theorem thm-diag | Diagonals of rectangles and rhombuses | ; diagonals of rectangles and rhombuses
 A parallelogram is a rectangle exactly when its diagonals are equal. It is a rhombus exactly when its diagonals are perpendicular.
 :::
 
@@ -118,7 +118,7 @@ Perpendicular diagonals also give the area at once, and the figure need not be a
 
 {{fig:dperp}}
 
-:::theorem thm-perp | Area from perpendicular diagonals | area from perpendicular diagonals
+:::theorem thm-perp | Area from perpendicular diagonals | ; area from perpendicular diagonals
 If the diagonals $d_1$ and $d_2$ of a convex quadrilateral are perpendicular, its area is $\frac12d_1d_2$.
 :::
 
@@ -291,14 +291,14 @@ If a triangle is cut off at a corner, two bases change at once. Handle them one 
 
 In {{ref:fig:prod}} we get $[ADE]:[ABE]=AD:AB$ and $[ABE]:[ABC]=AE:AC$. Multiply the two.
 
-:::theorem thm-ratio | Two area ratios in a triangle | triangle area ratios
+:::theorem thm-ratio | Two area ratios in a triangle | ; triangle area ratios
 Let $ABC$ be a triangle.
 
 - If $P$ is on $AD$, with $D$ on side $BC$, then $\dfrac{[ABP]}{[ACP]}=\dfrac{BD}{DC}$.
 - If $D$ is on $AB$ and $E$ is on $AC$, then $\dfrac{[ADE]}{[ABC]}=\dfrac{AD}{AB}\cdot\dfrac{AE}{AC}$.
 :::
 
-If $DE\parallel BC$, the two factors are equal, and the second part gives the square of the similarity ratio, as in G1.3. Without parallel lines there is no square: with $\frac{AD}{AB}=\frac35$ and $\frac{AE}{AC}=\frac12$ the ratio is $\frac3{10}$.
+If $DE\parallel BC$, the two factors are equal, and the second part gives the square of the similarity ratio, as in Chapter G1.3. Without parallel lines there is no square: with $\frac{AD}{AB}=\frac35$ and $\frac{AE}{AC}=\frac12$ the ratio is $\frac3{10}$.
 
 Do not turn this around too quickly. Equal areas say nothing about shape. A triangle with base $6$ and height $4$ has the same area as one with base $8$ and height $3$, and the two need not have a single equal angle.
 
@@ -347,7 +347,7 @@ And area is not perimeter. Cutting a piece away always makes the area smaller, b
 
 In {{ref:fig:corner}} the notch even makes the perimeter longer.
 
-Circles appear in many of these problems. We use two facts, which G1.7.3 explains. A circle with radius $r$ has area $\pi r^2$. A __sector__, the slice between two radii with angle $x^\circ$ at the center, is the fraction $\frac x{360}$ of the circle.
+Circles appear in many of these problems. We use two facts, which Section G1.7.3 explains. A circle with radius $r$ has area $\pi r^2$. A __sector__, the slice between two radii with angle $x^\circ$ at the center, is the fraction $\frac x{360}$ of the circle.
 
 {{fig:sector}}
 
@@ -536,7 +536,7 @@ The area depends only on the base. On the first line it can be $1$, $2$ or $3$, 
 
 {{fig:strip}}
 
-A right angle at $P$ or at $Q$ gives one point each, $R_1$ and $R_4$. For a right angle at $R$, let the foot of the altitude cut $PQ$ into $t$ and $8-t$. By the altitude theorem of G1.4.3, $t(8-t)=3^2$. This is also enough: it makes the two small right triangles similar, and their angles at $R$ add up to $90^\circ$. The equation $t^2-8t+9=0$ has two solutions, both between $0$ and $8$. They are $R_2$ and $R_3$.
+A right angle at $P$ or at $Q$ gives one point each, $R_1$ and $R_4$. For a right angle at $R$, let the foot of the altitude cut $PQ$ into $t$ and $8-t$. By the altitude theorem (G1.4.3), $t(8-t)=3^2$. This is also enough: it makes the two small right triangles similar, and their angles at $R$ add up to $90^\circ$. The equation $t^2-8t+9=0$ has two solutions, both between $0$ and $8$. They are $R_2$ and $R_3$.
 
 So there are $4$ points on each line and $8$ in all, choice (D).`
     },
@@ -909,7 +909,7 @@ With $at=8$ we get $\frac58bt=15$ and $bt=24$. So $[DIME]=\frac12(8+24)=16$. The
 
 {{fig:amc05r}}
 
-By the {{ref:thm-ratio}},
+By {{ref:thm-ratio}},
 $$\frac{[ADE]}{[ABC]}=\frac{19}{25}\cdot\frac{14}{42}=\frac{19}{75}.$$
 If $ADE$ is $19$ parts, the whole is $75$ parts, and $BCED$ is $56$ parts. The ratio is $\frac{19}{56}$, choice (D).
 
@@ -957,7 +957,7 @@ The ratio is $\frac52:9=\frac5{18}$, choice (C).`
     },
     "p-cols08": {
       kind: "practice", slug: "2008-columbus-state-tournament-31", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $[DEF]=1$. At each corner a triangle is cut off, with $\frac13$ of one side and $\frac23$ of the other. For example $EC=\frac13ED$ and $EB=\frac23EF$. By the {{ref:thm-ratio}} each has area $\frac13\cdot\frac23=\frac29$. So $[ABC]=1-3\cdot\frac29=\frac13$, and the ratio is $3$, choice (D).`
+      solution: String.raw`Let $[DEF]=1$. At each corner a triangle is cut off, with $\frac13$ of one side and $\frac23$ of the other. For example $EC=\frac13ED$ and $EB=\frac23EF$. By {{ref:thm-ratio}} each has area $\frac13\cdot\frac23=\frac29$. So $[ABC]=1-3\cdot\frac29=\frac13$, and the ratio is $3$, choice (D).`
     },
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-18", answer: "108", prompt: "Enter a number.",
@@ -1000,7 +1000,7 @@ Triangles $ABP$ and $CXP$ are similar with this ratio, so $[ABP]=\frac94\cdot2=\
     "p-pfmed": {
       kind: "practice", proof: true,
       problem: String.raw`Let $P$ be a point inside triangle $ABC$. Prove that $[PAB]=[PAC]$ exactly when $P$ lies on the median from $A$.`,
-      solution: String.raw`Let line $AP$ meet $BC$ at $D$. By the {{ref:thm-ratio}}
+      solution: String.raw`Let line $AP$ meet $BC$ at $D$. By {{ref:thm-ratio}}
 $$\frac{[PAB]}{[PAC]}=\frac{BD}{DC}.$$
 The areas are equal exactly when $BD=DC$, that is, when $D$ is the midpoint of $BC$. That says that $AD$ is the median from $A$, and $P$ lies on $AD$. (The labels are those of {{ref:fig:cev}}.)`
     },

@@ -63,7 +63,7 @@ The most useful way to find a hidden circle comes from a right angle.
 
 The two angles add to $180^\circ$, and the arc of $130^\circ$ played no part in that sum: the two angles stand on the two arcs that $B$ and $D$ cut the circle into, and those arcs always make up the whole circle.
 
-:::theorem thm-opposite | Opposite angles | opposite-angle theorem
+:::theorem thm-opposite | Opposite angles | the opposite-angle theorem
 If $ABCD$ is a cyclic quadrilateral, with its vertices in this order on the circle, then $\angle A+\angle C=180^\circ$ and $\angle B+\angle D=180^\circ$.
 :::
 
@@ -143,7 +143,7 @@ __Proof.__ Let $\omega$ be the circle through $A$, $B$, $D$, and let $C'$ be any
 
 {{ref:ex-right}} is a test too: if $\angle ACB=\angle ADB=90^\circ$, then $C$ and $D$ both lie on the circle with diameter $AB$, whichever sides of $AB$ they are on.
 
-### Crossing products: the answer to G2.2
+### Crossing products: the answer to Chapter G2.2
 
 :::theorem thm-products | Crossing-product test | crossing-product test
 If segments $AB$ and $CD$ cross at a point $P$ inside both, and $PA\cdot PB=PC\cdot PD$, then $A$, $B$, $C$, $D$ are concyclic.

@@ -136,7 +136,7 @@ Now the side of a cone. Cut it along a slant height $s$ and unroll it. All point
 
 A sector has half the area of arc times radius, which gives $\frac12\cdot2\pi r\cdot s=\pi rs$.
 
-:::theorem thm-cone | Unrolling a cone | unrolling rule for cones
+:::theorem thm-cone | Unrolling a cone | ; unrolling rule for cones
 The side of a cone with radius $r$ and slant height $s$ unrolls into a sector with radius $s$ and arc $2\pi r$. The angle of the sector is $\frac rs$ of a full turn, and the area is $\pi rs$. The height satisfies $h^2+r^2=s^2$.
 :::
 
@@ -489,7 +489,7 @@ A cube with edge $n$ is painted on the outside and cut into $n^3$ unit cubes. Ho
 
 {{fig:paint}}
 
-:::theorem thm-paint | A painted cube | painted cube counts
+:::theorem thm-paint | A painted cube | ; painted cube counts
 For $n\ge2$, among the $n^3$ unit cubes there are
 
 - $8$ corners with three painted faces;
@@ -865,11 +865,11 @@ The melted ice cream has the volume $\frac34\cdot\frac43\pi r^3=\pi r^3$. The co
     },
     "p-santa": {
       kind: "practice", slug: "2020-utah-state-math-contest-junior-20", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only the side of the cone is needed. The radius is $5$ and the height $12$, so the slant height is $13$. By the {{ref:thm-cone}} the area is $\pi\cdot5\cdot13=65\pi\approx204$, choice (c).`
+      solution: String.raw`Only the side of the cone is needed. The radius is $5$ and the height $12$, so the slant height is $13$. By {{ref:thm-cone}} the area is $\pi\cdot5\cdot13=65\pi\approx204$, choice (c).`
     },
     "p-252": {
       kind: "practice", slug: "2001-amc-10-17", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sector has $\frac{252}{360}=\frac7{10}$ of a full turn. By the {{ref:thm-cone}}, $\frac rs=\frac7{10}$ with $s=10$, so $r=7$. The $10$ must be the slant height and not the height. This is choice (C).`
+      solution: String.raw`The sector has $\frac{252}{360}=\frac7{10}$ of a full turn. By {{ref:thm-cone}}, $\frac rs=\frac7{10}$ with $s=10$, so $r=7$. The $10$ must be the slant height and not the height. This is choice (C).`
     },
     "p-filter": {
       kind: "practice", slug: "2012-pumac-division-b-geometry-1", answer: "60", prompt: "Enter a number.",
@@ -961,7 +961,7 @@ The pyramid with apex $M$ is this half without the two pyramids $M$-$BFE$ and $M
 
 The sphere touches each face, and the radius to the point of contact is perpendicular to the face. So the height of each pyramid is $r$. If the faces have the areas $S_1,S_2,\ldots$, then
 $$V=\tfrac13rS_1+\tfrac13rS_2+\cdots=\tfrac13rS.$$
-This is the analog in space of the formula for the area of a triangle in G1.6.2.`
+This is the analog in space of the formula for the area of a triangle in Section G1.6.2.`
     },
     "c-diag": {
       kind: "checkpoint",
@@ -1180,7 +1180,7 @@ The perimeter is $3\sqrt2+6\sqrt{13}$. As a check, $PR$ and $TG$ lie on parallel
 
 {{fig:hexa05}}
 
-The cube looks the same from both ends of its space diagonal, and turning it by $120^\circ$ around this diagonal keeps the hexagon. So the angles are equal, too, and the hexagon is regular. By G1.7.1 it consists of six equilateral triangles with side $2\sqrt2$:
+The cube looks the same from both ends of its space diagonal, and turning it by $120^\circ$ around this diagonal keeps the hexagon. So the angles are equal, too, and the hexagon is regular. It consists of six equilateral triangles with side $2\sqrt2$:
 $$6\cdot\tfrac{\sqrt3}4\cdot8=12\sqrt3\approx20.8.$$
 The surface of the cube is $6\cdot16=96$. The two pieces are congruent, so each has half of it, $48$, and also the cut. That is $48+20.8\approx69$, choice (A).`
     },
@@ -1502,7 +1502,7 @@ Why is this one shortest? All three squares are the sum $25+9+16$ plus twice a p
     "ex-hat": {
       kind: "example", slug: "2019-bmmt-individual-19",
       title: "Around a party hat",
-      solution: String.raw`The slant height is $\sqrt{2^2+5}=3$. By the {{ref:thm-cone}}, the hat unrolls into a sector with radius $3$ and $\frac23$ of a full turn, $240^\circ$. The opposite point is half of the rim away. So on the sector the two points are $120^\circ$ apart ({{ref:fig:hat19}}).
+      solution: String.raw`The slant height is $\sqrt{2^2+5}=3$. By {{ref:thm-cone}}, the hat unrolls into a sector with radius $3$ and $\frac23$ of a full turn, $240^\circ$. The opposite point is half of the rim away. So on the sector the two points are $120^\circ$ apart ({{ref:fig:hat19}}).
 
 {{fig:hat19}}
 
@@ -1627,7 +1627,7 @@ The other choices put both turns into one part, and the other part goes straight
 
 The shortest path is the segment $P_1P_3$. By symmetry it is perpendicular to $AP_2$, and it crosses it at distance $\frac s2$ from $A$. So the right triangle with hypotenuse $AP_1=s$ has the leg $\frac s2$, and the angle $P_1AP_2$ is $60^\circ$.
 
-The five points are evenly placed, so the whole sector has $5\cdot60^\circ=300^\circ$. By the {{ref:thm-cone}}, $\frac rs=\frac{300}{360}=\frac56$. With $r=5$ and $s=6$ we get $h^2=36-25=11$, and $\left(\frac hr\right)^2=\frac{11}{25}$. So $a+b=36$.`
+The five points are evenly placed, so the whole sector has $5\cdot60^\circ=300^\circ$. By {{ref:thm-cone}}, $\frac rs=\frac{300}{360}=\frac56$. With $r=5$ and $s=6$ we get $h^2=36-25=11$, and $\left(\frac hr\right)^2=\frac{11}{25}$. So $a+b=36$.`
     },
     "c-stack": {
       kind: "checkpoint",
@@ -1723,7 +1723,7 @@ The total is $20$, choice (D).`
     },
     "p-n20": {
       kind: "practice", slug: "1985-ahsme-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-paint}}, $6(n-2)^2=(n-2)^3$. Since $n>2$, we may divide: $n-2=6$ and $n=8$, choice (D).`
+      solution: String.raw`By {{ref:thm-paint}}, $6(n-2)^2=(n-2)^3$. Since $n>2$, we may divide: $n-2=6$ and $n=8$, choice (D).`
     },
     "p-roll": {
       kind: "practice", slug: "2016-mmaths-individual-3", answer: "1/5", prompt: "Enter a fraction.",
