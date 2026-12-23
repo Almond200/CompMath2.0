@@ -388,13 +388,17 @@ The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles at $P$ are ver
       kind: "checkpoint",
       q: String.raw`Points $A$, $B$ and $C$ lie on a circle with center $O$, and the central angle standing on the arc $AB$ that does not contain $C$ is $\angle AOB=110^\circ$. Find $\angle ACB$ in degrees.`,
       answer: "55",
-      solution: String.raw`An inscribed angle is half the central angle on the arc it stands on: $110^\circ/2=55^\circ$.`
+      solution: String.raw`An inscribed angle is half the central angle on the arc it stands on: $110^\circ/2=55^\circ$ ({{ref:fig:c-central}}).
+
+{{fig:c-central}}`
     },
     "c-other-arc": {
       kind: "checkpoint",
       q: String.raw`In the same circle, $Q$ is a point on the arc $AB$ that does not contain $C$. Find $\angle AQB$ in degrees.`,
       answer: "125",
-      solution: String.raw`From $Q$, the angle $\angle AQB$ stands on the other arc $AB$, the one containing $C$, whose central angle is $360^\circ-110^\circ=250^\circ$. Half of it is $125^\circ$. So points on opposite sides of a chord see it under angles that add to $180^\circ$; Chapter G2.3 builds on this.`
+      solution: String.raw`From $Q$, the angle $\angle AQB$ stands on the other arc $AB$, the one containing $C$, whose central angle is $360^\circ-110^\circ=250^\circ$ ({{ref:fig:c-other-arc}}). Half of it is $125^\circ$. So points on opposite sides of a chord see it under angles that add to $180^\circ$; Chapter G2.3 builds on this.
+
+{{fig:c-other-arc}}`
     },
     "ch-rotate": {
       kind: "checkpoint",
@@ -427,12 +431,16 @@ __A check by another route.__ Half of $GH$ is a leg of the right triangle with h
       kind: "checkpoint",
       q: String.raw`A circle has radius $10$ and $P$ is at distance $6$ from its center. Find the length of the shortest chord through $P$.`,
       answer: "16",
-      solution: String.raw`By the {{ref:cor-inside}} the common product is $10^2-6^2=64$. The shortest chord has equal pieces, $8$ and $8$, so its length is $16$.`
+      solution: String.raw`By the {{ref:cor-inside}} the common product is $10^2-6^2=64$ ({{ref:fig:c-shortest}}). The shortest chord has equal pieces, $8$ and $8$, so its length is $16$.
+
+{{fig:c-shortest}}`
     },
     "p-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-geometry-2",
       answer: "2", prompt: String.raw`Enter $BP$.`,
-      solution: String.raw`The chords $AC$ and $BD$ cross at $P$, so $BP\cdot DP=AP\cdot PC=8\cdot1=8$. Also $BP+DP=BD=6$. So $BP$ and $DP$ are the two roots of $t^2-6t+8=0$, that is, $2$ and $4$. Since $BP<DP$, $BP=2$.`
+      solution: String.raw`The chords $AC$ and $BD$ cross at $P$, so $BP\cdot DP=AP\cdot PC=8\cdot1=8$ ({{ref:fig:p-hmmt07}}). Also $BP+DP=BD=6$. So $BP$ and $DP$ are the two roots of $t^2-6t+8=0$, that is, $2$ and $4$. Since $BP<DP$, $BP=2$.
+
+{{fig:p-hmmt07}}`
     },
     "c-tangent": {
       kind: "checkpoint",
@@ -495,7 +503,9 @@ __The mistake.__ It is tempting to multiply the outside piece by the chord, writ
       kind: "checkpoint",
       q: String.raw`From an outside point $P$, a secant meets a circle at $A$ and $B$ with $PA=5$ and $AB=7$. A second secant meets it at $C$ and $D$ with $PC=4$, $C$ nearer to $P$. Find $CD$.`,
       answer: "11",
-      solution: String.raw`$PA\cdot PB=5\cdot12=60$, so $PD=60/4=15$ and $CD=15-4=11$.`
+      solution: String.raw`$PA\cdot PB=5\cdot12=60$, so $PD=60/4=15$ and $CD=15-4=11$ ({{ref:fig:c-secants}}).
+
+{{fig:c-secants}}`
     },
     "ch-sign": {
       kind: "checkpoint",
@@ -638,13 +648,17 @@ __What would finish it.__ One more independent fact: the radius, or the distance
       kind: "practice",
       problem: String.raw`Chord $AB$ of a circle has length $13$, and $P$ is the point of $AB$ with $PA=4$. Chord $CD$ passes through $P$, is perpendicular to $AB$, and has $P$ as its midpoint. Find $CD$.`,
       answer: "12",
-      solution: String.raw`$PC\cdot PD=PA\cdot PB=4\cdot9=36$. Since $P$ is the midpoint of $CD$, $PC=PD=6$, so $CD=12$. (The data force more than they say. A chord is bisected at $P$ only when it is perpendicular to $OP$, so $OP\parallel AB$; since $P$ is on $AB$, the chord $AB$ passes through the center and is a diameter, of radius $6.5$. Check: $OP=2.5$ and $\sqrt{6.5^2-2.5^2}=6$.)`
+      solution: String.raw`$PC\cdot PD=PA\cdot PB=4\cdot9=36$ ({{ref:fig:r5}}). Since $P$ is the midpoint of $CD$, $PC=PD=6$, so $CD=12$. (The data force more than they say. A chord is bisected at $P$ only when it is perpendicular to $OP$, so $OP\parallel AB$; since $P$ is on $AB$, the chord $AB$ passes through the center and is a diameter, of radius $6.5$. Check: $OP=2.5$ and $\sqrt{6.5^2-2.5^2}=6$.)
+
+{{fig:r5}}`
     },
     "r6": {
       kind: "practice",
       problem: String.raw`A point $P$ is at distance $10$ from the center of a circle of radius $6$. A secant through $P$ meets the circle at $A$ and $B$ with $PA=AB$. Find $PA$.`,
       answer: "4sqrt(2)",
-      solution: String.raw`$\operatorname{pow}(P)=100-36=64$. With $PA=x$, $PB=2x$, so $2x^2=64$ and $x=4\sqrt2$. Such a secant exists. Its chord's midpoint $M$ would be at distance $PM=6\sqrt2$ from $P$, so $OM^2=OP^2-PM^2=100-72=28$ and $MA^2=r^2-OM^2=36-28=8$. That gives $MA=2\sqrt2$ and $PA=PM-MA=4\sqrt2$, as required.`
+      solution: String.raw`$\operatorname{pow}(P)=100-36=64$ ({{ref:fig:r6}}). With $PA=x$, $PB=2x$, so $2x^2=64$ and $x=4\sqrt2$. Such a secant exists. Its chord's midpoint $M$ would be at distance $PM=6\sqrt2$ from $P$, so $OM^2=OP^2-PM^2=100-72=28$ and $MA^2=r^2-OM^2=36-28=8$. That gives $MA=2\sqrt2$ and $PA=PM-MA=4\sqrt2$, as required.
+
+{{fig:r6}}`
     },
     "ch1": {
       kind: "practice", slug: "2001-aime-ii-6",
@@ -703,25 +717,31 @@ So $e=3$ and $CE=DC-DE=107-3=104$. The configuration is valid: $D$, $E$, $C$, $F
       kind: "practice",
       problem: String.raw`Chords $AC$ and $BD$ of a circle cross at a point $P$ inside the circle. The arc $AB$ that does not contain $C$ or $D$ measures $80^\circ$, and the arc $CD$ that does not contain $A$ or $B$ measures $40^\circ$. Find $\angle APB$ in degrees.`,
       answer: "60",
-      solution: String.raw`Since $P$ lies between $A$ and $C$, the angle $\angle APB$ is an exterior angle of triangle $PBC$, so it equals the sum of the two opposite interior angles: $\angle APB=\angle PBC+\angle PCB=\angle DBC+\angle ACB$. Each of these is an inscribed angle. $\angle DBC$ stands on arc $CD$ (not containing $B$), so it is $\tfrac12\cdot 40^\circ=20^\circ$; $\angle ACB$ stands on arc $AB$ (not containing $C$), so it is $\tfrac12\cdot80^\circ=40^\circ$. Hence $\angle APB=60^\circ$, the average of the two arcs. The same argument shows that two chords always cross at an angle equal to half the sum of the arcs they cut off.`
+      solution: String.raw`Since $P$ lies between $A$ and $C$, the angle $\angle APB$ is an exterior angle of triangle $PBC$, so it equals the sum of the two opposite interior angles: $\angle APB=\angle PBC+\angle PCB=\angle DBC+\angle ACB$ ({{ref:fig:pp-arcs}}). Each of these is an inscribed angle. $\angle DBC$ stands on arc $CD$ (not containing $B$), so it is $\tfrac12\cdot 40^\circ=20^\circ$; $\angle ACB$ stands on arc $AB$ (not containing $C$), so it is $\tfrac12\cdot80^\circ=40^\circ$. Hence $\angle APB=60^\circ$, the average of the two arcs. The same argument shows that two chords always cross at an angle equal to half the sum of the arcs they cut off.
+
+{{fig:pp-arcs}}`
     },
     "p-ahsme91": {
       kind: "practice", slug: "1991-ahsme-10",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Every chord through $P$ has product $15^2-9^2=144$ (the {{ref:cor-inside}}). The longest chord through $P$ is the diameter, of length $30$. The shortest has equal pieces, $12$ and $12$, so it has length $24$; it is the chord perpendicular to $OP$.
+      solution: String.raw`Every chord through $P$ has product $15^2-9^2=144$ (the {{ref:cor-inside}}) ({{ref:fig:p-ahsme91}}). The longest chord through $P$ is the diameter, of length $30$. The shortest has equal pieces, $12$ and $12$, so it has length $24$; it is the chord perpendicular to $OP$.
 
 Every length in between occurs, and each exactly twice. A chord at distance $h$ from the center has length $2\sqrt{15^2-h^2}$. As a line through $P$ turns from perpendicular to $OP$ to along $OP$, its distance $h$ from the center changes continuously from $9$ to $0$, and each value of $h$ strictly between $0$ and $9$ is taken by exactly two lines through $P$, mirror images of each other in the line $OP$.
 
-So the integer lengths are $24$ (one chord), $25$ to $29$ (two chords each, $10$ chords) and $30$ (one chord): $12$ chords, choice (B).`
+So the integer lengths are $24$ (one chord), $25$ to $29$ (two chords each, $10$ chords) and $30$ (one chord): $12$ chords, choice (B).
+
+{{fig:p-ahsme91}}`
     },
     "p-hmmt14c": {
       kind: "practice", slug: "2014-hmmt-february-geometry-1",
       answer: "2sqrt(21)", prompt: String.raw`Enter $CD$.`,
-      solution: String.raw`__Which point, which circle.__ $A$ lies on the small circle, so it is inside the large one, at distance $4$ from the common center $O$. The line $AB$ is a chord of the large circle through $A$, so the {{ref:cor-inside}} gives $AC\cdot AD=6^2-4^2=20$, where $C$, $A$, $B$, $D$ lie in that order.
+      solution: String.raw`__Which point, which circle.__ $A$ lies on the small circle, so it is inside the large one, at distance $4$ from the common center $O$ ({{ref:fig:p-hmmt14c}}). The line $AB$ is a chord of the large circle through $A$, so the {{ref:cor-inside}} gives $AC\cdot AD=6^2-4^2=20$, where $C$, $A$, $B$, $D$ lie in that order.
 
 __Symmetry.__ The perpendicular from $O$ to the line bisects both $AB$ and $CD$, so $CA=BD$. Call it $x$. Then $AD=AB+BD=x+2$, and $x(x+2)=20$, so $x^2+2x-20=0$ and $x=-1+\sqrt{21}$ (the positive root).
 
-Therefore $CD=2x+2=2\sqrt{21}$. As a check, the line is at distance $\sqrt{4^2-1^2}=\sqrt{15}$ from $O$, so $CD=2\sqrt{6^2-15}=2\sqrt{21}$.`
+Therefore $CD=2x+2=2\sqrt{21}$. As a check, the line is at distance $\sqrt{4^2-1^2}=\sqrt{15}$ from $O$, so $CD=2\sqrt{6^2-15}=2\sqrt{21}$.
+
+{{fig:p-hmmt14c}}`
     },
     "p-hmmt15n": {
       kind: "practice", slug: "2015-hmmt-november-general-4",
@@ -737,30 +757,38 @@ __The radius.__ $r^2=AM^2+OM^2=81+49=130$, so the area is $130\pi$.`
     "p-smt24": {
       kind: "practice", slug: "2024-smt-geometry-3",
       answer: "sqrt(7)/14", prompt: String.raw`Enter $AP$.`,
-      solution: String.raw`__The tangent.__ The inscribed circle of a regular hexagon touches each side at its midpoint (its radius is the apothem). So from $A$ the tangent to $\omega$ along $AB$ touches at the midpoint of $AB$, and its length is $\tfrac12$.
+      solution: String.raw`__The tangent.__ The inscribed circle of a regular hexagon touches each side at its midpoint (its radius is the apothem) ({{ref:fig:p-smt24}}). So from $A$ the tangent to $\omega$ along $AB$ touches at the midpoint of $AB$, and its length is $\tfrac12$.
 
 __The secant.__ $M$, the midpoint of $BC$, is also a point of tangency, so it is on $\omega$, and line $AM$ is a secant from $A$ meeting $\omega$ at $P$ and $M$. With the center at the origin, $A=(1,0)$, $B=(\tfrac12,\tfrac{\sqrt3}2)$ and $C=(-\tfrac12,\tfrac{\sqrt3}2)$, so $M=(0,\tfrac{\sqrt3}2)$ and $AM^2=1+\tfrac34=\tfrac74$.
 
-__The equation.__ $AP\cdot AM=\left(\tfrac12\right)^2$, so $AP=\dfrac{1/4}{\sqrt7/2}=\dfrac{1}{2\sqrt7}=\dfrac{\sqrt7}{14}$.`
+__The equation.__ $AP\cdot AM=\left(\tfrac12\right)^2$, so $AP=\dfrac{1/4}{\sqrt7/2}=\dfrac{1}{2\sqrt7}=\dfrac{\sqrt7}{14}$.
+
+{{fig:p-smt24}}`
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-32",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $O$ be the center. The radius to the point of tangency is perpendicular to the tangent, so $OA^2=r^2+l^2=r^2+\tfrac{16}{9}r^2=\tfrac{25}{9}r^2$ and $OA=\tfrac53r$. The nearest point of the circle to $A$ is on segment $OA$, at distance $OA-r=\tfrac23r$ from $A$. Since $r=\tfrac34l$, this is $\tfrac12l$: choice (C). (Choice (D), $\tfrac23l$, is the tempting slip of writing $\tfrac23r$ with $l$ in place of $r$.)`
+      solution: String.raw`Let $O$ be the center ({{ref:fig:p-ahsme59}}). The radius to the point of tangency is perpendicular to the tangent, so $OA^2=r^2+l^2=r^2+\tfrac{16}{9}r^2=\tfrac{25}{9}r^2$ and $OA=\tfrac53r$. The nearest point of the circle to $A$ is on segment $OA$, at distance $OA-r=\tfrac23r$ from $A$. Since $r=\tfrac34l$, this is $\tfrac12l$: choice (C). (Choice (D), $\tfrac23l$, is the tempting slip of writing $\tfrac23r$ with $l$ in place of $r$.)
+
+{{fig:p-ahsme59}}`
     },
     "p-smt12": {
       kind: "practice", slug: "2012-smt-general-23",
       answer: "18sqrt(5)", prompt: String.raw`Enter $BC$.`,
-      solution: String.raw`__The secant from $C$.__ $BC$ is tangent at $B$, and line $CA$ meets the circle at $D$ and $A$, so the {{ref:thm-tangent}} gives $CB^2=CD\cdot CA$. We need $CA$.
+      solution: String.raw`__The secant from $C$.__ $BC$ is tangent at $B$, and line $CA$ meets the circle at $D$ and $A$, so the {{ref:thm-tangent}} gives $CB^2=CD\cdot CA$ ({{ref:fig:p-smt12}}). We need $CA$.
 
 __Finding $CA$.__ $AB$ is a diameter, so $\angle ADB=90^\circ$; and $\angle ABC=90^\circ$ because $BC$ is tangent at $B$. In the right triangle $ABC$, $BD$ is the altitude to the hypotenuse, so $AB^2=AD\cdot AC$ (G1.4.3): $36^2=24\cdot AC$ and $AC=54$.
 
-Hence $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check: $AC^2-AB^2=2916-1296=1620$.`
+Hence $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check: $AC^2-AB^2=2916-1296=1620$.
+
+{{fig:p-smt12}}`
     },
     "p-bmmt25": {
       kind: "practice", slug: "2025-bmmt-individual-13",
       answer: "16/9", prompt: String.raw`Enter $CD$.`,
-      solution: String.raw`Let $CD=x$. From $D$, $DA$ is a tangent and $DCB$ is a secant, so the {{ref:thm-tangent}} gives $DA^2=DC\cdot DB=x(x+9)$. The right angle at $C$ gives a second expression: $DA^2=AC^2+CD^2=16+x^2$. Equating, $x^2+9x=16+x^2$, so $x=\tfrac{16}{9}$. Power gave one equation and the right triangle the other, as in Section G2.2.6.`
+      solution: String.raw`Let $CD=x$ ({{ref:fig:p-bmmt25}}). From $D$, $DA$ is a tangent and $DCB$ is a secant, so the {{ref:thm-tangent}} gives $DA^2=DC\cdot DB=x(x+9)$. The right angle at $C$ gives a second expression: $DA^2=AC^2+CD^2=16+x^2$. Equating, $x^2+9x=16+x^2$, so $x=\tfrac{16}{9}$. Power gave one equation and the right triangle the other, as in Section G2.2.6.
+
+{{fig:p-bmmt25}}`
     },
     "pp-reverse": {
       kind: "practice",
@@ -771,7 +799,9 @@ Hence $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check: $AC^2-AB
     "p-mbmt16": {
       kind: "practice", slug: "2016-mbmt-upper-geometry-4",
       answer: "24", prompt: String.raw`Enter the longest possible $CD$.`,
-      solution: String.raw`Every line through $C$ that meets the circle, at $D$ and $E$ with $D$ the nearer point, has $CD\cdot CE=CB\cdot CA=16\cdot36=576$ (the {{ref:thm-secants}}, or the {{ref:thm-tangent}} when $D=E$). Since $CD\le CE$, $CD^2\le CD\cdot CE=576$, so $CD\le 24$, with equality exactly when $D=E$: when the ray is tangent. $C$ is outside the circle, so a tangent ray exists, and the longest possible $CD$ is $24$. The radius $\tfrac{201}{6}$ is not needed: the answer depends only on the power of $C$.`
+      solution: String.raw`Every line through $C$ that meets the circle, at $D$ and $E$ with $D$ the nearer point, has $CD\cdot CE=CB\cdot CA=16\cdot36=576$ (the {{ref:thm-secants}}, or the {{ref:thm-tangent}} when $D=E$) ({{ref:fig:p-mbmt16}}). Since $CD\le CE$, $CD^2\le CD\cdot CE=576$, so $CD\le 24$, with equality exactly when $D=E$: when the ray is tangent. $C$ is outside the circle, so a tangent ray exists, and the longest possible $CD$ is $24$. The radius $\tfrac{201}{6}$ is not needed: the answer depends only on the power of $C$.
+
+{{fig:p-mbmt16}}`
     },
     "p-ahsme92": {
       kind: "practice", slug: "1992-ahsme-27",
@@ -791,9 +821,11 @@ __The diameter.__ $A$, $B$, $P$ are collinear, so $\angle ABD=90^\circ$ as well,
     "p-chmmc14": {
       kind: "practice", slug: "2014-chmmc-individual-8",
       answer: "5", prompt: "Enter the radius.",
-      solution: String.raw`$B$ is on a diameter and between $A$ and $C$, so it is inside the circle. Let $M$ be the midpoint of $AC$ and $O$ the center, so $OM\perp AC$. Then $AM=4$ and $BM=AM-AB=3$. In the right triangle $OMB$, the angle at $B$ is $45^\circ$ (the angle between the secant and the diameter), so $OM=BM=3$. Hence $r^2=OM^2+AM^2=9+16=25$ and $r=5$.
+      solution: String.raw`$B$ is on a diameter and between $A$ and $C$, so it is inside the circle ({{ref:fig:p-chmmc14}}). Let $M$ be the midpoint of $AC$ and $O$ the center, so $OM\perp AC$. Then $AM=4$ and $BM=AM-AB=3$. In the right triangle $OMB$, the angle at $B$ is $45^\circ$ (the angle between the secant and the diameter), so $OM=BM=3$. Hence $r^2=OM^2+AM^2=9+16=25$ and $r=5$.
 
-Check with power: $OB^2=OM^2+BM^2=18$, and the {{ref:cor-inside}} requires $AB\cdot BC=r^2-OB^2$: indeed $1\cdot7=25-18$.`
+Check with power: $OB^2=OM^2+BM^2=18$, and the {{ref:cor-inside}} requires $AB\cdot BC=r^2-OB^2$: indeed $1\cdot7=25-18$.
+
+{{fig:p-chmmc14}}`
     },
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-geometry-6",
@@ -851,17 +883,23 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
     "rv-ahsme54": {
       kind: "practice", slug: "1954-ahsme-9",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$PQ\cdot PR=9\cdot16=144$, and this is $OP^2-r^2=169-r^2$. So $r^2=25$ and $r=5$, choice (C).`
+      solution: String.raw`$PQ\cdot PR=9\cdot16=144$, and this is $OP^2-r^2=169-r^2$ ({{ref:fig:rv-ahsme54}}). So $r^2=25$ and $r=5$, choice (C).
+
+{{fig:rv-ahsme54}}`
     },
     "rv-ahsme62": {
       kind: "practice", slug: "1962-ahsme-25",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the circle touch $BC$ at $T$, with center $O$. The center is on the perpendicular bisector of the chord $AD$, which is also the perpendicular bisector of $BC$; and $OT\perp BC$, so $T$ is on that line too: $T$ is the midpoint of $BC$. The chord $AD$ is parallel to $BC$ at distance $8$, so its distance from $O$ is $8-r$, and its half-length is $4$. Hence $r^2=4^2+(8-r)^2$, so $16r=80$ and $r=5$, choice (C). (Check with power: from $B$, $BT^2=16$, and line $BA$ meets the circle at $A$ and a second point $A'$ with $BA\cdot BA'=16$, so $BA'=2$ and the chord $AA'=6$.)`
+      solution: String.raw`Let the circle touch $BC$ at $T$, with center $O$ ({{ref:fig:rv-ahsme62}}). The center is on the perpendicular bisector of the chord $AD$, which is also the perpendicular bisector of $BC$; and $OT\perp BC$, so $T$ is on that line too: $T$ is the midpoint of $BC$. The chord $AD$ is parallel to $BC$ at distance $8$, so its distance from $O$ is $8-r$, and its half-length is $4$. Hence $r^2=4^2+(8-r)^2$, so $16r=80$ and $r=5$, choice (C). (Check with power: from $B$, $BT^2=16$, and line $BA$ meets the circle at $A$ and a second point $A'$ with $BA\cdot BA'=16$, so $BA'=2$ and the chord $AA'=6$.)
+
+{{fig:rv-ahsme62}}`
     },
     "rv-hmmt02": {
       kind: "practice", slug: "2002-hmmt-february-geometry-9",
       answer: "41", prompt: String.raw`Enter $OC$.`,
-      solution: String.raw`$C$ is outside the circle on line $AB$, so $CB\cdot CA=OC^2-OA^2$: $28\cdot52=1456=OC^2-225$, so $OC^2=1681$ and $OC=41$.`
+      solution: String.raw`$C$ is outside the circle on line $AB$, so $CB\cdot CA=OC^2-OA^2$: $28\cdot52=1456=OC^2-225$, so $OC^2=1681$ and $OC=41$ ({{ref:fig:rv-hmmt02}}).
+
+{{fig:rv-hmmt02}}`
     },
     "rv-ahsme74": {
       kind: "practice", slug: "1974-ahsme-23",
@@ -876,12 +914,16 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
     "rv-hmmt11": {
       kind: "practice", slug: "2011-hmmt-november-theme-8",
       answer: "12pi", prompt: "Enter the area (type pi for π).",
-      solution: String.raw`The tangent $PD$ and the secant $PFE$ give $PD^2=PF\cdot PE$, so $PE=8$ and $FE=6$. In triangle $PDF$, $PD=2\,PF$ and $\angle P=60^\circ$; as in {{ref:p-ahsme92}}, the midpoint $N$ of $PD$ makes triangle $PFN$ equilateral, so $NF=ND$ and $\angle PFD=90^\circ$. Hence $\angle DFE=90^\circ$, so $DE$ is a diameter. $DF^2=PD^2-PF^2=12$, so $DE^2=DF^2+FE^2=48$, $r^2=12$ and the area is $12\pi$.`
+      solution: String.raw`The tangent $PD$ and the secant $PFE$ give $PD^2=PF\cdot PE$, so $PE=8$ and $FE=6$ ({{ref:fig:rv-hmmt11}}). In triangle $PDF$, $PD=2\,PF$ and $\angle P=60^\circ$; as in {{ref:p-ahsme92}}, the midpoint $N$ of $PD$ makes triangle $PFN$ equilateral, so $NF=ND$ and $\angle PFD=90^\circ$. Hence $\angle DFE=90^\circ$, so $DE$ is a diameter. $DF^2=PD^2-PF^2=12$, so $DE^2=DF^2+FE^2=48$, $r^2=12$ and the area is $12\pi$.
+
+{{fig:rv-hmmt11}}`
     },
     "rv-pumac18": {
       kind: "practice", slug: "2018-pumac-division-b-geometry-3",
       answer: "120", prompt: "Enter the radius.",
-      solution: String.raw`The hypotenuse of triangle $ABC$ is $AB$, so $AB^2=16\cdot[ABC]=16\cdot\tfrac12\cdot AC\cdot30=240\,AC$. Since $AD$ is a diameter, $\angle ABD=90^\circ$, and $BC$ is the altitude of the right triangle $ABD$, so $AB^2=AC\cdot AD$ (G1.4.3). Hence $AD=240$ and the radius is $120$. Such a configuration exists: $BC^2=AC\cdot CD$ (the {{ref:cor-inside}} at $C$, with $BC$ half of the chord through $C$ perpendicular to $AD$) gives $AC(240-AC)=900$, which has a positive root.`
+      solution: String.raw`The hypotenuse of triangle $ABC$ is $AB$, so $AB^2=16\cdot[ABC]=16\cdot\tfrac12\cdot AC\cdot30=240\,AC$ ({{ref:fig:rv-pumac18}}). Since $AD$ is a diameter, $\angle ABD=90^\circ$, and $BC$ is the altitude of the right triangle $ABD$, so $AB^2=AC\cdot AD$ (G1.4.3). Hence $AD=240$ and the radius is $120$. Such a configuration exists: $BC^2=AC\cdot CD$ (the {{ref:cor-inside}} at $C$, with $BC$ half of the chord through $C$ perpendicular to $AD$) gives $AC(240-AC)=900$, which has a positive root.
+
+{{fig:rv-pumac18}}`
     },
     "rv-ahsme67": {
       kind: "practice", slug: "1967-ahsme-29",
@@ -890,14 +932,18 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
         String.raw`$AD\parallel BC$. Which two triangles at the common point are similar, and in what ratio does that point divide $DB$?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the lines meet at $X$ on the circle. From $D$, the tangent $DA$ and the secant $DXB$ give $a^2=DX\cdot DB$; from $C$, $b^2=CX\cdot CA$. Both tangents are perpendicular to $AB$, so $AD\parallel BC$ and triangles $XAD$ and $XCB$ are similar: $\dfrac{DX}{XB}=\dfrac{AD}{CB}=\dfrac ab$. Write $DX=ak$ and $XB=bk$. Then $a^2=ak(a+b)k$, so $k^2=\dfrac{a}{a+b}$, and in the right triangle $DAB$, $AB^2=DB^2-a^2=(a+b)^2k^2-a^2=a(a+b)-a^2=ab$. The diameter is $\sqrt{ab}$, choice (C).`
+      solution: String.raw`Let the lines meet at $X$ on the circle ({{ref:fig:rv-ahsme67}}). From $D$, the tangent $DA$ and the secant $DXB$ give $a^2=DX\cdot DB$; from $C$, $b^2=CX\cdot CA$. Both tangents are perpendicular to $AB$, so $AD\parallel BC$ and triangles $XAD$ and $XCB$ are similar: $\dfrac{DX}{XB}=\dfrac{AD}{CB}=\dfrac ab$. Write $DX=ak$ and $XB=bk$. Then $a^2=ak(a+b)k$, so $k^2=\dfrac{a}{a+b}$, and in the right triangle $DAB$, $AB^2=DB^2-a^2=(a+b)^2k^2-a^2=a(a+b)-a^2=ab$. The diameter is $\sqrt{ab}$, choice (C).
+
+{{fig:rv-ahsme67}}`
     },
     "rv-hmmt21": {
       kind: "practice", slug: "2021-hmmt-november-general-3",
       answer: "807", prompt: String.raw`Enter $100m+n$.`,
-      solution: String.raw`Put $A=(0,0)$, $B=(1,0)$ and $D=(0,1)$. The circle is tangent to $AB$ at $E=(e,0)$, so its center is $(e,r)$ with $r=\tfrac{32}{49}$, and it passes through $D$: $e^2+(1-r)^2=r^2$, so $e^2=2r-1=\tfrac{15}{49}$. Then $DE^2=e^2+1=\tfrac{64}{49}$ and $DE=\tfrac87$, so $100m+n=807$.
+      solution: String.raw`Put $A=(0,0)$, $B=(1,0)$ and $D=(0,1)$ ({{ref:fig:rv-hmmt21}}). The circle is tangent to $AB$ at $E=(e,0)$, so its center is $(e,r)$ with $r=\tfrac{32}{49}$, and it passes through $D$: $e^2+(1-r)^2=r^2$, so $e^2=2r-1=\tfrac{15}{49}$. Then $DE^2=e^2+1=\tfrac{64}{49}$ and $DE=\tfrac87$, so $100m+n=807$.
 
-The same answer comes without coordinates: $DE^2=2r\cdot 1$, where $1$ is the distance from $D$ to the tangent line $AB$, by the right-triangle argument of {{ref:p-hmmt14t}}.`
+The same answer comes without coordinates: $DE^2=2r\cdot 1$, where $1$ is the distance from $D$ to the tangent line $AB$, by the right-triangle argument of {{ref:p-hmmt14t}}.
+
+{{fig:rv-hmmt21}}`
     },
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-february-geometry-4",

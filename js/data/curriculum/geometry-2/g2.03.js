@@ -250,21 +250,27 @@ Chapter G2.4 makes the choice of test the main skill, adds the tangent–chord a
       kind: "checkpoint",
       q: String.raw`Points $A$, $B$, $C$, $D$ lie on a circle in this order, and the arc $BCD$ (the one not containing $A$) measures $130^\circ$. Find $\angle BCD$ in degrees.`,
       answer: "115",
-      solution: String.raw`$\angle DAB$ stands on arc $BCD$, so it is $65^\circ$. $\angle BCD$ stands on the other arc, $DAB$, which is $360^\circ-130^\circ=230^\circ$, so it is $115^\circ$. The two angles add to $180^\circ$.`
+      solution: String.raw`$\angle DAB$ stands on arc $BCD$, so it is $65^\circ$ ({{ref:fig:c-arcs}}). $\angle BCD$ stands on the other arc, $DAB$, which is $360^\circ-130^\circ=230^\circ$, so it is $115^\circ$. The two angles add to $180^\circ$.
+
+{{fig:c-arcs}}`
     },
     "c-inside": {
       kind: "checkpoint",
       q: String.raw`$A$, $B$, $C$ lie on a circle $\omega$, and $D$ is a point inside $\omega$ on the same side of line $AB$ as $C$. How does $\angle ADB$ compare with $\angle ACB$?`,
       choices: [String.raw`$\angle ADB$ is larger`, String.raw`$\angle ADB$ is smaller`, "They are equal", String.raw`It depends on where $D$ is`],
       answer: "A",
-      solution: String.raw`Extend $AD$ beyond $D$ to meet $\omega$ at $D'$, on the same arc as $C$. Then $\angle AD'B=\angle ACB$ (same arc), and $\angle ADB$ is an exterior angle of triangle $DD'B$, so it is larger than the interior angle at $D'$: $\angle ADB>\angle AD'B=\angle ACB$.`
+      solution: String.raw`Extend $AD$ beyond $D$ to meet $\omega$ at $D'$, on the same arc as $C$ ({{ref:fig:c-inside}}). Then $\angle AD'B=\angle ACB$ (same arc), and $\angle ADB$ is an exterior angle of triangle $DD'B$, so it is larger than the interior angle at $D'$: $\angle ADB>\angle AD'B=\angle ACB$.
+
+{{fig:c-inside}}`
     },
     "c-center": {
       kind: "checkpoint",
       q: String.raw`Points $A$, $B$, $C$, $D$ satisfy $DA=DB=DC=5$, and $A$, $B$, $C$ are not on one line. Must $A$, $B$, $C$, $D$ be concyclic?`,
       choices: ["Yes, always", String.raw`No: $D$ is the center of the circle through $A$, $B$, $C$, so it is not on that circle`, String.raw`Only if triangle $ABC$ is equilateral`, "Only if the quadrilateral is convex"],
       answer: "B",
-      solution: String.raw`$D$ is equidistant from $A$, $B$, $C$, so it is the circumcenter of triangle $ABC$: the center of the only circle through the three points, at distance $5$ from each, and at distance $0$ from itself. The center of a circle is not on it, so the four points are not concyclic. Equal distances from $D$ make $A$, $B$, $C$ concyclic with center $D$; they say nothing about $D$ being on the circle.`
+      solution: String.raw`$D$ is equidistant from $A$, $B$, $C$, so it is the circumcenter of triangle $ABC$: the center of the only circle through the three points, at distance $5$ from each, and at distance $0$ from itself ({{ref:fig:c-center}}). The center of a circle is not on it, so the four points are not concyclic. Equal distances from $D$ make $A$, $B$, $C$ concyclic with center $D$; they say nothing about $D$ being on the circle.
+
+{{fig:c-center}}`
     },
     "ex-right": {
       kind: "example",
@@ -290,7 +296,9 @@ __Why it matters.__ A right angle at $C$ on segment $AB$ is a circle in disguise
       kind: "practice",
       problem: String.raw`Segment $AB$ has length $10$. Points $C$ and $D$ lie on the same side of line $AB$, with $\angle ACB=\angle ADB=90^\circ$ and $CD=6$. Let $M$ be the midpoint of $AB$. Find the distance from $M$ to line $CD$.`,
       answer: "4",
-      solution: String.raw`By {{ref:ex-right}}, $C$ and $D$ lie on the circle with diameter $AB$, whose center is $M$ and radius is $5$. So $CD$ is a chord of length $6$ in a circle of radius $5$, and the perpendicular from the center bisects it (G1.7.2): the distance is $\sqrt{5^2-3^2}=4$.`
+      solution: String.raw`By {{ref:ex-right}}, $C$ and $D$ lie on the circle with diameter $AB$, whose center is $M$ and radius is $5$ ({{ref:fig:pp-two-right}}). So $CD$ is a chord of length $6$ in a circle of radius $5$, and the perpendicular from the center bisects it (G1.7.2): the distance is $\sqrt{5^2-3^2}=4$.
+
+{{fig:pp-two-right}}`
     },
     "p-amc19a6": {
       kind: "practice", slug: "2019-amc-10a-6",
@@ -306,7 +314,9 @@ Three types: choice (C).`
     "p-pumac19": {
       kind: "practice", slug: "2019-pumac-division-b-geometry-1",
       answer: "140", prompt: String.raw`Enter $\angle D$ in degrees.`,
-      solution: String.raw`$D$ is the center of the circle through $A$, $B$, $C$. The inscribed angle $\angle ABC=110^\circ$ stands on the arc $AC$ that does not contain $B$, so that arc has central angle $220^\circ$. The angle $\angle ADC$ of the convex quadrilateral is the central angle on the other arc, the one containing $B$: $360^\circ-220^\circ=140^\circ$. (Taking $2\cdot110^\circ$ directly is the trap: the central angle of an obtuse inscribed angle is reflex.)`
+      solution: String.raw`$D$ is the center of the circle through $A$, $B$, $C$ ({{ref:fig:p-pumac19}}). The inscribed angle $\angle ABC=110^\circ$ stands on the arc $AC$ that does not contain $B$, so that arc has central angle $220^\circ$. The angle $\angle ADC$ of the convex quadrilateral is the central angle on the other arc, the one containing $B$: $360^\circ-220^\circ=140^\circ$. (Taking $2\cdot110^\circ$ directly is the trap: the central angle of an obtuse inscribed angle is reflex.)
+
+{{fig:p-pumac19}}`
     },
     "c-opposite": {
       kind: "checkpoint",
@@ -337,22 +347,30 @@ __What to notice.__ The same two similarities give the general rule $\dfrac{AP}{
     "p-ahsme74": {
       kind: "practice", slug: "1974-ahsme-5",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\angle EBC$ is the exterior angle at $B$, so by the {{ref:cor-exterior}} it equals the interior angle at the opposite vertex: $\angle EBC=\angle ADC=68^\circ$, choice (B). The angle $\angle BAD=92^\circ$ is not needed.`
+      solution: String.raw`$\angle EBC$ is the exterior angle at $B$, so by the {{ref:cor-exterior}} it equals the interior angle at the opposite vertex: $\angle EBC=\angle ADC=68^\circ$, choice (B) ({{ref:fig:p-ahsme74}}). The angle $\angle BAD=92^\circ$ is not needed.
+
+{{fig:p-ahsme74}}`
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-12b-13",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\angle ACB$ and $\angle ADB$ stand on the same arc $AB$, so $\angle ACB=40^\circ$. In triangle $ABC$, $\angle ABC=180^\circ-70^\circ-40^\circ=70^\circ=\angle BAC$, so the triangle is isosceles with $AC=BC=6$, choice (B). The length $AD=4$ is not needed.`
+      solution: String.raw`$\angle ACB$ and $\angle ADB$ stand on the same arc $AB$, so $\angle ACB=40^\circ$ ({{ref:fig:p-amc15}}). In triangle $ABC$, $\angle ABC=180^\circ-70^\circ-40^\circ=70^\circ=\angle BAC$, so the triangle is isosceles with $AC=BC=6$, choice (B). The length $AD=4$ is not needed.
+
+{{fig:p-amc15}}`
     },
     "p-columbus12": {
       kind: "practice", slug: "2012-columbus-state-tournament-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Equal arcs have equal chords, so exactly one pair of opposite sides is equal, say $AD=BC$ with $AB\ne CD$. Equal arcs $AD$ and $BC$ give equal inscribed angles $\angle ABD=\angle BDC$, which are alternate angles for the lines $AB$ and $CD$ cut by $BD$, so $AB\parallel CD$. If $AD\parallel BC$ too, $ABCD$ would be a cyclic parallelogram, hence a rectangle ({{ref:cor-shapes}}), with both pairs of opposite sides equal. So exactly one pair of sides is parallel: an isosceles trapezoid. The most specific choice offered is (D), trapezoid.`
+      solution: String.raw`Equal arcs have equal chords, so exactly one pair of opposite sides is equal, say $AD=BC$ with $AB\ne CD$ ({{ref:fig:p-columbus12}}). Equal arcs $AD$ and $BC$ give equal inscribed angles $\angle ABD=\angle BDC$, which are alternate angles for the lines $AB$ and $CD$ cut by $BD$, so $AB\parallel CD$. If $AD\parallel BC$ too, $ABCD$ would be a cyclic parallelogram, hence a rectangle ({{ref:cor-shapes}}), with both pairs of opposite sides equal. So exactly one pair of sides is parallel: an isosceles trapezoid. The most specific choice offered is (D), trapezoid.
+
+{{fig:p-columbus12}}`
     },
     "pp-bisectors": {
       kind: "practice", proof: true,
       problem: String.raw`$ABCD$ is a cyclic quadrilateral. The bisector of $\angle A$ meets the circle again at $X$, and the bisector of $\angle C$ meets it again at $Y$. Prove that $XY$ is a diameter.`,
-      solution: String.raw`The bisector of the inscribed angle $\angle DAB$ cuts its arc $BCD$ (the arc not containing $A$) into two equal halves, because equal inscribed angles stand on equal arcs. So $X$ is the midpoint of arc $BCD$. In the same way $Y$ is the midpoint of arc $DAB$. These two arcs make up the whole circle, and they meet at $B$ and $D$. Going from $X$ through $D$ to $Y$ covers half of arc $BCD$ and half of arc $DAB$, which is half the circle, $180^\circ$. So $X$ and $Y$ are the ends of an arc of $180^\circ$: $XY$ is a diameter.`
+      solution: String.raw`The bisector of the inscribed angle $\angle DAB$ cuts its arc $BCD$ (the arc not containing $A$) into two equal halves, because equal inscribed angles stand on equal arcs ({{ref:fig:pp-bisectors}}). So $X$ is the midpoint of arc $BCD$. In the same way $Y$ is the midpoint of arc $DAB$. These two arcs make up the whole circle, and they meet at $B$ and $D$. Going from $X$ through $D$ to $Y$ covers half of arc $BCD$ and half of arc $DAB$, which is half the circle, $180^\circ$. So $X$ and $Y$ are the ends of an arc of $180^\circ$: $XY$ is a diameter.
+
+{{fig:pp-bisectors}}`
     },
     "c-products": {
       kind: "checkpoint",
@@ -382,22 +400,30 @@ __The area.__ The circle has radius $\tfrac{25}2$ and area $\tfrac{625}{4}\pi$. 
       kind: "practice",
       problem: String.raw`Convex quadrilateral $ABCD$ has $\angle ABD=\angle ACD=38^\circ$ and $\angle BAC=71^\circ$. Find $\angle BDC$ in degrees.`,
       answer: "71",
-      solution: String.raw`$B$ and $C$ see segment $AD$ under equal angles, and they are on the same side of line $AD$ because $ABCD$ is convex. So $ABCD$ is cyclic ({{ref:thm-equal}}), and $\angle BDC=\angle BAC=71^\circ$, both standing on arc $BC$.`
+      solution: String.raw`$B$ and $C$ see segment $AD$ under equal angles, and they are on the same side of line $AD$ because $ABCD$ is convex ({{ref:fig:pp-test}}). So $ABCD$ is cyclic ({{ref:thm-equal}}), and $\angle BDC=\angle BAC=71^\circ$, both standing on arc $BC$.
+
+{{fig:pp-test}}`
     },
     "p-mbmt23": {
       kind: "practice", slug: "2023-mbmt-lower-geometry-7",
       answer: "180", prompt: "Enter the sum in degrees.",
-      solution: String.raw`$7^2+24^2=625=25^2$, so triangle $ABD$ has a right angle at $A$; and $15^2+20^2=625$, so triangle $BCD$ has a right angle at $C$ (G1.4.1). The angles of $ABCD$ add to $360^\circ$, so $\angle ABC+\angle ADC=360^\circ-90^\circ-90^\circ=180^\circ$. (The two right angles stand on $BD$, so $ABCD$ is cyclic with diameter $BD$, and the answer is also the {{ref:thm-opposite}}.)`
+      solution: String.raw`$7^2+24^2=625=25^2$, so triangle $ABD$ has a right angle at $A$; and $15^2+20^2=625$, so triangle $BCD$ has a right angle at $C$ (G1.4.1) ({{ref:fig:p-mbmt23}}). The angles of $ABCD$ add to $360^\circ$, so $\angle ABC+\angle ADC=360^\circ-90^\circ-90^\circ=180^\circ$. (The two right angles stand on $BD$, so $ABCD$ is cyclic with diameter $BD$, and the answer is also the {{ref:thm-opposite}}.)
+
+{{fig:p-mbmt23}}`
     },
     "p-ahsme58": {
       kind: "practice", slug: "1958-ahsme-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each side of the quadrilateral cuts off an arc outside the quadrilateral, and the four arcs add to $360^\circ$. An angle inscribed in the segment over a side whose arc is $x$ stands on the rest of the circle, $360^\circ-x$, so it measures $180^\circ-\tfrac x2$. The four angles add to $4\cdot180^\circ-\tfrac12\cdot360^\circ=540^\circ$, choice (D).`
+      solution: String.raw`Each side of the quadrilateral cuts off an arc outside the quadrilateral, and the four arcs add to $360^\circ$ ({{ref:fig:p-ahsme58}}). An angle inscribed in the segment over a side whose arc is $x$ stands on the rest of the circle, $360^\circ-x$, so it measures $180^\circ-\tfrac x2$. The four angles add to $4\cdot180^\circ-\tfrac12\cdot360^\circ=540^\circ$, choice (D).
+
+{{fig:p-ahsme58}}`
     },
     "pp-trapezoid": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that every isosceles trapezoid is cyclic: if $AB\parallel CD$ and $AD=BC$, with $ABCD$ not a parallelogram, then $A$, $B$, $C$, $D$ are concyclic.`,
-      solution: String.raw`Drop perpendiculars from $D$ and $C$ to line $AB$, with feet $E$ and $F$. They are equal, since both are the distance between the parallel lines, and $AD=BC$, so the right triangles $AED$ and $BFC$ are congruent (hypotenuse and leg), and $\angle DAB=\angle CBA$. Angles on the same leg between parallel lines add to $180^\circ$ (co-interior angles), so $\angle ABC+\angle BCD=180^\circ$ and therefore $\angle DAB+\angle BCD=180^\circ$. By the {{ref:thm-opp-converse}}, $ABCD$ is cyclic. (A parallelogram with $AD=BC$ would also satisfy the hypotheses; that is why it is excluded. Only a rectangle among parallelograms is cyclic.)`
+      solution: String.raw`Drop perpendiculars from $D$ and $C$ to line $AB$, with feet $E$ and $F$ ({{ref:fig:pp-trapezoid}}). They are equal, since both are the distance between the parallel lines, and $AD=BC$, so the right triangles $AED$ and $BFC$ are congruent (hypotenuse and leg), and $\angle DAB=\angle CBA$. Angles on the same leg between parallel lines add to $180^\circ$ (co-interior angles), so $\angle ABC+\angle BCD=180^\circ$ and therefore $\angle DAB+\angle BCD=180^\circ$. By the {{ref:thm-opp-converse}}, $ABCD$ is cyclic. (A parallelogram with $AD=BC$ would also satisfy the hypotheses; that is why it is excluded. Only a rectangle among parallelograms is cyclic.)
+
+{{fig:pp-trapezoid}}`
     },
     "ex-altitudes": {
       kind: "example",
@@ -447,26 +473,34 @@ __What to notice.__ One pair of equal inscribed angles, $\angle DBC=\angle DAC$,
     "p-pumac15": {
       kind: "practice", slug: "2015-pumac-division-b-geometry-5",
       answer: "60", prompt: String.raw`Enter $\angle BPD$ in degrees.`,
-      solution: String.raw`$\angle BAD=40^\circ$, so the opposite angle is $\angle BCD=140^\circ$ ({{ref:thm-opposite}}), and the bisector makes $\angle PCD=70^\circ$. In triangle $CDP$, $\angle CDP=\angle CDA=80^\circ$, so $\angle CPD=180^\circ-70^\circ-80^\circ=30^\circ$. Since $CB=CD$ and $CP$ bisects $\angle BCD$, reflection in line $CP$ swaps $B$ and $D$ and fixes $P$; so $\angle BPC=\angle CPD=30^\circ$ and $\angle BPD=60^\circ$.`
+      solution: String.raw`$\angle BAD=40^\circ$, so the opposite angle is $\angle BCD=140^\circ$ ({{ref:thm-opposite}}), and the bisector makes $\angle PCD=70^\circ$ ({{ref:fig:p-pumac15}}). In triangle $CDP$, $\angle CDP=\angle CDA=80^\circ$, so $\angle CPD=180^\circ-70^\circ-80^\circ=30^\circ$. Since $CB=CD$ and $CP$ bisects $\angle BCD$, reflection in line $CP$ swaps $B$ and $D$ and fixes $P$; so $\angle BPC=\angle CPD=30^\circ$ and $\angle BPD=60^\circ$.
+
+{{fig:p-pumac15}}`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-12a-8",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__Equal arcs.__ $\angle BEC=\angle CED=30^\circ$ are inscribed angles on arcs $BC$ and $CD$, so those arcs are equal. Then $\angle BAC=\angle CAD=30^\circ$ (inscribed on the same arcs): $AC$ bisects $\angle BAD=60^\circ$.
+      solution: String.raw`__Equal arcs.__ $\angle BEC=\angle CED=30^\circ$ are inscribed angles on arcs $BC$ and $CD$, so those arcs are equal ({{ref:fig:p-amc25}}). Then $\angle BAC=\angle CAD=30^\circ$ (inscribed on the same arcs): $AC$ bisects $\angle BAD=60^\circ$.
 
 __The diagonal $BD$.__ Drop the perpendicular from $B$ to $AD$, with foot $H$. With $\angle A=60^\circ$, triangle $ABH$ is a $30$–$60$–$90$ triangle: $AH=\tfrac92$ and $BH=\tfrac{9\sqrt3}{2}$. Then $HD=24-\tfrac92=\tfrac{39}2$ and $BD^2=\left(\tfrac{39}2\right)^2+\left(\tfrac{9\sqrt3}2\right)^2=\tfrac{1521+243}{4}=441$, so $BD=21$.
 
-__The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{FD}=\dfrac{AB}{AD}=\dfrac{9}{24}$ (the angle bisector theorem), and $BF=21\cdot\dfrac{9}{33}=\dfrac{63}{11}$, choice (E).`
+__The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{FD}=\dfrac{AB}{AD}=\dfrac{9}{24}$ (the angle bisector theorem), and $BF=21\cdot\dfrac{9}{33}=\dfrac{63}{11}$, choice (E).
+
+{{fig:p-amc25}}`
     },
     "pp-antiparallel": {
       kind: "practice", proof: true,
       problem: String.raw`In acute triangle $ABC$, $BE$ and $CF$ are altitudes ($E$ on $AC$, $F$ on $AB$). Prove that $\angle AEF=\angle ABC$, so that triangle $AEF$ is similar to triangle $ABC$.`,
-      solution: String.raw`$B$, $C$, $E$, $F$ are concyclic, on the circle with diameter $BC$ ({{ref:ex-altitudes}}). In the cyclic quadrilateral $BCEF$, the exterior angle at $E$ equals the interior angle at the opposite vertex $B$ ({{ref:cor-exterior}}): the exterior angle at $E$ is $\angle AEF$, because $A$ lies on line $CE$ beyond $E$. So $\angle AEF=\angle FBC=\angle ABC$. Triangles $AEF$ and $ABC$ share the angle at $A$, so they are similar, with $E\leftrightarrow B$ and $F\leftrightarrow C$.`
+      solution: String.raw`$B$, $C$, $E$, $F$ are concyclic, on the circle with diameter $BC$ ({{ref:ex-altitudes}}) ({{ref:fig:pp-antiparallel}}). In the cyclic quadrilateral $BCEF$, the exterior angle at $E$ equals the interior angle at the opposite vertex $B$ ({{ref:cor-exterior}}): the exterior angle at $E$ is $\angle AEF$, because $A$ lies on line $CE$ beyond $E$. So $\angle AEF=\angle FBC=\angle ABC$. Triangles $AEF$ and $ABC$ share the angle at $A$, so they are similar, with $E\leftrightarrow B$ and $F\leftrightarrow C$.
+
+{{fig:pp-antiparallel}}`
     },
     "pp-reflect-h": {
       kind: "practice", proof: true,
       problem: String.raw`$H$ is the orthocenter of acute triangle $ABC$, and $H'$ is the reflection of $H$ in line $BC$. Prove that $H'$ lies on the circle through $A$, $B$, $C$.`,
-      solution: String.raw`Reflection in $BC$ fixes $B$ and $C$ and preserves angles, so $\angle BH'C=\angle BHC=180^\circ-\angle A$ ({{ref:ex-altitudes}}). $H$ is inside the acute triangle, so $H'$ is on the other side of $BC$ from $A$, and $ABH'C$ is a convex quadrilateral with $\angle BAC+\angle BH'C=180^\circ$. By the {{ref:thm-opp-converse}}, it is cyclic: $H'$ lies on the circumcircle.`
+      solution: String.raw`Reflection in $BC$ fixes $B$ and $C$ and preserves angles, so $\angle BH'C=\angle BHC=180^\circ-\angle A$ ({{ref:ex-altitudes}}) ({{ref:fig:pp-reflect-h}}). $H$ is inside the acute triangle, so $H'$ is on the other side of $BC$ from $A$, and $ABH'C$ is a convex quadrilateral with $\angle BAC+\angle BH'C=180^\circ$. By the {{ref:thm-opp-converse}}, it is cyclic: $H'$ lies on the circumcircle.
+
+{{fig:pp-reflect-h}}`
     },
     "r-twice": {
       kind: "practice",
@@ -478,7 +512,9 @@ __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{
       kind: "practice",
       problem: String.raw`Cyclic quadrilateral $ABCD$ has $AB=AD$ and $\angle BCD=100^\circ$. Find $\angle ABD$ in degrees.`,
       answer: "50",
-      solution: String.raw`$\angle BAD=180^\circ-100^\circ=80^\circ$. Triangle $ABD$ is isosceles with $AB=AD$, so $\angle ABD=\tfrac12(180^\circ-80^\circ)=50^\circ$.`
+      solution: String.raw`$\angle BAD=180^\circ-100^\circ=80^\circ$ ({{ref:fig:r-isosceles}}). Triangle $ABD$ is isosceles with $AB=AD$, so $\angle ABD=\tfrac12(180^\circ-80^\circ)=50^\circ$.
+
+{{fig:r-isosceles}}`
     },
     "r-parallelogram": {
       kind: "practice",
@@ -503,7 +539,9 @@ __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{
       kind: "practice",
       problem: String.raw`An isosceles trapezoid has parallel sides of lengths $6$ and $8$, and height $7$. Find the radius of its circumscribed circle.`,
       answer: "5",
-      solution: String.raw`The trapezoid is cyclic ({{ref:pp-trapezoid}}). Put the long side on the $x$-axis from $(-4,0)$ to $(4,0)$ and the short side from $(-3,7)$ to $(3,7)$. By symmetry the center is $(0,k)$, and $16+k^2=9+(7-k)^2$ gives $14k=42$, $k=3$. The radius is $\sqrt{16+9}=5$.`
+      solution: String.raw`The trapezoid is cyclic ({{ref:pp-trapezoid}}) ({{ref:fig:r-trapezoid}}). Put the long side on the $x$-axis from $(-4,0)$ to $(4,0)$ and the short side from $(-3,7)$ to $(3,7)$. By symmetry the center is $(0,k)$, and $16+k^2=9+(7-k)^2$ gives $14k=42$, $k=3$. The radius is $\sqrt{16+9}=5$.
+
+{{fig:r-trapezoid}}`
     },
     "r-hypotenuse": {
       kind: "practice",
@@ -514,11 +552,13 @@ __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{
     "r-reim": {
       kind: "practice", proof: true,
       problem: String.raw`Two circles meet at $P$ and $Q$. A line through $P$ meets the first circle again at $A$ and the second again at $B$, with $P$ between $A$ and $B$; a line through $Q$ meets the first circle again at $C$ and the second again at $D$, with $Q$ between $C$ and $D$. The points $A$, $C$, $Q$, $P$ lie in this order around the first circle, and $P$, $B$, $D$, $Q$ in this order around the second. Prove that $AC\parallel BD$.`,
-      solution: String.raw`Join $PQ$. In the first circle, $ACQP$ is a cyclic quadrilateral with its vertices in this order, so its exterior angle at $P$ equals the interior angle at the opposite vertex $C$: the angle between $PQ$ and the extension of $AP$ beyond $P$ (toward $B$) equals $\angle ACQ$ ({{ref:cor-exterior}}). That angle is $\angle QPB$. In the second circle, $PBDQ$ is a cyclic quadrilateral with its vertices in this order, so $\angle QPB+\angle QDB=180^\circ$ ({{ref:thm-opposite}}). Hence $\angle ACQ+\angle QDB=180^\circ$, that is, $\angle ACD+\angle CDB=180^\circ$, since $Q$ lies on segment $CD$.
+      solution: String.raw`Join $PQ$ ({{ref:fig:r-reim}}). In the first circle, $ACQP$ is a cyclic quadrilateral with its vertices in this order, so its exterior angle at $P$ equals the interior angle at the opposite vertex $C$: the angle between $PQ$ and the extension of $AP$ beyond $P$ (toward $B$) equals $\angle ACQ$ ({{ref:cor-exterior}}). That angle is $\angle QPB$. In the second circle, $PBDQ$ is a cyclic quadrilateral with its vertices in this order, so $\angle QPB+\angle QDB=180^\circ$ ({{ref:thm-opposite}}). Hence $\angle ACQ+\angle QDB=180^\circ$, that is, $\angle ACD+\angle CDB=180^\circ$, since $Q$ lies on segment $CD$.
 
 The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side of its side $CQ$, and $B$ and $P$ lie on the same side of the side $DQ$ of $PBDQ$. Both sides are on line $CD$, so $A$ and $B$ are on the same side of it, and the two angles are co-interior angles for the lines $AC$ and $BD$ cut by $CD$. So $AC\parallel BD$.
 
-(The orders matter. With only "$A$ and $C$ on the same side of $PQ$", the segments $AP$ and $CQ$ can cross, and then the first step changes, although the conclusion still holds.)`
+(The orders matter. With only "$A$ and $C$ on the same side of $PQ$", the segments $AP$ and $CQ$ can cross, and then the first step changes, although the conclusion still holds.)
+
+{{fig:r-reim}}`
     },
     "r-ahsme72": {
       kind: "practice", slug: "1972-ahsme-25",
@@ -526,7 +566,9 @@ The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side
         String.raw`Are there right angles hidden among the side lengths?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$25^2+60^2=4225=65^2$ and $39^2+52^2=4225$. The diagonal joining the vertex between sides $25$ and $39$ to the vertex between $52$ and $60$ splits the quadrilateral into triangles with sides $25,60$ and $39,52$ around it. If it were longer than $65$, both opposite angles would be obtuse, which is impossible since they add to $180^\circ$; if shorter, both would be acute. So it is $65$, the opposite angles are right angles, and the diagonal is a diameter: $65$, choice (C).`
+      solution: String.raw`$25^2+60^2=4225=65^2$ and $39^2+52^2=4225$ ({{ref:fig:r-ahsme72}}). The diagonal joining the vertex between sides $25$ and $39$ to the vertex between $52$ and $60$ splits the quadrilateral into triangles with sides $25,60$ and $39,52$ around it. If it were longer than $65$, both opposite angles would be obtuse, which is impossible since they add to $180^\circ$; if shorter, both would be acute. So it is $65$, the opposite angles are right angles, and the diagonal is a diameter: $65$, choice (C).
+
+{{fig:r-ahsme72}}`
     },
     "r-hmmt98": {
       kind: "practice", slug: "1998-hmmt-february-geometry-1",
@@ -536,7 +578,9 @@ The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side
     "r-smt22": {
       kind: "practice", slug: "2022-smt-geometry-2",
       answer: "110", prompt: String.raw`Enter $\angle BDC$ in degrees.`,
-      solution: String.raw`$BH\perp AC$, so in the right triangle formed by $A$, $B$ and the foot of the altitude from $B$, $\angle A=90^\circ-\angle ABH=70^\circ$. Then $\angle BHC=180^\circ-70^\circ=110^\circ$ ({{ref:ex-altitudes}}). $D$ is on side $CA$, so it is on the same side of $BC$ as $A$, and so is $H$, which is inside the acute triangle. So $D$ and $H$ see $BC$ from the same side of one circle, and $\angle BDC=\angle BHC=110^\circ$.`
+      solution: String.raw`$BH\perp AC$, so in the right triangle formed by $A$, $B$ and the foot of the altitude from $B$, $\angle A=90^\circ-\angle ABH=70^\circ$ ({{ref:fig:r-smt22}}). Then $\angle BHC=180^\circ-70^\circ=110^\circ$ ({{ref:ex-altitudes}}). $D$ is on side $CA$, so it is on the same side of $BC$ as $A$, and so is $H$, which is inside the acute triangle. So $D$ and $H$ see $BC$ from the same side of one circle, and $\angle BDC=\angle BHC=110^\circ$.
+
+{{fig:r-smt22}}`
     },
     "r-amc07": {
       kind: "practice", slug: "2007-amc-10b-4",
@@ -549,11 +593,13 @@ The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side
         String.raw`What is $\angle PCQ$? Which point on the bisector of $\angle PAQ$ sees $PQ$ under $90^\circ+\tfrac12\angle PAQ$?`
       ],
       answer: "40", prompt: "Enter the difference in degrees.",
-      solution: String.raw`__The angles of $ABCD$.__ In triangle $ABD$, $\angle BAD=60^\circ$. $BC=CD$, so $C$ is the midpoint of arc $BD$ and $\angle CBD=\angle CDB=\angle BAC=\angle CAD=30^\circ$. Hence $\angle ABC=70^\circ+30^\circ=100^\circ$ and $\angle ADC=50^\circ+30^\circ=80^\circ$.
+      solution: String.raw`__The angles of $ABCD$.__ In triangle $ABD$, $\angle BAD=60^\circ$ ({{ref:fig:ch-cmimc17}}). $BC=CD$, so $C$ is the midpoint of arc $BD$ and $\angle CBD=\angle CDB=\angle BAC=\angle CAD=30^\circ$. Hence $\angle ABC=70^\circ+30^\circ=100^\circ$ and $\angle ADC=50^\circ+30^\circ=80^\circ$.
 
 __Where $C$ sits in triangle $APQ$.__ $C$ lies on the bisector $AC$ of $\angle PAQ=60^\circ$, and $\angle PCQ=\angle BCD=180^\circ-60^\circ=120^\circ=90^\circ+\tfrac12\angle PAQ$ (vertical angles, then {{ref:thm-opposite}}). The incenter $I$ of triangle $APQ$ also lies on that bisector and satisfies $\angle PIQ=90^\circ+\tfrac12\angle A$ (in triangle $PIQ$ the other two angles are half of $\angle P$ and half of $\angle Q$). Along the bisector, $\angle PXQ$ strictly increases as $X$ moves from $A$ toward side $PQ$: if $X'$ is farther from $A$ than $X$, then $X'$ lies inside triangle $PXQ$, and a point inside a triangle sees a side under a larger angle than the opposite vertex does (extend $PX'$ to meet $XQ$ and use the exterior angle twice). So only one point of the bisector inside the triangle sees $PQ$ under $120^\circ$, and $C=I$.
 
-Now $PC$ bisects $\angle APQ$, and $\angle APC=\angle APD=180^\circ-60^\circ-80^\circ=40^\circ$ (triangle $APD$), so $\angle APQ=80^\circ$. Likewise $\angle AQC=\angle AQB=180^\circ-60^\circ-100^\circ=20^\circ$, so $\angle AQP=40^\circ$. The difference is $40^\circ$.`
+Now $PC$ bisects $\angle APQ$, and $\angle APC=\angle APD=180^\circ-60^\circ-80^\circ=40^\circ$ (triangle $APD$), so $\angle APQ=80^\circ$. Likewise $\angle AQC=\angle AQB=180^\circ-60^\circ-100^\circ=20^\circ$, so $\angle AQP=40^\circ$. The difference is $40^\circ$.
+
+{{fig:ch-cmimc17}}`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-geometry-4",
@@ -561,9 +607,11 @@ Now $PC$ bisects $\angle APQ$, and $\angle APC=\angle APD=180^\circ-60^\circ-80^
         String.raw`Which point of line $AC$ is as far from $A$ as $B$ is? Is it on the circle through $I$, $B$ and $C$?`
       ],
       answer: "6", prompt: String.raw`Enter $CP$.`,
-      solution: String.raw`__A guess from symmetry.__ Let $B'$ be the reflection of $B$ in line $AI$, the bisector of $\angle A$. It lies on line $AC$ with $AB'=AB=15<21$, so it is on side $AC$, and $CB'=6$. We show $B'$ is on the circle $IBC$; since that circle meets line $AC$ only at $C$ and one other point, $B'=P$.
+      solution: String.raw`__A guess from symmetry.__ Let $B'$ be the reflection of $B$ in line $AI$, the bisector of $\angle A$ ({{ref:fig:ch-pumac11}}). It lies on line $AC$ with $AB'=AB=15<21$, so it is on side $AC$, and $CB'=6$. We show $B'$ is on the circle $IBC$; since that circle meets line $AC$ only at $C$ and one other point, $B'=P$.
 
-__The angle.__ Reflection keeps angles: $\angle AB'I=\angle ABI=\tfrac12\angle B$. So $\angle IB'C=180^\circ-\tfrac12\angle B$. And $\angle IBC=\tfrac12\angle B$. In quadrilateral $IBCB'$ the angles at $B$ and $B'$ are opposite and add to $180^\circ$, so it is cyclic ({{ref:thm-opp-converse}}). Hence $CP=CB'=6$.`
+__The angle.__ Reflection keeps angles: $\angle AB'I=\angle ABI=\tfrac12\angle B$. So $\angle IB'C=180^\circ-\tfrac12\angle B$. And $\angle IBC=\tfrac12\angle B$. In quadrilateral $IBCB'$ the angles at $B$ and $B'$ are opposite and add to $180^\circ$, so it is cyclic ({{ref:thm-opp-converse}}). Hence $CP=CB'=6$.
+
+{{fig:ch-pumac11}}`
     },
     "ch-hmmt13": {
       kind: "practice", slug: "2013-hmmt-february-geometry-6",
@@ -571,11 +619,13 @@ __The angle.__ Reflection keeps angles: $\angle AB'I=\angle ABI=\tfrac12\angle B
         String.raw`Two right angles stand on $AC$. Which circle do they give, and where is its center relative to $BD$?`
       ],
       answer: "9", prompt: "Enter the product.",
-      solution: String.raw`__The hidden circle.__ $\angle ABC=\angle CDA=90^\circ$ stand on $AC$, so $A$, $B$, $C$, $D$ lie on the circle with diameter $AC$ ({{ref:ex-right}}); its center $O$ is the midpoint of $AC$.
+      solution: String.raw`__The hidden circle.__ $\angle ABC=\angle CDA=90^\circ$ stand on $AC$, so $A$, $B$, $C$, $D$ lie on the circle with diameter $AC$ ({{ref:ex-right}}); its center $O$ is the midpoint of $AC$ ({{ref:fig:ch-hmmt13}}).
 
 __Projecting onto $BD$.__ Project $A$, $O$, $C$ onto line $BD$: they go to $E$, the foot $N$ of the perpendicular from $O$, and $F$. Projection keeps midpoints, so $N$ is the midpoint of $EF$. But the perpendicular from the center to the chord $BD$ bisects it (G1.7.2), so $N$ is also the midpoint of $BD$. Hence $NE=NF$ and $NB=ND$, and subtracting, $DF=BE=3$ in every possible configuration.
 
-The smallest and the largest possible $DF$ are both $3$, so the product is $9$. (The length $BC=7$ only ensures the configuration exists.)`
+The smallest and the largest possible $DF$ are both $3$, so the product is $9$. (The length $BC=7$ only ensures the configuration exists.)
+
+{{fig:ch-hmmt13}}`
     },
     "ch-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-geometry-8",
@@ -583,11 +633,13 @@ The smallest and the largest possible $DF$ are both $3$, so the product is $9$. 
         String.raw`Is $ABCD$ cyclic? Where does the bisector of $\angle BAD$ meet the circle through $A$, $B$ and $D$ again?`
       ],
       answer: "55", prompt: String.raw`Enter $\angle ACE$ in degrees.`,
-      solution: String.raw`__A lemma: the bisector meets the circle at the arc midpoint.__ Let the bisector of $\angle BAD$ meet the circle through $A$, $B$, $D$ again at $C'$. Equal inscribed angles give equal arcs, so $C'B=C'D$: $C'$ is on the perpendicular bisector of $BD$ too. The bisector of $\angle A$ and the perpendicular bisector of $BD$ are different lines (they coincide only if $AB=AD$), so they meet in one point. $C$ is on both, so $C=C'$, and $ABCD$ is cyclic.
+      solution: String.raw`__A lemma: the bisector meets the circle at the arc midpoint.__ Let the bisector of $\angle BAD$ meet the circle through $A$, $B$, $D$ again at $C'$ ({{ref:fig:ch-hmmt07}}). Equal inscribed angles give equal arcs, so $C'B=C'D$: $C'$ is on the perpendicular bisector of $BD$ too. The bisector of $\angle A$ and the perpendicular bisector of $BD$ are different lines (they coincide only if $AB=AD$), so they meet in one point. $C$ is on both, so $C=C'$, and $ABCD$ is cyclic.
 
 __Angles.__ $\angle BAD=40^\circ$ and $\angle ABD=130^\circ$ give $\angle ADB=10^\circ$. Inscribed angles: $\angle BDC=\angle BAC=20^\circ$, so $\angle CDA=30^\circ$; and $\angle ACD=\angle ABD=130^\circ$ (both on arc $AD$, from the same side).
 
-__The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\angle DCE=75^\circ$. Hence $\angle ACE=\angle ACD-\angle ECD=130^\circ-75^\circ=55^\circ$.`
+__The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\angle DCE=75^\circ$. Hence $\angle ACE=\angle ACD-\angle ECD=130^\circ-75^\circ=55^\circ$.
+
+{{fig:ch-hmmt07}}`
     },
     "ch-brahmagupta2": {
       kind: "practice", proof: true,
@@ -595,7 +647,9 @@ __The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\a
         String.raw`Let $P$ be where the diagonals cross, and $M$, $N$ the midpoints of $AD$, $BC$. Which segments from $P$ are parallel to $ON$ and to $OM$?`
       ],
       problem: String.raw`$ABCD$ is a cyclic quadrilateral with perpendicular diagonals, and $O$ is the center of its circle. Prove that the distance from $O$ to side $BC$ equals half of side $AD$.`,
-      solution: String.raw`Let $P$ be the intersection of the diagonals, $N$ the midpoint of $BC$ and $M$ the midpoint of $AD$. Then $ON\perp BC$ (the perpendicular from the center bisects a chord), so the distance is $ON$. By {{ref:ex-brahmagupta}}, the line through $P$ perpendicular to $BC$ passes through $M$; so $PM\perp BC$, and $PM\parallel ON$. The same theorem with the roles of the sides exchanged says the line through $P$ perpendicular to $AD$ passes through $N$; so $PN\perp AD$, and since $OM\perp AD$ too, $PN\parallel OM$. So $OMPN$ is a parallelogram, and $ON=PM$. Finally, $M$ is the midpoint of the hypotenuse of the right triangle $APD$, so $PM=\tfrac12AD$ ({{ref:ex-right}}). Hence $ON=\tfrac12AD$. (If $P$, $O$, $M$, $N$ are collinear the parallelogram is degenerate, and the same equalities hold along the line.)`
+      solution: String.raw`Let $P$ be the intersection of the diagonals, $N$ the midpoint of $BC$ and $M$ the midpoint of $AD$ ({{ref:fig:ch-brahmagupta2}}). Then $ON\perp BC$ (the perpendicular from the center bisects a chord), so the distance is $ON$. By {{ref:ex-brahmagupta}}, the line through $P$ perpendicular to $BC$ passes through $M$; so $PM\perp BC$, and $PM\parallel ON$. The same theorem with the roles of the sides exchanged says the line through $P$ perpendicular to $AD$ passes through $N$; so $PN\perp AD$, and since $OM\perp AD$ too, $PN\parallel OM$. So $OMPN$ is a parallelogram, and $ON=PM$. Finally, $M$ is the midpoint of the hypotenuse of the right triangle $APD$, so $PM=\tfrac12AD$ ({{ref:ex-right}}). Hence $ON=\tfrac12AD$. (If $P$, $O$, $M$, $N$ are collinear the parallelogram is degenerate, and the same equalities hold along the line.)
+
+{{fig:ch-brahmagupta2}}`
     }
   },
   review: { title: "Review Problems", items: ["r-twice", "r-amc07", "r-isosceles", "r-hypotenuse", "r-not-cyclic", "r-parallelogram", "r-products", "r-hmmt98", "r-trapezoid", "r-ahsme72", "r-smt22", "r-reim"] },

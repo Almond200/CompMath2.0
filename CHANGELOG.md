@@ -1,5 +1,9 @@
 # Changelog
 
+**The figure pass, G2.1 to G2.4 (Claude, 2026-12-23; owner's request).**
+- 95 diagrams for problems, Checkpoints and Examples that had none: G2.1 24, G2.2 23, G2.3 27, G2.4 21. Each is computed from the problem's own numbers, with its claims asserted in the figure script, and sits in the solution, where it gives nothing away.
+- `tools/curriculum/figures/quick.py` is a short notation for such figures, on top of `figlib.py`.
+
 **The list editor has its own address, and hover captions are a setting (Claude, 2026-12-23; owner's requests).**
 - *Editor address.* A list's group editor opens at `#/list/<id>/edit`. Back, Forward, reload and bookmarks work; Save, Back to list and Escape step back to the list without adding to the history.
 - *Hover captions.* Settings, Appearance has Hover captions, Off by default. Off, no caption pops up over a button or link; screen readers still get the names. Charts and the chapter tabs keep their labels.

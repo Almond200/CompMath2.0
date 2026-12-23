@@ -195,6 +195,91 @@ f.point(A, "A", at=110); f.point(B, "B", at=200); f.point(C, "C", at=-20); f.poi
 f.point(E, "E", at=150); f.point(F, "F", at=-90)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); K = [(O, 1, "given")]
+Z = cyc("ABCD", (110, 215, 280, 345)); assert near(angle_at(Z["C"], Z["B"], Z["D"]), 115)
+keep(draw("c-arcs", "A cyclic quadrilateral ABCD with the angles at A and C marked", "$\\angle DAB$ and $\\angle BCD$ stand on the two arcs with ends $B$ and $D$.", Z, given="ABCDA", circ=K, ang="A:BD C:BD*2"))
+Z = cyc("ABCE", (205, -25, 60, 110)); Z["D′"] = Z.pop("E"); Z["D"] = lerp(Z["A"], Z["D′"], .62)
+keep(draw("c-inside", "A circle through A, B and C with D inside it; AD extended meets the circle at D prime", "$\\angle ADB$ is an exterior angle of triangle $DD'B$.", Z, given="ACB", key="ADB", aux="DD′B", circ=K, ang="D:AB", ang2="C:AB D′:AB"))
+Z = {**cyc("ABC", (100, 200, 330), 5), "D": O}
+keep(draw("c-center", "A circle through A, B and C whose center is D", "$D$ is the center of the circle, so it is not on it.", Z, given="ABCA", aux="DA DB DC", circ=[(O, 5, "given")], lens="DA=5; DB=5; DC=5", at={"D": 45}))
+ph = math.degrees(math.asin(.6)); Z = {"A": (-5.0, 0.0), "B": (5.0, 0.0), "M": O, "D": mul(deg(115 + ph), 5), "C": mul(deg(115 - ph), 5)}; Z["N"] = mid(Z["C"], Z["D"]); assert near(dist(Z["C"], Z["D"]), 6) and near(norm(Z["N"]), 4)
+keep(draw("pp-two-right", "A half circle on diameter AB with points C and D on it, right angles at both, and the distance from M to CD", "Both right angles stand on $AB$, so $C$ and $D$ are on the circle with center $M$.", Z, given="AB", aux="ACB ADB", key="CD", key2="MN", circ=[("M", 5, "given")], right="C:AB D:AB N:MC", lens="DC=6", hide="N", at={"M": -90}))
+Z = {"D": O, **cyc("ABC", (200, 270, 340))}; assert near(angle_at(Z["B"], Z["A"], Z["C"]), 110)
+keep(draw("p-pumac19", "Quadrilateral ABCD where D is the center of the circle through A, B and C", "$D$ is the center of the circle through $A$, $B$ and $C$.", Z, given="ABCDA", circ=[("D", 1, "given")], ang="B:AC=110°", ang2="D:AC", at={"D": 90}))
+Z = cyc("ABCD", (100, 185, 285, 0));
+# angles A = 92 and D = 68: arcs BCD = 184 and ABC = 136
+Z = cyc("DABC", (0, 0, 0, 0)); x = 40.0
+Z = {"D": deg(20), "A": deg(20 + 76), "B": deg(20 + 76 + 100), "C": deg(20 + 76 + 136)}
+A_ = angle_at(Z["A"], Z["B"], Z["D"]); D_ = angle_at(Z["D"], Z["A"], Z["C"]); assert near(D_, 68) and near(A_, 92)
+Z["E"] = lerp(Z["A"], Z["B"], 1.45)
+keep(draw("p-ahsme74", "A cyclic quadrilateral ABCD with AB extended beyond B to E", "The exterior angle at $B$ equals the interior angle at $D$.", Z, given="ABCDA", aux="BE", circ=K, ang="B:EC D:AC", at={"E": -90}))
+Z = cyc("ABCD", (70, 150, 290, 0)); assert near(angle_at(Z["A"], Z["B"], Z["C"]), 70) and near(angle_at(Z["D"], Z["A"], Z["B"]), 40)
+keep(draw("p-amc15", "A cyclic quadrilateral ABCD with diagonals AC and BD; the angles ACB and ADB stand on arc AB", "$\\angle ADB$ and $\\angle ACB$ stand on the arc $AB$.", Z, given="ABCDA", key="AC", aux="BD", circ=K, ang="A:BC=70°", ang2="D:AB C:AB", lens="BC=6", at={"D": 0}))
+Z = cyc("ABCD", (215, 325, 35, 145)); Z = cyc("ABCD", (220, 320, 25, 155))
+keep(draw("p-columbus12", "An isosceles trapezoid ABCD in a circle with diagonal BD; the arcs AD and BC are equal", "Equal arcs $AD$ and $BC$ give equal alternate angles at $B$ and $D$, so $AB\\parallel CD$.", Z, given="ABCDA", aux="BD", circ=K, ang="B:AD D:BC", ticks="AD BC"))
+Z = cyc("ABCD", (105, 190, 265, 20)); mb = (190 + 380) / 2; Z["X"] = deg((190 + 380) / 2); Z["Y"] = deg((20 + 190) / 2)
+Z = cyc("ABCD", (130, 190, 255, 20)); Z["X"] = deg(285); Z["Y"] = deg(105); assert near(angle_at(Z["A"], Z["B"], Z["X"]), angle_at(Z["A"], Z["D"], Z["X"])) and near(angle_at(Z["C"], Z["B"], Z["Y"]), angle_at(Z["C"], Z["D"], Z["Y"]))
+keep(draw("pp-bisectors", "A cyclic quadrilateral ABCD; the bisectors of angles A and C meet the circle again at X and Y, and XY passes through the center", "$X$ and $Y$ are the midpoints of the two arcs with ends $B$ and $D$.", Z, given="ABCDA", aux="AX CY", key="XY", circ=K, ang="A:BX A:DX", ang2="C:BY*2 C:DY*2", rad=20))
+Z = cyc("ABCD", (62, 140, 282, 346)); a1 = 38.0
+Z = {"A": deg(60), "D": deg(60 - 76), "B": deg(150), "C": deg(150 + 142)}; assert near(angle_at(Z["B"], Z["A"], Z["D"]), 38) and near(angle_at(Z["A"], Z["B"], Z["C"]), 71) and near(angle_at(Z["D"], Z["B"], Z["C"]), 71)
+keep(draw("pp-test", "A convex quadrilateral ABCD with its diagonals; angles ABD and ACD are equal", "$B$ and $C$ see $AD$ under equal angles, so the four points lie on the dashed circle.", Z, given="ABCDA AC BD", circ=[(O, 1, "aux")], ang="B:AD C:AD", ang2="A:BC*2 D:BC*2"))
+Z = {"B": (-12.5, 0.0), "D": (12.5, 0.0), "O": O}; Z["A"] = max(circle_circle(Z["B"], 7, Z["D"], 24), key=lambda q: q[1]); Z["C"] = min(circle_circle(Z["B"], 15, Z["D"], 20), key=lambda q: q[1])
+keep(draw("p-mbmt23", "Quadrilateral ABCD split by BD into two right triangles", "Both triangles have a right angle opposite $BD=25$.", Z, given="ABCDA", key="BD", circ=[(O, 12.5, "aux")], right="A:BD C:BD", lens="AB=7; BC=15; CD=20; DA=24", hide="O"))
+Z = {**cyc("ABCD", (100, 190, 275, 20)), **cyc("PQRS", (145, 232, 328, 60))}
+keep(draw("p-ahsme58", "A quadrilateral in a circle with an angle inscribed in each of the four outside segments", "Each marked angle stands on the whole circle less the arc over its side.", Z, given="ABCDA", key="APBQCRDSA", circ=K, ang="P:AB Q:BC R:CD S:DA", rad=16, hide="PQRS"))
+Z = {"A": (-4.0, 0.0), "B": (4.0, 0.0), "C": (2.2, 3.6), "D": (-2.2, 3.6), "E": (-2.2, 0.0), "F": (2.2, 0.0)}; c_ = circum(Z["A"], Z["B"], Z["C"])
+keep(draw("pp-trapezoid", "Isosceles trapezoid ABCD with perpendiculars DE and CF to AB", "The right triangles $AED$ and $BFC$ are congruent.", Z, given="ABCDA", key="DE CF", fill="AED", fill2="BFC", right="E:AD F:BC", ang="A:ED B:FC", at={"E": -90, "F": -90}))
+# BCD = 140, ADC = 80, CB = CD: arcs BC = CD = 40, DA = 200 - ... with A chosen so that ADC = 80
+Z = {"C": deg(270), "D": deg(310), "B": deg(230)}; Z["A"] = deg(230 - 120); assert near(angle_at(Z["D"], Z["A"], Z["C"]), 80) and near(angle_at(Z["A"], Z["B"], Z["D"]), 40)
+Z["P"] = meet(Z["C"], O, Z["A"], Z["D"]); assert near(angle_at(Z["P"], Z["B"], Z["D"]), 60)
+keep(draw("p-pumac15", "Cyclic quadrilateral ABCD with BC equal to CD; the bisector of angle C meets AD at P", "Reflection in line $CP$ swaps $B$ and $D$.", Z, given="ABCDA", key="CP", key2="PB", circ=K, ticks="BC CD", ang="C:BP C:DP", ang2="P:BC*2 P:DC*2", rad=20))
+bd = math.sqrt(81 + 576 - 9 * 24); Z = {"A": (0.0, 0.0), "D": (24.0, 0.0), "B": mul(deg(60), 9)}; c_ = circum(Z["A"], Z["B"], Z["D"]); Z["C"] = second(add(Z["A"], deg(30)), Z["A"], c_); Z["F"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); r_ = norm(c_)
+Z["E"] = add(c_, mul(deg(math.degrees(math.atan2(-c_[1], 12)) - 25), r_)); assert near(angle_at(Z["E"], Z["B"], Z["C"]), 30) and near(angle_at(Z["E"], Z["C"], Z["D"]), 30) and near(dist(Z["B"], Z["D"]), bd)
+keep(draw("p-amc25", "Pentagon ABCDE in a circle with AC and BD meeting at F, and the segments EB and EC", "Equal inscribed angles at $E$ mean equal arcs $BC$ and $CD$, so $AC$ bisects $\\angle BAD$.", Z, given="ABCDEA", key="AC", key2="BD", aux="EB EC", circ=[(c_, r_, "given")], ang="E:BC E:CD A:BC A:CD", lens="AB=9; AD=24", at={"F": 80}))
+T = tri(7, 6.4, 5.6); T["E"] = foot(T["B"], T["A"], T["C"]); T["F"] = foot(T["C"], T["A"], T["B"]); m_ = mid(T["B"], T["C"])
+assert near(angle_at(T["E"], T["A"], T["F"]), angle_at(T["B"], T["A"], T["C"]))
+keep(draw("pp-antiparallel", "Triangle ABC with altitudes BE and CF, the segment EF, and the circle on diameter BC", "$B$, $C$, $E$ and $F$ lie on the circle with diameter $BC$.", T, given="ABCA", key="EF", aux="BE CF", circ=[(m_, 3.5, "aux")], right="E:BC F:CB", ang="E:AF B:AC", fill="AEF", at={"E": 40, "F": 150}))
+T = tri(7, 6.4, 5.6); T["H"] = orth(T["A"], T["B"], T["C"]); T["H′"] = refl(T["H"], T["B"], T["C"]); c_ = circum(T["A"], T["B"], T["C"]); assert near(dist(c_, T["H′"]), dist(c_, T["A"]))
+T["D"] = foot(T["A"], T["B"], T["C"])
+keep(draw("pp-reflect-h", "Triangle ABC with orthocenter H and its reflection H prime in BC, which lies on the circumcircle", "$H'$ is the reflection of $H$ in $BC$.", T, given="ABCA", key="BHC", key2="BH′C", aux="AH′", circ=[(c_, dist(c_, T["A"]), "given")], right="D:HB", ticks="HD H′D", hide="D", ang="H:BC", ang2="H′:BC", rad=16))
+Z = {"C": deg(270), "B": deg(190), "D": deg(350), "A": deg(90)}; assert near(angle_at(Z["C"], Z["B"], Z["D"]), 100)
+keep(draw("r-isosceles", "A cyclic quadrilateral ABCD with AB equal to AD and diagonal BD", "Triangle $ABD$ is isosceles.", Z, given="ABCDA", key="BD", circ=K, ticks="AB AD", ang="B:AD D:AB", ang2="C:BD"))
+c1, c2 = (-1.3, 0.0), (1.5, 0.0); P_, Q_ = circle_circle(c1, 1.7, c2, 1.9); P_, Q_ = max(P_, Q_, key=lambda q: q[1]), min(P_, Q_, key=lambda q: q[1])
+Z = {"P": P_, "Q": Q_, "A": second(add(P_, deg(12)), P_, c1), "B": second(add(P_, deg(12)), P_, c2), "C": second(add(Q_, deg(-8)), Q_, c1), "D": second(add(Q_, deg(-8)), Q_, c2)}
+v1, v2 = unit(sub(Z["C"], Z["A"])), unit(sub(Z["D"], Z["B"])); assert near(v1[0] * v2[1] - v1[1] * v2[0], 0)
+keep(draw("r-reim", "Two circles meeting at P and Q, with lines APB and CQD, and the segments AC, PQ and BD", "The marked angles at $C$ and $P$ are equal, and the angles at $P$ and $D$ add to $180^\\circ$.", Z, given="AB CD", key="AC BD", aux="PQ", circ=[(c1, 1.7, "given"), (c2, 1.9, "given")], ang="C:AQ P:QB", ang2="D:BQ", at={"P": 90, "Q": -90}))
+Z = {"A": (-4.0, 0.0), "B": (4.0, 0.0), "C": (3.0, 7.0), "D": (-3.0, 7.0), "O": (0.0, 3.0), "M": (0.0, 0.0), "N": (0.0, 7.0)}
+keep(draw("r-trapezoid", "An isosceles trapezoid with parallel sides 6 and 8 and height 7 in its circumscribed circle", "The center $O$ is on the axis of symmetry, at height $k$.", Z, given="ABCDA", key="OB OC", aux="MN", circ=[("O", 5, "given")], right="M:OB N:OC", lens="OM=k; MB=4; NC=3; ON=7 − k", hide="MNABCD", at={"O": 180}))
+Z = {"B": (-32.5, 0.0), "D": (32.5, 0.0)}; Z["A"] = max(circle_circle(Z["B"], 25, Z["D"], 60), key=lambda q: q[1]); Z["C"] = min(circle_circle(Z["B"], 39, Z["D"], 52), key=lambda q: q[1])
+assert near(norm(Z["A"]), 32.5) and near(norm(Z["C"]), 32.5)
+keep(draw("r-ahsme72", "A cyclic quadrilateral with sides 25, 39, 52 and 60 whose diagonal is a diameter", "The dashed diagonal has length $65$ and is a diameter.", Z, given="ABCDA", aux="BD", circ=[(O, 32.5, "given")], right="A:BD C:BD", lens="AB+=25; BC+=39; CD=52; DA=60", hide="ABCD"))
+T = tri(6, 5.9, 5.0)
+def tr_ang(B, C, a=1.0):
+    A = 180 - B - C; k = a / math.sin(math.radians(A)); return tri(a, k * math.sin(math.radians(B)), k * math.sin(math.radians(C)))
+T = tr_ang(62, 48, 6); T["H"] = orth(T["A"], T["B"], T["C"]); c_ = circum(T["B"], T["H"], T["C"]); T["D"] = second(T["A"], T["C"], c_); assert near(angle_at(T["D"], T["B"], T["C"]), 110) and near(angle_at(T["B"], T["A"], T["H"]), 20)
+keep(draw("r-smt22", "Triangle ABC with orthocenter H; the circle through B, H and C meets CA again at D", "$H$ and $D$ are on the same side of $BC$, on one circle through $B$ and $C$.", T, given="ABCA", key="BDC", key2="BHC", circ=[(c_, dist(c_, T["B"]), "aux")], ang="D:BC", ang2="H:BC", at={"D": 60, "H": 140}, rad=18))
+Z = {"B": deg(210), "D": deg(330), "C": deg(270), "A": deg(330 + 140)}; assert near(angle_at(Z["B"], Z["A"], Z["D"]), 70) and near(angle_at(Z["D"], Z["A"], Z["B"]), 50)
+Z["P"] = meet(Z["A"], Z["B"], Z["C"], Z["D"]); Z["Q"] = meet(Z["A"], Z["D"], Z["B"], Z["C"]); assert near(angle_at(Z["P"], Z["A"], Z["Q"]) - angle_at(Z["Q"], Z["A"], Z["P"]), 40, 1e-5)
+keep(draw("ch-cmimc17", "Cyclic quadrilateral ABCD with AB and CD meeting at P and AD and BC meeting at Q", "$C$ is the midpoint of arc $BD$, so $AC$ bisects the angle at $A$ of triangle $APQ$.", Z, given="ABCDA", aux="BP CP DQ CQ", key="PQ", key2="AC", circ=K, ticks="BC CD", ang="A:PC A:CQ", at={"C": -60}))
+T = tri(17, 21, 15); T["I"] = incen(T["A"], T["B"], T["C"]); c_ = circum(T["I"], T["B"], T["C"]); T["P"] = second(T["A"], T["C"], c_); assert near(dist(T["C"], T["P"]), 6)
+keep(draw("ch-pumac11", "Triangle ABC with incenter I and the circle through I, B and C meeting AC again at P", "$P$ is the reflection of $B$ in the bisector $AI$.", T, given="ABCA", key="BIC", key2="IP", aux="AI BP", circ=[(c_, dist(c_, T["B"]), "aux")], ticks="AB AP", at={"I": 170, "P": 40}))
+def h13(al):
+    A = (0.0, 0.0); return None
+R_ = 5.0; Z = {"A": (-R_, 0.0), "C": (R_, 0.0), "O": O}; Z["B"] = max(circle_circle(Z["C"], 7, O, R_), key=lambda q: q[1])
+def ebe(t): D = mul(deg(t), R_); return dist(Z["B"], foot(Z["A"], Z["B"], D)) - 3
+Z["D"] = mul(deg(bisect(ebe, 200, 350)), R_); Z["E"], Z["F"] = foot(Z["A"], Z["B"], Z["D"]), foot(Z["C"], Z["B"], Z["D"]); Z["N"] = mid(Z["B"], Z["D"])
+assert near(dist(Z["D"], Z["F"]), 3) and near(dist(Z["B"], Z["E"]), 3)
+keep(draw("ch-hmmt13", "Quadrilateral ABCD with right angles at B and D inside the circle on diameter AC, and the perpendiculars AE, ON and CF to BD", "$A$, $O$ and $C$ project onto $BD$ at $E$, $N$ and $F$.", Z, given="ABCDA AC", key="BD", aux="AE CF ON", circ=[("O", R_, "given")], right="E:AB F:CD N:OB B:AC D:AC", at={"E": 20, "F": 200, "N": 20, "O": 100}))
+# ch-hmmt07: AB < AD, angle A = 40, angle B of ABD = 130
+T = {"A": (0.0, 0.0), "D": (6.0, 0.0)}; T["B"] = mul(deg(40), 6 * math.sin(math.radians(10)) / math.sin(math.radians(130))); c_ = circum(T["A"], T["B"], T["D"]); T["C"] = second(add(T["A"], deg(20)), T["A"], c_); T["E"] = (6 - dist(T["C"], T["D"]), 0.0)
+assert near(angle_at(T["B"], T["A"], T["D"]), 130) and near(angle_at(T["C"], T["A"], T["E"]), 55) and near(dist(T["B"], T["C"]), dist(T["C"], T["D"]))
+keep(draw("ch-hmmt07", "Quadrilateral ABCD with diagonal AC bisecting angle A, diagonal BD, and E on AD with DE equal to CD", "$C$ is on the circle through $A$, $B$ and $D$ (dashed).", T, given="ABCDA BD", key="AC", key2="CE", curves=[(param(lambda t: add(c_, mul(deg(t), dist(c_, T["A"]))), math.degrees(math.atan2(-c_[1], 3)) - 8, 180 - math.degrees(math.atan2(-c_[1], 3)) + 8), "aux")], ticks="BC CD DE", at={"E": -90, "B": 120, "A": 200, "D": -30}))
+Z = cyc("ABCD", (150, 235, 325, 40)); a1 = 150; Z = {"A": deg(125), "C": deg(265), "B": deg(190)}; ph = 125 + 265 - 190 - 180; Z["D"] = deg(ph); Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(dot(sub(Z["A"], Z["C"]), sub(Z["B"], Z["D"])), 0)
+Z["M"], Z["N"], Z["O"] = mid(Z["A"], Z["D"]), mid(Z["B"], Z["C"]), O; assert near(dist(O, Z["N"]) * 2, dist(Z["A"], Z["D"]))
+keep(draw("ch-brahmagupta2", "A cyclic quadrilateral ABCD with perpendicular diagonals meeting at P, the center O, and the midpoints M of AD and N of BC", "$PMON$ is a parallelogram, so $ON=PM$.", Z, given="ABCDA", aux="AC BD", key="ON PM", key2="PN OM", circ=[("O", 1, "given")], right="P:AB N:OB", at={"P": 200, "O": 0}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_03.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")
