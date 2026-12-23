@@ -32,7 +32,7 @@ Counting problems can often be solved by tools from several chapters, so each ar
 
 ## Checks
 
-Each chapter runs its verify script, `check-chapters.cjs` and `check-display-width.cjs`, and its figure script with `--check`. This cloud computer has no browser, so `check-preview.cjs` runs on GitHub with the other gates after each merge, and its result is read there.
+Each chapter runs its verify script, `check-chapters.cjs` and `check-display-width.cjs`, and its figure script with `--check`. `check-preview.cjs` runs for the pages of the chapter; the other gates run on GitHub after the merge, and their result is read there.
 
 ## Status
 
@@ -40,3 +40,4 @@ Started on 2026-12-23. Each chapter is added here when it is merged.
 
 - C1.1 *Counting Objects, Sets and Cases* written and verified in preview by Claude on 2026-12-23 (5 sections; 20 Examples, 8 Checkpoints, 109 Practice, 16 Review, 8 Challenge Problems; 3 proof problems; hints on 15; 11 figures; 145 archive problems; no key changed). See [packet](../packets/C1.1.md).
 - C1.2 *Permutations and Combinations* written and verified in preview by Claude on 2026-12-23 (6 sections; 29 Examples, 10 Checkpoints, 109 Practice, 16 Review, 8 Challenge Problems; 3 proof problems; hints on 30; 12 figures; 147 archive problems; one key corrected: 2016 Utah Junior #29 is D). See [packet](../packets/C1.2.md).
+- C1.3 *Restricted Arrangements and Distributions* written and verified in preview by Claude on 2026-12-23 (5 sections; 24 Examples, 9 Checkpoints, 94 Practice, 15 Review, 9 Challenge Problems; 2 proof problems; hints on 29; 11 figures; 126 archive problems; no key changed). See [packet](../packets/C1.3.md).
