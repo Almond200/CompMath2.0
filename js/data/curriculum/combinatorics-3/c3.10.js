@@ -30,7 +30,7 @@ For events $A_1,\dots,A_n$ and $X=\sum_i1_{A_i}$,
 $$\begin{aligned}E[X]&=\sum_iP(A_i),\\E[X(X-1)]&=\sum_{i\ne j}P(A_i\cap A_j).\end{aligned}$$
 :::
 
-__Proof.__ The first is linearity of expectation. For the second, $X(X-1)$ counts the ordered pairs $(i,j)$ with $i\ne j$ and both events happening, so it is the sum of the indicators of $A_i\cap A_j$ (C3.3.2).
+__Proof.__ The first is linearity of expectation. For the second, $X(X-1)$ counts the ordered pairs $(i,j)$ with $i\ne j$ and both events happening, so it is the sum of the indicators of $A_i\cap A_j$ (C3.3.2). $\square$
 
 The events may overlap and depend on each other: occurrences of $HHH$ in a string can share flips, and the mean does not care.
 
@@ -46,7 +46,7 @@ The mean also proves existence. If an outcome of a random construction has on av
 If a random set $S$ has $E[|S|]-E[\text{number of bad configurations inside }S]\ge t$, then some set of at least $\lceil t\rceil$ points contains no bad configuration.
 :::
 
-__Proof.__ The quantity $|S|-(\text{bad configurations})$ has mean at least $t$, so some outcome makes it at least $t$, hence at least $\lceil t\rceil$ since it is a whole number. In that outcome delete one point of each bad configuration: no bad configuration survives, and at least $\lceil t\rceil$ points remain.
+__Proof.__ The quantity $|S|-(\text{bad configurations})$ has mean at least $t$, so some outcome makes it at least $t$, hence at least $\lceil t\rceil$ since it is a whole number. In that outcome delete one point of each bad configuration: no bad configuration survives, and at least $\lceil t\rceil$ points remain. $\square$
 
 {{item:e-delete}}
 
@@ -71,7 +71,7 @@ and for any random quantity $Y$ (a hidden case),
 $$\operatorname{Var}X=E\bigl[\operatorname{Var}(X\mid Y)\bigr]+\operatorname{Var}\bigl(E[X\mid Y]\bigr).$$
 :::
 
-__Proof.__ The first is the square of a sum of centered terms. For the second, write $X-\mu=(X-m(Y))+(m(Y)-\mu)$ with $m(Y)=E[X\mid Y]$ and square. Given $Y$, the first bracket has mean $0$ and the second is constant, so the cross term has mean $0$; the squares give the two terms.
+__Proof.__ The first is the square of a sum of centered terms. For the second, write $X-\mu=(X-m(Y))+(m(Y)-\mu)$ with $m(Y)=E[X\mid Y]$ and square. Given $Y$, the first bracket has mean $0$ and the second is constant, so the cross term has mean $0$; the squares give the two terms. $\square$
 
 Independent indicators have covariance $0$. Overlapping ones do not, and neither do trials that share a hidden cause: two flips of a coin of unknown bias are independent given the bias, but each head makes the other more likely.
 
@@ -100,7 +100,7 @@ $$P(T>kL)\le(1-p)^k,\qquad E[T]\le\frac Lp.$$
 Moreover the first-step equations $e_s=1+\sum_tp_{st}e_t$ (with $e=0$ on the target) have exactly one solution, and it is $E_s[T]$.
 :::
 
-__Proof.__ For each non-target state choose one path into the target; let $L$ be the longest length and $p$ the smallest probability among these finitely many paths. Whatever has happened, at each multiple of $L$ the chain, if not yet in the target, finishes within the next $L$ steps with probability at least $p$, so survival through $k$ blocks has probability at most $(1-p)^k$. Then $E[T]=\sum_{n\ge0}P(T>n)\le L\sum_kP(T>kL)\le\frac Lp$. If $e$ and $e'$ both solve the equations, their difference $d$ satisfies $d_s=\sum_tp_{st}d_t$ with $d=0$ on the target; iterating $L$ steps writes $d_s$ as an average in which mass at least $p$ sits on the target, so $\max|d|\le(1-p)\max|d|$ and $d=0$.
+__Proof.__ For each non-target state choose one path into the target; let $L$ be the longest length and $p$ the smallest probability among these finitely many paths. Whatever has happened, at each multiple of $L$ the chain, if not yet in the target, finishes within the next $L$ steps with probability at least $p$, so survival through $k$ blocks has probability at most $(1-p)^k$. Then $E[T]=\sum_{n\ge0}P(T>n)\le L\sum_kP(T>kL)\le\frac Lp$. If $e$ and $e'$ both solve the equations, their difference $d$ satisfies $d_s=\sum_tp_{st}d_t$ with $d=0$ on the target; iterating $L$ steps writes $d_s$ as an average in which mass at least $p$ sits on the target, so $\max|d|\le(1-p)\max|d|$ and $d=0$. $\square$
 
 Check every reachable state. A __closed class__ is a set of states that the chain never leaves; if one lies outside the target and can be reached, then with positive probability $T$ is infinite and $E[T]=\infty$, even though every equation can still be written down. Reaching some absorbing state is not the same as reaching the target.
 
@@ -131,7 +131,7 @@ $$h_s=w_s+\sum_tp_{st}h_t,$$
 with $h=0$ on terminal states and on states from which winning is impossible. When $w_s>0$, $E_s[T\mid\text{win}]=\frac{h_s}{w_s}$.
 :::
 
-__Proof.__ After the first step to $t$, a winning path from $s$ is a winning path from $t$ that is one step longer. So $T\cdot1_{\text{win}}=1_{\text{win}}+T'\cdot1'_{\text{win}}$, where the primes refer to the chain started at $t$, and taking expectations gives the equation.
+__Proof.__ After the first step to $t$, a winning path from $s$ is a winning path from $t$ that is one step longer. So $T\cdot1_{\text{win}}=1_{\text{win}}+T'\cdot1'_{\text{win}}$, where the primes refer to the chain started at $t$, and taking expectations gives the equation. $\square$
 
 :::theorem ruin | Gambler's ruin | a characteristic root of the step, repeated in the fair case
 A walk on $0,1,\dots,N$ steps up with probability $p$ and down with $q=1-p$, until it hits $0$ or $N$. With $r=\frac qp$, the probability of reaching $N$ from $i$ is
@@ -139,7 +139,7 @@ $$w_i=\frac{1-r^i}{1-r^N}\quad(r\ne1),\qquad w_i=\frac iN\quad(r=1),$$
 and in the fair case the expected duration is $i(N-i)$.
 :::
 
-__Proof.__ The equation $w_i=pw_{i+1}+qw_{i-1}$ has characteristic roots $1$ and $r$, so $w_i=a+br^i$; the boundary values fix $a$ and $b$. When $r=1$ the root is repeated, the solutions are $a+bi$, and $w_i=\frac iN$. For the duration in the fair case, $d_i=1+\frac12d_{i+1}+\frac12d_{i-1}$ with $d_0=d_N=0$; the second difference of $d$ is $-2$, so $d_i=i(N-i)$.
+__Proof.__ The equation $w_i=pw_{i+1}+qw_{i-1}$ has characteristic roots $1$ and $r$, so $w_i=a+br^i$; the boundary values fix $a$ and $b$. When $r=1$ the root is repeated, the solutions are $a+bi$, and $w_i=\frac iN$. For the duration in the fair case, $d_i=1+\frac12d_{i+1}+\frac12d_{i-1}$ with $d_0=d_N=0$; the second difference of $d$ is $-2$, so $d_i=i(N-i)$. $\square$
 
 {{item:e-cond}}
 
@@ -164,7 +164,7 @@ $$V_n(s)=\max_{\text{actions }a}\ \sum_tp^{(a)}_{st}V_{n-1}(t),$$
 where stopping is one of the actions. A policy that always takes a maximizing action achieves $V_n$, and no policy does better.
 :::
 
-__Proof.__ By induction on $n$. Any policy, after its first action $a$, continues with some policy from the next state, which by induction earns at most $V_{n-1}$ there; so it earns at most the average in the formula, and the maximizing action with an optimal continuation earns exactly the maximum.
+__Proof.__ By induction on $n$. Any policy, after its first action $a$, continues with some policy from the next state, which by induction earns at most $V_{n-1}$ there; so it earns at most the average in the formula, and the maximizing action with an optimal continuation earns exactly the maximum. $\square$
 
 When the next state is chosen by an opponent who wants us to lose, the average over $t$ becomes a minimum. Guessing an outcome that we cannot influence is different again: the guess does not change the process, so it is chosen state by state.
 
@@ -208,7 +208,7 @@ Choose points independently and uniformly on a circle. Four of them, joined in t
 Two chords whose four endpoints are independent uniform points on a circle cross with probability $\frac13$. If $c$ chords are drawn in a disk with $x$ crossing points inside it, no three chords through one point, then they cut the disk into $1+c+x$ regions.
 :::
 
-__Proof.__ The four endpoints are distinct with probability $1$, and given their positions each of the three ways to pair them is equally likely; exactly one of the three crosses. For the regions, add the chords one at a time: a chord that crosses $k$ earlier chords is cut into $k+1$ arcs, and each arc splits a region in two.
+__Proof.__ The four endpoints are distinct with probability $1$, and given their positions each of the three ways to pair them is equally likely; exactly one of the three crosses. For the regions, add the chords one at a time: a chord that crosses $k$ earlier chords is cut into $k+1$ arcs, and each arc splits a region in two. $\square$
 
 If three chords pass through one point, the third chord meets the first two at that single point, is cut into $2$ arcs rather than $3$, and adds $2$ regions, not $3$. So when chords can be concurrent, a point where $m$ chords meet adds $m-1$ regions: counting it once per crossing pair counts too many, and counting it once counts too few ({{ref:c-concur}}).
 
@@ -227,7 +227,7 @@ List the non-target states, and let $Q$ be the matrix of transition probabilitie
 If the condition of {{ref:absorb}} holds, the expected number of visits to $t$ before the target, from $s$, is the $(s,t)$ entry of $\sum_{n\ge0}Q^n=(I-Q)^{-1}$, and $E_s[T]$ is the sum of row $s$. If a chain on $m$ states can get from every state to every other, and for every state $t$ the probabilities of arriving at $t$ add up to $1$ (that is, $\sum_sp_{st}=1$), then the expected time to return to a starting state is $m$.
 :::
 
-__Proof.__ The series converges because the block bound makes the surviving mass shrink geometrically, and multiplying it by $I-Q$ telescopes to $I$. For the return time, start at $a$ and let $v_t$ be the expected number of visits to $t$ before the first return, counting the start at $a$ and not the return. Each visit to $s$ is followed by a step to $t$ with probability $p_{st}$, so the expected number of arrivals at $t$ is $\sum_sv_sp_{st}$, and these arrivals are the visits to $t$ (for $t=a$, the one arrival is the return, matching $v_a=1$). So $v_t=\sum_sv_sp_{st}$ for every $t$. Take $t$ with $v_t$ largest: since the weights $p_{st}$ add up to $1$ over $s$, every $s$ with $p_{st}>0$ has $v_s=v_t$. Moving backwards along paths, every state has the same value, which is $v_a=1$. The return time is $\sum_tv_t=m$.
+__Proof.__ The series converges because the block bound makes the surviving mass shrink geometrically, and multiplying it by $I-Q$ telescopes to $I$. For the return time, start at $a$ and let $v_t$ be the expected number of visits to $t$ before the first return, counting the start at $a$ and not the return. Each visit to $s$ is followed by a step to $t$ with probability $p_{st}$, so the expected number of arrivals at $t$ is $\sum_sv_sp_{st}$, and these arrivals are the visits to $t$ (for $t=a$, the one arrival is the return, matching $v_a=1$). So $v_t=\sum_sv_sp_{st}$ for every $t$. Take $t$ with $v_t$ largest: since the weights $p_{st}$ add up to $1$ over $s$, every $s$ with $p_{st}>0$ has $v_s=v_t$. Moving backwards along paths, every state has the same value, which is $v_a=1$. The return time is $\sum_tv_t=m$. $\square$
 
 {{item:e-visits}}
 
@@ -242,7 +242,7 @@ When we act after seeing part of the outcome, the state must hold everything tha
 If the conditional distribution of everything that follows, given the history so far, depends only on a summary $\sigma$ of the history, then an optimal policy may choose its action from $\sigma$ alone, and backward induction over the values of $\sigma$ finds it.
 :::
 
-__Proof.__ In {{ref:backward}}, the value of each action depends on the history only through the distribution of what follows, which depends only on $\sigma$. So two histories with the same $\sigma$ have the same best action.
+__Proof.__ In {{ref:backward}}, the value of each action depends on the history only through the distribution of what follows, which depends only on $\sigma$. So two histories with the same $\sigma$ have the same best action. $\square$
 
 In a shuffled deck, the numbers of red and black cards left are the posterior state: the order of the cards already seen tells nothing more. The count of red cards drawn alone is not enough unless the number drawn is also known.
 
@@ -267,9 +267,26 @@ In a shuffled deck, the numbers of red and black cards left are the posterior st
 - __Decisions.__ Backward induction compares stopping with continuing; an adversary turns averages into minima; greedy can lose. State the objective first.
 - __Information.__ Decide from the posterior state, which must hold everything the history says about the future.
 
-### Looking ahead
+### Signals to look for
 
-C3.11 combines these with counting and symmetry, and changes one observation or cost at a time.`
+- The expected number of anything: a sum of indicators, dependent or not, and ordered pairs for the second moment.
+- Show that some configuration exists: a random choice, then delete one point for each bad configuration.
+- A spread or a covariance, or a hidden case: covariances add in, and the hidden case adds the variance of the conditional mean.
+- A process that may never stop: check for a path to the target from every reachable state before writing first-step equations.
+- The expected length of a game, given a win: solve for $E[T\cdot1_{\text{win}}]$, then divide.
+- A choice at each step, or an adversary: backward induction from the end, with the objective stated first.
+
+### Where this goes next
+
+Chapter C3.11 combines these with counting and symmetry, and changes one observation or cost at a time.
+
+### Reference cards
+
+- [[indicator-variables]] Expected counts as sums of indicators.
+- [[variance-independence]] Variance of sums.
+- [[total-expectation]] Averaging over cases.
+- [[states-recursion-prob]] First-step equations for a process.
+- [[gamblers-ruin]] A walk between two absorbing ends.`
   },
   items: {
     "e-open": {

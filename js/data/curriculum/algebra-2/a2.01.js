@@ -89,7 +89,7 @@ Listing the subsets of $\{a,b,c\}$ is easiest in an order that makes the pattern
 A set with $n$ elements has exactly $2^n$ subsets. Of these, $2^n-1$ are proper, and when $n\ge1$, $2^n-2$ are nonempty and proper.
 :::
 
-To build a subset of $\{x_1,\dots,x_n\}$, decide for each element in turn whether it is in or out. These are $n$ independent choices with two options each, so by the multiplication principle there are $2^n$ ways, and different decisions give different subsets. The set itself is the one subset that is not proper, and when $n\ge1$ the empty set is a different one that is not nonempty.
+__Proof.__ To build a subset of $\{x_1,\dots,x_n\}$, decide for each element in turn whether it is in or out. These are $n$ independent choices with two options each, so by the multiplication principle there are $2^n$ ways, and different decisions give different subsets. The set itself is the one subset that is not proper, and when $n\ge1$ the empty set is a different one that is not nonempty. $\square$
 
 The proof is worth more than the formula. Many subset problems are solved the same way: decide, element by element, what may happen to that element, and multiply.
 
@@ -133,7 +133,9 @@ For subsets $A$ and $B$ of a universal set $U$,
 $$\begin{gathered}(A\cup B)^c=A^c\cap B^c,\\(A\cap B)^c=A^c\cup B^c.\end{gathered}$$
 :::
 
-An element $x$ of $U$ is in $(A\cup B)^c$ when it is not in $A\cup B$, that is, when it is in neither $A$ nor $B$; and that says exactly $x\in A^c$ and $x\in B^c$. For the second law, $x$ is in $(A\cap B)^c$ when it fails to be in both, that is, when it is missing from at least one of them: $x\in A^c\cup B^c$. In words: "not (this or that)" is "not this and not that". Complements turn unions into intersections, and the reverse.
+__Proof.__ An element $x$ of $U$ is in $(A\cup B)^c$ when it is not in $A\cup B$, that is, when it is in neither $A$ nor $B$; and that says exactly $x\in A^c$ and $x\in B^c$. For the second law, $x$ is in $(A\cap B)^c$ when it fails to be in both, that is, when it is missing from at least one of them: $x\in A^c\cup B^c$. $\square$
+
+In words: "not (this or that)" is "not this and not that". Complements turn unions into intersections, and the reverse.
 
 ### Counting a union
 
@@ -147,7 +149,9 @@ $$|A\cup B|=|A|+|B|-|A\cap B|.$$
 In particular $|A\cup B|=|A|+|B|$ when $A$ and $B$ are disjoint.
 :::
 
-With the regions of {{ref:fig:venn}}, $|A|+|B|=(x+y)+(y+z)$ counts the $y$ common elements twice, and subtracting $|A\cap B|=y$ leaves $x+y+z=|A\cup B|$. The same count for three or more sets is the principle of inclusion and exclusion (Chapter C2.2); in this chapter, two sets and their complements are enough.
+__Proof.__ With the regions of {{ref:fig:venn}}, $|A|+|B|=(x+y)+(y+z)$ counts the $y$ common elements twice, and subtracting $|A\cap B|=y$ leaves $x+y+z=|A\cup B|$. $\square$
+
+The same count for three or more sets is the principle of inclusion and exclusion (Chapter C2.2); in this chapter, two sets and their complements are enough.
 
 The complement is often the shortest route: to count what is in neither $A$ nor $B$, count $A\cup B$ and subtract it from $U$. That is De Morgan's law, $(A\cup B)^c=A^c\cap B^c$, used as a count.
 
@@ -196,7 +200,7 @@ A __mapping__ (or function) $f:A\to B$ from a set $A$ to a set $B$ assigns to ea
 Let $|A|=m$ and $|B|=n$. There are $n^m$ mappings $A\to B$. If $m\le n$, exactly $n(n-1)(n-2)\cdots(n-m+1)$ of them are one-to-one; in particular there are $n!$ one-to-one correspondences from a set of $n$ elements to itself.
 :::
 
-A mapping is a choice of image for each of the $m$ elements of $A$, with $n$ options each: $n^m$ choices. For a one-to-one mapping, the first element has $n$ options, the second must avoid the first image ($n-1$ options), and so on.
+__Proof.__ A mapping is a choice of image for each of the $m$ elements of $A$, with $n$ options each: $n^m$ choices. For a one-to-one mapping, the first element has $n$ options, the second must avoid the first image ($n-1$ options), and so on. $\square$
 
 {{ref:thm-subsets}} is a special case. A subset $S$ of $A$ is the same thing as the mapping $A\to\{0,1\}$ that sends the elements of $S$ to $1$ and the others to $0$, and there are $2^m$ such mappings. This matching of subsets with mappings is itself a one-to-one correspondence.
 
@@ -278,7 +282,10 @@ Chapter A2.2 begins the study of particular families of functions with powers an
 
 ### Reference cards
 
-Short reference versions: [[counting-functions]] (mappings and one-to-one mappings), [[nested-subset-pairs]] (pairs of subsets counted by regions), [[subset-sum-facts]] (sums over all subsets) and [[complementary-counting]].`
+- [[counting-functions]] Counting the mappings $A\to B$, and the one-to-one ones.
+- [[nested-subset-pairs]] Pairs of subsets, counted by deciding where each element goes.
+- [[subset-sum-facts]] Sums over all subsets of a set, taken element by element.
+- [[complementary-counting]] Counting the elements that fail a condition, then subtracting.`
   },
   items: {
     "open-values": {

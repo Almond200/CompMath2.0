@@ -34,7 +34,7 @@ Every regular polygon has a __center__ $O$ that is equally far from all its vert
 $$\text{Area}=\tfrac12Pa\qquad\text{and}\qquad R^2=a^2+\left(\tfrac s2\right)^2.$$
 :::
 
-Let $A_1A_2\dots A_n$ be the polygon and let the bisectors of the angles at $A_1$ and $A_2$ meet at $O$. The triangle $OA_1A_2$ has equal base angles (halves of equal angles), so $OA_1=OA_2$. The triangles $OA_1A_2$ and $OA_3A_2$ are congruent by SAS: they share $OA_2$, $A_1A_2=A_2A_3$, and the angles at $A_2$ are both half of $\angle A_2$. So $OA_3=OA_2$, and $\angle OA_3A_2=\angle OA_1A_2$ is half of $\angle A_3$, so $OA_3$ bisects $\angle A_3$. Repeating the step around the polygon, $O$ is at distance $R$ from every vertex and the $n$ triangles $OA_iA_{i+1}$ are congruent isosceles triangles. Their heights from $O$ are equal, and that common height is the distance $a$ from $O$ to every side. The area is $n\cdot\frac12sa=\frac12Pa$. The foot $M$ of the height bisects the side, so the right triangle $OMA_1$ gives $R^2=a^2+\frac{s^2}4$ ({{ref:fig:center}}).
+__Proof.__ Let $A_1A_2\dots A_n$ be the polygon and let the bisectors of the angles at $A_1$ and $A_2$ meet at $O$. The triangle $OA_1A_2$ has equal base angles (halves of equal angles), so $OA_1=OA_2$. The triangles $OA_1A_2$ and $OA_3A_2$ are congruent by SAS: they share $OA_2$, $A_1A_2=A_2A_3$, and the angles at $A_2$ are both half of $\angle A_2$. So $OA_3=OA_2$, and $\angle OA_3A_2=\angle OA_1A_2$ is half of $\angle A_3$, so $OA_3$ bisects $\angle A_3$. Repeating the step around the polygon, $O$ is at distance $R$ from every vertex and the $n$ triangles $OA_iA_{i+1}$ are congruent isosceles triangles. Their heights from $O$ are equal, and that common height is the distance $a$ from $O$ to every side. The area is $n\cdot\frac12sa=\frac12Pa$. The foot $M$ of the height bisects the side, so the right triangle $OMA_1$ gives $R^2=a^2+\frac{s^2}4$ ({{ref:fig:center}}). $\square$
 
 {{fig:center}}
 
@@ -57,7 +57,7 @@ So every regular polygon is inscribed in a circle of radius $R$ and circumscribe
 In a regular $n$-gon, each interior angle is $\dfrac{(n-2)\cdot180^\circ}n$, and each exterior angle and each central angle is $\dfrac{360^\circ}n$. More generally, for any three vertices $A_i,A_j,A_k$, the angle $\angle A_iA_jA_k$ is $\dfrac{180^\circ}n$ times the number of sides on the arc from $A_i$ to $A_k$ that does not contain $A_j$.
 :::
 
-The interior angles are equal and sum to $(n-2)\cdot180^\circ$ (G1.7.1); the exterior angles are equal and sum to $360^\circ$; the $n$ central angles are equal and fill the full turn at $O$. For the last statement, the vertices lie on the circumcircle ({{ref:thm-center}}), each side cuts off an arc of $\frac{360^\circ}n$, and an inscribed angle is half the arc it stands on (G1.7.4).
+__Proof.__ The interior angles are equal and sum to $(n-2)\cdot180^\circ$ (G1.7.1); the exterior angles are equal and sum to $360^\circ$; the $n$ central angles are equal and fill the full turn at $O$. For the last statement, the vertices lie on the circumcircle ({{ref:thm-center}}), each side cuts off an arc of $\frac{360^\circ}n$, and an inscribed angle is half the arc it stands on (G1.7.4). $\square$
 
 The last statement is the competition tool. An angle between any three vertices, or between diagonals, is read off by counting sides, with no angle chasing at all.
 
@@ -82,7 +82,7 @@ Angle information also runs backward. The exterior angle $\frac{360^\circ}n$ det
 The segments from the center to the vertices of a regular hexagon with side $s$ cut it into six equilateral triangles of side $s$. Hence $R=s$, the apothem is $\frac{\sqrt3}2s$, the area is $\frac{3\sqrt3}2s^2$, the long diagonals (through the center) have length $2s$, the short diagonals have length $\sqrt3\,s$, and opposite sides are parallel at distance $\sqrt3\,s$.
 :::
 
-The central angles are $60^\circ$ and the triangles $OA_iA_{i+1}$ are isosceles, so all their angles are $60^\circ$. A long diagonal is two radii. A short diagonal $A_1A_3$ is a diagonal of the rhombus $OA_1A_2A_3$, whose diagonals meet at right angles at their midpoints; since the other diagonal is $OA_2=s$, $\left(\frac{A_1A_3}2\right)^2=s^2-\left(\frac s2\right)^2$, so $A_1A_3=\sqrt3\,s$. Two opposite sides are on parallel lines at distance twice the apothem.
+__Proof.__ The central angles are $60^\circ$ and the triangles $OA_iA_{i+1}$ are isosceles, so all their angles are $60^\circ$. A long diagonal is two radii. A short diagonal $A_1A_3$ is a diagonal of the rhombus $OA_1A_2A_3$, whose diagonals meet at right angles at their midpoints; since the other diagonal is $OA_2=s$, $\left(\frac{A_1A_3}2\right)^2=s^2-\left(\frac s2\right)^2$, so $A_1A_3=\sqrt3\,s$. Two opposite sides are on parallel lines at distance twice the apothem. $\square$
 
 {{fig:hexagon}}
 
@@ -111,9 +111,9 @@ $$\frac{[ADE]}{[ABC]}=\frac{AD\cdot AE}{AB\cdot AC}.$$
 This holds whether $D$ and $E$ lie on the rays $AB$, $AC$ (the angle at $A$ is shared) or on the opposite rays (the angle at $A$ in $ADE$ is the supplement of $\angle BAC$, or the vertical angle).
 :::
 
-Take $AB$ as the base line. The distance from $E$ to line $AB$ is $\frac{AE}{AC}$ times the distance from $C$, because $E$ and $C$ lie on one line through $A$ and the perpendiculars from them to $AB$ form similar right triangles. So
+__Proof.__ Take $AB$ as the base line. The distance from $E$ to line $AB$ is $\frac{AE}{AC}$ times the distance from $C$, because $E$ and $C$ lie on one line through $A$ and the perpendiculars from them to $AB$ form similar right triangles. So
 $$\begin{aligned}[ADE]&=\tfrac12AD\cdot\tfrac{AE}{AC}h_C=\frac{AD}{AB}\cdot\frac{AE}{AC}\cdot\tfrac12AB\cdot h_C\\&=\frac{AD\cdot AE}{AB\cdot AC}[ABC],\end{aligned}$$
-where $h_C$ is the distance from $C$ to $AB$. Nothing changes when $D$ or $E$ is on the far side of $A$.
+where $h_C$ is the distance from $C$ to $AB$. Nothing changes when $D$ or $E$ is on the far side of $A$. $\square$
 
 {{fig:shared}}
 
@@ -145,9 +145,9 @@ The second picture starts from a regular hexagon of side $s$ with a square of si
 (b) A regular dodecagon inscribed in a circle of radius $r$ has area $3r^2$.
 :::
 
-(a) Build the figure outward. At each vertex of the hexagon the angles are $120^\circ$ (hexagon), $90^\circ$ and $90^\circ$ (two squares), leaving a gap of $60^\circ$ between two segments of length $s$: an equilateral triangle fits it exactly. The outline then has twelve sides of length $s$ and, at each outer vertex, an angle $90^\circ+60^\circ=150^\circ$, so it is a regular dodecagon. Its area is $\frac{3\sqrt3}2s^2+6s^2+6\cdot\frac{\sqrt3}4s^2=(6+3\sqrt3)s^2$ ({{ref:fig:dodecagon}}).
+__Proof.__ (a) Build the figure outward. At each vertex of the hexagon the angles are $120^\circ$ (hexagon), $90^\circ$ and $90^\circ$ (two squares), leaving a gap of $60^\circ$ between two segments of length $s$: an equilateral triangle fits it exactly. The outline then has twelve sides of length $s$ and, at each outer vertex, an angle $90^\circ+60^\circ=150^\circ$, so it is a regular dodecagon. Its area is $\frac{3\sqrt3}2s^2+6s^2+6\cdot\frac{\sqrt3}4s^2=(6+3\sqrt3)s^2$ ({{ref:fig:dodecagon}}).
 
-(b) This is the computation of {{ref:ex-ahsme62}}: each of the twelve central triangles has area $\frac12\cdot r\cdot\frac r2=\frac{r^2}4$.
+(b) This is the computation of {{ref:ex-ahsme62}}: each of the twelve central triangles has area $\frac12\cdot r\cdot\frac r2=\frac{r^2}4$. $\square$
 
 {{fig:dodecagon}}
 
@@ -169,7 +169,7 @@ $$s^2=\frac{3r^2}{6+3\sqrt3}=(2-\sqrt3)r^2.$$
 A regular octagon of side $s$ is a square of side $(1+\sqrt2)s$ with four isosceles right triangles of legs $\frac s{\sqrt2}$ removed. Its area is $2(1+\sqrt2)s^2$.
 :::
 
-Each removed corner has hypotenuse $s$ (a side of the octagon) and angles $45^\circ$, so its legs are $\frac s{\sqrt2}$, and the square's side is $\frac s{\sqrt2}+s+\frac s{\sqrt2}=(1+\sqrt2)s$. The area is $(1+\sqrt2)^2s^2-4\cdot\frac12\cdot\frac{s^2}2=(3+2\sqrt2-1)s^2=2(1+\sqrt2)s^2$.
+__Proof.__ Each removed corner has hypotenuse $s$ (a side of the octagon) and angles $45^\circ$, so its legs are $\frac s{\sqrt2}$, and the square's side is $\frac s{\sqrt2}+s+\frac s{\sqrt2}=(1+\sqrt2)s$. The area is $(1+\sqrt2)^2s^2-4\cdot\frac12\cdot\frac{s^2}2=(3+2\sqrt2-1)s^2=2(1+\sqrt2)s^2$. $\square$
 
 {{fig:octagon}}
 
@@ -222,7 +222,7 @@ A hexagon with all angles $120^\circ$ need not have equal sides. Extend three al
 Let $a_1,\dots,a_6$ be the consecutive sides of a hexagon with all angles $120^\circ$. The lines of $a_1,a_3,a_5$ form an equilateral triangle of side $a_6+a_1+a_2=a_2+a_3+a_4=a_4+a_5+a_6$, and the hexagon is that triangle minus equilateral corners of sides $a_2,a_4,a_6$. Consequently $a_1-a_4=a_3-a_6=a_5-a_2$.
 :::
 
-Along the line of $a_1$, the side of the big triangle consists of the side $a_1$ and the sides of the two corner triangles at its ends, which are equilateral with sides $a_6$ and $a_2$. The other two sides of the big triangle are found the same way, and they are equal because the triangle is equilateral. Subtracting the equal expressions in pairs gives the last statement.
+__Proof.__ Along the line of $a_1$, the side of the big triangle consists of the side $a_1$ and the sides of the two corner triangles at its ends, which are equilateral with sides $a_6$ and $a_2$. The other two sides of the big triangle are found the same way, and they are equal because the triangle is equilateral. Subtracting the equal expressions in pairs gives the last statement. $\square$
 
 {{fig:equiangular}}
 
@@ -247,9 +247,9 @@ Start with four lines in general position: no two parallel, no three through one
 When a new line is added to an arrangement of lines and meets the existing lines in exactly $t$ distinct points, it is cut into $t+1$ pieces, and each piece splits one region into two: the number of regions grows by $t+1$. Hence $n$ lines in general position divide the plane into $1+n+\binom n2$ regions, of which $\binom{n-1}2$ are bounded, and no $n$ lines make more regions or more bounded regions.
 :::
 
-The $t$ points cut the new line into $t+1$ pieces: $t-1$ segments and two rays if $t\ge1$, or the whole line if $t=0$. A piece contains no crossing point inside it, so it runs through a single old region and divides it in two. In general position the $k$-th line meets the previous $k-1$ lines in $k-1$ distinct points and adds $k$ regions, so the total is $1+(1+2+\dots+n)=1+n+\binom n2$. In any arrangement $t\le k-1$, so the $k$-th line adds at most $k$ regions and the total is never larger.
+__Proof.__ The $t$ points cut the new line into $t+1$ pieces: $t-1$ segments and two rays if $t\ge1$, or the whole line if $t=0$. A piece contains no crossing point inside it, so it runs through a single old region and divides it in two. In general position the $k$-th line meets the previous $k-1$ lines in $k-1$ distinct points and adds $k$ regions, so the total is $1+(1+2+\dots+n)=1+n+\binom n2$. In any arrangement $t\le k-1$, so the $k$-th line adds at most $k$ regions and the total is never larger.
 
-For the bounded regions, follow each piece of the new line. A ray, or the whole line, runs off to infinity, so both parts of the region it divides are unbounded: it adds no bounded region. A segment runs between two points of its region's boundary. If the region is bounded, both parts are, a gain of one bounded region. If it is unbounded and no two lines are parallel, its boundary is a chain of segments ending in two rays; the segment cuts off the part enclosed by the stretch of chain between its ends, which is bounded, while the rays stay with the other part: again a gain of exactly one. So the $k$-th line in general position adds $k-2$ bounded regions ($k\ge2$), and the total is $0+1+\dots+(n-2)=\binom{n-1}2$. In any arrangement a segment gains at most one bounded region and the $k$-th line has at most $k-2$ segments, so the total is never larger.
+For the bounded regions, follow each piece of the new line. A ray, or the whole line, runs off to infinity, so both parts of the region it divides are unbounded: it adds no bounded region. A segment runs between two points of its region's boundary. If the region is bounded, both parts are, a gain of one bounded region. If it is unbounded and no two lines are parallel, its boundary is a chain of segments ending in two rays; the segment cuts off the part enclosed by the stretch of chain between its ends, which is bounded, while the rays stay with the other part: again a gain of exactly one. So the $k$-th line in general position adds $k-2$ bounded regions ($k\ge2$), and the total is $0+1+\dots+(n-2)=\binom{n-1}2$. In any arrangement a segment gains at most one bounded region and the $k$-th line has at most $k-2$ segments, so the total is never larger. $\square$
 
 The rule counts __distinct__ crossing points. Concurrency or parallel lines lower $t$, and the rule still applies; the closed formulas do not.
 
@@ -290,7 +290,15 @@ G2.2–G2.4 find circles hidden in figures and measure with them; G2.5 adds Ptol
 
 ### Reference cards
 
-Short reference versions: [[regular-polygon-area]], [[polygon-angle-sums]], [[regular-hexagon-area]], [[regular-octagon]], [[regular-dodecagon]], [[shared-angle-area-ratio]], [[golden-ratio-pentagon]], [[equiangular-hexagon-area]] and [[plane-regions]].`
+- [[regular-polygon-area]] A regular polygon as congruent isosceles triangles from its center, with area $\frac12Pa$.
+- [[polygon-angle-sums]] Interior, exterior and central angles, and angles that stand on arcs between vertices.
+- [[regular-hexagon-area]] The regular hexagon as six equilateral triangles.
+- [[regular-octagon]] The regular octagon as a square minus four right isosceles corners.
+- [[regular-dodecagon]] The dodecagon built from a hexagon, squares and triangles.
+- [[shared-angle-area-ratio]] The area ratio of two triangles that share an angle.
+- [[golden-ratio-pentagon]] The golden ratio in the diagonals of the regular pentagon.
+- [[equiangular-hexagon-area]] An equiangular hexagon extended to an equilateral triangle.
+- [[plane-regions]] Counting regions by adding lines one crossing at a time.`
   },
   items: {
     "c-open": {
@@ -742,7 +750,7 @@ $m+n+p=36+16+3=55$, choice (C). The individual sides are not determined; the per
       kind: "practice", slug: "2023-smt-geometry-5",
       hints: [
         String.raw`Look at the pentagon between $OA_3$ and $OB_3$. Can its area be written with $a$ and $b$ alone?`,
-        String.raw`Compare that pentagon with triangle $OAB$: what is missing near $A$, and near $B$?`
+        String.raw`How does that pentagon differ from triangle $OAB$ near $A$, and near $B$?`
       ],
       answer: "64sqrt(3)", prompt: "Enter abc.",
       solution: String.raw`__The cut triangles.__ Their areas total $\frac{\sqrt3}4(a^2+b^2+c^2)=18\sqrt3$, so $a^2+b^2+c^2=72$, and the hexagon has area $36\sqrt3-18\sqrt3=18\sqrt3$.

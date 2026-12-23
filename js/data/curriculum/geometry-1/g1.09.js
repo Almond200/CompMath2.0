@@ -580,7 +580,17 @@ Prisms and cylinders have the volume base times height ({{ref:thm-prism}}), and 
 
 ### Where this goes next
 
-This was the last chapter of the book. The Geometry I Review that follows mixes problems from all nine chapters, without saying which tool to use. In Geometry II the same solids come back with more powerful tools.`
+This was the last chapter of the book. The Geometry I Review that follows mixes problems from all nine chapters, without saying which tool to use. In Geometry II, Chapter G2.14 brings the same solids back with coordinates in space.
+
+### Reference cards
+
+- [[prism-pyramid-volumes]] $Bh$ for prisms and cylinders, and $\frac13Bh$ for pyramids and cones.
+- [[cone-formulas]] The side of a cone unrolls into a sector, with area $\pi rs$.
+- [[sphere-formulas]] The volume $\frac43\pi r^3$ and the surface $4\pi r^2$ of a sphere.
+- [[space-diagonal]] The diagonal of a box is $\sqrt{a^2+b^2+c^2}$.
+- [[similar-figures-ratios]] Lengths scale by $k$, areas by $k^2$ and volumes by $k^3$.
+- [[unfold-the-surface]] A shortest path on a surface becomes a straight segment on a net.
+- [[painted-cubes]] Sorting the unit cubes of a painted cube by how many painted faces they have.`
   },
   items: {
     "c-open": {
@@ -1858,7 +1868,7 @@ $$s^3-4\cdot\frac{s^3}6=\frac{s^3}3.$$`
     },
     "ch-wood": {
       kind: "practice", slug: "2026-amc-12a-14", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What are the inner dimensions of one box? Which of them count one wall, and which count two?`, String.raw`Put two boxes together. Which of the three new lengths can be equal to $c$?`],
+      hints: [String.raw`What are the inner dimensions of one box? Which of them count one wall, and which count two?`, String.raw`With two boxes held together, which of the three new lengths can be equal to $c$?`],
       solution: String.raw`The open face is $b\times c$. So the depth inside is $a-1$, with one wall, and the other two lengths are $b-2$ and $c-2$, with two walls ({{ref:fig:inner26}}).
 
 {{fig:inner26}}
@@ -1869,7 +1879,7 @@ Which one is $c$? Both $b-2$ and $c-2$ are smaller than $c$. So $2(a-1)=c$. Then
     },
     "ch-spheres": {
       kind: "practice", slug: "2013-cayley-contest-24", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Draw the section through the axis. Where are the centers, measured from the tip?`, String.raw`How high is the cone, in terms of the smaller radius?`],
+      hints: [String.raw`In the section through the axis, where are the centers, measured from the tip?`, String.raw`How high is the cone, in terms of the smaller radius?`],
       solution: String.raw`Let the radii be $r$ and $2r$, the tip $V$ and the centers $P$ and $Q$ ({{ref:fig:cones13}}).
 
 {{fig:cones13}}
@@ -1882,7 +1892,7 @@ The cone holds $\frac13\pi\cdot8r^2\cdot8r=\frac{64}3\pi r^3$. The spheres take 
     },
     "ch-cube200": {
       kind: "practice", slug: "2020-cayley-contest-24", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which edges of the pyramid with the corners $G$, $F$, $M$, $P$ are perpendicular?`, String.raw`By symmetry, where does the shortest segment from $G$ meet the triangle? Find a flat figure that contains it.`],
+      hints: [String.raw`Which edges of the pyramid with the corners $G$, $F$, $M$, $P$ are perpendicular?`, String.raw`By symmetry, where does the shortest segment from $G$ meet the triangle, and which flat figure contains it?`],
       solution: String.raw`The edges $GF$, $GM$ and $GP$ go along edges of the cube, so they are perpendicular to each other. $GF=GM=200$. Let $K$ be the midpoint of $FM$ ({{ref:fig:cay20}}).
 
 {{fig:cay20}}
@@ -1895,7 +1905,7 @@ So $2x^2=x^2+20000$ and $x=100\sqrt2\approx141.4$. Then $HP\approx200-141.4=58.6
     },
     "ch-leash": {
       kind: "practice", slug: "2015-pumac-division-b-geometry-4", answer: "14", prompt: "Enter a number.",
-      hints: [String.raw`Is the leash long enough to reach a corner of the top face?`, String.raw`Unfold one side face next to the top face. Which part of the circle lies on it?`],
+      hints: [String.raw`Is the leash long enough to reach a corner of the top face?`, String.raw`With one side face unfolded next to the top face, which part of the circle lies on it?`],
       solution: String.raw`Let the post $P$ be in the center of the top face. The corners of this face are $\sqrt2<2$ away, so the whole face with area $4$ can be reached.
 
 Unfold a side face next to the top face ({{ref:fig:leash}}). Its upper edge is $1$ away from $P$.
@@ -1922,7 +1932,7 @@ The other piece of the upper half has $\frac{24}{48}-\frac7{48}=\frac{17}{48}$. 
     },
     "ch-tetra": {
       kind: "practice", slug: "2017-chmmc-individual-8", answer: "1/6", prompt: "Enter a fraction.",
-      hints: [String.raw`What happens to the volume if $P$ moves parallel to the line $AX$?`, String.raw`Look at the cube in the direction of $AX$. What shape do you see, and where is $A$?`],
+      hints: [String.raw`What happens to the volume if $P$ moves parallel to the line $AX$?`, String.raw`Seen along the line $AX$, what shape does the cube make, and where is $A$?`],
       solution: String.raw`Take the triangle $AXQ$ as the base. If $P$ moves parallel to $AX$, its distance from the base does not change, so the volume stays the same. The same is true for $Q$. So we may slide $P$ and $Q$ until they are in the plane through $A$ that is perpendicular to $AX$. In other words, only their shadows in the direction of the diagonal $AC$ matter. If the shadows are $P'$ and $Q'$, the volume is
 $$\tfrac13\cdot[AP'Q']\cdot AX,\qquad AX=\tfrac{\sqrt2}2.$$
 
@@ -1935,7 +1945,7 @@ $$\tfrac13\cdot\tfrac{\sqrt2}2\cdot\tfrac{\sqrt2}2=\tfrac16.$$`
     },
     "ch-cones": {
       kind: "practice", slug: "2006-fermat-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Where is the axis of the sphere, and how far is it from the axis of a cone?`, String.raw`Draw the vertical plane through both axes. Find a small triangle that is similar to half of the section of the cone.`],
+      hints: [String.raw`Where is the axis of the sphere, and how far is it from the axis of a cone?`, String.raw`In the vertical plane through both axes, which small triangle is similar to half of the section of the cone?`],
       solution: String.raw`The centers of the three circles on the ground form an equilateral triangle with side $100$. The sphere is above its center $M$. The distance from $M$ to the center $C$ of a circle is
 $$CM=\tfrac23\cdot50\sqrt3=\tfrac{100}{\sqrt3}\approx57.74.$$
 

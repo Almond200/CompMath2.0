@@ -279,7 +279,9 @@ Counting the solutions of $\sin x=\frac13$ on an interval did not name them. A2.
 
 ### Reference cards
 
-Short reference versions: [[reading-graphs]], [[piecewise-graph-counting]], [[harmonic-addition]] and [[special-trig-values]].`
+- [[piecewise-graph-counting]] Counting solutions by comparing two graphs piece by piece.
+- [[harmonic-addition]] The amplitude and phase of the sinusoid $a\sin x+b\cos x$.
+- [[common-angle-values]] The values at multiples of $\frac\pi6$ and $\frac\pi4$ that place a graph's key points.`
   },
   items: {
     "open-first": {

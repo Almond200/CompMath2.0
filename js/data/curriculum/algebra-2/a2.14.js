@@ -268,7 +268,11 @@ C2.8 uses partial fractions on generating functions, where a fraction such as $\
 
 ### Reference cards
 
-Short reference versions: [[sign-chart]], [[polynomial-division]], [[partial-fractions]], [[telescoping]] and [[am-gm]].`
+- [[sign-chart]] The sign of a rational function, read from its factors.
+- [[polynomial-division]] Dividing the numerator by the denominator, which gives the asymptote.
+- [[partial-fractions]] Splitting a proper fraction over the factors of its denominator.
+- [[telescoping]] Sums of differences that leave a few terms at each end.
+- [[am-gm]] AM–GM, for a single bound on the values of a fraction.`
   },
   items: {
     "open-hole": {
@@ -681,7 +685,7 @@ The total is $\frac12+\frac35=\frac{11}{10}$.`
     },
     "ch-smt12": {
       kind: "practice", slug: "2012-smt-advanced-9",
-      hints: [String.raw`With $u=\frac1n-\frac1{n+1}=\frac1{n(n+1)}$, what do $u^2$ and $u^3$ become when the difference is expanded?`],
+      hints: [String.raw`Which simpler difference equals $\frac1{n(n+1)}$? What does its cube become when it is expanded?`],
       answer: "10-pi^2", prompt: "Enter the exact value.",
       solution: String.raw`__Powers of a difference.__ Let $a=\frac1n$, $b=\frac1{n+1}$ and $u=a-b=ab$. Then
 $$\begin{aligned}u^2&=a^2+b^2-2ab=a^2+b^2-2u,\\u^3&=a^3-b^3-3ab(a-b)=a^3-b^3-3u^2.\end{aligned}$$

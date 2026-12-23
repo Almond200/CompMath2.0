@@ -34,7 +34,7 @@ Adding the formulas for $\cos(nx\pm x)$ gives $\cos(n+1)x+\cos(n-1)x=2\cos x\cos
 Let $T_0(u)=1$, $T_1(u)=u$ and $T_{n+1}(u)=2u\,T_n(u)-T_{n-1}(u)$ for $n\ge1$. Then $T_n(\cos x)=\cos nx$ for every $x$ and every $n\ge0$. For $n\ge1$, $T_n$ has degree $n$ and leading coefficient $2^{n-1}$, and $T_n(-u)=(-1)^nT_n(u)$. It is the only polynomial with $T_n(\cos x)=\cos nx$ for all $x$.
 :::
 
-__Proof.__ The identity holds for $n=0,1$, and the displayed sum formula carries it from $n-1$ and $n$ to $n+1$. The recurrence multiplies the leading term by $2u$ at each step, starting from $T_1=u$, so $T_n$ has leading term $2^{n-1}u^n$. The parity holds for $n=0,1$ and the recurrence keeps it. If two polynomials agree at every $u=\cos x$, they agree on all of $[-1,1]$, infinitely many points, so their difference is the zero polynomial.
+__Proof.__ The identity holds for $n=0,1$, and the displayed sum formula carries it from $n-1$ and $n$ to $n+1$. The recurrence multiplies the leading term by $2u$ at each step, starting from $T_1=u$, so $T_n$ has leading term $2^{n-1}u^n$. The parity holds for $n=0,1$ and the recurrence keeps it. If two polynomials agree at every $u=\cos x$, they agree on all of $[-1,1]$, infinitely many points, so their difference is the zero polynomial. $\square$
 
 The first few are
 $$\begin{gathered}T_2=2u^2-1,\qquad T_3=4u^3-3u,\\T_4=8u^4-8u^2+1,\qquad T_5=16u^5-20u^3+5u.\end{gathered}$$
@@ -46,7 +46,7 @@ An identity between polynomials holds for every number, not only for numbers in 
 For all $m,n\ge0$, $T_m\bigl(T_n(u)\bigr)=T_{mn}(u)$.
 :::
 
-__Proof.__ At $u=\cos x$ the left side is $T_m(\cos nx)=\cos mnx$, which is the right side. Both sides are polynomials that agree on $[-1,1]$, so they are equal.
+__Proof.__ At $u=\cos x$ the left side is $T_m(\cos nx)=\cos mnx$, which is the right side. Both sides are polynomials that agree on $[-1,1]$, so they are equal. $\square$
 
 ### Roots at every level
 
@@ -61,7 +61,7 @@ Let $n\ge1$.
 
 __Proof.__ For $-1<c<1$, each angle $\theta_k=\frac{\varphi+2\pi k}n$ has $\cos n\theta_k=\cos\varphi=c$, and the angles lie in $(0,2\pi)$. Two of them have the same cosine only if $\theta_j=\theta_k$ or $\theta_j+\theta_k=2\pi$; the second means $2\varphi=2\pi(n-j-k)$, impossible since $0<\varphi<\pi$. So there are $n$ distinct roots, and a polynomial of degree $n$ has no others.
 
-For $c=1$, the numbers $\cos\frac{2\pi k}n$ with $0\le k\le\frac n2$ are distinct roots in $[-1,1]$. On $[-1,1]$, $T_n(u)-1=\cos nx-1\le0$, so at a root strictly inside $(-1,1)$ the polynomial does not change sign, and its multiplicity is even, at least $2$. Count degrees. For odd $n$ there are $\frac{n-1}2$ interior roots and the root $1$: at least $2\cdot\frac{n-1}2+1=n$. For even $n$ there are $\frac n2-1$ interior roots and the roots $\pm1$: at least $2\left(\frac n2-1\right)+2=n$. Since the degree is $n$, every inequality is an equality. The case $c=-1$ is the same argument with $\cos nx+1\ge0$.
+For $c=1$, the numbers $\cos\frac{2\pi k}n$ with $0\le k\le\frac n2$ are distinct roots in $[-1,1]$. On $[-1,1]$, $T_n(u)-1=\cos nx-1\le0$, so at a root strictly inside $(-1,1)$ the polynomial does not change sign, and its multiplicity is even, at least $2$. Count degrees. For odd $n$ there are $\frac{n-1}2$ interior roots and the root $1$: at least $2\cdot\frac{n-1}2+1=n$. For even $n$ there are $\frac n2-1$ interior roots and the roots $\pm1$: at least $2\left(\frac n2-1\right)+2=n$. Since the degree is $n$, every inequality is an equality. The case $c=-1$ is the same argument with $\cos nx+1\ge0$. $\square$
 
 So a level strictly between $-1$ and $1$ gives $n$ values of $u$, each the cosine of two angles in $[0,2\pi)$: $2n$ solutions of $\cos nx=c$. At the extreme levels the roots pair up into double roots, and the angles drop to $n$.
 
@@ -129,7 +129,7 @@ $$\begin{gathered}\cos\theta=\frac{1-t^2}{1+t^2},\qquad\sin\theta=\frac{2t}{1+t^
 The line through $(-1,0)$ and $(\cos\theta,\sin\theta)$ has slope $t$. Every real $t$ arises from exactly one point of the circle other than $(-1,0)$, and $(-1,0)$ itself, $\theta=\pi$, has no $t$.
 :::
 
-__Proof.__ By the double-angle formulas, $\cos\theta=\cos^2\frac\theta2-\sin^2\frac\theta2$ and $\sin\theta=2\sin\frac\theta2\cos\frac\theta2$. Divide both by $1=\cos^2\frac\theta2+\sin^2\frac\theta2$, then numerator and denominator by $\cos^2\frac\theta2\ne0$. The slope of the line is $\dfrac{\sin\theta}{1+\cos\theta}=\dfrac{2t/(1+t^2)}{2/(1+t^2)}=t$. Conversely, the line $y=t(x+1)$ meets the circle where $x^2+t^2(x+1)^2=1$, that is $(x+1)\bigl((1+t^2)x-(1-t^2)\bigr)=0$; besides $x=-1$ the only point is the one in the theorem.
+__Proof.__ By the double-angle formulas, $\cos\theta=\cos^2\frac\theta2-\sin^2\frac\theta2$ and $\sin\theta=2\sin\frac\theta2\cos\frac\theta2$. Divide both by $1=\cos^2\frac\theta2+\sin^2\frac\theta2$, then numerator and denominator by $\cos^2\frac\theta2\ne0$. The slope of the line is $\dfrac{\sin\theta}{1+\cos\theta}=\dfrac{2t/(1+t^2)}{2/(1+t^2)}=t$. Conversely, the line $y=t(x+1)$ meets the circle where $x^2+t^2(x+1)^2=1$, that is $(x+1)\bigl((1+t^2)x-(1-t^2)\bigr)=0$; besides $x=-1$ the only point is the one in the theorem. $\square$
 
 {{fig:half}}
 
@@ -179,7 +179,7 @@ For every $n\ge1$, every $\theta$ and every $u$,
 $$\prod_{k=0}^{n-1}\left(u-\cos\Bigl(\theta+\frac{2\pi k}n\Bigr)\right)=\frac{T_n(u)-\cos n\theta}{2^{n-1}}.$$
 :::
 
-__Proof.__ Both sides are polynomials in $u$ of degree $n$ with leading coefficient $1$. If $n\theta$ is not a multiple of $\pi$, the level $c=\cos n\theta$ lies strictly between $-1$ and $1$, and the $n$ samples are the $n$ distinct roots of {{ref:levels}}, so the two sides have the same roots and are equal. If $n\theta$ is a multiple of $\pi$, say $\cos n\theta=1$ with $\theta=0$, the samples $\cos\frac{2\pi k}n$ and $\cos\frac{2\pi(n-k)}n$ coincide in pairs, and only $k=0$ (and $k=\frac n2$ when $n$ is even) stands alone. These are exactly the double and simple roots of {{ref:levels}}, so the multiplicities match too. Other such $\theta$ give the same samples in a different order, and the level $-1$ is the same argument.
+__Proof.__ Both sides are polynomials in $u$ of degree $n$ with leading coefficient $1$. If $n\theta$ is not a multiple of $\pi$, the level $c=\cos n\theta$ lies strictly between $-1$ and $1$, and the $n$ samples are the $n$ distinct roots of {{ref:levels}}, so the two sides have the same roots and are equal. If $n\theta$ is a multiple of $\pi$, say $\cos n\theta=1$ with $\theta=0$, the samples $\cos\frac{2\pi k}n$ and $\cos\frac{2\pi(n-k)}n$ coincide in pairs, and only $k=0$ (and $k=\frac n2$ when $n$ is even) stands alone. These are exactly the double and simple roots of {{ref:levels}}, so the multiplicities match too. Other such $\theta$ give the same samples in a different order, and the level $-1$ is the same argument. $\square$
 
 At $\theta=0$ the factor $k=0$ is $u-1$. Dividing it out leaves the polynomial $Q(u)=\dfrac{T_n(u)-1}{u-1}$, and $Q(1)$ is the product of $1-\cos\frac{2\pi k}n$ over $k=1,\ldots,n-1$, times $2^{n-1}$. To find $Q(1)$, put $u=\cos s$ with $s$ not a multiple of $2\pi$:
 $$\begin{aligned}Q(\cos s)&=\frac{\cos ns-1}{\cos s-1}=\frac{\sin^2\frac{ns}2}{\sin^2\frac s2}\\&=\Bigl(\sum_{j=0}^{n-1}\cos\frac{(n-1-2j)s}2\Bigr)^2,\end{aligned}$$
@@ -744,7 +744,7 @@ __Sum.__ $b\in\{1,2,4,\ldots,1024\}$, and the sum is $2^{11}-1=\boxed{2047}$.`
       kind: "practice",
       slug: "2018-pumac-division-a-algebra-6",
       answer: "88",
-      hints: [String.raw`Solve the condition for $b$. Which trigonometric formula does the result resemble?`, String.raw`What is $\frac1{a^2+1}$ when $a$ is the tangent of an angle?`],
+      hints: [String.raw`What does the condition say $b$ is, and which trigonometric formula does that resemble?`, String.raw`What is $\frac1{a^2+1}$ when $a$ is the tangent of an angle?`],
       solution: String.raw`__Angles.__ Multiplying by $abc$, the condition is $1+ab+bc=ac$, so $b(a+c)=ac-1$ (and $a+c\ne0$, since $a=-c$ would give $ac=-a^2<0<1$). With $a=\tan\alpha$, $c=\tan\gamma$,
 $$\begin{aligned}b&=\frac{\tan\alpha\tan\gamma-1}{\tan\alpha+\tan\gamma}=-\cot(\alpha+\gamma)\\&=\tan\beta,\qquad\beta=\alpha+\gamma-\tfrac\pi2.\end{aligned}$$
 __The expression.__ It is $4\cos^2\alpha+4\cos^2\beta+7\cos^2\gamma=\frac{15}2+2\cos2\alpha+2\cos2\beta+\frac72\cos2\gamma$, and $\cos2\beta=-\cos(2\alpha+2\gamma)$. By sum-to-product,

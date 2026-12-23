@@ -98,7 +98,7 @@ Two other right triangles are decided by their angles.
 - An equilateral triangle with side $s$ has height $\frac{\sqrt3}2s$ and area $\frac{\sqrt3}4s^2$.
 :::
 
-Both come from cutting a familiar figure in half, as in {{ref:fig:special}}. The diagonal of a unit square is $\sqrt{1+1}=\sqrt2$. An altitude of an equilateral triangle with side $2$ halves the base and the angle at the top, and its length is $\sqrt{2^2-1^2}=\sqrt3$. By AA every triangle with these angles is similar to one of the two, which gives the ratios. The equilateral triangle with side $s$ is the scaled copy with factor $\frac s2$, so its height is $\frac{\sqrt3}2s$ and its area is $\frac12s\cdot\frac{\sqrt3}2s$.
+__Proof.__ Both come from cutting a familiar figure in half, as in {{ref:fig:special}}. The diagonal of a unit square is $\sqrt{1+1}=\sqrt2$. An altitude of an equilateral triangle with side $2$ halves the base and the angle at the top, and its length is $\sqrt{2^2-1^2}=\sqrt3$. By AA every triangle with these angles is similar to one of the two, which gives the ratios. The equilateral triangle with side $s$ is the scaled copy with factor $\frac s2$, so its height is $\frac{\sqrt3}2s$ and its area is $\frac12s\cdot\frac{\sqrt3}2s$. $\square$
 
 In a $30$-$60$-$90$ triangle start from the __shortest__ side, the one opposite $30^\circ$. The hypotenuse is twice that side, and the other leg is $\sqrt3$ times it.
 
@@ -116,7 +116,7 @@ In a right triangle the midpoint of the hypotenuse is equally far from all three
 
 {{fig:hmed}}
 
-In {{ref:fig:hmed}}, $MN$ is a midsegment, so it is parallel to $BC$ and perpendicular to $AC$. So $M$ is on the perpendicular bisector of $AC$, and $MC=MA$ (G1.2.5). With a $30^\circ$ angle in the triangle, the median cuts off an equilateral triangle.
+__Proof.__ In {{ref:fig:hmed}}, $MN$ is a midsegment, so it is parallel to $BC$ and perpendicular to $AC$. So $M$ is on the perpendicular bisector of $AC$, and $MC=MA$ (G1.2.5). $\square$ With a $30^\circ$ angle in the triangle, the median cuts off an equilateral triangle.
 
 ### Practice
 
@@ -305,7 +305,17 @@ In a right triangle $a^2+b^2=c^2$, and comparing $c^2$ with $a^2+b^2$ tells whet
 
 ### Where this goes next
 
-An altitude gives a height, and a height gives an area. The next chapter compares areas of triangles and quadrilaterals, often without finding a single length.`
+An altitude gives a height, and a height gives an area. Chapter G1.5 compares areas of triangles and quadrilaterals, often without finding a single length.
+
+### Reference cards
+
+- [[pythagorean-theorem]] $a^2+b^2=c^2$ in a right triangle, and its converse.
+- [[triangle-type-by-sides]] Telling acute, right and obtuse triangles apart by the square of the longest side.
+- [[special-right-triangles]] The side ratios of the $45$-$45$-$90$ and $30$-$60$-$90$ triangles.
+- [[median-to-hypotenuse]] The midpoint of the hypotenuse is equally far from all three vertices.
+- [[altitude-hypotenuse]] The altitude to the hypotenuse makes three similar triangles, and $h^2=pq$.
+- [[shared-leg-pythagoras]] Writing the Pythagorean theorem twice and subtracting to remove a common leg.
+- [[british-flag-theorem]] $PA^2+PC^2=PB^2+PD^2$ for any point $P$ and rectangle $ABCD$.`
   },
   items: {
     "c-open": {
@@ -838,7 +848,7 @@ The angles of triangle $ABC$ are $\alpha$, $\beta$ and $\alpha+\beta$, with sum 
     },
     "ch-amc07": {
       kind: "practice", slug: "2007-amc-10a-19", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Push the four unpainted triangles together. What shape do they make?`],
+      hints: [String.raw`If the four unpainted triangles were pushed together, what shape would they make?`],
       solution: String.raw`Let the square have side $s$ and the brush width $w$. The unpainted part is four right isosceles triangles, each with its hypotenuse on a side of the square. Pushed together they make a square whose side is that hypotenuse.
 
 How long is it? An edge of the strip runs parallel to the diagonal at distance $\frac w2$ and meets the side at $45^\circ$. So the part of the side from the corner to this edge is the hypotenuse of a right isosceles triangle with legs $\frac w2$. So a side loses $\frac{w\sqrt2}2$ at each end, and the unpainted hypotenuse is $s-w\sqrt2$.
@@ -871,7 +881,7 @@ Now $WM=\sqrt{16+4}=2\sqrt5$, and the scale factor of the similar triangles is $
     },
     "ch-amc25": {
       kind: "practice", slug: "2025-amc-10a-15", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find $DE$ first. Which two right triangles meet at $C$?`],
+      hints: [String.raw`What is $DE$? Which two right triangles meet at $C$?`],
       solution: String.raw`$AE$ is the hypotenuse of triangle $AFE$ with $FE=AB=1$ and $AF=7$, and also of triangle $ADE$. So $DE^2=50-25$ and $DE=5$.
 
 Triangles $ABC$ and $EDC$ have right angles at $B$ and $D$ and vertical angles at $C$, so they are similar with scale factor $\frac{DE}{BA}=5$. Let $BC=x$ and $AC=y$. Then $DC=5x$ and $EC=5y$. The lines add up:
@@ -880,7 +890,7 @@ From the first, $y=5-5x$. Then $x+25-25x=7$, so $x=\frac34$. The area is $\frac1
     },
     "ch-amc19b": {
       kind: "practice", slug: "2019-amc-10b-16", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What is the size of $\angle CDE$?`, String.raw`Take $AC=4$ and $DE=3$. Now every length on $BC$ is known.`],
+      hints: [String.raw`What is the size of $\angle CDE$?`, String.raw`With $AC=4$ and $DE=3$, which lengths on $BC$ can you now find?`],
       solution: String.raw`The isosceles triangles give $\angle CDA=\angle A$ and $\angle EDB=\angle B$ ({{ref:fig:amc19}}). The sum of $\angle A$ and $\angle B$ is $90^\circ$, so $\angle CDE=90^\circ$.
 
 {{fig:amc19}}
@@ -891,7 +901,7 @@ The altitude from $C$ in the isosceles triangle $ACD$ meets $AD$ at its midpoint
     },
     "ch-chmmc25": {
       kind: "practice", slug: "2025-chmmc-individual-4", answer: "150", prompt: "Enter a number.",
-      hints: [String.raw`$E$ is on the bisector of $\angle CFA$. Draw the second perpendicular.`],
+      hints: [String.raw`$E$ is on the bisector of $\angle CFA$. How far is $E$ from the line $FA$?`],
       solution: String.raw`Draw $EG\perp AF$ ({{ref:fig:chmmc25}}).
 
 {{fig:chmmc25}}
@@ -902,7 +912,7 @@ Now $AF=16+9=25$, and $EG$ is the altitude to the hypotenuse of triangle $AEF$: 
     },
     "ch-pascal08": {
       kind: "practice", slug: "2008-pascal-contest-25", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find $PL$, $QL$ and $LR$ first.`, String.raw`Which parallel line brings the ratio on $RM$ to the line $QR$?`],
+      hints: [String.raw`What are $PL$, $QL$ and $LR$?`, String.raw`Which parallel line brings the ratio on $RM$ to the line $QR$?`],
       solution: String.raw`$QR=\sqrt{4+12}=4$, so this is a $30$-$60$-$90$ triangle. $QL=\frac{PQ^2}{QR}=1$, $LR=3$ and $PL=\sqrt{1\cdot3}=\sqrt3$.
 
 Draw $MK\parallel PL$ with $K$ on $QR$ ({{ref:fig:pascal08}}).

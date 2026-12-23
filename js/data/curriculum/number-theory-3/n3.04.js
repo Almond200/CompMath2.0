@@ -35,7 +35,7 @@ Conversely, if $F(n)=\sum_{d\mid n}f(d)$ for all $n$, with $f$ and $F$ multiplic
 $$f\left(p^e\right)=F\left(p^e\right)-F\left(p^{e-1}\right)\qquad(e\ge1).$$
 :::
 
-__Proof.__ Expanding the product picks one term $f\left(p_i^{a_i}\right)$ from each bracket, with $0\le a_i\le e_i$, and multiplies them. Each choice of exponents gives the divisor $d=\prod p_i^{a_i}$ once, and since the prime powers are coprime, $\prod f\left(p_i^{a_i}\right)=f(d)$. So the expansion is $\sum_{d\mid n}f(d)$. For the converse, the divisors of $p^e$ are those of $p^{e-1}$ together with $p^e$ itself, so $F\left(p^e\right)-F\left(p^{e-1}\right)=f\left(p^e\right)$.
+__Proof.__ Expanding the product picks one term $f\left(p_i^{a_i}\right)$ from each bracket, with $0\le a_i\le e_i$, and multiplies them. Each choice of exponents gives the divisor $d=\prod p_i^{a_i}$ once, and since the prime powers are coprime, $\prod f\left(p_i^{a_i}\right)=f(d)$. So the expansion is $\sum_{d\mid n}f(d)$. For the converse, the divisors of $p^e$ are those of $p^{e-1}$ together with $p^e$ itself, so $F\left(p^e\right)-F\left(p^{e-1}\right)=f\left(p^e\right)$. $\square$
 
 The converse is how a question of the form "find $f$ with $\sum_{d\mid n}f(d)=$ something" is answered: compute $F$ at consecutive prime powers and subtract.
 
@@ -90,7 +90,7 @@ For any function $g$ and $N\ge1$,
 $$\sum_{n=1}^N\sum_{d\mid n}g(d)=\sum_{d=1}^Ng(d)\left\lfloor\frac Nd\right\rfloor.$$
 :::
 
-__Proof.__ Both sides add $g(d)$ once for each pair $(d,n)$ with $d\mid n$ and $n\le N$. On the left the pairs are grouped by $n$. On the right they are grouped by $d$, and $d$ has $\lfloor N/d\rfloor$ multiples up to $N$.
+__Proof.__ Both sides add $g(d)$ once for each pair $(d,n)$ with $d\mid n$ and $n\le N$. On the left the pairs are grouped by $n$. On the right they are grouped by $d$, and $d$ has $\lfloor N/d\rfloor$ multiples up to $N$. $\square$
 
 The theorem is used in both directions. Read left to right, it turns a sum of $\tau(n)$ or $\sigma(n)$ into floor quotients. Read right to left, it says that a sum $\sum_dg(d)\lfloor N/d\rfloor$ with a strange weight $g$ is the summatory function of $h(m)=\sum_{d\mid m}g(d)$, which is often much simpler, and by {{ref:prodform}} it is multiplicative when $g$ is.
 
@@ -109,7 +109,7 @@ More generally, for functions $f$ and $g$ with $F(x)=\sum_{a\le x}f(a)$ and $G(x
 $$\begin{aligned}\sum_{ab\le N}f(a)g(b)&=\sum_{a\le s}f(a)\,G\!\left(\tfrac Na\right)\\&\quad+\sum_{b\le s}g(b)\,F\!\left(\tfrac Nb\right)-F(s)G(s).\end{aligned}$$
 :::
 
-__Proof.__ A lattice point with $ab\le N$ cannot have both $a>s$ and $b>s$, since then $ab\ge(s+1)^2>N$. So every point lies in the strip $a\le s$ or the strip $b\le s$. The first strip holds the points with $a\le s$ and $b\le N/a$, weighted sum $\sum_{a\le s}f(a)G(N/a)$, and the second strip is the same with the roles exchanged. The points in both strips are the $s\times s$ square, with weighted sum $F(s)G(s)$, and it has been counted twice. Take $f=g=1$ for the first formula.
+__Proof.__ A lattice point with $ab\le N$ cannot have both $a>s$ and $b>s$, since then $ab\ge(s+1)^2>N$. So every point lies in the strip $a\le s$ or the strip $b\le s$. The first strip holds the points with $a\le s$ and $b\le N/a$, weighted sum $\sum_{a\le s}f(a)G(N/a)$, and the second strip is the same with the roles exchanged. The points in both strips are the $s\times s$ square, with weighted sum $F(s)G(s)$, and it has been counted twice. Take $f=g=1$ for the first formula. $\square$
 
 {{fig:hyper}}
 
@@ -154,7 +154,7 @@ $$M^2=\sum_{g=1}^MC\left(\left\lfloor\frac Mg\right\rfloor\right),$$
 $$C(M)=M^2-\sum_{g=2}^MC\left(\left\lfloor\frac Mg\right\rfloor\right).$$
 :::
 
-__Proof.__ If $\gcd(a,b)=g$, then $a=ga'$ and $b=gb'$ with $\gcd(a',b')=1$ and $a',b'\le M/g$. Conversely each such $(a',b')$ gives a pair with gcd exactly $g$. Adding over $g$ counts each pair once.
+__Proof.__ If $\gcd(a,b)=g$, then $a=ga'$ and $b=gb'$ with $\gcd(a',b')=1$ and $a',b'\le M/g$. Conversely each such $(a',b')$ gives a pair with gcd exactly $g$. Adding over $g$ counts each pair once. $\square$
 
 The recurrence subtracts the larger exact gcd classes first: the class of $g$ has $C\left(\lfloor M/g\rfloor\right)$ pairs, and $\lfloor M/g\rfloor$ is small when $g$ is large. By the previous section the quotients $\lfloor M/g\rfloor$ take only about $2\sqrt M$ values, so the recurrence needs only those.
 
@@ -202,7 +202,7 @@ $$\begin{gathered}F(n)=\sum_{d\mid n}f(d)\ \text{for all }n\\\iff f(n)=\sum_{d\m
 
 __Proof.__ Suppose the left side holds. Then
 $$\sum_{d\mid n}\mu\!\left(\frac nd\right)F(d)=\sum_{d\mid n}\mu\!\left(\frac nd\right)\sum_{c\mid d}f(c).$$
-Exchange the sums: $c$ runs over the divisors of $n$, and for fixed $c$, $d=ce$ runs over the multiples of $c$ dividing $n$, so $e$ runs over the divisors of $n/c$ and $n/d=(n/c)/e$. The inner sum is $\sum_{e\mid n/c}\mu\left(\frac{n/c}e\right)=[n/c=1]$, so only $c=n$ survives and the total is $f(n)$. Conversely, if $f$ is given by the right side, then $\sum_{d\mid n}f(d)=\sum_{d\mid n}\sum_{c\mid d}\mu(d/c)F(c)=\sum_{c\mid n}F(c)\sum_{e\mid n/c}\mu(e)=F(n)$.
+Exchange the sums: $c$ runs over the divisors of $n$, and for fixed $c$, $d=ce$ runs over the multiples of $c$ dividing $n$, so $e$ runs over the divisors of $n/c$ and $n/d=(n/c)/e$. The inner sum is $\sum_{e\mid n/c}\mu\left(\frac{n/c}e\right)=[n/c=1]$, so only $c=n$ survives and the total is $f(n)$. Conversely, if $f$ is given by the right side, then $\sum_{d\mid n}f(d)=\sum_{d\mid n}\sum_{c\mid d}\mu(d/c)F(c)=\sum_{c\mid n}F(c)\sum_{e\mid n/c}\mu(e)=F(n)$. $\square$
 
 The prime-power rule of {{ref:prodform}} is the special case in which $f$ and $F$ are multiplicative. Möbius inversion needs no such assumption, and the shortcut fails without it ({{ref:e-notmult}}).
 
@@ -230,7 +230,7 @@ $$h\left(p^e\right)=\binom{2e}e\Big/4^e.$$
 __Proof.__ Uniqueness: $2h(n)=1-\sum_{1<d<n}h(d)h(n/d)$ fixes $h(n)$ from smaller values. Existence: let $c_e=\binom{2e}e/4^e$. For any number $t$ put $\binom te=\frac{t(t-1)\cdots(t-e+1)}{e!}$. Then $\binom{-1}e=(-1)^e$, and
 $$\binom{-1/2}e=\frac{(-1)(-3)\cdots(-(2e-1))}{2^e\,e!}.$$
 Multiplying the top and the bottom by $2\cdot4\cdots(2e)=2^e\,e!$ turns this into $\frac{(-1)^e(2e)!}{4^e\,e!\,e!}=(-1)^ec_e$.
-Vandermonde's identity (C2.3.3), $\sum_i\binom si\binom t{e-i}=\binom{s+t}e$, holds for nonnegative integers $s,t$. For a fixed such $t$, both sides are polynomials in $s$ of degree at most $e$ that agree at infinitely many points, so they agree for every number $s$; then, for a fixed $s$, the same argument in $t$ gives every $t$. At $s=t=-\frac12$ it reads $\sum_i(-1)^ic_i\,(-1)^{e-i}c_{e-i}=(-1)^e$, that is, $\sum_{i=0}^ec_ic_{e-i}=1$ for every $e$. Define $h$ to be multiplicative with $h\left(p^e\right)=c_e$. Then $\sum_{d\mid n}h(d)h(n/d)$ is multiplicative in $n$ (the function $d\mapsto h(d)h(n/d)$ factors over the primes of $n$, as in {{ref:prodform}}), and at $p^e$ it is $\sum_ic_ic_{e-i}=1$.
+Vandermonde's identity (C2.3.3), $\sum_i\binom si\binom t{e-i}=\binom{s+t}e$, holds for nonnegative integers $s,t$. For a fixed such $t$, both sides are polynomials in $s$ of degree at most $e$ that agree at infinitely many points, so they agree for every number $s$; then, for a fixed $s$, the same argument in $t$ gives every $t$. At $s=t=-\frac12$ it reads $\sum_i(-1)^ic_i\,(-1)^{e-i}c_{e-i}=(-1)^e$, that is, $\sum_{i=0}^ec_ic_{e-i}=1$ for every $e$. Define $h$ to be multiplicative with $h\left(p^e\right)=c_e$. Then $\sum_{d\mid n}h(d)h(n/d)$ is multiplicative in $n$ (the function $d\mapsto h(d)h(n/d)$ factors over the primes of $n$, as in {{ref:prodform}}), and at $p^e$ it is $\sum_ic_ic_{e-i}=1$. $\square$
 
 {{item:e-hmmt19}}
 
@@ -251,7 +251,7 @@ To find the least $n$ with $\tau(n)=k$, two moves improve any candidate without 
 Let $n=p_1^{e_1}\cdots p_r^{e_r}$ be the least integer with $\tau(n)=k$, with $e_i\ge1$ and $p_1<\dots<p_r$. Then $p_1,\dots,p_r$ are the first $r$ primes, and $e_1\ge e_2\ge\dots\ge e_r$. So $n=2^{e_1}3^{e_2}5^{e_3}\cdots$, where $(e_1+1)(e_2+1)\cdots=k$ is a factorization of $k$ into factors at least $2$, written in decreasing order.
 :::
 
-__Proof.__ __No prime is skipped.__ If a prime $q<p_i$ does not divide $n$, replace $p_i$ by $q$: the exponents, and so $\tau$, are unchanged, and $n$ decreases. __Swap.__ If $p_i<p_j$ but $e_i<e_j$, exchange the two exponents. The value of $\tau$ is unchanged, and $n$ is multiplied by $\left(p_i/p_j\right)^{e_j-e_i}<1$. Either move contradicts minimality.
+__Proof.__ __No prime is skipped.__ If a prime $q<p_i$ does not divide $n$, replace $p_i$ by $q$: the exponents, and so $\tau$, are unchanged, and $n$ decreases. __Swap.__ If $p_i<p_j$ but $e_i<e_j$, exchange the two exponents. The value of $\tau$ is unchanged, and $n$ is multiplied by $\left(p_i/p_j\right)^{e_j-e_i}<1$. Either move contradicts minimality. $\square$
 
 So the search runs over the factorizations of $k$, which are the __multiplicative partitions__ $k=m_1m_2\cdots m_r$ with $m_1\ge m_2\ge\dots\ge2$, each giving $2^{m_1-1}3^{m_2-1}\cdots$. List them by their first factor, and stop a branch as soon as its partial product exceeds the best value found so far.
 
@@ -312,7 +312,7 @@ A ratio such as $\tau(n)/n^c$ is a product over the primes of $n$ of the factors
 
 ### Where this goes next
 
-N3.5 counts solutions of quadratic congruences, which are multiplicative in the modulus. N3.8 replaces independent exponents by admissible digits, and N3.9 counts primitive lattice points and reduced fractions with the gcd classes of Section 3 and the floor blocks of Section 2.
+Chapter N3.5 counts solutions of quadratic congruences, which are multiplicative in the modulus. Chapter N3.8 replaces independent exponents by admissible digits, and Chapter N3.9 counts primitive lattice points and reduced fractions with the gcd classes of Section N3.4.3 and the floor blocks of Section N3.4.2.
 
 ### Reference cards
 
@@ -322,10 +322,7 @@ N3.5 counts solutions of quadratic congruences, which are multiplicative in the 
 - [[product-of-divisors]] The product of the divisors.
 - [[eulers-totient]] The totient and its formula.
 - [[totient-divisor-sum]] The divisor sum of the totient.
-- [[group-equal-floors]] Grouping equal floor quotients.
-- [[mobius-inversion]] The Möbius function and inversion.
-- [[dirichlet-convolution]] Divisor sums of products of functions.
-- [[coprime-probability]] Coprime pairs and their density.`
+- [[mobius-inversion]] The Möbius function and inversion.`
   },
   items: {
     "e-open": {
@@ -908,7 +905,7 @@ The value is about $1.58\times10^{-4}$.`
       kind: "practice",
       slug: "2012-duke-math-meet-individual-10",
       answer: "30",
-      hints: [String.raw`Write $\sigma(n)-\tau(n)\sqrt n$ as a sum over the divisors. What do $d$ and $n/d$ contribute together?`],
+      hints: [String.raw`As a sum over the divisors, what do $d$ and $n/d$ contribute together to $\sigma(n)-\tau(n)\sqrt n$?`],
       solution: String.raw`__Pair the divisors.__ $\sigma(n)-\tau(n)\sqrt n=\sum_{d\mid n}\left(d-\sqrt n\right)$. Group $d$ with $n/d$: a pair with $d<n/d$ contributes
 $$d+\frac nd-2\sqrt n=\left(\sqrt{\tfrac nd}-\sqrt d\right)^2>0,$$
 and a divisor $d=\sqrt n$ contributes $0$.

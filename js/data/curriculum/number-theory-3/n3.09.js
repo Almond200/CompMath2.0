@@ -58,7 +58,7 @@ $$\begin{aligned}f(a,b,m,n)&=\sum_{t=0}^{Y-1}\left(n-\left\lfloor\frac{mt+m-b+a-
 
 4. For $0<x<m$ pair $x$ with $m-x$. Since $\frac{ax}m+\frac{a(m-x)}m=a$, the two floors add to $a-1$ when $\frac{ax}m$ is not an integer and to $a$ when it is. The $x$ in $1,\dots,m-1$ with $m\mid ax$ are the multiples of $\frac md$, and there are $d-1$ of them. Summing over all $x$ counts each pair twice: $2\sum=(m-1)(a-1)+(d-1)$. The term $x=0$ is $0$.
 
-5. Count the lattice points $(i,j)$ with $1\le i\le A$ and $1\le j\le B$. Those with $j\le g(i)$ number $\sum_i\lfloor g(i)\rfloor$, because $g(i)\le B$. Those with $i\le g^{-1}(j)$, that is $g(i)\le j$, number $\sum_j\left\lfloor g^{-1}(j)\right\rfloor$. Every point is in one of the two sets, and the points with $j=g(i)$ are in both.
+5. Count the lattice points $(i,j)$ with $1\le i\le A$ and $1\le j\le B$. Those with $j\le g(i)$ number $\sum_i\lfloor g(i)\rfloor$, because $g(i)\le B$. Those with $i\le g^{-1}(j)$, that is $g(i)\le j$, number $\sum_j\left\lfloor g^{-1}(j)\right\rfloor$. Every point is in one of the two sets, and the points with $j=g(i)$ are in both. $\square$
 
 The exchange turns a sum of $n$ terms into a sum of $Y\approx\frac{an}m$ terms, and the next normalization removes the large part of the new slope. Part 4 is the case where the line runs corner to corner of an $m\times a$ rectangle and the symmetry of the rectangle does the count. Part 5 is the same exchange for a curve.
 
@@ -107,7 +107,7 @@ __Proof.__ 1. For each $b$ the admissible $a$ are $1,\dots,\lfloor\alpha b\rfloo
 3. Since $bx-ay\ge1$ and $cy-dx\ge1$ are integers,
 
 $$\begin{aligned}\frac1{bd}=\frac cd-\frac ab&=\left(\frac cd-\frac xy\right)+\left(\frac xy-\frac ab\right)\\&\ge\frac1{dy}+\frac1{by}=\frac{b+d}{bdy},\end{aligned}$$
-so $y\ge b+d$. Equality forces $bx-ay=1$ and $cy-dx=1$; solving this linear system, whose determinant is $bc-ad=1$, gives $x=a+c$ and $y=b+d$.
+so $y\ge b+d$. Equality forces $bx-ay=1$ and $cy-dx=1$; solving this linear system, whose determinant is $bc-ad=1$, gives $x=a+c$ and $y=b+d$. $\square$
 
 Part 1 is the recursion of N3.4 for coprime pairs, with a sloping boundary in place of a square. Part 3 says that two fractions with determinant $1$ are neighbors: nothing with a smaller denominator lies between them. The neighbors of $\frac pq$ among fractions with denominator at most $n$ are found from $bp-aq=\pm1$ with the largest allowed denominator.
 
@@ -150,7 +150,7 @@ __Proof.__ 1. $q\le\frac Nk<q+1$ is the stated range. For $k\le\sqrt N$ there ar
 
 3. The same, restricted to the allowed $k$.
 
-4. A step of at most $1$ cannot skip an integer: if $\lfloor g(n)\rfloor=v$, then $g(n+1)<v+2$, so $\lfloor g(n+1)\rfloor\le v+1$. A step of at least $1$ always passes an integer, so consecutive floors differ.
+4. A step of at most $1$ cannot skip an integer: if $\lfloor g(n)\rfloor=v$, then $g(n+1)<v+2$, so $\lfloor g(n+1)\rfloor\le v+1$. A step of at least $1$ always passes an integer, so consecutive floors differ. $\square$
 
 The method is: write the objective on each block, take the endpoint that part 2 or 3 names, and compare the blocks. Usually only the first one or two blocks can win.
 
@@ -237,7 +237,17 @@ The first Example pairs the divisors of a common multiple.
 - __Representability.__ The least representatives of N3.6.5, built by a search, decide which integers are sums of the pieces; when the pieces are infinitely many, only those below the largest entry matter, and an empty class or a size bound is an obstruction.
 - __Choosing a tool.__ Identify the count, the period and its transient, and test any shortcut on the boundary before using it.
 
-This chapter ends Number Theory III. The same habits run through the book: an infinite question is reduced to finitely many states (residues, chains, seeds, carries, blocks), and the reduction is trusted only after its boundary cases are counted.
+### Signals to look for
+
+- A sum of $\left\lfloor\frac{ka+b}m\right\rfloor$, or lattice points under a line: normalize, then exchange the axes.
+- Reduced fractions or coprime pairs below a line: count all the pairs, then subtract the scaled copies.
+- The fraction with the least denominator between two bounds: the neighbors with determinant $1$.
+- $\left\lfloor\frac Nk\right\rfloor$ or $N\bmod k$ over many $k$: the blocks of equal quotients, and their endpoints.
+- Which integers are sums of given pieces: the least representative of each residue class, or an empty class as the obstruction.
+
+### Where this goes next
+
+This chapter ends Number Theory III. The same habits run through the book: an infinite question is reduced to finitely many states (residues, chains, seeds, carries, blocks), and the reduction is trusted only after its boundary cases are counted. The Number Theory III Review follows. It draws on every chapter of the book without saying which one a problem comes from.
 
 ### Reference cards
 

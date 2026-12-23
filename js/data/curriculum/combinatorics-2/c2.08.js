@@ -300,7 +300,12 @@ Chapter C2.9 uses the same products for probability distributions: the generatin
 
 ### Reference cards
 
-Short reference versions: [[generating-function-method]], [[coefficient-extraction]], [[stars-bars-upper-bound]], [[partitions]], [[vandermonde]] and [[binomial-theorem]].`
+- [[generating-function-method]] Encoding a count as the coefficients of a polynomial or series.
+- [[coefficient-extraction]] Reading a coefficient, or a sum of coefficients, from a product.
+- [[stars-bars-upper-bound]] Bounded selections as coefficients of a product of finite sums.
+- [[partitions]] Partitions and compositions as products of geometric series.
+- [[vandermonde]] The identity read from the product of two binomial powers.
+- [[binomial-theorem]] The expansion of $(1+x)^n$ and the identities it gives.`
   },
   items: {
     "open-coins": {
@@ -526,6 +531,7 @@ __Conjugate.__ By {{ref:thm-conj}} these are the partitions of $8$ with every pa
     },
     "ch-amc12": {
       kind: "practice", slug: "2012-amc-12a-20",
+      hints: [String.raw`Each term of the expanded product takes one part from every factor. Which choices give $x^{2012}$?`],
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Choosing $x^{2^k}$ or $2^k$ from each factor, the power of $x$ is the sum of the chosen powers of $2$. Every number has one binary representation, so $x^{2012}$ arises once: the powers of $2$ left unchosen add up to $2047-2012=35=32+2+1$, that is $k=5,1,0$. The coefficient is $2^{5}\cdot2^1\cdot2^0=2^6$, (B).`
     },
@@ -697,6 +703,7 @@ __Equal results.__ Both show $1$ in $1\cdot1$ way and both show $4$ in $2\cdot2$
     },
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-ii-6",
+      hints: [String.raw`What are the signs of the coefficients $a_i$?`],
       answer: "275", prompt: "Enter $m+n$.",
       solution: String.raw`In $P(-x)=1+\frac13x+\frac16x^2$ all coefficients are positive, and $Q(-x)=P(-x)P(-x^3)P(-x^5)P(-x^7)P(-x^9)$ because the exponents $1,3,5,7,9$ are odd. So the coefficients of $Q(-x)$ are positive; they are $(-1)^ia_i$, that is $|a_i|$. Hence $\sum|a_i|=Q(-1)=P(-1)^5=\bigl(\frac32\bigr)^5=\frac{243}{32}$, and $m+n=275$.`
     },
@@ -726,6 +733,7 @@ So $a+b+c=135+125+751=1011$.`
     },
     "ch-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-34",
+      hints: [String.raw`Which polynomial has the number of ways as a coefficient? Can each of its factors be written as a quotient?`],
       answer: "118", prompt: "Enter the number of ways.",
       solution: String.raw`As in {{ref:ex-pumac11}}, the product $\prod_{k=0}^{7}(1+x^{2^k}+x^{2\cdot2^k}+x^{3\cdot2^k})$ telescopes to
 $$\frac{(1-x^{256})(1-x^{512})}{(1-x)(1-x^2)}.$$

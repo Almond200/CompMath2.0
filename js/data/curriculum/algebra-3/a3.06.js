@@ -38,7 +38,7 @@ Suppose $c_0,c_1,c_2,\ldots$ are all nonzero, and put $P_0=1$ and $P_n=c_0c_1\cd
 $$x_n=P_n\left(x_0+\sum_{k=0}^{n-1}\frac{d_k}{P_{k+1}}\right).$$
 :::
 
-__Proof.__ Divide the recurrence by $P_{n+1}=c_nP_n$: $\dfrac{x_{n+1}}{P_{n+1}}=\dfrac{x_n}{P_n}+\dfrac{d_n}{P_{n+1}}$. The new sequence changes by a known amount at each step, so it telescopes.
+__Proof.__ Divide the recurrence by $P_{n+1}=c_nP_n$: $\dfrac{x_{n+1}}{P_{n+1}}=\dfrac{x_n}{P_n}+\dfrac{d_n}{P_{n+1}}$. The new sequence changes by a known amount at each step, so it telescopes. $\square$
 
 In practice one rarely writes $P_n$. Look at the two neighboring coefficients and divide by whatever makes them match. In $na_{n+1}=(n+1)a_n+\cdots$, dividing by $n(n+1)$ gives $\dfrac{a_{n+1}}{n+1}$ on one side and $\dfrac{a_n}n$ on the other: the same expression at neighboring indices.
 
@@ -83,7 +83,7 @@ __Proof.__ $r^{n+1}P(n+1)-r\cdot r^nP(n)=r^{n+1}\bigl(P(n+1)-P(n)\bigr)$.
 
 The difference $P(n+1)-P(n)$ has degree one less than $P$. So $(E-r)^m$ kills $r^nP(n)$ whenever $P$ has degree less than $m$. A root $r$ of multiplicity $m$ in the characteristic polynomial therefore allows the terms $r^n,\ nr^n,\ \ldots,\ n^{m-1}r^n$: this is the extra degree needed at a repeated root, sometimes called __resonance__.
 
-A recurrence of order $k$ gives each term from the previous $k$, so a solution is determined by its first $k$ terms. To find the solution, propose the right form, fit it to the first $k$ terms, and the uniqueness finishes the proof: the formula is a solution with the right start, so it is the solution.
+A recurrence of order $k$ gives each term from the previous $k$, so a solution is determined by its first $k$ terms. To find the solution, propose the right form, fit it to the first $k$ terms, and the uniqueness finishes the proof: the formula is a solution with the right start, so it is the solution. $\square$
 
 {{item:e-lehigh02}}
 
@@ -95,7 +95,7 @@ Suppose $u$ is killed by a monic polynomial $p$ of degree $a$ and $v$ by a monic
 
 __Proof.__ Let $w=u-v$. Since the polynomials commute,
 $$p(E)q(E)w=q(E)\bigl(p(E)u\bigr)-p(E)\bigl(q(E)v\bigr)=0.$$
-So $w$ obeys a recurrence of order $a+b$, whose characteristic polynomial $pq$ is monic, and its first $a+b$ terms are $0$. By uniqueness, every term of $w$ is $0$. If $p=q$, then $p(E)w=0$ already, and $a$ zero terms are enough.
+So $w$ obeys a recurrence of order $a+b$, whose characteristic polynomial $pq$ is monic, and its first $a+b$ terms are $0$. By uniqueness, every term of $w$ is $0$. If $p=q$, then $p(E)w=0$ already, and $a$ zero terms are enough. $\square$
 
 For the opening, $a=b=3$, so six matching terms force agreement, and the opening's two sequences show that five do not. The bound $a+b$ cannot be lowered in general.
 
@@ -138,7 +138,7 @@ If consecutive terms satisfy $a_{n+1}^2-c\,a_na_{n+1}+a_n^2=k$ and $a_{n-1}\ne a
 $$\begin{gathered}a_{n+1}+a_{n-1}=c\,a_n\\\text{and}\quad a_{n+1}a_{n-1}=a_n^2-k.\end{gathered}$$
 :::
 
-__Proof.__ The quadratic has the two different roots $a_{n-1}$ and $a_{n+1}$, so their sum and product are given by Vieta's formulas.
+__Proof.__ The quadratic has the two different roots $a_{n-1}$ and $a_{n+1}$, so their sum and product are given by Vieta's formulas. $\square$
 
 The hypothesis $a_{n-1}\ne a_{n+1}$ matters. The relation alone allows the sequence to step back: $a_{n+1}=a_{n-1}$ satisfies it too. A rule that defines $a_{n+1}$ by the larger root, with a square root, chooses the other root at every step, and that is what turns the relation into the linear recurrence. The same relation runs backwards: given $a_n$ and $a_{n+1}$, the smaller root of the quadratic in $t$ is the term before.
 
@@ -163,7 +163,7 @@ A __state__ is whatever information determines the future: for a recurrence of o
 Let $T$ map a finite set $S$ to itself, and let $s_{n+1}=T(s_n)$. Then the sequence is eventually periodic: for some $N$ and $p\ge1$, $s_{n+p}=s_n$ for all $n\ge N$. If $T$ is a bijection, it is periodic from the start.
 :::
 
-__Proof.__ Among $s_0,s_1,\ldots,s_{\lvert S\rvert}$ two are equal, say $s_N=s_{N+p}$ with $p\ge1$. Applying $T$ repeatedly gives $s_{n+p}=s_n$ for all $n\ge N$. If $T$ is a bijection, take $N$ as small as possible. If $N\ge1$, then $T(s_{N-1})=s_N=s_{N+p}=T(s_{N+p-1})$, so $s_{N-1}=s_{N+p-1}$, against the choice of $N$. So $N=0$.
+__Proof.__ Among $s_0,s_1,\ldots,s_{\lvert S\rvert}$ two are equal, say $s_N=s_{N+p}$ with $p\ge1$. Applying $T$ repeatedly gives $s_{n+p}=s_n$ for all $n\ge N$. If $T$ is a bijection, take $N$ as small as possible. If $N\ge1$, then $T(s_{N-1})=s_N=s_{N+p}=T(s_{N+p-1})$, so $s_{N-1}=s_{N+p-1}$, against the choice of $N$. So $N=0$. $\square$
 
 For a recurrence $a_n\equiv c_1a_{n-1}+\cdots+c_ka_{n-k}\pmod m$, the map on states $(a_{n-k},\ldots,a_{n-1})$ is a bijection when the oldest coefficient $c_k$ is invertible modulo $m$: the oldest term can then be recovered from the others. A rule like $a_{n+1}=a_n^2+1$ is not invertible, and its sequence may run along a tail before it enters a cycle.
 
@@ -204,7 +204,7 @@ Let $Q(x)=1-c_1x-\cdots-c_kx^k$. The coefficient of $x^n$ in $Q(x)F(x)$ is $a_n-
 Let $F=\dfrac PQ$ with $P$ and $Q$ polynomials with no common factor and $Q(0)=1$. If $D(0)=1$ and $DF$ is a polynomial, then $Q$ divides $D$. So the least order of a recurrence that the coefficients satisfy from some index on is the degree of $Q$.
 :::
 
-__Proof.__ $DF=\dfrac{DP}Q$ is a polynomial, so $Q$ divides $DP$. Since $Q$ has no factor in common with $P$, it divides $D$. A recurrence of order $k$ that holds from some index on gives such a $D$ of degree at most $k$ (its polynomial $1-c_1x-\cdots-c_kx^k$), so $k\ge\deg Q$; and $Q$ itself gives a recurrence of order $\deg Q$.
+__Proof.__ $DF=\dfrac{DP}Q$ is a polynomial, so $Q$ divides $DP$. Since $Q$ has no factor in common with $P$, it divides $D$. A recurrence of order $k$ that holds from some index on gives such a $D$ of degree at most $k$ (its polynomial $1-c_1x-\cdots-c_kx^k$), so $k\ge\deg Q$; and $Q$ itself gives a recurrence of order $\deg Q$. $\square$
 
 The theorem separates two questions. The reduced denominator decides the least order. The numerator decides where the recurrence starts: if $\deg P<\deg Q$, the recurrence of $Q$ holds from the first index at which it makes sense; a larger numerator leaves a __transient__ of early terms that break it.
 
@@ -710,7 +710,7 @@ __Compare.__ The values of $I$ are $14$, $7$, $35$, $33$ and $32$. Choice (C) ha
       kind: "practice",
       slug: "2009-duke-math-meet-individual-10",
       answer: "20/3",
-      hints: [String.raw`Order the entries from the oldest to the newest. Is there a weighted sum of them that a step does not change?`],
+      hints: [String.raw`With the entries listed from the oldest to the newest, is there a weighted sum of them that a step does not change?`],
       solution: String.raw`__A conserved weighted sum.__ Before each step, give the entry about to be replaced (the oldest) weight $1$, the next weight $2$ and the newest weight $3$. Replacing the oldest entry $p$ by the mean $m=\frac{p+q+r}3$ of the entries $p,q,r$ (oldest to newest) makes $q$ the oldest and $m$ the newest, and
 $$\begin{aligned}q+2r+3m&=q+2r+(p+q+r)\\&=p+2q+3r.\end{aligned}$$
 So the weighted sum never changes. At the start the oldest is $2$, then $7$, then $8$, so it is $2+14+24=40$.

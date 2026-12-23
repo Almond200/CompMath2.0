@@ -76,7 +76,7 @@ The three small triangles in {{ref:fig:weights}} fill $ABC$ when $P$ is inside, 
 Every point satisfies $P=\alpha A+\beta B+\gamma C$ with $\alpha+\beta+\gamma=1$. Conversely, if $P=\alpha' A+\beta' B+\gamma' C$ with $\alpha'+\beta'+\gamma'=1$, then $(\alpha',\beta',\gamma')$ are the area coordinates of $P$.
 :::
 
-Write $P=A+u(B-A)+v(C-A)$, which is possible because $B-A$ and $C-A$ are independent. Take the determinant with $C-A$. The left side gives twice $[PCA]_s$ and the right side gives $u$ times twice $[ABC]_s$, so $u=\beta$. The determinant with $B-A$ gives $v=\gamma$ in the same way. Expanding gives $P=(1-\beta-\gamma)A+\beta B+\gamma C$, and the first coefficient is $\alpha$ because the three weights add to one. For uniqueness, subtract two such expressions. The difference is $(\beta-\beta')(B-A)+(\gamma-\gamma')(C-A)=0$, and independence forces equal weights.
+__Proof.__ Write $P=A+u(B-A)+v(C-A)$, which is possible because $B-A$ and $C-A$ are independent. Take the determinant with $C-A$. The left side gives twice $[PCA]_s$ and the right side gives $u$ times twice $[ABC]_s$, so $u=\beta$. The determinant with $B-A$ gives $v=\gamma$ in the same way. Expanding gives $P=(1-\beta-\gamma)A+\beta B+\gamma C$, and the first coefficient is $\alpha$ because the three weights add to one. For uniqueness, subtract two such expressions. The difference is $(\beta-\beta')(B-A)+(\gamma-\gamma')(C-A)=0$, and independence forces equal weights. $\square$
 
 Now read a ratio off the weights. If $\beta+\gamma\ne0$, set $D=(\beta B+\gamma C)/(\beta+\gamma)$. Then $D$ is on line $BC$, and $P=\alpha A+(1-\alpha)D$ puts $D$ on line $AP$. Signed division gives
 
@@ -133,7 +133,7 @@ The right side uses only side lengths and weights, so no vertex coordinates are 
 For every nondegenerate triangle, $OI^2=R(R-2r)$. In particular $R\ge2r$, with equality exactly for an equilateral triangle.
 :::
 
-The inequality holds because a squared distance is not negative. If $R=2r$ then $I=O$, so the three sides are chords at the same distance $r$ from $O$. They have equal lengths, and the triangle is equilateral. The converse is symmetry.
+__Proof.__ The identity is {{ref:leibniz}} at $I$, computed above. The inequality holds because a squared distance is not negative. If $R=2r$ then $I=O$, so the three sides are chords at the same distance $r$ from $O$. They have equal lengths, and the triangle is equilateral. The converse is symmetry. $\square$
 
 {{item:e-center}}
 
@@ -186,7 +186,7 @@ Reflect $H$ across $BC$ to $T$, as in {{ref:fig:nine}}. The foot $D$ is the midp
 In a nondegenerate triangle the dilation about $H$ with factor $1/2$ sends the circumcircle to a circle with center $N$, the midpoint of $OH$, and radius $R/2$. The image circle passes through the altitude feet, the three side midpoints and the midpoints of $AH,BH,CH$. Some of these points can coincide.
 :::
 
-The reflected points give the feet, and the vertices give the midpoints of $AH,BH,CH$. Put the origin at $O$. The point $A+B+C$ lies on the altitude from $A$, because $(B+C)\cdot(B-C)=|B|^2-|C|^2=0$, and by symmetry it lies on all three altitudes, so $H=A+B+C$. For the side $BC$ use the antipode $U=-A$ of $A$. Then $(H+U)/2=(B+C)/2$, the midpoint of $BC$. The other two sides follow by relabeling. Nothing here assumed an acute triangle, so the circle also contains feet that fall on extensions of the sides.
+__Proof.__ The reflected points give the feet, and the vertices give the midpoints of $AH,BH,CH$. Put the origin at $O$. The point $A+B+C$ lies on the altitude from $A$, because $(B+C)\cdot(B-C)=|B|^2-|C|^2=0$, and by symmetry it lies on all three altitudes, so $H=A+B+C$. For the side $BC$ use the antipode $U=-A$ of $A$. Then $(H+U)/2=(B+C)/2$, the midpoint of $BC$. The other two sides follow by relabeling. Nothing here assumed an acute triangle, so the circle also contains feet that fall on extensions of the sides. $\square$
 
 ### The area of a pedal triangle
 
@@ -279,11 +279,11 @@ Take any $P$ off the line with $PA/PB=2$, as in {{ref:fig:apol}}. The internal b
 For distinct points $A,B$ and $k>0$ with $k\ne1$, the points $P$ with $PA/PB=k$ form the circle whose diameter has endpoints dividing $AB$ internally and externally in the ratio $k:1$. For $k=1$ the locus is the perpendicular bisector of $AB$.
 :::
 
-The bisector argument shows every point of the locus is on the circle. For the converse, take $A=(0,0)$ and $B=(d,0)$ with $d>0$ and expand the squared condition:
+__Proof.__ The bisector argument shows every point of the locus is on the circle. For the converse, take $A=(0,0)$ and $B=(d,0)$ with $d>0$ and expand the squared condition:
 
 $$(1-k^2)(x^2+y^2)+2k^2dx=k^2d^2.$$
 
-For $k=1$ this is $x=d/2$. Otherwise divide by $1-k^2$. The equation describes a circle centered on the axis at $k^2d/(k^2-1)$, and setting $y=0$ gives the two intercepts $kd/(k+1)$ and $kd/(k-1)$. These are the division points, so this circle is the one in the theorem. Every step can be reversed, because both distances and $k$ are positive, so every point of the circle satisfies $PA/PB=k$.
+For $k=1$ this is $x=d/2$. Otherwise divide by $1-k^2$. The equation describes a circle centered on the axis at $k^2d/(k^2-1)$, and setting $y=0$ gives the two intercepts $kd/(k+1)$ and $kd/(k-1)$. These are the division points, so this circle is the one in the theorem. Every step can be reversed, because both distances and $k$ are positive, so every point of the circle satisfies $PA/PB=k$. $\square$
 
 Two habits make these problems safe. First, a second condition usually meets the circle in two points, and those two points can give one answer or two. Second, a ratio circle can touch another circle, and then the two positions merge into one.
 
@@ -364,7 +364,7 @@ and the altitude from $A$ to $EF$ is $\cos A$ times the altitude $AD$. So a rati
 In an acute triangle the orthic triangle has sides $a\cos A$, $b\cos B$, $c\cos C$ and perimeter $2K/R$.
 :::
 
-Use the extended sine law and then the double-angle formula:
+__Proof.__ Use the extended sine law and then the double-angle formula:
 
 $$\begin{aligned}
 &a\cos A+b\cos B+c\cos C\\
@@ -380,7 +380,7 @@ $$\begin{aligned}
 &=4\sin A\sin B\sin C.
 \end{aligned}$$
 
-Finally $K=abc/(4R)=2R^2\sin A\sin B\sin C$, so the perimeter is $4R\sin A\sin B\sin C=2K/R$.
+Finally $K=abc/(4R)=2R^2\sin A\sin B\sin C$, so the perimeter is $4R\sin A\sin B\sin C=2K/R$. $\square$
 
 Which form is better depends on the data. With all three sides, $2K/R$ needs only Heron's formula and $abc=4RK$. With one side, its altitude and $\cos A$, the radius comes from $a=2R\sin A$.
 
@@ -464,26 +464,27 @@ A point can be written as a weighted average of the vertices, with weights given
 
 ### Signals to look for
 
-- A mass-point picture with a point outside a segment needs signed weights.
-- Two radii and a center distance in the same problem point to $OI^2=R(R-2r)$ or its excenter version.
-- Three feet of perpendiculars suggest the pedal area formula, and collinear feet suggest a point on the circumcircle.
-- A fixed ratio of two distances gives a circle on the two division points. A fixed sum of squares gives a circle about a midpoint, and a fixed difference gives a perpendicular line.
-- A largest or smallest value is only an answer once a point reaching it is found.
-- An altitude foot on an extension means an obtuse angle, and every orthic length needs an absolute value.
-- A bisector extended to the circumcircle gives $MB^2=MD\cdot MA$ and $AD\cdot AM=bc$.
+- A mass-point picture with a point outside a segment: use signed weights.
+- Two radii and a center distance in the same problem: try $OI^2=R(R-2r)$ or its excenter version.
+- Three feet of perpendiculars: try the pedal area formula. Collinear feet mean a point on the circumcircle.
+- A fixed ratio of two distances: draw the circle on the two division points. A fixed sum of squares gives a circle about a midpoint, and a fixed difference gives a perpendicular line.
+- A largest or smallest value: it is an answer only once a point reaching it is found.
+- An altitude foot on an extension: the angle is obtuse, and every orthic length needs an absolute value.
+- A bisector extended to the circumcircle: use $MB^2=MD\cdot MA$ and $AD\cdot AM=bc$.
 
 ### Where this goes next
 
-Many circles appeared here: the circle through the feet, circles of fixed ratio and circles of fixed pedal area. Chapter G3.3 asks where two circles give the same power, even when they do not meet. Area coordinates return with homogeneous triples in G3.7.
+Many circles appeared here: the circle through the feet, circles of fixed ratio and circles of fixed pedal area. Chapter G3.3 asks where two circles give the same power, even when they do not meet. Area coordinates return with homogeneous triples in Chapter G3.7.
 
 ### Reference cards
 
-- [[mass-points]] recalls the balance interpretation of a ratio.
-- [[exradii]] gives the three external radius formulas.
-- [[nine-point-circle]] summarizes the midpoint configuration.
-- [[simson-line]] states the collinear feet theorem.
-- [[power-of-a-point]] gives the product of the two pieces of each chord.
-- [[cevian-ratio-sum]] collects the area shares of three concurrent cevians.`
+- [[barycentric-coordinates]] Area coordinates and the point they rebuild.
+- [[mass-points]] The balance reading of a ratio.
+- [[euler-distance-theorem]] The distance $OI$ and the inequality $R\ge2r$.
+- [[exradii]] The three external radius formulas.
+- [[nine-point-circle]] The half-scale circle through the midpoints and the feet.
+- [[pedal-triangle]] The pedal triangle and its signed area.
+- [[apollonius-circle]] The circle of points whose distances to two points have a fixed ratio.`
   },
   items: {
     "c-move": {
@@ -1071,7 +1072,7 @@ Since $a>17$, cancellation is valid. Thus $177+a=2(177-a)$, or $a=59$. The stric
     "h-bmt": {
       kind: "practice",
       answer: "128",
-      hints: [String.raw`The circle through $B$, $I$ and $C$ is centered at the midpoint of arc $BC$. Which other point on line $AI$ is on it, and what is the power of $A$?`, String.raw`What is the power of $M$ with respect to the same circle?`],
+      hints: [String.raw`Where is the center of the circle through $B$, $I$ and $C$, and which other point of line $AI$ is on it?`, String.raw`What are the powers of $A$ and of $M$ with respect to that circle?`],
       slug: "2024-bmt-geometry-9",
       solution: String.raw`Let $N$ be the midpoint of arc $BC$ not containing $A$. Then $\angle NBI=\tfrac A2+\tfrac B2=\angle NIB$, so $NB=NI$, and likewise $NC=NI$. The circle through $B,I,C$ has center $N$ ({{ref:fig:bmt}}). It also passes through the excenter $I_a$, because $\angle IBI_a=90^\circ$ makes $II_a$ a diameter.
 

@@ -45,7 +45,7 @@ Suppose a functional equation says $f(x_{i+1})=a_if(x_i)+b_i$ for $i=0,1,\ldots,
 - if $A=1$ and $B=0$, the value $f(x_0)$ may be anything, and it determines the other values on the circuit.
 :::
 
-__Proof.__ The equations say $f(x_1)=a_0f(x_0)+b_0$, then $f(x_2)=a_1f(x_1)+b_1$, and so on, so $f(x_m)=Af(x_0)+B$. Since $x_m=x_0$, a solution needs $Af(x_0)+B=f(x_0)$. Conversely, given any $v$ with $Av+B=v$, define $f(x_0)=v$ and each later $f(x_i)$ by the updates. The points $x_0,\ldots,x_{m-1}$ are distinct, so no point receives two definitions, and the last update returns to $v$ because $Av+B=v$.
+__Proof.__ The equations say $f(x_1)=a_0f(x_0)+b_0$, then $f(x_2)=a_1f(x_1)+b_1$, and so on, so $f(x_m)=Af(x_0)+B$. Since $x_m=x_0$, a solution needs $Af(x_0)+B=f(x_0)$. Conversely, given any $v$ with $Av+B=v$, define $f(x_0)=v$ and each later $f(x_i)$ by the updates. The points $x_0,\ldots,x_{m-1}$ are distinct, so no point receives two definitions, and the last update returns to $v$ because $Av+B=v$. $\square$
 
 The three cases appear in one small example. Take $f(-x)=-f(x)+1$. A pair $x$, $-x$ with $x\ne0$ is a circuit of length $2$; the update $v\mapsto-v+1$ applied twice is $v\mapsto v$, so $A=1$, $B=0$, and $f(x)$ is free while $f(-x)=1-f(x)$. The input $0$ is a circuit of length $1$ with $A=-1$, so $f(0)=\frac12$ is forced. Change the equation to $f(-x)=f(x)+1$ and every circuit fails: at $x=0$ it reads $f(0)=f(0)+1$.
 
@@ -88,7 +88,7 @@ Return to the magician. A shuffle is a __permutation__: a bijection from a set o
 If $g$ maps a set $S$ to itself and $g\circ g$ is a bijection of $S$, then $g$ is a bijection of $S$.
 :::
 
-__Proof.__ If $g(a)=g(b)$, then $g(g(a))=g(g(b))$, so $a=b$ because $g\circ g$ is one-to-one. Every $y$ in $S$ equals $g(g(x))$ for some $x$, so $y=g(z)$ with $z=g(x)$. Thus $g$ is one-to-one and onto.
+__Proof.__ If $g(a)=g(b)$, then $g(g(a))=g(g(b))$, so $a=b$ because $g\circ g$ is one-to-one. Every $y$ in $S$ equals $g(g(x))$ for some $x$, so $y=g(z)$ with $z=g(x)$. Thus $g$ is one-to-one and onto. $\square$
 
 The same two lines prove more. If $f(f(x))=x+1$ for all real $x$, then $f$ is a bijection of the real numbers, because $x\mapsto x+1$ is one. Cancellation is the usual next step: from $f(a)=f(b)$ we may conclude $a=b$.
 
@@ -100,7 +100,7 @@ Write a permutation as a product of disjoint cycles, as in Section C2.3.6. Squar
 Let $c$ be a cycle of length $m$. If $m$ is odd, $c\circ c$ is again a cycle of length $m$. If $m=2k$ is even, $c\circ c$ is a product of two disjoint cycles of length $k$.
 :::
 
-__Proof.__ Label the elements $0,1,\ldots,m-1$ around the cycle, so $c(i)=i+1$ modulo $m$ and $c\circ c(i)=i+2$ modulo $m$. Starting from $0$, the square visits $0,2,4,\ldots$. If $m$ is odd, $2$ has an inverse modulo $m$, so the steps of size $2$ reach every residue before returning: one cycle of length $m$. If $m=2k$, steps of size $2$ visit exactly the $k$ even residues, and starting from $1$ they visit the $k$ odd ones: two cycles of length $k$. {{ref:fig:square}} shows $m=6$.
+__Proof.__ Label the elements $0,1,\ldots,m-1$ around the cycle, so $c(i)=i+1$ modulo $m$ and $c\circ c(i)=i+2$ modulo $m$. Starting from $0$, the square visits $0,2,4,\ldots$. If $m$ is odd, $2$ has an inverse modulo $m$, so the steps of size $2$ reach every residue before returning: one cycle of length $m$. If $m=2k$, steps of size $2$ visit exactly the $k$ even residues, and starting from $1$ they visit the $k$ odd ones: two cycles of length $k$. {{ref:fig:square}} shows $m=6$. $\square$
 
 {{item:c-odd}}
 
@@ -114,7 +114,7 @@ __Proof.__ Suppose $\pi=g\circ g$. By {{ref:square-cycles}}, the cycles of $\pi$
 
 Conversely, suppose the condition holds; we build $g$ cycle by cycle. An odd cycle $c$ of length $m$ is the square of $c^{(m+1)/2}$, because $\left(c^{(m+1)/2}\right)^2=c^{m+1}=c$. Pair up the cycles of each even length $L$ (and, if we like, some cycles of odd length too). For a pair $(a_1\,a_2\,\ldots\,a_L)$ and $(b_1\,b_2\,\ldots\,b_L)$, interleave them:
 $$g=(a_1\,b_1\,a_2\,b_2\,\ldots\,a_L\,b_L).$$
-Two steps along $g$ move $a_i$ to $a_{i+1}$ and $b_i$ to $b_{i+1}$, so $g\circ g$ is exactly the pair. Doing this for every cycle and every pair gives $g$ with $g\circ g=\pi$.
+Two steps along $g$ move $a_i$ to $a_{i+1}$ and $b_i$ to $b_{i+1}$, so $g\circ g$ is exactly the pair. Doing this for every cycle and every pair gives $g$ with $g\circ g=\pi$. $\square$
 
 {{item:e-stress}}
 
@@ -139,7 +139,7 @@ If $f$ has matrix $M$ and $g$ has matrix $N$, then $f\circ g$ has matrix $MN$, w
 
 __Proof.__ Write $g(x)=\dfrac{px+q}{rx+s}$. Then
 $$f(g(x))=\frac{a\dfrac{px+q}{rx+s}+b}{c\dfrac{px+q}{rx+s}+d}=\frac{(ap+br)x+(aq+bs)}{(cp+dr)x+(cq+ds)},$$
-after multiplying the top and bottom by $rx+s$; these are the entries of $MN$.
+after multiplying the top and bottom by $rx+s$; these are the entries of $MN$. $\square$
 
 So the $n$th iterate $f^n=f\circ f\circ\cdots\circ f$ has matrix $M^n$, and $f^n$ is the identity map exactly when $M^n$ is a multiple of the identity matrix. When that happens for some $n\ge2$, the map has finite __order__: its iterates repeat with period $n$.
 
@@ -155,7 +155,7 @@ so $\dfrac{f^n(x)-p}{f^n(x)-q}=k^n\cdot\dfrac{x-p}{x-q}$ wherever $f^n(x)$ is de
 
 __Proof.__ Since $p=\dfrac{ap+b}{cp+d}$,
 $$f(x)-p=\frac{ax+b}{cx+d}-\frac{ap+b}{cp+d}=\frac{(ad-bc)(x-p)}{(cx+d)(cp+d)},$$
-and the same with $q$. Dividing, $\dfrac{f(x)-p}{f(x)-q}=\dfrac{cq+d}{cp+d}\cdot\dfrac{x-p}{x-q}$. From $cp^2+(d-a)p-b=0$ and the same for $q$, subtracting and dividing by $p-q$ gives $c(p+q)=a-d$, so $cq+d=a-cp$ and $cp+d=a-cq$. Repeat $n$ times for the second statement.
+and the same with $q$. Dividing, $\dfrac{f(x)-p}{f(x)-q}=\dfrac{cq+d}{cp+d}\cdot\dfrac{x-p}{x-q}$. From $cp^2+(d-a)p-b=0$ and the same for $q$, subtracting and dividing by $p-q$ gives $c(p+q)=a-d$, so $cq+d=a-cp$ and $cp+d=a-cq$. Repeat $n$ times for the second statement. $\square$
 
 The theorem and its proof hold word for word when $p$ and $q$ are complex. In the coordinate $w=\dfrac{x-p}{x-q}$ the map is multiplication by $k$, so $f^n$ is the identity exactly when $k^n=1$. For real $p$ and $q$ the number $k$ is real, so only $k=-1$ (order $2$) is possible; every other finite order needs complex fixed points. A shortcut avoids finding them: the matrix has eigenvalues $\lambda$ and $\mu$ with $k=\lambda/\mu$, and
 $$\frac{(a+d)^2}{ad-bc}=\frac{(\lambda+\mu)^2}{\lambda\mu}=2+k+\frac1k.$$
@@ -244,7 +244,7 @@ The construction is far from the first thing one tries. A natural guess is a sin
 There is no continuous function $f$ from the real numbers to the real numbers with $f(f(x))=-x$ for all $x$.
 :::
 
-__Proof.__ By {{ref:sqrt-bij}}, $f$ is a bijection. A continuous one-to-one function on the real line is strictly increasing or strictly decreasing. In either case $f\circ f$ is strictly increasing: two increasing steps, or two decreasing steps, preserve order. But $x\mapsto-x$ is decreasing.
+__Proof.__ By {{ref:sqrt-bij}}, $f$ is a bijection. A continuous one-to-one function on the real line is strictly increasing or strictly decreasing. In either case $f\circ f$ is strictly increasing: two increasing steps, or two decreasing steps, preserve order. But $x\mapsto-x$ is decreasing. $\square$
 
 ### Pieces must fit after iteration
 
@@ -736,7 +736,7 @@ __Total.__ $120+1172=1292$, choice $\boxed{\text{(B)}}$.`
       kind: "practice",
       slug: "2020-aime-ii-8",
       answer: "101",
-      hints: [String.raw`List the zeros of $f_2$, $f_3$ and $f_4$. What shape does each list have, and where is it centered?`],
+      hints: [String.raw`What are the zeros of $f_2$, $f_3$ and $f_4$? What shape does each list have, and where is it centered?`],
       solution: String.raw`__How zeros arise.__ $x$ is a zero of $f_n$ exactly when $\lvert x-n\rvert$ is a zero of $f_{n-1}$. So each nonnegative zero $z$ of $f_{n-1}$ gives the zeros $n\pm z$ of $f_n$, and negative zeros of $f_{n-1}$ give nothing. The zeros of $f_n$ are symmetric about $n$, so their sum is $n$ times their number.
 
 __The pattern.__ The zeros of $f_1$, $f_2$, $f_3$ are $\{1\}$, $\{1,3\}$, $\{0,2,4,6\}$. Let $T_m=\frac{m(m+1)}2$. Claim: for $n\ge2$ the zeros of $f_n$ are the numbers from $n-T_{n-1}$ to $n+T_{n-1}=T_n$ in steps of $2$, and the smallest is at most $1$. If this holds for $f_{n-1}$, its nonnegative zeros are the numbers from $0$ or $1$ up to $T_{n-1}$ in steps of $2$, and $n\pm$ these fill the numbers from $n-T_{n-1}$ to $n+T_{n-1}$ in steps of $2$, the center included or straddled. The smallest, $n-T_{n-1}$, is at most $1$ for every $n\ge2$.
@@ -776,7 +776,7 @@ The total is $205+380+150+20+1=\boxed{756}$.`
       kind: "practice",
       slug: "2003-hmmt-february-algebra-10",
       answer: "-5/21",
-      hints: [String.raw`Clear the denominators. Which values of $x$ make one side zero?`],
+      hints: [String.raw`Without denominators, which values of $x$ make one side zero?`],
       solution: String.raw`__A polynomial identity.__ $8-\dfrac{56}{x+7}=\dfrac{8x}{x+7}$, so $(x+7)P(2x)=8xP(x+1)$ for infinitely many $x$, hence for all $x$.
 
 __The degree.__ If $P$ has degree $d$ and leading coefficient $\ell$, the leading terms are $2^d\ell x^{d+1}$ and $8\ell x^{d+1}$, so $d=3$.

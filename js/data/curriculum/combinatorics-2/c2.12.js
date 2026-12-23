@@ -298,7 +298,17 @@ This chapter ends Volume II. Volume III takes each thread further: Ramsey's theo
 
 ### Reference cards
 
-Short reference versions: [[pigeonhole]], [[pigeonhole-argument]], [[invariants-coloring]], [[monovariant]], [[bound-and-construct]], [[complementary-counting]], [[pie]], [[bijection-method]], [[conditional-probability]], [[total-expectation]] and [[small-cases-pattern]].`
+- [[pigeonhole]] More objects than boxes, in existence problems.
+- [[pigeonhole-argument]] Finding the boxes when the problem does not show them.
+- [[invariants-coloring]] Parity and other quantities that no move changes.
+- [[monovariant]] A quantity that moves one way and must stop.
+- [[bound-and-construct]] A bound and a construction that meets it.
+- [[complementary-counting]] Counting what fails when it is simpler.
+- [[pie]] Inclusion-exclusion in a mixed counting problem.
+- [[bijection-method]] Matching a set with one that is easier to count.
+- [[conditional-probability]] Probability given an event, in a mixed problem.
+- [[total-expectation]] Expectation by conditioning on the first step or the cases.
+- [[small-cases-pattern]] Small cases suggest a conjecture, which still needs a proof.`
   },
   items: {
     "open-mid": {
@@ -948,6 +958,7 @@ So $c_1\le24$. It is reached: let $A,B,C$ take places $(1,4,3)$ from judges $1$â
     },
     "ch-aime87": {
       kind: "practice", slug: "1987-aime-13",
+      hints: [String.raw`During one pass, when does a term keep moving to the right, and when does it stop?`],
       answer: "931", prompt: "Enter $p+q$.",
       solution: String.raw`In one bubble pass, a term moves right exactly while it is larger than the term it is compared with, and it is the largest term seen so far while it moves.
 

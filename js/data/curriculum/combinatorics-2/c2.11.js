@@ -573,7 +573,13 @@ Chapter C2.12 mixes these tools with the rest of the volume in problems that car
 
 ### Reference cards
 
-Short reference versions: [[handshake-lemma]], [[eulerian-paths]], [[tree-basics]], [[graph-coloring]], [[eulers-polyhedron-formula]], [[round-robin-tournaments]], [[coloring-arguments]] and [[turans-theorem]].`
+- [[handshake-lemma]] The degrees add up to twice the number of edges.
+- [[eulerian-paths]] When a graph has a trail through every edge once.
+- [[tree-basics]] A tree on $n$ vertices has $n-1$ edges and one path between any two vertices.
+- [[graph-coloring]] Coloring a graph, bipartite graphs and bounds on the colors needed.
+- [[eulers-polyhedron-formula]] $V-E+F=2$ for connected planar graphs.
+- [[round-robin-tournaments]] Tournaments, wins and score sequences.
+- [[coloring-arguments]] A two-coloring that rules out a tour or a matching.`
   },
   items: {
     "open-shake": {
@@ -1161,7 +1167,7 @@ __The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\bino
     "ch-bmt21": {
       kind: "practice", slug: "2021-bmt-discrete-math-10",
       answer: "23/24", prompt: "Enter the value.",
-      hints: [String.raw`Must a triangle-free graph with $22$ edges on $10$ vertices be bipartite? Look at a shortest odd cycle and the vertices off it.`],
+      hints: [String.raw`Must a triangle-free graph with $22$ edges on $10$ vertices be bipartite? If not, what can a shortest odd cycle look like, and how do the other vertices attach to it?`],
       solution: String.raw`__The graph is bipartite.__ Suppose a triangle-free graph on the $10$ points is not bipartite, and let $C$ be a shortest odd cycle ({{ref:thm-bip}}), of length $2k+1\ge5$. A chord of $C$ would split it into two shorter cycles, one of them odd, so $C$ has exactly $2k+1$ edges among its vertices. A vertex $x$ off $C$ has at most $2$ neighbors on $C$: with three or more, the arcs of $C$ between consecutive neighbors have lengths adding up to $2k+1$, each at least $2$ (two neighbors adjacent on $C$ would make a triangle), so some arc has odd length at most $2k-3$, and with $x$ it closes an odd cycle shorter than $C$. The $9-2k$ vertices off $C$ form a triangle-free graph, with at most $\frac{(9-2k)^2}4$ edges by {{ref:r-mantel}}. For $k=2,3,4$ the total is at most
 $$\begin{gathered}5+10+6=21,\quad7+6+2=15,\\9+2+0=11.\end{gathered}$$
 So a triangle-free graph with $22$ edges is bipartite.
@@ -1199,6 +1205,7 @@ $$s_5=1024-(5\cdot64+10\cdot2\cdot2+5\cdot24)=544.$$`
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-combinatorics-7",
+      hints: [String.raw`What must the games among the players with the same number of wins look like?`],
       answer: "2048", prompt: "Enter the number of ways.",
       solution: String.raw`__The structure.__ Group the players by their number of wins. A player in a group with more wins beat every player in a group with fewer. A player in a group of $g$ players beat everyone in the lower groups and some players of its own group; since all of the group have the same total, they all beat the same number within the group. So the group's games form a regular tournament, which needs $g$ odd, each winning $\frac{g-1}2$. Conversely, groups of odd size ranked one above another, each a regular tournament, satisfy the condition, since a higher group has more wins.
 

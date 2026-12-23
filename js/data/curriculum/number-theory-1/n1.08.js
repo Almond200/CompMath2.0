@@ -425,7 +425,9 @@ And if $y$ must also be a multiple of $5$? Then $16-2t\equiv0\pmod5$, so $2t\equ
 Let $A\le B$ be real numbers. The integers $t$ with $A\le t\le B$ go from the first integer that is at least $A$ to the last integer that is at most $B$. If these are $u$ and $v$ with $u\le v$, their number is $v-u+1$. If $u>v$, there are none.
 :::
 
-The integers in question are $u,u+1,u+2,\dots,u+(v-u)$, so there is one more than the difference $v-u$. An open bound excludes its endpoint, but this matters only if the endpoint is an integer.
+__Proof.__ The integers in question are $u,u+1,u+2,\dots,u+(v-u)$, so there is one more than the difference $v-u$. $\square$
+
+An open bound excludes its endpoint, but this matters only if the endpoint is an integer.
 
 {{item:ex-12b}}
 
@@ -500,7 +502,17 @@ The integers in question are $u,u+1,u+2,\dots,u+(v-u)$, so there is one more tha
 
 ### Where this goes next
 
-In N1.9 there is no new method. The problems mix factors, remainders, digits and bounds, and no heading tells you which one to use. You will choose the tool yourself, and you will have to show that nothing was forgotten.`
+In Chapter N1.9 there is no new method. The problems mix factors, remainders, digits and bounds, and no heading tells you which one to use. You will choose the tool yourself, and you will have to show that nothing was forgotten.
+
+### Reference cards
+
+- [[coins-and-prices]] A linear equation in whole numbers, and the whole family from one solution.
+- [[sfft]] Completing a product, so that the factor pairs of a fixed number give all solutions.
+- [[difference-of-squares-rep]] Which numbers are differences of two squares, and how the two factors are found.
+- [[bounding-diophantine]] Ordering the unknowns and bounding the smallest one, then a finite check.
+- [[squeeze-between-squares]] No square lies strictly between $n^2$ and $(n+1)^2$.
+- [[pythagorean-triples]] All primitive Pythagorean triples from $m^2-n^2$, $2mn$ and $m^2+n^2$.
+- [[bounded-diophantine-count]] Bounds on the unknowns turned into bounds on one parameter, and then a count.`
   },
   items: {
     "c-open": {
@@ -648,7 +660,7 @@ There are two ways, and in both he has $2$ dimes, choice (D).`
     },
     "a-04a": {
       kind: "practice", slug: "2004-amc-10b-13", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Measure everything in units of $0.05$ mm. What do the four thicknesses have in common modulo $4$?`],
+      hints: [String.raw`In units of $0.05$ mm, what do the four thicknesses have in common modulo $4$?`],
       solution: String.raw`In units of $0.05$ mm the coins are $31,39,27,35$ thick, and the stack is $280$ high. All four numbers are congruent to $3$ modulo $4$. So for $n$ coins $3n\equiv280\equiv0\pmod4$, and $n$ is a multiple of $4$. The stack needs at least $\frac{280}{39}>7$ and at most $\frac{280}{27}<11$ coins. So $n=8$, choice (B). Eight quarters really are $280$ units high.`
     },
     "pf-large": {
@@ -769,7 +781,7 @@ In each case the sum of the factors is a multiple of $4$, so $m$ is an integer. 
     },
     "b-13f": {
       kind: "practice", slug: "2013-fermat-contest-22", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Add the coins of both. How many coins are there per race?`],
+      hints: [String.raw`How many coins are there in all, and how many per race?`],
       solution: String.raw`In each race $x+y$ coins are given out, together $77$. Let Megan win $w$ races. Then $(w+2)(x+y)=77$. So the number of races and $x+y$ are $7$ and $11$ in some order. (Only one race or $77$ races do not fit, because $x+y\ge3$ and there are more than one race.) Shana has $2x+wy=35$.
 
 - $11$ races, $x+y=7$: $2x+9y=35$ gives $14+7y=35$, so $y=3$ and $x=4$.
@@ -783,7 +795,7 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-11c": {
       kind: "practice", slug: "2011-columbus-state-tournament-23", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Give names to the two denominators.`],
+      hints: [String.raw`If the two denominators get names, which equation do they satisfy?`],
       solution: String.raw`Let $u=x+2010$ and $v=y+2011$. Then $\frac1u+\frac{2011}v=1$, so $v+2011u=uv$ and $(u-1)(v-2011)=2011$. The number $2011$ is prime, so there are four factor pairs. For $u-1=-1$, $v-2011=-2011$ we get $u=v=0$, and this is not allowed. So there are $3$ solutions, choice (C).`
     },
     "b-26l": {
@@ -850,19 +862,19 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-15h": {
       kind: "practice", slug: "2015-hmmt-november-theme-2", answer: "88", prompt: "Enter a number.",
-      hints: [String.raw`Write the sum of the four products as one product. Then add the four numbers.`],
+      hints: [String.raw`Which product is the sum of the four products, and how is it related to the four numbers?`],
       solution: String.raw`Let the rows be $a,b$ and $c,d$. The products have the sum $ab+cd+ac+bd=(a+d)(b+c)$. Let $s=a+d$ and $t=b+c$. The eight numbers have the sum $s+t+st=2015$, so $(s+1)(t+1)=2016$. For a small sum the factors should be close together. $44^2<2016<45^2$, and $44$ and $43$ are not divisors, but $42\cdot48=2016$. So the smallest value of $s+t$ is $90-2=88$. It is possible, for example with $a=1,d=40,b=1,c=46$.`
     },
     "b-18m": {
       kind: "practice", slug: "2018-mmaths-individual-6", answer: "50", prompt: "Enter a number.",
-      hints: [String.raw`The coefficients $14$ and $21$ tell you what one factor looks like.`],
+      hints: [String.raw`What do the coefficients $14$ and $21$ suggest about one factor?`],
       solution: String.raw`$14x^2y^3+21y^3=7y^3(2x^2+3)$, and $-38x^2=-19(2x^2+3)+57$. So
 $$\begin{aligned}(2x^2+3)(7y^3-19)&=2018-57\\&=1961=37\cdot53.\end{aligned}$$
 The first factor is positive and one of $1,37,53,1961$. $2x^2$ would be $-2,34,50,1958$. Only $50$ gives a square, $x^2=25$. Then $7y^3-19=37$ and $y=2$. So $x^2y=50$.`
     },
     "b-10c": {
       kind: "practice", slug: "2010-columbus-state-tournament-47", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Compare the factors $a-b$ and $c-d$ with $1$.`],
+      hints: [String.raw`How small can $a-b$ and $c-d$ be, and what happens if they are larger?`],
       solution: String.raw`$(a-b)(a+b)+(c-d)(c+d)=(a+b)+(c+d)$. Both $a-b$ and $c-d$ are at least $1$. If one of them were larger, the left side would be larger. So $a=b+1$ and $c=d+1$. The sum is $2b+2d+2=2010$, so $b+d=1004$. From $b>c=d+1$ we get $1004-d>d+1$, so $d\le501$. Each $d$ from $1$ to $501$ gives one value of $a$. There are $501$, choice (B).`
     },
     "b-21u": {
@@ -879,7 +891,7 @@ The first factor is positive and one of $1,37,53,1961$. $2x^2$ would be $-2,34,5
     },
     "b-24u": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-15", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What does Vieta say about the two solutions? Eliminate $a$.`],
+      hints: [String.raw`What do the sum and the product of the two solutions say, and which combination of them has no $a$?`],
       solution: String.raw`Let the solutions be $p$ and $q$. Then $p+q=2024-a$ and $pq=a$. So $pq+p+q=2024$ and $(p+1)(q+1)=2025=3^4\cdot5^2$. There are $15$ positive divisors, so $8$ unordered pairs of positive factors (one of them is $45\cdot45$) and $8$ of negative ones. Each unordered pair gives one $a=pq$. Two different pairs cannot give the same $a$, because then they would have the same sum and the same product. So there are $16$ numbers, choice (B).`
     },
     "b-05a": {
@@ -985,12 +997,12 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     },
     "c-14c": {
       kind: "practice", slug: "2014-columbus-state-tournament-40", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write $y=x+p$ and $z=y+q$.`],
+      hints: [String.raw`With $y=x+p$ and $z=y+q$, what does the equation become?`],
       solution: String.raw`With $y=x+p$ and $z=x+p+q$ the difference $x^2+y^2+z^2-xy-yz-zx$ becomes $p^2+pq+q^2$. For positive $p,q$ this is $3$ only for $p=q=1$. So $x,y,z$ are consecutive integers up to $2014$, and $x$ goes from $1$ to $2012$. There are $2012$ triples, choice (B).`
     },
     "c-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-38", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Compare $x^3-x^2$ with $y^2-y^3$. When are these numbers positive?`],
+      hints: [String.raw`How are $x^3-x^2$ and $y^2-y^3$ related, and when is each of them positive?`],
       solution: String.raw`$x^2(x-1)=y^2(1-y)$. If both numbers are $0$ or $1$, both sides are $0$, and these are $4$ solutions. Otherwise one of the sides is not $0$. By symmetry let $x\ge2$. Then the left side is positive, so $y<0$. We write $y=-t$ with $t\ge1$: $x^3-x^2=t^3+t^2$, so $x^3-t^3=x^2+t^2$. Then $x>t$, and
 $$x^3-t^3=(x-t)(x^2+xt+t^2)>x^2+t^2.$$
 This is a contradiction. (If $x<0$, then $x^2(x-1)<0$ and so $y>1$, the same case with the names exchanged.) There are $4$ pairs, choice (D).`
@@ -1001,12 +1013,12 @@ This is a contradiction. (If $x<0$, then $x^2(x-1)<0$ and so $y>1$, the same cas
     },
     "c-21h": {
       kind: "practice", slug: "2021-hmmt-november-general-2", answer: "117", prompt: "Enter a number.",
-      hints: [String.raw`Collect the powers of $a$ and $b$ on one side.`],
+      hints: [String.raw`Which equation remains when all powers of $a$ and $b$ stand on one side?`],
       solution: String.raw`$\frac{a^ab^b}{a^bb^a}=\frac{27}8$, so $\left(\frac ab\right)^{a-b}=\left(\frac32\right)^3$. The equation does not change if we exchange $a$ and $b$ in this form, so let $a>b$ and $d=a-b$. If $\frac ab=\frac uv$ is reduced, then $u^d=3^3$ and $v^d=2^3$. So $d=1$ or $d=3$. For $d=1$ we would have $\frac ab=\frac{27}8$, but then $a-b$ is a multiple of $19$. For $d=3$ we get $\frac ab=\frac32$ and $a=9$, $b=6$. So $a^2+b^2=117$.`
     },
     "c-22m": {
       kind: "practice", slug: "2022-mbmt-upper-number-theory-8", answer: "7", prompt: "Enter a number.",
-      hints: [String.raw`Count both prices in cents and complete the product.`],
+      hints: [String.raw`In cents, which equation do the two prices satisfy, and which product does it hide?`],
       solution: String.raw`Let the prices be $x$ and $y$ cents. Then $\frac{x+y}{100}=\frac{xy}{10000}$, so $(x-100)(y-100)=10000$. Both prices are at most $999$, so both factors are at most $899$. (Negative factors are at least $-100$, so only $x=y=0$ would remain.) The largest divisor of $10000=2^4\cdot5^4$ below $900$ is $625$, and $\frac{10000}{625}=16$. So the prices are $7.25$ and $1.16$ dollars. The largest digit is $7$.`
     },
     "c-10m": {
@@ -1028,7 +1040,7 @@ So $x-y+z=5-49+97=53$, and the last digit is $3$, choice (C).`
     },
     "c-24h": {
       kind: "practice", slug: "2024-hmmt-november-general-3", answer: "13", prompt: "Enter a number.",
-      hints: [String.raw`Write the equation as a power of $b$ equal to a power of $a$. How are $a$ and $b$ related?`],
+      hints: [String.raw`Which power of $b$ equals which power of $a$, and how are $a$ and $b$ related then?`],
       solution: String.raw`We divide by $a^b$: $b^c=a^{c-b}$. If $b=1$, then $a^{c-1}=1$, so $a=1$ or $c=1$, but the three numbers are different. So $b\ge2$ and $a>1$. The exponent $c-b$ is smaller than $c$, so $a>b$. Both numbers have the same prime factors with proportional exponents, so they are powers of the same integer. The smallest possibilities are $(a,b)=(4,2),(8,2),(8,4),(9,3)$. All others have $a\ge16$.
 
 - $(4,2)$: $c=2(c-2)$, so $c=4=a$. Not allowed.
@@ -1117,7 +1129,7 @@ It is even shorter with the {{ref:thm-triples}}: if $p\ne q$, the triple is prim
     "pf-twelve": {
       kind: "practice", proof: true,
       problem: String.raw`Show that in every Pythagorean triple the product of the two legs is a multiple of $12$.`,
-      hints: [String.raw`It is enough to look at primitive triples. Treat the factors $3$ and $4$ separately.`],
+      hints: [String.raw`Why is it enough to look at primitive triples? Where can the factors $3$ and $4$ come from?`],
       solution: String.raw`If the statement holds for a primitive triple, it holds for its multiples. So let the triple be primitive.
 
 The factor $4$: the even leg is $2mn$, and one of $m,n$ is even. So it is a multiple of $4$.
@@ -1128,7 +1140,7 @@ Since $3$ and $4$ are relatively prime, $12$ divides the product of the legs.`
     },
     "d-23f": {
       kind: "practice", slug: "2023-fermat-contest-24", answer: "60", prompt: "Enter a number.",
-      hints: [String.raw`Both right triangles have the hypotenuse $BD$. Write down three equations for the three unknown sides.`],
+      hints: [String.raw`Both right triangles have the hypotenuse $BD$. Which three facts give equations for the three unknown sides?`],
       solution: String.raw`Let $BC=7$, $CD=x$, $DA=y$ and $AB=z$ as in {{ref:fig:quad}}. We may name the vertices so that the side of length $7$ is $BC$. Both triangles over $BD$ have right angles. So
 $$\begin{aligned}7^2+x^2&=y^2+z^2,\\x+y+z&=217,\\7x+yz&=4410.\end{aligned}$$
 Now $y^2+z^2=(y+z)^2-2yz=(217-x)^2-2(4410-7x)$. This is equal to $49+x^2$. The squares of $x$ cancel: $47089-434x-8820+14x=49$. So $420x=38220$ and $x=91$. Then $y+z=126$ and $yz=3773=49\cdot77$. So the sides are $49$ and $77$. The sum of the squares is $S=2(49+8281)=16660$. The last two digits are $60$.
@@ -1218,7 +1230,7 @@ It gets smaller only for $t\ge3$. Then $y=-1-3t\le-10$, so Bill needs at least $
     },
     "e-09c": {
       kind: "practice", slug: "2009-columbus-state-tournament-37", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Two equations, four unknowns. Eliminate the number of the cheapest objects.`],
+      hints: [String.raw`There are two equations and four unknowns. Which unknown is easiest to remove?`],
       solution: String.raw`Divided by $5$, the cost is $2a+5b+10c+14d=140$, and $a+b+c+d=40$. We subtract twice the second: $3b+8c+12d=60$. So $8c$ is a multiple of $3$, and $c$ is, too. From $8c\le60$ we get $c\le7$, so $c\le6$. For $c=6$ we need $3b+12d=12$, for example $b=4$, $d=0$ and $a=30$. The maximum is $6$, choice (D).`
     },
     "e-o2": {
@@ -1250,7 +1262,7 @@ It gets smaller only for $t\ge3$. Then $y=-1-3t\le-10$, so Bill needs at least $
     "pf-each": {
       kind: "practice", proof: true,
       problem: String.raw`Show that for every positive integer $N$ the number of pairs of nonnegative integers with $3x+5y=N$ is either $\left\lfloor\frac N{15}\right\rfloor$ or $\left\lfloor\frac N{15}\right\rfloor+1$.`,
-      hints: [String.raw`Take the solution with the smallest $x\ge0$. How large is it at most?`],
+      hints: [String.raw`How large is the smallest $x\ge0$ in a solution at most?`],
       solution: String.raw`$x$ runs through one class modulo $5$. Let $r$ be its smallest nonnegative member, so $0\le r\le4$. All solutions with $x\ge0$ are $x=r+5t$ with $t\ge0$, and $y\ge0$ means $3r+15t\le N$, so $t\le\frac{N-3r}{15}$.
 
 Let $N=15q+s$ with $0\le s\le14$. For $t\le q-1$ the condition holds, because $3r+15(q-1)\le12+15q-15<N$. For $t=q+1$ it fails, because $15(q+1)>N$. So the number is $q$ or $q+1$, depending on whether $t=q$ is allowed. And $q=\left\lfloor\frac N{15}\right\rfloor$.`
@@ -1318,24 +1330,24 @@ For $4k+3$ we take the factors $1$ and $4k+3$: $x=\frac{1+4k+3}2=2k+2$ and $y=2k
     },
     "r-13p": {
       kind: "practice", slug: "2013-pumac-division-a-algebra-2", answer: "180", prompt: "Enter a number.",
-      hints: [String.raw`Compare $n^2+n+C$ with $(n+k)^2$ for $k=1,2,3,\dots$`],
+      hints: [String.raw`Which squares $(n+k)^2$ can $n^2+n+C$ be, and what does each of them give for $C$?`],
       solution: String.raw`Let $n^2+n+C=(n+k)^2$ with $k\ge1$. Then $C=(2k-1)n+k^2\le100$. So for each $k$ the number of $n$ is $\left\lfloor\frac{100-k^2}{2k-1}\right\rfloor$. For $k=1,\dots,9$ these are $99,32,18,12,8,5,3,2,1$. For $k=10$ there is no positive $n$. The sum is $180$.`
     },
     "r-06a": {
       kind: "practice", slug: "2020-pumac-division-b-number-theory-2", answer: "53", prompt: "Enter a number.",
-      hints: [String.raw`Write twice the number of stars minus $1$ as a product.`],
+      hints: [String.raw`With $k$ rows of $n$ stars, how many stars are there? Which small change of this number makes it a product?`],
       solution: String.raw`With $k$ rows of $n$ stars there are $k-1$ rows of $n-1$ stars. The number of stars is $S=kn+(k-1)(n-1)=2kn-k-n+1$. So $2S-1=(2k-1)(2n-1)$. Both factors are odd and at least $3$, and exchanging them is a rotation. So $2S-1$ needs at least three factorizations $uv$ with $3\le u\le v$. Together with $1\cdot(2S-1)$ these are four pairs of divisors. So there are at least $7$ divisors. The smallest odd number with $8$ divisors is $105=3\cdot5\cdot7$, since $135=27\cdot5$ is larger, and one with exactly $7$ is at least $3^6$. So $S=53$.`
     },
     "h-17p": {
       kind: "practice", slug: "2017-pumac-division-a-number-theory-3", answer: "55", prompt: "Enter a number.",
-      hints: [String.raw`Add a constant to the bigness so that it becomes a product of three factors.`, String.raw`Which numbers are products of three factors that are all at least $3$?`],
+      hints: [String.raw`Which constant turns the bigness into a product of three factors?`, String.raw`Which numbers are products of three factors that are all at least $3$?`],
       solution: String.raw`Let the sides be $a,b,c$. The bigness is
 $$\begin{aligned}&abc+2(ab+bc+ca)+4(a+b+c)\\&=(a+2)(b+2)(c+2)-8.\end{aligned}$$
 So we need two consecutive integers that are both products of three factors, each at least $3$. The products of this kind up to $64$ are $27,36,45,48,54,60,63,64$: three times three times $3,\dots,7$ gives $27,36,45,54,63$, then $3\cdot4\cdot4=48$, $3\cdot4\cdot5=60$ and $4\cdot4\cdot4=64$. The first two neighbors are $63$ and $64$. So $N=63-8=55$.`
     },
     "h-22c": {
       kind: "practice", slug: "2022-columbus-state-tournament-23", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply by a suitable number so that the left side becomes a product.`, String.raw`Which remainder must the factors leave on division by $5$?`],
+      hints: [String.raw`Which product of two factors is hidden in the equation?`, String.raw`Which remainder must the factors leave on division by $5$?`],
       solution: String.raw`$2022(a+b)=5ab$. We multiply by $5$ and complete the product:
 $$(5a-2022)(5b-2022)=2022^2.$$
 Negative factors are greater than $-2022$, so their product would be too small. So we look for a divisor $d$ of $2022^2=2^2\cdot3^2\cdot337^2$ with $d\equiv-2022\equiv3\pmod5$. The other factor $e$ then satisfies $3e\equiv4$, so $e\equiv3$, too.
@@ -1350,7 +1362,7 @@ These are $6$ divisors. $d=2022$ is not one of them, so with $a<b$ there are $3$
     },
     "h-13f": {
       kind: "practice", slug: "2013-fermat-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`When are two sums of two powers of $2$ equal? Compare the exponents.`, String.raw`You get two cases. In one of them $k$ has a simple form.`],
+      hints: [String.raw`When are two sums of two powers of $2$ equal?`, String.raw`Which two cases arise, and in which of them does $k$ have a simple form?`],
       solution: String.raw`A sum of two different powers of $2$ determines both exponents (this is the binary form), and a sum of two equal powers of $2$ is a power of $2$ itself. So on both sides the same two exponents occur, perhaps in the other order.
 
 If $4m^2=k+4$, then $k$ would be even. So the other order holds: $4m^2=3m^2+n^2+k$ and $m^2-n^2+4=k+4$. Both say
@@ -1361,7 +1373,7 @@ Four divisors: a product of two different odd primes, or a cube of a prime. With
     },
     "h-10c": {
       kind: "practice", slug: "2010-chmmc-winter-individual-7", answer: "30", prompt: "Enter a number.",
-      hints: [String.raw`The distance between two centers is the sum of the radii. Which side is the hypotenuse?`, String.raw`Solve for a product with $b-a$ and $c-a$.`],
+      hints: [String.raw`The distance between two centers is the sum of the radii. Which side is the hypotenuse?`, String.raw`What does the right angle say about $(b-a)(c-a)$?`],
       solution: String.raw`The triangle of the centers has the sides $a+b\le a+c\le b+c$, as in {{ref:fig:three}}. So $b+c$ is the hypotenuse:
 $$(a+b)^2+(a+c)^2=(b+c)^2.$$
 This gives $a^2+ab+ac=bc$, and so $(b-a)(c-a)=2a^2$. For each $a$ we count the factor pairs $u\le v$ of $2a^2$. The number $2a^2$ is never a square. So there are half as many pairs as divisors. For $a=1,\dots,9$ the numbers $2,8,18,32,50,72,98,128,162$ have $2,4,6,6,6,12,6,8,10$ divisors. The sum is $60$, so there are $30$ triples.
@@ -1370,7 +1382,7 @@ This gives $a^2+ab+ac=bc$, and so $(b-a)(c-a)=2a^2$. For each $a$ we count the f
     },
     "h-21c": {
       kind: "practice", slug: "2021-chmmc-individual-4", answer: "3", prompt: "Enter a number.",
-      hints: [String.raw`Compare the numerator with the denominator. How large can the fraction be, and how small?`, String.raw`Twice the difference of denominator and numerator is a sum of three squares.`],
+      hints: [String.raw`How large can the fraction be, and how small?`, String.raw`What is twice the denominator minus twice the numerator?`],
       solution: String.raw`Let $D=a^2+b^2+1$ and $Z=ab+a+b$. Then
 $$2(D-Z)=(a-b)^2+(a-1)^2+(b-1)^2\ge0,$$
 so the fraction is at most $1$, and it is $1$ only for $a=b=1$. In the same way
@@ -1379,26 +1391,26 @@ because $a=b=-1$ does not make the first square $0$. So the fraction is greater 
     },
     "h-20d": {
       kind: "practice", slug: "2020-duke-math-meet-individual-5", answer: "2500", prompt: "Enter a number.",
-      hints: [String.raw`Let the value be $n$. Solve for $r^2$. When is this the square of a rational number?`, String.raw`Multiply by $4$ and complete the square.`],
+      hints: [String.raw`If the value is $n$, what is $r^2$, and when is it the square of a rational number?`, String.raw`When is $n(4n+404)$ a square? Which square is close to it?`],
       solution: String.raw`From $\frac{404}{r^2-4}=n$ we get $r^2=4+\frac{404}n=\frac{4n(n+101)}{n^2}$. This is the square of a rational number exactly when $n(n+101)$ is a perfect square $s^2$. Times $4$: $(2n+101)^2-101^2=4s^2$, so
 $$(2n+101-2s)(2n+101+2s)=101^2.$$
 $101$ is prime. The factors $101\cdot101$ give $s=0$ and $n=0$. So they are $1$ and $10201$, and $2(2n+101)=10202$. This gives $n=2500$.`
     },
     "h-13a": {
       kind: "practice", slug: "2013-aime-ii-7", answer: "945", prompt: "Enter a number.",
-      hints: [String.raw`Let $n$ clerks begin and $k$ leave each time. Write down the number of files as an equation.`, String.raw`Do not forget that the number of clerks cannot be negative.`],
+      hints: [String.raw`If $n$ clerks begin and $k$ leave each time, which equation do the files give?`, String.raw`Which solutions of the equation make sense as numbers of clerks?`],
       solution: String.raw`In the first three hours the clerks sort $30n+30(n-k)+30(n-2k)$ files, and in the last ten minutes $5(n-3k)$. So $95n-105k=1775$, or $19n-21k=355$. Modulo $19$ this is $-2k\equiv13\equiv-6$, so $k\equiv3$. $k=3$ gives $n=22$. The next solution is $k=22$, $n=43$, but then $n-3k$ would be negative. So in the first $90$ minutes they sort $30\cdot22+15\cdot19=945$ files.`
     },
     "h-04a": {
       kind: "practice", slug: "2004-aime-ii-6", answer: "408", prompt: "Enter a number.",
-      hints: [String.raw`The numbers that are taken must be divisible by which integers? Choose the unknowns so that no fractions appear.`, String.raw`You get two equations for three unknowns, so only the ratio is determined.`],
+      hints: [String.raw`The numbers that are taken must be divisible by which integers? Which unknowns avoid fractions?`, String.raw`How many equations and unknowns are there, and what can they determine?`],
       solution: String.raw`The first monkey gives $\frac18$ of its bananas to each of the others, so it takes $8a$. The second gives $\frac38$ to each and takes $8b$. The third gives $\frac{11}{24}$ to each and takes $24c$. At the end the monkeys have
 $$\begin{aligned}&6a+3b+11c,\\&a+2b+11c,\\&a+3b+2c.\end{aligned}$$
 The first is three times the third: $3a-6b+5c=0$. The second is twice the third: $a+4b-7c=0$. We put $a=7c-4b$ into the first equation: $26c=18b$, so $13c=9b$. So $b=13s$, $c=9s$ and $a=63s-52s=11s$. The smallest case is $s=1$. The total is $88+104+216=408$.`
     },
     "h-97a": {
       kind: "practice", slug: "1997-ahsme-28", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Treat $c\ge0$ and $c<0$ separately and eliminate $c$.`, String.raw`You can assume that $a+b\ge0$. How do the solutions with $a+b<0$ arise from these?`],
+      hints: [String.raw`What changes between $c\ge0$ and $c<0$, and what is left when $c$ is gone?`, String.raw`You can assume that $a+b\ge0$. How do the solutions with $a+b<0$ arise from these?`],
       solution: String.raw`If we change the signs of $a$ and $b$, both equations stay the same. So let $s=a+b\ge0$ first.
 
 If $c\ge0$, then $s+c=19$ and $ab+c=97$. The difference is $ab-s=78$, so $(a-1)(b-1)=79$. Since $79$ is prime, the factors are $1,79$ or $-1,-79$. The first gives $s=82>19$, the second a negative $s$. So there is no solution.
@@ -1409,7 +1421,7 @@ These are three sets, each with two orders, so $6$ triples. With $a+b<0$ there a
     },
     "h-97b": {
       kind: "practice", slug: "1997-aime-6", answer: "42", prompt: "Enter a number.",
-      hints: [String.raw`What is the sum of the angles around $A_1$?`, String.raw`Write the condition with the exterior angles. Then you get an equation with reciprocals.`],
+      hints: [String.raw`What is the sum of the angles around $A_1$?`, String.raw`What does the condition say about the exterior angles of the two polygons?`],
       solution: String.raw`Let the second polygon have $m$ sides. Around $A_1$ there are three angles: one of the $n$-gon, one of the triangle and one of the $m$-gon ({{ref:fig:ngon}}). So
 $$\left(180-\frac{360}n\right)+60+\left(180-\frac{360}m\right)=360.$$
 This gives $\frac1n+\frac1m=\frac16$, and $(n-6)(m-6)=36$. The value of $n$ is largest when $m-6=1$. Then $n=42$, and the second polygon is a heptagon.

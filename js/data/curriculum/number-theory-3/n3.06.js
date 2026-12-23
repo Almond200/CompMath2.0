@@ -42,7 +42,7 @@ __Proof.__ 1. If $(x,y)$ is a solution, then $a(x-x_0)=-b(y-y_0)$, so $a'(x-x_0)
 
 2. $x\ge1$ means $b't\ge1-x_0$, and $y\ge1$ means $a't\le y_0-1$.
 
-3. This is the solvability of a linear congruence (N2.1). If $d=\gcd(b',m)$ divides $r-x_0$, dividing by $d$ leaves a congruence modulo $\frac md$ with a unit coefficient.
+3. This is the solvability of a linear congruence (N2.1). If $d=\gcd(b',m)$ divides $r-x_0$, dividing by $d$ leaves a congruence modulo $\frac md$ with a unit coefficient. $\square$
 
 Part 2 says that $y$ falls as $x$ rises: the step in $y$ is $-a'$. An exact count needs both endpoints, rounded the right way.
 
@@ -98,7 +98,7 @@ __Proof.__ 1. The identity above gives $de=n^2$. Positivity: $\frac1x<\frac mn$,
 
 2. The point is the claim about $e=\frac{n^2}d$. Since $\gcd(m,n)=1$, $n$ is a unit modulo $m$, and so is $d$ when $d\equiv-n$. Then $e\equiv n^2d^{-1}\equiv n^2(-n)^{-1}=-n$. (For $m=1$ every congruence holds.)
 
-3. $n\equiv-n\pmod m$ means $m\mid2n$, and as $\gcd(m,n)=1$, $m\mid2$.
+3. $n\equiv-n\pmod m$ means $m\mid2n$, and as $\gcd(m,n)=1$, $m\mid2$. $\square$
 
 The test is decided prime by prime, as the divisor counts of N3.4 were. A divisor $d$ of $n^2$ is a product of prime powers, and its residue modulo $m$ is the product of their residues. When each prime of $n$ has a small order modulo $m$, the test becomes a condition on the exponents, and the count needs no list.
 
@@ -151,7 +151,7 @@ The second factor gives $X(1+t+t^2)=1-t^2$, which is the formula, and then $Y=t(
 
 __Part 2.__ A prime $p$ dividing $m^2-n^2$ and $n(2m+n)$ does not divide $n$, or it would divide $m$. So $p\mid2m+n$. If $p\mid m+n$, then $p$ divides $(2m+n)-(m+n)=m$, which is impossible; so $p\mid m-n$, and then $p$ divides $(2m+n)-2(m-n)=3n$, so $p=3$. Conversely $m\equiv n\pmod3$ makes $3$ divide all three numbers: $m-n$, $2m+n=2(m-n)+3n$ and $m^2+mn+n^2=(m-n)^2+3mn$. And $9$ cannot divide both of the first two. Since $3\nmid n$ (it would divide $m$ too), $m+n\equiv2n\not\equiv0$, and the power of $3$ in $m^2-n^2$ is the power in $m-n$. If $9\nmid m-n$, that power is $3^1$. If $9\mid m-n$, then $2m+n=2(m-n)+3n$ is divisible by $3$ exactly once, and so is $n(2m+n)$.
 
-__Part 3.__ A positive solution gives a point with $X,Y>0$. $Y>0$ needs $t>0$ or $t<-2$, and $X>0$ needs $-1<t<1$; together, $0<t<1$. Write $t=\frac nm$ in lowest terms, so $m>n>0$. Clearing denominators shows that $(x,y,z)$ is proportional to $\left(m^2-n^2,\,2mn+n^2,\,m^2+mn+n^2\right)$, so a primitive solution is this triple divided by the factor of part 2.
+__Part 3.__ A positive solution gives a point with $X,Y>0$. $Y>0$ needs $t>0$ or $t<-2$, and $X>0$ needs $-1<t<1$; together, $0<t<1$. Write $t=\frac nm$ in lowest terms, so $m>n>0$. Clearing denominators shows that $(x,y,z)$ is proportional to $\left(m^2-n^2,\,2mn+n^2,\,m^2+mn+n^2\right)$, so a primitive solution is this triple divided by the factor of part 2. $\square$
 
 When $m\equiv n\pmod3$ the reduced triangle is already on the list, with $x$ and $y$ exchanged. Put $m'=\frac{m+2n}3$ and $n'=\frac{m-n}3$. Then $m'>n'>0$, $m=m'+2n'$ and $n=m'-n'$, so $\gcd(m',n')=1$, and $m'-n'=n$ is not divisible by $3$. A short computation gives
 $$\begin{aligned}m'^2-n'^2&=\tfrac13\left(2mn+n^2\right),\\2m'n'+n'^2&=\tfrac13\left(m^2-n^2\right).\end{aligned}$$
@@ -187,7 +187,7 @@ __Proof.__ 1. As a quadratic in $y$, the equation is $y^2-kx\cdot y+\left(x^2+c\
 
 2. Here $c=1$, so $y'=\frac{x^2+1}y>0$, and $y'$ is an integer. As $y\ge x+1$, $y'\le\frac{x^2+1}{x+1}=x-1+\frac2{x+1}$, which is less than $x$ for $x\ge2$ and equal to $1$ for $x=1$.
 
-3. Start from any positive solution with $x\le y$ and apply part 2 while $x<y$. The larger entry strictly decreases, so the process stops, at a solution with $x=y$. Then $2x^2+1=kx^2$, so $x^2\mid1$: $x=1$ and $k=3$. Each step of the descent is undone by $(x,y)\to(y,3y-x)$, so running the steps backwards from $(1,1)$ reaches the solution we started from.
+3. Start from any positive solution with $x\le y$ and apply part 2 while $x<y$. The larger entry strictly decreases, so the process stops, at a solution with $x=y$. Then $2x^2+1=kx^2$, so $x^2\mid1$: $x=1$ and $k=3$. Each step of the descent is undone by $(x,y)\to(y,3y-x)$, so running the steps backwards from $(1,1)$ reaches the solution we started from. $\square$
 
 Three facts made the descent work, and each must be checked again in a new equation. The other root is an integer (part 1). It is positive. And it is strictly smaller, except at explicit __seeds__ where the move does not decrease; the seeds are solved directly. Here the only seed is $x=y$. {{ref:fig:jump}} draws the descent from $(5,13)$: each move keeps one entry and drops the other to the second point on the curve, until it reaches $(1,1)$.
 
@@ -231,7 +231,7 @@ __Proof.__ 1. Adding $a$ keeps a sum in $S$, so every $n\ge m_r$ in the class of
 
 2. Every $s\in S$ satisfies $s\ge M_{s\bmod a}$, by induction on the number of terms in a sum for $s$. For $s=0$ this is $M_0=0$. If $s=s'+g_i$ and $s'\ge M_{r'}$ with $r'=s'\bmod a$, then $s\ge M_{r'}+g_i\ge M_{(r'+g_i)\bmod a}$. So $m_r\ge M_r$, and $M_r\in S$ gives $m_r\le M_r$.
 
-3. Divide every sum by $d$.
+3. Divide every sum by $d$. $\square$
 
 The certificate is a finite check: one inequality for each class and each generator, and $g_1=a$ never changes the class. It supplies the lower bound that a search cannot.
 
@@ -310,21 +310,17 @@ Given an unfamiliar equation, list the available filters before using any of the
 
 ### Where this goes next
 
-N3.7 replaces the integer descent step by multiplication by a unit: the solutions of $x^2-dy^2=1$ form one family generated by the fundamental unit, and the question becomes whether one starting point still suffices for $x^2-dy^2=c$.
+Chapter N3.7 replaces the integer descent step by multiplication by a unit: the solutions of $x^2-dy^2=1$ form one family generated by the fundamental unit, and the question becomes whether one starting point still suffices for $x^2-dy^2=c$.
 
 ### Reference cards
 
 - [[bezouts-identity]] Bézout's identity and linear equations.
-- [[factor-pair-counting]] Counting factor pairs.
-- [[sfft]] Simon's favorite factoring trick.
-- [[pythagorean-triples]] Pythagorean triples.
-- [[law-cosines-60-120]] The law of cosines at $60^\circ$ and $120^\circ$.
-- [[vieta-jumping]] Vieta jumping.
-- [[infinite-descent]] Infinite descent.
-- [[bounding-diophantine]] Bounding a Diophantine equation.
-- [[chicken-mcnugget]] The two-coin theorem.
-- [[multiplicative-order]] The multiplicative order.
-- [[lte]] Lifting the exponent.`
+- [[factor-pair-counting]] Listing the factor pairs of a constant.
+- [[pythagorean-triples]] Right triangles with integer sides, by a parametrization.
+- [[vieta-jumping]] Replacing one root of a quadratic by the other.
+- [[infinite-descent]] A smaller solution from every solution, so there is none.
+- [[bounding-diophantine]] Bounding the variables, then checking the cases left.
+- [[chicken-mcnugget]] The largest amount two coprime coins cannot pay.`
   },
   items: {
     "e-open": {

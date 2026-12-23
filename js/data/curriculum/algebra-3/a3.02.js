@@ -38,7 +38,7 @@ Let $e_1$, $e_2$, $e_3$ be given numbers and let $f(t)=t^3-e_1t^2+e_2t-e_3$.
 The same holds for two numbers with sum $s$ and product $p$: they are the roots of $t^2-st+p$, and they are real exactly when $s^2\ge4p$.
 :::
 
-__Proof.__ If $(x,y,z)$ has these values, then $(t-x)(t-y)(t-z)=f(t)$, so $x$, $y$, $z$ are the roots of $f$ in some order. Conversely, any ordering of the roots expands back to $f$, so it has these values. Two orderings give the same triple exactly when they differ by swapping equal roots, which gives the counts $6$, $3$ and $1$. For part 2, a real cubic has a real root, and dividing by it leaves a real quadratic, whose roots are real or a conjugate pair.
+__Proof.__ If $(x,y,z)$ has these values, then $(t-x)(t-y)(t-z)=f(t)$, so $x$, $y$, $z$ are the roots of $f$ in some order. Conversely, any ordering of the roots expands back to $f$, so it has these values. Two orderings give the same triple exactly when they differ by swapping equal roots, which gives the counts $6$, $3$ and $1$. For part 2, a real cubic has a real root, and dividing by it leaves a real quadratic, whose roots are real or a conjugate pair. $\square$
 
 Part 2 matters because a system can have perfectly good symmetric values and still no real solution. A sign test on the coefficients cannot replace finding the roots.
 
@@ -90,7 +90,7 @@ which is the formula.
 
 __Part 3.__ Swapping two letters exchanges $A$ and $B$, so $A-B$ changes sign. Hence $A-B$ is $0$ whenever two letters are equal. As a polynomial in $x$ it then vanishes at $x=y$ and at $x=z$, so it is divisible by $(x-y)(x-z)$, and the quotient, which vanishes at $y=z$, is divisible by $y-z$. Both have degree $3$, so the quotient is a constant, and the triple $(1,2,4)$ finds it: $34-40=-6$ while $(1-2)(2-4)(4-1)=6$.
 
-The last statement follows from part 3. The two values exchange when two letters are swapped, so which root is $A$ depends on the order of the triple, and a numerical triple fixes it.
+The last statement follows from part 3. The two values exchange when two letters are swapped, so which root is $A$ depends on the order of the triple, and a numerical triple fixes it. $\square$
 
 {{item:e-cyc}}
 
@@ -125,7 +125,7 @@ In Chapter A3.1 the numbers $2^x$ and $2^{-x}$ were one variable on a curve. In 
 Real numbers $p,q>0$ with $p+q=s$ and $pq=m$ exist exactly when $s>0$, $m>0$ and $s^2\ge4m$; then $\{p,q\}$ is determined, and $p=q$ exactly when $s^2=4m$. If $b>0$ and $b\ne1$, each such pair gives exactly one pair $(x,y)$ with $b^x=p$ and $b^y=q$.
 :::
 
-__Proof.__ By {{ref:triples}}, $p$ and $q$ are the roots of $t^2-st+m$, which are real exactly when $s^2\ge4m$. Two real numbers are both positive exactly when their product and sum are positive. The last statement holds because $x\mapsto b^x$ is a one-to-one correspondence between the reals and the positive reals when $b>0$ and $b\ne1$ (A2.2.6). For $b=1$ the map collapses: $1^x=1$ for every $x$.
+__Proof.__ By {{ref:triples}}, $p$ and $q$ are the roots of $t^2-st+m$, which are real exactly when $s^2\ge4m$. Two real numbers are both positive exactly when their product and sum are positive. The last statement holds because $x\mapsto b^x$ is a one-to-one correspondence between the reals and the positive reals when $b>0$ and $b\ne1$ (A2.2.6). For $b=1$ the map collapses: $1^x=1$ for every $x$. $\square$
 
 {{item:e-exp}}
 
@@ -172,7 +172,7 @@ $$\begin{aligned}R&=V^2-P\,UV+Q\,U^2\\&=(Uy_1+V)(Uy_2+V).\end{aligned}$$
 3. If $U=V=0$, every root of the quadratic is common: one or two values of $y$. If $U=0$ and $V\ne0$, there is no common root.
 :::
 
-__Proof.__ Vieta's formulas give $y_1+y_2=-P$ and $y_1y_2=Q$, so the product $(Uy_1+V)(Uy_2+V)=U^2Q-UVP+V^2$. A product is $0$ exactly when a factor is, which is part 1. If $U\ne0$, the only number with $Uy+V=0$ is $-\frac VU$, which is real when $U$ and $V$ are. Part 3 is read off the reduced equation $Uy+V=0$.
+__Proof.__ Vieta's formulas give $y_1+y_2=-P$ and $y_1y_2=Q$, so the product $(Uy_1+V)(Uy_2+V)=U^2Q-UVP+V^2$. A product is $0$ exactly when a factor is, which is part 1. If $U\ne0$, the only number with $Uy+V=0$ is $-\frac VU$, which is real when $U$ and $V$ are. Part 3 is read off the reduced equation $Uy+V=0$. $\square$
 
 The polynomial $R$ in $x$ is the __eliminant__. It catches every $x$ at which the curves meet, but it does not say how many points lie above each root: that is part 2 or part 3, and the cases must be checked one by one. The next Example shows what goes wrong otherwise.
 

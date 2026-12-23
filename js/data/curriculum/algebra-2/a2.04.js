@@ -35,7 +35,7 @@ Let $b>0$, $b\ne1$, and let $M>0$, $N>0$.
 3. In particular, for $b>1$, $\log_bM>0$ exactly when $M>1$; for $0<b<1$, $\log_bM>0$ exactly when $M<1$.
 :::
 
-Let $m=\log_bM$ and $n=\log_bN$, so that $M=b^m$ and $N=b^n$. If $b>1$, then $b^m<b^n$ exactly when $m<n$ (Chapter A2.2, monotonicity of exponential functions); that is, $M<N$ exactly when $\log_bM<\log_bN$. If $0<b<1$, the exponential function is decreasing and the direction reverses. Part 2 is part 1 with $N=b^c$, whose logarithm is $c$, and part 3 is part 2 with $c=0$.
+__Proof.__ Let $m=\log_bM$ and $n=\log_bN$, so that $M=b^m$ and $N=b^n$. If $b>1$, then $b^m<b^n$ exactly when $m<n$ (Chapter A2.2, monotonicity of exponential functions); that is, $M<N$ exactly when $\log_bM<\log_bN$. If $0<b<1$, the exponential function is decreasing and the direction reverses. Part 2 is part 1 with $N=b^c$, whose logarithm is $c$, and part 3 is part 2 with $c=0$. $\square$
 
 So a base greater than $1$ keeps every inequality between arguments and a base between $0$ and $1$ reverses it. Part 2 is the form used most: it turns a condition on a logarithm into a condition on its argument.
 
@@ -83,7 +83,7 @@ Let $b>0$, $b\ne1$.
 3. Every graph $y=\log_bx$ passes through $(1,0)$ and $(b,1)$, lies entirely to the right of the $y$-axis, and meets every horizontal line exactly once.
 :::
 
-Part 1 is the definition: $v=b^u$ exactly when $u=\log_bv$, and exchanging the coordinates of every point is the reflection in $y=x$. Part 2 is change of base: $\log_{1/b}x=\dfrac{\log_bx}{\log_b(1/b)}=\dfrac{\log_bx}{-1}$. In part 3, $\log_b1=0$ and $\log_bb=1$; the domain is $(0,\infty)$; and each height $y$ is reached at the single point $x=b^y$.
+__Proof.__ Part 1 is the definition: $v=b^u$ exactly when $u=\log_bv$, and exchanging the coordinates of every point is the reflection in $y=x$. Part 2 is change of base: $\log_{1/b}x=\dfrac{\log_bx}{\log_b(1/b)}=\dfrac{\log_bx}{-1}$. In part 3, $\log_b1=0$ and $\log_bb=1$; the domain is $(0,\infty)$; and each height $y$ is reached at the single point $x=b^y$. $\square$
 
 {{fig:graphs}}
 
@@ -196,7 +196,7 @@ $$b^{d-1}\le n<b^d,\quad\text{that is,}\quad d-1\le\log_bn<d.$$
 So $n$ has $\lfloor\log_bn\rfloor+1$ digits in base $b$.
 :::
 
-The $d$-digit numerals in base $b$ are those with a nonzero first digit. The smallest is $1$ followed by $d-1$ zeros, which is $b^{d-1}$, and the largest has every digit equal to $b-1$, which is $b^d-1$. Every integer between them is written with exactly $d$ digits, because each positive integer has one base-$b$ representation, and a numeral with fewer digits is below $b^{d-1}$ while one with more is at least $b^d$. So $n$ has $d$ digits exactly when $b^{d-1}\le n\le b^d-1$, that is, $b^{d-1}\le n<b^d$. Taking $\log_b$, which is increasing ({{ref:thm-mono}}), gives $d-1\le\log_bn<d$, and the integer $d-1$ with this property is $\lfloor\log_bn\rfloor$.
+__Proof.__ The $d$-digit numerals in base $b$ are those with a nonzero first digit. The smallest is $1$ followed by $d-1$ zeros, which is $b^{d-1}$, and the largest has every digit equal to $b-1$, which is $b^d-1$. Every integer between them is written with exactly $d$ digits, because each positive integer has one base-$b$ representation, and a numeral with fewer digits is below $b^{d-1}$ while one with more is at least $b^d$. So $n$ has $d$ digits exactly when $b^{d-1}\le n\le b^d-1$, that is, $b^{d-1}\le n<b^d$. Taking $\log_b$, which is increasing ({{ref:thm-mono}}), gives $d-1\le\log_bn<d$, and the integer $d-1$ with this property is $\lfloor\log_bn\rfloor$. $\square$
 
 The formula needs $\log_bn$ to the nearest integer and no closer, except when $\log_bn$ is very near an integer. Then a decimal approximation of the logarithm is not enough, and the comparison with a power of $b$ must be made exactly.
 
@@ -249,7 +249,9 @@ Chapter A2.5 studies symmetry and periodicity for functions in general. Inverse 
 
 ### Reference cards
 
-Short reference versions: [[log-rules]], [[log-substitution]] and [[digit-count]].`
+- [[log-rules]] The laws of logarithms, which hold for positive arguments.
+- [[log-substitution]] Naming a logarithm to turn an equation or inequality into a polynomial one.
+- [[digit-count]] The number of digits of $n$ in base $b$, $\lfloor\log_bn\rfloor+1$.`
   },
   items: {
     "open-compare": {

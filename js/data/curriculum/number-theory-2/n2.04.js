@@ -36,7 +36,7 @@ In particular $\varphi\left(p^e\right)=p^{e-1}(p-1)$.
 
 __Proof.__ Let $A_i$ be the multiples of $p_i$ among $1,\dots,n$. Then $k$ fails to be coprime to $n$ exactly when it lies in some $A_i$. A set of the primes, say $p_{i_1},\dots,p_{i_s}$, has product $q$ dividing $n$, and the numbers in all the corresponding $A_i$ are the multiples of $q$, of which there are $\frac nq$. By inclusion and exclusion,
 $$\begin{aligned}\varphi(n)&=n-\sum_i\frac n{p_i}+\sum_{i<j}\frac n{p_ip_j}-\cdots\\&=n\prod_{i=1}^r\left(1-\frac1{p_i}\right),\end{aligned}$$
-since expanding the product gives exactly these terms with these signs.
+since expanding the product gives exactly these terms with these signs. $\square$
 
 The formula reads as a probability: a random $k$ avoids each prime independently, with chance $1-\frac1p$ for $p$. The exponents of $n$ do not appear except through the factor $n$ in front.
 
@@ -83,7 +83,7 @@ The functions $\varphi$, $\tau$ and $\sigma$ are multiplicative. None of them is
 
 __Proof.__ Let $\gcd(m,n)=1$. Every divisor $d$ of $mn$ can be written in exactly one way as $d=d_1d_2$ with $d_1\mid m$ and $d_2\mid n$, namely $d_1=\gcd(d,m)$ and $d_2=\gcd(d,n)$; conversely every such product divides $mn$. So the divisors of $mn$ correspond to pairs of divisors, which gives $\tau(mn)=\tau(m)\tau(n)$, and
 $$\sigma(mn)=\sum_{d_1\mid m}\sum_{d_2\mid n}d_1d_2=\sigma(m)\sigma(n).$$
-For $\varphi$, use the CRT (N2.1.3): residues $x$ modulo $mn$ correspond to pairs $(x\bmod m,\ x\bmod n)$, and $x$ is coprime to $mn$ exactly when both parts are units. So the units modulo $mn$ correspond to pairs of units, and $\varphi(mn)=\varphi(m)\varphi(n)$.
+For $\varphi$, use the CRT (N2.1.3): residues $x$ modulo $mn$ correspond to pairs $(x\bmod m,\ x\bmod n)$, and $x$ is coprime to $mn$ exactly when both parts are units. So the units modulo $mn$ correspond to pairs of units, and $\varphi(mn)=\varphi(m)\varphi(n)$. $\square$
 
 For coprimality that is not there, $\varphi(4)=2\ne\varphi(2)^2$, $\tau(4)=3\ne\tau(2)^2$ and $\sigma(4)=7\ne\sigma(2)^2$.
 
@@ -134,7 +134,7 @@ The CRT splits Euler's theorem as it split $\varphi$. A unit modulo $mn$ is a un
 Let $n=q_1\cdots q_r$ with the $q_i$ powers of distinct primes, and let $L=\operatorname{lcm}\big(\varphi(q_1),\dots,\varphi(q_r)\big)$. Then $a^L\equiv1\pmod n$ for every $a$ coprime to $n$, and every order modulo $n$ divides $L$.
 :::
 
-__Proof.__ For each $i$, $\varphi(q_i)\mid L$, so $a^L\equiv1\pmod{q_i}$ by Euler's theorem. The $q_i$ are pairwise coprime, so their product $n$ divides $a^L-1$. The order divides $L$ by the order divisibility theorem (N2.2.3).
+__Proof.__ For each $i$, $\varphi(q_i)\mid L$, so $a^L\equiv1\pmod{q_i}$ by Euler's theorem. The $q_i$ are pairwise coprime, so their product $n$ divides $a^L-1$. The order divides $L$ by the order divisibility theorem (N2.2.3). $\square$
 
 $L$ divides $\varphi(n)=\varphi(q_1)\cdots\varphi(q_r)$ and is usually much smaller, because every $\varphi(q_i)$ with $q_i$ odd is even. It is still a period, not always the shortest: for $n=8$ it gives $4$, while every unit modulo $8$ has order $2$ (N2.3.3).
 
@@ -150,7 +150,7 @@ Modulo a prime, a primitive root settles exactly how the units are spread over t
 Let $p$ be prime and $d\mid p-1$. Exactly $\varphi(d)$ residues modulo $p$ have order $d$. In particular there are $\varphi(p-1)$ primitive roots.
 :::
 
-__Proof.__ Let $g$ be a primitive root, which exists by the primitive root theorem (N2.3.3). The units are $g^k$, $1\le k\le p-1$, and $g^k$ has order $\frac{p-1}{\gcd(k,p-1)}$ (N2.3.2). This is $d$ exactly when $\gcd(k,p-1)=\frac{p-1}d$, that is, $k=\frac{p-1}d\,j$ with $1\le j\le d$ and $\gcd(j,d)=1$. There are $\varphi(d)$ such $j$.
+__Proof.__ Let $g$ be a primitive root, which exists by the primitive root theorem (N2.3.3). The units are $g^k$, $1\le k\le p-1$, and $g^k$ has order $\frac{p-1}{\gcd(k,p-1)}$ (N2.3.2). This is $d$ exactly when $\gcd(k,p-1)=\frac{p-1}d$, that is, $k=\frac{p-1}d\,j$ with $1\le j\le d$ and $\gcd(j,d)=1$. There are $\varphi(d)$ such $j$. $\square$
 
 Modulo $13$: one residue of order $1$, one of order $2$, and $2,2,2,4$ of orders $3,4,6,12$. These add to $12$, a first glimpse of {{ref:thm-gauss}} in the next section.
 
@@ -179,7 +179,7 @@ Modulo $13$: one residue of order $1$, one of order $2$, and $2,2,2,4$ of orders
 For every positive integer $n$, $\displaystyle\sum_{d\mid n}\varphi(d)=n$.
 :::
 
-__Proof.__ Sort $k=1,\dots,n$ by $g=\gcd(k,n)$. The $k$ with $\gcd(k,n)=g$ are $k=gj$ with $1\le j\le\frac ng$ and $\gcd\left(j,\frac ng\right)=1$, so there are $\varphi\left(\frac ng\right)$ of them. Every $k$ is counted once, so $n=\sum_{g\mid n}\varphi\left(\frac ng\right)$, and as $g$ runs over the divisors of $n$, so does $\frac ng$.
+__Proof.__ Sort $k=1,\dots,n$ by $g=\gcd(k,n)$. The $k$ with $\gcd(k,n)=g$ are $k=gj$ with $1\le j\le\frac ng$ and $\gcd\left(j,\frac ng\right)=1$, so there are $\varphi\left(\frac ng\right)$ of them. Every $k$ is counted once, so $n=\sum_{g\mid n}\varphi\left(\frac ng\right)$, and as $g$ runs over the divisors of $n$, so does $\frac ng$. $\square$
 
 The sorting by gcd is the useful part. Any sum over $k=1,\dots,n$ that depends only on $\gcd(k,n)$ becomes a sum over divisors weighted by $\varphi$.
 
@@ -193,7 +193,7 @@ The units modulo $n$ come in pairs $k$ and $n-k$, since $\gcd(n-k,n)=\gcd(k,n)$.
 For $n\ge2$, the integers $k$ with $1\le k\le n$ and $\gcd(k,n)=1$ add up to $\dfrac{n\,\varphi(n)}2$. For $n\ge3$, $\varphi(n)$ is even.
 :::
 
-__Proof.__ For $n\ge3$ no unit equals its partner, since $k=n-k$ gives $k=\frac n2$, which shares the factor $\frac n2>1$ with $n$. So the $\varphi(n)$ units form $\frac{\varphi(n)}2$ pairs, each with sum $n$; this also shows $\varphi(n)$ is even. For $n=2$ the only unit is $1=\frac{2\cdot1}2$.
+__Proof.__ For $n\ge3$ no unit equals its partner, since $k=n-k$ gives $k=\frac n2$, which shares the factor $\frac n2>1$ with $n$. So the $\varphi(n)$ units form $\frac{\varphi(n)}2$ pairs, each with sum $n$; this also shows $\varphi(n)$ is even. For $n=2$ the only unit is $1=\frac{2\cdot1}2$. $\square$
 
 ### Inverse questions
 
@@ -257,7 +257,11 @@ Chapter N2.5 follows single prime exponents, $v_p$, through factorials and expre
 
 ### Reference cards
 
-Short reference versions: [[eulers-totient]], [[eulers-theorem]], [[multiplicative-functions]], [[coprime-residue-sum]] and [[totient-divisor-sum]].`
+- [[eulers-totient]] $\varphi(n)$, found from the distinct primes of $n$.
+- [[eulers-theorem]] Euler's exponent, and how splitting the modulus lowers it.
+- [[multiplicative-functions]] $\varphi$, $\tau$ and $\sigma$, which split over coprime factors.
+- [[coprime-residue-sum]] The units modulo $n$ add up to $\frac{n\varphi(n)}2$.
+- [[totient-divisor-sum]] $\sum_{d\mid n}\varphi(d)=n$, by sorting $1,\dots,n$ by their gcd with $n$.`
   },
   items: {
     "open-36": {
@@ -615,7 +619,7 @@ The total is $7+8+8=23$.`
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-february-algebra-and-number-theory-5",
       answer: "49140", prompt: "Enter the sum.",
-      hints: [String.raw`By symmetry the sum is $3\sum a$. Since $2310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
+      hints: [String.raw`How does the symmetry in $a$, $b$ and $c$ simplify the sum? Since $2310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
       solution: String.raw`By symmetry among $a,b,c$, the sum is $3\sum_{abc=2310}a$. Now $2310=2\cdot3\cdot5\cdot7\cdot11$, and a triple is a choice, for each prime, of which of $a,b,c$ it goes into. The value of $a$ is the product of the primes sent to $a$. So
 $$\sum a=\prod_{p}(p+1+1)=4\cdot5\cdot7\cdot9\cdot13=16380,$$
 each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$). The answer is $3\cdot16380=49140$.`

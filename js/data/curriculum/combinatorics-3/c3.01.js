@@ -44,7 +44,7 @@ __Proof.__ 1. Every element has exactly one record, so the fibers partition $S$.
 
 2. If $r(s)=\rho$ then $r(\varphi(s))=\psi(\rho)$, so $\varphi$ maps $S_\rho$ into $S_{\psi(\rho)}$, and it is injective. Its inverse satisfies $r(\varphi^{-1}(t))=\psi^{-1}(r(t))$, so it maps $S_{\psi(\rho)}$ into $S_\rho$. The two fibers have the same size.
 
-3. Part 1 with every term equal to $m$.
+3. Part 1 with every term equal to $m$. $\square$
 
 Part 2 is how a relabeling is used. In a problem the bijection $\varphi$ is usually a renaming: of the columns of a grid, the symbols of a code, the people in a group. The step that needs proof is that $\varphi$ maps $S$ to $S$, that is, the renamed object still satisfies every restriction. In {{ref:fig:margins}} exchanging columns $2$ and $3$ maps fillings to fillings, since both columns need one $1$; exchanging columns $1$ and $2$ does not.
 
@@ -82,7 +82,7 @@ __Proof.__ 1. Suppose two partial fillings have the same profile. Then there is 
 
 2. The columns chosen of each capacity can be any $k_t$ of the $n_t$; a column of capacity $t$ that receives a one has capacity $t-1$ afterwards.
 
-3. Moving the entries by $\sigma$ also moves them into or out of forbidden cells, unless $\sigma$ fixes the pattern of forbidden cells.
+3. Moving the entries by $\sigma$ also moves them into or out of forbidden cells, unless $\sigma$ fixes the pattern of forbidden cells. $\square$
 
 The profile is the record of a partial filling in the sense of Section C3.1.1, and part 1 is the statement that it determines the number of completions. In the opening, the rows $110$ and $101$ both leave two columns of capacity $1$ and one of capacity $0$: the same profile, so the same count. The row $011$ leaves one column of capacity $2$ and two of capacity $0$, a different profile with a different count.
 
@@ -120,7 +120,7 @@ __Proof.__ 1. An element of $B$ has a least $k$ with $C_k$ broken, and it lies i
 
 2. An element is in $B_k$ for each condition $C_k$ it breaks.
 
-3. An element is in $F_k$ exactly when its prefix of length $k$ is one of the $P_k$ prefixes, and each prefix has $N_k$ completions.
+3. An element is in $F_k$ exactly when its prefix of length $k$ is one of the $P_k$ prefixes, and each prefix has $N_k$ completions. $\square$
 
 The partition by the first violation is the complement of Chapter C2.2 without the alternating signs: the price is that $F_k$ involves the earlier conditions, and the reward is that each failure is counted once.
 
@@ -154,7 +154,7 @@ __Proof.__ 1. Two different strings of the same length first differ at one posit
 
 2. The admissible completions of either prefix are the same set of strings.
 
-3. The admissible strings with a given prefix form a block of consecutive ranks, and the blocks for the digits $0,1,\dots,9$ follow one another in this order.
+3. The admissible strings with a given prefix form a block of consecutive ranks, and the blocks for the digits $0,1,\dots,9$ follow one another in this order. $\square$
 
 A leading zero needs care. Counting numbers with fewer than $k$ digits as $k$-digit strings with leading zeros is harmless for a remainder, but wrong for a condition on the digits themselves: a padded zero is not a digit of the number, and a condition such as distinct digits or no zero digits must not see it. The state then also records whether the number has started.
 
@@ -191,7 +191,7 @@ Let $P$ be the set of lattice points in a box $\{a\le x\le b,\ c\le y\le d\}$ (o
 
 __Proof.__ 1. A collinear triple has a middle point and two outer points; it is counted at its outer pair and nowhere else. Conversely an outer pair and a point between them form a collinear triple.
 
-2. A lattice point on the segment is $A+t(u,v)$ with $0<t<1$ and $tu$, $tv$ integers. With $u=gu'$ and $v=gv'$, $\gcd(u',v')=1$, both $tgu'$ and $tgv'$ are integers exactly when $tg$ is an integer, so $t=\frac jg$. A box is convex, so the points between two of its points are in it.
+2. A lattice point on the segment is $A+t(u,v)$ with $0<t<1$ and $tu$, $tv$ integers. With $u=gu'$ and $v=gv'$, $\gcd(u',v')=1$, both $tgu'$ and $tgv'$ are integers exactly when $tg$ is an integer, so $t=\frac jg$. A box is convex, so the points between two of its points are in it. $\square$
 
 The middle point of a triple can also serve as its record: a point $M$ is the middle of the triples $\{M-w,M,M+w'\}$ with $w$ and $w'$ in the same direction. In a grid three points wide every collinear triple has its middle point at the midpoint of the other two, and counting by middles is quickest ({{ref:c-mid}}). In larger grids the middle point no longer determines the pair, and the outer pair is the better record.
 
@@ -248,7 +248,7 @@ __Proof.__ 1. The first object has $2n-1$ partners, and what remains is a set of
 
 2. A matching with $k$ cross pairs uses $k$ objects of each group in cross pairs, chosen in $\binom ak\binom bk$ ways and paired in $k!$ ways; the other $a-k$ and $b-k$ objects are paired within their groups, which needs $a-k$ even, in $(a-k-1)!!(b-k-1)!!$ ways.
 
-3. Choose the marked pair, $ab$ ways, and then a matching of the other $2n-2$ objects, $(2n-3)!!$ ways. Each matching with $k$ cross pairs is obtained $k$ times.
+3. Choose the marked pair, $ab$ ways, and then a matching of the other $2n-2$ objects, $(2n-3)!!$ ways. Each matching with $k$ cross pairs is obtained $k$ times. $\square$
 
 Part 3 does not count matchings: a matching with $k$ cross pairs is counted $k$ times, and one with none is not counted at all. To recover the number of matchings from marked counts, split by the actual number $k$ of cross pairs, as in part 2.
 
@@ -280,7 +280,7 @@ __Proof.__ 1. A completion must give the cell a value that breaks no constraint,
 
 2. The completions are partitioned by their value at $x$; for every choice of $x$ the parts make up the same set of completions.
 
-3. A completion of the assignment would give the cell a value that breaks no constraint.
+3. A completion of the assignment would give the cell a value that breaks no constraint. $\square$
 
 Part 2 is the reason a clever choice of which cell to split on is allowed: the count does not depend on it, so choose the cell whose values leave the most forced entries afterwards, or whose values all lead to the same count.
 
@@ -312,7 +312,20 @@ Part 2 is the reason a clever choice of which cell to split on is allowed: the c
 - __Matchings.__ The number of cross pairs is the record of a matching; a marked count weights each matching by that number.
 - __Propagation.__ Forced entries change no count, any free cell can be split on, and a consistent start can still have no completion.
 
-Before multiplying, ask whether each case is described by a record that determines its number of completions, and prove that it does. Chapter C3.2 counts the same restrictions through the number of conditions each object breaks, and Chapter C3.5 turns the states of Section C3.1.4 into transfer matrices.
+Before multiplying, ask whether each case is described by a record that determines its number of completions, and prove that it does.
+
+### Signals to look for
+
+- A division by a symmetry count that does not come out even: the classes have different sizes, so sort the objects by a record and add the fibers.
+- A grid filled row by row with prescribed row and column sums: record how many columns have each remaining capacity.
+- Several conditions read from left to right, any of which may fail: sort the failures by the first condition they break.
+- Numbers below a bound, or the $k$th number of a list: split at the first position where the digit is smaller than the bound's.
+- Triangles or collinear triples among lattice points: record each triple by its outer pair, with $\gcd-1$ points between.
+- Pairings of two groups under a restriction: the number of cross pairs is the record.
+
+### Where this goes next
+
+Chapter C3.2 counts the same restrictions through the number of conditions each object breaks, and Chapter C3.5 turns the states of Section C3.1.4 into transfer matrices.
 
 ### Reference cards
 
@@ -816,7 +829,7 @@ $$\begin{aligned}&2+4+8+16+2+64+2+0+8+4+2+1\\&\quad=\boxed{113}.\end{aligned}$$`
       kind: "practice",
       slug: "2019-hmmt-february-combinatorics-9",
       answer: "216",
-      hints: [String.raw`List the ways to write $7$ as a sum of distinct positive integers. What do they have in common when every part is written in base $2$?`],
+      hints: [String.raw`In which ways is $7$ a sum of distinct positive integers, and what do they have in common when every part is written in base $2$?`],
       solution: String.raw`__The rows.__ A row has distinct nonzero entries summing to $7$, so its nonzero entries form one of $\{7\}$, $\{1,6\}$, $\{2,5\}$, $\{3,4\}$, $\{1,2,4\}$ ({{ref:fig:sum7}} shows one filling). In base $2$ these are $111$; $001,110$; $010,101$; $011,100$; $001,010,100$. In each, every one of the bits $1$, $2$, $4$ occurs in exactly one entry.
 
 {{fig:sum7}}

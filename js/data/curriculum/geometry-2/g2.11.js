@@ -319,7 +319,10 @@ Chapter G2.12 studies motions of the plane, and rotation about a point is the mo
 
 ### Reference cards
 
-Short reference versions: [[polar-coordinates]], [[conic-sections]], [[law-of-cosines]] and [[circle-basics]].`
+- [[polar-coordinates]] Converting between polar and rectangular coordinates, and the many names of a point.
+- [[conic-sections]] The conics written from a focus with their eccentricity.
+- [[law-of-cosines]] The distance between two points given in polar coordinates.
+- [[circle-basics]] Arcs and sectors, the pieces of polar area.`
   },
   items: {
     "c-open": {

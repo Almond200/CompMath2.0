@@ -59,9 +59,9 @@ In particular, if $P=\sum\alpha_iA_i$ with $\sum\alpha_i=1$, then for every poin
 $$QP^2=\sum_i\alpha_i\,QA_i^2-\sum_{i<j}\alpha_i\alpha_j\,A_iA_j^2.$$
 :::
 
-Expand $P_iP_j^2=|P_i|^2+|P_j|^2-2P_i\cdot P_j$ with any origin. In $\sum_{i<j}\lambda_i\lambda_j(|P_i|^2+|P_j|^2)$ the term $|P_i|^2$ appears with coefficient $\lambda_i\sum_{j\ne i}\lambda_j=-\lambda_i^2$. So
+__Proof.__ Expand $P_iP_j^2=|P_i|^2+|P_j|^2-2P_i\cdot P_j$ with any origin. In $\sum_{i<j}\lambda_i\lambda_j(|P_i|^2+|P_j|^2)$ the term $|P_i|^2$ appears with coefficient $\lambda_i\sum_{j\ne i}\lambda_j=-\lambda_i^2$. So
 $$-\sum_{i<j}\lambda_i\lambda_jP_iP_j^2=\sum_i\lambda_i^2|P_i|^2+2\sum_{i<j}\lambda_i\lambda_jP_i\cdot P_j,$$
-which is $|\sum\lambda_iP_i|^2$. For the second form apply the first to $P-Q=\sum\alpha_iA_i-Q$, whose coefficients $\alpha_1,\dots,\alpha_n,-1$ add to $0$.
+which is $|\sum\lambda_iP_i|^2$. For the second form apply the first to $P-Q=\sum\alpha_iA_i-Q$, whose coefficients $\alpha_1,\dots,\alpha_n,-1$ add to $0$. $\square$
 
 With three points the second form reads
 $$\begin{aligned}QP^2&=\alpha QA^2+\beta QB^2+\gamma QC^2\\&\quad-(\beta\gamma a^2+\gamma\alpha b^2+\alpha\beta c^2).\end{aligned}$$
@@ -117,9 +117,9 @@ $$\frac{[P_1P_2P_3]}{[ABC]}=\det\begin{pmatrix}x_1&y_1&z_1\\x_2&y_2&z_2\\x_3&y_3
 with signed areas. For unnormalized triples, divide the determinant by the product of the three row sums.
 :::
 
-Put the origin at $C$. Then $P_i=x_iA+y_iB$, and $\det(P_i,P_j)=(x_iy_j-x_jy_i)\det(A,B)$. The shoelace formula (G2.13.4) gives
+__Proof.__ Put the origin at $C$. Then $P_i=x_iA+y_iB$, and $\det(P_i,P_j)=(x_iy_j-x_jy_i)\det(A,B)$. The shoelace formula (G2.13.4) gives
 $$2[P_1P_2P_3]=\det(P_1,P_2)+\det(P_2,P_3)+\det(P_3,P_1),$$
-and $\det(A,B)=2[CAB]=2[ABC]$. So the ratio is $\sum(x_iy_j-x_jy_i)$ over the three cyclic pairs. That sum is the determinant with rows $(x_i,y_i,1)$, expanded along the last column. Each row sum is $1$, so adding the first two columns to the third turns the last column of the displayed matrix into ones. Scaling a row by $k$ scales the determinant by $k$, which gives the unnormalized form.
+and $\det(A,B)=2[CAB]=2[ABC]$. So the ratio is $\sum(x_iy_j-x_jy_i)$ over the three cyclic pairs. That sum is the determinant with rows $(x_i,y_i,1)$, expanded along the last column. Each row sum is $1$, so adding the first two columns to the third turns the last column of the displayed matrix into ones. Scaling a row by $k$ scales the determinant by $k$, which gives the unnormalized form. $\square$
 
 The same computation can be done by subtracting the first row from the other two. The new rows have sum $0$, and their first two entries give a two by two determinant. Either way, the determinant measures area in units of $[ABC]$. Three points with rows giving $\tfrac19$ are drawn in {{ref:fig:area}}.
 
@@ -161,7 +161,7 @@ $$\begin{gathered}\lambda_1P_1+\lambda_2P_2+\lambda_3P_3+\lambda_4P_4=0,\\\sum\l
 with the $\lambda_i$ not all zero. If $\lambda_1+\lambda_2\ne0$, the lines $P_1P_2$ and $P_3P_4$ meet at $\dfrac{\lambda_1P_1+\lambda_2P_2}{\lambda_1+\lambda_2}$. If $\lambda_1+\lambda_2=0$, they are parallel.
 :::
 
-If $P_1,P_2,P_3$ are not collinear, write $P_4=\alpha P_1+\beta P_2+\gamma P_3$ with $\alpha+\beta+\gamma=1$, and take $(\lambda_i)=(\alpha,\beta,\gamma,-1)$. If they are collinear, a relation among those three alone already exists, and $\lambda_4=0$. For the meeting point, the relation says $\lambda_1P_1+\lambda_2P_2=-(\lambda_3P_3+\lambda_4P_4)$. Dividing by $\lambda_1+\lambda_2=-(\lambda_3+\lambda_4)$ gives one point that is on both lines. If $\lambda_1+\lambda_2=0$, the same equation says $\lambda_1(P_1-P_2)$ is a multiple of $P_3-P_4$.
+__Proof.__ If $P_1,P_2,P_3$ are not collinear, write $P_4=\alpha P_1+\beta P_2+\gamma P_3$ with $\alpha+\beta+\gamma=1$, and take $(\lambda_i)=(\alpha,\beta,\gamma,-1)$. If they are collinear, a relation among those three alone already exists, and $\lambda_4=0$. For the meeting point, the relation says $\lambda_1P_1+\lambda_2P_2=-(\lambda_3P_3+\lambda_4P_4)$. Dividing by $\lambda_1+\lambda_2=-(\lambda_3+\lambda_4)$ gives one point that is on both lines. If $\lambda_1+\lambda_2=0$, the same equation says $\lambda_1(P_1-P_2)$ is a multiple of $P_3-P_4$. $\square$
 
 The four weights can be read off as areas: up to a common factor and alternating signs, $\lambda_i$ is the area of the triangle formed by the other three points. That is {{ref:area-det}} applied to each triple.
 
@@ -204,7 +204,7 @@ $$\begin{aligned}-2\,\mathbf u\cdot\mathbf v={}&a^2(u_2v_3+u_3v_2)\\&+b^2(u_3v_1
 In particular $\mathbf u\perp\mathbf v$ exactly when the right side is $0$.
 :::
 
-Apply the length formula to $\mathbf u+\mathbf v$, $\mathbf u$ and $\mathbf v$. In $|\mathbf u+\mathbf v|^2$ the coefficient of $a^2$ is $-(u_2+v_2)(u_3+v_3)$. Subtracting the coefficients from $|\mathbf u|^2$ and $|\mathbf v|^2$ leaves $-(u_2v_3+u_3v_2)$. The other two sides work the same way, and halving gives the statement.
+__Proof.__ Apply the length formula to $\mathbf u+\mathbf v$, $\mathbf u$ and $\mathbf v$. In $|\mathbf u+\mathbf v|^2$ the coefficient of $a^2$ is $-(u_2+v_2)(u_3+v_3)$. Subtracting the coefficients from $|\mathbf u|^2$ and $|\mathbf v|^2$ leaves $-(u_2v_3+u_3v_2)$. The other two sides work the same way, and halving gives the statement. $\square$
 
 {{item:e-foot}}
 
@@ -260,7 +260,9 @@ $$P^{t}=\Bigl(\frac1x:\frac1y:\frac1z\Bigr),$$
 provided $\frac1x+\frac1y+\frac1z\ne0$. This point is the __isotomic conjugate__ of $P$. Applying the map twice returns $P$.
 :::
 
-The line $AD'$ is the set of points whose second and third weights are in the ratio $z:y$, and $\tfrac1y:\tfrac1z=z:y$. The other two lines are checked the same way. The reciprocal of a reciprocal is the original number, which gives the last claim. The case $P=(2:3:4)$ is drawn in {{ref:fig:isotomic}}.
+__Proof.__ The line $AD'$ is the set of points whose second and third weights are in the ratio $z:y$, and $\tfrac1y:\tfrac1z=z:y$. The other two lines are checked the same way. The reciprocal of a reciprocal is the original number, which gives the last claim. $\square$
+
+The case $P=(2:3:4)$ is drawn in {{ref:fig:isotomic}}.
 
 {{fig:isotomic}}
 
@@ -278,7 +280,9 @@ $$P^{\ast}=\Bigl(\frac{a^2}x:\frac{b^2}y:\frac{c^2}z\Bigr),$$
 provided $\frac{a^2}x+\frac{b^2}y+\frac{c^2}z\ne0$. This point is the __isogonal conjugate__ of $P$. Applying the map twice returns $P$.
 :::
 
-The reflected cevian at $A$ meets $BC$ at $D^{\ast}=(0:b^2/y:c^2/z)$, by the ratio just computed. So it is the line on which the last two weights are in the ratio $\tfrac{b^2}y:\tfrac{c^2}z$, and $P^{\ast}$ lies on it. The same holds at $B$ and $C$. Applying the map twice multiplies each weight by $a^2\cdot\tfrac1{a^2}$, and so on, which returns $P$. The equal angles at each vertex are marked in {{ref:fig:isogonal}}.
+__Proof.__ The reflected cevian at $A$ meets $BC$ at $D^{\ast}=(0:b^2/y:c^2/z)$, by the ratio just computed. So it is the line on which the last two weights are in the ratio $\tfrac{b^2}y:\tfrac{c^2}z$, and $P^{\ast}$ lies on it. The same holds at $B$ and $C$. Applying the map twice multiplies each weight by $a^2\cdot\tfrac1{a^2}$, and so on, which returns $P$. $\square$
+
+The equal angles at each vertex are marked in {{ref:fig:isogonal}}.
 
 {{fig:isogonal}}
 
@@ -411,23 +415,16 @@ The synthetic route and the weighted route often meet at the same number, and se
 
 ### Where this goes next
 
-G3.8 uses complex numbers, which carry the metric with every point but make incidence harder. Its last section compares the two encodings. G3.10 uses weighted centers and the zero-sum identity to find minimum points. G3.12 mixes these methods with the synthetic ones.
+Chapter G3.8 uses complex numbers, which carry the metric with every point but make incidence harder. Its last section asks where the origin should go, and meets a problem that is shorter without complex numbers. Chapter G3.10 uses weighted centers and the zero-sum identity to find minimum points. Chapter G3.12 mixes these methods with the synthetic ones.
 
 ### Reference cards
 
 - [[barycentric-coordinates]] Weights, lines, areas and the circle equation.
+- [[vector-bash]] Computing with position vectors.
 - [[affine-transformations]] What an affine map keeps and what it changes.
 - [[isogonal-conjugate]] Reflected cevians and the formula $(a^2/x:b^2/y:c^2/z)$.
 - [[isotomic-conjugate]] Reflected feet and the formula $(1/x:1/y:1/z)$.
-- [[symmedian-lemoine]] The isogonal conjugate of the centroid.
-- [[rouths-theorem]] Areas cut out by three cevians.
-- [[centroid-division]] The centroid as the average of the vertices.
-- [[vector-dot-product]] Dot products and perpendicular vectors.
-- [[stewarts-theorem]] The two-point case of the zero-sum identity.
-- [[mass-points]] The weights at the vertices behind a cevian ratio.
-- [[cevas-theorem]] Concurrence of cevians.
-- [[menelaus-theorem]] Collinearity of points on the side lines.
-- [[vector-bash]] Computing with position vectors.`
+- [[symmedian-lemoine]] The isogonal conjugate of the centroid.`
   },
   items: {
     "c-open": {
@@ -1163,7 +1160,7 @@ and $AZ:ZM=t:(1-t)=\boxed{\tfrac47}$ ({{ref:fig:hmmt15}}).
       kind: "practice",
       slug: "2003-aime-i-15",
       answer: "289",
-      hints: [String.raw`$BD$ bisects angle $B$ and $DF\perp BD$. If line $FD$ meets line $BA$ at $F'$, what kind of triangle is $BFF'$?`, String.raw`What do the weights of $D$ on $AC$ say about $BF$?`],
+      hints: [String.raw`Line $BD$ bisects angle $B$ and is perpendicular to $DF$. Where is $D$ on the segment of line $FD$ between lines $BC$ and $BA$?`, String.raw`What do the weights of $D$ on $AC$ say about $BF$?`],
       solution: String.raw`Extend $FD$ to meet line $BA$ at $F'$. The line $BD$ bisects angle $B$ and is perpendicular to $FF'$, so $BF'=BF$ and $D$ is the midpoint of $FF'$. Let $f=BF$.
 
 Put the origin at $B$. Then $F'=\tfrac f{360}A$, $F=\tfrac f{507}C$, and

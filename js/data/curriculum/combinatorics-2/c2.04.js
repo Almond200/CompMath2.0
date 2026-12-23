@@ -282,7 +282,16 @@ Chapter C2.5 builds objects step by step and counts them with recurrences, and C
 
 ### Reference cards
 
-Short reference versions: [[pigeonhole]], [[pigeonhole-argument]], [[extremal-principle]], [[erdos-szekeres]], [[invariants-coloring]], [[monovariant]], [[coloring-arguments]], [[bound-and-construct]], [[pairing-to-bound]] and [[odd-part-chains]].`
+- [[pigeonhole]] More objects than boxes forces two in one box.
+- [[pigeonhole-argument]] Choosing the boxes, as with partial sums and remainders.
+- [[extremal-principle]] Looking at the largest or smallest object, or a minimal counterexample.
+- [[erdos-szekeres]] A long sequence always has a long monotone subsequence.
+- [[invariants-coloring]] A quantity that no move changes.
+- [[monovariant]] A quantity that every move changes in one direction.
+- [[coloring-arguments]] A coloring that shows a covering or a tour is impossible.
+- [[bound-and-construct]] Proving a bound and then meeting it with a construction.
+- [[pairing-to-bound]] Pairing elements so that a set can hold at most one from each pair.
+- [[odd-part-chains]] Chains of numbers that share an odd part.`
   },
   items: {
     "open-pairs": {

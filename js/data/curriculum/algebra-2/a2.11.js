@@ -46,7 +46,7 @@ with equality exactly when $a=b$.
 
 __Proof.__ The difference is a square:
 $$\frac{a+b}2-\sqrt{ab}=\frac{\left(\sqrt a-\sqrt b\right)^2}2\ge0,$$
-and it is $0$ exactly when $\sqrt a=\sqrt b$, that is, when $a=b$.
+and it is $0$ exactly when $\sqrt a=\sqrt b$, that is, when $a=b$. $\square$
 
 With $a=x^2$ and $b=y^2$ this is $x^2+y^2\ge2xy$, which holds for all real $x,y$, since it is $(x-y)^2\ge0$. The theorem reads two ways. If $a+b=s$ is fixed, then $ab\le\frac{s^2}4$, and the product is largest when $a=b$. If $ab=p$ is fixed, then $a+b\ge2\sqrt p$, and the sum is smallest when $a=b$. In {{ref:open-pen}} the sides add up to $10$, so the area is at most $25$.
 
@@ -62,11 +62,11 @@ with equality exactly when $a_1=a_2=\dots=a_n$.
 
 __Proof by smoothing.__ Let $A$ be the arithmetic mean. If some $a_i=0$, the geometric mean is $0$, and the inequality holds, with equality only when every term is $0$. So suppose every term is positive and not all are equal. Then some term $m$ is below $A$ and some term $M$ is above it. Replace $m$ by $A$ and $M$ by $M+m-A$, which is positive. The sum, and so the mean, is unchanged, and the product of these two terms grows:
 $$A(M+m-A)-Mm=(M-A)(A-m)>0.$$
-Each replacement makes one more term equal to $A$, so after at most $n-1$ replacements every term is $A$ and the product is $A^n$. The product only grew along the way, so $a_1\cdots a_n<A^n$, and taking $n$th roots (A2.2), the geometric mean is less than $A$.
+Each replacement makes one more term equal to $A$, so after at most $n-1$ replacements every term is $A$ and the product is $A^n$. The product only grew along the way, so $a_1\cdots a_n<A^n$, and taking $n$th roots (A2.2), the geometric mean is less than $A$. $\square$
 
 __A second proof__, due to Cauchy, uses induction in an unusual order. The two-term case gives four terms:
 $$\begin{aligned}\sqrt[4]{abcd}&=\sqrt{\sqrt{ab}\,\sqrt{cd}}\le\frac{\sqrt{ab}+\sqrt{cd}}2\\&\le\frac{\frac{a+b}2+\frac{c+d}2}2=\frac{a+b+c+d}4,\end{aligned}$$
-and doubling again and again gives every power of $2$. To go down from $n$ terms to $n-1$, add the mean $A$ of the $n-1$ numbers as an $n$th term: the $n$-term case gives $A\ge\sqrt[n]{a_1\cdots a_{n-1}A}$, that is, $A^{n-1}\ge a_1\cdots a_{n-1}$. Every $n$ lies below some power of $2$, so every case is covered.
+and doubling again and again gives every power of $2$. To go down from $n$ terms to $n-1$, add the mean $A$ of the $n-1$ numbers as an $n$th term: the $n$-term case gives $A\ge\sqrt[n]{a_1\cdots a_{n-1}A}$, that is, $A^{n-1}\ge a_1\cdots a_{n-1}$. Every $n$ lies below some power of $2$, so every case is covered. $\square$
 
 The equality case is often the whole problem.
 
@@ -101,7 +101,7 @@ __Proof.__ $GM\le AM$ is {{ref:thm-amgm}}. For $HM\le GM$, apply it to the recip
 $$\frac{\frac1{a_1}+\dots+\frac1{a_n}}n\ge\sqrt[n]{\frac1{a_1\cdots a_n}}=\frac1{GM},$$
 and take reciprocals of both sides. For $AM\le QM$, let $A$ be the arithmetic mean; then
 $$\begin{aligned}0\le\sum_{i=1}^n(a_i-A)^2&=\sum a_i^2-2A\sum a_i+nA^2\\&=\sum a_i^2-nA^2,\end{aligned}$$
-so $A^2\le\frac1n\sum a_i^2$, with equality exactly when every $a_i=A$.
+so $A^2\le\frac1n\sum a_i^2$, with equality exactly when every $a_i=A$. $\square$
 
 __A picture for two numbers.__ In {{ref:fig:means}}, the diameter $AB$ is split at $C$ into $AC=a$ and $CB=b$. The radius $OD$ is $\frac{a+b}2$. The half-chord $CD$ perpendicular to $AB$ satisfies $CD^2=AC\cdot CB$ (the angle at $D$ is right, Thales' theorem), so $CD=\sqrt{ab}$. Dropping the perpendicular $CE$ to $OD$, the right triangle $OCD$ with altitude $CE$ gives $CD^2=DE\cdot DO$, so $DE=\frac{2ab}{a+b}$. Finally $OF$ is the radius perpendicular to $AB$, and $CF=\sqrt{\left(\frac{a-b}2\right)^2+\left(\frac{a+b}2\right)^2}=\sqrt{\frac{a^2+b^2}2}$. Each mean is a leg of a right triangle whose hypotenuse is the next: $DE\le CD\le OD=OF\le CF$.
 
@@ -131,7 +131,7 @@ Let $a_1,\dots,a_n\ge0$.
 2. If $a_1\cdots a_n=p>0$, then $a_1+\dots+a_n\ge n\sqrt[n]p$, with equality only when every $a_i=\sqrt[n]p$.
 :::
 
-__Proof.__ Both are {{ref:thm-amgm}}, solved for the product or for the sum.
+__Proof.__ Both are {{ref:thm-amgm}}, solved for the product or for the sum. $\square$
 
 The theorem applies only when the sum or the product is a constant, and the bound is the answer only when the equality case is possible. So an optimization by AM–GM has three steps.
 
@@ -196,7 +196,7 @@ with equality exactly when $a=b=c$.
 
 __Proof.__ Substitute $x=b+c$, $y=c+a$, $z=a+b$. Then $a=\frac{y+z-x}2$, and similarly for $b$ and $c$, so the sum is
 $$\frac12\left[\left(\frac yx+\frac xy\right)+\left(\frac zx+\frac xz\right)+\left(\frac zy+\frac yz\right)-3\right].$$
-Each sum in parentheses is at least $2$ by {{ref:thm-amgm2}}, so the sum is at least $\frac12(6-3)=\frac32$. Equality needs $x=y=z$, that is, $a=b=c$.
+Each sum in parentheses is at least $2$ by {{ref:thm-amgm2}}, so the sum is at least $\frac12(6-3)=\frac32$. Equality needs $x=y=z$, that is, $a=b=c$. $\square$
 
 The substitution turned denominators that are sums into single letters, and then each pair $\frac yx+\frac xy$ had a constant product.
 
@@ -239,7 +239,11 @@ A2.12 adds the Cauchy–Schwarz inequality, weighted means and rearrangement. A3
 
 ### Reference cards
 
-Short reference versions: [[am-gm]], [[mean-chain]], [[max-product-fixed-sum]], [[nesbitt-inequality]] and [[smoothing-method]].`
+- [[am-gm]] The arithmetic mean is at least the geometric mean, with equality only for equal numbers.
+- [[mean-chain]] The harmonic, geometric, arithmetic and quadratic means, in increasing order.
+- [[max-product-fixed-sum]] Splitting an integer into parts with the largest product.
+- [[nesbitt-inequality]] Nesbitt's inequality for three positive numbers.
+- [[smoothing-method]] Moving unequal values together to show where an extreme value occurs.`
   },
   items: {
     "open-pen": {

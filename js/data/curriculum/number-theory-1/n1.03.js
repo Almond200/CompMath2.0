@@ -450,7 +450,16 @@ Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The numbe
 
 ### Where this goes next
 
-We know the factorization $360=2^3\cdot3^2\cdot5$. How many divisors does $360$ have, and what is their sum? In this chapter we listed divisors when we needed them. In N1.4 we count them without a list. There we will also ask how many factors $2$ are hidden in a number like $100\cdot99\cdots2\cdot1$.`
+We know the factorization $360=2^3\cdot3^2\cdot5$. How many divisors does $360$ have, and what is their sum? In this chapter we listed divisors when we needed them. In Chapter N1.4 we count them without a list. There we will also ask how many factors $2$ are hidden in a number like $100\cdot99\cdots2\cdot1$.
+
+### Reference cards
+
+- [[gcd-lcm-product]] The smaller and the larger exponents, and $\gcd(a,b)\operatorname{lcm}(a,b)=ab$ for two numbers.
+- [[lcm-common-multiples]] The common multiples of several numbers are the multiples of their lcm.
+- [[gcd-substitution]] A pair with the gcd $g$ written as $gx$ and $gy$ with coprime $x$ and $y$.
+- [[euclidean-algorithm]] The gcd by repeated remainders, also for expressions with a letter.
+- [[bezouts-identity]] The gcd as a linear combination, and which numbers $ax+by$ can be.
+- [[euclids-lemma]] A prime that divides a product divides one of the factors.`
   },
   items: {
     "c-open": {
@@ -687,7 +696,7 @@ So $n$ is a square or $n=3m^2$ with $3\nmid m$. There are $31$ squares up to $10
     },
     "a-11p": {
       kind: "practice", slug: "2011-pumac-division-a-number-theory-2", answer: "972", prompt: "Enter a number.",
-      hints: [String.raw`Write both numbers with the gcd. What does the equation say about $n$ alone?`],
+      hints: [String.raw`If $g$ is the gcd, what is left of $m$ and $n$, and what does the equation say about the part of $n$?`],
       solution: String.raw`Let $m=gx$ and $n=gy$ with $\gcd(x,y)=1$. The equation becomes $gxy=3gx\cdot g$, so $y=3g$ and $n=3g^2$. From $3g^2<1000$ we get $g\le18$, and $n=3\cdot324=972$. With $x=1$ we have $m=18$, and $\gcd(18,972)=18$ is right. The answer is $972$.`
     },
     "a-17i": {
@@ -854,7 +863,7 @@ These are $8$ steps to the top. So the level is $8$, choice (B). Each step is a 
     },
     "b-10m": {
       kind: "practice", slug: "2010-chmmc-fall-individual-8", answer: "89", prompt: "Enter a number.",
-      hints: [String.raw`Build the list from the end. What is the smallest pair before $(1,0)$?`],
+      hints: [String.raw`Which pair can come just before $(1,0)$, and which pair before that?`],
       solution: String.raw`Go backward from the last pair $(g,0)$. For small numbers take $g=1$. The pair before $(c,d)$ is $(qc+d,\,c)$ with a quotient $q\ge1$. It is smallest for $q=1$. Only the first of these steps needs $q\ge2$, because the first number is greater than the second: before $(1,0)$ we have $(2,1)$.
 
 So each new number is the sum of the two before: $(1,0)$, $(2,1)$, $(3,2)$, $(5,3)$, $(8,5)$, $(13,8)$, $(21,13)$, $(34,21)$, $(55,34)$, $(89,55)$. In the example the pairs $(7,4),(4,3),(3,1),(1,0)$ are $4$ steps. So we need $10$ pairs, and $a=89$.`
@@ -995,7 +1004,7 @@ Let $k=35j$ with $j\le84$ and $3\nmid j$, $7\nmid j$. If $j$ is odd: of the $42$
     },
     "f-12b": {
       kind: "practice", slug: "2012-bmmt-individual-16", answer: "22", prompt: "Enter a number.",
-      hints: [String.raw`Mark the places for $11$ equal pieces and for $12$ equal pieces on the edge of the cake.`],
+      hints: [String.raw`Where on the edge of the cake would the cuts for $11$ equal pieces and for $12$ equal pieces lie?`],
       solution: String.raw`Cut the cake at all places that divide the edge into $11$ equal parts, and at all places for $12$ equal parts, with one common first cut. The numbers $11$ and $12$ are coprime, so no other cuts are the same. This gives $11+12-1=22$ slices, and they can be put together for both cases.
 
 Fewer slices are not enough. Think of $11$ plates for the first case and $12$ plates for the second. Each slice belongs to one plate of the first kind and one of the second, so it connects two plates. Start at one plate and collect everything connected with it: $p$ plates of the first kind and $q$ of the second. They hold the same cake, so $\frac p{11}=\frac q{12}$ and $12p=11q$. Then $11\mid p$, so $p=11$ and $q=12$. All $23$ plates are connected. If we begin with one plate, each slice can connect at most one new plate. So we need at least $22$ slices.`
@@ -1259,7 +1268,7 @@ The values of $abc$ are $112$ and $324$. The sum is $436$.`
     },
     "ch-23a": {
       kind: "practice", slug: "2023-amc-12b-24", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Treat one prime at a time. Which of the four numbers has the largest exponent?`],
+      hints: [String.raw`For a single prime, which of the four numbers has the largest exponent?`],
       solution: String.raw`We write $a,b,c,d$ for the exponents of one prime.
 
 Prime $2$: from $\max(b,c)=1$ and $\max(b,d)=2$ we get $d=2$ and $b,c\le1$. From $\max(a,b)=3$ we get $a=3$. The sum is $6$, so $b+c=1$. One of them is $0$, and the minimum is $0$.

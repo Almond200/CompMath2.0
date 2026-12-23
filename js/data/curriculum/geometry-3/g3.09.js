@@ -41,7 +41,7 @@ $$OP\cdot OP'=k^2.$$
 - On each ray from $O$ the order of points is reversed, and the pole $O$ has no image.
 :::
 
-Each statement follows from $OP'=k^2/OP$. The first holds because $k^2/(k^2/OP)=OP$ on the same ray. The second holds because $OP=k^2/OP$ exactly when $OP=k$. The last two hold because $t\mapsto k^2/t$ is decreasing for $t>0$, so a point near $O$ goes far away and a far point comes near $O$.
+__Proof.__ Each statement follows from $OP'=k^2/OP$. The first holds because $k^2/(k^2/OP)=OP$ on the same ray. The second holds because $OP=k^2/OP$ exactly when $OP=k$. The last two hold because $t\mapsto k^2/t$ is decreasing for $t>0$, so a point near $O$ goes far away and a far point comes near $O$. $\square$
 
 {{fig:def}}
 
@@ -62,7 +62,7 @@ If $P'$ and $Q'$ are the images of $P$ and $Q$ under inversion with pole $O$ and
 $$P'Q'=\frac{k^2\,PQ}{OP\cdot OQ}.$$
 :::
 
-Suppose first that $O$, $P$, $Q$ are not collinear. From $OP\cdot OP'=k^2=OQ\cdot OQ'$ we get $\dfrac{OP}{OQ}=\dfrac{OQ'}{OP'}$. Triangles $OPQ$ and $OQ'P'$ share the angle at $O$, so they are similar by side, angle, side, with $P$ matched to $Q'$ and $Q$ matched to $P'$ ({{ref:fig:dist}}). The ratio of the similarity is
+__Proof.__ Suppose first that $O$, $P$, $Q$ are not collinear. From $OP\cdot OP'=k^2=OQ\cdot OQ'$ we get $\dfrac{OP}{OQ}=\dfrac{OQ'}{OP'}$. Triangles $OPQ$ and $OQ'P'$ share the angle at $O$, so they are similar by side, angle, side, with $P$ matched to $Q'$ and $Q$ matched to $P'$ ({{ref:fig:dist}}). The ratio of the similarity is
 $$\frac{OQ'}{OP}=\frac{k^2}{OP\cdot OQ},$$
 and that is the ratio $P'Q'/PQ$.
 
@@ -70,7 +70,7 @@ and that is the ratio $P'Q'/PQ$.
 
 If $O$, $P$, $Q$ are collinear, put them on a number line with $O$ at $0$, $P$ at $p$ and $Q$ at $q$. The image of $p$ is $k^2/p$, on the same side of $0$, so
 $$P'Q'=\left|\frac{k^2}{p}-\frac{k^2}{q}\right|=\frac{k^2|q-p|}{|p|\,|q|},$$
-which is the same formula. This case includes $P$ and $Q$ on opposite rays.
+which is the same formula. This case includes $P$ and $Q$ on opposite rays. $\square$
 
 The similar triangles also give an angle fact that Section 2 uses: $\angle OPQ=\angle OQ'P'$ and $\angle OQP=\angle OP'Q'$.
 
@@ -99,7 +99,7 @@ Take an inversion with pole $O$ and radius $k$. Points of a curve through $O$ ot
 - A circle with center $C$ and radius $r$ that misses $O$ becomes a circle that misses $O$. With $d=OC^2-r^2$, the power of $O$, the image has radius $k^2r/|d|$, and its center $C'$ is the point with $\overrightarrow{OC'}=\dfrac{k^2}{d}\,\overrightarrow{OC}$.
 :::
 
-The first statement holds because the image of a point stays on its ray.
+__Proof.__ The first statement holds because the image of a point stays on its ray.
 
 For the second, let $H$ be the foot of the perpendicular from $O$ to the line, and let $H'$ be its image, so $OH'=k^2/h$. For any other point $P$ of the line, the angle fact of Section 1 gives $\angle OP'H'=\angle OHP=90^\circ$. So $P'$ lies on the circle with diameter $OH'$ ({{ref:fig:lineimg}}). Conversely, each point of that circle other than $O$ is the image of the point where its ray from $O$ meets the line. The third statement is the second read backward, since inversion is its own inverse.
 
@@ -111,7 +111,7 @@ Substitute $z=k^2w/|w|^2$, the image of $w$. Multiplying by $|w|^2/d$ gives
 $$\frac{k^4}{d}-\frac{2k^2}{d}\operatorname{Re}(w\bar c)+|w|^2=0,$$
 which is
 $$\left|w-\frac{k^2c}{d}\right|^2=\frac{k^4|c|^2}{d^2}-\frac{k^4}{d}=\frac{k^4r^2}{d^2}.$$
-So the image is the circle with center $k^2c/d$ and radius $k^2r/|d|$.
+So the image is the circle with center $k^2c/d$ and radius $k^2r/|d|$. $\square$
 
 The image of the center is not the center of the image. The center $C$ goes to $k^2c/|c|^2$, and the image circle's center is $k^2c/d$. They differ because $d=|c|^2-r^2$, not $|c|^2$.
 
@@ -130,9 +130,9 @@ Use the notation of {{ref:images}}.
 - For a line not through $O$, the side away from $O$ goes to the inside of the image circle, and the side containing $O$ goes to the outside.
 :::
 
-A point $z$ is inside the circle exactly when $|z|^2-2\operatorname{Re}(z\bar c)+d<0$. The substitution of the proof multiplies the left side by $|w|^2/d$. That keeps the inequality when $d>0$ and reverses it when $d<0$. For the line, take $O=0$ and the line $\operatorname{Re}(z\bar u)=h$ with $|u|=1$. The side away from $O$ is $\operatorname{Re}(z\bar u)>h$. Substituting $z=k^2w/|w|^2$ turns this into
+__Proof.__ A point $z$ is inside the circle exactly when $|z|^2-2\operatorname{Re}(z\bar c)+d<0$. The substitution of the proof multiplies the left side by $|w|^2/d$. That keeps the inequality when $d>0$ and reverses it when $d<0$. For the line, take $O=0$ and the line $\operatorname{Re}(z\bar u)=h$ with $|u|=1$. The side away from $O$ is $\operatorname{Re}(z\bar u)>h$. Substituting $z=k^2w/|w|^2$ turns this into
 $$|w|^2<\frac{k^2}h\operatorname{Re}(w\bar u),$$
-which is the inside of the circle through $O$ with center $\dfrac{k^2}{2h}u$.
+which is the inside of the circle through $O$ with center $\dfrac{k^2}{2h}u$. $\square$
 
 Always check one test point. The center $C$ is inside the circle, so its image $k^2c/|c|^2$ should land inside the image when $d>0$ and outside when $d<0$.
 
@@ -150,9 +150,9 @@ Always check one test point. The center $C$ is inside the circle, so its image $
 If two lines or circles cross at a point $P\ne O$ at an angle $\theta$, their images cross at $P'$ at the same angle $\theta$, turned the other way.
 :::
 
-Start with a line $\ell$ through $P$ that misses $O$. Its image is a circle through $O$ and $P'$ whose diameter from $O$ is perpendicular to $\ell$, so the tangent to the image at $O$ is parallel to $\ell$. The tangents at the two ends of the chord $OP'$ are mirror images in the perpendicular bisector of $OP'$. So the image's tangent at $P'$ is the mirror image of the direction of $\ell$ in a line that depends only on $P'$. A line through $O$ and $P$ is its own image and is also its own mirror image in that bisector, so the rule holds for it too. Reflection keeps the size of every angle and reverses its sense.
+__Proof.__ Start with a line $\ell$ through $P$ that misses $O$. Its image is a circle through $O$ and $P'$ whose diameter from $O$ is perpendicular to $\ell$, so the tangent to the image at $O$ is parallel to $\ell$. The tangents at the two ends of the chord $OP'$ are mirror images in the perpendicular bisector of $OP'$. So the image's tangent at $P'$ is the mirror image of the direction of $\ell$ in a line that depends only on $P'$. A line through $O$ and $P$ is its own image and is also its own mirror image in that bisector, so the rule holds for it too. Reflection keeps the size of every angle and reverses its sense.
 
-For circles, replace each circle by its tangent line at $P$. A circle and its tangent meet only at $P$, so their images meet only at $P'$ and are tangent there. So the image of a circle has the same tangent at $P'$ as the image of its tangent line, and the line case applies.
+For circles, replace each circle by its tangent line at $P$. A circle and its tangent meet only at $P$, so their images meet only at $P'$ and are tangent there. So the image of a circle has the same tangent at $P'$ as the image of its tangent line, and the line case applies. $\square$
 
 ### A pole at a crossing
 
@@ -180,7 +180,7 @@ Two circles that meet at two points are hard to intersect directly. Put the pole
 - Two curves tangent at a point $P\ne O$ become curves tangent at $P'$.
 :::
 
-Two circles tangent at $O$ have no other common point, so their images, two lines by {{ref:images}}, have no common point at all. The same holds for a circle and a line touching at $O$. Away from the pole, two curves that meet only at $P$ have images that meet only at $P'$.
+__Proof.__ Two circles tangent at $O$ have no other common point, so their images, two lines by {{ref:images}}, have no common point at all. The same holds for a circle and a line touching at $O$. Away from the pole, two curves that meet only at $P$ have images that meet only at $P'$. $\square$
 
 Which side of each line is the inside of the old circle? By {{ref:sides}}, the inside of a circle through $O$ goes to the side of its image line away from $O$. So two circles touching at $O$ from opposite sides, as in {{ref:fig:contact}}, become two lines with $O$ between them, and the region outside both circles becomes the strip between the lines.
 
@@ -207,7 +207,7 @@ If four circles, or three circles and a line, touch each other at six different 
 $$(k_1+k_2+k_3+k_4)^2=2\left(k_1^2+k_2^2+k_3^2+k_4^2\right).$$
 :::
 
-Choose two of the circles that touch from outside, call them $C_1$ and $C_2$, and put the pole $O$ at their contact. If one circle encloses the others, choose two of the enclosed ones. Use radius $1$, put the common tangent at $O$ along the $x$-axis, and let $C_1$ and $C_2$ have radii $\rho_1$ and $\rho_2$ with centers $(0,-\rho_1)$ and $(0,\rho_2)$. By {{ref:images}} they become the lines $y=-a$ and $y=b$ with $a=\dfrac1{2\rho_1}$ and $b=\dfrac1{2\rho_2}$, so
+__Proof.__ Choose two of the circles that touch from outside, call them $C_1$ and $C_2$, and put the pole $O$ at their contact. If one circle encloses the others, choose two of the enclosed ones. Use radius $1$, put the common tangent at $O$ along the $x$-axis, and let $C_1$ and $C_2$ have radii $\rho_1$ and $\rho_2$ with centers $(0,-\rho_1)$ and $(0,\rho_2)$. By {{ref:images}} they become the lines $y=-a$ and $y=b$ with $a=\dfrac1{2\rho_1}$ and $b=\dfrac1{2\rho_2}$, so
 $$k_1=2a,\qquad k_2=2b.$$
 The other two curves touch $C_1$ and $C_2$ away from $O$, so their images touch both lines and each other. They are equal circles of radius $s=\frac{a+b}2$ in the strip, with centers $(u,m)$ and $(u+2s,m)$, where $m=\frac{b-a}2$ ({{ref:fig:desc}}).
 
@@ -217,7 +217,7 @@ To return, use {{ref:images}} the other way. The image circle with center $(u,m)
 $$k_3=\frac{u^2-ab}{s},\qquad k_4=\frac{(u+2s)^2-ab}{s}.$$
 Now check the relation. For any four numbers it is equivalent to
 $$2(k_1+k_2)(k_3+k_4)=(k_1-k_2)^2+(k_3-k_4)^2,$$
-because $2(k_1^2+k_2^2)=(k_1+k_2)^2+(k_1-k_2)^2$, and the same holds for $k_3,k_4$. Put $x=u+s$. Then $k_1+k_2=4s$, $k_1-k_2=-4m$, $k_3-k_4=-4x$ and $k_3+k_4=(2x^2+2s^2-2ab)/s$. The left side is $16(x^2+s^2-ab)=16(x^2+m^2)$, and so is the right side.
+because $2(k_1^2+k_2^2)=(k_1+k_2)^2+(k_1-k_2)^2$, and the same holds for $k_3,k_4$. Put $x=u+s$. Then $k_1+k_2=4s$, $k_1-k_2=-4m$, $k_3-k_4=-4x$ and $k_3+k_4=(2x^2+2s^2-2ab)/s$. The left side is $16(x^2+s^2-ab)=16(x^2+m^2)$, and so is the right side. $\square$
 
 Given three of the curvatures, the relation is a quadratic in the fourth. Its two roots are the two curves that touch all three given ones.
 
@@ -248,7 +248,7 @@ Let $O$ have power $p$ with respect to a circle $\omega$.
 - If $p<0$, the inversion with radius $\sqrt{-p}$ followed by the half-turn about $O$ maps $\omega$ to itself, again swapping the two points of $\omega$ on each line through $O$.
 :::
 
-A line through $O$ meets $\omega$ at $X$ and $Y$ with $OX\cdot OY=|p|$ (G2.2.5). When $O$ is outside, $X$ and $Y$ are on the same ray, so the inversion of radius $\sqrt p$ sends $X$ to $Y$. When $O$ is inside, $X$ and $Y$ are on opposite rays, so the inversion sends $X$ to the point opposite $Y$, and the half-turn brings it back to $Y$ ({{ref:fig:selfmap}}).
+__Proof.__ A line through $O$ meets $\omega$ at $X$ and $Y$ with $OX\cdot OY=|p|$ (G2.2.5). When $O$ is outside, $X$ and $Y$ are on the same ray, so the inversion of radius $\sqrt p$ sends $X$ to $Y$. When $O$ is inside, $X$ and $Y$ are on opposite rays, so the inversion sends $X$ to the point opposite $Y$, and the half-turn brings it back to $Y$ ({{ref:fig:selfmap}}). $\square$
 
 The composite of the second case is called __inversion of negative power__ $-k^2$: it sends $P$ to the point $P'$ on the ray opposite to $OP$ with $OP\cdot OP'=k^2$. A half-turn moves no distances or angles, so every rule of Sections 1 to 3 holds for it as well.
 
@@ -300,7 +300,7 @@ Let $\omega$ have center $C$ and radius $r$. These are equivalent:
 Then the inversion maps $\omega$ to itself, swapping its arc inside the circle of inversion with its arc outside.
 :::
 
-At a crossing point $X$ the two tangents are perpendicular to the radii $OX$ and $CX$. So the tangents are perpendicular exactly when the radii are, that is, when $OC^2=OX^2+CX^2=k^2+r^2$ ({{ref:fig:orth}}). That says the power $OC^2-r^2$ equals $k^2$, and {{ref:selfmap}} then maps $\omega$ to itself.
+__Proof.__ At a crossing point $X$ the two tangents are perpendicular to the radii $OX$ and $CX$. So the tangents are perpendicular exactly when the radii are, that is, when $OC^2=OX^2+CX^2=k^2+r^2$ ({{ref:fig:orth}}). That says the power $OC^2-r^2$ equals $k^2$, and {{ref:selfmap}} then maps $\omega$ to itself. $\square$
 
 {{fig:orth}}
 
@@ -320,12 +320,12 @@ $$AB\cdot CD+AD\cdot BC\ge AC\cdot BD.$$
 Equality holds exactly when the four points lie on one circle or one line, with $A$ and $C$ separating $B$ and $D$.
 :::
 
-Invert with pole $A$ and radius $k$. By {{ref:distance}},
+__Proof.__ Invert with pole $A$ and radius $k$. By {{ref:distance}},
 $$B'C'=\frac{k^2BC}{AB\cdot AC},\qquad C'D'=\frac{k^2CD}{AC\cdot AD},$$
 $$B'D'=\frac{k^2BD}{AB\cdot AD}.$$
 The triangle inequality $B'C'+C'D'\ge B'D'$, multiplied by $AB\cdot AC\cdot AD/k^2$, is the claim.
 
-Equality holds exactly when $C'$ lies on segment $B'D'$. The line $B'D'$ is the image of a circle or line through $A$, $B$ and $D$, so $B$, $C$, $D$ and $A$ lie on one circle or line. Within that line, the segment $B'D'$ is the part that does not run off to infinity, and points near infinity come from points near $A$. So $C'$ is on the segment exactly when $C$ is on the arc $BD$ that does not contain $A$ ({{ref:fig:ptol}}).
+Equality holds exactly when $C'$ lies on segment $B'D'$. The line $B'D'$ is the image of a circle or line through $A$, $B$ and $D$, so $B$, $C$, $D$ and $A$ lie on one circle or line. Within that line, the segment $B'D'$ is the part that does not run off to infinity, and points near infinity come from points near $A$. So $C'$ is on the segment exactly when $C$ is on the arc $BD$ that does not contain $A$ ({{ref:fig:ptol}}). $\square$
 
 {{fig:ptol}}
 
@@ -391,7 +391,7 @@ Sometimes no return calculation is needed at all. In {{ref:e-lehigh19}} the inve
 
 ### Where this goes next
 
-G3.10 asks when a configuration can reach a sharp bound, and Ptolemy's inequality is one of its tools. G3.12 mixes inversion with the complex, barycentric and synthetic methods.
+Chapter G3.10 turns to bounds and the configurations that attain them, the question that the equality case of Ptolemy's inequality answered here. Chapter G3.12 mixes inversion with the complex, barycentric and synthetic methods.
 
 ### Reference cards
 
@@ -399,9 +399,7 @@ G3.10 asks when a configuration can reach a sharp bound, and Ptolemy's inequalit
 - [[inversion-facts]] Distances, angles and tangencies under inversion.
 - [[orthogonal-circles]] Circles that cross at right angles.
 - [[descartes-circle-theorem]] Curvatures of four mutually tangent circles.
-- [[arbelos]] Chains of circles between semicircles.
 - [[ptolemys-inequality]] Ptolemy's inequality for four points.
-- [[ptolemys-theorem]] Ptolemy's theorem for a cyclic quadrilateral.
 - [[power-of-a-point]] Products of lengths from a point.
 - [[radical-axis]] Where two circles have equal power.`
   },

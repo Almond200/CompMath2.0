@@ -61,13 +61,15 @@ $$\angle XAB=\angle ACB,$$
 and both are half the arc $AB$ that does not contain $C$ (the arc inside $\angle XAB$).
 :::
 
-A limit is a reason to believe, not a proof. Let $O$ be the center ({{ref:fig:tangent-chord}}), and first let the arc $AB$ inside $\angle XAB$ be the minor arc, so that $O$ is on the other side of $AB$. Triangle $OAB$ is isosceles, so $\angle OAB=90^\circ-\tfrac12\angle AOB$. The radius $OA$ is perpendicular to $t$ (G1.7.2), so $\angle XAB=90^\circ-\angle OAB=\tfrac12\angle AOB$, half the arc. If instead the arc inside $\angle XAB$ is the major arc, then $\angle XAB$ is the supplement of the angle on the other side of $A$, which by the first case is half the minor arc; $180^\circ$ minus half the minor arc is half the major arc. (A diameter gives $90^\circ$ on both sides.) The inscribed angle $\angle ACB$ is half the same arc (G1.7.4).
+A limit is a reason to believe, not a proof.
+
+__Proof.__ Let $O$ be the center ({{ref:fig:tangent-chord}}), and first let the arc $AB$ inside $\angle XAB$ be the minor arc, so that $O$ is on the other side of $AB$. Triangle $OAB$ is isosceles, so $\angle OAB=90^\circ-\tfrac12\angle AOB$. The radius $OA$ is perpendicular to $t$ (G1.7.2), so $\angle XAB=90^\circ-\angle OAB=\tfrac12\angle AOB$, half the arc. If instead the arc inside $\angle XAB$ is the major arc, then $\angle XAB$ is the supplement of the angle on the other side of $A$, which by the first case is half the minor arc; $180^\circ$ minus half the minor arc is half the major arc. (A diameter gives $90^\circ$ on both sides.) The inscribed angle $\angle ACB$ is half the same arc (G1.7.4). $\square$
 
 :::theorem thm-tc-converse | Tangent test | tangent test
 Let $A$, $B$, $C$ be points of a circle, $\ell$ a line through $A$, and $X$ a point of $\ell$ on the other side of line $AB$ from $C$. If $\angle XAB=\angle ACB$, then $\ell$ is tangent to the circle at $A$.
 :::
 
-The tangent $t$ at $A$ has a point $X'$ on the same side of $AB$ as $X$, and $\angle X'AB=\angle ACB$ by the {{ref:thm-tc}}. Two rays from $A$ on the same side of line $AB$ making the same angle with ray $AB$ coincide, so $\ell=t$.
+__Proof.__ The tangent $t$ at $A$ has a point $X'$ on the same side of $AB$ as $X$, and $\angle X'AB=\angle ACB$ by the {{ref:thm-tc}}. Two rays from $A$ on the same side of line $AB$ making the same angle with ray $AB$ coincide, so $\ell=t$. $\square$
 
 {{item:ex-vertex}}
 
@@ -99,7 +101,7 @@ If chords $AC$ and $BD$ of a circle of radius $R$ cross at right angles, with $A
 $$AB^2+CD^2=BC^2+DA^2=4R^2.$$
 :::
 
-The arcs: $90^\circ=\angle APB=\tfrac12(\overset{\frown}{AB}+\overset{\frown}{CD})$, and the four arcs add to $360^\circ$. The lengths: let $A'$ be the point diametrically opposite $A$ ({{ref:fig:perpendicular-chords}}). The arc $A'B$ is $180^\circ-\overset{\frown}{AB}=\overset{\frown}{CD}$, and equal arcs have equal chords, so $A'B=CD$. Triangle $ABA'$ has a right angle at $B$ (an angle in a semicircle), so $AB^2+CD^2=AB^2+A'B^2=AA'^2=4R^2$. The same argument works for $BC$ and $DA$.
+__Proof.__ The arcs: $90^\circ=\angle APB=\tfrac12(\overset{\frown}{AB}+\overset{\frown}{CD})$, and the four arcs add to $360^\circ$. The lengths: let $A'$ be the point diametrically opposite $A$ ({{ref:fig:perpendicular-chords}}). The arc $A'B$ is $180^\circ-\overset{\frown}{AB}=\overset{\frown}{CD}$, and equal arcs have equal chords, so $A'B=CD$. Triangle $ABA'$ has a right angle at $B$ (an angle in a semicircle), so $AB^2+CD^2=AB^2+A'B^2=AA'^2=4R^2$. The same argument works for $BC$ and $DA$. $\square$
 
 {{fig:perpendicular-chords}}
 
@@ -122,13 +124,15 @@ Let lines $AB$ and $CD$ meet at a point $P$ outside both segments, with $A$ betw
 
 {{fig:secant-tests}}
 
-The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$ share the angle at $P$ ({{ref:fig:secant-tests}}, left), so they are similar (SAS), and $\angle PAC=\angle PDB$. The angle $\angle PAC$ is the exterior angle of quadrilateral $ABDC$ at $A$, and $\angle PDB=\angle CDB$ is its interior angle at the opposite vertex $D$. By the exterior-angle test (Section G2.3.3), the quadrilateral is cyclic.
+__Proof.__ The equation says $\dfrac{PA}{PD}=\dfrac{PC}{PB}$, and triangles $PAC$ and $PDB$ share the angle at $P$ ({{ref:fig:secant-tests}}, left), so they are similar (SAS), and $\angle PAC=\angle PDB$. The angle $\angle PAC$ is the exterior angle of quadrilateral $ABDC$ at $A$, and $\angle PDB=\angle CDB$ is its interior angle at the opposite vertex $D$. By the exterior-angle test (Section G2.3.3), the quadrilateral is cyclic. $\square$
 
 :::theorem thm-tangent-test | Tangent-length test | tangent-length test
 Let $P$ be a point on line $AB$ outside the segment, with $A$ between $P$ and $B$, and let $T$ be a point not on the line with $PT^2=PA\cdot PB$. Then $PT$ is tangent at $T$ to the circle through $A$, $B$, $T$.
 :::
 
-The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}. Read in the other direction, the same triangles prove the tangent–secant theorem of Chapter G2.2: if $PT$ is tangent at $T$, the {{ref:thm-tc}} gives $\angle PTA=\angle TBA=\angle PBT$, so triangles $PTA$ and $PBT$ are similar and $PT^2=PA\cdot PB$.
+__Proof.__ The equation says $\dfrac{PT}{PA}=\dfrac{PB}{PT}$, and triangles $PTA$ and $PBT$ share the angle at $P$ ({{ref:fig:secant-tests}}, right), so they are similar and $\angle PTA=\angle PBT=\angle ABT$. That is the angle between line $PT$ and chord $TA$. Since $A$ lies between $P$ and $B$, the points $P$ and $B$ are on opposite sides of line $TA$, so $\angle ABT$ is the inscribed angle on $TA$ from the other side, and $PT$ is tangent by the {{ref:thm-tc-converse}}. $\square$
+
+Read in the other direction, the same triangles prove the tangent–secant theorem of Chapter G2.2: if $PT$ is tangent at $T$, the {{ref:thm-tc}} gives $\angle PTA=\angle TBA=\angle PBT$, so triangles $PTA$ and $PBT$ are similar and $PT^2=PA\cdot PB$.
 
 ### One statement with signs
 
@@ -184,7 +188,10 @@ Chapter G2.5 replaces many of these angle chases with single equations among len
 
 ### Reference cards
 
-Short reference versions: [[tangent-chord-angle]], [[cyclic-perpendicular-diagonals]], [[concyclicity-tests]] and [[power-of-a-point]].`
+- [[tangent-chord-angle]] The angle between a tangent and a chord equals the inscribed angle on the other side.
+- [[cyclic-perpendicular-diagonals]] Arcs and lengths when two chords meet at a right angle.
+- [[concyclicity-tests]] Choosing the test that shows four points are concyclic.
+- [[power-of-a-point]] Equal products of lengths as a test for concyclic points.`
   },
   items: {
     "open-choose": {
@@ -402,7 +409,7 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
     },
     "p-gmy24": {
       hints: [
-        String.raw`Is $DE$ parallel to $CA$? Look at the tangent–chord angle at $D$.`
+        String.raw`Is $DE$ parallel to $CA$? Which angle at $D$ could be compared with $\angle ACB$?`
       ],
       kind: "practice", slug: "2024-girls-in-math-at-yale-individual-9",
       answer: "231", prompt: "Enter the perimeter.",
@@ -485,7 +492,7 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.`
     },
     "ch-hmmt14": {
       hints: [
-        String.raw`Is $ABCD$ cyclic? Compare the angles at $A$ and $B$. Where does the mirror image of $A$ in line $CD$ lie?`
+        String.raw`Is $ABCD$ cyclic? If not, is there a point that sees $CD$ as $A$ does, but from the other side?`
       ],
       kind: "practice", slug: "2014-hmmt-february-geometry-4",
       answer: "28", prompt: String.raw`Enter $\angle ACD$ in degrees.`,

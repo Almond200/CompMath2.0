@@ -107,7 +107,7 @@ The __dot product__ of the vectors $\mathbf u=(u_1,u_2)$ and $\mathbf v=(v_1,v_2
 Let $\mathbf u$ and $\mathbf v$ be nonzero vectors and $\theta$ the angle between them, with $0^\circ\le\theta\le180^\circ$. Then $\mathbf u\cdot\mathbf v=|\mathbf u|\,|\mathbf v|\cos\theta$.
 :::
 
-When $\mathbf u$ and $\mathbf v$ are not parallel they span a genuine triangle, and the computation above is the proof. When they are parallel, $\mathbf v=k\mathbf u$, and directly $\mathbf u\cdot\mathbf v=k|\mathbf u|^2$, which is $|\mathbf u|\,|\mathbf v|\cos0^\circ$ if $k>0$ and $|\mathbf u|\,|\mathbf v|\cos180^\circ$ if $k<0$.
+__Proof.__ When $\mathbf u$ and $\mathbf v$ are not parallel they span a genuine triangle, and the computation above is the proof. When they are parallel, $\mathbf v=k\mathbf u$, and directly $\mathbf u\cdot\mathbf v=k|\mathbf u|^2$, which is $|\mathbf u|\,|\mathbf v|\cos0^\circ$ if $k>0$ and $|\mathbf u|\,|\mathbf v|\cos180^\circ$ if $k<0$. $\square$
 
 The two descriptions do different jobs: the coordinate form computes, and the angle form interprets. Together they give
 - angles from coordinates: $\cos\theta=\dfrac{\mathbf u\cdot\mathbf v}{|\mathbf u|\,|\mathbf v|}$;
@@ -224,7 +224,7 @@ Let $\mathbf u$ and $\mathbf v$ be nonzero vectors, and $\theta$ the angle from 
 - $\det(\mathbf u,\mathbf v)=0$ exactly when $\mathbf u$ and $\mathbf v$ are parallel.
 :::
 
-For the proof, the direction of $\mathbf u^\perp$ is $90^\circ$ counterclockwise from that of $\mathbf u$, so the directions of $\mathbf u^\perp$ and $\mathbf v$ differ by $\theta-90^\circ$. By the {{ref:thm-dot}}, $\det(\mathbf u,\mathbf v)=\mathbf u^\perp\cdot\mathbf v=|\mathbf u|\,|\mathbf v|\cos(\theta-90^\circ)=|\mathbf u|\,|\mathbf v|\sin\theta$ (a cosine does not depend on the direction in which an angle is measured). The area of the triangle is $\frac12|\mathbf u|\,|\mathbf v|\,|\sin\theta|$ (Chapter G2.7). The sign of $\sin\theta$ is the orientation, and $\sin\theta=0$ exactly when $\theta$ is $0^\circ$ or $180^\circ$.
+__Proof.__ The direction of $\mathbf u^\perp$ is $90^\circ$ counterclockwise from that of $\mathbf u$, so the directions of $\mathbf u^\perp$ and $\mathbf v$ differ by $\theta-90^\circ$. By the {{ref:thm-dot}}, $\det(\mathbf u,\mathbf v)=\mathbf u^\perp\cdot\mathbf v=|\mathbf u|\,|\mathbf v|\cos(\theta-90^\circ)=|\mathbf u|\,|\mathbf v|\sin\theta$ (a cosine does not depend on the direction in which an angle is measured). The area of the triangle is $\frac12|\mathbf u|\,|\mathbf v|\,|\sin\theta|$ (Chapter G2.7). The sign of $\sin\theta$ is the orientation, and $\sin\theta=0$ exactly when $\theta$ is $0^\circ$ or $180^\circ$. $\square$
 
 For a triangle $ABC$ anywhere, take the sides from $A$: $[ABC]=\frac12|\det(B-A,\,C-A)|$, and the sign says whether $A\to B\to C$ runs counterclockwise. In particular $A$, $B$, $C$ are collinear exactly when $\det(B-A,\,C-A)=0$, a test with no division and no special case for vertical lines.
 
@@ -248,13 +248,13 @@ Each term used only two consecutive vertices, so the sum makes sense for any num
 Let $P_1P_2\cdots P_n$ be a polygon whose sides do not cross, with vertices $P_i=(x_i,y_i)$ listed in order around it, and let $P_{n+1}=P_1$. Its area is $\frac12\left|\sum_{i=1}^n\det(P_i,P_{i+1})\right|$, where $\det(P_i,P_{i+1})=x_iy_{i+1}-x_{i+1}y_i$, and the sum is positive exactly when the vertices are listed counterclockwise.
 :::
 
-__The sum does not depend on the origin.__ Moving the origin to a point $Q$ replaces each term by
+__Proof.__ __The sum does not depend on the origin.__ Moving the origin to a point $Q$ replaces each term by
 $$\begin{aligned}\det(P_i-Q,\,P_{i+1}-Q)&=\det(P_i,P_{i+1})\\&\quad-\det(Q,\,P_{i+1}-P_i),\end{aligned}$$
 which follows by expanding and using $\det(Q,Q)=0$. The extra terms add to $-\det\left(Q,\sum(P_{i+1}-P_i)\right)=-\det(Q,\mathbf 0)=0$, because the sides of a closed polygon add to the zero vector.
 
 __Convex polygons.__ For a convex polygon listed counterclockwise, put the origin inside. The triangles $OP_iP_{i+1}$ tile the polygon and are all counterclockwise, so each term is twice the area of one of them.
 
-__Other polygons.__ A polygon with more than three sides that is not convex can be cut, along a diagonal lying inside it, into two polygons with fewer sides. List both pieces in the same rotational sense as the whole. The diagonal is traversed once in each direction, and $\det(X,Y)+\det(Y,X)=0$, so the two sums add to the sum for the whole polygon. Induction on the number of sides finishes the proof. Listing the vertices clockwise reverses every term, which the absolute value absorbs.
+__Other polygons.__ A polygon with more than three sides that is not convex can be cut, along a diagonal lying inside it, into two polygons with fewer sides. List both pieces in the same rotational sense as the whole. The diagonal is traversed once in each direction, and $\det(X,Y)+\det(Y,X)=0$, so the two sums add to the sum for the whole polygon. Induction on the number of sides finishes the proof. Listing the vertices clockwise reverses every term, which the absolute value absorbs. $\square$
 
 The signed version is the useful one in arguments: regions can be added and subtracted without checking how each is listed, as long as all are listed the same way. Only the final answer takes the absolute value.
 
@@ -308,8 +308,8 @@ Let $G$ be the centroid of triangle $ABC$, with side lengths $a$, $b$, $c$. For 
 $PA^2+PB^2+PC^2=3PG^2+GA^2+GB^2+GC^2$, and $GA^2+GB^2+GC^2=\frac13\left(a^2+b^2+c^2\right)$.
 :::
 
-With $G$ as origin, $\sum|P-A|^2=\sum\left(|P|^2-2P\cdot A+|A|^2\right)=3|P|^2-2P\cdot(A+B+C)+\sum|A|^2$, and the middle term is $0$. That is the first formula, since $|P|=PG$ and $|A|=GA$. For the second, $0=|A+B+C|^2=\sum|A|^2+2(A\cdot B+B\cdot C+C\cdot A)$, while
-$$\begin{aligned}a^2+b^2+c^2&=|B-C|^2+|C-A|^2+|A-B|^2\\&=2\textstyle\sum|A|^2-2(A\cdot B+B\cdot C+C\cdot A)\\&=3\textstyle\sum|A|^2.\end{aligned}$$
+__Proof.__ With $G$ as origin, $\sum|P-A|^2=\sum\left(|P|^2-2P\cdot A+|A|^2\right)=3|P|^2-2P\cdot(A+B+C)+\sum|A|^2$, and the middle term is $0$. That is the first formula, since $|P|=PG$ and $|A|=GA$. For the second, $0=|A+B+C|^2=\sum|A|^2+2(A\cdot B+B\cdot C+C\cdot A)$, while
+$$\begin{aligned}a^2+b^2+c^2&=|B-C|^2+|C-A|^2+|A-B|^2\\&=2\textstyle\sum|A|^2-2(A\cdot B+B\cdot C+C\cdot A)\\&=3\textstyle\sum|A|^2.\qquad\square\end{aligned}$$
 So $PA^2+PB^2+PC^2$ is smallest exactly at $P=G$, and the points where it takes a fixed larger value form a circle about $G$.
 
 __The circumcenter as origin.__ Then $|A|=|B|=|C|=R$, and every dot product of two vertices is a side length in disguise: from $c^2=|A-B|^2=2R^2-2A\cdot B$,
@@ -368,7 +368,13 @@ Chapter G2.14 uses the same operations in three dimensions, where the determinan
 
 ### Reference cards
 
-Short reference versions: [[vector-dot-product]], [[vector-projection]], [[determinant-geometric]], [[shoelace-formula]], [[varignons-theorem]], [[leibniz-formula]] and [[vector-bash]].`
+- [[vector-dot-product]] The dot product, lengths, angles and perpendicularity.
+- [[vector-projection]] The projection of one vector onto another, and distances from it.
+- [[determinant-geometric]] The determinant as an oriented area and a test for collinearity.
+- [[shoelace-formula]] The area of a polygon from the coordinates of its vertices.
+- [[varignons-theorem]] The midpoints of any quadrilateral form a parallelogram.
+- [[leibniz-formula]] Sums of squared distances to points, through their centroid.
+- [[vector-bash]] Choosing an origin that makes a vector proof short.`
   },
   items: {
     "c-open": {

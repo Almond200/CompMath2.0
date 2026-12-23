@@ -33,9 +33,9 @@ Let $f(x)=ax^2+bx+c$ with $a\ne0$, and let $\Delta=b^2-4ac$.
 In every form the leading coefficient is the same $a$.
 :::
 
-Part 1 is completing the square:
+__Proof.__ Part 1 is completing the square:
 $$ax^2+bx+c=a\left(x+\frac b{2a}\right)^2+c-\frac{b^2}{4a},$$
-and $c-\dfrac{b^2}{4a}=-\dfrac{\Delta}{4a}$. For part 2, if $\Delta\ge0$ the quadratic formula (A1.5) gives real roots with $r_1+r_2=-\frac ba$ and $r_1r_2=\frac ca$, so $a(x-r_1)(x-r_2)=ax^2-a(r_1+r_2)x+ar_1r_2=ax^2+bx+c$. If $\Delta<0$, part 1 gives $a\,f(x)=a^2(x-h)^2-\frac{\Delta}4>0$ for every $x$, so $f$ has no root, while a real factored form has the roots $r_1$ and $r_2$. For part 3, $f(x)-k$ has leading coefficient $a$ and the roots $p$ and $q$, so by part 2 it equals $a(x-p)(x-q)$. Its coefficient of $x$ is $-a(p+q)$, so $h=-\frac b{2a}=\frac{p+q}2$.
+and $c-\dfrac{b^2}{4a}=-\dfrac{\Delta}{4a}$. For part 2, if $\Delta\ge0$ the quadratic formula (A1.5) gives real roots with $r_1+r_2=-\frac ba$ and $r_1r_2=\frac ca$, so $a(x-r_1)(x-r_2)=ax^2-a(r_1+r_2)x+ar_1r_2=ax^2+bx+c$. If $\Delta<0$, part 1 gives $a\,f(x)=a^2(x-h)^2-\frac{\Delta}4>0$ for every $x$, so $f$ has no root, while a real factored form has the roots $r_1$ and $r_2$. For part 3, $f(x)-k$ has leading coefficient $a$ and the roots $p$ and $q$, so by part 2 it equals $a(x-p)(x-q)$. Its coefficient of $x$ is $-a(p+q)$, so $h=-\frac b{2a}=\frac{p+q}2$. $\square$
 
 Each form makes something visible.
 
@@ -81,7 +81,7 @@ Let $f(x)=a(x-h)^2+k$ with $a>0$.
 For $a<0$ every inequality between values is reversed: $f$ increases up to $h$ and decreases after it, its greatest value is $k$, and the input nearer the axis gives the larger value.
 :::
 
-Write $f(x)=a\,|x-h|^2+k$. The function $d\mapsto ad^2$ is increasing for $d\ge0$, so $f(u)<f(v)$ exactly when $|u-h|<|v-h|$ (Section A2.5.1): that is part 2. On $[h,\infty)$, $|x-h|=x-h$ is increasing, so $f$ is increasing there; on $(-\infty,h]$, $|x-h|=h-x$ is decreasing, so $f$ is decreasing (the composition rule, Section A2.5.1). Every value is at least $k$, with equality only at $h$, and $f(h+t)=at^2+k$ exceeds any given number for large $t$. For $a<0$, apply this to $-f$.
+__Proof.__ Write $f(x)=a\,|x-h|^2+k$. The function $d\mapsto ad^2$ is increasing for $d\ge0$, so $f(u)<f(v)$ exactly when $|u-h|<|v-h|$ (Section A2.5.1): that is part 2. On $[h,\infty)$, $|x-h|=x-h$ is increasing, so $f$ is increasing there; on $(-\infty,h]$, $|x-h|=h-x$ is decreasing, so $f$ is decreasing (the composition rule, Section A2.5.1). Every value is at least $k$, with equality only at $h$, and $f(h+t)=at^2+k$ exceeds any given number for large $t$. For $a<0$, apply this to $-f$. $\square$
 
 {{item:c-compare}}
 
@@ -93,7 +93,7 @@ Let $f(x)=a(x-h)^2+k$ with $a>0$, on an interval $[m,n]$.
 2. The greatest value is the value at the endpoint farther from $h$ (at both, if they are equally far).
 :::
 
-By {{ref:thm-vertex}}, part 2, the least value on $[m,n]$ is taken at the point of the interval nearest to $h$, and the greatest at the point farthest from $h$. The nearest point is $h$ itself if it lies in the interval and the nearer endpoint if not; the farthest point is always an endpoint. For $a<0$ the two parts exchange roles.
+__Proof.__ By {{ref:thm-vertex}}, part 2, the least value on $[m,n]$ is taken at the point of the interval nearest to $h$, and the greatest at the point farthest from $h$. The nearest point is $h$ itself if it lies in the interval and the nearer endpoint if not; the farthest point is always an endpoint. For $a<0$ the two parts exchange roles. $\square$
 
 {{item:c-interval}}
 
@@ -130,7 +130,7 @@ Let $f(x)=ax^2+bx+c$ with $a>0$, let $h=-\dfrac b{2a}$, and let $m<n$.
 For $a<0$, apply the theorem to $-f$, which has the same roots.
 :::
 
-For part 1, if $f(m)<0$ then $f(h)\le f(m)<0$ ({{ref:thm-vertex}}), so $\Delta=-4a\,f(h)>0$ and there are two real roots; and $f(m)=a(m-r_1)(m-r_2)<0$ makes the two factors of opposite signs, so $r_1<m<r_2$. Conversely, $r_1<m<r_2$ makes the factors of opposite signs, so $f(m)<0$. For part 2, if $m<r_1\le r_2$ then $\Delta\ge0$, $h=\frac{r_1+r_2}2>m$, and $f(m)>0$ because both factors are negative. Conversely, $\Delta\ge0$ gives real roots, and $f(m)>0$ means $m$ is neither a root nor between the roots (part 1), so $m$ is less than both or greater than both; since their midpoint $h$ is greater than $m$, it is less than both. For part 3, say $f(m)<0<f(n)$. By part 1, $r_1<m<r_2$, and $n$ is not in $[r_1,r_2]$; as $n>m>r_1$, we get $n>r_2$. So $r_2$ lies in $(m,n)$ and $r_1$ does not. The case $f(m)>0>f(n)$ is the same with the roles of $r_1$ and $r_2$ exchanged.
+__Proof.__ For part 1, if $f(m)<0$ then $f(h)\le f(m)<0$ ({{ref:thm-vertex}}), so $\Delta=-4a\,f(h)>0$ and there are two real roots; and $f(m)=a(m-r_1)(m-r_2)<0$ makes the two factors of opposite signs, so $r_1<m<r_2$. Conversely, $r_1<m<r_2$ makes the factors of opposite signs, so $f(m)<0$. For part 2, if $m<r_1\le r_2$ then $\Delta\ge0$, $h=\frac{r_1+r_2}2>m$, and $f(m)>0$ because both factors are negative. Conversely, $\Delta\ge0$ gives real roots, and $f(m)>0$ means $m$ is neither a root nor between the roots (part 1), so $m$ is less than both or greater than both; since their midpoint $h$ is greater than $m$, it is less than both. For part 3, say $f(m)<0<f(n)$. By part 1, $r_1<m<r_2$, and $n$ is not in $[r_1,r_2]$; as $n>m>r_1$, we get $n>r_2$. So $r_2$ lies in $(m,n)$ and $r_1$ does not. The case $f(m)>0>f(n)$ is the same with the roles of $r_1$ and $r_2$ exchanged. $\square$
 
 {{fig:between}}
 
@@ -163,7 +163,7 @@ Let $f(x)=ax^2+bx+c$ with integers $a\ne0$, $b$, $c$.
 2. If $a=1$ and one root is an integer, so is the other.
 :::
 
-The roots are $\dfrac{-b\pm\sqrt\Delta}{2a}$, which are rational exactly when $\sqrt\Delta$ is rational, and the square root of a nonnegative integer is rational only when the integer is a perfect square (N1). For part 2, the two roots add up to the integer $-b$.
+__Proof.__ The roots are $\dfrac{-b\pm\sqrt\Delta}{2a}$, which are rational exactly when $\sqrt\Delta$ is rational, and the square root of a nonnegative integer is rational only when the integer is a perfect square (N1). For part 2, the two roots add up to the integer $-b$. $\square$
 
 Three methods do most of the work.
 
@@ -188,9 +188,9 @@ For $f(x)=ax^2+bx+c$ with real coefficients, the following are equivalent:
 3. $2a$, $a+b$ and $c$ are integers.
 :::
 
-Statement 1 gives 2 at once. From 2, $c=f(0)$, $a+b=f(1)-f(0)$ and $2a=f(1)+f(-1)-2f(0)$ are integers. From 3,
+__Proof.__ Statement 1 gives 2 at once. From 2, $c=f(0)$, $a+b=f(1)-f(0)$ and $2a=f(1)+f(-1)-2f(0)$ are integers. From 3,
 $$f(n)=2a\cdot\frac{n(n-1)}2+(a+b)n+c,$$
-and $\frac{n(n-1)}2$ is an integer because one of $n$ and $n-1$ is even.
+and $\frac{n(n-1)}2$ is an integer because one of $n$ and $n-1$ is even. $\square$
 
 {{item:c-intval}}
 
@@ -219,7 +219,7 @@ The quadratic $x^2+x+41$ is prime at $x=0,1,\dots,39$, but $40^2+40+41=41^2$. No
 Let $f(x)=ax^2+bx+c$ with real coefficients and $\Delta=b^2-4ac$. Then $f(x)\ge0$ for every real $x$ exactly when either $a>0$ and $\Delta\le0$, or $a=b=0$ and $c\ge0$. When $a>0$, $f(x)>0$ for every $x$ exactly when $\Delta<0$.
 :::
 
-If $a=0$, then $f(x)=bx+c$, which takes negative values unless $b=0$, and then $f=c$. If $a<0$, then $f(h+t)=at^2+f(h)$ is negative for large $t$. If $a>0$, the least value of $f$ is $f(h)=-\frac{\Delta}{4a}$ ({{ref:thm-vertex}}), which is at least $0$ exactly when $\Delta\le0$ and positive exactly when $\Delta<0$.
+__Proof.__ If $a=0$, then $f(x)=bx+c$, which takes negative values unless $b=0$, and then $f=c$. If $a<0$, then $f(h+t)=at^2+f(h)$ is negative for large $t$. If $a>0$, the least value of $f$ is $f(h)=-\frac{\Delta}{4a}$ ({{ref:thm-vertex}}), which is at least $0$ exactly when $\Delta\le0$ and positive exactly when $\Delta<0$. $\square$
 
 Two uses recur.
 
@@ -279,7 +279,10 @@ Chapter A2.7 studies functions whose rule changes from one part of the line to a
 
 ### Reference cards
 
-Short reference versions: [[vertex-form]], [[quadratic-root-location]], [[quadratic-perfect-square]] and [[vietas-quadratic]].`
+- [[vertex-form]] The vertex of a parabola and the least or greatest value it gives.
+- [[quadratic-root-location]] Placing the roots of a quadratic by its sign at a number.
+- [[quadratic-perfect-square]] A quadratic in an integer that must be a perfect square.
+- [[vietas-quadratic]] The sum and product of the roots, read from the coefficients.`
   },
   items: {
     "open-equal": {

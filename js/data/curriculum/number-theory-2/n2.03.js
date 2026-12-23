@@ -30,7 +30,7 @@ Chapter N2.2 looked at the powers of one residue at a time. This chapter looks a
 If $p$ is prime, then $x^2\equiv1\pmod p$ exactly when $x\equiv1$ or $x\equiv-1\pmod p$.
 :::
 
-__Proof.__ $x^2\equiv1$ means $p\mid(x-1)(x+1)$, and a prime dividing a product divides a factor.
+__Proof.__ $x^2\equiv1$ means $p\mid(x-1)(x+1)$, and a prime dividing a product divides a factor. $\square$
 
 :::theorem thm-wilson | Wilson's theorem | Wilson's theorem
 If $p$ is prime, then $(p-1)!\equiv-1\pmod p$. Conversely, if $n>1$ and $(n-1)!\equiv-1\pmod n$, then $n$ is prime.
@@ -38,7 +38,9 @@ If $p$ is prime, then $(p-1)!\equiv-1\pmod p$. Conversely, if $n>1$ and $(n-1)!\
 
 __Proof.__ For $p=2$, $1!\equiv-1\pmod 2$. For odd $p$, each of $1,2,\dots,p-1$ has a unique inverse among them (N2.1.1). By {{ref:lem-selfinv}} only $1$ and $p-1$ are their own inverses, so $2,3,\dots,p-2$ split into pairs $\{x,x^{-1}\}$ with product $1$. Hence $(p-1)!\equiv1\cdot(p-1)\equiv-1$.
 
-For the converse, suppose $n$ is composite, with a divisor $d$, $1<d<n$. Then $d$ is one of the factors of $(n-1)!$, so $d\mid(n-1)!$. If also $n\mid(n-1)!+1$, then $d\mid(n-1)!+1$, and $d$ would divide $1$. In fact $(n-1)!\equiv0\pmod n$ for every composite $n>4$; the one exception is $3!\equiv2\pmod4$.
+For the converse, suppose $n$ is composite, with a divisor $d$, $1<d<n$. Then $d$ is one of the factors of $(n-1)!$, so $d\mid(n-1)!$. If also $n\mid(n-1)!+1$, then $d\mid(n-1)!+1$, and $d$ would divide $1$. $\square$
+
+In fact $(n-1)!\equiv0\pmod n$ for every composite $n>4$; the one exception is $3!\equiv2\pmod4$.
 
 {{item:c-wil12}}
 
@@ -75,7 +77,7 @@ so $2$ has order $12$. Its square $4$ runs through every second term and returns
 If $\operatorname{ord}_m(a)=d$, then $\operatorname{ord}_m\!\left(a^k\right)=\dfrac d{\gcd(d,k)}$ for every $k\ge1$.
 :::
 
-__Proof.__ By the order divisibility theorem (N2.2.3), $\left(a^k\right)^j=a^{kj}\equiv1$ exactly when $d\mid kj$. Write $g=\gcd(d,k)$; then $d\mid kj$ exactly when $\frac dg\mid\frac kg\,j$, and since $\frac dg$ and $\frac kg$ are coprime, exactly when $\frac dg\mid j$. The smallest such $j$ is $\frac dg$.
+__Proof.__ By the order divisibility theorem (N2.2.3), $\left(a^k\right)^j=a^{kj}\equiv1$ exactly when $d\mid kj$. Write $g=\gcd(d,k)$; then $d\mid kj$ exactly when $\frac dg\mid\frac kg\,j$, and since $\frac dg$ and $\frac kg$ are coprime, exactly when $\frac dg\mid j$. The smallest such $j$ is $\frac dg$. $\square$
 
 In particular $a^k$ has the same order $d$ as $a$ exactly when $\gcd(k,d)=1$, and every order that occurs among the powers of $a$ is a divisor of $d$.
 
@@ -89,7 +91,7 @@ Orders control which primes can divide $a^n-1$ or $a^n+1$. If a prime $q\nmid a$
 Let $q$ be an odd prime with $q\mid a^{2^k}+1$. Then $\operatorname{ord}_q(a)=2^{k+1}$, and so $q\equiv1\pmod{2^{k+1}}$.
 :::
 
-__Proof.__ From $a^{2^k}\equiv-1$, squaring gives $a^{2^{k+1}}\equiv1$, so the order divides $2^{k+1}$. If it divided $2^k$, then $a^{2^k}\equiv1$, and $-1\equiv1$ would force $q=2$. So the order is exactly $2^{k+1}$, which divides $q-1$.
+__Proof.__ From $a^{2^k}\equiv-1$, squaring gives $a^{2^{k+1}}\equiv1$, so the order divides $2^{k+1}$. If it divided $2^k$, then $a^{2^k}\equiv1$, and $-1\equiv1$ would force $q=2$. So the order is exactly $2^{k+1}$, which divides $q-1$. $\square$
 
 {{item:ex-aime19}}
 
@@ -132,7 +134,7 @@ To check that $g$ is a primitive root, one does not need all $p-2$ powers.
 Let $p$ be prime and $p\nmid g$. Then $g$ is a primitive root modulo $p$ if and only if $g^{(p-1)/q}\not\equiv1\pmod p$ for every prime $q$ dividing $p-1$.
 :::
 
-__Proof.__ If $g$ is a primitive root, no exponent below $p-1$ gives $1$. Conversely, if $\operatorname{ord}_p(g)=d<p-1$, then $d$ is a proper divisor of $p-1$, so $\frac{p-1}d$ has a prime factor $q$, and $d\mid\frac{p-1}q$; then $g^{(p-1)/q}\equiv1$.
+__Proof.__ If $g$ is a primitive root, no exponent below $p-1$ gives $1$. Conversely, if $\operatorname{ord}_p(g)=d<p-1$, then $d$ is a proper divisor of $p-1$, so $\frac{p-1}d$ has a prime factor $q$, and $d\mid\frac{p-1}q$; then $g^{(p-1)/q}\equiv1$. $\square$
 
 {{item:ex-pr23}}
 
@@ -164,7 +166,7 @@ Write $x=g^t$ and $a=g^s$. Then $x^k\equiv a$ becomes the linear congruence $kt\
 Let $p$ be prime, $p\nmid a$, and $e=\gcd(k,p-1)$. The congruence $x^k\equiv a\pmod p$ has exactly $e$ solutions if $e\mid\operatorname{ind}_ga$, and none otherwise. In particular $x^k\equiv1$ has exactly $e$ solutions, there are $\frac{p-1}e$ nonzero $k$-th powers modulo $p$, and if $\gcd(k,p-1)=1$ every residue has exactly one $k$-th root.
 :::
 
-__Proof.__ A solution is a unit, $x=g^t$, so the solutions correspond to the solutions $t$ modulo $p-1$ of $kt\equiv\operatorname{ind}a$, which number $e$ or $0$ by N2.1.2. For $a=1$ the index is $0$ and $e\mid0$. The nonzero $k$-th powers are the $a$ with $e\mid\operatorname{ind}a$: one index in every $e$. The residue $x\equiv0$ is a solution only of $x^k\equiv0$, and is counted separately.
+__Proof.__ A solution is a unit, $x=g^t$, so the solutions correspond to the solutions $t$ modulo $p-1$ of $kt\equiv\operatorname{ind}a$, which number $e$ or $0$ by N2.1.2. For $a=1$ the index is $0$ and $e\mid0$. The nonzero $k$-th powers are the $a$ with $e\mid\operatorname{ind}a$: one index in every $e$. The residue $x\equiv0$ is a solution only of $x^k\equiv0$, and is counted separately. $\square$
 
 {{item:ex-x3}}
 
@@ -179,7 +181,7 @@ Let $p$ be prime and $k\ge1$. Then
 $$\begin{aligned}&1^k+2^k+\dots+(p-1)^k\\&\qquad\equiv\begin{cases}-1&\text{if }(p-1)\mid k,\\0&\text{otherwise}\end{cases}\pmod p.\end{aligned}$$
 :::
 
-__Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv-1$ of them. Otherwise take a primitive root $g$; then $g^k\not\equiv1$. Multiplying the residues $1,\dots,p-1$ by $g$ only reorders them, so the sum $S$ satisfies $g^kS\equiv S$, that is $\left(g^k-1\right)S\equiv0$, and canceling the unit $g^k-1$ gives $S\equiv0$.
+__Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv-1$ of them. Otherwise take a primitive root $g$; then $g^k\not\equiv1$. Multiplying the residues $1,\dots,p-1$ by $g$ only reorders them, so the sum $S$ satisfies $g^kS\equiv S$, that is $\left(g^k-1\right)S\equiv0$, and canceling the unit $g^k-1$ gives $S\equiv0$. $\square$
 
 ### Practice
 
@@ -198,7 +200,7 @@ __Proof.__ If $(p-1)\mid k$, each term is $1$ by Fermat and there are $p-1\equiv
 Let $m>2$ and let $s$ be the number of solutions of $x^2\equiv1\pmod m$. The product of all units modulo $m$ is $\equiv-1$ if $s=2$ and $\equiv1$ if $s>2$.
 :::
 
-__Proof.__ Units that are not their own inverses pair off with product $1$, as in Wilson's theorem, so the product of all units is the product of the $s$ solutions of $x^2\equiv1$. These pair off as $\{x,-x\}$: $-x$ is also a solution, and $x\not\equiv-x$, since $2x\equiv0$ would make $x\equiv\frac m2$ (or $0$), which is not a unit for $m>2$. Each pair has product $-x^2\equiv-1$, so the product is $(-1)^{s/2}$. By N2.1.6, $s$ is the product of the counts for the prime powers of $m$: $2$ for each odd prime power, $1,2,4$ for $2,4,2^j$ ($j\ge3$). So $s$ is a power of $2$, and if $s>2$ then $\frac s2$ is even.
+__Proof.__ Units that are not their own inverses pair off with product $1$, as in Wilson's theorem, so the product of all units is the product of the $s$ solutions of $x^2\equiv1$. These pair off as $\{x,-x\}$: $-x$ is also a solution, and $x\not\equiv-x$, since $2x\equiv0$ would make $x\equiv\frac m2$ (or $0$), which is not a unit for $m>2$. Each pair has product $-x^2\equiv-1$, so the product is $(-1)^{s/2}$. By N2.1.6, $s$ is the product of the counts for the prime powers of $m$: $2$ for each odd prime power, $1,2,4$ for $2,4,2^j$ ($j\ge3$). So $s$ is a power of $2$, and if $s>2$ then $\frac s2$ is even. $\square$
 
 So the product is $-1$ exactly when $s=2$, that is for $m=4$, $p^j$ and $2p^j$ ($p$ an odd prime); for every other $m>2$ it is $1$.
 
@@ -244,7 +246,10 @@ Chapter N2.4 counts the units, $\varphi(m)$, and names the number of primitive r
 
 ### Reference cards
 
-Short reference versions: [[wilsons-theorem]], [[multiplicative-order]], [[primitive-roots]] and [[fermats-little-theorem]].`
+- [[wilsons-theorem]] $(p-1)!\equiv-1\pmod p$, by pairing each residue with its inverse.
+- [[multiplicative-order]] The order of a power, $\frac d{\gcd(d,k)}$.
+- [[primitive-roots]] A residue whose powers run through every unit modulo a prime.
+- [[fermats-little-theorem]] The exponent $p-1$, which every order modulo $p$ divides.`
   },
   items: {
     "open-wil": {
@@ -551,7 +556,7 @@ The values are $n=1,2,10,77$, with sum $90$.`
     "ch-smt21nt7": {
       kind: "practice", slug: "2021-smt-number-theory-7",
       answer: "3", prompt: "Enter the remainder.",
-      hints: [String.raw`Each $\frac{k}{k+1}$ is $1$ minus a unit fraction. After multiplying through by $30!$, which terms are not multiples of $17$?`],
+      hints: [String.raw`How far is each $\frac{k}{k+1}$ from $1$? After multiplying through by $30!$, which terms are not multiples of $17$?`],
       solution: String.raw`$\sum_{k=1}^{29}\frac k{k+1}=29-\sum_{j=2}^{30}\frac1j$, so the left side is $30-\sum_{j=2}^{30}\frac1j=31-\sum_{j=1}^{30}\frac1j$, and $a=31\cdot30!-\sum_{j=1}^{30}\frac{30!}j$.
 
 Modulo $17$: $30!\equiv0$, and $\frac{30!}j$ still contains the factor $17$ unless $j=17$. So $a\equiv-\frac{30!}{17}$. Now $\frac{30!}{17}=16!\cdot(18\cdot19\cdots30)$ and $18,\dots,30\equiv1,\dots,13$, so $\frac{30!}{17}\equiv16!\cdot13!\equiv-13!$ by Wilson. Hence $a\equiv13!$.

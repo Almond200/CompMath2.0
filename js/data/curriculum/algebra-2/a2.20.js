@@ -319,7 +319,11 @@ A2.21 writes linear rules, such as the turn $z\mapsto(\cos\theta+i\sin\theta)z$ 
 
 ### Reference cards
 
-Short reference versions: [[complex-basics]], [[complex-modulus-argument]], [[de-moivre]], [[roots-of-unity]] and [[roots-unity-distance-product]].`
+- [[complex-basics]] Conjugates, moduli and the powers of $i$.
+- [[complex-modulus-argument]] A complex number fixed by its modulus or its argument.
+- [[de-moivre]] Powers of a complex number, by multiplying its argument.
+- [[roots-of-unity]] The $n$th roots of unity, the corners of a regular polygon, with sum $0$.
+- [[roots-unity-distance-product]] The product of the distances from one root of unity to the others.`
   },
   items: {
     "open-first": {

@@ -209,7 +209,13 @@ This chapter ends Number Theory II. Number Theory III returns to each of its thr
 
 ### Reference cards
 
-Short reference versions: [[inclusion-exclusion]], [[crt]], [[eulers-totient]], [[legendres-formula]], [[lte]], [[number-of-divisors]], [[multiplicative-order]] and [[repeating-decimals]].`
+- [[crt]] Counting in blocks, with the counts multiplied over coprime moduli.
+- [[eulers-totient]] The totient as a count of units inside a larger problem.
+- [[legendres-formula]] Valuations of factorials, settled before residues.
+- [[lte]] Valuations of differences of powers.
+- [[number-of-divisors]] Conditions on exponents, as in the least integer with a given number of divisors.
+- [[multiplicative-order]] Orders that decide periods and remainders.
+- [[repeating-decimals]] Decimal periods as one part of a mixed problem.`
   },
   items: {
     "open-synth": {
@@ -620,7 +626,7 @@ So the answer is $\min(1009,1010)=1009$. Here the $2$s, not the $3$s, run out fi
     "ch-aime93": {
       kind: "practice", slug: "1993-aime-9",
       answer: "118", prompt: "Enter the number.",
-      hints: [String.raw`Label $k$ sits $\frac{k(k+1)}2-1$ steps from label $1$. When do two labels land on the same point, and what does the difference of their positions factor into?`],
+      hints: [String.raw`How many steps from label $1$ is label $k$? When do two labels land on the same point, and what does the difference of their positions factor into?`],
       solution: String.raw`Label $k$ is at position $\frac{k(k+1)}2-1$ modulo $2000$. Labels $k$ and $1993$ coincide when $2000\mid\frac{1993\cdot1994-k(k+1)}2$, that is,
 $$4000=2^5\cdot5^3\mid(1993-k)(1994+k).$$
 The two factors add up to $3987$, which is odd and not a multiple of $5$, so one factor is odd and $5$ divides at most one of them. So $2^5$ divides one factor and $5^3$ one factor. For $1\le k\le1992$ neither factor is $0$ or $4000$, so they are split:

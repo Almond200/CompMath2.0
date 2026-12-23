@@ -47,7 +47,7 @@ Let $AB$ and $CD$ be nonzero ordered segments with scale $k$ and turn $\theta$. 
 $$f(X)=C+kR_\theta(X-A).$$
 :::
 
-Any direct similarity satisfies $f(X)-f(A)=kR_\theta(X-A)$, so it scales every displacement by $k$ and turns it by $\theta$. With $X=B$ this reads $D-C=kR_\theta(B-A)$. Comparing lengths fixes $k$, and comparing directions fixes $\theta$. Then $f(A)=C$ fixes $t$. Conversely, the displayed formula sends $A$ to $C$ and $B$ to $C+(D-C)=D$.
+__Proof.__ Any direct similarity satisfies $f(X)-f(A)=kR_\theta(X-A)$, so it scales every displacement by $k$ and turns it by $\theta$. With $X=B$ this reads $D-C=kR_\theta(B-A)$. Comparing lengths fixes $k$, and comparing directions fixes $\theta$. Then $f(A)=C$ fixes $t$. Conversely, the displayed formula sends $A$ to $C$ and $B$ to $C+(D-C)=D$. $\square$
 
 So a direct similarity is decided by one point and the image of one displacement. In coordinates the fastest route is to find $p$ and $q$ from $D-C$ and $B-A$ and never compute $\theta$ at all.
 
@@ -149,8 +149,8 @@ A spiral similarity about $S$ comes with a partner. If $S$ takes $A$ to $C$ and 
 Let a spiral similarity about $S$ take $A$ to $C$ and $B$ to $D$, where $S$ is none of the four points. Then the spiral similarity about $S$ taking $A$ to $B$ also takes $C$ to $D$. Its scale is $SB/SA$ and its turn is the turn from ray $SA$ to ray $SB$.
 :::
 
-Put $S$ at the origin. The first map gives $C=kR_\theta A$ and $D=kR_\theta B$. Let $g$ be the spiral similarity about $S$ taking $A$ to $B$, so that $B=mR_\varphi A$ with $m=SB/SA$. Rotations about the same point commute, so
-$$\begin{aligned}D&=kR_\theta B=kR_\theta\,mR_\varphi A\\&=mR_\varphi\,kR_\theta A=mR_\varphi C=g(C).\end{aligned}$$
+__Proof.__ Put $S$ at the origin. The first map gives $C=kR_\theta A$ and $D=kR_\theta B$. Let $g$ be the spiral similarity about $S$ taking $A$ to $B$, so that $B=mR_\varphi A$ with $m=SB/SA$. Rotations about the same point commute, so
+$$\begin{aligned}D&=kR_\theta B=kR_\theta\,mR_\varphi A\\&=mR_\varphi\,kR_\theta A=mR_\varphi C=g(C).\qquad\square\end{aligned}$$
 
 The two maps share a center but not, in general, a scale: the first has scale $SC/SA$ and the second $SB/SA$. In a figure the pair shows up as two pairs of similar triangles, $SAC\sim SBD$ and $SAB\sim SCD$, with the same vertex $S$. When a problem hands you one pair, look for the other.
 
@@ -216,7 +216,7 @@ Given ordered segments $AB$ and $CD$, the direct map $f$ of {{ref:direct}} is on
 Let $AB$ and $CD$ be nonzero ordered segments and $f$ the direct similarity taking $A$ to $C$ and $B$ to $D$. The similarities taking $A$ to $C$ and $B$ to $D$ are exactly $f$ and $f\circ\sigma_{AB}$. The image of a point off line $AB$ tells them apart: $f$ keeps it on the same side of the image line as the original is of $AB$, and $f\circ\sigma_{AB}$ puts it on the other side.
 :::
 
-Any similarity $g$ with $g(A)=C$ and $g(B)=D$ gives a map $f^{-1}\circ g$ that fixes $A$ and $B$ and keeps all distances. An isometry fixing two points fixes every point of their line, so it is the identity or the reflection in that line (G2.12.4). Hence $g=f$ or $g=f\circ\sigma_{AB}$.
+__Proof.__ Any similarity $g$ with $g(A)=C$ and $g(B)=D$ gives a map $f^{-1}\circ g$ that fixes $A$ and $B$ and keeps all distances. An isometry fixing two points fixes every point of their line, so it is the identity or the reflection in that line (G2.12.4). Hence $g=f$ or $g=f\circ\sigma_{AB}$. $\square$
 
 An indirect map reverses turns: if a ray turns counterclockwise by $\theta$ to reach another ray, their images are related by a clockwise turn of $\theta$. Two indirect maps therefore make a direct one, since each reverses orientation and the second undoes the reversal.
 
@@ -845,7 +845,7 @@ $$\begin{aligned}&\tfrac12\Big|\det\big(B-C,\ A-C\big)\Big|\\&\;=\tfrac12\Big|\d
       kind: "practice",
       answer: "145",
       slug: "2017-aime-i-15",
-      hints: [String.raw`Fix the vertices on the two legs. Where is the third vertex, and what condition puts it on the hypotenuse?`],
+      hints: [String.raw`Once the vertices on the two legs are chosen, where is the third vertex, and what condition puts it on the hypotenuse?`],
       solution: String.raw`Put the right angle at the origin, the leg of length $5$ along the positive $x$-axis and the leg of length $2\sqrt3$ along the positive $y$-axis. Let the vertices on the legs be $X=(x,0)$ and $Y=(0,y)$. The third vertex $Z$ is the image of $Y$ under the rotation about $X$ by $-60^\circ$:
 $$\begin{aligned}Z&=X+R_{-60^\circ}(Y-X)\\&=\Big(\tfrac x2+\tfrac{\sqrt3}2y,\ \tfrac{\sqrt3}2x+\tfrac y2\Big).\end{aligned}$$
 The hypotenuse is the set of points $(u,v)$ with $\tfrac u5+\tfrac v{2\sqrt3}=1$, and $Z$ lies on it exactly when $7\sqrt3\,x+11y=20\sqrt3$.

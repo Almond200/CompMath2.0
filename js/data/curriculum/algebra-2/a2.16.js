@@ -399,7 +399,13 @@ A2.17 takes $\beta=\alpha$ and $\beta=-\alpha$ in the sum formulas and derives e
 
 ### Reference cards
 
-Short reference versions: [[reduction-identities]], [[pythagorean-identities]], [[common-angle-values]], [[angle-addition]], [[angle-between-lines]], [[harmonic-addition]] and [[square-and-add]].`
+- [[reduction-identities]] Bringing any angle back to an acute one, with signs by quadrant.
+- [[pythagorean-identities]] $\sin^2\theta+\cos^2\theta=1$ and its relatives, for every angle.
+- [[common-angle-values]] The values at the special angles, now in every quadrant.
+- [[angle-addition]] The sine, cosine and tangent of a sum or a difference.
+- [[angle-between-lines]] The angle between two lines, from their slopes.
+- [[harmonic-addition]] Writing $a\sin x+b\cos x$ as a single sine.
+- [[square-and-add]] Squaring and adding two equations to remove an angle.`
   },
   items: {
     "open-wheel": {

@@ -52,12 +52,12 @@ In {{ref:fig:three}} the angle on top grows from acute to right to obtuse. In a 
 - In an obtuse triangle, $O$ is outside, beyond the side opposite the obtuse angle.
 :::
 
-Here is the reason. The triangles $OAB$, $OCA$ and $OBC$ are isosceles, with base angles $x$, $y$ and $z$.
+__Proof.__ The triangles $OAB$, $OCA$ and $OBC$ are isosceles, with base angles $x$, $y$ and $z$.
 
 - If $O$ is inside, the angles at $A$, $B$, $C$ are $x+y$, $x+z$ and $y+z$, and $x+y+z=90^\circ$. So each angle is less than $90^\circ$.
 - If $O$ is beyond side $BC$, then $\angle A=x+y$, but $\angle B=x-z$ and $\angle C=y-z$. So $\angle B+\angle C$ is less than $\angle A$, and $\angle A>90^\circ$.
 
-These two cases and the case of $O$ on a side cover every triangle, so we can also read them backward.
+These two cases and the case of $O$ on a side cover every triangle, so we can also read them backward. $\square$
 
 An equilateral triangle has its circumcenter on every median, so $O$ is the center in every sense.
 
@@ -122,7 +122,7 @@ Let $r$ be the distance from $I$ to the sides, and draw the circle with center $
 If a line is perpendicular to a radius at its end $T$ on the circle, the line meets the circle only at $T$. Such a line is called __tangent__ to the circle. Conversely, a line that meets a circle only at $T$ is perpendicular to the radius to $T$.
 :::
 
-For any other point $X$ of the line, $IX$ is the hypotenuse of right triangle $ITX$, so $IX>IT=r$ and $X$ is outside the circle. For the converse, let $F$ be the foot of the perpendicular from the center to the line. If $F$ were different from $T$, the point as far beyond $F$ as $T$ is before it would also be at distance $r$ from the center, and the line would meet the circle twice.
+__Proof.__ For any other point $X$ of the line, $IX$ is the hypotenuse of right triangle $ITX$, so $IX>IT=r$ and $X$ is outside the circle. For the converse, let $F$ be the foot of the perpendicular from the center to the line. If $F$ were different from $T$, the point as far beyond $F$ as $T$ is before it would also be at distance $r$ from the center, and the line would meet the circle twice. $\square$
 
 :::theorem thm-inc | The incenter and the incircle | incenter theorem
 The bisectors of the three angles of a triangle meet at one point $I$ inside it. It is equally far from the three sides, and the circle around $I$ with that distance $r$ as radius is tangent to all three sides.
@@ -154,11 +154,11 @@ Join $I$ to the vertices. The triangle splits into $IBC$, $ICA$ and $IAB$, with 
 A triangle with semiperimeter $s$ and inradius $r$ has area $K=rs$. If the triangle has a right angle between legs $a$ and $b$, then also $r=\dfrac{a+b-c}2$.
 :::
 
-The second part comes from tangent lengths. In {{ref:fig:rtin}} the radii to the two legs form a square with side $r$ at $C$.
+__Proof of the second part.__ It comes from tangent lengths. In {{ref:fig:rtin}} the radii to the two legs form a square with side $r$ at $C$.
 
 {{fig:rtin}}
 
-The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula.
+The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula. $\square$
 
 {{item:ex-mn}}
 
@@ -403,7 +403,17 @@ Every triangle has a circle through its vertices, centered where the perpendicul
 
 ### Where this goes next
 
-So far circles have served triangles. The next chapter studies circles for their own sake, along with regular polygons: arcs, sectors, chords, tangent lines, and the angles they make.`
+So far circles have served triangles. Chapter G1.7 studies circles for their own sake, along with regular polygons: arcs, sectors, chords, tangent lines and the angles they make.
+
+### Reference cards
+
+- [[centroid-division]] The medians meet at a point two thirds of the way from each vertex.
+- [[tangent-facts]] A tangent is perpendicular to the radius at the point where it touches.
+- [[incircle-tangent-lengths]] The tangent lengths from the vertices are $s-a$, $s-b$ and $s-c$.
+- [[inradius-area]] The area of a triangle is its inradius times its semiperimeter.
+- [[right-triangle-inradius]] In a right triangle, $r=\frac{a+b-c}2$ and $R=\frac c2$.
+- [[herons-formula]] The area of a triangle from its three sides alone.
+- [[equilateral-triangle-facts]] The height, area, inradius and circumradius of an equilateral triangle from its side.`
   },
   items: {
     "c-open": {
@@ -1130,7 +1140,7 @@ The sum is $1+\frac43=\frac73$.`
     },
     "r-24": {
       kind: "practice", slug: "2024-mbmt-upper-geometry-6", answer: "9pi/16", prompt: "Enter an exact value.",
-      hints: [String.raw`Which quantity in $K=rs$ does not change when $E$ moves?`],
+      hints: [String.raw`What stays the same when $E$ moves along $CD$: the area of $ABE$, its perimeter, or neither?`],
       solution: String.raw`The area of $ABE$ is always $\frac12\cdot3\cdot2=3$. So $r=\frac3s$ is largest when the perimeter is smallest, which means $AE+EB$ is smallest.
 
 Reflect $B$ in line $CD$ to $B'$. Then $AE+EB=AE+EB'\ge AB'$, with equality when $E$ is on the straight segment. That is the midpoint of $CD$ ({{ref:fig:mbmt24}}).
@@ -1161,7 +1171,7 @@ $OA=OB$, so $\angle OAB=\angle OBA$. But $O$ is also the incenter, so these are 
     },
     "ch-06": {
       kind: "practice", slug: "2006-amc-10a-16", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Draw the radii to the side $AC$. Which right triangles share the angle at $A$?`, String.raw`How far is $A$ from the center of the small circle?`],
+      hints: [String.raw`Which right triangles do the radii to the side $AC$ make, and which angle do they share?`, String.raw`How far is $A$ from the center of the small circle?`],
       solution: String.raw`Let $P$ and $Q$ be the centers of the large and the small circle, and $M$ the midpoint of $BC$ ({{ref:fig:amc06}}).
 
 {{fig:amc06}}
@@ -1182,7 +1192,7 @@ $$K=\sqrt{14\cdot8\cdot4\cdot2}=\sqrt{896}=8\sqrt{14}.$$`
     },
     "ch-pu16": {
       kind: "practice", slug: "2016-pumac-division-a-geometry-4", answer: "3023", prompt: "Enter a number.",
-      hints: [String.raw`Write both areas as parts of the area $K$ of the whole triangle.`, String.raw`What does the condition say about $b+c$?`],
+      hints: [String.raw`What fraction of the whole area $K$ is each of the two triangles?`, String.raw`What does the condition say about $b+c$?`],
       solution: String.raw`Let $a=BC=2016$. The centroid gives $[BGC]=\frac13K=\frac13rs$. The incenter gives $[BIC]=\frac12ar$. If they are equal, $s=\frac32a$, so $a+b+c=3a$ and
 $$b+c=2a=4032.$$
 
@@ -1201,7 +1211,7 @@ and the area is $\frac12ab=252$.`
     },
     "ch-mbmt": {
       kind: "practice", slug: "2025-mbmt-upper-geometry-8", answer: "28/3", prompt: "Enter a fraction.",
-      hints: [String.raw`Where does the centroid of $IBC$ lie on the segment from $I$ to the midpoint of $BC$?`, String.raw`Compare the triangle of centroids with the triangle of midpoints.`],
+      hints: [String.raw`Where does the centroid of $IBC$ lie on the segment from $I$ to the midpoint of $BC$?`, String.raw`How is the triangle of centroids related to the triangle of midpoints?`],
       solution: String.raw`Let $D$, $E$, $F$ be the midpoints of $BC$, $CA$, $AB$. The centroid $G_A$ lies on the median $ID$ of triangle $IBC$, two thirds of the way from $I$. The same holds for the other two ({{ref:fig:mbmt25}}).
 
 {{fig:mbmt25}}
@@ -1214,7 +1224,7 @@ Any other point in place of $I$ would give the same result.`
     },
     "ch-pu17": {
       kind: "practice", slug: "2017-pumac-division-b-geometry-7", answer: "28", prompt: "Enter a number.",
-      hints: [String.raw`Let $AF=h$ and $BM=m$. Write $OA=OB$ with these letters.`, String.raw`The triangles at $F$ give a second equation. Which ones contain $HF=5$?`],
+      hints: [String.raw`Let $AF=h$ and $BM=m$. What does $OA=OB$ say in these letters?`, String.raw`The triangles at $F$ give a second equation. Which ones contain $HF=5$?`],
       solution: String.raw`Let $AF=h$ and $BM=MC=m$. The rectangle gives $FM=11$ and $HF=OM=5$ ({{ref:fig:pumac17}}).
 
 {{fig:pumac17}}
@@ -1239,7 +1249,7 @@ So triangle $XYZ$ has angles $45^\circ$, $45^\circ$, $90^\circ$ and hypotenuse $
     },
     "ch-leh26": {
       kind: "practice", slug: "2026-lehigh-math-contest-18", answer: "31sqrt(3)/5", prompt: "Enter an exact value.",
-      hints: [String.raw`What fraction of $ABC$ is the small triangle at $A$?`, String.raw`Its perimeter can be read off from tangent lengths.`],
+      hints: [String.raw`What fraction of $ABC$ is the small triangle at $A$?`, String.raw`Which tangent lengths make up its perimeter?`],
       solution: String.raw`The hexagon is $ABC$ without three small triangles, each similar to $ABC$ ({{ref:fig:lehigh26}}).
 
 {{fig:lehigh26}}

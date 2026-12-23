@@ -38,7 +38,7 @@ Let $a\ne0$. The equation $x+\frac ax=u$ has two nonzero real solutions, one, or
 - If $a>0$, the values with a preimage are $u\ge2\sqrt a$ and $u\le-2\sqrt a$; the values $u=\pm2\sqrt a$ have one preimage each, $x=\pm\sqrt a$.
 :::
 
-__Proof.__ The solutions are the roots of $x^2-ux+a=0$, and none is $0$ because their product is $a\ne0$. The discriminant $u^2-4a$ counts the distinct real roots, and Vieta's formulas give the sum and product. If $a<0$ the discriminant is positive for every $u$, and the product $a<0$ puts the roots on opposite sides of $0$. If $a>0$ the discriminant is nonnegative exactly when $|u|\ge2\sqrt a$, and at $u=\pm2\sqrt a$ the double root is $\frac u2=\pm\sqrt a$.
+__Proof.__ The solutions are the roots of $x^2-ux+a=0$, and none is $0$ because their product is $a\ne0$. The discriminant $u^2-4a$ counts the distinct real roots, and Vieta's formulas give the sum and product. If $a<0$ the discriminant is positive for every $u$, and the product $a<0$ puts the roots on opposite sides of $0$. If $a>0$ the discriminant is nonnegative exactly when $|u|\ge2\sqrt a$, and at $u=\pm2\sqrt a$ the double root is $\frac u2=\pm\sqrt a$. $\square$
 
 The case $a=0$ is different: the map is $x\mapsto x$ on the nonzero reals, every $u\ne0$ has one preimage and $u=0$ has none. The polynomial $x^2-ux=0$ would wrongly offer the root $x=0$ for every $u$, which is why the theorem excludes it.
 
@@ -56,7 +56,7 @@ Now compose. Suppose $u=f(x)$ and $t=g(u)$, and we want the number of real $x$ w
 Let $f$ and $g$ be functions and $t$ a value. The number of inputs $x$ with $g(f(x))=t$ is the sum, over the distinct values $u$ with $g(u)=t$, of the number of preimages of $u$ under $f$.
 :::
 
-__Proof.__ The set of solutions is the union of the sets $f^{-1}(u)$ over the distinct $u$ with $g(u)=t$. Two of these sets are disjoint, since an input has only one value of $f$. So the sizes add.
+__Proof.__ The set of solutions is the union of the sets $f^{-1}(u)$ over the distinct $u$ with $g(u)=t$. Two of these sets are disjoint, since an input has only one value of $f$. So the sizes add. $\square$
 
 The theorem does not multiply degrees, and it does not count a value $u$ twice when the outer equation has a double root. Both habits come from clearing denominators: the cleared polynomial counts nonreal roots and repeated roots, and its degree says nothing about how many of the outer roots lie in the range of $f$.
 
@@ -101,7 +101,7 @@ Let $h>0$. For $x\ge0$ put $P=\sqrt{x+h}$ and $Q=\sqrt x$, so that $P^2-Q^2=h$.
 
 __Proof.__ 1. Since $P>Q\ge0$, $d=P-Q>0$, and $(P-Q)(P+Q)=h$ gives $P+Q=\frac hd$. Adding and subtracting the two equations gives $P$ and $Q$.
 
-2. If $x$ is a solution, part 1 gives $Q=\frac{h-d^2}{2d}$, which must be at least $0$; so $d^2\le h$, and $x=Q^2$ is the stated number. Conversely, if $0<d\le\sqrt h$, put $Q=\frac{h-d^2}{2d}\ge0$ and $x=Q^2$. Then $x+h=Q^2+h=\left(\frac{h+d^2}{2d}\right)^2$, since the two squares differ by $\frac{4hd^2}{4d^2}=h$. So $\sqrt{x+h}=\frac{h+d^2}{2d}$ and the difference of the radicals is $\frac{2d^2}{2d}=d$.
+2. If $x$ is a solution, part 1 gives $Q=\frac{h-d^2}{2d}$, which must be at least $0$; so $d^2\le h$, and $x=Q^2$ is the stated number. Conversely, if $0<d\le\sqrt h$, put $Q=\frac{h-d^2}{2d}\ge0$ and $x=Q^2$. Then $x+h=Q^2+h=\left(\frac{h+d^2}{2d}\right)^2$, since the two squares differ by $\frac{4hd^2}{4d^2}=h$. So $\sqrt{x+h}=\frac{h+d^2}{2d}$ and the difference of the radicals is $\frac{2d^2}{2d}=d$. $\square$
 
 So the image of $x\mapsto\sqrt{x+h}-\sqrt x$ on $[0,\infty)$ is the interval $\left(0,\sqrt h\right]$: the value $\sqrt h$ occurs at $x=0$, and as $x$ grows the difference falls toward $0$ without reaching it. Squaring twice loses exactly this information. The proof also shows the method to use in a problem: replace two radicals with a fixed difference of squares by their sum and difference.
 
@@ -151,7 +151,7 @@ $$x^mF(1,t)=a\quad\text{and}\quad x^nG(1,t)=b.$$
 Solutions with $x=0$ are not of this form and must be checked separately.
 :::
 
-__Proof.__ For $x\ne0$ put $t=\frac yx$. Each monomial $x^iy^j$ of $F$ with $i+j=m$ equals $x^m t^j$, so $F(x,y)=x^mF(1,t)$, and likewise for $G$. In part 1, $bF(x,y)-aG(x,y)=x^m\left(bF(1,t)-aG(1,t)\right)$ vanishes at a solution, and $x^m\ne0$. In part 2, dividing the second equation by the first (both sides are nonzero) gives $x^k$, and a real $k$th root exists and is unique for odd $k$, while for even $k$ it needs a positive radicand and comes with both signs.
+__Proof.__ For $x\ne0$ put $t=\frac yx$. Each monomial $x^iy^j$ of $F$ with $i+j=m$ equals $x^m t^j$, so $F(x,y)=x^mF(1,t)$, and likewise for $G$. In part 1, $bF(x,y)-aG(x,y)=x^m\left(bF(1,t)-aG(1,t)\right)$ vanishes at a solution, and $x^m\ne0$. In part 2, dividing the second equation by the first (both sides are nonzero) gives $x^k$, and a real $k$th root exists and is unique for odd $k$, while for even $k$ it needs a positive radicand and comes with both signs. $\square$
 
 The theorem separates two decisions. The direction is found from an equation in one variable, and the scale is then recovered with its allowed signs. A solution of the original system also needs the two scales to agree, which is the remaining equation in part 2.
 
@@ -184,7 +184,7 @@ Let $b>0$ and $b\ne1$.
 2. The equation $b^x-b^{-x}=v$ has exactly one real solution for every real $v$.
 :::
 
-__Proof.__ The map $x\mapsto b^x$ is a one-to-one correspondence between the real numbers and the positive numbers (A2.2.6). For part 1, the solutions correspond to the positive $p$ with $p+\frac1p=u$. By {{ref:lifts}} there are two such $p$ when $u>2$, namely $p$ and $\frac1p$, which give $x$ and $-x$; one, $p=1$, when $u=2$; and none when $u<2$, since a positive number plus its reciprocal is at least $2$. For part 2, $p-\frac1p=v$ means $p^2-vp-1=0$, whose roots have product $-1$, so exactly one is positive.
+__Proof.__ The map $x\mapsto b^x$ is a one-to-one correspondence between the real numbers and the positive numbers (A2.2.6). For part 1, the solutions correspond to the positive $p$ with $p+\frac1p=u$. By {{ref:lifts}} there are two such $p$ when $u>2$, namely $p$ and $\frac1p$, which give $x$ and $-x$; one, $p=1$, when $u=2$; and none when $u<2$, since a positive number plus its reciprocal is at least $2$. For part 2, $p-\frac1p=v$ means $p^2-vp-1=0$, whose roots have product $-1$, so exactly one is positive. $\square$
 
 The two parts differ for the same reason as the two cases of {{ref:lifts}}: the product of the two partners is $+1$ in part 1 and $-1$ in part 2. {{ref:fig:expo}} shows the two graphs.
 
@@ -254,7 +254,7 @@ $$\begin{gathered}(x+a)(x+b)(x+c)(x+d)\\=\left(y^2-p^2\right)\left(y^2-q^2\right
 Equivalently, with $v=(x+a)(x+d)$ the product is $v\,(v+bc-ad)$. If no two of the shifts have the same sum as the other two, no pairing of the factors gives two quadratics that differ by a constant.
 :::
 
-__Proof.__ Since $x+a=y-p$ and $x+d=y+p$, their product is $y^2-p^2$, and likewise $(x+b)(x+c)=y^2-q^2$. The difference of the two quadratics is $p^2-q^2=bc-ad$. For the last statement, two monic quadratics $(x+a)(x+d)$ and $(x+b)(x+c)$ differ by a constant exactly when their $x$ coefficients agree, that is when $a+d=b+c$.
+__Proof.__ Since $x+a=y-p$ and $x+d=y+p$, their product is $y^2-p^2$, and likewise $(x+b)(x+c)=y^2-q^2$. The difference of the two quadratics is $p^2-q^2=bc-ad$. For the last statement, two monic quadratics $(x+a)(x+d)$ and $(x+b)(x+c)$ differ by a constant exactly when their $x$ coefficients agree, that is when $a+d=b+c$. $\square$
 
 The midpoint $-m$ is the center of symmetry of the four roots $-a,-b,-c,-d$, and $y$ measures distance from it. The quartic then depends only on $y^2$, which is the second substitution of the chapter hiding inside the first: a value of $y^2$ lifts to two values of $x$, symmetric about $-m$, or to one.
 

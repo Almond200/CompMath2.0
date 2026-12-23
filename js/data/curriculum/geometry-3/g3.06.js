@@ -47,7 +47,9 @@ $$B'=B\cos2\theta-(A-C)\sin2\theta.$$
 So a rotation with $\tan2\theta=\dfrac{B}{A-C}$, or $\theta=45^\circ$ when $A=C$, removes the mixed term. The quantity $B^2-4AC$ does not change.
 :::
 
-The coefficient of $uv$ collects $2A\cos\theta(-\sin\theta)$ from $x^2$, $B(\cos^2\theta-\sin^2\theta)$ from $xy$ and $2C\sin\theta\cos\theta$ from $y^2$, which is the displayed formula. For the last claim, write the quadratic part as $\mathbf x^{T}M\mathbf x$ with $M=\begin{pmatrix}A&B/2\\B/2&C\end{pmatrix}$. The substitution $\mathbf x=R\mathbf u$ replaces $M$ by $R^{T}MR$, and $\det R=1$, so the determinant $AC-\tfrac14B^2$ is unchanged. That is why the sign of $B^2-4AC$ decides between ellipse, parabola and hyperbola without any rotation (G2.9.7).
+__Proof.__ The coefficient of $uv$ collects $2A\cos\theta(-\sin\theta)$ from $x^2$, $B(\cos^2\theta-\sin^2\theta)$ from $xy$ and $2C\sin\theta\cos\theta$ from $y^2$, which is the displayed formula. For the last claim, write the quadratic part as $\mathbf x^{T}M\mathbf x$ with $M=\begin{pmatrix}A&B/2\\B/2&C\end{pmatrix}$. The substitution $\mathbf x=R\mathbf u$ replaces $M$ by $R^{T}MR$, and $\det R=1$, so the determinant $AC-\tfrac14B^2$ is unchanged. $\square$
+
+That is why the sign of $B^2-4AC$ decides between ellipse, parabola and hyperbola without any rotation (G2.9.7).
 
 {{item:e-rotate}}
 
@@ -84,7 +86,7 @@ $$y=2sx-s^2.$$
 A vertical line meets the parabola once but is not tangent.
 :::
 
-The discriminant of $x^2-mx-c$ is $m^2+4c$. When it is zero the double root is $\tfrac m2$, and with $m=2s$ we get $c=-s^2$. A vertical line $x=k$ cannot be written as $y=mx+c$: substituting $x=k$ leaves no quadratic in $x$, so the double-root test does not apply, and the line crosses from one side of the curve to the other.
+__Proof.__ The discriminant of $x^2-mx-c$ is $m^2+4c$. When it is zero the double root is $\tfrac m2$, and with $m=2s$ we get $c=-s^2$. A vertical line $x=k$ cannot be written as $y=mx+c$: substituting $x=k$ leaves no quadratic in $x$, so the double-root test does not apply, and the line crosses from one side of the curve to the other. $\square$
 
 The tangent at $(s,s^2)$ passes through a point $(u,v)$ exactly when $v=2su-s^2$, that is, when
 $$s^2-2us+v=0.$$
@@ -99,9 +101,9 @@ Let $P=(u,v)$.
 Conversely, if a line $y=mx-c$ crosses the parabola at two points, the tangents at those points meet at $(\tfrac m2,c)$.
 :::
 
-The equation of contact has discriminant $4(u^2-v)$, which gives the three cases. In the first case let the roots be $s$ and $t$. Then $s+t=2u$ and $st=v$. The line through $(s,s^2)$ and $(t,t^2)$ has slope $\tfrac{t^2-s^2}{t-s}=s+t$, and it is $y=(s+t)x-st$, which is $y=2ux-v$. In the third case, $y=2ux-v$ meets the parabola where $x^2-2ux+v=0$, which has no real root.
+__Proof.__ The equation of contact has discriminant $4(u^2-v)$, which gives the three cases. In the first case let the roots be $s$ and $t$. Then $s+t=2u$ and $st=v$. The line through $(s,s^2)$ and $(t,t^2)$ has slope $\tfrac{t^2-s^2}{t-s}=s+t$, and it is $y=(s+t)x-st$, which is $y=2ux-v$. In the third case, $y=2ux-v$ meets the parabola where $x^2-2ux+v=0$, which has no real root.
 
-For the converse, the line meets the parabola where $x^2-mx+c=0$. Its two roots $s$ and $t$ have $s+t=m$ and $st=c$, and the tangents $y=2sx-s^2$ and $y=2tx-t^2$ meet at $x=\tfrac{s+t}2$, $y=st$.
+For the converse, the line meets the parabola where $x^2-mx+c=0$. Its two roots $s$ and $t$ have $s+t=m$ and $st=c$, and the tangents $y=2sx-s^2$ and $y=2tx-t^2$ meet at $x=\tfrac{s+t}2$, $y=st$. $\square$
 
 {{item:e-chord}}
 
@@ -138,7 +140,7 @@ $$ux+vy=r^2.$$
 A point $Q$ lies on the polar of $P$ exactly when $P$ lies on the polar of $Q$. The center has no polar.
 :::
 
-Let the tangents from $P$ touch at $S=(p_1,q_1)$ and $T=(p_2,q_2)$. The tangent at $S$ passes through $P$, so $up_1+vq_1=r^2$, and likewise $up_2+vq_2=r^2$. Both $S$ and $T$ satisfy $ux+vy=r^2$, so this is the line $ST$. The polar is at distance $\tfrac{r^2}{OP}$ from $O$, which is less than $r$, equal to $r$ or greater than $r$ as $P$ is outside, on or inside the circle. That gives the three cases. The condition for $Q=(u',v')$ to lie on the polar of $P$ is $uu'+vv'=r^2$, which is symmetric in $P$ and $Q$. For the center the equation reads $0=r^2$, which no point satisfies.
+__Proof.__ Let the tangents from $P$ touch at $S=(p_1,q_1)$ and $T=(p_2,q_2)$. The tangent at $S$ passes through $P$, so $up_1+vq_1=r^2$, and likewise $up_2+vq_2=r^2$. Both $S$ and $T$ satisfy $ux+vy=r^2$, so this is the line $ST$. The polar is at distance $\tfrac{r^2}{OP}$ from $O$, which is less than $r$, equal to $r$ or greater than $r$ as $P$ is outside, on or inside the circle. That gives the three cases. The condition for $Q=(u',v')$ to lie on the polar of $P$ is $uu'+vv'=r^2$, which is symmetric in $P$ and $Q$. For the center the equation reads $0=r^2$, which no point satisfies. $\square$
 
 The symmetry is called __reciprocity__, and it is the useful half of the theorem. If $P$ moves along a line $\ell$, all the polars of $P$ pass through one point, the __pole__ of $\ell$.
 
@@ -161,7 +163,9 @@ For the ellipse $\tfrac{x^2}{a^2}+\tfrac{y^2}{b^2}=1$ and a point $(u,v)$ other 
 $$\frac{ux}{a^2}+\frac{vy}{b^2}=1.$$
 :::
 
-The point $(u,v)$ comes from $(\tfrac ua,\tfrac vb)$, whose polar for the unit circle is $\tfrac uaX+\tfrac vbY=1$. Substituting $X=\tfrac xa$ and $Y=\tfrac yb$ gives the displayed line. The three cases and reciprocity carry over in the same way.
+__Proof.__ The point $(u,v)$ comes from $(\tfrac ua,\tfrac vb)$, whose polar for the unit circle is $\tfrac uaX+\tfrac vbY=1$. Substituting $X=\tfrac xa$ and $Y=\tfrac yb$ gives the displayed line. $\square$
+
+The three cases and reciprocity carry over in the same way.
 
 For example, from $(4,1)$ the tangents to $\tfrac{x^2}4+y^2=1$ touch where the ellipse meets $\tfrac{4x}4+\tfrac{y}{1}=1$, that is, $x+y=1$. Substituting $y=1-x$ gives $\tfrac54x^2-2x=0$, so the contacts are $(0,1)$ and $(\tfrac85,-\tfrac35)$ ({{ref:fig:ellpolar}}).
 
@@ -184,7 +188,7 @@ $$s=\frac{\alpha t+\beta}{\gamma t+\delta},\qquad \alpha\delta-\beta\gamma\ne0.$
 The point of $\ell$ with $\gamma t+\delta=0$ has no image, and the point of $m$ with $s=\tfrac\alpha\gamma$ is not an image.
 :::
 
-The points $O$, $X(t)$ and $Y(s)$ are collinear exactly when $\det\bigl(X(t)-O,\,Y(s)-O\bigr)=0$. Expanding the determinant gives an equation of the form $\gamma ts+\delta s-\alpha t-\beta=0$, linear in $s$ and in $t$, which is the displayed formula. If $\alpha\delta-\beta\gamma$ were $0$, the fraction would not depend on $t$, and every point of $\ell$ would go to the same point. But two different points of $\ell$ lie on two different lines through $O$, since $O$ is not on $\ell$, and those lines meet $m$ at different points. The point with $\gamma t+\delta=0$ is the one where $OX$ is parallel to $m$. The point $s=\tfrac\alpha\gamma$ of $m$ is where the line through $O$ parallel to $\ell$ meets $m$.
+__Proof.__ The points $O$, $X(t)$ and $Y(s)$ are collinear exactly when $\det\bigl(X(t)-O,\,Y(s)-O\bigr)=0$. Expanding the determinant gives an equation of the form $\gamma ts+\delta s-\alpha t-\beta=0$, linear in $s$ and in $t$, which is the displayed formula. If $\alpha\delta-\beta\gamma$ were $0$, the fraction would not depend on $t$, and every point of $\ell$ would go to the same point. But two different points of $\ell$ lie on two different lines through $O$, since $O$ is not on $\ell$, and those lines meet $m$ at different points. The point with $\gamma t+\delta=0$ is the one where $OX$ is parallel to $m$. The point $s=\tfrac\alpha\gamma$ of $m$ is where the line through $O$ parallel to $\ell$ meets $m$. $\square$
 
 For four distinct points $a,b,p,q$ on a line, given by their coordinates, the __cross ratio__ is
 $$(a,b;p,q)=\frac{p-a}{p-b}\bigg/\frac{q-a}{q-b}.$$
@@ -194,9 +198,9 @@ If $f(t)=\dfrac{\alpha t+\beta}{\gamma t+\delta}$ with $\alpha\delta-\beta\gamma
 $$\bigl(f(a),f(b);f(p),f(q)\bigr)=(a,b;p,q).$$
 :::
 
-Subtracting two values,
+__Proof.__ Subtracting two values,
 $$f(z)-f(w)=\frac{(\alpha\delta-\beta\gamma)(z-w)}{(\gamma z+\delta)(\gamma w+\delta)}.$$
-So $\dfrac{f(p)-f(a)}{f(p)-f(b)}=\dfrac{p-a}{p-b}\cdot\dfrac{\gamma b+\delta}{\gamma a+\delta}$, and the same with $q$ in place of $p$. In the quotient the factor $\tfrac{\gamma b+\delta}{\gamma a+\delta}$ cancels.
+So $\dfrac{f(p)-f(a)}{f(p)-f(b)}=\dfrac{p-a}{p-b}\cdot\dfrac{\gamma b+\delta}{\gamma a+\delta}$, and the same with $q$ in place of $p$. In the quotient the factor $\tfrac{\gamma b+\delta}{\gamma a+\delta}$ cancels. $\square$
 
 Ratios of lengths along one line are not a special case: the coordinate on $m$ need not be measured in the same units as the coordinate on $\ell$, and the theorem does not care, because a change of unit or origin is itself of the form $\tfrac{\alpha t+\beta}{\gamma t+\delta}$.
 
@@ -214,9 +218,9 @@ $$pq=h^2,\qquad (X,Y;P,Q)=-1.$$
 If $Q=M$, the line is parallel to the polar of $Q$.
 :::
 
-Let $O$ be the center, $r$ the radius and $\mathbf e$ a unit vector along the line, so that $OM\perp\mathbf e$. A point $Z$ lies on the polar of $Q$ exactly when $\overrightarrow{OZ}\cdot\overrightarrow{OQ}=r^2$, which is $ux+vy=r^2$ in coordinates. With $\overrightarrow{OP}=\overrightarrow{OM}+p\,\mathbf e$ and $\overrightarrow{OQ}=\overrightarrow{OM}+q\,\mathbf e$, this reads $OM^2+pq=r^2$, so $pq=r^2-OM^2=h^2$. When $q=0$ no $p$ works, which is the parallel case. Otherwise
+__Proof.__ Let $O$ be the center, $r$ the radius and $\mathbf e$ a unit vector along the line, so that $OM\perp\mathbf e$. A point $Z$ lies on the polar of $Q$ exactly when $\overrightarrow{OZ}\cdot\overrightarrow{OQ}=r^2$, which is $ux+vy=r^2$ in coordinates. With $\overrightarrow{OP}=\overrightarrow{OM}+p\,\mathbf e$ and $\overrightarrow{OQ}=\overrightarrow{OM}+q\,\mathbf e$, this reads $OM^2+pq=r^2$, so $pq=r^2-OM^2=h^2$. When $q=0$ no $p$ works, which is the parallel case. Otherwise
 $$(-h,h;p,q)=\frac{p+h}{p-h}\cdot\frac{q-h}{q+h},$$
-and with $q=\tfrac{h^2}p$ the second factor is $\tfrac{h-p}{h+p}$, so the product is $-1$.
+and with $q=\tfrac{h^2}p$ the second factor is $\tfrac{h-p}{h+p}$, so the product is $-1$. $\square$
 
 {{item:e-harm}}
 
@@ -230,9 +234,9 @@ $$\frac{AP_1}{P_1B}\bigg/\frac{AP_2}{P_2B}=\frac{CA\cdot DB}{CB\cdot DA},$$
 the same for every $P$ on that arc.
 :::
 
-The triangles $APP_1$ and $P_1PB$ have the same height from $P$, so by the ratio lemma (G3.5.3),
+__Proof.__ The triangles $APP_1$ and $P_1PB$ have the same height from $P$, so by the ratio lemma (G3.5.3),
 $$\frac{AP_1}{P_1B}=\frac{PA\sin\angle APC}{PB\sin\angle CPB}.$$
-The angles $\angle APC$ and $\angle CPB$ are inscribed angles on the chords $CA$ and $CB$, so with $R$ the radius, $\sin\angle APC=\tfrac{CA}{2R}$ and $\sin\angle CPB=\tfrac{CB}{2R}$ (G3.5.1). Hence $\tfrac{AP_1}{P_1B}=\tfrac{PA\cdot CA}{PB\cdot CB}$. In the same way $\tfrac{AP_2}{P_2B}=\tfrac{PA\cdot DA}{PB\cdot DB}$, and in the quotient the unknown lengths $PA$ and $PB$ cancel.
+The angles $\angle APC$ and $\angle CPB$ are inscribed angles on the chords $CA$ and $CB$, so with $R$ the radius, $\sin\angle APC=\tfrac{CA}{2R}$ and $\sin\angle CPB=\tfrac{CB}{2R}$ (G3.5.1). Hence $\tfrac{AP_1}{P_1B}=\tfrac{PA\cdot CA}{PB\cdot CB}$. In the same way $\tfrac{AP_2}{P_2B}=\tfrac{PA\cdot DA}{PB\cdot DB}$, and in the quotient the unknown lengths $PA$ and $PB$ cancel. $\square$
 
 Dividing this identity for two points $P$ and $Q$ of the arc shows that the cross ratios $(A,B;P_1,Q_1)$ and $(A,B;P_2,Q_2)$ are equal.
 
@@ -260,7 +264,7 @@ The number of distinct members through $(X,Y)$ is
 3. zero otherwise.
 :::
 
-The equation comes from substituting $(X,Y)$ into $y=2ax-a^2$. Its roots are $X\pm\sqrt{X^2-Y}$, real exactly when $Y\le X^2$, and equal when $Y=X^2$. Both roots lie in $[0,1]$ exactly when the smaller is at least $0$ and the larger at most $1$. The smaller root $X-\sqrt{X^2-Y}$ is at least $0$ when $X\ge0$ and $Y\ge0$, and the larger is at most $1$ when $X\le1$ and $1-2X+Y\ge0$. These are the conditions in the first case.
+__Proof.__ The equation comes from substituting $(X,Y)$ into $y=2ax-a^2$. Its roots are $X\pm\sqrt{X^2-Y}$, real exactly when $Y\le X^2$, and equal when $Y=X^2$. Both roots lie in $[0,1]$ exactly when the smaller is at least $0$ and the larger at most $1$. The smaller root $X-\sqrt{X^2-Y}$ is at least $0$ when $X\ge0$ and $Y\ge0$, and the larger is at most $1$ when $X\le1$ and $1-2X+Y\ge0$. These are the conditions in the first case. $\square$
 
 The boundary of the two-member region has three parts. The arc $Y=X^2$ is where the two roots merge. The lines $Y=0$ and $Y=2X-1$ are the end members $a=0$ and $a=1$: a point on one of them has an end of $[0,1]$ as a root. Notice that the boundary came out of the equation. We did not assume that the envelope of the family is the parabola, and the straight parts of the boundary are not part of any envelope. They come from the restriction on the parameter.
 
@@ -299,7 +303,7 @@ $$M=\begin{pmatrix}a&b/2&d/2\\b/2&c&e/2\\d/2&e/2&f\end{pmatrix}.$$
 If the conic is a pair of lines, then $\det M=0$. So for two conics $F$ and $G$, the values of $\lambda$ for which $F+\lambda G$ can split are among the roots of $\det(M_F+\lambda M_G)=0$, a cubic in $\lambda$.
 :::
 
-If the conic is $(px+qy+r)(p'x+q'y+r')$, then $M=\tfrac12(\mathbf w\mathbf w'^{T}+\mathbf w'\mathbf w^{T})$ with $\mathbf w=(p,q,r)$ and $\mathbf w'=(p',q',r')$. Any vector perpendicular to both $\mathbf w$ and $\mathbf w'$ is sent to $\mathbf 0$ by $M$, so $M$ is singular.
+__Proof.__ If the conic is $(px+qy+r)(p'x+q'y+r')$, then $M=\tfrac12(\mathbf w\mathbf w'^{T}+\mathbf w'\mathbf w^{T})$ with $\mathbf w=(p,q,r)$ and $\mathbf w'=(p',q',r')$. Any vector perpendicular to both $\mathbf w$ and $\mathbf w'$ is sent to $\mathbf 0$ by $M$, so $M$ is singular. $\square$
 
 The converse needs care, which is why each candidate is factored by hand. A root $\lambda$ may give two real lines, a single point, or a pair of lines that are not real. And even two real lines are useful only if we then intersect each line with one of the original curves and check the points in both equations.
 
@@ -381,21 +385,16 @@ A unique point often means a tangency, but not always. For a restricted family, 
 
 ### Where this goes next
 
-Chapter G3.7 replaces Cartesian coordinates by affine and barycentric coordinates, which carry the triangle with them and remove the unknowns that elimination left behind. The cross ratio and the polar return in G3.9, where inversion maps circles to lines, and the counting of configurations returns in G3.10, where the extreme case of an inequality is often the unique configuration.
+Chapter G3.7 replaces Cartesian coordinates by affine and barycentric coordinates, which carry the triangle with them and remove the unknowns that elimination left behind. The polar returns in Chapter G3.12, and the counting of configurations returns in Chapter G3.10, where the extreme case of an inequality is often the unique configuration.
 
 ### Reference cards
 
-- [[rotation-reflection-matrices]] Rotation and reflection matrices.
 - [[conic-classification]] Classifying a conic by $B^2-4AC$.
 - [[axis-stretch-area]] Stretching an axis multiplies areas by a constant.
 - [[conic-tangent-lines]] Tangent lines to conics.
-- [[parabolic-segment-area]] The area of a parabolic segment.
 - [[pole-polar]] Poles and polars.
 - [[cross-ratio]] The cross ratio.
-- [[harmonic-bundle]] Harmonic division.
-- [[apollonius-circle]] The Apollonius circle.
-- [[euler-distance-theorem]] Euler's relation $OI^2=R(R-2r)$.
-- [[ellipse-properties]] Foci and axes of an ellipse.`
+- [[harmonic-bundle]] Harmonic division.`
   },
   items: {
     "c-open": {
@@ -677,7 +676,7 @@ The left side is $\tfrac42\big/\tfrac{y}{y-2}=\tfrac{2(y-2)}y$, so $10(y-2)=6y$ 
       kind: "practice",
       slug: "2017-bmt-geometry-9",
       answer: "2sqrt(5)/5",
-      hints: [String.raw`$AE$ is the polar of $D$, and line $DBC$ is a secant through $D$. What does {{ref:harmonic}} say about $F$?`, String.raw`Is there a pair of similar triangles with a vertex at $D$?`],
+      hints: [String.raw`Which line is the polar of $D$, and where does the secant $DBC$ meet it?`, String.raw`Is there a pair of similar triangles with a vertex at $D$?`],
       solution: String.raw`The tangents from $D$ touch at $A$ and $E$, so $AE$ is the polar of $D$. The secant $DBC$ meets it at $F$, and by {{ref:harmonic}}, $(B,C;F,D)=-1$. For $F$ between $B$ and $C$ and $D$ outside, this says $\tfrac{BF}{FC}=\tfrac{DB}{DC}$, so $\tfrac{DB}{DC}=\tfrac45$.
 
 The tangent $DA$ makes triangles $DAB$ and $DCA$ similar, since they share the angle at $D$ and $\angle DAB=\angle DCA$ by the tangent-chord angle. So $\tfrac{DB}{DA}=\tfrac{DA}{DC}=\tfrac{AB}{AC}$, and multiplying, $\tfrac{DB}{DC}=\bigl(\tfrac{AB}{AC}\bigr)^2$. Hence $\tfrac{AB}{AC}=\tfrac2{\sqrt5}$.
@@ -1056,7 +1055,7 @@ Equality holds for the ellipse that some affine map takes to the incircle of an 
       kind: "practice",
       slug: "2013-bmt-geometry-10",
       answer: "1/110",
-      hints: [String.raw`Let $S$ be the point where $EF$ meets $BC$. What is the polar of $S$ for the incircle?`, String.raw`Projection from $T$ takes line $EF$ to line $BC$. Which four points correspond, and what does {{ref:crossratio}} say about them?`],
+      hints: [String.raw`Let $S$ be the point where $EF$ meets $BC$. What is the polar of $S$ for the incircle?`, String.raw`Projection from $T$ takes line $EF$ to line $BC$. Which four points correspond, and what do the two sets of four share?`],
       solution: String.raw`Here $s=26$, so $BD=s-b=10$, $DC=s-c=11$ and $AE=AF=5$. Let $S$ be the point where line $EF$ meets line $BC$.
 
 The polar of $A$ for the incircle is $EF$, and the polar of $D$ is $BC$. The point $S$ is on both, so its polar passes through $A$ and $D$: it is the line $AD$. The line $SEF$ is a secant through $S$, meeting the circle at $E$ and $F$ and the polar of $S$ at $P=EF\cap AD$. By {{ref:harmonic}}, $(E,F;P,S)=-1$.
@@ -1077,7 +1076,7 @@ $$\Bigl|\frac1{DE'}-\frac1{DF'}\Bigr|=\Bigl|\frac1e+\frac1f\Bigr|=\frac2{220}=\f
       kind: "practice",
       slug: "2022-aime-ii-12",
       answer: "23",
-      hints: [String.raw`Where are the foci of the two ellipses? A common point $P$ has $2a+2b$ equal to a sum of four focal distances.`],
+      hints: [String.raw`Where are the foci of the two ellipses, and what does $2a+2b$ measure at a common point?`],
       solution: String.raw`The first ellipse has foci $F_1=(-4,0)$ and $F_2=(4,0)$ and major axis $2a$. The second has foci $G_1=(20,10)$ and $G_2=(20,12)$ and major axis $2b$. A common point $P$ gives
 $$\begin{aligned}2a+2b&=(PF_1+PG_1)+(PF_2+PG_2)\\&\ge F_1G_1+F_2G_2,\end{aligned}$$
 by the triangle inequality. Here $F_1G_1=26$ and $F_2G_2=20$, so $a+b\ge23$.

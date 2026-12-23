@@ -35,7 +35,7 @@ $$\begin{aligned}\sum_{k=m+1}^na_k\left(B_k-B_{k-1}\right)&=a_nB_n-a_{m+1}B_m\\&
 
 This is the identity of Section A3.4.3, now with any starting index and both boundary terms.
 
-__Proof.__ Expand the left side: each $B_k$ with $m<k<n$ appears twice, as $a_kB_k$ and as $-a_{k+1}B_k$, giving $-(a_{k+1}-a_k)B_k$. The two ends are $a_nB_n$ and $-a_{m+1}B_m$, each appearing once.
+__Proof.__ Expand the left side: each $B_k$ with $m<k<n$ appears twice, as $a_kB_k$ and as $-a_{k+1}B_k$, giving $-(a_{k+1}-a_k)B_k$. The two ends are $a_nB_n$ and $-a_{m+1}B_m$, each appearing once. $\square$
 
 With $a_k=k$, $B_k=S_k$ and $m=0$ it is the opening's identity, since $S_0=0$. It is useful when the $B_k$ are simpler than their differences, or when the differences $a_{k+1}-a_k$ are simpler than the $a_k$.
 
@@ -76,7 +76,7 @@ Every polynomial $P$ of degree $d$ can be written as $P(x)=\sum_{k=0}^dc_k\dbino
 $$\sum_{j=0}^{n-1}P(j)=\sum_{k=0}^dc_k\binom n{k+1}.$$
 :::
 
-__Proof.__ The polynomials $\binom xk$ have degrees $0,1,\ldots,d$, so subtracting suitable multiples of them, from the top degree down, writes $P$ in this form. Applying $\Delta$ to $\binom xk$ gives $\binom x{k-1}$, so $\Delta^j\binom xk$ at $x=0$ is $\binom0{k-j}$, which is $1$ when $j=k$ and $0$ otherwise. Hence $\Delta^jP(0)=c_j$. For the sum, $\binom n{k+1}=\sum_{j=0}^{n-1}\left(\binom{j+1}{k+1}-\binom j{k+1}\right)=\sum_{j=0}^{n-1}\binom jk$.
+__Proof.__ The polynomials $\binom xk$ have degrees $0,1,\ldots,d$, so subtracting suitable multiples of them, from the top degree down, writes $P$ in this form. Applying $\Delta$ to $\binom xk$ gives $\binom x{k-1}$, so $\Delta^j\binom xk$ at $x=0$ is $\binom0{k-j}$, which is $1$ when $j=k$ and $0$ otherwise. Hence $\Delta^jP(0)=c_j$. For the sum, $\binom n{k+1}=\sum_{j=0}^{n-1}\left(\binom{j+1}{k+1}-\binom j{k+1}\right)=\sum_{j=0}^{n-1}\binom jk$. $\square$
 
 An antidifference is unique up to a constant among polynomials. If $\Delta Q=0$ for a polynomial $Q$, then $Q(n)=Q(0)$ for every integer $n\ge0$, so $Q-Q(0)$ has infinitely many roots and $Q$ is constant.
 
@@ -121,7 +121,7 @@ If $f(n)=\sum_{k=0}^n\binom nkg(k)$ for every $n\ge0$, then $g(n)=\sum_{k=0}^n(-
 
 __Proof.__ Substitute and reverse the order of the triangular double sum:
 $$\begin{aligned}&\sum_{j=0}^n(-1)^{n-j}\binom njf(j)\\&\quad=\sum_{k=0}^ng(k)\sum_{j=k}^n(-1)^{n-j}\binom nj\binom jk.\end{aligned}$$
-Since $\binom nj\binom jk=\binom nk\binom{n-k}{j-k}$, the inner sum is $\binom nk(1-1)^{n-k}$, which is $0$ unless $k=n$, and then it is $1$. Only the diagonal $k=n$ survives, leaving $g(n)$.
+Since $\binom nj\binom jk=\binom nk\binom{n-k}{j-k}$, the inner sum is $\binom nk(1-1)^{n-k}$, which is $0$ unless $k=n$, and then it is $1$. Only the diagonal $k=n$ survives, leaving $g(n)$. $\square$
 
 {{item:e-stress}}
 
@@ -148,7 +148,7 @@ So $T_n=\dfrac{r-(n+1)r^{n+1}+nr^{n+2}}{(1-r)^2}$. The terms with $r^{n+1}$ and 
 If $\lvert r\rvert<1$ and $P$ is a polynomial, then $P(n)\,r^n\to0$ as $n\to\infty$, and $\sum_kP(k)\,r^k$ converges.
 :::
 
-__Proof.__ The ratio of consecutive terms is $\dfrac{P(n+1)}{P(n)}\,r$ (for $n$ past the roots of $P$), and $\dfrac{P(n+1)}{P(n)}\to1$. So past some $N$ the ratio has absolute value at most $q=\frac{1+\lvert r\rvert}2<1$, and then $\lvert P(n)r^n\rvert\le\lvert P(N)r^N\rvert q^{n-N}$. The terms are bounded by a convergent geometric series.
+__Proof.__ The ratio of consecutive terms is $\dfrac{P(n+1)}{P(n)}\,r$ (for $n$ past the roots of $P$), and $\dfrac{P(n+1)}{P(n)}\to1$. So past some $N$ the ratio has absolute value at most $q=\frac{1+\lvert r\rvert}2<1$, and then $\lvert P(n)r^n\rvert\le\lvert P(N)r^N\rvert q^{n-N}$. The terms are bounded by a convergent geometric series. $\square$
 
 So the infinite sum is the limit of the finite formula: the tail goes to $0$ and $\sum_{k\ge0}kr^k=\dfrac r{(1-r)^2}$. Two values of $r$ need separate treatment. At $r=1$ the formula divides by $0$, and the sum is $\frac{n(n+1)}2$. At $r=-1$ the formula is fine for finite $n$, but the terms do not shrink and the infinite sum diverges; pairing neighbors is the quickest way to the finite sum.
 
@@ -178,7 +178,7 @@ For a polynomial $A(x)=\sum a_kx^k$ and $r\in\{0,1,2\}$,
 $$\begin{aligned}&\sum_{k\equiv r\ (\mathrm{mod}\ 3)}a_k\\&\quad=\frac13\left(A(1)+\omega^{-r}A(\omega)+\omega^{-2r}A(\omega^2)\right).\end{aligned}$$
 :::
 
-__Proof.__ The right side is $\frac13\sum_ka_k\left(1+\omega^{k-r}+\omega^{2(k-r)}\right)$, and the bracket is $3$ when $k\equiv r$ and $0$ otherwise.
+__Proof.__ The right side is $\frac13\sum_ka_k\left(1+\omega^{k-r}+\omega^{2(k-r)}\right)$, and the bracket is $3$ when $k\equiv r$ and $0$ otherwise. $\square$
 
 For $A(x)=(1+x)^n$: $1+\omega=\frac12+\frac{\sqrt3}2i$ has absolute value $1$ and angle $60^\circ$, and $1+\omega^2$ is its conjugate. So $A(\omega)+A(\omega^2)=2\cos\frac{n\pi}3$, and
 $$\sum_{k\equiv0}\binom nk=\frac{2^n+2\cos\frac{n\pi}3}3.$$
@@ -339,7 +339,7 @@ __Telescope.__ The partial sum to $N$ is $16\left(x+\frac{x^2}2-\frac{x^{N+1}}{N
       slug: "2016-amc-12b-21",
       prompt: "Enter the letter of your choice.",
       answer: "B",
-      hints: [String.raw`Put $D$ at the origin with $\overline{DC}$ on the $x$-axis. If $Q_i=(q,0)$, where is $Q_{i+1}$?`],
+      hints: [String.raw`Which origin and axis make the points $Q_i$ easy to locate? If $Q_i$ is at distance $q$ from $D$, where is $Q_{i+1}$?`],
       solution: String.raw`__Coordinates.__ Take $D=(0,0)$, $C=(1,0)$, $A=(0,1)$, so $\overline{BD}$ is $y=x$. If $Q_i=(q,0)$, the line $AQ_i$ is $y=1-\frac xq$, and it meets $y=x$ at $P_i=\left(\frac q{1+q},\frac q{1+q}\right)$. So $Q_{i+1}=\left(\frac q{1+q},0\right)$. Starting from $q=\frac12$, the reciprocal $\frac1q$ goes up by $1$ each step, so $Q_i=\left(\frac1{i+1},0\right)$ and $P_i=\left(\frac1{i+2},\frac1{i+2}\right)$ ({{ref:fig:amc16}}).
 
 __Telescope.__ The area of $\triangle DQ_iP_i$ is $\frac12\cdot\frac1{i+1}\cdot\frac1{i+2}=\frac12\left(\frac1{i+1}-\frac1{i+2}\right)$, and the sum over $i\ge1$ is $\frac12\cdot\frac12=\frac14$, choice $\boxed{\text{(B)}}$.

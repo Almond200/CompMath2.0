@@ -43,7 +43,7 @@ Let $f$ and $g$ be defined on an interval $I$.
 3. Let $g$ be monotonic on $I$, with all its values in an interval $J$ on which $f$ is monotonic. Then $f(g(x))$ is monotonic on $I$: increasing if $f$ and $g$ have the same direction, decreasing if they have opposite directions.
 :::
 
-Take $x_1<x_2$ in $I$. In part 1, $f(x_1)<f(x_2)$ and $g(x_1)<g(x_2)$; adding gives $(f+g)(x_1)<(f+g)(x_2)$, and multiplying the first by $c>0$ keeps it. In part 2, multiplying by $-1$ reverses the inequality, and for positive numbers $0<f(x_1)<f(x_2)$ gives $\dfrac1{f(x_1)}>\dfrac1{f(x_2)}$. In part 3, suppose both are increasing: then $g(x_1)<g(x_2)$, both in $J$, so $f(g(x_1))<f(g(x_2))$. Each decreasing function in the chain reverses the inequality once, so two reversals give an increasing function and one gives a decreasing one.
+__Proof.__ Take $x_1<x_2$ in $I$. In part 1, $f(x_1)<f(x_2)$ and $g(x_1)<g(x_2)$; adding gives $(f+g)(x_1)<(f+g)(x_2)$, and multiplying the first by $c>0$ keeps it. In part 2, multiplying by $-1$ reverses the inequality, and for positive numbers $0<f(x_1)<f(x_2)$ gives $\dfrac1{f(x_1)}>\dfrac1{f(x_2)}$. In part 3, suppose both are increasing: then $g(x_1)<g(x_2)$, both in $J$, so $f(g(x_1))<f(g(x_2))$. Each decreasing function in the chain reverses the inequality once, so two reversals give an increasing function and one gives a decreasing one. $\square$
 
 The theorem says nothing about $f-g$ or $fg$, and they need not be monotonic: $x$ and $x$ are increasing on $\mathbb R$, but $x\cdot x=x^2$ is not.
 
@@ -57,7 +57,7 @@ Let $f$ be monotonic on an interval $I$, and let $u$ and $v$ be in $I$.
 2. If $f$ is increasing on $I$, then $f(u)<f(v)$ exactly when $u<v$. If $f$ is decreasing on $I$, then $f(u)<f(v)$ exactly when $u>v$.
 :::
 
-For part 1, if $u\ne v$, say $u<v$, then $f(u)<f(v)$ or $f(u)>f(v)$, so the values differ. For part 2 with $f$ increasing, $u<v$ gives $f(u)<f(v)$ by the definition; conversely, if $u\ge v$ then $f(u)\ge f(v)$ (equal values when $u=v$), so $f(u)<f(v)$ forces $u<v$. The decreasing case is the same with the inequality reversed.
+__Proof.__ For part 1, if $u\ne v$, say $u<v$, then $f(u)<f(v)$ or $f(u)>f(v)$, so the values differ. For part 2 with $f$ increasing, $u<v$ gives $f(u)<f(v)$ by the definition; conversely, if $u\ge v$ then $f(u)\ge f(v)$ (equal values when $u=v$), so $f(u)<f(v)$ forces $u<v$. The decreasing case is the same with the inequality reversed. $\square$
 
 Part 1 gives uniqueness: an equation $f(x)=c$ with $f$ monotonic has at most one solution, and if one is found by inspection there is no other. Whether a solution exists is a separate question. All the functions in this chapter are built from those of Chapters A2.2 to A2.4, whose graphs have no breaks (A2.2.6), so a monotonic one takes every value between its values at two points.
 
@@ -106,7 +106,7 @@ Let $f$ and $g$ have the same domain, symmetric about $0$.
 4. If $f$ is odd and $0$ is in its domain, then $f(0)=0$.
 :::
 
-Parts 1 and 2 are direct: for example, if $f$ and $g$ are odd, then $f(-x)g(-x)=(-f(x))(-g(x))=f(x)g(x)$. Part 3 follows because $(-x)^n=x^n$ for even $n$ and $(-x)^n=-x^n$ for odd $n$. For part 4, $f(0)=f(-0)=-f(0)$, so $f(0)=0$.
+__Proof.__ Parts 1 and 2 are direct: for example, if $f$ and $g$ are odd, then $f(-x)g(-x)=(-f(x))(-g(x))=f(x)g(x)$. Part 3 follows because $(-x)^n=x^n$ for even $n$ and $(-x)^n=-x^n$ for odd $n$. For part 4, $f(0)=f(-0)=-f(0)$, so $f(0)=0$. $\square$
 
 ### Using the half you know
 
@@ -137,7 +137,9 @@ $$\begin{gathered}E(x)=\frac{f(x)+f(-x)}2\quad\text{is even,}\\O(x)=\frac{f(x)-f
 This is the only way to write $f$ as an even function plus an odd function on $D$.
 :::
 
-Adding the two formulas gives $f(x)$. Replacing $x$ by $-x$ leaves $E$ unchanged and changes the sign of $O$, so $E$ is even and $O$ is odd. For uniqueness, suppose $f=E_1+O_1$ with $E_1$ even and $O_1$ odd. Then $f(-x)=E_1(x)-O_1(x)$, and adding and subtracting the two equations gives $E_1=E$ and $O_1=O$. The proof is the method: to separate the parts, write the equation at $x$ and at $-x$ and add or subtract.
+__Proof.__ Adding the two formulas gives $f(x)$. Replacing $x$ by $-x$ leaves $E$ unchanged and changes the sign of $O$, so $E$ is even and $O$ is odd. For uniqueness, suppose $f=E_1+O_1$ with $E_1$ even and $O_1$ odd. Then $f(-x)=E_1(x)-O_1(x)$, and adding and subtracting the two equations gives $E_1=E$ and $O_1=O$. $\square$
+
+The proof is the method: to separate the parts, write the equation at $x$ and at $-x$ and add or subtract.
 
 For a polynomial the even part is the sum of its even-power terms and the odd part the sum of its odd-power terms, by {{ref:thm-parity}}, part 3, and uniqueness. Two consequences are used constantly.
 
@@ -147,7 +149,7 @@ Let $p(x)=a_0+a_1x+\dots+a_nx^n$.
 2. $p$ is an even function exactly when every odd-power coefficient is $0$, and an odd function exactly when every even-power coefficient is $0$.
 :::
 
-Part 1 is $E(1)$ and $O(1)$. For part 2, if $p$ is even its odd part is the zero function, so the polynomial $a_1x+a_3x^3+\cdots$ has every real number as a root and is the zero polynomial (A1.10); the odd case is the same.
+__Proof.__ Part 1 is $E(1)$ and $O(1)$. For part 2, if $p$ is even its odd part is the zero function, so the polynomial $a_1x+a_3x^3+\cdots$ has every real number as a root and is the zero polynomial (A1.10); the odd case is the same. $\square$
 
 {{item:c-coef}}
 
@@ -184,7 +186,7 @@ Let $f$ be defined on a domain $D$ that is symmetric about $a$: whenever $a+t$ i
 2. The graph of $f$ is symmetric about the point $(a,b)$ exactly when $f(a+t)+f(a-t)=2b$ for every $t$, that is, $f(x)+f(2a-x)=2b$. Equivalently, $g(t)=f(a+t)-b$ is odd.
 :::
 
-The graph is symmetric in $x=a$ when the image $(2a-x,f(x))$ of every point $(x,f(x))$ is on the graph, that is, when $f(2a-x)=f(x)$. Writing $x=a+t$ gives $f(a-t)=f(a+t)$, which says that $g$ is even. The point case is the same with the image $(2a-x,2b-f(x))$.
+__Proof.__ The graph is symmetric in $x=a$ when the image $(2a-x,f(x))$ of every point $(x,f(x))$ is on the graph, that is, when $f(2a-x)=f(x)$. Writing $x=a+t$ gives $f(a-t)=f(a+t)$, which says that $g$ is even. The point case is the same with the image $(2a-x,2b-f(x))$. $\square$
 
 A shift turns the general case into the one at the origin, so everything in Sections A2.5.2 and A2.5.3 applies. The relations in the theorem are also how such symmetry appears in a problem: $f(x)+f(1-x)=10$ says that the graph is symmetric about $\left(\tfrac12,5\right)$, without any formula.
 
@@ -196,9 +198,9 @@ Every quadratic has an axis. Every cubic has a center.
 Let $f(x)=ax^3+bx^2+cx+d$ with $a\ne0$, and let $h=-\dfrac b{3a}$. Then the graph of $f$ is symmetric about the point $(h,f(h))$.
 :::
 
-Expand $f(h+t)$ in powers of $t$:
+__Proof.__ Expand $f(h+t)$ in powers of $t$:
 $$\begin{aligned}f(h+t)&=at^3+(3ah+b)t^2\\&\quad+\left(3ah^2+2bh+c\right)t+f(h).\end{aligned}$$
-The choice of $h$ makes the coefficient of $t^2$ zero, so $f(h+t)-f(h)$ has only odd powers of $t$ and is odd ({{ref:thm-parity}}). By {{ref:thm-sym}}, part 2, the graph is symmetric about $(h,f(h))$.
+The choice of $h$ makes the coefficient of $t^2$ zero, so $f(h+t)-f(h)$ has only odd powers of $t$ and is odd ({{ref:thm-parity}}). By {{ref:thm-sym}}, part 2, the graph is symmetric about $(h,f(h))$. $\square$
 
 {{item:ex-cubic}}
 
@@ -244,7 +246,7 @@ Let $f$ be periodic.
 3. If two positive integers $p$ and $q$ are periods, then $\gcd(p,q)$ is a period.
 :::
 
-For part 1, $f(x+T)=f(x)$ for every $x$, so $f(x+2T)=f((x+T)+T)=f(x+T)=f(x)$, and so on; replacing $x$ by $x-T$ gives $f(x-T)=f(x)$, so negative multiples work too. For part 2, $f(x+S-T)=f((x-T)+S)=f(x-T)=f(x)$, and $S+T$ is similar. For part 3, Euclid's algorithm (N1.3) reaches $\gcd(p,q)$ from $p$ and $q$ by repeatedly replacing the larger of two numbers by their difference; by part 2 each new number is still a period.
+__Proof.__ For part 1, $f(x+T)=f(x)$ for every $x$, so $f(x+2T)=f((x+T)+T)=f(x+T)=f(x)$, and so on; replacing $x$ by $x-T$ gives $f(x-T)=f(x)$, so negative multiples work too. For part 2, $f(x+S-T)=f((x-T)+S)=f(x-T)=f(x)$, and $S+T$ is similar. For part 3, Euclid's algorithm (N1.3) reaches $\gcd(p,q)$ from $p$ and $q$ by repeatedly replacing the larger of two numbers by their difference; by part 2 each new number is still a period. $\square$
 
 {{item:c-gcd}}
 
@@ -281,11 +283,11 @@ Let $f$ be defined for all real $x$, and let $a<b$.
 The same statements hold for a sequence, a function defined on the integers, with $k$, $a$ and $b$ integers.
 :::
 
-For part 1, $f(x+2k)=-f(x+k)=f(x)$, and $f(x+2k)=\dfrac1{f(x+k)}=f(x)$ in the second case.
+__Proof.__ For part 1, $f(x+2k)=-f(x+k)=f(x)$, and $f(x+2k)=\dfrac1{f(x+k)}=f(x)$ in the second case.
 
 For parts 2 to 4, write each symmetry as in {{ref:thm-sym}} and apply one after the other. In part 2, $f(2a-x)=f(x)$ and $f(2b-y)=f(y)$; taking $y=2a-x$,
 $$\begin{aligned}f(x+2(b-a))&=f(2b-(2a-x))\\&=f(2a-x)=f(x).\end{aligned}$$
-In part 3 the same substitution in $f(2a-x)=2c-f(x)$ and $f(2b-y)=2c-f(y)$ gives $f(x+2(b-a))=2c-f(2a-x)=f(x)$. In part 4 it gives $f(x+2(b-a))=2c-f(2a-x)=2c-f(x)$, so $f-c$ satisfies part 1 with $k=2(b-a)$, and $4(b-a)$ is a period.
+In part 3 the same substitution in $f(2a-x)=2c-f(x)$ and $f(2b-y)=2c-f(y)$ gives $f(x+2(b-a))=2c-f(2a-x)=f(x)$. In part 4 it gives $f(x+2(b-a))=2c-f(2a-x)=2c-f(x)$, so $f-c$ satisfies part 1 with $k=2(b-a)$, and $4(b-a)$ is a period. $\square$
 
 Two reflections in parallel mirrors make a translation by twice the distance between them; that is the geometry behind part 2.
 
@@ -341,7 +343,9 @@ Chapter A2.6 studies quadratic functions, where the axis of symmetry and monoton
 
 ### Reference cards
 
-Short reference versions: [[odd-even-functions]], [[function-symmetry-equation]] and [[periodic-sequences]].`
+- [[odd-even-functions]] Even and odd functions and the symmetry of their graphs.
+- [[function-symmetry-equation]] Reading an axis or a center of symmetry from an equation in $f$.
+- [[periodic-sequences]] A term far down a sequence, found from its period.`
   },
   items: {
     "open-shift": {

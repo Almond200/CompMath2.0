@@ -281,7 +281,11 @@ A2.16 defines sine and cosine for every angle through the whole unit circle, in 
 
 ### Reference cards
 
-Short reference versions: [[special-right-triangles]], [[special-trig-values]], [[common-angle-values]], [[pythagorean-identities]] and [[reduction-identities]].`
+- [[special-right-triangles]] The $45^\circ$ and $30^\circ$–$60^\circ$ right triangles.
+- [[special-trig-values]] Exact values at $15^\circ$, $18^\circ$ and the angles built from them.
+- [[common-angle-values]] The ratios of $30^\circ$, $45^\circ$ and $60^\circ$.
+- [[pythagorean-identities]] Identities that turn any ratio of one angle into any other.
+- [[reduction-identities]] The complementary-angle relations, such as $\sin(90^\circ-\theta)=\cos\theta$.`
   },
   items: {
     "open-ratio": {

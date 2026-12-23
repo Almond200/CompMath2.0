@@ -177,7 +177,11 @@ $$\begin{aligned}(10a+b)-(10b+a)&=9(a-b),\\(10a+b)+(10b+a)&=11(a+b).\end{aligned
 Two-digit numbers: the difference of $\overline{ab}$ and $\overline{ba}$ is $9(a-b)$, and the sum is $11(a+b)$. Three-digit numbers: the difference of $\overline{abc}$ and $\overline{cba}$ is $99(a-c)$.
 :::
 
-The bar shows that digits are meant and not a product. For three digits we have $(100a+10b+c)-(100c+10b+a)=99a-99c$. The middle digit has no influence.
+The bar shows that digits are meant and not a product.
+
+__Proof.__ The two-digit formulas are the display above. For three digits we have $(100a+10b+c)-(100c+10b+a)=99a-99c$. $\square$
+
+The middle digit has no influence on this difference.
 
 {{item:ex-14a}}
 
@@ -640,7 +644,17 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 
 ### Where this goes next
 
-When we changed a number into another base, we took the full groups and the rest. For $-2013$ this was already less clear: which multiple is "the full groups" when the number is negative? And what about numbers like $\sqrt2$, which have no repeating block at all? In N1.6 we look at the integer part exactly, also for negative numbers, and we prove that some numbers are not fractions.`
+When we changed a number into another base, we took the full groups and the rest. For $-2013$ this was already less clear: which multiple is "the full groups" when the number is negative? And what about numbers like $\sqrt2$, which have no repeating block at all? In Chapter N1.6 we look at the integer part exactly, also for negative numbers, and we prove that some numbers are not fractions.
+
+### Reference cards
+
+- [[base-conversion]] Place values in base $b$, and the digits by repeated division.
+- [[unknown-base]] An unknown base found column by column or from an equation, with all digits less than $b$.
+- [[cryptarithms]] Letters for digits, solved column by column with small carries.
+- [[digit-manipulation]] Moved, deleted or exchanged digits written as $10a+b$, with the multiples of $9$, $11$ and $99$.
+- [[digit-sum-carries]] Each carry lowers the digit sum by $9$.
+- [[terminating-decimals]] A fraction in lowest terms terminates exactly when the denominator has only the primes $2$ and $5$.
+- [[repeating-decimals]] A repeating block as a fraction with nines in the denominator.`
   },
   items: {
     "c-open": {
@@ -1081,7 +1095,7 @@ The sum is $630$.`
     },
     "b-24h": {
       kind: "practice", slug: "2024-hmmt-february-algebra-and-number-theory-3", answer: "64", prompt: "Enter a number.",
-      hints: [String.raw`Compare $\overline{bca}$ with ten times $\overline{abc}$.`],
+      hints: [String.raw`Which simple multiple of $\overline{abc}$ is close to $\overline{bca}$?`],
       solution: String.raw`$\overline{bca}=10\cdot\overline{abc}-1000a+a=10\cdot\overline{abc}-999a$. If $x$ divides $\overline{abc}$, then it divides $\overline{bca}$ exactly when $x\mid999a$.
 
 Since $x<100$, there is a multiple of $x$ from $100$ to $199$. So we need $x\mid999$. And this is enough for all $a$. $999=27\cdot37$ has the two-digit divisors $27$ and $37$. The sum is $64$.`
@@ -1398,14 +1412,14 @@ Since $S=0$, we have CASH $=9900+H$. In the units $H+E$ ends in $E$, so $H=0$. T
     },
     "f-09p": {
       kind: "practice", slug: "2009-pumac-division-a-number-theory-1", answer: "42", prompt: "Enter a number.",
-      hints: [String.raw`Which two rules from N1.1 can you use for $17!$?`],
+      hints: [String.raw`Which divisors of $17!$ have tests that use only the digits?`],
       solution: String.raw`$17!$ is a multiple of $9$ and of $11$. The known digits have the sum $57$. So $57+a+b$ is a multiple of $9$, and $a+b$ is $6$ or $15$. The alternating sum from the right gives $9+a-b$, which must be a multiple of $11$. So $a-b=2$ or $a-b=-9$.
 
 $a+b$ and $a-b$ are both even or both odd. $6$ and $2$ give $a=4$, $b=2$. $15$ and $-9$ give $a=3$, $b=12$, which is not a digit. So the number is $42$.`
     },
     "f-17h": {
       kind: "practice", slug: "2017-chmmc-individual-2", answer: "65996", prompt: "Enter a number.",
-      hints: [String.raw`The tens and the hundreds both add $M+M$, but the results are different digits.`],
+      hints: [String.raw`The tens and the hundreds columns both add $M+M$. Why are the results different digits?`],
       solution: String.raw`Units: $C+T$ ends in $C$, so $T=0$. The tens and the hundreds are both $M+M$, but give $A$ and $M$. So the tens carry $1$, and $2M+1$ ends in $M$: $M=9$ and $A=8$. The hundreds carry $1$, too. The first digit changes from $C$ to $P$, so $P=C+1$ and $2H+1=10+U$.
 
 We want a large $C$. $C=7$ would give $P=8=A$. For $C=6$ we have $P=7$. Now $H=5$ gives $U=1$, and all digits are different. ($H=6,7,8,9$ are used.) So CHMMC is $65996$.`
@@ -1707,7 +1721,7 @@ From $4096=16^3$ to $9999$ the number has four digits in base $16$. So $n\le1111
     },
     "ch-18f": {
       kind: "practice", slug: "2018-fermat-contest-25", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write each number as a digit times $r=11\dots1$, and use $10^k=9r+1$.`, String.raw`For large $k$, how can $r$ divide a small number?`],
+      hints: [String.raw`Which number $11\dots1$ divides all three terms, and how is $10^k$ related to it?`, String.raw`For large $k$, how can $r$ divide a small number?`],
       solution: String.raw`Let $r=11\dots1$ with $k$ digits. Then $P_{(2k)}=Pr(10^k+1)=Pr(9r+2)$. We divide the equation by $r$:
 $$\begin{aligned}P(9r+2)-Q&=R^2r,\\r(9P-R^2)&=Q-2P.\end{aligned}$$
 The right side is between $1-18=-17$ and $9-2=7$.
@@ -1720,7 +1734,7 @@ So $N=8+1+2\cdot2017=4043$, and the digit sum is $11$, choice (C).`
     },
     "ch-15f": {
       kind: "practice", slug: "2015-fermat-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which primes can the denominator have if the period is $6$?`, String.raw`Consider all fractions $\frac k{1111110}$. Each reduced fraction with an allowed denominator occurs exactly once.`],
+      hints: [String.raw`Which primes can the denominator have if the period is $6$?`, String.raw`Which number is a multiple of every allowed denominator, and what do the fractions with that denominator show?`],
       solution: String.raw`A period of length $6$ (after a possible prefix) means that the denominator divides $10^j\cdot999999$. $999999=3^3\cdot7\cdot11\cdot13\cdot37$. Since $n$ has no square factor, it divides
 $$L=2\cdot3\cdot5\cdot7\cdot11\cdot13\cdot37=1111110.$$
 All fractions $\frac kL$ with $k=1,2,\dots,L$, when reduced, give each fraction with a denominator dividing $L$ exactly once. So there are $L$ of them, the number $1$ included.
@@ -1731,14 +1745,14 @@ So $F=1111110-1410=1109700$, which has $7$ digits. So $G=1109707$, and the sum o
     },
     "ch-20h": {
       kind: "practice", slug: "2020-hmmt-november-theme-5", answer: "2031", prompt: "Enter a number.",
-      hints: [String.raw`Split the number at the zero: a front part, the zero, and $k$ digits behind it.`, String.raw`For a fixed front part, when is the quotient large?`],
+      hints: [String.raw`What are the parts of $N$ in front of the zero and behind it, and how do $N$ and $M$ depend on them?`, String.raw`For a fixed front part, when is the quotient large?`],
       solution: String.raw`Let $A$ be the part before the zero and $B$ the part behind it with $k$ digits. Then $N=10^{k+1}A+B$ and $M=10^kA+B$ with $0\le B<10^k$. Since $10M=N+9B\ge N$, we have $\frac MN\ge\frac1{10}$, and equality holds for $B=0$.
 
 For the upper bound: $\frac MN=1-\frac{9\cdot10^kA}{10^{k+1}A+B}$ grows with $B$ and falls with $A$. So the largest values come from $A=1$ and $B$ near $10^k$. There $\frac MN$ is below $\frac{2\cdot10^k}{11\cdot10^k}=\frac2{11}$ and comes as close to it as we want, for example $\frac{1999}{10999}$. So the interval is $\left[\frac1{10},\frac2{11}\right)$, and the answer is $1000+1000+20+11=2031$.`
     },
     "ch-86a": {
       kind: "practice", slug: "1986-aime-10", answer: "358", prompt: "Enter a number.",
-      hints: [String.raw`Add the number $\overline{abc}$ to the five others.`, String.raw`Which values of $a+b+c$ are possible for this $N$?`],
+      hints: [String.raw`What would the sum be if $\overline{abc}$ itself were included?`, String.raw`Which values of $a+b+c$ are possible for this $N$?`],
       solution: String.raw`All six numbers together are $222(a+b+c)$, since each digit stands twice at each place. So $\overline{abc}=222s-3194$ with $s=a+b+c$. The number must be between $100$ and $999$. So $s$ is $15,16,17$ or $18$.
 
 - $s=15$: $136$ has the digit sum $10$.
@@ -1771,7 +1785,7 @@ $2007=2202100_3$. The palindromes with seven digits that are too large begin wit
     },
     "ch-08a": {
       kind: "practice", slug: "2008-aime-ii-4", answer: "21", prompt: "Enter a number.",
-      hints: [String.raw`Begin with the power of $3$ that is nearest to $2008$.`, String.raw`The rest is negative or positive. Continue in the same way with it.`],
+      hints: [String.raw`Which power of $3$ must appear, and with which sign?`, String.raw`What is left after that power, and does the same reasoning apply to it?`],
       solution: String.raw`$3^7=2187$ is near: $2008=2187-179$. Next $179=243-64$, then $64=81-17$, then $17=27-10$ and $10=9+1$. So
 $$2008=3^7-3^5+3^4-3^3+3^2+3^0.$$
 The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument with the digits $-1,0,1$ in {{ref:a-18a}} there is only one such representation.`

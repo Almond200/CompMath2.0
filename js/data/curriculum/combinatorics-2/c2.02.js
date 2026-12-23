@@ -304,7 +304,13 @@ Chapter C2.3 counts one set through another by a one-to-one correspondence, and 
 
 ### Reference cards
 
-Short reference versions: [[inclusion-exclusion]], [[complementary-counting]], [[floor-multiples]], [[eulers-totient]], [[coprime-residue-sum]], [[surjections]] and [[derangements]].`
+- [[inclusion-exclusion]] The alternating sum over intersections of sets.
+- [[complementary-counting]] Counting the objects that break a condition and subtracting.
+- [[floor-multiples]] Counting the multiples of $d$ up to $n$ with $\lfloor n/d\rfloor$.
+- [[eulers-totient]] The number of residues coprime to $n$, from its prime factors.
+- [[coprime-residue-sum]] The sum of the residues coprime to $n$, by pairing $k$ with $n-k$.
+- [[surjections]] Onto functions, counted by inclusion-exclusion.
+- [[derangements]] Permutations with no fixed point.`
   },
   items: {
     "open-23": {

@@ -61,7 +61,9 @@ This lets us replace a troublesome line by a better one in the middle of a chase
 For four distinct points $A,B,X,Y$ with neither $X$ nor $Y$ on line $AB$, the four points are concyclic exactly when $\measuredangle AXB=\measuredangle AYB$ modulo $180^\circ$.
 :::
 
-On the same side of $AB$ the turns from the first ray to the second have the same sign, so equality means the ordinary angles are equal. On opposite sides their signs differ and the two ordinary angles must add to $180^\circ$, as in {{ref:fig:turn}}. These are precisely the two cases of the inscribed angle criterion and its converse (G2.3.3). The exclusion of points on $AB$ matters: four collinear points can give two zero turns.
+__Proof.__ On the same side of $AB$ the turns from the first ray to the second have the same sign, so equality means the ordinary angles are equal. On opposite sides their signs differ and the two ordinary angles must add to $180^\circ$, as in {{ref:fig:turn}}. These are precisely the two cases of the inscribed angle criterion and its converse (G2.3.3). $\square$
+
+The exclusion of points on $AB$ matters: four collinear points can give two zero turns.
 
 {{item:ex-exterior}}
 
@@ -292,10 +294,10 @@ A directed angle lets a chord carry information past a change in point order. A 
 
 ### Signals to look for
 
-- Two right angles with the same opposite endpoints suggest a diameter. Decide whether you want an angle on a chord or a product on a secant.
-- A midpoint and an unrelated ratio suggest transferring one fraction to the line of the other.
-- A sum of lengths invites a path. For a minimum, check the order of the points where equality would occur.
-- Several feet on one line favor that line as an axis. Two independent angle bisectors may instead yield two ratios immediately.
+- Two right angles with the same opposite endpoints: look for the circle on that diameter, then decide whether you want an angle on a chord or a product on a secant.
+- A midpoint and an unrelated ratio: transfer one fraction to the line of the other with a parallel.
+- A sum of lengths: make it a path, and for a minimum check the order of the points where equality would occur.
+- Several feet on one line: take that line as an axis. Two independent angle bisectors may instead give two ratios at once.
 
 ### Where this goes next
 
@@ -303,10 +305,10 @@ What if you know the right triangles to compare but there are too many ratios to
 
 ### Reference cards
 
-- [[angle-chasing]] recalls how to move an angle between lines.
-- [[power-of-a-point]] summarizes the products to use once the hidden circle is found.
-- [[rotation-trick]] recalls how a turn can join separated lengths.
-- [[reflect-across-the-line]] collects the path and midpoint consequences of a reflection.`
+- [[angle-chasing]] Moving an angle from one line to another, directed angles included.
+- [[power-of-a-point]] The products to use once a hidden circle is found.
+- [[rotation-trick]] A turn that joins separated lengths into one triangle.
+- [[reflect-across-the-line]] The path and midpoint consequences of a reflection.`
   },
   items: {
     "open": {

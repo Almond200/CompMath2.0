@@ -32,12 +32,12 @@ $$AC\cdot BD=AB\cdot CD+AD\cdot BC.$$
 The product of the diagonals equals the sum of the products of the two pairs of opposite sides.
 :::
 
-The proof splits the diagonal $BD$ into two pieces, each found from a pair of similar triangles. Choose the point $E$ of segment $BD$ with $\angle BAE=\angle CAD$ ({{ref:fig:ptolemy-proof}}). (It exists because ray $AC$ lies inside $\angle BAD$, so $\angle CAD<\angle BAD$.)
+__Proof.__ The proof splits the diagonal $BD$ into two pieces, each found from a pair of similar triangles. Choose the point $E$ of segment $BD$ with $\angle BAE=\angle CAD$ ({{ref:fig:ptolemy-proof}}). (It exists because ray $AC$ lies inside $\angle BAD$, so $\angle CAD<\angle BAD$.)
 
 - Triangles $ABE$ and $ACD$: $\angle BAE=\angle CAD$ by the choice of $E$, and $\angle ABE=\angle ABD=\angle ACD$, inscribed angles on arc $AD$. So they are similar, and $\dfrac{BE}{CD}=\dfrac{AB}{AC}$, that is, $BE=\dfrac{AB\cdot CD}{AC}$.
 - Triangles $ABC$ and $AED$: $\angle BAC$ and $\angle EAD$ differ from the equal angles $\angle BAE$ and $\angle CAD$ by the same angle $\angle EAC$, so $\angle BAC=\angle EAD$; and $\angle ACB=\angle ADB=\angle ADE$, inscribed angles on arc $AB$. So they are similar, and $\dfrac{ED}{BC}=\dfrac{AD}{AC}$, that is, $ED=\dfrac{AD\cdot BC}{AC}$.
 
-Since $E$ is on segment $BD$, $BD=BE+ED=\dfrac{AB\cdot CD+AD\cdot BC}{AC}$. Multiplying by $AC$ gives the theorem.
+Since $E$ is on segment $BD$, $BD=BE+ED=\dfrac{AB\cdot CD+AD\cdot BC}{AC}$. Multiplying by $AC$ gives the theorem. $\square$
 
 {{item:c-order}}
 
@@ -49,7 +49,7 @@ The order matters: the products on the right pair __opposite__ sides, and the le
 If $ABC$ is equilateral and $P$ lies on the arc $BC$ of its circumcircle not containing $A$, then $PA=PB+PC$.
 :::
 
-The points are in the order $A$, $B$, $P$, $C$ around the circle, so the {{ref:thm-ptolemy}} for $ABPC$ gives $PA\cdot BC=AB\cdot PC+AC\cdot PB$. All three sides of the triangle are equal, and dividing by the side gives $PA=PB+PC$.
+__Proof.__ The points are in the order $A$, $B$, $P$, $C$ around the circle, so the {{ref:thm-ptolemy}} for $ABPC$ gives $PA\cdot BC=AB\cdot PC+AC\cdot PB$. All three sides of the triangle are equal, and dividing by the side gives $PA=PB+PC$. $\square$
 
 {{item:c-equilateral}}
 
@@ -76,12 +76,12 @@ $$AC\cdot BD\le AB\cdot CD+AD\cdot BC,$$
 with equality exactly when $ABCD$ is cyclic.
 :::
 
-Build $E$ so that triangle $ABE$ is similar to triangle $ACD$, turned the same way round: $\angle BAE=\angle CAD$, on the same side of $AB$ as $D$, and $AE=\dfrac{AB\cdot AD}{AC}$ ({{ref:fig:ptolemy-inequality}}).
+__Proof.__ Build $E$ so that triangle $ABE$ is similar to triangle $ACD$, turned the same way round: $\angle BAE=\angle CAD$, on the same side of $AB$ as $D$, and $AE=\dfrac{AB\cdot AD}{AC}$ ({{ref:fig:ptolemy-inequality}}).
 
 - Triangles $ABE$ and $ACD$ are similar by SAS ($\tfrac{AB}{AC}=\tfrac{AE}{AD}$, with the angle at $A$ equal), so $BE=\dfrac{AB\cdot CD}{AC}$.
 - Triangles $ABC$ and $AED$: $\angle BAC=\angle EAD$ (as in the proof of the {{ref:thm-ptolemy}}, both differ from the equal angles $\angle BAE$ and $\angle CAD$ by $\angle EAC$), and $\dfrac{AB}{AE}=\dfrac{AC}{AD}$ from the definition of $AE$. So they are similar by SAS, and $ED=\dfrac{AD\cdot BC}{AC}$.
 
-Now no circle is needed: by the triangle inequality, $BD\le BE+ED$, and multiplying by $AC$ gives the inequality. Equality holds exactly when $E$ lies on segment $BD$. Section G2.5.3 shows that this happens exactly when $ABCD$ is cyclic; the {{ref:thm-ptolemy}} already gives equality in that case.
+Now no circle is needed: by the triangle inequality, $BD\le BE+ED$, and multiplying by $AC$ gives the inequality. Equality holds exactly when $E$ lies on segment $BD$. Section G2.5.3 shows that this happens exactly when $ABCD$ is cyclic; the {{ref:thm-ptolemy}} already gives equality in that case. $\square$
 
 {{item:c-ineq}}
 
@@ -102,7 +102,7 @@ The inequality gives a bound, and the cyclic case shows the bound is reached. Th
 If a convex quadrilateral $ABCD$ satisfies $AC\cdot BD=AB\cdot CD+AD\cdot BC$, then it is cyclic.
 :::
 
-Build $E$ as in the proof of the {{ref:thm-ptolemy-ineq}}. Equality in $BD\le BE+ED$ puts $E$ on segment $BD$, so ray $BE$ is ray $BD$, and $\angle ABD=\angle ABE=\angle ACD$ (similar triangles $ABE$ and $ACD$). The points $B$ and $C$ see segment $AD$ under equal angles, from the same side because $ABCD$ is convex, so $A$, $B$, $C$, $D$ are concyclic by the equal-angle test (Section G2.3.3).
+__Proof.__ Build $E$ as in the proof of the {{ref:thm-ptolemy-ineq}}. Equality in $BD\le BE+ED$ puts $E$ on segment $BD$, so ray $BE$ is ray $BD$, and $\angle ABD=\angle ABE=\angle ACD$ (similar triangles $ABE$ and $ACD$). The points $B$ and $C$ see segment $AD$ under equal angles, from the same side because $ABCD$ is convex, so $A$, $B$, $C$, $D$ are concyclic by the equal-angle test (Section G2.3.3). $\square$
 
 This is a seventh test for concyclic points, and the first that uses only lengths of the quadrilateral itself. It is most useful when the six lengths are known or related by an equation.
 
@@ -137,13 +137,15 @@ Perpendiculars from a point of the circumcircle to the three sides have a surpri
 Let $P$ be a point of the circumcircle of triangle $ABC$, and let $D$, $E$, $F$ be the feet of the perpendiculars from $P$ to the lines $BC$, $CA$, $AB$. Then $D$, $E$, $F$ are collinear.
 :::
 
-Take $P$ on the arc $BC$ not containing $A$, as in {{ref:fig:simson}}, with $D$ on side $BC$, $E$ on side $CA$, and $F$ on line $AB$ beyond $B$; the other positions are handled the same way.
+__Proof.__ Take $P$ on the arc $BC$ not containing $A$, as in {{ref:fig:simson}}, with $D$ on side $BC$, $E$ on side $CA$, and $F$ on line $AB$ beyond $B$; the other positions are handled the same way.
 
 - $\angle PDC=\angle PEC=90^\circ$, so $P$, $D$, $E$, $C$ lie on the circle with diameter $PC$. $E$ and $C$ are on the same side of line $PD$, so $\angle PED=\angle PCD$ (inscribed angles on chord $PD$).
 - $\angle PEA=\angle PFA=90^\circ$, so $P$, $E$, $F$, $A$ lie on the circle with diameter $PA$. $E$ and $A$ are on the same side of line $PF$, so $\angle PEF=\angle PAF$ (on chord $PF$).
 - $\angle PCD=\angle PCB$ and $\angle PAF=\angle PAB$, and these are equal: inscribed angles on arc $PB$ of the circumcircle.
 
-So $\angle PED=\angle PEF$. The points $D$ and $F$ are on the same side of line $PE$, so the rays $ED$ and $EF$ make the same angle with ray $EP$ on the same side: they are the same ray, and $D$, $E$, $F$ lie on one line, the Simson line of $P$. Conversely, if the three feet are collinear then $P$ is on the circumcircle; we do not need this direction.
+So $\angle PED=\angle PEF$. The points $D$ and $F$ are on the same side of line $PE$, so the rays $ED$ and $EF$ make the same angle with ray $EP$ on the same side: they are the same ray, and $D$, $E$, $F$ lie on one line, the Simson line of $P$. $\square$
+
+Conversely, if the three feet are collinear then $P$ is on the circumcircle; we do not need this direction.
 
 {{item:c-simson}}
 
@@ -165,11 +167,11 @@ In triangle $ABC$, let $D$ be a point of side $BC$, and write $a=BC$, $b=CA$, $c
 $$b^2m+c^2n=a\left(d^2+mn\right).$$
 :::
 
-Put line $BC$ on a number line with $D$ at $0$, so $B=-m$ and $C=n$, and let $H=h$ be the foot of the perpendicular from $A$, with $AH=k$ ({{ref:fig:stewart}}). Three right triangles share the leg $AH$:
+__Proof.__ Put line $BC$ on a number line with $D$ at $0$, so $B=-m$ and $C=n$, and let $H=h$ be the foot of the perpendicular from $A$, with $AH=k$ ({{ref:fig:stewart}}). Three right triangles share the leg $AH$:
 $$\begin{gathered}c^2=k^2+(h+m)^2,\qquad d^2=k^2+h^2,\\b^2=k^2+(h-n)^2.\end{gathered}$$
 Subtracting the middle equation, $c^2=d^2+m^2+2hm$ and $b^2=d^2+n^2-2hn$. Multiply the first by $n$ and the second by $m$, and add: the $h$ terms cancel, and
 $$\begin{aligned}c^2n+b^2m&=(m+n)d^2+mn(m+n)\\&=a\left(d^2+mn\right).\end{aligned}$$
-The signed coordinate $h$ handles every position of the foot at once.
+The signed coordinate $h$ handles every position of the foot at once. $\square$
 
 A memory aid: "a man and his dad put a bomb in the sink", $man+dad=bmb+cnc$, which is the same equation.
 
@@ -177,7 +179,7 @@ A memory aid: "a man and his dad put a bomb in the sink", $man+dad=bmb+cnc$, whi
 The median from $A$ has length $m_a$ with $m_a^2=\dfrac{2b^2+2c^2-a^2}{4}$.
 :::
 
-Take $m=n=\tfrac a2$ in the {{ref:thm-stewart}}: $\tfrac a2\left(b^2+c^2\right)=a\left(m_a^2+\tfrac{a^2}4\right)$.
+__Proof.__ Take $m=n=\tfrac a2$ in the {{ref:thm-stewart}}: $\tfrac a2\left(b^2+c^2\right)=a\left(m_a^2+\tfrac{a^2}4\right)$. $\square$
 
 {{item:c-median}}
 
@@ -209,7 +211,7 @@ $$K^2=(s-a)(s-b)(s-c)(s-d).$$
 
 {{fig:brahmagupta-proof}}
 
-Let the sides be $AB=a$, $BC=b$, $CD=c$, $DA=d$. If both pairs of opposite sides are parallel, $ABCD$ is a rectangle, and the formula gives $K^2=a^2b^2$. Otherwise name the vertices so that lines $DA$ and $CB$ are not parallel and meet at $E$ beyond $A$ and $B$, so $a<c$ ({{ref:fig:brahmagupta-proof}}).
+__Proof.__ Let the sides be $AB=a$, $BC=b$, $CD=c$, $DA=d$. If both pairs of opposite sides are parallel, $ABCD$ is a rectangle, and the formula gives $K^2=a^2b^2$. Otherwise name the vertices so that lines $DA$ and $CB$ are not parallel and meet at $E$ beyond $A$ and $B$, so $a<c$ ({{ref:fig:brahmagupta-proof}}).
 
 __Similar triangles.__ The exterior angle of the cyclic quadrilateral at $A$ equals the interior angle at $C$ (Section G2.3.2), so triangles $EAB$ and $ECD$ share the angle at $E$ and have $\angle EAB=\angle ECD$: they are similar, with $E\leftrightarrow E$, $A\leftrightarrow C$, $B\leftrightarrow D$, and ratio $r=\dfrac ac$. With $x=EA$ and $y=EB$, this says $x=r(y+b)$ and $y=r(x+d)$. Solving,
 $$\begin{gathered}ED=x+d=\frac{c(ab+cd)}{c^2-a^2},\\EC=y+b=\frac{c(ad+bc)}{c^2-a^2}.\end{gathered}$$
@@ -218,7 +220,7 @@ __Heron.__ Then $ED+EC=\dfrac{c(a+c)(b+d)}{c^2-a^2}=\dfrac{c(b+d)}{c-a}$ and $ED
 $$\begin{gathered}\frac{c(b+c+d-a)}{c-a},\quad\frac{c(a+b+d-c)}{c-a},\\\frac{c(a+c+d-b)}{c+a},\quad\frac{c(a+b+c-d)}{c+a},\end{gathered}$$
 and since $b+c+d-a=2(s-a)$ and so on, $[ECD]^2=\dfrac{c^4(s-a)(s-b)(s-c)(s-d)}{(c^2-a^2)^2}$.
 
-__The area.__ Triangle $EAB$ is the smaller similar triangle, with area $r^2[ECD]$, so $K=[ECD]-[EAB]=(1-r^2)[ECD]=\dfrac{c^2-a^2}{c^2}[ECD]$, and squaring gives the formula.
+__The area.__ Triangle $EAB$ is the smaller similar triangle, with area $r^2[ECD]$, so $K=[ECD]-[EAB]=(1-r^2)[ECD]=\dfrac{c^2-a^2}{c^2}[ECD]$, and squaring gives the formula. $\square$
 
 Heron's formula is the case $d=0$, where the quadrilateral collapses to a triangle.
 
@@ -267,7 +269,10 @@ Chapter G2.6 puts figures on coordinates, where a circle is an equation and powe
 
 ### Reference cards
 
-Short reference versions: [[ptolemys-theorem]], [[stewarts-theorem]], [[brahmaguptas-formula]] and [[simson-line]].`
+- [[ptolemys-theorem]] Ptolemy's theorem, its inequality and its converse.
+- [[stewarts-theorem]] The length of a cevian from the sides and the pieces of its base.
+- [[brahmaguptas-formula]] The area of a cyclic quadrilateral from its four sides.
+- [[simson-line]] The feet of the perpendiculars from a point on the circumcircle are collinear.`
   },
   items: {
     "open-rect": {
@@ -388,7 +393,7 @@ __Why it matters.__ The converse turns a statement about lengths, $PA=PB+PC$, in
     "p-hmmt01": {
       kind: "practice",
       hints: [
-        String.raw`Look for a circle first: what do the equal angles $\angle EAC$ and $\angle EBC$ say about $A$, $B$, $E$, $C$?`
+        String.raw`What do the equal angles $\angle EAC$ and $\angle EBC$ say about $A$, $B$, $E$, $C$?`
       ], slug: "2001-hmmt-february-geometry-8",
       answer: "17", prompt: "Enter the length.",
       solution: String.raw`__A circle.__ $A$ and $B$ see segment $EC$ under equal angles, $\angle EAC=\angle EBC$. They are on the same side of line $EC$: segment $AE$ crosses segment $BC$ at $D$, so $ABEC$ is a convex quadrilateral, and $A$, $B$ lie on the same side of its side $EC$. By the equal-angle test, $A$, $B$, $E$, $C$ are concyclic: $E$ is on the circumcircle of the equilateral triangle, on arc $BC$.

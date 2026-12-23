@@ -422,7 +422,15 @@ Chapter C2.11 turns to graphs, where indicators count edges, triangles and cross
 
 ### Reference cards
 
-Short reference versions: [[expected-value]], [[indicator-variables]], [[expected-fixed-points]], [[total-expectation]], [[tail-sum-expectation]], [[states-recursion-prob]], [[gamblers-ruin]], [[geometric-distribution]] and [[variance-independence]].`
+- [[expected-value]] Expected value and its linearity.
+- [[indicator-variables]] Writing a count as a sum of indicators.
+- [[expected-fixed-points]] The expected number of fixed points of a random permutation.
+- [[total-expectation]] Expectation by conditioning on the cases.
+- [[tail-sum-expectation]] The expectation as a sum of the probabilities $P(X\ge k)$.
+- [[states-recursion-prob]] First-step equations for probabilities and expected waiting times.
+- [[gamblers-ruin]] The walk between two absorbing ends.
+- [[geometric-distribution]] The expected wait $\frac1p$ for a first success.
+- [[variance-independence]] Variance, and why independence makes it add.`
   },
   items: {
     "open-hats": {
@@ -958,6 +966,7 @@ So $100m+n=754$.`
     },
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-i-13",
+      hints: [String.raw`Which coordinate of Freddy's position matters?`],
       answer: "273", prompt: "Enter the expected number of jumps.",
       solution: String.raw`__One coordinate.__ Only the height $y$ matters ({{ref:fig:river}}). For $y\ge1$, a jump goes up or down with probability $\frac14$ each and sideways with probability $\frac12$; at $y=0$ it goes up with probability $\frac13$ and sideways with probability $\frac23$. From any height, $24$ upward jumps in a row reach the river, so {{ref:lem-finite}} applies.
 
@@ -969,6 +978,7 @@ So $e_{21}=d_{21}+d_{22}+d_{23}=87+91+95=273$.`
     },
     "ch-aime21": {
       kind: "practice", slug: "2021-aime-i-12",
+      hints: [String.raw`Which few numbers describe the position of the three frogs, up to symmetry?`],
       answer: "19", prompt: "Enter $m+n$.",
       solution: String.raw`__States.__ Record the three gaps between consecutive frogs around the $12$-gon; they are even, sum to $12$, and start as $(4,4,4)$ ({{ref:fig:frogs12}}). The frogs stop when a gap is $0$. Up to rotation and reflection the states are $(4,4,4)$, $(2,4,6)$ and $(2,2,8)$.
 
@@ -1025,6 +1035,7 @@ so $p+q=371$.`
     },
     "ch-pumac22": {
       kind: "practice", slug: "2022-pumac-division-a-combinatorics-7",
+      hints: [String.raw`Which pairs of four-sets have indicators that are not independent?`],
       answer: "7420", prompt: "Enter the sum of the absolute values.",
       solution: String.raw`__Indicators.__ $X$ is the sum of the indicators $Y_S$ of the $\binom84=70$ four-sets, each with $E[Y_S]=p^6$. By {{ref:thm-varsum}}, $\operatorname{Var}(X)=\sum_{S,T}\operatorname{Cov}(Y_S,Y_T)$ over ordered pairs.
 

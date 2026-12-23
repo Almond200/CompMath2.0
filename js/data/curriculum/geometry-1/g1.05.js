@@ -104,7 +104,7 @@ Each of the following is true in every parallelogram $ABCD$, and each of them al
 - The diagonals cut each other in half.
 :::
 
-If the opposite sides are equal, then $\triangle ABC\cong\triangle CDA$ by SSS, so the angles along $AC$ are equal and both pairs of sides are parallel. If only $AB$ and $CD$ are known to be parallel and equal, the same triangles are congruent by SAS. If the diagonals halve each other, then $\triangle ABM\cong\triangle CDM$ by SAS, so $AB$ and $CD$ are equal and parallel, and we are back in the second case.
+__Proof.__ If the opposite sides are equal, then $\triangle ABC\cong\triangle CDA$ by SSS, so the angles along $AC$ are equal and both pairs of sides are parallel. If only $AB$ and $CD$ are known to be parallel and equal, the same triangles are congruent by SAS. If the diagonals halve each other, then $\triangle ABM\cong\triangle CDM$ by SAS, so $AB$ and $CD$ are equal and parallel, and we are back in the second case. $\square$
 
 The diagonals also tell the special parallelograms apart.
 
@@ -112,7 +112,7 @@ The diagonals also tell the special parallelograms apart.
 A parallelogram is a rectangle exactly when its diagonals are equal. It is a rhombus exactly when its diagonals are perpendicular.
 :::
 
-If $AC=BD$, then $\triangle ABC\cong\triangle BAD$ by SSS, so the angles at $A$ and $B$ are equal. They add up to $180^\circ$, so both are right angles. In a rectangle the same two triangles are congruent by SAS. For the second part, look at $AB$ and $CB$ in {{ref:fig:para}}. Since $AM=MC$, the point $B$ is equally far from $A$ and $C$ exactly when it lies on the perpendicular bisector of $AC$, that is, when $BM\perp AC$.
+__Proof.__ If $AC=BD$, then $\triangle ABC\cong\triangle BAD$ by SSS, so the angles at $A$ and $B$ are equal. They add up to $180^\circ$, so both are right angles. In a rectangle the same two triangles are congruent by SAS. For the second part, look at $AB$ and $CB$ in {{ref:fig:para}}. Since $AM=MC$, the point $B$ is equally far from $A$ and $C$ exactly when it lies on the perpendicular bisector of $AC$, that is, when $BM\perp AC$. $\square$
 
 Perpendicular diagonals also give the area at once, and the figure need not be a parallelogram.
 
@@ -122,7 +122,7 @@ Perpendicular diagonals also give the area at once, and the figure need not be a
 If the diagonals $d_1$ and $d_2$ of a convex quadrilateral are perpendicular, its area is $\frac12d_1d_2$.
 :::
 
-In {{ref:fig:dperp}} the rectangle has area $d_1d_2$. The diagonals cut it into four small rectangles, and the quadrilateral takes half of each. Rhombuses and kites always have perpendicular diagonals. In a kite, $A$ and $C$ are equally far from $B$ and $D$, so $AC$ is the perpendicular bisector of $BD$.
+__Proof.__ In {{ref:fig:dperp}} the rectangle has area $d_1d_2$. The diagonals cut it into four small rectangles, and the quadrilateral takes half of each. $\square$ Rhombuses and kites always have perpendicular diagonals. In a kite, $A$ and $C$ are equally far from $B$ and $D$, so $AC$ is the perpendicular bisector of $BD$.
 
 {{item:c-quad}}
 
@@ -182,7 +182,7 @@ Let the diagonals of a trapezoid with bases $AB=a$ and $CD=b$ meet at $K$. Then 
 $$a^2:ab:b^2:ab.$$
 :::
 
-The similar triangles give $a^2:b^2$. Along the diagonal $BD$, the triangles $ABK$ and $AKD$ share a height, so their ratio is $BK:KD=a:b$, which is $a^2:ab$. All four together make $(a+b)^2$ parts.
+__Proof.__ The similar triangles give $a^2:b^2$. Along the diagonal $BD$, the triangles $ABK$ and $AKD$ share a height, so their ratio is $BK:KD=a:b$, which is $a^2:ab$. $\square$ All four together make $(a+b)^2$ parts.
 
 {{item:c-wing}}
 
@@ -421,7 +421,15 @@ Triangles with a common height compare like their bases, and a vertex may slide 
 
 ### Where this goes next
 
-Two medians already cut a triangle into thirds. The next chapter follows the medians, the angle bisectors, the perpendicular bisectors and the altitudes to the points where they meet, and area will again do much of the work.`
+Two medians already cut a triangle into thirds. Chapter G1.6 follows the medians, the angle bisectors, the perpendicular bisectors and the altitudes to the points where they meet, and area will again do much of the work.
+
+### Reference cards
+
+- [[cevian-area-ratio]] Triangles with a common height compare like their bases.
+- [[same-base-area-ratio]] Triangles on a common base compare like their heights, for instance across a diagonal.
+- [[trapezoid-parallelogram-areas]] A trapezoid as midsegment times height, and $\frac12d_1d_2$ for perpendicular diagonals.
+- [[shared-angle-area-ratio]] A triangle cut off at a corner, as the product of the two side ratios.
+- [[area-by-pieces]] An awkward region as a sum or a difference of simpler pieces.`
   },
   items: {
     "c-open": {
@@ -861,7 +869,7 @@ Its area is $\frac14\cdot128=32$. $H$ and $I$ are midpoints of $FG$ and $FC$, so
     },
     "p-fermat06": {
       kind: "practice", slug: "2006-fermat-contest-19", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Cut the hexagon into triangle $ABC$, three triangles that meet it only at a corner, and three quadrilaterals next to its sides.`],
+      hints: [String.raw`The hexagon is triangle $ABC$ with pieces at its corners and along its sides. How does each piece compare with $ABC$?`],
       solution: String.raw`Let $[ABC]=1$ ({{ref:fig:hexext}}).
 
 {{fig:hexext}}
@@ -874,7 +882,7 @@ The hexagon has area $1+3+9=13$, choice (E). The right angle was not used.`
     },
     "p-kite": {
       kind: "practice", slug: "2018-hmmt-november-theme-7", answer: "16", prompt: "Enter a number.",
-      hints: [String.raw`Write every area with $KT$, $IR$ and $RE$. What is $AN$?`],
+      hints: [String.raw`Which three lengths fix every area in the figure? What is $AN$?`],
       solution: String.raw`Let $KR=RT=t$, $IR=a$ and $RE=b$. We use areas in the kite only ({{ref:fig:kite}}).
 
 {{fig:kite}}
@@ -1018,7 +1026,7 @@ because $CM$ is a median. The ratio is $\frac12$ for every position of $P$, choi
     },
     "p-pumac14": {
       kind: "practice", slug: "2014-pumac-division-b-geometry-3", answer: "4", prompt: "Enter a number.",
-      hints: [String.raw`Draw $AP$. Triangles $BCD$ and $BCE$ have the same area. What does that say about $DE$?`],
+      hints: [String.raw`Triangles $BCD$ and $BCE$ have the same area. What does that say about $DE$?`],
       solution: String.raw`Draw $AP$ and let $u=[ADP]$ and $v=[AEP]$, so $u+v=x$ ({{ref:fig:pumac14}}).
 
 {{fig:pumac14}}
@@ -1148,7 +1156,7 @@ Then the part to the right of the line is a right triangle with legs $3-a$ and $
     },
     "p-amc22c": {
       kind: "practice", slug: "2022-amc-10b-16", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look for two congruent $3$-$4$-$5$ triangles below the square. Which part of the square is outside the rectangle?`],
+      hints: [String.raw`What are the triangles between the square and the sides of the rectangle? Which part of the square is outside the rectangle?`],
       solution: String.raw`Let the square be $PQRS$ ({{ref:fig:amc22c}}).
 
 {{fig:amc22c}}
@@ -1159,7 +1167,7 @@ Outside the rectangle is the right triangle $PXS$ with $PS=5$. Its angle at $P$ 
     },
     "p-amc11c": {
       kind: "practice", slug: "2011-amc-10a-18", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Cut circle $C$ along its horizontal diameter. Where would the upper half fit?`],
+      hints: [String.raw`If circle $C$ is cut along its horizontal diameter, where would the upper half fit?`],
       solution: String.raw`$C$ is directly above the point where $A$ and $B$ touch. Draw the rectangle with corners $A$ and $B$ and height $1$ ({{ref:fig:amc11c}}).
 
 {{fig:amc11c}}
@@ -1269,7 +1277,7 @@ So $AB=14+36=50$, choice (A).`
     },
     "r-13": {
       kind: "practice", slug: "2013-fermat-contest-20", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`The quadrilateral is triangle $PQR$ without triangle $PST$. The two parts of $PQ$ and $PR$ below $S$ and $T$ are known. What does $PQ=PR$ say about the other two?`],
+      hints: [String.raw`Which triangle is missing from triangle $PQR$? What does $PQ=PR$ say about $PS$ and $PT$?`],
       solution: String.raw`Let $PT=x$. Then $PS=PR-221$ and $PT=PR-271$, so $PS=x+50$ ({{ref:fig:rv13}}).
 
 {{fig:rv13}}
@@ -1287,7 +1295,7 @@ $P$ is where $AF$ meets $DH$. Extend $DH$: since $H$ is the center of the rectan
     },
     "ch-22": {
       kind: "practice", slug: "2022-amc-10a-10", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Let the sides be $x$ and $y$ and write both distances with the Pythagorean theorem.`, String.raw`You want $xy$, not $x$ and $y$.`],
+      hints: [String.raw`Let the sides be $x$ and $y$. What does each measured distance say about them?`, String.raw`You want $xy$, not $x$ and $y$.`],
       solution: String.raw`Let the sides be $x$ and $y$, so $x^2+y^2=64$. The inner corners of the two cut squares are $x-2$ apart in one direction and $y-2$ in the other ({{ref:fig:ch22}}).
 
 {{fig:ch22}}
@@ -1309,7 +1317,7 @@ So the region has a third of the area of the rhombus: $\frac13\cdot2\cdot\sqrt3=
     },
     "ch-21": {
       kind: "practice", slug: "2021-spring-amc-10b-20", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look for equilateral triangles among the segments of length $2$. What is $\angle ABC$?`, String.raw`Cut the pentagon along $AC$ and $AD$.`],
+      hints: [String.raw`Which triangles in the figure have three sides of length $2$? What is $\angle ABC$?`, String.raw`Which segments from $A$ cut the pentagon into pieces you know?`],
       solution: String.raw`Call the inner points $X$ and $Y$ ({{ref:fig:ch21}}).
 
 {{fig:ch21}}
@@ -1322,7 +1330,7 @@ The pentagon has area $2\sqrt3+\sqrt{11}=\sqrt{12}+\sqrt{11}$, so $m+n=23$, choi
     },
     "ch-ven": {
       kind: "practice", slug: "2025-hmmt-november-theme-3", answer: "36", prompt: "Enter a number.",
-      hints: [String.raw`Draw $UV$ and $UE$. Slide the vertices of the other two triangles along the parallel lines.`],
+      hints: [String.raw`Which triangles have a vertex that can slide along one of the parallel lines without changing their area?`],
       solution: String.raw`Cut the pentagon from $U$ into the triangles $UVE$, $UEN$ and $USV$ ({{ref:fig:chven}}).
 
 {{fig:chven}}
@@ -1333,7 +1341,7 @@ The area is always $36$, so this is also the maximum.`
     },
     "ch-p": {
       kind: "practice", slug: "2025-hmmt-february-geometry-3", answer: "8sqrt(10)", prompt: "Enter an exact value.",
-      hints: [String.raw`Two opposite triangles make half of the square. Which of the four areas are opposite?`, String.raw`Write $PA^2$, $PB^2$, $PC^2$, $PD^2$ with the distances to the sides.`],
+      hints: [String.raw`Two opposite triangles make half of the square. Which of the four areas are opposite?`, String.raw`How do $PA^2$, $PB^2$, $PC^2$, $PD^2$ depend on the distances from $P$ to the sides?`],
       solution: String.raw`The total is $1+2+3+4=10$, so the square has side $s=\sqrt{10}$. Opposite triangles add up to half of the square, $5$, so $1$ is opposite $4$ and $2$ is opposite $3$ ({{ref:fig:chp}}).
 
 {{fig:chp}}
@@ -1345,7 +1353,7 @@ The product of the squares is $640$, so the answer is $\sqrt{640}=8\sqrt{10}$. T
     },
     "ch-13": {
       kind: "practice", slug: "2013-fermat-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`First find all areas inside quadrilateral $RSTV$.`, String.raw`Find $\frac{QT}{TS}$ in two ways, from $V$ and from $R$.`],
+      hints: [String.raw`Which areas inside quadrilateral $RSTV$ can you find first?`, String.raw`Which two pairs of triangles have areas in the ratio $QT:TS$?`],
       solution: String.raw`{{ref:fig:ch13}} shows all the points.
 
 {{fig:ch13}}
@@ -1364,7 +1372,7 @@ The sum is $840$, choice (C).`
     },
     "ch-20": {
       kind: "practice", slug: "2020-amc-10b-21", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find the side of the square and $AE$ first.`, String.raw`Extend $FI$ to the side $AB$. Which angles are $45^\circ$?`],
+      hints: [String.raw`What are the side of the square and $AE$?`, String.raw`Where does the line $FI$ meet $AB$, and which angles there are $45^\circ$?`],
       solution: String.raw`The four regions have total area $4$, so the square has side $2$. Triangle $AEH$ is right and isosceles with area $1$, so $AE=\sqrt2$ and $EB=2-\sqrt2$. Call this $e$.
 
 Extend $FI$ to $K$ on line $AB$ ({{ref:fig:ch20}}). $FI\perp EH$, and $EH$ makes $45^\circ$ with $AB$, so $FK$ does too.

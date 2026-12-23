@@ -39,7 +39,7 @@ For $1\le k\le n$,
 $$\binom nk=\binom{n-1}{k-1}+\binom{n-1}k.$$
 :::
 
-__Why.__ We choose $k$ objects from $n$ and mark one of the $n$ objects. The selections with the marked object need $k-1$ more objects from the other $n-1$. The selections without it need all $k$ objects from the other $n-1$. Every selection is of exactly one of the two kinds.
+__Proof.__ We choose $k$ objects from $n$ and mark one of the $n$ objects. The selections with the marked object need $k-1$ more objects from the other $n-1$. The selections without it need all $k$ objects from the other $n-1$. Every selection is of exactly one of the two kinds. $\square$
 
 For $k=n$ the last number is $\binom{n-1}n$. No $n$ objects can be chosen from $n-1$, so it is $0$, and the identity still holds: $1=1+0$.
 
@@ -324,7 +324,7 @@ $$\frac{n!}{p!\,q!\,r!}.$$
 The same holds for sums with more letters, with one factorial for each letter.
 :::
 
-__Why.__ We choose the $p$ factors that give $a$, then the $q$ factors that give $b$, and the rest gives $c$: $\binom np\binom{n-p}q=\frac{n!}{p!\,(n-p)!}\cdot\frac{(n-p)!}{q!\,r!}$. The number $(n-p)!$ cancels.
+__Proof.__ We choose the $p$ factors that give $a$, then the $q$ factors that give $b$, and the rest gives $c$: $\binom np\binom{n-p}q=\frac{n!}{p!\,(n-p)!}\cdot\frac{(n-p)!}{q!\,r!}$. The number $(n-p)!$ cancels. $\square$
 
 ### Two different questions
 
@@ -372,9 +372,9 @@ For $0\le r\le n$,
 $$\tbinom rr+\tbinom{r+1}r+\tbinom{r+2}r+\cdots+\tbinom nr=\tbinom{n+1}{r+1}.$$
 :::
 
-__First proof.__ We choose $r+1$ numbers from $1,2,\dots,n+1$ and sort by the largest one. If it is $j+1$, the other $r$ numbers come from $1,\dots,j$, in $\binom jr$ ways. Here $j$ goes from $r$ to $n$.
+__First proof.__ We choose $r+1$ numbers from $1,2,\dots,n+1$ and sort by the largest one. If it is $j+1$, the other $r$ numbers come from $1,\dots,j$, in $\binom jr$ ways. Here $j$ goes from $r$ to $n$. $\square$
 
-__Second proof.__ By {{ref:thm-pascal}}, $\binom jr=\binom{j+1}{r+1}-\binom j{r+1}$. We add these equations for $j=r,r+1,\dots,n$. Each number $\binom j{r+1}$ in the middle appears once with plus and once with minus. Only $\binom{n+1}{r+1}$ and $-\binom r{r+1}=0$ are left.
+__Second proof.__ By {{ref:thm-pascal}}, $\binom jr=\binom{j+1}{r+1}-\binom j{r+1}$. We add these equations for $j=r,r+1,\dots,n$. Each number $\binom j{r+1}$ in the middle appears once with plus and once with minus. Only $\binom{n+1}{r+1}$ and $-\binom r{r+1}=0$ are left. $\square$
 
 For $r=1$ we get $1+2+\cdots+n=\binom{n+1}2$. That is the staircase of Section C1.4.4, and now we see the pairs: the square in column $j$ says which smaller number goes with the larger number $j+1$.
 
@@ -430,7 +430,17 @@ For $r=1$ we get $1+2+\cdots+n=\binom{n+1}2$. That is the staircase of Section C
 
 ### Where this goes next
 
-We can count selections, arrangements and distributions now. In Chapter C1.5 we use these counts to say how likely something is. The first question there is an old one: which outcomes are equally likely?`
+We can count selections, arrangements and distributions now. In Chapter C1.5 we use these counts to say how likely something is. The first question there is an old one: which outcomes are equally likely?
+
+### Reference cards
+
+- [[pascals-identity]] Each entry of Pascal's triangle as the sum of the two above it, and the symmetry of a row.
+- [[binomial-theorem]] The coefficients of $(a+b)^n$, read as choices of factors.
+- [[binomial-row-sums]] The sum $2^n$ of a row, read as a count of subsets.
+- [[double-counting]] One collection counted in two ways, which proves an identity.
+- [[vandermonde]] A choice from two groups, sorted by how many come from the first.
+- [[hockey-stick]] A sum along a slanted line of Pascal's triangle.
+- [[multinomial-theorem]] Coefficients of a power of a sum of three or more letters.`
   },
   items: {
     "c-open": {
@@ -485,7 +495,7 @@ We divide by $n$ and multiply by $6$: $6n-6=6+n^2-3n+2$, so $n^2-9n+14=0$ and $(
     },
     "a-76": {
       kind: "practice", slug: "1976-ahsme-23", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write $\frac{n-2k-1}{k+1}$ as a difference of two fractions. One of them is $\frac{n-k}{k+1}$.`],
+      hints: [String.raw`Where have you seen the factor $\frac{n-k}{k+1}$ next to $\binom nk$?`],
       solution: String.raw`We have $n-2k-1=(n-k)-(k+1)$. So
 $$\begin{aligned}\frac{n-2k-1}{k+1}\binom nk&=\frac{n-k}{k+1}\binom nk-\binom nk\\&=\binom n{k+1}-\binom nk.\end{aligned}$$
 This is a difference of two integers, so it is always an integer, choice (A).`
@@ -497,7 +507,7 @@ This is a difference of two integers, so it is always an integer, choice (A).`
     },
     "a-92": {
       kind: "practice", slug: "1992-aime-4", answer: "62", prompt: "Enter a number.",
-      hints: [String.raw`Two neighbors in a row have a simple quotient. Write down two equations.`],
+      hints: [String.raw`What is the quotient of two neighbors in a row? Which two equations does the ratio give?`],
       solution: String.raw`Let the entries be $\binom n{k-1},\binom nk,\binom n{k+1}$. The quotients of neighbors are
 $$\frac{n-k+1}k=\frac43,\qquad\frac{n-k}{k+1}=\frac54.$$
 So $3n-3k+3=4k$ and $4n-4k=5k+5$, which means $3n=7k-3$ and $4n=9k+5$. We multiply the first equation by $4$ and the second by $3$: $28k-12=27k+15$, so $k=27$. Then $3n=186$ and $n=62$.`
@@ -658,7 +668,7 @@ It is $0$ for $k=\frac{n-1}2$, so $n=2k+1$, choice (E).`
     },
     "b-00": {
       kind: "practice", slug: "2000-aime-i-3", answer: "667", prompt: "Enter a number.",
-      hints: [String.raw`Write both coefficients with $a$ and $b$, and cancel what they share.`],
+      hints: [String.raw`What are the two coefficients in terms of $a$ and $b$, and what do they share?`],
       solution: String.raw`The coefficients are $\binom{2000}2a^2b^{1998}$ and $\binom{2000}3a^3b^{1997}$. We divide both by $\binom{2000}2a^2b^{1997}$. On the left $b$ is left. On the right $\frac{1998}3a=666a$ is left, because $\binom{2000}3=\binom{2000}2\cdot\frac{1998}3$. So $b=666a$. Since $a$ and $b$ are relatively prime, $a=1$ and $b=666$. The sum is $667$.`
     },
     "ex-22": {
@@ -728,7 +738,7 @@ So we choose the other $n-1$ elements from the numbers $n+1,\dots,10$: $\binom{1
     },
     "c-06": {
       kind: "practice", slug: "2006-amc-12a-23", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Work out $A^2(S)$ and $A^3(S)$ for a short sequence $a_1,a_2,a_3,a_4$. Which numbers appear in front of the $a_i$?`],
+      hints: [String.raw`For a short sequence $a_1,a_2,a_3,a_4$, which numbers stand in front of the $a_i$ in $A^2(S)$ and $A^3(S)$?`],
       solution: String.raw`For four numbers we get $\frac{a_1+a_2}2$ first, then $\frac{a_1+2a_2+a_3}4$, then $\frac{a_1+3a_2+3a_3+a_4}8$. Each step adds neighbors, just as in Pascal's triangle. So
 $$A^{100}(S)=\left(\frac{\binom{100}0+\binom{100}1x+\cdots+\binom{100}{100}x^{100}}{2^{100}}\right),$$
 and by {{ref:thm-bin}} this number is $\left(\frac{1+x}2\right)^{100}$. It should be $\frac1{2^{50}}$, so $(1+x)^{100}=2^{50}$. Since $1+x$ is positive, $1+x=\sqrt2$ and $x=\sqrt2-1$, choice (B).`
@@ -847,7 +857,7 @@ A check: $1\cdot6+6\cdot15+15\cdot20+20\cdot15+15\cdot6+6\cdot1=792$.`
     "e-w": {
       kind: "practice", answer: "630", prompt: "Enter a number.",
       problem: String.raw`Compute $1\cdot\binom51^2+2\cdot\binom52^2+3\cdot\binom53^2+4\cdot\binom54^2+5\cdot\binom55^2$.`,
-      hints: [String.raw`Give each term a meaning. What could the factor $k$ stand for?`],
+      hints: [String.raw`If $\binom5k^2$ counts a choice, what could the factor $k$ stand for?`],
       solution: String.raw`There are $5$ girls and $5$ boys. $\binom5k\binom5{5-k}$ is the number of committees of five with $k$ girls, and the factor $k$ chooses one of these girls as the chair. So the sum counts all committees of five that have a girl as the chair. We choose the chair first, $5$ ways, and then the other four members from the remaining nine people: $5\cdot\binom94=630$.`
     },
     "e-alt": {
@@ -983,7 +993,7 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     },
     "g-21": {
       kind: "practice", slug: "2021-smt-algebra-6", answer: "6160", prompt: "Enter a number.",
-      hints: [String.raw`Write $-2x$ with the letter $y$.`],
+      hints: [String.raw`What is $-2x$ in terms of $y$?`],
       solution: String.raw`The polynomial is $1+(-2x)+(-2x)^2+\cdots+(-2x)^{21}$. From $x=y-\frac12$ we get $-2x=1-2y$. The coefficient of $y^2$ in $(1-2y)^k$ is $4\binom k2$. So $c_2=4\left(\binom22+\cdots+\binom{21}2\right)=4\binom{22}3=6160$.`
     },
     "g-mid": {
@@ -1078,7 +1088,7 @@ It begins with six nines, then a $7$, then three nines. That is $9$ nines.`
     },
     "ch-10": {
       kind: "practice", slug: "2010-fermat-contest-24", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What is the sum of all numbers in one layer?`, String.raw`Reach a sphere from the top by a word with three letters. Which words lead to an internal sphere?`],
+      hints: [String.raw`What is the sum of all numbers in one layer?`, String.raw`A route from the top to a sphere is a word in three letters. Which words lead to an internal sphere?`],
       solution: String.raw`From each sphere we can step down to three spheres, in three directions $a$, $b$, $c$. The number on a sphere is the number of ways to reach it from the top. In layer $m+1$ we have made $m$ steps, so we have written a word with $m$ letters from $\{a,b,c\}$. The sphere depends only on how often each letter occurs.
 
 A sphere lies on an outer face if one of the letters does not occur. An internal sphere belongs to words in which all three letters occur. So in layer $m+1$ the internal spheres have as sum the number of these words. There are $3^m$ words in all. For $m\ge1$, three of them use only one letter, and $3(2^m-2)$ use exactly two. So the number of words with all three letters is $3^m-3\cdot2^m+3$.
@@ -1087,7 +1097,7 @@ We add for $m=1,\dots,12$. The powers of $3$ give $\frac{3^{13}-3}2=797160$. The
     },
     "ch-f25": {
       kind: "practice", slug: "2010-fermat-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Multiply out $(1-x)(1+x+x^2)$ and $(1-x)(1+x+x^2+x^3+x^4)$. Can you write all six factors with $1-x^k$?`, String.raw`Compare the coefficients one after the other, beginning with $x$.`],
+      hints: [String.raw`Which of the six factors become simpler when they are multiplied by $1-x$?`, String.raw`What does the coefficient of $x$ say? And then that of $x^2$?`],
       solution: String.raw`All factors can be written with the numbers $1-x^k$: $1+x=\frac{1-x^2}{1-x}$, $\ 1+x^2=\frac{1-x^4}{1-x^2}$, $\ 1+x+x^2=\frac{1-x^3}{1-x}$ and $1+x+x^2+x^3+x^4=\frac{1-x^5}{1-x}$. From $1+x^3=(1+x)(1-x+x^2)$ and $1+x^3=\frac{1-x^6}{1-x^3}$ we get $1-x+x^2=\frac{(1-x^6)(1-x)}{(1-x^3)(1-x^2)}$. So the product is
 $$\begin{aligned}&(1-x)^A(1-x^2)^B(1-x^3)^C\\&\cdot(1-x^4)^D(1-x^5)^E(1-x^6)^F\end{aligned}$$
 with $A=a-b+c-e-f$, $\ B=b-c-d$, $\ C=e-c$, $\ D=d$, $\ E=f$, $\ F=c$. The conditions of the problem say that $B$ and $C$ are positive.
@@ -1103,7 +1113,7 @@ So $c=9$, $d=3$, $f=6$, $e=C+c=11$ and $b=B+c+d=13$. From $A=2$ we get $a=2+b-c+
     },
     "ch-91": {
       kind: "practice", slug: "1991-aime-3", answer: "166", prompt: "Enter a number.",
-      hints: [String.raw`Compare two neighbors $A_{k-1}$ and $A_k$. When is the second one larger?`],
+      hints: [String.raw`When is $A_k$ larger than $A_{k-1}$?`],
       solution: String.raw`$A_k$ comes from $A_{k-1}$ by the factor $\frac{1000-k+1}k\cdot0.2=\frac{1001-k}{5k}$. This is greater than $1$ exactly when $1001-k>5k$, so $6k<1001$ and $k\le166$. So the numbers grow up to $A_{166}$. For $k\ge167$ the factor is less than $1$, and they get smaller. The largest one is $A_{166}$, so $k=166$.`
     },
     "ch-22": {
@@ -1121,7 +1131,7 @@ The number is $165+165+3+1+1=335$.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-cmimc-number-theory-5", answer: "5021", prompt: "Enter a number.",
-      hints: [String.raw`The numbers $m_k$ increase, so $m_k\ge k-1$. How large can $m_{100}$ be?`, String.raw`Take the largest possible $m_{100}$, then the largest possible $m_{99}$, and so on. The sum must reach $2018$, and the choice is unique.`],
+      hints: [String.raw`The numbers $m_k$ increase, so $m_k\ge k-1$. How large can $m_{100}$ be?`, String.raw`Which value of $m_{100}$ uses as much of $2018$ as possible, and what is then left for the other terms?`],
       solution: String.raw`The numbers $m_k$ are increasing and $m_1\ge0$, so $m_k\ge k-1$. We have $\binom{k-1}k=0$, $\binom kk=1$ and $\binom{k+1}k=k+1$. Since the numbers are unique, it is enough to find one solution. We start at the top and always take as much as fits.
 
 $\binom{102}{100}=5151$ is too large, so we take $m_{100}=101$, which gives $101$. The next number must be smaller, so we take $m_{99}=100$, which gives $\binom{100}{99}=100$. We go on with $99,98,\dots$ as long as the sum stays below $2018$. For $22$ steps we get $101+100+\cdots+80=\frac{22\cdot181}2=1991$. So $27$ is missing.
@@ -1132,13 +1142,13 @@ So $m_k$ is $k+1$ for $22$ values, $k$ for $27$ values and $k-1$ for $51$ values
     },
     "ch-01": {
       kind: "practice", slug: "2001-lehigh-math-contest-39", answer: "3995", prompt: "Enter a number.",
-      hints: [String.raw`Do not add up the costs press by press. How often does the last digit flip in all? And the one before it?`],
+      hints: [String.raw`How often does the last digit flip in all? And the one before it?`],
       solution: String.raw`We count the flips digit by digit instead of press by press. The last digit flips on every press: $2001$ times. The digit before it flips when the last digit goes back to $0$, so on every second press: $1000$ times. The next one flips on every fourth press, $500$ times, and so on. Each time we divide $2001$ by the next power of $2$ and drop the remainder:
 $$\begin{aligned}&2001+1000+500+250+125+62\\&+31+15+7+3+1=3995.\end{aligned}$$`
     },
     "ch-13": {
       kind: "practice", slug: "2013-aime-i-5", answer: "98", prompt: "Enter a number.",
-      hints: [String.raw`Compare $3x^2+3x+1$ with $(x+1)^3$.`],
+      hints: [String.raw`The terms $3x^2+3x+1$ look like part of a familiar expansion. Which one?`],
       solution: String.raw`Row $3$ is $1,3,3,1$. The equation says $8x^3=3x^2+3x+1$. We add $x^3$ on both sides: $9x^3=(x+1)^3$. So $\sqrt[3]9\,x=x+1$ and
 $$x=\frac1{\sqrt[3]9-1}.$$
 From $t^3-1=(t-1)(t^2+t+1)$ with $t=\sqrt[3]9$ we get $(\sqrt[3]9-1)(\sqrt[3]{81}+\sqrt[3]9+1)=8$. So $x=\frac{\sqrt[3]{81}+\sqrt[3]9+1}8$. The sum is $81+9+8=98$.`
@@ -1161,7 +1171,7 @@ In the union of $102$ elements, $2$ are missing in $A$, $2$ in $B$ and $1$ in $C
     },
     "ch-p9": {
       kind: "practice", slug: "2009-pumac-division-a-combinatorics-5", answer: "9", prompt: "Enter a number.",
-      hints: [String.raw`Leave out two people. How many matches do we lose? Compare what happens when only one of the two is changed.`, String.raw`Suppose one person has played against $v$ but not against $w$. What about the other people?`],
+      hints: [String.raw`If two people are left out, how many matches are lost? What happens when only one of the two is changed?`, String.raw`Suppose one person has played against $v$ but not against $w$. What about the other people?`],
       solution: String.raw`Let $e$ be the number of matches played and $d(u)$ the number of matches of the player $u$. If we leave out $u$ and $v$, we lose $d(u)+d(v)$ matches, or one fewer if they have played each other. So $d(u)+d(v)-a(u,v)$ is the same number for all pairs, where $a(u,v)$ is $1$ if they have played and $0$ if not.
 
 For $n=3$ the number of matches among one person is $0$, which is not a power of $3$. So $n\ge4$. Suppose that someone has played $v$ but not $w$. We compare the pairs $(u,v)$ and $(u,w)$ for any third person $u$: $d(v)-d(w)=a(u,v)-a(u,w)$. For the person above this is $1$. So it is $1$ for every other person $u$, too. So all $n-2$ others have played $v$ and none of them has played $w$. This gives $d(v)-d(w)=n-2\ge2$, which contradicts $d(v)-d(w)=1$.

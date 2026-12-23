@@ -63,7 +63,7 @@ $$\binom{n-k+1}k$$
 ways to choose $k$ of the numbers $1,2,\dots,n$ so that no two chosen numbers are consecutive.
 :::
 
-__Why.__ A choice is the same as a row of $k$ letters X and $n-k$ letters O in which no two Xs are neighbors. The $n-k$ letters O make $n-k+1$ gaps. We choose the $k$ gaps that get an X. Each such row comes from exactly one choice of gaps.
+__Proof.__ A choice is the same as a row of $k$ letters X and $n-k$ letters O in which no two Xs are neighbors. The $n-k$ letters O make $n-k+1$ gaps. We choose the $k$ gaps that get an X. Each such row comes from exactly one choice of gaps. $\square$
 
 A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets are $\{1,3\}$, $\{1,4\}$ and $\{2,4\}$. If $k$ is greater than the number of gaps, there is no such choice, and the count is $0$.
 
@@ -190,7 +190,7 @@ $$\binom{n+k-1}{k-1}$$
 solutions in integers $x_1,\dots,x_k\ge0$. This is also the number of ways to put $n$ equal objects into $k$ different boxes.
 :::
 
-__Why.__ A solution is a row of $n$ stars and $k-1$ bars, where $x_1$ is the number of stars in front of the first bar, and so on. The row has $n+k-1$ places, and we choose which $k-1$ of them hold the bars.
+__Proof.__ A solution is a row of $n$ stars and $k-1$ bars, where $x_1$ is the number of stars in front of the first bar, and so on. The row has $n+k-1$ places, and we choose which $k-1$ of them hold the bars. $\square$
 
 {{item:ex-01}}
 
@@ -206,7 +206,7 @@ $$\binom{n-1}{k-1}$$
 solutions in positive integers.
 :::
 
-__Why.__ We write $x_i=y_i+1$ with $y_i\ge0$. Then $y_1+\cdots+y_k=n-k$, and this equation has $\binom{(n-k)+k-1}{k-1}=\binom{n-1}{k-1}$ solutions. We can also see it directly. The $n$ stars have $n-1$ gaps between them, and at most one bar may go into each gap, because no box is empty.
+__Proof.__ We write $x_i=y_i+1$ with $y_i\ge0$. Then $y_1+\cdots+y_k=n-k$, and this equation has $\binom{(n-k)+k-1}{k-1}=\binom{n-1}{k-1}$ solutions. We can also see it directly. The $n$ stars have $n-1$ gaps between them, and at most one bar may go into each gap, because no box is empty. $\square$
 
 A list of positive integers with sum $n$ is also called a __composition__ of $n$. The order matters, so $1+2$ and $2+1$ are different compositions of $3$.
 
@@ -460,7 +460,17 @@ Stars and bars needs boxes that can be told apart. If the boxes are equal, only 
 
 ### Where this goes next
 
-The numbers $\binom nk$ have appeared in every section. In Chapter C1.4 we look at them for their own sake: at Pascal's triangle, at the powers $(a+b)^n$, and at sums of binomial coefficients that count one thing in two ways.`
+The numbers $\binom nk$ have appeared in every section. In Chapter C1.4 we look at them for their own sake: at Pascal's triangle, at the powers $(a+b)^n$, and at sums of binomial coefficients that count one thing in two ways.
+
+### Reference cards
+
+- [[counting-blocks]] Objects that must stay together, glued into one block.
+- [[gap-method]] Objects that must be apart, placed in the gaps between the others.
+- [[non-adjacent-selection]] Places in a row chosen with no two neighbors, $\binom{n-k+1}k$ ways.
+- [[circular-permutations]] Seatings around a circle, where rotations count as the same.
+- [[stars-and-bars]] Equal objects in different boxes, with empty boxes allowed or not.
+- [[complementary-counting]] The bad outcomes counted and subtracted from all of them.
+- [[inclusion-exclusion]] Two ways to go wrong: subtract both and give back the outcomes with both faults.`
   },
   items: {
     "c-open": {
@@ -708,7 +718,7 @@ There are $6+2=8$ ways.`
     },
     "b-25": {
       kind: "practice", slug: "2025-hmmt-february-combinatorics-1", answer: "56", prompt: "Enter a number.",
-      hints: [String.raw`Begin with the largest number. Who can stand next to it?`],
+      hints: [String.raw`Who can stand next to the $7$?`],
       solution: String.raw`The neighbors of $7$ are at most $2$, so they are $1$ and $2$. The neighbors of $6$ are at most $3$, so $4$ and $5$ are not next to $6$. All other pairs from $3,4,5$ are allowed, since $4\cdot5=20$.
 
 So we have $1,7,2$ side by side, and the numbers $3,4,5,6$ form a row that leads from $2$ around to $1$. In this row the $6$ has no $4$ or $5$ beside it. So it stands at an end, and next to it in the row comes the $3$. There are $2$ ends and $2$ orders for $4$ and $5$: $4$ rows.
@@ -810,7 +820,7 @@ __Directly.__ For a fixed $a$ there are $11-a$ lists, because $b$ can be anythin
     },
     "c-23f": {
       kind: "practice", slug: "2023-fermat-contest-23", answer: "24", prompt: "Enter a number.",
-      hints: [String.raw`Take one off the hundreds digit. Which numbers can then be too large for a digit?`],
+      hints: [String.raw`The hundreds digit is at least $1$. What changes if it is counted from $0$ instead, and which digit can then be too large?`],
       solution: String.raw`The hundreds digit is at least $1$. We take $1$ off, and then three numbers $\ge0$ have the sum $s-1$, where $s$ is the digit sum. This gives $\binom{s+1}2$ lists, but we must check the bounds. After taking off $1$, the hundreds digit is at most $8$, and the others are at most $9$.
 - $s=7,8,9$: the sums are $6,7,8$, so no bound is broken. $28+36+45=109$.
 - $s=10$: the sum is $9$. There are $55$ lists, and only $(9,0,0)$ is bad: $54$.
@@ -820,7 +830,7 @@ So $S=109+54+61=224$, and the last two digits are $24$.`
     },
     "c-18": {
       kind: "practice", slug: "2018-cayley-contest-24", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Put two gold socks into each gap between black socks first. How many are left?`],
+      hints: [String.raw`How many gold socks must stand between the black socks, and how many are then free?`],
       solution: String.raw`The $n$ black socks have $n-1$ gaps between them. Each needs $2$ gold socks, so $2n-2$ of the $2n$ gold socks are used. The other $2$ gold socks are free. They go into the $n+1$ places between, before and after the black socks. These are $n+1$ numbers $\ge0$ with the sum $2$: $\binom{n+2}n=\binom{n+2}2=\frac{(n+2)(n+1)}2$.
 
 We need $(n+1)(n+2)>2000000$. Since $1414\cdot1415=2000810$ and $1413\cdot1414=1997982$, the smallest value is $n+1=1414$, so $n=1413$. Its digits have the sum $9$, choice (A).`
@@ -992,14 +1002,14 @@ No integer is counted twice, because two blocks $178$ do not fit into five digit
     },
     "d-09f": {
       kind: "practice", slug: "2009-fermat-contest-21", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Express both numbers with one variable. What limits the number of people who had both?`],
+      hints: [String.raw`If $3k$ people ate ice cream and $2k$ ate cake, what limits the number who had both?`],
       solution: String.raw`Let $3k$ people eat ice cream and $2k$ eat cake. If each of the $120$ people had at least one of the two, then $3k+2k-120=5k-120$ people had both. This number grows with $k$, but it cannot be greater than $2k$. So $3k\le120$ and $k\le40$. For $k=40$ all $120$ people had ice cream and $80$ of them had cake as well.
 
 If some people had neither, then even fewer than $120$ had ice cream, so $3k\le120$ still holds and at most $2k\le80$ had both. The maximum is $80$, choice (D).`
     },
     "d-17p": {
       kind: "practice", slug: "2017-pascal-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`For the smallest number, count the houses in which one of the animals is missing.`],
+      hints: [String.raw`For the smallest number, how many houses can lack each animal?`],
       solution: String.raw`The number of houses with all three is at most $1182$, the number with a turtle. This is possible: let all $1182$ of these have a cat, and let all the houses with a cat have a dog. So $x=1182$.
 
 For the smallest number we look at what is missing. $197$ houses have no dog, $366$ have no cat, and $835$ have no turtle. So in at most $197+366+835=1398$ houses something is missing, and at least $2017-1398=619$ houses have all three. This happens if no house misses two animals, which is possible because $1398<2017$. So $y=619$ and $x-y=563$, choice (C).`
@@ -1154,7 +1164,7 @@ The sum is $6+8=14$.`
     },
     "e-22": {
       kind: "practice", slug: "2022-hmmt-february-combinatorics-2", answer: "22", prompt: "Enter a number.",
-      hints: [String.raw`Treat the center cell separately. How are the other eight cells connected?`],
+      hints: [String.raw`Is the center cell colored or not? How are the other eight cells connected?`],
       solution: String.raw`If the center is colored, the four cells beside it are forbidden, and the other two colored cells are corners. No two corners share an edge, so there are $\binom42=6$ ways.
 
 If the center is not colored, we look at the ring of the other eight cells, in which corners and side cells alternate ({{ref:fig:nine}}). We sort by the number of corners. Three corners: $4$ ways. Three side cells: $4$ ways. Two corners and one side cell: each side cell touches two corners, so the other two corners are used, $4$ ways. One corner and two side cells: each corner touches two side cells, so again $4$ ways. These are $16$.
@@ -1165,7 +1175,7 @@ Together there are $22$ ways.`
     },
     "e-19": {
       kind: "practice", slug: "2019-mmaths-individual-9", answer: "273", prompt: "Enter a number.",
-      hints: [String.raw`Which numbers can disturb each other? Sort the eleven numbers into two rows.`],
+      hints: [String.raw`Which numbers can disturb each other? Can an odd number ever disturb an even one?`],
       solution: String.raw`Two numbers with the difference $2$ are both odd or both even. So the odd and the even numbers do not influence each other. Among the odd numbers $1,3,5,7,9,11$ we must not choose two neighbors in this row. By {{ref:thm-gap}} with $6$ places there are $\binom70+\binom61+\binom52+\binom43=1+6+10+4=21$ ways. The five even numbers $2,4,6,8,10$ give $\binom60+\binom51+\binom42+\binom33=1+5+6+1=13$ ways. The number of subsets is $21\cdot13=273$.`
     },
     "e-21g": {
@@ -1179,7 +1189,7 @@ The side with two sixes can be the first or the second one, $a$ has $3$ places o
     },
     "e-07": {
       kind: "practice", slug: "2007-umd-hsmc-part-i-23", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Draw the ten seats as two rows of five. What shape do the two seats of a couple make?`],
+      hints: [String.raw`In the two rows of five seats, what shape do the two seats of a couple make?`],
       solution: String.raw`The seats form a board with $2$ rows and $5$ columns ({{ref:fig:long}}). A couple takes two seats that share a side, like a domino. So first we cover the board with five dominoes.
 
 A domino can stand upright and fill a column. If a domino lies in the upper row, the two seats below it must be a lying domino as well, because otherwise a single seat would be left on the side. So the board consists of upright dominoes ($1$ column) and pairs of lying ones ($2$ columns). With no pair there is $1$ way. With one pair there are $4$ things in a row, so $4$ ways. With two pairs there are $3$ things, so $3$ ways. These are $8$ ways.
@@ -1255,7 +1265,7 @@ The five couples are assigned to the dominoes in $5!=120$ ways, and each couple 
     },
     "r-25s": {
       kind: "practice", slug: "2025-smt-general-12", answer: "93", prompt: "Enter a number.",
-      hints: [String.raw`Compare the subsets with more primes than other numbers to the subsets with fewer.`],
+      hints: [String.raw`How are the subsets with more primes than other numbers related to those with fewer?`],
       solution: String.raw`The primes are $2,3,5,7$, and the others are $1,4,6,8$. So there are four of each kind. For each subset with more primes than others there is one with fewer: we replace each prime by the other number in the same position of the lists $2,3,5,7$ and $1,4,6,8$, and the other way around. So the two kinds are equally many.
 
 The subsets with equally many of both: $\binom40^2+\binom41^2+\binom42^2+\binom43^2+\binom44^2=1+16+36+16+1=70$. So there are $\frac{256-70}2=93$.`
@@ -1267,7 +1277,7 @@ The subsets with equally many of both: $\binom40^2+\binom41^2+\binom42^2+\binom4
     },
     "ch-16p": {
       kind: "practice", slug: "2016-pascal-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Fix the first row. By symmetry, all allowed first rows allow the same number of ways for the rest.`, String.raw`For the other two rows, look first at the columns. Then take away the cases in which a row is constant.`],
+      hints: [String.raw`Does the number of ways to finish depend on which allowed first row you take?`, String.raw`What do the columns require of the other two rows, and which of those fillings break a row?`],
       solution: String.raw`A row must not be $000$ or $111$, so there are $6$ choices for the first row. If we exchange columns, or exchange all 0s and 1s, any of them becomes $1\,0\,0$. So we take this first row and multiply by $6$ at the end.
 
 Now the columns. In the first column at least one of the lower two entries must be $0$: $3$ ways. In each of the other two columns at least one must be $1$: $3$ ways. So there are $27$ ways to fill the lower two rows if we look only at the columns.
@@ -1278,7 +1288,7 @@ The number is $6\cdot17=102$, choice (D).`
     },
     "ch-20": {
       kind: "practice", slug: "2020-cayley-contest-23", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Leave out the digits $2$ at first. In which orders can the other six digits stand?`, String.raw`How many of the gaps lie before the first $3$, and why do they matter?`],
+      hints: [String.raw`Without the $2$s, in which orders can the other six digits stand?`, String.raw`How many of the gaps lie before the first $3$, and why do they matter?`],
       solution: String.raw`We arrange $1,1,1,3,3,4$ first and put the three 2s into gaps afterwards, at most one in each gap. The first digit must be $1$, since each other digit needs something before it. So the gap at the front is not allowed, and $6$ gaps are left. The first $3$ must come before the $4$, and at least one $2$ must stand before the first $3$.
 
 Let $j$ be the number of 1s before the first $3$. Then exactly $j$ of the six gaps lie before the first $3$. The three gaps for the 2s must not all be among the other $6-j$. So there are $\binom63-\binom{6-j}3$ ways to place the 2s.
@@ -1290,7 +1300,7 @@ The sum is $254$, choice (C).`
     },
     "ch-22b": {
       kind: "practice", slug: "2022-bmmt-individual-19", answer: "308", prompt: "Enter a number.",
-      hints: [String.raw`The result divides $a_1$. Which prime numbers could divide it?`, String.raw`For each of these primes, find out where its multiples must stand.`],
+      hints: [String.raw`The result divides $a_1$. Which prime numbers could divide it?`, String.raw`For each of these primes, where must its multiples stand?`],
       solution: String.raw`The result divides $a_1$, which is a factor of $12$. So if it is greater than $1$, it is divisible by $2$ or by $3$.
 
 __Divisible by 2.__ The terms $2a_2$, $4a_4$, $6a_5$ and $12a_6$ are even anyway. So $a_1$ and $a_3$ must be even. The even factors are $2,4,6,12$. This gives $4\cdot3\cdot4!=288$ permutations.
@@ -1319,7 +1329,7 @@ The $5$ is larger than its neighbors, so it is $b$ or $d$. If $b=5$, then $a$ ca
     },
     "ch-24": {
       kind: "practice", slug: "2024-amc-10b-20", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write only L and R for left and right shoes. What must be true where the letter changes?`, String.raw`Can a group of equal letters in the middle consist of a single shoe?`],
+      hints: [String.raw`In the row written as a word in L and R, what must be true where the letter changes?`, String.raw`Can a group of equal letters in the middle consist of a single shoe?`],
       solution: String.raw`Where a left and a right shoe are neighbors, they belong to the same pair. We cut the row into groups of left shoes and groups of right shoes. At each change of groups the two shoes beside the cut are a pair.
 
 Look at a group that is not at an end. The shoe at its beginning belongs to the pair at one cut and the shoe at its end to the pair at the other cut. The two cuts have different pairs. So such a group has at least $2$ shoes. We count the rows that begin with a left shoe and double the result.
@@ -1332,14 +1342,14 @@ The sum is $30$, so there are $60$ rows, choice (A).`
     },
     "ch-16": {
       kind: "practice", slug: "2016-arml-individual-4", answer: "144", prompt: "Enter a number.",
-      hints: [String.raw`Which numbers can stand anywhere, and which numbers have a rule about what follows them?`, String.raw`Put the numbers into the row one after another, beginning with the largest ones.`],
+      hints: [String.raw`Which numbers can stand anywhere, and which numbers have a rule about what follows them?`, String.raw`Once $3$, $4$, $5$ and $6$ stand in a row, where can the $2$ be put in?`],
       solution: String.raw`After $3,4,5$ or $6$ any number may follow, because twice the number is at least $6$. After $2$ only $1$, $3$ or $4$ may follow, and after $1$ only $2$. The last number has no rule.
 
 So we first arrange $3,4,5,6$ in any order: $4!=24$ ways. Then we put in the $2$. It must stand directly before the $3$, directly before the $4$, or at the end: $3$ ways. Then we put in the $1$. It must stand directly before the $2$ or at the end: $2$ ways. A smaller number never breaks a rule for the number in front of it. And from an allowed row we get back the steps by leaving out first the $1$ and then the $2$. So each row is built exactly once, and there are $24\cdot3\cdot2=144$ permutations.`
     },
     "ch-11": {
       kind: "practice", slug: "2011-aime-i-5", answer: "144", prompt: "Enter a number.",
-      hints: [String.raw`Compare the sums of the vertices $1,2,3$ and $2,3,4$. What follows for the first and the fourth vertex?`, String.raw`How many different positions does the nonagon have when it is rotated?`],
+      hints: [String.raw`Two neighboring triples share two vertices. What follows for the two vertices they do not share?`, String.raw`How many different positions does the nonagon have when it is rotated?`],
       solution: String.raw`Two sums of neighbors differ only in one number: $x_1+x_2+x_3$ and $x_2+x_3+x_4$. Both are multiples of $3$, so $x_1$ and $x_4$ have the same remainder on division by $3$. So the vertices $1,4,7$ have equal remainders, and so do $2,5,8$ and $3,6,9$.
 
 Each remainder occurs exactly three times among the digits $1$ to $9$. So the three groups of vertices have the three different remainders. Then each sum has the remainders $0+1+2$, and it is a multiple of $3$. We assign the remainders to the groups in $3!=6$ ways, and within each group we arrange the three digits in $6$ ways: $6\cdot6^3=1296$ labelings.
@@ -1348,7 +1358,7 @@ The digits are all different, so the nine rotations of a labeling are all differ
     },
     "ch-22": {
       kind: "practice", slug: "2022-aime-i-6", answer: "228", prompt: "Enter a number.",
-      hints: [String.raw`First count the pairs that only satisfy the increasing order. Which values of $a$ and $b$ are impossible right away?`, String.raw`An arithmetic progression with both $a$ and $b$ needs two of the given numbers. How far apart must they be?`],
+      hints: [String.raw`How many pairs satisfy only the increasing order? Which values of $a$ and $b$ are impossible right away?`, String.raw`An arithmetic progression with both $a$ and $b$ needs two of the given numbers. How far apart must they be?`],
       solution: String.raw`We need $5<a<b<30$. If $a=6$, then $3,4,5,6$ is a progression. If $a$ or $b$ is $20$, then $20,30,40,50$ is one. So $a$ and $b$ come from the $22$ numbers $7,\dots,19,21,\dots,29$. That is $\binom{22}2=231$ pairs.
 
 A progression with only one of $a,b$ needs three of the given numbers. With three of $3,4,5$ it is the case $a=6$, and with $30,40,50$ it is the number $20$. With two of $3,4,5$ the step is at most $2$, and with two of $30,40,50$ it is at least $10$, so such a mixture is impossible.

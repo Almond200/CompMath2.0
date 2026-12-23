@@ -431,7 +431,13 @@ Volume III's A3.9.5 compares matrices with complex multiplication for repeated t
 
 ### Reference cards
 
-Short reference versions: [[matrix-multiplication]], [[determinant-basics]], [[determinant-geometric]], [[matrix-inverse]], [[cramers-rule]], [[rotation-reflection-matrices]], [[matrix-power-diagonalizing]] and [[linear-elimination]].`
+- [[matrix-multiplication]] Products and powers of matrices, applied from right to left.
+- [[determinant-basics]] The determinant of a $2\times2$ or $3\times3$ matrix.
+- [[determinant-geometric]] The determinant as the factor by which areas change.
+- [[matrix-inverse]] The inverse of a matrix, which exists exactly when the determinant is not $0$.
+- [[rotation-reflection-matrices]] The matrices of rotations and reflections, which keep lengths.
+- [[matrix-power-diagonalizing]] Powers of a matrix, through its eigenvalues.
+- [[linear-elimination]] Solving and classifying a linear system by elimination.`
   },
   items: {
     "open-first": {

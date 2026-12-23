@@ -32,7 +32,9 @@ Let $k$ be a constant that is not $0$.
 - $z$ __varies jointly__ as $x$ and $y$ if $z=kxy$. If $x$ is multiplied by $c$ and $y$ by $d$, then $z$ is multiplied by $cd$.
 :::
 
-The last sentence of each line follows by inserting: $k(cx)=c(kx)$, $\frac k{cx}=\frac1c\cdot\frac kx$ and $k(cx)(dy)=cd\,(kxy)$. The number $k$ is the __constant of proportionality__. One pair of values is enough to find it.
+__Proof.__ The last sentence of each line follows by inserting: $k(cx)=c(kx)$, $\frac k{cx}=\frac1c\cdot\frac kx$ and $k(cx)(dy)=cd\,(kxy)$. $\square$
+
+The number $k$ is the __constant of proportionality__. One pair of values is enough to find it.
 
 {{fig:var}}
 
@@ -58,7 +60,9 @@ The __ratio__ $a:b$ is the quotient $\frac ab$. If $a:b=2:3$, we do not know $a$
 If $\frac ab=\frac cd=k$ and $b+d\ne0$, then $\frac{a+c}{b+d}=k$.
 :::
 
-For $a=kb$ and $c=kd$ give $a+c=k(b+d)$. The condition is important: only __equal__ ratios can be added like this. For $\frac12$ and $\frac34$ the fraction $\frac{1+3}{2+4}=\frac23$ is neither of the two.
+__Proof.__ The equations $a=kb$ and $c=kd$ give $a+c=k(b+d)$. Divide by $b+d\ne0$. $\square$
+
+The condition is important: only __equal__ ratios can be added like this. For $\frac12$ and $\frac34$ the fraction $\frac{1+3}{2+4}=\frac23$ is neither of the two.
 
 {{item:c-inv}}
 
@@ -159,7 +163,7 @@ Two people move on a line with speeds $u>v$.
 - If the faster one follows the slower one, the gap shrinks at the rate $u-v$.
 :::
 
-In one hour the two change their distance by $u+v$ or $u-v$ kilometers, and the same holds for every other time in proportion.
+__Proof.__ In one hour the two change their distance by $u+v$ or $u-v$ kilometers, and the same holds for every other time in proportion. $\square$
 
 {{fig:gap}}
 
@@ -255,7 +259,7 @@ per unit. If $p<q$, then $p<w<q$, and
 $$m(w-p)=n(q-w).$$
 :::
 
-The formula is total divided by total. Multiply by $m+n$ and sort: $mw+nw=mp+nq$ becomes $m(w-p)=n(q-w)$. The two sides have the same sign, so $w$ lies between $p$ and $q$.
+__Proof.__ The formula is total divided by total. Multiply by $m+n$ and sort: $mw+nw=mp+nq$ becomes $m(w-p)=n(q-w)$. The two sides have the same sign, so $w$ lies between $p$ and $q$. $\square$
 
 {{fig:lever}}
 
@@ -364,7 +368,9 @@ Let $a_1\le a\le a_2$ and $b_1\le b\le b_2$ with all numbers positive. Then
 - $a_1-b_2\le a-b\le a_2-b_1$ and $\frac{a_1}{b_2}\le\frac ab\le\frac{a_2}{b_1}$.
 :::
 
-A sum or a product grows if any part grows. A difference grows if $a$ grows or $b$ __shrinks__, and so does a quotient. So the largest difference uses the largest $a$ and the smallest $b$. Errors in a difference do not cancel. They can add up.
+__Proof.__ A sum or a product grows if any part grows. A difference grows if $a$ grows or $b$ __shrinks__, and so does a quotient. So the largest difference uses the largest $a$ and the smallest $b$. $\square$
+
+Errors in a difference do not cancel. They can add up.
 
 ### Absolute and relative error
 
@@ -561,7 +567,9 @@ The average speed is $30$ kilometers per hour and not $40$. The slow stage lasts
 If the speeds $u$ and $v$ last for equal __times__, the average speed is $\frac{u+v}2$. If they are used for equal __distances__, the average speed is $\frac{2uv}{u+v}$.
 :::
 
-For equal times $t$ the distance is $ut+vt$ in the time $2t$. For equal distances $d$ the time is $\frac du+\frac dv=\frac{d(u+v)}{uv}$ for the distance $2d$. Divide, and $d$ goes away. In fact the average speed is the weighted average of A1.3.3, and the weights are the times.
+__Proof.__ For equal times $t$ the distance is $ut+vt$ in the time $2t$. For equal distances $d$ the time is $\frac du+\frac dv=\frac{d(u+v)}{uv}$ for the distance $2d$. Divide, and $d$ goes away. $\square$
+
+In fact the average speed is the weighted average of A1.3.3, and the weights are the times.
 
 ### Stages and waiting
 
@@ -684,7 +692,17 @@ We may also choose to measure everything from the water. Then the river stands s
 
 ### Where this goes next
 
-A price that grows by $10\%$ ten times is multiplied by $1.1$ ten times. For such repeated factors the next chapter introduces exponents and their rules. It also introduces roots, which answer the backward question: which yearly factor doubles an amount in ten years?`
+A price that grows by $10\%$ ten times is multiplied by $1.1$ ten times. For such repeated factors Chapter A1.4 introduces exponents and their rules. It also introduces roots, which answer the backward question: which yearly factor doubles an amount in ten years?
+
+### Reference cards
+
+- [[setting-up-proportions]] One equation from a fixed quotient, with its units.
+- [[work-rates]] Adding rates of work, never times.
+- [[relative-motion]] The gap between two movers and the speed at which it changes.
+- [[weighted-average]] The average of two values weighted by their amounts.
+- [[rounding-ranges]] The interval of true values behind a rounded number.
+- [[percent-change]] Percent changes as factors that multiply.
+- [[average-speed]] Total distance divided by total time.`
   },
   items: {
     "c-open": {
@@ -1033,7 +1051,7 @@ So $\frac23t-\frac14t=1$, that is $\frac5{12}t=1$ and $t=\frac{12}5=2\frac25$ ho
     },
     "p-54w": {
       kind: "practice", slug: "1954-ahsme-30", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What do you get if you add the three rates of the pairs?`],
+      hints: [String.raw`How often does each person appear in the three pairs?`],
       solution: String.raw`The rates of the pairs per day are $a+b=\frac12$, $b+c=\frac14$ and $a+c=\frac5{12}$. The sum is $2(a+b+c)=\frac{14}{12}$, so all three together have the rate $\frac7{12}$. Subtract $b+c$:
 $$a=\frac7{12}-\frac3{12}=\frac13.$$
 So $A$ needs $3$ days, choice (B).`
@@ -1742,7 +1760,7 @@ So $\frac1s=\frac56$. The bike ride takes $\frac3s=2.5$ hours, or $150$ minutes.
     },
     "p-21b": {
       kind: "practice", slug: "2021-lehigh-math-contest-6", answer: "36", prompt: "Enter a number.",
-      hints: [String.raw`Compare the two people. Who paddles for how long? What do the equal speeds and the equal total time tell you?`],
+      hints: [String.raw`Who paddles for how long? What do the equal speeds and the equal total time tell you?`],
       solution: String.raw`Both cover the same distance in the same $90$ minutes with the same two speeds. So both paddle for $p$ minutes and swim for $90-p$ minutes. Andy leaves the kayak after $p$ minutes, at a distance proportional to $7p$. Beth reaches it after swimming for $90-p$ minutes: $7p=3(90-p)$. So $p=27$. The kayak waits from minute $27$ to minute $63$, that is $36$ minutes.`
     },
     "p-15b": {

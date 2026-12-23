@@ -111,7 +111,9 @@ Let six positive numbers be proposed as the distances among four points $A$, $B$
 - if $\det G<0$, there are no four points with these distances.
 :::
 
-The strict triangle inequality for $ABC$ makes $\det G_2=4[ABC]^2>0$, so $B$ and $C$ can be placed, and the formula for $d_2$ is defined. The last coordinate needs $d_3^2=\det G/\det G_2\ge0$. When it is positive there are two choices of sign, and when it is $0$ the point $D$ is in the plane $ABC$. Conversely, any four points with these distances have this Gram matrix, so if $\det G<0$ none exist. The leading entries $b^2$, $\det G_2$, $\det G$ of the matrix must be positive, positive and nonnegative, in that order.
+__Proof.__ The strict triangle inequality for $ABC$ makes $\det G_2=4[ABC]^2>0$, so $B$ and $C$ can be placed, and the formula for $d_2$ is defined. The last coordinate needs $d_3^2=\det G/\det G_2\ge0$. When it is positive there are two choices of sign, and when it is $0$ the point $D$ is in the plane $ABC$. Conversely, any four points with these distances have this Gram matrix, so if $\det G<0$ none exist. $\square$
+
+The leading entries $b^2$, $\det G_2$, $\det G$ of the matrix must be positive, positive and nonnegative, in that order.
 
 The criterion explains the opening question. The faces are triangles, so they test the $2\times2$ minors of the Gram matrices at the four vertices, but $\det G$ involves all six distances at once.
 
@@ -175,7 +177,7 @@ $$V=\tfrac13\cdot(\text{volume of the box}).$$
 The center of the box is both the incenter and the circumcenter.
 :::
 
-The three squares are positive exactly when the triangle is acute. If one is $0$, the box is flat and the four points are the vertices of a rectangle. If one is negative there is no box, and there are no such points, because any four such points determine the parallelepiped above. The volume is the box minus four corner pyramids, each $\tfrac16$ of the box: $1-\tfrac46=\tfrac13$. The half-turns about the three axes, $(x,y,z)\mapsto(x,-y,-z)$ and its partners, permute the four vertices, so they map the tetrahedron to itself and permute its faces. Each fixes the origin, and any face can be carried to any other, so the origin is at the same distance from all four faces, and it is inside, being the average of the vertices. It is also at the same distance $\sqrt{u^2+v^2+w^2}$ from all four vertices.
+__Proof.__ The three squares are positive exactly when the triangle is acute. If one is $0$, the box is flat and the four points are the vertices of a rectangle. If one is negative there is no box, and there are no such points, because any four such points determine the parallelepiped above. The volume is the box minus four corner pyramids, each $\tfrac16$ of the box: $1-\tfrac46=\tfrac13$. The half-turns about the three axes, $(x,y,z)\mapsto(x,-y,-z)$ and its partners, permute the four vertices, so they map the tetrahedron to itself and permute its faces. Each fixes the origin, and any face can be carried to any other, so the origin is at the same distance from all four faces, and it is inside, being the average of the vertices. It is also at the same distance $\sqrt{u^2+v^2+w^2}$ from all four vertices. $\square$
 
 {{item:e-aime24}}
 
@@ -299,7 +301,7 @@ Let a prismatoid have ends of areas $A_0$ and $A_1$ in planes a distance $h$ apa
 $$V=\frac h6\bigl(A_0+4A_m+A_1\bigr).$$
 :::
 
-Choose a vertex $P$. Triangulate every face that does not contain $P$, using only the vertices of that face, and join each triangle to $P$. The tetrahedra fill the polyhedron without overlapping, so at every level their sections fill its section, and the volume and each of $A_0$, $A_m$, $A_1$ are the sums of the tetrahedra's. It is enough to prove the formula for one tetrahedron whose vertices lie in the two planes. None has all four vertices in one plane, since a face with $P$ in its plane would contain $P$, so there are two cases.
+__Proof.__ Choose a vertex $P$. Triangulate every face that does not contain $P$, using only the vertices of that face, and join each triangle to $P$. The tetrahedra fill the polyhedron without overlapping, so at every level their sections fill its section, and the volume and each of $A_0$, $A_m$, $A_1$ are the sums of the tetrahedra's. It is enough to prove the formula for one tetrahedron whose vertices lie in the two planes. None has all four vertices in one plane, since a face with $P$ in its plane would contain $P$, so there are two cases.
 
 __One vertex and three.__ The tetrahedron is a pyramid with base area $B$ in one plane and apex in the other. Its sections are similar to the base, and halfway up the scale is $\tfrac12$. The formula gives $\tfrac h6\bigl(B+4\cdot\tfrac B4+0\bigr)=\tfrac{Bh}3$, the volume of the pyramid.
 
@@ -307,7 +309,7 @@ __Two and two.__ Let $Q$, $R$ be in the lower plane and $S$, $T$ in the upper. A
 $$\begin{aligned}&\bigl(Q+t(T-Q)\bigr)-\bigl(Q+t(S-Q)\bigr)\\&\qquad=t\,(T-S),\end{aligned}$$
 and $\bigl(R+t(S-R)\bigr)-\bigl(Q+t(S-Q)\bigr)=(1-t)(R-Q)$, and the opposite sides are the same vectors. So the section is a parallelogram with sides $(1-t)\,QR$ and $t\,ST$, and with $\varphi$ the angle between the lines $QR$ and $ST$, its area is $t(1-t)\,QR\cdot ST\sin\varphi$. The ends have area $0$ and $A_m=\tfrac14QR\cdot ST\sin\varphi$, so the formula gives $\tfrac h6\,QR\cdot ST\sin\varphi$. That is the volume: in the triple product $\tfrac16\bigl|(R-Q)\cdot\bigl((S-Q)\times(T-S)\bigr)\bigr|$ the vectors $R-Q$ and $T-S$ are horizontal, so only the vertical part, of length $h$, of $S-Q$ contributes.
 
-Summing over the tetrahedra proves the theorem.
+Summing over the tetrahedra proves the theorem. $\square$
 
 ### The middle section
 
@@ -346,7 +348,9 @@ A convex polyhedron is the set of points on the inner side of each of its face p
 Let a tetrahedron have incenter $I$ and inradius $\rho$, and let $0<r<\rho$. The centers of the balls of radius $r$ inside it are exactly the points of the tetrahedron obtained by dilating it about $I$ with ratio $\dfrac{\rho-r}\rho$.
 :::
 
-Each face plane is at distance $\rho$ from $I$. The dilation carries it to the parallel plane at distance $\rho-r$ from $I$ on the same side, which is the face plane moved inward by $r$. The admissible centers are the points inside all four moved planes, and those planes bound the dilated tetrahedron. The lemma uses no symmetry: it holds for every tetrahedron, regular or not.
+__Proof.__ Each face plane is at distance $\rho$ from $I$. The dilation carries it to the parallel plane at distance $\rho-r$ from $I$ on the same side, which is the face plane moved inward by $r$. The admissible centers are the points inside all four moved planes, and those planes bound the dilated tetrahedron. $\square$
+
+The lemma uses no symmetry: it holds for every tetrahedron, regular or not.
 
 The largest distance between two points of a tetrahedron is its longest edge. For a fixed point $X$, the distance to $X$ is largest over the tetrahedron at a vertex, because a point of a segment is no farther from $X$ than both ends; applying this to each of the two points in turn moves both to vertices. So two balls of radius $r$ fit only if $2r$ is at most the longest edge of the reduced tetrahedron.
 
@@ -387,7 +391,9 @@ There are eight patterns of signs for $\mathbf u\cdot\mathbf v$, $\mathbf u\cdot
 Let the edges $\mathbf u$, $\mathbf v$, $\mathbf w$ have squared length $a$ and pairwise dot products $\pm c$, with $0<c<a$. If the product of the three signs is $+1$, the Gram determinant is $(a-c)^2(a+2c)>0$. If it is $-1$, the Gram determinant is $(a+c)^2(a-2c)$: there is a solid when $a>2c$, a flat figure when $a=2c$, and nothing when $a<2c$.
 :::
 
-Symmetry saves the expansion. For the class $(+,+,+)$ the Gram matrix is $a$ on the diagonal and $c$ elsewhere. It sends $(1,1,1)$ to $(a+2c)(1,1,1)$, and it sends each vector whose coordinates add to $0$, such as $(1,-1,0)$ and $(1,0,-1)$, to $(a-c)$ times itself. These three directions are independent, so in the basis they form the matrix is diagonal, and since $\det\left(PDP^{-1}\right)=\det D$ the determinant is the product $(a+2c)(a-c)^2$ of the three factors. For $(-,-,-)$ replace $c$ by $-c$. In terms of the diagonals, $a-c=\tfrac{p^2}2$, $a+c=\tfrac{q^2}2$, $a+2c=\tfrac{3q^2-p^2}4$ and $a-2c=\tfrac{3p^2-q^2}4$, so
+__Proof.__ Symmetry saves the expansion. For the class $(+,+,+)$ the Gram matrix is $a$ on the diagonal and $c$ elsewhere. It sends $(1,1,1)$ to $(a+2c)(1,1,1)$, and it sends each vector whose coordinates add to $0$, such as $(1,-1,0)$ and $(1,0,-1)$, to $(a-c)$ times itself. These three directions are independent, so in the basis they form the matrix is diagonal, and since $\det\left(PDP^{-1}\right)=\det D$ the determinant is the product $(a+2c)(a-c)^2$ of the three factors. For $(-,-,-)$ replace $c$ by $-c$. $\square$
+
+In terms of the diagonals, $a-c=\tfrac{p^2}2$, $a+c=\tfrac{q^2}2$, $a+2c=\tfrac{3q^2-p^2}4$ and $a-2c=\tfrac{3p^2-q^2}4$, so
 $$V_+=\frac{p^2}2\sqrt{\frac{3q^2-p^2}4},\qquad V_-=\frac{q^2}2\sqrt{\frac{3p^2-q^2}4},$$
 and the second solid exists exactly when $q^2<3p^2$, that is, when the rhombus has angles between $60^\circ$ and $120^\circ$.
 
@@ -429,24 +435,17 @@ and the second solid exists exactly when $q^2<3p^2$, that is, when the rhombus h
 
 ### Where this goes next
 
-G3.12 mixes the problems of the whole volume, solids among them, with no indication of the intended method. The Gram determinant, the box and the prismatoid formula are tools to reach for there without a signal from the section heading.
+Chapter G3.12 mixes the problems of the whole volume, solids among them, with no indication of the intended method. The Gram determinant, the box and the prismatoid formula are tools to reach for there without a signal from the section heading.
 
 ### Reference cards
 
 - [[gram-determinant-volume]] The squared volume as a Gram determinant.
 - [[cayley-menger]] The same determinant written with squared distances.
-- [[distance-3d]] Distances and coordinates in space.
-- [[regular-tetrahedron]] Heights, radii and volume of the regular tetrahedron.
 - [[isosceles-tetrahedron]] Tetrahedra with equal opposite edges.
-- [[box-tetrahedron]] Placing a tetrahedron in a box.
 - [[insphere-radius]] The inradius from volume and surface area.
 - [[dihedral-angle]] Angles between faces.
 - [[de-guas-theorem]] The squared areas at a right corner.
-- [[cavalieris-principle]] Equal sections give equal volumes.
-- [[plane-cross-section]] Sections of solids by planes.
-- [[frustum-volume]] The frustum formula.
-- [[prism-pyramid-volumes]] Volumes of prisms and pyramids.
-- [[bound-and-construct]] A bound together with a construction that attains it.`
+- [[cavalieris-principle]] Equal sections give equal volumes.`
   },
   items: {
     "c-open": {
@@ -1317,7 +1316,7 @@ The corner reaches $\tfrac{\ell}{\sqrt3}=2\sqrt2<10$ below the rim, and $\ell<8$
       kind: "practice",
       slug: "2020-aime-ii-7",
       answer: "298",
-      hints: [String.raw`Each cone has two tangent planes along the generators in the plane of the axes. Can positive weights make the normals of these four planes cancel?`],
+      hints: [String.raw`Each cone lies between the two planes tangent to it along the generators in the plane of the axes. Can the four inequalities be combined so that the center of the sphere drops out?`],
       solution: String.raw`Put the axes along the $x$- and $y$-axes, meeting at the origin. The first cone has its apex at $(5,0,0)$ and its base in the plane $x=-3$, with radius $3$; the second is the same along $y$.
 
 __The bound.__ The plane tangent to the first cone along the generator through $(-3,3,0)$ contains that generator and the vertical direction: it is $3x+8y=15$, with the cone on the side $3x+8y\le15$. So the first cone lies in $3x\pm8y\le15$ and the second in $\pm8x+3y\le15$. A ball of radius $r$ with center $(a,b,c)$ inside both cones satisfies

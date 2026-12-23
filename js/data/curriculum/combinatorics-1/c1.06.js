@@ -145,7 +145,7 @@ Now each student tells us how many books are missing to a goal of five. From $x$
 If each number $x$ of a list is replaced by $ax+b$, then the mean $m$ becomes $am+b$, the median $M$ becomes $aM+b$, and the range $R$ becomes $|a|\cdot R$.
 :::
 
-For the mean: the new sum is $a$ times the old sum plus $n$ times $b$, and dividing by $n$ gives $am+b$. For the median: if $a>0$, the order stays, and if $a<0$, it is reversed. In both cases the numbers in the middle stay in the middle. For the range: the difference of two numbers $x$ and $y$ becomes $ax-ay$, and $b$ disappears.
+__Proof.__ For the mean: the new sum is $a$ times the old sum plus $n$ times $b$, and dividing by $n$ gives $am+b$. For the median: if $a>0$, the order stays, and if $a<0$, it is reversed. In both cases the numbers in the middle stay in the middle. For the range: the difference of two numbers $x$ and $y$ becomes $ax-ay$, and $b$ disappears. $\square$
 
 ### Distances from the mean
 
@@ -161,7 +161,9 @@ If we add the distances with a sign, plus for numbers above the mean and minus f
 If a list has the mean $m$, then the sum of all differences $x-m$ is $0$.
 :::
 
-The sum of all $x$ is $nm$, and we subtract $m$ exactly $n$ times. So a number far above the mean needs a counterweight below it.
+__Proof.__ The sum of all $x$ is $nm$, and we subtract $m$ exactly $n$ times. $\square$
+
+So a number far above the mean needs a counterweight below it.
 
 {{item:ex-94}}
 
@@ -313,7 +315,7 @@ Two numbers are chosen uniformly and independently between $0$ and $L$. For $0\l
 $$1-\left(\frac{L-w}L\right)^2.$$
 :::
 
-The proof is the same: the points with $|x-y|>w$ form two right triangles with the legs $L-w$, and together these have the area $(L-w)^2$.
+__Proof.__ The argument is the one above: the points with $|x-y|>w$ form two right triangles with the legs $L-w$, and together these have the area $(L-w)^2$. $\square$
 
 ### Is the area allowed?
 
@@ -393,7 +395,14 @@ Or suppose Ben comes in the first half hour with the probability $\frac23$ and i
 
 ### Where this goes next
 
-We used weights to find the mean of a list. If a result is random, the probabilities are the weights, and the mean becomes a number that we expect before the experiment. That is the __expected value__ in Chapter C1.7.`
+We used weights to find the mean of a list. If a result is random, the probabilities are the weights, and the mean becomes a number that we expect before the experiment. That is the __expected value__ in Chapter C1.7.
+
+### Reference cards
+
+- [[mean-median-mode]] Mean, median, mode and range of a list, and what shifting and scaling do to them.
+- [[averages-to-totals]] A mean replaced by the sum it stands for.
+- [[weighted-average]] The mean of groups of different sizes, with the shares as weights.
+- [[geometric-probability]] Probability as a ratio of lengths or areas, also for two independent uniform numbers.`
   },
   items: {
     "c-open": {
@@ -553,7 +562,7 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-19": {
       kind: "practice", slug: "2019-amc-10a-12", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find the median first. Then ask how the mean compares with it, and for that you do not need to calculate it exactly.`],
+      hints: [String.raw`Where is the median? How does the mean compare with it, without an exact calculation?`],
       solution: String.raw`The median is the $183$rd value. The values up to $15$ are $12\cdot15=180$, so it is $16$. The modes are $1,2,\dots,28$, and their median is $d=14.5$.
 
 If all numbers from $1$ to $31$ occurred $12$ times, the mean would be $16$. But some of the values $29$, $30$ and $31$ are missing, so $\mu<16$. The values $1$ to $28$ alone have the mean $14.5$, and the larger ones raise it, so $\mu>14.5$. So $d<\mu<M$, choice (E).`
@@ -564,7 +573,7 @@ If all numbers from $1$ to $31$ occurred $12$ times, the mean would be $16$. But
     },
     "a-21b": {
       kind: "practice", slug: "2021-spring-amc-10b-19", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Let $k$ numbers be left when both the greatest and the least are gone. Write the two of them with $k$.`],
+      hints: [String.raw`If $k$ numbers are left when both are gone, what are the greatest and the least number in terms of $k$?`],
       solution: String.raw`Let $k$ numbers be left without the greatest number $g$ and the least number $\ell$. Their sum is $35k$. Then $\ell+35k=32(k+1)$ gives $\ell=32-3k$, and $35k+g=40(k+1)$ gives $g=40+5k$. The difference is $8+8k=72$, so $k=8$, $\ell=8$ and $g=80$. The mean of all ten numbers is $\frac{280+8+80}{10}=36.8$, choice (D).`
     },
     "a-14": {
@@ -666,7 +675,7 @@ The mode occurs twice, so the two smallest must be different. Their sum is at le
     },
     "b-02": {
       kind: "practice", slug: "2002-amc-10a-21", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`If the largest number is $L$, what is the smallest one? Now find the smallest possible sum.`],
+      hints: [String.raw`If the largest number is $L$, what is the smallest one? How small can the sum of the other numbers be?`],
       solution: String.raw`The sum is $64$. If the largest number is $L$, the smallest is $L-8$. The two numbers in the middle have the sum $16$, and the sixth and the seventh are at least $8$. So the sum is at least $3(L-8)+16+16+L=4L+8$. So $4L+8\le64$ and $L\le14$. The list $6,6,6,8,8,8,8,14$ has the sum $64$, the median $8$ and the mode $8$. So $14$, choice (D).`
     },
     "b-00": {
@@ -680,7 +689,7 @@ The sum is $20$, choice (E).`
     },
     "b-14": {
       kind: "practice", slug: "2014-amc-10b-18", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`All other numbers should be small. But if $8$ occurs only twice, all others must be different. Compare the cases.`],
+      hints: [String.raw`How many times should $8$ occur? What does each choice force on the other numbers?`],
       solution: String.raw`The sum is $110$. The other ten numbers should be as small as possible. The sixth number is $9$, and four of the ten lie above it in the order.
 - $8$ occurs twice, all others once: $1,2,3,8,8,9,10,11,12,13$ with the sum $77$.
 - $8$ occurs three times, others at most twice: $1,1,8,8,8,9,9,10,10,11$ with the sum $75$.
@@ -812,7 +821,7 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-21": {
       kind: "practice", slug: "2021-bmmt-individual-15", answer: "23", prompt: "Enter a number.",
-      hints: [String.raw`Which corners have the distance $20\sqrt2$ from $D$? Divide the region around $D$ into simple parts.`],
+      hints: [String.raw`Which corners have the distance $20\sqrt2$ from $D$? Into which simple parts does the region near $D$ fall?`],
       solution: String.raw`The hexagon has the area $20\cdot60+20\cdot20=1600$. The circle around $D$ with the radius $20\sqrt2$ goes through $A$, through $F$ and through the point $G$ on $AB$ with $AG=40$. {{ref:fig:ell}} shows what is inside it: the two squares with the side $20$ at the bottom, half of such a square above, and a sector with $45^\circ$. Their areas are $800+200+\frac18\cdot800\pi=1000+100\pi$. The rest is $600-100\pi$. The probability is $\frac{6-\pi}{16}$, so $a+b+c=6+1+16=23$.
 
 {{fig:ell}}`
@@ -866,7 +875,7 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-01": {
       kind: "practice", slug: "2001-amc-12-17", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find the points where the angle is a right angle. Does this whole curve lie in the pentagon?`],
+      hints: [String.raw`Where are the points $P$ with $\angle APB=90^\circ$? Does this whole curve lie in the pentagon?`],
       solution: String.raw`The good points lie inside the circle with the diameter $AB$. Its radius is $\frac12\sqrt{16+4}=\sqrt5$, and its center is $(2,1)$. The half on the side of the pentagon lies inside it completely, since the circle reaches only to $x=2+\sqrt5<5$ and $y=1+\sqrt5<4$. So the good area is $\frac52\pi$. The pentagon is a rectangle without a triangle: $4(2\pi+1)-4=8\pi$. The probability is $\frac5{16}$, choice (C).`
     },
     "d-02": {
@@ -920,7 +929,7 @@ In {{ref:fig:round}} the good part is three of the four small squares. So the pr
     },
     "e-11c": {
       kind: "practice", slug: "2011-cayley-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Divide the square into four small squares, so that $A$ and $B$ are fixed in each. What must $a+b$ be?`],
+      hints: [String.raw`In which parts of the square are $A$ and $B$ fixed? What must $a+b$ be in each part?`],
       solution: String.raw`We need $C=2A+2B$, and $C$ is $2(a+b)$ rounded.
 - Both less than $\frac12$: $C=0$ needs $a+b<\frac14$, a triangle with the area $\frac1{32}$.
 - One less and one more: $C=2$ needs $\frac34\le a+b<\frac54$. This leaves out two triangles with the area $\frac1{32}$ in the small square: $\frac14-\frac1{16}=\frac3{16}$. There are two such squares: $\frac38$.
@@ -966,7 +975,7 @@ With $m=60-n$ this is $(m+10)^2+(m-10)^2=2m^2+200\le3600$, so $m^2\le1700$. The 
     },
     "e-11p": {
       kind: "practice", slug: "2011-pumac-division-a-combinatorics-3", answer: "35", prompt: "Enter a number.",
-      hints: [String.raw`Fix the side of the first point. On which side can the second point be?`],
+      hints: [String.raw`If the first point is on the bottom side, on which sides can the second point be?`],
       solution: String.raw`The second point lies on the same side with $\frac14$, on the opposite side with $\frac14$ and on a neighboring side with $\frac12$. On the same side the distance is never more than $1$. On the opposite side it is always more than $1$, except for one point. On a neighboring side let $x$ and $y$ be the distances from the common corner. We need $x^2+y^2>1$, which has the probability $1-\frac{\pi}4$. So
 $$p=\frac14+\frac12\left(1-\frac{\pi}4\right)=\frac34-\frac{\pi}8\approx0.357.$$
 So $\lfloor100p\rfloor=35$.`
@@ -981,14 +990,14 @@ So $\lfloor100p\rfloor=35$.`
     },
     "e-22": {
       kind: "practice", slug: "2022-smt-discrete-3", answer: "131/243", prompt: "Enter a fraction.",
-      hints: [String.raw`First find the probability for one day, with a rectangle.`],
+      hints: [String.raw`What is the probability that you meet on one day?`],
       solution: String.raw`Let you come at the hour $x$ from $0$ to $8$ and your friend at $y$ from $5$ to $11$. The rectangle has the area $48$. You meet if $y\le x+3$ and $x\le y+1$. For a fixed $y$, $x$ goes from $y-3$ to $y+1$, but not beyond $8$. For $y$ from $5$ to $7$ the length is $4$. For $y$ from $7$ to $11$ it falls from $4$ to $0$. The area is $8+8=16$. So on one day the probability is $\frac13$.
 
 For five days we take the complement of "no day or one day": $1-\left(\frac23\right)^5-5\cdot\frac13\left(\frac23\right)^4=1-\frac{32+80}{243}=\frac{131}{243}$.`
     },
     "e-06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-3", answer: "13/48", prompt: "Enter a fraction.",
-      hints: [String.raw`Draw the band and then see where it is cut off.`],
+      hints: [String.raw`In the rectangle of the two arrival times, where is the band of collisions, and where is it cut off?`],
       solution: String.raw`We measure in hours after 9:00. $A$ is uniform in $[0,5.5]$ and $B$ in $[0.5,3.5]$. The area is $16.5$. They collide if $|A-B|<\frac34$. For a fixed $B$ this is an interval of the length $1.5$. It is cut off only for $B<\frac34$, where $B-\frac34$ is negative. That takes away a triangle with the legs $\frac14$ and the area $\frac1{32}$. So the good area is $3\cdot1.5-\frac1{32}=\frac{143}{32}$, and the probability is $\frac{143}{32\cdot16.5}=\frac{143}{528}=\frac{13}{48}$.`
     },
     "r-05": {
@@ -1064,7 +1073,7 @@ So the list is $5,7,9,9$, and the sum of the squares is $25+49+81+81=236$.`
     },
     "r-24b": {
       kind: "practice", slug: "2024-amc-10b-15", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`All numbers lie in an interval of the length $7$ that contains $1$ and $7$. Look at the possible sums $x+y+z$.`],
+      hints: [String.raw`All numbers lie in an interval of the length $7$ that contains $1$ and $7$. Which sums $x+y+z$ are possible?`],
       solution: String.raw`The six numbers have the sum $24.8$. All nine have the sum $9k$, so $x+y+z$ is $2.2$, $11.2$ or $20.2$. Larger values are not possible, because no number is more than $8$. The smallest number is $1-s$ and the largest is $8-s$ for some $s$ from $0$ to $1$.
 
 Sum $2.2$: then no new number is more than $2.2$, so the largest is $7$ and $x=0$. The fifth number is $2.2$, which is not an integer.
@@ -1082,19 +1091,19 @@ There are $3$ triples, choice (C).`
     },
     "ch-26": {
       kind: "practice", slug: "2026-amc-8-22", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Look at the three groups with the smallest medians. How many numbers up to $M$ do they have?`],
+      hints: [String.raw`How many numbers up to $M$ must the three groups with the smallest medians contain?`],
       solution: String.raw`Three of the five medians are at most $M$. Each of these three groups has at least three numbers that are at most $M$, its median and the two smaller ones. So at least $9$ numbers are at most $M$, and $M\ge9$. The groups that begin with $1,2,3$, with $4,5,6$ and with $7,8,9$, filled up with large numbers, show that $M=9$ is possible, choice (A).`
     },
     "ch-25": {
       kind: "practice", slug: "2025-amc-10b-17", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write the sum of the first $k$ terms and subtract the sum of the first $k-1$ terms.`],
+      hints: [String.raw`What is the sum of the first $k$ terms? What does it say about $x_k$?`],
       solution: String.raw`The average of the first $k$ terms is $2025-(k-3)=2028-k$. So for $k\ge4$
 $$\begin{aligned}x_k&=k(2028-k)-(k-1)(2029-k)\\&=2029-2k.\end{aligned}$$
 These terms decrease, and $x_4=2021$. The first three can be $2026,2025,2024$. The terms are positive for $2k<2029$, so $k\le1014$. So the largest $n$ is $1014$, choice (B).`
     },
     "ch-21p": {
       kind: "practice", slug: "2021-spring-amc-10a-22", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Let $k$ sheets be taken. Write the sum of the borrowed pages in two ways.`],
+      hints: [String.raw`If $k$ sheets are taken, what is the sum of the borrowed pages? What is the sum of the pages that are left, by their average?`],
       solution: String.raw`All pages have the sum $1275$. If $k$ sheets are taken, the other $50-2k$ pages have the sum $19(50-2k)$. So the taken pages have $1275-950+38k=325+38k$.
 
 If the sheets before them are $a$, the taken pages are $2a+1$ to $2a+2k$. Their mean is $\frac{4a+2k+1}2$, and their sum is $k(4a+2k+1)$. So $k(4a+2k-37)=325$, and $k$ divides $325=5^2\cdot13$.
@@ -1107,7 +1116,7 @@ So $13$ sheets, choice (B).`
     },
     "ch-19": {
       kind: "practice", slug: "2019-pumac-division-a-geometry-3", answer: "10", prompt: "Enter a number.",
-      hints: [String.raw`Take $x>y$ first. Which sides of the square are the closest to the center?`],
+      hints: [String.raw`If $x>y$, which sides of the square are the closest to the center?`],
       solution: String.raw`Let $x>y$. The radius is $x-y$. The circle must not cross the lower side, so $x-y\le y$, and not the right side, so $x-y\le1-x$. Then the other two sides are far enough away, because $y<x$ and $1-x<1-y$. So $x\le2y$ and $2x-y\le1$.
 
 {{fig:kite}}
@@ -1121,7 +1130,7 @@ This is the triangle with the vertices $(0,0)$, $\left(\frac23,\frac13\right)$ a
     },
     "ch-17": {
       kind: "practice", slug: "2017-amc-10b-25", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Subtract $90$ from all scores. What do you know about the sum of the first six, and about the sum of the first five?`],
+      hints: [String.raw`Only the excess of each score over $90$ matters. What do you know about the sum of the first six, and about the sum of the first five?`],
       solution: String.raw`We subtract $90$ from each score, which does not change whether the averages are integers. Now we have seven different integers from $1$ to $10$, and the last one is $5$. Let $S$ be the sum of the first six. $6$ divides $S$, and $7$ divides $S+5$. The six numbers are not $5$, so $S$ lies between $1+2+3+4+6+7=23$ and $4+6+7+8+9+10=44$. The multiples of $6$ are $24$, $30$, $36$ and $42$, and only $30+5$ is a multiple of $7$. So $S=30$.
 
 The sum of the first five is a multiple of $5$. So the sixth number is a multiple of $5$, too. It is not $5$, so it is $10$. The score was $100$, choice (E).`
@@ -1149,7 +1158,7 @@ It goes from the middle of the arc $AB$ to the middle of the arc $AC$. The arc $
     },
     "ch-24": {
       kind: "practice", slug: "2024-amc-12a-20", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Let $AP$ and $AQ$ be the parts $x$ and $y$ of the sides. You do not need the exact area. Compare the region with a square and with a triangle.`],
+      hints: [String.raw`If $AP$ and $AQ$ are the fractions $x$ and $y$ of the sides, which region of the unit square is good? Between which simple shapes does it lie?`],
       solution: String.raw`Let $x$ and $y$ be the parts $\frac{AP}{AB}$ and $\frac{AQ}{AC}$. The area of $APQ$ is $xy$ times the area of $ABC$. So we need $xy<\frac12$ in the unit square.
 
 The opposite, $xy\ge\frac12$, needs $x\ge\frac12$ and $y\ge\frac12$. So this region lies in a square with the area $\frac14$ and does not fill it. So the probability we look for is more than $\frac34$.
@@ -1169,7 +1178,7 @@ Now we take a point $(\theta,\varphi)$ in a rectangle, where $\varphi$ is the di
     },
     "ch-15": {
       kind: "practice", slug: "2015-amc-10a-25", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Fix the side of the first point. There are three cases for the second one.`],
+      hints: [String.raw`If the first point is on one side, where can the second one be, and which positions are too close?`],
       solution: String.raw`- The same side, with $\frac14$: both points are uniform on a segment with the length $1$. By {{ref:thm-meet}} the distance is at least $\frac12$ with the probability $\left(\frac12\right)^2=\frac14$.
 - A neighboring side, with $\frac12$: we need $x^2+y^2\ge\frac14$, where $x$ and $y$ are the distances from the common corner. That is $1-\frac14\pi\cdot\frac14=1-\frac{\pi}{16}$.
 - The opposite side, with $\frac14$: always.
@@ -1189,7 +1198,7 @@ In each unit square there is one overlap of each kind for each lattice point. Th
     },
     "ch-21c": {
       kind: "practice", slug: "2021-spring-amc-10b-23", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Follow the center of the coin. Where is it if the coin just touches the black diamond?`],
+      hints: [String.raw`Where is the center of the coin when the coin just touches the black diamond?`],
       solution: String.raw`The center lies in a square with the side $7$ and the area $49$. It must be at most $\frac12$ away from a black region.
 
 {{fig:coin}}

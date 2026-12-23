@@ -129,7 +129,7 @@ The distance from a point $P$ to the plane $\mathbf n\cdot X=d$ is measured alon
 The distance from $P=(x_0,y_0,z_0)$ to the plane $ax+by+cz=d$ is $\dfrac{|ax_0+by_0+cz_0-d|}{\sqrt{a^2+b^2+c^2}}$. The sign of $ax_0+by_0+cz_0-d$ tells on which side of the plane $P$ lies.
 :::
 
-For any point $P_0$ of the plane, $\mathbf n\cdot(P-P_0)=ax_0+by_0+cz_0-d$, and dividing by $|\mathbf n|$ gives the signed component along the unit normal, which is the distance with a sign.
+__Proof.__ For any point $P_0$ of the plane, $\mathbf n\cdot(P-P_0)=ax_0+by_0+cz_0-d$, and dividing by $|\mathbf n|$ gives the signed component along the unit normal, which is the distance with a sign. $\square$
 
 Read with $\mathbf n$ a unit vector, the formula says more. The signed distance $\mathbf n\cdot X-d$ is a linear function of $X$: along any segment it changes at a constant rate, and moving by a vector $\mathbf v$ changes it by $\mathbf n\cdot\mathbf v$. This is the "height" of the opening, measured from a tilted plane instead of the floor.
 
@@ -317,7 +317,11 @@ Geometry III returns to space for harder metric problems, where the tools are th
 
 ### Reference cards
 
-Short reference versions: [[distance-3d]], [[plane-cross-section]], [[prism-pyramid-volumes]], [[sphere-formulas]] and [[similar-figures-ratios]].`
+- [[distance-3d]] Distances between points, lines and planes in space.
+- [[plane-cross-section]] The shape where a plane cuts a solid.
+- [[prism-pyramid-volumes]] Volumes of prisms, pyramids, cylinders, cones and frustums.
+- [[sphere-formulas]] The area and volume of a sphere, and its sections.
+- [[similar-figures-ratios]] Lengths, areas and volumes of similar solids.`
   },
   items: {
     "c-open": {
@@ -865,7 +869,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-11",
       hints: [
-        String.raw`What if the cube is reflected in its faces instead of the beam?`
+        String.raw`Each reflection turns the beam. In what picture would the beam go straight on?`
       ],
       answer: "230", prompt: "Enter $m+n$.",
       solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$. Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.`
@@ -873,7 +877,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-i-14",
       hints: [
-        String.raw`If the tripod stays fixed and the floor moves instead, which plane is the new floor?`
+        String.raw`After the break, which is easier to place in coordinates: the tripod or the floor?`
       ],
       answer: "183", prompt: "Enter the floor value.",
       solution: String.raw`__The unbroken tripod.__ With the top at $T=(0,0,4)$ and legs of length $5$, the feet are $3$ from the axis: $F_1=(3,0,0)$, $F_2=\left(-\frac32,\frac{3\sqrt3}2,0\right)$, $F_3=\left(-\frac32,-\frac{3\sqrt3}2,0\right)$.

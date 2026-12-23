@@ -118,9 +118,11 @@ $$E[X+Y]=E[X]+E[Y].$$
 This also holds for more than two random variables. For fixed numbers $a$ and $b$, $E[aX+b]=a\,E[X]+b$.
 :::
 
-To see it, we do not sum over values, we sum over outcomes. Let the outcomes have the probabilities $p_1,p_2,\dots,p_n$, and let $X$ have the values $x_1,\dots,x_n$ and $Y$ the values $y_1,\dots,y_n$ at these outcomes. Outcomes with the same value may be collected or listed one by one. The sum is the same. So
+__Proof.__ We do not sum over values, we sum over outcomes. Let the outcomes have the probabilities $p_1,p_2,\dots,p_n$, and let $X$ have the values $x_1,\dots,x_n$ and $Y$ the values $y_1,\dots,y_n$ at these outcomes. Outcomes with the same value may be collected or listed one by one. The sum is the same. So
 $$\begin{aligned}E[X+Y]&=(x_1+y_1)p_1+\cdots+(x_n+y_n)p_n\\&=(x_1p_1+\cdots+x_np_n)\\&\quad+(y_1p_1+\cdots+y_np_n)\\&=E[X]+E[Y].\end{aligned}$$
-We only changed the order of the terms. In the same way, $E[aX+b]$ is the sum of all $(ax_i+b)p_i$. That is $a\,E[X]+b$, because the probabilities have the sum $1$. Nowhere did we need that $X$ and $Y$ are independent. This is what makes the theorem so strong.
+We only changed the order of the terms. In the same way, $E[aX+b]$ is the sum of all $(ax_i+b)p_i$. That is $a\,E[X]+b$, because the probabilities have the sum $1$. $\square$
+
+Nowhere did we need that $X$ and $Y$ are independent. This is what makes the theorem so strong.
 
 ### Counting with zeros and ones
 
@@ -345,7 +347,14 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 ### Where this goes next
 
-In a wait each trial begins in the same situation. In other processes the situation changes from step to step: a frog on lily pads, a player with more or less money. In Chapter C1.8 we describe such processes by their states and find numbers and probabilities step by step.`
+In a wait each trial begins in the same situation. In other processes the situation changes from step to step: a frog on lily pads, a player with more or less money. In Chapter C1.8 we describe such processes by their states and find numbers and probabilities step by step.
+
+### Reference cards
+
+- [[expected-value]] The weighted mean of a random variable, and the expected value of a sum.
+- [[indicator-variables]] A count written as a sum of indicators.
+- [[binomial-probability]] The probability of exactly $k$ successes in $n$ independent trials.
+- [[geometric-distribution]] The wait for the first success, and its expected length $\frac1p$.`
   },
   items: {
     "c-open": {
@@ -554,7 +563,7 @@ and the average is $\frac{165}{45}=\frac{11}3$. The average of the whole sum is 
     },
     "d-23p": {
       kind: "practice", slug: "2023-pumac-division-b-combinatorics-2", answer: "27", prompt: "Enter a number.",
-      hints: [String.raw`Write down all numbers that can be on the board after one, two, three and four steps.`],
+      hints: [String.raw`Which numbers can be on the board after one, two, three and four steps?`],
       solution: String.raw`After one step the numbers are $7,0$. After two steps they are $22,2,1,0$, equally likely. After three steps: $67,7,7,0,4,0,1,0$. After four steps: $202,22,22,2,22,2,1,0$ and $13,1,1,0,4,0,1,0$.
 
 A digit $1$ is written in the second step with $\frac14$, in the third with $\frac18$ and in the fourth with $\frac5{16}$. By linearity the expected number is the sum, $\frac{4+2+5}{16}=\frac{11}{16}$. So $m+n=27$.`
@@ -583,7 +592,7 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
     },
     "d-22d": {
       kind: "practice", slug: "2022-smt-discrete-5", answer: "163/10", prompt: "Enter a fraction.",
-      hints: [String.raw`Look at one seat with $k-1$ seats in front of it. When is the student there in danger?`],
+      hints: [String.raw`For one seat with $k-1$ seats in front of it, when is the student there in danger?`],
       solution: String.raw`A student in the $k$th row of a column is not safe exactly if this student is the tallest of the first $k$. That has the probability $\frac1k$. So this seat is safe with $1-\frac1k$. For one column of five seats the sum is $5-\left(1+\frac12+\frac13+\frac14+\frac15\right)=5-\frac{137}{60}=\frac{163}{60}$. For six columns it is $\frac{163}{10}$.`
     },
     "d-21": {
@@ -597,7 +606,7 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
     },
     "d-18": {
       kind: "practice", slug: "2018-cmimc-computer-science-5", answer: "833", prompt: "Enter a number.",
-      hints: [String.raw`Find the average of $|a-b|$ for two different numbers from $1$ to $n$ for some small $n$. What do you see?`],
+      hints: [String.raw`What is the average of $|a-b|$ for two different numbers from $1$ to $n$, for small $n$?`],
       solution: String.raw`There are $49$ differences, and all have the same average, that of $|a-b|$ for two different numbers from $1$ to $50$. The difference is at least $j$ for $1+2+\cdots+(50-j)$ pairs, which is $\binom{51-j}2$. So the sum of all differences is $\binom{50}2+\binom{49}2+\cdots+\binom22=\binom{51}3$, by the hockey stick identity (Section C1.4.7). We divide by $\binom{50}2$ pairs and get $\frac{51}3=17$. So the expected value is $49\cdot17=833$.`
     },
     "d-16l": {
@@ -784,7 +793,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "h-24m": {
       kind: "practice", slug: "2024-mbmt-lower-counting-6", answer: "5", prompt: "Enter a number.",
-      hints: [String.raw`Write both probabilities for $n$ flips and divide one by the other.`],
+      hints: [String.raw`What are both probabilities for $n$ flips, and what is their quotient?`],
       solution: String.raw`For $n$ flips the probabilities are $n\cdot\frac14\left(\frac34\right)^{n-1}$ for Evan and $n\cdot\left(\frac12\right)^n$ for Jason. We need the first to be more than twice the second: $\frac14\left(\frac34\right)^{n-1}>\left(\frac12\right)^{n-1}$, so $\left(\frac32\right)^{n-1}>4$. Now $\left(\frac32\right)^3=\frac{27}8$ is too small, and $\left(\frac32\right)^4=\frac{81}{16}$ is enough. So $n=5$.`
     },
     "h-15": {
@@ -914,14 +923,14 @@ The average is $250\,000+50\,000+7500+700+50+3=308\,253$.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-smt-discrete-7", answer: "2019/1001", prompt: "Enter a fraction.",
-      hints: [String.raw`Take a number that is not in the set. When is it smaller than all numbers of the set?`],
+      hints: [String.raw`For a number that is not in the set, when is it smaller than all numbers of the set?`],
       solution: String.raw`The smallest element is $1$ plus the number of integers below it. These are numbers outside the set that are smaller than all elements of the set. There are $1018$ numbers outside. Take one of them together with the $1000$ elements. In a random choice each of these $1001$ numbers has the same chance to be the smallest one. So the indicator has the expected value $\frac1{1001}$, and
 $$E=1+\frac{1018}{1001}=\frac{2019}{1001}.$$
 Why the same chance? For any $1001$ numbers, all ways to leave exactly one of them outside the set are equally likely.`
     },
     "ch-17": {
       kind: "practice", slug: "2017-hmmt-november-general-8", answer: "1024/255", prompt: "Enter a fraction.",
-      hints: [String.raw`Compare the sizes of the union and the intersection with the sizes of the two sets.`],
+      hints: [String.raw`How are the sizes of the union and the intersection related to the sizes of the two sets?`],
       solution: String.raw`For two sets, the union and the intersection together have as many elements as the two sets together. So the set that replaces them has, on average, the mean of their sizes. We follow the mean size of the sets in the collection.
 
 Let there be $n$ sets with the sum of sizes $S$. We take two at random. On average they have the sum $\frac{2S}n$, and the new set has the average size $\frac Sn$. So after the step the expected sum is $S-\frac{2S}n+\frac Sn=S\cdot\frac{n-1}n$. There are $n-1$ sets now. So the expected mean size is still $\frac Sn$.

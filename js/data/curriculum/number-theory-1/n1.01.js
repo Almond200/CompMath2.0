@@ -565,7 +565,16 @@ With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same
 
 ### Where this goes next
 
-We have often written numbers as products, for example $105=3\cdot5\cdot7$ or $2009=7\cdot7\cdot41$. Can a number have two such products with different primes? How do we know that all divisors have been found? Chapter N1.2 studies the primes, from which all positive integers are built, and shows why this description is so useful.`
+We have often written numbers as products, for example $105=3\cdot5\cdot7$ or $2009=7\cdot7\cdot41$. Can a number have two such products with different primes? How do we know that all divisors have been found? Chapter N1.2 studies the primes, from which all positive integers are built, and shows why this description is so useful.
+
+### Reference cards
+
+- [[divisibility-rules]] The tests that replace a large number by its last digits, its digit sum or its alternating sum.
+- [[subtract-equal-remainders]] Equal remainders turned into a multiple of the difference.
+- [[consecutive-product-factorial]] Why a product of consecutive integers always has certain divisors.
+- [[floor-multiples]] The number of multiples of $d$ in a range, counted in full groups.
+- [[inclusion-exclusion]] "Divisible by $a$ or $b$": the common multiples are subtracted once.
+- [[reduce-divisibility-constant]] Splitting off the whole part, so that only a fixed number must be divisible.`
   },
   items: {
     "c-open": {

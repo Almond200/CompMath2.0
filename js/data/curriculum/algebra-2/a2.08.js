@@ -59,7 +59,9 @@ Composition is not commutative: $f\circ g$ and $g\circ f$ are usually different 
 For functions $f$, $g$, $h$, $(h\circ g)\circ f=h\circ(g\circ f)$.
 :::
 
-Both sides send $x$ to $h\bigl(g(f(x))\bigr)$, and both are defined exactly when $x$ is in the domain of $f$, $f(x)$ in the domain of $g$, and $g(f(x))$ in the domain of $h$. So we write $h\circ g\circ f$ without parentheses, and the $n$-fold composite $f\circ f\circ\dots\circ f$ as $f^{[n]}$ (some books write $f^n$, which is easily confused with a power).
+__Proof.__ Both sides send $x$ to $h\bigl(g(f(x))\bigr)$, and both are defined exactly when $x$ is in the domain of $f$, $f(x)$ in the domain of $g$, and $g(f(x))$ in the domain of $h$. $\square$
+
+So we write $h\circ g\circ f$ without parentheses, and the $n$-fold composite $f\circ f\circ\dots\circ f$ as $f^{[n]}$ (some books write $f^n$, which is easily confused with a power).
 
 ### The domain of a composite
 
@@ -77,7 +79,7 @@ A function is __one-to-one__ if different inputs give different outputs: $f(a)=f
 If $f$ and $g$ are one-to-one, so is $g\circ f$.
 :::
 
-If $g(f(a))=g(f(b))$, then $f(a)=f(b)$ because $g$ is one-to-one, and then $a=b$ because $f$ is.
+__Proof.__ If $g(f(a))=g(f(b))$, then $f(a)=f(b)$ because $g$ is one-to-one, and then $a=b$ because $f$ is. $\square$
 
 ### Iteration
 
@@ -149,7 +151,7 @@ A function that fails the horizontal line test can be made one-to-one by keeping
 The point $(a,b)$ is on the graph of $f$ exactly when $(b,a)$ is on the graph of $f^{-1}$. So the graph of $f^{-1}$ is the reflection of the graph of $f$ in the line $y=x$, and the domain and range of $f$ are the range and domain of $f^{-1}$.
 :::
 
-$(a,b)$ is on the graph of $f$ when $f(a)=b$, which by definition means $f^{-1}(b)=a$, that is, $(b,a)$ is on the graph of $f^{-1}$. Reflecting in $y=x$ swaps the coordinates of every point ({{ref:fig:reflection}}).
+__Proof.__ $(a,b)$ is on the graph of $f$ when $f(a)=b$, which by definition means $f^{-1}(b)=a$, that is, $(b,a)$ is on the graph of $f^{-1}$. Reflecting in $y=x$ swaps the coordinates of every point ({{ref:fig:reflection}}). $\square$
 
 Three more properties follow from the definition.
 
@@ -169,14 +171,14 @@ Let $f(x)=\dfrac{ax+b}{cx+d}$ with $ad-bc\ne0$. Then $f\bigl(f(x)\bigr)=x$ for e
 - $b=c=0$ and $a=d$, in which case $f(x)=x$ is the identity.
 :::
 
-__The composite.__ Substituting and multiplying top and bottom by $cx+d$,
+__Proof.__ __The composite.__ Substituting and multiplying top and bottom by $cx+d$,
 $$f\bigl(f(x)\bigr)=\frac{(a^2+bc)x+b(a+d)}{c(a+d)x+(bc+d^2)}.$$
 
 __When it equals $x$.__ Clearing the denominator, $f(f(x))=x$ becomes
 $$c(a+d)x^2+(d^2-a^2)x-b(a+d)=0.$$
 This must hold for infinitely many $x$, so all three coefficients vanish: $c(a+d)=0$, $(d-a)(d+a)=0$ and $b(a+d)=0$. If $a+d=0$, all three hold. If $a+d\ne0$, they force $c=0$, $b=0$ and $d=a$, and then $f(x)=\frac{ax}a=x$.
 
-__The domain works out.__ When $c\ne0$ and $d=-a$, $f$ is undefined only at $x=\frac ac$, and $f$ never takes the value $\frac ac$ (solving $\frac{ax+b}{cx-a}=\frac ac$ gives $ac\,x+bc=ac\,x-a^2$, so $a^2+bc=0$, which contradicts $ad-bc=-(a^2+bc)\ne0$). So $f$ maps its domain into its domain, and $f(f(x))$ is defined wherever $f(x)$ is. When $c=0$, $d=-a$ gives $f(x)=-x-\frac ba$, a reflection, defined everywhere.
+__The domain works out.__ When $c\ne0$ and $d=-a$, $f$ is undefined only at $x=\frac ac$, and $f$ never takes the value $\frac ac$ (solving $\frac{ax+b}{cx-a}=\frac ac$ gives $ac\,x+bc=ac\,x-a^2$, so $a^2+bc=0$, which contradicts $ad-bc=-(a^2+bc)\ne0$). So $f$ maps its domain into its domain, and $f(f(x))$ is defined wherever $f(x)$ is. When $c=0$, $d=-a$ gives $f(x)=-x-\frac ba$, a reflection, defined everywhere. $\square$
 
 The condition $ad-bc\ne0$ excludes constant functions: if $ad=bc$, the fraction reduces to a constant (where it is defined), which is not one-to-one and has no inverse at all.
 
@@ -200,7 +202,9 @@ Let $f$ be increasing, and let $a$ be in the domains of both $f$ and $f^{-1}$. T
 
 {{fig:meet}}
 
-If $f(a)=a$ then $f^{-1}(a)=a$ too. Conversely, let $f(a)=f^{-1}(a)=b$. Then $f(a)=b$, and $f^{-1}(a)=b$ means that $b$ is in the domain of $f$ and $f(b)=a$. If $a<b$, applying the increasing $f$ gives $f(a)<f(b)$, that is, $b<a$, which is impossible; $a>b$ fails in the same way. So $a=b$. For decreasing functions the theorem fails ({{ref:fig:meet}}): the graphs can cross off the line.
+__Proof.__ If $f(a)=a$ then $f^{-1}(a)=a$ too. Conversely, let $f(a)=f^{-1}(a)=b$. Then $f(a)=b$, and $f^{-1}(a)=b$ means that $b$ is in the domain of $f$ and $f(b)=a$. If $a<b$, applying the increasing $f$ gives $f(a)<f(b)$, that is, $b<a$, which is impossible; $a>b$ fails in the same way. So $a=b$. $\square$
+
+For decreasing functions the theorem fails ({{ref:fig:meet}}): the graphs can cross off the line.
 
 {{item:ex-meet}}
 
@@ -240,7 +244,9 @@ Chapter A2.9 turns the question around: given an equation that a function satisf
 
 ### Reference cards
 
-Short reference versions: [[inverse-function-properties]] and [[functional-substitution]].`
+- [[inverse-function-properties]] When an inverse exists, and how its graph and values match the function's.
+- [[functional-substitution]] Choosing inputs to recover a function from an equation it satisfies.
+- [[cycle-hunting]] An iterate that cycles, which turns a huge iterate into a small one.`
   },
   items: {
     "open-undo": {

@@ -30,11 +30,11 @@ with equality exactly when one list is a multiple of the other: every $a_i=0$, o
 
 __First proof: a quadratic that is never negative.__ Write $A=\sum a_i^2$, $B=\sum b_i^2$ and $C=\sum a_ib_i$. If $A=0$, every $a_i$ is $0$ and both sides are $0$. Otherwise, for every real $t$,
 $$0\le\sum_{i=1}^n(a_it-b_i)^2=At^2-2Ct+B.$$
-A quadratic with positive leading coefficient that is never negative has at most one real root, so its discriminant is at most $0$ (A2.6.4): $4C^2-4AB\le0$, which is the inequality. The discriminant is $0$ exactly when the quadratic has a root $t$, that is, when every $a_it-b_i=0$.
+A quadratic with positive leading coefficient that is never negative has at most one real root, so its discriminant is at most $0$ (A2.6.4): $4C^2-4AB\le0$, which is the inequality. The discriminant is $0$ exactly when the quadratic has a root $t$, that is, when every $a_it-b_i=0$. $\square$
 
 __Second proof: Lagrange's identity.__ Expanding both products and canceling the terms with $i=j$,
 $$\begin{aligned}&\left(\sum a_i^2\right)\left(\sum b_i^2\right)-\left(\sum a_ib_i\right)^2\\&\quad=\sum_{i<j}\left(a_ib_j-a_jb_i\right)^2,\end{aligned}$$
-since for each pair $i<j$ the leftover terms are $a_i^2b_j^2+a_j^2b_i^2-2a_ib_ia_jb_j$. The right side is a sum of squares, and it is $0$ exactly when every $a_ib_j=a_jb_i$, that is, when the lists are proportional. For two terms this is the identity of {{ref:c-lag}}.
+since for each pair $i<j$ the leftover terms are $a_i^2b_j^2+a_j^2b_i^2-2a_ib_ia_jb_j$. The right side is a sum of squares, and it is $0$ exactly when every $a_ib_j=a_jb_i$, that is, when the lists are proportional. For two terms this is the identity of {{ref:c-lag}}. $\square$
 
 __Back to the opening.__ With the lists $(3,4)$ and $(x,y)$,
 $$(3x+4y)^2\le(3^2+4^2)(x^2+y^2)=25,$$
@@ -87,7 +87,9 @@ with equality exactly when $\dfrac{x_1}{y_1}=\dots=\dfrac{x_n}{y_n}$.
 
 __Proof.__ Apply {{ref:thm-cs}} to the lists $a_i=\frac{x_i}{\sqrt{y_i}}$ and $b_i=\sqrt{y_i}$: then $a_ib_i=x_i$, so
 $$(x_1+\dots+x_n)^2\le\left(\sum\frac{x_i^2}{y_i}\right)\left(\sum y_i\right).$$
-Divide by $\sum y_i>0$. Equality needs $\frac{x_i}{\sqrt{y_i}}=t\sqrt{y_i}$, that is, $\frac{x_i}{y_i}=t$ for every $i$. (This form is also called Titu's lemma, or Sedrakyan's inequality.)
+Divide by $\sum y_i>0$. Equality needs $\frac{x_i}{\sqrt{y_i}}=t\sqrt{y_i}$, that is, $\frac{x_i}{y_i}=t$ for every $i$. $\square$
+
+This form is also called Titu's lemma, or Sedrakyan's inequality.
 
 To use it, write each term as a square over a positive denominator, so that the numerators add up to something known and the denominators add up to something known. Sometimes a term has to be multiplied above and below first.
 
@@ -118,7 +120,7 @@ $$w_1a_1+\dots+w_na_n\ge a_1^{w_1}a_2^{w_2}\cdots a_n^{w_n},$$
 with equality exactly when $a_1=a_2=\dots=a_n$.
 :::
 
-__Proof.__ Write the weights over a common denominator, $w_i=\frac{p_i}N$ with positive integers $p_i$ adding up to $N$. Apply AM–GM for $N$ numbers (A2.11.1) to the $N$ numbers in which $a_i$ is repeated $p_i$ times: their mean is $\frac{p_1a_1+\dots+p_na_n}N=\sum w_ia_i$, and their geometric mean is $\sqrt[N]{a_1^{p_1}\cdots a_n^{p_n}}=\prod a_i^{w_i}$. Equality holds exactly when the $N$ numbers are equal.
+__Proof.__ Write the weights over a common denominator, $w_i=\frac{p_i}N$ with positive integers $p_i$ adding up to $N$. Apply AM–GM for $N$ numbers (A2.11.1) to the $N$ numbers in which $a_i$ is repeated $p_i$ times: their mean is $\frac{p_1a_1+\dots+p_na_n}N=\sum w_ia_i$, and their geometric mean is $\sqrt[N]{a_1^{p_1}\cdots a_n^{p_n}}=\prod a_i^{w_i}$. Equality holds exactly when the $N$ numbers are equal. $\square$
 
 The inequality also holds for irrational weights, by approximating them with rational ones; that needs limits, and we do not use it. In practice the theorem is used as in {{ref:c-w}}: __split each term into equal parts, choosing the numbers of parts so that the product of all the parts is constant__. The numbers of parts are the weights. A2.11.3 already did this in 2022 SMT Algebra 5, by splitting $12y^2$ in two.
 
@@ -138,7 +140,7 @@ So $M_1$ is the arithmetic mean and $M_2$ the quadratic mean.
 For positive $a_1,\dots,a_n$ and a positive integer $p$, $M_p\le M_{2p}$, with equality exactly when all the numbers are equal.
 :::
 
-__Proof.__ By the quadratic-mean case of {{ref:thm-cs}} applied to $a_1^p,\dots,a_n^p$: $\left(\sum a_i^p\right)^2\le n\sum a_i^{2p}$. Divide by $n^2$ and take the $2p$th root.
+__Proof.__ By the quadratic-mean case of {{ref:thm-cs}} applied to $a_1^p,\dots,a_n^p$: $\left(\sum a_i^p\right)^2\le n\sum a_i^{2p}$. Divide by $n^2$ and take the $2p$th root. $\square$
 
 So $M_1\le M_2\le M_4\le M_8\le\cdots$. In fact $M_p\le M_q$ whenever $0<p<q$, and $M_p$ tends to the geometric mean as $p$ tends to $0$; these facts need more than this chapter proves, and A3.4 returns to them.
 
@@ -161,7 +163,7 @@ The sum of products is largest when the two lists are ordered the same way, and 
 
 __Proof by swaps.__ Two pairs are __out of order__ if $i<j$ but $c_i>c_j$. Swapping $c_i$ and $c_j$ changes the sum by
 $$\begin{aligned}&(a_ic_j+a_jc_i)-(a_ic_i+a_jc_j)\\&\quad=(a_j-a_i)(c_i-c_j)\ge0.\end{aligned}$$
-Swapping two adjacent entries that are out of order reduces the number of out-of-order pairs by one. So, starting from any order, a finite number of such swaps sorts $c$ into the order of $b$, and the sum never decreases along the way. The lower bound is the upper bound applied to $-b$.
+Swapping two adjacent entries that are out of order reduces the number of out-of-order pairs by one. So, starting from any order, a finite number of such swaps sorts $c$ into the order of $b$, and the sum never decreases along the way. The lower bound is the upper bound applied to $-b$. $\square$
 
 The swap is the whole idea: for two pairs, $ax+by\ge ay+bx$ whenever $a\ge b$ and $x\ge y$, since the difference is $(a-b)(x-y)$.
 
@@ -170,7 +172,7 @@ If $a_1\le\dots\le a_n$ and $b_1\le\dots\le b_n$, then
 $$\begin{aligned}&n\left(a_1b_1+\dots+a_nb_n\right)\\&\quad\ge(a_1+\dots+a_n)(b_1+\dots+b_n).\end{aligned}$$
 :::
 
-__Proof.__ By {{ref:thm-rearr}}, the sorted sum $\sum a_ib_i$ is at least each of the $n$ sums $\sum_ia_ib_{i+k}$, in which the $b$'s are shifted cyclically by $k=0,1,\dots,n-1$ (indices taken around the cycle). Adding these $n$ sums gives every product $a_ib_j$ exactly once, that is, $(\sum a_i)(\sum b_j)$. So $n\sum a_ib_i\ge(\sum a_i)(\sum b_i)$.
+__Proof.__ By {{ref:thm-rearr}}, the sorted sum $\sum a_ib_i$ is at least each of the $n$ sums $\sum_ia_ib_{i+k}$, in which the $b$'s are shifted cyclically by $k=0,1,\dots,n-1$ (indices taken around the cycle). Adding these $n$ sums gives every product $a_ib_j$ exactly once, that is, $(\sum a_i)(\sum b_j)$. So $n\sum a_ib_i\ge(\sum a_i)(\sum b_i)$. $\square$
 
 In words: when two lists are ordered alike, the average of the products is at least the product of the averages.
 
@@ -241,7 +243,12 @@ A2.14.5 uses AM–GM and the discriminant method to find the ranges of rational 
 
 ### Reference cards
 
-Short reference versions: [[cauchy-schwarz]], [[lagranges-identity]], [[weighted-am-gm]], [[power-mean-inequality]], [[rearrangement]] and [[chebyshev-sum-inequality]].`
+- [[cauchy-schwarz]] The Cauchy–Schwarz inequality, with equality for proportional lists.
+- [[lagranges-identity]] The exact gap in Cauchy–Schwarz, written as a sum of squares.
+- [[weighted-am-gm]] AM–GM with weights, for uneven exponents.
+- [[power-mean-inequality]] Power means increase with their order.
+- [[rearrangement]] Lists sorted the same way give the largest sum of products.
+- [[chebyshev-sum-inequality]] Chebyshev's inequality for two lists sorted the same way.`
   },
   items: {
     "open-line": {
@@ -635,7 +642,7 @@ So $u=1$, $v=2$, $w=3$: $x=2$, $y=6$, $z=12$, the only solution, and $x+2y+3z=50
     },
     "ch-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-algebra-7",
-      hints: [String.raw`Each cube can be bounded below by a linear function of its variable, touching at a point of your choice. What does AM–GM give for $u^3$ and two equal cubes?`, String.raw`Where must the three touching points be, for the linear parts to combine into a multiple of $2x+y+3z$, with equality at a point of the surface?`],
+      hints: [String.raw`How small can $x^3$ be, compared with a linear function of $x$? Can the two be made to touch at a point of your choice?`, String.raw`Where must the three touching points be, for the linear parts to combine into a multiple of $2x+y+3z$, with equality at a point of the surface?`],
       answer: "35", prompt: "Enter $k^n+n$.",
       solution: String.raw`__Tangent bounds.__ For $t>0$, AM–GM on $u^3,t^3,t^3$ gives $u^3+2t^3\ge3t^2u$, with equality at $u=t$. With values $a,b,c$ for $x,y,z$:
 $$\begin{aligned}&x^3+2y^3+6z^3\\&\quad\ge3a^2x+6b^2y+18c^2z-2\left(a^3+2b^3+6c^3\right).\end{aligned}$$

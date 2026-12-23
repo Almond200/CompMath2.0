@@ -58,7 +58,7 @@ The product $6!$ is coprime to $7$, so it can be canceled (N2.1.1), and $3^6\equ
 Let $p$ be a prime. If $p\nmid a$, then $a^{p-1}\equiv1\pmod p$. For every integer $a$, $a^p\equiv a\pmod p$.
 :::
 
-__Proof.__ Suppose $p\nmid a$. The residues $a\cdot1,a\cdot2,\dots,a\cdot(p-1)$ are nonzero modulo $p$ (a prime divides a product only if it divides a factor) and pairwise different (if $ai\equiv aj$, cancel the unit $a$ to get $i\equiv j$). So they are $1,2,\dots,p-1$ in some order, and multiplying both lists gives $a^{p-1}(p-1)!\equiv(p-1)!$. Every factor of $(p-1)!$ is coprime to $p$, so cancel it: $a^{p-1}\equiv1$. Multiplying by $a$ gives $a^p\equiv a$. If $p\mid a$, both sides of $a^p\equiv a$ are $0$, so the second form holds for every integer.
+__Proof.__ Suppose $p\nmid a$. The residues $a\cdot1,a\cdot2,\dots,a\cdot(p-1)$ are nonzero modulo $p$ (a prime divides a product only if it divides a factor) and pairwise different (if $ai\equiv aj$, cancel the unit $a$ to get $i\equiv j$). So they are $1,2,\dots,p-1$ in some order, and multiplying both lists gives $a^{p-1}(p-1)!\equiv(p-1)!$. Every factor of $(p-1)!$ is coprime to $p$, so cancel it: $a^{p-1}\equiv1$. Multiplying by $a$ gives $a^p\equiv a$. If $p\mid a$, both sides of $a^p\equiv a$ are $0$, so the second form holds for every integer. $\square$
 
 The first form is the one for reducing exponents: when $p\nmid a$, exponents of $a$ may be reduced modulo $p-1$, as with $3^{100}\equiv3^4\pmod7$ in the opening. The second form needs no hypothesis, which makes it the right one for statements about all integers.
 
@@ -97,7 +97,7 @@ Such a $d$ exists. Among $a^1,a^2,\dots,a^{m+1}$ two powers agree, $a^i\equiv a^
 Let $d=\operatorname{ord}_m(a)$. Then $a^n\equiv1\pmod m$ if and only if $d\mid n$. More generally, $a^i\equiv a^j\pmod m$ if and only if $i\equiv j\pmod d$.
 :::
 
-__Proof.__ Write $n=qd+r$ with $0\le r<d$. Then $a^n=\left(a^d\right)^qa^r\equiv a^r$. If $a^n\equiv1$, then $a^r\equiv1$ with $r<d$, and since $d$ is the smallest positive such exponent, $r=0$. Conversely $d\mid n$ gives $a^n\equiv1^q=1$. For the second statement, with $i<j$, cancel $a^i$: $a^i\equiv a^j$ exactly when $a^{j-i}\equiv1$.
+__Proof.__ Write $n=qd+r$ with $0\le r<d$. Then $a^n=\left(a^d\right)^qa^r\equiv a^r$. If $a^n\equiv1$, then $a^r\equiv1$ with $r<d$, and since $d$ is the smallest positive such exponent, $r=0$. Conversely $d\mid n$ gives $a^n\equiv1^q=1$. For the second statement, with $i<j$, cancel $a^i$: $a^i\equiv a^j$ exactly when $a^{j-i}\equiv1$. $\square$
 
 :::corollary cor-ordp | The order divides every known period | order bound
 If $p$ is prime and $p\nmid a$, then $\operatorname{ord}_p(a)\mid p-1$. More generally, $\operatorname{ord}_m(a)$ divides every $N$ with $a^N\equiv1\pmod m$.
@@ -138,7 +138,7 @@ The Chinese remainder theorem explains both pieces. Modulo $8$, the powers are $
 For any integers $a$ and $m\ge2$, the sequence $a^n\bmod m$ is eventually periodic. If $\gcd(a,m)=1$, it is periodic from the start, with shortest period $\operatorname{ord}_m(a)$.
 :::
 
-__Proof.__ There are only $m$ residues, so two terms agree, $a^i\equiv a^j$ with $i<j$; each term determines the next (multiply by $a$), so from $a^i$ on the sequence repeats with period $j-i$. If $a$ is a unit, multiplying by $a^{-1}$ runs the sequence backward, so the repetition reaches back to the start, and its shortest period is the order, by the {{ref:thm-orddiv}}.
+__Proof.__ There are only $m$ residues, so two terms agree, $a^i\equiv a^j$ with $i<j$; each term determines the next (multiply by $a$), so from $a^i$ on the sequence repeats with period $j-i$. If $a$ is a unit, multiplying by $a^{-1}$ runs the sequence backward, so the repetition reaches back to the start, and its shortest period is the order, by the {{ref:thm-orddiv}}. $\square$
 
 For a base that is not a unit, split the modulus. Write $m=uv$ with $\gcd(u,v)=1$, where $u$ collects the prime powers of $m$ whose primes divide $a$, and $v$ the rest. Modulo $u$, the powers become $0$ once the exponent is large enough (once $a^n$ contains each prime power of $u$). Modulo $v$, $a$ is a unit and the powers cycle with period $\operatorname{ord}_v(a)$. The tail is the number of steps needed modulo $u$, and the period is the order modulo $v$.
 
@@ -163,7 +163,7 @@ For a base that is not a unit, split the modulus. Write $m=uv$ with $\gcd(u,v)=1
 Let $m\ge2$ and let $\varphi(m)$ be the number of units among $1,2,\dots,m$. If $\gcd(a,m)=1$, then $a^{\varphi(m)}\equiv1\pmod m$, and so $\operatorname{ord}_m(a)\mid\varphi(m)$.
 :::
 
-__Proof.__ Let $u_1,\dots,u_k$ be the units, $k=\varphi(m)$. The products $au_1,\dots,au_k$ are units (a product of units is a unit), and pairwise different (cancel $a$). So they are the $u_i$ in another order, and $a^k\,u_1\cdots u_k\equiv u_1\cdots u_k$. The product of units is a unit, so cancel it. For $m=p$ prime, $\varphi(p)=p-1$, and this is Fermat's theorem.
+__Proof.__ Let $u_1,\dots,u_k$ be the units, $k=\varphi(m)$. The products $au_1,\dots,au_k$ are units (a product of units is a unit), and pairwise different (cancel $a$). So they are the $u_i$ in another order, and $a^k\,u_1\cdots u_k\equiv u_1\cdots u_k$. The product of units is a unit, so cancel it. For $m=p$ prime, $\varphi(p)=p-1$, and this is Fermat's theorem. $\square$
 
 This is __Euler's theorem__. Chapter N2.4 finds a formula for $\varphi(m)$; for now count the units directly. Modulo $100$ they are the numbers not divisible by $2$ or $5$: $100-50-20+10=40$ of them, so $a^{40}\equiv1\pmod{100}$ for every $a$ coprime to $100$.
 
@@ -214,7 +214,12 @@ Chapter N2.3 uses inverse pairs to prove Wilson's theorem and studies residues w
 
 ### Reference cards
 
-Short reference versions: [[fermats-little-theorem]], [[multiplicative-order]], [[eulers-theorem]], [[last-digit-patterns]], [[power-minus-self]] and [[carmichael-function]].`
+- [[fermats-little-theorem]] $a^{p-1}\equiv1\pmod p$ for $p\nmid a$.
+- [[multiplicative-order]] The length of a unit's cycle, which divides every exponent that returns to $1$.
+- [[eulers-theorem]] $\varphi(m)$ as an exponent that returns every unit to $1$.
+- [[last-digit-patterns]] Last digits of powers, read from their cycles.
+- [[power-minus-self]] The primes that divide $n^k-n$ for every $n$.
+- [[carmichael-function]] The shortest exponent that returns every unit to $1$.`
   },
   items: {
     "open-pow": {

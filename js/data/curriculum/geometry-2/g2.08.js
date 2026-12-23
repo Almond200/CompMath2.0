@@ -41,7 +41,7 @@ Let $ABC$ be a triangle with incenter $I$, circumcenter $O$ and orthocenter $H$.
 - $\angle BHC=180^\circ-A$ if $B$ and $C$ are both acute, and $\angle BHC=A$ if $B$ or $C$ is obtuse; if $B$ or $C$ is right, $H$ is that vertex and $\angle BHC$ is not defined.
 :::
 
-For $I$: the bisectors make the angles $\frac B2$ and $\frac C2$ at $B$ and $C$, so $\angle BIC=180^\circ-\frac{B+C}2=180^\circ-\frac{180^\circ-A}2=90^\circ+\frac A2$.
+__Proof.__ For $I$: the bisectors make the angles $\frac B2$ and $\frac C2$ at $B$ and $C$, so $\angle BIC=180^\circ-\frac{B+C}2=180^\circ-\frac{180^\circ-A}2=90^\circ+\frac A2$.
 
 For $O$: the angle $A$ is inscribed in the circumcircle and stands on the arc $BC$ not containing $A$, so the central angle on that arc is $2A$ (G1.7.4). When $A$ is obtuse that arc is the major arc, more than $180^\circ$, and the angle $\angle BOC$ of triangle $BOC$ is the other one, $360^\circ-2A$.
 
@@ -49,7 +49,7 @@ For $H$: let $BE$ and $CF$ be the altitudes from $B$ and $C$. If $C$ is acute, t
 $$\begin{aligned}\angle BHC&=180^\circ-(90^\circ-B)-(90^\circ-C)\\&=B+C=180^\circ-A.\end{aligned}$$
 If $B$ is obtuse, the picture changes and so does the answer. Now $F$ lies on the extension of $AB$ beyond $B$, and the right triangle $CFB$ has the angle $180^\circ-B$ at $B$, so $\angle HCB=\angle FCB=B-90^\circ$. The foot $E$ is on side $AC$, and $H$ lies on line $EB$ beyond $B$, so $\angle HBC=180^\circ-\angle EBC=90^\circ+C$. Then $\angle BHC=180^\circ-(B-90^\circ)-(90^\circ+C)=180^\circ-B-C=A$. {{ref:c-bhc}} tests the difference.
 
-The boundary case sits between the two. If $B=90^\circ$, the altitudes from $A$ and from $C$ are the legs $AB$ and $CB$ themselves, so they meet at $B$: the orthocenter is the right-angle vertex. Then $H=B$, and $\angle BHC$ names no angle at all, so neither formula applies. (When the right angle is at $A$ instead, $H=A$ and $\angle BHC=\angle BAC=90^\circ=180^\circ-A$, which the first formula already covers.)
+The boundary case sits between the two. If $B=90^\circ$, the altitudes from $A$ and from $C$ are the legs $AB$ and $CB$ themselves, so they meet at $B$: the orthocenter is the right-angle vertex. Then $H=B$, and $\angle BHC$ names no angle at all, so neither formula applies. (When the right angle is at $A$ instead, $H=A$ and $\angle BHC=\angle BAC=90^\circ=180^\circ-A$, which the first formula already covers.) $\square$
 
 {{fig:center-angles}}
 
@@ -65,7 +65,7 @@ The incircle carries the length facts. Let it touch $BC$, $CA$, $AB$ at $D$, $E$
 The two tangent segments from each vertex to the incircle are equal: $AE=AF=s-a$, $BF=BD=s-b$ and $CD=CE=s-c$, where $s$ is the semiperimeter. Consequently $r^2=\dfrac{(s-a)(s-b)(s-c)}s$.
 :::
 
-Write $x=AE=AF$, $y=BF=BD$, $z=CD=CE$. The sides are $c=x+y$, $a=y+z$, $b=z+x$. Adding, $2(x+y+z)=a+b+c=2s$, so $x+y+z=s$, and subtracting each side, $x=s-a$, $y=s-b$, $z=s-c$: the tangent length from a vertex is the semiperimeter minus the opposite side. For the radius, $K=rs$ (G1.6.2) and $K^2=s(s-a)(s-b)(s-c)$ by Heron's formula, so $r^2=\frac{K^2}{s^2}=\frac{(s-a)(s-b)(s-c)}s$.
+__Proof.__ Write $x=AE=AF$, $y=BF=BD$, $z=CD=CE$. The sides are $c=x+y$, $a=y+z$, $b=z+x$. Adding, $2(x+y+z)=a+b+c=2s$, so $x+y+z=s$, and subtracting each side, $x=s-a$, $y=s-b$, $z=s-c$: the tangent length from a vertex is the semiperimeter minus the opposite side. For the radius, $K=rs$ (G1.6.2) and $K^2=s(s-a)(s-b)(s-c)$ by Heron's formula, so $r^2=\frac{K^2}{s^2}=\frac{(s-a)(s-b)(s-c)}s$. $\square$
 
 {{fig:incircle}}
 
@@ -92,7 +92,7 @@ The radius formula avoids the area altogether, which is what makes it useful in 
 Let the bisector of angle $A$ in triangle $ABC$ meet $BC$ at $D$. Then $\dfrac{BD}{DC}=\dfrac cb$. If $b\ne c$, the external bisector at $A$ meets line $BC$ at a point $E$ outside segment $BC$, and $\dfrac{EB}{EC}=\dfrac cb$.
 :::
 
-Triangles $ABD$ and $ACD$ have the same height from $A$, so their areas are in the ratio $BD:DC$; by the sine area formula they are also $\frac12c\cdot AD\sin\frac A2$ and $\frac12b\cdot AD\sin\frac A2$, in the ratio $c:b$. For the external bisector ({{ref:fig:bisectors}}), the angles $\angle BAE$ and $\angle EAC$ are supplementary, so their sines are equal, and the same comparison of areas gives $\frac{EB}{EC}=\frac{[ABE]}{[ACE]}=\dfrac{\frac12c\cdot AE\sin\angle BAE}{\frac12b\cdot AE\sin\angle EAC}=\frac cb$. The external bisector is parallel to $BC$ exactly when $b=c$.
+__Proof.__ Triangles $ABD$ and $ACD$ have the same height from $A$, so their areas are in the ratio $BD:DC$; by the sine area formula they are also $\frac12c\cdot AD\sin\frac A2$ and $\frac12b\cdot AD\sin\frac A2$, in the ratio $c:b$. For the external bisector ({{ref:fig:bisectors}}), the angles $\angle BAE$ and $\angle EAC$ are supplementary, so their sines are equal, and the same comparison of areas gives $\frac{EB}{EC}=\frac{[ABE]}{[ACE]}=\dfrac{\frac12c\cdot AE\sin\angle BAE}{\frac12b\cdot AE\sin\angle EAC}=\frac cb$. The external bisector is parallel to $BC$ exactly when $b=c$. $\square$
 
 {{fig:bisectors}}
 
@@ -109,7 +109,7 @@ Let $m_A$, $m_B$, $m_C$ be positive numbers. Let $D$ on $BC$, $E$ on $CA$ and $F
 $$\begin{gathered}\frac{AG}{GD}=\frac{m_B+m_C}{m_A},\qquad\frac{BG}{GE}=\frac{m_C+m_A}{m_B},\\\frac{CG}{GF}=\frac{m_A+m_B}{m_C}.\end{gathered}$$
 :::
 
-Let $M=m_A+m_B+m_C$ and $G=\frac{m_AA+m_BB+m_CC}M$. By the section formula, $D=\frac{m_BB+m_CC}{m_B+m_C}$, so $G=\frac{m_AA+(m_B+m_C)D}M$ is the point of segment $AD$ with $AG:GD=(m_B+m_C):m_A$. The same computation puts $G$ on $BE$ and $CF$ with the stated ratios.
+__Proof.__ Let $M=m_A+m_B+m_C$ and $G=\frac{m_AA+m_BB+m_CC}M$. By the section formula, $D=\frac{m_BB+m_CC}{m_B+m_C}$, so $G=\frac{m_AA+(m_B+m_C)D}M$ is the point of segment $AD$ with $AG:GD=(m_B+m_C):m_A$. The same computation puts $G$ on $BE$ and $CF$ with the stated ratios. $\square$
 
 To use the theorem, read masses off the given ratios: a foot that divides a side in the ratio $p:q$ gets masses in the ratio $q:p$ at the two ends, with the larger mass at the nearer vertex. A vertex that lies on two cevians must receive one mass, so scale the masses to agree there. Then read the unknown ratios off the theorem.
 
@@ -137,7 +137,7 @@ Let $D$, $E$, $F$ be points of the sides $BC$, $CA$, $AB$ of triangle $ABC$, oth
 $$\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1.$$
 :::
 
-If the cevians meet at $P$, then $\frac{BD}{DC}=\frac{[ABP]}{[ACP]}$ (Section G2.7.10: subtract the triangles with the same height from $P$), and the product of the three such ratios is $1$ because every area cancels. Conversely, suppose the product is $1$. Let $AD$ and $BE$ meet at $P$ (they do: line $BE$ separates $A$ from $D$), and let $CP$ meet $AB$ at $F'$ ({{ref:fig:ceva}}). By the first part, $\frac{AF'}{F'B}$ makes the product $1$ too, so $\frac{AF'}{F'B}=\frac{AF}{FB}$. As a point moves from $A$ to $B$ the ratio $\frac{AX}{XB}$ increases strictly, so only one point of $AB$ has a given ratio, and $F'=F$.
+__Proof.__ If the cevians meet at $P$, then $\frac{BD}{DC}=\frac{[ABP]}{[ACP]}$ (Section G2.7.10: subtract the triangles with the same height from $P$), and the product of the three such ratios is $1$ because every area cancels. Conversely, suppose the product is $1$. Let $AD$ and $BE$ meet at $P$ (they do: line $BE$ separates $A$ from $D$), and let $CP$ meet $AB$ at $F'$ ({{ref:fig:ceva}}). By the first part, $\frac{AF'}{F'B}$ makes the product $1$ too, so $\frac{AF'}{F'B}=\frac{AF}{FB}$. As a point moves from $A$ to $B$ the ratio $\frac{AX}{XB}$ increases strictly, so only one point of $AB$ has a given ratio, and $F'=F$. $\square$
 
 {{fig:ceva}}
 
@@ -153,7 +153,7 @@ $$\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1,$$
 and either exactly one or all three of $D$, $E$, $F$ lie outside the sides. Conversely, if points $D$, $E$, $F$ of the three side lines, exactly one or all three of them outside the sides, satisfy this equation, they lie on one line.
 :::
 
-Drop perpendiculars from $A$, $B$, $C$ to the line, of lengths $h_A$, $h_B$, $h_C$ ({{ref:fig:menelaus}}). The right triangles at $D$ are similar, so $\frac{BD}{DC}=\frac{h_B}{h_C}$; likewise $\frac{CE}{EA}=\frac{h_C}{h_A}$ and $\frac{AF}{FB}=\frac{h_A}{h_B}$, and the product is $1$. A line through no vertex has the three vertices on its two sides, two on one and one on the other, or all three on one side. A side is crossed exactly when its ends are on opposite sides, so the line crosses two sides or none, and the other points are outside. The converse is proved as for Ceva: the line $EF$ meets line $BC$ at a point $D'$ with the same ratio and on the same side, and a ratio other than $1$ fixes one point outside the segment (the ratio $1$ cannot occur outside, since $\frac{XB}{XC}=1$ only at the midpoint).
+__Proof.__ Drop perpendiculars from $A$, $B$, $C$ to the line, of lengths $h_A$, $h_B$, $h_C$ ({{ref:fig:menelaus}}). The right triangles at $D$ are similar, so $\frac{BD}{DC}=\frac{h_B}{h_C}$; likewise $\frac{CE}{EA}=\frac{h_C}{h_A}$ and $\frac{AF}{FB}=\frac{h_A}{h_B}$, and the product is $1$. A line through no vertex has the three vertices on its two sides, two on one and one on the other, or all three on one side. A side is crossed exactly when its ends are on opposite sides, so the line crosses two sides or none, and the other points are outside. The converse is proved as for Ceva: the line $EF$ meets line $BC$ at a point $D'$ with the same ratio and on the same side, and a ratio other than $1$ fixes one point outside the segment (the ratio $1$ cannot occur outside, since $\frac{XB}{XC}=1$ only at the midpoint). $\square$
 
 {{fig:menelaus}}
 
@@ -191,7 +191,9 @@ If the bisector of angle $A$ meets $BC$ at $D$, then
 $$AD^2=bc-BD\cdot DC=bc\left(1-\frac{a^2}{(b+c)^2}\right).$$
 :::
 
-By the {{ref:thm-bisector}}, $m=BD=\frac{ac}{b+c}$ and $n=DC=\frac{ab}{b+c}$. Then $b^2m+c^2n=\frac{abc(b+c)}{b+c}=abc$, and Stewart's theorem reads $abc=a\left(d^2+mn\right)$, so $d^2=bc-mn$. Substituting $mn=\frac{a^2bc}{(b+c)^2}$ gives the second form. A third form comes from areas, as in Section G2.7.10: $\frac12bc\sin A=\frac12(b+c)d\sin\frac A2$ gives $d=\dfrac{2bc\cos\frac A2}{b+c}$, the quickest when $A$ is known.
+__Proof.__ By the {{ref:thm-bisector}}, $m=BD=\frac{ac}{b+c}$ and $n=DC=\frac{ab}{b+c}$. Then $b^2m+c^2n=\frac{abc(b+c)}{b+c}=abc$, and Stewart's theorem reads $abc=a\left(d^2+mn\right)$, so $d^2=bc-mn$. Substituting $mn=\frac{a^2bc}{(b+c)^2}$ gives the second form. $\square$
+
+A third form comes from areas, as in Section G2.7.10: $\frac12bc\sin A=\frac12(b+c)d\sin\frac A2$ gives $d=\dfrac{2bc\cos\frac A2}{b+c}$, the quickest when $A$ is known.
 
 {{item:c-bislen}}
 
@@ -222,7 +224,7 @@ $$\begin{gathered}\frac{PD}{AD}=\frac{[PBC]}{[ABC]},\quad\text{so}\\\frac{PD}{AD
 Equivalently, $\dfrac{AP}{PD}=\dfrac{[PAB]+[PCA]}{[PBC]}$.
 :::
 
-Triangles $PBC$ and $ABC$ share the base $BC$. Their heights are the distances from $P$ and from $A$ to line $BC$, which are in the ratio $PD:AD$ because $P$ and $A$ lie on one line through $D$ ({{ref:fig:ratio-sum}}). So $\frac{PD}{AD}=\frac{[PBC]}{[ABC]}$, and the three fractions add to $\frac{[PBC]+[PCA]+[PAB]}{[ABC]}=1$. The last form is $\frac{AP}{PD}=\frac{AD}{PD}-1$.
+__Proof.__ Triangles $PBC$ and $ABC$ share the base $BC$. Their heights are the distances from $P$ and from $A$ to line $BC$, which are in the ratio $PD:AD$ because $P$ and $A$ lie on one line through $D$ ({{ref:fig:ratio-sum}}). So $\frac{PD}{AD}=\frac{[PBC]}{[ABC]}$, and the three fractions add to $\frac{[PBC]+[PCA]+[PAB]}{[ABC]}=1$. The last form is $\frac{AP}{PD}=\frac{AD}{PD}-1$. $\square$
 
 {{fig:ratio-sum}}
 
@@ -251,7 +253,7 @@ Put the circumcenter $O$ at the origin, so that $A$, $B$, $C$ are points at dist
 With the circumcenter $O$ as origin, the orthocenter is $H=A+B+C$ and the centroid is $G=\frac13(A+B+C)$. Hence $O$, $G$, $H$ lie on one line, and $HG=2\,GO$ unless the triangle is equilateral, when the three points coincide.
 :::
 
-Let $H'=A+B+C$. The direction from $A$ to $H'$ is $B+C$, and the direction of $BC$ is $C-B$. With $B=(b_1,b_2)$ and $C=(c_1,c_2)$, the perpendicularity test of Chapter G2.6 gives $(b_1+c_1)(c_1-b_1)+(b_2+c_2)(c_2-b_2)=\left(c_1^2+c_2^2\right)-\left(b_1^2+b_2^2\right)=R^2-R^2=0$. So $H'$ lies on the altitude from $A$, and likewise on the other two altitudes: $H'=H$. The centroid is the average of the vertices, so $G=\frac13H$: $G$ lies on segment $OH$ with $OG:GH=1:2$ ({{ref:fig:euler}}).
+__Proof.__ Let $H'=A+B+C$. The direction from $A$ to $H'$ is $B+C$, and the direction of $BC$ is $C-B$. With $B=(b_1,b_2)$ and $C=(c_1,c_2)$, the perpendicularity test of Chapter G2.6 gives $(b_1+c_1)(c_1-b_1)+(b_2+c_2)(c_2-b_2)=\left(c_1^2+c_2^2\right)-\left(b_1^2+b_2^2\right)=R^2-R^2=0$. So $H'$ lies on the altitude from $A$, and likewise on the other two altitudes: $H'=H$. The centroid is the average of the vertices, so $G=\frac13H$: $G$ lies on segment $OH$ with $OG:GH=1:2$ ({{ref:fig:euler}}). $\square$
 
 The formula has a useful corollary. The midpoint of $BC$ is $M=\frac{B+C}2$, so $H-A=B+C=2M$, and $AH=2\,OM$: the distance from a vertex to the orthocenter is twice the distance from the circumcenter to the opposite side.
 
@@ -261,7 +263,7 @@ The formula has a useful corollary. The midpoint of $BC$ is $M=\frac{B+C}2$, so 
 Let $N$ be the midpoint of $OH$. The circle with center $N$ and radius $\frac R2$ passes through the midpoints of the three sides, the feet of the three altitudes, and the midpoints of $AH$, $BH$, $CH$.
 :::
 
-With $O$ as origin, $N=\frac12(A+B+C)$. The midpoint of $BC$ is $\frac12(B+C)=N-\frac12A$, at distance $\frac12|A|=\frac R2$ from $N$, and the midpoint of $AH$ is $\frac12(2A+B+C)=N+\frac12A$, also at distance $\frac R2$. For the foot $D$ of the altitude from $A$: project $O$, $N$, $H$ onto line $BC$. $O$ projects to the midpoint $M$ of $BC$ and $H$ to $D$, so $N$, the midpoint of $OH$, projects to the midpoint of $MD$. Then $N$ is equidistant from $M$ and $D$, and $ND=NM=\frac R2$.
+__Proof.__ With $O$ as origin, $N=\frac12(A+B+C)$. The midpoint of $BC$ is $\frac12(B+C)=N-\frac12A$, at distance $\frac12|A|=\frac R2$ from $N$, and the midpoint of $AH$ is $\frac12(2A+B+C)=N+\frac12A$, also at distance $\frac R2$. For the foot $D$ of the altitude from $A$: project $O$, $N$, $H$ onto line $BC$. $O$ projects to the midpoint $M$ of $BC$ and $H$ to $D$, so $N$, the midpoint of $OH$, projects to the midpoint of $MD$. Then $N$ is equidistant from $M$ and $D$, and $ND=NM=\frac R2$. $\square$
 
 {{fig:euler}}
 
@@ -273,7 +275,7 @@ The internal bisector at $A$ and the external bisectors at $B$ and $C$ meet at a
 The excircle opposite $A$ touches the extensions of $AB$ and $AC$ at points $Z$ and $Y$ with $AY=AZ=s$, and touches $BC$ at $X$ with $BX=s-c$ and $CX=s-b$. Its radius is $r_a=\dfrac K{s-a}$.
 :::
 
-From each of $A$, $B$, $C$ the two tangents are equal: $BX=BZ$ and $CX=CY$. So $AZ+AY=(c+BX)+(b+CX)=b+c+a=2s$, and since $AZ=AY$, both are $s$; then $BX=BZ=s-c$ and $CX=CY=s-b$. For the radius, $K=[ABI_A]+[ACI_A]-[BCI_A]=\frac12r_a(c+b-a)=r_a(s-a)$.
+__Proof.__ From each of $A$, $B$, $C$ the two tangents are equal: $BX=BZ$ and $CX=CY$. So $AZ+AY=(c+BX)+(b+CX)=b+c+a=2s$, and since $AZ=AY$, both are $s$; then $BX=BZ=s-c$ and $CX=CY=s-b$. For the radius, $K=[ABI_A]+[ACI_A]-[BCI_A]=\frac12r_a(c+b-a)=r_a(s-a)$. $\square$
 
 {{fig:excircle}}
 
@@ -302,7 +304,7 @@ The sum never changes, and areas say why. Join $P$ to the vertices: the triangle
 If $P$ is inside triangle $ABC$ at distances $d_a$, $d_b$, $d_c$ from $BC$, $CA$, $AB$, then $a\,d_a+b\,d_b+c\,d_c=2K$. In particular, in an equilateral triangle the sum $d_a+d_b+d_c$ equals the height, whatever the position of $P$.
 :::
 
-The three triangles have areas $\frac12a\,d_a$, $\frac12b\,d_b$, $\frac12c\,d_c$ and fill the triangle. For an equilateral triangle divide by $\frac a2$.
+__Proof.__ The three triangles have areas $\frac12a\,d_a$, $\frac12b\,d_b$, $\frac12c\,d_c$ and fill the triangle. For an equilateral triangle divide by $\frac a2$. $\square$
 
 {{fig:viviani}}
 
@@ -322,7 +324,7 @@ At the center each foot is a midpoint. Move $P$, and some of the three lengths g
 Let $P$ be inside an equilateral triangle $ABC$ of side $s$, with feet $D$, $E$, $F$ of the perpendiculars to $BC$, $CA$, $AB$. Then $BD+CE+AF=DC+EA+FB=\frac32s$.
 :::
 
-The right triangles $PDB$ and $PDC$ share the leg $PD$, so by Pythagoras $BD^2-DC^2=PB^2-PC^2$. Since $BD+DC=s$, dividing gives $BD-DC=\frac{PB^2-PC^2}s$. Similarly $CE-EA=\frac{PC^2-PA^2}s$ and $AF-FB=\frac{PA^2-PB^2}s$. The three right sides cancel when added, so $(BD+CE+AF)-(DC+EA+FB)=0$; and the two sums together are the perimeter $3s$.
+__Proof.__ The right triangles $PDB$ and $PDC$ share the leg $PD$, so by Pythagoras $BD^2-DC^2=PB^2-PC^2$. Since $BD+DC=s$, dividing gives $BD-DC=\frac{PB^2-PC^2}s$. Similarly $CE-EA=\frac{PC^2-PA^2}s$ and $AF-FB=\frac{PA^2-PB^2}s$. The three right sides cancel when added, so $(BD+CE+AF)-(DC+EA+FB)=0$; and the two sums together are the perimeter $3s$. $\square$
 
 Together the two theorems turn "where is $P$?" into two linear equations about lengths at $P$, with no coordinates of $P$ ever found. Their typical use is a problem where the data are angles or lengths at the feet, as in the next Example.
 
@@ -359,7 +361,7 @@ Two lines through $A$ that are reflections of each other in the bisector are cal
 The reflection of the median from $A$ in the bisector of angle $A$, the __symmedian__, meets $BC$ at $D$ with $\dfrac{BD}{DC}=\dfrac{c^2}{b^2}$. If $A$ is acute, it passes through the point $T$ where the tangents to the circumcircle at $B$ and $C$ meet.
 :::
 
-For the median, the ratio lemma gives $1=\frac{c\sin\angle BAM}{b\sin\angle MAC}$. The symmedian swaps the two angles, $\angle BAD=\angle MAC$ and $\angle DAC=\angle BAM$, so $\frac{BD}{DC}=\frac{c\sin\angle MAC}{b\sin\angle BAM}=\frac cb\cdot\frac cb$. For the tangent point, let line $AT$ meet $BC$ at $D'$ ({{ref:fig:symmedian}}). Then $\frac{BD'}{D'C}=\frac{[ABT]}{[ACT]}=\frac{AB\cdot BT\sin\angle ABT}{AC\cdot CT\sin\angle ACT}$. Here $BT=CT$ (equal tangents), and by the tangent–chord angle (Chapter G2.4) $\angle TBC=\angle TCB=A$, so $\angle ABT=B+A$ and $\angle ACT=C+A$, with sines $\sin C$ and $\sin B$. Hence $\frac{BD'}{D'C}=\frac{c\sin C}{b\sin B}=\frac{c^2}{b^2}$, and $D'=D$.
+__Proof.__ For the median, the ratio lemma gives $1=\frac{c\sin\angle BAM}{b\sin\angle MAC}$. The symmedian swaps the two angles, $\angle BAD=\angle MAC$ and $\angle DAC=\angle BAM$, so $\frac{BD}{DC}=\frac{c\sin\angle MAC}{b\sin\angle BAM}=\frac cb\cdot\frac cb$. For the tangent point, let line $AT$ meet $BC$ at $D'$ ({{ref:fig:symmedian}}). Then $\frac{BD'}{D'C}=\frac{[ABT]}{[ACT]}=\frac{AB\cdot BT\sin\angle ABT}{AC\cdot CT\sin\angle ACT}$. Here $BT=CT$ (equal tangents), and by the tangent–chord angle (Chapter G2.4) $\angle TBC=\angle TCB=A$, so $\angle ABT=B+A$ and $\angle ACT=C+A$, with sines $\sin C$ and $\sin B$. Hence $\frac{BD'}{D'C}=\frac{c\sin C}{b\sin B}=\frac{c^2}{b^2}$, and $D'=D$. $\square$
 
 {{fig:symmedian}}
 
@@ -399,7 +401,19 @@ Chapter G2.9 begins the volume's turn to curves as equations, where a locus defi
 
 ### Reference cards
 
-Short reference versions: [[triangle-center-angles]], [[incircle-tangent-lengths]], [[angle-bisector-theorem]], [[mass-points]], [[cevas-theorem]], [[menelaus-theorem]], [[angle-bisector-length]], [[cevian-ratio-sum]], [[euler-line-ratio]], [[nine-point-circle]], [[exradii]], [[vivianis-theorem]] and [[symmedian-lemoine]].`
+- [[triangle-center-angles]] The angles that the incenter, circumcenter and orthocenter see a side under.
+- [[incircle-tangent-lengths]] The tangent lengths $s-a$, $s-b$, $s-c$ from the vertices.
+- [[angle-bisector-theorem]] A bisector divides the opposite side in the ratio of the adjacent sides.
+- [[mass-points]] Masses at the vertices that locate crossing points and their ratios.
+- [[cevas-theorem]] The product of ratios that tests three cevians for concurrency.
+- [[menelaus-theorem]] The product of ratios that tests three points for collinearity.
+- [[angle-bisector-length]] The length of a bisector from Stewart's theorem.
+- [[cevian-ratio-sum]] The ratio sum of three concurrent cevians, from areas.
+- [[euler-line-ratio]] The circumcenter, centroid and orthocenter on one line.
+- [[nine-point-circle]] The circle through nine special points, centered at the midpoint of $OH$.
+- [[exradii]] Excircles, the tangent length $s$ and the exradius $\frac K{s-a}$.
+- [[vivianis-theorem]] Distances to the sides of an equilateral triangle add up to its height.
+- [[symmedian-lemoine]] The symmedian, which divides the opposite side as $c^2:b^2$.`
   },
   items: {
     "c-open": {
@@ -923,7 +937,7 @@ __Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedi
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-10",
       hints: [
-        String.raw`What does the bisector theorem in triangle $ABC$ give for $[ADC]$? What is left when triangle $AGF$ is removed?`,
+        String.raw`In what ratio does $D$ divide $BC$, and what does that give for $[ADC]$? What is left when triangle $AGF$ is removed?`,
         String.raw`$G$ lies on the bisector of angle $A$. In what ratio does it divide $EF$?`
       ],
       answer: "148", prompt: "Enter the integer.",
