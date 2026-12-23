@@ -6,6 +6,7 @@ python3 tools/scan-conventions.py > /tmp/gate-scan.txt || { tail -30 /tmp/gate-s
 python3 tools/check-topics.py > /tmp/gate-topics.txt || { tail /tmp/gate-topics.txt; exit 1; }
 python3 tools/check-lists.py > /tmp/gate-lists.txt || { tail /tmp/gate-lists.txt; exit 1; }
 node tools/curriculum/build-summary.cjs --check || exit 1   # the section list the app loads matches the textbooks
+node tools/curriculum/build-lesson-index.cjs --check || exit 1   # what the main search knows about the lessons matches the chapters
 node tools/build-problem-catalog.cjs --check
 node tests/problem-catalog.cjs
 node tests/learning-activity.cjs

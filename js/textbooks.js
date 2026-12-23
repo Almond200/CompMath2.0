@@ -1143,7 +1143,7 @@
   const searchCache = new Map();
   // Normalised text: lower case, math markup and punctuation dropped, dashes as spaces, and the dots
   // inside a number or a label kept, so "Theorem 6.6" is "theorem 6.6" and "A3.6.5" is "a3.6.5".
-  const norm = t => plain(String(t).replace(/<[^>]*>/g, " ")).toLowerCase().replace(/[\u2013\u2014-]/g, " ")
+  const norm = t => plain(String(t).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ")).toLowerCase().replace(/[\u2013\u2014-]/g, " ")
     .replace(/([a-z0-9])\.(?=\d)/g, "$1\u0001").replace(/[^a-z0-9\u0001 ]+/g, "").replace(/\u0001/g, ".").replace(/\s+/g, " ").trim();
   // A short title for a result: the first sentence of a statement, kept whole when it holds math.
   function firstSentence(src, max) {
@@ -1642,5 +1642,5 @@
 
   root.Textbooks = { parse, redirect, byCode, needs, use, render, previewHtml, progress, shelfHtml, coverHtml, contentsHash, continueIn, pageLabel, pageCount, volumeOf, STORE,
     // For tools/curriculum/check-matter.cjs and tests/curriculum-search.cjs.
-    matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm } };
+    matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm, word: searchWordScore, acronyms: searchAcronyms } };
 })(window);

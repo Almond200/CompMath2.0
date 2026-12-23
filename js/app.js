@@ -5665,7 +5665,7 @@
         }
         // A visit to one of the earlier textbooks' lessons names no page here and is left out.
         const at = textbookPage(id);
-        return at ? `<a class="rc-row" href="${at.href}"><span class="badge badge-lesson">SECTION</span><span class="rc-name">${at.code} ${mathHtml(at.title)}</span><span class="rc-meta">${escapeAttr(at.b.title)}</span></a>` : "";
+        return at ? `<a class="rc-row" href="${at.href}"><span class="badge badge-lesson">LESSON</span><span class="rc-name">${at.code} ${mathHtml(at.title)}</span><span class="rc-meta">${escapeAttr(at.b.title)}</span></a>` : "";
       }
       if (k[0] === "p" && (PROBLEM_BY_SLUG[id] || (!problemsReady && labels[id]))) {
         if (kinds && kinds.indexOf("problem") === -1) return "";
@@ -8154,55 +8154,52 @@
     return hits.sort((a, b) => scores.get(b) - scores.get(a) || b.year - a.year || a.cname.localeCompare(b.cname) || a.num - b.num);
   }
 
-  // The textbooks in the main search (owner, 2026-11-06): their sections and chapters come first when
-  // the query says "section", "lesson" or "chapter", otherwise after the cards (renderSearchResults
-  // orders them); only very strong matches either way, read off the titles, never the prose. Every
-  // word of the query must match its own word of the title: the word itself, the start of it, or
-  // (weighted lower) a synonym. A one-word query finds only a title that is about that thing: one that
-  // starts with the word or is only that word, never every title that mentions it. At most four show.
-  // A number ("A1.2.3" or "A1.2") finds that section or chapter.
-  let LESSON_INDEX = null;
-  const LESSON_STOP = new Set("a an the how to do i can find learn about chapter section lesson book this with of in on for and or is are what does use using where me please want looking look understand explain help into from by its their".split(" ").map(normWord));
+  // The textbooks in the main search (owner, 2026-11-06 and 2026-12-23): lessons and chapters found by
+  // their title, by what they teach and by their text (js/lesson-search.js). They come first when the
+  // query says "lesson", "section" or "chapter"; otherwise at most three stand among the
+  // cards (renderSearchResults orders them). A number ("A1.2.3", "A1.2", "geometry 2 lesson 4.1") finds
+  // that lesson or chapter.
   const SECTION_CODE = /^\s*[agnc][123]\.\d+(?:\.\d+)?\s*$/i;
+  let lessonRows = null, lessonData = null;
   function lessonIndex() {
-    if (LESSON_INDEX) return LESSON_INDEX;
-    const toks = t => wordsOf(String(t).replace(/\$[^$]*\$/g, " ")).filter(w => !LESSON_STOP.has(w));
-    const entry = (b, c, section, code, title, href) => { const w = toks(title); return { b, c, section, code, title, href, words: [...new Set(w)], phrase: w.join(" ") }; };
-    LESSON_INDEX = TEXTBOOKS.flatMap(b => b.chapters.flatMap(c => [
-      entry(b, c, null, c.id, c.title, textbookPage(c.id + ".0").href),
-      ...c.sections.map(s => entry(b, c, s, s.id, s.title, textbookPage(s.id).href))]));
-    return LESSON_INDEX;
+    if (lessonRows && lessonData === (window.MATH_LESSON_INDEX || null)) return lessonRows;
+    lessonData = window.MATH_LESSON_INDEX || null;
+    const row = (b, c, section, code, title, href) => ({ x: { b, c, section, code, title, href }, code, chapter: !section, title,
+      cards: section ? sectionSummary(code).cards.filter(id => BY_ID[id]).map(id => ({ id, name: BY_ID[id].formula.name, keywords: BY_ID[id].formula.keywords || [] })) : [] });
+    lessonRows = TEXTBOOKS.flatMap(b => b.chapters.flatMap(c => [
+      row(b, c, null, c.id, c.title, textbookPage(c.id + ".0").href),
+      ...c.sections.map(s => row(b, c, s, s.id, s.title, textbookPage(s.id).href))]));
+    window.LessonSearch.build(lessonRows, lessonData);
+    return lessonRows;
   }
-  // Abbreviations read the way the card search reads them ("POP" is Power of a Point), so a
-  // section or chapter is found by the same short names as its card (owner, 2026-11-07); the
-  // query as typed is tried too, and the two lists are merged.
-  function lessonMatches(q) {
-    if (SECTION_CODE.test(q)) return lessonIndex().filter(x => x.code.toLowerCase() === q.trim().toLowerCase());
-    const words = String(q).split(/\s+/), expanded = words.map(w => ABBREV[w.toLowerCase()] || w).join(" ");
-    if (expanded === String(q)) return lessonMatchesRaw(q);
-    const seen = new Set(), out = [];
-    [...lessonMatchesRaw(expanded), ...lessonMatchesRaw(q)].forEach(x => { if (!seen.has(x)) { seen.add(x); out.push(x); } });
-    return out.slice(0, 4);
+  // What the lessons teach and say loads when the search box is first used. A search typed before it
+  // arrives is drawn again, unless the reader has already moved down the results.
+  let lessonLoad = null;
+  function loadLessonIndex() {
+    return lessonLoad ||= Promise.all([
+      window.AppAssets.loadAssets("lesson-search"),
+      new Promise(done => window.MathSemantic ? window.MathSemantic.load(done) : done())
+    ]).then(() => { if (state.query.trim() && window.scrollY < 40) render(); }, () => { lessonLoad = null; });
   }
-  function lessonMatchesRaw(q) {
-    const qt = [...new Set(wordsOf(q).filter(w => !LESSON_STOP.has(w)))];
-    if (!qt.length || !qt.some(w => w.length >= 3)) return [];
-    const hits = [];
-    lessonIndex().forEach(x => {
-      const free = new Set(x.words);
-      let quality = 0;
-      // Each query word takes its own title word: exact first, then a prefix, then a synonym.
-      const take = (t, test, wgt) => { const w = [...free].find(test); if (w) { free.delete(w); quality += wgt; } return !!w; };
-      const all = qt.every(t => take(t, w => w === t, 1) || take(t, w => t.length >= 4 && w.startsWith(t), 0.8)
-        || (qt.length > 1 && take(t, w => expandToken(t).slice(1).includes(w), 0.5)));
-      if (!all) return;
-      const coverage = qt.length / x.words.length;
-      // One word finds a title that starts with it, is only it, or contains it whole (5+ letters).
-      if (qt.length === 1 ? !(coverage === 1 || x.words[0] === qt[0] || (qt[0].length >= 4 && x.words[0].startsWith(qt[0])) || (qt[0].length >= 5 && x.words.includes(qt[0]))) : coverage < 0.34) return;
-      hits.push({ x, score: quality / qt.length + coverage + (x.phrase === qt.join(" ") ? 1 : 0) + (x.section ? 0 : 0.05) });
-    });
-    hits.sort((a, z) => z.score - a.score || a.x.title.length - z.x.title.length);
-    return hits.slice(0, 4).map(h => h.x);
+  // The word "lesson", slips included ("lession", "elssons").
+  const LESSON_WORD = /^(?:lessons?|sections?|chapters?)$/;
+  const asksLesson = w => LESSON_WORD.test(w) || w.length >= 5 && !/^less(?:e[nr]|ens)$/.test(w) && ["lesson", "lessons"].some(x => levBounded(w, x, 1) <= 1);
+  function lessonByNumber(q) {
+    const rows = lessonIndex(), find = code => rows.filter(r => r.code.toLowerCase() === code.toLowerCase()).map(r => ({ x: r.x }));
+    if (SECTION_CODE.test(q)) return find(q.trim());
+    const m = q.toLowerCase().match(/^\s*(algebra|geometry|number theory|combinatorics|counting)(?: (?:and|&) probability)?\s+(iii|ii|i|[123])\s*,?\s*(?:lesson|section|chapter|ch\.?)\s*(\d+(?:\.\d+)?)\s*$/);
+    return m ? find(`${m[1][0]}${{ i: 1, ii: 2, iii: 3 }[m[2]] || m[2]}.${m[3]}`) : null;
+  }
+  function lessonMatches(q, cards, ask) {
+    lessonIndex();
+    loadLessonIndex();
+    const expanded = q.split(/\s+/).map(w => ABBREV[w.toLowerCase()] || w).join(" "), SEM = window.MathSemantic;
+    let vector = null;
+    if (SEM && SEM.ready()) {
+      const tokens = window.LessonSearch.content(expanded).flatMap(wordsOf);
+      vector = SEM.encode(tokens.map(t => SEM.knows(t) ? t : correctToken(t) || t));
+    }
+    return window.LessonSearch.rank({ queries: expanded === q ? [q] : [expanded, q], cards: cards.map(e => e.formula.id), sure: namesQuery(cards[0], q), vector, ask });
   }
   // A textbook named by its subject and volume ("Algebra II", "geometry 1", "number theory volume 3"),
   // or by its subject with the word book ("combinatorics textbook"), is a result of its own.
@@ -8215,19 +8212,20 @@
     const volume = m[2] && ({ i: "1", ii: "2", iii: "3" }[m[2]] || m[2]);
     return TEXTBOOKS.filter(b => b.id.startsWith(subject) && (!volume || b.id.endsWith(volume)));
   }
-  // Where the last of the first eight cards that match the query in their name sits: lessons
-  // and chapters follow it, so a lesson neither outranks the cards named for the query nor sinks below loosely
-  // related ones (owner, 2026-11-07).
-  function strongCardCount(sorted, query) {
-    const qt = wordsOf(query).filter(w => !LESSON_STOP.has(w));
-    if (!qt.length) return 1;
-    const xt = wordsOf(String(query).split(/\s+/).map(w => ABBREV[w.toLowerCase()] || w).join(" ")).filter(w => !LESSON_STOP.has(w));
-    let n = 0;
-    sorted.slice(0, 8).forEach((e, i) => {
-      const nw = new Set(wordsOf(String(e.formula.name).replace(/\$[^$]*\$/g, " ")));
-      const covers = toks => toks.every(t => nw.has(t) || [...nw].some(w => t.length >= 4 && w.startsWith(t)));
-      if (covers(qt) || (xt.length && covers(xt))) n = i + 1;
+  // Whether a card's name holds every word of the query, as typed or with its abbreviations written out.
+  function namesQuery(e, query) {
+    if (!e) return false;
+    const stop = window.LessonSearch.stop, toks = q => wordsOf(q.split(/\s+/).filter(w => !stop.has(w.toLowerCase())).join(" "));
+    const nw = new Set(wordsOf(String(e.formula.name).replace(/\$[^$]*\$/g, " ")));
+    return [String(query), String(query).split(/\s+/).map(w => ABBREV[w.toLowerCase()] || w).join(" ")].some(q => {
+      const t = toks(q);
+      return t.length && t.every(x => nw.has(x) || [...nw].some(w => x.length >= 4 && w.startsWith(x)));
     });
+  }
+  // Where the last of the first eight cards that match the query in their name sits: a related contest follows it.
+  function strongCardCount(sorted, query) {
+    let n = 0;
+    sorted.slice(0, 8).forEach((e, i) => { if (namesQuery(e, query)) n = i + 1; });
     return Math.max(1, n);
   }
   const learnCrumb = parts => `<span class="card-crumb">${parts.map(escapeAttr).join(" " + uiIcon("chevron-right") + " ")}</span>`;
@@ -8252,8 +8250,9 @@
   function renderSearchResults() {
     // "section", "lesson" and "chapter" only steer the textbooks' sections to the front; the rest of the search runs
     // without them, so "power of a point lesson" lists the same cards as "power of a point".
-    const askLesson = /\b(lessons?|sections?|chapters?)\b/i.test(state.query) || SECTION_CODE.test(state.query);
-    const query = askLesson ? (state.query.replace(/\b(lessons?|sections?|chapters?)\b/gi, " ").replace(/\s+/g, " ").trim() || state.query) : state.query;
+    const numbered = lessonByNumber(state.query), askWords = state.query.split(/\s+/);
+    const askLesson = !!numbered || askWords.some(w => asksLesson(w.toLowerCase()));
+    const query = askLesson ? (askWords.filter(w => !asksLesson(w.toLowerCase())).join(" ").trim() || state.query) : state.query;
     // Everything is searched (formulas, methods, patterns, problems and study lists) and shown
     // as one list in order of relevance, each result labelled with its kind. The card search
     // ranks the cards; a study list that the query names outright leads; problems lead when
@@ -8300,34 +8299,40 @@
         papers.push({ ...match, problems });
       }
     }
-    // Sections lead only when the query asks for one (owner, 2026-11-06): "power of a point
-    // section", "circles chapter", or a number such as C2.5.3. Otherwise the same strong
-    // matches are a secondary result, after the cards.
-    const lessonHits = named || precise ? [] : lessonMatches(query);
+    // Lessons lead only when the query asks for one (owner, 2026-11-06): "power of a point lesson",
+    // "circles chapter", or a number such as C2.5.3. Otherwise at most three stand among the cards.
+    const lessonHits = numbered || (named || precise || bookHits.length ? [] : lessonMatches(query, sorted, askLesson));
     const items = [];
     const relatedContest = !named && !/\b(contests?|competitions?|tournaments?)\b/i.test(query)
       && sorted.length && !partial && !refy;
     if (!relatedContest) papers.forEach(c => items.push({ contest: c }));
     if (named) named.forEach(p => items.push({ problem: p }));
     bookHits.forEach(b => items.push({ book: b }));
-    listHits.filter(h => h.strong).forEach(h => items.push({ list: h.list }));
-    if (askLesson) lessonHits.forEach(x => items.push({ lesson: x }));
+    if (askLesson) lessonHits.forEach(h => items.push({ lesson: h.x, cardId: h.cardId }));
+    // Many lists can answer one word ("probability"): beside lessons, two lead and the rest come later.
+    const leadLists = listHits.filter(h => h.strong), later = askLesson ? leadLists : lessonHits.length ? leadLists.splice(2) : [];
+    if (!askLesson) leadLists.forEach(h => items.push({ list: h.list }));
     if (refy && !named) probs.forEach(p => items.push({ problem: p }));
-    // Lessons and chapters are a second tier: after the cards named for the query, ahead of
-    // the rest of the cards (owner, 2026-11-07), unless the query asks for a lesson.
-    const lessonAt = askLesson ? 0 : strongCardCount(sorted, query);
-    sorted.forEach((e, i) => {
-      if (i === lessonAt && !askLesson) lessonHits.forEach(x => items.push({ lesson: x }));
-      items.push({ entry: e });
-    });
-    if (!askLesson && sorted.length <= lessonAt) lessonHits.forEach(x => items.push({ lesson: x }));
+    // Lessons are a second tier (owner, 2026-11-07): the best one follows the card or two that the query
+    // names, and the others come three cards later, so a lesson is in sight and the cards still lead
+    // (owner, 2026-12-23).
+    const lessonAt = askLesson ? 0 : Math.min(namesQuery(sorted[0], query) && namesQuery(sorted[1], query) && !leadLists.length ? 2 : 1, sorted.length);
+    const [bestLesson, ...moreLessons] = askLesson ? [] : lessonHits, moreAt = Math.min(lessonAt + 3, sorted.length);
+    const cards = (from, to) => sorted.slice(from, to).forEach(e => items.push({ entry: e }));
+    const lesson = h => items.push({ lesson: h.x, cardId: h.cardId });
+    cards(0, lessonAt);
+    if (bestLesson) lesson(bestLesson);
+    later.forEach(h => items.push({ list: h.list }));
+    cards(lessonAt, moreAt);
+    moreLessons.forEach(lesson);
+    cards(moreAt);
     if (relatedContest) items.splice(strongCardCount(sorted, query), 0, ...papers.map(contest => ({ contest })));
     if (!refy) probs.forEach(p => items.push({ problem: p }));
     listHits.filter(h => !h.strong).forEach(h => items.push({ list: h.list }));
     const n = { formula: 0, method: 0, pattern: 0 };
     sorted.forEach(e => n[e.kind]++);
     const counts = [[n.formula, "formula", "formulas"], [n.method, "method", "methods"], [n.pattern, "pattern", "patterns"],
-      [bookHits.length, "book", "books"], [lessonHits.length, "textbook section", "textbook sections"], [papers.length, "contest", "contests"], [probs.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
+      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [papers.length, "contest", "contests"], [probs.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
       .filter(c => c[0]).map(c => `${c[0]} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
     const total = items.length;
     const kindLabel = Object.fromEntries(LIST_KINDS);
@@ -8348,7 +8353,9 @@
           </a>`;
       }
       if (it.lesson) {
-        const x = it.lesson, taught = x.section ? sectionSummary(x.code).cards : [];
+        const x = it.lesson, taught = x.section ? sectionSummary(x.code).cards.slice() : [];
+        // The card that answers the query is named first.
+        if (taught.includes(it.cardId)) taught.unshift(...taught.splice(taught.indexOf(it.cardId), 1));
         // A chapter lists its first four sections and how many more; a section names its chapter and
         // the first cards it teaches.
         let inner;
@@ -8361,7 +8368,7 @@
             + (ls.length > 4 ? `<div class="rs-line rs-more-line">+ ${ls.length - 4} more section${ls.length > 5 ? "s" : ""}</div>` : "");
         }
         return `<a class="card card-result card-lesson-result" href="${x.href}">
-            <div class="card-head"><h4 class="card-name">${mathHtml(x.title)}</h4><span class="card-tags"><span class="badge badge-lesson">${x.section ? "SECTION" : "CHAPTER"}</span></span></div>
+            <div class="card-head"><h4 class="card-name">${mathHtml(x.title)}</h4><span class="card-tags"><span class="badge badge-lesson">${x.section ? "LESSON" : "CHAPTER"}</span></span></div>
             <div class="card-meta">${learnCrumb([x.b.title, x.code])}</div>
             <div class="rs-box">${inner}</div>
             <p class="card-desc">${mathHtml(lessonLead(x))}</p>
@@ -12175,6 +12182,7 @@
     };
     hold();
   });
+  $search.addEventListener("focus", loadLessonIndex, { once: true });
   $search.addEventListener("input", () => {
     clearTimeout(searchTimer);
     if (/^\s*special:/i.test($search.value)) { refreshCommandSuggestions(); return; }
