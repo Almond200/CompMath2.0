@@ -26,7 +26,7 @@ def crosses(a, b, c, d):
     return between(c, a, b) != between(d, a, b)
 
 # ---- walk ----
-f = Fig("walk", "Four points in a row labeled 0, 1, 2 and 3. Arrows join each of 1 and 2 to both neighbours, each marked one half. The points 0 and 3 are drawn as squares where the walk stops",
+f = Fig("walk", "Four points in a row labeled 0, 1, 2 and 3. Arrows join each of 1 and 2 to both neighbors, each marked one half. The points 0 and 3 are drawn as squares where the walk stops",
         "The walk from $1$: from $1$ and $2$ each step goes left or right with probability $\\frac12$, and the walk stops at $0$ (a loss) or $3$ (a win).",
         (-0.5, 3.5, -0.8, 0.9), width=300)
 P = [(k, 0) for k in range(4)]

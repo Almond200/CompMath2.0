@@ -126,9 +126,9 @@ The real gain comes when the factors are not all alike. Then the product can oft
 
 {{item:p-bmt15}}
 
-{{item:p-hmmt17}}
+{{item:p-duke14}}
 
-{{item:p-duke14}}`
+{{item:p-hmmt17}}`
     },
     "C2.8.3": {
       body: String.raw`A recurrence says how each term is built from earlier ones. Multiplying it by $x^n$ and adding over $n$ turns it into one equation for the generating function.

@@ -8,11 +8,11 @@ window.MATH_CURRICULUM["number-theory-1/N1.1"] = {
   opening: {
     body: String.raw`A magazine lies on the table. Somebody has torn out $7$ sheets, not necessarily neighboring ones. A friend adds the $14$ page numbers on these sheets and says that the sum is $500$.
 
-You don't know which sheets are missing. Still you can say at once that the friend has made a mistake.
+You do not know which sheets are missing. Still you can say at once that the friend has made a mistake.
 
 {{fig:sheet}}
 
-On the front of every sheet there is an odd page number, and on the back there is the next number. {{ref:fig:sheet}} shows three sheets. So the two numbers of one sheet have an odd sum. For sheets with the pages $1,2$ or $17,18$ or $43,44$ the sums are $3$, $35$ and $87$. Now add seven odd sums. The first two together are even. With the third the total is odd, with the fourth it is even, and so on. After seven sheets the total is odd. It can't be $500$.
+On the front of every sheet there is an odd page number, and on the back there is the next number. {{ref:fig:sheet}} shows three sheets. So the two numbers of one sheet have an odd sum. For sheets with the pages $1,2$ or $17,18$ or $43,44$ the sums are $3$, $35$ and $87$. Now add seven odd sums. The first two together are even. With the third the total is odd, with the fourth it is even, and so on. After seven sheets the total is odd. It cannot be $500$.
 
 We never found the sum. We only found out what kind of number it is, and this was enough. This is typical of number theory. In algebra we ask how large a number is. Here we ask first what is possible at all.
 
@@ -52,7 +52,7 @@ __Proof.__ Let $b=ak$ and $c=bm$. Then $c=a(km)$, and $km$ is an integer. For th
 
 The second rule is often used backward. If $a$ divides a sum and also one of the two numbers in it, then it divides the other one, because the other one is a difference. For example, let $7$ divide $7n+35+m$. The part $7n+35$ is a multiple of $7$, so $7\mid m$.
 
-The rule doesn't work without the common divisor. From $7\mid b+c$ alone nothing follows for $b$: we have $7\mid3+4$.
+The rule does not work without the common divisor. From $7\mid b+c$ alone nothing follows for $b$: we have $7\mid3+4$.
 
 {{item:c-div}}
 
@@ -78,7 +78,7 @@ Let $d$ be a positive integer. Two nonnegative integers leave the same remainder
 
 __Proof.__ Let the numbers be $m=dq+r$ and $n=ds+t$, where the remainders $r$ and $t$ are at least $0$ and less than $d$. Then $m-n=d(q-s)+(r-t)$. If $r=t$, then $d\mid m-n$. For the other direction let $d\mid m-n$. Then $d$ also divides $r-t$ by the {{ref:thm-div}}. But $r-t$ is greater than $-d$ and less than $d$, and the only multiple of $d$ in this range is $0$. So $r=t$. $\square$
 
-We can use this to find an unknown divisor. We don't need the remainder for it.
+We can use this to find an unknown divisor. We do not need the remainder for it.
 
 {{item:ex-09l}}
 
@@ -135,7 +135,7 @@ The number $0=2\cdot0$ is even. Negative integers have a parity, too: $-7=2\cdot
 
 {{fig:par}}
 
-{{ref:fig:par}} shows why the parity of a sum doesn't depend on the size of the numbers. An even number of dots forms pairs. An odd number leaves one dot over, and two single dots form a new pair.
+{{ref:fig:par}} shows why the parity of a sum does not depend on the size of the numbers. An even number of dots forms pairs. An odd number leaves one dot over, and two single dots form a new pair.
 
 :::theorem thm-par | Parity of sums and products | parity rules
 - A sum of integers is odd exactly when the number of odd summands is odd.
@@ -144,7 +144,7 @@ The number $0=2\cdot0$ is even. Negative integers have a parity, too: $-7=2\cdot
 - $a$, $a^2$, $a^3$ and all further powers have the same parity.
 :::
 
-__Proof.__ Even summands don't change the parity of a sum. Two odd summands together are even: $(2k+1)+(2m+1)=2(k+m+1)$. So we may remove the odd summands in pairs. In the end one odd number is left, or none. For the product we have $(2k+1)(2m+1)=2(2km+k+m)+1$, so a product of odd numbers stays odd. If one factor is $2k$, then the product is a multiple of $2$. Next, $(a+b)-(a-b)=2b$ is even, so both are even or both are odd. The last rule is a special case of the second. $\square$
+__Proof.__ Even summands do not change the parity of a sum. Two odd summands together are even: $(2k+1)+(2m+1)=2(k+m+1)$. So we may remove the odd summands in pairs. In the end one odd number is left, or none. For the product we have $(2k+1)(2m+1)=2(2km+k+m)+1$, so a product of odd numbers stays odd. If one factor is $2k$, then the product is a multiple of $2$. Next, $(a+b)-(a-b)=2b$ is even, so both are even or both are odd. The last rule is a special case of the second. $\square$
 
 So a minus sign never changes the parity: we may replace every $-$ by $+$ when we only ask for even or odd.
 
@@ -160,11 +160,11 @@ Even and odd are the two possible remainders on division by $2$. For another div
 
 The classes help in the same way as parity. What remainder does a square leave on division by $3$? We only have to check three cases:
 $$\begin{aligned}(3k)^2&=3\cdot3k^2,\\(3k+1)^2&=3(3k^2+2k)+1,\\(3k+2)^2&=3(3k^2+4k+1)+1.\end{aligned}$$
-So a square leaves the remainder $0$ or $1$, and never $2$. Without any calculation we know that $2026^2+1$ isn't a multiple of $3$. In N1.7 we will calculate with whole classes.
+So a square leaves the remainder $0$ or $1$, and never $2$. Without any calculation we know that $2026^2+1$ is not a multiple of $3$. In N1.7 we will calculate with whole classes.
 
-### When parity isn't enough
+### When parity is not enough
 
-Parity can prove that something is impossible. It can't prove that something is possible. When parity allows a value, we still have to construct it.
+Parity can prove that something is impossible. It cannot prove that something is possible. When parity allows a value, we still have to construct it.
 
 {{item:ex-21s}}
 
@@ -209,11 +209,11 @@ Parity can prove that something is impossible. It can't prove that something is 
 {{item:b-11d}}`
     },
     "N1.1.3": {
-      body: String.raw`Is $7{,}380{,}512$ a multiple of $4$? We don't have to divide. We have $100=4\cdot25$, so every multiple of $100$ is a multiple of $4$. Write
+      body: String.raw`Is $7{,}380{,}512$ a multiple of $4$? We do not have to divide. We have $100=4\cdot25$, so every multiple of $100$ is a multiple of $4$. Write
 $$7{,}380{,}512=73{,}805\cdot100+12.$$
 The first part is a multiple of $4$. So only the last two digits matter, and $4\mid12$. The answer is yes.
 
-This is the idea of every test. We take away a large multiple that doesn't matter and look at the small rest. The number and the rest leave the same remainder.
+This is the idea of every test. We take away a large multiple that does not matter and look at the small rest. The number and the rest leave the same remainder.
 
 ### The last digits
 
@@ -221,7 +221,7 @@ The number $10$ is a multiple of $2$ and $5$, the number $100$ is a multiple of 
 
 ### The sum of the digits
 
-For $9$ the last digits don't help. But the powers of ten are neighbors of multiples of $9$: $10=9+1$, $100=99+1$, $1000=999+1$. So
+For $9$ the last digits do not help. But the powers of ten are neighbors of multiples of $9$: $10=9+1$, $100=99+1$, $1000=999+1$. So
 $$\begin{aligned}5274&=5\cdot1000+2\cdot100+7\cdot10+4\\&=(5\cdot999+2\cdot99+7\cdot9)\\&\quad+(5+2+7+4).\end{aligned}$$
 The first bracket is a multiple of $9$. The number and its digit sum $18$ leave the same remainder on division by $9$, here $0$. The same is true for $3$, because $3\mid9$.
 
@@ -233,7 +233,7 @@ The first bracket is a multiple of $9$. The number and its digit sum $18$ leave 
 
 For $11$ the powers of ten alternate. We have $10=11-1$, $100=99+1$, $1000=1001-1$ and $10{,}000=9999+1$. Going two places to the left adds $99\cdot10^k$, a multiple of $11$, so the pattern goes on. For example,
 $$\begin{aligned}5274&=5(1001-1)+2(99+1)\\&\quad+7(11-1)+4.\end{aligned}$$
-After taking away multiples of $11$ we have $-5+2-7+4=-6$. This isn't a multiple of $11$, so $11\nmid5274$.
+After taking away multiples of $11$ we have $-5+2-7+4=-6$. This is not a multiple of $11$, so $11\nmid5274$.
 
 :::theorem thm-tests | Divisibility tests | divisibility tests
 Let $n$ be a positive integer.
@@ -245,7 +245,7 @@ Let $n$ be a positive integer.
 
 __Proof.__ The calculations above work for every number. For the first part $n$ minus its last one, two or three digits is a multiple of $10$, $100$ or $1000$. For the second part $10^k-1$ consists of $k$ nines. If the digits are $d_k$, then $n$ minus its digit sum is a sum of terms $d_k(10^k-1)$, all of them multiples of $9$. For the third part $10^k-1$ is a multiple of $11$ for even $k$, and $10^k+1$ for odd $k$. So $n$ minus the alternating sum is a multiple of $11$. $\square$
 
-The digit sum doesn't only tell us whether $9$ divides $n$, it also gives the remainder. For $11$ this works, too, as long as we start at the last digit. If the result is negative, we add $11$ until it isn't.
+The digit sum does not only tell us whether $9$ divides $n$, it also gives the remainder. For $11$ this works, too, as long as we start at the last digit. If the result is negative, we add $11$ until it is not.
 
 ### Two tests at once
 
@@ -374,7 +374,7 @@ Among the numbers $1,2,\dots,17$ the multiples of $5$ are $5,10,15$. Each one fi
 
 ### Between two numbers
 
-How many multiples of $7$ are there from $100$ to $300$? Up to $300$ there are $\lfloor\frac{300}7\rfloor=42$. Of these we don't want the ones up to $99$, and there are $\lfloor\frac{99}7\rfloor=14$ of them. So there are $42-14=28$.
+How many multiples of $7$ are there from $100$ to $300$? Up to $300$ there are $\lfloor\frac{300}7\rfloor=42$. Of these we do not want the ones up to $99$, and there are $\lfloor\frac{99}7\rfloor=14$ of them. So there are $42-14=28$.
 
 :::theorem thm-count | Counting multiples | counting rule
 Let $d$, $L$ and $U$ be positive integers with $L\le U$. The number of multiples of $d$ from $L$ to $U$, both ends included, is
@@ -395,7 +395,7 @@ How many integers from $1$ to $60$ are divisible by $3$ or by $4$? There are $20
 
 {{fig:block}}
 
-{{ref:fig:block}} shows the numbers from $1$ to $12$. Only $12$ is a multiple of both. After $12$ everything repeats: if we add $12$ to a number, its divisibility by $3$ and by $4$ doesn't change. So the common multiples are $12,24,36,48,60$. We counted these $5$ numbers twice, so the answer is $20+15-5=30$.
+{{ref:fig:block}} shows the numbers from $1$ to $12$. Only $12$ is a multiple of both. After $12$ everything repeats: if we add $12$ to a number, its divisibility by $3$ and by $4$ does not change. So the common multiples are $12,24,36,48,60$. We counted these $5$ numbers twice, so the answer is $20+15-5=30$.
 
 In general let $m$ be the smallest positive common multiple of $a$ and $b$. Then every common multiple $n$ is a multiple of $m$. Why? Divide $n$ by $m$. The remainder $n-qm$ is a common multiple, too, by the {{ref:thm-div}}. But it is smaller than $m$, so it must be $0$.
 
@@ -549,7 +549,7 @@ With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same
 
 - "Always divisible by": factor the expression, look for neighbors, and test small cases to see that nothing greater works.
 - "The same remainder": subtract.
-- Plus and minus signs that may be chosen: the parity doesn't change.
+- Plus and minus signs that may be chosen: the parity does not change.
 - Missing digits: use $9$ and $11$ or $4$ and $9$, one test after the other.
 - "Divisible by $a$ or $b$": subtract the common multiples once. "Exactly one of them": subtract them twice.
 - "For how many integers is this fraction an integer": divide until only a fixed number is above.
@@ -571,20 +571,20 @@ We have often written numbers as products, for example $105=3\cdot5\cdot7$ or $2
     "c-open": {
       kind: "checkpoint",
       q: String.raw`A second friend adds the $20$ page numbers on $10$ torn sheets. What can you say about the sum without knowing the sheets?`,
-      choices: [String.raw`It is odd.`, String.raw`It is even.`, String.raw`It is a multiple of $10$.`, String.raw`Nothing, because the sheets aren't known.`],
+      choices: [String.raw`It is odd.`, String.raw`It is even.`, String.raw`It is a multiple of $10$.`, String.raw`Nothing, because the sheets are not known.`],
       answer: "B",
-      solution: String.raw`Each sheet has an odd sum. Ten odd numbers form five pairs, and each pair has an even sum. So the total is even. It doesn't have to be a multiple of $10$. The pages $1$ to $20$ have the sum $210$, but if the last sheet has the pages $21,22$ and not $19,20$, the sum is $214$. The last choice is tempting, but we know what kind of number each sheet gives, and that is enough here.`
+      solution: String.raw`Each sheet has an odd sum. Ten odd numbers form five pairs, and each pair has an even sum. So the total is even. It does not have to be a multiple of $10$. The pages $1$ to $20$ have the sum $210$, but if the last sheet has the pages $21,22$ and not $19,20$, the sum is $214$. The last choice is tempting, but we know what kind of number each sheet gives, and that is enough here.`
     },
     "c-div": {
       kind: "checkpoint",
       q: String.raw`Suppose that $6\mid a$ and $6\mid b$. Which statement is always true?`,
       choices: [String.raw`$12\mid a+b$`, String.raw`$6\mid a-5b$`, String.raw`$36\mid a+b$`, String.raw`$12\mid a-b$`],
       answer: "B",
-      solution: String.raw`The number $a-5b$ is $a\cdot1+b\cdot(-5)$, so the {{ref:thm-div}} give $6\mid a-5b$. For the others take $a=6$ and $b=12$. Then $a+b=18$ and $a-b=-6$, and neither $12$ nor $36$ divides them. Two sixes don't make a multiple of $12$, unless we know more about the numbers.`
+      solution: String.raw`The number $a-5b$ is $a\cdot1+b\cdot(-5)$, so the {{ref:thm-div}} give $6\mid a-5b$. For the others take $a=6$ and $b=12$. Then $a+b=18$ and $a-b=-6$, and neither $12$ nor $36$ divides them. Two sixes do not make a multiple of $12$, unless we know more about the numbers.`
     },
     "ex-lin": {
       kind: "example",
-      title: "A combination that isn't printed",
+      title: "A combination that is not printed",
       problem: String.raw`Suppose that $13$ divides $a+4b$ for some integers $a$ and $b$. Show that $13$ also divides $10a+b$.`,
       solution: String.raw`We know one multiple of $13$, and we want another one. The rules allow us to multiply it and to add other multiples of $13$. To get $10a$ we multiply by $10$:
 $$10(a+4b)=10a+40b.$$
@@ -592,12 +592,12 @@ This is a multiple of $13$. It differs from $10a+b$ by $39b$, and $39=3\cdot13$.
 $$10a+b=10(a+4b)-3\cdot13b$$
 is a difference of two multiples of $13$.
 
-Test it with $a=1,b=3$. Then $a+4b=13$ and $10a+b=13$. With $a=5,b=2$ we get $13$ and $52$. A few numbers don't prove the statement, but they tell us quickly if we have made a mistake.`
+Test it with $a=1,b=3$. Then $a+4b=13$ and $10a+b=13$. With $a=5,b=2$ we get $13$ and $52$. A few numbers do not prove the statement, but they tell us quickly if we have made a mistake.`
     },
     "ex-51": {
       kind: "example", slug: "1951-ahsme-15",
       title: "Three neighbors in disguise",
-      solution: String.raw`Test small numbers first. For $n=2$ the value is $6$, for $n=3$ it is $24$, and for $n=4$ it is $60$. Because of $n=2$ the answer can't be greater than $6$. And all three values are multiples of $6$. Is this always so?
+      solution: String.raw`Test small numbers first. For $n=2$ the value is $6$, for $n=3$ it is $24$, and for $n=4$ it is $60$. Because of $n=2$ the answer cannot be greater than $6$. And all three values are multiples of $6$. Is this always so?
 
 Factor the expression:
 $$n^3-n=n(n^2-1)=(n-1)\,n\,(n+1).$$
@@ -621,7 +621,7 @@ The number $21$ really divides $42$ and $63$. So the three remainders for $21$ a
 
 So the number is a multiple of $9$ and has the form $5(2a+9)$ with $a\ge1$. It is a multiple of $5$ and odd, and it is at least $55$. The multiples of $9$ that end in $5$ are $45,135,225,\dots$ The first one that is at least $55$ is $135$.
 
-It works in both ways. From $135=9\cdot15$ we get $11+12+\dots+19$, and $10a+45=135$ gives $a=9$, so $9+10+\dots+18$. The answer is $135$, choice (D). The choice $45$ fails, because then $a=0$, and $0$ isn't positive.`
+It works in both ways. From $135=9\cdot15$ we get $11+12+\dots+19$, and $10a+45=135$ gives $a=9$, so $9+10+\dots+18$. The answer is $135$, choice (D). The choice $45$ fails, because then $a=0$, and $0$ is not positive.`
     },
     "a-23m": {
       kind: "practice", slug: "2023-mbmt-lower-number-theory-1", answer: "1", prompt: "Enter a number.",
@@ -629,7 +629,7 @@ It works in both ways. From $135=9\cdot15$ we get $11+12+\dots+19$, and $10a+45=
     },
     "a-22c": {
       kind: "practice", slug: "2022-cayley-contest-2", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We have $119=7\cdot17$, so it is a multiple of $7$, choice (D). It is odd, so $2$ fails, and it doesn't end in $0$ or $5$. The multiples of $3$ and $11$ next to it are $117$, $120$ and $110$, $121$.`
+      solution: String.raw`We have $119=7\cdot17$, so it is a multiple of $7$, choice (D). It is odd, so $2$ fails, and it does not end in $0$ or $5$. The multiples of $3$ and $11$ next to it are $117$, $120$ and $110$, $121$.`
     },
     "a-99c": {
       kind: "practice", slug: "1999-cayley-contest-2", answer: "E", prompt: "Enter the letter of your choice.",
@@ -637,7 +637,7 @@ It works in both ways. From $135=9\cdot15$ we get $11+12+\dots+19$, and $10a+45=
     },
     "a-09c": {
       kind: "practice", slug: "2009-cayley-contest-8", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Among three consecutive integers there is a multiple of $3$ and an even number. So the product is a multiple of $6$, as in {{ref:ex-51}}. The product $1\cdot2\cdot3=6$ isn't odd and isn't a multiple of $12$, $4$ or $5$. The answer is choice (B).`
+      solution: String.raw`Among three consecutive integers there is a multiple of $3$ and an even number. So the product is a multiple of $6$, as in {{ref:ex-51}}. The product $1\cdot2\cdot3=6$ is not odd and is not a multiple of $12$, $4$ or $5$. The answer is choice (B).`
     },
     "a-03f": {
       kind: "practice", slug: "2003-fermat-contest-15", answer: "D", prompt: "Enter the letter of your choice.",
@@ -671,7 +671,7 @@ The other multiples of $5$ near them are the 8th dot, halfway between, and dots 
       kind: "practice", slug: "2022-mbmt-lower-number-theory-5", answer: "50", prompt: "Enter a number.",
       solution: String.raw`Three of the five numbers are even, so the first and the last are even. Two of them are multiples of $3$. Their distance is $3$, so they are the first and the fourth or the second and the fifth.
 
-The multiple of $11$ is $11$ itself, if the numbers can be so small. The lists that contain $11$ and start with an even number begin with $8$ or $10$. The list $8,9,10,11,12$ contains the multiples $9$ and $12$ of $3$. So it works, and its sum is $5\cdot10=50$. Smaller lists don't contain a multiple of $11$.`
+The multiple of $11$ is $11$ itself, if the numbers can be so small. The lists that contain $11$ and start with an even number begin with $8$ or $10$. The list $8,9,10,11,12$ contains the multiples $9$ and $12$ of $3$. So it works, and its sum is $5\cdot10=50$. Smaller lists do not contain a multiple of $11$.`
     },
     "a-07c": {
       kind: "practice", slug: "2007-cayley-contest-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -683,7 +683,7 @@ The multiple of $11$ is $11$ itself, if the numbers can be so small. The lists t
     },
     "a-01a": {
       kind: "practice", slug: "2001-amc-10-12", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`As in {{ref:ex-51}}, $n$ is a multiple of $6$. Write $n=7m$. Then $6$ divides $7m$ and $6m$, so it also divides $7m-6m=m$. So $n$ is a multiple of $42$, and then of $6$, $14$ and $21$. But $n=5\cdot6\cdot7=210$ isn't a multiple of $28$, because $28\cdot7=196$ and $28\cdot8=224$. The answer is choice (D).`
+      solution: String.raw`As in {{ref:ex-51}}, $n$ is a multiple of $6$. Write $n=7m$. Then $6$ divides $7m$ and $6m$, so it also divides $7m-6m=m$. So $n$ is a multiple of $42$, and then of $6$, $14$ and $21$. But $n=5\cdot6\cdot7=210$ is not a multiple of $28$, because $28\cdot7=196$ and $28\cdot8=224$. The answer is choice (D).`
     },
     "pf-lin": {
       kind: "practice", proof: true,
@@ -713,13 +713,13 @@ The only greater choice is $165=11\cdot15$. It would need the factor $11$ every 
     "c-par": {
       kind: "checkpoint",
       q: String.raw`The sum of $n$ odd numbers is $2026$. What do we know about $n$?`,
-      choices: [String.raw`It is odd.`, String.raw`Nothing, because the numbers aren't known.`, String.raw`It is even.`, String.raw`It is a multiple of $4$.`],
+      choices: [String.raw`It is odd.`, String.raw`Nothing, because the numbers are not known.`, String.raw`It is even.`, String.raw`It is a multiple of $4$.`],
       answer: "C",
-      solution: String.raw`The sum is even, so the number of odd summands is even. The number $n=2$ is possible, for example $1+2025$, so it needn't be a multiple of $4$.`
+      solution: String.raw`The sum is even, so the number of odd summands is even. The number $n=2$ is possible, for example $1+2025$, so it need not be a multiple of $4$.`
     },
     "ex-14": {
       kind: "example", slug: "2014-amc-8-13",
-      title: "What can't happen",
+      title: "What cannot happen",
       solution: String.raw`The number $n^2+m^2$ is even. A square has the same parity as the number itself. So $n+m$ has the same parity as $n^2+m^2$, and it is even. That makes "$n+m$ is odd" impossible, choice (D). The other cases happen: $n=m=2$ and $n=m=1$ both give an even sum of squares.`
     },
     "ex-60": {
@@ -738,7 +738,7 @@ If we take $n=1$, we get a fact that is worth remembering: every odd square leav
     "ex-21s": {
       kind: "example", slug: "2021-columbus-state-tournament-2",
       title: "Signs in a long sum",
-      solution: String.raw`Two conditions are clear. The greatest possible value is $1+2+\dots+n=\frac{n(n+1)}2$, so this must be at least $2021$. And changing a sign doesn't change the parity, so $\frac{n(n+1)}2$ must be odd, like $2021$.
+      solution: String.raw`Two conditions are clear. The greatest possible value is $1+2+\dots+n=\frac{n(n+1)}2$, so this must be at least $2021$. And changing a sign does not change the parity, so $\frac{n(n+1)}2$ must be odd, like $2021$.
 
 The size gives $n\ge64$, because $\frac{63\cdot64}2=2016$ and $\frac{64\cdot65}2=2080$. But $2080$ is even, so $n=64$ fails. For $n=65$ the sum is $2145$, which is odd.
 
@@ -794,7 +794,7 @@ For the other two we need the values. The signs give $3x+5z=\pm8$ or $\pm2$, and
     },
     "b-15a": {
       kind: "practice", slug: "2015-amc-8-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the numbers be $2a+1,2a+3,2a+5,2a+7$. The sum is $8a+16=8(a+2)$, a multiple of $8$. Of the choices only $100$ isn't a multiple of $8$, choice (D). The others work, for example $16=1+3+5+7$.`
+      solution: String.raw`Let the numbers be $2a+1,2a+3,2a+5,2a+7$. The sum is $8a+16=8(a+2)$, a multiple of $8$. Of the choices only $100$ is not a multiple of $8$, choice (D). The others work, for example $16=1+3+5+7$.`
     },
     "b-05a": {
       kind: "practice", slug: "2005-amc-8-8", answer: "E", prompt: "Enter the letter of your choice.",
@@ -806,7 +806,7 @@ For the other two we need the values. The signs give $3x+5z=\pm8$ or $\pm2$, and
     },
     "b-59a": {
       kind: "practice", slug: "1959-ahsme-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sums, differences and products of even integers are even. The quotient $2\div4$ isn't an integer, and we can't divide by $0$. The average of $2$ and $4$ is $3$. So exactly the operations 1, 2 and 3 work, choice (D).`
+      solution: String.raw`Sums, differences and products of even integers are even. The quotient $2\div4$ is not an integer, and we cannot divide by $0$. The average of $2$ and $4$ is $3$. So exactly the operations 1, 2 and 3 work, choice (D).`
     },
     "b-12b": {
       kind: "practice", slug: "2012-amc-10b-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -817,7 +817,7 @@ For the other two we need the values. The signs give $3x+5z=\pm8$ or $\pm2$, and
       problem: String.raw`Show that the sum of the squares of two odd integers is even but never a multiple of $4$. Conclude that such a sum is never a square.`,
       solution: String.raw`Let the numbers be $2a+1$ and $2b+1$. Then
 $$(2a+1)^2+(2b+1)^2=4(a^2+a+b^2+b)+2.$$
-This is $2$ more than a multiple of $4$. So it is even, but $4$ doesn't divide it.
+This is $2$ more than a multiple of $4$. So it is even, but $4$ does not divide it.
 
 Suppose that it is a square $s^2$. Since $s^2$ is even, $s$ is even, say $s=2t$. Then $s^2=4t^2$ is a multiple of $4$, which is impossible. So the sum is never a square.`
     },
@@ -864,11 +864,11 @@ So $a-b=2$. Now $a+b$ has the same parity as $a-b$, so it is $6$ and not $15$. W
     "ex-07b": {
       kind: "example", slug: "2007-amc-10b-24",
       title: "How many of each digit?",
-      solution: String.raw`Use the tests one after the other. For $4$ the last two digits decide. The numbers $49$, $94$ and $99$ aren't multiples of $4$, but $44$ is. So the number ends in $44$.
+      solution: String.raw`Use the tests one after the other. For $4$ the last two digits decide. The numbers $49$, $94$ and $99$ are not multiples of $4$, but $44$ is. So the number ends in $44$.
 
-For $9$ use the digit sum. The nines don't matter. If there are $k$ fours, then $9\mid4k$, so $9\mid k$, because $9\mid9k-8k=k$. There must be at least one $9$, and there must be some fours at the end. So $k\ge9$.
+For $9$ use the digit sum. The nines do not matter. If there are $k$ fours, then $9\mid4k$, so $9\mid k$, because $9\mid9k-8k=k$. There must be at least one $9$, and there must be some fours at the end. So $k\ge9$.
 
-The smallest number has as few digits as possible: nine fours and one $9$, together ten digits. Since the number should be small, the first digits should be fours. The $9$ can't stand in the last two places. So it goes to the third place from the right: $4444444944$. The last four digits are $4944$, choice (C).`
+The smallest number has as few digits as possible: nine fours and one $9$, together ten digits. Since the number should be small, the first digits should be fours. The $9$ cannot stand in the last two places. So it goes to the third place from the right: $4444444944$. The last four digits are $4944$, choice (C).`
     },
     "d-13c": {
       kind: "practice", slug: "2013-cayley-contest-4", answer: "C", prompt: "Enter the letter of your choice.",
@@ -892,7 +892,7 @@ The smallest number has as few digits as possible: nine fours and one $9$, toget
     },
     "d-16b": {
       kind: "practice", slug: "2016-bmmt-individual-6", answer: "2020", prompt: "Enter a number.",
-      solution: String.raw`Let the number be $2000+x$, where $x$ is given by the last two digits. Then $x\mid2000+x$ means $x\mid2000$. The next $x$ after $16$ with this property is $20$, because $17,18,19$ don't divide $2000$. The number is $2020$.`
+      solution: String.raw`Let the number be $2000+x$, where $x$ is given by the last two digits. Then $x\mid2000+x$ means $x\mid2000$. The next $x$ after $16$ with this property is $20$, because $17,18,19$ do not divide $2000$. The number is $2020$.`
     },
     "d-15b": {
       kind: "practice", slug: "2015-bmmt-individual-7", answer: "735", prompt: "Enter a number.",
@@ -920,7 +920,7 @@ The smallest number has as few digits as possible: nine fours and one $9$, toget
     },
     "d-08y": {
       kind: "practice", slug: "2008-calgary-junior-math-contest-4", answer: "2032", prompt: "Enter a number.",
-      solution: String.raw`The number should be divisible by its first and last digits, but not by its second and third digits. Between $2009$ and $2099$ the second digit is $0$, and a number is never divisible by $0$. So we need: the first digit $2$ divides the number, so the last digit is even. The last digit isn't $0$ and divides the number. The third digit doesn't divide it, or it is $0$.
+      solution: String.raw`The number should be divisible by its first and last digits, but not by its second and third digits. Between $2009$ and $2099$ the second digit is $0$, and a number is never divisible by $0$. So we need: the first digit $2$ divides the number, so the last digit is even. The last digit is not $0$ and divides the number. The third digit does not divide it, or it is $0$.
 
 For $200\square$ there is nothing left after $2008$. For $201\square$ the third digit $1$ divides everything. For $202\square$ the third digit $2$ divides every even number. For $203\square$ the last digit must be even, and $3$ must not divide the number: $2032$ is divisible by $2$ and has the digit sum $7$. So it works. The answer is $2032$.`
     },
@@ -969,7 +969,7 @@ There are $2006\div2=1003$ pairs. So the quotient has $1003$ ones and $1002$ zer
     },
     "d-86a": {
       kind: "practice", slug: "1986-ahsme-4", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A counterexample has a digit sum divisible by $6$ but isn't itself divisible by $6$. The digit sum of $33$ is $6$, and $33$ is odd. So $33$ shows that $S$ is false, choice (B). The digit sums of $30$, $40$ and $42$ are $3$, $4$ and $6$, and $42$ is divisible by $6$.`
+      solution: String.raw`A counterexample has a digit sum divisible by $6$ but is not itself divisible by $6$. The digit sum of $33$ is $6$, and $33$ is odd. So $33$ shows that $S$ is false, choice (B). The digit sums of $30$, $40$ and $42$ are $3$, $4$ and $6$, and $42$ is divisible by $6$.`
     },
     "d-12u": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-5", answer: "E", prompt: "Enter the letter of your choice.",
@@ -977,7 +977,7 @@ There are $2006\div2=1003$ pairs. So the quotient has $1003$ ones and $1002$ zer
     },
     "d-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-14", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The digit sum is $1+3+5+8+0+2+3+7=29$, so $3$, $6$ and $9$ fail. The alternating sum from the right is $7-3+2-0+8-5+3-1=11$. So $11$ is a factor, choice (E). For $7$: $13{,}580{,}237=13{,}580{,}000+237$, and $1358=7\cdot194$, but $237=7\cdot33+6$. So $7$ isn't a factor.`
+      solution: String.raw`The digit sum is $1+3+5+8+0+2+3+7=29$, so $3$, $6$ and $9$ fail. The alternating sum from the right is $7-3+2-0+8-5+3-1=11$. So $11$ is a factor, choice (E). For $7$: $13{,}580{,}237=13{,}580{,}000+237$, and $1358=7\cdot194$, but $237=7\cdot33+6$. So $7$ is not a factor.`
     },
     "d-07y": {
       kind: "practice", slug: "2007-calgary-junior-math-contest-8", answer: "5", prompt: "Enter a number.",
@@ -1021,13 +1021,13 @@ This happens when $a+b+2$ is a multiple of $9$, so when $a+b$ is $7$ or $16$. Fo
     },
     "d-21a": {
       kind: "practice", slug: "2021-fall-amc-10a-5", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number can't end in $5$. The digit sum is $5+A$, and it isn't a multiple of $3$, so $A$ isn't $1$ or $7$. For $A=3$ the alternating sum is $3-0+1-2+0-2=0$, so $11$ divides $202103$. Only $A=9$ is left, choice (E).
+      solution: String.raw`The number cannot end in $5$. The digit sum is $5+A$, and it is not a multiple of $3$, so $A$ is not $1$ or $7$. For $A=3$ the alternating sum is $3-0+1-2+0-2=0$, so $11$ divides $202103$. Only $A=9$ is left, choice (E).
 
-The problem says that exactly one digit gives a prime, so we don't have to test $202109$.`
+The problem says that exactly one digit gives a prime, so we do not have to test $202109$.`
     },
     "d-20a": {
       kind: "practice", slug: "2020-amc-8-19", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number has the form $\overline{ababa}$. It is a multiple of $5$, so $a$ is $0$ or $5$. The first digit isn't $0$, so $a=5$. The digit sum $15+2b$ must be a multiple of $3$, so $3\mid2b$ and $3\mid b$. This gives $b=0,3,6,9$. The number of flippy numbers is $4$, choice (B).`
+      solution: String.raw`The number has the form $\overline{ababa}$. It is a multiple of $5$, so $a$ is $0$ or $5$. The first digit is not $0$, so $a=5$. The digit sum $15+2b$ must be a multiple of $3$, so $3\mid2b$ and $3\mid b$. This gives $b=0,3,6,9$. The number of flippy numbers is $4$, choice (B).`
     },
     "d-14l": {
       kind: "practice", slug: "2014-arml-local-individual-2", answer: "4029300", prompt: "Enter a number.",
@@ -1072,7 +1072,7 @@ Divide: $579000=1838\cdot315+30$. So the first multiple after $579000$ is $57900
 
 For $4$ the number $\overline{cd}$ is a multiple of $4$. Since $c$ is odd, $d$ is $2$ or $6$. For $3$ and for $6$ we need $3\mid a+b+c$ and $3\mid a+b+c+d+5+f$. So $3\mid d+5+f$.
 
-If $d=2$, then $3\mid7+f$. But $f$ is $4$ or $6$, and neither fits. If $d=6$, then $3\mid11+f$, so $f=4$. Then $b=2$, and $3\mid a+c+2$. From $1,3,7$ we have $1+3=4$ and $3+7=10$, which work, and $1+7=8$, which doesn't.
+If $d=2$, then $3\mid7+f$. But $f$ is $4$ or $6$, and neither fits. If $d=6$, then $3\mid11+f$, so $f=4$. Then $b=2$, and $3\mid a+c+2$. From $1,3,7$ we have $1+3=4$ and $3+7=10$, which work, and $1+7=8$, which does not.
 
 So $(a,c)$ is $(1,3)$, $(3,1)$, $(3,7)$ or $(7,3)$. There are $4$ numbers.`
     },
@@ -1112,7 +1112,7 @@ This is $7+M-T$. So $M-T$ is $4$ or $-7$. The sum and the difference of $T$ and 
     },
     "ex-91": {
       kind: "example", slug: "1991-ajhsme-9",
-      title: "Don't count them twice",
+      title: "Do not count them twice",
       solution: String.raw`There are $\lfloor\frac{46}3\rfloor=15$ multiples of $3$ and $\lfloor\frac{46}5\rfloor=9$ multiples of $5$. The smallest common multiple is $15$, and there are $\lfloor\frac{46}{15}\rfloor=3$ common multiples: $15,30,45$. So the number is $15+9-3=21$, choice (B). The choice $24$ belongs to somebody who has counted the three numbers twice.`
     },
     "ex-08a": {
@@ -1149,7 +1149,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
     },
     "e-15m": {
       kind: "practice", slug: "2015-mbmt-lower-number-theory-1", answer: "33", prompt: "Enter a number.",
-      solution: String.raw`$\lfloor\frac{200}3\rfloor-\lfloor\frac{99}3\rfloor=66-33=33$. The number $99$ itself doesn't belong to the range.`
+      solution: String.raw`$\lfloor\frac{200}3\rfloor-\lfloor\frac{99}3\rfloor=66-33=33$. The number $99$ itself does not belong to the range.`
     },
     "e-08c": {
       kind: "practice", slug: "2008-cayley-contest-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1157,7 +1157,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
     },
     "e-21p": {
       kind: "practice", slug: "2021-pascal-contest-10", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The common multiples of $5$ and $7$ are the multiples of $35$: $105,140,175,210,245,280$. Those which aren't multiples of $10$ are odd: $105,175,245$. There are $3$, choice (C).`
+      solution: String.raw`The common multiples of $5$ and $7$ are the multiples of $35$: $105,140,175,210,245,280$. Those which are not multiples of $10$ are odd: $105,175,245$. There are $3$, choice (C).`
     },
     "e-11p": {
       kind: "practice", slug: "2011-pascal-contest-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1169,7 +1169,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
     },
     "e-00p": {
       kind: "practice", slug: "2000-pascal-contest-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $2000$ to $3000$ there are $\frac{3000-2000}4+1=251$ multiples of $4$. Of these we take away the multiples of $100$ that aren't multiples of $400$. The multiples of $100$ are $2000,2100,\dots,3000$, eleven numbers. The multiples of $400$ among them are $2000,2400,2800$. So we take away $8$ years. There are $243$ leap years, choice (C).`
+      solution: String.raw`From $2000$ to $3000$ there are $\frac{3000-2000}4+1=251$ multiples of $4$. Of these we take away the multiples of $100$ that are not multiples of $400$. The multiples of $100$ are $2000,2100,\dots,3000$, eleven numbers. The multiples of $400$ among them are $2000,2400,2800$. So we take away $8$ years. There are $243$ leap years, choice (C).`
     },
     "e-17n": {
       kind: "practice", slug: "2017-mbmt-lower-number-theory-7", answer: "3", prompt: "Enter a number.",
@@ -1199,7 +1199,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
     },
     "e-03l": {
       kind: "practice", slug: "2003-lehigh-math-contest-7", answer: "128", prompt: "Enter a number.",
-      solution: String.raw`$\lfloor\frac{1000}7\rfloor-\lfloor\frac{100}7\rfloor=142-14=128$. The numbers $100$ and $1000$ aren't multiples of $7$, so it doesn't matter whether they belong to the range.`
+      solution: String.raw`$\lfloor\frac{1000}7\rfloor-\lfloor\frac{100}7\rfloor=142-14=128$. The numbers $100$ and $1000$ are not multiples of $7$, so it does not matter whether they belong to the range.`
     },
     "e-81a": {
       kind: "practice", slug: "1981-ahsme-7", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1211,7 +1211,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
     },
     "e-15u": {
       kind: "practice", slug: "2015-utah-state-math-contest-junior-15", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Whether a number is divisible by $2$, $3$ or $5$ doesn't change when we add $30$. So look at a block of $30$. The numbers without the factors $2,3,5$ are $1,7,11,13,17,19,23,29$, eight numbers.
+      solution: String.raw`Whether a number is divisible by $2$, $3$ or $5$ does not change when we add $30$. So look at a block of $30$. The numbers without the factors $2,3,5$ are $1,7,11,13,17,19,23,29$, eight numbers.
 
 We have $1000=33\cdot30+10$. The $33$ blocks give $33\cdot8=264$. The numbers $991,\dots,1000$ behave like $1,\dots,10$, and there we find $1$ and $7$. The total is $266$, choice (B).`
     },
@@ -1237,7 +1237,7 @@ We have $1000=33\cdot30+10$. The $33$ blocks give $33\cdot8=264$. The numbers $9
     },
     "e-26a": {
       kind: "practice", slug: "2026-amc-8-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first two digits don't matter for the factor $4$, so look at the last two. The tens digit is even, so the number formed by the tens is a multiple of $20$, and this is a multiple of $4$. So only the units digit matters: it must be $0$, $4$ or $8$. These are $3$ of the $5$ even digits, each equally often. The fraction is $\frac35$, choice (D).`
+      solution: String.raw`The first two digits do not matter for the factor $4$, so look at the last two. The tens digit is even, so the number formed by the tens is a multiple of $20$, and this is a multiple of $4$. So only the units digit matters: it must be $0$, $4$ or $8$. These are $3$ of the $5$ even digits, each equally often. The fraction is $\frac35$, choice (D).`
     },
     "e-64a": {
       kind: "practice", slug: "1964-ahsme-16", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1282,11 +1282,11 @@ The repaired statement is weaker than the claim, but it is true, and we know exa
     },
     "f-09f": {
       kind: "practice", slug: "2009-fermat-contest-13", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number $x+1$ divides $6$. The number $6$ has the divisors $\pm1,\pm2,\pm3,\pm6$. So there are $8$ values, choice (A). The minus sign in the numerator doesn't change this.`
+      solution: String.raw`The number $x+1$ divides $6$. The number $6$ has the divisors $\pm1,\pm2,\pm3,\pm6$. So there are $8$ values, choice (A). The minus sign in the numerator does not change this.`
     },
     "f-04c": {
       kind: "practice", slug: "2004-columbus-state-tournament-10", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We have $\frac12+\frac13=\frac56$. So $\frac1n$ must be $\frac16$, because $0<\frac1n\le1$ allows only the sum $1$. So $n=6$. Then (A) to (D) are true, but $6$ isn't prime. The answer is choice (E).`
+      solution: String.raw`We have $\frac12+\frac13=\frac56$. So $\frac1n$ must be $\frac16$, because $0<\frac1n\le1$ allows only the sum $1$. So $n=6$. Then (A) to (D) are true, but $6$ is not prime. The answer is choice (E).`
     },
     "f-25p": {
       kind: "practice", slug: "2025-pascal-contest-21", answer: "28", prompt: "Enter a number.",
@@ -1327,7 +1327,7 @@ is an integer. So $n+1$ is one of the divisors $2,3,4,6,12$ of $12$. (The diviso
     },
     "f-05u": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-11", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the class have $n$ students. A quarter of them play poker, so $4\mid n$. On that day $n-7$ students came, and a fifth of them play, so $5\mid n-7$. Then $n-7$ ends in $0$ or $5$, so $n$ ends in $7$ or $2$. Since $n$ is a multiple of $4$ between $15$ and $40$, it is $32$. (The numbers $17,22,27,37$ aren't multiples of $4$.) So $25$ students came, and $5$ of them play poker, choice (C).`
+      solution: String.raw`Let the class have $n$ students. A quarter of them play poker, so $4\mid n$. On that day $n-7$ students came, and a fifth of them play, so $5\mid n-7$. Then $n-7$ ends in $0$ or $5$, so $n$ ends in $7$ or $2$. Since $n$ is a multiple of $4$ between $15$ and $40$, it is $32$. (The numbers $17,22,27,37$ are not multiples of $4$.) So $25$ students came, and $5$ of them play poker, choice (C).`
     },
     "f-92a": {
       kind: "practice", slug: "1992-ahsme-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1356,7 +1356,7 @@ The divisors of $20$ are $1,2,4,5,10,20$. We need $k^2=0,1,3,4,9,19$. The square
     },
     "r-22m": {
       kind: "practice", slug: "2022-mbmt-lower-number-theory-3", answer: "97", prompt: "Enter a number.",
-      solution: String.raw`Go down from $99$: it is a multiple of $3$. The number $98$ is even. The number $97$ is odd, doesn't end in $5$, and has the digit sum $16$. So the answer is $97$.`
+      solution: String.raw`Go down from $99$: it is a multiple of $3$. The number $98$ is even. The number $97$ is odd, does not end in $5$, and has the digit sum $16$. So the answer is $97$.`
     },
     "r-spec": {
       kind: "practice", answer: "17", prompt: "Enter a number.",
@@ -1381,7 +1381,7 @@ The divisors of $20$ are $1,2,4,5,10,20$. We need $k^2=0,1,3,4,9,19$. The square
       hints: [String.raw`What do the last three digits have to do?`],
       solution: String.raw`The powers of $10$ help: $10^k$ is a multiple of $2^k$. So the last $k$ digits decide about the factor $2^k$. We build the number from the right, and in each step one digit $1$ or $2$ is possible.
 
-For $2$ the last digit is $2$. For $4$: $12$, because $22$ isn't a multiple of $4$. For $8$: $112=8\cdot14$ and $212=8\cdot26+4$, so $112$. For $16$: $112=16\cdot7$, so we must add a multiple of $16$. This is $2000$ and not $1000$. So $2112$. For $32$: $2112=32\cdot66$, and $10000=32\cdot312+16$, so we add $20000$: $22112$. For $64$: $22112=64\cdot345+32$, and $100000=64\cdot1562+32$, so $122112$ works. For $128$: $122112=128\cdot954$, so we add $2000000=128\cdot15625$. The number is $2122112$.
+For $2$ the last digit is $2$. For $4$: $12$, because $22$ is not a multiple of $4$. For $8$: $112=8\cdot14$ and $212=8\cdot26+4$, so $112$. For $16$: $112=16\cdot7$, so we must add a multiple of $16$. This is $2000$ and not $1000$. So $2112$. For $32$: $2112=32\cdot66$, and $10000=32\cdot312+16$, so we add $20000$: $22112$. For $64$: $22112=64\cdot345+32$, and $100000=64\cdot1562+32$, so $122112$ works. For $128$: $122112=128\cdot954$, so we add $2000000=128\cdot15625$. The number is $2122112$.
 
 The digit sum is $2+1+2+2+1+1+2=11$, choice (B).`
     },
@@ -1391,7 +1391,7 @@ The digit sum is $2+1+2+2+1+1+2=11$, choice (B).`
     },
     "r-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-36", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If a number isn't a multiple of $2$, then it isn't a multiple of $4$ or $6$ either. So only $2$, $3$ and $5$ matter. In a block of $30$ numbers the numbers without these factors are $1,7,11,13,17,19,23,29$. The portion is $\frac8{30}=\frac4{15}$, choice (B).`
+      solution: String.raw`If a number is not a multiple of $2$, then it is not a multiple of $4$ or $6$ either. So only $2$, $3$ and $5$ matter. In a block of $30$ numbers the numbers without these factors are $1,7,11,13,17,19,23,29$. The portion is $\frac8{30}=\frac4{15}$, choice (B).`
     },
     "r-par": {
       kind: "practice", answer: "12", prompt: "Enter a number.",
@@ -1418,7 +1418,7 @@ The number of cases is $3+4+2+4+2+2+2+3+1=23$.`
       kind: "practice", slug: "2023-hmmt-november-general-3", answer: "72", prompt: "Enter a number.",
       solution: String.raw`The alternating digit sum of $\overline{abcd}$ is a multiple of $11$, and so is the digit sum. Let $x=a+c$ and $y=b+d$. Then $11\mid x-y$ and $11\mid x+y$. So $11\mid2x$, and then $11\mid12x-11x$, because $12x$ is a multiple of $2x$. So $11\mid x$, and in the same way $11\mid y$.
 
-Since $x$ and $y$ are at most $18$, they are $0$ or $11$. The digit $a$ isn't $0$, so $x=11$. This has the solutions $a=2,\dots,9$, which are $8$. For $y=0$ there is $1$ solution, and for $y=11$ there are $8$. So the number is $8\cdot9=72$.`
+Since $x$ and $y$ are at most $18$, they are $0$ or $11$. The digit $a$ is not $0$, so $x=11$. This has the solutions $a=2,\dots,9$, which are $8$. For $y=0$ there is $1$ solution, and for $y=11$ there are $8$. So the number is $8\cdot9=72$.`
     },
     "ch-22c": {
       kind: "practice", slug: "2022-columbus-state-tournament-8", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1442,7 +1442,7 @@ This must be a multiple of $101$. The number $10B+A$ is between $0$ and $99$. So
     },
     "ch-10i": {
       kind: "practice", slug: "2010-aime-ii-1", answer: "640", prompt: "Enter a number.",
-      hints: [String.raw`Which digits can't all be used together?`],
+      hints: [String.raw`Which digits cannot all be used together?`],
       solution: String.raw`The digits come from $0,2,4,6,8$, and their sum must be a multiple of $9$. All five have the sum $20$. The sum of some of them is even, so it must be $18$. So we leave out $2$ and use $0,4,6,8$. Four digits are the most that we can have.
 
 The greatest number with these digits is $8640$. Its last two digits $40$ are a multiple of $4$, and its digit sum is $18$. So it is a multiple of $36$. The remainder on division by $1000$ is $640$.`
@@ -1452,7 +1452,7 @@ The greatest number with these digits is $8640$. Its last two digits $40$ are a 
       hints: [String.raw`What happens if two of the three numbers have different parity?`],
       solution: String.raw`Among three integers there are two of the same parity, so at least one of the three brackets is even.
 
-If all three numbers have the same parity, then all three brackets are even, and the product is a multiple of $8$. So exactly one has a different parity. Say $a$ and $b$ have the same parity and $c$ the other one. Then $a+c$ and $b+c$ are odd. The product isn't divisible by $4$ exactly when $4\nmid a+b$.
+If all three numbers have the same parity, then all three brackets are even, and the product is a multiple of $8$. So exactly one has a different parity. Say $a$ and $b$ have the same parity and $c$ the other one. Then $a+c$ and $b+c$ are odd. The product is not divisible by $4$ exactly when $4\nmid a+b$.
 
 Let $a$ and $b$ be odd, from $1,3,5$. The pairs with $4\mid a+b$ are $(1,3),(3,1),(3,5),(5,3)$. So $9-4=5$ pairs are left. Then $c$ is $2$ or $4$, which gives $5\cdot2=10$.
 
@@ -1474,18 +1474,18 @@ So choose the units digit in $4$ ways and the hundreds digit in $8$ ways. Whatev
       hints: [String.raw`If all ten digits are used, which places decide about the factor $8$?`],
       solution: String.raw`A number with ten different digits is greater than every shorter one. So we try to use all ten digits and to start with large ones: $9876543\ldots$ with the digits $0,1,2$ at the end. For the factor $8$ only the last three digits matter.
 
-From $0,1,2$ we can form $012,021,102,120,201,210$. Of these, $120=8\cdot15$ is a multiple of $8$, and $210$ and $201$, which are greater, aren't: $210=8\cdot26+2$, and $201$ is odd.
+From $0,1,2$ we can form $012,021,102,120,201,210$. Of these, $120=8\cdot15$ is a multiple of $8$, and $210$ and $201$, which are greater, are not: $210=8\cdot26+2$, and $201$ is odd.
 
 So the greatest number is $9876543120$, and the remainder is $120$.`
     },
     "ch-06b": {
       kind: "practice", slug: "2006-amc-10b-25", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`If one of the children is $5$, what do the last two digits look like?`],
-      solution: String.raw`The ages are eight different numbers up to $9$, and one of them is $9$. So the ages are all numbers from $1$ to $9$ except one, and this one isn't $9$.
+      solution: String.raw`The ages are eight different numbers up to $9$, and one of them is $9$. So the ages are all numbers from $1$ to $9$ except one, and this one is not $9$.
 
-Suppose that $5$ is one of the ages. At least three of $2,4,6,8$ are ages, too, so the number is divisible by $10$ and ends in $0$. It is also divisible by $4$ or $8$. Then its last two digits are a multiple of $20$. Two digits appear twice each, so the digits are $0,0,x,x$ and the number is $\overline{xx00}$ or $\overline{x0x0}$. The digit sum $2x$ is a multiple of $9$, so $x=9$. The number is $9900$ or $9090$. In the first case Mr. Jones would be $0$ years old. In the second case the last two digits $90$ aren't a multiple of $4$. So both fail.
+Suppose that $5$ is one of the ages. At least three of $2,4,6,8$ are ages, too, so the number is divisible by $10$ and ends in $0$. It is also divisible by $4$ or $8$. Then its last two digits are a multiple of $20$. Two digits appear twice each, so the digits are $0,0,x,x$ and the number is $\overline{xx00}$ or $\overline{x0x0}$. The digit sum $2x$ is a multiple of $9$, so $x=9$. The number is $9900$ or $9090$. In the first case Mr. Jones would be $0$ years old. In the second case the last two digits $90$ are not a multiple of $4$. So both fail.
 
-So $5$ isn't one of the ages, choice (B). The number is then divisible by $1,2,3,4,6,7,8,9$, so by $7\cdot8\cdot9=504$. The multiple $5544=11\cdot504$ has the right form, and Mr. Jones is $44$.`
+So $5$ is not one of the ages, choice (B). The number is then divisible by $1,2,3,4,6,7,8,9$, so by $7\cdot8\cdot9=504$. The multiple $5544=11\cdot504$ has the right form, and Mr. Jones is $44$.`
     },
     "ch-95i": {
       kind: "practice", slug: "1995-aime-8", answer: "85", prompt: "Enter a number.",

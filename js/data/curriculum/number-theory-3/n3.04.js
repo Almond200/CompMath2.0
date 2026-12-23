@@ -13,11 +13,9 @@ A condition that can be checked prime by prime turns a count into a product. A c
 
 Number Theory II proved that $\varphi$, $\tau$ and $\sigma$ are multiplicative, that a divisor sum of a multiplicative function is multiplicative, and that $\sum_{d\mid n}\varphi(d)=n$ (N2.4). Section 1 runs a divisor sum backwards, one prime power at a time, and counts divisors with a prescribed residue. Section 2 reverses a sum over the divisors of every integer up to a bound, which turns it into a sum of floor quotients, and splits that sum at $\sqrt N$. Section 3 counts coprime pairs by sorting all pairs by their gcd. Section 4, an extension, does the same with the Möbius function. Section 5 finds the least integer with a given number of divisors, and shows what a residue condition does to the answer.
 
-### From the earlier chapters
+### What you need
 
 The chapter uses N2.4 throughout, the residues of powers (N2.2) and the bounding of N2.8.4.
-
-### What you need
 
 - A function $f$ on the positive integers is __multiplicative__ when $f(1)=1$ and $f(mn)=f(m)f(n)$ for coprime $m,n$. Then $f$ is known from its values at prime powers.
 - For $n=\prod p_i^{e_i}$: $\tau(n)=\prod(e_i+1)$, $\sigma(n)=\prod\big(1+p_i+\dots+p_i^{e_i}\big)$ and $\varphi(n)=n\prod\left(1-\frac1{p_i}\right)$ (N2.4.1, N2.4.2).
@@ -730,6 +728,7 @@ Each maximum is strict, so $N=2^3\cdot3^2\cdot5\cdot7=2520$ is unique, and its d
     "p-umd26": {
       kind: "practice",
       slug: "2026-umd-hsmc-part-i-18",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`By {{ref:least}}, list the factorizations of $100$ in decreasing order. $5\cdot5\cdot2\cdot2$ gives $2^4\cdot3^4\cdot5\cdot7=45360$, and $5\cdot5\cdot4$ gives $2^4\cdot3^4\cdot5^3=162000$. Every other factorization has a first factor of $10$ or more; the least of those is $10\cdot5\cdot2$, giving $2^9\cdot3^4\cdot5=207360$, and the rest are larger. So the least is $45360$, with five digits: $\boxed{\text{B}}$.`
     },
@@ -816,6 +815,7 @@ So the probability is $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed
     "r-amc16": {
       kind: "practice",
       slug: "2016-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__Divide out.__ The quadruples correspond to $(a,b,c,d)/77$ with gcd $1$ and lcm $m=n/77$. At a prime with exponent $g\ge1$ in $m$, the exponent quadruples in $[0,g]$ with minimum $0$ and maximum $g$ number, by inclusion–exclusion,
 $$(g+1)^4-2g^4+(g-1)^4=2\left(6g^2+1\right),$$
@@ -842,9 +842,9 @@ So $S=80(3+7+11+13+17+19+23)+2000=9440$, and $S/20=\boxed{472}$.`
       answer: "540",
       solution: String.raw`__Splits of $7$.__ $\tau=1$ only at $1$, so the pair $\{\tau(n),\tau(n+1)\}$ is $\{2,5\}$ or $\{3,4\}$.
 
-__$\{2,5\}$.__ A fourth power $p^4$ next to a prime. For odd $p$ both neighbours are even and larger than $2$. So only $16,17$: $n=16$.
+__$\{2,5\}$.__ A fourth power $p^4$ next to a prime. For odd $p$ both neighbors are even and larger than $2$. So only $16,17$: $n=16$.
 
-__$\{3,4\}$.__ A prime square next to $q^3$ or $qr$. Odd squares have even neighbours, which must be $8$ or $2r$. Going up: $9$ ($8$ and $10$), $25$ ($26$), $49$ (no: $48,50$), $121$ ($122$), $169$ (no), $289$ (no), $361$ ($362$). And $4$ has neighbours $3,5$, no.
+__$\{3,4\}$.__ A prime square next to $q^3$ or $qr$. Odd squares have even neighbors, which must be $8$ or $2r$. Going up: $9$ ($8$ and $10$), $25$ ($26$), $49$ (no: $48,50$), $121$ ($122$), $169$ (no), $289$ (no), $361$ ($362$). And $4$ has neighbors $3,5$, no.
 
 __Six least.__ $n=8,9,16,25,121,361$, with sum $\boxed{540}$.`
     },

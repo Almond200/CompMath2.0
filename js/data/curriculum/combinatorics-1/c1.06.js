@@ -6,9 +6,9 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-1/C1.6"] = {
   title: "Statistics, Weighted Averages and Geometric Probability",
   opening: {
-    body: String.raw`Mia and Ben want to meet at the library between $4$ and $5$ o'clock. They forgot to agree on a time. So each of them will come at a random moment of this hour, wait for $15$ minutes and then leave. "We'll wait for a quarter of the hour," says Ben, "so we meet with a chance of $\frac14$." Mia thinks that it's more. If Ben comes in the middle of the hour, she may come up to $15$ minutes before him or up to $15$ minutes after him.
+    body: String.raw`Mia and Ben want to meet at the library between $4$ and $5$ o'clock. They forgot to agree on a time. So each of them will come at a random moment of this hour, wait for $15$ minutes and then leave. "We will wait for a quarter of the hour," says Ben, "so we meet with a chance of $\frac14$." Mia thinks that it is more. If Ben comes in the middle of the hour, she may come up to $15$ minutes before him or up to $15$ minutes after him.
 
-Can we count here? There's no list of moments between $4$ and $5$. There are infinitely many, and each single one has the probability $0$. So we need another way to say "all moments are equally likely". We'll measure lengths and areas instead of counting.
+Can we count here? There is no list of moments between $4$ and $5$. There are infinitely many, and each single one has the probability $0$. So we need another way to say "all moments are equally likely". We will measure lengths and areas instead of counting.
 
 First we look at a question that seems to be quite different, the average of many numbers. But the same thought is behind both of them: what has the same weight? In an average of test scores each student has the same weight, but not each class.
 
@@ -32,18 +32,18 @@ The bars in {{ref:fig:books}} show how often each number occurs. This is called 
 :::definition def-mean | Mean, median, mode and range | the four summaries
 For a list of $n$ numbers
 - the __mean__ or average is the sum divided by $n$,
-- the __median__ is the number in the middle when the list is in order, and for even $n$ it's the mean of the two numbers in the middle,
+- the __median__ is the number in the middle when the list is in order, and for even $n$ it is the mean of the two numbers in the middle,
 - a __mode__ is a number that occurs most often,
 - the __range__ is the largest number minus the smallest one.
 
 :::
 
-For the reading club the mode is $2$ and the range is $5-0=5$. In order, the $10$th and the $11$th numbers are both $2$, because $2+5=7$ students read fewer than two books, and the next six read two. So the median is $2$. For the mean we don't write down all $20$ numbers. We multiply each number by its frequency:
+For the reading club the mode is $2$ and the range is $5-0=5$. In order, the $10$th and the $11$th numbers are both $2$, because $2+5=7$ students read fewer than two books, and the next six read two. So the median is $2$. For the mean we do not write down all $20$ numbers. We multiply each number by its frequency:
 $$\frac{0\cdot2+1\cdot5+2\cdot6+3\cdot4+4\cdot2+5\cdot1}{20}=\frac{42}{20}=2.1.$$
 
 ### The same data with a gap
 
-Suppose that the bar for three books is hidden by a coffee stain. We can still find it in two ways. The other bars have $16$ students, and there are $20$ in all. So $4$ are missing. Or we use the mean: all students read $20\cdot2.1=42$ books, and the other bars have $30$ books. So $12$ books are missing, and at $3$ books each that's $4$ students. Both ways give the same number. If they didn't, one of the reports would be wrong.
+Suppose that the bar for three books is hidden by a coffee stain. We can still find it in two ways. The other bars have $16$ students, and there are $20$ in all. So $4$ are missing. Or we use the mean: all students read $20\cdot2.1=42$ books, and the other bars have $30$ books. So $12$ books are missing, and at $3$ books each that is $4$ students. Both ways give the same number. If they did not, one of the reports would be wrong.
 
 "Mean times number is the sum." This is the main tool for almost all problems with averages.
 
@@ -139,13 +139,13 @@ In a histogram the numbers are put together in intervals. If all intervals have 
     "C1.6.2": {
       body: String.raw`The students of the reading club each read one more book. What happens to the four summaries? All bars of {{ref:fig:books}} move one step to the right. So the mean goes up to $3.1$, and the median and the mode go up to $3$. The range is still $5$.
 
-Now each student tells us how many books are missing to a goal of five. From $x$ books we get $5-x$. The student with the most books now has the smallest number. The order is reversed. The median is $5-2=3$ and the mean is $5-2.1=2.9$. The range is $5-0=5$, as before. It can't be negative.
+Now each student tells us how many books are missing to a goal of five. From $x$ books we get $5-x$. The student with the most books now has the smallest number. The order is reversed. The median is $5-2=3$ and the mean is $5-2.1=2.9$. The range is $5-0=5$, as before. It cannot be negative.
 
 :::theorem thm-trans | Shifting and scaling a list | the rule for shifting and scaling
 If each number $x$ of a list is replaced by $ax+b$, then the mean $m$ becomes $am+b$, the median $M$ becomes $aM+b$, and the range $R$ becomes $|a|\cdot R$.
 :::
 
-For the mean: the new sum is $a$ times the old sum plus $n$ times $b$, and dividing by $n$ gives $am+b$. For the median: if $a>0$, the order stays, and if $a<0$, it's reversed. In both cases the numbers in the middle stay in the middle. For the range: the difference of two numbers $x$ and $y$ becomes $ax-ay$, and $b$ disappears.
+For the mean: the new sum is $a$ times the old sum plus $n$ times $b$, and dividing by $n$ gives $am+b$. For the median: if $a>0$, the order stays, and if $a<0$, it is reversed. In both cases the numbers in the middle stay in the middle. For the range: the difference of two numbers $x$ and $y$ becomes $ax-ay$, and $b$ disappears.
 
 ### Distances from the mean
 
@@ -153,7 +153,7 @@ Look at the lists $2,6,6,6,10$ and $2,2,6,10,10$.
 
 {{fig:dist}}
 
-Both have the mean $6$, the median $6$ and the range $8$. But they aren't equally spread out. In {{ref:fig:dist}} the distances from the mean are $4,0,0,0,4$ in the first list and $4,4,0,4,4$ in the second one. The mean distance is $\frac85$ in the first and $\frac{16}5$ in the second. So the range alone doesn't tell us how the numbers are spread.
+Both have the mean $6$, the median $6$ and the range $8$. But they are not equally spread out. In {{ref:fig:dist}} the distances from the mean are $4,0,0,0,4$ in the first list and $4,4,0,4,4$ in the second one. The mean distance is $\frac85$ in the first and $\frac{16}5$ in the second. So the range alone does not tell us how the numbers are spread.
 
 If we add the distances with a sign, plus for numbers above the mean and minus for numbers below it, we always get $0$.
 
@@ -210,7 +210,7 @@ The sum of all $x$ is $nm$, and we subtract $m$ exactly $n$ times. So a number f
 {{item:pf-median}}`
     },
     "C1.6.3": {
-      body: String.raw`A traffic light is green for $25$ seconds and then not green for $35$ seconds. We come at a random moment. Then the light is green with the probability $\frac{25}{60}$. We didn't count moments. We compared two lengths of time.
+      body: String.raw`A traffic light is green for $25$ seconds and then not green for $35$ seconds. We come at a random moment. Then the light is green with the probability $\frac{25}{60}$. We did not count moments. We compared two lengths of time.
 
 "A point is chosen at random on a segment" means that two parts with the same length have the same probability, wherever they are. "A point is chosen at random in a region" means the same for parts with the same area.
 
@@ -221,11 +221,11 @@ If a point is chosen uniformly in a region of the plane, then the probability th
 $$\frac{\text{area of this part}}{\text{area of the region}}.$$
 :::
 
-A single point has the length $0$. So the point $\frac12$ is chosen with the probability $0$, though it isn't impossible. In the same way a line or a curve in a region has the area $0$. So it doesn't matter whether the border belongs to a part. "$x<1$" and "$x\le1$" have the same probability.
+A single point has the length $0$. So the point $\frac12$ is chosen with the probability $0$, though it is not impossible. In the same way a line or a curve in a region has the area $0$. So it does not matter whether the border belongs to a part. "$x<1$" and "$x\le1$" have the same probability.
 
 ### Find the border first
 
-In most problems the condition isn't given as a region. We ask: where is the condition just fulfilled? These points form the border. Then we find out on which side of it the good points are.
+In most problems the condition is not given as a region. We ask: where is the condition just fulfilled? These points form the border. Then we find out on which side of it the good points are.
 
 {{item:ex-07}}
 
@@ -304,9 +304,9 @@ They meet if $|x-y|\le15$. To see the region, we first fix Mia's time.
 - If $x=30$, he may come from $15$ to $45$.
 - If $x=60$, he may come from $45$ to $60$.
 
-In {{ref:fig:slices}} these are vertical segments. Their ends lie on the lines $y=x+15$ and $y=x-15$, but they are cut off at $0$ and at $60$. The good region is a band around the diagonal. What's left is easier to measure: two right triangles with the legs $45$. Together they make a square with the side $45$. So the probability is
+In {{ref:fig:slices}} these are vertical segments. Their ends lie on the lines $y=x+15$ and $y=x-15$, but they are cut off at $0$ and at $60$. The good region is a band around the diagonal. What is left is easier to measure: two right triangles with the legs $45$. Together they make a square with the side $45$. So the probability is
 $$\frac{60^2-45^2}{60^2}=1-\left(\frac34\right)^2=\frac7{16}.$$
-Mia was right. It's much more than $\frac14$, and still a little less than one half.
+Mia was right. It is much more than $\frac14$, and still a little less than one half.
 
 :::theorem thm-meet | Two random times | the meeting rule
 Two numbers are chosen uniformly and independently between $0$ and $L$. For $0\le w\le L$ the probability that they differ by at most $w$ is
@@ -317,9 +317,9 @@ The proof is the same: the points with $|x-y|>w$ form two right triangles with t
 
 ### Is the area allowed?
 
-The rule needs both words, "uniformly" and "independently". Suppose Mia and Ben come by the same bus, but the bus comes at a random time. Then each of the two times is uniform. But the point $(x,y)$ always lies on the diagonal of the square, and they always meet. The area of the diagonal is $0$. So the area tells us nothing here, because the two times aren't independent.
+The rule needs both words, "uniformly" and "independently". Suppose Mia and Ben come by the same bus, but the bus comes at a random time. Then each of the two times is uniform. But the point $(x,y)$ always lies on the diagonal of the square, and they always meet. The area of the diagonal is $0$. So the area tells us nothing here, because the two times are not independent.
 
-Or suppose Ben comes in the first half hour with the probability $\frac23$ and in the second one with $\frac13$. Then the lower half of the square has more weight than the upper half. We'd have to find the probability in each half and use the weights $\frac23$ and $\frac13$.
+Or suppose Ben comes in the first half hour with the probability $\frac23$ and in the second one with $\frac13$. Then the lower half of the square has more weight than the upper half. We would have to find the probability in each half and use the weights $\frac23$ and $\frac13$.
 
 {{item:c-meet}}
 
@@ -378,7 +378,7 @@ Or suppose Ben comes in the first half hour with the probability $\frac23$ and i
 - An average before and after something is added or removed: write down both sums.
 - "The largest possible value" in a list with a given mean: make all other numbers as small as allowed.
 - A median: write the list in order with letters, and mark what lies in the middle.
-- "Closer to", "at most … away", "the angle is obtuse": find the border first. It's a perpendicular bisector, a circle or an angle bisector.
+- "Closer to", "at most … away", "the angle is obtuse": find the border first. It is a perpendicular bisector, a circle or an angle bisector.
 - A coin or a disk that falls at random: follow its center.
 - Two people who come at random times: a square and a band.
 
@@ -388,12 +388,12 @@ Or suppose Ben comes in the first half hour with the probability $\frac23$ and i
 - Solving a median problem in one case and forgetting to check whether the solution belongs to it.
 - Adding the shift to the range.
 - Comparing distances instead of areas.
-- Using areas when the two numbers aren't independent or aren't uniform.
+- Using areas when the two numbers are not independent or are not uniform.
 - Forgetting that a band is cut off at the sides of the square.
 
 ### Where this goes next
 
-We used weights to find the mean of a list. If a result is random, the probabilities are the weights, and the mean becomes a number that we expect before the experiment. That's the __expected value__ in Chapter C1.7.`
+We used weights to find the mean of a list. If a result is random, the probabilities are the weights, and the mean becomes a number that we expect before the experiment. That is the __expected value__ in Chapter C1.7.`
   },
   items: {
     "c-open": {
@@ -419,14 +419,14 @@ With one more score of $11$: $nm+11=(n+1)(m+1)$, so $11=n+m+1$ and $n+m=10$.
 
 With three more: $nm+33=(n+3)(m+2)$, so $33=2n+3m+6$ and $2n+3m=27$.
 
-We subtract $2(n+m)=20$ from the second equation and get $m=7$. Then $n=3$, and it fits: $21+11=32=4\cdot8$, and $21+33=54=6\cdot9$. That's choice (D).`
+We subtract $2(n+m)=20$ from the second equation and get $m=7$. Then $n=3$, and it fits: $21+11=32=4\cdot8$, and $21+33=54=6\cdot9$. That is choice (D).`
     },
     "ex-19": {
       kind: "example", slug: "2019-amc-10b-13",
       title: "The median needs cases",
       solution: String.raw`The mean is $\frac{35+x}5$. The median depends on the place of $x$ in the order.
 - If $x\le6$, the median is $6$. Then $35+x=30$ and $x=-5$, which fits.
-- If $6<x<8$, the median is $x$. Then $35+x=5x$ and $x=8.75$, which doesn't lie between $6$ and $8$.
+- If $6<x<8$, the median is $x$. Then $35+x=5x$ and $x=8.75$, which does not lie between $6$ and $8$.
 - If $x\ge8$, the median is $8$. Then $35+x=40$ and $x=5$, which is less than $8$.
 
 So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to check whether the solution belongs to the case.`
@@ -436,7 +436,7 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
       q: String.raw`In a school, the mean height of the girls is $150$ cm and the mean height of the boys is $160$ cm. The mean height of all students is $156$ cm. Which statement is true?`,
       choices: [String.raw`There are as many girls as boys.`, String.raw`There are more girls than boys.`, String.raw`$60\%$ of the students are boys.`, String.raw`$56\%$ of the students are boys.`],
       answer: "C",
-      solution: String.raw`Let $s$ be the share of the boys. Then $150(1-s)+160s=156$, so $10s=6$ and $s=0.6$. The mean of all is closer to $160$, so there must be more boys. The $6$ in $156$ is six tenths of the way from $150$ to $160$, so it isn't $56\%$.`
+      solution: String.raw`Let $s$ be the share of the boys. Then $150(1-s)+160s=156$, so $10s=6$ and $s=0.6$. The mean of all is closer to $160$, so there must be more boys. The $6$ in $156$ is six tenths of the way from $150$ to $160$, so it is not $56\%$.`
     },
     "a-23p": {
       kind: "practice", slug: "2023-pascal-contest-23", answer: "59", prompt: "Enter a number.",
@@ -499,11 +499,11 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-16x": {
       kind: "practice", slug: "2016-amc-10a-7", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The mean is $x$, so $540+x=7x$ and $x=90$. In order the list is $40,50,60,90,90,100,200$. Its median and its mode are $90$, too. That's choice (D).`
+      solution: String.raw`The mean is $x$, so $540+x=7x$ and $x=90$. In order the list is $40,50,60,90,90,100,200$. Its median and its mode are $90$, too. That is choice (D).`
     },
     "a-12": {
       kind: "practice", slug: "2012-amc-8-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Six occurs twice and all other given numbers once. If the mode is unique, it's $6$. So the mean is $6$: $31+x=42$ and $x=11$. The median of $3,4,5,6,6,7,11$ is $6$, too. That's choice (D).`
+      solution: String.raw`Six occurs twice and all other given numbers once. If the mode is unique, it is $6$. So the mean is $6$: $31+x=42$ and $x=11$. The median of $3,4,5,6,6,7,11$ is $6$, too. That is choice (D).`
     },
     "a-01": {
       kind: "practice", slug: "2001-amc-10-16", answer: "D", prompt: "Enter the letter of your choice.",
@@ -515,7 +515,7 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-17b": {
       kind: "practice", slug: "2017-bmt-analysis-1", answer: "3", prompt: "Enter a number.",
-      solution: String.raw`The sum of the scores is $30$. If $k$ students have $7$ and the others at least $1$, then $7k+(10-k)\le30$. So $6k\le20$ and $k\le3$. With $k=3$ the other seven students must have $9$ points together, and that's possible. So $3$.`
+      solution: String.raw`The sum of the scores is $30$. If $k$ students have $7$ and the others at least $1$, then $7k+(10-k)\le30$. So $6k\le20$ and $k\le3$. With $k=3$ the other seven students must have $9$ points together, and that is possible. So $3$.`
     },
     "a-02h": {
       kind: "practice", slug: "2002-hmmt-february-algebra-1", answer: "18", prompt: "Enter a number.",
@@ -535,16 +535,16 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-00": {
       kind: "practice", slug: "2000-amc-8-23", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sum of the first four is $20$ and the sum of the last four is $32$. The common number is in both, so $52$ is the sum of all seven plus this number. The sum of all seven is $7\cdot6\frac47=46$. So it's $6$, choice (B).`
+      solution: String.raw`The sum of the first four is $20$ and the sum of the last four is $32$. The common number is in both, so $52$ is the sum of all seven plus this number. The sum of all seven is $7\cdot6\frac47=46$. So it is $6$, choice (B).`
     },
     "a-86": {
       kind: "practice", slug: "1986-ahsme-15", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The result is $\frac12\left(\frac{x+y}2+z\right)=\frac14x+\frac14y+\frac12z$. The largest number has the weight $\frac12$ and not $\frac13$. The difference to $A$ is $\frac{2z-x-y}{12}$, which is positive. So it's always too large, choice (C).`
+      solution: String.raw`The result is $\frac12\left(\frac{x+y}2+z\right)=\frac14x+\frac14y+\frac12z$. The largest number has the weight $\frac12$ and not $\frac13$. The difference to $A$ is $\frac{2z-x-y}{12}$, which is positive. So it is always too large, choice (C).`
     },
     "a-04b": {
       kind: "practice", slug: "2004-amc-12b-11", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How far above and below the mean are the scores? The distances above and below must balance.`],
-      solution: String.raw`Five students are $24$ points above the mean, $120$ points together. Each other student is at most $16$ points below it. So there must be at least $\frac{120}{16}=7.5$ other students, which means at least $8$. Eight students with a mean of $61$ are possible, since they're $15$ below. So $5+8=13$, choice (D).`
+      solution: String.raw`Five students are $24$ points above the mean, $120$ points together. Each other student is at most $16$ points below it. So there must be at least $\frac{120}{16}=7.5$ other students, which means at least $8$. Eight students with a mean of $61$ are possible, since they are $15$ below. So $5+8=13$, choice (D).`
     },
     "a-97": {
       kind: "practice", slug: "1997-ahsme-11", answer: "D", prompt: "Enter the letter of your choice.",
@@ -553,8 +553,8 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-19": {
       kind: "practice", slug: "2019-amc-10a-12", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Find the median first. Then ask how the mean compares with it, and for that you don't need to calculate it exactly.`],
-      solution: String.raw`The median is the $183$rd value. The values up to $15$ are $12\cdot15=180$, so it's $16$. The modes are $1,2,\dots,28$, and their median is $d=14.5$.
+      hints: [String.raw`Find the median first. Then ask how the mean compares with it, and for that you do not need to calculate it exactly.`],
+      solution: String.raw`The median is the $183$rd value. The values up to $15$ are $12\cdot15=180$, so it is $16$. The modes are $1,2,\dots,28$, and their median is $d=14.5$.
 
 If all numbers from $1$ to $31$ occurred $12$ times, the mean would be $16$. But some of the values $29$, $30$ and $31$ are missing, so $\mu<16$. The values $1$ to $28$ alone have the mean $14.5$, and the larger ones raise it, so $\mu>14.5$. So $d<\mu<M$, choice (E).`
     },
@@ -570,7 +570,7 @@ If all numbers from $1$ to $31$ occurred $12$ times, the mean would be $16$. But
     "a-14": {
       kind: "practice", slug: "2014-amc-8-24", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The median is the mean of the $50$th and the $51$st number. How small can the first $49$ be?`],
-      solution: String.raw`We make the first $49$ numbers as small as possible, all $1$. Then $203$ cans are left for the other $51$ customers. Let the $50$th number be $p$ and the $51$st be $q$. The last $50$ numbers are at least $q$, so $p+50q\le203$. For $q=4$ this gives $p\le3$. For $q\le3$ we have $p\le3$. So the median is at most $\frac{3+4}2=3.5$, choice (C), and it's reached with $3$ and fifty times $4$.`
+      solution: String.raw`We make the first $49$ numbers as small as possible, all $1$. Then $203$ cans are left for the other $51$ customers. Let the $50$th number be $p$ and the $51$st be $q$. The last $50$ numbers are at least $q$, so $p+50q\le203$. For $q=4$ this gives $p\le3$. For $q\le3$ we have $p\le3$. So the median is at most $\frac{3+4}2=3.5$, choice (C), and it is reached with $3$ and fifty times $4$.`
     },
     "pf-between": {
       kind: "practice", proof: true,
@@ -594,14 +594,14 @@ The list $7,7,12,12,12$ has the sum $50$ and the median $12$, and its range is $
 
 The new median is $m+10$. So $d$ and $e$ are at least $m+10$, which is more than $m$. The mode $32$ must occur at least twice. If $b$ and $m$ were $32$, the sum would be more than $110$. So $d=e=32$. The sum gives $b+m=110-10-64=36$.
 
-If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, so it's $b$. So $b=m-4$, and $2m-4=36$. This gives $m=20$, choice (E). The list is $10,16,20,32,32$.`
+If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, so it is $b$. So $b=m-4$, and $2m-4=36$. This gives $m=20$, choice (E). The list is $10,16,20,32,32$.`
     },
     "c-spread": {
       kind: "checkpoint",
       q: String.raw`In a list of ten temperatures in degrees Celsius the mean is $20$ and the range is $15$. In degrees Fahrenheit, each number $x$ becomes $1.8x+32$. What are the mean and the range of the new list?`,
       choices: [String.raw`mean $68$, range $59$`, String.raw`mean $68$, range $27$`, String.raw`mean $36$, range $27$`, String.raw`mean $68$, range $15$`],
       answer: "B",
-      solution: String.raw`The mean becomes $1.8\cdot20+32=68$. In the range the $32$ cancels, so it's $1.8\cdot15=27$. If we also add $32$ to the range, we get $59$, but a shift doesn't change distances.`
+      solution: String.raw`The mean becomes $1.8\cdot20+32=68$. In the range the $32$ cancels, so it is $1.8\cdot15=27$. If we also add $32$ to the range, we get $59$, but a shift does not change distances.`
     },
     "b-55": {
       kind: "practice", slug: "1955-ahsme-3", answer: "B", prompt: "Enter the letter of your choice.",
@@ -617,7 +617,7 @@ If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, 
     },
     "b-71": {
       kind: "practice", slug: "1971-ahsme-16", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If we add the mean itself to a list, it's a number at distance $0$ from the point of balance. So the mean stays the same, and the ratio is $1:1$, choice (A).`
+      solution: String.raw`If we add the mean itself to a list, it is a number at distance $0$ from the point of balance. So the mean stays the same, and the ratio is $1:1$, choice (A).`
     },
     "b-own": {
       kind: "practice", answer: "-8", prompt: "Enter a number.",
@@ -626,15 +626,15 @@ If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, 
     },
     "b-17": {
       kind: "practice", slug: "2017-amc-12b-5", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$Q_3-Q_1=10$, so the limits are $33-15=18$ and $43+15=58$. Only $6$ lies outside of them. So there's one outlier, choice (B).`
+      solution: String.raw`$Q_3-Q_1=10$, so the limits are $33-15=18$ and $43+15=58$. Only $6$ lies outside of them. So there is one outlier, choice (B).`
     },
     "b-18u": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-32", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Three different integers are below $50$, so the lowest score is at most $47$. So the highest one is at most $47+20=67$, choice (D). It's possible with $47,48,49,50,51,52,67$.`
+      solution: String.raw`Three different integers are below $50$, so the lowest score is at most $47$. So the highest one is at most $47+20=67$, choice (D). It is possible with $47,48,49,50,51,52,67$.`
     },
     "b-22": {
       kind: "practice", slug: "2022-amc-8-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $2+3+1+1=7$ scores of $85$ or more. For the median $85$ the two scores in the middle must have the sum $170$. If both are $85$, at least $11$ scores must be $85$ or more, so four students with $80$ points must get extra points. That's enough. The middle scores $80$ and $90$ would need ten scores of at least $90$, which takes even more students. So $4$, choice (C).`
+      solution: String.raw`There are $2+3+1+1=7$ scores of $85$ or more. For the median $85$ the two scores in the middle must have the sum $170$. If both are $85$, at least $11$ scores must be $85$ or more, so four students with $80$ points must get extra points. That is enough. The middle scores $80$ and $90$ would need ten scores of at least $90$, which takes even more students. So $4$, choice (C).`
     },
     "b-18a": {
       kind: "practice", slug: "2018-amc-8-13", answer: "A", prompt: "Enter the letter of your choice.",
@@ -642,7 +642,7 @@ If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, 
     },
     "b-12": {
       kind: "practice", slug: "2012-amc-8-22", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The median is the $5$th of nine numbers. If the three unknown numbers are all below $2$, it's $3$. If they are all above $14$, it's $9$. It can't be smaller or larger. Each integer between can be the median: $4$ and $6$ with a suitable number of small ones, and $5$, $7$, $8$ if we put them in the set. So $3,4,\dots,9$, seven values, choice (D).`
+      solution: String.raw`The median is the $5$th of nine numbers. If the three unknown numbers are all below $2$, it is $3$. If they are all above $14$, it is $9$. It cannot be smaller or larger. Each integer between can be the median: $4$ and $6$ with a suitable number of small ones, and $5$, $7$, $8$ if we put them in the set. So $3,4,\dots,9$, seven values, choice (D).`
     },
     "b-10": {
       kind: "practice", slug: "2010-amc-10b-17", answer: "B", prompt: "Enter the letter of your choice.",
@@ -651,14 +651,14 @@ If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, 
     "b-23": {
       kind: "practice", slug: "2023-amc-8-20", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The range is now $25$. Which new number makes it $50$, and what is allowed for the other one then?`],
-      solution: String.raw`The range must be $50$. For a large sum we add $53$, so the range is $53-3$. The median must stay $8$, so the other number is at most $8$. It can't be $8$, because then $8$ would occur as often as $3$. So it's at most $7$, and the sum is $60$, choice (D). If instead we use a negative number to make the range larger, the sum is smaller.`
+      solution: String.raw`The range must be $50$. For a large sum we add $53$, so the range is $53-3$. The median must stay $8$, so the other number is at most $8$. It cannot be $8$, because then $8$ would occur as often as $3$. So it is at most $7$, and the sum is $60$, choice (D). If instead we use a negative number to make the range larger, the sum is smaller.`
     },
     "b-22m": {
       kind: "practice", slug: "2022-amc-10b-10", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Call the median $M$. Which two numbers are at the top? What's left for the two smallest ones?`],
+      hints: [String.raw`Call the median $M$. Which two numbers are at the top? What is left for the two smallest ones?`],
       solution: String.raw`Let the median be $M$. The mode $M+2$ is larger, so it must be both the fourth and the fifth number. The mean is $M-2$. So the two smallest numbers have the sum $5(M-2)-M-2(M+2)=2M-14$.
 
-The mode occurs twice, so the two smallest must be different. Their sum is at least $1+2=3$, and it's even, so it's at least $4$. So $M\ge9$. The list $1,3,9,11,11$ works. The mode is $11$, choice (D).`
+The mode occurs twice, so the two smallest must be different. Their sum is at least $1+2=3$, and it is even, so it is at least $4$. So $M\ge9$. The list $1,3,9,11,11$ works. The mode is $11$, choice (D).`
     },
     "b-18m": {
       kind: "practice", slug: "2018-amc-10b-14", answer: "D", prompt: "Enter the letter of your choice.",
@@ -673,7 +673,7 @@ The mode occurs twice, so the two smallest must be different. Their sum is at le
       kind: "practice", slug: "2000-amc-10-23", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The mode is $2$, whatever $x$ is. The mean is $\frac{25+x}7$. In order the other numbers are $2,2,2,4,5,10$.
 - $x\le2$: the median is $2$, equal to the mode. Then the progression would have to be constant.
-- $2<x<4$: the median is $x$. If the mean is the largest, it's $2x-2$, so $25+x=14x-14$ and $x=3$. If it's between $2$ and $x$, then $25+x=7\cdot\frac{x+2}2$ gives $x=7.2$, which isn't in this case.
+- $2<x<4$: the median is $x$. If the mean is the largest, it is $2x-2$, so $25+x=14x-14$ and $x=3$. If it is between $2$ and $x$, then $25+x=7\cdot\frac{x+2}2$ gives $x=7.2$, which is not in this case.
 - $x\ge4$: the median is $4$. The mean is at least $\frac{29}7>4$, so it must be $6$, and $x=17$.
 
 The sum is $20$, choice (E).`
@@ -694,9 +694,9 @@ The smallest sum is $75$. So the largest number can be $110-75=35$, choice (E).`
       hints: [String.raw`The mode $8$ occurs at least twice. Is the second or the fourth number an $8$?`],
       solution: String.raw`The sum is $60$. In order the numbers are $a,b,8,d,a+18$. The mode is $8$, so $b=8$ or $d=8$.
 
-If $d=8$, then $2a+b=60-34=26$. But $a$ and $b$ are at most $8$, so $2a+b\le24$. That's impossible.
+If $d=8$, then $2a+b=60-34=26$. But $a$ and $b$ are at most $8$, so $2a+b\le24$. That is impossible.
 
-So $b=8$ and $d=60-16-(2a+18)=26-2a$. Now $a\le8$, and $d\le a+18$ gives $3a\ge8$, so $a\ge3$. The values $a=3,4,\dots,8$ give $d=20,18,\dots,10$. That's $6$ values, choice (B).`
+So $b=8$ and $d=60-16-(2a+18)=26-2a$. Now $a\le8$, and $d\le a+18$ gives $3a\ge8$, so $a\ge3$. The values $a=3,4,\dots,8$ give $d=20,18,\dots,10$. That is $6$ values, choice (B).`
     },
     "pf-median": {
       kind: "practice", proof: true,
@@ -716,7 +716,7 @@ We divide by $n$. The mean is more than $\frac M2$.`
 
 {{fig:light}}
 
-In {{ref:fig:light}} these three intervals don't overlap, because yellow lasts three seconds. So the good part has the length $9$, and the probability is $\frac9{63}=\frac17$, choice (D).`
+In {{ref:fig:light}} these three intervals do not overlap, because yellow lasts three seconds. So the good part has the length $9$, and the probability is $\frac9{63}=\frac17$, choice (D).`
     },
     "ex-02": {
       kind: "example", slug: "2002-amc-12b-18",
@@ -738,14 +738,14 @@ It meets the lower side of the rectangle at $x=\frac53$ and the upper side at $x
     },
     "c-geo": {
       kind: "checkpoint",
-      q: String.raw`A dart hits a round board with radius $10$ at a random point. What is the probability that it's at most $5$ away from the border of the board?`,
+      q: String.raw`A dart hits a round board with radius $10$ at a random point. What is the probability that it is at most $5$ away from the border of the board?`,
       choices: [String.raw`$\frac12$`, String.raw`$\frac14$`, String.raw`$\frac13$`, String.raw`$\frac34$`],
       answer: "D",
       solution: String.raw`The opposite is that the distance from the center is less than $5$. This circle has a quarter of the area. So the probability is $1-\frac14=\frac34$. The answer $\frac12$ compares distances instead of areas. The points at distance $5$ to $10$ from the center have much more room.`
     },
     "d-99": {
       kind: "practice", slug: "1999-amc-8-10", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`It isn't green for $35$ of $60$ seconds: $\frac7{12}$, choice (E).`
+      solution: String.raw`It is not green for $35$ of $60$ seconds: $\frac7{12}$, choice (E).`
     },
     "d-13": {
       kind: "practice", slug: "2013-utah-state-math-contest-senior-28", answer: "D", prompt: "Enter the letter of your choice.",
@@ -757,7 +757,7 @@ It meets the lower side of the rectangle at $x=\frac53$ and the upper side at $x
     },
     "d-14": {
       kind: "practice", slug: "2014-cayley-contest-23", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Bob is $10$ m away from Clarise. He's also $10$ m away from Abe when the three form an equilateral triangle, $60^\circ$ to the left or to the right. Between these directions he's closer to Abe. So $\frac{120}{360}=\frac13$, choice (B).`
+      solution: String.raw`Bob is $10$ m away from Clarise. He is also $10$ m away from Abe when the three form an equilateral triangle, $60^\circ$ to the left or to the right. Between these directions he is closer to Abe. So $\frac{120}{360}=\frac13$, choice (B).`
     },
     "d-15c": {
       kind: "practice", slug: "2015-cayley-contest-23", answer: "E", prompt: "Enter the letter of your choice.",
@@ -808,19 +808,19 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-03c": {
       kind: "practice", slug: "2003-columbus-state-tournament-48", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The square has diagonals $2$ and the area $2$. The line cuts off a quadrilateral with the vertices $\left(-\frac25,\frac35\right)$, $(0,1)$, $(1,0)$ and $\left(\frac45,-\frac15\right)$. Two of its sides lie on parallel lines, $y=x+1$ and $y=x-1$, so it's a trapezoid. Their lengths are $\frac25\sqrt2$ and $\frac15\sqrt2$, and the distance between them is $\sqrt2$. So its area is $\frac12\cdot\frac35\sqrt2\cdot\sqrt2=\frac35$. The probability is $\frac{2-3/5}2=\frac7{10}$, choice (A).`
+      solution: String.raw`The square has diagonals $2$ and the area $2$. The line cuts off a quadrilateral with the vertices $\left(-\frac25,\frac35\right)$, $(0,1)$, $(1,0)$ and $\left(\frac45,-\frac15\right)$. Two of its sides lie on parallel lines, $y=x+1$ and $y=x-1$, so it is a trapezoid. Their lengths are $\frac25\sqrt2$ and $\frac15\sqrt2$, and the distance between them is $\sqrt2$. So its area is $\frac12\cdot\frac35\sqrt2\cdot\sqrt2=\frac35$. The probability is $\frac{2-3/5}2=\frac7{10}$, choice (A).`
     },
     "d-21": {
       kind: "practice", slug: "2021-bmmt-individual-15", answer: "23", prompt: "Enter a number.",
       hints: [String.raw`Which corners have the distance $20\sqrt2$ from $D$? Divide the region around $D$ into simple parts.`],
-      solution: String.raw`The hexagon has the area $20\cdot60+20\cdot20=1600$. The circle around $D$ with the radius $20\sqrt2$ goes through $A$, through $F$ and through the point $G$ on $AB$ with $AG=40$. {{ref:fig:ell}} shows what's inside it: the two squares with the side $20$ at the bottom, half of such a square above, and a sector with $45^\circ$. Their areas are $800+200+\frac18\cdot800\pi=1000+100\pi$. The rest is $600-100\pi$. The probability is $\frac{6-\pi}{16}$, so $a+b+c=6+1+16=23$.
+      solution: String.raw`The hexagon has the area $20\cdot60+20\cdot20=1600$. The circle around $D$ with the radius $20\sqrt2$ goes through $A$, through $F$ and through the point $G$ on $AB$ with $AG=40$. {{ref:fig:ell}} shows what is inside it: the two squares with the side $20$ at the bottom, half of such a square above, and a sector with $45^\circ$. Their areas are $800+200+\frac18\cdot800\pi=1000+100\pi$. The rest is $600-100\pi$. The probability is $\frac{6-\pi}{16}$, so $a+b+c=6+1+16=23$.
 
 {{fig:ell}}`
     },
     "d-10d": {
       kind: "practice", slug: "2010-duke-math-meet-individual-4", answer: "pi/8", prompt: "Enter an exact value.",
       hints: [String.raw`Where is the angle $APB$ exactly a right angle?`],
-      solution: String.raw`The angle is a right angle on the circle with the diameter $AB$ and obtuse inside of it. The half of this circle inside the square is shown in {{ref:fig:semi}}. For the side $1$ its area is $\frac12\pi\cdot\frac14=\frac{\pi}8$. That's the probability.
+      solution: String.raw`The angle is a right angle on the circle with the diameter $AB$ and obtuse inside of it. The half of this circle inside the square is shown in {{ref:fig:semi}}. For the side $1$ its area is $\frac12\pi\cdot\frac14=\frac{\pi}8$. That is the probability.
 
 {{fig:semi}}`
     },
@@ -838,13 +838,13 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-20": {
       kind: "practice", slug: "2020-amc-10a-16", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The pattern repeats, so we look at one unit square. {{ref:fig:lattice}} shows four quarter circles with the radius $d$. Together they have the area $\pi d^2$. So $\pi d^2=\frac12$ and $d^2\approx0.159$. Since $0.4^2=0.16$, $d$ is about $0.4$, choice (B). The quarter circles don't overlap, because $0.4<\frac12$.
+      solution: String.raw`The pattern repeats, so we look at one unit square. {{ref:fig:lattice}} shows four quarter circles with the radius $d$. Together they have the area $\pi d^2$. So $\pi d^2=\frac12$ and $d^2\approx0.159$. Since $0.4^2=0.16$, $d$ is about $0.4$, choice (B). The quarter circles do not overlap, because $0.4<\frac12$.
 
 {{fig:lattice}}`
     },
     "d-18": {
       kind: "practice", slug: "2018-smt-general-23", answer: "pi*sqrt(3)/9", prompt: "Enter an exact value.",
-      solution: String.raw`In {{ref:fig:hex}} each corner has a sector with the angle $120^\circ$ and the radius $1$. The sectors don't overlap, because the side is $2$. Together they have the area $6\cdot\frac{\pi}3=2\pi$. The hexagon has the area $6\cdot\frac{\sqrt3}4\cdot4=6\sqrt3$. So the probability is $\frac{2\pi}{6\sqrt3}=\frac{\pi\sqrt3}9$.
+      solution: String.raw`In {{ref:fig:hex}} each corner has a sector with the angle $120^\circ$ and the radius $1$. The sectors do not overlap, because the side is $2$. Together they have the area $6\cdot\frac{\pi}3=2\pi$. The hexagon has the area $6\cdot\frac{\sqrt3}4\cdot4=6\sqrt3$. So the probability is $\frac{2\pi}{6\sqrt3}=\frac{\pi\sqrt3}9$.
 
 {{fig:hex}}`
     },
@@ -884,7 +884,7 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     "ex-26": {
       kind: "example", slug: "2026-amc-10b-15",
       title: "A rectangle with different sides",
-      solution: String.raw`The equation has a real solution if $u^2-4v^2\ge0$. Since $u$ and $v$ aren't negative, this means $u\ge2v$.
+      solution: String.raw`The equation has a real solution if $u^2-4v^2\ge0$. Since $u$ and $v$ are not negative, this means $u\ge2v$.
 
 The point $(u,v)$ lies in a rectangle with the sides $30$ and $10$. The border $u=2v$ goes from $(0,0)$ to $(20,10)$. The bad points lie above it, in a triangle with the legs $20$ and $10$ and the area $100$. So the probability is $\frac{300-100}{300}=\frac23$, choice (D).`
     },
@@ -904,9 +904,9 @@ choice (E).`
 
 {{fig:round}}
 
-- $a,b<\frac12$: $A+B=0$. We need $a+b<\frac12$. That's half of the small square.
+- $a,b<\frac12$: $A+B=0$. We need $a+b<\frac12$. That is half of the small square.
 - One is less than $\frac12$ and the other one is more: $A+B=1$. The sum lies between $\frac12$ and $\frac32$, so $C=1$ always. These are two whole small squares.
-- $a,b>\frac12$: $A+B=2$. We need $a+b\ge\frac32$. That's half of the small square again.
+- $a,b>\frac12$: $A+B=2$. We need $a+b\ge\frac32$. That is half of the small square again.
 
 In {{ref:fig:round}} the good part is three of the four small squares. So the probability is $\frac34$, choice (E).`
     },
@@ -916,7 +916,7 @@ In {{ref:fig:round}} the good part is three of the four small squares. So the pr
     },
     "e-15": {
       kind: "practice", slug: "2015-mbmt-lower-counting-8", answer: "6/11", prompt: "Enter a fraction.",
-      solution: String.raw`With the probability $\frac12$ Connie's number is more than $1$, and it's the greatest. Otherwise it's uniform between $0$ and $1$ like the other ten, so it's the greatest of eleven with $\frac1{11}$. Together $\frac12+\frac12\cdot\frac1{11}=\frac6{11}$.`
+      solution: String.raw`With the probability $\frac12$ Connie's number is more than $1$, and it is the greatest. Otherwise it is uniform between $0$ and $1$ like the other ten, so it is the greatest of eleven with $\frac1{11}$. Together $\frac12+\frac12\cdot\frac1{11}=\frac6{11}$.`
     },
     "e-11c": {
       kind: "practice", slug: "2011-cayley-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -939,7 +939,7 @@ Together $\frac38+\frac1{16}=\frac7{16}$, choice (D).`
     "e-bus": {
       kind: "practice", answer: "1/6", prompt: "Enter a fraction.",
       problem: String.raw`A bus leaves at a random moment between 8:00 and 8:10. Zoe comes to the bus stop at a random moment between 8:00 and 8:30, independently of the bus. What is the probability that she catches the bus?`,
-      solution: String.raw`Let the bus leave $x$ minutes after 8:00 and let Zoe come $y$ minutes after 8:00. The points form a rectangle with the sides $10$ and $30$. She needs $y\le x$. That's a triangle with the legs $10$ and $10$ and the area $50$. So $\frac{50}{300}=\frac16$.`
+      solution: String.raw`Let the bus leave $x$ minutes after 8:00 and let Zoe come $y$ minutes after 8:00. The points form a rectangle with the sides $10$ and $30$. She needs $y\le x$. That is a triangle with the legs $10$ and $10$ and the area $50$. So $\frac{50}{300}=\frac16$.`
     },
     "e-19": {
       kind: "practice", slug: "2019-bmt-algebra-4", answer: "pi/40", prompt: "Enter an exact value.",
@@ -955,19 +955,19 @@ Together $\frac38+\frac1{16}=\frac7{16}$, choice (D).`
     },
     "e-26": {
       kind: "practice", slug: "2026-amc-12b-14", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If the ends have the $x$-coordinates $a$ and $b$, the midpoint has the $y$-coordinate $\frac{a^2+b^2}2$. So we need $a^2+b^2>4$. In the square with the side $2$ that's everything outside a quarter circle with the radius $2$. The probability is $1-\frac{\pi}4\approx0.2146$, choice (B).`
+      solution: String.raw`If the ends have the $x$-coordinates $a$ and $b$, the midpoint has the $y$-coordinate $\frac{a^2+b^2}2$. So we need $a^2+b^2>4$. In the square with the side $2$ that is everything outside a quarter circle with the radius $2$. The probability is $1-\frac{\pi}4\approx0.2146$, choice (B).`
     },
     "e-21": {
       kind: "practice", slug: "2021-pumac-division-b-combinatorics-2", answer: "67", prompt: "Enter a number.",
       hints: [String.raw`Let Neel come $x$ minutes after 5:30 and Roshan $y$ minutes after 5:40. What is the difference of their times?`],
-      solution: String.raw`Let Neel come $x$ minutes after 5:30 and Roshan $y$ minutes after 5:40, both between $0$ and $60$. The difference is $y+10-x$. They don't meet if $y-x>n-10$ or $x-y>n+10$. These are right triangles with the legs $60-(n-10)=70-n$ and $60-(n+10)=50-n$. Together they may have at most half of the square:
+      solution: String.raw`Let Neel come $x$ minutes after 5:30 and Roshan $y$ minutes after 5:40, both between $0$ and $60$. The difference is $y+10-x$. They do not meet if $y-x>n-10$ or $x-y>n+10$. These are right triangles with the legs $60-(n-10)=70-n$ and $60-(n+10)=50-n$. Together they may have at most half of the square:
 $$(70-n)^2+(50-n)^2\le3600.$$
 With $m=60-n$ this is $(m+10)^2+(m-10)^2=2m^2+200\le3600$, so $m^2\le1700$. The smallest $n$ is $60-10\sqrt{17}$, about $18.8$. So $a+b+c=60-10+17=67$.`
     },
     "e-11p": {
       kind: "practice", slug: "2011-pumac-division-a-combinatorics-3", answer: "35", prompt: "Enter a number.",
       hints: [String.raw`Fix the side of the first point. On which side can the second point be?`],
-      solution: String.raw`The second point lies on the same side with $\frac14$, on the opposite side with $\frac14$ and on a neighboring side with $\frac12$. On the same side the distance is never more than $1$. On the opposite side it's always more than $1$, except for one point. On a neighboring side let $x$ and $y$ be the distances from the common corner. We need $x^2+y^2>1$, which has the probability $1-\frac{\pi}4$. So
+      solution: String.raw`The second point lies on the same side with $\frac14$, on the opposite side with $\frac14$ and on a neighboring side with $\frac12$. On the same side the distance is never more than $1$. On the opposite side it is always more than $1$, except for one point. On a neighboring side let $x$ and $y$ be the distances from the common corner. We need $x^2+y^2>1$, which has the probability $1-\frac{\pi}4$. So
 $$p=\frac14+\frac12\left(1-\frac{\pi}4\right)=\frac34-\frac{\pi}8\approx0.357.$$
 So $\lfloor100p\rfloor=35$.`
     },
@@ -977,7 +977,7 @@ So $\lfloor100p\rfloor=35$.`
     },
     "e-23": {
       kind: "practice", slug: "2023-amc-10b-19", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Whatever direction she hops in, she only needs her distance $x$ from the side of the square in this direction. It's uniform between $0$ and $6$. The length $y$ of the hop is uniform between $0$ and $1$. She lands outside if $y>x$. That's a triangle with the area $\frac12$ in a rectangle with the area $6$. So $\frac1{12}$, choice (B).`
+      solution: String.raw`Whatever direction she hops in, she only needs her distance $x$ from the side of the square in this direction. It is uniform between $0$ and $6$. The length $y$ of the hop is uniform between $0$ and $1$. She lands outside if $y>x$. That is a triangle with the area $\frac12$ in a rectangle with the area $6$. So $\frac1{12}$, choice (B).`
     },
     "e-22": {
       kind: "practice", slug: "2022-smt-discrete-3", answer: "131/243", prompt: "Enter a fraction.",
@@ -988,8 +988,8 @@ For five days we take the complement of "no day or one day": $1-\left(\frac23\ri
     },
     "e-06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-3", answer: "13/48", prompt: "Enter a fraction.",
-      hints: [String.raw`Draw the band and then see where it's cut off.`],
-      solution: String.raw`We measure in hours after 9:00. $A$ is uniform in $[0,5.5]$ and $B$ in $[0.5,3.5]$. The area is $16.5$. They collide if $|A-B|<\frac34$. For a fixed $B$ this is an interval of the length $1.5$. It's cut off only for $B<\frac34$, where $B-\frac34$ is negative. That takes away a triangle with the legs $\frac14$ and the area $\frac1{32}$. So the good area is $3\cdot1.5-\frac1{32}=\frac{143}{32}$, and the probability is $\frac{143}{32\cdot16.5}=\frac{143}{528}=\frac{13}{48}$.`
+      hints: [String.raw`Draw the band and then see where it is cut off.`],
+      solution: String.raw`We measure in hours after 9:00. $A$ is uniform in $[0,5.5]$ and $B$ in $[0.5,3.5]$. The area is $16.5$. They collide if $|A-B|<\frac34$. For a fixed $B$ this is an interval of the length $1.5$. It is cut off only for $B<\frac34$, where $B-\frac34$ is negative. That takes away a triangle with the legs $\frac14$ and the area $\frac1{32}$. So the good area is $3\cdot1.5-\frac1{32}=\frac{143}{32}$, and the probability is $\frac{143}{32\cdot16.5}=\frac{143}{528}=\frac{13}{48}$.`
     },
     "r-05": {
       kind: "practice", slug: "2005-amc-10b-19", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1022,13 +1022,13 @@ For five days we take the complement of "no day or one day": $1-\left(\frac23\ri
 
 (C) If the median of a list is $10$ and we add the number $10$, the median can change.
 
-(D) A point chosen at random on a segment can't be its midpoint, because this has the probability $0$.`,
+(D) A point chosen at random on a segment cannot be its midpoint, because this has the probability $0$.`,
       solution: String.raw`(A) is false: the range is multiplied by $2$. (B) is true: the others now must balance around a smaller number, since the differences from the old mean have a negative sum without it. (C) is false. We can put the new $10$ exactly in the middle of the ordered list, so the median is still $10$. (D) is false. The probability is $0$, but every point can be chosen. The answer is (B).`
     },
     "r-26": {
       kind: "practice", slug: "2026-amc-12a-8", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The two percentages add up to $120\%$. Which one should be as large as possible?`],
-      solution: String.raw`Let $p$ and $q$ be the shares for the AMC 10 and the AMC 12. Their mean is $60\%$, so $p+q=1.2$. The number of students who came is $25p+75q=25(p+q)+50q=30+50q$. It's smallest for the smallest $q$. Since $p\le1$, we have $q\ge0.2$. So the minimum is $40$, choice (C).`
+      solution: String.raw`Let $p$ and $q$ be the shares for the AMC 10 and the AMC 12. Their mean is $60\%$, so $p+q=1.2$. The number of students who came is $25p+75q=25(p+q)+50q=30+50q$. It is smallest for the smallest $q$. Since $p\le1$, we have $q\ge0.2$. So the minimum is $40$, choice (C).`
     },
     "r-07": {
       kind: "practice", slug: "2007-amc-12a-15", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1050,14 +1050,14 @@ For five days we take the complement of "no day or one day": $1-\left(\frac23\ri
     },
     "r-24": {
       kind: "practice", slug: "2024-aime-ii-2", answer: "236", prompt: "Enter a number.",
-      hints: [String.raw`The median isn't in the list. What does this say about the number of items?`],
-      solution: String.raw`If the number of items were odd, the median would be in the list. So it's even. Every other number occurs less often than $9$.
+      hints: [String.raw`The median is not in the list. What does this say about the number of items?`],
+      solution: String.raw`If the number of items were odd, the median would be in the list. So it is even. Every other number occurs less often than $9$.
 
-With three nines the others have the sum $3$. The number of items is even, so there's one more item, $3$, or three more, $1,1,1$. The first list has the median $9$, which is in the list. The second one has two modes.
+With three nines the others have the sum $3$. The number of items is even, so there is one more item, $3$, or three more, $1,1,1$. The first list has the median $9$, which is in the list. The second one has two modes.
 
 A single nine would mean that no other number is in the list, but the sum is $30$. So there are two nines, and the others are different and have the sum $12$.
-- Two others, $a<b$: if $b<9$, the median is $\frac{b+9}2$. So $b$ is odd, and $b>6$, so $b=7$ and $a=5$. The median is $8$. If $b>9$, the median is $9$. That's not allowed.
-- Four others: $1,2,3,6$ or $1,2,4,5$. The medians $4.5$ and $4.5$ aren't integers.
+- Two others, $a<b$: if $b<9$, the median is $\frac{b+9}2$. So $b$ is odd, and $b>6$, so $b=7$ and $a=5$. The median is $8$. If $b>9$, the median is $9$. That is not allowed.
+- Four others: $1,2,3,6$ or $1,2,4,5$. The medians $4.5$ and $4.5$ are not integers.
 - Six different numbers have a sum of at least $21$.
 
 So the list is $5,7,9,9$, and the sum of the squares is $25+49+81+81=236$.`
@@ -1065,9 +1065,9 @@ So the list is $5,7,9,9$, and the sum of the squares is $25+49+81+81=236$.`
     "r-24b": {
       kind: "practice", slug: "2024-amc-10b-15", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`All numbers lie in an interval of the length $7$ that contains $1$ and $7$. Look at the possible sums $x+y+z$.`],
-      solution: String.raw`The six numbers have the sum $24.8$. All nine have the sum $9k$, so $x+y+z$ is $2.2$, $11.2$ or $20.2$. Larger values aren't possible, because no number is more than $8$. The smallest number is $1-s$ and the largest is $8-s$ for some $s$ from $0$ to $1$.
+      solution: String.raw`The six numbers have the sum $24.8$. All nine have the sum $9k$, so $x+y+z$ is $2.2$, $11.2$ or $20.2$. Larger values are not possible, because no number is more than $8$. The smallest number is $1-s$ and the largest is $8-s$ for some $s$ from $0$ to $1$.
 
-Sum $2.2$: then no new number is more than $2.2$, so the largest is $7$ and $x=0$. The fifth number is $2.2$, which isn't an integer.
+Sum $2.2$: then no new number is more than $2.2$, so the largest is $7$ and $x=0$. The fifth number is $2.2$, which is not an integer.
 
 Sum $11.2$: if $x=0$ and no number is over $7$, then $y+z=11.2$ and $y\ge4.2$. The fifth number is the smaller one of $y$ and $5.2$. So $y=5$ and $z=6.2$. If $z=8$, then $x+y=3.2$ and the fifth number is $3.2$. If $x=1-s$ and $z=8-s$ with $0<s<1$, then $y=2.2+2s$. The fifth number is the larger one of $3.2$ and $y$. So $y=4$ and $s=0.9$, which gives $(0.1,4,7.1)$.
 
@@ -1098,7 +1098,7 @@ These terms decrease, and $x_4=2021$. The first three can be $2026,2025,2024$. T
       solution: String.raw`All pages have the sum $1275$. If $k$ sheets are taken, the other $50-2k$ pages have the sum $19(50-2k)$. So the taken pages have $1275-950+38k=325+38k$.
 
 If the sheets before them are $a$, the taken pages are $2a+1$ to $2a+2k$. Their mean is $\frac{4a+2k+1}2$, and their sum is $k(4a+2k+1)$. So $k(4a+2k-37)=325$, and $k$ divides $325=5^2\cdot13$.
-- $k=13$: $4a-11=25$, so $a=9$. That's possible.
+- $k=13$: $4a-11=25$, so $a=9$. That is possible.
 - $k=5$: $4a-27=65$, so $a=23$, but there are only $25$ sheets.
 - $k=1$: $4a-35=325$, so $a=90$, which is too large.
 - $k=25$: all sheets are gone, and no page is left.
@@ -1122,16 +1122,16 @@ This is the triangle with the vertices $(0,0)$, $\left(\frac23,\frac13\right)$ a
     "ch-17": {
       kind: "practice", slug: "2017-amc-10b-25", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Subtract $90$ from all scores. What do you know about the sum of the first six, and about the sum of the first five?`],
-      solution: String.raw`We subtract $90$ from each score, which doesn't change whether the averages are integers. Now we have seven different integers from $1$ to $10$, and the last one is $5$. Let $S$ be the sum of the first six. $6$ divides $S$, and $7$ divides $S+5$. The six numbers aren't $5$, so $S$ lies between $1+2+3+4+6+7=23$ and $4+6+7+8+9+10=44$. The multiples of $6$ are $24$, $30$, $36$ and $42$, and only $30+5$ is a multiple of $7$. So $S=30$.
+      solution: String.raw`We subtract $90$ from each score, which does not change whether the averages are integers. Now we have seven different integers from $1$ to $10$, and the last one is $5$. Let $S$ be the sum of the first six. $6$ divides $S$, and $7$ divides $S+5$. The six numbers are not $5$, so $S$ lies between $1+2+3+4+6+7=23$ and $4+6+7+8+9+10=44$. The multiples of $6$ are $24$, $30$, $36$ and $42$, and only $30+5$ is a multiple of $7$. So $S=30$.
 
-The sum of the first five is a multiple of $5$. So the sixth number is a multiple of $5$, too. It isn't $5$, so it's $10$. The score was $100$, choice (E).`
+The sum of the first five is a multiple of $5$. So the sixth number is a multiple of $5$, too. It is not $5$, so it is $10$. The score was $100$, choice (E).`
     },
     "ch-22": {
       kind: "practice", slug: "2022-amc-10b-23", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`After how many steps can she stop? The increments and the times are independent.`],
       solution: String.raw`After one step the time is less than $1$, so she never stops then. She stops after two steps if $t_1+t_2>1$, which has the probability $\frac12$. Otherwise she makes three steps.
 
-With two steps her position is $x_1+x_2$. It's more than $1$ with $\frac12$. With three steps we need $x_1+x_2+x_3>1$. The points of the unit cube with $x_1+x_2+x_3\le1$ form a pyramid. Its base is a right triangle with the area $\frac12$ and its height is $1$, so its volume is $\frac16$. So the probability is $\frac56$.
+With two steps her position is $x_1+x_2$. It is more than $1$ with $\frac12$. With three steps we need $x_1+x_2+x_3>1$. The points of the unit cube with $x_1+x_2+x_3\le1$ form a pyramid. Its base is a right triangle with the area $\frac12$ and its height is $1$, so its volume is $\frac16$. So the probability is $\frac56$.
 
 Together $\frac12\cdot\frac12+\frac12\cdot\frac56=\frac23$, choice (C).`
     },
@@ -1149,12 +1149,12 @@ It goes from the middle of the arc $AB$ to the middle of the arc $AC$. The arc $
     },
     "ch-24": {
       kind: "practice", slug: "2024-amc-12a-20", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Let $AP$ and $AQ$ be the parts $x$ and $y$ of the sides. You don't need the exact area. Compare the region with a square and with a triangle.`],
+      hints: [String.raw`Let $AP$ and $AQ$ be the parts $x$ and $y$ of the sides. You do not need the exact area. Compare the region with a square and with a triangle.`],
       solution: String.raw`Let $x$ and $y$ be the parts $\frac{AP}{AB}$ and $\frac{AQ}{AC}$. The area of $APQ$ is $xy$ times the area of $ABC$. So we need $xy<\frac12$ in the unit square.
 
-The opposite, $xy\ge\frac12$, needs $x\ge\frac12$ and $y\ge\frac12$. So this region lies in a square with the area $\frac14$ and doesn't fill it. So the probability we look for is more than $\frac34$.
+The opposite, $xy\ge\frac12$, needs $x\ge\frac12$ and $y\ge\frac12$. So this region lies in a square with the area $\frac14$ and does not fill it. So the probability we look for is more than $\frac34$.
 
-The curve $xy=\frac12$ goes from $\left(\frac12,1\right)$ to $\left(1,\frac12\right)$. It's bent toward the origin, so it lies below the segment between these points. For a check, on the segment $x+y=\frac32$ and $xy=x\left(\frac32-x\right)=\frac12+(1-x)\left(x-\frac12\right)\ge\frac12$. So the region contains the triangle with the area $\frac18$ above the segment, and more. So the probability is less than $\frac78$. That's choice (D).`
+The curve $xy=\frac12$ goes from $\left(\frac12,1\right)$ to $\left(1,\frac12\right)$. It is bent toward the origin, so it lies below the segment between these points. For a check, on the segment $x+y=\frac32$ and $xy=x\left(\frac32-x\right)=\frac12+(1-x)\left(x-\frac12\right)\ge\frac12$. So the region contains the triangle with the area $\frac18$ above the segment, and more. So the probability is less than $\frac78$. That is choice (D).`
     },
     "ch-10": {
       kind: "practice", slug: "2010-amc-12b-18", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1163,7 +1163,7 @@ The curve $xy=\frac12$ goes from $\left(\frac12,1\right)$ to $\left(1,\frac12\ri
 
 {{fig:frog}}
 
-The third jump goes from $B$ to a point $C$ with $BC=1$. The point $A$ also has the distance $1$ from $B$ and the distance $1$ from $O$. On the other side of $BO$ there's a second such point $A'$. $C$ is at most $1$ away from $O$ if it lies on the arc from $A$ to $A'$, as in {{ref:fig:frog}}. This arc has the angle $2\cdot\frac{\theta}2=\theta$. So for a fixed $\theta$ the probability is $\frac{\theta}{360^\circ}$.
+The third jump goes from $B$ to a point $C$ with $BC=1$. The point $A$ also has the distance $1$ from $B$ and the distance $1$ from $O$. On the other side of $BO$ there is a second such point $A'$. $C$ is at most $1$ away from $O$ if it lies on the arc from $A$ to $A'$, as in {{ref:fig:frog}}. This arc has the angle $2\cdot\frac{\theta}2=\theta$. So for a fixed $\theta$ the probability is $\frac{\theta}{360^\circ}$.
 
 Now we take a point $(\theta,\varphi)$ in a rectangle, where $\varphi$ is the direction of the third jump, measured from one end of the arc. The good region is $\varphi\le\theta$, a triangle with the area $\frac12\cdot180^2$. The rectangle has $180\cdot360$. So the probability is $\frac14$, choice (C).`
     },
@@ -1171,7 +1171,7 @@ Now we take a point $(\theta,\varphi)$ in a rectangle, where $\varphi$ is the di
       kind: "practice", slug: "2015-amc-10a-25", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Fix the side of the first point. There are three cases for the second one.`],
       solution: String.raw`- The same side, with $\frac14$: both points are uniform on a segment with the length $1$. By {{ref:thm-meet}} the distance is at least $\frac12$ with the probability $\left(\frac12\right)^2=\frac14$.
-- A neighboring side, with $\frac12$: we need $x^2+y^2\ge\frac14$, where $x$ and $y$ are the distances from the common corner. That's $1-\frac14\pi\cdot\frac14=1-\frac{\pi}{16}$.
+- A neighboring side, with $\frac12$: we need $x^2+y^2\ge\frac14$, where $x$ and $y$ are the distances from the common corner. That is $1-\frac14\pi\cdot\frac14=1-\frac{\pi}{16}$.
 - The opposite side, with $\frac14$: always.
 
 Together
@@ -1183,9 +1183,9 @@ So $a+b+c=26+1+32=59$, choice (A).`
       hints: [String.raw`The square contains the lattice point $(m,n)$ exactly when $v$ lies in a copy of $S$ around this point. Where do two copies overlap?`],
       solution: String.raw`The diagonal of $S$ has the length $\sqrt{0.04+1.96}=\sqrt2$, so $S$ has the side $1$ and the area $1$. $T(v)$ contains a lattice point if $v$ lies in the copy of $S$ around this point. So it contains two points if $v$ lies in the overlap of two copies.
 
-The other two vertices of $S$ are $(0.7,-0.1)$ and $(-0.7,0.1)$. One side goes from $(0.1,0.7)$ to $(0.7,-0.1)$, so it has the direction $(0.6,-0.8)$, and the other sides have this direction or $(0.8,0.6)$. We move a copy by $(1,0)=0.6\cdot(0.6,-0.8)+0.8\cdot(0.8,0.6)$. So it moves by $0.6$ along one side and by $0.8$ along the other one. The overlap is a rectangle with the sides $0.4$ and $0.2$ and the area $0.08$. A move by $(0,1)$ gives $0.08$, too. For $(1,1)$ and $(1,-1)$ one of the parts is $1.4$, so there's no overlap. So no point is in three copies.
+The other two vertices of $S$ are $(0.7,-0.1)$ and $(-0.7,0.1)$. One side goes from $(0.1,0.7)$ to $(0.7,-0.1)$, so it has the direction $(0.6,-0.8)$, and the other sides have this direction or $(0.8,0.6)$. We move a copy by $(1,0)=0.6\cdot(0.6,-0.8)+0.8\cdot(0.8,0.6)$. So it moves by $0.6$ along one side and by $0.8$ along the other one. The overlap is a rectangle with the sides $0.4$ and $0.2$ and the area $0.08$. A move by $(0,1)$ gives $0.08$, too. For $(1,1)$ and $(1,-1)$ one of the parts is $1.4$, so there is no overlap. So no point is in three copies.
 
-In each unit square there's one overlap of each kind for each lattice point. The probability is $0.16$, choice (C).`
+In each unit square there is one overlap of each kind for each lattice point. The probability is $0.16$, choice (C).`
     },
     "ch-21c": {
       kind: "practice", slug: "2021-spring-amc-10b-23", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1198,9 +1198,9 @@ At each corner, the center is in a right isosceles triangle, as {{ref:fig:coin}}
 
 Around the diamond with the area $8$ there are four rectangles with the sides $2\sqrt2$ and $\frac12$ and four quarter circles with the radius $\frac12$: $8+4\sqrt2+\frac{\pi}4$.
 
-The sum is $11+6\sqrt2+\frac{\pi}4$. Divided by $49$ it's $\frac1{196}\left(44+24\sqrt2+\pi\right)$. So $a+b=68$, choice (C).`
+The sum is $11+6\sqrt2+\frac{\pi}4$. Divided by $49$ it is $\frac1{196}\left(44+24\sqrt2+\pi\right)$. So $a+b=68$, choice (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-05", "r-13", "r-03", "r-o1", "r-15", "r-claim", "r-26", "r-07", "r-82", "r-19", "r-o2", "r-24", "r-24b"] },
-  challenge: { title: "Challenge Problems", items: ["ch-84", "ch-26", "ch-25", "ch-21p", "ch-19", "ch-93", "ch-17", "ch-22", "ch-16", "ch-25a", "ch-24", "ch-10", "ch-15", "ch-12", "ch-21c"] }
+  challenge: { title: "Challenge Problems", items: ["ch-84", "ch-26", "ch-25", "ch-21p", "ch-19", "ch-93", "ch-10", "ch-17", "ch-22", "ch-24", "ch-25a", "ch-16", "ch-15", "ch-12", "ch-21c"] }
 };

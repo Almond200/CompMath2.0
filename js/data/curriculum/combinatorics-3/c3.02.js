@@ -438,6 +438,7 @@ __Inversion.__ By part 3, the allowed assignments number $24-7\cdot6+15\cdot2-10
     "p-amc07": {
       kind: "practice",
       slug: "2007-amc-10b-20",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`The count is $r_3$ of the full $5\times5$ board ({{ref:fig:blocks5}}): choose three rows and three columns, $\binom53^2=100$ ways, and match them in $3!$ ways. That is $600$, answer $\boxed{\text{(C)}}$.`
     },
@@ -479,7 +480,7 @@ The colorings with no red $2\times2$ square number $512-128+40-8+1=417$, so the 
       kind: "example",
       slug: "2020-aime-ii-9",
       answer: "90",
-      solution: String.raw`__Events.__ Number the five neighbouring pairs of the old order ({{ref:fig:chairs}}): $AB,BC,CD,DE,EF$. Let $A_i$ be the new orders in which pair $i$ sits together.
+      solution: String.raw`__Events.__ Number the five neighboring pairs of the old order ({{ref:fig:chairs}}): $AB,BC,CD,DE,EF$. Let $A_i$ be the new orders in which pair $i$ sits together.
 
 __Pattern.__ For a set $J$ of pairs, the chosen pairs form runs of consecutive pairs, and a run of $r$ pairs glues $r+1$ people into a block that reads forwards or backwards. If $J$ has $j$ pairs in $b$ runs, there are $6-j$ units, so $\left|\bigcap_JA_i\right|=(6-j)!\,2^b$. The number of such $J$ is $\binom{j-1}{b-1}\binom{6-j}b$: split $j$ into $b$ run lengths, and place the runs among the $5-j$ unchosen pairs.
 
@@ -604,7 +605,7 @@ The total is $164+46=\boxed{210}$.
       slug: "2011-aime-ii-12",
       answer: "97",
       hints: [String.raw`When does a delegate fail the condition, and what does that say about the three delegates of that country?`],
-      solution: String.raw`__The complement.__ A delegate has no neighbour from another country exactly when both neighbours are compatriots, that is, when the three delegates of that country sit together. So the condition fails exactly when some country's three delegates are consecutive ({{ref:fig:table9}}).
+      solution: String.raw`__The complement.__ A delegate has no neighbor from another country exactly when both neighbors are compatriots, that is, when the three delegates of that country sit together. So the condition fails exactly when some country's three delegates are consecutive ({{ref:fig:table9}}).
 
 __Events by country.__ Count the $\frac{9!}{3!\,3!\,3!}=1680$ assignments of countries to the nine labeled chairs. Country $X$ consecutive: $9$ positions for its block and $\binom63=20$ for the rest, so $180$, and $S_1=540$. Two countries consecutive: $9$ positions for the first block, and the second block is one of the $4$ runs of three among the other six chairs (a path of six): $36$, so $S_2=3\cdot36=108$. All three: the second block must be at an end of that path, $2$ ways: $S_3=18$.
 

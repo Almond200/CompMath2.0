@@ -537,6 +537,7 @@ $$\frac{\sqrt3}2-\Bigl(\frac\pi3-\frac{\sqrt3}4\Bigr)=\boxed{\frac{3\sqrt3}4-\fr
     "p-umd04": {
       kind: "practice",
       slug: "2004-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Substituting $y^2=x^2$ gives $2x^2-2Ax+A^2-1=0$. A root $x\ne0$ gives the two points $(x,x)$ and $(x,-x)$, and the root $x=0$ gives only $(0,0)$. So there are exactly $3$ solutions when one root is $0$ and the other is not. The root $0$ needs $A^2=1$, and then the other root is $A\ne0$. So $A=\pm1$, two values ({{ref:fig:umd04}}), choice C.
 
@@ -815,6 +816,7 @@ The two pairs lie on perpendicular lines that cross at $(-\tfrac12,-\tfrac12)$, 
     "p-ahsme56": {
       kind: "practice",
       slug: "1956-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Adding and subtracting $2xy=24$ gives $(x+y)^2=49$ and $(x-y)^2=1$. So $x+y=\pm7$ and $x-y=\pm1$, and the four points are $(4,3)$, $(3,4)$, $(-4,-3)$, $(-3,-4)$ ({{ref:fig:ahsme56}}). Joined in this order, the sides have lengths $\sqrt2$, $7\sqrt2$, $\sqrt2$, $7\sqrt2$, and the diagonals are diameters of the circle, so they are equal and bisect each other. The figure is a rectangle that is not a square, choice D.
 
@@ -986,6 +988,7 @@ None of the four points in the first case is on the third parabola. A point shar
     "r-ahsme98": {
       kind: "practice",
       slug: "1998-ahsme-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The circles are $(x-6)^2+(y-3)^2=49$ and $(x-2)^2+(y-6)^2=k+40$. Their centers are $5$ apart and the first radius is $7$. Two circles meet exactly when the distance between their centers is between the difference and the sum of the radii, so the second radius $r$ must satisfy $2\le r\le12$ ({{ref:fig:r-ahsme98}}). Then $k=r^2-40$ runs over $[-36,104]$, and $b-a=140$, choice D.
 
@@ -994,6 +997,7 @@ None of the four points in the first case is on the third parabola. A point shar
     "r-ahsme86": {
       kind: "practice",
       slug: "1986-ahsme-26",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Put the right angle at $(p,q)$ and the other vertices at $(p+2b,q)$ and $(p,q+2c)$. The median from $(p,q+2c)$ to $(p+b,q)$ has slope $-\tfrac{2c}b$, and the median from $(p+2b,q)$ to $(p,q+c)$ has slope $-\tfrac c{2b}$. One slope is always four times the other. With one median slope equal to $3$, the other is $12$ or $\tfrac34$.
 
@@ -1004,6 +1008,7 @@ Both values occur. Choose $b$ and $c$ to give the two slopes, and translate the 
     "r-ahsme83": {
       kind: "practice",
       slug: "1983-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Put $A=(0,0)$, $B=(1,0)$, $C=(1,1)$, $D=(0,1)$ and $P=(x,y)$. Then
 $$u^2+v^2-w^2=x^2+(y+1)^2-2,$$
@@ -1014,6 +1019,7 @@ so the condition says that $P$ is on the circle with center $(0,-1)$ and radius 
     "r-amc21": {
       kind: "practice",
       slug: "2021-spring-amc-12a-21",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The roots are $1$, $-1\pm\sqrt3i$ and $-2\pm\sqrt2i$, giving the points $(1,0)$, $(-1,\pm\sqrt3)$, $(-2,\pm\sqrt2)$. They are symmetric in the $x$-axis, so the mirror image of $E$ in the $x$-axis is also an ellipse through all five, and by uniqueness it is $E$. So $E$ has the form $Ax^2+Cy^2+Dx=1$ ({{ref:fig:r-amc21}}). The three points with $y\ge0$ give
 $$\begin{aligned}A+D&=1,\\A+3C-D&=1,\\4A+2C-2D&=1,\end{aligned}$$

@@ -25,7 +25,7 @@ This chapter is about that difference. An __arrangement__ puts objects in order.
   },
   sections: {
     "C1.2.1": {
-      body: String.raw`To arrange objects in a row, fill the places from left to right. The first place can take any of the objects, the second any object not used yet, and so on. The number of choices for each place doesn't depend on which objects were used before, only on how many. So the multiplication principle of Section C1.1.4 applies.
+      body: String.raw`To arrange objects in a row, fill the places from left to right. The first place can take any of the objects, the second any object not used yet, and so on. The number of choices for each place does not depend on which objects were used before, only on how many. So the multiplication principle of Section C1.1.4 applies.
 
 :::definition def-fact | Factorial | definition of the factorial
 For a positive integer $n$, the __factorial__ of $n$ is $n!=n\cdot(n-1)\cdots2\cdot1$. We also set $0!=1$.
@@ -236,7 +236,7 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
     "C1.2.3": {
       body: String.raw`How many different words can be made from the letters A, A, B, C? Before listing them, predict: how many of the words start with A, how many with B, how many with C?
 
-A tempting guess is that each letter starts the same number of words. It doesn't. Let's count.
+A tempting guess is that each letter starts the same number of words. It does not. Let us count.
 
 Give the two As labels for a moment, $A_1$ and $A_2$. Now the four letters are different, so they make $4!=24$ labeled words. Erase the labels again. The labeled words $A_1BA_2C$ and $A_2BA_1C$ both become ABAC, and every word with letters A, A, B, C comes from exactly two labeled words: the two As can carry their labels in $2!$ orders. So there are $24/2=12$ words.
 
@@ -257,7 +257,7 @@ With two kinds the formula is $\frac{n!}{k!\,(n-k)!}=\binom nk$. This is no acci
 
 {{item:ex-pepper}}
 
-### Numbers can't start with $0$
+### Numbers cannot start with $0$
 
 When the objects are digits, an arrangement that starts with $0$ is not a number of that length. Count all arrangements, then subtract the ones with $0$ in front. These are the arrangements of the other digits after a fixed $0$.
 
@@ -316,7 +316,7 @@ Some problems fix the order of some of the objects. Four people line up, and Ana
     "C1.2.4": {
       body: String.raw`A committee is a selection, so the restrictions on it are usually about how many members come from each group. Two methods do most of the work.
 
-__Cases by the numbers in each group.__ If the people fall into groups that don't overlap, a committee is described by how many members come from each group and which ones. Split by the numbers, choose separately inside each group, multiply, and add the cases.
+__Cases by the numbers in each group.__ If the people fall into groups that do not overlap, a committee is described by how many members come from each group and which ones. Split by the numbers, choose separately inside each group, multiply, and add the cases.
 
 __The complement.__ If the condition is "at least one" or "not both", it is often easier to count the committees that break the condition and subtract them from the total.
 
@@ -395,7 +395,7 @@ The same idea gives a check on any count. If two processes build the same object
 
 The coins show the danger. "$\binom62=15$ and then divide" fails because the different color pairs have different numbers of descriptions: red with blue has $2\cdot2=4$, but red with red has only $1$. When the numbers of descriptions differ, there is no single number to divide by. Count by cases instead, or find a description that every object has exactly once.
 
-A process can have many cases with different numbers of choices and still build every object exactly once. Then it's worth looking for a simpler description of the same objects.
+A process can have many cases with different numbers of choices and still build every object exactly once. Then it is worth looking for a simpler description of the same objects.
 
 {{item:ex-14h}}
 
@@ -449,7 +449,7 @@ $$M_n=(2n-1)(2n-3)\cdots3\cdot1=\frac{(2n)!}{2^n\,n!}.$$
 
 The first formula is the argument above: the first person has $2n-1$ possible partners, and the other $2n-2$ people are then paired in $M_{n-1}$ ways. The values are $M_1=1$, $M_2=3$, $M_3=15$, $M_4=105$, $M_5=945$. The second formula is the division argument: arrange the $2n$ people in a row and pair them off from the left. Each pairing is made $n!\cdot2^n$ times, because the pairs can come in any order and each pair can be written in two orders.
 
-Note the difference between three ideas. Choosing two people is $\binom n2$. Choosing several pairs that don't overlap, but not using everyone, is another count. Pairing __everyone__ is $M_n$.
+Note the difference between three ideas. Choosing two people is $\binom n2$. Choosing several pairs that do not overlap, but not using everyone, is another count. Pairing __everyone__ is $M_n$.
 
 {{item:ex-table}}
 
@@ -461,7 +461,7 @@ Note the difference between three ideas. Choosing two people is $\binom n2$. Cho
 
 ### Pairs between two groups
 
-Sometimes each pair must have one member from each of two groups of equal size. Then we don't look for a partner among everybody.
+Sometimes each pair must have one member from each of two groups of equal size. Then we do not look for a partner among everybody.
 
 {{item:ex-20u}}
 
@@ -520,7 +520,7 @@ In general, two groups of $n$ people can be paired with each other in $n!$ ways.
 - Dividing by a number when the objects are not all counted that number of times, as with identical coins or dice.
 - "Choose one of each kind, then fill up the rest", which counts a selection several times.
 - Counting pairs of a pairing as if they were labeled, which gives $n!$ times too many.
-- Forgetting that a number can't start with $0$.
+- Forgetting that a number cannot start with $0$.
 - Using $P(n,k)$ for a committee, or $\binom nk$ for a list of officers.
 
 ### Where this goes next
@@ -557,12 +557,12 @@ Chapter C1.3 adds rules about positions. Some objects must be next to each other
       title: "The driver first",
       solution: String.raw`The driver's seat has a rule, so fill it first ({{ref:fig:car}}): Bonnie or Carlo, $2$ ways. The other three people can sit in the other three seats in any order, $3!=6$ ways. So there are $2\cdot6=12$ arrangements, choice (D).
 
-If we filled the back seats first, the number of possible drivers would depend on who sits in the back, and we couldn't simply multiply.`
+If we filled the back seats first, the number of possible drivers would depend on who sits in the back, and we could not simply multiply.`
     },
     "ex-15a8": {
       kind: "example", slug: "2015-amc-8-4",
       title: "Ends and middle",
-      solution: String.raw`The two ends must hold the boys. They can be placed there in $2!=2$ orders. The three girls fill the three middle seats in $3!=6$ orders. The two steps don't affect each other, so there are $2\cdot6=12$ arrangements, choice (E).`
+      solution: String.raw`The two ends must hold the boys. They can be placed there in $2!=2$ orders. The three girls fill the three middle seats in $3!=6$ orders. The two steps do not affect each other, so there are $2\cdot6=12$ arrangements, choice (E).`
     },
     "ex-02b": {
       kind: "example", slug: "2002-amc-10b-9",
@@ -603,7 +603,7 @@ So $96+18=114$ words come before USAMO, and it is in position $115$, choice (D).
     },
     "a-13c": {
       kind: "practice", slug: "2013-cayley-contest-14", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The largest number puts the digits in decreasing order: $3210$. The smallest can't start with $0$, so it starts with the smallest other digit, $1$, and continues in increasing order: $1023$. The difference is $3210-1023=2187$, choice (A).`
+      solution: String.raw`The largest number puts the digits in decreasing order: $3210$. The smallest cannot start with $0$, so it starts with the smallest other digit, $1$, and continues in increasing order: $1023$. The difference is $3210-1023=2187$, choice (A).`
     },
     "a-05p": {
       kind: "practice", slug: "2005-pascal-contest-16", answer: "A", prompt: "Enter the letter of your choice.",
@@ -627,7 +627,7 @@ So $96+18=114$ words come before USAMO, and it is in position $115$, choice (D).
     },
     "a-09m": {
       kind: "practice", slug: "2009-umd-hsmc-part-i-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The three adults are the reader and two others who can drive. Fill the restricted seats first. The driver is one of the two adults who drive: $2$ ways. The front passenger seat can't hold a child, so it holds one of the two remaining adults: $2$ ways. The three people left, the two children and one adult, take the three back seats in $3!=6$ ways. So there are $2\cdot2\cdot6=24$ ways, choice (D).`
+      solution: String.raw`The three adults are the reader and two others who can drive. Fill the restricted seats first. The driver is one of the two adults who drive: $2$ ways. The front passenger seat cannot hold a child, so it holds one of the two remaining adults: $2$ ways. The three people left, the two children and one adult, take the three back seats in $3!=6$ ways. So there are $2\cdot2\cdot6=24$ ways, choice (D).`
     },
     "a-20b": {
       kind: "practice", slug: "2020-bmt-discrete-math-1", answer: "96", prompt: "Enter a number.",
@@ -635,7 +635,7 @@ So $96+18=114$ words come before USAMO, and it is in position $115$, choice (D).
     },
     "a-14c": {
       kind: "practice", slug: "2014-cayley-contest-22", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which digits can't be the hundreds digit? Start with the place that is smaller than two others.`],
+      hints: [String.raw`Which digits cannot be the hundreds digit? Start with the place that is smaller than two others.`],
       solution: String.raw`Write the number as $abcde$. The conditions say $b>c$, $b>a$, $d>c$, $d>e$. So $b$ and $d$ are each larger than two of the digits, and $c$ is smaller than both $b$ and $d$.
 
 The digit $9$ is larger than all others, so it must be $b$ or $d$: if it were $a$, $c$ or $e$, the digit beside it would have to be larger. By symmetry, say $b=9$; this gives half the numbers. Now $d$ must be larger than $c$ and $e$, so $d$ is $7$, $5$ or $3$, not $1$.
@@ -681,7 +681,7 @@ The number is $3657214$.`
       q: String.raw`Two dice look exactly the same, and they are rolled together. We only see which two numbers come up. How many different results are there?`,
       choices: [String.raw`$36$`, String.raw`$18$`, String.raw`$15$`, String.raw`$21$`],
       answer: "D",
-      solution: String.raw`With an order there are $36$ results. A result with two different numbers, like $2$ and $5$, is counted twice among them, but a double, like $3$ and $3$, only once. So we can't divide $36$ by $2$. There are $\binom62=15$ sets of two different numbers and $6$ doubles, together $21$. The answer $15$ forgets the doubles.`
+      solution: String.raw`With an order there are $36$ results. A result with two different numbers, like $2$ and $5$, is counted twice among them, but a double, like $3$ and $3$, only once. So we cannot divide $36$ by $2$. There are $\binom62=15$ sets of two different numbers and $6$ doubles, together $21$. The answer $15$ forgets the doubles.`
     },
     "c-sym": {
       kind: "checkpoint",
@@ -693,7 +693,7 @@ The number is $3657214$.`
     "ex-16bm": {
       kind: "example", slug: "2016-bmmt-individual-8",
       title: "Digits that must increase",
-      solution: String.raw`The digits increase, so they are all different, and the first one isn't $0$. So we choose $8$ of the digits $1,\dots,9$, and then there is only one way to write them in increasing order. Choosing $8$ digits to use is the same as choosing the one digit to leave out. So there are $\binom98=\binom91=9$ numbers.`
+      solution: String.raw`The digits increase, so they are all different, and the first one is not $0$. So we choose $8$ of the digits $1,\dots,9$, and then there is only one way to write them in increasing order. Choosing $8$ digits to use is the same as choosing the one digit to leave out. So there are $\binom98=\binom91=9$ numbers.`
     },
     "ex-12a8": {
       kind: "example", slug: "2012-amc-8-14",
@@ -738,7 +738,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
     },
     "b-04a": {
       kind: "practice", slug: "2004-amc-8-4", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Choosing three starters is the same as choosing the one who doesn't start. So there are $4$ ways, choice (B).`
+      solution: String.raw`Choosing three starters is the same as choosing the one who does not start. So there are $4$ ways, choice (B).`
     },
     "b-04cs": {
       kind: "practice", slug: "2004-columbus-state-tournament-7", answer: "A", prompt: "Enter the letter of your choice.",
@@ -778,7 +778,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
     },
     "b-08c": {
       kind: "practice", slug: "2008-calgary-junior-math-contest-8", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`With $n$ items on the menu there are $\binom n4$ possible orders. For $n=5$ these are only $5$, which isn't enough for twelve people. For $n=6$ there are $\binom64=15$. So there are at least $6$ items.`
+      solution: String.raw`With $n$ items on the menu there are $\binom n4$ possible orders. For $n=5$ these are only $5$, which is not enough for twelve people. For $n=6$ there are $\binom64=15$. So there are at least $6$ items.`
     },
     "b-52a": {
       kind: "practice", slug: "1952-ahsme-31", answer: "D", prompt: "Enter the letter of your choice.",
@@ -786,7 +786,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
     },
     "b-14a8": {
       kind: "practice", slug: "2014-amc-8-16", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Inside the conference each of the $\binom82=28$ pairs plays twice, so $56$ games. Outside of it each of the $8$ teams plays $4$ games, so $32$ games. Together these are $88$, choice (B). The games outside aren't divided by $2$, because only one team of each belongs to the conference.`
+      solution: String.raw`Inside the conference each of the $\binom82=28$ pairs plays twice, so $56$ games. Outside of it each of the $8$ teams plays $4$ games, so $32$ games. Together these are $88$, choice (B). The games outside are not divided by $2$, because only one team of each belongs to the conference.`
     },
     "b-05a8": {
       kind: "practice", slug: "2005-amc-8-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -806,7 +806,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
     },
     "b-05l": {
       kind: "practice", slug: "2005-lehigh-math-contest-10", answer: "11", prompt: "Enter a number.",
-      solution: String.raw`We need $n(n-3)=88$ or $n(n-3)=90$. $11\cdot8=88$ and $12\cdot9=108$, so $90$ doesn't occur. The polygon has $11$ sides.`
+      solution: String.raw`We need $n(n-3)=88$ or $n(n-3)=90$. $11\cdot8=88$ and $12\cdot9=108$, so $90$ does not occur. The polygon has $11$ sides.`
     },
     "b-24s": {
       kind: "practice", slug: "2024-smt-general-3", answer: "252", prompt: "Enter a number.",
@@ -814,7 +814,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
     },
     "b-03um": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-23", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each set of four digits gives exactly one such number, so there are $\binom{10}4=\frac{10\cdot9\cdot8\cdot7}{24}=210$, choice (D). The digit $0$ can only be the last one, and that's allowed.`
+      solution: String.raw`Each set of four digits gives exactly one such number, so there are $\binom{10}4=\frac{10\cdot9\cdot8\cdot7}{24}=210$, choice (D). The digit $0$ can only be the last one, and that is allowed.`
     },
     "b-20a8": {
       kind: "practice", slug: "2020-amc-8-7", answer: "C", prompt: "Enter the letter of your choice.",
@@ -831,7 +831,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
 - Last digit $6$: two of $1,\dots,5$, so $\binom52=10$.
 - Last digit $8$: two of $1,\dots,7$, so $\binom72=21$.
 
-With the last digit $2$ there's only one smaller digit. The sum is $34$, choice (B).`
+With the last digit $2$ there is only one smaller digit. The sum is $34$, choice (B).`
     },
     "b-89a": {
       kind: "practice", slug: "1989-ahsme-9", answer: "B", prompt: "Enter the letter of your choice.",
@@ -843,7 +843,7 @@ With the last digit $2$ there's only one smaller digit. The sum is $34$, choice 
     },
     "b-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-22", answer: "141", prompt: "Enter a number.",
-      solution: String.raw`An ascending number has no digit $0$, and it's fixed by its set of digits.
+      solution: String.raw`An ascending number has no digit $0$, and it is fixed by its set of digits.
 - Three digits: the first is at least $4$, so all come from $4,\dots,9$. These are $\binom63=20$ numbers.
 - Four digits, less than $5000$: the first digit is at most $4$. There are $\binom94=126$ sets of four digits, and in $\binom54=5$ of them all digits are at least $5$. So these are $121$ numbers.
 
@@ -851,8 +851,8 @@ The sum is $141$.`
     },
     "b-11a8": {
       kind: "practice", slug: "2011-amc-8-19", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`This isn't a full grid. Which rectangles are bounded by lines from only one of the three large ones, from two, or from all three?`],
-      solution: String.raw`The lines don't go all the way through, so choosing two of each doesn't work here. We list. Call the upper large rectangle $A$, the wide one on the left $B$ and the tall one $C$.
+      hints: [String.raw`This is not a full grid. Which rectangles are bounded by lines from only one of the three large ones, from two, or from all three?`],
+      solution: String.raw`The lines do not go all the way through, so choosing two of each does not work here. We list. Call the upper large rectangle $A$, the wide one on the left $B$ and the tall one $C$.
 - $A$, $B$ and $C$ themselves: $3$.
 - The overlaps of two: $A$ with $B$, $A$ with $C$, and $B$ with $C$: $3$.
 - The small overlap of all three: $1$.
@@ -868,7 +868,7 @@ All other pieces have a corner cut out. The sum is $11$, choice (D).`
     "pf-sym": {
       kind: "practice", proof: true,
       problem: String.raw`Let $S$ be a set with $n$ objects, and let $0\le k\le n$. Without using a formula, prove that $S$ has as many subsets with $k$ objects as subsets with $n-k$ objects.`,
-      solution: String.raw`We match each subset $T$ with $k$ objects with its complement $S\setminus T$, the set of all objects that aren't in $T$. The complement has $n-k$ objects. Two different subsets have different complements, because we get $T$ back as the complement of $S\setminus T$. And each subset $U$ with $n-k$ objects is reached: it is the complement of $S\setminus U$, which has $k$ objects. So the subsets of the two kinds are matched one to one, and there are equally many.`
+      solution: String.raw`We match each subset $T$ with $k$ objects with its complement $S\setminus T$, the set of all objects that are not in $T$. The complement has $n-k$ objects. Two different subsets have different complements, because we get $T$ back as the complement of $S\setminus T$. And each subset $U$ with $n-k$ objects is reached: it is the complement of $S\setminus U$, which has $k$ objects. So the subsets of the two kinds are matched one to one, and there are equally many.`
     },
     "c-aabc": {
       kind: "checkpoint",
@@ -894,7 +894,7 @@ arrangements, choice (E). We can check this by choosing places: $\binom63=20$ wa
       q: String.raw`The digits $0,0,1,1,2$ are arranged in a row. How many of the arrangements are five-digit numbers?`,
       choices: [String.raw`$30$`, String.raw`$24$`, String.raw`$18$`, String.raw`$12$`],
       answer: "C",
-      solution: String.raw`There are $\frac{5!}{2!\,2!}=30$ arrangements. If a $0$ stands in front, the digits $0,1,1,2$ follow, in $\frac{4!}{2!}=12$ ways. So $30-12=18$ are numbers with five digits. The answer $24$ comes from the idea that $0$ is in front in one fifth of the arrangements. But there are two zeros, so it's two fifths.`
+      solution: String.raw`There are $\frac{5!}{2!\,2!}=30$ arrangements. If a $0$ stands in front, the digits $0,1,1,2$ follow, in $\frac{4!}{2!}=12$ ways. So $30-12=18$ are numbers with five digits. The answer $24$ comes from the idea that $0$ is in front in one fifth of the arrangements. But there are two zeros, so it is two fifths.`
     },
     "ex-17pu": {
       kind: "example", slug: "2017-pumac-division-b-combinatorics-1",
@@ -906,7 +906,7 @@ In other words, among all $5!$ orders, the three special characters occur in eac
     "ex-01a": {
       kind: "example", slug: "2001-amc-12-16",
       title: "Eight pairs, each with a fixed order",
-      solution: String.raw`There are $16$ objects to put on. For each leg we write its number twice: the first time it's the sock, the second time the shoe. So an order for the spider is the same as an arrangement of $1,1,2,2,\dots,8,8$. The number is
+      solution: String.raw`There are $16$ objects to put on. For each leg we write its number twice: the first time it is the sock, the second time the shoe. So an order for the spider is the same as an arrangement of $1,1,2,2,\dots,8,8$. The number is
 $$\frac{16!}{(2!)^8}=\frac{16!}{2^8},$$
 choice (D).`
     },
@@ -959,7 +959,7 @@ $$\frac{11!}{4!\,4!\,2!}=\frac{39916800}{1152}=34650.$$`
     },
     "c-12ut": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-8", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The digits $1$, $3$ and $5$ occur twice each, and $2,4,6,9$ once. There's no $0$. So there are $\frac{10!}{2!\,2!\,2!}=\frac{10!}8$ numbers, choice (B).`
+      solution: String.raw`The digits $1$, $3$ and $5$ occur twice each, and $2,4,6,9$ once. There is no $0$. So there are $\frac{10!}{2!\,2!\,2!}=\frac{10!}8$ numbers, choice (B).`
     },
     "c-12a8": {
       kind: "practice", slug: "2012-amc-8-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1004,7 +1004,7 @@ Now a tempting count: choose a red card ($3$ ways), a black card ($3$ ways) and 
       q: String.raw`A committee of $4$ is chosen from $6$ juniors and $5$ seniors. At least $2$ members must be seniors. Which expression is the number of committees?`,
       choices: [String.raw`$\binom52\cdot\binom92$`, String.raw`$\binom52\binom62+\binom53\binom61+\binom54$`, String.raw`$\binom{11}4-\binom64$`, String.raw`$\binom52\cdot\binom62$`],
       answer: "B",
-      solution: String.raw`The number of seniors is $2$, $3$ or $4$. These cases don't overlap, and each is a product: $150+60+5=215$. The first expression, $360$, chooses two seniors first and then any two others. A committee with three seniors is then counted three times. The third one subtracts only the committees without a senior and forgets those with exactly one. The last one counts exactly two seniors.`
+      solution: String.raw`The number of seniors is $2$, $3$ or $4$. These cases do not overlap, and each is a product: $150+60+5=215$. The first expression, $360$, chooses two seniors first and then any two others. A committee with three seniors is then counted three times. The third one subtracts only the committees without a senior and forgets those with exactly one. The last one counts exactly two seniors.`
     },
     "ex-05cs": {
       kind: "example", slug: "2005-columbus-state-tournament-43",
@@ -1021,7 +1021,7 @@ choice (D). With the complement: all committees minus those with both, $\binom{1
     "ex-17a": {
       kind: "example", slug: "2017-amc-10a-8",
       title: "Sort the pairs",
-      solution: String.raw`Call the $20$ people who know each other the friends and the other $10$ the strangers. A handshake is a pair of people who don't know each other. So it's a stranger with a friend, or two strangers:
+      solution: String.raw`Call the $20$ people who know each other the friends and the other $10$ the strangers. A handshake is a pair of people who do not know each other. So it is a stranger with a friend, or two strangers:
 $$10\cdot20+\binom{10}2=200+45=245.$$
 This is choice (B). With the complement: $\binom{30}2-\binom{20}2=435-190=245$.`
     },
@@ -1041,7 +1041,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     "d-09p": {
       kind: "practice", slug: "2009-pascal-contest-15", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The largest possible sum is $5+6+7+8+9$. How far away is $33$?`],
-      solution: String.raw`The largest possible sum is $5+6+7+8+9=35$. We look at what is left out instead. All nine digits have the sum $45$, so the four that aren't used have the sum $12$. The smallest four, $1,2,3,4$, have the sum $10$. For $12$ there are only $1,2,3,6$ and $1,2,4,5$. So there are $2$ lists, choice (B): $4,5,7,8,9$ and $3,6,7,8,9$.`
+      solution: String.raw`The largest possible sum is $5+6+7+8+9=35$. We look at what is left out instead. All nine digits have the sum $45$, so the four that are not used have the sum $12$. The smallest four, $1,2,3,4$, have the sum $10$. For $12$ there are only $1,2,3,6$ and $1,2,4,5$. So there are $2$ lists, choice (B): $4,5,7,8,9$ and $3,6,7,8,9$.`
     },
     "d-17d": {
       kind: "practice", slug: "2017-duke-math-meet-individual-1", answer: "8", prompt: "Enter a number.",
@@ -1066,7 +1066,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     "d-16bm": {
       kind: "practice", slug: "2016-bmmt-individual-19", answer: "11760", prompt: "Enter a number.",
       hints: [String.raw`Choose the first committee. Then sort the choices for the second one by the number of students in common.`],
-      solution: String.raw`The first committee has $\binom{10}3=120$ choices. For the second one there are two cases. With no student in common, it comes from the other seven: $\binom73=35$. With exactly one in common, it's $3\cdot\binom72=63$. So there are $120\cdot(35+63)=120\cdot98=11760$ ways. The committees are distinguishable, so no division is needed.`
+      solution: String.raw`The first committee has $\binom{10}3=120$ choices. For the second one there are two cases. With no student in common, it comes from the other seven: $\binom73=35$. With exactly one in common, it is $3\cdot\binom72=63$. So there are $120\cdot(35+63)=120\cdot98=11760$ ways. The committees are distinguishable, so no division is needed.`
     },
     "d-05a8": {
       kind: "practice", slug: "2005-amc-8-21", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1078,7 +1078,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     },
     "d-20u5": {
       kind: "practice", slug: "2020-utah-state-math-contest-junior-5", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The rank for the three cards: $13$ ways, and three of its four cards: $\binom43=4$. The rank for the two cards: $12$ ways, and two of its four cards: $\binom42=6$. So there are $13\cdot4\cdot12\cdot6=3744$ hands, choice (D). The two ranks have different roles, so we don't divide by $2$.`
+      solution: String.raw`The rank for the three cards: $13$ ways, and three of its four cards: $\binom43=4$. The rank for the two cards: $12$ ways, and two of its four cards: $\binom42=6$. So there are $13\cdot4\cdot12\cdot6=3744$ hands, choice (D). The two ranks have different roles, so we do not divide by $2$.`
     },
     "d-15u": {
       kind: "practice", slug: "2015-utah-state-math-contest-junior-29", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1147,14 +1147,14 @@ So we count by cases. Two equal colors: $3$ ways. Two different colors: $\binom3
     "ex-14h": {
       kind: "example", slug: "2014-hmmt-february-combinatorics-2",
       title: "Find the finished object first",
-      solution: String.raw`The process has cases: with one leader the others choose four people, with two leaders three people, and so on. What does the finished object look like? It's a committee of $5$ people, and some of them are marked as leaders. At least one is marked, and not all of them.
+      solution: String.raw`The process has cases: with one leader the others choose four people, with two leaders three people, and so on. What does the finished object look like? It is a committee of $5$ people, and some of them are marked as leaders. At least one is marked, and not all of them.
 
 So we count the finished objects directly. There are $\binom{10}5=252$ committees. In each one the leaders are a subset of the five that is neither empty nor everything: $2^5-2=30$ ways. The process builds each marked committee exactly once, because the leaders are elected in one step and the rest are chosen in one step. So there are $252\cdot30=7560$ ways.`
     },
     "ex-04a8": {
       kind: "example", slug: "2004-amc-8-5",
       title: "Count the losers",
-      solution: String.raw`Each game eliminates exactly one team, and each team except the winner is eliminated in exactly one game. So there are as many games as eliminated teams. With sixteen teams, $15$ of them must be eliminated, so there are $15$ games, choice (D). We didn't need to know who plays whom.`
+      solution: String.raw`Each game eliminates exactly one team, and each team except the winner is eliminated in exactly one game. So there are as many games as eliminated teams. With sixteen teams, $15$ of them must be eliminated, so there are $15$ games, choice (D). We did not need to know who plays whom.`
     },
     "ex-24b": {
       kind: "example", slug: "2024-amc-10b-17",
@@ -1173,12 +1173,12 @@ Every result of the race has exactly one description of this kind. The sum is $4
       q: String.raw`From $8$ people we choose a group of four in two steps: first two people, and then two more from the other six. This gives $\binom82\cdot\binom62=420$ ways through the process. How many times is each group of four counted?`,
       choices: [String.raw`$2$ times`, String.raw`$6$ times`, String.raw`$24$ times`, String.raw`$4$ times`],
       answer: "B",
-      solution: String.raw`For a finished group, the first step can be any two of its four members: $\binom42=6$ ways. The second step is then fixed. So there are $\frac{420}6=70=\binom84$ groups. The number $2$ counts only the exchange of the two pairs. But $\{a,b\},\{c,d\}$ isn't the only split of the group, $\{a,c\},\{b,d\}$ is another one. And $24$ would be right if all four people were chosen one after the other.`
+      solution: String.raw`For a finished group, the first step can be any two of its four members: $\binom42=6$ ways. The second step is then fixed. So there are $\frac{420}6=70=\binom84$ groups. The number $2$ counts only the exchange of the two pairs. But $\{a,b\},\{c,d\}$ is not the only split of the group, $\{a,c\},\{b,d\}$ is another one. And $24$ would be right if all four people were chosen one after the other.`
     },
     "e-19p": {
       kind: "practice", slug: "2019-pascal-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Which rows of four colors are possible, and which one isn't?`],
-      solution: String.raw`Each of the four places is red or green, so there are $2^4=16$ rows of colors. Only the row with four green balls is impossible, since there are three. So there are $15$, choice (A). It wouldn't help to count sets of four balls first, because a set with three green balls gives $4$ rows and a set with four red ones gives only $1$.`
+      hints: [String.raw`Which rows of four colors are possible, and which one is not?`],
+      solution: String.raw`Each of the four places is red or green, so there are $2^4=16$ rows of colors. Only the row with four green balls is impossible, since there are three. So there are $15$, choice (A). It would not help to count sets of four balls first, because a set with three green balls gives $4$ rows and a set with four red ones gives only $1$.`
     },
     "e-15pu": {
       kind: "practice", slug: "2015-pumac-division-b-combinatorics-1", answer: "33", prompt: "Enter a number.",
@@ -1206,7 +1206,7 @@ Every result of the race has exactly one description of this kind. The sum is $4
     },
     "e-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-30", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $13$ numbers from $0$ to $12$. A domino with two different numbers is a set of two of them: $\binom{13}2=78$. A domino with two equal numbers: $13$. Together there are $91$, choice (E). Dividing $13^2=169$ by $2$ isn't even an integer, because the doubles are counted only once in it.`
+      solution: String.raw`There are $13$ numbers from $0$ to $12$. A domino with two different numbers is a set of two of them: $\binom{13}2=78$. A domino with two equal numbers: $13$. Together there are $91$, choice (E). Dividing $13^2=169$ by $2$ is not even an integer, because the doubles are counted only once in it.`
     },
     "e-99um": {
       kind: "practice", slug: "1999-umd-hsmc-part-i-14", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1236,15 +1236,15 @@ If the colors matter, each of the three pairs has $2$ possibilities: $90\cdot2^3
     },
     "ex-forbid": {
       kind: "example",
-      title: "Two people who can't be partners",
-      problem: String.raw`Eight people split into four unlabeled pairs. Ann and Ben don't want to be partners. How many pairings are possible?`,
+      title: "Two people who cannot be partners",
+      problem: String.raw`Eight people split into four unlabeled pairs. Ann and Ben do not want to be partners. How many pairings are possible?`,
       solution: String.raw`We begin with Ann, because there is a rule for her. She has $6$ possible partners, everyone but Ben. The other six people can be paired in $M_3=15$ ways. So there are $6\cdot15=90$ pairings.
 
 The complement gives the same: there are $M_4=105$ pairings in all, and in $M_3=15$ of them Ann and Ben are partners.`
     },
     "c-pair": {
       kind: "checkpoint",
-      q: String.raw`Six people split into three pairs, and one of the three pairs is named the leading pair. The other two pairs aren't distinguished. How many outcomes are there?`,
+      q: String.raw`Six people split into three pairs, and one of the three pairs is named the leading pair. The other two pairs are not distinguished. How many outcomes are there?`,
       choices: [String.raw`$15$`, String.raw`$45$`, String.raw`$90$`, String.raw`$30$`],
       answer: "B",
       solution: String.raw`There are $15$ pairings, and in each of them any of the $3$ pairs can lead: $45$. As a check: choose the leading pair in $\binom62=15$ ways, and then pair the other four people in $3$ ways. The number $90$ belongs to three pairs with different labels.`
@@ -1264,7 +1264,7 @@ The complement gives the same: there are $M_4=105$ pairings in all, and in $M_3=
       title: "Cases by the pairs across",
       solution: String.raw`We draw the ten people as in {{ref:fig:ten}} and count how many pairs go across the circle.
 - No pair across: everyone is paired with a neighbor. If $1$ is paired with $2$, then $3$ with $4$, and so on. If $1$ is paired with $10$, then $9$ with $8$, and so on. These are $2$ ways.
-- One pair across, for example $1$ and $6$: on each side four people in a row are left, $2,3,4,5$ and $7,8,9,10$. Person $2$ can only take $3$, and $4$ takes $5$. So there's $1$ way for each of the $5$ pairs across.
+- One pair across, for example $1$ and $6$: on each side four people in a row are left, $2,3,4,5$ and $7,8,9,10$. Person $2$ can only take $3$, and $4$ takes $5$. So there is $1$ way for each of the $5$ pairs across.
 - Two pairs across: they cut the circle into four arcs. Opposite arcs contain equally many free people, for example $p,q,p,q$ with $2p+2q=6$. So $p+q=3$, and one of the two numbers is odd. In an arc with an odd number of people somebody is left without a neighbor. This is impossible.
 - Three pairs across: the last four people form two pairs of neighbors, opposite each other, for example $1,2$ and $6,7$. The first of these pairs can be $\{1,2\},\{2,3\},\{3,4\},\{4,5\}$ or $\{5,6\}$, so there are $5$ ways.
 - Four pairs across: then the last two people are opposite each other, too. This is the next case.
@@ -1316,8 +1316,8 @@ So there are $25-7+1=19$ values.`
     },
     "f-10p": {
       kind: "practice", slug: "2010-pascal-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Each team doesn't play against two others. Look at these pairs instead.`, String.raw`Draw a segment for every pair that doesn't play. What can the picture look like if each point has two segments?`],
-      solution: String.raw`Each team plays against $3$ of the $5$ others, so it doesn't play against $2$. We count the pictures of the games that are __not__ played: six points, and each point is joined to exactly two others. If we follow the segments from point to point, we come back to the start. So the picture consists of closed loops, and each loop has at least three points. With six points there are two cases.
+      hints: [String.raw`Each team does not play against two others. Look at these pairs instead.`, String.raw`Draw a segment for every pair that does not play. What can the picture look like if each point has two segments?`],
+      solution: String.raw`Each team plays against $3$ of the $5$ others, so it does not play against $2$. We count the pictures of the games that are __not__ played: six points, and each point is joined to exactly two others. If we follow the segments from point to point, we come back to the start. So the picture consists of closed loops, and each loop has at least three points. With six points there are two cases.
 - Two loops with three points each: we split the teams into two unlabeled groups of three. These are $\frac12\binom63=10$ ways.
 - One loop with six points: we start at the first team and list the others in the order of the loop, in $5!=120$ ways. Each loop is described twice, once in each direction. These are $60$ ways.
 
@@ -1348,7 +1348,7 @@ The calculation: in $(2n)!$ we separate the even factors, $2\cdot4\cdots(2n)=2^n
     },
     "r-90a": {
       kind: "practice", slug: "1990-ahsme-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Two men: $\binom{13}2=78$ handshakes. A man and a woman who isn't his spouse: $13\cdot12=156$. Together there are $234$, choice (C).`
+      solution: String.raw`Two men: $\binom{13}2=78$ handshakes. A man and a woman who is not his spouse: $13\cdot12=156$. Together there are $234$, choice (C).`
     },
     "r-11am": {
       kind: "practice", slug: "2011-amc-12a-9", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1356,7 +1356,7 @@ The calculation: in $(2n)!$ we separate the even factors, $2\cdot4\cdots(2n)=2^n
     },
     "r-22g": {
       kind: "practice", slug: "2022-girls-in-math-at-yale-individual-2", answer: "8", prompt: "Enter a number.",
-      solution: String.raw`Only $1$ and $4$ differ by more than $2$. So they can't share an edge, and they stand in opposite corners. The $1$ has $4$ places, and the $4$ is then fixed. The numbers $2$ and $3$ fill the other two squares in $2$ ways. So there are $8$ ways.`
+      solution: String.raw`Only $1$ and $4$ differ by more than $2$. So they cannot share an edge, and they stand in opposite corners. The $1$ has $4$ places, and the $4$ is then fixed. The numbers $2$ and $3$ fill the other two squares in $2$ ways. So there are $8$ ways.`
     },
     "r-o1": {
       kind: "practice", answer: "168", prompt: "Enter a number.",
@@ -1415,7 +1415,7 @@ The sum is $90$.`
     "r-92a": {
       kind: "practice", slug: "1992-ahsme-22", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which four points belong to one crossing?`],
-      solution: String.raw`A crossing of two segments uses two points on the $x$-axis and two points on the $y$-axis. Two such pairs, $x_1<x_2$ and $y_1<y_2$, give exactly one crossing: the segments from $x_1$ to $y_2$ and from $x_2$ to $y_1$ meet, and the other two segments don't. So there are at most $\binom{10}2\cdot\binom52=45\cdot10=450$ points. With suitable positions no three segments meet in one point, so the maximum is $450$, choice (B).`
+      solution: String.raw`A crossing of two segments uses two points on the $x$-axis and two points on the $y$-axis. Two such pairs, $x_1<x_2$ and $y_1<y_2$, give exactly one crossing: the segments from $x_1$ to $y_2$ and from $x_2$ to $y_1$ meet, and the other two segments do not. So there are at most $\binom{10}2\cdot\binom52=45\cdot10=450$ points. With suitable positions no three segments meet in one point, so the maximum is $450$, choice (B).`
     },
     "ch-21bm": {
       kind: "practice", slug: "2021-bmmt-individual-17", answer: "108", prompt: "Enter a number.",
@@ -1444,7 +1444,7 @@ These are $106$. The total is $170$.`
     "ch-16mm": {
       kind: "practice", slug: "2016-mmaths-individual-7", answer: "9", prompt: "Enter a number.",
       hints: [String.raw`Look at the finished board. In which states can a number be?`, String.raw`Choose the circled numbers first. What can happen to each of the others?`],
-      solution: String.raw`In the end each number is circled, erased, or neither. Exactly $n-4$ numbers are circled, so $4$ aren't. Each of these $4$ is erased or not, in any combination, since at most $4$ may be erased. And each such picture comes from exactly one way of erasing and circling. So the number of ways is
+      solution: String.raw`In the end each number is circled, erased, or neither. Exactly $n-4$ numbers are circled, so $4$ are not. Each of these $4$ is erased or not, in any combination, since at most $4$ may be erased. And each such picture comes from exactly one way of erasing and circling. So the number of ways is
 $$\binom n4\cdot2^4=2016,\qquad\binom n4=126.$$
 This means $n(n-1)(n-2)(n-3)=126\cdot24=3024=9\cdot8\cdot7\cdot6$. The left side grows with $n$, so $n=9$.`
     },
@@ -1483,7 +1483,7 @@ So for fixed roles there are $5\cdot(4+6+12)=110$ orders. The number is $720\cdo
       hints: [String.raw`What must the sum of $a_1,a_3,a_5,a_7$ be?`, String.raw`Count sets of four numbers with this sum. Which of them contain the $8$?`],
       solution: String.raw`The condition says $a_1+a_3+a_5+a_7=a_2+a_4+a_6+a_8$. All eight numbers have the sum $36$, so both sums are $18$.
 
-Which sets of four numbers have the sum $18$? If the $8$ belongs to the set, the other three have the sum $10$: $\{1,2,7\},\{1,3,6\},\{1,4,5\},\{2,3,5\}$. If the $8$ doesn't belong to it, then the complement is one of these four sets. So there are $8$ sets.
+Which sets of four numbers have the sum $18$? If the $8$ belongs to the set, the other three have the sum $10$: $\{1,2,7\},\{1,3,6\},\{1,4,5\},\{2,3,5\}$. If the $8$ does not belong to it, then the complement is one of these four sets. So there are $8$ sets.
 
 For each set, the four numbers fill the odd places in $4!$ ways, and the others fill the even places in $4!$ ways. The number is $8\cdot24\cdot24=4608$.`
     },
@@ -1499,5 +1499,5 @@ This gives $1+5+20=26$ rows. For descending order there are $26$ more, by readin
     }
   },
   review: { title: "Review Problems", items: ["r-51a", "r-17a8", "r-06a8", "r-07c", "r-90a", "r-11am", "r-22g", "r-o1", "r-21h", "r-claim", "r-05ai", "r-20l", "r-09ar", "r-88ai", "r-09al", "r-92a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-21bm", "ch-15pa", "ch-16mm", "ch-08a", "ch-03a", "ch-20pa", "ch-13h", "ch-20ai"] }
+  challenge: { title: "Challenge Problems", items: ["ch-21bm", "ch-15pa", "ch-16mm", "ch-03a", "ch-08a", "ch-20pa", "ch-13h", "ch-20ai"] }
 };

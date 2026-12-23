@@ -12,13 +12,13 @@ window.MATH_CURRICULUM["combinatorics-1/C1.9"] = {
 - Ben rolls two dice.
 - Cleo has a set of $21$ tiles. Each tile shows two numbers from $1$ to $6$, and every pair occurs once, from $1|1$ to $6|6$. She draws one tile.
 
-In all three cases there are exactly three pairs with the sum $7$, namely $1$ and $6$, $2$ and $5$, $3$ and $4$. So all three should have the same chance. Or shouldn't they?
+In all three cases there are exactly three pairs with the sum $7$, namely $1$ and $6$, $2$ and $5$, $3$ and $4$. So all three should have the same chance. Or should they not?
 
 {{fig:three}}
 
 {{ref:fig:three}} shows all $36$ ordered pairs. Each friend uses this table in a different way, and they get three different answers. The question sounds the same, but the way of choosing is different.
 
-There's no new theorem in this chapter. It's about the step before the calculation. What exactly are we counting? Are the outcomes equally likely? Is there a shorter way? And how do we notice that a nice argument is wrong?
+There is no new theorem in this chapter. It is about the step before the calculation. What exactly are we counting? Are the outcomes equally likely? Is there a shorter way? And how do we notice that a nice argument is wrong?
 
 {{item:c-open}}
 
@@ -74,7 +74,7 @@ Often a problem needs two of them, one after the other. Then we must take care t
 {{item:a-08}}`
     },
     "C1.9.2": {
-      body: String.raw`A condition can be counted directly, or we can count what's forbidden and subtract. Which one is shorter? Look at the words of the problem. "At least one" and "not all" often have a simple opposite. "Exactly" and "in this order" usually go directly.
+      body: String.raw`A condition can be counted directly, or we can count what is forbidden and subtract. Which one is shorter? Look at the words of the problem. "At least one" and "not all" often have a simple opposite. "Exactly" and "in this order" usually go directly.
 
 Two things must be right if we subtract.
 - The total and the forbidden outcomes belong to the __same universe__. If the total counts ordered pairs, the forbidden ones must be ordered pairs, too.
@@ -90,11 +90,11 @@ Two things must be right if we subtract.
 
 {{item:b-02}}
 
-{{item:b-11}}
-
 {{item:b-98}}
 
 {{item:b-13}}
+
+{{item:b-11}}
 
 {{item:b-09}}
 
@@ -102,25 +102,25 @@ Two things must be right if we subtract.
 
 {{item:b-18}}
 
-{{item:b-12}}
-
 {{item:b-16}}
 
 {{item:b-18b}}
 
-{{item:b-99}}
-
 {{item:b-17}}
 
-{{item:b-07}}
+{{item:b-12}}
 
-{{item:b-06}}
+{{item:b-99}}
 
 {{item:b-22}}
 
+{{item:b-06}}
+
 {{item:b-18l}}
 
-{{item:b-16l}}`
+{{item:b-16l}}
+
+{{item:b-07}}`
     },
     "C1.9.3": {
       body: String.raw`A probability can often be found in more than one way.
@@ -130,7 +130,7 @@ Two things must be right if we subtract.
 - __Use a symmetry.__ Which other events have the same probability for a good reason?
 - For an average, add __indicators__.
 
-It's worth doing it twice. If two different ways give the same number, an error is very unlikely.
+It is worth doing it twice. If two different ways give the same number, an error is very unlikely.
 
 {{item:ex-wrist}}
 
@@ -150,15 +150,13 @@ It's worth doing it twice. If two different ways give the same number, an error 
 
 {{item:d-12}}
 
+{{item:d-23c}}
+
 {{item:d-23}}
 
 {{item:d-13}}
 
-{{item:d-13b}}
-
 {{item:d-23a}}
-
-{{item:d-23c}}
 
 {{item:d-19}}
 
@@ -166,23 +164,25 @@ It's worth doing it twice. If two different ways give the same number, an error 
 
 {{item:d-16}}
 
-{{item:d-13u}}
-
-{{item:d-15}}
-
 {{item:d-21}}
 
-{{item:d-08}}
+{{item:d-13u}}
 
 {{item:d-17p}}
 
-{{item:d-19g}}
-
 {{item:d-25}}
+
+{{item:d-13b}}
+
+{{item:d-15}}
+
+{{item:d-19g}}
 
 {{item:d-24}}
 
 {{item:d-26}}
+
+{{item:d-08}}
 
 {{item:d-17a}}
 
@@ -191,17 +191,17 @@ It's worth doing it twice. If two different ways give the same number, an error 
     "C1.9.4": {
       body: String.raw`A wrong solution often looks good, and its answer may even be one of the choices. We look at three typical faults.
 
-__A missing or a double case.__ "Exactly two of three dice are equal. $6$ values for the two and $5$ for the third one, so $30$ outcomes." The die with the other value can be any of the three, so it's $90$. A test with a smaller problem would have shown this: for a die with only two faces, all $8$ outcomes are "all equal" ($2$) or "exactly two equal". That's $6=2\cdot1\cdot3$.
+__A missing or a double case.__ "Exactly two of three dice are equal. $6$ values for the two and $5$ for the third one, so $30$ outcomes." The die with the other value can be any of the three, so it is $90$. A test with a smaller problem would have shown this: for a die with only two faces, all $8$ outcomes are "all equal" ($2$) or "exactly two equal". That is $6=2\cdot1\cdot3$.
 
-__A division that doesn't work.__ We may divide by $k$ only if every object was counted exactly $k$ times.
+__A division that does not work.__ We may divide by $k$ only if every object was counted exactly $k$ times.
 
 {{fig:cakes}}
 
-A round cake is cut into four pieces, and each piece has a cherry or none. How many different cakes are there if turning the cake doesn't count? "$2^4=16$ cakes, and each one can be turned into $4$ positions. So $16\div4=4$." But {{ref:fig:cakes}} shows $6$ cakes. A cake with cherries everywhere looks the same after every turn, so it was counted once and not four times. The cake with two opposite cherries was counted twice. The numbers are $1,4,4,2,4,1$, with the sum $16$.
+A round cake is cut into four pieces, and each piece has a cherry or none. How many different cakes are there if turning the cake does not count? "$2^4=16$ cakes, and each one can be turned into $4$ positions. So $16\div4=4$." But {{ref:fig:cakes}} shows $6$ cakes. A cake with cherries everywhere looks the same after every turn, so it was counted once and not four times. The cake with two opposite cherries was counted twice. The numbers are $1,4,4,2,4,1$, with the sum $16$.
 
-At a round table with different people this can't happen. No turn leaves the seating unchanged. That's why the division works there.
+At a round table with different people this cannot happen. No turn leaves the seating unchanged. That is why the division works there.
 
-__False independence.__ "The first number is odd with $\frac12$, the second one, too, so both are odd with $\frac14$." That's right for two dice, but not for two slips from a hat with $1$ to $6$. There it's $\frac12\cdot\frac25=\frac15$.
+__False independence.__ "The first number is odd with $\frac12$, the second one, too, so both are odd with $\frac14$." That is right for two dice, but not for two slips from a hat with $1$ to $6$. There it is $\frac12\cdot\frac25=\frac15$.
 
 {{item:ex-odd}}
 
@@ -211,13 +211,13 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 ### Practice
 
+{{item:f-11}}
+
 {{item:f-14}}
 
 {{item:f-07}}
 
 {{item:f-96}}
-
-{{item:f-11}}
 
 {{item:f-14a}}
 
@@ -252,6 +252,8 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 {{item:g-86}}
 
+{{item:g-24}}
+
 {{item:g-99}}
 
 {{item:g-15}}
@@ -268,8 +270,6 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 {{item:g-70}}
 
-{{item:g-24}}
-
 {{item:g-18}}`
     }
   },
@@ -278,9 +278,9 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 - First we say what one outcome is. Order, repetition, names of groups and the question whether everything is used decide the model.
 - The total and the good or bad outcomes belong to the same universe.
-- Outcomes that we can list aren't always equally likely. The way of choosing decides.
+- Outcomes that we can list are not always equally likely. The way of choosing decides.
 - We may divide by $k$ only if every object was counted exactly $k$ times.
-- A probability that we've found in two ways can be trusted.
+- A probability that we have found in two ways can be trusted.
 
 ### Signals to look for
 
@@ -313,14 +313,14 @@ In all these problems the conditions were clear, and we counted what fits. In Ch
     "ex-rook": {
       kind: "example", slug: "2012-hmmt-november-general-5",
       title: "A set that hides an assignment",
-      solution: String.raw`One outcome is a set of three squares, because the rooks look alike. No two squares share a row or a column. So we need three rows and three columns, and each chosen row gets one of the chosen columns. That's $\binom63$ ways for the rows, $\binom63$ for the columns and $3!$ for the assignment: $20\cdot20\cdot6=2400$.
+      solution: String.raw`One outcome is a set of three squares, because the rooks look alike. No two squares share a row or a column. So we need three rows and three columns, and each chosen row gets one of the chosen columns. That is $\binom63$ ways for the rows, $\binom63$ for the columns and $3!$ for the assignment: $20\cdot20\cdot6=2400$.
 
 If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This counts each set in $3!$ orders, and $14\,400\div6=2400$. Here we may divide, because every set is counted exactly six times.`
     },
     "ex-jody": {
       kind: "example", slug: "2020-hmmt-november-general-3",
       title: "Groups without names",
-      solution: String.raw`First we divide the balls into two triangles. The two groups have no names, so there are $\binom63\div2=10$ ways. Now the balls are different, and so are the six places between them. The six sticks can be put into these places in $6!=720$ ways. If we turn or reflect a triangle, the same sticks connect the same balls. So we've already counted each arrangement only once. The answer is $10\cdot720=7200$.`
+      solution: String.raw`First we divide the balls into two triangles. The two groups have no names, so there are $\binom63\div2=10$ ways. Now the balls are different, and so are the six places between them. The six sticks can be put into these places in $6!=720$ ways. If we turn or reflect a triangle, the same sticks connect the same balls. So we have already counted each arrangement only once. The answer is $10\cdot720=7200$.`
     },
     "c-model": {
       kind: "checkpoint",
@@ -335,11 +335,11 @@ If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This
     },
     "a-19": {
       kind: "practice", slug: "2019-mbmt-lower-counting-4", answer: "101", prompt: "Enter a number.",
-      solution: String.raw`The order of the hops doesn't matter for the place, only the number of hops down. This number is one of $0,1,\dots,100$, and different numbers give different places. So $101$.`
+      solution: String.raw`The order of the hops does not matter for the place, only the number of hops down. This number is one of $0,1,\dots,100$, and different numbers give different places. So $101$.`
     },
     "a-22": {
       kind: "practice", slug: "2022-girls-in-math-at-yale-individual-4", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`An outcome is a sequence that begins with $n$ and has $n$ rolls. If $n=2$, the other roll is $4$: one sequence. If $n=4$, three rolls with the product $2$ follow: $2,1,1$ in three orders. $n=1$ gives the product $1$, and $3,5,6$ don't divide $8$. So there are $4$ sequences.`
+      solution: String.raw`An outcome is a sequence that begins with $n$ and has $n$ rolls. If $n=2$, the other roll is $4$: one sequence. If $n=4$, three rolls with the product $2$ follow: $2,1,1$ in three orders. $n=1$ gives the product $1$, and $3,5,6$ do not divide $8$. So there are $4$ sequences.`
     },
     "a-16": {
       kind: "practice", slug: "2016-bmt-discrete-math-3", answer: "3744", prompt: "Enter a number.",
@@ -355,45 +355,45 @@ If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This
     },
     "a-15": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-13", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`One digit occurs exactly twice in $10\cdot9\cdot3=270$ of the $1000$ numbers. That's $0.27$. The letters are all different in the part $\frac{25\cdot24}{26^2}\approx0.888$ of the cases. So about $0.27\cdot0.888\approx0.24$ of the plates remain, and $76\%$ can be eliminated, choice (A).`
+      solution: String.raw`One digit occurs exactly twice in $10\cdot9\cdot3=270$ of the $1000$ numbers. That is $0.27$. The letters are all different in the part $\frac{25\cdot24}{26^2}\approx0.888$ of the cases. So about $0.27\cdot0.888\approx0.24$ of the plates remain, and $76\%$ can be eliminated, choice (A).`
     },
     "a-04": {
       kind: "practice", slug: "2004-hmmt-february-combinatorics-6", answer: "41", prompt: "Enter a number.",
-      solution: String.raw`If Bill and Karl serve, we choose $3$ of the other $7$ people, but not both Alice and Jane: $\binom73-5=30$. If they don't serve, we choose $5$ of the other $7$, but not both Alice and Jane: $\binom75-\binom53=11$. Together $41$.`
+      solution: String.raw`If Bill and Karl serve, we choose $3$ of the other $7$ people, but not both Alice and Jane: $\binom73-5=30$. If they do not serve, we choose $5$ of the other $7$, but not both Alice and Jane: $\binom75-\binom53=11$. Together $41$.`
     },
     "a-15b": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-16", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The conditions say that neighboring digits always have the same difference $d$. So an outcome is a first digit and a difference. For $d=0$ there are $10$. For $d=1$ the first digit is at most $5$: $6$ ways. For $d=2$ it's at most $1$: $2$ ways. The negative differences give the same numbers again. Larger steps don't fit. So $10+2\cdot6+2\cdot2=26$, choice (E).`
+      solution: String.raw`The conditions say that neighboring digits always have the same difference $d$. So an outcome is a first digit and a difference. For $d=0$ there are $10$. For $d=1$ the first digit is at most $5$: $6$ ways. For $d=2$ it is at most $1$: $2$ ways. The negative differences give the same numbers again. Larger steps do not fit. So $10+2\cdot6+2\cdot2=26$, choice (E).`
     },
     "a-17": {
       kind: "practice", slug: "2017-amc-8-20", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We begin with the place that has the strongest condition. The ones digit is odd: $5$ ways. The thousands digit isn't $0$ and isn't the ones digit: $8$ ways. Then $8$ and $7$ digits are left. So $\frac{5\cdot8\cdot8\cdot7}{9000}=\frac{2240}{9000}=\frac{56}{225}$, choice (B).`
+      solution: String.raw`We begin with the place that has the strongest condition. The ones digit is odd: $5$ ways. The thousands digit is not $0$ and is not the ones digit: $8$ ways. Then $8$ and $7$ digits are left. So $\frac{5\cdot8\cdot8\cdot7}{9000}=\frac{2240}{9000}=\frac{56}{225}$, choice (B).`
     },
     "a-08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-1", answer: "60", prompt: "Enter a number.",
       hints: [String.raw`In which position must a flat block of nine cubes stand?`],
-      solution: String.raw`The line goes up at $45^\circ$, so the block must stand upright. The large cube has $3$ upright blocks that face the front and $3$ that face the side. In such a block, a square of $3\times3$, we need two squares on a diagonal line. One direction has diagonals with $2$, $3$ and $2$ squares: $1+3+1=5$ pairs. With the other direction that's $10$. No pair belongs to two of the blocks. So the answer is $6\cdot10=60$.`
+      solution: String.raw`The line goes up at $45^\circ$, so the block must stand upright. The large cube has $3$ upright blocks that face the front and $3$ that face the side. In such a block, a square of $3\times3$, we need two squares on a diagonal line. One direction has diagonals with $2$, $3$ and $2$ squares: $1+3+1=5$ pairs. With the other direction that is $10$. No pair belongs to two of the blocks. So the answer is $6\cdot10=60$.`
     },
     "ex-duke": {
       kind: "example", slug: "2018-duke-math-meet-individual-3",
       title: "The same circle, two ways",
-      solution: String.raw`__Subtract.__ An outcome is a set of three students: $\binom{20}3=1140$. Three students side by side: $20$ sets. Exactly two of them side by side: $20$ pairs, and the third one is not one of these two and not next to them, so $16$ choices. That's $320$ sets. So $1140-340=800$ sets are good, and the probability is $\frac{800}{1140}=\frac{40}{57}$.
+      solution: String.raw`__Subtract.__ An outcome is a set of three students: $\binom{20}3=1140$. Three students side by side: $20$ sets. Exactly two of them side by side: $20$ pairs, and the third one is not one of these two and not next to them, so $16$ choices. That is $320$ sets. So $1140-340=800$ sets are good, and the probability is $\frac{800}{1140}=\frac{40}{57}$.
 
 {{fig:ring}}
 
-__Directly.__ We ask what happens after the first student is chosen (see {{ref:fig:ring}}). The other $19$ seats form a row, and all $\binom{19}2=171$ pairs are equally likely. The two seats at the ends are forbidden. In the $17$ seats between them we need two that aren't neighbors: $\binom{16}2=120$. So $\frac{120}{171}=\frac{40}{57}$.
+__Directly.__ We ask what happens after the first student is chosen (see {{ref:fig:ring}}). The other $19$ seats form a row, and all $\binom{19}2=171$ pairs are equally likely. The two seats at the ends are forbidden. In the $17$ seats between them we need two that are not neighbors: $\binom{16}2=120$. So $\frac{120}{171}=\frac{40}{57}$.
 
 The two ways use different universes, $1140$ sets and $171$ pairs. Each of them is right, because we stayed in one universe for the total and for the good outcomes.`
     },
     "ex-gap": {
       kind: "example", slug: "2002-hmmt-february-advanced-topics-5",
       title: "The opposite is a simple picture",
-      solution: String.raw`The property says that $S$ has a hole. Directly this is hard to count, since holes can have many forms. The opposite is easy: $S$ has no hole. Then $S$ is empty, or it's a block of numbers in a row. A block with at least two numbers is given by its first and last one: $\binom{10}2=45$. There are $10$ blocks with one number, and one empty set. So $2^{10}-56=968$ sets have a hole.`
+      solution: String.raw`The property says that $S$ has a hole. Directly this is hard to count, since holes can have many forms. The opposite is easy: $S$ has no hole. Then $S$ is empty, or it is a block of numbers in a row. A block with at least two numbers is given by its first and last one: $\binom{10}2=45$. There are $10$ blocks with one number, and one empty set. So $2^{10}-56=968$ sets have a hole.`
     },
     "c-univ": {
       kind: "checkpoint",
-      q: String.raw`Two dice are rolled. A student wants the probability that at least one of them shows a $6$: "There are $21$ results. No $6$ occurs in $15$ of them. So it's $\frac{6}{21}$." What's the fault?`,
-      choices: [String.raw`The $21$ results aren't equally likely.`, String.raw`The $15$ should be $25$, and the $21$ is right.`, String.raw`One must not use the opposite with "at least one".`, String.raw`There's no fault.`],
+      q: String.raw`Two dice are rolled. A student wants the probability that at least one of them shows a $6$: "There are $21$ results. No $6$ occurs in $15$ of them. So it is $\frac{6}{21}$." What is the fault?`,
+      choices: [String.raw`The $21$ results are not equally likely.`, String.raw`The $15$ should be $25$, and the $21$ is right.`, String.raw`One must not use the opposite with "at least one".`, String.raw`There is no fault.`],
       answer: "A",
       solution: String.raw`The $21$ unordered results are Cleo's tiles, not Ben's dice. A mixed result has twice the probability of a double. With ordered pairs we get $1-\frac{25}{36}=\frac{11}{36}$. Changing only one of the two numbers mixes two universes, and that makes it worse.`
     },
@@ -411,7 +411,7 @@ The two ways use different universes, $1140$ sets and $171$ pairs. Each of them 
     },
     "b-13": {
       kind: "practice", slug: "2013-pascal-contest-24", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Together the trips have $50\%+80\%+90\%=220\%$ of the students. If everybody went on two trips, it would be $200\%$. So the students with three trips are $20\%$. That's $160$ students, and the school has $800$, choice (D).`
+      solution: String.raw`Together the trips have $50\%+80\%+90\%=220\%$ of the students. If everybody went on two trips, it would be $200\%$. So the students with three trips are $20\%$. That is $160$ students, and the school has $800$, choice (D).`
     },
     "b-09": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-18", answer: "E", prompt: "Enter the letter of your choice.",
@@ -439,12 +439,12 @@ The two ways use different universes, $1140$ sets and $171$ pairs. Each of them 
     },
     "b-99": {
       kind: "practice", slug: "1999-lehigh-math-contest-31", answer: "35/46", prompt: "Enter a fraction.",
-      solution: String.raw`After the first person there's a row of $24$ people with $\binom{24}2=276$ pairs. The ends are forbidden. In the row of $22$ between them there are $\binom{21}2=210$ pairs that aren't neighbors. So $\frac{210}{276}=\frac{35}{46}$.`
+      solution: String.raw`After the first person there is a row of $24$ people with $\binom{24}2=276$ pairs. The ends are forbidden. In the row of $22$ between them there are $\binom{21}2=210$ pairs that are not neighbors. So $\frac{210}{276}=\frac{35}{46}$.`
     },
     "b-17": {
       kind: "practice", slug: "2017-fermat-contest-24", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What's the opposite of the property? Can both faults occur in the same tournament?`],
-      solution: String.raw`The opposite: some team wins all its games, or some team loses all of them. At most one team can win everything, so the first one has the probability $8\cdot\frac1{2^7}=\frac1{16}$. The second one has the same probability. Both happen if one team wins everything and another one loses everything: $8\cdot7$ choices of the teams, and $13$ games are fixed. That's $\frac{56}{2^{13}}=\frac7{1024}$. So the answer is $1-\frac18+\frac7{1024}=\frac{903}{1024}$, choice (D).`
+      hints: [String.raw`What is the opposite of the property? Can both faults occur in the same tournament?`],
+      solution: String.raw`The opposite: some team wins all its games, or some team loses all of them. At most one team can win everything, so the first one has the probability $8\cdot\frac1{2^7}=\frac1{16}$. The second one has the same probability. Both happen if one team wins everything and another one loses everything: $8\cdot7$ choices of the teams, and $13$ games are fixed. That is $\frac{56}{2^{13}}=\frac7{1024}$. So the answer is $1-\frac18+\frac7{1024}=\frac{903}{1024}$, choice (D).`
     },
     "b-07": {
       kind: "practice", slug: "2007-hmmt-february-combinatorics-6", answer: "7/33", prompt: "Enter a fraction.",
@@ -466,7 +466,7 @@ If $5$ occurs twice, the third one is $4$ or $8$: $3\cdot2=6$. Together $102$.`
 
 At seat $4$: the seats $2,3$ must get people from different couples. There are $4\cdot2=8$ ways, and the two others have $2$ ways at $5,6$. So $16$.
 
-At seat $3$: seat $5$ has the neighbors $4$ and $6$. So the partner of the person at $5$ must sit at $2$. There are $4$ choices for this person, and $2$ ways for the other couple at $4$ and $6$. So $8$. At seat $5$ it's the same with left and right exchanged: $8$.
+At seat $3$: seat $5$ has the neighbors $4$ and $6$. So the partner of the person at $5$ must sit at $2$. There are $4$ choices for this person, and $2$ ways for the other couple at $4$ and $6$. So $8$. At seat $5$ it is the same with left and right exchanged: $8$.
 
 Together $32$, and $\frac{32}{120}=\frac4{15}$.`
     },
@@ -480,7 +480,7 @@ For one family there are $\binom83=56$ sets of seats, and $8$ of them are blocks
     "b-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-26", answer: "19", prompt: "Enter a number.",
       hints: [String.raw`How can $6$ cards be divided among $4$ suits so that every suit occurs?`],
-      solution: String.raw`The suits have $3,1,1,1$ or $2,2,1,1$ cards. For the first there are $4$ choices of the suit with three cards, and $\binom{13}3\cdot13^3=286\cdot13^3$ hands. Since $286=22\cdot13$, that's $88\cdot13^4$. For the second there are $\binom42=6$ choices, and $\binom{13}2^2\cdot13^2=78^2\cdot13^2=36\cdot13^4$ hands. That's $216\cdot13^4$. So $N=304\cdot13^4=16\cdot19\cdot13^4$. The largest prime factor is $19$.
+      solution: String.raw`The suits have $3,1,1,1$ or $2,2,1,1$ cards. For the first there are $4$ choices of the suit with three cards, and $\binom{13}3\cdot13^3=286\cdot13^3$ hands. Since $286=22\cdot13$, that is $88\cdot13^4$. For the second there are $\binom42=6$ choices, and $\binom{13}2^2\cdot13^2=78^2\cdot13^2=36\cdot13^4$ hands. That is $216\cdot13^4$. So $N=304\cdot13^4=16\cdot19\cdot13^4$. The largest prime factor is $19$.
 
 "One card of each suit and then any two others" would give $13^4\binom{48}2$. That counts many hands several times.`
     },
@@ -491,14 +491,14 @@ For one family there are $\binom83=56$ sets of seats, and $8$ of them are blocks
 
 __Counting.__ An outcome is a word with the letters B, R, G, three of each, one letter for each athlete: $\frac{9!}{3!\,3!\,3!}=1680$ words. For a good word the three tallest get different colors in $3!$ ways, and the others get two of each color: $\frac{6!}{2!\,2!\,2!}=90$. So $\frac{6\cdot90}{1680}=\frac9{28}$.
 
-__Step by step.__ Let the three tallest draw first. The order of drawing doesn't change the chances. The first one gets any band. The second one gets another color with $\frac68$, and the third one the last color with $\frac37$. So $\frac68\cdot\frac37=\frac9{28}$, choice (C).`
+__Step by step.__ Let the three tallest draw first. The order of drawing does not change the chances. The first one gets any band. The second one gets another color with $\frac68$, and the third one the last color with $\frac37$. So $\frac68\cdot\frac37=\frac9{28}$, choice (C).`
     },
     "ex-last": {
       kind: "example", slug: "2021-columbus-state-tournament-17",
-      title: "Don't stop the experiment",
+      title: "Do not stop the experiment",
       solution: String.raw`Bill stops as soon as one color is out. The stopping makes the count difficult, since the outcomes have different lengths. So we let him go on in our minds and take out all nine balls. The last ball that he really picks is blue exactly if the blue balls are out first. That means that the last ball of all nine is red.
 
-The last one of nine is any of the balls with the same probability. So it's red with $\frac69=\frac23$, and $q-p=1$, choice (A).`
+The last one of nine is any of the balls with the same probability. So it is red with $\frac69=\frac23$, and $q-p=1$, choice (A).`
     },
     "ex-play": {
       kind: "example", slug: "2011-utah-state-math-contest-senior-5",
@@ -509,30 +509,30 @@ We look at all series in which the Lakers win Game $2$ and the Jazz win the seri
 
 A series with five games has the probability $\frac1{32}$, and one with four games $\frac1{16}$. So all together they have $\frac1{32}+\frac1{16}+\frac1{32}+\frac1{32}=\frac5{32}$. The Lakers won Game $1$ only in the first one. So the probability is $\frac1{32}\div\frac5{32}=\frac15$, choice (A).
 
-If we only count, we get $\frac14$, and that's one of the choices.`
+If we only count, we get $\frac14$, and that is one of the choices.`
     },
     "ex-exp": {
       kind: "example",
       title: "Couples at a round table",
-      problem: String.raw`Four couples sit down at random at a round table with eight chairs. What's the expected number of couples who sit side by side?`,
+      problem: String.raw`Four couples sit down at random at a round table with eight chairs. What is the expected number of couples who sit side by side?`,
       solution: String.raw`For one couple: wherever one of them sits, two of the seven other chairs are next to this one. So the probability is $\frac27$. The indicators of the four couples have the expected values $\frac27$ each. By linearity the expected number is $4\cdot\frac27=\frac87$.
 
-The four events aren't independent, because the couples compete for the same chairs. For the expected value this doesn't matter. But the probability that no couple sits together isn't $\left(\frac57\right)^4$.`
+The four events are not independent, because the couples compete for the same chairs. For the expected value this does not matter. But the probability that no couple sits together is not $\left(\frac57\right)^4$.`
     },
     "c-method": {
       kind: "checkpoint",
-      q: String.raw`A deck of cards is shuffled. What's the probability that the first ace comes directly before the second ace in the deck, so that no other card lies between them? A student wants to find it. Which start is wrong?`,
+      q: String.raw`A deck of cards is shuffled. What is the probability that the first ace comes directly before the second ace in the deck, so that no other card lies between them? A student wants to find it. Which start is wrong?`,
       choices: [String.raw`An outcome is the set of the four places of the aces. All $\binom{52}4$ sets are equally likely.`, String.raw`An outcome is an order of all $52$ cards. All $52!$ orders are equally likely.`, String.raw`The other $48$ cards are in a row. The aces are put into the $49$ gaps, and we use that all sets of places are equally likely.`, String.raw`An outcome is the number of cards between the first and the second ace. This number is one of $0,1,\dots,48$, and so the probability is $\frac1{49}$.`],
       answer: "D",
-      solution: String.raw`The numbers $0$ to $48$ aren't equally likely. For $48$ cards between them only one set of places is possible. For $0$ cards there are many. The first three descriptions use outcomes that are equally likely.`
+      solution: String.raw`The numbers $0$ to $48$ are not equally likely. For $48$ cards between them only one set of places is possible. For $0$ cards there are many. The first three descriptions use outcomes that are equally likely.`
     },
     "d-17": {
       kind: "practice", slug: "2017-bmmt-individual-13", answer: "3/5", prompt: "Enter a fraction.",
-      solution: String.raw`Wherever Bob sits, $2$ of the other $5$ seats are next to him. So Alice isn't next to him with $\frac35$.`
+      solution: String.raw`Wherever Bob sits, $2$ of the other $5$ seats are next to him. So Alice is not next to him with $\frac35$.`
     },
     "d-12": {
       kind: "practice", slug: "2012-bmmt-individual-13", answer: "6/7", prompt: "Enter a fraction.",
-      solution: String.raw`$12$ of the $14$ other seats aren't next to Luke. So $\frac{12}{14}=\frac67$.`
+      solution: String.raw`$12$ of the $14$ other seats are not next to Luke. So $\frac{12}{14}=\frac67$.`
     },
     "d-23": {
       kind: "practice", slug: "2023-hmmt-november-general-1", answer: "4/27", prompt: "Enter a fraction.",
@@ -544,11 +544,11 @@ The four events aren't independent, because the couples compete for the same cha
     },
     "d-13b": {
       kind: "practice", slug: "2013-hmmt-february-combinatorics-1", answer: "15/52", prompt: "Enter a fraction.",
-      solution: String.raw`The first card can be any card. Then the second card has the same suit and another number in $12$ cases, and the same number and another suit in $3$ cases. So $\frac{15}{52}$. The same card again has both, so it doesn't count.`
+      solution: String.raw`The first card can be any card. Then the second card has the same suit and another number in $12$ cases, and the same number and another suit in $3$ cases. So $\frac{15}{52}$. The same card again has both, so it does not count.`
     },
     "d-23a": {
       kind: "practice", slug: "2023-amc-10a-7", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The total $3$ is reached with $3$, with $1,2$ or $2,1$, or with $1,1,1$. What comes later doesn't matter. The first way has the probability $\frac16$, the next two $\frac1{36}$ each, the last one $\frac1{216}$. Together $\frac{36+12+1}{216}=\frac{49}{216}$, choice (B).`
+      solution: String.raw`The total $3$ is reached with $3$, with $1,2$ or $2,1$, or with $1,1,1$. What comes later does not matter. The first way has the probability $\frac16$, the next two $\frac1{36}$ each, the last one $\frac1{216}$. Together $\frac{36+12+1}{216}=\frac{49}{216}$, choice (B).`
     },
     "d-23c": {
       kind: "practice", slug: "2023-cayley-contest-24", answer: "23", prompt: "Enter a number.",
@@ -558,11 +558,11 @@ The sum is $\frac{14}{32}=\frac7{16}$, and $a+b=23$.`
     },
     "d-19": {
       kind: "practice", slug: "2019-hmmt-november-general-3", answer: "1/2019", prompt: "Enter a fraction.",
-      solution: String.raw`At the start all $2019$ numbers have the same role. The rules never prefer one of them. So at the last roll every number has the same probability, and it's $\frac1{2019}$.`
+      solution: String.raw`At the start all $2019$ numbers have the same role. The rules never prefer one of them. So at the last roll every number has the same probability, and it is $\frac1{2019}$.`
     },
     "d-20": {
       kind: "practice", slug: "2020-utah-state-math-contest-junior-22", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If the two teachers sit side by side, the three students are in a row, and the middle one has no teacher as a neighbor. If they don't, there's one student on one side between them and two on the other, and each has a teacher as a neighbor. For the second teacher, $2$ of the $4$ other seats aren't next to the first one. So $50\%$, choice (A).`
+      solution: String.raw`If the two teachers sit side by side, the three students are in a row, and the middle one has no teacher as a neighbor. If they do not, there is one student on one side between them and two on the other, and each has a teacher as a neighbor. For the second teacher, $2$ of the $4$ other seats are not next to the first one. So $50\%$, choice (A).`
     },
     "d-16": {
       kind: "practice", slug: "2016-mbmt-upper-counting-7", answer: "1/1820", prompt: "Enter a fraction.",
@@ -570,11 +570,11 @@ The sum is $\frac{14}{32}=\frac7{16}$, and $a+b=23$.`
     },
     "d-13u": {
       kind: "practice", slug: "2013-utah-state-math-contest-senior-29", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We go on in our minds until all fish are caught. Dan isn't eaten exactly if all trout are caught before him. Then only catfish are left. If the catfish are out first, Dan is eaten, too. Among Dan and the $T$ trout, Dan must be the last one. This has the probability $\frac1{T+1}$, choice (E).`
+      solution: String.raw`We go on in our minds until all fish are caught. Dan is not eaten exactly if all trout are caught before him. Then only catfish are left. If the catfish are out first, Dan is eaten, too. Among Dan and the $T$ trout, Dan must be the last one. This has the probability $\frac1{T+1}$, choice (E).`
     },
     "d-15": {
       kind: "practice", slug: "2015-hmmt-february-combinatorics-2", answer: "3/7", prompt: "Enter a fraction.",
-      solution: String.raw`Rounds in which he doesn't stop change nothing. So we look only at the pairs that make him stop. Same type: $3$ pairs. A synthetic and a complex one: $2\cdot2=4$ pairs. All these are equally likely, so $\frac37$.`
+      solution: String.raw`Rounds in which he does not stop change nothing. So we look only at the pairs that make him stop. Same type: $3$ pairs. A synthetic and a complex one: $2\cdot2=4$ pairs. All these are equally likely, so $\frac37$.`
     },
     "d-21": {
       kind: "practice", slug: "2021-bmt-discrete-math-4", answer: "5/84", prompt: "Enter a fraction.",
@@ -586,10 +586,10 @@ The sum is $\frac{14}{32}=\frac7{16}$, and $a+b=23$.`
     },
     "d-17p": {
       kind: "practice", slug: "2017-pumac-division-a-combinatorics-1", answer: "1009", prompt: "Enter a number.",
-      hints: [String.raw`Follow one single turtle. What's the probability that it isn't chosen while $n$ turtles are there?`],
-      solution: String.raw`We follow one turtle. If there are $n$ turtles, it isn't chosen with $\frac{n-2}n$. This must happen for $n=2017,2016,\dots,3$. In the product almost everything cancels:
+      hints: [String.raw`Follow one single turtle. What is the probability that it is not chosen while $n$ turtles are there?`],
+      solution: String.raw`We follow one turtle. If there are $n$ turtles, it is not chosen with $\frac{n-2}n$. This must happen for $n=2017,2016,\dots,3$. In the product almost everything cancels:
 $$\frac{2015}{2017}\cdot\frac{2014}{2016}\cdots\frac24\cdot\frac13=\frac{2\cdot1}{2017\cdot2016}.$$
-Two turtles can't both stay alone, because then $2015$ turtles would have become none. So we may add the probabilities for all $2017$ turtles: $\frac2{2016}=\frac1{1008}$. The answer is $1009$.`
+Two turtles cannot both stay alone, because then $2015$ turtles would have become none. So we may add the probabilities for all $2017$ turtles: $\frac2{2016}=\frac1{1008}$. The answer is $1009$.`
     },
     "d-19g": {
       kind: "practice", slug: "2019-girls-in-math-at-yale-individual-10", answer: "9/55", prompt: "Enter a fraction.",
@@ -602,7 +602,7 @@ Two turtles can't both stay alone, because then $2015$ turtles would have become
     "d-24": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-20", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How many pairs of neighbors at the table consist of two adults?`],
-      solution: String.raw`Around the table there are $8$ pairs of neighbors. The children don't sit side by side, so $4$ of these pairs contain a child, and the other $4$ consist of two adults. That's true for every allowed seating. There are $\binom62=15$ pairs of adults, and all have the same role. So each of them has the probability $\frac4{15}$ of sitting side by side, choice (A).`
+      solution: String.raw`Around the table there are $8$ pairs of neighbors. The children do not sit side by side, so $4$ of these pairs contain a child, and the other $4$ consist of two adults. That is true for every allowed seating. There are $\binom62=15$ pairs of adults, and all have the same role. So each of them has the probability $\frac4{15}$ of sitting side by side, choice (A).`
     },
     "d-26": {
       kind: "practice", slug: "2026-amc-10b-19", answer: "D", prompt: "Enter the letter of your choice.",
@@ -624,21 +624,21 @@ $p+q=781$.`
     "ex-odd": {
       kind: "example", slug: "2016-amc-10a-12",
       title: "A little less than expected",
-      solution: String.raw`With independent choices the product would be odd with $\left(\frac12\right)^3=\frac18$. But the integers are distinct. After an odd number is taken, there are $1007$ odd ones among $2015$ numbers, and that's less than half. For the third one it's $\frac{1006}{2014}$, still less than half. So $p<\frac18$, choice (A).`
+      solution: String.raw`With independent choices the product would be odd with $\left(\frac12\right)^3=\frac18$. But the integers are distinct. After an odd number is taken, there are $1007$ odd ones among $2015$ numbers, and that is less than half. For the third one it is $\frac{1006}{2014}$, still less than half. So $p<\frac18$, choice (A).`
     },
     "ex-race": {
       kind: "example", slug: "2019-pumac-division-b-combinatorics-2",
       title: "Five runners, but not one fifth",
-      solution: String.raw`"There are five runners with equal skill, so it's $\frac15$." But if the tied pair is first, two runners are in first place. So the five events overlap, and their probabilities have a sum larger than $1$.
+      solution: String.raw`"There are five runners with equal skill, so it is $\frac15$." But if the tied pair is first, two runners are in first place. So the five events overlap, and their probabilities have a sum larger than $1$.
 
 Exactly two runners tie, so there are four groups: one pair and three single runners. All outcomes are equally likely, so Rahul's group is first with $\frac14$. We check it by counting. The pair can be chosen in $\binom52=10$ ways, and the four groups have $4!$ orders: $240$ outcomes. For each choice of the pair, Rahul's group is first in $3!$ orders: $60$ outcomes. So $\frac14$, and $m+n=5$.`
     },
     "c-fault": {
       kind: "checkpoint",
       q: String.raw`"I choose two cards from a deck. The probability of at least one ace is $\frac4{52}+\frac4{51}$." Which fault is it?`,
-      choices: [String.raw`Only the second fraction is wrong: it should be $\frac3{51}$.`, String.raw`The two fractions must be multiplied.`, String.raw`The second card is an ace with $\frac4{51}$ only if the first one is no ace. So $\frac4{51}$ needs the factor $\frac{48}{52}$.`, String.raw`There's no fault.`],
+      choices: [String.raw`Only the second fraction is wrong: it should be $\frac3{51}$.`, String.raw`The two fractions must be multiplied.`, String.raw`The second card is an ace with $\frac4{51}$ only if the first one is no ace. So $\frac4{51}$ needs the factor $\frac{48}{52}$.`, String.raw`There is no fault.`],
       answer: "C",
-      solution: String.raw`There are two cases without overlap: the first card is an ace, or it isn't and the second one is. So the probability is $\frac4{52}+\frac{48}{52}\cdot\frac4{51}=\frac{33}{221}$. With $\frac3{51}$ we'd describe the case that the first card is an ace. That case is already counted.`
+      solution: String.raw`There are two cases without overlap: the first card is an ace, or it is not and the second one is. So the probability is $\frac4{52}+\frac{48}{52}\cdot\frac4{51}=\frac{33}{221}$. With $\frac3{51}$ we would describe the case that the first card is an ace. That case is already counted.`
     },
     "f-14": {
       kind: "practice", slug: "2014-amc-8-18", answer: "D", prompt: "Enter the letter of your choice.",
@@ -646,7 +646,7 @@ Exactly two runners tie, so there are four groups: one pair and three single run
     },
     "f-07": {
       kind: "practice", slug: "2007-amc-8-24", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The order doesn't matter for divisibility by $3$, only the digit that's left out. The sum of all four is $10$. Without $1$ it's $9$ and without $4$ it's $6$. Without $2$ or $3$ it's $8$ or $7$. So $\frac24=\frac12$, choice (C).`
+      solution: String.raw`The order does not matter for divisibility by $3$, only the digit that is left out. The sum of all four is $10$. Without $1$ it is $9$ and without $4$ it is $6$. Without $2$ or $3$ it is $8$ or $7$. So $\frac24=\frac12$, choice (C).`
     },
     "f-96": {
       kind: "practice", slug: "1996-ahsme-22", answer: "B", prompt: "Enter the letter of your choice.",
@@ -654,7 +654,7 @@ Exactly two runners tie, so there are four groups: one pair and three single run
     },
     "f-11": {
       kind: "practice", slug: "2011-pascal-contest-23", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $p=0$ we need $q+r+s=4$: $\binom62=15$ quadruples. For $p=1$ it's $q+r+s=2$: $\binom42=6$. For $p=2$ there's one. All $22$ are equally likely. The sum $p+q+r+s=4-p$ is $3$ only for $p=1$. So $\frac6{22}=\frac3{11}$, choice (B).`
+      solution: String.raw`For $p=0$ we need $q+r+s=4$: $\binom62=15$ quadruples. For $p=1$ it is $q+r+s=2$: $\binom42=6$. For $p=2$ there is one. All $22$ are equally likely. The sum $p+q+r+s=4-p$ is $3$ only for $p=1$. So $\frac6{22}=\frac3{11}$, choice (B).`
     },
     "f-14a": {
       kind: "practice", slug: "2014-arml-individual-2", answer: "9/25", prompt: "Enter a fraction.",
@@ -669,14 +669,14 @@ The sum is $25$. All $4^3=64$ outcomes are equally likely, so $\frac{25}{64}$.`
     },
     "f-22": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-15", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With $r$ red balls the number of good sets is $r\binom{8-r}2$. For $r=1,2,3,4$ we get $21,30,30,24$, and for larger $r$ it's still less. So $2$ and $3$ are equally good, choice (C).`
+      solution: String.raw`With $r$ red balls the number of good sets is $r\binom{8-r}2$. For $r=1,2,3,4$ we get $21,30,30,24$, and for larger $r$ it is still less. So $2$ and $3$ are equally good, choice (C).`
     },
     "f-ace": {
       kind: "practice", answer: "1/33", prompt: "Enter a fraction.",
       problem: String.raw`Two cards are drawn from a deck of $52$ cards. We learn that at least one of them is an ace. What is the probability that both are aces?`,
       solution: String.raw`An outcome is a set of two cards. There are $\binom{52}2=1326$ sets, and $\binom{48}2=1128$ of them contain no ace. So $198$ sets remain, and $\binom42=6$ of them have two aces: $\frac6{198}=\frac1{33}$.
 
-The answer $\frac3{51}=\frac1{17}$ belongs to another question. There we'd know that the __first__ card is an ace.`
+The answer $\frac3{51}=\frac1{17}$ belongs to another question. There we would know that the __first__ card is an ace.`
     },
     "f-08": {
       kind: "practice", slug: "2008-amc-10a-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -688,7 +688,7 @@ The answer $\frac3{51}=\frac1{17}$ belongs to another question. There we'd know 
       hints: [String.raw`Mark one of the chosen seats. How many such pairs of a choice and a mark are there?`],
       solution: String.raw`We count pairs: a good choice of $k$ seats together with a mark at one of the chosen seats.
 
-There are $n$ seats for the mark. Its two neighbors are forbidden. The other $n-3$ seats form a row, and in this row we need $k-1$ seats without neighbors. By the count of choices without neighbors from Section C1.3.1 there are $\binom{(n-3)-(k-1)+1}{k-1}=\binom{n-k-1}{k-1}$ ways. The first and the last seat of the row aren't neighbors of each other, because the three removed seats lie between them. So there are $n\binom{n-k-1}{k-1}$ pairs.
+There are $n$ seats for the mark. Its two neighbors are forbidden. The other $n-3$ seats form a row, and in this row we need $k-1$ seats without neighbors. By the count of choices without neighbors from Section C1.3.1 there are $\binom{(n-3)-(k-1)+1}{k-1}=\binom{n-k-1}{k-1}$ ways. The first and the last seat of the row are not neighbors of each other, because the three removed seats lie between them. So there are $n\binom{n-k-1}{k-1}$ pairs.
 
 On the other hand, every good choice has $k$ chosen seats, so it belongs to exactly $k$ pairs. This is also true for choices that look the same after a turn, because the seats are different. So we may divide by $k$.`
     },
@@ -698,8 +698,8 @@ On the other hand, every good choice has $k$ chosen seats, so it belongs to exac
       solution: String.raw`An outcome is an ordered triple, and all $216$ are equally likely. The condition says that the largest number is less than the sum of the two others. We sort by how many numbers are equal.
 
 - All equal: $6$ triples.
-- Exactly two equal, $a,a,b$: we need $b<2a$ and $b\ne a$. For $a=1$ there's no $b$, for $a=2$ there are $2$, for $a=3$ there are $4$, and for $a=4,5,6$ there are $5$ each. That's $21$ choices, each in $3$ orders: $63$.
-- All different: $234$, $245$, $256$, $345$, $346$, $356$, $456$. That's $7$ sets, each in $6$ orders: $42$.
+- Exactly two equal, $a,a,b$: we need $b<2a$ and $b\ne a$. For $a=1$ there is no $b$, for $a=2$ there are $2$, for $a=3$ there are $4$, and for $a=4,5,6$ there are $5$ each. That is $21$ choices, each in $3$ orders: $63$.
+- All different: $234$, $245$, $256$, $345$, $346$, $356$, $456$. That is $7$ sets, each in $6$ orders: $42$.
 
 Together $\frac{111}{216}=\frac{37}{72}$.`
     },
@@ -712,10 +712,10 @@ Each row and each column must contain $0$ or $2$ even numbers, because it has th
     },
     "c-lab": {
       kind: "checkpoint",
-      q: String.raw`Five different books are given to three children at random. Each book goes to each child with the probability $\frac13$. What's a correct start for the probability that the children get $3$, $1$ and $1$ books in some order?`,
+      q: String.raw`Five different books are given to three children at random. Each book goes to each child with the probability $\frac13$. What is a correct start for the probability that the children get $3$, $1$ and $1$ books in some order?`,
       choices: [String.raw`An outcome is a list of three amounts with the sum $5$. There are $\binom72=21$ equally likely lists, and $3$ are good.`, String.raw`An outcome is a word with five letters, one letter for each book. There are $3^5$ equally likely words, and $3\cdot\binom53\cdot2$ are good.`, String.raw`An outcome is a word with five letters. There are $3^5$ equally likely words, and $3$ are good.`, String.raw`An outcome is a word with five letters. There are $5^3$ equally likely words.`],
       answer: "B",
-      solution: String.raw`The amounts aren't equally likely. The list $5,0,0$ comes from one word, and $3,1,1$ comes from $20$. For good words we choose the child with three books, the three books and the order of the two others: $3\cdot10\cdot2=60$. So the probability is $\frac{60}{243}=\frac{20}{81}$. There's one letter for each book, so there are $3^5$ words and not $5^3$.`
+      solution: String.raw`The amounts are not equally likely. The list $5,0,0$ comes from one word, and $3,1,1$ comes from $20$. For good words we choose the child with three books, the three books and the order of the two others: $3\cdot10\cdot2=60$. So the probability is $\frac{60}{243}=\frac{20}{81}$. There is one letter for each book, so there are $3^5$ words and not $5^3$.`
     },
     "g-16": {
       kind: "practice", slug: "2016-mbmt-lower-counting-4", answer: "9/256", prompt: "Enter a fraction.",
@@ -731,11 +731,11 @@ Each row and each column must contain $0$ or $2$ even numbers, because it has th
     },
     "g-26": {
       kind: "practice", slug: "2026-amc-12a-13", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`An outcome is the row of four numbers at the end. The way of filling the spaces doesn't matter: every space has a roll, independently of the others. So all $8^4=4096$ rows are equally likely. Increasing rows belong to sets of four numbers: $\binom84=70$. So $\frac{70}{4096}=\frac{35}{2048}$, choice (C).`
+      solution: String.raw`An outcome is the row of four numbers at the end. The way of filling the spaces does not matter: every space has a roll, independently of the others. So all $8^4=4096$ rows are equally likely. Increasing rows belong to sets of four numbers: $\binom84=70$. So $\frac{70}{4096}=\frac{35}{2048}$, choice (C).`
     },
     "g-86": {
       kind: "practice", slug: "1986-ahsme-22", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $\binom{10}6=210$ sets. In a good one there's a $3$, one of the numbers $1,2$ and four of the numbers $4$ to $10$: $2\cdot\binom74=70$. So $\frac13$, choice (C).`
+      solution: String.raw`There are $\binom{10}6=210$ sets. In a good one there is a $3$, one of the numbers $1,2$ and four of the numbers $4$ to $10$: $2\cdot\binom74=70$. So $\frac13$, choice (C).`
     },
     "g-99": {
       kind: "practice", slug: "1999-ahsme-24", answer: "B", prompt: "Enter the letter of your choice.",
@@ -750,22 +750,22 @@ squares, and $\binom{36}4=58\,905$ sets. The probability is $\frac1{561}$.`
     },
     "g-16a": {
       kind: "practice", slug: "2016-amc-10a-17", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The red ball has $N+1$ equally likely places. Let $i$ green balls be to the left of it. We need $i\le\frac25N$ or $i\ge\frac35N$. Since $N$ is a multiple of $5$, that's $\frac25N+1$ places on each side. So
+      solution: String.raw`The red ball has $N+1$ equally likely places. Let $i$ green balls be to the left of it. We need $i\le\frac25N$ or $i\ge\frac35N$. Since $N$ is a multiple of $5$, that is $\frac25N+1$ places on each side. So
 $$P(N)=\frac{\frac45N+2}{N+1}<\frac{321}{400}.$$
 This means $320N+800<321N+321$, so $N>479$. The least multiple of $5$ is $480$, with the digit sum $12$, choice (A).`
     },
     "g-89": {
       kind: "practice", slug: "1989-ahsme-20", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The condition says $144\le x<169$. That's an interval of length $25$. The event says $120\le10\sqrt x<121$, so $144\le x<146.41$. This interval has the length $2.41$ and lies in the first one. So $\frac{2.41}{25}=\frac{241}{2500}$, choice (B).`
+      solution: String.raw`The condition says $144\le x<169$. That is an interval of length $25$. The event says $120\le10\sqrt x<121$, so $144\le x<146.41$. This interval has the length $2.41$ and lies in the first one. So $\frac{2.41}{25}=\frac{241}{2500}$, choice (B).`
     },
     "g-12": {
       kind: "practice", slug: "2012-amc-10a-20", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which squares take each other's places when the grid is rotated?`],
       solution: String.raw`{{fig:turn}}
 
-The center stays where it is, so it must be black: $\frac12$. The four corners take each other's places in a circle, and so do the four squares at the middles of the sides ({{ref:fig:turn}}). At the end a place is white only if a white square comes to it and the place wasn't black before. That means that two neighbors in the circle of four are white.
+The center stays where it is, so it must be black: $\frac12$. The four corners take each other's places in a circle, and so do the four squares at the middles of the sides ({{ref:fig:turn}}). At the end a place is white only if a white square comes to it and the place was not black before. That means that two neighbors in the circle of four are white.
 
-So in each circle no two neighbors may be white. That's true for no white square ($1$), one ($4$) and two opposite ones ($2$): $7$ of $16$. So $\frac12\cdot\frac7{16}\cdot\frac7{16}=\frac{49}{512}$, choice (A).`
+So in each circle no two neighbors may be white. That is true for no white square ($1$), one ($4$) and two opposite ones ($2$): $7$ of $16$. So $\frac12\cdot\frac7{16}\cdot\frac7{16}=\frac{49}{512}$, choice (A).`
     },
     "g-13": {
       kind: "practice", slug: "2013-amc-10b-22", answer: "C", prompt: "Enter the letter of your choice.",
@@ -780,7 +780,7 @@ We need $n(n+1)>2010$. Since $44\cdot45=1980$ and $45\cdot46=2070$, $n=45$, choi
     "g-70": {
       kind: "practice", slug: "1970-ahsme-31", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How much is missing from the largest possible digit sum?`],
-      solution: String.raw`The largest digit sum is $45$, so $2$ is missing. Either one digit is $7$, in $5$ ways, or two digits are $8$, in $10$ ways. That's $15$ numbers.
+      solution: String.raw`The largest digit sum is $45$, so $2$ is missing. Either one digit is $7$, in $5$ ways, or two digits are $8$, in $10$ ways. That is $15$ numbers.
 
 For divisibility by $11$ we compare the sum of the first, third and fifth digit with the sum of the second and fourth. The first sum is $25$, $26$ or $27$ and the second one $18$, $17$ or $16$, with the difference $7$, $9$ or $11$. So nothing is missing in the first sum, and $2$ is missing in the second one: $97999$, $99979$, $98989$. The probability is $\frac3{15}=\frac15$, choice (B).`
     },
@@ -793,7 +793,7 @@ A line of zeros: the fourth zero is in one of the $6$ other squares. Two such li
 
 A line of ones: the other two ones are in $\binom62=15$ ways, so $120$. Two lines that cross have exactly five squares, so such a grid is counted twice. There are $9$ pairs of a row and a column, $12$ pairs of a diagonal with a row or a column, and the pair of diagonals: $22$. So $98$ grids.
 
-Both kinds: the two lines don't meet, so they are two rows or two columns. For rows we choose the row of zeros, the row of ones and the place of the last zero: $3\cdot2\cdot3=18$. With columns that's $36$.
+Both kinds: the two lines do not meet, so they are two rows or two columns. For rows we choose the row of zeros, the row of ones and the place of the last zero: $3\cdot2\cdot3=18$. With columns that is $36$.
 
 Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.`
     },
@@ -824,7 +824,7 @@ Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.`
     },
     "r-o2": {
       kind: "practice", answer: "72", prompt: "Enter a number.",
-      problem: String.raw`Six students are divided into three pairs. One pair cleans the board, one waters the plants, and one feeds the fish. In how many ways can this be done if Ana and Ben don't form a pair?`,
+      problem: String.raw`Six students are divided into three pairs. One pair cleans the board, one waters the plants, and one feeds the fish. In how many ways can this be done if Ana and Ben do not form a pair?`,
       solution: String.raw`The pairs have names because of the tasks: $\binom62\binom42=90$ ways. If Ana and Ben form a pair, it gets one of $3$ tasks, and the other four are divided in $\binom42=6$ ways: $18$. So $90-18=72$.`
     },
     "r-o3": {
@@ -842,7 +842,7 @@ Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.`
       problem: String.raw`All shortest paths on a grid from $(0,0)$ to $(3,3)$ are written on slips of paper, and one slip is drawn. What is the probability that this path goes through $(1,1)$?`,
       solution: String.raw`All $\binom63=20$ paths are equally likely. Through $(1,1)$ there are $\binom21\cdot\binom42=12$. So $\frac{12}{20}=\frac35$.
 
-With another way of choosing we'd get another answer. If somebody starts at $(0,0)$ and flips a coin for each step, this person is at $(1,1)$ after two steps with $\frac12$.`
+With another way of choosing we would get another answer. If somebody starts at $(0,0)$ and flips a coin for each step, this person is at $(1,1)$ after two steps with $\frac12$.`
     },
     "r-claim": {
       kind: "practice", answer: "B", prompt: "Enter the letter of your choice.",
@@ -876,14 +876,14 @@ With another way of choosing we'd get another answer. If somebody starts at $(0,
       hints: [String.raw`If you treat "sense" as one letter, which words are counted twice?`],
       solution: String.raw`The word has six letters S, four E, two N and one L. We treat SENSE as one block. Then S, S, S, S, E, E, N, L are left: $\frac{9!}{4!\,2!}=7560$ arrangements. Words that contain SENSE twice are counted twice.
 
-If the two pieces don't overlap, we have two blocks and S, S, L: $\frac{5!}{2!\,2!}=30$. They can also overlap, because SENSE begins and ends with SE: SENSENSE. Then S, S, S, E, L are left: $\frac{6!}{3!}=120$. More than two pieces would need three N.
+If the two pieces do not overlap, we have two blocks and S, S, L: $\frac{5!}{2!\,2!}=30$. They can also overlap, because SENSE begins and ends with SE: SENSENSE. Then S, S, S, E, L are left: $\frac{6!}{3!}=120$. More than two pieces would need three N.
 
 So $7560-150=7410$.`
     },
     "ch-19": {
       kind: "practice", slug: "2019-arml-individual-4", answer: "9/32", prompt: "Enter a fraction.",
       hints: [String.raw`Every corner of the cube has one face from each pair of opposite faces. What does this mean for the pairs?`],
-      solution: String.raw`At each corner three faces meet, one from each of the three pairs of opposite faces. And every choice of one face from each pair gives a corner. So there's a corner with three red faces exactly if every pair contains a red face. We don't want this. So at least one pair must be completely blue. In the same way at least one pair must be completely red.
+      solution: String.raw`At each corner three faces meet, one from each of the three pairs of opposite faces. And every choice of one face from each pair gives a corner. So there is a corner with three red faces exactly if every pair contains a red face. We do not want this. So at least one pair must be completely blue. In the same way at least one pair must be completely red.
 
 A pair is completely blue with $\frac14$, completely red with $\frac14$ and mixed with $\frac12$. No blue pair: $\left(\frac34\right)^3=\frac{27}{64}$, and the same for red. No pair of one color at all: $\left(\frac12\right)^3=\frac8{64}$. So the probability is $1-2\cdot\frac{27}{64}+\frac8{64}=\frac{18}{64}=\frac9{32}$.`
     },
@@ -892,25 +892,25 @@ A pair is completely blue with $\frac14$, completely red with $\frac14$ and mixe
       hints: [String.raw`Look at the two numbers that are missing from each set.`],
       solution: String.raw`We look at the complements $a,b,c$. Each has two elements, and all $15^3$ choices are equally likely. The condition says that $a\cup b=a\cup c=b\cup c$.
 
-If all three are equal, it's true: $15$ choices. If exactly two are equal, say $a=b\ne c$, then $a\cup b$ has two elements and $a\cup c$ has more. So that's impossible.
+If all three are equal, it is true: $15$ choices. If exactly two are equal, say $a=b\ne c$, then $a\cup b$ has two elements and $a\cup c$ has more. So that is impossible.
 
-If all three are different, the common union $U$ has $3$ or $4$ elements. If it has four, $a$ and $b$ are disjoint, and $c$ must fill up both of them to $U$. Then $c=b$, a contradiction. If $U$ has three elements, $a,b,c$ are its three pairs. That's always right: $\binom63\cdot3!=120$ choices.
+If all three are different, the common union $U$ has $3$ or $4$ elements. If it has four, $a$ and $b$ are disjoint, and $c$ must fill up both of them to $U$. Then $c=b$, a contradiction. If $U$ has three elements, $a,b,c$ are its three pairs. That is always right: $\binom63\cdot3!=120$ choices.
 
 So $\frac{15+120}{15^3}=\frac{135}{3375}=\frac1{25}$.`
     },
     "ch-23": {
       kind: "practice", slug: "2023-hmmt-november-general-9", answer: "3/10", prompt: "Enter a fraction.",
       hints: [String.raw`Compare a possible saddle point only with the four numbers in its row and its column. Can there be two of them?`],
-      solution: String.raw`Look at one cell with its row and its column. That's five numbers, and all their orders are equally likely. The cell is a saddle point if the two others in its row are smaller and the two others in its column are larger. So it must be the third in order, with the two of the row below: $\frac{2!\cdot2!}{5!}=\frac1{30}$.
+      solution: String.raw`Look at one cell with its row and its column. That is five numbers, and all their orders are equally likely. The cell is a saddle point if the two others in its row are smaller and the two others in its column are larger. So it must be the third in order, with the two of the row below: $\frac{2!\cdot2!}{5!}=\frac1{30}$.
 
-Can there be two saddle points $s$ and $t$? In the same row both would have to be the largest number, so no, and in the same column it's the same. If they are in different rows and columns, let $u$ be the number in the row of $s$ and the column of $t$. Then $s>u>t$. The other corner gives $t>s$ in the same way, a contradiction.
+Can there be two saddle points $s$ and $t$? In the same row both would have to be the largest number, so no, and in the same column it is the same. If they are in different rows and columns, let $u$ be the number in the row of $s$ and the column of $t$. Then $s>u>t$. The other corner gives $t>s$ in the same way, a contradiction.
 
 So the nine events exclude each other, and the probability is $\frac9{30}=\frac3{10}$.`
     },
     "ch-22": {
       kind: "practice", slug: "2022-bmt-discrete-math-6", answer: "111/128", prompt: "Enter a fraction.",
       hints: [String.raw`The three numbers are powers of $2$. Which of them should be the middle coefficient?`],
-      solution: String.raw`Two real roots are possible if the square of the middle coefficient is larger than four times the product of the others. It's best to take the largest number for the middle. Let the exponents be $x\le y\le z$. The condition is $2z>x+y+2$.
+      solution: String.raw`Two real roots are possible if the square of the middle coefficient is larger than four times the product of the others. It is best to take the largest number for the middle. Let the exponents be $x\le y\le z$. The condition is $2z>x+y+2$.
 
 We count the opposite: $(z-x)+(z-y)\le2$. The two differences are $0,0$ or $1,0$ or $1,1$ or $2,0$. There are $8$ exponents, from $0$ to $7$.
 - $0,0$: $8$ outcomes.
@@ -918,11 +918,11 @@ We count the opposite: $(z-x)+(z-y)\le2$. The two differences are $0,0$ or $1,0$
 - $1,1$: $21$ as well.
 - $2,0$: $z$ from $2$ to $7$, and $3$ orders: $18$.
 
-That's $68$ of $512$. The answer is $1-\frac{68}{512}=\frac{111}{128}$.`
+That is $68$ of $512$. The answer is $1-\frac{68}{512}=\frac{111}{128}$.`
     },
     "ch-20f": {
       kind: "practice", slug: "2020-fermat-contest-25", answer: "B", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Let $x$ be fixed. What's the probability that both $y$ and $z$ are close enough to $x$?`],
+      hints: [String.raw`Let $x$ be fixed. What is the probability that both $y$ and $z$ are close enough to $x$?`],
       solution: String.raw`{{fig:frustum}}
 
 The numbers $y$ and $z$ must differ from $x$ by less than $\frac12$. By symmetry we may take $x\le\frac12$. Then $y$ and $z$ must be less than $x+\frac12$. The points $(y,z)$ form a square with the side $x+\frac12$.
@@ -943,7 +943,7 @@ In the cube with side $1$ the points with $a+b+c<1$ form a pyramid at one corner
 
 Otherwise two have one sign and the third one has the other. Let the absolute values be $a$, $b$ for the two and $c$ for the third one. The equation becomes
 $$c+|a+b-c|=|a-c|+|b-c|.$$
-If $c\ge a+b$, both sides are $2c-a-b$, so it's true. If $c<a+b$, the left side is $a+b$. The right side is less: for $c$ below $a$ and $b$ it's $a+b-2c$, for $c$ between them it's their difference, and for $c$ above both it's $2c-a-b$, which is less than $a+b$. So the equation is false, apart from cases with probability $0$.
+If $c\ge a+b$, both sides are $2c-a-b$, so it is true. If $c<a+b$, the left side is $a+b$. The right side is less: for $c$ below $a$ and $b$ it is $a+b-2c$, for $c$ between them it is their difference, and for $c$ above both it is $2c-a-b$, which is less than $a+b$. So the equation is false, apart from cases with probability $0$.
 
 So we need $a+b\le c$ for random numbers from $0$ to $1$. These points form a pyramid with the triangle $a+b\le1$ as its base at $c=1$ and its top at the origin. The volume is $\frac13\cdot\frac12=\frac16$. Together $\frac14+\frac34\cdot\frac16=\frac38$.`
     },
@@ -956,7 +956,7 @@ So we need $a+b\le c$ for random numbers from $0$ to $1$. These points form a py
 - Two separate ones: two blocks and three I give $\binom52=10$.
 - GIGIGIGI contains three of them. With three I left there are $4$ such strings.
 
-A string with two occurrences was counted twice. We subtract the $40$ pairs of occurrences. A string with three occurrences was counted $3$ times, and we've subtracted its $3$ pairs, so we add it again: $168-40+4=132$. The probability is $\frac{132}{330}=\frac25$.`
+A string with two occurrences was counted twice. We subtract the $40$ pairs of occurrences. A string with three occurrences was counted $3$ times, and we have subtracted its $3$ pairs, so we add it again: $168-40+4=132$. The probability is $\frac{132}{330}=\frac25$.`
     },
     "ch-15": {
       kind: "practice", slug: "2015-amc-12b-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -968,21 +968,21 @@ A string with two occurrences was counted twice. We subtract the $40$ pairs of o
 So the two triangles in {{ref:fig:chairs}} exchange people only by opposite moves, and equally many go in both directions. Let $k$ be this number.
 - $k=0$: each triangle is turned, in $2$ directions: $4$ ways.
 - $k=3$: everybody goes to the opposite chair: $1$ way.
-- $k=1$: one person leaves the even triangle and one the odd one, $3\cdot3=9$ choices. Let $x$ be the free chair in a triangle and $c$ the chair that the new person takes. If $c=x$, the two others exchange their chairs. If $c\ne x$, the person from $c$ and a third person must take $x$ and the third chair, and the third person can't stay. So there's one way in both cases: $9$ ways together.
-- $k=2$: only one person $z$ stays among the even chairs and one, $w$, among the odd ones. The free even chair is opposite $w$, and $z$ must go there. So $w$ must not be opposite $z$. The same follows for the odd chairs. That's $3\cdot2=6$ ways.
+- $k=1$: one person leaves the even triangle and one the odd one, $3\cdot3=9$ choices. Let $x$ be the free chair in a triangle and $c$ the chair that the new person takes. If $c=x$, the two others exchange their chairs. If $c\ne x$, the person from $c$ and a third person must take $x$ and the third chair, and the third person cannot stay. So there is one way in both cases: $9$ ways together.
+- $k=2$: only one person $z$ stays among the even chairs and one, $w$, among the odd ones. The free even chair is opposite $w$, and $z$ must go there. So $w$ must not be opposite $z$. The same follows for the odd chairs. That is $3\cdot2=6$ ways.
 
 Together $4+1+9+6=20$, choice (D).`
     },
     "ch-16": {
       kind: "practice", slug: "2016-fermat-contest-25", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Divide the numbers into chains in which each number is three times the one before.`],
-      solution: String.raw`We divide $A$ into chains $k,3k,9k,\dots$, where $k$ isn't divisible by $3$. A subset is triple-free if it never contains two neighbors in a chain. So we can choose in each chain separately.
+      solution: String.raw`We divide $A$ into chains $k,3k,9k,\dots$, where $k$ is not divisible by $3$. A subset is triple-free if it never contains two neighbors in a chain. So we can choose in each chain separately.
 
-In a chain with an odd number of members, the largest choice is the first, third, fifth and so on. That's the only one. In a chain with $2m$ members we can take at most $m$, one from each of the pairs $1$–$2$, $3$–$4$ and so on. As soon as we take the second one of a pair, we must take the second one in all later pairs. So there are $m+1$ choices.
+In a chain with an odd number of members, the largest choice is the first, third, fifth and so on. That is the only one. In a chain with $2m$ members we can take at most $m$, one from each of the pairs $1$–$2$, $3$–$4$ and so on. As soon as we take the second one of a pair, we must take the second one in all later pairs. So there are $m+1$ choices.
 
 Now we count the chains with an even length.
-- Two members: $228\le k\le681$. That's $454$ numbers, and $152$ are divisible by $3$. So $302$ chains with $2$ choices.
-- Four members: $26\le k\le75$. That's $50$ numbers without $17$ multiples of $3$: $33$ chains with $3$ choices.
+- Two members: $228\le k\le681$. That is $454$ numbers, and $152$ are divisible by $3$. So $302$ chains with $2$ choices.
+- Four members: $26\le k\le75$. That is $50$ numbers without $17$ multiples of $3$: $33$ chains with $3$ choices.
 - Six members: $3\le k\le8$, so $k=4,5,7,8$: $4$ chains with $4$ choices.
 
 So $n=2^{302}\cdot3^{33}\cdot4^4=2^{310}\cdot3^{33}$, and $N=4+9+310^2+33^2=97\,202$. The last three digits are $202$, choice (A).`
@@ -998,7 +998,7 @@ cases. His probability is $\frac12-\frac{2025-g}{2mn}$. So $\frac{2025-g}{mn}$ s
 
 Let $m=gi$, $n=gj$ and $i+j=t$, so $gt=2025$. Then
 $$\frac{2025-g}{mn}=\frac{g(t-1)}{g^2\,ij}=\frac{t(t-1)}{2025\,ij}.$$
-Since $ij\le\frac{t^2}4$, the fraction $\frac{t(t-1)}{ij}$ is at least $4\left(1-\frac1t\right)$. The number $t$ divides $2025$ and is at least $2$, so $t=3$ or $t\ge5$. For $t=3$ we have $ij=2$, which gives $3$. For $t\ge5$ it's at least $4\cdot\frac45>3$. So $t=3$ is best. The probability is $\frac12-\frac3{2\cdot2025}=\frac12-\frac1{1350}=\frac{337}{675}$.`
+Since $ij\le\frac{t^2}4$, the fraction $\frac{t(t-1)}{ij}$ is at least $4\left(1-\frac1t\right)$. The number $t$ divides $2025$ and is at least $2$, so $t=3$ or $t\ge5$. For $t=3$ we have $ij=2$, which gives $3$. For $t\ge5$ it is at least $4\cdot\frac45>3$. So $t=3$ is best. The probability is $\frac12-\frac3{2\cdot2025}=\frac12-\frac1{1350}=\frac{337}{675}$.`
     },
     "ch-25h": {
       kind: "practice", slug: "2025-hmmt-november-theme-7", answer: "7350", prompt: "Enter a number.",
@@ -1009,9 +1009,9 @@ At least two moons are full at $S-2g=11$ moments. At least one is full at $I+E+G
 
 Let $x=\gcd(I,E)$, $y=\gcd(E,G)$ and $z=\gcd(G,I)$. No two of them have a common divisor, because it would divide all three numbers. Three numbers with an odd sum are all odd, or exactly two of them are even. The second case is impossible here. The odd ones with the sum $13$ are $1,1,11$ and $1,3,9$ and $1,5,7$ and $3,3,7$ and $3,5,5$. Without a common divisor only $1,1,11$ and $1,5,7$ remain.
 
-For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the third one is, too, and $g$ would be $11$. That's wrong. For $1,5,7$ one number is a multiple of $5$, one of $7$ and one of $35$. The last one is $35$, because $70$ is too large. The others have the sum $31=5p+7r$, so $p=2$ and $r=3$. The numbers are $10$, $21$ and $35$, and their common divisors are $1$, $5$, $7$. The product is $7350$.`
+For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the third one is, too, and $g$ would be $11$. That is wrong. For $1,5,7$ one number is a multiple of $5$, one of $7$ and one of $35$. The last one is $35$, because $70$ is too large. The others have the sum $31=5p+7r$, so $p=2$ and $r=3$. The numbers are $10$, $21$ and $35$, and their common divisors are $1$, $5$, $7$. The product is $7350$.`
     }
   },
   review: { title: "Review Problems", items: ["r-11", "r-05", "r-07", "r-04", "r-o1", "r-o2", "r-o3", "r-o4", "r-o5", "r-claim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-98", "ch-24", "ch-24m", "ch-19", "ch-20", "ch-23", "ch-22", "ch-20f", "ch-09", "ch-18", "ch-24b", "ch-15", "ch-16", "ch-25p", "ch-25h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20f", "ch-24m", "ch-16", "ch-24", "ch-09", "ch-19", "ch-20", "ch-18", "ch-23", "ch-22", "ch-24b", "ch-25h", "ch-25p", "ch-13", "ch-98", "ch-15"] }
 };

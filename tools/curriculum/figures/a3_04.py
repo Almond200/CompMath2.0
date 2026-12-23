@@ -44,7 +44,7 @@ f.dot((-1 / math.sqrt(3), H)); f.dot((1 / math.sqrt(3), -H))
 keep(f)
 
 # ---- 2011 AMC 12A 18: distance from (3, 0) to the square max(|x|, |y|) = 1 ----
-f = Fig("amc11", "The square with vertices (1,1), (-1,1), (-1,-1), (1,-1), the point (3,0) and the circle centred there through (-1,1) and (-1,-1).",
+f = Fig("amc11", "The square with vertices (1,1), (-1,1), (-1,-1), (1,-1), the point (3,0) and the circle centered there through (-1,1) and (-1,-1).",
         r"$x^2-6x+y^2=(x-3)^2+y^2-9$, nine less than the squared distance from $(3,0)$. The points of the square farthest from $(3,0)$ are the corners $(-1,\pm1)$, at squared distance $17$.",
         (-1.8, 7.6, -4.6, 4.6), width=340)
 axes(f, -1.6, 7.4, -4.4, 4.4)
@@ -81,7 +81,7 @@ G16 = tuple((A16[i] + B16[i] + C16[i]) / 3 for i in (0, 1))
 ft = [foot(G16, A16, B16), foot(G16, A16, C16), foot(G16, B16, C16)]
 xyz = [dist(G16, q) for q in ft]
 assert close(xyz[0] * 5, xyz[1] * 7) and close(xyz[1] * 7, xyz[2] * 8) and close(xyz[0] * xyz[1] * xyz[2], 200 * math.sqrt(3) / 63)
-f = Fig("lehigh16", "A triangle with sides 5, 7 and 8, a point inside it, and the three perpendiculars from the point to the sides, labelled x, y and z",
+f = Fig("lehigh16", "A triangle with sides 5, 7 and 8, a point inside it, and the three perpendiculars from the point to the sides, labeled x, y and z",
         "The distances $x,y,z$ from the point to the sides $5,7,8$. The three triangles at the point have areas $\\frac{5x}2,\\frac{7y}2,\\frac{8z}2$; at the best point, drawn here, the three areas are equal.",
         (-0.6, 8.6, -0.8, 5), width=320)
 for a, b in ((A16, B16), (B16, C16), (C16, A16)): f.seg(a, b)

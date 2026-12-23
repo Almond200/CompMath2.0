@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.6"] = {
   title: "Advanced Generating Functions and Coefficient Methods",
   opening: {
-    body: String.raw`C2.8 stored counts as the coefficients of a power series, multiplied series for independent choices, evaluated at $1$ and $-1$, used partial fractions and a second marker, and proved Euler's theorem by cancelling factors. This chapter asks what a coefficient method is allowed to do: which substitutions keep the objects counted, when a series can be inverted, which cancellations are legal when only a remainder is wanted, and what a division costs.
+    body: String.raw`C2.8 stored counts as the coefficients of a power series, multiplied series for independent choices, evaluated at $1$ and $-1$, used partial fractions and a second marker, and proved Euler's theorem by canceling factors. This chapter asks what a coefficient method is allowed to do: which substitutions keep the objects counted, when a series can be inverted, which cancellations are legal when only a remainder is wanted, and what a division costs.
 
 {{item:e-open}}
 
@@ -125,7 +125,7 @@ For each $d\ge2$ and $n$, the partitions of $n$ with no part divisible by $d$ ar
 
 __Proof.__ By {{ref:stable}}, compare the products degree by degree:
 $$\begin{aligned}\prod_{k\ge1}\bigl(1+x^k+\cdots+x^{(d-1)k}\bigr)&=\prod_{k\ge1}\frac{1-x^{dk}}{1-x^k}\\&=\prod_{d\nmid k}\frac1{1-x^k},\end{aligned}$$
-because each numerator factor $1-x^{dk}$ cancels the denominator factor with exponent $dk$, and every exponent divisible by $d$ is cancelled once. The left side counts partitions with each multiplicity below $d$, the right side partitions with no part divisible by $d$. For the bijection, every positive integer is $md^i$ with $d\nmid m$ in exactly one way, and every multiplicity has exactly one base-$d$ expansion, so the map can be undone: collect the parts $md^i$ with the same $m$ and read their multiplicities as base-$d$ digits.
+because each numerator factor $1-x^{dk}$ cancels the denominator factor with exponent $dk$, and every exponent divisible by $d$ is canceled once. The left side counts partitions with each multiplicity below $d$, the right side partitions with no part divisible by $d$. For the bijection, every positive integer is $md^i$ with $d\nmid m$ in exactly one way, and every multiplicity has exactly one base-$d$ expansion, so the map can be undone: collect the parts $md^i$ with the same $m$ and read their multiplicities as base-$d$ digits.
 
 The bijection does not keep the number of parts. A part $m$ appearing $e$ times becomes $s_d(e)$ parts, where $s_d(e)$ is the sum of the base-$d$ digits of $e$; the statistic that the identity preserves is the size, and the number of parts changes from $\sum e$ to $\sum s_d(e)$.
 
@@ -141,7 +141,7 @@ $$G_{a,b}(q)=\prod_{i=1}^a\frac{1-q^{b+i}}{1-q^i}.$$
 
 __Proof.__ Call the product $H_{a,b}$; then $H_{0,b}=1$ (an empty product) and $H_{a,0}=1$ (each factor is $1$). The factors $1-q^{b+i}$ with $2\le i\le a$ appear in both $H_{a,b}$ and $H_{a,b-1}$, so
 $$\begin{aligned}&H_{a,b}-H_{a,b-1}\\&\quad=\frac{\prod_{i=2}^a(1-q^{b+i-1})\cdot\bigl((1-q^{a+b})-(1-q^b)\bigr)}{\prod_{i=1}^a(1-q^i)}.\end{aligned}$$
-The last bracket is $q^b(1-q^a)$, and cancelling $1-q^a$ leaves $q^b\prod_{i=1}^{a-1}\frac{1-q^{b+i}}{1-q^i}=q^bH_{a-1,b}$. So $H$ satisfies the recursion and the boundary values of $G$, and the two agree by induction on $a+b$.
+The last bracket is $q^b(1-q^a)$, and canceling $1-q^a$ leaves $q^b\prod_{i=1}^{a-1}\frac{1-q^{b+i}}{1-q^i}=q^bH_{a-1,b}$. So $H$ satisfies the recursion and the boundary values of $G$, and the two agree by induction on $a+b$.
 
 For $a=b=3$, the product $\frac{(1-q^4)(1-q^5)(1-q^6)}{(1-q)(1-q^2)(1-q^3)}$ expands to the polynomial $1+q+2q^2+3q^3+3q^4+3q^5+3q^6+2q^7+q^8+q^9$ found in C3.4 by the recursion. At $q=1$ each factor tends to $\frac{b+i}i$, and the product becomes $\binom{a+b}a$, the number of lattice paths.
 
@@ -254,8 +254,8 @@ The split also marks statistics. A path with $k$ returns to the starting level i
 
 - __Markers.__ Setting a marker to $1$ forgets, to $0$ forbids, to $1+y$ marks hits (the inversion of marked counts is the substitution $y-1$), and derivatives at $1$ sum binomial coefficients of the statistic.
 - __Inverses.__ A series with constant term $1$ has a unique inverse by recursion; a rational function's coefficients satisfy the recurrence read from its denominator, and a pole of order $k$ gives a polynomial of degree below $k$ times a power.
-- __Products.__ Infinite products are computed degree by degree; cancelling $1-x^{dk}$ exchanges parts not divisible by $d$ with multiplicities below $d$, changing the number of parts; the rectangle's area polynomial is a product, proved by its recursion.
-- __Filters.__ Reducing modulo $x^m-1$ lists the class sums with no division; averaging over roots of unity gives them but divides by $m$; modulo a prime, $(1+x)^p\equiv1+x^p$ reduces exponents, and no factor may be cancelled.
+- __Products.__ Infinite products are computed degree by degree; canceling $1-x^{dk}$ exchanges parts not divisible by $d$ with multiplicities below $d$, changing the number of parts; the rectangle's area polynomial is a product, proved by its recursion.
+- __Filters.__ Reducing modulo $x^m-1$ lists the class sums with no division; averaging over roots of unity gives them but divides by $m$; modulo a prime, $(1+x)^p\equiv1+x^p$ reduces exponents, and no factor may be canceled.
 
 ### Looking ahead
 
@@ -302,7 +302,7 @@ This is $\binom62$ times the $9$ derangements of the other four elements, as a d
       title: "The square of the number of runs",
       answer: "33280",
       problem: String.raw`For each binary word of length $10$, let $R$ be its number of runs (maximal blocks of equal letters). Find the sum of $R^2$ over all $2^{10}$ words.`,
-      solution: String.raw`__The marker.__ Mark the changes between neighbours by $y$. The first letter is free and each of the $9$ later letters either repeats ($1$) or changes ($y$), so $F(y)=2(1+y)^9$. The number of runs is $R=1+c$, where $c$ is the number of changes.
+      solution: String.raw`__The marker.__ Mark the changes between neighbors by $y$. The first letter is free and each of the $9$ later letters either repeats ($1$) or changes ($y$), so $F(y)=2(1+y)^9$. The number of runs is $R=1+c$, where $c$ is the number of changes.
 
 __Derivatives.__ $R^2=1+3c+c(c-1)=1+3\binom c1+2\binom c2$. By {{ref:subs}}, part 3, the sums are $F(1)=1024$, $F'(1)=2\cdot9\cdot2^8=4608$ and $F''(1)=2\cdot9\cdot8\cdot2^7=18432$, where $F''(1)=2\sum\binom c2$. So
 $$\sum R^2=1024+3\cdot4608+18432=\boxed{33280}.$$`
@@ -463,6 +463,7 @@ __All sizes.__ By {{ref:gauss}} at $q=1$ (each factor $\frac{1-q^{6+i}}{1-q^i}$ 
     "p-umd25": {
       kind: "practice",
       slug: "2025-umd-hsmc-part-i-23",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`(A). An unordered factorization into numbers from $S$ is a choice of how many times each $k\in S$ is used, so the sum factors like a partition product, with $k^{-2}$ in place of $x^k$:
 $$\begin{aligned}1+\sum_{n\ge2}\frac{t(n)}{n^2}&=\prod_{k=2}^9\frac1{1-k^{-2}}=\prod_{k=2}^9\frac{k}{k-1}\cdot\frac k{k+1}\\&=\frac91\cdot\frac2{10}=\frac95.\end{aligned}$$
@@ -493,7 +494,7 @@ So $S_0=\frac{1024+4\cdot4}5=\boxed{208}$.`
 $$(1+x)^{503}\equiv1+x.$$
 Each block of $503$ factors can be replaced by one factor: the exponent drops by $502$. Since $10000=19\cdot502+462$, we get $(1+x)^{10000}\equiv(1+x)^{462}$.
 
-__Read the coefficients.__ This has degree $462<502$, so it is its own remainder: $S_r\equiv\binom{462}r$ for $r\le462$ and $S_r\equiv0$ for $463\le r\le501$. Each $\binom{462}r$ is a product of numbers below $503$ divided by others, so it is not divisible by $503$. The multiples of $503$ are the $\boxed{39}$ values $S_{463},\dots,S_{501}$. Every step multiplied; nothing was cancelled.`
+__Read the coefficients.__ This has degree $462<502$, so it is its own remainder: $S_r\equiv\binom{462}r$ for $r\le462$ and $S_r\equiv0$ for $463\le r\le501$. Each $\binom{462}r$ is a product of numbers below $503$ divided by others, so it is not divisible by $503$. The multiples of $503$ are the $\boxed{39}$ values $S_{463},\dots,S_{501}$. Every step multiplied; nothing was canceled.`
     },
     "c-cancel": {
       kind: "checkpoint",
@@ -524,6 +525,7 @@ __The answer.__ The sum of the squared windiness values is $\frac{S_0}9=\frac{20
     "p-ahsme89": {
       kind: "practice",
       slug: "1989-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`(B). The sum is $\sum_k\binom{99}{2k}i^{2k}$, the even-exponent half of $(1+i)^{99}$, which is its real part, since the odd terms are imaginary. $(1+i)^{99}=(\sqrt2)^{99}e^{99\pi i/4}$, and $\frac{99\pi}4=24\pi+\frac{3\pi}4$, so the real part is $2^{99/2}\cos\frac{3\pi}4=-2^{49}$.`
     },
@@ -548,6 +550,7 @@ The sum is the integer $11\cdot1936881=21305691$, so the floor is itself and the
     "p-umd21": {
       kind: "practice",
       slug: "2021-umd-hsmc-part-i-23",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`(A). Modulo $2$, $F(x)^2\equiv F(x^2)$ by {{ref:frob}}, and $100=64+32+4$, so
 $$\begin{aligned}(1+x+x^2)^{100}\equiv{}&(1+x^4+x^8)(1+x^{32}+x^{64})\\&\cdot(1+x^{64}+x^{128}).\end{aligned}$$

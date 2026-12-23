@@ -39,7 +39,7 @@ keep(f)
 th = math.radians(70)
 P = (cos(th), sin(th)); A = (-1.0, 0.0); O = (0.0, 0.0)
 assert close((P[1] - A[1]) / (P[0] - A[0]), tan(th / 2))
-f = Fig("half", "The unit circle with centre O, the point A = (-1, 0) and a point P on the circle at angle theta; the line AP has slope tan(theta/2), and the angle at A is theta/2.",
+f = Fig("half", "The unit circle with center O, the point A = (-1, 0) and a point P on the circle at angle theta; the line AP has slope tan(theta/2), and the angle at A is theta/2.",
         r"The line from $A=(-1,0)$ to the point $P$ at angle $\theta$ makes the angle $\frac\theta2$ with the axis (an inscribed angle is half the central angle), so its slope is $t=\tan\frac\theta2$.",
         (-1.45, 1.45, -1.25, 1.35), width=300)
 f.circle(O, 1); f.seg((-1.35, 0), (1.35, 0), "aux")

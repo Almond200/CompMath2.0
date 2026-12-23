@@ -10,11 +10,11 @@ window.MATH_CURRICULUM["number-theory-1/N1.4"] = {
 
 Look at locker $12$. The students $1,2,3,4,6$ and $12$ change it. These are the divisors of $12$. There are six of them, so at the end it is closed again. Locker $9$ is changed by $1$, $3$ and $9$, and it is open.
 
-So the whole question is: which numbers have an odd number of divisors? For this we don't need the divisors themselves. We only need to know how many there are, and even less, whether this number is odd.
+So the whole question is: which numbers have an odd number of divisors? For this we do not need the divisors themselves. We only need to know how many there are, and even less, whether this number is odd.
 
 {{fig:grid36}}
 
-{{ref:fig:grid36}} shows the nine divisors of $36=2^2\cdot3^2$. They aren't written in a line, but in a table. To the right the number of factors $2$ grows, and upward the number of factors $3$. The table has three columns and three rows. In this chapter we count tables like this one. The exponents of the primes do the work, and at the end we can even use them for a number as large as $100\cdot99\cdots2\cdot1$.
+{{ref:fig:grid36}} shows the nine divisors of $36=2^2\cdot3^2$. They are not written in a line, but in a table. To the right the number of factors $2$ grows, and upward the number of factors $3$. The table has three columns and three rows. In this chapter we count tables like this one. The exponents of the primes do the work, and at the end we can even use them for a number as large as $100\cdot99\cdots2\cdot1$.
 
 {{item:c-open}}
 
@@ -36,7 +36,7 @@ $$\tau(n)=(e_1+1)(e_2+1)\cdots(e_k+1).$$
 
 The letter $\tau$ is the Greek "tau". Some books write $d(n)$.
 
-The formula isn't the main thing. The main thing is the free choice of each exponent. If a problem asks only for some of the divisors, we allow fewer choices. How many divisors of $360$ are even? The exponent of $2$ must be $1,2$ or $3$. So there are $3\cdot3\cdot2=18$. How many are squares? The exponents must be even: $0,2$ for the prime $2$, $0,2$ for $3$, and $0$ for $5$. So there are $4$, namely $1,4,9,36$.
+The formula is not the main thing. The main thing is the free choice of each exponent. If a problem asks only for some of the divisors, we allow fewer choices. How many divisors of $360$ are even? The exponent of $2$ must be $1,2$ or $3$. So there are $3\cdot3\cdot2=18$. How many are squares? The exponents must be even: $0,2$ for the prime $2$, $0,2$ for $3$, and $0$ for $5$. So there are $4$, namely $1,4,9,36$.
 
 {{item:ex-18a}}
 
@@ -96,6 +96,8 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-11c}}
 
+{{item:a-18l}}
+
 {{item:a-94a}}
 
 {{item:a-19j}}
@@ -103,8 +105,6 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 {{item:a-20u}}
 
 {{item:a-10p}}
-
-{{item:a-18l}}
 
 {{item:a-13a}}
 
@@ -118,11 +118,11 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-20a}}
 
-{{item:a-10l}}
-
 {{item:a-26m}}
 
 {{item:a-26n}}
+
+{{item:a-10l}}
 
 {{item:a-20l}}
 
@@ -146,27 +146,27 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-18c}}
 
-{{item:a-74a}}
-
-{{item:a-86a}}
-
 {{item:a-16m}}
 
 {{item:a-20q}}
 
-{{item:a-18z}}
-
 {{item:a-12p}}
 
+{{item:a-74a}}
+
 {{item:a-23t}}
+
+{{item:a-86a}}
+
+{{item:a-18z}}
 
 {{item:a-22h}}
 
 {{item:a-88a}}
 
-{{item:a-20d}}
+{{item:a-00l}}
 
-{{item:a-00l}}`
+{{item:a-20d}}`
     },
     "N1.4.2": {
       body: String.raw`We add all divisors of $72=2^3\cdot3^2$. In a table the rows are the powers of $3$ and the columns are the powers of $2$.
@@ -228,11 +228,11 @@ __Proof.__ Write the divisors in a row, and below each $d$ its partner $\frac nd
 
 {{item:b-19p}}
 
+{{item:b-24b}}
+
 {{item:b-10c}}
 
 {{item:b-16m}}
-
-{{item:b-24b}}
 
 {{item:b-19c}}
 
@@ -260,14 +260,14 @@ __Proof.__ Write the divisors in a row, and below each $d$ its partner $\frac nd
       body: String.raw`How many zeros does $100!=1\cdot2\cdot3\cdots100$ have at its end? Each zero needs one factor $2$ and one factor $5$. We must know how often these primes occur.
 
 :::definition def-val | Exponent of a prime | exponent notation
-For a prime $p$ and a positive integer $n$ we write $v_p(n)$ for the exponent of $p$ in $n$. So $p^{v_p(n)}$ divides $n$, but the next power doesn't.
+For a prime $p$ and a positive integer $n$ we write $v_p(n)$ for the exponent of $p$ in $n$. So $p^{v_p(n)}$ divides $n$, but the next power does not.
 :::
 
-For a product we add: $v_p(ab)=v_p(a)+v_p(b)$. So $v_5(100!)$ is the number of factors $5$ in $1,2,\dots,100$ together. The multiples of $5$ give one factor each, and there are $\lfloor\frac{100}5\rfloor=20$. The multiples of $25$ give a second factor, and there are $4$. A multiple of $125$ doesn't occur. So $v_5(100!)=24$.
+For a product we add: $v_p(ab)=v_p(a)+v_p(b)$. So $v_5(100!)$ is the number of factors $5$ in $1,2,\dots,100$ together. The multiples of $5$ give one factor each, and there are $\lfloor\frac{100}5\rfloor=20$. The multiples of $25$ give a second factor, and there are $4$. A multiple of $125$ does not occur. So $v_5(100!)=24$.
 
 {{fig:legendre}}
 
-{{ref:fig:legendre}} shows it for the factors $2$ in $16!$. Above each number stand as many boxes as it has factors $2$. We don't add the columns, but the rows: $8+4+2+1=15$.
+{{ref:fig:legendre}} shows it for the factors $2$ in $16!$. Above each number stand as many boxes as it has factors $2$. We do not add the columns, but the rows: $8+4+2+1=15$.
 
 :::theorem thm-legendre | Exponent of a prime in a factorial | Legendre formula
 For a prime $p$ and a positive integer $n$ we have
@@ -341,7 +341,7 @@ The smallest is $60$.
 Why does the largest exponent belong to the smallest prime? If $p<q$ and $a<b$, then exchanging the exponents in $p^aq^b$ gives $p^bq^a$. The new number is smaller, because we replaced $b-a$ factors $q$ by factors $p$.
 
 :::theorem thm-swap | Large exponents to small primes | exchange rule
-Among all numbers with the same exponents the smallest one has the primes $2,3,5,\dots$, and the exponents don't increase from one prime to the next.
+Among all numbers with the same exponents the smallest one has the primes $2,3,5,\dots$, and the exponents do not increase from one prime to the next.
 :::
 
 Which of the patterns wins depends on the case. Many primes with small exponents are often good, but not always. For $8$ divisors we have $2^3\cdot3=24$ and $2\cdot3\cdot5=30$. The second factor $2$ costs only $4$, the prime $5$ costs $5$. So we compare all patterns.
@@ -407,14 +407,14 @@ Sometimes we know the number of divisors of two multiples of $n$. Multiplying by
 
 {{item:ex-12}}
 
-It isn't enough to look at one prime. In $12^5$ both conditions happen to be met at the same time. For $6^{20}$ the prime $3$ decides, for $8^{20}$ of course the prime $2$. We test all primes and take the largest $n$.
+It is not enough to look at one prime. In $12^5$ both conditions happen to be met at the same time. For $6^{20}$ the prime $3$ decides, for $8^{20}$ of course the prime $2$. We test all primes and take the largest $n$.
 
 ### Choosing from a factorial
 
 $12!=2^{10}\cdot3^5\cdot5^2\cdot7\cdot11$. The number of divisors is $11\cdot6\cdot3\cdot2\cdot2=792$. Compare two questions.
 
 - How many divisors are odd? The exponent of $2$ is $0$, the other choices stay free. There are $6\cdot3\cdot2\cdot2=72$.
-- How many divisors have as many factors $2$ as factors $3$? Here the two exponents belong together. We can't multiply $11$ by $6$. We choose one common value, and it can be $0,1,2,3,4$ or $5$. So there are $6\cdot3\cdot2\cdot2=72$ again, but for another reason.
+- How many divisors have as many factors $2$ as factors $3$? Here the two exponents belong together. We cannot multiply $11$ by $6$. We choose one common value, and it can be $0,1,2,3,4$ or $5$. So there are $6\cdot3\cdot2\cdot2=72$ again, but for another reason.
 
 If a condition speaks about each exponent alone, we multiply the numbers of choices. If it connects two exponents, we first count the allowed pairs of these two and then multiply by the rest.
 
@@ -434,9 +434,9 @@ If a condition speaks about each exponent alone, we multiply the numbers of choi
 
 {{item:h-21c}}
 
-{{item:h-10a}}
-
 {{item:h-18h}}
+
+{{item:h-10a}}
 
 {{item:h-17r}}`
     },
@@ -469,7 +469,7 @@ We mostly need three boxes. Then the number for the exponent $e$ is $\frac{(e+2)
 
 {{item:ex-72}}
 
-### When the order doesn't matter
+### When the order does not matter
 
 It is tempting to divide by $6$, because three numbers can be written in $6$ orders. But this is only right if the numbers are different. In the list for $12$ the product $2\cdot2\cdot3$ has only $3$ orders. And $18$ divided by $6$ is $3$, but there are $4$ different products.
 
@@ -499,9 +499,9 @@ The number of ordered pairs of positive integers with the least common multiple 
 
 {{item:k-13b}}
 
-{{item:k-19s}}
-
 {{item:k-21f}}
+
+{{item:k-19s}}
 
 {{item:k-22y}}
 
@@ -560,7 +560,7 @@ $10!=3628800$ ends in two zeros, and we can say why. But zeros at the end belong
     "ex-05a": {
       kind: "example", slug: "2005-amc-10a-15",
       title: "Only cubes",
-      solution: String.raw`We don't need the product. $3!=2\cdot3$, $5!=2^3\cdot3\cdot5$ and $7!=2^4\cdot3^2\cdot5\cdot7$. (The sign $n!$ means $1\cdot2\cdot3\cdots n$, for example $5!=120$. We read it "$n$ factorial".) Together this is $2^8\cdot3^4\cdot5^2\cdot7$.
+      solution: String.raw`We do not need the product. $3!=2\cdot3$, $5!=2^3\cdot3\cdot5$ and $7!=2^4\cdot3^2\cdot5\cdot7$. (The sign $n!$ means $1\cdot2\cdot3\cdots n$, for example $5!=120$. We read it "$n$ factorial".) Together this is $2^8\cdot3^4\cdot5^2\cdot7$.
 
 In a cube each exponent is a multiple of $3$. For $2$ we may choose $0,3,6$, for $3$ we may choose $0,3$, and for $5$ and $7$ only $0$. So there are $3\cdot2=6$ cubes, choice (E).`
     },
@@ -596,7 +596,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-22c": {
       kind: "practice", slug: "2022-cayley-contest-8", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sides are $1,24$; $2,12$; $3,8$; $4,6$. The perimeters are $50,28,22,20$. So $36$ isn't possible, choice (E).`
+      solution: String.raw`The sides are $1,24$; $2,12$; $3,8$; $4,6$. The perimeters are $50,28,22,20$. So $36$ is not possible, choice (E).`
     },
     "a-01p": {
       kind: "practice", slug: "2001-pascal-contest-7", answer: "C", prompt: "Enter the letter of your choice.",
@@ -656,7 +656,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-94a": {
       kind: "practice", slug: "1994-ajhsme-10", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$N+2$ divides $36$ and is at least $3$. $36$ has $9$ divisors, and $1$ and $2$ aren't allowed. There are $7$, choice (A).`
+      solution: String.raw`$N+2$ divides $36$ and is at least $3$. $36$ has $9$ divisors, and $1$ and $2$ are not allowed. There are $7$, choice (A).`
     },
     "a-19j": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -700,7 +700,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-10", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`$315=3^2\cdot5\cdot7$ has $12$ divisors and isn't a square. So there are $6$ pairs.`
+      solution: String.raw`$315=3^2\cdot5\cdot7$ has $12$ divisors and is not a square. So there are $6$ pairs.`
     },
     "a-26m": {
       kind: "practice", slug: "2026-mbmt-lower-number-theory-7", answer: "378", prompt: "Enter a number.",
@@ -716,11 +716,11 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-22l": {
       kind: "practice", slug: "2022-lehigh-math-contest-4", answer: "7", prompt: "Enter a number.",
-      solution: String.raw`For $p=7$ we have $48=2^4\cdot3$ with $10$ divisors. For a larger prime $p$ the number $p^2-1=(p-1)(p+1)$ is a multiple of $8$ and of $3$, because one of two consecutive even numbers is a multiple of $4$, and one of $p-1,p,p+1$ is a multiple of $3$. With exactly $10$ divisors the number has the form $q^9$ or $q^4r$. A multiple of $24$ of this form is only $2^4\cdot3$, because $3^4\cdot2$ isn't a multiple of $8$. So the answer is $7$.`
+      solution: String.raw`For $p=7$ we have $48=2^4\cdot3$ with $10$ divisors. For a larger prime $p$ the number $p^2-1=(p-1)(p+1)$ is a multiple of $8$ and of $3$, because one of two consecutive even numbers is a multiple of $4$, and one of $p-1,p,p+1$ is a multiple of $3$. With exactly $10$ divisors the number has the form $q^9$ or $q^4r$. A multiple of $24$ of this form is only $2^4\cdot3$, because $3^4\cdot2$ is not a multiple of $8$. So the answer is $7$.`
     },
     "a-19w": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-40", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$N$ has $2^{10}=1024$ divisors. Without the divisor $1$ there are $1023$, which is odd, choice (B). It isn't a square, because $31^2=961$ and $32^2=1024$.`
+      solution: String.raw`$N$ has $2^{10}=1024$ divisors. Without the divisor $1$ there are $1023$, which is odd, choice (B). It is not a square, because $31^2=961$ and $32^2=1024$.`
     },
     "a-23s": {
       kind: "practice", slug: "2023-smt-general-3", answer: "16", prompt: "Enter a number.",
@@ -814,7 +814,7 @@ Together there are $22$.`
     "ex-21b": {
       kind: "example", slug: "2021-spring-amc-12b-7",
       title: "Only one bracket matters",
-      solution: String.raw`$N=(2\cdot17)^2\cdot(3^2\cdot7)\cdot(2\cdot3^3\cdot5)$. The exponent of $2$ is $3$. We don't need the others.
+      solution: String.raw`$N=(2\cdot17)^2\cdot(3^2\cdot7)\cdot(2\cdot3^3\cdot5)$. The exponent of $2$ is $3$. We do not need the others.
 
 The sum of the odd divisors is the product $M$ of all brackets except the one for $2$. The sum of all divisors is $(1+2+4+8)M$. So the even ones have the sum $(2+4+8)M=14M$. The ratio is $1:14$, choice (C).`
     },
@@ -828,7 +828,7 @@ The sum of the odd divisors is the product $M$ of all brackets except the one fo
       q: String.raw`What is the sum of the reciprocals $\frac11+\frac12+\frac13+\frac14+\frac16+\frac1{12}$ of the divisors of $12$?`,
       choices: [String.raw`$\frac{28}{12}$, because with the denominator $12$ the numerators are again the divisors of $12$.`, String.raw`$\frac1{28}$, because the sum of the divisors is $28$.`, String.raw`$\frac{12}{28}$`, String.raw`$\frac6{12}$, because there are six divisors.`],
       answer: "A",
-      solution: String.raw`We have $\frac1d=\frac{12/d}{12}$, and $\frac{12}d$ runs through all divisors when $d$ does. So the sum is $\frac{\sigma(12)}{12}=\frac{28}{12}$. The second choice takes the reciprocal of a sum instead of the sum of the reciprocals. It can't be right, because the first term alone is $1$.`
+      solution: String.raw`We have $\frac1d=\frac{12/d}{12}$, and $\frac{12}d$ runs through all divisors when $d$ does. So the sum is $\frac{\sigma(12)}{12}=\frac{28}{12}$. The second choice takes the reciprocal of a sum instead of the sum of the reciprocals. It cannot be right, because the first term alone is $1$.`
     },
     "b-16p": {
       kind: "practice", slug: "2016-pascal-contest-15", answer: "E", prompt: "Enter the letter of your choice.",
@@ -884,7 +884,7 @@ The sum of the odd divisors is the product $M$ of all brackets except the one fo
     },
     "b-10c": {
       kind: "practice", slug: "2010-chmmc-fall-individual-3", answer: "9792", prompt: "Enter a number.",
-      solution: String.raw`$2010$ isn't a square, so the divisors form pairs, and each pair is one rectangle. The perimeter is twice the sum of the pair. So the total is $2\sigma(2010)=2\cdot3\cdot4\cdot6\cdot68=9792$.`
+      solution: String.raw`$2010$ is not a square, so the divisors form pairs, and each pair is one rectangle. The perimeter is twice the sum of the pair. So the total is $2\sigma(2010)=2\cdot3\cdot4\cdot6\cdot68=9792$.`
     },
     "b-16m": {
       kind: "practice", slug: "2016-mbmt-lower-number-theory-4", answer: "5952", prompt: "Enter a number.",
@@ -898,7 +898,7 @@ These are $585\cdot28\cdot15751\cdot344$. For the last two digits we only need t
     },
     "b-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-20", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The product of all six divisors is $N^3$. So $N^3=648x$ with $648=2^3\cdot3^4$, where $x$ is the missing divisor. So $2$ and $3$ divide $N$. With $6$ divisors only $N=2^2\cdot3$ or $N=2\cdot3^2$ is possible. $12^3=1728$ isn't a multiple of $648$, and $18^3=5832=648\cdot9$. So $x=9$, choice (B).`
+      solution: String.raw`The product of all six divisors is $N^3$. So $N^3=648x$ with $648=2^3\cdot3^4$, where $x$ is the missing divisor. So $2$ and $3$ divide $N$. With $6$ divisors only $N=2^2\cdot3$ or $N=2\cdot3^2$ is possible. $12^3=1728$ is not a multiple of $648$, and $18^3=5832=648\cdot9$. So $x=9$, choice (B).`
     },
     "b-24s": {
       kind: "practice", slug: "2024-smt-discrete-1", answer: "100", prompt: "Enter a number.",
@@ -945,7 +945,7 @@ Below $100$: $p^5=32$. For $p=2$ we need $q<25$ and $q\ne2$: $8$ primes. For $p=
       hints: [String.raw`What does the sum of the reciprocals say about the sum of the divisors?`],
       solution: String.raw`The condition says $\sigma(n)=2n$. With $6$ divisors $n$ is $p^5$ or $p^2q$. For $p^5$ we would need $1+p+\cdots+p^5=2p^5$, but $p$ divides the right side and not the left side.
 
-For $n=p^2q$ we need $(1+p+p^2)(1+q)=2p^2q$. Now $p^2$ has no common factor with $1+p+p^2$, and $q$ none with $1+q$. So $p^2\mid1+q$ and $q\mid1+p+p^2$. So $1+q=kp^2\le2+p+p^2$. For $p\ge3$ only $k=1$ is possible, because $2p^2>2+p+p^2$. Then $q=p^2-1=(p-1)(p+1)$ isn't prime. For $p=2$ we have $q\mid7$, so $q=7$ and $n=28$. Check: $1+2+4+7+14+28=56$.`
+For $n=p^2q$ we need $(1+p+p^2)(1+q)=2p^2q$. Now $p^2$ has no common factor with $1+p+p^2$, and $q$ none with $1+q$. So $p^2\mid1+q$ and $q\mid1+p+p^2$. So $1+q=kp^2\le2+p+p^2$. For $p\ge3$ only $k=1$ is possible, because $2p^2>2+p+p^2$. Then $q=p^2-1=(p-1)(p+1)$ is not prime. For $p=2$ we have $q\mid7$, so $q=7$ and $n=28$. Check: $1+2+4+7+14+28=56$.`
     },
     "b-13b": {
       kind: "practice", slug: "2013-amc-10b-24", answer: "A", prompt: "Enter the letter of your choice.",
@@ -968,9 +968,9 @@ The factors differ by $2$, and $440=20\cdot22$. So $n=19$ with the digit sum $10
       title: "When does a factorial miss a factor?",
       solution: String.raw`The sum is $\frac{n(n+1)}2$. When does it divide $n!=n\cdot(n-1)!$? We need $\frac{n+1}2\mid(n-1)!$, or $n+1\mid2(n-1)!$.
 
-If $n+1$ is an odd prime, it doesn't divide $2(n-1)!$, because all factors are smaller. So then it fails. If $n+1$ is composite, then $n+1=ab$ with $1<a\le b<n$. For $a\ne b$ both occur among the factors of $(n-1)!$. For $a=b\ge3$ the numbers $a$ and $2a$ occur, because $2a\le a^2-2=n-1$. For $n+1=4$ we have $4\mid2\cdot2!$. So then it works.
+If $n+1$ is an odd prime, it does not divide $2(n-1)!$, because all factors are smaller. So then it fails. If $n+1$ is composite, then $n+1=ab$ with $1<a\le b<n$. For $a\ne b$ both occur among the factors of $(n-1)!$. For $a=b\ge3$ the numbers $a$ and $2a$ occur, because $2a\le a^2-2=n-1$. For $n+1=4$ we have $4\mid2\cdot2!$. So then it works.
 
-We look for the greatest three-digit $n$ for which $n+1$ is prime. $1000$, $999$ and $998$ aren't prime, but $997$ is. So $n=996$, choice (B).`
+We look for the greatest three-digit $n$ for which $n+1$ is prime. $1000$, $999$ and $998$ are not prime, but $997$ is. So $n=996$, choice (B).`
     },
     "c-leg": {
       kind: "checkpoint",
@@ -997,11 +997,11 @@ We look for the greatest three-digit $n$ for which $n+1$ is prime. $1000$, $999$
     },
     "d-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The largest $x$ is $v_5(2020!)=404+80+16+3=503$, and the largest $y$ is $v_{11}(2020!)=183+16+1=200$. The two primes don't disturb each other. The sum is $703$, choice (E).`
+      solution: String.raw`The largest $x$ is $v_5(2020!)=404+80+16+3=503$, and the largest $y$ is $v_{11}(2020!)=183+16+1=200$. The two primes do not disturb each other. The sum is $703$, choice (E).`
     },
     "d-23f": {
       kind: "practice", slug: "2023-fermat-contest-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number of zeros of $n!$ grows only when $n$ is a multiple of $5$. It grows by $1$, but at $25,50,75,100$ by $2$ and at $125$ by $3$. At $24!$ there are $4$ zeros and at $25!$ there are $6$. So $5$ is left out. In the same way we jump from $10$ to $12$, from $16$ to $18$, from $22$ to $24$, and from $28$ to $31$. So $5,11,17,23,29,30$ don't occur. There are $24$ values, choice (D).`
+      solution: String.raw`The number of zeros of $n!$ grows only when $n$ is a multiple of $5$. It grows by $1$, but at $25,50,75,100$ by $2$ and at $125$ by $3$. At $24!$ there are $4$ zeros and at $25!$ there are $6$. So $5$ is left out. In the same way we jump from $10$ to $12$, from $16$ to $18$, from $22$ to $24$, and from $28$ to $31$. So $5,11,17,23,29,30$ do not occur. There are $24$ values, choice (D).`
     },
     "d-10p": {
       kind: "practice", slug: "2010-pascal-contest-23", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1009,7 +1009,7 @@ We look for the greatest three-digit $n$ for which $n+1$ is prime. $1000$, $999$
 
 We also need two factors $5$. Among at most five consecutive numbers there is at most one multiple of $5$, or two if the distance is $5$, which needs six numbers. So one number is a multiple of $25$. Near $4489$ these are $4475$ and $4500$, which are too far away. Near $8978$ there is $8975$.
 
-From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it isn't a multiple of $9$. So four numbers aren't enough. The next number $8979=3\cdot2993$ brings the second factor $3$, and there are two even numbers. So $N=5$, choice (A).`
+From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it is not a multiple of $9$. So four numbers are not enough. The next number $8979=3\cdot2993$ brings the second factor $3$, and there are two even numbers. So $N=5$, choice (A).`
     },
     "d-23m": {
       kind: "practice", slug: "2023-mbmt-lower-number-theory-7", answer: "8", prompt: "Enter a number.",
@@ -1017,7 +1017,7 @@ From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it isn'
     },
     "d-00l": {
       kind: "practice", slug: "2000-lehigh-math-contest-15", answer: "10", prompt: "Enter a number.",
-      solution: String.raw`Six weeks have $6\cdot7\cdot24\cdot60\cdot60$ seconds. This product has exactly two factors $5$, one in each $60$. $n!$ has two factors $5$ for $n$ from $10$ to $14$. The prime $11$ doesn't occur, so only $n=10$ is possible. Check: $42\cdot86400=3628800=10!$.`
+      solution: String.raw`Six weeks have $6\cdot7\cdot24\cdot60\cdot60$ seconds. This product has exactly two factors $5$, one in each $60$. $n!$ has two factors $5$ for $n$ from $10$ to $14$. The prime $11$ does not occur, so only $n=10$ is possible. Check: $42\cdot86400=3628800=10!$.`
     },
     "d-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1025,11 +1025,11 @@ From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it isn'
     },
     "d-12p": {
       kind: "practice", slug: "2012-pumac-division-b-algebra-1", answer: "1", prompt: "Enter a number.",
-      solution: String.raw`For $n\ge2$ there are always more factors $2$ in $n!$ than factors $5$. After we take away all tens, at least one factor $2$ is left. So the last digit that isn't $0$ is even. Only $n=1$ is left. The answer is $1$.`
+      solution: String.raw`For $n\ge2$ there are always more factors $2$ in $n!$ than factors $5$. After we take away all tens, at least one factor $2$ is left. So the last digit that is not $0$ is even. Only $n=1$ is left. The answer is $1$.`
     },
     "d-11u": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-4", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$8!\cdot9!=(8!)^2\cdot9=(8!\cdot3)^2$, choice (D). For the others: $4!\cdot9!$ has only one factor $7$. $9!\cdot10!=(9!)^2\cdot10$ and $8!\cdot10!=(8!)^2\cdot90$ aren't squares. The last one has three factors $7$.`
+      solution: String.raw`$8!\cdot9!=(8!)^2\cdot9=(8!\cdot3)^2$, choice (D). For the others: $4!\cdot9!$ has only one factor $7$. $9!\cdot10!=(9!)^2\cdot10$ and $8!\cdot10!=(8!)^2\cdot90$ are not squares. The last one has three factors $7$.`
     },
     "d-24a": {
       kind: "practice", slug: "2024-amc-10a-5", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1049,7 +1049,7 @@ From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it isn'
     },
     "d-03a": {
       kind: "practice", slug: "2003-aime-i-1", answer: "839", prompt: "Enter a number.",
-      solution: String.raw`$3!=6$ and $6!=720$. So the number is $\frac{720!}6=\frac{720}6\cdot719!=120\cdot719!$. A larger $n$ isn't possible, because $720!$ is greater than the number. The sum is $120+719=839$.`
+      solution: String.raw`$3!=6$ and $6!=720$. So the number is $\frac{720!}6=\frac{720}6\cdot719!=120\cdot719!$. A larger $n$ is not possible, because $720!$ is greater than the number. The sum is $120+719=839$.`
     },
     "d-bin": {
       kind: "practice", answer: "1", prompt: "Enter a number.",
@@ -1062,7 +1062,7 @@ From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it isn'
     },
     "pf-bin": {
       kind: "practice", proof: true,
-      problem: String.raw`Let $p$ be prime and $0<k<p$. You may use that $Q=\frac{p!}{k!\,(p-k)!}$ is an integer. Show that $p\mid Q$. Show with an example that it can fail if $p$ isn't prime.`,
+      problem: String.raw`Let $p$ be prime and $0<k<p$. You may use that $Q=\frac{p!}{k!\,(p-k)!}$ is an integer. Show that $p\mid Q$. Show with an example that it can fail if $p$ is not prime.`,
       solution: String.raw`We have $Q\cdot k!\cdot(p-k)!=p!$, so $p$ divides the left side. All factors of $k!$ and $(p-k)!$ are smaller than $p$, so $p$ divides none of them. By Euclid's lemma (N1.3) $p$ divides $Q$.
 
 For $4$ and $k=2$ we have $Q=\frac{24}{2\cdot2}=6$, and $4\nmid6$.`
@@ -1260,7 +1260,7 @@ If there is another prime, then $(a+1)(b+1)=6$, so $a=2,b=1$, and one prime from
     },
     "h-10a": {
       kind: "practice", slug: "2010-aime-i-1", answer: "107", prompt: "Enter a number.",
-      solution: String.raw`$2010^2=2^2\cdot3^2\cdot5^2\cdot67^2$ has $3^4=81$ divisors. For a square each exponent is $0$ or $2$. So $2^4=16$ divisors are squares and $65$ aren't.
+      solution: String.raw`$2010^2=2^2\cdot3^2\cdot5^2\cdot67^2$ has $3^4=81$ divisors. For a square each exponent is $0$ or $2$. So $2^4=16$ divisors are squares and $65$ are not.
 
 Choose the divisors one after the other. There are $81\cdot80$ ordered choices. Exactly one square: first a square and then no square, or the other way around, $2\cdot16\cdot65$ choices. The probability is $\frac{2\cdot16\cdot65}{81\cdot80}=\frac{26}{81}$. The sum is $107$.`
     },
@@ -1288,14 +1288,14 @@ $$\frac{\sigma(m)}m=\frac{63}{32}\cdot\frac{40}{27}\cdot\frac65\cdot\frac87=4.$$
       problem: String.raw`In how many ways is $72$ an ordered product of three integers greater than $1$?`,
       solution: String.raw`$72=2^3\cdot3^2$. With ones allowed there are $10\cdot6=60$ triples.
 
-Now we take away the triples with $x=1$. Then $yz=72$, and there are $12$ of them. The same for $y=1$ and for $z=1$. This makes $36$. But the triple $(1,1,72)$ was taken away twice, once for $x$ and once for $y$, and it should be taken away once. There are three such triples, so we add $3$ again. The three numbers can't all be $1$.
+Now we take away the triples with $x=1$. Then $yz=72$, and there are $12$ of them. The same for $y=1$ and for $z=1$. This makes $36$. But the triple $(1,1,72)$ was taken away twice, once for $x$ and once for $y$, and it should be taken away once. There are three such triples, so we add $3$ again. The three numbers cannot all be $1$.
 
 So there are $60-36+3=27$.`
     },
     "ex-22a": {
       kind: "example", slug: "2022-amc-8-3",
       title: "Different numbers only",
-      solution: String.raw`$100=2^2\cdot5^2$ has $6\cdot6=36$ ordered triples. Which have two equal numbers? If $x=y$, then $x^2\mid100$, so $x$ is $1$, $2$, $5$ or $10$, and $z$ is fixed. All three are never equal, because $100$ isn't a cube. For each of the four values there are $3$ orders. So $12$ triples have two equal numbers.
+      solution: String.raw`$100=2^2\cdot5^2$ has $6\cdot6=36$ ordered triples. Which have two equal numbers? If $x=y$, then $x^2\mid100$, so $x$ is $1$, $2$, $5$ or $10$, and $z$ is fixed. All three are never equal, because $100$ is not a cube. For each of the four values there are $3$ orders. So $12$ triples have two equal numbers.
 
 The other $24$ have three different numbers, and each set was counted $6$ times. So there are $4$ choices with $a<b<c$, choice (E). They are $1,2,50$; $1,4,25$; $1,5,20$; $2,5,10$.`
     },
@@ -1341,7 +1341,7 @@ So the number of pairs is $(1008\cdot2015)^3$. On division by $2013$ the number 
       hints: [String.raw`In how many ordered triples are two numbers equal?`],
       solution: String.raw`For each of the $8$ primes the exponent $2$ goes into three boxes in $6$ ways. So there are $6^8$ ordered triples.
 
-If two numbers are equal, their square divides the product. So this number is a product of some of the $8$ primes, which gives $2^8=256$ possibilities, and the third number is fixed. All three are never equal, because the product isn't a cube. With $3$ orders these are $768$ triples.
+If two numbers are equal, their square divides the product. So this number is a product of some of the $8$ primes, which gives $2^8=256$ possibilities, and the third number is fixed. All three are never equal, because the product is not a cube. With $3$ orders these are $768$ triples.
 
 So $N=\frac{6^8-768}6=6^7-128=279936-128=279808$. The remainder is $8$, choice (C).`
     },
@@ -1393,7 +1393,7 @@ If the exponent of $2$ is between $1$ and $9$, we can split it in two different 
     },
     "r-22b": {
       kind: "practice", slug: "2024-mbmt-lower-number-theory-8", answer: "0", prompt: "Enter a number.",
-      solution: String.raw`The smallest divisor is $1$. The second one is a prime $p$, and the third one is $x$ with $p+x=11$. The third divisor is $p^2$ or another prime $q$. From $p^2+p=11$ we get no solution. Two primes with the sum $11$ would be $2$ and $9$, but $9$ isn't prime. So there are $0$ such numbers.`
+      solution: String.raw`The smallest divisor is $1$. The second one is a prime $p$, and the third one is $x$ with $p+x=11$. The third divisor is $p^2$ or another prime $q$. From $p^2+p=11$ we get no solution. Two primes with the sum $11$ would be $2$ and $9$, but $9$ is not prime. So there are $0$ such numbers.`
     },
     "r-14l": {
       kind: "practice", slug: "2014-lehigh-math-contest-10", answer: "25", prompt: "Enter a number.",

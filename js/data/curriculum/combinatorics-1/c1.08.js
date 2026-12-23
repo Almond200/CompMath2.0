@@ -12,9 +12,9 @@ window.MATH_CURRICULUM["combinatorics-1/C1.8"] = {
 
 Kim wants to take a new route each day. How many days does that last?
 
-Drawing all routes is a bad plan. There are too many, and it's easy to miss one. But look at the last block of a ride. Kim comes to $B$ either from the west or from the south. If we knew the number of routes to these two crossings, we'd only have to add. And for these two crossings we can ask the same question again.
+Drawing all routes is a bad plan. There are too many, and it is easy to miss one. But look at the last block of a ride. Kim comes to $B$ either from the west or from the south. If we knew the number of routes to these two crossings, we would only have to add. And for these two crossings we can ask the same question again.
 
-That's the idea of this chapter. We build a large problem from smaller ones of the same kind. It works for routes, for stairs, for tilings and for random hops, and it still works when a crossing is closed or the rules are strange.
+That is the idea of this chapter. We build a large problem from smaller ones of the same kind. It works for routes, for stairs, for tilings and for random hops, and it still works when a crossing is closed or the rules are strange.
 
 {{item:c-open}}
 
@@ -63,7 +63,7 @@ If a path must go through a certain crossing $M$, it consists of a part from $A$
 {{item:a-25}}`
     },
     "C1.8.2": {
-      body: String.raw`At the beginning we looked at the last block of a ride. Let's do this for all crossings. The number at a crossing says how many paths lead to it. It's the sum of the number to its left and the number below it.
+      body: String.raw`At the beginning we looked at the last block of a ride. Let us do this for all crossings. The number at a crossing says how many paths lead to it. It is the sum of the number to its left and the number below it.
 
 {{fig:numbers}}
 
@@ -73,7 +73,7 @@ Take a staircase with $n$ steps. You can go up by one or by two steps at a time.
 - Before a single step you stand on step $n-1$. There are $a_{n-1}$ ways to get there.
 - Before a double step you stand on step $n-2$. There are $a_{n-2}$ ways.
 
-Every way has exactly one last move. So we've counted each way once.
+Every way has exactly one last move. So we have counted each way once.
 
 :::theorem thm-stairs | The staircase rule | the staircase rule
 Let $a_n$ be the number of ways to climb $n$ steps with single and double steps. Then $a_1=1$, $a_2=2$ and
@@ -117,7 +117,7 @@ A __graph__ consists of points, called vertices, and connections between some of
 
 {{fig:graph}}
 
-In {{ref:fig:graph}} the walk $P,Q,P,R$ has the length $3$. It's not a simple path, because $P$ occurs twice. From $P$ to $S$ there are only two simple paths, $P,R,S$ and $P,Q,R,S$. But there are infinitely many walks. So a question must say which kind it means, or how long the walk is.
+In {{ref:fig:graph}} the walk $P,Q,P,R$ has the length $3$. It is not a simple path, because $P$ occurs twice. From $P$ to $S$ there are only two simple paths, $P,R,S$ and $P,Q,R,S$. But there are infinitely many walks. So a question must say which kind it means, or how long the walk is.
 
 To count walks of a given length we use the last step again: a walk ends at $R$ if it was at a neighbor of $R$ just before. So the new number at each vertex is the sum of the old numbers at its neighbors. For walks from $P$ we get these numbers.
 $$\begin{array}{c|cccc}\text{length}&P&Q&R&S\\\hline0&1&0&0&0\\1&0&1&1&0\\2&2&1&1&1\\3&2&3&4&1\end{array}$$
@@ -164,11 +164,11 @@ If all edges have an arrow and we can never come back, each vertex needs only on
 {{item:d-22u}}`
     },
     "C1.8.4": {
-      body: String.raw`In the staircase it was enough to know the step you stand on. Sometimes the end of the way up to now isn't enough to know what may come next.
+      body: String.raw`In the staircase it was enough to know the step you stand on. Sometimes the end of the way up to now is not enough to know what may come next.
 
-Take words with the digits $0$ and $1$, in which no three neighboring digits are equal. Compare $0110$ and $0100$. Both have four digits, and both end with $0$. After $0110$ both digits are allowed. After $0100$ only $1$ is allowed. So the length and the last digit don't tell us everything. What do we have to remember?
+Take words with the digits $0$ and $1$, in which no three neighboring digits are equal. Compare $0110$ and $0100$. Both have four digits, and both end with $0$. After $0110$ both digits are allowed. After $0100$ only $1$ is allowed. So the length and the last digit do not tell us everything. What do we have to remember?
 
-We need to know whether the last two digits are equal. That's all we need. Two words with the same answer to this question can be continued in the same way, apart from exchanging $0$ and $1$, now and at every later place. Such a piece of information is called a __state__. {{ref:fig:states}} shows the two states and how we get from one to the other.
+We need to know whether the last two digits are equal. That is all we need. Two words with the same answer to this question can be continued in the same way, apart from exchanging $0$ and $1$, now and at every later place. Such a piece of information is called a __state__. {{ref:fig:states}} shows the two states and how we get from one to the other.
 
 {{fig:states}}
 
@@ -176,7 +176,7 @@ Let $s_n$ be the number of words of length $n$ whose last digit stands single, a
 $$s_{n+1}=s_n+d_n,\qquad d_{n+1}=s_n.$$
 We start with $s_1=2$ and $d_1=0$.
 $$\begin{array}{c|ccccc}n&1&2&3&4&5\\\hline s_n&2&2&4&6&10\\d_n&0&2&2&4&6\\\hline\text{all}&2&4&6&10&16\end{array}$$
-Let's check it. For $n=3$ only $000$ and $111$ are missing: $8-2=6$. For $n=4$ the words $0000,0001,1000$ and the three with exchanged digits are missing: $16-6=10$. That's right.
+Let us check it. For $n=3$ only $000$ and $111$ are missing: $8-2=6$. For $n=4$ the words $0000,0001,1000$ and the three with exchanged digits are missing: $16-6=10$. That is right.
 
 :::definition def-state | State | the idea of a state
 A __state__ says as much about the past as we need to know what may happen next. Two histories in the same state must have the same possible continuations.
@@ -229,15 +229,15 @@ For a random process we use the same table. Instead of numbers of ways we write 
 {{item:f-21}}`
     },
     "C1.8.5": {
-      body: String.raw`A crossing on Kim's way is closed. We know two ways to count what's left. We can subtract the paths through this crossing, or we can write $0$ there and go on as before.
+      body: String.raw`A crossing on Kim's way is closed. We know two ways to count what is left. We can subtract the paths through this crossing, or we can write $0$ there and go on as before.
 
 {{item:ex-06}}
 
 ### Empty beginnings
 
-What number belongs to the start itself? We always wrote $1$ there. That's right: there's exactly one way to go from $A$ to $A$ with no steps, namely to do nothing. If the start itself is closed, we write $0$ there, and then all numbers are $0$.
+What number belongs to the start itself? We always wrote $1$ there. That is right: there is exactly one way to go from $A$ to $A$ with no steps, namely to do nothing. If the start itself is closed, we write $0$ there, and then all numbers are $0$.
 
-The same question comes up for tiles. How many ways are there to cover a board with $0$ columns? One: we use no tile. And a board with a negative length? There's none, so the number is $0$. With $a_0=1$ and $a_n=0$ for $n<0$ a recurrence often needs no other starting values.
+The same question comes up for tiles. How many ways are there to cover a board with $0$ columns? One: we use no tile. And a board with a negative length? There is none, so the number is $0$. With $a_0=1$ and $a_n=0$ for $n<0$ a recurrence often needs no other starting values.
 
 {{item:ex-26}}
 
@@ -283,15 +283,15 @@ The same question comes up for tiles. How many ways are there to cover a board w
 
 ### Common mistakes
 
-- Starting values that weren't checked with a list.
+- Starting values that were not checked with a list.
 - Forgetting one of the possible last steps, or counting one twice.
 - Remembering too little, so that two histories in the same state have different futures.
 - Mixing up walks and simple paths.
-- Counting ways when the question asks for a probability and the ways aren't equally likely.
+- Counting ways when the question asks for a probability and the ways are not equally likely.
 
 ### Where this goes next
 
-We've now met lists, products, combinations, identities, probabilities, expected values and recurrences. A contest problem doesn't tell us which of them to use. In Chapter C1.9 we practice the choice.`
+We have now met lists, products, combinations, identities, probabilities, expected values and recurrences. A contest problem does not tell us which of them to use. In Chapter C1.9 we practice the choice.`
   },
   items: {
     "c-open": {
@@ -311,11 +311,11 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
     "ex-3d": {
       kind: "example", slug: "2020-smt-general-2",
       title: "The third direction",
-      solution: String.raw`A way to $(3,3,3)$ has nine steps: three in each direction. It's a word with three letters $x$, three letters $y$ and three letters $z$. So there are $\frac{9!}{3!\,3!\,3!}=1680$ ways.`
+      solution: String.raw`A way to $(3,3,3)$ has nine steps: three in each direction. It is a word with three letters $x$, three letters $y$ and three letters $z$. So there are $\frac{9!}{3!\,3!\,3!}=1680$ ways.`
     },
     "c-mult": {
       kind: "checkpoint",
-      q: String.raw`Two friends count the shortest paths from $(0,0)$ to $(4,4)$ that go through $(1,2)$ or through $(2,1)$, or through both. What's right?`,
+      q: String.raw`Two friends count the shortest paths from $(0,0)$ to $(4,4)$ that go through $(1,2)$ or through $(2,1)$, or through both. What is right?`,
       choices: [String.raw`$\binom31\binom52+\binom31\binom52$, but the paths through both points are counted twice, so we must subtract some.`, String.raw`$\binom31\binom52\cdot2\cdot2$, because there are two points.`, String.raw`$\binom31\binom52+\binom31\binom52$, because no shortest path goes through both points.`, String.raw`$\binom84$, because every path goes through one of the points.`],
       answer: "C",
       solution: String.raw`Both points are three steps away from $(0,0)$. A shortest path is at only one point after three steps. So nothing is counted twice, and the sum is $30+30=60$. There are also paths through $(3,0)$ and $(0,3)$, so $\binom84=70$ is too large.`
@@ -351,7 +351,7 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
     "a-94": {
       kind: "practice", slug: "1994-ajhsme-24", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How many green squares can the left column have, and what follows for the right column?`],
-      solution: String.raw`If a square is green, the squares above it and to its right are green, too. So in each column the green squares stand at the top, and the right column has at least as many as the left one. The numbers in the two columns are $0,0$ or $0,1$ or $0,2$ or $1,1$ or $1,2$ or $2,2$. So there are $6$ ways, choice (B). The border between red and green is a shortest path from one corner of the square to the opposite one. That's why $\binom42=6$ appears.`
+      solution: String.raw`If a square is green, the squares above it and to its right are green, too. So in each column the green squares stand at the top, and the right column has at least as many as the left one. The numbers in the two columns are $0,0$ or $0,1$ or $0,2$ or $1,1$ or $1,2$ or $2,2$. So there are $6$ ways, choice (B). The border between red and green is a shortest path from one corner of the square to the opposite one. That is why $\binom42=6$ appears.`
     },
     "a-11": {
       kind: "practice", slug: "2011-lehigh-math-contest-26", answer: "198", prompt: "Enter a number.",
@@ -371,11 +371,11 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
       kind: "example",
       title: "Dominoes on a long board",
       problem: String.raw`In how many ways can we cover a board with $2$ rows and $n$ columns with dominoes? Find the number for $n=7$.`,
-      solution: String.raw`Look at the right end of the board. In the last column there's either one upright domino, or two lying dominoes that begin in the column before.
+      solution: String.raw`Look at the right end of the board. In the last column there is either one upright domino, or two lying dominoes that begin in the column before.
 
 {{fig:dom}}
 
-If one domino lies in the upper right corner, the square below it can only be covered by a lying domino, too. So the cases in {{ref:fig:dom}} are the only ones. The rest is a board with $n-1$ or $n-2$ columns. So $a_n=a_{n-1}+a_{n-2}$. It's the same rule with the same starting values $a_1=1$ and $a_2=2$. The numbers are $1,2,3,5,8,13,21$. For $n=7$ there are $21$ ways.`
+If one domino lies in the upper right corner, the square below it can only be covered by a lying domino, too. So the cases in {{ref:fig:dom}} are the only ones. The rest is a board with $n-1$ or $n-2$ columns. So $a_n=a_{n-1}+a_{n-2}$. It is the same rule with the same starting values $a_1=1$ and $a_2=2$. The numbers are $1,2,3,5,8,13,21$. For $n=7$ there are $21$ ways.`
     },
     "ex-10": {
       kind: "example", slug: "2010-pumac-division-a-combinatorics-3",
@@ -391,7 +391,7 @@ In {{ref:fig:circles}} the third circle has four arcs and makes four new regions
       q: String.raw`A board with $2$ rows and $4$ columns is covered with dominoes and squares of size $2\times2$. In how many ways is this possible?`,
       choices: [String.raw`$5$`, String.raw`$8$`, String.raw`$9$`, String.raw`$11$`],
       answer: "D",
-      solution: String.raw`At the right end there's one upright domino, or two lying dominoes, or a square. So $a_n=a_{n-1}+2a_{n-2}$. From $a_1=1$ and $a_2=3$ we get $a_3=5$ and $a_4=11$. The value $8$ comes from $a_n=a_{n-1}+a_{n-2}$ and forgets one of the two endings with two columns.`
+      solution: String.raw`At the right end there is one upright domino, or two lying dominoes, or a square. So $a_n=a_{n-1}+2a_{n-2}$. From $a_1=1$ and $a_2=3$ we get $a_3=5$ and $a_4=11$. The value $8$ comes from $a_n=a_{n-1}+a_{n-2}$ and forgets one of the two endings with two columns.`
     },
     "b-04": {
       kind: "practice", slug: "2004-pascal-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -418,7 +418,7 @@ In {{ref:fig:circles}} the third circle has four arcs and makes four new regions
     "b-11": {
       kind: "practice", slug: "2011-pumac-division-a-algebra-2", answer: "370", prompt: "Enter a number.",
       hints: [String.raw`What does the rule for $S$ say about the exponent of $2$ in these numbers?`],
-      solution: String.raw`Let $L(m,n)$ be the exponent of $2$ in $S(m,n)$. For a product we add exponents, so $L(m,n)=L(m-1,n)+L(m,n-1)$. That's the rule for paths. A value in the first row counts once for each path from its place to $(7,7)$. The first row has the exponents $1$, $2$ and $1$ at $n=2$, $4$ and $6$, and $0$ elsewhere.
+      solution: String.raw`Let $L(m,n)$ be the exponent of $2$ in $S(m,n)$. For a product we add exponents, so $L(m,n)=L(m-1,n)+L(m,n-1)$. That is the rule for paths. A value in the first row counts once for each path from its place to $(7,7)$. The first row has the exponents $1$, $2$ and $1$ at $n=2$, $4$ and $6$, and $0$ elsewhere.
 
 A path from $(1,n)$ must first go to $(2,n)$, because the first row is given. From there it has $5$ steps in $m$ and $7-n$ steps in $n$, so there are $\binom{12-n}5$ paths. The exponent is $1\cdot\binom{10}5+2\cdot\binom85+1\cdot\binom65=252+112+6=370$.`
     },
@@ -426,27 +426,27 @@ A path from $(1,n)$ must first go to $(2,n)$, because the first row is given. Fr
       kind: "practice", proof: true,
       problem: String.raw`Let $a_n$ be the number of ways to climb $n$ steps with single and double steps. Prove that $a_{m+n}=a_ma_n+a_{m-1}a_{n-1}$ for all $m,n\ge2$.`,
       hints: [String.raw`Look at step $m$. What can happen there?`],
-      solution: String.raw`Look at a way up $m+n$ steps. Either you stand on step $m$ at some time, or you don't.
+      solution: String.raw`Look at a way up $m+n$ steps. Either you stand on step $m$ at some time, or you do not.
 
 If you do, the first part is a way up $m$ steps, and the second part is a way up the other $n$ steps. Every first part fits together with every second part. So there are $a_ma_n$ such ways.
 
-If you don't, a double step leads from step $m-1$ to step $m+1$. Before it there are $a_{m-1}$ ways to step $m-1$. After it there are $n-1$ steps left, with $a_{n-1}$ ways. So there are $a_{m-1}a_{n-1}$ such ways.
+If you do not, a double step leads from step $m-1$ to step $m+1$. Before it there are $a_{m-1}$ ways to step $m-1$. After it there are $n-1$ steps left, with $a_{n-1}$ ways. So there are $a_{m-1}a_{n-1}$ such ways.
 
 No way belongs to both cases, and every way belongs to one of them. So the sum is $a_{m+n}$.`
     },
     "ex-22": {
       kind: "example", slug: "2022-lehigh-math-contest-10",
       title: "Walks on a small tree",
-      solution: String.raw`We write the numbers for $A,B,C,D,E,F,G$ after each step. At the start there's $1$ at $B$.
+      solution: String.raw`We write the numbers for $A,B,C,D,E,F,G$ after each step. At the start there is $1$ at $B$.
 $$\begin{array}{c|ccccccc}&A&B&C&D&E&F&G\\\hline1&1&0&1&0&0&0&0\\2&0&2&0&1&0&1&0\\3&2&0&4&0&1&0&1\\4&0&6&0&5&0&5&0\\5&6&0&16&0&5&0&5\end{array}$$
 The sum is $6+16+5+5=32$. By symmetry we could have used only one column for $D$ and $F$, and one for $E$ and $G$.`
     },
     "ex-03": {
       kind: "example", slug: "2003-fermat-contest-11",
       title: "Routes with arrows",
-      solution: String.raw`Two edges lead from $A$ to $X$, so $X$ gets the number $2$. To $Y$ there's one edge from $A$ and one from $X$: $1+2=3$. To $B$ there's one edge from $X$ and three from $Y$: $2+3\cdot3=11$. So there are $11$ routes.
+      solution: String.raw`Two edges lead from $A$ to $X$, so $X$ gets the number $2$. To $Y$ there is one edge from $A$ and one from $X$: $1+2=3$. To $B$ there is one edge from $X$ and three from $Y$: $2+3\cdot3=11$. So there are $11$ routes.
 
-The routes that don't visit $X$ go from $A$ to $Y$ and then to $B$: $3$. So $8$ of $11$ routes pass through $X$, and the probability is $\frac8{11}$, choice (A).`
+The routes that do not visit $X$ go from $A$ to $Y$ and then to $B$: $3$. So $8$ of $11$ routes pass through $X$, and the probability is $\frac8{11}$, choice (A).`
     },
     "ex-04": {
       kind: "example", slug: "2004-cayley-contest-18",
@@ -494,7 +494,7 @@ In the circle, the digit at a place that is a multiple of $5$ is $2$. So the $20
     },
     "d-19b": {
       kind: "practice", slug: "2019-bmmt-individual-18", answer: "625", prompt: "Enter a number.",
-      solution: String.raw`Sally moves right exactly four times. In each of the columns $x=0,1,2,3$ she chooses the height at which she leaves it: $5$ ways. Within a column there's only one way to go to this height without visiting a point twice. In the last column she must go to $(4,4)$. So $5^4=625$ ways.`
+      solution: String.raw`Sally moves right exactly four times. In each of the columns $x=0,1,2,3$ she chooses the height at which she leaves it: $5$ ways. Within a column there is only one way to go to this height without visiting a point twice. In the last column she must go to $(4,4)$. So $5^4=625$ ways.`
     },
     "d-11": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-1", answer: "D", prompt: "Enter the letter of your choice.",
@@ -532,16 +532,16 @@ The sum in the last row is $199\,776$, choice (E).`
     "ex-22c": {
       kind: "example", slug: "2022-amc-8-25",
       title: "The cricket comes back",
-      solution: String.raw`All leaves except the first one look alike. So two states are enough: "on the first leaf" and "not there". If the cricket is on the first leaf, it leaves. If it isn't, it hops there with $\frac13$. Let $p$ be the probability that it's on the first leaf. The next probability is $\frac13(1-p)$. So we get
+      solution: String.raw`All leaves except the first one look alike. So two states are enough: "on the first leaf" and "not there". If the cricket is on the first leaf, it leaves. If it is not, it hops there with $\frac13$. Let $p$ be the probability that it is on the first leaf. The next probability is $\frac13(1-p)$. So we get
 $$1,\quad0,\quad\frac13,\quad\frac13\cdot\frac23=\frac29,\quad\frac13\cdot\frac79=\frac7{27}.$$
-After $4$ hops it's $\frac7{27}$, choice (E).`
+After $4$ hops it is $\frac7{27}$, choice (E).`
     },
     "c-state": {
       kind: "checkpoint",
       q: String.raw`We build words from the letters A and B in which the piece ABA never occurs. What must we remember about a word to know which letters may follow, now and later?`,
       choices: [String.raw`only the last letter`, String.raw`the last two letters`, String.raw`the number of letters A`, String.raw`the whole word`],
       answer: "B",
-      solution: String.raw`The last letter isn't enough. After AB we may not write A, and after BB we may. With the last two letters we know what's allowed, and we also know the last two letters of the longer word. The whole word is more than we need.`
+      solution: String.raw`The last letter is not enough. After AB we may not write A, and after BB we may. With the last two letters we know what is allowed, and we also know the last two letters of the longer word. The whole word is more than we need.`
     },
     "f-05": {
       kind: "practice", slug: "2005-cayley-contest-18", answer: "C", prompt: "Enter the letter of your choice.",
@@ -564,7 +564,7 @@ After $4$ hops it's $\frac7{27}$, choice (E).`
     "f-17": {
       kind: "practice", slug: "2017-cayley-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Describe a position by three numbers: how far each coin has moved.`],
-      solution: String.raw`Let $x\le y\le z$ be the numbers of steps that the coins X, Y, Z have made. Each is at most $3$, and a coin can never overtake the one before it. We write $f(xyz)$ for the number of ways to reach a position. It's the sum over the positions one step before.
+      solution: String.raw`Let $x\le y\le z$ be the numbers of steps that the coins X, Y, Z have made. Each is at most $3$, and a coin can never overtake the one before it. We write $f(xyz)$ for the number of ways to reach a position. It is the sum over the positions one step before.
 
 Without a move of X we get $1$ for $000,001,002,003$, then $f(011)=1$, $f(012)=2$, $f(013)=3$, $f(022)=2$, $f(023)=5$ and $f(033)=5$.
 
@@ -574,21 +574,21 @@ At last $f(222)=5$, $f(223)=16+5=21$ and $f(233)=21+21=42$. To $333$ only the la
     },
     "f-15": {
       kind: "practice", slug: "2015-mbmt-upper-counting-7", answer: "3/512", prompt: "Enter a fraction.",
-      solution: String.raw`Only the rolls with $1$ or $6$ matter, and these two are equally likely. Adrian needs ten ones before the second six. Either there are ten ones at once, with $\frac1{2^{10}}$. Or there's one six among the first ten of these rolls, and then the tenth one follows: $\frac{10}{2^{10}}\cdot\frac12$. The sum is $\frac{2+10}{2^{11}}=\frac3{512}$.`
+      solution: String.raw`Only the rolls with $1$ or $6$ matter, and these two are equally likely. Adrian needs ten ones before the second six. Either there are ten ones at once, with $\frac1{2^{10}}$. Or there is one six among the first ten of these rolls, and then the tenth one follows: $\frac{10}{2^{10}}\cdot\frac12$. The sum is $\frac{2+10}{2^{11}}=\frac3{512}$.`
     },
     "f-24": {
       kind: "practice", slug: "2024-lehigh-math-contest-14", answer: "7/27", prompt: "Enter a fraction.",
       solution: String.raw`{{fig:cube}}
 
-We remember only the distance from the start, as in {{ref:fig:cube}}. From distance $1$ the ant goes to $0$ with $\frac13$ and to $2$ with $\frac23$. From distance $2$ it goes to $1$ with $\frac23$ and to $3$ with $\frac13$. After two moves it's at $0$ with $\frac13$ and at $2$ with $\frac23$. After three moves it's at $1$ with $\frac13+\frac23\cdot\frac23=\frac79$. After four moves it's at $0$ with $\frac79\cdot\frac13=\frac7{27}$.`
+We remember only the distance from the start, as in {{ref:fig:cube}}. From distance $1$ the ant goes to $0$ with $\frac13$ and to $2$ with $\frac23$. From distance $2$ it goes to $1$ with $\frac23$ and to $3$ with $\frac13$. After two moves it is at $0$ with $\frac13$ and at $2$ with $\frac23$. After three moves it is at $1$ with $\frac13+\frac23\cdot\frac23=\frac79$. After four moves it is at $0$ with $\frac79\cdot\frac13=\frac7{27}$.`
     },
     "f-26": {
       kind: "practice", slug: "2026-amc-8-21", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`An outer point has two neighbors, both inner. An inner point has two outer and two inner neighbors. After one move Charlotte is at an inner point. After two moves she's at an inner point with $\frac12$. Only from there can she reach an outer point in the third move, with $\frac12$. So $\frac14$, choice (B).`
+      solution: String.raw`An outer point has two neighbors, both inner. An inner point has two outer and two inner neighbors. After one move Charlotte is at an inner point. After two moves she is at an inner point with $\frac12$. Only from there can she reach an outer point in the third move, with $\frac12$. So $\frac14$, choice (B).`
     },
     "f-18": {
       kind: "practice", slug: "2018-hmmt-november-theme-5", answer: "9", prompt: "Enter a number.",
-      solution: String.raw`Let $p$ be the probability of rain on one day. The next one is $\frac34p+\frac14(1-p)=\frac14+\frac p2$. So the distance from $\frac12$ is halved each day, because $\frac12-\left(\frac14+\frac p2\right)=\frac12\left(\frac12-p\right)$. Today the distance is $\frac12$, and after $n$ days it's $\frac1{2^{n+1}}$. It must be less than $\frac1{1000}$. Since $2^9=512$ and $2^{10}=1024$, $n=9$.`
+      solution: String.raw`Let $p$ be the probability of rain on one day. The next one is $\frac34p+\frac14(1-p)=\frac14+\frac p2$. So the distance from $\frac12$ is halved each day, because $\frac12-\left(\frac14+\frac p2\right)=\frac12\left(\frac12-p\right)$. Today the distance is $\frac12$, and after $n$ days it is $\frac1{2^{n+1}}$. It must be less than $\frac1{1000}$. Since $2^9=512$ and $2^{10}=1024$, $n=9$.`
     },
     "f-71": {
       kind: "practice", slug: "1971-ahsme-23", answer: "A", prompt: "Enter the letter of your choice.",
@@ -601,12 +601,12 @@ $$\left(\frac23\right)^5+3\cdot\frac13\left(\frac23\right)^2=\frac{32+108}{243}=
     },
     "f-19": {
       kind: "practice", slug: "2019-smt-general-25", answer: "9842/19683", prompt: "Enter a fraction.",
-      solution: String.raw`As with the weather, we look at the distance from $\frac12$. If $p$ is the probability on one day, the next one is $\frac23p+\frac13(1-p)=\frac13+\frac p3$. Its distance from $\frac12$ is a third of the old one. On Day $1$ it's $\frac12$. After nine more days it's $\frac1{2\cdot3^9}$. So the probability is $\frac12+\frac1{39\,366}=\frac{19\,684}{39\,366}=\frac{9842}{19\,683}$.`
+      solution: String.raw`As with the weather, we look at the distance from $\frac12$. If $p$ is the probability on one day, the next one is $\frac23p+\frac13(1-p)=\frac13+\frac p3$. Its distance from $\frac12$ is a third of the old one. On Day $1$ it is $\frac12$. After nine more days it is $\frac1{2\cdot3^9}$. So the probability is $\frac12+\frac1{39\,366}=\frac{19\,684}{39\,366}=\frac{9842}{19\,683}$.`
     },
     "f-21a": {
       kind: "practice", slug: "2021-aime-i-1", answer: "97", prompt: "Enter a number.",
       hints: [String.raw`Where is the one race that Zou loses? Is the last race special?`],
-      solution: String.raw`Zou loses exactly one of the races $2$ to $6$. If it's race $6$, there are four wins after a win and one loss after a win: $\left(\frac23\right)^4\cdot\frac13=\frac{16}{243}$. If it's one of the races $2$ to $5$, the race after it is a win after a loss. So there are three wins after a win, one loss after a win and one win after a loss: $\left(\frac23\right)^3\cdot\frac13\cdot\frac13=\frac8{243}$. Together $\frac{4\cdot8+16}{243}=\frac{48}{243}=\frac{16}{81}$, and $m+n=97$.`
+      solution: String.raw`Zou loses exactly one of the races $2$ to $6$. If it is race $6$, there are four wins after a win and one loss after a win: $\left(\frac23\right)^4\cdot\frac13=\frac{16}{243}$. If it is one of the races $2$ to $5$, the race after it is a win after a loss. So there are three wins after a win, one loss after a win and one win after a loss: $\left(\frac23\right)^3\cdot\frac13\cdot\frac13=\frac8{243}$. Together $\frac{4\cdot8+16}{243}=\frac{48}{243}=\frac{16}{81}$, and $m+n=97$.`
     },
     "f-19a": {
       kind: "practice", slug: "2019-amc-10b-22", answer: "B", prompt: "Enter the letter of your choice.",
@@ -615,7 +615,7 @@ $$\left(\frac23\right)^5+3\cdot\frac13\left(\frac23\right)^2=\frac{32+108}{243}=
 
 If everybody has $1$, there are $8$ equally likely choices. Everybody has $1$ again only if the money goes around in a circle, in one of two directions: $\frac28=\frac14$.
 
-If the amounts are $2,1,0$, two players choose, in $4$ ways. Only one of them leads to $1,1,1$: the first gives to the second, and the second to the third. That's $\frac14$, too. So the probability is $\frac14$ after every bell, choice (B).`
+If the amounts are $2,1,0$, two players choose, in $4$ ways. Only one of them leads to $1,1,1$: the first gives to the second, and the second to the third. That is $\frac14$, too. So the probability is $\frac14$ after every bell, choice (B).`
     },
     "f-19u": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-23", answer: "D", prompt: "Enter the letter of your choice.",
@@ -626,12 +626,12 @@ The sum is $87$, and $\frac{87}{243}=\frac{29}{81}$, choice (D).`
     },
     "f-21": {
       kind: "practice", slug: "2021-spring-amc-10a-23", answer: "D", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Apart from the center and the corners there's only one other kind of square. Where can Frieda go from there?`],
+      hints: [String.raw`Apart from the center and the corners there is only one other kind of square. Where can Frieda go from there?`],
       solution: String.raw`{{fig:frieda}}
 
 We need the states "center" ($c$), "middle of a side" ($m$) and "corner". From the center Frieda always goes to an $m$. From an $m$ she goes to a corner with $\frac12$, to the center with $\frac14$ and to the opposite $m$ with $\frac14$ (see {{ref:fig:frieda}}).
 
-After one hop she's at an $m$. In the second hop she reaches a corner with $\frac12$, and she's at $c$ and at $m$ with $\frac14$ each. In the third hop she reaches a corner with $\frac14\cdot\frac12=\frac18$. Then she's at $m$ with $\frac14+\frac1{16}=\frac5{16}$. In the fourth hop she reaches a corner with $\frac5{32}$. Together $\frac{16+4+5}{32}=\frac{25}{32}$, choice (D).`
+After one hop she is at an $m$. In the second hop she reaches a corner with $\frac12$, and she is at $c$ and at $m$ with $\frac14$ each. In the third hop she reaches a corner with $\frac14\cdot\frac12=\frac18$. Then she is at $m$ with $\frac14+\frac1{16}=\frac5{16}$. In the fourth hop she reaches a corner with $\frac5{32}$. Together $\frac{16+4+5}{32}=\frac{25}{32}$, choice (D).`
     },
     "ex-06": {
       kind: "example", slug: "2006-columbus-state-tournament-34",
@@ -649,7 +649,7 @@ __Fill in numbers.__ We write $0$ at the closed point. All other numbers are sum
       title: "Stacks of coins",
       solution: String.raw`Let $a_n$ be the number of stacks that are $n$ mm tall. The coin at the top is $1$ mm or $3$ mm thick. So $a_n=a_{n-1}+a_{n-3}$. The empty stack gives $a_0=1$, and negative heights give $0$. So
 $$a_1=1,\ a_2=1,\ a_3=1+a_0=2.$$
-That's right: for $3$ mm we take three gold coins or one silver coin. Then $a_4=2+1=3$, $a_5=3+1=4$, $a_6=4+2=6$, $a_7=6+3=9$ and $a_8=9+4=13$, choice (D).`
+That is right: for $3$ mm we take three gold coins or one silver coin. Then $a_4=2+1=3$, $a_5=3+1=4$, $a_6=4+2=6$, $a_7=6+3=9$ and $a_8=9+4=13$, choice (D).`
     },
     "ex-new": {
       kind: "example",
@@ -666,11 +666,11 @@ A check: the moves up are $1,1,1$ or $1,2$ or $2,1$. We mix them with two moves 
       q: String.raw`You climb a staircase and may take $3$ or $5$ steps at a time. For $a_n=a_{n-3}+a_{n-5}$, which starting values are right?`,
       choices: [String.raw`$a_0=0$, and $a_n=0$ for $n<0$`, String.raw`$a_0=1$, $a_1=1$, and $a_n=0$ for $n<0$`, String.raw`$a_0=1$, and $a_n=0$ for $n<0$`, String.raw`$a_0=1$, and $a_n=1$ for $n<0$`],
       answer: "C",
-      solution: String.raw`With no steps to climb there's one way, so $a_0=1$. Then $a_3=a_0+a_{-2}=1$ and $a_5=a_2+a_0=1$, as they should be. With $a_0=0$ all numbers would be $0$. And $a_1=0$, because nobody can climb exactly one step.`
+      solution: String.raw`With no steps to climb there is one way, so $a_0=1$. Then $a_3=a_0+a_{-2}=1$ and $a_5=a_2+a_0=1$, as they should be. With $a_0=0$ all numbers would be $0$. And $a_1=0$, because nobody can climb exactly one step.`
     },
     "g-25": {
       kind: "practice", slug: "2025-mbmt-lower-counting-2", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`Frank must move $12$ lily pads forward. He needs $a_n=a_{n-2}+a_{n-5}$ with $a_0=1$. The numbers that aren't $0$ are $a_2=a_4=a_5=a_6=1$, $a_7=2$, $a_8=1$, $a_9=3$, $a_{10}=2$, and then $a_{12}=a_{10}+a_7=4$. A check: six jumps by $2$, or two by $5$ and one by $2$ in three orders.`
+      solution: String.raw`Frank must move $12$ lily pads forward. He needs $a_n=a_{n-2}+a_{n-5}$ with $a_0=1$. The numbers that are not $0$ are $a_2=a_4=a_5=a_6=1$, $a_7=2$, $a_8=1$, $a_9=3$, $a_{10}=2$, and then $a_{12}=a_{10}+a_7=4$. A check: six jumps by $2$, or two by $5$ and one by $2$ in three orders.`
     },
     "g-14": {
       kind: "practice", slug: "2014-amc-8-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -701,7 +701,7 @@ The crossing at the upper right has $102$, choice (C).`
 
 {{fig:rabbit}}
 
-In {{ref:fig:rabbit}} each number is the sum of the one or two numbers just to the left of it. At $(6,0)$ there's $5$, choice (A).`
+In {{ref:fig:rabbit}} each number is the sum of the one or two numbers just to the left of it. At $(6,0)$ there is $5$, choice (A).`
     },
     "g-20": {
       kind: "practice", slug: "2020-amc-8-21", answer: "A", prompt: "Enter the letter of your choice.",
@@ -743,7 +743,7 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
     "r-77": {
       kind: "practice", slug: "1977-ahsme-20", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Begin at the T in the bottom row and read the word backward.`],
-      solution: String.raw`We begin at the T in the middle of the bottom row and read backward. In the left half, with the middle column, each of the six steps goes left or up: $2^6=64$ paths. The right half gives $64$, too. The straight path is counted twice. So $127$. That's none of the numbers, so the answer is choice (E).`
+      solution: String.raw`We begin at the T in the middle of the bottom row and read backward. In the left half, with the middle column, each of the six steps goes left or up: $2^6=64$ paths. The right half gives $64$, too. The straight path is counted twice. So $127$. That is none of the numbers, so the answer is choice (E).`
     },
     "r-97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-12", answer: "B", prompt: "Enter the letter of your choice.",
@@ -756,7 +756,7 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
     "r-o4": {
       kind: "practice", answer: "6", prompt: "Enter a number.",
       problem: String.raw`A triangle has the vertices $A$, $B$ and $C$. How many walks of length $4$ along its sides begin and end at $A$?`,
-      solution: String.raw`There are $2^n$ walks of length $n$ from $A$. Let $x_n$ of them end at $A$. A walk that isn't at $A$ after $n$ steps can go to $A$ in exactly one way, and a walk that is at $A$ must leave it. So $x_{n+1}=2^n-x_n$. We get $x_1=0$, $x_2=2$, $x_3=2$ and $x_4=6$.`
+      solution: String.raw`There are $2^n$ walks of length $n$ from $A$. Let $x_n$ of them end at $A$. A walk that is not at $A$ after $n$ steps can go to $A$ in exactly one way, and a walk that is at $A$ must leave it. So $x_{n+1}=2^n-x_n$. We get $x_1=0$, $x_2=2$, $x_3=2$ and $x_4=6$.`
     },
     "r-o5": {
       kind: "practice", answer: "11", prompt: "Enter a number.",
@@ -764,12 +764,12 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
       hints: [String.raw`Where is the first vertical line that no domino crosses?`],
       solution: String.raw`A board with $3$ rows and $2$ columns has $3$ coverings: three lying dominoes, or a lying one above or below two upright ones. If no domino crosses the middle line of our board, we get $3\cdot3=9$ ways. The left half has $6$ squares, so an even number of dominoes crosses the middle line, and $2$ is the only other possibility.
 
-If two dominoes cross, four squares remain in the left half: the first column and one square of the second one. If this square is in the middle row, a lying domino covers it, and the two other squares of the first column can't be covered. If it's at the top or at the bottom, there's one way. The right half has the same shape, so it can be covered in one way, too. That gives $2$ more ways. Together $11$.`
+If two dominoes cross, four squares remain in the left half: the first column and one square of the second one. If this square is in the middle row, a lying domino covers it, and the two other squares of the first column cannot be covered. If it is at the top or at the bottom, there is one way. The right half has the same shape, so it can be covered in one way, too. That gives $2$ more ways. Together $11$.`
     },
     "r-08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-4", answer: "10201", prompt: "Enter a number.",
       hints: [String.raw`For the point $(x,y)$ look at $x+y$ and $x-y$. What does one hop do to them?`],
-      solution: String.raw`Let $u=x+y$ and $v=x-y$. Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That's $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10\,201$ places.`
+      solution: String.raw`Let $u=x+y$ and $v=x-y$. Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That is $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10\,201$ places.`
     },
     "r-o3": {
       kind: "practice", answer: "41", prompt: "Enter a number.",
@@ -786,13 +786,13 @@ If two dominoes cross, four squares remain in the left half: the first column an
 
 {{fig:cross}}
 
-If the two rows are the first two, as in {{ref:fig:cross}}, an upright tile must fill the first column beside them, and a square of $2\times2$ remains with $2$ tilings. The right half is the same, so $4$ tilings. The last two rows also give $4$. For the two outer rows or the two inner rows there's only one way on each side, so $1$ each. For the rows $1$ and $3$, or $2$ and $4$, it's impossible: if we color the squares like a chessboard, the remaining six squares of the half have $2$ of one color and $4$ of the other, but each tile covers one of each.
+If the two rows are the first two, as in {{ref:fig:cross}}, an upright tile must fill the first column beside them, and a square of $2\times2$ remains with $2$ tilings. The right half is the same, so $4$ tilings. The last two rows also give $4$. For the two outer rows or the two inner rows there is only one way on each side, so $1$ each. For the rows $1$ and $3$, or $2$ and $4$, it is impossible: if we color the squares like a chessboard, the remaining six squares of the half have $2$ of one color and $4$ of the other, but each tile covers one of each.
 
 Together $25+1+4+4+1+1=36$, and $5\cdot36=180$, choice (A).`
     },
     "ch-18b": {
       kind: "practice", slug: "2018-bmmt-individual-19", answer: "15630", prompt: "Enter a number.",
-      hints: [String.raw`First let the people sit in a row. What's wrong with some of these rolls when the ends become neighbors?`],
+      hints: [String.raw`First let the people sit in a row. What is wrong with some of these rolls when the ends become neighbors?`],
       solution: String.raw`Let $r_n$ be the number of valid rolls for $n$ people around the table. In a row of $n$ people, neighbors have different numbers in $6\cdot5^{n-1}$ ways. If the two ends are different, we have a valid roll for the table. If they are equal, we take away the last person. The new last person is different from the first one. So we get a valid roll for $n-1$ people, and every one of these comes from exactly one row. So
 $$r_n=6\cdot5^{n-1}-r_{n-1}.$$
 With $r_2=6\cdot5=30$ we get $r_3=150-30=120$, $r_4=750-120=630$, $r_5=3750-630=3120$ and $r_6=18\,750-3120=15\,630$.`
@@ -805,7 +805,7 @@ With $r_2=6\cdot5=30$ we get $r_3=150-30=120$, $r_4=750-120=630$, $r_5=3750-630=
     "ch-82": {
       kind: "practice", slug: "1982-ahsme-25", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Not all routes are equally likely. What happens when the student has reached the street at the eastern end?`],
-      solution: String.raw`The routes aren't equally likely. At the eastern end and at the southern end there's no choice left. The student must go three blocks east and four south, and $C$ lies three blocks east and three south. So he walks through $C$ exactly if he makes his third step east before the fourth step south.
+      solution: String.raw`The routes are not equally likely. At the eastern end and at the southern end there is no choice left. The student must go three blocks east and four south, and $C$ lies three blocks east and three south. So he walks through $C$ exactly if he makes his third step east before the fourth step south.
 
 Let there be $s$ steps south before the third step east, with $s=0,1,2,3$. Until then he always had a choice. The third step east is the last of $3+s$ steps, and the $s$ steps south stand anywhere before it: $\binom{2+s}2$ orders, each with $\frac1{2^{3+s}}$. So
 $$\frac18+\frac3{16}+\frac6{32}+\frac{10}{64}=\frac{8+12+12+10}{64}=\frac{21}{32},$$
@@ -814,21 +814,21 @@ choice (D).`
     "ch-18": {
       kind: "practice", slug: "2018-hmmt-february-combinatorics-4", answer: "310235040", prompt: "Enter a number.",
       hints: [String.raw`What do you know about the first and the last step if the number of changes is odd?`],
-      solution: String.raw`With an odd number of changes the first and the last step have different directions, and the other way around. Suppose the first step goes right and the last one up. Between them there's any shortest path from $(1,0)$ to $(16,15)$. There are $\binom{30}{15}$ of them. The other case gives the same number. So the answer is $2\binom{30}{15}=310\,235\,040$.`
+      solution: String.raw`With an odd number of changes the first and the last step have different directions, and the other way around. Suppose the first step goes right and the last one up. Between them there is any shortest path from $(1,0)$ to $(16,15)$. There are $\binom{30}{15}$ of them. The other case gives the same number. So the answer is $2\binom{30}{15}=310\,235\,040$.`
     },
     "ch-25s": {
       kind: "practice", slug: "2025-hmmt-february-combinatorics-4", answer: "2304", prompt: "Enter a number.",
       hints: [String.raw`What do the four kinds of steps do to $x+y$?`],
       solution: String.raw`{{fig:diag}}
 
-Two kinds of steps make $x+y$ larger by $1$. The other two don't change it. They lead along a diagonal of {{ref:fig:diag}}. So Sophie passes through the diagonals $x+y=0,1,\dots,6$ in order. On a diagonal she can go from any point to any other one in exactly one way without visiting a point twice.
+Two kinds of steps make $x+y$ larger by $1$. The other two do not change it. They lead along a diagonal of {{ref:fig:diag}}. So Sophie passes through the diagonals $x+y=0,1,\dots,6$ in order. On a diagonal she can go from any point to any other one in exactly one way without visiting a point twice.
 
 So a path is given by the six steps from one diagonal to the next. The numbers of possible steps are the numbers of grid edges between the diagonals: $2,4,6,6,4,2$. The product is $2304$.`
     },
     "ch-26a": {
       kind: "practice", slug: "2026-aime-ii-2", answer: "243", prompt: "Enter a number.",
       hints: [String.raw`The bug stands at the left side of a square, above or below. In how many ways can it get to the right side of this square?`],
-      solution: String.raw`The bug passes the ten squares one after another. Suppose it has just come to a vertical segment, at its upper or lower end. It can go on from this end, or first go along the vertical segment to the other end. From the lower end it can take the lower side or the diagonal, from the upper end the upper side. So there are $3$ ways to go on, no matter where it arrived. For ten squares that's $3^{10}$. At the right end it moves up if it isn't at $B$ yet, in one way. So $N=3^{10}$ and $\sqrt N=3^5=243$.`
+      solution: String.raw`The bug passes the ten squares one after another. Suppose it has just come to a vertical segment, at its upper or lower end. It can go on from this end, or first go along the vertical segment to the other end. From the lower end it can take the lower side or the diagonal, from the upper end the upper side. So there are $3$ ways to go on, no matter where it arrived. For ten squares that is $3^{10}$. At the right end it moves up if it is not at $B$ yet, in one way. So $N=3^{10}$ and $\sqrt N=3^5=243$.`
     },
     "ch-26b": {
       kind: "practice", slug: "2026-amc-10b-22", answer: "C", prompt: "Enter the letter of your choice.",
@@ -846,7 +846,7 @@ choice (C).`
 
 {{fig:arc}}
 
-The next point must be a neighbor on the circle. Otherwise some of the remaining points lie on each side of the segment, and the ant would have to cross it later. After that, the visited points always form a block of neighbors ({{ref:fig:arc}}), and the next point must be one of the two at the ends of the block, for the same reason. So there are $2$ choices for each step except the last one, where one point is left. That's $k\cdot2^{k-2}$ routes for $k\ge2$.
+The next point must be a neighbor on the circle. Otherwise some of the remaining points lie on each side of the segment, and the ant would have to cross it later. After that, the visited points always form a block of neighbors ({{ref:fig:arc}}), and the next point must be one of the two at the ends of the block, for the same reason. So there are $2$ choices for each step except the last one, where one point is left. That is $k\cdot2^{k-2}$ routes for $k\ge2$.
 
 There are $\binom8k$ sets of $k$ points, and $k\binom8k=8\binom7{k-1}$. So the number is
 $$\begin{aligned}\sum_{k=2}^8\binom8kk\,2^{k-2}&=4\sum_{k=2}^8\binom7{k-1}2^{k-1}\\&=4(3^7-1)=8744.\end{aligned}$$
@@ -855,7 +855,7 @@ Here we used the binomial theorem for $(1+2)^7$.`
     "ch-98": {
       kind: "practice", slug: "1998-hmmt-february-advanced-topics-6", answer: "372", prompt: "Enter a number.",
       hints: [String.raw`From which dots can you come to a given dot? What if a dot is missing?`],
-      solution: String.raw`We write at each dot the number of paths from January 1. It's the sum of the numbers to the left, above, and diagonally above to the left. Missing dots count $0$.
+      solution: String.raw`We write at each dot the number of paths from January 1. It is the sum of the numbers to the left, above, and diagonally above to the left. Missing dots count $0$.
 
 {{fig:cal}}
 
@@ -864,7 +864,7 @@ The first row has only ones, and in each row we go from left to right ({{ref:fig
     "ch-18s": {
       kind: "practice", slug: "2018-smt-discrete-6", answer: "210", prompt: "Enter a number.",
       hints: [String.raw`From which numbers can she come to a given multiple of $30$, or of $70$, or of $110$?`],
-      solution: String.raw`We write down how many ways lead to each possible number. A multiple of $30$ can be reached from all numbers less than $30$ below it, or exactly $30$ below. For multiples of $70$ and $110$ it's the same with $70$ and $110$.
+      solution: String.raw`We write down how many ways lead to each possible number. A multiple of $30$ can be reached from all numbers less than $30$ below it, or exactly $30$ below. For multiples of $70$ and $110$ it is the same with $70$ and $110$.
 - $30$, $60$: one way each.
 - $70$: from $0,30,60$, so $3$.
 - $90$: from $60,70$, so $1+3=4$.
@@ -873,7 +873,7 @@ The first row has only ones, and in each row we go from left to right ({{ref:fig
 - $140$: from $70,90,110,120$, so $3+4+10+14=31$.
 - $150$: from $120,140$, so $45$.
 - $180$: from $150$ only, so $45$.
-- $210$: from $180$ as a multiple of $30$, and from $140,150,180$ as a multiple of $70$. That's $31+45+45=121$ sequences of numbers.
+- $210$: from $180$ as a multiple of $30$, and from $140,150,180$ as a multiple of $70$. That is $31+45+45=121$ sequences of numbers.
 
 So the smallest number with more than $100$ ways is $210$.`
     },
@@ -882,18 +882,18 @@ So the smallest number with more than $100$ ways is $210$.`
       hints: [String.raw`Where can the number $1$ stand?`],
       solution: String.raw`Each place with a distance of at least $2$ from another one can be reached by steps of $2$ and $3$. So a number is smaller than all numbers that stand two or more places after it. Only neighbors can be in the wrong order.
 
-So $1$ stands at place $1$ or $2$. If it's at place $1$, the other nine numbers form a good arrangement. If it's at place $2$, the number at place $1$ is smaller than all numbers from place $3$ on. So it's $2$, and the other eight numbers form a good arrangement. With $g_n$ good arrangements of $n$ numbers we have $g_n=g_{n-1}+g_{n-2}$, $g_1=1$ and $g_2=2$. So $1,2,3,5,8,13,21,34,55,89$. The answer is $89$, choice (D).`
+So $1$ stands at place $1$ or $2$. If it is at place $1$, the other nine numbers form a good arrangement. If it is at place $2$, the number at place $1$ is smaller than all numbers from place $3$ on. So it is $2$, and the other eight numbers form a good arrangement. With $g_n$ good arrangements of $n$ numbers we have $g_n=g_{n-1}+g_{n-2}$, $g_1=1$ and $g_2=2$. So $1,2,3,5,8,13,21,34,55,89$. The answer is $89$, choice (D).`
     },
     "ch-21b": {
       kind: "practice", slug: "2021-bmt-discrete-math-7", answer: "377", prompt: "Enter a number.",
-      hints: [String.raw`What's the best first step for an even number? And for an odd one?`],
-      solution: String.raw`For an even number $n$ it's best to halve at once. If we first add $1$ an even number of times, say $2j$ times, and then halve, we reach $\frac n2+j$ after $2j+1$ steps. If we halve first and then add $1$ $j$ times, we reach it after $j+1$ steps. An odd $n>1$ can't be halved. So we add $1$ and then halve.
+      hints: [String.raw`What is the best first step for an even number? And for an odd one?`],
+      solution: String.raw`For an even number $n$ it is best to halve at once. If we first add $1$ an even number of times, say $2j$ times, and then halve, we reach $\frac n2+j$ after $2j+1$ steps. If we halve first and then add $1$ $j$ times, we reach it after $j+1$ steps. An odd $n>1$ cannot be halved. So we add $1$ and then halve.
 
-Now we go backward. Let $t_k$ be the number of $n$ with $\ell(n)=k$. The even ones are $2m$ with $\ell(m)=k-1$. That's $t_{k-1}$ numbers. The odd ones are $2m-1$ with $\ell(m)=k-2$ and $m\ge2$. That's $t_{k-2}$ numbers for $k\ge3$. For $k=2$ we'd need $m=1$, which gives $n=1$ again. So $t_0=t_1=t_2=1$ and $t_k=t_{k-1}+t_{k-2}$ for $k\ge3$:
+Now we go backward. Let $t_k$ be the number of $n$ with $\ell(n)=k$. The even ones are $2m$ with $\ell(m)=k-1$. That is $t_{k-1}$ numbers. The odd ones are $2m-1$ with $\ell(m)=k-2$ and $m\ge2$. That is $t_{k-2}$ numbers for $k\ge3$. For $k=2$ we would need $m=1$, which gives $n=1$ again. So $t_0=t_1=t_2=1$ and $t_k=t_{k-1}+t_{k-2}$ for $k\ge3$:
 $$1,1,1,2,3,5,8,13,21,34,55,89,144.$$
 The sum is $377$.`
     }
   },
   review: { title: "Review Problems", items: ["r-17", "r-11", "r-o1", "r-claim", "r-o2", "r-77", "r-97", "r-18", "r-o4", "r-o5", "r-08", "r-o3"] },
-  challenge: { title: "Challenge Problems", items: ["ch-15", "ch-18b", "ch-25k", "ch-82", "ch-18", "ch-25s", "ch-26a", "ch-26b", "ch-21h", "ch-98", "ch-18s", "ch-09", "ch-21b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-15", "ch-18b", "ch-25k", "ch-82", "ch-21h", "ch-18", "ch-26b", "ch-25s", "ch-26a", "ch-98", "ch-18s", "ch-09", "ch-21b"] }
 };

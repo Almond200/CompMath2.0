@@ -37,7 +37,7 @@ This is also the last chapter of the volume. In Section A1.10.4 and in the Revie
 $$P(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0.$$
 The numbers $a_0,\dots,a_n$ are its __coefficients__. If $a_n\ne0$, then $n$ is the __degree__ of $P$, $a_n$ is the __leading coefficient__, and $a_0$ is the __constant term__. A polynomial is __monic__ if its leading coefficient is $1$.
 
-For example, $5-3x+2x^4$ has the degree $4$, the leading coefficient $2$ and the constant term $5$. The coefficients of $x^2$ and $x^3$ are $0$. A number other than $0$ is a polynomial of degree $0$. The number $0$ is a polynomial, too, but it has no degree. The expressions $\frac1x$ and $\sqrt x$ aren't polynomials.
+For example, $5-3x+2x^4$ has the degree $4$, the leading coefficient $2$ and the constant term $5$. The coefficients of $x^2$ and $x^3$ are $0$. A number other than $0$ is a polynomial of degree $0$. The number $0$ is a polynomial, too, but it has no degree. The expressions $\frac1x$ and $\sqrt x$ are not polynomials.
 
 ### Multiplying
 
@@ -48,13 +48,13 @@ We multiply each term by each term and collect equal powers. A table keeps the o
 In {{ref:fig:box}} equal powers stand on a diagonal. So we can read
 $$(2x^2-x+3)(x+4)=2x^3+7x^2-x+12.$$
 
-Often we need only one coefficient. Then we don't fill the table. The term with $x^2$ comes from $2x^2\cdot4$ and from $(-x)\cdot x$, so its coefficient is $8-1=7$.
+Often we need only one coefficient. Then we do not fill the table. The term with $x^2$ comes from $2x^2\cdot4$ and from $(-x)\cdot x$, so its coefficient is $8-1=7$.
 
 :::theorem thm-deg | Degree of a product | theorem on degrees
 Let $P$ have the degree $m$ and $Q$ the degree $n$. Then $PQ$ has the degree $m+n$. Its leading coefficient is the product of the two leading coefficients, and its constant term is the product of the two constant terms.
 :::
 
-__Proof.__ The largest power comes only from the product of the two leading terms $a_mx^m\cdot b_nx^n=a_mb_nx^{m+n}$. Since $a_m$ and $b_n$ aren't $0$, neither is $a_mb_n$. The term without $x$ comes only from the two constant terms. $\square$
+__Proof.__ The largest power comes only from the product of the two leading terms $a_mx^m\cdot b_nx^n=a_mb_nx^{m+n}$. Since $a_m$ and $b_n$ are not $0$, neither is $a_mb_n$. The term without $x$ comes only from the two constant terms. $\square$
 
 For a sum the rule is different. Two leading terms can cancel: $(x^3+x)+(5-x^3)=x+5$.
 
@@ -66,7 +66,7 @@ Some values of $P$ show the coefficients at once:
 - $P(1)$ is the sum of all coefficients.
 - $P(-1)$ is the sum in which the coefficients of odd powers get a minus sign.
 
-So the sum of the coefficients of $(3x-1)^5$ is $2^5=32$. We don't have to multiply out.
+So the sum of the coefficients of $(3x-1)^5$ is $2^5=32$. We do not have to multiply out.
 
 ### Identities
 
@@ -87,7 +87,7 @@ In A1.9 we made the differences of a sequence. Do it with the cubes, and then ag
 | second differences | $12$ | $18$ | $24$ | | |
 | third differences | $6$ | $6$ | | | |
 
-The third differences are all the same. This isn't an accident.
+The third differences are all the same. This is not an accident.
 
 :::theorem thm-dif | Differences of a polynomial | theorem on differences
 If $P$ has the degree $n\ge1$, then $P(x+1)-P(x)$ is a polynomial of degree $n-1$.
@@ -111,39 +111,39 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 
 ### Practice
 
-{{item:d-80a}}
-
 {{item:d-13f}}
-
-{{item:d-88a}}
-
-{{item:d-12l}}
 
 {{item:d-16m}}
 
 {{item:d-16c}}
 
-{{item:d-22l}}
+{{item:d-20f}}
 
 {{item:d-10p}}
 
 {{item:d-15c}}
 
-{{item:d-20f}}
-
-{{item:d-02a}}
-
 {{item:d-03c}}
 
 {{item:d-17c}}
+
+{{item:d-18f}}
+
+{{item:d-80a}}
+
+{{item:d-88a}}
+
+{{item:d-12l}}
+
+{{item:d-22l}}
+
+{{item:d-02a}}
 
 {{item:d-98u}}
 
 {{item:d-15u}}
 
 {{item:d-23m}}
-
-{{item:d-18f}}
 
 {{item:d-12u}}
 
@@ -178,9 +178,9 @@ A number $a$ with $P(a)=0$ is a __root__ or __zero__ of $P$.
 The number $a$ is a root of $P$ exactly when $x-a$ is a factor of $P(x)$. If $a_1,\dots,a_k$ are different roots of $P$, then $(x-a_1)(x-a_2)\cdots(x-a_k)$ is a factor of $P(x)$.
 :::
 
-__Proof.__ If $P(a)=0$, then the {{ref:thm-rem}} gives $P(x)=(x-a)Q(x)$. If $x-a$ is a factor, then the value at $a$ is $0$. Now let $a_1$ and $a_2$ be different roots, and $P(x)=(x-a_1)Q(x)$. Put $x=a_2$: $0=(a_2-a_1)Q(a_2)$. The first factor isn't $0$, so $a_2$ is a root of $Q$, and $Q$ has the factor $x-a_2$. Continue with the next roots. $\square$
+__Proof.__ If $P(a)=0$, then the {{ref:thm-rem}} gives $P(x)=(x-a)Q(x)$. If $x-a$ is a factor, then the value at $a$ is $0$. Now let $a_1$ and $a_2$ be different roots, and $P(x)=(x-a_1)Q(x)$. Put $x=a_2$: $0=(a_2-a_1)Q(a_2)$. The first factor is not $0$, so $a_2$ is a root of $Q$, and $Q$ has the factor $x-a_2$. Continue with the next roots. $\square$
 
-If even $(x-a)^2$ is a factor of $P(x)$, we call $a$ a __double root__. Near such a number the factor $(x-a)^2$ doesn't change its sign.
+If even $(x-a)^2$ is a factor of $P(x)$, we call $a$ a __double root__. Near such a number the factor $(x-a)^2$ does not change its sign.
 
 {{fig:cubic}}
 
@@ -192,7 +192,7 @@ A polynomial of degree $n$ has at most $n$ different roots. So if two polynomial
 
 __Proof.__ If there were $n+1$ different roots, then the product of $n+1$ factors $x-a_i$ would be a factor of $P(x)$. By the {{ref:thm-deg}} the degree of $P$ would be at least $n+1$. For the second statement look at the difference of the two polynomials. It has at least $n+1$ roots. If it had any coefficient other than $0$, its degree would be at most $n$, and it could have only $n$ roots. So all its coefficients are $0$. $\square$
 
-This is the promised proof: two polynomials that agree for all $x$ have the same coefficients. It also corrects the trick of the opening. Two values don't determine a polynomial if we know nothing about its coefficients. But if we know that the degree is at most $1$, two values are enough.
+This is the promised proof: two polynomials that agree for all $x$ have the same coefficients. It also corrects the trick of the opening. Two values do not determine a polynomial if we know nothing about its coefficients. But if we know that the degree is at most $1$, two values are enough.
 
 ### Roots and coefficients
 
@@ -238,11 +238,41 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 
 {{item:f-02c}}
 
+{{item:f-98c}}
+
+{{item:f-03c}}
+
+{{item:f-20c}}
+
+{{item:f-15d}}
+
 {{item:f-09u}}
 
 {{item:f-60a}}
 
+{{item:f-09v}}
+
+{{item:f-07c}}
+
+{{item:f-16m}}
+
+{{item:f-16c}}
+
+{{item:f-04c}}
+
+{{item:f-16n}}
+
+{{item:f-13l}}
+
+{{item:f-99u}}
+
+{{item:f-15c}}
+
+{{item:f-09c}}
+
 {{item:f-74a}}
+
+{{item:f-03a}}
 
 {{item:f-50a}}
 
@@ -250,15 +280,9 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 
 {{item:f-65a}}
 
-{{item:f-09v}}
-
-{{item:f-98c}}
+{{item:f-18a}}
 
 {{item:f-70a}}
-
-{{item:f-03a}}
-
-{{item:f-18a}}
 
 {{item:f-02l}}
 
@@ -268,39 +292,15 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 
 {{item:f-14b}}
 
-{{item:f-13l}}
-
 {{item:f-09p}}
-
-{{item:f-07c}}
-
-{{item:f-03c}}
 
 {{item:f-54b}}
 
-{{item:f-16m}}
-
-{{item:f-99u}}
-
-{{item:f-20c}}
-
-{{item:f-16c}}
-
-{{item:f-04c}}
-
 {{item:f-10r}}
-
-{{item:f-15c}}
-
-{{item:f-16n}}
 
 {{item:f-99v}}
 
 {{item:f-10u}}
-
-{{item:f-15d}}
-
-{{item:f-09c}}
 
 {{item:f-98h}}
 
@@ -317,7 +317,7 @@ nothing is repeated that we can see. But $(x^2+x)^2=x^4+2x^3+x^2$ has the same f
 
 ### Symmetric expressions
 
-Let $x+y=s$ and $xy=p$. An expression that doesn't change when $x$ and $y$ are exchanged is called __symmetric__. We can calculate such expressions from $s$ and $p$, without $x$ and $y$. For example,
+Let $x+y=s$ and $xy=p$. An expression that does not change when $x$ and $y$ are exchanged is called __symmetric__. We can calculate such expressions from $s$ and $p$, without $x$ and $y$. For example,
 $$x^2+y^2=s^2-2p,\qquad\frac1x+\frac1y=\frac sp.$$
 
 For higher powers there is a rule that needs only the two values before.
@@ -340,7 +340,7 @@ To jump quickly to the exponents $2,4,8,\dots$, square again and again: from $x^
 
 Not every value of $s$ is possible. For real $x$ we have $s\ge2$ or $s\le-2$ (A1.7). If $s=1$, then $x$ is complex, but the formulas are still true.
 
-Some equations have the same coefficients from left and from right. We solved $2x^4-9x^3+14x^2-9x+2=0$ in A1.7.2: divide by $x^2$, put the partners together and use $s=x+\frac1x$. The four solutions there are $1$ (twice), $2$ and $\frac12$. The two different values $2$ and $\frac12$ belong to the same $s$, because the equation doesn't change when $x$ is replaced by $\frac1x$.
+Some equations have the same coefficients from left and from right. We solved $2x^4-9x^3+14x^2-9x+2=0$ in A1.7.2: divide by $x^2$, put the partners together and use $s=x+\frac1x$. The four solutions there are $1$ (twice), $2$ and $\frac12$. The two different values $2$ and $\frac12$ belong to the same $s$, because the equation does not change when $x$ is replaced by $\frac1x$.
 
 ### Moving the variable
 
@@ -360,31 +360,13 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-11c}}
 
-{{item:y-52a}}
-
-{{item:y-21l}}
-
-{{item:y-13l}}
-
-{{item:y-10c}}
-
 {{item:y-18b}}
 
-{{item:y-66a}}
+{{item:y-10u}}
 
-{{item:y-17l}}
+{{item:y-00c}}
 
-{{item:y-25m}}
-
-{{item:y-06a}}
-
-{{item:y-16h}}
-
-{{item:y-13i}}
-
-{{item:y-18u}}
-
-{{item:y-26a}}
+{{item:y-21l}}
 
 {{item:y-09c}}
 
@@ -392,23 +374,41 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-19u}}
 
-{{item:y-10u}}
-
 {{item:y-14u}}
 
 {{item:y-17u}}
 
-{{item:y-22l}}
+{{item:y-52a}}
 
-{{item:y-00c}}
+{{item:y-13l}}
 
-{{item:y-77a}}
+{{item:y-10c}}
 
-{{item:y-20u}}
+{{item:y-66a}}
+
+{{item:y-17l}}
+
+{{item:y-25m}}
+
+{{item:y-16h}}
+
+{{item:y-06a}}
+
+{{item:y-18u}}
 
 {{item:y-18c}}
 
-{{item:y-11d}}`
+{{item:y-11d}}
+
+{{item:y-26a}}
+
+{{item:y-22l}}
+
+{{item:y-20u}}
+
+{{item:y-13i}}
+
+{{item:y-77a}}`
     },
     "A1.10.4": {
       body: String.raw`How many real solutions does the equation $|x^2-4x|=3$ have? We can answer in three ways.
@@ -421,7 +421,7 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 In {{ref:fig:abs}} we see four common points with the line $y=3$. If the question is only "how many", the picture is the fastest way. It also answers the next question at once: for $|x^2-4x|=4$ there are three solutions, and for $5$ there are two. If the solutions themselves are needed, we have to calculate.
 
-So a method isn't good or bad in itself. It must fit the question. Read first what is asked: all solutions, their number, their sum, a largest value, or only one expression.
+So a method is not good or bad in itself. It must fit the question. Read first what is asked: all solutions, their number, their sum, a largest value, or only one expression.
 
 | What you see | What to try first |
 |---|---|
@@ -437,7 +437,7 @@ The table gives first ideas, not rules. If the first way produces many cases, st
 
 ### Counting without solving
 
-The equation $x^3-3x=k$ can't be factored for a general $k$. But a picture of $y=x^3-3x$ and the line $y=k$ tells us that there are one, two or three solutions. At the border the line touches the graph, so there is a double root. Then the polynomial $x^3-3x-k$ has the form $(x-r)^2(x-t)$, and algebra can calculate the border. The picture asks the question, and the polynomial answers it.
+The equation $x^3-3x=k$ cannot be factored for a general $k$. But a picture of $y=x^3-3x$ and the line $y=k$ tells us that there are one, two or three solutions. At the border the line touches the graph, so there is a double root. Then the polynomial $x^3-3x-k$ has the form $(x-r)^2(x-t)$, and algebra can calculate the border. The picture asks the question, and the polynomial answers it.
 
 ### Is the new form equivalent?
 
@@ -465,23 +465,23 @@ Each change of the representation can lose or add solutions. After squaring we m
 
 {{item:m-17c}}
 
-{{item:m-78a}}
+{{item:m-09f}}
 
 {{item:m-25m}}
 
-{{item:m-72a}}
-
 {{item:m-13d}}
 
-{{item:m-75a}}
-
-{{item:m-63a}}
+{{item:m-78a}}
 
 {{item:m-07l}}
 
-{{item:m-09f}}
+{{item:m-72a}}
+
+{{item:m-75a}}
 
 {{item:m-02a}}
+
+{{item:m-63a}}
 
 {{item:m-00a}}`
     },
@@ -545,11 +545,17 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 
 ### Practice
 
-{{item:v-82a}}
-
 {{item:v-04c}}
 
 {{item:v-19c}}
+
+{{item:v-82a}}
+
+{{item:v-12c}}
+
+{{item:v-19d}}
+
+{{item:v-25m}}
 
 {{item:v-76a}}
 
@@ -557,13 +563,7 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 
 {{item:v-13u}}
 
-{{item:v-25m}}
-
-{{item:v-12c}}
-
 {{item:v-18b}}
-
-{{item:v-19d}}
 
 {{item:v-79a}}
 
@@ -586,7 +586,7 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 - "Remainder on division by $x-a$": insert $a$.
 - Some values of $P$ are equal, or follow a simple rule: subtract the rule, and you know roots.
 - Two of three common points are known: use the sum or the product of the roots.
-- $x+\frac1x$, or $x+y$ and $xy$: don't calculate $x$.
+- $x+\frac1x$, or $x+y$ and $xy$: do not calculate $x$.
 - Coefficients that read the same from both sides: divide by the middle power.
 - A high power of a root of a quadratic: replace it step by step.
 
@@ -609,11 +609,11 @@ This is the end of Algebra I. The Algebra I Review mixes all ten chapters. In Al
       q: String.raw`Another friend answers $9$ for $x=1$ and $2043$ for $x=10$, too, but used negative coefficients. Which of these polynomials fits?`,
       choices: [String.raw`$2x^3+4x^2+3$`, String.raw`$2x^3+x^2-7x+13$`, String.raw`$2x^3+5x-6$`, String.raw`$3x^3-957$`],
       answer: "B",
-      solution: String.raw`For $x=1$ it gives $2+1-7+13=9$, and for $x=10$ it gives $2000+100-70+13=2043$. So without the rule about negative coefficients two values aren't enough. The difference from $2x^3+4x+3$ is $x^2-11x+10=(x-1)(x-10)$. It is $0$ exactly at the two numbers that you asked for.`
+      solution: String.raw`For $x=1$ it gives $2+1-7+13=9$, and for $x=10$ it gives $2000+100-70+13=2043$. So without the rule about negative coefficients two values are not enough. The difference from $2x^3+4x+3$ is $x^2-11x+10=(x-1)(x-10)$. It is $0$ exactly at the two numbers that you asked for.`
     },
     "c-deg": {
       kind: "checkpoint",
-      q: String.raw`$P$ and $Q$ are polynomials of degree $5$. What do we know about $P+Q$, if it isn't $0$?`,
+      q: String.raw`$P$ and $Q$ are polynomials of degree $5$. What do we know about $P+Q$, if it is not $0$?`,
       choices: [String.raw`The degree is always $5$.`, String.raw`The degree is at most $5$, and it can be smaller.`, String.raw`The degree is always $10$.`, String.raw`The degree is at most $10$, and it can be any number up to $10$.`],
       answer: "B",
       solution: String.raw`No power above $x^5$ occurs. But the two leading terms can cancel, for example in $(x^5+x)+(-x^5+1)=x+1$. Degrees are added only for a product.`
@@ -621,7 +621,7 @@ This is the end of Algebra I. The Algebra I Review mixes all ten chapters. In Al
     "ex-83d": {
       kind: "example", slug: "1983-ahsme-6",
       title: "Degree without multiplying out",
-      solution: String.raw`Two of the factors aren't polynomials. First give the factor $x^5$ away: $x^5\left(x+\frac1x\right)=x^6+x^4$. Now multiply by the last factor. The largest power comes from $x^6\cdot1$, and nothing can cancel it. The smallest comes from $x^4\cdot\frac3{x^3}=3x$. So no negative power is left, and the product is really a polynomial. Its degree is $6$, choice (C).`
+      solution: String.raw`Two of the factors are not polynomials. First give the factor $x^5$ away: $x^5\left(x+\frac1x\right)=x^6+x^4$. Now multiply by the last factor. The largest power comes from $x^6\cdot1$, and nothing can cancel it. The smallest comes from $x^4\cdot\frac3{x^3}=3x$. So no negative power is left, and the product is really a polynomial. Its degree is $6$, choice (C).`
     },
     "ex-99l": {
       kind: "example", slug: "1999-lehigh-math-contest-20",
@@ -632,7 +632,7 @@ The powers $x^4$ and $x^2$ give
 $$1+ab+c=6,\qquad 1+ad+c=4.$$
 Subtract in each pair: $b-d=2$ and $a(b-d)=2$. So $a=1$.
 
-We haven't used $x^3$ yet. With $b=3$, $d=1$ and $c=2$ its coefficient is $b+ac+d=3+2+1=6$, as it should. So the factorization really exists.`
+We have not used $x^3$ yet. With $b=3$, $d=1$ and $c=2$ its coefficient is $b+ac+d=3+2+1=6$, as it should. So the factorization really exists.`
     },
     "ex-18l": {
       kind: "example", slug: "2018-lehigh-math-contest-26",
@@ -654,7 +654,7 @@ Now compare with $(2x-1)^2=4x^2-4x+1$.
 - $x$: $-12k+4p=-4$, so $4p=4$ and $p=1$.
 - Constant term: $8k-4p+2q=1$, so $2q=1+4-\frac{16}3=-\frac13$ and $q=-\frac16$.
 
-So $p+q=\frac56$, choice (B). The number $r$ can't be found, because it cancels in the difference.`
+So $p+q=\frac56$, choice (B). The number $r$ cannot be found, because it cancels in the difference.`
     },
     "d-80a": {
       kind: "practice", slug: "1980-ahsme-2", answer: "D", prompt: "Enter the letter of your choice.",
@@ -745,7 +745,7 @@ $$Q(2)=2+4+0+16+32+32=86.$$`
       hints: [String.raw`The number $y$ is fixed, and the equation holds for all $n$. Sort the right side by powers of $n$.`],
       solution: String.raw`In $P(y-n)+P(y+n)$ the odd powers of $n$ cancel. The even ones are doubled:
 $$\begin{aligned}(y-n)^3+(y+n)^3&=2y^3+6yn^2,\\(y-n)^2+(y+n)^2&=2y^2+2n^2.\end{aligned}$$
-So the right side is $2P(y)+(6y-12)n^2$. The left side doesn't depend on $n$. So $6y-12=0$ and $y=2$. The answer is $P(2)=8-24-10+4=-22$. (Then $z=2$.)`
+So the right side is $2P(y)+(6y-12)n^2$. The left side does not depend on $n$. So $6y-12=0$ and $y=2$. The answer is $P(2)=8-24-10+4=-22$. (Then $z=2$.)`
     },
     "c-fac": {
       kind: "checkpoint",
@@ -775,7 +775,7 @@ No division was needed. Test: $P(1)=1+1-8+10=4$.`
       title: "A line and a cubic",
       solution: String.raw`Let the line be $y=mx+c$. Common points satisfy $x^3+x+2014=mx+c$, so
 $$x^3+(1-m)x+(2014-c)=0.$$
-We don't know $m$ and $c$, and we don't need them. The coefficient of $x^2$ is $0$, so the sum of the three roots is $0$. The third one is $-(20+14)=-34$.
+We do not know $m$ and $c$, and we do not need them. The coefficient of $x^2$ is $0$, so the sum of the three roots is $0$. The third one is $-(20+14)=-34$.
 
 {{fig:line}}
 
@@ -951,7 +951,7 @@ The coefficient of $X^3$ is $-3-t$. It is an integer, so $t$ is an integer. Then
       q: String.raw`A student solves $x^4-3x^2-4=0$ with $t=x^2$ and gets $t=4$ or $t=-1$. How many real solutions $x$ are there?`,
       choices: [String.raw`$1$`, String.raw`$2$`, String.raw`$3$`, String.raw`$4$`],
       answer: "B",
-      solution: String.raw`From $x^2=4$ we get $x=2$ and $x=-2$. From $x^2=-1$ we get no real $x$. The number of values of $t$ isn't the number of solutions. For each $t$ we have to go back.`
+      solution: String.raw`From $x^2=4$ we get $x=2$ and $x=-2$. From $x^2=-1$ we get no real $x$. The number of values of $t$ is not the number of solutions. For each $t$ we have to go back.`
     },
     "ex-hid": {
       kind: "example",
@@ -968,7 +968,7 @@ $$\frac{-1\pm\sqrt5}2,\qquad\frac{-1\pm\sqrt{17}}2.$$
 
 Without the block we would test the integers $\pm1,\pm2,\pm4$. None of them is a root, and we would have to look for two quadratic factors with unknown coefficients.
 
-For the sum of the squares we don't need the roots. Each solution satisfies $x^2=t-x$. Two solutions have $t=1$ and two have $t=4$. All four together have the sum $-2$. So the sum of the squares is $1+1+4+4-(-2)=12$.`
+For the sum of the squares we do not need the roots. Each solution satisfies $x^2=t-x$. Two solutions have $t=1$ and two have $t=4$. All four together have the sum $-2$. So the sum of the squares is $1+1+4+4-(-2)=12$.`
     },
     "ex-00a": {
       kind: "example", slug: "2000-amc-12-20",
@@ -984,7 +984,7 @@ The numbers exist: $x=\frac32$, $y=\frac25$, $z=\frac53$.`
     "ex-21a": {
       kind: "example", slug: "2021-spring-amc-10b-15",
       title: "Take out the middle power",
-      solution: String.raw`We don't calculate $x$. The exponents $11,7,3$ have equal gaps, so take out the middle power:
+      solution: String.raw`We do not calculate $x$. The exponents $11,7,3$ have equal gaps, so take out the middle power:
 $$x^{11}-7x^7+x^3=x^7\left(x^4-7+\frac1{x^4}\right).$$
 Now square twice. From $x+\frac1x=\sqrt5$ we get $x^2+\frac1{x^2}=5-2=3$ and $x^4+\frac1{x^4}=9-2=7$. The bracket is $0$, so the value is $0$, choice (B).`
     },
@@ -1086,7 +1086,7 @@ Half of it is $12{,}582{,}075$, choice (D).`
     },
     "y-22l": {
       kind: "practice", slug: "2022-lehigh-math-contest-5", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`$0$ isn't a root, so divide by $x^2$. With $s=x+\frac1x$ we get $(s^2-2)-4s+5=0$, so $s^2-4s+3=0$ and $s=1$ or $s=3$. For real $x$ the value $s=1$ is impossible. From $s=3$ we get $x^2-3x+1=0$ with two real roots. So $S=3$ and $P=1$, and the answer is $4$.`
+      solution: String.raw`$0$ is not a root, so divide by $x^2$. With $s=x+\frac1x$ we get $(s^2-2)-4s+5=0$, so $s^2-4s+3=0$ and $s=1$ or $s=3$. For real $x$ the value $s=1$ is impossible. From $s=3$ we get $x^2-3x+1=0$ with two real roots. So $S=3$ and $P=1$, and the answer is $4$.`
     },
     "y-00c": {
       kind: "practice", slug: "2000-cayley-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1121,7 +1121,7 @@ So $b=\frac{20}3$, choice (B).`
     },
     "c-rep": {
       kind: "checkpoint",
-      q: String.raw`You want to know how many real solutions the equation $x^3=4-x$ has. The solutions themselves aren't asked. What is the fastest way?`,
+      q: String.raw`You want to know how many real solutions the equation $x^3=4-x$ has. The solutions themselves are not asked. What is the fastest way?`,
       choices: [String.raw`The graph of $x^3$ always rises and the line $4-x$ always falls.`, String.raw`Test the divisors of $4$.`, String.raw`Square both sides.`, String.raw`Calculate a table of values up to $x=100$.`],
       answer: "A",
       solution: String.raw`A rising and a falling graph have at most one common point. At $x=1$ the cubic is lower, and at $x=2$ it is higher, so there is exactly one. No integer is a solution, so the second way tells us nothing about the number.`
@@ -1131,13 +1131,13 @@ So $b=\frac{20}3$, choice (B).`
       title: "Two points are known",
       solution: String.raw`Let the line be $y=mx+k$. For $x\ne0$ the equation $x^2+\frac2x=mx+k$ becomes
 $$x^3-mx^2-kx+2=0.$$
-We could calculate the line from its two points. But the constant term doesn't contain $m$ or $k$. So the product of the three roots is $-2$, whatever the line is. The third number is $-\frac2{6\cdot7}=-\frac1{21}$.
+We could calculate the line from its two points. But the constant term does not contain $m$ or $k$. So the product of the three roots is $-2$, whatever the line is. The third number is $-\frac2{6\cdot7}=-\frac1{21}$.
 
 {{fig:rat}}
 
 {{ref:fig:rat}} shows a simpler case, the line $y=2x+1$. The common points are at $-1,1,2$, and their product is $-2$, too.
 
-Compare this with the line and the cubic $y=x^3+x+2014$ in Section A1.10.2. There the sum of the roots was fixed. Look for the coefficient that doesn't depend on the unknown line.`
+Compare this with the line and the cubic $y=x^3+x+2014$ in Section A1.10.2. There the sum of the roots was fixed. Look for the coefficient that does not depend on the unknown line.`
     },
     "ex-dbl": {
       kind: "example",
@@ -1153,7 +1153,7 @@ From $t=-2r$ we get $r^2-4r^2=-3$, so $r=1$ or $r=-1$. Then $k=r^2t=-2r^3$, whic
 
 Test: $x^3-3x-2=(x+1)^2(x-2)$ and $x^3-3x+2=(x-1)^2(x+2)$. So $k=2$ and $k=-2$ are the only values.
 
-If one of the solutions were not real, the picture wouldn't show it. But a real cubic with exactly two different real roots has the form $(x-r)(x-t)(x-u)$ with a real third root $u$, and $u$ must be equal to $r$ or $t$.`
+If one of the solutions were not real, the picture would not show it. But a real cubic with exactly two different real roots has the form $(x-r)(x-t)(x-u)$ with a real third root $u$, and $u$ must be equal to $r$ or $t$.`
     },
     "ex-17f": {
       kind: "example", slug: "2017-fermat-contest-23",
@@ -1197,7 +1197,7 @@ The point is on every parabola if the brackets with $m^2$ and $m$ are $0$. This 
     },
     "m-17c": {
       kind: "practice", slug: "2017-columbus-state-tournament-6", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Two squares are equal, so the difference or the sum of the bases is $0$. The difference is $-4x^2+4x-4=-4(x^2-x+1)$, which is never $0$ for real $x$. The sum is $6x^2+4x=2x(3x+2)$, with the roots $0$ and $-\frac23$. Only $0$ isn't negative. There is one number, choice (B).`
+      solution: String.raw`Two squares are equal, so the difference or the sum of the bases is $0$. The difference is $-4x^2+4x-4=-4(x^2-x+1)$, which is never $0$ for real $x$. The sum is $6x^2+4x=2x(3x+2)$, with the roots $0$ and $-\frac23$. Only $0$ is not negative. There is one number, choice (B).`
     },
     "m-78a": {
       kind: "practice", slug: "1978-ahsme-6", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1266,7 +1266,7 @@ Test at $x=1$: the divisor is $(x-1)^2$, so the remainder and the polynomial mus
 $$P(x)=(x+1)(x+2)Q(x)+ux+v.$$
 The two given remainders are the values $P(-1)=1$ and $P(-2)=2$. So $-u+v=1$ and $-2u+v=2$. Subtract: $u=-1$, and then $v=0$. The remainder is $-x$.
 
-A common wrong answer is $1\cdot2=2$ or $1+2=3$. The remainders of the two factors don't combine in this way.`
+A common wrong answer is $1\cdot2=2$ or $1+2=3$. The remainders of the two factors do not combine in this way.`
     },
     "ex-65a": {
       kind: "example", slug: "1965-ahsme-19",
@@ -1287,7 +1287,7 @@ The remainder on division by $x$ is $P(0)=2c$. So $c=3$, and $P(3)=2\cdot1\cdot6
 
 Without "monic" the polynomial is $k(x-1)(x-2)(x+c)$ with an unknown $k\ne0$. Now $P(0)=2kc=6$, so $kc=3$, and
 $$P(3)=2k(3+c)=6k+6.$$
-This depends on $k$. For $k=1$ it is $12$, for $k=2$ it is $18$. It can be every number except $6$. A cubic polynomial has four coefficients, and three facts aren't enough.`
+This depends on $k$. For $k=1$ it is $12$, for $k=2$ it is $18$. It can be every number except $6$. A cubic polynomial has four coefficients, and three facts are not enough.`
     },
     "ex-14c": {
       kind: "example", slug: "2014-columbus-state-tournament-39",
@@ -1375,7 +1375,7 @@ The second remainder is the value $q_1(a)$. Each of the $8$ terms becomes $a^7$.
     },
     "r-99f": {
       kind: "practice", slug: "1999-fermat-contest-18", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The left side is $\frac{P^2-Q^2}{PQ}$. Multiply by $PQ$, which isn't $0$: $(P-Q)(P+Q)=P+Q$. Since $P+Q$ is positive, $P-Q=1$. The pairs are $(2,1),(3,2),\dots,(9,8)$. These are $8$, choice (B).`
+      solution: String.raw`The left side is $\frac{P^2-Q^2}{PQ}$. Multiply by $PQ$, which is not $0$: $(P-Q)(P+Q)=P+Q$. Since $P+Q$ is positive, $P-Q=1$. The pairs are $(2,1),(3,2),\dots,(9,8)$. These are $8$, choice (B).`
     },
     "r-02u": {
       kind: "practice", slug: "2002-umd-hsmc-part-i-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1451,7 +1451,7 @@ The coefficient of $z^3$ is $-8\cdot1+24\cdot(-2)-32\cdot1=-88$, choice (A).`
       kind: "practice", slug: "2024-amc-12b-17", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The three roots are different integers with the product $-6$. The possible sets are
 $$\begin{aligned}&\{1,2,-3\},\;\{1,-2,3\},\;\{-1,2,3\},\\&\{-1,-2,-3\},\;\{1,-1,6\}.\end{aligned}$$
-In each case $a$ is minus the sum, and $b$ is the sum of the products in pairs. This gives $(a,b)=(0,-7)$, $(-2,-5)$, $(-4,1)$, $(6,11)$ and $(-6,-1)$. The pair $(6,11)$ isn't allowed, because $11>10$. So $4$ pairs remain. There are $21\cdot20=420$ ordered pairs of different integers. The probability is $\frac4{420}=\frac1{105}$, choice (C).`
+In each case $a$ is minus the sum, and $b$ is the sum of the products in pairs. This gives $(a,b)=(0,-7)$, $(-2,-5)$, $(-4,1)$, $(6,11)$ and $(-6,-1)$. The pair $(6,11)$ is not allowed, because $11>10$. So $4$ pairs remain. There are $21\cdot20=420$ ordered pairs of different integers. The probability is $\frac4{420}=\frac1{105}$, choice (C).`
     },
     "ch-25f": {
       kind: "practice", slug: "2025-fermat-contest-24", answer: "17", prompt: "Enter a number.",
@@ -1494,7 +1494,7 @@ We need $-10\le b\le10$. For $a=-7,-6,-5,-4$ we get $b=10,4,-2,-8$, and all othe
       hints: [String.raw`Let the roots be $r,r,s$. The coefficients give a relation between $r$ and $s$.`, String.raw`Solve it for $s$. When is the result an integer?`],
       solution: String.raw`Let the roots be $r,r,s$. Then
 $$2r+s=-a,\qquad r^2+2rs=b,\qquad r^2s=-9a.$$
-The first and the third give $r^2s=9(2r+s)$, so $s(r^2-9)=18r$. If $r=0$, then $s=0$ and $a=0$, which isn't allowed. Also $r^2=9$ is impossible.
+The first and the third give $r^2s=9(2r+s)$, so $s(r^2-9)=18r$. If $r=0$, then $s=0$ and $a=0$, which is not allowed. Also $r^2=9$ is impossible.
 
 So $r^2-9$ divides $18r$. Then it divides $18r\cdot r-18(r^2-9)=162$, too. For $|r|=1,2,4,5,6,7,8,9,10,11,12,13$ the number $r^2-9$ is
 $$\begin{aligned}&-8,\;-5,\;7,\;16,\;27,\;40,\\&55,\;72,\;91,\;112,\;135,\;160,\end{aligned}$$
@@ -1507,7 +1507,7 @@ This gives $a=-(12+4)=-16$ or $a=16$, and $b=36+48=84$. So $|ab|=16\cdot84=1344$
       hints: [String.raw`In the first equation, compare the terms of degree $2$ with $(B+M)(B+T)$.`, String.raw`What do you get when you divide by such a product?`],
       solution: String.raw`We have $(B+M)(B+T)=B^2+BT+BM+MT$. So the first equation is $(B+M)+(B+T)=2(B+M)(B+T)$. The others are built in the same way. Let $x=M+T$, $y=B+T$ and $z=B+M$:
 $$y+z=2yz,\qquad x+z=3xz,\qquad x+y=4xy.$$
-If one of $x,y,z$ is $0$, these equations make all of them $0$. Then $B=M=T=0$, which isn't allowed. So we may divide:
+If one of $x,y,z$ is $0$, these equations make all of them $0$. Then $B=M=T=0$, which is not allowed. So we may divide:
 $$\frac1y+\frac1z=2,\qquad\frac1x+\frac1z=3,\qquad\frac1x+\frac1y=4.$$
 The sum of the three reciprocals is $\frac92$. So $\frac1x=\frac52$, $\frac1y=\frac32$ and $\frac1z=\frac12$, and $x=\frac25$, $y=\frac23$, $z=2$.
 
@@ -1541,5 +1541,5 @@ The sum of the squares is $\frac{11\cdot12\cdot23}6=506$. So $2v=36-506=-470$. T
     }
   },
   review: { title: "Review Problems", items: ["r-25f", "r-66a", "r-09c", "r-04c", "r-19c", "r-99f", "r-02u", "r-58a", "r-20l", "r-97u", "r-21c", "r-16c", "r-18c", "r-13s", "r-09u", "r-20h", "r-07u", "r-22u", "r-26m", "r-21a", "r-24a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-25f", "ch-13l", "ch-22g", "ch-26a", "ch-13p", "ch-24b", "ch-20p", "ch-16b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-25f", "ch-13p", "ch-24b", "ch-22g", "ch-26a", "ch-20p", "ch-13l", "ch-16b"] }
 };

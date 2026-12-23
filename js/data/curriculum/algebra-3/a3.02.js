@@ -139,7 +139,7 @@ A power of a variable that is not an integer can hide a homogeneous system. In t
 
 Clearing denominators can make a forbidden point look like a solution. The system
 $$\frac{x^2-y^2}{x-y}=5,\qquad xy=k$$
-becomes $x+y=5$, $xy=k$ after cancelling, but the cancellation needs $x\ne y$, so every solution on the line $x=y$ must be removed.
+becomes $x+y=5$, $xy=k$ after canceling, but the cancellation needs $x\ne y$, so every solution on the line $x=y$ must be removed.
 
 {{item:c-rat}}
 
@@ -227,7 +227,7 @@ An eliminant can also vanish identically. Then the two equations share a whole c
 - __Elimination.__ The reduced resultant $V^2-PUV+QU^2$ detects every common root; the points above each root of the eliminant are counted separately, with $U=V=0$ as the exceptional case ({{ref:resultant}}).
 - __Targets.__ Eliminating toward the requested quantity gives its candidates directly; each must lift to a solution, and an eliminant that vanishes identically means a shared curve.
 
-### Choosing a projection
+### Signals to look for
 
 Ask what the equations control: symmetric data, a cyclic difference, a common block, or a quantity that is the target itself. Eliminate toward that, keep every branch that a division would lose (the line $x=y$, the zeros of $U$), and count ordered solutions only after the candidates are lifted.
 
@@ -438,7 +438,7 @@ The same steps as in Section A3.1.3: a quotient fixes the direction, and one equ
       kind: "checkpoint",
       q: String.raw`For $k=\frac{25}4$, how many real solutions does the system $\dfrac{x^2-y^2}{x-y}=5$, $xy=k$ have?`,
       answer: "0",
-      solution: String.raw`Cancelling gives $x+y=5$ and $xy=\frac{25}4$, so $x$ and $y$ are the double root $\frac52$. That point lies on the forbidden line $x=y$, where the first equation is undefined. There is no solution.`
+      solution: String.raw`Canceling gives $x+y=5$ and $xy=\frac{25}4$, so $x$ and $y$ are the double root $\frac52$. That point lies on the forbidden line $x=y$, where the first equation is undefined. There is no solution.`
     },
     "p-hmmt14n": {
       kind: "practice",
@@ -449,6 +449,7 @@ The same steps as in Section A3.1.3: a quotient fixes the direction, and one equ
     "p-umd23": {
       kind: "practice",
       slug: "2023-umd-hsmc-part-i-12",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`From the first equation $b=\frac1{3-a}$. Then $\frac3c=\frac13-\frac1{3-a}=\frac{-a}{3(3-a)}$, so $c=-\frac{9(3-a)}a$. Therefore $c+\frac{27}a=\frac{-27+9a+27}a=9$, choice $\boxed{\text{(D)}}$, whatever $a$ is.`
     },
@@ -512,6 +513,7 @@ __The points.__ At $x=1$, $U=V=0$: the common roots are the roots of $y^2=0$, gi
     "p-ahsme85": {
       kind: "practice",
       slug: "1985-ahsme-19",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`__Project onto $y$.__ On the parabola $x^2=\frac yA$ with $y\ge0$. Substituting into the second equation, $y^2-\left(4+\frac1A\right)y+3=0$. Its discriminant exceeds $16-12>0$, and its roots have product $3$ and a positive sum, so both are positive.
 
@@ -522,6 +524,7 @@ __Lift.__ Each positive $y$ gives two values $x=\pm\sqrt{y/A}$, so there are exa
     "p-ahsme83": {
       kind: "practice",
       slug: "1983-ahsme-22",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`The graphs meet where $x^2+2bx+1=2ax+2ab$, that is $x^2+2(b-a)x+1-2ab=0$. They do not meet exactly when this has no real root: $(b-a)^2-(1-2ab)<0$, which simplifies to $a^2+b^2<1$. So $S$ is the open unit disk in {{ref:fig:ahsme83}}, with area $\pi$: choice $\boxed{\text{(B)}}$.
 
@@ -558,6 +561,7 @@ __A removed point.__ With the denominator $x-1$, the point $(1,1)$ is forbidden.
     "p-ahsme83b": {
       kind: "practice",
       slug: "1983-ahsme-13",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`The target is a sum of squares, and each square is a ratio of the given products: $x^2=\frac{(xy)(xz)}{yz}=\frac{ab}c$, and likewise $y^2=\frac{ac}b$, $z^2=\frac{bc}a$. Adding, $x^2+y^2+z^2=\frac{(ab)^2+(ac)^2+(bc)^2}{abc}$, choice $\boxed{\text{(E)}}$. No square root is needed.`
     },
@@ -587,18 +591,21 @@ So the value is $\frac{72}5$, and $m+n=\boxed{77}$.`
     "r-amc15": {
       kind: "practice",
       slug: "2015-amc-10a-16",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Subtracting, $y-x=(x-2)^2-(y-2)^2=(x-y)(x+y-4)$. Since $x\ne y$, $x+y-4=-1$ and $x+y=3$. Adding, $x+y+8=x^2+y^2-4(x+y)+8$, so $x^2+y^2=5(x+y)=15$: choice $\boxed{\text{(B)}}$.`
     },
     "r-amc13": {
       kind: "practice",
       slug: "2013-amc-12a-8",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The equation says $x-y=\frac2y-\frac2x=\frac{2(x-y)}{xy}$. Since $x\ne y$, $xy=2$: choice $\boxed{\text{(D)}}$.`
     },
     "r-ahsme87": {
       kind: "practice",
       slug: "1987-ahsme-15",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The second equation is $xy(x+y)+(x+y)=7(x+y)=63$, so $x+y=9$. Then $x^2+y^2=81-12=69$, choice $\boxed{\text{(D)}}$. The numbers are real, since $81\ge24$.`
     },
@@ -635,6 +642,7 @@ So the value is $\frac{72}5$, and $m+n=\boxed{77}$.`
     "r-amc12": {
       kind: "practice",
       slug: "2012-amc-10a-24",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`Adding the two equations, $2a^2+2b^2+2c^2-2ab-2ac-2bc=14$, that is $(a-b)^2+(b-c)^2+(c-a)^2=14$. With $d_1=a-b\ge0$ and $d_2=b-c\ge0$, $d_1^2+d_2^2+(d_1+d_2)^2=14$ forces $\{d_1,d_2\}=\{1,2\}$. If $d_1=2$, $d_2=1$, the first equation becomes $8a-13=2011$, so $a=253$; if $d_1=1$, $d_2=2$, it becomes $7a-10=2011$, which has no integer solution. So $a=253$, choice $\boxed{\text{(E)}}$.`
     },
@@ -677,6 +685,7 @@ __Vieta.__ The sum of the roots is $S=-\frac{10S-1}{90}$, so $S=\frac1{100}$. Th
     "h-umd24": {
       kind: "practice",
       slug: "2024-umd-hsmc-part-i-23",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       hints: [String.raw`Which condition must $x$ and $y$ satisfy by themselves, whatever $z$ is?`],
       solution: String.raw`__Subtract.__ Subtracting the first equation from the second, $(y-x)(x+y-1)=n-m=:d\ge0$, and $z$ is then determined by either equation. If $d=0$ there are infinitely many triples, so $d\ge1$.

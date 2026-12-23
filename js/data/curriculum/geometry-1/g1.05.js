@@ -60,15 +60,15 @@ Each part is read off from $\frac12bh$. The third one can be turned around: if $
 
 {{item:p-fermat99}}
 
-{{item:p-amc24}}
-
-{{item:p-amc13}}
-
 {{item:p-cayley25}}
 
 {{item:p-fermat05}}
 
 {{item:p-feet}}
+
+{{item:p-amc24}}
+
+{{item:p-amc13}}
 
 {{item:p-ahsme61}}
 
@@ -134,6 +134,8 @@ In {{ref:fig:dperp}} the rectangle has area $d_1d_2$. The diagonals cut it into 
 
 ### Practice
 
+{{item:p-fermat14}}
+
 {{item:p-ahsme88}}
 
 {{item:p-ahsme59}}
@@ -143,8 +145,6 @@ In {{ref:fig:dperp}} the rectangle has area $d_1d_2$. The diagonals cut it into 
 {{item:p-amc19}}
 
 {{item:p-ajhsme95}}
-
-{{item:p-fermat14}}
 
 {{item:p-lehigh06}}
 
@@ -196,33 +196,33 @@ A trapezoid with known sides needs an added line: two altitudes, or a parallel t
 
 ### Practice
 
-{{item:p-ahsme53}}
-
-{{item:p-amc11}}
-
-{{item:p-smt14}}
-
-{{item:p-ahsme80}}
-
 {{item:p-pascal07}}
 
 {{item:p-columbus12}}
 
+{{item:p-cayley02}}
+
+{{item:p-ahsme53}}
+
+{{item:p-smt14}}
+
 {{item:p-middiag}}
 
-{{item:p-ahsme84}}
+{{item:p-lehigh20}}
+
+{{item:p-amc11}}
+
+{{item:p-ahsme80}}
 
 {{item:p-amc12}}
 
 {{item:p-ahsme98}}
 
-{{item:p-lehigh20}}
+{{item:p-ahsme84}}
 
 {{item:p-amc05}}
 
-{{item:p-mmaths20}}
-
-{{item:p-cayley02}}`
+{{item:p-mmaths20}}`
     },
     "G1.5.4": {
       body: String.raw`A __median__ joins a vertex to the midpoint of the opposite side. The two triangles it makes have equal bases and the same height. So they have equal areas, although they usually have different shapes. The converse holds as well: if $D$ is on $BC$ and $[ABD]=[ADC]$, then $BD=DC$, because the ratio of the areas is the ratio of the bases.
@@ -254,17 +254,17 @@ A midpoint is a sign to halve an area. Several midpoints halve it several times.
 
 {{item:p-fermat10}}
 
+{{item:p-fermat06}}
+
 {{item:p-ahsme66}}
 
 {{item:p-amc00}}
-
-{{item:p-ahsme64}}
 
 {{item:p-ahsme61m}}
 
 {{item:p-girls26}}
 
-{{item:p-fermat06}}
+{{item:p-ahsme64}}
 
 {{item:p-kite}}`
     },
@@ -310,11 +310,11 @@ Do not turn this around too quickly. Equal areas say nothing about shape. A tria
 
 ### Practice
 
+{{item:p-cols08}}
+
 {{item:p-ahsme76}}
 
 {{item:p-amc08s}}
-
-{{item:p-cols08}}
 
 {{item:p-lehigh03}}
 
@@ -363,9 +363,13 @@ The piece between a chord and its arc, a __segment__ of the circle, is a sector 
 
 {{item:p-fermat06c}}
 
+{{item:p-cayley10}}
+
 {{item:p-ahsme88s}}
 
 {{item:p-amc25}}
+
+{{item:p-amc10}}
 
 {{item:p-ahsme94}}
 
@@ -373,13 +377,9 @@ The piece between a chord and its arc, a __segment__ of the circle, is a sector 
 
 {{item:p-amc02f}}
 
-{{item:p-amc05c}}
-
 {{item:p-amc04u}}
 
-{{item:p-cayley10}}
-
-{{item:p-amc10}}
+{{item:p-amc05c}}
 
 {{item:p-amc01}}
 
@@ -1381,5 +1381,5 @@ choice (B).`
     }
   },
   review: { title: "Review Problems", items: ["r-03", "r-14", "r-08", "r-09a", "r-05", "r-10", "r-pf", "r-57", "r-02", "r-19", "r-53", "r-09b", "r-10b", "r-05p", "r-13"] },
-  challenge: { title: "Challenge Problems", items: ["ch-14", "ch-22", "ch-11", "ch-21", "ch-ven", "ch-p", "ch-13", "ch-20"] }
+  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-22", "ch-ven", "ch-14", "ch-p", "ch-11", "ch-21", "ch-20"] }
 };

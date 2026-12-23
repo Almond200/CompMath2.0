@@ -18,10 +18,10 @@ The first problems are at the level of the AMC 8. The last ones are full AMC 10 
 In algebra you usually look for the number that solves an equation. In number theory the first question is often whether there can be such a number at all. Three ideas come back in every chapter.
 
 - __Factors.__ Every integer is built from primes in exactly one way. If you know the primes and their exponents, you know all divisors, the gcd, the lcm and much more.
-- __Remainders.__ A huge number like $7^{2024}$ can't be written on a page. But its last digit can be found in one line, because remainders repeat.
+- __Remainders.__ A huge number like $7^{2024}$ cannot be written on a page. But its last digit can be found in one line, because remainders repeat.
 - __Bounds.__ Between $3$ and $4$ there is no integer. So a rough estimate can leave a short list, and a short list can be tested.
 
-The solutions also teach a habit: an example isn't a proof. If a pattern holds ten times, ask why. And if a rule excludes all numbers but one, test this one.
+The solutions also teach a habit: an example is not a proof. If a pattern holds ten times, ask why. And if a rule excludes all numbers but one, test this one.
 
 ### The idea of the book
 
@@ -64,7 +64,7 @@ The best tool in number theory is a small case. If a problem asks about $100$ lo
 
 ### Is the answer complete?
 
-Many answers here are lists: all primes, all pairs, all remainders. So there are two things to test at the end. Does every number on your list work? And why can't there be another one? The second question is the harder one, and the solutions always answer it.
+Many answers here are lists: all primes, all pairs, all remainders. So there are two things to test at the end. Does every number on your list work? And why can there not be another one? The second question is the harder one, and the solutions always answer it.
 
 ### Long practice sets
 
@@ -143,7 +143,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
 
 | Notation | Meaning |
 |---|---|
-| $a\mid b$, $a\nmid b$ | $a$ divides $b$; $a$ doesn't divide $b$ |
+| $a\mid b$, $a\nmid b$ | $a$ divides $b$; $a$ does not divide $b$ |
 | $\gcd(a,b)$ | The greatest common divisor |
 | $\text{lcm}(a,b)$ | The least common multiple |
 | $a\equiv b\pmod m$ | $a$ and $b$ leave the same remainder on division by $m$ |
@@ -162,7 +162,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
 - __Divisors__ are positive, unless the text says otherwise. $1$ and $n$ are divisors of $n$. The proper divisors are all except $n$.
 - __Primes__ begin with $2$. The number $1$ is neither prime nor composite.
 - __Remainders__ are between $0$ and $m-1$ on division by $m$, for negative numbers, too. So $-7$ leaves $3$ on division by $5$.
-- __Digits.__ The first digit of a number isn't $0$. A row of letters like $aabb$ stands for a number with these digits where the text says so. Otherwise $ab$ is a product.
+- __Digits.__ The first digit of a number is not $0$. A row of letters like $aabb$ stands for a number with these digits where the text says so. Otherwise $ab$ is a product.
 - __Choices.__ A solution of a multiple-choice problem ends with the letter of the choice.
 - __The box__ $\square$ marks the end of a proof.` }
   ],
@@ -207,20 +207,20 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     "pre-count": { kind: "checkpoint",
       q: String.raw`How many positive integers $n$ satisfy $3n+5<50$?`,
       answer: "14",
-      solution: String.raw`$3n<45$, so $n<15$. These are the numbers $1,\dots,14$. ($15$ itself doesn't count, because $3\cdot15+5=50$.)` }
+      solution: String.raw`$3n<45$, so $n<15$. These are the numbers $1,\dots,14$. ($15$ itself does not count, because $3\cdot15+5=50$.)` }
   },
 
   glossary: [
     { term: "Alternating digit sum", def: String.raw`The digits added and subtracted in turn, beginning at the units. It leaves the same remainder as the number on division by $11$.`, at: ["N1.1.3", "N1.5.6"] },
     { term: "Base", def: String.raw`The number $b$ whose powers give the places of a numeral. In base $b$ the digits go from $0$ to $b-1$.`, at: "N1.5:def-base", card: "base-conversion" },
     { term: "Bézout's identity", def: String.raw`The gcd of $a$ and $b$ can be written as $ax+by$ with integers $x$ and $y$.`, at: "N1.3:thm-bezout", card: "bezouts-identity" },
-    { term: "Bound", def: String.raw`A number that a quantity can't exceed or fall below. For integers a bound leaves only finitely many cases.`, at: ["N1.6.4", "N1.8.3"] },
+    { term: "Bound", def: String.raw`A number that a quantity cannot exceed or fall below. For integers a bound leaves only finitely many cases.`, at: ["N1.6.4", "N1.8.3"] },
     { term: "Candidate", def: String.raw`A number that has passed the necessary conditions. It must still be tested in the original problem.`, at: "N1.9.2" },
     { term: "Carry", def: String.raw`What goes to the next place when a sum or a product in one place reaches the base.`, at: ["N1.5.1", "N1.6.3"], card: "digit-sum-carries" },
     { term: "Ceiling", def: String.raw`The smallest integer that is at least $x$, written $\lceil x\rceil$.`, at: "N1.6:def-ceil" },
     { term: "Common divisor", def: String.raw`A number that divides each of the given numbers.`, at: "N1.3.1" },
     { term: "Common multiple", def: String.raw`A number that is a multiple of each of the given numbers.`, at: ["N1.1.4", "N1.3.1"], card: "lcm-common-multiples" },
-    { term: "Composite", def: String.raw`An integer greater than $1$ that isn't prime, so a product of two smaller positive integers.`, at: "N1.2:def-prime" },
+    { term: "Composite", def: String.raw`An integer greater than $1$ that is not prime, so a product of two smaller positive integers.`, at: "N1.2:def-prime" },
     { term: "Congruent", def: String.raw`Two integers are congruent modulo $m$ if $m$ divides their difference. Then they leave the same remainder.`, at: "N1.7:def-cong", card: "modular-basics" },
     { term: "Converse", def: String.raw`The statement with the two directions exchanged. It needs its own proof, because it can be false when the statement is true.`, at: "N1.9.2" },
     { term: "Coprime", def: String.raw`Another word for relatively prime.`, at: "N1.3:def-coprime", card: "consecutive-coprime" },
@@ -231,17 +231,17 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Divides", def: String.raw`$a$ divides $b$ if $b=ak$ for an integer $k$. We write $a\mid b$.`, at: "N1.1:def-div" },
     { term: "Divisor", def: String.raw`A positive integer that divides $n$. "Factor" means the same.`, at: "N1.1:def-div" },
     { term: "Divisor pair", def: String.raw`Two divisors with the product $n$. One of them is at most $\sqrt n$.`, at: ["N1.2.1", "N1.4.1"] },
-    { term: "Euclidean algorithm", def: String.raw`Repeated division with remainder. The last remainder that isn't $0$ is the gcd.`, at: "N1.3:thm-euclid", card: "euclidean-algorithm" },
+    { term: "Euclidean algorithm", def: String.raw`Repeated division with remainder. The last remainder that is not $0$ is the gcd.`, at: "N1.3:thm-euclid", card: "euclidean-algorithm" },
     { term: "Euclid's lemma", def: String.raw`If a prime divides a product, it divides one of the factors.`, at: "N1.3:thm-lemma", card: "euclids-lemma" },
     { term: "Even", def: String.raw`A multiple of $2$. The number $0$ is even.`, at: "N1.1:def-par" },
-    { term: "Exponent of a prime", def: String.raw`How often a prime $p$ occurs in the prime factorization of $n$, written $v_p(n)$. It is $0$ if $p$ doesn't divide $n$.`, at: "N1.4:def-val", card: "p-adic-valuation" },
+    { term: "Exponent of a prime", def: String.raw`How often a prime $p$ occurs in the prime factorization of $n$, written $v_p(n)$. It is $0$ if $p$ does not divide $n$.`, at: "N1.4:def-val", card: "p-adic-valuation" },
     { term: "Factorial", def: String.raw`The product $n!=1\cdot2\cdot3\cdots n$.`, at: "N1.4.3", card: "legendres-formula" },
     { term: "Family of solutions", def: String.raw`All solutions of an equation, described with a parameter that runs through the integers.`, at: "N1.8:thm-family" },
     { term: "Floor", def: String.raw`The largest integer that is at most $x$, written $\lfloor x\rfloor$.`, at: ["N1.1:def-floor", "N1.6.1"], card: "floor-multiples" },
     { term: "Greatest common divisor", def: String.raw`The largest number that divides all the given numbers, for short the gcd.`, at: "N1.3:def-gcd", card: "gcd-lcm-product" },
     { term: "Integer", def: String.raw`A whole number: positive, negative or $0$.`, at: "N1.1.1" },
     { term: "Inverse", def: String.raw`A number whose product with $a$ is congruent to $1$ modulo $m$. It exists exactly when $a$ and $m$ are relatively prime.`, at: "N1.7.3", card: "modular-inverse" },
-    { term: "Irrational", def: String.raw`A real number that isn't a fraction of two integers, for example $\sqrt2$.`, at: "N1.6:def-rat" },
+    { term: "Irrational", def: String.raw`A real number that is not a fraction of two integers, for example $\sqrt2$.`, at: "N1.6:def-rat" },
     { term: "Least common multiple", def: String.raw`The smallest positive number that is a multiple of all the given numbers, for short the lcm.`, at: "N1.3:def-gcd", card: "gcd-lcm-product" },
     { term: "Legendre's formula", def: String.raw`The exponent of a prime $p$ in $n!$ is $\lfloor\frac np\rfloor+\lfloor\frac n{p^2}\rfloor+\cdots$`, at: "N1.4:thm-legendre", card: "legendres-formula" },
     { term: "Linear combination", def: String.raw`A number of the form $ax+by$ with integers $x$ and $y$.`, at: "N1.3:thm-comb" },
@@ -249,7 +249,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Lowest terms", def: String.raw`A fraction whose numerator and denominator are relatively prime.`, at: "N1.3.4" },
     { term: "Modulus", def: String.raw`The number $m$ in a congruence modulo $m$.`, at: "N1.7:def-cong" },
     { term: "Multiple", def: String.raw`$b$ is a multiple of $a$ if $a$ divides $b$. The number $0$ is a multiple of every integer.`, at: "N1.1:def-div" },
-    { term: "Necessary condition", def: String.raw`A condition that every solution satisfies. It can exclude numbers, but it doesn't prove that one works.`, at: "N1.9:def-necessary" },
+    { term: "Necessary condition", def: String.raw`A condition that every solution satisfies. It can exclude numbers, but it does not prove that one works.`, at: "N1.9:def-necessary" },
     { term: "Odd", def: String.raw`Not a multiple of $2$, so of the form $2k+1$.`, at: "N1.1:def-par" },
     { term: "Pairwise relatively prime", def: String.raw`Several numbers of which any two are relatively prime.`, at: "N1.3.4" },
     { term: "Palindrome", def: String.raw`A number that reads the same from both sides, like $1331$.`, at: ["N1.5.2", "N1.9.2"] },
@@ -272,7 +272,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Repeating decimal", def: String.raw`A decimal in which a block of digits repeats without end.`, at: "N1.5:thm-rep", card: "repeating-decimals" },
     { term: "Residue class", def: String.raw`All integers that leave the same remainder on division by $m$.`, at: ["N1.1.2", "N1.7.1"] },
     { term: "Sieve of Eratosthenes", def: String.raw`A way to list the primes: cross out the multiples of each prime, one prime after the other.`, at: "N1.2.1" },
-    { term: "Sufficient condition", def: String.raw`A condition that guarantees a solution. There may be solutions that don't satisfy it.`, at: "N1.9:def-necessary" },
+    { term: "Sufficient condition", def: String.raw`A condition that guarantees a solution. There may be solutions that do not satisfy it.`, at: "N1.9:def-necessary" },
     { term: "Terminating decimal", def: String.raw`A decimal with finitely many digits. In lowest terms the denominator has only the primes $2$ and $5$.`, at: "N1.5:thm-term", card: "terminating-decimals" },
     { term: "Trailing zeros", def: String.raw`The zeros at the end of a number. Their number is the exponent of $10$.`, at: ["N1.4.3", "N1.4.5"], card: "trailing-zeros" },
     { term: "Units digit", def: String.raw`The last digit of a number, which is its remainder on division by $10$.`, at: "N1.7.5", card: "last-digit-patterns" }
@@ -290,7 +290,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "bounds", at: ["N1.6.4", "N1.8.3", "N1.8.5"] },
     { term: "calendar and days of the week", find: String.raw`days? of the week|weekday|Monday|Friday` },
     { term: "candidates, testing", at: ["N1.9.2"] },
-    { term: "cancelling in a congruence", at: ["N1.7.3"] },
+    { term: "canceling in a congruence", at: ["N1.7.3"] },
     { term: "carries", at: ["N1.5.1", "N1.5.2", "N1.6.3"] },
     { term: "casework", at: ["N1.9.3"] },
     { term: "ceiling", find: String.raw`ceiling` },
@@ -412,7 +412,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "unique factorization", see: "Fundamental Theorem of Arithmetic" },
     { term: "unit fractions", find: String.raw`unit fractions?|thm-largest` },
     { term: "units digit", at: ["N1.7.5"] },
-    { term: "unreachable amounts", find: String.raw`can't be (paid|made|reached)|cannot be (paid|made|reached)|largest (amount|number|score)` },
+    { term: "unreachable amounts", find: String.raw`cannot be (paid|made|reached)|cannot be (paid|made|reached)|largest (amount|number|score)` },
     { term: "whole part", see: "floor" }
   ]
 };

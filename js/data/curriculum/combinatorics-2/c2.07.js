@@ -301,11 +301,11 @@ Distinct objects in unlabeled groups is not stars and bars, which is for identic
 
 {{item:p-amc820}}
 
-{{item:p-aime00}}
-
 {{item:p-amc13}}
 
-{{item:p-amc26}}`
+{{item:p-amc26}}
+
+{{item:p-aime00}}`
     }
   },
   close: {

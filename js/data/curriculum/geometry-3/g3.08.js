@@ -891,6 +891,7 @@ $$\begin{aligned}\prod_{i\ne j}(\omega^i-\omega^j)&=\prod_i5\omega^{4i}=5^5\,\om
     "p-amc11": {
       kind: "practice",
       slug: "2011-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`As a quadratic in $z^4$,
 $$P(z)=(z^4-1)\bigl(z^4+(2+\sqrt3)^2\bigr).$$
@@ -1051,6 +1052,7 @@ Then $z^4=125(1+2i)^2=-375+500i$, so $c+d=\boxed{125}$. The condition $b>0$ pick
     "r-amc19": {
       kind: "practice",
       slug: "2019-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`The numbers $1$, $\omega$, $\omega^2$ are three unit vectors at $120^\circ$ to each other. Adding the segments from $0$ to $1$ and from $0$ to $\omega$ gives a rhombus with angle $120^\circ$; adding the third segment sweeps it into a regular hexagon of side $1$ ({{ref:fig:ramc19}}). Its area is $6\cdot\tfrac{\sqrt3}4=\tfrac32\sqrt3$, choice $\boxed{\text{(C)}}$.
 

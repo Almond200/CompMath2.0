@@ -35,7 +35,7 @@ assert [p in A for p in sols] == [True, False, True, False, True]   # the chains
 # ---- hyper ----
 br = [(math.sqrt(7 + 2 * y * y), y) for y in [-4 + k * 14.2 / 400 for k in range(401)]]
 assert all(abs(x * x - 2 * y * y - 7) < 1e-9 for x, y in br)
-f = Fig("hyper", "The right branch of the hyperbola x squared minus 2 y squared equals 7, opening to the right, for y from -4 to 10. Five lattice points on it are marked: (5, -3), (3, -1), (3, 1), (5, 3) and (13, 9). The points (5, -3), (3, 1) and (13, 9) are ringed in the book's colour: one chain, each obtained from the previous one by multiplying by 3 + 2 root 2. The points (3, -1) and (5, 3) are ringed in orange: the second chain. Going up the branch the two chains alternate",
+f = Fig("hyper", "The right branch of the hyperbola x squared minus 2 y squared equals 7, opening to the right, for y from -4 to 10. Five lattice points on it are marked: (5, -3), (3, -1), (3, 1), (5, 3) and (13, 9). The points (5, -3), (3, 1) and (13, 9) are ringed in the book's color: one chain, each obtained from the previous one by multiplying by 3 + 2 root 2. The points (3, -1) and (5, 3) are ringed in orange: the second chain. Going up the branch the two chains alternate",
         "The solutions of $x^2-2y^2=7$ with $-3\\le y\\le9$. Orange rings: the chain of $3-\\sqrt2$, with $(3,-1)\\to(5,3)$ under multiplication by $3+2\\sqrt2$. The other rings: the chain of $3+\\sqrt2$, with $(5,-3)\\to(3,1)\\to(13,9)$. The two chains alternate along the branch.",
         (-1.5, 16, -5.2, 11), width=440)
 f.arrow((0, 0), (16, 0)); f.arrow((0, -5), (0, 11))
@@ -59,7 +59,7 @@ for k in range(0, 3):                                                # one membe
     assert sorted(inw) == ["key", "key2"], (k, inw)
 seeds = [p for u, p, _ in pos if 0 <= u < 1]
 assert seeds == [(3, -1), (3, 1)]                                    # 3 - sqrt2 and 3 + sqrt2
-f = Fig("orbit", "A horizontal number line on a logarithmic scale, with marks at 1, epsilon, epsilon squared and epsilon cubed, where epsilon is 3 + 2 root 2, about 5.83, equally spaced. The solutions of x squared minus 2 y squared equals 7 are dots on the line: (5, -3) just below 1; (3, -1) and (3, 1) between 1 and epsilon; (5, 3) and (13, 9) between epsilon and epsilon squared; (27, 19) and (75, 53) between epsilon squared and epsilon cubed. Orange rings mark the chain of 3 - root 2 and rings in the book's colour the chain of 3 + root 2: each window between consecutive marks holds one dot of each chain",
+f = Fig("orbit", "A horizontal number line on a logarithmic scale, with marks at 1, epsilon, epsilon squared and epsilon cubed, where epsilon is 3 + 2 root 2, about 5.83, equally spaced. The solutions of x squared minus 2 y squared equals 7 are dots on the line: (5, -3) just below 1; (3, -1) and (3, 1) between 1 and epsilon; (5, 3) and (13, 9) between epsilon and epsilon squared; (27, 19) and (75, 53) between epsilon squared and epsilon cubed. Orange rings mark the chain of 3 - root 2 and rings in the book's color the chain of 3 + root 2: each window between consecutive marks holds one dot of each chain",
         "The positive solutions of $x^2-2y^2=7$, ringed by chain, placed at $\\log_\\varepsilon(x+y\\sqrt2)$ with $\\varepsilon=3+2\\sqrt2$. Multiplying by $\\varepsilon$ moves one window to the right. Each window $\\left[\\varepsilon^k,\\varepsilon^{k+1}\\right)$ holds one member of each chain; the seeds are the two in $[1,\\varepsilon)$.",
         (-0.55, 3.25, -0.55, 0.55), width=520)
 f.arrow((-0.45, 0), (3.2, 0))

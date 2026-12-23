@@ -534,6 +534,7 @@ Setting this equal to $1$ gives $1-\frac c3=\frac{10}9-\frac{2c}3$, so $c=\boxed
     "p-ahsme64": {
       kind: "practice",
       slug: "1964-ahsme-34",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Multiply by $1-i$ and subtract:
 $$(1-i)s=\left(1+i+\dots+i^n\right)-(n+1)i^{n+1}.$$
@@ -552,6 +553,7 @@ Here $z$ has modulus $1$ and argument $45^\circ$, so $z^{14}$ has argument $630^
     "p-ahsme84": {
       kind: "practice",
       slug: "1984-ahsme-30",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$w^9=1$ and $w\ne1$. Let $S=w+2w^2+\dots+9w^9$. Then
 $$\begin{aligned}(1-w)S&=\left(w+w^2+\dots+w^9\right)-9w^{10}\\&=-9w.\end{aligned}$$
@@ -665,18 +667,21 @@ __Add.__ $S_9=2S_8+144i=-352-128i+144i=-352+16i$, so $|p|+|q|=\boxed{368}$.`
     "p-cst07": {
       kind: "practice",
       slug: "2007-columbus-state-tournament-48",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Let $P(x)=\left(1+2x+3x^2-4x^3\right)^9$. The coefficients of the even powers add to $\dfrac{P(1)+P(-1)}2$. Here $P(1)=2^9=512$ and $P(-1)=(1-2+3+4)^9=6^9=10077696$. The mean is $5039104$, choice $\boxed{\text{(D)}}$.`
     },
     "p-ahsme66": {
       kind: "practice",
       slug: "1966-ahsme-36",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`With $P(x)=\left(1+x+x^2\right)^n$, the sum is $\dfrac{P(1)+P(-1)}2=\dfrac{3^n+1}2$, choice $\boxed{\text{(E)}}$.`
     },
     "p-ahsme77": {
       kind: "practice",
       slug: "1977-ahsme-16",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The factor $i^n$ and the cosine both have period $4$ in $n$. For $n=0,1,2,3$ the cosines are $\frac{\sqrt2}2$ times $1,-1,-1,1$, so the products are $\frac{\sqrt2}2$ times
 $$1,\ -i,\ (-1)(-1)=1,\ (-i)(1)=-i.$$
@@ -691,6 +696,7 @@ So every even $n$ gives $\frac{\sqrt2}2$ and every odd $n$ gives $-\frac{\sqrt2}
     "p-amc17": {
       kind: "practice",
       slug: "2017-amc-12a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       hints: [String.raw`What do the moduli alone say about how often each kind of vertex is chosen?`],
       solution: String.raw`__Moduli.__ Two vertices have modulus $\sqrt2$, and four have modulus $\frac1{\sqrt8}\cdot\sqrt2=\frac12$. If $m$ choices are of the first kind, $|P|=2^{m/2}\cdot2^{-(12-m)}$, which is $1$ only when $\frac m2=12-m$, so $m=8$.
@@ -757,6 +763,7 @@ __Length.__ $\ell=\frac{4\pi}3+2\sqrt{35}$. Here $\frac{4\pi}3$ is between $4.18
     "p-utah17": {
       kind: "practice",
       slug: "2017-utah-state-math-contest-senior-12",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`If $|z|=1$ and $w=\frac1{1+z}$, then $z=\frac1w-1=\frac{1-w}w$, so $|1-w|=|w|$ and $\operatorname{Re}w=\frac12$. So $c$ is always $\frac12$, choice $\boxed{\text{(A)}}$.`
     },
@@ -775,6 +782,7 @@ __The region.__ Turning all three numbers together turns the sum, so the set is 
     "p-amc22": {
       kind: "practice",
       slug: "2022-amc-12a-22",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`__The four points.__ If the roots were real, all four points would lie on the real axis. So $z_1=x+iy$ and $z_2=x-iy$ with $y>0$ and $x^2+y^2=10$. Then $\frac1{z_1}=\frac{\bar z_1}{10}$, and the reciprocals are $\frac{x\mp iy}{10}$.
 
@@ -822,7 +830,7 @@ __By a recurrence.__ The multipliers are the roots of $(x-2)\left(x^2-x+1\right)
     "e-own-avg": {
       kind: "example",
       title: "Averages that never settle",
-      problem: String.raw`Four numbers stand on a circle. In each step every number is replaced by the average of its two neighbours, all at once. Starting from $8,0,0,0$, what is the list after $100$ steps? For which starting lists do the numbers approach a common value?`,
+      problem: String.raw`Four numbers stand on a circle. In each step every number is replaced by the average of its two neighbors, all at once. Starting from $8,0,0,0$, what is the list after $100$ steps? For which starting lists do the numbers approach a common value?`,
       solution: String.raw`__Multipliers.__ $C(x)=\frac12\left(x+x^3\right)$, and at $x=1,i,-1,-i$ it takes the values $1,0,-1,0$. Two of the four modes disappear after a single step.
 
 __The list.__ The start has $b_r=\frac84=2$ for every $r$. After $t\ge1$ steps, position $j$ holds $2\cdot1^t+2(-1)^t(-1)^j$. For $t=100$ the list is $\boxed{4,0,4,0}$.
@@ -833,13 +841,14 @@ On a cycle with an odd number of places, $-1$ is not among the multipliers $\cos
     },
     "c-hex": {
       kind: "checkpoint",
-      q: String.raw`Six numbers stand on a circle, and each is replaced by the average of its two neighbours. How many different multipliers do the six modes have?`,
+      q: String.raw`Six numbers stand on a circle, and each is replaced by the average of its two neighbors. How many different multipliers do the six modes have?`,
       answer: "4",
       solution: String.raw`The multiplier of mode $r$ is $\frac12\left(\zeta^r+\zeta^{-r}\right)=\cos\frac{2\pi r}6$. For $r=0,\dots,5$ these are $1,\frac12,-\frac12,-1,-\frac12,\frac12$: four different values.`
     },
     "p-ahsme80": {
       kind: "practice",
       slug: "1980-ahsme-13",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Each move is the previous one turned by $90^\circ$ and halved, that is, multiplied by $\frac i2$. The moves form a geometric series starting with $1$, and $\left|\frac i2\right|<1$, so the positions approach
 $$\frac1{1-\frac i2}=\frac2{2-i}=\frac{2(2+i)}5=\frac45+\frac25i,$$
@@ -859,7 +868,7 @@ __Finish.__ $a_{32}+b_{32}i\equiv(3+i)(3+i)(3-i)=10(3+i)=30+10i$. So $r=30$, $s=
     },
     "p-own-walk": {
       kind: "practice",
-      problem: String.raw`A bug starts at a vertex $A$ of a regular pentagon. In each move it goes along a side to one of the two neighbouring vertices. How many sequences of ten moves end at $A$?`,
+      problem: String.raw`A bug starts at a vertex $A$ of a regular pentagon. In each move it goes along a side to one of the two neighboring vertices. How many sequences of ten moves end at $A$?`,
       answer: "254",
       solution: String.raw`__Modes.__ Let $u_j$ be the number of ways to be at vertex $j$. Each move replaces $u_j$ by $u_{j-1}+u_{j+1}$, so mode $r$ has the multiplier $2\cos\frac{2\pi r}5$. The start $1,0,0,0,0$ has every $b_r=\frac15$, so the count is
 $$\frac15\sum_{r=0}^4\left(2\cos\frac{2\pi r}5\right)^{10}=\frac{2^{10}+2\left(\beta^{10}+\gamma^{10}\right)}5,$$
@@ -880,6 +889,7 @@ __By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bu
     "r-ahsme87": {
       kind: "practice",
       slug: "1987-ahsme-28",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`The roots have modulus $1$, so $\frac1z=\bar z$ for each. The sum of the reciprocals is the conjugate of the sum of the roots, which is $-a$. Since $a$ is real, the sum is $-a$, choice $\boxed{\text{(D)}}$.`
     },

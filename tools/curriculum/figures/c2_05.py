@@ -170,7 +170,7 @@ keep(f)
 # ---- Added in the diagram pass (2026-12-13): the remaining visual problems of C2.5 ----
 from fractions import Fraction as Fr
 def cell_text(f, p, text, size=18, italic=False):
-    """Text centred on the point p (a cell's centre)."""
+    """Text centered on the point p (a cell's center)."""
     x, y = f.X(p); f.free(x, y + size * 0.32, text, size=size, italic=italic)
 def cross(f, p, h=0.11, role="key2"):
     f.seg((p[0] - h, p[1] - h), (p[0] + h, p[1] + h), role); f.seg((p[0] - h, p[1] + h), (p[0] + h, p[1] - h), role)

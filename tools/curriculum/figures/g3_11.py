@@ -158,7 +158,7 @@ lab(f, vw, ((oct8[0], "A", -30), (oct8[3], "D", 160), (Vx, "V", 90), (A3(0, 0, 0
 s_ = 1.0; Pp = A3(0.7, 1.35, 0.95)
 cube = [A3(i, j, k) for i in (0, 1) for j in (0, 1) for k in (0, 1)]
 vw = View(-58, 22)
-f = fig3("aime21", "A cube with vertex A, its neighbours B, C, D, the opposite vertex G, and a point P outside joined to all five",
+f = fig3("aime21", "A cube with vertex A, its neighbors B, C, D, the opposite vertex G, and a point P outside joined to all five",
          "With $A$ at the origin, $BP^2+CP^2+DP^2-GP^2=2\\,AP^2$, because the terms in the edge length cancel.",
          cube + [Pp], vw, width=320)
 solid(f, vw, cube)

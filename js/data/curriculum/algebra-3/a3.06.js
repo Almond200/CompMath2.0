@@ -40,7 +40,7 @@ $$x_n=P_n\left(x_0+\sum_{k=0}^{n-1}\frac{d_k}{P_{k+1}}\right).$$
 
 __Proof.__ Divide the recurrence by $P_{n+1}=c_nP_n$: $\dfrac{x_{n+1}}{P_{n+1}}=\dfrac{x_n}{P_n}+\dfrac{d_n}{P_{n+1}}$. The new sequence changes by a known amount at each step, so it telescopes.
 
-In practice one rarely writes $P_n$. Look at the two neighbouring coefficients and divide by whatever makes them match. In $na_{n+1}=(n+1)a_n+\cdots$, dividing by $n(n+1)$ gives $\dfrac{a_{n+1}}{n+1}$ on one side and $\dfrac{a_n}n$ on the other: the same expression at neighbouring indices.
+In practice one rarely writes $P_n$. Look at the two neighboring coefficients and divide by whatever makes them match. In $na_{n+1}=(n+1)a_n+\cdots$, dividing by $n(n+1)$ gives $\dfrac{a_{n+1}}{n+1}$ on one side and $\dfrac{a_n}n$ on the other: the same expression at neighboring indices.
 
 {{item:e-own-norm}}
 
@@ -122,18 +122,18 @@ When a sequence is known to be $Ax^n+By^n$, it obeys a recurrence of order $2$ w
 {{item:p-cmimc22}}` },
     "A3.6.3": { body: String.raw`### Substitutions that linearize
 
-Many nonlinear recurrences hide a linear one. Multiplying through by the denominator may show that a product of neighbours changes by a constant. Dividing by the previous term may show that a ratio does. A product rule such as $a_{n+2}=a_na_{n+1}$ becomes linear after taking logarithms, or after writing every term as a power of the first two. A quadratic rule may be squaring in disguise, as in Section A3.5.3.
+Many nonlinear recurrences hide a linear one. Multiplying through by the denominator may show that a product of neighbors changes by a constant. Dividing by the previous term may show that a ratio does. A product rule such as $a_{n+2}=a_na_{n+1}$ becomes linear after taking logarithms, or after writing every term as a power of the first two. A quadratic rule may be squaring in disguise, as in Section A3.5.3.
 
 {{item:e-lehigh18}}
 
-### A conserved relation between neighbours
+### A conserved relation between neighbors
 
 Suppose that every pair of consecutive terms satisfies the same symmetric quadratic relation
 $$a_{n+1}^2-c\,a_na_{n+1}+a_n^2=k.$$
 Fix $n$. The relation at the pair $(a_{n-1},a_n)$ and at the pair $(a_n,a_{n+1})$ says that both $a_{n-1}$ and $a_{n+1}$ are roots of
 $$t^2-c\,a_nt+\left(a_n^2-k\right)=0.$$
 
-:::theorem neighbours | Two neighbours as two roots | conserved quadratic relation
+:::theorem neighbors | Two neighbors as two roots | conserved quadratic relation
 If consecutive terms satisfy $a_{n+1}^2-c\,a_na_{n+1}+a_n^2=k$ and $a_{n-1}\ne a_{n+1}$, then
 $$\begin{gathered}a_{n+1}+a_{n-1}=c\,a_n\\\text{and}\quad a_{n+1}a_{n-1}=a_n^2-k.\end{gathered}$$
 :::
@@ -264,7 +264,7 @@ The coefficient of a growing mode depends on the starting values, and one choice
 - __Normalizing.__ Dividing $x_{n+1}=c_nx_n+d_n$ by the product of the multipliers turns it into a telescoping sum ({{ref:normalize}}). A multiplier $0$ restarts the sequence from a forced value.
 - __Shifts.__ $(E-r)$ lowers the degree of the polynomial in $r^nP(n)$ ({{ref:shift}}), so a root of multiplicity $m$ allows $r^n,\ldots,n^{m-1}r^n$. A solution is determined by its first $k$ terms.
 - __Agreement.__ Sequences killed by $p$ and $q$ from the first term agree forever once they agree on $\deg p+\deg q$ terms ({{ref:agree}}), and that number cannot be lowered.
-- __Linearizing.__ Products, ratios and logarithms of terms can obey linear rules; a symmetric quadratic relation between neighbours gives $a_{n+1}+a_{n-1}=c\,a_n$ when the neighbours differ ({{ref:neighbours}}).
+- __Linearizing.__ Products, ratios and logarithms of terms can obey linear rules; a symmetric quadratic relation between neighbors gives $a_{n+1}+a_{n-1}=c\,a_n$ when the neighbors differ ({{ref:neighbors}}).
 - __Repetition.__ Finite states repeat, from the start when the update is invertible ({{ref:repeat}}). A repeated term is not a repeated state.
 - __Generating functions.__ The reduced denominator gives the least order of a recurrence, and the numerator decides where it starts ({{ref:least-order}}).
 - __Convergence.__ A fixed point is not enough; a contraction or dying modes are.
@@ -273,7 +273,7 @@ The coefficient of a growing mode depends on the starting values, and one choice
 
 - A coefficient that changes with $n$: divide by the product of multipliers.
 - A rule that uses every earlier term: subtract the rule at the previous index.
-- A square root in a recurrence: square it, look for a relation symmetric in neighbours.
+- A square root in a recurrence: square it, look for a relation symmetric in neighbors.
 - A recurrence modulo $m$: the state, its number of values, and whether the update can be reversed.
 - A sum of $a_nx^n$ for a recurrent sequence: the generating function at a number.
 
@@ -304,10 +304,10 @@ Chapter A3.7 sums and multiplies along recurrent sequences, using telescoping li
     },
     "e-own-norm": {
       kind: "example",
-      title: "Matching neighbouring coefficients",
+      title: "Matching neighboring coefficients",
       answer: "100",
       problem: String.raw`A sequence has $a_1=1$ and $na_{n+1}=(n+1)a_n+n(n+1)$ for every $n\ge1$. Find $a_{10}$.`,
-      solution: String.raw`__Match the neighbours.__ Divide by $n(n+1)$:
+      solution: String.raw`__Match the neighbors.__ Divide by $n(n+1)$:
 $$\frac{a_{n+1}}{n+1}=\frac{a_n}n+1.$$
 So $\dfrac{a_n}n$ increases by $1$ at each step. (This is {{ref:normalize}} with $c_n=\frac{n+1}n$, whose products are $P_n=n$.)
 
@@ -333,8 +333,9 @@ __All solutions.__ Every solution is $2k-2+\dfrac C{2^k}$. At $k=2$, $2=2+\dfrac
     "p-ahsme95": {
       kind: "practice",
       slug: "1995-ahsme-27",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
-      solution: String.raw`__A recurrence for the row sums.__ Each interior entry of row $n$ is the sum of two neighbours in row $n-1$, so the interior entries add to twice $f(n-1)$ minus the two ends of row $n-1$, which are $n-2$ each. The two ends of row $n$ add $2(n-1)$. So
+      solution: String.raw`__A recurrence for the row sums.__ Each interior entry of row $n$ is the sum of two neighbors in row $n-1$, so the interior entries add to twice $f(n-1)$ minus the two ends of row $n-1$, which are $n-2$ each. The two ends of row $n$ add $2(n-1)$. So
 $$\begin{aligned}f(n)&=2f(n-1)-2(n-2)+2(n-1)\\&=2f(n-1)+2.\end{aligned}$$
 __Solve.__ $f(n)+2=2\bigl(f(n-1)+2\bigr)$ and $f(1)=0$, so $f(n)=2^n-2$.
 
@@ -350,11 +351,12 @@ __The remainder.__ $2^{100}\equiv0\pmod4$, and $2^{20}=(2^{10})^2\equiv(-1)^2=1\
     "p-amc08": {
       kind: "practice",
       slug: "2008-amc-12b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       hints: [String.raw`What equation says that $B_n$ lies on the curve, and how does it compare with the one for $B_{n+1}$?`],
       solution: String.raw`__The equations.__ Let $A_n=(x_n,0)$ and let $s_n=x_n-x_{n-1}$ be the side of the $n$th triangle. Its top vertex is $B_n=\left(x_{n-1}+\frac{s_n}2,\ \frac{\sqrt3}2s_n\right)$, on $y=\sqrt x$, so
 $$\tfrac34s_n^2=x_{n-1}+\tfrac12s_n.$$
-__Subtract neighbours.__ The same equation for $n+1$ minus this one, using $x_n-x_{n-1}=s_n$, gives
+__Subtract neighbors.__ The same equation for $n+1$ minus this one, using $x_n-x_{n-1}=s_n$, gives
 $$\tfrac34\left(s_{n+1}^2-s_n^2\right)=\tfrac12\left(s_n+s_{n+1}\right).$$
 Divide by $s_n+s_{n+1}>0$: $s_{n+1}-s_n=\frac23$. The first equation at $n=1$, with $x_0=0$, gives $s_1=\frac23$. So $s_n=\frac{2n}3$ and $A_0A_n=x_n=\frac{n(n+1)}3$. {{ref:fig:amc08}} shows the first four triangles.
 
@@ -367,7 +369,7 @@ $\frac{n(n+1)}3\ge100$ means $n(n+1)\ge300$: $16\cdot17=272$ is too small and $1
       slug: "2021-mmaths-individual-5",
       answer: "2022",
       hints: [String.raw`How do the rules for $a_{n-1}$ and $a_n$ compare, and from which $n$ on do both hold?`],
-      solution: String.raw`__Subtract neighbours.__ For $n\ge3$ both $a_n=\sum_{k=1}^{n-1}(n-k)a_k$ and $a_{n-1}=\sum_{k=1}^{n-2}(n-1-k)a_k$ hold, and subtracting leaves
+      solution: String.raw`__Subtract neighbors.__ For $n\ge3$ both $a_n=\sum_{k=1}^{n-1}(n-k)a_k$ and $a_{n-1}=\sum_{k=1}^{n-2}(n-1-k)a_k$ hold, and subtracting leaves
 $$a_n-a_{n-1}=a_{n-1}+\sum_{k=1}^{n-2}a_k=b_{n-1}.$$
 At $n=2$ this fails: $a_2=a_1=1$, but $b_1=1$.
 
@@ -420,12 +422,14 @@ __The next term.__ $s_5=-14\cdot42+38\cdot16=-588+608=\boxed{20}$.`
     "p-ahsme92": {
       kind: "practice",
       slug: "1992-ahsme-18",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`Every term is a combination of the first two: $a_7=5a_1+8a_2=120$ and $a_8=8a_1+13a_2$. Here $a_1=\dfrac{120-8a_2}5$ must be a positive integer, so $a_2$ is $5$ or $10$; $a_2=5$ gives $a_1=16>a_2$, so $a_2=10$ and $a_1=8$. Then $a_8=64+130=194$, choice $\boxed{\text{(D)}}$.`
     },
     "p-amc13": {
       kind: "practice",
       slug: "2013-amc-10b-21",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`With first terms $a\le b$, the seventh term is $N=5a+8b$. Two sequences with $a<a'$ need $5a+8b=5a'+8b'$, so $5(a'-a)=8(b-b')$: then $a'-a$ is a multiple of $8$ and $b-b'$ the same multiple of $5$. The smallest case is $a'=a+8$, $b'=b-5$, and $a'\le b'$ needs $b\ge a+13$. The least $N$ comes from $a=0$, $b=13$: $N=104$, choice $\boxed{\text{(C)}}$ (the sequences start $0,13$ and $8,8$).`
     },
@@ -468,7 +472,7 @@ __The first zero.__ As long as $p_k\ne0$, both $a_k$ and $a_{k-1}$ are nonzero, 
 $$a_{n+1}^2-5a_na_{n+1}+a_n^2=1.$$
 The square root is positive, so $a_{n+1}>\frac52a_n>a_n$: the sequence increases, and $a_{n+1}$ is the larger root of $t^2-5a_nt+a_n^2-1$.
 
-__A linear recurrence.__ The relation is symmetric, so for $n\ge2$ both $a_{n-1}$ and $a_{n+1}$ are roots of that quadratic, and they differ because the sequence increases. By {{ref:neighbours}}, $a_{n+1}=5a_n-a_{n-1}$ and $a_{n-1}a_{n+1}=a_n^2-1$. Running backwards, the smaller root at $n=1$ is $a_0=1$ (since $a_2=24$ and $1\cdot24=5^2-1$); so with $a_0=1$ the recurrence holds from $n=1$ on.
+__A linear recurrence.__ The relation is symmetric, so for $n\ge2$ both $a_{n-1}$ and $a_{n+1}$ are roots of that quadratic, and they differ because the sequence increases. By {{ref:neighbors}}, $a_{n+1}=5a_n-a_{n-1}$ and $a_{n-1}a_{n+1}=a_n^2-1$. Running backwards, the smaller root at $n=1$ is $a_0=1$ (since $a_2=24$ and $1\cdot24=5^2-1$); so with $a_0=1$ the recurrence holds from $n=1$ on.
 
 __Telescope.__ Using $a_n^2-a_{n-1}a_{n+1}=1$,
 $$\frac1{a_na_{n+1}}=\frac{a_n^2-a_{n-1}a_{n+1}}{a_na_{n+1}}=\frac{a_n}{a_{n+1}}-\frac{a_{n-1}}{a_n}.$$
@@ -487,12 +491,14 @@ Guessing the limiting ratio from $r=5-\frac1r$ alone would leave open which root
     "p-amc8": {
       kind: "practice",
       slug: "2023-amc-8-22",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`With first terms $a$ and $b$, the terms are $a$, $b$, $ab$, $ab^2$, $a^2b^3$, $a^3b^5$: the exponents follow the Fibonacci rule. Now $a^3b^5=4000=2^5\cdot5^3$. A factor $5$ in $b$ would put $5^5$ in the product, so $b$ is a power of $2$, and $b^5$ dividing $2^5$ forces $b=1$ or $b=2$. With $b=1$, $a^3=4000$ is not a cube; with $b=2$, $a^3=125$ and $a=5$, choice $\boxed{\text{(D)}}$.`
     },
     "p-umd19": {
       kind: "practice",
       slug: "2019-umd-hsmc-part-i-21",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       hints: [String.raw`Which shift of $a_n$ removes the linear term from the rule?`],
       solution: String.raw`__Complete the square.__ $a_{n-1}^2+a_{n-1}=\left(a_{n-1}+\frac12\right)^2-\frac14$, so $b_n=a_n+\frac12$ satisfies $b_n=b_{n-1}^2-2$, with $b_1=\frac52=2+\frac12$.
@@ -515,7 +521,7 @@ So $\dfrac{b_{32}}{a_{32}}=\dfrac{34!}{2\cdot32!}=\dfrac{33\cdot34}2=\boxed{561}
       kind: "practice",
       slug: "2005-aime-ii-11",
       answer: "889",
-      solution: String.raw`Multiply by $a_k$: $a_{k+1}a_k=a_ka_{k-1}-3$. So the product of neighbours drops by $3$ each step, from $a_0a_1=37\cdot72=2664$. It reaches $a_{m-1}a_m=0$ when $2664-3(m-1)=0$, that is $m=889$; before that every product, and so every term, is nonzero. The answer is $\boxed{889}$.`
+      solution: String.raw`Multiply by $a_k$: $a_{k+1}a_k=a_ka_{k-1}-3$. So the product of neighbors drops by $3$ each step, from $a_0a_1=37\cdot72=2664$. It reaches $a_{m-1}a_m=0$ when $2664-3(m-1)=0$, that is $m=889$; before that every product, and so every term, is nonzero. The answer is $\boxed{889}$.`
     },
     "e-aime18": {
       kind: "example",
@@ -556,12 +562,14 @@ Both factors are negative only if $x_0,x_1<1000$, and then their product is less
     "p-ahsme89": {
       kind: "practice",
       slug: "1989-ahsme-10",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`$u_2=-\dfrac1{a+1}$, $u_3=-\dfrac1{1-\frac1{a+1}}=-\dfrac{a+1}a$ and $u_4=-\dfrac1{1-\frac{a+1}a}=a$. The map $u\mapsto-\frac1{u+1}$ has order $3$ (its matrix has $\frac{(a+d)^2}{ad-bc}=1$), so $u_n=a$ exactly when $n\equiv1\pmod3$ for a general $a$. Of the choices, $16$, choice $\boxed{\text{(C)}}$.`
     },
     "p-amc01": {
       kind: "practice",
       slug: "2001-amc-12-25",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__The period.__ The rule is $a_{n+1}=\dfrac{a_n+1}{a_{n-1}}$. From $x$, $2000$:
 $$x,\ 2000,\ \frac{2001}x,\ \frac{2001+x}{2000x},\ \frac{1+x}{2000},\ x,\ 2000,\ldots$$
@@ -692,6 +700,7 @@ __Compare.__ The values of $I$ are $14$, $7$, $35$, $33$ and $32$. Choice (C) ha
     "p-ahsme65": {
       kind: "practice",
       slug: "1965-ahsme-36",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`Each perpendicular is a leg of a right triangle whose hypotenuse is the previous perpendicular (see {{ref:fig:ahsme65}}), with the same acute angle between the lines every time, so each length is the previous one times the same ratio. That ratio is $\frac ba$. The lengths are $a,b,\frac{b^2}a,\ldots$, a geometric series with ratio $\frac ba<1$, whose sum is $\dfrac a{1-\frac ba}=\dfrac{a^2}{a-b}$, choice $\boxed{\text{(E)}}$.
 
@@ -732,6 +741,7 @@ __The limit.__ All entries tend to $N$, so the weighted sum tends to $6N$. Hence
     "r-ahsme77": {
       kind: "practice",
       slug: "1977-ahsme-13",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`If $a_1=a_2=1$, every term is $1$, a geometric progression. Conversely, if the terms are $a_1r^{n-1}$, then $a_3=a_1a_2$ gives $a_1r^2=a_1\cdot a_1r$, so $r=a_1$, and $a_4=a_2a_3$ gives $a_1r^3=a_1^2r^3$, so $a_1=1$ and then $r=1$. So the progression occurs exactly when $a_1=a_2=1$, choice $\boxed{\text{(E)}}$.`
     },

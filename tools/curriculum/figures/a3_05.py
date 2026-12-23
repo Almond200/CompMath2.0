@@ -40,7 +40,7 @@ keep(f)
 P6 = [(math.cos(math.pi / 2 - 2 * math.pi * i / 6), math.sin(math.pi / 2 - 2 * math.pi * i / 6)) for i in range(6)]
 cyc = list(range(6)); sq = {i: (i + 2) % 6 for i in cyc}
 assert sorted({frozenset((i, sq[i], sq[sq[i]])) for i in cyc}, key=min) == [frozenset({0, 2, 4}), frozenset({1, 3, 5})]
-f = Fig("square", "Six points around a circle labelled 1 to 6. Solid arrows go from each point to the next; dashed arrows go two steps, forming two triangles 1, 3, 5 and 2, 4, 6.",
+f = Fig("square", "Six points around a circle labeled 1 to 6. Solid arrows go from each point to the next; dashed arrows go two steps, forming two triangles 1, 3, 5 and 2, 4, 6.",
         r"The cycle $(1\,2\,3\,4\,5\,6)$ (solid) and its square (dashed). Two steps at a time visit $1,3,5$ and, separately, $2,4,6$: an even cycle splits into two cycles of half the length.",
         (-1.5, 1.5, -1.45, 1.45), width=260)
 for i in cyc:

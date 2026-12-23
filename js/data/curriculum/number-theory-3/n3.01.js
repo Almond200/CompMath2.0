@@ -9,13 +9,11 @@ window.MATH_CURRICULUM["number-theory-3/N3.1"] = {
 
 Five denominators are possible, so trying each one finds the fraction. The harder question is whether a second fraction could also fit, and how large the box of fractions may be before two of them share a residue. A guess is easy to make. The size condition that rules out a second fraction is proved in Section 5, together with an example where the condition fails and two fractions really do collide.
 
-The record is one of many problems in this chapter where an integer, or a fraction, is pinned down by several pieces of information modulo different numbers. Number Theory II merged single residue classes with the Chinese remainder theorem, including moduli that share a factor (N2.1.3–4). Here a condition usually allows several classes at once: a polynomial congruence has a set of roots, and a remainder condition can allow a whole list. Section 1 merges two such sets and decides which modulus to look at first. Section 2 counts the merged classes and orders a merge of three or more conditions. Section 3 handles a modulus that is itself unknown, as in "for which $d$ can $d$ divide both $n^2+1$ and $(n+1)^2+1$?" Section 4 studies factors that cannot be cancelled. Section 5 recovers a fraction from a single residue.
-
-### From the earlier chapters
-
-The chapter uses the whole of N2.1: inverses and the test for a unit (N2.1.1), the general linear congruence (N2.1.2), the Chinese remainder theorem and its construction (N2.1.3, N2.1.5), the compatibility condition for moduli that share a factor (N2.1.4), and the count of polynomial roots factor by factor (N2.1.6). Section 3 traps an unknown divisor among the divisors of a fixed number, as the reciprocal equations of N2.8.1 did, and Section 5 uses the cross-multiplication of N2.9.1.
+The record is one of many problems in this chapter where an integer, or a fraction, is pinned down by several pieces of information modulo different numbers. Number Theory II merged single residue classes with the Chinese remainder theorem, including moduli that share a factor (N2.1.3–4). Here a condition usually allows several classes at once: a polynomial congruence has a set of roots, and a remainder condition can allow a whole list. Section 1 merges two such sets and decides which modulus to look at first. Section 2 counts the merged classes and orders a merge of three or more conditions. Section 3 handles a modulus that is itself unknown, as in "for which $d$ can $d$ divide both $n^2+1$ and $(n+1)^2+1$?" Section 4 studies factors that cannot be canceled. Section 5 recovers a fraction from a single residue.
 
 ### What you need
+
+The chapter uses the whole of N2.1: inverses and the test for a unit (N2.1.1), the general linear congruence (N2.1.2), the Chinese remainder theorem and its construction (N2.1.3, N2.1.5), the compatibility condition for moduli that share a factor (N2.1.4), and the count of polynomial roots factor by factor (N2.1.6). Section 3 traps an unknown divisor among the divisors of a fixed number, as the reciprocal equations of N2.8.1 did, and Section 5 uses the cross-multiplication of N2.9.1.
 
 - A residue $k$ has an inverse modulo $m$ exactly when $\gcd(k,m)=1$ (N2.1.1).
 - $kx\equiv c\pmod m$ is solvable exactly when $\gcd(k,m)\mid c$ (N2.1.2).
@@ -175,7 +173,7 @@ because the gcd of $ha$ and $hb$ is $|h|\gcd(a,b)$. The common factor contribute
     "N3.1.4": {
       body: String.raw`A congruence can be multiplied by anything, but it can be divided, with the modulus kept, only by a unit. Dividing by a factor that shares a prime with the modulus is allowed only if the modulus is divided too, and forgetting this loses solutions or invents them.
 
-:::theorem cancel | Cancelling a factor | the modulus shrinks by the gcd
+:::theorem cancel | Canceling a factor | the modulus shrinks by the gcd
 Let $d=\gcd(k,m)$. Then
 $$ka\equiv kb\pmod m\iff a\equiv b\pmod{m/d}.$$
 Consequently $kx\equiv c\pmod m$ is solvable exactly when $d\mid c$, and then its solutions are one class modulo $m/d$, which is $d$ classes modulo $m$.
@@ -271,7 +269,7 @@ The theorem gives a sufficient condition. The bound $2AB$ is reached only by spe
 - Root sets come from testing residues or factoring modulo a prime. For prime powers, the units and the nonunits must be treated separately.
 - The modulus that leaves the fewest residues should be examined first. With three or more conditions, merge the smallest sets first and apply gcd obstructions before anything else.
 - An unknown divisor of two expressions divides every combination of them, so it divides the eliminant; each candidate must then be tested for a common root ({{ref:elim}}). A common polynomial factor makes the eliminant zero, and it must be factored out first.
-- A factor can be cancelled from a congruence only if the modulus is divided by its gcd with the factor ({{ref:cancel}}). A fraction is a residue only when its denominator is a unit, and a quotient $N/k$ is reduced modulo $m$ by reducing $N$ modulo $km$.
+- A factor can be canceled from a congruence only if the modulus is divided by its gcd with the factor ({{ref:cancel}}). A fraction is a residue only when its denominator is a unit, and a quotient $N/k$ is reduced modulo $m$ by reducing $N$ modulo $km$.
 - One residue modulo $m$ determines a fraction with $|a|\le A$ and $1\le b\le B$, $b$ prime to $m$, when $2AB<m$, and the fraction is recovered by bounding the subtracted multiple of $m$ ({{ref:recon}}).
 
 ### Signals to look for
@@ -405,6 +403,7 @@ Modulo $9$: $n(n+1)\equiv0$, and the factors are coprime, so $n\equiv0$ or $8$. 
     "p-amc26": {
       kind: "practice",
       slug: "2026-amc-12a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`For $m>1$ the number of $x$ with $1\le x<m$ and $m\mid x^2-1$ is the number of roots of $x^2\equiv1$ modulo $m$, since $x=0$ is not a root. By N2.1.6 it is the product of the counts for the prime powers in $m$: $2$ for an odd prime power, and $1$, $2$, $4$ for $2$, $4$ and $2^e$ with $e\ge3$. The count is a power of $2$, so at least $50$ means at least $64=2^6$.
 
@@ -578,24 +577,28 @@ __The values.__ For $n\ge2$ the gcd is $n+1$, which takes every integer value fr
     "p-umd21": {
       kind: "practice",
       slug: "2021-umd-hsmc-part-i-22",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Modulo $n+2$, $n+15\equiv13$, so $n+2\mid(n+15)^2$ exactly when $n+2\mid169$. With $n\ge1$, $n+2\in\{13,169\}$, so $n=11$ or $167$, and the sum is $178$: $\boxed{\textbf{(C)}}$.`
     },
     "p-ahsme56": {
       kind: "practice",
       slug: "1956-ahsme-48",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Let $d=2p-5$. Then $d$ divides $2(3p+25)-3(2p-5)=65$. Multiplying $3p+25$ by $2$ adds no new divisors here, because $d$ is odd. The quotient is positive only if $d>0$, so $d\in\{1,5,13,65\}$ and $p\in\{3,5,9,35\}$. Each works: the quotients are $34$, $8$, $4$ and $2$. $\boxed{\textbf{(B)}}$.`
     },
     "p-ahsme90": {
       kind: "practice",
       slug: "1990-ahsme-19",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`A common divisor of $N^2+7$ and $N+4$ divides $N^2+7-(N+4)(N-4)=23$. So the fraction fails to be in lowest terms exactly when $23\mid N+4$, and then $N^2+7\equiv16+7\equiv0\pmod{23}$ as well. The values $N\equiv19\pmod{23}$ in $[1,1990]$ are $19,42,\dots,19+23\cdot85=1974$, which is $86$ values: $\boxed{\textbf{(B)}}$.`
     },
     "p-ahsme85": {
       kind: "practice",
       slug: "1985-ahsme-26",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`$\gcd(n-13,\,5n+6)=\gcd(n-13,\,5\cdot13+6)=\gcd(n-13,\,71)$, so the fraction is reducible exactly when $71\mid n-13$. It must also be nonzero, so $n\ne13$, and the least positive $n$ is $13+71=84$. That is not among the listed values: $\boxed{\textbf{(E)}}$.`
     },
@@ -671,13 +674,14 @@ __Modulo $7$.__ The cubes modulo $7$ are $0$ for $y=0$, $1$ for $y=1,2,4$, and $
 
 __Modulo $289$, units.__ If $17\nmid y$, then $y^3$ is a unit, and so is any root $x$. If $x_0$ is one root, every root $x$ has $(x/x_0)^2\equiv1$, and the only square roots of $1$ modulo $17^2$ are $\pm1$ (N2.6.2). So a unit square has exactly two square roots, squaring is two-to-one on the $\varphi(289)=272$ units, and exactly $136$ of them are squares. Since $y^3=y\cdot y^2$, it is a square exactly when $y$ is. So $136$ values of $y$ give two roots each, and the units contribute $136\cdot2=272$ pairs.
 
-__Modulo $289$, nonunits.__ If $17\mid y$, then $17^3\mid y^3$, so $y^3\equiv0$ and the condition is $289\mid x^2$, that is $17\mid x$. There are $17$ choices of $y$ and $17$ of $x$, and all $289$ pairs work: here nothing can be cancelled, and a whole block of residues lies above the reduced solution $x\equiv y\equiv0\pmod{17}$.
+__Modulo $289$, nonunits.__ If $17\mid y$, then $17^3\mid y^3$, so $y^3\equiv0$ and the condition is $289\mid x^2$, that is $17\mid x$. There are $17$ choices of $y$ and $17$ of $x$, and all $289$ pairs work: here nothing can be canceled, and a whole block of residues lies above the reduced solution $x\equiv y\equiv0\pmod{17}$.
 
 __Total.__ $N(289)=272+289=561$, and the answer is $7\cdot561=\boxed{3927}$.`
     },
     "p-amc05a": {
       kind: "practice",
       slug: "2005-amc-10a-21",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$1+\dots+n=n(n+1)/2$, and
 $$\frac{6n}{n(n+1)/2}=\frac{12}{n+1}.$$
@@ -692,6 +696,7 @@ This is an integer exactly when $n+1\mid12$, so $n+1\in\{2,3,4,6,12\}$: five val
     "p-amc05b": {
       kind: "practice",
       slug: "2005-amc-10b-22",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`$\dfrac{n!}{n(n+1)/2}=\dfrac{2\,(n-1)!}{n+1}$. If $n+1$ is an odd prime $p$, then $p\nmid2\,(p-2)!$, so the quotient is not an integer. Otherwise it is: $n+1=2$ gives $1$. If $n+1=ab$ with $1<a<b$, then $a$ and $b$ are different factors of $(n-1)!$. If $n+1=q^2$ with $q$ an odd prime, then $q$ and $2q$ are factors of $(n-1)!$, as in $\frac{2\cdot7!}9=1120$, and $n+1=4$ gives $\frac{2\cdot2!}4=1$. For $n\le24$ the bad values are $n+1\in\{3,5,7,11,13,17,19,23\}$, so $24-8=16$ values work: $\boxed{\textbf{(C)}}$.`
     },
@@ -704,6 +709,7 @@ This is an integer exactly when $n+1\mid12$, so $n+1\in\{2,3,4,6,12\}$: five val
     "p-amc24": {
       kind: "practice",
       slug: "2024-amc-10b-24",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       solution: String.raw`$P(m)=\dfrac{4m+2m^2+m^4+m^8}8$, so reduce the numerator modulo $8$. For even $m=2k$ it is $8k+8k^2+16k^4+256k^8\equiv0$. For odd $m$, $m^2\equiv m^4\equiv m^8\equiv1\pmod8$, and the numerator is $4m+4=4(m+1)\equiv0$ since $m+1$ is even. So $P(m)$ is an integer for every integer $m$, and all four values are integers: $\boxed{\textbf{(E)}}$.`
     },
@@ -769,6 +775,7 @@ For $m=85=45+40$: $\tfrac59$ and $-\tfrac58$ have cross product $5\cdot8+5\cdot9
     "p-amc22": {
       kind: "practice",
       slug: "2022-amc-10b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`$S_n$ is the residue of the fraction $\tfrac17$ modulo $2^n$, and its binary digits are $x_0,\dots,x_{n-1}$. Since $7=8-1$, modulo $8^{N+1}$
 $$-\frac17=\frac1{1-8}\equiv1+8+8^2+\dots+8^{N},$$
@@ -786,7 +793,7 @@ Since $3\mid2019$ and $3\mid2022$, the sum is $0+2\cdot1+4\cdot1+8\cdot0=6$: $\b
       kind: "practice",
       slug: "2012-aime-i-10",
       answer: "170",
-      solution: String.raw`__The root set.__ $x^2\equiv256\pmod{1000}$ splits into $x^2\equiv0\pmod8$ and $x^2\equiv256\equiv6\pmod{125}$. Modulo $8$ the roots are $x\equiv0,4$, that is $x\equiv0\pmod4$: here $x^2\equiv0$ has a nonunit root set and $2$ cannot be cancelled. Modulo $125$, $6$ is a unit and $16^2=256$, so a root $x$ has $(x/16)^2\equiv1$, and the only square roots of $1$ modulo $5^3$ are $\pm1$ (N2.6.2): the roots are $\pm16$.
+      solution: String.raw`__The root set.__ $x^2\equiv256\pmod{1000}$ splits into $x^2\equiv0\pmod8$ and $x^2\equiv256\equiv6\pmod{125}$. Modulo $8$ the roots are $x\equiv0,4$, that is $x\equiv0\pmod4$: here $x^2\equiv0$ has a nonunit root set and $2$ cannot be canceled. Modulo $125$, $6$ is a unit and $16^2=256$, so a root $x$ has $(x/16)^2\equiv1$, and the only square roots of $1$ modulo $5^3$ are $\pm1$ (N2.6.2): the roots are $\pm16$.
 
 __Merge.__ $x\equiv0\pmod4$ with $x\equiv\pm16\pmod{125}$ gives $x\equiv16$ or $484\pmod{500}$, that is $x\equiv16,484,516,984\pmod{1000}$.
 
@@ -817,6 +824,7 @@ so the qualifying indices are $j=1,\ 2,\ 8,\ 18,\ 30$ (the terms $\frac{1019}{10
     "r-amc07": {
       kind: "practice",
       slug: "2007-amc-10b-25",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`The sum is $\dfrac{9a^2+14b^2}{9ab}$. If it is an integer, then $a\mid14b^2$, so $a\mid14$ since $\gcd(a,b)=1$; $b\mid9a^2$, so $b\mid9$; and $9\mid14b^2$, so $3\mid b$. Thus $a\in\{1,2,7,14\}$ and $b\in\{3,9\}$.
 

@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["number-theory-1/N1.7"] = {
 
 {{fig:ring}}
 
-Which lamp is on after $1000$ jumps? The last jump alone has a length of $2^{999}$, a number with $301$ digits. But the light doesn't care about full rounds. A jump of $8$ is the same as a jump of $1$, and a jump of $16$ is the same as a jump of $2$. So the lengths are $1,2,4,1,2,4,\dots$, as {{ref:fig:ring}} shows. Three jumps together make $1+2+4=7$ steps, and the light is back at lamp $0$. After $999=3\cdot333$ jumps it's there again, and one more jump takes it to lamp $1$.
+Which lamp is on after $1000$ jumps? The last jump alone has a length of $2^{999}$, a number with $301$ digits. But the light does not care about full rounds. A jump of $8$ is the same as a jump of $1$, and a jump of $16$ is the same as a jump of $2$. So the lengths are $1,2,4,1,2,4,\dots$, as {{ref:fig:ring}} shows. Three jumps together make $1+2+4=7$ steps, and the light is back at lamp $0$. After $999=3\cdot333$ jumps it is there again, and one more jump takes it to lamp $1$.
 
 We never needed the large numbers. Only their remainders on division by $7$ mattered. This chapter makes a method out of this. We calculate with remainders as if they were numbers, and we find out which of the usual rules still hold and which one fails.
 
@@ -50,7 +50,7 @@ __Proof.__ $m$ divides $a-b$ and $c-d$. So it divides their sum $(a+c)-(b+d)$ an
 $$ac-bd=c(a-b)+b(c-d).$$
 Both terms are multiples of $m$. If we use the rule for products again and again with $c=a$ and $d=b$, we get the powers. A polynomial with integer coefficients consists of powers, products with integers, and sums. $\square$
 
-Let's try it. What's the remainder of $1234\cdot5678$ on division by $11$? We have $1234=112\cdot11+2$ and $5678=516\cdot11+2$, so the product is congruent to $2\cdot2=4$. Or $99^{101}$ on division by $100$: here $99\equiv-1$, and so $99^{101}\equiv(-1)^{101}=-1\equiv99$.
+Let us try it. What is the remainder of $1234\cdot5678$ on division by $11$? We have $1234=112\cdot11+2$ and $5678=516\cdot11+2$, so the product is congruent to $2\cdot2=4$. Or $99^{101}$ on division by $100$: here $99\equiv-1$, and so $99^{101}\equiv(-1)^{101}=-1\equiv99$.
 
 {{item:c-cong}}
 
@@ -143,7 +143,7 @@ Let $a^i\equiv a^j\pmod m$ with $0\le i<j$. Then $a^{k+(j-i)}\equiv a^k\pmod m$ 
 
 __Proof.__ We multiply $a^i\equiv a^j$ by $a^{k-i}$. This is allowed for $k\ge i$ and gives the first claim. The $m+1$ numbers $a^0,a^1,\dots,a^m$ have at most $m$ different remainders. So two of them are congruent. $\square$
 
-The condition $k\ge i$ is important. Modulo $24$ the powers of $2$ repeat with period $2$, but only from $2^3$ on. So $2^{100}\equiv2^4=16\pmod{24}$, because $4$ and $100$ are both in the cycle and differ by an even number. If we went down to $2^0=1$, we'd get a wrong result.
+The condition $k\ge i$ is important. Modulo $24$ the powers of $2$ repeat with period $2$, but only from $2^3$ on. So $2^{100}\equiv2^4=16\pmod{24}$, because $4$ and $100$ are both in the cycle and differ by an even number. If we went down to $2^0=1$, we would get a wrong result.
 
 {{item:c-start}}
 
@@ -151,7 +151,7 @@ The condition $k\ge i$ is important. Modulo $24$ the powers of $2$ repeat with p
 
 ### More than one number in the state
 
-In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms before. Here one remainder isn't enough to know how the list goes on. We need two neighbors. If the same pair comes again, everything repeats.
+In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms before. Here one remainder is not enough to know how the list goes on. We need two neighbors. If the same pair comes again, everything repeats.
 
 {{item:ex-14u}}
 
@@ -214,11 +214,11 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 {{item:b-11b}}`
     },
     "N1.7.3": {
-      body: String.raw`Sums, differences and products behave as usual. Division doesn't. We have
+      body: String.raw`Sums, differences and products behave as usual. Division does not. We have
 $$6\cdot2=12\equiv6\cdot5=30\pmod9,$$
-but $2\equiv5\pmod9$ is false. We can't cancel the $6$. The reason is that $6$ and $9$ have the common factor $3$. When may we cancel?
+but $2\equiv5\pmod9$ is false. We cannot cancel the $6$. The reason is that $6$ and $9$ have the common factor $3$. When may we cancel?
 
-:::theorem thm-cancel | Cancelling in a congruence | cancellation rule
+:::theorem thm-cancel | Canceling in a congruence | cancellation rule
 Let $ca\equiv cb\pmod m$.
 
 - If $\gcd(c,m)=1$, then $a\equiv b\pmod m$.
@@ -233,7 +233,7 @@ Now we solve congruences with an unknown. For a small modulus we could try all c
 
 {{item:ex-five}}
 
-Now we change the $5$ to a $6$: is there a solution of $6x\equiv3\pmod{12}$? The remainders of $6x$ are $0,6,0,6,\dots$ A longer list doesn't help, because it repeats. And the reason is clear: $6x-3$ is odd and can't be a multiple of $12$.
+Now we change the $5$ to a $6$: is there a solution of $6x\equiv3\pmod{12}$? The remainders of $6x$ are $0,6,0,6,\dots$ A longer list does not help, because it repeats. And the reason is clear: $6x-3$ is odd and cannot be a multiple of $12$.
 
 :::theorem thm-lin | Linear congruences | test for linear congruences
 The congruence $ax\equiv b\pmod m$ has a solution exactly when $\gcd(a,m)$ divides $b$.
@@ -308,7 +308,7 @@ For every integer $x$,
 
 __Proof.__ Modulo $3$ we have $0^2=0$ and $(\pm1)^2=1$. Modulo $4$ we have $0,1,4\equiv0,9\equiv1$. Modulo $8$ the squares of $0,\pm1,\pm2,\pm3,4$ are $0,1,4,9\equiv1,16\equiv0$. $\square$
 
-With this table we can show that an equation has no solution in integers. We don't have to test infinitely many numbers. It is enough that both sides disagree modulo one number.
+With this table we can show that an equation has no solution in integers. We do not have to test infinitely many numbers. It is enough that both sides disagree modulo one number.
 
 {{item:ex-07c}}
 
@@ -378,7 +378,7 @@ An obstruction works only in one direction. If both sides disagree modulo $m$, t
 - $7^n$: $1,7,9,3,\ 1,7,\dots$
 - $3^n$: $1,3,9,7,\ 1,3,\dots$
 
-For which $n$ do they agree? We compare one full block. The digits agree for $n\equiv0$ and $n\equiv2\pmod4$, so for all even $n$. We don't have to look any further, because after a block both lists start again together.
+For which $n$ do they agree? We compare one full block. The digits agree for $n\equiv0$ and $n\equiv2\pmod4$, so for all even $n$. We do not have to look any further, because after a block both lists start again together.
 
 :::theorem thm-units | Last digits of powers | rule for last digits
 For every integer $a$ and every $n\ge1$, the numbers $a^{n+4}$ and $a^n$ have the same last digit.
@@ -503,13 +503,13 @@ So we need only one meeting point, and we find it in the first block of length $
 
 - Reducing the exponent modulo $m$. The exponent follows the period and not the modulus.
 - Using the exponent $0$ when the cycle starts later.
-- Cancelling a factor that has a common divisor with the modulus.
+- Canceling a factor that has a common divisor with the modulus.
 - Thinking that an equation has a solution because it passes a test modulo $4$.
 - Comparing single terms in a recursion and calling this the period.
 
 ### Where this goes next
 
-A congruence often leaves many possible values, and it can't say which of them really occur. In N1.8 we join remainders with sizes. We find all integer solutions of equations like $20x+11y=881$, write them with one parameter, and use factors and bounds to be sure that none is missing.`
+A congruence often leaves many possible values, and it cannot say which of them really occur. In N1.8 we join remainders with sizes. We find all integer solutions of equations like $20x+11y=881$, write them with one parameter, and use factors and bounds to be sure that none is missing.`
   },
   items: {
     "c-open": {
@@ -524,7 +524,7 @@ A congruence often leaves many possible values, and it can't say which of them r
       q: String.raw`Which statement is true?`,
       choices: [String.raw`$-17\equiv2\pmod5$`, String.raw`$-17\equiv3\pmod5$`, String.raw`$17\equiv-2\pmod5$`, String.raw`$17\equiv3\pmod5$`],
       answer: "B",
-      solution: String.raw`$-17-3=-20$ is a multiple of $5$, so $-17\equiv3$. If we take the remainder $2$ of $17$ and forget the sign, we get the first answer. But $-17-2=-19$ isn't a multiple of $5$. The remainder of $-17$ isn't the remainder of $17$.`
+      solution: String.raw`$-17-3=-20$ is a multiple of $5$, so $-17\equiv3$. If we take the remainder $2$ of $17$ and forget the sign, we get the first answer. But $-17-2=-19$ is not a multiple of $5$. The remainder of $-17$ is not the remainder of $17$.`
     },
     "ex-10i": {
       kind: "example", slug: "2010-aime-i-2",
@@ -564,7 +564,7 @@ So the last score was $80$, choice (C).`
     },
     "a-11c": {
       kind: "practice", slug: "2011-columbus-state-tournament-16", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`These are the numbers from $1$ to $2011$ that are congruent to $2$ or $3$ modulo $4$. We add the number $0$, which isn't in the set. Then $0$ to $2011$ are $2012=4\cdot503$ numbers, and each block of four has two in the set. So there are $1006$, choice (B).`
+      solution: String.raw`These are the numbers from $1$ to $2011$ that are congruent to $2$ or $3$ modulo $4$. We add the number $0$, which is not in the set. Then $0$ to $2011$ are $2012=4\cdot503$ numbers, and each block of four has two in the set. So there are $1006$, choice (B).`
     },
     "a-12a": {
       kind: "practice", slug: "2012-amc-10b-4", answer: "A", prompt: "Enter the letter of your choice.",
@@ -646,7 +646,7 @@ Together there are $72$ ways, choice (E).`
     },
     "a-18s": {
       kind: "practice", slug: "2018-smt-general-15", answer: "120", prompt: "Enter a number.",
-      solution: String.raw`For each $x$, exactly $5$ of the $25$ values of $y$ satisfy $y\equiv-x\pmod5$. These are $125$ pairs. The pairs with $x=y$ don't count. For them $2x$ is a multiple of $5$, so $x=5,10,15,20,25$. That leaves $125-5=120$.`
+      solution: String.raw`For each $x$, exactly $5$ of the $25$ values of $y$ satisfy $y\equiv-x\pmod5$. These are $125$ pairs. The pairs with $x=y$ do not count. For them $2x$ is a multiple of $5$, so $x=5,10,15,20,25$. That leaves $125-5=120$.`
     },
     "a-23b": {
       kind: "practice", slug: "2023-bmt-discrete-math-4", answer: "182", prompt: "Enter a number.",
@@ -655,12 +655,12 @@ Together there are $72$ ways, choice (E).`
     "a-18c": {
       kind: "practice", slug: "2018-columbus-state-tournament-17", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Factor the sum.`],
-      solution: String.raw`The sum is $(x_1+x_3)(x_2+x_4)$, and both factors together are $10$. If $3$ divides one factor, then the split of $1,2,3,4$ is $3+7$ or $4+6$. Only the split into $1+4$ and $2+3$ gives $5\cdot5$, which isn't a multiple of $3$. The pair $1,4$ can be $x_1,x_3$ or $x_2,x_4$, and each pair has two orders. So there are $2\cdot2\cdot2=8$ permutations, choice (B).`
+      solution: String.raw`The sum is $(x_1+x_3)(x_2+x_4)$, and both factors together are $10$. If $3$ divides one factor, then the split of $1,2,3,4$ is $3+7$ or $4+6$. Only the split into $1+4$ and $2+3$ gives $5\cdot5$, which is not a multiple of $3$. The pair $1,4$ can be $x_1,x_3$ or $x_2,x_4$, and each pair has two orders. So there are $2\cdot2\cdot2=8$ permutations, choice (B).`
     },
     "a-21c": {
       kind: "practice", slug: "2021-columbus-state-tournament-5", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look at the rules modulo $5$. Which class can never be reached?`],
-      solution: String.raw`The rule $t+5$ doesn't change the class modulo $5$. The rule $3t$ leads from class $2$ to $1$, then to $3$, to $4$ and back to $2$. So no multiple of $5$ is ever in $S$. In particular $2020$ isn't. But $2021$ is: $2\to6$, and then we add $5$ again and again. So the answer is $2020$, choice (B).`
+      solution: String.raw`The rule $t+5$ does not change the class modulo $5$. The rule $3t$ leads from class $2$ to $1$, then to $3$, to $4$ and back to $2$. So no multiple of $5$ is ever in $S$. In particular $2020$ is not. But $2021$ is: $2\to6$, and then we add $5$ again and again. So the answer is $2020$, choice (B).`
     },
     "a-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-38", answer: "E", prompt: "Enter the letter of your choice.",
@@ -689,9 +689,9 @@ For $a=7$ and $b=1$ the number $6$ would divide $P(7)-P(1)=4$. This is wrong. So
     "a-08a": {
       kind: "practice", slug: "2008-amc-12a-17", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Try the four classes of $a_1$ modulo $4$.`],
-      solution: String.raw`If $a_1$ is even, then $a_2=\frac{a_1}2<a_1$, so it doesn't count. Now let $a_1$ be odd. Then $a_2=3a_1+1$ is even and $a_3=\frac{3a_1+1}2>a_1$.
+      solution: String.raw`If $a_1$ is even, then $a_2=\frac{a_1}2<a_1$, so it does not count. Now let $a_1$ be odd. Then $a_2=3a_1+1$ is even and $a_3=\frac{3a_1+1}2>a_1$.
 
-If $a_1\equiv1\pmod4$, then $3a_1+1\equiv0\pmod4$. So $a_3$ is even and $a_4=\frac{3a_1+1}4\le a_1$. This doesn't count. If $a_1\equiv3\pmod4$, then $3a_1+1\equiv2\pmod4$, so $a_3$ is odd and $a_4=3a_3+1>a_1$. All three are larger. Up to $2008=4\cdot502$ there are $502$ numbers congruent to $3$ modulo $4$, choice (D).`
+If $a_1\equiv1\pmod4$, then $3a_1+1\equiv0\pmod4$. So $a_3$ is even and $a_4=\frac{3a_1+1}4\le a_1$. This does not count. If $a_1\equiv3\pmod4$, then $3a_1+1\equiv2\pmod4$, so $a_3$ is odd and $a_4=3a_3+1>a_1$. All three are larger. Up to $2008=4\cdot502$ there are $502$ numbers congruent to $3$ modulo $4$, choice (D).`
     },
     "a-17a": {
       kind: "practice", slug: "2017-aime-i-2", answer: "62", prompt: "Enter a number.",
@@ -837,7 +837,7 @@ The remainder $0$ is the last one to appear, for $k=15$. The square is number $1
     "b-16m": {
       kind: "practice", slug: "2016-mbmt-upper-number-theory-7", answer: "124", prompt: "Enter a number.",
       hints: [String.raw`Modulo $10^k+1$ we know $10^k$. Write $100=qk+r$.`],
-      solution: String.raw`For $k=0$ the number is $2$, and it doesn't divide the odd number $10^{100}+1$. Now let $k\ge1$ and $100=qk+r$ with $0\le r<k$. Modulo $10^k+1$ we have $10^k\equiv-1$, so $10^{100}+1\equiv(-1)^q10^r+1$. This number must be a multiple of $10^k+1$. But $10^r+1$ is positive and smaller than $10^k+1$. So $q$ is odd, and $1-10^r$ must be $0$, because it lies between $-10^k$ and $0$. So $r=0$.
+      solution: String.raw`For $k=0$ the number is $2$, and it does not divide the odd number $10^{100}+1$. Now let $k\ge1$ and $100=qk+r$ with $0\le r<k$. Modulo $10^k+1$ we have $10^k\equiv-1$, so $10^{100}+1\equiv(-1)^q10^r+1$. This number must be a multiple of $10^k+1$. But $10^r+1$ is positive and smaller than $10^k+1$. So $q$ is odd, and $1-10^r$ must be $0$, because it lies between $-10^k$ and $0$. So $r=0$.
 
 This means that $k$ divides $100$ with an odd quotient: $k=100,20,4$. The sum is $124$.`
     },
@@ -874,7 +874,7 @@ Check: $5\cdot3=15\equiv3$. If $x$ and $y$ are two solutions, then $5x\equiv5y$,
     "ex-09c": {
       kind: "example", slug: "2009-columbus-state-tournament-17",
       title: "One step back from a known power",
-      solution: String.raw`$3^{98}$ isn't so nice, but $3^{100}$ is. Modulo $1000$ we have $3^{10}=59049\equiv49$, $3^{20}\equiv2401\equiv401$, $3^{40}\equiv401^2=160801\equiv801$ and $3^{80}\equiv801^2=641601\equiv601$. So $3^{100}\equiv601\cdot401=241001\equiv1$.
+      solution: String.raw`$3^{98}$ is not so nice, but $3^{100}$ is. Modulo $1000$ we have $3^{10}=59049\equiv49$, $3^{20}\equiv2401\equiv401$, $3^{40}\equiv401^2=160801\equiv801$ and $3^{80}\equiv801^2=641601\equiv601$. So $3^{100}\equiv601\cdot401=241001\equiv1$.
 
 Let $x=3^{98}$. Then $9x\equiv1\pmod{1000}$. Here $9\cdot889=8001\equiv1$, too. So $9x\equiv9\cdot889$. Since $\gcd(9,1000)=1$, we may cancel the $9$. The last three digits are $889$, choice (E).`
     },
@@ -888,7 +888,7 @@ Let $x=3^{98}$. Then $9x\equiv1\pmod{1000}$. Here $9\cdot889=8001\equiv1$, too. 
     },
     "c-23c": {
       kind: "practice", slug: "2023-cayley-contest-11", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$23-n\equiv0\pmod3$, so $n\equiv23\equiv2\pmod3$. The numbers $2,5,11,14$ fit, but $9$ doesn't, choice (C).`
+      solution: String.raw`$23-n\equiv0\pmod3$, so $n\equiv23\equiv2\pmod3$. The numbers $2,5,11,14$ fit, but $9$ does not, choice (C).`
     },
     "c-18m": {
       kind: "practice", slug: "2018-mbmt-lower-number-theory-1", answer: "35", prompt: "Enter a number.",
@@ -944,7 +944,7 @@ Let $x=3^{98}$. Then $9x\equiv1\pmod{1000}$. Here $9\cdot889=8001\equiv1$, too. 
     "c-21y": {
       kind: "practice", slug: "2021-girls-in-math-at-yale-individual-8", answer: "403", prompt: "Enter a number.",
       hints: [String.raw`Write $k$ with $A$ and $B$ and use $100\equiv-1\pmod{101}$.`],
-      solution: String.raw`$k=(10A+B)(10B+A)=10A^2+101AB+10B^2\equiv10(A^2+B^2)\pmod{101}$. This must be congruent to $-1$. We know $10\cdot10=100\equiv-1$. So $10(A^2+B^2)\equiv10\cdot10$. Since $\gcd(10,101)=1$, we may cancel: $A^2+B^2\equiv10\pmod{101}$. The sum is at most $162$, so it is $10$ or $111$. For $111$ we would need two squares up to $81$. But $111-81=30$ and $111-64=47$ aren't squares, and $49+49$ is less than $111$. For $10$ the digits are $1$ and $3$. So $k=13\cdot31=403$, and $404=4\cdot101$.`
+      solution: String.raw`$k=(10A+B)(10B+A)=10A^2+101AB+10B^2\equiv10(A^2+B^2)\pmod{101}$. This must be congruent to $-1$. We know $10\cdot10=100\equiv-1$. So $10(A^2+B^2)\equiv10\cdot10$. Since $\gcd(10,101)=1$, we may cancel: $A^2+B^2\equiv10\pmod{101}$. The sum is at most $162$, so it is $10$ or $111$. For $111$ we would need two squares up to $81$. But $111-81=30$ and $111-64=47$ are not squares, and $49+49$ is less than $111$. For $10$ the digits are $1$ and $3$. So $k=13\cdot31=403$, and $404=4\cdot101$.`
     },
     "pf-pure": {
       kind: "practice", proof: true,
@@ -968,7 +968,7 @@ This means that $m$ divides $97$. The number $97$ is prime, and $m=1$ would give
     "c-26y": {
       kind: "practice", slug: "2026-girls-in-math-at-yale-individual-9", answer: "1013", prompt: "Enter a number.",
       hints: [String.raw`$2026=2\cdot1013$. For which primes $p$ can $pq\equiv pq'$ hold with $q\ne q'$?`],
-      solution: String.raw`Suppose that $p$ is connected to $q$ and to $q'$ for the same $k$. Then $pq\equiv pq'\pmod{2026}$. If $p$ isn't $2$ or $1013$, then $\gcd(p,2026)=1$, and we may cancel. So $q\equiv q'$, and both are less than $2026$, so they are equal. Such a $p$ has a degree of at most $1$. For $p=2$ we get $q\equiv q'\pmod{1013}$, so the degree is at most $2$.
+      solution: String.raw`Suppose that $p$ is connected to $q$ and to $q'$ for the same $k$. Then $pq\equiv pq'\pmod{2026}$. If $p$ is not $2$ or $1013$, then $\gcd(p,2026)=1$, and we may cancel. So $q\equiv q'$, and both are less than $2026$, so they are equal. Such a $p$ has a degree of at most $1$. For $p=2$ we get $q\equiv q'\pmod{1013}$, so the degree is at most $2$.
 
 For $p=1013$ we get $q\equiv q'\pmod2$. All odd primes $q$ are in the same class, and $1013q\equiv1013\pmod{2026}$ for all of them. So for $k=1013$ the prime $1013$ is connected to all the other odd primes. This is by far the largest degree. The answer is $1013$.`
     },
@@ -982,7 +982,7 @@ For $p=1013$ we get $q\equiv q'\pmod2$. All odd primes $q$ are in the same class
       title: "Small cases first, then one modulus",
       solution: String.raw`For $n=1,2,3$ we get $14$, $17$ and $49$. Only $49=7^2$ is a square. For $n\ge4$ the number $n!$ is a multiple of $4$, so $(n!)^2$ is a multiple of $16$. Then $(n!)^2+13\equiv13\equiv5\pmod8$. But a square never leaves $5$. So there is exactly $1$ such integer, choice (B).
 
-Modulo $4$ we would get $13\equiv1$, and a square can leave $1$. So this modulus wouldn't have helped.`
+Modulo $4$ we would get $13\equiv1$, and a square can leave $1$. So this modulus would not have helped.`
     },
     "ex-79a": {
       kind: "example", slug: "1979-ahsme-22",
@@ -994,11 +994,11 @@ Modulo $4$ we would get $13\equiv1$, and a square can leave $1$. So this modulus
       q: String.raw`We ask for integers with $x^2+y^2=21$. Modulo $4$ the right side is $1$, and a sum of two squares can be $1$. What follows?`,
       choices: [String.raw`There is a solution`, String.raw`There is no solution`, String.raw`There are solutions with one odd number`, String.raw`Nothing yet, we have to look further`],
       answer: "D",
-      solution: String.raw`The test modulo $4$ is only necessary. It doesn't produce a solution. In fact there is none: $21-0,21-1,21-4,21-9,21-16$ are $21,20,17,12,5$, and none of them is a square. The modulus $3$ would have shown it: from $x^2+y^2\equiv0\pmod3$ it follows that $x$ and $y$ are multiples of $3$, and then $9$ would divide $21$.`
+      solution: String.raw`The test modulo $4$ is only necessary. It does not produce a solution. In fact there is none: $21-0,21-1,21-4,21-9,21-16$ are $21,20,17,12,5$, and none of them is a square. The modulus $3$ would have shown it: from $x^2+y^2\equiv0\pmod3$ it follows that $x$ and $y$ are multiples of $3$, and then $9$ would divide $21$.`
     },
     "d-06j": {
       kind: "practice", slug: "2006-calgary-junior-math-contest-1", answer: "83", prompt: "Enter a number.",
-      solution: String.raw`If the prime were $2$, the square would be $97$, which isn't a square. So the prime is odd and the square is even: $0,4,16,36,64$. The differences are $99,95,83,63,35$. Only $83$ is a prime.`
+      solution: String.raw`If the prime were $2$, the square would be $97$, which is not a square. So the prime is odd and the square is even: $0,4,16,36,64$. The differences are $99,95,83,63,35$. Only $83$ is a prime.`
     },
     "d-19b": {
       kind: "practice", slug: "2019-bmmt-individual-10", answer: "4", prompt: "Enter a number.",
@@ -1033,23 +1033,23 @@ Modulo $4$ we would get $13\equiv1$, and a square can leave $1$. So this modulus
     "pf-three": {
       kind: "practice", proof: true,
       problem: String.raw`Let $x^2+y^2$ be a multiple of $3$. Prove that $x$ and $y$ are both multiples of $3$, and that $x^2+y^2$ is even a multiple of $9$.`,
-      solution: String.raw`Modulo $3$ each square is $0$ or $1$. The sums are $0+0=0$, $0+1=1$ and $1+1=2$. So a multiple of $3$ occurs only if both squares are congruent to $0$. The square of a number that isn't a multiple of $3$ is congruent to $1$. So $x$ and $y$ are multiples of $3$. Then $x^2$ and $y^2$ are multiples of $9$, and so is their sum.`
+      solution: String.raw`Modulo $3$ each square is $0$ or $1$. The sums are $0+0=0$, $0+1=1$ and $1+1=2$. So a multiple of $3$ occurs only if both squares are congruent to $0$. The square of a number that is not a multiple of $3$ is congruent to $1$. So $x$ and $y$ are multiples of $3$. Then $x^2$ and $y^2$ are multiples of $9$, and so is their sum.`
     },
     "d-10c": {
       kind: "practice", slug: "2010-columbus-state-tournament-15", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`$2010$ is a multiple of $3$. Is it a multiple of $9$?`],
-      solution: String.raw`$2010$ is a multiple of $3$. Modulo $3$ the squares are $0$ or $1$, so $x^2+y^2\equiv0$ is possible only if $x$ and $y$ are both multiples of $3$. Then $x^2+y^2$ is a multiple of $9$. But $2010$ has the digit sum $3$ and isn't a multiple of $9$. So there are $0$ solutions, choice (A). Modulo $4$ we'd see nothing, because $2010\equiv2$ is possible.`
+      solution: String.raw`$2010$ is a multiple of $3$. Modulo $3$ the squares are $0$ or $1$, so $x^2+y^2\equiv0$ is possible only if $x$ and $y$ are both multiples of $3$. Then $x^2+y^2$ is a multiple of $9$. But $2010$ has the digit sum $3$ and is not a multiple of $9$. So there are $0$ solutions, choice (A). Modulo $4$ we would see nothing, because $2010\equiv2$ is possible.`
     },
     "d-26l": {
       kind: "practice", slug: "2026-lehigh-math-contest-2", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`$n^3-n=(n-1)n(n+1)$ is a product of three consecutive integers. One of them is a multiple of $3$, and at least one is even. So it is always a multiple of $6$. For $n=2$ the value is $6$. So $k$ can't be larger, and the answer is $6$.`
+      solution: String.raw`$n^3-n=(n-1)n(n+1)$ is a product of three consecutive integers. One of them is a multiple of $3$, and at least one is even. So it is always a multiple of $6$. For $n=2$ the value is $6$. So $k$ cannot be larger, and the answer is $6$.`
     },
     "d-18c": {
       kind: "practice", slug: "2018-columbus-state-tournament-12", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`One of the primes must be $2$. Why? Then use the moduli $3$ and $5$.`],
       solution: String.raw`If all three were odd, the number would be even. It would also be at least $3^4+5^4+7^4-3^5$, so much larger than $2$, and not prime. So one of the primes is $2$, and the number is $q^4+r^4-227$ with odd $q,r$.
 
-If neither is $3$, then $q^4\equiv r^4\equiv1\pmod3$, and the number is congruent to $2-227=-225\equiv0$. It is at least $5^4+7^4-227$, so it isn't prime. So $q=3$, and the number is $r^4-146$. If $r\ne5$, then $r^4\equiv1\pmod5$, because $r^2\equiv\pm1$. Then $r^4-146\equiv0\pmod5$, and it isn't prime either. For $r=5$ we get $625-146=479$, which is prime. So the primes are $2,3,5$. The possible values of $|pq-r|$ are $|6-5|=1$, $|10-3|=7$ and $|15-2|=13$. The smallest is $1$, choice (B).`
+If neither is $3$, then $q^4\equiv r^4\equiv1\pmod3$, and the number is congruent to $2-227=-225\equiv0$. It is at least $5^4+7^4-227$, so it is not prime. So $q=3$, and the number is $r^4-146$. If $r\ne5$, then $r^4\equiv1\pmod5$, because $r^2\equiv\pm1$. Then $r^4-146\equiv0\pmod5$, and it is not prime either. For $r=5$ we get $625-146=479$, which is prime. So the primes are $2,3,5$. The possible values of $|pq-r|$ are $|6-5|=1$, $|10-3|=7$ and $|15-2|=13$. The smallest is $1$, choice (B).`
     },
     "d-19h": {
       kind: "practice", slug: "2019-hmmt-november-general-2", answer: "5", prompt: "Enter a number.",
@@ -1062,13 +1062,13 @@ If neither is $3$, then $q^4\equiv r^4\equiv1\pmod3$, and the number is congruen
     },
     "d-o2": {
       kind: "practice", answer: "7", prompt: "Enter a number.",
-      problem: String.raw`What is the smallest positive integer that isn't a sum of three squares of integers? (The number $0$ is allowed as a square.)`,
-      solution: String.raw`$1$, $2=1+1$, $3=1+1+1$, $4$, $5=4+1$ and $6=4+1+1$ work. For $7$ we look modulo $8$. Each square is $0$, $1$ or $4$. Without a $4$ the sum of three is at most $3$. With one $4$ it is $4,5$ or $6$. With two it is $0$ or $1$, and with three it is $12\equiv4$. So $7$ never occurs. The answer is $7$, and in the same way $15,23,31,\dots$ aren't sums of three squares.`
+      problem: String.raw`What is the smallest positive integer that is not a sum of three squares of integers? (The number $0$ is allowed as a square.)`,
+      solution: String.raw`$1$, $2=1+1$, $3=1+1+1$, $4$, $5=4+1$ and $6=4+1+1$ work. For $7$ we look modulo $8$. Each square is $0$, $1$ or $4$. Without a $4$ the sum of three is at most $3$. With one $4$ it is $4,5$ or $6$. With two it is $0$ or $1$, and with three it is $12\equiv4$. So $7$ never occurs. The answer is $7$, and in the same way $15,23,31,\dots$ are not sums of three squares.`
     },
     "d-o3": {
       kind: "practice", answer: "3", prompt: "Enter a number.",
       problem: String.raw`$p$ and $8p^2+1$ are both primes. Find $p$.`,
-      solution: String.raw`If $p$ isn't a multiple of $3$, then $p^2\equiv1\pmod3$ and $8p^2+1\equiv9\equiv0$. The number is larger than $3$, so it isn't prime. So $p$ is a multiple of $3$, and $p=3$. Indeed, $8\cdot9+1=73$ is prime.`
+      solution: String.raw`If $p$ is not a multiple of $3$, then $p^2\equiv1\pmod3$ and $8p^2+1\equiv9\equiv0$. The number is larger than $3$, so it is not prime. So $p$ is a multiple of $3$, and $p=3$. Indeed, $8\cdot9+1=73$ is prime.`
     },
     "pf-consec": {
       kind: "practice", proof: true,
@@ -1076,7 +1076,7 @@ If neither is $3$, then $q^4\equiv r^4\equiv1\pmod3$, and the number is congruen
       hints: [String.raw`Call the middle number $n$.`],
       solution: String.raw`Let the numbers be $n-1,n,n+1$. The sum of the squares is
 $$(n^2-2n+1)+n^2+(n^2+2n+1)=3n^2+2.$$
-This is congruent to $2$ modulo $3$. A square is congruent to $0$ or $1$. So the sum isn't a square.`
+This is congruent to $2$ modulo $3$. A square is congruent to $0$ or $1$. So the sum is not a square.`
     },
     "d-25s": {
       kind: "practice", slug: "2025-smt-general-8", answer: "100", prompt: "Enter a number.",
@@ -1096,7 +1096,7 @@ This is congruent to $2$ modulo $3$. A square is congruent to $0$ or $1$. So the
     "d-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-42", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Sort the primes into classes modulo $3$. Which three primes have a sum that is a multiple of $3$?`],
-      solution: String.raw`If three of the primes are in the same class modulo $3$, or in three different classes, then their sum is a multiple of $3$. It is larger than $3$, so it isn't prime. So at most two classes occur, and at most two primes are in each class. This gives $n\le4$. And $n=4$ is possible: for $5,7,17,19$ the sums are $29,31,41,43$, and these are all primes. The answer is $4$, choice (C).`
+      solution: String.raw`If three of the primes are in the same class modulo $3$, or in three different classes, then their sum is a multiple of $3$. It is larger than $3$, so it is not prime. So at most two classes occur, and at most two primes are in each class. This gives $n\le4$. And $n=4$ is possible: for $5,7,17,19$ the sums are $29,31,41,43$, and these are all primes. The answer is $4$, choice (C).`
     },
     "d-18s": {
       kind: "practice", slug: "2018-smt-general-21", answer: "407", prompt: "Enter a number.",
@@ -1105,7 +1105,7 @@ This is congruent to $2$ modulo $3$. A square is congruent to $0$ or $1$. So the
     "d-18d": {
       kind: "practice", slug: "2018-columbus-state-tournament-42", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look modulo $4$. What follows for $x,y,z$?`, String.raw`Then replace $x,y,z$ by $2x,2y,2z$. How does the equation change?`],
-      solution: String.raw`Let's look at $x^2+y^2+z^2=2^k(x+y+z)$ with $k\ge1$. The right side is even. A square and its root have the same parity, so $x+y+z$ is even, too. Then the right side is a multiple of $4$. Modulo $4$ the squares are $0$ or $1$, and the sum of three of them is a multiple of $4$ only if all three are $0$. So $x,y,z$ are even. With $x=2a$, $y=2b$, $z=2c$ we divide by $4$ and get
+      solution: String.raw`Let us look at $x^2+y^2+z^2=2^k(x+y+z)$ with $k\ge1$. The right side is even. A square and its root have the same parity, so $x+y+z$ is even, too. Then the right side is a multiple of $4$. Modulo $4$ the squares are $0$ or $1$, and the sum of three of them is a multiple of $4$ only if all three are $0$. So $x,y,z$ are even. With $x=2a$, $y=2b$, $z=2c$ we divide by $4$ and get
 $$a^2+b^2+c^2=2^{k-1}(a+b+c).$$
 We repeat this $2018$ times and arrive at $a^2+b^2+c^2=a+b+c$. For integers $a^2\ge a$, with equality only for $0$ and $1$. So each of the three is $0$ or $1$, and there are $2^3=8$ triples. All steps can be reversed. The answer is $8$, choice (D).`
     },
@@ -1188,7 +1188,7 @@ From $1$ to $100$ each class of $m$ has $25$ numbers. From $101$ to $205$ there 
     },
     "e-19v": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-24", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number is congruent to $-1$ modulo $2,3,4,5,6$. So it is one of $59,119,179,\dots$ And it must be a multiple of $7$: $59=8\cdot7+3$ isn't, and $119=17\cdot7$ is. The answer is $119$, choice (C).`
+      solution: String.raw`The number is congruent to $-1$ modulo $2,3,4,5,6$. So it is one of $59,119,179,\dots$ And it must be a multiple of $7$: $59=8\cdot7+3$ is not, and $119=17\cdot7$ is. The answer is $119$, choice (C).`
     },
     "e-15a": {
       kind: "practice", slug: "2015-amc-10b-10", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1200,7 +1200,7 @@ From $1$ to $100$ each class of $m$ has $25$ numbers. From $101$ to $205$ there 
     },
     "e-24m": {
       kind: "practice", slug: "2024-mbmt-upper-number-theory-7", answer: "506", prompt: "Enter a number.",
-      solution: String.raw`$1012=4\cdot11\cdot23$. The product $P$ contains $2$, $11$ and $23$, so it is a multiple of $506$. It contains the factor $2$ only once, so it isn't a multiple of $4$. The multiples of $506$ leave $0$ or $506$ on division by $1012$. So the remainder is $506$.`
+      solution: String.raw`$1012=4\cdot11\cdot23$. The product $P$ contains $2$, $11$ and $23$, so it is a multiple of $506$. It contains the factor $2$ only once, so it is not a multiple of $4$. The multiples of $506$ leave $0$ or $506$ on division by $1012$. So the remainder is $506$.`
     },
     "e-22m": {
       kind: "practice", slug: "2022-mbmt-lower-number-theory-8", answer: "2", prompt: "Enter a number.",
@@ -1337,7 +1337,7 @@ Modulo $2$ only $f(15)^2\equiv f(1)^2\equiv1$ is left. Modulo $3$ only $f(10)^3\
     "r-67a": {
       kind: "practice", slug: "1967-ahsme-25", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What is $p-1$ modulo $p-2$, modulo $p$ and modulo $p-1$?`],
-      solution: String.raw`Modulo $p-2$ we have $p-1\equiv1$. So every power of $p-1$ is congruent to $1$, and (A) is always true, also for $p=3$. For $p=5$ the other claims are false: the power is $4^2=16$, and $17$ isn't a multiple of $5$ or $6$, $16$ isn't a multiple of $5$, and $15$ isn't a multiple of $4$. So the answer is choice (A).`
+      solution: String.raw`Modulo $p-2$ we have $p-1\equiv1$. So every power of $p-1$ is congruent to $1$, and (A) is always true, also for $p=3$. For $p=5$ the other claims are false: the power is $4^2=16$, and $17$ is not a multiple of $5$ or $6$, $16$ is not a multiple of $5$, and $15$ is not a multiple of $4$. So the answer is choice (A).`
     },
     "r-15d": {
       kind: "practice", slug: "2015-duke-math-meet-individual-7", answer: "71", prompt: "Enter a number.",
@@ -1348,21 +1348,21 @@ The answer is $71$.`
     },
     "h-14p": {
       kind: "practice", slug: "2014-pascal-contest-25", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`Write the sum as one fraction. If $1004$ divides the reduced numerator, it divides the unreduced one, too.`, String.raw`A solution of the congruence isn't enough. Check whether reducing the fraction destroys the factor $1004=4\cdot251$.`],
+      hints: [String.raw`Write the sum as one fraction. If $1004$ divides the reduced numerator, it divides the unreduced one, too.`, String.raw`A solution of the congruence is not enough. Check whether reducing the fraction destroys the factor $1004=4\cdot251$.`],
       solution: String.raw`The sum is $\frac{2009n+2014\cdot2019}{2014n}$. If $1004$ divides $a$, it divides the numerator $Z$, because $a$ is a divisor of $Z$. Modulo $1004$ we have $2009\equiv1$, $2014\equiv6$ and $2019\equiv11$. So $n+66\equiv0$ and $n\equiv938\pmod{1004}$.
 
 For $n=938$ we get $Z=5950708=4\cdot1487677$, so $Z$ contains the factor $2$ exactly twice. But the denominator $2014\cdot938$ is a multiple of $4$, too. After reducing, $a$ is odd. So $n=938$ fails.
 
-For $n=1942$ we get $Z=7967744=2^{10}\cdot31\cdot251$. The denominator is $2014\cdot1942=4\cdot1007\cdot971$. It contains the factor $2$ only twice, and it isn't a multiple of $251$. So after reducing, $a$ still contains $2^8$ and $251$, and $1004$ divides $a$. The smallest $n$ is $1942$ with the digit sum $16$, choice (A).`
+For $n=1942$ we get $Z=7967744=2^{10}\cdot31\cdot251$. The denominator is $2014\cdot1942=4\cdot1007\cdot971$. It contains the factor $2$ only twice, and it is not a multiple of $251$. So after reducing, $a$ still contains $2^8$ and $251$, and $1004$ divides $a$. The smallest $n$ is $1942$ with the digit sum $16$, choice (A).`
     },
     "h-25f": {
       kind: "practice", slug: "2025-fermat-contest-25", answer: "34", prompt: "Enter a number.",
       hints: [String.raw`$a^2$ is a multiple of $2025=45^2$ exactly when $a$ is a multiple of $45$. Look modulo $5$ and modulo $9$ separately.`, String.raw`Go on from a term that is $0$. When does the next $0$ come?`],
       solution: String.raw`$2025=45^2$, so we count the terms that are multiples of $5$ and of $9$. The sequence begins with
 $$1,3,-2,5,-7,12,-19,31,-50,81,\dots$$
-Modulo $5$ the first zero is $a_4$. After a zero with the next term $u$, the list goes on with $u,-u,2u,-3u,5u$. So the next zero comes after $5$ steps and not earlier, because $u$ isn't a multiple of $5$. If two neighbors were multiples of $5$, all terms would be.
+Modulo $5$ the first zero is $a_4$. After a zero with the next term $u$, the list goes on with $u,-u,2u,-3u,5u$. So the next zero comes after $5$ steps and not earlier, because $u$ is not a multiple of $5$. If two neighbors were multiples of $5$, all terms would be.
 
-Modulo $9$ the first ten terms are $1,3,7,5,2,3,8,4,4,0$. So the first zero is $a_{10}$, and $a_{11}\equiv4$. After it the terms are $4$ times $1,-1,2,-3,5,-8,13,-21,34,-55,89,-144$. The first multiple of $9$ here is $144$, so the next zero comes after $12$ steps. The next term is $233\cdot4$, which isn't a multiple of $3$. So this repeats.
+Modulo $9$ the first ten terms are $1,3,7,5,2,3,8,4,4,0$. So the first zero is $a_{10}$, and $a_{11}\equiv4$. After it the terms are $4$ times $1,-1,2,-3,5,-8,13,-21,34,-55,89,-144$. The first multiple of $9$ here is $144$, so the next zero comes after $12$ steps. The next term is $233\cdot4$, which is not a multiple of $3$. So this repeats.
 
 We need $n\equiv4\pmod5$ and $n\equiv10\pmod{12}$. The second list is $10,22,34$, and $34\equiv4\pmod5$. So $n=34+60t$. From $34+60t\le2025$ we get $t\le33$. So there are $34$ terms.`
     },
@@ -1380,7 +1380,7 @@ Let $a+b=32t$. Then $ab\ge1\cdot(32t-1)$, because the product is smallest when o
       hints: [String.raw`How do the two rules act on the classes modulo $3$?`, String.raw`For each class, what is the smallest number that she can write?`],
       solution: String.raw`The rule $x+3$ stays in the class modulo $3$. So for each class we need only the smallest number that she can reach. Then all larger numbers of the class follow.
 
-Class $1$: the start $4$. Class $0$: only $x^2+2$ can lead into it, from a number that isn't a multiple of $3$, since $1+2\equiv0$. Class $2$: only $x^2+2$ with a multiple of $3$ leads into it. The smallest number in class $0$ is $4^2+2=18$, because numbers of class $2$ come only later. So the smallest number in class $2$ is $18^2+2=326$. The largest number that she can't write is $326-3=323$. In the other classes the largest are $1$ and $15$.`
+Class $1$: the start $4$. Class $0$: only $x^2+2$ can lead into it, from a number that is not a multiple of $3$, since $1+2\equiv0$. Class $2$: only $x^2+2$ with a multiple of $3$ leads into it. The smallest number in class $0$ is $4^2+2=18$, because numbers of class $2$ come only later. So the smallest number in class $2$ is $18^2+2=326$. The largest number that she cannot write is $326-3=323$. In the other classes the largest are $1$ and $15$.`
     },
     "h-83a": {
       kind: "practice", slug: "1983-aime-6", answer: "35", prompt: "Enter a number.",
@@ -1402,10 +1402,10 @@ We start with $S_1=0$. Then $S_n$ grows by $2$ modulo $3$ at $n=2,5,8,11,\dots$ 
     },
     "h-21a": {
       kind: "practice", slug: "2021-aime-ii-3", answer: "80", prompt: "Enter a number.",
-      hints: [String.raw`The sum doesn't change if we turn the cycle. Suppose that $x_5=3$. Which terms are left modulo $3$?`, String.raw`Factor what is left.`],
+      hints: [String.raw`The sum does not change if we turn the cycle. Suppose that $x_5=3$. Which terms are left modulo $3$?`, String.raw`Factor what is left.`],
       solution: String.raw`The five products run around a cycle. So we can first assume $x_5=3$ and multiply by $5$ at the end. Modulo $3$ all products with $x_5$ disappear. What is left is
 $$x_1x_2x_3+x_2x_3x_4=x_2x_3(x_1+x_4).$$
-$x_2$ and $x_3$ aren't multiples of $3$. So $x_1+x_4$ must be. The numbers $1,2,4,5$ are congruent to $1,2,1,2$. So one of $x_1,x_4$ is from $\{1,4\}$ and the other from $\{2,5\}$. There are $2\cdot2$ choices of the two numbers, $2$ orders for them, and $2$ orders for the two numbers that are left. This gives $16$, and $5\cdot16=80$.`
+$x_2$ and $x_3$ are not multiples of $3$. So $x_1+x_4$ must be. The numbers $1,2,4,5$ are congruent to $1,2,1,2$. So one of $x_1,x_4$ is from $\{1,4\}$ and the other from $\{2,5\}$. There are $2\cdot2$ choices of the two numbers, $2$ orders for them, and $2$ orders for the two numbers that are left. This gives $16$, and $5\cdot16=80$.`
     },
     "h-02l": {
       kind: "practice", slug: "2002-lehigh-math-contest-28", answer: "6", prompt: "Enter a number.",
@@ -1416,5 +1416,5 @@ Seven are too many. Among any three integers, two have the same parity, so their
     }
   },
   review: { title: "Review Problems", items: ["r-15b", "r-94a", "r-09u", "r-12c", "r-13c", "r-02c", "r-o1", "r-13d", "r-19p", "r-21f", "r-pf", "r-19v", "r-04a", "r-12x", "r-67a", "r-15d"] },
-  challenge: { title: "Challenge Problems", items: ["h-14p", "h-25f", "h-25c", "h-19y", "h-83a", "h-21t", "h-21a", "h-02l"] }
+  challenge: { title: "Challenge Problems", items: ["h-14p", "h-25f", "h-25c", "h-19y", "h-21t", "h-83a", "h-21a", "h-02l"] }
 };

@@ -12,9 +12,9 @@ Three friends answer. Ana says $36$. Ben says $21$. Cal says $11$. All three hav
 
 {{fig:dice}}
 
-Ana counts pairs (red number, blue number). There are $6$ red numbers, and each goes with $6$ blue numbers, so the table in {{ref:fig:dice}} has $36$ cells. Ben doesn't care which die is which. For him "a $2$ and a $5$" is one outcome, so the cells $(2,5)$ and $(5,2)$ are the same for him. He counts the cells on and above the diagonal: $6+5+4+3+2+1=21$. Cal only writes down the sum. The sums go from $2$ to $12$, and each of them occurs, so he gets $11$.
+Ana counts pairs (red number, blue number). There are $6$ red numbers, and each goes with $6$ blue numbers, so the table in {{ref:fig:dice}} has $36$ cells. Ben does not care which die is which. For him "a $2$ and a $5$" is one outcome, so the cells $(2,5)$ and $(5,2)$ are the same for him. He counts the cells on and above the diagonal: $6+5+4+3+2+1=21$. Cal only writes down the sum. The sums go from $2$ to $12$, and each of them occurs, so he gets $11$.
 
-So the first question of counting isn't "how many?" It is "what is one outcome, and when are two outcomes the same?" Only after that does a count mean anything. In this chapter we learn to describe the outcomes exactly, to list them without gaps, and to split them into cases that don't overlap. Two rules, one for adding and one for multiplying, will then do most of the work.
+So the first question of counting is not "how many?" It is "what is one outcome, and when are two outcomes the same?" Only after that does a count mean anything. In this chapter we learn to describe the outcomes exactly, to list them without gaps, and to split them into cases that do not overlap. Two rules, one for adding and one for multiplying, will then do most of the work.
 
 {{item:c-open}}
 
@@ -71,9 +71,9 @@ Everyday words describe sets, too. Suppose the universe is the students of a sch
 
 {{fig:nest}}
 
-The __converse__ of "if $P$, then $Q$" is "if $Q$, then $P$". It says that the larger set of {{ref:fig:nest}} sits inside the smaller one, which is usually false. "If a number is a multiple of $4$, then it is even" is true. Its converse "if a number is even, then it is a multiple of $4$" is false, and one object proves it: $6$ is even and isn't a multiple of $4$. Such an object is a __counterexample__. One counterexample is enough to show that a statement about every object is false. No number of examples is enough to show that it is true.
+The __converse__ of "if $P$, then $Q$" is "if $Q$, then $P$". It says that the larger set of {{ref:fig:nest}} sits inside the smaller one, which is usually false. "If a number is a multiple of $4$, then it is even" is true. Its converse "if a number is even, then it is a multiple of $4$" is false, and one object proves it: $6$ is even and is not a multiple of $4$. Such an object is a __counterexample__. One counterexample is enough to show that a statement about every object is false. No number of examples is enough to show that it is true.
 
-In the true statement, evenness is a __necessary__ condition for being a multiple of $4$: a number without it can't be a multiple of $4$. But a necessary condition doesn't describe all the outcomes. Saying "the multiples of $4$ are even numbers" leaves $2,6,10,\dots$ in the description.
+In the true statement, evenness is a __necessary__ condition for being a multiple of $4$: a number without it cannot be a multiple of $4$. But a necessary condition does not describe all the outcomes. Saying "the multiples of $4$ are even numbers" leaves $2,6,10,\dots$ in the description.
 
 {{item:ex-07b}}
 
@@ -130,7 +130,7 @@ To list numbers or words, use the order of a dictionary. First sort by the first
 
 {{item:ex-01p}}
 
-A __tree__ does the same job for a process that happens in steps. Each level of the tree is one step, and each branch is one choice. Every complete path from the top to the bottom is one outcome, so the outcomes can't be missed. But two different paths can end at the same value, and then the values must be counted, not the paths.
+A __tree__ does the same job for a process that happens in steps. Each level of the tree is one step, and each branch is one choice. Every complete path from the top to the bottom is one outcome, so the outcomes cannot be missed. But two different paths can end at the same value, and then the values must be counted, not the paths.
 
 {{item:ex-24a}}
 
@@ -138,7 +138,7 @@ A __tree__ does the same job for a process that happens in steps. Each level of 
 
 Often we describe an outcome by a short __record__ and count the records instead. A record is good if two things hold. Every outcome gives a record, and from the record we can __recover__ the outcome. Then outcomes and records match one to one, and their numbers are equal.
 
-For the two dice of the opening, the record (red number, blue number) recovers the roll. The record "the sum" doesn't: the sum $4$ comes from $(1,3)$, $(2,2)$ and $(3,1)$. Two outcomes with the same record are a __collision__. A record that forgets the order of the dice always has collisions when we count ordered outcomes, because $(1,3)$ and $(3,1)$ have the same record.
+For the two dice of the opening, the record (red number, blue number) recovers the roll. The record "the sum" does not: the sum $4$ comes from $(1,3)$, $(2,2)$ and $(3,1)$. Two outcomes with the same record are a __collision__. A record that forgets the order of the dice always has collisions when we count ordered outcomes, because $(1,3)$ and $(3,1)$ have the same record.
 
 {{item:c-rec}}
 
@@ -219,7 +219,7 @@ Some questions ask whether a position can be reached at all. Listing everything 
 
 {{item:c-add}}
 
-The two groups overlap: $66$ is in both. A split into cases is only safe if the cases don't share an outcome and together contain every outcome.
+The two groups overlap: $66$ is in both. A split into cases is only safe if the cases do not share an outcome and together contain every outcome.
 
 :::theorem thm-add | Addition principle | addition principle
 Suppose that a set $S$ is split into parts $S_1,S_2,\dots,S_k$ so that every element of $S$ lies in exactly one part. Then
@@ -317,7 +317,7 @@ The second condition asks for the number of ways at each step to be fixed. The w
 
 {{item:ex-15a10}}
 
-The order of the steps can matter. In {{ref:ex-15a10}} the first digit has a restriction (it can't be $0$), so we choose it first. If we chose the units digit first, the number of ways for the first digit would depend on whether the units digit was $0$, and the principle wouldn't apply as stated.
+The order of the steps can matter. In {{ref:ex-15a10}} the first digit has a restriction (it cannot be $0$), so we choose it first. If we chose the units digit first, the number of ways for the first digit would depend on whether the units digit was $0$, and the principle would not apply as stated.
 
 {{item:c-mult}}
 
@@ -378,9 +378,9 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 {{item:e-06a18}}`
     },
     "C1.1.5": {
-      body: String.raw`The multiplication principle needs the same number of ways at each step. What if it isn't the same?
+      body: String.raw`The multiplication principle needs the same number of ways at each step. What if it is not the same?
 
-How many three-digit even numbers have three different digits? Choose the units digit first: $5$ ways ($0,2,4,6,8$). The hundreds digit must be different from it and not $0$. If the units digit is $0$, there are $9$ ways for the hundreds digit. If it is $2$, $4$, $6$ or $8$, there are only $8$. The number of ways depends on the branch, so we can't multiply $5$ by one number.
+How many three-digit even numbers have three different digits? Choose the units digit first: $5$ ways ($0,2,4,6,8$). The hundreds digit must be different from it and not $0$. If the units digit is $0$, there are $9$ ways for the hundreds digit. If it is $2$, $4$, $6$ or $8$, there are only $8$. The number of ways depends on the branch, so we cannot multiply $5$ by one number.
 
 The repair is to combine the two rules. Split the outcomes into cases in which the counts are fixed, multiply inside each case, and add the cases.
 
@@ -390,7 +390,7 @@ The repair is to combine the two rules. Split the outcomes into cases in which t
 
 ### Adding or multiplying?
 
-Both rules count the same tree. The multiplication principle is the shortcut when all branches at a level have the same size. The addition principle splits the tree into parts. A useful habit is to say in words what each factor or each term counts. "Or" between disjoint cases usually means adding. "And then" between steps usually means multiplying. But the words alone don't decide it: the structure of the choices does.
+Both rules count the same tree. The multiplication principle is the shortcut when all branches at a level have the same size. The addition principle splits the tree into parts. A useful habit is to say in words what each factor or each term counts. "Or" between disjoint cases usually means adding. "And then" between steps usually means multiplying. But the words alone do not decide it: the structure of the choices does.
 
 ### Practice
 
@@ -422,7 +422,7 @@ If more than $n$ objects are put into $n$ boxes, then some box contains at least
 
 __Proof.__ Suppose instead that every box contains at most $k$ objects. Then all the boxes together contain at most $kn$ objects, which is fewer than we put in. The case $k=1$ is the first statement. $\square$
 
-A question that asks how many objects "guarantee" something has two parts. First, show that the number works for every possible selection, usually with the pigeonhole principle. Second, show that one fewer doesn't work, by giving a selection that avoids the property. The answer is one more than the largest selection that avoids it.
+A question that asks how many objects "guarantee" something has two parts. First, show that the number works for every possible selection, usually with the pigeonhole principle. Second, show that one fewer does not work, by giving a selection that avoids the property. The answer is one more than the largest selection that avoids it.
 
 {{item:ex-pairs}}
 
@@ -473,7 +473,7 @@ A question that asks how many objects "guarantee" something has two parts. First
 - A count starts with a description of one outcome: a set, where only membership matters, or an ordered list, where positions matter ({{ref:def-set}}). Union, intersection and complement are taken inside a stated universe ({{ref:def-ops}}).
 - "Every" and "if" describe subsets, "some" describes a nonempty intersection, and one counterexample refutes a statement about every object.
 - A list in lexicographic order, or a tree, shows every outcome once. A record that recovers the outcome may be counted in its place.
-- A quantity that never changes can show that a position is impossible. It can't show that a position is possible.
+- A quantity that never changes can show that a position is impossible. It cannot show that a position is possible.
 - Disjoint and exhaustive cases are added ({{ref:thm-add}}). Steps with a fixed number of ways are multiplied ({{ref:thm-mult}}). When the number of ways depends on an earlier choice, split into cases first.
 - More than $kn$ objects in $n$ boxes put $k+1$ into one box ({{ref:thm-pigeon}}). A guarantee needs this argument and a selection one smaller that fails.
 
@@ -482,8 +482,8 @@ A question that asks how many objects "guarantee" something has two parts. First
 - "How many different values": count values, and watch for collisions between outcomes.
 - "At least one" or "contains a": split by the first place where it happens.
 - Two properties of each object: draw the four pieces of a Venn diagram.
-- "And then", choices made one after another: multiply, but first check that the number of ways doesn't depend on earlier choices.
-- A digit that can't be $0$: choose it first.
+- "And then", choices made one after another: multiply, but first check that the number of ways does not depend on earlier choices.
+- A digit that cannot be $0$: choose it first.
 - "Guarantee", "be sure", "at least two of the same": pigeonhole, and the worst case one smaller.
 
 ### Common mistakes
@@ -509,7 +509,7 @@ The multiplication principle already counts arrangements: $6$ people in a row ca
     },
     "c-same": {
       kind: "checkpoint",
-      q: String.raw`A club chooses a president and a treasurer from Ana, Ben and Cal, and one person can't hold both jobs. Which description of one outcome is correct?`,
+      q: String.raw`A club chooses a president and a treasurer from Ana, Ben and Cal, and one person cannot hold both jobs. Which description of one outcome is correct?`,
       choices: [String.raw`A set of two people, such as $\{\text{Ana},\text{Ben}\}$.`, String.raw`An ordered pair (president, treasurer), such as $(\text{Ana},\text{Ben})$.`, String.raw`A set of two jobs.`, String.raw`A single person, the president.`],
       answer: "B",
       solution: String.raw`Ana as president with Ben as treasurer is a different result from Ben as president with Ana as treasurer, so the order of the two names matters. The outcomes are ordered pairs of different people: $(\text{A},\text{B})$, $(\text{B},\text{A})$, $(\text{A},\text{C})$, $(\text{C},\text{A})$, $(\text{B},\text{C})$, $(\text{C},\text{B})$, six in all. The set $\{\text{Ana},\text{Ben}\}$ forgets who got which job, and naming only the president forgets the treasurer.`
@@ -517,7 +517,7 @@ The multiplication principle already counts arrangements: $6$ people in a row ca
     "ex-dice": {
       kind: "example",
       title: "Three counts of one roll",
-      problem: String.raw`Two dice, one red and one blue, are rolled. Count (a) the ordered pairs (red, blue), (b) the outcomes if the dice can't be told apart, (c) the possible sums.`,
+      problem: String.raw`Two dice, one red and one blue, are rolled. Count (a) the ordered pairs (red, blue), (b) the outcomes if the dice cannot be told apart, (c) the possible sums.`,
       solution: String.raw`__(a)__ Each of the $6$ red numbers goes with each of the $6$ blue numbers. The pairs fill the $6\times6$ table of {{ref:fig:dice}}, so there are $36$.
 
 __(b)__ Now $(2,5)$ and $(5,2)$ are the same outcome. Each outcome with two different numbers appears twice in the table, once on each side of the diagonal, and each double appears once, on the diagonal. So we count the diagonal and one side of it. Row by row, from the row of the red $1$, the cells on or above the diagonal are $6,5,4,3,2,1$ in number, and $6+5+4+3+2+1=21$. Check in another way: the $36$ cells are $6$ doubles and $30$ others, and the $30$ others form $15$ pairs of mirror cells. So $6+15=21$.
@@ -538,14 +538,14 @@ An element of $B\cap C$ is an even whole number, because it is in $B$, and it is
       title: "A chain of subsets",
       solution: String.raw`Each fact says that one set is a subset of another: Arogs $\subseteq$ Brafs, Crups $\subseteq$ Brafs, Dramps $\subseteq$ Arogs, Crups $\subseteq$ Dramps. Put them in a chain: Crups $\subseteq$ Dramps $\subseteq$ Arogs $\subseteq$ Brafs. Drawn as circles, the four sets are nested one inside the next, like $P$ and $Q$ in {{ref:fig:nest}}.
 
-So every Crup is an Arog and a Braf, which is choice (D). The others reverse an inclusion. "All Brafs are Crups" is the converse of "all Crups are Brafs", and nothing says that Brafs lie inside the smallest circle. For the others, take a land with three creatures: a Crup, a Dramp that isn't a Crup, and an Arog that isn't a Dramp. It satisfies all four facts. The second creature refutes (A), (B) and (C), and the third one refutes (E).`
+So every Crup is an Arog and a Braf, which is choice (D). The others reverse an inclusion. "All Brafs are Crups" is the converse of "all Crups are Brafs", and nothing says that Brafs lie inside the smallest circle. For the others, take a land with three creatures: a Crup, a Dramp that is not a Crup, and an Arog that is not a Dramp. It satisfies all four facts. The second creature refutes (A), (B) and (C), and the third one refutes (E).`
     },
     "ex-87": {
       kind: "example", slug: "1987-ajhsme-20",
       title: "One object is enough",
       solution: String.raw`The statement says something about every whole number $n$. To show it false we need one $n$ for which the "if" part holds and the "then" part fails: $n$ is not prime, but $n-2$ is prime.
 
-Test the choices. $9$ is not prime, and $9-2=7$ is prime. So $n=9$ is a counterexample, choice (A). The others fail to be counterexamples. For $12$ and $16$, the numbers $10$ and $14$ aren't prime, so the statement holds for them. For $13$ and $23$ the "if" part is false, since they are prime, so they say nothing about the statement.`
+Test the choices. $9$ is not prime, and $9-2=7$ is prime. So $n=9$ is a counterexample, choice (A). The others fail to be counterexamples. For $12$ and $16$, the numbers $10$ and $14$ are not prime, so the statement holds for them. For $13$ and $23$ the "if" part is false, since they are prime, so they say nothing about the statement.`
     },
     "a-19m": {
       kind: "practice", slug: "2019-mbmt-lower-counting-1", answer: "11", prompt: "Enter a number.",
@@ -581,25 +581,25 @@ Test the choices. $9$ is not prime, and $9-2=7$ is prime. So $n=9$ is a countere
     },
     "a-21a": {
       kind: "practice", slug: "2021-spring-amc-10a-7", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Write each fact as a statement about sets. Happy snakes can add. A snake that can't subtract can't add, so a snake that can add can subtract (if it couldn't subtract, it couldn't add). So the happy snakes are among the snakes that can subtract. No purple snake can subtract. Hence no happy snake is purple, choice (D).
+      solution: String.raw`Write each fact as a statement about sets. Happy snakes can add. A snake that cannot subtract cannot add, so a snake that can add can subtract (if it could not subtract, it could not add). So the happy snakes are among the snakes that can subtract. No purple snake can subtract. Hence no happy snake is purple, choice (D).
 
-The other choices don't follow. A collection with $4$ purple snakes that can't add and $5$ happy snakes that can add and subtract satisfies all three facts, and it refutes (A), (B), (C) and (E).`
+The other choices do not follow. A collection with $4$ purple snakes that cannot add and $5$ happy snakes that can add and subtract satisfies all three facts, and it refutes (A), (B), (C) and (E).`
     },
     "a-16a": {
       kind: "practice", slug: "2016-amc-12a-5", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The conjecture is a statement about every even integer greater than $2$. A counterexample is one object for which the "if" part holds and the "then" part fails: an even integer greater than $2$ that can't be written as a sum of two primes. That is choice (E). An odd integer says nothing about the conjecture, because it is outside the set the conjecture talks about.`
+      solution: String.raw`The conjecture is a statement about every even integer greater than $2$. A counterexample is one object for which the "if" part holds and the "then" part fails: an even integer greater than $2$ that cannot be written as a sum of two primes. That is choice (E). An odd integer says nothing about the conjecture, because it is outside the set the conjecture talks about.`
     },
     "a-68a": {
       kind: "practice", slug: "1968-ahsme-10", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By I there is a student $s$ who isn't honest. By II every fraternity member is honest, so $s$ is not a fraternity member. Hence some student is not a fraternity member, choice (C).
+      solution: String.raw`By I there is a student $s$ who is not honest. By II every fraternity member is honest, so $s$ is not a fraternity member. Hence some student is not a fraternity member, choice (C).
 
-The others don't follow. A school where every fraternity member is an honest student, and there are also some dishonest students, refutes (B), (D) and (E). A school with no fraternity members at all refutes (A).`
+The others do not follow. A school where every fraternity member is an honest student, and there are also some dishonest students, refutes (B), (D) and (E). A school with no fraternity members at all refutes (A).`
     },
     "a-59a": {
       kind: "practice", slug: "1959-ahsme-47", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`By III some student thinks, and by II that student is human. So some human thinks, and $(2)$ follows.
 
-The others don't follow, and for each one a small world shows it. Let there be two humans, a freshman who is not a student and a student who thinks. Then I, II and III hold, but $(1)$ fails. If instead the freshman is a student who thinks, $(3)$ fails. And if the only thinking humans are students, $(4)$ fails. So only $(2)$ is a consequence, choice (A).`
+The others do not follow, and for each one a small world shows it. Let there be two humans, a freshman who is not a student and a student who thinks. Then I, II and III hold, but $(1)$ fails. If instead the freshman is a student who thinks, $(3)$ fails. And if the only thinking humans are students, $(4)$ fails. So only $(2)$ is a consequence, choice (A).`
     },
     "a-00a": {
       kind: "practice", slug: "2000-amc-10-21", answer: "B", prompt: "Enter the letter of your choice.",
@@ -609,7 +609,7 @@ Statements I and III say opposite things about alligators, and neither follows. 
     },
     "pf-conv": {
       kind: "practice", proof: true,
-      problem: String.raw`The statement "if a whole number is a multiple of $6$, then it is a multiple of $3$" is true. Write down its converse, and decide whether the converse is true. Then explain why showing that $12$, $18$ and $24$ satisfy the converse doesn't prove it.`,
+      problem: String.raw`The statement "if a whole number is a multiple of $6$, then it is a multiple of $3$" is true. Write down its converse, and decide whether the converse is true. Then explain why showing that $12$, $18$ and $24$ satisfy the converse does not prove it.`,
       solution: String.raw`The original statement is true: a multiple of $6$ is $6k=3(2k)$, a multiple of $3$. Its converse is "if a whole number is a multiple of $3$, then it is a multiple of $6$". The converse is false. The number $9$ is a multiple of $3$ but not of $6$, and this one counterexample is enough.
 
 The numbers $12$, $18$ and $24$ are multiples of $3$ and of $6$, so the converse holds for them. But the converse claims something about every multiple of $3$. Checking some of them says nothing about the others, and $9$ is one of the others. In pictures: the multiples of $6$ form a circle inside the circle of multiples of $3$, and the converse would put the larger circle inside the smaller one.`
@@ -634,7 +634,7 @@ Since each of the four statements fails in some world that satisfies the hypothe
       kind: "example",
       title: "A list that checks itself",
       problem: String.raw`How many three-digit numbers have digit sum $4$?`,
-      solution: String.raw`List them in lexicographic order, grouped by the first digit. The first digit is $1$, $2$, $3$ or $4$, because it isn't $0$ and the sum is $4$.
+      solution: String.raw`List them in lexicographic order, grouped by the first digit. The first digit is $1$, $2$, $3$ or $4$, because it is not $0$ and the sum is $4$.
 
 - First digit $4$: the other two digits add to $0$, so only $400$.
 - First digit $3$: the others add to $1$: $310$, $301$.
@@ -674,9 +674,9 @@ The tree has $8$ paths. But the question asks for amounts, and two paths reach $
       problem: String.raw`Five lights stand in a row, all off. A move switches exactly two of the lights, each from off to on or from on to off. (a) Can exactly $3$ lights be on after some moves? (b) Can exactly $4$ be on? (c) Now change the rule: a move switches the first and second light, or the second and third light, and nothing else. Can the lights $3$ and $4$ be on and the others off?`,
       solution: String.raw`__(a)__ Watch the number of lights that are on. A move changes two lights. If both were off, the number goes up by $2$. If both were on, it goes down by $2$. If one was on and one off, it stays the same. So the number of lights that are on changes by $-2$, $0$ or $+2$, and its parity never changes. It starts at $0$, which is even, so it is always even. Exactly $3$ lights on is impossible.
 
-__(b)__ Parity allows $4$, but parity alone doesn't prove that $4$ can be reached. We must find the moves. Switch lights $1$ and $2$, then lights $3$ and $4$. Now $4$ lights are on.
+__(b)__ Parity allows $4$, but parity alone does not prove that $4$ can be reached. We must find the moves. Switch lights $1$ and $2$, then lights $3$ and $4$. Now $4$ lights are on.
 
-__(c)__ The parity argument still works, and "lights $3$ and $4$ on" has an even number of lights on. Yet it can't be reached: no move ever touches light $4$, so it stays off ({{ref:fig:lights}}). An unchanging quantity can only prove that something is impossible. To show that something is possible, we have to construct it.`
+__(c)__ The parity argument still works, and "lights $3$ and $4$ on" has an even number of lights on. Yet it cannot be reached: no move ever touches light $4$, so it stays off ({{ref:fig:lights}}). An unchanging quantity can only prove that something is impossible. To show that something is possible, we have to construct it.`
     },
     "b-11p": {
       kind: "practice", slug: "2011-pascal-contest-10", answer: "C", prompt: "Enter the letter of your choice.",
@@ -696,11 +696,11 @@ __(c)__ The parity argument still works, and "lights $3$ and $4$ on" has an even
     },
     "b-22p": {
       kind: "practice", slug: "2022-pascal-contest-21", answer: "64", prompt: "Enter a number.",
-      solution: String.raw`On the $10$ cm board the holes are on $9$ lines in each direction, so there are $9\cdot9=81$ holes. Each diagonal has $9$ holes, and the two diagonals share the center hole, because $9$ is odd. So $9+9-1=17$ holes have pegs, and $81-17=64$ are empty. On the $5$ cm board the same count gives $16$ holes, and $4+4=8$ pegs, since there the diagonals don't meet at a hole. This agrees with the picture.`
+      solution: String.raw`On the $10$ cm board the holes are on $9$ lines in each direction, so there are $9\cdot9=81$ holes. Each diagonal has $9$ holes, and the two diagonals share the center hole, because $9$ is odd. So $9+9-1=17$ holes have pegs, and $81-17=64$ are empty. On the $5$ cm board the same count gives $16$ holes, and $4+4=8$ pegs, since there the diagonals do not meet at a hole. This agrees with the picture.`
     },
     "b-26bm": {
       kind: "practice", slug: "2026-bmmt-individual-9", answer: "358", prompt: "Enter a number.",
-      solution: String.raw`We have $120=2^3\cdot3\cdot5$. A number with fewer digits is smaller, so use as few digits as possible. Two digits can't work, since $120>9\cdot9$. With three digits, one digit is $5$, and the other two have product $24$: $3$ and $8$, or $4$ and $6$. Putting the digits in increasing order, the candidates are $358$ and $456$. The smallest is $358$.`
+      solution: String.raw`We have $120=2^3\cdot3\cdot5$. A number with fewer digits is smaller, so use as few digits as possible. Two digits cannot work, since $120>9\cdot9$. With three digits, one digit is $5$, and the other two have product $24$: $3$ and $8$, or $4$ and $6$. Putting the digits in increasing order, the candidates are $358$ and $456$. The smallest is $358$.`
     },
     "b-08p": {
       kind: "practice", slug: "2008-pascal-contest-19", answer: "D", prompt: "Enter the letter of your choice.",
@@ -724,7 +724,7 @@ The bar has area $20\cdot16=320$. If no piece has area more than $5$, there are 
     },
     "b-00a5": {
       kind: "practice", slug: "2000-amc-8-5", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The period of $8$ years can't hold more than $2$ complete terms, but it can cut terms at both ends. Let year $1$ be the last year of one principal's term. Then years $2,3,4$ and $5,6,7$ are two full terms, and year $8$ is the first year of a fourth term. So $4$ principals are possible. Five would need three full middle terms, $9$ years, plus parts at the ends. The answer is $4$, choice (C).`
+      solution: String.raw`The period of $8$ years cannot hold more than $2$ complete terms, but it can cut terms at both ends. Let year $1$ be the last year of one principal's term. Then years $2,3,4$ and $5,6,7$ are two full terms, and year $8$ is the first year of a fourth term. So $4$ principals are possible. Five would need three full middle terms, $9$ years, plus parts at the ends. The answer is $4$, choice (C).`
     },
     "b-24b": {
       kind: "practice", slug: "2024-amc-10b-1", answer: "B", prompt: "Enter the letter of your choice.",
@@ -770,7 +770,7 @@ Dan is the last one present, choice (D). Writing the circle after every removal 
       kind: "practice", slug: "2025-mmaths-individual-1", answer: "5", prompt: "Enter a number.",
       solution: String.raw`Split the $1$s by their place. Ten consecutive numbers contain exactly one number ending in $1$, which gives one $1$ in the units place. A $1$ in the tens place comes only from $10,\dots,19$. So the list contains $7-1=6$ numbers from $10$ to $19$.
 
-Ten consecutive two-digit numbers with exactly six of them in the teens must start at $14$: the list $14,15,\dots,23$. (Ending at $15$ would start at $6$, which isn't a two-digit number.) Its $2$s are the tens digits of $20,21,22,23$ and the units digit of $22$, so the digit $2$ appears $5$ times.`
+Ten consecutive two-digit numbers with exactly six of them in the teens must start at $14$: the list $14,15,\dots,23$. (Ending at $15$ would start at $6$, which is not a two-digit number.) Its $2$s are the tens digits of $20,21,22,23$ and the units digit of $22$, so the digit $2$ appears $5$ times.`
     },
     "b-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-5", answer: "14", prompt: "Enter a number.",
@@ -811,7 +811,7 @@ Together $9+9+12=30$.`
       problem: String.raw`Seven coins lie in a row, all heads up. A move turns over exactly two of the coins. Show that the coins can never all lie tails up. Can six of them be tails up?`,
       solution: String.raw`Watch the number of coins that are heads up. A move turns two coins. If both were heads, the number of heads goes down by $2$. If both were tails, it goes up by $2$. Otherwise it stays the same. So the parity of the number of heads never changes. It starts at $7$, which is odd. All tails means $0$ heads, which is even, so it can never happen.
 
-Six tails means one head, which is odd, so parity allows it. And it can be done: turn coins $1$ and $2$, then $3$ and $4$, then $5$ and $6$. Parity shows the first claim. The second needs a construction, because parity can't prove that something is possible.`
+Six tails means one head, which is odd, so parity allows it. And it can be done: turn coins $1$ and $2$, then $3$ and $4$, then $5$ and $6$. Parity shows the first claim. The second needs a construction, because parity cannot prove that something is possible.`
     },
     "b-99u": {
       kind: "practice", slug: "1999-umd-hsmc-part-i-22", answer: "B", prompt: "Enter the letter of your choice.",
@@ -854,7 +854,7 @@ The numbers $100$ and $400$ themselves contain no $2$. So the answer is $100+20+
 - Even tens digit: $5$ choices for it ($0,2,4,6,8$), and odd hundreds and units digits: $5\cdot5\cdot5=125$.
 - Even units digit: also $125$.
 
-The total is $100+125+125=350$, choice (A). The first case is smaller because a three-digit number can't start with $0$.`
+The total is $100+125+125=350$, choice (A). The first case is smaller because a three-digit number cannot start with $0$.`
     },
     "ex-17f": {
       kind: "example", slug: "2017-fermat-contest-12",
@@ -865,12 +865,12 @@ By the tens digit: if it is $1$, the number is $21u$ and must be $218$ or $219$:
 
 Or split all $100$ numbers into those up to $217$ and those above. The ones up to $217$ are $200$ to $217$, which is $217-200+1=18$ numbers. So $100-18=82$ are larger, choice (B).
 
-The second split is a split into two cases, one of which is the set we don't want. This idea, counting the complement, returns in Section C1.3.4.`
+The second split is a split into two cases, one of which is the set we do not want. This idea, counting the complement, returns in Section C1.3.4.`
     },
     "c-split": {
       kind: "checkpoint",
       q: String.raw`We want to count the three-digit numbers that contain at least one $0$. Which pair of cases is disjoint and exhaustive?`,
-      choices: [String.raw`"The tens digit is $0$" and "the units digit is $0$".`, String.raw`"The tens digit is $0$" and "the tens digit isn't $0$ and the units digit is $0$".`, String.raw`"The number is a multiple of $10$" and "the tens digit is $0$".`, String.raw`"Exactly one digit is $0$" and "the units digit isn't $0$".`],
+      choices: [String.raw`"The tens digit is $0$" and "the units digit is $0$".`, String.raw`"The tens digit is $0$" and "the tens digit is not $0$ and the units digit is $0$".`, String.raw`"The number is a multiple of $10$" and "the tens digit is $0$".`, String.raw`"Exactly one digit is $0$" and "the units digit is not $0$".`],
       answer: "B",
       solution: String.raw`A three-digit number has its $0$s among the last two digits. In (B) the first case contains every number with a $0$ in the tens place, and the second the remaining ones with a $0$ in the units place. No number is in both, and none is missed: $90+81=171$ numbers. Choices (A) and (C) both count $100,200,\dots,900$ twice. Choice (D) contains numbers like $123$ with no $0$ at all.`
     },
@@ -887,7 +887,7 @@ The math circle and the language circle together have $70+54=124$ students, but 
     },
     "d-24p": {
       kind: "practice", slug: "2024-pascal-contest-8", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The $10$ students with black hair split into those who wear glasses ($3$) and those who don't. So $10-3=7$ have black hair and no glasses, choice (A).`
+      solution: String.raw`The $10$ students with black hair split into those who wear glasses ($3$) and those who do not. So $10-3=7$ have black hair and no glasses, choice (A).`
     },
     "d-15f": {
       kind: "practice", slug: "2015-fermat-contest-9", answer: "B", prompt: "Enter the letter of your choice.",
@@ -907,7 +907,7 @@ The math circle and the language circle together have $70+54=124$ students, but 
     },
     "d-25f": {
       kind: "practice", slug: "2025-fermat-contest-7", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Split by the number of arrows in the centre. Three: $30$. Two: $25$ or $21$. One: $20$, $16$ or $12$. None: $15$, $11$, $7$ or $3$. Among the choices, $16$, $11$, $7$ and $20$ appear, but $13$ doesn't, choice (C).`
+      solution: String.raw`Split by the number of arrows in the center. Three: $30$. Two: $25$ or $21$. One: $20$, $16$ or $12$. None: $15$, $11$, $7$ or $3$. Among the choices, $16$, $11$, $7$ and $20$ appear, but $13$ does not, choice (C).`
     },
     "d-13bm": {
       kind: "practice", slug: "2013-bmmt-individual-12", answer: "225", prompt: "Enter a number.",
@@ -940,8 +940,8 @@ So $100+90+81+1=272$, choice (D).`
       solution: String.raw`A $4$ can only be the first or the third digit. Split by the number of $4$s.
 
 - Two $4$s, in places $1$ and $3$: places $2$ and $4$ hold the $2$ and the $7$, in $2$ orders. The last rule holds because of the two $4$s. $2$ codes.
-- One $4$, in place $1$: places $2,3,4$ hold the $2$, the $7$ and one more digit $x$, which can't be $2$, $4$ or $7$. The last rule needs $x=1$ or $x=6$. Each choice gives $6$ orders: $12$ codes.
-- One $4$, in place $3$: places $1,2,4$ hold $2$, $7$ and $x\in\{1,6\}$, but the $2$ can't be first. Of the $6$ orders, $2$ put the $2$ first, so $4$ remain for each $x$: $8$ codes.
+- One $4$, in place $1$: places $2,3,4$ hold the $2$, the $7$ and one more digit $x$, which cannot be $2$, $4$ or $7$. The last rule needs $x=1$ or $x=6$. Each choice gives $6$ orders: $12$ codes.
+- One $4$, in place $3$: places $1,2,4$ hold $2$, $7$ and $x\in\{1,6\}$, but the $2$ cannot be first. Of the $6$ orders, $2$ put the $2$ first, so $4$ remain for each $x$: $8$ codes.
 
 The total is $2+12+8=22$.`
     },
@@ -955,7 +955,7 @@ The total is $2+12+8=22$.`
     },
     "d-11a": {
       kind: "practice", slug: "2011-amc-8-6", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The adults who own only a motorcycle are those who don't own a car: $351-331=20$. So $45-20=25$ own both, and $331-25=306$ car owners have no motorcycle, choice (D).`
+      solution: String.raw`The adults who own only a motorcycle are those who do not own a car: $351-331=20$. So $45-20=25$ own both, and $331-25=306$ car owners have no motorcycle, choice (D).`
     },
     "d-03u": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-3", answer: "B", prompt: "Enter the letter of your choice.",
@@ -979,7 +979,7 @@ The total is $2+12+8=22$.`
     },
     "ex-07a": {
       kind: "example", slug: "2007-amc-8-4",
-      title: "The ways change, their number doesn't",
+      title: "The ways change, their number does not",
       solution: String.raw`Choose the entering window first: $6$ ways. Then the leaving window: any window but that one, $5$ ways. Which $5$ windows these are depends on the first choice, but there are always $5$, and different choices give different trips. So there are $6\cdot5=30$ ways, choice (D).
 
 Choice (E), $36=6\cdot6$, would allow leaving by the same window. Choice (B), $15$, counts sets of two windows and forgets which one is for entering.`
@@ -987,7 +987,7 @@ Choice (E), $36=6\cdot6$, would allow leaving by the same window. Choice (B), $1
     "ex-15a10": {
       kind: "example", slug: "2015-amc-8-10",
       title: "Choose the restricted digit first",
-      solution: String.raw`Fill the digits from the left. The thousands digit can't be $0$: $9$ ways. The hundreds digit can be any digit except the first, including $0$: $9$ ways. Then $8$ for the tens digit and $7$ for the units digit. So there are $9\cdot9\cdot8\cdot7=4536$ integers, choice (B).
+      solution: String.raw`Fill the digits from the left. The thousands digit cannot be $0$: $9$ ways. The hundreds digit can be any digit except the first, including $0$: $9$ ways. Then $8$ for the tens digit and $7$ for the units digit. So there are $9\cdot9\cdot8\cdot7=4536$ integers, choice (B).
 
 Filling from the right goes wrong. The units digit has $10$ ways, the tens $9$, the hundreds $8$, and then the number of ways for the thousands digit is $7$ or $6$, depending on whether $0$ was already used. The principle needs a fixed number at each step, so start with the digit that has the extra restriction.`
     },
@@ -1003,16 +1003,16 @@ Filling from the right goes wrong. The units digit has $10$ ways, the tens $9$, 
       title: "In or out",
       solution: String.raw`A hamburger is decided by the number of patties and the collection of condiments. The patties: $3$ ways. The condiments: each of the $8$ is on the burger or not, $2$ ways each, so $2^8=256$ collections, including no condiments at all. So there are $3\cdot256=768$ hamburgers, choice (C).
 
-Choice (D), $8\cdot7\cdots1$, counts orders of the condiments. But the order in which ketchup and mustard are added doesn't make a different hamburger.`
+Choice (D), $8\cdot7\cdots1$, counts orders of the condiments. But the order in which ketchup and mustard are added does not make a different hamburger.`
     },
     "ex-05f": {
       kind: "example", slug: "2005-fermat-contest-12",
       title: "A route in steps",
-      solution: String.raw`A path is three moves: from the $2$ to a $0$, from that $0$ to a touching $0$, and from there to a touching $5$. In the figure the $2$ touches all $6$ zeros: $6$ ways. Each $0$ of the ring touches exactly $2$ other zeros, its neighbors in the ring: $2$ ways. Each $0$ of the ring touches exactly $3$ circles of the outer ring, all of them $5$s: $3$ ways. The numbers don't depend on which $0$ was chosen, so there are $6\cdot2\cdot3=36$ paths, choice (A).`
+      solution: String.raw`A path is three moves: from the $2$ to a $0$, from that $0$ to a touching $0$, and from there to a touching $5$. In the figure the $2$ touches all $6$ zeros: $6$ ways. Each $0$ of the ring touches exactly $2$ other zeros, its neighbors in the ring: $2$ ways. Each $0$ of the ring touches exactly $3$ circles of the outer ring, all of them $5$s: $3$ ways. The numbers do not depend on which $0$ was chosen, so there are $6\cdot2\cdot3=36$ paths, choice (A).`
     },
     "e-15m": {
       kind: "practice", slug: "2015-mbmt-lower-counting-1", answer: "15", prompt: "Enter a number.",
-      solution: String.raw`Choose a stone from the first pile, $3$ ways, then one from the second, $5$ ways: $3\cdot5=15$. The order of picking doesn't create new outcomes, because the two stones come from different piles.`
+      solution: String.raw`Choose a stone from the first pile, $3$ ways, then one from the second, $5$ ways: $3\cdot5=15$. The order of picking does not create new outcomes, because the two stones come from different piles.`
     },
     "e-16m": {
       kind: "practice", slug: "2016-mbmt-lower-counting-1", answer: "2016", prompt: "Enter a number.",
@@ -1048,7 +1048,7 @@ Choice (D), $8\cdot7\cdots1$, counts orders of the condiments. But the order in 
     },
     "e-18m7": {
       kind: "practice", slug: "2018-mbmt-lower-counting-7", answer: "36", prompt: "Enter a number.",
-      solution: String.raw`Place the black piece: $9$ squares. It blocks its row and its column, $5$ squares in all, which leaves $4$ squares for the white piece ({{ref:fig:board3}}). The number $4$ doesn't depend on where the black piece is. So $9\cdot4=36$.`
+      solution: String.raw`Place the black piece: $9$ squares. It blocks its row and its column, $5$ squares in all, which leaves $4$ squares for the white piece ({{ref:fig:board3}}). The number $4$ does not depend on where the black piece is. So $9\cdot4=36$.`
     },
     "e-22bt": {
       kind: "practice", slug: "2022-bmt-discrete-math-1", answer: "18", prompt: "Enter a number.",
@@ -1072,7 +1072,7 @@ Choice (D), $8\cdot7\cdots1$, counts orders of the condiments. But the order in 
     },
     "e-22pu": {
       kind: "practice", slug: "2022-pumac-division-b-combinatorics-1", answer: "73728", prompt: "Enter a number.",
-      solution: String.raw`At the start all four rows have $4$ chocolates ({{ref:fig:box4}}), so the first chocolate can be any of $16$. Now three rows have the most, $4$, so the second is one of $3\cdot4=12$. Then two rows have $4$: $8$ ways. Then one row: $4$ ways. Now every row has $3$, and the fifth chocolate is any of $12$. The number of ways at each step doesn't depend on the earlier choices, so the answer is $16\cdot12\cdot8\cdot4\cdot12=73728$.`
+      solution: String.raw`At the start all four rows have $4$ chocolates ({{ref:fig:box4}}), so the first chocolate can be any of $16$. Now three rows have the most, $4$, so the second is one of $3\cdot4=12$. Then two rows have $4$: $8$ ways. Then one row: $4$ ways. Now every row has $3$, and the fifth chocolate is any of $12$. The number of ways at each step does not depend on the earlier choices, so the answer is $16\cdot12\cdot8\cdot4\cdot12=73728$.`
     },
     "e-20u": {
       kind: "practice", slug: "2020-utah-state-math-contest-senior-20", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1117,7 +1117,7 @@ So there are $3\cdot6\cdot4=72$ meals, choice (C). Choosing a "first" and a "sec
     },
     "f-16m5": {
       kind: "practice", slug: "2016-mbmt-lower-counting-5", answer: "59", prompt: "Enter a number.",
-      solution: String.raw`For the meat there are $5$ options: one of the $4$ meats or none. Likewise $4$ options for vegetables and $3$ for cheese, so $5\cdot4\cdot3=60$ pizzas. Exactly one of them has no topping at all, and it isn't allowed. So $59$.`
+      solution: String.raw`For the meat there are $5$ options: one of the $4$ meats or none. Likewise $4$ options for vegetables and $3$ for cheese, so $5\cdot4\cdot3=60$ pizzas. Exactly one of them has no topping at all, and it is not allowed. So $59$.`
     },
     "f-25mm5": {
       kind: "practice", slug: "2025-mbmt-lower-counting-5", answer: "107", prompt: "Enter a number.",
@@ -1164,16 +1164,16 @@ So the answer is $6$. Both parts are needed. Without the second part we would on
       q: String.raw`Max chooses the six numbers $1,2,3,4,5,10$ from $1$ to $10$ and notices that $1+10=11$. What does this show?`,
       choices: [String.raw`Any six numbers from $1$ to $10$ contain two with sum $11$.`, String.raw`Only that six numbers can contain two with sum $11$; a guarantee is a claim about every choice of six numbers.`, String.raw`That five numbers are not enough.`, String.raw`That six is the least number that guarantees the sum $11$.`],
       answer: "B",
-      solution: String.raw`One example shows that something can happen. A guarantee says that it happens for every possible choice, and that needs an argument such as the boxes of {{ref:ex-pairs}}. The tempting choice (A) is true, but Max's example doesn't prove it. Choice (C) needs a choice of five numbers without such a pair.`
+      solution: String.raw`One example shows that something can happen. A guarantee says that it happens for every possible choice, and that needs an argument such as the boxes of {{ref:ex-pairs}}. The tempting choice (A) is true, but Max's example does not prove it. Choice (C) needs a choice of five numbers without such a pair.`
     },
     "ex-19a4": {
       kind: "example", slug: "2019-amc-10a-4",
       title: "The worst case",
-      solution: String.raw`Look for the largest draw without $15$ balls of one color. From each color take as many as possible but at most $14$: $14$ red, $14$ green, $14$ yellow, all $13$ blue, all $11$ white and all $9$ black. That is $75$ balls, and no color has $15$. So $75$ balls don't guarantee it.
+      solution: String.raw`Look for the largest draw without $15$ balls of one color. From each color take as many as possible but at most $14$: $14$ red, $14$ green, $14$ yellow, all $13$ blue, all $11$ white and all $9$ black. That is $75$ balls, and no color has $15$. So $75$ balls do not guarantee it.
 
 Now draw $76$ balls. If no color had $15$, each of red, green and yellow would have at most $14$, and the others at most $13+11+9$, so at most $75$ balls in all. That is impossible. The answer is $76$, choice (B).
 
-The pigeonhole principle with six boxes and $k=14$ would give $6\cdot14+1=85$, which is too large. Some colors don't have $14$ balls, so the worst case is computed color by color.`
+The pigeonhole principle with six boxes and $k=14$ would give $6\cdot14+1=85$, which is too large. Some colors do not have $14$ balls, so the worst case is computed color by color.`
     },
     "f-25bm4": {
       kind: "practice", slug: "2025-bmmt-individual-4", answer: "4", prompt: "Enter a number.",
@@ -1252,7 +1252,7 @@ For five numbers it is false: $1,2,3,4,5$ contains no two numbers that differ by
     },
     "r-06p": {
       kind: "practice", slug: "2006-pascal-contest-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The repeated faces don't create new sums, so use the faces $2,3,5,8$. List the sums of two faces in order, the smaller face first: $2+2=4$, $2+3=5$, $2+5=7$, $2+8=10$, $3+3=6$, $3+5=8$, $3+8=11$, $5+5=10$, $5+8=13$, $8+8=16$. The sum $10$ appears twice. The different sums are $4,5,6,7,8,10,11,13,16$, which is $9$, choice (D).`
+      solution: String.raw`The repeated faces do not create new sums, so use the faces $2,3,5,8$. List the sums of two faces in order, the smaller face first: $2+2=4$, $2+3=5$, $2+5=7$, $2+8=10$, $3+3=6$, $3+5=8$, $3+8=11$, $5+5=10$, $5+8=13$, $8+8=16$. The sum $10$ appears twice. The different sums are $4,5,6,7,8,10,11,13,16$, which is $9$, choice (D).`
     },
     "r-02f": {
       kind: "practice", slug: "2002-fermat-contest-13", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1268,7 +1268,7 @@ For five numbers it is false: $1,2,3,4,5$ contains no two numbers that differ by
     },
     "r-04u": {
       kind: "practice", slug: "2004-umd-hsmc-part-i-4", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The digits that are squares are $0,1,4,9$. The tens digit can't be $0$, so it has $3$ choices, and the units digit has $4$. So $3\cdot4=12$, choice (D).`
+      solution: String.raw`The digits that are squares are $0,1,4,9$. The tens digit cannot be $0$, so it has $3$ choices, and the units digit has $4$. So $3\cdot4=12$, choice (D).`
     },
     "r-08b": {
       kind: "practice", slug: "2008-amc-10b-1", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1291,7 +1291,7 @@ For five numbers it is false: $1,2,3,4,5$ contains no two numbers that differ by
       kind: "practice", slug: "2025-umd-hsmc-part-i-10", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The first letter: $26$ ways. The last letter is the same. The nine middle letters are different from it and from each other: $25,24,\dots,17$ ways. So
 $$N=26\cdot25\cdot24\cdots17.$$
-Estimate: the ten factors are between $17$ and $26$, so $N$ is between $17^{10}$ and $26^{10}$, which isn't precise enough. Multiply in pairs: $26\cdot17=442$, $25\cdot18=450$, $24\cdot19=456$, $23\cdot20=460$, $22\cdot21=462$. Each pair is between $400$ and $500$, so $N$ is between $400^5\approx1.0\cdot10^{13}$ and $500^5\approx3.1\cdot10^{13}$. That is between $10^{12}$ and $10^{15}$, choice (C).`
+Estimate: the ten factors are between $17$ and $26$, so $N$ is between $17^{10}$ and $26^{10}$, which is not precise enough. Multiply in pairs: $26\cdot17=442$, $25\cdot18=450$, $24\cdot19=456$, $23\cdot20=460$, $22\cdot21=462$. Each pair is between $400$ and $500$, so $N$ is between $400^5\approx1.0\cdot10^{13}$ and $500^5\approx3.1\cdot10^{13}$. That is between $10^{12}$ and $10^{15}$, choice (C).`
     },
     "r-11h": {
       kind: "practice", slug: "2011-hmmt-november-general-3", answer: "6", prompt: "Enter a number.",
@@ -1338,9 +1338,9 @@ Every moon has at least one property, so the moons split into the three groups a
     "ch-18h": {
       kind: "practice", slug: "2018-hmmt-november-general-4", answer: "181440", prompt: "Enter a number.",
       hints: [String.raw`The ten digits $0,\dots,9$ have sum $45$. Which two digits are left out?`],
-      solution: String.raw`An eight-digit number with distinct digits uses all digits except two. Its digit sum is $45$ minus the sum of the two missing digits, and it is a multiple of $9$ exactly when the missing digits add to $0$ or $9$ (N1.1.3). Two different digits can't add to $0$, so the missing pair is $\{0,9\}$, $\{1,8\}$, $\{2,7\}$, $\{3,6\}$ or $\{4,5\}$.
+      solution: String.raw`An eight-digit number with distinct digits uses all digits except two. Its digit sum is $45$ minus the sum of the two missing digits, and it is a multiple of $9$ exactly when the missing digits add to $0$ or $9$ (N1.1.3). Two different digits cannot add to $0$, so the missing pair is $\{0,9\}$, $\{1,8\}$, $\{2,7\}$, $\{3,6\}$ or $\{4,5\}$.
 
-If $0$ and $9$ are missing, the eight digits $1,\dots,8$ can be arranged in $8\cdot7\cdots1=40320$ ways. In the other four cases the digits include $0$, which can't be first. Choose the first digit first: $7$ ways (not $0$), then $7,6,\dots,1$ for the rest, so $7\cdot7\cdot6\cdots1=35280$. The total is $40320+4\cdot35280=181440$.`
+If $0$ and $9$ are missing, the eight digits $1,\dots,8$ can be arranged in $8\cdot7\cdots1=40320$ ways. In the other four cases the digits include $0$, which cannot be first. Choose the first digit first: $7$ ways (not $0$), then $7,6,\dots,1$ for the rest, so $7\cdot7\cdot6\cdots1=35280$. The total is $40320+4\cdot35280=181440$.`
     },
     "ch-13s": {
       kind: "practice", slug: "2013-smt-advanced-1", answer: "273", prompt: "Enter a number.",
@@ -1387,7 +1387,7 @@ __The count, split by $k$.__ For $k=1,\dots,9$ the odd factor is $1,3,7,15,31,63
     "ch-19ai": {
       kind: "practice", slug: "2019-aime-i-4", answer: "122", prompt: "Enter a number.",
       hints: [String.raw`Count the ways to make exactly $j$ substitutions. How many substitutes are available for the second one?`],
-      solution: String.raw`Split by the number of substitutions, $0$, $1$, $2$ or $3$. Each substitution chooses a player on the field ($11$ ways, since there are always $11$ on the field) and a substitute who hasn't played yet.
+      solution: String.raw`Split by the number of substitutions, $0$, $1$, $2$ or $3$. Each substitution chooses a player on the field ($11$ ways, since there are always $11$ on the field) and a substitute who has not played yet.
 
 - $0$ substitutions: $1$ way.
 - $1$: $11\cdot11=121$.

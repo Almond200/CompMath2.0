@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["geometry-1/G1.2"] = {
 
 A triangle has six measurements: three sides and three angles. You never need all six. Three well-chosen ones already force the other three, and then a second triangle with the same three measurements must be an exact copy of the first.
 
-That is worth more than it sounds. Suppose two triangles in a figure share those three measurements. Then __every__ side and angle of one equals the matching side or angle of the other, including ones you could never have worked out. You can prove that two lengths are equal without knowing either length. Most of this chapter is about finding two such triangles, and in the later sections about drawing them when the figure doesn't show them.
+That is worth more than it sounds. Suppose two triangles in a figure share those three measurements. Then __every__ side and angle of one equals the matching side or angle of the other, including ones you could never have worked out. You can prove that two lengths are equal without knowing either length. Most of this chapter is about finding two such triangles, and in the later sections about drawing them when the figure does not show them.
 
 ### What you need
 
@@ -27,7 +27,7 @@ Now keep the $4$ and the $5$ and stretch $BC$ to $10$.
 
 {{fig:fail}}
 
-In {{ref:fig:fail}} the two sides can't reach each other, since $4+5<10$. If $BC$ were exactly $9$, they would just touch at a point of $BC$, and the "triangle" would be flat. We call that a __degenerate__ triangle, and it doesn't count as a triangle.
+In {{ref:fig:fail}} the two sides cannot reach each other, since $4+5<10$. If $BC$ were exactly $9$, they would just touch at a point of $BC$, and the "triangle" would be flat. We call that a __degenerate__ triangle, and it does not count as a triangle.
 
 :::theorem thm-ineq | Triangle inequality | triangle inequality
 Each side of a triangle is shorter than the other two sides together. In the other direction, if three positive lengths have this property, then there is a triangle with those sides.
@@ -54,9 +54,9 @@ Look at {{ref:fig:quad}} once more. The three sides $a$, $b$ and $c$ form a path
 
 {{item:p-utah17}}
 
-{{item:p-ajhsme92}}
-
 {{item:p-mbmt16}}
+
+{{item:p-ajhsme92}}
 
 {{item:p-amc03}}
 
@@ -165,19 +165,19 @@ Put the equal legs together as $AC$, with the triangles on opposite sides and bo
 
 ### Practice
 
-{{item:p-amc8-14}}
-
 {{item:p-cayley24}}
 
-{{item:p-amc8-00}}
+{{item:p-amc8-14}}
 
-{{item:p-ahsme57}}
+{{item:p-amc8-00}}
 
 {{item:p-ahsme93}}
 
 {{item:p-ahsme87}}
 
-{{item:p-amc8-05}}`
+{{item:p-amc8-05}}
+
+{{item:p-ahsme57}}`
     },
     "G1.2.4": {
       body: String.raw`Sometimes the figure has no pair of congruent triangles in it, and you have to put one there. The question to ask is not "what can I draw?" but "which two lengths or angles do I want to compare, and what would bring them together?"
@@ -254,14 +254,14 @@ This is also why the ruler-and-compass construction of a perpendicular bisector 
 
 {{item:p-rightbis}}
 
-{{item:p-ahsme56}}
-
 {{item:p-mbmt18}}
+
+{{item:p-ahsme56}}
 
 {{item:p-alts}}`
     },
     "G1.2.6": {
-      body: String.raw`An isosceles triangle is easy to use when it stands on its base with two tick marks. In contest problems it lies on its side, shares its legs with other triangles, or isn't mentioned at all. Three places to look:
+      body: String.raw`An isosceles triangle is easy to use when it stands on its base with two tick marks. In contest problems it lies on its side, shares its legs with other triangles, or is not mentioned at all. Three places to look:
 
 - __Equal radii.__ Two points on a circle and its center always make an isosceles triangle.
 - __A chain of equal segments__, such as $AB=BC=CD$. Each pair of neighbors makes a triangle.
@@ -275,7 +275,7 @@ A single isosceles triangle turns one angle into all three. Two of them that sha
 
 {{item:ex-fermat01}}
 
-Notice what happened in both problems. There was an unknown angle that the problem never fixes, and it canceled. So don't give up when the data seem to be too few. Give the unknown a letter and keep going.
+Notice what happened in both problems. There was an unknown angle that the problem never fixes, and it canceled. So do not give up when the data seem to be too few. Give the unknown a letter and keep going.
 
 {{item:ex-cayley08}}
 
@@ -283,11 +283,11 @@ Notice what happened in both problems. There was an unknown angle that the probl
 
 {{item:p-cayley11}}
 
-{{item:p-ahsme77}}
-
 {{item:p-umd11}}
 
 {{item:p-amc10-21}}
+
+{{item:p-ahsme77}}
 
 {{item:p-umd26}}
 
@@ -312,7 +312,7 @@ Three lengths make a triangle exactly when the longest is less than the sum of t
 
 - Using two sides and an angle that is not between them.
 - Writing $\triangle ABC\cong\triangle DEF$ with the letters out of order, and then reading off a false equality.
-- Assuming that a segment is a bisector, a median __and__ an altitude in a triangle that isn't known to be isosceles.
+- Assuming that a segment is a bisector, a median __and__ an altitude in a triangle that is not known to be isosceles.
 - Forgetting that in "an isosceles triangle has an angle of $40^\circ$" the angle may be at the base or at the vertex.
 
 ### Where this goes next
@@ -341,12 +341,12 @@ Congruent triangles have the same shape and the same size. The next chapter keep
 
 The base must be positive: $2k<23$, so $k\le11$. And the base must be less than the two legs together: $23-2k<2k$, so $4k>23$ and $k\ge6$. The other inequalities say that $k$ is less than $k$ plus the base, which is always true.
 
-So $k=6,7,8,9,10,11$, and there are $6$ triangles, choice (C). The perimeter is odd and isn't a multiple of $3$, so none of them is equilateral.`
+So $k=6,7,8,9,10,11$, and there are $6$ triangles, choice (C). The perimeter is odd and is not a multiple of $3$, so none of them is equilateral.`
     },
     "ex-shared": {
       kind: "example", slug: "2009-amc-10a-12",
       title: "One segment in two triangles",
-      solution: String.raw`The four sides of a quadrilateral don't fix its shape, so $BD$ can't be calculated. But $BD$ is a side of two triangles, just as $e$ is in {{ref:fig:quad}}, and each gives limits.
+      solution: String.raw`The four sides of a quadrilateral do not fix its shape, so $BD$ cannot be calculated. But $BD$ is a side of two triangles, just as $e$ is in {{ref:fig:quad}}, and each gives limits.
 
 {{fig:quad}}
 
@@ -354,7 +354,7 @@ In triangle $BCD$ the other sides are $17$ and $5$, so $12<BD<22$. In triangle $
     },
     "p-utah17": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-1", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Compare the longest length with the sum of the other two: $8<12$, $5<6$, $10<11$, $1<2$, but $10>9$. The lengths $3,6,10$ can't form a triangle: choice (E).`
+      solution: String.raw`Compare the longest length with the sum of the other two: $8<12$, $5<6$, $10<11$, $1<2$, but $10>9$. The lengths $3,6,10$ cannot form a triangle: choice (E).`
     },
     "p-ajhsme92": {
       kind: "practice", slug: "1992-ajhsme-17", answer: "B", prompt: "Enter the letter of your choice.",
@@ -370,7 +370,7 @@ In triangle $BCD$ the other sides are $17$ and $5$, so $12<BD<22$. In triangle $
     },
     "p-amc00": {
       kind: "practice", slug: "2000-amc-10-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both $x$ and $y$ lie strictly between $6-4=2$ and $6+4=10$. Two numbers in that range differ by less than $8$, and every positive difference below $8$ occurs, for example with $x=2+t$ and $y=2+t+d$ for a small $t$. So $8$ is the smallest positive number that can't occur: choice (D).`
+      solution: String.raw`Both $x$ and $y$ lie strictly between $6-4=2$ and $6+4=10$. Two numbers in that range differ by less than $8$, and every positive difference below $8$ occurs, for example with $x=2+t$ and $y=2+t+d$ for a small $t$. So $8$ is the smallest positive number that cannot occur: choice (D).`
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -433,7 +433,7 @@ Matching the letters is the whole art here: $B$ goes with $C$, and $E$ goes with
       kind: "practice", slug: "2006-amc-8-19", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Read the matching from the letters: $\triangle ABD\cong\triangle ECD$ gives $AB=EC=11$. The triangle is isosceles with $BC=AB=11$, and $D$ is the midpoint of $BC$, so $BD=5.5$, choice (D).
 
-The congruence doesn't have to be given. $D$ is the midpoint of both $BC$ and $AE$, so it follows as in {{ref:ex-cross}}.`
+The congruence does not have to be given. $D$ is the midpoint of both $BC$ and $AE$, so it follows as in {{ref:ex-cross}}.`
     },
     "p-letters": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
@@ -463,7 +463,7 @@ In fact any segment from $A$ that does two of the three jobs (bisector, median, 
     "ex-cases": {
       kind: "example", slug: "2009-amc-8-19",
       title: "Which angles are the equal ones?",
-      solution: String.raw`An isosceles triangle has two equal angles, but the problem doesn't say which. Among the angles $70^\circ$, $x^\circ$ and the third one, either of three pairs can be equal.
+      solution: String.raw`An isosceles triangle has two equal angles, but the problem does not say which. Among the angles $70^\circ$, $x^\circ$ and the third one, either of three pairs can be equal.
 
 - The $70^\circ$ and $x^\circ$ angles are equal: $x=70$.
 - The $70^\circ$ angle and the third are equal: $x=180-140=40$.
@@ -614,7 +614,7 @@ The other diagonal does not usually bisect $AC$. In {{ref:fig:kite}}, $K$ is the
       problem: String.raw`In triangle $ABC$, $AB=9$ and $AC=14$. The perpendicular bisector of $BC$ meets $AC$ at $P$. Find the perimeter of triangle $ABP$ ({{ref:fig:perim}}).
 
 {{fig:perim}}`,
-      solution: String.raw`We can't find $BP$ or $AP$ separately, because $BC$ isn't given. But $P$ is on the perpendicular bisector of $BC$, so $BP=PC$ ({{ref:thm-pbis}}). Then
+      solution: String.raw`We cannot find $BP$ or $AP$ separately, because $BC$ is not given. But $P$ is on the perpendicular bisector of $BC$, so $BP=PC$ ({{ref:thm-pbis}}). Then
 $$AB+BP+PA=AB+PC+PA.$$
 $P$ is on the segment $AC$, so $PC+PA=AC$. The perimeter is $9+14=23$.
 
@@ -623,11 +623,11 @@ The theorem moved $BP$ onto the line $AC$, where it joins $PA$.`
     "c-false": {
       kind: "checkpoint",
       q: String.raw`$D$ is a point on side $BC$ of triangle $ABC$, with $BD=DC$ and $\angle BAD=\angle CAD$. A student writes: "$BD=CD$, $AD=AD$ and $\angle BAD=\angle CAD$, so the triangles $ABD$ and $ACD$ are congruent, and $AB=AC$." What do you say?`,
-      choices: [String.raw`The proof is correct.`, String.raw`The conclusion is true, but the reason given doesn't prove it.`, String.raw`The conclusion is false.`],
+      choices: [String.raw`The proof is correct.`, String.raw`The conclusion is true, but the reason given does not prove it.`, String.raw`The conclusion is false.`],
       answer: "B",
       solution: String.raw`The angle at $A$ is not between the sides $BD$ and $AD$, so this is SSA, which proves nothing. The conclusion is still true, and doubling the median proves it. As in {{ref:fig:double}}, with $D$ the midpoint here, take $F$ on ray $AD$ with $DF=AD$. Then $CF=AB$ and $\angle CFD=\angle BAD=\angle CAD$. Triangle $ACF$ has equal angles at $F$ and $A$, so $AC=CF=AB$.
 
-A true conclusion doesn't make an argument valid.`
+A true conclusion does not make an argument valid.`
     },
     "p-kite": {
       kind: "practice", answer: "115", prompt: "Enter a number of degrees.",
@@ -680,7 +680,7 @@ The triangles $ABE$ and $ACF$ also work: they have right angles, the shared angl
 
 $AC=CD$, so triangle $ACD$ is isosceles and $\angle CAD=\angle CDA$. The second of these is an exterior angle of triangle $ABD$, so $\angle CDA=x+\beta$. Therefore
 $$\angle CAB=\angle CAD+x=2x+\beta.$$
-Now $\angle CAB-\angle B=2x$, and this is $30^\circ$. So $x=15^\circ$, choice (E). We never learned $\beta$, and we didn't need it.`
+Now $\angle CAB-\angle B=2x$, and this is $30^\circ$. So $x=15^\circ$, choice (E). We never learned $\beta$, and we did not need it.`
     },
     "ex-fermat01": {
       kind: "example", slug: "2001-fermat-contest-16",
@@ -688,9 +688,9 @@ Now $\angle CAB-\angle B=2x$, and this is $30^\circ$. So $x=15^\circ$, choice (E
       solution: String.raw`Work backward: $\angle XDY$ is what is left of the straight angle at $D$ after $\angle ADX$ and $\angle CDY$ are removed. Each of those is a base angle of an isosceles triangle, one with vertex $A$ and one with vertex $C$:
 $$\angle ADX=\tfrac12(180^\circ-\angle A),$$
 $$\angle CDY=\tfrac12(180^\circ-\angle C).$$
-We don't know $\angle A$ or $\angle C$, but their sum is $90^\circ$. So the two angles together are $\frac12(360^\circ-90^\circ)=135^\circ$, and $\angle XDY=180^\circ-135^\circ=45^\circ$, choice (C).
+We do not know $\angle A$ or $\angle C$, but their sum is $90^\circ$. So the two angles together are $\frac12(360^\circ-90^\circ)=135^\circ$, and $\angle XDY=180^\circ-135^\circ=45^\circ$, choice (C).
 
-The answer choice "not determined" is there for readers who stop when they can't find each angle by itself.`
+The answer choice "not determined" is there for readers who stop when they cannot find each angle by itself.`
     },
     "ex-cayley08": {
       kind: "example", slug: "2008-cayley-contest-16",
@@ -820,7 +820,7 @@ Here equal angles gave equal sides, and the equal sides gave the next angles.`
     },
     "r-lehigh04": {
       kind: "practice", slug: "2004-lehigh-math-contest-18", answer: "20", prompt: "Enter a number of degrees.",
-      solution: String.raw`The angles at $A$ and $C$ aren't given, only $\angle A+\angle C=140^\circ$. Write $\angle A=\alpha$ and $\angle C=\gamma$.
+      solution: String.raw`The angles at $A$ and $C$ are not given, only $\angle A+\angle C=140^\circ$. Write $\angle A=\alpha$ and $\angle C=\gamma$.
 
 Triangle $ADE$ is isosceles, so $\angle AED=90^\circ-\frac12\alpha$, and $\angle CEF=180^\circ-\angle AED=90^\circ+\frac12\alpha$. In triangle $CEF$ the angle at $C$ is $\frac12\gamma$, so
 $$\angle CFE=90^\circ-\tfrac12\alpha-\tfrac12\gamma=90^\circ-70^\circ.$$
@@ -857,7 +857,7 @@ So $a_{11}\ge89a_1$. The list itself reaches $89$: any two of its terms add to a
 
 So $CD=CE$ ({{ref:fig:pumac13}}), a third isosceles triangle that the problem never mentions. Its vertex angle is $\angle DCE=78^\circ-24^\circ=54^\circ$, and $\angle CED=\frac12(180^\circ-54^\circ)=63^\circ$. Finally $\angle BED=63^\circ-51^\circ=12^\circ$.
 
-An angle chase alone can't finish this problem. The angles at $D$ and $E$ are linked only through the equal lengths.`
+An angle chase alone cannot finish this problem. The angles at $D$ and $E$ are linked only through the equal lengths.`
     },
     "ch-mbmt24": {
       kind: "practice", slug: "2024-mbmt-lower-geometry-7", answer: "540/7", prompt: "Enter a fraction.",

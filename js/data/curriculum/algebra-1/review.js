@@ -51,7 +51,7 @@ Choice (A) is the smallest possible value, for $y=4$ and $x=-2$.`
       solution: String.raw`Water is added, and salt leaves with the liquid that we take out. So follow what stays (A1.3.3): each time the fraction $1-\frac x{60}$ of the salt stays in the tank. The volume is always $60$ liters, so the percent changes by the same factor:
 $$36\left(1-\frac x{60}\right)^2=16.$$
 
-So $\left(1-\frac x{60}\right)^2=\frac49$. The bracket can't be negative, because $x\le60$. So $1-\frac x{60}=\frac23$ and $x=20$.
+So $\left(1-\frac x{60}\right)^2=\frac49$. The bracket cannot be negative, because $x\le60$. So $1-\frac x{60}=\frac23$ and $x=20$.
 
 Test: after the first step the tank has $24\%$, after the second $16\%$.
 
@@ -82,7 +82,7 @@ Since $x$ is positive, divide by $2x$. Then cross multiply: $3(x^2-9)=4(x^2-16)$
       kind: "review", uses: ["A1.3", "A1.5", "A1.7"],
       problem: String.raw`Mia rides her bike to a town that is $60$ kilometers away, and back on the same road. On the way back she is $5$ kilometers per hour slower, and this ride takes one hour longer. Find her average speed for the whole trip, in kilometers per hour.`,
       answer: "120/7", prompt: "Enter a number.",
-      solution: String.raw`The average speed is the whole distance divided by the whole time. It isn't half the sum of the two speeds. So we need the times.
+      solution: String.raw`The average speed is the whole distance divided by the whole time. It is not half the sum of the two speeds. So we need the times.
 
 Let $v$ be the speed on the way there. The times differ by one hour:
 $$\frac{60}{v-5}-\frac{60}v=1.$$
@@ -116,7 +116,7 @@ Without the picture, the inputs are $1\pm\sqrt k$. The left one is allowed only 
       answer: "20", prompt: "Enter a number.",
       solution: String.raw`We want a small sum, so we look for a lower bound first. Let the numbers of cards be $a$ and $b$ with $a+b=24$. Each estimate is at least $80\%$ of the number. So the sum of the estimates is at least $0.8\cdot24=19.2$. It is an integer, so it is at least $20$.
 
-A bound isn't an answer until it is reached. Try to lose as little as possible by rounding: $80\%$ of $5$ is exactly $4$. Then the other player has $19$ cards, and $80\%$ of $19$ is $15.2$, so the estimate $16$ is allowed. The sum is $4+16=20$.`
+A bound is not an answer until it is reached. Try to lose as little as possible by rounding: $80\%$ of $5$ is exactly $4$. Then the other player has $19$ cards, and $80\%$ of $19$ is $15.2$, so the estimate $16$ is allowed. The sum is $4+16=20$.`
     },
     "rv-inverse": {
       kind: "review", slug: "2020-fermat-contest-23", uses: ["A1.2", "A1.6", "A1.10"],
@@ -134,7 +134,7 @@ Test: $f(x)=-x-1$, and $f(-x-1)=x+1-1=x$.`
       answer: "cbrt(1012)", prompt: "Enter a number.",
       solution: String.raw`"One distinct root" is a statement about the {{go:A1.5:thm-disc|discriminant}} of $x^2+rx+s$: it is $0$, so $r^2=4s$, and the root is $t=-\frac r2$.
 
-The first quadratic gives one more equation. The product of its roots is $rs=-2024$. The number $c$ is unknown, and we don't need the sum.
+The first quadratic gives one more equation. The product of its roots is $rs=-2024$. The number $c$ is unknown, and we do not need the sum.
 
 Put $s=\frac{r^2}4$ into the product: $r^3=-8096$. So
 $$t^3=-\frac{r^3}8=1012,\qquad t=\sqrt[3]{1012}.$$
@@ -143,7 +143,7 @@ This is a little more than $10$, because $10^3=1000$.`
     "rv-trees": {
       kind: "review", slug: "2013-smt-general-18", uses: ["A1.8", "A1.9"],
       answer: "40", prompt: "Enter a number.",
-      solution: String.raw`The three rules grow in different ways. Don't compare totals, compare what one more tree costs. These are the differences of the three sequences (A1.9.3).
+      solution: String.raw`The three rules grow in different ways. Do not compare totals, compare what one more tree costs. These are the differences of the three sequences (A1.9.3).
 
 | Tree number | $1$ | $2$ | $3$ | $4$ | $5$ |
 |---|---|---|---|---|---|
@@ -153,7 +153,7 @@ This is a little more than $10$, because $10^3=1000$.`
 
 In each row the numbers never get smaller. So we can take the ten smallest numbers of the whole table: $1,1,3$, and then only fives. The sum is $1+1+3+7\cdot5=40$.
 
-__Why nothing is better.__ Any choice of ten trees adds up ten numbers of the table. The sum can't be less than the sum of the ten smallest. It is reached, for example, with $2$ apple trees, $1$ plum tree and $7$ apricot trees: $4+1+35=40$.`
+__Why nothing is better.__ Any choice of ten trees adds up ten numbers of the table. The sum cannot be less than the sum of the ten smallest. It is reached, for example, with $2$ apple trees, $1$ plum tree and $7$ apricot trees: $4+1+35=40$.`
     },
     "rv-interval": {
       kind: "review", uses: ["A1.5", "A1.8"],
@@ -174,7 +174,7 @@ __Case $x>0$.__ Then $xy=-x^3$, so $y=-x^2$. The first equation becomes $x-x^2=3
 
 __Case $x<0$.__ Then $-xy=-x^3$, so $y=x^2$. The first equation becomes $-x+x^2=3$. So $x^2-x-3=0$ has a negative solution, and $y$ exists.
 
-Now look at the question. We need $x-y=x-x^2$, and the equation says that this is $-3$. So the value is exactly $-3$, choice (A). We don't have to calculate $x$.`
+Now look at the question. We need $x-y=x-x^2$, and the equation says that this is $-3$. So the value is exactly $-3$, choice (A). We do not have to calculate $x$.`
     },
     "rv-forbidden": {
       kind: "review", uses: ["A1.2", "A1.7"],
@@ -213,7 +213,7 @@ So the $n$th term is $2^{n+1}-3$. We need $2^{n+1}<1\,000\,003$. Since $2^{10}=1
     "rv-pairs": {
       kind: "review", slug: "2021-fall-amc-10a-20", uses: ["A1.5", "A1.8"],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`"No two distinct real solutions" means that the discriminant isn't positive. It may be $0$. So we need
+      solution: String.raw`"No two distinct real solutions" means that the discriminant is not positive. It may be $0$. So we need
 $$b^2\le4c\qquad\text{and}\qquad c^2\le4b.$$
 We need a bound, so that only a few pairs are left. The conditions are symmetric. Let $b\ge c$. Then $b^2\le4c\le4b$, so $b\le4$.
 
@@ -239,7 +239,7 @@ Both sides are positive. So the condition says $\sqrt{n+3}+\sqrt n>30$.
 
 The sum grows with $n$, and it is about $30$ when both roots are about $15$. So look near $225$. Square the sum:
 $$2n+3+2\sqrt{n^2+3n}>900.$$
-Since $(n+1)^2<n^2+3n<\left(n+\frac32\right)^2$ for $n>1$, the left side is between $4n+5$ and $4n+6$. For $n=224$ it is more than $901$, which is enough. For $n=223$ it is less than $898$, which isn't. So the smallest $n$ is $224$.`
+Since $(n+1)^2<n^2+3n<\left(n+\frac32\right)^2$ for $n>1$, the left side is between $4n+5$ and $4n+6$. For $n=224$ it is more than $901$, which is enough. For $n=223$ it is less than $898$, which is not. So the smallest $n$ is $224$.`
     },
     "rv-nine": {
       kind: "review", uses: ["A1.7", "A1.8"],
@@ -276,7 +276,7 @@ Take away two groups of three days, and only one day is left:
 
 Now $d_1+d_2+d_3\le10$, with $d_1\ge5$ and $d_3\ge1$. So $d_2\le4$.
 
-The value $4$ is reached by $5,4,1,5,1,4,5$. The sum is $25$, and the groups have the sums $10,10,7,10,10$. (The conditions for $d_4$ aren't needed for the bound, but they help to find the example.)`
+The value $4$ is reached by $5,4,1,5,1,4,5$. The sum is $25$, and the groups have the sums $10,10,7,10,10$. (The conditions for $d_4$ are not needed for the bound, but they help to find the example.)`
     },
     "rv-ratio": {
       kind: "review", slug: "2020-girls-in-math-at-yale-individual-9", uses: ["A1.7", "A1.9", "A1.10"],
@@ -362,7 +362,7 @@ __The product.__ It is $-(a+c+b)(a+c-b)=b^2-(a+c)^2$, and also $\frac ca=-2c$. S
 $$b^2-\left(c-\frac12\right)^2=-2c.$$
 The numbers $B=2b$ and $C=2c$ are integers, not $0$. Multiply by $4$: $B^2-(C-1)^2=-4C$. So $B^2=C^2-6C+1$, or
 $$(C-3)^2-B^2=8.$$
-The factors $C-3-B$ and $C-3+B$ differ by $2B$, so both are even or both are odd. The product is $8$, so they are $2$ and $4$ or $-2$ and $-4$, in some order. Half their sum is $C-3=\pm3$. So $C=6$ or $C=0$, and $0$ isn't allowed.
+The factors $C-3-B$ and $C-3+B$ differ by $2B$, so both are even or both are odd. The product is $8$, so they are $2$ and $4$ or $-2$ and $-4$, in some order. Half their sum is $C-3=\pm3$. So $C=6$ or $C=0$, and $0$ is not allowed.
 
 So $f(0)=c=3$. Test with $B=1$: $f(x)=-\frac12x^2+\frac12x+3$ has $f(1)=3$ and $-f(-1)=-2$, and both are roots.`
     },
@@ -373,7 +373,7 @@ So $f(0)=c=3$. Test with $B=1$: $f(x)=-\frac12x^2+\frac12x+3$ has $f(1)=3$ and $
       solution: String.raw`--
 Each step moves the variable. All steps together move it once: $P_{20}(x)=P_0(x-1-2-\dots-20)=P_0(x-210)$.
 
-Now we need only the coefficient of $x$, so we don't multiply out everything. Look at each term of $P_0(x-210)$:
+Now we need only the coefficient of $x$, so we do not multiply out everything. Look at each term of $P_0(x-210)$:
 
 - $(x-210)^3$ gives $3\cdot210^2$.
 - $313(x-210)^2$ gives $-313\cdot2\cdot210$.

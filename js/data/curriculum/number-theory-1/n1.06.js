@@ -8,13 +8,13 @@ window.MATH_CURRICULUM["number-theory-1/N1.6"] = {
   opening: {
     body: String.raw`A lighthouse flashes every seven minutes, and one flash comes exactly at midnight. How long after a flash is it at ten minutes past midnight? The last flash was at minute $7$, so three minutes have passed. In numbers: $10=1\cdot7+3$.
 
-And ten minutes before midnight? We call this minute $-10$. A pocket calculator says $-10\div7=-1.428\dots$ If we cut off the decimals, we get $-1$, and the flash at minute $-7$. But at minute $-10$ this flash hasn't happened yet.
+And ten minutes before midnight? We call this minute $-10$. A pocket calculator says $-10\div7=-1.428\dots$ If we cut off the decimals, we get $-1$, and the flash at minute $-7$. But at minute $-10$ this flash has not happened yet.
 
 {{fig:flash}}
 
 {{ref:fig:flash}} shows the right answer. The last flash was at minute $-14$, and since then four minutes have passed: $-10=(-2)\cdot7+4$. For negative numbers "cut off the decimals" and "the last multiple before" are two different things.
 
-This chapter is about the exact line between integers and all other numbers. Which integer lies just below a number? Which numbers are fractions of integers, and which aren't? And how can we compare numbers, or count integers in an interval, without trusting the decimals of a calculator?
+This chapter is about the exact line between integers and all other numbers. Which integer lies just below a number? Which numbers are fractions of integers, and which are not? And how can we compare numbers, or count integers in an interval, without trusting the decimals of a calculator?
 
 {{item:c-open}}
 
@@ -155,15 +155,15 @@ Take a square with the side $12$. Its diagonal $d$ satisfies $d^2=2\cdot144=288$
 The number $\sqrt2$ is irrational.
 :::
 
-__Proof.__ Suppose that $\sqrt2=\frac ab$ in lowest terms. Then $a^2=2b^2$. So $a^2$ is even, and therefore $a$ is even, $a=2c$. We put this in: $4c^2=2b^2$, so $b^2=2c^2$. Now $b^2$ is even, and so $b$ is even, too. But then the fraction $\frac ab$ wasn't in lowest terms. This is a contradiction. $\square$
+__Proof.__ Suppose that $\sqrt2=\frac ab$ in lowest terms. Then $a^2=2b^2$. So $a^2$ is even, and therefore $a$ is even, $a=2c$. We put this in: $4c^2=2b^2$, so $b^2=2c^2$. Now $b^2$ is even, and so $b$ is even, too. But then the fraction $\frac ab$ was not in lowest terms. This is a contradiction. $\square$
 
-We can see the same thing in the prime factorizations. In $a^2$ the prime $2$ has an even exponent, and in $2b^2$ an odd one. By uniqueness these numbers can't be equal. Here we don't even need lowest terms, and it works for other roots.
+We can see the same thing in the prime factorizations. In $a^2$ the prime $2$ has an even exponent, and in $2b^2$ an odd one. By uniqueness these numbers cannot be equal. Here we do not even need lowest terms, and it works for other roots.
 
 :::theorem thm-roots | Rational roots of integers | root theorem
-Let $N$ and $k\ge2$ be positive integers. If $N$ isn't a perfect $k$th power, then $\sqrt[k]N$ is irrational.
+Let $N$ and $k\ge2$ be positive integers. If $N$ is not a perfect $k$th power, then $\sqrt[k]N$ is irrational.
 :::
 
-__Proof.__ Since $N$ isn't a perfect $k$th power, some prime $p$ has an exponent $e$ in $N$ that isn't a multiple of $k$. Suppose that $\sqrt[k]N=\frac ab$ with positive integers, so $a^k=N\cdot b^k$. The exponent of $p$ on the left is a multiple of $k$. On the right it is $e$ plus a multiple of $k$, and this isn't one. That contradicts the unique factorization. $\square$
+__Proof.__ Since $N$ is not a perfect $k$th power, some prime $p$ has an exponent $e$ in $N$ that is not a multiple of $k$. Suppose that $\sqrt[k]N=\frac ab$ with positive integers, so $a^k=N\cdot b^k$. The exponent of $p$ on the left is a multiple of $k$. On the right it is $e$ plus a multiple of $k$, and this is not one. That contradicts the unique factorization. $\square$
 
 So the root of a positive integer is either an integer or irrational. It is never a fraction like $\frac{17}{12}$. This also settles fractional powers: $8^{2/3}=\sqrt[3]{64}=4$, but $4^{1/3}$ and $2^{3/2}=\sqrt8$ are irrational.
 
@@ -179,16 +179,16 @@ Let $r$ be rational and $x$ irrational. Then $r+x$ is irrational. If $r\ne0$, th
 
 __Proof.__ If $s=r+x$ were rational, then $x=s-r$ would be rational. If $s=rx$ were rational, then $x=\frac sr$ would be rational. $\square$
 
-Two irrational numbers don't follow such a rule. $\sqrt2+(-\sqrt2)=0$ is rational, and $\sqrt2+\sqrt2=2\sqrt2$ is irrational. The same holds for products: $\sqrt2\cdot\sqrt8=4$, but $\sqrt2\cdot\sqrt3=\sqrt6$.
+Two irrational numbers do not follow such a rule. $\sqrt2+(-\sqrt2)=0$ is rational, and $\sqrt2+\sqrt2=2\sqrt2$ is irrational. The same holds for products: $\sqrt2\cdot\sqrt8=4$, but $\sqrt2\cdot\sqrt3=\sqrt6$.
 
 {{item:c-sum}}
 
-How do we decide about $\sqrt2+\sqrt3$? If $r=\sqrt2+\sqrt3$ were rational, its square $r^2=5+2\sqrt6$ would be rational. Then $\sqrt6=\frac{r^2-5}2$ would be rational, but $6$ isn't a square. So $\sqrt2+\sqrt3$ is irrational. Squaring turns two roots into one.
+How do we decide about $\sqrt2+\sqrt3$? If $r=\sqrt2+\sqrt3$ were rational, its square $r^2=5+2\sqrt6$ would be rational. Then $\sqrt6=\frac{r^2-5}2$ would be rational, but $6$ is not a square. So $\sqrt2+\sqrt3$ is irrational. Squaring turns two roots into one.
 
 Another tool compares the parts of an equation.
 
 :::theorem thm-comp | Comparing the parts | comparison rule
-Let $N$ be a positive integer that isn't a square. If $a+b\sqrt N=c+d\sqrt N$ with rational $a,b,c,d$, then $a=c$ and $b=d$.
+Let $N$ be a positive integer that is not a square. If $a+b\sqrt N=c+d\sqrt N$ with rational $a,b,c,d$, then $a=c$ and $b=d$.
 :::
 
 __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}$ would be rational. So $b=d$, and then $a=c$. $\square$
@@ -304,7 +304,7 @@ __Proof.__ The smallest number with $k$ digits is a $1$ with $k-1$ zeros, so $b^
 
 ### Lists in the right order
 
-If two numbers have the same number of digits, the first digit from the left in which they differ decides which one is larger. This rule doesn't depend on the base. So we can translate a list from one base into another without changing its order.
+If two numbers have the same number of digits, the first digit from the left in which they differ decides which one is larger. This rule does not depend on the base. So we can translate a list from one base into another without changing its order.
 
 {{item:ex-10l}}
 
@@ -389,7 +389,7 @@ If two numbers have the same number of digits, the first digit from the left in 
 {{item:c-21d}}`
     },
     "N1.6.4": {
-      body: String.raw`A decimal like $0.7142$ is rounded. If two numbers are very close, or if we count integers near the end of an interval, a rounded value can mislead us. Exact inequalities don't.
+      body: String.raw`A decimal like $0.7142$ is rounded. If two numbers are very close, or if we count integers near the end of an interval, a rounded value can mislead us. Exact inequalities do not.
 
 Fractions with positive denominators can be compared without division. If $b,d>0$, we multiply $\frac ab<\frac cd$ by $bd$:
 $$\frac ab<\frac cd\quad\text{exactly when}\quad ad<bc.$$
@@ -410,7 +410,7 @@ Let $x$ be a real number and $n$ an integer.
 
 __Proof.__ $\lceil x\rceil$ is the least integer that is at least $x$. So the integers from $\lceil x\rceil$ on are at least $x$, and all smaller integers are less than $x$. This is the first line. The second line works in the same way with the greatest integer that is at most $x$. $\square$
 
-So the number of integers with $x\le n<y$ is $\lceil y\rceil-\lceil x\rceil$. If $y$ is an integer, it doesn't count, and the ceiling takes care of that.
+So the number of integers with $x\le n<y$ is $\lceil y\rceil-\lceil x\rceil$. If $y$ is an integer, it does not count, and the ceiling takes care of that.
 
 {{item:c-ends}}
 
@@ -418,7 +418,7 @@ So the number of integers with $x\le n<y$ is $\lceil y\rceil-\lceil x\rceil$. If
 
 {{fig:price}}
 
-{{ref:fig:price}} shows both conditions for $c$. A filled end belongs to the interval, an empty one doesn't. Each condition alone would allow several prices for $20$ apples. Only the common part is narrow enough.
+{{ref:fig:price}} shows both conditions for $c$. A filled end belongs to the interval, an empty one does not. Each condition alone would allow several prices for $20$ apples. Only the common part is narrow enough.
 
 ### Large powers
 
@@ -512,7 +512,7 @@ A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which 
   close: {
     body: String.raw`### What this chapter established
 
-- Every integer $n$ is $qd+r$ in exactly one way with $0\le r<d$, and $q=\lfloor\frac nd\rfloor$. For negative $n$ this isn't the same as cutting off the decimals.
+- Every integer $n$ is $qd+r$ in exactly one way with $0\le r<d$, and $q=\lfloor\frac nd\rfloor$. For negative $n$ this is not the same as cutting off the decimals.
 - The number of multiples of $d$ with $a<qd\le b$ is $\lfloor\frac bd\rfloor-\lfloor\frac ad\rfloor$, for all integers $a\le b$.
 - A root $\sqrt[k]N$ of a positive integer is an integer or irrational. Rational plus irrational is irrational, but two irrational numbers can give a rational sum or product.
 - In $a+b\sqrt N=c+d\sqrt N$ with rational numbers and a nonsquare $N$, the parts agree.
@@ -538,7 +538,7 @@ A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which 
 
 ### Where this goes next
 
-Dividing by $7$ sorts all integers, also the negative ones, by their remainders. In this chapter we needed the quotient. Often only the remainder matters, and then we'd like to calculate with remainders directly. When does $n^5$ leave the same remainder as another number? N1.7 gives this a notation and rules, and long lists of cases become short calculations.`
+Dividing by $7$ sorts all integers, also the negative ones, by their remainders. In this chapter we needed the quotient. Often only the remainder matters, and then we would like to calculate with remainders directly. When does $n^5$ leave the same remainder as another number? N1.7 gives this a notation and rules, and long lists of cases become short calculations.`
   },
   items: {
     "c-open": {
@@ -597,7 +597,7 @@ $$3\cdot(1+2+\cdots+9)+9\cdot4=135+36=171.$$`
     },
     "a-23p": {
       kind: "practice", slug: "2023-pascal-contest-12", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The second column has the numbers with remainder $1$ on division by $3$, from $4$ to $1201$. The remainders of the choices are $1,1,2,1,1$. So $131=3\cdot43+2$ doesn't appear, choice (C).`
+      solution: String.raw`The second column has the numbers with remainder $1$ on division by $3$, from $4$ to $1201$. The remainders of the choices are $1,1,2,1,1$. So $131=3\cdot43+2$ does not appear, choice (C).`
     },
     "a-13p": {
       kind: "practice", slug: "2013-pascal-contest-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -635,7 +635,7 @@ $$3\cdot(1+2+\cdots+9)+9\cdot4=135+36=171.$$`
     },
     "a-06k": {
       kind: "practice", slug: "2006-columbus-state-tournament-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\lceil\sqrt[3]x\rceil=3$ means $2<\sqrt[3]x\le3$, so $8<x\le27$. In the same way $27<y\le64$. So $x+y>35$, and $\lceil x+y\rceil\ge36$. For $x=8.1$ and $y=27.1$ we get $x+y=35.2$ and the ceiling $36$. The answer is $36$, choice (D). The value $35$ isn't possible, because $8$ and $27$ themselves are excluded.`
+      solution: String.raw`$\lceil\sqrt[3]x\rceil=3$ means $2<\sqrt[3]x\le3$, so $8<x\le27$. In the same way $27<y\le64$. So $x+y>35$, and $\lceil x+y\rceil\ge36$. For $x=8.1$ and $y=27.1$ we get $x+y=35.2$ and the ceiling $36$. The answer is $36$, choice (D). The value $35$ is not possible, because $8$ and $27$ themselves are excluded.`
     },
     "a-90a": {
       kind: "practice", slug: "1990-ajhsme-13", answer: "C", prompt: "Enter the letter of your choice.",
@@ -698,14 +698,14 @@ $$2009+43+11+5+3+2+4\cdot1=2077.$$`
     "a-12p": {
       kind: "practice", slug: "2012-pumac-division-b-algebra-5", answer: "1995", prompt: "Enter a number.",
       hints: [String.raw`How large is the step from $\frac{k^3}{2012}$ to $\frac{(k+1)^3}{2012}$? Compare it with $1$.`],
-      solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2107$. So up to $k=26$ each step is less than $1$, and the floors don't jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
+      solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2107$. So up to $k=26$ each step is less than $1$, and the floors do not jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
     },
     "a-15c": {
       kind: "practice", slug: "2015-chmmc-individual-8", answer: "1015055", prompt: "Enter a number.",
       hints: [String.raw`Call the common value $q$. In which interval must $n$ lie?`],
       solution: String.raw`Let both floors be $q$. Then $n\ge2016q$ and $n<2014(q+1)$. The integers from $2016q$ to $2014q+2013$ are $2014-2q$ numbers, as long as this is positive, so for $q=0,\dots,1006$. Their total is
 $$\begin{aligned}2014+2012+\cdots+2&=2\cdot\frac{1007\cdot1008}2\\&=1015056.\end{aligned}$$
-The number $n=0$ isn't positive, so we take away $1$ and get $1015055$.`
+The number $n=0$ is not positive, so we take away $1$ and get $1015055$.`
     },
     "pf-half": {
       kind: "practice", proof: true,
@@ -721,20 +721,20 @@ The number $n=0$ isn't positive, so we take away $1$ and get $1015055$.`
     "a-21l": {
       kind: "practice", slug: "2021-lehigh-math-contest-13", answer: "192", prompt: "Enter a number.",
       hints: [String.raw`What does $f$ do to the base-$3$ digits of $k$?`],
-      solution: String.raw`In base $3$ the map $f$ cuts off the last digit. A number is divisible by $3$ if its last base-$3$ digit is $0$. So the condition says that the last four base-$3$ digits of $n$ aren't $0$. If $n$ had fewer than four digits, one of the numbers would be $0$, which is divisible by $3$. So $n=81m+r$, and $r$ has four digits $1$ or $2$. There are $2^4=16$ such $r$, from $1111_3=40$ to $80$. Since $1000=12\cdot81+28$, every $m=0,\dots,11$ is possible with all $r$, and $m=12$ with none. The count is $12\cdot16=192$.`
+      solution: String.raw`In base $3$ the map $f$ cuts off the last digit. A number is divisible by $3$ if its last base-$3$ digit is $0$. So the condition says that the last four base-$3$ digits of $n$ are not $0$. If $n$ had fewer than four digits, one of the numbers would be $0$, which is divisible by $3$. So $n=81m+r$, and $r$ has four digits $1$ or $2$. There are $2^4=16$ such $r$, from $1111_3=40$ to $80$. Since $1000=12\cdot81+28$, every $m=0,\dots,11$ is possible with all $r$, and $m=12$ with none. The count is $12\cdot16=192$.`
     },
     "c-root": {
       kind: "checkpoint",
       q: String.raw`Which of these numbers is irrational?`,
       choices: [String.raw`$\sqrt{\frac{18}{50}}$`, String.raw`$\sqrt3\cdot\sqrt{12}$`, String.raw`$0.1212121212\dots$, where $12$ repeats`, String.raw`$\sqrt{49+64}$`],
       answer: "D",
-      solution: String.raw`$\frac{18}{50}=\frac9{25}$ has the root $\frac35$. $\sqrt3\cdot\sqrt{12}=\sqrt{36}=6$. The decimal is $\frac{12}{99}$. But $49+64=113$ isn't a square, so its root is irrational. The two squares $49$ and $64$ don't help, because we can't take the root of each part.`
+      solution: String.raw`$\frac{18}{50}=\frac9{25}$ has the root $\frac35$. $\sqrt3\cdot\sqrt{12}=\sqrt{36}=6$. The decimal is $\frac{12}{99}$. But $49+64=113$ is not a square, so its root is irrational. The two squares $49$ and $64$ do not help, because we cannot take the root of each part.`
     },
     "c-sum": {
       kind: "checkpoint",
       q: String.raw`Someone "proves" that the sum of two irrational numbers $x$ and $y$ is always irrational:
 
-(1) Suppose that $r=x+y$ is rational. (2) Then $y=r-x$. (3) A rational number minus an irrational number is irrational, so $y$ is irrational. (4) This is a contradiction, so $r$ can't be rational.
+(1) Suppose that $r=x+y$ is rational. (2) Then $y=r-x$. (3) A rational number minus an irrational number is irrational, so $y$ is irrational. (4) This is a contradiction, so $r$ cannot be rational.
 
 Which step is wrong?`,
       choices: [String.raw`Step (2)`, String.raw`Step (4)`, String.raw`Step (3)`, String.raw`No step. The proof is correct.`],
@@ -752,7 +752,7 @@ so $a+b=8$. From $0<x<y$ we get $0<a<b$. The pairs are $(1,7)$, $(2,6)$ and $(3,
     },
     "b-02k": {
       kind: "practice", slug: "2002-columbus-state-tournament-2", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\sqrt4=2$ and $\sqrt[3]{27}=3$ are integers. The decimals $2.71$ and $3.141592654$ end, so they are fractions. They only look like the well-known numbers $e$ and $\pi$. The number $2$ isn't a square, so $\sqrt2$ is irrational, choice (B).`
+      solution: String.raw`$\sqrt4=2$ and $\sqrt[3]{27}=3$ are integers. The decimals $2.71$ and $3.141592654$ end, so they are fractions. They only look like the well-known numbers $e$ and $\pi$. The number $2$ is not a square, so $\sqrt2$ is irrational, choice (B).`
     },
     "b-own": {
       kind: "practice", answer: "18", prompt: "Enter a number.",
@@ -777,7 +777,7 @@ so $a+b=8$. From $0<x<y$ we get $0<a<b$. The pairs are $(1,7)$, $(2,6)$ and $(3,
     },
     "b-04k": {
       kind: "practice", slug: "2004-columbus-state-tournament-11", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sum of nine consecutive integers is $9m$, where $m$ is the middle one. $9m$ is a square exactly when $m$ is a square. $225=9\cdot25$ fits, choice (A), with the integers $21,\dots,29$. The other choices aren't multiples of $9$.`
+      solution: String.raw`The sum of nine consecutive integers is $9m$, where $m$ is the middle one. $9m$ is a square exactly when $m$ is a square. $225=9\cdot25$ fits, choice (A), with the integers $21,\dots,29$. The other choices are not multiples of $9$.`
     },
     "b-98f": {
       kind: "practice", slug: "1998-fermat-contest-16", answer: "A", prompt: "Enter the letter of your choice.",
@@ -793,7 +793,7 @@ so $a+b=8$. From $0<x<y$ we get $0<a<b$. The pairs are $(1,7)$, $(2,6)$ and $(3,
     },
     "b-07k": {
       kind: "practice", slug: "2007-columbus-state-tournament-45", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We rationalize: $\frac1{a+b\sqrt2}=\frac{a-b\sqrt2}{a^2-2b^2}$. The denominator isn't $0$, because $\sqrt2$ is irrational. By the {{ref:thm-comp}} we get $p=\frac a{a^2-2b^2}$ and $q=\frac{-b}{a^2-2b^2}$. So
+      solution: String.raw`We rationalize: $\frac1{a+b\sqrt2}=\frac{a-b\sqrt2}{a^2-2b^2}$. The denominator is not $0$, because $\sqrt2$ is irrational. By the {{ref:thm-comp}} we get $p=\frac a{a^2-2b^2}$ and $q=\frac{-b}{a^2-2b^2}$. So
 $$p^2-2q^2=\frac{a^2-2b^2}{(a^2-2b^2)^2}=\frac1{a^2-2b^2},$$
 choice (C).`
     },
@@ -807,15 +807,15 @@ choice (C).`
     },
     "b-16a": {
       kind: "practice", slug: "2016-amc-8-7", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A power with an even exponent is a square. That's true for four choices. In $2^{2017}$ the exponent of the prime $2$ is odd, choice (B). And $4^{2019}=(2^{2019})^2$ is a square.`
+      solution: String.raw`A power with an even exponent is a square. That is true for four choices. In $2^{2017}$ the exponent of the prime $2$ is odd, choice (B). And $4^{2019}=(2^{2019})^2$ is a square.`
     },
     "b-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-senior-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Such a number is a sixth power. $6^6=46656$ is less than $100000$, and $7^6=117649$ isn't. So there are $6$, choice (A).`
+      solution: String.raw`Such a number is a sixth power. $6^6=46656$ is less than $100000$, and $7^6=117649$ is not. So there are $6$, choice (A).`
     },
     "b-52a": {
       kind: "practice", slug: "1952-ahsme-1", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The area is $\pi r^2$. It is known that $\pi$ is irrational, and $r^2$ is a rational number that isn't $0$. By the {{ref:thm-mix}} the area is irrational, choice (B).`
+      solution: String.raw`The area is $\pi r^2$. It is known that $\pi$ is irrational, and $r^2$ is a rational number that is not $0$. By the {{ref:thm-mix}} the area is irrational, choice (B).`
     },
     "b-13u": {
       kind: "practice", slug: "2013-utah-state-math-contest-junior-13", answer: "A", prompt: "Enter the letter of your choice.",
@@ -823,7 +823,7 @@ choice (C).`
     },
     "b-23h": {
       kind: "practice", slug: "2023-hmmt-november-theme-5", answer: "13", prompt: "Enter a number.",
-      solution: String.raw`The number is $n^2-\frac{1989}n$. A perfect square is an integer, so $n$ divides $1989=3^2\cdot13\cdot17$. It isn't negative, so $n^3\ge1989$ and $n\ge13$. For $n=13$ we get $169-153=16$, a square. For $n=17$ we get $289-117=172$, which isn't one. The next divisor is $39$. From there on $\frac{1989}n\le51$. But the square below $n^2$ is $(n-1)^2=n^2-(2n-1)$, and $2n-1\ge77$. So $n^2-\frac{1989}n$ lies strictly between two neighboring squares. Only $n=13$ works.`
+      solution: String.raw`The number is $n^2-\frac{1989}n$. A perfect square is an integer, so $n$ divides $1989=3^2\cdot13\cdot17$. It is not negative, so $n^3\ge1989$ and $n\ge13$. For $n=13$ we get $169-153=16$, a square. For $n=17$ we get $289-117=172$, which is not one. The next divisor is $39$. From there on $\frac{1989}n\le51$. But the square below $n^2$ is $(n-1)^2=n^2-(2n-1)$, and $2n-1\ge77$. So $n^2-\frac{1989}n$ lies strictly between two neighboring squares. Only $n=13$ works.`
     },
     "b-04a": {
       kind: "practice", slug: "2004-amc-10b-6", answer: "C", prompt: "Enter the letter of your choice.",
@@ -862,7 +862,7 @@ choice (C).`
       hints: [String.raw`The two small squares cover the large one except for two corners. One part is covered twice. Compare the areas.`],
       solution: String.raw`The two small squares together have the area of the large one. So the area that they cover twice equals the area that they leave free. The part that is covered twice is the square in the middle. Its side is $2b-a$. The free parts are two squares in the other corners with the side $a-b$. So
 $$(2b-a)^2=2(a-b)^2.$$
-From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And $2b-a<a$, since $b<a$. So a smaller square has the same property. But we took $a$ as small as possible. So there is no such pair, and $\sqrt2$ isn't a fraction.`
+From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And $2b-a<a$, since $b<a$. So a smaller square has the same property. But we took $a$ as small as possible. So there is no such pair, and $\sqrt2$ is not a fraction.`
     },
     "b-17r": {
       kind: "practice", slug: "2017-arml-individual-1", answer: "1030", prompt: "Enter a number.",
@@ -881,7 +881,7 @@ From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And 
     "b-13v": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-21", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What do you know about $(a-b)^2$?`],
-      solution: String.raw`$(a-b)^2=(a+b)^2-4ab$ is an integer. If $a$ and $b$ are rational, $a-b$ is a rational root of an integer, so $a-b$ is an integer. Its parity is the parity of $a+b$, because $4ab$ is even. So $a=\frac{(a+b)+(a-b)}2$ and then also $b$ are integers. That's why choice (C) can't occur. The others can: $-1,-1$ for (A), and $2+\sqrt2$, $2-\sqrt2$ for (B), (D) and (E).`
+      solution: String.raw`$(a-b)^2=(a+b)^2-4ab$ is an integer. If $a$ and $b$ are rational, $a-b$ is a rational root of an integer, so $a-b$ is an integer. Its parity is the parity of $a+b$, because $4ab$ is even. So $a=\frac{(a+b)+(a-b)}2$ and then also $b$ are integers. That is why choice (C) cannot occur. The others can: $-1,-1$ for (A), and $2+\sqrt2$, $2-\sqrt2$ for (B), (D) and (E).`
     },
     "b-98h": {
       kind: "practice", slug: "1998-hmmt-february-algebra-4", answer: "4,5", prompt: "Enter $r$ and $s$, separated by a comma.",
@@ -916,7 +916,7 @@ The tangent is perpendicular to the radius $EF$, so $AF^2=AE^2-r^2=s^2+rs\sqrt2$
       hints: [String.raw`Move $\sqrt5$ to the other side before you square.`],
       solution: String.raw`Suppose that $r=\sqrt2+\sqrt3+\sqrt5$ is rational. Then $r-\sqrt5=\sqrt2+\sqrt3$. Squaring gives $r^2-2r\sqrt5+5=5+2\sqrt6$, so $r^2=2r\sqrt5+2\sqrt6$. We square again:
 $$r^4=20r^2+24+8r\sqrt{30}.$$
-Since $r>0$, we can solve for $\sqrt{30}=\frac{r^4-20r^2-24}{8r}$. This would be rational. But $30$ isn't a square, so $\sqrt{30}$ is irrational. This is a contradiction.`
+Since $r>0$, we can solve for $\sqrt{30}=\frac{r^4-20r^2-24}{8r}$. This would be rational. But $30$ is not a square, so $\sqrt{30}$ is irrational. This is a contradiction.`
     },
     "b-16d": {
       kind: "practice", slug: "2016-duke-math-meet-individual-6", answer: "81", prompt: "Enter a number.",
@@ -1008,7 +1008,7 @@ $2020$ has $11$ digits in base $2$. The number with $11$ digits is $10101010101_
     "c-20t": {
       kind: "practice", slug: "2020-smt-discrete-1", answer: "573", prompt: "Enter a number.",
       hints: [String.raw`How does a multiple of $25$ end? What does this say about the beginning of the first number?`],
-      solution: String.raw`The new number ends in $25$, $50$, $75$ or $00$. So the first number begins with $52$, $57$, $05$ or $00$, and a number doesn't begin with $0$. The two-digit numbers $52$ and $57$ don't work: $52$ is even, and $75$ is greater than $57$. So the number is $52c$ or $57c$ with an odd digit $c$. The new number is less, so $c<5$. The candidates are $521,523,571$ and $573$. The first three are primes, and $573=3\cdot191$. So the number was $573$.`
+      solution: String.raw`The new number ends in $25$, $50$, $75$ or $00$. So the first number begins with $52$, $57$, $05$ or $00$, and a number does not begin with $0$. The two-digit numbers $52$ and $57$ do not work: $52$ is even, and $75$ is greater than $57$. So the number is $52c$ or $57c$ with an odd digit $c$. The new number is less, so $c<5$. The candidates are $521,523,571$ and $573$. The first three are primes, and $573=3\cdot191$. So the number was $573$.`
     },
     "c-18m": {
       kind: "practice", slug: "2018-mbmt-upper-number-theory-5", answer: "19", prompt: "Enter a number.",
@@ -1024,9 +1024,9 @@ There is no faster way. To reach the size of $1$ we have to remove three digits,
     "c-21c": {
       kind: "practice", slug: "2021-cmimc-algebra-and-number-theory-division-2-1", answer: "875", prompt: "Enter a number.",
       hints: [String.raw`The product needs three factors $5$ and three factors $2$. Which of the three numbers can be divisible by $5$?`],
-      solution: String.raw`Suppose first that $C\ne5$. Then $\overline{ABC}$ isn't divisible by $5$. So $\overline{AB}\cdot A$ would need three factors $5$. But $\overline{AB}$ has at most two, for $25$ or $75$, and then $A$ isn't $5$. So this is impossible, and $C=5$. The number $\overline{ABC}$ is odd, and $8$ must divide $\overline{AB}\cdot A$.
+      solution: String.raw`Suppose first that $C\ne5$. Then $\overline{ABC}$ is not divisible by $5$. So $\overline{AB}\cdot A$ would need three factors $5$. But $\overline{AB}$ has at most two, for $25$ or $75$, and then $A$ is not $5$. So this is impossible, and $C=5$. The number $\overline{ABC}$ is odd, and $8$ must divide $\overline{AB}\cdot A$.
 
-If $A=5$, then $8$ divides $\overline{5B}$, so $B=6$. But $565\cdot56\cdot5$ has only two factors $5$. If $B=5$, then $\overline{A5}$ is odd, so $A=8$. But $855\cdot85\cdot8$ also has only two factors $5$. So $A$ and $B$ aren't $5$, and $125$ divides $\overline{AB5}$. Without a zero this can be $125,375,625$ or $875$. The products $12\cdot1$, $37\cdot3$ and $62\cdot6$ aren't multiples of $8$, and $87\cdot8$ is. So $N=875$.`
+If $A=5$, then $8$ divides $\overline{5B}$, so $B=6$. But $565\cdot56\cdot5$ has only two factors $5$. If $B=5$, then $\overline{A5}$ is odd, so $A=8$. But $855\cdot85\cdot8$ also has only two factors $5$. So $A$ and $B$ are not $5$, and $125$ divides $\overline{AB5}$. Without a zero this can be $125,375,625$ or $875$. The products $12\cdot1$, $37\cdot3$ and $62\cdot6$ are not multiples of $8$, and $87\cdot8$ is. So $N=875$.`
     },
     "c-17l": {
       kind: "practice", slug: "2017-lehigh-math-contest-17", answer: "0,1,2,4", prompt: "Enter all the values, separated by commas.",
@@ -1079,9 +1079,9 @@ Now we take away $n=701,\dots,719$. The number $719$ has the largest digit in ev
     "c-21s": {
       kind: "practice", slug: "2021-smt-number-theory-1", answer: "625", prompt: "Enter a number.",
       hints: [String.raw`Which remainders on division by $5$ can a sum and difference of distinct powers of $5$ have?`],
-      solution: String.raw`We look for a base-$5$ form of $x=2021-2\cdot5^n$ with the digits $-1,0,1$. The last digit is fixed by the remainder of $x$ on division by $5$, which must be $4$, $0$ or $1$. Then we divide by $5$ and go on. $2021=5\cdot404+1$, $404=5\cdot81-1$, $81=5\cdot16+1$, $16=5\cdot3+1$, and $3$ isn't possible. So
+      solution: String.raw`We look for a base-$5$ form of $x=2021-2\cdot5^n$ with the digits $-1,0,1$. The last digit is fixed by the remainder of $x$ on division by $5$, which must be $4$, $0$ or $1$. Then we divide by $5$ and go on. $2021=5\cdot404+1$, $404=5\cdot81-1$, $81=5\cdot16+1$, $16=5\cdot3+1$, and $3$ is not possible. So
 $$2021=3\cdot5^4+5^3+5^2-5+1.$$
-Subtracting $2\cdot5^4$ leaves one $5^4$, and everything is fine. So $5^n=625$. If we subtract $2\cdot5^n$ with $n<4$ instead, the steps end with the front digit $3$ again: for $n=0$ and $n=3$, for example, $2019$ and $1771$ lead to $16$ or $14=5\cdot3-1$ and then to $3$. For $n=1$ we get $2011=5\cdot402+1$, and $402$ has the remainder $2$. For $n=2$ we get $1971$, and this leads to $394,79,16,3$. For $n\ge5$ the digit $3$ in the place of $5^4$ isn't touched at all.`
+Subtracting $2\cdot5^4$ leaves one $5^4$, and everything is fine. So $5^n=625$. If we subtract $2\cdot5^n$ with $n<4$ instead, the steps end with the front digit $3$ again: for $n=0$ and $n=3$, for example, $2019$ and $1771$ lead to $16$ or $14=5\cdot3-1$ and then to $3$. For $n=1$ we get $2011=5\cdot402+1$, and $402$ has the remainder $2$. For $n=2$ we get $1971$, and this leads to $394,79,16,3$. For $n\ge5$ the digit $3$ in the place of $5^4$ is not touched at all.`
     },
     "c-14d": {
       kind: "practice", slug: "2014-duke-math-meet-individual-3", answer: "598", prompt: "Enter a number.",
@@ -1089,14 +1089,14 @@ Subtracting $2\cdot5^4$ leaves one $5^4$, and everything is fine. So $5^n=625$. 
     },
     "c-11u": {
       kind: "practice", slug: "2011-umd-hsmc-part-i-21", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All five expressions have the value $F$. If $F=0$, then $E+G=0$ and three letters would be $0$. So $F\ne0$, and $E\cdot F=F$ gives $E=1$. Then $G=F-1$. Also $C=D\cdot F$ and $A=B+F$. The letters are different, so $G\ge2$ and $F\ge3$, and $D\ge2$. From $DF\le9$ we get $D=2$ with $F=3$ or $F=4$, or $D=F=3$. For $F=3$ we have $G=2=D$, and $D=F$ isn't allowed. So $F=4$, $D=2$, $C=8$, $G=3$. Then $A=B+4$, and from the unused digits $0,5,6,7,9$ only $B=5$, $A=9$ fits. The sum is $9+5+8+2+1+4+3=32$, choice (B).`
+      solution: String.raw`All five expressions have the value $F$. If $F=0$, then $E+G=0$ and three letters would be $0$. So $F\ne0$, and $E\cdot F=F$ gives $E=1$. Then $G=F-1$. Also $C=D\cdot F$ and $A=B+F$. The letters are different, so $G\ge2$ and $F\ge3$, and $D\ge2$. From $DF\le9$ we get $D=2$ with $F=3$ or $F=4$, or $D=F=3$. For $F=3$ we have $G=2=D$, and $D=F$ is not allowed. So $F=4$, $D=2$, $C=8$, $G=3$. Then $A=B+4$, and from the unused digits $0,5,6,7,9$ only $B=5$, $A=9$ fits. The sum is $9+5+8+2+1+4+3=32$, choice (B).`
     },
     "c-22s": {
       kind: "practice", slug: "2022-smt-discrete-2", answer: "370", prompt: "Enter a number.",
-      hints: [String.raw`What changes from $n$ to $n+1$ if the last digit isn't $9$?`],
+      hints: [String.raw`What changes from $n$ to $n+1$ if the last digit is not $9$?`],
       solution: String.raw`If $C\le8$, only the last digit changes, and $(C+1)^3-C^3=3C^2+3C+1$ must be $1$. So $C=0$. If $C=9$ and $B\le8$, then we need $(B+1)^3-B^3-729=1$, so $3B(B+1)=729$ and $B(B+1)=243$. This lies between $15\cdot16$ and $16\cdot17$ and is impossible. If $B=C=9$, then $3A(A+1)=1458$, so $A(A+1)=486$, which is impossible for a digit.
 
-So $n=\overline{AB0}$ with $A^3+B^3=100A+10B$, or $B(B^2-10)=A(100-A^2)$. For $A=1,\dots,9$ the right side is $99,192,273,336,375,384,357,288,171$. For $B=4,\dots,9$ the left side is $24,75,156,273,432,639$, and for $B\le3$ it isn't positive. Only $273$ occurs on both sides, with $A=3$ and $B=7$. So $n=370$.`
+So $n=\overline{AB0}$ with $A^3+B^3=100A+10B$, or $B(B^2-10)=A(100-A^2)$. For $A=1,\dots,9$ the right side is $99,192,273,336,375,384,357,288,171$. For $B=4,\dots,9$ the left side is $24,75,156,273,432,639$, and for $B\le3$ it is not positive. Only $273$ occurs on both sides, with $A=3$ and $B=7$. So $n=370$.`
     },
     "c-18h": {
       kind: "practice", slug: "2018-hmmt-november-theme-6", answer: "210", prompt: "Enter a number.",
@@ -1118,7 +1118,7 @@ Now $2018=2\cdot720+4\cdot120+4\cdot24+2$. If $c_6=1$, all other digits are free
     "c-13d": {
       kind: "practice", slug: "2013-duke-math-meet-individual-9", answer: "5", prompt: "Enter a number.",
       hints: [String.raw`Each weight can lie on either side or not be used. How many different results can four weights give?`],
-      solution: String.raw`Each weight goes to the left, to the right or stays off. Four weights allow $3^4=81$ placements. One of them is empty, and the others come in pairs with the opposite result. So at most $40$ positive weights are possible, which isn't enough. With the five weights $1,3,9,27,81$ we get everything up to $121$, because every integer has a base-$3$ form with the digits $-1,0,1$. The answer is $5$.`
+      solution: String.raw`Each weight goes to the left, to the right or stays off. Four weights allow $3^4=81$ placements. One of them is empty, and the others come in pairs with the opposite result. So at most $40$ positive weights are possible, which is not enough. With the five weights $1,3,9,27,81$ we get everything up to $121$, because every integer has a base-$3$ form with the digits $-1,0,1$. The answer is $5$.`
     },
     "c-22b": {
       kind: "practice", slug: "2022-bmt-discrete-math-5", answer: "397", prompt: "Enter a number.",
@@ -1149,7 +1149,7 @@ So $s\le27$. Since $n$ and $s$ have the same remainder on division by $9$, the n
     "c-25y": {
       kind: "practice", slug: "2025-mmaths-individual-7", answer: "124", prompt: "Enter a number.",
       hints: [String.raw`Write $x$ in base $3$. Which digit decides whether the decimal part of $\frac x{3^k}$ is at least $\frac13$?`],
-      solution: String.raw`The number $\frac x{3^k}-\lfloor\frac x{3^k}\rfloor$ is $\frac r{3^k}$, where $r$ consists of the last $k$ base-$3$ digits of $x$. It is at least $\frac13$ exactly when $r\ge3^{k-1}$, so when the $k$th digit from the right isn't $0$. The powers $3^k\le x$ belong to all the digits except the first, and the first is never $0$. So $x$ must have no digit $0$ in base $3$.
+      solution: String.raw`The number $\frac x{3^k}-\lfloor\frac x{3^k}\rfloor$ is $\frac r{3^k}$, where $r$ consists of the last $k$ base-$3$ digits of $x$. It is at least $\frac13$ exactly when $r\ge3^{k-1}$, so when the $k$th digit from the right is not $0$. The powers $3^k\le x$ belong to all the digits except the first, and the first is never $0$. So $x$ must have no digit $0$ in base $3$.
 
 With $m$ digits there are $2^m$ such numbers. From $3$ on we need $m\ge2$. For $m\le6$ all are less than $729$. With seven digits the smallest is $1111111_3=1093$, which is too large. The count is $4+8+16+32+64=124$.`
     },
@@ -1158,7 +1158,7 @@ With $m$ digits there are $2^m$ such numbers. From $3$ on we need $m\ge2$. For $
       hints: [String.raw`What happens to the binary digits in one step?`],
       solution: String.raw`In base $2$ the step $4x+1$ appends $01$, and $8x+1$ appends $001$. So the last number is a $1$ followed by blocks $01$ and $001$. A number with ten binary digits that starts with $10$ is less than $768$. So the last number has at least eleven digits, a $1$ and ten more. With blocks of length $2$ and $3$ ten digits can be made from five blocks $01$, or from two blocks of each kind. To make the number small, the ones should come as late as possible. So the long blocks come first:
 $$\begin{aligned}1\,001\,001\,01\,01_2&=1024+128+16+4+1\\&=1173.\end{aligned}$$
-The number before it is $\frac{1173-1}4=293$, so the game doesn't end earlier.`
+The number before it is $\frac{1173-1}4=293$, so the game does not end earlier.`
     },
     "c-18s": {
       kind: "practice", slug: "2018-smt-discrete-5", answer: "4028", prompt: "Enter a number.",
@@ -1184,12 +1184,12 @@ With a negative smallest exponent $-k$, the sum is an integer only if all three 
       q: String.raw`How many integers $n$ satisfy $-\frac72\le n<3$?`,
       choices: [String.raw`$7$`, String.raw`$6$`, String.raw`$5$`, String.raw`$8$`],
       answer: "B",
-      solution: String.raw`The integers from $-3$ to $2$ count, and these are $6$. In symbols: $\lceil3\rceil-\lceil-3.5\rceil=3-(-3)=6$. The number $3$ isn't allowed. And $-4$ is less than $-3.5$. Whoever takes $-4$ or $3$ as well gets $7$ or $8$.`
+      solution: String.raw`The integers from $-3$ to $2$ count, and these are $6$. In symbols: $\lceil3\rceil-\lceil-3.5\rceil=3-(-3)=6$. The number $3$ is not allowed. And $-4$ is less than $-3.5$. Whoever takes $-4$ or $3$ as well gets $7$ or $8$.`
     },
     "ex-22b": {
       kind: "example", slug: "2022-bmmt-individual-9",
       title: "What a rounded price tells us",
-      solution: String.raw`$7c$ is rounded to $3$, so $2.5\le7c<3.5$. The number $2.5$ belongs to the interval, because it's rounded up, and $3.5$ doesn't. $4c$ is rounded to $1$, so $0.5\le4c<1.5$. This gives
+      solution: String.raw`$7c$ is rounded to $3$, so $2.5\le7c<3.5$. The number $2.5$ belongs to the interval, because it is rounded up, and $3.5$ does not. $4c$ is rounded to $1$, so $0.5\le4c<1.5$. This gives
 $$\frac5{14}\le c<\frac12\qquad\text{and}\qquad\frac18\le c<\frac38.$$
 Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7.14\dots$ and less than $7.5$. Every such number is rounded to $7$. So he pays $7$ dollars.`
     },
@@ -1229,7 +1229,7 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     "d-o1": {
       kind: "practice", answer: "11", prompt: "Enter a number.",
       problem: String.raw`How many integers $n$ satisfy $17<3n+2\le50$?`,
-      solution: String.raw`$15<3n\le48$, so $5<n\le16$. The number $5$ doesn't count and $16$ does. These are $11$ integers.`
+      solution: String.raw`$15<3n\le48$, so $5<n\le16$. The number $5$ does not count and $16$ does. These are $11$ integers.`
     },
     "d-88a": {
       kind: "practice", slug: "1988-ajhsme-11", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1281,7 +1281,7 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     },
     "d-86b": {
       kind: "practice", slug: "1986-ajhsme-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac{304^5}{29.7\cdot399^4}$ is about $\frac{300^5}{30\cdot400^4}=\frac{300}{30}\cdot\left(\frac34\right)^4=10\cdot\frac{81}{256}$. This is a bit more than $3$. The other choices differ by a factor of $10$, so the small errors don't matter. The answer is $3$, choice (D).`
+      solution: String.raw`$\frac{304^5}{29.7\cdot399^4}$ is about $\frac{300^5}{30\cdot400^4}=\frac{300}{30}\cdot\left(\frac34\right)^4=10\cdot\frac{81}{256}$. This is a bit more than $3$. The other choices differ by a factor of $10$, so the small errors do not matter. The answer is $3$, choice (D).`
     },
     "d-09u": {
       kind: "practice", slug: "2009-umd-hsmc-part-i-3", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1297,11 +1297,11 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     },
     "d-22l": {
       kind: "practice", slug: "2022-lehigh-math-contest-2", answer: "1032", prompt: "Enter a number.",
-      solution: String.raw`Up to $1032$ there are $32$ squares, because $32^2=1024$ and $33^2=1089$. So $1032-32=1000$ numbers up to $1032$ aren't squares. And $1032$ itself isn't a square. So $a_{1000}=1032$.`
+      solution: String.raw`Up to $1032$ there are $32$ squares, because $32^2=1024$ and $33^2=1089$. So $1032-32=1000$ numbers up to $1032$ are not squares. And $1032$ itself is not a square. So $a_{1000}=1032$.`
     },
     "d-22m": {
       kind: "practice", slug: "2022-mbmt-lower-algebra-8", answer: "528", prompt: "Enter a number.",
-      solution: String.raw`The middle between $n^2$ and $(n+1)^2$ is $n^2+n+\frac12$. So the integers that are closest to $264^2$ go from $263^2+263+1=264^2-263$ to $264^2+264$. Their number is $263+264+1=528$. The middles aren't integers, so there is never a tie.`
+      solution: String.raw`The middle between $n^2$ and $(n+1)^2$ is $n^2+n+\frac12$. So the integers that are closest to $264^2$ go from $263^2+263+1=264^2-263$ to $264^2+264$. Their number is $263+264+1=528$. The middles are not integers, so there is never a tie.`
     },
     "d-15u": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-4", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1333,7 +1333,7 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     },
     "d-88b": {
       kind: "practice", slug: "1988-ahsme-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$C$ lies between $2.43865-0.00312=2.43553$ and $2.43865+0.00312=2.44177$. Rounded to two decimals, all these numbers give $2.44$, since they are between $2.435$ and $2.445$. Rounded to three decimals they give different values, from $2.436$ to $2.442$. So the best value is $2.44$, choice (D). The digits $2.43$ at the beginning of both $2.43865$ and $2.43553$ are a trap: we round and don't cut off.`
+      solution: String.raw`$C$ lies between $2.43865-0.00312=2.43553$ and $2.43865+0.00312=2.44177$. Rounded to two decimals, all these numbers give $2.44$, since they are between $2.435$ and $2.445$. Rounded to three decimals they give different values, from $2.436$ to $2.442$. So the best value is $2.44$, choice (D). The digits $2.43$ at the beginning of both $2.43865$ and $2.43553$ are a trap: we round and do not cut off.`
     },
     "d-20a": {
       kind: "practice", slug: "2020-amc-10a-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1378,7 +1378,7 @@ because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1020101$.`
     "r-13": {
       kind: "practice", answer: "-13", prompt: "Enter a number.",
       problem: String.raw`Find the sum of all integers $n$ with $\left\lfloor\frac{3n+1}7\right\rfloor=-3$.`,
-      solution: String.raw`The equation means $-3\le\frac{3n+1}7<-2$, so $-21\le3n+1<-14$ and $-22\le3n<-15$. The multiples of $3$ in this range are $-21$ and $-18$. The number $-15$ isn't allowed. So $n=-7$ or $n=-6$, with the sum $-13$.`
+      solution: String.raw`The equation means $-3\le\frac{3n+1}7<-2$, so $-21\le3n+1<-14$ and $-22\le3n<-15$. The multiples of $3$ in this range are $-21$ and $-18$. The number $-15$ is not allowed. So $n=-7$ or $n=-6$, with the sum $-13$.`
     },
     "r-19a": {
       kind: "practice", slug: "2019-amc-8-3", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1395,7 +1395,7 @@ because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1020101$.`
     },
     "r-12a": {
       kind: "practice", slug: "2012-amc-10b-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the small amount be $t>0$. Her estimate is $(x+t)-(y-t)=x-y+2t$. This is larger than $x-y$, choice (A). The two errors don't cancel. They add up.`
+      solution: String.raw`Let the small amount be $t>0$. Her estimate is $(x+t)-(y-t)=x-y+2t$. This is larger than $x-y$, choice (A). The two errors do not cancel. They add up.`
     },
     "r-10a": {
       kind: "practice", slug: "2010-amc-10a-4", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1403,7 +1403,7 @@ because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1020101$.`
     },
     "r-18a": {
       kind: "practice", slug: "2018-amc-8-25", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2^8+1=257$ lies between $6^3=216$ and $7^3=343$. And $2^{18}=64^3$, so $64^3$ still counts and $65^3$ doesn't. The roots go from $7$ to $64$, and there are $58$, choice (E).`
+      solution: String.raw`$2^8+1=257$ lies between $6^3=216$ and $7^3=343$. And $2^{18}=64^3$, so $64^3$ still counts and $65^3$ does not. The roots go from $7$ to $64$, and there are $58$, choice (E).`
     },
     "r-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-19", answer: "1807", prompt: "Enter a number.",
@@ -1412,7 +1412,7 @@ because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1020101$.`
     "r-pf": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that $\sqrt5-\sqrt2$ is irrational, and that $(\sqrt5-\sqrt2)^2$ is irrational, too.`,
-      solution: String.raw`$(\sqrt5-\sqrt2)^2=7-2\sqrt{10}$. Since $10$ isn't a square, $\sqrt{10}$ is irrational by the {{ref:thm-roots}}. Then $-2\sqrt{10}$ and $7-2\sqrt{10}$ are irrational by the {{ref:thm-mix}}. If $\sqrt5-\sqrt2$ were rational, its square would be rational. So it is irrational, too.`
+      solution: String.raw`$(\sqrt5-\sqrt2)^2=7-2\sqrt{10}$. Since $10$ is not a square, $\sqrt{10}$ is irrational by the {{ref:thm-roots}}. Then $-2\sqrt{10}$ and $7-2\sqrt{10}$ are irrational by the {{ref:thm-mix}}. If $\sqrt5-\sqrt2$ were rational, its square would be rational. So it is irrational, too.`
     },
     "r-02l": {
       kind: "practice", slug: "2002-lehigh-math-contest-16", answer: "41", prompt: "Enter a number.",
@@ -1458,10 +1458,10 @@ We add this for $i=1,\dots,k$. The floors cancel except for the first and the la
     },
     "h-17h": {
       kind: "practice", slug: "2017-hmmt-november-general-6", answer: "1330", prompt: "Enter a number.",
-      hints: [String.raw`If $n$ isn't a square, then $\lceil\sqrt n\rceil$ and $\lfloor\sqrt n\rfloor$ are neighbors $b+1$ and $b$.`, String.raw`For which $b$ do the outer floor and ceiling meet in the same integer $t$?`],
+      hints: [String.raw`If $n$ is not a square, then $\lceil\sqrt n\rceil$ and $\lfloor\sqrt n\rfloor$ are neighbors $b+1$ and $b$.`, String.raw`For which $b$ do the outer floor and ceiling meet in the same integer $t$?`],
       solution: String.raw`Let $b=\lfloor\sqrt n\rfloor$. If $n=b^2$, both sides are taken from the same number $b$. The floor and the ceiling of $\sqrt b$ are equal exactly when $b$ is a square, so when $n=t^4$. Up to $10000$ these are $10$ numbers.
 
-If $n$ isn't a square, we need $\lfloor\sqrt{b+1}\rfloor=\lceil\sqrt b\rceil$. Call this $t$. Then $t^2\le b+1$ and $b\le t^2$. So $b=t^2$ or $b=t^2-1$. Both work: for $b=t^2$ both sides are $t$, and for $b=t^2-1$, with $t\ge2$, we have $\sqrt{b+1}=t$, and $\sqrt b$ is rounded up to $t$.
+If $n$ is not a square, we need $\lfloor\sqrt{b+1}\rfloor=\lceil\sqrt b\rceil$. Call this $t$. Then $t^2\le b+1$ and $b\le t^2$. So $b=t^2$ or $b=t^2-1$. Both work: for $b=t^2$ both sides are $t$, and for $b=t^2-1$, with $t\ge2$, we have $\sqrt{b+1}=t$, and $\sqrt b$ is rounded up to $t$.
 
 Between $b^2$ and $(b+1)^2$ there are $2b$ numbers. Here $b\le99$. For $b=t^2$ with $t=1,\dots,9$ we get $2\cdot285=570$. For $b=t^2-1$ with $t=2,\dots,10$ we get $2\cdot(384-9)=750$. The total is $10+570+750=1330$.`
     },
@@ -1475,7 +1475,7 @@ For $b=1$ the first condition gives $a=20$, and $1\le13<2^{20}$ is true. For $b=
     "h-20a": {
       kind: "practice", slug: "2020-amc-10a-22", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`When are the three floors not all equal?`, String.raw`$\lfloor\frac mn\rfloor$ is greater than $\lfloor\frac{m-1}n\rfloor$ exactly when $n$ divides $m$.`],
-      solution: String.raw`From $\lfloor\frac{m-1}n\rfloor$ to $\lfloor\frac mn\rfloor$ the value grows by $1$ exactly when $n$ divides $m$. Otherwise it stays the same. If $n$ divides neither $999$ nor $1000$, the three floors are equal, and the sum is a multiple of $3$. If $n>1$ divides $999$, it doesn't divide $1000$, and the sum is $3q+2$ with $q=\lfloor\frac{998}n\rfloor$. If $n>1$ divides $1000$, it doesn't divide $999$, and the sum is $3q+1$. For $n=1$ the sum is $998+999+1000=3\cdot999$, a multiple of $3$.
+      solution: String.raw`From $\lfloor\frac{m-1}n\rfloor$ to $\lfloor\frac mn\rfloor$ the value grows by $1$ exactly when $n$ divides $m$. Otherwise it stays the same. If $n$ divides neither $999$ nor $1000$, the three floors are equal, and the sum is a multiple of $3$. If $n>1$ divides $999$, it does not divide $1000$, and the sum is $3q+2$ with $q=\lfloor\frac{998}n\rfloor$. If $n>1$ divides $1000$, it does not divide $999$, and the sum is $3q+1$. For $n=1$ the sum is $998+999+1000=3\cdot999$, a multiple of $3$.
 
 So we count the divisors that are greater than $1$. $999=3^3\cdot37$ has $8$ divisors and $1000=2^3\cdot5^3$ has $16$. The count is $7+15=22$, choice (A).`
     },

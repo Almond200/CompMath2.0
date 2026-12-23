@@ -14,9 +14,9 @@ window.MATH_CURRICULUM["combinatorics-1/C1.7"] = {
 
 Sam says: "Game A is better. I usually win." Lou says: "Game B is better. The prize is four times as large."
 
-Let's play each game $600$ times. In Game A we expect about $400$ prizes of $3$ dollars. That's $1200$ dollars, or $2$ dollars for each game. In Game B we expect about $100$ prizes of $12$ dollars. That's also $1200$ dollars. So in the long run the games pay the same, and we get back what we've paid. But one evening at the fair will feel very different in the two games.
+Let us play each game $600$ times. In Game A we expect about $400$ prizes of $3$ dollars. That is $1200$ dollars, or $2$ dollars for each game. In Game B we expect about $100$ prizes of $12$ dollars. That is also $1200$ dollars. So in the long run the games pay the same, and we get back what we have paid. But one evening at the fair will feel very different in the two games.
 
-A number like these $2$ dollars is called an expected value. In this chapter we learn to find it, sometimes in one line where a full list would have thousands of cases. We also learn what it doesn't tell us.
+A number like these $2$ dollars is called an expected value. In this chapter we learn to find it, sometimes in one line where a full list would have thousands of cases. We also learn what it does not tell us.
 
 {{item:c-open}}
 
@@ -29,13 +29,13 @@ A number like these $2$ dollars is called an expected value. In this chapter we 
   },
   sections: {
     "C1.7.1": {
-      body: String.raw`In many experiments we don't care for the outcome itself, only for a number that belongs to it: the sum of two dice, the number of heads, the money that we get.
+      body: String.raw`In many experiments we do not care for the outcome itself, only for a number that belongs to it: the sum of two dice, the number of heads, the money that we get.
 
 :::definition def-rv | Random variable and distribution | the distribution of a random variable
 A __random variable__ gives a number to each outcome of an experiment. Its __distribution__ is the list of all its possible values with their probabilities.
 :::
 
-We often use the letter $X$ for a random variable, and $P(X=x)$ for the probability that it has the value $x$. To find it we collect all outcomes with this value and add their probabilities. Each outcome has exactly one value. So all probabilities in a distribution have the sum $1$. That's a good check.
+We often use the letter $X$ for a random variable, and $P(X=x)$ for the probability that it has the value $x$. To find it we collect all outcomes with this value and add their probabilities. Each outcome has exactly one value. So all probabilities in a distribution have the sum $1$. That is a good check.
 
 For the sum of two dice we count the squares of the table in Chapter C1.5 for each sum.
 
@@ -77,7 +77,7 @@ If a random variable $X$ has the values $x_1,x_2,\dots,x_n$ with the probabiliti
 $$E[X]=x_1p_1+x_2p_2+\cdots+x_np_n.$$
 :::
 
-For one die, $E[X]=\frac{1+2+3+4+5+6}6=3.5$. The die never shows $3.5$. So the expected value isn't a number that we should expect on the next throw. It's the point of balance of the distribution. The mean of many throws is usually close to it, but it isn't guaranteed.
+For one die, $E[X]=\frac{1+2+3+4+5+6}6=3.5$. The die never shows $3.5$. So the expected value is not a number that we should expect on the next throw. It is the point of balance of the distribution. The mean of many throws is usually close to it, but it is not guaranteed.
 
 If $X$ is what a game pays and the game costs $c$, the __expected gain__ is $E[X]-c$. The game is __fair__ if this is $0$.
 
@@ -118,13 +118,13 @@ $$E[X+Y]=E[X]+E[Y].$$
 This also holds for more than two random variables. For fixed numbers $a$ and $b$, $E[aX+b]=a\,E[X]+b$.
 :::
 
-To see it, we don't sum over values, we sum over outcomes. Let the outcomes have the probabilities $p_1,p_2,\dots,p_n$, and let $X$ have the values $x_1,\dots,x_n$ and $Y$ the values $y_1,\dots,y_n$ at these outcomes. Outcomes with the same value may be collected or listed one by one. The sum is the same. So
+To see it, we do not sum over values, we sum over outcomes. Let the outcomes have the probabilities $p_1,p_2,\dots,p_n$, and let $X$ have the values $x_1,\dots,x_n$ and $Y$ the values $y_1,\dots,y_n$ at these outcomes. Outcomes with the same value may be collected or listed one by one. The sum is the same. So
 $$\begin{aligned}E[X+Y]&=(x_1+y_1)p_1+\cdots+(x_n+y_n)p_n\\&=(x_1p_1+\cdots+x_np_n)\\&\quad+(y_1p_1+\cdots+y_np_n)\\&=E[X]+E[Y].\end{aligned}$$
-We only changed the order of the terms. In the same way, $E[aX+b]$ is the sum of all $(ax_i+b)p_i$. That's $a\,E[X]+b$, because the probabilities have the sum $1$. Nowhere did we need that $X$ and $Y$ are independent. This is what makes the theorem so strong.
+We only changed the order of the terms. In the same way, $E[aX+b]$ is the sum of all $(ax_i+b)p_i$. That is $a\,E[X]+b$, because the probabilities have the sum $1$. Nowhere did we need that $X$ and $Y$ are independent. This is what makes the theorem so strong.
 
 ### Counting with zeros and ones
 
-If $X$ is a count, we write it as a sum of small pieces. Each piece asks one question: does it happen at this place? It's $1$ for yes and $0$ for no.
+If $X$ is a count, we write it as a sum of small pieces. Each piece asks one question: does it happen at this place? It is $1$ for yes and $0$ for no.
 
 :::definition def-ind | Indicator | the indicator of an event
 The indicator of an event $A$ is the random variable that is $1$ if $A$ happens and $0$ otherwise. Its expected value is $1\cdot P(A)=P(A)$.
@@ -185,13 +185,13 @@ So the expected number of events that happen is the sum of their probabilities.
     "C1.7.4": {
       body: String.raw`Two kinds of experiments come up again and again. In both, one trial is repeated, and each time it succeeds or fails.
 - __Fixed number of trials.__ We toss a coin five times and count the heads. The number of trials is known. The count can be $0,1,2,3,4$ or $5$.
-- __Waiting for the first success.__ We toss a coin until it shows heads and count the tosses. Now the number of trials is random. It can be $1,2,3,\dots$, without an upper limit, and it can't be $0$.
+- __Waiting for the first success.__ We toss a coin until it shows heads and count the tosses. Now the number of trials is random. It can be $1,2,3,\dots$, without an upper limit, and it cannot be $0$.
 
 {{fig:wait}}
 
-{{ref:fig:wait}} shows the histories of the second experiment as a tree. There's only one history for each length: $H$, $TH$, $TTH$ and so on. In the first experiment many histories belong to the same count. Two heads in five tosses come from $\binom52=10$ histories.
+{{ref:fig:wait}} shows the histories of the second experiment as a tree. There is only one history for each length: $H$, $TH$, $TTH$ and so on. In the first experiment many histories belong to the same count. Two heads in five tosses come from $\binom52=10$ histories.
 
-So before we calculate, we ask: is the length fixed, or does it stop at a success? The first kind is called __binomial__ and the second one __geometric__. We'll derive the formulas in Section C1.7.6. Here we work with short histories only.
+So before we calculate, we ask: is the length fixed, or does it stop at a success? The first kind is called __binomial__ and the second one __geometric__. We will derive the formulas in Section C1.7.6. Here we work with short histories only.
 
 {{item:ex-15f}}
 
@@ -218,13 +218,13 @@ So before we calculate, we ask: is the length fixed, or does it stop at a succes
     "C1.7.5": {
       body: String.raw`We return to the two games of the beginning. Both pay $2$ dollars on average. {{ref:fig:games}} shows how different they are.
 
-- Neither game can ever pay $2$ dollars. So an expected value needn't be a possible value.
-- The most likely payment is $3$ dollars in Game A and $0$ dollars in Game B. So the expected value needn't be close to the most likely one.
+- Neither game can ever pay $2$ dollars. So an expected value need not be a possible value.
+- The most likely payment is $3$ dollars in Game A and $0$ dollars in Game B. So the expected value need not be close to the most likely one.
 - If you want to go home with some money after one game, Game A is better: $\frac23$ against $\frac16$. If you need exactly $12$ dollars for a ticket, only Game B can help you.
 
 So "Which game is better?" has no answer until we say what we want. In a problem we look for the goal: the largest expected value, the most likely value, or the largest probability of some event.
 
-The same holds for a count. In {{ref:ex-hh}} the expected number of pairs is $\frac34$. The most likely number is $0$, with $\frac12$. If we ask for the chance of at least one pair, the expected value doesn't give the answer. We have to look at the distribution.
+The same holds for a count. In {{ref:ex-hh}} the expected number of pairs is $\frac34$. The most likely number is $0$, with $\frac12$. If we ask for the chance of at least one pair, the expected value does not give the answer. We have to look at the distribution.
 
 {{item:ex-10}}
 
@@ -249,7 +249,7 @@ The same holds for a count. In {{ref:ex-hh}} the expected number of pairs is $\f
     "C1.7.6": {
       body: String.raw`Now we come to the formulas for the two models of Section C1.7.4. The trials are independent, and each one succeeds with the same probability $p$. Such trials are called __Bernoulli trials__.
 
-We know the first formula from Section C1.5.4: there are $\binom nk$ histories with $k$ successes in $n$ trials, each with the probability $p^k(1-p)^{n-k}$. The second one is even easier. For the first success in trial $k$, the first $k-1$ trials fail, and then one succeeds. There's only one such history.
+We know the first formula from Section C1.5.4: there are $\binom nk$ histories with $k$ successes in $n$ trials, each with the probability $p^k(1-p)^{n-k}$. The second one is even easier. For the first success in trial $k$, the first $k-1$ trials fail, and then one succeeds. There is only one such history.
 
 :::theorem thm-bern | Counting successes and waiting for the first one | the two trial formulas
 For independent trials with the success probability $p$, exactly $k$ successes in $n$ trials have the probability
@@ -258,7 +258,7 @@ The first success comes in trial $k$ with the probability
 $$(1-p)^{k-1}p.$$
 :::
 
-"The first success in trial $k$" isn't the same as "exactly one success in $k$ trials". The second event has $k$ histories, because the success may be in any place.
+"The first success in trial $k$" is not the same as "exactly one success in $k$ trials". The second event has $k$ histories, because the success may be in any place.
 
 {{item:ex-three}}
 
@@ -274,7 +274,7 @@ If independent trials succeed with the probability $p>0$, the expected number of
 
 {{item:ex-09}}
 
-### When the trials aren't independent
+### When the trials are not independent
 
 From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each ball back, the number of red balls follows the first formula of {{ref:thm-bern}} with $p=\frac12$. If we keep the balls, the chances change from draw to draw. Then we count sets as in Section C1.5.1. The probability of exactly two red balls is $\frac{\binom52\binom51}{\binom{10}3}=\frac5{12}$ and not $\frac38$. The expected number of red balls is $\frac32$ in both cases, by linearity.
 
@@ -323,7 +323,7 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
     body: String.raw`### What this chapter established
 
 - A distribution lists the values of a random variable with their probabilities. The sum is $1$ ({{ref:def-rv}}).
-- The expected value is the weighted mean of the values ({{ref:def-ev}}). It needn't be a possible value.
+- The expected value is the weighted mean of the values ({{ref:def-ev}}). It need not be a possible value.
 - The expected value of a sum is the sum of the expected values, also without independence ({{ref:thm-lin}}). A count is a sum of indicators ({{ref:def-ind}}).
 - For independent trials we know the probability of $k$ successes and of the first success in trial $k$ ({{ref:thm-bern}}). The expected waiting time is $\frac1p$ ({{ref:thm-wait}}).
 
@@ -333,14 +333,14 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 - "Fair game": the expected gain is $0$.
 - "Exactly $k$ of $n$": the length is fixed. "Until the first": the length is random.
 - Players take turns: take one round as the trial and compare the shares.
-- "Most likely", "at least one": the expected value doesn't answer this.
+- "Most likely", "at least one": the expected value does not answer this.
 
 ### Common mistakes
 
 - Forgetting the cost of a game, or the outcomes that pay nothing.
 - Thinking that linearity needs independence, or that probabilities of "at least one" can be added.
 - Mixing up "the first success in trial $k$" and "one success in $k$ trials".
-- Using the formula for independent trials when balls aren't put back.
+- Using the formula for independent trials when balls are not put back.
 - Taking the expected value for the most likely value.
 
 ### Where this goes next
@@ -353,16 +353,16 @@ In a wait each trial begins in the same situation. In other processes the situat
       q: String.raw`In a third game, which also costs $2$ dollars, you toss two coins and get $4$ dollars if both show heads, $2$ dollars if exactly one does, and nothing otherwise. What does it pay on average for each game?`,
       choices: [String.raw`$1$ dollar`, String.raw`$3$ dollars`, String.raw`$\frac43$ dollars`, String.raw`$2$ dollars`],
       answer: "D",
-      solution: String.raw`In $400$ games we expect $100$ times two heads and $200$ times one head. That's $400+400=800$ dollars in $400$ games, so $2$ dollars each. The value $3$ is the mean of the two prizes and forgets the games without a prize.`
+      solution: String.raw`In $400$ games we expect $100$ times two heads and $200$ times one head. That is $400+400=800$ dollars in $400$ games, so $2$ dollars each. The value $3$ is the mean of the two prizes and forgets the games without a prize.`
     },
     "ex-gr": {
       kind: "example", slug: "2013-lehigh-math-contest-17",
       title: "A random number of random numbers",
       solution: String.raw`We make a tree in our mind. The first step is the number of children, the second one the number of children they have.
 
-One child can't have four children, so the person has two or three children.
-- Two children, with $\frac12$: the four grandchildren can be $1+3$, $3+1$ or $2+2$. That's $\frac1{16}+\frac1{16}+\frac14=\frac38$.
-- Three children, with $\frac14$: only $1+1+2$ in three orders. That's $3\cdot\frac14\cdot\frac14\cdot\frac12=\frac3{32}$.
+One child cannot have four children, so the person has two or three children.
+- Two children, with $\frac12$: the four grandchildren can be $1+3$, $3+1$ or $2+2$. That is $\frac1{16}+\frac1{16}+\frac14=\frac38$.
+- Three children, with $\frac14$: only $1+1+2$ in three orders. That is $3\cdot\frac14\cdot\frac14\cdot\frac12=\frac3{32}$.
 
 Together $\frac12\cdot\frac38+\frac14\cdot\frac3{32}=\frac{24+3}{128}=\frac{27}{128}$.`
     },
@@ -370,7 +370,7 @@ Together $\frac12\cdot\frac38+\frac14\cdot\frac3{32}=\frac{24+3}{128}=\frac{27}{
       kind: "example",
       title: "The larger of two dice",
       problem: String.raw`Two dice are thrown, and $X$ is the larger of the two numbers, or their common value. What is the distribution of $X$?`,
-      solution: String.raw`It's easier to say when $X$ is at most $k$. Then both numbers are at most $k$, and that's $k^2$ outcomes. So $X=k$ for $k^2-(k-1)^2=2k-1$ outcomes. For $k=1,\dots,6$ the probabilities are
+      solution: String.raw`It is easier to say when $X$ is at most $k$. Then both numbers are at most $k$, and that is $k^2$ outcomes. So $X=k$ for $k^2-(k-1)^2=2k-1$ outcomes. For $k=1,\dots,6$ the probabilities are
 $$\frac1{36},\frac3{36},\frac5{36},\frac7{36},\frac9{36},\frac{11}{36}.$$
 The sum is $1$, because $1+3+5+7+9+11=36$.`
     },
@@ -379,16 +379,16 @@ The sum is $1$, because $1+3+5+7+9+11=36$.`
       q: String.raw`Three coins are tossed, and $X$ is the number of heads minus the number of tails. What is $P(X=1)$?`,
       choices: [String.raw`$\frac14$`, String.raw`$\frac18$`, String.raw`$\frac38$`, String.raw`$\frac12$`],
       answer: "C",
-      solution: String.raw`$X=1$ means two heads and one tail. That's $3$ of $8$ outcomes. The possible values are $3,1,-1,-3$, but they aren't equally likely, so $\frac14$ is wrong. Their probabilities are $\frac18,\frac38,\frac38,\frac18$.`
+      solution: String.raw`$X=1$ means two heads and one tail. That is $3$ of $8$ outcomes. The possible values are $3,1,-1,-3$, but they are not equally likely, so $\frac14$ is wrong. Their probabilities are $\frac18,\frac38,\frac38,\frac18$.`
     },
     "a-miss": {
       kind: "practice", answer: "1/5", prompt: "Enter a fraction.",
       problem: String.raw`A random variable has only the values $1$, $2$, $3$ and $4$. The value $2$ is twice as likely as $1$, the value $3$ is as likely as $1$, and $P(X=4)=\frac15$. What is $P(X=3)$?`,
-      solution: String.raw`Let $P(X=1)=p$. Then $p+2p+p+\frac15=1$. So $4p=\frac45$ and $p=\frac15$. That's also $P(X=3)$.`
+      solution: String.raw`Let $P(X=1)=p$. Then $p+2p+p+\frac15=1$. So $4p=\frac45$ and $p=\frac15$. That is also $P(X=3)$.`
     },
     "a-25": {
       kind: "practice", slug: "2025-bmmt-individual-8", answer: "11/24", prompt: "Enter a fraction.",
-      solution: String.raw`For exactly two steps he first hops to $2$, $3$ or $4$, each with $\frac14$, and from there straight to $5$. From $2$ this has the probability $\frac13$, from $3$ it's $\frac12$, and from $4$ it's $1$. So $\frac14\left(\frac13+\frac12+1\right)=\frac{11}{24}$.`
+      solution: String.raw`For exactly two steps he first hops to $2$, $3$ or $4$, each with $\frac14$, and from there straight to $5$. From $2$ this has the probability $\frac13$, from $3$ it is $\frac12$, and from $4$ it is $1$. So $\frac14\left(\frac13+\frac12+1\right)=\frac{11}{24}$.`
     },
     "a-18m": {
       kind: "practice", slug: "2018-mbmt-lower-counting-6", answer: "1/4", prompt: "Enter a fraction.",
@@ -396,7 +396,7 @@ The sum is $1$, because $1+3+5+7+9+11=36$.`
     },
     "a-18s": {
       kind: "practice", slug: "2018-smt-general-6", answer: "5/11", prompt: "Enter a fraction.",
-      solution: String.raw`If Eric rolls $e$, Harrison has $e$ of $11$ numbers that aren't larger. So the probability is $\frac{1+2+\cdots+9}{9\cdot11}=\frac{45}{99}=\frac5{11}$.`
+      solution: String.raw`If Eric rolls $e$, Harrison has $e$ of $11$ numbers that are not larger. So the probability is $\frac{1+2+\cdots+9}{9\cdot11}=\frac{45}{99}=\frac5{11}$.`
     },
     "a-22": {
       kind: "practice", slug: "2022-bmt-discrete-math-3", answer: "25/72", prompt: "Enter a fraction.",
@@ -432,11 +432,11 @@ The sum is $1$, because $1+3+5+7+9+11=36$.`
 
 With {{ref:fig:target}} we get
 $$E=\frac{5\cdot1+4\cdot3+3\cdot5+2\cdot7+1\cdot9}{25}=\frac{55}{25}=\frac{11}5.$$
-The points at the border between two rings have the area $0$ and don't matter.`
+The points at the border between two rings have the area $0$ and do not matter.`
     },
     "c-ev": {
       kind: "checkpoint",
-      q: String.raw`A bag has nine blue balls and one red ball. For $1$ dollar you may draw one ball. For the red ball you get $8$ dollars, and your dollar isn't returned. What is your expected gain in dollars?`,
+      q: String.raw`A bag has nine blue balls and one red ball. For $1$ dollar you may draw one ball. For the red ball you get $8$ dollars, and your dollar is not returned. What is your expected gain in dollars?`,
       choices: [String.raw`$0.8$`, String.raw`$-0.2$`, String.raw`$-0.1$`, String.raw`$0.7$`],
       answer: "B",
       solution: String.raw`The expected payment is $\frac1{10}\cdot8=0.8$ dollars, and the game costs $1$ dollar. So the expected gain is $-0.2$. The value $0.8$ forgets the cost, and $-0.1$ subtracts only $\frac9{10}$ of it.`
@@ -447,7 +447,7 @@ The points at the border between two rings have the area $0$ and don't matter.`
     },
     "b-08": {
       kind: "practice", slug: "2008-columbus-state-tournament-22", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The expected prize is $\frac{5000}{10\,000}=0.5$ dollars. With the cost of $1$ dollar it's $-0.5$, choice (E).`
+      solution: String.raw`The expected prize is $\frac{5000}{10\,000}=0.5$ dollars. With the cost of $1$ dollar it is $-0.5$, choice (E).`
     },
     "b-10": {
       kind: "practice", slug: "2010-columbus-state-tournament-30", answer: "A", prompt: "Enter the letter of your choice.",
@@ -455,7 +455,7 @@ The points at the border between two rings have the area $0$ and don't matter.`
     },
     "b-21": {
       kind: "practice", slug: "2021-smt-combinatorics-1", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`An ordinary roll has the expected value $3.5$. If the result is larger, it's $4$, $5$ or $6$, equally likely. So the expected value is now $5$.`
+      solution: String.raw`An ordinary roll has the expected value $3.5$. If the result is larger, it is $4$, $5$ or $6$, equally likely. So the expected value is now $5$.`
     },
     "b-15": {
       kind: "practice", slug: "2015-utah-state-math-contest-senior-27", answer: "A", prompt: "Enter the letter of your choice.",
@@ -468,7 +468,7 @@ The points at the border between two rings have the area $0$ and don't matter.`
     },
     "b-19": {
       kind: "practice", slug: "2019-mmaths-individual-5", answer: "35/6", prompt: "Enter a fraction.",
-      solution: String.raw`Let the three piles weigh $x\le y\le z$ after the first step, with $x+y+z=10$. If $x$ or $y$ is removed, the larger final pile is $z+\frac x2$ or $z+\frac y2$. If $z$ is removed, it's $y+\frac z2$. The sum of the three is $2z+y+5$.
+      solution: String.raw`Let the three piles weigh $x\le y\le z$ after the first step, with $x+y+z=10$. If $x$ or $y$ is removed, the larger final pile is $z+\frac x2$ or $z+\frac y2$. If $z$ is removed, it is $y+\frac z2$. The sum of the three is $2z+y+5$.
 
 The first pile was $1$, $2$, $3$ or $4$, and its third goes to each of the others. So the piles are $\frac73,\frac{10}3,\frac{13}3$, then $\frac53,\frac{11}3,\frac{14}3$, then $2,3,5$, and again $\frac73,\frac{10}3,\frac{13}3$. The sums are $17,18,18,17$, together $70$. All $12$ cases are equally likely: $\frac{70}{12}=\frac{35}6$.`
     },
@@ -485,7 +485,7 @@ This is $\frac13-3\left(p-\frac13\right)^2$. So the best choice is $p=\frac13$, 
     "ex-15": {
       kind: "example", slug: "2015-amc-10b-18",
       title: "Follow one coin",
-      solution: String.raw`One coin shows tails at the end only if it lands on tails three times, with the probability $\frac18$. So it shows heads with $\frac78$. That's the expected value of its indicator. The $64$ coins together give $64\cdot\frac78=56$, choice (D).`
+      solution: String.raw`One coin shows tails at the end only if it lands on tails three times, with the probability $\frac18$. So it shows heads with $\frac78$. That is the expected value of its indicator. The $64$ coins together give $64\cdot\frac78=56$, choice (D).`
     },
     "ex-hh": {
       kind: "example",
@@ -495,9 +495,9 @@ This is $\frac13-3\left(p-\frac13\right)^2$. So the best choice is $p=\frac13$, 
 {{fig:pairs}}`,
       solution: String.raw`There are three places for a pair, as in {{ref:fig:pairs}}: tosses $1$ and $2$, tosses $2$ and $3$, tosses $3$ and $4$. Each pair is $HH$ with $\frac14$. So the expected number is $\frac34$.
 
-The three events aren't independent. The first two happen together for $HHH$ at the beginning, with $\frac18$ and not with $\frac1{16}$. Linearity doesn't care.
+The three events are not independent. The first two happen together for $HHH$ at the beginning, with $\frac18$ and not with $\frac1{16}$. Linearity does not care.
 
-But for "at least one pair" we may not add. The $16$ outcomes have $8$ without a pair: $TTTT$, four with one head, and $HTHT$, $HTTH$, $THTH$. So a pair occurs with $\frac12$. That's less than $\frac34$, because $HHHT$, $THHH$ and $HHHH$ have more than one pair and are counted several times in the expected number.`
+But for "at least one pair" we may not add. The $16$ outcomes have $8$ without a pair: $TTTT$, four with one head, and $HTHT$, $HTTH$, $THTH$. So a pair occurs with $\frac12$. That is less than $\frac34$, because $HHHT$, $THHH$ and $HHHH$ have more than one pair and are counted several times in the expected number.`
     },
     "ex-21": {
       kind: "example", slug: "2021-fall-amc-10b-16",
@@ -506,7 +506,7 @@ But for "at least one pair" we may not add. The $16$ outcomes have $8$ without a
 - Neither Chris nor Silva moves it: $\left(\frac35\right)^2=\frac9{25}$.
 - Chris moves it and Silva brings it back. She must choose the same pair: $\frac25\cdot\frac15=\frac2{25}$.
 
-So it's $\frac{11}{25}$ for one ball and $5\cdot\frac{11}{25}=2.2$ for five, choice (D). The five events depend on each other, but we didn't have to think about that.`
+So it is $\frac{11}{25}$ for one ball and $5\cdot\frac{11}{25}=2.2$ for five, choice (D). The five events depend on each other, but we did not have to think about that.`
     },
     "ex-96": {
       kind: "example", slug: "1996-aime-12",
@@ -522,7 +522,7 @@ and the average is $\frac{165}{45}=\frac{11}3$. The average of the whole sum is 
       q: String.raw`Four people put their hats in a box. Each one draws a hat at random and keeps it. How many people do we expect to get their own hat?`,
       choices: [String.raw`$1$`, String.raw`$\frac14$`, String.raw`$\frac12$`, String.raw`$2$`],
       answer: "A",
-      solution: String.raw`Each person gets their own hat with $\frac14$. The sum of the four probabilities is $1$. The events aren't independent. If three people have their own hats, the fourth one has it, too. But linearity holds anyway. The value $\frac14$ is only the share of one person.`
+      solution: String.raw`Each person gets their own hat with $\frac14$. The sum of the four probabilities is $1$. The events are not independent. If three people have their own hats, the fourth one has it, too. But linearity holds anyway. The value $\frac14$ is only the share of one person.`
     },
     "d-24": {
       kind: "practice", slug: "2024-mbmt-lower-counting-2", answer: "4", prompt: "Enter a number.",
@@ -538,7 +538,7 @@ and the average is $\frac{165}{45}=\frac{11}3$. The average of the whole sum is 
     },
     "d-08": {
       kind: "practice", slug: "2008-cayley-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each of the six terms has the average of $(x-y)^2$ over all pairs of different numbers. The numbers have the sum $56$, and their squares have the sum $644$. Over all $42$ ordered pairs, the sum of $(x-y)^2$ is $2\cdot7\cdot644-2\cdot56^2=2744$. Pairs with equal numbers add $0$, so they don't matter here. The average is $\frac{2744}{42}=\frac{196}3$, and six times this is $392$, choice (D).`
+      solution: String.raw`Each of the six terms has the average of $(x-y)^2$ over all pairs of different numbers. The numbers have the sum $56$, and their squares have the sum $644$. Over all $42$ ordered pairs, the sum of $(x-y)^2$ is $2\cdot7\cdot644-2\cdot56^2=2744$. Pairs with equal numbers add $0$, so they do not matter here. The average is $\frac{2744}{42}=\frac{196}3$, and six times this is $392$, choice (D).`
     },
     "d-15": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-2", answer: "4439", prompt: "Enter a number.",
@@ -561,8 +561,8 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
     },
     "d-22m": {
       kind: "practice", slug: "2022-mmaths-individual-7", answer: "13", prompt: "Enter a number.",
-      hints: [String.raw`Let $e$ be the expected value now. What's the expected value one century later?`],
-      solution: String.raw`Let $e$ be the expected amount after some centuries. In the next one it's doubled with $\frac12$ and reset with $\frac12$. So the new expected value is $\frac12\cdot2e+\frac12\cdot\frac12=e+\frac14$. It grows by $\frac14$ in each century. After $50$ centuries it's $\frac12+\frac{50}4=13$ dollars.`
+      hints: [String.raw`Let $e$ be the expected value now. What is the expected value one century later?`],
+      solution: String.raw`Let $e$ be the expected amount after some centuries. In the next one it is doubled with $\frac12$ and reset with $\frac12$. So the new expected value is $\frac12\cdot2e+\frac12\cdot\frac12=e+\frac14$. It grows by $\frac14$ in each century. After $50$ centuries it is $\frac12+\frac{50}4=13$ dollars.`
     },
     "d-25m": {
       kind: "practice", slug: "2025-mmaths-individual-5", answer: "81", prompt: "Enter a number.",
@@ -570,7 +570,7 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
     },
     "d-20b": {
       kind: "practice", slug: "2020-bmt-discrete-math-4", answer: "82", prompt: "Enter a number.",
-      solution: String.raw`The middle light changes in each second. After three seconds it's on. An outer light changes with $\frac23$. It's on after one or three changes: $3\cdot\frac23\cdot\frac19+\frac8{27}=\frac{14}{27}$. So the expected number is $1+2\cdot\frac{14}{27}=\frac{55}{27}$, and $m+n=82$.`
+      solution: String.raw`The middle light changes in each second. After three seconds it is on. An outer light changes with $\frac23$. It is on after one or three changes: $3\cdot\frac23\cdot\frac19+\frac8{27}=\frac{14}{27}$. So the expected number is $1+2\cdot\frac{14}{27}=\frac{55}{27}$, and $m+n=82$.`
     },
     "d-25p": {
       kind: "practice", slug: "2025-pumac-division-b-combinatorics-2", answer: "68/9", prompt: "Enter a fraction.",
@@ -579,12 +579,12 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
     },
     "d-25s": {
       kind: "practice", slug: "2025-smt-general-14", answer: "10", prompt: "Enter a number.",
-      solution: String.raw`For one digit the shortest ways have the lengths $0,1,1,2,2,3,3,4,4,5$ for the ten possible differences. The average is $\frac{25}{10}=2.5$. For four digits it's $10$.`
+      solution: String.raw`For one digit the shortest ways have the lengths $0,1,1,2,2,3,3,4,4,5$ for the ten possible differences. The average is $\frac{25}{10}=2.5$. For four digits it is $10$.`
     },
     "d-22d": {
       kind: "practice", slug: "2022-smt-discrete-5", answer: "163/10", prompt: "Enter a fraction.",
       hints: [String.raw`Look at one seat with $k-1$ seats in front of it. When is the student there in danger?`],
-      solution: String.raw`A student in the $k$th row of a column isn't safe exactly if this student is the tallest of the first $k$. That has the probability $\frac1k$. So this seat is safe with $1-\frac1k$. For one column of five seats the sum is $5-\left(1+\frac12+\frac13+\frac14+\frac15\right)=5-\frac{137}{60}=\frac{163}{60}$. For six columns it's $\frac{163}{10}$.`
+      solution: String.raw`A student in the $k$th row of a column is not safe exactly if this student is the tallest of the first $k$. That has the probability $\frac1k$. So this seat is safe with $1-\frac1k$. For one column of five seats the sum is $5-\left(1+\frac12+\frac13+\frac14+\frac15\right)=5-\frac{137}{60}=\frac{163}{60}$. For six columns it is $\frac{163}{10}$.`
     },
     "d-21": {
       kind: "practice", slug: "2021-duke-math-meet-individual-2", answer: "90", prompt: "Enter a number.",
@@ -610,7 +610,7 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
       problem: String.raw`$A_1,A_2,\dots,A_n$ are events of the same experiment. Prove that the probability that at least one of them happens is at most $P(A_1)+P(A_2)+\cdots+P(A_n)$.`,
       solution: String.raw`Let $X$ be the number of these events that happen, and let $Y$ be the indicator of "at least one happens". $X$ is the sum of the indicators of the events. So $E[X]=P(A_1)+\cdots+P(A_n)$ by linearity. Also $E[Y]$ is the probability that at least one happens.
 
-For every outcome $Y\le X$. If no event happens, both are $0$. If at least one happens, then $Y=1$ and $X\ge1$. In $E[X]$ and $E[Y]$ we multiply these values by the same probabilities, which aren't negative, and add. So $E[Y]\le E[X]$. That's the claim.`
+For every outcome $Y\le X$. If no event happens, both are $0$. If at least one happens, then $Y=1$ and $X\ge1$. In $E[X]$ and $E[Y]$ we multiply these values by the same probabilities, which are not negative, and add. So $E[Y]\le E[X]$. That is the claim.`
     },
     "ex-15f": {
       kind: "example", slug: "2015-fermat-contest-21",
@@ -620,15 +620,15 @@ For every outcome $Y\le X$. If no event happens, both are $0$. If at least one h
     "ex-two": {
       kind: "example",
       title: "The same coin, two questions",
-      problem: String.raw`A coin is tossed until it shows heads or has been tossed three times. Compare the probabilities of "it's tossed three times" and "it shows heads in the third toss".`,
+      problem: String.raw`A coin is tossed until it shows heads or has been tossed three times. Compare the probabilities of "it is tossed three times" and "it shows heads in the third toss".`,
       solution: String.raw`The coin is tossed a third time whenever the first two tosses are tails. That has the probability $\frac14$. It shows heads in the third toss only for the history $TTH$, with $\frac18$. The difference is the history $TTT$, in which the success never comes. In a wait with a limit we must not forget this last case.`
     },
     "c-model": {
       kind: "checkpoint",
-      q: String.raw`Which of these numbers can't be described as "count the successes in a fixed number of trials"?`,
+      q: String.raw`Which of these numbers cannot be described as "count the successes in a fixed number of trials"?`,
       choices: [String.raw`the number of sixes in ten throws of a die`, String.raw`the number of throws until the first six`, String.raw`the number of girls among the next five babies born in a hospital`, String.raw`the number of correct answers if we guess all eight questions of a test`],
       answer: "B",
-      solution: String.raw`In the second one we don't know beforehand how many throws there will be. We stop at the first success, and we count trials, not successes. In all other cases the number of trials is fixed: $10$, $5$ and $8$.`
+      solution: String.raw`In the second one we do not know beforehand how many throws there will be. We stop at the first success, and we count trials, not successes. In all other cases the number of trials is fixed: $10$, $5$ and $8$.`
     },
     "f-23": {
       kind: "practice", slug: "2023-cayley-contest-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -644,11 +644,11 @@ For every outcome $Y\le X$. If no event happens, both are $0$. If at least one h
     },
     "f-14": {
       kind: "practice", slug: "2014-smt-advanced-1", answer: "1/16", prompt: "Enter a fraction.",
-      solution: String.raw`Three tails and then heads: $\frac1{16}$. The fifth toss doesn't matter.`
+      solution: String.raw`Three tails and then heads: $\frac1{16}$. The fifth toss does not matter.`
     },
     "f-18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-3", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A round doesn't decide if all three coins agree, with $\frac28=\frac14$. More than two flips are needed if the first two rounds don't decide: $\frac1{16}$, choice (A).`
+      solution: String.raw`A round does not decide if all three coins agree, with $\frac28=\frac14$. More than two flips are needed if the first two rounds do not decide: $\frac1{16}$, choice (A).`
     },
     "f-23b": {
       kind: "practice", slug: "2023-bmmt-individual-18", answer: "35/72", prompt: "Enter a fraction.",
@@ -661,9 +661,9 @@ For every outcome $Y\le X$. If no event happens, both are $0$. If at least one h
     "ex-10": {
       kind: "example", slug: "2010-lehigh-math-contest-28",
       title: "More doors, more money, more risk",
-      solution: String.raw`If you open $n$ doors, the goat is behind one of them with $\frac n6$. So you keep $120n$ dollars with $\frac{6-n}6$. The expected value is $20n(6-n)$. For $n=1,2,3,4,5$ it's $100,160,180,160,100$. So the best choice is $n=3$ with $180$ dollars, and the pair is $(3,180)$.
+      solution: String.raw`If you open $n$ doors, the goat is behind one of them with $\frac n6$. So you keep $120n$ dollars with $\frac{6-n}6$. The expected value is $20n(6-n)$. For $n=1,2,3,4,5$ it is $100,160,180,160,100$. So the best choice is $n=3$ with $180$ dollars, and the pair is $(3,180)$.
 
-If the goal were the largest chance to win something, we'd open only one door. If it were the largest possible prize, we'd open five.`
+If the goal were the largest chance to win something, we would open only one door. If it were the largest possible prize, we would open five.`
     },
     "ex-12": {
       kind: "example", slug: "2012-duke-math-meet-individual-4",
@@ -674,10 +674,10 @@ Then the values fall further, and smaller sums than $9$ give less than $54$, too
     },
     "c-goal": {
       kind: "checkpoint",
-      q: String.raw`A lottery sells $100$ tickets. One wins $60$ dollars, and ten win $4$ dollars each. What's true for one ticket?`,
-      choices: [String.raw`The most likely payment is $1$ dollar.`, String.raw`The expected payment is $4$ dollars.`, String.raw`The expected payment is $1$ dollar, and the most likely payment is $0$ dollars.`, String.raw`The expected payment can't be $1$ dollar, because no ticket pays $1$ dollar.`],
+      q: String.raw`A lottery sells $100$ tickets. One wins $60$ dollars, and ten win $4$ dollars each. What is true for one ticket?`,
+      choices: [String.raw`The most likely payment is $1$ dollar.`, String.raw`The expected payment is $4$ dollars.`, String.raw`The expected payment is $1$ dollar, and the most likely payment is $0$ dollars.`, String.raw`The expected payment cannot be $1$ dollar, because no ticket pays $1$ dollar.`],
       answer: "C",
-      solution: String.raw`All tickets together pay $60+40=100$ dollars, so $1$ dollar per ticket is expected. But $89$ of the $100$ tickets pay nothing. An expected value needn't be possible for a single ticket.`
+      solution: String.raw`All tickets together pay $60+40=100$ dollars, so $1$ dollar per ticket is expected. But $89$ of the $100$ tickets pay nothing. An expected value need not be possible for a single ticket.`
     },
     "g-11": {
       kind: "practice", slug: "2011-cayley-contest-7", answer: "A", prompt: "Enter the letter of your choice.",
@@ -686,17 +686,17 @@ Then the values fall further, and smaller sums than $9$ give less than $54$, too
     "g-six": {
       kind: "practice", answer: "3/2", prompt: "Enter a fraction.",
       problem: String.raw`You need at least $6$ dollars for a ride. In Game E you throw a die and get its number in dollars. In Game F you toss two coins and get $6$ dollars for two heads and nothing otherwise. You choose the game with the better chance to pay for the ride. What is its expected payment in dollars?`,
-      solution: String.raw`In Game E only a six is enough, with $\frac16$. In Game F the chance is $\frac14$. So you choose Game F. Its expected payment is $\frac64=\frac32$ dollars. In Game E it would be $3.5$ dollars, but that doesn't help you here.`
+      solution: String.raw`In Game E only a six is enough, with $\frac16$. In Game F the chance is $\frac14$. So you choose Game F. Its expected payment is $\frac64=\frac32$ dollars. In Game E it would be $3.5$ dollars, but that does not help you here.`
     },
     "g-own": {
       kind: "practice", answer: "7/10", prompt: "Enter a fraction.",
       problem: String.raw`Game C pays $1$ dollar with the probability $\frac12$, $4$ dollars with $\frac15$ and nothing otherwise. Game D pays $13$ dollars with $\frac1{10}$ and nothing otherwise. You choose the game with the larger chance to pay anything. What is this chance?`,
-      solution: String.raw`Game C pays something with $\frac12+\frac15=\frac7{10}$ and Game D only with $\frac1{10}$. The expected values are equal, $0.5+0.8=1.3$ dollars. They aren't the goal here. So the answer is $\frac7{10}$.`
+      solution: String.raw`Game C pays something with $\frac12+\frac15=\frac7{10}$ and Game D only with $\frac1{10}$. The expected values are equal, $0.5+0.8=1.3$ dollars. They are not the goal here. So the answer is $\frac7{10}$.`
     },
     "g-mode": {
       kind: "practice", answer: "17/18", prompt: "Enter a fraction.",
       problem: String.raw`A die is thrown twice. $X$ is the difference of the two numbers, the larger one minus the smaller one. How much larger is the expected value of $X$ than its most likely value?`,
-      solution: String.raw`The difference $0$ has $6$ outcomes. The differences $1,2,3,4,5$ have $10,8,6,4,2$. So $1$ is the most likely value. The expected value is $\frac{10+16+18+16+10}{36}=\frac{70}{36}=\frac{35}{18}$. That's $\frac{17}{18}$ more.`
+      solution: String.raw`The difference $0$ has $6$ outcomes. The differences $1,2,3,4,5$ have $10,8,6,4,2$. So $1$ is the most likely value. The expected value is $\frac{10+16+18+16+10}{36}=\frac{70}{36}=\frac{35}{18}$. That is $\frac{17}{18}$ more.`
     },
     "g-10": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-32", answer: "A", prompt: "Enter the letter of your choice.",
@@ -706,7 +706,7 @@ Then the values fall further, and smaller sums than $9$ give less than $54$, too
     "g-12": {
       kind: "practice", slug: "2012-hmmt-november-theme-7", answer: "163/256", prompt: "Enter a fraction.",
       hints: [String.raw`Which of your two moves can win at all?`],
-      solution: String.raw`You can only win with rock against scissors. If you play scissors, you never win. So you always play rock and win each game with $\frac12$. The probability of at least four wins in eight games is $\frac12+\frac12\cdot\frac{\binom84}{2^8}$, because more than four and fewer than four are equally likely. That's $\frac12+\frac{35}{256}=\frac{163}{256}$.`
+      solution: String.raw`You can only win with rock against scissors. If you play scissors, you never win. So you always play rock and win each game with $\frac12$. The probability of at least four wins in eight games is $\frac12+\frac12\cdot\frac{\binom84}{2^8}$, because more than four and fewer than four are equally likely. That is $\frac12+\frac{35}{256}=\frac{163}{256}$.`
     },
     "ex-three": {
       kind: "example",
@@ -717,7 +717,7 @@ Then the values fall further, and smaller sums than $9$ give less than $54$, too
 
 (b) The opposite is no six or one six: $5^5+5\cdot5^4=6250$ outcomes. So $\frac{7776-6250}{7776}=\frac{1526}{7776}$.
 
-(c) The fifth throw is a six, and among the first four there's exactly one six, in one of four places. So $4\cdot5^3=500$ outcomes and $\frac{500}{7776}$.
+(c) The fifth throw is a six, and among the first four there is exactly one six, in one of four places. So $4\cdot5^3=500$ outcomes and $\frac{500}{7776}$.
 
 In (a) and (b) the length is fixed. In (c) we wait, but for the second success. Then the last trial is fixed, and only the earlier ones can be arranged.`
     },
@@ -756,7 +756,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "h-13c": {
       kind: "practice", slug: "2013-columbus-state-tournament-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The probability is $\binom n3\left(\frac16\right)^3\left(\frac56\right)^{n-3}$. No choice looks like this, but $\left(\frac56\right)^{n-3}=\left(\frac56\right)^n\left(\frac65\right)^3$, and $\frac16\cdot\frac65=\frac15$. So it's $\frac{n!}{3!(n-3)!}\left(\frac15\right)^3\left(\frac56\right)^n$, choice (D).`
+      solution: String.raw`The probability is $\binom n3\left(\frac16\right)^3\left(\frac56\right)^{n-3}$. No choice looks like this, but $\left(\frac56\right)^{n-3}=\left(\frac56\right)^n\left(\frac65\right)^3$, and $\frac16\cdot\frac65=\frac15$. So it is $\frac{n!}{3!(n-3)!}\left(\frac15\right)^3\left(\frac56\right)^n$, choice (D).`
     },
     "h-16": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-31", answer: "B", prompt: "Enter the letter of your choice.",
@@ -768,7 +768,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "h-16m": {
       kind: "practice", slug: "2016-mbmt-lower-counting-7", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`In every minute the ladybug goes to $B$ with $\frac15$, as long as it isn't there. So the expected time is $5$ minutes.`
+      solution: String.raw`In every minute the ladybug goes to $B$ with $\frac15$, as long as it is not there. So the expected time is $5$ minutes.`
     },
     "h-11": {
       kind: "practice", slug: "2011-columbus-state-tournament-39", answer: "C", prompt: "Enter the letter of your choice.",
@@ -780,7 +780,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "h-22": {
       kind: "practice", slug: "2022-bmmt-individual-16", answer: "21/41", prompt: "Enter a fraction.",
-      solution: String.raw`In a year in which it's decided, Jonathan has heads and Ajit hasn't, with $\frac1{20}\cdot\frac{21}{22}=\frac{21}{440}$, or Ajit has heads, with $\frac1{22}=\frac{20}{440}$. Otherwise it goes on. So the probability is $\frac{21}{41}$.`
+      solution: String.raw`In a year in which it is decided, Jonathan has heads and Ajit has not, with $\frac1{20}\cdot\frac{21}{22}=\frac{21}{440}$, or Ajit has heads, with $\frac1{22}=\frac{20}{440}$. Otherwise it goes on. So the probability is $\frac{21}{41}$.`
     },
     "h-24m": {
       kind: "practice", slug: "2024-mbmt-lower-counting-6", answer: "5", prompt: "Enter a number.",
@@ -832,7 +832,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "r-19": {
       kind: "practice", slug: "2019-cmimc-combinatorics-and-computer-science-1", answer: "13/16", prompt: "Enter a fraction.",
-      solution: String.raw`The product isn't a multiple of $4$ if all four numbers are odd, with $\frac1{16}$, or if one is $2$ and the others are odd: $4\cdot\frac14\cdot\frac18=\frac18$. So $1-\frac3{16}=\frac{13}{16}$.`
+      solution: String.raw`The product is not a multiple of $4$ if all four numbers are odd, with $\frac1{16}$, or if one is $2$ and the others are odd: $4\cdot\frac14\cdot\frac18=\frac18$. So $1-\frac3{16}=\frac{13}{16}$.`
     },
     "r-10": {
       kind: "practice", slug: "2010-chmmc-fall-individual-1", answer: "217/729", prompt: "Enter a fraction.",
@@ -871,7 +871,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     "r-o4": {
       kind: "practice", answer: "5", prompt: "Enter a number.",
       problem: String.raw`A die is thrown until it shows a number less than $3$. Then a coin is tossed until it shows heads. What is the expected number of throws and tosses together?`,
-      solution: String.raw`The die succeeds with $\frac13$, so we expect $3$ throws. The coin succeeds with $\frac12$ and needs $2$ tosses on average. By linearity that's $5$ together.`
+      solution: String.raw`The die succeeds with $\frac13$, so we expect $3$ throws. The coin succeeds with $\frac12$ and needs $2$ tosses on average. By linearity that is $5$ together.`
     },
     "ch-16": {
       kind: "practice", slug: "2016-pumac-division-a-combinatorics-4", answer: "10080", prompt: "Enter a number.",
@@ -881,7 +881,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     "ch-18b": {
       kind: "practice", slug: "2018-bmt-discrete-math-4", answer: "1279/2^16", prompt: "Enter an exact value.",
       hints: [String.raw`What must the first eight digits contain if she stops before the ninth one?`],
-      solution: String.raw`She stops before the ninth digit exactly if the first eight digits contain the block 2018. We imagine that she always writes eight digits: $4^8$ words. The block can begin at place $1,2,3,4$ or $5$, with $4^4=256$ words each. That's $1280$. Two blocks can't overlap, so only the word $20182018$ is counted twice. So the probability is $\frac{1279}{4^8}=\frac{1279}{2^{16}}$.`
+      solution: String.raw`She stops before the ninth digit exactly if the first eight digits contain the block 2018. We imagine that she always writes eight digits: $4^8$ words. The block can begin at place $1,2,3,4$ or $5$, with $4^4=256$ words each. That is $1280$. Two blocks cannot overlap, so only the word $20182018$ is counted twice. So the probability is $\frac{1279}{4^8}=\frac{1279}{2^{16}}$.`
     },
     "ch-21": {
       kind: "practice", slug: "2021-chmmc-individual-5", answer: "28", prompt: "Enter a number.",
@@ -914,7 +914,7 @@ The average is $250\,000+50\,000+7500+700+50+3=308\,253$.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-smt-discrete-7", answer: "2019/1001", prompt: "Enter a fraction.",
-      hints: [String.raw`Take a number that isn't in the set. When is it smaller than all numbers of the set?`],
+      hints: [String.raw`Take a number that is not in the set. When is it smaller than all numbers of the set?`],
       solution: String.raw`The smallest element is $1$ plus the number of integers below it. These are numbers outside the set that are smaller than all elements of the set. There are $1018$ numbers outside. Take one of them together with the $1000$ elements. In a random choice each of these $1001$ numbers has the same chance to be the smallest one. So the indicator has the expected value $\frac1{1001}$, and
 $$E=1+\frac{1018}{1001}=\frac{2019}{1001}.$$
 Why the same chance? For any $1001$ numbers, all ways to leave exactly one of them outside the set are equally likely.`
@@ -926,14 +926,14 @@ Why the same chance? For any $1001$ numbers, all ways to leave exactly one of th
 
 Let there be $n$ sets with the sum of sizes $S$. We take two at random. On average they have the sum $\frac{2S}n$, and the new set has the average size $\frac Sn$. So after the step the expected sum is $S-\frac{2S}n+\frac Sn=S\cdot\frac{n-1}n$. There are $n-1$ sets now. So the expected mean size is still $\frac Sn$.
 
-So the expected size of the last set is the mean size at the beginning. Each of the $8$ elements is in $2^7=128$ subsets. That's $\frac{8\cdot128}{255}=\frac{1024}{255}$.`
+So the expected size of the last set is the mean size at the beginning. Each of the $8$ elements is in $2^7=128$ subsets. That is $\frac{8\cdot128}{255}=\frac{1024}{255}$.`
     },
     "ch-22": {
       kind: "practice", slug: "2022-bmt-discrete-math-7", answer: "689/45", prompt: "Enter a fraction.",
       hints: [String.raw`He stops at the later one of two cards, the first ace and the first king. What can you say about the earlier one?`],
       solution: String.raw`Let $a$ and $k$ be the places of the first ace and the first king. He stops at the larger one. The larger one is $a+k$ minus the smaller one, and the smaller one is the place of the first card that is an ace or a king.
 
-First we find the average place of the first ace. Each of the $48$ other cards comes before all four aces with $\frac15$. So the average is $1+\frac{48}5=\frac{53}5$. It's the same for the first king. For the first of the eight aces and kings it's $1+\frac{44}9=\frac{53}9$. By linearity
+First we find the average place of the first ace. Each of the $48$ other cards comes before all four aces with $\frac15$. So the average is $1+\frac{48}5=\frac{53}5$. It is the same for the first king. For the first of the eight aces and kings it is $1+\frac{44}9=\frac{53}9$. By linearity
 $$2\cdot\frac{53}5-\frac{53}9=53\cdot\frac{18-5}{45}=\frac{689}{45}.$$`
     },
     "ch-21c": {
@@ -954,5 +954,5 @@ We sum over all $i$ and all $d$. Since $\frac18+\frac1{64}+\cdots=\frac{1/8}{1-1
     }
   },
   review: { title: "Review Problems", items: ["r-16", "r-o1", "r-o2", "r-19", "r-10", "r-claim", "r-77", "r-o3", "r-21m", "r-21l", "r-o4"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-18b", "ch-21", "ch-19", "ch-15", "ch-18", "ch-17", "ch-22", "ch-21c", "ch-21b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-18b", "ch-21", "ch-19", "ch-15", "ch-22", "ch-18", "ch-17", "ch-21c", "ch-21b"] }
 };

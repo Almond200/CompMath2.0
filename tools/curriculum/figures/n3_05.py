@@ -31,7 +31,7 @@ assert all(q * x // p <= hq for x in range(1, hp + 1))                # each col
 leg = lambda a, m: 1 if pow(a, (m - 1) // 2, m) == 1 else -1
 assert leg(q, p) == (-1) ** len(below) and leg(p, q) == (-1) ** len(above)   # (7/5) = (5/7) = -1
 X0, Y0 = p / 2, q / 2
-f = Fig("recip", "A rectangle in the first quadrant from the origin to the corner (5/2, 7/2), with the 6 lattice points whose coordinates run from 1 to 2 and from 1 to 3. The diagonal from the origin to the corner passes through no lattice point. The triangle below the diagonal is shaded in one colour and holds 3 points; the triangle above it is shaded in another colour and holds 3 points",
+f = Fig("recip", "A rectangle in the first quadrant from the origin to the corner (5/2, 7/2), with the 6 lattice points whose coordinates run from 1 to 2 and from 1 to 3. The diagonal from the origin to the corner passes through no lattice point. The triangle below the diagonal is shaded in one color and holds 3 points; the triangle above it is shaded in another color and holds 3 points",
         "Reciprocity for $p=5$, $q=7$. The $2\\cdot3=6$ lattice points of the rectangle avoid the diagonal $5y=7x$. Below it, column $x$ holds $\\lfloor 7x/5\\rfloor$ points: $1+2=3$, so $\\left(\\frac75\\right)=(-1)^3=-1$. Above it, row $y$ holds $\\lfloor 5y/7\\rfloor$ points: $0+1+2=3$, so $\\left(\\frac57\\right)=-1$. The product is $(-1)^{3+3}=1$, as $5\\equiv1\\pmod4$.",
         (-0.9, 3.6, -0.9, 4.6), width=340)
 f.poly([(0, 0), (X0, 0), (X0, Y0)])
@@ -72,7 +72,7 @@ for j in (3, 2, 1, 0):
         kids = [w for w in levels[j + 1] if parent[w] == v]
         xpos[v] = sum(xpos[w] for w in kids) / len(kids)
 lab = lambda v: str(v) if v > 0 else "\u2212" + str(-v)
-f = Fig("squaring", "A tree of the 16 units modulo 17. The root 1 is at the top, with the single child minus 1 below it. Below minus 1 are 4 and minus 4. Below 4 are 2 and minus 2; below minus 4 are 8 and minus 8. On the bottom row, 2 has children 6 and minus 6, minus 2 has 7 and minus 7, 8 has 5 and minus 5, and minus 8 has 3 and minus 3. Levels 0 to 4 are labelled on the right",
+f = Fig("squaring", "A tree of the 16 units modulo 17. The root 1 is at the top, with the single child minus 1 below it. Below minus 1 are 4 and minus 4. Below 4 are 2 and minus 2; below minus 4 are 8 and minus 8. On the bottom row, 2 has children 6 and minus 6, minus 2 has 7 and minus 7, 8 has 5 and minus 5, and minus 8 has 3 and minus 3. Levels 0 to 4 are labeled on the right",
         r"Squaring modulo $17$: each unit sits under its square, so a node's children are its square roots other than itself. The root $1$ is fixed, and so is $0$, which is not drawn. The eight leaves on level $4$ are the non-residues, which have no square roots.",
         (-0.6, 9.4, -0.6, 6.6), width=480)
 for j in range(1, len(levels)):

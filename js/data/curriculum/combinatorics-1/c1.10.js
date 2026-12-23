@@ -8,16 +8,16 @@ window.MATH_CURRICULUM["combinatorics-1/C1.10"] = {
   opening: {
     body: String.raw`Ana, Ben and Cleo ran a race, and there were no ties. You ask for the result, but you only get two hints.
 
-- Ana wasn't first.
+- Ana was not first.
 - Ben finished before Cleo.
 
-Your friend thinks for a moment and says: "Ben, Ana, Cleo. Ana isn't first, and Ben is before Cleo. Everything fits, so I've solved it!"
+Your friend thinks for a moment and says: "Ben, Ana, Cleo. Ana is not first, and Ben is before Cleo. Everything fits, so I have solved it!"
 
 {{fig:orders}}
 
-Is it solved? The order fits both hints, that's true. But to be sure, we must also know that no other order fits. {{ref:fig:orders}} shows all six orders. Go through them before you read on.
+Is it solved? The order fits both hints, that is true. But to be sure, we must also know that no other order fits. {{ref:fig:orders}} shows all six orders. Go through them before you read on.
 
-In this chapter we aren't asked how many ways there are to do something. We get a few statements and find out what must be true. There are always two parts: we show an example that fits, and we show that nothing else can happen. The second part is the harder one.
+In this chapter we are not asked how many ways there are to do something. We get a few statements and find out what must be true. There are always two parts: we show an example that fits, and we show that nothing else can happen. The second part is the harder one.
 
 {{item:c-open}}
 
@@ -29,11 +29,11 @@ In this chapter we aren't asked how many ways there are to do something. We get 
   },
   sections: {
     "C1.10.1": {
-      body: String.raw`From Section C1.1.1 we know statements of the form "if $P$, then $Q$" and the converse "if $Q$, then $P$". Let's test them with the three runners. Take this statement.
+      body: String.raw`From Section C1.1.1 we know statements of the form "if $P$, then $Q$" and the converse "if $Q$, then $P$". Let us test them with the three runners. Take this statement.
 
 "If Ana was first, then Ben was last."
 
-Which orders are possible if it's true? It says nothing about races that Ana didn't win. It only forbids that Ana is first and Ben isn't last. So it excludes one order, ABC. Now we take four statements that sound alike. Let $P$ be "Ana was first" and $Q$ be "Ben was last".
+Which orders are possible if it is true? It says nothing about races that Ana did not win. It only forbids that Ana is first and Ben is not last. So it excludes one order, ABC. Now we take four statements that sound alike. Let $P$ be "Ana was first" and $Q$ be "Ben was last".
 
 - (1) If $P$, then $Q$.
 - (2) If $Q$, then $P$.
@@ -57,14 +57,14 @@ For the statement "if $P$, then $Q$" we call
 A statement "if $P$, then $Q$" and its contrapositive say the same. The converse and the inverse also say the same as each other, but in general not the same as the original statement.
 :::
 
-The reason: "if $P$, then $Q$" forbids exactly one case, namely that $P$ is true and $Q$ is false. The contrapositive forbids that "not $Q$" is true and "not $P$" is false. That's the same case. The converse forbids the case that $Q$ is true and $P$ is false.
+The reason: "if $P$, then $Q$" forbids exactly one case, namely that $P$ is true and $Q$ is false. The contrapositive forbids that "not $Q$" is true and "not $P$" is false. That is the same case. The converse forbids the case that $Q$ is true and $P$ is false.
 
 In everyday language an implication can look different. "$P$ only if $Q$" means "if $P$, then $Q$". "No $P$ unless $Q$" means the same.
 
-### What's the opposite?
+### What is the opposite?
 
-The __negation__ of a statement is true exactly when the statement is false. To deny "all runners were tired", we don't need that nobody was tired. One runner who wasn't tired is enough.
-$$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{ has it}&\text{some }x\text{ doesn't have it}\\\text{some }x\text{ has it}&\text{no }x\text{ has it}\\A\text{ and }B&\text{not }A\text{, or not }B\\A\text{ or }B&\text{not }A\text{, and not }B\\\text{if }P\text{, then }Q&P\text{, and not }Q\end{array}$$
+The __negation__ of a statement is true exactly when the statement is false. To deny "all runners were tired", we do not need that nobody was tired. One runner who was not tired is enough.
+$$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{ has it}&\text{some }x\text{ does not have it}\\\text{some }x\text{ has it}&\text{no }x\text{ has it}\\A\text{ and }B&\text{not }A\text{, or not }B\\A\text{ or }B&\text{not }A\text{, and not }B\\\text{if }P\text{, then }Q&P\text{, and not }Q\end{array}$$
 
 {{item:ex-beach}}
 
@@ -76,15 +76,17 @@ $$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{
 
 {{item:a-10}}
 
-{{item:a-60}}
-
 {{item:a-06}}
-
-{{item:a-03}}
 
 {{item:a-10f}}
 
+{{item:a-60}}
+
+{{item:a-03}}
+
 {{item:a-59}}
+
+{{item:a-22}}
 
 {{item:a-75}}
 
@@ -93,8 +95,6 @@ $$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{
 {{item:a-86}}
 
 {{item:a-03u}}
-
-{{item:a-22}}
 
 {{item:a-07}}
 
@@ -115,13 +115,13 @@ A case fits if a T always comes with a true claim and an L with a false one. Onl
 If an inhabitant says $S$, there are exactly two possibilities: the inhabitant is a truth-teller and $S$ is true, or the inhabitant is a liar and $S$ is false.
 :::
 
-That's just the definition. But it's easy to forget the second half. An assumption isn't right because the statement that we started with fits. __All__ statements must fit.
+That is just the definition. But it is easy to forget the second half. An assumption is not right because the statement that we started with fits. __All__ statements must fit.
 
 A puzzle can also have no solution or several.
-- Nobody on the island can say "I'm a liar". For a truth-teller it would be false, and for a liar it would be true.
-- $A$ says "$B$ is a truth-teller", and $B$ says "$A$ is a truth-teller". Both can be truth-tellers, and both can be liars. So we can't find out.
+- Nobody on the island can say "I am a liar". For a truth-teller it would be false, and for a liar it would be true.
+- $A$ says "$B$ is a truth-teller", and $B$ says "$A$ is a truth-teller". Both can be truth-tellers, and both can be liars. So we cannot find out.
 
-Often we don't need the full table. If $C$ says "$D$ is a liar", then $C$ and $D$ are of different kinds in both cases. And if $C$ says "$D$ is a truth-teller", they are of the same kind. So "liar" means "different from me", whoever says it.
+Often we do not need the full table. If $C$ says "$D$ is a liar", then $C$ and $D$ are of different kinds in both cases. And if $C$ says "$D$ is a truth-teller", they are of the same kind. So "liar" means "different from me", whoever says it.
 
 {{item:ex-swamp}}
 
@@ -170,13 +170,13 @@ Often we don't need the full table. If $C$ says "$D$ is a liar", then $C$ and $D
 {{item:pf-ring}}`
     },
     "C1.10.3": {
-      body: String.raw`In a ranking we write "$a$ before $b$" as $a<b$. From $a<b$ and $b<c$ it follows that $a<c$. So we can put hints together into a chain. If two people aren't connected by a chain, both orders are still possible.
+      body: String.raw`In a ranking we write "$a$ before $b$" as $a<b$. From $a<b$ and $b<c$ it follows that $a<c$. So we can put hints together into a chain. If two people are not connected by a chain, both orders are still possible.
 
 {{item:ex-train}}
 
 ### A table for matching
 
-If each person gets exactly one thing and each thing goes to one person, we use a table. A row stands for a person and a column for a thing. We cross out what's impossible.
+If each person gets exactly one thing and each thing goes to one person, we use a table. A row stands for a person and a column for a thing. We cross out what is impossible.
 
 - If only one place in a __row__ is left, this person gets this thing.
 - If only one place in a __column__ is left, this thing goes to this person.
@@ -200,6 +200,8 @@ If each person gets exactly one thing and each thing goes to one person, we use 
 
 {{item:d-15}}
 
+{{item:d-19}}
+
 {{item:d-93}}
 
 {{item:d-04}}
@@ -218,9 +220,7 @@ If each person gets exactly one thing and each thing goes to one person, we use 
 
 {{item:d-21}}
 
-{{item:d-15b}}
-
-{{item:d-19}}`
+{{item:d-15b}}`
     },
     "C1.10.4": {
       body: String.raw`In a number puzzle one entry often forces the next one. We follow this chain as long as possible.
@@ -232,7 +232,7 @@ If each person gets exactly one thing and each thing goes to one person, we use 
 Sometimes every place has two possible entries. Then we choose one place and look at its cases separately. Such a __branch__ is a good one if
 
 - the place has as few possible entries as we can find, best only two,
-- the cases don't overlap and none is missing,
+- the cases do not overlap and none is missing,
 - we follow each case to the end, to a solution or a contradiction,
 - each solution is compared with all the rules once more.
 
@@ -264,6 +264,8 @@ Look at the four lines through the center in {{ref:fig:center}}: the middle row,
 
 {{item:f-24h}}
 
+{{item:f-01p}}
+
 {{item:f-07}}
 
 {{item:f-26h}}
@@ -290,8 +292,6 @@ Look at the four lines through the center in {{ref:fig:center}}: the middle row,
 
 {{item:f-03}}
 
-{{item:f-01p}}
-
 {{item:f-15}}
 
 {{item:f-96a}}
@@ -307,7 +307,7 @@ Look at the four lines through the center in {{ref:fig:center}}: the middle row,
 - What a liar says is false ({{ref:thm-liar}}). We check every statement in every case.
 - In a matching table we look for rows and columns with only one place left.
 - If nothing is forced, we branch: few cases, no overlap, none missing, each followed to the end.
-- One solution shows that it's possible. Only a complete case list shows that it's the only one. Two solutions disprove uniqueness.
+- One solution shows that it is possible. Only a complete case list shows that it is the only one. Two solutions disprove uniqueness.
 - In a $3\times3$ magic square the center is a third of the sum ({{ref:thm-center}}).
 
 ### Signals to look for
@@ -316,7 +316,7 @@ Look at the four lines through the center in {{ref:fig:center}}: the middle row,
 - "$X$ is a liar": $X$ and the speaker are of different kinds.
 - Statements that contradict each other: at most one is true.
 - All rows or all columns together contain each number once: add up.
-- "Must be true": look for a second solution in which it's false.
+- "Must be true": look for a second solution in which it is false.
 
 ### Common mistakes
 
@@ -336,36 +336,36 @@ This is the last chapter of the book. The Review mixes problems from all ten cha
       q: String.raw`How many of the six orders fit both hints?`,
       choices: [String.raw`$0$`, String.raw`$1$`, String.raw`$2$`, String.raw`$3$`],
       answer: "C",
-      solution: String.raw`Ana wasn't first, so ABC and ACB are out. Ben was before Cleo, so CAB and CBA are out. Two orders remain: BAC and BCA. The friend found one that fits and stopped. We'd need another hint, for example "Ana didn't finish directly after Ben". Then only BCA is left.`
+      solution: String.raw`Ana was not first, so ABC and ACB are out. Ben was before Cleo, so CAB and CBA are out. Two orders remain: BAC and BCA. The friend found one that fits and stopped. We would need another hint, for example "Ana did not finish directly after Ben". Then only BCA is left.`
     },
     "ex-beach": {
       kind: "example", slug: "2011-amc-10b-8",
       title: "An empty beach",
-      solution: String.raw`The statement is "if it's at least $80^\circ$F and sunny, then the beach is crowded". The beach wasn't crowded. By {{ref:thm-contra}} it's false that it was at least $80^\circ$F and sunny. The negation of an "and" is an "or": it was cooler than $80^\circ$F, or it wasn't sunny. That's choice (B). Choice (A) says more than we know.`
+      solution: String.raw`The statement is "if it is at least $80^\circ$F and sunny, then the beach is crowded". The beach was not crowded. By {{ref:thm-contra}} it is false that it was at least $80^\circ$F and sunny. The negation of an "and" is an "or": it was cooler than $80^\circ$F, or it was not sunny. That is choice (B). Choice (A) says more than we know.`
     },
     "ex-cards": {
       kind: "example", slug: "2020-pascal-contest-19",
       title: "Which cards do we turn over?",
-      solution: String.raw`The statement forbids only one kind of card: a lower case letter with an even number. So we turn over the cards that could be of this kind. These are the cards with a lower case letter, only c, and the cards with an even number, $60$ and $88$. A capital letter or an odd number can't break the rule, whatever is on the other side. So $3$ cards, choice (E).`
+      solution: String.raw`The statement forbids only one kind of card: a lower case letter with an even number. So we turn over the cards that could be of this kind. These are the cards with a lower case letter, only c, and the cards with an even number, $60$ and $88$. A capital letter or an odd number cannot break the rule, whatever is on the other side. So $3$ cards, choice (E).`
     },
     "c-only": {
       kind: "checkpoint",
       q: String.raw`"You may ride the roller coaster only if you are taller than $140$ cm." Which statement says the same?`,
-      choices: [String.raw`If you are taller than $140$ cm, you may ride.`, String.raw`If you may not ride, you aren't taller than $140$ cm.`, String.raw`Everybody taller than $140$ cm rides.`, String.raw`If you aren't taller than $140$ cm, you may not ride.`],
+      choices: [String.raw`If you are taller than $140$ cm, you may ride.`, String.raw`If you may not ride, you are not taller than $140$ cm.`, String.raw`Everybody taller than $140$ cm rides.`, String.raw`If you are not taller than $140$ cm, you may not ride.`],
       answer: "D",
-      solution: String.raw`"$P$ only if $Q$" is "if $P$, then $Q$": if you may ride, you are taller than $140$ cm. (D) is the contrapositive. (A) is the converse and (B) is the inverse. There may be other rules, for example about age, so a tall person isn't sure to get in.`
+      solution: String.raw`"$P$ only if $Q$" is "if $P$, then $Q$": if you may ride, you are taller than $140$ cm. (D) is the contrapositive. (A) is the converse and (B) is the inverse. There may be other rules, for example about age, so a tall person is not sure to get in.`
     },
     "a-10": {
       kind: "practice", slug: "2010-columbus-state-tournament-28", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The contrapositive says the same as the statement: "If schools are not closed, then it is not snowing." That's choice (E).`
+      solution: String.raw`The contrapositive says the same as the statement: "If schools are not closed, then it is not snowing." That is choice (E).`
     },
     "a-60": {
       kind: "practice", slug: "1960-ahsme-10", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`"All men are good drivers" is false if there's at least one man who is a bad driver. That's statement (5), choice (E). Statement (4) says much more.`
+      solution: String.raw`"All men are good drivers" is false if there is at least one man who is a bad driver. That is statement (5), choice (E). Statement (4) says much more.`
     },
     "a-06": {
       kind: "practice", slug: "2006-columbus-state-tournament-38", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We begin with IV: I didn't see my glasses at breakfast. By the contrapositive of I they aren't on the kitchen table. By the contrapositive of VI I wasn't reading the newspaper in the kitchen. So by II it was the living room, and by III the glasses are on the coffee table, choice (B).`
+      solution: String.raw`We begin with IV: I did not see my glasses at breakfast. By the contrapositive of I they are not on the kitchen table. By the contrapositive of VI I was not reading the newspaper in the kitchen. So by II it was the living room, and by III the glasses are on the coffee table, choice (B).`
     },
     "a-03": {
       kind: "practice", slug: "2003-lehigh-math-contest-10", answer: "3", prompt: "Enter a number.",
@@ -381,35 +381,35 @@ This is the last chapter of the book. The Review mixes problems from all ten cha
     },
     "a-75": {
       kind: "practice", slug: "1975-ahsme-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The negation of "all shirts are on sale" is "some shirt isn't on sale". That's II, and IV says the same in other words. I and III would mean that no shirt is on sale, and that needn't be true. So choice (D).`
+      solution: String.raw`The negation of "all shirts are on sale" is "some shirt is not on sale". That is II, and IV says the same in other words. I and III would mean that no shirt is on sale, and that need not be true. So choice (D).`
     },
     "a-13": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-12", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The rule can be broken only by a card with S and a number other than $3$. So we turn over the card with S and the card with $8$. The cards with $3$ and the card with H can't break it. So $m=2$, choice (B).`
+      solution: String.raw`The rule can be broken only by a card with S and a number other than $3$. So we turn over the card with S and the card with $8$. The cards with $3$ and the card with H cannot break it. So $m=2$, choice (B).`
     },
     "a-86": {
       kind: "practice", slug: "1986-ajhsme-22", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From an A for Alan we'd get an A for Beth, then for Carlos and then for Diana. That's four. From an A for Beth we'd get three. So Alan and Beth didn't get one, and Carlos and Diana did. This fits all statements, so choice (C).`
+      solution: String.raw`From an A for Alan we would get an A for Beth, then for Carlos and then for Diana. That is four. From an A for Beth we would get three. So Alan and Beth did not get one, and Carlos and Diana did. This fits all statements, so choice (C).`
     },
     "a-03u": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-15", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A kitten with a tail has whiskers (3). A kitten with whiskers loves fish (2). A kitten that loves fish has no green eyes (1). So a kitten with a tail has no green eyes, and by the contrapositive a kitten with green eyes has no tail. That's choice (A).`
+      solution: String.raw`A kitten with a tail has whiskers (3). A kitten with whiskers loves fish (2). A kitten that loves fish has no green eyes (1). So a kitten with a tail has no green eyes, and by the contrapositive a kitten with green eyes has no tail. That is choice (A).`
     },
     "a-22": {
       kind: "practice", slug: "2022-amc-10b-11", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The statement forbids a school that is bigger than Euclid HS and sold more. The statement in choice (B) forbids the same kind of school. The one in (C) isn't the same, because a bigger school may have sold equally many.`
+      solution: String.raw`The statement forbids a school that is bigger than Euclid HS and sold more. The statement in choice (B) forbids the same kind of school. The one in (C) is not the same, because a bigger school may have sold equally many.`
     },
     "a-07": {
       kind: "practice", slug: "2007-umd-hsmc-part-i-11", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If Goofy is sleeping, Pluto is eating. By the contrapositive of the second statement, Lassie is then sleeping. But Goofy and Lassie never sleep at the same time. So Goofy never sleeps, and Aristotle is right. The other two are wrong: Lassie may sleep while Pluto isn't eating. That's choice (A).`
+      solution: String.raw`If Goofy is sleeping, Pluto is eating. By the contrapositive of the second statement, Lassie is then sleeping. But Goofy and Lassie never sleep at the same time. So Goofy never sleeps, and Aristotle is right. The other two are wrong: Lassie may sleep while Pluto is not eating. That is choice (A).`
     },
     "a-74": {
       kind: "practice", slug: "1974-ahsme-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The contrapositive of "if $P$ is true, then $Q$ is false" is "if $Q$ isn't false, then $P$ isn't true". That's choice (D).`
+      solution: String.raw`The contrapositive of "if $P$ is true, then $Q$ is false" is "if $Q$ is not false, then $P$ is not true". That is choice (D).`
     },
     "a-65": {
       kind: "practice", slug: "1965-ahsme-17", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`"Not held only if not fair" means: if the picnic isn't held, the weather isn't fair. The contrapositive is: if the weather is fair, the picnic is held. That's choice (E). Nothing is said about bad weather. The picnic could still be held.`
+      solution: String.raw`"Not held only if not fair" means: if the picnic is not held, the weather is not fair. The contrapositive is: if the weather is fair, the picnic is held. That is choice (E). Nothing is said about bad weather. The picnic could still be held.`
     },
     "a-76": {
       kind: "practice", slug: "1976-ahsme-11", answer: "B", prompt: "Enter the letter of your choice.",
@@ -420,21 +420,21 @@ This is the last chapter of the book. The Review mixes problems from all ten cha
       title: "Different or the same",
       solution: String.raw`Chris says that LeRoy is a frog. So these two are of different species, and exactly one of them is a toad.
 
-Brian says that Mike and he are of different species. If Brian is a toad, that's true, and Mike is a frog. If Brian is a frog, it's false, so they are the same, and Mike is a frog again. So Mike is a frog in both cases.
+Brian says that Mike and he are of different species. If Brian is a toad, that is true, and Mike is a frog. If Brian is a frog, it is false, so they are the same, and Mike is a frog again. So Mike is a frog in both cases.
 
-Mike's statement is false, so at most one of the four is a toad. That's the one among Chris and LeRoy. So Brian is a frog, too. There are $3$ frogs, choice (D). It really works: Brian and Mike are the same, as they should be.`
+Mike's statement is false, so at most one of the four is a toad. That is the one among Chris and LeRoy. So Brian is a frog, too. There are $3$ frogs, choice (D). It really works: Brian and Mike are the same, as they should be.`
     },
     "ex-agnes": {
       kind: "example", slug: "2025-amc-10a-8",
       title: "Statements about themselves",
       solution: String.raw`Let $t$ be the number of true statements. It can only be $0,1,2,3$ or $4$. The statements say $t\ge1$, $t\ge2$, $t\le2$ and $t\le3$. We try every value and count how many statements would be true.
 $$\begin{array}{c|ccccc}t&0&1&2&3&4\\\hline\text{true statements}&2&3&4&3&2\end{array}$$
-Both numbers must be the same. That's only right for $t=3$. So there's $1$ false statement, choice (B).`
+Both numbers must be the same. That is only right for $t=3$. So there is $1$ false statement, choice (B).`
     },
     "c-liar": {
       kind: "checkpoint",
       q: String.raw`Three inhabitants are asked how many of the three are liars. $A$ says "one", $B$ says "two" and $C$ says "three". How many liars are there?`,
-      choices: [String.raw`$1$`, String.raw`$2$`, String.raw`$3$`, String.raw`This can't be decided.`],
+      choices: [String.raw`$1$`, String.raw`$2$`, String.raw`$3$`, String.raw`This cannot be decided.`],
       answer: "B",
       solution: String.raw`At most one of the three statements is true. So there are at least two liars. Three liars are impossible, because then $C$ would tell the truth. So there are two, and $B$ is the truth-teller. This fits: $B$'s statement is true, and the two others are false.`
     },
@@ -444,11 +444,11 @@ Both numbers must be the same. That's only right for $t=3$. So there's $1$ false
     },
     "b-15": {
       kind: "practice", slug: "2015-columbus-state-tournament-11", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Who is the knight? If it's B, A would be the knight as well, so no. If it's C, the claim "I am the spy" would be false, so no. So it's A. Then C is the knave, and C's claim is false, as it should be. B is the spy and may say anything. So choice (A), and there's only one solution.`
+      solution: String.raw`Who is the knight? If it is B, A would be the knight as well, so no. If it is C, the claim "I am the spy" would be false, so no. So it is A. Then C is the knave, and C's claim is false, as it should be. B is the spy and may say anything. So choice (A), and there is only one solution.`
     },
     "b-87": {
       kind: "practice", slug: "1987-ajhsme-17", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both statements are false. Bret is in seat $3$ and isn't next to Carl. So Carl isn't in $2$ or $4$ but in $1$. Abby isn't between them, so she isn't in seat $2$. Dana sits there, choice (D).`
+      solution: String.raw`Both statements are false. Bret is in seat $3$ and is not next to Carl. So Carl is not in $2$ or $4$ but in $1$. Abby is not between them, so she is not in seat $2$. Dana sits there, choice (D).`
     },
     "b-18": {
       kind: "practice", slug: "2018-amc-10a-5", answer: "D", prompt: "Enter the letter of your choice.",
@@ -456,43 +456,43 @@ Both numbers must be the same. That's only right for $t=3$. So there's $1$ false
     },
     "b-04": {
       kind: "practice", slug: "2004-amc-8-13", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If I were true, Bill would be the oldest, and then II would be true, too. So I is false. If II is the true one, Amy isn't the oldest and III is false, so Celine is the youngest. Then Bill would be the oldest, but I is false. So II is false: Amy is the oldest. III is true, so Bill is the youngest. The order is Amy, Celine, Bill, choice (E).`
+      solution: String.raw`If I were true, Bill would be the oldest, and then II would be true, too. So I is false. If II is the true one, Amy is not the oldest and III is false, so Celine is the youngest. Then Bill would be the oldest, but I is false. So II is false: Amy is the oldest. III is true, so Bill is the youngest. The order is Amy, Celine, Bill, choice (E).`
     },
     "b-00": {
       kind: "practice", slug: "2000-umd-hsmc-part-i-23", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The statement is a lie. Its negation is: "Both of us lie at least sometimes." So Frank sometimes lies. We don't know more. That's choice (B).`
+      solution: String.raw`The statement is a lie. Its negation is: "Both of us lie at least sometimes." So Frank sometimes lies. We do not know more. That is choice (B).`
     },
     "b-17": {
       kind: "practice", slug: "2017-amc-8-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A two-digit number can't be prime and even at the same time. So the false statement is one of the first two, and (3) and (4) are true. The two-digit multiples of $7$ with a digit $9$ are $49$, $91$ and $98$. None is prime, so (2) is true. The number is $98$, with the units digit $8$, choice (D).`
+      solution: String.raw`A two-digit number cannot be prime and even at the same time. So the false statement is one of the first two, and (3) and (4) are true. The two-digit multiples of $7$ with a digit $9$ are $49$, $91$ and $98$. None is prime, so (2) is true. The number is $98$, with the units digit $8$, choice (D).`
     },
     "b-10": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The five statements contradict each other, so at most one is true. If all five were lying, Cinco would be right, a contradiction. So exactly one tells the truth and four are lying. That's what Quatro said, choice (D).`
+      solution: String.raw`The five statements contradict each other, so at most one is true. If all five were lying, Cinco would be right, a contradiction. So exactly one tells the truth and four are lying. That is what Quatro said, choice (D).`
     },
     "b-12": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Ethan says that David is wrong. So exactly one of these two tells the truth. Then two of Adam, Bob and Charlie tell the truth. If Charlie did, both others would be lying. So Adam and Bob tell the truth. It was Bob or Charlie, and it wasn't Bob. So Charlie baked the cake, choice (C). Charlie's and David's claims are false and Ethan's is true, so three children tell the truth.`
+      solution: String.raw`Ethan says that David is wrong. So exactly one of these two tells the truth. Then two of Adam, Bob and Charlie tell the truth. If Charlie did, both others would be lying. So Adam and Bob tell the truth. It was Bob or Charlie, and it was not Bob. So Charlie baked the cake, choice (C). Charlie's and David's claims are false and Ethan's is true, so three children tell the truth.`
     },
     "b-99": {
       kind: "practice", slug: "1999-ahsme-10", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`I and III can't both be true. So the false statement is one of these two, and II and IV are true. So "II is true" is certain, choice (C). Whether I or III is false, we can't say. The digit may be $1$ or $3$.`
+      solution: String.raw`I and III cannot both be true. So the false statement is one of these two, and II and IV are true. So "II is true" is certain, choice (C). Whether I or III is false, we cannot say. The digit may be $1$ or $3$.`
     },
     "b-11": {
       kind: "practice", slug: "2011-umd-hsmc-part-i-14", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Suppose that C is a Hood. Then B is a Hood, so A is a Hood, and then C is a Wolf. That's a contradiction. So C is a Wolf. Then A tells the truth and is a Hood. C lies about B, so B is a Wolf. B's statement is false, as it should be. That's choice (E).`
+      solution: String.raw`Suppose that C is a Hood. Then B is a Hood, so A is a Hood, and then C is a Wolf. That is a contradiction. So C is a Wolf. Then A tells the truth and is a Hood. C lies about B, so B is a Wolf. B's statement is false, as it should be. That is choice (E).`
     },
     "b-04u": {
       kind: "practice", slug: "2004-umd-hsmc-part-i-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If B is true, both a and b are true. If A is true, both c and e are true. But only one of the five is true. So C is true, and then only d is true. That's choice (D).`
+      solution: String.raw`If B is true, both a and b are true. If A is true, both c and e are true. But only one of the five is true. So C is true, and then only d is true. That is choice (D).`
     },
     "b-05": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-17", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`(A) and (C) say the same. Only one is false, so these two are true. (E) follows from (A), so it's true. So the false one is (B) or (D). If $C<D$ were true, then together with $A<B$ also $A+C<B+D$ would be true, and nothing would be false. So $C<D$ is false, choice (B). An example is $A=1$, $B=3$, $C=2$, $D=1$.`
+      solution: String.raw`(A) and (C) say the same. Only one is false, so these two are true. (E) follows from (A), so it is true. So the false one is (B) or (D). If $C<D$ were true, then together with $A<B$ also $A+C<B+D$ would be true, and nothing would be false. So $C<D$ is false, choice (B). An example is $A=1$, $B=3$, $C=2$, $D=1$.`
     },
     "b-06": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-12", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If Hilbert is right, Archimedes and Fermat are right, too, and that's three. So $n$ isn't a multiple of $30$. Then $n$ can't be a multiple of $10$ together with $12$, $15$ or $18$, because each of these has the factor $3$. In the same way $15$ doesn't go together with $12$ or $18$. Only $12$ and $18$ are left. $n=36$ is an example: Euler and Gauss, choice (D).`
+      solution: String.raw`If Hilbert is right, Archimedes and Fermat are right, too, and that is three. So $n$ is not a multiple of $30$. Then $n$ cannot be a multiple of $10$ together with $12$, $15$ or $18$, because each of these has the factor $3$. In the same way $15$ does not go together with $12$ or $18$. Only $12$ and $18$ are left. $n=36$ is an example: Euler and Gauss, choice (D).`
     },
     "b-97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-14", answer: "D", prompt: "Enter the letter of your choice.",
@@ -502,9 +502,9 @@ Both numbers must be the same. That's only right for $t=3$. So there's $1$ false
     "b-09": {
       kind: "practice", slug: "2009-umd-hsmc-part-i-19", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Suppose that Cauchy is telling the truth. Who could then be the liar?`],
-      solution: String.raw`Suppose that Cauchy tells the truth and has the largest prime. If Dirichlet is right as well, he has the smallest one, and the statements of the three others are true. Then nobody lies. If Dirichlet lies, somebody else has the smallest prime, but Archimedes, Bernoulli and Euclid say truthfully that they don't. So both are impossible, and Cauchy is the liar.
+      solution: String.raw`Suppose that Cauchy tells the truth and has the largest prime. If Dirichlet is right as well, he has the smallest one, and the statements of the three others are true. Then nobody lies. If Dirichlet lies, somebody else has the smallest prime, but Archimedes, Bernoulli and Euclid say truthfully that they do not. So both are impossible, and Cauchy is the liar.
 
-Then the others tell the truth. Archimedes, Bernoulli and Dirichlet don't have the largest prime. So Euclid has it, choice (E).`
+Then the others tell the truth. Archimedes, Bernoulli and Dirichlet do not have the largest prime. So Euclid has it, choice (E).`
     },
     "b-22": {
       kind: "practice", slug: "2022-amc-10a-12", answer: "A", prompt: "Enter the letter of your choice.",
@@ -515,42 +515,42 @@ So yes to the first question comes from the truth-tellers, the liars and the lyi
     },
     "b-78": {
       kind: "practice", slug: "1978-ahsme-22", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The four statements contradict each other, so at most one is true. If none were true, exactly four would be false, and the fourth statement would be true. That's a contradiction. So exactly one is true and three are false. The third statement says this. That's choice (D).`
+      solution: String.raw`The four statements contradict each other, so at most one is true. If none were true, exactly four would be false, and the fourth statement would be true. That is a contradiction. So exactly one is true and three are false. The third statement says this. That is choice (D).`
     },
     "pf-ring": {
       kind: "practice", proof: true,
       problem: String.raw`$n$ inhabitants of the island sit around a table. Everyone says: "The person on my right is a liar." Prove that $n$ is even, and find the number of liars.`,
-      solution: String.raw`If a truth-teller says this, the person on the right is a liar. If a liar says it, it's false, so the person on the right is a truth-teller. So in both cases two neighbors are of different kinds.
+      solution: String.raw`If a truth-teller says this, the person on the right is a liar. If a liar says it, it is false, so the person on the right is a truth-teller. So in both cases two neighbors are of different kinds.
 
-We go around the table and begin with one person. The kind changes with every step. After $n$ steps we're back at the first person, who has the same kind as at the start. So the number of changes is even, and $n$ is even.
+We go around the table and begin with one person. The kind changes with every step. After $n$ steps we are back at the first person, who has the same kind as at the start. So the number of changes is even, and $n$ is even.
 
 The kinds alternate, so exactly half of the people are liars: $\frac n2$. This is possible for every even $n$: with alternating kinds all the statements fit.`
     },
     "ex-train": {
       kind: "example", slug: "2020-amc-8-6",
       title: "Five cars in a row",
-      solution: String.raw`We number the cars from $1$ to $5$. Maren is in car $5$. Sharon and Aaron form a block with Sharon in front. Darren is before Aaron, so he is before the block. Karen isn't next to Darren. If Karen were in front of the block, the order would begin with Darren and Karen side by side. So she is behind the block: Darren, Sharon, Aaron, Karen, Maren. All hints fit. Aaron is in the middle, choice (A).`
+      solution: String.raw`We number the cars from $1$ to $5$. Maren is in car $5$. Sharon and Aaron form a block with Sharon in front. Darren is before Aaron, so he is before the block. Karen is not next to Darren. If Karen were in front of the block, the order would begin with Darren and Karen side by side. So she is behind the block: Darren, Sharon, Aaron, Karen, Maren. All hints fit. Aaron is in the middle, choice (A).`
     },
     "ex-music": {
       kind: "example",
       title: "Four friends and four instruments",
-      problem: String.raw`Ana, Ben, Cleo and Dan each play one of the instruments flute, guitar, piano and violin, and all four are different. Neither Ana nor Cleo plays the flute. Dan plays the guitar or the violin. Ana doesn't play the piano, and Cleo doesn't play the guitar. Who plays what?`,
+      problem: String.raw`Ana, Ben, Cleo and Dan each play one of the instruments flute, guitar, piano and violin, and all four are different. Neither Ana nor Cleo plays the flute. Dan plays the guitar or the violin. Ana does not play the piano, and Cleo does not play the guitar. Who plays what?`,
       solution: String.raw`{{fig:match}}
 
 {{ref:fig:match}} shows what the hints exclude. No row has only one place left. But look at the columns. The flute can only belong to Ben. Then Ben's other places are crossed out. Now only Cleo is left for the piano. For Ana and Dan the guitar and the violin remain, and no hint helps us.
 
-So there are two solutions. Ana plays the guitar and Dan the violin, or the other way around. Both fit all the hints. If a problem asks who plays the violin, the answer is that we can't know. But "Ben plays the flute" is certain, because it's true in both solutions.`
+So there are two solutions. Ana plays the guitar and Dan the violin, or the other way around. Both fit all the hints. If a problem asks who plays the violin, the answer is that we cannot know. But "Ben plays the flute" is certain, because it is true in both solutions.`
     },
     "c-uniq": {
       kind: "checkpoint",
-      q: String.raw`Four numbered boxes contain a ball, a key, a coin and a ring, one thing in each. The ball is in box $1$ or $2$. The key is in box $1$ or $2$. The coin isn't in box $4$. What's certain?`,
+      q: String.raw`Four numbered boxes contain a ball, a key, a coin and a ring, one thing in each. The ball is in box $1$ or $2$. The key is in box $1$ or $2$. The coin is not in box $4$. What is certain?`,
       choices: [String.raw`The ball is in box $1$.`, String.raw`The coin is in box $3$.`, String.raw`The key is in box $2$.`, String.raw`Nothing is certain, because there are two solutions.`],
       answer: "B",
       solution: String.raw`The ball and the key take the boxes $1$ and $2$, in one order or the other. So nothing else is in these boxes. For the coin only box $3$ is left, and the ring is in box $4$. There are two solutions, but in both of them the coin is in box $3$.`
     },
     "d-22": {
       kind: "practice", slug: "2022-fermat-contest-11", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Dhruv and Cao are older than Bev, and Bev is older than Andy. Andy is older than Elcim. So exactly two are older than Bev, and Bev is third, choice (B). Who of Dhruv and Cao is the oldest isn't known, and we don't need it.`
+      solution: String.raw`Dhruv and Cao are older than Bev, and Bev is older than Andy. Andy is older than Elcim. So exactly two are older than Bev, and Bev is third, choice (B). Who of Dhruv and Cao is the oldest is not known, and we do not need it.`
     },
     "d-24": {
       kind: "practice", slug: "2024-pascal-contest-12", answer: "B", prompt: "Enter the letter of your choice.",
@@ -566,7 +566,7 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     },
     "d-13": {
       kind: "practice", slug: "2013-amc-8-19", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Cassie knows only Hannah's result and her own. She is sure that she isn't the lowest, so she is better than Hannah. Bridget is sure that she isn't the highest, so she is worse than Hannah. The order is Cassie, Hannah, Bridget, choice (D).`
+      solution: String.raw`Cassie knows only Hannah's result and her own. She is sure that she is not the lowest, so she is better than Hannah. Bridget is sure that she is not the highest, so she is worse than Hannah. The order is Cassie, Hannah, Bridget, choice (D).`
     },
     "d-15": {
       kind: "practice", slug: "2015-amc-10b-5", answer: "B", prompt: "Enter the letter of your choice.",
@@ -574,7 +574,7 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     },
     "d-93": {
       kind: "practice", slug: "1993-ajhsme-23", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The chain is $P,T,Q,S$, and $R$ comes somewhere after $P$. So $P$ is always first. $S$ has three runners before it, so it's fourth or fifth. Third can be $T$ in $P,R,T,Q,S$, or $Q$ in $P,T,Q,S,R$, or $R$ in $P,T,R,Q,S$. So $P$ and $S$ couldn't be third, choice (C).`
+      solution: String.raw`The chain is $P,T,Q,S$, and $R$ comes somewhere after $P$. So $P$ is always first. $S$ has three runners before it, so it is fourth or fifth. Third can be $T$ in $P,R,T,Q,S$, or $Q$ in $P,T,Q,S,R$, or $R$ in $P,T,R,Q,S$. So $P$ and $S$ could not be third, choice (C).`
     },
     "d-04": {
       kind: "practice", slug: "2004-amc-8-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -590,7 +590,7 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     },
     "d-17": {
       kind: "practice", slug: "2017-utah-state-math-contest-junior-33", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Amy's red turtleneck has exactly one thing that she likes. So she likes red and V-necks, or green and turtlenecks. In the first case she'd also wear a green V-neck, and in the second case, too: it has the color that she likes, but not the type. The two other sweaters have both or nothing. So a green V-neck, choice (B). We don't know what she likes, but we know what to buy.`
+      solution: String.raw`Amy's red turtleneck has exactly one thing that she likes. So she likes red and V-necks, or green and turtlenecks. In the first case she would also wear a green V-neck, and in the second case, too: it has the color that she likes, but not the type. The two other sweaters have both or nothing. So a green V-neck, choice (B). We do not know what she likes, but we know what to buy.`
     },
     "d-14": {
       kind: "practice", slug: "2014-amc-10a-4", answer: "B", prompt: "Enter the letter of your choice.",
@@ -599,11 +599,11 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     "d-16": {
       kind: "practice", slug: "2016-amc-10a-13", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Add up the seat numbers of all five friends before and after.`],
-      solution: String.raw`The sum of the five seat numbers is $15$ before and after. Bea's number grew by $2$, Ceci's became smaller by $1$, and for Dee and Edie together nothing changed. So Ada's number became smaller by $1$. Now she sits in an end seat. It can't be $5$, so it's $1$. She had been in seat $2$, choice (B).`
+      solution: String.raw`The sum of the five seat numbers is $15$ before and after. Bea's number grew by $2$, Ceci's became smaller by $1$, and for Dee and Edie together nothing changed. So Ada's number became smaller by $1$. Now she sits in an end seat. It cannot be $5$, so it is $1$. She had been in seat $2$, choice (B).`
     },
     "d-03": {
       kind: "practice", slug: "2003-amc-8-17", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Jim has brown eyes and blond hair. Benjamin and Tevyn have blue eyes and black hair, so they aren't his siblings. Of Nadeen, Austin and Sue we need two. Nadeen has brown eyes and black hair, and Austin and Sue have neither. So Nadeen isn't with one of them. Austin and Sue are left, choice (E). The three others all have black hair, so the other family fits, too.`
+      solution: String.raw`Jim has brown eyes and blond hair. Benjamin and Tevyn have blue eyes and black hair, so they are not his siblings. Of Nadeen, Austin and Sue we need two. Nadeen has brown eyes and black hair, and Austin and Sue have neither. So Nadeen is not with one of them. Austin and Sue are left, choice (E). The three others all have black hair, so the other family fits, too.`
     },
     "d-21": {
       kind: "practice", slug: "2021-spring-amc-10b-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -612,7 +612,7 @@ So there are two solutions. Ana plays the guitar and Dan the violin, or the othe
     "d-15b": {
       kind: "practice", slug: "2015-amc-10b-6", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`On which three days can she run? List the possibilities before you look at tennis.`],
-      solution: String.raw`Monday and Wednesday are taken. She runs on three of the days Tuesday, Thursday, Friday, Saturday, Sunday, and no two are consecutive. That's possible in three ways, always with Tuesday.
+      solution: String.raw`Monday and Wednesday are taken. She runs on three of the days Tuesday, Thursday, Friday, Saturday, Sunday, and no two are consecutive. That is possible in three ways, always with Tuesday.
 - Tuesday, Thursday, Saturday: Friday and Sunday are left, both after a running day. So no place for tennis.
 - Tuesday, Thursday, Sunday: Friday and Saturday are left. Friday is after a running day. On Saturday, tennis would come after swimming.
 - Tuesday, Friday, Sunday: Thursday and Saturday are left. Tennis on Thursday, after golf, and swimming on Saturday. That works.
@@ -622,9 +622,9 @@ So she swims on Saturday, choice (E).`
     "d-19": {
       kind: "practice", slug: "2019-cayley-contest-22", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Suppose that three buses are enough. Give numbers to the buses of Bai, Abu and Don first.`],
-      solution: String.raw`Bai, Abu and Don are on three different buses. Suppose that there are only three, and call them $1$, $2$, $3$ in this order. Eva isn't with Abu or Bai, so she is on $3$. Cha isn't with Bai or Eva, so on $2$. Gia isn't with Don, Eva or Cha, so on $1$. Fan isn't with Don, Cha or Gia. There's no bus left.
+      solution: String.raw`Bai, Abu and Don are on three different buses. Suppose that there are only three, and call them $1$, $2$, $3$ in this order. Eva is not with Abu or Bai, so she is on $3$. Cha is not with Bai or Eva, so on $2$. Gia is not with Don, Eva or Cha, so on $1$. Fan is not with Don, Cha or Gia. There is no bus left.
 
-With a fourth bus for Fan everything fits. So the least number is $4$, choice (B). No step had a choice, so we haven't forgotten a case.`
+With a fourth bus for Fan everything fits. So the least number is $4$, choice (B). No step had a choice, so we have not forgotten a case.`
     },
     "ex-latin": {
       kind: "example", slug: "2019-fermat-contest-14",
@@ -635,12 +635,12 @@ With a fourth bus for Fan everything fits. So the least number is $4$, choice (B
 
 {{ref:fig:latin}} shows the order of all the steps. The fourth column needs E in the fourth row. In the first column C and D are missing, and the second row has a C. So D goes there, and C goes to the fourth row. In the second row B and E are left. The last column has an E, so E goes to the second place.
 
-In the fifth row A, C and E are missing. The second column already has C and E. So A is there. Now the second column needs B and D. The third row has a B. So D goes there, and B to the square with the star. That's choice (B).`
+In the fifth row A, C and E are missing. The second column already has C and E. So A is there. Now the second column needs B and D. The third row has a B. So D goes there, and B to the square with the star. That is choice (B).`
     },
     "ex-talc": {
       kind: "example", slug: "2024-hmmt-november-theme-1",
       title: "Two branches to the end",
-      solution: String.raw`The square at the upper left has T and A. So the two other places have L and C, in one order or the other. That's our branch.
+      solution: String.raw`The square at the upper left has T and A. So the two other places have L and C, in one order or the other. That is our branch.
 
 {{fig:branch}}
 
@@ -648,7 +648,7 @@ __First case:__ L to the right of T, and C below it. In the first row A and C ar
 
 __Second case:__ C to the right of T, and L below it. Again every step is forced.
 
-{{ref:fig:branch}} shows the two results. Both fit all the rules. There's no third case. So there are exactly $2$ ways.`
+{{ref:fig:branch}} shows the two results. Both fit all the rules. There is no third case. So there are exactly $2$ ways.`
     },
     "ex-magic": {
       kind: "example",
@@ -656,28 +656,28 @@ __Second case:__ C to the right of T, and L below it. Again every step is forced
       problem: String.raw`In how many ways can the numbers $1$ to $9$ be placed in a $3\times3$ square, each of them once, so that it becomes a magic square?`,
       solution: String.raw`The sum of all numbers is $45$, so $S=15$. By {{ref:thm-center}} the middle entry is $5$.
 
-Where's the $1$? If it were in a corner, it would lie on three lines, a row, a column and a diagonal. We'd need three pairs with the sum $14$. But there are only two: $5+9$ and $6+8$. So the $1$ is at the middle of a side, and $9$ is opposite. The two neighbors of $1$ on its side are $6$ and $8$.
+Where is the $1$? If it were in a corner, it would lie on three lines, a row, a column and a diagonal. We would need three pairs with the sum $14$. But there are only two: $5+9$ and $6+8$. So the $1$ is at the middle of a side, and $9$ is opposite. The two neighbors of $1$ on its side are $6$ and $8$.
 
-Now we count. There are $4$ places for the $1$ and $2$ orders for $6$ and $8$. Then everything is forced: opposite $6$ there's $4$, opposite $8$ there's $2$, and $3$ and $7$ fill the remaining lines. For example
+Now we count. There are $4$ places for the $1$ and $2$ orders for $6$ and $8$. Then everything is forced: opposite $6$ there is $4$, opposite $8$ there is $2$, and $3$ and $7$ fill the remaining lines. For example
 $$\begin{array}{|c|c|c|}\hline6&1&8\\\hline7&5&3\\\hline2&9&4\\\hline\end{array}$$
 All eight lines have the sum $15$. By symmetry the other choices work as well. So there are $4\cdot2=8$ magic squares, and they come from each other by rotations and reflections.`
     },
     "c-branch": {
       kind: "checkpoint",
-      q: String.raw`A student solves a puzzle in which a place can have the entries $1$, $2$ or $3$. With $1$ the student finds a complete solution. With $2$ there's a contradiction. What do we know?`,
-      choices: [String.raw`The puzzle has exactly one solution.`, String.raw`The entry $1$ is right in every solution.`, String.raw`There's at least one solution. For the number of solutions the case $3$ is missing, and in the case $1$ all steps must have been forced.`, String.raw`The puzzle has two solutions.`],
+      q: String.raw`A student solves a puzzle in which a place can have the entries $1$, $2$ or $3$. With $1$ the student finds a complete solution. With $2$ there is a contradiction. What do we know?`,
+      choices: [String.raw`The puzzle has exactly one solution.`, String.raw`The entry $1$ is right in every solution.`, String.raw`There is at least one solution. For the number of solutions the case $3$ is missing, and in the case $1$ all steps must have been forced.`, String.raw`The puzzle has two solutions.`],
       answer: "C",
-      solution: String.raw`We've seen one solution, so there's at least one. The case $3$ wasn't looked at. And within the case $1$ there may have been another choice. For uniqueness no branch may be left out.`
+      solution: String.raw`We have seen one solution, so there is at least one. The case $3$ was not looked at. And within the case $1$ there may have been another choice. For uniqueness no branch may be left out.`
     },
     "f-00": {
       kind: "practice", slug: "2000-pascal-contest-15", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The two $3$'s have three digits between them. So they stand at the places $1,5$ or $2,6$. In the first case the $2$'s have only $3,6$, and the $1$'s take $2,4$: $312132$. That's even. In the second case the $2$'s are at $1,4$ and the $1$'s at $3,5$: $231213$. That's odd. The last three digits are $213$, choice (E).`
+      solution: String.raw`The two $3$'s have three digits between them. So they stand at the places $1,5$ or $2,6$. In the first case the $2$'s have only $3,6$, and the $1$'s take $2,4$: $312132$. That is even. In the second case the $2$'s are at $1,4$ and the $1$'s at $3,5$: $231213$. That is odd. The last three digits are $213$, choice (E).`
     },
     "f-16": {
       kind: "practice", slug: "2016-pascal-contest-18", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`{{fig:round}}
 
-$1$ can only have the neighbors $2$ and $3$. The other neighbor of $2$ can be $3$ or $4$. With $3$ the circle would already be closed. So it's $4$. In the same way $3$ has the neighbors $1$ and $5$, and $4$ has $2$ and $6$, and so on. So the even numbers go up on one side and the odd ones on the other ({{ref:fig:round}}).
+$1$ can only have the neighbors $2$ and $3$. The other neighbor of $2$ can be $3$ or $4$. With $3$ the circle would already be closed. So it is $4$. In the same way $3$ has the neighbors $1$ and $5$, and $4$ has $2$ and $6$, and so on. So the even numbers go up on one side and the odd ones on the other ({{ref:fig:round}}).
 
 Going from $3$ over $1$ and $2$ to $4$ takes three steps, and so it is in the picture. Then $6$, $x=8$, $10$ and $y=12$ follow. So $x+y=20$, choice (D).`
     },
@@ -687,23 +687,23 @@ Going from $3$ over $1$ and $2$ to $4$ takes three steps, and so it is in the pi
     },
     "f-24h": {
       kind: "practice", slug: "2024-hmmt-november-general-1", answer: "42", prompt: "Enter a number.",
-      solution: String.raw`Two of six consecutive numbers differ by at most $5$. So $20$ is $4\cdot5$, because $1\cdot20$ and $2\cdot10$ are too far apart. For $24$, the numbers $4$ and $6$ aren't possible, since $4$ is taken. So it's $3\cdot8$. The six numbers are $3$ to $8$, and Karthik has $6\cdot7=42$.`
+      solution: String.raw`Two of six consecutive numbers differ by at most $5$. So $20$ is $4\cdot5$, because $1\cdot20$ and $2\cdot10$ are too far apart. For $24$, the numbers $4$ and $6$ are not possible, since $4$ is taken. So it is $3\cdot8$. The six numbers are $3$ to $8$, and Karthik has $6\cdot7=42$.`
     },
     "f-07": {
       kind: "practice", slug: "2007-amc-8-9", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In the first row $3$ and $4$ are missing. The last column has a $4$, so the last number is $3$. In the second row $1$ and $4$ are missing, and again the last one isn't $4$, so it's $1$. The last column has $3$, $1$ and $4$. So $2$ is left for the corner, choice (B).`
+      solution: String.raw`In the first row $3$ and $4$ are missing. The last column has a $4$, so the last number is $3$. In the second row $1$ and $4$ are missing, and again the last one is not $4$, so it is $1$. The last column has $3$, $1$ and $4$. So $2$ is left for the corner, choice (B).`
     },
     "f-26h": {
       kind: "practice", slug: "2026-hmmt-november-general-1", answer: "38", prompt: "Enter a number.",
-      solution: String.raw`A neighbor of $6$ is $1$, $3$ or $9$, and a neighbor of $8$ is $3$ or $5$. So the number between them is $3$. Between $7$ and $5$: neighbors of $7$ are $2$ and $4$, neighbors of $5$ are $2$ and $8$. So it's $2$. Between $8$ and $7$ there are two numbers. The first one is $3$ or $5$, and the second one is $2$ or $4$. They must differ by $3$ or $5$, so they are $5$ and $2$. The sum is $6+3+8+5+2+7+2+5=38$.`
+      solution: String.raw`A neighbor of $6$ is $1$, $3$ or $9$, and a neighbor of $8$ is $3$ or $5$. So the number between them is $3$. Between $7$ and $5$: neighbors of $7$ are $2$ and $4$, neighbors of $5$ are $2$ and $8$. So it is $2$. Between $8$ and $7$ there are two numbers. The first one is $3$ or $5$, and the second one is $2$ or $4$. They must differ by $3$ or $5$, so they are $5$ and $2$. The sum is $6+3+8+5+2+7+2+5=38$.`
     },
     "f-24f": {
       kind: "practice", slug: "2024-fermat-contest-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$21=1\cdot3\cdot7$ fills the first column. $135$ is only $3\cdot5\cdot9$ with different numbers up to $9$. So $3$ is at the left in the second row. $5$ isn't in the second column, since $108$ isn't divisible by $5$. So $9$ is in the middle and $5$ at the right. The second column needs two more numbers with the product $12$, and $3$ and $4$ aren't possible, because $3$ is used. So they are $2$ and $6$. The first row has the product $56$, which isn't divisible by $6$. So $2$ is at the top and $N=6$, choice (C).`
+      solution: String.raw`$21=1\cdot3\cdot7$ fills the first column. $135$ is only $3\cdot5\cdot9$ with different numbers up to $9$. So $3$ is at the left in the second row. $5$ is not in the second column, since $108$ is not divisible by $5$. So $9$ is in the middle and $5$ at the right. The second column needs two more numbers with the product $12$, and $3$ and $4$ are not possible, because $3$ is used. So they are $2$ and $6$. The first row has the product $56$, which is not divisible by $6$. So $2$ is at the top and $N=6$, choice (C).`
     },
     "f-18": {
       kind: "practice", slug: "2018-cayley-contest-21", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$q$, $s$, $t$ are $1,2,3$ in some order, so $s+t=6-q$. In the same way $u+v=6-r$. The sum is $12-(q+r)$. Since $q$ and $r$ are different, $q+r$ is at least $3$. So the maximum is $9$, choice (B). It's reached with $q=1$, $r=2$, $p=3$.`
+      solution: String.raw`$q$, $s$, $t$ are $1,2,3$ in some order, so $s+t=6-q$. In the same way $u+v=6-r$. The sum is $12-(q+r)$. Since $q$ and $r$ are different, $q+r$ is at least $3$. So the maximum is $9$, choice (B). It is reached with $q=1$, $r=2$, $p=3$.`
     },
     "f-17": {
       kind: "practice", slug: "2017-cayley-contest-21", answer: "A", prompt: "Enter the letter of your choice.",
@@ -717,15 +717,15 @@ The numbers $2$ to $6$ fill the ring and $x$. If $x=2$, the ring has $3,4,5,6$, 
     },
     "f-85": {
       kind: "practice", slug: "1985-ajhsme-24", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The three sides together count the corners twice: $3S=75+c$, where $75$ is the sum of all numbers and $c$ the sum of the corners. The largest $c$ is $13+14+15=42$. Then $S=39$. It's possible: $15,10,14$ and $14,12,13$ and $13,11,15$. So choice (D).`
+      solution: String.raw`The three sides together count the corners twice: $3S=75+c$, where $75$ is the sum of all numbers and $c$ the sum of the corners. The largest $c$ is $13+14+15=42$. Then $S=39$. It is possible: $15,10,14$ and $14,12,13$ and $13,11,15$. So choice (D).`
     },
     "f-96": {
       kind: "practice", slug: "1996-ajhsme-14", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Three different digits with the sum $23$ are $6,8,9$. So the common digit is one of these. The other three digits in the row have at least the sum $1+2+3=6$. So the common digit is at most $6$. It's $6$, and all fits. The sum is $23+12-6=29$, choice (B).`
+      solution: String.raw`Three different digits with the sum $23$ are $6,8,9$. So the common digit is one of these. The other three digits in the row have at least the sum $1+2+3=6$. So the common digit is at most $6$. It is $6$, and all fits. The sum is $23+12-6=29$, choice (B).`
     },
     "f-08": {
       kind: "practice", slug: "2008-amc-8-14", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first row is ABC or ACB. The first column is also A, B, C or A, C, B from top to bottom. That's $2\cdot2=4$ cases. In each case the rest is forced. Take the first row ABC and the first column A, B, C. The second row still needs A and C. The third column has a C already, so C is in the middle and A at the end. The third row is then C, A, B. The other cases go the same way. So $4$, choice (C).`
+      solution: String.raw`The first row is ABC or ACB. The first column is also A, B, C or A, C, B from top to bottom. That is $2\cdot2=4$ cases. In each case the rest is forced. Take the first row ABC and the first column A, B, C. The second row still needs A and C. The third column has a C already, so C is in the middle and A at the end. The third row is then C, A, B. The other cases go the same way. So $4$, choice (C).`
     },
     "f-26": {
       kind: "practice", slug: "2026-amc-8-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -733,7 +733,7 @@ The numbers $2$ to $6$ fill the ring and $x$. If $x=2$, the ring has $3,4,5,6$, 
     },
     "f-22": {
       kind: "practice", slug: "2022-amc-8-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All sums are $12$, as in the first row. So the square on the left in the middle row is $14-x$. The one in the center is $13-(14-x)=x-1$, and the one below it is $4-x$. $x$ must be larger than all of them. It's always larger than $x-1$. $x>14-x$ means $x>7$, and then $x>4-x$, too. So the smallest value is $8$, choice (D).`
+      solution: String.raw`All sums are $12$, as in the first row. So the square on the left in the middle row is $14-x$. The one in the center is $13-(14-x)=x-1$, and the one below it is $4-x$. $x$ must be larger than all of them. It is always larger than $x-1$. $x>14-x$ means $x>7$, and then $x>4-x$, too. So the smallest value is $8$, choice (D).`
     },
     "f-01": {
       kind: "practice", slug: "2001-amc-10-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -741,7 +741,7 @@ The numbers $2$ to $6$ fill the ring and $x$. If $x=2$, the ring has $3,4,5,6$, 
     },
     "f-03": {
       kind: "practice", slug: "2003-amc-10a-24", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The red $4$ fits only next to the blue $4$, and the red $5$ only next to the blue $5$. A card in the middle has two neighbors. So these two red cards are at the ends. The blue $5$ needs another red neighbor, and that's only the $1$. The blue $4$ needs one, too: $2$, since $1$ is already placed on the other side. The red $3$ is left for the middle, with the blue $3$ and $6$ next to it. The $2$ doesn't divide $3$, so the $6$ is beside the $2$. The order is
+      solution: String.raw`The red $4$ fits only next to the blue $4$, and the red $5$ only next to the blue $5$. A card in the middle has two neighbors. So these two red cards are at the ends. The blue $5$ needs another red neighbor, and that is only the $1$. The blue $4$ needs one, too: $2$, since $1$ is already placed on the other side. The red $3$ is left for the middle, with the blue $3$ and $6$ next to it. The $2$ does not divide $3$, so the $6$ is beside the $2$. The order is
 $$5,5,1,3,3,6,2,4,4,$$
 and the three cards in the middle have the sum $3+3+6=12$, choice (E).`
     },
@@ -750,16 +750,16 @@ and the three cards in the middle have the sum $3+3+6=12$, choice (E).`
       hints: [String.raw`Where can the points be that belong to the distances $17$ and $15$?`],
       solution: String.raw`{{fig:line}}
 
-Let the outer points be $0$ and $19$. The distance $17$ uses one of the outer points, so there's a point at $2$ (or at $17$, which is the mirror image). For the distance $15$ we need a point at $15$ or $4$, or the points $2$ and $17$. The last two choices would give the distance $2$ twice. So there's a point at $15$, and it also gives $4$ and $13$.
+Let the outer points be $0$ and $19$. The distance $17$ uses one of the outer points, so there is a point at $2$ (or at $17$, which is the mirror image). For the distance $15$ we need a point at $15$ or $4$, or the points $2$ and $17$. The last two choices would give the distance $2$ twice. So there is a point at $15$, and it also gives $4$ and $13$.
 
-The fifth point $q$ must give $5$, $7$, $8$ and $k$. Its distances from $0$ and $19$ have the sum $19$, and those from $2$ and $15$ the sum $13$, if it lies between them. So $5+8=13$ and $7+12=19$. That's $q=7$ ({{ref:fig:line}}), and $k=12$, choice (E).`
+The fifth point $q$ must give $5$, $7$, $8$ and $k$. Its distances from $0$ and $19$ have the sum $19$, and those from $2$ and $15$ the sum $13$, if it lies between them. So $5+8=13$ and $7+12=19$. That is $q=7$ ({{ref:fig:line}}), and $k=12$, choice (E).`
     },
     "f-15": {
       kind: "practice", slug: "2015-amc-8-23", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What are the five sums? Which slips can go together with the $3.5$?`],
       solution: String.raw`The sum of all slips is $35$. So the cups have $5,6,7,8,9$. Cup $B$ has a $3$ and needs $3$ more: another $3$. So $B$ is full.
 
-The slip with $3.5$ needs one or three others with a half: $2.5$, $2.5$, $4.5$. With all three it's $13$, too much. With $4.5$ it's $8$, so cup $D$. With one $2.5$ it's $6$. This isn't cup $B$. One more slip gives $8$, $9$ or $10$ (with $2$, $3$ or $4$). $8$ is cup $D$ again. For $9$ in cup $E$ the slips would be $3.5$, $2.5$ and $3$, but cup $E$ has a $2$. So it's always cup $D$, choice (D).`
+The slip with $3.5$ needs one or three others with a half: $2.5$, $2.5$, $4.5$. With all three it is $13$, too much. With $4.5$ it is $8$, so cup $D$. With one $2.5$ it is $6$. This is not cup $B$. One more slip gives $8$, $9$ or $10$ (with $2$, $3$ or $4$). $8$ is cup $D$ again. For $9$ in cup $E$ the slips would be $3.5$, $2.5$ and $3$, but cup $E$ has a $2$. So it is always cup $D$, choice (D).`
     },
     "f-96a": {
       kind: "practice", slug: "1996-aime-1", answer: "200", prompt: "Enter a number.",
@@ -770,7 +770,7 @@ The slip with $3.5$ needs one or three others with a half: $2.5$, $2.5$, $4.5$. 
       hints: [String.raw`The largest difference is $9$. How do the other five split into two pairs and one single number?`],
       solution: String.raw`$w-z=9$. For $x$ and for $y$ the differences from $w$ and $z$ have the sum $9$. So the numbers $1,3,4,5,6$ contain two pairs with the sum $9$: $3,6$ and $4,5$. So $x-y=1$.
 
-The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In the first case the sum is $4z+16=44$, so $z=7$ and $w=16$. In the second case it's $4z+20=44$, so $z=6$ and $w=15$. Both work, and $16+15=31$, choice (B).`
+The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In the first case the sum is $4z+16=44$, so $z=7$ and $w=16$. In the second case it is $4z+20=44$, so $z=6$ and $w=15$. Both work, and $16+15=31$, choice (B).`
     },
     "r-99": {
       kind: "practice", slug: "1999-amc-8-6", answer: "E", prompt: "Enter the letter of your choice.",
@@ -778,7 +778,7 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
     },
     "r-17": {
       kind: "practice", slug: "2017-amc-10a-6", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The promise is "if all right, then A". Its contrapositive is "if no A, then not all right", so at least one wrong. That's choice (B). (C) is the inverse and (D) is the converse.`
+      solution: String.raw`The promise is "if all right, then A". Its contrapositive is "if no A, then not all right", so at least one wrong. That is choice (B). (C) is the inverse and (D) is the converse.`
     },
     "r-53": {
       kind: "practice", slug: "1953-ahsme-40", answer: "C", prompt: "Enter the letter of your choice.",
@@ -786,7 +786,7 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
     },
     "r-85": {
       kind: "practice", slug: "1985-ajhsme-25", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`To show that Jane was wrong we need a card with a vowel and an odd number. P and Q aren't vowels, and $4$ and $6$ are even. Only the card with $3$ can be such a card, choice (A).`
+      solution: String.raw`To show that Jane was wrong we need a card with a vowel and an odd number. P and Q are not vowels, and $4$ and $6$ are even. Only the card with $3$ can be such a card, choice (A).`
     },
     "r-26": {
       kind: "practice", slug: "2026-amc-8-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -805,7 +805,7 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
 
 (B) If an implication is false, its contrapositive is false as well.
 
-(C) The negation of "some students play chess" is "some students don't play chess".
+(C) The negation of "some students play chess" is "some students do not play chess".
 
 (D) If a puzzle has two solutions, nothing about it is certain.`,
       solution: String.raw`(A) is false, as the squares and rectangles show. (B) is true, because the two say the same. (C) is false: the negation is "no student plays chess". Both sentences in (C) can be true at the same time. (D) is false. Something may be true in both solutions, like Ben and the flute. The answer is (B).`
@@ -813,11 +813,11 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
     "r-o2": {
       kind: "practice", answer: "1", prompt: "Enter a number.",
       problem: String.raw`On the island of truth-tellers and liars you meet three people. $A$ says: "All three of us are liars." $B$ says: "Exactly one of us is a truth-teller." How many of the three are truth-tellers?`,
-      solution: String.raw`If $A$ were a truth-teller, the claim would be false. So $A$ is a liar, and not all three are liars. If $B$ is a liar, then $C$ must be a truth-teller. But then exactly one is a truth-teller, and $B$'s claim would be true, a contradiction. So $B$ is a truth-teller, and exactly one of the three is one. That's $B$, and $C$ is a liar.`
+      solution: String.raw`If $A$ were a truth-teller, the claim would be false. So $A$ is a liar, and not all three are liars. If $B$ is a liar, then $C$ must be a truth-teller. But then exactly one is a truth-teller, and $B$'s claim would be true, a contradiction. So $B$ is a truth-teller, and exactly one of the three is one. That is $B$, and $C$ is a liar.`
     },
     "r-01": {
       kind: "practice", slug: "2001-amc-10-13", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$D,E,F$ are three of the even digits in a row, and $G,H,I,J$ are four of the five odd digits. So $A,B,C$ are two even digits and the odd digit $1$ or $9$. The sum is $9$. With $9$ the even digits would have the sum $0$, which is impossible. With $1$ they have the sum $8$. The two even digits that are left are $0,8$ or $0,2$ or $8,6$, so it's $0,8$. The number $ABC$ is $810$, and $A=8$, choice (E).`
+      solution: String.raw`$D,E,F$ are three of the even digits in a row, and $G,H,I,J$ are four of the five odd digits. So $A,B,C$ are two even digits and the odd digit $1$ or $9$. The sum is $9$. With $9$ the even digits would have the sum $0$, which is impossible. With $1$ they have the sum $8$. The two even digits that are left are $0,8$ or $0,2$ or $8,6$, so it is $0,8$. The number $ABC$ is $810$, and $A=8$, choice (E).`
     },
     "r-01l": {
       kind: "practice", slug: "2001-lehigh-math-contest-14", answer: "4096", prompt: "Enter a number.",
@@ -826,17 +826,17 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
     "r-87": {
       kind: "practice", slug: "1987-ahsme-12", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which letters are in the pile at the moment when a letter is typed?`],
-      solution: String.raw`When a letter is typed, all letters with smaller numbers that aren't typed yet lie in the pile with the larger ones on top. So they must be typed in falling order. After $4$ in (D), the letters $1,2,3$ are waiting, and $3$ lies above $2$. But (D) has $2$ before $3$. So it's impossible, choice (D). In the other four orders this never happens.`
+      solution: String.raw`When a letter is typed, all letters with smaller numbers that are not typed yet lie in the pile with the larger ones on top. So they must be typed in falling order. After $4$ in (D), the letters $1,2,3$ are waiting, and $3$ lies above $2$. But (D) has $2$ before $3$. So it is impossible, choice (D). In the other four orders this never happens.`
     },
     "r-20": {
       kind: "practice", slug: "2020-amc-8-20", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Can $T_2$ and its neighbors be in a different order of size? What does the sum tell you?`],
-      solution: String.raw`$11$ is odd, so it can't be twice another integer. So $T_1=22$ and $T_3=22$. Then $T_4$ is $44$ or $11$, and $T_5$ is twice or half of it. The possible pairs are $44,88$ or $44,22$ or $11,22$. The sums are $187$, $121$ and $88$. The average ends with $.2$, so the sum has the last digit $1$ or $6$. That's $121$, and the average is $24.2$, choice (B).`
+      solution: String.raw`$11$ is odd, so it cannot be twice another integer. So $T_1=22$ and $T_3=22$. Then $T_4$ is $44$ or $11$, and $T_5$ is twice or half of it. The possible pairs are $44,88$ or $44,22$ or $11,22$. The sums are $187$, $121$ and $88$. The average ends with $.2$, so the sum has the last digit $1$ or $6$. That is $121$, and the average is $24.2$, choice (B).`
     },
     "ch-21": {
       kind: "practice", slug: "2021-fall-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What does Alice's first sentence tell Bob about her number?`],
-      solution: String.raw`Alice can't tell, so her number isn't $1$ or $40$. Bob hears this. He knows who has the larger number if his number is $1$ or $40$, or if it's $2$ or $39$. With $2$, for example, only $1$ would be smaller, and Alice doesn't have it. His number is prime, so it's $2$. Then $200+a$ is a perfect square with $a\le40$. That's $225$, so $a=25$. The sum is $27$, choice (A).`
+      solution: String.raw`Alice cannot tell, so her number is not $1$ or $40$. Bob hears this. He knows who has the larger number if his number is $1$ or $40$, or if it is $2$ or $39$. With $2$, for example, only $1$ would be smaller, and Alice does not have it. His number is prime, so it is $2$. Then $200+a$ is a perfect square with $a\le40$. That is $225$, so $a=25$. The sum is $27$, choice (A).`
     },
     "ch-22": {
       kind: "practice", slug: "2022-mbmt-upper-counting-8", answer: "40", prompt: "Enter a number.",
@@ -848,18 +848,18 @@ So among the six steps from left to right there are three with a change and thre
     "ch-75": {
       kind: "practice", slug: "1975-ahsme-25", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Who can be the twins? Can the best player be one of them?`],
-      solution: String.raw`The twins are the woman and her brother, or the son and the daughter. The best player isn't the twin of the worst one, because a person isn't of the opposite sex of himself or herself. So the worst player, the twin and the best player are three different people of the same age.
+      solution: String.raw`The twins are the woman and her brother, or the son and the daughter. The best player is not the twin of the worst one, because a person is not of the opposite sex of himself or herself. So the worst player, the twin and the best player are three different people of the same age.
 
-If the twins are the woman and her brother, the best player is one of her children and as old as she is. That's impossible. So the twins are the son and the daughter, and the best player isn't their mother but her brother. He's a man, so the twin of the worst player is the daughter. The worst player is the son, choice (B). An uncle can be as old as his nephew.`
+If the twins are the woman and her brother, the best player is one of her children and as old as she is. That is impossible. So the twins are the son and the daughter, and the best player is not their mother but her brother. He is a man, so the twin of the worst player is the daughter. The worst player is the son, choice (B). An uncle can be as old as his nephew.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-cmimc-combinatorics-1", answer: "21", prompt: "Enter a number.",
       hints: [String.raw`Suppose that the banana is among the first forty. Who tells the truth then?`],
       solution: String.raw`There are $99$ fruits. We look at the place $p$ of the banana. Only the banana may tell the truth.
 
-- $p\le40$: the first fruit tells the truth, so it's the banana, $p=1$. The two others lie, as they should.
+- $p\le40$: the first fruit tells the truth, so it is the banana, $p=1$. The two others lie, as they should.
 - $p\ge60$: the last fruit tells the truth, so $p=99$.
-- $41\le p\le59$: the first and the last fruit lie, and they are apples. The fruit in the middle, at place $50$, tells the truth exactly if it's the banana. So everything fits for all $19$ places.
+- $41\le p\le59$: the first and the last fruit lie, and they are apples. The fruit in the middle, at place $50$, tells the truth exactly if it is the banana. So everything fits for all $19$ places.
 
 Together $21$ positions.`
     },
@@ -868,14 +868,14 @@ Together $21$ positions.`
       hints: [String.raw`List all the triples first. Which of them does each sentence exclude?`],
       solution: String.raw`The possible triples are
 $$\begin{array}{l}1,2,10;\ \ 1,3,9;\ \ 1,4,8;\ \ 1,5,7;\\2,3,8;\ \ 2,4,7;\ \ 2,5,6;\ \ 3,4,6.\end{array}$$
-Casey would know everything with a $3$ on the left. So $3,4,6$ is out. Tracy knows this, too. Of the seven others, the right number is $10$, $9$ or $6$ only once each. So $1,2,10$ and $1,3,9$ and $2,5,6$ are out. Left are $1,4,8$ and $1,5,7$ and $2,3,8$ and $2,4,7$. Stacy would know everything with a $5$ or a $3$. She doesn't. So the middle number is $4$, choice (C).`
+Casey would know everything with a $3$ on the left. So $3,4,6$ is out. Tracy knows this, too. Of the seven others, the right number is $10$, $9$ or $6$ only once each. So $1,2,10$ and $1,3,9$ and $2,5,6$ are out. Left are $1,4,8$ and $1,5,7$ and $2,3,8$ and $2,4,7$. Stacy would know everything with a $5$ or a $3$. She does not. So the middle number is $4$, choice (C).`
     },
     "ch-26": {
       kind: "practice", slug: "2026-bmmt-individual-15", answer: "48", prompt: "Enter a number.",
       hints: [String.raw`By symmetry you may fix one of the $2\times2$ squares. Which places then have only two possible entries?`],
       solution: String.raw`The upper left square can be filled in $4!=24$ ways. By renaming the digits we may take $1,2$ above $3,4$. Now the first row ends with $3,4$ in some order, and the second one with $1,2$.
 
-We branch at the upper right corner. If it's $4$, the lower left corner isn't $4$, and in the first column $2$ and $4$ are left for the lower square, so the corner is $2$. The other diagonal then needs $1$ and $3$: the $1$ in the second row and the $3$ in the third one. Everything else is forced:
+We branch at the upper right corner. If it is $4$, the lower left corner is not $4$, and in the first column $2$ and $4$ are left for the lower square, so the corner is $2$. The other diagonal then needs $1$ and $3$: the $1$ in the second row and the $3$ in the third one. Everything else is forced:
 $$\begin{array}{|cc|cc|}\hline1&2&3&4\\3&4&1&2\\\hline4&3&2&1\\2&1&4&3\\\hline\end{array}\qquad\begin{array}{|cc|cc|}\hline1&2&4&3\\3&4&2&1\\\hline2&1&3&4\\4&3&1&2\\\hline\end{array}$$
 If the corner is $3$, we get the second square in the same way. Both have all digits on both diagonals. So $24\cdot2=48$.`
     },
@@ -902,9 +902,9 @@ For $m=6$ it works: the circle $0,1,2,3,4,3,2,1,2,3,2,1$ has the sum $24$. So $n
     "ch-12u": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-25", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look at the game between the first and the second player. How did it end?`],
-      solution: String.raw`The first player has no draws, and the second one didn't lose. So the second player beat the first one. So the first one has at most $3$ points, a whole number. With $2$ points the others would have at most $1.5+1+0.5+0$, and the sum would be too small, since $10$ games give $10$ points. So the first one has $3$ points and beat the last three.
+      solution: String.raw`The first player has no draws, and the second one did not lose. So the second player beat the first one. So the first one has at most $3$ points, a whole number. With $2$ points the others would have at most $1.5+1+0.5+0$, and the sum would be too small, since $10$ games give $10$ points. So the first one has $3$ points and beat the last three.
 
-The second player has one win and no loss in the three other games, so at least $1+1.5=2.5$ points, and less than $3$. So it's $2.5$, with three draws. The last three players have $10-5.5=4.5$ points, all different and less than $2.5$. The fourth one never won and lost to the first, so this player has at most $1.5$. So the only possibility is $2+1.5+1$.
+The second player has one win and no loss in the three other games, so at least $1+1.5=2.5$ points, and less than $3$. So it is $2.5$, with three draws. The last three players have $10-5.5=4.5$ points, all different and less than $2.5$. The fourth one never won and lost to the first, so this player has at most $1.5$. So the only possibility is $2+1.5+1$.
 
 The fourth player has three draws, against the second, third and fifth. The third one then has $0.5+0.5$ and needs a win against the fifth. So the draws are the three games of the second player and two more of the fourth: $5$, choice (D).`
     },
@@ -925,18 +925,18 @@ With $3$, $4$ and $5$ females we get the exchanged pairs $(4,3)$, $(5,4)$, $(5,2
       hints: [String.raw`Call the pibs $1$, $2$, $3$, $4$. How can a maa be described with these numbers?`],
       solution: String.raw`Each maa belongs to exactly two pibs ($P_3$). Each two pibs have exactly one maa in common ($P_2$). So the maas belong to the pairs of pibs, one maa to each pair. There are four pibs, so there are $\binom42=6$ pairs: $T_1$ is true.
 
-A pib occurs in three pairs, so it has three maas: $T_2$ is true. The maa of the pair $1,2$ has no pib in common only with the maa of the pair $3,4$. It's the same for the others: $T_3$ is true. So all three follow, choice (E). Four lines with six crossing points are a picture of this.`
+A pib occurs in three pairs, so it has three maas: $T_2$ is true. The maa of the pair $1,2$ has no pib in common only with the maa of the pair $3,4$. It is the same for the others: $T_3$ is true. So all three follow, choice (E). Four lines with six crossing points are a picture of this.`
     },
     "ch-25a": {
       kind: "practice", slug: "2025-amc-8-21", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look for four pods that are all connected with each other.`],
       solution: String.raw`$A$, $B$, $C$ and $F$ are all connected with each other. Their grades differ by at least $2$. Among $1$ to $7$ only $1,3,5,7$ are possible. So $D$, $E$, $G$ have $2,4,6$.
 
-$C$ is also connected with $D$ and $E$, and $F$ with $E$ and $G$. The grades $3$ and $5$ each have two of the numbers $2,4,6$ as neighbors in size, so they'd allow only one of these pods. So $C$ and $F$ have $1$ and $7$. $E$ is connected with both, so it isn't $2$ or $6$. So $E$ has $4$. The sum is $1+7+4=12$, choice (A). It's possible with $C=1$, $F=7$, $G=2$, $D=6$, $A=5$, $B=3$.`
+$C$ is also connected with $D$ and $E$, and $F$ with $E$ and $G$. The grades $3$ and $5$ each have two of the numbers $2,4,6$ as neighbors in size, so they would allow only one of these pods. So $C$ and $F$ have $1$ and $7$. $E$ is connected with both, so it is not $2$ or $6$. So $E$ has $4$. The sum is $1+7+4=12$, choice (A). It is possible with $C=1$, $F=7$, $G=2$, $D=6$, $A=5$, $B=3$.`
     },
     "ch-04": {
       kind: "practice", slug: "2004-amc-12b-22", answer: "C", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What's the product analog of the center rule?`],
+      hints: [String.raw`What is the product analog of the center rule?`],
       solution: String.raw`We multiply the four lines through the center. As with sums, we get $P^4=P^3\cdot e^3$, so $P=e^3$. The diagonal gives $50\cdot e\cdot2=P=e^3$. So $e=10$ and $P=1000$.
 
 The other diagonal gives $cg=100$. From the first row, $bc=20$, and from the first column, $dg=20$. So $c$ and $g$ both divide $20$ and have the product $100$: $g=5$, $10$ or $20$. Then $f=\frac{500}c$ and $h=\frac{500}g$ are integers as well. The sum is $35$, choice (C).`
@@ -944,29 +944,29 @@ The other diagonal gives $cg=100$. From the first row, $bc=20$, and from the fir
     "ch-97": {
       kind: "practice", slug: "1997-ahsme-16", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look at an entry that is the only altered one in its row and also in its column.`],
-      solution: String.raw`Two lines without an altered entry have the same sum. So at most one of the six lines may be without one. Suppose that three entries are enough. They must meet at least five lines, so all three rows (and two columns) or all three columns (and two rows). Say it's all rows. Then each row has one altered entry. The two or three columns can't have two entries each, so one column has only one. This entry is alone in its row and in its column. Then both sums change by the same amount and stay equal. That's a contradiction, and with fewer entries it's no better.
+      solution: String.raw`Two lines without an altered entry have the same sum. So at most one of the six lines may be without one. Suppose that three entries are enough. They must meet at least five lines, so all three rows (and two columns) or all three columns (and two rows). Say it is all rows. Then each row has one altered entry. The two or three columns cannot have two entries each, so one column has only one. This entry is alone in its row and in its column. Then both sums change by the same amount and stay equal. That is a contradiction, and with fewer entries it is no better.
 
 Four are enough. We change the entries in the first column of the rows $1$ and $2$ and in the second column of the rows $1$ and $3$ by $a$, $b$, $c$, $d$. The rows change by $a+c$, $b$ and $d$, the columns by $a+b$, $c+d$ and $0$. With $a=1$, $b=2$, $c=5$, $d=4$ these are $6,2,4,3,9,0$, all different. So the answer is $4$, choice (D).`
     },
     "ch-18p": {
       kind: "practice", slug: "2018-pascal-contest-24", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How many short students can be among four in a row? And how many must be among seven?`],
-      solution: String.raw`Four students have a sum of more than $6$ m. With one short student it's $4.80+1.22=6.02$, with two it's only $5.64$. So among four in a row there's at most one short student. Seven students must have less than $10.5$ m. With one short student it's $10.82$, with two $10.44$. So among seven in a row there are at least two.
+      solution: String.raw`Four students have a sum of more than $6$ m. With one short student it is $4.80+1.22=6.02$, with two it is only $5.64$. So among four in a row there is at most one short student. Seven students must have less than $10.5$ m. With one short student it is $10.82$, with two $10.44$. So among seven in a row there are at least two.
 
-So two short students are always at least four places apart. Let the first one stand at place $p$. It must be in the first seven, with another one at place $7$ or before. So $p\le3$. The next one is at $p+4$ or later, and the third one at $p+8$ or later. Look at the seven places from $p+1$ to $p+7$. There's at most one short student there. So this window may not exist, and $n\le p+6\le9$.
+So two short students are always at least four places apart. Let the first one stand at place $p$. It must be in the first seven, with another one at place $7$ or before. So $p\le3$. The next one is at $p+4$ or later, and the third one at $p+8$ or later. Look at the seven places from $p+1$ to $p+7$. There is at most one short student there. So this window may not exist, and $n\le p+6\le9$.
 
 $n=9$ works with short students at the places $3$ and $7$. So $9$, choice (D).`
     },
     "ch-17": {
       kind: "practice", slug: "2017-pascal-contest-25", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Compare the guesses $71794$ and $71744$. Then branch with the guess $51545$.`],
-      solution: String.raw`The guess $71794$ has no match and $71744$ has one. They differ only in the fourth digit. So the fourth digit is $4$. It gives one match in $51545$, $58342$ and $37348$. So each of these needs exactly one more. From $71794$ we also know that the second digit isn't $1$, and that the first and the third one aren't $7$.
+      solution: String.raw`The guess $71794$ has no match and $71744$ has one. They differ only in the fourth digit. So the fourth digit is $4$. It gives one match in $51545$, $58342$ and $37348$. So each of these needs exactly one more. From $71794$ we also know that the second digit is not $1$, and that the first and the third one are not $7$.
 
 We branch with $51545$. The other match is the first, third or last $5$.
 
-- __First digit $5$__, and then no other $5$ from this guess. The guess $59135$ has its match. $58342$ has its match, too, so the third digit isn't $3$. $21531$ needs one: the last digit is $1$. $37348$ needs one more, so the second digit is $7$. The third digit isn't $1$, $3$, $5$ or $7$: $57{*}41$ with $0,2,4,6,8,9$.
+- __First digit $5$__, and then no other $5$ from this guess. The guess $59135$ has its match. $58342$ has its match, too, so the third digit is not $3$. $21531$ needs one: the last digit is $1$. $37348$ needs one more, so the second digit is $7$. The third digit is not $1$, $3$, $5$ or $7$: $57{*}41$ with $0,2,4,6,8,9$.
 - __Third digit $5$.__ $21531$ has its match. $59135$ needs one: the second digit is $9$. $58342$ needs one more: the last digit is $2$. $37348$ needs one more: the first digit is $3$. So $39542$.
-- __Last digit $5$.__ $59135$ has its match. $21531$ needs one: the first digit is $2$. $58342$ needs a second digit $8$ or a third digit $3$, and $37348$ needs a second digit $7$ or a third digit $3$. So the third digit is $3$, and the second one isn't $1$, $7$, $8$ or $9$: $2{*}345$ with $0,2,3,4,5,6$.
+- __Last digit $5$.__ $59135$ has its match. $21531$ needs one: the first digit is $2$. $58342$ needs a second digit $8$ or a third digit $3$, and $37348$ needs a second digit $7$ or a third digit $3$. So the third digit is $3$, and the second one is not $1$, $7$, $8$ or $9$: $2{*}345$ with $0,2,3,4,5,6$.
 
 The sums are $6\cdot57\,041+2900=345\,146$, then $39\,542$, then $6\cdot20\,345+20\,000=142\,070$. Together $526\,758$, choice (E).`
     },
@@ -985,5 +985,5 @@ So $N=1+16\cdot64+8\cdot256=3073$, and the last two digits are $73$.`
     }
   },
   review: { title: "Review Problems", items: ["r-99", "r-17", "r-53", "r-85", "r-26", "r-o1", "r-claim", "r-o2", "r-01", "r-01l", "r-87", "r-20"] },
-  challenge: { title: "Challenge Problems", items: ["ch-21", "ch-22", "ch-75", "ch-18", "ch-98", "ch-26", "ch-12", "ch-25", "ch-12u", "ch-89", "ch-67", "ch-25a", "ch-04", "ch-97", "ch-18p", "ch-17", "ch-22f"] }
+  challenge: { title: "Challenge Problems", items: ["ch-18p", "ch-26", "ch-17", "ch-25", "ch-22f", "ch-22", "ch-75", "ch-18", "ch-12", "ch-12u", "ch-25a", "ch-21", "ch-97", "ch-67", "ch-04", "ch-98", "ch-89"] }
 };

@@ -327,7 +327,7 @@ Finding such directions in general belongs to a later course; no problem in this
 {{item:p-pow2}}`
     },
     "A2.21.6": {
-      body: String.raw`__Extension.__ A second-pass section: nothing later in this volume depends on it.
+      body: String.raw`__Optional.__ A second-pass section: nothing later in this volume depends on it.
 
 A1.2.6 solved three equations in three unknowns by elimination. Here the same steps are written as operations on a table of numbers, so that we can say in advance how many solutions there are. The __augmented matrix__ of a system lists the coefficients of each equation in a row, with the constant after a bar:
 $$\begin{gathered}x+y+z=1,\quad x+2y+3z=2\\ \leftrightarrow\ \left(\begin{array}{ccc|c}1&1&1&1\\1&2&3&2\end{array}\right).\end{gathered}$$
@@ -364,7 +364,7 @@ Cramer's rule extends to three unknowns, with $3\times3$ determinants in place o
 {{item:p-amc00}}`
     },
     "A2.21.7": {
-      body: String.raw`__Extension.__ A second-pass section: nothing later in this volume depends on it.
+      body: String.raw`__Optional.__ A second-pass section: nothing later in this volume depends on it.
 
 G2.14.6 defined the determinant of a $3\times3$ matrix $M$ with columns $\mathbf a$, $\mathbf b$, $\mathbf c$ as the triple product $\mathbf a\cdot(\mathbf b\times\mathbf c)$: the factor by which $M$ multiplies volumes, with a sign for orientation. Writing out the cross product (G2.14.2) gives the formula in the entries. With $M=\begin{pmatrix}a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3\end{pmatrix}$,
 $$\begin{aligned}\det M&=a_1\begin{vmatrix}b_2&c_2\\b_3&c_3\end{vmatrix}-a_2\begin{vmatrix}b_1&c_1\\b_3&c_3\end{vmatrix}+a_3\begin{vmatrix}b_1&c_1\\b_2&c_2\end{vmatrix}\\&=a_1b_2c_3+a_2b_3c_1+a_3b_1c_2\\&\quad-a_1b_3c_2-a_2b_1c_3-a_3b_2c_1.\end{aligned}$$

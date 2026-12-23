@@ -77,9 +77,9 @@ In {{ref:fig:equi}}, $O$, the midpoint of a side and a vertex form a $30$-$60$-$
 
 {{item:p-place}}
 
-{{item:p-345}}
-
 {{item:p-eq2}}
+
+{{item:p-345}}
 
 {{item:p-59}}
 
@@ -170,9 +170,13 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula.
 
 {{item:p-len}}
 
+{{item:p-col18}}
+
+{{item:p-bm16}}
+
 {{item:p-55}}
 
-{{item:p-col18}}
+{{item:p-pu23}}
 
 {{item:p-54}}
 
@@ -182,9 +186,13 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula.
 
 {{item:p-62x}}
 
+{{item:p-hm7}}
+
 {{item:p-05semi}}
 
 {{item:p-16semi}}
+
+{{item:p-umd22}}
 
 {{item:p-70}}
 
@@ -192,15 +200,7 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula.
 
 {{item:p-65}}
 
-{{item:p-touch}}
-
-{{item:p-hm7}}
-
-{{item:p-bm16}}
-
-{{item:p-umd22}}
-
-{{item:p-pu23}}`
+{{item:p-touch}}`
     },
     "G1.6.3": {
       body: String.raw`A __median__ joins a vertex to the midpoint of the opposite side. In {{ref:fig:cen}} the medians $BE$ and $CF$ meet at $G$. Where on the medians is $G$?
@@ -240,15 +240,19 @@ Do not confuse the centroid with the incenter. The three triangles at $G$ have e
 
 {{item:p-med15}}
 
+{{item:p-umd97}}
+
 {{item:p-68}}
 
 {{item:p-57c}}
 
-{{item:p-umd97}}
-
 {{item:p-67h}}
 
 {{item:p-62c}}
+
+{{item:p-col16}}
+
+{{item:p-pu14}}
 
 {{item:p-65c}}
 
@@ -258,11 +262,7 @@ Do not confuse the centroid with the incenter. The three triangles at $G$ have e
 
 {{item:p-59m}}
 
-{{item:p-col16}}
-
 {{item:p-75}}
-
-{{item:p-pu14}}
 
 {{item:p-umd23}}`
     },
@@ -1252,5 +1252,5 @@ of the area. Heron's formula gives $[ABC]=\sqrt{10\cdot3\cdot2\cdot5}=10\sqrt3$.
     }
   },
   review: { title: "Review Problems", items: ["r-bmt", "r-col14", "r-74", "r-345", "r-smt", "r-64", "r-pascal", "r-17", "r-mbmt", "r-79", "r-chmmc", "r-24", "r-leh21", "r-io"] },
-  challenge: { title: "Challenge Problems", items: ["ch-06", "ch-hm14", "ch-pu16", "ch-hm15", "ch-mbmt", "ch-pu17", "ch-hm11", "ch-leh26"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pu16", "ch-mbmt", "ch-pu17", "ch-06", "ch-hm14", "ch-hm15", "ch-hm11", "ch-leh26"] }
 };

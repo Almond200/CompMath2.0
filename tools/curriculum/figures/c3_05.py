@@ -62,7 +62,7 @@ keep(f)
 col = [1, 2, 1, 3, 4, 2]
 assert all(col[i] != col[(i + 1) % 6] for i in range(6)) and set(col) <= {1, 2, 3, 4}
 f = Fig("ring6", "A ring divided into six sections by six radial segments. The sections, going around, are labeled with the colors 1, 2, 1, 3, 4, 2",
-        "The six sections form a cycle. This coloring uses colors $1,2,1,3,4,2$ in order; neighbours, including the last and the first, differ.",
+        "The six sections form a cycle. This coloring uses colors $1,2,1,3,4,2$ in order; neighbors, including the last and the first, differ.",
         (-2.3, 2.3, -2.3, 2.3), width=220)
 f.circle((0, 0), 1.0); f.circle((0, 0), 2.0)
 for k in range(6):

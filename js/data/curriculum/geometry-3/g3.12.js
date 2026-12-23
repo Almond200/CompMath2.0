@@ -13,11 +13,9 @@ The perpendicular bisectors of $AB$ and $BC$ meet at $O$, so $\angle BDO=\angle 
 
 Every earlier chapter had a heading that named its method. In this chapter the problems carry no such signal. The first task in each is to find what the statement hides: a relation between two quantities that look unrelated, a model in which the problem becomes routine, or a case that a natural argument drops. Section 1 builds a new result from two older ones and then uses the same habit on contest problems. Section 2 combines a planar and a spatial model in one solution. Section 3 studies solutions that stall: it names the obstruction and the change of representation that removes it, and it keeps a record of every case set aside. Section 4 is a timed set, scored first for validity and only then for speed.
 
-### From the earlier chapters
+### What you need
 
 Everything in Chapters G3.1 to G3.11 may be needed, and nothing says which. The results used most often in this chapter are the signed pedal area and Euler's relation (G3.2.2–3), the difference of powers and the radical axis (G3.3.1–2), sines around a vertex and trigonometric Ceva (G3.5.1–3), poles and polars (G3.6.3–4), inversion (G3.9.1–3), the balance certificate (G3.10.2), and the box model and sections of solids (G3.11.3–6).
-
-### What you need
 
 - The median length and Stewart's theorem (G2.5.5), and the power of a point.
 - The pedal area formula $[DEF]_s/[ABC]_s=(R^2-OP^2)/(4R^2)$ (G3.2.3) and $OI^2=R(R-2r)$ (G3.2.2).
@@ -914,6 +912,7 @@ The center is inside the trapezoid, with $r<y<\sqrt{24}-r$. So $k+m+n+p=60+48+3+
     "r-ahsme99": {
       kind: "practice",
       slug: "1999-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`For a regular tetrahedron the circumcenter and incenter coincide, and the circumradius is three times the inradius: $R=3r$, since the center divides each altitude in the ratio $3:1$. Along the line from the center through a face's center, the face is at distance $r$ and the circumsphere at distance $R=3r$. A sphere tangent to the face at its center and to the circumsphere fills the gap of length $2r$, so its radius is $r$ ({{ref:fig:ahsme99}}). The five small spheres, the inscribed one and four of radius $r$, have disjoint interiors, so the probability is
 $$\frac{5r^3}{R^3}=\frac5{27}\approx0.185,$$

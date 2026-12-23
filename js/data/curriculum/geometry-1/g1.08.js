@@ -59,9 +59,9 @@ The second habit also works for a parallelogram $ABCD$: the step from $A$ to $B$
 
 {{item:p-22}}
 
-{{item:p-amc}}
-
 {{item:p-15}}
+
+{{item:p-amc}}
 
 {{item:p-20}}
 
@@ -120,11 +120,13 @@ In steps: if one line goes $a$ to the right and $b$ up, a perpendicular line goe
 
 ### Practice
 
+{{item:p-f07}}
+
+{{item:p-smt}}
+
 {{item:p-52}}
 
 {{item:p-71}}
-
-{{item:p-smt}}
 
 {{item:p-58}}
 
@@ -136,21 +138,19 @@ In steps: if one line goes $a$ to the right and $b$ up, a perpendicular line goe
 
 {{item:p-06}}
 
-{{item:p-04}}
-
 {{item:p-60}}
 
 {{item:p-19}}
 
-{{item:p-f07}}
+{{item:p-04}}
 
 {{item:p-14b}}
 
 {{item:p-rh}}
 
-{{item:p-21}}
-
 {{item:p-74}}
+
+{{item:p-21}}
 
 {{item:p-15t}}`
     },
@@ -202,15 +202,15 @@ For every point $X$ of the axis, $XB=XB'$. So the path has length $AX+XB'$, and 
 
 {{item:p-12}}
 
-{{item:p-195}}
-
 {{item:p-col22}}
+
+{{item:p-05}}
+
+{{item:p-195}}
 
 {{item:p-bmt2}}
 
 {{item:p-198}}
-
-{{item:p-05}}
 
 {{item:p-turn}}
 
@@ -218,9 +218,9 @@ For every point $X$ of the axis, $XB=XB'$. So the path has length $AX+XB'$, and 
 
 {{item:p-mb7}}
 
-{{item:p-bmt21}}
-
 {{item:p-pu15}}
+
+{{item:p-bmt21}}
 
 {{item:p-half}}
 
@@ -255,21 +255,23 @@ Subtracting a vertex is a translation, so it does not change the area. The numbe
 
 ### Practice
 
-{{item:p-01}}
-
 {{item:p-mb16}}
+
+{{item:p-f22}}
+
+{{item:p-01}}
 
 {{item:p-95}}
 
-{{item:p-89}}
-
 {{item:p-umd6}}
+
+{{item:p-89}}
 
 {{item:p-umd5}}
 
-{{item:p-67}}
-
 {{item:p-gm}}
+
+{{item:p-67}}
 
 {{item:p-13}}
 
@@ -277,9 +279,7 @@ Subtracting a vertex is a translation, so it does not change the area. The numbe
 
 {{item:p-64}}
 
-{{item:p-lehpq}}
-
-{{item:p-f22}}`
+{{item:p-lehpq}}`
     },
     "G1.8.5": {
       body: String.raw`Many figures come without axes. You may put them wherever you like, because moving a figure changes no length and no area. Good choices make many coordinates $0$, or make them appear in pairs.
@@ -301,9 +301,15 @@ And before you start, look for a way without coordinates. If similar triangles o
 
 ### Practice
 
-{{item:p-96}}
+{{item:p-rhom}}
 
 {{item:p-22a}}
+
+{{item:p-96}}
+
+{{item:p-04g}}
+
+{{item:p-mb4}}
 
 {{item:p-07w}}
 
@@ -311,17 +317,11 @@ And before you start, look for a way without coordinates. If similar triangles o
 
 {{item:p-00g}}
 
-{{item:p-04g}}
-
-{{item:p-rhom}}
-
 {{item:p-00e}}
-
-{{item:p-03r}}
 
 {{item:p-06w}}
 
-{{item:p-mb4}}
+{{item:p-03r}}
 
 {{item:p-bmt6}}
 
@@ -377,9 +377,9 @@ $$K=I+\frac B2-1.$$
 
 ### Practice
 
-{{item:p-05a}}
-
 {{item:p-58a}}
+
+{{item:p-05a}}
 
 {{item:p-57}}
 
@@ -389,9 +389,9 @@ $$K=I+\frac B2-1.$$
 
 {{item:p-shoe}}
 
-{{item:p-col36}}
-
 {{item:p-pas}}
+
+{{item:p-col36}}
 
 {{item:p-225}}
 
@@ -430,11 +430,11 @@ The perpendicular bisector is an endless line, but the sheet has edges. The crea
 
 {{item:p-cr2}}
 
+{{item:p-19f}}
+
 {{item:p-plane}}
 
 {{item:p-pu9}}
-
-{{item:p-19f}}
 
 {{item:p-03f}}
 

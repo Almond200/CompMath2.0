@@ -157,7 +157,7 @@ With $w/v=\omega^k$, $\omega=e^{2\pi i/1997}$ as in Section C3.6.4, $|1+\omega^k
 
     "rv-necklace": {
       kind: "review", uses: ["C3.7", "C3.8", "C3.11"],
-      problem: String.raw`The eight beads of a necklace are colored red, green and blue so that no two neighbouring beads have the same color. Two necklaces are the same if one can be rotated into the other (not flipped). One of the different necklaces is chosen uniformly at random. What is the probability that exactly four of its beads are red?`,
+      problem: String.raw`The eight beads of a necklace are colored red, green and blue so that no two neighboring beads have the same color. Two necklaces are the same if one can be rotated into the other (not flipped). One of the different necklaces is chosen uniformly at random. What is the probability that exactly four of its beads are red?`,
       answer: "1/6", prompt: "Enter the probability.",
       solution: String.raw`The choice is uniform over necklaces, not over colorings, so both the number of necklaces and the number of necklaces with four red beads are needed ({{go:C3.11:orbitweight|weights for uniform classes}}). Both are orbit counts, so use {{go:C3.7:burnside|Burnside's lemma}} over the $8$ rotations, with the coloring rule handled by {{go:C3.7:quotient|the quotient graph}}.
 
@@ -213,9 +213,9 @@ $$\frac14\left(\frac3{11}+\frac12+\frac1{11}+\frac12\right)=\frac{15}{44}.$$`
     "rv-cmimc17": {
       kind: "review", slug: "2017-cmimc-combinatorics-8", uses: ["C3.10", "C3.1"],
       answer: "35/64", prompt: "Enter the probability.",
-      solution: String.raw`Draw the allowed values as a ladder: the top rail $1,2,\dots,6$, the bottom rail $-1,\dots,-6$, and a rung joining $a$ to $-a$. The process is a walk on the ladder that moves to a uniformly random unvisited neighbour and stops when there is none. Two simplifications come first.
+      solution: String.raw`Draw the allowed values as a ladder: the top rail $1,2,\dots,6$, the bottom rail $-1,\dots,-6$, and a rung joining $a$ to $-a$. The process is a walk on the ladder that moves to a uniformly random unvisited neighbor and stops when there is none. Two simplifications come first.
 
-First, reaching column $6$ is enough. The first arrival at column $6$ comes from column $5$; if it lands on $-6$, the only other neighbour of $-6$ is $6$, which is unvisited, so the walk moves there. So the question is whether the walk reaches column $6$.
+First, reaching column $6$ is enough. The first arrival at column $6$ comes from column $5$; if it lands on $-6$, the only other neighbor of $-6$ is $6$, which is unvisited, so the walk moves there. So the question is whether the walk reaches column $6$.
 
 Second, the walk needs only a small record ({{go:C3.1:record|counting through a record}}). Say the walk is at column $k$ and the other vertex of column $k$ is unvisited, with nothing behind it reachable: call this fresh. Or say it is at column $k$ having run forward along one rail, so the other rail behind it is unvisited: call this a tail.
 

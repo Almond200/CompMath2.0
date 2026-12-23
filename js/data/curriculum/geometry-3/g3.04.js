@@ -318,7 +318,7 @@ Chapter G3.5 handles configurations where no single map fits all the pieces, and
       answer: "B",
       q: String.raw`How many points of the table lie directly under their own copy?`,
       choices: [String.raw`None, because the copy is turned.`, String.raw`Exactly one.`, String.raw`A whole line of points.`, String.raw`It depends on where the copy was printed, and the figure does not settle it.`],
-      solution: String.raw`Exactly one. The copy is the image of the map under a direct similarity with scale $\tfrac12$ and turn $90^\circ$, and such a map has exactly one fixed point unless it is a translation ({{ref:fixed}}). Here the point is $\big(\tfrac{28}5,\tfrac{24}5\big)$, labelled $S$ in {{ref:fig:open}}, and it lies inside the copy.`
+      solution: String.raw`Exactly one. The copy is the image of the map under a direct similarity with scale $\tfrac12$ and turn $90^\circ$, and such a map has exactly one fixed point unless it is a translation ({{ref:fixed}}). Here the point is $\big(\tfrac{28}5,\tfrac{24}5\big)$, labeled $S$ in {{ref:fig:open}}, and it lies inside the copy.`
     },
     "e-map": {
       kind: "example",
@@ -551,7 +551,7 @@ If $n=2m+1$ is odd, the product is $T_nR_{-m}=\sigma R_{n-m}=\sigma R_{m+1}$, an
       problem: String.raw`Let $A=(0,0)$, $B=(4,0)$, $E=(2,2)$, $C=(6,0)$ and $D=(6,4)$. Triangle $CDF$ is similar to triangle $ABE$, with $C,D,F$ matching $A,B,E$, and $F$ lies to the right of line $CD$. Find $F$.`,
       solution: String.raw`The direct map takes $(4,0)$ to $D-C=(0,4)$, so it is a quarter-turn with scale $1$, and it sends $E$ to $C+R_{90^\circ}(2,2)=(4,2)$. That point is on the left of $CD$, so the direct map is the wrong one.
 
-By {{ref:indirect}} the only other similarity is $f\circ\sigma_{AB}$. Reflecting $E$ in $AB$ gives $(2,-2)$, and then $f$ sends it to $(6,0)+R_{90^\circ}(2,-2)=(8,2)$. So $F=(8,2)$, labelled $F$ in {{ref:fig:reflected}}, with $G=(4,2)$ the rejected point. Check: $CF=DF=2\sqrt2=AE=BE$ and $CD=4=AB$.
+By {{ref:indirect}} the only other similarity is $f\circ\sigma_{AB}$. Reflecting $E$ in $AB$ gives $(2,-2)$, and then $f$ sends it to $(6,0)+R_{90^\circ}(2,-2)=(8,2)$. So $F=(8,2)$, labeled $F$ in {{ref:fig:reflected}}, with $G=(4,2)$ the rejected point. Check: $CF=DF=2\sqrt2=AE=BE$ and $CD=4=AB$.
 
 {{fig:reflected}}`
     },
@@ -576,6 +576,7 @@ a homothety with ratio $4$. Its center solves $x=4x+3$ and $y=4y-3$, so it is $(
     },
     "p-fall21": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       slug: "2021-fall-amc-10b-17",
       solution: String.raw`Two reflections in lines through the origin compose to the rotation about the origin by twice the angle from $\ell$ to $m$. Turning $P=(-1,4)$ clockwise by $90^\circ$ gives $(4,1)=P''$, so twice the angle is $-90^\circ$ and $m$ is $\ell$ turned by $-45^\circ$. Line $\ell$ has direction $(1,5)$, and turning it by $-45^\circ$ gives a multiple of $(1+5,\,5-1)=(6,4)$. So $m$ has direction $(3,2)$ and equation $2x-3y=0$, choice (D) ({{ref:fig:fall21}}).
@@ -584,6 +585,7 @@ a homothety with ratio $4$. Its center solves $x=4x+3$ and $y=4y-3$, so it is $(
     },
     "p-amc20": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       slug: "2020-amc-10b-23",
       solution: String.raw`The symmetries of the square split into two sets of four. Call $K$ the identity, the half-turn and the reflections in the two diagonals, and note that the given set is $S=\{L,R,H,V\}$. Composing two members of $S$ gives a member of $K$, and composing a member of $K$ with a member of $S$ gives a member of $S$. (Check one: $L$ then $H$ is a reflection in a diagonal.)
@@ -662,6 +664,7 @@ The homothety about $H$ with ratio $3$ takes the small circle to the large one a
     },
     "p-amc17": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       slug: "2017-amc-12b-24",
       solution: String.raw`Let $x=AB/BC$ and put $B=(0,0)$, $C=(1,0)$, $A=(0,x)$. From $\triangle ABC\sim\triangle BCD$ we get $CD=\tfrac1x$, so $D=\big(1,\tfrac1x\big)$. Triangle $CEB$ matches $ABC$ with the right angle at $E$ and $CE:EB=x$. So $E$ lies on the circle with diameter $BC$, and
@@ -692,6 +695,7 @@ Line $BE$ is $y=-3(x-2)$, and line $DG$ is $y=2+\tfrac x3$. They meet where $6-3
     },
     "r-amc24": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       slug: "2024-amc-12b-19",
       solution: String.raw`Let $O$ be the center and $R=\tfrac{14}{\sqrt3}$ the circumradius. The rotation by $\theta$ takes $A$ to $D$, so the hexagon splits into six triangles at $O$ with angles $\theta$ and $120^\circ-\theta$, each pair repeated three times:
@@ -702,6 +706,7 @@ choice (B).`
     },
     "r-amc20a": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       slug: "2020-amc-12a-24",
       solution: String.raw`Rotate about $A$ by $60^\circ$ so that $B$ goes to $C$, and let $P$ go to $Q$. Then $AQ=AP=1$, so triangle $APQ$ is equilateral and $PQ=1$, and $CQ=BP=\sqrt3$ ({{ref:fig:amc20a}}).
@@ -714,6 +719,7 @@ So $s=\sqrt7$, choice (B).`
     },
     "r-amc06": {
       kind: "practice",
+      prompt: "Enter the letter of your choice.",
       answer: "E",
       slug: "2006-amc-12b-23",
       solution: String.raw`Rotate a quarter-turn about $C$ so that $A$ goes to $B$, and let $P$ go to $Q$. Then $CQ=6$, $PQ=6\sqrt2$ and $BQ=AP=11$ ({{ref:fig:amc06}}).
@@ -866,7 +872,7 @@ Since $961=31^2$ and $31\nmid30240$, the fraction is in lowest terms and $q=961$
       answer: "(1+sqrt(5))/2",
       slug: "2009-hmmt-february-geometry-4",
       hints: [String.raw`Which homothety takes the incircle of $ABCD$ to $\omega$? How do the heights of $M$ and $N'$ above line $AC$ compare?`],
-      solution: String.raw`Let $AB=t$ and $BC=1$. The kite has area $t$ and semiperimeter $t+1$, so its inradius is $\rho=\tfrac t{1+t}$. The circle $\omega$ has radius $1$, the distance from $C$ to $AB$. Both kites are symmetric about $AC$, so the homothety about $A$ with ratio $\tfrac1\rho$ takes $ABCD$ to $AB'C'D'$, its incircle to $\omega$, and $N$ to $N'$. In {{ref:fig:kite}}, $N'$ is labelled $K$.
+      solution: String.raw`Let $AB=t$ and $BC=1$. The kite has area $t$ and semiperimeter $t+1$, so its inradius is $\rho=\tfrac t{1+t}$. The circle $\omega$ has radius $1$, the distance from $C$ to $AB$. Both kites are symmetric about $AC$, so the homothety about $A$ with ratio $\tfrac1\rho$ takes $ABCD$ to $AB'C'D'$, its incircle to $\omega$, and $N$ to $N'$. In {{ref:fig:kite}}, $N'$ is labeled $K$.
 
 {{fig:kite}}
 

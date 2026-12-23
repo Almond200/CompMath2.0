@@ -64,7 +64,7 @@ for m, ds in dead.items():
     for d in ds:
         assert all(pow(d + t * (m // 3), 3, m) != 1 for t in range(3))
         assert len({pow(d + t * (m // 3), 3, m) for t in range(3)}) == 1   # p | j: one cube for all three lifts
-f = Fig("tree", "A tree with four levels, labelled mod 3, mod 9, mod 27 and mod 81. The root 1 has three children 1, 4 and 7. Under mod 27, the child 1 has children 1, 10 and 19, while 4 and 7 have none and are crossed out. Under mod 81, the node 1 has children 1, 28 and 55, while 10 and 19 are crossed out",
+f = Fig("tree", "A tree with four levels, labeled mod 3, mod 9, mod 27 and mod 81. The root 1 has three children 1, 4 and 7. Under mod 27, the child 1 has children 1, 10 and 19, while 4 and 7 have none and are crossed out. Under mod 81, the node 1 has children 1, 28 and 55, while 10 and 19 are crossed out",
         "The solutions of $x^3\\equiv1$: one class at each level lifts to three, all of them solutions, and the other two classes die. Modulo $3^k$ there are always $3$ solutions for $k\\ge2$.",
         (-0.4, 9.6, -0.6, 6.6), width=480)
 Y = {3: 6.0, 9: 4.2, 27: 2.4, 81: 0.6}

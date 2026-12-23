@@ -3,7 +3,7 @@ window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.11"] = {
   title: "Combinatorial Synthesis: Late AIME and Beyond",
   opening: {
-    body: String.raw`The last problems of an AIME rarely ask for one formula. They ask which outcomes are equally likely, which distinctions can be thrown away, and how to be sure the final number is right. This chapter practises those decisions on problems that combine the tools of the volume.
+    body: String.raw`The last problems of an AIME rarely ask for one formula. They ask which outcomes are equally likely, which distinctions can be thrown away, and how to be sure the final number is right. This chapter practices those decisions on problems that combine the tools of the volume.
 
 {{item:e-open}}
 
@@ -115,8 +115,8 @@ The volume review returns to these problems with one change each: sampling a uni
       kind: "example",
       title: "Two devices, one report",
       answer: String.raw`$\frac{15}{64}$ and $\frac3{14}$`,
-      problem: String.raw`Each of six sites on a ring is black ($1$) or white ($0$), and a device reports the number of places where two neighbouring sites are both black. Device $A$ colors the sites by fair coins. Device $B$ picks one of the $14$ rotation classes of colorings uniformly and reports for it. What is the probability that the report is $2$, for each device?`,
-      solution: String.raw`__Device A.__ The colorings with exactly two black neighbouring pairs number $15$: $000111$ and $010111$ with their $6$ rotations each, and $011011$ with its $3$. So $P=\frac{15}{64}$.
+      problem: String.raw`Each of six sites on a ring is black ($1$) or white ($0$), and a device reports the number of places where two neighboring sites are both black. Device $A$ colors the sites by fair coins. Device $B$ picks one of the $14$ rotation classes of colorings uniformly and reports for it. What is the probability that the report is $2$, for each device?`,
+      solution: String.raw`__Device A.__ The colorings with exactly two black neighboring pairs number $15$: $000111$ and $010111$ with their $6$ rotations each, and $011011$ with its $3$. So $P=\frac{15}{64}$.
 
 __Device B.__ Those $15$ colorings form $3$ of the $14$ classes, so $P=\frac3{14}$ ({{ref:fig:rings}}).
 
@@ -128,7 +128,7 @@ The answers are $\boxed{\frac{15}{64}\text{ and }\frac3{14}}$. Neither is "the" 
       kind: "checkpoint",
       answer: "5/14",
       q: String.raw`With device $B$ of {{ref:e-open}}, what is the probability that the report is $0$?`,
-      solution: String.raw`No two black neighbours: the classes of $000000$, $000001$, $000101$, $001001$ and $010101$. So $P=\boxed{\frac5{14}}$, against $\frac{18}{64}$ for device $A$.`
+      solution: String.raw`No two black neighbors: the classes of $000000$, $000001$, $000101$, $001001$ and $010101$. So $P=\boxed{\frac5{14}}$, against $\frac{18}{64}$ for device $A$.`
     },
     "e-weight": {
       kind: "example",
@@ -155,14 +155,14 @@ The answers are $\boxed{\frac{15}{64}\text{ and }\frac3{14}}$. Neither is "the" 
       kind: "practice",
       title: "Counting by a trace",
       answer: "18",
-      problem: String.raw`Let $T=\begin{pmatrix}1&1\\1&y\end{pmatrix}$, with rows and columns indexed by the previous and the next bit. The trace of $T^6$ is $y^6+6y^4+6y^3+15y^2+18y+18$. How many of the $64$ colorings of {{ref:e-open}} have exactly one pair of black neighbours?`,
-      solution: String.raw`A closed walk of length $6$ through the states $0,1$ is a ring coloring, and the entry $y$ marks each step from $1$ to $1$, that is, each black neighbouring pair. So the coefficient of $y^k$ in the trace counts the colorings with exactly $k$ pairs: $\boxed{18}$ for $k=1$, and $15$ for $k=2$, as in {{ref:e-open}} (C3.5.3, C3.5.5).`
+      problem: String.raw`Let $T=\begin{pmatrix}1&1\\1&y\end{pmatrix}$, with rows and columns indexed by the previous and the next bit. The trace of $T^6$ is $y^6+6y^4+6y^3+15y^2+18y+18$. How many of the $64$ colorings of {{ref:e-open}} have exactly one pair of black neighbors?`,
+      solution: String.raw`A closed walk of length $6$ through the states $0,1$ is a ring coloring, and the entry $y$ marks each step from $1$ to $1$, that is, each black neighboring pair. So the coefficient of $y^k$ in the trace counts the colorings with exactly $k$ pairs: $\boxed{18}$ for $k=1$, and $15$ for $k=2$, as in {{ref:e-open}} (C3.5.3, C3.5.5).`
     },
     "e-period": {
       kind: "example",
       title: "Classes by least period",
       answer: "3",
-      problem: String.raw`Count the rotation classes of {{ref:e-open}} with exactly two black neighbouring pairs by least period.`,
+      problem: String.raw`Count the rotation classes of {{ref:e-open}} with exactly two black neighboring pairs by least period.`,
       solution: String.raw`By {{ref:scale}}, a class of least period $d$ has two pairs exactly when its block has $\frac d6\cdot2$ pairs around its own ring.
 
 - $d=6$: of the $15$ colorings, those of smaller period are the $3$ rotations of $011011$, so $12$ are primitive: $\frac{12}6=2$ classes.
@@ -175,7 +175,7 @@ In all $\boxed3$ classes.`
       kind: "example",
       title: "An even number of pairs",
       answer: "10",
-      problem: String.raw`How many rotation classes of colorings of a ring of $6$ sites have an even number of black neighbouring pairs?`,
+      problem: String.raw`How many rotation classes of colorings of a ring of $6$ sites have an even number of black neighboring pairs?`,
       solution: String.raw`__By least period.__ For $d=1$: $000000$ and $111111$ have $0$ and $6$ pairs, both even: $2$ classes. For $d=2$: $010101$ has $3\cdot0=0$: $1$ class. For $d=3$: any block gives $2s_3$, which is even: the $2$ classes of $001001$ and $011011$. For $d=6$: the colorings with an even count number $18+15+6+1=40$ (from {{ref:p-trace}}); taking away the $2+2+6=10$ of smaller period leaves $30$ primitive ones, $\frac{30}6=5$ classes. In all $2+1+2+5=\boxed{10}$.
 
 __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $2$ constant colorings; by $2$ or $4$, the $4$ colorings of period $2$, all even; by $3$, the $8$ colorings of period $3$, all even since their count is $2s_3$. The average is $\frac{40+2\cdot2+2\cdot4+8}6=10$.`
@@ -183,7 +183,7 @@ __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $
     "c-period": {
       kind: "checkpoint",
       answer: "1",
-      q: String.raw`Among the rotation classes of $8$-site rings, how many classes of least period $4$ have exactly two black neighbouring pairs?`,
+      q: String.raw`Among the rotation classes of $8$-site rings, how many classes of least period $4$ have exactly two black neighboring pairs?`,
       solution: String.raw`By {{ref:scale}} the block needs exactly one pair around a ring of $4$: the blocks $0011$, $0110$, $1100$, $1001$, which are rotations of one another and form $\boxed1$ class.`
     },
     "p-mod": {
@@ -191,7 +191,7 @@ __By fixed colorings.__ The rotation by $0$ fixes all $40$; by $1$ or $5$, the $
       title: "A multiple of four",
       answer: "13",
       hints: [String.raw`For each least period $d$ of $8$, the count is $\frac8d$ times the block's count. Which periods make the count a multiple of $4$ automatically?`],
-      problem: String.raw`How many rotation classes of colorings of a ring of $8$ sites have a number of black neighbouring pairs that is a multiple of $4$?`,
+      problem: String.raw`How many rotation classes of colorings of a ring of $8$ sites have a number of black neighboring pairs that is a multiple of $4$?`,
       solution: String.raw`By {{ref:scale}}, a class of least period $d$ has count $\frac8ds_d$.
 
 - $d=1$: $0$ and $8$ pairs, both multiples of $4$: $2$ classes.
@@ -275,7 +275,7 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
       kind: "practice",
       title: "Five beads",
       answer: "1/4",
-      problem: String.raw`Five beads on a ring are black or white, and a rotation class is chosen uniformly. What is the probability of exactly one pair of black neighbours?`,
+      problem: String.raw`Five beads on a ring are black or white, and a rotation class is chosen uniformly. What is the probability of exactly one pair of black neighbors?`,
       solution: String.raw`There are $\frac{2^5+4\cdot2}5=8$ classes. Exactly one pair: $00011$ and $01011$, $2$ classes; so $P=\frac28=\boxed{\frac14}$. With fair coins it is $\frac{10}{32}$.`
     },
     "r-modp": {
@@ -287,9 +287,9 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
     },
     "r-trace": {
       kind: "practice",
-      title: "No two black neighbours",
+      title: "No two black neighbors",
       answer: "18",
-      problem: String.raw`How many of the $64$ colorings of a ring of $6$ sites have no two black neighbours?`,
+      problem: String.raw`How many of the $64$ colorings of a ring of $6$ sites have no two black neighbors?`,
       solution: String.raw`The constant term of the trace in {{ref:p-trace}}: $\boxed{18}$, the Lucas number $L_6$.`
     },
     "h-eight": {
@@ -297,7 +297,7 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
       title: "Eight beads",
       answer: "2/9",
       hints: [String.raw`By {{ref:scale}}, which least periods can give exactly two pairs?`],
-      problem: String.raw`Eight beads on a ring are black or white, and one of the $36$ rotation classes is chosen uniformly. What is the probability of exactly two pairs of black neighbours? (With fair coins it is $\frac{60}{256}=\frac{15}{64}$.)`,
+      problem: String.raw`Eight beads on a ring are black or white, and one of the $36$ rotation classes is chosen uniformly. What is the probability of exactly two pairs of black neighbors? (With fair coins it is $\frac{60}{256}=\frac{15}{64}$.)`,
       solution: String.raw`By {{ref:scale}}, period $4$ needs blocks with one pair around a ring of $4$: the one class of $0011$, whose $4$ rotations have period $4$ as words of length $8$. Periods $2$ and $1$ would need $\frac12$ and $\frac14$ of a pair. The other $60-4=56$ colorings are primitive: $7$ classes. So $8$ classes of the $36$, and $P=\frac8{36}=\boxed{\frac29}$.`
     },
     "h-aime01": {

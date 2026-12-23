@@ -242,7 +242,7 @@ The last fact turns a question about a chord into a question about one angle, wh
 {{item:p-near}}`
     },
     "G2.11.7": {
-      body: String.raw`This section is an extension. In space, the same idea gives two coordinate systems.
+      body: String.raw`__Optional.__ This section is an extension. In space, the same idea gives two coordinate systems.
 
 __Cylindrical coordinates__ $(r,\theta,z)$ keep the height $z$ and describe the shadow in the $xy$-plane in polar form: $x=r\cos\theta$, $y=r\sin\theta$, $z=z$. The equation $r=c$ is a cylinder about the $z$-axis, $\theta=c$ a half-plane bounded by the axis, and $z=c$ a horizontal plane.
 
@@ -270,7 +270,7 @@ the __dot product__ of the two points divided by $\rho^2$ (Chapter G2.13 develop
 {{item:p-cone}}`
     },
     "G2.11.8": {
-      body: String.raw`This section is a second pass, on two points that Sections G2.11.4 and G2.11.6 left open: distances when radii may be negative, and exact areas of regions bounded by polar curves.
+      body: String.raw`__Optional.__ This section is a second pass, on two points that Sections G2.11.4 and G2.11.6 left open: distances when radii may be negative, and exact areas of regions bounded by polar curves.
 
 ### Distance with signed radii
 

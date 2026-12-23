@@ -9,7 +9,7 @@ window.MATH_CURRICULUM["combinatorics-3/C3.9"] = {
 
 {{item:c-open}}
 
-Section 1 turns every report into a likelihood by counting the histories that produce it. Section 2 studies draws without replacement through the ratio of neighbouring probabilities. Section 3 finds the distribution of the $k$th smallest of a random sample, Section 4 measures continuous choices that are not uniform, and Section 5 conditions a random process on a partial record.
+Section 1 turns every report into a likelihood by counting the histories that produce it. Section 2 studies draws without replacement through the ratio of neighboring probabilities. Section 3 finds the distribution of the $k$th smallest of a random sample, Section 4 measures continuous choices that are not uniform, and Section 5 conditions a random process on a partial record.
 
 ### What you need
 
@@ -67,12 +67,12 @@ So the two models agree only when all classes have the same size. Rotation class
 
 An urn holds $N$ balls, $K$ of them red. Draw $n$ without replacement, and let $p_k$ be the probability of exactly $k$ red:
 $$p_k=\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}.$$
-This is the __hypergeometric__ distribution of C2.9.2. Its terms are awkward to compare directly, but neighbouring terms have a simple ratio.
+This is the __hypergeometric__ distribution of C2.9.2. Its terms are awkward to compare directly, but neighboring terms have a simple ratio.
 
-:::theorem ratio | The ratio of neighbours | the mode is the floor of (n+1)(K+1)/(N+2)
+:::theorem ratio | The ratio of neighbors | the mode is the floor of (n+1)(K+1)/(N+2)
 When $p_k$ and $p_{k+1}$ are both positive,
 $$\frac{p_{k+1}}{p_k}=\frac{(K-k)(n-k)}{(k+1)(N-K-n+k+1)},$$
-and $p_{k+1}\ge p_k$ exactly when $(k+1)(N+2)\le(K+1)(n+1)$. So the probabilities rise and then fall, the largest is at $k=\left\lfloor\frac{(K+1)(n+1)}{N+2}\right\rfloor$, and two neighbours tie for the largest exactly when $\frac{(K+1)(n+1)}{N+2}$ is a whole number.
+and $p_{k+1}\ge p_k$ exactly when $(k+1)(N+2)\le(K+1)(n+1)$. So the probabilities rise and then fall, the largest is at $k=\left\lfloor\frac{(K+1)(n+1)}{N+2}\right\rfloor$, and two neighbors tie for the largest exactly when $\frac{(K+1)(n+1)}{N+2}$ is a whole number.
 :::
 
 __Proof.__ Cancel the factorials: $\binom K{k+1}=\binom Kk\frac{K-k}{k+1}$ and $\binom{N-K}{n-k-1}=\binom{N-K}{n-k}\frac{n-k}{N-K-n+k+1}$. Then
@@ -197,7 +197,7 @@ A __fixed observation time__ and a __first occurrence__ are different questions.
 
 - __Reports.__ The likelihood belongs to the mechanism: count the histories that produce the exact report. Equal likelihoods cancel; a report with likelihood $0$ under every state is impossible.
 - __Classes.__ A uniform object lands in a class in proportion to its size; a uniform class does not.
-- __Draws without replacement.__ The ratio of neighbours finds the mode, ties and unknown populations, once both terms are known to be positive.
+- __Draws without replacement.__ The ratio of neighbors finds the mode, ties and unknown populations, once both terms are known to be positive.
 - __Order statistics.__ Split at the chosen value; the gaps are exchangeable, so $E[x_k]=\frac{k(n+1)}{j+1}$; with replacement, count "at most $m$" and subtract.
 - __Area.__ Ordered pairs are uniform on a triangle; a two-stage choice is not uniform and needs weights.
 - __Processes.__ Carry the weights of the compatible histories and divide once; a first occurrence depends on overlaps, a fixed-time count does not.
@@ -486,7 +486,7 @@ __Divide at the end.__ By {{ref:hist}}, given the record, $P(A=a)$ is proportion
     "c-told": {
       kind: "checkpoint",
       answer: "9/10",
-      q: String.raw`Five fair coins are flipped in a row, and you are told that exactly $3$ came up heads. What is the probability that some two neighbouring coins are both heads?`,
+      q: String.raw`Five fair coins are flipped in a row, and you are told that exactly $3$ came up heads. What is the probability that some two neighboring coins are both heads?`,
       solution: String.raw`The $\binom53=10$ placements of the heads are equally likely given the record, and only $HTHTH$ has no two heads together. So $P=\boxed{\frac9{10}}$.`
     },
     "e-overlap": {

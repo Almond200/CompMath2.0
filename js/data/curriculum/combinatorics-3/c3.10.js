@@ -381,7 +381,7 @@ which reduces to $\boxed{\frac{3438011713540}{309339539149}}$. The ties must sta
       title: "The spread of HH",
       answer: "43/16",
       problem: String.raw`A fair coin is flipped $10$ times, and $X$ counts the positions $i\le9$ at which flips $i$ and $i+1$ are both heads. Find $\operatorname{Var}X$.`,
-      solution: String.raw`Each of the $9$ indicators has variance $\frac14\cdot\frac34=\frac3{16}$. Neighbouring indicators share a flip: both happen with probability $\frac18$, so their covariance is $\frac18-\frac1{16}=\frac1{16}$; indicators further apart are independent. There are $8$ neighbouring pairs, so by {{ref:variance}}
+      solution: String.raw`Each of the $9$ indicators has variance $\frac14\cdot\frac34=\frac3{16}$. Neighboring indicators share a flip: both happen with probability $\frac18$, so their covariance is $\frac18-\frac1{16}=\frac1{16}$; indicators further apart are independent. There are $8$ neighboring pairs, so by {{ref:variance}}
 $$\operatorname{Var}X=9\cdot\frac3{16}+2\cdot8\cdot\frac1{16}=\boxed{\frac{43}{16}}.$$`
     },
     "p-mixvar": {
@@ -455,7 +455,7 @@ So $h_1=\frac13+\frac13+\frac14h_1$ and $h_1=\frac89$. The answer is $\frac{h_1}
     },
     "e-ruin": {
       kind: "example",
-      title: "A favourable walk",
+      title: "A favorable walk",
       answer: "4/5",
       problem: String.raw`A walk on $0,1,2,3,4$ starts at $2$, steps up with probability $\frac23$ and down with probability $\frac13$, and stops at $0$ or $4$. What is the probability of reaching $4$?`,
       solution: String.raw`By {{ref:ruin}} with $r=\frac12$: $w_2=\dfrac{1-\frac14}{1-\frac1{16}}=\boxed{\frac45}$.`
@@ -572,7 +572,7 @@ The objective matters. Without a cost, $A$ is better. If instead the goal is to 
       title: "Returning to a corner",
       answer: "8",
       problem: String.raw`A walker on the corners of a cube moves each second along a random edge. What is the expected time to return to the starting corner?`,
-      solution: String.raw`Each corner can be reached from each other, and each corner is entered from its $3$ neighbours with probability $\frac13$ each, so the probabilities of arriving at it add up to $1$. By {{ref:visits}}, the expected return time is the number of corners, $\boxed8$.
+      solution: String.raw`Each corner can be reached from each other, and each corner is entered from its $3$ neighbors with probability $\frac13$ each, so the probabilities of arriving at it add up to $1$. By {{ref:visits}}, the expected return time is the number of corners, $\boxed8$.
 
 {{fig:cube}}`
     },
@@ -628,7 +628,7 @@ Here stopping is an action that changes what we receive, unlike a guess, and it 
       title: "Couples at a round table",
       answer: "10/9",
       problem: String.raw`Five couples sit at random around a round table of $10$ seats. What is the expected number of couples sitting side by side?`,
-      solution: String.raw`Each person has $2$ neighbours among the $9$ others, so a couple sits together with probability $\frac29$. By {{ref:indicators}}, $5\cdot\frac29=\boxed{\frac{10}9}$. {{ref:fig:couples}} shows one seating.
+      solution: String.raw`Each person has $2$ neighbors among the $9$ others, so a couple sits together with probability $\frac29$. By {{ref:indicators}}, $5\cdot\frac29=\boxed{\frac{10}9}$. {{ref:fig:couples}} shows one seating.
 
 {{fig:couples}}`
     },
@@ -641,7 +641,7 @@ Here stopping is an action that changes what we receive, unlike a guess, and it 
     },
     "r-ruin": {
       kind: "practice",
-      title: "An unfavourable walk",
+      title: "An unfavorable walk",
       answer: "1/5",
       problem: String.raw`A walk on $0,1,2,3,4$ starts at $2$, steps up with probability $\frac13$, and stops at $0$ or $4$. What is the probability of reaching $4$?`,
       solution: String.raw`By {{ref:ruin}} with $r=2$: $w_2=\frac{1-4}{1-16}=\boxed{\frac15}$.`

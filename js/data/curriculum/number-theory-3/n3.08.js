@@ -17,11 +17,9 @@ The units column fixes the outer pair at once, and the thousands column then nee
 
 Section 1 sets up the column equations and the bounds on carries for any number of summands. Section 2 applies them to a numeral added to its reversal, where columns come in pairs with equal digit sums and the middle column needs its own test. Section 3 sums the column equations into statements about digit sums and alternating sums. Section 4 turns to the digits of a repeating block, where moving a digit from one end to the other is a multiplication. Section 5 counts numerals under a divisibility condition by keeping a running remainder. Section 6 treats the base itself as unknown.
 
-### From the earlier chapters
+### What you need
 
 The chapter uses numerals as polynomials in the base, digit-sum tests and decimal periods (N2.10.1–3), the carries of N2.5.3, and the Möbius inversion of N3.4.4.
-
-### What you need
 
 - The numeral $\left(d_k\dots d_1d_0\right)_b$ has the value $d_kb^k+\dots+d_1b+d_0$ (N2.10.2).
 - $n\equiv S(n)\pmod9$ and $n\equiv A(n)\pmod{11}$, where $S(n)$ is the digit sum and $A(n)=d_0-d_1+d_2-\cdots$ the alternating digit sum (N2.10.2).
@@ -394,6 +392,7 @@ The ordered pairs of even digits with sum $12$ are $(4,8),(6,6),(8,4)$. They are
     "p-amc18": {
       kind: "practice",
       slug: "2018-amc-10a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__Numerals as polynomials.__ Let $R=\frac{10^n-1}9=11\dots1$ ($n$ ones). Then $A_n=aR$, $B_n=bR$, and
 $$C_n=c\cdot\frac{10^{2n}-1}9=cR\left(10^n+1\right)=cR(9R+2).$$
@@ -546,6 +545,7 @@ __The bound on $C$.__ $9C-2\le1999$ means $C\le222$. With the value $2$, there a
     "p-amc07": {
       kind: "practice",
       slug: "2007-amc-10a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "D",
       solution: String.raw`__Modulo $9$.__ $n$, $S(n)$ and $S(S(n))$ are all congruent modulo $9$, so $3n\equiv2007\equiv0\pmod9$ and $3\mid n$.
 
@@ -767,6 +767,7 @@ __Base 10.__ Of those below $1000$, only $585$ is a palindrome in base $10$. So 
     "p-ahsme67": {
       kind: "practice",
       slug: "1967-ahsme-16",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`__The base.__ $(b+2)(b+5)(b+6)=b^3+13b^2+52b+60$ must equal $3b^3+b^2+4b+6$. Reducing modulo $b$ (part 3 of {{ref:base}} with $c=0$) gives $60\equiv6$, so $b\mid54$. The digit $6$ needs $b\ge7$, so $b\in\{9,18,27,54\}$, and the equation $2b^3-12b^2-48b-54=0$, or $b^3-6b^2-24b-27=0$, holds at $b=9$: $729-486-216-27=0$. The other three candidates fail: for $b\ge18$, $b^3-6b^2-24b-27=b\left(b(b-6)-24\right)-27\ge18(18\cdot12-24)-27>0$.
 
@@ -866,6 +867,7 @@ Each of the $3$ choices of the units set fixes the tens set, and the three digit
     "h-ahsme85": {
       kind: "practice",
       slug: "1985-ahsme-29",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       hints: [String.raw`Can you write $9ab$ with a factor $10^{1985}-1$? What does multiplying by $99$ or $999$ do to a short number?`],
       solution: String.raw`__A lemma.__ If $0<X<10^n$, then

@@ -10,9 +10,9 @@ window.MATH_CURRICULUM["combinatorics-1/C1.3"] = {
 
 {{fig:rows}}
 
-We list all orders and shade the good ones ({{ref:fig:rows}}). There are $12$ of them, exactly half. Is it always half? With more friends there are more seats far away from Ben, so it shouldn't be.
+We list all orders and shade the good ones ({{ref:fig:rows}}). There are $12$ of them, exactly half. Is it always half? With more friends there are more seats far away from Ben, so it should not be.
 
-A list with $24$ rows is fine, but for eight friends there are $40320$ orders. So we need a way to build only the good ones. For Ana and Ben there is a simple idea: they hold hands and move around as one person. For two people who don't want to sit together, the idea is a different one. And if people sit around a table, there's no first seat at all, so even the count without any rule changes.
+A list with $24$ rows is fine, but for eight friends there are $40320$ orders. So we need a way to build only the good ones. For Ana and Ben there is a simple idea: they hold hands and move around as one person. For two people who do not want to sit together, the idea is a different one. And if people sit around a table, there is no first seat at all, so even the count without any rule changes.
 
 In this chapter the objects are arranged or distributed under rules. For each rule we look for a construction that makes every allowed outcome exactly once. If no such construction is in sight, we count what is forbidden and take it away.
 
@@ -43,7 +43,7 @@ Two objects that must not be neighbors can be treated with a complement: all row
 
 {{item:ex-20a8}}
 
-For two objects both ways are short. For three or more objects the first one gets into trouble. "All three together" isn't the opposite of "no two together", because two of them could be neighbors and the third one far away. The gaps work for any number of objects.
+For two objects both ways are short. For three or more objects the first one gets into trouble. "All three together" is not the opposite of "no two together", because two of them could be neighbors and the third one far away. The gaps work for any number of objects.
 
 {{fig:gaps}}
 
@@ -124,7 +124,7 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 In a row there would be $6!=720$. Now we read the names around the table clockwise. We can start with any of the six people, so one seating gives six different rows ({{ref:fig:ring}}). Each row belongs to one seating, and each seating gives exactly $6$ rows, because the six people are different. So there are $\frac{720}6=120$ seatings.
 
-There is a second way, and it's often better. Ana sits down first. All chairs are alike, so it doesn't matter where she sits. From her place we can number the other chairs $1$ to $5$ clockwise. They are different now, and the five others take them in $5!=120$ ways.
+There is a second way, and it is often better. Ana sits down first. All chairs are alike, so it does not matter where she sits. From her place we can number the other chairs $1$ to $5$ clockwise. They are different now, and the five others take them in $5!=120$ ways.
 
 :::theorem thm-ring | Seatings around a circle | the count of circular seatings
 $n$ different objects can be arranged around a circle in
@@ -145,7 +145,7 @@ We must read the problem carefully here.
 
 ### When some objects are equal
 
-We divided by $n$ because each seating gave $n$ different rows. With equal objects this can fail. Take two red and two blue plates around a table. There are $\binom42=6$ rows, and $\frac64$ isn't even an integer. The ring in which the colors alternate gives only $2$ rows, RBRB and BRBR. The ring with the red plates side by side gives $4$ rows. So there are $2$ rings, and we find them by looking at the possible distances, not by a division.
+We divided by $n$ because each seating gave $n$ different rows. With equal objects this can fail. Take two red and two blue plates around a table. There are $\binom42=6$ rows, and $\frac64$ is not even an integer. The ring in which the colors alternate gives only $2$ rows, RBRB and BRBR. The ring with the red plates side by side gives $4$ rows. So there are $2$ rings, and we find them by looking at the possible distances, not by a division.
 
 {{item:ex-20}}
 
@@ -178,7 +178,7 @@ We divided by $n$ because each seating gave $n$ different rows. With equal objec
     "C1.3.3": {
       body: String.raw`Five equal coins are put into three different boxes A, B and C. Boxes may stay empty. How many ways are there? The coins are all alike, so only the numbers in the boxes count: we look for lists $(a,b,c)$ of numbers $0,1,2,\dots$ with $a+b+c=5$.
 
-If $a=5$ there is $1$ way for $b$ and $c$, if $a=4$ there are $2$, and so on, down to $6$ ways for $a=0$. The sum is $1+2+3+4+5+6=21$. For four or five boxes this gets long. But $21=\binom72$, and that isn't an accident.
+If $a=5$ there is $1$ way for $b$ and $c$, if $a=4$ there are $2$, and so on, down to $6$ ways for $a=0$. The sum is $1+2+3+4+5+6=21$. For four or five boxes this gets long. But $21=\binom72$, and that is not an accident.
 
 {{fig:bars}}
 
@@ -265,13 +265,13 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 {{item:c-25}}`
     },
     "C1.3.4": {
-      body: String.raw`"At least one" often means many cases. The opposite, "none", is a single case. So we count everything and take away what we don't want.
+      body: String.raw`"At least one" often means many cases. The opposite, "none", is a single case. So we count everything and take away what we do not want.
 
 {{item:ex-18}}
 
 ### Two things that can go wrong
 
-Now there are two kinds of bad outcomes. How many numbers from $1$ to $30$ aren't divisible by $2$ or by $5$, so by neither of them? There are $15$ even numbers and $6$ multiples of $5$. If we take both away we get $30-15-6=9$. But counting on our fingers gives $1,3,7,9,11,13,17,19,21,23,27,29$, which are $12$ numbers. What happened? The numbers $10$, $20$ and $30$ belong to both kinds. We took them away twice, so we have to give them back once: $9+3=12$.
+Now there are two kinds of bad outcomes. How many numbers from $1$ to $30$ are not divisible by $2$ or by $5$, so by neither of them? There are $15$ even numbers and $6$ multiples of $5$. If we take both away we get $30-15-6=9$. But counting on our fingers gives $1,3,7,9,11,13,17,19,21,23,27,29$, which are $12$ numbers. What happened? The numbers $10$, $20$ and $30$ belong to both kinds. We took them away twice, so we have to give them back once: $9+3=12$.
 
 {{fig:twice}}
 
@@ -379,7 +379,7 @@ If different objects go to different groups and no group may stay empty, we take
 {{item:pf-two}}`
     },
     "C1.3.5": {
-      body: String.raw`We have four tools now: blocks, gaps, stars and bars, and the complement. A problem doesn't tell us which one to use. Before we begin, we ask three questions.
+      body: String.raw`We have four tools now: blocks, gaps, stars and bars, and the complement. A problem does not tell us which one to use. Before we begin, we ask three questions.
 
 - __Are the objects different or equal?__ Different objects can be exchanged, and that gives a new outcome.
 - __Are the places different or equal?__ Chairs in a row are different. Chairs around a table without numbers are not.
@@ -435,7 +435,7 @@ Stars and bars needs boxes that can be told apart. If the boxes are equal, only 
 
 - Objects that must be together form a block. We arrange the blocks and then the inside of each block.
 - Objects that must be apart go into different gaps of the others. For places this gives $\binom{n-k+1}k$ choices without neighbors ({{ref:thm-gap}}).
-- Around a circle there are $(n-1)!$ seatings of $n$ different objects, if rotations count as the same ({{ref:thm-ring}}). With numbered chairs there are $n!$. With equal objects we don't divide, but list the possible shapes.
+- Around a circle there are $(n-1)!$ seatings of $n$ different objects, if rotations count as the same ({{ref:thm-ring}}). With numbered chairs there are $n!$. With equal objects we do not divide, but list the possible shapes.
 - $n$ equal objects go into $k$ different boxes in $\binom{n+k-1}{k-1}$ ways ({{ref:thm-bars}}), and in $\binom{n-1}{k-1}$ ways if no box is empty ({{ref:thm-pos}}).
 - A lower bound is shifted away. An upper bound is handled by taking away the bad lists.
 - If two things can go wrong, we subtract both and give back the outcomes in which both go wrong ({{ref:thm-two}}).
@@ -468,7 +468,7 @@ The numbers $\binom nk$ have appeared in every section. In Chapter C1.4 we look 
       q: String.raw`Five friends sit in a row. In how many orders are Ana and Ben next to each other?`,
       choices: [String.raw`$60$`, String.raw`$48$`, String.raw`$24$`, String.raw`$96$`],
       answer: "B",
-      solution: String.raw`There are $4$ pairs of neighboring seats, Ana and Ben can take them in $2$ orders, and the other three friends fill the remaining seats in $3!=6$ ways: $4\cdot2\cdot6=48$. That's less than half of $120$, so $60$ is wrong. The answer $24$ forgets that Ana can sit on either side of Ben.`
+      solution: String.raw`There are $4$ pairs of neighboring seats, Ana and Ben can take them in $2$ orders, and the other three friends fill the remaining seats in $3!=6$ ways: $4\cdot2\cdot6=48$. That is less than half of $120$, so $60$ is wrong. The answer $24$ forgets that Ana can sit on either side of Ben.`
     },
     "ex-18a8": {
       kind: "example", slug: "2018-amc-8-16",
@@ -516,7 +516,7 @@ The empty set belongs to the count, since it has no two consecutive elements.`
     },
     "a-26": {
       kind: "practice", slug: "2026-bmmt-individual-5", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`The two Ms form a block. The block, B and T can be arranged in $3!=6$ ways. The Ms are equal, so there's only one order inside the block.`
+      solution: String.raw`The two Ms form a block. The block, B and T can be arranged in $3!=6$ ways. The Ms are equal, so there is only one order inside the block.`
     },
     "a-16": {
       kind: "practice", slug: "2016-bmmt-individual-10", answer: "120", prompt: "Enter a number.",
@@ -537,7 +537,7 @@ $$\begin{aligned}&\tbinom80+\tbinom71+\tbinom62+\tbinom53+\tbinom44\\&=1+7+15+10
     },
     "a-18c": {
       kind: "practice", slug: "2018-calgary-junior-math-contest-3", answer: "8", prompt: "Enter a number.",
-      solution: String.raw`If the brothers aren't neighbors and the sisters aren't neighbors, a sister stands between the brothers. The possible patterns are BSBS and SBSB. (In BSSB the sisters are neighbors.) In each pattern the brothers can be placed in $2$ ways and the sisters in $2$ ways. So there are $8$.`
+      solution: String.raw`If the brothers are not neighbors and the sisters are not neighbors, a sister stands between the brothers. The possible patterns are BSBS and SBSB. (In BSSB the sisters are neighbors.) In each pattern the brothers can be placed in $2$ ways and the sisters in $2$ ways. So there are $8$.`
     },
     "a-19s": {
       kind: "practice", slug: "2019-smt-general-8", answer: "12", prompt: "Enter a number.",
@@ -601,8 +601,8 @@ $$1+9+28+35+15+1=89.$$`
     },
     "a-21": {
       kind: "practice", slug: "2021-cmimc-combinatorics-and-computer-science-division-1-1", answer: "990", prompt: "Enter a number.",
-      hints: [String.raw`The five chosen numbers fall into groups of consecutive numbers. How many groups are there?`, String.raw`The ten numbers that aren't chosen make gaps. What goes into a gap?`],
-      solution: String.raw`Two of the four differences are $1$, so the five balls form exactly $3$ groups of consecutive numbers. The $10$ balls that weren't picked make $11$ gaps, and the groups go into three different gaps: $\binom{11}3=165$ ways. The sizes of the groups, from left to right, are three positive numbers with sum $5$: $1,1,3$ in $3$ orders and $1,2,2$ in $3$ orders. So there are $165\cdot6=990$ selections.`
+      hints: [String.raw`The five chosen numbers fall into groups of consecutive numbers. How many groups are there?`, String.raw`The ten numbers that are not chosen make gaps. What goes into a gap?`],
+      solution: String.raw`Two of the four differences are $1$, so the five balls form exactly $3$ groups of consecutive numbers. The $10$ balls that were not picked make $11$ gaps, and the groups go into three different gaps: $\binom{11}3=165$ ways. The sizes of the groups, from left to right, are three positive numbers with sum $5$: $1,1,3$ in $3$ orders and $1,2,2$ in $3$ orders. So there are $165\cdot6=990$ selections.`
     },
     "pf-gap": {
       kind: "practice", proof: true,
@@ -615,9 +615,9 @@ Back again: from any such set we get $a_i=b_i+2(i-1)$. These numbers lie between
       kind: "example",
       title: "Together and apart at a round table",
       problem: String.raw`Six friends sit around a round table, and rotations count as the same. In how many seatings are Ana and Ben neighbors? In how many are they not neighbors?`,
-      solution: String.raw`Ana sits down first and numbers the other chairs $1$ to $5$ clockwise. Ben is her neighbor on chair $1$ or on chair $5$. That's $2$ ways, and the others take the four remaining chairs in $4!=24$ ways. So they are neighbors in $48$ seatings.
+      solution: String.raw`Ana sits down first and numbers the other chairs $1$ to $5$ clockwise. Ben is her neighbor on chair $1$ or on chair $5$. That is $2$ ways, and the others take the four remaining chairs in $4!=24$ ways. So they are neighbors in $48$ seatings.
 
-If they aren't neighbors, Ben sits on chair $2$, $3$ or $4$: $3\cdot24=72$. The two numbers have the sum $120$, as they should.
+If they are not neighbors, Ben sits on chair $2$, $3$ or $4$: $3\cdot24=72$. The two numbers have the sum $120$, as they should.
 
 A block works as well. Ana and Ben become one object, so there are $5$ objects around the circle and $4!$ arrangements, with $2$ orders inside the block.`
     },
@@ -638,22 +638,22 @@ Two blocks can be put around the table in only $1$ way. Inside the blocks there 
     "ex-20": {
       kind: "example", slug: "2020-smt-general-11",
       title: "Bracelets with two red beads",
-      solution: String.raw`We walk around the bracelet from one red bead to the other. The $7$ purple beads are split into two groups by the two red ones. Rotating or turning over the bracelet doesn't change the sizes of the two groups, and the sizes tell us everything about the bracelet. The possible sizes are $0+7$, $1+6$, $2+5$ and $3+4$. So there are $4$ bracelets ({{ref:fig:beads}}).
+      solution: String.raw`We walk around the bracelet from one red bead to the other. The $7$ purple beads are split into two groups by the two red ones. Rotating or turning over the bracelet does not change the sizes of the two groups, and the sizes tell us everything about the bracelet. The possible sizes are $0+7$, $1+6$, $2+5$ and $3+4$. So there are $4$ bracelets ({{ref:fig:beads}}).
 
 {{fig:beads}}
 
-A division by $2\cdot9=18$ doesn't work here. There are $\binom92=36$ rows, and $\frac{36}{18}=2$ is wrong.`
+A division by $2\cdot9=18$ does not work here. There are $\binom92=36$ rows, and $\frac{36}{18}=2$ is wrong.`
     },
     "ex-08": {
       kind: "example", slug: "2008-amc-10b-21",
       title: "Numbered chairs",
-      solution: String.raw`The chairs are numbered, so a rotation gives a new arrangement and we don't divide by anything.
+      solution: String.raw`The chairs are numbered, so a rotation gives a new arrangement and we do not divide by anything.
 
 The men take the odd chairs or the even chairs ($2$ ways) and sit down in $5!=120$ orders. Now look at one man, on chair $1$ for example ({{ref:fig:ten}}). His wife must sit on an even chair. Chairs $2$ and $10$ are next to him, and chair $6$ is across. So only chairs $4$ and $8$ remain, three places to one side or three places to the other.
 
 {{fig:ten}}
 
-Suppose the wife of the man on chair $1$ sits on chair $4$. The man on chair $7$ would need chair $4$ or chair $10$ for his wife, so she must sit on chair $10$. That's again three places clockwise. This continues with the man on chair $3$, whose chair $10$ is taken, and so on. So all five wives sit three places clockwise from their husbands, or all sit three places the other way. That's $2$ ways. The number is $2\cdot120\cdot2=480$, choice (C).`
+Suppose the wife of the man on chair $1$ sits on chair $4$. The man on chair $7$ would need chair $4$ or chair $10$ for his wife, so she must sit on chair $10$. That is again three places clockwise. This continues with the man on chair $3$, whose chair $10$ is taken, and so on. So all five wives sit three places clockwise from their husbands, or all sit three places the other way. That is $2$ ways. The number is $2\cdot120\cdot2=480$, choice (C).`
     },
     "b-18": {
       kind: "practice", slug: "2018-mbmt-lower-counting-5", answer: "7", prompt: "Enter a number.",
@@ -661,7 +661,7 @@ Suppose the wife of the man on chair $1$ sits on chair $4$. The man on chair $7$
     },
     "b-11c": {
       kind: "practice", slug: "2011-calgary-junior-math-contest-4", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`Two such people can't be neighbors, because each would have to be taller than the other. So each of them has a person on the right side who isn't one of them. With $k$ such people we need $2k\le9$, so $k\le4$. Four are possible: let every second person be tall, until one of the nine is left over.`
+      solution: String.raw`Two such people cannot be neighbors, because each would have to be taller than the other. So each of them has a person on the right side who is not one of them. With $k$ such people we need $2k\le9$, so $k\le4$. Four are possible: let every second person be tall, until one of the nine is left over.`
     },
     "b-key": {
       kind: "practice", answer: "12", prompt: "Enter a number.",
@@ -695,10 +695,10 @@ So $N=5\cdot4\cdot(12+39)=1020$ and $x=2040-2022=18$, choice (D).`
     "b-22": {
       kind: "practice", slug: "2022-hmmt-november-general-2", answer: "8", prompt: "Enter a number.",
       hints: [String.raw`Where on the hexagon can the three large numbers stand?`],
-      solution: String.raw`Two numbers of this kind can't be neighbors, so the three of them are at every second vertex. We call them peaks. The other three numbers are smaller than both neighbors. So $1$ isn't a peak and $6$ is one.
+      solution: String.raw`Two numbers of this kind cannot be neighbors, so the three of them are at every second vertex. We call them peaks. The other three numbers are smaller than both neighbors. So $1$ is not a peak and $6$ is one.
 - Peaks $4,5,6$: the low numbers $1,2,3$ can go anywhere. The three peaks can be rotated and reflected into a fixed position in exactly one way, and then the low numbers have $3!=6$ orders.
 - Peaks $3,5,6$: the $4$ must stand between $5$ and $6$. The numbers $1$ and $2$ take the other two places in $2$ ways.
-- Any other set fails. The $2$ can't be a peak, because it would need two smaller neighbors. And with peaks $3,4,6$ the $5$ would have $3$ or $4$ as a neighbor.
+- Any other set fails. The $2$ cannot be a peak, because it would need two smaller neighbors. And with peaks $3,4,6$ the $5$ would have $3$ or $4$ as a neighbor.
 
 There are $6+2=8$ ways.`
     },
@@ -709,7 +709,7 @@ There are $6+2=8$ ways.`
     "b-25": {
       kind: "practice", slug: "2025-hmmt-february-combinatorics-1", answer: "56", prompt: "Enter a number.",
       hints: [String.raw`Begin with the largest number. Who can stand next to it?`],
-      solution: String.raw`The neighbors of $7$ are at most $2$, so they are $1$ and $2$. The neighbors of $6$ are at most $3$, so $4$ and $5$ aren't next to $6$. All other pairs from $3,4,5$ are allowed, since $4\cdot5=20$.
+      solution: String.raw`The neighbors of $7$ are at most $2$, so they are $1$ and $2$. The neighbors of $6$ are at most $3$, so $4$ and $5$ are not next to $6$. All other pairs from $3,4,5$ are allowed, since $4\cdot5=20$.
 
 So we have $1,7,2$ side by side, and the numbers $3,4,5,6$ form a row that leads from $2$ around to $1$. In this row the $6$ has no $4$ or $5$ beside it. So it stands at an end, and next to it in the row comes the $3$. There are $2$ ends and $2$ orders for $4$ and $5$: $4$ rows.
 
@@ -718,9 +718,9 @@ Rotations and reflections are different here. The $7$ can stand at any of $7$ pl
     "b-14": {
       kind: "practice", slug: "2014-amc-10b-24", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The sums from $1$ to $5$ are always possible. What about the numbers that are left out?`, String.raw`For each $n$ the only question is which numbers are neighbors.`],
-      solution: String.raw`All five numbers have the sum $15$. The numbers that aren't used in a sum are also consecutive on the circle. So if we can get $n$, we can get $15-n$, too. The sums $1$ to $5$ are single numbers, and so we also get $10$ to $15$. Only $6$ and $9$, and $7$ and $8$ can fail.
+      solution: String.raw`All five numbers have the sum $15$. The numbers that are not used in a sum are also consecutive on the circle. So if we can get $n$, we can get $15-n$, too. The sums $1$ to $5$ are single numbers, and so we also get $10$ to $15$. Only $6$ and $9$, and $7$ and $8$ can fail.
 
-__No sum 6.__ We can write $6$ as $1+5$, $2+4$ or $1+2+3$. The last one means that $4$ and $5$ are neighbors. So in a bad arrangement of this kind $1,5$ aren't neighbors, $2,4$ aren't, and $4,5$ aren't. Then $4$ has the neighbors $1$ and $3$, and $5$ has the neighbors $2$ and $3$. This fixes the circle $1,4,3,5,2$.
+__No sum 6.__ We can write $6$ as $1+5$, $2+4$ or $1+2+3$. The last one means that $4$ and $5$ are neighbors. So in a bad arrangement of this kind $1,5$ are not neighbors, $2,4$ are not, and $4,5$ are not. Then $4$ has the neighbors $1$ and $3$, and $5$ has the neighbors $2$ and $3$. This fixes the circle $1,4,3,5,2$.
 
 __No sum 7.__ We can write $7$ as $2+5$, $3+4$ or $1+2+4$. The last one means that $3$ and $5$ are neighbors. So $3$ has the neighbors $1$ and $2$, and $5$ has the neighbors $1$ and $4$. This fixes the circle $1,3,2,4,5$.
 
@@ -729,7 +729,7 @@ The two circles are different, so there are $2$ bad arrangements, choice (B).`
     "ex-01": {
       kind: "example", slug: "2001-amc-10-19",
       title: "Buying means filling boxes",
-      solution: String.raw`Donuts of one kind are all alike, and the order of buying doesn't matter. So a selection is a list of three numbers: how many glazed, how many chocolate and how many powdered. Their sum is $4$. With $4$ stars and $2$ bars there are $\binom62=15$ selections, choice (D).`
+      solution: String.raw`Donuts of one kind are all alike, and the order of buying does not matter. So a selection is a list of three numbers: how many glazed, how many chocolate and how many powdered. Their sum is $4$. With $4$ stars and $2$ bars there are $\binom62=15$ selections, choice (D).`
     },
     "c-kind": {
       kind: "checkpoint",
@@ -751,7 +751,7 @@ The two circles are different, so there are $2$ bad arrangements, choice (B).`
     "ex-14": {
       kind: "example", slug: "2014-lehigh-math-contest-32",
       title: "A box for the rest",
-      solution: String.raw`The sum may be anything up to $15$. We could add sixteen cases. It's shorter to write down what is missing: let $e=15-(a+b+c+d)$. Then $e\ge0$ and $a+b+c+d+e=15$. Each allowed list $(a,b,c,d)$ gives exactly one $e$. So we count the solutions with five variables: $\binom{19}4=\frac{19\cdot18\cdot17\cdot16}{24}=3876$.`
+      solution: String.raw`The sum may be anything up to $15$. We could add sixteen cases. It is shorter to write down what is missing: let $e=15-(a+b+c+d)$. Then $e\ge0$ and $a+b+c+d+e=15$. Each allowed list $(a,b,c,d)$ gives exactly one $e$. So we count the solutions with five variables: $\binom{19}4=\frac{19\cdot18\cdot17\cdot16}{24}=3876$.`
     },
     "ex-cap": {
       kind: "example",
@@ -778,7 +778,7 @@ __Directly.__ For a fixed $a$ there are $11-a$ lists, because $b$ can be anythin
     },
     "c-14": {
       kind: "practice", slug: "2014-fermat-contest-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We write the numbers below $1000$ with three digits, with zeros in front where needed. Three digits have the sum $3$ in $\binom52=10$ ways. One of these is $003$, which isn't greater than $10$. The number $1000$ has digit sum $1$. So there are $9$, choice (D).`
+      solution: String.raw`We write the numbers below $1000$ with three digits, with zeros in front where needed. Three digits have the sum $3$ in $\binom52=10$ ways. One of these is $003$, which is not greater than $10$. The number $1000$ has digit sum $1$. So there are $9$, choice (D).`
     },
     "c-05": {
       kind: "practice", slug: "2005-columbus-state-tournament-42", answer: "A", prompt: "Enter the letter of your choice.",
@@ -794,7 +794,7 @@ __Directly.__ For a fixed $a$ there are $11-a$ lists, because $b$ can be anythin
     },
     "c-24": {
       kind: "practice", slug: "2024-mbmt-upper-counting-5", answer: "286", prompt: "Enter a number.",
-      solution: String.raw`Each of the three people gets $5$ pieces first. The other $10$ pieces go to four places: to one of the three people, or they aren't given out. So there are $\binom{13}3=286$ ways.`
+      solution: String.raw`Each of the three people gets $5$ pieces first. The other $10$ pieces go to four places: to one of the three people, or they are not given out. So there are $\binom{13}3=286$ ways.`
     },
     "c-16m": {
       kind: "practice", slug: "2016-mbmt-lower-counting-8", answer: "220", prompt: "Enter a number.",
@@ -831,7 +831,7 @@ We need $(n+1)(n+2)>2000000$. Since $1414\cdot1415=2000810$ and $1413\cdot1414=1
     },
     "c-03": {
       kind: "practice", slug: "2003-amc-10a-21", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are at least six cookies of each kind, so there's no upper bound to worry about. Six cookies of three kinds: $\binom82=28$, choice (D).`
+      solution: String.raw`There are at least six cookies of each kind, so there is no upper bound to worry about. Six cookies of three kinds: $\binom82=28$, choice (D).`
     },
     "c-13": {
       kind: "practice", slug: "2013-lehigh-math-contest-27", answer: "286", prompt: "Enter a number.",
@@ -839,7 +839,7 @@ We need $(n+1)(n+2)>2000000$. Since $1414\cdot1415=2000810$ and $1413\cdot1414=1
     },
     "c-17": {
       kind: "practice", slug: "2017-duke-math-meet-individual-3", answer: "495", prompt: "Enter a number.",
-      solution: String.raw`The first digit isn't $0$, so no digit is $0$. The number is fixed by how often each of the digits $1,\dots,9$ occurs, since the order is forced. These are nine numbers $\ge0$ with the sum $4$: $\binom{12}8=\binom{12}4=495$.`
+      solution: String.raw`The first digit is not $0$, so no digit is $0$. The number is fixed by how often each of the digits $1,\dots,9$ occurs, since the order is forced. These are nine numbers $\ge0$ with the sum $4$: $\binom{12}8=\binom{12}4=495$.`
     },
     "c-25": {
       kind: "practice", slug: "2025-hmmt-november-theme-5", answer: "495", prompt: "Enter a number.",
@@ -863,19 +863,19 @@ We look at the steps between them. The numbers $i-1$, $j-i$, $k-j$, $l-k-1$ and 
       title: "Two wishes for one meal",
       solution: String.raw`There are $4^5=1024$ meals. A meal is bad if it has no spicy course, or if it has no course with meat.
 
-If no course is spicy, only $2$ of the $4$ options are left for each course: $2^5=32$ meals. In the same way there are $32$ meals without meat. A meal without both consists of five courses that are neither spicy nor with meat. There's only $1$ such meal, and we took it away twice. So there are $1024-32-32+1=961$ meals.`
+If no course is spicy, only $2$ of the $4$ options are left for each course: $2^5=32$ meals. In the same way there are $32$ meals without meat. A meal without both consists of five courses that are neither spicy nor with meat. There is only $1$ such meal, and we took it away twice. So there are $1024-32-32+1=961$ meals.`
     },
     "c-not": {
       kind: "checkpoint",
       q: String.raw`There are $40$ students in a class. $25$ of them play a sport, $18$ play an instrument, and $10$ do both. How many students do __not__ do both?`,
       choices: [String.raw`$7$`, String.raw`$30$`, String.raw`$33$`, String.raw`$23$`],
       answer: "B",
-      solution: String.raw`"Not both" is the opposite of "both": $40-10=30$. This includes students who do exactly one of the two. The number of students who do neither is $40-25-18+10=7$. That's the opposite of "at least one", and at least one of the two is done by $33$ students. The answer $23$ counts exactly one.`
+      solution: String.raw`"Not both" is the opposite of "both": $40-10=30$. This includes students who do exactly one of the two. The number of students who do neither is $40-25-18+10=7$. That is the opposite of "at least one", and at least one of the two is done by $33$ students. The answer $23$ counts exactly one.`
     },
     "ex-13b": {
       kind: "example", slug: "2013-bmmt-individual-8",
       title: "Count the customers who miss something",
-      solution: String.raw`We look at the opposite. A customer who didn't buy all three items missed at least one of them. $20$ customers didn't buy oranges, $40$ didn't buy apples and $30$ didn't buy bananas. So at most $20+40+30=90$ customers missed something, and at least $10$ bought all three.
+      solution: String.raw`We look at the opposite. A customer who did not buy all three items missed at least one of them. $20$ customers did not buy oranges, $40$ did not buy apples and $30$ did not buy bananas. So at most $20+40+30=90$ customers missed something, and at least $10$ bought all three.
 
 Can it be exactly $10$? Yes, if no customer missed two items. Then exactly $90$ customers missed one item each. So the answer is $10$.`
     },
@@ -884,19 +884,19 @@ Can it be exactly $10$? Yes, if no customer missed two items. Then exactly $90$ 
       title: "The complement has a simple description",
       solution: String.raw`There are $9$ vertical and $9$ horizontal lines, so there are $\binom92^2=36^2=1296$ rectangles in all.
 
-When does the point $(4,4)$ lie inside a rectangle, and not on its boundary? The left side must be one of the lines $x=0,1,2,3$ and the right side one of $x=5,6,7,8$. That's $4\cdot4=16$ ways, and there are $16$ ways for the lower and upper sides ({{ref:fig:hole}}). So $16^2=256$ rectangles contain the point in the interior, and $1296-256=1040$ don't.
+When does the point $(4,4)$ lie inside a rectangle, and not on its boundary? The left side must be one of the lines $x=0,1,2,3$ and the right side one of $x=5,6,7,8$. That is $4\cdot4=16$ ways, and there are $16$ ways for the lower and upper sides ({{ref:fig:hole}}). So $16^2=256$ rectangles contain the point in the interior, and $1296-256=1040$ do not.
 
 {{fig:hole}}`
     },
     "ex-caps": {
       kind: "example",
       title: "Two small boxes",
-      problem: String.raw`How many lists $(a,b,c)$ of integers $\ge0$ have the sum $12$ and both $a\le5$ and $b\le5$? What changes if the sum is $11$, and what changes if it's $8$?`,
+      problem: String.raw`How many lists $(a,b,c)$ of integers $\ge0$ have the sum $12$ and both $a\le5$ and $b\le5$? What changes if the sum is $11$, and what changes if it is $8$?`,
       solution: String.raw`There are $\binom{14}2=91$ lists with the sum $12$. A list with $a\ge6$ has $6$ in the first box and the other $6$ are distributed freely: $\binom82=28$. The same holds for $b\ge6$. Both can happen at once, if $a=b=6$ and $c=0$. So this one list was taken away twice, and the number is $91-28-28+1=36$.
 
-A check: $a$ and $b$ can each be any of $0,1,\dots,5$, and then $c=12-a-b$ is fixed and never negative. That's $6\cdot6=36$.
+A check: $a$ and $b$ can each be any of $0,1,\dots,5$, and then $c=12-a-b$ is fixed and never negative. That is $6\cdot6=36$.
 
-For the sum $11$ the two bounds can't both be broken, since that needs at least $12$. The number is $\binom{13}2-2\binom72=78-42=36$. It's the same $36$, because $c=11-a-b\ge1$ is still never negative.
+For the sum $11$ the two bounds cannot both be broken, since that needs at least $12$. The number is $\binom{13}2-2\binom72=78-42=36$. It is the same $36$, because $c=11-a-b\ge1$ is still never negative.
 
 For the sum $8$ there are $\binom{10}2-2\binom42=45-12=33$ lists. Here $6\cdot6$ would be wrong, because $a=b=5$ leaves nothing for $c$. The three pairs $(5,5)$, $(5,4)$, $(4,5)$ drop out.`
     },
@@ -905,7 +905,7 @@ For the sum $8$ there are $\binom{10}2-2\binom42=45-12=33$ lists. Here $6\cdot6$
       title: "Every mentor gets a student",
       solution: String.raw`Each of the $7$ students has one of $3$ mentors, so there are $3^7=2187$ assignments. In the bad ones not all mentors are used.
 - Exactly one mentor is used: $3$ assignments.
-- Exactly two mentors are used: we choose the two in $3$ ways. Each student goes to one of these two, $2^7=128$ ways, but the $2$ assignments that use only one of them don't belong here. So these are $3\cdot126=378$.
+- Exactly two mentors are used: we choose the two in $3$ ways. Each student goes to one of these two, $2^7=128$ ways, but the $2$ assignments that use only one of them do not belong here. So these are $3\cdot126=378$.
 
 So there are $2187-3-378=1806$ assignments.`
     },
@@ -930,7 +930,7 @@ So there are $2187-3-378=1806$ assignments.`
     },
     "d-01": {
       kind: "practice", slug: "2001-fermat-contest-4", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The areas of the two rectangles are $8\cdot5=40$ and $9\cdot4=36$. Their common part is $2\cdot1.5=3$, and it's counted twice in the sum. So the area is $40+36-3=73$, choice (E).`
+      solution: String.raw`The areas of the two rectangles are $8\cdot5=40$ and $9\cdot4=36$. Their common part is $2\cdot1.5=3$, and it is counted twice in the sum. So the area is $40+36-3=73$, choice (E).`
     },
     "d-24": {
       kind: "practice", slug: "2024-mbmt-lower-counting-3", answer: "12", prompt: "Enter a number.",
@@ -940,10 +940,10 @@ So there are $2187-3-378=1806$ assignments.`
       kind: "practice", slug: "2022-cayley-contest-14", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`The block can stand at the front, in the middle or at the end.
 - $178xy$: $100$ integers.
-- $x178y$: $x$ isn't $0$, so $9\cdot10=90$ integers.
+- $x178y$: $x$ is not $0$, so $9\cdot10=90$ integers.
 - $xy178$: again $90$.
 
-No integer is counted twice, because two blocks $178$ don't fit into five digits, and they can't share a digit. So there are $280$, choice (A).`
+No integer is counted twice, because two blocks $178$ do not fit into five digits, and they cannot share a digit. So there are $280$, choice (A).`
     },
     "d-18": {
       kind: "practice", slug: "2018-mbmt-lower-counting-4", answer: "15", prompt: "Enter a number.",
@@ -951,7 +951,7 @@ No integer is counted twice, because two blocks $178$ don't fit into five digits
     },
     "d-24u": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-5", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`At least one of the two singers: $70+50-40=80$ people. So $20$ haven't listened to either, choice (C).`
+      solution: String.raw`At least one of the two singers: $70+50-40=80$ people. So $20$ have not listened to either, choice (C).`
     },
     "d-11a": {
       kind: "practice", slug: "2011-amc-10a-6", answer: "C", prompt: "Enter the letter of your choice.",
@@ -976,11 +976,11 @@ No integer is counted twice, because two blocks $178$ don't fit into five digits
     },
     "d-98": {
       kind: "practice", slug: "1998-umd-hsmc-part-i-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We write the numbers from $0$ to $999$ with three digits. Without a $7$ there are $9^3=729$. So $1000-729=271$ numbers have at least one $7$, and $0$ isn't among them. This lies between $225$ and $275$, choice (D).`
+      solution: String.raw`We write the numbers from $0$ to $999$ with three digits. Without a $7$ there are $9^3=729$. So $1000-729=271$ numbers have at least one $7$, and $0$ is not among them. This lies between $225$ and $275$, choice (D).`
     },
     "d-16": {
       kind: "practice", slug: "2016-mbmt-upper-counting-5", answer: "513", prompt: "Enter a number.",
-      solution: String.raw`The product is positive, so no digit is $0$. There are $9^3=729$ such numbers. The product isn't a multiple of $3$ if all digits come from $1,2,4,5,7,8$, which gives $6^3=216$ numbers. So there are $513$.`
+      solution: String.raw`The product is positive, so no digit is $0$. There are $9^3=729$ such numbers. The product is not a multiple of $3$ if all digits come from $1,2,4,5,7,8$, which gives $6^3=216$ numbers. So there are $513$.`
     },
     "d-15": {
       kind: "practice", slug: "2015-utah-state-math-contest-senior-4", answer: "E", prompt: "Enter the letter of your choice.",
@@ -993,7 +993,7 @@ No integer is counted twice, because two blocks $178$ don't fit into five digits
     "d-09f": {
       kind: "practice", slug: "2009-fermat-contest-21", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Express both numbers with one variable. What limits the number of people who had both?`],
-      solution: String.raw`Let $3k$ people eat ice cream and $2k$ eat cake. If each of the $120$ people had at least one of the two, then $3k+2k-120=5k-120$ people had both. This number grows with $k$, but it can't be greater than $2k$. So $3k\le120$ and $k\le40$. For $k=40$ all $120$ people had ice cream and $80$ of them had cake as well.
+      solution: String.raw`Let $3k$ people eat ice cream and $2k$ eat cake. If each of the $120$ people had at least one of the two, then $3k+2k-120=5k-120$ people had both. This number grows with $k$, but it cannot be greater than $2k$. So $3k\le120$ and $k\le40$. For $k=40$ all $120$ people had ice cream and $80$ of them had cake as well.
 
 If some people had neither, then even fewer than $120$ had ice cream, so $3k\le120$ still holds and at most $2k\le80$ had both. The maximum is $80$, choice (D).`
     },
@@ -1006,7 +1006,7 @@ For the smallest number we look at what is missing. $197$ houses have no dog, $3
     },
     "d-99": {
       kind: "practice", slug: "1999-amc-8-9", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Beds $B$ and $C$ don't overlap. So no plant belongs to all three beds. The sum $500+450+350=1300$ counts the shared plants twice. So there are $1300-50-100=1150$ plants, choice (C).`
+      solution: String.raw`Beds $B$ and $C$ do not overlap. So no plant belongs to all three beds. The sum $500+450+350=1300$ counts the shared plants twice. So there are $1300-50-100=1150$ plants, choice (C).`
     },
     "d-16a": {
       kind: "practice", slug: "2016-amc-8-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1030,7 +1030,7 @@ For the smallest number we look at what is missing. $197$ houses have no dog, $3
     },
     "d-12": {
       kind: "practice", slug: "2012-smt-general-5", answer: "10", prompt: "Enter a number.",
-      solution: String.raw`$40$ people don't claim to be good at math, so they deny it. $30$ of them are right. The other $10$ are good at math and don't admit it. (The number $50$ isn't needed.)`
+      solution: String.raw`$40$ people do not claim to be good at math, so they deny it. $30$ of them are right. The other $10$ are good at math and do not admit it. (The number $50$ is not needed.)`
     },
     "d-09": {
       kind: "practice", slug: "2009-umd-hsmc-part-i-16", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1046,10 +1046,10 @@ For the smallest number we look at what is missing. $197$ houses have no dog, $3
     },
     "d-19": {
       kind: "practice", slug: "2019-hmmt-november-theme-6", answer: "360", prompt: "Enter a number.",
-      hints: [String.raw`Which pieces can't be eaten at the start? What must happen first?`],
+      hints: [String.raw`Which pieces cannot be eaten at the start? What must happen first?`],
       solution: String.raw`A corner piece has only $2$ neighbors, so it can always be eaten. Each of the two middle pieces has $3$ neighbors. So a middle piece can be eaten as soon as at least one of its neighbors is gone. An order is bad if a middle piece comes before all of its three neighbors.
 
-Take one middle piece and its three neighbors. In one fourth of all $6!=720$ orders the middle piece is the first of these four. So $180$ orders are bad because of this piece, and $180$ because of the other one. Both can't happen at once, because the two middle pieces are neighbors and only one of them comes first. So there are $720-180-180=360$ orders.`
+Take one middle piece and its three neighbors. In one fourth of all $6!=720$ orders the middle piece is the first of these four. So $180$ orders are bad because of this piece, and $180$ because of the other one. Both cannot happen at once, because the two middle pieces are neighbors and only one of them comes first. So there are $720-180-180=360$ orders.`
     },
     "pf-two": {
       kind: "practice", proof: true,
@@ -1062,7 +1062,7 @@ For the example, we number the people from $1$ to $10$. Let the people $1$ to $7
       kind: "example",
       title: "Eight seats in a row",
       problem: String.raw`There are eight seats in a row.
-(a) Eight people sit down. Ana and Ben want to be neighbors, but Cal and Dan don't. How many ways are there?
+(a) Eight people sit down. Ana and Ben want to be neighbors, but Cal and Dan do not. How many ways are there?
 (b) Only three people sit down, and no two of them are neighbors. How many ways are there?
 (c) Three seats get a sticker "reserved", and no two of these seats are neighbors. How many ways are there?`,
       solution: String.raw`(a) The rule is about people. Ana and Ben become a block, so there are $2\cdot7!=10080$ rows. In $2\cdot2\cdot6!=2880$ of them Cal and Dan are neighbors, too. So there are $10080-2880=7200$ ways.
@@ -1087,17 +1087,17 @@ Together there are $28$ ways, choice (C).`
       q: String.raw`Six equal coins are put into three equal bags, and no bag stays empty. How many outcomes are there?`,
       choices: [String.raw`$3$`, String.raw`$10$`, String.raw`$28$`, String.raw`$20$`],
       answer: "A",
-      solution: String.raw`Only the sizes count: $4+1+1$, $3+2+1$ and $2+2+2$. So there are $3$. For three different bags there are $\binom52=10$ ways. We can't divide this by $3!$, because the sizes $4,1,1$ belong to $3$ of the ten ways, $3,2,1$ to $6$ and $2,2,2$ to only $1$.`
+      solution: String.raw`Only the sizes count: $4+1+1$, $3+2+1$ and $2+2+2$. So there are $3$. For three different bags there are $\binom52=10$ ways. We cannot divide this by $3!$, because the sizes $4,1,1$ belong to $3$ of the ten ways, $3,2,1$ to $6$ and $2,2,2$ to only $1$.`
     },
     "ex-mugs": {
       kind: "example",
       title: "Three shelves with room for four",
       problem: String.raw`Nine equal mugs are put on three different shelves. Each shelf has room for at most four mugs. How many ways are there?`,
-      solution: String.raw`Without the limit there are $\binom{11}2=55$ ways. A way is bad if some shelf gets $5$ or more. If the first shelf does, we put $5$ mugs there and distribute the other $4$ freely: $\binom62=15$ ways. The same holds for the other two shelves. Two shelves can't both be too full, because that needs $10$ mugs. So no way is taken away twice, and there are $55-3\cdot15=10$ ways.
+      solution: String.raw`Without the limit there are $\binom{11}2=55$ ways. A way is bad if some shelf gets $5$ or more. If the first shelf does, we put $5$ mugs there and distribute the other $4$ freely: $\binom62=15$ ways. The same holds for the other two shelves. Two shelves cannot both be too full, because that needs $10$ mugs. So no way is taken away twice, and there are $55-3\cdot15=10$ ways.
 
 We test the method on a smaller case that we can list. For five mugs with room for two on each shelf, it gives $\binom72-3\cdot\binom42=21-18=3$. The list is $2,2,1$ in three orders. It fits.
 
-We can also count the free places. There's room for $12$ mugs, so $3$ places stay empty. They can be spread over the shelves in any way, $\binom52=10$.`
+We can also count the free places. There is room for $12$ mugs, so $3$ places stay empty. They can be spread over the shelves in any way, $\binom52=10$.`
     },
     "ex-24": {
       kind: "example", slug: "2024-bmt-discrete-math-2",
@@ -1135,13 +1135,13 @@ The sum is $68$.`
     },
     "e-chairs": {
       kind: "practice", answer: "72", prompt: "Enter a number.",
-      problem: String.raw`Six people sit down in a row of six chairs. Ana, Ben and Cal are three siblings, and no two of the siblings sit next to each other. In addition, Ana doesn't sit at an end. How many ways are there?`,
-      solution: String.raw`The three others sit first, in $3!=6$ ways, and make $4$ gaps. Ana doesn't take an outer gap, so she has $2$ choices. Ben and Cal take two of the other three gaps in $3\cdot2=6$ ways. So there are $6\cdot2\cdot6=72$ ways.`
+      problem: String.raw`Six people sit down in a row of six chairs. Ana, Ben and Cal are three siblings, and no two of the siblings sit next to each other. In addition, Ana does not sit at an end. How many ways are there?`,
+      solution: String.raw`The three others sit first, in $3!=6$ ways, and make $4$ gaps. Ana does not take an outer gap, so she has $2$ choices. Ben and Cal take two of the other three gaps in $3\cdot2=6$ ways. So there are $6\cdot2\cdot6=72$ ways.`
     },
     "e-kids": {
       kind: "practice", answer: "19", prompt: "Enter a number.",
       problem: String.raw`Twelve equal cookies are given to three children. Each child gets at least two cookies and at most six. How many ways are there?`,
-      solution: String.raw`Each child gets two cookies first. Six cookies are left, and each child may get at most four more. Without this limit there are $\binom82=28$ ways. If one child gets five or more of them, one cookie is left to distribute: $\binom32=3$ ways. Two children can't both get five more. So there are $28-3\cdot3=19$ ways.`
+      solution: String.raw`Each child gets two cookies first. Six cookies are left, and each child may get at most four more. Without this limit there are $\binom82=28$ ways. If one child gets five or more of them, one cookie is left to distribute: $\binom32=3$ ways. Two children cannot both get five more. So there are $28-3\cdot3=19$ ways.`
     },
     "e-11": {
       kind: "practice", slug: "2011-hmmt-november-general-6", answer: "14", prompt: "Enter a number.",
@@ -1157,7 +1157,7 @@ The sum is $6+8=14$.`
       hints: [String.raw`Treat the center cell separately. How are the other eight cells connected?`],
       solution: String.raw`If the center is colored, the four cells beside it are forbidden, and the other two colored cells are corners. No two corners share an edge, so there are $\binom42=6$ ways.
 
-If the center isn't colored, we look at the ring of the other eight cells, in which corners and side cells alternate ({{ref:fig:nine}}). We sort by the number of corners. Three corners: $4$ ways. Three side cells: $4$ ways. Two corners and one side cell: each side cell touches two corners, so the other two corners are used, $4$ ways. One corner and two side cells: each corner touches two side cells, so again $4$ ways. These are $16$.
+If the center is not colored, we look at the ring of the other eight cells, in which corners and side cells alternate ({{ref:fig:nine}}). We sort by the number of corners. Three corners: $4$ ways. Three side cells: $4$ ways. Two corners and one side cell: each side cell touches two corners, so the other two corners are used, $4$ ways. One corner and two side cells: each corner touches two side cells, so again $4$ ways. These are $16$.
 
 {{fig:nine}}
 
@@ -1166,7 +1166,7 @@ Together there are $22$ ways.`
     "e-19": {
       kind: "practice", slug: "2019-mmaths-individual-9", answer: "273", prompt: "Enter a number.",
       hints: [String.raw`Which numbers can disturb each other? Sort the eleven numbers into two rows.`],
-      solution: String.raw`Two numbers with the difference $2$ are both odd or both even. So the odd and the even numbers don't influence each other. Among the odd numbers $1,3,5,7,9,11$ we must not choose two neighbors in this row. By {{ref:thm-gap}} with $6$ places there are $\binom70+\binom61+\binom52+\binom43=1+6+10+4=21$ ways. The five even numbers $2,4,6,8,10$ give $\binom60+\binom51+\binom42+\binom33=1+5+6+1=13$ ways. The number of subsets is $21\cdot13=273$.`
+      solution: String.raw`Two numbers with the difference $2$ are both odd or both even. So the odd and the even numbers do not influence each other. Among the odd numbers $1,3,5,7,9,11$ we must not choose two neighbors in this row. By {{ref:thm-gap}} with $6$ places there are $\binom70+\binom61+\binom52+\binom43=1+6+10+4=21$ ways. The five even numbers $2,4,6,8,10$ give $\binom60+\binom51+\binom42+\binom33=1+5+6+1=13$ ways. The number of subsets is $21\cdot13=273$.`
     },
     "e-21g": {
       kind: "practice", slug: "2021-girls-in-math-at-yale-individual-6", answer: "72", prompt: "Enter a number.",
@@ -1207,7 +1207,7 @@ The five couples are assigned to the dominoes in $5!=120$ ways, and each couple 
     },
     "r-00": {
       kind: "practice", slug: "2000-amc-8-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All $18$ faces have $3\cdot21=63$ dots. The visible faces show $1+2+3+4+5+6+1=22$ dots. So $63-22=41$ dots aren't visible, choice (D).`
+      solution: String.raw`All $18$ faces have $3\cdot21=63$ dots. The visible faces show $1+2+3+4+5+6+1=22$ dots. So $63-22=41$ dots are not visible, choice (D).`
     },
     "r-10": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-6", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1236,8 +1236,8 @@ The five couples are assigned to the dominoes in $5!=120$ ways, and each couple 
     },
     "r-o2": {
       kind: "practice", answer: "504", prompt: "Enter a number.",
-      problem: String.raw`Four girls and four boys sit around a round table. The four girls sit together, and so do the four boys, but the youngest girl and the youngest boy don't sit next to each other. Rotations count as the same. How many seatings are there?`,
-      solution: String.raw`The two blocks can be put around the table in $1$ way, with $4!\cdot4!=576$ orders inside. There are two places where a girl sits next to a boy. At each of them the youngest girl and the youngest boy meet in $3!\cdot3!=36$ seatings. Both can't happen at once, because each person has only one place. So there are $576-72=504$ seatings.`
+      problem: String.raw`Four girls and four boys sit around a round table. The four girls sit together, and so do the four boys, but the youngest girl and the youngest boy do not sit next to each other. Rotations count as the same. How many seatings are there?`,
+      solution: String.raw`The two blocks can be put around the table in $1$ way, with $4!\cdot4!=576$ orders inside. There are two places where a girl sits next to a boy. At each of them the youngest girl and the youngest boy meet in $3!\cdot3!=36$ seatings. Both cannot happen at once, because each person has only one place. So there are $576-72=504$ seatings.`
     },
     "r-98": {
       kind: "practice", slug: "1998-ajhsme-21", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1251,19 +1251,19 @@ The five couples are assigned to the dominoes in $5!=120$ ways, and each couple 
     "r-05": {
       kind: "practice", slug: "2005-columbus-state-tournament-46", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which pairs must be chosen together?`],
-      solution: String.raw`There are $25$ ordered pairs. The $5$ pairs $(a,a)$ can be chosen freely, one by one. The other $20$ pairs form $10$ blocks of the form $(a,b),(b,a)$, and each block is chosen completely or not at all. So we decide $15$ times between yes and no, which gives $2^{15}$ sets. The empty one isn't allowed. So there are $2^{15}-1$ symmetric subsets, choice (B).`
+      solution: String.raw`There are $25$ ordered pairs. The $5$ pairs $(a,a)$ can be chosen freely, one by one. The other $20$ pairs form $10$ blocks of the form $(a,b),(b,a)$, and each block is chosen completely or not at all. So we decide $15$ times between yes and no, which gives $2^{15}$ sets. The empty one is not allowed. So there are $2^{15}-1$ symmetric subsets, choice (B).`
     },
     "r-25s": {
       kind: "practice", slug: "2025-smt-general-12", answer: "93", prompt: "Enter a number.",
       hints: [String.raw`Compare the subsets with more primes than other numbers to the subsets with fewer.`],
-      solution: String.raw`The primes are $2,3,5,7$, and the others are $1,4,6,8$. So there are four of each kind. For each subset with more primes than others there's one with fewer: we replace each prime by the other number in the same position of the lists $2,3,5,7$ and $1,4,6,8$, and the other way around. So the two kinds are equally many.
+      solution: String.raw`The primes are $2,3,5,7$, and the others are $1,4,6,8$. So there are four of each kind. For each subset with more primes than others there is one with fewer: we replace each prime by the other number in the same position of the lists $2,3,5,7$ and $1,4,6,8$, and the other way around. So the two kinds are equally many.
 
 The subsets with equally many of both: $\binom40^2+\binom41^2+\binom42^2+\binom43^2+\binom44^2=1+16+36+16+1=70$. So there are $\frac{256-70}2=93$.`
     },
     "r-19a": {
       kind: "practice", slug: "2019-arml-individual-7", answer: "1512", prompt: "Enter a number.",
       hints: [String.raw`What is the smallest digit? What do you know about the digits on its two sides?`],
-      solution: String.raw`$R$ is smaller than its two neighbors, and the digits increase on both sides from there. So $R$ is the smallest of the five digits. We choose the five digits in $\binom{10}5=252$ ways. The smallest one is $R$. Two of the other four stand on the left side, in decreasing order: $\binom42=6$ ways. The other two stand on the right in increasing order. The first digit is greater than $R$, so it isn't $0$. There are $252\cdot6=1512$ integers.`
+      solution: String.raw`$R$ is smaller than its two neighbors, and the digits increase on both sides from there. So $R$ is the smallest of the five digits. We choose the five digits in $\binom{10}5=252$ ways. The smallest one is $R$. Two of the other four stand on the left side, in decreasing order: $\binom42=6$ ways. The other two stand on the right in increasing order. The first digit is greater than $R$, so it is not $0$. There are $252\cdot6=1512$ integers.`
     },
     "ch-16p": {
       kind: "practice", slug: "2016-pascal-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1279,7 +1279,7 @@ The number is $6\cdot17=102$, choice (D).`
     "ch-20": {
       kind: "practice", slug: "2020-cayley-contest-23", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Leave out the digits $2$ at first. In which orders can the other six digits stand?`, String.raw`How many of the gaps lie before the first $3$, and why do they matter?`],
-      solution: String.raw`We arrange $1,1,1,3,3,4$ first and put the three 2s into gaps afterwards, at most one in each gap. The first digit must be $1$, since each other digit needs something before it. So the gap at the front isn't allowed, and $6$ gaps are left. The first $3$ must come before the $4$, and at least one $2$ must stand before the first $3$.
+      solution: String.raw`We arrange $1,1,1,3,3,4$ first and put the three 2s into gaps afterwards, at most one in each gap. The first digit must be $1$, since each other digit needs something before it. So the gap at the front is not allowed, and $6$ gaps are left. The first $3$ must come before the $4$, and at least one $2$ must stand before the first $3$.
 
 Let $j$ be the number of 1s before the first $3$. Then exactly $j$ of the six gaps lie before the first $3$. The three gaps for the 2s must not all be among the other $6-j$. So there are $\binom63-\binom{6-j}3$ ways to place the 2s.
 - $j=1$: the digits $1,1,3,4$ follow after the first $3$ in $\frac{4!}{2!}=12$ orders. $12\cdot(20-10)=120$.
@@ -1291,7 +1291,7 @@ The sum is $254$, choice (C).`
     "ch-22b": {
       kind: "practice", slug: "2022-bmmt-individual-19", answer: "308", prompt: "Enter a number.",
       hints: [String.raw`The result divides $a_1$. Which prime numbers could divide it?`, String.raw`For each of these primes, find out where its multiples must stand.`],
-      solution: String.raw`The result divides $a_1$, which is a factor of $12$. So if it's greater than $1$, it's divisible by $2$ or by $3$.
+      solution: String.raw`The result divides $a_1$, which is a factor of $12$. So if it is greater than $1$, it is divisible by $2$ or by $3$.
 
 __Divisible by 2.__ The terms $2a_2$, $4a_4$, $6a_5$ and $12a_6$ are even anyway. So $a_1$ and $a_3$ must be even. The even factors are $2,4,6,12$. This gives $4\cdot3\cdot4!=288$ permutations.
 
@@ -1303,7 +1303,7 @@ So there are $288+36-16=308$ permutations.`
     },
     "ch-12": {
       kind: "practice", slug: "2012-chmmc-spring-individual-5", answer: "14400", prompt: "Enter a number.",
-      hints: [String.raw`With an empty board there's room for only eight rooks. How can a ninth one help?`, String.raw`Where must there be two rooks in one row?`],
+      hints: [String.raw`With an empty board there is room for only eight rooks. How can a ninth one help?`, String.raw`Where must there be two rooks in one row?`],
       solution: String.raw`The pawn splits its own row into two parts and its own column into two parts. Every other row holds at most one rook. So nine rooks are only possible if the row of the pawn holds two, one on each side of the pawn, and each other row holds one. In the same way the column of the pawn holds two, one above and one below.
 
 In the row of the pawn there are $2$ squares on the left and $5$ on the right: $10$ ways. In the column of the pawn there are $3$ squares below and $4$ above: $12$ ways. These four rooks use $2$ more columns and $2$ more rows. So $5$ rows and $5$ columns are left for the other five rooks, and they can be placed in $5!=120$ ways ({{ref:fig:rook}}). The number is $10\cdot12\cdot120=14400$.
@@ -1315,18 +1315,18 @@ In the row of the pawn there are $2$ squares on the left and $5$ on the right: $
       hints: [String.raw`Three neighbors never increase twice in a row and never decrease twice in a row. What does the row look like?`, String.raw`Where can the $5$ stand if the row begins with a step up?`],
       solution: String.raw`The steps must alternate between up and down. We count the rows that begin with a step up: $a<b>c<d>e$. If we replace each number $x$ by $6-x$, we get the rows that begin with a step down. So we count one kind and double the result.
 
-The $5$ is larger than its neighbors, so it is $b$ or $d$. If $b=5$, then $a$ can be any of the other four numbers. Of the three that are left, the largest is $d$, and the other two are $c$ and $e$ in $2$ orders. That's $8$ rows. For $d=5$ there are also $8$ rows, by reading backwards. So there are $16$ rows of this kind and $32$ in all, choice (D).`
+The $5$ is larger than its neighbors, so it is $b$ or $d$. If $b=5$, then $a$ can be any of the other four numbers. Of the three that are left, the largest is $d$, and the other two are $c$ and $e$ in $2$ orders. That is $8$ rows. For $d=5$ there are also $8$ rows, by reading backwards. So there are $16$ rows of this kind and $32$ in all, choice (D).`
     },
     "ch-24": {
       kind: "practice", slug: "2024-amc-10b-20", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Write only L and R for left and right shoes. What must be true where the letter changes?`, String.raw`Can a group of equal letters in the middle consist of a single shoe?`],
       solution: String.raw`Where a left and a right shoe are neighbors, they belong to the same pair. We cut the row into groups of left shoes and groups of right shoes. At each change of groups the two shoes beside the cut are a pair.
 
-Look at a group that isn't at an end. The shoe at its beginning belongs to the pair at one cut and the shoe at its end to the pair at the other cut. The two cuts have different pairs. So such a group has at least $2$ shoes. We count the rows that begin with a left shoe and double the result.
+Look at a group that is not at an end. The shoe at its beginning belongs to the pair at one cut and the shoe at its end to the pair at the other cut. The two cuts have different pairs. So such a group has at least $2$ shoes. We count the rows that begin with a left shoe and double the result.
 - Two groups, LLL RRR: we choose the pair at the cut in $3$ ways and arrange the other two left shoes and the other two right shoes in $2\cdot2$ ways: $12$.
 - Three groups, L RRR LL or LL RRR L: the three right shoes can be arranged in $6$ ways. This fixes the left shoes at both cuts, and the third left shoe has only one place: $2\cdot6=12$.
 - Four groups: the two inner groups have $2$ shoes each, so the row is L RR LL R. There are three cuts, and their pairs are the three pairs in some order: $6$. All shoes are fixed then.
-- With five groups the three inner ones would need at least $6$ shoes, and there'd be none for the ends.
+- With five groups the three inner ones would need at least $6$ shoes, and there would be none for the ends.
 
 The sum is $30$, so there are $60$ rows, choice (A).`
     },
@@ -1342,21 +1342,21 @@ So we first arrange $3,4,5,6$ in any order: $4!=24$ ways. Then we put in the $2$
       hints: [String.raw`Compare the sums of the vertices $1,2,3$ and $2,3,4$. What follows for the first and the fourth vertex?`, String.raw`How many different positions does the nonagon have when it is rotated?`],
       solution: String.raw`Two sums of neighbors differ only in one number: $x_1+x_2+x_3$ and $x_2+x_3+x_4$. Both are multiples of $3$, so $x_1$ and $x_4$ have the same remainder on division by $3$. So the vertices $1,4,7$ have equal remainders, and so do $2,5,8$ and $3,6,9$.
 
-Each remainder occurs exactly three times among the digits $1$ to $9$. So the three groups of vertices have the three different remainders. Then each sum has the remainders $0+1+2$, and it's a multiple of $3$. We assign the remainders to the groups in $3!=6$ ways, and within each group we arrange the three digits in $6$ ways: $6\cdot6^3=1296$ labelings.
+Each remainder occurs exactly three times among the digits $1$ to $9$. So the three groups of vertices have the three different remainders. Then each sum has the remainders $0+1+2$, and it is a multiple of $3$. We assign the remainders to the groups in $3!=6$ ways, and within each group we arrange the three digits in $6$ ways: $6\cdot6^3=1296$ labelings.
 
 The digits are all different, so the nine rotations of a labeling are all different. So there are $\frac{1296}9=144$ arrangements.`
     },
     "ch-22": {
       kind: "practice", slug: "2022-aime-i-6", answer: "228", prompt: "Enter a number.",
       hints: [String.raw`First count the pairs that only satisfy the increasing order. Which values of $a$ and $b$ are impossible right away?`, String.raw`An arithmetic progression with both $a$ and $b$ needs two of the given numbers. How far apart must they be?`],
-      solution: String.raw`We need $5<a<b<30$. If $a=6$, then $3,4,5,6$ is a progression. If $a$ or $b$ is $20$, then $20,30,40,50$ is one. So $a$ and $b$ come from the $22$ numbers $7,\dots,19,21,\dots,29$. That's $\binom{22}2=231$ pairs.
+      solution: String.raw`We need $5<a<b<30$. If $a=6$, then $3,4,5,6$ is a progression. If $a$ or $b$ is $20$, then $20,30,40,50$ is one. So $a$ and $b$ come from the $22$ numbers $7,\dots,19,21,\dots,29$. That is $\binom{22}2=231$ pairs.
 
 A progression with only one of $a,b$ needs three of the given numbers. With three of $3,4,5$ it is the case $a=6$, and with $30,40,50$ it is the number $20$. With two of $3,4,5$ the step is at most $2$, and with two of $30,40,50$ it is at least $10$, so such a mixture is impossible.
 
 A progression with both $a$ and $b$ uses two of the given numbers.
 - Two of $3,4,5$, and then $a,b$: the step is $1$ or $2$. $4,5,6,7$ has $a=6$, which is excluded already. $3,5,7,9$ is new: $(7,9)$.
 - $a,b$, and then two of $30,40,50$: $10,20,30,40$ and $20,30,40,50$ contain $20$. The step $20$ is too large.
-- One of $3,4,5$, then $a,b$, then one of $30,40,50$: the difference must be a multiple of $3$. $3$ and $30$ give $(12,21)$, $4$ and $40$ give $(16,28)$, and $5$ and $50$ give $(20,35)$, which isn't allowed anyway.
+- One of $3,4,5$, then $a,b$, then one of $30,40,50$: the difference must be a multiple of $3$. $3$ and $30$ give $(12,21)$, $4$ and $40$ give $(16,28)$, and $5$ and $50$ give $(20,35)$, which is not allowed anyway.
 
 So three more pairs drop out, and $231-3=228$ pairs are left.`
     }

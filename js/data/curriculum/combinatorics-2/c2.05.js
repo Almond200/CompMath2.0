@@ -204,9 +204,9 @@ The same tables work for probabilities, with one change: each step's count is we
 
 ### Practice
 
-{{item:p-bmt25}}
-
 {{item:p-mbmt23}}
+
+{{item:p-bmt25}}
 
 {{item:p-amc19}}`
     },

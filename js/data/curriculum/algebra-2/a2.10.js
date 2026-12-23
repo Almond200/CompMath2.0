@@ -186,7 +186,7 @@ Two sequences defined together, such as $a_{n+1}=-b_n$ and $b_{n+1}=2a_n-3b_n$, 
 {{item:pp-cassini}}`
     },
     "A2.10.5": {
-      body: String.raw`__Extension.__ Nothing later in the volume's chapters depends on this section, but two of this chapter's Challenge Problems ({{ref:ch-hmmt23}} and {{ref:ch-pumac17}}) use its methods; read it before them.
+      body: String.raw`__Optional.__ Nothing later in the volume's chapters depends on this section, but two of this chapter's Challenge Problems ({{ref:ch-hmmt23}} and {{ref:ch-pumac17}}) use its methods; read it before them.
 
 A recurrence $a_{n+1}=f(a_n)$ iterates the function $f$ (A2.8.2). When $f$ is linear we can solve it (Section A2.10.2). This section solves it for the next simplest functions, the __linear-fractional__ ones, $f(x)=\dfrac{px+q}{rx+s}$ with $r\ne0$ and $ps-qr\ne0$. The idea is the same: transform the sequence until it becomes arithmetic or geometric.
 
@@ -244,7 +244,7 @@ In each model, the recurrence came from a statement about one step: the largest 
 {{item:p-amc23}}`
     },
     "A2.10.7": {
-      body: String.raw`__Extension.__ A second-pass section. Section A2.10.8 uses its results, so read the two together.
+      body: String.raw`__Optional.__ A second-pass section. Section A2.10.8 uses its results, so read the two together.
 
 Many problems ask what a sequence approaches. A sequence $a_n$ __converges__ to $L$, or has __limit__ $L$, if $\lvert a_n-L\rvert$ becomes and stays smaller than any positive number we name. This volume uses only the facts A1.9 used for infinite geometric series: if $0\le\lvert p\rvert<1$, then $p^n$ tends to $0$; and a sequence that is __increasing and bounded above__ (or decreasing and bounded below) converges. The second fact is a property of the real numbers; we use it without proof.
 

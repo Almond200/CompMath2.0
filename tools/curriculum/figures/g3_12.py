@@ -270,7 +270,7 @@ hh = sqrt(108); hexb = [A3(12 * cos(k * pi / 3), 12 * sin(k * pi / 3), 0) for k 
 Ah, Bh, Ch, Dh = hexb[0], hexb[1], hexb[5], hext[0]; n_ = np.cross(Bh - Dh, Ch - Dh); assert close(degrees(acos(abs(n_[2]) / np.linalg.norm(n_))), 60)
 Mh = (Bh + Ch) / 2; assert close(degrees(atan2(hh, d3(Ah, Mh))), 60)
 vw = View(-35, 24)
-f = fig3("hexprism", "The hexagonal prism with the pyramid cut off at vertex A: the triangle through the three neighbours of A, and the angle of 60 degrees at the midpoint M of the base edge",
+f = fig3("hexprism", "The hexagonal prism with the pyramid cut off at vertex A: the triangle through the three neighbors of A, and the angle of 60 degrees at the midpoint M of the base edge",
          r"$AM=6$ in the base and $AA'=h$, so $\tan60^\circ=\dfrac h6$ and $h^2=108$.", hexb + hext, vw, width=340)
 solid(f, vw, hexb + hext)
 for p, q in ((Bh, Ch), (Bh, Dh), (Ch, Dh)): s3(f, vw, p, q, "key")

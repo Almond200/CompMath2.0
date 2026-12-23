@@ -74,7 +74,7 @@ __The bound.__ A ball of radius $\rho$ centered at $P$ inside the tetrahedron ha
 $$\begin{aligned}3V=\sum S_id_i\ge\rho\,S,\\\rho\le\frac{3V}S=\frac{36}{12\sqrt{14}}=\frac{3\sqrt{14}}{14}.\end{aligned}$$
 The insphere, centered at the center of the box, touches all four faces and attains the bound. The answer is $\frac{3\sqrt{14}}{14}$.
 
-The inequality is the same weighted-sum argument as {{go:G3.10:weights|bounds from cancelling normals}}: the four face-area vectors add to zero, so no point is far from every face at once.
+The inequality is the same weighted-sum argument as {{go:G3.10:weights|bounds from canceling normals}}: the four face-area vectors add to zero, so no point is far from every face at once.
 
 {{fig:review-ball}}`
     },

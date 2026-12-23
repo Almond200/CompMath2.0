@@ -105,7 +105,7 @@ assert len(edges) == 7
 assert all((G[a] > 3) != (G[b] > 3) for a, b in edges)
 assert sum(abs(G[a] - G[b]) for a, b in edges) == 23
 f = Fig("grid23", "A grid of two rows and three columns. Top row: 2, 6, 3. Bottom row: 5, 1, 4. The cells holding 4, 5 and 6 are shaded",
-        "Every two cells that share a side hold one label from $4,5,6$ (shaded) and one from $1,2,3$, and the middle cells, with three neighbours each, hold $6$ and $1$. The differences add up to $23$.",
+        "Every two cells that share a side hold one label from $4,5,6$ (shaded) and one from $1,2,3$, and the middle cells, with three neighbors each, hold $6$ and $1$. The differences add up to $23$.",
         (-0.3, 3.3, -0.3, 2.3), width=210)
 for (r, c), v in G.items():
     x, y = c, 1 - r
@@ -124,7 +124,7 @@ cubeV = [(x, y, z) for x in (0, 1) for y in (0, 1) for z in (0, 1)]
 cubeE = {frozenset((i, j)) for i, j in combinations(range(8), 2) if sum(abs(a - b) for a, b in zip(cubeV[i], cubeV[j])) == 1}
 assert common_ok(twoK4, 8) and common_ok(cubeE, 8) and len(cubeE) == 12
 f = Fig("hmmt", "Left: two separate groups of four points, each group with all six lines between its points. Right: the eight corners and twelve edges of a cube",
-        "The two road maps up to relabeling: two separate groups of four cities, each joined in all ways, and the cube. In both, every city has three roads and any two cities share $0$ or $2$ neighbours.",
+        "The two road maps up to relabeling: two separate groups of four cities, each joined in all ways, and the cube. In both, every city has three roads and any two cities share $0$ or $2$ neighbors.",
         (-0.3, 6.6, -0.4, 3.4), width=380)
 for off in ((0, 1.6), (0, 0)):
     sq = [add(off, p) for p in ((0, 0), (1.3, 0), (1.3, 1.3), (0, 1.3))]
@@ -208,7 +208,7 @@ keep(f)
 for name, L, best in (("path6", [3, 5, 1, 6, 2, 4], 17), ("path5", [2, 4, 1, 5, 3], 11)):
     n = len(L); D = [abs(a - b) for a, b in zip(L, L[1:])]
     assert score(L, False) == best == max(score(p, False) for p in permutations(range(1, n + 1)))
-    f = Fig(name, f"A path of {n} vertices labelled {', '.join(map(str, L))}, with the differences {', '.join(map(str, D))} below its edges",
+    f = Fig(name, f"A path of {n} vertices labeled {', '.join(map(str, L))}, with the differences {', '.join(map(str, D))} below its edges",
             f"The labels ${','.join(map(str, L))}$ along the path, with the differences below the edges: ${'+'.join(map(str, D))}={best}$.",
             (-0.4, n - 0.6, -0.7, 0.7), width=70 * n)
     f.seg((0, 0), (n - 1, 0))

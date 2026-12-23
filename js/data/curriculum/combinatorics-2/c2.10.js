@@ -233,7 +233,9 @@ When the walk is not fair, or its probabilities change from state to state, ther
 {{item:p-aime19b}}`
     },
     "C2.10.4": {
-      body: String.raw`Two games can have the same average and feel completely different: winning one dollar every time, or a hundred dollars once in a hundred times. The expected value does not see the difference; the variance does.
+      body: String.raw`__Optional.__ This section is an extension. Nothing later in this book depends on it; C3.10 builds on it.
+
+Two games can have the same average and feel completely different: winning one dollar every time, or a hundred dollars once in a hundred times. The expected value does not see the difference; the variance does.
 
 :::definition def-var | Variance and standard deviation | variance; spread; standard deviation; second moment
 Let $X$ have mean $\mu=E[X]$. The __variance__ of $X$ is $\operatorname{Var}(X)=E\bigl[(X-\mu)^2\bigr]$, the expected squared distance from the mean, and the __standard deviation__ is $\sqrt{\operatorname{Var}(X)}$.

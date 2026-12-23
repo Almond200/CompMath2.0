@@ -482,6 +482,7 @@ So $AD=\sqrt{31}$. Going the other way, through $F$ and $E$, gives the same answ
     "p-ahsme97": {
       kind: "practice",
       slug: "1997-ahsme-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`Since $ABCD$ is a parallelogram, $A+C=B+D$, so the midpoints of $AC$ and $BD$ are the same point, the center of $ABCD$. Each of $M$ and $N$ is that center moved along the common ray direction, by the average of the two heights:
 $$M:\ \tfrac{10+18}2=14,\qquad N:\ \tfrac{8+22}2=15.$$
@@ -597,6 +598,7 @@ So $A$ is the midpoint of $FB$: the point $F$ is on line $AB$ beyond $A$, with $
     "p-ahsme67": {
       kind: "practice",
       slug: "1967-ahsme-34",
+      prompt: "Enter the letter of your choice.",
       answer: "A",
       solution: String.raw`With denominators $n+1$,
 $$D=(n:1:0),\ E=(0:n:1),\ F=(1:0:n).$$
@@ -631,6 +633,7 @@ A point of line $AM$ is $(t:1:1)$, and $3t-7=0$ gives $G=(7:3:3)=\tfrac7{13}A+\t
     "p-umd10": {
       kind: "practice",
       slug: "2010-umd-hsmc-part-i-24",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Let $M=(\alpha,\beta,\gamma)$. The lines through $M$ parallel to $AB$ and $AC$ cut off, together with $BC$, a small triangle similar to $ABC$ whose apex is $M$. Its height over $BC$ is $\alpha$ times that of $ABC$, so its base, the middle piece of $BC$, is $\alpha a$. Likewise the middle pieces of $CA$ and $AB$ are $\beta b$ and $\gamma c$ ({{ref:fig:umd10}}).
 
@@ -1042,6 +1045,7 @@ The square has area $1$, like the parallelogram, so $[AMN]=\boxed{\tfrac38}$.`
     "r-umd16": {
       kind: "practice",
       slug: "2016-umd-hsmc-part-i-19",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`Let $BM=t\cdot BC$. The lines through $M$ cut off two triangles similar to $ABC$, at $B$ with ratio $t$ and at $C$ with ratio $1-t$. The parallelogram is what remains:
 $$1-t^2-(1-t)^2=2t(1-t).$$
@@ -1062,6 +1066,7 @@ It lies between $X$ and $Y$ when this is between $0$ and $2023$. The upper bound
     "r-ahsme71": {
       kind: "practice",
       slug: "1971-ahsme-26",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       solution: String.raw`$F=(2:0:1)$, since $AF:FC=1:2$. The midpoint of $BF$ is
 $$G=\tfrac12B+\tfrac12\bigl(\tfrac23A+\tfrac13C\bigr)=(2:3:1).$$
@@ -1070,6 +1075,7 @@ Line $AG$ meets $BC$ at $E=(0:3:1)$, so $BE:EC=1:3$, answer $\boxed{\text{B}}$.`
     "r-ahsme65": {
       kind: "practice",
       slug: "1965-ahsme-37",
+      prompt: "Enter the letter of your choice.",
       answer: "C",
       solution: String.raw`$E=(3:1:0)$ and $D=(0:1:2)$. A point of $CE$ has $x:y=3:1$, and a point of $AD$ has $y:z=1:2$, so $F=(3:1:2)$, with sum $6$.
 

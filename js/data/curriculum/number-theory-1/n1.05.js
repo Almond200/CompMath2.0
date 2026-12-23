@@ -16,7 +16,7 @@ This gives $b=7$. The stone is right, if its people have seven fingers.
 
 In {{ref:fig:groups}} the same $30$ dots are grouped in two ways. On the left there are three groups of ten, and we write $30$. On the right there are four groups of seven and two single dots, and they write $42$. The number is the same. Only its name has changed.
 
-Digits belong to the way of writing and not to the number. That's why questions about digits are a little strange, and why they need their own tools. In this chapter we turn each question about digits into an equation about numbers.
+Digits belong to the way of writing and not to the number. That is why questions about digits are a little strange, and why they need their own tools. In this chapter we turn each question about digits into an equation about numbers.
 
 {{item:c-open}}
 
@@ -382,11 +382,11 @@ For a difference the two numbers want opposite things. To make it small, we choo
 
 {{item:ex-90a}}
 
-For products the columns aren't enough. With the digits $1,2,3,4$ both $41\cdot32$ and $42\cdot31$ have the sum $73$. The products are $1312$ and $1302$. For a fixed sum the product is larger when the numbers are closer together, since $xy=\left(\frac{x+y}2\right)^2-\left(\frac{x-y}2\right)^2$. So we first place the digits for the sum, and then make the two numbers as equal as possible.
+For products the columns are not enough. With the digits $1,2,3,4$ both $41\cdot32$ and $42\cdot31$ have the sum $73$. The products are $1312$ and $1302$. For a fixed sum the product is larger when the numbers are closer together, since $xy=\left(\frac{x+y}2\right)^2-\left(\frac{x-y}2\right)^2$. So we first place the digits for the sum, and then make the two numbers as equal as possible.
 
 ### Letters for digits
 
-If letters stand for digits, we write one equation for each column. The carry isn't known, but it is only $0$ or $1$ when two numbers are added. So we try both.
+If letters stand for digits, we write one equation for each column. The carry is not known, but it is only $0$ or $1$ when two numbers are added. So we try both.
 
 {{item:ex-14b}}
 
@@ -491,7 +491,7 @@ If letters stand for digits, we write one equation for each column. The carry is
 {{item:f-73a}}`
     },
     "N1.5.5": {
-      body: String.raw`In $0.3\overline{215}=0.3215215\dots$ the repetition doesn't begin directly after the point. The digit $3$ comes only once. We need two shifts now. We move the point once so that the block begins directly behind it, and once so that one more block has passed.
+      body: String.raw`In $0.3\overline{215}=0.3215215\dots$ the repetition does not begin directly after the point. The digit $3$ comes only once. We need two shifts now. We move the point once so that the block begins directly behind it, and once so that one more block has passed.
 
 {{fig:shift}}
 
@@ -632,7 +632,7 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 
 ### Common mistakes
 
-- Using a digit that doesn't exist in the base.
+- Using a digit that does not exist in the base.
 - Stopping after the units column and not checking the others.
 - Forgetting a zero inside a repeating block.
 - Judging a fraction before it is in lowest terms.
@@ -640,7 +640,7 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 
 ### Where this goes next
 
-When we changed a number into another base, we took the full groups and the rest. For $-2013$ this was already less clear: which multiple is "the full groups" when the number is negative? And what about numbers like $\sqrt2$, which have no repeating block at all? In N1.6 we look at the integer part exactly, also for negative numbers, and we prove that some numbers aren't fractions.`
+When we changed a number into another base, we took the full groups and the rest. For $-2013$ this was already less clear: which multiple is "the full groups" when the number is negative? And what about numbers like $\sqrt2$, which have no repeating block at all? In N1.6 we look at the integer part exactly, also for negative numbers, and we prove that some numbers are not fractions.`
   },
   items: {
     "c-open": {
@@ -648,7 +648,7 @@ When we changed a number into another base, we took the full groups and the rest
       q: String.raw`In the same writing system with groups of seven, what comes directly after $26$?`,
       choices: [String.raw`$27$`, String.raw`$30$`, String.raw`$36$`, String.raw`$31$`],
       answer: "B",
-      solution: String.raw`$26$ means two groups of seven and six single ones. One more makes a third full group, and nothing is left. So we write $30$. The digit $7$ doesn't exist here, just as we have no single digit for ten.`
+      solution: String.raw`$26$ means two groups of seven and six single ones. One more makes a third full group, and nothing is left. So we write $30$. The digit $7$ does not exist here, just as we have no single digit for ten.`
     },
     "ex-25b": {
       kind: "example", slug: "2025-amc-10b-4",
@@ -676,7 +676,7 @@ In the second problem the units are again $5+4=9=b+2$, so only $b=7$ is possible
     },
     "a-25a": {
       kind: "practice", slug: "2025-amc-8-2", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There is one sign for $10000$, four for $100$, two for $10$ and three for $1$. Together this is $10423$, choice (B). There is no sign for "no thousands". The Egyptians didn't need a zero, because their signs have no places.`
+      solution: String.raw`There is one sign for $10000$, four for $100$, two for $10$ and three for $1$. Together this is $10423$, choice (B). There is no sign for "no thousands". The Egyptians did not need a zero, because their signs have no places.`
     },
     "a-99f": {
       kind: "practice", slug: "1999-fermat-contest-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -732,7 +732,7 @@ In the second problem the units are again $5+4=9=b+2$, so only $b=7$ is possible
     },
     "a-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-18", answer: "319", prompt: "Enter a number.",
-      solution: String.raw`Units: $B+C$ ends in $0$. If both were $0$, the hundreds would give $A=14_7=11$, which isn't a digit. So $B+C=7$ with the carry $1$. Next column: $2C+1$ ends in $0$. It is odd and at most $13$, so it is $7$, and $C=3$, $B=4$. The carry is $1$. Hundreds: $A+4+1=14_7=11$, so $A=6$. The number is $634_7=6\cdot49+3\cdot7+4=319$.`
+      solution: String.raw`Units: $B+C$ ends in $0$. If both were $0$, the hundreds would give $A=14_7=11$, which is not a digit. So $B+C=7$ with the carry $1$. Next column: $2C+1$ ends in $0$. It is odd and at most $13$, so it is $7$, and $C=3$, $B=4$. The carry is $1$. Hundreds: $A+4+1=14_7=11$, so $A=6$. The number is $634_7=6\cdot49+3\cdot7+4=319$.`
     },
     "a-57a": {
       kind: "practice", slug: "1957-ahsme-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -760,13 +760,13 @@ In the second problem the units are again $5+4=9=b+2$, so only $b=7$ is possible
     },
     "a-08d": {
       kind: "practice", slug: "2008-columbus-state-tournament-43", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$ac^3+ac^2+bc+b=(c+1)(ac^2+b)=2008=8\cdot251$. The prime $251$ divides one bracket. If $c+1$ is a multiple of $251$, then $ac^2+b$ is far too large. So $c+1$ is $2$, $4$ or $8$. For $c=7$ we have $49a+b=251$ with $a=5$, $b=6$. For $c=3$ we would need $9a+b=502$ with digits up to $2$, which is impossible, and $c=1$ isn't a base.
+      solution: String.raw`$ac^3+ac^2+bc+b=(c+1)(ac^2+b)=2008=8\cdot251$. The prime $251$ divides one bracket. If $c+1$ is a multiple of $251$, then $ac^2+b$ is far too large. So $c+1$ is $2$, $4$ or $8$. For $c=7$ we have $49a+b=251$ with $a=5$, $b=6$. For $c=3$ we would need $9a+b=502$ with digits up to $2$, which is impossible, and $c=1$ is not a base.
 
 So $a-2b+c=5-12+7=0$, choice (A).`
     },
     "a-21s": {
       kind: "practice", slug: "2021-spring-amc-10a-11", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The difference is $2b^3+2b+1-(2b^2+2b+1)=2b^2(b-1)$. It isn't a multiple of $3$ when neither $b$ nor $b-1$ is one. Among the choices only $8$ is such a number, choice (E).`
+      solution: String.raw`The difference is $2b^3+2b+1-(2b^2+2b+1)=2b^2(b-1)$. It is not a multiple of $3$ when neither $b$ nor $b-1$ is one. Among the choices only $8$ is such a number, choice (E).`
     },
     "a-13n": {
       kind: "practice", slug: "2013-hmmt-november-theme-6", answer: "2017", prompt: "Enter a number.",
@@ -798,7 +798,7 @@ So $a-2b+c=5-12+7=0$, choice (A).`
     },
     "a-11r": {
       kind: "practice", slug: "2011-pumac-division-b-number-theory-2", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`The first robot uses the base $s$, a perfect square. In every base the own base is written "$10$". Its "$16$" means $s+6$. The sum $2s+6$ is a factorial, so $s=\frac{n!-6}2$. For $n=4$ we get $s=9$, a square larger than the digit $6$. For $n=3$ we get $0$, and for $n=5$ we get $57$. For $n\ge6$ the number $\frac{n!}2$ is a multiple of $9$, so $s=\frac{n!}2-3$ is a multiple of $3$, but not of $9$, and it isn't a square. So the answer is $4$.`
+      solution: String.raw`The first robot uses the base $s$, a perfect square. In every base the own base is written "$10$". Its "$16$" means $s+6$. The sum $2s+6$ is a factorial, so $s=\frac{n!-6}2$. For $n=4$ we get $s=9$, a square larger than the digit $6$. For $n=3$ we get $0$, and for $n=5$ we get $57$. For $n\ge6$ the number $\frac{n!}2$ is a multiple of $9$, so $s=\frac{n!}2-3$ is a multiple of $3$, but not of $9$, and it is not a square. So the answer is $4$.`
     },
     "a-81a": {
       kind: "practice", slug: "1981-ahsme-16", answer: "E", prompt: "Enter the letter of your choice.",
@@ -836,7 +836,7 @@ So the number is written $200203$. Check: $-2048+32+3=-2013$.`
       kind: "practice", slug: "2015-hmmt-november-general-3", answer: "13", prompt: "Enter a number.",
       solution: String.raw`With $11$ red pills and no blue one the weight would be $2^{11}=2048$. A blue pill that is followed by $k$ red ones lowers the final weight by $2^k$. So we write $2048-2015=33$ as a sum of powers of $2$. $33=32+1$ needs two blue pills. This makes $13$ pills.
 
-With $10$ red pills or fewer he gets at most $1024$. With $12$ red pills he must lose $4096-2015=2081$. This isn't a power of $2$, so he needs at least two blue pills and $14$ in total. With $13$ red pills he also needs a blue one. So the minimum is $13$.`
+With $10$ red pills or fewer he gets at most $1024$. With $12$ red pills he must lose $4096-2015=2081$. This is not a power of $2$, so he needs at least two blue pills and $14$ in total. With $13$ red pills he also needs a blue one. So the minimum is $13$.`
     },
     "a-15a": {
       kind: "practice", slug: "2015-amc-10a-18", answer: "E", prompt: "Enter the letter of your choice.",
@@ -909,7 +909,7 @@ Only the last four digits change: $1110-321=789$. So $N$ has $318$ ones, then a 
       q: String.raw`A two-digit number becomes $20$ larger when its digits are exchanged. Which statement is right?`,
       choices: [String.raw`The digits differ by $2$.`, String.raw`The digits differ by $20$.`, String.raw`There is no such number.`, String.raw`The number is $13$.`],
       answer: "C",
-      solution: String.raw`The difference is always a multiple of $9$, and $20$ isn't. The first choice is tempting because $20$ is "two tens". But the units digit falls while the tens digit rises. For digits that differ by $2$, the difference is $18$.`
+      solution: String.raw`The difference is always a multiple of $9$, and $20$ is not. The first choice is tempting because $20$ is "two tens". But the units digit falls while the tens digit rises. For digits that differ by $2$, the difference is $18$.`
     },
     "b-03c": {
       kind: "practice", slug: "2003-cayley-contest-11", answer: "E", prompt: "Enter the letter of your choice.",
@@ -927,7 +927,7 @@ Only the last four digits change: $1110-321=789$. So $N$ has $318$ ones, then a 
       kind: "practice", slug: "2001-pascal-contest-13", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`If Pierre was born in $\overline{19ab}$, then $2001-1900-10a-b=1+9+a+b$, so $11a+2b=91$. So $a$ is odd. For $a=7$ we get $b=7$. For $a=9$ the left side is too large, and for $a\le5$ we would need $b\ge18$.
 
-Earlier years don't work, because he would be over $100$, and no digit sum is that large. From $2000$ on he would be at most $1$. The year is $1977$, choice (D).`
+Earlier years do not work, because he would be over $100$, and no digit sum is that large. From $2000$ on he would be at most $1$. The year is $1977$, choice (D).`
     },
     "b-17c": {
       kind: "practice", slug: "2017-columbus-state-tournament-8", answer: "E", prompt: "Enter the letter of your choice.",
@@ -939,7 +939,7 @@ Earlier years don't work, because he would be over $100$, and no digit sum is th
     },
     "b-25m": {
       kind: "practice", slug: "2025-mbmt-lower-number-theory-4", answer: "45", prompt: "Enter a number.",
-      solution: String.raw`A single digit isn't five times itself. For two digits $10a+b=5a+5b$, so $5a=4b$. So $a=4$, $b=5$ and $N=45$.`
+      solution: String.raw`A single digit is not five times itself. For two digits $10a+b=5a+5b$, so $5a=4b$. So $a=4$, $b=5$ and $N=45$.`
     },
     "b-22m": {
       kind: "practice", slug: "2022-mbmt-lower-algebra-4", answer: "727", prompt: "Enter a number.",
@@ -955,7 +955,7 @@ Earlier years don't work, because he would be over $100$, and no digit sum is th
     },
     "b-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-17", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sum is $11(a+b)$. So $11$ always divides it, and $13$ doesn't in general, choice (D).`
+      solution: String.raw`The sum is $11(a+b)$. So $11$ always divides it, and $13$ does not in general, choice (D).`
     },
     "b-08c": {
       kind: "practice", slug: "2008-columbus-state-tournament-12", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1031,7 +1031,7 @@ Earlier years don't work, because he would be over $100$, and no digit sum is th
     },
     "b-57a": {
       kind: "practice", slug: "1957-ahsme-24", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$(10a+b)^2-(10b+a)^2=9(a-b)\cdot11(a+b)$. So $9$, $11$, the sum and the difference of the digits always divide it. The product doesn't: $52^2-25^2=2704-625=2079$ is odd, so $10$ doesn't divide it, choice (B).`
+      solution: String.raw`$(10a+b)^2-(10b+a)^2=9(a-b)\cdot11(a+b)$. So $9$, $11$, the sum and the difference of the digits always divide it. The product does not: $52^2-25^2=2704-625=2079$ is odd, so $10$ does not divide it, choice (B).`
     },
     "b-57b": {
       kind: "practice", slug: "1957-ahsme-38", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1200,9 +1200,9 @@ After $15$ steps the remainder $1$ is back, and not earlier. So $n=15$.`
     },
     "d-19m": {
       kind: "practice", slug: "2019-mbmt-lower-number-theory-7", answer: "9", prompt: "Enter a number.",
-      solution: String.raw`If $x$ is imbalanced with the digit $d$ at the end, then $x$ is a terminating decimal plus $\frac d{9\cdot10^k}$. So $9x$ terminates, and it isn't imbalanced. So $n=9$ is always enough.
+      solution: String.raw`If $x$ is imbalanced with the digit $d$ at the end, then $x$ is a terminating decimal plus $\frac d{9\cdot10^k}$. So $9x$ terminates, and it is not imbalanced. So $n=9$ is always enough.
 
-For $x=\frac19$ the numbers $x,2x,\dots,8x$ are $0.\overline1,\dots,0.\overline8$, and all are imbalanced. So $8$ isn't enough. The answer is $9$.`
+For $x=\frac19$ the numbers $x,2x,\dots,8x$ are $0.\overline1,\dots,0.\overline8$, and all are imbalanced. So $8$ is not enough. The answer is $9$.`
     },
     "d-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-8", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1259,7 +1259,7 @@ The tens carry $1$, so in the hundreds $7+A+1$ ends in $7$. So $A=9$. The number
     },
     "f-08p": {
       kind: "practice", slug: "2008-pascal-contest-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Units: $c+f$ ends in $0$, and it isn't $0$, so $c+f=10$. With the carry $b+e+1=10$ and $a+d+1=10$. The sum is $10+9+9=28$, choice (D).`
+      solution: String.raw`Units: $c+f$ ends in $0$, and it is not $0$, so $c+f=10$. With the carry $b+e+1=10$ and $a+d+1=10$. The sum is $10+9+9=28$, choice (D).`
     },
     "f-19c": {
       kind: "practice", slug: "2019-cayley-contest-13", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1271,7 +1271,7 @@ The tens carry $1$, so in the hundreds $7+A+1$ ends in $7$. So $A=9$. The number
     },
     "f-21f": {
       kind: "practice", slug: "2021-fermat-contest-11", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Units: $2R$ ends in $0$. $R=0$ isn't possible, since $R$ is the first digit of the sum. So $R=5$ with a carry. Tens: $7+9+1=17$, so $Q=7$ with a carry. Hundreds: $P+3+1=5$, so $P=1$. The sum is $13$, choice (A).`
+      solution: String.raw`Units: $2R$ ends in $0$. $R=0$ is not possible, since $R$ is the first digit of the sum. So $R=5$ with a carry. Tens: $7+9+1=17$, so $Q=7$ with a carry. Hundreds: $P+3+1=5$, so $P=1$. The sum is $13$, choice (A).`
     },
     "f-06c": {
       kind: "practice", slug: "2006-cayley-contest-15", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1283,7 +1283,7 @@ The tens carry $1$, so in the hundreds $7+A+1$ ends in $7$. So $A=9$. The number
     },
     "f-05c": {
       kind: "practice", slug: "2005-calgary-junior-math-contest-4", answer: "621", prompt: "Enter a number.",
-      solution: String.raw`Let the digits be $x\ge y\ge z$. If $y>z$, the two largest numbers are $\overline{xyz}$ and $\overline{xzy}$. Their sum is $200x+11(y+z)=1233$. For $x=6$ we get $y+z=3$, so $y=2$ and $z=1$. For $x=5$ the rest is $233$, which isn't a multiple of $11$. For $x\le4$ the rest is at least $433$, which is too large. So the number is $621$.
+      solution: String.raw`Let the digits be $x\ge y\ge z$. If $y>z$, the two largest numbers are $\overline{xyz}$ and $\overline{xzy}$. Their sum is $200x+11(y+z)=1233$. For $x=6$ we get $y+z=3$, so $y=2$ and $z=1$. For $x=5$ the rest is $233$, which is not a multiple of $11$. For $x\le4$ the rest is at least $433$, which is too large. So the number is $621$.
 
 If $y=z$, the two largest numbers are $\overline{xyy}$ and $\overline{yxy}$, and their sum is even. So this case is impossible.`
     },
@@ -1394,14 +1394,14 @@ Hundreds: $2X=10+U$ with $X\le8$. $X=5$ gives $U=0$, which is used. $X=6$, $U=2$
       kind: "practice", slug: "2018-hmmt-november-theme-2", answer: "0", prompt: "Enter a number.",
       solution: String.raw`A four-digit number plus a two-digit number has five digits. The sum is at most $9999+99$, so it begins with $100$: $O=1$, $S=0$, $I=0$. For this CASH must be at least $9901$, so $C=A=9$.
 
-Since $S=0$, we have CASH $=9900+H$. In the units $H+E$ ends in $E$, so $H=0$. Then CASH is $9900$, and with at most $99$ more we don't reach $10000$. So there are $0$ ways.`
+Since $S=0$, we have CASH $=9900+H$. In the units $H+E$ ends in $E$, so $H=0$. Then CASH is $9900$, and with at most $99$ more we do not reach $10000$. So there are $0$ ways.`
     },
     "f-09p": {
       kind: "practice", slug: "2009-pumac-division-a-number-theory-1", answer: "42", prompt: "Enter a number.",
       hints: [String.raw`Which two rules from N1.1 can you use for $17!$?`],
       solution: String.raw`$17!$ is a multiple of $9$ and of $11$. The known digits have the sum $57$. So $57+a+b$ is a multiple of $9$, and $a+b$ is $6$ or $15$. The alternating sum from the right gives $9+a-b$, which must be a multiple of $11$. So $a-b=2$ or $a-b=-9$.
 
-$a+b$ and $a-b$ are both even or both odd. $6$ and $2$ give $a=4$, $b=2$. $15$ and $-9$ give $a=3$, $b=12$, which isn't a digit. So the number is $42$.`
+$a+b$ and $a-b$ are both even or both odd. $6$ and $2$ give $a=4$, $b=2$. $15$ and $-9$ give $a=3$, $b=12$, which is not a digit. So the number is $42$.`
     },
     "f-17h": {
       kind: "practice", slug: "2017-chmmc-individual-2", answer: "65996", prompt: "Enter a number.",
@@ -1472,14 +1472,14 @@ So $x=\frac{3212}{9990}=\frac{1606}{4995}$. Since $4995=3^3\cdot5\cdot37$ and $1
       problem: String.raw`How many of the fractions $\frac12,\frac13,\frac14,\dots,\frac1{12}$ terminate in base $10$, and how many in base $12$?`,
       solution: String.raw`In base $10$ the denominators may only have the primes $2$ and $5$: $2,4,5,8,10$. These are $5$ fractions. In base $12$ the primes are $2$ and $3$: $2,3,4,6,8,9,12$. These are $7$.
 
-For example $\frac18=\frac{18}{144}=\frac1{12}+\frac6{144}=0.16_{12}$. With $\frac15$ it is worse: it doesn't terminate in base $12$.`
+For example $\frac18=\frac{18}{144}=\frac1{12}+\frac6{144}=0.16_{12}$. With $\frac15$ it is worse: it does not terminate in base $12$.`
     },
     "c-pre": {
       kind: "checkpoint",
       q: String.raw`What is $0.1\overline6$ as a fraction?`,
       choices: [String.raw`$\frac{16}{99}$`, String.raw`$\frac{16}{90}$`, String.raw`$\frac{15}{90}$`, String.raw`$\frac{6}{90}$`],
       answer: "C",
-      solution: String.raw`The prefix is $1$ and the block is $6$. So the numerator is $16-1=15$ and the denominator is $90$. This is $\frac16$. The first choice belongs to $0.\overline{16}$. In the second one the prefix wasn't subtracted, and in the last one it was lost.`
+      solution: String.raw`The prefix is $1$ and the block is $6$. So the numerator is $16-1=15$ and the denominator is $90$. This is $\frac16$. The first choice belongs to $0.\overline{16}$. In the second one the prefix was not subtracted, and in the last one it was lost.`
     },
     "g-pre": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-4", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1496,7 +1496,7 @@ For example $\frac18=\frac{18}{144}=\frac1{12}+\frac6{144}=0.16_{12}$. With $\fr
     },
     "g-18u": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$5\cdot512+4\cdot64+3\cdot8+2=2842$, and $\frac18$ doesn't change it. The hundreds digit is $8$, choice (D).`
+      solution: String.raw`$5\cdot512+4\cdot64+3\cdot8+2=2842$, and $\frac18$ does not change it. The hundreds digit is $8$, choice (D).`
     },
     "g-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-15", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1514,7 +1514,7 @@ For example $\frac18=\frac{18}{144}=\frac1{12}+\frac6{144}=0.16_{12}$. With $\fr
     "g-both": {
       kind: "practice", answer: "30", prompt: "Enter a number.",
       problem: String.raw`What is the smallest base in which both $\frac1{12}$ and $\frac1{45}$ terminate?`,
-      solution: String.raw`$12=2^2\cdot3$ and $45=3^2\cdot5$. So the base must be a multiple of $2$, $3$ and $5$. The smallest one is $30$. The exponents don't matter, because $b^k$ has as many factors as we want.`
+      solution: String.raw`$12=2^2\cdot3$ and $45=3^2\cdot5$. So the base must be a multiple of $2$, $3$ and $5$. The smallest one is $30$. The exponents do not matter, because $b^k$ has as many factors as we want.`
     },
     "g-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-27", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1549,7 +1549,7 @@ Since $91$ divides $1001=1000+1$, it divides the number exactly when it divides 
       q: String.raw`A number in base $16$ has the digit sum $30$. By which of these is it surely divisible?`,
       choices: [String.raw`$9$`, String.raw`$17$`, String.raw`$30$`, String.raw`$15$`],
       answer: "D",
-      solution: String.raw`In base $16$ the digit sum tells us the remainder on division by $15$. Since $15\mid30$, the number is a multiple of $15$. The $9$ belongs to base ten. For $17$ we would need the alternating sum. And the digit sum itself needn't be a divisor: only the remainders on division by $15$ agree.`
+      solution: String.raw`In base $16$ the digit sum tells us the remainder on division by $15$. Since $15\mid30$, the number is a multiple of $15$. The $9$ belongs to base ten. For $17$ we would need the alternating sum. And the digit sum itself need not be a divisor: only the remainders on division by $15$ agree.`
     },
     "h-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-6", answer: "3", prompt: "Enter a number.",
@@ -1557,7 +1557,7 @@ Since $91$ divides $1001=1000+1$, it divides the number exactly when it divides 
     },
     "h-19b": {
       kind: "practice", slug: "2019-bmmt-individual-11", answer: "3", prompt: "Enter a number.",
-      solution: String.raw`Doubling never makes a multiple of $3$ out of a number that isn't one. The digit sum doesn't either, because it has the same remainder on division by $3$. She starts at $1$. So she never reaches $3$. She can reach $1$ and $2$. So the answer is $3$.`
+      solution: String.raw`Doubling never makes a multiple of $3$ out of a number that is not one. The digit sum does not either, because it has the same remainder on division by $3$. She starts at $1$. So she never reaches $3$. She can reach $1$ and $2$. So the answer is $3$.`
     },
     "h-alt": {
       kind: "practice", answer: "7", prompt: "Enter a number.",
@@ -1570,7 +1570,7 @@ Since $91$ divides $1001=1000+1$, it divides the number exactly when it divides 
     },
     "h-16p": {
       kind: "practice", slug: "2016-pumac-division-b-number-theory-2", answer: "162", prompt: "Enter a number.",
-      solution: String.raw`Let $n=3k\cdot s(n)$. Then $3\mid n$, so $3\mid s(n)$. So $9\mid n$, and then $9\mid s(n)$. For $s(n)=9$ we have $27\mid n$: $27,54,81$. For $s(n)=18$ we have $n=99$, which isn't a multiple of $18$. The sum is $162$.`
+      solution: String.raw`Let $n=3k\cdot s(n)$. Then $3\mid n$, so $3\mid s(n)$. So $9\mid n$, and then $9\mid s(n)$. For $s(n)=9$ we have $27\mid n$: $27,54,81$. For $s(n)=18$ we have $n=99$, which is not a multiple of $18$. The sum is $162$.`
     },
     "h-23b": {
       kind: "practice", slug: "2023-bmmt-individual-19", answer: "115", prompt: "Enter a number.",
@@ -1580,7 +1580,7 @@ What remainders can a fourth power leave? A square leaves $0,1,4$ or $7$ (try $0
     },
     "h-17b": {
       kind: "practice", slug: "2017-bmt-discrete-math-4", answer: "9531", prompt: "Enter a number.",
-      solution: String.raw`All five digits have the sum $25$. This isn't a multiple of $9$, so we must leave out at least one digit. With four digits the sum lies between $16$ and $24$, so it must be $18$. So we leave out $7$. The largest number with $9,5,3,1$ is $9531$. Numbers with fewer digits are smaller.`
+      solution: String.raw`All five digits have the sum $25$. This is not a multiple of $9$, so we must leave out at least one digit. With four digits the sum lies between $16$ and $24$, so it must be $18$. So we leave out $7$. The largest number with $9,5,3,1$ is $9531$. Numbers with fewer digits are smaller.`
     },
     "h-23m": {
       kind: "practice", slug: "2023-mbmt-lower-number-theory-8", answer: "334", prompt: "Enter a number.",
@@ -1594,16 +1594,16 @@ What remainders can a fourth power leave? A square leaves $0,1,4$ or $7$ (try $0
       kind: "practice", slug: "2026-mbmt-lower-number-theory-8", answer: "100", prompt: "Enter a number.",
       solution: String.raw`Write $n=10m+d$ with the units digit $d$. Then $n-S(n)=10m-S(m)$. So $d$ has no influence. When $m$ grows by $1$, the value grows by at least $9$, since $S(m)$ grows by at most $1$. So different $m$ give different values.
 
-For $m=0$ the value is $0$, which isn't positive. For $m=99$ it is $990-18=972$, for $m=100$ it is $999$, and for $m=101$ it is $1008$. So $m$ goes from $1$ to $100$. There are $100$ values.`
+For $m=0$ the value is $0$, which is not positive. For $m=99$ it is $990-18=972$, for $m=100$ it is $999$, and for $m=101$ it is $1008$. So $m$ goes from $1$ to $100$. There are $100$ values.`
     },
     "h-24h": {
       kind: "practice", slug: "2024-hmmt-november-theme-2", answer: "49", prompt: "Enter a number.",
       hints: [String.raw`How do carries change the digit sum?`],
-      solution: String.raw`If both piles have a digit sum of at most $6$, then by the {{ref:thm-carrysum}} the whole pile has at most $12$. Since $49$ has the digit sum $13$, he can't divide $49$ in this way.
+      solution: String.raw`If both piles have a digit sum of at most $6$, then by the {{ref:thm-carrysum}} the whole pile has at most $12$. Since $49$ has the digit sum $13$, he cannot divide $49$ in this way.
 
 Every smaller pile $n=10a+b$ can be divided. For $n\le48$ we have $a+b\le12$.
 
-- $b\ge7$: take $6$ crystals away. The rest has the digit sum $a+b-6\le6$, and it isn't empty.
+- $b\ge7$: take $6$ crystals away. The rest has the digit sum $a+b-6\le6$, and it is not empty.
 - $1\le b\le6$ and $a\ge1$: take the piles $10a$ and $b$.
 - $b=0$: $10=5+5$, and otherwise $10$ and $10(a-1)$.
 - $a=0$ and $2\le b\le6$: take one crystal away.
@@ -1637,7 +1637,7 @@ For $18$, $45$ and $90$ all products up to the tenfold have the digit sum $9$. F
     "h-04u": {
       kind: "practice", slug: "2004-umd-hsmc-part-i-23", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What do all these numbers have in common on division by $9$?`],
-      solution: String.raw`All numbers have the digit sum $28$. So they leave the remainder $1$ on division by $9$. Let $b=ka$. Then $b-a=(k-1)a$ is a multiple of $9$. Since $a$ isn't a multiple of $3$, we have $9\mid k-1$, so $k\ge10$. But $b$ is less than ten times $a$, since both have seven digits. So there is no such pair: $0$, choice (A).`
+      solution: String.raw`All numbers have the digit sum $28$. So they leave the remainder $1$ on division by $9$. Let $b=ka$. Then $b-a=(k-1)a$ is a multiple of $9$. Since $a$ is not a multiple of $3$, we have $9\mid k-1$, so $k\ge10$. But $b$ is less than ten times $a$, since both have seven digits. So there is no such pair: $0$, choice (A).`
     },
     "pf-perm": {
       kind: "practice", proof: true,
@@ -1660,7 +1660,7 @@ If $n=2m$, then $n-m=m$, and we are done. If $n=3m$, then $n-m=2m$ is a multiple
     },
     "r-23m": {
       kind: "practice", slug: "2023-bmt-discrete-math-1", answer: "171", prompt: "Enter a number.",
-      solution: String.raw`On division by $5$ the remainder is $1$, so the last digit is $1$ or $6$. The digit sum $2a+b$ is a multiple of $9$. For $a=1$ we get $b=7$, and for $a=6$ we get $b=6$, which isn't different. So the number is $171$.`
+      solution: String.raw`On division by $5$ the remainder is $1$, so the last digit is $1$ or $6$. The digit sum $2a+b$ is a multiple of $9$. For $a=1$ we get $b=7$, and for $a=6$ we get $b=6$, which is not different. So the number is $171$.`
     },
     "r-13l": {
       kind: "practice", slug: "2013-lehigh-math-contest-1", answer: "16", prompt: "Enter a number.",
@@ -1668,7 +1668,7 @@ If $n=2m$, then $n-m=m$, and we are done. If $n=3m$, then $n-m=2m$ is a multiple
     },
     "r-51a": {
       kind: "practice", slug: "1951-ahsme-19", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\overline{abcabc}=1000\cdot\overline{abc}+\overline{abc}=1001\cdot\overline{abc}$. So $1001$ always divides it. Since $1001=7\cdot11\cdot13$, each of these primes does, too, and so "only" is wrong in the first three choices. $256256$ isn't a multiple of $101$, choice (E).`
+      solution: String.raw`$\overline{abcabc}=1000\cdot\overline{abc}+\overline{abc}=1001\cdot\overline{abc}$. So $1001$ always divides it. Since $1001=7\cdot11\cdot13$, each of these primes does, too, and so "only" is wrong in the first three choices. $256256$ is not a multiple of $101$, choice (E).`
     },
     "r-01c": {
       kind: "practice", slug: "2020-columbus-state-tournament-29", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1778,5 +1778,5 @@ The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument wi
     }
   },
   review: { title: "Review Problems", items: ["r-50a", "r-23c", "r-24b", "r-23m", "r-13l", "r-51a", "r-01c", "r-18m", "r-10a", "r-11a", "r-base", "r-10m", "r-99l", "r-15p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-18f", "ch-15f", "ch-20h", "ch-86a", "ch-91a", "ch-97a", "ch-07a", "ch-08a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-18f", "ch-15f", "ch-20h", "ch-86a", "ch-07a", "ch-91a", "ch-97a", "ch-08a"] }
 };

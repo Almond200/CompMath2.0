@@ -98,7 +98,7 @@ for a, b in itertools.combinations(pts, 2):
     if len(on) >= 3 and on not in lines: lines.append(on)
 assert len(lines) == 14 and sum(math.comb(len(l), 3) for l in lines) == 44
 f = Fig("lines4", "The 16 points of a 4 by 4 grid. Drawn through them are the four rows and four columns of four points, the two long diagonals of four points, and four short diagonals of three points each",
-        "The fourteen lines through three or more points of the $4\\times4$ grid: four rows and four columns (in the book's colour), the two diagonals of four points and the four of three points (orange). They hold $16+16+8+4=44$ collinear triples.",
+        "The fourteen lines through three or more points of the $4\\times4$ grid: four rows and four columns (in the book's color), the two diagonals of four points and the four of three points (orange). They hold $16+16+8+4=44$ collinear triples.",
         (-0.6, 3.6, -0.6, 3.6), width=250)
 for l in lines:
     a, b = l[0], l[-1]
@@ -142,7 +142,7 @@ for p in itertools.product((-1, 0, 1), repeat=3): f.dot(proj(p), 3.4)
 keep(f)
 
 # ---- layers: 2018 CMIMC 2 ----
-f = Fig("layers", "Three 3 by 3 grids side by side, labelled bottom, middle and top: the three horizontal layers of a 3 by 3 by 3 cube. A row of the bottom layer and a column of the middle layer are shaded, and the same corner cell is shaded in all three layers to show one vertical line",
+f = Fig("layers", "Three 3 by 3 grids side by side, labeled bottom, middle and top: the three horizontal layers of a 3 by 3 by 3 cube. A row of the bottom layer and a column of the middle layer are shaded, and the same corner cell is shaded in all three layers to show one vertical line",
         "The three horizontal layers of the cube. A line of three cubes is a row of a layer (shaded in the bottom layer), a column of a layer (shaded in the middle layer) or the same cell in all three layers (the shaded corner).",
         (-0.3, 11.4, -1.5, 3.3), width=430)
 shades = [[(2, 0), (2, 1), (2, 2), (0, 2)], [(0, 1), (1, 1), (2, 1), (0, 2)], [(0, 2)]]

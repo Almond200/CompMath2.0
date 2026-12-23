@@ -212,7 +212,7 @@ Tangency also finds extremes. The largest value of $ux+vy$ on an ellipse is foun
 {{item:p-amc04}}`
     },
     "G2.9.6": {
-      body: String.raw`This section is an extension: it explains why conics reflect light the way they do, and nothing later depends on it. The argument is a minimization, and it is worth seeing because the same reflection trick solves shortest-path problems.
+      body: String.raw`__Optional.__ This section is an extension: it explains why conics reflect light the way they do, and nothing later depends on it. The argument is a minimization, and it is worth seeing because the same reflection trick solves shortest-path problems.
 
 Take the ellipse with foci $F_1$, $F_2$ and a point $P$ on it, with tangent line $\ell$. Every point $Q$ of $\ell$ other than $P$ is outside the ellipse (a tangent touches the ellipse only at $P$), and outside the ellipse the focal sum is larger: $QF_1+QF_2>2a=PF_1+PF_2$. So among all points of $\ell$, $P$ minimizes the sum of distances to $F_1$ and $F_2$. Reflect $F_1$ in $\ell$ to $F_1'$ ({{ref:fig:reflect}}). For every point $Q$ of $\ell$, $QF_1=QF_1'$, so $P$ minimizes $QF_1'+QF_2$, and the shortest path from $F_1'$ to $F_2$ is the straight one: $P$ lies on segment $F_1'F_2$.
 
@@ -233,7 +233,7 @@ For problems the second form is the useful one. An ellipse with known foci tange
 {{item:p-reflect}}`
     },
     "G2.9.7": {
-      body: String.raw`This section is a second pass: it handles equations with an $xy$ term, which Section G2.9.4 set aside. The curve $x^2+xy+y^2=1$ is symmetric under exchanging $x$ and $y$, so its axes are probably the lines $y=x$ and $y=-x$, not the coordinate axes. Turning the coordinate axes to match removes the $xy$ term.
+      body: String.raw`__Optional.__ This section is a second pass: it handles equations with an $xy$ term, which Section G2.9.4 set aside. The curve $x^2+xy+y^2=1$ is symmetric under exchanging $x$ and $y$, so its axes are probably the lines $y=x$ and $y=-x$, not the coordinate axes. Turning the coordinate axes to match removes the $xy$ term.
 
 If the axes turn by $\theta$, a point with new coordinates $(X,Y)$ has old coordinates
 $$x=X\cos\theta-Y\sin\theta,\qquad y=X\sin\theta+Y\cos\theta,$$
@@ -741,5 +741,5 @@ The member of the family through the origin ($20\lambda+25\mu=0$) is the pair of
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme69", "r-umd00", "r-ahsme66", "r-utah18", "r-amc04b", "r-ahsme58", "r-amc08", "r-aime01", "r-hmmt00", "r-umd21", "r-amc15b", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc05", "ch-smt13", "ch-smt25", "ch-amc14", "ch-hmmt25", "ch-cmimc17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-amc05", "ch-smt25", "ch-amc14", "ch-hmmt25", "ch-cmimc17"] }
 };

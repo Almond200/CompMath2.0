@@ -19,11 +19,9 @@ about $0.757$, $4.414$ and $25.73$, each $3+2\sqrt2\approx5.83$ times the one be
 
 So the solutions of $x^2-2y^2=7$ form at least two chains. Section 3 proves that there are exactly two, by a finite search with a proof that nothing outside it can start a new chain. The tool is the norm, which turns multiplication of numbers $x+y\sqrt D$ into multiplication of the values of $x^2-Dy^2$ (Section 1). Section 2 proves that one least unit generates all the others, and that a larger one can miss solutions. Sections 4 and 6 study the integer sequences that the chains produce: their recurrences, their periods modulo $m$ and the indices of the terms divisible by $m$. Section 5 uses the norm to turn a question about close approximations to $\sqrt D$ into a finite list of equations.
 
-### From the earlier chapters
+### What you need
 
 The chapter continues Pell's equation from N2.8.3 and N2.9.4, and uses the periods of N3.2.3 and the linear recurrences of C2.5.1.
-
-### What you need
 
 - For a positive integer $D$ that is not a square, $x^2-Dy^2=1$ has a least solution in positive integers, which the continued fraction of $\sqrt D$ finds (N2.9.4).
 - $\left(x^2-Dy^2\right)\left(u^2-Dv^2\right)=(xu+Dyv)^2-D(xv+yu)^2$, so the product of two solutions is a solution (N2.8.3).
@@ -83,6 +81,8 @@ So the units between $1$ and a bound $B$ are found by a finite search: $y\sqrt D
 
 {{item:c-norm}}
 
+### Practice
+
 {{item:p-149}}
 
 {{item:p-units2}}`
@@ -125,6 +125,8 @@ Part 2 also decides whether $x^2-Dy^2=-1$ has a solution, without the period: it
 
 One more warning. N2.9 found solutions of $x^2-Dy^2=\pm1$ among the convergents of $\sqrt D$. A solution of $x^2-Dy^2=n$ with a larger $|n|$ need not be a convergent: $(3,1)$ solves $x^2-2y^2=7$, but the convergents of $\sqrt2$ are $1,\frac32,\frac75,\dots$, and $3$ is not among them. Section 3 finds those solutions by a different finite search.
 
+### Practice
+
 {{item:p-29}}
 
 {{item:p-units5}}`
@@ -164,6 +166,8 @@ Signs follow from the conjugate. For a positive solution $\alpha=x+y\sqrt D$, $\
 {{item:e-13}}
 
 {{item:c-chains}}
+
+### Practice
 
 {{item:p-gen7}}
 
@@ -218,6 +222,8 @@ __Part 2.__ Now the two equations have opposite right sides, so adding them give
 
 A congruence condition on the solutions becomes a condition on the index $k$ in each chain, and by {{ref:trace}} that condition is periodic in $k$. So a condition such as $m\mid y$ selects whole residue classes of indices, chain by chain.
 
+### Practice
+
 {{item:p-filter}}
 
 {{item:p-bmt16}}`
@@ -246,6 +252,8 @@ Since $\frac xy$ is close to $\sqrt D$, part 2 bounds $|N|$ by about $2c\sqrt D$
 {{item:p-below}}
 
 The same idea works for a window cut out by a sequence of inequalities rather than by one, as long as the window shrinks fast.
+
+### Practice
 
 {{item:p-aime98}}`
     },
@@ -285,6 +293,8 @@ __Part 5.__ Part 1 with $m=z$ gives $F_{z+n}\equiv F_{z-1}F_n$, and $F_{z-1}=F_{
 {{item:c-count12}}
 
 {{item:e-amc24}}
+
+### Practice
 
 {{item:p-chmmc10}}
 
@@ -774,7 +784,7 @@ __The least $k$.__ $a_1=1$ and $a_2=35$ give $k=13+735=\boxed{748}$, with the se
       kind: "practice",
       slug: "1997-aime-5",
       answer: "417",
-      solution: String.raw`__The neighbours.__ Near $\frac27\approx0.2857$, the fractions with numerator $1$ or $2$ are $\frac14=0.25$ below and $\frac13\approx0.333$ above; $\frac29$ and $\frac25$ are farther. So $\frac27$ is the closest exactly when $r$ lies between the midpoints:
+      solution: String.raw`__The neighbors.__ Near $\frac27\approx0.2857$, the fractions with numerator $1$ or $2$ are $\frac14=0.25$ below and $\frac13\approx0.333$ above; $\frac29$ and $\frac25$ are farther. So $\frac27$ is the closest exactly when $r$ lies between the midpoints:
 $$\frac{15}{56}<r<\frac{13}{42},$$
 that is, $0.26785\dots<r<0.30952\dots$.
 
@@ -815,6 +825,7 @@ and the next has $x=47321$. So there are $\boxed{6}$.`
     "h-amc22": {
       kind: "practice",
       slug: "2022-amc-10a-25",
+      prompt: "Enter the letter of your choice.",
       answer: "B",
       hints: [String.raw`If one side of $S$ holds $s+1$ lattice points and one side of $R$ holds $r+1$, what does the ratio $\frac94$ say about these two numbers?`],
       solution: String.raw`__The squares.__ Let $R$, $S$, $T$ have edge lengths $r$, $s$, $t$, so they contain $(r+1)^2$, $(s+1)^2$, $(t+1)^2$ lattice points. From $(r+1)^2=\frac94(s+1)^2$, $r+1=3u$ and $s+1=2u$ for a positive integer $u$. $R$ and $S$ share the $s+1$ points on the $y$-axis below the top of $S$, so $R\cup S$ has $9u^2+4u^2-2u$ points, and
