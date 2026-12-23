@@ -476,7 +476,7 @@
   }
   // ---------- covers (owner, 2026-12-05) ----------
   // A gradient book with a spine, a small series line ("Volume II"), the subject, a line-drawn motif
-  // and the book's size. Each subject has its colours; Volume I is lighter and Volume III darker, and
+  // and, on the large cover of the book's own page only, the book's size (owner, 2026-12-23). Each subject has its colours; Volume I is lighter and Volume III darker, and
   // each volume has its own motif.
   const f1 = x => x.toFixed(1);
   const ring = (n, r, cx = 50, cy = 50, start = 0) => Array.from({ length: n }, (_, k) => [cx + r * Math.sin(start + 2 * Math.PI * k / n), cy - r * Math.cos(start + 2 * Math.PI * k / n)]);
@@ -509,7 +509,7 @@
         <span class="bk-series">Volume ${roman}</span>
         <span class="bk-name${/ & /.test(name) ? " bk-name-amp" : ""}${/\S{12,}/.test(name) ? " bk-name-long" : ""}">${esc(name).replace(/ &amp; /g, " &amp;\u00a0")}</span>
         <svg class="bk-motif" viewBox="0 0 100 100">${motif}</svg>
-        ${size === "s" ? "" : `<span class="bk-size"><span>${b.chapters.length} chapters &middot;</span> <span>${sections} sections</span></span>`}
+        ${size !== "l" ? "" : `<span class="bk-size"><span>${b.chapters.length} chapters &middot;</span> <span>${sections} sections</span></span>`}
       </span>`;
   }
   // The line above every page of a book: the way back to the other books (owner, 2026-12-23). Its text has
