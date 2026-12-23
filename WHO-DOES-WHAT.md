@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/clever-goodall-4l3odz` | 2026-12-23 | Paused at the owner's word; G2.1 to G2.4 merged, G2.5 and G2.6 saved, unmerged. |
+| Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/clever-goodall-4l3odz` | 2026-12-23 | Paused at the owner's word, for a new chat to continue; G2.1 to G2.5 merged, G2.6 drafted ([guide](tools/curriculum/figures/pass/README.md)). |
 | Claude | Lessons in the main search | `claude/clever-goodall-4l3odz` | 2026-12-23 | Done. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
 

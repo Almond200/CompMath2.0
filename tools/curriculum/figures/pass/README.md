@@ -1,0 +1,17 @@
+# The figure pass
+
+A diagram for every visual problem, Checkpoint and Example that has none (owner, 2026-12-23). The rules are in [AUTHORING-STANDARD.md §9](../../../../curriculum/AUTHORING-STANDARD.md); what is done and what is next is in [PLAN.md](../../../../PLAN.md), "Start here". Run everything from the root of the repository.
+
+## One chapter
+
+1. List its items that have no figure, with the problem and the solution: `node tools/curriculum/figures/pass/nofig.cjs G2.7` (`-s` for counts only). Choose the ones with something to draw.
+2. Write one `keep(draw("item-id", ...))` for each, in a file of its own, in the notation of [quick.py](../quick.py). A figure is named after its item. Compute every point from the problem's numbers, and `assert` the lengths and angles that the solution claims.
+3. Place them: `python3 tools/curriculum/figures/pass/place.py G2.7 <that file>`. It adds the block to the chapter's figure script, runs it, and puts each figure and its reference in the item's solution. `--st item,item` puts one in the statement instead, only where it gives nothing away. It can be run again after a change: a figure already placed stays where it is.
+4. Look at every one: `node tools/curriculum/figures/pass/look.cjs G2.7 <picture>.png [names]`. The usual faults are a length whose label sits by the wrong segment (`AB!=5` and `AB+=5` choose the side) and a label far from its point (`at={"P": 90}`).
+5. Run `python3 tools/bump-versions.py --changed`, `check-chapters.cjs`, `check-display-width.cjs`, and `check-pages.cjs` with `PART=pages CHAPTERS=G2.7`. Merge a chapter or two at a time.
+
+`place.py` finds the figure file as `tools/curriculum/figures/g2_07.py`. Volume I and III geometry keep some figures in `geometry1.py`, `geometry3.py` and the `_review.py` files; look there first.
+
+## Drafts
+
+[drafts/g2.06.py](drafts/g2.06.py) holds G2.6's figures, written but not placed or looked at. Start with step 3; the first label to fix is named at its top. Delete it once G2.6 is merged.

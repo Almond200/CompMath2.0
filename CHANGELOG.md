@@ -1,5 +1,10 @@
 # Changelog
 
+**The figure pass, G2.5, and its scripts (Claude, 2026-12-23; owner's request).**
+- 26 diagrams in G2.5, drawn and checked like those of G2.1 to G2.4. G2.6's are drafted. The pass is paused there.
+- The scripts that list the items without a figure, place new figures and show them are now in `tools/curriculum/figures/pass/`, with a guide and the draft.
+- `quick.py` can label a point by another name and draw dashed, labelled axes.
+
 **Lessons in the main search (Claude, 2026-12-23; owner's request).**
 - The search used to read only the titles of lessons and chapters, spelt exactly, so "mass points" or "netwons sums lessons" found none. It now reads what a lesson teaches (its cards, statements, key terms, headings, glossary and index entries) and its text, forgives typos, and understands descriptions ("how many zeros at the end of a factorial").
 - `js/lesson-search.js` ranks them by three signals: words, the card search's own first answers, and meaning. The meaning comes from vectors of each lesson's terms and text, made from the card search's word table (`js/data/search-vectors.*`), so no model is needed. The data is `js/data/lesson-index.js`, built by `tools/curriculum/build-lesson-index.cjs`; it loads when the search box is first used, and the version tool rebuilds it when a chapter changes.
