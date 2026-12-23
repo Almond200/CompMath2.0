@@ -20,7 +20,7 @@ This is the main question of the chapter: which results are equally likely? If w
 
 ### What you need
 
-- The product rule and the sum rule, and counting the complement (Section C1.1).
+- The product rule and the sum rule (Chapter C1.1), and counting the complement (Section C1.3.4).
 - Combinations and arrangements (Sections C1.2.1 to C1.2.4).
 - Two overlapping sets (Section C1.3.4) and choices without neighbors (Section C1.3.1).
 - Percentages and fractions (A1.3), and for two problems the sum of a geometric series (A1.9).`
@@ -115,7 +115,7 @@ Sometimes two events are equally likely because we can exchange the roles of two
 {{item:a-02}}`
     },
     "C1.5.2": {
-      body: String.raw`An event and its opposite share all outcomes between them. We write $\overline A$ for the event that $A$ doesn't happen. We write $A\cup B$ for "A or B or both" and $A\cap B$ for "both A and B". The rules are the counting rules of Section C1.3.4, divided by the number of all outcomes.
+      body: String.raw`An event and its opposite share all outcomes between them. We write $\overline A$ for the event that $A$ doesn't happen. It's the complement, which we called $A^{c}$ in Section C1.1.1. For events the bar is more common. As with sets, $A\cup B$ means "A or B or both", and $A\cap B$ means "both A and B". The rules are the counting rules of Section C1.3.4, divided by the number of all outcomes.
 
 :::theorem thm-rules | Complement and union | the rules for complement and union
 For any events $A$ and $B$ of an experiment,

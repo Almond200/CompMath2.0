@@ -522,7 +522,7 @@ and the average is $\frac{165}{45}=\frac{11}3$. The average of the whole sum is 
       q: String.raw`Four people put their hats in a box. Each one draws a hat at random and keeps it. How many people do we expect to get their own hat?`,
       choices: [String.raw`$1$`, String.raw`$\frac14$`, String.raw`$\frac12$`, String.raw`$2$`],
       answer: "A",
-      solution: String.raw`Each person gets the own hat with $\frac14$. The sum of the four probabilities is $1$. The events aren't independent. If three people have their own hats, the fourth one has it, too. But linearity holds anyway. The value $\frac14$ is only the share of one person.`
+      solution: String.raw`Each person gets their own hat with $\frac14$. The sum of the four probabilities is $1$. The events aren't independent. If three people have their own hats, the fourth one has it, too. But linearity holds anyway. The value $\frac14$ is only the share of one person.`
     },
     "d-24": {
       kind: "practice", slug: "2024-mbmt-lower-counting-2", answer: "4", prompt: "Enter a number.",
@@ -584,7 +584,7 @@ A digit $1$ is written in the second step with $\frac14$, in the third with $\fr
     "d-22d": {
       kind: "practice", slug: "2022-smt-discrete-5", answer: "163/10", prompt: "Enter a fraction.",
       hints: [String.raw`Look at one seat with $k-1$ seats in front of it. When is the student there in danger?`],
-      solution: String.raw`A student in the $k$th row of a column isn't safe only if this student is the tallest of the first $k$. That has the probability $\frac1k$. So this seat is safe with $1-\frac1k$. For one column of five seats the sum is $5-\left(1+\frac12+\frac13+\frac14+\frac15\right)=5-\frac{137}{60}=\frac{163}{60}$. For six columns it's $\frac{163}{10}$.`
+      solution: String.raw`A student in the $k$th row of a column isn't safe exactly if this student is the tallest of the first $k$. That has the probability $\frac1k$. So this seat is safe with $1-\frac1k$. For one column of five seats the sum is $5-\left(1+\frac12+\frac13+\frac14+\frac15\right)=5-\frac{137}{60}=\frac{163}{60}$. For six columns it's $\frac{163}{10}$.`
     },
     "d-21": {
       kind: "practice", slug: "2021-duke-math-meet-individual-2", answer: "90", prompt: "Enter a number.",

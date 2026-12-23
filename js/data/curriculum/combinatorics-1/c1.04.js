@@ -757,7 +757,7 @@ Someone who sits out a game plays the next one, because the loser is replaced by
       q: String.raw`Each corner of a solid belongs to exactly $3$ edges, and the solid has $20$ corners. How many edges does it have?`,
       choices: [String.raw`$30$`, String.raw`$60$`, String.raw`$20$`, String.raw`It can't be decided.`],
       answer: "A",
-      solution: String.raw`We count the pairs (corner, edge) where the corner is an end of the edge. From the corners there are $20\cdot3=60$. Each edge has two ends, so there are $60=2E$ and $E=30$. The answer $60$ counts each edge from both ends.`
+      solution: String.raw`We count the pairs (corner, edge) where the corner is an end of the edge. From the corners there are $20\cdot3=60$. Each edge has two ends, so $2E=60$ and $E=30$. The answer $60$ counts each edge from both ends.`
     },
     "ex-tog": {
       kind: "example",
@@ -979,7 +979,7 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     "g-165": {
       kind: "practice", answer: "165", prompt: "Enter a number.",
       problem: String.raw`How many lists $(i,j,k)$ of integers satisfy $1\le i\le j\le k\le9$?`,
-      solution: String.raw`For $k$ fixed, we choose $i\le j$ from $1,\dots,k$. That's a pile with $k$ balls in the last row: $\binom{k+1}2$ ways. The sum for $k=1,\dots,9$ is $\binom22+\cdots+\binom{10}2=\binom{11}3=165$. Or we use the numbers $i<j+1<k+2$, which are any three different numbers from $1$ to $11$.`
+      solution: String.raw`For $k$ fixed, we choose $i\le j$ from $1,\dots,k$. For each $j$ there are $j$ values of $i$, so that's $1+2+\cdots+k=\binom{k+1}2$ ways. The sum for $k=1,\dots,9$ is $\binom22+\cdots+\binom{10}2=\binom{11}3=165$. Or we use the numbers $i<j+1<k+2$, which are any three different numbers from $1$ to $11$.`
     },
     "g-21": {
       kind: "practice", slug: "2021-smt-algebra-6", answer: "6160", prompt: "Enter a number.",

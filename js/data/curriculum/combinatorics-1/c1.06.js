@@ -38,7 +38,7 @@ For a list of $n$ numbers
 
 :::
 
-For the reading club the mode is $2$ and the range is $5-0=5$. In order, the $10$th and the $11$th numbers are both $2$, because $2+5=7$ students read less than two books, and the next six read two. So the median is $2$. For the mean we don't write down all $20$ numbers. We multiply each number by its frequency:
+For the reading club the mode is $2$ and the range is $5-0=5$. In order, the $10$th and the $11$th numbers are both $2$, because $2+5=7$ students read fewer than two books, and the next six read two. So the median is $2$. For the mean we don't write down all $20$ numbers. We multiply each number by its frequency:
 $$\frac{0\cdot2+1\cdot5+2\cdot6+3\cdot4+4\cdot2+5\cdot1}{20}=\frac{42}{20}=2.1.$$
 
 ### The same data with a gap
@@ -1023,7 +1023,7 @@ For five days we take the complement of "no day or one day": $1-\left(\frac23\ri
 (C) If the median of a list is $10$ and we add the number $10$, the median can change.
 
 (D) A point chosen at random on a segment can't be its midpoint, because this has the probability $0$.`,
-      solution: String.raw`(A) is false: the range is multiplied by $2$. (B) is true: the others now must balance around a smaller number, since the differences from the old mean have a negative sum without it. (C) is false. If $10$ is the median, as many numbers lie at one side of it as at the other, and the new number comes in the middle. (D) is false. The probability is $0$, but every point can be chosen. The answer is (B).`
+      solution: String.raw`(A) is false: the range is multiplied by $2$. (B) is true: the others now must balance around a smaller number, since the differences from the old mean have a negative sum without it. (C) is false. We can put the new $10$ exactly in the middle of the ordered list, so the median is still $10$. (D) is false. The probability is $0$, but every point can be chosen. The answer is (B).`
     },
     "r-26": {
       kind: "practice", slug: "2026-amc-12a-8", answer: "C", prompt: "Enter the letter of your choice.",

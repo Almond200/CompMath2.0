@@ -8,7 +8,7 @@
 
 Thirty Review Problems at the head of the back matter, in the shape AUTHORING-STANDARD §15.1 fixes: mixed order, roughly easier first, no page names a chapter or a method, every problem needs at least two chapters (the `uses` field, never shown), and every solution says what in the statement called for its method. Hints are on the 6 hardest only.
 
-Every chapter is used: C1.1 in 16, C1.2 in 11, C1.3 in 6, C1.4 in 3, C1.5 in 12, C1.6 in 3, C1.7 in 4, C1.8 in 1, C1.9 in 2, C1.10 in 6. 22 problems come from the archive and 8 are ours.
+Every chapter is used: C1.1 in 16, C1.2 in 11, C1.3 in 6, C1.4 in 3, C1.5 in 12, C1.6 in 3, C1.7 in 4, C1.8 in 1, C1.9 in 2, C1.10 in 5. 22 problems come from the archive and 8 are ours.
 
 | # | Problem | Role | Placement | Key | Check |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Every chapter is used: C1.1 in 16, C1.2 in 11, C1.3 in 6, C1.4 in 3, C1.5 in 12,
 | P8 | `2016-umd-hsmc-part-i-24` | Review | Mixed | E | Item 8, `rv-powers`; uses C1.1, C1.3. Recomputed in c1_review.py. |
 | P9 | Ours | Review | Mixed | 6/325 | Item 9, `rv-class`; uses C1.5, C1.6. Recomputed in c1_review.py. |
 | P10 | `2023-amc-12b-8` | Review | Mixed | D | Item 10, `rv-subsets`; uses C1.1, C1.2. Recomputed in c1_review.py. |
-| P11 | `2020-lehigh-math-contest-25` | Review | Mixed | 1/14 | Item 11, `rv-odd`; uses C1.2, C1.5, C1.10. Recomputed in c1_review.py. |
+| P11 | `2018-mbmt-upper-counting-6` | Review | Mixed | 9/88 | Item 11, `rv-draft`; uses C1.2, C1.5. Recomputed in c1_review.py. |
 | P12 | `2022-amc-12b-12` | Review | Mixed | D | Item 12, `rv-dice`; uses C1.1, C1.5. Recomputed in c1_review.py. |
 | P13 | `2026-amc-10b-16` | Review | Mixed | E | Item 13, `rv-squares`; uses C1.1, C1.3. Recomputed in c1_review.py. |
 | P14 | `2025-mbmt-upper-counting-8` | Review | Mixed | 55/2048 | Item 14, `rv-hats`; uses C1.1, C1.3, C1.5. Recomputed in c1_review.py. |
@@ -47,6 +47,7 @@ Every chapter is used: C1.1 in 16, C1.2 in 11, C1.3 in 6, C1.4 in 3, C1.5 in 12,
 
 - **Reserved problems.** Three of the five archive problems kept for this set in the assessments are used: 2023 AMC 12B 8, 2022 AMC 12B 12 and 2026 AMC 10B 16. The other two, 2024 AMC 10A 9 and 2017 AIME II 4, are already Practice Problems in C2.3 and C2.1, and no problem is placed twice.
 - **From the assessments.** `rv-cookies` (equal objects with a lower and an upper limit), `rv-bags` (two bags, read backward), `rv-cards` (neighbors in a shuffled row, compared with coins) and `rv-robot` (a forbidden point and no two steps up in a row) have new numbers and other wording. `rv-houses` is the logic problem without a supplied grid.
+- **Not used.** 2020 Lehigh 25 is the same question as the Example 2019 AMC 10A 20 in C1.9.5, so the read-through replaced it.
 - **Wrong routes named.** Forgetting the equal pairs (`rv-rolls`), counting choices instead of results (`rv-powers`), counting blue marbles that aren't equally likely (`rv-bags`), going around the square (`rv-squares`).
 - **Figures.** The robot's grid is in the statement, the step-by-step count, the square on four lines and the eight rooks are in the solutions. All from `tools/curriculum/figures/c1_review.py`.
 

@@ -747,7 +747,7 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
     },
     "r-97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-12", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first lamp has $3$ possible colors, and each next one $2$, because only the color before it is forbidden: $3\cdot2^6=192$, choice (B).`
+      solution: String.raw`The first lamp has $3$ possible colors, and each of the six others has $2$, because only the color before it is forbidden: $3\cdot2^6=192$, choice (B).`
     },
     "r-18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-19", answer: "D", prompt: "Enter the letter of your choice.",

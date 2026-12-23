@@ -514,10 +514,10 @@ If we only count, we get $\frac14$, and that's one of the choices.`
     "ex-exp": {
       kind: "example",
       title: "Couples at a round table",
-      problem: String.raw`Three couples sit down at random at a round table with six chairs. What's the expected number of couples who sit side by side?`,
-      solution: String.raw`For one couple: wherever one of them sits, two of the five other chairs are next to this one. So the probability is $\frac25$. The indicators of the three couples have the sum $3\cdot\frac25=\frac65$. That's the expected number.
+      problem: String.raw`Four couples sit down at random at a round table with eight chairs. What's the expected number of couples who sit side by side?`,
+      solution: String.raw`For one couple: wherever one of them sits, two of the seven other chairs are next to this one. So the probability is $\frac27$. The indicators of the four couples have the expected values $\frac27$ each. By linearity the expected number is $4\cdot\frac27=\frac87$.
 
-The three events aren't independent. If two couples sit side by side, the third one often does so as well. For the expected value this doesn't matter. But the probability that no couple sits together isn't $\left(\frac35\right)^3$.`
+The four events aren't independent, because the couples compete for the same chairs. For the expected value this doesn't matter. But the probability that no couple sits together isn't $\left(\frac57\right)^4$.`
     },
     "c-method": {
       kind: "checkpoint",
