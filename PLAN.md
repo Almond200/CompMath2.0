@@ -11,7 +11,7 @@
 
 ## Current state (updated 2026-12-23)
 
-**Combinatorics & Probability I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: C1.1 to C1.5 ([batch plan](curriculum/batches/B31-combinatorics-i.md)). *Next:* C1.6, then the rest of the book in order, then stop. No book is released from the preview.
+**Combinatorics & Probability I is being written (Claude, started 2026-12-23; owner's request).** Written and merged in preview: C1.1 to C1.6 ([batch plan](curriculum/batches/B31-combinatorics-i.md)). *Next:* C1.7, then the rest of the book in order, then stop. No book is released from the preview.
 
 **Number Theory I is complete in preview (Claude, 2026-12-23).** N1.1 to N1.9, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B30-number-theory-i.md)), and the whole book was read through ([findings](curriculum/reviews/N1-review.md)). *Next:* Combinatorics & Probability I from C1.2 on (same task). No book is released from the preview.
 
