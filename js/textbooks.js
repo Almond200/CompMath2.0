@@ -727,7 +727,7 @@
   }
   // ---------- about this lesson ----------
   // Between a section's teaching and its Practice Problems (owner, 2026-12-23): what it teaches, what to
-  // know before it, its numbers, and the sections that build on it. The topics, cards and sections come
+  // know before it, its numbers, and the sections that expand on it. The topics, cards and sections come
   // from curriculum/data/section-links.json through the summary; everything else is counted here from
   // the chapter and the problem ratings, so it is never out of date.
   let laterSections = null;
@@ -782,7 +782,7 @@
       ${part("What it teaches", `<dl>${row("Topics", topics.map(kit.topicLink).filter(Boolean), "Mixed: it draws on the whole book.")}${row("Cards", cards(taught), "No card of its own.")}${results.length ? row("Results", results, "") : ""}</dl>`)}
       ${part("Before you start", `<dl>${row("Lessons that lead here", needs.map(lesson), `None. The <a class="cp-ref" href="${hashFor(b, front, "prerequisites")}">Prerequisites</a> page lists what the book assumes.`)}${row("Cards to understand first", cards(needCards), "None.")}</dl>`)}
       ${part("In numbers", `<dl class="cp-about-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`)}
-      ${part("What builds on it", later.length ? list(shown.map(lesson)) + (rest.length ? `<details><summary>${plural(rest.length, "more lesson")}</summary>${list(rest.map(lesson))}</details>` : "") : '<p class="cp-about-none">No later lesson depends on it directly.</p>')}
+      ${part("What expands on it", later.length ? list(shown.map(lesson)) + (rest.length ? `<details><summary>${plural(rest.length, "more lesson")}</summary>${list(rest.map(lesson))}</details>` : "") : '<p class="cp-about-none">No later lesson expands on it directly.</p>')}
     </div></section>`;
   }
   function mainHtml(b, ch, page, info) {
