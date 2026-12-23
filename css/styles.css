@@ -4032,8 +4032,8 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 
 /* ---------- The book view on a phone (owner, 2026-10-31) ----------
    No rail and no title bars: a line naming the book and the place in it, then a row with the
-   previous page, a menu of every chapter and page, and the next page, which stays under the top
-   bar. Less empty space at the end, and the bottom links centred. Wider screens keep the rail. */
+   previous page, a menu of every chapter and page, and the next page, with the book's search under it.
+   The row and the search stay at the top while the app's top bar scrolls away (owner, 2026-12-23). Less empty space at the end, and the bottom links centred. Wider screens keep the rail. */
 .bk-mnav { display: none; }
 @media (max-width: 760px) {
   .bk-view, [data-book-rail="hide"] .bk-view { grid-template-columns: minmax(0, 1fr); gap: 0; }
@@ -4042,8 +4042,14 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
   .bk-mnav { display: contents; }
   .bk-mnav-k { padding: 12px 2px 6px; font-size: var(--fs-sm); color: var(--text-faint); }
   .bk-mnav-book { font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bk-ink); }
-  .bk-mnav-row { position: sticky; top: var(--topbar-h); z-index: 30; display: flex; align-items: center; gap: var(--sp-2); margin: 0 -10px; padding: 8px 10px;
-    background: var(--bg); border-bottom: 1px solid var(--border); }
+  /* The room kept clear above a jump's target is set on the page's own content, not on the window: set
+     there, a tap in the pinned search would move the page to bring the field below itself. The top bar
+     stays while the slide-out menu, which hangs from it, is open. */
+  html:has(.bk-view) { scroll-padding-top: 0; }
+  .bk-view .lp-main * { scroll-margin-top: 120px; }
+  html:has(.bk-view) body:not(.nav-open) .topbar { position: relative; }
+  .bk-mnav-pin { position: sticky; top: 0; z-index: 30; margin: 0 -10px; padding: 8px 10px; background: var(--bg); border-bottom: 1px solid var(--border); }
+  .bk-mnav-row { display: flex; align-items: center; gap: var(--sp-2); }
   .bk-mnav-sel { flex: 1; min-width: 0; height: 42px; padding: 0 var(--sp-3); border: 1px solid var(--border); border-radius: 10px; color: var(--text); font: inherit; font-size: var(--fs-md); font-weight: 600; }
   .bk-mnav-step { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border: 1px solid var(--border); border-radius: 10px;
     background: var(--bg-card); color: var(--bk-ink); font-size: 22px; font-weight: 700; line-height: 1; text-decoration: none; }
@@ -4288,7 +4294,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 }
 @media (max-width: 760px) {
   .book-search-mobile { display: block; }
-  .book-search-mobile .book-search { max-width: none; margin: 10px 0; }
+  .book-search-mobile .book-search { max-width: none; margin: 8px 0 0; }
 }
 
 /* Book search: lesson and reference results carry a second line. */

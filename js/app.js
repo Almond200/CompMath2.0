@@ -12678,7 +12678,7 @@
       const r = $search.getBoundingClientRect();
       // The bar is at the top of the page, so going to the very top shows it; scrolling to just
       // short of the top let the cards above, still being typeset, push the page back down.
-      if (r.top < 0 || r.bottom > innerHeight) window.scrollTo(0, 0);
+      if (r.top < 0 || r.bottom > innerHeight) { window.scrollTo({ top: 0, behavior: "instant" }); searchRestY = 0; }
       $search.focus({ preventScroll: true });
       $search.select();
     } else if (e.key === "Escape" && document.activeElement === $search) {
