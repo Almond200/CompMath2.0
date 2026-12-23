@@ -566,7 +566,7 @@ $$\begin{aligned}&\tbinom80+\tbinom71+\tbinom62+\tbinom53+\tbinom44\\&=1+7+15+10
     "a-91": {
       kind: "practice", slug: "1991-ajhsme-17", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`In a row with $n$ seats, $k$ students need $k-1$ empty seats between them. So $2k-1\le n$. For $n=10$ this gives $5$ students, for $n=11$ and $n=12$ it gives $6$, for $13$ and $14$ it gives $7$, and so on up to $14$ students for $n=27$ and $28$. The last row has $29$ seats and room for $15$. The sum is
-$$5+2(6+7+\cdots+14)+15=5+180+15=200,$$
+$$\begin{aligned}&5+2(6+7+\cdots+14)+15\\&=5+180+15=200,\end{aligned}$$
 choice (C).`
     },
     "a-18a": {
