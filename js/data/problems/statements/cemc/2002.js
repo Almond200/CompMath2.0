@@ -173,7 +173,7 @@ Object.assign(window.MATH_STATEMENTS = window.MATH_STATEMENTS || {}, {
 @@fig:cemc/2002/fermat-20.png@@
 
 (A) $10$  (B) $\sqrt{117}$  (C) $9$  (D) $8$  (E) $\sqrt{72}$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2002/2002FermatContest.pdf" },
-"2002-fermat-contest-21": { s: String.raw`If $\dfrac31\cdot\dfrac53\cdot\dfrac75\cdot\ldots\cdot\dfrac{2n+1}{2n-1}=9$, then the value of $n$ is
+"2002-fermat-contest-21": { s: String.raw`If $\sqrt{\dfrac31\cdot\dfrac53\cdot\dfrac75\cdot\ldots\cdot\dfrac{2n+1}{2n-1}}=9$, then the value of $n$ is
 
 (A) $38$  (B) $1$  (C) $40$  (D) $4$  (E) $39$`, u: "https://cemc.uwaterloo.ca/sites/default/files/documents/2002/2002FermatContest.pdf" },
 "2002-fermat-contest-22": { s: String.raw`The function $f(x)$ has the property that $f(x+y)=f(x)+f(y)+2xy$, for all positive integers $x$ and $y$. If $f(1)=4$, then the numerical value of $f(8)$ is
