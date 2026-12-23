@@ -11,6 +11,8 @@
 
 ## Current state (updated 2026-12-23)
 
+**The new textbooks' search is fuller and looser (Claude, 2026-12-23).** It finds core elements by label and contest name (loose matches sink, at most three), lessons by what they teach, word families, acronyms and joined words, and shows at most 12 results ([changelog](CHANGELOG.md)). Code: `js/curriculum-preview.js`, "book search"; test: `tests/curriculum-search.cjs`.
+
 **Combinatorics & Probability I is complete in preview, and with it Volume I (Claude, 2026-12-23).** C1.1 to C1.10, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B31-combinatorics-i.md)), and the whole book was read through ([findings](curriculum/reviews/C1-review.md)). All twelve books of the new curriculum are now written. *Next:* nothing is running. The owner reads Volumes I and III and decides about approval and release; no book is released from the preview.
 
 **Number Theory I is complete in preview (Claude, 2026-12-23).** N1.1 to N1.9, front and back matter and the Review are written and checked ([batch plan](curriculum/batches/B30-number-theory-i.md)), and the whole book was read through ([findings](curriculum/reviews/N1-review.md)).
