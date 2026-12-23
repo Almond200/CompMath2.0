@@ -273,6 +273,8 @@
   // Scroll speed: how far one turn of the wheel (or swipe of a trackpad) moves a page. Normal
   // leaves the browser's own scrolling alone; the others scale each wheel step.
   const SCROLL_SPEEDS = ["normal", "slow", "fast"];
+  // The small captions that pop up over a button or link: off unless turned on (owner, 2026-12-23).
+  const HOVER_LABEL_MODES = ["off", "on"];
   const SCROLL_FACTOR = { normal: 1, slow: 0.6, fast: 1.6 };
   // One filter for the whole app: contest tier and importance (persisted).
   function loadSettings() {
@@ -323,6 +325,7 @@
       bookRail: pick(P.bookRail, BOOK_RAIL_MODES),
       cols: pick(P.cols, ["regular", "spacious"]),
       scroll: pick(P.scroll, SCROLL_SPEEDS),
+      hoverLabels: pick(P.hoverLabels, HOVER_LABEL_MODES),
       tags: P.tags === false ? false : true,
       autoGroup: P.autoGroup === false ? false : true
     };
@@ -335,7 +338,7 @@
           layout: state.layout, diagrams: state.diagrams,
           density: state.density, notation: state.notation, angles: state.angles,
           text: state.text, lines: state.lines, tags: state.tags, autoGroup: state.autoGroup,
-          order: state.order, captions: state.captions, cols: state.cols, scroll: state.scroll,
+          order: state.order, captions: state.captions, cols: state.cols, scroll: state.scroll, hoverLabels: state.hoverLabels,
           tools: state.tools, contestLists: state.contestLists, strategy: state.strategy, strategyChosen: !!state.strategyChosen, lessonLinks: state.lessonLinks, lessonLinksChosen: !!state.lessonLinksChosen, studySidebars: state.studySidebars, bookRail: state.bookRail, arenaProblems: state.arenaProblems,
           mockStudy: state.mockStudy, setStudy: state.setStudy, searchSpoilers: state.searchSpoilers
         }
@@ -381,6 +384,7 @@
     contestLists: _loaded.contestLists,
     cols: _loaded.cols,          // "regular" | "spacious" — how wide the cards in a grid are
     scroll: _loaded.scroll,      // "normal" | "slow" | "fast" — mouse-wheel and trackpad scroll speed
+    hoverLabels: _loaded.hoverLabels, // "off" | "on" — a control's caption on hover and keyboard focus
     tags: _loaded.tags,          // keyword chips on the card face
     autoGroup: _loaded.autoGroup // group a saved list into sections instead of one flat run
   };
@@ -1364,7 +1368,8 @@
     // The problem database was folded into the Practice page; the lists overview now lives
     // under Learn (owner, 2026-10-31).
     else if (h === "#/problems") to = "#/practice";
-    else if (h === "#/lists" || h === "#/learn/lists") to = "#/learn";
+    else if (h === "#/lists") to = "#/learn/lists";
+    else if (h === "#/learn/lists") to = null;   // a part of Learn with its own address (getRoute)
     // The By Contest lists were removed (owner, 2026-10-31): the study routes cover them.
     else if (/^#\/list\/contest-(amc8|amc10|amc12|aime)$/.test(h)) to = "#/learn";
     // An address of the earlier textbooks, or of no page of a textbook.
@@ -1384,8 +1389,10 @@
     let m = location.hash.match(/^#\/f\/([\w-]+)$/);
     if (m && BY_ID[m[1]]) return { type: "formula", entry: BY_ID[m[1]] };
     if (m && BY_ID[MERGED_IDS[m[1]]]) return { type: "formula", entry: BY_ID[MERGED_IDS[m[1]]] };
-    m = location.hash.match(/^#\/list\/([\w-]+)$/);
-    if (m && anyList(m[1])) return { type: "list", listId: m[1] };
+    // A list's group editor has an address of its own (owner, 2026-12-23), so Back, Forward, reload
+    // and bookmarks treat it as a page. Only the reader's own lists have one.
+    m = location.hash.match(/^#\/list\/([\w-]+?)(\/edit)?$/);
+    if (m && anyList(m[1])) return { type: "list", listId: m[1], edit: !!m[2] && !!getList(m[1]) };
     if (/^#\/lists$/.test(location.hash)) return { type: "lists" };
     m = location.hash.match(/^#\/problems(?:\/([a-z0-9-]+)\/(\d{4})(?:\/([a-z0-9-]+))?)?$/);
     if (m) return { type: "problems", fam: m[1] || null, year: m[2] ? +m[2] : null, paper: m[3] || null };
@@ -1432,6 +1439,10 @@
     if (m && (m[1] === "card" ? BY_ID[m[2]] : TOPIC_NODES.has(m[2]))) {
       return { type: "space", name: "practice", practiceMode: m[1], practiceId: m[2], similarTo: m[1] === "topic" ? m[3] : undefined };
     }
+    // The parts of Practice and Learn that other pages link to have addresses, so Back, a reload or a
+    // copied link opens the page at that part.
+    if (location.hash === "#/practice/mock") return { type: "space", name: "practice", practiceAnchor: "pr-mock" };
+    if (location.hash === "#/learn/lists") return { type: "space", name: "learn", practiceAnchor: "pr-study" };
     if (location.hash === "#/practice/contests") return { type: "space", name: "practice", practiceAnchor: "pr-contests" };
     // A contest page's Mock this paper link names its paper in the address (audit item 178), so a
     // new tab, a copied link or Back opens the mock form with that paper chosen.
@@ -1732,12 +1743,14 @@
   // shows; a control with no words of its own keeps them as its accessible name, and one with
   // words keeps the title as its description. The label can be pointed at (it stays while the
   // pointer moves onto it), Escape closes it, and inside an open popup it is drawn in the popup,
-  // above the page's top layer. Math in a label is typeset.
+  // above the page's top layer. Math in a label is typeset. The Hover captions setting turns the
+  // labels on; off (the default), no label shows, the browser's included, and the names and
+  // descriptions for screen readers stay.
   (() => {
     let tip = null, timer = 0, leave = 0, owner = null, quiet = null;   // quiet: just pressed, so no label until the pointer leaves it
     const hide = () => { clearTimeout(timer); clearTimeout(leave); owner = null; if (tip) tip.hidden = true; };
     const show = t => {
-      if (!t.isConnected || !t.dataset.hint) return;
+      if (state.hoverLabels !== "on" || !t.isConnected || !t.dataset.hint) return;
       if (!tip) { tip = document.createElement("div"); tip.className = "app-tip"; tip.id = "app-tip"; tip.setAttribute("role", "tooltip"); }
       const host = t.closest("dialog[open]") || document.body;
       if (tip.parentNode !== host) host.appendChild(tip);
@@ -4786,7 +4799,7 @@
   // allowed value the settings loader falls back to.
   const SETTING_DEFAULTS = {
     theme: "light", studySidebars: STUDY_SIDEBAR_MODES[0], bookRail: BOOK_RAIL_MODES[0], arenaProblems: "automatic", mockStudy: "off", setStudy: "off", searchSpoilers: "off", density: DENSITIES[0], cols: "regular", text: TEXT_SIZES[0], lines: FORMULA_LINES[0], tags: "on",
-    notation: NOTATIONS[0], angles: ANGLE_MODES[0], diagrams: DIAGRAM_MODES[0], tools: TOOLS_MODES[0], scroll: SCROLL_SPEEDS[0], layout: LAYOUTS[0],
+    notation: NOTATIONS[0], angles: ANGLE_MODES[0], diagrams: DIAGRAM_MODES[0], tools: TOOLS_MODES[0], scroll: SCROLL_SPEEDS[0], hoverLabels: HOVER_LABEL_MODES[0], layout: LAYOUTS[0],
     order: ORDERS[0], lessonLinks: LESSON_LINK_MODES[0], strategy: STRATEGY_MODES[0], contestLists: CONTEST_LIST_MODES[0]
   };
   function settingRow(name, desc, key, current, options, pv) {
@@ -4823,6 +4836,7 @@
           ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]], "space")}
           ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse")}
           ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], "browse page subject space problem search")}
+          ${settingRow("Hover captions", "The small captions that pop up when you rest the pointer on a button or link and say what it does. Charts and the chapter tabs keep their labels either way.", "hoverLabels", state.hoverLabels, [["off", "Off"], ["on", "On"]])}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Reading the math</h3>
@@ -5013,6 +5027,7 @@
         diagrams: "figures, figure, pictures, images, drawings, thumbnails, diagrams, graphics, illustrations",
         tools: "page tools, sidebar on the right, right column, wikipedia, print, printing, permanent link, permalink, what links here, tools",
         scroll: "scrolling, scroll, mouse wheel, wheel, trackpad, touchpad, scroll speed, too fast, too slow, speed",
+        hoverLabels: "hover, hover labels, captions, tooltips, tooltip, tool tips, popups, little labels, pointer, mouse over, hints on buttons",
         layout: "a to z, alphabetical, index, list of names, list view, subject pages, layout",
         order: "sort, sorting, ordering, order, popular, most used, curated, arrange, rank",
         lessonLinks: "lesson links, section links, drawer, open cards beside, side panel, card links, links, preview, popup",
@@ -5806,7 +5821,7 @@
         : `<p class="hp-empty">Use the star button ${uiIcon("star-outline")} on a card to keep it here.</p>`}
       <div class="hp-mine-foot">
         <a href="#/learn" data-list-new>Make a list</a>
-        <a href="#/learn" data-goto="pr-study">Open a list</a>
+        <a href="#/learn/lists" data-goto="pr-study">Open a list</a>
       </div>
     </section>`;
   }
@@ -8816,7 +8831,7 @@
     const kindName = isBuiltin ? ((LIST_KINDS.find(([k]) => k === l.kind) || [null, "Study list"])[1]) : "Your list";
     return `
       <div class="detail">
-        <div class="back-row"><a class="back-link" href="#/learn" data-goto="pr-study">${uiIcon("arrow-left")} Learn</a></div>
+        <div class="back-row"><a class="back-link" href="#/learn/lists" data-goto="pr-study">${uiIcon("arrow-left")} Learn</a></div>
         <div class="section-header topic-header">
           <div class="book-eyebrow">Learn &middot; Lists</div>
           <div class="list-detail-head">
@@ -8931,8 +8946,15 @@
     }
     geRefresh();
   }
+  // The editor is the page #/list/<id>/edit: opening it goes there, and render() starts it.
+  let geOpened = false;   // opened from the list's own page, so closing steps back to that page
   function openGroupEditor(listId) {
-    const l = getList(listId); if (!l) return;
+    if (!getList(listId)) return;
+    geOpened = location.hash === "#/list/" + listId;
+    location.hash = "#/list/" + listId + "/edit";
+  }
+  function startGroupEditor(listId) {
+    const l = getList(listId);
     if (!Array.isArray(l.customSections) || !l.customSections.length) {
       const ids = geIds(l);
       let seed = Array.isArray(l.customOff) && l.customOff.length ? l.customOff : null;
@@ -8944,9 +8966,8 @@
       delete l.customOff;
       saveLists();
     }
-    groupEdit = { listId, undo: [], redo: [], selected: new Set(), renaming: null, find: "", findAt: -1 };
-    render();
-    window.scrollTo({ top: 0 });
+    groupEdit = { listId, undo: [], redo: [], selected: new Set(), renaming: null, find: "", findAt: -1, back: geOpened };
+    geOpened = false;
   }
   // Closing drops empty untitled sections; a list left with no card in any section is ungrouped.
   function geTidy(l) {
@@ -8956,11 +8977,13 @@
     else if (!l.builtin) delete l.groupedIds;
     saveLists();
   }
+  // Done, Back to list and Escape return to the list; render() tidies the sections on the way out.
+  // The list's page is the one before the editor when it was opened from there; after a reload or
+  // from a bookmark, the list takes the editor's place instead, so Back never reopens the editor.
   function closeGroupEditor() {
-    const l = geList();
-    groupEdit = null;
-    geTidy(l);
-    render();
+    if (groupEdit.closing) return;
+    groupEdit.closing = true;
+    if (groupEdit.back) history.back(); else location.replace("#/list/" + groupEdit.listId);
   }
   function geChipHtml(id, sel) {
     const e = BY_ID[id]; if (!e) return "";
@@ -9094,7 +9117,7 @@
       </div>` : "";
     return `<div class="ge" data-ge-list="${escapeAttr(l.id)}">
       <div class="back-row ge-back-row"><a class="back-link" href="#/list/${escapeAttr(l.id)}" data-ge-act="done">${uiIcon("arrow-left")} Back to list</a>
-        <a class="back-link" href="#/learn" data-goto="pr-study">${uiIcon("arrow-left")} Learn</a></div>
+        <a class="back-link" href="#/learn/lists" data-goto="pr-study">${uiIcon("arrow-left")} Learn</a></div>
       <div class="ge-head">
         <div><div class="book-eyebrow">Learn &middot; Lists &middot; Custom groups</div><h1${l.builtin ? "" : ` data-list-title="${escapeAttr(l.id)}" title="Click to rename"`}>${escapeAttr(l.name)}</h1></div>
         <button type="button" class="hp-btn ge-done" data-ge-act="done" title="Save your sections and close the editor">Save</button>
@@ -10600,7 +10623,7 @@
   const BROWSE_PAGE = 30;
   let browseOff = new Set();          // contests switched off, kept while moving between pages
   let browseKey = "", browseOpen = new Set();   // groups opened in full on the current page
-  const browseBackHtml = () => `<div class="back-row"><a class="back-link" href="#/practice" data-goto="pr-contests">${uiIcon("arrow-left")} Contests</a></div>`;
+  const browseBackHtml = () => `<div class="back-row"><a class="back-link" href="#/practice/contests" data-goto="pr-contests">${uiIcon("arrow-left")} Contests</a></div>`;
   function famChipsHtml(problems) {
     const all = FAMILIES.filter(f => problems.some(p => p.fam === f)), fams = all;
     // Select all and Deselect all (owner, 2026-11-14): deselect, then choose the one contest wanted.
@@ -11744,12 +11767,15 @@
       if (state.contestLists === "show") FAMILIES.forEach(f => ctYearsOpen.add(f));
       browseKey = ""; browseOpen.clear();
     }
-    // Leaving a list closes its group editor, tidying the sections as Done would.
-    if (groupEdit && !(route.type === "list" && route.listId === groupEdit.listId)) {
+    // Leaving the group editor's address, however it happens, closes it and tidies the sections.
+    if (groupEdit && !(route.edit && route.listId === groupEdit.listId)) {
       const l = geList();
       groupEdit = null;
       geTidy(l);
     }
+    if (route.edit && !groupEdit) startGroupEditor(route.listId);
+    // A built-in list has no editor, so its address is the list's.
+    else if (route.type === "list" && !route.edit && location.hash.endsWith("/edit")) history.replaceState(history.state, "", "#/list/" + route.listId);
     if (route.type === "home") {
       state.landing = !route.section;
       if (route.section) {
@@ -11877,6 +11903,7 @@
     if (route.type === "home" && state.query.trim()) label = "Search: " + state.query.trim();
     else if (route.type === "home" && state.landing) label = "";
     else if (route.type === "formula") label = route.entry.formula.name;
+    else if (route.edit) label = "Edit " + getList(route.listId).name;
     else if (route.type === "problem") label = refShort(PROBLEM_BY_SLUG[route.slug].ref);
     else if (route.type === "problems") {
       const selected = $content.querySelector('.ct-papers [aria-selected="true"]');

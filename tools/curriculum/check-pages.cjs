@@ -180,7 +180,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   await pg.click('[data-cp-show="c-basic"]'); s = await state("c-basic");
   if (s.solHidden || await pg.textContent('[data-cp-show="c-basic"]') !== "Hide Solution") fail("Show Solution did not reopen the solution");
   // A note at the bottom of a solution (owner, 2026-12-23): a line that turns into a box, kept, changed and removed.
-  const N = '#cp-c-basic .cp-note-line', add = N + ' .cp-add-note', box = N + ' textarea', kept1 = N + ' .cp-note';
+  const N = '#cp-c-basic .cp-note-line', add = N + ' .cp-add-note', box = N + ' textarea', kept1 = N + ' .cp-own-note';
   const noteStore = () => pg.evaluate(() => (JSON.parse(localStorage.getItem("mq-learn2")).notes || {})["geometry-2/G2.2#c-basic"]);
   if (!await pg.evaluate(n => { const l = document.querySelector(n); return l && l === l.closest(".cp-sol").lastElementChild; }, N)) fail("the note line is not the last thing in the solution");
   if (await pg.evaluate(() => [...document.querySelectorAll(".cp-ex, .cp-sol")].some(e => !e.querySelector(".cp-note-line")))) fail("a solution has no Add a note line");
@@ -336,7 +336,7 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!back || !JSON.parse(back).checks["geometry-2/G2.2#c-basic"]) fail("Import did not restore mq-learn2");
   await go("#/learn/geometry-2/g2.2/2"); s = await state("c-basic");
   if (s.value !== "8") fail("the imported progress does not show on the page");
-  if (await pg.locator("#cp-c-basic .cp-note").innerText().catch(() => "") !== "my note") fail("the imported note does not show on the page");
+  if (await pg.locator("#cp-c-basic .cp-own-note").innerText().catch(() => "") !== "my note") fail("the imported note does not show on the page");
   console.log("export and import checked");
 
   // ---------- 4. the rest of the app ----------

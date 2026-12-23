@@ -180,7 +180,20 @@ for(const theme of ['light','dark']){
   // browser's; add-to-list's checkboxes are blue; a confirmation has an X and the shared backdrop;
   // a mouse press leaves no focus ring, a key brings it back.
   {
-    const page=await open(browser,{theme});
+    // Hover captions are off until Settings turns them on (owner, 2026-12-23): no label shows, the
+    // browser's included, and the button keeps its name for screen readers.
+    {
+      const off=await open(browser,{theme});await off.goto(base+'/#/settings');await off.locator('[data-set="hoverLabels"]').first().waitFor();
+      eq(await off.locator('[data-set="hoverLabels"][aria-checked="true"]').innerText(),'Off',`hover captions start off (${theme})`);
+      const shown=async()=>{await off.mouse.move(5,600);await off.locator('#settings-btn').hover();await off.waitForTimeout(700);return off.locator('.app-tip:visible').count();};
+      eq(await shown(),0,`no caption shows by default (${theme})`);
+      eq(await off.locator('#settings-btn').getAttribute('title'),null,`nor the browser's own (${theme})`);
+      ok(await off.locator('#settings-btn').getAttribute('aria-label'),`the button keeps its name (${theme})`);
+      await off.locator('[data-set="hoverLabels"][data-val="on"]').click();eq(await shown(),1,`turning the setting on shows them at once (${theme})`);
+      await off.reload();await off.locator('[data-set="hoverLabels"]').first().waitFor();eq(await shown(),1,`and the choice is kept (${theme})`);
+      assert.deepEqual(off.errors,[]);await off.close();
+    }
+    const page=await open(browser,{theme,prefs:{hoverLabels:'on'}});
     await page.goto(base+'/#/formulas/geometry');await page.locator('.addlist-btn').first().waitFor();
     await page.locator('#settings-btn').hover();const tip=page.locator('.app-tip');await tip.waitFor({state:'visible'});
     eq((await tip.innerText()).trim(),'Settings',`the Settings button's hover label is the app's own (${theme})`);
@@ -371,7 +384,7 @@ for(const theme of ['light','dark']){
 }
 // 14. Screen readers and robustness (audit, 2026-12-15).
 {
-  const page=await open(browser);
+  const page=await open(browser,{prefs:{hoverLabels:'on'}});
   // The command suggestions: the search box is their combobox and follows the arrow keys.
   await page.goto(base+'/#/');const box=page.locator('#search-input');await box.fill('Special:');
   await page.locator('.cmd-suggest .cs-item').first().waitFor();

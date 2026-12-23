@@ -98,7 +98,7 @@
    with the book's colour under the box. */
 .cp-note-line { margin: 10px 0 4px; }
 .cp-add-note { padding: 3px 0; }
-.cp-note, .cp-note-input { box-sizing: border-box; width: calc(100% + 12px); max-width: 760px; margin: 0 -6px; padding: 3px 6px; overflow-wrap: anywhere; }
+.cp-own-note, .cp-note-input { box-sizing: border-box; width: calc(100% + 12px); max-width: 760px; margin: 0 -6px; padding: 3px 6px; overflow-wrap: anywhere; }
 .cp-note-input:focus { box-shadow: inset 0 -2px 0 var(--bk-ink); }
 
 /* Tables */

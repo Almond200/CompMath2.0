@@ -2,12 +2,15 @@
 // A list page keeps its sidebar ("On this list" and, when Page tools is on, its page tools) whatever
 // Study sidebars says: that setting hides a space's section navigation, not a page's own contents.
 // Study sidebars hid list sidebars from 2026-11-28 until 2026-12-12 because nothing checked this.
+// PART=addresses runs only the next part, in a few seconds.
+// Also checks the group editor's own address (#/list/<id>/edit; owner, 2026-12-23): Back, Forward,
+// reload, Save, Escape and leaving for another page.
 // Also checks the letter row of Special:AllCards, titled All cards (plain letters); the old
 // address #/special/allpages still opens it.
 const {chromium}=require('playwright'),assert=require('node:assert/strict');
 const base=process.env.COMPMATH_URL||'http://localhost:8765';
 (async()=>{const browser=await chromium.launch({executablePath:process.env.CHROME||undefined,args:['--no-sandbox']});try{
-for(const theme of ['light','dark'])for(const width of [1280,375]){
+if(process.env.PART!=='addresses')for(const theme of ['light','dark'])for(const width of [1280,375]){
  for(const [sidebars,tools] of [['hide','off'],['hide','on'],['show','off'],['show','on']]){
   const page=await browser.newPage({viewport:{width,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);
   await page.addInitScript(([t,sb,tl])=>{localStorage.setItem('theme',t);const s=JSON.parse(localStorage.getItem('mq-settings')||'{}');s.prefs=Object.assign(s.prefs||{},{studySidebars:sb,tools:tl});localStorage.setItem('mq-settings',JSON.stringify(s));},[theme,sidebars,tools]);
@@ -49,5 +52,40 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const top=await page.locator('#special-C').evaluate(el=>el.getBoundingClientRect().top);assert(top>=0&&top<200,'a letter jumps to its heading: '+top);
  await page.close();
 }
-console.log('list sidebars, the textbook chapter rail and the All cards letter row (Special:AllCards): passed');
+{
+ const page=await browser.newPage({viewport:{width:1280,height:900}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(15000);
+ const hash=()=>page.evaluate(()=>location.hash),stored=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('mq-lists')).items);
+ const at=async(h,sel)=>{await page.waitForFunction(x=>location.hash===x,h);await page.locator(sel).first().waitFor();};
+ await page.goto(base+'/#/learn');await page.waitForTimeout(500);
+ await page.evaluate(()=>localStorage.setItem('mq-lists',JSON.stringify({items:[{id:'starred',builtin:true,name:'Starred',ids:[]},{id:'edit-check',name:'Edit check',ids:['permutations-combinations','casework-method','recursive-counting'],
+  customSections:[{title:'One',note:'',ids:['casework-method']},{title:'',note:'',ids:[]}]}]})));
+ await page.reload();await page.locator('#content h1, #content h2').first().waitFor();
+ const L='#/list/edit-check',E=L+'/edit';
+ await page.goto(base+'/'+L);await page.locator('[data-group-edit]').first().click();await at(E,'.ge');
+ assert.match(await page.title(),/^Edit Edit check/,'the editor has a title of its own');
+ // Save steps back to the list, which keeps one place in the history, and tidies the empty section.
+ const len=await page.evaluate(()=>history.length);
+ await page.locator('.ge-done').click();await at(L,'.list-section');assert.equal(await page.locator('.ge').count(),0,'Save closes the editor');
+ assert.equal(await page.evaluate(()=>history.length),len,'Save adds nothing to the history');
+ assert.equal((await stored()).find(l=>l.id==='edit-check').customSections.length,1,'closing drops the empty section');
+ await page.goForward();await at(E,'.ge');await page.goBack();await at(L,'.list-section');assert.equal(await page.locator('.ge').count(),0,'Back closes the editor');
+ // A reload stays in the editor; Escape then puts the list in its place.
+ await page.goForward();await at(E,'.ge');await page.reload();await at(E,'.ge');
+ await page.keyboard.press('Escape');await at(L,'.list-section');assert.equal(await page.locator('.ge').count(),0,'Escape closes the editor after a reload');
+ // From the editor to another page and back: the editor again, and its changes are kept.
+ await page.locator('[data-group-edit]').first().click();await at(E,'.ge');await page.locator('.ge-side [data-ge-act="new"]').click();await page.keyboard.type('Two');await page.keyboard.press('Enter');
+ await page.locator('.ge-back-row a[href="#/learn/lists"]').click();await at('#/learn/lists','#pr-study');
+ await page.goBack();await at(E,'.ge');assert((await stored()).find(l=>l.id==='edit-check').customSections.some(s=>s.title==='Two'),'a named section is kept');
+ await page.locator('.ge-back-row [data-ge-act="done"]').click();await at(L,'.list-section');
+ // Parts of Learn and Practice with an address of their own open at that part, also after a reload.
+ for(const [h,id] of [['#/learn/lists','pr-study'],['#/lists','pr-study'],['#/practice/mock','pr-mock'],['#/practice/contests','pr-contests']]){
+  await page.goto('about:blank');await page.goto(base+'/'+h);await page.locator('#'+id).waitFor();await page.waitForTimeout(1200);
+  const place=await page.locator('#'+id).evaluate(el=>({top:el.getBoundingClientRect().top,end:innerHeight+scrollY>=document.documentElement.scrollHeight-2}));
+  assert(place.top>=0&&(place.top<300||place.end)&&place.top<800,`${h} opens at its part: ${JSON.stringify(place)}`);
+ }
+ // A built-in list has no editor: its address opens the list.
+ await page.goto(base+'/#/list/route-amc-geometry/edit');await at('#/list/route-amc-geometry','.list-section');assert.equal(await page.locator('.ge').count(),0);
+ assert.deepEqual(errors,[]);await page.close();
+}
+console.log('the group editor address, list sidebars, the textbook chapter rail and the All cards letter row (Special:AllCards): passed');
 }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

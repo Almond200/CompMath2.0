@@ -384,7 +384,7 @@
   function noteHtml(id) {
     const note = progress().notes[answerKey(id)] || "", name = esc(labels[id] || "this problem");
     return `<div class="cp-note-line">${note
-      ? `<button type="button" class="ge-note cp-note" data-cp-note="${id}" title="Change the note">${kit.noteText(note)}</button>`
+      ? `<button type="button" class="ge-note cp-own-note" data-cp-note="${id}" title="Change the note">${kit.noteText(note)}</button>`
       : `<button type="button" class="ge-link cp-add-note" data-cp-note="${id}" aria-label="Add a note to ${name}">+ Add a note</button>`}</div>`;
   }
   const fitNote = box => { box.style.height = "auto"; box.style.height = box.scrollHeight + "px"; };
@@ -1029,7 +1029,7 @@
   function typeset(el) {
     if (root.renderMathInElement) root.renderMathInElement(el, {
       delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }],
-      throwOnError: false, ignoredClasses: ["prob-statement", "cp-note"]
+      throwOnError: false, ignoredClasses: ["prob-statement", "cp-own-note"]
     });
     keepShortMath(el);
   }
