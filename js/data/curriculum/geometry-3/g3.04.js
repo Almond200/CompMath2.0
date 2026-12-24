@@ -326,12 +326,14 @@ Chapter G3.5 handles configurations where no single map fits all the pieces, and
       kind: "example",
       title: String.raw`Writing the map from two pairs of points`,
       problem: String.raw`Let $A=(0,0)$, $B=(4,0)$, $C=(1,2)$ and $D=(3,6)$. Find the direct similarity taking $A$ to $C$ and $B$ to $D$, its scale, and the image of $E=(2,3)$.`,
-      solution: String.raw`The displacement $B-A=(4,0)$ must go to $D-C=(2,4)$. With the linear part $\begin{pmatrix}p&-q\\ q&p\end{pmatrix}$ this reads $(4p,4q)=(2,4)$, so $p=\tfrac12$ and $q=1$. The scale is $k=\sqrt{p^2+q^2}=\tfrac{\sqrt5}2$, which matches $CD/AB=\sqrt{20}/4$.
+      solution: String.raw`The displacement $B-A=(4,0)$ must go to $D-C=(2,4)$ ({{ref:fig:e-map}}). With the linear part $\begin{pmatrix}p&-q\\ q&p\end{pmatrix}$ this reads $(4p,4q)=(2,4)$, so $p=\tfrac12$ and $q=1$. The scale is $k=\sqrt{p^2+q^2}=\tfrac{\sqrt5}2$, which matches $CD/AB=\sqrt{20}/4$.
 
 By {{ref:direct}}, $f(X)=C+\begin{pmatrix}1/2&-1\\ 1&1/2\end{pmatrix}(X-A)$. For $E$,
 $$\begin{aligned}f(E)&=(1,2)+\big(\tfrac12\cdot2-1\cdot3,\ 1\cdot2+\tfrac12\cdot3\big)\\&=(1,2)+\big(-2,\tfrac72\big)=\big(-1,\tfrac{11}2\big).\end{aligned}$$
 
-Check: $f(B)=(1,2)+(2,4)=(3,6)=D$, and $|f(E)-C|=\sqrt{4+\tfrac{49}4}=\tfrac{\sqrt{65}}2$, which is $\tfrac{\sqrt5}2\cdot AE=\tfrac{\sqrt5}2\cdot\sqrt{13}$.`
+Check: $f(B)=(1,2)+(2,4)=(3,6)=D$, and $|f(E)-C|=\sqrt{4+\tfrac{49}4}=\tfrac{\sqrt{65}}2$, which is $\tfrac{\sqrt5}2\cdot AE=\tfrac{\sqrt5}2\cdot\sqrt{13}$.
+
+{{fig:e-map}}`
     },
     "c-reverse": {
       kind: "checkpoint",
@@ -363,9 +365,11 @@ The sizes check out as well: $15=\tfrac54\cdot12$, and $\tfrac54=k^2$, as the de
       kind: "practice",
       answer: "-2",
       problem: String.raw`A direct similarity takes $A=(1,1)$ to $C=(0,0)$ and $B=(3,2)$ to $D=(-1,3)$. It takes $E=(2,4)$ to $(p,q)$. Find $p+q$.`,
-      solution: String.raw`The displacement $(2,1)$ must go to $(-1,3)$, so $(2p'-q',\,2q'+p')=(-1,3)$ for the linear part $\begin{pmatrix}p'&-q'\\ q'&p'\end{pmatrix}$. This gives $p'=\tfrac15$ and $q'=\tfrac75$. Then
+      solution: String.raw`The displacement $(2,1)$ must go to $(-1,3)$, so $(2p'-q',\,2q'+p')=(-1,3)$ for the linear part $\begin{pmatrix}p'&-q'\\ q'&p'\end{pmatrix}$ ({{ref:fig:p-image}}). This gives $p'=\tfrac15$ and $q'=\tfrac75$. Then
 $$\begin{aligned}f(E)&=C+\begin{pmatrix}1/5&-7/5\\ 7/5&1/5\end{pmatrix}(1,3)\\&=\big(\tfrac15-\tfrac{21}5,\ \tfrac75+\tfrac35\big)=(-4,2).\end{aligned}$$
-So $p+q=-2$. Check: $|f(E)-C|=\sqrt{20}$ and $AE=\sqrt{10}$, a ratio of $\sqrt2=CD/AB=\sqrt{10}/\sqrt5$.`
+So $p+q=-2$. Check: $|f(E)-C|=\sqrt{20}$ and $AE=\sqrt{10}$, a ratio of $\sqrt2=CD/AB=\sqrt{10}/\sqrt5$.
+
+{{fig:p-image}}`
     },
     "p-turn": {
       kind: "practice",
@@ -419,23 +423,29 @@ In the second case $E-C=(-4,0)=-2(B-A)$, a homothety with ratio $-2$. The center
       kind: "practice",
       answer: "29/2",
       problem: String.raw`Let $A=(0,0)$, $B=(4,0)$, $C=(5,2)$ and $D=(5,6)$. The direct similarity taking $A$ to $C$ and $B$ to $D$ has center $S$. Find $SA^2$.`,
-      solution: String.raw`Lines $AB$ and $CD$ cross at $X=(5,0)$. The circles through $A,C,X$ and through $B,D,X$ are
+      solution: String.raw`Lines $AB$ and $CD$ cross at $X=(5,0)$ ({{ref:fig:p-locate}}). The circles through $A,C,X$ and through $B,D,X$ are
 $$\begin{aligned}x^2+y^2-5x-2y&=0,\\ x^2+y^2-9x-6y+20&=0.\end{aligned}$$
 Subtracting gives $4x+4y=20$, so $y=5-x$. Substituting in the first equation gives $2x^2-13x+15=0$, with roots $x=5$ (the point $X$) and $x=\tfrac32$. So $S=\big(\tfrac32,\tfrac72\big)$.
 
-Check: $A-S=\big(-\tfrac32,-\tfrac72\big)$ turned by $90^\circ$ is $\big(\tfrac72,-\tfrac32\big)$, and $C-S=\big(\tfrac72,-\tfrac32\big)$, so the scale is $1$ and the turn $90^\circ$, matching $CD=AB=4$ and $D-C=(0,4)$. Then $SA^2=\tfrac94+\tfrac{49}4=\tfrac{29}2$.`
+Check: $A-S=\big(-\tfrac32,-\tfrac72\big)$ turned by $90^\circ$ is $\big(\tfrac72,-\tfrac32\big)$, and $C-S=\big(\tfrac72,-\tfrac32\big)$, so the scale is $1$ and the turn $90^\circ$, matching $CD=AB=4$ and $D-C=(0,4)$. Then $SA^2=\tfrac94+\tfrac{49}4=\tfrac{29}2$.
+
+{{fig:p-locate}}`
     },
     "p-ratio": {
       kind: "practice",
       answer: "7sqrt(3)",
       problem: String.raw`A spiral similarity about $S$ with scale $2$ and turn $60^\circ$ takes $A$ to $C$ and $B$ to $D$. If $SA=3$ and $SB=4$, find $AC+BD$.`,
-      solution: String.raw`In triangle $SAC$, $SC=6$ and the angle at $S$ is $60^\circ$, so $AC^2=9+36-2\cdot3\cdot6\cdot\tfrac12=27$ and $AC=3\sqrt3$. In the same way $BD^2=16+64-32=48$ and $BD=4\sqrt3$. The sum is $7\sqrt3$. Both triangles are right-angled at the original point, since $SC=2\,SA$ with a $60^\circ$ angle between them.`
+      solution: String.raw`In triangle $SAC$, $SC=6$ and the angle at $S$ is $60^\circ$, so $AC^2=9+36-2\cdot3\cdot6\cdot\tfrac12=27$ and $AC=3\sqrt3$ ({{ref:fig:p-ratio}}). In the same way $BD^2=16+64-32=48$ and $BD=4\sqrt3$. The sum is $7\sqrt3$. Both triangles are right-angled at the original point, since $SC=2\,SA$ with a $60^\circ$ angle between them.
+
+{{fig:p-ratio}}`
     },
     "p-parallel": {
       kind: "practice",
       answer: "2sqrt(5)/3",
       problem: String.raw`Let $A=(0,0)$, $B=(3,0)$, $C=(2,4)$ and $D=(-4,4)$. The direct similarity taking $A$ to $C$ and $B$ to $D$ has center $H$. Find $HA$.`,
-      solution: String.raw`Here $D-C=(-6,0)=-2(B-A)$, so the map is a homothety with ratio $-2$. Its center satisfies $C-H=-2(A-H)$, so $H=\tfrac{C+2A}3=\big(\tfrac23,\tfrac43\big)$. Then $HA=\sqrt{\tfrac49+\tfrac{16}9}=\tfrac{2\sqrt5}3$. Check: $D-H=\big(-\tfrac{14}3,\tfrac83\big)=-2\big(B-H\big)$, since $B-H=\big(\tfrac73,-\tfrac43\big)$.`
+      solution: String.raw`Here $D-C=(-6,0)=-2(B-A)$, so the map is a homothety with ratio $-2$ ({{ref:fig:p-parallel}}). Its center satisfies $C-H=-2(A-H)$, so $H=\tfrac{C+2A}3=\big(\tfrac23,\tfrac43\big)$. Then $HA=\sqrt{\tfrac49+\tfrac{16}9}=\tfrac{2\sqrt5}3$. Check: $D-H=\big(-\tfrac{14}3,\tfrac83\big)=-2\big(B-H\big)$, since $B-H=\big(\tfrac73,-\tfrac43\big)$.
+
+{{fig:p-parallel}}`
     },
     "c-det": {
       kind: "checkpoint",
@@ -477,13 +487,17 @@ The second correspondence at $S$ is the map taking $A$ to $B$ and $C$ to $D$. It
       kind: "practice",
       answer: "5",
       problem: String.raw`Let $A=(0,0)$, $B=(2,0)$, $C=(3,1)$ and $D=(3,3)$. Two candidate centers are $(1,2)$ and $(3,0)$. One is the center $S$ of the direct similarity taking $A$ to $C$ and $B$ to $D$. Find $SA^2$.`,
-      solution: String.raw`The map takes $(2,0)$ to $D-C=(0,2)$: scale $1$, turn $90^\circ$. For $(1,2)$, $A-S=(-1,-2)$ turns to $(2,-1)=C-S$, so it passes, and $B-S=(1,-2)$ turns to $(2,1)=D-S$. For $(3,0)$, $A-S=(-3,0)$ turns to $(0,-3)$, but $C-S=(0,1)$, so it fails. (It is the center for $A\to D$, $B\to C$.) So $SA^2=1+4=5$.`
+      solution: String.raw`The map takes $(2,0)$ to $D-C=(0,2)$: scale $1$, turn $90^\circ$ ({{ref:fig:p-twocenters}}). For $(1,2)$, $A-S=(-1,-2)$ turns to $(2,-1)=C-S$, so it passes, and $B-S=(1,-2)$ turns to $(2,1)=D-S$. For $(3,0)$, $A-S=(-3,0)$ turns to $(0,-3)$, but $C-S=(0,1)$, so it fails. (It is the center for $A\to D$, $B\to C$.) So $SA^2=1+4=5$.
+
+{{fig:p-twocenters}}`
     },
     "p-homcenter": {
       kind: "practice",
       answer: "2sqrt(2)",
       problem: String.raw`A direct similarity takes $A=(0,0)$ to $C=(3,3)$ and $B=(2,0)$ to $D=(-1,3)$. Its center is $H$. Find $HD$.`,
-      solution: String.raw`$D-C=(-4,0)=-2(B-A)$, so this is the homothety with ratio $-2$. Its center satisfies $C-H=-2(A-H)$, so $H=\tfrac{C+2A}3=(1,1)$. Then $HD=\sqrt{4+4}=2\sqrt2$, and $D-H=(-2,2)=-2(B-H)$ checks.`
+      solution: String.raw`$D-C=(-4,0)=-2(B-A)$, so this is the homothety with ratio $-2$ ({{ref:fig:p-homcenter}}). Its center satisfies $C-H=-2(A-H)$, so $H=\tfrac{C+2A}3=(1,1)$. Then $HD=\sqrt{4+4}=2\sqrt2$, and $D-H=(-2,2)=-2(B-H)$ checks.
+
+{{fig:p-homcenter}}`
     },
     "e-chain": {
       kind: "example",
@@ -520,21 +534,27 @@ The map $I-R_{-120^\circ}$ multiplies lengths by $2\sin60^\circ=\sqrt3$, since i
       kind: "practice",
       answer: "2sqrt(3)/3",
       problem: String.raw`Turn the plane $60^\circ$ counterclockwise about $(0,0)$, then $60^\circ$ counterclockwise about $(2,0)$. The composition is a rotation about a point $Z$. Find the distance from $Z$ to the origin.`,
-      solution: String.raw`By {{ref:compose}} the composition is a rotation by $120^\circ$. The origin goes first to itself and then to $(2,0)+R_{60^\circ}(-2,0)=(1,-\sqrt3)$. The center $Z$ solves $Z=R_{120^\circ}Z+(1,-\sqrt3)$. Write $Z=(a,b)$:
+      solution: String.raw`By {{ref:compose}} the composition is a rotation by $120^\circ$ ({{ref:fig:p-compose1}}). The origin goes first to itself and then to $(2,0)+R_{60^\circ}(-2,0)=(1,-\sqrt3)$. The center $Z$ solves $Z=R_{120^\circ}Z+(1,-\sqrt3)$. Write $Z=(a,b)$:
 $$\tfrac32a+\tfrac{\sqrt3}2b=1,\qquad -\tfrac{\sqrt3}2a+\tfrac32b=-\sqrt3.$$
-These give $a=1$ and $b=-\tfrac{\sqrt3}3$. So $|Z|=\sqrt{1+\tfrac13}=\tfrac{2\sqrt3}3$. The three points $(0,0)$, $(2,0)$, $Z$ form a triangle with base angles $30^\circ$, which is what the half-angles of the two turns predict.`
+These give $a=1$ and $b=-\tfrac{\sqrt3}3$. So $|Z|=\sqrt{1+\tfrac13}=\tfrac{2\sqrt3}3$. The three points $(0,0)$, $(2,0)$, $Z$ form a triangle with base angles $30^\circ$, which is what the half-angles of the two turns predict.
+
+{{fig:p-compose1}}`
     },
     "p-halfturns": {
       kind: "practice",
       answer: "12sqrt(2)",
       problem: String.raw`Take the half-turn about $(1,2)$ and then the half-turn about $(4,-1)$, and apply this pair twice to the point $(5,5)$. How far is the final point from $(5,5)$?`,
-      solution: String.raw`One pair is the translation by $2\big((4,-1)-(1,2)\big)=(6,-6)$. Two pairs translate by $(12,-12)$, taking $(5,5)$ to $(17,-7)$. The distance is $12\sqrt2$.`
+      solution: String.raw`One pair is the translation by $2\big((4,-1)-(1,2)\big)=(6,-6)$ ({{ref:fig:p-halfturns}}). Two pairs translate by $(12,-12)$, taking $(5,5)$ to $(17,-7)$. The distance is $12\sqrt2$.
+
+{{fig:p-halfturns}}`
     },
     "p-order": {
       kind: "practice",
       answer: "2",
       problem: String.raw`Let $f$ be the $90^\circ$ counterclockwise rotation about $(0,0)$ and $g$ the $90^\circ$ counterclockwise rotation about $(2,0)$. Both $g\circ f$ and $f\circ g$ are half-turns. How far apart are their centers?`,
-      solution: String.raw`$g(f(0,0))=g(0,0)=(2,0)+R_{90^\circ}(-2,0)=(2,-2)$, so $g\circ f$ is the half-turn about the midpoint of $(0,0)$ and $(2,-2)$, which is $(1,-1)$. Similarly $f(g(2,0))=f(2,0)=(0,2)$, so $f\circ g$ is the half-turn about $(1,1)$. The centers are $2$ apart.`
+      solution: String.raw`$g(f(0,0))=g(0,0)=(2,0)+R_{90^\circ}(-2,0)=(2,-2)$, so $g\circ f$ is the half-turn about the midpoint of $(0,0)$ and $(2,-2)$, which is $(1,-1)$ ({{ref:fig:p-order}}). Similarly $f(g(2,0))=f(2,0)=(0,2)$, so $f\circ g$ is the half-turn about $(1,1)$. The centers are $2$ apart.
+
+{{fig:p-order}}`
     },
     "e-amc22": {
       kind: "example",
@@ -574,7 +594,9 @@ a homothety with ratio $4$. Its center solves $x=4x+3$ and $y=4y-3$, so it is $(
       answer: "16",
       prompt: "Enter the distance.",
       q: String.raw`An indirect similarity $h$ has scale $3$ and fixed point $F$. If $XF=2$, how far is $h(h(X))$ from $X$?`,
-      solution: String.raw`An indirect linear part is $3A$ with $A$ a reflection matrix, and $(3A)^2=9A^2=9I$. So $h$ applied twice is the homothety about $F$ with ratio $9$, with no turn. It takes $X$ to the point at distance $18$ from $F$ on ray $FX$, which is $18-2=16$ from $X$.`
+      solution: String.raw`An indirect linear part is $3A$ with $A$ a reflection matrix, and $(3A)^2=9A^2=9I$ ({{ref:fig:c-scaled}}). So $h$ applied twice is the homothety about $F$ with ratio $9$, with no turn. It takes $X$ to the point at distance $18$ from $F$ on ray $FX$, which is $18-2=16$ from $X$.
+
+{{fig:c-scaled}}`
     },
     "p-fall21": {
       kind: "practice",
@@ -662,7 +684,9 @@ The homothety about $H$ with ratio $3$ takes the small circle to the large one a
       answer: "A",
       q: String.raw`Two circles with the same center $O$ have radii $1$ and $2$. Where are their centers of similarity?`,
       choices: [String.raw`Both are at $O$.`, String.raw`Only the internal one exists, at $O$.`, String.raw`Only the external one exists, at $O$.`, String.raw`Neither exists, since the circles have no common tangents.`],
-      solution: String.raw`Both are at $O$. The homotheties about $O$ with ratios $2$ and $-2$ each take the smaller circle to the larger one, and a homothety that does so must take $O$ to $O$. Common tangents help us draw the centers of similarity of separate circles, but the centers are defined by the homotheties, which exist here without any tangent. An external center is missing only when the radii are equal.`
+      solution: String.raw`Both are at $O$ ({{ref:fig:c-contact}}). The homotheties about $O$ with ratios $2$ and $-2$ each take the smaller circle to the larger one, and a homothety that does so must take $O$ to $O$. Common tangents help us draw the centers of similarity of separate circles, but the centers are defined by the homotheties, which exist here without any tangent. An external center is missing only when the radii are equal.
+
+{{fig:c-contact}}`
     },
     "p-amc17": {
       kind: "practice",
@@ -762,31 +786,41 @@ Adding, $5(a^2+b^2)=361+484=845$, so $c^2=169$ and $FH=13$.`
       kind: "practice",
       answer: "4sqrt(2)",
       problem: String.raw`A direct similarity takes $A=(0,0)$ to $C=(1,0)$ and $B=(2,1)$ to $D=(1,4)$. Find the distance from $C$ to the image of $E=(1,3)$.`,
-      solution: String.raw`The displacement $(2,1)$ goes to $(0,4)$, so $2p-q=0$ and $2q+p=4$, giving $p=\tfrac45$ and $q=\tfrac85$. The image of $E$ is $C+\big(\tfrac45-\tfrac{24}5,\ \tfrac85+\tfrac{12}5\big)=(1,0)+(-4,4)=(-3,4)$. Its distance from $C$ is $4\sqrt2$, which is the scale $\tfrac{4}{\sqrt5}$ times $AE=\sqrt{10}$.`
+      solution: String.raw`The displacement $(2,1)$ goes to $(0,4)$, so $2p-q=0$ and $2q+p=4$, giving $p=\tfrac45$ and $q=\tfrac85$ ({{ref:fig:r-image}}). The image of $E$ is $C+\big(\tfrac45-\tfrac{24}5,\ \tfrac85+\tfrac{12}5\big)=(1,0)+(-4,4)=(-3,4)$. Its distance from $C$ is $4\sqrt2$, which is the scale $\tfrac{4}{\sqrt5}$ times $AE=\sqrt{10}$.
+
+{{fig:r-image}}`
     },
     "r-center": {
       kind: "practice",
       answer: "17/2",
       problem: String.raw`A direct similarity takes $A=(0,0)$ to $C=(4,1)$ and $B=(3,0)$ to $D=(4,4)$. Its center is $S$. Find $SA^2$.`,
-      solution: String.raw`The displacement $(3,0)$ goes to $(0,3)$, a quarter-turn with scale $1$. So $f(x,y)=(4-y,\ 1+x)$, and the fixed point solves $x=4-y$, $y=1+x$, giving $S=\big(\tfrac32,\tfrac52\big)$. Then $SA^2=\tfrac94+\tfrac{25}4=\tfrac{17}2$.`
+      solution: String.raw`The displacement $(3,0)$ goes to $(0,3)$, a quarter-turn with scale $1$ ({{ref:fig:r-center}}). So $f(x,y)=(4-y,\ 1+x)$, and the fixed point solves $x=4-y$, $y=1+x$, giving $S=\big(\tfrac32,\tfrac52\big)$. Then $SA^2=\tfrac94+\tfrac{25}4=\tfrac{17}2$.
+
+{{fig:r-center}}`
     },
     "r-fix": {
       kind: "practice",
       answer: "sqrt(2)",
       problem: String.raw`Turn the plane $90^\circ$ counterclockwise about $(1,0)$ and then $90^\circ$ counterclockwise about $(0,1)$. The composition has exactly one fixed point. How far is it from the origin?`,
-      solution: String.raw`The turns add to $180^\circ$, so the composition is a half-turn. Follow the origin: the first turn takes it to $(1,0)+R_{90^\circ}(-1,0)=(1,-1)$, and the second takes that to $(0,1)+R_{90^\circ}(1,-2)=(2,2)$. A half-turn takes a point to its mirror image through the center, so the center is the midpoint $(1,1)$, at distance $\sqrt2$.`
+      solution: String.raw`The turns add to $180^\circ$, so the composition is a half-turn ({{ref:fig:r-fix}}). Follow the origin: the first turn takes it to $(1,0)+R_{90^\circ}(-1,0)=(1,-1)$, and the second takes that to $(0,1)+R_{90^\circ}(1,-2)=(2,2)$. A half-turn takes a point to its mirror image through the center, so the center is the midpoint $(1,1)$, at distance $\sqrt2$.
+
+{{fig:r-fix}}`
     },
     "r-glide": {
       kind: "practice",
       answer: "sqrt(241)",
       problem: String.raw`Apply the map $(x,y)\mapsto(x+3,\ 4-y)$ five times, starting at the origin. How far is the final point from the origin?`,
-      solution: String.raw`The map is a glide reflection in the line $y=2$ with a shift of $3$ along it. Each step adds $3$ to $x$, and $y$ alternates between $0$ and $4$. After five steps the point is $(15,4)$, at distance $\sqrt{225+16}=\sqrt{241}$.`
+      solution: String.raw`The map is a glide reflection in the line $y=2$ with a shift of $3$ along it ({{ref:fig:r-glide}}). Each step adds $3$ to $x$, and $y$ alternates between $0$ and $4$. After five steps the point is $(15,4)$, at distance $\sqrt{225+16}=\sqrt{241}$.
+
+{{fig:r-glide}}`
     },
     "r-scaled": {
       kind: "practice",
       answer: "16",
       problem: String.raw`Apply $h(x,y)=(2x+1,\ 3-2y)$ three times, starting at $(0,0)$, to reach $(a,b)$. Find $a+b$.`,
-      solution: String.raw`The points are $(0,0)\to(1,3)\to(3,-3)\to(7,9)$, so $a+b=16$. As a check, $h$ fixes $(-1,1)$, and the third image of a point is $8$ times as far from $(-1,1)$ as the start: $(7,9)-(-1,1)=(8,8)$ and $(0,0)-(-1,1)=(1,-1)$, with lengths $8\sqrt2$ and $\sqrt2$.`
+      solution: String.raw`The points are $(0,0)\to(1,3)\to(3,-3)\to(7,9)$, so $a+b=16$ ({{ref:fig:r-scaled}}). As a check, $h$ fixes $(-1,1)$, and the third image of a point is $8$ times as far from $(-1,1)$ as the start: $(7,9)-(-1,1)=(8,8)$ and $(0,0)-(-1,1)=(1,-1)$, with lengths $8\sqrt2$ and $\sqrt2$.
+
+{{fig:r-scaled}}`
     },
     "r-reverse": {
       kind: "practice",
@@ -802,19 +836,25 @@ So $AC=\boxed{\sqrt3}$. Using $120^\circ$ as the angle of the triangle would giv
       kind: "practice",
       answer: "9/2",
       problem: String.raw`Circles of radius $1$ and $3$ have centers $(0,0)$ and $(6,0)$. How far apart are their two centers of similarity?`,
-      solution: String.raw`The external center $H$ satisfies $(6,0)-H=3\big((0,0)-H\big)$, so $H=(-3,0)$. The internal center $K$ satisfies $(6,0)-K=-3\big((0,0)-K\big)$, so $K=\big(\tfrac32,0\big)$. They are $\tfrac92$ apart.`
+      solution: String.raw`The external center $H$ satisfies $(6,0)-H=3\big((0,0)-H\big)$, so $H=(-3,0)$ ({{ref:fig:r-homs}}). The internal center $K$ satisfies $(6,0)-K=-3\big((0,0)-K\big)$, so $K=\big(\tfrac32,0\big)$. They are $\tfrac92$ apart.
+
+{{fig:r-homs}}`
     },
     "r-indirect": {
       kind: "practice",
       answer: "4",
       problem: String.raw`An indirect similarity takes $A=(0,0)$ to $C=(1,1)$ and $B=(2,0)$ to $D=(1,3)$. It takes $E=(1,1)$ to $(p,q)$. Find $p+q$.`,
-      solution: String.raw`By {{ref:indirect}} the map is $f\circ\sigma_{AB}$, where $f$ is the direct map. Here $f$ takes $(2,0)$ to $(0,2)$, a quarter-turn with scale $1$. Reflecting $E$ in $AB$ gives $(1,-1)$, and $f$ takes it to $C+R_{90^\circ}(1,-1)=(1,1)+(1,1)=(2,2)$. So $p+q=4$.`
+      solution: String.raw`By {{ref:indirect}} the map is $f\circ\sigma_{AB}$, where $f$ is the direct map ({{ref:fig:r-indirect}}). Here $f$ takes $(2,0)$ to $(0,2)$, a quarter-turn with scale $1$. Reflecting $E$ in $AB$ gives $(1,-1)$, and $f$ takes it to $C+R_{90^\circ}(1,-1)=(1,1)+(1,1)=(2,2)$. So $p+q=4$.
+
+{{fig:r-indirect}}`
     },
     "r-two": {
       kind: "practice",
       answer: "5/2",
       problem: String.raw`A spiral similarity about $S$ takes $A$ to $C$ and $B$ to $D$, with $SA=2$ and $SB=5$. Find the scale of the spiral similarity about $S$ taking $C$ to $D$.`,
-      solution: String.raw`By {{ref:second}}, the map about $S$ taking $A$ to $B$ also takes $C$ to $D$, and its scale is $SB/SA=\tfrac52$. Directly: $SD/SC=\tfrac{k\cdot SB}{k\cdot SA}$ for the scale $k$ of the first map, which is again $\tfrac52$.`
+      solution: String.raw`By {{ref:second}}, the map about $S$ taking $A$ to $B$ also takes $C$ to $D$, and its scale is $SB/SA=\tfrac52$ ({{ref:fig:r-two}}). Directly: $SD/SC=\tfrac{k\cdot SB}{k\cdot SA}$ for the scale $k$ of the first map, which is again $\tfrac52$.
+
+{{fig:r-two}}`
     },
     "h-aime17": {
       kind: "practice",

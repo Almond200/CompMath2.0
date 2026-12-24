@@ -378,4 +378,30 @@ fm.seg((-3.5,0),(15,0)); fm.seg((0,-5),(0,11)); fm.seg((-3.7,-.7),(7.5,10.5),'ke
 for t,r,q in ((t1,r1,f1),(t2,r2,f2)): fm.circle((t,0),r); fm.dot((t,0),2.8); fm.dot(q,2.8); fm.seg((t,0),q,'aux')
 gallery.figs['member']=fm.svg()
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+R, a, b = 4.0, 1.8, 1.4; al = math.degrees(math.acos((2.2 ** 2 + 2.6 ** 2 - 3.2 ** 2) / (2 * 2.2 * 2.6))); t0 = 90 + al / 2; t1 = 90 - al / 2
+Z = {"P": mul(deg(t0), 2.2), "Q": mul(deg(t1), 2.6), "A": mul(deg(t0), 4), "B": mul(deg(t1), 4), "X": (0.0, 4 / math.cos(math.radians(al / 2)))}; Z["C"] = lerp(Z["P"], Z["Q"], a / 3.2); assert near(dist(Z["P"], Z["Q"]), 3.2) and near(dot(sub(Z["X"], Z["C"]), sub(Z["Q"], Z["P"])), 0)
+keep(draw("c-open", "Two circles inside a large one, touching it at A and B and each other at C, with the tangents XA, XB and the line XC", "$XA=XB=XC$, and $XC$ is the common tangent at $C$.", Z, given="XA XB", key="XC", aux="PQ", circ=[(O, 4, g), ("P", a, g), ("Q", b, g)], right="C:XQ", names={"P": "", "Q": ""}))
+Z = {"O": O, "Q": (6.0, 0.0), "H": (13 / 4, 0.0), "a": (13 / 4, 2.6), "b": (13 / 4, -2.6)}; assert near(Z["H"][0] ** 2 - 4, (Z["H"][0] - 6) ** 2 - 1)
+keep(draw("c-sign", "The circles with radii 2 and 1 and centers 6 apart with their radical axis", "The axis crosses at $x=\\frac{13}4$, nearer the larger circle.", Z, given="OQ", key="ab", circ=[("O", 2, g), ("Q", 1, g)], right="H:aQ", lens="OH=13/4", names={"O": "", "Q": "", "H": ""}, hide="a b"))
+A, B, C = (-1.0, 1.0), (5.0, 1.0), (-1.0, 4.0); Z = {"A": A, "B": B, "C": C, "R": (3.0, -2.0), "a": (3.0, -5.0), "b": (3.0, 6.0), "c": (-6.5, -2.0), "d": (8.0, -2.0), "e": (1.6, -4.8), "f": (6.9, 5.8)}; pw = [dist(Z["R"], p) ** 2 - q for p, q in ((A, 16), (B, 4), (C, 43))]; assert near(pw[0], pw[1]) and near(pw[0], pw[2])
+keep(draw("c-third", "Three circles with their three radical axes meeting at (3, -2)", "The axes $x=3$, $y=-2$ and $y=2x-8$ (blue) meet at $(3,-2)$.", Z, aux="ab cd", key="ef", circ=[("A", 4, g), ("B", 2, g), ("C", math.sqrt(43), g)], names={"A": "", "B": "", "C": "", "R": ""}, hide="a b c d e f"))
+Z = {"U": O, "V": (12.0, 0.0), "P": (0.0, 4.0), "Q": (12.0, 9.0), "M": (6.0, 0.0)}; Z["D"] = lerp(Z["P"], Z["Q"], 4 / 13); assert near(dist(Z["M"], Z["D"]), 6)
+keep(draw("c-mid", "Two touching circles with radii 4 and 9 with their common tangents meeting at M", "$MU=MD=MV=6$.", Z, given="UV PQ", key="MD", aux="PU QV", circ=[("P", 4, g), ("Q", 9, g)], right="D:MQ", lens="UM=6; MV=6; PU=4; QV=9", names={"P": "", "Q": ""}))
+Z = {"U": O, "V": (6.0, 0.0), "P": (0.0, 1.0), "Q": (6.0, 9.0), "H": (6.0, 1.0)}; assert near(dist(Z["P"], Z["Q"]), 10)
+keep(draw("c-touch", "Circles with radii 1 and 9 on a line, touching each other", "The right triangle has hypotenuse $10$ and legs $8$ and $6$.", Z, given="UV", key="PQ", aux="PH QV PU", circ=[("P", 1, g), ("Q", 9, g)], right="H:PQ", lens="PQ=10; HQ=8; UV=6", names={"P": "", "Q": "", "H": ""}))
+u_ = deg(60); Z = {"P": O, "A": (-2.0, 0.0), "B": (3.0, 0.0), "C": mul(u_, 1.5), "D": mul(u_, 4.0)}; Q = circum(Z["A"], Z["B"], Z["C"]); Z["X"] = second(O, Z["C"], Q)
+keep(draw("c-order", "P between A and B but outside the segment CD, with the circle through A, B and C", "$PA\\cdot PB=PC\\cdot PD=6$, but the circle through $A$, $B$, $C$ meets line $CD$ again on the other side of $P$.", Z, given="AB", key="CD", aux="CX", circ=[(Q, dist(Q, Z["A"]), "aux")], names={"X": ""}))
+T = tri(7, 6.2, 6.6); A_ = angle_at(T["A"], T["B"], T["C"]); T = {"B": O, "C": (7.0, 0.0)}; T["A"] = meet(O, deg(68), T["C"], add(T["C"], deg(180 - 62))); assert near(angle_at(T["A"], T["B"], T["C"]), 50)
+Z = {**T, "D": lerp(T["B"], T["C"], .45), "E": lerp(T["C"], T["A"], .5), "F": lerp(T["A"], T["B"], .55)}; c1, c2, c3 = circum(Z["A"], Z["E"], Z["F"]), circum(Z["B"], Z["D"], Z["F"]), circum(Z["C"], Z["D"], Z["E"]); Z["M"] = refl(Z["F"], c1, c2); assert near(dist(Z["M"], c3), dist(c3, Z["D"])) and near(angle_at(Z["M"], Z["E"], Z["F"]), 130)
+keep(draw("c-miquel", "Triangle ABC with the three circles through a vertex and the two points on its sides, meeting at M", "The three circles meet at $M$. Here $\\angle A=50^\\circ$.", Z, given="ABCA", key="ME MF", circ=[(c1, dist(c1, Z["A"]), "key2"), (c2, dist(c2, Z["B"]), "aux"), (c3, dist(c3, Z["C"]), "aux")], ang="M:EF=130°", ang2="A:BC"))
+Z = {"O": O, "C": (5 / 3, 0.0), "P": (3.0, 0.0)}; cs = [((5 / 3, 0.0), 4 / 3, "key")] + [((t, 0.0), math.sqrt(t * t - 1), "aux") for t in (1.15, 2.3, -1.15, -5 / 3)]
+keep(draw("c-radius", "Members of the family of circles with the one through (3, 0)", "Members of the family. The one through $(3,0)$ has center $\\left(\\frac53,0\\right)$.", Z, key="CP", circ=cs, axes=(-3.6, 5, -2.4, 2.4), names={k: "" for k in "OCP"}))
+# ---- end of the figure pass ----
 gallery.write()

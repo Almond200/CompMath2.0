@@ -453,7 +453,9 @@ Chapter G3.12 mixes the problems of the whole volume, solids among them, with no
       answer: "B",
       q: String.raw`For which $x$ is there a tetrahedron with $AB=AC=AD=BC=BD=1$ and $CD=x$?`,
       choices: [String.raw`$0<x<2$, the range allowed by the faces`, String.raw`$0<x<\sqrt3$`, String.raw`$x=\sqrt3$ only`, String.raw`$0<x<\sqrt2$`],
-      solution: String.raw`Both $C$ and $D$ are at distance $1$ from $A$ and from $B$, so both lie on the circle of points with that property: the circle of radius $\tfrac{\sqrt3}2$ about the midpoint $M$ of $AB$, in the plane perpendicular to $AB$. So $CD$ is a chord of that circle and $CD\le\sqrt3$, with equality only when $C$, $M$, $D$ are collinear and the four points are in one plane. As the angle $CMD$ grows from $0^\circ$ to $180^\circ$, $CD$ takes every value from $0$ to $\sqrt3$, and below $180^\circ$ the points form a solid. So the answer is $0<x<\sqrt3$. Section 2 gives the same range from the Gram determinant $\tfrac14x^2\left(3-x^2\right)$, which is positive exactly then.`
+      solution: String.raw`Both $C$ and $D$ are at distance $1$ from $A$ and from $B$, so both lie on the circle of points with that property: the circle of radius $\tfrac{\sqrt3}2$ about the midpoint $M$ of $AB$, in the plane perpendicular to $AB$ ({{ref:fig:c-open}}). So $CD$ is a chord of that circle and $CD\le\sqrt3$, with equality only when $C$, $M$, $D$ are collinear and the four points are in one plane. As the angle $CMD$ grows from $0^\circ$ to $180^\circ$, $CD$ takes every value from $0$ to $\sqrt3$, and below $180^\circ$ the points form a solid. So the answer is $0<x<\sqrt3$. Section 2 gives the same range from the Gram determinant $\tfrac14x^2\left(3-x^2\right)$, which is positive exactly then.
+
+{{fig:c-open}}`
     },
     "c-polar": {
       kind: "checkpoint",
@@ -482,7 +484,9 @@ __Check.__ $BD^2=9+4+4=17$ and $CD^2=1+1+4=6$, as given.
       answer: "B",
       q: String.raw`In {{ref:e-recon}} the two signs give $D=(1,2,2)$ and $D'=(1,2,-2)$. How are the tetrahedra $ABCD$ and $ABCD'$ related?`,
       choices: [String.raw`They are the same tetrahedron.`, String.raw`They are mirror images in the plane $ABC$, with the same distances and the same volume.`, String.raw`They have different volumes.`, String.raw`One of them is flat.`],
-      solution: String.raw`$A$, $B$, $C$ lie in the plane $z=0$, and the reflection $(x,y,z)\mapsto(x,y,-z)$ fixes them and swaps $D$ and $D'$. A reflection keeps all distances, so the six edges and the volume $4$ agree. The two tetrahedra are congruent only by a reflection, not by a rotation, and neither is flat since $d_3\neq0$.`
+      solution: String.raw`$A$, $B$, $C$ lie in the plane $z=0$, and the reflection $(x,y,z)\mapsto(x,y,-z)$ fixes them and swaps $D$ and $D'$ ({{ref:fig:c-flip}}). A reflection keeps all distances, so the six edges and the volume $4$ agree. The two tetrahedra are congruent only by a reflection, not by a rotation, and neither is flat since $d_3\neq0$.
+
+{{fig:c-flip}}`
     },
     "e-amc15": {
       kind: "example",
@@ -593,7 +597,9 @@ __By symmetry.__ Equal edges $DA=DB=DC$ put the foot of $D$ at the circumcenter 
       answer: "C",
       q: String.raw`Triangle $ABC$ has sides $6$, $8$ and $10$. For which $r$ is there a tetrahedron $ABCD$ with $DA=DB=DC=r$?`,
       choices: [String.raw`$r>3$`, String.raw`$r>4$`, String.raw`$r>5$`, String.raw`$r>10$`],
-      solution: String.raw`$D$ is equidistant from the three vertices, so it lies directly above the circumcenter of $ABC$. The triangle is right with circumradius $5$, and $D$ has height $\sqrt{r^2-25}$, so a solid needs $r>5$. At $r=5$ the figure is flat, with $D$ at the midpoint of the hypotenuse. In this case the triangle inequality for the face on the side $10$ gives the same bound. For an acute base it would not: the circumradius is larger than half of every side, as in {{ref:e-regular}}.`
+      solution: String.raw`$D$ is equidistant from the three vertices, so it lies directly above the circumcenter of $ABC$ ({{ref:fig:c-r2}}). The triangle is right with circumradius $5$, and $D$ has height $\sqrt{r^2-25}$, so a solid needs $r>5$. At $r=5$ the figure is flat, with $D$ at the midpoint of the hypotenuse. In this case the triangle inequality for the face on the side $10$ gives the same bound. For an acute base it would not: the circumradius is larger than half of every side, as in {{ref:e-regular}}.
+
+{{fig:c-r2}}`
     },
     "c-line": {
       kind: "checkpoint",
@@ -691,7 +697,9 @@ and $m+n+p=20+21+63=\boxed{104}$. The center of the box is the incenter, and it 
       answer: "B",
       q: String.raw`Four points have $AB=CD=3$, $AC=BD=4$ and $AD=BC=5$. What are they?`,
       choices: [String.raw`The vertices of a tetrahedron with right-triangle faces`, String.raw`The vertices of a $3\times4$ rectangle`, String.raw`There are no such points.`, String.raw`The vertices of a regular tetrahedron`],
-      solution: String.raw`The triangle $3$, $4$, $5$ is right, not acute. The squared box edges of {{ref:box}} are $\tfrac12(16+25-9)=16$, $\tfrac12(9+25-16)=9$ and $\tfrac12(9+16-25)=0$, so the box is flat: a $4\times3$ rectangle whose diagonals are $5$. Indeed $A=(0,0)$, $B=(3,0)$, $D=(3,4)$, $C=(0,4)$ has all six distances. There is no tetrahedron with four congruent right-triangle faces.`
+      solution: String.raw`The triangle $3$, $4$, $5$ is right, not acute ({{ref:fig:c-acute}}). The squared box edges of {{ref:box}} are $\tfrac12(16+25-9)=16$, $\tfrac12(9+25-16)=9$ and $\tfrac12(9+16-25)=0$, so the box is flat: a $4\times3$ rectangle whose diagonals are $5$. Indeed $A=(0,0)$, $B=(3,0)$, $D=(3,4)$, $C=(0,4)$ has all six distances. There is no tetrahedron with four congruent right-triangle faces.
+
+{{fig:c-acute}}`
     },
     "e-circ": {
       kind: "example",
@@ -790,7 +798,9 @@ So $CD=\boxed{2\sqrt5}$ when $\theta$ is acute and $\boxed{2\sqrt{14}}$ when it 
       answer: "A",
       q: String.raw`Every dihedral angle of a regular tetrahedron is the same angle $\theta$. What does {{ref:project}} give for $\cos\theta$?`,
       choices: [String.raw`$\tfrac13$`, String.raw`$\tfrac12$`, String.raw`$\tfrac{\sqrt3}3$`, String.raw`$\tfrac{2\sqrt2}3$`],
-      solution: String.raw`All four faces have the same area $S$, so $S=3S\cos\theta$ and $\cos\theta=\tfrac13$. The value $\tfrac{2\sqrt2}3$ is $\sin\theta$. The angle, about $70.5^\circ$, is not the $60^\circ$ of the faces.`
+      solution: String.raw`All four faces have the same area $S$, so $S=3S\cos\theta$ and $\cos\theta=\tfrac13$ ({{ref:fig:c-proj}}). The value $\tfrac{2\sqrt2}3$ is $\sin\theta$. The angle, about $70.5^\circ$, is not the $60^\circ$ of the faces.
+
+{{fig:c-proj}}`
     },
     "p-aime13": {
       kind: "practice",
@@ -861,7 +871,9 @@ __The slab, by decomposition.__ The part with $x+y+z\le1$ is the corner tetrahed
       answer: "A",
       q: String.raw`A hemisphere of radius $R$ stands on its flat face. Which solid has a section of the same area at every height from $0$ to $R$?`,
       choices: [String.raw`A cylinder of radius $R$ and height $R$ with a cone removed whose apex is the center of the bottom face`, String.raw`The same cylinder with a cone removed whose apex is the center of the top face`, String.raw`A cylinder of radius $R$ and height $\tfrac23R$`, String.raw`A cone of base radius $R$ and height $2R$`],
-      solution: String.raw`At height $h$ the hemisphere has a section of area $\pi(R^2-h^2)$. The first solid has the ring $\pi R^2-\pi h^2$ there, because a cone with its apex at the bottom and base radius $R$ at height $R$ has radius $h$ at height $h$. All four solids have volume $\tfrac23\pi R^3$, but in the other three the sections differ: equal volumes do not give equal sections. In the second one the full section $\pi R^2$ is at the top.`
+      solution: String.raw`At height $h$ the hemisphere has a section of area $\pi(R^2-h^2)$ ({{ref:fig:c-cav}}). The first solid has the ring $\pi R^2-\pi h^2$ there, because a cone with its apex at the bottom and base radius $R$ at height $R$ has radius $h$ at height $h$. All four solids have volume $\tfrac23\pi R^3$, but in the other three the sections differ: equal volumes do not give equal sections. In the second one the full section $\pi R^2$ is at the top.
+
+{{fig:c-cav}}`
     },
     "p-pumac13b": {
       kind: "practice",
@@ -928,7 +940,9 @@ With $s=6\sqrt2$, $s^3=432\sqrt2$ and $V=\boxed{288}$.
       answer: "C",
       q: String.raw`A prismatoid has as its lower end a square of side $2$, and as its upper end the same square turned $45^\circ$ about the axis through the centers. What is its middle section?`,
       choices: [String.raw`A square of side $2$`, String.raw`The overlap of the two squares seen from above`, String.raw`A regular octagon of side $1$`, String.raw`A disk`],
-      solution: String.raw`The middle section is the average of the two ends. Averaging adds edges: the edges of both squares, all of length $2$, in eight directions $45^\circ$ apart, halved. So it is a regular octagon of side $1$. The overlap of the squares is also a regular octagon, but with side $2\sqrt2-2$, and it is smaller: the average reaches out to $\tfrac1{2\sin22.5^\circ}\approx1.31$ from the axis, while the overlap reaches only about $1.08$.`
+      solution: String.raw`The middle section is the average of the two ends ({{ref:fig:c-mid}}). Averaging adds edges: the edges of both squares, all of length $2$, in eight directions $45^\circ$ apart, halved. So it is a regular octagon of side $1$. The overlap of the squares is also a regular octagon, but with side $2\sqrt2-2$, and it is smaller: the average reaches out to $\tfrac1{2\sin22.5^\circ}\approx1.31$ from the axis, while the overlap reaches only about $1.08$.
+
+{{fig:c-mid}}`
     },
     "e-smt24": {
       kind: "example",
@@ -951,9 +965,11 @@ for every height.
       answer: "A",
       q: String.raw`Two congruent equilateral triangles of area $A$ lie in parallel planes $h$ apart, with centers on a common perpendicular, and the upper one is turned $60^\circ$. How does the volume of their convex hull compare with the prism $Ah$ on either triangle?`,
       choices: [String.raw`It is $\tfrac43Ah$.`, String.raw`It is $Ah$.`, String.raw`It is $\tfrac23Ah$.`, String.raw`It is $\tfrac32Ah$.`],
-      solution: String.raw`The turned triangle is the original one reflected through its center. Averaging a triangle with its reflection gives a hexagon whose edges are the six edges of the two triangles, halved: a regular hexagon of side $\tfrac s2$ for a triangle of side $s$, with area $6\cdot\tfrac{\sqrt3}4\cdot\tfrac{s^2}4=\tfrac32A$. By {{ref:prismatoid}},
+      solution: String.raw`The turned triangle is the original one reflected through its center ({{ref:fig:c-twist}}). Averaging a triangle with its reflection gives a hexagon whose edges are the six edges of the two triangles, halved: a regular hexagon of side $\tfrac s2$ for a triangle of side $s$, with area $6\cdot\tfrac{\sqrt3}4\cdot\tfrac{s^2}4=\tfrac32A$. By {{ref:prismatoid}},
 $$V=\frac h6\left(A+4\cdot\tfrac32A+A\right)=\frac43Ah.$$
-The middle section is larger than the ends, so the twisted prism is larger than the straight one.`
+The middle section is larger than the ends, so the twisted prism is larger than the straight one.
+
+{{fig:c-twist}}`
     },
     "p-amc25": {
       kind: "practice",

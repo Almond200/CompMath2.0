@@ -534,14 +534,18 @@ Chapter G3.11 proves bounds for solids with supporting planes and checks first t
       answer: "A",
       q: String.raw`What is the radius of the smallest disk that contains a triangle with sides $4$, $5$ and $8$?`,
       choices: [String.raw`$4$`, String.raw`$\dfrac{160}{\sqrt{1071}}$, the circumradius`, String.raw`$\dfrac8{\sqrt3}$`, String.raw`$5$`],
-      solution: String.raw`Any disk containing the ends of the side of length $8$ has diameter at least $8$, so its radius is at least $4$. The disk with that side as diameter has radius exactly $4$, and it contains the third vertex because $4^2+5^2<8^2$ makes the angle there obtuse, so the vertex lies inside the circle on that diameter. The answer is $4$. The circumradius is $\dfrac{abc}{4K}=\dfrac{160}{\sqrt{1071}}\approx4.89$, larger, because the circumcircle passes through a vertex that did not need to be on the boundary.`
+      solution: String.raw`Any disk containing the ends of the side of length $8$ has diameter at least $8$, so its radius is at least $4$ ({{ref:fig:c-open}}). The disk with that side as diameter has radius exactly $4$, and it contains the third vertex because $4^2+5^2<8^2$ makes the angle there obtuse, so the vertex lies inside the circle on that diameter. The answer is $4$. The circumradius is $\dfrac{abc}{4K}=\dfrac{160}{\sqrt{1071}}\approx4.89$, larger, because the circumcircle passes through a vertex that did not need to be on the boundary.
+
+{{fig:c-open}}`
     },
     "c-zero": {
       kind: "checkpoint",
       answer: "B",
       q: String.raw`$ABCD$ is a rectangle and $P$ is any point. What can be said about $PA^2-PB^2+PC^2-PD^2$?`,
       choices: [String.raw`It is least at the center of the rectangle.`, String.raw`It is $0$ for every $P$.`, String.raw`It is least at a vertex.`, String.raw`It depends on $P$ only through the distance from $P$ to the center.`],
-      solution: String.raw`The weights $1,-1,1,-1$ total $0$, so by {{ref:zero}} the expression is a constant plus $-2P\cdot v$ with $v=A-B+C-D$. The diagonals of a rectangle bisect each other, so $A+C=B+D$ and $v=0$. The expression is constant, and at $P=A$ it is $-AB^2+AC^2-AD^2=0$.`
+      solution: String.raw`The weights $1,-1,1,-1$ total $0$, so by {{ref:zero}} the expression is a constant plus $-2P\cdot v$ with $v=A-B+C-D$ ({{ref:fig:c-zero}}). The diagonals of a rectangle bisect each other, so $A+C=B+D$ and $v=0$. The expression is constant, and at $P=A$ it is $-AB^2+AC^2-AD^2=0$.
+
+{{fig:c-zero}}`
     },
     "e-smt14": {
       kind: "example",
@@ -716,7 +720,9 @@ __The answer.__ The least of the cell minima is $2$, at $(0,0)$: the disk of rad
       answer: "B",
       q: String.raw`For a set of two points $A\ne B$, what is the cell of $A$?`,
       choices: [String.raw`The disk on $AB$ as diameter`, String.raw`The closed half-plane on $B$'s side of the perpendicular bisector of $AB$`, String.raw`The closed half-plane on $A$'s side of the perpendicular bisector`, String.raw`The segment $AB$`],
-      solution: String.raw`The cell of $A$ is where $PA\ge PB$, the side of the perpendicular bisector away from $A$, bisector included. Its boundary is a whole line, and the nearest point of it to $A$ is the foot, the midpoint of $AB$. So the smallest disk containing two points is the disk on them as diameter.`
+      solution: String.raw`The cell of $A$ is where $PA\ge PB$, the side of the perpendicular bisector away from $A$, bisector included ({{ref:fig:c-two}}). Its boundary is a whole line, and the nearest point of it to $A$ is the foot, the midpoint of $AB$. So the smallest disk containing two points is the disk on them as diameter.
+
+{{fig:c-two}}`
     },
     "p-cell": {
       kind: "practice",
@@ -810,7 +816,9 @@ The root $\tfrac43$ is less than $2$, in the other regime, so it is rejected. Th
       answer: "B",
       q: String.raw`A triangle has inradius $3$ and area $54$. A disk of radius $1$ moves inside it. What is the area of the region that its center can reach?`,
       choices: [String.raw`$36$`, String.raw`$24$`, String.raw`$18$`, String.raw`$6$`],
-      solution: String.raw`Each side moves inward by $1$, so the centers fill a smaller triangle with sides parallel to the original ones. It has the same incenter and inradius $3-1=2$, so it is the original scaled by $\tfrac23$, with area $\tfrac49\cdot54=24$. Subtracting the perimeter times $1$, $54-36=18$, takes away the corners twice.`
+      solution: String.raw`Each side moves inward by $1$, so the centers fill a smaller triangle with sides parallel to the original ones ({{ref:fig:c-shift}}). It has the same incenter and inradius $3-1=2$, so it is the original scaled by $\tfrac23$, with area $\tfrac49\cdot54=24$. Subtracting the perimeter times $1$, $54-36=18$, takes away the corners twice.
+
+{{fig:c-shift}}`
     },
     "e-aime18": {
       kind: "example",
@@ -879,7 +887,9 @@ This is greater than $6-2\sqrt2$, so the regime is the right one. The witness is
       answer: "C",
       q: String.raw`In some direction a unit square has width $\tfrac75$. What is its width in the perpendicular direction?`,
       choices: [String.raw`$\tfrac15$`, String.raw`$1$`, String.raw`$\tfrac75$`, String.raw`It depends on the direction.`],
-      solution: String.raw`Also $\tfrac75$. If the direction makes the angle $\theta$ with a side, $0^\circ\le\theta\le90^\circ$, the two edges from a vertex project to $\cos\theta$ and $\sin\theta$, and the width is their sum. Turning by $90^\circ$ exchanges the two edges, and with them the two terms. Here $\{\cos\theta,\sin\theta\}=\left\{\tfrac35,\tfrac45\right\}$.`
+      solution: String.raw`Also $\tfrac75$ ({{ref:fig:c-width}}). If the direction makes the angle $\theta$ with a side, $0^\circ\le\theta\le90^\circ$, the two edges from a vertex project to $\cos\theta$ and $\sin\theta$, and the width is their sum. Turning by $90^\circ$ exchanges the two edges, and with them the two terms. Here $\{\cos\theta,\sin\theta\}=\left\{\tfrac35,\tfrac45\right\}$.
+
+{{fig:c-width}}`
     },
     "e-two": {
       kind: "example",
@@ -948,7 +958,9 @@ With a side of the square parallel to a pair of sides of the hexagon and the cen
       answer: "A",
       q: String.raw`$B$ and $C$ are fixed, and $X$ moves along a segment $PQ$ with signed areas $[PBC]=3$ and $[QBC]=-1$. What is the largest value of $|[XBC]|$ on the segment?`,
       choices: [String.raw`$3$, at $P$`, String.raw`$2$, at the midpoint`, String.raw`$4$`, String.raw`$1$, at $Q$`],
-      solution: String.raw`By {{ref:affine}} the signed area changes linearly from $3$ to $-1$ along the segment, so its absolute value is at most $3$, reached at $P$. At the midpoint it is $1$, and somewhere between it is $0$.`
+      solution: String.raw`By {{ref:affine}} the signed area changes linearly from $3$ to $-1$ along the segment, so its absolute value is at most $3$, reached at $P$ ({{ref:fig:c-affine}}). At the midpoint it is $1$, and somewhere between it is $0$.
+
+{{fig:c-affine}}`
     },
     "e-pent": {
       kind: "example",

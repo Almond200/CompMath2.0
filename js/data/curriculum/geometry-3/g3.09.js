@@ -416,7 +416,9 @@ Chapter G3.10 turns to bounds and the configurations that attain them, the quest
       answer: "C",
       q: String.raw`Inversion with pole $O$ and radius $3$. Points $P$ and $Q$ are on one ray from $O$ with $OP=1$ and $OQ=2$. Where is $Q'$?`,
       choices: [String.raw`Between $O$ and $P$`, String.raw`Between $P$ and $Q$`, String.raw`Between $O$ and $P'$, with $OQ'=\tfrac92$`, String.raw`Beyond $P'$`],
-      solution: String.raw`$OP'=\tfrac91=9$ and $OQ'=\tfrac92$. Both images are outside the circle of inversion, and $Q'$ is between $O$ and $P'$. The order $O,P,Q$ on the ray became $O,Q',P'$: the point nearer the pole went farther.`
+      solution: String.raw`$OP'=\tfrac91=9$ and $OQ'=\tfrac92$ ({{ref:fig:c-fixed}}). Both images are outside the circle of inversion, and $Q'$ is between $O$ and $P'$. The order $O,P,Q$ on the ray became $O,Q',P'$: the point nearer the pole went farther.
+
+{{fig:c-fixed}}`
     },
     "c-recip": {
       kind: "checkpoint",
@@ -477,21 +479,27 @@ Check: $OP'=9$ and $OQ'=6$ with the same $60^\circ$ angle, and $81+36-54=63=(3\s
       answer: "C",
       q: String.raw`Inversion in the unit circle centered at the origin. The circle $\omega$ has center $(5,0)$ and radius $3$. Where is the center of the image of $\omega$?`,
       choices: [String.raw`$\left(\tfrac15,0\right)$, the image of the center`, String.raw`$(5,0)$`, String.raw`$\left(\tfrac5{16},0\right)$`, String.raw`$\left(\tfrac18,0\right)$`],
-      solution: String.raw`The power of the origin is $25-9=16$, so by {{ref:images}} the image center is $\tfrac1{16}(5,0)=\left(\tfrac5{16},0\right)$ and the image radius is $\tfrac3{16}$. Check with the diameter on the $x$-axis: it runs from $2$ to $8$, and its images run from $\tfrac12$ to $\tfrac18$, whose midpoint is $\tfrac5{16}$. The image of the center, $\tfrac15$, is not the center of the image.`
+      solution: String.raw`The power of the origin is $25-9=16$, so by {{ref:images}} the image center is $\tfrac1{16}(5,0)=\left(\tfrac5{16},0\right)$ and the image radius is $\tfrac3{16}$ ({{ref:fig:c-center}}). Check with the diameter on the $x$-axis: it runs from $2$ to $8$, and its images run from $\tfrac12$ to $\tfrac18$, whose midpoint is $\tfrac5{16}$. The image of the center, $\tfrac15$, is not the center of the image.
+
+{{fig:c-center}}`
     },
     "c-line": {
       kind: "checkpoint",
       answer: "B",
       q: String.raw`A line is at distance $2$ from the pole, and the radius of inversion is $4$. What is the image of the line?`,
       choices: [String.raw`A line at distance $8$ from the pole`, String.raw`A circle through the pole with radius $4$`, String.raw`A circle through the pole with radius $8$`, String.raw`A circle that misses the pole, with radius $4$`],
-      solution: String.raw`By {{ref:images}} the image is a circle through the pole with diameter $k^2/h=\tfrac{16}2=8$, so its radius is $4$.`
+      solution: String.raw`By {{ref:images}} the image is a circle through the pole with diameter $k^2/h=\tfrac{16}2=8$, so its radius is $4$ ({{ref:fig:c-line}}).
+
+{{fig:c-line}}`
     },
     "c-side": {
       kind: "checkpoint",
       answer: "A",
       q: String.raw`The circle $|z-1|=1$ passes through the pole $0$. Where does its inside go under inversion of radius $1$ about $0$?`,
       choices: [String.raw`To the half-plane $\operatorname{Re}w>\tfrac12$`, String.raw`To the half-plane $\operatorname{Re}w<\tfrac12$`, String.raw`To the inside of a circle`, String.raw`To the outside of a circle`],
-      solution: String.raw`To $\operatorname{Re}w>\tfrac12$. The circle passes through the pole, so its image is a line. The point $2$ of the circle goes to $\tfrac12$, and the line is perpendicular to the real axis there. The point $1$ inside the circle stays at $1$, which decides the side.`
+      solution: String.raw`To $\operatorname{Re}w>\tfrac12$ ({{ref:fig:c-side}}). The circle passes through the pole, so its image is a line. The point $2$ of the circle goes to $\tfrac12$, and the line is perpendicular to the real axis there. The point $1$ inside the circle stays at $1$, which decides the side.
+
+{{fig:c-side}}`
     },
     "e-aime08": {
       kind: "example",
@@ -558,7 +566,9 @@ so $OX=\boxed{\tfrac{24}5}$.`
       answer: "B",
       q: String.raw`Two circles touch at the pole from the same side, one inside the other. What are their images?`,
       choices: [String.raw`Two parallel lines with the pole between them`, String.raw`Two parallel lines on the same side of the pole`, String.raw`Two lines that meet at the pole`, String.raw`Two concentric circles`],
-      solution: String.raw`Both circles have their diameters from the pole pointing the same way. By {{ref:images}} each becomes a line perpendicular to that direction, on the side the diameter points to, at distances $k^2/(2r_1)$ and $k^2/(2r_2)$. The lines are parallel by {{ref:contact}} and lie on the same side of the pole. The larger circle gives the nearer line.`
+      solution: String.raw`Both circles have their diameters from the pole pointing the same way ({{ref:fig:c-par}}). By {{ref:images}} each becomes a line perpendicular to that direction, on the side the diameter points to, at distances $k^2/(2r_1)$ and $k^2/(2r_2)$. The lines are parallel by {{ref:contact}} and lie on the same side of the pole. The larger circle gives the nearer line.
+
+{{fig:c-par}}`
     },
     "e-mmaths18": {
       kind: "example",
@@ -588,7 +598,9 @@ For $n=100$ the radius is $\boxed{\tfrac1{10002}}$. As a check, $n=0$ gives $\tf
       answer: "B",
       q: String.raw`Circles of radii $1$, $1$ and $\tfrac14$ touch each other externally. A small circle of radius $\tfrac1{12}$ touches all three. What is the other curve that touches all three?`,
       choices: [String.raw`A circle that encloses the three`, String.raw`A line`, String.raw`Another circle of radius $\tfrac1{12}$`, String.raw`There is none.`],
-      solution: String.raw`A line. The curvatures are $1$, $1$ and $4$, so {{ref:descartes}} gives $6\pm2\sqrt{1+4+4}=6\pm6$. The root $12$ is the small circle, and the root $0$ is a curve of curvature $0$: the common tangent of the two unit circles, which also touches the circle of radius $\tfrac14$ between them. A negative root would have meant an enclosing circle.`
+      solution: String.raw`A line ({{ref:fig:c-two}}). The curvatures are $1$, $1$ and $4$, so {{ref:descartes}} gives $6\pm2\sqrt{1+4+4}=6\pm6$. The root $12$ is the small circle, and the root $0$ is a curve of curvature $0$: the common tangent of the two unit circles, which also touches the circle of radius $\tfrac14$ between them. A negative root would have meant an enclosing circle.
+
+{{fig:c-two}}`
     },
     "e-amc25": {
       kind: "example",
@@ -649,14 +661,18 @@ and the radius of $\omega_n$ is $\dfrac{1/6}{(4n^2+3)/36}=\dfrac6{4n^2+3}$. For 
       answer: "D",
       q: String.raw`The circle $\omega$ has center $(3,0)$ and radius $5$. What is its image under inversion of radius $4$ about the origin?`,
       choices: [String.raw`$\omega$ itself`, String.raw`The circle with center $\left(\tfrac{16}3,0\right)$ and radius $\tfrac{16}5$`, String.raw`A line`, String.raw`The circle with center $(-3,0)$ and radius $5$`],
-      solution: String.raw`The power of the origin is $9-25=-16$, so the origin is inside $\omega$. By {{ref:selfmap}}, the inversion followed by the half-turn about the origin sends $\omega$ to itself, so the inversion alone sends it to its half-turn: center $(-3,0)$, radius $5$. Check on the axis: $8$ goes to $2$ and $-2$ goes to $-8$, the ends of a diameter of that circle. Inverting the center does not give the center of the image.`
+      solution: String.raw`The power of the origin is $9-25=-16$, so the origin is inside $\omega$ ({{ref:fig:c-neg}}). By {{ref:selfmap}}, the inversion followed by the half-turn about the origin sends $\omega$ to itself, so the inversion alone sends it to its half-turn: center $(-3,0)$, radius $5$. Check on the axis: $8$ goes to $2$ and $-2$ goes to $-8$, the ends of a diameter of that circle. Inverting the center does not give the center of the image.
+
+{{fig:c-neg}}`
     },
     "c-hom": {
       kind: "checkpoint",
       answer: "D",
       q: String.raw`Inversion with pole at the origin and radius $4$. The circle $\omega$ has center $(10,0)$ and radius $6$. Which homothety with center $O$ sends $\omega$ onto its image?`,
       choices: [String.raw`Ratio $\tfrac1{16}$`, String.raw`Ratio $\tfrac{16}{100}$`, String.raw`Ratio $-\tfrac14$`, String.raw`Ratio $\tfrac14$`],
-      solution: String.raw`The power of $O$ is $100-36=64$, so by {{ref:homothety}} the ratio is $\tfrac{16}{64}=\tfrac14$. The image has center $\left(\tfrac52,0\right)$ and radius $\tfrac32$. Check: the circle meets the axis at $4$ and $16$, whose images are $4$ and $1$.`
+      solution: String.raw`The power of $O$ is $100-36=64$, so by {{ref:homothety}} the ratio is $\tfrac{16}{64}=\tfrac14$ ({{ref:fig:c-hom}}). The image has center $\left(\tfrac52,0\right)$ and radius $\tfrac32$. Check: the circle meets the axis at $4$ and $16$, whose images are $4$ and $1$.
+
+{{fig:c-hom}}`
     },
     "e-pumac20": {
       kind: "example",
@@ -705,7 +721,9 @@ Check with coordinates: the circles are $(x-4)^2+(y-4)^2=16$ and $(x-9)^2+(y-9)^
       answer: "C",
       q: String.raw`Inversion in the unit circle centered at the origin maps a circle with center $(5,0)$ to itself. What is its radius?`,
       choices: [String.raw`$1$`, String.raw`$4$`, String.raw`$\sqrt{24}$`, String.raw`$5$`],
-      solution: String.raw`By {{ref:orth}} the power of the origin must be $1$, so $25-r^2=1$ and $r=\sqrt{24}$. The circle crosses the unit circle at right angles.`
+      solution: String.raw`By {{ref:orth}} the power of the origin must be $1$, so $25-r^2=1$ and $r=\sqrt{24}$ ({{ref:fig:c-orth}}). The circle crosses the unit circle at right angles.
+
+{{fig:c-orth}}`
     },
     "e-hmmt14": {
       kind: "example",
@@ -729,7 +747,9 @@ $$\frac{23}{520}\cdot\frac{16640}{488}=\frac{23\cdot32}{488}=\boxed{\frac{92}{61
       answer: "D",
       q: String.raw`Four points lie on a circle in the order $A$, $C$, $B$, $D$. Which equation does Ptolemy's theorem give?`,
       choices: [String.raw`$AC\cdot BD=AB\cdot CD+AD\cdot BC$`, String.raw`$AD\cdot BC=AB\cdot CD+AC\cdot BD$`, String.raw`$AB\cdot AC=AD\cdot BD+BC\cdot CD$`, String.raw`$AB\cdot CD=AC\cdot BD+AD\cdot BC$`],
-      solution: String.raw`The diagonals join points that are not neighbors in the circular order, here $A$ with $B$ and $C$ with $D$. Their product equals the sum of the products of opposite sides, $AC\cdot BD+CB\cdot DA$. In {{ref:ptolemy}} this is the equality case with $A$ and $B$ separating $C$ and $D$.`
+      solution: String.raw`The diagonals join points that are not neighbors in the circular order, here $A$ with $B$ and $C$ with $D$ ({{ref:fig:c-ptol}}). Their product equals the sum of the products of opposite sides, $AC\cdot BD+CB\cdot DA$. In {{ref:ptolemy}} this is the equality case with $A$ and $B$ separating $C$ and $D$.
+
+{{fig:c-ptol}}`
     },
     "e-lehigh19": {
       kind: "example",

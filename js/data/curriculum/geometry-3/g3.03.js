@@ -408,13 +408,17 @@ Centers of similarity were the first transformations to appear here. Chapter G3.
       answer: "B",
       q: String.raw`Which line do you expect $XC$ to be?`,
       choices: [String.raw`The line through the centers of the two small circles.`, String.raw`The common tangent of the two small circles at $C$.`, String.raw`The line through $X$ and the center of the large circle.`, String.raw`The line through $C$ parallel to $AB$.`],
-      solution: String.raw`The tangent to the large circle at $A$ is also tangent to the small circle there, so $XA^2$ is the power of $X$ with respect to both of them. In the same way $XB^2$ is its power with respect to the large circle and the other small circle. Since $XA=XB$, the point $X$ has equal power with respect to the two small circles. Those points form the common tangent at $C$, so $XC$ is that tangent, perpendicular to the line of the two small centers.`
+      solution: String.raw`The tangent to the large circle at $A$ is also tangent to the small circle there, so $XA^2$ is the power of $X$ with respect to both of them ({{ref:fig:c-open}}). In the same way $XB^2$ is its power with respect to the large circle and the other small circle. Since $XA=XB$, the point $X$ has equal power with respect to the two small circles. Those points form the common tangent at $C$, so $XC$ is that tangent, perpendicular to the line of the two small centers.
+
+{{fig:c-open}}`
     },
     "c-sign": {
       kind: "checkpoint",
       answer: "13/4",
       q: String.raw`The circles $x^2+y^2=4$ and $(x-6)^2+y^2=1$ do not meet. At what value of $x$ does their radical axis cross the $x$-axis?`,
-      solution: String.raw`Here $d=6$, $r_1=2$ and $r_2=1$, so $h=(36+4-1)/12=39/12=13/4$. The axis is not at the middle of the gap, which is $x=\tfrac72$. There the power is $\tfrac{49}4-4=\tfrac{33}4$ with respect to the larger circle and $\tfrac{25}4-1=\tfrac{21}4$ with respect to the smaller one, so the axis is closer to the larger circle.`
+      solution: String.raw`Here $d=6$, $r_1=2$ and $r_2=1$, so $h=(36+4-1)/12=39/12=13/4$ ({{ref:fig:c-sign}}). The axis is not at the middle of the gap, which is $x=\tfrac72$. There the power is $\tfrac{49}4-4=\tfrac{33}4$ with respect to the larger circle and $\tfrac{25}4-1=\tfrac{21}4$ with respect to the smaller one, so the axis is closer to the larger circle.
+
+{{fig:c-sign}}`
     },
     "e-disjoint": {
       kind: "example",
@@ -478,9 +482,11 @@ It is positive, so the point is outside all three circles and the tangents exist
       kind: "checkpoint",
       answer: "-8",
       q: String.raw`Circles centered at $(-1,1)$, $(5,1)$ and $(-1,4)$ have squared radii $16$, $4$ and $43$. The radical axis of the second and third circles is $y=2x+c$. Find $c$.`,
-      solution: String.raw`The normalized powers are $p_1=x^2+y^2+2x-2y-14$, $p_2=x^2+y^2-10x-2y+22$ and $p_3=x^2+y^2+2x-8y-26$. Then $p_1-p_2=12x-36$ and $p_1-p_3=6y+12$, so
+      solution: String.raw`The normalized powers are $p_1=x^2+y^2+2x-2y-14$, $p_2=x^2+y^2-10x-2y+22$ and $p_3=x^2+y^2+2x-8y-26$ ({{ref:fig:c-third}}). Then $p_1-p_2=12x-36$ and $p_1-p_3=6y+12$, so
 $$\begin{aligned}p_2-p_3&=(6y+12)-(12x-36)\\&=6y-12x+48.\end{aligned}$$
-Setting it to zero gives $y=2x-8$. It passes through $(3,-2)$, where the other two axes $x=3$ and $y=-2$ meet.`
+Setting it to zero gives $y=2x-8$. It passes through $(3,-2)$, where the other two axes $x=3$ and $y=-2$ meet.
+
+{{fig:c-third}}`
     },
     "e-hmmt24": {
       kind: "example",
@@ -500,7 +506,9 @@ The perpendicular from $O$ to chord $BB'$ lands at its midpoint, which is the fi
       kind: "checkpoint",
       answer: "6",
       q: String.raw`Circles of radii $4$ and $9$ touch externally at $D$. An external common tangent touches them at $U$ and $V$, and the common tangent at $D$ meets $UV$ at $M$. Find $MD$.`,
-      solution: String.raw`The centers are $13$ apart, so $UV=\sqrt{13^2-5^2}=12$. The point $M$ is the midpoint of $UV$ and $MD=MU=6$.`
+      solution: String.raw`The centers are $13$ apart, so $UV=\sqrt{13^2-5^2}=12$ ({{ref:fig:c-mid}}). The point $M$ is the midpoint of $UV$ and $MD=MU=6$.
+
+{{fig:c-mid}}`
     },
     "e-hmmtgen": {
       kind: "example",
@@ -521,7 +529,9 @@ The chords $U_1U_2$ and $V_1V_2$ are both perpendicular to the line of centers, 
       answer: "B",
       q: String.raw`Lines $AB$ and $CD$ meet at $P$. The point $P$ lies between $A$ and $B$ but outside segment $CD$, and $PA\cdot PB=PC\cdot PD$. Are $A,B,C,D$ concyclic?`,
       choices: [String.raw`Always.`, String.raw`Never.`, String.raw`It depends on the lengths.`],
-      solution: String.raw`The signed products have opposite signs. If the four points were on one circle, $P$ would be inside it, since it lies inside chord $AB$. Then every chord through $P$, including $CD$, would have $P$ between its ends. So they are never concyclic.`
+      solution: String.raw`The signed products have opposite signs ({{ref:fig:c-order}}). If the four points were on one circle, $P$ would be inside it, since it lies inside chord $AB$. Then every chord through $P$, including $CD$, would have $P$ between its ends. So they are never concyclic.
+
+{{fig:c-order}}`
     },
     "e-smt": {
       kind: "example",
@@ -557,7 +567,9 @@ Comparing with $AC^2=900r^2/289$ gives $r^2=548$, and the area is $548\pi$.
       kind: "checkpoint",
       answer: "6",
       q: String.raw`Circles of radii $1$ and $9$ rest on a line and touch each other. How far apart are their points of contact with the line?`,
-      solution: String.raw`By {{ref:chain}} the distance is $2\sqrt{1\cdot9}=6$.`
+      solution: String.raw`By {{ref:chain}} the distance is $2\sqrt{1\cdot9}=6$ ({{ref:fig:c-touch}}).
+
+{{fig:c-touch}}`
     },
     "e-amc01": {
       kind: "example",
@@ -581,7 +593,9 @@ The second equation gives $y=4-r$. Squaring the first, $25+(4-r)^2=(5+r)^2$, so 
       kind: "checkpoint",
       answer: "130",
       q: String.raw`In triangle $ABC$ with $\angle A=50^\circ$, points $D,E,F$ lie inside sides $BC,CA,AB$, and the common point $M$ of the three circles lies inside the triangle. Find $\angle EMF$ in degrees.`,
-      solution: String.raw`$M$ is on circle $AEF$ on the opposite side of $EF$ from $A$, so $AEMF$ is a cyclic quadrilateral and $\angle EMF=180^\circ-50^\circ=130^\circ$.`
+      solution: String.raw`$M$ is on circle $AEF$ on the opposite side of $EF$ from $A$, so $AEMF$ is a cyclic quadrilateral and $\angle EMF=180^\circ-50^\circ=130^\circ$ ({{ref:fig:c-miquel}}).
+
+{{fig:c-miquel}}`
     },
     "e-bmt13": {
       kind: "example",
@@ -607,7 +621,9 @@ At the origin every member has power $1$. So the tangent from the origin to ever
       kind: "checkpoint",
       answer: "4/3",
       q: String.raw`Which member of $x^2+y^2-2tx+1=0$ passes through $(3,0)$? Give its radius.`,
-      solution: String.raw`Substituting gives $10-6t=0$, so $t=5/3$. Then $r^2=25/9-1=16/9$ and $r=4/3$.`
+      solution: String.raw`Substituting gives $10-6t=0$, so $t=5/3$ ({{ref:fig:c-radius}}). Then $r^2=25/9-1=16/9$ and $r=4/3$.
+
+{{fig:c-radius}}`
     },
     "c-axis-touch": {
       kind: "checkpoint",

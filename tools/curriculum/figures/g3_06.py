@@ -669,4 +669,49 @@ for t_ in (-0.6,-0.3,0,0.3,0.6):
     cc=(t_,t_*t_-0.75); f.circle(cc,0.75-t_*t_,"key" if t_==0 else "aux"); f.point(cc,"",at=0)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+qq = 1 / r2; tu = lambda x, y: ((x - y) * qq, (x + y) * qq)
+hyp = [[tu(e * math.cosh(t / 20), s * math.sinh(t / 20)) for t in range(-26, 27)] for e in (1, -1)]; assert all(near(x * x + 4 * x * y + y * y, 3, 1e-6) for h in hyp for x, y in h)
+Z = {"O": O, "a": tu(2.6, 0), "b": tu(-2.6, 0), "c": tu(0, 2.6), "d": tu(0, -2.6)}
+keep(draw("c-rotate", "The hyperbola x squared + 4xy + y squared = 3 with its axes at 45 degrees", "The axes of the hyperbola are at $45^\\circ$ to the coordinate axes.", Z, key2="ab cd", curves=[(h, "key") for h in hyp], axes=(-3.2, 3.2, -3.2, 3.2), names={"O": ""}, hide="a b c d O"))
+Z = {"A": (3.0, 0.0), "B": (0.0, 2.0), "C": (-3.0, 0.0), "D": (0.0, -2.0), "P": (6.4, 0.0), "Q": (5.4, 1.0), "R": (4.4, 0.0), "S": (5.4, -1.0)}
+keep(draw("c-stretch", "The ellipse with an inscribed quadrilateral of area 12 and the unit circle with an inscribed square of area 2", "Areas $12$ and $2$. All areas change by the factor $6$.", Z, key="ABCDA PQRSP", fill="ABCD PQRS", curves=[(param(lambda t: (3 * math.cos(t), 2 * math.sin(t)), 0, 2 * math.pi), g)], circ=[((5.4, 0.0), 1, g)], names={k: "" for k in Z}))
+Z = {"P": (2.0, 5.0), "a": (1.1, -.6), "b": (3.0, 7.0)}
+keep(draw("c-chord", "The parabola y = x squared with the point (2, 5) inside and the line y = 4x - 5", "$P=(2,5)$ is inside the parabola, and the line misses the curve.", Z, key="ab", curves=[(graph(lambda x: x * x, -1.6, 2.7), g)], axes=(-2.2, 4, -1, 7.6), hide="a b", at={"P": 160}))
+Z = {"P": (3.0, 9.0), "a": (1.3, -1.2), "b": (3.35, 11.1), "c": (3.0, -1.0), "d": (3.0, 11.2)}
+keep(draw("c-vertical", "The parabola y = x squared with the tangent at (3, 9) and the vertical line x = 3", "The tangent and the vertical line.", Z, key="ab", key2="cd", curves=[(graph(lambda x: x * x, -2.4, 3.3), g)], axes=(-3, 5, -1.4, 11.4), names={"P": "(3, 9)"}, hide="a b c d", at={"P": -20}))
+Z = {"O": O, "P": (3.0, 0.0), "Q": (5.0, 0.0), "a": (4 / 3, 2.4), "b": (4 / 3, -2.4), "c": (.8, 2.4), "d": (.8, -2.4)}
+keep(draw("c-center", "A circle with two points P and Q on a ray and their polars", "The polar of $P$ is blue and the polar of $Q$ red. The farther point has the nearer polar.", Z, given="OQ", key="ab", key2="cd", circ=[("O", 2, g)], hide="a b c d", at={"P": -90, "Q": -90, "O": 180}))
+p = mul(deg(35), 2); u = perp(unit(p)); Z = {"O": O, "P": p, "a": add(p, mul(u, 2.2)), "b": sub(p, mul(u, 2.2))}
+keep(draw("c-tangent", "A circle with P on it and the tangent at P", "On the circle the polar is the tangent.", Z, given="OP", key="ab", circ=[("O", 2, g)], right="P:Oa", hide="a b"))
+Z = {"O": (3.0, 1.0), "a": (-1.6, -1.6), "b": (3.6, 3.6), "c": (-1.6, 0.0), "d": (4.2, 0.0), "P": (2.0, 0.0), "e": (4.4, 2.4), "Q": (1.0, 0.0), "R": (-1.0, -1.0)}
+keep(draw("c-pole", "The projection from O of the x-axis onto the line y = x", "The line from $O$ to $P=(2,0)$ is parallel to $y=x$. The point $Q$ goes to $R$.", Z, given="ab cd", key="Pe", aux="OR", hide="a b c d e", at={"P": -60, "Q": 110, "O": 0}))
+def persp(xs, ys, al, k=1.0):
+    """Two lines through a common zero point: xs on the first go to ys on the second, by lines through one center."""
+    A = [(float(x), 0.0) for x in xs]; B = [mul(deg(al), k * y) for y in ys]; X = meet(A[1], B[1], A[2], B[2]); assert near(pdist(X, A[3], B[3]), 0, 1e-6)
+    Z = {"O": X, **{"p%d" % i: a for i, a in enumerate(A)}, **{"q%d" % i: b for i, b in enumerate(B) if i}}; f = lambda v: "%g" % v
+    far = lambda i: max((A[i], B[i]), key=lambda w: dist(w, X))
+    return Z, dict(given="p0-p3 p0-q3", aux=" ".join("O-%s%d" % ("p" if far(i) == A[i] else "q", i) for i in (1, 2, 3)), key2="", names={**{"p%d" % i: f(x) for i, x in enumerate(xs)}, **{"q%d" % i: f(y) for i, y in enumerate(ys) if i}})
+Z, kw = persp((0, 1, 3, 5), (0, 2, 4, 5), 50)
+keep(draw("p-recover", "The points 0, 1, 3, 5 of one line projected from O to 0, 2, 4, 5 on another", "Drawn with the two points at $0$ in one place.", Z, **kw))
+Z, kw = persp((0, 1, 2, 3), (0, 3, 4, 4.5), 50, k=.6)
+keep(draw("r-cross", "The points 0, 1, 2, 3 of one line projected from O to 0, 3, 4, 9/2 on another", "Drawn with the two points at $0$ in one place.", Z, **kw))
+def fam(P, roots, x0, x1):
+    Z = {"P": P, "O": O}; ks = []
+    for i, a in enumerate(roots): assert near(P[1], 2 * a * P[0] - a * a); Z["a%d" % i], Z["b%d" % i] = (x0, 2 * a * x0 - a * a), (x1, 2 * a * x1 - a * a); ks.append("a%d-b%d" % (i, i))
+    return Z, " ".join(ks)
+Z, ks = fam((.25, 0.0), (0, .5), -.4, 1.1)
+keep(draw("c-family1", "The arc of the parabola from 0 to 1 with the two members through (1/4, 0)", "Two members pass through $\\left(\\frac14,0\\right)$. The line for $a=0$ is on the $x$-axis.", Z, key=ks, curves=[(graph(lambda x: x * x, 0, 1), "key2")], axes=(-.6, 1.3, -.7, 1.2), names={"O": ""}, hide=" ".join(k for k in Z if k != "P"), at={"P": -60}))
+Z, ks = fam((.75, .25), ((3 - math.sqrt(5)) / 4,), -.2, 1.4); Z.update({"c": (.35, -.3), "d": (1.1, 1.2)})
+keep(draw("p-count", "The arc of the parabola from 0 to 1 with the one member through (3/4, 1/4) and the end member y = 2x - 1", "One member passes through $\\left(\\frac34,\\frac14\\right)$. The end member is dashed.", Z, key=ks, aux="cd", curves=[(graph(lambda x: x * x, 0, 1), "key2")], axes=(-.4, 1.6, -.4, 1.3), names={"O": ""}, hide=" ".join(k for k in Z if k != "P"), at={"P": -45}))
+Z = {"P": (4.0, 1.0), "Q": (2.0, 2.0), "R": (-4.0, -1.0), "T": (-2.0, -2.0), "a": (7.0, -.5), "b": (-1.6, 3.8), "c": (-7.0, .5), "d": (1.6, -3.8)}
+hy = [graph(lambda x: 4 / x, 1.1, 6), graph(lambda x: 4 / x, -6, -1.1)]
+keep(draw("c-circles", "The ellipse and the hyperbola through four points with the two parallel lines through them", "The lines $x+2y=\\pm6$ go through the four points.", Z, key="ab cd", curves=[(param(lambda t: (math.sqrt(20) * math.cos(t), math.sqrt(5) * math.sin(t)), 0, 2 * math.pi), g)] + [(h, "key2") for h in hy], axes=(-7.4, 7.4, -4.4, 4.4), names={k: "" for k in "PQRT"}, hide="a b c d"))
+# ---- end of the figure pass ----
 gallery.write()

@@ -421,7 +421,9 @@ that is, $\tfrac{u^2}4+v^2=1$. The curve is an ellipse with semi-axes $2$ along 
       answer: "A",
       q: String.raw`Without rotating, what kind of curve is $x^2+4xy+y^2=3$?`,
       choices: [String.raw`A hyperbola`, String.raw`An ellipse`, String.raw`A parabola`, String.raw`A circle, because $A=C$`],
-      solution: String.raw`A hyperbola, because $B^2-4AC=16-4=12>0$ ({{ref:rotate}}). The equal coefficients $A=C$ say only that the axes of the curve are at $45^\circ$ to the coordinate axes. In the turned frame the equation is $3x'^2-y'^2=3$.`
+      solution: String.raw`A hyperbola, because $B^2-4AC=16-4=12>0$ ({{ref:rotate}}) ({{ref:fig:c-rotate}}). The equal coefficients $A=C$ say only that the axes of the curve are at $45^\circ$ to the coordinate axes. In the turned frame the equation is $3x'^2-y'^2=3$.
+
+{{fig:c-rotate}}`
     },
     "e-aime88": {
       kind: "example",
@@ -456,7 +458,9 @@ In {{ref:fig:maxtri}} the vertex $C$ is at the top of the ellipse, and $A$ and $
       answer: "D",
       q: String.raw`Which question about the ellipse $\tfrac{x^2}9+\tfrac{y^2}4=1$ can be answered by stretching it to the unit circle and answering the same question there?`,
       choices: [String.raw`The largest perimeter of an inscribed quadrilateral`, String.raw`The longest chord at $45^\circ$ to the $x$-axis`, String.raw`The largest angle at which a chord is seen from the center`, String.raw`The largest area of an inscribed quadrilateral`],
-      solution: String.raw`The area question. The stretch $(x,y)\mapsto(\tfrac x3,\tfrac y2)$ multiplies every area by $\tfrac16$, so the quadrilateral of largest area goes to the one of largest area. In the unit circle that is a square, area $2$, so the answer for the ellipse is $12$. Lengths are divided by different numbers in different directions, so perimeters, chords and angles don't carry over.`
+      solution: String.raw`The area question ({{ref:fig:c-stretch}}). The stretch $(x,y)\mapsto(\tfrac x3,\tfrac y2)$ multiplies every area by $\tfrac16$, so the quadrilateral of largest area goes to the one of largest area. In the unit circle that is a square, area $2$, so the answer for the ellipse is $12$. Lengths are divided by different numbers in different directions, so perimeters, chords and angles don't carry over.
+
+{{fig:c-stretch}}`
     },
     "p-orient": {
       kind: "practice",
@@ -509,14 +513,18 @@ The region between the chord and the parabola is a parabolic segment whose ends 
       answer: "D",
       q: String.raw`By {{ref:contact}}, the line $y=4x-5$ is $y=2ux-v$ for the point $(u,v)=(2,5)$. Which statement is true?`,
       choices: [String.raw`The tangents from $(2,5)$ touch $y=x^2$ where it meets $y=4x-5$.`, String.raw`The point $(2,5)$ lies on the parabola.`, String.raw`Two tangents pass through $(2,5)$.`, String.raw`No tangent passes through $(2,5)$, and $y=4x-5$ misses the parabola.`],
-      solution: String.raw`Since $5>2^2$, the point is inside the parabola, the third case of {{ref:contact}}. Indeed $x^2-4x+5$ has discriminant $16-20<0$, so the line misses the curve.`
+      solution: String.raw`Since $5>2^2$, the point is inside the parabola, the third case of {{ref:contact}} ({{ref:fig:c-chord}}). Indeed $x^2-4x+5$ has discriminant $16-20<0$, so the line misses the curve.
+
+{{fig:c-chord}}`
     },
     "c-vertical": {
       kind: "checkpoint",
       answer: "B",
       q: String.raw`How many lines through $(3,9)$ meet the parabola $y=x^2$ at only one point?`,
       choices: [String.raw`One`, String.raw`Two`, String.raw`Three`, String.raw`Infinitely many`],
-      solution: String.raw`Two. A line $y-9=m(x-3)$ gives $x^2-mx+3m-9=0$, with roots $3$ and $m-3$, and they are equal only for $m=6$, the tangent. The second line is the vertical one, $x=3$. Substituting it gives no quadratic at all, so the double-root test does not apply: it meets the parabola once and crosses it there.`
+      solution: String.raw`Two ({{ref:fig:c-vertical}}). A line $y-9=m(x-3)$ gives $x^2-mx+3m-9=0$, with roots $3$ and $m-3$, and they are equal only for $m=6$, the tangent. The second line is the vertical one, $x=3$. Substituting it gives no quadratic at all, so the double-root test does not apply: it meets the parabola once and crosses it there.
+
+{{fig:c-vertical}}`
     },
     "e-smt22": {
       kind: "example",
@@ -585,7 +593,9 @@ so $x=1$ or $x=-\tfrac15$. The contacts are $P_1=(1,-1)$ and $P_2=\bigl(-\tfrac1
       answer: "C",
       q: String.raw`A point $P$ moves away from the center $O$ of a circle along a fixed ray. What does its polar do?`,
       choices: [String.raw`It turns about a fixed point.`, String.raw`It moves away from $O$, staying perpendicular to the ray.`, String.raw`It moves toward $O$, staying perpendicular to the ray.`, String.raw`It stays where it is.`],
-      solution: String.raw`The polar is perpendicular to $OP$ at distance $\tfrac{r^2}{OP}$ from $O$. The direction of $OP$ is fixed and $OP$ grows, so the polar moves toward $O$ without turning. In the other direction, as $P$ approaches $O$ the polar moves off without bound, and $O$ itself has no polar.`
+      solution: String.raw`The polar is perpendicular to $OP$ at distance $\tfrac{r^2}{OP}$ from $O$ ({{ref:fig:c-center}}). The direction of $OP$ is fixed and $OP$ grows, so the polar moves toward $O$ without turning. In the other direction, as $P$ approaches $O$ the polar moves off without bound, and $O$ itself has no polar.
+
+{{fig:c-center}}`
     },
     "c-inside": {
       kind: "checkpoint",
@@ -601,7 +611,9 @@ so $x=1$ or $x=-\tfrac15$. The contacts are $P_1=(1,-1)$ and $P_2=\bigl(-\tfrac1
       answer: "A",
       q: String.raw`The polar of $P$ with respect to a circle passes through $P$ itself. Where is $P$?`,
       choices: [String.raw`On the circle`, String.raw`At the center`, String.raw`Inside the circle but not at the center`, String.raw`Outside the circle`],
-      solution: String.raw`On the circle. If $P=(u,v)$ lies on $ux+vy=r^2$, then $u^2+v^2=r^2$. Its polar is then the tangent at $P$.`
+      solution: String.raw`On the circle ({{ref:fig:c-tangent}}). If $P=(u,v)$ lies on $ux+vy=r^2$, then $u^2+v^2=r^2$. Its polar is then the tangent at $P$.
+
+{{fig:c-tangent}}`
     },
     "p-ellpolar": {
       kind: "practice",
@@ -640,7 +652,9 @@ Two points are exceptional. The point $t=0$ is joined to $O$ by the line $x=0$, 
       answer: "C",
       q: String.raw`The points of the $x$-axis are projected from $O=(3,1)$ onto the line $y=x$. Which point has no image?`,
       choices: [String.raw`$(0,0)$`, String.raw`$(3,0)$`, String.raw`$(2,0)$`, String.raw`Every point has an image.`],
-      solution: String.raw`The point $(2,0)$. The line from $(t,0)$ to $(3,1)$ has slope $\tfrac1{3-t}$, and it is parallel to $y=x$ when $t=2$. The origin is on both lines, so it is its own image, and the vertical line through $(3,0)$ meets $y=x$ at $(3,3)$.`
+      solution: String.raw`The point $(2,0)$ ({{ref:fig:c-pole}}). The line from $(t,0)$ to $(3,1)$ has slope $\tfrac1{3-t}$, and it is parallel to $y=x$ when $t=2$. The origin is on both lines, so it is its own image, and the vertical line through $(3,0)$ meets $y=x$ at $(3,3)$.
+
+{{fig:c-pole}}`
     },
     "e-harm": {
       kind: "example",
@@ -670,7 +684,9 @@ If $AP_1=\tfrac12$, then $P_1B=\tfrac32$ and $\tfrac{AP_1}{P_1B}=\tfrac13$, so $
       problem: String.raw`Four points on a line, at positions $0$, $1$, $3$, $5$, are projected from a point onto another line, where their images are at positions $0$, $2$, $4$ and $y$, in that order. Find $y$.`,
       solution: String.raw`By {{ref:crossratio}},
 $$(0,2;4,y)=(0,1;3,5)=\frac32\bigg/\frac54=\frac65.$$
-The left side is $\tfrac42\big/\tfrac{y}{y-2}=\tfrac{2(y-2)}y$, so $10(y-2)=6y$ and $y=5$.`
+The left side is $\tfrac42\big/\tfrac{y}{y-2}=\tfrac{2(y-2)}y$, so $10(y-2)=6y$ and $y=5$ ({{ref:fig:p-recover}}).
+
+{{fig:p-recover}}`
     },
     "p-bmt17": {
       kind: "practice",
@@ -721,7 +737,9 @@ The count of lines and the count of parameters differ, and a question has to say
       answer: "B",
       q: String.raw`In the family $y=2t^2x-t^4$, $-1\le t\le1$, how many values of $t$ give a line through $(\tfrac14,0)$?`,
       choices: [String.raw`$2$`, String.raw`$3$`, String.raw`$4$`, String.raw`$1$`],
-      solution: String.raw`Three. With $a=t^2$ the condition is $0=\tfrac a2-a^2$, so $a=0$ or $a=\tfrac12$, and both are in $[0,1]$. The value $a=\tfrac12$ comes from two parameters, $t=\pm\tfrac{\sqrt2}2$, but $a=0$ comes from $t=0$ alone.`
+      solution: String.raw`Three ({{ref:fig:c-family1}}). With $a=t^2$ the condition is $0=\tfrac a2-a^2$, so $a=0$ or $a=\tfrac12$, and both are in $[0,1]$. The value $a=\tfrac12$ comes from two parameters, $t=\pm\tfrac{\sqrt2}2$, but $a=0$ comes from $t=0$ alone.
+
+{{fig:c-family1}}`
     },
     "c-family2": {
       kind: "checkpoint",
@@ -734,7 +752,9 @@ The count of lines and the count of parameters differ, and a question has to say
       kind: "practice",
       answer: "1",
       problem: String.raw`How many distinct lines of the family $y=2t^2x-t^4$, $-1\le t\le1$, pass through the point $(\tfrac34,\tfrac14)$?`,
-      solution: String.raw`The equation is $a^2-\tfrac32a+\tfrac14=0$, so $a=\tfrac{3\pm\sqrt5}4$, about $0.19$ and $1.31$. Only the first is in $[0,1]$, so exactly $1$ line passes through the point. The point is below the arc but above the end member $y=2x-1$, which is why one root escapes.`
+      solution: String.raw`The equation is $a^2-\tfrac32a+\tfrac14=0$, so $a=\tfrac{3\pm\sqrt5}4$, about $0.19$ and $1.31$ ({{ref:fig:p-count}}). Only the first is in $[0,1]$, so exactly $1$ line passes through the point. The point is below the arc but above the end member $y=2x-1$, which is why one root escapes.
+
+{{fig:p-count}}`
     },
     "p-area": {
       kind: "practice",
@@ -798,7 +818,9 @@ The other value works too: $5f-g=5(x-2)^2-(y+2)^2$ is a pair of lines through $(
       answer: "D",
       q: String.raw`The curves $x^2+4y^2=20$ and $xy=4$ meet in four points. Which combination of the two equations is a pair of lines through those points?`,
       choices: [String.raw`The first plus the second`, String.raw`The first minus the second`, String.raw`The first plus twice the second`, String.raw`The first plus four times the second`],
-      solution: String.raw`The first plus four times the second is $x^2+4xy+4y^2=36$, that is, $(x+2y)^2=36$, the two parallel lines $x+2y=\pm6$. The combination with $-4$ also works, giving $x-2y=\pm2$. The four lines meet at the four points $(4,1)$, $(2,2)$, $(-4,-1)$, $(-2,-2)$. The other choices are curves through the four points that do not split.`
+      solution: String.raw`The first plus four times the second is $x^2+4xy+4y^2=36$, that is, $(x+2y)^2=36$, the two parallel lines $x+2y=\pm6$ ({{ref:fig:c-circles}}). The combination with $-4$ also works, giving $x-2y=\pm2$. The four lines meet at the four points $(4,1)$, $(2,2)$, $(-4,-1)$, $(-2,-2)$. The other choices are curves through the four points that do not split.
+
+{{fig:c-circles}}`
     },
     "p-swap": {
       kind: "practice",
@@ -957,7 +979,9 @@ The geometric route: on the circle, $PA^2+PB^2=2(x^2+y^2)+18=68$. If also $PA+PB
       kind: "practice",
       answer: "9/2",
       problem: String.raw`Points at positions $0$, $1$, $2$, $3$ on a line are projected from a point onto another line. Their images, in the same order, are at positions $0$, $3$, $4$ and $y$. Find $y$.`,
-      solution: String.raw`By {{ref:crossratio}}, $(0,3;4,y)=(0,1;2,3)$. The right side is $\tfrac21\big/\tfrac32=\tfrac43$, and the left side is $\tfrac41\big/\tfrac{y}{y-3}=\tfrac{4(y-3)}y$. So $3(y-3)=y$ and $y=\tfrac92$.`
+      solution: String.raw`By {{ref:crossratio}}, $(0,3;4,y)=(0,1;2,3)$ ({{ref:fig:r-cross}}). The right side is $\tfrac21\big/\tfrac32=\tfrac43$, and the left side is $\tfrac41\big/\tfrac{y}{y-3}=\tfrac{4(y-3)}y$. So $3(y-3)=y$ and $y=\tfrac92$.
+
+{{fig:r-cross}}`
     },
     "r-family": {
       kind: "practice",

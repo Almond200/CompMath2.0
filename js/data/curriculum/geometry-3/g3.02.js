@@ -498,14 +498,18 @@ Many circles appeared here: the circle through the feet, circles of fixed ratio 
       kind: "checkpoint",
       answer: "-1/3",
       q: String.raw`Take $B=0$ and $C=6$ on a number line, and $D=-3$. What is the signed ratio $[BD]/[DC]$?`,
-      solution: String.raw`$[BD]=-3-0=-3$ and $[DC]=6-(-3)=9$, so the ratio is $-1/3$. The negative sign says $D$ is outside the segment, here beyond $B$.`
+      solution: String.raw`$[BD]=-3-0=-3$ and $[DC]=6-(-3)=9$, so the ratio is $-1/3$ ({{ref:fig:c-weight}}). The negative sign says $D$ is outside the segment, here beyond $B$.
+
+{{fig:c-weight}}`
     },
     "c-pair": {
       kind: "checkpoint",
       answer: "C",
       q: String.raw`A point $P$ has area coordinates $(1,\tfrac32,-\tfrac32)$. Where does line $AP$ meet line $BC$?`,
       choices: [String.raw`Between $B$ and $C$.`, String.raw`Beyond $C$.`, String.raw`Nowhere, because $AP$ is parallel to $BC$.`],
-      solution: String.raw`The weights of $B$ and $C$ add to zero, so $P-A=\tfrac32(B-C)$. The line $AP$ runs in the direction of $BC$ and never meets it.`
+      solution: String.raw`The weights of $B$ and $C$ add to zero, so $P-A=\tfrac32(B-C)$ ({{ref:fig:c-pair}}). The line $AP$ runs in the direction of $BC$ and never meets it.
+
+{{fig:c-pair}}`
     },
     "e-network": {
       kind: "example",
@@ -547,15 +551,19 @@ Many circles appeared here: the circle through the feet, circles of fixed ratio 
       kind: "checkpoint",
       answer: "3/8",
       q: String.raw`For sides $a=15$, $b=13$, $c=12$, what fraction of the area is $[IBC]$?`,
-      solution: String.raw`The heights from $I$ all equal $r$, so the three areas are in the ratio of the bases. The first fraction is $15/40=3/8$.`
+      solution: String.raw`The heights from $I$ all equal $r$, so the three areas are in the ratio of the bases ({{ref:fig:c-in}}). The first fraction is $15/40=3/8$.
+
+{{fig:c-in}}`
     },
     "e-center": {
       kind: "example",
       title: String.raw`Recover a missing radius`,
       problem: String.raw`A triangle has $OI=5$ and $r=3$. What must its circumradius be, and does such a triangle exist?`,
-      solution: String.raw`Euler's relation gives $R^2-6R-25=0$. The roots are $3\pm\sqrt{34}$, and only $3+\sqrt{34}$ is positive. It exceeds $2r=6$, so the inequality allows it.
+      solution: String.raw`Euler's relation gives $R^2-6R-25=0$ ({{ref:fig:e-center}}). The roots are $3\pm\sqrt{34}$, and only $3+\sqrt{34}$ is positive. It exceeds $2r=6$, so the inequality allows it.
 
-To see that a triangle really exists, try isosceles shapes. Take equal sides $1$ and let $u$ be the sine of half the apex angle. The base is $2u$ and the height is $h=\sqrt{1-u^2}$. Then $r=uh/(1+u)$ and $R=1/(2h)$, so $r/R=2u(1-u)$. As $u$ runs from $0$ to $1$ this ratio takes every value from $0$ up to $1/2$. Here $r/R=3/(3+\sqrt{34})$ is below $1/2$, so some shape works, and scaling gives the required radii.`
+To see that a triangle really exists, try isosceles shapes. Take equal sides $1$ and let $u$ be the sine of half the apex angle. The base is $2u$ and the height is $h=\sqrt{1-u^2}$. Then $r=uh/(1+u)$ and $R=1/(2h)$, so $r/R=2u(1-u)$. As $u$ runs from $0$ to $1$ this ratio takes every value from $0$ up to $1/2$. Here $r/R=3/(3+\sqrt{34})$ is below $1/2$, so some shape works, and scaling gives the required radii.
+
+{{fig:e-center}}`
     },
     "c-equal": {
       kind: "checkpoint",
@@ -574,7 +582,9 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
       kind: "practice",
       answer: "5",
       problem: String.raw`A triangle has $OI=1$ and inradius $12/5$. Find its circumradius.`,
-      solution: String.raw`Euler's relation gives $R^2-\tfrac{24}5R-1=0$, so $R=5$ or $R=-1/5$. Only $5$ is positive, and $5\ge 2\cdot\tfrac{12}5$, so the inequality allows it. The isosceles family of {{ref:e-center}} contains a shape with $r/R=12/25$.`
+      solution: String.raw`Euler's relation gives $R^2-\tfrac{24}5R-1=0$, so $R=5$ or $R=-1/5$ ({{ref:fig:p-radii}}). Only $5$ is positive, and $5\ge 2\cdot\tfrac{12}5$, so the inequality allows it. The isosceles family of {{ref:e-center}} contains a shape with $r/R=12/25$.
+
+{{fig:p-radii}}`
     },
     "p-reflection": {
       kind: "practice",
@@ -589,13 +599,17 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
       answer: "C",
       q: String.raw`The dilation about $H$ with factor $\tfrac12$ is applied to the circumcircle, whose center is $O$. Where is the center of the image circle?`,
       choices: [String.raw`At $O$`, String.raw`At $H$`, String.raw`At the midpoint of $OH$`, String.raw`At the centroid $G$`],
-      solution: String.raw`At the midpoint of $OH$. A dilation takes the center of a circle to the center of the image, and the image of $O$ is halfway from $H$ to $O$. The image radius is $\tfrac12R$. The circle does not stay centered at $O$, because $O$ is not the center of the dilation.`
+      solution: String.raw`At the midpoint of $OH$ ({{ref:fig:c-half}}). A dilation takes the center of a circle to the center of the image, and the image of $O$ is halfway from $H$ to $O$. The image radius is $\tfrac12R$. The circle does not stay centered at $O$, because $O$ is not the center of the dilation.
+
+{{fig:c-half}}`
     },
     "c-quarter": {
       kind: "checkpoint",
       answer: "1/4",
       q: String.raw`Take $P=O$. What fraction of $[ABC]$ is the area of its pedal triangle?`,
-      solution: String.raw`The formula gives $R^2/(4R^2)=1/4$. Directly, the feet from $O$ are the midpoints of the sides, and the medial triangle has a quarter of the area.`
+      solution: String.raw`The formula gives $R^2/(4R^2)=1/4$ ({{ref:fig:c-quarter}}). Directly, the feet from $O$ are the midpoints of the sides, and the medial triangle has a quarter of the area.
+
+{{fig:c-quarter}}`
     },
     "e-orthic-area": {
       kind: "example",
@@ -647,7 +661,9 @@ A direct check: the feet are $F=(9,0)$, $E=(0,8)$ and $D=(24/5,12/5)$, two of th
       kind: "checkpoint",
       answer: "12",
       q: String.raw`With $A=0$ and $B=6$ on a number line, the point between them with $PA=2PB$ is at $4$. What is the coordinate of the other point with $PA=2PB$?`,
-      solution: String.raw`Beyond $B$ the equation is $x=2(x-6)$, giving $x=12$. To the left of $A$, $P$ would be nearer $A$ than $B$, so no point works there.`
+      solution: String.raw`Beyond $B$ the equation is $x=2(x-6)$, giving $x=12$ ({{ref:fig:c-line}}). To the left of $A$, $P$ would be nearer $A$ than $B$, so no point works there.
+
+{{fig:c-line}}`
     },
     "e-locus": {
       kind: "example",
@@ -724,7 +740,9 @@ The roots $20$ and $180/41$ are positive and both satisfy every condition, so bo
       kind: "practice",
       answer: "16",
       problem: String.raw`Let $BC=10$ and $PB^2+PC^2=82$. Find the largest possible value of the squared distance from $P$ to line $BC$.`,
-      solution: String.raw`The median identity gives $2PM^2+50=82$, so $P$ lies on the circle of radius $4$ about the midpoint $M$. Its distance to $BC$ is at most $4$, and the top point of the circle reaches it. The answer is $16$.`
+      solution: String.raw`The median identity gives $2PM^2+50=82$, so $P$ lies on the circle of radius $4$ about the midpoint $M$ ({{ref:fig:p-median}}). Its distance to $BC$ is at most $4$, and the top point of the circle reaches it. The answer is $16$.
+
+{{fig:p-median}}`
     },
     "p-unequal": {
       kind: "practice",
@@ -787,13 +805,17 @@ Heron gives $K=\sqrt{10\cdot1\cdot4\cdot5}=10\sqrt2$, and $R=abc/(4K)=27/(4\sqrt
       kind: "checkpoint",
       answer: "9",
       q: String.raw`The bisector from $A$ meets $BC$ at $D$ and the circumcircle again at $M$. If $MB=6$ and $MD=4$, find $MA$.`,
-      solution: String.raw`From $MB^2=MD\cdot MA$ we get $MA=36/4=9$.`
+      solution: String.raw`From $MB^2=MD\cdot MA$ we get $MA=36/4=9$ ({{ref:fig:c-arc}}).
+
+{{fig:c-arc}}`
     },
     "e-bisector": {
       kind: "example",
       title: String.raw`Two sides from one chord`,
       problem: String.raw`The bisector from $A$ meets $BC$ at $D$ and the circumcircle again at $M$. If $BD=3$, $DC=4$ and $DM=2$, find $AB$ and $AC$.`,
-      solution: String.raw`The power relation gives $AD\cdot 2=3\cdot4$, so $AD=6$. The bisector length gives $bc=AD^2+BD\cdot DC=48$, and the bisector theorem gives $c/b=3/4$. So $c^2=48\cdot\tfrac34=36$, $c=6$ and $b=8$. The two constraints were coupled: neither the ratio nor the product would have fixed the sides alone. As a check, $MA=8$ and $MB^2=MD\cdot MA=16$.`
+      solution: String.raw`The power relation gives $AD\cdot 2=3\cdot4$, so $AD=6$ ({{ref:fig:e-bisector}}). The bisector length gives $bc=AD^2+BD\cdot DC=48$, and the bisector theorem gives $c/b=3/4$. So $c^2=48\cdot\tfrac34=36$, $c=6$ and $b=8$. The two constraints were coupled: neither the ratio nor the product would have fixed the sides alone. As a check, $MA=8$ and $MB^2=MD\cdot MA=16$.
+
+{{fig:e-bisector}}`
     },
     "e-sym": {
       kind: "example",
@@ -837,7 +859,9 @@ The bisector length gives $bc=AD^2+BD\cdot DC=45$. If $BD=4$, then $c/b=4/5$, so
       kind: "practice",
       answer: "-1/2",
       problem: String.raw`A point has area coordinates proportional to $3:4:-2$. Let $D$ be where $AP$ meets $BC$. Find $[BD]/[DC]$.`,
-      solution: String.raw`The first weight disappears along the cevian, so $[BD]/[DC]=-2/4=-1/2$. The point $D$ lies beyond $B$. Converting the ratio to positive lengths would erase that information.`
+      solution: String.raw`The first weight disappears along the cevian, so $[BD]/[DC]=-2/4=-1/2$ ({{ref:fig:r-sign}}). The point $D$ lies beyond $B$. Converting the ratio to positive lengths would erase that information.
+
+{{fig:r-sign}}`
     },
     "r-right": {
       kind: "practice",
@@ -886,7 +910,9 @@ The bisector length gives $bc=AD^2+BD\cdot DC=45$. If $BD=4$, then $c/b=4/5$, so
       answer: "B",
       slug: "1986-ahsme-29",
       prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each side equals twice the area divided by its altitude. Thus $1/4,1/12,1/h$ must satisfy the strict triangle inequalities. Equivalently $1/6<1/h<1/3$, so $3<h<6$. Of the two integers, $4$ repeats a height and $5$ works. To see sufficiency, construct the triangle of reciprocal sides and scale it by the reciprocal of twice its area. Its altitudes then have exactly the requested lengths. The answer is B.`
+      solution: String.raw`Each side equals twice the area divided by its altitude ({{ref:fig:r-alt}}). Thus $1/4,1/12,1/h$ must satisfy the strict triangle inequalities. Equivalently $1/6<1/h<1/3$, so $3<h<6$. Of the two integers, $4$ repeats a height and $5$ works. To see sufficiency, construct the triangle of reciprocal sides and scale it by the reciprocal of twice its area. Its altitudes then have exactly the requested lengths. The answer is B.
+
+{{fig:r-alt}}`
     },
     "r-origin": {
       kind: "practice",

@@ -395,4 +395,35 @@ tl=line_circle(Ab,dirn,Ob,r13); Kb,Lb=pt(Ab,dirn,tl[0]),pt(Ab,dirn,tl[1])
 draw('aime13','A secant from $A$','$B$ is the point of the circle nearest $A$; the line through $A$ meets the circle at $K$ and $L$.',
      dict(O=Ob,A=Ab,B=Bb_,K=Kb,L=Lb),'AKL','BKLB','OB','',circles=[(Ob,r13,'given')],prefs={'B':300,'O':270})
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"B": O, "C": (8.0, 0.0), "A": (0.0, 6.0), "O": (4.0, 3.0)}
+keep(draw("c-branch", "The right triangle with BC = 8, CA = 10 in the circle of radius 5", "$CA=10$ is a diameter, so $\\angle B=90^\\circ$.", Z, given="ABCA", circ=[("O", 5, g)], right="B:AC", lens="BC=8; CA=10"))
+Z = {"P": O, **{"A" + n: mul(deg(200 + 100 * i), 3) for i, n in enumerate("₁₂₃₄")}}
+keep(draw("c-closed", "Three isosceles triangles with angle 100 degrees at P and a gap of 60 degrees", "Three angles of $100^\\circ$ leave a gap of $60^\\circ$.", Z, given="P-A₁-A₂-P-A₃-A₂ A₃-A₄-P", circ=[("P", 3, "aux")], ang="P:A₁-A₂ P:A₂-A₃ P:A₃-A₄", ang2="P:A₄-A₁=60°", rad=16))
+Z = {"A": O, "C": (4.0, 0.0)}
+for n, t in (("B", 1 / 5), ("B′", 9 / 5)):
+    a = 2 * math.atan(t); Z[n] = (math.cos(a), math.sin(a)); assert near(dist(Z[n], Z["C"]) ** 2, 12.5 * 2 * math.sin(a))
+keep(draw("p-half", "The two triangles with AB = 1 and AC = 4", "Both triangles exist: $\\tan\\frac A2=\\frac15$ and $\\tan\\frac A2=\\frac95$.", Z, given="AC", key="ABC", key2="A-B′-C", lens="AC=4"))
+A, B, C = (0.0, 3.0), (-1.0, 0.0), (3.0, 0.0); Z = {"A": A, "B": B, "C": C, "D": mul(add(B, mul(C, 2)), 1 / 3), "E": mul(sub(mul(C, 3), A), .5), "F": add(A, mul(sub(B, A), 3))}; Z["X"] = meet(A, Z["D"], B, Z["E"]); assert near(pdist(Z["X"], C, Z["F"]), 0)
+keep(draw("c-test", "Triangle ABC with E beyond C, F beyond B and the lines AD, BE, CF through one point", "$E$ is beyond $C$ and $F$ is beyond $B$.", Z, given="ABCA", key="AX BE CF", aux="BF CE", names={"X": ""}, hide=""))
+Z = {"A": O, "C": (2.0, 0.0), **{"p%d" % i: deg(t) for i, t in enumerate((40, 80, 120, 150, 170))}}
+keep(draw("c-attain", "Triangles with AB = 1 and AC = 2 and growing angle A", "$B$ moves on the circle toward the line $AC$ without reaching it.", Z, given="AC", key="A-p4-C", aux=" ".join("A-p%d-C" % i for i in range(4)), curves=[(arcp(O, 1, 0, 180), "key2")], lens="AC=2", names={"p%d" % i: "" for i in range(4)} | {"p4": "B"}))
+q = [O]
+for i in range(36): q.append(add(q[-1], deg(50 * i)))
+assert near(dist(q[36], O), 0) and min(dist(p, O) for p in q[1:36]) > .1
+Z = {"p%d" % i: p for i, p in enumerate(q[:36])}; Z["p36"] = q[36]
+keep(draw("c-drift", "The path of the walker, which closes after 36 steps, with the first eight steps marked", "The first $8$ steps (blue) do not close. The path closes after $36$ steps.", Z, given="-".join("p%d" % i for i in range(8, 37)), key="-".join("p%d" % i for i in range(9)), hide=" ".join(Z)))
+q = [O]
+for i, a in enumerate((1, 2, 1, 2, 1, 2)): q.append(add(q[-1], mul(deg(60 * i), a)))
+assert near(dist(q[6], O), 0); Z = {"p%d" % i: p for i, p in enumerate(q[:6])}
+keep(draw("c-order", "The equiangular hexagon with sides 1, 2, 1, 2, 1, 2", "All angles are $120^\\circ$, and the path closes.", Z, key="-".join("p%d" % i for i in range(6)) + "-p0", lens="p0-p1!=1; p1-p2=2; p2-p3=1; p3-p4=2; p4-p5=1; p5-p0=2", ang="p1:p0-p2=120°", hide=" ".join(Z), rad=20))
+Z = {"B": (-3.0, 0.0), "C": (3.0, 0.0), "A": (0.0, 4.0), "H": O}
+keep(draw("r-tsub", "The triangle with sides 5, 5, 6 and its altitude 4", "$\\tan\\frac A2=\\frac34$ in the right triangle with sides $3$, $4$, $5$.", Z, given="ABCA", key="AH", right="H:AC", lens="AB=5; AC=5; HC=3; AH=4", names={"H": ""}))
+# ---- end of the figure pass ----
 gallery.write()
