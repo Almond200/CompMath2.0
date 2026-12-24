@@ -311,6 +311,7 @@ function fermatPdf(ref, which) {
   const m = ref.match(/^(\d{4}) (Fermat|Cayley|Pascal) Contest,\s*Problem\s+\d+$/);
   if (!m) return null;
   const kind = which === "solutions" ? "Solution" : "Contest";
+  if (m[1] === "2026") return "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026" + m[2] + (kind === "Solution" ? "Soln%28E%29" : "%28E%29FINAL") + ".pdf";
   // The 2024 Pascal solutions sit in the 2026 folder; every other year's files sit in their own year's folder.
   const folder = m[1] === "2024" && m[2] === "Pascal" && kind === "Solution" ? "2026" : m[1];
   return "https://cemc.uwaterloo.ca/sites/default/files/documents/" + folder + "/" + m[1] + m[2] + kind + ".pdf";

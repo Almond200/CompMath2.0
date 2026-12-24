@@ -255,7 +255,10 @@
     "2024 PUMaC Division A Geometry": "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf",
     "2024 PUMaC Division B Geometry": "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_B.pdf",
     "2024 PUMaC Division A Number Theory": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf",
-    "2024 PUMaC Division B Number Theory": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf"
+    "2024 PUMaC Division B Number Theory": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf",
+    "2026 Pascal Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+    "2026 Cayley Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+    "2026 Fermat Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html"
   },
   "ratings": {
     "2026 AMC 10A, Problem 1": [
@@ -52305,6 +52308,306 @@
     "2024 PUMaC Division B Number Theory, Problem 8": [
       2150,
       "Author estimate: Kummer's theorem with at most one carry in binary (shared with 2024 PUMaC Division A Number Theory, Problem 6)."
+    ],
+    "2026 Pascal Contest, Problem 1": [
+      30,
+      "Author estimate: a short alternating sum."
+    ],
+    "2026 Pascal Contest, Problem 2": [
+      50,
+      "Author estimate: compare 37 with nearby squares."
+    ],
+    "2026 Pascal Contest, Problem 3": [
+      60,
+      "Author estimate: write 8 as a power of 2."
+    ],
+    "2026 Pascal Contest, Problem 4": [
+      80,
+      "Author estimate: write the mixed numbers as decimals and order five numbers."
+    ],
+    "2026 Pascal Contest, Problem 5": [
+      80,
+      "Author estimate: subtract from the 12 edges of a cube."
+    ],
+    "2026 Pascal Contest, Problem 6": [
+      150,
+      "Author estimate: compare a diagonal shortcut with equal grid paths."
+    ],
+    "2026 Pascal Contest, Problem 7": [
+      200,
+      "Author estimate: one linear equation."
+    ],
+    "2026 Pascal Contest, Problem 8": [
+      200,
+      "Author estimate: test five numbers."
+    ],
+    "2026 Pascal Contest, Problem 9": [
+      250,
+      "Author estimate: add three angles at one vertex."
+    ],
+    "2026 Pascal Contest, Problem 10": [
+      250,
+      "Author estimate: find the shaded part of six small squares."
+    ],
+    "2026 Pascal Contest, Problem 11": [
+      250,
+      "Author estimate: fill a number pyramid."
+    ],
+    "2026 Pascal Contest, Problem 12": [
+      200,
+      "Author estimate: one reflection and one shift."
+    ],
+    "2026 Pascal Contest, Problem 13": [
+      300,
+      "Author estimate: a fraction of an unknown total."
+    ],
+    "2026 Pascal Contest, Problem 14": [
+      300,
+      "Author estimate: a Pythagorean triple and one subtraction."
+    ],
+    "2026 Pascal Contest, Problem 15": [
+      300,
+      "Author estimate: unit rates and one difference."
+    ],
+    "2026 Pascal Contest, Problem 16": [
+      350,
+      "Author estimate: express the whole length with the overlap."
+    ],
+    "2026 Pascal Contest, Problem 17": [
+      400,
+      "Author estimate: match tabs with holes around a square."
+    ],
+    "2026 Pascal Contest, Problem 18": [
+      400,
+      "Author estimate: shift every term by the same amount."
+    ],
+    "2026 Pascal Contest, Problem 19": [
+      450,
+      "Author estimate: count squares by size in an irregular shape."
+    ],
+    "2026 Pascal Contest, Problem 20": [
+      450,
+      "Author estimate: list the pairs of coins."
+    ],
+    "2026 Pascal Contest, Problem 21": [
+      500,
+      "Author estimate: an organized list."
+    ],
+    "2026 Pascal Contest, Problem 22": [
+      600,
+      "Author estimate: three cases for the median."
+    ],
+    "2026 Pascal Contest, Problem 23": [
+      700,
+      "Author estimate: the flower is made of eight circular segments."
+    ],
+    "2026 Pascal Contest, Problem 24": [
+      750,
+      "Author estimate: find how many blocks fit in 2026 digits."
+    ],
+    "2026 Pascal Contest, Problem 25": [
+      800,
+      "Author estimate: areas in unit triangles, then decide which larger tiles fit."
+    ],
+    "2026 Cayley Contest, Problem 1": [
+      40,
+      "Author estimate: one addition."
+    ],
+    "2026 Cayley Contest, Problem 2": [
+      60,
+      "Author estimate: count the zeros of a million."
+    ],
+    "2026 Cayley Contest, Problem 3": [
+      150,
+      "Author estimate: triple the equation."
+    ],
+    "2026 Cayley Contest, Problem 4": [
+      150,
+      "Author estimate: read a number line with half-unit steps."
+    ],
+    "2026 Cayley Contest, Problem 5": [
+      200,
+      "Author estimate: list alternate days."
+    ],
+    "2026 Cayley Contest, Problem 6": [
+      200,
+      "Author estimate: a percentage and a comparison."
+    ],
+    "2026 Cayley Contest, Problem 7": [
+      200,
+      "Author estimate: test five numbers (shared with 2026 Pascal Contest, Problem 8)."
+    ],
+    "2026 Cayley Contest, Problem 8": [
+      200,
+      "Author estimate: two shifts of a point."
+    ],
+    "2026 Cayley Contest, Problem 9": [
+      300,
+      "Author estimate: three face areas determine the edges."
+    ],
+    "2026 Cayley Contest, Problem 10": [
+      300,
+      "Author estimate: the total rises by 3 each time."
+    ],
+    "2026 Cayley Contest, Problem 11": [
+      300,
+      "Author estimate: two right angles and a triangle's angles."
+    ],
+    "2026 Cayley Contest, Problem 12": [
+      300,
+      "Author estimate: a fraction of an unknown total (shared with 2026 Pascal Contest, Problem 13)."
+    ],
+    "2026 Cayley Contest, Problem 13": [
+      300,
+      "Author estimate: doubling the radius multiplies the area by 4."
+    ],
+    "2026 Cayley Contest, Problem 14": [
+      300,
+      "Author estimate: split a fraction."
+    ],
+    "2026 Cayley Contest, Problem 15": [
+      400,
+      "Author estimate: equal lengths along a line."
+    ],
+    "2026 Cayley Contest, Problem 16": [
+      450,
+      "Author estimate: directions, then one right triangle."
+    ],
+    "2026 Cayley Contest, Problem 17": [
+      400,
+      "Author estimate: a number less its digit sum."
+    ],
+    "2026 Cayley Contest, Problem 18": [
+      550,
+      "Author estimate: parity and distance after six jumps."
+    ],
+    "2026 Cayley Contest, Problem 19": [
+      550,
+      "Author estimate: the last three rolls have total 3, 9 or 15."
+    ],
+    "2026 Cayley Contest, Problem 20": [
+      550,
+      "Author estimate: the list is counting in base 5."
+    ],
+    "2026 Cayley Contest, Problem 21": [
+      550,
+      "Author estimate: a square less four quarter circles."
+    ],
+    "2026 Cayley Contest, Problem 22": [
+      600,
+      "Author estimate: one equation with a bound."
+    ],
+    "2026 Cayley Contest, Problem 23": [
+      750,
+      "Author estimate: pair four expressions, one twice the other in each pair."
+    ],
+    "2026 Cayley Contest, Problem 24": [
+      850,
+      "Author estimate: two overlapping pyramids at each vertical edge."
+    ],
+    "2026 Cayley Contest, Problem 25": [
+      900,
+      "Author estimate: two series sums, a factorization and a bound."
+    ],
+    "2026 Fermat Contest, Problem 1": [
+      40,
+      "Author estimate: twice as many cost twice as much."
+    ],
+    "2026 Fermat Contest, Problem 2": [
+      200,
+      "Author estimate: take out a common factor."
+    ],
+    "2026 Fermat Contest, Problem 3": [
+      150,
+      "Author estimate: a 50 percent increase."
+    ],
+    "2026 Fermat Contest, Problem 4": [
+      200,
+      "Author estimate: equal sums make the squares repeat."
+    ],
+    "2026 Fermat Contest, Problem 5": [
+      200,
+      "Author estimate: a power as repeated addition."
+    ],
+    "2026 Fermat Contest, Problem 6": [
+      250,
+      "Author estimate: replace bananas by apples."
+    ],
+    "2026 Fermat Contest, Problem 7": [
+      300,
+      "Author estimate: read a graph with an unknown scale."
+    ],
+    "2026 Fermat Contest, Problem 8": [
+      200,
+      "Author estimate: write four consecutive integers with one letter."
+    ],
+    "2026 Fermat Contest, Problem 9": [
+      300,
+      "Author estimate: the area is multiplied by a perfect square."
+    ],
+    "2026 Fermat Contest, Problem 10": [
+      350,
+      "Author estimate: whatever the first die shows, one of eight results matches."
+    ],
+    "2026 Fermat Contest, Problem 11": [
+      350,
+      "Author estimate: compare distance and speed."
+    ],
+    "2026 Fermat Contest, Problem 12": [
+      400,
+      "Author estimate: the sums are the multiples of 3 from 6 on."
+    ],
+    "2026 Fermat Contest, Problem 13": [
+      400,
+      "Author estimate: one right triangle across the rectangle."
+    ],
+    "2026 Fermat Contest, Problem 14": [
+      400,
+      "Author estimate: Sundays alternate between odd and even dates."
+    ],
+    "2026 Fermat Contest, Problem 15": [
+      450,
+      "Author estimate: the product is fixed."
+    ],
+    "2026 Fermat Contest, Problem 16": [
+      450,
+      "Author estimate: two isosceles triangles beside an equilateral one."
+    ],
+    "2026 Fermat Contest, Problem 17": [
+      500,
+      "Author estimate: opposite faces in three nets."
+    ],
+    "2026 Fermat Contest, Problem 18": [
+      500,
+      "Author estimate: combine the extreme values of two variables."
+    ],
+    "2026 Fermat Contest, Problem 19": [
+      700,
+      "Author estimate: fix the first ball and count two orders."
+    ],
+    "2026 Fermat Contest, Problem 20": [
+      850,
+      "Author estimate: the total by rows and by columns forces every sum to be 0."
+    ],
+    "2026 Fermat Contest, Problem 21": [
+      700,
+      "Author estimate: opposite points on a parabola."
+    ],
+    "2026 Fermat Contest, Problem 22": [
+      750,
+      "Author estimate: the unpainted part is a rectangle."
+    ],
+    "2026 Fermat Contest, Problem 23": [
+      750,
+      "Author estimate: find how many blocks fit in 2026 digits (shared with 2026 Pascal Contest, Problem 24)."
+    ],
+    "2026 Fermat Contest, Problem 24": [
+      950,
+      "Author estimate: the overlap cancels, then count pairs."
+    ],
+    "2026 Fermat Contest, Problem 25": [
+      1100,
+      "Author estimate: place the numbers in an order that keeps the conditions simple."
     ]
   }
 }

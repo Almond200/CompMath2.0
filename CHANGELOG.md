@@ -1,5 +1,10 @@
 # Changelog
 
+**The 2026 Pascal, Cayley and Fermat Contests (Claude, 2026-12-24; owner's request).**
+
+- 75 problems, three of them on two papers. Each has its statement and figures, topic, cards, rating, key and a Mark your mistake follow-up. All 75 official answers agree with an independent solution or computation.
+- `tools/statements/cemc-import.py` transcribes a year of these papers from the official web pages. `tools/add-problems.py` accepts a problem that uses no card; its follow-up then sends the student to practice the topic.
+
 **The 2024 PUMaC, missing from the archive until now (Claude, 2026-12-24; owner's request).**
 
 - 64 problems: Algebra, Combinatorics, Geometry and Number Theory in Divisions A and B, 24 of them shared by the two divisions. Each has its statement and figures, topic, cards, rating, key, brief solution and a Mark your mistake follow-up.
