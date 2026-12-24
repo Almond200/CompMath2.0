@@ -23,6 +23,7 @@ window.MathSemantic = (function () {
   var index = null;            // word -> row
   var weight = null;           // word -> SIF weight
   var waiting = [];
+  var tableView = null;
 
   var BASE = "js/data/search-vectors";
 
@@ -158,6 +159,11 @@ window.MathSemantic = (function () {
     load: begin,
     rank: rank,
     encode: encode,
+    // The word table itself, for js/problem-text.js.
+    table: function () {
+      return state !== "ready" ? null : tableView ||= { dims: H.dims, data: WORD, pc: H.pc,
+        row: function (word) { return index.get(word); }, scale: function (row) { return H.wordScales[row] / 127; }, weight: function (word) { return weight.get(word) || 1; } };
+    },
     knows: function (word) { return state === "ready" && index.has(word); },
     ready: function () { return state === "ready"; },
     status: function () { return state; },

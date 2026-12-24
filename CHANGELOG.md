@@ -1,5 +1,11 @@
 # Changelog
 
+**Find a problem by its text (Claude, 2026-12-24; owner's request).**
+
+- The main search finds a problem from a few words of its statement, even with other words or a typo: "frog jumping on lily pads", "Aya walks coffe shop". At most three show, each with the opening of its statement. They come first when the query quotes or closely describes a problem, and otherwise after the first six results.
+- It covers all 16,606 different statements. In a test on random statements, eight words in a row put the right problem first 71% of the time and in the first three 83%; twelve words, 85% and 94%.
+- `js/problem-text.js` ranks by words and by meaning, from the word table the card search already loads. Its index is about 0.4 MB compressed and loads with the first query of three telling words or more. `tools/check-problem-text.cjs` checks it.
+
 **Mark your mistake for every older corrected problem (Claude, 2026-12-24; owner's request).**
 
 - 223 follow-ups, covering every problem whose key, statement or grading was corrected and that had none. Twins share theirs. Many of the answers were recomputed on the way, and no key changed.

@@ -27,6 +27,13 @@ if any(f.startswith(("js/data/curriculum/", "js/data/search-vectors")) or f in {
     subprocess.run(["node", "tools/curriculum/build-lesson-index.cjs"], check=True)
     if open(index, "rb").read() != before and index not in files:
         files.append(index)
+# What the main search knows about the statements (js/problem-text.js).
+if any(f.startswith(("js/data/problems/statements", "js/data/search-vectors")) or f in {"js/problem-text.js", "js/data/problems/problem-aliases.json"} for f in files):
+    index = "js/data/problems/problem-text-index.js"
+    before = open(index, "rb").read() if os.path.exists(index) else b""
+    subprocess.run(["node", "tools/build-problem-text-index.cjs"], check=True)
+    if open(index, "rb").read() != before and index not in files:
+        files.append(index)
 html = open("index.html").read()
 catalog_sources = {
     "js/contest-sources.js", "tools/build-problem-catalog.cjs",

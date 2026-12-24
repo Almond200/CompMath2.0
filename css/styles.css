@@ -2970,6 +2970,8 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 a.card-result { color: var(--text); text-decoration: none; }
 .badge-list { background: #b9c7a6; }
 .card-result .card-desc { margin-top: 6px; }
+/* The opening of a problem found by its text; its room is kept while the statement loads. */
+.card-result .prob-excerpt { min-height: 3em; }
 .rs-more { margin-top: var(--sp-4); }
 
 /* ---------- Top bar: larger labels and icons in the 40px controls ---------- */

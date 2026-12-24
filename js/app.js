@@ -8005,6 +8005,39 @@
     return problemSearch().matches(tokens);
   }
 
+  // A problem found by the words of its statement (owner, 2026-12-24; js/problem-text.js): at most three, and
+  // only for a query of three telling words or more. They lead when the query quotes or closely describes a
+  // problem; otherwise they stand after the first cards. The index loads with the first such query, which
+  // is drawn again when it arrives, unless the reader has already moved down the results.
+  let textLoad = null;
+  function statementMatches(query, partial) {
+    const T = window.ProblemText, none = { hits: [], lead: false };
+    if (!T || new Set(T.tokens(query, wordsOf)).size < 3) return none;
+    textLoad ||= Promise.all([
+      window.AppAssets.loadAssets("problem-text"),
+      new Promise(done => window.MathSemantic ? window.MathSemantic.load(done) : done())
+    ]).then(() => { if (state.query.trim() && window.scrollY < 40) render(); }, () => { textLoad = null; });
+    if (!window.MATH_PROBLEM_TEXT) return none;
+    T.load(window.MATH_PROBLEM_TEXT);
+    const all = T.rank(query, wordsOf, window.MathSemantic && window.MathSemantic.table()).filter(h => PROBLEM_BY_SLUG[h.slug]), top = all[0];
+    if (!top || !(top.told >= 30 && top.part >= 0.5 || top.told >= 14 && top.part >= 0.7)) return none;
+    return { hits: all.filter(h => h.score >= 0.85 * top.score && h.part >= 0.85 * top.part).slice(0, 3).map(h => PROBLEM_BY_SLUG[h.slug]),
+      lead: top.told >= 30 || partial && top.told >= 20 && top.part >= 0.8 };
+  }
+  // The opening of a statement for its result: the text without figures or answer choices.
+  function fillExcerpts(root) {
+    root.querySelectorAll("[data-excerpt]").forEach(el => {
+      const p = PROBLEM_BY_SLUG[el.dataset.excerpt];
+      el.removeAttribute("data-excerpt");
+      if (p) loadStatements(statementFile(p)).then(() => {
+        const st = window.MATH_STATEMENTS?.[p.slug];
+        if (!st || !el.isConnected) return;
+        el.textContent = (typeof st === "string" ? st : st.s).replace(/@@[^@]*@@/g, " ").replace(/\n\(A\) [\s\S]*$/, "").replace(/\$\$([\s\S]*?)\$\$/g, (m, x) => /\\begin/.test(x) ? " \u2026 " : ` $${x.trim()}$ `).trim();
+        renderMath(el);
+      });
+    });
+  }
+
   // A query that names a problem by its reference, in any order and spelling: "amc10 a2025
   // problem 1", "2025 AMC 10A #1", "aime ii 2019 p 15", "2024 aime 1 problem 3". Letters and
   // digits glued together are split first ("amc10" -> "amc 10", "a2025" -> "a 2025"), then the
@@ -8238,10 +8271,11 @@
 
   // A problem as search lists it: its name, contest and year, and with "Problem results in
   // search" set to show them, the cards it uses and its strategy.
-  function problemResultHtml(p) {
+  function problemResultHtml(p, excerpt = false) {
     return `<a class="card card-result card-problem-result" href="#/problem/${p.slug}">
         <div class="card-head"><h4 class="card-name">${refShort(p.ref)}</h4><span class="card-tags"><span class="badge badge-problem">PROBLEM</span></span></div>
         <div class="card-meta"><span class="level-range">${escapeAttr(p.fam)} &middot; ${p.year}</span></div>
+        ${excerpt ? `<p class="card-desc prob-excerpt" data-excerpt="${p.slug}"></p>` : ""}
         ${state.searchSpoilers === "on" ? `<div class="rs-box">${[["pattern", "Pattern"], ["method", "Method"], ["formula", "Formulas"]].map(([k, label]) => {
           const ids = p.cards.filter(id => BY_ID[id] && BY_ID[id].kind === k).slice(0, 3);
           return ids.length ? `<div class="rs-line"><span class="rs-k">${label}</span><span class="rs-v">${ids.map(id => BY_ID[id].formula.name).join(", ")}</span></div>` : "";
@@ -8283,7 +8317,8 @@
       ? ` <em>(no formula matched every keyword &mdash; showing closest matches)</em>`
       : "";
     shownIds = sorted.map(e => e.formula.id);
-    const probs = named || (precise ? [] : problemMatches(query));
+    const quoted = named || precise || bookHits.length || askLesson || numberedPapers.length ? { hits: [], lead: false } : statementMatches(query, partial);
+    const probs = named || (precise ? [] : problemMatches(query).filter(p => !quoted.hits.includes(p)));
     const listHits = precise ? [] : listMatches(query);
     const refy = !!named || /\b(19|20)\d\d\b|\b(aime|amc|hmmt|putnam|mathcounts)\b/i.test(query);
     // A reference that names a contest and a year but no problem number ("2025 AIME I",
@@ -8332,10 +8367,11 @@
     if (relatedContest) items.splice(strongCardCount(sorted, query), 0, ...papers.map(contest => ({ contest })));
     if (!refy) probs.forEach(p => items.push({ problem: p }));
     listHits.filter(h => !h.strong).forEach(h => items.push({ list: h.list }));
+    items.splice(quoted.lead ? 0 : Math.min(6, items.length), 0, ...quoted.hits.map(p => ({ problem: p, excerpt: true })));
     const n = { formula: 0, method: 0, pattern: 0 };
     sorted.forEach(e => n[e.kind]++);
     const counts = [[n.formula, "formula", "formulas"], [n.method, "method", "methods"], [n.pattern, "pattern", "patterns"],
-      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [papers.length, "contest", "contests"], [probs.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
+      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
       .filter(c => c[0]).map(c => `${c[0]} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
     const total = items.length;
     const kindLabel = Object.fromEntries(LIST_KINDS);
@@ -8389,7 +8425,7 @@
             <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
           </a>`;
       }
-      if (it.problem) return problemResultHtml(it.problem);
+      if (it.problem) return problemResultHtml(it.problem, it.excerpt);
       const l = it.list;
       return `<a class="card card-result card-list-result" href="#/list/${l.id}">
           <div class="card-head"><h4 class="card-name">${escapeAttr(l.name)}</h4><span class="card-tags"><span class="badge badge-list">LIST</span></span></div>
@@ -8406,12 +8442,13 @@
     if (precise && !named && numberedPapers.length) parts.push(`<p class="practice-panel-intro">No problem #${number.num} appears in the matching papers.</p>`);
     const moreLabel = n => { const k = Math.min(PAGE, n); return `Show ${k} more result${k === 1 ? "" : "s"}`; };
     if (!total) {
-      parts.push(`<div class="empty-state"><div class="big">${uiIcon("empty")}</div>No matches. Try broader keywords, such as &ldquo;area&rdquo;, &ldquo;mod&rdquo;, &ldquo;roots&rdquo;, or a contest like &ldquo;2024 AIME&rdquo;.</div>`);
+      parts.push(`<div class="empty-state"><div class="big">${uiIcon("empty")}</div>No matches. Try broader keywords, such as &ldquo;area&rdquo;, &ldquo;mod&rdquo;, &ldquo;roots&rdquo;, a contest like &ldquo;2024 AIME&rdquo;, or a few words from a problem.</div>`);
     } else {
       parts.push(`<div class="cards search-results">${items.slice(0, PAGE).map(itemHtml).join("")}</div>`);
       if (total > PAGE) parts.push(`<button type="button" class="show-more-btn rs-more">${moreLabel(total - PAGE)}</button>`);
     }
     $content.innerHTML = parts.join("");
+    fillExcerpts($content);
     let shown = PAGE;
     const moreBtn = $content.querySelector(".rs-more");
     const resultsList = $content.querySelector(".search-results");

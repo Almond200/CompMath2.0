@@ -886,7 +886,7 @@ See `MIGRATION-NOTES.md` for the full answers.
   - thin strips (a row of cards or numbers) may run up to 600 px wide.
 - **Formula boxes** are not over-packed. The British Flag Theorem's old box was the example of too much.
 - **Dark mode** uses as little pure white as possible.
-- **Never re-add** problem search, the in-app find, hints in the UI, a label setting, a level filter, or proof-based competitions.
+- **Never re-add** a separate problem search (the main search finds a problem by its text, see "Problems by their text"), the in-app find, hints in the UI, a label setting, a level filter, or proof-based competitions.
 - **Merged cards** keep their old names as aliases (`tools/data/link-aliases.json`), so old links still resolve.
 
 ## 13. Rules moved here from PLAN.md (2026-10-31)
@@ -923,6 +923,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 **Interface rules from the seventeenth chat (owner, 2026-10-31):**
 - **The Settings preview is drawn by the pages' own code** (`problemDetailHtml`, `problemResultHtml`, `spaceHeadHtml`, `Textbooks.previewHtml`), so it can never drift from the pages. No screen repeats another's content. Each screen carries its area (`.pv-inner[data-space]`), and its colors come from that area, never from the Settings page (owner, 2026-12-14). Every setting that changes something you can see names its screens in `settingRow`'s last argument; the settings left without one (Scroll speed, the two Arena recommendation settings, Arena problem pool) change behavior or depend on your own history, not the look of a page.
 - **Every setting lists its default option first.** `SETTING_DEFAULTS` holds the defaults, and they are the loader's fallbacks.
+- **Problems by their text** (owner, 2026-12-24): the main search finds a problem from a few words of its statement, by the words and by their meaning, in a subtle form. At most three problems, each with the opening of its statement, and only for a query of three telling words or more. They lead when the query quotes or closely describes a problem; otherwise they stand after the first six results, so a search for a formula still opens with cards. No page, box, setting or filter of its own. Ranking is in `js/problem-text.js`; its data, `js/data/problems/problem-text-index.js` (about 0.4 MB compressed, loaded with the first such query), is rebuilt by the version tool when statements change. After a change to either, run `tools/check-problem-text.cjs`.
 - **Lessons in the main search** (owner, 2026-12-23): easy to find, never crowding out the cards. Ranking is in `js/lesson-search.js`; its data, `js/data/lesson-index.js`, is rebuilt by the version tool when a chapter changes, and by hand (`node tools/curriculum/build-lesson-index.cjs`) after the card search's vectors are rebuilt. After a change to either, run `tools/check-lesson-search.cjs`; a query that fails to find its lesson is added there.
 - **The settings search** finds a setting from its name, its everyday words (the `ALSO` map), its options and its description. A new setting gets its everyday words there.
 - **Printing** typesets every card first (`prepareMathForPrint`). Anything that floats or only works on screen is hidden in `@media print`: toasts, menus, drawers, card buttons. A new floating control joins that list.
