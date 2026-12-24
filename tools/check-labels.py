@@ -35,7 +35,7 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 def main():
     if not os.path.exists(CHROME):
         sys.exit("check-labels: Google Chrome not found at %s" % CHROME)
-    # label-audit.html fetches js/app.js to lift tidyDiagram() out of it, and a file:// page
+    # label-audit.html fetches js/card-face.js to lift tidyDiagram() out of it, and a file:// page
     # cannot fetch, so the site is served for the length of the run on a free port.
     handler = functools.partial(Quiet, directory=ROOT)
     with socketserver.TCPServer(("127.0.0.1", 0), handler) as srv:
