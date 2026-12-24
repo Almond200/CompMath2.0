@@ -184,7 +184,7 @@ $$\frac1{r^2+1}=\frac1{2i}\left(\frac1{r-i}-\frac1{r+i}\right).$$
 __One of the two sums.__ The numbers $r_k-i$ are the roots of $P(x+i)$ ({{go:A3.3:thm-transform|shifted roots}}). The sum of the reciprocals of the roots of a polynomial is minus its linear coefficient over its constant term. By the binomial theorem the constant term is
 $$P(i)=i^{20}-7i^3+1=2+7i,$$
 and the linear coefficient is $20i^{19}-21i^2=21-20i$. So
-$$\begin{aligned}\sum\frac1{r_k-i}&=-\frac{21-20i}{2+7i}\\&=-\frac{(21-20i)(2-7i)}{53}=\frac{98+187i}{53}.\end{aligned}$$
+$$\begin{aligned}\sum\frac1{r_k-i}&=-\frac{21-20i}{2+7i}\\&=-\frac{(21-20i)(2-7i)}{53}\\&=\frac{98+187i}{53}.\end{aligned}$$
 
 __The other sum__ is the conjugate, because $P$ has real coefficients ({{go:A3.9.1|conjugate structure}}). The requested sum is
 $$\frac1{2i}\cdot\frac{2\cdot187i}{53}=\frac{187}{53},$$

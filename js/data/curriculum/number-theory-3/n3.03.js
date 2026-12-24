@@ -302,9 +302,9 @@ __Proof.__ In the binomial expansion, the term with $t^i$ for $i\ge2$ has the fa
 
 Case 1 is the usual situation for a unit $x$ and $p\nmid j$, and then the number of solutions modulo $p^k$ is the same for every $k$. Case 2 happens for $p\mid j$, and there the count changes with $k$: solutions die out, or multiply by $p$.
 
-### Images and fibres
+### Images and fibers
 
-The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then Section N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has: the size of its __fibre__, the set of $x$ that map to it. These are different questions: the image can be small while each fibre is large.
+The other way to count is through a generator. Modulo an odd prime power the units are cyclic: take a primitive root $g$ modulo $p$ with $g^{p-1}\not\equiv1\pmod{p^2}$ (if $g$ fails, $g+p$ works, since $(g+p)^{p-1}\equiv g^{p-1}-pg^{p-2}\pmod{p^2}$), and {{ref:olift}} gives it order $\varphi\left(p^k\right)$. Then Section N3.2.4 says that on the units $x\mapsto x^j$ takes $\varphi\left(p^k\right)/e$ values, each exactly $e$ times, where $e=\gcd\left(j,\varphi\left(p^k\right)\right)$. Lifting tells which residues are values, and the generator tells how many preimages each has: the size of its __fiber__, the set of $x$ that map to it. These are different questions: the image can be small while each fiber is large.
 
 {{item:e-cube}}
 

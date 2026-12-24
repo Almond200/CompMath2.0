@@ -66,7 +66,7 @@ $$S_{396}=60\cdot1091=65460.$$`
       solution: String.raw`A gcd of fractions is easiest to understand one prime at a time, with valuations that may be negative ({{go:N3.3.1|valuation algebra}}). Then the condition turns into one about integers, and the difference of two counts is a totient.
 
 __The gcd prime by prime.__ For a prime $p$, write $v_p\left(\frac ab\right)=v_p(a)-v_p(b)$. In lowest terms at most one of $v_p(a)$, $v_p(b)$ is nonzero, and
-$$\begin{aligned}v_p\!\left(\frac{\gcd(ad,bc)}{bd}\right)&=\min\!\left(v_p(ad),v_p(bc)\right)-v_p(bd)\\&=\min\!\left(v_p\!\left(\tfrac ab\right),v_p\!\left(\tfrac cd\right)\right).\end{aligned}$$
+$$\begin{aligned}&v_p\!\left(\frac{\gcd(ad,bc)}{bd}\right)\\&\quad=\min\!\left(v_p(ad),v_p(bc)\right)-v_p(bd)\\&\quad=\min\!\left(v_p\!\left(\tfrac ab\right),v_p\!\left(\tfrac cd\right)\right).\end{aligned}$$
 So the gcd of two fractions takes the smaller exponent of each prime, exactly as for integers, and $\gcd(Km,Kn)=K\gcd(m,n)$.
 
 __An integer count.__ So $\gcd(m,n)=\frac1K$ exactly when $\gcd(Km,Kn)=1$. Here every prime $p$ has $\min\left(v_p(Km),v_p(Kn)\right)=0$, so both exponents are at least $0$: $x=Km$ and $y=Kn$ are integers, coprime, with $1\le x,y\le K-1$. Conversely every such pair gives $m=\frac xK$, $n=\frac yK$. So $f(K)$ counts the coprime ordered pairs in $\{1,\dots,K-1\}^2$.
