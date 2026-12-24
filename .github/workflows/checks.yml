@@ -30,7 +30,7 @@ jobs:
         run: ./tools/gates.sh
       - name: Unit tests
         run: |
-          for t in answer-keys short-answer-keys practice-sessions mock-contests problem-difficulty card-text search-index textbook-search; do
+          for t in answer-keys short-answer-keys practice-sessions tab-sync mock-contests problem-difficulty card-text search-index textbook-search; do
             echo "== $t"; node tests/$t.cjs
           done
   arena-browser:

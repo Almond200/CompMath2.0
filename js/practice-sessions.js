@@ -3,37 +3,89 @@
   'use strict';
   const KEY = 'mq-practice-sets';
   const math = typeof module !== 'undefined' ? require('./learn-answer.js') : root.LearnAnswer;
+  const tabs = typeof module !== 'undefined' ? require('./tab-sync.js') : root.TabSync;
+  // What this tab last read or wrote for each set it holds, so a save can tell its own changes
+  // from another tab's (js/tab-sync.js).
+  const bases = new WeakMap();
+  // A stored record as this version uses it, or null when it can't be one.
+  function clean(s) {
+    const { stopwatch, elapsed, runningSince, reviews, ...record } = s;
+    if (record.kind === 'mock') {
+      const known = ['AMC 8','AMC 10','AMC 12','AIME'].includes(record.mock?.family);
+      const past = record.mock?.mode === 'paper' && typeof record.mock.family === 'string' && record.mock.family;
+      if (!known && !past) return null;
+      if (!record.clock && (!past || record.mock.durationMs !== null)) return null;
+    }
+    if (record.kind === 'mock' && record.clock) {
+      const limit = Number(record.clock.limitMs);
+      if (!(limit > 0 && Number.isFinite(limit))) return null;
+      const remainingMs = Math.max(0, Math.min(limit, Number(record.clock.remainingMs) || 0));
+      const skippedMs = Math.max(0, Math.min(limit - remainingMs, Number(record.clock.skippedMs) || 0));
+      record.clock = { limitMs:limit, remainingMs, deadline:null };
+      if (record.mock?.pairDurationMs != null) {
+        if (!pairDuration(record)) return null;
+        if (skippedMs) record.clock.skippedMs = skippedMs;
+      }
+    }
+    return { ...record, answers: s.answers || {}, marks: s.marks || {},
+      current: Number.isInteger(s.current) && s.current >= 0 && s.current < s.slugs.length ? s.current : 0,
+      status: s.status === 'finished' ? 'finished' : 'paused' };
+  }
   function read(storage) {
     const value = JSON.parse(storage.getItem(KEY) || '[]');
     if (!Array.isArray(value)) throw new Error('Invalid practice history');
     return value.filter(s => s && typeof s.id === 'string' && typeof s.label === 'string' &&
       Array.isArray(s.slugs) && s.slugs.length && s.slugs.every(x => typeof x === 'string'))
-      .map(s => {
-        const { stopwatch, elapsed, runningSince, reviews, ...record } = s;
-        if (record.kind === 'mock') {
-          const known = ['AMC 8','AMC 10','AMC 12','AIME'].includes(record.mock?.family);
-          const past = record.mock?.mode === 'paper' && typeof record.mock.family === 'string' && record.mock.family;
-          if (!known && !past) return null;
-          if (!record.clock && (!past || record.mock.durationMs !== null)) return null;
-        }
-        if (record.kind === 'mock' && record.clock) {
-          const limit = Number(record.clock.limitMs);
-          if (!(limit > 0 && Number.isFinite(limit))) return null;
-          const remainingMs = Math.max(0, Math.min(limit, Number(record.clock.remainingMs) || 0));
-          const skippedMs = Math.max(0, Math.min(limit - remainingMs, Number(record.clock.skippedMs) || 0));
-          record.clock = { limitMs:limit, remainingMs, deadline:null };
-          if (record.mock?.pairDurationMs != null) {
-            if (!pairDuration(record)) return null;
-            if (skippedMs) record.clock.skippedMs = skippedMs;
-          }
-        }
-        return { ...record, answers: s.answers || {}, marks: s.marks || {},
-          current: Number.isInteger(s.current) && s.current >= 0 && s.current < s.slugs.length ? s.current : 0,
-          status: s.status === 'finished' ? 'finished' : 'paused' };
-      }).filter(Boolean);
+      .map(clean).filter(Boolean);
   }
+  const remember = (set, record) => bases.set(set, JSON.stringify(clean({ ...record })));
+  const memory = set => bases.has(set) ? JSON.parse(bases.get(set)) : null;
+  // The set to work on in this tab: the stored record, with what was stored kept beside it.
+  function open(storage, id) {
+    const set = read(storage).find(s => s.id === id);
+    if (set) remember(set, set);
+    return set;
+  }
+  // What a tab writes just by showing or leaving a set (its place, its clock) is not a change.
+  const PASSIVE = ['updated', 'current', 'clock', 'status'];
+  function changed(set, since) {
+    const work = s => ({ ...tabs.mergeFields(null, s, null, PASSIVE), finished: s.status === 'finished' });
+    return !tabs.same(work(set), work(since));
+  }
+  const ranOn = (stored, base) => !!(stored.clock && base.clock && stored.clock.remainingMs < base.clock.remainingMs);
+  // Brings what another tab stored into this tab's copy, in place. A set finished elsewhere is
+  // finished here, with the answers it was finished with; an unfinished copy never replaces it.
+  function reconcile(set, base, stored, now = Date.now()) {
+    const done = s => s.status === 'finished';
+    let next;
+    if (done(stored) && !done(base)) next = { ...stored, current: set.current };
+    else {
+      next = tabs.mergeFields(base, set, stored, [...PASSIVE, 'finishedAt', 'timedOut'], (b, o, t) =>
+        [o, t].some(tabs.isMap) ? tabs.mergeFields(b, o, t) : tabs.same(o, b) ? t : o);
+      for (const key of ['updated', 'current', 'status', 'finishedAt', 'timedOut', 'clock']) if (set[key] !== undefined) next[key] = set[key];
+      // Time used in the other tab is used here too.
+      if (set.clock && stored.clock && !done(set) && stored.clock.remainingMs < timeLeft(set, now)) {
+        next.clock = { ...stored.clock, deadline: set.status === 'active' ? now + stored.clock.remainingMs : null };
+      }
+    }
+    for (const key of Object.keys(set)) delete set[key];
+    Object.assign(set, next);
+  }
+  // Takes in what another tab has stored since; true when that changed this tab's copy.
+  function sync(storage, set) {
+    const base = memory(set), stored = base && read(storage).find(s => s.id === set.id);
+    if (!stored || !(changed(stored, base) || ranOn(stored, base))) return false;
+    reconcile(set, base, stored);
+    remember(set, stored);
+    return changed(stored, base);
+  }
+  // Saves this tab's copy without undoing what another tab saved; true when it took something in.
   function save(storage, set) {
     const records = read(storage), i = records.findIndex(s => s.id === set.id);
+    const base = memory(set), stored = records[i];
+    const since = base || { ...set };
+    const merged = !!stored && changed(stored, since) && (!!base || (stored.status === 'finished' && set.status !== 'finished'));
+    if (merged || (base && stored && ranOn(stored, base))) reconcile(set, since, stored);
     const snapshot = { ...set };
     if (i < 0) records.unshift(snapshot); else records[i] = snapshot;
     // A stored record this version can't read is carried along as it was, so saving one set
@@ -41,6 +93,8 @@
     const readable = new Set(records.map(r => r.id)), raw = JSON.parse(storage.getItem(KEY) || '[]');
     const unreadable = raw.filter(s => !(s && typeof s.id === 'string' && readable.has(s.id)));
     storage.setItem(KEY, JSON.stringify(records.concat(unreadable)));
+    remember(set, snapshot);
+    return merged;
   }
   function create(label, difficulty, slugs, now = Date.now()) {
     return { id: now.toString(36) + '-' + Math.random().toString(36).slice(2, 9), label, difficulty,
@@ -1547,7 +1601,7 @@
     if (verdict) set.self[slug] = verdict; else delete set.self[slug];
     return true;
   }
-  const api = { KEY, read, save, create, createMock, checkpoint, pause, resume, finish, timeLeft, pairWindow, submitPair, exactKey, voidReason,
+  const api = { KEY, read, open, sync, save, create, createMock, checkpoint, pause, resume, finish, timeLeft, pairWindow, submitPair, exactKey, voidReason,
     officialKey, choiceAnswers, allowsMultipleChoices, needsSelfCheck, exactTex, answer, result, selfMark };
   if (typeof module !== 'undefined') module.exports = api;
   else root.PracticeSessions = api;
