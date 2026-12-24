@@ -601,7 +601,7 @@ python3 tools/build-cross-links.py --seed && python3 tools/build-cross-links.py 
 ~/Downloads/competition-math-buildenv/bin/python tools/build-search-index.py   # on the Mac; in the cloud, the venv in §13
 ```
 
-The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). Measured 2026-12-24: 155/187 top-1 with 793 cards, already so before that day's search changes, below the 160 aim. The last rebuild's warm benchmark (2026-11-12): 160/187 top-1, 181/187 top-3, MRR 0.910, with all 779 cards indexed (the 2026-11-08 run had the same figures on 774 cards). The refreshed baseline is `tools/eval-baseline.json`; the earlier 765-card 157/187 run (2026-10-30) is historical.
+The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). Measured 2026-12-24 with 793 cards: 165/187 top-1 and 181 top-3 (in jsdom, `searchFormulas` with the word table loaded; 158 before nine cards gained everyday keywords the same day). The last rebuild's warm benchmark (2026-11-12): 160/187 top-1, 181/187 top-3, MRR 0.910, with all 779 cards indexed (the 2026-11-08 run had the same figures on 774 cards). The refreshed baseline is `tools/eval-baseline.json`; the earlier 765-card 157/187 run (2026-10-30) is historical.
 
 - Bump `?v=` in `index.html` for **every** file you touched, including ones a build step regenerated
   (`search-glossary.js`). The exception is `search-vectors.{json,bin}`, which revalidate themselves.
@@ -1021,7 +1021,7 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 ## 15. The topic tree (Step T, owner, 2026-11-06)
 
-One classification of contest mathematics, used by Practice sets, problem labels and contest profiles. The plan and the tagging procedure are in `PLAN.md` (the order of work, step 1, and "The tagging pass (T3)"); the tree, its rules and the test filings are in `TOPIC-TREE.md`; open candidates are in `QUESTIONS.md`.
+One classification of contest mathematics, used by Practice sets, problem labels and contest profiles. The plan and the tagging procedure are in `PLAN-HISTORY.md` (the order of work, step 1) and `PLAN.md` ("The tagging pass (T3)"); the tree, its rules and the test filings are in `TOPIC-TREE.md`; open candidates are in `QUESTIONS.md`.
 
 **The files.**
 - `TOPIC-TREE.md` is the source of the tree: four subjects, Subject › Area › Topic › Subtopic, with a fifth level only where a subtopic still splits. Each node is a list item ending in its dotted id in brackets.

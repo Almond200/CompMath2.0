@@ -1,10 +1,9 @@
 # Competition Math Reference
 
 A searchable reference for AMC 10/12, AIME and olympiad training: 793 cards covering formulas,
-methods, and patterns (560 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of 19,456 past contest problems from 38 contest families, 1950 to 2026
-(17,931 with their statements shown in the app, the rest linked to the official paper), every one
-rated, 19,379 filed in a 457-node topic tree, and 15,964 cross-linked to the cards their solutions run
-through (counts of 2026-12-12). Special:Statistics in the app recomputes these counts. How
+methods, and patterns (560 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
+problems from 1950 to 2026, every one rated, filed in a topic tree and cross-linked to the cards its solution
+uses, most with their statements shown in the app. **Special:Statistics in the app has the current counts.** How
 the textbooks are planned and written is in `curriculum/README.md`.
 
 Static, with no server or required deployment build. KaTeX 0.16.11 and its fonts are

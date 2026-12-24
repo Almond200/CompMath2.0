@@ -5994,7 +5994,8 @@
       trend.innerHTML = window.ArenaView.ratingPreview(stats) || '<p class="hp-empty">Your rating trend starts after your first rated set.</p>';
     }).catch(() => { trend.innerHTML = '<p class="hp-empty">Rating trend couldn’t load.</p>'; });
     try {
-      const [history] = await Promise.all([activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), loadProblems()]);
+      const [history] = await Promise.all([activity.history({arenaState, kind:"problem", practiceMistakes: state.mockStudy === "on" || state.setStudy === "on"}), loadProblems(),
+        loadAssets("practice").catch(() => {})]);   // the mistake notes refine what is recommended
       if (!board.isConnected) return;
       const rated = history.filter(studyEventIncluded);
       const rows = arena.studyRecommendations(rated, slug => PROBLEM_BY_SLUG[slug], Date.now(), row => studyItem(row)).slice(0, 2);

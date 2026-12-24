@@ -14,8 +14,10 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
 
   await page.goto(base + '/#/formulas/geometry/circles');
   await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
+  // The math is typeset as it comes near, which moves the page a little; the place is read once it is still.
   await page.evaluate(() => window.scrollTo(0, 900));
-  await page.waitForTimeout(300);
+  await page.waitForTimeout(1500);
+  const place = await page.evaluate(() => scrollY);
   await box.pressSequentially('power of a point', { delay: 40 });
   await at('#/search/power%20of%20a%20point');
   await results.waitFor();
@@ -28,7 +30,7 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   await page.goBack();
   await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
   assert.equal(await box.inputValue(), '', 'one Back leaves the search, however it was typed');
-  await page.waitForFunction(() => Math.abs(scrollY - 900) < 60, null, { timeout: 4000 }).catch(async () => {
+  await page.waitForFunction(y => Math.abs(scrollY - y) < 60, place, { timeout: 4000 }).catch(async () => {
     assert.fail('Back returns to the same place: ' + JSON.stringify(await page.evaluate(() => [scrollY, document.documentElement.scrollHeight, history.state])));
   });
 

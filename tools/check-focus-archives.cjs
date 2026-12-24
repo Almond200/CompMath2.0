@@ -106,14 +106,14 @@ for(const [paper,source] of Object.entries(papers)) {
     assert.equal(typeof p.strategy,'string',p.ref);if(p.offtree){assert.equal(p.offtree,'calculus',p.ref);}else assert(p.tree&&p.tree.length>=1&&p.tree.length<=3,p.ref);   // calculus rounds carry no tree filing
     assert(Number.isFinite(context.window.MATH_PROBLEM_RATINGS.ratings[slug(p.ref)].elo),p.ref);
   }
-  assert.match(source.url,/^https:\/\//);if(m[2]!=='BmMT'||source.solUrl)assert.match(source.solUrl,/^https:\/\//);   // the 2026 BmMT solutions are not posted yet
+  assert.match(source.url,/^https:\/\//);if(source.solUrl)assert.match(source.solUrl,/^https:\/\//);   // some solutions are not posted (2024 PUMaC, 2026 BMT)
   assert(source.solKind===undefined||source.solKind==='answer-key',paper);
   assert(source.mirror===undefined||source.mirror===true,paper);
   const key=m[2]+'|'+m[1];if(!families.has(key))families.set(key,[]);
   families.get(key).push({paper,source,round:m[3],ps});
 }
 (async()=>{
- const browser=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/chromium',args:['--no-sandbox']});
+ const browser=await chromium.launch({executablePath:process.env.CHROME||undefined,args:['--no-sandbox']});
  try {
   for(const theme of ['light','dark'])for(const width of [1280,375]){
    const page=await browser.newPage({viewport:{width,height:950}}),errors=[];

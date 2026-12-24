@@ -100,7 +100,8 @@ for (const refs of sharedPapers) {
             const solution = year === 2000 && round === 'Algebra' ? ({4:6, 5:4, 6:5}[number] || number) : number;
             // A corrected answer's grading note stands in place of the pointer into the PDF.
             if (!note.startsWith('Grading note.')) assert(note.includes(solution !== number ? `paper problem ${number} is solution ${solution}.` : `this is problem ${number}.`));
-            if (year === 2000) {
+            if (note.startsWith('Grading note.')) { /* the pointer into the PDF is replaced */ }
+            else if (year === 2000) {
               assert(note.includes('headed “Rice Mathematics Tournament 2000.”'));
               assert.equal(await page.locator('.chain-official-note a').getAttribute('href'), 'https://www.hmmt.org/www/archive/32');
             } else assert(!note.includes('Rice Mathematics Tournament'));

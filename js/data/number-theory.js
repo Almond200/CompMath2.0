@@ -122,7 +122,7 @@ window.MATH_SECTIONS.push({
           name: "Number of Divisors",
           latex: String.raw`n = p_1^{e_1} \cdots p_k^{e_k} \implies d(n) = (e_1 + 1)(e_2 + 1) \cdots (e_k + 1)`,
           description: String.raw`The number of divisors of $n$, written $d(n)$, counts its positive divisors, and it is read straight off the prime factorization: $p_1^{e_1}p_2^{e_2}\cdots p_k^{e_k}$ has exactly $(e_1 + 1)(e_2 + 1)\cdots(e_k + 1)$ divisors. The count is odd exactly when $n$ is a perfect square.`,
-          keywords: ["tau", "count divisors", "factors", "perfect square odd"],
+          keywords: ["tau", "count divisors", "factors", "perfect square odd", "how many divisors"],
           importance: "high",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12"]
@@ -512,7 +512,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`\binom{m}{n} \equiv \prod_{i} \binom{m_i}{n_i} \pmod{p}`,
           latexPlain: String.raw`\binom{m}{n} \equiv \binom{m_0}{n_0}\binom{m_1}{n_1}\cdots\binom{m_k}{n_k} \pmod{p}, \qquad m = (m_k\ldots m_1m_0)_p`,
           description: String.raw`Lucas's Theorem says that for a prime $p$, $\binom mn$ modulo $p$ is the product of the binomial coefficients of the base-$p$ digits: if $m = (m_k\ldots m_0)_p$ and $n = (n_k\ldots n_0)_p$, then $\binom mn \equiv \binom{m_0}{n_0}\cdots\binom{m_k}{n_k} \pmod p$, with $\binom{a}{b} = 0$ when $b \gt a$.`,
-          keywords: ["binomial mod p", "base p digits", "odd binomial", "pascal parity"],
+          keywords: ["binomial mod p", "base p digits", "odd binomial", "pascal parity", "lucas theorem"],
           importance: "medium",
           tier: "AMC",
           level: ["AIME", "Olympiad"]
