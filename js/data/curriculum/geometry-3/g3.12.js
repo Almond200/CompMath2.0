@@ -306,7 +306,9 @@ The volume review that follows revisits all twelve chapters with problems not us
       answer: "C",
       q: String.raw`$O$ is the circumcenter of triangle $ABC$, and $D$, $E$ are the midpoints of $AB$, $BC$. Which segment is a diameter of the circle through $B$, $D$, $E$?`,
       choices: [String.raw`$DE$`, String.raw`$AC$`, String.raw`$BO$`, String.raw`$OE$`],
-      solution: String.raw`$OD$ is part of the perpendicular bisector of $AB$, so $\angle BDO=90^\circ$; likewise $\angle BEO=90^\circ$. A segment seen at a right angle from a point is a diameter of the circle through that point, so $D$ and $E$ are on the circle with diameter $BO$. That circle also passes through $B$, and three points fix a circle, so it is the circle through $B$, $D$, $E$, and $BO$ is its diameter. $DE$ is half of $AC$ and is a chord, not a diameter.`
+      solution: String.raw`$OD$ is part of the perpendicular bisector of $AB$, so $\angle BDO=90^\circ$; likewise $\angle BEO=90^\circ$ ({{ref:fig:c-open}}). A segment seen at a right angle from a point is a diameter of the circle through that point, so $D$ and $E$ are on the circle with diameter $BO$. That circle also passes through $B$, and three points fix a circle, so it is the circle through $B$, $D$, $E$, and $BO$ is its diameter. $DE$ is half of $AC$ and is a chord, not a diameter.
+
+{{fig:c-open}}`
     },
     "e-twopedal": {
       kind: "example",
@@ -329,7 +331,9 @@ __One point on each set.__ At $P=(7,0)$, $\sigma_1=25-(9+9)=7$ and $\sigma_2=25-
       answer: "B",
       q: String.raw`Triangles $T_1$ and $T_2$ have the same circumcenter $O$, with circumradii $5$ and $3$. Where is $|\sigma_1(P)|=|\sigma_2(P)|$?`,
       choices: [String.raw`Nowhere`, String.raw`On the circle about $O$ of radius $\sqrt{17}$`, String.raw`On the circle about $O$ of radius $4$`, String.raw`At every point`],
-      solution: String.raw`By {{ref:twopedal}}, $\sigma_1-\sigma_2=R_1^2-R_2^2=16$ at every point, so the signed values never agree. Opposite values need $\left(25-OP^2\right)+\left(9-OP^2\right)=0$, that is, $OP^2=17$: the circle of radius $\sqrt{17}$, the case $M=O$ of the theorem. The radius $4$ averages the radii instead of their squares.`
+      solution: String.raw`By {{ref:twopedal}}, $\sigma_1-\sigma_2=R_1^2-R_2^2=16$ at every point, so the signed values never agree ({{ref:fig:c-concentric}}). Opposite values need $\left(25-OP^2\right)+\left(9-OP^2\right)=0$, that is, $OP^2=17$: the circle of radius $\sqrt{17}$, the case $M=O$ of the theorem. The radius $4$ averages the radii instead of their squares.
+
+{{fig:c-concentric}}`
     },
     "c-far": {
       kind: "checkpoint",
@@ -503,7 +507,9 @@ Symmetry proposed $G$, and the balance certified it.`
       answer: "D",
       q: String.raw`The tetrahedron with vertices $O=(0,0,0)$, $(1,0,0)$, $(0,1,0)$, $(0,0,1)$ has centroid $G=\left(\tfrac14,\tfrac14,\tfrac14\right)$. Does $G$ minimize the sum of distances to the four vertices?`,
       choices: [String.raw`Yes: the unit vectors from $G$ to the vertices add to zero`, String.raw`Yes: $G$ is fixed by every symmetry of the tetrahedron`, String.raw`No: the sum decreases as $X$ moves from $G$ away from $O$`, String.raw`No: the sum decreases as $X$ moves from $G$ toward $O$`],
-      solution: String.raw`The unit vector from $G$ toward $O$ is $-\tfrac1{\sqrt3}(1,1,1)$, and toward $(1,0,0)$ it is $\tfrac1{\sqrt{11}}(3,-1,-1)$; the other two are similar. The four add to $\left(\tfrac1{\sqrt{11}}-\tfrac1{\sqrt3}\right)(1,1,1)$, which is not zero and points toward $O$. Moving $X$ a small step $v$ changes each distance at the rate $-u_i\cdot v$, so the sum changes at the rate $-\left(\sum u_i\right)\cdot v$, which is negative when $v$ points toward $O$. The symmetries fix the whole line $x=y=z$, so symmetry does not single out $G$.`
+      solution: String.raw`The unit vector from $G$ toward $O$ is $-\tfrac1{\sqrt3}(1,1,1)$, and toward $(1,0,0)$ it is $\tfrac1{\sqrt{11}}(3,-1,-1)$; the other two are similar ({{ref:fig:c-corner}}). The four add to $\left(\tfrac1{\sqrt{11}}-\tfrac1{\sqrt3}\right)(1,1,1)$, which is not zero and points toward $O$. Moving $X$ a small step $v$ changes each distance at the rate $-u_i\cdot v$, so the sum changes at the rate $-\left(\sum u_i\right)\cdot v$, which is negative when $v$ points toward $O$. The symmetries fix the whole line $x=y=z$, so symmetry does not single out $G$.
+
+{{fig:c-corner}}`
     },
     "e-torus": {
       kind: "example",
@@ -557,7 +563,9 @@ __(b)__ The vertices become $(0,0)$, $(10,0)$, $(5,6)$. A square with sides alon
       answer: "D",
       q: String.raw`A segment lies in the plane $z=\tfrac34x$. Its shadow on the floor runs $4$ units in the $x$-direction and $0$ in the $y$-direction. How long is the segment?`,
       choices: [String.raw`$3$`, String.raw`$4$`, String.raw`$\tfrac{16}5$`, String.raw`$5$`],
-      solution: String.raw`The segment rises $\tfrac34\cdot4=3$ while it runs $4$, so its length is $\sqrt{16+9}=5$, which is $4\sec\theta$. The value $\tfrac{16}5$ multiplies by $\cos\theta$ instead of dividing, and $4$ reads the shadow as the segment.`
+      solution: String.raw`The segment rises $\tfrac34\cdot4=3$ while it runs $4$, so its length is $\sqrt{16+9}=5$, which is $4\sec\theta$ ({{ref:fig:c-tilt}}). The value $\tfrac{16}5$ multiplies by $\cos\theta$ instead of dividing, and $4$ reads the shadow as the segment.
+
+{{fig:c-tilt}}`
     },
     "p-holes": {
       kind: "practice",

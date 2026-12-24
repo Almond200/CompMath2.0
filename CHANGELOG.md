@@ -1,5 +1,10 @@
 # Changelog
 
+**The figure pass: Geometry III is finished (Claude, 2026-12-24; owner's request).**
+
+- 102 new diagrams in G3.1 to G3.12, mostly for Checkpoints and for problems about similarities, radical axes, inversion and solids. The three Geometry books now have a diagram wherever there is something to see.
+- `place.py` also works with Geometry III's figure scripts, and stops if a new figure would replace an old one.
+
 **The figure pass: Geometry I is finished (Claude, 2026-12-24; owner's request).**
 
 - 210 new diagrams in G1.1 to G1.9: number lines, triangles, circles, the coordinate plane with its axes, and solids. Problems that are pure arithmetic, such as Heron's formula with given sides, keep their text only.

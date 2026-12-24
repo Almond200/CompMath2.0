@@ -716,4 +716,20 @@ triangle(f, A, B, C); f.seg(B, D, "key"); f.seg(B, M, "key2"); f.seg(D, Fq, "key
 names(f, ((A, "A", 90), (B, "B", 200), (C, "C", -20), (D, "D", 60), (M, "M", 30), (Fq, "F", -90), (E, "E", -40)))
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"B": O, "A": (2.0, .6), "P": (6.0, 1.8)}
+keep(draw("c-sum", "The point P = 3A - 2B on line AB beyond A", "$P=3A-2B$, with $AP=2AB$.", Z, given="BA", key="AP", at={k: 100 for k in "ABP"}))
+T = {"A": (1.6, 4.2), "B": O, "C": (5.0, 0.0)}; Q = circum(T["A"], T["B"], T["C"]); u = perp(sub(T["A"], Q)); Z = dict(T); Z["T"] = meet(T["A"], add(T["A"], u), T["B"], T["C"]); Z["e"] = add(T["A"], mul(unit(sub(T["A"], Z["T"])), 1.6))
+keep(draw("c-tangent", "Triangle ABC with the tangent to its circumcircle at A meeting line BC at T outside the segment", "The tangent meets line $BC$ outside the segment.", Z, given="ABCA", key="Te", aux="TB" if Z["T"][0] < 0 else "TC", circ=[(Q, dist(Q, T["A"]), g)], hide="e"))
+T = {"A": (2.0, 5.0), "B": O, "C": (7.0, 0.0)}; Z = {**T, "D": lerp(T["B"], T["C"], 1 / 3), "E": lerp(T["C"], T["A"], 1 / 3), "F": lerp(T["A"], T["B"], 1 / 3)}; assert near(polyarea([Z[k] for k in "DEF"]) / polyarea([Z[k] for k in "ABC"]), 1 / 3)
+keep(draw("e-stretch", "Triangle ABC with D, E, F at a third of the sides", "$DEF$ has a third of the area.", Z, given="ABCA", key="DEFD", fill="DEF"))
+T = tri(14, 15, 13); I = incen(T["A"], T["B"], T["C"]); Z = {**T, "I": I, "F": foot(I, T["A"], T["B"])}; assert near(dist(Z["F"], T["A"]), 7) and near(dist(T["A"], I) ** 2, 65)
+keep(draw("e-incenter", "The 13-14-15 triangle with its incircle and the right triangle AFI", "$AF=7$ and $IF=4$ give $AI=\\sqrt{65}$.", Z, given="ABCA", key="AIF", circ=[("I", 4, g)], right="F:IA", lens="AF=7; IF=4"))
+# ---- end of the figure pass ----
 gallery.write()

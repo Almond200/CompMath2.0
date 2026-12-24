@@ -755,4 +755,25 @@ cen = sum((A5, B5, C5, D5, E5)) / 5
 names(f, tuple((z, n, degrees(cmath.phase(z - cen))) for z, n in ((A5, "A"), (B5, "B"), (C5, "C"), (D5, "D"), (E5, "E"))) + ((F, "F", 200),)); keep(f)
 
 assert not ERR, "\n".join(ERR)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+T = tri(8, 5, 4); Z = {**T, "M": (4.0, 0.0)}; assert dist(T["A"], Z["M"]) < 4
+keep(draw("c-open", "The triangle with sides 4, 5, 8 in the circle on its longest side as diameter", "The third vertex is inside the circle.", Z, given="ABCA", circ=[("M", 4, "key")], lens="AB=4; AC=5; MC=4", names={k: "" for k in "ABCM"}))
+Z = {"A": O, "B": (5.0, 0.0), "C": (5.0, 3.0), "D": (0.0, 3.0), "P": (1.7, 1.9)}
+keep(draw("c-zero", "The rectangle ABCD with a point P joined to the vertices", "$PA^2+PC^2=PB^2+PD^2$.", Z, given="ABCDA", key="PA PC", key2="PB PD"))
+Z = {"A": O, "B": (4.0, 0.0), "M": (2.0, 0.0), "a": (2.0, 2.6), "b": (2.0, -2.6), "c": (5.4, 2.6), "d": (5.4, -2.6)}
+keep(draw("c-two", "Two points A and B with the perpendicular bisector and the disk on AB as diameter", "The cell of $A$ is shaded. Its point nearest to $A$ is the midpoint.", Z, given="AB", key="ab", fill="abdc", circ=[("M", 2, "aux")], right="M:Aa", ticks="AM MB", names={"M": ""}, hide="a b c d"))
+T = tri(12, 15, 9); I = incen(T["A"], T["B"], T["C"]); h = lambda p: add(I, mul(sub(p, I), 2 / 3)); Z = {**T, "I": I, "p": h(T["A"]), "q": h(T["B"]), "r": h(T["C"])}; assert near(pdist(I, T["B"], T["C"]), 3) and near(polyarea([Z[k] for k in "pqr"]), 24)
+keep(draw("c-shift", "The triangle with sides 9, 12, 15 with the smaller triangle of the possible centers", "One such triangle. The centers fill the blue triangle, with area $24$.", Z, given="ABCA", key="pqrp", fill="pqr", circ=[("q", 1, "aux")], lens="BC=12; CA=15; AB=9", names={k: "" for k in "ABCI"}, hide="p q r"))
+th = math.degrees(math.asin(.6)); q = [O, deg(th), add(deg(th), deg(th + 90)), deg(th + 90)]; x0, x1 = min(p[0] for p in q), max(p[0] for p in q); y1 = max(p[1] for p in q); assert near(x1 - x0, 1.4) and near(y1, 1.4)
+Z = {**dict(zip("ABCD", q)), "a": (x0, 0.0), "b": (x1, 0.0), "c": (x1, y1), "d": (x0, y1)}
+keep(draw("c-width", "A tilted unit square between two pairs of parallel lines, each pair 7/5 apart", "The tilted square has the width $\\frac75$ in both directions.", Z, given="ABCDA", aux="abcda", lens="ab!=7/5; AB=1", hide=" ".join(Z)))
+Z = {"B": O, "C": (4.0, 0.0), "P": (1.0, 3.0), "Q": (4.6, -1.0), "X": (2.8, 1.0)}
+keep(draw("c-affine", "Points P above and Q below line BC with X halfway between them", "$X$ is halfway: $[XBC]=\\frac12(3-1)=1$.", Z, given="BC", key="PQ", aux="PB PC", fill="XBC", ticks="PX XQ", at={"B": 180, "C": 60}))
+# ---- end of the figure pass ----
 gallery.write()

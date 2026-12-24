@@ -280,4 +280,14 @@ assert close(dist(B,P),dist(B,A)) and close(dist(B,D),10)
 draw("ten","Triangle ABC with the point P inside and the equilateral triangle BCD, whose vertex D lies above A",
      r"The equilateral triangle $BCD$. The triangles $ABD$ and $PBC$ are congruent.",
      dict(A=A,B=B,C=C,D=D,P=P),"ABCA","BPC","BDA","DC AP",width=430,prefs=dict(A=0,P=80))
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in book.figs, f.name
+    book.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"A": O, "B": (6.0, 0.0), "C": (6.0, 6.0), "D": (0.0, 6.0), "P": (3.0, 6 + 3 * s)}; assert near(angle_at(Z["A"], Z["P"], Z["B"]), 75)
+keep(draw("p-far", "The square with the equilateral triangle PDC built outside on DC", "$PDC$ is equilateral, and $\\angle PAB=\\angle PBA=75^\\circ$.", Z, given="ABCDA", key="DPC", aux="PA PB", ticks="PD PC DC", ang="A:BP=75°"))
+# ---- end of the figure pass ----
 book.write()

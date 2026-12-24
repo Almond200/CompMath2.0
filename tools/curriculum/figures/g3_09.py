@@ -472,4 +472,33 @@ seg(f, 0, 25); seg(f, 0, 25 * E(math.degrees(tA))); seg(f, B, C)
 circ(f, O1, 5 * sqrt(3), "key"); circ(f, O2, 7 * sqrt(3), "key2"); circ(f, 0, sqrt(140), "aux"); seg(f, X, Y)
 names(f, ((A, "A", 225), (B, "B", -90), (C, "C", 150), (X, "X", -30), (Y, "Y", 150))); keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"O": O, "P": (1.0, 0.0), "Q": (2.0, 0.0), "Q′": (4.5, 0.0), "P′": (9.0, 0.0)}
+keep(draw("c-fixed", "The ray from O with P, Q inside the circle of radius 3 and their images", "$P$ is nearer to $O$ than $Q$, and $P'$ is farther than $Q'$.", Z, key="O-P′", circ=[("O", 3, "aux")], at={k: -90 for k in Z}))
+Z = {"O": O, "C": (5.0, 0.0), "D": (5 / 16, 0.0)}
+keep(draw("c-center", "The unit circle about O, the circle with center (5, 0) and radius 3 and its small image", "The image (blue) has center $\\left(\\frac5{16},0\\right)$ and radius $\\frac3{16}$.", Z, aux="OC", circ=[("O", 1, "aux"), ("C", 3, g), ("D", 3 / 16, "key")], names={"D": "", "C": ""}, at={"O": 180}))
+Z = {"O": O, "a": (2.0, 5.2), "b": (2.0, -5.2), "H": (2.0, 0.0), "T": (8.0, 0.0), "C": (4.0, 0.0)}
+keep(draw("c-line", "The line at distance 2 from O and its image, the circle through O with diameter 8", "The nearest point of the line goes to the far end of the diameter, $8$ from $O$.", Z, given="ab", aux="OT", circ=[("O", 4, "aux"), ("C", 4, "key")], right="H:Ta", lens="OH=2", names={"C": "", "H": "", "T": ""}, hide="a b", at={"O": 180}))
+Z = {"O": O, "M": (1.0, 0.0), "T": (2.0, 0.0), "a": (.5, 1.4), "b": (.5, -1.4), "H": (.5, 0.0)}
+keep(draw("c-side", "The circle about 1 through O with its image, the line at 1/2", "The circle goes to the line. Its center $1$ stays, so the inside goes to the right of the line.", Z, aux="OT", key="ab", circ=[("O", 1, "aux"), ("M", 1, g)], names={"M": "1", "T": "2", "H": ""}, hide="a b", at={"O": 180, "M": -50, "T": 0}))
+Z = {"O": O, "a": (1.0, 2.6), "b": (1.0, -2.6), "c": (2.0, 2.6), "d": (2.0, -2.6)}
+keep(draw("c-par", "Two circles touching at O from one side and their images, two parallel lines", "The larger circle gives the nearer line.", Z, key="ab", key2="cd", circ=[((1.0, 0.0), 1, "key2"), ((2.0, 0.0), 2, "key")], hide="a b c d", at={"O": 180}))
+Z = {"P": (-1.0, 1.0), "Q": (1.0, 1.0), "R": (0.0, .25), "S": (0.0, 7 / 12), "a": (-2.2, 0.0), "b": (2.2, 0.0)}; assert near(dist(Z["P"], Z["R"]), 1.25) and near(dist(Z["P"], Z["S"]), 13 / 12)
+keep(draw("c-two", "Two unit circles, the circle of radius 1/4 between them, the small circle of radius 1/12 and the line touching all three", "The small circle and the line each touch the three circles.", Z, key="ab", circ=[("P", 1, g), ("Q", 1, g), ("R", .25, g), ("S", 1 / 12, "key")], hide="P Q R S a b"))
+Z = {"O": O, "C": (3.0, 0.0), "D": (-3.0, 0.0)}
+keep(draw("c-neg", "The circle with center (3, 0) and radius 5 around O and its image with center (-3, 0)", "$O$ is inside, and the image (blue) is the half-turn of the circle.", Z, aux="DC", circ=[("O", 4, "aux"), ("C", 5, g), ("D", 5, "key")], names={"C": "3", "D": "−3"}, at={"O": -90, "C": -60, "D": -120}))
+Z = {"O": O, "C": (10.0, 0.0), "D": (2.5, 0.0)}; Z["T"] = [t for t in tangents(O, Z["C"], 6) if t[1] > 0][0]
+keep(draw("c-hom", "The circle with center (10, 0) and radius 6 and its image with a common tangent from O", "The image (blue) is the circle shrunk to a quarter toward $O$.", Z, given="OC", aux="OT", circ=[("O", 4, "aux"), ("C", 6, g), ("D", 1.5, "key")], names={"D": "", "C": "", "T": ""}, at={"O": 180}))
+R = math.sqrt(24); X = (.2, R / 5); assert near(dist(X, O), 1) and near(dist(X, (5.0, 0.0)), R)
+Z = {"O": O, "C": (5.0, 0.0), "X": X}
+keep(draw("c-orth", "The unit circle and the circle with center (5, 0) that crosses it at right angles", "The radii to the crossing point $X$ are perpendicular.", Z, given="OC", key="OX", key2="XC", circ=[("O", 1, "aux"), ("C", R, g)], right="X:OC", names={"C": ""}, at={"O": 200, "X": 100}))
+Z = {"A": mul(deg(160), 2), "C": mul(deg(85), 2), "B": mul(deg(10), 2), "D": mul(deg(250), 2)}
+keep(draw("c-ptol", "Four points on a circle in the order A, C, B, D with the diagonals AB and CD", "In the order $A,C,B,D$ the diagonals are $AB$ and $CD$.", Z, given="ACBDA", key="AB CD", circ=[(O, 2, g)]))
+# ---- end of the figure pass ----
 gallery.write()

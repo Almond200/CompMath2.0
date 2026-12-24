@@ -791,4 +791,32 @@ for p, q in zip(water, water[1:] + water[:1]): s3(f, vw, p, q, "key")
 lab(f, vw, ((tr(A3(0, 0, 0)), "A", -90), (tr(A3(1, 0, 0)), "B", 0), (tr(A3(0, 1, 1)), "C", 180), (tr(A3(1, 1, 1)), "D", 90))); keep(f)
 
 assert not ERR, "\n".join(ERR)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+f3 = lambda p: cube(p, .5, 35); R = s / 2; cir = [f3((R * math.cos(t / 40 * math.pi), R * math.sin(t / 40 * math.pi), 0)) for t in range(81)]; w = lambda a: f3((R * math.cos(math.radians(a)), R * math.sin(math.radians(a)), 0.0))
+Z = {"A": f3((0, 0, .5)), "B": f3((0, 0, -.5)), "M": O, "C": w(195), "D": w(330)}
+keep(draw("c-open", "The edge AB with C and D on the circle about its midpoint M", "$C$ and $D$ are on the circle of radius $\\frac{\\sqrt3}2$ about $M$.", Z, given="AB AC BC AD BD", key="CD", aux="MC MD", curves=[(cir, "aux")], at={"M": 150}))
+ax = lambda p: octant(p, .5, .38); Z = {"A": O, "B": ax((4, 0, 0)), "C": ax((0, 3, 0)), "D": ax((1, 2, 2)), "D′": ax((1, 2, -2)), "H": ax((1, 2, 0))}
+keep(draw("c-flip", "The base ABC with D above it and its mirror image D' below", "$D$ and $D'$ are mirror images in the plane of $ABC$.", Z, given="ABCA", key="DA DB DC", key2="D′-A D′-B D′-C", aux="D-D′", names={"H": ""}))
+Z = {"A": ax((0, 0, 0)), "B": ax((8, 0, 0)), "C": ax((0, 6, 0)), "D": ax((4, 3, 5)), "O": ax((4, 3, 0))}
+keep(draw("c-r2", "The right triangle ABC with D above the midpoint O of its hypotenuse", "$D$ is above the midpoint $O$ of the hypotenuse, and $OB=5$.", Z, given="ABCA", key="DA DB DC", aux="DO OA", lens="OB=5"))
+Z = {"A": O, "B": (3.0, 0.0), "D": (3.0, 4.0), "C": (0.0, 4.0)}
+keep(draw("c-acute", "The 3 by 4 rectangle with its diagonals AD and BC of length 5", "All six distances occur in a flat rectangle.", Z, given="ABDCA", key="AD BC", lens="AB=3; BD=4; AD=5"))
+V = ngon(3, 2, 90); Z = {**dict(zip("BCD", V)), "A": O}
+keep(draw("c-proj", "The regular tetrahedron seen from above, with three faces projecting to thirds of the base", "Seen from above, the three upper faces cover the base, a third each.", Z, given="BCDB", key="AB AC AD", fill="ACD", names={"A": "A"}, at={"A": 40}))
+h = .6; e = lambda c, r, y, a, b: [(c + r * math.cos(math.radians(t)), y + .22 * r * math.sin(math.radians(t))) for t in range(a, b + 1, 5)]; rh = math.sqrt(1 - h * h); cx = 2.6
+Z = {"a": (cx - 1, 1.0), "b": (cx - 1, 0.0), "c": (cx + 1, 0.0), "d": (cx + 1, 1.0), "T": (cx, 0.0)}
+keep(draw("c-cav", "A hemisphere and a cylinder with a cone removed, cut at the same height", "At the height $h$ the disk and the ring between the red circles have the same area.", Z, given="ab cd", aux="aTd", curves=[(arcp(O, 1, 0, 180), g), (e(0, 1, 0, 180, 360), g), (e(0, 1, 0, 0, 180), "aux"), (e(0, rh, h, 0, 360), "key2"), (e(cx, 1, 1, 0, 360), g), (e(cx, 1, 0, 180, 360), g), (e(cx, 1, 0, 0, 180), "aux"), (e(cx, 1, h, 0, 360), "key2"), (e(cx, h, h, 0, 360), "key2")], hide="a b c d T"))
+A1, A2 = ngon(4, r2, 45), ngon(4, r2, 0); hu = sorted((mid(p, q) for p in A1 for q in A2 if near(dist(mid(p, q), O), 1 / (2 * math.sin(math.radians(22.5))))), key=lambda p: math.atan2(p[1], p[0])); assert len(hu) == 8 and near(dist(hu[0], hu[1]), 1)
+Z = {**dict(zip("abcd", A1)), **dict(zip("efgh", A2)), **{"m%d" % i: p for i, p in enumerate(hu)}}
+keep(draw("c-mid", "The two squares seen from above with the regular octagon of the middle section", "Seen from above. The octagon has side $1$.", Z, given="abcda", aux="efghe", key="-".join("m%d" % i for i in range(8)) + "-m0", fill="-".join("m%d" % i for i in range(8)), hide=" ".join(Z)))
+A1, A2 = ngon(3, 2, 90), ngon(3, 2, 30); hu = sorted({(round(p[0], 9), round(p[1], 9)) for p in (mid(a, b) for a in A1 for b in A2) if near(dist(p, O), s)}, key=lambda p: math.atan2(p[1], p[0])); assert len(hu) == 6 and near(dist(hu[0], hu[1]), s)
+Z = {**dict(zip("abc", A1)), **dict(zip("efg", A2)), **{"m%d" % i: p for i, p in enumerate(hu)}}
+keep(draw("c-twist", "The two triangles seen from above with the regular hexagon of the middle section", "Seen from above. The middle section is a regular hexagon.", Z, given="abca", aux="efge", key="-".join("m%d" % i for i in range(6)) + "-m0", fill="-".join("m%d" % i for i in range(6)), hide=" ".join(Z)))
+# ---- end of the figure pass ----
 gallery.write()

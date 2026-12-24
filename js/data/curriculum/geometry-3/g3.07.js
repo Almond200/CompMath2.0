@@ -439,7 +439,9 @@ Chapter G3.8 uses complex numbers, which carry the metric with every point but m
       answer: "D",
       q: String.raw`Which of these combinations names a point that does not depend on the choice of origin?`,
       choices: [String.raw`$A+B$`, String.raw`$2A-B+C$`, String.raw`$\tfrac12(A+B)-C$`, String.raw`$3A-2B$`],
-      solution: String.raw`$3A-2B$, whose coefficients add to $1$. It is the point on line $AB$ with $A$ between $B$ and it and $AP=2AB$. The first two totals are $2$, so moving the origin moves the answer. The third has total $0$: it is the vector from $C$ to the midpoint of $AB$, not a point.`
+      solution: String.raw`$3A-2B$, whose coefficients add to $1$ ({{ref:fig:c-sum}}). It is the point on line $AB$ with $A$ between $B$ and it and $AP=2AB$. The first two totals are $2$, so moving the origin moves the answer. The third has total $0$: it is the vector from $C$ to the midpoint of $AB$, not a point.
+
+{{fig:c-sum}}`
     },
     "e-stewart": {
       kind: "example",
@@ -680,7 +682,9 @@ This agrees with $BD=c\cos B$ and $DC=b\cos C$ from the law of cosines, and it i
       answer: "A",
       q: String.raw`What is the equation of the tangent to the circumcircle at $A$?`,
       choices: [String.raw`$b^2z+c^2y=0$`, String.raw`$b^2y+c^2z=0$`, String.raw`$by=cz$`, String.raw`$y+z=0$`],
-      solution: String.raw`The tangent is the line through $A$ and $(0:m:n)$ with $b^2n+c^2m=0$, for instance $m=b^2$, $n=-c^2$. The line through $A$ and $(0:m:n)$ is $ny=mz$, which here is $-c^2y=b^2z$, that is, $b^2z+c^2y=0$. It meets $BC$ outside the segment, as a tangent must.`
+      solution: String.raw`The tangent is the line through $A$ and $(0:m:n)$ with $b^2n+c^2m=0$, for instance $m=b^2$, $n=-c^2$ ({{ref:fig:c-tangent}}). The line through $A$ and $(0:m:n)$ is $ny=mz$, which here is $-c^2y=b^2z$, that is, $b^2z+c^2y=0$. It meets $BC$ outside the segment, as a tangent must.
+
+{{fig:c-tangent}}`
     },
     "e-median": {
       kind: "example",
@@ -890,11 +894,13 @@ The metric fact still has a job: it says the triangle exists. A point with posit
       kind: "example",
       title: String.raw`One answer kept, one lost`,
       problem: String.raw`Points $D$, $E$, $F$ are on sides $BC$, $CA$, $AB$ of triangle $ABC$ with $BD=\tfrac13BC$, $CE=\tfrac13CA$ and $AF=\tfrac13AB$. Find $[DEF]/[ABC]$. Is the ratio $DE/EF$ the same for every triangle?`,
-      solution: String.raw`In weights, $D=(0,\tfrac23,\tfrac13)$, $E=(\tfrac13,0,\tfrac23)$ and $F=(\tfrac23,\tfrac13,0)$. By {{ref:area-det}},
+      solution: String.raw`In weights, $D=(0,\tfrac23,\tfrac13)$, $E=(\tfrac13,0,\tfrac23)$ and $F=(\tfrac23,\tfrac13,0)$ ({{ref:fig:e-stretch}}). By {{ref:area-det}},
 $$\frac{[DEF]}{[ABC]}=\frac1{27}\det\begin{pmatrix}0&2&1\\1&0&2\\2&1&0\end{pmatrix}=\frac9{27}=\frac13.$$
 This is an area ratio, so it is the same in every triangle.
 
-The ratio $DE/EF$ compares lengths in two directions, and it changes. In an equilateral triangle, a rotation by $120^\circ$ about the center permutes $D$, $E$, $F$, so $DE=EF$. In the right triangle $B=(0,0)$, $C=(3,0)$, $A=(0,3)$, the points are $D=(1,0)$, $E=(2,1)$, $F=(0,2)$, and $DE=\sqrt2$ while $EF=\sqrt5$. The two triangles are affine images of each other.`
+The ratio $DE/EF$ compares lengths in two directions, and it changes. In an equilateral triangle, a rotation by $120^\circ$ about the center permutes $D$, $E$, $F$, so $DE=EF$. In the right triangle $B=(0,0)$, $C=(3,0)$, $A=(0,3)$, the points are $D=(1,0)$, $E=(2,1)$, $F=(0,2)$, and $DE=\sqrt2$ while $EF=\sqrt5$. The two triangles are affine images of each other.
+
+{{fig:e-stretch}}`
     },
     "c-stretch": {
       kind: "checkpoint",
@@ -947,13 +953,15 @@ and $m+n=\boxed{484}$ ({{ref:fig:aime04}}).
       kind: "example",
       title: String.raw`The distance from a vertex to the incenter`,
       problem: String.raw`Triangle $ABC$ has $AB=13$, $BC=14$ and $CA=15$. Find $AI$, where $I$ is the incenter.`,
-      solution: String.raw`__Weighted.__ $I=\tfrac1{2s}(aA+bB+cC)$. By {{ref:zero-sum}} with $Q=A$,
+      solution: String.raw`__Weighted.__ $I=\tfrac1{2s}(aA+bB+cC)$ ({{ref:fig:e-incenter}}). By {{ref:zero-sum}} with $Q=A$,
 $$\begin{aligned}AI^2&=\frac{bc^2+cb^2}{2s}-\frac{abc(a+b+c)}{4s^2}\\&=\frac{bc(b+c-a)}{2s}=\frac{bc(s-a)}s.\end{aligned}$$
 With $s=21$ this is $\tfrac{195\cdot7}{21}=65$.
 
 __Synthetic.__ The incircle touches $AB$ at a point $s-a=7$ from $A$, and the radius there is perpendicular to $AB$. The inradius is $r=\tfrac{[ABC]}s=\tfrac{84}{21}=4$. So $AI^2=7^2+4^2=65$.
 
-Both give $AI=\sqrt{65}$. The weighted route gives the general formula at no extra cost. The synthetic route is shorter here because the tangent lengths and the inradius are easy to find.`
+Both give $AI=\sqrt{65}$. The weighted route gives the general formula at no extra cost. The synthetic route is shorter here because the tangent lengths and the inradius are easy to find.
+
+{{fig:e-incenter}}`
     },
     "c-choose": {
       kind: "checkpoint",

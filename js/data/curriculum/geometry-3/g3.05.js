@@ -366,14 +366,18 @@ Both triangles appear in {{ref:fig:branch}}: $A$ on the major arc gives the righ
       answer: "A",
       q: String.raw`How many triangles, up to congruence, have circumradius $5$, $BC=8$ and $CA=10$?`,
       choices: [String.raw`One`, String.raw`Two`, String.raw`None`, String.raw`Infinitely many`],
-      solution: String.raw`One. $CA=10$ is a diameter, so $\angle B=90^\circ$. Then $\angle A$ must be acute, and of the two angles with $\sin A=\tfrac45$ only one fits. The third side is $AB=6$. The two branches of $\sin A$ give two triangles only when the rest of the data allows both.`
+      solution: String.raw`One ({{ref:fig:c-branch}}). $CA=10$ is a diameter, so $\angle B=90^\circ$. Then $\angle A$ must be acute, and of the two angles with $\sin A=\tfrac45$ only one fits. The third side is $AB=6$. The two branches of $\sin A$ give two triangles only when the rest of the data allows both.
+
+{{fig:c-branch}}`
     },
     "c-closed": {
       kind: "checkpoint",
       answer: "B",
       q: String.raw`Three isosceles triangles $PA_1A_2$, $PA_2A_3$, $PA_3A_4$ have $PA_1=PA_2=PA_3=PA_4$ and base angles $40^\circ$, and they are placed side by side around $P$ without overlapping. Is $A_4=A_1$?`,
       choices: [String.raw`Yes, because the sine products of {{ref:cycle}} agree.`, String.raw`No, because the angles at $P$ add to $300^\circ$.`, String.raw`Yes, because all the lengths $PA_i$ are equal.`, String.raw`Only if $PA_1=3$.`],
-      solution: String.raw`No. Each triangle has angle $180^\circ-2\cdot40^\circ=100^\circ$ at $P$, so the three together cover $300^\circ$ and leave a gap of $60^\circ$ between $PA_4$ and $PA_1$. The sine products agree and the lengths match, but those conditions are only necessary.`
+      solution: String.raw`No ({{ref:fig:c-closed}}). Each triangle has angle $180^\circ-2\cdot40^\circ=100^\circ$ at $P$, so the three together cover $300^\circ$ and leave a gap of $60^\circ$ between $PA_4$ and $PA_1$. The sine products agree and the lengths match, but those conditions are only necessary.
+
+{{fig:c-closed}}`
     },
     "e-aime11": {
       kind: "example",
@@ -505,9 +509,11 @@ Squaring $40-24\cos A=40\sin A$ to remove the sine would have produced a quartic
       kind: "practice",
       answer: "9/25",
       problem: String.raw`A triangle $ABC$ has $AB=1$, $AC=4$ and $BC^2=\tfrac{25}2[ABC]$. Find the product of all possible values of $\tan\tfrac A2$.`,
-      solution: String.raw`Here $BC^2=17-8\cos A$ and $[ABC]=2\sin A$, so $17-8\cos A=25\sin A$. By {{ref:half}},
+      solution: String.raw`Here $BC^2=17-8\cos A$ and $[ABC]=2\sin A$, so $17-8\cos A=25\sin A$ ({{ref:fig:p-half}}). By {{ref:half}},
 $$17(1+t^2)-8(1-t^2)=50t,$$
-that is $25t^2-50t+9=0$. The roots are $\tfrac15$ and $\tfrac95$, both positive, so both triangles exist, and the product is $\tfrac9{25}$.`
+that is $25t^2-50t+9=0$. The roots are $\tfrac15$ and $\tfrac95$, both positive, so both triangles exist, and the product is $\tfrac9{25}$.
+
+{{fig:p-half}}`
     },
     "p-elim": {
       kind: "practice",
@@ -581,7 +587,9 @@ and the three lines are parallel ({{ref:fig:parallel}}). A product of $1$ does n
       answer: "B",
       q: String.raw`Points $D$, $E$, $F$ are on lines $BC$, $CA$, $AB$, with signed ratios $\frac{BD}{DC}=2$ and $\frac{CE}{EA}=-\frac13$. Lines $AD$, $BE$, $CF$ pass through one point. Where is $F$ on line $AB$?`,
       choices: [String.raw`Between $A$ and $B$`, String.raw`Beyond $B$`, String.raw`Beyond $A$`, String.raw`It could be on either side of $A$.`],
-      solution: String.raw`Beyond $B$. By {{ref:ceva}} the product of the three signed ratios is $1$, so $\tfrac{AF}{FB}=-\tfrac32$. The negative sign puts $F$ outside segment $AB$, and $|AF|>|FB|$ puts it on the side of $B$. In fact $AF=3\,AB$ and $BF=2\,AB$.`
+      solution: String.raw`Beyond $B$ ({{ref:fig:c-test}}). By {{ref:ceva}} the product of the three signed ratios is $1$, so $\tfrac{AF}{FB}=-\tfrac32$. The negative sign puts $F$ outside segment $AB$, and $|AF|>|FB|$ puts it on the side of $B$. In fact $AF=3\,AB$ and $BF=2\,AB$.
+
+{{fig:c-test}}`
     },
     "e-bisect": {
       kind: "example",
@@ -669,7 +677,9 @@ The largest area is $6\sqrt3$, attained by the triangle with $B=90^\circ$ ({{ref
       answer: "C",
       q: String.raw`Over all triangles with $AB=1$ and $AC=2$, what is the largest possible $\angle A$?`,
       choices: [String.raw`$120^\circ$`, String.raw`$150^\circ$`, String.raw`There is none: $\angle A$ can be as close to $180^\circ$ as we like, but $180^\circ$ is a degenerate triangle.`, String.raw`$90^\circ$`],
-      solution: String.raw`Choice C. Every angle $0^\circ<A<180^\circ$ gives a triangle with these two sides, and $BC^2=5-4\cos A$ grows toward $9$. At $A=180^\circ$ the points are collinear with $BC=3$. The feasible interval is open at that end, so there is a supremum but no maximum.`
+      solution: String.raw`Choice C ({{ref:fig:c-attain}}). Every angle $0^\circ<A<180^\circ$ gives a triangle with these two sides, and $BC^2=5-4\cos A$ grows toward $9$. At $A=180^\circ$ the points are collinear with $BC=3$. The feasible interval is open at that end, so there is a supremum but no maximum.
+
+{{fig:c-attain}}`
     },
     "e-aime14": {
       kind: "example",
@@ -750,7 +760,9 @@ In triangle $BCD$, $\angle BCD=165^\circ$ and $BD^2=x^2+y^2-2xy\cos165^\circ$, w
       answer: "A",
       q: String.raw`A walker takes steps of length $1$ and turns $50^\circ$ to the left after each step. Which statement is true?`,
       choices: [String.raw`The walker first returns to the start after $36$ steps.`, String.raw`The walker never returns, because $50$ does not divide $360$.`, String.raw`The walker returns after $8$ steps, when the turns pass $360^\circ$.`, String.raw`The walker returns after $7$ steps, the nearest whole number to $\tfrac{360}{50}$.`],
-      solution: String.raw`Choice A. The steps point at $0^\circ,50^\circ,100^\circ,\dots$, so by {{ref:closure}} the walker is back after $n$ steps exactly when $\sum_{k=0}^{n-1}\cos50k^\circ$ and $\sum_{k=0}^{n-1}\sin50k^\circ$ are both $0$. These are the coordinates of a sum of unit vectors whose directions advance by $50^\circ$, and such a sum is $0$ exactly when the directions spread evenly around the circle, that is, when $50n$ is a multiple of $360$. The least such $n$ is $36$, after $1800^\circ$ of turning. After $8$ steps the turns have passed $360^\circ$, but the steps do not balance.`
+      solution: String.raw`Choice A ({{ref:fig:c-drift}}). The steps point at $0^\circ,50^\circ,100^\circ,\dots$, so by {{ref:closure}} the walker is back after $n$ steps exactly when $\sum_{k=0}^{n-1}\cos50k^\circ$ and $\sum_{k=0}^{n-1}\sin50k^\circ$ are both $0$. These are the coordinates of a sum of unit vectors whose directions advance by $50^\circ$, and such a sum is $0$ exactly when the directions spread evenly around the circle, that is, when $50n$ is a multiple of $360$. The least such $n$ is $36$, after $1800^\circ$ of turning. After $8$ steps the turns have passed $360^\circ$, but the steps do not balance.
+
+{{fig:c-drift}}`
     },
     "p-chord": {
       kind: "practice",
@@ -830,7 +842,9 @@ There are two possible areas, and their sum is $\tfrac{132\sqrt3}4=\boxed{33\sqr
       answer: "D",
       q: String.raw`Which list, in order around the hexagon, can be the side lengths of an equiangular hexagon?`,
       choices: [String.raw`$1,1,1,2,2,2$`, String.raw`$1,2,3,1,2,4$`, String.raw`$3,1,1,1,1,2$`, String.raw`$1,2,1,2,1,2$`],
-      solution: String.raw`The last list. The edges close up exactly when $a_1+a_2=a_4+a_5$ and $a_2+a_3=a_5+a_6$. For $1,2,1,2,1,2$ both sides are $3$ each time. The first list fails at once, since $1+1\ne2+2$; the second has $1+2=1+2$ but $2+3\ne2+4$; the third has $3+1\ne1+1$. The first and last lists contain the same six lengths, so the order decides whether the path closes at equal angles.`
+      solution: String.raw`The last list ({{ref:fig:c-order}}). The edges close up exactly when $a_1+a_2=a_4+a_5$ and $a_2+a_3=a_5+a_6$. For $1,2,1,2,1,2$ both sides are $3$ each time. The first list fails at once, since $1+1\ne2+2$; the second has $1+2=1+2$ but $2+3\ne2+4$; the third has $3+1\ne1+1$. The first and last lists contain the same six lengths, so the order decides whether the path closes at equal angles.
+
+{{fig:c-order}}`
     },
     "p-equi": {
       kind: "practice",
@@ -885,7 +899,9 @@ The negative ratio puts $D$ beyond $C$ ({{ref:fig:rsign}}).
       problem: String.raw`A triangle has sides $5$, $5$, $6$, and $A$ is the angle opposite the side $6$. Find $t=\tan\tfrac A2$ by writing the law of cosines with $\cos A=\tfrac{1-t^2}{1+t^2}$.`,
       solution: String.raw`The law of cosines gives
 $$36=50-50\cdot\frac{1-t^2}{1+t^2}.$$
-So $\tfrac{1-t^2}{1+t^2}=\tfrac7{25}$, which gives $32t^2=18$ and $t=\tfrac34$, the positive root since $\tfrac A2$ is acute. As a check, the altitude to the side $6$ splits the triangle into two $3$-$4$-$5$ right triangles, and $\tan\tfrac A2=\tfrac34$.`
+So $\tfrac{1-t^2}{1+t^2}=\tfrac7{25}$, which gives $32t^2=18$ and $t=\tfrac34$, the positive root since $\tfrac A2$ is acute ({{ref:fig:r-tsub}}). As a check, the altitude to the side $6$ splits the triangle into two $3$-$4$-$5$ right triangles, and $\tan\tfrac A2=\tfrac34$.
+
+{{fig:r-tsub}}`
     },
     "r-close": {
       kind: "practice",

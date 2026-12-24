@@ -397,4 +397,39 @@ assert close(dist(Do,Eo)+dist(Eo,Fo)+dist(Fo,Do),1344/65)
 gallery.draw('perimeter','The orthic triangle of the 13, 14, 15 triangle','$D$, $E$, $F$ are the feet of the altitudes of the triangle with sides $13$, $14$, $15$. The perimeter of $DEF$ is $\\frac{1344}{65}$.',
      dict(A=Ao,B=Bo,C=Co,D=Do,E=Eo,F=Fo),'ABCA','DEFD','','AD BE CF',width=330,prefs={'D':-90})
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"D": (-3.0, 0.0), "B": O, "C": (6.0, 0.0)}
+keep(draw("c-weight", "The number line with D = -3, B = 0 and C = 6", "$[BD]=-3$ and $[DC]=9$ point in opposite directions.", Z, given="DC", key="DB", lens="DB=3; BC=6", at={k: -90 for k in "DBC"}))
+T = {"A": (1.6, 3.0), "B": O, "C": (3.4, 0.0)}; Z = dict(T); Z["P"] = add(T["A"], mul(sub(T["B"], T["C"]), 1.5))
+keep(draw("c-pair", "Triangle ABC with P on the parallel to BC through A", "$P-A=\\frac32(B-C)$, so $AP$ is parallel to $BC$.", Z, given="ABCA", key="AP"))
+T = tri(15, 13, 12); Z = {**T, "I": incen(T["A"], T["B"], T["C"])}; rr = pdist(Z["I"], T["B"], T["C"])
+keep(draw("c-in", "The triangle with sides 15, 13, 12 cut into three triangles from its incenter", "Three triangles with the same height $r$.", Z, given="ABCA", key="IA IB IC", fill="IBC", circ=[("I", rr, "aux")], lens="BC=15; CA=13; AB=12"))
+def iso(u, k): h = math.sqrt(1 - u * u); T = {"A": (0.0, k * h), "B": (-k * u, 0.0), "C": (k * u, 0.0)}; I = incen(T["A"], T["B"], T["C"]); Q = circum(T["A"], T["B"], T["C"]); return {**T, "I": I, "O": Q}, dist(Q, T["A"]), I[1]
+q = 3 / (3 + math.sqrt(34)); u = (1 + math.sqrt(1 - 2 * q)) / 2; Z, R, r = iso(u, (3 + math.sqrt(34)) * 2 * math.sqrt(1 - u * u)); assert near(r, 3) and near(dist(Z["O"], Z["I"]), 5)
+keep(draw("e-center", "The isosceles triangle with inradius 3 and OI = 5 in its two circles", "An isosceles triangle with $r=3$ and $OI=5$.", Z, given="ABCA", key="OI", circ=[("O", R, "aux"), ("I", r, "key2")], lens="OI=5"))
+Z, R, r = iso(.6, 8); assert near(R, 5) and near(r, 2.4) and near(dist(Z["O"], Z["I"]), 1)
+keep(draw("p-radii", "The isosceles triangle with inradius 12/5 and circumradius 5", "The isosceles triangle with $r=\\frac{12}5$ and $R=5$.", Z, given="ABCA", key="OI", circ=[("O", R, "aux"), ("I", r, "key2")], names={"O": "O", "I": "I"}, at={"O": -20, "I": 20}))
+T = {"A": (1.7, 4.4), "B": O, "C": (5.6, 0.0)}; H = orth(T["A"], T["B"], T["C"]); Q = circum(T["A"], T["B"], T["C"]); R = dist(Q, T["A"]); Z = {**T, "H": H, "O": Q, "N": mid(H, Q), "X": mid(H, T["A"])}
+keep(draw("c-half", "The circumcircle and its half-size copy from H centered at the midpoint of OH", "$O$ goes to the midpoint $N$ of $OH$.", Z, given="ABCA", key="HO", circ=[("O", R, g), ("N", R / 2, "key")], aux="HA", names={"X": ""}))
+Z = {**T, "O": Q, "D": mid(T["B"], T["C"]), "E": mid(T["C"], T["A"]), "F": mid(T["A"], T["B"])}
+keep(draw("c-quarter", "Triangle ABC with the medial triangle as the pedal triangle of O", "The feet from $O$ are the midpoints of the sides.", Z, given="ABCA", key="DEFD", aux="OD OE OF", right="D:OC E:OA F:OB", fill="DEF"))
+Z = {"A": O, "X": (4.0, 0.0), "B": (6.0, 0.0), "Y": (12.0, 0.0)}
+keep(draw("c-line", "The number line with A = 0, B = 6 and the two points 4 and 12", "$PA=2PB$ at $4$ and at $12$.", Z, given="AY", key="XB BY", lens="AX=4; XB=2; BY=6", names={"X": "4", "Y": "12"}, at={k: -90 for k in "AXBY"}))
+Z = {"B": (-5.0, 0.0), "C": (5.0, 0.0), "M": O, "P": (0.0, 4.0), "Q": mul(deg(35), 4)}
+keep(draw("p-median", "The circle of radius 4 about the midpoint M of BC with its top point P", "$P$ is on the circle of radius $4$ about $M$. The top point is farthest from $BC$.", Z, given="BC", key="MP", aux="QM BQ CQ", circ=[("M", 4, "key")], lens="MP=4; BM=5; MC=5", names={"Q": ""}))
+d, v = math.sqrt(7), 3.0; Z = {"B": (-math.sqrt(27), 0.0), "C": (math.sqrt(27), 0.0), "D": (d, 0.0), "M": (0.0, -v)}; Z["A"] = add(Z["M"], mul(sub(Z["D"], Z["M"]), 9 / 4)); Q = circum(Z["B"], Z["C"], Z["M"]); assert near(dist(Q, Z["A"]), dist(Q, Z["B"])) and near(dist(Z["M"], Z["B"]), 6) and near(dist(Z["M"], Z["D"]), 4)
+keep(draw("c-arc", "Triangle ABC with the bisector AD meeting the circumcircle at M", "$MB=6$, $MD=4$ and $MA=9$.", Z, given="ABCA", key="AM", key2="MB", circ=[(Q, dist(Q, Z["A"]), g)], lens="MB=6; MD=4"))
+T = tri(7, 8, 6); Q = circum(T["A"], T["B"], T["C"]); Z = {**T, "D": (3.0, 0.0)}; Z["M"] = second(Z["D"], T["A"], Q); assert near(dist(Z["M"], Z["D"]), 2) and near(dist(Z["M"], T["A"]), 8)
+keep(draw("e-bisector", "Triangle ABC with sides 6, 8, 7 and the bisector AD meeting the circumcircle at M", "$BD=3$, $DC=4$ and $DM=2$ give $AD=6$.", Z, given="ABCA", key="AM", circ=[(Q, dist(Q, T["A"]), g)], lens="BD=3; DC=4; DM=2; AD=6"))
+T = {"A": (4.6, 4.0), "B": (3.0, 0.0), "C": (6.0, 0.0)}; Z = dict(T); Z["P"] = mul(add(add(mul(T["A"], 3), mul(T["B"], 4)), mul(T["C"], -2)), .2); Z["D"] = sub(mul(T["B"], 2), T["C"]); assert near(pdist(Z["P"], Z["A"], Z["D"]), 0)
+keep(draw("r-sign", "Triangle ABC with P outside and the line AP meeting BC beyond B at D", "$D$ is beyond $B$, and $DC$ is twice as long as $BD$.", Z, given="ABCA", key="AD", aux="DB", ticks="DB BC"))
+k = 4 / (2 * math.sqrt(16 * 1 * 11 * 4) / 15); T = tri(15 * k, 5 * k, 12 * k); Z = {**T, "D": foot(T["A"], T["B"], T["C"]), "E": foot(T["B"], T["C"], T["A"]), "F": foot(T["C"], T["A"], T["B"])}; assert near(dist(T["B"], Z["E"]), 12) and near(dist(T["C"], Z["F"]), 5)
+keep(draw("r-alt", "The triangle with altitudes 4, 12 and 5", "The triangle with altitudes $4$, $12$ and $5$. Two feet are outside.", Z, given="ABCA", key="AD BE CF", aux="AE AF", right="D:AC E:BA F:CA", lens="AD=4; BE=12; CF=5", names={"D": "", "E": "", "F": ""}))
+# ---- end of the figure pass ----
 gallery.write()

@@ -664,4 +664,28 @@ for k, e in enumerate(Es): seg(f, 0, e, "aux"); seg(f, Ds[k // 2], e, "aux"); se
 names(f, ((0, "A", 180), (B_, "B", -20), (C_, "C", 90), (Ds[0], "D₁", 0), (Ds[1], "D₂", 0)) + tuple((e, f"E{chr(0x2081 + k)}", math.degrees(cmath.phase(e))) for k, e in enumerate(Es)))
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"A": O, "B": (2.0, 0.0), "C": (1.0, 1.0)}
+keep(draw("c-order", "A = 0, B = 2 and C = 1 + i with the angle of 45 degrees at A", "From ray $AB$ to ray $AC$ the turn is $45^\\circ$, and back it is $-45^\\circ$.", Z, given="AB", key="AC", ang="A:BC=45°", lens="AC=√2; AB=2", at={"A": 200}))
+p = mul(deg(75), 1); Z = {"O": O, "A": deg(160), "B": deg(40)}; Z["P"] = lerp(Z["A"], Z["B"], .35)
+keep(draw("c-conj", "The unit circle with the chord AB and the point P strictly inside it", "$|a|=|b|=1$, but $|p|<1$.", Z, given="AB", key="OP", aux="OA OB", circ=[("O", 1, g)]))
+Z = {"A": deg(150), "B": deg(60), "C": deg(-5)}; Z["D"] = deg(215); u1 = sub(Z["B"], Z["A"]); u2 = sub(Z["C"], Z["D"]); assert near(u1[0] * u2[1] - u1[1] * u2[0], 0)
+keep(draw("c-par", "Two parallel chords AB and CD of the unit circle", "$AB\\parallel CD$ exactly when $ab=cd$.", Z, given="AB", key="CD", circ=[(O, 1, g)]))
+Z = {"O": O, "A": deg(160), "B": deg(50), "T": deg(-20)}
+keep(draw("c-off", "The unit circle with a, b and -a, and the right angle at B", "$A$ and $-a$ are the ends of a diameter, so the angle at $B$ is right.", Z, given="AB", key="BT", aux="AT", circ=[("O", 1, g)], right="B:AT", names={"T": "−a"}))
+Z = {"A": O, "B": (1.0, 0.0), "C": (2.0, 1.0), "D": (3.0, 1.0)}
+keep(draw("c-trans", "A = 0, B = 1, C = 2 + i and D = 3 + i with the parallel segments AB and CD", "$\\overrightarrow{AB}=\\overrightarrow{CD}$, so the map is a translation.", Z, given="AB CD", aux="AC BD", at={"A": -90, "B": -90}))
+Z = {"O": O, "P": mul(deg(50), 2), "Q": mul(deg(10), 2), "R": mul(deg(-10), 2), "a": mul(deg(30), 2.6), "b": (2.6, 0.0)}
+keep(draw("c-compose", "A point P reflected in the line at 30 degrees to Q and then in the real axis to R", "From $P$ to $Q$ to $R$: a turn of $60^\\circ$ clockwise.", Z, given="Oa Ob", key="OP OR", aux="PQR", ang="O:PR=60°", hide="a b", at={"Q": 0, "R": -60, "O": 180}))
+V = ngon(12, 2, 0); Z = {"p%d" % i: v for i, v in enumerate(V)}
+keep(draw("c-step", "The regular 12-gon with the triangle of the token's three vertices", "The token goes around the triangle $0,8,4$ four times.", Z, given="-".join("p%d" % i for i in range(12)) + "-p0", key="p0-p8-p4-p0", names={"p%d" % i: str(i) for i in range(12)}))
+Z = {"A": (-2.0, 0.0), "B": (2.0, 0.0), "O": O, "H": (1.5, 0.0), "a": (1.5, 2.2), "b": (1.5, -1.6), "P": (1.5, 1.4)}; assert near(dist(Z["P"], Z["A"]) ** 2 - dist(Z["P"], Z["B"]) ** 2, 12)
+keep(draw("c-route", "A and B with the origin O at their midpoint and the locus perpendicular to AB", "Drawn with $AB=4$. The locus is a line perpendicular to $AB$.", Z, given="AB", key="ab", aux="PA PB", right="H:Aa", names={"H": ""}, hide="a b"))
+# ---- end of the figure pass ----
 gallery.write()

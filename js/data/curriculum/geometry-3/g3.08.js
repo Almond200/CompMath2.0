@@ -423,7 +423,9 @@ Chapter G3.9 uses inversion, which turns circles through a point into lines, for
       answer: "B",
       q: String.raw`Take $A=0$, $B=2$ and $C=1+i$, so that $\dfrac{c-a}{b-a}=\dfrac{1+i}2$, with modulus $\tfrac{\sqrt2}2$ and angle $45^\circ$. What are the modulus and angle of $\dfrac{b-a}{c-a}$?`,
       choices: [String.raw`Modulus $\tfrac{\sqrt2}2$, angle $45^\circ$.`, String.raw`Modulus $\sqrt2$, angle $-45^\circ$.`, String.raw`Modulus $\sqrt2$, angle $45^\circ$.`, String.raw`Modulus $\tfrac{\sqrt2}2$, angle $-45^\circ$.`],
-      solution: String.raw`Modulus $\sqrt2$ and angle $-45^\circ$. Directly, $\dfrac2{1+i}=1-i$. In general the reciprocal inverts the modulus and negates the angle: it compares $AB$ with $AC$ and turns ray $AC$ back onto ray $AB$.`
+      solution: String.raw`Modulus $\sqrt2$ and angle $-45^\circ$ ({{ref:fig:c-order}}). Directly, $\dfrac2{1+i}=1-i$. In general the reciprocal inverts the modulus and negates the angle: it compares $AB$ with $AC$ and turns ray $AC$ back onto ray $AB$.
+
+{{fig:c-order}}`
     },
     "c-zero": {
       kind: "checkpoint",
@@ -549,7 +551,9 @@ So $k=\tfrac{23}8$ or $k=\tfrac{123}8$, with sum $\tfrac{73}4$, and $m+n=\boxed{
       answer: "B",
       q: String.raw`Points $a$ and $b$ are on the unit circle, and $p$ is a point of chord $AB$ strictly between $A$ and $B$. Which equation is always true?`,
       choices: [String.raw`$\bar p=1/p$`, String.raw`$\bar a=1/a$`, String.raw`$|p|=1$`, String.raw`$\overline{a+b}=1/(a+b)$`],
-      solution: String.raw`Only $\bar a=1/a$, because $a$ is on the circle. A point strictly inside a chord is inside the circle, so $|p|<1$ and $\bar p\ne1/p$. Also $\overline{a+b}=\tfrac1a+\tfrac1b=\tfrac{a+b}{ab}$, which is $1/(a+b)$ only if $|a+b|=1$. For $p$, the chord equation gives $\bar p=(a+b-p)/(ab)$.`
+      solution: String.raw`Only $\bar a=1/a$, because $a$ is on the circle ({{ref:fig:c-conj}}). A point strictly inside a chord is inside the circle, so $|p|<1$ and $\bar p\ne1/p$. Also $\overline{a+b}=\tfrac1a+\tfrac1b=\tfrac{a+b}{ab}$, which is $1/(a+b)$ only if $|a+b|=1$. For $p$, the chord equation gives $\bar p=(a+b-p)/(ab)$.
+
+{{fig:c-conj}}`
     },
     "e-chord": {
       kind: "example",
@@ -571,9 +575,11 @@ and the quotient is $3-2i$. The first crossing is inside the circle and the seco
       answer: "D",
       q: String.raw`$a$, $b$, $c$ are points of the unit circle. The chord through $C$ parallel to $AB$ meets the circle again at $D$. What is $d$?`,
       choices: [String.raw`$-\dfrac{ab}c$`, String.raw`$\dfrac c{ab}$`, String.raw`$abc$`, String.raw`$\dfrac{ab}c$`],
-      solution: String.raw`$d=\tfrac{ab}c$. The conjugate of $\tfrac{b-a}{d-c}$ is
+      solution: String.raw`$d=\tfrac{ab}c$ ({{ref:fig:c-par}}). The conjugate of $\tfrac{b-a}{d-c}$ is
 $$\frac{1/b-1/a}{1/d-1/c}=\frac{b-a}{d-c}\cdot\frac{cd}{ab},$$
-so the quotient is real exactly when $ab=cd$, and then {{ref:tests}} gives parallel lines. The value $-\tfrac{ab}c$ is the other end of the chord through $C$ perpendicular to $AB$.`
+so the quotient is real exactly when $ab=cd$, and then {{ref:tests}} gives parallel lines. The value $-\tfrac{ab}c$ is the other end of the chord through $C$ perpendicular to $AB$.
+
+{{fig:c-par}}`
     },
     "e-aime17": {
       kind: "example",
@@ -634,7 +640,9 @@ and the region has area $1600-400-200\pi=1200-200\pi\approx571.7$. The nearest i
       answer: "A",
       q: String.raw`Points $a$ and $b$ are on the unit circle, with $b\ne-a$. What is the foot of the perpendicular from $-a$ to line $AB$?`,
       choices: [String.raw`$b$`, String.raw`$a$`, String.raw`$\tfrac12(a+b)$`, String.raw`$\tfrac12(b-a)$`],
-      solution: String.raw`The foot is halfway between a point and its reflection. For $z=-a$, {{ref:reflect}} gives the reflection $a+b-ab\,\overline{(-a)}=a+b+b=a+2b$, so the foot is $\tfrac12(-a+a+2b)=b$. This is Thales' theorem: $-a$ is the other end of the diameter through $A$, so the angle at $B$ is a right angle.`
+      solution: String.raw`The foot is halfway between a point and its reflection ({{ref:fig:c-off}}). For $z=-a$, {{ref:reflect}} gives the reflection $a+b-ab\,\overline{(-a)}=a+b+b=a+2b$, so the foot is $\tfrac12(-a+a+2b)=b$. This is Thales' theorem: $-a$ is the other end of the diameter through $A$, so the angle at $B$ is a right angle.
+
+{{fig:c-off}}`
     },
     "e-cmimc16": {
       kind: "example",
@@ -742,7 +750,9 @@ Check both pairs: $s+u(a-s)=1+i+(-1+2i)(-1-i)=4$, and $s+u(b-s)=1+i+(-1+2i)(1-i)
       answer: "B",
       q: String.raw`For $A=0$, $B=1$, $C=2+i$ and $D=3+i$, what does the center formula $\dfrac{ad-bc}{a+d-b-c}$ give?`,
       choices: [String.raw`The center $0$.`, String.raw`Nothing: the denominator is $0$, and the map is the translation by $2+i$.`, String.raw`The center $1+\tfrac12i$.`, String.raw`A half turn about $\tfrac32+\tfrac12i$.`],
-      solution: String.raw`Here $a+d-b-c=3+i-1-2-i=0$, because $d-c=b-a$. The multiplier is $u=1$, so the map is the translation by $c-a=2+i$, which fixes no point. The formula fails exactly in this case, as {{ref:similarity}} says.`
+      solution: String.raw`Here $a+d-b-c=3+i-1-2-i=0$, because $d-c=b-a$ ({{ref:fig:c-trans}}). The multiplier is $u=1$, so the map is the translation by $c-a=2+i$, which fixes no point. The formula fails exactly in this case, as {{ref:similarity}} says.
+
+{{fig:c-trans}}`
     },
     "e-side": {
       kind: "example",
@@ -761,7 +771,9 @@ To choose, compute $\frac{c_1-a}{b-a}=\frac{2i}{2+2i}=\frac{1+i}2$, with positiv
       answer: "C",
       q: String.raw`The map $z\mapsto e^{i\pi/3}\bar z$ reflects in the line through $0$ at $30^\circ$. Apply it first, and then reflect in the real axis. What is the composite map?`,
       choices: [String.raw`A rotation by $60^\circ$ counterclockwise about $0$`, String.raw`A reflection in the line at $-30^\circ$`, String.raw`A rotation by $60^\circ$ clockwise about $0$`, String.raw`A rotation by $30^\circ$ clockwise about $0$`],
-      solution: String.raw`The composite is $z\mapsto\overline{e^{i\pi/3}\bar z}=e^{-i\pi/3}z$, a rotation by $60^\circ$ clockwise. The turn is twice the angle from the first mirror, at $30^\circ$, to the second, at $0^\circ$. In the opposite order the turn would be $60^\circ$ counterclockwise.`
+      solution: String.raw`The composite is $z\mapsto\overline{e^{i\pi/3}\bar z}=e^{-i\pi/3}z$, a rotation by $60^\circ$ clockwise ({{ref:fig:c-compose}}). The turn is twice the angle from the first mirror, at $30^\circ$, to the second, at $0^\circ$. In the opposite order the turn would be $60^\circ$ counterclockwise.
+
+{{fig:c-compose}}`
     },
     "e-amc25": {
       kind: "example",
@@ -861,7 +873,9 @@ So $m+n=\boxed{139}$ ({{ref:fig:gimy26}}).
       answer: "B",
       q: String.raw`A token starts at a vertex of a regular $12$-gon and makes $12$ moves, each $8$ vertices counterclockwise. Which vertices does it land on?`,
       choices: [String.raw`All $12$ vertices, once each.`, String.raw`$3$ vertices, four times each.`, String.raw`$4$ vertices, three times each.`, String.raw`$6$ vertices, twice each.`],
-      solution: String.raw`Three vertices, four times each. Since $\gcd(8,12)=4$, the number $\zeta^8$ is a primitive cube root of unity, so the token returns to its start every $3$ moves. In $12$ moves it goes around that equilateral triangle four times.`
+      solution: String.raw`Three vertices, four times each ({{ref:fig:c-step}}). Since $\gcd(8,12)=4$, the number $\zeta^8$ is a primitive cube root of unity, so the token returns to its start every $3$ moves. In $12$ moves it goes around that equilateral triangle four times.
+
+{{fig:c-step}}`
     },
     "e-amc22": {
       kind: "example",
@@ -943,7 +957,9 @@ The center origin would have left $p$ on a line not through $0$, with a linear t
       answer: "B",
       q: String.raw`$A$ and $B$ are fixed, and $P$ moves in the plane so that $PA^2-PB^2=12$. Which origin gives the shortest equation for $p$?`,
       choices: [String.raw`The point $A$`, String.raw`The midpoint of $AB$`, String.raw`The point $B$`, String.raw`All three give equations of the same length.`],
-      solution: String.raw`The midpoint. Put $b=m$ and $a=-m$. Then $PA^2-PB^2=|p+m|^2-|p-m|^2=4\operatorname{Re}(p\bar m)$, and the equation is $\operatorname{Re}(p\bar m)=3$, a line perpendicular to $AB$. With $A$ as origin it is $2\operatorname{Re}(p\bar b)-|b|^2=12$, which keeps an extra constant, and $B$ is no better.`
+      solution: String.raw`The midpoint ({{ref:fig:c-route}}). Put $b=m$ and $a=-m$. Then $PA^2-PB^2=|p+m|^2-|p-m|^2=4\operatorname{Re}(p\bar m)$, and the equation is $\operatorname{Re}(p\bar m)=3$, a line perpendicular to $AB$. With $A$ as origin it is $2\operatorname{Re}(p\bar b)-|b|^2=12$, which keeps an extra constant, and $B$ is no better.
+
+{{fig:c-route}}`
     },
     "p-diff": {
       kind: "practice",

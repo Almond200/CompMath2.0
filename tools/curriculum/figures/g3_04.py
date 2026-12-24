@@ -233,4 +233,61 @@ Ar,Br=(0,0),(1,0); Cr=add(Br,mul(deg(120),2)); assert close(dist(Ar,Cr),sqrt(3))
 draw('rturn','A turn of $120^\\circ$ at $B$','$AB=1$, $BC=2$, and $D$ is on the extension of $AB$. The turn from $AB$ to $BC$ is the exterior angle $DBC=120^\\circ$.',
      dict(A=Ar,B=Br,C=Cr,D=(1.8,0)),'ABC','AC','','BD',width=240,prefs={'A':200,'B':-90,'D':-90})
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def sim(A, B, C, D):
+    """The direct similarity taking A to C and B to D, and its fixed point."""
+    a, b, c, d = (complex(*p) for p in (A, B, C, D)); m = (d - c) / (b - a); S = (c - m * a) / (1 - m); f = lambda p: (lambda w: (w.real, w.imag))(m * complex(*p) + c - m * a); return f, (S.real, S.imag), m
+def cn(p): f = lambda v: ("%g" % round(v, 6)).replace("-", "−"); return "(%s, %s)" % (f(p[0]), f(p[1]))
+P4 = {"A": O, "B": (4.0, 0.0), "C": (1.0, 2.0), "D": (3.0, 6.0), "E": (2.0, 3.0)}; f, _, m = sim(*(P4[k] for k in "ABCD")); Z = {**P4, "E′": f(P4["E"])}; assert near(Z["E′"][0], -1) and near(Z["E′"][1], 5.5)
+keep(draw("e-map", "Triangle ABE and its image CDE' under the direct similarity", "Triangle $ABE$ (black) goes to triangle $CDE'$ (blue).", Z, given="ABEA", key="C-D-E′-C", axes=(-2, 5, -.8, 7)))
+P4 = {"A": (1.0, 1.0), "B": (3.0, 2.0), "C": O, "D": (-1.0, 3.0), "E": (2.0, 4.0)}; f, _, m = sim(*(P4[k] for k in "ABCD")); Z = {**P4, "E′": f(P4["E"])}; assert near(Z["E′"][0], -4) and near(Z["E′"][1], 2)
+keep(draw("p-image", "Triangle ABE and its image CDE' under the direct similarity", "Triangle $ABE$ goes to triangle $CDE'$, with $E'=(-4,2)$.", Z, given="ABEA", key="C-D-E′-C", axes=(-5, 4, -.8, 5), at={"C": -45}))
+P4 = {"A": O, "B": (4.0, 0.0), "C": (5.0, 2.0), "D": (5.0, 6.0)}; f, S_, m = sim(*(P4[k] for k in "ABCD")); assert near(S_[0], 1.5) and near(S_[1], 3.5); Z = {**P4, "S": S_, "X": (5.0, 0.0)}; c1, c2 = circum(Z["A"], Z["C"], Z["X"]), circum(Z["B"], Z["D"], Z["X"])
+keep(draw("p-locate", "The segments AB and CD with the two circles that meet at X and at the center S", "The two circles meet at $X$ and at $S=\\left(\\frac32,\\frac72\\right)$.", Z, given="AX CX", key="AB CD", aux="SA SC", circ=[(c1, dist(c1, Z["A"]), "key2"), (c2, dist(c2, Z["B"]), "key2")]))
+Z = {"S": O, "A": (3.0, 0.0), "C": mul(deg(60), 6), "B": mul(deg(-50), 4), "D": mul(deg(10), 8)}; assert near(dist(Z["A"], Z["C"]) + dist(Z["B"], Z["D"]), 7 * s)
+keep(draw("p-ratio", "The triangles SAC and SBD with right angles at A and B", "The two triangles are similar, with $60^\\circ$ at $S$ and right angles at $A$ and $B$.", Z, given="SA SB", aux="SC SD", key="AC BD", ang="S:AC S:BD", right="A:SC B:SD", lens="SA=3; SB=4"))
+def homo(nm, pts, title, cap, **k):
+    f, S_, m = sim(*(pts[q] for q in "ABCD")); assert abs(m + 2) < 1e-9; return nm, title, cap, {**pts, "H": S_}
+a_ = homo("p-parallel", {"A": O, "B": (3.0, 0.0), "C": (2.0, 4.0), "D": (-4.0, 4.0)}, "The segments AB and CD with AC and BD meeting at H", "The homothety with ratio $-2$: $HC=2HA$ and $HD=2HB$.")
+keep(draw("p-parallel", a_[1], a_[2], a_[3], given="AB", key="CD", aux="AC BD"))
+a_ = homo("p-homcenter", {"A": O, "B": (2.0, 0.0), "C": (3.0, 3.0), "D": (-1.0, 3.0)}, "The segments AB and CD with AC and BD meeting at H = (1, 1)", "The homothety with ratio $-2$ about $H=(1,1)$.")
+keep(draw("p-homcenter", a_[1], a_[2], a_[3], given="AB", key="CD", aux="AC BD"))
+Z = {"A": O, "B": (2.0, 0.0), "C": (3.0, 1.0), "D": (3.0, 3.0), "S": (1.0, 2.0), "T": (3.0, 0.0)}; f, S_, m = sim(*(Z[k] for k in "ABCD")); assert near(S_[0], 1) and near(S_[1], 2)
+keep(draw("p-twocenters", "The segments AB and CD with the center S = (1, 2) and the other candidate (3, 0)", "$S=(1,2)$: both $\\angle ASC$ and $\\angle BSD$ are right.", Z, given="AB", key="CD", aux="SA SC SB SD", right="S:AC S:BD", names={"T": "(3, 0)"}, at={"T": -90}))
+Z = {"P": O, "Q": (2.0, 0.0), "Z": (1.0, -1 / s), "R": (1.0, -s)}; assert near(angle_at(Z["Z"], Z["P"], Z["R"]), 120)
+keep(draw("p-compose1", "The centers P = (0, 0), Q = (2, 0) and the center Z of the composition", "$P$ stays and then goes to $R=(1,-\\sqrt3)$. The turn about $Z$ is $120^\\circ$.", Z, given="PQ", key="ZP ZR", aux="PRQ", ang="Z:PR=120°", names={"P": "P", "Q": "Q"}))
+p0 = (5.0, 5.0); h1, h2 = (1.0, 2.0), (4.0, -1.0); q_ = [p0]
+for c_ in (h1, h2, h1, h2): q_.append(sub(mul(c_, 2), q_[-1]))
+assert q_[-1] == (17.0, -7.0); Z = {"X": q_[0], "a": q_[1], "b": q_[2], "c": q_[3], "Y": q_[4], "P": h1, "Q": h2}
+keep(draw("p-halfturns", "The path of (5, 5) under the two half-turns applied twice, ending at (17, -7)", "Half-turns about $P$, $Q$, $P$, $Q$. Each pair moves the point by $(6,-6)$.", Z, aux="XabcY", key="XbY", names={"a": "", "b": "", "c": "", "X": "(5, 5)", "Y": "(17, −7)"}, at={"X": 60, "Y": -60}))
+Z = {"P": O, "Q": (2.0, 0.0), "U": (1.0, -1.0), "V": (1.0, 1.0)}
+keep(draw("p-order", "The centers P and Q of the quarter turns and the centers (1, -1) and (1, 1) of the two compositions", "$g\\circ f$ is the half-turn about $(1,-1)$, and $f\\circ g$ about $(1,1)$.", Z, given="PQ", key="UV", aux="PUQVP", names={"U": "(1, −1)", "V": "(1, 1)"}))
+Z = {"F": O, "X": (2.0, 0.0), "Y": mul(deg(70), 6), "W": (18.0, 0.0), "m": mul(deg(35), 9)}
+keep(draw("c-scaled", "The fixed point F with X at distance 2, its image at distance 6 and the second image at distance 18", "$FX=2$, $F\\,h(X)=6$ and $F\\,h(h(X))=18$.", Z, given="FW", key="F-Y", aux="Fm", names={"Y": "h(X)", "W": "h(h(X))", "m": ""}, hide="m", lens="FX=2; FY=6", at={"W": 90, "X": -90}))
+Z = {"O": O, "A": (1.0, 0.0), "B": (2.0, 0.0), "C": (-2.0, 0.0)}; Z = {k: rot(p, O, 25) for k, p in Z.items()}
+keep(draw("c-contact", "Two circles with center O and the point A of the small one with its images B and C", "The ratios $2$ and $-2$ about $O$ take $A$ to $B$ and to $C$.", Z, key="CB", circ=[("O", 1, g), ("O", 2, g)], at={"O": -65}))
+P4 = {"A": O, "B": (2.0, 1.0), "C": (1.0, 0.0), "D": (1.0, 4.0), "E": (1.0, 3.0)}; f, _, m = sim(*(P4[k] for k in "ABCD")); Z = {**P4, "E′": f(P4["E"])}; assert near(Z["E′"][0], -3) and near(Z["E′"][1], 4)
+keep(draw("r-image", "Triangle ABE and its image CDE' under the direct similarity", "Triangle $ABE$ goes to triangle $CDE'$.", Z, given="ABEA", key="C-D-E′-C", at={"A": -90, "C": -90}))
+P4 = {"A": O, "B": (3.0, 0.0), "C": (4.0, 1.0), "D": (4.0, 4.0)}; f, S_, m = sim(*(P4[k] for k in "ABCD")); assert near(S_[0], 1.5) and near(S_[1], 2.5)
+keep(draw("r-center", "The segments AB and CD with the center S of the quarter turn", "A quarter turn about $S$.", {**P4, "S": S_}, given="AB", key="CD", aux="SA SC SB SD", right="S:AC S:BD"))
+Z = {"O": O, "P": (1.0, 0.0), "Q": (0.0, 1.0), "a": (1.0, -1.0), "b": (2.0, 2.0), "Z": (1.0, 1.0)}
+keep(draw("r-fix", "The origin turned about (1, 0) to (1, -1) and then about (0, 1) to (2, 2)", "The origin goes to $(1,-1)$ and then to $(2,2)$. The center $Z$ is halfway.", Z, aux="OPa aQb", key="Ob", right="P:Oa Q:ab", ticks="OZ Zb", names={"a": "(1, −1)", "b": "(2, 2)"}, at={"Z": -45, "O": 200, "Q": 140, "P": 45}))
+Z = {"p%d" % i: (3.0 * i, 4.0 * (i % 2)) for i in range(6)}; Z.update({"a": (-1.0, 2.0), "b": (16.0, 2.0)})
+keep(draw("r-glide", "The points of the glide reflection in y = 2 from (0, 0) to (15, 4)", "Each step moves $3$ to the right and changes sides of $y=2$.", Z, aux="-".join("p%d" % i for i in range(6)), given="ab", key="p0-p5", names={**{"p%d" % i: "" for i in range(6)}, "p0": "(0, 0)", "p5": "(15, 4)"}, hide="a b", at={"p0": -90, "p5": 90}))
+Z = {"F": (-1.0, 1.0), "p": O, "q": (1.0, 3.0), "r": (3.0, -3.0), "t": (7.0, 9.0)}
+keep(draw("r-scaled", "The points (0, 0), (1, 3), (3, -3), (7, 9) and the fixed point F = (-1, 1)", "Each step doubles the distance from $F=(-1,1)$.", Z, given="pqrt", aux="Fp Fr", key="Fq Ft", names={"p": "(0, 0)", "q": "(1, 3)", "r": "(3, −3)", "t": "(7, 9)"}, at={"F": 180, "p": -110, "q": 90, "r": -90, "t": 90}))
+def tl(p, c, r, L, L0=0.0): q = tangents(p, c, r); return [(add(p, mul(unit(sub(t, p)), -L0)), add(p, mul(unit(sub(t, p)), L))) for t in q]
+Z = {"H": (-3.0, 0.0), "K": (1.5, 0.0), "P": O, "Q": (6.0, 0.0)}; l1, l2 = tl(Z["H"], O, 1, 10.2), tl(Z["K"], O, 1, 2.6, 6.0)
+keep(draw("r-homs", "Circles with radii 1 and 3 with their common tangents meeting at H and K", "The outer tangents meet at $H$ and the inner ones at $K$.", Z, given="HQ", curves=[(list(q), "key") for q in l1] + [(list(q), "key2") for q in l2], circ=[("P", 1, g), ("Q", 3, g)], lens="PQ!=6", names={"P": "", "Q": ""}, at={"K": -90}))
+Z = {"A": O, "B": (2.0, 0.0), "C": (1.0, 1.0), "D": (1.0, 3.0), "E": (1.0, 1.0), "F": (1.0, -1.0), "G": (2.0, 2.0)}; del Z["E"]
+keep(draw("r-indirect", "E = C = (1, 1) reflected in AB to (1, -1) and then moved to (2, 2)", "Here $E$ is the point $C$. It is reflected to $E_1$, and the direct map takes $E_1$ to $E'$.", Z, given="AB", key="CD", aux="CF", key2="", names={"C": "C = E", "F": "E₁", "G": "E′"}, at={"C": 180, "D": 90, "G": 0}))
+Z = {"S": O, "A": (2.0, 0.0), "B": mul(deg(55), 5), "C": mul(deg(40), 3.0), "D": mul(deg(95), 7.5)}
+keep(draw("r-two", "S with A, B and their images C, D under the spiral similarity", "$SA:SB=SC:SD=2:5$, with equal angles $ASB$ and $CSD$.", Z, given="SABS", key="SCDS", lens="SA=2"))
+# ---- end of the figure pass ----
 gallery.write()

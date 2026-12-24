@@ -753,4 +753,20 @@ solid(f, vw, VB); f.poly([vw(p) for p in hx], "ff"); poly(f, [V(*vw(p)) for p in
 f.point(vw(Oc), "O", at=200); keep(f)
 
 assert not ERR, "\n".join(ERR)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+def keep(f):
+    assert f.name not in gallery.figs, f.name
+    gallery.figs[f.name] = f.svg()
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+T = {"A": (1.6, 4.4), "B": O, "C": (5.6, 0.0)}; Q = circum(T["A"], T["B"], T["C"]); Z = {**T, "O": Q, "D": mid(T["A"], T["B"]), "E": mid(T["B"], T["C"])}
+keep(draw("c-open", "Triangle ABC with its circumcenter O and the circle with diameter BO through D and E", "Right angles at $D$ and $E$ put both points on the circle with diameter $BO$.", Z, given="ABCA", key="BO", aux="OD OE", circ=[(mid(T["B"], Q), dist(T["B"], Q) / 2, "key2")], right="D:OB E:OB", ticks="AD DB BE*2 EC*2"))
+Z = {"O": O, "P": mul(deg(40), math.sqrt(17))}
+keep(draw("c-concentric", "The circumcircles with radii 5 and 3 and the circle of radius root 17 between them", "The points with opposite values are on the blue circle, with $OP^2=17$.", Z, key="OP", circ=[("O", 5, g), ("O", 3, g), ("O", math.sqrt(17), "key")], names={"P": "P"}))
+ax = octant; Z = {"O": O, "A": ax((1, 0, 0)), "B": ax((0, 1, 0)), "C": ax((0, 0, 1)), "G": ax((.25, .25, .25))}
+keep(draw("c-corner", "The corner tetrahedron with its centroid G joined to the vertices", "The four unit vectors from $G$ do not add to zero.", Z, given="ABCA", aux="OA OB OC", key="GO GA GB GC", at={"O": 200, "G": 60}))
+Z = {"A": O, "B": (4.0, 3.0), "H": (4.0, 0.0)}
+keep(draw("c-tilt", "The segment AB over its shadow of length 4, rising 3", "The shadow is $4$ and the rise is $3$.", Z, given="AH", key="AB", aux="HB", right="H:AB", lens="AH=4; HB=3; AB=5", names={"H": ""}))
+# ---- end of the figure pass ----
 gallery.write()

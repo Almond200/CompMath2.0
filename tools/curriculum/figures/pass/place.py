@@ -5,7 +5,9 @@ R=pathlib.Path(__file__).resolve().parents[4]; bk={"A":"algebra","G":"geometry",
 fs=R/f"tools/curriculum/figures/{ch[0].lower()}{ch[1]}_{n:02d}.py"; dj=R/f"js/data/curriculum/{bk}/{ch[0].lower()}{ch[1]}.{n:02d}.js"
 code=pathlib.Path(blk).read_text().strip()+"\n"; t=fs.read_text(); M="# ---- problems drawn in the figure pass (2026-12-23) ----\n"
 if M in t: t=t[:t.index(M)]+t[t.index("# ---- end of the figure pass ----\n")+len("# ---- end of the figure pass ----\n"):]
-i=max(t.rfind(m) for m in ("\njs = (","\nout = (","\ndone()"))+1; assert i,"no place for the block"
+i=max(t.rfind(m) for m in ("\njs = (","\nout = (","\ndone()","\ngallery.write()","\nbook.write()"))+1; assert i,"no place for the block"
+gal=re.match(r"(\w+)\.write\(\)",t[i:])  # Geometry III keeps its figures in a Gallery
+if gal: code="def keep(f):\n    assert f.name not in %s.figs, f.name\n    %s.figs[f.name] = f.svg()\n"%(gal[1],gal[1])+code
 fs.write_text(t[:i]+M+"from quick import *  # noqa: F401,F403,E402\n"+code+"# ---- end of the figure pass ----\n"+t[i:])
 r=subprocess.run([sys.executable,str(fs)],capture_output=True,text=True); print((r.stdout+r.stderr).strip()[-900:])
 if r.returncode: sys.exit(1)

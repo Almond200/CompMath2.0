@@ -366,9 +366,11 @@ So $X$ is equidistant from $R$, $O$ and $V$. Only one point has this property, t
       kind: "practice", answer: "6", prompt: "Enter a number.",
       title: "Seventy-five degrees",
       problem: String.raw`A square $ABCD$ has side length $6$. The point $P$ is on the same side of line $AB$ as the square, and $\angle PAB=\angle PBA=75^\circ$. Find $PC$.`,
-      solution: String.raw`Build $Q$ outside the square with $QDC$ equilateral. Then $DQ=DA$ and $\angle ADQ=90^\circ+60^\circ=150^\circ$, so $\angle DAQ=15^\circ$ and $\angle QAB=75^\circ$. By symmetry $\angle QBA=75^\circ$. The two rays from $A$ and $B$ meet only once, so $P=Q$ and $PC=DC=6$.
+      solution: String.raw`Build $Q$ outside the square with $QDC$ equilateral ({{ref:fig:p-far}}). Then $DQ=DA$ and $\angle ADQ=90^\circ+60^\circ=150^\circ$, so $\angle DAQ=15^\circ$ and $\angle QAB=75^\circ$. By symmetry $\angle QBA=75^\circ$. The two rays from $A$ and $B$ meet only once, so $P=Q$ and $PC=DC=6$.
 
-Compare this with {{ref:ex-phantom}}: the two equilateral triangles on $DC$, one on each side, give the two angles $15^\circ$ and $75^\circ$.`
+Compare this with {{ref:ex-phantom}}: the two equilateral triangles on $DC$, one on each side, give the two angles $15^\circ$ and $75^\circ$.
+
+{{fig:p-far}}`
     },
     "p-ten": {
       kind: "practice", answer: "70", prompt: "Enter a number.",
