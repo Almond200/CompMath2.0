@@ -58,6 +58,24 @@ async function verifyFallback(page) {
     await verifyFallback(failedStartup);
     await failedStartup.close();
 
+    // A startup data file that fails says so, and the rest of the app works.
+    const partial = await browser.newPage(mobile);
+    await partial.route('**/js/data/geometry.js?*', route => route.abort());
+    await partial.goto(base + '/');
+    await partial.getByRole('alert').getByText('Part of the app didn’t load').waitFor();
+    await partial.unroute('**/js/data/geometry.js?*');
+    await partial.getByRole('button', { name: 'Reload' }).click();
+    await partial.locator('.home:not(.static-home)').waitFor();
+    assert.equal(await partial.locator('.startup-failed').count(), 0);
+    // So does a problem statement, with a way to try again.
+    await partial.route('**/statements/2019.js?*', route => route.abort(), { times: 1 });
+    await partial.goto(base + '/#/problem/2019-aime-i-1');
+    await partial.getByText('The problem could not load.').waitFor();
+    await partial.locator('#prob-st').getByRole('button', { name: 'Try again' }).click();
+    await partial.locator('#prob-st .katex').first().waitFor();
+    assert.equal(await partial.locator('.statement-failed').count(), 0);
+    await partial.close();
+
     for (const viewport of [{ viewport: { width: 1280, height: 900 } }, mobile]) {
       const page = await browser.newPage(viewport);
       const requested = [], errors = [];

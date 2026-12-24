@@ -1,5 +1,12 @@
 # Changelog
 
+**Loading failures say so, and four smaller fixes (Claude, 2026-12-24; owner's request).**
+
+- A problem statement that can't load says "The problem could not load" with Try again. If a startup file can't load, a note at the foot of the page says that part of the app didn't load, with Reload.
+- The Start button on every textbook's contents page is readable in dark mode, and chapter titles there are no longer blue.
+- Credits: the statements of UMD HSMC, CMIMC, MMATHS, Girls in Math at Yale, Lehigh, Utah State, MBMT, Calgary Junior, Columbus State and the Duke Math Meet are described as reproduced with permission (owner, 2026-12-24, for all ten).
+- Changing a setting no longer jumps to Credits or Commands, and the closed menu on a phone leaves no shadow on the page's edge.
+
 **Two open tabs no longer erase each other's work (Claude, 2026-12-24; owner's request).**
 
 - A practice set finished in one tab stays finished, with its answers, when an older tab of the app saves or closes. While a set is open in two tabs, answers given in both are kept, and a mock's clock never gets time back.

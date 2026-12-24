@@ -1026,9 +1026,9 @@ body.nav-open .nav-backdrop { opacity: 1; }
     padding: 18px 14px 40px;
     transform: translateX(-100%);
     transition: transform 0.24s ease;
-    box-shadow: var(--ui-shadow);
   }
-  body.nav-open .sidebar { transform: translateX(0); }
+  /* The shadow comes with the open drawer: closed, it would show along the page's left edge. */
+  body.nav-open .sidebar { transform: translateX(0); box-shadow: var(--ui-shadow); }
 }
 
 ::-webkit-scrollbar { width: 10px; height: 10px; }
@@ -1526,6 +1526,12 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   transition: opacity 0.18s, transform 0.18s;
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* A startup file did not load (the script at the top of index.html shows it). */
+.startup-failed { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 310; box-sizing: border-box;
+  display: flex; align-items: center; gap: var(--sp-3); width: max-content; max-width: calc(100vw - 24px); padding: 10px 14px;
+  background: var(--bg-card); color: var(--text); border: 1px solid var(--border-light); border-radius: 10px; box-shadow: var(--ui-shadow); font-size: var(--fs-ui); }
+.startup-failed .hp-btn { flex: none; }
 
 /* ---------- Study lists overview ---------- */
 .lists-toolbar { margin: 4px 0 18px; }
@@ -4333,7 +4339,9 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 }
 :root[data-theme="dark"] .bk-view .lp-main :is(p, li, .katex) { color: #c9d1e4; }
 :root[data-theme="dark"] .bk-view .lp-main .lp-cards-label { color: var(--text-dim); }
-:root[data-theme="dark"] .bk-view .lp-main :is(a, a .katex) { color: var(--accent); }
+/* Not the contents page's button and chapter titles, which keep their own colors. */
+:root[data-theme="dark"] .bk-view .lp-main :is(a:where(:not(.bk-start, .bk-toc-chh)), a .katex) { color: var(--accent); }
+:root[data-theme="dark"] .bk-view .lp-main a.bk-start { color: #0d1a07; }
 /* The charts dim without losing saturation (owner: mixing toward the card background made colours dull). */
 /* Small grey text added with the newer search results and book pages read under 4:1 on a card in
    --text-faint; in dark they use --text-dim. */
