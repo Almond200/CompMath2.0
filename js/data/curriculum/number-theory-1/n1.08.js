@@ -56,7 +56,13 @@ How do we find a first solution? With small numbers a remainder is enough: in $7
 
 ### Practice
 
+{{item:a-02a}}
+
 {{item:a-03p}}
+
+{{item:a-16u}}
+
+{{item:a-07u}}
 
 {{item:a-98f}}
 
@@ -66,7 +72,13 @@ How do we find a first solution? With small numbers a remainder is enough: in $7
 
 {{item:a-04p}}
 
-{{item:a-02a}}
+{{item:a-24l}}
+
+{{item:a-22a}}
+
+{{item:a-12u}}
+
+{{item:a-08a}}
 
 {{item:a-21c}}
 
@@ -76,23 +88,9 @@ How do we find a first solution? With small numbers a remainder is enough: in $7
 
 {{item:a-15c}}
 
-{{item:a-22a}}
-
 {{item:a-20u}}
 
-{{item:a-16u}}
-
-{{item:a-08a}}
-
-{{item:a-07u}}
-
 {{item:a-21y}}
-
-{{item:a-24l}}
-
-{{item:a-12u}}
-
-{{item:a-24c}}
 
 {{item:a-15a}}
 
@@ -100,13 +98,15 @@ How do we find a first solution? With small numbers a remainder is enough: in $7
 
 {{item:a-11u}}
 
-{{item:a-o1}}
-
 {{item:a-08u}}
+
+{{item:a-o1}}
 
 {{item:a-00b}}
 
 {{item:a-04a}}
+
+{{item:a-24c}}
 
 {{item:pf-large}}`
     },
@@ -147,17 +147,15 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 ### Practice
 
+{{item:b-19l}}
+
 {{item:b-14f}}
 
 {{item:b-20f}}
 
-{{item:b-12c}}
+{{item:b-26l}}
 
 {{item:b-24m}}
-
-{{item:b-25m}}
-
-{{item:b-16c}}
 
 {{item:b-02c}}
 
@@ -165,33 +163,13 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 {{item:b-24b}}
 
-{{item:b-19l}}
-
-{{item:b-14c}}
-
-{{item:b-21c}}
-
-{{item:b-20c}}
-
 {{item:b-14l}}
-
-{{item:b-13c}}
-
-{{item:b-26m}}
-
-{{item:b-09c}}
 
 {{item:b-15u}}
 
-{{item:b-15b}}
+{{item:b-26m}}
 
 {{item:b-13f}}
-
-{{item:b-19c}}
-
-{{item:b-11c}}
-
-{{item:b-26l}}
 
 {{item:b-10u}}
 
@@ -217,23 +195,45 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 
 {{item:b-14p}}
 
-{{item:b-19d}}
-
 {{item:b-16a}}
 
 {{item:b-15h}}
 
 {{item:b-18m}}
 
-{{item:b-10c}}
+{{item:b-25m}}
+
+{{item:b-16c}}
+
+{{item:b-12c}}
+
+{{item:b-21c}}
+
+{{item:b-14c}}
 
 {{item:b-21u}}
+
+{{item:b-15b}}
+
+{{item:b-11c}}
+
+{{item:b-09c}}
+
+{{item:b-19c}}
+
+{{item:b-13c}}
+
+{{item:b-20c}}
 
 {{item:b-84a}}
 
 {{item:b-94a}}
 
 {{item:b-24u}}
+
+{{item:b-10c}}
+
+{{item:b-19d}}
 
 {{item:b-05a}}
 
@@ -273,9 +273,13 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 
 ### Practice
 
+{{item:c-09p}}
+
 {{item:c-10c}}
 
 {{item:c-23b}}
+
+{{item:c-21h}}
 
 {{item:c-13f}}
 
@@ -283,15 +287,7 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 
 {{item:c-24m}}
 
-{{item:c-02c}}
-
 {{item:c-03c}}
-
-{{item:c-11c}}
-
-{{item:c-18c}}
-
-{{item:c-06f}}
 
 {{item:c-10l}}
 
@@ -299,13 +295,23 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 
 {{item:c-20a}}
 
+{{item:c-24h}}
+
+{{item:c-10m}}
+
 {{item:c-13u}}
 
-{{item:c-09p}}
-
-{{item:c-20c}}
-
 {{item:c-21l}}
+
+{{item:c-02c}}
+
+{{item:c-11c}}
+
+{{item:c-18c}}
+
+{{item:c-06f}}
+
+{{item:c-09l}}
 
 {{item:c-14c}}
 
@@ -313,21 +319,15 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 
 {{item:c-19d}}
 
-{{item:c-21h}}
-
 {{item:c-22m}}
-
-{{item:c-10m}}
 
 {{item:c-19e}}
 
-{{item:c-24h}}
-
 {{item:c-82a}}
 
-{{item:c-09l}}
-
 {{item:c-90a}}
+
+{{item:c-20c}}
 
 {{item:c-01h}}`
     },
@@ -379,31 +379,31 @@ The first pairs $(m,n)$ give these triples:
 
 ### Practice
 
-{{item:d-25f}}
+{{item:d-21l}}
 
 {{item:d-03c}}
 
 {{item:d-o2}}
 
-{{item:d-18c}}
-
 {{item:d-13u}}
 
-{{item:d-21l}}
+{{item:d-56a}}
 
-{{item:d-20c}}
+{{item:d-25f}}
+
+{{item:d-18c}}
 
 {{item:d-o1}}
 
 {{item:pf-twelve}}
 
-{{item:d-23f}}
+{{item:d-10c}}
 
 {{item:d-o3}}
 
-{{item:d-56a}}
+{{item:d-20c}}
 
-{{item:d-10c}}
+{{item:d-23f}}
 
 {{item:d-15a}}`
     },
@@ -437,37 +437,37 @@ An open bound excludes its endpoint, but this matters only if the endpoint is an
 
 ### Practice
 
+{{item:e-87a}}
+
 {{item:e-16f}}
 
 {{item:e-15c}}
 
+{{item:e-16a}}
+
 {{item:e-17c}}
-
-{{item:e-02f}}
-
-{{item:e-20c}}
 
 {{item:e-o1}}
 
+{{item:e-20c}}
+
 {{item:e-52a}}
-
-{{item:e-16a}}
-
-{{item:e-87a}}
-
-{{item:e-09c}}
-
-{{item:e-o2}}
 
 {{item:e-06a}}
 
 {{item:e-10a}}
 
+{{item:e-o2}}
+
 {{item:e-03a}}
 
 {{item:e-15a}}
 
+{{item:e-02f}}
+
 {{item:e-18u}}
+
+{{item:e-09c}}
 
 {{item:pf-each}}`
     }
@@ -1438,5 +1438,5 @@ This gives $\frac1n+\frac1m=\frac16$, and $(n-6)(m-6)=36$. The value of $n$ is l
     }
   },
   review: { title: "Review Problems", items: ["r-14c", "r-13b", "r-05f", "r-15h", "r-12c", "r-00a", "r-20c", "r-01a", "r-16c", "r-17c", "r-02u", "r-o1", "r-o2", "r-pf", "r-13p", "r-06a"] },
-  challenge: { title: "Challenge Problems", items: ["h-22c", "h-17p", "h-13f", "h-21c", "h-10c", "h-20d", "h-13a", "h-97a", "h-04a", "h-97b"] }
+  challenge: { title: "Challenge Problems", items: ["h-17p", "h-21c", "h-10c", "h-22c", "h-97a", "h-20d", "h-97b", "h-13a", "h-13f", "h-04a"] }
 };

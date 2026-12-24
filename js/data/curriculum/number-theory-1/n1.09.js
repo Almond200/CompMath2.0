@@ -51,23 +51,23 @@ Many problems have two of these words. Then it helps to begin with the condition
 
 ### Practice
 
+{{item:a-97a}}
+
+{{item:a-17p}}
+
+{{item:a-07l}}
+
 {{item:a-25f}}
 
 {{item:a-03c}}
 
 {{item:a-12f}}
 
-{{item:a-97a}}
-
 {{item:a-23c}}
-
-{{item:a-07l}}
 
 {{item:a-20c}}
 
 {{item:a-13f}}
-
-{{item:a-17p}}
 
 {{item:a-19h}}
 
@@ -106,9 +106,9 @@ When we solve a problem, we collect necessary conditions until only a few candid
 
 {{item:b-13d}}
 
-{{item:b-11u}}
-
 {{item:b-11p}}
+
+{{item:b-11u}}
 
 {{item:b-07l}}
 
@@ -194,9 +194,13 @@ So $16$ has no way, and neither does any other power of $2$. And we see at once 
 
 ### Practice
 
-{{item:d-02c}}
+{{item:d-94a}}
 
 {{item:d-03c}}
+
+{{item:d-75a}}
+
+{{item:d-02c}}
 
 {{item:d-08f}}
 
@@ -209,10 +213,6 @@ So $16$ has no way, and neither does any other power of $2$. And we see at once 
 {{item:d-09c}}
 
 {{item:d-11u}}
-
-{{item:d-94a}}
-
-{{item:d-75a}}
 
 {{item:d-26u}}
 
@@ -243,19 +243,19 @@ The same is true for divisors. "What is the smallest number that is a multiple o
 
 {{item:e-08f}}
 
-{{item:e-99c}}
-
 {{item:e-09u}}
+
+{{item:e-19h}}
+
+{{item:e-99c}}
 
 {{item:e-05p}}
 
 {{item:e-19c}}
 
-{{item:e-22m}}
-
 {{item:e-o1}}
 
-{{item:e-19h}}
+{{item:e-22m}}
 
 {{item:e-24a}}
 
@@ -921,5 +921,5 @@ So we count the divisors $a$ of $1995^2$ with $a<1995$. We have $1995^2=3^2\cdot
     }
   },
   review: { title: "Review Problems", items: ["r-79a", "r-02a", "r-14c", "r-24l", "r-90a", "r-13c", "r-18u", "r-19c", "r-14s", "r-12c", "r-12d", "r-21p", "r-16h", "r-16l", "r-o1", "r-pf"] },
-  challenge: { title: "Challenge Problems", items: ["h-07p", "h-19c", "h-23c", "h-24h", "h-20c", "h-06u", "h-21s", "h-19p", "h-95a"] }
+  challenge: { title: "Challenge Problems", items: ["h-24h", "h-20c", "h-07p", "h-06u", "h-21s", "h-19c", "h-19p", "h-23c", "h-95a"] }
 };

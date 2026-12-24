@@ -122,9 +122,9 @@ __Proof.__ In {{ref:fig:hmed}}, $MN$ is a midsegment, so it is parallel to $BC$ 
 
 {{item:p-lehigh10}}
 
-{{item:p-bmmt22}}
-
 {{item:p-ahsme60}}
+
+{{item:p-bmmt22}}
 
 {{item:p-utah19}}
 
@@ -172,25 +172,25 @@ Choose by what is given. With the two legs, use $h=\frac{ab}c$, which needs neit
 
 ### Practice
 
-{{item:p-amc14}}
+{{item:p-umd03}}
 
-{{item:p-mbmt17}}
+{{item:p-amc14}}
 
 {{item:p-ahsme54}}
 
 {{item:p-amc09b}}
 
-{{item:p-umd03}}
-
 {{item:p-amc15}}
 
 {{item:p-hmmt03}}
 
+{{item:p-smt21}}
+
+{{item:p-mbmt17}}
+
 {{item:p-ahsme84}}
 
-{{item:p-ahsme56}}
-
-{{item:p-smt21}}`
+{{item:p-ahsme56}}`
     },
     "G1.4.4": {
       body: String.raw`All right triangles with an angle of, say, $40^\circ$ are similar. So the ratio of two of their sides depends only on the angle, not on the size. These ratios have names.
@@ -266,8 +266,6 @@ Sometimes no subtraction is needed, because a symmetric figure shows where the c
 
 {{item:p-cayley05}}
 
-{{item:p-fermat12}}
-
 {{item:p-ahsme64}}
 
 {{item:p-lehigh13}}
@@ -277,6 +275,8 @@ Sometimes no subtraction is needed, because a symmetric figure shows where the c
 {{item:p-ahsme54b}}
 
 {{item:p-ahsme69}}
+
+{{item:p-fermat12}}
 
 {{item:p-perpd}}`
     }
@@ -986,5 +986,5 @@ The third sides have squares $p^2+q^2=\frac74q^2$ and $q^2-p^2=\frac14q^2$. The 
     }
   },
   review: { title: "Review Problems", items: ["r-amc8-02", "r-bmmt12", "r-ahsme59", "r-bead", "r-ahsme95", "r-amc11", "r-amc09m", "r-proof", "r-gates", "r-fermat24", "r-lehigh11", "r-ahsme96", "r-amc04", "r-lehigh16"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pascal08", "ch-amc24", "ch-chmmc25", "ch-amc10", "ch-amc07", "ch-amc25", "ch-amc19b", "ch-amc19a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc24", "ch-chmmc25", "ch-amc10", "ch-amc25", "ch-pascal08", "ch-amc07", "ch-amc19a", "ch-amc19b"] }
 };

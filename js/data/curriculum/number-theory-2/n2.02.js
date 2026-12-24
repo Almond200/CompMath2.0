@@ -43,9 +43,9 @@ Often the squaring chain finds something better than a value: a power that is $1
 
 {{item:p-sq101}}
 
-{{item:p-columbus05}}
+{{item:p-smt19}}
 
-{{item:p-smt19}}`
+{{item:p-columbus05}}`
     },
     "N2.2.2": {
       body: String.raw`Why should every nonzero residue modulo $7$ have sixth power $1$? Multiply the six nonzero residues by $3$:
@@ -76,9 +76,9 @@ The same reasoning shows that $p\mid n^k-n$ for all $n$ exactly when $(p-1)\mid(
 
 ### Practice
 
-{{item:p-fermat15}}
-
 {{item:p-utah19}}
+
+{{item:p-fermat15}}
 
 {{item:p-amc17}}
 
@@ -119,11 +119,11 @@ The pattern of the Example is common: $-1$ halfway round the cycle. If $\operato
 
 {{item:p-ordrev}}
 
-{{item:p-mbmt19}}
-
 {{item:p-pumac18}}
 
-{{item:p-pumac08}}`
+{{item:p-pumac08}}
+
+{{item:p-mbmt19}}`
     },
     "N2.2.4": {
       body: String.raw`The powers of $2$ modulo $40$ do not return to $1$:

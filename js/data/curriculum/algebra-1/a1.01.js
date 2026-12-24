@@ -60,17 +60,9 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 
 ### Practice
 
-{{item:p-mb}}
-
-{{item:p-11}}
-
-{{item:p-12}}
-
 {{item:p-89}}
 
 {{item:p-23}}
-
-{{item:p-24}}
 
 {{item:p-99}}
 
@@ -84,13 +76,9 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 
 {{item:p-92}}
 
-{{item:p-col}}
-
 {{item:p-898}}
 
 {{item:p-91}}
-
-{{item:p-cal}}
 
 {{item:p-05}}
 
@@ -98,9 +86,21 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 
 {{item:p-10}}
 
+{{item:p-24}}
+
+{{item:p-12}}
+
+{{item:p-11}}
+
+{{item:p-mb}}
+
 {{item:p-par}}
 
 {{item:p-095}}
+
+{{item:p-col}}
+
+{{item:p-cal}}
 
 {{item:p-855}}
 
@@ -153,9 +153,15 @@ A good name can do half of the work.
 
 {{item:p-02}}
 
-{{item:p-07}}
-
 {{item:p-982}}
+
+{{item:p-852}}
+
+{{item:p-921}}
+
+{{item:p-86}}
+
+{{item:p-07}}
 
 {{item:p-06}}
 
@@ -167,13 +173,7 @@ A good name can do half of the work.
 
 {{item:p-21}}
 
-{{item:p-852}}
-
 {{item:p-17}}
-
-{{item:p-86}}
-
-{{item:p-921}}
 
 {{item:p-brick}}
 
@@ -244,19 +244,19 @@ In the first two lines the middle term is $ab$, not $2ab$, and its sign is oppos
 
 ### Practice
 
+{{item:p-10b}}
+
 {{item:p-20f}}
 
 {{item:p-13p}}
 
-{{item:p-08f}}
+{{item:p-bmt}}
 
-{{item:p-10b}}
+{{item:p-08f}}
 
 {{item:p-15m}}
 
 {{item:p-23m}}
-
-{{item:p-99f}}
 
 {{item:p-03}}
 
@@ -268,13 +268,11 @@ In the first two lines the middle term is $ab$, not $2ab$, and its sign is oppos
 
 {{item:p-20b}}
 
-{{item:p-bmt}}
-
 {{item:p-58}}
 
-{{item:p-18m}}
-
 {{item:p-duke}}
+
+{{item:p-99f}}
 
 {{item:p-07a}}
 
@@ -283,6 +281,8 @@ In the first two lines the middle term is $ab$, not $2ab$, and its sign is oppos
 {{item:p-53}}
 
 {{item:p-21s}}
+
+{{item:p-18m}}
 
 {{item:pf-two}}`
     },
@@ -397,7 +397,13 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 
 ### Practice
 
+{{item:p-20a}}
+
 {{item:p-21f}}
+
+{{item:p-17a}}
+
+{{item:p-81}}
 
 {{item:p-14f}}
 
@@ -409,15 +415,7 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 
 {{item:p-02co}}
 
-{{item:p-20a}}
-
-{{item:p-10f}}
-
-{{item:p-cal18}}
-
 {{item:p-5516}}
-
-{{item:p-81}}
 
 {{item:p-586}}
 
@@ -425,9 +423,9 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 
 {{item:p-792}}
 
-{{item:p-17a}}
-
 {{item:p-917}}
+
+{{item:p-cal18}}
 
 {{item:p-18co}}
 
@@ -436,6 +434,8 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 {{item:p-17co}}
 
 {{item:p-51b}}
+
+{{item:p-10f}}
 
 {{item:p-5540}}`
     },
@@ -472,33 +472,33 @@ Before you calculate, compare what is given with what is asked.
 
 ### Practice
 
+{{item:p-21f3}}
+
 {{item:p-02o}}
 
+{{item:p-08h}}
+
 {{item:p-03o}}
+
+{{item:p-08o}}
+
+{{item:p-18u}}
 
 {{item:p-24f}}
 
 {{item:p-10o}}
 
-{{item:p-08o}}
-
-{{item:p-21f3}}
-
 {{item:p-15o}}
 
 {{item:p-11o}}
-
-{{item:p-20f22}}
-
-{{item:p-08h}}
-
-{{item:p-18u}}
 
 {{item:p-67}}
 
 {{item:p-5830}}
 
-{{item:p-00a}}`
+{{item:p-00a}}
+
+{{item:p-20f22}}`
     }
   },
   close: {
@@ -1492,5 +1492,5 @@ The even numbers from $2$ to $38$ are nineteen numbers with the mean $20$, so th
     }
   },
   review: { title: "Review Problems", items: ["r-21", "r-93", "r-dom", "r-78", "r-cube", "r-02", "r-04", "r-25", "r-21w", "r-xyz", "r-64", "r-63", "r-08", "r-75", "r-four"] },
-  challenge: { title: "Challenge Problems", items: ["ch-88", "ch-21", "ch-22", "ch-19", "ch-17", "ch-91", "ch-15"] }
+  challenge: { title: "Challenge Problems", items: ["ch-21", "ch-88", "ch-22", "ch-19", "ch-17", "ch-91", "ch-15"] }
 };

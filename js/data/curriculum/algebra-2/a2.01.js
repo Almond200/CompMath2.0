@@ -49,9 +49,9 @@ Most sets in this book are described by a condition, and the first question abou
 
 {{item:p-one-elem}}
 
-{{item:p-col12}}
+{{item:p-cool}}
 
-{{item:p-cool}}`
+{{item:p-col12}}`
     },
     "A2.1.2": {
       body: String.raw`The same set can be written in several ways, and choosing the right one is often half the work.

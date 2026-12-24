@@ -221,9 +221,9 @@ Sometimes the quantity wanted is itself a value of the polynomial at a root of u
 
 ### Practice
 
-{{item:p-cst07}}
-
 {{item:p-ahsme66}}
+
+{{item:p-cst07}}
 
 {{item:p-ahsme77}}
 

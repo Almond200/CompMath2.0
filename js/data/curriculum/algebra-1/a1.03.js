@@ -199,11 +199,7 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 
 {{item:p-89c}}
 
-{{item:p-23c}}
-
 {{item:p-01u}}
-
-{{item:p-23n}}
 
 {{item:p-04p}}
 
@@ -229,11 +225,15 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 
 {{item:p-24d}}
 
+{{item:p-23c}}
+
 {{item:p-50b}}
 
 {{item:p-52p}}
 
 {{item:p-62c}}
+
+{{item:p-23n}}
 
 {{item:p-54w}}
 
@@ -297,11 +297,7 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-88w}}
 
-{{item:p-16h}}
-
 {{item:p-13e}}
-
-{{item:p-12s}}
 
 {{item:p-04o}}
 
@@ -329,7 +325,11 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 
 {{item:p-21s}}
 
+{{item:p-16h}}
+
 {{item:p-02j}}
+
+{{item:p-12s}}
 
 {{item:p-79j}}
 
@@ -506,10 +506,6 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 
 {{item:p-94c}}
 
-{{item:p-07i}}
-
-{{item:p-10c}}
-
 {{item:p-69i}}
 
 {{item:p-54d}}
@@ -535,6 +531,10 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 {{item:p-15s}}
 
 {{item:p-03g}}
+
+{{item:p-10c}}
+
+{{item:p-07i}}
 
 {{item:p-55d}}
 
@@ -611,8 +611,6 @@ We may also choose to measure everything from the water. Then the river stands s
 
 {{item:p-85w}}
 
-{{item:p-15c}}
-
 {{item:p-56j}}
 
 {{item:p-57a}}
@@ -632,6 +630,8 @@ We may also choose to measure everything from the water. Then the river stands s
 {{item:p-16a}}
 
 {{item:p-21b}}
+
+{{item:p-15c}}
 
 {{item:p-54b}}
 
@@ -1993,5 +1993,5 @@ units. For the last quarter we need $w$ workers with $\frac{1000}w\le\frac{23}{3
     }
   },
   review: { title: "Review Problems", items: ["r-price", "r-10", "r-61", "r-98", "r-72", "r-54", "r-90", "r-88", "r-07", "r-20", "r-90x", "r-66", "r-08", "r-12", "r-87"] },
-  challenge: { title: "Challenge Problems", items: ["ch-18", "ch-08", "ch-15", "ch-13", "ch-85", "ch-14", "ch-04"] }
+  challenge: { title: "Challenge Problems", items: ["ch-18", "ch-13", "ch-08", "ch-15", "ch-85", "ch-14", "ch-04"] }
 };

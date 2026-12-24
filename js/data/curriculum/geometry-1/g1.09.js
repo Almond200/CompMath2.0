@@ -69,19 +69,15 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 
 {{item:p-glue}}
 
-{{item:p-wood}}
-
-{{item:p-can}}
-
 {{item:p-ratio}}
 
 {{item:p-net18}}
 
 {{item:p-aqua}}
 
-{{item:p-bottle}}
-
 {{item:p-corner}}
+
+{{item:p-num}}
 
 {{item:p-lid}}
 
@@ -97,19 +93,23 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 
 {{item:p-aqua6}}
 
-{{item:p-num}}
-
 {{item:p-sheet}}
 
 {{item:p-ten}}
 
 {{item:p-film}}
 
+{{item:p-wood}}
+
 {{item:p-fort}}
 
 {{item:p-nine}}
 
-{{item:p-thirteen}}`
+{{item:p-thirteen}}
+
+{{item:p-can}}
+
+{{item:p-bottle}}`
     },
     "G1.9.2": {
       body: String.raw`A __pyramid__ has a polygon as its base and one more vertex, the __apex__, that is joined to all points of the base. If the base is a circle and the apex is straight above its center, the solid is a __cone__. The __height__ is the distance from the apex to the plane of the base.
@@ -174,21 +174,17 @@ If all lengths of a solid are multiplied by $k$, then all areas are multiplied b
 
 {{item:p-goofy}}
 
-{{item:p-bowl}}
-
-{{item:p-1440}}
-
 {{item:p-coin}}
+
+{{item:p-hem}}
+
+{{item:p-bowl}}
 
 {{item:p-pour}}
 
 {{item:p-half}}
 
 {{item:p-santa}}
-
-{{item:p-hem}}
-
-{{item:p-cor6}}
 
 {{item:p-amc98}}
 
@@ -210,7 +206,11 @@ If all lengths of a solid are multiplied by $k$, then all areas are multiplied b
 
 {{item:p-bucket}}
 
+{{item:p-1440}}
+
 {{item:p-wedge}}
+
+{{item:p-cor6}}
 
 {{item:p-insph}}`
     },
@@ -266,27 +266,21 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 
 ### Practice
 
+{{item:p-volume}}
+
 {{item:p-dist}}
+
+{{item:p-22}}
 
 {{item:p-longest}}
 
 {{item:p-mid}}
 
-{{item:p-seven}}
-
-{{item:p-ball}}
-
 {{item:p-cols07}}
-
-{{item:p-volume}}
 
 {{item:p-perp}}
 
-{{item:p-faces}}
-
 {{item:p-pq}}
-
-{{item:p-22}}
 
 {{item:p-great}}
 
@@ -298,6 +292,10 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 
 {{item:p-27}}
 
+{{item:p-ball}}
+
+{{item:p-seven}}
+
 {{item:p-angles}}
 
 {{item:p-box13}}
@@ -307,6 +305,8 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 {{item:p-fold}}
 
 {{item:p-amc06o}}
+
+{{item:p-faces}}
 
 {{item:p-amc11t}}
 
@@ -349,6 +349,8 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 
 ### Practice
 
+{{item:p-dist3}}
+
 {{item:p-max}}
 
 {{item:p-shade}}
@@ -356,14 +358,6 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 {{item:p-planes}}
 
 {{item:p-oneball}}
-
-{{item:p-scoop}}
-
-{{item:p-dist3}}
-
-{{item:p-octmn}}
-
-{{item:p-octhex}}
 
 {{item:p-tank}}
 
@@ -379,7 +373,13 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 
 {{item:p-cubecone}}
 
-{{item:p-prismn}}`
+{{item:p-prismn}}
+
+{{item:p-scoop}}
+
+{{item:p-octhex}}
+
+{{item:p-octmn}}`
     },
     "G1.9.5": {
       body: String.raw`In {{ref:fig:scale}} the edge of the cube grows from $1$ to $2$ to $3$. The number of unit cubes grows from $1$ to $8$ to $27$, and one face from $1$ to $4$ to $9$ squares.
@@ -415,19 +415,11 @@ With volumes and surfaces, two more questions come up.
 
 {{item:p-melt}}
 
-{{item:p-dual}}
-
-{{item:p-lamp}}
-
 {{item:p-yule}}
 
 {{item:p-kiss}}
 
 {{item:p-tetra8}}
-
-{{item:p-paint}}
-
-{{item:p-water2}}
 
 {{item:p-thirdslice}}
 
@@ -437,9 +429,17 @@ With volumes and surfaces, two more questions come up.
 
 {{item:p-oct27}}
 
+{{item:p-dual}}
+
 {{item:p-bmt4}}
 
-{{item:p-mmaths}}`
+{{item:p-mmaths}}
+
+{{item:p-lamp}}
+
+{{item:p-water2}}
+
+{{item:p-paint}}`
     },
     "G1.9.6": {
       body: String.raw`How far is it for an ant from one point of a box to another? The ant has to stay on the surface. If both points are on one face, the segment between them is shortest. If they are on different faces, cut the box open and lay the faces flat. On the net, the shortest way is a straight segment again.
@@ -470,13 +470,15 @@ For nets of a cube, imagine folding them, with one square as the floor. A net fa
 
 ### Practice
 
-{{item:p-tower}}
-
 {{item:p-pattern}}
+
+{{item:p-tower}}
 
 {{item:p-top}}
 
 {{item:p-helix}}
+
+{{item:p-wind}}
 
 {{item:p-stairs}}
 
@@ -486,15 +488,13 @@ For nets of a cube, imagine folding them, with one square as the floor. A net fa
 
 {{item:p-stripe}}
 
-{{item:p-cone50}}
+{{item:p-wrap}}
+
+{{item:p-fan}}
 
 {{item:p-cube37}}
 
-{{item:p-wrap}}
-
-{{item:p-wind}}
-
-{{item:p-fan}}`
+{{item:p-cone50}}`
     },
     "G1.9.7": {
       body: String.raw`Many contest problems are about solids that are built from unit cubes. Counting the cubes is easy when you count layer by layer. The surface needs more care.
@@ -2095,5 +2095,5 @@ So $13R=12\,CM-5R$, which gives $R=\frac23CM\approx38.49$. The closest choice is
     }
   },
   review: { title: "Review Problems", items: ["r-diag", "r-areas", "r-notch", "r-green", "r-arch", "r-3r3", "r-iris", "r-84", "r-42", "r-path", "r-half", "r-room", "r-tetra"] },
-  challenge: { title: "Challenge Problems", items: ["ch-half", "ch-cube200", "ch-spheres", "ch-cones", "ch-wood", "ch-leash", "ch-tetra"] }
+  challenge: { title: "Challenge Problems", items: ["ch-wood", "ch-tetra", "ch-leash", "ch-half", "ch-cube200", "ch-spheres", "ch-cones"] }
 };

@@ -73,21 +73,19 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-25a}}
 
+{{item:a-15l}}
+
+{{item:a-11l}}
+
+{{item:a-13n}}
+
+{{item:a-21s}}
+
 {{item:a-99f}}
 
 {{item:a-08c}}
 
 {{item:a-09u}}
-
-{{item:a-23c}}
-
-{{item:a-18c}}
-
-{{item:a-03p}}
-
-{{item:a-15l}}
-
-{{item:a-11l}}
 
 {{item:a-16u}}
 
@@ -101,6 +99,18 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-16l}}
 
+{{item:a-15h}}
+
+{{item:a-07l}}
+
+{{item:a-13m}}
+
+{{item:a-59a}}
+
+{{item:a-03p}}
+
+{{item:a-18c}}
+
 {{item:a-57a}}
 
 {{item:a-56a}}
@@ -110,14 +120,6 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 {{item:a-21u}}
 
 {{item:a-00u}}
-
-{{item:a-07l}}
-
-{{item:a-08d}}
-
-{{item:a-21s}}
-
-{{item:a-13n}}
 
 {{item:a-15m}}
 
@@ -135,17 +137,11 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 
 {{item:a-81a}}
 
-{{item:a-78a}}
-
 {{item:a-10c}}
 
 {{item:a-19a}}
 
-{{item:a-59a}}
-
-{{item:a-13m}}
-
-{{item:a-15h}}
+{{item:a-23c}}
 
 {{item:a-15a}}
 
@@ -160,6 +156,10 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 {{item:a-18a}}
 
 {{item:a-21l}}
+
+{{item:a-78a}}
+
+{{item:a-08d}}
 
 {{item:a-05a}}
 
@@ -212,6 +212,8 @@ For large numbers we often see the digits best if we compare with a power of ten
 
 {{item:b-00c}}
 
+{{item:b-17a}}
+
 {{item:b-21f}}
 
 {{item:b-01p}}
@@ -226,25 +228,19 @@ For large numbers we often see the digits best if we compare with a power of ten
 
 {{item:b-22n}}
 
-{{item:b-09c}}
-
 {{item:b-19u}}
-
-{{item:b-08c}}
-
-{{item:b-04f}}
 
 {{item:b-13a}}
 
 {{item:b-16a}}
-
-{{item:b-17a}}
 
 {{item:b-11a}}
 
 {{item:b-08u}}
 
 {{item:b-10p}}
+
+{{item:b-25h}}
 
 {{item:b-96a}}
 
@@ -256,9 +252,13 @@ For large numbers we often see the digits best if we compare with a power of ten
 
 {{item:b-21a}}
 
+{{item:b-09c}}
+
 {{item:b-03a}}
 
 {{item:b-52a}}
+
+{{item:b-08c}}
 
 {{item:b-11u}}
 
@@ -270,21 +270,21 @@ For large numbers we often see the digits best if we compare with a power of ten
 
 {{item:b-57b}}
 
-{{item:b-14b}}
-
 {{item:b-14d}}
 
 {{item:b-09d}}
 
 {{item:b-04l}}
 
-{{item:b-25h}}
+{{item:b-14b}}
 
 {{item:b-02a}}
 
 {{item:b-09a}}
 
 {{item:b-88a}}
+
+{{item:b-04f}}
 
 {{item:b-01b}}
 
@@ -327,15 +327,15 @@ If the block $B$ has $m$ digits, then $0.\overline B=\frac B{10^m-1}$. The denom
 
 {{item:d-23p}}
 
-{{item:d-23q}}
-
-{{item:d-03p}}
-
 {{item:d-87a}}
 
 {{item:d-89a}}
 
 {{item:d-90a}}
+
+{{item:d-03p}}
+
+{{item:d-23q}}
 
 {{item:d-09p}}
 
@@ -349,23 +349,23 @@ If the block $B$ has $m$ digits, then $0.\overline B=\frac B{10^m-1}$. The denom
 
 {{item:d-15u}}
 
-{{item:d-07c}}
-
-{{item:d-16b}}
-
 {{item:d-25u}}
 
 {{item:d-00l}}
-
-{{item:d-25b}}
-
-{{item:d-18b}}
 
 {{item:d-65a}}
 
 {{item:d-95a}}
 
 {{item:d-60a}}
+
+{{item:d-16b}}
+
+{{item:d-07c}}
+
+{{item:d-25b}}
+
+{{item:d-18b}}
 
 {{item:d-19m}}
 
@@ -400,37 +400,21 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 ### Practice
 
+{{item:f-01m}}
+
+{{item:f-20l}}
+
 {{item:f-14p}}
 
 {{item:f-06p}}
-
-{{item:f-11c}}
 
 {{item:f-11p}}
 
 {{item:f-08p}}
 
-{{item:f-19c}}
-
-{{item:f-17c}}
-
-{{item:f-21f}}
-
-{{item:f-06c}}
-
-{{item:f-01m}}
-
-{{item:f-05c}}
-
 {{item:f-89a}}
 
 {{item:f-96a}}
-
-{{item:f-14c}}
-
-{{item:f-13c}}
-
-{{item:f-16c}}
 
 {{item:f-97a}}
 
@@ -450,21 +434,27 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 {{item:f-16b}}
 
-{{item:f-19d}}
+{{item:f-09p}}
 
-{{item:f-20l}}
+{{item:f-06c}}
 
-{{item:f-01c}}
+{{item:f-17c}}
 
-{{item:f-17f}}
+{{item:f-19c}}
+
+{{item:f-11c}}
 
 {{item:f-67a}}
 
 {{item:f-03a}}
 
+{{item:f-05c}}
+
 {{item:f-03m}}
 
 {{item:f-18l}}
+
+{{item:f-21f}}
 
 {{item:f-02a}}
 
@@ -472,11 +462,15 @@ If letters stand for digits, we write one equation for each column. The carry is
 
 {{item:f-18h}}
 
-{{item:f-09p}}
-
 {{item:f-17h}}
 
+{{item:f-16c}}
+
 {{item:f-24a}}
+
+{{item:f-13c}}
+
+{{item:f-14c}}
 
 {{item:f-06m}}
 
@@ -491,6 +485,12 @@ If letters stand for digits, we write one equation for each column. The carry is
 {{item:f-18s}}
 
 {{item:f-71a}}
+
+{{item:f-01c}}
+
+{{item:f-17f}}
+
+{{item:f-19d}}
 
 {{item:f-73a}}`
     },
@@ -581,25 +581,23 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 
 {{item:h-19l}}
 
-{{item:h-19b}}
+{{item:h-08p}}
 
 {{item:h-alt}}
 
-{{item:h-08p}}
-
 {{item:h-16p}}
 
-{{item:h-23b}}
+{{item:h-24h}}
 
 {{item:h-17b}}
 
-{{item:h-23m}}
-
 {{item:h-18s}}
 
-{{item:h-26m}}
+{{item:h-19b}}
 
-{{item:h-24h}}
+{{item:h-23m}}
+
+{{item:h-26m}}
 
 {{item:h-12s}}
 
@@ -612,6 +610,8 @@ In base $8$ we test with these rules for $7$ and for $9$. For $2531_8$ the digit
 {{item:h-92a}}
 
 {{item:h-04u}}
+
+{{item:h-23b}}
 
 {{item:pf-perm}}`
     }
@@ -1792,5 +1792,5 @@ The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument wi
     }
   },
   review: { title: "Review Problems", items: ["r-50a", "r-23c", "r-24b", "r-23m", "r-13l", "r-51a", "r-01c", "r-18m", "r-10a", "r-11a", "r-base", "r-10m", "r-99l", "r-15p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-18f", "ch-15f", "ch-20h", "ch-86a", "ch-07a", "ch-91a", "ch-97a", "ch-08a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-86a", "ch-20h", "ch-07a", "ch-18f", "ch-91a", "ch-97a", "ch-08a", "ch-15f"] }
 };

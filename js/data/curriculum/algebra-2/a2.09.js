@@ -143,8 +143,6 @@ __Optional: the real numbers.__ On all real numbers, Cauchy's equation alone doe
 
 ### Practice
 
-{{item:p-columbus12}}
-
 {{item:p-amc01}}
 
 {{item:p-hmmt08}}
@@ -152,6 +150,8 @@ __Optional: the real numbers.__ On all real numbers, Cauchy's equation alone doe
 {{item:p-amc21}}
 
 {{item:p-chmmc15}}
+
+{{item:p-columbus12}}
 
 {{item:p-ahsme79}}`
     },

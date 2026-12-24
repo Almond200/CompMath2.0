@@ -34,6 +34,37 @@ The ten 2019 HMMT February Geometry problems and fifty 2026 AMC 10A/12A problems
 
 The diagnostics register records previous and reviewed estimates alongside the shortest verified route. At the PR #515 checkpoint, 157 of 178 post-pilot estimates changed and 21 were retained (PR #515 alone: 105 of 114, 84 down and 21 up). The pilot rows serve as examples and have no before-and-after rating entry. [Initial anchors](tools/data/initial-rating-anchors.json) · [Audit register](tools/data/diagnostic-reviews.json)
 
+## Ten contests moved onto the AMC scale (2026-12-24)
+
+The author estimates of Pascal, Cayley, Fermat, UKMT, Calgary Junior, Columbus State, Utah State, MBMT, BmMT and MATHCOUNTS were in a sensible order inside each contest, but far below LIVE's ratings of AMC problems: a Cayley problem at 200 was as hard as an AMC 8 problem at 900. A search for problems that two contests share, or nearly share, showed a gap of about 700 points. The owner approved the correction, which also raises most of the ratings below 100 that they had asked for earlier.
+
+*The rule.* `python3 tools/rescale-ratings.py` moves each contest by one increasing rule, given as points with straight lines between them (`rules` in [the scale file](tools/data/rating-scale-2026-12-24.json)). So the order inside a contest stays. The three CEMC contests and UKMT share one rule, because they overlap and are alike. The rules were set from problems solved again across the length of the papers, each compared with AMC problems of the same kind (`resolved`, 77 problems). These 77 have their own rating, a register entry and a Mark your mistake follow-up. Four ratings that an earlier review had set against AMC problems stay (`kept`). A problem that two papers share has one rating. LIVE values and official ratings were not touched.
+
+*The test.* 69 other problems that match an AMC, AHSME or AJHSME problem with a LIVE rating were not used for the rules (`pairs`). Their median error fell from 720 to 150 points, and the median shift from 720 too low to 20 too low. Single problems can still be off by several hundred points, since the old order inside a paper was itself an estimate; Problem 18 of the 2012 Cayley paper is the worst of the test.
+
+*Weaker evidence.* The app holds no statements for UKMT and MATHCOUNTS, so none of theirs were solved again. UKMT follows the CEMC rule, and the MATHCOUNTS rule was judged from the recorded routes.
+
+| Contest | Median by quarter of the paper, before | After |
+|---|---|---|
+| Pascal | 40, 200, 300, 500 | 520, 860, 1030, 1370 |
+| Cayley | 200, 300, 400, 700 | 860, 1030, 1200, 1780 |
+| Fermat | 200, 300, 500, 800 | 860, 1030, 1370, 1930 |
+| UKMT | 200, 300, 400, 600 | 860, 1030, 1200, 1570 |
+| Calgary Junior | 400, 600, 700, 800 | 1050, 1270, 1360, 1450 |
+| Columbus State | 600, 800, 900, 1100 | 1370, 1560, 1690, 1890 |
+| Utah State | 1000, 1100, 1100, 1300 | 1260, 1370, 1420, 1540 |
+| MBMT | 300, 600, 900, 1200 | 970, 1220, 1550, 1830 |
+| BmMT | 200, 400, 600, 800 | 860, 1150, 1440, 1760 |
+| MATHCOUNTS | 500, 700, 900, 1100 | 1170, 1430, 1680, 1900 |
+| *AMC 8, for comparison* | 720, 1020, 1220, 1470 | unchanged |
+| *AMC 10, for comparison* | 1000, 1320, 1600, 1970 | unchanged |
+
+*Going back.* Every old value is in the scale file (`before`), and `--undo` puts them all back. A new paper of one of these contests is rated on the AMC scale directly, not by the old habit.
+
+*Arena.* A saved Arena answer keeps the rating the problem had when it was answered, so a reader's rating, history and graphs do not change. New rounds use the new ratings.
+
+*The books.* Practice lists and Challenge sets were put in order again by the rule in the Authoring Standard, §15.4, where the new ratings broke it, and the rating bands of the Volume I books rose with their problems.
+
 ## Selection
 
 1. Apply the contest and topic or card filters, then select one eligible appearance per recognized problem identity. The AMC 8 family includes its AJHSME years.

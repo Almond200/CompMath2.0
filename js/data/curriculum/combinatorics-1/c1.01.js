@@ -152,7 +152,11 @@ Some questions ask whether a position can be reached at all. Listing everything 
 
 ### Practice
 
+{{item:b-00a3}}
+
 {{item:b-11p}}
+
+{{item:b-00a5}}
 
 {{item:b-98c}}
 
@@ -163,16 +167,6 @@ Some questions ask whether a position can be reached at all. Listing everything 
 {{item:b-22p}}
 
 {{item:b-26bm}}
-
-{{item:b-08p}}
-
-{{item:b-25bm}}
-
-{{item:b-16bm}}
-
-{{item:b-00a3}}
-
-{{item:b-00a5}}
 
 {{item:b-24b}}
 
@@ -192,6 +186,10 @@ Some questions ask whether a position can be reached at all. Listing everything 
 
 {{item:b-25mm}}
 
+{{item:b-08p}}
+
+{{item:b-25bm}}
+
 {{item:b-10l}}
 
 {{item:b-02b}}
@@ -205,6 +203,8 @@ Some questions ask whether a position can be reached at all. Listing everything 
 {{item:b-13a}}
 
 {{item:b-13b}}
+
+{{item:b-16bm}}
 
 {{item:pf-lights}}
 
@@ -266,16 +266,6 @@ The common mistake is to add the two groups and forget that the objects in both 
 
 {{item:d-25c}}
 
-{{item:d-25f}}
-
-{{item:d-13bm}}
-
-{{item:d-14bm}}
-
-{{item:d-09c}}
-
-{{item:d-24pa}}
-
 {{item:d-14u}}
 
 {{item:d-94a}}
@@ -286,11 +276,21 @@ The common mistake is to add the two groups and forget that the objects in both 
 
 {{item:d-08pu}}
 
+{{item:d-25f}}
+
 {{item:d-91a}}
+
+{{item:d-14bm}}
+
+{{item:d-13bm}}
 
 {{item:d-71a}}
 
-{{item:d-02a}}`
+{{item:d-09c}}
+
+{{item:d-02a}}
+
+{{item:d-24pa}}`
     },
     "C1.1.4": {
       body: String.raw`Kai has $3$ shirts and $2$ pairs of pants. How many outfits of one shirt and one pair of pants can he make? Draw the choices as a tree: first the shirt, then the pants.
@@ -339,6 +339,8 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 
 {{item:e-18bm}}
 
+{{item:e-22bt}}
+
 {{item:e-23m}}
 
 {{item:e-18m}}
@@ -352,8 +354,6 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 {{fig:board3}}
 
 {{item:e-18m7}}
-
-{{item:e-22bt}}
 
 {{item:e-15u}}
 
@@ -416,23 +416,17 @@ A question that asks how many objects "guarantee" something has two parts. First
 
 ### Practice
 
+{{item:f-25bm4}}
+
+{{item:f-15bm2}}
+
+{{item:f-09u}}
+
 {{item:f-16m5}}
 
 {{item:f-25mm5}}
 
 {{item:f-15m4}}
-
-{{item:f-14bm15}}
-
-{{item:f-15col}}
-
-{{item:f-24cal5}}
-
-{{item:f-11a13}}
-
-{{item:f-25bm4}}
-
-{{item:f-15bm2}}
 
 {{item:f-11f}}
 
@@ -444,13 +438,7 @@ A question that asks how many objects "guarantee" something has two parts. First
 
 {{item:f-17m4}}
 
-{{item:f-05col1}}
-
-{{item:f-22f14}}
-
 {{item:f-23m6}}
-
-{{item:f-09u}}
 
 {{item:f-94a21}}
 
@@ -461,6 +449,18 @@ A question that asks how many objects "guarantee" something has two parts. First
 {{item:f-11b11}}
 
 {{item:f-21u7}}
+
+{{item:f-05col1}}
+
+{{item:f-11a13}}
+
+{{item:f-24cal5}}
+
+{{item:f-22f14}}
+
+{{item:f-14bm15}}
+
+{{item:f-15col}}
 
 {{item:pf-pig}}`
     }
@@ -1405,5 +1405,5 @@ The total is $1+121+13310+1317690=1331122$, and the remainder on division by $10
     }
   },
   review: { title: "Review Problems", items: ["r-23f6", "r-06p", "r-02f", "r-14col", "r-10b3", "r-04u", "r-08b", "r-08a11", "r-claim", "r-09a22", "r-25u", "r-11h", "r-24a19", "r-21bt", "r-03b16", "r-20a18"] },
-  challenge: { title: "Challenge Problems", items: ["ch-00c", "ch-25h", "ch-18h", "ch-13s", "ch-22b17", "ch-19cm", "ch-21ai", "ch-19ai"] }
+  challenge: { title: "Challenge Problems", items: ["ch-25h", "ch-18h", "ch-13s", "ch-00c", "ch-22b17", "ch-19cm", "ch-21ai", "ch-19ai"] }
 };

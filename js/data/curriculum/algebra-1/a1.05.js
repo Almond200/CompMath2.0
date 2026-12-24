@@ -75,6 +75,10 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 ### Practice
 
+{{item:p-14s}}
+
+{{item:p-16p}}
+
 {{item:p-17f}}
 
 {{item:p-05f}}
@@ -83,17 +87,23 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 {{item:p-26m}}
 
+{{item:p-64r}}
+
 {{item:p-12f}}
 
 {{item:p-03c}}
 
 {{item:p-17m}}
 
+{{item:p-76n}}
+
+{{item:p-78o}}
+
 {{item:p-24f}}
 
 {{item:p-02c}}
 
-{{item:p-14s}}
+{{item:p-19u}}
 
 {{item:p-11c}}
 
@@ -101,29 +111,19 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 
 {{item:p-22m}}
 
-{{item:p-99f}}
-
-{{item:p-64r}}
-
-{{item:p-78o}}
-
-{{item:p-19c}}
-
-{{item:p-16p}}
-
 {{item:p-04c}}
 
 {{item:p-13u}}
 
-{{item:p-76n}}
-
 {{item:p-26l}}
-
-{{item:p-19u}}
 
 {{item:p-06l}}
 
-{{item:p-82e}}`
+{{item:p-82e}}
+
+{{item:p-19c}}
+
+{{item:p-99f}}`
     },
     "A1.5.2": {
       body: String.raw`Solve $x^2+6x=7$ without factoring. {{ref:fig:square}} shows the left side as an area.
@@ -184,23 +184,15 @@ A sum of squares is $0$ only if every square is $0$. So a single equation can de
 
 ### Practice
 
-{{item:p-16c}}
-
 {{item:p-11m}}
-
-{{item:p-17n}}
-
-{{item:p-16f}}
 
 {{item:p-97a}}
 
+{{item:p-16c}}
+
+{{item:p-17n}}
+
 {{item:p-10u}}
-
-{{item:p-13n}}
-
-{{item:p-21q}}
-
-{{item:p-18c}}
 
 {{item:p-70a}}
 
@@ -225,6 +217,14 @@ A sum of squares is $0$ only if every square is $0$. So a single equation can de
 {{item:p-67d}}
 
 {{item:p-64d}}
+
+{{item:p-18c}}
+
+{{item:p-13n}}
+
+{{item:p-16f}}
+
+{{item:p-21q}}
 
 {{item:pf-rect}}`
     },
@@ -273,6 +273,22 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 ### Practice
 
+{{item:p-22u}}
+
+{{item:p-13g}}
+
+{{item:p-98u}}
+
+{{item:p-09u}}
+
+{{item:p-05u}}
+
+{{item:p-03l}}
+
+{{item:p-10m}}
+
+{{item:p-20p}}
+
 {{item:p-15f}}
 
 {{item:p-17b}}
@@ -283,29 +299,13 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 {{item:p-03f}}
 
-{{item:p-13g}}
-
-{{item:p-09u}}
-
-{{item:p-98u}}
-
-{{item:p-22u}}
-
-{{item:p-15c}}
-
 {{item:p-16r}}
 
 {{item:p-55d}}
 
-{{item:p-11p}}
-
 {{item:p-64p}}
 
 {{item:p-16u}}
-
-{{item:p-05u}}
-
-{{item:p-03l}}
 
 {{item:p-54k}}
 
@@ -321,8 +321,6 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 {{item:p-63k}}
 
-{{item:p-10m}}
-
 {{item:p-18u}}
 
 {{item:p-20u}}
@@ -335,9 +333,11 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 
 {{item:p-13s}}
 
-{{item:p-20p}}
-
 {{item:p-50f}}
+
+{{item:p-11p}}
+
+{{item:p-15c}}
 
 {{item:p-51m}}`
     },
@@ -389,13 +389,7 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-25b}}
 
-{{item:p-06c}}
-
-{{item:p-17w}}
-
 {{item:p-57h}}
-
-{{item:p-22b}}
 
 {{item:p-04u}}
 
@@ -404,8 +398,6 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 {{item:p-63p}}
 
 {{item:p-14r}}
-
-{{item:p-50s}}
 
 {{item:p-55r}}
 
@@ -421,9 +413,17 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 
 {{item:p-69n}}
 
+{{item:p-17w}}
+
+{{item:p-06c}}
+
+{{item:p-50s}}
+
 {{item:p-19s}}
 
 {{item:p-14g}}
+
+{{item:p-22b}}
 
 {{item:p-68m}}
 
@@ -483,9 +483,11 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
 
 {{item:p-23u}}
 
-{{item:p-05r}}
-
 {{item:p-25u}}
+
+{{item:p-15b}}
+
+{{item:p-05r}}
 
 {{item:p-15r}}
 
@@ -500,8 +502,6 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
 {{item:p-09b}}
 
 {{item:p-77a}}
-
-{{item:p-15b}}
 
 {{item:p-08s}}
 
@@ -572,19 +572,25 @@ If $r^2-r-3=0$, then $r^2=r+3$. With this every higher power of $r$ becomes an e
 
 ### Practice
 
-{{item:p-57r}}
-
-{{item:p-65r}}
-
-{{item:p-cub}}
-
-{{item:p-05k}}
+{{item:p-20l}}
 
 {{item:p-62d}}
 
-{{item:p-20l}}
+{{item:p-cub}}
+
+{{item:p-57r}}
 
 {{item:p-56r}}
+
+{{item:p-67p}}
+
+{{item:p-23p}}
+
+{{item:p-59s}}
+
+{{item:p-65r}}
+
+{{item:p-05k}}
 
 {{item:p-03a}}
 
@@ -596,15 +602,9 @@ If $r^2-r-3=0$, then $r^2=r+3$. With this every higher power of $r$ becomes an e
 
 {{item:p-10s}}
 
-{{item:p-67p}}
-
-{{item:p-59s}}
-
-{{item:p-23p}}
+{{item:p-13h}}
 
 {{item:p-19f}}
-
-{{item:p-13h}}
 
 {{item:pf-rec}}`
     },
@@ -669,17 +669,17 @@ The powers of $i$ repeat: $i$, $-1$, $-i$, $1$, and then again from the beginnin
 
 {{item:p-18z}}
 
-{{item:p-17z}}
-
 {{item:p-65i}}
 
 {{item:p-70f}}
 
-{{item:p-72x}}
-
 {{item:p-57i}}
 
 {{item:p-59i}}
+
+{{item:p-72x}}
+
+{{item:p-17z}}
 
 {{item:p-72q}}
 
@@ -1996,5 +1996,5 @@ Together there are $2+1+1=4$ polynomials, choice (B).`
     }
   },
   review: { title: "Review Problems", items: ["r-12q", "r-25p", "r-24t", "r-50e", "r-15d", "r-18m", "r-17q", "r-23x", "r-25a", "r-02t", "r-65p", "r-14t", "r-21t", "r-77c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-07", "ch-13", "ch-14", "ch-11", "ch-22", "ch-17", "ch-21", "ch-19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-14", "ch-11", "ch-22", "ch-07", "ch-17", "ch-21", "ch-19"] }
 };

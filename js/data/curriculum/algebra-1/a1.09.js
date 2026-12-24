@@ -102,13 +102,7 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-16c}}
 
-{{item:p-02c}}
-
-{{item:p-04c}}
-
 {{item:p-88j}}
-
-{{item:p-04d}}
 
 {{item:p-15t}}
 
@@ -120,7 +114,9 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-16j}}
 
-{{item:p-05f}}
+{{item:p-04c}}
+
+{{item:p-02c}}
 
 {{item:p-04t}}
 
@@ -140,6 +136,8 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-61a}}
 
+{{item:p-04d}}
+
 {{item:p-70a}}
 
 {{item:p-97a}}
@@ -148,15 +146,17 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 
 {{item:p-86i}}
 
+{{item:p-64a}}
+
 {{item:p-23i}}
 
 {{item:p-13i}}
 
 {{item:p-05i}}
 
-{{item:p-64a}}
+{{item:p-23j}}
 
-{{item:p-23j}}`
+{{item:p-05f}}`
     },
     "A1.9.2": {
       body: String.raw`A sheet of paper is folded again and again. Each fold doubles the number of layers: $1,2,4,8,16,\dots$ Here neighboring terms do not have the same difference, but they have the same ratio.
@@ -223,8 +223,6 @@ For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n
 
 {{item:g-04c}}
 
-{{item:g-11f}}
-
 {{item:g-04t}}
 
 {{item:g-99u}}
@@ -233,9 +231,9 @@ For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n
 
 {{item:g-13l}}
 
-{{item:g-08j}}
+{{item:g-20m}}
 
-{{item:g-24m}}
+{{item:g-08j}}
 
 {{item:g-11b}}
 
@@ -245,8 +243,6 @@ For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n
 
 {{item:g-03b}}
 
-{{item:g-50a}}
-
 {{item:g-64a}}
 
 {{item:g-09b}}
@@ -255,13 +251,15 @@ For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n
 
 {{item:g-02b}}
 
-{{item:g-20m}}
-
 {{item:g-18s}}
 
 {{item:g-53a}}
 
 {{item:g-99a}}
+
+{{item:g-24m}}
+
+{{item:g-11f}}
 
 {{item:g-76a}}
 
@@ -274,6 +272,8 @@ For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n
 {{item:g-81a}}
 
 {{item:g-19s}}
+
+{{item:g-50a}}
 
 {{item:g-16i}}`
     },
@@ -356,6 +356,14 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 ### Practice
 
+{{item:t-85j}}
+
+{{item:t-22s}}
+
+{{item:t-22j}}
+
+{{item:t-00l}}
+
 {{item:t-12c}}
 
 {{item:t-06c}}
@@ -364,21 +372,7 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 {{item:t-02f}}
 
-{{item:t-85j}}
-
 {{item:t-08a}}
-
-{{item:t-23m}}
-
-{{item:t-22s}}
-
-{{item:t-10c}}
-
-{{item:t-11c}}
-
-{{item:t-11d}}
-
-{{item:t-14c}}
 
 {{item:t-97j}}
 
@@ -386,13 +380,21 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 {{item:t-59a}}
 
-{{item:t-00l}}
-
-{{item:t-22j}}
-
 {{item:t-19j}}
 
 {{item:t-57a}}
+
+{{item:t-24g}}
+
+{{item:t-26a}}
+
+{{item:t-23m}}
+
+{{item:t-11d}}
+
+{{item:t-11c}}
+
+{{item:t-10c}}
 
 {{item:t-13c}}
 
@@ -400,11 +402,9 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 
 {{item:t-16m}}
 
-{{item:t-26a}}
-
 {{item:t-79a}}
 
-{{item:t-24g}}
+{{item:t-14c}}
 
 {{item:t-17m}}`
     },
@@ -480,23 +480,21 @@ If there are only finitely many states, then one of them must come back at last,
 
 ### Practice
 
+{{item:s-66a}}
+
+{{item:s-21g}}
+
 {{item:s-07c}}
+
+{{item:s-17u}}
 
 {{item:s-15c}}
 
 {{item:s-06f}}
 
-{{item:s-05c}}
-
 {{item:s-06c}}
 
-{{item:s-22f}}
-
 {{item:s-25c}}
-
-{{item:s-21g}}
-
-{{item:s-66a}}
 
 {{item:s-94a}}
 
@@ -512,8 +510,6 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-06b}}
 
-{{item:s-17u}}
-
 {{item:s-25a}}
 
 {{item:s-95a}}
@@ -528,9 +524,13 @@ If there are only finitely many states, then one of them must come back at last,
 
 {{item:s-24a}}
 
+{{item:s-05c}}
+
 {{item:s-21a}}
 
-{{item:s-93a}}`
+{{item:s-93a}}
+
+{{item:s-22f}}`
     },
     "A1.9.5": {
       body: String.raw`Take a square of area $1$. Color one half, then half of the rest, then half of what is left, and so on.
@@ -593,21 +593,21 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 ### Practice
 
+{{item:i-14s}}
+
+{{item:i-23h}}
+
 {{item:i-15u}}
 
 {{item:i-13u}}
 
-{{item:i-14s}}
-
 {{item:i-62b}}
-
-{{item:i-23h}}
 
 {{item:i-15l}}
 
-{{item:i-19m}}
+{{item:i-22h}}
 
-{{item:i-09d}}
+{{item:i-19m}}
 
 {{item:i-51a}}
 
@@ -631,11 +631,11 @@ If all terms are positive, or if we only split a sum into finitely many sums tha
 
 {{item:i-11s}}
 
-{{item:i-22h}}
-
 {{item:i-52a}}
 
 {{item:i-62a}}
+
+{{item:i-09d}}
 
 {{item:i-70a}}
 
@@ -1747,5 +1747,5 @@ So $n=4$ and $z=\frac1{12}$. The amount is $x=4\left(4+\frac1{12}\right)=\frac{4
     }
   },
   review: { title: "Review Problems", items: ["r-96j", "r-66b", "r-79a", "r-17a", "r-01u", "r-59b", "r-20t", "r-05l", "r-24b", "r-60a", "r-25t", "r-14a", "r-63a", "r-73a", "r-80a", "r-58a", "r-08l", "r-18f", "r-22b", "r-02a", "r-96a", "r-14t"] },
-  challenge: { title: "Challenge Problems", items: ["ch-19b", "ch-16h", "ch-69a", "ch-87i", "ch-10r", "ch-20m", "ch-17h", "ch-19h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16h", "ch-69a", "ch-19h", "ch-10r", "ch-20m", "ch-17h", "ch-87i", "ch-19b"] }
 };

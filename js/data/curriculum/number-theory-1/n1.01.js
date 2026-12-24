@@ -110,19 +110,19 @@ If a number $n$ leaves the remainder $r$ on division by $d$, then $d$ divides $n
 
 {{item:a-22m}}
 
-{{item:a-07c}}
-
 {{item:a-20u}}
 
 {{item:a-01a}}
 
-{{item:pf-lin}}
-
 {{item:a-03b}}
+
+{{item:pf-lin}}
 
 {{item:a-68a}}
 
-{{item:a-56a}}`
+{{item:a-56a}}
+
+{{item:a-07c}}`
     },
     "N1.1.2": {
       body: String.raw`The opening used only two kinds of integers. We now describe them with letters, so that we can calculate with them.
@@ -178,6 +178,8 @@ Parity can prove that something is impossible. It cannot prove that something is
 
 {{item:b-17p}}
 
+{{item:b-74a}}
+
 {{item:b-22f}}
 
 {{item:b-13c}}
@@ -185,10 +187,6 @@ Parity can prove that something is impossible. It cannot prove that something is
 {{item:b-11f}}
 
 {{item:b-07c}}
-
-{{item:b-20f}}
-
-{{item:b-74a}}
 
 {{item:b-92a}}
 
@@ -201,6 +199,8 @@ Parity can prove that something is impossible. It cannot prove that something is
 {{item:b-59a}}
 
 {{item:b-12b}}
+
+{{item:b-20f}}
 
 {{item:pf-odd2}}
 
@@ -271,7 +271,19 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 
 ### Practice
 
+{{item:d-18l}}
+
+{{item:d-98u}}
+
 {{item:d-13c}}
+
+{{item:d-86a}}
+
+{{item:d-12u}}
+
+{{item:d-14a}}
+
+{{item:d-16u}}
 
 {{item:d-08c}}
 
@@ -287,9 +299,17 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 
 {{item:d-17m}}
 
+{{item:d-23g}}
+
+{{item:d-21m}}
+
+{{item:d-19u}}
+
 {{item:d-01c}}
 
 {{item:d-18m}}
+
+{{item:d-21a}}
 
 {{item:d-21p}}
 
@@ -297,41 +317,13 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 
 {{item:d-08y}}
 
-{{item:d-18l}}
-
-{{item:d-98u}}
-
-{{item:d-19p}}
-
 {{item:d-26m}}
 
 {{item:d-13y}}
 
 {{item:d-06y}}
 
-{{item:d-86a}}
-
-{{item:d-12u}}
-
-{{item:d-19u}}
-
-{{item:d-07y}}
-
-{{item:d-13b}}
-
-{{item:d-14a}}
-
-{{item:d-16u}}
-
-{{item:d-15m}}
-
-{{item:d-23g}}
-
 {{item:d-20u}}
-
-{{item:d-21m}}
-
-{{item:d-21a}}
 
 {{item:d-20a}}
 
@@ -353,11 +345,19 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 
 {{item:d-10b}}
 
+{{item:d-07y}}
+
 {{item:d-16a}}
 
 {{item:d-24u}}
 
-{{item:d-19b}}`
+{{item:d-19b}}
+
+{{item:d-15m}}
+
+{{item:d-13b}}
+
+{{item:d-19p}}`
     },
     "N1.1.4": {
       body: String.raw`Put $17$ apples into bags of five. You get $3$ full bags, and $2$ apples are left over. The number of full bags has its own notation.
@@ -415,6 +415,8 @@ Three questions sound similar, and each needs the common multiples.
 
 {{item:e-25p}}
 
+{{item:e-03l}}
+
 {{item:e-24m}}
 
 {{item:e-17m}}
@@ -428,6 +430,10 @@ Three questions sound similar, and each needs the common multiples.
 {{item:e-21p}}
 
 {{item:e-11p}}
+
+{{item:e-81a}}
+
+{{item:e-13l}}
 
 {{item:e-14c}}
 
@@ -443,21 +449,11 @@ Three questions sound similar, and each needs the common multiples.
 
 {{item:e-03c}}
 
-{{item:e-25f}}
-
-{{item:e-03l}}
-
-{{item:e-81a}}
-
 {{item:e-18u}}
 
 {{item:e-15u}}
 
 {{item:e-16u}}
-
-{{item:e-17u}}
-
-{{item:e-13l}}
 
 {{item:e-05a}}
 
@@ -465,7 +461,11 @@ Three questions sound similar, and each needs the common multiples.
 
 {{item:e-26a}}
 
-{{item:e-64a}}`
+{{item:e-64a}}
+
+{{item:e-25f}}
+
+{{item:e-17u}}`
     },
     "N1.1.5": {
       body: String.raw`A friend says: "The difference of two multiples of $6$ is always a multiple of $12$." Is this true? Write the two numbers as equations. Let them be $6a$ and $6b$. The difference is $6(a-b)$. It is a multiple of $12$ exactly when $a-b$ is even. So the statement is false, for example for $18-12=6$. And we also see how to repair it: $a$ and $b$ must have the same parity.
@@ -510,15 +510,11 @@ With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same
 
 {{item:f-09f}}
 
+{{item:f-25b}}
+
 {{item:f-04c}}
 
 {{item:f-25p}}
-
-{{item:f-10c}}
-
-{{item:f-22f}}
-
-{{item:f-25b}}
 
 {{item:f-08a}}
 
@@ -532,7 +528,11 @@ With fractions this is the step $\frac{2n+7}{n+1}=2+\frac5{n+1}$. It is the same
 
 {{item:f-21h}}
 
-{{item:f-02b}}`
+{{item:f-02b}}
+
+{{item:f-10c}}
+
+{{item:f-22f}}`
     }
   },
   close: {
@@ -1511,5 +1511,5 @@ For $y=1,2,\dots,9$ this gives $49,16,8,4,3,2,1,1,1$. For $y=10$ the denominator
     }
   },
   review: { title: "Review Problems", items: ["r-12f", "r-25m", "r-22m", "r-spec", "r-17l", "r-18u", "r-claim", "r-21c", "r-03j", "r-10u", "r-par", "r-01l", "r-19s", "r-23h"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-20s", "ch-10i", "ch-17c", "ch-18b", "ch-03i", "ch-06b", "ch-95i"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20s", "ch-22c", "ch-10i", "ch-17c", "ch-18b", "ch-03i", "ch-06b", "ch-95i"] }
 };

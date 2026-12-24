@@ -46,15 +46,15 @@ Often a problem gives words and no figure, and the first job is to draw what the
 
 ### Practice
 
+{{item:p-turn}}
+
 {{item:p-supp}}
 
 {{item:p-fan}}
 
-{{item:p-turn}}
+{{item:p-protractor}}
 
 {{item:p-ratio}}
-
-{{item:p-protractor}}
 
 {{item:p-four}}`
     },

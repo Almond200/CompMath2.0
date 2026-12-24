@@ -74,12 +74,6 @@ $$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{
 
 ### Practice
 
-{{item:a-10}}
-
-{{item:a-06}}
-
-{{item:a-10f}}
-
 {{item:a-60}}
 
 {{item:a-03}}
@@ -88,13 +82,19 @@ $$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{
 
 {{item:a-22}}
 
-{{item:a-75}}
-
 {{item:a-13}}
 
 {{item:a-86}}
 
+{{item:a-10f}}
+
 {{item:a-03u}}
+
+{{item:a-10}}
+
+{{item:a-06}}
+
+{{item:a-75}}
 
 {{item:a-07}}
 
@@ -131,10 +131,6 @@ Often we do not need the full table. If $C$ says "$D$ is a liar", then $C$ and $
 
 ### Practice
 
-{{item:b-07}}
-
-{{item:b-15}}
-
 {{item:b-87}}
 
 {{item:b-18}}
@@ -149,6 +145,8 @@ Often we do not need the full table. If $C$ says "$D$ is a liar", then $C$ and $
 
 {{item:b-12}}
 
+{{item:b-07}}
+
 {{item:b-99}}
 
 {{item:b-11}}
@@ -162,6 +160,8 @@ Often we do not need the full table. If $C$ says "$D$ is a liar", then $C$ and $
 {{item:b-97}}
 
 {{item:b-09}}
+
+{{item:b-15}}
 
 {{item:b-22}}
 
@@ -200,8 +200,6 @@ If each person gets exactly one thing and each thing goes to one person, we use 
 
 {{item:d-15}}
 
-{{item:d-19}}
-
 {{item:d-93}}
 
 {{item:d-04}}
@@ -220,7 +218,9 @@ If each person gets exactly one thing and each thing goes to one person, we use 
 
 {{item:d-21}}
 
-{{item:d-15b}}`
+{{item:d-15b}}
+
+{{item:d-19}}`
     },
     "C1.10.4": {
       body: String.raw`In a number puzzle one entry often forces the next one. We follow this chain as long as possible.
@@ -256,25 +256,15 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 
 ### Practice
 
+{{item:f-24h}}
+
 {{item:f-00}}
 
 {{item:f-16}}
 
-{{item:f-11}}
-
-{{item:f-24h}}
-
-{{item:f-01p}}
-
 {{item:f-07}}
 
 {{item:f-26h}}
-
-{{item:f-24f}}
-
-{{item:f-18}}
-
-{{item:f-17}}
 
 {{item:f-20}}
 
@@ -286,9 +276,13 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 
 {{item:f-26}}
 
+{{item:f-11}}
+
 {{item:f-22}}
 
 {{item:f-01}}
+
+{{item:f-01p}}
 
 {{item:f-03}}
 
@@ -296,7 +290,13 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 
 {{item:f-96a}}
 
-{{item:f-11b}}`
+{{item:f-18}}
+
+{{item:f-24f}}
+
+{{item:f-11b}}
+
+{{item:f-17}}`
     },
     "C1.10.5": {
       body: String.raw`Two players share a pile of $10$ stones. They take turns, and in each turn a player removes $1$, $2$ or $3$ stones. Whoever takes the last stone wins. Would you like to go first?
@@ -1153,5 +1153,5 @@ So $N=1+16\cdot64+8\cdot256=3073$, and the last two digits are $73$.`
     }
   },
   review: { title: "Review Problems", items: ["r-99", "r-17", "r-53", "r-85", "r-26", "r-o1", "r-claim", "r-o2", "r-01", "r-rook", "r-01l", "r-87", "r-20"] },
-  challenge: { title: "Challenge Problems", items: ["ch-18p", "ch-26", "ch-17", "ch-25", "ch-22f", "ch-22", "ch-75", "ch-18", "ch-12", "ch-12u", "ch-25a", "ch-21", "ch-97", "ch-67", "ch-04", "ch-98", "ch-89"] }
+  challenge: { title: "Challenge Problems", items: ["ch-25", "ch-18", "ch-12u", "ch-75", "ch-12", "ch-18p", "ch-25a", "ch-97", "ch-26", "ch-17", "ch-04", "ch-21", "ch-22", "ch-67", "ch-98", "ch-89", "ch-22f"] }
 };

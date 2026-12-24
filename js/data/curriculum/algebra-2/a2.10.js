@@ -279,11 +279,11 @@ The terms need not be monotone. In {{ref:ex-utah40}} they alternate about the li
 
 ### Practice
 
-{{item:p-col12}}
-
 {{item:p-utah33}}
 
-{{item:p-chmmc16}}`
+{{item:p-chmmc16}}
+
+{{item:p-col12}}`
     },
     "A2.10.8": {
       body: String.raw`An infinite expression such as $\sqrt{2+\sqrt{2+\sqrt{2+\cdots}}}$ or $1+\cfrac1{1+\cfrac1{1+\cdots}}$ has a value only as a limit: the limit of its finite __truncations__, which form a recurrence.

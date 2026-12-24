@@ -73,7 +73,11 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 
 ### Practice
 
+{{item:a-03a}}
+
 {{item:a-14c}}
+
+{{item:a-22u}}
 
 {{item:a-08c}}
 
@@ -95,17 +99,9 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 
 {{item:a-09c}}
 
-{{item:a-03a}}
-
 {{item:a-17m}}
 
 {{item:a-25c}}
-
-{{item:a-07f}}
-
-{{item:a-17c}}
-
-{{item:a-22u}}
 
 {{item:a-23a}}
 
@@ -129,6 +125,8 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 
 {{item:a-83a}}
 
+{{item:a-17c}}
+
 {{item:a-09d}}
 
 {{item:a-20m}}
@@ -138,6 +136,8 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 {{item:a-02a}}
 
 {{item:a-15b}}
+
+{{item:a-07f}}
 
 {{item:a-14a}}
 
@@ -196,6 +196,8 @@ The first helps with numbers like $222,333,\dots$, the last with repeated blocks
 
 {{item:b-14p}}
 
+{{item:b-16u}}
+
 {{item:b-02c}}
 
 {{item:b-15f}}
@@ -219,16 +221,6 @@ The first helps with numbers like $222,333,\dots$, the last with repeated blocks
 {{item:b-02y}}
 
 {{item:b-99c}}
-
-{{item:b-03f}}
-
-{{item:b-17c}}
-
-{{item:b-13p}}
-
-{{item:b-14c}}
-
-{{item:b-16u}}
 
 {{item:b-16a}}
 
@@ -254,9 +246,17 @@ The first helps with numbers like $222,333,\dots$, the last with repeated blocks
 
 {{item:b-25g}}
 
+{{item:b-14c}}
+
 {{item:b-18r}}
 
 {{item:b-05a}}
+
+{{item:b-13p}}
+
+{{item:b-17c}}
+
+{{item:b-03f}}
 
 {{item:b-11a}}
 
@@ -299,7 +299,15 @@ For a cube we need exponents that are multiples of $3$. From $2^3\cdot3^2\cdot5^
 
 {{item:d-21p}}
 
+{{item:d-23a}}
+
+{{item:d-98u}}
+
 {{item:d-18p}}
+
+{{item:d-07l}}
+
+{{item:d-02b}}
 
 {{item:d-15p}}
 
@@ -312,14 +320,6 @@ For a cube we need exponents that are multiples of $3$. From $2^3\cdot3^2\cdot5^
 {{item:d-11c}}
 
 {{item:d-16m}}
-
-{{item:d-23a}}
-
-{{item:d-98u}}
-
-{{item:d-07l}}
-
-{{item:d-02b}}
 
 {{item:pf-dup}}
 
@@ -368,8 +368,6 @@ The same idea gives long stretches without any prime.
 
 {{item:f-24c}}
 
-{{item:f-07c}}
-
 {{item:f-10u}}
 
 {{item:f-02l}}
@@ -395,6 +393,8 @@ The same idea gives long stretches without any prime.
 {{item:f-69a}}
 
 {{item:f-80a}}
+
+{{item:f-07c}}
 
 {{item:f-15b}}
 
@@ -425,8 +425,6 @@ What about a number that already is what we want? For $64=2^6$ all three multipl
 
 {{item:h-11l}}
 
-{{item:h-22c}}
-
 {{item:h-08d}}
 
 {{item:h-15u}}
@@ -443,7 +441,9 @@ What about a number that already is what we want? For $64=2^6$ all three multipl
 
 {{item:h-63a}}
 
-{{item:h-03b}}`
+{{item:h-03b}}
+
+{{item:h-22c}}`
     },
     "N1.2.6": {
       body: String.raw`Is $n=3127$ prime? A search through all numbers below it would be silly. The {{ref:thm-root}} says that primes up to $\sqrt{3127}<56$ are enough. The reason is worth repeating: divisors come in pairs $a\cdot b=n$, and the smaller partner is never greater than the root.
@@ -480,17 +480,9 @@ Chapter A1.9 shows the same identity as a geometric sum. We only need the diviso
 
 ### Practice
 
-{{item:k-19c}}
-
-{{item:k-09c}}
-
-{{item:k-15c}}
-
 {{item:k-18p}}
 
 {{item:k-16m}}
-
-{{item:k-24m}}
 
 {{item:k-11p}}
 
@@ -505,6 +497,14 @@ Chapter A1.9 shows the same identity as a geometric sum. We only need the diviso
 {{item:k-12a}}
 
 {{item:k-21l}}
+
+{{item:k-19c}}
+
+{{item:k-24m}}
+
+{{item:k-15c}}
+
+{{item:k-09c}}
 
 {{item:k-15m}}
 
