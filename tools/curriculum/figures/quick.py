@@ -54,6 +54,10 @@ def cube(p, k=.42, d=35):
     """Oblique projection of a point in space: y goes back to the right."""
     x, y, z = p; e = mul(deg(d), k * y); return (x + e[0], z + e[1])
 
+def octant(p, k=.5, h=.38):
+    """A point in space seen from the first octant: x comes forward to the left, y goes right, z goes up."""
+    x, y, z = p; return (y - k * x, z - h * x)
+
 def _word(w): return w.split("-") if "-" in w else re.findall(r".[′″₀-₉]*", w)
 def _items(s): return [x.strip() for x in s.split(";") if x.strip()] if isinstance(s, str) else list(s)
 class _Done:

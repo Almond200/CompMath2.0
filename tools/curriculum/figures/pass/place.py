@@ -5,7 +5,7 @@ R=pathlib.Path(__file__).resolve().parents[4]; bk={"A":"algebra","G":"geometry",
 fs=R/f"tools/curriculum/figures/{ch[0].lower()}{ch[1]}_{n:02d}.py"; dj=R/f"js/data/curriculum/{bk}/{ch[0].lower()}{ch[1]}.{n:02d}.js"
 code=pathlib.Path(blk).read_text().strip()+"\n"; t=fs.read_text(); M="# ---- problems drawn in the figure pass (2026-12-23) ----\n"
 if M in t: t=t[:t.index(M)]+t[t.index("# ---- end of the figure pass ----\n")+len("# ---- end of the figure pass ----\n"):]
-i=t.rindex("\njs = (")+1 if "\njs = (" in t else t.rindex("\ndone()")+1
+i=max(t.rfind(m) for m in ("\njs = (","\nout = (","\ndone()"))+1; assert i,"no place for the block"
 fs.write_text(t[:i]+M+"from quick import *  # noqa: F401,F403,E402\n"+code+"# ---- end of the figure pass ----\n"+t[i:])
 r=subprocess.run([sys.executable,str(fs)],capture_output=True,text=True); print((r.stdout+r.stderr).strip()[-900:])
 if r.returncode: sys.exit(1)

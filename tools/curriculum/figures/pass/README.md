@@ -11,7 +11,3 @@ A diagram for every visual problem, Checkpoint and Example that has none (owner,
 5. Run `python3 tools/bump-versions.py --changed`, `check-chapters.cjs`, `check-display-width.cjs`, and `check-pages.cjs` with `PART=pages CHAPTERS=G2.7`. Merge a chapter or two at a time.
 
 `place.py` finds the figure file as `tools/curriculum/figures/g2_07.py`. Volume I and III geometry keep some figures in `geometry1.py`, `geometry3.py` and the `_review.py` files; look there first.
-
-## Drafts
-
-[drafts/g2.06.py](drafts/g2.06.py) holds G2.6's figures, written but not placed or looked at. Start with step 3; the first label to fix is named at its top. Delete it once G2.6 is merged.

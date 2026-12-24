@@ -345,11 +345,13 @@ Chapter G2.7 extends trigonometric ratios to all triangles: the laws of sines an
     "ex-amc17": {
       kind: "example", slug: "2017-amc-10b-10",
       title: "Two conditions, two unknowns",
-      solution: String.raw`__Perpendicular.__ The normal vectors are $(a,-2)$ and $(2,b)$, so the {{ref:thm-lines}} gives $2a-2b=0$, that is, $a=b$.
+      solution: String.raw`__Perpendicular.__ The normal vectors are $(a,-2)$ and $(2,b)$, so the {{ref:thm-lines}} gives $2a-2b=0$, that is, $a=b$ ({{ref:fig:ex-amc17}}).
 
 __Through the point.__ $(1,-5)$ is on both lines: $a+10=c$ and $2-5b=-c$.
 
-__Solving.__ With $b=a$: $a+10=5a-2$, so $a=3$ and $c=13$, choice (E). (Check: $3x-2y=13$ and $2x+3y=-13$ meet at $(1,-5)$, with slopes $\tfrac32$ and $-\tfrac23$.)`
+__Solving.__ With $b=a$: $a+10=5a-2$, so $a=3$ and $c=13$, choice (E). (Check: $3x-2y=13$ and $2x+3y=-13$ meet at $(1,-5)$, with slopes $\tfrac32$ and $-\tfrac23$.)
+
+{{fig:ex-amc17}}`
     },
     "p-ahsme61": {
       kind: "practice", slug: "1961-ahsme-3",
@@ -359,7 +361,9 @@ __Solving.__ With $b=a$: $a+10=5a-2$, so $a=3$ and $c=13$, choice (E). (Check: $
     "p-amc03": {
       kind: "practice", slug: "2003-amc-10b-11",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $(10,15)$, a line of slope $m$ reaches $y=0$ after a horizontal change of $\tfrac{15}m$. The $x$-intercepts are $10-\tfrac{15}3=5$ and $10-\tfrac{15}5=7$, which are $2$ apart: choice (A).`
+      solution: String.raw`From $(10,15)$, a line of slope $m$ reaches $y=0$ after a horizontal change of $\tfrac{15}m$ ({{ref:fig:p-amc03}}). The $x$-intercepts are $10-\tfrac{15}3=5$ and $10-\tfrac{15}5=7$, which are $2$ apart: choice (A).
+
+{{fig:p-amc03}}`
     },
     "p-family": {
       kind: "practice",
@@ -377,7 +381,9 @@ __Solving.__ With $b=a$: $a+10=5a-2$, so $a=3$ and $c=13$, choice (E). (Check: $
       kind: "checkpoint",
       q: String.raw`The line $3x+4y=12$ meets the axes at $(4,0)$ and $(0,3)$. How far is the origin from the line?`,
       answer: "12/5",
-      solution: String.raw`The axes and the line enclose a right triangle with legs $4$ and $3$ and hypotenuse $5$. The distance from the origin to the line is the altitude to the hypotenuse, $\dfrac{4\cdot3}{5}=\dfrac{12}5$ (G1.4.3).`
+      solution: String.raw`The axes and the line enclose a right triangle with legs $4$ and $3$ and hypotenuse $5$ ({{ref:fig:c-origin}}). The distance from the origin to the line is the altitude to the hypotenuse, $\dfrac{4\cdot3}{5}=\dfrac{12}5$ (G1.4.3).
+
+{{fig:c-origin}}`
     },
     "ex-ahsme63": {
       kind: "example", slug: "1963-ahsme-33",
@@ -394,7 +400,9 @@ __A common slip.__ Comparing $6$ and $c$ directly, as if the distance were $|6-c
       kind: "practice",
       problem: String.raw`Find the area of the triangle with vertices $(0,0)$, $(4,1)$ and $(1,3)$, using a base and the distance to it.`,
       answer: "11/2",
-      solution: String.raw`The base from $(0,0)$ to $(4,1)$ has length $\sqrt{17}$ and lies on $x-4y=0$. The height is the distance from $(1,3)$ to that line, $\dfrac{|1-12|}{\sqrt{17}}=\dfrac{11}{\sqrt{17}}$ ({{ref:thm-point-line}}). The area is $\tfrac12\cdot\sqrt{17}\cdot\tfrac{11}{\sqrt{17}}=\tfrac{11}2$.`
+      solution: String.raw`The base from $(0,0)$ to $(4,1)$ has length $\sqrt{17}$ and lies on $x-4y=0$ ({{ref:fig:p-area}}). The height is the distance from $(1,3)$ to that line, $\dfrac{|1-12|}{\sqrt{17}}=\dfrac{11}{\sqrt{17}}$ ({{ref:thm-point-line}}). The area is $\tfrac12\cdot\sqrt{17}\cdot\tfrac{11}{\sqrt{17}}=\tfrac{11}2$.
+
+{{fig:p-area}}`
     },
     "p-ahsme61b": {
       kind: "practice", slug: "1961-ahsme-40",
@@ -410,11 +418,13 @@ __A common slip.__ Comparing $6$ and $c$ directly, as if the distance were $|6-c
     "ex-utah20": {
       kind: "example", slug: "2020-utah-state-math-contest-junior-21",
       title: "Reflecting in a line through the origin",
-      solution: String.raw`__The formula.__ The line is $3x-y=0$, so $(A,B)=(3,-1)$ and $C=0$. For $P=(-5,5)$, $3(-5)-5=-20$, and the {{ref:thm-reflect}} gives
+      solution: String.raw`__The formula.__ The line is $3x-y=0$, so $(A,B)=(3,-1)$ and $C=0$ ({{ref:fig:ex-utah20}}). For $P=(-5,5)$, $3(-5)-5=-20$, and the {{ref:thm-reflect}} gives
 $$\begin{aligned}Q&=(-5,5)-\frac{2(-20)}{10}(3,-1)\\&=(-5,5)+4(3,-1)=(7,1).\end{aligned}$$
 The $x$-coordinate is $7$, choice (d).
 
-__A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3x$, and $PQ$ has direction $(12,-4)$, perpendicular to the line's direction $(1,3)$.`
+__A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3x$, and $PQ$ has direction $(12,-4)$, perpendicular to the line's direction $(1,3)$.
+
+{{fig:ex-utah20}}`
     },
     "p-ahsme92": {
       kind: "practice", slug: "1992-ahsme-12",
@@ -427,7 +437,9 @@ __A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3
         String.raw`Folding the paper reflects every point in the fold. Which line is the fold, given that it sends $(0,2)$ to $(4,0)$?`
       ],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The fold is the perpendicular bisector of the segment from $(0,2)$ to $(4,0)$: it passes through the midpoint $(2,1)$ with slope $2$, so it is $2x-y-3=0$. Folding reflects in this line. For $(7,3)$, $2\cdot7-3-3=8$, and the {{ref:thm-reflect}} gives $(7,3)-\tfrac{16}5(2,-1)=\left(\tfrac35,\tfrac{31}5\right)$. So $m+n=\tfrac{34}5=6.8$, choice (B).`
+      solution: String.raw`The fold is the perpendicular bisector of the segment from $(0,2)$ to $(4,0)$: it passes through the midpoint $(2,1)$ with slope $2$, so it is $2x-y-3=0$ ({{ref:fig:p-ahsme98}}). Folding reflects in this line. For $(7,3)$, $2\cdot7-3-3=8$, and the {{ref:thm-reflect}} gives $(7,3)-\tfrac{16}5(2,-1)=\left(\tfrac35,\tfrac{31}5\right)$. So $m+n=\tfrac{34}5=6.8$, choice (B).
+
+{{fig:p-ahsme98}}`
     },
     "p-pumac10": {
       kind: "practice", slug: "2010-pumac-division-b-geometry-2",
@@ -459,12 +471,16 @@ __The synthetic view.__ The angle at the origin is right, so the circle has diam
     "p-lehigh01": {
       kind: "practice", slug: "2001-lehigh-math-contest-18",
       answer: "6", prompt: "Enter the y-coordinate.",
-      solution: String.raw`$(-1,2)$ and $(3,2)$ have the same $y$-coordinate, so the perpendicular bisector of the segment between them is $x=1$: the center is $(1,k)$. Equal distances to $(-1,2)$ and $(5,4)$: $4+(k-2)^2=16+(k-4)^2$, which gives $4k=24$ and $k=6$.`
+      solution: String.raw`$(-1,2)$ and $(3,2)$ have the same $y$-coordinate, so the perpendicular bisector of the segment between them is $x=1$: the center is $(1,k)$ ({{ref:fig:p-lehigh01}}). Equal distances to $(-1,2)$ and $(5,4)$: $4+(k-2)^2=16+(k-4)^2$, which gives $4k=24$ and $k=6$.
+
+{{fig:p-lehigh01}}`
     },
     "p-pumac16": {
       kind: "practice", slug: "2016-pumac-division-a-geometry-2",
       answer: "36", prompt: "Enter $m+n$.",
-      solution: String.raw`Put $A=(0,0)$, $B=(8,0)$, $C=(8,8)$, $D=(0,8)$, so $M=(8,4)$. The center is on the perpendicular bisector $y=4$ of $AD$: $O=(h,4)$ with $h^2+16=(8-h)^2$, so $h=3$ and the radius is $5$. On $AB$ ($y=0$): $(x-3)^2+16=25$ gives $X=(6,0)$. Line $AM$ is $y=\tfrac x2$, and $OX$ is $(3+3t,\,4-4t)$; they meet when $4-4t=\tfrac{3+3t}2$, at $t=\tfrac5{11}$. Since $OX=5$, $OY=\tfrac{25}{11}$, and $m+n=36$.`
+      solution: String.raw`Put $A=(0,0)$, $B=(8,0)$, $C=(8,8)$, $D=(0,8)$, so $M=(8,4)$ ({{ref:fig:p-pumac16}}). The center is on the perpendicular bisector $y=4$ of $AD$: $O=(h,4)$ with $h^2+16=(8-h)^2$, so $h=3$ and the radius is $5$. On $AB$ ($y=0$): $(x-3)^2+16=25$ gives $X=(6,0)$. Line $AM$ is $y=\tfrac x2$, and $OX$ is $(3+3t,\,4-4t)$; they meet when $4-4t=\tfrac{3+3t}2$, at $t=\tfrac5{11}$. Since $OX=5$, $OY=\tfrac{25}{11}$, and $m+n=36$.
+
+{{fig:p-pumac16}}`
     },
     "c-classify": {
       kind: "checkpoint",
@@ -477,7 +493,9 @@ __The synthetic view.__ The angle at the origin is right, so the circle has diam
       kind: "checkpoint",
       q: String.raw`The horizontal line through $P=(7,1)$ meets the circle $x^2+y^2=25$ at $A$ and $B$. Find $PA\cdot PB$.`,
       answer: "25",
-      solution: String.raw`On $y=1$ the circle gives $x^2=24$, so $A=(-\sqrt{24},1)$ and $B=(\sqrt{24},1)$. Then $PA\cdot PB=(7+\sqrt{24})(7-\sqrt{24})=49-24=25$.`
+      solution: String.raw`On $y=1$ the circle gives $x^2=24$, so $A=(-\sqrt{24},1)$ and $B=(\sqrt{24},1)$ ({{ref:fig:c-secants}}). Then $PA\cdot PB=(7+\sqrt{24})(7-\sqrt{24})=49-24=25$.
+
+{{fig:c-secants}}`
     },
     "ex-power": {
       kind: "example",
@@ -501,7 +519,9 @@ __A check.__ The circle is $(x-2)^2+(y-3)^2=25$: center $O=(2,3)$, radius $5$. T
       kind: "practice",
       problem: String.raw`How many points $(x,y)$ with integer coordinates satisfy $x^2+y^2<10$?`,
       answer: "29",
-      solution: String.raw`The region is the inside of the circle of radius $\sqrt{10}$. Count by columns: $x=0$ allows $y^2<10$, so $y=-3,\dots,3$ ($7$ points); $x=\pm1$ allows $y^2<9$, $y=-2,\dots,2$ ($5$ each); $x=\pm2$ allows $y^2<6$, again $5$ each; $x=\pm3$ allows only $y=0$. Total $7+10+10+2=29$.`
+      solution: String.raw`The region is the inside of the circle of radius $\sqrt{10}$ ({{ref:fig:p-lattice}}). Count by columns: $x=0$ allows $y^2<10$, so $y=-3,\dots,3$ ($7$ points); $x=\pm1$ allows $y^2<9$, $y=-2,\dots,2$ ($5$ each); $x=\pm2$ allows $y^2<6$, again $5$ each; $x=\pm3$ allows only $y=0$. Total $7+10+10+2=29$.
+
+{{fig:p-lattice}}`
     },
     "ex-umd13": {
       kind: "example", slug: "2013-umd-hsmc-part-i-10",
@@ -538,20 +558,26 @@ __The other way.__ Substituting $x=\tfrac{4y-5}3$ gives $25y^2-40y-56=0$, whose 
     "p-ahsme65": {
       kind: "practice", slug: "1965-ahsme-13",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line $3x-5y+15=0$ is $\tfrac{15}{\sqrt{34}}\approx2.57$ from the origin, less than $4$, so it cuts a chord of the disk $x^2+y^2\le16$, and every point of that chord is a solution: infinitely many, choice (E).`
+      solution: String.raw`The line $3x-5y+15=0$ is $\tfrac{15}{\sqrt{34}}\approx2.57$ from the origin, less than $4$, so it cuts a chord of the disk $x^2+y^2\le16$, and every point of that chord is a solution: infinitely many, choice (E) ({{ref:fig:p-ahsme65}}).
+
+{{fig:p-ahsme65}}`
     },
     "p-semicircle": {
       kind: "practice",
       problem: String.raw`The line $y=k(x+2)$ meets the semicircle $y=\sqrt{1-x^2}$ in exactly two points exactly when $a\le k<b$. Find $a+b$.`,
       answer: "sqrt(3)/3",
-      solution: String.raw`The semicircle is the upper half of $x^2+y^2=1$, including $(\pm1,0)$; the lines all pass through $(-2,0)$. For $k<0$ the line is below the axis to the right of $-2$ and misses the semicircle. For $k=0$ it is the axis, meeting the semicircle at $(-1,0)$ and $(1,0)$: two points. As $k$ grows, the line still cuts the upper half twice until it becomes tangent, when its distance from the origin, $\tfrac{2k}{\sqrt{1+k^2}}$, equals $1$: $k=\tfrac1{\sqrt3}$. So $a=0$, $b=\tfrac{\sqrt3}3$, and $a+b=\tfrac{\sqrt3}3$. (A positive discriminant alone would also accept small negative $k$, whose two points are on the lower half.)`
+      solution: String.raw`The semicircle is the upper half of $x^2+y^2=1$, including $(\pm1,0)$; the lines all pass through $(-2,0)$ ({{ref:fig:p-semicircle}}). For $k<0$ the line is below the axis to the right of $-2$ and misses the semicircle. For $k=0$ it is the axis, meeting the semicircle at $(-1,0)$ and $(1,0)$: two points. As $k$ grows, the line still cuts the upper half twice until it becomes tangent, when its distance from the origin, $\tfrac{2k}{\sqrt{1+k^2}}$, equals $1$: $k=\tfrac1{\sqrt3}$. So $a=0$, $b=\tfrac{\sqrt3}3$, and $a+b=\tfrac{\sqrt3}3$. (A positive discriminant alone would also accept small negative $k$, whose two points are on the lower half.)
+
+{{fig:p-semicircle}}`
     },
     "c-position": {
       kind: "checkpoint",
       q: String.raw`How are the circles $x^2+y^2=4$ and $(x-3)^2+y^2=1$ placed?`,
       choices: ["Outside each other", "Externally tangent", "Intersecting", "Internally tangent"],
       answer: "B",
-      solution: String.raw`$d=3=2+1=r_1+r_2$.`
+      solution: String.raw`$d=3=2+1=r_1+r_2$ ({{ref:fig:c-position}}).
+
+{{fig:c-position}}`
     },
     "ex-amc17b": {
       kind: "example", slug: "2017-amc-12b-9",
@@ -567,7 +593,9 @@ __Why it works.__ Both common points satisfy both equations, hence their differe
     "p-amc23": {
       kind: "practice", slug: "2023-amc-12b-10",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The circles are $(x-4)^2+y^2=16$ and $x^2+(y-10)^2=100$, that is, $x^2+y^2-8x=0$ and $x^2+y^2-20y=0$. Subtracting, $-8x+20y=0$: the common chord is $y=\tfrac25x$, of slope $\tfrac25$, choice (E).`
+      solution: String.raw`The circles are $(x-4)^2+y^2=16$ and $x^2+(y-10)^2=100$, that is, $x^2+y^2-8x=0$ and $x^2+y^2-20y=0$ ({{ref:fig:p-amc23}}). Subtracting, $-8x+20y=0$: the common chord is $y=\tfrac25x$, of slope $\tfrac25$, choice (E).
+
+{{fig:p-amc23}}`
     },
     "p-tangent-param": {
       kind: "practice",
@@ -579,34 +607,44 @@ __Why it works.__ Both common points satisfy both equations, hence their differe
       kind: "example",
       title: "A ratio of distances gives a circle",
       problem: String.raw`Find the locus of points $P$ with $PA=2PB$, where $A=(0,0)$ and $B=(3,0)$.`,
-      solution: String.raw`__The equation.__ $PA^2=4PB^2$: $x^2+y^2=4\left((x-3)^2+y^2\right)$, which simplifies to $3x^2+3y^2-24x+36=0$, or $x^2+y^2-8x+12=0$.
+      solution: String.raw`__The equation.__ $PA^2=4PB^2$: $x^2+y^2=4\left((x-3)^2+y^2\right)$, which simplifies to $3x^2+3y^2-24x+36=0$, or $x^2+y^2-8x+12=0$ ({{ref:fig:ex-apollonius}}).
 
 __The curve.__ Completing the square, $(x-4)^2+y^2=4$: the circle with center $(4,0)$ and radius $2$.
 
-__A check.__ The circle meets the axis at $(2,0)$ and $(6,0)$; for both, the distance to $A$ is twice the distance to $B$ ($2=2\cdot1$ and $6=2\cdot3$). Such a circle is called an Apollonius circle.`
+__A check.__ The circle meets the axis at $(2,0)$ and $(6,0)$; for both, the distance to $A$ is twice the distance to $B$ ($2=2\cdot1$ and $6=2\cdot3$). Such a circle is called an Apollonius circle.
+
+{{fig:ex-apollonius}}`
     },
     "c-locus": {
       kind: "checkpoint",
       q: String.raw`With $A=(-2,0)$ and $B=(2,0)$, the points $P$ with $PA^2+PB^2=26$ form a circle. Find its radius.`,
       answer: "3",
-      solution: String.raw`$(x+2)^2+y^2+(x-2)^2+y^2=2x^2+2y^2+8=26$, so $x^2+y^2=9$.`
+      solution: String.raw`$(x+2)^2+y^2+(x-2)^2+y^2=2x^2+2y^2+8=26$, so $x^2+y^2=9$ ({{ref:fig:c-locus}}).
+
+{{fig:c-locus}}`
     },
     "c-mid": {
       kind: "checkpoint",
       q: String.raw`The line $y=x-2$ passes through $P=(2,0)$ and cuts a chord from the circle $x^2+y^2=16$. Find the $x$-coordinate of the chord's midpoint.`,
       answer: "1",
-      solution: String.raw`Substituting, $x^2+(x-2)^2=16$, that is, $x^2-2x-6=0$, so $x=1\pm\sqrt7$. The midpoint has $x=1$, and on the line $y=-1$.`
+      solution: String.raw`Substituting, $x^2+(x-2)^2=16$, that is, $x^2-2x-6=0$, so $x=1\pm\sqrt7$ ({{ref:fig:c-mid}}). The midpoint has $x=1$, and on the line $y=-1$.
+
+{{fig:c-mid}}`
     },
     "p-ahsme75": {
       kind: "practice", slug: "1975-ahsme-11",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By {{ref:thm-midpoints}}, the midpoints form the whole circle with diameter $CP$, where $C$ is the center of $K$: choice (E). (The chord perpendicular to $CP$ has midpoint $P$, and the diameter through $P$ has midpoint $C$, so no point is missing.)`
+      solution: String.raw`By {{ref:thm-midpoints}}, the midpoints form the whole circle with diameter $CP$, where $C$ is the center of $K$: choice (E) ({{ref:fig:p-ahsme75}}). (The chord perpendicular to $CP$ has midpoint $P$, and the diameter through $P$ has midpoint $C$, so no point is missing.)
+
+{{fig:p-ahsme75}}`
     },
     "p-midlocus": {
       kind: "practice",
       problem: String.raw`$Q$ moves on the circle $x^2+y^2=16$, and $A=(6,0)$. Find the area enclosed by the path of the midpoint of $AQ$.`,
       answer: "4pi",
-      solution: String.raw`Write $Q=(u,v)$ with $u^2+v^2=16$ and the midpoint $M=(x,y)=\left(\tfrac{u+6}2,\tfrac v2\right)$. Then $u=2x-6$ and $v=2y$, and eliminating them: $(2x-6)^2+(2y)^2=16$, that is, $(x-3)^2+y^2=4$. The path is a circle of radius $2$, enclosing area $4\pi$.`
+      solution: String.raw`Write $Q=(u,v)$ with $u^2+v^2=16$ and the midpoint $M=(x,y)=\left(\tfrac{u+6}2,\tfrac v2\right)$ ({{ref:fig:p-midlocus}}). Then $u=2x-6$ and $v=2y$, and eliminating them: $(2x-6)^2+(2y)^2=16$, that is, $(x-3)^2+y^2=4$. The path is a circle of radius $2$, enclosing area $4\pi$.
+
+{{fig:p-midlocus}}`
     },
     "ex-ahsme96": {
       kind: "example", slug: "1996-ahsme-25",
@@ -622,24 +660,32 @@ The largest value is $33+40=73$, choice (B), reached where the line $3x+4y=73$ t
     "p-bmt19": {
       kind: "practice", slug: "2019-bmt-algebra-6",
       answer: "11/2", prompt: "Enter the maximum.",
-      solution: String.raw`The circle is $(x-4)^2+(y-3)^2=5$. On it $x\ge4-\sqrt5>0$ and $y\ge3-\sqrt5>0$, so $\tfrac xy$ is the reciprocal of the positive slope $m=\tfrac yx$ of the line from the origin. A line $y=mx$ meets the circle when $\dfrac{|4m-3|}{\sqrt{m^2+1}}\le\sqrt5$, that is, $11m^2-24m+4\le0$, so $\tfrac2{11}\le m\le2$. The maximum of $\tfrac xy=\tfrac1m$ is $\tfrac{11}2$, on the less steep tangent.`
+      solution: String.raw`The circle is $(x-4)^2+(y-3)^2=5$ ({{ref:fig:p-bmt19}}). On it $x\ge4-\sqrt5>0$ and $y\ge3-\sqrt5>0$, so $\tfrac xy$ is the reciprocal of the positive slope $m=\tfrac yx$ of the line from the origin. A line $y=mx$ meets the circle when $\dfrac{|4m-3|}{\sqrt{m^2+1}}\le\sqrt5$, that is, $11m^2-24m+4\le0$, so $\tfrac2{11}\le m\le2$. The maximum of $\tfrac xy=\tfrac1m$ is $\tfrac{11}2$, on the less steep tangent.
+
+{{fig:p-bmt19}}`
     },
     "p-lehigh20": {
       kind: "practice", slug: "2020-lehigh-math-contest-10",
       answer: "1", prompt: "Enter the minimum.",
-      solution: String.raw`$x^2+y^2$ is the squared distance from the origin to a point of the circle with center $(5,12)$ and radius $14$. The origin is $13$ from the center, inside the circle, so the nearest point of the circle is $14-13=1$ away, along the ray from the center through the origin. The minimum is $1$.`
+      solution: String.raw`$x^2+y^2$ is the squared distance from the origin to a point of the circle with center $(5,12)$ and radius $14$ ({{ref:fig:p-lehigh20}}). The origin is $13$ from the center, inside the circle, so the nearest point of the circle is $14-13=1$ away, along the ray from the center through the origin. The minimum is $1$.
+
+{{fig:p-lehigh20}}`
     },
     "p-line-dist": {
       kind: "practice",
       problem: String.raw`$P$ is on the circle $x^2+y^2=4$ and $Q$ on the line $3x+4y=25$. Find the smallest possible $PQ$.`,
       answer: "3",
-      solution: String.raw`The line is $\tfrac{25}5=5$ from the center, so it misses the circle of radius $2$. The closest points lie on the perpendicular from the center to the line, and $PQ\ge5-2=3$, with equality there.`
+      solution: String.raw`The line is $\tfrac{25}5=5$ from the center, so it misses the circle of radius $2$ ({{ref:fig:p-line-dist}}). The closest points lie on the perpendicular from the center to the line, and $PQ\ge5-2=3$, with equality there.
+
+{{fig:p-line-dist}}`
     },
     "c-ext": {
       kind: "checkpoint",
       q: String.raw`Two circles with radii $8$ and $3$ have centers $13$ apart. Find the length of an external common tangent.`,
       answer: "12",
-      solution: String.raw`$\sqrt{13^2-(8-3)^2}=\sqrt{144}=12$ ({{ref:thm-common-tangent}}).`
+      solution: String.raw`$\sqrt{13^2-(8-3)^2}=\sqrt{144}=12$ ({{ref:thm-common-tangent}}) ({{ref:fig:c-ext}}).
+
+{{fig:c-ext}}`
     },
     "ex-amc02": {
       kind: "example", slug: "2002-amc-12a-18",
@@ -667,12 +713,16 @@ __The pattern.__ Dividing $2\sqrt{r_1r}+2\sqrt{r_2r}=2\sqrt{r_1r_2}$ by $2\sqrt{
     "p-ahsme71": {
       kind: "practice", slug: "1971-ahsme-9",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The straight part of an uncrossed belt is an external common tangent. By the {{ref:thm-common-tangent}}, $24^2=d^2-(14-4)^2$, so $d^2=676$ and $d=26$, choice (D).`
+      solution: String.raw`The straight part of an uncrossed belt is an external common tangent ({{ref:fig:p-ahsme71}}). By the {{ref:thm-common-tangent}}, $24^2=d^2-(14-4)^2$, so $d^2=676$ and $d=26$, choice (D).
+
+{{fig:p-ahsme71}}`
     },
     "p-pumac20": {
       kind: "practice", slug: "2020-pumac-division-a-geometry-1",
       answer: "64", prompt: "Enter the length.",
-      solution: String.raw`Let $PQ=r$. $ODEP$ is a right trapezoid with parallel sides $OD=1$ and $PE=r$, both perpendicular to $DE$, and $DE=2\sqrt{1\cdot r}$ (tangent circles, external tangent). Its area is $\tfrac{1+r}2\cdot2\sqrt r=(1+r)\sqrt r=520$. Trying $\sqrt r=8$: $65\cdot8=520$, and the left side increases with $r$, so $r=64$.`
+      solution: String.raw`Let $PQ=r$ ({{ref:fig:p-pumac20}}). $ODEP$ is a right trapezoid with parallel sides $OD=1$ and $PE=r$, both perpendicular to $DE$, and $DE=2\sqrt{1\cdot r}$ (tangent circles, external tangent). Its area is $\tfrac{1+r}2\cdot2\sqrt r=(1+r)\sqrt r=520$. Trying $\sqrt r=8$: $65\cdot8=520$, and the left side increases with $r$, so $r=64$.
+
+{{fig:p-pumac20}}`
     },
     "p-ahsme76": {
       kind: "practice", slug: "1976-ahsme-26",
@@ -687,22 +737,30 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "r-umd15": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-15",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The perpendicular bisector of $(1,0)$, $(0,1)$ is $y=x$, so the center is $(h,h)$. Equal distances to $(1,0)$ and $(-1,-1)$: $(h-1)^2+h^2=2(h+1)^2$, so $h=-\tfrac16$, and $r^2=\tfrac{49}{36}+\tfrac1{36}=\tfrac{25}{18}$. The area is $\tfrac{25\pi}{18}$, choice (A).`
+      solution: String.raw`The perpendicular bisector of $(1,0)$, $(0,1)$ is $y=x$, so the center is $(h,h)$ ({{ref:fig:r-umd15}}). Equal distances to $(1,0)$ and $(-1,-1)$: $(h-1)^2+h^2=2(h+1)^2$, so $h=-\tfrac16$, and $r^2=\tfrac{49}{36}+\tfrac1{36}=\tfrac{25}{18}$. The area is $\tfrac{25\pi}{18}$, choice (A).
+
+{{fig:r-umd15}}`
     },
     "r-amc09": {
       kind: "practice", slug: "2009-amc-12b-9",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AB=3\sqrt2$ lies on $x+y=3$, and $C$ is on the parallel line $x+y=7$, so the height is the distance between the lines, $\tfrac{4}{\sqrt2}=2\sqrt2$ ({{ref:cor-parallel}}), wherever $C$ is. The area is $\tfrac12\cdot3\sqrt2\cdot2\sqrt2=6$, choice (A).`
+      solution: String.raw`$AB=3\sqrt2$ lies on $x+y=3$, and $C$ is on the parallel line $x+y=7$, so the height is the distance between the lines, $\tfrac{4}{\sqrt2}=2\sqrt2$ ({{ref:cor-parallel}}), wherever $C$ is ({{ref:fig:r-amc09}}). The area is $\tfrac12\cdot3\sqrt2\cdot2\sqrt2=6$, choice (A).
+
+{{fig:r-amc09}}`
     },
     "r-ahsme94": {
       kind: "practice", slug: "1994-ahsme-4",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The center is $(10,0)$ and the radius $15$. The point $(x,15)$ is $15$ above the axis, so it is the top of the circle: $x=10$, choice (A). (From the equation: $(x-10)^2+225=225$.)`
+      solution: String.raw`The center is $(10,0)$ and the radius $15$ ({{ref:fig:r-ahsme94}}). The point $(x,15)$ is $15$ above the axis, so it is the top of the circle: $x=10$, choice (A). (From the equation: $(x-10)^2+225=225$.)
+
+{{fig:r-ahsme94}}`
     },
     "r-lehigh07": {
       kind: "practice", slug: "2007-lehigh-math-contest-19",
       answer: "sqrt(2)", prompt: "Enter $A$.",
-      solution: String.raw`$x^2=y^2$ is the pair of lines $y=\pm x$. The circle with center $(A,0)$ and radius $1$ meets them when its center is within $1$ of them: $\tfrac{|A|}{\sqrt2}\le1$. The largest $A$ is $\sqrt2$.`
+      solution: String.raw`$x^2=y^2$ is the pair of lines $y=\pm x$ ({{ref:fig:r-lehigh07}}). The circle with center $(A,0)$ and radius $1$ meets them when its center is within $1$ of them: $\tfrac{|A|}{\sqrt2}\le1$. The largest $A$ is $\sqrt2$.
+
+{{fig:r-lehigh07}}`
     },
     "r-ahsme57": {
       kind: "practice", slug: "1957-ahsme-34",
@@ -712,17 +770,23 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "r-ahsme90": {
       kind: "practice", slug: "1990-ahsme-6",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A line $2$ from $A$ and $3$ from $B$ is a line tangent to the circles of radii $2$ about $A$ and $3$ about $B$: a common tangent. Since $AB=5=2+3$, the circles are externally tangent, and they have three common tangents, choice (D).`
+      solution: String.raw`A line $2$ from $A$ and $3$ from $B$ is a line tangent to the circles of radii $2$ about $A$ and $3$ about $B$: a common tangent ({{ref:fig:r-ahsme90}}). Since $AB=5=2+3$, the circles are externally tangent, and they have three common tangents, choice (D).
+
+{{fig:r-ahsme90}}`
     },
     "r-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-12",
       answer: "4", prompt: "Enter the number of lines.",
-      solution: String.raw`As in {{ref:r-ahsme90}}, the lines are the common tangents of the circles of radii $2$ about $(0,0)$ and $3$ about $(6,0)$. Since $6>2+3$, the circles are outside each other, and there are four.`
+      solution: String.raw`As in {{ref:r-ahsme90}}, the lines are the common tangents of the circles of radii $2$ about $(0,0)$ and $3$ about $(6,0)$ ({{ref:fig:r-lehigh10}}). Since $6>2+3$, the circles are outside each other, and there are four.
+
+{{fig:r-lehigh10}}`
     },
     "r-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-22",
       answer: "12", prompt: "Enter the length.",
-      solution: String.raw`By the {{ref:thm-common-tangent}}, $\sqrt{15^2-(4+5)^2}=\sqrt{144}=12$.`
+      solution: String.raw`By the {{ref:thm-common-tangent}}, $\sqrt{15^2-(4+5)^2}=\sqrt{144}=12$ ({{ref:fig:r-lehigh17}}).
+
+{{fig:r-lehigh17}}`
     },
     "r-lehigh01b": {
       kind: "practice", slug: "2001-lehigh-math-contest-31",
@@ -733,17 +797,23 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
       kind: "practice",
       problem: String.raw`The circle $x^2+y^2=25$ and a circle with center $(6,0)$ have a common chord of length $8$ lying between their centers. Find the radius of the second circle.`,
       answer: "5",
-      solution: String.raw`The common chord is perpendicular to the line of centers, and half of it is $4$, so it lies on $x=\pm3$ (from $x^2+16=25$). Between the centers means $x=3$, with endpoints $(3,\pm4)$, and the radius is the distance from $(6,0)$ to $(3,4)$: $5$.`
+      solution: String.raw`The common chord is perpendicular to the line of centers, and half of it is $4$, so it lies on $x=\pm3$ (from $x^2+16=25$) ({{ref:fig:r-common-chord}}). Between the centers means $x=3$, with endpoints $(3,\pm4)$, and the radius is the distance from $(6,0)$ to $(3,4)$: $5$.
+
+{{fig:r-common-chord}}`
     },
     "r-amc05": {
       kind: "practice", slug: "2005-amc-12b-14",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The radius is the distance from $(0,k)$ to $y=6$, which is $k-6$, and also its distance to $x-y=0$, which is $\tfrac{k}{\sqrt2}$. So $\tfrac k{\sqrt2}=k-6$, $k=\tfrac{6\sqrt2}{\sqrt2-1}=12+6\sqrt2$, and $r=6+6\sqrt2$, choice (E).`
+      solution: String.raw`The radius is the distance from $(0,k)$ to $y=6$, which is $k-6$, and also its distance to $x-y=0$, which is $\tfrac{k}{\sqrt2}$ ({{ref:fig:r-amc05}}). So $\tfrac k{\sqrt2}=k-6$, $k=\tfrac{6\sqrt2}{\sqrt2-1}=12+6\sqrt2$, and $r=6+6\sqrt2$, choice (E).
+
+{{fig:r-amc05}}`
     },
     "r-radical": {
       kind: "practice", proof: true,
       problem: String.raw`Two circles have different centers. Prove that the points with equal power with respect to both circles form a line perpendicular to the line of centers.`,
-      solution: String.raw`Write the circles as $x^2+y^2+D_ix+E_iy+F_i=0$. By the {{ref:thm-point-circle}}, the power of $(x,y)$ with respect to circle $i$ is the left side. Equal powers means $(D_1-D_2)x+(E_1-E_2)y+(F_1-F_2)=0$. The centers are $\left(-\tfrac{D_i}2,-\tfrac{E_i}2\right)$ and are different, so $(D_1-D_2,E_1-E_2)\ne(0,0)$, and the equation is a line. Its normal vector $(D_1-D_2,E_1-E_2)$ is $-2$ times the vector from the first center to the second, so the line is perpendicular to the line of centers.`
+      solution: String.raw`Write the circles as $x^2+y^2+D_ix+E_iy+F_i=0$ ({{ref:fig:r-radical}}). By the {{ref:thm-point-circle}}, the power of $(x,y)$ with respect to circle $i$ is the left side. Equal powers means $(D_1-D_2)x+(E_1-E_2)y+(F_1-F_2)=0$. The centers are $\left(-\tfrac{D_i}2,-\tfrac{E_i}2\right)$ and are different, so $(D_1-D_2,E_1-E_2)\ne(0,0)$, and the equation is a line. Its normal vector $(D_1-D_2,E_1-E_2)$ is $-2$ times the vector from the first center to the second, so the line is perpendicular to the line of centers.
+
+{{fig:r-radical}}`
     },
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-geometry-1",
@@ -751,7 +821,9 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
         String.raw`Where is the center? When does a circle contain the whole open unit disk, in terms of the distance between the centers?`
       ],
       answer: "61", prompt: "Enter the radius.",
-      solution: String.raw`The center is on the perpendicular bisector of the two points, the $x$-axis: $(h,0)$, with $R=\sqrt{h^2+121}$. The open unit disk is inside exactly when the circle of radius $1$ about the origin fits inside, $|h|+1\le R$ (Section G2.6.7). Squaring, $h^2+2|h|+1\le h^2+121$, so $|h|\le60$. The largest radius is $\sqrt{3600+121}=61$.`
+      solution: String.raw`The center is on the perpendicular bisector of the two points, the $x$-axis: $(h,0)$, with $R=\sqrt{h^2+121}$ ({{ref:fig:ch-hmmt21}}). The open unit disk is inside exactly when the circle of radius $1$ about the origin fits inside, $|h|+1\le R$ (Section G2.6.7). Squaring, $h^2+2|h|+1\le h^2+121$, so $|h|\le60$. The largest radius is $\sqrt{3600+121}=61$.
+
+{{fig:ch-hmmt21}}`
     },
     "ch-ahsme84": {
       kind: "practice", slug: "1984-ahsme-29",
@@ -759,7 +831,9 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
         String.raw`$\tfrac yx$ is the slope of the line from the origin to $(x,y)$. Which lines through the origin meet the circle?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\tfrac yx$ is the slope $m$ of the line from the origin to $(x,y)$ (no point of the circle has $x=0$, since the center is $3$ from the axis and the radius $\sqrt6<3$). The line $y=mx$ meets the circle when $\tfrac{|3m-3|}{\sqrt{m^2+1}}\le\sqrt6$, that is, $m^2-6m+1\le0$. The largest slope is $3+2\sqrt2$, choice (A).`
+      solution: String.raw`$\tfrac yx$ is the slope $m$ of the line from the origin to $(x,y)$ (no point of the circle has $x=0$, since the center is $3$ from the axis and the radius $\sqrt6<3$) ({{ref:fig:ch-ahsme84}}). The line $y=mx$ meets the circle when $\tfrac{|3m-3|}{\sqrt{m^2+1}}\le\sqrt6$, that is, $m^2-6m+1\le0$. The largest slope is $3+2\sqrt2$, choice (A).
+
+{{fig:ch-ahsme84}}`
     },
     "ch-smt23": {
       kind: "practice", slug: "2023-smt-general-22",
@@ -767,7 +841,9 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
         String.raw`Can the expression be written through the slope $\tfrac ba$ alone? How does it change as that slope grows?`
       ],
       answer: "121/34", prompt: "Enter the maximum.",
-      solution: String.raw`On the circle $a\ge1>0$. With $t=\left(\tfrac ba\right)^2$, the expression is $\dfrac{1+7t}{2+t}=7-\dfrac{13}{2+t}$, which increases with $t$. So we need the largest slope $\tfrac ba$ from the origin: the tangent from the origin to the circle with center $(5,0)$ and radius $4$, where $\tfrac{|5m|}{\sqrt{1+m^2}}=4$ gives $m^2=\tfrac{16}9$. The maximum is $\dfrac{1+\frac{112}9}{2+\frac{16}9}=\dfrac{121}{34}$.`
+      solution: String.raw`On the circle $a\ge1>0$ ({{ref:fig:ch-smt23}}). With $t=\left(\tfrac ba\right)^2$, the expression is $\dfrac{1+7t}{2+t}=7-\dfrac{13}{2+t}$, which increases with $t$. So we need the largest slope $\tfrac ba$ from the origin: the tangent from the origin to the circle with center $(5,0)$ and radius $4$, where $\tfrac{|5m|}{\sqrt{1+m^2}}=4$ gives $m^2=\tfrac{16}9$. The maximum is $\dfrac{1+\frac{112}9}{2+\frac{16}9}=\dfrac{121}{34}$.
+
+{{fig:ch-smt23}}`
     },
     "ch-amc25": {
       kind: "practice", slug: "2025-amc-10a-20",
@@ -775,11 +851,13 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
         String.raw`Where is the line of sight relative to the silo's circle, and how far is it from the center?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__Coordinates.__ Center $(0,0)$, radius $10$; MacDonald at $(-20,-15)$, McGregor at $(20,-g)$.
+      solution: String.raw`__Coordinates.__ Center $(0,0)$, radius $10$; MacDonald at $(-20,-15)$, McGregor at $(20,-g)$ ({{ref:fig:ch-amc25}}).
 
 __Tangency.__ A line of slope $s$ through $(-20,-15)$ is $sx-y+20s-15=0$, and tangency is $\dfrac{|20s-15|}{\sqrt{s^2+1}}=10$: $(20s-15)^2=100(s^2+1)$, which simplifies to $12s^2-24s+5=0$, so $s=1\pm\tfrac{\sqrt{21}}6$.
 
-__The value.__ At $x=20$ the line has $y=-15+40s$, so $g=15-40s$. Positive $g$ needs $s<\tfrac38$, so $s=1-\tfrac{\sqrt{21}}6$ and $g=\dfrac{20\sqrt{21}-75}{3}$. Then $a+b+c+d=20+21+75+3=119$, choice (A). (The point of contact, the foot of the perpendicular from the center, is near $(2.3,-9.7)$, between the two people, so the line of sight itself touches the silo.)`
+__The value.__ At $x=20$ the line has $y=-15+40s$, so $g=15-40s$. Positive $g$ needs $s<\tfrac38$, so $s=1-\tfrac{\sqrt{21}}6$ and $g=\dfrac{20\sqrt{21}-75}{3}$. Then $a+b+c+d=20+21+75+3=119$, choice (A). (The point of contact, the foot of the perpendicular from the center, is near $(2.3,-9.7)$, between the two people, so the line of sight itself touches the silo.)
+
+{{fig:ch-amc25}}`
     },
     "ch-lehigh24": {
       kind: "practice", slug: "2024-lehigh-math-contest-21",
@@ -787,7 +865,9 @@ __The value.__ At $x=20$ the line has $y=-15+40s$, so $g=15-40s$. Positive $g$ n
         String.raw`The expression is the squared distance between two points. As $\alpha$ and $\beta$ vary, on what curve does each point move?`
       ],
       answer: "81", prompt: "Enter the minimum.",
-      solution: String.raw`The expression is $PQ^2$ for $P=(3\cos\alpha,3\sin\alpha)$ and $Q=(8-5\sin\beta,\,15-5\cos\beta)$. As $\alpha$ and $\beta$ vary, $P$ runs over the circle of radius $3$ about the origin and $Q$ over the circle of radius $5$ about $(8,15)$. The centers are $17$ apart, more than $3+5$, so the circles are outside each other, and the closest points lie on the line of centers: $PQ\ge17-3-5=9$. The minimum is $81$.`
+      solution: String.raw`The expression is $PQ^2$ for $P=(3\cos\alpha,3\sin\alpha)$ and $Q=(8-5\sin\beta,\,15-5\cos\beta)$ ({{ref:fig:ch-lehigh24}}). As $\alpha$ and $\beta$ vary, $P$ runs over the circle of radius $3$ about the origin and $Q$ over the circle of radius $5$ about $(8,15)$. The centers are $17$ apart, more than $3+5$, so the circles are outside each other, and the closest points lie on the line of centers: $PQ\ge17-3-5=9$. The minimum is $81$.
+
+{{fig:ch-lehigh24}}`
     },
     "ch-lehigh05": {
       kind: "practice", slug: "2005-lehigh-math-contest-14",
@@ -795,7 +875,9 @@ __The value.__ At $x=20$ the line has $y=-15+40s$, so $g=15-40s$. Positive $g$ n
         String.raw`Look along the line of centers. Which point of each circle is farthest from the other circle, and how far apart are those two points?`
       ],
       answer: "(3+sqrt(5))/2", prompt: "Enter the radius.",
-      solution: String.raw`The centers $(0,0)$ and $(1,2)$ are $\sqrt5$ apart, and $\sqrt5>2-1$, so neither circle contains the other. A circle containing both must contain the far points of each on the line of centers, which are $1+\sqrt5+2$ apart; so its diameter is at least $3+\sqrt5$. The circle with that segment as diameter contains both (each small circle is internally tangent to it), so the smallest radius is $\tfrac{3+\sqrt5}2$.`
+      solution: String.raw`The centers $(0,0)$ and $(1,2)$ are $\sqrt5$ apart, and $\sqrt5>2-1$, so neither circle contains the other ({{ref:fig:ch-lehigh05}}). A circle containing both must contain the far points of each on the line of centers, which are $1+\sqrt5+2$ apart; so its diameter is at least $3+\sqrt5$. The circle with that segment as diameter contains both (each small circle is internally tangent to it), so the smallest radius is $\tfrac{3+\sqrt5}2$.
+
+{{fig:ch-lehigh05}}`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme94", "r-amc09", "r-umd15", "r-ahsme57", "r-lehigh07", "r-amc05", "r-lehigh01b", "r-common-chord", "r-radical", "r-ahsme90", "r-lehigh10", "r-lehigh17"] },

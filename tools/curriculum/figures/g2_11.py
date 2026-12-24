@@ -234,6 +234,139 @@ f.right(M_, O, Pb, 8); f.angle(O, Pa, Pb, 1, 34, "key2"); f.angle_label(O, Pa, P
 f.point(O, "O", at=-90)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def pol(f, a, b): return param(lambda t: mul(deg(t), f(math.radians(t))), a, b)   # r = f(theta), theta in degrees
+def arc(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+cos, sin, pi = math.cos, math.sin, math.pi
+Z = {"O": O, "P": mul(deg(30), 5)}; Z["H"] = (Z["P"][0], 0.0); assert near(Z["P"][1], 2.5)
+keep(draw("c-open", "The ship 5 km from the station in the direction 30 degrees north of east", "The ship is $P$ and the station is $O$. The colored leg points north.", Z, given="OPHO", key="HP", right="H:OP", ang="O:HP=30°", lens="OP=5", names={"H": ""}, rad=34))
+Z = {"O": O, "P": mul(deg(60), 2), "Q": mul(deg(-60), 2), "a": mul(deg(240), 1.4), "e": (2.0, 0.0)}
+keep(draw("c-equiv", "The point (2, pi/3) and its reflection (2, -pi/3) in the polar axis", "The dashed ray faces $\\frac{4\\pi}3$. Going backwards along it by $2$ leads to $P$.", Z, key="OP", key2="OQ", aux="Oa Oe", circ=[(O, 2, "aux")], names={"P": "P", "Q": "(2, −π/3)", "O": ""}, hide="a e", at={"P": 45, "Q": -45}))
+Z = {"O": O, "P": (-s, -1.0), "Q": (s, 1.0), "H": (-s, 0.0)}
+keep(draw("c-quad", "The points (-root 3, -1) and (root 3, 1) on one line through the origin", "Both points are on the line through $O$ with slope $\\frac1{\\sqrt3}$. They face opposite ways.", Z, key="OP", aux="OQ PH", axes=(-2.5, 2.5, -1.7, 1.7), right="H:OP", names={"O": "", "P": "(−√3, −1)", "Q": "(√3, 1)", "H": ""}, at={"P": -60, "Q": 60}))
+Z = {"O": O, "P": mul(deg(-30), 4), "a": mul(deg(150), 2.4), "H": (2 * s, 0.0)}; assert near(Z["P"][0], 2 * s)
+keep(draw("p-conv1", "The point (-4, 5pi/6), which lies in the fourth quadrant", "The dashed ray faces $\\frac{5\\pi}6$. The radius $-4$ goes the other way.", Z, key="OP", aux="Oa PH", axes=(-2.8, 4.4, -2.7, 1.8), right="H:OP", lens="OP!=4", names={"O": "", "P": "P", "H": ""}, hide="a", at={"P": -30}))
+Z = {"O": O, "B": (0.0, -20.0), "P": mul(deg(-30), 20), "H": (0.0, -10.0)}; assert near(Z["P"][1], -10)
+keep(draw("p-ferris", "The Ferris wheel with its bottom point and the rider 10 feet above it", "The rider at $P$ is $10$ feet above the bottom $B$.", Z, given="OB", key="OP", aux="HP", circ=[(O, 20, g)], right="H:OP", ang="O:BP=60°", lens="OP=20; OH=10; HB=10", names={"H": ""}, at={"O": 90, "B": -90}, rad=20))
+N = mul(deg(60), 2); Z = {"O": O, "N": N, "P": (4.0, 0.0), "a": add(N, mul(deg(150), 1.6))}; assert near(dot(sub(Z["P"], N), N), 0)
+keep(draw("c-line", "The line at distance 2 from the pole in the direction pi/3, crossing the polar axis at P", "Triangle $ONP$ is a $30^\\circ$–$60^\\circ$–$90^\\circ$ triangle.", Z, given="OP", key="aP", key2="ON", right="N:OP", ang="O:PN=60°", lens="ON=2", names={"N": ""}, hide="a", at={"O": 200, "P": -20}))
+Z = {"O": O, "A": (6.0, 0.0), "C": (3.0, 0.0), "P": mul(deg(40), 6 * cos(math.radians(40)))}
+keep(draw("p-columbus17", "The circle r = 6 cos(theta) with diameter OA = 6 and a point P of it", "In the right triangle $OPA$, $OP=6\\cos\\theta$.", Z, given="OA", key="OP", aux="PA", circ=[("C", 3, g)], right="P:OA", ang="O:AP=θ", lens="OP=r", hide="C", at={"O": 180, "A": 0}, rad=34))
+Z = {"C": (-.5, 1.0), "O": O}; R = math.sqrt(1.25)
+keep(draw("p-utah12", "The circle x^2 + y^2 + x - 2y = 0 through the pole with center (-1/2, 1)", "The curve is a circle with center $(-\\frac12,1)$ through the pole.", Z, aux="CO", circ=[("C", R, "key")], axes=(-2.1, 1.2, -.6, 2.6), names={"C": "(−1/2, 1)", "O": ""}, at={"C": 60}))
+Z = {"C": (2.0, 2 * s), "O": O, "T": (2.0, 2 * s + 4)}
+keep(draw("p-center", "The circle of radius 4 through the pole with center (2, 2 root 3)", "The highest point is $4$ above the center.", Z, key="CT", aux="OC", circ=[("C", 4, g)], axes=(-2.8, 7, -1.4, 8.6), lens="CT=4; OC!=4", names={"C": "(2, 2√3)", "O": "", "T": ""}, at={"C": -20}))
+Z5 = {"O": O}
+keep(draw("c-petals", "The rose r = 3 sin(5 theta) with five petals", "The five petals of $r=3\\sin5\\theta$.", Z5, curves=[(pol(lambda t: 3 * sin(5 * t), 0, 180), "key")], axes=(-3.6, 3.6, -3.4, 3.6), names={"O": ""}))
+def pol2(f, a, b, n=480): return [mul(deg(a + (b - a) * i / n), f(math.radians(a + (b - a) * i / n))) for i in range(n + 1)]
+keep(draw("p-petals2", "The rose r = cos(4 theta) with eight petals", "The eight petals of $r=\\cos4\\theta$.", Z5, curves=[(pol2(lambda t: cos(4 * t), 0, 360), "key")], axes=(-1.25, 1.25, -1.25, 1.25), names={"O": ""}))
+P = mul(deg(120), .5); Z = {"P": P, "Q": (P[0], -P[1]), "O": O}; assert near(P[0], -.25)
+keep(draw("p-cardx", "The cardioid r = 1 + cos(theta) with its two leftmost points", "The leftmost points are at $\\theta=\\pm\\frac{2\\pi}3$. The cusp is at the origin.", Z, aux="PQ", curves=[(pol2(lambda t: 1 + cos(t), 0, 360), "key")], axes=(-.8, 2.4, -1.6, 1.6), names={"P": "", "Q": "", "O": ""}))
+keep(draw("p-once", "The three-petal rose r = cos(3 theta) with the part traced for theta from 0 to pi/3 in color", "The colored part is traced for $0\\le\\theta\\le\\frac\\pi3$. It is one third of the rose.", Z5, curves=[(pol2(lambda t: cos(3 * t), 60, 180), g), (pol2(lambda t: cos(3 * t), 0, 60), "key")], axes=(-1, 1.3, -1.15, 1.15), names={"O": ""}))
+Z = {"O": O, "A": (1.0, 0.0), "B": (5.0, 0.0), "M": (0.0, 3.0)}
+keep(draw("p-roll", "The roll seen from the side: the tube of radius 1 cm, the outer circle of radius 5 cm and the average circle", "The layers average to a circle of diameter $6$ cm (dashed).", Z, key="OM", key2="AB", circ=[(O, 1, g), (O, 5, g), (O, 3, "aux")], lens="OM+=3; AB=4", names={k: "" for k in "OABM"}))
+Z = {"O": O, "A": mul(deg(30), 4), "B": mul(deg(120), 3)}; Z["e"] = (3.0, 0.0)
+keep(draw("c-tri", "The triangle with vertices at the pole, (4, pi/6) and (3, 2pi/3)", "The two directions are $90^\\circ$ apart.", Z, given="AB", key="OA OB", aux="Oe", right="O:AB", ang="O:eA=30°", lens="OA!=4; OB=3", names={"A": "", "B": "", "O": "O"}, hide="e", at={"O": 225}, rad=34))
+c = (2.6, 2.2); V = [add(c, mul(deg(20 + 72 * k), 1.4)) for k in range(5)]; Z = {"C": c}; Z.update({"P" + "₁₂₃₄₅"[k]: V[k] for k in range(5)}); assert near(norm(sub(mul((sum(v[0] for v in V), sum(v[1] for v in V)), .2), c)), 0)
+keep(draw("ex-columbus11", "A regular polygon centered at C with the vectors from C to its vertices", "A pentagon in place of the $503$-gon. The vectors from $C$ to the vertices add to zero.", Z, given="P₁-P₂-P₃-P₄-P₅-P₁", arrows=" ".join("C-P" + "₁₂₃₄₅"[k] for k in range(5)), axes=(-.4, 4.6, -.4, 4.2), at={"C": 128}))
+Z = {"A": (0.0, 1.0), "B": (0.0, -1.0), "O": O}
+keep(draw("p-meet", "The cardioids r = 1 + cos(theta) and r = 1 - cos(theta) with their three common points", "The three common points are the pole and two points on the vertical axis.", Z, curves=[(pol2(lambda t: 1 + cos(t), 0, 360), "key"), (pol2(lambda t: 1 - cos(t), 0, 360), "key2")], names={k: "" for k in "ABO"}))
+pts = [a for a in (10, 50, 130, 170, 250, 290)]; assert all(near(abs(2 * sin(math.radians(3 * a))), 1) for a in pts); Z = {"p%d" % i: deg(a) for i, a in enumerate(pts)}; assert all(near(2 * sin(math.radians(3 * a)), 1) for a in pts)
+keep(draw("p-rose", "The rose r = 2 sin(3 theta) and the circle r = 1 with their six common points", "Each of the three petals crosses the circle twice.", Z, circ=[(O, 1, g)], curves=[(pol2(lambda t: 2 * sin(3 * t), 0, 180), "key")], names={k: "" for k in Z}))
+V = [mul(deg(60 * k), 1 + 2 * (k % 2)) for k in range(6)]; Z = {"v%d" % k: V[k] for k in range(6)}; Z["O"] = O; assert near(polyarea(V), 4.5 * s)
+keep(draw("p-star", "The hexagon with vertices at distances 1 and 3 from the pole in turn", "Six triangles meet at the pole, each with sides $1$ and $3$ and a $60^\\circ$ angle.", Z, key="v0-v1-v2-v3-v4-v5-v0", aux=" ".join("O-v%d" % k for k in range(6)), fill="O-v0-v1", lens="O-v0!=1; O-v1=3", names={k: "" for k in Z}))
+Z = {"O": O, "A": mul(deg(100), 50), "B": mul(deg(-40), 60), "S": (60.0, 0.0), "T": (50.0, 0.0)}; Z["A"] = mul(deg(-55), 50); Z["B"] = mul(deg(55), 60)
+keep(draw("p-odell", "The two lanes with the runners' angles from the common starting line", "The angle at $O$ grows by $5$ radians per minute in each direction.", Z, given="OS", key="OA", key2="OB", circ=[(O, 50, "key"), (O, 60, "key2")], ang="O:AS", ang2="O:SB", lens="OA!=50; OB=60", names={"A": "", "B": "", "S": "", "T": ""}, at={"O": 180}))
+el = pol2(lambda t: 3 / (1 + .5 * cos(t)), 0, 360); Z = {"O": O, "A": (2.0, 0.0), "B": (-6.0, 0.0)}
+keep(draw("c-conic", "The ellipse r = 6/(2 + cos(theta)) with its focus at the pole and its major axis", "The vertices are $2$ and $6$ from the focus $O$.", Z, key="OA", key2="OB", curves=[(el, g)], lens="OA=2; OB=6", names={"A": "", "B": ""}, at={"O": -90}))
+f = lambda t: 4 / (1 + 3 * cos(t)); l0 = math.degrees(math.acos(-1 / 3)); a = 100; b1 = pol2(f, -a, a); b2 = pol2(f, 123, 237); Z = {"O": O, "A": (1.0, 0.0), "B": (2.0, 0.0)}; assert near(f(pi), -2)
+keep(draw("p-hyp", "The hyperbola r = 4/(1 + 3 cos(theta)) with a focus at the pole and its vertices (1, 0) and (2, 0)", "Both vertices are on the same side of the focus $O$.", Z, key="AB", curves=[(b1, g), (b2, g)], axes=(-4.5, 7, -8.6, 8.6), names={"A": "", "B": ""}, at={"O": 225}))
+# a chord with pieces 2 and 6: p = 3, e cos = 1/2
+e = .7; th = math.degrees(math.acos(.5 / e)); el = pol2(lambda t: 3 / (1 + e * cos(t)), 0, 360); Z = {"F": O, "A": mul(deg(th), 2), "B": mul(deg(th + 180), 6), "C": (0.0, 3.0), "D": (0.0, -3.0)}; assert near(3 / (1 - e * cos(math.radians(th))), 6)
+keep(draw("p-harm", "An ellipse with semi-latus rectum 3 and a focal chord with pieces 2 and x", "The dashed chord is the latus rectum, $3$ on each side of $F$.", Z, key="FA", key2="FB", aux="CD", curves=[(el, g)], lens="FA=2; FB=x; FC!=3", names={k: "" for k in "ABCD"}, at={"F": -35}))
+Z = {"F": O, "A": (0.0, 4.0), "B": (0.0, -4.0), "V": (-2.0, 0.0), "a": (-4.0, -4.6), "b": (-4.0, 4.6), "D": (-4.0, 4.0)}; f = lambda y: ((y * y - 16) / 8 + 0, y); assert near(f(4)[0], 0) and near(f(0)[0], -2)
+keep(draw("p-latus", "The parabola with focus at the pole, its directrix x = -4 and the chord AB perpendicular to the axis", "$A$ is $4$ from the focus and $4$ from the directrix.", Z, given="ab", key="AB", aux="AD", curves=[(param(f, -5.2, 5.2), g)], lens="FA=4; FB=4; AD=4", names={"V": "", "D": ""}, hide="a b", at={"F": 0, "A": 60, "B": -60}))
+Z = {"O": O, "A": mul(deg(30), 3), "B": mul(deg(150), 5)}; assert near(dist(Z["A"], Z["B"]), 7)
+keep(draw("c-dist", "The points (3, pi/6) and (5, 5pi/6) with the pole", "The angle at the pole is $\\frac{5\\pi}6-\\frac\\pi6=\\frac{2\\pi}3$.", Z, given="OA OB", key="AB", ang="O:AB=2π/3", lens="OA!=3; OB=5", names={"A": "", "B": ""}, at={"O": -90}))
+Z = {"O": O, "A": mul(deg(60), 12), "B": (9.0, 0.0)}; assert near(dist(Z["A"], Z["B"]) ** 2, 117)
+keep(draw("ex-lehigh99", "The hands of length 12 and 9 with a 60-degree angle between them", "$d$ is the third side of a triangle.", Z, given="OA OB", key="AB", ang="O:BA=60°", lens="OA=12; OB=9; AB=d", names={k: "" for k in "OAB"}))
+Z = {"O": O, "S": (1.0, 0.0), "A": deg(45), "B": deg(-45)}
+keep(draw("p-amc09", "The circular track with the quarter in the picture, centered on the starting line", "The picture shows $\\frac18$ of the track on each side of the starting line $S$.", Z, aux="OA OB OS", circ=[(O, 1, g)], curves=[(arc(O, 1, -45, 45), "key")], ang="O:SA O:BS", names={"A": "", "B": ""}, at={"O": 180, "S": 0}))
+Z = {"O": O, "A": mul(deg(15), 4), "B": mul(deg(75), 6)}; assert near(dist(Z["A"], Z["B"]), 2 * math.sqrt(7))
+keep(draw("p-near", "Points at distances 4 and 6 from the pole, pi/3 apart", "Turning the triangle about $O$ does not change it.", Z, given="OA OB", key="AB", ang="O:AB=π/3", lens="OA!=4; OB=6", names={"A": "", "B": ""}, at={"O": 225}))
+Z = {"O": O, "P": mul(deg(30), 4), "H": (0.0, 2.0), "z": (0.0, 3.6), "f": (2 * s, 0.0)}; assert near(Z["P"][1], 2)
+keep(draw("c-sph", "The vertical plane through the z-axis and the point, with rho = 4 and phi = pi/3 from the z-axis", "The plane through the $z$-axis and $P$. The angle $\\varphi$ is measured from the $z$-axis.", Z, key="OP", key2="OH", aux="HP Oz Of", right="H:OP", ang="O:PH=π/3", lens="OP!=4", names={"H": ""}, hide="z f", tags=[((0.0, 3.6), "z", 180)], at={"O": 225}))
+Z = {"C": O, "M": mul(deg(35), 1), "N": mul(deg(30), 1), "e": (1.0, 0.0), "n": (0.0, 1.0)}
+keep(draw("p-utah18", "The meridian circle through both cities with their latitudes 30 and 35 degrees", "Memphis is $M$ and New Orleans is $N$, $5^\\circ$ apart on one great circle.", Z, key="CM", key2="CN", aux="Ce Cn", curves=[(arc(O, 1, -8, 98), g)], names={"C": ""}, hide="e n", at={"M": 65, "N": -15}))
+pr = lambda x, y, z: add(add(mul((1.0, 0.0), y), mul((-.5, -.42), x)), (0.0, z))
+A, B = pr(2, 0, 1), pr(0, 2, 3); Z = {"O": O, "A": A, "B": B, "A₀": pr(2, 0, 0), "B₀": pr(0, 2, 0), "C": pr(0, 2, 1), "x": pr(3, 0, 0), "y": pr(0, 2.7, 0), "z": (0.0, 3.2)}
+keep(draw("p-cyl", "The points (2, 0, 1) and (0, 2, 3) with their shadows in the horizontal plane", "The shadows are $2\\sqrt2$ apart and the heights differ by $2$.", Z, key="AB", key2="ACB", given="O-A₀-B₀-O", aux="A-A₀ C-B₀ Ox Oy Oz", lens="CB=2; AC!=2√2", names={"A₀": "", "B₀": "", "C": "", "O": ""}, hide="x y z", at={"A": 160, "B": 60}))
+Z = {"O": O, "H": (0.0, 3.0), "P": (3.0, 3.0), "Q": (-3.0, 3.0)}
+keep(draw("p-cone", "The cone phi = pi/4 cut by the plane z = 3", "The radius of the circle equals its height above the vertex.", Z, given="OP OQ", key="HP", aux="OH", curves=[(param(lambda t: (3 * cos(math.radians(t)), 3 + .8 * sin(math.radians(t))), 0, 360), g)], ang="O:PH=45°", lens="HP=3; OH=3", names={"H": "", "P": "", "Q": ""}, at={"O": -90}))
+Z = {"A": (1.0, 0.0), "B": (0.0, 1.0), "O": O, "P": (1.0, 1.0)}
+keep(draw("p-lens2", "The circles r = 2 cos(theta) and r = 2 sin(theta) meeting at the pole and at (1, 1)", "The common chord $OP$ is seen at a right angle from each center.", Z, key="OP", aux="OAPBO", circ=[("A", 1, g), ("B", 1, g)], right="A:OP B:OP", names={"A": "", "B": ""}, at={"O": 225, "P": 45}))
+Z = {"O": O, "A": (r2, r2), "B": (-r2, r2), "a": (-4.0, -r2), "b": (4.0, -r2), "c": (4.0, r2), "d": (-4.0, r2)}
+keep(draw("p-ahsme94", "The 8 by 2 root 2 rectangle and the circle of radius 2 with the same center", "Each cap beyond a long side is seen at a right angle from $O$.", Z, given="abcda", key="OA OB", circ=[(O, 2, "key2")], right="O:AB", lens="OA!=2; bc=2√2; ab=8", names={"A": "", "B": ""}, hide="a b c d", at={"O": -90}))
+Z = {"a": (3.0, 3.0), "b": (-3.0, 3.0), "c": (-3.0, -3.0), "d": (3.0, -3.0), "O": O, "M": (3.0, 0.0)}
+keep(draw("p-amc21", "The region made of a square of side 6 and four half disks of radius 3", "A square of side $6$ and a half disk of radius $3$ on each side.", Z, aux="abcda", key="OM", curves=[(arc(mul(deg(90 * k), 3), 3, 90 * k - 90, 90 * k + 90), "key") for k in range(4)], axes=(-7, 7, -7, 7), lens="OM=3", names={"O": "", "M": ""}, hide="a b c d"))
+Z = {"O": O, "P": (-3.0, -3 * s), "H": (-3.0, 0.0)}; assert near(norm(Z["P"]), 6)
+keep(draw("r-conv", "The point (-3, -3 root 3) in the third quadrant with its reference triangle", "The point is $60^\\circ$ below the negative $x$-axis.", Z, key="OP", aux="PH", axes=(-4.2, 2.4, -6, 1.6), right="H:OP", ang="O:PH=60°", lens="OP=6; OH=3", names={"O": "", "P": "P", "H": ""}))
+N = mul(deg(60), 2); Z = {"O": O, "N": N, "a": (-1.0, 5 / s), "b": (4.6, -.6 / s)}; assert near(pdist(O, Z["a"], Z["b"]), 2)
+keep(draw("r-line", "The line at distance 2 from the pole in the direction pi/3", "The nearest point of the line is in the direction $\\frac\\pi3$.", Z, key="ab", key2="ON", axes=(-1.4, 5, -.8, 3.4), right="N:Oa", lens="ON=2", names={"O": "", "N": ""}, hide="a b"))
+keep(draw("r-sym", "The cardioid r = 1 + sin(theta), pointing up", "The cardioid $r=1+\\sin\\theta$.", Z5, curves=[(pol2(lambda t: 1 + sin(t), 0, 360), "key")], axes=(-1.7, 1.7, -.7, 2.4), names={"O": ""}))
+P = [mul(deg(30), .5), mul(deg(150), .5), (0.0, 1.0), O]; Z = dict(zip("PQRO", P))
+keep(draw("r-meet", "The circle r = sin(theta) and the rose r = cos(2 theta) with their four common points", "The circle and the four-petal rose share the pole, the top point and two more.", Z, curves=[(pol2(lambda t: cos(2 * t), 0, 360), "key"), (pol2(lambda t: sin(t), 0, 180), "key2")], names={k: "" for k in "PQRO"}))
+Z = {"O": O, "P": mul(deg(15), 2), "Q": mul(deg(75), 4), "S": mul(deg(135), 2)}; assert near(polyarea([Z[k] for k in "PQS"]), 3 * s)
+keep(draw("r-tri", "The triangle PQS with the pole O below side PS", "Triangles $OPQ$ and $OQS$ cover triangle $PQS$ and also triangle $OPS$, which is subtracted.", Z, key="PQSP", aux="OP OQ OS", fill2="OPS", ang="O:PQ=60° O:QS=60°", lens="OP!=2; OS=2", at={"O": -90}, rad=20))
+el = pol2(lambda t: 3 / (1 - .5 * cos(t)), 0, 360); th = math.degrees(math.acos(.5)); Z = {"O": O, "A": mul(deg(th), 4), "B": mul(deg(th + 180), 12 / 5)}; assert near(1 / 4 + 5 / 12, 2 / 3) and near(3 / (1 + .5 * .5), 12 / 5)
+keep(draw("p-chord", "The ellipse r = 6/(2 - cos(theta)) with a chord through the pole, one piece of length 4", "The two pieces lie in opposite directions from the focus $O$.", Z, key="OA", key2="OB", curves=[(el, g)], lens="OA=4; OB=x", names={"A": "", "B": ""}, at={"O": -20}))
+el = pol2(lambda t: 5 / (1 - 2 / 3 * cos(t)), 0, 360); Z = {"O": O, "A": (15.0, 0.0), "B": (-3.0, 0.0)}
+keep(draw("r-conic", "The ellipse r = 15/(3 - 2 cos(theta)) with its focus at the pole and its major axis", "The vertices are $15$ and $3$ from the focus $O$.", Z, key="OA", key2="OB", curves=[(el, g)], lens="OA=15; OB=3", names={"A": "", "B": ""}, at={"O": -90}))
+Z = {"O": O, "A": (2 * s, 2.0), "B": (-2 * s, 2.0), "H": (0.0, 2.0), "z": (0.0, 3.4)}; assert near(norm(Z["A"]), 4)
+keep(draw("r-sph", "The two points in the vertical plane through the z-axis, each 4 from O and 60 degrees from the axis", "Both points are $4$ from $O$ and at $\\frac\\pi3$ to the $z$-axis, on opposite sides.", Z, given="OA OB", key="AB", aux="Oz", right="H:OA", ang="O:AH=60° O:HB=60°", lens="OA!=4; OB=4", names={"A": "", "B": "", "H": ""}, hide="z", tags=[((0.0, 3.4), "z", 180)], at={"O": -90}, rad=22))
+Z = {"C": (1.0, -1.0), "O": O}
+keep(draw("r-columbus17", "The circle r = 2 cos(theta) - 2 sin(theta) through the pole with center (1, -1)", "The circle with center $(1,-1)$ passes through the pole.", Z, aux="CO", circ=[("C", r2, "key")], axes=(-1, 3, -3, 1), names={"C": "(1, −1)", "O": ""}, at={"C": -45}))
+Z = {"O": O, "S": (25.0, 0.0), "A": mul(deg(-20 / 25 * 180 / pi), 25)}
+keep(draw("r-cayley16", "The circular track when Louise starts at S and Alain has driven 20 km clockwise to A", "When Louise starts at $S$, the arc from $S$ to $A$ is $20$ km. The rest of the track is the first gap to close.", Z, aux="OS OA", circ=[(O, 25, g)], curves=[(arc(O, 25, 0, 360 - 20 / 25 * 180 / pi), "key")], lens="OS=25", at={"O": 180, "S": 0, "A": -30}))
+Z = {"O": O}
+keep(draw("r-aime03", "Concentric circles of radii 1 to 6 with a radius", "The first six circles. Each colored ring lies between radii $k-1$ and $k$ with $k$ even.", {"O": O, "A": (6.0, 0.0)}, circ=[(O, r, g) for r in range(1, 7)] + [(O, 2 * k - .5, "key") for k in (1, 2, 3)], aux="OA", names={"O": "", "A": ""}))
+fib = [1, 1, 2, 3, 5, 8, 13, 21]
+# squares placed around: (x, y, side), then the quarter circle in each
+sqs = []; x0 = y0 = 0.0; x1 = y1 = 1.0; sqs.append((0.0, 0.0, 1)); arcs = []
+dirs = ["R", "U", "L", "D"]
+for i, n in enumerate(fib[1:]):
+    d = dirs[i % 4]
+    if d == "R": sqs.append((x1, y0, n)); x1 += n
+    elif d == "U": sqs.append((x1 - n, y1, n)); y1 += n
+    elif d == "L": sqs.append((x0 - n, y1 - n, n)); x0 -= n
+    else: sqs.append((x0, y0 - n, n)); y0 -= n
+assert near((x1 - x0) * (y1 - y0), 714) and sum(n * n for _, _, n in sqs) == 714
+cs = []; Z = {}
+for i, (x, y, n) in enumerate(sqs):   # the arc's centre is the corner nearest the earlier squares, turning left all the way
+    k = (i - 1) % 4; c_, a = {0: ((x, y + n), 270), 1: ((x, y), 0), 2: ((x + n, y), 90), 3: ((x + n, y + n), 180)}[k]; cs.append((arc(c_, n, a, a + 90), "key"))
+    for j, p in enumerate(((x, y), (x + n, y), (x + n, y + n), (x, y + n))): Z["q%d_%d" % (i, j)] = p
+for u, v in zip(cs, cs[1:]): assert near(dist(u[0][-1], v[0][0]), 0), "spiral"
+keep(draw("r-chmmc15", "The 34 by 21 rectangle tiled by Fibonacci squares with the spiral of quarter circles", "The squares have sides $1,1,2,3,5,8,13,21$.", Z, given=" ".join("-".join("q%d_%d" % (i, j % 4) for j in range(5)) for i in range(8)), curves=cs, hide=" ".join(Z), lens="q7_0-q7_1=21"))
+p_ = 1.0; m = 1.1; ys = [(4 / m + sg * math.sqrt(16 / m ** 2 + 16)) / 2 for sg in (1, -1)]; A, B = [(y * y / 4, y) for y in ys]; M = mid(A, B); Z = {"A": A, "B": B, "F": (1.0, 0.0), "M": M, "T": (-1.0, M[1]), "P": (-1.0, A[1]), "Q": (-1.0, B[1]), "a": (-1.0, B[1] - 1.2), "b": (-1.0, A[1] + .8)}; assert near(pdist(Z["F"], A, B), 0) and near(dist(M, Z["T"]), dist(A, B) / 2)
+keep(draw("r-proof", "The parabola with a focal chord AB, the circle on diameter AB, and the distances to the directrix", "The distance from $M$ to the directrix is the average of $AF$ and $BF$.", Z, given="ab", key="AB", key2="MT", aux="AP BQ", circ=[("M", dist(A, M), "aux")], curves=[(param(lambda y: (y * y / 4, y), B[1] - .5, A[1] + .35), g)], right="T:Ma P:Ab Q:Ba", names={"P": "", "Q": "", "T": ""}, hide="a b", at={"F": -40, "M": 120}))
+V = [mul(deg(a), .5) for a in (30, 60, 120, 150, 210, 240, 300, 330)]; Z = {"v%d" % i: v for i, v in enumerate(V)}; Z["O"] = O; assert near(polyarea(V), (1 + s) / 4)
+keep(draw("ch-octagon", "The rose r = cos(2 theta) and the circle r = 1/2 with the octagon on their eight common points", "The central angles are $30^\\circ$ and $60^\\circ$ in turn.", Z, key="-".join("v%d" % (i % 8) for i in range(9)), aux="v0-O-v1", circ=[(O, .5, "aux")], curves=[(pol2(lambda t: cos(2 * t), 0, 360), g)], names={k: "" for k in Z}))
+A = (2.0, 2 * r2); B = (.5, -r2); Z = {"O": O, "F": (1.0, 0.0), "A": A, "B": B}; assert near(dist(A, Z["F"]), 3) and near(dist(B, Z["F"]), 1.5) and near(polyarea([O, A, B]), 1.5 * r2)
+keep(draw("ch-focal", "The parabola y^2 = 4x with the focal chord AB and the triangle OAB", "The pieces are $AF=3$ and $BF=\\frac32$.", Z, key="AB", aux="OA OB OF", fill="OAB", curves=[(param(lambda y: (y * y / 4, y), -2.6, 3.2), g)], lens="FA!=3; FB!=3/2", at={"O": 180, "F": -20}))
+Z = {"O": O, "A": mul(deg(70), 2), "B": mul(deg(-50), 2), "C": mul(deg(120), 2), "D": mul(deg(220), 2), "T": deg(10)}; assert near(pdist(O, Z["A"], Z["B"]), 1)
+keep(draw("ch-hmmt20c8", "The two circles with a quadrilateral one of whose sides touches the inner circle", "A side whose arc is one third of the circle just touches $\\Gamma_1$.", Z, given="ACDB", key="AB", aux="OA OB OT", circ=[(O, 1, g), (O, 2, g)], right="T:OA", ang="O:BA=120°", names={"T": ""}, at={"O": 180}, rad=18))
+W_ = [O]; dr = [(1, 0), (0, 1), (-1, 0), (0, -1)]; k = 0; n = 1
+while len(W_) < 12:
+    W_.append(add(W_[-1], mul(dr[k % 4], float(n)))); k += 1; n = k // 2 + 1
+Z = {"w%d" % i: p for i, p in enumerate(W_)}; Z["O"] = O; Z["E"] = W_[-1]
+keep(draw("ch-amc15", "The start of the ant's square spiral", "The first sides have lengths $1,1,2,2,3,3,4,4,\\dots$.", Z, key="-".join("w%d" % i for i in range(12)), lens="w4-w5=3; w5-w6=3; w6-w7=4; w7-w8=4", names={"O": "", "E": ""}, hide=" ".join("w%d" % i for i in range(12)) + " E"))
+hx = [mul(deg(120 - 60 * i + 60), 2) for i in range(6)]; Z = {k: hx[i] for i, k in enumerate("ABCDEF")}; A = Z["A"]
+X = [q for q in line_circle(Z["B"], unit(sub(Z["C"], Z["B"])), A, 3)]; t = max(X); Z["P"] = pt(Z["B"], unit(sub(Z["C"], Z["B"])), t); Q_ = [pt(Z["B"], unit(sub(Z["E"], Z["B"])), u) for u in line_circle(Z["B"], unit(sub(Z["E"], Z["B"])), A, 3)]; Z["Q"] = [q for q in Q_ if dist(q, Z["B"]) < 4 and dot(sub(q, Z["B"]), sub(Z["E"], Z["B"])) > 0][0]
+assert near(dist(A, Z["P"]), 3) and near(dist(A, Z["Q"]), 3)
+keep(draw("ch-hmmt20g5", "The regular hexagon of side 2 with the circle of radius 3 about A and the quadrilateral BCDE", "The circle crosses the sides $BC$ and $BE$ of the quadrilateral.", Z, given="ABCDEFA", key="BCDEB", aux="AP AQ", circ=[("A", 3, "key2")], names={"P": "", "Q": ""}, lens="AP=3"))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_11.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

@@ -222,21 +222,27 @@ Chapter G2.11 describes points by direction and distance, a parametrization of t
       kind: "checkpoint",
       q: String.raw`At time $t$ the bug is at $(2t,\,3t-1)$. At what time does it cross the line $y=x$?`,
       answer: "1",
-      solution: String.raw`It is on $y=x$ when $3t-1=2t$, that is, at $t=1$, at the point $(2,2)$. The question "when" has no meaning for the line alone; it needs the parametrization.`
+      solution: String.raw`It is on $y=x$ when $3t-1=2t$, that is, at $t=1$, at the point $(2,2)$ ({{ref:fig:c-open}}). The question "when" has no meaning for the line alone; it needs the parametrization.
+
+{{fig:c-open}}`
     },
     "c-onpoint": {
       kind: "checkpoint",
       q: String.raw`Which of these points is __not__ on the curve $x=2\cos t$, $y=3\sin t$?`,
       choices: ["$(2,0)$", "$(0,3)$", "$\\left(\\sqrt2,\\frac{3\\sqrt2}2\\right)$", "$\\left(1,\\frac32\\right)$"],
       answer: "D",
-      solution: String.raw`A point is on the curve exactly when $\frac{x^2}4+\frac{y^2}9=1$. The first three come from $t=0$, $t=\frac\pi2$ and $t=\frac\pi4$. For $\left(1,\frac32\right)$ the left side is $\frac14+\frac14=\frac12$, so no $t$ gives it: the point is halfway from the center to $(2,3)$, inside the ellipse.`
+      solution: String.raw`A point is on the curve exactly when $\frac{x^2}4+\frac{y^2}9=1$ ({{ref:fig:c-onpoint}}). The first three come from $t=0$, $t=\frac\pi2$ and $t=\frac\pi4$. For $\left(1,\frac32\right)$ the left side is $\frac14+\frac14=\frac12$, so no $t$ gives it: the point is halfway from the center to $(2,3)$, inside the ellipse.
+
+{{fig:c-onpoint}}`
     },
     "ex-utah10": {
       kind: "example", slug: "2010-utah-state-math-contest-senior-38",
       title: "Eliminating t with the Pythagorean identity",
-      solution: String.raw`Isolate the sine and the cosine: $\sin t=\frac{x-5}{20}$ and $\cos t=-\frac{y+4}{10}$. Squaring and adding,
+      solution: String.raw`Isolate the sine and the cosine: $\sin t=\frac{x-5}{20}$ and $\cos t=-\frac{y+4}{10}$ ({{ref:fig:ex-utah10}}). Squaring and adding,
 $$\frac{(x-5)^2}{400}+\frac{(y+4)^2}{100}=1,$$
-an ellipse centered at $(5,-4)$ with semi-axes $20$ and $10$, choice (b). Every point of it is reached, since $(\sin t,\cos t)$ runs over the whole unit circle; the order of the coordinates (sine first) only changes where the point starts and which way it goes.`
+an ellipse centered at $(5,-4)$ with semi-axes $20$ and $10$, choice (b). Every point of it is reached, since $(\sin t,\cos t)$ runs over the whole unit circle; the order of the coordinates (sine first) only changes where the point starts and which way it goes.
+
+{{fig:ex-utah10}}`
     },
     "ex-cos2t": {
       kind: "example",
@@ -251,25 +257,33 @@ The parametrization $x=s$, $y=2s^2-1$ traces the whole parabola, once, left to r
       q: String.raw`What is the curve $x=t^2$, $y=t^2+1$, for all real $t$?`,
       choices: ["The line $y=x+1$", "The part of the line $y=x+1$ with $x\\ge0$", "A parabola", "Two rays"],
       answer: "B",
-      solution: String.raw`Eliminating gives $y=x+1$, but $x=t^2\ge0$, so only the ray starting at $(0,1)$ is reached, each point twice (from $t$ and $-t$). The point moves in along the ray as $t$ goes from $-\infty$ to $0$, and back out as $t$ goes to $\infty$.`
+      solution: String.raw`Eliminating gives $y=x+1$, but $x=t^2\ge0$, so only the ray starting at $(0,1)$ is reached, each point twice (from $t$ and $-t$) ({{ref:fig:c-restrict}}). The point moves in along the ray as $t$ goes from $-\infty$ to $0$, and back out as $t$ goes to $\infty$.
+
+{{fig:c-restrict}}`
     },
     "p-circ": {
       kind: "practice",
       problem: String.raw`Find the area enclosed by the curve $x=3+2\cos t$, $y=-1+2\sin t$, $0\le t<2\pi$.`,
       answer: "4pi", prompt: "Enter the area.",
-      solution: String.raw`It is the circle of radius $2$ about $(3,-1)$: $(x-3)^2+(y+1)^2=4\left(\cos^2t+\sin^2t\right)=4$. The area is $4\pi$.`
+      solution: String.raw`It is the circle of radius $2$ about $(3,-1)$: $(x-3)^2+(y+1)^2=4\left(\cos^2t+\sin^2t\right)=4$ ({{ref:fig:p-circ}}). The area is $4\pi$.
+
+{{fig:p-circ}}`
     },
     "p-semi": {
       kind: "practice",
       problem: String.raw`The point $(1+\cos2t,\,\sin2t)$ moves as $t$ runs from $0$ to $\frac\pi2$. How long is the path it travels?`,
       answer: "pi", prompt: "Enter the length.",
-      solution: String.raw`The point is on the unit circle about $(1,0)$, at angle $2t$. As $t$ runs from $0$ to $\frac\pi2$ the angle runs from $0$ to $\pi$: half the circle, once. The length is $\pi$. (A doubled angle doubles the speed; it does not change the circle.)`
+      solution: String.raw`The point is on the unit circle about $(1,0)$, at angle $2t$ ({{ref:fig:p-semi}}). As $t$ runs from $0$ to $\frac\pi2$ the angle runs from $0$ to $\pi$: half the circle, once. The length is $\pi$. (A doubled angle doubles the speed; it does not change the circle.)
+
+{{fig:p-semi}}`
     },
     "c-seg": {
       kind: "checkpoint",
       q: String.raw`The point $P(t)=(1,2)+t\,(4,-2)$ moves along a line. At what time does it cross the $x$-axis?`,
       answer: "1",
-      solution: String.raw`Its $y$-coordinate is $2-2t$, which is $0$ at $t=1$, at the point $(5,0)$.`
+      solution: String.raw`Its $y$-coordinate is $2-2t$, which is $0$ at $t=1$, at the point $(5,0)$ ({{ref:fig:c-seg}}).
+
+{{fig:c-seg}}`
     },
     "ex-paths": {
       kind: "example",
@@ -299,19 +313,25 @@ Writing both motions as parametrized points, Rob at $(0,5)+\frac{2t}{\sqrt5}(1,2
       kind: "practice",
       problem: String.raw`The point $P(t)=(2+3t,\,1-t)$ moves along a line. At what time $t$ is it closest to the origin?`,
       answer: "-1/2", prompt: "Enter $t$.",
-      solution: String.raw`$|P(t)|^2=(2+3t)^2+(1-t)^2=10t^2+10t+5$, a quadratic with vertex at $t=-\frac12$. (At that moment $P=\left(\frac12,\frac32\right)$, and its direction $(3,-1)$ is perpendicular to $P$, as it must be at the closest point.)`
+      solution: String.raw`$|P(t)|^2=(2+3t)^2+(1-t)^2=10t^2+10t+5$, a quadratic with vertex at $t=-\frac12$ ({{ref:fig:p-near}}). (At that moment $P=\left(\frac12,\frac32\right)$, and its direction $(3,-1)$ is perpendicular to $P$, as it must be at the closest point.)
+
+{{fig:p-near}}`
     },
     "p-cross": {
       kind: "practice",
       problem: String.raw`Particles move with $A(t)=(1+2t,\,3t)$ and $B(t)=(7-t,\,3+t)$. Their paths cross at one point. Find its $x$-coordinate, and decide whether the particles collide.`,
       answer: "23/5", prompt: "Enter the x-coordinate.",
-      solution: String.raw`$A$ moves on $y=\frac32(x-1)$ and $B$ on $y=10-x$. These meet where $\frac32(x-1)=10-x$, so $x=\frac{23}5$. A collision would need $1+2t=7-t$ and $3t=3+t$, that is, $t=2$ and $t=\frac32$ at once: no collision.`
+      solution: String.raw`$A$ moves on $y=\frac32(x-1)$ and $B$ on $y=10-x$ ({{ref:fig:p-cross}}). These meet where $\frac32(x-1)=10-x$, so $x=\frac{23}5$. A collision would need $1+2t=7-t$ and $3t=3+t$, that is, $t=2$ and $t=\frac32$ at once: no collision.
+
+{{fig:p-cross}}`
     },
     "c-aux": {
       kind: "checkpoint",
       q: String.raw`What is the largest value of $3\cos t+4\sin t$?`,
       answer: "5",
-      solution: String.raw`$R=\sqrt{3^2+4^2}=5$: $3\cos t+4\sin t=5\cos(t-\varphi)$, largest when $t=\varphi$, the angle of $(3,4)$.`
+      solution: String.raw`$R=\sqrt{3^2+4^2}=5$: $3\cos t+4\sin t=5\cos(t-\varphi)$, largest when $t=\varphi$, the angle of $(3,4)$ ({{ref:fig:c-aux}}).
+
+{{fig:c-aux}}`
     },
     "ex-umd22": {
       kind: "example", slug: "2022-umd-hsmc-part-i-11",
@@ -334,18 +354,24 @@ The parametrization by $\theta$ did two jobs: it turned the time into an angle, 
     "p-smt24": {
       kind: "practice", slug: "2024-smt-algebra-1",
       answer: "12", prompt: "Enter the number of solutions.",
-      solution: String.raw`Let $u=x^2$, which runs over $[0,4\pi^2]$ as $x$ runs over $[0,2\pi]$, each value once. The equation $\cos u+\sin u=0$ means $(\cos u,\sin u)$ is on the line $Y=-X$: $u=\frac{3\pi}4+k\pi$. These lie in $[0,4\pi^2]$ for $k=0,1,\dots,11$ (since $4\pi^2\approx39.5$ and $\frac{3\pi}4+11\pi\approx36.9$, $\frac{3\pi}4+12\pi\approx40.1$). So there are $12$ solutions.`
+      solution: String.raw`Let $u=x^2$, which runs over $[0,4\pi^2]$ as $x$ runs over $[0,2\pi]$, each value once ({{ref:fig:p-smt24}}). The equation $\cos u+\sin u=0$ means $(\cos u,\sin u)$ is on the line $Y=-X$: $u=\frac{3\pi}4+k\pi$. These lie in $[0,4\pi^2]$ for $k=0,1,\dots,11$ (since $4\pi^2\approx39.5$ and $\frac{3\pi}4+11\pi\approx36.9$, $\frac{3\pi}4+12\pi\approx40.1$). So there are $12$ solutions.
+
+{{fig:p-smt24}}`
     },
     "p-ahsme74": {
       kind: "practice", slug: "1974-ahsme-22",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In the form $a\cos t+b\sin t$ with $t=\frac A2$, here $a=-\sqrt3$ and $b=1$. The vector $(-\sqrt3,1)$ has length $2$ and angle $150^\circ$, so the expression is $2\cos\left(\frac A2-150^\circ\right)$. Its minimum $-2$ needs $\frac A2-150^\circ=180^\circ+360^\circ k$, that is, $A=660^\circ+720^\circ k$, which is $-60^\circ$, $660^\circ$, and so on. None of the listed values has this form, choice (E).`
+      solution: String.raw`In the form $a\cos t+b\sin t$ with $t=\frac A2$, here $a=-\sqrt3$ and $b=1$ ({{ref:fig:p-ahsme74}}). The vector $(-\sqrt3,1)$ has length $2$ and angle $150^\circ$, so the expression is $2\cos\left(\frac A2-150^\circ\right)$. Its minimum $-2$ needs $\frac A2-150^\circ=180^\circ+360^\circ k$, that is, $A=660^\circ+720^\circ k$, which is $-60^\circ$, $660^\circ$, and so on. None of the listed values has this form, choice (E).
+
+{{fig:p-ahsme74}}`
     },
     "p-ellmax": {
       kind: "practice",
       problem: String.raw`Find the largest value of $x+y$ for a point $(x,y)$ on the ellipse $\frac{x^2}9+\frac{y^2}4=1$.`,
       answer: "sqrt(13)", prompt: "Enter the largest value.",
-      solution: String.raw`Parametrize: $(3\cos t,2\sin t)$, so $x+y=3\cos t+2\sin t\le\sqrt{9+4}=\sqrt{13}$, with equality at the right $t$. (Section G2.9.5's tangency condition gives the same: the line $x+y=k$ touches when $k^2=9+4$.)`
+      solution: String.raw`Parametrize: $(3\cos t,2\sin t)$, so $x+y=3\cos t+2\sin t\le\sqrt{9+4}=\sqrt{13}$, with equality at the right $t$ ({{ref:fig:p-ellmax}}). (Section G2.9.5's tangency condition gives the same: the line $x+y=k$ touches when $k^2=9+4$.)
+
+{{fig:p-ellmax}}`
     },
     "ex-cusp": {
       kind: "example",
@@ -363,7 +389,9 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       kind: "checkpoint",
       q: String.raw`The line through $(-1,0)$ with slope $\frac13$ meets the unit circle again at $Q$. Find the $x$-coordinate of $Q$.`,
       answer: "4/5",
-      solution: String.raw`$x=\frac{1-u^2}{1+u^2}=\dfrac{1-\frac19}{1+\frac19}=\frac{8}{10}=\frac45$, and $y=\frac{2u}{1+u^2}=\frac35$: the $3$–$4$–$5$ triangle again, with the legs exchanged.`
+      solution: String.raw`$x=\frac{1-u^2}{1+u^2}=\dfrac{1-\frac19}{1+\frac19}=\frac{8}{10}=\frac45$, and $y=\frac{2u}{1+u^2}=\frac35$: the $3$–$4$–$5$ triangle again, with the legs exchanged ({{ref:fig:c-rational}}).
+
+{{fig:c-rational}}`
     },
     "ex-hyp2": {
       kind: "example",
@@ -377,19 +405,25 @@ Unlike the arc of the parabola in {{ref:ex-cos2t}}, nothing here is traced twice
       kind: "practice",
       problem: String.raw`The point $\left(\frac{t^2-1}{t^2+1},\,\frac{2t}{t^2+1}\right)$, for all real $t$, lies on the unit circle. Exactly one point of the circle is never reached. Enter its $x$-coordinate.`,
       answer: "1", prompt: "Enter the x-coordinate.",
-      solution: String.raw`The point satisfies $x^2+y^2=1$. If $y=0$ then $t=0$ and $x=-1$, so $(1,0)$ is never reached (as $t\to\pm\infty$ the point approaches it). Every other point is reached: this is the line-through-a-point construction, using the point $(1,0)$ and the slope $-t$: from $(1,0)$ the point is $\frac{2}{t^2+1}$ to the left and $\frac{2t}{t^2+1}$ up.`
+      solution: String.raw`The point satisfies $x^2+y^2=1$ ({{ref:fig:p-missed}}). If $y=0$ then $t=0$ and $x=-1$, so $(1,0)$ is never reached (as $t\to\pm\infty$ the point approaches it). Every other point is reached: this is the line-through-a-point construction, using the point $(1,0)$ and the slope $-t$: from $(1,0)$ the point is $\frac{2}{t^2+1}$ to the left and $\frac{2t}{t^2+1}$ up.
+
+{{fig:p-missed}}`
     },
     "p-cusp": {
       kind: "practice",
       problem: String.raw`On the curve $x=t^2$, $y=t^3$, which value of $t$ gives the point $(4,-8)$?`,
       answer: "-2", prompt: "Enter $t$.",
-      solution: String.raw`$t^3=-8$ forces $t=-2$, and then $t^2=4$, as needed. (The $x$-coordinate alone would allow $t=\pm2$; the $y$-coordinate decides.)`
+      solution: String.raw`$t^3=-8$ forces $t=-2$, and then $t^2=4$, as needed ({{ref:fig:p-cusp}}). (The $x$-coordinate alone would allow $t=\pm2$; the $y$-coordinate decides.)
+
+{{fig:p-cusp}}`
     },
     "p-loop": {
       kind: "practice",
       problem: String.raw`The curve $x=t^2-3$, $y=t^3-3t$ passes through one point twice, at two different values of $t$. Find the positive one.`,
       answer: "sqrt(3)", prompt: "Enter the positive value of $t$.",
-      solution: String.raw`Two values $t\ne s$ give the same point when $t^2-3=s^2-3$ and $t^3-3t=s^3-3s$. The first forces $s=-t$, and then the second says $t^3-3t=-(t^3-3t)$, so $t^3=3t$ and $t=\pm\sqrt3$. The point is the origin, reached at $t=-\sqrt3$ and again at $t=\sqrt3$: between those times the curve runs around a loop. Elimination gives $y^2=x^2(x+3)$, which shows nothing about when the point is visited.`
+      solution: String.raw`Two values $t\ne s$ give the same point when $t^2-3=s^2-3$ and $t^3-3t=s^3-3s$ ({{ref:fig:p-loop}}). The first forces $s=-t$, and then the second says $t^3-3t=-(t^3-3t)$, so $t^3=3t$ and $t=\pm\sqrt3$. The point is the origin, reached at $t=-\sqrt3$ and again at $t=\sqrt3$: between those times the curve runs around a loop. Elimination gives $y^2=x^2(x+3)$, which shows nothing about when the point is visited.
+
+{{fig:p-loop}}`
     },
     "ex-aime97": {
       kind: "example", slug: "1997-aime-7",
@@ -418,7 +452,9 @@ The same count has a picture. Instead of bouncing the ball, reflect the box: til
       kind: "practice",
       problem: String.raw`A ball starts at $(1,0)$ in the box $0\le x\le6$, $0\le y\le4$ and moves with velocity $(2,1)$, bouncing off the walls. Find its $x$-coordinate at time $t=15$.`,
       answer: "5", prompt: "Enter the x-coordinate.",
-      solution: String.raw`Without walls $x$ would be $1+2\cdot15=31$. The bouncing $x$-coordinate goes from $0$ to $6$ and back with period $12$; since $31=2\cdot12+7$, it is where the unbounced coordinate $7$ would fold to, $12-7=5$. (Likewise $y$: $15=8+7$ folds to $8-7=1$, so the ball is at $(5,1)$.)`
+      solution: String.raw`Without walls $x$ would be $1+2\cdot15=31$ ({{ref:fig:p-bounce}}). The bouncing $x$-coordinate goes from $0$ to $6$ and back with period $12$; since $31=2\cdot12+7$, it is where the unbounced coordinate $7$ would fold to, $12-7=5$. (Likewise $y$: $15=8+7$ folds to $8-7=1$, so the ball is at $(5,1)$.)
+
+{{fig:p-bounce}}`
     },
     "ex-ahsme54": {
       kind: "example", slug: "1954-ahsme-39",
@@ -435,17 +471,23 @@ Geometrically, the map $X\mapsto\frac{P+X}2$ halves every distance from $P$ (a d
       kind: "practice",
       problem: String.raw`Ship $A$ starts at $(0,0)$ and moves with velocity $(1,2)$ per hour; ship $B$ starts at $(10,0)$ with velocity $(-2,1)$. What is the smallest distance between them?`,
       answer: "sqrt(10)", prompt: "Enter the distance.",
-      solution: String.raw`Seen from $A$, $B$ starts at $(10,0)$ and moves with velocity $(-3,-1)$: its relative position is $(10-3t,-t)$, at squared distance $10t^2-60t+100$. The vertex is at $t=3$, where the squared distance is $10$. The smallest distance is $\sqrt{10}$.`
+      solution: String.raw`Seen from $A$, $B$ starts at $(10,0)$ and moves with velocity $(-3,-1)$: its relative position is $(10-3t,-t)$, at squared distance $10t^2-60t+100$ ({{ref:fig:p-close}}). The vertex is at $t=3$, where the squared distance is $10$. The smallest distance is $\sqrt{10}$.
+
+{{fig:p-close}}`
     },
     "p-hmmt13": {
       kind: "practice", slug: "2013-hmmt-november-theme-3",
       answer: "47/24", prompt: "Enter $t$.",
-      solution: String.raw`The triangle has the right angle at $C$, with $\sin A=\frac45$ and $\sin B=\frac35$. After $t$ seconds the ants' triangle is $ABC$ minus three corner triangles. At $A$ the corner has sides $t$ (along $AB$) and $3-t$ (along $AC$, the ant from $C$ having walked $t$ toward $A$), so its area is $\frac12t(3-t)\cdot\frac45$. At $B$ it is $\frac12t(5-t)\cdot\frac35$ and at $C$ it is $\frac12t(4-t)$. The corners total $\frac12\left(\frac{47}5t-\frac{12}5t^2\right)$, a quadratic with vertex at $t=\frac{47}{24}$, where the corners are largest and the ants' triangle smallest. Since $\frac{47}{24}<3$, it is allowed.`
+      solution: String.raw`The triangle has the right angle at $C$, with $\sin A=\frac45$ and $\sin B=\frac35$ ({{ref:fig:p-hmmt13}}). After $t$ seconds the ants' triangle is $ABC$ minus three corner triangles. At $A$ the corner has sides $t$ (along $AB$) and $3-t$ (along $AC$, the ant from $C$ having walked $t$ toward $A$), so its area is $\frac12t(3-t)\cdot\frac45$. At $B$ it is $\frac12t(5-t)\cdot\frac35$ and at $C$ it is $\frac12t(4-t)$. The corners total $\frac12\left(\frac{47}5t-\frac{12}5t^2\right)$, a quadratic with vertex at $t=\frac{47}{24}$, where the corners are largest and the ants' triangle smallest. Since $\frac{47}{24}<3$, it is allowed.
+
+{{fig:p-hmmt13}}`
     },
     "p-chmmc16": {
       kind: "practice", slug: "2016-chmmc-individual-2",
       answer: "1/6", prompt: "Enter the probability.",
-      solution: String.raw`Watch from Alice. Bob starts at $(-2,0)$ relative to her and moves with the constant velocity $v_B-v_A$, the difference of two random unit vectors. Rotating both chosen directions by the same angle rotates this difference by that angle too, so its direction is uniformly distributed. Bob's relative path is a ray from $(-2,0)$; it comes within distance $1$ of Alice exactly when its direction is within $30^\circ$ of the direction toward her ($\sin30^\circ=\frac12$). That is $60^\circ$ out of $360^\circ$: probability $\frac16$.`
+      solution: String.raw`Watch from Alice ({{ref:fig:p-chmmc16}}). Bob starts at $(-2,0)$ relative to her and moves with the constant velocity $v_B-v_A$, the difference of two random unit vectors. Rotating both chosen directions by the same angle rotates this difference by that angle too, so its direction is uniformly distributed. Bob's relative path is a ray from $(-2,0)$; it comes within distance $1$ of Alice exactly when its direction is within $30^\circ$ of the direction toward her ($\sin30^\circ=\frac12$). That is $60^\circ$ out of $360^\circ$: probability $\frac16$.
+
+{{fig:p-chmmc16}}`
     },
     "ex-intercept": {
       kind: "example",
@@ -459,7 +501,9 @@ The edge in general is where the quadratic has a double root, $(1+x-y)^2=4x$. Wi
       kind: "checkpoint",
       q: String.raw`The point $\left(\frac19,y\right)$ lies on the boundary $\sqrt x+\sqrt y=1$ of the region swept by the lines $\frac xa+\frac y{1-a}=1$. Find $y$.`,
       answer: "4/9",
-      solution: String.raw`$\sqrt y=1-\frac13$, so $y=\frac49$. Through this point passes exactly one line, $a=\frac13$ (the touching point is $\left(a^2,(1-a)^2\right)$).`
+      solution: String.raw`$\sqrt y=1-\frac13$, so $y=\frac49$ ({{ref:fig:c-env}}). Through this point passes exactly one line, $a=\frac13$ (the touching point is $\left(a^2,(1-a)^2\right)$).
+
+{{fig:c-env}}`
     },
     "ex-ladder": {
       kind: "example",
@@ -477,12 +521,16 @@ The boundary $x^{2/3}+y^{2/3}=1$ (an __astroid__) touches every segment once and
       kind: "practice",
       problem: String.raw`The lines $y=2ax-a^2$, for all real $a$, cover part of the plane. The points that lie on exactly one of them form a curve $y=f(x)$. Find $f(3)$.`,
       answer: "9", prompt: "Enter $f(3)$.",
-      solution: String.raw`The point $(x,y)$ is on the line with parameter $a$ when $a^2-2xa+y=0$. There is exactly one such $a$ when the discriminant $4x^2-4y$ is zero, that is, on $y=x^2$; so $f(3)=9$. Points below the parabola are on two lines, points above it on none, and the line with parameter $a$ touches the parabola at $(a,a^2)$: these are its tangent lines.`
+      solution: String.raw`The point $(x,y)$ is on the line with parameter $a$ when $a^2-2xa+y=0$ ({{ref:fig:p-parab}}). There is exactly one such $a$ when the discriminant $4x^2-4y$ is zero, that is, on $y=x^2$; so $f(3)=9$. Points below the parabola are on two lines, points above it on none, and the line with parameter $a$ touches the parabola at $(a,a^2)$: these are its tangent lines.
+
+{{fig:p-parab}}`
     },
     "p-pumac12b": {
       kind: "practice", slug: "2012-pumac-division-b-geometry-2",
       answer: "12", prompt: "Enter the length.",
-      solution: String.raw`Put the pivot $O$ at the origin, let the rectangle be $6$ by $L$, and let $d=\sqrt{36+L^2}$ be its diagonal from $O$. Look from $O$, direction by direction. In the directions that the far corner passes through, the region reaches out to distance $d$: a quarter disk of radius $d$. In the directions before those, nothing reaches farther than the starting rectangle, so the region there is the half of the starting rectangle on one side of its diagonal; in the directions after, it is the half of the final rectangle beyond its diagonal. The three pieces lie in different directions from $O$, so the swept area is $3L+\frac{\pi d^2}4+3L$. Removing the starting rectangle, area $6L$, leaves the quarter disk: $\frac{\pi d^2}4=45\pi$, so $d^2=180$ and $L=12$.`
+      solution: String.raw`Put the pivot $O$ at the origin, let the rectangle be $6$ by $L$, and let $d=\sqrt{36+L^2}$ be its diagonal from $O$ ({{ref:fig:p-pumac12b}}). Look from $O$, direction by direction. In the directions that the far corner passes through, the region reaches out to distance $d$: a quarter disk of radius $d$. In the directions before those, nothing reaches farther than the starting rectangle, so the region there is the half of the starting rectangle on one side of its diagonal; in the directions after, it is the half of the final rectangle beyond its diagonal. The three pieces lie in different directions from $O$, so the swept area is $3L+\frac{\pi d^2}4+3L$. Removing the starting rectangle, area $6L$, leaves the quarter disk: $\frac{\pi d^2}4=45\pi$, so $d^2=180$ and $L=12$.
+
+{{fig:p-pumac12b}}`
     },
     "p-amc13": {
       kind: "practice", slug: "2013-amc-10a-20",
@@ -491,53 +539,71 @@ The boundary $x^{2/3}+y^{2/3}=1$ (an __astroid__) touches every segment once and
         String.raw`In which directions does a corner pass by, and how far out does the region reach in the other directions?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Look from the center $O$, direction by direction, at how far the region reaches. The corners are at distance $\frac{\sqrt2}2$, and each turns through $45^\circ$. In a direction between a corner's starting and final positions, that corner passes through, and the region reaches distance $\frac{\sqrt2}2$: four $45^\circ$ sectors of radius $\frac{\sqrt2}2$, total area $4\cdot\frac12\cdot\frac12\cdot\frac\pi4=\frac\pi4$.
+      solution: String.raw`Look from the center $O$, direction by direction, at how far the region reaches ({{ref:fig:p-amc13}}). The corners are at distance $\frac{\sqrt2}2$, and each turns through $45^\circ$. In a direction between a corner's starting and final positions, that corner passes through, and the region reaches distance $\frac{\sqrt2}2$: four $45^\circ$ sectors of radius $\frac{\sqrt2}2$, total area $4\cdot\frac12\cdot\frac12\cdot\frac\pi4=\frac\pi4$.
 
-In each of the other four $45^\circ$ windows, between a corner's final position and the next corner's starting position, no corner passes, and the farthest point in each direction is on the starting or the final square. The region there is a kite: $O$, the two corners, and the point where the two squares' sides cross, at the middle of the window. Half of the kite is the triangle with vertices $O$, the corner $\left(\frac12,\frac12\right)$ and the point $\left(\frac12,\frac12\tan22.5^\circ\right)$ on the side $x=\frac12$. Since $\tan22.5^\circ=\sqrt2-1$, its area is $\frac12\cdot\frac12\cdot\frac12\left(2-\sqrt2\right)=\frac{2-\sqrt2}8$. The four kites total $2-\sqrt2$, and the region has area $2-\sqrt2+\frac\pi4$, choice (C).`
+In each of the other four $45^\circ$ windows, between a corner's final position and the next corner's starting position, no corner passes, and the farthest point in each direction is on the starting or the final square. The region there is a kite: $O$, the two corners, and the point where the two squares' sides cross, at the middle of the window. Half of the kite is the triangle with vertices $O$, the corner $\left(\frac12,\frac12\right)$ and the point $\left(\frac12,\frac12\tan22.5^\circ\right)$ on the side $x=\frac12$. Since $\tan22.5^\circ=\sqrt2-1$, its area is $\frac12\cdot\frac12\cdot\frac12\left(2-\sqrt2\right)=\frac{2-\sqrt2}8$. The four kites total $2-\sqrt2$, and the region has area $2-\sqrt2+\frac\pi4$, choice (C).
+
+{{fig:p-amc13}}`
     },
     "r-lehigh14": {
       kind: "practice", slug: "2014-lehigh-math-contest-25",
       answer: "pi", prompt: "Enter the area.",
-      solution: String.raw`Parametrize $Q=sP$ for $0\le s\le1$ and let $F=(2,0)$. The squared distance $|sP-F|^2=s^2|P|^2-2sP\cdot F+4$ is a quadratic in $s$ opening upward; it decreases on all of $[0,1]$ exactly when its vertex $s=\frac{P\cdot F}{|P|^2}$ is at least $1$, that is, $|P|^2\le P\cdot F=2x$. This is $(x-1)^2+y^2\le1$, a disk of area $\pi$ (the circle with diameter from the origin to $F$).`
+      solution: String.raw`Parametrize $Q=sP$ for $0\le s\le1$ and let $F=(2,0)$ ({{ref:fig:r-lehigh14}}). The squared distance $|sP-F|^2=s^2|P|^2-2sP\cdot F+4$ is a quadratic in $s$ opening upward; it decreases on all of $[0,1]$ exactly when its vertex $s=\frac{P\cdot F}{|P|^2}$ is at least $1$, that is, $|P|^2\le P\cdot F=2x$. This is $(x-1)^2+y^2\le1$, a disk of area $\pi$ (the circle with diameter from the origin to $F$).
+
+{{fig:r-lehigh14}}`
     },
     "r-ahsme78": {
       kind: "practice", slug: "1978-ahsme-10",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For a point $A\ne P$, the closest point of the circle is where the ray from $P$ through $A$ meets the circle. So $B$ is a closest point exactly when $A$ is on the ray from $P$ through $B$. At $A=P$ every point of the circle is equally close, so $P$ belongs to the set too. The set is the ray beginning at $P$ through $B$, choice (B).`
+      solution: String.raw`For a point $A\ne P$, the closest point of the circle is where the ray from $P$ through $A$ meets the circle ({{ref:fig:r-ahsme78}}). So $B$ is a closest point exactly when $A$ is on the ray from $P$ through $B$. At $A=P$ every point of the circle is equally close, so $P$ belongs to the set too. The set is the ray beginning at $P$ through $B$, choice (B).
+
+{{fig:r-ahsme78}}`
     },
     "r-amc08": {
       kind: "practice", slug: "2008-amc-10a-19",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In the first rotation $P$ moves on a quarter circle about $R$ of radius $PR=\sqrt{2^2+6^2}=2\sqrt{10}$: length $\sqrt{10}\,\pi$. In the second it moves on a quarter circle about the new position of $S$, of radius $PS=6$: length $3\pi$. Total $(3+\sqrt{10})\pi$, choice (C).`
+      solution: String.raw`In the first rotation $P$ moves on a quarter circle about $R$ of radius $PR=\sqrt{2^2+6^2}=2\sqrt{10}$: length $\sqrt{10}\,\pi$ ({{ref:fig:r-amc08}}). In the second it moves on a quarter circle about the new position of $S$, of radius $PS=6$: length $3\pi$. Total $(3+\sqrt{10})\pi$, choice (C).
+
+{{fig:r-amc08}}`
     },
     "r-bmt19": {
       kind: "practice", slug: "2019-bmt-geometry-5",
       answer: "25sqrt(2)*pi/4", prompt: "Enter the area.",
-      solution: String.raw`The condition says the sum of the distances from $z$ to $3i$ and to $4$ is at most $5\sqrt2$: the inside of an ellipse with foci $(0,3)$ and $(4,0)$, which are $5$ apart. So $a=\frac{5\sqrt2}2$, $c=\frac52$ and $b^2=\frac{50}4-\frac{25}4=\frac{25}4$. The area is $\pi ab=\pi\cdot\frac{5\sqrt2}2\cdot\frac52=\frac{25\sqrt2\pi}4$.`
+      solution: String.raw`The condition says the sum of the distances from $z$ to $3i$ and to $4$ is at most $5\sqrt2$: the inside of an ellipse with foci $(0,3)$ and $(4,0)$, which are $5$ apart ({{ref:fig:r-bmt19}}). So $a=\frac{5\sqrt2}2$, $c=\frac52$ and $b^2=\frac{50}4-\frac{25}4=\frac{25}4$. The area is $\pi ab=\pi\cdot\frac{5\sqrt2}2\cdot\frac52=\frac{25\sqrt2\pi}4$.
+
+{{fig:r-bmt19}}`
     },
     "r-focus": {
       kind: "practice",
       problem: String.raw`The curve $x=t^2$, $y=2t$ is a parabola. Find the $x$-coordinate of its focus.`,
       answer: "1", prompt: "Enter the x-coordinate.",
-      solution: String.raw`$y^2=4t^2=4x$, the parabola $y^2=4px$ with $p=1$, so the focus is $(1,0)$. Every point is reached once ($t=\frac y2$).`
+      solution: String.raw`$y^2=4t^2=4x$, the parabola $y^2=4px$ with $p=1$, so the focus is $(1,0)$ ({{ref:fig:r-focus}}). Every point is reached once ($t=\frac y2$).
+
+{{fig:r-focus}}`
     },
     "r-cars": {
       kind: "practice",
       problem: String.raw`At noon car $A$ is at $(0,0)$, moving east at $3$ units per hour, and car $B$ is at $(10,0)$, moving north at $4$ units per hour. What is the smallest distance between them?`,
       answer: "8", prompt: "Enter the distance.",
-      solution: String.raw`$B-A=(10-3t,\,4t)$, at squared distance $25t^2-60t+100$, least at $t=\frac65$, where it is $64$. The smallest distance is $8$.`
+      solution: String.raw`$B-A=(10-3t,\,4t)$, at squared distance $25t^2-60t+100$, least at $t=\frac65$, where it is $64$ ({{ref:fig:r-cars}}). The smallest distance is $8$.
+
+{{fig:r-cars}}`
     },
     "r-maxcirc": {
       kind: "practice",
       problem: String.raw`Find the largest value of $x-y$ for a point $(x,y)$ on the circle $(x-1)^2+(y+2)^2=4$.`,
       answer: "3+2sqrt(2)", prompt: "Enter the largest value.",
-      solution: String.raw`$x=1+2\cos t$, $y=-2+2\sin t$, so $x-y=3+2(\cos t-\sin t)\le3+2\sqrt2$.`
+      solution: String.raw`$x=1+2\cos t$, $y=-2+2\sin t$, so $x-y=3+2(\cos t-\sin t)\le3+2\sqrt2$ ({{ref:fig:r-maxcirc}}).
+
+{{fig:r-maxcirc}}`
     },
     "r-sincos": {
       kind: "practice",
       problem: String.raw`The point $\left(\sin t+\cos t,\,\sin t\cos t\right)$ moves on an arc of a parabola. What is the largest $x$-coordinate it reaches?`,
       answer: "sqrt(2)", prompt: "Enter the largest $x$.",
-      solution: String.raw`$x^2=1+2\sin t\cos t=1+2y$, so the point is on $y=\frac{x^2-1}2$. But $x=\sqrt2\cos\left(t-\frac\pi4\right)$ ranges only over $\left[-\sqrt2,\sqrt2\right]$, so the largest $x$ is $\sqrt2$.`
+      solution: String.raw`$x^2=1+2\sin t\cos t=1+2y$, so the point is on $y=\frac{x^2-1}2$ ({{ref:fig:r-sincos}}). But $x=\sqrt2\cos\left(t-\frac\pi4\right)$ ranges only over $\left[-\sqrt2,\sqrt2\right]$, so the largest $x$ is $\sqrt2$.
+
+{{fig:r-sincos}}`
     },
     "r-pumac20": {
       kind: "practice", slug: "2020-pumac-division-a-geometry-4",
@@ -545,7 +611,9 @@ In each of the other four $45^\circ$ windows, between a corner's final position 
         String.raw`A circle through $P$ tangent to $C$ from inside has its center $X$ with $XO+XP$ equal to what?`
       ],
       answer: "2500", prompt: "Enter the ratio.",
-      solution: String.raw`Let $C$ have radius $R$. A circle through $P$ tangent to $C$ (internally, since $P$ is inside) with center $X$ has radius $XP$, and tangency means $XO+XP=R$. So the centers lie on the ellipse with foci $O$, $P$ and major axis $R$: $a=\frac R2$, $c=\frac{OP}2$, $b^2=\frac{R^2-OP^2}4=\frac{PQ^2}4$, since $PQ^2=R^2-OP^2$. Its area $\pi ab=\pi\frac R2\cdot\frac{PQ}2$ is $\frac{\pi R^2}{100}$, so $PQ=\frac R{25}$. The circle $D$ has area $\frac{\pi PQ^2}4=\frac{\pi R^2}{2500}$, and the ratio is $2500$.`
+      solution: String.raw`Let $C$ have radius $R$ ({{ref:fig:r-pumac20}}). A circle through $P$ tangent to $C$ (internally, since $P$ is inside) with center $X$ has radius $XP$, and tangency means $XO+XP=R$. So the centers lie on the ellipse with foci $O$, $P$ and major axis $R$: $a=\frac R2$, $c=\frac{OP}2$, $b^2=\frac{R^2-OP^2}4=\frac{PQ^2}4$, since $PQ^2=R^2-OP^2$. Its area $\pi ab=\pi\frac R2\cdot\frac{PQ}2$ is $\frac{\pi R^2}{100}$, so $PQ=\frac R{25}$. The circle $D$ has area $\frac{\pi PQ^2}4=\frac{\pi R^2}{2500}$, and the ratio is $2500$.
+
+{{fig:r-pumac20}}`
     },
     "r-bmt22": {
       kind: "practice", slug: "2022-bmt-geometry-4",
@@ -553,21 +621,27 @@ In each of the other four $45^\circ$ windows, between a corner's final position 
         String.raw`By symmetry the bears always form an equilateral triangle about the center. What does one side of it sweep beyond the starting side?`
       ],
       answer: "15sqrt(3)/4", prompt: "Enter the area.",
-      solution: String.raw`Put the hexagon's center at the origin with the labels running clockwise: $G=(0,2)$, $O=(\sqrt3,1)$, $B=(\sqrt3,-1)$, $E=(0,-2)$. By symmetry the bears always form an equilateral triangle centered at the origin; it starts as $GBA$, area $3\sqrt3$.
+      solution: String.raw`Put the hexagon's center at the origin with the labels running clockwise: $G=(0,2)$, $O=(\sqrt3,1)$, $B=(\sqrt3,-1)$, $E=(0,-2)$ ({{ref:fig:r-bmt22}}). By symmetry the bears always form an equilateral triangle centered at the origin; it starts as $GBA$, area $3\sqrt3$.
 
 Follow one side. Its ends are the bear from $G$, moving along $GO$ to its midpoint $M=\left(\frac{\sqrt3}2,\frac32\right)$, and the bear from $B$, moving along $BE$ to its midpoint $N=\left(\frac{\sqrt3}2,-\frac32\right)$. Beyond the starting side $GB$, the moving side covers, at each moment, a segment from the first bear (on $GM$) to a point of $GB$. At the end this segment is part of $MN$, the line $x=\frac{\sqrt3}2$, which crosses $GB$ at its midpoint $X=\left(\frac{\sqrt3}2,\frac12\right)$. These segments sweep out exactly the triangle $GMX$, with $GM=1$, $GX=\sqrt3$ and a $30^\circ$ angle at $G$: area $\frac12\cdot1\cdot\sqrt3\cdot\frac12=\frac{\sqrt3}4$.
 
-Each of the three sides adds one such triangle, so the area is $3\sqrt3+\frac{3\sqrt3}4=\frac{15\sqrt3}4$.`
+Each of the three sides adds one such triangle, so the area is $3\sqrt3+\frac{3\sqrt3}4=\frac{15\sqrt3}4$.
+
+{{fig:r-bmt22}}`
     },
     "r-amc18": {
       kind: "practice", slug: "2018-amc-10b-12",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put the center at the origin, $A=(-12,0)$, $B=(12,0)$, $C=(12\cos t,12\sin t)$. The centroid is $\frac{A+B+C}3=(4\cos t,4\sin t)$: a circle of radius $4$, missing the two points where $C$ would be $A$ or $B$. Its area is $16\pi\approx50.3$, choice (C).`
+      solution: String.raw`Put the center at the origin, $A=(-12,0)$, $B=(12,0)$, $C=(12\cos t,12\sin t)$ ({{ref:fig:r-amc18}}). The centroid is $\frac{A+B+C}3=(4\cos t,4\sin t)$: a circle of radius $4$, missing the two points where $C$ would be $A$ or $B$. Its area is $16\pi\approx50.3$, choice (C).
+
+{{fig:r-amc18}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`A segment of length $2$ slides with one end on each coordinate axis. Prove that its midpoint moves on a circle.`,
-      solution: String.raw`The ends are $(2\cos t,0)$ and $(0,2\sin t)$ for some $t$, so the midpoint is $(\cos t,\sin t)$, on the unit circle. Geometrically: the ends and the origin form a right triangle with hypotenuse $2$, and the midpoint of the hypotenuse is at distance $1$ from the right-angle vertex. (Compare {{ref:ex-ladder}}: the midpoint traces a circle, while the whole segment sweeps a region bounded by an astroid.)`
+      solution: String.raw`The ends are $(2\cos t,0)$ and $(0,2\sin t)$ for some $t$, so the midpoint is $(\cos t,\sin t)$, on the unit circle ({{ref:fig:r-proof}}). Geometrically: the ends and the origin form a right triangle with hypotenuse $2$, and the midpoint of the hypotenuse is at distance $1$ from the right-angle vertex. (Compare {{ref:ex-ladder}}: the midpoint traces a circle, while the whole segment sweeps a region bounded by an astroid.)
+
+{{fig:r-proof}}`
     },
     "ch-amc21": {
       kind: "practice", slug: "2021-fall-amc-10a-19",
@@ -575,11 +649,13 @@ Each of the three sides adds one such triangle, so the area is $3\sqrt3+\frac{3\
         String.raw`What is each swept area as a function of $s$? Which parts of the square can the disk not reach?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__Inside.__ The disk's center moves on the square of side $s-2$ inset by $1$. It covers everything within $1$ of that path inside the big square, which is the band between the big square and the square of side $s-4$, except the four corners the disk cannot reach: each is a unit square minus a quarter disk, area $1-\frac\pi4$. So $A=s^2-(s-4)^2-(4-\pi)=8s-20+\pi$.
+      solution: String.raw`__Inside.__ The disk's center moves on the square of side $s-2$ inset by $1$ ({{ref:fig:ch-amc21}}). It covers everything within $1$ of that path inside the big square, which is the band between the big square and the square of side $s-4$, except the four corners the disk cannot reach: each is a unit square minus a quarter disk, area $1-\frac\pi4$. So $A=s^2-(s-4)^2-(4-\pi)=8s-20+\pi$.
 
 __Outside.__ The center moves on the boundary of the square pushed out by $1$, with rounded corners. The swept band is four $s\times2$ rectangles and four quarter disks of radius $2$: area $8s+4\pi$.
 
-__The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=10$, choice (A).`
+__The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=10$, choice (A).
+
+{{fig:ch-amc21}}`
     },
     "ch-smt19": {
       kind: "practice", slug: "2019-smt-general-24",
@@ -587,7 +663,9 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
         String.raw`The region is everything within $2$ of the hexagon's boundary. What does it look like outside the hexagon, and inside?`
       ],
       answer: "72+4pi-8sqrt(3)", prompt: "Enter the area.",
-      solution: String.raw`The swept region is everything within $2$ of the hexagon's boundary. Outside the hexagon it is a band of width $2$: six $3\times2$ rectangles and six sectors that together form a full disk of radius $2$, area $36+4\pi$. Inside, it is the hexagon minus the smaller hexagon of points farther than $2$ from every side. The hexagon's apothem is $\frac{3\sqrt3}2$, so the inner one has apothem $\frac{3\sqrt3}2-2$ and area $2\sqrt3\left(\frac{3\sqrt3}2-2\right)^2=\frac{43\sqrt3}2-36$ (a regular hexagon with apothem $h$ has area $2\sqrt3h^2$). The inside part is $\frac{27\sqrt3}2-\frac{43\sqrt3}2+36=36-8\sqrt3$. Total: $72+4\pi-8\sqrt3$.`
+      solution: String.raw`The swept region is everything within $2$ of the hexagon's boundary ({{ref:fig:ch-smt19}}). Outside the hexagon it is a band of width $2$: six $3\times2$ rectangles and six sectors that together form a full disk of radius $2$, area $36+4\pi$. Inside, it is the hexagon minus the smaller hexagon of points farther than $2$ from every side. The hexagon's apothem is $\frac{3\sqrt3}2$, so the inner one has apothem $\frac{3\sqrt3}2-2$ and area $2\sqrt3\left(\frac{3\sqrt3}2-2\right)^2=\frac{43\sqrt3}2-36$ (a regular hexagon with apothem $h$ has area $2\sqrt3h^2$). The inside part is $\frac{27\sqrt3}2-\frac{43\sqrt3}2+36=36-8\sqrt3$. Total: $72+4\pi-8\sqrt3$.
+
+{{fig:ch-smt19}}`
     },
     "ch-mmaths25": {
       kind: "practice", slug: "2025-mmaths-individual-8",
@@ -595,7 +673,9 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
         String.raw`Look at the quadrilateral $ABPC$. Which inequality relates its sides and diagonals, and when is it an equality?`
       ],
       answer: "453", prompt: "Enter $m+n$.",
-      solution: String.raw`By Ptolemy's inequality in quadrilateral $ABPC$, $PA\cdot BC\le PB\cdot AC+PC\cdot AB$, that is, $PA\le PB+PC$ (all sides equal), with equality exactly when $P$ is on the arc $BC$ of the circumcircle not containing $A$ (Chapter G2.5). So the curve is that arc, one third of a circle of radius $R=\frac{2025}{\sqrt3}=675\sqrt3$, with length $\frac{2\pi R}3=450\sqrt3\pi$. Then $m+n=453$.`
+      solution: String.raw`By Ptolemy's inequality in quadrilateral $ABPC$, $PA\cdot BC\le PB\cdot AC+PC\cdot AB$, that is, $PA\le PB+PC$ (all sides equal), with equality exactly when $P$ is on the arc $BC$ of the circumcircle not containing $A$ (Chapter G2.5) ({{ref:fig:ch-mmaths25}}). So the curve is that arc, one third of a circle of radius $R=\frac{2025}{\sqrt3}=675\sqrt3$, with length $\frac{2\pi R}3=450\sqrt3\pi$. Then $m+n=453$.
+
+{{fig:ch-mmaths25}}`
     },
     "ch-amc07": {
       kind: "practice", slug: "2007-amc-12b-22",
@@ -604,9 +684,11 @@ __The equation.__ $8s+4\pi=2(8s-20+\pi)$ gives $s=5+\frac\pi4$, so $a+b+c=5+1+4=
         String.raw`At those half-side moments, where are the two particles, and where is their midpoint?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take the side to be $1$ and the speed $1$. During each half unit of time each particle stays on one side, so the midpoint of the two moves at constant velocity: the path is a polygon whose corners are the midpoints at $t=0,\frac12,1,\dots$. Let $D$, $E$, $F$ be the midpoints of $BC$, $CA$, $AB$. At $t=0$ the particles are at $A$ and $D$; at $t=\frac12$ at $F$ and $C$; at $t=1$ at $B$ and $E$; at $t=\frac32$ at $D$ and $A$, and the pattern repeats. So the path is the triangle whose vertices are the midpoints of the medians $AD$, $CF$ and $BE$.
+      solution: String.raw`Take the side to be $1$ and the speed $1$ ({{ref:fig:ch-amc07}}). During each half unit of time each particle stays on one side, so the midpoint of the two moves at constant velocity: the path is a polygon whose corners are the midpoints at $t=0,\frac12,1,\dots$. Let $D$, $E$, $F$ be the midpoints of $BC$, $CA$, $AB$. At $t=0$ the particles are at $A$ and $D$; at $t=\frac12$ at $F$ and $C$; at $t=1$ at $B$ and $E$; at $t=\frac32$ at $D$ and $A$, and the pattern repeats. So the path is the triangle whose vertices are the midpoints of the medians $AD$, $CF$ and $BE$.
 
-The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD$ is $G+\frac14(A-G)$, and likewise for the other two medians. The path is $ABC$ shrunk by the factor $\frac14$ about $G$, with area ratio $\frac1{16}$, choice (A).`
+The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD$ is $G+\frac14(A-G)$, and likewise for the other two medians. The path is $ABC$ shrunk by the factor $\frac14$ about $G$, with area ratio $\frac1{16}$, choice (A).
+
+{{fig:ch-amc07}}`
     },
     "ch-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-30",
@@ -615,7 +697,9 @@ The centroid $G$ is $\frac23$ of the way from $A$ to $D$, so the midpoint of $AD
         String.raw`Which points lie within $3$ of that path, and into which familiar shapes does that region split?`
       ],
       answer: "25pi", prompt: "Enter the area.",
-      solution: String.raw`The small circle has center $(0,1)$. The large circle's center is at distance $4$ from it and at height $3$, so it starts at $\left(-2\sqrt3,3\right)$ and ends at $\left(2\sqrt3,3\right)$, moving on an arc of radius $4$ about $(0,1)$ through $120^\circ$ (from $150^\circ$ to $30^\circ$). The region passed over is everything within $3$ of that arc: an annular sector between radii $1$ and $7$ over $120^\circ$, area $\frac13\pi(49-1)=16\pi$, plus a half disk of radius $3$ at each end, outside the sector, area $\frac92\pi$ each (the two end disks are $4\sqrt3>6$ apart and do not overlap). Total $25\pi$.`
+      solution: String.raw`The small circle has center $(0,1)$ ({{ref:fig:ch-lehigh17}}). The large circle's center is at distance $4$ from it and at height $3$, so it starts at $\left(-2\sqrt3,3\right)$ and ends at $\left(2\sqrt3,3\right)$, moving on an arc of radius $4$ about $(0,1)$ through $120^\circ$ (from $150^\circ$ to $30^\circ$). The region passed over is everything within $3$ of that arc: an annular sector between radii $1$ and $7$ over $120^\circ$, area $\frac13\pi(49-1)=16\pi$, plus a half disk of radius $3$ at each end, outside the sector, area $\frac92\pi$ each (the two end disks are $4\sqrt3>6$ apart and do not overlap). Total $25\pi$.
+
+{{fig:ch-lehigh17}}`
     }
   },
   review: { title: "Review Problems", items: ["r-focus", "r-ahsme78", "r-amc18", "r-cars", "r-maxcirc", "r-sincos", "r-lehigh14", "r-amc08", "r-bmt19", "r-pumac20", "r-bmt22", "r-proof"] },

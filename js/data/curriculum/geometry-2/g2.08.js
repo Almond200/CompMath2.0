@@ -414,25 +414,33 @@ Chapter G2.9 begins the volume's turn to curves as equations, where a locus defi
       kind: "checkpoint",
       q: String.raw`The median from $A$ in triangle $ABC$ has length $12$, and $G$ is the point where the medians meet. How long is $AG$?`,
       answer: "8",
-      solution: String.raw`The centroid divides each median in the ratio $2:1$ from the vertex (G1.6.3), so $AG=\frac23\cdot12=8$.`
+      solution: String.raw`The centroid divides each median in the ratio $2:1$ from the vertex (G1.6.3), so $AG=\frac23\cdot12=8$ ({{ref:fig:c-open}}).
+
+{{fig:c-open}}`
     },
     "c-bic": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has angles $A=50^\circ$, $B=70^\circ$, $C=60^\circ$, and $I$ is its incenter. Find $\angle BIC$ in degrees.`,
       answer: "115",
-      solution: String.raw`The bisectors make angles of $35^\circ$ at $B$ and $30^\circ$ at $C$ with $BC$, so $\angle BIC=180^\circ-35^\circ-30^\circ=115^\circ$. Notice that $115^\circ=90^\circ+\frac{50^\circ}2$: changing $B$ and $C$ while keeping $A=50^\circ$ does not change the answer.`
+      solution: String.raw`The bisectors make angles of $35^\circ$ at $B$ and $30^\circ$ at $C$ with $BC$, so $\angle BIC=180^\circ-35^\circ-30^\circ=115^\circ$ ({{ref:fig:c-bic}}). Notice that $115^\circ=90^\circ+\frac{50^\circ}2$: changing $B$ and $C$ while keeping $A=50^\circ$ does not change the answer.
+
+{{fig:c-bic}}`
     },
     "c-bhc": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $A=30^\circ$, $B=120^\circ$, $C=30^\circ$, and orthocenter $H$. Find $\angle BHC$ in degrees.`,
       answer: "30",
-      solution: String.raw`$B$ is obtuse, so $\angle BHC=A=30^\circ$, not $180^\circ-A$ ({{ref:thm-center-angles}}). Directly: $\angle HCB=B-90^\circ=30^\circ$ and $\angle HBC=90^\circ+C=120^\circ$, which leave $30^\circ$ at $H$. Whenever an angle is obtuse, draw the figure before using an angle fact.`
+      solution: String.raw`$B$ is obtuse, so $\angle BHC=A=30^\circ$, not $180^\circ-A$ ({{ref:thm-center-angles}}) ({{ref:fig:c-bhc}}). Directly: $\angle HCB=B-90^\circ=30^\circ$ and $\angle HBC=90^\circ+C=120^\circ$, which leave $30^\circ$ at $H$. Whenever an angle is obtuse, draw the figure before using an angle fact.
+
+{{fig:c-bhc}}`
     },
     "c-tangent": {
       kind: "checkpoint",
       q: String.raw`A triangle has sides $13$, $14$, $15$. Find its inradius from the tangent lengths, without computing the area.`,
       answer: "4",
-      solution: String.raw`$s=21$, and the tangent lengths are $21-13=8$, $21-14=7$, $21-15=6$. Then $r^2=\frac{8\cdot7\cdot6}{21}=16$, so $r=4$ ({{ref:thm-tangent}}).`
+      solution: String.raw`$s=21$, and the tangent lengths are $21-13=8$, $21-14=7$, $21-15=6$ ({{ref:fig:c-tangent}}). Then $r^2=\frac{8\cdot7\cdot6}{21}=16$, so $r=4$ ({{ref:thm-tangent}}).
+
+{{fig:c-tangent}}`
     },
     "ex-amc12": {
       kind: "example", slug: "2012-amc-12a-18",
@@ -451,25 +459,33 @@ A longer route finds $\cos B$ by the law of cosines and then $BI=\frac{BF}{\cos(
     "p-umd23": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-13",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put $BC$ on the $x$-axis and $A$ on the $y$-axis: $A=(0,h)$ with $h>0$, $B=(p,0)$, $C=(q,0)$. The altitude from $A$ is the $y$-axis, and the altitude from $B$ is perpendicular to $AC$; they meet at $H=\left(0,-\frac{pq}h\right)$. The circumcircle is $x^2+y^2-(p+q)x+Ey+pq=0$, and $A$ on it gives $E=-\frac{h^2+pq}h$. Substituting $H$ gives
+      solution: String.raw`Put $BC$ on the $x$-axis and $A$ on the $y$-axis: $A=(0,h)$ with $h>0$, $B=(p,0)$, $C=(q,0)$ ({{ref:fig:p-umd23}}). The altitude from $A$ is the $y$-axis, and the altitude from $B$ is perpendicular to $AC$; they meet at $H=\left(0,-\frac{pq}h\right)$. The circumcircle is $x^2+y^2-(p+q)x+Ey+pq=0$, and $A$ on it gives $E=-\frac{h^2+pq}h$. Substituting $H$ gives
 $$\frac{p^2q^2}{h^2}+\frac{pq\left(h^2+pq\right)}{h^2}+pq=\frac{2pq\left(pq+h^2\right)}{h^2}.$$
-This is zero only if $pq=0$ (the foot of the altitude is $B$ or $C$, so $B$ or $C$ is a right angle) or $pq=-h^2$, which says that $\overrightarrow{AB}=(p,-h)$ and $\overrightarrow{AC}=(q,-h)$ are perpendicular. So the triangle has a right angle, and then $H$ is the right-angle vertex, which is on the circle. Choice (C).`
+This is zero only if $pq=0$ (the foot of the altitude is $B$ or $C$, so $B$ or $C$ is a right angle) or $pq=-h^2$, which says that $\overrightarrow{AB}=(p,-h)$ and $\overrightarrow{AC}=(q,-h)$ are perpendicular. So the triangle has a right angle, and then $H$ is the right-angle vertex, which is on the circle. Choice (C).
+
+{{fig:p-umd23}}`
     },
     "p-lehigh24": {
       kind: "practice", slug: "2024-lehigh-math-contest-11",
       answer: "13", prompt: "Enter the length.",
-      solution: String.raw`Let $x$ be the tangent length from $C$. By the {{ref:thm-tangent}}, $AB=8$, $AC=5+x$ and $BC=3+x$. The law of cosines at $A=60^\circ$ gives $(3+x)^2=64+(5+x)^2-8(5+x)$, which simplifies to $9+6x=49+2x$, so $x=10$ and $BC=13$.`
+      solution: String.raw`Let $x$ be the tangent length from $C$ ({{ref:fig:p-lehigh24}}). By the {{ref:thm-tangent}}, $AB=8$, $AC=5+x$ and $BC=3+x$. The law of cosines at $A=60^\circ$ gives $(3+x)^2=64+(5+x)^2-8(5+x)$, which simplifies to $9+6x=49+2x$, so $x=10$ and $BC=13$.
+
+{{fig:p-lehigh24}}`
     },
     "p-ahsme64": {
       kind: "practice", slug: "1964-ahsme-35",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The altitude to the side $14$ is $AD=12$, with $BD=5$ and $DC=9$ (the $13$–$14$–$15$ triangle is two Pythagorean triangles). $H$ is on $AD$ and on the altitude from $B$, which makes the angle $90^\circ-C$ with $BC$. In the right triangle $BDH$, $HD=BD\tan(90^\circ-C)=5\cot C=5\cdot\frac9{12}=\frac{15}4$. Then $HA=12-\frac{15}4=\frac{33}4$, and $HD:HA=15:33=5:11$, choice (B).`
+      solution: String.raw`The altitude to the side $14$ is $AD=12$, with $BD=5$ and $DC=9$ (the $13$–$14$–$15$ triangle is two Pythagorean triangles) ({{ref:fig:p-ahsme64}}). $H$ is on $AD$ and on the altitude from $B$, which makes the angle $90^\circ-C$ with $BC$. In the right triangle $BDH$, $HD=BD\tan(90^\circ-C)=5\cot C=5\cdot\frac9{12}=\frac{15}4$. Then $HA=12-\frac{15}4=\frac{33}4$, and $HD:HA=15:33=5:11$, choice (B).
+
+{{fig:p-ahsme64}}`
     },
     "c-bis": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $AB=6$, $AC=9$ and $BC=10$. The bisector of angle $A$ meets $BC$ at $D$. Find $BD$.`,
       answer: "4",
-      solution: String.raw`$BD:DC=6:9=2:3$, so $BD=\frac25\cdot10=4$ ({{ref:thm-bisector}}).`
+      solution: String.raw`$BD:DC=6:9=2:3$, so $BD=\frac25\cdot10=4$ ({{ref:thm-bisector}}) ({{ref:fig:c-bis}}).
+
+{{fig:c-bis}}`
     },
     "ex-amc04": {
       kind: "example", slug: "2004-amc-10b-20",
@@ -498,36 +514,48 @@ __What was not needed.__ The side $AB$ is never found; neither are the positions
     "p-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-16",
       answer: "2/5", prompt: "Enter the ratio as a fraction.",
-      solution: String.raw`Masses with $AF:FC=2:3$: $m_A=3$, $m_C=2$, so $m_F=5$. $D$ is the midpoint of $BF$, so $m_B=m_F=5$. The line $AD$ meets $BC$ at $E$, the balance point of $B$ and $C$: $BE:EC=m_C:m_B=2:5$. Here $AE$ and $BF$ are two cevians of triangle $ABC$ crossing at $D$, which is what {{ref:thm-mass}} needs.`
+      solution: String.raw`Masses with $AF:FC=2:3$: $m_A=3$, $m_C=2$, so $m_F=5$ ({{ref:fig:p-lehigh17}}). $D$ is the midpoint of $BF$, so $m_B=m_F=5$. The line $AD$ meets $BC$ at $E$, the balance point of $B$ and $C$: $BE:EC=m_C:m_B=2:5$. Here $AE$ and $BF$ are two cevians of triangle $ABC$ crossing at $D$, which is what {{ref:thm-mass}} needs.
+
+{{fig:p-lehigh17}}`
     },
     "p-lehigh18": {
       kind: "practice", slug: "2018-lehigh-math-contest-27",
       answer: "3/7", prompt: "Enter the length.",
-      solution: String.raw`By the {{ref:thm-bisector}}, $BD:DC=3:1$, so masses $m_B=1$, $m_C=3$, $m_D=4$. The midpoint $M$ of $AD$ balances $A$ and $D$, so $m_A=m_D=4$. Then $P$, on $CA$, balances $A$ and $C$: $AP:PC=m_C:m_A=3:4$, and $AP=\frac37\cdot AC=\frac37$.`
+      solution: String.raw`By the {{ref:thm-bisector}}, $BD:DC=3:1$, so masses $m_B=1$, $m_C=3$, $m_D=4$ ({{ref:fig:p-lehigh18}}). The midpoint $M$ of $AD$ balances $A$ and $D$, so $m_A=m_D=4$. Then $P$, on $CA$, balances $A$ and $C$: $AP:PC=m_C:m_A=3:4$, and $AP=\frac37\cdot AC=\frac37$.
+
+{{fig:p-lehigh18}}`
     },
     "p-amc10": {
       kind: "practice", slug: "2010-amc-10a-16",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-bisector}}, $AB:BC=AD:DC=3:8$, so $AB=3k$, $BC=8k$, and $AC=11$. Since $3\cdot3k-8k=k$ is an integer when $3k$ and $8k$ are, $k$ is an integer. The triangle inequality needs $3k+11>8k$, so $k<\frac{11}5$, and $3k+8k>11$, so $k>1$. Hence $k=2$ and the perimeter is $6+16+11=33$, choice (B).`
+      solution: String.raw`By the {{ref:thm-bisector}}, $AB:BC=AD:DC=3:8$, so $AB=3k$, $BC=8k$, and $AC=11$ ({{ref:fig:p-amc10}}). Since $3\cdot3k-8k=k$ is an integer when $3k$ and $8k$ are, $k$ is an integer. The triangle inequality needs $3k+11>8k$, so $k<\frac{11}5$, and $3k+8k>11$, so $k>1$. Hence $k=2$ and the perimeter is $6+16+11=33$, choice (B).
+
+{{fig:p-amc10}}`
     },
     "c-incprod": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $AB=6$, $AC=9$ and $BC=10$. The bisectors from $A$, $B$, $C$ meet the opposite sides at $D$, $E$, $F$. Find $\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}$.`,
       answer: "1",
-      solution: String.raw`By the {{ref:thm-bisector}}, $\frac{BD}{DC}=\frac{AB}{AC}=\frac69$, $\frac{CE}{EA}=\frac{BC}{BA}=\frac{10}6$ and $\frac{AF}{FB}=\frac{CA}{CB}=\frac9{10}$. The product is $1$.`
+      solution: String.raw`By the {{ref:thm-bisector}}, $\frac{BD}{DC}=\frac{AB}{AC}=\frac69$, $\frac{CE}{EA}=\frac{BC}{BA}=\frac{10}6$ and $\frac{AF}{FB}=\frac{CA}{CB}=\frac9{10}$ ({{ref:fig:c-incprod}}). The product is $1$.
+
+{{fig:c-incprod}}`
     },
     "c-ceva": {
       kind: "checkpoint",
       q: String.raw`Cevians $AD$, $BE$, $CF$ of triangle $ABC$ meet at one point, with $\frac{BD}{DC}=2$ and $\frac{CE}{EA}=3$. Find $\frac{AF}{FB}$.`,
       answer: "1/6",
-      solution: String.raw`$2\cdot3\cdot\frac{AF}{FB}=1$, so $\frac{AF}{FB}=\frac16$ ({{ref:thm-ceva}}).`
+      solution: String.raw`$2\cdot3\cdot\frac{AF}{FB}=1$, so $\frac{AF}{FB}=\frac16$ ({{ref:thm-ceva}}) ({{ref:fig:c-ceva}}).
+
+{{fig:c-ceva}}`
     },
     "c-medians": {
       kind: "checkpoint",
       q: String.raw`Which statement proves, in one line, that the three medians of a triangle meet at one point?`,
       choices: ["The medians are equal in length.", "Each ratio $\\frac{BD}{DC}$, $\\frac{CE}{EA}$, $\\frac{AF}{FB}$ equals $1$, so their product is $1$.", "Two medians meet, so the third one must pass through that point.", "The medians bisect the angles."],
       answer: "B",
-      solution: String.raw`The converse of {{ref:thm-ceva}}: the product $1\cdot1\cdot1=1$. Choice (C) is the claim to be proved, and (A) and (D) are false in a scalene triangle.`
+      solution: String.raw`The converse of {{ref:thm-ceva}}: the product $1\cdot1\cdot1=1$ ({{ref:fig:c-medians}}). Choice (C) is the claim to be proved, and (A) and (D) are false in a scalene triangle.
+
+{{fig:c-medians}}`
     },
     "ex-menelaus": {
       kind: "example",
@@ -561,7 +589,9 @@ Mass points work too: $m_B=11$, $m_C=20$, $m_D=31$, $m_A=31$ (so that $M$ balanc
     "p-columbus10": {
       kind: "practice", slug: "2010-columbus-state-tournament-44",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Masses: $M$ is the midpoint of $BC$, so $m_B=m_C=1$ and $m_M=2$; $D$ is the midpoint of $AM$, so $m_A=2$. On the cevian $BN$, $\frac{BD}{DN}=\frac{m_A+m_C}{m_B}=3$, so $\frac{DN}{DB}=\frac13$, choice (C).`
+      solution: String.raw`Masses: $M$ is the midpoint of $BC$, so $m_B=m_C=1$ and $m_M=2$; $D$ is the midpoint of $AM$, so $m_A=2$ ({{ref:fig:p-columbus10}}). On the cevian $BN$, $\frac{BD}{DN}=\frac{m_A+m_C}{m_B}=3$, so $\frac{DN}{DB}=\frac13$, choice (C).
+
+{{fig:p-columbus10}}`
     },
     "p-ahsme75": {
       kind: "practice", slug: "1975-ahsme-28",
@@ -571,13 +601,17 @@ Mass points work too: $m_B=11$, $m_C=20$, $m_D=31$, $m_A=31$ (so that $M$ balanc
     "p-ahsme51": {
       kind: "practice", slug: "1951-ahsme-27",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`One example refutes all four. Take $B=(0,0)$, $C=(7,0)$, $A=(2,5)$ and $P=(3,1.5)$, with cevians $AD$, $BE$, $CF$. The opposite pairs $AFP$ and $DCP$, $FBP$ and $CEP$, $BDP$ and $EAP$ have areas about $3.26$ and $2.68$, $2.74$ and $2.92$, $2.57$ and $3.33$, so (B) and (C) fail. Their angles are $37.7^\circ,53.5^\circ,88.8^\circ$ against $20.6^\circ,53.5^\circ,105.9^\circ$ (only the vertical angles agree), so (A) fails. The quadrilaterals $AFPE$, $BDPF$, $CEPD$ have largest angles $132.9^\circ$, $126.5^\circ$, $108.4^\circ$, so (D) fails. Choice (E). What is always true is a relation between sums of areas, such as $[ABP]:[ACP]=BD:DC$.`
+      solution: String.raw`One example refutes all four ({{ref:fig:p-ahsme51}}). Take $B=(0,0)$, $C=(7,0)$, $A=(2,5)$ and $P=(3,1.5)$, with cevians $AD$, $BE$, $CF$. The opposite pairs $AFP$ and $DCP$, $FBP$ and $CEP$, $BDP$ and $EAP$ have areas about $3.26$ and $2.68$, $2.74$ and $2.92$, $2.57$ and $3.33$, so (B) and (C) fail. Their angles are $37.7^\circ,53.5^\circ,88.8^\circ$ against $20.6^\circ,53.5^\circ,105.9^\circ$ (only the vertical angles agree), so (A) fails. The quadrilaterals $AFPE$, $BDPF$, $CEPD$ have largest angles $132.9^\circ$, $126.5^\circ$, $108.4^\circ$, so (D) fails. Choice (E). What is always true is a relation between sums of areas, such as $[ABP]:[ACP]=BD:DC$.
+
+{{fig:p-ahsme51}}`
     },
     "c-bislen": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $AB=6$, $AC=3$ and $BC=6$. Find the length of the bisector from $A$ to $BC$.`,
       answer: "sqrt(10)",
-      solution: String.raw`$BD:DC=6:3$, so $BD=4$, $DC=2$, and $AD^2=6\cdot3-4\cdot2=10$ ({{ref:thm-bislength}}).`
+      solution: String.raw`$BD:DC=6:3$, so $BD=4$, $DC=2$, and $AD^2=6\cdot3-4\cdot2=10$ ({{ref:thm-bislength}}) ({{ref:fig:c-bislen}}).
+
+{{fig:c-bislen}}`
     },
     "ex-amc02": {
       kind: "example", slug: "2002-amc-12b-23",
@@ -593,25 +627,33 @@ __A check.__ The sides $1$, $2$, $\sqrt2$ form a triangle ($1+\sqrt2>2$), and th
     "p-ahsme83": {
       kind: "practice", slug: "1983-ahsme-19",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AD$ bisects the $120^\circ$ angle. By the area form, $AD=\frac{2\cdot AB\cdot AC\cos60^\circ}{AB+AC}=\dfrac{2\cdot6\cdot3\cdot\frac12}9=2$, choice (A). (Directly: $\frac12\cdot6\cdot AD\sin60^\circ+\frac12\cdot3\cdot AD\sin60^\circ=\frac12\cdot6\cdot3\sin120^\circ$ gives $9AD=18$.)`
+      solution: String.raw`$AD$ bisects the $120^\circ$ angle ({{ref:fig:p-ahsme83}}). By the area form, $AD=\frac{2\cdot AB\cdot AC\cos60^\circ}{AB+AC}=\dfrac{2\cdot6\cdot3\cdot\frac12}9=2$, choice (A). (Directly: $\frac12\cdot6\cdot AD\sin60^\circ+\frac12\cdot3\cdot AD\sin60^\circ=\frac12\cdot6\cdot3\sin120^\circ$ gives $9AD=18$.)
+
+{{fig:p-ahsme83}}`
     },
     "p-lehigh09": {
       kind: "practice", slug: "2009-lehigh-math-contest-28",
       answer: "sqrt(26)/2", prompt: "Enter the length.",
-      solution: String.raw`By the law of cosines, $AB^2=2+36-2\cdot\sqrt2\cdot6\cos135^\circ=38+12=50$. The median formula then gives $CC'^2=\frac{2\cdot2+2\cdot36-50}4=\frac{26}4$, so $CC'=\frac{\sqrt{26}}2$.`
+      solution: String.raw`By the law of cosines, $AB^2=2+36-2\cdot\sqrt2\cdot6\cos135^\circ=38+12=50$ ({{ref:fig:p-lehigh09}}). The median formula then gives $CC'^2=\frac{2\cdot2+2\cdot36-50}4=\frac{26}4$, so $CC'=\frac{\sqrt{26}}2$.
+
+{{fig:p-lehigh09}}`
     },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-9",
       answer: "sqrt(145)/9", prompt: "Enter the length.",
-      solution: String.raw`__A second triangle.__ The centroid divides the median $AD$ with $AG=2GD$, and reflecting $G$ in $D$ makes $GG'=2GD=AG$. So $G$ is the midpoint of $AG'$. In triangle $ACG'$, the segment $CG$ joins a vertex to the midpoint of the opposite side, and so does $G'E$, since $E$ is the midpoint of $AC$. Both are medians of triangle $ACG'$, and $P$, where they meet, is its centroid: $PG=\frac13CG$.
+      solution: String.raw`__A second triangle.__ The centroid divides the median $AD$ with $AG=2GD$, and reflecting $G$ in $D$ makes $GG'=2GD=AG$ ({{ref:fig:p-hmmt12}}). So $G$ is the midpoint of $AG'$. In triangle $ACG'$, the segment $CG$ joins a vertex to the midpoint of the opposite side, and so does $G'E$, since $E$ is the midpoint of $AC$. Both are medians of triangle $ACG'$, and $P$, where they meet, is its centroid: $PG=\frac13CG$.
 
-__The length.__ In triangle $ABC$, $CG=\frac23m_c$, and the median formula gives $m_c^2=\frac{2\cdot7^2+2\cdot8^2-9^2}4=\frac{145}4$. So $PG=\frac13\cdot\frac23\cdot\frac{\sqrt{145}}2=\frac{\sqrt{145}}9$.`
+__The length.__ In triangle $ABC$, $CG=\frac23m_c$, and the median formula gives $m_c^2=\frac{2\cdot7^2+2\cdot8^2-9^2}4=\frac{145}4$. So $PG=\frac13\cdot\frac23\cdot\frac{\sqrt{145}}2=\frac{\sqrt{145}}9$.
+
+{{fig:p-hmmt12}}`
     },
     "c-incsum": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $BC=5$, $CA=4$ and $AB=3$, and $P$ is its incenter. The bisectors $AD$, $BE$, $CF$ pass through $P$. Find $\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}$.`,
       answer: "1",
-      solution: String.raw`Masses $5$, $4$, $3$ at $A$, $B$, $C$ (the opposite sides) balance each bisector's foot ({{ref:thm-bisector}}), so by {{ref:thm-mass}} $\frac{AP}{PD}=\frac{4+3}5$, and $\frac{PD}{AD}=\frac5{12}$. In the same way $\frac{PE}{BE}=\frac4{12}$ and $\frac{PF}{CF}=\frac3{12}$. The sum is $\frac{12}{12}=1$.`
+      solution: String.raw`Masses $5$, $4$, $3$ at $A$, $B$, $C$ (the opposite sides) balance each bisector's foot ({{ref:thm-bisector}}), so by {{ref:thm-mass}} $\frac{AP}{PD}=\frac{4+3}5$, and $\frac{PD}{AD}=\frac5{12}$ ({{ref:fig:c-incsum}}). In the same way $\frac{PE}{BE}=\frac4{12}$ and $\frac{PF}{CF}=\frac3{12}$. The sum is $\frac{12}{12}=1$.
+
+{{fig:c-incsum}}`
     },
     "ex-aime85": {
       kind: "example", slug: "1985-aime-6",
@@ -650,7 +692,9 @@ The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+c
         String.raw`With $x=\frac{AO}{OA'}$, what is $\frac{OA'}{AA'}$, and what do the three such fractions add up to?`
       ],
       answer: "94", prompt: "Enter the product.",
-      solution: String.raw`Write $x=\frac{AO}{OA'}$, so $\frac{OA'}{AA'}=\frac1{x+1}$, and similarly $y$, $z$. {{ref:thm-ratio-sum}} gives $\frac1{x+1}+\frac1{y+1}+\frac1{z+1}=1$. Clearing denominators, $(y+1)(z+1)+(z+1)(x+1)+(x+1)(y+1)=(x+1)(y+1)(z+1)$, which simplifies to $xyz=x+y+z+2=92+2=94$.`
+      solution: String.raw`Write $x=\frac{AO}{OA'}$, so $\frac{OA'}{AA'}=\frac1{x+1}$, and similarly $y$, $z$ ({{ref:fig:p-aime92}}). {{ref:thm-ratio-sum}} gives $\frac1{x+1}+\frac1{y+1}+\frac1{z+1}=1$. Clearing denominators, $(y+1)(z+1)+(z+1)(x+1)+(x+1)(y+1)=(x+1)(y+1)(z+1)$, which simplifies to $xyz=x+y+z+2=92+2=94$.
+
+{{fig:p-aime92}}`
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-10b-23",
@@ -661,49 +705,63 @@ The left side is $3(ab+bc+ca)+18(a+b+c)+81$ and the right side is $abc+3(ab+bc+c
       kind: "checkpoint",
       q: String.raw`A triangle has sides $13$, $14$, $15$ (area $84$). Find the radius of the excircle tangent to the side $14$.`,
       answer: "12",
-      solution: String.raw`$s=21$ and $r_a=\frac K{s-a}=\frac{84}{21-14}=12$ ({{ref:thm-excircle}}).`
+      solution: String.raw`$s=21$ and $r_a=\frac K{s-a}=\frac{84}{21-14}=12$ ({{ref:thm-excircle}}) ({{ref:fig:c-exr}}).
+
+{{fig:c-exr}}`
     },
     "ex-hmmt07": {
       kind: "example", slug: "2007-hmmt-february-geometry-4",
       title: "An excircle hidden as a given circle",
-      solution: String.raw`The circle $\omega$ is tangent to the lines $AB$ and $AC$ beyond $B$ and $C$ and to $BC$, and lies outside triangle $ABC$: it is the excircle of $ABC$ opposite $A$.
+      solution: String.raw`The circle $\omega$ is tangent to the lines $AB$ and $AC$ beyond $B$ and $C$ and to $BC$, and lies outside triangle $ABC$: it is the excircle of $ABC$ opposite $A$ ({{ref:fig:ex-hmmt07}}).
 
 __The tangent length.__ The tangents from $A$ to $\omega$ have length $\sqrt{13^2-5^2}=12$. By the {{ref:thm-excircle}}, this tangent length is the semiperimeter of $ABC$: $s=12$.
 
 $AB+AC=2s-BC=24-7=17$.
 
-__Why it is natural.__ Without the theorem, a solver splits each tangent from $A$ at $B$ or $C$ and uses equal tangents from $B$ and $C$; that is exactly the theorem's proof, so it is worth knowing as a single fact.`
+__Why it is natural.__ Without the theorem, a solver splits each tangent from $A$ at $B$ or $C$ and uses equal tangents from $B$ and $C$; that is exactly the theorem's proof, so it is worth knowing as a single fact.
+
+{{fig:ex-hmmt07}}`
     },
     "ex-smt22g": {
       kind: "example", slug: "2022-smt-geometry-3",
       title: "The nine-point circle on the altitudes",
-      solution: String.raw`The circle through the three feet of the altitudes is the nine-point circle, and it meets the altitudes again at known points.
+      solution: String.raw`The circle through the three feet of the altitudes is the nine-point circle, and it meets the altitudes again at known points ({{ref:fig:ex-smt22g}}).
 
 __The points.__ By the {{ref:thm-ninepoint}}, the circle passes through the foot $D$ and through the midpoint of $AH$, both on line $AD$. A circle meets a line at most twice, so $I$ is the midpoint of $AH$. (The $13$–$14$–$15$ triangle is acute, so $H$ is inside, and the midpoint is distinct from $D$.) Likewise $J$ and $K$ are the midpoints of $BH$ and $CH$.
 
-__The area.__ The map halving every distance from $H$ takes $A$, $B$, $C$ to $I$, $J$, $K$, so triangle $IJK$ is similar to $ABC$ with ratio $\frac12$, and $[IJK]=\frac14\cdot84=21$.`
+__The area.__ The map halving every distance from $H$ takes $A$, $B$, $C$ to $I$, $J$, $K$, so triangle $IJK$ is similar to $ABC$ with ratio $\frac12$, and $[IJK]=\frac14\cdot84=21$.
+
+{{fig:ex-smt22g}}`
     },
     "p-bmt23": {
       kind: "practice", slug: "2023-bmt-geometry-4",
       answer: "30", prompt: "Enter the perimeter.",
-      solution: String.raw`$\omega$ touches $BC$ and the lines $AB$, $AC$ at $P$ and $Q$, beyond $B$ and $C$: it is the excircle of $ABC$ opposite $A$. By the {{ref:thm-excircle}}, the perimeter is $2s=2\cdot AP=2\sqrt{17^2-8^2}=30$, wherever $BC$ is drawn.`
+      solution: String.raw`$\omega$ touches $BC$ and the lines $AB$, $AC$ at $P$ and $Q$, beyond $B$ and $C$: it is the excircle of $ABC$ opposite $A$ ({{ref:fig:p-bmt23}}). By the {{ref:thm-excircle}}, the perimeter is $2s=2\cdot AP=2\sqrt{17^2-8^2}=30$, wherever $BC$ is drawn.
+
+{{fig:p-bmt23}}`
     },
     "p-hmmt16": {
       kind: "practice", slug: "2016-hmmt-february-geometry-2",
       answer: "14", prompt: "Enter the distance.",
-      solution: String.raw`The triangle is acute, so $H$ is inside it, on $C$'s side of $AB$, and $\angle AHB=180^\circ-C$ ({{ref:thm-center-angles}}). Reflect the circumcircle of $ABC$ in $AB$. The arc of the circumcircle on the far side of $AB$ from $C$ sees $AB$ under $180^\circ-C$, so its reflection is an arc on $C$'s side that sees $AB$ under $180^\circ-C$. The points on one side of $AB$ that see it under a given angle form one arc, so $H$ is on the reflected circle, which is therefore the circumcircle of $AHB$, and its center is the reflection of $O$ in $AB$, the point $2M_C-O$ where $M_C$ is the midpoint of $AB$. Likewise the center for $AHC$ is $2M_B-O$. Their distance is $2M_BM_C=BC=14$, since $M_BM_C$ is a midline.`
+      solution: String.raw`The triangle is acute, so $H$ is inside it, on $C$'s side of $AB$, and $\angle AHB=180^\circ-C$ ({{ref:thm-center-angles}}) ({{ref:fig:p-hmmt16}}). Reflect the circumcircle of $ABC$ in $AB$. The arc of the circumcircle on the far side of $AB$ from $C$ sees $AB$ under $180^\circ-C$, so its reflection is an arc on $C$'s side that sees $AB$ under $180^\circ-C$. The points on one side of $AB$ that see it under a given angle form one arc, so $H$ is on the reflected circle, which is therefore the circumcircle of $AHB$, and its center is the reflection of $O$ in $AB$, the point $2M_C-O$ where $M_C$ is the midpoint of $AB$. Likewise the center for $AHC$ is $2M_B-O$. Their distance is $2M_BM_C=BC=14$, since $M_BM_C$ is a midline.
+
+{{fig:p-hmmt16}}`
     },
     "p-smt13": {
       kind: "practice", slug: "2013-smt-general-24",
       answer: "2-sqrt(3)", prompt: "Enter the square of the distance.",
-      solution: String.raw`Put the right angle at the origin and the legs $1$ and $\sqrt3$ on the axes. The circumcenter is the midpoint of the hypotenuse, $\left(\frac12,\frac{\sqrt3}2\right)$. The incenter is $(r,r)$ with $r=\frac{1+\sqrt3-2}2=\frac{\sqrt3-1}2$ (a right triangle's inradius is $\frac{a+b-c}2$, a case of the {{ref:thm-tangent}}). Then
-$$\begin{aligned}OI^2&=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2\\&=\left(1-\tfrac{\sqrt3}2\right)^2+\left(\tfrac12\right)^2=2-\sqrt3.\end{aligned}$$`
+      solution: String.raw`Put the right angle at the origin and the legs $1$ and $\sqrt3$ on the axes ({{ref:fig:p-smt13}}). The circumcenter is the midpoint of the hypotenuse, $\left(\frac12,\frac{\sqrt3}2\right)$. The incenter is $(r,r)$ with $r=\frac{1+\sqrt3-2}2=\frac{\sqrt3-1}2$ (a right triangle's inradius is $\frac{a+b-c}2$, a case of the {{ref:thm-tangent}}). Then
+$$\begin{aligned}OI^2&=\left(\tfrac12-r\right)^2+\left(\tfrac{\sqrt3}2-r\right)^2\\&=\left(1-\tfrac{\sqrt3}2\right)^2+\left(\tfrac12\right)^2=2-\sqrt3.\end{aligned}$$
+
+{{fig:p-smt13}}`
     },
     "c-viv": {
       kind: "checkpoint",
       q: String.raw`An equilateral triangle has height $9$. A point inside it is at distances $2$ and $3$ from two of the sides. How far is it from the third side?`,
       answer: "4",
-      solution: String.raw`The three distances add to the height ({{ref:thm-viviani}}): $9-2-3=4$.`
+      solution: String.raw`The three distances add to the height ({{ref:thm-viviani}}): $9-2-3=4$ ({{ref:fig:c-viv}}).
+
+{{fig:c-viv}}`
     },
     "ex-hmmt19": {
       kind: "example", slug: "2019-hmmt-november-theme-3",
@@ -737,32 +795,42 @@ The data $7$, $30$, $40$ enter only through their sum. Any three points on the s
       kind: "checkpoint",
       q: String.raw`An equilateral triangle $ABC$ has side $6$, and $P$ is its center. $D$, $E$, $F$ are the feet of the perpendiculars from $P$ to $BC$, $CA$, $AB$. Find $BD+CE+AF$.`,
       answer: "9",
-      solution: String.raw`At the center each foot is the midpoint of its side, so each length is $3$ and the sum is $9=\frac32\cdot6$. The {{ref:thm-feet}} says this does not depend on where $P$ is.`
+      solution: String.raw`At the center each foot is the midpoint of its side, so each length is $3$ and the sum is $9=\frac32\cdot6$ ({{ref:fig:c-feet}}). The {{ref:thm-feet}} says this does not depend on where $P$ is.
+
+{{fig:c-feet}}`
     },
     "c-dir": {
       kind: "checkpoint",
       q: String.raw`An equilateral triangle has inradius $2$. The point $P$ of its incircle nearest the side $BC$ touches $BC$. How far is $P$ from each of the other two sides?`,
       answer: "3",
-      solution: String.raw`Here $\rho=r=2$. For the side $BC$, $\phi=0^\circ$ and $d=2-2=0$; for the other two, $\phi=\pm120^\circ$ and $d=2-2\cos120^\circ=3$. The checks: $0+3+3=6=3r$, and $(0-2)^2+1^2+1^2=6=\frac32\cdot2^2$.`
+      solution: String.raw`Here $\rho=r=2$ ({{ref:fig:c-dir}}). For the side $BC$, $\phi=0^\circ$ and $d=2-2=0$; for the other two, $\phi=\pm120^\circ$ and $d=2-2\cos120^\circ=3$. The checks: $0+3+3=6=3r$, and $(0-2)^2+1^2+1^2=6=\frac32\cdot2^2$.
+
+{{fig:c-dir}}`
     },
     "p-pumac13v": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-2",
       answer: "34", prompt: "Enter $a+b+c$.",
-      solution: String.raw`Let $r$ be the inradius. A point on the incircle is at distance $r$ from the center, so by the direction fact of this section its distances are $r(1-\cos\phi_i)$ with the $\phi_i$ $120^\circ$ apart. Hence they add to $3r$, and their deviations from $r$ satisfy $\sum(d_i-r)^2=\frac32r^2$.
+      solution: String.raw`Let $r$ be the inradius ({{ref:fig:p-pumac13v}}). A point on the incircle is at distance $r$ from the center, so by the direction fact of this section its distances are $r(1-\cos\phi_i)$ with the $\phi_i$ $120^\circ$ apart. Hence they add to $3r$, and their deviations from $r$ satisfy $\sum(d_i-r)^2=\frac32r^2$.
 
-With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which simplifies to $3r^2-20r+28=0$, so $r=\frac{14}3$ or $r=2$. For $r=2$ the third distance is $1$, and the two smallest distances would be $1$ and $1$, not $1$ and $4$. So $r=\frac{14}3$, the third distance is $9$, and the side is $2\sqrt3\,r=\frac{28\sqrt3}3$: $a+b+c=28+3+3=34$.`
+With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which simplifies to $3r^2-20r+28=0$, so $r=\frac{14}3$ or $r=2$. For $r=2$ the third distance is $1$, and the two smallest distances would be $1$ and $1$, not $1$ and $4$. So $r=\frac{14}3$, the third distance is $9$, and the side is $2\sqrt3\,r=\frac{28\sqrt3}3$: $a+b+c=28+3+3=34$.
+
+{{fig:p-pumac13v}}`
     },
     "p-weighted": {
       kind: "practice",
       problem: String.raw`A point $P$ inside a triangle with sides $13$, $14$, $15$ is at distance $2$ from the side $13$ and at distance $4$ from the side $15$. How far is it from the side $14$?`,
       answer: "41/7", prompt: "Enter the distance.",
-      solution: String.raw`The area is $84$, so by {{ref:thm-viviani}} $13\cdot2+14d+15\cdot4=168$, and $d=\frac{82}{14}=\frac{41}7$.`
+      solution: String.raw`The area is $84$, so by {{ref:thm-viviani}} $13\cdot2+14d+15\cdot4=168$, and $d=\frac{82}{14}=\frac{41}7$ ({{ref:fig:p-weighted}}).
+
+{{fig:p-weighted}}`
     },
     "c-sym": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $AB=4$, $AC=6$ and $BC=8$. The symmedian from $A$ meets $BC$ at $D$. Find $BD$.`,
       answer: "32/13",
-      solution: String.raw`$BD:DC=4^2:6^2=4:9$, so $BD=\frac4{13}\cdot8=\frac{32}{13}$ ({{ref:thm-symmedian}}).`
+      solution: String.raw`$BD:DC=4^2:6^2=4:9$, so $BD=\frac4{13}\cdot8=\frac{32}{13}$ ({{ref:thm-symmedian}}) ({{ref:fig:c-sym}}).
+
+{{fig:c-sym}}`
     },
     "ex-bmt20": {
       kind: "example", slug: "2020-bmt-geometry-8",
@@ -781,12 +849,16 @@ __What the long statement hides.__ All the construction (midpoints, bisector fee
       kind: "practice",
       problem: String.raw`Triangle $ABC$ has $AB=5$, $AC=7$ and $BC=8$. The tangents to its circumcircle at $B$ and $C$ meet at $T$, and line $AT$ meets $BC$ at $D$. Find $BD$.`,
       answer: "100/37", prompt: "Enter the length.",
-      solution: String.raw`Angle $A$ is acute ($64<25+49$), so by the {{ref:thm-symmedian}} $AT$ is the symmedian from $A$: $BD:DC=25:49$ and $BD=\frac{25}{74}\cdot8=\frac{100}{37}$.`
+      solution: String.raw`Angle $A$ is acute ($64<25+49$), so by the {{ref:thm-symmedian}} $AT$ is the symmedian from $A$: $BD:DC=25:49$ and $BD=\frac{25}{74}\cdot8=\frac{100}{37}$ ({{ref:fig:p-tangent}}).
+
+{{fig:p-tangent}}`
     },
     "p-isoproof": {
       kind: "practice", proof: true,
       problem: String.raw`In an acute triangle $ABC$ with orthocenter $H$ and circumcenter $O$, prove that $\angle BAH=\angle OAC$: the lines $AH$ and $AO$ are isogonal.`,
-      solution: String.raw`The altitude $AH$ meets $BC$ at $D$, and in the right triangle $ABD$, $\angle BAH=90^\circ-B$. Triangle $AOC$ is isosceles with $\angle AOC=2B$ ({{ref:thm-center-angles}}, at the vertex $B$), so $\angle OAC=\frac{180^\circ-2B}2=90^\circ-B$. The two angles are equal. (So $O$ and $H$ are isogonal conjugates: the same argument at $B$ and $C$ reflects each altitude onto the line to $O$.)`
+      solution: String.raw`The altitude $AH$ meets $BC$ at $D$, and in the right triangle $ABD$, $\angle BAH=90^\circ-B$ ({{ref:fig:p-isoproof}}). Triangle $AOC$ is isosceles with $\angle AOC=2B$ ({{ref:thm-center-angles}}, at the vertex $B$), so $\angle OAC=\frac{180^\circ-2B}2=90^\circ-B$. The two angles are equal. (So $O$ and $H$ are isogonal conjugates: the same argument at $B$ and $C$ reflects each altitude onto the line to $O$.)
+
+{{fig:p-isoproof}}`
     },
     "r-amc11b": {
       kind: "practice", slug: "2011-amc-10b-25",
@@ -799,35 +871,45 @@ __What the long statement hides.__ All the construction (midpoints, bisector fee
     "r-amc08": {
       kind: "practice", slug: "2008-amc-12a-20",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The pieces.__ By the bisector theorem, $AD:DB=3:4$, so $AD=\frac{15}7$ and $DB=\frac{20}7$, and the areas are $[ADC]=\frac37\cdot6=\frac{18}7$ and $[BCD]=\frac{24}7$. By the {{ref:thm-bislength}}, $CD^2=3\cdot4-\frac{15}7\cdot\frac{20}7=\frac{288}{49}$, so $CD=\frac{12\sqrt2}7$.
+      solution: String.raw`__The pieces.__ By the bisector theorem, $AD:DB=3:4$, so $AD=\frac{15}7$ and $DB=\frac{20}7$, and the areas are $[ADC]=\frac37\cdot6=\frac{18}7$ and $[BCD]=\frac{24}7$ ({{ref:fig:r-amc08}}). By the {{ref:thm-bislength}}, $CD^2=3\cdot4-\frac{15}7\cdot\frac{20}7=\frac{288}{49}$, so $CD=\frac{12\sqrt2}7$.
 
 __The radii.__ $r=\frac Ks$ in each triangle. The semiperimeters are $\frac{18+6\sqrt2}7$ and $\frac{24+6\sqrt2}7$, so $r_a=\frac{18}{18+6\sqrt2}=\frac3{3+\sqrt2}$ and $r_b=\frac{24}{24+6\sqrt2}=\frac4{4+\sqrt2}$.
 
-__The ratio.__ $\frac{r_a}{r_b}=\frac{3(4+\sqrt2)}{4(3+\sqrt2)}=\frac{3(4+\sqrt2)(3-\sqrt2)}{28}=\frac3{28}\left(10-\sqrt2\right)$, choice (E).`
+__The ratio.__ $\frac{r_a}{r_b}=\frac{3(4+\sqrt2)}{4(3+\sqrt2)}=\frac{3(4+\sqrt2)(3-\sqrt2)}{28}=\frac3{28}\left(10-\sqrt2\right)$, choice (E).
+
+{{fig:r-amc08}}`
     },
     "r-amc00": {
       kind: "practice", slug: "2000-amc-12-19",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With $BC=14$, the midpoint has $BD=7$, and the bisector foot has $BE=\frac{13}{28}\cdot14=\frac{13}2$, so $DE=\frac12$. The height from $A$ is $12$, and $[ADE]=\frac12\cdot\frac12\cdot12=3$, choice (C).`
+      solution: String.raw`With $BC=14$, the midpoint has $BD=7$, and the bisector foot has $BE=\frac{13}{28}\cdot14=\frac{13}2$, so $DE=\frac12$ ({{ref:fig:r-amc00}}). The height from $A$ is $12$, and $[ADE]=\frac12\cdot\frac12\cdot12=3$, choice (C).
+
+{{fig:r-amc00}}`
     },
     "r-lehigh22": {
       kind: "practice", slug: "2024-lehigh-math-contest-22",
       answer: "48/17", prompt: "Enter the length.",
-      solution: String.raw`The centroids are averages: $G-G'=\frac13(B-B')$, so $GG'=\frac13BB'$, which is $\frac23$ of the distance from $B$ to $AC$. By Heron, $s=18$ and $K=\sqrt{18\cdot8\cdot1\cdot9}=36$, so that distance is $\frac{72}{17}$ and $GG'=\frac{48}{17}$.`
+      solution: String.raw`The centroids are averages: $G-G'=\frac13(B-B')$, so $GG'=\frac13BB'$, which is $\frac23$ of the distance from $B$ to $AC$ ({{ref:fig:r-lehigh22}}). By Heron, $s=18$ and $K=\sqrt{18\cdot8\cdot1\cdot9}=36$, so that distance is $\frac{72}{17}$ and $GG'=\frac{48}{17}$.
+
+{{fig:r-lehigh22}}`
     },
     "r-chmmc22": {
       kind: "practice", slug: "2022-chmmc-individual-7",
       answer: "6sqrt(3)", prompt: "Enter the length.",
-      solution: String.raw`__The triangle.__ $b+c=18$ and $144=b^2+c^2-bc=(b+c)^2-3bc$ give $bc=60$, so $K=\frac12bc\sin60^\circ=15\sqrt3$, the height from $A$ is $h=\frac{2K}{12}=\frac{5\sqrt3}2$, and $(b-c)^2=324-240=84$.
+      solution: String.raw`__The triangle.__ $b+c=18$ and $144=b^2+c^2-bc=(b+c)^2-3bc$ give $bc=60$, so $K=\frac12bc\sin60^\circ=15\sqrt3$, the height from $A$ is $h=\frac{2K}{12}=\frac{5\sqrt3}2$, and $(b-c)^2=324-240=84$ ({{ref:fig:r-chmmc22}}).
 
 __The centers.__ $R=\frac{12}{2\sin60^\circ}=4\sqrt3$, and $O$ is at distance $R\cos A=2\sqrt3$ from $BC$, on $A$'s side ($A$ is acute). $A'$ is at distance $h$ on the other side. The foot of $A$ is $\frac{|b^2-c^2|}{2a}=\frac{18\sqrt{84}}{24}=\frac{3\sqrt{21}}2$ from the midpoint of $BC$, which is the foot of $O$.
 
-__The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\frac{189}4+\frac{243}4=108$, so $A'O=6\sqrt3$.`
+__The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\frac{189}4+\frac{243}4=108$, so $A'O=6\sqrt3$.
+
+{{fig:r-chmmc22}}`
     },
     "r-pumac14": {
       kind: "practice", slug: "2014-pumac-division-a-geometry-5",
       answer: "12", prompt: "Enter the length.",
-      solution: String.raw`$K$ is on $AM$ with $AK=8$, $KM=6$, and $KA=KB$, so the foot $N$ of the perpendicular from $K$ to $AB$ is the midpoint of $AB$. The altitude $CH$ is also perpendicular to $AB$, so $KN\parallel CH$. Project the line $AM$ onto $AB$ along this direction: $A\mapsto A$, $K\mapsto N$, $I\mapsto H$, and $M$, the midpoint of $BC$, maps to the midpoint of $B$ and $H$. Such a projection keeps ratios along the line. With $AB=2n$ and $AH=h$: $\frac{AK}{AM}=\dfrac{AN}{\frac12(2n+h)}$, that is, $\frac8{14}=\frac{2n}{2n+h}$, so $h=\frac32n$. Then $\frac{AI}{AK}=\frac{AH}{AN}=\frac32$ and $AI=12$.`
+      solution: String.raw`$K$ is on $AM$ with $AK=8$, $KM=6$, and $KA=KB$, so the foot $N$ of the perpendicular from $K$ to $AB$ is the midpoint of $AB$ ({{ref:fig:r-pumac14}}). The altitude $CH$ is also perpendicular to $AB$, so $KN\parallel CH$. Project the line $AM$ onto $AB$ along this direction: $A\mapsto A$, $K\mapsto N$, $I\mapsto H$, and $M$, the midpoint of $BC$, maps to the midpoint of $B$ and $H$. Such a projection keeps ratios along the line. With $AB=2n$ and $AH=h$: $\frac{AK}{AM}=\dfrac{AN}{\frac12(2n+h)}$, that is, $\frac8{14}=\frac{2n}{2n+h}$, so $h=\frac32n$. Then $\frac{AI}{AK}=\frac{AH}{AN}=\frac32$ and $AI=12$.
+
+{{fig:r-pumac14}}`
     },
     "r-aime99": {
       kind: "practice", slug: "1999-aime-12",
@@ -835,7 +917,9 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
         String.raw`What are the tangent lengths, with $z$ the one from $C$? Which formula links them with the semiperimeter and the inradius?`
       ],
       answer: "345", prompt: "Enter the perimeter.",
-      solution: String.raw`Let $z$ be the tangent length from $C$. The tangent lengths are $23$, $27$, $z$, so $s=50+z$ and $s-a$, $s-b$, $s-c$ are $23$, $27$, $z$ in some order. By the {{ref:thm-tangent}}'s radius formula, $21^2=\frac{23\cdot27\cdot z}{50+z}$, so $441(50+z)=621z$ and $z=\frac{245}2$. The perimeter is $2s=345$.`
+      solution: String.raw`Let $z$ be the tangent length from $C$ ({{ref:fig:r-aime99}}). The tangent lengths are $23$, $27$, $z$, so $s=50+z$ and $s-a$, $s-b$, $s-c$ are $23$, $27$, $z$ in some order. By the {{ref:thm-tangent}}'s radius formula, $21^2=\frac{23\cdot27\cdot z}{50+z}$, so $441(50+z)=621z$ and $z=\frac{245}2$. The perimeter is $2s=345$.
+
+{{fig:r-aime99}}`
     },
     "r-ahsme66": {
       kind: "practice", slug: "1966-ahsme-31",
@@ -845,22 +929,30 @@ __The distance.__ $A'O^2=\frac{189}4+\left(\frac{5\sqrt3}2+2\sqrt3\right)^2=\fra
     "r-cmimc16": {
       kind: "practice", slug: "2016-cmimc-geometry-3",
       answer: "13", prompt: "Enter $m+n$.",
-      solution: String.raw`$[ABP]=\frac{AP}{AC}[ABC]$, so $\frac{AP}{AC}=\frac{27}{72}=\frac38$ and $AP:PC=3:5=AB:BC$. Likewise $\frac{AQ}{AB}=\frac{32}{72}=\frac49$ and $AQ:QB=4:5=AC:BC$. So $AB:AC:BC=3:4:5$: a right triangle with the right angle at $A$. With $AB=3t$, $AC=4t$, the area is $6t^2=72$, so $t=2\sqrt3$ and $BC=10\sqrt3$: $m+n=13$.`
+      solution: String.raw`$[ABP]=\frac{AP}{AC}[ABC]$, so $\frac{AP}{AC}=\frac{27}{72}=\frac38$ and $AP:PC=3:5=AB:BC$ ({{ref:fig:r-cmimc16}}). Likewise $\frac{AQ}{AB}=\frac{32}{72}=\frac49$ and $AQ:QB=4:5=AC:BC$. So $AB:AC:BC=3:4:5$: a right triangle with the right angle at $A$. With $AB=3t$, $AC=4t$, the area is $6t^2=72$, so $t=2\sqrt3$ and $BC=10\sqrt3$: $m+n=13$.
+
+{{fig:r-cmimc16}}`
     },
     "r-bmt16": {
       kind: "practice", slug: "2016-bmt-geometry-6",
       answer: "28", prompt: "Enter the area.",
-      solution: String.raw`Reflect $G$ in the midpoint $D$ of $BC$ to get $G'$. Then $BG'=CG$ (the parallelogram $BGCG'$) and $GG'=2GD=AG$, so triangle $BGG'$ has sides $BG$, $CG$, $AG$. Its area is $2[BGD]$, and $[BGD]=\frac16[ABC]$ (the medians cut the triangle into six equal pieces). So the area is $\frac13\cdot84=28$.`
+      solution: String.raw`Reflect $G$ in the midpoint $D$ of $BC$ to get $G'$ ({{ref:fig:r-bmt16}}). Then $BG'=CG$ (the parallelogram $BGCG'$) and $GG'=2GD=AG$, so triangle $BGG'$ has sides $BG$, $CG$, $AG$. Its area is $2[BGD]$, and $[BGD]=\frac16[ABC]$ (the medians cut the triangle into six equal pieces). So the area is $\frac13\cdot84=28$.
+
+{{fig:r-bmt16}}`
     },
     "r-pumac18": {
       kind: "practice", slug: "2018-pumac-division-a-geometry-3",
       answer: "22", prompt: "Enter $a+b$.",
-      solution: String.raw`The internal and external bisectors at $B$ are perpendicular, so $\angle IBE=90^\circ$ and $B$ is on the circle with diameter $IE$; so is $C$. That circle is symmetric in the line $AIE$, and reflection in $AI$ takes line $AC$ to line $AB$. So it meets line $AB$ at $B$ and at the reflection of $C$, the point $D$ with $AD=AC=\frac{70}3$. Since $\frac{70}3>17$, $D$ is beyond $B$, and $BD=\frac{70}3-17=\frac{19}3$: $a+b=22$.`
+      solution: String.raw`The internal and external bisectors at $B$ are perpendicular, so $\angle IBE=90^\circ$ and $B$ is on the circle with diameter $IE$; so is $C$ ({{ref:fig:r-pumac18}}). That circle is symmetric in the line $AIE$, and reflection in $AI$ takes line $AC$ to line $AB$. So it meets line $AB$ at $B$ and at the reflection of $C$, the point $D$ with $AD=AC=\frac{70}3$. Since $\frac{70}3>17$, $D$ is beyond $B$, and $BD=\frac{70}3-17=\frac{19}3$: $a+b=22$.
+
+{{fig:r-pumac18}}`
     },
     "r-umd22": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-19",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Count the three areas with signs, positive when $P$ is on the triangle's side of the line; they add to $K=84$. If all three equal $x$, then $3x=K$ and $P$ is the centroid. If one is $-x$ and two are $x$, then $x=K$, which happens at the points $B+C-A$, $C+A-B$, $A+B-C$ (each makes a parallelogram with three vertices). Two negative values would give $-x=K$, impossible. The convex hull of these four points is the triangle of the last three, whose sides are twice those of $ABC$: area $4K=336$, choice (A).`
+      solution: String.raw`Count the three areas with signs, positive when $P$ is on the triangle's side of the line; they add to $K=84$ ({{ref:fig:r-umd22}}). If all three equal $x$, then $3x=K$ and $P$ is the centroid. If one is $-x$ and two are $x$, then $x=K$, which happens at the points $B+C-A$, $C+A-B$, $A+B-C$ (each makes a parallelogram with three vertices). Two negative values would give $-x=K$, impossible. The convex hull of these four points is the triangle of the last three, whose sides are twice those of $ABC$: area $4K=336$, choice (A).
+
+{{fig:r-umd22}}`
     },
     "r-amc05": {
       kind: "practice", slug: "2005-amc-10a-23",
@@ -894,7 +986,9 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
         String.raw`How can $\frac r{h_a}$ be expressed through the area of the triangle?`
       ],
       answer: "923", prompt: "Enter $m+n$.",
-      solution: String.raw`Triangle $ADE$ is similar to $ABC$, and its height from $A$ is $h_a-r$, where $h_a$ is the height to $BC$. So $\frac{DE}{BC}=1-\frac r{h_a}$. With $K=rs$ and $K=\frac12ah_a$, $\frac r{h_a}=\frac a{2s}=\frac{20}{63}$. So $DE=20\cdot\frac{43}{63}=\frac{860}{63}$, and $m+n=923$.`
+      solution: String.raw`Triangle $ADE$ is similar to $ABC$, and its height from $A$ is $h_a-r$, where $h_a$ is the height to $BC$ ({{ref:fig:ch-aime01}}). So $\frac{DE}{BC}=1-\frac r{h_a}$. With $K=rs$ and $K=\frac12ah_a$, $\frac r{h_a}=\frac a{2s}=\frac{20}{63}$. So $DE=20\cdot\frac{43}{63}=\frac{860}{63}$, and $m+n=923$.
+
+{{fig:ch-aime01}}`
     },
     "ch-pumac11": {
       kind: "practice", slug: "2011-pumac-division-a-geometry-7",
@@ -902,11 +996,13 @@ __The numbers.__ On the line, $C$, $I$, $L$, $D$ come in this order, with $DI=DL
         String.raw`What is the mirror image of $C$ in the external bisector at $B$, and how is $M$ related to $C$ and that image?`
       ],
       answer: "87", prompt: "Enter $a+b$.",
-      solution: String.raw`__Reflections.__ Reflecting in the external bisector at $B$ takes line $BC$ to line $AB$, beyond $B$: $C$ goes to $C'$ on ray $AB$ with $BC'=5$, so $AC'=7$, and $M$ is the midpoint of $CC'$. Likewise $N$ is the midpoint of $BB''$, where $B''$ is on ray $AC$ with $AB''=9$.
+      solution: String.raw`__Reflections.__ Reflecting in the external bisector at $B$ takes line $BC$ to line $AB$, beyond $B$: $C$ goes to $C'$ on ray $AB$ with $BC'=5$, so $AC'=7$, and $M$ is the midpoint of $CC'$ ({{ref:fig:ch-pumac11}}). Likewise $N$ is the midpoint of $BB''$, where $B''$ is on ray $AC$ with $AB''=9$.
 
 __Coordinates along the sides.__ Write each point as $A+x(B-A)+y(C-A)$ and record it as $(x,y)$: $B=(1,0)$, $C=(0,1)$, $C'=\left(\frac72,0\right)$, $B''=\left(0,\frac94\right)$, so $M=\left(\frac74,\frac12\right)$ and $N=\left(\frac12,\frac98\right)$. In these coordinates every area is a fixed multiple of the shoelace value, the multiple being $2[ABC]$ (the triangle $A,B,C$ has shoelace value $\frac12$).
 
-__The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32}-\frac12=-\frac{55}{32}$, so the area is $\frac12\cdot\frac{55}{32}\cdot2[ABC]=\frac{55}{32}[ABC]$, and $a+b=87$.`
+__The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32}-\frac12=-\frac{55}{32}$, so the area is $\frac12\cdot\frac{55}{32}\cdot2[ABC]=\frac{55}{32}[ABC]$, and $a+b=87$.
+
+{{fig:ch-pumac11}}`
     },
     "ch-aime93": {
       kind: "practice", slug: "1993-aime-15",
@@ -915,7 +1011,9 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
         String.raw`Only $AH-BH$ is needed. Is $AH^2-BH^2$ easier to find?`
       ],
       answer: "997", prompt: "Enter $m+n$.",
-      solution: String.raw`In the right triangle $ACH$, the incircle touches $CH$ at distance $\frac{CH+AC-AH}2$ from $C$ ({{ref:thm-tangent}}); in $BCH$ the distance is $\frac{CH+BC-BH}2$. So $RS=\frac12\left|(AC-BC)-(AH-BH)\right|$. Since $AH^2-BH^2=AC^2-BC^2$ (both are the hypotenuse squared minus $CH^2$), $AH-BH=\frac{AC^2-BC^2}{AB}=\frac{3987}{1995}$. With $AC-BC=1$, $RS=\frac12\cdot\frac{1992}{1995}=\frac{332}{665}$, and $m+n=997$.`
+      solution: String.raw`In the right triangle $ACH$, the incircle touches $CH$ at distance $\frac{CH+AC-AH}2$ from $C$ ({{ref:thm-tangent}}); in $BCH$ the distance is $\frac{CH+BC-BH}2$ ({{ref:fig:ch-aime93}}). So $RS=\frac12\left|(AC-BC)-(AH-BH)\right|$. Since $AH^2-BH^2=AC^2-BC^2$ (both are the hypotenuse squared minus $CH^2$), $AH-BH=\frac{AC^2-BC^2}{AB}=\frac{3987}{1995}$. With $AC-BC=1$, $RS=\frac12\cdot\frac{1992}{1995}=\frac{332}{665}$, and $m+n=997$.
+
+{{fig:ch-aime93}}`
     },
     "ch-bmt19": {
       kind: "practice", slug: "2019-bmt-geometry-8",
@@ -924,9 +1022,11 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
         String.raw`With $P=G$, what is the line $AO_G$?`
       ],
       answer: "196/197", prompt: "Enter the length.",
-      solution: String.raw`__A lemma.__ For a point $P$ inside a triangle with isogonal conjugate $Q$, the reflections $P_B$, $P_C$ of $P$ in $CA$ and $AB$ are equidistant from $Q$: $AP_B=AP=AP_C$, and $\angle P_BAQ=\angle P_BAC+\angle CAQ=\angle PAC+\angle BAP=A$, and likewise $\angle P_CAQ=A$, so triangles $AP_BQ$ and $AP_CQ$ are congruent (SAS). The same at the other vertices makes $Q$ the circumcenter of the three reflections.
+      solution: String.raw`__A lemma.__ For a point $P$ inside a triangle with isogonal conjugate $Q$, the reflections $P_B$, $P_C$ of $P$ in $CA$ and $AB$ are equidistant from $Q$: $AP_B=AP=AP_C$, and $\angle P_BAQ=\angle P_BAC+\angle CAQ=\angle PAC+\angle BAP=A$, and likewise $\angle P_CAQ=A$, so triangles $AP_BQ$ and $AP_CQ$ are congruent (SAS) ({{ref:fig:ch-bmt19}}). The same at the other vertices makes $Q$ the circumcenter of the three reflections.
 
-__Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedian point, and $X$ is the foot of the symmedian from $A$: $\frac{BX}{XC}=\frac{13^2}{15^2}$, so $BX=14\cdot\frac{169}{394}=\frac{1183}{197}$. $Y$ is the midpoint, $BY=7=\frac{1379}{197}$. So $XY=\frac{196}{197}$.`
+__Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedian point, and $X$ is the foot of the symmedian from $A$: $\frac{BX}{XC}=\frac{13^2}{15^2}$, so $BX=14\cdot\frac{169}{394}=\frac{1183}{197}$. $Y$ is the midpoint, $BY=7=\frac{1379}{197}$. So $XY=\frac{196}{197}$.
+
+{{fig:ch-bmt19}}`
     },
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-10",

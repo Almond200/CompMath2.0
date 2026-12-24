@@ -328,7 +328,9 @@ Geometry III returns to space for harder metric problems, where the tools are th
       kind: "checkpoint",
       q: String.raw`A unit square $ABCD$ stands in a vertical plane above a horizontal line, with $A$ its lowest vertex. The neighbor $B$ is $0.6$ higher than $A$. How much higher than $A$ is the other neighbor $D$?`,
       answer: "4/5", prompt: "Enter the height difference.",
-      solution: String.raw`The edges $\overrightarrow{AB}$ and $\overrightarrow{AD}$ are perpendicular unit vectors. If $\overrightarrow{AB}=(\cos\alpha,\sin\alpha)$, then $\overrightarrow{AD}=(-\sin\alpha,\cos\alpha)$ (the quarter turn that keeps $D$ above $A$). Their heights above $A$ are $\sin\alpha=0.6$ and $\cos\alpha$, whose squares add to $1$. So $D$ is $\sqrt{1-0.36}=0.8$ higher.`
+      solution: String.raw`The edges $\overrightarrow{AB}$ and $\overrightarrow{AD}$ are perpendicular unit vectors ({{ref:fig:c-open}}). If $\overrightarrow{AB}=(\cos\alpha,\sin\alpha)$, then $\overrightarrow{AD}=(-\sin\alpha,\cos\alpha)$ (the quarter turn that keeps $D$ above $A$). Their heights above $A$ are $\sin\alpha=0.6$ and $\cos\alpha$, whose squares add to $1$. So $D$ is $\sqrt{1-0.36}=0.8$ higher.
+
+{{fig:c-open}}`
     },
     "ex-aime02": {
       kind: "example", slug: "2002-aime-ii-2",
@@ -346,7 +348,9 @@ No coordinates of the cube were needed, only distances, which is the first thing
       q: String.raw`The line $(1,0,2)+t(1,2,0)$ and the plane $2x-y+3z=4$:`,
       choices: [String.raw`the line lies in the plane`, String.raw`the line is parallel to the plane and does not meet it`, String.raw`the line meets the plane in one point`, String.raw`the line is perpendicular to the plane`],
       answer: "B",
-      solution: String.raw`The direction $(1,2,0)$ has dot product $2-2+0=0$ with the normal $(2,-1,3)$, so the line is parallel to the plane: either inside it or missing it. The point $(1,0,2)$ gives $2-0+6=8\ne4$, so it is not in the plane, and the line misses it. (A perpendicular line would have a direction parallel to the normal.)`
+      solution: String.raw`The direction $(1,2,0)$ has dot product $2-2+0=0$ with the normal $(2,-1,3)$, so the line is parallel to the plane: either inside it or missing it ({{ref:fig:c-parallel}}). The point $(1,0,2)$ gives $2-0+6=8\ne4$, so it is not in the plane, and the line misses it. (A perpendicular line would have a direction parallel to the normal.)
+
+{{fig:c-parallel}}`
     },
     "ex-amc21": {
       kind: "example", slug: "2021-fall-amc-10a-17",
@@ -374,23 +378,31 @@ In the plane, the first two equations alone would have settled the question, bec
     "p-ahsme96": {
       kind: "practice", slug: "1996-ahsme-9",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Since $PA^2+PB^2=9+16=25=AB^2$, the angle at $P$ is right. Put $A$ at the origin, $B=(5,0,0)$ and the square in the $xy$-plane with $D=(0,5,0)$; the plane of triangle $PAB$ is perpendicular to it, so it is the $xz$-plane. The foot of the altitude from $P$ is $\frac{PA^2}{AB}=\frac95$ from $A$, and the altitude is $\frac{3\cdot4}5=\frac{12}5$, so $P=\left(\frac95,0,\frac{12}5\right)$. Then $PD^2=\frac{81}{25}+25+\frac{144}{25}=34$, so $PD=\sqrt{34}$, choice (B). Shorter: $\overrightarrow{AD}$ is perpendicular to the whole plane $PAB$, so $PD^2=PA^2+AD^2=9+25$.`
+      solution: String.raw`Since $PA^2+PB^2=9+16=25=AB^2$, the angle at $P$ is right ({{ref:fig:p-ahsme96}}). Put $A$ at the origin, $B=(5,0,0)$ and the square in the $xy$-plane with $D=(0,5,0)$; the plane of triangle $PAB$ is perpendicular to it, so it is the $xz$-plane. The foot of the altitude from $P$ is $\frac{PA^2}{AB}=\frac95$ from $A$, and the altitude is $\frac{3\cdot4}5=\frac{12}5$, so $P=\left(\frac95,0,\frac{12}5\right)$. Then $PD^2=\frac{81}{25}+25+\frac{144}{25}=34$, so $PD=\sqrt{34}$, choice (B). Shorter: $\overrightarrow{AD}$ is perpendicular to the whole plane $PAB$, so $PD^2=PA^2+AD^2=9+25$.
+
+{{fig:p-ahsme96}}`
     },
     "p-meet": {
       kind: "practice",
       problem: String.raw`The line through $(1,2,3)$ and $(3,3,4)$ meets the plane $x+y+z=12$ at $(x,y,z)$. Find $z$.`,
       answer: "9/2", prompt: "Enter $z$.",
-      solution: String.raw`The line is $(1,2,3)+t(2,1,1)=(1+2t,\,2+t,\,3+t)$. Substituting, $6+4t=12$, so $t=\frac32$ and the point is $\left(4,\frac72,\frac92\right)$.`
+      solution: String.raw`The line is $(1,2,3)+t(2,1,1)=(1+2t,\,2+t,\,3+t)$ ({{ref:fig:p-meet}}). Substituting, $6+4t=12$, so $t=\frac32$ and the point is $\left(4,\frac72,\frac92\right)$.
+
+{{fig:p-meet}}`
     },
     "p-cmimc19": {
       kind: "practice", slug: "2019-cmimc-geometry-4",
       answer: "180/71", prompt: "Enter $s$.",
-      solution: String.raw`Put $A_0$ at the origin with $A_1=(5,0,0)$, $A_2=(0,12,0)$ and $A_3=(0,0,9)$. The face $A_1A_2A_3$ is the plane $\frac x5+\frac y{12}+\frac z9=1$ (each vertex satisfies it). The cube has its edges along the axes, and its vertex opposite $A_0$ is $G_0=(s,s,s)$, which lies on that face: $s\left(\frac15+\frac1{12}+\frac19\right)=1$. Since $\frac15+\frac1{12}+\frac19=\frac{36+15+20}{180}=\frac{71}{180}$, $s=\frac{180}{71}$.`
+      solution: String.raw`Put $A_0$ at the origin with $A_1=(5,0,0)$, $A_2=(0,12,0)$ and $A_3=(0,0,9)$ ({{ref:fig:p-cmimc19}}). The face $A_1A_2A_3$ is the plane $\frac x5+\frac y{12}+\frac z9=1$ (each vertex satisfies it). The cube has its edges along the axes, and its vertex opposite $A_0$ is $G_0=(s,s,s)$, which lies on that face: $s\left(\frac15+\frac1{12}+\frac19\right)=1$. Since $\frac15+\frac1{12}+\frac19=\frac{36+15+20}{180}=\frac{71}{180}$, $s=\frac{180}{71}$.
+
+{{fig:p-cmimc19}}`
     },
     "p-amc21b": {
       kind: "practice", slug: "2021-spring-amc-12b-14",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $DM=d$, $DA=p$ and $DC=q$, with $D$ at the origin, $A$ and $C$ along two axes and $M$ on the third. Then $MA^2=d^2+p^2$, $MC^2=d^2+q^2$ and $MB^2=d^2+p^2+q^2$, so $MB^2=MA^2+MC^2-d^2$. With $MA=n$, $MC=n+2$, $MB=n+4$ this gives $d^2=n^2-4n-12$, that is, $(n-2)^2-d^2=16$. Both factors of $(n-2-d)(n-2+d)=16$ have the same parity, so they are $2$ and $8$: $n=7$ and $d=3$. Then $p^2=49-9=40$, $q^2=81-9=72$, and the volume is $\frac13\sqrt{40}\sqrt{72}\cdot3=\sqrt{2880}=24\sqrt5$, choice (A).`
+      solution: String.raw`Let $DM=d$, $DA=p$ and $DC=q$, with $D$ at the origin, $A$ and $C$ along two axes and $M$ on the third ({{ref:fig:p-amc21b}}). Then $MA^2=d^2+p^2$, $MC^2=d^2+q^2$ and $MB^2=d^2+p^2+q^2$, so $MB^2=MA^2+MC^2-d^2$. With $MA=n$, $MC=n+2$, $MB=n+4$ this gives $d^2=n^2-4n-12$, that is, $(n-2)^2-d^2=16$. Both factors of $(n-2-d)(n-2+d)=16$ have the same parity, so they are $2$ and $8$: $n=7$ and $d=3$. Then $p^2=49-9=40$, $q^2=81-9=72$, and the volume is $\frac13\sqrt{40}\sqrt{72}\cdot3=\sqrt{2880}=24\sqrt5$, choice (A).
+
+{{fig:p-amc21b}}`
     },
     "p-hmmt20": {
       kind: "practice", slug: "2020-hmmt-november-general-6",
@@ -411,9 +423,11 @@ The sphere passes through the origin when $r^2=a^2+b^2+c^2$, that is, when $a=1$
       problem: String.raw`Find the area of the triangle with vertices $A=(1,0,0)$, $B=(0,2,0)$ and $C=(0,0,3)$, and an equation of its plane.`,
       solution: String.raw`$\overrightarrow{AB}=(-1,2,0)$ and $\overrightarrow{AC}=(-1,0,3)$, so
 $$\overrightarrow{AB}\times\overrightarrow{AC}=(6-0,\;0+3,\;0+2)=(6,3,2),$$
-of length $\sqrt{36+9+4}=7$. The area is $\frac72$, and $(6,3,2)$ is a normal, so the plane is $6x+3y+2z=6$ (the value at $A$).
+of length $\sqrt{36+9+4}=7$ ({{ref:fig:ex-area}}). The area is $\frac72$, and $(6,3,2)$ is a normal, so the plane is $6x+3y+2z=6$ (the value at $A$).
 
-Without the cross product, the area needs the three side lengths $\sqrt5$, $\sqrt{10}$, $\sqrt{13}$ and Heron's formula, or a height found by projection. The cross product gives the area and the plane's equation in one computation.`
+Without the cross product, the area needs the three side lengths $\sqrt5$, $\sqrt{10}$, $\sqrt{13}$ and Heron's formula, or a height found by projection. The cross product gives the area and the plane's equation in one computation.
+
+{{fig:ex-area}}`
     },
     "ex-hmmt05": {
       kind: "example", slug: "2005-hmmt-february-geometry-7",
@@ -464,7 +478,9 @@ The answer is not a trick of the formula; it is the coplanarity test at work. A 
       q: String.raw`A line has direction $\mathbf u$ and a plane has normal $\mathbf n$, and $\frac{|\mathbf u\cdot\mathbf n|}{|\mathbf u|\,|\mathbf n|}=\frac12$. At what angle does the line meet the plane?`,
       choices: [String.raw`$60^\circ$, the angle whose cosine is $\frac12$`, String.raw`$120^\circ$`, String.raw`$30^\circ$`, String.raw`it cannot be found without more information`],
       answer: "C",
-      solution: String.raw`The ratio is the cosine of the angle between the line and the normal, $60^\circ$. The line's angle with the plane is the complement, $90^\circ-60^\circ=30^\circ$; equivalently, the ratio is the sine of the angle with the plane. Taking $60^\circ$ is the common slip: it is the angle with the normal.`
+      solution: String.raw`The ratio is the cosine of the angle between the line and the normal, $60^\circ$ ({{ref:fig:c-lineplane}}). The line's angle with the plane is the complement, $90^\circ-60^\circ=30^\circ$; equivalently, the ratio is the sine of the angle with the plane. Taking $60^\circ$ is the common slip: it is the angle with the normal.
+
+{{fig:c-lineplane}}`
     },
     "ex-aime11": {
       kind: "example", slug: "2011-aime-i-13",
@@ -504,12 +520,16 @@ The formula $\frac{|\overrightarrow{P_0Q_0}\cdot(\mathbf u\times\mathbf v)|}{|\m
     "p-ahsme96b": {
       kind: "practice", slug: "1996-ahsme-28",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put $D$ at the origin and $A=(4,0,0)$, $B=(0,4,0)$, $C=(0,0,3)$. The plane $ABC$ is $\frac x4+\frac y4+\frac z3=1$, that is, $3x+3y+4z=12$. Its distance from the origin is $\frac{12}{\sqrt{9+9+16}}=\frac{12}{\sqrt{34}}\approx2.06$, closest to $2.1$, choice (C).`
+      solution: String.raw`Put $D$ at the origin and $A=(4,0,0)$, $B=(0,4,0)$, $C=(0,0,3)$ ({{ref:fig:p-ahsme96b}}). The plane $ABC$ is $\frac x4+\frac y4+\frac z3=1$, that is, $3x+3y+4z=12$. Its distance from the origin is $\frac{12}{\sqrt{9+9+16}}=\frac{12}{\sqrt{34}}\approx2.06$, closest to $2.1$, choice (C).
+
+{{fig:p-ahsme96b}}`
     },
     "p-umd13": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-22",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The four vertices are not coplanar, so a balanced plane cannot have all four on one side (they would then lie in one plane parallel to it). So it separates them, three and one or two and two. Three against one: the plane is parallel to the face of the three, halfway to the fourth vertex; there are $4$ such planes. Two against two: the plane is parallel to both of a pair of opposite edges, halfway between them (so each edge's two endpoints are equally far); there are $3$ pairs of opposite edges. In each case the equal distances follow because the signed distance is linear. Total $4+3=7$, choice (D).`
+      solution: String.raw`The four vertices are not coplanar, so a balanced plane cannot have all four on one side (they would then lie in one plane parallel to it) ({{ref:fig:p-umd13}}). So it separates them, three and one or two and two. Three against one: the plane is parallel to the face of the three, halfway to the fourth vertex; there are $4$ such planes. Two against two: the plane is parallel to both of a pair of opposite edges, halfway between them (so each edge's two endpoints are equally far); there are $3$ pairs of opposite edges. In each case the equal distances follow because the signed distance is linear. Total $4+3=7$, choice (D).
+
+{{fig:p-umd13}}`
     },
     "p-chmmc26": {
       kind: "practice", slug: "2026-chmmc-individual-10",
@@ -517,7 +537,9 @@ The formula $\frac{|\overrightarrow{P_0Q_0}\cdot(\mathbf u\times\mathbf v)|}{|\m
         String.raw`How much higher than the lowest vertex is each other vertex, in terms of the vertical components of the three edges from it?`
       ],
       answer: "sqrt(21)", prompt: "Enter the side length.",
-      solution: String.raw`Let $s$ be the side, $V_0$ the lowest vertex and $\mathbf f_1$, $\mathbf f_2$, $\mathbf f_3$ unit vectors along its edges. With $\mathbf k$ the unit upward vector and $c_i=\mathbf k\cdot\mathbf f_i\ge0$, the vertex $V_0+s(\epsilon_1\mathbf f_1+\epsilon_2\mathbf f_2+\epsilon_3\mathbf f_3)$ is higher than $V_0$ by $s(\epsilon_1c_1+\epsilon_2c_2+\epsilon_3c_3)$. The eight subset sums of $sc_1$, $sc_2$, $sc_3$ must be $0,1,\dots,7$. The smallest nonzero sum is the smallest of the three, so it is $1$; the next is $2$, which must also be one of the three (it is not a sum of two of them, since $1$ is the only smaller value); and $4$ is the third. So $\{sc_1,sc_2,sc_3\}=\{1,2,4\}$, and since $c_1^2+c_2^2+c_3^2=1$, $s^2=1+4+16=21$, $s=\sqrt{21}$.`
+      solution: String.raw`Let $s$ be the side, $V_0$ the lowest vertex and $\mathbf f_1$, $\mathbf f_2$, $\mathbf f_3$ unit vectors along its edges ({{ref:fig:p-chmmc26}}). With $\mathbf k$ the unit upward vector and $c_i=\mathbf k\cdot\mathbf f_i\ge0$, the vertex $V_0+s(\epsilon_1\mathbf f_1+\epsilon_2\mathbf f_2+\epsilon_3\mathbf f_3)$ is higher than $V_0$ by $s(\epsilon_1c_1+\epsilon_2c_2+\epsilon_3c_3)$. The eight subset sums of $sc_1$, $sc_2$, $sc_3$ must be $0,1,\dots,7$. The smallest nonzero sum is the smallest of the three, so it is $1$; the next is $2$, which must also be one of the three (it is not a sum of two of them, since $1$ is the only smaller value); and $4$ is the third. So $\{sc_1,sc_2,sc_3\}=\{1,2,4\}$, and since $c_1^2+c_2^2+c_3^2=1$, $s^2=1+4+16=21$, $s=\sqrt{21}$.
+
+{{fig:p-chmmc26}}`
     },
     "c-hex": {
       kind: "checkpoint",
@@ -563,7 +585,9 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
     "p-amc26b": {
       kind: "practice", slug: "2026-amc-12b-8",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With edge $\sqrt2$, the octahedron's vertices can be taken as $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$: neighboring vertices are $\sqrt2$ apart. It is the solid $|x|+|y|+|z|\le1$, and opposite vertices $(0,0,\pm1)$ are $2$ apart. The plane is $z=\frac12$, and the section is $|x|+|y|\le\frac12$: a square with diagonals $1$, of area $\frac12$, choice (B).`
+      solution: String.raw`With edge $\sqrt2$, the octahedron's vertices can be taken as $(\pm1,0,0)$, $(0,\pm1,0)$, $(0,0,\pm1)$: neighboring vertices are $\sqrt2$ apart ({{ref:fig:p-amc26b}}). It is the solid $|x|+|y|+|z|\le1$, and opposite vertices $(0,0,\pm1)$ are $2$ apart. The plane is $z=\frac12$, and the section is $|x|+|y|\le\frac12$: a square with diagonals $1$, of area $\frac12$, choice (B).
+
+{{fig:p-amc26b}}`
     },
     "p-ahsme95": {
       kind: "practice", slug: "1995-ahsme-30",
@@ -571,12 +595,16 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
         String.raw`With the large cube at $[0,3]^3$, over which interval does $x+y+z$ range on one unit cube?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put the big cube at $[0,3]^3$; the plane perpendicular to the diagonal through its midpoint is $x+y+z=\frac92$. The unit cube $[i,i+1]\times[j,j+1]\times[k,k+1]$ has $x+y+z$ ranging over $[i+j+k,\;i+j+k+3]$, so the plane passes through its interior exactly when $i+j+k<\frac92<i+j+k+3$, that is, $i+j+k\in\{2,3,4\}$. With $i,j,k\in\{0,1,2\}$ there are $6$, $7$ and $6$ such triples, so $19$ cubes, choice (D).`
+      solution: String.raw`Put the big cube at $[0,3]^3$; the plane perpendicular to the diagonal through its midpoint is $x+y+z=\frac92$ ({{ref:fig:p-ahsme95}}). The unit cube $[i,i+1]\times[j,j+1]\times[k,k+1]$ has $x+y+z$ ranging over $[i+j+k,\;i+j+k+3]$, so the plane passes through its interior exactly when $i+j+k<\frac92<i+j+k+3$, that is, $i+j+k\in\{2,3,4\}$. With $i,j,k\in\{0,1,2\}$ there are $6$, $7$ and $6$ such triples, so $19$ cubes, choice (D).
+
+{{fig:p-ahsme95}}`
     },
     "p-hmmt05": {
       kind: "practice", slug: "2005-hmmt-february-geometry-2",
       answer: "1+2sqrt(3)", prompt: "Enter the surface area.",
-      solution: String.raw`The plane halfway between $AB$ and $CD$, parallel to both, cuts the other four edges at their midpoints, and, as in {{ref:ex-smt13}}, the section is a square with sides half of $AB$ and $CD$: side $1$, area $1$. Take the piece containing $AB$. From faces $ABC$ and $ABD$ it keeps trapezoids, each the face minus a corner triangle of a quarter of its area: $\frac34\sqrt3$ each (a face has area $\sqrt3$). From faces $ACD$ and $BCD$ it keeps the corner triangles at $A$ and $B$: $\frac14\sqrt3$ each. The total is $1+2\cdot\frac34\sqrt3+2\cdot\frac14\sqrt3=1+2\sqrt3$. (By symmetry the other piece has the same surface area.)`
+      solution: String.raw`The plane halfway between $AB$ and $CD$, parallel to both, cuts the other four edges at their midpoints, and, as in {{ref:ex-smt13}}, the section is a square with sides half of $AB$ and $CD$: side $1$, area $1$ ({{ref:fig:p-hmmt05}}). Take the piece containing $AB$. From faces $ABC$ and $ABD$ it keeps trapezoids, each the face minus a corner triangle of a quarter of its area: $\frac34\sqrt3$ each (a face has area $\sqrt3$). From faces $ACD$ and $BCD$ it keeps the corner triangles at $A$ and $B$: $\frac14\sqrt3$ each. The total is $1+2\cdot\frac34\sqrt3+2\cdot\frac14\sqrt3=1+2\sqrt3$. (By symmetry the other piece has the same surface area.)
+
+{{fig:p-hmmt05}}`
     },
     "p-aime07": {
       kind: "practice", slug: "2007-aime-i-13",
@@ -585,11 +613,13 @@ The wrong answer from the straight segment, $6\sqrt5$, is among the choices: the
         String.raw`What shape is the section? How is its area related to the area of its shadow on the base?`
       ],
       answer: "80", prompt: "Enter $p$.",
-      solution: String.raw`__Coordinates.__ All edges are $4$, so the height is $2\sqrt2$: take $A=(2,-2,0)$, $B=(2,2,0)$, $C=(-2,2,0)$, $D=(-2,-2,0)$, $E=(0,0,2\sqrt2)$. The midpoints are $(1,-1,\sqrt2)$ on $AE$, $(0,2,0)$ on $BC$ and $(-2,0,0)$ on $CD$. The plane through them is $x-y-2\sqrt2\,z=-2$.
+      solution: String.raw`__Coordinates.__ All edges are $4$, so the height is $2\sqrt2$: take $A=(2,-2,0)$, $B=(2,2,0)$, $C=(-2,2,0)$, $D=(-2,-2,0)$, $E=(0,0,2\sqrt2)$ ({{ref:fig:p-aime07}}). The midpoints are $(1,-1,\sqrt2)$ on $AE$, $(0,2,0)$ on $BC$ and $(-2,0,0)$ on $CD$. The plane through them is $x-y-2\sqrt2\,z=-2$.
 
 __The section.__ The value $f=x-y-2\sqrt2z+2$ is $6$ at $A$, $2$ at $B$ and $D$, $-2$ at $C$, and $-6$ at $E$. So the plane cuts $AE$, $BC$, $CD$ (at the given midpoints) and also $BE$ and $DE$, each a quarter of the way from the base ($\frac2{2+6}$): at $\left(\frac32,\frac32,\frac{\sqrt2}2\right)$ and $\left(-\frac32,-\frac32,\frac{\sqrt2}2\right)$. The section is a pentagon.
 
-__Its area.__ Project it onto the base plane: the shadow has vertices $(1,-1)$, $\left(\frac32,\frac32\right)$, $(0,2)$, $(-2,0)$, $\left(-\frac32,-\frac32\right)$, with shoelace area $8$. A flat region's shadow has its area times the cosine of the angle between the planes, which is the angle between the normals $(1,-1,-2\sqrt2)$ and $(0,0,1)$, with cosine $\frac{2\sqrt2}{\sqrt{10}}$. So the area is $8\cdot\frac{\sqrt{10}}{2\sqrt2}=4\sqrt5=\sqrt{80}$, and $p=80$.`
+__Its area.__ Project it onto the base plane: the shadow has vertices $(1,-1)$, $\left(\frac32,\frac32\right)$, $(0,2)$, $(-2,0)$, $\left(-\frac32,-\frac32\right)$, with shoelace area $8$. A flat region's shadow has its area times the cosine of the angle between the planes, which is the angle between the normals $(1,-1,-2\sqrt2)$ and $(0,0,1)$, with cosine $\frac{2\sqrt2}{\sqrt{10}}$. So the area is $8\cdot\frac{\sqrt{10}}{2\sqrt2}=4\sqrt5=\sqrt{80}$, and $p=80$.
+
+{{fig:p-aime07}}`
     },
     "ex-aime00": {
       kind: "example", slug: "2000-aime-i-8",
@@ -629,44 +659,58 @@ The same computation in general: a frustum with radii $R$ and $r$ holds an inscr
     "ex-aime01": {
       kind: "example", slug: "2001-aime-i-12",
       title: "Volume over surface",
-      solution: String.raw`__Volume.__ The three edges from $D$ lie along the axes, so $V=\frac16\cdot6\cdot4\cdot2=8$.
+      solution: String.raw`__Volume.__ The three edges from $D$ lie along the axes, so $V=\frac16\cdot6\cdot4\cdot2=8$ ({{ref:fig:ex-aime01}}).
 
 __Surface.__ The three right faces have areas $\frac12\cdot6\cdot4=12$, $\frac12\cdot4\cdot2=4$ and $\frac12\cdot6\cdot2=6$. For the slanted face, $\overrightarrow{AB}\times\overrightarrow{AC}=(-6,4,0)\times(-6,0,2)=(8,12,24)$, of length $28$, so its area is $14$. The total is $S=36$.
 
 __Radius.__ $r=\frac{3V}S=\frac{24}{36}=\frac23$, and $m+n=5$.
 
-As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate planes. The slanted face is $2x+3y+6z=12$ (its normal is $(8,12,24)$, scaled), and the distance from $\left(\frac23,\frac23,\frac23\right)$ to it is $\dfrac{12-\frac{22}3}{7}=\frac23$.`
+As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate planes. The slanted face is $2x+3y+6z=12$ (its normal is $(8,12,24)$, scaled), and the distance from $\left(\frac23,\frac23,\frac23\right)$ to it is $\dfrac{12-\frac{22}3}{7}=\frac23$.
+
+{{fig:ex-aime01}}`
     },
     "p-amc08": {
       kind: "practice", slug: "2008-amc-12b-11",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The part above water is a cone similar to the mountain with $\frac18$ of its volume, so its height is $\sqrt[3]{\frac18}=\frac12$ of $8000$, that is, $4000$. The ocean depth is the rest of the height, $8000-4000=4000$, choice (A).`
+      solution: String.raw`The part above water is a cone similar to the mountain with $\frac18$ of its volume, so its height is $\sqrt[3]{\frac18}=\frac12$ of $8000$, that is, $4000$ ({{ref:fig:p-amc08}}). The ocean depth is the rest of the height, $8000-4000=4000$, choice (A).
+
+{{fig:p-amc08}}`
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-12b-14",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The frustum has radii $1$ and $2$ and height $4$: $\frac{4\pi}3(4+2+1)=\frac{28\pi}3$. (As a difference of cones: the full cone has radius $2$ and height $8$, the removed one radius $1$ and height $4$, and $\frac{32\pi}3-\frac{4\pi}3=\frac{28\pi}3$.) The cone on top has volume $\frac13\pi\cdot4\cdot4=\frac{16\pi}3$. The total is $\frac{44\pi}3$, choice (E).`
+      solution: String.raw`The frustum has radii $1$ and $2$ and height $4$: $\frac{4\pi}3(4+2+1)=\frac{28\pi}3$ ({{ref:fig:p-amc17}}). (As a difference of cones: the full cone has radius $2$ and height $8$, the removed one radius $1$ and height $4$, and $\frac{32\pi}3-\frac{4\pi}3=\frac{28\pi}3$.) The cone on top has volume $\frac13\pi\cdot4\cdot4=\frac{16\pi}3$. The total is $\frac{44\pi}3$, choice (E).
+
+{{fig:p-amc17}}`
     },
     "p-aime85": {
       kind: "practice", slug: "1985-aime-2",
       answer: "26", prompt: "Enter the length of the hypotenuse.",
-      solution: String.raw`With legs $a$ and $b$, rotating about $a$ gives $\frac13\pi b^2a=800\pi$ and about $b$ gives $\frac13\pi a^2b=1920\pi$. So $ab^2=2400$ and $a^2b=5760$. Dividing, $\frac ab=\frac{12}5$; multiplying, $(ab)^3=2400\cdot5760=240^3$, so $ab=240$. Then $a=24$, $b=10$, and the hypotenuse is $26$.`
+      solution: String.raw`With legs $a$ and $b$, rotating about $a$ gives $\frac13\pi b^2a=800\pi$ and about $b$ gives $\frac13\pi a^2b=1920\pi$ ({{ref:fig:p-aime85}}). So $ab^2=2400$ and $a^2b=5760$. Dividing, $\frac ab=\frac{12}5$; multiplying, $(ab)^3=2400\cdot5760=240^3$, so $ab=240$. Then $a=24$, $b=10$, and the hypotenuse is $26$.
+
+{{fig:p-aime85}}`
     },
     "p-duke12": {
       kind: "practice", slug: "2012-duke-math-meet-individual-6",
       answer: "pi*sqrt(6)", prompt: "Enter the volume.",
-      solution: String.raw`The regular tetrahedron with side $6$ has faces of area $\frac{\sqrt3}4\cdot36=9\sqrt3$ and volume $\frac{6^3}{6\sqrt2}=18\sqrt2$. So $r=\frac{3V}S=\frac{54\sqrt2}{36\sqrt3}=\frac{\sqrt6}2$, and the sphere's volume is $\frac43\pi\left(\frac{\sqrt6}2\right)^3=\frac43\pi\cdot\frac{6\sqrt6}8=\pi\sqrt6$.`
+      solution: String.raw`The regular tetrahedron with side $6$ has faces of area $\frac{\sqrt3}4\cdot36=9\sqrt3$ and volume $\frac{6^3}{6\sqrt2}=18\sqrt2$ ({{ref:fig:p-duke12}}). So $r=\frac{3V}S=\frac{54\sqrt2}{36\sqrt3}=\frac{\sqrt6}2$, and the sphere's volume is $\frac43\pi\left(\frac{\sqrt6}2\right)^3=\frac43\pi\cdot\frac{6\sqrt6}8=\pi\sqrt6$.
+
+{{fig:p-duke12}}`
     },
     "p-aime22": {
       kind: "practice", slug: "2022-aime-ii-3",
       answer: "21", prompt: "Enter $m+n$.",
-      solution: String.raw`The height $h$ satisfies $\frac13\cdot36\cdot h=54$, so $h=\frac92$. By symmetry the sphere's center is on the pyramid's axis, at height $t$ above the base's center. It is equally far from a base vertex, at distance $3\sqrt2$ from the axis, and from the apex: $18+t^2=\left(\frac92-t\right)^2$, so $9t=\frac{81}4-18=\frac94$ and $t=\frac14$. The radius is $\frac92-\frac14=\frac{17}4$, and $m+n=21$.`
+      solution: String.raw`The height $h$ satisfies $\frac13\cdot36\cdot h=54$, so $h=\frac92$ ({{ref:fig:p-aime22}}). By symmetry the sphere's center is on the pyramid's axis, at height $t$ above the base's center. It is equally far from a base vertex, at distance $3\sqrt2$ from the axis, and from the apex: $18+t^2=\left(\frac92-t\right)^2$, so $9t=\frac{81}4-18=\frac94$ and $t=\frac14$. The radius is $\frac92-\frac14=\frac{17}4$, and $m+n=21$.
+
+{{fig:p-aime22}}`
     },
     "ex-matrix": {
       kind: "example",
       title: "How a map scales volume",
       problem: String.raw`A linear map sends $\mathbf e_1$, $\mathbf e_2$, $\mathbf e_3$ to $(1,1,0)$, $(0,1,1)$ and $(1,0,1)$. By what factor does it multiply volumes, and does it keep orientation?`,
-      solution: String.raw`The factor is $|\det M|$ with columns $\mathbf a=(1,1,0)$, $\mathbf b=(0,1,1)$, $\mathbf c=(1,0,1)$. $\mathbf b\times\mathbf c=(1-0,\;1-0,\;0-1)=(1,1,-1)$, and $\mathbf a\cdot(1,1,-1)=2$. So volumes double, and since the determinant is positive the map keeps orientation. The unit cube goes to the parallelepiped on the three face diagonals from one corner of a cube, a box of volume $2$, and the regular tetrahedron inside it ({{ref:ex-ahsme79}}) is the image of the corner tetrahedron with volume $\frac16$, so it has volume $\frac13$.`
+      solution: String.raw`The factor is $|\det M|$ with columns $\mathbf a=(1,1,0)$, $\mathbf b=(0,1,1)$, $\mathbf c=(1,0,1)$ ({{ref:fig:ex-matrix}}). $\mathbf b\times\mathbf c=(1-0,\;1-0,\;0-1)=(1,1,-1)$, and $\mathbf a\cdot(1,1,-1)=2$. So volumes double, and since the determinant is positive the map keeps orientation. The unit cube goes to the parallelepiped on the three face diagonals from one corner of a cube, a box of volume $2$, and the regular tetrahedron inside it ({{ref:ex-ahsme79}}) is the image of the corner tetrahedron with volume $\frac16$, so it has volume $\frac13$.
+
+{{fig:ex-matrix}}`
     },
     "c-reflect": {
       kind: "checkpoint",
@@ -690,7 +734,9 @@ As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate p
       kind: "checkpoint",
       q: String.raw`The plane $z=3$ cuts the sphere $x^2+y^2+z^2=25$ in a circle. What is its radius?`,
       answer: "4", prompt: "Enter the radius.",
-      solution: String.raw`The center is $3$ from the plane, so the radius is $\sqrt{25-9}=4$. Directly: setting $z=3$ leaves $x^2+y^2=16$.`
+      solution: String.raw`The center is $3$ from the plane, so the radius is $\sqrt{25-9}=4$ ({{ref:fig:c-section}}). Directly: setting $z=3$ leaves $x^2+y^2=16$.
+
+{{fig:c-section}}`
     },
     "ex-ahsme87": {
       kind: "example", slug: "1987-ahsme-22",
@@ -706,11 +752,13 @@ This is the right triangle of every sphere section: radius, distance to the plan
     "ex-amc26a": {
       kind: "example", slug: "2026-amc-12a-18",
       title: "Three sections, three distances",
-      solution: String.raw`Put $P$ at the origin and the three planes as the coordinate planes, with $O=(a,b,c)$. The distance from $O$ to the plane $x=0$ is $|a|$, and the section radius there is $\sqrt{81-a^2}$; likewise for the other two. So $a^2$, $b^2$, $c^2$ are $81-49=32$, $81-16=65$ and $81-9=72$ in some order, and
+      solution: String.raw`Put $P$ at the origin and the three planes as the coordinate planes, with $O=(a,b,c)$ ({{ref:fig:ex-amc26a}}). The distance from $O$ to the plane $x=0$ is $|a|$, and the section radius there is $\sqrt{81-a^2}$; likewise for the other two. So $a^2$, $b^2$, $c^2$ are $81-49=32$, $81-16=65$ and $81-9=72$ in some order, and
 $$OP^2=a^2+b^2+c^2=32+65+72=169,$$
 so $OP=13$, choice (D).
 
-The coordinate planes are the natural frame because three mutually perpendicular planes through a point are three coordinate planes; the distances to them are then just the coordinates of $O$.`
+The coordinate planes are the natural frame because three mutually perpendicular planes through a point are three coordinate planes; the distances to them are then just the coordinates of $O$.
+
+{{fig:ex-amc26a}}`
     },
     "ex-twospheres": {
       kind: "example",
@@ -725,12 +773,16 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
     "p-bmt15": {
       kind: "practice", slug: "2015-bmt-geometry-6",
       answer: "4/15", prompt: "Enter PQ'.",
-      solution: String.raw`The segment is $P+t(Q-P)=(14t,\,5t,\,2-2t)$. Substituting into the sphere, $196t^2+25t^2+(1-2t)^2=1$, so $225t^2-4t=0$. The root $t=0$ is $P$; the other is $t=\frac4{225}$. Since $|Q-P|=\sqrt{196+25+4}=15$, $PQ'=\frac4{225}\cdot15=\frac4{15}$.`
+      solution: String.raw`The segment is $P+t(Q-P)=(14t,\,5t,\,2-2t)$ ({{ref:fig:p-bmt15}}). Substituting into the sphere, $196t^2+25t^2+(1-2t)^2=1$, so $225t^2-4t=0$. The root $t=0$ is $P$; the other is $t=\frac4{225}$. Since $|Q-P|=\sqrt{196+25+4}=15$, $PQ'=\frac4{225}\cdot15=\frac4{15}$.
+
+{{fig:p-bmt15}}`
     },
     "p-ahsme96c": {
       kind: "practice", slug: "1996-ahsme-27",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first ball has $z\ge\frac{21}2-6=\frac92$ and the second $z\le1+\frac92=\frac{11}2$, so a common lattice point has $z=5$. There the first ball needs $x^2+y^2\le36-\frac{121}4=\frac{23}4$ and the second $x^2+y^2\le\frac{81}4-16=\frac{17}4$. So $x^2+y^2\le4$: the $13$ lattice points of the disk of radius $2$, choice (D). The balls, not the spheres, are what is counted.`
+      solution: String.raw`The first ball has $z\ge\frac{21}2-6=\frac92$ and the second $z\le1+\frac92=\frac{11}2$, so a common lattice point has $z=5$ ({{ref:fig:p-ahsme96c}}). There the first ball needs $x^2+y^2\le36-\frac{121}4=\frac{23}4$ and the second $x^2+y^2\le\frac{81}4-16=\frac{17}4$. So $x^2+y^2\le4$: the $13$ lattice points of the disk of radius $2$, choice (D). The balls, not the spheres, are what is counted.
+
+{{fig:p-ahsme96c}}`
     },
     "p-cmimc17": {
       kind: "practice", slug: "2017-cmimc-geometry-4",
@@ -738,7 +790,9 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
         String.raw`How is the tangent plane related to the radius at the point of tangency, and where does it meet the plane $z=0$?`
       ],
       answer: "40/21", prompt: "Enter $z_0$.",
-      solution: String.raw`The tangent plane at $T=(x_0,y_0,z_0)$ is perpendicular to the radius $(x_0,\,y_0,\,z_0-1)$: it is $x_0x+y_0y+(z_0-1)(z-1)=1$, since $T$ satisfies it. Setting $z=0$ gives the line $x_0x+y_0y=z_0$, which must be $2x+y=10$. So $(x_0,y_0,z_0)=k(2,1,10)$ for some $k>0$, and $T$ is on the sphere: $4k^2+k^2+(10k-1)^2=1$, so $105k^2=20k$ and $k=\frac4{21}$. Then $z_0=\frac{40}{21}$.`
+      solution: String.raw`The tangent plane at $T=(x_0,y_0,z_0)$ is perpendicular to the radius $(x_0,\,y_0,\,z_0-1)$: it is $x_0x+y_0y+(z_0-1)(z-1)=1$, since $T$ satisfies it ({{ref:fig:p-cmimc17}}). Setting $z=0$ gives the line $x_0x+y_0y=z_0$, which must be $2x+y=10$. So $(x_0,y_0,z_0)=k(2,1,10)$ for some $k>0$, and $T$ is on the sphere: $4k^2+k^2+(10k-1)^2=1$, so $105k^2=20k$ and $k=\frac4{21}$. Then $z_0=\frac{40}{21}$.
+
+{{fig:p-cmimc17}}`
     },
     "p-aime22b": {
       kind: "practice", slug: "2022-aime-i-10",
@@ -746,7 +800,9 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
         String.raw`Each sphere's center lies directly above the center of its circle. How high above it?`
       ],
       answer: "756", prompt: "Enter $AC^2$.",
-      solution: String.raw`Let the circles have radius $\rho$ and the centers be at heights $h_1$, $h_2$, $h_3$ above $A$, $B$, $C$, so $h_i^2=R_i^2-\rho^2$. The centers of the spheres with radii $11$ and $13$ are $24$ apart, and $AB$ is their separation projected onto the plane, so $24^2=560+(h_2-h_1)^2$ and $h_2-h_1=4$ (the larger sphere's center is higher, since $h_2^2-h_1^2=169-121>0$). Also $h_2^2-h_1^2=48$, so $h_2+h_1=12$: $h_1=4$, $h_2=8$, and $\rho^2=121-16=105$. Then $h_3=\sqrt{361-105}=16$, and $AC^2=30^2-(16-4)^2=756$.`
+      solution: String.raw`Let the circles have radius $\rho$ and the centers be at heights $h_1$, $h_2$, $h_3$ above $A$, $B$, $C$, so $h_i^2=R_i^2-\rho^2$ ({{ref:fig:p-aime22b}}). The centers of the spheres with radii $11$ and $13$ are $24$ apart, and $AB$ is their separation projected onto the plane, so $24^2=560+(h_2-h_1)^2$ and $h_2-h_1=4$ (the larger sphere's center is higher, since $h_2^2-h_1^2=169-121>0$). Also $h_2^2-h_1^2=48$, so $h_2+h_1=12$: $h_1=4$, $h_2=8$, and $\rho^2=121-16=105$. Then $h_3=\sqrt{361-105}=16$, and $AC^2=30^2-(16-4)^2=756$.
+
+{{fig:p-aime22b}}`
     },
     "r-cmimc16": {
       kind: "practice", slug: "2016-cmimc-geometry-5",
@@ -754,35 +810,47 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
         String.raw`How can the four space diagonals be expressed through the three edge vectors from one vertex?`
       ],
       answer: "371", prompt: "Enter $x^2+y^2+z^2$.",
-      solution: String.raw`With edge vectors $\mathbf u$, $\mathbf v$, $\mathbf w$ from one vertex, the space diagonals are $\mathbf u\pm\mathbf v\pm\mathbf w$ (up to sign). Adding their squared lengths, every cross term appears twice with each sign and cancels, leaving $4\left(|\mathbf u|^2+|\mathbf v|^2+|\mathbf w|^2\right)$. So $x^2+y^2+z^2=\frac{225+289+441+529}4=371$.`
+      solution: String.raw`With edge vectors $\mathbf u$, $\mathbf v$, $\mathbf w$ from one vertex, the space diagonals are $\mathbf u\pm\mathbf v\pm\mathbf w$ (up to sign) ({{ref:fig:r-cmimc16}}). Adding their squared lengths, every cross term appears twice with each sign and cancels, leaving $4\left(|\mathbf u|^2+|\mathbf v|^2+|\mathbf w|^2\right)$. So $x^2+y^2+z^2=\frac{225+289+441+529}4=371$.
+
+{{fig:r-cmimc16}}`
     },
     "r-aime84": {
       kind: "practice", slug: "1984-aime-9",
       answer: "20", prompt: "Enter the volume.",
-      solution: String.raw`In face $ABD$ the distance from $D$ to $AB$ is $\frac{2\cdot12}3=8$, so the height of $D$ above face $ABC$ is $8\sin30^\circ=4$, and the volume is $\frac13\cdot15\cdot4=20$.`
+      solution: String.raw`In face $ABD$ the distance from $D$ to $AB$ is $\frac{2\cdot12}3=8$, so the height of $D$ above face $ABC$ is $8\sin30^\circ=4$, and the volume is $\frac13\cdot15\cdot4=20$ ({{ref:fig:r-aime84}}).
+
+{{fig:r-aime84}}`
     },
     "r-umd98": {
       kind: "practice", slug: "1998-umd-hsmc-part-i-25",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The alternate vertices $(1,1,1)$, $(1,-1,-1)$, $(-1,1,-1)$, $(-1,-1,1)$ of a cube form a regular tetrahedron with edge $2\sqrt2$, centered at the origin, with circumradius $\sqrt3$. Scaling to circumradius $1$ gives edge $\frac{2\sqrt2}{\sqrt3}=\frac{2\sqrt6}3$, choice (E).`
+      solution: String.raw`The alternate vertices $(1,1,1)$, $(1,-1,-1)$, $(-1,1,-1)$, $(-1,-1,1)$ of a cube form a regular tetrahedron with edge $2\sqrt2$, centered at the origin, with circumradius $\sqrt3$ ({{ref:fig:r-umd98}}). Scaling to circumradius $1$ gives edge $\frac{2\sqrt2}{\sqrt3}=\frac{2\sqrt6}3$, choice (E).
+
+{{fig:r-umd98}}`
     },
     "r-reflect": {
       kind: "practice",
       problem: String.raw`Reflect the point $(1,2,3)$ in the plane $x+y+z=0$. Find the sum of the coordinates of the image.`,
       answer: "-6", prompt: "Enter the sum.",
-      solution: String.raw`The projection of $(1,2,3)$ on the normal $(1,1,1)$ is $\frac63(1,1,1)=(2,2,2)$, and the reflection subtracts it twice: $(1,2,3)-2(2,2,2)=(-3,-2,-1)$. The sum is $-6$, the negative of $6$, as it must be: the reflection reverses the signed distance to the plane.`
+      solution: String.raw`The projection of $(1,2,3)$ on the normal $(1,1,1)$ is $\frac63(1,1,1)=(2,2,2)$, and the reflection subtracts it twice: $(1,2,3)-2(2,2,2)=(-3,-2,-1)$ ({{ref:fig:r-reflect}}). The sum is $-6$, the negative of $6$, as it must be: the reflection reverses the signed distance to the plane.
+
+{{fig:r-reflect}}`
     },
     "r-diag": {
       kind: "practice",
       problem: String.raw`Two diagonals of adjacent faces of a cube start at the same vertex. What is the angle between them, in degrees?`,
       answer: "60", prompt: "Enter the angle in degrees.",
-      solution: String.raw`With the vertex at the origin, the diagonals are $(1,1,0)$ and $(0,1,1)$, each of length $\sqrt2$, with dot product $1$. So $\cos\theta=\frac12$ and $\theta=60^\circ$. (Their endpoints and the vertex form an equilateral triangle of face diagonals, as in {{ref:ex-aime02}}.)`
+      solution: String.raw`With the vertex at the origin, the diagonals are $(1,1,0)$ and $(0,1,1)$, each of length $\sqrt2$, with dot product $1$ ({{ref:fig:r-diag}}). So $\cos\theta=\frac12$ and $\theta=60^\circ$. (Their endpoints and the vertex form an equilateral triangle of face diagonals, as in {{ref:ex-aime02}}.)
+
+{{fig:r-diag}}`
     },
     "r-skew": {
       kind: "practice",
       problem: String.raw`In the unit cube, find the distance between the space diagonal from $(0,0,0)$ to $(1,1,1)$ and the edge from $(1,0,0)$ to $(1,1,0)$.`,
       answer: "sqrt(2)/2", prompt: "Enter the distance.",
-      solution: String.raw`The directions are $(1,1,1)$ and $(0,1,0)$, with cross product $(-1,0,1)$. The displacement $(1,0,0)$ from the origin to a point of the edge has dot product $-1$ with it, so the lines are $\frac{1}{\sqrt2}=\frac{\sqrt2}2$ apart. The common perpendicular runs from $\left(\frac12,\frac12,\frac12\right)$ on the diagonal to $\left(1,\frac12,0\right)$ on the edge, both inside the segments, so this is also the distance between the segments.`
+      solution: String.raw`The directions are $(1,1,1)$ and $(0,1,0)$, with cross product $(-1,0,1)$ ({{ref:fig:r-skew}}). The displacement $(1,0,0)$ from the origin to a point of the edge has dot product $-1$ with it, so the lines are $\frac{1}{\sqrt2}=\frac{\sqrt2}2$ apart. The common perpendicular runs from $\left(\frac12,\frac12,\frac12\right)$ on the diagonal to $\left(1,\frac12,0\right)$ on the edge, both inside the segments, so this is also the distance between the segments.
+
+{{fig:r-skew}}`
     },
     "r-dilate": {
       kind: "practice",
@@ -793,7 +861,9 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
     "r-amc05": {
       kind: "practice", slug: "2005-amc-12b-16",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sphere in the first octant is tangent to the three coordinate planes, so its center is $(1,1,1)$, at distance $\sqrt3$ from the origin. Its farthest point from the origin is $\sqrt3+1$ away, so the smallest containing sphere centered at the origin has radius $1+\sqrt3$, choice (D).`
+      solution: String.raw`The sphere in the first octant is tangent to the three coordinate planes, so its center is $(1,1,1)$, at distance $\sqrt3$ from the origin ({{ref:fig:r-amc05}}). Its farthest point from the origin is $\sqrt3+1$ away, so the smallest containing sphere centered at the origin has radius $1+\sqrt3$, choice (D).
+
+{{fig:r-amc05}}`
     },
     "r-amc14": {
       kind: "practice", slug: "2014-amc-10b-23",
@@ -823,13 +893,15 @@ Check by the Pythagorean theorem: the plane is $4$ from the first center, and $\
         String.raw`On the plane $\mathcal P$, how does the radius then depend on the point of tangency?`
       ],
       answer: "161", prompt: "Enter $m+n$.",
-      solution: String.raw`__Radius as a linear function.__ Put $\mathcal P$ as the plane $z=0$ with $A=(0,0)$, $B=(6,0)$, $C=(0,4)$. A sphere tangent to $\mathcal P$ at $X$ with radius $r$ has center $(X,r)$. It is tangent to $\mathcal T$ exactly when that center is at distance $r$ from $\mathcal T$; with a unit normal $\mathbf n$ and the centers on the positive side, $\mathbf n\cdot(X,r)-k=r$. Solving for $r$, $r=\frac{n_1x+n_2y-k}{1-n_3}$: on $\mathcal P$, the radius is a linear function of the point of tangency. (Geometrically, the centers are equidistant from $\mathcal P$ and $\mathcal T$, so they lie on a plane bisecting the angle between them, and a plane's height is linear.)
+      solution: String.raw`__Radius as a linear function.__ Put $\mathcal P$ as the plane $z=0$ with $A=(0,0)$, $B=(6,0)$, $C=(0,4)$ ({{ref:fig:ch-aime26a}}). A sphere tangent to $\mathcal P$ at $X$ with radius $r$ has center $(X,r)$. It is tangent to $\mathcal T$ exactly when that center is at distance $r$ from $\mathcal T$; with a unit normal $\mathbf n$ and the centers on the positive side, $\mathbf n\cdot(X,r)-k=r$. Solving for $r$, $r=\frac{n_1x+n_2y-k}{1-n_3}$: on $\mathcal P$, the radius is a linear function of the point of tangency. (Geometrically, the centers are equidistant from $\mathcal P$ and $\mathcal T$, so they lie on a plane bisecting the angle between them, and a plane's height is linear.)
 
 __The function.__ A linear $r=1+\alpha x+\beta y$ with $r(B)=2$ and $r(C)=3$ has $\alpha=\frac16$, $\beta=\frac12$: $r=1+\frac x6+\frac y2$.
 
 __The point $D$.__ The centroid is $G=\left(2,\frac43\right)$. The line $BC$ is $2x+3y=12$, and $G$ gives $2\cdot2+3\cdot\frac43-12=-4$, so its reflection is $D=G-2\cdot\frac{-4}{13}(2,3)=\left(2+\frac{16}{13},\,\frac43+\frac{24}{13}\right)=\left(\frac{42}{13},\frac{124}{39}\right)$. Then
 $$r=1+\frac{7}{13}+\frac{62}{39}=\frac{39+21+62}{39}=\frac{122}{39},$$
-and $m+n=161$. (Such a plane $\mathcal T$ exists: the unit normal $\left(\frac6{23},\frac{18}{23},-\frac{13}{23}\right)$ satisfies all four conditions.)`
+and $m+n=161$. (Such a plane $\mathcal T$ exists: the unit normal $\left(\frac6{23},\frac{18}{23},-\frac{13}{23}\right)$ satisfies all four conditions.)
+
+{{fig:ch-aime26a}}`
     },
     "ch-aime26b": {
       kind: "practice", slug: "2026-aime-ii-12",
@@ -837,13 +909,15 @@ and $m+n=161$. (Such a plane $\mathcal T$ exists: the unit normal $\left(\frac6{
         String.raw`Which are the pairs of opposite edges? Where does the tetrahedron's symmetry put the two centers?`
       ],
       answer: "223", prompt: "Enter $m+n$.",
-      solution: String.raw`__Coordinates.__ The edges $10$ and $18$ are opposite (each of the four faces has one of them as its base). Put $A=(-5,0,0)$, $B=(5,0,0)$ and $C=(0,9,c)$, $D=(0,-9,c)$; then $AC^2=25+81+c^2=250$ gives $c=12$, and all four slanted edges are $5\sqrt{10}$. The reflections $x\mapsto-x$ and $y\mapsto-y$ preserve the tetrahedron, so both centers are on the $z$-axis.
+      solution: String.raw`__Coordinates.__ The edges $10$ and $18$ are opposite (each of the four faces has one of them as its base) ({{ref:fig:ch-aime26b}}). Put $A=(-5,0,0)$, $B=(5,0,0)$ and $C=(0,9,c)$, $D=(0,-9,c)$; then $AC^2=25+81+c^2=250$ gives $c=12$, and all four slanted edges are $5\sqrt{10}$. The reflections $x\mapsto-x$ and $y\mapsto-y$ preserve the tetrahedron, so both centers are on the $z$-axis.
 
 __The circumcenter.__ $(0,0,s)$ with $25+s^2=81+(12-s)^2$ gives $s=\frac{25}3$.
 
 __The incenter.__ $V=\frac16\left|(10,0,0)\cdot\big((5,9,12)\times(5,-9,12)\big)\right|=\frac16|(10,0,0)\cdot(216,0,-90)|=360$. The faces with base $10$ have height $15$ (the distance from $C$ to the $x$-axis), area $75$ each; those with base $18$ have height $13$ (from $A$ to the line $CD$), area $117$ each. So $S=384$ and $r=\frac{3V}S=\frac{45}{16}$. The face $ABC$ contains the $x$-axis and $C$, so its unit normal is $\frac1{15}(0,12,-9)$, and $(0,0,z)$ is at distance $\frac{9z}{15}=\frac{3z}5$ from it; setting this equal to $r$ gives $z=\frac{75}{16}$.
 
-So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
+So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.
+
+{{fig:ch-aime26b}}`
     },
     "ch-aime86": {
       kind: "practice", slug: "1986-aime-14",
@@ -851,7 +925,9 @@ So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
         String.raw`How far is the diagonal from an edge it misses, in terms of the box's three edge lengths?`
       ],
       answer: "750", prompt: "Enter the volume.",
-      solution: String.raw`Let the box be $[0,a]\times[0,b]\times[0,c]$ and the diagonal run from the origin to $(a,b,c)$. An edge it misses, say the one through $(a,0,0)$ parallel to the $y$-axis, has direction $(0,1,0)$; the common perpendicular has direction $(a,b,c)\times(0,1,0)=(-c,0,a)$, and the distance is $\frac{|(a,0,0)\cdot(-c,0,a)|}{\sqrt{a^2+c^2}}=\frac{ac}{\sqrt{a^2+c^2}}$. The three distances are $\frac{bc}{\sqrt{b^2+c^2}}$, $\frac{ca}{\sqrt{c^2+a^2}}$, $\frac{ab}{\sqrt{a^2+b^2}}$, whose reciprocals squared are $\frac1{b^2}+\frac1{c^2}$ and so on. These equal $\frac1{20}$, $\frac{13}{900}$, $\frac{2}{45}$, which add to $\frac{98}{900}$, so $\frac1{a^2}+\frac1{b^2}+\frac1{c^2}=\frac{49}{900}$. Subtracting each gives $\frac1{a^2}=\frac4{900}$, $\frac1{b^2}=\frac{36}{900}$, $\frac1{c^2}=\frac9{900}$ for a suitable naming: the edges are $15$, $5$, $10$, and the volume is $750$.`
+      solution: String.raw`Let the box be $[0,a]\times[0,b]\times[0,c]$ and the diagonal run from the origin to $(a,b,c)$ ({{ref:fig:ch-aime86}}). An edge it misses, say the one through $(a,0,0)$ parallel to the $y$-axis, has direction $(0,1,0)$; the common perpendicular has direction $(a,b,c)\times(0,1,0)=(-c,0,a)$, and the distance is $\frac{|(a,0,0)\cdot(-c,0,a)|}{\sqrt{a^2+c^2}}=\frac{ac}{\sqrt{a^2+c^2}}$. The three distances are $\frac{bc}{\sqrt{b^2+c^2}}$, $\frac{ca}{\sqrt{c^2+a^2}}$, $\frac{ab}{\sqrt{a^2+b^2}}$, whose reciprocals squared are $\frac1{b^2}+\frac1{c^2}$ and so on. These equal $\frac1{20}$, $\frac{13}{900}$, $\frac{2}{45}$, which add to $\frac{98}{900}$, so $\frac1{a^2}+\frac1{b^2}+\frac1{c^2}=\frac{49}{900}$. Subtracting each gives $\frac1{a^2}=\frac4{900}$, $\frac1{b^2}=\frac{36}{900}$, $\frac1{c^2}=\frac9{900}$ for a suitable naming: the edges are $15$, $5$, $10$, and the volume is $750$.
+
+{{fig:ch-aime86}}`
     },
     "ch-aime16": {
       kind: "practice", slug: "2016-aime-ii-14",
@@ -860,11 +936,13 @@ So $RS=\frac{25}3-\frac{75}{16}=\frac{175}{48}$, and $m+n=223$.`
         String.raw`At which point of $AB$ is the dihedral angle seen in a plane perpendicular to $AB$?`
       ],
       answer: "450", prompt: "Enter $d$.",
-      solution: String.raw`$P$ and $Q$ are equidistant from $A$, $B$, $C$, so both are on the axis of the triangle through its center $Z$: $P$ at height $p$ above, $Q$ at depth $q$ below. $O$ is also on the axis, and $OP=OQ$ puts it at height $\frac{p-q}2$, with $d=\frac{p+q}2$. Then $OA^2=ZA^2+\left(\frac{p-q}2\right)^2=d^2$ gives $ZA^2=pq$. With $ZA=200\sqrt3$ and $m=ZM=100\sqrt3$ for the midpoint $M$ of $AB$, $pq=4m^2$.
+      solution: String.raw`$P$ and $Q$ are equidistant from $A$, $B$, $C$, so both are on the axis of the triangle through its center $Z$: $P$ at height $p$ above, $Q$ at depth $q$ below ({{ref:fig:ch-aime16}}). $O$ is also on the axis, and $OP=OQ$ puts it at height $\frac{p-q}2$, with $d=\frac{p+q}2$. Then $OA^2=ZA^2+\left(\frac{p-q}2\right)^2=d^2$ gives $ZA^2=pq$. With $ZA=200\sqrt3$ and $m=ZM=100\sqrt3$ for the midpoint $M$ of $AB$, $pq=4m^2$.
 
 The dihedral angle along $AB$ is measured by the segments $MP$ and $MQ$, which are perpendicular to $AB$, so $\angle PMQ=120^\circ$. With $\tan\alpha=\frac pm$ and $\tan\beta=\frac qm$,
 $$\tan(\alpha+\beta)=\frac{(p+q)/m}{1-pq/m^2}=\frac{(p+q)/m}{-3}=-\sqrt3,$$
-so $p+q=3\sqrt3\,m=900$ and $d=450$.`
+so $p+q=3\sqrt3\,m=900$ and $d=450$.
+
+{{fig:ch-aime16}}`
     },
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-11",
@@ -872,7 +950,9 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
         String.raw`Each reflection turns the beam. In what picture would the beam go straight on?`
       ],
       answer: "230", prompt: "Enter $m+n$.",
-      solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$. Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.`
+      solution: String.raw`Put $B$ at the origin with the face $BCFG$ in the plane $x=0$, $C$ along the $y$-axis and $G$ along the $z$-axis, and $A=(12,0,0)$ ({{ref:fig:ch-aime02}}). Then $P=(0,7,5)$: $7$ from line $BG$ and $5$ from line $BC$. The beam's direction is $(-12,7,5)$. Reflecting the cube in its faces instead of the beam (Chapter G2.12, now in space) turns the path into a straight line through a grid of copies of the cube, whose vertices are the points with all coordinates multiples of $12$. The line from $A$ in direction $(-12,7,5)$ first reaches such a point after $12$ steps of that vector, when the coordinates have changed by $(-144,84,60)$. The length is $12\sqrt{144+49+25}=12\sqrt{218}$, and $m+n=230$.
+
+{{fig:ch-aime02}}`
     },
     "ch-aime06": {
       kind: "practice", slug: "2006-aime-i-14",
@@ -880,11 +960,13 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.`
         String.raw`After the break, which is easier to place in coordinates: the tripod or the floor?`
       ],
       answer: "183", prompt: "Enter the floor value.",
-      solution: String.raw`__The unbroken tripod.__ With the top at $T=(0,0,4)$ and legs of length $5$, the feet are $3$ from the axis: $F_1=(3,0,0)$, $F_2=\left(-\frac32,\frac{3\sqrt3}2,0\right)$, $F_3=\left(-\frac32,-\frac{3\sqrt3}2,0\right)$.
+      solution: String.raw`__The unbroken tripod.__ With the top at $T=(0,0,4)$ and legs of length $5$, the feet are $3$ from the axis: $F_1=(3,0,0)$, $F_2=\left(-\frac32,\frac{3\sqrt3}2,0\right)$, $F_3=\left(-\frac32,-\frac{3\sqrt3}2,0\right)$ ({{ref:fig:ch-aime06}}).
 
 __The broken tripod.__ Keep the tripod rigid and move the ground instead: the broken leg now ends at $S=T+\frac45(F_1-T)=\left(\frac{12}5,0,\frac45\right)$, and the new ground is the plane through $S$, $F_2$, $F_3$. That plane contains the line $x=-\frac32$, $z=0$ (through $F_2$ and $F_3$), so it is $z=k\left(x+\frac32\right)$, and $S$ gives $k=\frac{4/5}{39/10}=\frac8{39}$: the plane $8x-39z+12=0$.
 
-__The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+1521}}=\frac{144}{\sqrt{1585}}$. Then $\lfloor144+\sqrt{1585}\rfloor=144+39=183$, since $39^2=1521<1585<1600$.`
+__The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+1521}}=\frac{144}{\sqrt{1585}}$. Then $\lfloor144+\sqrt{1585}\rfloor=144+39=183$, since $39^2=1521<1585<1600$.
+
+{{fig:ch-aime06}}`
     }
   },
   review: { title: "Review Problems", items: ["r-diag", "r-cmimc16", "r-reflect", "r-dilate", "r-umd98", "r-skew", "r-aime84", "r-amc05", "r-amc14", "r-chmmc12", "r-proof"] },

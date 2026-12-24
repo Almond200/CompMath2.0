@@ -426,7 +426,9 @@ Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here
       kind: "checkpoint",
       q: String.raw`A triangle has sides $7$ and $10$, and the angle between them is $150^\circ$. What is its area?`,
       answer: "35/2",
-      solution: String.raw`Extend the side of length $10$ beyond the vertex of the $150^\circ$ angle. The side of length $7$ makes an angle of $180^\circ-150^\circ=30^\circ$ with that extension, so the perpendicular from its far end to the line is $7\sin30^\circ=\frac72$, a $30^\circ$–$60^\circ$–$90^\circ$ triangle. The area is $\frac12\cdot10\cdot\frac72=\frac{35}2$.`
+      solution: String.raw`Extend the side of length $10$ beyond the vertex of the $150^\circ$ angle ({{ref:fig:c-open}}). The side of length $7$ makes an angle of $180^\circ-150^\circ=30^\circ$ with that extension, so the perpendicular from its far end to the line is $7\sin30^\circ=\frac72$, a $30^\circ$–$60^\circ$–$90^\circ$ triangle. The area is $\frac12\cdot10\cdot\frac72=\frac{35}2$.
+
+{{fig:c-open}}`
     },
     "p-sss": {
       kind: "practice",
@@ -440,9 +442,11 @@ Chapter G2.8 asks where special lines of a triangle meet, and uses the laws here
       problem: String.raw`In triangle $ABC$, $\angle A=30^\circ$ and $AC=10$. For how many integers $a$ are there two triangles, not congruent to each other, with $BC=a$?`,
       answer: "4",
       prompt: "Enter the number.",
-      solution: String.raw`Draw $AC=10$ and the ray from $A$ at $30^\circ$ to it. The vertex $B$ is a point of the ray at distance $a$ from $C$, so the triangles are the points where the circle with center $C$ and radius $a$ meets the ray.
+      solution: String.raw`Draw $AC=10$ and the ray from $A$ at $30^\circ$ to it ({{ref:fig:p-ssa}}). The vertex $B$ is a point of the ray at distance $a$ from $C$, so the triangles are the points where the circle with center $C$ and radius $a$ meets the ray.
 
-The distance from $C$ to the line of the ray is the leg opposite $30^\circ$ in a right triangle with hypotenuse $10$, which is $5$. For $a<5$ there is no point, and for $a=5$ there is one. For $a>5$ the circle meets the line twice, on both sides of the foot of the perpendicular. Both points are on the ray, apart from $A$ itself, exactly when $A$ is outside the circle, that is, when $a<10$. So there are two triangles for $5<a<10$: $a=6,7,8,9$, which is $4$ values.`
+The distance from $C$ to the line of the ray is the leg opposite $30^\circ$ in a right triangle with hypotenuse $10$, which is $5$. For $a<5$ there is no point, and for $a=5$ there is one. For $a>5$ the circle meets the line twice, on both sides of the foot of the perpendicular. Both points are on the ray, apart from $A$ itself, exactly when $A$ is outside the circle, that is, when $a<10$. So there are two triangles for $5<a<10$: $a=6,7,8,9$, which is $4$ values.
+
+{{fig:p-ssa}}`
     },
     "c-data": {
       kind: "checkpoint",
@@ -468,14 +472,18 @@ __The lesson.__ The data looked like three conditions but were only two. A trian
       kind: "checkpoint",
       q: String.raw`A triangle has sides $6$ and $8$ with an angle of $30^\circ$ between them. What is its area?`,
       answer: "12",
-      solution: String.raw`$\frac12\cdot6\cdot8\cdot\sin30^\circ=12$ ({{ref:thm-sinarea}}).`
+      solution: String.raw`$\frac12\cdot6\cdot8\cdot\sin30^\circ=12$ ({{ref:thm-sinarea}}) ({{ref:fig:c-sinarea}}).
+
+{{fig:c-sinarea}}`
     },
     "c-sinamb": {
       kind: "checkpoint",
       q: String.raw`A triangle has sides $6$ and $8$ and area $12$. What can the angle between those two sides be?`,
       choices: ["$30^\\circ$ only", "$30^\\circ$ or $150^\\circ$", "$60^\\circ$ or $120^\\circ$", "$30^\\circ$ or $60^\\circ$"],
       answer: "B",
-      solution: String.raw`$12=\frac12\cdot6\cdot8\sin\theta$ gives $\sin\theta=\frac12$, and two angles of a triangle have this sine: $30^\circ$ and $150^\circ$. Both give real triangles, with different third sides. An area never distinguishes an angle from its supplement.`
+      solution: String.raw`$12=\frac12\cdot6\cdot8\sin\theta$ gives $\sin\theta=\frac12$, and two angles of a triangle have this sine: $30^\circ$ and $150^\circ$ ({{ref:fig:c-sinamb}}). Both give real triangles, with different third sides. An area never distinguishes an angle from its supplement.
+
+{{fig:c-sinamb}}`
     },
     "ex-smt22": {
       kind: "example", slug: "2022-smt-geometry-1",
@@ -500,12 +508,16 @@ __What was not needed.__ The circle plays no part: the identity holds for any tw
     "p-armlloc14": {
       kind: "practice", slug: "2014-arml-local-individual-4",
       answer: "60", prompt: "Enter the angle in degrees.",
-      solution: String.raw`Both triangles have two sides $2014$, so by the {{ref:thm-sinarea}} equal areas mean $\sin2\theta=\sin\theta$. Since $2\theta$ is an angle of a triangle, $0^\circ<\theta<90^\circ$ and $\sin\theta\ne0$. Then $2\sin\theta\cos\theta=\sin\theta$ gives $\cos\theta=\frac12$, so $\theta=60^\circ$. A check: the apex angles are then $120^\circ$ and $60^\circ$, supplementary, with equal sines.`
+      solution: String.raw`Both triangles have two sides $2014$, so by the {{ref:thm-sinarea}} equal areas mean $\sin2\theta=\sin\theta$ ({{ref:fig:p-armlloc14}}). Since $2\theta$ is an angle of a triangle, $0^\circ<\theta<90^\circ$ and $\sin\theta\ne0$. Then $2\sin\theta\cos\theta=\sin\theta$ gives $\cos\theta=\frac12$, so $\theta=60^\circ$. A check: the apex angles are then $120^\circ$ and $60^\circ$, supplementary, with equal sines.
+
+{{fig:p-armlloc14}}`
     },
     "p-amc12": {
       kind: "practice", slug: "2012-amc-12a-10",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The median splits the side of length $10$ into halves of length $5$ and splits the triangle into two triangles of equal area $15$ (equal bases, same height). One of them has sides $5$ and $9$ with the angle $\theta$ between them; the other has the supplementary angle. Either way $15=\frac12\cdot5\cdot9\sin\theta$, so $\sin\theta=\frac{30}{45}=\frac23$, choice (D).`
+      solution: String.raw`The median splits the side of length $10$ into halves of length $5$ and splits the triangle into two triangles of equal area $15$ (equal bases, same height) ({{ref:fig:p-amc12}}). One of them has sides $5$ and $9$ with the angle $\theta$ between them; the other has the supplementary angle. Either way $15=\frac12\cdot5\cdot9\sin\theta$, so $\sin\theta=\frac{30}{45}=\frac23$, choice (D).
+
+{{fig:p-amc12}}`
     },
     "p-umd18": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-12",
@@ -515,19 +527,23 @@ __What was not needed.__ The circle plays no part: the identity holds for any tw
     "p-amc15": {
       kind: "practice", slug: "2015-amc-10a-19",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The legs are $5$ (area $12.5$). The trisectors make angles of $30^\circ$ with each other and with the legs, and $CD=CE$ by the symmetry of the isosceles triangle.
+      solution: String.raw`The legs are $5$ (area $12.5$) ({{ref:fig:p-amc15}}). The trisectors make angles of $30^\circ$ with each other and with the legs, and $CD=CE$ by the symmetry of the isosceles triangle.
 
 __Find CD by areas.__ The segment $CD$ splits triangle $ACB$ into triangles $ACD$ and $DCB$, with angles $30^\circ$ and $60^\circ$ at $C$. By the {{ref:thm-sinarea}},
 $$\tfrac12\cdot5\cdot CD\left(\sin30^\circ+\sin60^\circ\right)=12.5,$$
 so $CD=\frac{10}{1+\sqrt3}=5(\sqrt3-1)$.
 
-__The area.__ $[CDE]=\frac12CD^2\sin30^\circ=\frac14\cdot25\left(4-2\sqrt3\right)=\frac{50-25\sqrt3}2$, choice (D).`
+__The area.__ $[CDE]=\frac12CD^2\sin30^\circ=\frac14\cdot25\left(4-2\sqrt3\right)=\frac{50-25\sqrt3}2$, choice (D).
+
+{{fig:p-amc15}}`
     },
     "c-los": {
       kind: "checkpoint",
       q: String.raw`In triangle $ABC$, $A=30^\circ$, $B=45^\circ$ and $a=6$. Find $b$.`,
       answer: "6sqrt(2)",
-      solution: String.raw`$b=\frac{a\sin B}{\sin A}=\dfrac{6\cdot\frac{\sqrt2}2}{\frac12}=6\sqrt2$ ({{ref:thm-los}}). The third angle is $105^\circ$.`
+      solution: String.raw`$b=\frac{a\sin B}{\sin A}=\dfrac{6\cdot\frac{\sqrt2}2}{\frac12}=6\sqrt2$ ({{ref:thm-los}}) ({{ref:fig:c-los}}). The third angle is $105^\circ$.
+
+{{fig:c-los}}`
     },
     "ex-shared": {
       kind: "example",
@@ -564,30 +580,38 @@ Coordinates are little help here: placing $D$ at the origin needs the direction 
     "p-umd00": {
       kind: "practice", slug: "2000-umd-hsmc-part-i-9",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$A+2A+3A=180^\circ$, so $A=30^\circ$, $B=60^\circ$, $C=90^\circ$. The side $AB$ is opposite $C$ and $BC$ is opposite $A$, so by the {{ref:thm-los}} $\frac{AB}{BC}=\frac{\sin90^\circ}{\sin30^\circ}=2$, choice (E).`
+      solution: String.raw`$A+2A+3A=180^\circ$, so $A=30^\circ$, $B=60^\circ$, $C=90^\circ$ ({{ref:fig:p-umd00}}). The side $AB$ is opposite $C$ and $BC$ is opposite $A$, so by the {{ref:thm-los}} $\frac{AB}{BC}=\frac{\sin90^\circ}{\sin30^\circ}=2$, choice (E).
+
+{{fig:p-umd00}}`
     },
     "p-lehigh08": {
       kind: "practice", slug: "2008-lehigh-math-contest-21",
       answer: "35/29", prompt: "Enter the ratio.",
-      solution: String.raw`Both tangents are positive, so $A$ and $B$ are acute. From $\tan A=\frac34$, a $3$–$4$–$5$ right triangle gives $\sin A=\frac35$; from $\tan B=\frac{21}{20}$, a $20$–$21$–$29$ right triangle gives $\sin B=\frac{21}{29}$. The side $AC=b$ is opposite $B$ and $BC=a$ is opposite $A$, so by the {{ref:thm-los}}
-$$\frac{AC}{BC}=\frac{\sin B}{\sin A}=\frac{21}{29}\cdot\frac53=\frac{35}{29}.$$`
+      solution: String.raw`Both tangents are positive, so $A$ and $B$ are acute ({{ref:fig:p-lehigh08}}). From $\tan A=\frac34$, a $3$–$4$–$5$ right triangle gives $\sin A=\frac35$; from $\tan B=\frac{21}{20}$, a $20$–$21$–$29$ right triangle gives $\sin B=\frac{21}{29}$. The side $AC=b$ is opposite $B$ and $BC=a$ is opposite $A$, so by the {{ref:thm-los}}
+$$\frac{AC}{BC}=\frac{\sin B}{\sin A}=\frac{21}{29}\cdot\frac53=\frac{35}{29}.$$
+
+{{fig:p-lehigh08}}`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-17",
       answer: "sqrt(3)-1", prompt: "Enter the length.",
-      solution: String.raw`__The ratio BD : DC.__ The angle $BAD=105^\circ-90^\circ=15^\circ$. Triangles $ABD$ and $ACD$ share the height from $A$ and the side $AD$, so by the {{ref:thm-sinarea}}
+      solution: String.raw`__The ratio BD : DC.__ The angle $BAD=105^\circ-90^\circ=15^\circ$ ({{ref:fig:p-smt21}}). Triangles $ABD$ and $ACD$ share the height from $A$ and the side $AD$, so by the {{ref:thm-sinarea}}
 $$\begin{aligned}\frac{BD}{DC}&=\frac{[ABD]}{[ACD]}=\frac{\frac12\cdot2\cdot AD\sin15^\circ}{\frac12\sqrt2\cdot AD\sin90^\circ}\\&=\sqrt2\sin15^\circ=\frac{\sqrt3-1}2.\end{aligned}$$
 
 __The side BC.__ By the {{ref:thm-loc}}, with $\cos105^\circ=-\sin15^\circ=-\frac{\sqrt6-\sqrt2}4$,
 $$\begin{aligned}BC^2&=4+2-2\cdot2\sqrt2\cos105^\circ\\&=6+\left(2\sqrt3-2\right)\\&=4+2\sqrt3=\left(\sqrt3+1\right)^2.\end{aligned}$$
 
-$BD=BC\cdot\frac{\sqrt3-1}{(\sqrt3-1)+2}=(\sqrt3+1)\cdot\frac{\sqrt3-1}{\sqrt3+1}=\sqrt3-1$.`
+$BD=BC\cdot\frac{\sqrt3-1}{(\sqrt3-1)+2}=(\sqrt3+1)\cdot\frac{\sqrt3-1}{\sqrt3+1}=\sqrt3-1$.
+
+{{fig:p-smt21}}`
     },
     "c-2R": {
       kind: "checkpoint",
       q: String.raw`A triangle has a side $5\sqrt3$ opposite an angle of $60^\circ$. Its circumradius is a whole number. What is it?`,
       answer: "5",
-      solution: String.raw`The ratio is $\frac{5\sqrt3}{\sin60^\circ}=10$, twice the circumradius, so $R=5$. Every triangle with a $60^\circ$ angle opposite a side $5\sqrt3$ fits in the same circle.`
+      solution: String.raw`The ratio is $\frac{5\sqrt3}{\sin60^\circ}=10$, twice the circumradius, so $R=5$ ({{ref:fig:c-2R}}). Every triangle with a $60^\circ$ angle opposite a side $5\sqrt3$ fits in the same circle.
+
+{{fig:c-2R}}`
     },
     "ex-hmmt08": {
       kind: "example", slug: "2008-hmmt-february-geometry-4",
@@ -605,41 +629,53 @@ __The alternative.__ Computing both circumradii with the {{ref:cor-abc}} in term
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-34",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-2R}}, the diameter is $\frac{12}{\sin30^\circ}=24$ inches, choice (C).`
+      solution: String.raw`By the {{ref:thm-2R}}, the diameter is $\frac{12}{\sin30^\circ}=24$ inches, choice (C) ({{ref:fig:p-ahsme53}}).
+
+{{fig:p-ahsme53}}`
     },
     "p-amc07": {
       kind: "practice", slug: "2007-amc-10b-11",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The altitude to the base splits it into halves of $1$, so it is $\sqrt{9-1}=2\sqrt2$ and $K=2\sqrt2$. By the {{ref:cor-abc}}, $R=\frac{3\cdot3\cdot2}{4\cdot2\sqrt2}=\frac9{4\sqrt2}$, so $R^2=\frac{81}{32}$ and the area is $\frac{81}{32}\pi$, choice (C).`
+      solution: String.raw`The altitude to the base splits it into halves of $1$, so it is $\sqrt{9-1}=2\sqrt2$ and $K=2\sqrt2$ ({{ref:fig:p-amc07}}). By the {{ref:cor-abc}}, $R=\frac{3\cdot3\cdot2}{4\cdot2\sqrt2}=\frac9{4\sqrt2}$, so $R^2=\frac{81}{32}$ and the area is $\frac{81}{32}\pi$, choice (C).
+
+{{fig:p-amc07}}`
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-43",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Heron's formula (G1.6.5) with $s=52$ gives $K=\sqrt{52\cdot27\cdot13\cdot12}=\sqrt{219024}=468$. By the {{ref:cor-abc}}, $2R=\frac{abc}{2K}=\frac{25\cdot39\cdot40}{936}=\frac{125}3$, choice (B).`
+      solution: String.raw`Heron's formula (G1.6.5) with $s=52$ gives $K=\sqrt{52\cdot27\cdot13\cdot12}=\sqrt{219024}=468$ ({{ref:fig:p-ahsme59}}). By the {{ref:cor-abc}}, $2R=\frac{abc}{2K}=\frac{25\cdot39\cdot40}{936}=\frac{125}3$, choice (B).
+
+{{fig:p-ahsme59}}`
     },
     "c-drop": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $AB=8$, $AC=5$ and $\angle A=60^\circ$. Drop the perpendicular $CH$ to $AB$ and use the Pythagorean theorem twice to find $BC$.`,
       answer: "7",
-      solution: String.raw`In the $30^\circ$–$60^\circ$–$90^\circ$ triangle $AHC$, $AH=\frac52$ and $CH=\frac{5\sqrt3}2$. Then $HB=8-\frac52=\frac{11}2$, and $BC^2=\frac{121}4+\frac{75}4=49$, so $BC=7$.`
+      solution: String.raw`In the $30^\circ$–$60^\circ$–$90^\circ$ triangle $AHC$, $AH=\frac52$ and $CH=\frac{5\sqrt3}2$ ({{ref:fig:c-drop}}). Then $HB=8-\frac52=\frac{11}2$, and $BC^2=\frac{121}4+\frac{75}4=49$, so $BC=7$.
+
+{{fig:c-drop}}`
     },
     "c-loc": {
       kind: "checkpoint",
       q: String.raw`Two sides of a triangle are $5$ and $7$, and the angle between them is $60^\circ$. Find the third side.`,
       answer: "sqrt(39)",
-      solution: String.raw`$25+49-2\cdot5\cdot7\cdot\frac12=39$, so the third side is $\sqrt{39}$ ({{ref:thm-loc}}).`
+      solution: String.raw`$25+49-2\cdot5\cdot7\cdot\frac12=39$, so the third side is $\sqrt{39}$ ({{ref:thm-loc}}) ({{ref:fig:c-loc}}).
+
+{{fig:c-loc}}`
     },
     "c-obtuse": {
       kind: "checkpoint",
       q: String.raw`A triangle has sides $4$, $5$ and $7$. What kind of angle is its largest angle?`,
       choices: ["Acute", "Obtuse", "Right", "It cannot be decided from the sides"],
       answer: "B",
-      solution: String.raw`The largest angle is opposite the side $7$, and $7^2=49>4^2+5^2=41$, so it is obtuse by the {{ref:cor-angle}}. (Its cosine is $\frac{16+25-49}{40}=-\frac15$.) Three sides determine a triangle, so they always decide this.`
+      solution: String.raw`The largest angle is opposite the side $7$, and $7^2=49>4^2+5^2=41$, so it is obtuse by the {{ref:cor-angle}} ({{ref:fig:c-obtuse}}). (Its cosine is $\frac{16+25-49}{40}=-\frac15$.) Three sides determine a triangle, so they always decide this.
+
+{{fig:c-obtuse}}`
     },
     "ex-lehigh09": {
       kind: "example", slug: "2009-lehigh-math-contest-24",
       title: "A 120-degree angle as a quadratic",
-      solution: String.raw`A $120^\circ$ angle and the other sides given in terms of the unknown. The law of cosines at $A$ is one equation in one unknown.
+      solution: String.raw`A $120^\circ$ angle and the other sides given in terms of the unknown ({{ref:fig:ex-lehigh09}}). The law of cosines at $A$ is one equation in one unknown.
 
 __The equation.__ With $a=BC$, the other sides are $c=21-a$ and $b=20-a$. Since $\cos120^\circ=-\frac12$, the {{ref:thm-loc}} reads $a^2=b^2+c^2+bc$:
 $$\begin{aligned}a^2&=(20-a)^2+(21-a)^2+(20-a)(21-a)\\&=3a^2-123a+1261.\end{aligned}$$
@@ -647,7 +683,9 @@ So $2a^2-123a+1261=0$, with discriminant $123^2-8\cdot1261=5041=71^2$, and $a=\f
 
 __Checking the roots.__ The root $\frac{97}2$ makes $b=20-\frac{97}2$ negative, so it is not a triangle. With $a=13$, the sides are $b=7$, $c=8$, and indeed $49+64+56=169$. So $BC=13$.
 
-__A remark.__ A $120^\circ$ angle opposite the largest side is common in contests because it gives integer triangles: $(3,5,7)$, $(7,8,13)$, $(5,16,19)$ satisfy $a^2=b^2+c^2+bc$.`
+__A remark.__ A $120^\circ$ angle opposite the largest side is common in contests because it gives integer triangles: $(3,5,7)$, $(7,8,13)$, $(5,16,19)$ satisfy $a^2=b^2+c^2+bc$.
+
+{{fig:ex-lehigh09}}`
     },
     "p-ahsme81": {
       kind: "practice", slug: "1981-ahsme-21",
@@ -659,18 +697,24 @@ __A remark.__ A $120^\circ$ angle opposite the largest side is common in contest
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`An obtuse angle is opposite the longest side ({{ref:cor-angle}}), so the sides are $6$, $6+d$, $6+2d$ with the $120^\circ$ angle opposite $6+2d$:
 $$(6+2d)^2=6^2+(6+d)^2+6(6+d).$$
-This simplifies to $d^2+2d-24=0$, so $d=4$ and the sides are $6$, $10$, $14$. The area is $\frac12\cdot6\cdot10\sin120^\circ=15\sqrt3$, choice (E).`
+This simplifies to $d^2+2d-24=0$, so $d=4$ and the sides are $6$, $10$, $14$ ({{ref:fig:p-amc23}}). The area is $\frac12\cdot6\cdot10\sin120^\circ=15\sqrt3$, choice (E).
+
+{{fig:p-amc23}}`
     },
     "p-arml14": {
       kind: "practice", slug: "2014-arml-individual-4",
       answer: "10", prompt: "Enter the value.",
-      solution: String.raw`By the {{ref:cor-angle}}, $b\cos C=\frac{a^2+b^2-c^2}{2a}$ and $c\cos B=\frac{a^2+c^2-b^2}{2a}$. Their difference is $\frac{2b^2-2c^2}{2a}=\frac{b^2-c^2}a=\frac{289-169}{12}=10$. No angle is ever found.`
+      solution: String.raw`By the {{ref:cor-angle}}, $b\cos C=\frac{a^2+b^2-c^2}{2a}$ and $c\cos B=\frac{a^2+c^2-b^2}{2a}$ ({{ref:fig:p-arml14}}). Their difference is $\frac{2b^2-2c^2}{2a}=\frac{b^2-c^2}a=\frac{289-169}{12}=10$. No angle is ever found.
+
+{{fig:p-arml14}}`
     },
     "c-ssa": {
       kind: "checkpoint",
       q: String.raw`How many triangles have $A=30^\circ$, $b=AC=10$ and $a=BC=6$?`,
       answer: "2",
-      solution: String.raw`Here $h=b\sin A=5$, and $5<6<10$, so there are two triangles ({{ref:thm-ssa}}). By the law of cosines, $36=100+c^2-10\sqrt3\,c$, whose roots $c=5\sqrt3\pm\sqrt{11}$ are both positive.`
+      solution: String.raw`Here $h=b\sin A=5$, and $5<6<10$, so there are two triangles ({{ref:thm-ssa}}) ({{ref:fig:c-ssa}}). By the law of cosines, $36=100+c^2-10\sqrt3\,c$, whose roots $c=5\sqrt3\pm\sqrt{11}$ are both positive.
+
+{{fig:c-ssa}}`
     },
     "ex-mbmt18": {
       kind: "example", slug: "2018-mbmt-upper-geometry-5",
@@ -693,18 +737,22 @@ The law of sines also works: it gives $\sin A=\frac{12\sqrt2\sin45^\circ}{13}=\f
         String.raw`Where can the $60^\circ$ angle be? Is each placement possible?`
       ],
       answer: "2", prompt: "Enter the number of triangles.",
-      solution: String.raw`Place the $60^\circ$ angle and let $x$ be the third side.
+      solution: String.raw`Place the $60^\circ$ angle and let $x$ be the third side ({{ref:fig:p-hmmt18}}).
 
 - Between the sides $20$ and $17$ (SAS): one triangle, with $x^2=400+289-340=349$.
 - Opposite $20$, between $17$ and $x$: $400=289+x^2-17x$, so $x^2-17x-111=0$, which has one positive root.
 - Opposite $17$, between $20$ and $x$: $289=400+x^2-20x$, so $x^2-20x+111=0$, with discriminant $400-444<0$: no triangle.
 
-A $60^\circ$ angle opposite the third side is the first case. The two triangles found have different third sides ($\sqrt{349}\approx18.7$ and $\frac{17+\sqrt{733}}2\approx22.0$), so there are $2$. By {{ref:thm-ssa}}, the third case fails because $17<20\sin60^\circ$.`
+A $60^\circ$ angle opposite the third side is the first case. The two triangles found have different third sides ($\sqrt{349}\approx18.7$ and $\frac{17+\sqrt{733}}2\approx22.0$), so there are $2$. By {{ref:thm-ssa}}, the third case fails because $17<20\sin60^\circ$.
+
+{{fig:p-hmmt18}}`
     },
     "p-lehigh04": {
       kind: "practice", slug: "2004-lehigh-math-contest-28",
       answer: "2sqrt(6)", prompt: "Enter the difference.",
-      solution: String.raw`The $60^\circ$ angle is between $s_1=10$ and $s_3=x$, so it is opposite $s_2=9$: $81=100+x^2-10x$, that is, $x^2-10x+19=0$. Both roots $5\pm\sqrt6$ are positive (their product $19$ and sum $10$ are positive), so both give triangles, the ambiguous case. They differ by $2\sqrt6$.`
+      solution: String.raw`The $60^\circ$ angle is between $s_1=10$ and $s_3=x$, so it is opposite $s_2=9$: $81=100+x^2-10x$, that is, $x^2-10x+19=0$ ({{ref:fig:p-lehigh04}}). Both roots $5\pm\sqrt6$ are positive (their product $19$ and sum $10$ are positive), so both give triangles, the ambiguous case. They differ by $2\sqrt6$.
+
+{{fig:p-lehigh04}}`
     },
     "ex-heron": {
       kind: "example",
@@ -722,12 +770,16 @@ __Why this triangle.__ The $13$–$14$–$15$ triangle is the most common non-ri
       kind: "checkpoint",
       q: String.raw`Find the area of a triangle with sides $5$, $5$ and $6$.`,
       answer: "12",
-      solution: String.raw`$s=8$ and $K=\sqrt{8\cdot3\cdot3\cdot2}=12$. (Or: the altitude to the base $6$ is $4$, and $\frac12\cdot6\cdot4=12$.)`
+      solution: String.raw`$s=8$ and $K=\sqrt{8\cdot3\cdot3\cdot2}=12$ ({{ref:fig:c-heron}}). (Or: the altitude to the base $6$ is $4$, and $\frac12\cdot6\cdot4=12$.)
+
+{{fig:c-heron}}`
     },
     "p-utah10": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-20",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The altitude to the side $2$ is $\sqrt{16-1}=\sqrt{15}$, so $K=\sqrt{15}$. By the {{ref:cor-abc}}, $R=\frac{4\cdot4\cdot2}{4\sqrt{15}}=\frac8{\sqrt{15}}$ and $R^2=\frac{64}{15}$. The area of the circle is $\frac{64\pi}{15}$, choice (c).`
+      solution: String.raw`The altitude to the side $2$ is $\sqrt{16-1}=\sqrt{15}$, so $K=\sqrt{15}$ ({{ref:fig:p-utah10}}). By the {{ref:cor-abc}}, $R=\frac{4\cdot4\cdot2}{4\sqrt{15}}=\frac8{\sqrt{15}}$ and $R^2=\frac{64}{15}$. The area of the circle is $\frac{64\pi}{15}$, choice (c).
+
+{{fig:p-utah10}}`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-12b-21",
@@ -735,9 +787,11 @@ __Why this triangle.__ The $13$–$14$–$15$ triangle is the most common non-ri
         String.raw`The triangles share the sides $8$ and $9$ and have equal areas. How are the angles between those sides related, and what does that do to the third sides?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__Equal areas.__ Both triangles have sides $8$ and $9$, so equal areas mean equal values of $\sin\theta$ for the angle between them ({{ref:thm-sinarea}}). The triangles are not congruent, so the angles are supplementary, $\theta$ and $180^\circ-\theta$.
+      solution: String.raw`__Equal areas.__ Both triangles have sides $8$ and $9$, so equal areas mean equal values of $\sin\theta$ for the angle between them ({{ref:thm-sinarea}}) ({{ref:fig:p-amc25}}). The triangles are not congruent, so the angles are supplementary, $\theta$ and $180^\circ-\theta$.
 
-__The third sides.__ By the {{ref:thm-loc}}, $x^2=145-144\cos\theta$ and $y^2=145+144\cos\theta$, so $x^2+y^2=290$. The only ways to write $290$ as a sum of two squares of integers are $1+289$ and $121+169$; the first gives the sides $1$ and $17$, which do not form triangles with $8$ and $9$. So the third sides are $11$ and $13$, and their sum is $24$, choice (C).`
+__The third sides.__ By the {{ref:thm-loc}}, $x^2=145-144\cos\theta$ and $y^2=145+144\cos\theta$, so $x^2+y^2=290$. The only ways to write $290$ as a sum of two squares of integers are $1+289$ and $121+169$; the first gives the sides $1$ and $17$, which do not form triangles with $8$ and $9$. So the third sides are $11$ and $13$, and their sum is $24$, choice (C).
+
+{{fig:p-amc25}}`
     },
     "p-cmimc18": {
       kind: "practice", slug: "2018-cmimc-geometry-3",
@@ -752,7 +806,9 @@ $\frac{14}{50}=\frac7{25}$.`
       kind: "checkpoint",
       q: String.raw`A parallelogram has sides $5$ and $7$, and one diagonal is $8$. How long is the other diagonal?`,
       answer: "2sqrt(21)",
-      solution: String.raw`$p^2+q^2=2\cdot25+2\cdot49=148$, so $q^2=148-64=84$ and $q=2\sqrt{21}$.`
+      solution: String.raw`$p^2+q^2=2\cdot25+2\cdot49=148$, so $q^2=148-64=84$ and $q=2\sqrt{21}$ ({{ref:fig:c-para}}).
+
+{{fig:c-para}}`
     },
     "ex-amc24": {
       kind: "example", slug: "2024-amc-12a-19",
@@ -790,21 +846,25 @@ __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$
         String.raw`What are all the angles of the figure? Look at triangle $ATC$.`
       ],
       answer: "291", prompt: "Enter $a+b+c$.",
-      solution: String.raw`__The angles.__ $C=75^\circ$ and the bisector makes $\angle BAT=\angle TAC=30^\circ$. In triangle $ATC$, $\angle ATC=180^\circ-30^\circ-75^\circ=75^\circ=\angle C$, so the triangle is isosceles: $AC=AT=24$.
+      solution: String.raw`__The angles.__ $C=75^\circ$ and the bisector makes $\angle BAT=\angle TAC=30^\circ$ ({{ref:fig:p-aime01}}). In triangle $ATC$, $\angle ATC=180^\circ-30^\circ-75^\circ=75^\circ=\angle C$, so the triangle is isosceles: $AC=AT=24$.
 
 __The side AB.__ In triangle $ABT$, $\angle ATB=105^\circ$, so by the {{ref:thm-los}}
 $$\begin{aligned}AB&=\frac{AT\sin105^\circ}{\sin45^\circ}=24\cdot\frac{\frac{\sqrt6+\sqrt2}4}{\frac{\sqrt2}2}\\&=12\left(\sqrt3+1\right).\end{aligned}$$
 
-__The area.__ $\frac12\cdot AB\cdot AC\sin60^\circ=\frac12\cdot12(\sqrt3+1)\cdot24\cdot\frac{\sqrt3}2=216+72\sqrt3$, so $a+b+c=216+72+3=291$.`
+__The area.__ $\frac12\cdot AB\cdot AC\sin60^\circ=\frac12\cdot12(\sqrt3+1)\cdot24\cdot\frac{\sqrt3}2=216+72\sqrt3$, so $a+b+c=216+72+3=291$.
+
+{{fig:p-aime01}}`
     },
     "p-amc25b": {
       kind: "practice", slug: "2025-amc-10a-23",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The angle B.__ By the {{ref:cor-angle}}, $\cos B=\frac{80^2+45^2-75^2}{2\cdot80\cdot45}=\frac{2800}{7200}=\frac7{18}$.
+      solution: String.raw`__The angle B.__ By the {{ref:cor-angle}}, $\cos B=\frac{80^2+45^2-75^2}{2\cdot80\cdot45}=\frac{2800}{7200}=\frac7{18}$ ({{ref:fig:p-amc25b}}).
 
 __The foot of the altitude.__ The altitude from $C$ meets $AB$ at $H$ with $BH=BC\cos B=45\cdot\frac7{18}=\frac{35}2$.
 
-__Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right angle at $H$ and angle $\frac B2$ at $B$: $BP=\frac{BH}{\cos(B/2)}$. By the half-angle formula, $\cos^2\frac B2=\dfrac{1+\frac7{18}}2=\frac{25}{36}$, so $\cos\frac B2=\frac56$ and $BP=\frac{35}2\cdot\frac65=21$, choice (D).`
+__Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right angle at $H$ and angle $\frac B2$ at $B$: $BP=\frac{BH}{\cos(B/2)}$. By the half-angle formula, $\cos^2\frac B2=\dfrac{1+\frac7{18}}2=\frac{25}{36}$, so $\cos\frac B2=\frac56$ and $BP=\frac{35}2\cdot\frac65=21$, choice (D).
+
+{{fig:p-amc25b}}`
     },
     "ex-aime89": {
       kind: "example", slug: "1989-aime-6",
@@ -822,14 +882,18 @@ __A check.__ At $t=20$, Billie skates $140$: $100^2+160^2-100\cdot160=19600=140^
     "p-umd10": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-13",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $h$ be the height and $d$ the horizontal distance from the second point to the foot of the mountain. Then $h=d\tan\beta=(d+1)\tan\alpha$, so $d=\frac{\tan\alpha}{\tan\beta-\tan\alpha}$ and $h=\frac{\tan\alpha\tan\beta}{\tan\beta-\tan\alpha}$, choice (D). The right triangles were enough here; the law of sines in the oblique triangle formed by the two observation points and the summit gives the same answer with more work.`
+      solution: String.raw`Let $h$ be the height and $d$ the horizontal distance from the second point to the foot of the mountain ({{ref:fig:p-umd10}}). Then $h=d\tan\beta=(d+1)\tan\alpha$, so $d=\frac{\tan\alpha}{\tan\beta-\tan\alpha}$ and $h=\frac{\tan\alpha\tan\beta}{\tan\beta-\tan\alpha}$, choice (D). The right triangles were enough here; the law of sines in the oblique triangle formed by the two observation points and the summit gives the same answer with more work.
+
+{{fig:p-umd10}}`
     },
     "p-amc23b": {
       kind: "practice", slug: "2023-amc-10a-13",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In triangle $ABC$ ($A$ Abdul, $B$ Bharat, $C$ Chiang), the side $AC=48$ is opposite the $60^\circ$ angle at $B$. By the {{ref:thm-los}}, $AB=\frac{48\sin C}{\sin60^\circ}=32\sqrt3\sin C$, which is greatest when $C=90^\circ$: $AB=32\sqrt3$ and $AB^2=3072$, choice (C).
+      solution: String.raw`In triangle $ABC$ ($A$ Abdul, $B$ Bharat, $C$ Chiang), the side $AC=48$ is opposite the $60^\circ$ angle at $B$ ({{ref:fig:p-amc23b}}). By the {{ref:thm-los}}, $AB=\frac{48\sin C}{\sin60^\circ}=32\sqrt3\sin C$, which is greatest when $C=90^\circ$: $AB=32\sqrt3$ and $AB^2=3072$, choice (C).
 
-The law of cosines, $48^2=x^2+y^2-xy$, also works, but maximizing $x$ then needs the discriminant of a quadratic in $y$. A fixed side opposite a fixed angle means a fixed circumcircle, and the longest chord is a diameter.`
+The law of cosines, $48^2=x^2+y^2-xy$, also works, but maximizing $x$ then needs the discriminant of a quadratic in $y$. A fixed side opposite a fixed angle means a fixed circumcircle, and the longest chord is a diameter.
+
+{{fig:p-amc23b}}`
     },
     "ex-altitudes": {
       kind: "example",
@@ -862,14 +926,18 @@ The plain law of sines also works, one triangle at a time, but it needs a length
       kind: "checkpoint",
       q: String.raw`In triangle $ABC$, $AB=6$ and $AC=4$. A segment from $A$ makes angles of $30^\circ$ with $AB$ and $45^\circ$ with $AC$ and meets $BC$ at $D$. Find $\dfrac{BD}{DC}$.`,
       answer: "3sqrt(2)/4",
-      solution: String.raw`By the ratio lemma, $\frac{BD}{DC}=\frac{6\sin30^\circ}{4\sin45^\circ}=\frac3{2\sqrt2}=\frac{3\sqrt2}4$. The segment leans toward $AB$, yet $D$ is slightly nearer $C$ ($BD>DC$): the factor $\frac cb=\frac32$ from the longer side outweighs the factor $\frac{\sin30^\circ}{\sin45^\circ}$ from the lean.`
+      solution: String.raw`By the ratio lemma, $\frac{BD}{DC}=\frac{6\sin30^\circ}{4\sin45^\circ}=\frac3{2\sqrt2}=\frac{3\sqrt2}4$ ({{ref:fig:c-ratio}}). The segment leans toward $AB$, yet $D$ is slightly nearer $C$ ($BD>DC$): the factor $\frac cb=\frac32$ from the longer side outweighs the factor $\frac{\sin30^\circ}{\sin45^\circ}$ from the lean.
+
+{{fig:c-ratio}}`
     },
     "c-chord": {
       kind: "checkpoint",
       q: String.raw`In triangle $ABC$, $BC=6$ and $\angle A=120^\circ$, so $2R=4\sqrt3$. What can be said about the largest possible value of $AB$?`,
       choices: ["It is $4\\sqrt3$, reached when $AB$ is a diameter.", "There is none: $AB$ can be as close to $6$ as we like, but is always less than $6$.", "It is $6$, reached when the triangle is isosceles.", "It is $2\\sqrt3$, reached when the triangle is isosceles."],
       answer: "B",
-      solution: String.raw`$AB=2R\sin C$ with $C<180^\circ-120^\circ=60^\circ$, so $AB<4\sqrt3\sin60^\circ=6$, and $AB$ approaches $6$ as $C\to60^\circ$ (and $B\to0^\circ$, a flat triangle). A diameter would need $C=90^\circ$, impossible beside an obtuse angle. The bound $b\le2R$ is attained only when the fixed angle is acute. (The isosceles triangle has the largest area, with $AB=2\sqrt3$.)`
+      solution: String.raw`$AB=2R\sin C$ with $C<180^\circ-120^\circ=60^\circ$, so $AB<4\sqrt3\sin60^\circ=6$, and $AB$ approaches $6$ as $C\to60^\circ$ (and $B\to0^\circ$, a flat triangle) ({{ref:fig:c-chord}}). A diameter would need $C=90^\circ$, impossible beside an obtuse angle. The bound $b\le2R$ is attained only when the fixed angle is acute. (The isosceles triangle has the largest area, with $AB=2\sqrt3$.)
+
+{{fig:c-chord}}`
     },
     "ex-range": {
       kind: "example",
@@ -885,55 +953,75 @@ So the triangle is obtuse for $6<x<2\sqrt{21}$ and for $2\sqrt{29}<x<14$, acute 
       kind: "practice",
       problem: String.raw`In triangle $ABC$, $BC=6$ and $\angle A=60^\circ$. What is the largest possible area of the triangle?`,
       answer: "9sqrt(3)", prompt: "Enter the area.",
-      solution: String.raw`$A$ lies on a fixed arc through $B$ and $C$. The area is $\frac12\cdot6\cdot h$, and the height $h$ is greatest at the midpoint of the arc, where $AB=AC$; with $\angle A=60^\circ$ the triangle is then equilateral, and the area is $\frac{\sqrt3}4\cdot36=9\sqrt3$. (By the law of cosines, $36=b^2+c^2-bc\ge bc$, so $K=\frac{\sqrt3}4bc\le9\sqrt3$, with equality when $b=c$.)`
+      solution: String.raw`$A$ lies on a fixed arc through $B$ and $C$ ({{ref:fig:p-maxarea}}). The area is $\frac12\cdot6\cdot h$, and the height $h$ is greatest at the midpoint of the arc, where $AB=AC$; with $\angle A=60^\circ$ the triangle is then equilateral, and the area is $\frac{\sqrt3}4\cdot36=9\sqrt3$. (By the law of cosines, $36=b^2+c^2-bc\ge bc$, so $K=\frac{\sqrt3}4bc\le9\sqrt3$, with equality when $b=c$.)
+
+{{fig:p-maxarea}}`
     },
     "c-maxarea": {
       kind: "checkpoint",
       q: String.raw`Two sides of a triangle are $8$ and $9$. What is the largest possible area?`,
       answer: "36",
-      solution: String.raw`$K=\frac12\cdot8\cdot9\sin\theta\le36$, with equality when the angle between them is $90^\circ$.`
+      solution: String.raw`$K=\frac12\cdot8\cdot9\sin\theta\le36$, with equality when the angle between them is $90^\circ$ ({{ref:fig:c-maxarea}}).
+
+{{fig:c-maxarea}}`
     },
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-7",
       answer: "6", prompt: "Enter $x$.",
-      solution: String.raw`__Carry AC.__ The angle $A=18^\circ+30^\circ=48^\circ$. In triangle $APC$, $\angle APC=180^\circ-30^\circ-48^\circ=102^\circ$, so by the {{ref:thm-los}}, $AP=\frac{AC\sin48^\circ}{\sin102^\circ}$. In triangle $ABC$, $\angle C=48^\circ+x$ and $\angle B=84^\circ-x$, so $BC=\frac{AC\sin48^\circ}{\sin(84^\circ-x)}$.
+      solution: String.raw`__Carry AC.__ The angle $A=18^\circ+30^\circ=48^\circ$ ({{ref:fig:p-pumac13}}). In triangle $APC$, $\angle APC=180^\circ-30^\circ-48^\circ=102^\circ$, so by the {{ref:thm-los}}, $AP=\frac{AC\sin48^\circ}{\sin102^\circ}$. In triangle $ABC$, $\angle C=48^\circ+x$ and $\angle B=84^\circ-x$, so $BC=\frac{AC\sin48^\circ}{\sin(84^\circ-x)}$.
 
-__Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^\circ-x=78^\circ$ or $84^\circ-x=102^\circ$; the second gives $x<0$. Hence $x=6$. The triangle has angles $48^\circ$, $78^\circ$, $54^\circ$.`
+__Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^\circ-x=78^\circ$ or $84^\circ-x=102^\circ$; the second gives $x<0$. Hence $x=6$. The triangle has angles $48^\circ$, $78^\circ$, $54^\circ$.
+
+{{fig:p-pumac13}}`
     },
     "r-ahsme72": {
       kind: "practice", slug: "1972-ahsme-14",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac8{\sin45^\circ}=\frac x{\sin30^\circ}$, so $x=\dfrac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$, choice (B).`
+      solution: String.raw`$\frac8{\sin45^\circ}=\frac x{\sin30^\circ}$, so $x=\dfrac{8\cdot\frac12}{\frac{\sqrt2}2}=4\sqrt2$, choice (B) ({{ref:fig:r-ahsme72}}).
+
+{{fig:r-ahsme72}}`
     },
     "r-umd16": {
       kind: "practice", slug: "2016-umd-hsmc-part-i-13",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The angle $BAC$ is between the sides $4$ and $6$, opposite $5$: $\cos A=\frac{16+36-25}{48}=\frac9{16}$. Then $\sin A=\sqrt{1-\frac{81}{256}}=\frac{\sqrt{175}}{16}=\frac{5\sqrt7}{16}$, choice (C).`
+      solution: String.raw`The angle $BAC$ is between the sides $4$ and $6$, opposite $5$: $\cos A=\frac{16+36-25}{48}=\frac9{16}$ ({{ref:fig:r-umd16}}). Then $\sin A=\sqrt{1-\frac{81}{256}}=\frac{\sqrt{175}}{16}=\frac{5\sqrt7}{16}$, choice (C).
+
+{{fig:r-umd16}}`
     },
     "r-smt13": {
       kind: "practice", slug: "2013-smt-general-19",
       answer: "sqrt(13)", prompt: "Enter the length.",
-      solution: String.raw`$3=\frac12\cdot2\cdot3\sin\theta$ forces $\sin\theta=1$: the angle between the two sides is right, and this is the largest area the two sides allow. The third side is $\sqrt{4+9}=\sqrt{13}$.`
+      solution: String.raw`$3=\frac12\cdot2\cdot3\sin\theta$ forces $\sin\theta=1$: the angle between the two sides is right, and this is the largest area the two sides allow ({{ref:fig:r-smt13}}). The third side is $\sqrt{4+9}=\sqrt{13}$.
+
+{{fig:r-smt13}}`
     },
     "r-ahsme80": {
       kind: "practice", slug: "1980-ahsme-9",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Turning $150^\circ$ leaves an angle of $30^\circ$ between the two legs of the walk at the turning point. The law of cosines gives $3=x^2+9-6x\cos30^\circ$, that is, $x^2-3\sqrt3\,x+6=0$, with roots $x=\sqrt3$ and $x=2\sqrt3$. Both are positive and both walks end $\sqrt3$ from the start, so $x$ is not determined, choice (E). This is the ambiguous case in disguise: the data are the angle, the side $3$ next to it and the side $\sqrt3$ opposite it.`
+      solution: String.raw`Turning $150^\circ$ leaves an angle of $30^\circ$ between the two legs of the walk at the turning point ({{ref:fig:r-ahsme80}}). The law of cosines gives $3=x^2+9-6x\cos30^\circ$, that is, $x^2-3\sqrt3\,x+6=0$, with roots $x=\sqrt3$ and $x=2\sqrt3$. Both are positive and both walks end $\sqrt3$ from the start, so $x$ is not determined, choice (E). This is the ambiguous case in disguise: the data are the angle, the side $3$ next to it and the side $\sqrt3$ opposite it.
+
+{{fig:r-ahsme80}}`
     },
     "r-amc21": {
       kind: "practice", slug: "2021-fall-amc-12b-9",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In an equilateral triangle the incenter $O$ is also the circumcenter, and $\angle AOC=120^\circ$. The circle through $A$, $O$, $C$ is the circumcircle of triangle $AOC$, whose side $AC=6$ is opposite the $120^\circ$ angle: its diameter is $\frac6{\sin120^\circ}=4\sqrt3$. The radius is $2\sqrt3$ and the area $12\pi$, choice (B).`
+      solution: String.raw`In an equilateral triangle the incenter $O$ is also the circumcenter, and $\angle AOC=120^\circ$ ({{ref:fig:r-amc21}}). The circle through $A$, $O$, $C$ is the circumcircle of triangle $AOC$, whose side $AC=6$ is opposite the $120^\circ$ angle: its diameter is $\frac6{\sin120^\circ}=4\sqrt3$. The radius is $2\sqrt3$ and the area $12\pi$, choice (B).
+
+{{fig:r-amc21}}`
     },
     "r-amc04": {
       kind: "practice", slug: "2004-amc-10b-22",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The triangle is right-angled ($25+144=169$). Its circumcenter is the midpoint of the hypotenuse, and its inradius is $r=\frac Ks=\frac{30}{15}=2$. Put the right angle at the origin and the legs $12$ and $5$ on the axes: the incenter is $(2,2)$ and the circumcenter is $\left(6,\frac52\right)$. The distance is $\sqrt{16+\frac14}=\frac{\sqrt{65}}2$, choice (D).`
+      solution: String.raw`The triangle is right-angled ($25+144=169$) ({{ref:fig:r-amc04}}). Its circumcenter is the midpoint of the hypotenuse, and its inradius is $r=\frac Ks=\frac{30}{15}=2$. Put the right angle at the origin and the legs $12$ and $5$ on the axes: the incenter is $(2,2)$ and the circumcenter is $\left(6,\frac52\right)$. The distance is $\sqrt{16+\frac14}=\frac{\sqrt{65}}2$, choice (D).
+
+{{fig:r-amc04}}`
     },
     "r-ahsme68": {
       kind: "practice", slug: "1968-ahsme-12",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sides are $\frac52$ times $3$, $4$, $5$, so the triangle is right-angled and the hypotenuse $12\frac12$ is a diameter: the radius is $\frac{25}4$, choice (C). Testing the largest angle first ($a^2$ against $b^2+c^2$) is always the quickest check.`
+      solution: String.raw`The sides are $\frac52$ times $3$, $4$, $5$, so the triangle is right-angled and the hypotenuse $12\frac12$ is a diameter: the radius is $\frac{25}4$, choice (C) ({{ref:fig:r-ahsme68}}). Testing the largest angle first ($a^2$ against $b^2+c^2$) is always the quickest check.
+
+{{fig:r-ahsme68}}`
     },
     "r-umd13": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-23",
@@ -955,14 +1043,18 @@ __Equate.__ $AP=BC$ gives $\sin(84^\circ-x)=\sin102^\circ=\sin78^\circ$. So $84^
       answer: "sqrt(6)/2", prompt: "Enter the length.",
       solution: String.raw`Split $[ABC]$ along $AD$, using the sine area formula three times:
 $$\begin{gathered}\tfrac12\sqrt2\cdot AD\sin30^\circ+\tfrac12\sqrt3\cdot AD\sin45^\circ\\=\tfrac12\sqrt2\cdot\sqrt3\sin75^\circ.\end{gathered}$$
-The left side is $\frac12AD\cdot\frac{\sqrt2+\sqrt6}2$ and the right side is $\frac12\sqrt6\cdot\frac{\sqrt6+\sqrt2}4$, so $AD=\frac{\sqrt6}2$. No side of the triangle is needed beyond the two given.`
+The left side is $\frac12AD\cdot\frac{\sqrt2+\sqrt6}2$ and the right side is $\frac12\sqrt6\cdot\frac{\sqrt6+\sqrt2}4$, so $AD=\frac{\sqrt6}2$ ({{ref:fig:r-hmmt13}}). No side of the triangle is needed beyond the two given.
+
+{{fig:r-hmmt13}}`
     },
     "r-smt18": {
       kind: "practice", slug: "2018-smt-general-20",
       answer: "2", prompt: "Enter the length.",
-      solution: String.raw`__Triangle ABD.__ By the law of cosines, $AD^2=2+\left(1+\sqrt3\right)^2-2\sqrt2\left(1+\sqrt3\right)\cdot\frac{\sqrt2}2=2+4+2\sqrt3-2-2\sqrt3=4$, so $AD=2$. By the law of sines, $\sin\angle ADB=\frac{\sqrt2\sin45^\circ}2=\frac12$, and the angle is acute (it is opposite the shortest side $AB$), so $\angle ADB=30^\circ$.
+      solution: String.raw`__Triangle ABD.__ By the law of cosines, $AD^2=2+\left(1+\sqrt3\right)^2-2\sqrt2\left(1+\sqrt3\right)\cdot\frac{\sqrt2}2=2+4+2\sqrt3-2-2\sqrt3=4$, so $AD=2$ ({{ref:fig:r-smt18}}). By the law of sines, $\sin\angle ADB=\frac{\sqrt2\sin45^\circ}2=\frac12$, and the angle is acute (it is opposite the shortest side $AB$), so $\angle ADB=30^\circ$.
 
-__Triangle ADC.__ The quadrilateral is convex, so $A$ and $C$ are on opposite sides of $BD$ and $\angle ADC=30^\circ+30^\circ=60^\circ$. With $DA=DC=2$, triangle $ADC$ is equilateral and $AC=2$.`
+__Triangle ADC.__ The quadrilateral is convex, so $A$ and $C$ are on opposite sides of $BD$ and $\angle ADC=30^\circ+30^\circ=60^\circ$. With $DA=DC=2$, triangle $ADC$ is equilateral and $AC=2$.
+
+{{fig:r-smt18}}`
     },
     "r-amc19": {
       kind: "practice", slug: "2019-amc-12a-19",
@@ -972,9 +1064,11 @@ __Triangle ADC.__ The quadrilateral is convex, so $A$ and $C$ are on opposite si
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Prove the projection formula: in every triangle $ABC$, $a=b\cos C+c\cos B$.`,
-      solution: String.raw`__By the law of cosines.__ $b\cos C=\frac{a^2+b^2-c^2}{2a}$ and $c\cos B=\frac{a^2+c^2-b^2}{2a}$; their sum is $\frac{2a^2}{2a}=a$.
+      solution: String.raw`__By the law of cosines.__ $b\cos C=\frac{a^2+b^2-c^2}{2a}$ and $c\cos B=\frac{a^2+c^2-b^2}{2a}$; their sum is $\frac{2a^2}{2a}=a$ ({{ref:fig:r-proof}}).
 
-__Geometrically.__ Let $H$ be the foot of the perpendicular from $A$ to line $BC$. If $B$ and $C$ are acute, $H$ lies on segment $BC$, with $BH=c\cos B$ and $HC=b\cos C$, which add to $a$. If $B$ is obtuse, $H$ lies beyond $B$, $HC=b\cos C$ and $HB=c\cos(180^\circ-B)=-c\cos B$, so $a=HC-HB=b\cos C+c\cos B$ again; the case of $C$ obtuse is the same, and a right angle makes one term zero. The formula says the side $a$ is the sum of the shadows of $b$ and $c$ on it.`
+__Geometrically.__ Let $H$ be the foot of the perpendicular from $A$ to line $BC$. If $B$ and $C$ are acute, $H$ lies on segment $BC$, with $BH=c\cos B$ and $HC=b\cos C$, which add to $a$. If $B$ is obtuse, $H$ lies beyond $B$, $HC=b\cos C$ and $HB=c\cos(180^\circ-B)=-c\cos B$, so $a=HC-HB=b\cos C+c\cos B$ again; the case of $C$ obtuse is the same, and a right angle makes one term zero. The formula says the side $a$ is the sum of the shadows of $b$ and $c$ on it.
+
+{{fig:r-proof}}`
     },
     "ch-chmmc12": {
       kind: "practice", slug: "2012-chmmc-fall-individual-12",
@@ -998,11 +1092,13 @@ __Why the answer is unique.__ The positive solution is unique because the point 
         String.raw`The side $AD$ belongs to both triangles. How are the angles opposite it related, given the right angle where the diagonals cross?`
       ],
       answer: "400", prompt: "Enter the area.",
-      solution: String.raw`__One side, two circles.__ Let the diagonals meet at $O$, at right angles, and let $\beta=\angle ABD$. The side $AD$ is a side of both triangles. In triangle $ABD$ it is opposite $\angle ABD=\beta$; in triangle $ACD$ it is opposite $\angle ACD$, and $\angle ACD=\angle OCD=90^\circ-\angle ODC=90^\circ-\beta$ (the right triangle $OCD$, with $\angle ODC=\angle OBA=\beta$ by symmetry). By the extended law of sines,
+      solution: String.raw`__One side, two circles.__ Let the diagonals meet at $O$, at right angles, and let $\beta=\angle ABD$ ({{ref:fig:ch-aime03}}). The side $AD$ is a side of both triangles. In triangle $ABD$ it is opposite $\angle ABD=\beta$; in triangle $ACD$ it is opposite $\angle ACD$, and $\angle ACD=\angle OCD=90^\circ-\angle ODC=90^\circ-\beta$ (the right triangle $OCD$, with $\angle ODC=\angle OBA=\beta$ by symmetry). By the extended law of sines,
 $$AD=25\sin\beta=50\cos\beta,$$
 so $\tan\beta=2$.
 
-__The rhombus.__ Then $\sin\beta=\frac2{\sqrt5}$ and $AD=10\sqrt5$. In the right triangle $OAB$ with angle $\beta$ at $B$, $OA=AB\sin\beta=20$ and $OB=AB\cos\beta=10$. The area is $\frac12\cdot40\cdot20=400$.`
+__The rhombus.__ Then $\sin\beta=\frac2{\sqrt5}$ and $AD=10\sqrt5$. In the right triangle $OAB$ with angle $\beta$ at $B$, $OA=AB\sin\beta=20$ and $OB=AB\cos\beta=10$. The area is $\frac12\cdot40\cdot20=400$.
+
+{{fig:ch-aime03}}`
     },
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-7",
@@ -1038,11 +1134,13 @@ __The straight line.__ $AB+BC\ge AC=\sqrt{3^2+10^2}=\sqrt{109}$, with equality w
         String.raw`For a given area, how many angles between the sides $4$ and $10$ are possible? Which of the resulting triangles are obtuse?`
       ],
       answer: "736", prompt: "Enter $a^2+b^2$.",
-      solution: String.raw`__Two candidates for each area.__ A triangle with sides $4$ and $10$ and the angle $\theta$ between them has area $20\sin\theta$. For $0<s<20$, the area $s$ comes from two angles, $\theta_1$ acute and $\theta_2=180^\circ-\theta_1$, which give non-congruent triangles; for $s=20$ only the right angle, which is not obtuse.
+      solution: String.raw`__Two candidates for each area.__ A triangle with sides $4$ and $10$ and the angle $\theta$ between them has area $20\sin\theta$ ({{ref:fig:ch-aime21}}). For $0<s<20$, the area $s$ comes from two angles, $\theta_1$ acute and $\theta_2=180^\circ-\theta_1$, which give non-congruent triangles; for $s=20$ only the right angle, which is not obtuse.
 
 __Which are obtuse.__ The triangle with $\theta_2$ is obtuse. The one with $\theta_1$ has third side $c$ with $c^2=116-80\cos\theta_1$; its largest angle is opposite $10$ or $c$, and the angle opposite $c$ is $\theta_1$, acute. So it is obtuse exactly when $100>16+c^2$, that is, $c^2<84$, $\cos\theta_1>\frac25$, or $\sin\theta_1<\frac{\sqrt{21}}5$, which is $s<4\sqrt{21}$.
 
-__The interval.__ So $\tau(s)$ has two non-congruent triangles for $s<4\sqrt{21}$, exactly one for $4\sqrt{21}\le s<20$ (at $s=4\sqrt{21}$ the first is right-angled), and none for $s\ge20$. Hence $[a,b)=\left[4\sqrt{21},20\right)$ and $a^2+b^2=336+400=736$.`
+__The interval.__ So $\tau(s)$ has two non-congruent triangles for $s<4\sqrt{21}$, exactly one for $4\sqrt{21}\le s<20$ (at $s=4\sqrt{21}$ the first is right-angled), and none for $s\ge20$. Hence $[a,b)=\left[4\sqrt{21},20\right)$ and $a^2+b^2=336+400=736$.
+
+{{fig:ch-aime21}}`
     },
     "ch-amc10": {
       kind: "practice", slug: "2010-amc-12b-22",
@@ -1050,9 +1148,11 @@ __The interval.__ So $\tau(s)$ has two non-congruent triangles for $s<4\sqrt{21}
         String.raw`$BD$ lies in triangles $ABD$ and $CBD$. How are the angles at $A$ and $C$ related, and what does the given condition do to the two expressions for $BD^2$?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The diagonal.__ Write $AB=a$, $BC=b$, $CD=c$, $DA=d$, with $bc=ad=p$. The angles at $A$ and $C$ are supplementary, so the law of cosines on $BD$ from both sides gives $BD^2=a^2+d^2-2p\cos A$ and $BD^2=b^2+c^2+2p\cos A$. Adding, $BD^2=\frac{a^2+b^2+c^2+d^2}2$.
+      solution: String.raw`__The diagonal.__ Write $AB=a$, $BC=b$, $CD=c$, $DA=d$, with $bc=ad=p$ ({{ref:fig:ch-amc10}}). The angles at $A$ and $C$ are supplementary, so the law of cosines on $BD$ from both sides gives $BD^2=a^2+d^2-2p\cos A$ and $BD^2=b^2+c^2+2p\cos A$. Adding, $BD^2=\frac{a^2+b^2+c^2+d^2}2$.
 
-__The largest sum of squares.__ We want distinct integers below $15$ with $ad=bc$. Neither $13$ nor $11$ can be used: a prime above $7$ dividing one product must divide a factor of the other, which would be the same number. If $14$ is used, with partner $x$ in its product, then $14x=yz$ and $7$ divides $y$ or $z$; the only other multiple of $7$ below $15$ is $7$, so $z=7$ and $y=2x$. With $y=12$, $x=6$ and the sum is $196+144+49+36=425$; an even $y\le10$ gives at most $196+100+49+25=370$. Without $14$, $13$ and $11$, the sum is at most $12^2+10^2+9^2+8^2=389$. So the maximum is $425$, with sides $14$, $12$, $7$, $6$ (these satisfy each side less than the sum of the others, so the cyclic quadrilateral exists), and $BD=\sqrt{\frac{425}2}$, choice (D).`
+__The largest sum of squares.__ We want distinct integers below $15$ with $ad=bc$. Neither $13$ nor $11$ can be used: a prime above $7$ dividing one product must divide a factor of the other, which would be the same number. If $14$ is used, with partner $x$ in its product, then $14x=yz$ and $7$ divides $y$ or $z$; the only other multiple of $7$ below $15$ is $7$, so $z=7$ and $y=2x$. With $y=12$, $x=6$ and the sum is $196+144+49+36=425$; an even $y\le10$ gives at most $196+100+49+25=370$. Without $14$, $13$ and $11$, the sum is at most $12^2+10^2+9^2+8^2=389$. So the maximum is $425$, with sides $14$, $12$, $7$, $6$ (these satisfy each side less than the sum of the others, so the cyclic quadrilateral exists), and $BD=\sqrt{\frac{425}2}$, choice (D).
+
+{{fig:ch-amc10}}`
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-geometry-7",
@@ -1060,9 +1160,11 @@ __The largest sum of squares.__ We want distinct integers below $15$ with $ad=bc
         String.raw`Look at triangle $ABB'$. What are the segments $AO$ and $B'M$ in it?`
       ],
       answer: "65/12", prompt: "Enter the length.",
-      solution: String.raw`__The hidden triangle.__ $O$ is the midpoint of $BB'$ and $M$ is the midpoint of $AB$. In triangle $ABB'$, both $AO$ and $B'M$ are medians, so $X$ is its centroid and $AX=\frac23AO=\frac23R$.
+      solution: String.raw`__The hidden triangle.__ $O$ is the midpoint of $BB'$ and $M$ is the midpoint of $AB$ ({{ref:fig:ch-hmmt14}}). In triangle $ABB'$, both $AO$ and $B'M$ are medians, so $X$ is its centroid and $AX=\frac23AO=\frac23R$.
 
-__The circumradius.__ For the $13$–$14$–$15$ triangle, $K=84$ and $R=\frac{13\cdot14\cdot15}{4\cdot84}=\frac{65}8$. So $AX=\frac23\cdot\frac{65}8=\frac{65}{12}$. The side lengths matter only through $R$.`
+__The circumradius.__ For the $13$–$14$–$15$ triangle, $K=84$ and $R=\frac{13\cdot14\cdot15}{4\cdot84}=\frac{65}8$. So $AX=\frac23\cdot\frac{65}8=\frac{65}{12}$. The side lengths matter only through $R$.
+
+{{fig:ch-hmmt14}}`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme72", "r-umd16", "r-smt13", "r-ahsme80", "r-amc21", "r-amc04", "r-ahsme68", "r-umd13", "r-amc09", "r-amc14", "r-hmmt13", "r-smt18", "r-amc19", "r-proof"] },
