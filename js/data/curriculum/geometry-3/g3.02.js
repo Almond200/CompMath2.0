@@ -1123,5 +1123,6 @@ so $AK=26/5$. The power of $K$ gives $AK\cdot KP=BK\cdot KC=324/25$, so $KP=162/
     }
   },
   review: { title: "Review Problems", items: ["r-sign", "r-right", "r-angle", "r-nest", "r-short", "r-four", "r-moving", "r-altfoot", "r-alt", "r-origin", "r-edge", "r-sum", "r-touch", "r-trap", "r-cancel", "r-median", "r-mef", "r-centers"] },
-  challenge: { title: "Challenge Problems", items: ["h-equal", "h-union", "h-bmt", "h-strip", "h-cut", "h-trisect", "h-two", "h-aime"] }
+  challenge: { title: "Challenge Problems", items: ["h-equal", "h-union", "h-bmt", "h-strip", "h-cut", "h-trisect", "h-two", "h-aime"] },
+  marks: { hard: ["p-hmmt"] }
 };

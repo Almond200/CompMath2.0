@@ -738,5 +738,6 @@ __The target.__ $s^3-3ps=\frac{125}2-45=\frac{35}2$ and $p^3=54$, so the value i
     }
   },
   review: { title: "Review Problems", items: ["r-amc13", "r-ahsme87", "r-amc15", "r-smt19", "r-hmmt10", "r-cmimc21b", "r-hmmt05", "r-own-cyc", "r-lehigh06", "r-amc12", "r-bmt25", "r-smt18"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt25n", "h-umd24", "h-cmimc17", "h-smt23", "h-smt12", "h-aime15"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt25n", "h-umd24", "h-cmimc17", "h-smt23", "h-smt12", "h-aime15"] },
+  marks: { hard: ["h-aime15"] }
 };

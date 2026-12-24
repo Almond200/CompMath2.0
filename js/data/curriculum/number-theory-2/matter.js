@@ -86,14 +86,14 @@ Almost every statement in this book can be tested on small numbers by hand. Do i
 
 A few problems ask for a proof instead of a number. They have a box for your argument, and their solution can be opened once something is written. Most solutions in the book are short proofs as well: each says why its answer is right, not only how it was found.
 
-### The marks beside a problem
+### The symbols beside a problem
 
-Some problems have one or two stars after their number. Click or tap the stars to see what they mean.
+Some problems have a symbol after their number. Click or tap it to see what it means.
 
-- __One star:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
-- __Two stars:__ a very hard problem. Take your time, and come back another day if you need to.
+- {{mark:hard}} __Hard:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- {{mark:veryHard}} __Very hard:__ one of the hardest problems in this book. Take your time, and come back another day if you need to.
 
-Stars stand on Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a star can still take some work. The first volumes also flag the essential problems of their long practice sets. The sets in this book are short enough to do whole.
+Hard and very hard problems occur among the Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a symbol can still take some work.
 
 ### Hints
 

@@ -869,5 +869,6 @@ This lies between $0$ and $UW$. Therefore $PQ^2=4(36-UH^2)=130$. Since $2<\sqrt{
     }
   },
   review: { title: "Review Problems", items: ["r-perimeter","r-square","r-corner","r-extend","r-project","r-medians","r-cross","r-trapezoid","r-pair","r-three","r-units","r-oblique","r-altitudes"] },
-  challenge: { title: "Challenge Problems", items: ["h-products","h-second","h-squares","h-isosceles","h-third","h-chords"] }
+  challenge: { title: "Challenge Problems", items: ["h-products","h-second","h-squares","h-isosceles","h-third","h-chords"] },
+  marks: { hard: ["p-ten", "p-tracks", "p-threshold"] }
 };

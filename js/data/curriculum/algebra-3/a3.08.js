@@ -767,5 +767,6 @@ $$a+b+c=\boxed{\frac9{\sqrt{23}}}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-aime84", "r-ahsme79", "r-duke12", "r-ahsme80", "r-umd17", "r-bmt22"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac18", "h-smt12", "h-hmmt25", "h-aime22"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac18", "h-smt12", "h-hmmt25", "h-aime22"] },
+  marks: { hard: ["p-bmt13", "p-aime19ii", "p-aime15", "h-smt12"], veryHard: ["h-aime22"] }
 };

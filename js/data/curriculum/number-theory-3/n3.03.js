@@ -1061,5 +1061,6 @@ __The second.__ $a_{11}^3\mid a_{m'}$ needs $m'-k+1\ge3(12-k)$, that is $m'\ge35
     }
   },
   review: { title: "Review Problems", items: ["r-gcd", "r-order", "r-last", "r-row", "r-arml12", "r-ahsme98", "r-amc10"] },
-  challenge: { title: "Challenge Problems", items: ["h-two", "h-cmimc21", "h-aime20", "h-cmimc17", "h-smt23", "h-aime25", "h-pumac21"] }
+  challenge: { title: "Challenge Problems", items: ["h-two", "h-cmimc21", "h-aime20", "h-cmimc17", "h-smt23", "h-aime25", "h-pumac21"] },
+  marks: { hard: ["h-aime20", "h-cmimc17"], veryHard: ["h-aime25", "h-pumac21"] }
 };

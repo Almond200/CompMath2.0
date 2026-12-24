@@ -808,5 +808,6 @@ Then $a_{10}=2^{10}\sin2\alpha=1024\cdot\frac{24}{25}=983.04$, so the greatest i
     }
   },
   review: { title: "Review Problems", items: ["r-own-fib", "r-own-norm", "r-own-period", "r-ahsme77", "r-bmt20", "r-lehigh08"] },
-  challenge: { title: "Challenge Problems", items: ["h-chmmc21", "h-lehigh16", "h-aime09a", "h-aime09b"] }
+  challenge: { title: "Challenge Problems", items: ["h-chmmc21", "h-lehigh16", "h-aime09a", "h-aime09b"] },
+  marks: { hard: ["h-aime09a"], veryHard: ["h-aime09b"] }
 };

@@ -697,5 +697,6 @@ __The minimum.__ The exponents $0,73,\dots,1971$ (there are $28$) carry $S_0\ge2
     }
   },
   review: { title: "Review Problems", items: ["r-sub7", "r-filter3", "r-lucas3", "r-parts3", "r-pumac23", "r-cmimc18"] },
-  challenge: { title: "Challenge Problems", items: ["h-subsets7", "h-pumac15", "h-hmmt14"] }
+  challenge: { title: "Challenge Problems", items: ["h-subsets7", "h-pumac15", "h-hmmt14"] },
+  marks: { hard: ["r-cmimc18"], veryHard: ["h-hmmt14"] }
 };

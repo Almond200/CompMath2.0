@@ -1417,5 +1417,6 @@ At $F$ the unit vectors toward $B$ and $E$ cancel, and those toward $A$, $C$, $D
     }
   },
   review: { title: "Review Problems", items: ["r-smt20", "r-713", "r-hmmt11", "r-amc23", "r-ahsme50", "r-five", "r-ahsme95", "r-max", "r-clipped", "r-smt13", "r-trisq", "r-smt11g", "r-cmimc18", "r-boxmin"] },
-  challenge: { title: "Challenge Problems", items: ["h-cmimc21", "h-weight", "h-hmmt23n", "h-bmt18", "h-aime05", "h-smt11", "h-aime25"] }
+  challenge: { title: "Challenge Problems", items: ["h-cmimc21", "h-weight", "h-hmmt23n", "h-bmt18", "h-aime05", "h-smt11", "h-aime25"] },
+  marks: { hard: ["r-boxmin", "h-weight", "h-aime05"], veryHard: ["h-smt11", "h-aime25"] }
 };

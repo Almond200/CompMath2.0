@@ -659,5 +659,6 @@ $$989\cdot991\cdot993\cdot995\equiv\boxed{465}\pmod{1000}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-caps", "r-part", "r-wall", "r-aime90", "r-amc08", "r-aime19", "r-aime08"] },
-  challenge: { title: "Challenge Problems", items: ["h-wall", "h-gimy", "h-aime09", "h-hmmt09"] }
+  challenge: { title: "Challenge Problems", items: ["h-wall", "h-gimy", "h-aime09", "h-hmmt09"] },
+  marks: { hard: ["r-aime08", "h-aime09", "h-hmmt09"] }
 };

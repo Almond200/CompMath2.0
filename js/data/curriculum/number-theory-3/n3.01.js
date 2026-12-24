@@ -938,5 +938,6 @@ __Count.__ Each block of six consecutive integers has two that are prime to $6$,
     }
   },
   review: { title: "Review Problems", items: ["r-gcd", "r-sq144", "r-recon2", "r-amc07", "r-pumac10", "r-aime08", "r-aime14", "r-aime12", "r-aime21"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac16", "h-pumac23", "h-hmmt26", "h-aime23", "h-aime12"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac16", "h-pumac23", "h-hmmt26", "h-aime23", "h-aime12"] },
+  marks: { hard: ["r-aime21", "h-pumac23"], veryHard: ["h-aime23", "h-aime12"] }
 };

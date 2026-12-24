@@ -79,6 +79,15 @@ Items are numbered through the chapter by kind: "Example 7.4" is the fourth Exam
 
 Most solutions in this book end with a count or an extreme, and most wrong answers in this subject are off by a boundary case: a solution with $x=y$ counted twice or not at all, a residue class that is empty, an exponent below the onset of a cycle, a point on the line when the inequality is strict. The solutions name such cases when they arise. When you check your own work, test the smallest cases by hand: compute the powers, list the residues, run the search for small parameters. A formula that disagrees with a small case is wrong, however reasonable its derivation looked.
 
+### The symbols beside a problem
+
+Some problems have a symbol after their number. Click or tap it to see what it means.
+
+- {{mark:hard}} __Hard:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- {{mark:veryHard}} __Very hard:__ one of the hardest problems in this book. Take your time, and come back another day if you need to.
+
+Hard and very hard problems occur among the Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a symbol can still take some work.
+
 ### Hints
 
 A few of the hardest Practice, Review and Challenge Problems have one or two hints, each behind a line reading Hint. A hint is a question or a pointer, never a step of the solution. Open one only after a real attempt, and the second only if the first was not enough. Examples and Checkpoints never have hints.

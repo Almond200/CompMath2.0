@@ -88,15 +88,15 @@ Many answers here are lists: all primes, all pairs, all remainders. So there are
 
 The practice sets are long, because the methods come in many variants. You need not finish a set before going on. In a set of twelve problems or more, five to eight are marked with a flag. They are the essential ones: they rise in difficulty and show the main kinds of problem in the section. Do these on your first pass, go to the next section, and come back later for the rest. Problems that you meet again after a week teach more than ten of a kind in a row.
 
-### The marks beside a problem
+### The symbols beside a problem
 
-Some problems have one or two small marks after their number. Click or tap a mark to see what it means.
+Some problems have a symbol after their number. Click or tap it to see what it means.
 
-- __A flag:__ an essential problem of a long practice set. Do it on your first pass.
-- __One star:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
-- __Two stars:__ a very hard problem. Take your time, and come back another day if you need to.
+- {{mark:essential}} __Essential:__ a problem to do on your first pass through a long practice set.
+- {{mark:hard}} __Hard:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- {{mark:veryHard}} __Very hard:__ one of the hardest problems in this book. Take your time, and come back another day if you need to.
 
-Stars stand on Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a star can still take some work.
+Hard and very hard problems occur among the Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a symbol can still take some work.
 
 ### Hints
 

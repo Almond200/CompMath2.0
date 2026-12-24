@@ -1033,5 +1033,6 @@ __Pairs on the plane.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\fr
     }
   },
   review: { title: "Review Problems", items: ["r-cop", "r-lcm", "r-odd63", "r-armlloc", "r-aime25", "r-amc16", "r-aime19ii", "r-aime19i", "r-aime26", "r-aime16"] },
-  challenge: { title: "Challenge Problems", items: ["h-duke12", "h-cmimc19", "h-pumac25", "h-cmimc18", "h-aime06", "h-cmimc16", "h-hmmt23"] }
+  challenge: { title: "Challenge Problems", items: ["h-duke12", "h-cmimc19", "h-pumac25", "h-cmimc18", "h-aime06", "h-cmimc16", "h-hmmt23"] },
+  marks: { hard: ["p-bmt17", "r-aime16", "h-pumac25", "h-aime06"], veryHard: ["h-hmmt23"] }
 };

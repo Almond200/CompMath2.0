@@ -930,5 +930,6 @@ __Evaluate.__ For $s=5\pm\sqrt{17}$ this is $\dfrac{44\pm12\sqrt{17}}{1\pm\sqrt{
     }
   },
   review: { title: "Review Problems", items: ["r-own-weight", "r-own-clear", "r-own-shift", "r-hmmt04", "r-aime18", "r-aime97"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac25", "h-aime07", "h-hmmt16", "h-hmmt21", "h-hmmt13"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac25", "h-aime07", "h-hmmt16", "h-hmmt21", "h-hmmt13"] },
+  marks: { hard: ["p-hmmt11", "p-aime15", "p-aime01", "p-aime06", "h-hmmt16"], veryHard: ["p-hmmt10", "h-hmmt21", "h-hmmt13"] }
 };

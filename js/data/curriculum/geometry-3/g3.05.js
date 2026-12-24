@@ -1091,5 +1091,6 @@ $$\begin{aligned}bc\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2&=\frac{(s-a)(s-b)(s-c
 
   },
   review: { title: "Review Problems", items: ["r-radius","r-sign","r-tsub","r-close","r-feasible","r-amc03","r-aime06","r-amc12","r-amc24","r-aime87","r-ahsme85","r-aime24","r-amc13b","r-amc21"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime13","h-aime00","h-aime03","h-aime25","h-aime18"] }
+  challenge: { title: "Challenge Problems", items: ["h-aime13","h-aime00","h-aime03","h-aime25","h-aime18"] },
+  marks: { hard: ["h-aime03", "h-aime25"], veryHard: ["h-aime18"] }
 };

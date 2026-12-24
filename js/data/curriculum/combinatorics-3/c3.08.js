@@ -645,5 +645,6 @@ In all $14+2+6=\boxed{22}$ lists.`
     }
   },
   review: { title: "Review Problems", items: ["r-c5", "r-mantel", "r-paths", "r-path5", "r-hmmt24"] },
-  challenge: { title: "Challenge Problems", items: ["h-cmimc6", "h-hmmt09"] }
+  challenge: { title: "Challenge Problems", items: ["h-cmimc6", "h-hmmt09"] },
+  marks: { hard: ["p-goodman", "h-scores6", "r-hmmt24"] }
 };

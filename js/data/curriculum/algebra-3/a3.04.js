@@ -885,5 +885,6 @@ __Attained.__ At $x=y=\frac23$ the quantities are $\frac49$, $\frac19$, $\frac49
     }
   },
   review: { title: "Review Problems", items: ["r-own-support", "r-own-disc", "r-amc10", "r-own-int", "r-umd07", "r-own-range", "r-pumac18", "r-lehigh16"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt13", "h-hmmt14", "h-arml14", "h-cmimc17", "h-hmmt99"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt13", "h-hmmt14", "h-arml14", "h-cmimc17", "h-hmmt99"] },
+  marks: { hard: ["h-arml14", "h-cmimc17"], veryHard: ["h-hmmt99"] }
 };

@@ -1168,5 +1168,6 @@ So $S=\{5,6,\dots,280\}$, and the answer is $5+280=285$.
     }
   },
   review: { title: "Review Problems", items: ["r-rot", "r-chord", "r-pole", "r-cross", "r-family", "r-hmmt14", "r-ahsme98", "r-ahsme86", "r-ahsme83", "r-amc21", "r-hmmt09", "r-lehigh15"] },
-  challenge: { title: "Challenge Problems", items: ["h-bmt13", "h-aime22", "h-aime07", "h-hmmt15", "h-aime21"] }
+  challenge: { title: "Challenge Problems", items: ["h-bmt13", "h-aime22", "h-aime07", "h-hmmt15", "h-aime21"] },
+  marks: { hard: ["p-area", "h-bmt13"], veryHard: ["h-hmmt15", "h-aime21"] }
 };

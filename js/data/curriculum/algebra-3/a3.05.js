@@ -793,5 +793,6 @@ __The answer.__ $P(1)=21c=1$, so $c=\frac1{21}$ and $P(-1)=\frac1{21}(-1)(1)(5)=
     }
   },
   review: { title: "Review Problems", items: ["r-own-sum", "r-own-mob", "r-own-inv", "r-pumac19a", "r-amc11a", "r-bmt17"] },
-  challenge: { title: "Challenge Problems", items: ["h-amc24", "h-aime20", "h-aime25", "h-aime18", "h-hmmt03"] }
+  challenge: { title: "Challenge Problems", items: ["h-amc24", "h-aime20", "h-aime25", "h-aime18", "h-hmmt03"] },
+  marks: { hard: ["h-aime20", "h-aime25"], veryHard: ["h-hmmt03"] }
 };

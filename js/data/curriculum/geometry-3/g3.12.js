@@ -1225,5 +1225,6 @@ __A box with this section.__ The box with half-edges $\sqrt{600}$, $\sqrt{1900}$
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme99", "r-aime26", "r-smt11", "r-bmt25", "r-hmmt05", "r-aime15", "r-cmimc18", "r-smt18", "r-aime22", "r-aime25", "r-aime03", "r-aime01", "r-aime13", "r-aime08"] },
-  challenge: { title: "Challenge Problems", items: ["h-bmt14", "h-hmmt17", "h-bmt24", "h-conic", "h-hmmt11", "h-hmmt23", "h-hmmt25"] }
+  challenge: { title: "Challenge Problems", items: ["h-bmt14", "h-hmmt17", "h-bmt24", "h-conic", "h-hmmt11", "h-hmmt23", "h-hmmt25"] },
+  marks: { hard: ["p-chords", "p-pyramid", "p-square", "p-pent", "p-quad", "r-aime03", "h-bmt14", "h-bmt24", "h-hmmt23"], veryHard: ["h-hmmt25"] }
 };

@@ -858,5 +858,6 @@ The total is $4+536+536=\boxed{1076}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-margin2", "r-mixed", "r-dist", "r-tri53", "r-smt14", "r-tower", "r-hmmt17"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt04", "h-hmmt15", "h-gon24", "h-hmmt19", "h-hmmt21"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt04", "h-hmmt15", "h-gon24", "h-hmmt19", "h-hmmt21"] },
+  marks: { hard: ["r-tower", "h-hmmt04", "h-hmmt19"], veryHard: ["h-hmmt21"] }
 };

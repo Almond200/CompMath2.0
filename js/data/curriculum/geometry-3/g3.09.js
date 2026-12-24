@@ -996,5 +996,6 @@ So $a+b+c+d=5536+224+505+7=\boxed{6272}$.
     }
   },
   review: { title: "Review Problems", items: ["r-dist", "r-line", "r-circ", "r-outer", "r-orth", "r-pent", "r-unit3", "r-ahsme65"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac22", "h-hmmt20", "h-pappus", "h-steiner", "h-hmmt17"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac22", "h-hmmt20", "h-pappus", "h-steiner", "h-hmmt17"] },
+  marks: { hard: ["h-steiner"], veryHard: ["h-hmmt20", "h-hmmt17"] }
 };

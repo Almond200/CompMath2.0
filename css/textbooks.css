@@ -61,14 +61,16 @@
 .cp-src { font-size: var(--fs-ui); font-weight: 500; color: var(--text-dim); }
 /* The marks after a problem's number: a flag and black stars. Each is a small button without a frame; a click
    opens the app's small popup (.listmenu), which explains it. No gold: that is the Starred button's color. */
-.cp-mark { display: inline-flex; align-items: center; gap: 1px; align-self: center; color: var(--text); }
+.cp-mark { display: inline-flex; align-items: center; align-self: center; color: var(--text); }
 .cp-mark svg { width: 14px; height: 14px; fill: currentColor; }
+.cp-mark-veryHard svg { width: 18px; height: 18px; }
 .cp-mark-essential { color: var(--bk-ink, var(--c-learn)); }
 button.cp-mark { position: relative; min-width: 24px; min-height: 24px; justify-content: center; margin: -2px 0; padding: 0 5px; border: 0; border-radius: 6px; background: none; font: inherit; cursor: pointer; }
 button.cp-mark:is(:hover, [aria-expanded="true"]) { background: var(--bg-card-hover); }
 button.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (pointer: coarse) { button.cp-mark::after { content: ""; position: absolute; inset: -8px -5px; } }
-.cp-marks-note .cp-mark { vertical-align: -2px; }
+span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical-align: -3px; }
+.cp-marks-note .cp-mark { width: auto; margin: 0 1px; vertical-align: -2px; }
 .cp-prob-head .cp-src { margin-left: auto; }
 .cp-root .lp-prob-head .cp-src a { color: var(--text-dim); }
 .cp-root .lp-prob-head .cp-src a:hover { color: var(--bk-ink); }

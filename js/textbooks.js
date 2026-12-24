@@ -264,6 +264,7 @@
           const name = kit && kit.cardName(id);
           return name ? `<a class="card-link" href="#/f/${id}" data-card="${id}">${esc(name)}</a>` : m;
         })
+        .replace(/\{\{mark:(\w+)\}\}/g, (m, kind) => markSign(kind))
         .replace(/\{\{go:([\w./:-]+)(?:\|([^}]*))?\}\}/g, (m, loc, txt) => goHtml(loc, txt)));
     }).join("").replace(/\u0001/g, '<span class="cp-nw">').replace(/\u0002/g, "</span>");
   }
@@ -462,21 +463,16 @@
   const MARKS = {
     essential: { name: "Essential", text: "Do this problem on your first pass through the set.", svg: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 1.4h1.5v13.2H3.2zM5.6 2.2h7.6l-2.3 3.1 2.3 3.1H5.6z"/></svg>' },
     hard: { name: "Hard", text: "This problem is hard for this book. Expect to look for the idea yourself.", svg: MARK_STAR },
-    veryHard: { name: "Very hard", text: "This is one of the hardest problems in this book. Take your time with it.", svg: MARK_STAR + MARK_STAR }
+    veryHard: { name: "Very hard", text: "This is one of the hardest problems in this book. Take your time with it.", svg: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.50 5.40L6.93 8.83L10.64 9.13L7.81 11.55L8.67 15.17L5.50 13.23L2.33 15.17L3.19 11.55L0.36 9.13L4.07 8.83zM11.60 0.40L12.82 3.33L15.97 3.58L13.57 5.64L14.30 8.72L11.60 7.07L8.90 8.72L9.63 5.64L7.23 3.58L10.38 3.33z"/></svg>' }
   };
   let essential = new Set();
   const markHtml = kind => `<button type="button" class="cp-mark cp-mark-${kind}" data-cp-mark="${kind}" aria-expanded="false" aria-label="${MARKS[kind].name}: ${MARKS[kind].text}">${MARKS[kind].svg}</button>`;
-  const markSign = kind => `<span class="cp-mark cp-mark-${kind}" role="img" aria-label="${kind === "essential" ? "flag" : kind === "hard" ? "one star" : "two stars"}">${MARKS[kind].svg}</span>`;
+  // {{mark:hard}} in a page's text is the bare symbol, beside the words that name it (How to Use This Book).
+  const markSign = kind => MARKS[kind] ? `<span class="cp-mark cp-mark-${kind}">${MARKS[kind].svg}</span>` : "";
   const starsOf = id => { const m = (chapter && chapter.marks) || {}; return (m.veryHard || []).includes(id) ? "veryHard" : (m.hard || []).includes(id) ? "hard" : ""; };
   const marksHtml = id => [essential.has(id) ? "essential" : "", starsOf(id)].filter(Boolean).map(markHtml).join("");
-  // One line at the top of a set says what the marks in it mean; a set without marks has no line.
-  function marksNote(ids) {
-    const stars = new Set(ids.map(starsOf)), star = stars.has("hard"), two = stars.has("veryHard");
-    const first = ids.some(id => essential.has(id)) ? `This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest.` : "";
-    const hard = star && two ? `${markSign("hard")} is a hard problem for this book, and ${markSign("veryHard")} a very hard one.`
-      : star ? `${markSign("hard")} is a hard problem for this book.` : two ? `${markSign("veryHard")} is a very hard problem for this book.` : "";
-    return first || hard ? `<p class="learn-note cp-marks-note">${[first, hard].filter(Boolean).join(" ")}</p>` : "";
-  }
+  // A practice set with essential problems says so at its top; the stars have no such line (owner, 2026-12-24).
+  const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note">This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest.</p>` : "";
   function itemHtml(id) {
     const it = chapter.items[id];
     if (!it) return `<p class="prob-note">[Missing item: ${esc(id)}]</p>`;
@@ -877,15 +873,14 @@
       // Review Problems are mixed: nothing says which section or method a problem needs (owner, 2026-11-28).
       const lead = page === "review" ? "Problems from the whole chapter." : "Harder problems that combine the chapter's ideas, in rising order of difficulty.";
       return `${note}<h1 class="learn-h">${esc(info.title)}</h1><p class="learn-note">${lead}</p>
-        ${marksNote(info.items)}<div class="detail-body lp-body">${info.items.map(itemHtml).join("")}</div>`;
+        <div class="detail-body lp-body">${info.items.map(itemHtml).join("")}</div>`;
     }
     if (!isSection(page)) return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1><div class="detail-body lp-body">${text(info.body)}</div>`;
     // Every section teaches first and ends with one Practice heading; the facts about the lesson stand between them.
     const [teach, practice] = String(info.body || "").split(/^### Practice[ \t]*$/m);
     essential = new Set(info.essential || []);
-    const setIds = [...String(practice || "").matchAll(/\{\{item:([\w-]+)\}\}/g)].map(m => m[1]);
     return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1>
-      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n") + marksNote(setIds) + text(practice)}</div>${kit.practiceHtml(info.code)}`;
+      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n") + essentialNote() + text(practice)}</div>${kit.practiceHtml(info.code)}`;
   }
 
   // A section whose title ends in "(Optional)" opens with one note, the same in every book (owner, 2026-12-23;

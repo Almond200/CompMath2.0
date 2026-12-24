@@ -542,5 +542,6 @@ The average is $\frac{4356+2\cdot36+36+6\cdot66}{12}=\frac{4860}{12}=\boxed{405}
     }
   },
   review: { title: "Review Problems", items: ["r-neck4", "r-bracelet5", "r-eight", "r-three", "r-cube2", "r-amc20"] },
-  challenge: { title: "Challenge Problems", items: ["h-venn", "h-cube4", "h-smt23"] }
+  challenge: { title: "Challenge Problems", items: ["h-venn", "h-cube4", "h-smt23"] },
+  marks: { hard: ["p-cmimc19", "h-smt23"] }
 };

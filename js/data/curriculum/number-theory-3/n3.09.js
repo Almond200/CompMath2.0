@@ -828,5 +828,6 @@ __The count.__ For $2\le n\le1000$, $k$ runs from $1$ to $31$, with $n\ge2$ in b
     }
   },
   review: { title: "Review Problems", items: ["r-near", "r-distinct", "r-frob", "r-last", "r-sum", "r-arml12", "r-farey30"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt20", "h-aime23", "h-aime13", "h-hmmt07", "h-aime15"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt20", "h-aime23", "h-aime13", "h-hmmt07", "h-aime15"] },
+  marks: { hard: ["p-partner", "r-farey30", "h-aime13", "h-hmmt07"], veryHard: ["h-aime15"] }
 };

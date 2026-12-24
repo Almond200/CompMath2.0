@@ -887,5 +887,6 @@ __The floor.__ The terms grow ($3,3,672,151197,\dots$), so $a_{2007}a_{2006}>200
     }
   },
   review: { title: "Review Problems", items: ["r-pell6", "r-neg2", "r-gen5", "r-z100", "r-aime97", "r-aime02"] },
-  challenge: { title: "Challenge Problems", items: ["h-amc22", "h-cmimc19", "h-hmmt12", "h-aime08", "h-aime07"] }
+  challenge: { title: "Challenge Problems", items: ["h-amc22", "h-cmimc19", "h-hmmt12", "h-aime08", "h-aime07"] },
+  marks: { hard: ["p-below", "h-hmmt12", "h-aime08"] }
 };

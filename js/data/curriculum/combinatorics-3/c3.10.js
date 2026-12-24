@@ -762,5 +762,6 @@ __The payoff.__ $h_1=\frac47+\frac23h_2$ and $h_2=\frac67+\frac13h_1$. Then $h_1
     }
   },
   review: { title: "Review Problems", items: ["r-couples", "r-ruin", "r-stop", "r-twelve"] },
-  challenge: { title: "Challenge Problems", items: ["h-guess", "h-redblack", "h-cond"] }
+  challenge: { title: "Challenge Problems", items: ["h-guess", "h-redblack", "h-cond"] },
+  marks: { hard: ["p-hmmt18"] }
 };

@@ -913,5 +913,6 @@ __Sum.__ The squares $1,4,\dots,100$ add up to $385$, and $63+60+55+48+39+28+15=
     }
   },
   review: { title: "Review Problems", items: ["r-aime94", "r-zero", "r-minus2", "r-quad", "r-sumsq"] },
-  challenge: { title: "Challenge Problems", items: ["h-circle", "h-pumac18", "h-hmmt17", "h-hmmt15", "h-hmmt24"] }
+  challenge: { title: "Challenge Problems", items: ["h-circle", "h-pumac18", "h-hmmt17", "h-hmmt15", "h-hmmt24"] },
+  marks: { hard: ["p-smt20", "p-pumac22"], veryHard: ["h-hmmt17", "h-hmmt15", "h-hmmt24"] }
 };

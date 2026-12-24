@@ -988,5 +988,6 @@ $$2(1024+256+64)+16=\boxed{2704}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-onset", "r-power", "r-prod", "r-umd10", "r-tower", "r-hmmt04"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime23", "h-aime21b", "h-hmmt22", "h-aime21", "h-pumac18"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt17", "h-aime23", "h-aime21b", "h-hmmt22", "h-aime21", "h-pumac18"] },
+  marks: { hard: ["p-cmimc16", "p-aime17", "h-pumac20", "h-aime23", "h-hmmt22"], veryHard: ["h-aime21", "h-pumac18"] }
 };

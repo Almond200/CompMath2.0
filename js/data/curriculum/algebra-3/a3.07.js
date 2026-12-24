@@ -756,5 +756,6 @@ $$\frac12\sum_{a,b,c\ge1}\frac1{4^{a+b+c}}=\frac12\left(\frac13\right)^3=\boxed{
     }
   },
   review: { title: "Review Problems", items: ["r-own-tele", "r-own-binom", "r-own-geo", "r-hmmt00", "r-ahsme92"] },
-  challenge: { title: "Challenge Problems", items: ["h-smt22", "h-amc15", "h-bmt17", "h-pumac16", "h-hmmt19"] }
+  challenge: { title: "Challenge Problems", items: ["h-smt22", "h-amc15", "h-bmt17", "h-pumac16", "h-hmmt19"] },
+  marks: { hard: ["h-pumac16", "h-hmmt19"] }
 };
