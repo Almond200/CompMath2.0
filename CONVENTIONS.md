@@ -496,7 +496,7 @@ separately: 210 placed on 182 cards, in every subject.
   silently replaced the first, and for `median-to-hypotenuse` the *discarded* copy was the correct
   one. The checker now fails on a repeated key.
 - A vertex dot drawn with a filled circle of `r <= 7` is re-appended to the end of the SVG by
-  `tidyDiagram` (`js/app.js`), so it will be hoisted in front of any face. Use a larger radius or an
+  `tidyDiagram` (`js/card-face.js`), so it will be hoisted in front of any face. Use a larger radius or an
   unfilled marker on projected solids.
 - Add the id to `CARD_DIAGRAM_IDS` in `js/app.js` only if the figure should also show on the section
   list page, not just the detail page.

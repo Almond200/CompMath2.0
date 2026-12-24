@@ -1,5 +1,11 @@
 # Changelog
 
+**The app's code in nine files (Claude, 2026-12-24; owner's request).**
+
+- `js/app.js` went from 13,500 lines to 7,000. Eight areas have files of their own: a card's face, the Asymptote export, Settings, Practice, Learn with the search results, saved lists, contest pages and special pages. The code moved word for word, and nothing the app does or shows changed.
+- *How it was checked:* each move was compared with the version before it on 714 pages, 206 searches and 227 steps in Settings, lists, Practice, mocks, Arena and saved data. The moved text was also compared with the original.
+- `STATEMENTS_V` is now in `js/contest-pages.js`.
+
 **The marks beside textbook problems open on a click (Claude, 2026-12-24; owner's request).** The flag and the stars are now buttons. A click, a tap or Enter opens the same small popup as add-to-list, under the mark, and a second click, a click elsewhere or Escape closes it. Pointing at a mark no longer opens anything. It opens beside the mark that was pressed; the old label was tied to the start of the title. *How to Use This Book* says so in the eight books that have marks.
 
 **Marks beside the textbooks' problems: Volume II (Claude, 2026-12-24).** 146 hard problems have one star and 42 very hard ones two, picked from their solutions like those of Volume I. No practice set here reaches twelve problems, so there are no flags. *How to Use This Book* explains the stars. Volume III follows.

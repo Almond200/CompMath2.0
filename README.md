@@ -144,7 +144,15 @@ Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree, its 
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
 reference/index.html           quick formula sheet in plain HTML
 css/styles.css                 theme, layout, card and diagram styling
-js/app.js                      routing, rendering, and the search engine
+js/app.js                      start-up, routing, sidebar, home and card pages, and the search engine
+js/card-face.js                a card's face: figure labels, badges, formulas fitted to the width
+js/asymptote.js                copying a figure as Asymptote code
+js/settings-page.js            the Settings page, its preview, and the progress file
+js/practice-page.js            Practice: sets, mocks, answers, results and study suggestions
+js/learn-search.js             the textbook shelf, the card drawer, and what search finds besides cards
+js/list-editor.js              saved lists: automatic sections, their pages and the section editor
+js/contest-pages.js            contest and year pages, problem statements, written solutions
+js/special-pages.js            special pages and the special: commands
 js/ui-icons.js                 shared font-independent SVG UI symbols
 js/accessibility.js            shared radio/tab keyboard behavior, skip navigation and motion helpers
 js/data/geometry.js            formula cards, one file per subject

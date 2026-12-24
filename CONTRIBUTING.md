@@ -448,13 +448,13 @@ variables. On top of that, all three lose the same four working features:
 - **copy-asy silently no-ops.** The button still appears, since `hasDiagram` only checks that a
   `MATH_DIAGRAMS` entry exists (`js/app.js:2484`), but the handler finds zero `svg` elements
   (`js/app.js:3571`) and neither copies nor reports a failure.
-- **Label de-collision stops running** — `tidyDiagrams` selects `".diagram svg"` (`js/app.js:1668`).
-- **Dead-height trimming stops** — `cropDiagramHeight` rewrites a viewBox (`js/app.js:1685`).
+- **Label de-collision stops running** — `tidyDiagrams` selects `".diagram svg"` (`js/card-face.js`).
+- **Dead-height trimming stops** — `cropDiagramHeight` rewrites a viewBox (`js/card-face.js`).
 - **The out-of-viewBox check has no analogue**, and that check is the acceptance test the diagram
   checklist above depends on.
 
 One gotcha for whoever builds it: `tidyDiagram` re-appends every filled circle of radius $\le 7$ to
-the end of the SVG (`js/app.js:1702`), so a vertex dot drawn *behind* a face gets hoisted in front
+the end of the SVG (`js/card-face.js`), so a vertex dot drawn *behind* a face gets hoisted in front
 of it. Use a larger radius or an unfilled marker on projected solids.
 
 ## Configurations considered and deliberately left out — 2026-09-25
@@ -694,7 +694,7 @@ Two related findings from the same audit:
 
 ## Auto-sectioning a saved list: what the scoring has to defend against
 
-A saved list is a flat array, so `autoSections()` in `js/app.js` matches it against headings already
+A saved list is a flat array, so `autoSections()` in `js/list-editor.js` matches it against headings already
 written by hand — the built-in lists' 228 sections, the 25 `TAG_GROUPS` families, then the library's
 own subsections. Two things about it were learned the hard way and should not be undone:
 
