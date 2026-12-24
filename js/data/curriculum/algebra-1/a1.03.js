@@ -20,6 +20,7 @@ The equations of this chapter are short. The work comes before them: which quant
   },
   sections: {
     "A1.3.1": {
+      first: ["p-22j", "p-08m", "p-99f", "p-09r", "p-98c", "p-11w"],
       body: String.raw`Three kilograms of apples cost $6$ euros. Then six kilograms cost $12$ euros and one kilogram costs $2$ euros. If the amount is doubled, the price is doubled. The quotient of price and amount is always $2$.
 
 Twelve cookies are shared. With $2$ children each gets $6$, with $3$ children $4$, and with $6$ children $2$. If the number of children is doubled, each share is halved. Here the product is always $12$.
@@ -129,6 +130,7 @@ The condition is important: only __equal__ ratios can be added like this. For $\
 {{item:pf-eqr}}`
     },
     "A1.3.2": {
+      first: ["p-12c", "p-89c", "p-06c", "p-14s", "p-95b", "p-24d", "p-62c"],
       body: String.raw`A car drives $60$ kilometers per hour. In $3$ hours it drives $180$ kilometers. The units show the calculation:
 $$60\,\tfrac{\text{km}}{\text{h}}\cdot3\,\text h=180\,\text{km}.$$
 
@@ -246,6 +248,7 @@ A clock is a circular track. The minute hand turns $360^\circ$ in $60$ minutes, 
 {{item:pf-work}}`
     },
     "A1.3.3": {
+      first: ["p-06t", "p-00b", "p-97j", "p-14q", "p-58r", "p-02j"],
       body: String.raw`Two liters of juice with $10\%$ sugar are mixed with three liters with $30\%$ sugar. Is the mixture at $20\%$?
 
 Count the sugar and not the percentages. The first juice contains $0.2$ liters of sugar and the second $0.9$ liters. In the mixture there are $1.1$ liters of sugar in $5$ liters, and $\frac{1.1}5=22\%$. The mixture is closer to $30\%$, because there is more of the second juice.
@@ -342,6 +345,7 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
 {{item:pf-lever}}`
     },
     "A1.3.4": {
+      first: ["p-16m", "p-01s", "p-14g", "p-11t", "p-08w", "p-51e"],
       body: String.raw`How fast is $72$ kilometers per hour in meters per second? Replace each unit by what it is equal to:
 $$72\,\frac{\text{km}}{\text h}=72\cdot\frac{1000\,\text m}{3600\,\text s}=20\,\frac{\text m}{\text s}.$$
 Units are treated like factors. If the units of a result are wrong, the calculation is wrong. This is the cheapest check there is.
@@ -437,6 +441,7 @@ An error of $1$ centimeter is bad for a pencil and excellent for a road. The __a
 {{item:pf-err}}`
     },
     "A1.3.5": {
+      first: ["p-14m", "p-07s", "p-94c", "p-08c", "p-97b", "p-13b", "p-14d"],
       body: String.raw`A jacket costs $100$ dollars. The price goes up by $20\%$ and later down by $20\%$. Is it $100$ dollars again?
 
 After the first change it is $120$ dollars. The second change takes $20\%$ of $120$, not of $100$. That is $24$ dollars, and the price is $96$ dollars.
@@ -551,6 +556,7 @@ In the first year there is no difference. Later the $10\%$ are taken from a larg
 {{item:pf-pct}}`
     },
     "A1.3.6": {
+      first: ["p-85w", "p-19q", "p-16a", "p-54b", "p-13a", "p-25m"],
       body: String.raw`In Section A1.3.2 every person had one speed. Now the speed changes on the way, or the ground itself moves.
 
 A bus drives $60$ kilometers at $20$ kilometers per hour on a bad road, and then $60$ kilometers at $60$ on a good one. Make a table, one line per stage, with distance, speed and time:

@@ -109,6 +109,7 @@ A __recurrence__ says how to find a number of a sequence from the numbers before
 {{item:pf-split}}`
     },
     "C1.8.3": {
+      first: ["d-86", "d-22", "d-11", "d-03", "d-24"],
       body: String.raw`A map of towns and roads, a cube with its edges, letters in a pattern: in all of these there are places and connections. We draw a point for each place and a line for each connection.
 
 :::definition def-graph | Graph, walk and path | ; walks and paths
@@ -164,6 +165,7 @@ If all edges have an arrow and we can never come back, each vertex needs only on
 {{item:d-19b}}`
     },
     "C1.8.4": {
+      first: ["f-18", "f-24", "f-23", "f-71", "f-19a"],
       body: String.raw`In the staircase it was enough to know the step you stand on. Sometimes the end of the way up to now is not enough to know what may come next.
 
 Take words with the digits $0$ and $1$, in which no three neighboring digits are equal. Compare $0110$ and $0100$. Both have four digits, and both end with $0$. After $0110$ both digits are allowed. After $0100$ only $1$ is allowed. So the length and the last digit do not tell us everything. What do we have to remember?

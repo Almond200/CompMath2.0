@@ -78,6 +78,7 @@ In general, the numbers in a row grow up to the middle and then fall again. For 
 {{item:a-92}}`
     },
     "C1.4.2": {
+      first: ["b-17p", "b-17u", "b-64", "b-10", "b-05", "b-08b", "b-21"],
       body: String.raw`What happens when we multiply out $(a+b)^3=(a+b)(a+b)(a+b)$? From each of the three factors we take either $a$ or $b$, and we multiply what we took. There are $2^3=8$ ways to take, and they give
 $$aaa,\ aab,\ aba,\ abb,\ baa,\ bab,\ bba,\ bbb.$$
 Three of them are equal to $a^2b$, because the one $b$ can come from any of the three factors. So $(a+b)^3=a^3+3a^2b+3ab^2+b^3$.

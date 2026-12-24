@@ -83,6 +83,7 @@ The first example finds a right angle that nobody mentioned.
 {{item:p-acute}}`
     },
     "G1.4.2": {
+      first: ["p-lehigh10", "p-bmmt22", "p-ahsme59", "p-hmmt14", "p-amc22"],
       body: String.raw`Three positive integers with $a^2+b^2=c^2$ are a __Pythagorean triple__. The ones worth knowing are
 $$3,4,5\qquad5,12,13\qquad8,15,17$$
 $$7,24,25\qquad20,21,29$$

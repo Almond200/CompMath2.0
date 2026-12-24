@@ -86,7 +86,7 @@ Many answers here are lists: all primes, all pairs, all remainders. So there are
 
 ### Long practice sets
 
-The practice sets are long, because the methods come in many variants. You need not finish a set before going on. Do the first problems of each section and some of the middle ones, go to the next section, and come back later for the rest. Problems that you meet again after a week teach more than ten of a kind in a row.
+The practice sets are long, because the methods come in many variants. You need not finish a set before going on. In a set of twelve problems or more, five to eight carry the tag First pass. They rise in difficulty and show the main kinds of problem in the section. Do these, go to the next section, and come back later for the rest. Problems that you meet again after a week teach more than ten of a kind in a row.
 
 ### Hints
 

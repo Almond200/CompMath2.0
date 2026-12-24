@@ -1012,6 +1012,8 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 **The line above every page of a book** (owner, 2026-12-23) says that this is one of twelve textbooks and that progress is saved in this browser, and ends with the link **All textbooks**. It stays in the same place on every page, because it is the way out of a book.
 
+**A first pass in long practice sets** (owner, 2026-12-24). A set of twelve problems or more names five to eight of them in the section's `first` list, in the set's order: easy to harder, through the main kinds of problem, no proof. Each carries the tag First pass beside its number, and one line under the Practice heading says what the tag means. Order and numbers do not change, and a shorter set has neither tag nor line. `check-chapters.cjs` checks the lists; when you add a problem to a set that reaches twelve, choose its first pass.
+
 **The shelf** shows one cover per volume, a subject's three volumes side by side. The covers do not say how many chapters and sections a book has; only the large cover on the book's own page does (owner, 2026-12-23). On a phone they are small, still three to a row; no title may run past its cover. The line above the shelf says which contests each volume fits and where a newcomer starts, and a book's contents page repeats the level for that book (owner, 2026-12-24).
 
 **Progress** is `localStorage` key `mq-learn2`: `read` (page to time), `checks` (answers), `problems` (contest problems met in a book, slug to time) and `tocDetail`. `mq-learn` is the record of the thirteen old books. The app never writes it, but reads which contest problems it holds, so that Arena does not give a problem the student has already met, and Export and Import carry both.

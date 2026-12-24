@@ -25,6 +25,7 @@ So the first question of counting is not "how many?" It is "what is one outcome,
   },
   sections: {
     "C1.1.1": {
+      first: ["a-19m", "a-05col", "a-14u2", "a-21a", "a-00a"],
       body: String.raw`A count always counts some kind of object: numbers, words, committees, routes. Before we count, we must know exactly what one object is. Two ways of collecting things are used again and again.
 
 :::definition def-set | Sets and ordered lists
@@ -112,6 +113,7 @@ In the true statement, evenness is a __necessary__ condition for being a multipl
 {{item:a-67a}}`
     },
     "C1.1.2": {
+      first: ["b-00a3", "b-05p", "b-94a", "b-18a", "b-21f", "b-25bm", "b-13b"],
       body: String.raw`The surest way to count a small collection is to write it down. But a list is only useful if we can be sure that it has no gaps and no repetitions. For this we list in a fixed order.
 
 ### Counting a list of numbers
@@ -215,6 +217,7 @@ Some questions ask whether a position can be reached at all. Listing everything 
 {{item:b-05a}}`
     },
     "C1.1.3": {
+      first: ["d-17bm", "d-12c", "d-94a", "d-11a", "d-08pu", "d-13bm"],
       body: String.raw`Long lists can be cut into short ones. The numbers from $1$ to $100$ that contain the digit $6$ can be listed in two groups: those with units digit $6$ ($6,16,\dots,96$, ten numbers) and those with tens digit $6$ ($60,61,\dots,69$, ten numbers). Is the answer $20$?
 
 {{item:c-add}}
@@ -293,6 +296,7 @@ The common mistake is to add the two groups and forget that the objects in both 
 {{item:d-24pa}}`
     },
     "C1.1.4": {
+      first: ["e-15m", "e-22bt", "e-15f", "e-15u", "e-20a6", "e-95a"],
       body: String.raw`Kai has $3$ shirts and $2$ pairs of pants. How many outfits of one shirt and one pair of pants can he make? Draw the choices as a tree: first the shirt, then the pants.
 
 {{fig:tree}}
@@ -378,6 +382,7 @@ A choice of any collection of objects, even none of them, is a set of choices "i
 {{item:e-06a18}}`
     },
     "C1.1.5": {
+      first: ["f-25bm4", "f-25mm5", "f-99c", "f-94a21", "f-11b11", "f-11a13"],
       body: String.raw`The multiplication principle needs the same number of ways at each step. What if it is not the same?
 
 How many three-digit even numbers have three different digits? Choose the units digit first: $5$ ways ($0,2,4,6,8$). The hundreds digit must be different from it and not $0$. If the units digit is $0$, there are $9$ ways for the hundreds digit. If it is $2$, $4$, $6$ or $8$, there are only $8$. The number of ways depends on the branch, so we cannot multiply $5$ by one number.

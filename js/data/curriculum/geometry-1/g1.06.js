@@ -22,6 +22,7 @@ For two of these points the cause is a short chain of equal distances, like the 
   },
   sections: {
     "G1.6.1": {
+      first: ["p-legs", "p-eq2", "p-03a", "p-63", "p-16"],
       body: String.raw`Where is a point equally far from all three vertices of a triangle?
 
 Take two vertices at a time. A point equally far from $A$ and $B$ lies on the perpendicular bisector of $AB$, and every point of that line works (G1.2.5). A point equally far from $B$ and $C$ lies on the perpendicular bisector of $BC$. These two lines are not parallel, because $AB$ and $BC$ are not. So they meet at one point $O$ ({{ref:fig:circ}}).
@@ -100,6 +101,7 @@ In {{ref:fig:equi}}, $O$, the midpoint of a side and a vertex form a $30$-$60$-$
 {{item:p-rmid}}`
     },
     "G1.6.2": {
+      first: ["p-96", "p-pu23", "p-57e", "p-hm7", "p-05semi", "p-bm16"],
       body: String.raw`Now ask for a point equally far from the three sides. The distance from a point to a line is measured along the perpendicular, and that gives right triangles. We met the answer for two sides in Section G1.2.5, and here is the reason again.
 
 In {{ref:fig:bisloc}} the point $P$ is inside the angle at $A$, with perpendiculars $PE$ and $PF$ to the sides.
@@ -203,6 +205,7 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula. $\squa
 {{item:p-touch}}`
     },
     "G1.6.3": {
+      first: ["p-umd97", "p-68", "p-pu14", "p-65c", "p-20"],
       body: String.raw`A __median__ joins a vertex to the midpoint of the opposite side. In {{ref:fig:cen}} the medians $BE$ and $CF$ meet at $G$. Where on the medians is $G$?
 
 {{fig:cen}}

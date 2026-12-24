@@ -56,6 +56,10 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
     if (kinds(parts[0]).includes("practice")) err(`${id}: a Practice Problem stands before the Practice heading`);
     if (!kinds(parts[1]).includes("practice")) err(`${id}: no Practice Problem under the Practice heading`);
     if (/^#{2,4} /m.test(parts[1])) err(`${id}: another heading follows Practice`);
+    // The first pass (owner, 2026-12-24): a practice set of twelve or more names five to eight of its problems, in order.
+    const set = [...parts[1].matchAll(/\{\{item:([\w-]+)\}\}/g)].map(m => m[1]), first = data.sections[id].first;
+    if (set.length >= 12 && !first) err(`${id}: ${set.length} Practice Problems and no first pass`);
+    if (first && (first.length < 5 || first.length > 8 || set.filter(x => first.includes(x)).join() !== first.join())) err(`${id}: the first pass needs five to eight problems of its own set, in the set's order`);
   }
   // Optional sections (owner, 2026-12-23; curriculum/OPTIONAL-LESSONS.md): the title ends in "(Optional)" and the
   // app prints the note, so the text has no opening of its own. No main section, Review Problem or Challenge

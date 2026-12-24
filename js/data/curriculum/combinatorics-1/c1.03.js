@@ -27,6 +27,7 @@ In this chapter the objects are arranged or distributed under rules. For each ru
   },
   sections: {
     "C1.3.1": {
+      first: ["a-19s", "a-11", "a-17", "a-91", "a-19p", "a-01"],
       body: String.raw`### Objects that stay together
 
 Suppose some objects must stand next to each other. Then we tie them together into one __block__. First we arrange the blocks and the other objects in a row, and then we arrange the objects inside each block. From a finished row we can read both steps, so every allowed row is built exactly once.
@@ -176,6 +177,7 @@ We divided by $n$ because each seating gave $n$ different rows. With equal objec
 {{item:b-14}}`
     },
     "C1.3.3": {
+      first: ["c-23m", "c-09", "c-16", "c-18m", "c-03"],
       body: String.raw`Five equal coins are put into three different boxes A, B and C. Boxes may stay empty. How many ways are there? The coins are all alike, so only the numbers in the boxes count: we look for lists $(a,b,c)$ of numbers $0,1,2,\dots$ with $a+b+c=5$.
 
 If $a=5$ there is $1$ way for $b$ and $c$, if $a=4$ there are $2$, and so on, down to $6$ ways for $a=0$. The sum is $1+2+3+4+5+6=21$. For four or five boxes this gets long. But $21=\binom72$, and that is not an accident.
@@ -265,6 +267,7 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 {{item:c-23f}}`
     },
     "C1.3.4": {
+      first: ["d-11a", "d-22", "d-04", "d-99", "d-11b", "d-17", "d-19"],
       body: String.raw`"At least one" often means many cases. The opposite, "none", is a single case. So we count everything and take away what we do not want.
 
 {{item:ex-18}}
@@ -379,6 +382,7 @@ If different objects go to different groups and no group may stay empty, we take
 {{item:pf-two}}`
     },
     "C1.3.5": {
+      first: ["e-09", "e-21", "e-26", "e-11", "e-22"],
       body: String.raw`We have four tools now: blocks, gaps, stars and bars, and the complement. A problem does not tell us which one to use. Before we begin, we ask three questions.
 
 - __Are the objects different or equal?__ Different objects can be exchanged, and that gives a new outcome.

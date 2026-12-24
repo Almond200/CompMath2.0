@@ -59,6 +59,7 @@
 /* A problem box: its label at the left, the contest source apart from it at the right. */
 .cp-prob-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
 .cp-src { font-size: var(--fs-ui); font-weight: 500; color: var(--text-dim); }
+.cp-first { align-self: center; padding: 1px 9px; border: 1px solid var(--bk-ink, var(--c-learn)); border-radius: 999px; color: var(--bk-ink, var(--c-learn)); font-size: var(--fs-2xs); font-weight: 600; white-space: nowrap; }
 .cp-prob-head .cp-src { margin-left: auto; }
 .cp-root .lp-prob-head .cp-src a { color: var(--text-dim); }
 .cp-root .lp-prob-head .cp-src a:hover { color: var(--bk-ink); }

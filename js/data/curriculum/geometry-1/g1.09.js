@@ -24,6 +24,7 @@ So in every section of this chapter, ask first: which plane do I look at, and wh
   },
   sections: {
     "G1.9.1": {
+      first: ["p-sum", "p-aqua", "p-dim", "p-slice", "p-ten", "p-nine"],
       body: String.raw`A box, also called a rectangular prism, has $6$ faces, $12$ edges and $8$ vertices. A __face__ is one of the flat sides, an __edge__ is a segment where two faces meet, and a __vertex__ is a corner.
 
 If we cut a box open along some edges and lay it flat, we get a __net__, as in {{ref:fig:parts}}. The net shows every face in its true shape. So the area of the net is the __surface area__ of the box: a box with edges $a$, $b$, $c$ has surface area $2(ab+bc+ca)$.
@@ -112,6 +113,7 @@ For a solid that is made of several parts, or has a part cut out, add or subtrac
 {{item:p-bottle}}`
     },
     "G1.9.2": {
+      first: ["p-u24", "p-bowl", "p-santa", "p-abcd", "p-bees", "p-1440"],
       body: String.raw`A __pyramid__ has a polygon as its base and one more vertex, the __apex__, that is joined to all points of the base. If the base is a circle and the apex is straight above its center, the solid is a __cone__. The __height__ is the distance from the apex to the plane of the base.
 
 How big is a pyramid? Start with a cube and one of its vertices, $O$. Three faces of the cube do not contain $O$. Join $O$ to each of them. This cuts the cube into three congruent pyramids, one of which is shown in {{ref:fig:thirds}}. Its base is a face of the cube, its height is an edge, and its volume is one third of the cube.
@@ -215,6 +217,7 @@ If all lengths of a solid are multiplied by $k$, then all areas are multiplied b
 {{item:p-insph}}`
     },
     "G1.9.3": {
+      first: ["p-volume", "p-mid", "p-great", "p-eq", "p-angles", "p-beesfly"],
       body: String.raw`To find a length in space, find a right triangle that contains it. We need to know when an angle in space is right. A line is __perpendicular__ to a plane if it makes a right angle with every line of the plane through the point where it meets the plane. In a box, every vertical edge is perpendicular to the floor.
 
 In {{ref:fig:space}}, first look at the floor. The triangle $ABC$ has a right angle at $B$, so $AC^2=a^2+b^2$. This is a __face diagonal__. The edge $CD$ is perpendicular to the floor, so the angle $ACD$ is right as well. That gives
@@ -313,6 +316,7 @@ You do not have to remember these numbers if you remember the cube. In {{ref:fig
 {{item:p-2dd}}`
     },
     "G1.9.4": {
+      first: ["p-max", "p-oneball", "p-smt", "p-mids", "p-cubecone"],
       body: String.raw`Cut a solid with a plane. The flat figure where the plane passes through the solid is called a __section__. For a cube or a pyramid the section is a polygon. How do we find it?
 
 Two facts are enough.
@@ -382,6 +386,7 @@ A __projection__ is something else. It is the shadow of a solid on a plane. In t
 {{item:p-octmn}}`
     },
     "G1.9.5": {
+      first: ["p-cats", "p-248", "p-thirdslice", "p-oct27", "p-dual"],
       body: String.raw`In {{ref:fig:scale}} the edge of the cube grows from $1$ to $2$ to $3$. The number of unit cubes grows from $1$ to $8$ to $27$, and one face from $1$ to $4$ to $9$ squares.
 
 {{fig:scale}}
@@ -442,6 +447,7 @@ With volumes and surfaces, two more questions come up.
 {{item:p-paint}}`
     },
     "G1.9.6": {
+      first: ["p-pattern", "p-helix", "p-wind", "p-jun", "p-wrap"],
       body: String.raw`How far is it for an ant from one point of a box to another? The ant has to stay on the surface. If both points are on one face, the segment between them is shortest. If they are on different faces, cut the box open and lay the faces flat. On the net, the shortest way is a straight segment again.
 
 One thing must be checked: the segment has to stay inside the net. If it goes from one face to the next, it must cross the common edge, and not the extension of that edge.
@@ -497,6 +503,7 @@ For nets of a cube, imagine folding them, with one square as the floor. A net fa
 {{item:p-cone50}}`
     },
     "G1.9.7": {
+      first: ["p-663", "p-sevenc", "p-ontop", "p-map", "p-n20", "p-ring"],
       body: String.raw`Many contest problems are about solids that are built from unit cubes. Counting the cubes is easy when you count layer by layer. The surface needs more care.
 
 Glue three cubes in a row, as on the left of {{ref:fig:stack}}. Three loose cubes have $18$ faces. There are two places where cubes are glued, and at each of them two faces disappear. So $18-4=14$ faces are left.

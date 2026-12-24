@@ -32,6 +32,7 @@ In this chapter there is no new method. You decide yourself what a condition is 
   },
   sections: {
     "N1.9.1": {
+      first: ["a-97a", "a-25f", "a-12f", "a-20c", "a-19h"],
       body: String.raw`Which tool fits? Often one word in the problem shows what a condition is about.
 
 - "Product", "divides", "square", "factor": look at prime factors.
@@ -121,6 +122,7 @@ When we solve a problem, we collect necessary conditions until only a few candid
 {{item:pf-converse}}`
     },
     "N1.9.3": {
+      first: ["c-22p", "c-25c", "c-97a", "c-09r", "c-09a"],
       body: String.raw`A counter stands at $2$ on a dial with the numbers from $0$ to $11$. Each press moves it eight places forward. After which presses, from the first to the twentieth, does it stand at $6$?
 
 {{fig:dial}}
@@ -168,6 +170,7 @@ Good cases come from something that has only a few values: the last digit, the r
 {{item:c-21p}}`
     },
     "N1.9.4": {
+      first: ["d-03c", "d-75a", "d-21c", "d-11c", "d-11u"],
       body: String.raw`We have solved a problem with special numbers. What happens for other numbers? Often the solution already contains the general theorem.
 
 In how many ways is $15$ a sum of consecutive positive integers? We find $7+8$, $4+5+6$ and $1+2+3+4+5$. With $16$ we find nothing. Why? Let us take $k$ consecutive integers beginning with $a$. Two copies of the stairs make a rectangle:
@@ -219,6 +222,7 @@ So $16$ has no way, and neither does any other power of $2$. And we see at once 
 {{item:pf-cons}}`
     },
     "N1.9.5": {
+      first: ["e-02f", "e-19h", "e-05p", "e-19c", "e-24a"],
       body: String.raw`At the end we look at one question in two ways.
 
 Which two-digit numbers are multiples of $4$ and exceed their reversal by $18$?

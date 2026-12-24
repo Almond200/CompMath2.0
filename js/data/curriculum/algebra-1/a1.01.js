@@ -22,6 +22,7 @@ The first section repairs what is rusty. Try the first five Practice Problems of
   },
   sections: {
     "A1.1.1": {
+      first: ["p-89", "p-98", "p-92", "p-05", "p-12", "p-par"],
       body: String.raw`How far is it from $-\frac23$ to $\frac34$? We walk from $-\frac23$ to $0$, and from $0$ to $\frac34$.
 
 {{fig:line}}
@@ -107,6 +108,7 @@ Stay with fractions as long as possible. Cancel before you multiply, and change 
 {{item:p-796}}`
     },
     "A1.1.2": {
+      first: ["p-05c", "p-02", "p-852", "p-07", "p-04", "p-21"],
       body: String.raw`"Think of a number, double it, and add $3$." We cannot calculate the result, because we do not know the number. But we can write it down: if the number is $x$, the result is $2x+3$.
 
 An __expression__ is built from numbers and letters with the arithmetic operations. A letter in it is called a __variable__. We leave out the multiplication sign: $2x$ is $2\cdot x$, and $ab$ is $a\cdot b$.
@@ -182,6 +184,7 @@ A good name can do half of the work.
 {{item:pf-rev}}`
     },
     "A1.1.3": {
+      first: ["p-10b", "p-08f", "p-03", "p-024", "p-99f", "p-07a"],
       body: String.raw`A rectangle has the height $a$ and the width $b+c$. We can find its area at once, or cut it as in {{ref:fig:dist}}.
 
 {{fig:dist}}
@@ -287,6 +290,7 @@ In the first two lines the middle term is $ab$, not $2ab$, and its sign is oppos
 {{item:pf-two}}`
     },
     "A1.1.4": {
+      first: ["p-02c", "p-14u", "p-20n", "p-51", "p-54"],
       body: String.raw`For $x=7$, which form of the same expression is easier to use, $x^2-5x-14$ or $(x-7)(x+2)$? The second shows without calculation that the value is $0$.
 
 To __factor__ an expression means to write it as a product. Expanding is a routine, factoring is a search. These steps are worth trying in this order.
@@ -368,6 +372,7 @@ $$\begin{aligned}x^4+4&=(x^2+2)^2-(2x)^2\\&=(x^2-2x+2)(x^2+2x+2).\end{aligned}$$
 {{item:pf-six}}`
     },
     "A1.1.5": {
+      first: ["p-20a", "p-81", "p-02co", "p-582", "p-cal18", "p-18co"],
       body: String.raw`Are $\dfrac{x^2-1}{x-1}$ and $x+1$ the same? For $x=3$ both are $4$, and for $x=0$ both are $1$. In general the numerator is $(x-1)(x+1)$, and the factor $x-1$ cancels. But for $x=1$ the first expression is $\frac00$, which has no meaning, while the second is $2$.
 
 So the two expressions are equal for all $x$ except $1$. The numbers for which an expression has a meaning form its __domain__. Canceling makes the form simpler, but the excluded number stays excluded.
@@ -440,6 +445,7 @@ A fraction can also be split. In $\dfrac{x-1}{x+1}$ the numerator is $(x+1)-2$, 
 {{item:p-5540}}`
     },
     "A1.1.6": {
+      first: ["p-02o", "p-08h", "p-18u", "p-10o", "p-67"],
       body: String.raw`Suppose $u-v=2$ and $uv=15$. What is $u^3-v^3$?
 
 We could find $u$ and $v$ first. But the identity $u^3-v^3=(u-v)(u^2+uv+v^2)$ already contains the two known numbers. Only $u^2+v^2$ is missing, and it is hidden in the square of the difference: $(u-v)^2=u^2-2uv+v^2$ gives $u^2+v^2=4+30=34$. So

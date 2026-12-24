@@ -79,6 +79,7 @@ Each part is read off from $\frac12bh$. The third one can be turned around: if $
 {{item:p-heights}}`
     },
     "G1.5.2": {
+      first: ["p-ahsme88", "p-amc19", "p-ajhsme95", "p-fermat14", "p-rhomin"],
       body: String.raw`A quadrilateral has four sides and no stiffness: four sticks joined at their ends can still be bent. So its side lengths alone do not fix its shape, and we need more names than for triangles.
 
 - A __parallelogram__ has two pairs of parallel sides.
@@ -161,6 +162,7 @@ __Proof.__ In {{ref:fig:dperp}} the rectangle has area $d_1d_2$. The diagonals c
 {{item:p-trisect}}`
     },
     "G1.5.3": {
+      first: ["p-pascal07", "p-smt14", "p-amc11", "p-amc12", "p-ahsme98"],
       body: String.raw`A trapezoid is cut by a diagonal into two triangles with the same height but different bases. Its area is $\frac12ah+\frac12bh=\frac{a+b}2h$. The number $\frac{a+b}2$, the average of the bases, is itself a length in the figure.
 
 {{fig:midseg}}
@@ -269,6 +271,7 @@ A midpoint is a sign to halve an area. Several midpoints halve it several times.
 {{item:p-kite}}`
     },
     "G1.5.5": {
+      first: ["p-cols08", "p-lehigh03", "p-mmaths18", "p-amc26", "p-amc09m"],
       body: String.raw`A ratio of areas can come from a ratio of lengths in more than one way. The picture decides which way is right, so draw it first.
 
 Let $BC=6$ and $CD=2$, with all three points on one line, and join them to a point $A$ off the line. Which of the triangles $ABC$, $ACD$, $ABD$ is the sum of the other two?
@@ -335,6 +338,7 @@ Do not turn this around too quickly. Equal areas say nothing about shape. A tria
 {{item:p-pumac14}}`
     },
     "G1.5.6": {
+      first: ["p-amc12x", "p-amc25", "p-ahsme91", "p-amc02f", "p-amc05c", "p-amc04s"],
       body: String.raw`Most regions in contest problems are none of the shapes with a formula. There are three ways to deal with them: cut the region into pieces and add, complete it to something larger and subtract, or move a piece to where it fits better.
 
 Two rules keep this honest. When adding, the pieces must not overlap. If they do, the overlap has been counted twice:

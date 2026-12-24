@@ -28,6 +28,7 @@ This chapter is about the exact line between integers and all other numbers. Whi
   },
   sections: {
     "N1.6.1": {
+      first: ["a-13a", "a-24b", "a-05f", "a-03a", "a-86a", "a-12p", "a-21l"],
       body: String.raw`The floor $\lfloor x\rfloor$ is the greatest integer that is at most $x$. This holds for negative numbers, too: $\lfloor-1.4\rfloor=-2$, because $-1$ is already greater than $-1.4$. On the number line the floor is the next integer to the left, or $x$ itself. In symbols
 $$\lfloor x\rfloor\le x<\lfloor x\rfloor+1.$$
 Sometimes we need the next integer to the right.
@@ -141,6 +142,7 @@ Each row of {{ref:fig:blocks}} is one block. In a sum or a count with $\lfloor\s
 {{item:a-15u}}`
     },
     "N1.6.2": {
+      first: ["b-02k", "b-52a", "b-98f", "b-23h", "b-02a", "b-07k", "b-98h"],
       body: String.raw`A fraction of integers is an exact number. But is every number such a fraction?
 
 :::definition def-rat | Rational and irrational
@@ -272,6 +274,7 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 {{item:b-16d}}`
     },
     "N1.6.3": {
+      first: ["c-16c", "c-20t", "c-21c", "c-07l", "c-24m", "c-13b", "c-22b"],
       body: String.raw`In Section N1.5.1 we calculated in a given base. Now we turn the task around. We see a finished calculation, and something is missing: the base, a digit or a whole column. The columns tell us what fits.
 
 Multiplying by a single digit works from right to left. We multiply each digit, add the carry, write the remainder on division by $b$ and pass the quotient on. How large can a carry be?
@@ -389,6 +392,7 @@ If two numbers have the same number of digits, the first digit from the left in 
 {{item:c-17n}}`
     },
     "N1.6.4": {
+      first: ["d-88a", "d-07f", "d-87b", "d-97u", "d-86b", "d-22l", "d-16m", "d-20a"],
       body: String.raw`A decimal like $0.7142$ is rounded. If two numbers are very close, or if we count integers near the end of an interval, a rounded value can mislead us. Exact inequalities do not.
 
 Fractions with positive denominators can be compared without division. If $b,d>0$, we multiply $\frac ab<\frac cd$ by $bd$:

@@ -99,7 +99,7 @@
     if (page === "") return { code: `${ch.id}.0`, title: "Introduction", body: data && data.opening.body };
     if (isSection(page)) {
       const s = ch.sections[+page - 1];
-      return s ? { code: s.id, title: s.title, body: data && data.sections[s.id].body, usedBy: data && data.sections[s.id].usedBy } : null;
+      return s ? { code: s.id, title: s.title, body: data && data.sections[s.id].body, usedBy: data && data.sections[s.id].usedBy, first: data && data.sections[s.id].first } : null;
     }
     // The close and the two problem sets follow the last section, numbered on from it (owner, 2026-11-28).
     const after = k => `${ch.id}.${ch.sections.length + k}`;
@@ -454,6 +454,10 @@
     if (p && p.url) return `<p class="prob-note" data-statement-fallback><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">Read the problem on the official archive</a></p>`;
     return `<p class="prob-note">The statement is not available in the app.</p>`;
   }
+  // The first pass (owner, 2026-12-24): in a long practice set a section names five to eight problems
+  // ("first") that make a good first round. They keep their places and numbers and carry a tag.
+  let firstPass = new Set();
+  const firstPassNote = '<p class="learn-note cp-first-note">This is a long set. The problems tagged <span class="cp-first">First pass</span> make a good first round. Come back for the others later.</p>';
   function itemHtml(id) {
     const it = chapter.items[id];
     if (!it) return `<p class="prob-note">[Missing item: ${esc(id)}]</p>`;
@@ -467,7 +471,8 @@
         <div class="cp-given">${givenHtml(it)}</div>
         <p class="lp-sol-title">Solution:</p>${text(it.solution)}${noteHtml(id)}</div>`;
     }
-    const head = `<div class="lp-prob-head cp-prob-head"><span class="lp-prob-n">${label}</span>${sourceHtml(it)}</div>`;
+    const first = firstPass.has(id) ? '<span class="cp-first">First pass</span>' : "";
+    const head = `<div class="lp-prob-head cp-prob-head"><span class="lp-prob-n">${label}</span>${first}${sourceHtml(it)}</div>`;
     const prompt = it.prompt ? `<p class="cp-prompt">${inline(it.prompt)}</p>` : "";
     return `<div class="lp-prob cp-prob" id="cp-${id}">${head}${givenHtml(it)}${hintHtml(id, it)}${prompt}${answerBlock(id, it)}</div>`;
   }
@@ -858,8 +863,9 @@
     if (!isSection(page)) return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1><div class="detail-body lp-body">${text(info.body)}</div>`;
     // Every section teaches first and ends with one Practice heading; the facts about the lesson stand between them.
     const [teach, practice] = String(info.body || "").split(/^### Practice[ \t]*$/m);
+    firstPass = new Set(info.first || []);
     return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1>
-      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n" + practice)}</div>${kit.practiceHtml(info.code)}`;
+      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n") + (firstPass.size ? firstPassNote : "") + text(practice)}</div>${kit.practiceHtml(info.code)}`;
   }
 
   // A section whose title ends in "(Optional)" opens with one note, the same in every book (owner, 2026-12-23;

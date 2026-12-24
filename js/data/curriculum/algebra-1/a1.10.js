@@ -33,6 +33,7 @@ This is also the last chapter of the volume. In Section A1.10.4 and in the Revie
   },
   sections: {
     "A1.10.1": {
+      first: ["d-10p", "d-16m", "d-12l", "d-98u", "d-15h", "d-20c"],
       body: String.raw`A __polynomial__ in $x$ is a sum of the form
 $$P(x)=a_nx^n+a_{n-1}x^{n-1}+\dots+a_1x+a_0.$$
 The numbers $a_0,\dots,a_n$ are its __coefficients__. If $a_n\ne0$, then $n$ is the __degree__ of $P$, $a_n$ is the __leading coefficient__, and $a_0$ is the __constant term__. A polynomial is __monic__ if its leading coefficient is $1$.
@@ -154,6 +155,7 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 {{item:d-18f}}`
     },
     "A1.10.2": {
+      first: ["f-60a", "f-20c", "f-13l", "f-03a", "f-02l", "f-14b", "f-99v"],
       body: String.raw`Let $P(x)=x^3-2x+5$. For $x=2$ the value is $8-4+5=9$. Look at the difference $P(x)-P(2)$ and sort it by powers:
 $$\begin{aligned}P(x)-9&=(x^3-2^3)-2(x-2)\\&=(x-2)(x^2+2x+4)-2(x-2)\\&=(x-2)(x^2+2x+2).\end{aligned}$$
 The factor $x-2$ comes out. So $P(x)=(x-2)(x^2+2x+2)+9$.
@@ -307,6 +309,7 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 {{item:f-08u}}`
     },
     "A1.10.3": {
+      first: ["y-10u", "y-13l", "y-16h", "y-06a", "y-26a", "y-20u"],
       body: String.raw`The equation $x^4-5x^2+4=0$ has the degree $4$. But it contains only $x^2$ and its square. With the name $t=x^2$ it is $t^2-5t+4=0$, so $t=1$ or $t=4$. Then we go back: $x=\pm1$ or $x=\pm2$.
 
 A substitution has two parts. First solve for the new letter. Then go back to $x$, and ask for each value of $t$ how many $x$ belong to it. From $t=-1$ no real $x$ would come.
@@ -411,6 +414,7 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 {{item:y-18c}}`
     },
     "A1.10.4": {
+      first: ["m-25m", "m-13c", "m-10c", "m-72a", "m-13d"],
       body: String.raw`How many real solutions does the equation $|x^2-4x|=3$ have? We can answer in three ways.
 
 - __Cases.__ Either $x^2-4x=3$ or $x^2-4x=-3$. The first equation has the solutions $2\pm\sqrt7$, the second has $1$ and $3$.
@@ -486,6 +490,7 @@ Each change of the representation can lose or add solutions. After squaring we m
 {{item:m-00a}}`
     },
     "A1.10.5": {
+      first: ["v-82a", "v-18b", "v-12c", "v-60a", "v-25m"],
       body: String.raw`In Section A1.10.2 we divided by $x-a$. Now we divide by any polynomial. It works like the long division of numbers. In each step we look only at the leading terms.
 
 Divide $x^3-2x+1$ by $x-1$. Write the missing power as $0x^2$, so that equal powers stay in one column.

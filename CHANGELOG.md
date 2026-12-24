@@ -1,5 +1,7 @@
 # Changelog
 
+**A first pass in long practice sets (Claude, 2026-12-24; owner's request).** The Volume I books have practice sets of up to 56 problems. In each of the 155 sets with twelve problems or more, five to eight now carry the tag First pass beside their number: they rise in difficulty and show the main kinds of problem in the section. A line at the top of the set says so, and "Long practice sets" in *How to Use This Book* explains it. Order and numbers are as before, and shorter sets have no tag.
+
 **Study lists in learning order (Claude, 2026-12-24; owner's request).**
 
 - *Core lists:* the four of them were sorted by the names of the library's sections, so Geometry Core opened with advanced theorems. They now go from the first ideas to the rarest, in five to nine steps with a note each. The claim that nothing in them is rare is gone; the last steps say what can wait. The cards are the same.
