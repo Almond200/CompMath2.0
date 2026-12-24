@@ -536,7 +536,8 @@ window.AppLearnSearch = function (app) {
     if (!m || !m.vector) return null;
     // One clear winner only. Two lists about as close mean the query names a subject, not a list.
     const [best, next] = m.lists.map(l => ({ list: l.list, s: nearness(m.vector, l.own) })).sort((a, b) => b.s - a.s);
-    return best.s >= 0.42 && best.s - next.s >= 0.05 && liveCount(best.list) ? best.list : null;
+    // A route covers a whole subject at one level, so a described subject never means one route; its name finds it.
+    return best.s >= 0.42 && best.s - next.s >= 0.05 && best.list.kind !== "route" && liveCount(best.list) ? best.list : null;
   }
   // Topics of the topic tree in the main search (owner, 2026-12-24): one, and only when the query is the
   // topic's own name or a clear part of it (PracticeTopics.find), or describes it (topicByMeaning). It stands
