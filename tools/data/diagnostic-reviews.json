@@ -7646,5 +7646,2169 @@
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
       "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
     ]
+  },
+  "2016-utah-state-math-contest-junior-29": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "200*197/2 = 19700; the senior paper's key is also D.",
+    "sources": []
+  },
+  "2020-smt-general-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The digits 2, 4, 8, 6 repeat from index 2, and 2018 leaves 2 on division by 4, so the digit is 8.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2020/general-solutions.pdf"
+    ]
+  },
+  "2026-mbmt-lower-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The blocks 10-19 to 1000-1009 give 100 different values from 9 to 999.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2026/abel/nt/solutions.pdf"
+    ]
+  },
+  "2004-columbus-state-tournament-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "334*(-3) over 334*(-7) is 3/7.",
+    "sources": []
+  },
+  "2016-mbmt-upper-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "CD^2 = 320, and (1/2)*36*8*sqrt(5) = 144 sqrt(5).",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/geometry/solutions.pdf"
+    ]
+  },
+  "2022-bmmt-individual-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "One third of 9 sqrt(3) is 3 sqrt(3).",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2022/individual-solutions.pdf"
+    ]
+  },
+  "2018-bmmt-individual-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "7*3*sqrt(5) = 21 sqrt(5) = 46.96, which agrees with x = 1.618.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2018/IF2018S.pdf"
+    ]
+  },
+  "2016-mbmt-lower-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "12 triangles of area sqrt(3) give 12 sqrt(3).",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/geometry/solutions.pdf"
+    ]
+  },
+  "2024-bmmt-individual-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The diagonal of a square with side 14 is 14 sqrt(2).",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2024/individual-solutions.pdf"
+    ]
+  },
+  "2011-smt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "40 + 160 = 200, so EF = 10 sqrt(2).",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2011/geometry-solutions.pdf"
+    ]
+  },
+  "2019-bmmt-individual-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4*2 sqrt(2) = 8 sqrt(2).",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2019/IFa2019S.pdf"
+    ]
+  },
+  "2019-smt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2 BC^2 = 625 - 49 = 576, so BC = 12 sqrt(2).",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2019/geometry-solutions.pdf"
+    ]
+  },
+  "2022-smt-general-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "11 sqrt(2) + sqrt(158) and 11 sqrt(2) - sqrt(158) add up to 22 sqrt(2).",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2022/general-solutions.pdf"
+    ]
+  },
+  "2012-smt-general-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 2 sqrt(3) - 3, and x^2 = 21 - 12 sqrt(3) = 0.2154.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2012/general-solutions.pdf"
+    ]
+  },
+  "2020-smt-general-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "((sqrt(3)-1)/(sqrt(3)+1))^2 = 7 - 4 sqrt(3) = 0.0718.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2020/general-solutions.pdf"
+    ]
+  },
+  "1998-hmmt-february-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The numerator reduces to -(x^2 - x - 1), and test points in all five intervals agree with the key.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/1998/feb/alg/solutions.pdf"
+    ]
+  },
+  "2000-hmmt-february-advanced-topics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct simulation for small n: with positive numbers A answers first, after floor(n/2) noes of A's own.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2000/feb/adv/solutions.pdf"
+    ]
+  },
+  "2000-hmmt-february-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Same signs give 9*12 = 108; (12, -3, 16, -4) also satisfies both conditions and gives 300.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2000/feb/alg/solutions.pdf"
+    ]
+  },
+  "2001-hmmt-february-advanced-topics-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 2 and x = y = z - 1 with 2 <= z <= 10 gives 9.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2001/feb/adv/solutions.pdf"
+    ]
+  },
+  "2001-hmmt-february-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "P(1)/a = (3/4)(1/2)(-1)(-3) = 9/8, so a = 8/9 = P(0) for degree four.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2001/feb/alg/solutions.pdf"
+    ]
+  },
+  "2008-pumac-division-a-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "p = -(x^3-3x+1) + 5x(x-1) has p(2) = -7, p(3) = -11 and p(10) = 521.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraSol.pdf"
+    ]
+  },
+  "2008-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The 18 partitions of 8 into at most five parts give 18*120 = 2160.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsSol.pdf"
+    ]
+  },
+  "2008-pumac-division-b-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The 10 partitions of 6 into at most five parts give 10*120 = 1200.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_CombinatoricsSol-49yr.pdf"
+    ]
+  },
+  "2008-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/(1 - cos 72) = 1.4472 = 1 + sqrt(5)/5.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf"
+    ]
+  },
+  "2008-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The boundary gives the slopes sqrt(3) for x > 0 alone and 2 when both signs of x are allowed, as the key records.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf"
+    ]
+  },
+  "2008-pumac-division-a-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sphere meets each perpendicular plane in a circle of radius sqrt(4-1) through an end of AB; the chord sqrt(7-4) = sqrt(3) subtends 60 at the center, so 30 or 150 at AB.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol.pdf"
+    ]
+  },
+  "2008-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Positive solutions are (2,1) and (3,2); with y = 0 the equation reads 1 - 0 = 1 for x > 0.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol.pdf"
+    ]
+  },
+  "2008-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The interval for 1003 terms ends at 2016030 and the next starts at 2016032, so 2016031 + 6027 = 2022058.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol.pdf"
+    ]
+  },
+  "2008-pumac-division-a-number-theory-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/3+1/5+...+1/15 = 1.0218, so 5 terms fail by size (0.878) and 7 need casework; the published nine-term sum is 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol.pdf"
+    ]
+  },
+  "2009-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*91/6 = 91/3, and the floor of 10 times that is 303.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsASol.pdf"
+    ]
+  },
+  "2009-pumac-division-a-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A rotation symmetry has order 11 and would make all angles equal; two reflections compose to a rotation.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryASol.pdf"
+    ]
+  },
+  "2009-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "216 - 125 = 91 = 30 + 61 and -125 + 216 = 91 = 30 + 61; 6 - 5 = 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryASol.pdf"
+    ]
+  },
+  "2010-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f = s^2 with x = s^2 - s, so f >= 50 sqrt(x) becomes s^2 >= 2500(1 - 1/s); at x = 2400 the sides agree to 2449.49.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraASol.pdf"
+    ]
+  },
+  "2010-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The values are -91, 1092 and -91; n = 28 gives 13, 6 and -7, which divide them.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraASol.pdf"
+    ]
+  },
+  "2010-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The total is 26 + 2 sqrt(61); (26*2*61)/4 = 793, and sqrt(244) gives 26*1*244/4 = 1586.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_GeometryASol.pdf"
+    ]
+  },
+  "2010-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Two planes through the source, or a tetrahedron argument, give 4 for balls away from it; one ball around the source gives 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_GeometryASol.pdf"
+    ]
+  },
+  "2010-pumac-division-a-number-theory-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*2 + 3*3 + 5*5 + 67*67 = 4527.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_NumberTheoryASol.pdf"
+    ]
+  },
+  "2010-pumac-division-b-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "At x = 2400 the nested root is 49.49 and both sides are 2449.49.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_AlgebraBSol.pdf"
+    ]
+  },
+  "2010-duke-math-meet-individual-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The average of k(12-k) for k = 1 to 11 is 286/11 = 26.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2010_Problems.pdf"
+    ]
+  },
+  "2011-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1 - (-1/2)^10*(-4/5))/2 = 1281/2560 for independent games.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/2011_Individual.pdf"
+    ]
+  },
+  "2011-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(x+2)^3 (x-1)^3 has the coefficients 3 and -3, and its value at 2 is 64.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2011_AlgebraASol.pdf"
+    ]
+  },
+  "2011-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The official derivation was rechecked in the audit; the minimum is attained away from the tangent position, and a + b = 17.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2011_GeometryASol.pdf"
+    ]
+  },
+  "2011-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "b = 9 gives b + 6 = 15 and 9 + 15 = 24 = 4!.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2011_NumberTheoryBSol.pdf"
+    ]
+  },
+  "2011-smt-general-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A numerical count of the region gives 111.0, and 79 pi/2 + 3 - 25x = 111.005.",
+    "sources": [
+      "https://www.stanfordmathtournament.com/pdfs/smt2011/general-solutions.pdf"
+    ]
+  },
+  "2012-bmmt-individual-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(-9/4)*(4/9) = -1.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2012/IF2012S.pdf"
+    ]
+  },
+  "2012-chmmc-fall-individual-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Each element k*2013! is divisible by every size up to 2013.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_6d6ab3b10a9d4a4fa338828e160aad6d.pdf"
+    ]
+  },
+  "2012-hmmt-february-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The 18 published cases include x^2(x^2 - 3) twice, for y = pi/3 and 2 pi/3, which leaves 17.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/alg/solutions.pdf"
+    ]
+  },
+  "2012-pumac-division-a-algebra-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A direct count of n < 2012 with base 3 digit sum 7 gives 379.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_AlgebraASol.pdf"
+    ]
+  },
+  "2012-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search gives 1, 2, 6, 18, 54, 162 for 1 to 6 columns, so N = 2*3^38, which ends in 78.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_CombinatoricsASol.pdf"
+    ]
+  },
+  "2012-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4*(1 + 2 sqrt(2) + 2) = 12 + 8 sqrt(2), and 12 + 8 + 2 = 22.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_GeometryASol.pdf"
+    ]
+  },
+  "2012-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "M = (1.4, 4.8), so the area is 4.8*3.6 = 17.28 = 432/25.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_GeometryASol.pdf"
+    ]
+  },
+  "2012-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The centers are sqrt(2) apart and the radii equal, so the square of the tangent is 2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_GeometryASol.pdf"
+    ]
+  },
+  "2012-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For n = 2 the left side is m^2 + m + 1, so m + 1 must be a prime power; m = 82 gives 83, and 82 + 2 = 84.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_NumberTheoryASol.pdf"
+    ]
+  },
+  "2012-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(2/8)*40 = 10 when all 28 pairs are equally likely.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_CombinatoricsBSol.pdf"
+    ]
+  },
+  "2012-pumac-division-b-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "d^2 = 3*8 + 25 = 49 and R = 7/sqrt(3) = 7 sqrt(3)/3, so 7 + 3 + 3 = 13.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_GeometryBSol.pdf"
+    ]
+  },
+  "2012-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum of 7 to 19 is 169; integer third sides occur for a = 8, 10, 17 only, with sum 35.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_NumberTheoryBSol.pdf"
+    ]
+  },
+  "2013-bmmt-individual-18": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "20*2 - 13*3 = 1, and n can be raised by 13 at will, so all 2012 integers work.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf"
+    ]
+  },
+  "2013-bmmt-individual-20": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer check of all nonempty subsets of 0 to 9 gives 44.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf"
+    ]
+  },
+  "2013-bmt-analysis-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "z = 0, 1 and 1/2 - i/2 satisfy the equation, with moduli 0, 1 and sqrt(2)/2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/AnaS2013S.pdf"
+    ]
+  },
+  "2013-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "One cycle for each maximal prime power is optimal, since a product of numbers above 1 with no common factor is at least their sum.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf"
+    ]
+  },
+  "2013-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "64 - (32 + 13 - 6) = 25, so the probability is 25/64.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf"
+    ]
+  },
+  "2013-bmt-discrete-math-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2013 - 2*10*60 = 813, and conjugate pairs give the unit product 1, so 2^813; k = 0 selects all roots and gives 2^2013.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/DisS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "121 + 48 = 169 = 13^2, so the perimeter is 26.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "84 - 2r = 42 + r gives r = 14.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "a = 1/6, b = 1/36 and 6a^2/b^3 = 36^3/6 = 7776.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2(pi/9 - sqrt(3)/12) = 2 pi/9 - sqrt(3)/6 = 0.409.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "14/7 = 18/9 = 2 = 8/4, and sqrt(10*1*3*6) = 6 sqrt(5).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With p = AP in [2,4] and AQ = 6/p, the expression p + 9/p runs from 6 at p = 3 to 13/2 at p = 2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2013-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit's coordinates for E, F and P give the area 1 + sqrt(2).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2013/GeoS2013S.pdf"
+    ]
+  },
+  "2014-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The three orders give 20.83, 21.38 and 22.41, and the smallest has the radius 3 in the middle.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014A.pdf"
+    ]
+  },
+  "2013-chmmc-individual-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "y = (21 sqrt(5) + 27)/82 = 0.90192, and 21 + 5 + 27 + 82 = 135.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_9fb6b947158c439d8a80c083697a0d53.pdf"
+    ]
+  },
+  "2013-chmmc-individual-15": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation confirms 133^5 + 110^5 + 84^5 + 27^5 = 144^5.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_9fb6b947158c439d8a80c083697a0d53.pdf"
+    ]
+  },
+  "2013-lehigh-math-contest-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(x+1)(x^2-2) = x^3 + x^2 - 2x - 2.",
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest13l.pdf"
+    ]
+  },
+  "2013-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4096 + 512 = 4608.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_AlgebraASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "285^2 = 2013 + 276*287 and 287^2 = 2027 + 278*289, and the pattern continues.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_AlgebraASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The set contains swaps such as (1 2) but no product of three disjoint swaps with only (1 2) moved, so only the 48 relabelings that preserve {1,2} remain.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_AlgebraASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1001*6 = 6006; counting the two orders of each of the 3013 edges adds 6026 and gives 12032.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct evaluation for independent games gives f(1/2) = 33/8, f(0) = 3 and f(-1) = 21.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit's recomputation of the smallest cell against the large triangle gives p + q + r = 102.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For every a > 0 the sphere of radius a/2 at (0, 1/4, a/2) works with P = (0, 1/4 - a^2, a), so a is not determined.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryASol.pdf"
+    ]
+  },
+  "2013-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "13 - 12c = 41 + 40c gives c = -7/13 and BD^2 = 253/13.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryASol.pdf"
+    ]
+  },
+  "2013-pumac-division-b-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over all integer coefficients within the bounds finds 43 polynomials.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_AlgebraBSol.pdf"
+    ]
+  },
+  "2014-chmmc-individual-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Groups of 19 need 13 votes each; the audit's comparison of all divisors gives 19.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_4e087105c60445aabc2913f6f5759508.pdf"
+    ]
+  },
+  "2014-duke-math-meet-individual-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer count over all pairs of disjoint subsets gives 321.",
+    "sources": [
+      "https://dukemathmeet.org/2014/indiv_sol.pdf"
+    ]
+  },
+  "2014-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The levels have 1, 3, 6, 10, 15, 18, 19, 18, ... triples, and the product of chains attains the middle level 19.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2014_CombinatoricsASol.pdf"
+    ]
+  },
+  "2014-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With 1008 cyclic shifts, avoiding all of them needs 1008 numbers in the other 1006 positions; for 1007 papers Hall's condition holds.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2014_CombinatoricsASol.pdf"
+    ]
+  },
+  "2014-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The reciprocals of 2, 5, 8, 14, 20, 44, 56, 77 add to exactly 1; modulo 3, n must leave 2, and 5 terms are ruled out by size.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2014_NumberTheoryASol.pdf"
+    ]
+  },
+  "2014-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The strip has area 600 of 5400 for independent arrivals, which is 1/9, so p + q = 10.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2014_CombinatoricsBSol.pdf"
+    ]
+  },
+  "2014-pumac-division-b-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 4: BP:PE = 12:4 = 3, the parts of the quadrilateral are 2 and 2, and (2+4)/2 = 3.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2014_GeometryBSol.pdf"
+    ]
+  },
+  "2015-bmmt-individual-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A check of all 64 subsets gives 18.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf"
+    ]
+  },
+  "2015-bmt-analysis-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "180/20 = 9 = m^2, so |D| = |m|^5 = 243.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015S.pdf"
+    ]
+  },
+  "2015-bmt-analysis-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum is less than n^2, so the expression lies between 0 and 1/n.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/AnaS2015S.pdf"
+    ]
+  },
+  "2015-duke-math-meet-individual-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(0.64 + 0.25)/(0.8 + 0.5) = 0.89/1.3 = 89/130 for independent balls.",
+    "sources": [
+      "https://dukemathmeet.org/2015/indiv_sol.pdf"
+    ]
+  },
+  "2015-mbmt-lower-counting-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(256 - 70)/2 = 93 of 256 for independent decisions.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/fermat/counting/problems.pdf"
+    ]
+  },
+  "2015-mbmt-lower-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 36 gives the angles 72, 72, 36; D = A gives an equilateral triangle with 60.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/fermat/geometry/problems.pdf"
+    ]
+  },
+  "2015-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "P = (x^2 + x + 1)^2 (x^2 - 7x + 7).",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_AlgebraASol.pdf"
+    ]
+  },
+  "2015-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numbers of the form sqrt(a) stay below (1 + sqrt 5)/2 and those of the form 1 + sqrt(a) start at 2, so the gap is 2 - 1.618 = 0.382 = (3 - sqrt 5)/2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_AlgebraASol.pdf"
+    ]
+  },
+  "2015-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "p = 1/7 gives 7 + 49 + 343 + 2401 = 2800.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_CombinatoricsASol.pdf"
+    ]
+  },
+  "2015-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Strongly connected tournaments on 1, 3, 4, 5 teams number 1, 1, 1, 6 up to relabeling, and 1 + 2013 + 2012 + 6*2011 = 16092.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_CombinatoricsASol.pdf"
+    ]
+  },
+  "2015-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2/AE = 1/4 + 1/10 = 7/20, and 1/AM = 7/20 - 1/8 = 9/40, so AM = 40/9.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_GeometryASol.pdf"
+    ]
+  },
+  "2015-pumac-division-b-algebra-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer count over the integer pairs gives 281.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_AlgebraBSol.pdf"
+    ]
+  },
+  "2016-bmt-analysis-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "a3 = 3/2, a4 = -7/6, a2 = 32, a1 = -26/3 and a0 = -2 + 81/2 = 77/2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/AnaS2016A.pdf"
+    ]
+  },
+  "2016-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(x) - f(1/x) adds x^m over m = 2^a 3^b (6k +- 1), which is every positive integer once, so x/(1-x) = 2016.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_AlgebraASol.pdf"
+    ]
+  },
+  "2016-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With k values seen, the next draw after a new value is new with chance (2016-k)/2016; summing k = 1 to 2015 gives 2015/2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsASol.pdf"
+    ]
+  },
+  "2016-pumac-division-a-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For independent trains y = 35 and z = 15, with product 525.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsASol.pdf"
+    ]
+  },
+  "2016-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A direct search over odd n > 1 gives 161.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryASol.pdf"
+    ]
+  },
+  "2017-bmt-geometry-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(3/4)(11/18)(25/48) = 275/1152.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/GeoS2017A.pdf"
+    ]
+  },
+  "2017-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A chord at distance 7 has length 48, and 48*32/2 = 768; the common region is a disk of radius 7.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/GeoS2017A.pdf"
+    ]
+  },
+  "2017-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(AB/AC)^2 = 4/5 and sin C = (2/sqrt 5) sin B <= 2/sqrt 5, reached for B = 90 degrees.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/GeoS2017A.pdf"
+    ]
+  },
+  "2017-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A numerical sign check of the difference of the sums shows zeros at 0 and near 1.0049 and -1.0049 only.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Algebra_A_Solutions.pdf"
+    ]
+  },
+  "2017-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sum k(k-1) / (99 sum k) = 2*C(101,3)/(99*C(101,2)) = 2/3.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_A_Solutions.pdf"
+    ]
+  },
+  "2017-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit computes 16 for the printed sides AB, BC and 33 for the sides AB, AC of the worked solution.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Geo_A_Solutions.pdf"
+    ]
+  },
+  "2017-pumac-division-a-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 + 10 + 12 + 14 = 42; each extends with new primes for the later neighbors.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2017_NT_A_SolRevised.pdf"
+    ]
+  },
+  "2017-pumac-division-a-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For n = 1 to 11 the factors are 3, 5, 3, 7, 3, 5, 3, 13, 3, 5, 3, repeating with period 12; n = 12 gives the prime 2277377. The audit ruled out smaller N.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2017_NT_A_SolRevised.pdf"
+    ]
+  },
+  "2017-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer count over all 289 pairs gives 112.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2017_NT_A_SolRevised.pdf"
+    ]
+  },
+  "2017-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x^(x^x) = x^3 gives x^x = 3 and 3^3 = 27; x = 1 gives 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Algebra_B_Solutions.pdf"
+    ]
+  },
+  "2018-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "11^3 = 1331 and 11*10*9 = 990.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/COSP18A.pdf"
+    ]
+  },
+  "2018-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "d = 1/2 gives 3 pi/4; with flat faces 2 pi (1+d) + A = 3(2 pi (1-d) + A), A = pi(1-d^2), gives (4 sqrt 7 - 10) pi.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2018/GEOSP18A.pdf"
+    ]
+  },
+  "2018-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(6*2^2018 - 6)/6^2018 = (2^2018 - 1)/6^2017, and 2 + 1 + 6 + 2018 + 2017 = 4044.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Combinatorics-A-Solutions.pdf"
+    ]
+  },
+  "2018-pumac-division-b-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "E = (30, 15) with AB along x and tangent length 15 from E; F = (10, 0) gives EF = 25 = 10 + 15 and area 10*15/2 = 75.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Geometry-B-Solutions.pdf"
+    ]
+  },
+  "2019-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The angles add to 3403/1260 of a full turn, in lowest terms, so the order is 1260.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
+    ]
+  },
+  "2019-bmt-algebra-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer count with the inclusive bound 100 gives 1401.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/algebra-solutions.pdf"
+    ]
+  },
+  "2019-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1-p)/(2-p) with p = 2^-2018 equals (2^2018 - 1)/(2^2019 - 1).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
+    ]
+  },
+  "2019-bmt-discrete-math-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(49)(25) = 1225 gives a = 42 and b = 30, with 1/42 + 1/30 = 2/35.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/discrete-solutions.pdf"
+    ]
+  },
+  "2019-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit bounds the area directly and checks numerically that valid slices approach the published limit, 330.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf"
+    ]
+  },
+  "2019-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(h^2 - 1260)(h^2 + 20) = 0 gives h = 6 sqrt 35 and the area 36 sqrt 35.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2019/geometry-solutions.pdf"
+    ]
+  },
+  "2020-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "r^2 + (1-r)^2 = 2(r-1/2)^2 + 1/2, so the least area is pi/2 and m + n = 3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ]
+  },
+  "2020-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit confirms the triangular minimizer and the least parameter sum, 2029.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2020/geometry-solutions.pdf"
+    ]
+  },
+  "2020-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A count over all 6^4 walks gives 90 returns and 90 walks to the edge, so 180/1296 = 5/36.",
+    "sources": [
+      "https://math.duke.edu/sites/math.duke.edu/files/documents/DMM_2020_Problems_And_Solutions.pdf"
+    ]
+  },
+  "2021-bmt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 2.249 gives 10 and x = 2.25 gives 11; x = -4 gives 10.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
+    ]
+  },
+  "2021-bmt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The system gives f(1/2) = 45/8, f(2) = 153/32 and f(-1) = 45/32.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/algebra-solutions.pdf"
+    ]
+  },
+  "2021-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "41 = 16 + 25; the audit checks straight unfoldings and routes through vertices.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2021/geometry-solutions.pdf"
+    ]
+  },
+  "2022-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "R = 4/(2*(1/6)) = 12, sin A = sqrt(35)/6 and BC = 24 sin A = 4 sqrt 35.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
+    ]
+  },
+  "2022-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The value stays open: a valid configuration gives 725, below the published 735, so the problem uses self-check.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
+    ]
+  },
+  "2022-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit's coordinates give 2 sqrt 21 for an acute angle at A and 2 sqrt 21/7 for an obtuse one.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2022/geometry-solutions.pdf"
+    ]
+  },
+  "2023-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(16 + 4) = 2 sqrt 5.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
+    ]
+  },
+  "2023-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A numerical example gives the ratio 4 sqrt 3 between the two differences, and 192/(4 sqrt 3) = 16 sqrt 3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
+    ]
+  },
+  "2023-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "b^2 + c^2 = 162 + a^2/2 and a^2 = b^2 + c^2 - 2*126*2/7 = b^2 + c^2 - 72, so a^2 = 180.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
+    ]
+  },
+  "2023-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit computes 156/25 for both triangles that fit the data.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
+    ]
+  },
+  "2024-bmt-discrete-math-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over all ways to share the factors gives one pair with a 13, and 5 equal results of 81.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2024/discrete-solutions.pdf"
+    ]
+  },
+  "2025-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With distinct numbers the sum of the ninth powers is -10^-9 and the product -(512*10^9 - 1)/10^10, which gives the digit sum 89; the case of repeated numbers is open, so the problem uses self-check.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/algebra-solutions.pdf"
+    ]
+  },
+  "2025-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Triangles DXH and DAX are similar with ratio 3:4, so DX = 12, DA = 16, DH = 9; DB, DC = 24, 6 and AB + AC = sqrt(832) + sqrt(292) = 8 sqrt 13 + 2 sqrt 73.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2025/geometry-solutions.pdf"
+    ]
+  },
+  "2017-cmimc-computer-science-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "12/2 + 1 - 1/13 = 90/13.",
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_ComputerScience_S.pdf"
+    ]
+  },
+  "2017-duke-math-meet-individual-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "C(12,4) = 495.",
+    "sources": [
+      "https://dukemathmeet.org/2017/indiv_sol.pdf"
+    ]
+  },
+  "2018-cmimc-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The region depends on the joint distribution of the two schedules, so the problem uses self-check.",
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics_S.pdf"
+    ]
+  },
+  "2018-cmimc-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An exact recursion over the two counts gives 31789157162171/95367431640625.",
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2018_Combinatorics_S.pdf"
+    ]
+  },
+  "2019-calgary-junior-math-contest-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "N = 36, 156 and 540 are the values from 13 to 700.",
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-sol-v2.pdf"
+    ]
+  },
+  "2019-duke-math-meet-individual-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The answer depends on the unspecified choice of shots, so the problem uses self-check.",
+    "sources": [
+      "https://sites.math.duke.edu/dumu/mathmeet/prob/DMM_2019_Solutions.pdf"
+    ]
+  },
+  "2019-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "R = 13*14*15/(4*84) = 65/8, and each circle through H has a diameter from H of length 2R = 65/4.",
+    "sources": []
+  },
+  "2020-lehigh-math-contest-36": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "t^4 + 1/t^4 = 14, so t^2 + 1/t^2 = 4 and s^2 = 6.",
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2020-lehigh-math-contest-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(r1 - r2)^2 = p^2 - 4 = 1, so p = sqrt 5.",
+    "sources": [
+      "https://www.lehigh.edu/~dmd1/hstest20.pdf"
+    ]
+  },
+  "2023-mbmt-lower-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "33 - 16 = 17 positive ones; the negative ones -3, -9, ... never end.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2023/bernoulli/nt/solutions.pdf"
+    ]
+  },
+  "2025-chmmc-individual-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2024*45/44 = 2070 = 2025*46/45, so two cuts agree; one more cut only swaps 2024 and 2025. That leaves 6.",
+    "sources": [
+      "https://www.caltechmathmeet.org/_files/ugd/006423_b0f218885a5445a382b1394779ce59da.pdf"
+    ]
+  },
+  "2025-mbmt-lower-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Sliding arc AF by 1 gives arc EC, so the region has the area of the unit square with base 1 and height 1.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2025/erdos/geometry/solutions.pdf"
+    ]
+  },
+  "2025-mbmt-lower-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(36 + 64) = 10 and sqrt(1296 + 64) = 4 sqrt 85.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2025/erdos/geometry/solutions.pdf"
+    ]
+  },
+  "2026-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The payments total 2 + 2U with U uniform on [0,1], so the chance is (4 - pi)/2; a recursion gives 0.4292.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/comb/solutions.pdf"
+    ]
+  },
+  "2026-hmmt-february-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "CX*CY = 24 = TC^2 - l^2 = 108 - 12 sqrt 3 l, so l = 7/sqrt 3 = 7 sqrt 3/3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/feb/geo/solutions.pdf"
+    ]
+  },
+  "2015-columbus-state-tournament-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(r+s)(s-r) = 9 gives sums 9 and 3 with integer roots.",
+    "sources": []
+  },
+  "1997-umd-hsmc-part-i-25": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listing gives 31 as the largest unique total with zero allowed, and 40 with both kinds present.",
+    "sources": []
+  },
+  "1998-umd-hsmc-part-i-16": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1000 - 729 = 271.",
+    "sources": []
+  },
+  "2002-columbus-state-tournament-43": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "-a + 2 = a^2 and 2 - a = a^2 agree; a = -2 gives the real double root 1, while a = 1 gives no real roots.",
+    "sources": []
+  },
+  "2003-columbus-state-tournament-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(x+2)(6x-m) - (2x-1)(3x+1) = (13-m)x + 1 - 2m, so m = 13 leaves -25 = 0.",
+    "sources": []
+  },
+  "2003-columbus-state-tournament-26": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "11*169 + 144 = 1859 + 144 = 2003, and 22 + 48 - 65 = 5.",
+    "sources": []
+  },
+  "2005-fermat-contest-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "q = 3k^2 with 1 <= k <= 57 gives 57 values, and p = q + 6k is positive.",
+    "sources": []
+  },
+  "2009-columbus-state-tournament-17": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "-1 + 490 - 117600 = -117111, which leaves 889 modulo 1000.",
+    "sources": []
+  },
+  "2012-utah-state-math-contest-junior-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "L/10 = (300 + L)/20 gives 300 (choice D); 300/20*10 = 150 (choice A).",
+    "sources": []
+  },
+  "2012-utah-state-math-contest-senior-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2(x - r1)...(x - r10) with rational r_i of product -5/2 has the required first and last coefficients.",
+    "sources": []
+  },
+  "2012-utah-state-math-contest-senior-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "300 m in 15 s is 20 m/s, so the train is 100 m long.",
+    "sources": []
+  },
+  "2012-utah-state-math-contest-senior-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "At C the speeds agree, and the area under A's graph up to C is larger.",
+    "sources": []
+  },
+  "2012-utah-state-math-contest-senior-28": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "252*4^5 = 63*4^6 = 258048.",
+    "sources": []
+  },
+  "2014-columbus-state-tournament-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*19*53 = 2014 and 2^3 = 8.",
+    "sources": []
+  },
+  "2014-utah-state-math-contest-junior-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "P + (shifted P) = 1 - 1 + 1 - ... = 1/2, so P = 1/4.",
+    "sources": []
+  },
+  "2014-utah-state-math-contest-junior-30": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - 0.81 = 0.19.",
+    "sources": []
+  },
+  "2014-utah-state-math-contest-senior-20": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(-a)(-a-1)...(-a-n+1)/n! = (-1)^n (a,n)/n!.",
+    "sources": []
+  },
+  "2014-utah-state-math-contest-senior-30": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.81 - 0.76 = 0.05.",
+    "sources": []
+  },
+  "2015-columbus-state-tournament-36": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3(1 - 2^-2015)/(1 - 1/2) = 3(2^2015 - 1)/2^2014.",
+    "sources": []
+  },
+  "2015-columbus-state-tournament-49": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Storage 8x + 12y, with 10x + 20y <= 140 and 6x + 8y <= 72, is choice B.",
+    "sources": []
+  },
+  "2016-utah-state-math-contest-junior-12": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The seven one-sided shapes give 10 pieces when the two colorings are told apart.",
+    "sources": []
+  },
+  "2016-utah-state-math-contest-junior-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Removing a value below the mean raises it, and adding a value above the mean raises it; with ties a mean can stay the same.",
+    "sources": []
+  },
+  "2019-utah-state-math-contest-junior-27": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - 9/16 = 7/16 for independent candies.",
+    "sources": []
+  },
+  "2019-columbus-state-tournament-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "a = 2018 and b = 1 give a + 3b = 2021, with units digit 1.",
+    "sources": []
+  },
+  "2021-pascal-contest-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer count of the possible sets gives 22 values of s.",
+    "sources": []
+  },
+  "2022-columbus-state-tournament-18": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Among meeting rays the angles at A and X have the same distribution, so OX < OA has the chance 1/2.",
+    "sources": []
+  },
+  "2002-fermat-contest-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2n + 1 = 81 gives n = 40.",
+    "sources": []
+  },
+  "2010-fermat-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "44*45 = 1980 terms give 88, and 30 terms of 1/45 give 2/3.",
+    "sources": []
+  },
+  "2025-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "a = 3 gives N = 3000/8 = 375, and no other digit a gives a^2 - 1 dividing 1000.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/feb/algnt/solutions.pdf"
+    ]
+  },
+  "2013-hmmt-november-theme-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4096 - 2048 - 64 + 32 + 1 = 2017.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/solutions.pdf"
+    ]
+  },
+  "2013-hmmt-november-theme-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "-2048 + 32 + 3 = -2013, so the digits are 200203.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/solutions.pdf"
+    ]
+  },
+  "2026-mbmt-upper-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The blocks 10-19 to 1000-1009 give 100 different values from 9 to 999.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2026/jacobi/nt/solutions.pdf"
+    ]
+  },
+  "2001-hmmt-february-algebra-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 2 and x = y = z - 1 with 2 <= z <= 10 gives 9.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2001/feb/alg/solutions.pdf"
+    ]
+  },
+  "2008-pumac-division-b-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "p = -(x^3-3x+1) + 5x(x-1) has p(2) = -7, p(3) = -11 and p(10) = 521.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_AlgebraSol-4b87.pdf"
+    ]
+  },
+  "2008-pumac-division-b-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/(1 - cos 72) = 1.4472 = 1 + sqrt(5)/5.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol-sar4.pdf"
+    ]
+  },
+  "2008-pumac-division-b-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The boundary gives the slopes sqrt(3) for x > 0 alone and 2 when both signs of x are allowed, as the key records.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_GeometrySol-sar4.pdf"
+    ]
+  },
+  "2008-pumac-division-b-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Positive solutions are (2,1) and (3,2); with y = 0 the equation reads 1 - 0 = 1 for x > 0.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf"
+    ]
+  },
+  "2008-pumac-division-b-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The interval for 1003 terms ends at 2016030 and the next starts at 2016032, so 2016031 + 6027 = 2022058.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf"
+    ]
+  },
+  "2008-pumac-division-b-number-theory-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/3+1/5+...+1/15 = 1.0218, so 5 terms fail by size (0.878) and 7 need casework; the published nine-term sum is 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2008_NumberTheorySol-j4w8.pdf"
+    ]
+  },
+  "2009-pumac-division-b-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*91/6 = 91/3, and the floor of 10 times that is 303.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_CombinatoricsBSol.pdf"
+    ]
+  },
+  "2009-pumac-division-b-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A rotation symmetry has order 11 and would make all angles equal; two reflections compose to a rotation.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_GeometryBSol.pdf"
+    ]
+  },
+  "2009-pumac-division-b-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "216 - 125 = 91 = 30 + 61 and -125 + 216 = 91 = 30 + 61; 6 - 5 = 1.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2009_NumberTheoryBSol.pdf"
+    ]
+  },
+  "2010-pumac-division-b-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The total is 26 + 2 sqrt(61); (26*2*61)/4 = 793, and sqrt(244) gives 26*1*244/4 = 1586.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2010_GeometryBSol.pdf"
+    ]
+  },
+  "2011-pumac-division-b-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(x+2)^3 (x-1)^3 has the coefficients 3 and -3, and its value at 2 is 64.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2011_AlgebraBSol.pdf"
+    ]
+  },
+  "2011-pumac-division-b-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The official derivation was rechecked in the audit; the minimum is attained away from the tangent position, and a + b = 17.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2011_GeometryBSol.pdf"
+    ]
+  },
+  "2012-pumac-division-b-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search gives 1, 2, 6, 18, 54, 162 for 1 to 6 columns, so N = 2*3^38, which ends in 78.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_CombinatoricsBSol.pdf"
+    ]
+  },
+  "2012-pumac-division-b-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4*(1 + 2 sqrt(2) + 2) = 12 + 8 sqrt(2), and 12 + 8 + 2 = 22.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_GeometryBSol.pdf"
+    ]
+  },
+  "2012-pumac-division-b-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "M = (1.4, 4.8), so the area is 4.8*3.6 = 17.28 = 432/25.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2012_GeometryBSol.pdf"
+    ]
+  },
+  "2013-pumac-division-b-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "285^2 = 2013 + 276*287 and 287^2 = 2027 + 278*289, and the pattern continues.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_AlgebraBSol.pdf"
+    ]
+  },
+  "2013-pumac-division-b-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1001*6 = 6006; counting the two orders of each of the 3013 edges adds 6026 and gives 12032.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_CombinatoricsBSol.pdf"
+    ]
+  },
+  "2013-pumac-division-b-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The audit's recomputation of the smallest cell against the large triangle gives p + q + r = 102.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2013_GeometryBSol.pdf"
+    ]
+  },
+  "2014-pumac-division-b-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The reciprocals of 2, 5, 8, 14, 20, 44, 56, 77 add to exactly 1; modulo 3, n must leave 2, and 5 terms are ruled out by size.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2014_NumberTheoryBSol.pdf"
+    ]
+  },
+  "2015-mbmt-upper-counting-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(256 - 70)/2 = 93 of 256 for independent decisions.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/euler/counting/problems.pdf"
+    ]
+  },
+  "2015-mbmt-upper-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x = 36 gives the angles 72, 72, 36; D = A gives an equilateral triangle with 60.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/euler/geometry/problems.pdf"
+    ]
+  },
+  "2015-pumac-division-b-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "P = (x^2 + x + 1)^2 (x^2 - 7x + 7).",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_AlgebraBSol.pdf"
+    ]
+  },
+  "2015-pumac-division-b-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numbers of the form sqrt(a) stay below (1 + sqrt 5)/2 and those of the form 1 + sqrt(a) start at 2, so the gap is 2 - 1.618 = 0.382 = (3 - sqrt 5)/2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2015_AlgebraBSol.pdf"
+    ]
+  },
+  "2016-pumac-division-b-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With k values seen, the next draw after a new value is new with chance (2016-k)/2016; summing k = 1 to 2015 gives 2015/2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_CombinatoricsBSol.pdf"
+    ]
+  },
+  "2016-pumac-division-b-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A direct search over odd n > 1 gives 161.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2016_NumberTheoryBSol.pdf"
+    ]
+  },
+  "2017-pumac-division-b-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A numerical sign check of the difference of the sums shows zeros at 0 and near 1.0049 and -1.0049 only.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Algebra_B_Solutions.pdf"
+    ]
+  },
+  "2017-pumac-division-b-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sum k(k-1) / (99 sum k) = 2*C(101,3)/(99*C(101,2)) = 2/3.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_Combo_B_Solutions.pdf"
+    ]
+  },
+  "2017-pumac-division-b-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 + 10 + 12 + 14 = 42; each extends with new primes for the later neighbors.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_B_Solutions.pdf"
+    ]
+  },
+  "2017-pumac-division-b-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For n = 1 to 11 the factors are 3, 5, 3, 7, 3, 5, 3, 13, 3, 5, 3, repeating with period 12; n = 12 gives the prime 2277377. The audit ruled out smaller N.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC2017_NT_B_Solutions.pdf"
+    ]
+  },
+  "2018-pumac-division-b-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(6*2^2018 - 6)/6^2018 = (2^2018 - 1)/6^2017, and 2 + 1 + 6 + 2018 + 2017 = 4044.",
+    "sources": [
+      "https://pumac.princeton.edu/s/Combinatorics-B-Solutions.pdf"
+    ]
+  },
+  "2025-mbmt-upper-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(36 + 64) = 10 and sqrt(1296 + 64) = 4 sqrt 85.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2025/weierstrass/geometry/solutions.pdf"
+    ]
+  },
+  "2016-utah-state-math-contest-senior-11": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The seven one-sided shapes give 10 pieces when the two colorings are told apart.",
+    "sources": []
+  },
+  "2019-utah-state-math-contest-senior-30": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 - 9/16 = 7/16 for independent candies.",
+    "sources": []
   }
 }

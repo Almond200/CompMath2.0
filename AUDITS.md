@@ -4961,3 +4961,7 @@ Found by recomputing the keys while choosing problems for N1.5, and compared wit
 The derivation: $n-S(n)=10m-S(m)$ for the tens part $m$. It rises strictly from 9 at $m=1$ through 972 at $m=99$ to 999 at $m=100$, and it is 1008 at $m=101$. A direct search agrees.
 
 Ratings and cards are unchanged. No Mark your mistake follow-up is added, so the review register has no entry for them.
+
+## Mark your mistake for the older corrected problems (2026-12-24)
+
+The owner made a follow-up the default for every edited problem on 2026-12-24. Every problem with a grading note and every statement or key repair recorded above was checked against `review-guidance.js`. The 223 without a follow-up now have one, with an entry in the review register. This replaces the lines above that say no follow-up was added. No key, card or rating changed. Many answers were recomputed, and all of those agree with their keys. A few problems whose answer depends on an unstated assumption keep their self-check.
