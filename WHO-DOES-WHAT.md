@@ -18,7 +18,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | Topics a reader recommended: four new sections and five additions in the textbooks (CR-20) | `claude/loving-hopper-0ipw9l` | 2026-12-24 | Done. |
-| Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/loving-hopper-0ipw9l` | 2026-12-23 | In progress again since 2026-12-24 at the owner's word; G2.1 to G2.5 merged, G2.6 drafted ([guide](tools/curriculum/figures/pass/README.md)). |
+| Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/loving-hopper-0ipw9l` | 2026-12-23 | In progress again since 2026-12-24 at the owner's word; Geometry II is done; Geometry I is next ([guide](tools/curriculum/figures/pass/README.md)). |
 | Claude | Recent contests the archive lacks (2026 MMATHS and others), with keys, tags, ratings and follow-ups; then finding problems by their statement text | `claude/loving-hopper-0ipw9l` | 2026-12-24 | After the figure pass. |
 | Claude | Lessons in the main search | `claude/clever-goodall-4l3odz` | 2026-12-23 | Done. |
 | Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |

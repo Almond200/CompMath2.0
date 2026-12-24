@@ -1,5 +1,10 @@
 # Changelog
 
+**The figure pass: Geometry II is finished (Claude, 2026-12-24; owner's request).**
+- 424 diagrams in G2.6 to G2.14, each computed from its problem's numbers, checked against the lengths and angles its solution claims, and looked at. With G2.1 to G2.5 the book gained 545.
+- Fixed on the way: a "hexagon" in G2.11 whose drawing showed that it was a triangle. Its far vertices are now $3$ from the pole, and its area is $\frac{9\sqrt3}2$.
+- `quick.py` can draw solids seen from the first octant (`octant`), and `place.py` knows every kind of figure script.
+
 **Topics a reader recommended, added to the textbooks (Claude, 2026-12-24; owner's request).**
 - Four new sections: C1.10.5 Games and winning strategies, C2.4.7 Winning and losing positions, N1.7.6 Weekdays and leap years, and N3.9.6 Complementary floor sequences (Optional).
 - Five additions inside sections: when $\sigma(n)$ is odd (N2.4.2), sums of largest odd divisors (N3.4.2), reciprocal sums over the roots (A3.3.1), integer-valued polynomials (A3.7.2) and phantom points (G3.1.5).

@@ -382,7 +382,9 @@ Chapter G2.14 uses the same operations in three dimensions, where the determinan
       q: String.raw`Two vectors of the same length are drawn from one point. Their sum points`,
       choices: [String.raw`along the bisector of the angle between them`, String.raw`along the longer of the two`, String.raw`perpendicular to the first of them`, String.raw`in a direction that depends on the common length, not only on the two directions`],
       answer: "A",
-      solution: String.raw`Drawn head to tail from one point, the two vectors and their sum make a parallelogram with equal sides: a rhombus. A diagonal of a rhombus bisects its angles (it splits the rhombus into two congruent triangles, SSS). Scaling both vectors by the same factor scales the sum without changing its direction. {{ref:ex-open}} finishes the opening problem with this.`
+      solution: String.raw`Drawn head to tail from one point, the two vectors and their sum make a parallelogram with equal sides: a rhombus ({{ref:fig:c-open}}). A diagonal of a rhombus bisects its angles (it splits the rhombus into two congruent triangles, SSS). Scaling both vectors by the same factor scales the sum without changing its direction. {{ref:ex-open}} finishes the opening problem with this.
+
+{{fig:c-open}}`
     },
     "ex-amc24": {
       kind: "example", slug: "2024-amc-12a-7",
@@ -400,7 +402,9 @@ The positions of the individual points were never needed. A sum of vectors from 
       q: String.raw`Which expression names the same point whichever origin is chosen?`,
       choices: [String.raw`$A+B-C$`, String.raw`$A+B$`, String.raw`$\frac12(A+B+C)$`, String.raw`$2A+B$`],
       answer: "A",
-      solution: String.raw`Its coefficients add to $1+1-1=1$; the others add to $2$, $\frac32$ and $3$. It is the fourth vertex of the parallelogram with sides $CA$ and $CB$: $A+B-C=C+(A-C)+(B-C)$.`
+      solution: String.raw`Its coefficients add to $1+1-1=1$; the others add to $2$, $\frac32$ and $3$ ({{ref:fig:c-origin}}). It is the fourth vertex of the parallelogram with sides $CA$ and $CB$: $A+B-C=C+(A-C)+(B-C)$.
+
+{{fig:c-origin}}`
     },
     "ex-open": {
       kind: "example", slug: "2018-amc-12a-23",
@@ -417,7 +421,9 @@ __What signaled vectors.__ $M$ and $N$ are midpoints, so $N-M$ has coefficients 
       kind: "checkpoint",
       q: String.raw`Let $A=(1,2)$ and $B=(4,8)$. The point $P$ of line $AB$ outside the segment $AB$ with $PA=2\,PB$ is $(x,y)$. Find $x$.`,
       answer: "7", prompt: "Enter $x$.",
-      solution: String.raw`Write $P=A+t(B-A)$. Then $PA:PB=|t|:|1-t|$, and $|t|=2|1-t|$ gives $t=\frac23$ or $t=2$. The value $\frac23$ is inside the segment, so $t=2$ and $P=(1,2)+2(3,6)=(7,14)$.`
+      solution: String.raw`Write $P=A+t(B-A)$ ({{ref:fig:c-external}}). Then $PA:PB=|t|:|1-t|$, and $|t|=2|1-t|$ gives $t=\frac23$ or $t=2$. The value $\frac23$ is inside the segment, so $t=2$ and $P=(1,2)+2(3,6)=(7,14)$.
+
+{{fig:c-external}}`
     },
     "ex-aime09": {
       kind: "example", slug: "2009-aime-i-4",
@@ -435,23 +441,31 @@ The same computation with $AM=\alpha\cdot AB$ and $AN=\beta\cdot AD$ gives $\fra
     "p-hex86": {
       kind: "practice", slug: "1986-ahsme-19",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Alice's displacement is the sum of three vectors: $2$ km along one side, $2$ km along the next (turned $60^\circ$), and $1$ km along the third (turned $120^\circ$ from the first). With the first side along the $x$-axis, these are $(2,0)$, $(1,\sqrt3)$ and $\left(-\frac12,\frac{\sqrt3}2\right)$, whose sum is $\left(\frac52,\frac{3\sqrt3}2\right)$. Its length is $\sqrt{\frac{25}4+\frac{27}4}=\sqrt{13}$, choice (A).`
+      solution: String.raw`Alice's displacement is the sum of three vectors: $2$ km along one side, $2$ km along the next (turned $60^\circ$), and $1$ km along the third (turned $120^\circ$ from the first) ({{ref:fig:p-hex86}}). With the first side along the $x$-axis, these are $(2,0)$, $(1,\sqrt3)$ and $\left(-\frac12,\frac{\sqrt3}2\right)$, whose sum is $\left(\frac52,\frac{3\sqrt3}2\right)$. Its length is $\sqrt{\frac{25}4+\frac{27}4}=\sqrt{13}$, choice (A).
+
+{{fig:p-hex86}}`
     },
     "p-ray": {
       kind: "practice",
       problem: String.raw`Let $A=(2,-1)$ and $B=(5,3)$. The point of the ray from $A$ through $B$ at distance $10$ from $A$ is $(x,y)$. Find $x+y$.`,
       answer: "15", prompt: "Enter $x+y$.",
-      solution: String.raw`$\overrightarrow{AB}=(3,4)$ has length $5$, so the point is $A+2\overrightarrow{AB}=(2,-1)+(6,8)=(8,7)$ (the parameter $t=2$ is positive, so the point is on the ray). Then $x+y=15$.`
+      solution: String.raw`$\overrightarrow{AB}=(3,4)$ has length $5$, so the point is $A+2\overrightarrow{AB}=(2,-1)+(6,8)=(8,7)$ (the parameter $t=2$ is positive, so the point is on the ray) ({{ref:fig:p-ray}}). Then $x+y=15$.
+
+{{fig:p-ray}}`
     },
     "p-ahsme64": {
       kind: "practice", slug: "1964-ahsme-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`As vectors from $O$, $R=P+Q$, so $\overrightarrow{QR}=R-Q=P=\overrightarrow{OP}$ and likewise $\overrightarrow{PR}=\overrightarrow{OQ}$. Opposite sides are equal and parallel, so $OPRQ$ is a parallelogram, unless $P$ and $Q$ are collinear with $O$, when all four points lie on one line. A trapezoid needs exactly one pair of parallel sides, and here both pairs are always parallel. Choice (D).`
+      solution: String.raw`As vectors from $O$, $R=P+Q$, so $\overrightarrow{QR}=R-Q=P=\overrightarrow{OP}$ and likewise $\overrightarrow{PR}=\overrightarrow{OQ}$ ({{ref:fig:p-ahsme64}}). Opposite sides are equal and parallel, so $OPRQ$ is a parallelogram, unless $P$ and $Q$ are collinear with $O$, when all four points lie on one line. A trapezoid needs exactly one pair of parallel sides, and here both pairs are always parallel. Choice (D).
+
+{{fig:p-ahsme64}}`
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-40",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take $B$ as the origin, with $\mathbf a=\overrightarrow{BA}$ and $\mathbf c=\overrightarrow{BC}$. The midpoint of $AC$ is $D=\frac12(\mathbf a+\mathbf c)$, and $E$, the midpoint of $BD$, is $\frac14(\mathbf a+\mathbf c)$. The point $F$ is on line $BA$, so $F=x\mathbf a$, and on line $CE$, so $F=(1-t)\mathbf c+t\cdot\frac14(\mathbf a+\mathbf c)$. Comparing coefficients: the coefficient of $\mathbf c$ gives $1-t+\frac t4=0$, so $t=\frac43$, and then $x=\frac t4=\frac13$. So $BF=\frac13BA$ and $BA=15$, choice (C).`
+      solution: String.raw`Take $B$ as the origin, with $\mathbf a=\overrightarrow{BA}$ and $\mathbf c=\overrightarrow{BC}$ ({{ref:fig:p-ahsme59}}). The midpoint of $AC$ is $D=\frac12(\mathbf a+\mathbf c)$, and $E$, the midpoint of $BD$, is $\frac14(\mathbf a+\mathbf c)$. The point $F$ is on line $BA$, so $F=x\mathbf a$, and on line $CE$, so $F=(1-t)\mathbf c+t\cdot\frac14(\mathbf a+\mathbf c)$. Comparing coefficients: the coefficient of $\mathbf c$ gives $1-t+\frac t4=0$, so $t=\frac43$, and then $x=\frac t4=\frac13$. So $BF=\frac13BA$ and $BA=15$, choice (C).
+
+{{fig:p-ahsme59}}`
     },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-10",
@@ -459,31 +473,39 @@ The same computation with $AM=\alpha\cdot AB$ and $AN=\beta\cdot AD$ gives $\fra
         String.raw`Is the expression the squared length of one vector? Which parts of that vector can change, and how long are they?`
       ],
       answer: "100", prompt: "Enter the least value.",
-      solution: String.raw`The expression is $|\mathbf u+\mathbf v-\mathbf w|^2$ with $\mathbf u=(2\cos\alpha,2\sin\alpha)$, $\mathbf v=(5\sin\beta,5\cos\beta)$ and $\mathbf w=(8,15)$. As $\alpha$ and $\beta$ vary, $\mathbf u$ is any vector of length $2$ and $\mathbf v$ any vector of length $5$, independently. By the triangle inequality,
+      solution: String.raw`The expression is $|\mathbf u+\mathbf v-\mathbf w|^2$ with $\mathbf u=(2\cos\alpha,2\sin\alpha)$, $\mathbf v=(5\sin\beta,5\cos\beta)$ and $\mathbf w=(8,15)$ ({{ref:fig:p-hmmt12}}). As $\alpha$ and $\beta$ vary, $\mathbf u$ is any vector of length $2$ and $\mathbf v$ any vector of length $5$, independently. By the triangle inequality,
 $$\begin{aligned}|\mathbf w|&=|(\mathbf w-\mathbf u-\mathbf v)+\mathbf u+\mathbf v|\\&\le|\mathbf u+\mathbf v-\mathbf w|+2+5,\end{aligned}$$
-and $|\mathbf w|=17$, so $|\mathbf u+\mathbf v-\mathbf w|\ge10$. Equality needs all three vectors in the same direction: take $\mathbf u$ and $\mathbf v$ both pointing along $(8,15)$, which the free angles allow. The least value is $10^2=100$.`
+and $|\mathbf w|=17$, so $|\mathbf u+\mathbf v-\mathbf w|\ge10$. Equality needs all three vectors in the same direction: take $\mathbf u$ and $\mathbf v$ both pointing along $(8,15)$, which the free angles allow. The least value is $10^2=100$.
+
+{{fig:p-hmmt12}}`
     },
     "c-cos": {
       kind: "checkpoint",
       q: String.raw`Let $\mathbf u=(3,1)$ and $\mathbf v=(1,2)$, drawn from one point. Use the law of cosines in the triangle with sides $|\mathbf u|$, $|\mathbf v|$ and $|\mathbf u-\mathbf v|$ to find the angle between $\mathbf u$ and $\mathbf v$, in degrees.`,
       answer: "45", prompt: "Enter the angle in degrees.",
-      solution: String.raw`$|\mathbf u|^2=10$, $|\mathbf v|^2=5$, and $\mathbf u-\mathbf v=(2,-1)$ has $|\mathbf u-\mathbf v|^2=5$. So
+      solution: String.raw`$|\mathbf u|^2=10$, $|\mathbf v|^2=5$, and $\mathbf u-\mathbf v=(2,-1)$ has $|\mathbf u-\mathbf v|^2=5$ ({{ref:fig:c-cos}}). So
 $$\cos\theta=\frac{10+5-5}{2\sqrt{10}\sqrt5}=\frac{10}{10\sqrt2}=\frac1{\sqrt2},$$
-and $\theta=45^\circ$. Notice that half the numerator, $5$, equals $3\cdot1+1\cdot2$.`
+and $\theta=45^\circ$. Notice that half the numerator, $5$, equals $3\cdot1+1\cdot2$.
+
+{{fig:c-cos}}`
     },
     "c-sign": {
       kind: "checkpoint",
       q: String.raw`For nonzero vectors $\mathbf u$ and $\mathbf v$, the inequality $\mathbf u\cdot\mathbf v<0$ means that`,
       choices: [String.raw`the angle between $\mathbf u$ and $\mathbf v$ is obtuse`, String.raw`$\mathbf u$ and $\mathbf v$ point in exactly opposite directions`, String.raw`one of the vectors has a negative coordinate`, String.raw`$|\mathbf u-\mathbf v|<|\mathbf u+\mathbf v|$`],
       answer: "A",
-      solution: String.raw`$\cos\theta<0$ exactly when $90^\circ<\theta\le180^\circ$. Opposite directions ($\theta=180^\circ$) are only the extreme case. The signs of the coordinates depend on the axes, not on the angle. And $|\mathbf u-\mathbf v|^2-|\mathbf u+\mathbf v|^2=-4\,\mathbf u\cdot\mathbf v>0$, so the difference is the longer of the two.`
+      solution: String.raw`$\cos\theta<0$ exactly when $90^\circ<\theta\le180^\circ$ ({{ref:fig:c-sign}}). Opposite directions ($\theta=180^\circ$) are only the extreme case. The signs of the coordinates depend on the axes, not on the angle. And $|\mathbf u-\mathbf v|^2-|\mathbf u+\mathbf v|^2=-4\,\mathbf u\cdot\mathbf v>0$, so the difference is the longer of the two.
+
+{{fig:c-sign}}`
     },
     "c-parallel": {
       kind: "checkpoint",
       q: String.raw`For vectors $\mathbf u$ and $\mathbf v$, when is $|\mathbf u+\mathbf v|=|\mathbf u-\mathbf v|$?`,
       choices: [String.raw`exactly when $\mathbf u\cdot\mathbf v=0$`, String.raw`exactly when $|\mathbf u|=|\mathbf v|$`, String.raw`always`, String.raw`never, unless one vector is $\mathbf 0$`],
       answer: "A",
-      solution: String.raw`Expand: $|\mathbf u+\mathbf v|^2-|\mathbf u-\mathbf v|^2=4\,\mathbf u\cdot\mathbf v$. In a picture, $\mathbf u+\mathbf v$ and $\mathbf u-\mathbf v$ are the diagonals of the parallelogram on $\mathbf u$ and $\mathbf v$, and a parallelogram has equal diagonals exactly when it is a rectangle. Equal lengths, the second choice, make the diagonals perpendicular instead.`
+      solution: String.raw`Expand: $|\mathbf u+\mathbf v|^2-|\mathbf u-\mathbf v|^2=4\,\mathbf u\cdot\mathbf v$ ({{ref:fig:c-parallel}}). In a picture, $\mathbf u+\mathbf v$ and $\mathbf u-\mathbf v$ are the diagonals of the parallelogram on $\mathbf u$ and $\mathbf v$, and a parallelogram has equal diagonals exactly when it is a rectangle. Equal lengths, the second choice, make the diagonals perpendicular instead.
+
+{{fig:c-parallel}}`
     },
     "ex-fermat18": {
       kind: "example", slug: "2018-fermat-contest-17",
@@ -522,26 +544,34 @@ __Two tempting shortcuts.__ The line from $P$ to the midpoint of $QR$ is the med
     "p-utah17": {
       kind: "practice", slug: "2017-utah-state-math-contest-junior-5",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A right angle at a vertex means that the two sides from that vertex have dot product $0$. At $(7,3)$: $(5,0)\cdot(c,12)=5c=0$, so $c=0$. At $(12,3)$: $(-5,0)\cdot(c-5,12)=-5(c-5)=0$, so $c=5$. At $(c+7,15)$: $(-c,-12)\cdot(5-c,-12)=c^2-5c+144$, which is never $0$ (its discriminant $25-576$ is negative). So $c=0$ or $c=5$, choice (e).`
+      solution: String.raw`A right angle at a vertex means that the two sides from that vertex have dot product $0$ ({{ref:fig:p-utah17}}). At $(7,3)$: $(5,0)\cdot(c,12)=5c=0$, so $c=0$. At $(12,3)$: $(-5,0)\cdot(c-5,12)=-5(c-5)=0$, so $c=5$. At $(c+7,15)$: $(-c,-12)\cdot(5-c,-12)=c^2-5c+144$, which is never $0$ (its discriminant $25-576$ is negative). So $c=0$ or $c=5$, choice (e).
+
+{{fig:p-utah17}}`
     },
     "p-perp": {
       kind: "practice",
       problem: String.raw`The vector $\mathbf v$ has length $10$, is perpendicular to $(3,4)$, and has a positive first coordinate. Find its first coordinate.`,
       answer: "8", prompt: "Enter the first coordinate.",
-      solution: String.raw`Perpendicular to $(3,4)$ means $3v_1+4v_2=0$, so $\mathbf v$ is a multiple of $(4,-3)$, which is $(3,4)$ turned a quarter turn. The multiples of length $10$ are $\pm(8,-6)$, and the one with a positive first coordinate is $(8,-6)$.`
+      solution: String.raw`Perpendicular to $(3,4)$ means $3v_1+4v_2=0$, so $\mathbf v$ is a multiple of $(4,-3)$, which is $(3,4)$ turned a quarter turn ({{ref:fig:p-perp}}). The multiples of length $10$ are $\pm(8,-6)$, and the one with a positive first coordinate is $(8,-6)$.
+
+{{fig:p-perp}}`
     },
     "p-smt25": {
       kind: "practice", slug: "2025-smt-geometry-5",
       answer: "12/25", prompt: "Enter the area.",
-      solution: String.raw`Write $\mathbf a=A$ and $\mathbf b=B$, unit vectors from the origin, so $C=\mathbf a+\mathbf b$. The given point has length $\frac{\sqrt{32^2+24^2}}{25}=\frac{40}{25}=\frac85$, not $1$, so it is neither $A$ nor $B$: it is $C$. Then
+      solution: String.raw`Write $\mathbf a=A$ and $\mathbf b=B$, unit vectors from the origin, so $C=\mathbf a+\mathbf b$ ({{ref:fig:p-smt25}}). The given point has length $\frac{\sqrt{32^2+24^2}}{25}=\frac{40}{25}=\frac85$, not $1$, so it is neither $A$ nor $B$: it is $C$. Then
 $$|\mathbf a+\mathbf b|^2=2+2\,\mathbf a\cdot\mathbf b=\frac{64}{25},$$
-so the angle $\gamma$ between $\mathbf a$ and $\mathbf b$ has $\cos\gamma=\mathbf a\cdot\mathbf b=\frac7{25}$ and $\sin\gamma=\frac{24}{25}$. The points $O$, $A$, $C$, $B$ form a rhombus, and triangle $ABC$ is half of it: $[ABC]=\frac12|\mathbf a|\,|\mathbf b|\sin\gamma=\frac{12}{25}$.`
+so the angle $\gamma$ between $\mathbf a$ and $\mathbf b$ has $\cos\gamma=\mathbf a\cdot\mathbf b=\frac7{25}$ and $\sin\gamma=\frac{24}{25}$. The points $O$, $A$, $C$, $B$ form a rhombus, and triangle $ABC$ is half of it: $[ABC]=\frac12|\mathbf a|\,|\mathbf b|\sin\gamma=\frac{12}{25}$.
+
+{{fig:p-smt25}}`
     },
     "c-proj": {
       kind: "checkpoint",
       q: String.raw`The projection of $\mathbf u=(3,4)$ on $\mathbf v=(1,1)$ is $(p,q)$. Find $p$.`,
       answer: "7/2", prompt: "Enter $p$.",
-      solution: String.raw`$\frac{\mathbf u\cdot\mathbf v}{\mathbf v\cdot\mathbf v}=\frac72$, so the projection is $\frac72(1,1)=\left(\frac72,\frac72\right)$. Check: the rest, $\left(-\frac12,\frac12\right)$, is perpendicular to $(1,1)$.`
+      solution: String.raw`$\frac{\mathbf u\cdot\mathbf v}{\mathbf v\cdot\mathbf v}=\frac72$, so the projection is $\frac72(1,1)=\left(\frac72,\frac72\right)$ ({{ref:fig:c-proj}}). Check: the rest, $\left(-\frac12,\frac12\right)$, is perpendicular to $(1,1)$.
+
+{{fig:c-proj}}`
     },
     "ex-amc07": {
       kind: "example", slug: "2007-amc-12a-13",
@@ -583,23 +613,31 @@ __Why this worked.__ The unknowns $s$ and $\varphi$ enter only as $s\sin\varphi$
       kind: "practice",
       problem: String.raw`Reflect the point $(7,1)$ in the line through the origin with direction $(2,1)$. The image is $(a,b)$. Find $a+b$.`,
       answer: "10", prompt: "Enter $a+b$.",
-      solution: String.raw`The projection coefficient is $\frac{(7,1)\cdot(2,1)}{(2,1)\cdot(2,1)}=\frac{15}5=3$, so the foot is $F=(6,3)$ and the image is $2F-P=(5,5)$. Check: $(5,5)$ is at distance $\sqrt{50}$ from the origin, as $(7,1)$ is, which a reflection in a line through the origin requires. So $a+b=10$.`
+      solution: String.raw`The projection coefficient is $\frac{(7,1)\cdot(2,1)}{(2,1)\cdot(2,1)}=\frac{15}5=3$, so the foot is $F=(6,3)$ and the image is $2F-P=(5,5)$ ({{ref:fig:p-reflect}}). Check: $(5,5)$ is at distance $\sqrt{50}$ from the origin, as $(7,1)$ is, which a reflection in a line through the origin requires. So $a+b=10$.
+
+{{fig:p-reflect}}`
     },
     "p-chord": {
       kind: "practice",
       problem: String.raw`The line $3x+4y=20$ cuts the circle $x^2+y^2=25$ in a chord with midpoint $(a,b)$. Find $a+b$ without finding the endpoints of the chord.`,
       answer: "28/5", prompt: "Enter $a+b$.",
-      solution: String.raw`The perpendicular from the center bisects a chord, so the midpoint is the foot of the perpendicular from the origin. That foot is a multiple $t(3,4)$ of the normal, and it lies on the line: $9t+16t=20$, so $t=\frac45$ and the midpoint is $\left(\frac{12}5,\frac{16}5\right)$. So $a+b=\frac{28}5$. (The center is $4$ from the line, so the chord has half-length $\sqrt{25-16}=3$.)`
+      solution: String.raw`The perpendicular from the center bisects a chord, so the midpoint is the foot of the perpendicular from the origin ({{ref:fig:p-chord}}). That foot is a multiple $t(3,4)$ of the normal, and it lies on the line: $9t+16t=20$, so $t=\frac45$ and the midpoint is $\left(\frac{12}5,\frac{16}5\right)$. So $a+b=\frac{28}5$. (The center is $4$ from the line, so the chord has half-length $\sqrt{25-16}=3$.)
+
+{{fig:p-chord}}`
     },
     "p-ahsme84": {
       kind: "practice", slug: "1984-ahsme-18",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The distances to the axes are $|x|$ and $|y|$, and the distance to the line is $\frac{|x+y-2|}{\sqrt2}$. Equal distances to the axes mean $y=x$ or $y=-x$. If $y=x$, then $\sqrt2|x|=|2x-2|$, which has the two solutions $x=2\pm\sqrt2$. If $y=-x$, then $|x|=\frac2{\sqrt2}$, so $x=\pm\sqrt2$. Several points work, with different values of $x$, so $x$ is not determined: choice (E). The three lines bound a triangle, and the four points are its incenter and its three excenters.`
+      solution: String.raw`The distances to the axes are $|x|$ and $|y|$, and the distance to the line is $\frac{|x+y-2|}{\sqrt2}$ ({{ref:fig:p-ahsme84}}). Equal distances to the axes mean $y=x$ or $y=-x$. If $y=x$, then $\sqrt2|x|=|2x-2|$, which has the two solutions $x=2\pm\sqrt2$. If $y=-x$, then $|x|=\frac2{\sqrt2}$, so $x=\pm\sqrt2$. Several points work, with different values of $x$, so $x$ is not determined: choice (E). The three lines bound a triangle, and the four points are its incenter and its three excenters.
+
+{{fig:p-ahsme84}}`
     },
     "p-amc07b": {
       kind: "practice", slug: "2007-amc-12a-19",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Triangle $ABC$ has base $BC=223$ on the $x$-axis, so its height is $\frac{2\cdot2007}{223}=18$, and $A$ is on $y=18$ or $y=-18$. The line $DE$ has direction $(9,9)$ and passes through $(680,380)$, so it is $x-y=300$, and $DE=9\sqrt2$. The height from $A$ to it is $\frac{2\cdot7002}{9\sqrt2}=\frac{1556}{\sqrt2}$, and by the point–line distance it equals $\frac{|x-y-300|}{\sqrt2}$. So $x-y-300=\pm1556$. With $y=\pm18$ that gives four points, whose $x$-coordinates $y+300\pm1556$ add to $4\cdot300=1200$, choice (E).`
+      solution: String.raw`Triangle $ABC$ has base $BC=223$ on the $x$-axis, so its height is $\frac{2\cdot2007}{223}=18$, and $A$ is on $y=18$ or $y=-18$ ({{ref:fig:p-amc07b}}). The line $DE$ has direction $(9,9)$ and passes through $(680,380)$, so it is $x-y=300$, and $DE=9\sqrt2$. The height from $A$ to it is $\frac{2\cdot7002}{9\sqrt2}=\frac{1556}{\sqrt2}$, and by the point–line distance it equals $\frac{|x-y-300|}{\sqrt2}$. So $x-y-300=\pm1556$. With $y=\pm18$ that gives four points, whose $x$-coordinates $y+300\pm1556$ add to $4\cdot300=1200$, choice (E).
+
+{{fig:p-amc07b}}`
     },
     "p-amc12b12": {
       kind: "practice", slug: "2012-amc-12b-17",
@@ -607,24 +645,30 @@ __Why this worked.__ The unknowns $s$ and $\varphi$ enter only as $s\sin\varphi$
         String.raw`The four lines form two pairs of parallel lines. What must be true of the distance between each pair, for a square?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The lines form two parallel pairs: $SP\parallel RQ$ through $(3,0)$ and $(5,0)$, and $PQ\parallel SR$ through $(7,0)$ and $(13,0)$, in perpendicular directions. Let $\mathbf e=(e_1,e_2)$ be a unit vector along $PQ$, so $SP$ and $RQ$ have the direction $\mathbf e^\perp=(-e_2,e_1)$.
+      solution: String.raw`The lines form two parallel pairs: $SP\parallel RQ$ through $(3,0)$ and $(5,0)$, and $PQ\parallel SR$ through $(7,0)$ and $(13,0)$, in perpendicular directions ({{ref:fig:p-amc12b12}}). Let $\mathbf e=(e_1,e_2)$ be a unit vector along $PQ$, so $SP$ and $RQ$ have the direction $\mathbf e^\perp=(-e_2,e_1)$.
 
 __The widths.__ The distance between two parallel lines is the component, perpendicular to them, of a vector joining them. Between $SP$ and $RQ$ it is $|(2,0)\cdot\mathbf e|=2|e_1|$; between $PQ$ and $SR$ it is $|(6,0)\cdot\mathbf e^\perp|=6|e_2|$. A square has equal widths, so $|e_1|=3|e_2|$, and $\mathbf e$ is along $(3,1)$ or $(3,-1)$.
 
-__The center.__ It lies on the line midway between $SP$ and $RQ$, through $(4,0)$ in the direction $\mathbf e^\perp$, and on the line midway between $PQ$ and $SR$, through $(10,0)$ in the direction $\mathbf e$. For $\mathbf e$ along $(3,-1)$ these are $(4,0)+s(1,3)$ and $(10,0)+r(3,-1)$, which meet at $s=\frac35$: the center is $\left(\frac{23}5,\frac95\right)$. (For $\mathbf e$ along $(3,1)$ the center is $\left(\frac{23}5,-\frac95\right)$, below the axis, and that square is not in the first quadrant.) The sum of the coordinates is $\frac{32}5=6.4$, choice (C).`
+__The center.__ It lies on the line midway between $SP$ and $RQ$, through $(4,0)$ in the direction $\mathbf e^\perp$, and on the line midway between $PQ$ and $SR$, through $(10,0)$ in the direction $\mathbf e$. For $\mathbf e$ along $(3,-1)$ these are $(4,0)+s(1,3)$ and $(10,0)+r(3,-1)$, which meet at $s=\frac35$: the center is $\left(\frac{23}5,\frac95\right)$. (For $\mathbf e$ along $(3,1)$ the center is $\left(\frac{23}5,-\frac95\right)$, below the axis, and that square is not in the first quadrant.) The sum of the coordinates is $\frac{32}5=6.4$, choice (C).
+
+{{fig:p-amc12b12}}`
     },
     "c-area": {
       kind: "checkpoint",
       q: String.raw`Find the area of the triangle with vertices $(0,0)$, $(4,1)$ and $(1,3)$ by drawing the $4\times3$ box around it and subtracting the three right triangles at its corners.`,
       answer: "11/2", prompt: "Enter the area.",
-      solution: String.raw`The box has area $12$. The corner triangles have legs $4$ and $1$, $1$ and $3$, and $3$ and $2$, with areas $2$, $\frac32$ and $3$. So the area is $12-2-\frac32-3=\frac{11}2$.`
+      solution: String.raw`The box has area $12$ ({{ref:fig:c-area}}). The corner triangles have legs $4$ and $1$, $1$ and $3$, and $3$ and $2$, with areas $2$, $\frac32$ and $3$. So the area is $12-2-\frac32-3=\frac{11}2$.
+
+{{fig:c-area}}`
     },
     "c-orient": {
       kind: "checkpoint",
       q: String.raw`Points $A$, $B$, $C$ have $\det(B-A,\,C-A)<0$. Which is true?`,
       choices: [String.raw`$A$, $B$, $C$ are collinear`, String.raw`the path $A\to B\to C$ goes around the triangle clockwise`, String.raw`the triangle $ABC$ has negative area`, String.raw`$C$ is closer to $A$ than $B$ is`],
       answer: "B",
-      solution: String.raw`A negative determinant means that $C-A$ is clockwise from $B-A$, so $A\to B\to C$ runs clockwise. The area is $\frac12|\det|$, which is positive: the sign records orientation, not size. Collinear points would give $0$, and the determinant does not compare $AB$ with $AC$.`
+      solution: String.raw`A negative determinant means that $C-A$ is clockwise from $B-A$, so $A\to B\to C$ runs clockwise ({{ref:fig:c-orient}}). The area is $\frac12|\det|$, which is positive: the sign records orientation, not size. Collinear points would give $0$, and the determinant does not compare $AB$ with $AC$.
+
+{{fig:c-orient}}`
     },
     "ex-ahsme87": {
       kind: "example", slug: "1987-ahsme-25",
@@ -641,7 +685,9 @@ The determinant turned a geometric minimum into a question about integers: which
       kind: "checkpoint",
       q: String.raw`The quadrilateral with vertices $P_1=(2,-1)$, $P_2=(3,2)$, $P_3=(-1,3)$ and $P_4=(-2,-1)$, listed counterclockwise, contains the origin $O$. The segments from $O$ cut it into the triangles $OP_1P_2$, $OP_2P_3$, $OP_3P_4$ and $OP_4P_1$. Find the area of each with the determinant, and add.`,
       answer: "29/2", prompt: "Enter the area.",
-      solution: String.raw`$\det(P_1,P_2)=4+3=7$, $\det(P_2,P_3)=9+2=11$, $\det(P_3,P_4)=1+6=7$ and $\det(P_4,P_1)=2+2=4$. All four are positive, because each triangle runs counterclockwise. The area is $\frac12(7+11+7+4)=\frac{29}2$.`
+      solution: String.raw`$\det(P_1,P_2)=4+3=7$, $\det(P_2,P_3)=9+2=11$, $\det(P_3,P_4)=1+6=7$ and $\det(P_4,P_1)=2+2=4$ ({{ref:fig:c-fan}}). All four are positive, because each triangle runs counterclockwise. The area is $\frac12(7+11+7+4)=\frac{29}2$.
+
+{{fig:c-fan}}`
     },
     "ex-ahsme78": {
       kind: "example", slug: "1978-ahsme-29",
@@ -670,17 +716,23 @@ Both points lie on the hyperbola $xy=120$ ({{ref:fig:arml10}}). The determinant 
     "p-mbmt19": {
       kind: "practice", slug: "2019-mbmt-upper-geometry-5",
       answer: "5", prompt: "Enter the area.",
-      solution: String.raw`Heron's formula works, but not pleasantly with three square roots. Look instead for lattice vectors with these lengths: $2=1^2+1^2$, $58=3^2+7^2$ and $68=2^2+8^2$. With $\mathbf u=(1,-1)$ and $\mathbf v=(3,7)$, the third side is $\mathbf v-\mathbf u=(2,8)$, of length $\sqrt{68}=2\sqrt{17}$. So the triangle with vertices $(0,0)$, $(1,-1)$ and $(3,7)$ has the given sides, and its area is $\frac12|\det(\mathbf u,\mathbf v)|=\frac12|7+3|=5$. Triangles with the same three sides are congruent, so this is the area.`
+      solution: String.raw`Heron's formula works, but not pleasantly with three square roots ({{ref:fig:p-mbmt19}}). Look instead for lattice vectors with these lengths: $2=1^2+1^2$, $58=3^2+7^2$ and $68=2^2+8^2$. With $\mathbf u=(1,-1)$ and $\mathbf v=(3,7)$, the third side is $\mathbf v-\mathbf u=(2,8)$, of length $\sqrt{68}=2\sqrt{17}$. So the triangle with vertices $(0,0)$, $(1,-1)$ and $(3,7)$ has the given sides, and its area is $\frac12|\det(\mathbf u,\mathbf v)|=\frac12|7+3|=5$. Triangles with the same three sides are congruent, so this is the area.
+
+{{fig:p-mbmt19}}`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-25",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The shoelace sum for $P(0,a)$, $Q(b,0)$, $R(c,d)$ is $\det(P,Q)+\det(Q,R)+\det(R,P)=-ab+bd+ac$. It equals $\det(Q-P,\,R-P)$, whose sign says on which side of $PQ$ the point $R$ lies. The origin gives $\det(Q-P,\,O-P)=\det((b,-a),(0,-a))=-ab<0$. $R$ is on the other side, so the sum is positive, and the area is $\frac{ac+bd-ab}2$, choice (B). The sign condition in the statement is exactly what removes the absolute value.`
+      solution: String.raw`The shoelace sum for $P(0,a)$, $Q(b,0)$, $R(c,d)$ is $\det(P,Q)+\det(Q,R)+\det(R,P)=-ab+bd+ac$ ({{ref:fig:p-ahsme57}}). It equals $\det(Q-P,\,R-P)$, whose sign says on which side of $PQ$ the point $R$ lies. The origin gives $\det(Q-P,\,O-P)=\det((b,-a),(0,-a))=-ab<0$. $R$ is on the other side, so the sum is positive, and the area is $\frac{ac+bd-ab}2$, choice (B). The sign condition in the statement is exactly what removes the absolute value.
+
+{{fig:p-ahsme57}}`
     },
     "p-amc13": {
       kind: "practice", slug: "2013-amc-10a-18",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With $A$ at the origin, the shoelace sum is $\det(B,C)+\det(C,D)=(3-6)+(0-12)=-15$ (the vertices run clockwise), so $[ABCD]=\frac{15}2$. The line meets $CD$ at $X=D+t(C-D)=(4-t,\,3t)$, and the line $AX$ cuts off the triangle $AXD$ with area $\frac12|\det(X,D)|=\frac12|{-12t}|=6t$. Setting $6t=\frac{15}4$ gives $t=\frac58$ and $X=\left(\frac{27}8,\frac{15}8\right)$, so $p+q+r+s=27+8+15+8=58$, choice (B).`
+      solution: String.raw`With $A$ at the origin, the shoelace sum is $\det(B,C)+\det(C,D)=(3-6)+(0-12)=-15$ (the vertices run clockwise), so $[ABCD]=\frac{15}2$ ({{ref:fig:p-amc13}}). The line meets $CD$ at $X=D+t(C-D)=(4-t,\,3t)$, and the line $AX$ cuts off the triangle $AXD$ with area $\frac12|\det(X,D)|=\frac12|{-12t}|=6t$. Setting $6t=\frac{15}4$ gives $t=\frac58$ and $X=\left(\frac{27}8,\frac{15}8\right)$, so $p+q+r+s=27+8+15+8=58$, choice (B).
+
+{{fig:p-amc13}}`
     },
     "p-aime05": {
       kind: "practice", slug: "2005-aime-i-10",
@@ -688,9 +740,11 @@ Both points lie on the hyperbola $xy=120$ ({{ref:fig:arml10}}). The determinant 
         String.raw`The median from $A$ goes through the midpoint $M$ of $BC$. Where can $A$ be on it, and what is the area of triangle $AMC$?`
       ],
       answer: "47", prompt: "Enter the largest value of $p+q$.",
-      solution: String.raw`The median from $A$ goes to the midpoint $M=\left(\frac{35}2,\frac{39}2\right)$ of $BC$ with slope $-5$, so $A=M+t(1,-5)$. Triangle $AMC$ is half of triangle $ABC$, so $\frac12|\det(A-M,\,C-M)|=35$. With $C-M=\left(\frac{11}2,\frac12\right)$,
+      solution: String.raw`The median from $A$ goes to the midpoint $M=\left(\frac{35}2,\frac{39}2\right)$ of $BC$ with slope $-5$, so $A=M+t(1,-5)$ ({{ref:fig:p-aime05}}). Triangle $AMC$ is half of triangle $ABC$, so $\frac12|\det(A-M,\,C-M)|=35$. With $C-M=\left(\frac{11}2,\frac12\right)$,
 $$\det\left(t(1,-5),\left(\tfrac{11}2,\tfrac12\right)\right)=t\left(\tfrac12+\tfrac{55}2\right)=28t,$$
-so $|28t|=70$ and $t=\pm\frac52$. Then $p+q=\frac{35}2+\frac{39}2+t(1-5)=37-4t$, which is largest at $t=-\frac52$: $p+q=47$.`
+so $|28t|=70$ and $t=\pm\frac52$. Then $p+q=\frac{35}2+\frac{39}2+t(1-5)=37-4t$, which is largest at $t=-\frac52$: $p+q=47$.
+
+{{fig:p-aime05}}`
     },
     "p-amc20": {
       kind: "practice", slug: "2020-amc-12a-17",
@@ -698,15 +752,19 @@ so $|28t|=70$ and $t=\pm\frac52$. Then $p+q=\frac{35}2+\frac{39}2+t(1-5)=37-4t$,
         String.raw`Which trapezoid does each side bound together with the $x$-axis? How do the four trapezoids combine into the area?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Regroup the shoelace sum: $\sum(x_iy_{i+1}-x_{i+1}y_i)=-\sum(x_{i+1}-x_i)(y_i+y_{i+1})$ (expand; the terms $x_iy_i$ cancel around the polygon). Each term on the right is twice a signed trapezoid under a side. For vertices at $x=n,n+1,n+2,n+3$ on $y=\ln x$, the three short sides have trapezoids of width $1$ and the long side, traversed backward, one of width $3$, so
+      solution: String.raw`Regroup the shoelace sum: $\sum(x_iy_{i+1}-x_{i+1}y_i)=-\sum(x_{i+1}-x_i)(y_i+y_{i+1})$ (expand; the terms $x_iy_i$ cancel around the polygon) ({{ref:fig:p-amc20}}). Each term on the right is twice a signed trapezoid under a side. For vertices at $x=n,n+1,n+2,n+3$ on $y=\ln x$, the three short sides have trapezoids of width $1$ and the long side, traversed backward, one of width $3$, so
 $$\begin{aligned}\text{area}&=\tfrac12\big(\ln n+2\ln(n+1)\\&\qquad+2\ln(n+2)+\ln(n+3)\big)\\&\quad-\tfrac32\big(\ln n+\ln(n+3)\big)\\&=\ln\frac{(n+1)(n+2)}{n(n+3)}.\end{aligned}$$
-Since $\frac{(n+1)(n+2)}{n(n+3)}=1+\frac2{n^2+3n}$, setting it equal to $\frac{91}{90}$ gives $n^2+3n=180$, so $n=12$, choice (D).`
+Since $\frac{(n+1)(n+2)}{n(n+3)}=1+\frac2{n^2+3n}$, setting it equal to $\frac{91}{90}$ gives $n^2+3n=180$, so $n=12$, choice (D).
+
+{{fig:p-amc20}}`
     },
     "c-circ": {
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has circumradius $5$ and $AB=6$. With the circumcenter as origin, find $A\cdot B$.`,
       answer: "7", prompt: "Enter $A\\cdot B$.",
-      solution: String.raw`$36=|A-B|^2=|A|^2+|B|^2-2A\cdot B=50-2A\cdot B$, so $A\cdot B=7$. Equivalently, $A\cdot B=25\cos\angle AOB$ with $\cos\angle AOB=\frac7{25}$.`
+      solution: String.raw`$36=|A-B|^2=|A|^2+|B|^2-2A\cdot B=50-2A\cdot B$, so $A\cdot B=7$ ({{ref:fig:c-circ}}). Equivalently, $A\cdot B=25\cos\angle AOB$ with $\cos\angle AOB=\frac7{25}$.
+
+{{fig:c-circ}}`
     },
     "ex-ahsme61": {
       kind: "example", slug: "1961-ahsme-36",
@@ -723,7 +781,9 @@ The relation $BC^2+AC^2=5AB^2$ holds in every triangle whose medians from $A$ an
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $A=(0,0)$, $B=(6,0)$ and $C=(0,3)$, and centroid $G=(2,1)$. Compute $PA^2+PB^2+PC^2$ at $P=G$ and at $P=(5,5)$. By how much does the second value exceed the first?`,
       answer: "75", prompt: "Enter the difference.",
-      solution: String.raw`At $G$: $5+17+8=30$. At $(5,5)$: $50+26+29=105$. The excess is $75$. Notice that $PG^2=3^2+4^2=25$, so the excess is $3PG^2$; and $30$ is a third of $AB^2+BC^2+CA^2=36+45+9=90$.`
+      solution: String.raw`At $G$: $5+17+8=30$ ({{ref:fig:c-sumsq}}). At $(5,5)$: $50+26+29=105$. The excess is $75$. Notice that $PG^2=3^2+4^2=25$, so the excess is $3PG^2$; and $30$ is a third of $AB^2+BC^2+CA^2=36+45+9=90$.
+
+{{fig:c-sumsq}}`
     },
     "ex-oh": {
       kind: "example",
@@ -755,17 +815,23 @@ The lengths $AP=12$ and $BP=26$ only place $P$ inside the square; the area does 
     "p-smt20": {
       kind: "practice", slug: "2020-smt-geometry-9",
       answer: "234", prompt: "Enter $AC^2$.",
-      solution: String.raw`By the {{ref:thm-leibniz}}, $AG^2+BG^2+CG^2=\frac13(AB^2+BC^2+CA^2)$. The right angle is at $B$, so $AB^2+BC^2=AC^2$ and the sum of the three squares is $2AC^2$. Then $\frac23AC^2=156$ and $AC^2=234$.`
+      solution: String.raw`By the {{ref:thm-leibniz}}, $AG^2+BG^2+CG^2=\frac13(AB^2+BC^2+CA^2)$ ({{ref:fig:p-smt20}}). The right angle is at $B$, so $AB^2+BC^2=AC^2$ and the sum of the three squares is $2AC^2$. Then $\frac23AC^2=156$ and $AC^2=234$.
+
+{{fig:p-smt20}}`
     },
     "p-ahsme76": {
       kind: "practice", slug: "1976-ahsme-22",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the {{ref:thm-leibniz}}, $PA^2+PB^2+PC^2=3PG^2+\frac13\cdot3s^2=3PG^2+s^2$. So the sum equals $a$ exactly when $PG^2=\frac{a-s^2}3$: a circle about the center when $a>s^2$, the single point $G$ when $a=s^2$, and no points when $a<s^2$. Choice (A).`
+      solution: String.raw`By the {{ref:thm-leibniz}}, $PA^2+PB^2+PC^2=3PG^2+\frac13\cdot3s^2=3PG^2+s^2$ ({{ref:fig:p-ahsme76}}). So the sum equals $a$ exactly when $PG^2=\frac{a-s^2}3$: a circle about the center when $a>s^2$, the single point $G$ when $a=s^2$, and no points when $a<s^2$. Choice (A).
+
+{{fig:p-ahsme76}}`
     },
     "p-amc01": {
       kind: "practice", slug: "2001-amc-12-20",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By Varignon's theorem the midpoint quadrilateral has sides parallel to the diagonals $AC$ and $BD$ and half as long. So it is a square exactly when $AC$ and $BD$ are perpendicular and equal in length, that is, when $\overrightarrow{BD}$ is $\overrightarrow{AC}=(2,-6)$ turned a quarter turn: $\overrightarrow{BD}=\pm(6,2)$. Then $D=B\pm(6,2)$ is $(7,3)$ or $(-5,-1)$, and only $(7,3)$ is in the first quadrant. So $a+b=10$, choice (C).`
+      solution: String.raw`By Varignon's theorem the midpoint quadrilateral has sides parallel to the diagonals $AC$ and $BD$ and half as long ({{ref:fig:p-amc01}}). So it is a square exactly when $AC$ and $BD$ are perpendicular and equal in length, that is, when $\overrightarrow{BD}$ is $\overrightarrow{AC}=(2,-6)$ turned a quarter turn: $\overrightarrow{BD}=\pm(6,2)$. Then $D=B\pm(6,2)$ is $(7,3)$ or $(-5,-1)$, and only $(7,3)$ is in the first quadrant. So $a+b=10$, choice (C).
+
+{{fig:p-amc01}}`
     },
     "p-amc22": {
       kind: "practice", slug: "2022-amc-12b-19",
@@ -773,26 +839,34 @@ The lengths $AP=12$ and $BP=26$ only place $P$ inside the square; the area does 
         String.raw`With $G$ at the origin, $A+B+C=\mathbf 0$. What is $E$, and how can $\overrightarrow{CA}$ and $\overrightarrow{CB}$ be expressed with $A$ and $E$?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take $G$ as origin, so $A+B+C=\mathbf 0$ and $E=\frac12(A+C)=-\frac12B$. Scale so that the equilateral triangle $AGE$ has side $1$: $|A|=|E|=1$ and $A\cdot E=\cos60^\circ=\frac12$. Then $B=-2E$ and $C=2E-A$, so
+      solution: String.raw`Take $G$ as origin, so $A+B+C=\mathbf 0$ and $E=\frac12(A+C)=-\frac12B$ ({{ref:fig:p-amc22}}). Scale so that the equilateral triangle $AGE$ has side $1$: $|A|=|E|=1$ and $A\cdot E=\cos60^\circ=\frac12$. Then $B=-2E$ and $C=2E-A$, so
 $$\overrightarrow{CA}=2A-2E,\qquad\overrightarrow{CB}=A-4E.$$
 Now $|\overrightarrow{CA}|^2=4(1-1+1)=4$, $|\overrightarrow{CB}|^2=1-4+16=13$, and $\overrightarrow{CA}\cdot\overrightarrow{CB}=2-8\cdot\frac12-2\cdot\frac12+8=5$. So
 $$\cos C=\frac5{2\sqrt{13}}=\frac{5\sqrt{13}}{26},$$
-and $m+n+p=5+26+13=44$, choice (A).`
+and $m+n+p=5+26+13=44$, choice (A).
+
+{{fig:p-amc22}}`
     },
     "p-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Let $ABCD$ be any quadrilateral. Prove that the segment joining the midpoints of $AB$ and $CD$, the segment joining the midpoints of $BC$ and $DA$, and the segment joining the midpoints of the diagonals $AC$ and $BD$ all have the same midpoint.`,
-      solution: String.raw`The midpoint of a segment is the average of its endpoints, and each endpoint here is an average of two vertices. The first segment's midpoint is $\frac12\left(\frac{A+B}2+\frac{C+D}2\right)=\frac14(A+B+C+D)$, and the other two give the same expression with the vertices grouped differently. So all three midpoints are the point $\frac14(A+B+C+D)$. Only averages occur, so the argument does not depend on the origin, and it holds for every quadrilateral, convex or not. (If the diagonals bisect each other, as in a parallelogram, the third segment is a single point, and that point is the common midpoint.)`
+      solution: String.raw`The midpoint of a segment is the average of its endpoints, and each endpoint here is an average of two vertices ({{ref:fig:p-proof}}). The first segment's midpoint is $\frac12\left(\frac{A+B}2+\frac{C+D}2\right)=\frac14(A+B+C+D)$, and the other two give the same expression with the vertices grouped differently. So all three midpoints are the point $\frac14(A+B+C+D)$. Only averages occur, so the argument does not depend on the origin, and it holds for every quadrilateral, convex or not. (If the diagonals bisect each other, as in a parallelogram, the third segment is a single point, and that point is the common midpoint.)
+
+{{fig:p-proof}}`
     },
     "r-smt14": {
       kind: "practice", slug: "2014-smt-geometry-1",
       answer: "18", prompt: "Enter the area.",
-      solution: String.raw`The fourth vertex can be placed in three ways, but every such parallelogram consists of two copies of triangle $ABC$. So its area is $|\det(B-A,\,C-A)|=|\det((1,3),(-6,0))|=|0+18|=18$.`
+      solution: String.raw`The fourth vertex can be placed in three ways, but every such parallelogram consists of two copies of triangle $ABC$ ({{ref:fig:r-smt14}}). So its area is $|\det(B-A,\,C-A)|=|\det((1,3),(-6,0))|=|0+18|=18$.
+
+{{fig:r-smt14}}`
     },
     "r-ahsme70": {
       kind: "practice", slug: "1970-ahsme-15",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The trisection points are $(-4,5)+\frac13(9,-6)=(-1,3)$ and $(-4,5)+\frac23(9,-6)=(2,1)$. The line through $(3,4)$ and $(-1,3)$ has direction $(4,1)$ and normal $(1,-4)$, so it is $x-4y=3-16=-13$, that is, $x-4y+13=0$, choice (E). The line through $(2,1)$ is $3x-y-5=0$, which is not listed.`
+      solution: String.raw`The trisection points are $(-4,5)+\frac13(9,-6)=(-1,3)$ and $(-4,5)+\frac23(9,-6)=(2,1)$ ({{ref:fig:r-ahsme70}}). The line through $(3,4)$ and $(-1,3)$ has direction $(4,1)$ and normal $(1,-4)$, so it is $x-4y=3-16=-13$, that is, $x-4y+13=0$, choice (E). The line through $(2,1)$ is $3x-y-5=0$, which is not listed.
+
+{{fig:r-ahsme70}}`
     },
     "r-aime17": {
       kind: "practice", slug: "2017-aime-ii-3",
@@ -800,12 +874,16 @@ and $m+n+p=5+26+13=44$, choice (A).`
         String.raw`Which points are closer to $B$ than to $A$? What region of the triangle do the two conditions cut out?`
       ],
       answer: "409", prompt: "Enter $p+q$.",
-      solution: String.raw`Closer to $B$ than to $A$ is the side of the perpendicular bisector $x=6$ containing $B$. Closer to $B$ than to $C$: with $\overrightarrow{BC}=(-4,10)$ and midpoint $(10,5)$, the bisector is $-4(x-10)+10(y-5)=0$, that is, $-2x+5y=5$, and $B$'s side is $-2x+5y<5$. The region is the quadrilateral with vertices $(6,0)$, $(12,0)$, $(10,5)$ and $\left(6,\frac{17}5\right)$. Its shoelace sum is $0+60+\left(34-30\right)-\frac{102}5=\frac{218}5$, so its area is $\frac{109}5$. The triangle has area $\frac12\cdot12\cdot10=60$, so the probability is $\frac{109}{300}$ and $p+q=409$.`
+      solution: String.raw`Closer to $B$ than to $A$ is the side of the perpendicular bisector $x=6$ containing $B$ ({{ref:fig:r-aime17}}). Closer to $B$ than to $C$: with $\overrightarrow{BC}=(-4,10)$ and midpoint $(10,5)$, the bisector is $-4(x-10)+10(y-5)=0$, that is, $-2x+5y=5$, and $B$'s side is $-2x+5y<5$. The region is the quadrilateral with vertices $(6,0)$, $(12,0)$, $(10,5)$ and $\left(6,\frac{17}5\right)$. Its shoelace sum is $0+60+\left(34-30\right)-\frac{102}5=\frac{218}5$, so its area is $\frac{109}5$. The triangle has area $\frac12\cdot12\cdot10=60$, so the probability is $\frac{109}{300}$ and $p+q=409$.
+
+{{fig:r-aime17}}`
     },
     "r-amc13b": {
       kind: "practice", slug: "2013-amc-10a-16",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Call the vertices $P=(6,5)$, $Q=(8,-3)$, $R=(9,1)$. The shoelace formula gives $[PQR]=\frac12|\det((2,-8),(3,-4))|=\frac12|{-8}+24|=8$. The mirror $x=8$ passes through $Q$ and crosses $PR$ at $K=\left(8,\frac73\right)$. The part of the triangle to the right of the mirror is $QRK$, with area $\frac12|\det((1,4),(0,\frac{16}3))|=\frac83$. Its edge $QR$ lies along the image of $QP$ (both have slope $4$), so $QRK$ lies inside the reflected triangle, and the overlap is $QRK$ with its mirror image: $\frac{16}3$. The union has area $8+8-\frac{16}3=\frac{32}3$, choice (E).`
+      solution: String.raw`Call the vertices $P=(6,5)$, $Q=(8,-3)$, $R=(9,1)$ ({{ref:fig:r-amc13b}}). The shoelace formula gives $[PQR]=\frac12|\det((2,-8),(3,-4))|=\frac12|{-8}+24|=8$. The mirror $x=8$ passes through $Q$ and crosses $PR$ at $K=\left(8,\frac73\right)$. The part of the triangle to the right of the mirror is $QRK$, with area $\frac12|\det((1,4),(0,\frac{16}3))|=\frac83$. Its edge $QR$ lies along the image of $QP$ (both have slope $4$), so $QRK$ lies inside the reflected triangle, and the overlap is $QRK$ with its mirror image: $\frac{16}3$. The union has area $8+8-\frac{16}3=\frac{32}3$, choice (E).
+
+{{fig:r-amc13b}}`
     },
     "r-ahsme91": {
       kind: "practice", slug: "1991-ahsme-23",
@@ -818,17 +896,23 @@ and $m+n+p=5+26+13=44$, choice (A).`
         String.raw`Which two vectors from $A$ describe every point of the figure, and with what coefficients?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take $A$ as origin with $\mathbf b=\overrightarrow{AB}$ and $\mathbf d=\overrightarrow{AD}$, so $|\det(\mathbf b,\mathbf d)|=10$. Then $E=\frac23\mathbf b$, $F=\mathbf b+\frac25\mathbf d$, $G=\frac25\mathbf d$, and $\overrightarrow{EF}=\frac13\mathbf b+\frac25\mathbf d$. The point $H=G+k\,\overrightarrow{EF}$ is on $CD$, whose points have $\mathbf d$-coefficient $1$: $\frac25+\frac{2k}5=1$, $k=\frac32$, $H=\frac12\mathbf b+\mathbf d$. Since $\det(x_1\mathbf b+y_1\mathbf d,\,x_2\mathbf b+y_2\mathbf d)=(x_1y_2-x_2y_1)\det(\mathbf b,\mathbf d)$, the shoelace formula can be run on the coefficient pairs $E=\left(\frac23,0\right)$, $F=\left(1,\frac25\right)$, $H=\left(\frac12,1\right)$, $G=\left(0,\frac25\right)$: the sum is $\frac4{15}+\frac45+\frac15-\frac4{15}=1$. So $[EFHG]=\frac12\cdot1\cdot10=5$, choice (C), for every parallelogram with these data.`
+      solution: String.raw`Take $A$ as origin with $\mathbf b=\overrightarrow{AB}$ and $\mathbf d=\overrightarrow{AD}$, so $|\det(\mathbf b,\mathbf d)|=10$ ({{ref:fig:r-ahsme92}}). Then $E=\frac23\mathbf b$, $F=\mathbf b+\frac25\mathbf d$, $G=\frac25\mathbf d$, and $\overrightarrow{EF}=\frac13\mathbf b+\frac25\mathbf d$. The point $H=G+k\,\overrightarrow{EF}$ is on $CD$, whose points have $\mathbf d$-coefficient $1$: $\frac25+\frac{2k}5=1$, $k=\frac32$, $H=\frac12\mathbf b+\mathbf d$. Since $\det(x_1\mathbf b+y_1\mathbf d,\,x_2\mathbf b+y_2\mathbf d)=(x_1y_2-x_2y_1)\det(\mathbf b,\mathbf d)$, the shoelace formula can be run on the coefficient pairs $E=\left(\frac23,0\right)$, $F=\left(1,\frac25\right)$, $H=\left(\frac12,1\right)$, $G=\left(0,\frac25\right)$: the sum is $\frac4{15}+\frac45+\frac15-\frac4{15}=1$. So $[EFHG]=\frac12\cdot1\cdot10=5$, choice (C), for every parallelogram with these data.
+
+{{fig:r-ahsme92}}`
     },
     "r-bmt15": {
       kind: "practice", slug: "2015-bmt-geometry-5",
       answer: "2", prompt: "Enter the area.",
-      solution: String.raw`Each fourth vertex is the sum of two of $A$, $B$, $C$ minus the third: $P=A+B-C=(1,1)$, $Q=B+C-A=(-1,1)$ and $R=C+A-B=(1,-1)$. Then $[PQR]=\frac12|\det(Q-P,\,R-P)|=\frac12|\det((-2,0),(0,-2))|=2$. In general $P=(A+B+C)-2C$, so triangle $PQR$ is $ABC$ dilated by $-2$ about the centroid, with four times the area.`
+      solution: String.raw`Each fourth vertex is the sum of two of $A$, $B$, $C$ minus the third: $P=A+B-C=(1,1)$, $Q=B+C-A=(-1,1)$ and $R=C+A-B=(1,-1)$ ({{ref:fig:r-bmt15}}). Then $[PQR]=\frac12|\det(Q-P,\,R-P)|=\frac12|\det((-2,0),(0,-2))|=2$. In general $P=(A+B+C)-2C$, so triangle $PQR$ is $ABC$ dilated by $-2$ about the centroid, with four times the area.
+
+{{fig:r-bmt15}}`
     },
     "r-utah10": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-8",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The right angle at $P$ gives $(20,10)\cdot(3,\,y-16)=60+10(y-16)=0$, so $y=10$. The sides are $|(20,10)|=10\sqrt5$ and $|(3,-6)|=3\sqrt5$, and the area is $150$, choice (e).`
+      solution: String.raw`The right angle at $P$ gives $(20,10)\cdot(3,\,y-16)=60+10(y-16)=0$, so $y=10$ ({{ref:fig:r-utah10}}). The sides are $|(20,10)|=10\sqrt5$ and $|(3,-6)|=3\sqrt5$, and the area is $150$, choice (e).
+
+{{fig:r-utah10}}`
     },
     "r-amc18": {
       kind: "practice", slug: "2018-amc-10a-23",
@@ -838,7 +922,9 @@ and $m+n+p=5+26+13=44$, choice (A).`
     "r-amc24b": {
       kind: "practice", slug: "2024-amc-12b-15",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The vertices are $A=(0,1)$, $B=(\log_23,2)$, $C=(\log_27,3)$. Then $\det(B-A,\,C-A)=\det\big((\log_23,1),(\log_27,2)\big)=2\log_23-\log_27=\log_2\frac97$, so the area is $\frac12\log_2\frac97=\log_2\frac3{\sqrt7}$, choice (B).`
+      solution: String.raw`The vertices are $A=(0,1)$, $B=(\log_23,2)$, $C=(\log_27,3)$ ({{ref:fig:r-amc24b}}). Then $\det(B-A,\,C-A)=\det\big((\log_23,1),(\log_27,2)\big)=2\log_23-\log_27=\log_2\frac97$, so the area is $\frac12\log_2\frac97=\log_2\frac3{\sqrt7}$, choice (B).
+
+{{fig:r-amc24b}}`
     },
     "r-chmmc19": {
       kind: "practice", slug: "2019-chmmc-individual-11",
@@ -847,22 +933,28 @@ and $m+n+p=5+26+13=44$, choice (A).`
         String.raw`As vectors from $O$, the midpoint $M$ of $BC$ is perpendicular to $BC$. How can the distance from $A$ to $BC$ be read off along $M$?`
       ],
       answer: "3/4", prompt: "Enter AD.",
-      solution: String.raw`Take the circumcenter as origin, so $|A|=|B|=|C|=1$. Since $\angle A=60^\circ$, $BC=2\sin60^\circ=\sqrt3$ and $B\cdot C=1-\frac32=-\frac12$, so $|B+C|^2=2-1=1$. Then
+      solution: String.raw`Take the circumcenter as origin, so $|A|=|B|=|C|=1$ ({{ref:fig:r-chmmc19}}). Since $\angle A=60^\circ$, $BC=2\sin60^\circ=\sqrt3$ and $B\cdot C=1-\frac32=-\frac12$, so $|B+C|^2=2-1=1$. Then
 $$AG^2=\left|\tfrac{B+C-2A}3\right|^2=\frac{1-4A\cdot(B+C)+4}9=\frac69,$$
-so $A\cdot(B+C)=-\frac14$. Let $M=\frac12(B+C)$, the midpoint of $BC$; $|M|=\frac12$, and $OM\perp BC$. Every point $X$ of line $BC$ has $X\cdot M=B\cdot M=\dfrac{1-\frac12}2=\frac14$, so the distance from $A$ to $BC$ is $\dfrac{|A\cdot M-\frac14|}{|M|}=\dfrac{\left|-\frac18-\frac14\right|}{\frac12}=\frac34$.`
+so $A\cdot(B+C)=-\frac14$. Let $M=\frac12(B+C)$, the midpoint of $BC$; $|M|=\frac12$, and $OM\perp BC$. Every point $X$ of line $BC$ has $X\cdot M=B\cdot M=\dfrac{1-\frac12}2=\frac14$, so the distance from $A$ to $BC$ is $\dfrac{|A\cdot M-\frac14|}{|M|}=\dfrac{\left|-\frac18-\frac14\right|}{\frac12}=\frac34$.
+
+{{fig:r-chmmc19}}`
     },
     "r-polar": {
       kind: "practice",
       problem: String.raw`Two points have polar coordinates $(2,20^\circ)$ and $(3,80^\circ)$. Find the distance between them.`,
       answer: "sqrt(7)", prompt: "Enter the distance.",
-      solution: String.raw`As vectors from the pole, $|\mathbf u|=2$, $|\mathbf v|=3$, and the angle between them is $60^\circ$, so $\mathbf u\cdot\mathbf v=3$ and $|\mathbf u-\mathbf v|^2=4+9-2\cdot3=7$. The distance is $\sqrt7$. This is the polar distance formula of Chapter G2.11, $r_1^2+r_2^2-2r_1r_2\cos(\theta_2-\theta_1)$, read as a dot product.`
+      solution: String.raw`As vectors from the pole, $|\mathbf u|=2$, $|\mathbf v|=3$, and the angle between them is $60^\circ$, so $\mathbf u\cdot\mathbf v=3$ and $|\mathbf u-\mathbf v|^2=4+9-2\cdot3=7$ ({{ref:fig:r-polar}}). The distance is $\sqrt7$. This is the polar distance formula of Chapter G2.11, $r_1^2+r_2^2-2r_1r_2\cos(\theta_2-\theta_1)$, read as a dot product.
+
+{{fig:r-polar}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that in every parallelogram the sum of the squares of the two diagonals equals the sum of the squares of the four sides.`,
-      solution: String.raw`Let the sides from one vertex be $\mathbf u$ and $\mathbf v$. The diagonals are $\mathbf u+\mathbf v$ and $\mathbf u-\mathbf v$, and
+      solution: String.raw`Let the sides from one vertex be $\mathbf u$ and $\mathbf v$ ({{ref:fig:r-proof}}). The diagonals are $\mathbf u+\mathbf v$ and $\mathbf u-\mathbf v$, and
 $$|\mathbf u+\mathbf v|^2+|\mathbf u-\mathbf v|^2=2|\mathbf u|^2+2|\mathbf v|^2,$$
-because the cross terms $\pm2\,\mathbf u\cdot\mathbf v$ cancel. The right side is the sum of the squares of the four sides, two of length $|\mathbf u|$ and two of length $|\mathbf v|$.`
+because the cross terms $\pm2\,\mathbf u\cdot\mathbf v$ cancel. The right side is the sum of the squares of the four sides, two of length $|\mathbf u|$ and two of length $|\mathbf v|$.
+
+{{fig:r-proof}}`
     },
     "ch-aime09b": {
       kind: "practice", slug: "2009-aime-i-11",
@@ -870,9 +962,11 @@ because the cross terms $\pm2\,\mathbf u\cdot\mathbf v$ cancel. The right side i
         String.raw`What is $\det(P,Q)$ for two lattice points of the line, and how does it factor?`
       ],
       answer: "600", prompt: "Enter the number of triangles.",
-      solution: String.raw`The lattice points of the line are $(x,\,2009-41x)$ for $x=0,1,\dots,49$, since $41\cdot49=2009$. For $P=(p,\,2009-41p)$ and $Q=(q,\,2009-41q)$,
+      solution: String.raw`The lattice points of the line are $(x,\,2009-41x)$ for $x=0,1,\dots,49$, since $41\cdot49=2009$ ({{ref:fig:ch-aime09b}}). For $P=(p,\,2009-41p)$ and $Q=(q,\,2009-41q)$,
 $$\begin{aligned}\det(P,Q)&=p(2009-41q)-q(2009-41p)\\&=2009(p-q),\end{aligned}$$
-so $[OPQ]=\frac{2009}2|p-q|$. This is a positive integer exactly when $p-q$ is even and nonzero, that is, when $p\ne q$ have the same parity. Among $0,\dots,49$ there are $25$ even and $25$ odd values, so the count is $2\binom{25}2=600$.`
+so $[OPQ]=\frac{2009}2|p-q|$. This is a positive integer exactly when $p-q$ is even and nonzero, that is, when $p\ne q$ have the same parity. Among $0,\dots,49$ there are $25$ even and $25$ odd values, so the count is $2\binom{25}2=600$.
+
+{{fig:ch-aime09b}}`
     },
     "ch-aime15": {
       kind: "practice", slug: "2015-aime-i-4",
@@ -880,9 +974,11 @@ so $[OPQ]=\frac{2009}2|p-q|$. This is a positive integer exactly when $p-q$ is e
         String.raw`Which two triangles with a vertex at $B$ are congruent, and what map carries one onto the other?`
       ],
       answer: "507", prompt: "Enter $x^2$.",
-      solution: String.raw`Put $B$ at the origin, $A=(-16,0)$ and $C=(4,0)$, so $D=(-8,8\sqrt3)$ and $E=(2,2\sqrt3)$. Then $M=\frac12(A+E)=(-7,\sqrt3)$ and $N=\frac12(C+D)=(-2,4\sqrt3)$, and
+      solution: String.raw`Put $B$ at the origin, $A=(-16,0)$ and $C=(4,0)$, so $D=(-8,8\sqrt3)$ and $E=(2,2\sqrt3)$ ({{ref:fig:ch-aime15}}). Then $M=\frac12(A+E)=(-7,\sqrt3)$ and $N=\frac12(C+D)=(-2,4\sqrt3)$, and
 $$\begin{aligned}[BMN]&=\tfrac12|\det(M,N)|\\&=\tfrac12\left|-28\sqrt3+2\sqrt3\right|=13\sqrt3,\end{aligned}$$
-so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$ that sends $A$ to $D$ also sends $E$ to $C$ (Chapter G2.12), so it sends the midpoint $M$ of $AE$ to the midpoint $N$ of $DC$. So $BMN$ is equilateral with $BM^2=49+3=52$, and its area is $\frac{\sqrt3}4\cdot52=13\sqrt3$.`
+so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$ that sends $A$ to $D$ also sends $E$ to $C$ (Chapter G2.12), so it sends the midpoint $M$ of $AE$ to the midpoint $N$ of $DC$. So $BMN$ is equilateral with $BM^2=49+3=52$, and its area is $\frac{\sqrt3}4\cdot52=13\sqrt3$.
+
+{{fig:ch-aime15}}`
     },
     "ch-aime86": {
       kind: "practice", slug: "1986-aime-15",
@@ -890,13 +986,15 @@ so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$
         String.raw`Where do the median lines meet? Where is each vertex relative to its own median line?`
       ],
       answer: "400", prompt: "Enter the area.",
-      solution: String.raw`The medians meet at the centroid $G=(-1,2)$, where $y=x+3$ and $y=2x+4$ cross. Take $G$ as origin. The two lines become the lines through the origin with directions $(1,1)$ and $(1,2)$, and each contains its vertex: $A=a(1,1)$, $B=b(1,2)$, and $C=-A-B$. Then $|A|^2=2a^2$, $|B|^2=5b^2$ and $A\cdot B=3ab$.
+      solution: String.raw`The medians meet at the centroid $G=(-1,2)$, where $y=x+3$ and $y=2x+4$ cross ({{ref:fig:ch-aime86}}). Take $G$ as origin. The two lines become the lines through the origin with directions $(1,1)$ and $(1,2)$, and each contains its vertex: $A=a(1,1)$, $B=b(1,2)$, and $C=-A-B$. Then $|A|^2=2a^2$, $|B|^2=5b^2$ and $A\cdot B=3ab$.
 
 __The right angle at $C$:__ $(A-C)\cdot(B-C)=(2A+B)\cdot(A+2B)=2|A|^2+5A\cdot B+2|B|^2=4a^2+15ab+10b^2=0$.
 
 __The hypotenuse:__ $|A-B|^2=2a^2-6ab+5b^2=3600$, so $4a^2+10b^2=7200+12ab$.
 
-Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The triangle $ABG$ is a third of $ABC$, so $[ABC]=3\cdot\frac12|\det(A,B)|=\frac32|ab|\cdot|\det((1,1),(1,2))|=\frac32\cdot\frac{800}3=400$. (Real $a$, $b$ exist: $2a^2+5b^2=2000$ with $ab=-\frac{800}3$ is possible because $2a^2+5b^2\ge2\sqrt{10}\,|ab|\approx1687$.)`
+Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The triangle $ABG$ is a third of $ABC$, so $[ABC]=3\cdot\frac12|\det(A,B)|=\frac32|ab|\cdot|\det((1,1),(1,2))|=\frac32\cdot\frac{800}3=400$. (Real $a$, $b$ exist: $2a^2+5b^2=2000$ with $ab=-\frac{800}3$ is possible because $2a^2+5b^2\ge2\sqrt{10}\,|ab|\approx1687$.)
+
+{{fig:ch-aime86}}`
     },
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-geometry-10",
@@ -904,10 +1002,12 @@ Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The t
         String.raw`How is each new vertex of a square obtained from a vertex and a side vector? How are $J$ and $K$ reached from $L$?`
       ],
       answer: "5sqrt(1023)/4", prompt: "Enter the area.",
-      solution: String.raw`Let $\rho$ be the quarter turn that points outward from side $CA$; for the other two sides, traversed $A\to B$ and $B\to C$, the outward quarter turn is $-\rho$. Then $E=A+\rho(C-A)$, $D=C+\rho(C-A)$, $G=A-\rho(B-A)$ and $H=C-\rho(C-B)$, where these signs follow the order of the vertices in the names $ACDE$, $ABFG$, $BCHI$. With $L=\frac12(A+C)$,
+      solution: String.raw`Let $\rho$ be the quarter turn that points outward from side $CA$; for the other two sides, traversed $A\to B$ and $B\to C$, the outward quarter turn is $-\rho$ ({{ref:fig:ch-smt13}}). Then $E=A+\rho(C-A)$, $D=C+\rho(C-A)$, $G=A-\rho(B-A)$ and $H=C-\rho(C-B)$, where these signs follow the order of the vertices in the names $ACDE$, $ABFG$, $BCHI$. With $L=\frac12(A+C)$,
 $$\begin{aligned}J&=\tfrac12(E+H)=L+\tfrac12\rho(B-A),\\K&=\tfrac12(D+G)=L+\tfrac12\rho(C-B).\end{aligned}$$
 So $LJ=\frac12AB=8$, $LK=\frac12BC=10$, and the angle $JLK$ equals the angle between $\overrightarrow{AB}$ and $\overrightarrow{BC}$, which is $180^\circ-\angle B$. By the law of cosines, $\cos B=\frac{16^2+20^2-26^2}{2\cdot16\cdot20}=-\frac1{32}$, so $\sin B=\frac{\sqrt{1023}}{32}$, and
-$$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1023}}4.$$`
+$$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1023}}4.$$
+
+{{fig:ch-smt13}}`
     },
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-november-theme-10",
@@ -916,9 +1016,11 @@ $$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1023}}4.$$`
         String.raw`Three vectors of lengths $1$, $2$, $3$ add to $\mathbf 0$. What does that force?`
       ],
       answer: "4sqrt(3)+2sqrt(21)", prompt: "Enter the maximum area.",
-      solution: String.raw`Let $\mathbf d_1=D-A$, $\mathbf d_2=E-B$, $\mathbf d_3=F-C$, of lengths $1$, $2$, $3$. Equal centroids mean $\mathbf d_1+\mathbf d_2+\mathbf d_3=\mathbf 0$, so $|\mathbf d_1+\mathbf d_2|=3=|\mathbf d_1|+|\mathbf d_2|$: equality in the triangle inequality, which forces $\mathbf d_2=2\mathbf d_1$ and then $\mathbf d_3=-3\mathbf d_1$. With $\mathbf e=\mathbf d_1$ a unit vector,
+      solution: String.raw`Let $\mathbf d_1=D-A$, $\mathbf d_2=E-B$, $\mathbf d_3=F-C$, of lengths $1$, $2$, $3$ ({{ref:fig:ch-hmmt26}}). Equal centroids mean $\mathbf d_1+\mathbf d_2+\mathbf d_3=\mathbf 0$, so $|\mathbf d_1+\mathbf d_2|=3=|\mathbf d_1|+|\mathbf d_2|$: equality in the triangle inequality, which forces $\mathbf d_2=2\mathbf d_1$ and then $\mathbf d_3=-3\mathbf d_1$. With $\mathbf e=\mathbf d_1$ a unit vector,
 $$\begin{aligned}2[DEF]&=\left|\det(B-A+\mathbf e,\;C-A-4\mathbf e)\right|\\&=\big|\det(B-A,\,C-A)\\&\qquad+\det\big(\mathbf e,\;4(B-A)+(C-A)\big)\big|.\end{aligned}$$
-With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The second is at most $|\mathbf w|$ for $\mathbf w=4(B-A)+(C-A)$, with equality when $\mathbf e$ is perpendicular to $\mathbf w$ on the right side. Since $|B-A|=|C-A|=4$ at $60^\circ$, $|\mathbf w|^2=16\cdot16+16+2\cdot4\cdot8=336$, so $|\mathbf w|=4\sqrt{21}$. The maximum is $\frac12\left(8\sqrt3+4\sqrt{21}\right)=4\sqrt3+2\sqrt{21}$.`
+With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The second is at most $|\mathbf w|$ for $\mathbf w=4(B-A)+(C-A)$, with equality when $\mathbf e$ is perpendicular to $\mathbf w$ on the right side. Since $|B-A|=|C-A|=4$ at $60^\circ$, $|\mathbf w|^2=16\cdot16+16+2\cdot4\cdot8=336$, so $|\mathbf w|=4\sqrt{21}$. The maximum is $\frac12\left(8\sqrt3+4\sqrt{21}\right)=4\sqrt3+2\sqrt{21}$.
+
+{{fig:ch-hmmt26}}`
     },
     "ch-aime26": {
       kind: "practice", slug: "2026-aime-i-14",
@@ -927,7 +1029,7 @@ With $ABC$ counterclockwise, the first term is $2\cdot4\sqrt3=8\sqrt3$. The seco
         String.raw`How do the sum of the squared diagonals and the squared length of the closing sum depend on $\sum s_ks_{k+1}$ and $\sum s_ks_{k+2}$?`
       ],
       answer: "681", prompt: "Enter $m+n$.",
-      solution: String.raw`Walk around the pentagon: the sides are $s_k\mathbf u_k$, where the unit vectors $\mathbf u_k$ turn by the exterior angle $72^\circ$ each time, and they add to $\mathbf 0$. Adjacent unit vectors have $\mathbf u_k\cdot\mathbf u_{k+1}=\cos72^\circ$, and those two apart have $\mathbf u_k\cdot\mathbf u_{k+2}=\cos144^\circ=-\cos36^\circ$. Let $X=\sum s_ks_{k+1}$ and $Y=\sum s_ks_{k+2}$ (indices mod $5$).
+      solution: String.raw`Walk around the pentagon: the sides are $s_k\mathbf u_k$, where the unit vectors $\mathbf u_k$ turn by the exterior angle $72^\circ$ each time, and they add to $\mathbf 0$ ({{ref:fig:ch-aime26}}). Adjacent unit vectors have $\mathbf u_k\cdot\mathbf u_{k+1}=\cos72^\circ$, and those two apart have $\mathbf u_k\cdot\mathbf u_{k+2}=\cos144^\circ=-\cos36^\circ$. Let $X=\sum s_ks_{k+1}$ and $Y=\sum s_ks_{k+2}$ (indices mod $5$).
 
 __The diagonals.__ Each diagonal spans two consecutive sides: $|s_k\mathbf u_k+s_{k+1}\mathbf u_{k+1}|^2=s_k^2+s_{k+1}^2+2s_ks_{k+1}\cos72^\circ$. Summing, $800=2\cdot308+2X\cos72^\circ$, so $X\cos72^\circ=92$.
 
@@ -935,7 +1037,9 @@ __Closing up.__ $0=\left|\sum s_k\mathbf u_k\right|^2=308+2X\cos72^\circ-2Y\cos3
 
 __The perimeter.__ $\left(\sum s_k\right)^2=308+2X+2Y$. With $\frac1{\cos72^\circ}=\frac4{\sqrt5-1}=\sqrt5+1$ and $\frac1{\cos36^\circ}=\frac4{\sqrt5+1}=\sqrt5-1$,
 $$\begin{aligned}\Big(\sum s_k\Big)^2&=308+184(\sqrt5+1)+492(\sqrt5-1)\\&=676\sqrt5.\end{aligned}$$
-So $m+n=676+5=681$.`
+So $m+n=676+5=681$.
+
+{{fig:ch-aime26}}`
     }
   },
   review: { title: "Review Problems", items: ["r-smt14", "r-ahsme70", "r-utah10", "r-bmt15", "r-amc24b", "r-polar", "r-ahsme91", "r-amc18", "r-aime17", "r-amc13b", "r-ahsme92", "r-chmmc19", "r-proof"] },
