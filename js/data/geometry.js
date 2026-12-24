@@ -481,7 +481,7 @@ window.MATH_SECTIONS.push({
           name: "Heron's Formula",
           latex: String.raw`A = \sqrt{s(s-a)(s-b)(s-c)}`,
           description: String.raw`Heron's Formula gives the area $A$ of a triangle from its three side lengths $a$, $b$, $c$ alone, through the semiperimeter $s = \frac{a+b+c}{2}$ and the three differences $s - a$, $s - b$, $s - c$, which are the tangent lengths from the vertices to the incircle. No angle or height is needed. An expanded form, $16A^2 = 2a^2b^2 + 2b^2c^2 + 2c^2a^2 - a^4 - b^4 - c^4$, needs only the squares of the sides, which suits sides that are square roots.`,
-          keywords: ["three sides", "semiperimeter", "SSS", "area", "heron expanded form", "area from sides without semiperimeter", "irrational side lengths", "16 A squared"],
+          keywords: ["three sides", "semiperimeter", "SSS", "area", "heron expanded form", "area from sides without semiperimeter", "irrational side lengths", "16 A squared", "area from all three sides"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -2016,7 +2016,7 @@ window.MATH_SECTIONS.push({
           name: "Classifying a General Second-Degree Equation",
           latex: String.raw`Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0, \qquad B^2 - 4AC \lt 0 \text{ ellipse},\ \ = 0 \text{ parabola},\ \ \gt 0 \text{ hyperbola}`,
           description: String.raw`The sign of $B^2 - 4AC$ decides the type, and it survives both rotation and translation, so you can classify without putting the curve into standard form. A nonzero $B$ only means the axes are tilted, and rotating by $\theta$ with $\cot 2\theta = \frac{A - C}{B}$ removes it. Each case has degenerate members, where the plane cuts the cone through its apex: a point or nothing at all, one line or a pair of parallel lines, and two crossing lines respectively.`,
-          keywords: ["classify a conic", "B squared minus 4AC", "discriminant of a conic", "xy term", "rotate the axes", "degenerate conic", "pair of lines", "second degree equation"],
+          keywords: ["classify a conic", "B squared minus 4AC", "discriminant of a conic", "xy term", "rotate the axes", "degenerate conic", "pair of lines", "second degree equation", "ellipse or hyperbola"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC12", "AIME"]
@@ -2334,7 +2334,7 @@ window.MATH_SECTIONS.push({
           name: "Volume of a Frustum",
           latex: String.raw`V = \frac{1}{3}h\left(A_1 + A_2 + \sqrt{A_1 A_2}\right)`,
           description: String.raw`A truncated pyramid or cone with parallel base areas $A_1, A_2$ and height $h$ between them.`,
-          keywords: ["frustum", "truncated cone", "truncated pyramid", "frustum volume formula", "truncated cone volume", "truncated pyramid volume"],
+          keywords: ["frustum", "truncated cone", "truncated pyramid", "frustum volume formula", "truncated cone volume", "truncated pyramid volume", "cone with the top cut off"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC12", "AIME"]

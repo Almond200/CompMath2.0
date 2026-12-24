@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'app or pages'
+        description: 'app, pages, or the names of some checks (check-browse check-phone)'
         default: app
 concurrency:
   group: browser-${{ github.event_name }}-${{ github.ref }}
@@ -35,11 +35,16 @@ jobs:
           "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium
       - name: Browser checks
         env:
-          PAGES: ${{ (github.event_name == 'schedule' || github.event.inputs.what == 'pages') && 'pages' || '' }}
+          WHAT: ${{ github.event_name == 'schedule' && 'pages' || github.event.inputs.what || 'app' }}
           UI_ARTIFACT_DIR: ${{ runner.temp }}/shots
         run: |
           mkdir -p "$UI_ARTIFACT_DIR"
-          NODE_PATH="$RUNNER_TEMP/browser/node_modules" node tools/browser-checks.cjs $PAGES ${{ matrix.part }}/6
+          case "$WHAT" in
+            app) set -- "${{ matrix.part }}/6";;
+            pages) set -- pages "${{ matrix.part }}/6";;
+            *) [ "${{ matrix.part }}" = 1 ] || exit 0; set -- $WHAT;;
+          esac
+          NODE_PATH="$RUNNER_TEMP/browser/node_modules" node tools/browser-checks.cjs "$@"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

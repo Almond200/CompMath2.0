@@ -27,8 +27,13 @@ window.MathSemantic = (function () {
 
   var BASE = "js/data/search-vectors";
 
+  // The table is about 5 MB. With the browser's data saver on it is not fetched, and the
+  // search stays with the words typed.
+  function saving() { return !!(navigator.connection && navigator.connection.saveData); }
+
   function begin(onReady) {
     if (state === "ready") { if (onReady) onReady(true); return; }
+    if (state === "idle" && saving()) { if (onReady) onReady(false); return; }
     if (onReady) waiting.push(onReady);
     if (state === "loading" || state === "failed") {
       if (state === "failed") flush(false);

@@ -1,5 +1,15 @@
 # Changelog
 
+**Small fixes across the app and its records (Claude, 2026-12-24; owner's request).**
+
+- *Loading:* the mistake notes (about 270 KB compressed) load with Practice instead of at startup, and with a browser's data saver on the search doesn't fetch its 5 MB word table.
+- *Phones:* long choices in Settings wrap instead of running past the screen.
+- *Search:* nine cards gained everyday search words ("cone with the top cut off", "ellipse or hyperbola"). The benchmark's first-place count went from 158 to 163 of 187 in the same test, and to 165 once two queries name the cards that replaced theirs.
+- *Looks:* the box of problem numbers is as wide as the boxes above it, and the line over Problem of the day no longer sticks out.
+- *Old styles:* 71 style rules that matched nothing are gone.
+- *Records:* finished work moved unchanged from `PLAN.md` to [PLAN-HISTORY.md](PLAN-HISTORY.md), so the file every chat reads first is a tenth of its size. The README points to Special:Statistics for counts that change.
+- *Browser checks:* eight had fallen behind the app and were brought up to date; the app itself was right in each.
+
 **The browser checks run on GitHub (Claude, 2026-12-24; owner's request).**
 
 - Every push to `main` that touches the app runs all the browser checks (`.github/workflows/browser.yml`), apart from the other checks and without holding up a merge. Until now three of them ran. Once a week every page of every textbook is opened too.

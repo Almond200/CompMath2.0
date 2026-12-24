@@ -78,6 +78,8 @@ async function verifyFallback(page) {
 
     for (const viewport of [{ viewport: { width: 1280, height: 900 } }, mobile]) {
       const page = await browser.newPage(viewport);
+      // With data saver on, the problem data is not fetched ahead, so the page that asks for it is the one seen here.
+      await page.addInitScript(() => Object.defineProperty(navigator, 'connection', { value: { saveData: true } }));
       const requested = [], errors = [];
       page.on('request', request => requested.push(new URL(request.url()).pathname));
       page.on('pageerror', error => errors.push(error.message));

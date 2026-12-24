@@ -306,7 +306,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`D_n = n! \sum_{k=0}^{n} \frac{(-1)^k}{k!} = \left[\frac{n!}{e}\right] \;(\text{nearest integer})`,
           latexPlain: String.raw`D_n = n!\left(1 - \frac{1}{1!} + \frac{1}{2!} - \frac{1}{3!} + \cdots \pm \frac{1}{n!}\right) = \left[\frac{n!}{e}\right] \;(\text{nearest integer})`,
           description: String.raw`Permutations with no fixed point. $D_1 = 0, D_2 = 1, D_3 = 2, D_4 = 9, D_5 = 44$; recurrence $D_n = (n-1)(D_{n-1} + D_{n-2})$. As $n \to \infty$, $P(\text{derangement}) \to \frac{1}{e}$.`,
-          keywords: ["no fixed point", "hat check", "wrong envelopes", "subfactorial", "exactly k fixed points"],
+          keywords: ["no fixed point", "hat check", "wrong envelopes", "subfactorial", "exactly k fixed points", "permutation with no fixed point"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -712,7 +712,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`E[X] = \sum x_i\, p_i, \qquad E[X + Y] = E[X] + E[Y] \;\;\text{(always)}`,
           latexPlain: String.raw`E[X] = x_1 p_1 + x_2 p_2 + \cdots + x_n p_n, \qquad E[X + Y] = E[X] + E[Y] \;\;\text{(always)}`,
           description: String.raw`The expected value $E[X]$ of a random quantity $X$ is its long-run average, the sum of each possible value $x_i$ times its probability $p_i$. Its most useful property is linearity: the expectation of a sum is the sum of the expectations for any random quantities, whether or not they are independent. That makes hard problems easy, because a count can be split into [[indicator-variables|indicator variables]], one per event that might happen, and its expected value is then just the sum of those events' probabilities.`,
-          keywords: ["expectation", "linearity", "indicator variables", "average"],
+          keywords: ["expectation", "linearity", "indicator variables", "average", "expected value"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -888,7 +888,7 @@ window.MATH_SECTIONS.push({
           name: "Kőnig's Theorem",
           latex: String.raw`G \text{ bipartite} \implies \nu(G) = \tau(G) \qquad \nu = \text{largest matching},\ \tau = \text{smallest vertex cover}`,
           description: String.raw`In bipartite graphs the largest set of independent edges equals the smallest set of vertices touching every edge, a min-max duality that is the dual of [[halls-marriage|Hall's Theorem]] and a special case of max-flow/min-cut. Its complement form (Kőnig–Egerváry): the maximum independent set equals $n$ minus the maximum matching. It is the go-to tool for covering and packing problems on grids and bipartite structures, for example the fewest lines covering all the rooks or marked cells of a board.`,
-          keywords: ["konig theorem", "max matching min vertex cover", "bipartite duality", "egervary", "cover marked cells", "lines covering board"],
+          keywords: ["konig theorem", "max matching min vertex cover", "bipartite duality", "egervary", "cover marked cells", "lines covering board", "edges with no shared endpoints"],
           importance: "low",
           tier: "Olympiad",
           level: ["Olympiad"]

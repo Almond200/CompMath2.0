@@ -100,8 +100,8 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  // Mock this paper opens Mock a contest with the contest and the paper already chosen.
  await page.goBack();await page.locator('.ct-papers').waitFor();assert.equal(await page.locator('.ct-papers [aria-selected="true"]').innerText(),'AMC 10B');
  assert.equal(await shown().locator('.pp-mock').innerText(),'Mock this paper');
- if(width===1280){await shown().locator('.pp-mock').hover();const blue=await page.evaluate(()=>{const d=document.createElement('i');d.style.color='var(--accent)';document.body.append(d);const c=getComputedStyle(d).color;d.remove();return c;});
-  assert.deepEqual(await shown().locator('.pp-mock').evaluate(el=>[getComputedStyle(el).color,getComputedStyle(el).borderTopColor]),[blue,blue],'the mock button hovers blue, like the other secondary buttons');}
+ if(width===1280){await shown().locator('.pp-mock').hover();const area=await page.evaluate(()=>{const d=document.createElement('i');d.style.color='var(--btn-hi)';document.querySelector('.pp-mock').append(d);const c=getComputedStyle(d).color;d.remove();return c;});
+  assert.deepEqual(await shown().locator('.pp-mock').evaluate(el=>[getComputedStyle(el).color,getComputedStyle(el).borderTopColor]),[area,area],'the mock button hovers in the area\'s color, like the other secondary buttons');}
  await shown().locator('.pp-mock').click();await page.locator('#mock-contest-form').waitFor();
  assert.match(page.url(),/#\/practice\/mock\/2025%20AMC%2010B$/);assert.equal(await page.locator('#mock-paper-name').inputValue(),'2025 AMC 10B');
  assert.equal(await page.locator('[data-mock-family][aria-checked="true"]').innerText(),'AMC 10');assert.equal(await page.locator('[data-mock-mode][aria-checked="true"]').innerText(),'Past contest');
@@ -149,7 +149,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await shown().locator('.pp-mock').innerText(),'Mock this paper');
  assert.equal(await shown().locator('.pp-mock').getAttribute('href'),'#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');
  // The paper is in the address (audit item 178), so the link opened fresh keeps it.
- {const fresh=await page.context().newPage();await fresh.goto(base+'/#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');await fresh.locator('#mock-contest-form').waitFor();
+ {const fresh=await browser.newPage();await fresh.goto(base+'/#/practice/mock/2019%20HMMT%20February%20Algebra%20and%20Number%20Theory');await fresh.locator('#mock-contest-form').waitFor();
   await fresh.waitForFunction(()=>document.getElementById('mock-paper-name').value==='2019 HMMT February Algebra and Number Theory');await fresh.close();}
  const hmmtBases=['all',...(earlier>1?['recent']:[]),...(earlier?['prev']:[])];
  assert.deepEqual(await shown().locator('[data-pp-base]').evaluateAll(xs=>xs.map(x=>x.dataset.ppBase)),hmmtBases.length>1?hmmtBases:[]);

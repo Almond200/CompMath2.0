@@ -127,7 +127,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await official.getAttribute('href'),'https://hmmt-archive.s3.amazonaws.com/tournaments/2024/feb/algnt/solutions.pdf');
  assert.equal(await official.getAttribute('target'),'_blank');
  assert(await steps.getByRole('heading',{name:'Cards to study'}).isVisible());
- assert(await steps.getByRole('heading',{name:'Lessons to review'}).isVisible());
+ assert(await steps.getByRole('heading',{name:'Textbook sections to review'}).isVisible());
  await p.getByRole('link',{name:'Back to Results overview'}).click();
  await p.locator('[data-result-index="4"]').click();
  assert.match(await p.locator('.practice-review .practice-result').innerText(),/^Practice ruling\..*degree-ten/);
