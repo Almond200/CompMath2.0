@@ -937,5 +937,6 @@ For $a$ to be a whole number of degrees, $2n+1$ must be an odd divisor of $180$ 
     }
   },
   review: { title: "Review Problems", items: ["r-amc8-15", "r-pascal07", "r-cayley25", "r-amc23", "r-pascal06", "r-amc17", "r-cayley03", "r-pascal12", "r-base", "r-cayley10", "r-amc25", "r-amc09", "r-amc8-00", "r-pascal17", "r-lehigh04"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac13", "ch-lehigh07", "ch-mbmt24", "ch-amc08", "ch-ahsme66", "ch-ahsme78", "ch-cayley03"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac13", "ch-lehigh07", "ch-mbmt24", "ch-amc08", "ch-ahsme66", "ch-ahsme78", "ch-cayley03"] },
+  marks: { hard: ["p-trap", "p-ahsme24", "ch-ahsme78"], veryHard: ["ch-cayley03"] }
 };

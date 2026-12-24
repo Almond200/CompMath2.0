@@ -29,6 +29,7 @@ In this chapter we use three questions about whole numbers. Is it a multiple of 
   },
   sections: {
     "N1.1.1": {
+      essential: ["a-23m", "a-09c", "a-13c", "a-13f", "a-20u", "a-01a"],
       body: String.raw`Take $12$ and $60$. We can write $60=12\cdot5$, so $60$ is made of five full twelves. Now take $12$ and $62$. Five twelves are too few and six are too many, so no integer $k$ gives $62=12k$.
 
 :::definition def-div | Divisibility
@@ -125,6 +126,7 @@ If a number $n$ leaves the remainder $r$ on division by $d$, then $d$ divides $n
 {{item:a-07c}}`
     },
     "N1.1.2": {
+      essential: ["b-15p", "b-17p", "b-13c", "b-07c", "b-86j", "b-12b"],
       body: String.raw`The opening used only two kinds of integers. We now describe them with letters, so that we can calculate with them.
 
 :::definition def-par | Even and odd
@@ -209,6 +211,7 @@ Parity can prove that something is impossible. It cannot prove that something is
 {{item:b-11d}}`
     },
     "N1.1.3": {
+      essential: ["d-18l", "d-99p", "d-15b", "d-21m", "d-21a", "d-20u", "d-20a", "d-25b"],
       body: String.raw`Is $7{,}380{,}512$ a multiple of $4$? We do not have to divide. We have $100=4\cdot25$, so every multiple of $100$ is a multiple of $4$. Write
 $$7{,}380{,}512=73{,}805\cdot100+12.$$
 The first part is a multiple of $4$. So only the last two digits matter, and $4\mid12$. The answer is yes.
@@ -360,6 +363,7 @@ For $2$ and $3$ we have $3-2=1$, for $4$ and $9$ we have $9-8=1$, for $5$ and $9
 {{item:d-19p}}`
     },
     "N1.1.4": {
+      essential: ["e-03l", "e-16m", "e-81a", "e-98f", "e-15c", "e-05a"],
       body: String.raw`Put $17$ apples into bags of five. You get $3$ full bags, and $2$ apples are left over. The number of full bags has its own notation.
 
 :::definition def-floor | Floor
@@ -468,6 +472,7 @@ Three questions sound similar, and each needs the common multiples.
 {{item:e-17u}}`
     },
     "N1.1.5": {
+      essential: ["f-18c", "f-25b", "f-08a", "f-11u", "f-02b"],
       body: String.raw`A friend says: "The difference of two multiples of $6$ is always a multiple of $12$." Is this true? Write the two numbers as equations. Let them be $6a$ and $6b$. The difference is $6(a-b)$. It is a multiple of $12$ exactly when $a-b$ is even. So the statement is false, for example for $18-12=6$. And we also see how to repair it: $a$ and $b$ must have the same parity.
 
 This is the strength of the definition. We translate "divides" into an equation, and then we can use algebra.
@@ -1511,5 +1516,6 @@ For $y=1,2,\dots,9$ this gives $49,16,8,4,3,2,1,1,1$. For $y=10$ the denominator
     }
   },
   review: { title: "Review Problems", items: ["r-12f", "r-25m", "r-22m", "r-spec", "r-17l", "r-18u", "r-claim", "r-21c", "r-03j", "r-10u", "r-par", "r-01l", "r-19s", "r-23h"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20s", "ch-22c", "ch-10i", "ch-17c", "ch-18b", "ch-03i", "ch-06b", "ch-95i"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20s", "ch-22c", "ch-10i", "ch-17c", "ch-18b", "ch-03i", "ch-06b", "ch-95i"] },
+  marks: { hard: ["b-11d", "ch-03i", "ch-06b", "ch-95i"] }
 };

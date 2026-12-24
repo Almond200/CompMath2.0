@@ -32,6 +32,7 @@ This chapter is about fractions with $x$ in the denominator. We calculate with t
   },
   sections: {
     "A1.7.1": {
+      essential: ["p-09p", "p-13c", "p-17c", "p-62a", "p-14c", "p-22y"],
       body: String.raw`Add $\frac16$ and $\frac14$. The denominator $24$ would work. But $6=2\cdot3$ and $4=2\cdot2$ share a factor $2$, so $12=2\cdot2\cdot3$ is enough:
 $$\frac16+\frac14=\frac2{12}+\frac3{12}=\frac5{12}.$$
 
@@ -120,6 +121,7 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 {{item:p-17o}}`
     },
     "A1.7.2": {
+      essential: ["p-18a", "p-22a", "p-03u", "p-75a", "p-19u", "p-07a"],
       body: String.raw`A fraction can have fractions inside:
 $$\frac{\frac12+\frac13}{\frac12-\frac13}.$$
 We can work from the inside to the outside: $\frac56\div\frac16=5$. Or we get rid of all the small denominators in one step. Multiply numerator and denominator by $6$:
@@ -233,6 +235,7 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 {{item:p-23f}}`
     },
     "A1.7.3": {
+      essential: ["p-06c", "p-09o", "p-18u", "p-63a", "p-69a", "p-08a", "p-03v"],
       body: String.raw`Solve
 $$\frac1{x-1}+\frac1{x+1}=1.$$
 First write down the forbidden numbers, $1$ and $-1$. Then multiply both sides by the least common denominator $(x-1)(x+1)$:
@@ -341,6 +344,7 @@ Multiply by $v(v+10)$: $600=v^2+10v$, so $(v-20)(v+30)=0$. The story allows only
 {{item:p-80a}}`
     },
     "A1.7.4": {
+      essential: ["p-sum", "p-50a", "p-52d", "p-vert", "p-50b", "p-line"],
       body: String.raw`Calculate some values of $y=\frac1x$:
 
 | $x$ | $\frac1{10}$ | $\frac12$ | $1$ | $2$ | $10$ |
@@ -1290,5 +1294,6 @@ Now test $\frac{2(n+5)}{(n-1)(n-3)}$. It is $1$ for $n=-1$, $\frac{10}3$ for $0$
     }
   },
   review: { title: "Review Problems", items: ["r-97u", "r-18u", "r-17t", "r-03u", "r-17b", "r-59a", "r-19p", "r-14a", "r-hole", "r-09u", "r-05c", "r-98u", "r-08p", "r-21l", "r-02h", "r-17j"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-66a", "ch-51a", "ch-92a", "ch-99f", "ch-14u"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-66a", "ch-51a", "ch-92a", "ch-99f", "ch-14u"] },
+  marks: { hard: ["p-23f", "p-three", "ch-92a", "ch-99f"], veryHard: ["ch-14u"] }
 };

@@ -20,6 +20,7 @@ Two questions run through this chapter. The first is how to turn words into equa
   },
   sections: {
     "A1.2.1": {
+      essential: ["p-20a", "p-14c", "p-17f", "p-05a", "p-01a", "p-5641"],
       body: String.raw`A scale is in balance. On the left are two boxes and $3$ marbles, on the right one box and $8$ marbles. All boxes have the same weight. How many marbles weigh as much as a box?
 
 {{fig:balance}}
@@ -111,6 +112,7 @@ So when we clear a denominator that contains $x$, we get candidates. We check ea
 {{item:pf-cases}}`
     },
     "A1.2.2": {
+      essential: ["p-11p", "p-02s", "p-22n", "p-23z", "p-99w", "p-55m"],
       body: String.raw`"Three more than twice a number is $17$." The words come in one order and the calculation in another. The number is doubled first, and then $3$ is added: $2x+3=17$.
 
 {{fig:bar}}
@@ -211,6 +213,7 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 {{item:p-07u}}`
     },
     "A1.2.3": {
+      essential: ["p-06f", "p-12z", "p-14m", "p-96b", "p-02q", "p-20u"],
       body: String.raw`Two numbers have the sum $10$. One condition leaves many pairs:
 $$(1,9),\ (2,8),\ (3,7),\ (4,6),\ \ldots$$
 Now a second condition is added: the first number is $4$ larger than the second. Only $(7,3)$ satisfies both.
@@ -323,6 +326,7 @@ In the opening Checkpoint the question was about one pen and one pencil together
 {{item:pf-inf}}`
     },
     "A1.2.4": {
+      essential: ["p-77", "p-04p", "p-11b", "p-96", "p-18a"],
       body: String.raw`A class of $30$ pupils is divided into teams of $4$ and teams of $6$, and there are $6$ teams. If there are $x$ teams of $4$ and $y$ teams of $6$, then $x+y=6$ and $4x+6y=30$. The system has exactly one solution, $x=3$ and $y=3$. Good.
 
 Now take $29$ pupils. The system still has exactly one solution, $x=\frac72$ and $y=\frac52$. But there is no half team. The mathematics is right, and the answer to the question is "this is impossible".
@@ -441,6 +445,7 @@ If we also know that $19$ tickets were sold, only $(8,11)$ is left. If we hear t
 {{item:p-23s}}`
     },
     "A1.2.6": {
+      essential: ["p-24s", "p-25b", "p-22d", "p-12m", "p-90w", "p-03i"],
       body: String.raw`Three friends step on a scale in pairs. The scale shows $90$, $100$ and $110$ kilograms. How heavy are the three together?
 
 We could name the weights $x,y,z$ and solve. But each friend stood on the scale exactly twice. So $90+100+110=300$ is twice the total, and together they weigh $150$ kilograms. Now each single weight is one step away: the friend who is missing in the pair with $90$ weighs $150-90=60$.
@@ -1574,5 +1579,6 @@ and $S_6=508$.`
     }
   },
   review: { title: "Review Problems", items: ["r-56", "r-23", "r-75", "r-55", "r-98", "r-86", "r-par", "r-20", "r-68", "r-63", "r-09", "r-69", "r-11", "r-avg"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-09", "ch-86", "ch-12", "ch-67", "ch-76", "ch-08"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-09", "ch-86", "ch-12", "ch-67", "ch-76", "ch-08"] },
+  marks: { hard: ["r-68", "ch-08", "ch-76"], veryHard: ["ch-12"] }
 };

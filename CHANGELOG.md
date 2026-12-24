@@ -1,5 +1,11 @@
 # Changelog
 
+**Marks beside the textbooks' problems: Volume I (Claude, 2026-12-24; Almond's design).** A problem's number can be followed by a flag (essential, for the first pass), one black star (hard) or two (very hard). Pointing at a mark or tapping it shows what it means.
+
+- *Flags:* 929 problems, five to eight in each of the 155 practice sets with twelve problems or more. A line at the top of the set explains them.
+- *Stars:* 304 hard and 62 very hard problems, picked from their solutions, with the ratings only to find candidates.
+- *How to Use This Book* explains all three. Order, numbers and saved work are as before. Volumes II and III follow.
+
 **Study lists in learning order (Claude, 2026-12-24; owner's request).**
 
 - *Core lists:* the four of them were sorted by the names of the library's sections, so Geometry Core opened with advanced theorems. They now go from the first ideas to the rarest, in five to nine steps with a note each. The claim that nothing in them is rare is gone; the last steps say what can wait. The cards are the same.

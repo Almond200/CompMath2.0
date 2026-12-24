@@ -31,6 +31,7 @@ This chapter is about such pictures. We learn to go from a rule to its picture, 
   },
   sections: {
     "A1.6.1": {
+      essential: ["p-99l", "p-12p", "p-10h", "p-15d", "p-18s", "p-96f", "p-21f"],
       body: String.raw`Think of a machine. You put a number in, and a number comes out. The machine follows a fixed rule: square the input and subtract three times the input. For the input $5$ the output is $25-15=10$.
 
 A rule that gives exactly one output for every allowed input is called a __function__. We give it a name, often $f$, and write $f(5)=10$. This is read "$f$ of $5$ is $10$". For a general input $x$ the rule is
@@ -141,6 +142,7 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 {{item:p-16l}}`
     },
     "A1.6.2": {
+      essential: ["p-05l", "p-22p", "p-50r", "p-16v", "p-64g", "p-11w", "p-63p"],
       body: String.raw`The __graph__ of a function $f$ is the set of all points $(x,f(x))$. So the point $(a,b)$ lies on the graph exactly when $f(a)=b$. This one sentence does most of the work in this section. It turns "the graph passes through $(2,3)$" into the equation $f(2)=3$.
 
 A graph of a function never has two points above each other, because each input has only one output. A circle is not the graph of a function.
@@ -264,6 +266,7 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 {{item:p-24m}}`
     },
     "A1.6.3": {
+      essential: ["p-16z", "p-18t", "p-21m", "p-o33", "p-18l"],
       body: String.raw`Take $f(x)=x^2$ and compare it with $g(x)=(x-3)^2+1$. What does $g$ do with the graph?
 
 Follow some points. The outputs $0$, $1$, $4$ of $f$ belong to the inputs $0$, $1$, $2$. For $g$ the parenthesis is $0$, $1$, $2$ when $x$ is $3$, $4$, $5$. So the same things happen, but $3$ units further to the right. Then $1$ is added, and every point goes up by $1$. {{ref:fig:shift}} shows both graphs.
@@ -343,6 +346,7 @@ If $f(-x)=f(x)$ for all $x$, the graph is its own reflection in the $y$-axis. Su
 {{item:pf-even}}`
     },
     "A1.6.4": {
+      essential: ["p-19c", "p-02i", "p-09d", "p-18v", "p-02r", "p-55l"],
       body: String.raw`The integers $-2,-1,0,1,2$ go into the machine that squares. {{ref:fig:arrows}} shows the outputs $0,1,4$. Now forbid the input $-1$. Which outputs do we get? Still $0,1,4$, because $1$ also comes from the input $1$. Forbid $1$ as well. Now the output $1$ is gone.
 
 The set of all allowed inputs is called the __domain__ of the function. The set of all outputs that really occur is called the __range__. A smaller domain can have the same range or a smaller one. To find out, count for each output how many inputs lead to it.
@@ -441,6 +445,7 @@ So a picture and an equation check each other. The picture shows how many soluti
 {{item:p-13d}}`
     },
     "A1.6.5": {
+      essential: ["p-13t", "p-02w", "p-12s", "p-o51", "p-99g"],
       body: String.raw`A taxi charges $5$ dollars for every ride of at most $2$ km. After that it takes $2$ dollars for every further kilometer, and parts of a kilometer are charged exactly. What does a ride of $x$ km cost?
 
 | km | $1$ | $2$ | $3$ | $5$ | $10$ |
@@ -504,6 +509,7 @@ An absolute value also hides two cases: $|x|$ is $x$ for $x\ge0$ and $-x$ for $x
 {{item:p-80m}}`
     },
     "A1.6.6": {
+      essential: ["p-09b", "p-17t", "p-11b", "p-90a", "p-05r", "p-o61"],
       body: String.raw`A car starts at noon. After $1$ hour it has gone $60$ km. Then it rests for half an hour. At $3$ p.m. it has gone $150$ km. How fast was it?
 
 There is no single answer. But we can say how fast it was __on average__ in a certain time: divide the change of the distance by the change of the time.
@@ -1799,5 +1805,6 @@ In {{ref:fig:semi}} we see why one end of the interval is included and the other
     }
   },
   review: { title: "Review Problems", items: ["r-16b", "r-22f", "r-20c", "r-24d", "r-17m", "r-09s", "r-13a", "r-14p", "r-18a", "r-20p", "r-70l", "r-19v", "r-96k", "r-08r", "r-16t", "r-01m"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-25r", "ch-17r", "ch-24q", "ch-24v", "ch-22p", "ch-69l", "ch-09h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-25r", "ch-17r", "ch-24q", "ch-24v", "ch-22p", "ch-69l", "ch-09h"] },
+  marks: { hard: ["p-80m", "r-20c", "r-18a", "ch-69l", "ch-09h"] }
 };

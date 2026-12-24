@@ -24,6 +24,7 @@ In the second half we move whole figures. Turning, reflecting and folding keep a
   },
   sections: {
     "G1.8.1": {
+      essential: ["p-22", "p-20", "p-15", "p-07", "p-bmt17"],
       body: String.raw`The point $(x,y)$ is $x$ to the right of the origin $O$ and $y$ above it. Negative numbers mean left and below.
 
 Take $A=(1,1)$ and $B=(7,4)$. From $A$ to $B$ we go $6$ to the right and $3$ up, so $AB=\sqrt{36+9}=3\sqrt5$. The point in the middle is $3$ to the right and $1.5$ up, at $(4,2.5)$. Its coordinates are the averages of the coordinates of $A$ and $B$.
@@ -80,6 +81,7 @@ The second habit also works for a parallelogram $ABCD$: the step from $A$ to $B$
 {{item:p-varig}}`
     },
     "G1.8.2": {
+      essential: ["p-smt", "p-58", "p-06", "p-19", "p-04"],
       body: String.raw`How steep is a line? Take two of its points and divide the way up by the way to the right. The __slope__ of the line through $(x_1,y_1)$ and $(x_2,y_2)$ is
 $$m=\frac{y_2-y_1}{x_2-x_1}.$$
 
@@ -155,6 +157,7 @@ In steps: if one line goes $a$ to the right and $b$ up, a perpendicular line goe
 {{item:p-15t}}`
     },
     "G1.8.3": {
+      essential: ["p-12", "p-195", "p-pu15", "p-198", "p-23"],
       body: String.raw`Slide a sheet of paper on a table, turn it, or flip it over. All distances on the sheet stay the same. Such a move is called a __rigid motion__. The three basic kinds are
 
 - a __translation__, which moves every point by the same step,
@@ -227,6 +230,7 @@ For every point $X$ of the axis, $XB=XB'$. So the path has length $AX+XB'$, and 
 {{item:p-two}}`
     },
     "G1.8.4": {
+      essential: ["p-umd6", "p-01", "p-89", "p-67", "p-13"],
       body: String.raw`A triangle with a horizontal or vertical side is easy: that side is the base, and the height is a difference of coordinates. A quadrilateral with a vertical diagonal is two such triangles.
 
 Any other triangle can be put into a rectangle, as in {{ref:fig:cut19}}, and the corners are taken away. But there is also a formula. Start with a triangle that has a vertex at the origin, $O$, $A=(a,b)$ and $B=(c,d)$.
@@ -282,6 +286,7 @@ Subtracting a vertex is a translation, so it does not change the area. The numbe
 {{item:p-f22}}`
     },
     "G1.8.5": {
+      essential: ["p-22a", "p-96", "p-07w", "p-00e", "p-bmt6"],
       body: String.raw`Many figures come without axes. You may put them wherever you like, because moving a figure changes no length and no area. Good choices make many coordinates $0$, or make them appear in pairs.
 
 Suppose a triangle has base $6$. With the origin at the left end of the base, the vertices are $(0,0)$, $(6,0)$ and $(p,q)$. With the origin at the midpoint of the base, they are $(-3,0)$, $(3,0)$ and $(p,q)$. The number of unknowns is the same. Which is better?
@@ -1580,5 +1585,6 @@ choice (D).
     }
   },
   review: { title: "Review Problems", items: ["r-01", "r-101", "r-gain", "r-mid", "r-lat", "r-08", "r-03m", "r-24", "r-aime", "r-dia", "r-7", "r-fold", "r-equi", "r-net"] },
-  challenge: { title: "Challenge Problems", items: ["ch-sweep", "ch-mm", "ch-laser", "ch-12", "ch-rect", "ch-16", "ch-hept"] }
+  challenge: { title: "Challenge Problems", items: ["ch-sweep", "ch-mm", "ch-laser", "ch-12", "ch-rect", "ch-16", "ch-hept"] },
+  marks: { hard: ["p-mb7", "p-hm10", "r-08"] }
 };

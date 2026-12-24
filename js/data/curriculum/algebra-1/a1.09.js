@@ -34,6 +34,7 @@ When we know the rule, a new question comes up. How many pieces do $100$ cuts gi
   },
   sections: {
     "A1.9.1": {
+      essential: ["p-16c", "p-22j", "p-04t", "p-10a", "p-65a", "p-70a", "p-64a"],
       body: String.raw`A __sequence__ is a list of numbers in a fixed order. We write $a_1$ for the first term, $a_2$ for the second, and $a_n$ for the term with the number $n$. This number is called the __index__. So a sequence is a function: the input is the index, and the output is the term.
 
 Take the sequence $7,12,17,22,\dots$, in which every step adds $5$. What is the $20$th term? From the first term to the $20$th there are $19$ steps, not $20$. So it is $7+19\cdot5=102$.
@@ -159,6 +160,7 @@ Under the sign we read the first value of $k$, and above it the last one. We may
 {{item:p-05f}}`
     },
     "A1.9.2": {
+      essential: ["g-04c", "g-20m", "g-09a", "g-03b", "g-18s", "g-99a", "g-12i"],
       body: String.raw`A sheet of paper is folded again and again. Each fold doubles the number of layers: $1,2,4,8,16,\dots$ Here neighboring terms do not have the same difference, but they have the same ratio.
 
 A sequence is __geometric__ if its first term is not $0$ and each term is the term before it times a fixed number $r\ne0$. This number is the __common ratio__. From the first term to the $n$th there are again $n-1$ steps, so
@@ -278,6 +280,7 @@ For $n=2$ and $n=3$ these are the factorizations of Chapter A1.1. For an even $n
 {{item:g-16i}}`
     },
     "A1.9.3": {
+      essential: ["t-85j", "t-00l", "t-08a", "t-57a", "t-26a", "t-13c"],
       body: String.raw`Calculate the first sums of
 $$\frac1{1\cdot2}+\frac1{2\cdot3}+\frac1{3\cdot4}+\frac1{4\cdot5}+\cdots$$
 They are $\frac12$, $\frac23$, $\frac34$ and $\frac45$. We guess that the sum of $n$ terms is $\frac n{n+1}$. After the cake we want a reason.
@@ -409,6 +412,7 @@ The sum $1^3+\dots+n^3$ telescopes to $T_n^2-T_0^2=T_n^2$. $\square$
 {{item:t-17m}}`
     },
     "A1.9.4": {
+      essential: ["s-21g", "s-17u", "s-13a", "s-11a", "s-05b", "s-24a"],
       body: String.raw`A baker keeps a sourdough. During the night its mass doubles. In the morning $40$ grams are used. On the first evening there are $50$ grams. How much is there on the evening of day $n$?
 
 Before we write a formula, we need three pieces of information.
@@ -533,6 +537,7 @@ If there are only finitely many states, then one of them must come back at last,
 {{item:s-22f}}`
     },
     "A1.9.5": {
+      essential: ["i-14s", "i-62b", "i-53a", "i-25j", "i-59a", "i-62a"],
       body: String.raw`Take a square of area $1$. Color one half, then half of the rest, then half of what is left, and so on.
 
 {{fig:half}}
@@ -1747,5 +1752,6 @@ So $n=4$ and $z=\frac1{12}$. The amount is $x=4\left(4+\frac1{12}\right)=\frac{4
     }
   },
   review: { title: "Review Problems", items: ["r-96j", "r-66b", "r-79a", "r-17a", "r-01u", "r-59b", "r-20t", "r-05l", "r-24b", "r-60a", "r-25t", "r-14a", "r-63a", "r-73a", "r-80a", "r-58a", "r-08l", "r-18f", "r-22b", "r-02a", "r-96a", "r-14t"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16h", "ch-69a", "ch-19h", "ch-10r", "ch-20m", "ch-17h", "ch-87i", "ch-19b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16h", "ch-69a", "ch-19h", "ch-10r", "ch-20m", "ch-17h", "ch-87i", "ch-19b"] },
+  marks: { hard: ["p-05f", "g-16i", "i-18a", "i-09a", "r-18f", "ch-19h", "ch-10r", "ch-87i"], veryHard: ["ch-20m", "ch-17h", "ch-19b"] }
 };

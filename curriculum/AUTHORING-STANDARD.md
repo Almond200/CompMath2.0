@@ -232,6 +232,13 @@ The books teach unfamiliar mathematics to students who will then use it alone. A
 
 **A hard first Example is fine too (owner, 2026-12-24).** A textbook often has to bring in something challenging, to make the reader think. A content review found 118 lessons whose easiest Example is rated above the middle of their Practice; the owner looked at this and wants it left as it is. Don't report it again as a fault or add easy Examples only for this reason.
 
+**Marks beside problems (owner, 2026-12-24).** Three marks, all picked by hand.
+
+- *Essential* (a flag): in a practice set of twelve problems or more, five to eight that a student should do on the first pass. They rise in difficulty and together show the main kinds of problem in the section. No proof, and none so hard that it stops a first reading. Shorter sets have none.
+- *Hard* (one star): hard for a reader of this volume. The idea is not shown in the section, or it is hidden, or several steps have to be found and joined. *Very hard* (two stars): both, or an argument that most readers of the volume will not find in one sitting. Stars go on Practice, Review and Challenge Problems, wherever they stand.
+- Use the rating to find candidates (from about 1900 in Volume I, 2300 in Volume II, 2800 in Volume III, and our own unrated problems), then decide from the solution. A high rating alone earns no star: many highly rated problems are one familiar step.
+- Keep stars rare in Practice and Review, about one problem in twenty. In a Challenge set about half may have one.
+
 **Let the mathematics set the structure.** Avoid repeating the same run-in headings in every solution ("The signal", "The answer", "A check") and every other mechanical pattern. A short solution is a paragraph; a long one may have stages, named for what they do in that problem. Two Examples in a chapter should rarely be written to the same template.
 
 **Unchanged.** The independent practice quantities (§11), the interface, and the five item categories (Example, Checkpoint, Practice, Review and Challenge Problems; §7) stay as they are. There is no Guided Practice and no partial solution; hints follow §14.

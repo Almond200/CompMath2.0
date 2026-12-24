@@ -22,6 +22,7 @@ For two of these points the cause is a short chain of equal distances, like the 
   },
   sections: {
     "G1.6.1": {
+      essential: ["p-legs", "p-eq2", "p-03a", "p-63", "p-16"],
       body: String.raw`Where is a point equally far from all three vertices of a triangle?
 
 Take two vertices at a time. A point equally far from $A$ and $B$ lies on the perpendicular bisector of $AB$, and every point of that line works (G1.2.5). A point equally far from $B$ and $C$ lies on the perpendicular bisector of $BC$. These two lines are not parallel, because $AB$ and $BC$ are not. So they meet at one point $O$ ({{ref:fig:circ}}).
@@ -100,6 +101,7 @@ In {{ref:fig:equi}}, $O$, the midpoint of a side and a vertex form a $30$-$60$-$
 {{item:p-rmid}}`
     },
     "G1.6.2": {
+      essential: ["p-96", "p-pu23", "p-57e", "p-hm7", "p-05semi", "p-bm16"],
       body: String.raw`Now ask for a point equally far from the three sides. The distance from a point to a line is measured along the perpendicular, and that gives right triangles. We met the answer for two sides in Section G1.2.5, and here is the reason again.
 
 In {{ref:fig:bisloc}} the point $P$ is inside the angle at $A$, with perpendiculars $PE$ and $PF$ to the sides.
@@ -203,6 +205,7 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula. $\squa
 {{item:p-touch}}`
     },
     "G1.6.3": {
+      essential: ["p-umd97", "p-68", "p-pu14", "p-97", "p-20"],
       body: String.raw`A __median__ joins a vertex to the midpoint of the opposite side. In {{ref:fig:cen}} the medians $BE$ and $CF$ meet at $G$. Where on the medians is $G$?
 
 {{fig:cen}}
@@ -1318,5 +1321,6 @@ of the area. Heron's formula gives $[ABC]=\sqrt{10\cdot3\cdot2\cdot5}=10\sqrt3$.
     }
   },
   review: { title: "Review Problems", items: ["r-bmt", "r-col14", "r-74", "r-345", "r-smt", "r-64", "r-pascal", "r-17", "r-mbmt", "r-79", "r-chmmc", "r-24", "r-leh21", "r-io"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pu16", "ch-pu17", "ch-06", "ch-hm11", "ch-hm15", "ch-hm14", "ch-leh26", "ch-mbmt"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pu16", "ch-pu17", "ch-06", "ch-hm11", "ch-hm15", "ch-hm14", "ch-leh26", "ch-mbmt"] },
+  marks: { hard: ["p-col16", "p-col09", "p-col39", "r-leh21", "ch-hm14", "ch-leh26", "ch-mbmt"] }
 };

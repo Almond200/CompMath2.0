@@ -23,6 +23,7 @@ First we look at a question that seems to be quite different, the average of man
   },
   sections: {
     "C1.6.1": {
+      essential: ["a-95", "a-95t", "a-96", "a-24", "a-17", "a-08", "a-04b"],
       body: String.raw`The $20$ students of a reading club say how many books they read last month.
 
 {{fig:books}}
@@ -137,6 +138,7 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 {{item:pf-between}}`
     },
     "C1.6.2": {
+      essential: ["b-90", "b-71", "b-18u", "b-12", "b-23", "b-18m"],
       body: String.raw`The students of the reading club each read one more book. What happens to the four summaries? All bars of {{ref:fig:books}} move one step to the right. So the mean goes up to $3.1$, and the median and the mode go up to $3$. The range is still $5$.
 
 Now each student tells us how many books are missing to a goal of five. From $x$ books we get $5-x$. The student with the most books now has the smallest number. The order is reversed. The median is $5-2=3$ and the mean is $5-2.1=2.9$. The range is $5-0=5$, as before. It cannot be negative.
@@ -212,6 +214,7 @@ So a number far above the mean needs a counterweight below it.
 {{item:pf-median}}`
     },
     "C1.6.3": {
+      essential: ["d-99", "d-96", "d-03", "d-21", "d-20", "d-24", "d-01"],
       body: String.raw`A traffic light is green for $25$ seconds and then not green for $35$ seconds. We come at a random moment. Then the light is green with the probability $\frac{25}{60}$. We did not count moments. We compared two lengths of time.
 
 "A point is chosen at random on a segment" means that two parts with the same length have the same probability, wherever they are. "A point is chosen at random in a region" means the same for parts with the same area.
@@ -296,6 +299,7 @@ In most problems the condition is not given as a region. We ask: where is the co
 {{item:d-12}}`
     },
     "C1.6.4": {
+      essential: ["e-11", "e-19", "e-26", "e-09", "e-22"],
       body: String.raw`Now we come back to Mia and Ben. Two things are random, Mia's time and Ben's time. We need one point for both. Let $x$ be the number of minutes after $4$ when Mia comes, and $y$ the same for Ben. Then $(x,y)$ is a point in a square with the side $60$. The two times are uniform and independent, so equal areas in this square have equal probabilities.
 
 They meet if $|x-y|\le15$. To see the region, we first fix Mia's time.
@@ -1243,5 +1247,6 @@ The sum is $11+6\sqrt2+\frac{\pi}4$. Divided by $49$ it is $\frac1{196}\left(44+
     }
   },
   review: { title: "Review Problems", items: ["r-05", "r-13", "r-03", "r-o1", "r-15", "r-claim", "r-26", "r-07", "r-82", "r-19", "r-o2", "r-24", "r-24b"] },
-  challenge: { title: "Challenge Problems", items: ["ch-84", "ch-26", "ch-25", "ch-21p", "ch-19", "ch-10", "ch-93", "ch-24", "ch-22", "ch-17", "ch-25a", "ch-12", "ch-15", "ch-21c", "ch-16"] }
+  challenge: { title: "Challenge Problems", items: ["ch-84", "ch-26", "ch-25", "ch-21p", "ch-19", "ch-10", "ch-93", "ch-24", "ch-22", "ch-17", "ch-25a", "ch-12", "ch-15", "ch-21c", "ch-16"] },
+  marks: { hard: ["b-95", "pf-median", "d-02", "d-12", "e-02", "e-23", "e-11c", "e-06", "r-82", "r-24", "ch-93", "ch-24", "ch-22", "ch-25a", "ch-15", "ch-21c", "ch-16"], veryHard: ["ch-10", "ch-17", "ch-12"] }
 };

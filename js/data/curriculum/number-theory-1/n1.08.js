@@ -28,6 +28,7 @@ This is the subject of the chapter. The unknowns are integers, and we do not wan
   },
   sections: {
     "N1.8.1": {
+      essential: ["a-02a", "a-07u", "a-24l", "a-08a", "a-20u", "a-08u"],
       body: String.raw`An equation for which we look only for integer solutions is called a __Diophantine equation__. The simplest ones have the form $ax+by=c$. We know from Section N1.3.5 when there is a solution: exactly if $\gcd(a,b)$ divides $c$. Now we want all of them.
 
 Let us look at $6x+10y=52$. We divide by $2$ and get $3x+5y=26$. One solution is $x=2$, $y=4$. If $(x,y)$ is another one, then
@@ -111,6 +112,7 @@ How do we find a first solution? With small numbers a remainder is enough: in $7
 {{item:pf-large}}`
     },
     "N1.8.2": {
+      essential: ["b-19l", "b-02c", "b-10u", "b-21d", "b-66a", "b-16a", "b-12c", "b-09c"],
       body: String.raw`A box of muffins is a rectangle with $a$ rows and $b$ columns. Someone eats the top row and the left column, and then exactly half of the muffins are gone.
 
 {{fig:muffins}}
@@ -240,6 +242,7 @@ __Proof.__ From $u=x-y$ and $v=x+y$ we get the two formulas, and they give integ
 {{item:b-05b}}`
     },
     "N1.8.3": {
+      essential: ["c-09p", "c-21h", "c-10l", "c-20a", "c-21l", "c-06f", "c-19d"],
       body: String.raw`Sometimes there is no useful product. Then size can help. We show that one unknown can take only a few values and test them.
 
 Which positive integers satisfy $\frac1a+\frac1b+\frac1c=1$? The order of the three does not matter, so let $a\le b\le c$. Then $\frac1a$ is the largest of the three fractions. It is less than $1$, so $a\ge2$. And it is at least a third of the sum, so $a\le3$. Now two unknowns are left, and we do the same again.
@@ -332,6 +335,7 @@ __Proof.__ From $N=k^2$ with $k\ge0$ we would get $n<k<n+1$, and there is no suc
 {{item:c-01h}}`
     },
     "N1.8.4": {
+      essential: ["d-21l", "d-13u", "d-18c", "d-o1", "d-10c"],
       body: String.raw`The numbers $3$, $4$, $5$ are the sides of a right triangle, because $3^2+4^2=5^2$. How can we find more such triples? The differences of squares in Section N1.8.2 give an idea. We write $3^2=5^2-4^2$ and look at the difference of two neighboring squares.
 
 {{fig:gnomon}}
@@ -408,6 +412,7 @@ The first pairs $(m,n)$ give these triples:
 {{item:d-15a}}`
     },
     "N1.8.5": {
+      essential: ["e-87a", "e-16a", "e-52a", "e-06a", "e-15a"],
       body: String.raw`Now we use the family of solutions under restrictions. Let us take $4x+6y=100$, so $2x+3y=50$. All solutions are
 $$x=1+3t,\qquad y=16-2t.$$
 
@@ -1438,5 +1443,6 @@ This gives $\frac1n+\frac1m=\frac16$, and $(n-6)(m-6)=36$. The value of $n$ is l
     }
   },
   review: { title: "Review Problems", items: ["r-14c", "r-13b", "r-05f", "r-15h", "r-12c", "r-00a", "r-20c", "r-01a", "r-16c", "r-17c", "r-02u", "r-o1", "r-o2", "r-pf", "r-13p", "r-06a"] },
-  challenge: { title: "Challenge Problems", items: ["h-17p", "h-21c", "h-10c", "h-22c", "h-97a", "h-20d", "h-97b", "h-13a", "h-13f", "h-04a"] }
+  challenge: { title: "Challenge Problems", items: ["h-17p", "h-21c", "h-10c", "h-22c", "h-97a", "h-20d", "h-97b", "h-13a", "h-13f", "h-04a"] },
+  marks: { hard: ["b-10c", "b-05b", "c-14c", "c-19c", "c-19e", "c-82a", "c-90a", "c-20c", "d-23f", "d-15a", "r-17c", "h-97a", "h-20d", "h-97b", "h-13a", "h-04a"], veryHard: ["h-13f"] }
 };

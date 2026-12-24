@@ -108,6 +108,7 @@ If $X$ is what a game pays and the game costs $c$, the __expected gain__ is $E[X
 {{item:b-07}}`
     },
     "C1.7.3": {
+      essential: ["d-24", "d-15", "d-23p", "d-22m", "d-22d", "d-23"],
       body: String.raw`How many heads do we expect in $100$ tosses? "$50$, of course." But the definition asks for a long sum: $0\cdot P(X=0)+1\cdot P(X=1)+\cdots$, with $101$ terms. Why is the short answer right?
 
 Each toss gives $\frac12$ head on average, and $100$ tosses give $100$ times as much. Behind this is a very useful fact.
@@ -249,6 +250,7 @@ The same holds for a count. In {{ref:ex-hh}} the expected number of pairs is $\f
 {{item:g-12}}`
     },
     "C1.7.6": {
+      essential: ["h-13", "h-16", "h-16m", "h-24", "h-10d", "h-11"],
       body: String.raw`Now we come to the formulas for the two models of Section C1.7.4. The trials are independent, and each one succeeds with the same probability $p$. Such trials are called __Bernoulli trials__.
 
 We know the first formula from Section C1.5.4: there are $\binom nk$ histories with $k$ successes in $n$ trials, each with the probability $p^k(1-p)^{n-k}$. The second one is even easier. For the first success in trial $k$, the first $k-1$ trials fail, and then one succeeds. There is only one such history.
@@ -965,5 +967,6 @@ We sum over all $i$ and all $d$. Since $\frac18+\frac1{64}+\cdots=\frac{1/8}{1-1
     }
   },
   review: { title: "Review Problems", items: ["r-16", "r-o1", "r-o2", "r-19", "r-10", "r-claim", "r-77", "r-o3", "r-21m", "r-21l", "r-o4"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-21", "ch-18b", "ch-19", "ch-15", "ch-22", "ch-18", "ch-17", "ch-21c", "ch-21b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-21", "ch-18b", "ch-19", "ch-15", "ch-22", "ch-18", "ch-17", "ch-21c", "ch-21b"] },
+  marks: { hard: ["d-21", "d-08", "d-18", "pf-union", "h-20", "ch-18", "ch-21c", "ch-21b"], veryHard: ["d-16l", "ch-17"] }
 };

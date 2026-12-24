@@ -27,6 +27,7 @@ So the whole question is: which numbers have an odd number of divisors? For this
   },
   sections: {
     "N1.4.1": {
+      essential: ["a-22m", "a-12a", "a-22b", "a-19j", "a-97a", "a-07l", "a-03a", "a-23t"],
       body: String.raw`We make a divisor of $360=2^3\cdot3^2\cdot5$. For the exponent of $2$ we choose $0,1,2$ or $3$. For the exponent of $3$ we choose $0,1$ or $2$, and for $5$ we choose $0$ or $1$. Each choice is free. Whatever we took for $2$, there are three possibilities for $3$, and after that two for $5$. So there are $4\cdot3\cdot2=24$ choices. By the test for divisors in Chapter N1.2 every divisor comes from such a choice, and different choices give different numbers.
 
 :::theorem thm-tau | Number of divisors | divisor counting formula
@@ -169,6 +170,7 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 {{item:a-20d}}`
     },
     "N1.4.2": {
+      essential: ["b-08a", "b-10c", "b-12u", "b-24a", "b-06c", "b-22u"],
       body: String.raw`We add all divisors of $72=2^3\cdot3^2$. In a table the rows are the powers of $3$ and the columns are the powers of $2$.
 
 {{fig:sigma}}
@@ -257,6 +259,7 @@ __Proof.__ Write the divisors in a row, and below each $d$ its partner $\frac nd
 {{item:b-13b}}`
     },
     "N1.4.3": {
+      essential: ["d-25p", "d-24a", "d-10c", "d-20c", "d-11s", "d-73a"],
       body: String.raw`How many zeros does $100!=1\cdot2\cdot3\cdots100$ have at its end? Each zero needs one factor $2$ and one factor $5$. We must know how often these primes occur.
 
 :::definition def-val | Exponent of a prime | ; exponent notation
@@ -332,6 +335,7 @@ A sum of factorials looks as if we had to calculate. But $n!$ divides $(n+1)!$ a
 {{item:pf-bin}}`
     },
     "N1.4.4": {
+      essential: ["f-99u", "f-17b", "f-12p", "f-20g", "f-22c", "f-24s"],
       body: String.raw`Until now $n$ was given and we counted. Now we know the number of divisors and look for $n$.
 
 The smallest number with $12$ divisors: how do we find it? We write $12$ as a product of the numbers $e_i+1$. There are only four ways: $12$, $6\cdot2$, $4\cdot3$ and $3\cdot2\cdot2$. So the exponents are $11$ or $5,1$ or $3,2$ or $2,1,1$. For each of them we take the smallest primes, and the largest exponent belongs to the prime $2$:
@@ -441,6 +445,7 @@ If a condition speaks about each exponent alone, we multiply the numbers of choi
 {{item:h-17r}}`
     },
     "N1.4.6": {
+      essential: ["k-07f", "k-13a", "k-19s", "k-22m", "k-19a"],
       body: String.raw`In how many ways can we write $12$ as a product $x\cdot y\cdot z$ of three positive integers, if the order matters? We could make a list:
 $$\begin{aligned}&1\cdot1\cdot12\ (3),\quad1\cdot2\cdot6\ (6),\\&1\cdot3\cdot4\ (6),\quad2\cdot2\cdot3\ (3).\end{aligned}$$
 The numbers in brackets say in how many orders each product can be written. Together there are $18$.
@@ -1533,5 +1538,6 @@ Now $m$ goes from $0$ to $n$. Add these numbers one after the other: $1,6,18,40,
     }
   },
   review: { title: "Review Problems", items: ["r-96a", "r-90a", "r-98a", "r-14s", "r-18c", "r-22b", "r-14l", "r-sq", "r-zero", "r-23a", "r-16b", "r-03a", "r-04a", "r-00h"] },
-  challenge: { title: "Challenge Problems", items: ["ch-13p", "ch-18p", "ch-26h", "ch-22g", "ch-20b", "ch-24f", "ch-23a", "ch-16a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-13p", "ch-18p", "ch-26h", "ch-22g", "ch-20b", "ch-24f", "ch-23a", "ch-16a"] },
+  marks: { hard: ["a-86a", "a-20d", "b-17m", "b-13b", "f-21s", "f-22t", "f-16a", "f-20y", "f-96a", "h-10a", "h-17r", "k-19a", "k-91a", "k-95a", "r-04a", "ch-26h", "ch-16a"], veryHard: ["k-21f", "ch-20b", "ch-24f", "ch-23a"] }
 };

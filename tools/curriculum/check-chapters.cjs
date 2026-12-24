@@ -56,7 +56,15 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
     if (kinds(parts[0]).includes("practice")) err(`${id}: a Practice Problem stands before the Practice heading`);
     if (!kinds(parts[1]).includes("practice")) err(`${id}: no Practice Problem under the Practice heading`);
     if (/^#{2,4} /m.test(parts[1])) err(`${id}: another heading follows Practice`);
+    // Essential problems (owner, 2026-12-24): a practice set of twelve or more names five to eight of its problems, in order.
+    const set = [...parts[1].matchAll(/\{\{item:([\w-]+)\}\}/g)].map(m => m[1]), essential = data.sections[id].essential;
+    if (set.length >= 12 && !essential) err(`${id}: ${set.length} Practice Problems and no essential ones`);
+    if (essential && (essential.length < 5 || essential.length > 8 || set.filter(x => essential.includes(x)).join() !== essential.join())) err(`${id}: "essential" needs five to eight problems of its own set, in the set's order`);
   }
+  // Stars (owner, 2026-12-24): "marks" names the hard and the very hard problems of the chapter, each once.
+  const stars = [...((data.marks || {}).hard || []), ...((data.marks || {}).veryHard || [])];
+  if (new Set(stars).size !== stars.length) err("a problem has two marks for difficulty");
+  for (const id of stars) if (((data.items || {})[id] || {}).kind !== "practice") err(`marks: ${id} is not a Practice, Review or Challenge Problem of the chapter`);
   // Optional sections (owner, 2026-12-23; curriculum/OPTIONAL-LESSONS.md): the title ends in "(Optional)" and the
   // app prints the note, so the text has no opening of its own. No main section, Review Problem or Challenge
   // Problem of the chapter may cite a statement, an item or a figure of an optional section.

@@ -21,6 +21,7 @@ This chapter has two halves. The first half measures: angles of polygons, length
   },
   sections: {
     "G1.7.1": {
+      essential: ["p-col8", "p-54h", "p-hm02", "p-star", "p-14hex"],
       body: String.raw`A triangle has angle sum $180^\circ$. What about a figure with more sides?
 
 A __polygon__ with $n$ sides is __convex__ if all its angles are less than $180^\circ$, so that no corner points inward. In {{ref:fig:fan}} we draw all diagonals from one vertex of a convex pentagon.
@@ -99,6 +100,7 @@ A regular hexagon with side $s$ is made of six equilateral triangles with side $
 {{item:p-dart}}`
     },
     "G1.7.2": {
+      essential: ["p-leh7", "p-8ann", "p-04", "p-25semi", "p-52", "p-07r"],
       body: String.raw`A __chord__ joins two points of a circle, and a __diameter__ is a chord through the center. Let $AB$ be a chord that is not a diameter. The triangle $OAB$ in {{ref:fig:chord}} is isosceles, so its altitude from $O$ is also its median.
 
 {{fig:chord}}
@@ -189,6 +191,7 @@ For circles tangent from outside, the external tangent segment is $\sqrt{(R+r)^2
 {{item:p-eqch}}`
     },
     "G1.7.3": {
+      essential: ["p-10", "p-87", "p-14arc", "p-lune", "p-walk"],
       body: String.raw`The number $\pi$ is the ratio of circumference to diameter, so a circle with radius $r$ has circumference $2\pi r$. Its area is $\pi r^2$. We can see why: a regular polygon inscribed in the circle has area $\frac12aP$, and with more and more sides, $a$ comes close to $r$ and $P$ comes close to $2\pi r$. Their product then comes close to $\frac12\cdot r\cdot2\pi r=\pi r^2$.
 
 A __sector__ is a slice of the disk between two radii, and an __arc__ is the piece of the circle that belongs to it. We measure an arc by its __central angle__, the angle at $O$. A $60^\circ$ arc is one sixth of its circle ({{ref:fig:sect}}).
@@ -263,6 +266,7 @@ The points outside a convex polygon with perimeter $P$, at distance at most $r$ 
 {{item:p-06b}}`
     },
     "G1.7.4": {
+      essential: ["p-fermat24", "p-23", "p-14y", "p-58", "p-94"],
       body: String.raw`Take three points $A$, $B$, $P$ on a circle. The angle $\angle APB$ is an __inscribed angle__. It cuts out the arc $AB$ that lies inside the angle, on the side away from $P$. We say that $P$ __sees__ this arc. How does the angle compare with the central angle of the arc?
 
 {{fig:ins}}
@@ -1450,5 +1454,6 @@ $$R=\frac{\sqrt7}{\sqrt3}=\frac{\sqrt{21}}3.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-forgot", "r-61", "r-92", "r-hm98", "r-02", "r-93", "r-57", "r-18roll", "r-hm99", "r-hm23", "r-26", "r-arc", "r-circ", "r-24p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pu20", "ch-twice", "ch-hm21", "ch-hm22", "ch-15", "ch-leh19", "ch-20"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pu20", "ch-twice", "ch-hm21", "ch-hm22", "ch-15", "ch-leh19", "ch-20"] },
+  marks: { hard: ["ch-20"] }
 };

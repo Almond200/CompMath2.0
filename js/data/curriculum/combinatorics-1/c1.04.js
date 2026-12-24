@@ -78,6 +78,7 @@ In general, the numbers in a row grow up to the middle and then fall again. For 
 {{item:a-92}}`
     },
     "C1.4.2": {
+      essential: ["b-17p", "b-17u", "b-64", "b-10", "b-05", "b-08b", "b-21"],
       body: String.raw`What happens when we multiply out $(a+b)^3=(a+b)(a+b)(a+b)$? From each of the three factors we take either $a$ or $b$, and we multiply what we took. There are $2^3=8$ ways to take, and they give
 $$aaa,\ aab,\ aba,\ abb,\ baa,\ bab,\ bba,\ bbb.$$
 Three of them are equal to $a^2b$, because the one $b$ can come from any of the three factors. So $(a+b)^3=a^3+3a^2b+3ab^2+b^3$.
@@ -1180,5 +1181,6 @@ So each person has played either everybody or nobody. If someone has played nobo
     }
   },
   review: { title: "Review Problems", items: ["r-12", "r-o1", "r-15", "r-11", "r-o2", "r-o3", "r-claim", "r-o4", "r-o5", "r-o6", "r-o7", "r-o8", "r-pf", "r-06"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-91", "ch-10", "ch-f25", "ch-18", "ch-13", "ch-01", "ch-30", "ch-09", "ch-p9"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-91", "ch-10", "ch-f25", "ch-18", "ch-13", "ch-01", "ch-30", "ch-09", "ch-p9"] },
+  marks: { hard: ["c-06", "pf-sub", "f-93", "g-21", "ch-10", "ch-13", "ch-01"], veryHard: ["ch-f25", "ch-18", "ch-p9"] }
 };

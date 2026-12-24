@@ -27,6 +27,7 @@ It does, and this is the most important fact about whole numbers. A number like 
   },
   sections: {
     "N1.2.1": {
+      essential: ["a-03a", "a-12c", "a-22p", "a-13a", "a-24a", "a-83a", "a-15b"],
       body: String.raw`Every positive integer $n$ has the divisors $1$ and $n$. Some numbers have others, too.
 
 :::definition def-prime | Prime and composite
@@ -152,6 +153,7 @@ The opposite is false. The number $25=6\cdot4+1$ is next to a multiple of $6$, b
 {{item:a-94a}}`
     },
     "N1.2.2": {
+      essential: ["b-10c", "b-18p", "b-22f", "b-16a", "b-09b", "b-23a", "b-05a"],
       body: String.raw`Split a composite number into two factors. If one of them is composite, split it, too. The factors become smaller and smaller, so this cannot go on forever. At the end all pieces are prime. So every integer greater than $1$ is a product of primes.
 
 The opening showed something more. Whichever way we split $360$, we get the same primes.
@@ -267,6 +269,7 @@ The first helps with numbers like $222,333,\dots$, the last with repeated blocks
 {{item:b-06b}}`
     },
     "N1.2.3": {
+      essential: ["d-26m", "d-23a", "d-02b", "d-17f", "d-11c"],
       body: String.raw`Write a few squares in prime factors:
 $$\begin{aligned}36&=2^2\cdot3^2,\\144&=2^4\cdot3^2,\\400&=2^4\cdot5^2.\end{aligned}$$
 All exponents are even. This is no surprise. If we square $2^a3^b$, all exponents are doubled. In the other direction, if all exponents are even, we can halve them and get the root.
@@ -326,6 +329,7 @@ For a cube we need exponents that are multiples of $3$. From $2^3\cdot3^2\cdot5^
 {{item:d-18r}}`
     },
     "N1.2.4": {
+      essential: ["f-15c", "f-03c", "f-03a", "f-14s", "f-16a", "f-18h"],
       body: String.raw`Prime factors turn a question about all integers into a few cases. We use this in three ways.
 
 ### A prime has only one factor pair
@@ -446,6 +450,7 @@ What about a number that already is what we want? For $64=2^6$ all three multipl
 {{item:h-22c}}`
     },
     "N1.2.6": {
+      essential: ["k-18p", "k-10p", "k-12h", "k-24m", "k-21u", "k-11l"],
       body: String.raw`Is $n=3127$ prime? A search through all numbers below it would be silly. The {{ref:thm-root}} says that primes up to $\sqrt{3127}<56$ are enough. The reason is worth repeating: divisors come in pairs $a\cdot b=n$, and the smaller partner is never greater than the root.
 
 {{fig:pairs}}
@@ -1552,5 +1557,6 @@ Does $73$ divide $x-1=2^{21}-1$? Since $2^{18}-1$ is divisible by $2^9-1$, it is
     }
   },
   review: { title: "Review Problems", items: ["r-07a", "r-03c", "r-24m", "r-05c", "r-09u", "r-19b", "r-11a", "r-20l", "r-19u", "r-18u", "r-cube", "r-claim", "r-22b", "r-14b", "r-06l"] },
-  challenge: { title: "Challenge Problems", items: ["ch-99a", "ch-09b", "ch-02h", "ch-95a", "ch-18b", "ch-13a", "ch-89a", "ch-16h", "ch-22u"] }
+  challenge: { title: "Challenge Problems", items: ["ch-99a", "ch-09b", "ch-02h", "ch-95a", "ch-18b", "ch-13a", "ch-89a", "ch-16h", "ch-22u"] },
+  marks: { hard: ["f-07c", "f-15b", "h-22c", "k-19s", "k-19l", "k-71a", "ch-02h", "ch-95a", "ch-89a", "ch-16h"], veryHard: ["ch-13a", "ch-22u"] }
 };
