@@ -6593,7 +6593,7 @@
       const link = reported.includes("concept") ? cardTextLink(card) : cardPracticeLink(card, "Practice " + BY_ID[card].formula.name);
       items.push(escapeAttr(tip) + " " + link);
     }
-    if (reasons.includes("concept") && !answers.concept?.length) {
+    if (reasons.includes("concept") && !answers.concept?.length && problem.mainCards.length) {
       items.push("Review the main idea · " + inlineStudyLinks(problem.mainCards.map(cardTextLink)));
     }
     if ((reasons.includes("starting") || reasons.includes("recognition")) && !answers.starting?.length && !answers.recognition?.length) {
@@ -6601,7 +6601,10 @@
         const choices = guide.practiceChoices.map(([card, label]) => cardPracticeLink(card, label));
         items.push("Choose a skill to practice · " + inlineStudyLinks(choices));
       } else {
-        items.push(cardPracticeLink(guide.practiceCard, "Practice " + BY_ID[guide.practiceCard].formula.name));
+        // A problem that uses no card sends the reader to its topic instead.
+        const link = guide.practiceCard ? cardPracticeLink(guide.practiceCard, "Practice " + BY_ID[guide.practiceCard].formula.name)
+          : topicPracticeLink(problem.tree[0]);
+        if (link) items.push(link);
       }
     }
     if (reasons.includes("carelessness") && !answers.carelessness?.length) items.push(escapeAttr(guide.check));
@@ -10241,7 +10244,7 @@
   }
   function archiveStatement(p) {
     if (p.year >= 1998 && p.year <= 2026 && /^HMMT (February|November)$/.test(p.fam)) return HMMT_STATEMENTS;
-    if (p.year >= 1998 && p.year <= 2025 && /^(Pascal|Cayley|Fermat) Contest$/.test(p.fam)) return CEMC_STATEMENTS;
+    if (p.year >= 1998 && /^(Pascal|Cayley|Fermat) Contest$/.test(p.fam)) return CEMC_STATEMENTS;
     if (/\bAHSME\b/.test(p.ref)) return AHSME_STATEMENTS;
     return PERMITTED_STATEMENTS[p.fam] || null;
   }
@@ -10251,7 +10254,7 @@
   const statementFile = p => { const a = archiveStatement(p); return a ? `${a.dir}/${p.year}` : p.year; };
   // Bumped by tools/fetch-live-statements.py whenever the statement files change, so a browser that
   // cached an older file loads the new one.
-  const STATEMENTS_V = 139;
+  const STATEMENTS_V = 140;
   const statementLoads = {};
   function loadStatements(file) {
     if (!statementLoads[file]) {

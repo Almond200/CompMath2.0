@@ -149,6 +149,12 @@ After solving, identify a decision where a student's account changes the next le
 
 Check the answer, tags and guidance for duplicate appearances. Record the derivation and each completed review in `tools/data/diagnostic-reviews.json`. Rebuild with `node tools/build-problem-catalog.cjs` after changing problem data, then run `node tests/problem-catalog.cjs` and the other checks that apply to the change (CLAUDE.md, "Running the checks in a cloud session").
 
+### Adding a contest, or a follow-up for an edited problem
+
+- **A new contest round** goes in with `tools/add-problems.py` (its opening comment has the format): one block per problem with its cards, topic, rating, answer, brief solution and follow-up. It checks the blocks and writes the database, ratings, keys, paper links, twins, follow-ups and the review register. Then rebuild the catalog and bump the versions. `--followups-only` adds follow-ups to problems already in the archive.
+- **Statements** come from `tools/statements/` (`build.py` for most contests; `cemc-import.py` for a year of the Pascal, Cayley and Fermat). Open a few of the new problems in Practice afterwards: a contest or year the app does not know shows only a link to its paper.
+- **An edited problem gets a follow-up by default (owner, 2026-12-24).** Whoever corrects or changes a problem's key, statement, solution or tags also writes its Mark your mistake follow-up if it has none.
+
 ### The rule, in order
 
 1. **Re-solve the problem, and read every solution you can find, not just Solution 1.** On AoPS

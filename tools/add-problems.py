@@ -7,7 +7,7 @@ One block per problem:
 
 @ 2026 BMT Algebra, Problem 1
 cards: linear-elimination            the cards the solution uses (`main:` is optional; `alt:` with `as:`, a second
-                                     route opening "Alternatively, ", too)
+                                     route opening "Alternatively, ", too; `cards: none` where no card fits)
 tree: alg.eq.linear.system
 elo: 900 ; why this level            left out with --followups-only
 ans: 9/4                             a typed answer, or `letter: C` for a multiple-choice paper
@@ -76,10 +76,11 @@ def insert_sorted(text, start, rows):
     body = tail[1:end]
     if body and not body[-1].rstrip().endswith(','): body[-1] += ','; trail = False
     else: trail = True
+    pad = re.match(r'\s*', body[0]).group() if body else '    '
     keyof = lambda l: re.match(r'\s*"([^"]+)"', l).group(1)
     have = {keyof(l): i for i, l in enumerate(body)}
     for k, row in rows.items():
-        line = f'    "{k}": {row},'
+        line = f'{pad}"{k}": {row},'
         if k in have: body[have[k]] = line; continue
         at = next((i for i, l in enumerate(body) if keyof(l) > k), len(body))
         body.insert(at, line); have = {keyof(l): i for i, l in enumerate(body)}
@@ -105,6 +106,7 @@ def main():
         if m.group(1) in byref or a.followups_only: existing[m.group(1)] = m.group(2)
     err = lambda b, t: problems.append(f'{b["ref"]}: {t}')
     for b in blocks:
+        if b.get('cards') == 'none': b['cards'] = ''
         if 'same' in b:
             o = byref.get(b['same'])
             if not o: err(b, 'same: names a problem that is not in these files'); continue
@@ -215,8 +217,8 @@ def main():
         for kind, label, task, card in b['steps']: choices[kind] = {'label': label, 'task': task, **({'card': card} if card else {})}
         choices['different'] = {'label': 'I attempted a different approach.', 'task': b['D']}
         choices['none'] = {'label': 'None of these describes my difficulty.'}
-        first = next((c for _, _, _, c in b['steps'] if c), b['have'][0])
-        entry = {'practiceCard': first, 'insight': b['i'], 'check': b['c'],
+        first = next((c for _, _, _, c in b['steps'] if c), (b['have'] or [None])[0])
+        entry = {**({'practiceCard': first} if first else {}), 'insight': b['i'], 'check': b['c'],
                  'diagnostic': {'question': f'Which step in {b["q"]} needs practice?', 'choices': choices}}
         t += f',\n  "{s}": ' + json.dumps(entry, indent=2, ensure_ascii=False).replace('\n', '\n  ')
         P = papers.get(paper(b), {})

@@ -6854,5 +6854,797 @@
       "elo": 1300,
       "reason": "First rating, 1300: the double sum is a perfect square."
     }
+  },
+  "2026-pascal-contest-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation gives 4.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(37) = 6.0828.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2+2+2+2 = 8 = 2^3.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Sorted: 2.25, 2.3, 2.45, 2.75, 2.9.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "12 - 9 = 3.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Paths 1, 2, 3 and 5 have length 8; path 4 has length 4 + 2 sqrt 2 = 6.83.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "20 + 15*8 = 140.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The remainders are (0,1), (2,3), (1,2), (1,1), (2,0).",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "60 + 30 + 45 = 135.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The shaded areas are 4, 4, 6, 5, 8 and 4 of 16.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-11": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Bottom 9, 2, 5, 1, 3; middle 11, 7, 6, 4; top 18, y = 10.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(2,3) -> (2,-3) -> (-1,-3).",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-13": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "18 - 6 - 5 = 7.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-14": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "WV = 8, and 225 - 60 = 165.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(10.2 - 6.6)*2*1.40 = 10.08.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "PS = 23 - QR with 0 < QR < 8, so 15 < PS < 23.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-17": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The only cycle of four pieces with matching tabs and holes is 1, 5, 2, 3.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum of 20 to 355 is 63000.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A program counts 34 + 22 + 12 + 4 = 72.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-20": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "9 of the 15 pairs are worth at least 30 cents.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-21": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The counts for first digits 1, 2, 3, 4 are 7, 5, 3, 1, which add to 16.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-22": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Testing all integers from -100 to 200 gives x = 3, 13, 28.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4*(25 pi/2) - 100 = 57.08.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Building the string gives S = 9530, with digit sum 17.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-pascal-contest-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The eight hexagons give 33, 30, 25, 18, 27, 22, 24, 19, and 6 for side 2; the total is 204, so the answer is 04.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalSolution.html"
+    ]
+  },
+  "2026-cayley-contest-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "13 + 15 + 17 = 45.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "10^6 = 1000000.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3*13 = 39.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "M = 1 and N = 4.5.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "18, 20, 22, 24.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "30 chocolate, 10 vanilla, 10 + 20 = 30.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(4-5, 2-6) = (-1, -4).",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3*4*5 = 60, with faces 12, 15, 20.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Means 6, 7, 8, 9 for (3,7,8), (6,7,8), (6,10,8), (6,10,11).",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "90 - 42 = 48.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4 * 15 pi = 60 pi.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*(4/5) - 1 = 3/5.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "d = 2(d - 8) + 5 gives d = 11.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(272) = 16.49.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-17": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n - s = 9a, and 54 = 9*6.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-18": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct generation gives 4, 9, 16, 25, 36, 49 points.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-19": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listing all 216 triples gives 36.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-20": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2025 = 3*625 + 1*125 + 1*25, so the string is DBBAA.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "256 - 64 pi = 54.94.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-22": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "d + x = 53 with d >= 41 gives x <= 12.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Testing r from 1 to 400 gives r = 25 and r = 41.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-24": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical integration of the region gives 153.00, so the last two digits are 53.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-cayley-contest-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over k and the first erased number gives k = 26 and k = 39.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleySolution.html"
+    ]
+  },
+  "2026-fermat-contest-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*30 = 60.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "10100/100 = 101.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1.5*24 = 36.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3 + 5 + 16 = 24, and the pattern has period 3.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "16*4 = 64.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "8*1 + 4*2 = 16.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6 + 3 + 1 = 10 steps, 30/10 = 3, 6*3 = 18.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(2a + 3) - (2a + 3) = 0.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "90/10 = 9 = 3^2; 6, 7, 8 and 10 are not squares.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "6/48 = 1/8.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-11": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "62.5*4 = 250, 1500/250 = 6.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-12": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Multiples of 3 from 6 to 99: 32.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "8*(8 + 6 + 8) = 176.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Only the start 2 fits, since 2 + 28 = 30 and 4 + 28 > 31.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-15": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "36 has 9 divisors.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "360 - 60 - 75 - 75 = 150.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-17": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Folding gives 3 opposite 3, 2 opposite 8, and 1 opposite 3 for either 1: 14.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-18": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The minimum is -21 and the maximum 2.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-19": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2*(3/27)*(6/26) = 2/39.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-20": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "S = 0 gives 4 - 6 + c + (-3 - d) = 0, so c - d = 5.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-21": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "-3*9 + 12 + 27 = 12 and -3*9 - 12 + 27 = -12.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-22": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(26-16)(20-16) = 40 = 520/13.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-24": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum of 2t + 1 for t = 15 to 42 is 1624.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
+  },
+  "2026-fermat-contest-25": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A recursion over subsets gives N = 8154.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatSolution.html"
+    ]
   }
 }

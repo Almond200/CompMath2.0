@@ -19362,5 +19362,2084 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2026-pascal-contest-1": {
+    "practiceCard": "alternating-sum-grouping",
+    "insight": "Each pair, 8 − 7, 6 − 5, 4 − 3 and 2 − 1, is 1.",
+    "check": "There are four pairs, so the value is 4.",
+    "diagnostic": {
+      "question": "Which step in adding and subtracting in order needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing the terms",
+          "task": "Group each number with the one subtracted from it.",
+          "card": "alternating-sum-grouping"
+        },
+        "carelessness": {
+          "label": "Working from left to right",
+          "task": "Compute the running total after each step."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 10 − 9 + 8 − 7 + 6 − 5 + 4 − 3 + 2 − 1 without adding from left to right."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-2": {
+    "practiceCard": "sqrt-approximation",
+    "insight": "The number 37 is just above 36, which is 6 squared.",
+    "check": "The square of 7 is 49, much farther from 37 than 36 is.",
+    "diagnostic": {
+      "question": "Which step in estimating the square root needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Meaning of the square root",
+          "task": "Say what number times itself gives 37, roughly.",
+          "card": "sqrt-approximation"
+        },
+        "carelessness": {
+          "label": "Not halving",
+          "task": "Notice that 18 is about half of 37, not its square root."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the integer closest to the square root of 60."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "The left side is 8, and 8 is 2 multiplied by itself three times.",
+    "check": "The left side has four terms, but the exponent is not 4: 2⁴ is 16.",
+    "diagnostic": {
+      "question": "Which step in solving for the exponent needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading a power of 2",
+          "task": "List 2¹, 2², 2³ and 2⁴.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Adding, not multiplying",
+          "task": "Find the value of the left side before comparing."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 = 2ˣ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-4": {
+    "insight": "Put all five numbers in the same form before ordering them.",
+    "check": "As decimals the numbers are 2.75, 2.3, 2.25, 2.45 and 2.9.",
+    "diagnostic": {
+      "question": "Which step in ordering the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using one form",
+          "task": "Write each mixed number as a decimal."
+        },
+        "carelessness": {
+          "label": "Finding the middle",
+          "task": "List all five in order and take the third, not the third as printed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Order 1.6, 1½, 1⅗, 1.55 and 1⅔."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-5": {
+    "practiceCard": "cube",
+    "insight": "A cube has 12 edges, so the hidden ones are the rest.",
+    "check": "The three hidden edges meet at the one hidden corner.",
+    "diagnostic": {
+      "question": "Which step in counting the hidden edges needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting the edges of a cube",
+          "task": "Count four on top, four on the bottom and four upright.",
+          "card": "cube"
+        },
+        "carelessness": {
+          "label": "Counting the visible ones",
+          "task": "Trace each visible edge once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count how many faces and how many corners are hidden in the same picture."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-6": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Every path made only of horizontal and vertical steps has the same length here. The one with a slanted piece is a shortcut.",
+    "check": "Four of the paths have length 8. The slanted piece in Figure 4 replaces 4 units with less than 3.",
+    "diagnostic": {
+      "question": "Which step in comparing the paths needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Comparing grid paths",
+          "task": "Find the length of each path that has only horizontal and vertical steps."
+        },
+        "concept": {
+          "label": "Measuring the diagonal",
+          "task": "Compare the diagonal of a 2 by 2 square with two of its sides.",
+          "card": "triangle-inequality"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the exact length of the path in Figure 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-7": {
+    "insight": "Take away the engine first. What is left is made of equal cars.",
+    "check": "Eight cars are 120 m long, and the engine adds 20 m.",
+    "diagnostic": {
+      "question": "Which step in finding the number of cars needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the total length",
+          "task": "Add the engine's length to n lengths of 15 m."
+        },
+        "carelessness": {
+          "label": "Removing the engine",
+          "task": "Subtract 20 m before dividing."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find n if the total length were 200 m."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-8": {
+    "insight": "A number one more than a multiple of 12 leaves 1 with both divisors.",
+    "check": "Check 13: it is 4 · 3 + 1 and 3 · 4 + 1.",
+    "diagnostic": {
+      "question": "Which step in comparing remainders needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Testing each choice",
+          "task": "Find both remainders for each of the five numbers."
+        },
+        "concept": {
+          "label": "Finding all such numbers",
+          "task": "Decide which remainders after dividing by 12 work."
+        },
+        "carelessness": {
+          "label": "Dividing with remainder",
+          "task": "Check that each remainder is smaller than the divisor."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all numbers up to 30 with the same remainder on division by 3 and by 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-9": {
+    "practiceCard": "angle-chasing",
+    "insight": "Angle PQR is made of three angles at Q, one from each triangle.",
+    "check": "The three angles are 60°, 30° and 45°.",
+    "diagnostic": {
+      "question": "Which step in finding the angle at Q needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the angle",
+          "task": "Name the three angles at Q that make up angle PQR."
+        },
+        "concept": {
+          "label": "Angles in triangle QST",
+          "task": "Use angle PTQ to find angle QTS, then the third angle.",
+          "card": "angle-chasing"
+        },
+        "recognition": {
+          "label": "Angles in triangle QRS",
+          "task": "Use the equal sides QR and RS.",
+          "card": "isosceles-triangle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find angle RST in the same diagram."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-10": {
+    "insight": "Each square has area 16, so 25% is 4 square units.",
+    "check": "The squares with 4 units shaded are the first two in the top row and the last one in the bottom row.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded parts needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the percentage into area",
+          "task": "Find 25% of the area of a 4 by 4 square."
+        },
+        "starting": {
+          "label": "Splitting into triangles",
+          "task": "Find each shaded area by halving rectangles or counting unit squares."
+        },
+        "carelessness": {
+          "label": "Checking all six",
+          "task": "Write the shaded area under each square before counting."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the percentage shaded in each of the other three squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-11": {
+    "practiceCard": "working-backwards",
+    "insight": "The 18 at the top decides the empty rectangle in the bottom row. Then work up again.",
+    "check": "The bottom row is 9, 2, 5, 1, 3.",
+    "diagnostic": {
+      "question": "Which step in filling in the rectangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting at a full pair",
+          "task": "Find the rectangle above 9 and 2."
+        },
+        "recognition": {
+          "label": "Working down from 18",
+          "task": "Find the other rectangle below 18, and then the empty one in the bottom row.",
+          "card": "working-backwards"
+        },
+        "carelessness": {
+          "label": "Working up to y",
+          "task": "Fill the rectangle above the 5 and the 1 before adding x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find y if the 18 were replaced by 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-12": {
+    "practiceCard": "reflection-coordinates",
+    "insight": "Reflecting in the x-axis changes the sign of y. Moving left changes only x.",
+    "check": "The point goes from (2, 3) to (2, −3) to (−1, −3).",
+    "diagnostic": {
+      "question": "Which step in moving the point needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reflecting in the x-axis",
+          "task": "Decide which coordinate changes sign.",
+          "card": "reflection-coordinates"
+        },
+        "carelessness": {
+          "label": "Moving left",
+          "task": "Subtract 3 from the correct coordinate."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the two moves in the other order and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-13": {
+    "insight": "After March two thirds of the books are left. Those are the 5 read in April and the 7 still unread.",
+    "check": "With 18 books, Max reads 6, then 5, and has 7 left.",
+    "diagnostic": {
+      "question": "Which step in finding the number of books needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing what is left",
+          "task": "Express the books left after March as a fraction of b."
+        },
+        "concept": {
+          "label": "Undoing the fraction",
+          "task": "If two thirds of b is 12, find one third first."
+        },
+        "carelessness": {
+          "label": "Checking the story",
+          "task": "Follow 18 books through March and April."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem if Max read one quarter of the books in March."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-14": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The trapezoid is the square without a right triangle, and that triangle is 8-15-17.",
+    "check": "The parallel sides are 7 and 15, so the area is also 15 · 22/2 = 165.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the trapezoid needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding WV",
+          "task": "Use the right triangle with sides 15 and 17.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Choosing a way to the area",
+          "task": "Subtract the triangle from the square, or use the two parallel sides.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "carelessness": {
+          "label": "Using VX",
+          "task": "Check that VX is 15 − 8, not 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area both ways and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-15": {
+    "insight": "Only the difference in fuel matters: 3.6 L for each 100 km.",
+    "check": "Over 200 km Mike saves 7.2 L, which costs a little more than 10 dollars.",
+    "diagnostic": {
+      "question": "Which step in comparing the fuel costs needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the difference",
+          "task": "Subtract the two fuel rates before multiplying."
+        },
+        "starting": {
+          "label": "Scaling to 200 km",
+          "task": "Double the amounts given for 100 km."
+        },
+        "carelessness": {
+          "label": "Multiplying by the price",
+          "task": "Multiply 7.2 by 1.40 and place the decimal point."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the saving on a trip of 350 km."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-16": {
+    "insight": "PR and QS overlap in QR, so PS is 23 less QR. Make the overlap as long as possible.",
+    "check": "QR must be less than PR = 8. The other lengths need not be integers, but PS must be.",
+    "diagnostic": {
+      "question": "Which step in making PS as short as possible needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the overlap",
+          "task": "Write PS with PR, QS and QR."
+        },
+        "concept": {
+          "label": "Bounding QR",
+          "task": "Decide how large QR can be if P and Q are different points."
+        },
+        "carelessness": {
+          "label": "Choosing an integer PS",
+          "task": "Check that PS = 15 is not allowed and 16 is."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest possible integer length of PS."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-17": {
+    "insight": "The four pieces form a loop, each tab in the next piece's hole. Only one piece has a trapezoid tab and only one has a triangle hole.",
+    "check": "Without piece 4 the order 1, 5, 2, 3 works, with each tab going into the next piece.",
+    "diagnostic": {
+      "question": "Which step in fitting the pieces together needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing tabs and holes",
+          "task": "Write the shape of the tab and of the hole for each piece."
+        },
+        "recognition": {
+          "label": "Looking for a rare shape",
+          "task": "Find a shape that appears only once among the tabs or the holes."
+        },
+        "carelessness": {
+          "label": "Checking the loop",
+          "task": "Verify that the remaining four pieces close up in a loop."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why pieces 1 and 4 cannot both be used."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-18": {
+    "practiceCard": "fencepost-counting",
+    "insight": "Every term of the second sum is 3 more than the matching term of the first.",
+    "check": "From 17 to 352 there are 336 integers, not 335.",
+    "diagnostic": {
+      "question": "Which step in comparing the two sums needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Matching the terms",
+          "task": "Compare 20 with 17, 21 with 18, and 355 with 352."
+        },
+        "concept": {
+          "label": "Counting the terms",
+          "task": "Count the integers from 17 to 352.",
+          "card": "fencepost-counting"
+        },
+        "carelessness": {
+          "label": "Another route",
+          "task": "Remove 17, 18, 19 from the first sum and add 353, 354, 355."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the second sum directly with the formula for an arithmetic series."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-19": {
+    "practiceCard": "counting-shapes",
+    "insight": "Count the squares of each size separately, first inside the 4 columns that run from top to bottom, then those that use the wider part.",
+    "check": "There are 34 of size 1, 22 of size 2, 12 of size 3 and 4 of size 4.",
+    "diagnostic": {
+      "question": "Which step in counting all the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sorting by size",
+          "task": "Count the squares of side 1, 2, 3 and 4 separately.",
+          "card": "counting-shapes"
+        },
+        "concept": {
+          "label": "Handling the wide part",
+          "task": "Count the larger squares that reach into the two extra columns."
+        },
+        "carelessness": {
+          "label": "Checking the largest size",
+          "task": "Decide whether a square of side 5 fits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the squares of all sizes in the 3 by 6 rectangle at the bottom."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-20": {
+    "practiceCard": "basic-probability",
+    "insight": "Any pair with a quarter is worth at least 30 cents, and no pair without one is.",
+    "check": "There are 15 pairs. Without a quarter there are only 6.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting all pairs",
+          "task": "Treat the six coins as different and count the pairs.",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Finding what decides the value",
+          "task": "Compare the largest total without a quarter with 30 cents."
+        },
+        "carelessness": {
+          "label": "Counting pairs with a quarter",
+          "task": "Remember the pair with both quarters.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability by counting the pairs without a quarter."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-21": {
+    "practiceCard": "organized-listing",
+    "insight": "The first two digits decide the third. List the pairs by the smaller digit.",
+    "check": "The larger of the two digits plus the smaller is at most 9, and the two are different.",
+    "diagnostic": {
+      "question": "Which step in counting the combinations needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reducing to pairs",
+          "task": "Explain why only the first two digits need to be chosen."
+        },
+        "concept": {
+          "label": "Listing in order",
+          "task": "For each first digit, list the possible second digits.",
+          "card": "organized-listing"
+        },
+        "carelessness": {
+          "label": "Keeping the digits distinct",
+          "task": "Leave out pairs such as 2, 2 and sums over 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the combinations if the third digit could be any number up to 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-22": {
+    "practiceCard": "casework-method",
+    "insight": "The median can only be 11, 16 or x itself. Each case gives one equation.",
+    "check": "The three values are 3, 13 and 28. Check in each case that the median is where you assumed.",
+    "diagnostic": {
+      "question": "Which step in finding the values of x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting into cases",
+          "task": "Decide which numbers can be in the middle as x changes.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Setting mean equal to median",
+          "task": "Write the mean as (52 + x)/5 and solve in each case.",
+          "card": "mean-median-mode"
+        },
+        "carelessness": {
+          "label": "Checking each case",
+          "task": "Put each x back and find the median of the five numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same problem with 8 replaced by 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-23": {
+    "practiceCard": "circular-segment",
+    "insight": "The four semicircles cover the square once and each petal twice. So their total area less the square is the area of the flower.",
+    "check": "The exact area is 50π − 100, about 57.08.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the flower needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Counting the overlap",
+          "task": "Add the areas of the four semicircles and compare the total with the square."
+        },
+        "concept": {
+          "label": "Cutting a petal in half",
+          "task": "Find the area between a quarter arc and its chord.",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Using the radius",
+          "task": "The radius of each semicircle is 5, not 10."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area both ways and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-24": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Count the digits up to the end of each block. After c copies of 1234 and the fives between them there are 4c + c(c − 1)/2 digits.",
+    "check": "The 60th copy of 1234 ends at digit 2010, and the next 16 digits are all 5.",
+    "diagnostic": {
+      "question": "Which step in adding the first 2026 digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the block lengths",
+          "task": "Write the number of digits in the first k blocks.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "Locating digit 2026",
+          "task": "Find the largest number of copies of 1234 that fit."
+        },
+        "carelessness": {
+          "label": "Counting the fives",
+          "task": "Subtract the 240 other digits from 2026."
+        },
+        "connect": {
+          "label": "Finishing the question",
+          "task": "Add the digits of S, not of 2026."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the first 50 digits and check by writing them out."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-pascal-contest-25": {
+    "practiceCard": "casework-method",
+    "insight": "Measure area in unit triangles: the hexagon has 36 − a² − b² − c² of them. Unit triangles always work, so the question is which larger tiles do.",
+    "check": "A tile cannot be longer than the shortest side of the hexagon. Only the regular hexagon with side 2 allows a larger tile.",
+    "diagnostic": {
+      "question": "Which step in finding every value of n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the triples",
+          "task": "Find all a ≤ b ≤ c with every pair adding to less than 6.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Counting unit triangles",
+          "task": "Find the number of unit triangles in each hexagon.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Testing larger tiles",
+          "task": "Compare the side of a tile with the shortest side of the hexagon."
+        },
+        "carelessness": {
+          "label": "Finishing the question",
+          "task": "Add the values of n and take the last two digits."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the hexagon with a = b = c = 2 and cut it into 6 triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-1": {
+    "insight": "The three numbers are evenly spaced, so the sum is three times the middle one.",
+    "check": "3 · 15 = 45.",
+    "diagnostic": {
+      "question": "Which step in adding the three numbers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the middle number",
+          "task": "Notice that 13 and 17 are the same distance from 15."
+        },
+        "carelessness": {
+          "label": "Carrying",
+          "task": "Add the units digits first and carry the ten."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 28 + 31 + 34 the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "The exponent of 10 is the number of zeros after the 1.",
+    "check": "A million is a thousand thousands, so the exponent is 3 + 3.",
+    "diagnostic": {
+      "question": "Which step in writing a million as a power of 10 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Powers of ten",
+          "task": "Write out 10³, 10⁴, 10⁵ and 10⁶ in full.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Counting zeros",
+          "task": "Write one million with its digits grouped in threes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write one billion and ten thousand as powers of 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-3": {
+    "practiceCard": "name-the-whole-expression",
+    "insight": "The expression 12x + 3 is three times 4x + 1.",
+    "check": "Solving gives x = 3, and 12 · 3 + 3 = 39.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing a multiple",
+          "task": "Compare 12x + 3 with 4x + 1.",
+          "card": "name-the-whole-expression"
+        },
+        "starting": {
+          "label": "Solving first",
+          "task": "Find x from 4x + 1 = 13 and substitute."
+        },
+        "carelessness": {
+          "label": "Multiplying every term",
+          "task": "Check that both 4x and 1 are multiplied by 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find 20x + 5 from the same equation without finding x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-4": {
+    "insight": "Each part has length ½. Count the parts between M and N.",
+    "check": "There are 7 parts between the two points.",
+    "diagnostic": {
+      "question": "Which step in reading the number line needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the size of a step",
+          "task": "Divide the length 6 into 12 equal parts."
+        },
+        "carelessness": {
+          "label": "Counting parts, not marks",
+          "task": "Count the spaces from M to N."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find M and N separately and subtract."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-5": {
+    "practiceCard": "organized-listing",
+    "insight": "She runs on the even dates.",
+    "check": "The dates are May 18, 20, 22 and 24.",
+    "diagnostic": {
+      "question": "Which step in counting the running days needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the dates",
+          "task": "Write the running dates from May 18 on.",
+          "card": "organized-listing"
+        },
+        "carelessness": {
+          "label": "Checking the last day",
+          "task": "Decide whether she runs on May 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the running days from May 18 to June 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-6": {
+    "insight": "The number of chocolate cupcakes stays at 30, so the vanilla ones must also reach 30.",
+    "check": "Adding 20 vanilla cupcakes gives 30 of each.",
+    "diagnostic": {
+      "question": "Which step in finding how many cupcakes to bake needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding both amounts",
+          "task": "Compute 75% of 40 and the number that are vanilla."
+        },
+        "recognition": {
+          "label": "Seeing what stays the same",
+          "task": "Decide which of the two amounts changes."
+        },
+        "carelessness": {
+          "label": "Using the new total",
+          "task": "Half of the new total is 30, not half of 40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem if 60% of the 40 cupcakes were chocolate."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-8": {
+    "insight": "Moving left lowers x, and moving down lowers y.",
+    "check": "4 − 5 = −1 and 2 − 6 = −4.",
+    "diagnostic": {
+      "question": "Which step in shifting the point needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Matching directions and coordinates",
+          "task": "Decide which coordinate each move changes and in which direction."
+        },
+        "carelessness": {
+          "label": "Subtracting past zero",
+          "task": "Compute 4 − 5 and 2 − 6 with their signs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the point that lands on (4, 2) after the same two shifts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-9": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "The product of the three areas is the square of the volume.",
+    "check": "The edges are 3, 4 and 5: the areas are 12, 20 and 15.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the edges",
+          "task": "Write each area as a product of two edges."
+        },
+        "recognition": {
+          "label": "Multiplying the areas",
+          "task": "Find what the product of all three areas means.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Not stopping at 3600",
+          "task": "Take the square root of the product of the areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the volume if the areas are 6, 10 and 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-10": {
+    "practiceCard": "averages-to-totals",
+    "insight": "When the mean of three numbers goes up by 1, their sum goes up by 3. Only one card changes at a time.",
+    "check": "The new numbers are 6, 10 and 11.",
+    "diagnostic": {
+      "question": "Which step in finding the hidden number needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the mean into a total",
+          "task": "Find how much the sum of three numbers changes when the mean rises by 1.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Watching one card",
+          "task": "Notice that the flip of the 8 changes only that card."
+        },
+        "carelessness": {
+          "label": "Raising by 3, not 1",
+          "task": "Check the mean of 3, 7, 8 and of the numbers after each flip."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem with four cards on the table."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-11": {
+    "practiceCard": "angle-chasing",
+    "insight": "Angles ACD and DCE together make the right angle at C, and AC makes equal angles with AB and DC.",
+    "check": "Angle ACD equals angle BAC, 42°.",
+    "diagnostic": {
+      "question": "Which step in finding angle DCE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using parallel sides",
+          "task": "Find angle ACD from angle BAC.",
+          "card": "angle-chasing"
+        },
+        "concept": {
+          "label": "Using the right angle at C",
+          "task": "Write angle ACE as the sum of two angles."
+        },
+        "carelessness": {
+          "label": "Another route",
+          "task": "Find angle ACB in triangle ABC and compare it with angle DCE."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why angles DCE and ACB are always equal in this picture."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-13": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Doubling every length multiplies an area by 4, so K is never needed.",
+    "check": "The area with radius 2K is 4πK², and πK² is 15π.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the larger circle needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Scaling areas",
+          "task": "Say how the area changes when the radius doubles.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Squaring the 2",
+          "task": "Expand (2K)²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of a circle with radius 3K."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-14": {
+    "practiceCard": "proportion-properties",
+    "insight": "The left side is 2 · (m/n) − 1, so the equation has the ratio m/n as its only unknown.",
+    "check": "With m = 4 and n = 5, the left side is (8 − 5)/5 = 3/5.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Splitting the fraction",
+          "task": "Write (2m − n)/n as two fractions.",
+          "card": "proportion-properties"
+        },
+        "starting": {
+          "label": "Clearing denominators",
+          "task": "Cross-multiply and collect the terms with m."
+        },
+        "carelessness": {
+          "label": "Reading the ratio",
+          "task": "Check whether you found m/n or n/m."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find m/n if (3m − n)/n = 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-15": {
+    "insight": "Go along the line in two ways. The three diameters are equal, so PR and SU also tell you the small overlaps.",
+    "check": "With PQ = 11, RQ = 3 and TS = 3, so QT = 11 − 3 − 3 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding the diameter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the overlap",
+          "task": "Write RQ and TS with the diameter d and the length 8."
+        },
+        "concept": {
+          "label": "Writing one equation",
+          "task": "Express the diameter RS as RQ + QT + TS."
+        },
+        "carelessness": {
+          "label": "Checking the order of the points",
+          "task": "Mark P, R, Q, T, S, U on a line with their distances from P."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem with PR = SU = 7 and QT = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-16": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The first legs go northwest and northeast, so they are perpendicular and equally long. After an hour the boats are due east and west of each other.",
+    "check": "The distance is the square root of 128 + 144, about 16.5. Rounded, it is 16.",
+    "diagnostic": {
+      "question": "Which step in finding the distance between the boats needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the paths",
+          "task": "Mark both boats after one hour.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Finding the final triangle",
+          "task": "Use the east-west distance after one hour and the 12 km north.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Rounding at the end",
+          "task": "Compare 272 with 16.5 squared."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the distance if the Tuna had continued north for only 45 minutes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-17": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "A two-digit number less the sum of its digits is 9 times the tens digit.",
+    "check": "Of the choices, only 54 is a multiple of 9. For example, 63 − 9 = 54.",
+    "diagnostic": {
+      "question": "Which step in finding a possible value of n − s needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the digits",
+          "task": "Write n as 10a + b and s as a + b.",
+          "card": "numeral-as-polynomial"
+        },
+        "recognition": {
+          "label": "Testing for multiples of 9",
+          "task": "Find which choices have a digit sum divisible by 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List every two-digit n with n − s = 54."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-18": {
+    "practiceCard": "small-cases-pattern",
+    "insight": "After an even number of jumps the sum of the coordinates is even. Every such point within 6 jumps can be reached.",
+    "check": "After 1, 2 and 3 jumps the numbers of points are 4, 9 and 16, so after 6 jumps there are 49.",
+    "diagnostic": {
+      "question": "Which step in counting the possible points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying fewer jumps",
+          "task": "Draw the points possible after 1 jump and after 2 jumps.",
+          "card": "small-cases-pattern"
+        },
+        "concept": {
+          "label": "Using parity",
+          "task": "Decide how the sum of the coordinates changes with each jump."
+        },
+        "recognition": {
+          "label": "Seeing a tilted square",
+          "task": "Turn the picture by 45° and count rows of points."
+        },
+        "carelessness": {
+          "label": "Including the center",
+          "task": "Check that he can be back at (0, 0) after 6 jumps."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the points possible after 5 jumps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-19": {
+    "practiceCard": "averages-to-totals",
+    "insight": "The total of the first three rolls is 9, so 9 + a + b + c must be a multiple of 6.",
+    "check": "The totals 3, 9 and 15 come in 1, 25 and 10 ways.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning means into totals",
+          "task": "Write the condition for the total of all six rolls.",
+          "card": "averages-to-totals"
+        },
+        "concept": {
+          "label": "Listing possible totals",
+          "task": "Find which totals from 3 to 18 work.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting ordered triples",
+          "task": "Count each set of three numbers with all its orders."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the triples if the mean of the first three rolls were 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-20": {
+    "practiceCard": "base-conversion",
+    "insight": "With A to E as the digits 0 to 4, the strings are the numbers from 0 to 3124 in base 5.",
+    "check": "The first string is the number 0, so the 2026th is 2025, which is DBBAA.",
+    "diagnostic": {
+      "question": "Which step in finding the 2026th string needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing a base 5 count",
+          "task": "Match AAAAA, AAAAB, AAAAC with numbers.",
+          "card": "base-conversion"
+        },
+        "carelessness": {
+          "label": "Starting at zero",
+          "task": "Decide which number the 2026th string stands for."
+        },
+        "starting": {
+          "label": "Another route",
+          "task": "Count how many strings start with A, B and C, and continue letter by letter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the 100th string."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-21": {
+    "practiceCard": "circle-basics",
+    "insight": "Join the centers. The shaded region is the square less four quarter circles, which make one whole circle.",
+    "check": "The square has side 16, the diameter, not 8.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the square of centers",
+          "task": "Find its side from the radii.",
+          "card": "circle-basics"
+        },
+        "concept": {
+          "label": "Subtracting the sectors",
+          "task": "Find what part of each circle lies in the square.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Rounding",
+          "task": "Compute 256 − 64π to one decimal place."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area with radius 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-22": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "The more people bought both, the fewer bought a drink. The bound on drinks decides the answer.",
+    "check": "With x = 12, 41 people bought a drink, 12 bought both and 24 bought neither: 47 + 41 − 12 + 24 = 100.",
+    "diagnostic": {
+      "question": "Which step in finding the largest overlap needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the total",
+          "task": "Combine popcorn, drink, both and neither to make 100.",
+          "card": "inclusion-exclusion"
+        },
+        "concept": {
+          "label": "Using the bound on drinks",
+          "task": "Turn \"more than 40\" into a bound on x."
+        },
+        "carelessness": {
+          "label": "Reading \"more than\"",
+          "task": "Decide whether exactly 40 is allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the largest x if more than 35 people bought a drink."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-23": {
+    "practiceCard": "casework-method",
+    "insight": "The four numbers split into two pairs in which one is twice the other. Compare their sizes to cut down the ways to pair them.",
+    "check": "For r = 25 the numbers are 29, 74, 37 and 58. For r = 41 they are 61, 122, 53 and 106.",
+    "diagnostic": {
+      "question": "Which step in finding the values of r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairing the expressions",
+          "task": "List the three ways to split the four expressions into two pairs.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Using both equations",
+          "task": "For one pair, solve for r, and then test the other pair."
+        },
+        "recognition": {
+          "label": "Comparing sizes",
+          "task": "Notice that 3r − 1 is always larger than 3r − 17, by 16."
+        },
+        "carelessness": {
+          "label": "Checking all conditions",
+          "task": "Check that p, q and r are distinct and positive."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify both values of r by naming p and q."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-24": {
+    "practiceCard": "prism-pyramid-volumes",
+    "insight": "Each slice cuts off a triangular pyramid along the edge CF. The two pyramids overlap in a smaller one that is similar to both.",
+    "check": "Each pyramid has volume 9 and the overlap has volume 9/4, so 63/4 is removed at each edge.",
+    "diagnostic": {
+      "question": "Which step in finding the volume that is left needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the first pyramid",
+          "task": "Take CF as its height and a triangle on a face of the cube as its base.",
+          "card": "prism-pyramid-volumes"
+        },
+        "concept": {
+          "label": "Finding the overlap",
+          "task": "Show that G and H are midpoints, and describe the solid inside both pyramids.",
+          "card": "similar-figures-ratios"
+        },
+        "recognition": {
+          "label": "Subtracting the overlap once",
+          "task": "Combine the volumes of the two pyramids and their common part."
+        },
+        "carelessness": {
+          "label": "Using all four edges",
+          "task": "Multiply the volume removed at one edge by 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the volume left if the cube had side 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-cayley-contest-25": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The remaining sum has k as a factor after doubling, so k divides 1638. The size of the sum then limits k to a short range.",
+    "check": "For k = 26, 1 to 52 has sum 1378 and 559 is erased. For k = 39, 3081 − 2262 = 819.",
+    "diagnostic": {
+      "question": "Which step in finding the values of k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the remaining sum",
+          "task": "Let m be the first erased number and add both series.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Factoring",
+          "task": "Take k out of the equation and list the factors of 1638.",
+          "card": "factor-pair-counting"
+        },
+        "recognition": {
+          "label": "Bounding k",
+          "task": "Find the smallest and the largest sum that can remain for each k.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Checking m",
+          "task": "Verify that m is an integer from 1 to k + 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find which numbers are erased for k = 26."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-1": {
+    "insight": "Four calculators are two sets of two.",
+    "check": "One calculator costs 15 dollars, so four cost 60 dollars.",
+    "diagnostic": {
+      "question": "Which step in finding the cost needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Doubling",
+          "task": "Compare 4 calculators with 2."
+        },
+        "carelessness": {
+          "label": "Using the unit price",
+          "task": "Find the cost of one and multiply by 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the cost of 7 calculators."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-2": {
+    "insight": "Take out 101 in the numerator: 101² − 101 = 101 · 100.",
+    "check": "The numerator is 10201 − 101 = 10100.",
+    "diagnostic": {
+      "question": "Which step in simplifying the fraction needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the common factor",
+          "task": "Write both terms of the numerator as multiples of 101."
+        },
+        "carelessness": {
+          "label": "Subtracting before dividing",
+          "task": "Do not cancel 100 with only one term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate (57² − 57)/56 without a calculator."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-3": {
+    "insight": "An increase of 50% adds half of the original amount.",
+    "check": "24 + 12 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the new membership needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Meaning of the increase",
+          "task": "Find 50% of 24 and decide what to do with it."
+        },
+        "carelessness": {
+          "label": "Not doubling",
+          "task": "Compare a 50% increase with a 100% increase."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the membership in the third year after another 50% increase."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-4": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Two neighboring groups of three share two squares, so the squares repeat every three.",
+    "check": "The row is 3, 5, 16, 3, 5, 16, 3.",
+    "diagnostic": {
+      "question": "Which step in filling in the squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the next square",
+          "task": "Use the group 5, 16 and the first empty square."
+        },
+        "recognition": {
+          "label": "Seeing the repetition",
+          "task": "Compare the first square with the fourth.",
+          "card": "periodic-sequences"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number in the 100th square if the row continued."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-5": {
+    "practiceCard": "exponent-laws",
+    "insight": "The number of 4s is the total divided by 4, which is 4².",
+    "check": "64 ÷ 4 = 16.",
+    "diagnostic": {
+      "question": "Which step in counting the 4s needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Dividing the power",
+          "task": "Find 4³ ÷ 4.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Not multiplying base and exponent",
+          "task": "Compute 4³ as 4 · 4 · 4, not 4 · 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find how many 5s must be added to make 5⁴."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-6": {
+    "insight": "Two bananas cost as much as one apple, so the fruit costs the same as 8 apples.",
+    "check": "With apples at 2 dollars and bananas at 1 dollar, the total is 8 + 8 = 16 dollars.",
+    "diagnostic": {
+      "question": "Which step in finding the cost of an apple needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using one kind of fruit",
+          "task": "Replace the 8 bananas by apples of the same cost."
+        },
+        "carelessness": {
+          "label": "Answering for the apple",
+          "task": "Check whether you found the cost of a banana or of an apple."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the cost of an apple if a banana cost one third as much."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-7": {
+    "insight": "The bars are 6, 3 and 1 steps high, so the 30 birds are 10 equal steps.",
+    "check": "One step is 3 birds: 18 robins, 9 cardinals and 3 blue jays.",
+    "diagnostic": {
+      "question": "Which step in reading the bar graph needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting steps",
+          "task": "Write the height of each bar in grid steps."
+        },
+        "concept": {
+          "label": "Finding the scale",
+          "task": "Divide the 30 birds by the total number of steps."
+        },
+        "carelessness": {
+          "label": "Counting from the axis",
+          "task": "Check that you counted spaces and not lines."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the number of robins if 50 birds were observed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-8": {
+    "insight": "Going one step out from the middle on each side keeps the sum the same.",
+    "check": "For 1, 2, 3, 4 the value is 5 − 5 = 0.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using one letter",
+          "task": "Write the four integers as a, a + 1, a + 2 and a + 3."
+        },
+        "carelessness": {
+          "label": "Testing an example",
+          "task": "Put in 1, 2, 3 and 4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find ad − bc for the same four integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-9": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "When the sides are multiplied by k, the area is multiplied by k². So the new area is 10 times a perfect square.",
+    "check": "Of the choices only 90 = 10 · 9 works, with sides tripled.",
+    "diagnostic": {
+      "question": "Which step in finding a possible area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Scaling the area",
+          "task": "Find the new area if the sides are doubled and if they are tripled.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Requiring a square factor",
+          "task": "Divide each choice by 10 and look for a perfect square."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the next possible area after 90."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-10": {
+    "practiceCard": "basic-probability",
+    "insight": "Whatever the six-sided die shows, exactly one of the 8 faces of the other die matches it.",
+    "check": "There are 6 matching pairs out of 48.",
+    "diagnostic": {
+      "question": "Which step in finding the probability of a match needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the outcomes",
+          "task": "Count all pairs of results and those that match.",
+          "card": "basic-probability"
+        },
+        "recognition": {
+          "label": "Looking at one die first",
+          "task": "Fix the result of the six-sided die."
+        },
+        "carelessness": {
+          "label": "Checking both dice",
+          "task": "Decide which numbers can appear on both dice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that the eight-sided die shows the larger number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-11": {
+    "insight": "Three times the distance at four times the speed takes three quarters of the time.",
+    "check": "The helicopter averages 250 km/h, and 1500 ÷ 250 = 6.",
+    "diagnostic": {
+      "question": "Which step in finding the flight time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the speeds",
+          "task": "Compute Maria's average speed and multiply it by 4."
+        },
+        "recognition": {
+          "label": "Comparing ratios",
+          "task": "Compare the two distances and the two speeds without computing them."
+        },
+        "carelessness": {
+          "label": "Dividing the right way",
+          "task": "Check that time is distance divided by speed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the flight time for 2000 km."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-12": {
+    "practiceCard": "fencepost-counting",
+    "insight": "The sum of three consecutive integers is 3 times the middle one.",
+    "check": "The smallest sum is 1 + 2 + 3 = 6 and the largest is 32 + 33 + 34 = 99.",
+    "diagnostic": {
+      "question": "Which step in counting the sums needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the sum",
+          "task": "Use the middle integer as the letter."
+        },
+        "carelessness": {
+          "label": "Checking the ends",
+          "task": "Decide whether 3 and 99 can be written this way.",
+          "card": "fencepost-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the positive integers less than 100 that are sums of five consecutive positive integers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-13": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Drop a perpendicular from E to BC. It makes a 6-8-10 triangle, so the long side is 8 + 6 + 8.",
+    "check": "The rectangle is 8 by 22.",
+    "diagnostic": {
+      "question": "Which step in finding the long side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing a perpendicular",
+          "task": "Draw the height of the rectangle through E.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Splitting the long side",
+          "task": "Write BC with BF, the leg you found and ED."
+        },
+        "carelessness": {
+          "label": "Using both 8s",
+          "task": "Check that BF and ED are both counted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem with EF = 17 and the other lengths unchanged."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-14": {
+    "practiceCard": "calendar-problems",
+    "insight": "Sundays are 7 days apart, so their numbers alternate between odd and even. Three even ones need five Sundays.",
+    "check": "The Sundays are 2, 9, 16, 23 and 30, so 25 is two days after a Sunday.",
+    "diagnostic": {
+      "question": "Which step in finding the day of picture 25 needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Watching parity",
+          "task": "Compare the numbers of two Sundays in a row.",
+          "card": "calendar-problems"
+        },
+        "starting": {
+          "label": "Placing the first Sunday",
+          "task": "Find the first even Sunday so that two more, 14 days apart, still fit in 31."
+        },
+        "carelessness": {
+          "label": "Counting on from Sunday",
+          "task": "Count from 23 to 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the day of picture 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-15": {
+    "practiceCard": "number-of-divisors",
+    "insight": "The equal ratios say that xy = 36.",
+    "check": "The divisors of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cross-multiplying",
+          "task": "Write the two ratios as equal fractions."
+        },
+        "concept": {
+          "label": "Counting divisors",
+          "task": "Find how many choices there are for x.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Counting ordered pairs",
+          "task": "Count (6, 6) once and pairs such as (4, 9) and (9, 4) separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the pairs if the ratios were x : 5 and 9 : y."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-16": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The sides of the equilateral triangle equal the sides of the square. So the triangles at the left and the right are isosceles.",
+    "check": "Around P the angles are 60°, 75°, 75° and 150°, which add to 360°.",
+    "diagnostic": {
+      "question": "Which step in finding angle WPZ needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking equal lengths",
+          "task": "Mark every segment equal to the side of the square.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Finding the isosceles triangle",
+          "task": "Find the angles of triangle WXP.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Going around P",
+          "task": "Add the four angles at P.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find angle WPZ if the triangle were drawn outside the square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-17": {
+    "practiceCard": "cube-nets",
+    "insight": "Only the third net has a 1, and the second has no 3. That decides which cube shows which number.",
+    "check": "The bottom faces are 3, 8 and 3.",
+    "diagnostic": {
+      "question": "Which step in finding the bottom faces needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the tops",
+          "task": "Decide which cube shows 1, which 2 and which 3."
+        },
+        "concept": {
+          "label": "Finding opposite faces",
+          "task": "In a straight strip of the net, faces two apart are opposite.",
+          "card": "cube-nets"
+        },
+        "carelessness": {
+          "label": "Watching repeated numbers",
+          "task": "Check that both 3s on the first cube face each other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the three pairs of opposite faces of the second cube."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-18": {
+    "insight": "A difference is smallest when the first number is smallest and the second is largest.",
+    "check": "The extremes are −4 − 17 = −21 and 11 − 9 = 2.",
+    "diagnostic": {
+      "question": "Which step in bounding x − y needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the smallest difference",
+          "task": "Choose x and y to make x − y as small as possible."
+        },
+        "starting": {
+          "label": "Reversing −y",
+          "task": "Write the bounds for −y from the bounds for y."
+        },
+        "carelessness": {
+          "label": "Not subtracting matching ends",
+          "task": "Test the bounds with x = 11 and y = 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the bounds for x + y and for y − x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-19": {
+    "practiceCard": "drawing-without-replacement",
+    "insight": "By symmetry the first ball does not matter. Then 3 balls share its color and 6 others share its pattern.",
+    "check": "No other ball shares both, so the two groups do not overlap.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing the first ball",
+          "task": "Count the remaining balls with its color and with its pattern."
+        },
+        "concept": {
+          "label": "Multiplying along the draws",
+          "task": "Find the probability for the second and third balls in one order.",
+          "card": "drawing-without-replacement"
+        },
+        "carelessness": {
+          "label": "Adding the other order",
+          "task": "The color match can come second or third.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the probability that neither of the last two balls matches the first in color or pattern."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-20": {
+    "practiceCard": "double-counting",
+    "insight": "Add the whole grid by rows and then by columns. Three equal sums equal four of them, so each is 0.",
+    "check": "With all sums 0, the second column needs −6 and the last column needs −3 − d.",
+    "diagnostic": {
+      "question": "Which step in finding c − d needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Adding the grid in two ways",
+          "task": "Compare the total of the 3 rows with the total of the 4 columns.",
+          "card": "double-counting"
+        },
+        "starting": {
+          "label": "Filling the second column",
+          "task": "Find the hidden number between 7 and −1."
+        },
+        "concept": {
+          "label": "Using the second row",
+          "task": "Write the number under the 3 with d, and use the sum of the second row."
+        },
+        "carelessness": {
+          "label": "Solving for the difference",
+          "task": "Look for c − d as a whole, since c and d are not determined."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fill in a complete grid with d = 0 and check every sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-21": {
+    "practiceCard": "distance-midpoint",
+    "insight": "The origin is the midpoint, so Q is (−x, −y). Put both points in the equation and add.",
+    "check": "The points are (3, 12) and (−3, −12).",
+    "diagnostic": {
+      "question": "Which step in finding P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the midpoint",
+          "task": "Write the coordinates of Q with those of P.",
+          "card": "distance-midpoint"
+        },
+        "concept": {
+          "label": "Combining the equations",
+          "task": "Add the two equations so that y disappears."
+        },
+        "carelessness": {
+          "label": "Choosing P",
+          "task": "Decide which of the two points lies above the x-axis."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check both points in the equation of the parabola."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-22": {
+    "practiceCard": "complementary-counting",
+    "insight": "Moving the strips together does not change the painted area. Then the unpainted part is one rectangle.",
+    "check": "With n = 8 the unpainted part is 4 by 10, which is 40 of 520.",
+    "diagnostic": {
+      "question": "Which step in finding the number of strips needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Looking at the unpainted part",
+          "task": "Push all strips to two sides and describe what is left.",
+          "card": "complementary-counting"
+        },
+        "starting": {
+          "label": "Writing the area",
+          "task": "Write the unpainted sides with n and set the area equal to 1/13 of the rectangle."
+        },
+        "concept": {
+          "label": "Counting overlaps",
+          "task": "If you add the strips, subtract the squares painted twice.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Rejecting a root",
+          "task": "Check that n strips fit in the rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem both ways."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-24": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "The rocks that are both and those that are neither balance. So the grey and spotted counts add to exactly n.",
+    "check": "The overlap can be any number from 0 up to the number of spotted rocks, 2n/7.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Adding the groups",
+          "task": "Write n with the grey, the spotted, both and neither.",
+          "card": "inclusion-exclusion"
+        },
+        "concept": {
+          "label": "Using the ratio",
+          "task": "Write the grey and spotted counts as 5t and 2t, and find n."
+        },
+        "recognition": {
+          "label": "Bounding m",
+          "task": "Decide the smallest and largest overlap for each t."
+        },
+        "carelessness": {
+          "label": "Adding over t",
+          "task": "Sum the numbers of choices from t = 15 to t = 42.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the pairs for t = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-fermat-contest-25": {
+    "practiceCard": "constructive-counting",
+    "insight": "The number 1 must be last and 7 is almost free. What is left is a small set of order conditions on 2, 3, 4, 5, 6, 8, 9 and 10.",
+    "check": "Leave 7 until near the end: it only has to come before 1, so it multiplies the count by 9.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the conditions",
+          "task": "Write which numbers must come before 1, 2, 3, 4 and 5."
+        },
+        "recognition": {
+          "label": "Removing the easy numbers",
+          "task": "Decide where 1 and 7 can go, and take them out of the count.",
+          "card": "constructive-counting"
+        },
+        "concept": {
+          "label": "Splitting into cases",
+          "task": "Choose the last of the remaining numbers and count the rest.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Taking the last two digits",
+          "task": "The question asks only for the last two digits of N."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the arrangements of the integers from 1 to 6 with the same rule and check by listing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
