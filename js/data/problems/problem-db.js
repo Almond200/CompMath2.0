@@ -11368,7 +11368,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2010 Columbus State Tournament, Problem 20", cards: [], strategy: "", tree: ["geo.comb.count.figures"] },
   { ref: "2010 Columbus State Tournament, Problem 21", cards: ["number-of-divisors"], strategy: "", tree: ["nt.divisor.count.tau"] },
   { ref: "2010 Columbus State Tournament, Problem 22", cards: [], strategy: "", tree: ["nt.div.rules.expr"] },
-  { ref: "2010 Columbus State Tournament, Problem 23", cards: ["sfft"], strategy: "", tree: ["nt.dio.factor.sfft"] },
+  { ref: "2010 Columbus State Tournament, Problem 23", cards: [], strategy: "", tree: ["alg.eq.identity.simplify"] },
   { ref: "2010 Columbus State Tournament, Problem 24", cards: ["telescoping"], strategy: "", tree: ["alg.word.compute.fraction"] },
   { ref: "2010 Columbus State Tournament, Problem 25", cards: ["apollonius-theorem"], strategy: "", tree: ["geo.tri.centers"] },
   { ref: "2010 Columbus State Tournament, Problem 26", cards: ["equilateral-triangle-facts"], strategy: "", tree: ["geo.poly.quad.rect"] },
