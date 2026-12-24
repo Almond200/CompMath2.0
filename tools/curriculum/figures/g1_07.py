@@ -171,4 +171,85 @@ R = math.sqrt(7 / 3); a = 2 * math.degrees(math.asin(1 / 2 / R)); b = 2 * math.d
 for i in range(3): q.append(on(t, R)); t += a; q.append(on(t, R)); t += b
 f = circ("leh19", "A hexagon in a circle whose sides alternate 1, 2, 1, 2, 1, 2, with triangle PQR on two neighboring sides", "The sides rearranged: $1,2,1,2,1,2$.", R, 260, .4); polygon(f, q); f.seg(q[0], q[2], "key"); f.seg(O, q[0], "key2"); f.seg(O, q[2], "key2"); f.dot(O); f.tag(O, "O", at=0); f.point(q[0], "P", O); f.point(q[1], "Q", O); f.point(q[2], "S", O); assert close(dist(q[0], q[2]), math.sqrt(7)) and close(ang(O, q[0], q[2]), 120) and close(ang(q[1], q[0], q[2]), 120); keep(f)
 r = 9 + 3 * r3; x = r / math.tan(math.radians(60)); A, B, c = (0, 0), (12, 0), (x, r); assert close(12 - x, r / math.tan(math.radians(75))); f = Fig("pumac20", "Side AB of a hexagon around a circle with center O, the contact point T and the angles 60 and 75 degrees", "$AT$ and $TB$ from two right triangles.", (-4, 24, -2.6, 16.5), width=330); f.seg(A, B, "key"); f.seg(A, ray(A, 120, 5)); f.seg(B, ray(B, 30, 8)); f.seg(c, (x, 0), "key2"); f.seg(c, A, "aux"); f.seg(c, B, "aux"); arc(f, c, r, 168, 372, "given"); f.right((x, 0), c, B, 8); f.point(A, "A", at=230); f.point(B, "B", at=-60); f.point(c, "O", at=90); f.point((x, 0), "T", at=-90); mark(f, A, B, c, "60°", 1, 26); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def cp(a, r=3.0, c=O): return add(c, mul(deg(a), r))
+V = [O, (3.0, 0.0), (4.2, 2.4), (1.6, 4.4), (-1.0, 2.4)]; Z = dict(zip("ABCDE", V)); Z.update({n: add(V[i], mul(unit(sub(V[i], V[i - 1])), 1.3)) for i, n in enumerate("abcde")})
+keep(draw("c-open", "A convex pentagon with the turn at each corner marked", "The five turns make one full turn, $360^\\circ$.", Z, given="ABCDEA", aux="Aa Bb Cc Dd Ee", ang="A:aB B:bC C:cD D:dE E:eA", hide="a b c d e", names={k: "" for k in "ABCDE"}, rad=20))
+V = ngon(8, 3.0, 22.5); Z = {"p%d" % i: v for i, v in enumerate(V)}; Z["q"] = add(V[7], mul(unit(sub(V[7], V[6])), 1.5)); lo = [i for i in range(8)]
+Z["q"] = add(V[6], mul(unit(sub(V[6], V[5])), 1.6))
+keep(draw("p-col8", "A regular octagon with an exterior angle of 45 degrees and an interior angle of 135 degrees", "The exterior angle is $45^\\circ$ and the interior angle $135^\\circ$.", Z, given="-".join("p%d" % i for i in range(8)) + "-p0", aux="p6-q", ang="p6:p5-p7=135°", ang2="p6:q-p7=45°", hide=" ".join(Z)))
+def hexa(R, a0=0.0, c=O): return {k: add(p, c) for k, p in zip("ABCDEF", ngon(6, R, a0))}
+Z = {**hexa(10.0), "O": O}
+keep(draw("p-54h", "The regular hexagon in a circle of radius 10, cut into six equilateral triangles", "Six equilateral triangles with side $10$.", Z, given="ABCDEFA", aux="AD BE CF", circ=[("O", 10, g)], fill="OAB", lens="OA=10", names={k: "" for k in Z}))
+Z = {**hexa(4 * s), "O": O}; Z["M"], Z["N"] = mid(Z["B"], Z["C"]), mid(Z["E"], Z["F"]); assert near(dist(Z["M"], Z["N"]), 12)
+keep(draw("p-78", "The regular hexagon with the distance 12 between opposite sides", "The distance $12$ is two apothems.", Z, given="ABCDEFA", key="MN", aux="OB OC", right="M:OB N:OE", lens="MN=12; BC=s", names={k: "" for k in Z}))
+Z = {**hexa(1.0, 0.0, (3.0, 0.0)), "O": (3.0, 0.0), "p": (0.0, -s / 2), "q": (1.0, -s / 2), "r": (1.0, 1 - s / 2), "t": (0.0, 1 - s / 2)}
+keep(draw("p-hm02", "A square and a regular hexagon with the same side s", "Both have the side $s$.", Z, given="ABCDEFA pqrtp", aux="AD BE CF", fill="pqrt", lens="EF=s; pq=s", names={k: "" for k in "ABCDEFO"}, hide="p q r t"))
+V = ngon(15, 3.0, 90); Z = {"p%d" % i: v for i, v in enumerate(V)}; Z["M"] = mid(V[7], V[8]); Z["O"] = O
+keep(draw("p-15", "A regular 15-gon with a line of symmetry through a vertex and the angle of 24 degrees at the center", "One of the $15$ lines of symmetry, and the smallest turn, $24^\\circ$.", Z, given="-".join("p%d" % i for i in range(15)) + "-p0", key="p0-M", key2="O-p3 O-p4", ang2="O:p3-p4=24°", names={"M": "", "O": ""}, hide=" ".join("p%d" % i for i in range(15)), rad=30))
+P = (1.6, 0.0); h = math.sqrt(9 - 1.6 ** 2); u, v = chord(P, 130, 3.0)
+Z = {"O": O, "P": P, "A": (1.6, h), "B": (1.6, -h), "C": u, "D": v}; Z["F"] = foot(O, u, v)
+keep(draw("c-chord", "The chord through P perpendicular to OP and another chord through P", "The chord $AB$ is perpendicular to $OP$. Any other chord through $P$ is closer to $O$.", Z, key="AB", given="OP", aux="CD OF", circ=[("O", 3, g)], right="P:OA F:OD", names={"C": "", "D": "", "F": ""}, at={"P": -30}))
+def halfch(R, d, **k): h = math.sqrt(R * R - d * d); return {"O": O, "M": (0.0, d), "A": (-h, d), "B": (h, d)}
+Z = halfch(15.0, 12.0); Z["C"] = (0.0, 15.0)
+keep(draw("p-leh7", "The circle of radius 15 with a chord 12 from the center", "The chord is $12$ from the center and $3$ from the end of the radius.", Z, given="AB OC", key="OB MB", circ=[("O", 15, g)], right="M:OB", lens="OM=12; OB=15; MB=9", names={"A": "", "B": "", "M": "", "C": ""}))
+Z = halfch(12.0, 6.0); Z["C"] = (0.0, 12.0)
+keep(draw("p-73", "The chord that bisects a radius of length 12 at a right angle", "The chord halves the radius $OC$.", Z, given="AB OC", key="OB MB", circ=[("O", 12, g)], right="M:OB", ticks="OM MC", lens="OB=12; OM=6", names={"A": "", "B": "", "M": ""}))
+Z = halfch(5 * r2, 5.0)
+keep(draw("p-18b", "A chord of length 10 at distance 5 from the center", "A right triangle with legs $5$ and $5$.", Z, given="AB OM", key="OB MB", circ=[("O", 5 * r2, g)], right="M:OB", lens="MB=5; OM=5; OB=R", names={"A": "", "B": "", "M": ""}))
+Z = {"A": (-15.0, 15.0), "B": (15.0, 15.0), "C": (15.0, -15.0), "D": (-15.0, -15.0), "O": O, "E": (-8.0, 15.0), "F": (8.0, 15.0), "M": (0.0, 15.0)}
+keep(draw("p-mbmt16", "The square with side 30 and the circle of radius 17 about its center", "The circle passes just outside the midpoint of each side.", Z, given="ABCDA", key="OF MF", aux="OM", circ=[("O", 17, "key2")], right="M:OF", lens="OF=17; OM=15", names={"M": ""}, at={"E": 70, "F": 110}))
+R, r = 3.0, 1.8; Z = {"O": O, "M": (0.0, r), "B": (math.sqrt(R * R - r * r), r), "A": (-math.sqrt(R * R - r * r), r)}
+keep(draw("p-69", "Two concentric circles with a chord of the larger one touching the smaller one", "$R^2-r^2=a^2$.", Z, given="AB", key="OB OM", circ=[("O", R, g), ("O", r, g)], right="M:OB", lens="MB=a; OB=R; OM=r", names={"A": "", "B": "", "M": ""}))
+Z = {}; cs = []; cv = []
+for i, (x, d) in enumerate(((0.0, 1.2), (5.0, 2.0), (10.8, 2.9))):
+    cs += [((x, 0.0), 1.0, g), ((x + d, 0.0), 1.0, g)]; cv += [([(x - 1, 1.0), (x + d + 1, 1.0)], "key"), ([(x - 1, -1.0), (x + d + 1, -1.0)], "key")]
+    if d == 2.0: cv.append(([(x + 1, -1.7), (x + 1, 1.7)], "key2"))
+    if d > 2:
+        al = math.asin(2 / d); m_ = (x + d / 2, 0.0)
+        for sg in (1, -1): u_ = (math.cos(al), sg * math.sin(al)); cv.append(([sub(m_, mul(u_, 1.8)), add(m_, mul(u_, 1.8))], "key2")); assert near(abs(-u_[1] * d / 2), 1)
+keep(draw("p-52", "Two equal circles overlapping, touching and apart, with their common tangents", "Two, three and four common tangents.", {"z": O}, circ=cs, curves=cv, hide="z"))
+Z = {"O": O, "A": (2.0, 0.0), "B": mul(deg(80), 2.0), "C": (3.2, 0.0), "D": mul(deg(50), 3.2)}
+keep(draw("c-arc", "Two arcs of equal length about O with different radii", "Equal lengths: $80^\\circ$ with radius $2$ and $50^\\circ$ with radius $3.2$.", Z, aux="OC OB OD", curves=[(arcp(O, 2, 0, 80), "key"), (arcp(O, 3.2, 0, 50), "key2")], names={k: "" for k in "ABCD"}))
+V = ngon(3, 2 * s, 90); cv = []; Z = dict(zip("ABC", V)); kk = ""
+for i in range(3):
+    a, b = V[i], V[(i + 1) % 3]; n = mul(perp(unit(sub(b, a))), -1); th = math.degrees(math.atan2(n[1], n[0])); Z["u%d" % i], Z["v%d" % i] = add(a, mul(n, 3)), add(b, mul(n, 3)); kk += " u%d-v%d" % (i, i); cv.append((arcp(a, 3, th - 120, th), "key"))
+keep(draw("ex-08near", "The equilateral triangle with side 6 and the region within 3 of it: three rectangles and three sectors", "Three rectangles and three sectors.", Z, given="ABCA", key=kk.strip(), aux=" ".join("%s-u%d %s-v%d" % ("ABC"[i], i, "ABC"[(i + 1) % 3], i) for i in range(3)), curves=cv, lens="BC!=6", names={k: "" for k in "ABC"}, hide=" ".join(k for k in Z if len(k) > 1)))
+def on(rad_=3.0, **k): return {"O": O, **{n: mul(deg(a), rad_) for n, a in k.items()}}
+Z = on(A=240, B=300, P=262)
+keep(draw("c-ins", "A chord AB as long as the radius with P on the smaller arc", "$P$ sees the larger arc, which has $300^\\circ$.", Z, given="OABO", key="APB", circ=[("O", 3, g)], ang="O:AB=60°"))
+Z = {"C": mul(deg(180 - 2 * math.degrees(math.asin(.6))), 3), "O": O, "A": (-3.0, 0.0), "B": (3.0, 0.0)}; assert near(dist(Z["C"], Z["A"]), 3.6)
+keep(draw("ex-07", "The right triangle with sides 3.6, 4.8 and 6 in the circle of radius 3", "The longest side is a diameter.", Z, given="ABCA", circ=[("O", 3, g)], right="C:AB", lens="AB=6; AC!=3.6; BC+=4.8", names={k: "" for k in "ABC"}, at={"O": 90}))
+Z = on(B=0, A=180, C=50)
+keep(draw("p-10b", "The diameter AB with C on the circle and the central angle COB of 50 degrees", "$\\angle CAB$ sees the arc $CB$.", Z, given="AB", key="AC", key2="OC", circ=[("O", 3, g)], ang2="O:BC=50°", ang="A:BC", at={"O": -90}))
+Z = on(B=0, A=180, C=60)
+keep(draw("p-66", "The diameter AB with C on the circle and the central angle BOC of 60 degrees", "Triangle $ABC$ has angles $30^\\circ$, $60^\\circ$ and $90^\\circ$.", Z, given="ABC", key="AC", key2="OC", circ=[("O", 3, g)], ang2="O:BC=60°", ang="A:BC=30°", right="C:AB", at={"O": -90}))
+a1, a2 = 2 * math.degrees(math.atan2(3, 4)), 2 * math.degrees(math.atan2(5, 12)); c2 = (10.4, 0.0)
+Z = {"A": (-2.5, 0.0), "B": (2.5, 0.0), "C": mul(deg(a1), 2.5), "D": add(c2, (-6.5, 0.0)), "E": add(c2, (6.5, 0.0)), "F": add(c2, mul(deg(a2), 6.5))}; assert near(dist(Z["B"], Z["C"]), 3) and near(dist(Z["E"], Z["F"]), 5)
+keep(draw("p-23", "The 3-4-5 and 5-12-13 right triangles in their circles", "The hypotenuses $5$ and $13$ are diameters.", Z, given="ABCA DEFD", circ=[(O, 2.5, "key"), (c2, 6.5, "key")], right="C:AB F:DE", lens="AB+=5; DE=13", names={k: "" for k in "ABCDEF"}))
+Z = {"C": O, "A": (3.0, 0.0), "B": mul(deg(60), 3), "D": (-3.0, 0.0)}
+keep(draw("p-56", "The equilateral triangle ABC with the circle about C through A and B and the point D opposite A", "$\\angle ACB$ is the central angle and $\\angle ADB$ the inscribed angle of the arc $AB$.", Z, given="ABC DA", key="DB", circ=[("C", 3, g)], ang="C:AB=60°", ang2="D:AB=30°", at={"C": -90}))
+Z = on(A=100, B=222, C=341)
+keep(draw("p-69a", "Triangle ABC in a circle with arcs of 122, 119 and 119 degrees", "The arcs $AB$, $BC$, $CA$ have $122^\\circ$, $119^\\circ$, $119^\\circ$.", Z, given="ABCA", aux="OA OB OC", circ=[("O", 3, g)]))
+Z = on(A=70, B=160, C=235, D=330, P=115, Q=200, R=280, S=20)
+keep(draw("p-54q", "A quadrilateral ABCD in a circle with an angle inscribed in each of the four outer arcs", "Each red angle sees the whole circle except its own arc.", Z, given="ABCDA", key2="APB BQC CRD DSA", circ=[("O", 3, g)], hide="O"))
+Z = {"A": mul(deg(210), 3), "B": mul(deg(330), 3), "P": (0.0, 3.0), "Q": (0.0, 1.2), "S": (0.0, 5.0)}
+keep(draw("c-arcs", "Points Q inside, P on and S outside a circle, all seeing the chord AB", "$\\angle AQB>\\angle APB>\\angle ASB$.", Z, given="AB", key="APB", key2="AQB", aux="ASB", circ=[(O, 3, g)], at={"P": 60, "S": 90, "Q": 90}))
+Z = on(A=200, B=310, C=35, D=95); Z["X"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(angle_at(Z["X"], Z["A"], Z["B"]), 85)
+keep(draw("p-x1", "The chords AC and BD crossing at X, with arcs of 110 and 60 degrees", "The arcs $AB$ and $CD$ have $110^\\circ$ and $60^\\circ$.", Z, given="AC BD", circ=[("O", 3, g)], curves=[(arcp(O, 3, 200, 310), "key"), (arcp(O, 3, 35, 95), "key")], ang="X:AB=85°", hide="O"))
+Z = {"O": O, "P": (17.0, 0.0)}; Z["T"] = [t for t in tangents(Z["P"], O, 8) if t[1] > 0][0]; assert near(dist(Z["P"], Z["T"]), 15)
+keep(draw("p-t15", "The tangent from P to the circle of radius 8 with OP = 17", "$OT\\perp PT$.", Z, given="OT", key="PT", aux="OP", circ=[("O", 8, g)], right="T:OP", lens="OP=17; OT=8; PT=15"))
+def tq(a, r=1.0):
+    """Quadrilateral around the unit circle with tangency points at the angles a."""
+    return [mul(deg((a[i] + a[(i + 1) % 4] + (360 if i == 3 else 0)) / 2), r / math.cos(math.radians(((a[(i + 1) % 4] + (360 if i == 3 else 0)) - a[i]) / 2))) for i in range(4)]
+q = tq([20, 118, 215, 300]); Z = dict(zip("ABCD", q)); assert near(dist(q[0], q[1]) + dist(q[2], q[3]), dist(q[1], q[2]) + dist(q[3], q[0]))
+keep(draw("p-side", "A quadrilateral ABCD with a circle touching all four sides", "Drawn with other lengths. $AB+CD=BC+DA$.", Z, given="ABCDA", circ=[(O, 1, "key")]))
+Z = {"O": O, "C": (75.0, 0.0), "T": (100.0, 0.0), "D": mul(deg(90), 75)}
+keep(draw("r-18roll", "Circle B rolling inside circle A, drawn with radius 25", "Drawn with $r=25$, when circle $B$ turns out its circumference $4$ times.", Z, circ=[("O", 100, g), ("C", 25, "key"), ("D", 25, "aux")], names={"O": "", "C": "", "D": ""}, at={"T": 0}))
+Z = on(A=195, B=345, P=70); assert near(angle_at(Z["P"], Z["A"], Z["B"]), 75)
+keep(draw("r-arc", "The inscribed angle APB of 75 degrees and the arc of 150 degrees that it sees", "The arc has twice the angle, $150^\\circ$.", Z, given="OA OB", key="APB", circ=[("O", 3, g)], curves=[(arcp(O, 3, 195, 345), "key2")], ang="P:AB=75°", ang2="O:AB=150°", at={"O": 90}))
+# ---- end of the figure pass ----
 done()

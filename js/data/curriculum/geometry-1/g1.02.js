@@ -340,7 +340,9 @@ Congruent triangles have the same shape and the same size. Chapter G1.3 keeps th
       q: String.raw`Three points have distances $AB=3$, $BC=5$ and $AC=8$. What do they look like?`,
       choices: [String.raw`$ABC$ is a long, thin triangle.`, String.raw`$B$ is on the segment $AC$.`, String.raw`There are no such points.`],
       answer: "B",
-      solution: String.raw`Since $3+5=8$, going from $A$ to $C$ through $B$ is no longer than going straight, so there is no corner at $B$ and $B$ lies on the segment $AC$. In a real triangle $AC$ would be strictly less than $AB+BC$. Points at these distances exist, but they form only a degenerate triangle.`
+      solution: String.raw`Since $3+5=8$, going from $A$ to $C$ through $B$ is no longer than going straight, so there is no corner at $B$ and $B$ lies on the segment $AC$ ({{ref:fig:c-degen}}). In a real triangle $AC$ would be strictly less than $AB+BC$. Points at these distances exist, but they form only a degenerate triangle.
+
+{{fig:c-degen}}`
     },
     "ex-iso23": {
       kind: "example", slug: "2005-amc-8-15",
@@ -362,7 +364,9 @@ In triangle $BCD$ the other sides are $17$ and $5$, so $12<BD<22$. In triangle $
     },
     "p-utah17": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-1", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Compare the longest length with the sum of the other two: $8<12$, $5<6$, $10<11$, $1<2$, but $10>9$. The lengths $3,6,10$ cannot form a triangle: choice (E).`
+      solution: String.raw`Compare the longest length with the sum of the other two: $8<12$, $5<6$, $10<11$, $1<2$, but $10>9$ ({{ref:fig:p-utah17}}). The lengths $3,6,10$ cannot form a triangle: choice (E).
+
+{{fig:p-utah17}}`
     },
     "p-ajhsme92": {
       kind: "practice", slug: "1992-ajhsme-17", answer: "B", prompt: "Enter the letter of your choice.",
@@ -446,9 +450,11 @@ The congruence does not have to be given. $D$ is the midpoint of both $BC$ and $
     "p-letters": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
       problem: String.raw`$\triangle ABC\cong\triangle DEF$, with $AB=2x+y$, $BC=11$, $DE=17$, $EF=x+y$ and $DF=3x-y$. Find $AC$.`,
-      solution: String.raw`The order of the letters gives $AB=DE$ and $BC=EF$: $2x+y=17$ and $x+y=11$. Subtract the second from the first: $x=6$, and then $y=5$. So $AC=DF=3\cdot6-5=13$.
+      solution: String.raw`The order of the letters gives $AB=DE$ and $BC=EF$: $2x+y=17$ and $x+y=11$ ({{ref:fig:p-letters}}). Subtract the second from the first: $x=6$, and then $y=5$. So $AC=DF=3\cdot6-5=13$.
 
-The sides $17$, $11$, $13$ do satisfy the triangle inequality, so the triangles exist.`
+The sides $17$, $11$, $13$ do satisfy the triangle inequality, so the triangles exist.
+
+{{fig:p-letters}}`
     },
     "p-river": {
       kind: "practice", proof: true,
@@ -464,20 +470,24 @@ The equal side $MA$ is between the two equal angles of the first triangle, and $
       q: String.raw`In triangle $ABC$ the bisector of $\angle A$ is perpendicular to $BC$. What must be true?`,
       choices: [String.raw`$AB=AC$`, String.raw`$\angle A=90^\circ$`, String.raw`$ABC$ is equilateral.`],
       answer: "A",
-      solution: String.raw`Let the bisector meet $BC$ at $D$. Triangles $ABD$ and $ACD$ have equal angles at $A$, a shared side $AD$ and right angles at $D$. ASA gives $AB=AC$. Any isosceles triangle has this property, whatever $\angle A$ is, so (B) and (C) need not be true.
+      solution: String.raw`Let the bisector meet $BC$ at $D$ ({{ref:fig:c-perp}}). Triangles $ABD$ and $ACD$ have equal angles at $A$, a shared side $AD$ and right angles at $D$. ASA gives $AB=AC$. Any isosceles triangle has this property, whatever $\angle A$ is, so (B) and (C) need not be true.
 
-In fact any segment from $A$ that does two of the three jobs (bisector, median, altitude) makes the triangle isosceles. The pair bisector and median needs a new idea, and it comes back in Section G1.2.5.`
+In fact any segment from $A$ that does two of the three jobs (bisector, median, altitude) makes the triangle isosceles. The pair bisector and median needs a new idea, and it comes back in Section G1.2.5.
+
+{{fig:c-perp}}`
     },
     "ex-cases": {
       kind: "example", slug: "2009-amc-8-19",
       title: "Which angles are the equal ones?",
-      solution: String.raw`An isosceles triangle has two equal angles, but the problem does not say which. Among the angles $70^\circ$, $x^\circ$ and the third one, either of three pairs can be equal.
+      solution: String.raw`An isosceles triangle has two equal angles, but the problem does not say which ({{ref:fig:ex-cases}}). Among the angles $70^\circ$, $x^\circ$ and the third one, either of three pairs can be equal.
 
 - The $70^\circ$ and $x^\circ$ angles are equal: $x=70$.
 - The $70^\circ$ angle and the third are equal: $x=180-140=40$.
 - The $x^\circ$ angle and the third are equal: $x=\frac12(180-70)=55$.
 
-The sum is $70+40+55=165$, choice (D). Listing the pairs, not the pictures, makes sure that no case is lost.`
+The sum is $70+40+55=165$, choice (D). Listing the pairs, not the pictures, makes sure that no case is lost.
+
+{{fig:ex-cases}}`
     },
     "ex-umd07": {
       kind: "example", slug: "2007-umd-hsmc-part-i-21",
@@ -506,7 +516,9 @@ Triangle $CRT$ turned out to be isosceles too, with $TC=TR$.`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-1", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A triangle has $3$ altitudes, $3$ medians and $3$ bisectors, nine in all. From the vertex between the equal sides, the three coincide ({{ref:thm-iso}}), so they count once. From each of the other two vertices they are three different lines, for if two of them coincided, the triangle would be isosceles with that vertex as well, and then equilateral. The total is $1+3+3=7$, choice (B).`
+      solution: String.raw`A triangle has $3$ altitudes, $3$ medians and $3$ bisectors, nine in all ({{ref:fig:p-ahsme57}}). From the vertex between the equal sides, the three coincide ({{ref:thm-iso}}), so they count once. From each of the other two vertices they are three different lines, for if two of them coincided, the triangle would be isosceles with that vertex as well, and then equilateral. The total is $1+3+3=7$, choice (B).
+
+{{fig:p-ahsme57}}`
     },
     "p-ahsme93": {
       kind: "practice", slug: "1993-ahsme-2", answer: "D", prompt: "Enter the letter of your choice.",
@@ -571,7 +583,9 @@ A bisector with a perpendicular to it always hides an isosceles triangle.`
     "p-median": {
       kind: "practice", answer: "4", prompt: "Enter a number.",
       problem: String.raw`In triangle $ABC$, $AB=5$ and $AC=9$, and $M$ is the midpoint of $BC$. How many integers can be the length of $AM$?`,
-      solution: String.raw`Double the median, as in {{ref:ex-double}}. There is a triangle with sides $5$, $9$ and $2AM$, so $4<2AM<14$ and $2<AM<7$. In the other direction, for any value in this range the triangle $ACD$ with sides $9$, $5$ and $2AM$ exists, and $B$ is found from $D$ by going back through the midpoint of $AD$. So $AM$ can be $3$, $4$, $5$ or $6$: four integers.`
+      solution: String.raw`Double the median, as in {{ref:ex-double}} ({{ref:fig:p-median}}). There is a triangle with sides $5$, $9$ and $2AM$, so $4<2AM<14$ and $2<AM<7$. In the other direction, for any value in this range the triangle $ACD$ with sides $9$, $5$ and $2AM$ exists, and $B$ is found from $D$ by going back through the midpoint of $AD$. So $AM$ can be $3$, $4$, $5$ or $6$: four integers.
+
+{{fig:p-median}}`
     },
     "p-dart": {
       kind: "practice", slug: "2007-amc-10a-8", answer: "D", prompt: "Enter the letter of your choice.",

@@ -477,7 +477,9 @@ So far every point was found by a drawing. Chapter G1.8 gives points names made 
       q: String.raw`A person walks along the edge of a park with five corners and comes back to the start, facing the same way. By how much has the person turned in total, if the park has no corner pointing inward?`,
       choices: [String.raw`$180^\circ$`, String.raw`$540^\circ$`, String.raw`$360^\circ$`, String.raw`It depends on the shape of the park.`],
       answer: "C",
-      solution: String.raw`Facing the same way again after one round means one full turn, $360^\circ$. It does not matter how many corners there are, or how sharp they are.`
+      solution: String.raw`Facing the same way again after one round means one full turn, $360^\circ$ ({{ref:fig:c-open}}). It does not matter how many corners there are, or how sharp they are.
+
+{{fig:c-open}}`
     },
     "c-turn": {
       kind: "checkpoint",
@@ -513,7 +515,9 @@ The large triangle gives $4$ pieces, and the hexagon gives $6$. So the areas are
     },
     "p-col8": {
       kind: "practice", slug: "2011-columbus-state-tournament-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The exterior angle is $\frac{360^\circ}8=45^\circ$, so the interior angle is $135^\circ$, choice (D).`
+      solution: String.raw`The exterior angle is $\frac{360^\circ}8=45^\circ$, so the interior angle is $135^\circ$, choice (D) ({{ref:fig:p-col8}}).
+
+{{fig:p-col8}}`
     },
     "p-pu10": {
       kind: "practice", slug: "2010-pumac-division-b-geometry-1", answer: "14", prompt: "Enter a number.",
@@ -533,15 +537,21 @@ So $EC$ equals the other sides, and triangle $CDE$ is equilateral. The angle at 
     },
     "p-54h": {
       kind: "practice", slug: "1954-ahsme-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The side of the hexagon equals the radius, $10$. The area is $\frac{3\sqrt3}2\cdot100=150\sqrt3$, choice (A).`
+      solution: String.raw`The side of the hexagon equals the radius, $10$ ({{ref:fig:p-54h}}). The area is $\frac{3\sqrt3}2\cdot100=150\sqrt3$, choice (A).
+
+{{fig:p-54h}}`
     },
     "p-78": {
       kind: "practice", slug: "1978-ahsme-7", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The distance between opposite sides is two apothems, $2\cdot\frac{\sqrt3}2s=s\sqrt3$. So $s=\frac{12}{\sqrt3}=4\sqrt3$, choice (E).`
+      solution: String.raw`The distance between opposite sides is two apothems, $2\cdot\frac{\sqrt3}2s=s\sqrt3$ ({{ref:fig:p-78}}). So $s=\frac{12}{\sqrt3}=4\sqrt3$, choice (E).
+
+{{fig:p-78}}`
     },
     "p-hm02": {
       kind: "practice", slug: "2002-hmmt-february-geometry-3", answer: "9/2", prompt: "Enter a fraction.",
-      solution: String.raw`The square gives $s^2=\sqrt3$. The hexagon has area $\frac{3\sqrt3}2s^2=\frac{3\sqrt3}2\cdot\sqrt3=\frac92$.`
+      solution: String.raw`The square gives $s^2=\sqrt3$ ({{ref:fig:p-hm02}}). The hexagon has area $\frac{3\sqrt3}2s^2=\frac{3\sqrt3}2\cdot\sqrt3=\frac92$.
+
+{{fig:p-hm02}}`
     },
     "p-leh08": {
       kind: "practice", slug: "2008-lehigh-math-contest-15", answer: "1/2", prompt: "Enter a fraction.",
@@ -553,7 +563,9 @@ The side $AC$ is a diagonal of its rhombus and halves it. So triangle $ACE$ take
     },
     "p-15": {
       kind: "practice", slug: "2015-amc-12b-7", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each line of symmetry goes through one vertex and the midpoint of the opposite side, because $15$ is odd. So $L=15$. The smallest turn moves every vertex to the next one, so $R=\frac{360}{15}=24$. The sum is $39$, choice (D).`
+      solution: String.raw`Each line of symmetry goes through one vertex and the midpoint of the opposite side, because $15$ is odd ({{ref:fig:p-15}}). So $L=15$. The smallest turn moves every vertex to the next one, so $R=\frac{360}{15}=24$. The sum is $39$, choice (D).
+
+{{fig:p-15}}`
     },
     "p-star": {
       kind: "practice", slug: "1952-ahsme-21", answer: "B", prompt: "Enter the letter of your choice.",
@@ -610,7 +622,9 @@ choice (A).`
       q: String.raw`$P$ is a point inside a circle with center $O$, and $P\ne O$. Which chord through $P$ is the shortest?`,
       choices: [String.raw`the diameter through $P$`, String.raw`the chord perpendicular to $OP$`, String.raw`All chords through $P$ have the same length.`, String.raw`There is no shortest one.`],
       answer: "B",
-      solution: String.raw`For any chord through $P$, the distance from $O$ is at most $OP$, because the perpendicular is the shortest way to the line. A chord is shortest when its distance from $O$ is largest, and that happens when $OP$ itself is perpendicular to it.`
+      solution: String.raw`For any chord through $P$, the distance from $O$ is at most $OP$, because the perpendicular is the shortest way to the line ({{ref:fig:c-chord}}). A chord is shortest when its distance from $O$ is largest, and that happens when $OP$ itself is perpendicular to it.
+
+{{fig:c-chord}}`
     },
     "ex-leh40": {
       kind: "example", slug: "2005-lehigh-math-contest-40",
@@ -649,19 +663,27 @@ and $m+n=69$, choice (D).`
     },
     "p-leh7": {
       kind: "practice", slug: "2011-lehigh-math-contest-7", answer: "18", prompt: "Enter a number.",
-      solution: String.raw`The radius is $15$, and the chord is at distance $15-3=12$ from the center. Half of the chord is $\sqrt{225-144}=9$, so the chord is $18$.`
+      solution: String.raw`The radius is $15$, and the chord is at distance $15-3=12$ from the center ({{ref:fig:p-leh7}}). Half of the chord is $\sqrt{225-144}=9$, so the chord is $18$.
+
+{{fig:p-leh7}}`
     },
     "p-73": {
       kind: "practice", slug: "1973-ahsme-1", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The chord is at distance $6$ from the center. Half of it is $\sqrt{144-36}=6\sqrt3$, and the chord is $12\sqrt3$, choice (D).`
+      solution: String.raw`The chord is at distance $6$ from the center ({{ref:fig:p-73}}). Half of it is $\sqrt{144-36}=6\sqrt3$, and the chord is $12\sqrt3$, choice (D).
+
+{{fig:p-73}}`
     },
     "p-18b": {
       kind: "practice", slug: "2018-amc-12b-4", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Half of the chord is $5$ and the distance is $5$, so $R^2=25+25=50$ and the area is $50\pi$, choice (B).`
+      solution: String.raw`Half of the chord is $5$ and the distance is $5$, so $R^2=25+25=50$ and the area is $50\pi$, choice (B) ({{ref:fig:p-18b}}).
+
+{{fig:p-18b}}`
     },
     "p-mbmt16": {
       kind: "practice", slug: "2016-mbmt-upper-geometry-1", answer: "16", prompt: "Enter a number.",
-      solution: String.raw`The radius is $17$, and the center is $15$ from side $AB$. Half of $EF$ is $\sqrt{289-225}=8$, so $EF=16$.`
+      solution: String.raw`The radius is $17$, and the center is $15$ from side $AB$ ({{ref:fig:p-mbmt16}}). Half of $EF$ is $\sqrt{289-225}=8$, so $EF=16$.
+
+{{fig:p-mbmt16}}`
     },
     "p-8ann": {
       kind: "practice", slug: "2010-amc-8-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -675,7 +697,9 @@ An annulus is known as soon as we know a chord of the outer circle that touches 
     },
     "p-69": {
       kind: "practice", slug: "1969-ahsme-6", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If half of the chord is $a$, the ring has area $\pi(R^2-r^2)=\pi a^2$. So $a^2=\frac{25}2$ and $a=\frac5{\sqrt2}$. The chord is $2a=5\sqrt2$, choice (C).`
+      solution: String.raw`If half of the chord is $a$, the ring has area $\pi(R^2-r^2)=\pi a^2$ ({{ref:fig:p-69}}). So $a^2=\frac{25}2$ and $a=\frac5{\sqrt2}$. The chord is $2a=5\sqrt2$, choice (C).
+
+{{fig:p-69}}`
     },
     "p-08sag": {
       kind: "practice", slug: "2008-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -712,7 +736,9 @@ Let the inner half be $x$, so the outer half is $2x$, and let $d$ be the distanc
     },
     "p-52": {
       kind: "practice", slug: "1952-ahsme-8", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Move the circles apart, starting from overlapping. Overlapping circles have $2$ common tangents, circles touching from outside have $3$, and separate circles have $4$. Equal circles can never touch from inside, and that is the only position with exactly $1$. The answer is (A).`
+      solution: String.raw`Move the circles apart, starting from overlapping ({{ref:fig:p-52}}). Overlapping circles have $2$ common tangents, circles touching from outside have $3$, and separate circles have $4$. Equal circles can never touch from inside, and that is the only position with exactly $1$. The answer is (A).
+
+{{fig:p-52}}`
     },
     "p-53": {
       kind: "practice", slug: "1953-ahsme-42", answer: "E", prompt: "Enter the letter of your choice.",
@@ -777,7 +803,9 @@ By the {{ref:thm-chord}}, $M$ and $N$ are midpoints, so $AM=CN$. Right triangles
       q: String.raw`Two arcs have equal lengths but belong to circles with different radii. Which statement is true?`,
       choices: [String.raw`Their central angles are equal.`, String.raw`Their chords are equal.`, String.raw`The sectors have equal areas.`, String.raw`The arc of the larger circle has the smaller central angle.`],
       answer: "D",
-      solution: String.raw`Arc length is proportional to angle times radius. Equal lengths with a larger radius need a smaller angle. The sector area is $\frac12r$ times the arc, so the areas differ as well.`
+      solution: String.raw`Arc length is proportional to angle times radius ({{ref:fig:c-arc}}). Equal lengths with a larger radius need a smaller angle. The sector area is $\frac12r$ times the arc, so the areas differ as well.
+
+{{fig:c-arc}}`
     },
     "ex-segm": {
       kind: "example", slug: "2015-mbmt-upper-geometry-5",
@@ -800,7 +828,9 @@ So $45a=30b$ and $\frac ab=\frac23$. The areas are in the ratio $\left(\frac23\r
     "ex-08near": {
       kind: "example", slug: "2008-amc-10a-17",
       title: "A band around a triangle",
-      solution: String.raw`The perimeter is $18$, and $r=3$. The three rectangles have the total area $18\cdot3=54$. The three sectors have $120^\circ$ each, and they make a full disk with area $9\pi$. The region has area $54+9\pi$, choice (B).`
+      solution: String.raw`The perimeter is $18$, and $r=3$ ({{ref:fig:ex-08near}}). The three rectangles have the total area $18\cdot3=54$. The three sectors have $120^\circ$ each, and they make a full disk with area $9\pi$. The region has area $54+9\pi$, choice (B).
+
+{{fig:ex-08near}}`
     },
     "p-10": {
       kind: "practice", slug: "2010-amc-10a-5", answer: "E", prompt: "Enter the letter of your choice.",
@@ -916,7 +946,9 @@ So $r=1-\pi+\sqrt{1+\pi^2}$, choice (B).`
       q: String.raw`A chord $AB$ of a circle is as long as the radius. A point $P$ of the circle lies on the smaller arc $AB$. How large is $\angle APB$?`,
       choices: [String.raw`$30^\circ$`, String.raw`$150^\circ$`, String.raw`$60^\circ$`, String.raw`$120^\circ$`],
       answer: "B",
-      solution: String.raw`Triangle $OAB$ is equilateral, so the smaller arc has $60^\circ$. But $P$ lies on that arc, so it sees the other one, with $300^\circ$. The angle is $150^\circ$.`
+      solution: String.raw`Triangle $OAB$ is equilateral, so the smaller arc has $60^\circ$ ({{ref:fig:c-ins}}). But $P$ lies on that arc, so it sees the other one, with $300^\circ$. The angle is $150^\circ$.
+
+{{fig:c-ins}}`
     },
     "ex-25o": {
       kind: "example", slug: "2025-amc-10b-5",
@@ -941,15 +973,19 @@ The angle sees the arc from $10$ to $12$. Two hours are $\frac2{12}$ of the circ
     "ex-07": {
       kind: "example", slug: "2007-amc-10a-14",
       title: "A right angle gives a diameter",
-      solution: String.raw`A triangle with sides in the ratio $3:4:5$ has a right angle. The angle $90^\circ$ sees an arc of $180^\circ$, so the longest side is a diameter, $6$.
+      solution: String.raw`A triangle with sides in the ratio $3:4:5$ has a right angle ({{ref:fig:ex-07}}). The angle $90^\circ$ sees an arc of $180^\circ$, so the longest side is a diameter, $6$.
 
 The other sides are $\frac35\cdot6=3.6$ and $\frac45\cdot6=4.8$, and the area is $\frac12\cdot3.6\cdot4.8=8.64$, choice (A).
 
-Thales' theorem is used backward here. We already met this direction in Section G1.6.1.`
+Thales' theorem is used backward here. We already met this direction in Section G1.6.1.
+
+{{fig:ex-07}}`
     },
     "p-10b": {
       kind: "practice", slug: "2010-amc-10b-6", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The angle $CAB$ sees the arc $CB$, whose central angle is $50^\circ$. So it is $25^\circ$, choice (B).`
+      solution: String.raw`The angle $CAB$ sees the arc $CB$, whose central angle is $50^\circ$ ({{ref:fig:p-10b}}). So it is $25^\circ$, choice (B).
+
+{{fig:p-10b}}`
     },
     "p-fermat24": {
       kind: "practice", slug: "2024-fermat-contest-9", answer: "D", prompt: "Enter the letter of your choice.",
@@ -957,11 +993,15 @@ Thales' theorem is used backward here. We already met this direction in Section 
     },
     "p-66": {
       kind: "practice", slug: "1966-ahsme-6", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\angle BAC=\frac12\cdot60^\circ=30^\circ$, and $\angle ACB=90^\circ$ by Thales' theorem. So $ABC$ is a $30$-$60$-$90$ triangle with hypotenuse $5$, and the longer leg is $AC=\frac{5\sqrt3}2$, choice (C).`
+      solution: String.raw`$\angle BAC=\frac12\cdot60^\circ=30^\circ$, and $\angle ACB=90^\circ$ by Thales' theorem ({{ref:fig:p-66}}). So $ABC$ is a $30$-$60$-$90$ triangle with hypotenuse $5$, and the longer leg is $AC=\frac{5\sqrt3}2$, choice (C).
+
+{{fig:p-66}}`
     },
     "p-23": {
       kind: "practice", slug: "2023-amc-10b-3", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In a right triangle the hypotenuse is a diameter. So the diameters are $5$ and $13$, and the areas are in the ratio $\frac{25}{169}$, choice (D).`
+      solution: String.raw`In a right triangle the hypotenuse is a diameter ({{ref:fig:p-23}}). So the diameters are $5$ and $13$, and the areas are in the ratio $\frac{25}{169}$, choice (D).
+
+{{fig:p-23}}`
     },
     "p-13": {
       kind: "practice", slug: "2013-amc-10b-7", answer: "B", prompt: "Enter the letter of your choice.",
@@ -977,7 +1017,9 @@ The angles are $30^\circ$, $60^\circ$ and $90^\circ$, and the hypotenuse is $2$.
     },
     "p-56": {
       kind: "practice", slug: "1956-ahsme-10", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$C$ is the center, so $\angle ACB=60^\circ$ is the central angle of the arc $AB$. The point $D$ is on the circle and sees this arc, so $\angle ADB=30^\circ$, choice (B).`
+      solution: String.raw`$C$ is the center, so $\angle ACB=60^\circ$ is the central angle of the arc $AB$ ({{ref:fig:p-56}}). The point $D$ is on the circle and sees this arc, so $\angle ADB=30^\circ$, choice (B).
+
+{{fig:p-56}}`
     },
     "p-58": {
       kind: "practice", slug: "1958-ahsme-21", answer: "E", prompt: "Enter the letter of your choice.",
@@ -999,7 +1041,9 @@ $\angle ACE$ sees the arc $AE$, so it is $36^\circ$, choice (C).`
     },
     "p-69a": {
       kind: "practice", slug: "1969-ahsme-8", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The three arcs make the full circle: $6x+78=360$, so $x=47$. The arcs are $122^\circ$, $119^\circ$ and $119^\circ$. The angles of the triangle are half of them, $61^\circ$, $59.5^\circ$ and $59.5^\circ$. The answer is (D).`
+      solution: String.raw`The three arcs make the full circle: $6x+78=360$, so $x=47$ ({{ref:fig:p-69a}}). The arcs are $122^\circ$, $119^\circ$ and $119^\circ$. The angles of the triangle are half of them, $61^\circ$, $59.5^\circ$ and $59.5^\circ$. The answer is (D).
+
+{{fig:p-69a}}`
     },
     "p-83": {
       kind: "practice", slug: "1983-ahsme-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1011,8 +1055,10 @@ So $AE$ is the altitude of an equilateral triangle with side $2$, and its length
     },
     "p-54q": {
       kind: "practice", slug: "2011-lehigh-math-contest-17", answer: "540", prompt: "Enter a number of degrees.",
-      solution: String.raw`Let the four arcs be $a$, $b$, $c$, $d$, with sum $360^\circ$. An angle inscribed in the arc $a$ sees the rest of the circle, so it is $\frac12(360^\circ-a)$. The sum of all four is
-$$\tfrac12(4\cdot360^\circ-360^\circ)=540^\circ.$$`
+      solution: String.raw`Let the four arcs be $a$, $b$, $c$, $d$, with sum $360^\circ$ ({{ref:fig:p-54q}}). An angle inscribed in the arc $a$ sees the rest of the circle, so it is $\frac12(360^\circ-a)$. The sum of all four is
+$$\tfrac12(4\cdot360^\circ-360^\circ)=540^\circ.$$
+
+{{fig:p-54q}}`
     },
     "p-52k": {
       kind: "practice", slug: "1952-ahsme-29", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1050,7 +1096,9 @@ So every trapezoid with its vertices on a circle is isosceles.`
       q: String.raw`Points $P$, $Q$ and $S$ see the same chord $AB$ of a circle. $P$ is on the circle, $Q$ is inside it and $S$ is outside it, all on the same side of $AB$. How do the angles compare?`,
       choices: [String.raw`$\angle ASB<\angle APB<\angle AQB$`, String.raw`$\angle AQB<\angle APB<\angle ASB$`, String.raw`All three are equal.`, String.raw`It depends on how long $AB$ is.`],
       answer: "A",
-      solution: String.raw`At $P$ the angle is half of the arc $AB$ below the chord. Inside, another arc is added before halving. Outside, an arc is subtracted. So the angle is largest inside and smallest outside. If a point moves from outside through the circle to its center, the angle grows all the way.`
+      solution: String.raw`At $P$ the angle is half of the arc $AB$ below the chord ({{ref:fig:c-arcs}}). Inside, another arc is added before halving. Outside, an arc is subtracted. So the angle is largest inside and smallest outside. If a point moves from outside through the circle to its center, the angle grows all the way.
+
+{{fig:c-arcs}}`
     },
     "ex-77": {
       kind: "example", slug: "1977-ahsme-9",
@@ -1079,7 +1127,9 @@ The radius is $9$ or $4.5$. The chord $AB=r\sqrt3$ is different in the two cases
     "p-x1": {
       kind: "practice", answer: "85", prompt: "Enter a number of degrees.",
       problem: String.raw`Chords $AC$ and $BD$ of a circle cross at $X$. The arc $AB$, not containing $C$, has $110^\circ$, and the arc $CD$, not containing $A$, has $60^\circ$. Find $\angle AXB$ in degrees.`,
-      solution: String.raw`The angle is half the sum of its two arcs: $\frac12(110^\circ+60^\circ)=85^\circ$.`
+      solution: String.raw`The angle is half the sum of its two arcs: $\frac12(110^\circ+60^\circ)=85^\circ$ ({{ref:fig:p-x1}}).
+
+{{fig:p-x1}}`
     },
     "p-nine": {
       kind: "practice", answer: "60", prompt: "Enter a number of degrees.",
@@ -1169,12 +1219,16 @@ The opposite sums are both $40+25$. The circle does exist: the bisector of angle
     "p-t15": {
       kind: "practice", answer: "15", prompt: "Enter a number.",
       problem: String.raw`A point $P$ is $17$ from the center of a circle with radius $8$. How long is a tangent segment from $P$?`,
-      solution: String.raw`$\sqrt{17^2-8^2}=\sqrt{225}=15$.`
+      solution: String.raw`$\sqrt{17^2-8^2}=\sqrt{225}=15$ ({{ref:fig:p-t15}}).
+
+{{fig:p-t15}}`
     },
     "p-side": {
       kind: "practice", answer: "9", prompt: "Enter a number.",
       problem: String.raw`A circle touches all four sides of a convex quadrilateral $ABCD$ with $AB=7$, $BC=10$ and $CD=12$. Find $DA$.`,
-      solution: String.raw`$AB+CD=19$, so $DA=19-10=9$.`
+      solution: String.raw`$AB+CD=19$, so $DA=19-10=9$ ({{ref:fig:p-side}}).
+
+{{fig:p-side}}`
     },
     "p-08s": {
       kind: "practice", slug: "2008-amc-10a-16", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1267,9 +1321,11 @@ So $OO'$ is perpendicular to $AB$, with length $\frac12(AA'+BB')=\frac12(AG+GB)=
     },
     "r-18roll": {
       kind: "practice", slug: "2009-amc-10a-19", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`When the circle $B$ rolls once around, the contact point travels along the circumference $200\pi$. The same points touch again at the end if circle $B$ has used its own circumference $2\pi r$ a whole number of times. So $\frac{200\pi}{2\pi r}=\frac{100}r$ must be a whole number.
+      solution: String.raw`When the circle $B$ rolls once around, the contact point travels along the circumference $200\pi$ ({{ref:fig:r-18roll}}). The same points touch again at the end if circle $B$ has used its own circumference $2\pi r$ a whole number of times. So $\frac{200\pi}{2\pi r}=\frac{100}r$ must be a whole number.
 
-$100$ has nine divisors: $1,2,4,5,10,20,25,50,100$. Without $100$ itself there are $8$, choice (B).`
+$100$ has nine divisors: $1,2,4,5,10,20,25,50,100$. Without $100$ itself there are $8$, choice (B).
+
+{{fig:r-18roll}}`
     },
     "r-hm99": {
       kind: "practice", slug: "1999-hmmt-february-geometry-2", answer: "sqrt(2)", prompt: "Enter an exact value.",
@@ -1298,7 +1354,9 @@ The line $OR$ makes $180^\circ-135^\circ=45^\circ$ with the extension of $HO$. L
     "r-arc": {
       kind: "practice", answer: "24pi", prompt: "Enter an exact value.",
       problem: String.raw`An angle $APB$ of $75^\circ$ is inscribed in a circle, and the arc $AB$ away from $P$ has length $10\pi$. Find the circumference of the circle.`,
-      solution: String.raw`The arc has $150^\circ$, which is $\frac5{12}$ of the circle. So the circumference is $\frac{12}5\cdot10\pi=24\pi$.`
+      solution: String.raw`The arc has $150^\circ$, which is $\frac5{12}$ of the circle ({{ref:fig:r-arc}}). So the circumference is $\frac{12}5\cdot10\pi=24\pi$.
+
+{{fig:r-arc}}`
     },
     "r-circ": {
       kind: "practice", slug: "1954-ahsme-13", answer: "B", prompt: "Enter the letter of your choice.",

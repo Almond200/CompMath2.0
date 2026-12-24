@@ -487,14 +487,18 @@ Chapter G1.9, the last chapter of the book, goes into space: prisms, pyramids, c
       q: String.raw`From an old oak you walk $30$ steps east, then $40$ steps north, and dig. How far from the oak is the hole, in a straight line?`,
       choices: [String.raw`$35$ steps`, String.raw`$50$ steps`, String.raw`$70$ steps`, String.raw`It depends on the length of a step.`],
       answer: "B",
-      solution: String.raw`East and north make a right angle, so the distance is $\sqrt{30^2+40^2}=50$ steps. The two numbers $30$ and $40$ are the coordinates of the hole, with the oak as origin.`
+      solution: String.raw`East and north make a right angle, so the distance is $\sqrt{30^2+40^2}=50$ steps ({{ref:fig:c-open}}). The two numbers $30$ and $40$ are the coordinates of the hole, with the oak as origin.
+
+{{fig:c-open}}`
     },
     "c-dist": {
       kind: "checkpoint",
       q: String.raw`$M$ is the midpoint of the segment from $(2,-3)$ to $B$, and $M=(5,1)$. What is $B$?`,
       choices: [String.raw`$\left(\frac72,-1\right)$`, String.raw`$(3,4)$`, String.raw`$(7,-2)$`, String.raw`$(8,5)$`],
       answer: "D",
-      solution: String.raw`From $(2,-3)$ to $M$ we go $3$ to the right and $4$ up. The same step from $M$ leads to $(8,5)$. The choice $\left(\frac72,-1\right)$ is the midpoint of the two given points.`
+      solution: String.raw`From $(2,-3)$ to $M$ we go $3$ to the right and $4$ up ({{ref:fig:c-dist}}). The same step from $M$ leads to $(8,5)$. The choice $\left(\frac72,-1\right)$ is the midpoint of the two given points.
+
+{{fig:c-dist}}`
     },
     "ex-17b": {
       kind: "example", slug: "2017-amc-10b-8",
@@ -529,11 +533,15 @@ So the next points are $\left(\frac{\sqrt2}2,1+\frac{\sqrt2}2\right)$ and then $
     },
     "p-car": {
       kind: "practice", slug: "2017-mbmt-lower-geometry-4", answer: "(2,3)", prompt: "Enter the point in the form $(x,y)$.",
-      solution: String.raw`The first stop is halfway from the origin to $(8,12)$, at $(4,6)$. The second is halfway back, at $(2,3)$.`
+      solution: String.raw`The first stop is halfway from the origin to $(8,12)$, at $(4,6)$ ({{ref:fig:p-car}}). The second is halfway back, at $(2,3)$.
+
+{{fig:p-car}}`
     },
     "p-22": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-3", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The rabbit runs $8+15=23$, and the terrapin runs $\sqrt{64+225}=17$. The difference is $6$, choice (D).`
+      solution: String.raw`The rabbit runs $8+15=23$, and the terrapin runs $\sqrt{64+225}=17$ ({{ref:fig:p-22}}). The difference is $6$, choice (D).
+
+{{fig:p-22}}`
     },
     "p-amc": {
       kind: "practice", slug: "2020-amc-12a-2", answer: "C", prompt: "Enter the letter of your choice.",
@@ -541,30 +549,40 @@ So the next points are $\left(\frac{\sqrt2}2,1+\frac{\sqrt2}2\right)$ and then $
     },
     "p-15": {
       kind: "practice", slug: "2015-bmmt-individual-9", answer: "7", prompt: "Enter a number.",
-      solution: String.raw`The given points are $\sqrt8$ apart. The third vertex is $(x,0)$, and it is at least $4$ from both given points, so neither of its distances equals $\sqrt8$. So it is equally far from both:
+      solution: String.raw`The given points are $\sqrt8$ apart ({{ref:fig:p-15}}). The third vertex is $(x,0)$, and it is at least $4$ from both given points, so neither of its distances equals $\sqrt8$. So it is equally far from both:
 $$(x-1)^2+16=(x-3)^2+36.$$
-This gives $4x=28$ and $x=7$.`
+This gives $4x=28$ and $x=7$.
+
+{{fig:p-15}}`
     },
     "p-20": {
       kind: "practice", slug: "2020-hmmt-november-general-1", answer: "4018", prompt: "Enter a number.",
-      solution: String.raw`Let the other endpoint be $(t,t)$. The midpoint has height $\frac t2=11$, so $t=22$. Then $\frac{a+22}2=2020$ and $a=4018$.`
+      solution: String.raw`Let the other endpoint be $(t,t)$ ({{ref:fig:p-20}}). The midpoint has height $\frac t2=11$, so $t=22$. Then $\frac{a+22}2=2020$ and $a=4018$.
+
+{{fig:p-20}}`
     },
     "p-61": {
       kind: "practice", slug: "1961-ahsme-23", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put $A$ at $0$ on a number line and $B$ at $s$. Then $P$ is at $\frac25s$ and $Q$ at $\frac37s$. The difference is $\frac{15-14}{35}s=2$, so $s=70$, choice (B).`
+      solution: String.raw`Put $A$ at $0$ on a number line and $B$ at $s$ ({{ref:fig:p-61}}). Then $P$ is at $\frac25s$ and $Q$ at $\frac37s$. The difference is $\frac{15-14}{35}s=2$, so $s=70$, choice (B).
+
+{{fig:p-61}}`
     },
     "p-inside": {
       kind: "practice", answer: "6", prompt: "Enter a number.",
       problem: String.raw`The distance between $(2,k)$ and $(5,2)$ is $5$, and $k$ is positive. Find $k$.`,
-      solution: String.raw`$9+(k-2)^2=25$, so $k-2=\pm4$ and $k=6$ or $k=-2$. The positive value is $6$.`
+      solution: String.raw`$9+(k-2)^2=25$, so $k-2=\pm4$ and $k=6$ or $k=-2$ ({{ref:fig:p-inside}}). The positive value is $6$.
+
+{{fig:p-inside}}`
     },
     "p-07": {
       kind: "practice", slug: "2007-lehigh-math-contest-32", answer: "21", prompt: "Enter a number.",
-      solution: String.raw`Let the point be $(x,y)$. The $x$-part and the $y$-part can be handled separately.
+      solution: String.raw`Let the point be $(x,y)$ ({{ref:fig:p-07}}). The $x$-part and the $y$-part can be handled separately.
 
 The $x$-part is $(x+3)^2+(x+1)^2+2(x-1)^2=4x^2+4x+12=4\left(x+\frac12\right)^2+11$. The $y$-part is $(y+1)^2+y^2+(y-2)^2+(y-3)^2=4y^2-8y+14=4(y-1)^2+10$.
 
-The smallest sum is $11+10=21$, at the point $\left(-\frac12,1\right)$. This is the average of the four points.`
+The smallest sum is $11+10=21$, at the point $\left(-\frac12,1\right)$. This is the average of the four points.
+
+{{fig:p-07}}`
     },
     "p-bmt17": {
       kind: "practice", slug: "2017-bmt-geometry-2", answer: "30", prompt: "Enter a number.",
@@ -585,9 +603,11 @@ From $A$ to $C$ we go $2$ to the right and $6$ down. A perpendicular step of the
     },
     "p-69": {
       kind: "practice", slug: "1969-ahsme-28", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put the center at the origin and the diameter from $(-1,0)$ to $(1,0)$. For $P=(x,y)$ the sum is
+      solution: String.raw`Put the center at the origin and the diameter from $(-1,0)$ to $(1,0)$ ({{ref:fig:p-69}}). For $P=(x,y)$ the sum is
 $$(x+1)^2+y^2+(x-1)^2+y^2=2(x^2+y^2)+2.$$
-It is $3$ when $x^2+y^2=\frac12$. These points form a circle inside the given one, so there are infinitely many, choice (E).`
+It is $3$ when $x^2+y^2=\frac12$. These points form a circle inside the given one, so there are infinitely many, choice (E).
+
+{{fig:p-69}}`
     },
     "p-varig": {
       kind: "practice", proof: true,
@@ -605,14 +625,18 @@ because both sides are half of the sum of all four. The same holds for the $y$-c
       q: String.raw`A line has slope $\frac34$. What is the slope of a line perpendicular to it?`,
       choices: [String.raw`$-\frac34$`, String.raw`$-\frac43$`, String.raw`$\frac43$`, String.raw`$-\frac14$`],
       answer: "B",
-      solution: String.raw`$\frac34\cdot n=-1$ gives $n=-\frac43$. In steps: $4$ to the right and $3$ up becomes $3$ to the left and $4$ up.`
+      solution: String.raw`$\frac34\cdot n=-1$ gives $n=-\frac43$ ({{ref:fig:c-slope}}). In steps: $4$ to the right and $3$ up becomes $3$ to the left and $4$ up.
+
+{{fig:c-slope}}`
     },
     "ex-18": {
       kind: "example", slug: "2018-amc-12b-3",
       title: "Two lines through one point",
-      solution: String.raw`Go down from $(40,30)$ to the $x$-axis along each line. The way down is $30$.
+      solution: String.raw`Go down from $(40,30)$ to the $x$-axis along each line ({{ref:fig:ex-18}}). The way down is $30$.
 
-With slope $2$ we go $\frac{30}2=15$ to the left, and with slope $6$ we go $\frac{30}6=5$ to the left. The $x$-intercepts are $25$ and $35$, and their distance is $10$, choice (B).`
+With slope $2$ we go $\frac{30}2=15$ to the left, and with slope $6$ we go $\frac{30}6=5$ to the left. The $x$-intercepts are $25$ and $35$, and their distance is $10$, choice (B).
+
+{{fig:ex-18}}`
     },
     "ex-14": {
       kind: "example", slug: "2014-amc-10a-14",
@@ -641,15 +665,21 @@ The lines are different, so $C$ is not on the perpendicular bisector, and $CA\ne
     },
     "p-52": {
       kind: "practice", slug: "1952-ahsme-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The slope is $\frac{12-(-6)}6=3$, so the line is $y=3x-6$. Of the choices, $(3,3)$ satisfies it, choice (A). It is the midpoint of the two points.`
+      solution: String.raw`The slope is $\frac{12-(-6)}6=3$, so the line is $y=3x-6$ ({{ref:fig:p-52}}). Of the choices, $(3,3)$ satisfies it, choice (A). It is the midpoint of the two points.
+
+{{fig:p-52}}`
     },
     "p-71": {
       kind: "practice", slug: "1971-ahsme-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The slope is $\frac{8-0}{0-(-4)}=2$, so the line is $y=2x+8$. For $y=-4$ we get $x=-6$, choice (E).`
+      solution: String.raw`The slope is $\frac{8-0}{0-(-4)}=2$, so the line is $y=2x+8$ ({{ref:fig:p-71}}). For $y=-4$ we get $x=-6$, choice (E).
+
+{{fig:p-71}}`
     },
     "p-smt": {
       kind: "practice", slug: "2018-smt-general-5", answer: "11/2", prompt: "Enter a fraction.",
-      solution: String.raw`The slope is $\frac36=\frac12$. From $(4,4)$ we go $3$ to the right, so $y=4+\frac32=\frac{11}2$.`
+      solution: String.raw`The slope is $\frac36=\frac12$ ({{ref:fig:p-smt}}). From $(4,4)$ we go $3$ to the right, so $y=4+\frac32=\frac{11}2$.
+
+{{fig:p-smt}}`
     },
     "p-58": {
       kind: "practice", slug: "1958-ahsme-27", answer: "A", prompt: "Enter the letter of your choice.",
@@ -661,7 +691,9 @@ The lines are different, so $C$ is not on the perpendicular bisector, and $CA\ne
     },
     "p-68": {
       kind: "practice", slug: "1968-ahsme-3", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The given line is $y=\frac13x-\frac73$ with slope $\frac13$. The perpendicular line has slope $-3$ and goes through $(0,4)$: $y=-3x+4$, choice (A).`
+      solution: String.raw`The given line is $y=\frac13x-\frac73$ with slope $\frac13$ ({{ref:fig:p-68}}). The perpendicular line has slope $-3$ and goes through $(0,4)$: $y=-3x+4$, choice (A).
+
+{{fig:p-68}}`
     },
     "p-637": {
       kind: "practice", slug: "1963-ahsme-7", answer: "A", prompt: "Enter the letter of your choice.",
@@ -669,21 +701,29 @@ The lines are different, so $C$ is not on the perpendicular bisector, and $CA\ne
     },
     "p-06": {
       kind: "practice", slug: "2006-amc-10b-12", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point $(1,2)$ is on both lines. So $1=\frac12+a$ and $2=\frac14+b$. The sum is $\frac12+\frac74=\frac94$, choice (E).`
+      solution: String.raw`The point $(1,2)$ is on both lines ({{ref:fig:p-06}}). So $1=\frac12+a$ and $2=\frac14+b$. The sum is $\frac12+\frac74=\frac94$, choice (E).
+
+{{fig:p-06}}`
     },
     "p-04": {
       kind: "practice", slug: "2004-amc-12a-12", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Line $AC$ goes from $(0,9)$ to $(2,8)$, so it is $y=9-\frac12x$. It meets $y=x$ at $A'=(6,6)$. Line $BC$ is $y=12-2x$, and it meets $y=x$ at $B'=(4,4)$. So $A'B'=2\sqrt2$, choice (B).`
+      solution: String.raw`Line $AC$ goes from $(0,9)$ to $(2,8)$, so it is $y=9-\frac12x$ ({{ref:fig:p-04}}). It meets $y=x$ at $A'=(6,6)$. Line $BC$ is $y=12-2x$, and it meets $y=x$ at $B'=(4,4)$. So $A'B'=2\sqrt2$, choice (B).
+
+{{fig:p-04}}`
     },
     "p-60": {
       kind: "practice", slug: "1960-ahsme-30", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A point equally far from both axes has $y=x$ or $y=-x$. The first gives $8x=15$, so $\left(\frac{15}8,\frac{15}8\right)$ in quadrant I. The second gives $-2x=15$, so $(-7.5,7.5)$ in quadrant II. There are no others, choice (C).`
+      solution: String.raw`A point equally far from both axes has $y=x$ or $y=-x$ ({{ref:fig:p-60}}). The first gives $8x=15$, so $\left(\frac{15}8,\frac{15}8\right)$ in quadrant I. The second gives $-2x=15$, so $(-7.5,7.5)$ in quadrant II. There are no others, choice (C).
+
+{{fig:p-60}}`
     },
     "p-19": {
       kind: "practice", slug: "2019-amc-10b-4", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $b=a+d$ and $c=a+2d$. The equation $ax+(a+d)y=a+2d$ becomes
+      solution: String.raw`Let $b=a+d$ and $c=a+2d$ ({{ref:fig:p-19}}). The equation $ax+(a+d)y=a+2d$ becomes
 $$a(x+y-1)+d(y-2)=0.$$
-It holds for all $a$ and $d$ when $y=2$ and $x+y=1$. The point is $(-1,2)$, choice (A).`
+It holds for all $a$ and $d$ when $y=2$ and $x+y=1$. The point is $(-1,2)$, choice (A).
+
+{{fig:p-19}}`
     },
     "p-f07": {
       kind: "practice", slug: "2007-fermat-contest-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -699,7 +739,9 @@ The angles $ABP$ and $CBQ$ add up to $90^\circ$, so the right triangles $APB$ an
     },
     "p-rh": {
       kind: "practice", slug: "2007-lehigh-math-contest-16", answer: "(3sqrt(5),3sqrt(5))", prompt: "Enter the point in the form $(x,y)$.",
-      solution: String.raw`A step with slope $\frac12$ is $2$ to the right and $1$ up, with length $\sqrt5$. So $D=\sqrt5\cdot(2,1)=(2\sqrt5,\sqrt5)$, and in the same way $B=(\sqrt5,2\sqrt5)$. In a parallelogram with $A$ at the origin, $C=B+D=(3\sqrt5,3\sqrt5)$.`
+      solution: String.raw`A step with slope $\frac12$ is $2$ to the right and $1$ up, with length $\sqrt5$ ({{ref:fig:p-rh}}). So $D=\sqrt5\cdot(2,1)=(2\sqrt5,\sqrt5)$, and in the same way $B=(\sqrt5,2\sqrt5)$. In a parallelogram with $A$ at the origin, $C=B+D=(3\sqrt5,3\sqrt5)$.
+
+{{fig:p-rh}}`
     },
     "p-21": {
       kind: "practice", slug: "2021-fall-amc-12a-13", answer: "A", prompt: "Enter the letter of your choice.",
@@ -710,9 +752,11 @@ choice (A).`
     },
     "p-74": {
       kind: "practice", slug: "1974-ahsme-11", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The points are on the line, so $b-d=m(a-c)$. The distance is
+      solution: String.raw`The points are on the line, so $b-d=m(a-c)$ ({{ref:fig:p-74}}). The distance is
 $$\sqrt{(a-c)^2+m^2(a-c)^2}=|a-c|\sqrt{1+m^2},$$
-choice (A). With slope $m$, every unit to the right is $\sqrt{1+m^2}$ along the line.`
+choice (A). With slope $m$, every unit to the right is $\sqrt{1+m^2}$ along the line.
+
+{{fig:p-74}}`
     },
     "p-15t": {
       kind: "practice", slug: "2015-amc-10a-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -728,7 +772,9 @@ On the line $x=1$ the heights are $1+\frac{\sqrt3}3$ and $-\frac{\sqrt3}3$. The 
       q: String.raw`A figure is reflected in the $x$-axis, and the image is then reflected in the $y$-axis. Which single motion has the same result?`,
       choices: [String.raw`the reflection in the line $y=x$`, String.raw`the rotation by $90^\circ$ around the origin`, String.raw`the rotation by $180^\circ$ around the origin`, String.raw`a translation`],
       answer: "C",
-      solution: String.raw`$(x,y)$ goes to $(x,-y)$ and then to $(-x,-y)$. That is the half-turn around the origin.`
+      solution: String.raw`$(x,y)$ goes to $(x,-y)$ and then to $(-x,-y)$ ({{ref:fig:c-motion}}). That is the half-turn around the origin.
+
+{{fig:c-motion}}`
     },
     "ex-F": {
       kind: "example", slug: "2015-amc-10b-8",
@@ -758,16 +804,20 @@ because $M$ is $105$ on one side of the line and $N'$ is $55$ on the other. The 
       kind: "example",
       title: "A square on a slanted side",
       problem: String.raw`$A=(1,2)$ and $B=(5,3)$ are neighboring vertices of a square. Find the other two vertices.`,
-      solution: String.raw`From $A$ to $B$ we go $4$ to the right and $1$ up. A quarter turn counterclockwise sends the step $(4,1)$ to $(-1,4)$.
+      solution: String.raw`From $A$ to $B$ we go $4$ to the right and $1$ up ({{ref:fig:ex-rot}}). A quarter turn counterclockwise sends the step $(4,1)$ to $(-1,4)$.
 
 - Turning that way, the other vertices are $A+(-1,4)=(0,6)$ and $B+(-1,4)=(4,7)$.
 - Turning the other way, the step is $(1,-4)$, and the vertices are $(2,-2)$ and $(6,-1)$.
 
-So there are two squares. In each one all sides are $\sqrt{17}$.`
+So there are two squares. In each one all sides are $\sqrt{17}$.
+
+{{fig:ex-rot}}`
     },
     "p-12": {
       kind: "practice", slug: "2012-amc-10b-3", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point is $12$ above the line $y=2000$, so its image is $12$ below: $(1000,1988)$, choice (B).`
+      solution: String.raw`The point is $12$ above the line $y=2000$, so its image is $12$ below: $(1000,1988)$, choice (B) ({{ref:fig:p-12}}).
+
+{{fig:p-12}}`
     },
     "p-195": {
       kind: "practice", slug: "2019-amc-10b-5", answer: "E", prompt: "Enter the letter of your choice.",
@@ -781,7 +831,9 @@ If $AB$ has slope $m$, then $A'B'$ has slope $\frac1m$. The product is $1$, neve
     },
     "p-bmt2": {
       kind: "practice", slug: "2019-bmt-algebra-2", answer: "(4,8)", prompt: "Enter the point in the form $(x,y)$.",
-      solution: String.raw`Let $p=(t,2t)$. Then $p'=(2t,t)$, and their distance is $t\sqrt2$. So $t\sqrt2=\sqrt{32}$ gives $t=4$ and $p=(4,8)$.`
+      solution: String.raw`Let $p=(t,2t)$ ({{ref:fig:p-bmt2}}). Then $p'=(2t,t)$, and their distance is $t\sqrt2$. So $t\sqrt2=\sqrt{32}$ gives $t=4$ and $p=(4,8)$.
+
+{{fig:p-bmt2}}`
     },
     "p-198": {
       kind: "practice", slug: "2019-amc-10a-8", answer: "C", prompt: "Enter the letter of your choice.",
@@ -796,7 +848,9 @@ The reflection in $\ell$ would put the upper squares directly below, where there
     "p-turn": {
       kind: "practice", answer: "(-3,5)", prompt: "Enter the point in the form $(x,y)$.",
       problem: String.raw`The point $(5,3)$ is rotated by $90^\circ$ counterclockwise around the origin. Find its image.`,
-      solution: String.raw`$(x,y)$ goes to $(-y,x)$, so the image is $(-3,5)$.`
+      solution: String.raw`$(x,y)$ goes to $(-y,x)$, so the image is $(-3,5)$ ({{ref:fig:p-turn}}).
+
+{{fig:p-turn}}`
     },
     "p-23": {
       kind: "practice", slug: "2023-amc-10b-7", answer: "B", prompt: "Enter the letter of your choice.",
@@ -836,16 +890,20 @@ $F$ and $C$ are opposite corners of it, because the half-turn around the center 
     "p-half": {
       kind: "practice", answer: "5/3", prompt: "Enter a fraction.",
       problem: String.raw`A line through the point $(0,1)$ cuts the parallelogram with vertices $(1,0)$, $(3,0)$, $(5,12)$ and $(3,12)$ into two parts of equal area. Find its slope.`,
-      solution: String.raw`The half-turn around the center maps the parallelogram to itself. A line through the center goes to itself, so it cuts the parallelogram into two congruent parts. A line that misses the center does not halve the area: the parallel line through the center does, and between the two lines there is a strip.
+      solution: String.raw`The half-turn around the center maps the parallelogram to itself ({{ref:fig:p-half}}). A line through the center goes to itself, so it cuts the parallelogram into two congruent parts. A line that misses the center does not halve the area: the parallel line through the center does, and between the two lines there is a strip.
 
-The center is the midpoint of $(1,0)$ and $(5,12)$, which is $(3,6)$. From $(0,1)$ the slope is $\frac{6-1}3=\frac53$.`
+The center is the midpoint of $(1,0)$ and $(5,12)$, which is $(3,6)$. From $(0,1)$ the slope is $\frac{6-1}3=\frac53$.
+
+{{fig:p-half}}`
     },
     "p-two": {
       kind: "practice", proof: true,
       problem: String.raw`$P=(x,y)$ is reflected in the line $y=x$, and the image is reflected in the $y$-axis. Prove that the result is the counterclockwise quarter turn of $P$ around the origin. What happens if the two reflections are done in the other order?`,
-      solution: String.raw`The first reflection gives $(y,x)$. The second changes the sign of the first coordinate and gives $(-y,x)$. By the {{ref:thm-motion}} this is the image of $P$ under the counterclockwise rotation by $90^\circ$.
+      solution: String.raw`The first reflection gives $(y,x)$ ({{ref:fig:p-two}}). The second changes the sign of the first coordinate and gives $(-y,x)$. By the {{ref:thm-motion}} this is the image of $P$ under the counterclockwise rotation by $90^\circ$.
 
-In the other order we get $(x,y)\to(-x,y)\to(y,-x)$. This is the rotation by $270^\circ$ counterclockwise, which is a quarter turn clockwise. So the order matters.`
+In the other order we get $(x,y)\to(-x,y)\to(y,-x)$. This is the rotation by $270^\circ$ counterclockwise, which is a quarter turn clockwise. So the order matters.
+
+{{fig:p-two}}`
     },
     "c-det": {
       kind: "checkpoint",
@@ -887,7 +945,9 @@ so $(9-t)^2=36$ and $t=3$, choice (B).`
     },
     "p-01": {
       kind: "practice", slug: "2001-amc-8-11", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AB$ and $CD$ are vertical, with lengths $4$ and $2$, and they are $6$ apart. So $ABCD$ is a trapezoid with area $\frac{4+2}2\cdot6=18$, choice (C).`
+      solution: String.raw`$AB$ and $CD$ are vertical, with lengths $4$ and $2$, and they are $6$ apart ({{ref:fig:p-01}}). So $ABCD$ is a trapezoid with area $\frac{4+2}2\cdot6=18$, choice (C).
+
+{{fig:p-01}}`
     },
     "p-mb16": {
       kind: "practice", slug: "2016-mbmt-lower-geometry-5", answer: "15/2", prompt: "Enter a fraction.",
@@ -899,23 +959,33 @@ The area is $\frac12\cdot3\cdot(1+4)=\frac{15}2$.`
     },
     "p-95": {
       kind: "practice", slug: "1995-ahsme-10", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The vertices are $(0,0)$, $(6,6)$ and $(-6,6)$. The base is $12$ and the height is $6$, so the area is $36$, choice (E).`
+      solution: String.raw`The vertices are $(0,0)$, $(6,6)$ and $(-6,6)$ ({{ref:fig:p-95}}). The base is $12$ and the height is $6$, so the area is $36$, choice (E).
+
+{{fig:p-95}}`
     },
     "p-89": {
       kind: "practice", slug: "1989-ahsme-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The intercepts are $\frac6a$ and $\frac6b$. So $\frac12\cdot\frac{36}{ab}=6$ and $ab=3$, choice (A).`
+      solution: String.raw`The intercepts are $\frac6a$ and $\frac6b$ ({{ref:fig:p-89}}). So $\frac12\cdot\frac{36}{ab}=6$ and $ab=3$, choice (A).
+
+{{fig:p-89}}`
     },
     "p-umd6": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-6", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The lines $x=2$ and $y=3$ meet at $(2,3)$ at a right angle. On the slanted line, $x=2$ gives $y=6$, and $y=3$ gives $x=4$. The legs are $3$ and $2$, and the area is $3$, choice (D).`
+      solution: String.raw`The lines $x=2$ and $y=3$ meet at $(2,3)$ at a right angle ({{ref:fig:p-umd6}}). On the slanted line, $x=2$ gives $y=6$, and $y=3$ gives $x=4$. The legs are $3$ and $2$, and the area is $3$, choice (D).
+
+{{fig:p-umd6}}`
     },
     "p-umd5": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-5", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`On the $y$-axis the region goes from $1$ to $10$. The lines $y=x+1$ and $y=10-2x$ meet at $(3,4)$. So the triangle has the vertical base $9$ and the height $3$, and its area is $\frac{27}2$, choice (C).`
+      solution: String.raw`On the $y$-axis the region goes from $1$ to $10$ ({{ref:fig:p-umd5}}). The lines $y=x+1$ and $y=10-2x$ meet at $(3,4)$. So the triangle has the vertical base $9$ and the height $3$, and its area is $\frac{27}2$, choice (C).
+
+{{fig:p-umd5}}`
     },
     "p-67": {
       kind: "practice", slug: "1967-ahsme-12", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The region is a trapezoid with vertical sides $m+4$ and $4m+4$, which are $3$ apart. So $\frac{5m+8}2\cdot3=7$, which gives $5m=\frac{14}3-8=-\frac{10}3$ and $m=-\frac23$, choice (B). Both sides, $\frac{10}3$ and $\frac43$, are positive.`
+      solution: String.raw`The region is a trapezoid with vertical sides $m+4$ and $4m+4$, which are $3$ apart ({{ref:fig:p-67}}). So $\frac{5m+8}2\cdot3=7$, which gives $5m=\frac{14}3-8=-\frac{10}3$ and $m=-\frac23$, choice (B). Both sides, $\frac{10}3$ and $\frac43$, are positive.
+
+{{fig:p-67}}`
     },
     "p-gm": {
       kind: "practice", slug: "2020-girls-in-math-at-yale-individual-2", answer: "2", prompt: "Enter a number.",
@@ -943,7 +1013,9 @@ So $\frac a2\left(2+\frac a3\right)=\frac43$. This gives $a^2+6a=8$, so $(a+3)^2
     },
     "p-64": {
       kind: "practice", slug: "1964-ahsme-15", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The triangle has a right angle at the origin, the leg $a$ on the $x$-axis and a leg $h$ on the positive $y$-axis. So $T=\frac12ah$ and $h=\frac{2T}a$. The slope is $\frac ha=\frac{2T}{a^2}$, and the line is $y=\frac{2T}{a^2}(x+a)$. Multiplying by $a^2$ gives $2Tx-a^2y+2aT=0$, choice (B).`
+      solution: String.raw`The triangle has a right angle at the origin, the leg $a$ on the $x$-axis and a leg $h$ on the positive $y$-axis ({{ref:fig:p-64}}). So $T=\frac12ah$ and $h=\frac{2T}a$. The slope is $\frac ha=\frac{2T}{a^2}$, and the line is $y=\frac{2T}{a^2}(x+a)$. Multiplying by $a^2$ gives $2Tx-a^2y+2aT=0$, choice (B).
+
+{{fig:p-64}}`
     },
     "p-lehpq": {
       kind: "practice", slug: "2019-lehigh-math-contest-17", answer: "16/17", prompt: "Enter a fraction.",
@@ -970,7 +1042,9 @@ The triangle $OST$ has area $12<16$, so the lower line leaves through a point $V
       q: String.raw`A problem is about a square with side $2$ and the midpoints of all its sides. Which position of the axes gives the simplest coordinates?`,
       choices: [String.raw`a vertex at the origin and a side at an angle of $30^\circ$ to the $x$-axis`, String.raw`the center at $(1,2)$`, String.raw`a vertex at $(1,1)$ and sides parallel to the axes`, String.raw`the center at the origin and sides parallel to the axes`],
       answer: "D",
-      solution: String.raw`With the center at the origin the vertices are $(\pm1,\pm1)$, and the midpoints are $(\pm1,0)$ and $(0,\pm1)$. A vertex at the origin with sides along the axes would also be a good choice.`
+      solution: String.raw`With the center at the origin the vertices are $(\pm1,\pm1)$, and the midpoints are $(\pm1,0)$ and $(0,\pm1)$ ({{ref:fig:c-place}}). A vertex at the origin with sides along the axes would also be a good choice.
+
+{{fig:c-place}}`
     },
     "ex-am12": {
       kind: "example", slug: "2012-amc-10a-15",
@@ -1145,26 +1219,36 @@ This gives $I(1)=1$, $I(2)=4$, $I(3)=10$, as stated. And $I(9)=\frac32\cdot72+1=
     },
     "p-57": {
       kind: "practice", slug: "1957-ahsme-43", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $x=0,1,2,3,4$ the heights go from $0$ to $x^2$. That makes $1+2+5+10+17=35$ points, choice (B).`
+      solution: String.raw`For $x=0,1,2,3,4$ the heights go from $0$ to $x^2$ ({{ref:fig:p-57}}). That makes $1+2+5+10+17=35$ points, choice (B).
+
+{{fig:p-57}}`
     },
     "p-poly": {
       kind: "practice", answer: "24", prompt: "Enter a number.",
       problem: String.raw`How many lattice points are on the boundary of the triangle with vertices $(0,0)$, $(12,0)$ and $(4,8)$? Do not count any point twice.`,
-      solution: String.raw`The steps of the sides are $(12,0)$, $(8,8)$ and $(4,8)$, with gcds $12$, $8$ and $4$. The sum is $24$.`
+      solution: String.raw`The steps of the sides are $(12,0)$, $(8,8)$ and $(4,8)$, with gcds $12$, $8$ and $4$ ({{ref:fig:p-poly}}). The sum is $24$.
+
+{{fig:p-poly}}`
     },
     "p-pickin": {
       kind: "practice", answer: "37", prompt: "Enter a number.",
       problem: String.raw`How many lattice points are inside the triangle with vertices $(0,0)$, $(12,0)$ and $(4,8)$?`,
-      solution: String.raw`The area is $\frac12\cdot12\cdot8=48$. The boundary has $12+8+4=24$ lattice points. So $I=48-12+1=37$.`
+      solution: String.raw`The area is $\frac12\cdot12\cdot8=48$ ({{ref:fig:p-pickin}}). The boundary has $12+8+4=24$ lattice points. So $I=48-12+1=37$.
+
+{{fig:p-pickin}}`
     },
     "p-shoe": {
       kind: "practice", answer: "20", prompt: "Enter a number.",
       problem: String.raw`Find the area of the quadrilateral with vertices $(1,1)$, $(7,2)$, $(6,6)$ and $(2,5)$, in this order around it.`,
-      solution: String.raw`The shoelace terms are $1\cdot2-7\cdot1=-5$, $7\cdot6-6\cdot2=30$, $6\cdot5-2\cdot6=18$ and $2\cdot1-1\cdot5=-3$. The sum is $40$, and the area is $20$.`
+      solution: String.raw`The shoelace terms are $1\cdot2-7\cdot1=-5$, $7\cdot6-6\cdot2=30$, $6\cdot5-2\cdot6=18$ and $2\cdot1-1\cdot5=-3$ ({{ref:fig:p-shoe}}). The sum is $40$, and the area is $20$.
+
+{{fig:p-shoe}}`
     },
     "p-col36": {
       kind: "practice", slug: "2018-columbus-state-tournament-36", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line is $y+25=\frac54(x+1)$. It meets the $x$-axis when $x+1=20$, at $A=(19,0)$, and the $y$-axis at $B=\left(0,-\frac{95}4\right)$. The lattice points on the line are $4$ steps apart in $x$. Starting from $(19,0)$ they have $x=19,15,11,7,3$, and the next one is $-1$, which is beyond $B$. So there are $5$, choice (E).`
+      solution: String.raw`The line is $y+25=\frac54(x+1)$ ({{ref:fig:p-col36}}). It meets the $x$-axis when $x+1=20$, at $A=(19,0)$, and the $y$-axis at $B=\left(0,-\frac{95}4\right)$. The lattice points on the line are $4$ steps apart in $x$. Starting from $(19,0)$ they have $x=19,15,11,7,3$, and the next one is $-1$, which is beyond $B$. So there are $5$, choice (E).
+
+{{fig:p-col36}}`
     },
     "p-pas": {
       kind: "practice", slug: "2020-pascal-contest-21", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1190,7 +1274,9 @@ Its area is $4\cdot\frac12\cdot20\cdot20=800$. Each side has $20$ steps, so $B=8
       q: String.raw`A rectangular sheet $ABCD$ is folded so that the corner $A$ lands on the opposite corner $C$. What is always true about the crease?`,
       choices: [String.raw`It is the diagonal $BD$.`, String.raw`It is parallel to a side of the sheet.`, String.raw`It goes through the center of the sheet.`, String.raw`It ends at a corner of the sheet.`],
       answer: "C",
-      solution: String.raw`The crease is perpendicular to $AC$ at its midpoint, and the midpoint of a diagonal is the center of the rectangle. So (C) is always true. The diagonal $BD$ also goes through the center, but it is perpendicular to $AC$ only if the sheet is a square. In that case (A) and (D) hold, and otherwise they do not.`
+      solution: String.raw`The crease is perpendicular to $AC$ at its midpoint, and the midpoint of a diagonal is the center of the rectangle ({{ref:fig:c-fold}}). So (C) is always true. The diagonal $BD$ also goes through the center, but it is perpendicular to $AC$ only if the sheet is a square. In that case (A) and (D) hold, and otherwise they do not.
+
+{{fig:c-fold}}`
     },
     "ex-crease": {
       kind: "example",
@@ -1233,7 +1319,9 @@ Hence $BQ=\frac12\cdot\frac43=\frac23$.`
     "p-square": {
       kind: "practice", answer: "45", prompt: "Enter a number of degrees.",
       problem: String.raw`A sheet lies in the first quadrant with a corner at the origin and edges along the axes. It is folded so that the edge on the $x$-axis lands on the edge on the $y$-axis. What acute angle does the crease make with the $x$-axis?`,
-      solution: String.raw`The crease halves the right angle at the origin, so the angle is $45^\circ$. It is on the line $y=x$, and the reflection in it swaps the axes.`
+      solution: String.raw`The crease halves the right angle at the origin, so the angle is $45^\circ$ ({{ref:fig:p-square}}). It is on the line $y=x$, and the reflection in it swaps the axes.
+
+{{fig:p-square}}`
     },
     "p-98q": {
       kind: "practice", slug: "1998-ajhsme-20", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1311,12 +1399,16 @@ so $a^2=5b^2$, and the ratio is $\sqrt5$.`
     "r-01": {
       kind: "practice", answer: "10", prompt: "Enter a number.",
       problem: String.raw`The points $A=(-1,2)$ and $B=(5,10)$ are the ends of a diameter of a circle. Find the length of the diameter.`,
-      solution: String.raw`The differences are $6$ and $8$, so $AB=10$.`
+      solution: String.raw`The differences are $6$ and $8$, so $AB=10$ ({{ref:fig:r-01}}).
+
+{{fig:r-01}}`
     },
     "r-101": {
       kind: "practice", answer: "(3,-4)", prompt: "Enter the point in the form $(x,y)$.",
       problem: String.raw`The point $(4,3)$ is reflected in the line $y=x$, and the image is reflected in the $x$-axis. Find the final point.`,
-      solution: String.raw`$(4,3)\to(3,4)\to(3,-4)$. Together this is a clockwise quarter turn.`
+      solution: String.raw`$(4,3)\to(3,4)\to(3,-4)$ ({{ref:fig:r-101}}). Together this is a clockwise quarter turn.
+
+{{fig:r-101}}`
     },
     "r-gain": {
       kind: "practice", slug: "2005-lehigh-math-contest-33", answer: "2", prompt: "Enter a number.",
@@ -1328,9 +1420,11 @@ Its diagonal halves the angle and has slope $\frac{12}6=2$.`
     },
     "r-mid": {
       kind: "practice", slug: "1970-ahsme-20", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put $H$ at the origin and the line $HK$ on the $x$-axis, with $K=(2k,0)$. The perpendiculars at $H$ and $K$ are vertical, so $B=(0,b)$ and $C=(2k,c)$. Then $M=\left(k,\frac{b+c}2\right)$. It is on the vertical line $x=k$, which is the perpendicular bisector of $HK$. So $MH=MK$ always, choice (A).
+      solution: String.raw`Put $H$ at the origin and the line $HK$ on the $x$-axis, with $K=(2k,0)$ ({{ref:fig:r-mid}}). The perpendiculars at $H$ and $K$ are vertical, so $B=(0,b)$ and $C=(2k,c)$. Then $M=\left(k,\frac{b+c}2\right)$. It is on the vertical line $x=k$, which is the perpendicular bisector of $HK$. So $MH=MK$ always, choice (A).
 
-This covers all cases at once, also when $B$ and $C$ are on different sides of the line $HK$.`
+This covers all cases at once, also when $B$ and $C$ are on different sides of the line $HK$.
+
+{{fig:r-mid}}`
     },
     "r-lat": {
       kind: "practice", slug: "2024-amc-10b-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1360,7 +1454,9 @@ For $P=(x,y)$ the distances give $(x-2)^2+y^2=4$ and $x^2+(y-4)^2=16$. So $x^2+y
     "r-24": {
       kind: "practice", answer: "10", prompt: "Enter a number.",
       problem: String.raw`A triangle has area $20$ and vertices $(0,0)$, $(5,1)$ and $(p,p)$ with $p>0$. Find $p$.`,
-      solution: String.raw`$\frac12|5p-p|=2p=20$, so $p=10$.`
+      solution: String.raw`$\frac12|5p-p|=2p=20$, so $p=10$ ({{ref:fig:r-24}}).
+
+{{fig:r-24}}`
     },
     "r-aime": {
       kind: "practice", slug: "1999-aime-2", answer: "118", prompt: "Enter a number.",
@@ -1373,9 +1469,11 @@ The slope is $\frac{99}{19}$, and $m+n=118$.`
     "r-dia": {
       kind: "practice", answer: "50", prompt: "Enter a number.",
       problem: String.raw`The points $(2,1)$ and $(8,9)$ are opposite vertices of a square. Find its area.`,
-      solution: String.raw`The diagonal is $\sqrt{36+64}=10$, so the area is $\frac12\cdot10^2=50$.
+      solution: String.raw`The diagonal is $\sqrt{36+64}=10$, so the area is $\frac12\cdot10^2=50$ ({{ref:fig:r-dia}}).
 
-The other two vertices can be found as well. The center is $(5,5)$, and from there to $(8,9)$ the step is $(3,4)$. The quarter turns $(-4,3)$ and $(4,-3)$ lead to $(1,8)$ and $(9,2)$.`
+The other two vertices can be found as well. The center is $(5,5)$, and from there to $(8,9)$ the step is $(3,4)$. The quarter turns $(-4,3)$ and $(4,-3)$ lead to $(1,8)$ and $(9,2)$.
+
+{{fig:r-dia}}`
     },
     "r-7": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
@@ -1457,16 +1555,18 @@ Then the sum is at least $AB'=\sqrt{12^2+5^2}=13$, and it is $13$ when $X$ is on
     "ch-laser": {
       kind: "practice", slug: "2013-chmmc-individual-5", answer: "1008sqrt(2)", prompt: "Enter an exact value.",
       hints: [String.raw`What does the path become if the box is unfolded at every side the beam hits?`, String.raw`In the picture with many copies of the box, where are the corners?`],
-      solution: String.raw`When the beam hits a side, reflect the whole box in this side. In the new copy the beam simply goes straight on. So the broken path becomes one straight segment with slope $1$ through a grid of copies of the box, and it has the same length.
+      solution: String.raw`When the beam hits a side, reflect the whole box in this side ({{ref:fig:ch-laser}}). In the new copy the beam simply goes straight on. So the broken path becomes one straight segment with slope $1$ through a grid of copies of the box, and it has the same length.
 
 Put the starting corner at the origin. The corners of all copies are the points $(48m,126n)$ with whole numbers $m$ and $n$. The beam goes through the points $(t,t)$, so it first meets a corner when $t$ is the smallest common multiple of $48$ and $126$. Since $48=2^4\cdot3$ and $126=2\cdot3^2\cdot7$, this is $t=2^4\cdot3^2\cdot7=1008$.
 
-The path has length $1008\sqrt2$.`
+The path has length $1008\sqrt2$.
+
+{{fig:ch-laser}}`
     },
     "ch-rect": {
       kind: "practice", slug: "2021-spring-amc-10a-24", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Each equation stands for two lines. How do the four lines lie?`, String.raw`The origin is the center of the region. Which right triangle between a line and the axes gives its distance from that line?`],
-      solution: String.raw`The first equation gives the parallel lines $x+ay=2a$ and $x+ay=-2a$ with slope $-\frac1a$. The second gives $ax-y=a$ and $ax-y=-a$ with slope $a$. The slopes have the product $-1$, so the region is a rectangle. The half-turn around the origin swaps the lines of each pair, so the origin is its center.
+      solution: String.raw`The first equation gives the parallel lines $x+ay=2a$ and $x+ay=-2a$ with slope $-\frac1a$ ({{ref:fig:ch-rect}}). The second gives $ax-y=a$ and $ax-y=-a$ with slope $a$. The slopes have the product $-1$, so the region is a rectangle. The half-turn around the origin swaps the lines of each pair, so the origin is its center.
 
 The line $x+ay=2a$ meets the axes at $(2a,0)$ and $(0,2)$. The right triangle there has the legs $2a$ and $2$ and the hypotenuse $2\sqrt{a^2+1}$. Its altitude is the distance of the line from the origin:
 $$\frac{2a\cdot2}{2\sqrt{a^2+1}}=\frac{2a}{\sqrt{a^2+1}}.$$
@@ -1474,7 +1574,9 @@ The line $ax-y=a$ meets the axes at $(1,0)$ and $(0,-a)$, and in the same way it
 
 The sides of the rectangle are twice these distances. The area is
 $$\frac{4a}{\sqrt{a^2+1}}\cdot\frac{2a}{\sqrt{a^2+1}}=\frac{8a^2}{a^2+1},$$
-choice (D).`
+choice (D).
+
+{{fig:ch-rect}}`
     }
   },
   review: { title: "Review Problems", items: ["r-01", "r-101", "r-gain", "r-mid", "r-lat", "r-08", "r-03m", "r-24", "r-aime", "r-dia", "r-7", "r-fold", "r-equi", "r-net"] },

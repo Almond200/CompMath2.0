@@ -1,5 +1,10 @@
 # Changelog
 
+**The figure pass: Geometry I is finished (Claude, 2026-12-24; owner's request).**
+
+- 210 new diagrams in G1.1 to G1.9: number lines, triangles, circles, the coordinate plane with its axes, and solids. Problems that are pure arithmetic, such as Heron's formula with given sides, keep their text only.
+- Each one is computed from the problem's numbers and cited in its solution, and each has been looked at.
+
 **The figure pass: Geometry II is finished (Claude, 2026-12-24; owner's request).**
 - 424 diagrams in G2.6 to G2.14, each computed from its problem's numbers, checked against the lengths and angles its solution claims, and looked at. With G2.1 to G2.5 the book gained 545.
 - Fixed on the way: a "hexagon" in G2.11 whose drawing showed that it was a triangle. Its far vertices are now $3$ from the pole, and its area is $\frac{9\sqrt3}2$.

@@ -136,4 +136,32 @@ f = Fig("amc00", "Right triangle divided into a square at the right angle and tw
 polygon(f, [C, A, B]); f.poly([C, (2, 0), P_, (0, 2)], "ff"); f.seg((2, 0), P_, "key"); f.seg((0, 2), P_, "key"); f.length((0, 2), P_, "1", -1); f.length(P_, (2, 0), "1", -1); f.length((0, 2), A, "p", 1, True); f.length((2, 0), B, "q", -1, True); keep(f)
 A, B, C = sss(6.4, 6.6, 4.2); D = lerp(B, C, 4.2 / 10.8); E = inter(D, add(D, sub(A, B)), A, C); assert close(dist(D, E), dist(A, E)) and close(1 / dist(D, E), 1 / 4.2 + 1 / 6.6)
 f = plain("recip", "Triangle ABC with bisector AD and DE parallel to AB, E on AC", "$AD$ bisects $\\angle A$, and $DE\\parallel AB$.", (-1, 7.4, -1, 5.4), 320, [A, B, C], "ABC"); f.seg(A, D, "key"); f.seg(D, E, "key2"); f.angle(A, B, D, 1, 26); f.angle(A, D, C, 1, 32); parallel(f, A, B); parallel(f, E, D); f.point(D, "D", at=-90); f.point(E, "E", at=30); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def rect(n, x, w, h): return {n + "₁": (x, 0.0), n + "₂": (x + w, 0.0), n + "₃": (x + w, h), n + "₄": (x, h)}
+Z = {**rect("a", 0.0, 4.0, 6.0), **rect("b", 7.0, 10.0, 15.0)}; R = lambda n: "-".join(n + k for k in "₁₂₃₄₁")
+keep(draw("c-open", "A 4 by 6 rectangle and a 10 by 15 rectangle of the same shape", "Both sides are multiplied by $2.5$.", Z, given=R("a"), key=R("b"), lens="a₁-a₂=4; a₄-a₁=6; b₁-b₂=10; b₂-b₃=15", hide=" ".join(Z)))
+T = tri(4, 5, 3); k = 5 / 3; Z = dict(T); Z.update({n: add(mul(T[m], k), (6.0, 0.0)) for n, m in zip("XYZ", "ABC")})
+keep(draw("p-ahsme88", "Similar triangles ABC and XYZ with AB = 3, BC = 4 and XY = 5", "$XYZ$ is $\\frac53$ times as large.", Z, given="ABCA", key="XYZX", lens="AB=3; BC=4; XY=5"))
+Z = {"A": (0.0, 5.5), "B": O, "C": (4.0, 0.0), "D": (6.5, 15.4), "E": (6.5, 0.0), "F": (17.7, 0.0)}
+keep(draw("p-umd08", "Two right triangles made by a person and a giraffe with their shadows", "Parallel rays of the sun make similar triangles.", Z, given="AB DE", aux="BC EF", key="AC DF", right="B:AC E:DF", lens="AB=5.5; BC=4; EF=11.2", names={k: "" for k in Z}))
+T = tri(10, 10, 5); Z = dict(T); Z["D"] = lerp(T["B"], T["C"], 1 / 3)
+keep(draw("c-side", "Triangle ABC with AB = 5, AC = 10 and the bisector AD", "Drawn with $BC=10$. $D$ is one third of the way from $B$ to $C$.", Z, given="ABCA", key="AD", ang="A:BD A:DC", lens="AB=5; AC=10", rad=30))
+T = tri(10, 20, 15); Z = {"A": T["B"], "C": T["C"], "B": T["A"]}; Z["D"] = lerp(Z["A"], Z["C"], 3 / 7); assert near(dist(Z["A"], Z["B"]), 15) and near(angle_at(Z["B"], Z["A"], Z["D"]), angle_at(Z["B"], Z["D"], Z["C"]))
+keep(draw("p-ahsme66", "Triangle ABC with AC = 10, AB = 15, BC = 20 and the bisector BD", "$AD:DC=3:4$ and $AC=10$.", Z, given="ABCA", key="BD", ang="B:AD B:DC", lens="AB=15; BC=20", rad=40))
+T = tri(6, 5, 7); Z = dict(T); Z["D"] = lerp(T["B"], T["C"], 7 / 12)
+keep(draw("p-ahsme53", "Triangle ABC with the bisector AD cutting BC into y and x", "The bisector $AD$ cuts $BC$ into $y$ and $x$.", Z, given="ABCA", key="AD", ang="A:BD A:DC", lens="BD=y; DC=x; AB=c; CA=b", rad=34))
+T = {"A": (2.0, 5.0), "B": O, "C": (6.0, 0.0)}; Z = dict(T); Z["D"], Z["E"] = lerp(T["A"], T["B"], 1 / 3), lerp(T["A"], T["C"], 1 / 3)
+keep(draw("c-meet", "Triangle ABC with D and E a third of the way down AB and AC", "$DE$ and $BC$ are parallel.", Z, given="ABCA", key="DE"))
+h = s / 2; Z = {"A": O, "B": (2.0, 0.0), "C": (1.0, s), "D": (1.0, 0.0), "E": (1.5, h), "F": (.5, h)}
+keep(draw("r-mbmt18", "An equilateral triangle cut into four equilateral triangles of half the side", "Twice the side makes four of the smaller pizzas.", Z, given="ABCA", key="DEFD", lens="AD=8; DB=8", names={k: "" for k in Z}))
+Z = {"L": (0.0, 20.0), "P": O, "H": (24.0, 5.0), "F": (24.0, 0.0), "T": (32.0, 0.0)}; assert near(pdist(Z["H"], Z["L"], Z["T"]), 0)
+keep(draw("r-lehigh11", "The lamppost, the person and the tip of the shadow on one ray", "The ray from the lamp $L$ over the head $H$ to the tip $T$ of the shadow.", Z, given="LPT HF", key="LT", right="P:LT F:HT", lens="LP=20; HF=5; FT=8", names={"P": "", "F": ""}))
+Z = {"A": (1.0, 2.4), "B": O, "C": (4.0, 0.0), "A′": (3.0, 2.4), "A″": (5.0, 2.4), "a": (-.4, 2.4), "b": (6.2, 2.4)}
+keep(draw("r-ahsme51", "Triangles on one base with their third vertices on a parallel line", "The same base and height, and many shapes.", Z, given="BC", key="AB AC", key2="A′-B A′-C", aux="ab A″-B A″-C", names={k: "" for k in Z}, hide="a b"))
+T = {"A": (2.0, 6.0), "B": O, "C": (7.0, 0.0)}; k = math.sqrt(2 / 3); Z = dict(T); Z["D"], Z["E"] = lerp(T["A"], T["B"], k), lerp(T["A"], T["C"], k)
+keep(draw("r-ahsme65", "Triangle ABC with the parallel DE cutting off a trapezoid with a third of the area", "Triangle $ADE$ has two thirds of the area.", Z, given="ABCA", key="DE", fill="ADE", lens="BC=18"))
+# ---- end of the figure pass ----
 done()

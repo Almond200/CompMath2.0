@@ -179,4 +179,24 @@ f.circle(O, 3); polygon(f, [A, B, C]); f.seg(O, A, "key"); f.seg(O, B, "key"); f
 a = 180 / 7; A = (0, 0); D = (3, 0); E = ray(A, a, 6 * math.cos(math.radians(a))); B = (2 * E[0] - 3, 0); C = inter(B, add(B, ray((0, 0), 180 - 3 * a, 1)), A, E); assert close(dist(D, E), 3) and close(dist(B, E), 3) and close(dist(B, C), 3) and close(ang(B, C, E), a)
 f = Fig("mbmt24", "Triangle ABC with D on AB and E on AC; the segments AD, DE, EB and BC are equal", "$AD=DE=EB=BC$.", (-1, 9, -1, 5), width=370)
 polygon(f, [A, B, C]); f.seg(D, E, "key"); f.seg(E, B, "key"); f.ticks(A, D); f.ticks(D, E); f.ticks(E, B); f.ticks(B, C); f.point(A, "A", at=200); f.point(B, "B", at=-20); f.point(C, "C", at=60); f.point(D, "D", at=-90); f.point(E, "E", at=110); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"A": O, "B": (3.0, 0.0), "C": (8.0, 0.0)}
+keep(draw("c-degen", "Points A, B, C on one line with AB = 3 and BC = 5", "$3+5=8$: the point $B$ is on the segment $AC$.", Z, given="AC", lens="AB=3; BC=5", at={k: -90 for k in "ABC"}))
+Z = {"P": O, "Q": (10.0, 0.0), "a": (3.0, 0.0), "b": (4.0, 0.0)}
+keep(draw("p-utah17", "A segment of length 10 with arcs of radius 3 and 6 about its ends that do not meet", "Arcs of radius $3$ and $6$ about the ends of the side $10$ do not reach each other.", Z, given="PQ", key="Pa", key2="Qb", curves=[(arcp(O, 3, -45, 75), "key"), (arcp((10.0, 0.0), 6, 140, 205), "key2")], lens="Pa=3; Qb!=6", names={k: "" for k in "PQab"}, hide="a b"))
+T = {"A": (2.4, 5.0), "B": O, "C": (6.0, 0.0)}; T = tri(11, 13, 17); Z = dict(T); Z.update({n: add(T[k], (19.0, 0.0)) for n, k in zip("DEF", "ABC")})
+keep(draw("p-letters", "Two congruent triangles ABC and DEF with matching sides marked", "Matching letters give the matching sides.", Z, given="ABCA DEFD", ticks="AB DE BC*2 EF*2 CA*3 FD*3"))
+Z = {"A": (0.0, 4.0), "B": (-2.4, 0.0), "C": (2.4, 0.0), "D": O}
+keep(draw("c-perp", "Triangle ABC with the bisector AD of the angle at A perpendicular to BC", "Triangles $ABD$ and $ACD$ agree by ASA.", Z, given="ABCA", key="AD", right="D:AB", ang="A:BD A:DC", ticks="AB AC", rad=34))
+T = {"A": (0.0, 3.4), "B": (-3.0, 0.0), "C": (3.0, 0.0), "M": O}; Z = dict(T); Z["H"], Z["N"] = foot(T["B"], T["A"], T["C"]), mid(T["A"], T["C"]); I = incen(T["A"], T["B"], T["C"]); Z["L"] = meet(T["B"], I, T["A"], T["C"])
+keep(draw("p-ahsme57", "An isosceles triangle with the one line from its apex and the three lines from a base vertex", "One line from the apex, and three from $B$: altitude, bisector and median. $C$ has three as well.", Z, given="ABCA", key="AM BH BL BN", ticks="AB AC", names={k: "" for k in "MHNL"}))
+Z = {"A": (2.0, 4.0), "B": O, "C": (7.4, 0.0)}; T = tri(8, 9, 5); Z = dict(T); Z["M"] = mid(T["B"], T["C"]); Z["D"] = sub(mul(Z["M"], 2), T["A"])
+keep(draw("p-median", "Triangle ABC with the median AM doubled to D", "With $MD=AM$, triangle $ABD$ has sides $5$, $9$ and $2AM$.", Z, given="ABCA", key="AD", aux="BDC", ticks="AM MD BM*2 MC*2", lens="AB=5; AC=9"))
+def iso(ap, x, w): h_ = 3.0 / 2 / math.tan(math.radians(ap / 2)); return {"p" + x: (w, 0.0), "q" + x: (w + 3.0, 0.0), "r" + x: (w + 1.5, h_)}
+Z = {**iso(40, "₁", 0.0), **iso(70, "₂", 4.6), **iso(40, "₃", 9.2)}
+keep(draw("ex-cases", "Three isosceles triangles with an angle of 70 degrees, showing the angle x in each", "From the left: $x=70$, $x=55$ and $x=40$.", Z, given="p₁-q₁-r₁-p₁ p₂-q₂-r₂-p₂ p₃-q₃-r₃-p₃", ticks="p₁-r₁ q₁-r₁ p₂-r₂ q₂-r₂ p₃-r₃ q₃-r₃", names={"p₁": "70°", "q₁": "x", "r₁": "", "p₂": "", "q₂": "x", "r₂": "70°", "p₃": "70°", "q₃": "", "r₃": "x"}, at={"p₁": -90, "q₁": -90, "q₂": -90, "r₂": 90, "p₃": -90, "r₃": 90}))
+# ---- end of the figure pass ----
 done()

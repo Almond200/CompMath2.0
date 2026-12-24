@@ -272,7 +272,9 @@ Some similar triangles carry exact lengths. Cut a right triangle along its altit
       q: String.raw`A photograph is $4$ inches wide and $6$ inches high. Which of these sheets can show an enlarged copy of it with nothing cut off and no empty border?`,
       choices: [String.raw`$6$ by $8$`, String.raw`$10$ by $15$`, String.raw`$8$ by $10$`],
       answer: "B",
-      solution: String.raw`An enlargement __multiplies__ both sides by the same number. $4\cdot2.5=10$ and $6\cdot2.5=15$, so the $10$ by $15$ sheet fits. The sheet $6$ by $8$ adds $2$ to both sides, but $\frac64\ne\frac86$, so the picture would have to be stretched. Same shape means equal ratios, not equal differences.`
+      solution: String.raw`An enlargement __multiplies__ both sides by the same number ({{ref:fig:c-open}}). $4\cdot2.5=10$ and $6\cdot2.5=15$, so the $10$ by $15$ sheet fits. The sheet $6$ by $8$ adds $2$ to both sides, but $\frac64\ne\frac86$, so the picture would have to be stretched. Same shape means equal ratios, not equal differences.
+
+{{fig:c-open}}`
     },
     "c-match": {
       kind: "checkpoint",
@@ -314,11 +316,15 @@ With base $b$ and height $h$, the same equation gives $s=\frac{bh}{b+h}$. Rememb
     },
     "p-ahsme88": {
       kind: "practice", slug: "1988-ahsme-2", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$A$ goes with $X$, $B$ with $Y$ and $C$ with $Z$. So $\frac{YZ}{BC}=\frac{XY}{AB}=\frac53$ and $YZ=\frac{20}3=6\frac23$, choice (D).`
+      solution: String.raw`$A$ goes with $X$, $B$ with $Y$ and $C$ with $Z$ ({{ref:fig:p-ahsme88}}). So $\frac{YZ}{BC}=\frac{XY}{AB}=\frac53$ and $YZ=\frac{20}3=6\frac23$, choice (D).
+
+{{fig:p-ahsme88}}`
     },
     "p-umd08": {
       kind: "practice", slug: "2008-umd-hsmc-part-i-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`You and your shadow make a right triangle with a ray of the sun, and so does the giraffe. The rays are parallel, so the triangles are similar. The giraffe's shadow is $\frac{11.2}{4}=2.8$ times yours, so its height is $2.8\cdot5.5=15.4$ feet, choice (E).`
+      solution: String.raw`You and your shadow make a right triangle with a ray of the sun, and so does the giraffe ({{ref:fig:p-umd08}}). The rays are parallel, so the triangles are similar. The giraffe's shadow is $\frac{11.2}{4}=2.8$ times yours, so its height is $2.8\cdot5.5=15.4$ feet, choice (E).
+
+{{fig:p-umd08}}`
     },
     "p-cayley20": {
       kind: "practice", slug: "2020-cayley-contest-22", answer: "B", prompt: "Enter the letter of your choice.",
@@ -514,7 +520,9 @@ The distance from $P$ to $AB$ is what is left of the altitude: $1-\frac{\sqrt2}2
       q: String.raw`In triangle $ABC$, $AB=5$ and $AC=10$, and the bisector of $\angle A$ meets $BC$ at $D$. Where is $D$?`,
       choices: [String.raw`At the midpoint of $BC$.`, String.raw`Twice as far from $C$ as from $B$.`, String.raw`Twice as far from $B$ as from $C$.`],
       answer: "B",
-      solution: String.raw`$\frac{BD}{DC}=\frac{AB}{AC}=\frac12$. The shorter piece is next to the shorter side. So $D$ is close to $B$, one third of the way to $C$, for every possible length of $BC$.`
+      solution: String.raw`$\frac{BD}{DC}=\frac{AB}{AC}=\frac12$ ({{ref:fig:c-side}}). The shorter piece is next to the shorter side. So $D$ is close to $B$, one third of the way to $C$, for every possible length of $BC$.
+
+{{fig:c-side}}`
     },
     "ex-amc16": {
       kind: "example", slug: "2016-amc-12a-12",
@@ -538,11 +546,15 @@ Notice that $\frac{PA}{PB}=\frac34=\frac{CA}{CB}$, the same rule as for the insi
     },
     "p-ahsme66": {
       kind: "practice", slug: "1966-ahsme-11", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AC$ is the shortest side, so the other two sides are in the ratio $3:4$, and the bisector from $B$ cuts $AC$ in that ratio. The longer piece is $\frac47\cdot10=\frac{40}7=5\frac57$, choice (C).`
+      solution: String.raw`$AC$ is the shortest side, so the other two sides are in the ratio $3:4$, and the bisector from $B$ cuts $AC$ in that ratio ({{ref:fig:p-ahsme66}}). The longer piece is $\frac47\cdot10=\frac{40}7=5\frac57$, choice (C).
+
+{{fig:p-ahsme66}}`
     },
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-28", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$BD:DC=c:b$, so $y=tc$ and $x=tb$ for some $t$. Their sum is $a$, so $t(b+c)=a$ and $t=\frac a{b+c}$. So $\frac yc=\frac a{b+c}$, choice (D). Choice (E) has the ratio upside down: $\frac xy=\frac bc$.`
+      solution: String.raw`$BD:DC=c:b$, so $y=tc$ and $x=tb$ for some $t$ ({{ref:fig:p-ahsme53}}). Their sum is $a$, so $t(b+c)=a$ and $t=\frac a{b+c}$. So $\frac yc=\frac a{b+c}$, choice (D). Choice (E) has the ratio upside down: $\frac xy=\frac bc$.
+
+{{fig:p-ahsme53}}`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-12", answer: "15/2", prompt: "Enter a fraction.",
@@ -603,7 +615,9 @@ The lines $HB$ and $EX$ cross at $D$ between the parallels $HE$ and $BX$, so $\t
       q: String.raw`Change {{ref:ex-miss}} so that $AD:DB=1:2$ and $AE:EC=1:2$. Where does the line $DE$ meet the line $BC$?`,
       choices: [String.raw`Beyond $B$.`, String.raw`Beyond $C$.`, String.raw`Nowhere.`],
       answer: "C",
-      solution: String.raw`Now both ratios start at $A$ and are equal: $\frac{AD}{AB}=\frac{AE}{AC}=\frac13$. So $DE\parallel BC$, and the lines never meet. If $D$ is a little farther from $A$ than that, the line meets $BC$ far away beyond $B$, and if $D$ is a little nearer to $A$, beyond $C$.`
+      solution: String.raw`Now both ratios start at $A$ and are equal: $\frac{AD}{AB}=\frac{AE}{AC}=\frac13$ ({{ref:fig:c-meet}}). So $DE\parallel BC$, and the lines never meet. If $D$ is a little farther from $A$ than that, the line meets $BC$ far away beyond $B$, and if $D$ is a little nearer to $A$, beyond $C$.
+
+{{fig:c-meet}}`
     },
     "ex-hmmt15": {
       kind: "example", slug: "2015-hmmt-november-theme-1",
@@ -651,11 +665,15 @@ $$BX=\frac{DB}{HD}\cdot HE=\frac79\cdot\frac{27}7=3.$$`
     },
     "r-mbmt18": {
       kind: "practice", slug: "2018-mbmt-lower-geometry-6", answer: "8", prompt: "Enter a number.",
-      solution: String.raw`The side is doubled, so the area is multiplied by $4$, and so is the number of people: $4\cdot2=8$.`
+      solution: String.raw`The side is doubled, so the area is multiplied by $4$, and so is the number of people: $4\cdot2=8$ ({{ref:fig:r-mbmt18}}).
+
+{{fig:r-mbmt18}}`
     },
     "r-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-5", answer: "24", prompt: "Enter a number of feet.",
-      solution: String.raw`The ray from the lamp passes the top of the person's head and ends at the tip of the shadow. Seen from the tip, the person and the post are the heights of two similar right triangles. The post is $4$ times as tall, so the tip is $4\cdot8=32$ feet from the post, and the person stands $32-8=24$ feet from it.`
+      solution: String.raw`The ray from the lamp passes the top of the person's head and ends at the tip of the shadow ({{ref:fig:r-lehigh11}}). Seen from the tip, the person and the post are the heights of two similar right triangles. The post is $4$ times as tall, so the tip is $4\cdot8=32$ feet from the post, and the person stands $32-8=24$ feet from it.
+
+{{fig:r-lehigh11}}`
     },
     "r-cayley13": {
       kind: "practice", slug: "2013-cayley-contest-17", answer: "A", prompt: "Enter the letter of your choice.",
@@ -695,9 +713,11 @@ So $\frac{2x}b=\frac{h-x}h$. Then $2hx=bh-bx$ and $x=\frac{bh}{2h+b}$, choice (C
     },
     "r-ahsme51": {
       kind: "practice", slug: "1951-ahsme-29", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For (D), draw a base and a line parallel to it at the right height. The third vertex can be anywhere on that line, so the ratio of altitude to base allows many shapes: choice (D).
+      solution: String.raw`For (D), draw a base and a line parallel to it at the right height ({{ref:fig:r-ahsme51}}). The third vertex can be anywhere on that line, so the ratio of altitude to base allows many shapes: choice (D).
 
-(A) is SAS similarity and (E) is AA. In (B), twice the area is side times altitude for each side, so the altitudes $h_1,h_2,h_3$ give sides in the ratio $\frac1{h_1}:\frac1{h_2}:\frac1{h_3}$, and SSS similarity applies. (C) also determines the shape. The proof uses the point where the medians meet (G1.6.3).`
+(A) is SAS similarity and (E) is AA. In (B), twice the area is side times altitude for each side, so the altitudes $h_1,h_2,h_3$ give sides in the ratio $\frac1{h_1}:\frac1{h_2}:\frac1{h_3}$, and SSS similarity applies. (C) also determines the shape. The proof uses the point where the medians meet (G1.6.3).
+
+{{fig:r-ahsme51}}`
     },
     "r-cayley05": {
       kind: "practice", slug: "2005-cayley-contest-24", answer: "B", prompt: "Enter the letter of your choice.",
@@ -728,7 +748,9 @@ So $\frac x{AB}+\frac x{AC}=1$. Divide by $x$.`
     },
     "r-ahsme65": {
       kind: "practice", slug: "1965-ahsme-8", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The trapezoid has one third of the area, so the triangle cut off has two thirds. Its scale factor is $\sqrt{\frac23}=\frac{\sqrt6}3$, and the segment is $18\cdot\frac{\sqrt6}3=6\sqrt6$ inches, choice (A).`
+      solution: String.raw`The trapezoid has one third of the area, so the triangle cut off has two thirds ({{ref:fig:r-ahsme65}}). Its scale factor is $\sqrt{\frac23}=\frac{\sqrt6}3$, and the segment is $18\cdot\frac{\sqrt6}3=6\sqrt6$ inches, choice (A).
+
+{{fig:r-ahsme65}}`
     },
     "ch-ahsme75": {
       kind: "practice", slug: "1975-ahsme-26", answer: "C", prompt: "Enter the letter of your choice.",

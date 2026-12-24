@@ -217,4 +217,37 @@ polygon(f, [A, B, C, D]); names(f, [A, B, C, D], "ABCD")
 for q in (A, B, C, D): f.seg(P, q, "key")
 for q, t, sd in (((P[0], 0), "a", 1), ((s, P[1]), "b", 1), ((P[0], s), "c", 1), ((0, P[1]), "d", 1)): f.seg(P, q, "aux"); f.length(P, q, t, sd, True)
 f.point(P, "P", at=67); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"A": (3.0, 5.0), "B": O, "C": (10.0, 0.0), "D": (4.0, 0.0)}
+keep(draw("c-open", "Triangle ABC cut from A to the point D of BC with BD = 4 and DC = 6", "Both pieces have the height of the whole cake.", Z, given="ABCA", key="AD", fill="ABD", lens="BD=4; DC=6"))
+Z = {"B": O, "C": (4.0, 0.0), "P": (1.2, 2.6), "P′": (3.6, 2.6), "P″": (6.4, 2.6), "a": (0.0, 2.6), "b": (7.4, 2.6)}
+keep(draw("c-slide", "Three positions of P on a line parallel to BC", "$P$ stays at the same height above $BC$.", Z, given="BC", key="BPC", aux="ab B-P′-C B-P″-C", hide="a b", at={"P": 90, "P′": 90, "P″": 90}))
+Z = {"B": (-1.2, 0.0), "C": (1.2, 0.0), "A": (.5, 1.5), "a": (-3.0, 1.5), "b": (3.0, 1.5), "c": (-3.0, -1.5), "d": (3.0, -1.5), "A′": (-1.6, -1.5)}
+keep(draw("ex-locus", "The segment BC with the two parallel lines on which A can be", "Two lines, one on each side of $BC$ at the same distance.", Z, given="BC", key="ab cd", aux="BAC B-A′-C", hide="a b c d", at={"A": 90, "A′": -90}))
+Z = {"A": (0.0, 2 * math.sqrt(3.0)), "B": (-2.0, 0.0), "C": (2.0, 0.0), "H": O}
+keep(draw("p-fermat05", "The isosceles triangle with legs x + 1 and half base x - 1", "The altitude halves the base $2x-2$.", Z, given="ABCA", key="AH", right="H:AC", lens="AB=x + 1; AC=x + 1; HC=x − 1", names={"H": ""}))
+Z = {"A": (-5.0, 0.0), "C": (5.0, 0.0), "B": (-2.4, -4.2), "D": (-2.4, 5.8), "X": (-2.4, 0.0)}
+keep(draw("c-quad", "A quadrilateral with perpendicular diagonals of length 10 that do not halve each other", "Perpendicular diagonals of length $10$, crossing away from their midpoints.", Z, given="ABCDA", key="AC", key2="BD", right="X:AD", names={"X": ""}))
+Z = {"A": (-1.4, 0.0), "C": (4.4, 0.0), "B": (0.0, -2.2), "D": (0.0, 3.2), "X": O}
+keep(draw("p-ahsme59", "A quadrilateral with perpendicular diagonals and no equal or parallel sides", "Perpendicular diagonals, and no two sides equal or parallel.", Z, given="ABCDA", key="AC BD", right="X:AD", names={"X": ""}))
+Z = {"A": (-8.0, 0.0), "C": (8.0, 0.0), "B": (0.0, -6.0), "D": (0.0, 6.0), "X": O}
+keep(draw("p-lehigh06", "The rhombus with side 10 and half diagonals p and q", "Half diagonals $p$ and $q$, and side $10$.", Z, given="ABCDA", key="AC BD", right="X:CD", lens="AB=10; XC=p; XD=q", names={"X": ""}))
+Z = {"A": (1.2, 3.0), "B": (5.2, 3.0), "C": (6.0, 0.0), "D": O}; Z["K"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(polyarea([Z[k] for k in "ABK"]) / polyarea([Z[k] for k in "CDK"]), 4 / 9)
+keep(draw("c-wing", "The trapezoid ABCD with its diagonals meeting at K", "$AK:KC=2:3$. The triangles at the two legs have equal areas.", Z, given="ABCDA", key="AC BD", fill="AKD BKC", at={"K": 90}))
+Z = {"A": (1.4, 3.0), "B": (3.6, 3.0), "C": (6.0, 0.0), "D": O, "P": (8.6, 0.0), "Q": (8.6 + 8.1, 0.0), "R": (11.0, 3.0)}; Z["M"], Z["N"] = mid(Z["A"], Z["D"]), mid(Z["B"], Z["C"]); m = dist(Z["M"], Z["N"]); Z["Q"] = (8.6 + 2 * m, 0.0); assert near(polyarea([Z[k] for k in "ABCD"]), polyarea([Z[k] for k in "PQR"]))
+keep(draw("p-ahsme53", "A trapezoid with midsegment m and a triangle of the same height and area", "Equal areas and equal heights.", Z, given="ABCDA PQRP", key="MN", lens="MN!=m; PQ=18", names={k: "" for k in Z}))
+Z = {"D": (0.0, 4.0), "C": (1.0, 4.0), "A": (-1.4, 0.0), "B": (3.6, 0.0)}; Z["F"], Z["E"] = mid(Z["A"], Z["D"]), mid(Z["B"], Z["C"]); assert near(polyarea([Z[k] for k in "ABEF"]), 2 * polyarea([Z[k] for k in "FECD"]))
+keep(draw("p-amc05", "The trapezoid ABCD cut by the segment EF joining the midpoints of its legs", "$ABEF$ has twice the area of $FECD$.", Z, given="ABCDA", key="EF", fill="ABEF", ticks="AF FD BE*2 EC*2", lens="AB=a; DC=b"))
+Z = {"A": (1.6, 4.0), "B": O, "C": (6.0, 0.0), "D": (3.0, 0.0)}
+keep(draw("c-med", "Triangle ABC with D on BC and equal areas on both sides of AD", "Equal areas with a common height give $BD=DC$.", Z, given="ABCA", key="AD", fill="ABD", fill2="ADC", ticks="BD DC"))
+Z = {"A": (2.0, 5.0), "B": O, "C": (6.0, 0.0), "D": (8.0, 0.0)}
+keep(draw("c-line", "Triangle ABC with D on the line BC beyond C", "$BC=6$ and $BD=8$, with the same height from $A$.", Z, given="ABCA", key="AD CD", fill="ABC", lens="BC=6; CD=2"))
+Z = {"a": O, "b": (5.0, 0.0), "c": (5.0, 3.2), "d": (3.2, 3.2), "e": (3.2, 5.0), "f": (0.0, 5.0), "g": (5.0, 5.0)}
+keep(draw("c-corner", "A square with a small square cut out of its corner", "Two sides leave the boundary (dashed) and two equal ones join it (blue).", Z, given="defabc", key="cde", aux="cge", hide="a b c d e f g"))
+q = math.sqrt(s / 4 * 9); Z = {"A": O, "B": (3.0, 0.0), "C": (1.5, 1.5 * s), "p": (4.6, 0.0), "q": (4.6 + q, 0.0), "r": (4.6 + q, q), "t": (4.6, q)}
+keep(draw("r-03", "An equilateral triangle with side x and a square with side y of the same area", "The two areas are equal.", Z, given="ABCA pqrtp", fill="ABC pqrt", lens="AB=x; pq=y", names={k: "" for k in "ABC"}, hide="p q r t"))
+# ---- end of the figure pass ----
 done()
