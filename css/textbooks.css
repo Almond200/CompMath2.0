@@ -70,6 +70,7 @@ button.cp-mark:is(:hover, [aria-expanded="true"]) { background: var(--bg-card-ho
 button.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (pointer: coarse) { button.cp-mark::after { content: ""; position: absolute; inset: -8px -5px; } }
 span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical-align: -3px; }
+.cp-marks-note .cp-mark { width: auto; margin: 0 1px; vertical-align: -2px; }
 .cp-prob-head .cp-src { margin-left: auto; }
 .cp-root .lp-prob-head .cp-src a { color: var(--text-dim); }
 .cp-root .lp-prob-head .cp-src a:hover { color: var(--bk-ink); }

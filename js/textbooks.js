@@ -471,6 +471,8 @@
   const markSign = kind => MARKS[kind] ? `<span class="cp-mark cp-mark-${kind}">${MARKS[kind].svg}</span>` : "";
   const starsOf = id => { const m = (chapter && chapter.marks) || {}; return (m.veryHard || []).includes(id) ? "veryHard" : (m.hard || []).includes(id) ? "hard" : ""; };
   const marksHtml = id => [essential.has(id) ? "essential" : "", starsOf(id)].filter(Boolean).map(markHtml).join("");
+  // A practice set with essential problems says so at its top; the stars have no such line (owner, 2026-12-24).
+  const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note">This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest.</p>` : "";
   function itemHtml(id) {
     const it = chapter.items[id];
     if (!it) return `<p class="prob-note">[Missing item: ${esc(id)}]</p>`;
@@ -878,7 +880,7 @@
     const [teach, practice] = String(info.body || "").split(/^### Practice[ \t]*$/m);
     essential = new Set(info.essential || []);
     return `${note}<h1 class="learn-h"><span class="lb-code">${esc(info.code)}</span> ${esc(info.title)}</h1>
-      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n") + text(practice)}</div>${kit.practiceHtml(info.code)}`;
+      <div class="detail-body lp-body">${optionalHtml(info)}${text(teach)}${aboutHtml(b, ch, page, info.code)}${practice === undefined ? "" : text("### Practice\n") + essentialNote() + text(practice)}</div>${kit.practiceHtml(info.code)}`;
   }
 
   // A section whose title ends in "(Optional)" opens with one note, the same in every book (owner, 2026-12-23;

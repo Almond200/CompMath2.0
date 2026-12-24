@@ -1,10 +1,16 @@
 # Changelog
 
-**Symbols beside textbook problems: one icon for very hard, no line above the sets, Volume III marked (Claude, 2026-12-24; owner's request).**
+**Symbols beside textbook problems: one icon for very hard, a shorter line above long sets, Volume III marked (Claude, 2026-12-24; owner's request).**
 
 - *Very hard* is one icon now: a star with a second one to its top right.
-- *The line at the top of a set* that explained the symbols is gone. The popup explains them, and *How to Use This Book* has a part with each icon beside its meaning, in all twelve books.
+- *The line at the top of a set* no longer explains the stars. A long set still says to do the problems with a flag first; other sets have no line. The popup explains each symbol, and *How to Use This Book* has a part with each icon beside its meaning, in all twelve books.
 - *Volume III:* 106 hard and 42 very hard problems, picked from their solutions. All twelve books are marked now.
+
+**The app's code in nine files (Claude, 2026-12-24; owner's request).**
+
+- `js/app.js` went from 13,500 lines to 7,000. Eight areas have files of their own: a card's face, the Asymptote export, Settings, Practice, Learn with the search results, saved lists, contest pages and special pages. The code moved word for word, and nothing the app does or shows changed.
+- *How it was checked:* each move was compared with the version before it on 714 pages, 206 searches and 227 steps in Settings, lists, Practice, mocks, Arena and saved data. The moved text was also compared with the original.
+- `STATEMENTS_V` is now in `js/contest-pages.js`.
 
 **The marks beside textbook problems open on a click (Claude, 2026-12-24; owner's request).** The flag and the stars are now buttons. A click, a tap or Enter opens the same small popup as add-to-list, under the mark, and a second click, a click elsewhere or Escape closes it. Pointing at a mark no longer opens anything. It opens beside the mark that was pressed; the old label was tied to the start of the title. *How to Use This Book* says so in the eight books that have marks.
 

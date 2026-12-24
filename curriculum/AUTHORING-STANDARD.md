@@ -232,7 +232,7 @@ The books teach unfamiliar mathematics to students who will then use it alone. A
 
 **A hard first Example is fine too (owner, 2026-12-24).** A textbook often has to bring in something challenging, to make the reader think. A content review found 118 lessons whose easiest Example is rated above the middle of their Practice; the owner looked at this and wants it left as it is. Don't report it again as a fault or add easy Examples only for this reason.
 
-**Marks beside problems (owner, 2026-12-24).** Three marks, all picked by hand. *How to Use This Book* explains the ones that the book uses, each with its icon; no line in a chapter does.
+**Marks beside problems (owner, 2026-12-24).** Three marks, all picked by hand. *How to Use This Book* explains the ones that the book uses, each with its icon. A set with flags opens with one line about them; no line in a chapter explains the stars.
 
 - *Essential* (a flag): in a practice set of twelve problems or more, five to eight that a student should do on the first pass. They rise in difficulty and together show the main kinds of problem in the section. No proof, and none so hard that it stops a first reading. Shorter sets have none.
 - *Hard* (one star): hard for a reader of this volume. The idea is not shown in the section, or it is hidden, or several steps have to be found and joined. *Very hard* (a pair of stars): both, or an argument that most readers of the volume will not find in one sitting. Stars go on Practice, Review and Challenge Problems, wherever they stand.
