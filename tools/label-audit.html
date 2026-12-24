@@ -21,7 +21,7 @@
   a label printed on top of a marker dot (the "1"s sitting on the circle centres in the Soddy
   figure), or a stroke running through the glyphs. Those depend on real glyph widths and on
   where tidyDiagram() leaves each label, so this page renders every panel exactly as the app
-  does, runs the app's own tidyDiagram() on it (extracted from js/app.js, so it cannot drift),
+  does, runs the app's own tidyDiagram() on it (extracted from js/card-face.js, so it cannot drift),
   and then measures in the browser.
 
   Open:  http://127.0.0.1:8642/tools/label-audit.html   (window.__audit holds the findings)
@@ -35,7 +35,7 @@
 <script>
 (async function () {
   const out = document.getElementById("out"), stage = document.getElementById("stage");
-  const src = await (await fetch(new URLSearchParams(location.search).get("app") || "../js/app.js", { cache: "no-store" })).text();
+  const src = await (await fetch(new URLSearchParams(location.search).get("app") || "../js/card-face.js", { cache: "no-store" })).text();
   const start = src.indexOf("function tidyDiagram(svg)");
   let i = src.indexOf("{", start), depth = 0;
   for (; i < src.length; i++) { if (src[i] === "{") depth++; else if (src[i] === "}" && --depth === 0) break; }
