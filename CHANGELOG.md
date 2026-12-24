@@ -1,5 +1,11 @@
 # Changelog
 
+**The browser checks run on GitHub (Claude, 2026-12-24; owner's request).**
+
+- Every push to `main` that touches the app runs all the browser checks (`.github/workflows/browser.yml`), apart from the other checks and without holding up a merge. Until now three of them ran. Once a week every page of every textbook is opened too.
+- `tools/browser-checks.cjs` runs them, all or a share, with its own server. A pull request opens the pages of the textbook chapters it changed instead of a fixed list.
+- `tools/check-phone.cjs` is new: every kind of page at 375 px in both themes.
+
 **Searches have addresses, and bad addresses say so (Claude, 2026-12-24; owner's request).**
 
 - A search is at `#/search/<words>`: it can be reloaded, bookmarked and shared, and one Back returns to the page it was started from, at the same place. Typing changes the address in place, so a search is one step in the history. Emptying the box still goes back.

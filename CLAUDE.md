@@ -51,6 +51,9 @@ node tools/practice-gaps.js --check     # every card has two practice problems
 $JSC tools/validate-problem-db.js
 ```
 
+- **All the browser checks:** `node tools/browser-checks.cjs` runs them with its own server (no names: all; a name such as `check-browse`: that one; `pages 1/6`: a share of every textbook page). GitHub runs them on every push to `main` that touches the app (`.github/workflows/browser.yml`, started by hand with `gh workflow run browser.yml --ref <branch>`), so a session without a browser reads the result there.
+- **Phone width:** `tools/check-phone.cjs` opens every kind of page at 375 px in both themes.
+- **Two tabs, search addresses:** `tools/check-two-tabs.cjs` after changing how lists, settings or practice sets are saved; `tools/check-search-address.cjs` after changing the search box or `getRoute`.
 - **Textbooks:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/curriculum/check-pages.cjs` checks every page of the books, and with `PART=app` answering, saving, export and import, the links to the books from the rest of the app, and the old books' addresses.
 - **Settings previews / math rendering:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-settings-preview.cjs` compares the problem preview with Practice and the textbook screen with its page, in both themes.
 - **Tree topic picker:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8895 node tools/check-practice-topics.cjs` checks tree-only options, ancestor pools, counts/difficulty, sparse topics, keyboard/scroll, old/new saved sets and untimed exact-value grading in both themes at desktop/mobile sizes. See AUDITS.md (Tree-only Practice a topic).
