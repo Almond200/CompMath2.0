@@ -929,5 +929,6 @@ So the answer is $2266-2185=\boxed{81}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-arml09", "r-rev999", "r-pal5", "r-six", "r-lehigh06", "r-pumac19"] },
-  challenge: { title: "Challenge Problems", items: ["h-ahsme85", "h-aime16", "h-hmmt16", "h-aime00", "h-hmmt23"] }
+  challenge: { title: "Challenge Problems", items: ["h-ahsme85", "h-aime16", "h-hmmt16", "h-aime00", "h-hmmt23"] },
+  marks: { hard: ["h-aime00"], veryHard: ["h-hmmt23"] }
 };

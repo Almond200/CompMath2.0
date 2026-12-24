@@ -1159,5 +1159,6 @@ So these two give $4s^2+211=655$, and with the first kind the total is $655+22=\
     }
   },
   review: { title: "Review Problems", items: ["r-quot", "r-perp", "r-tan", "r-reflect", "r-orth", "r-spiral", "r-poly", "r-flank", "r-aime12", "r-amc19"] },
-  challenge: { title: "Challenge Problems", items: ["h-cmimc22", "h-aime09", "h-napoleon", "h-hmmt22", "h-aime12"] }
+  challenge: { title: "Challenge Problems", items: ["h-cmimc22", "h-aime09", "h-napoleon", "h-hmmt22", "h-aime12"] },
+  marks: { hard: ["h-hmmt22"], veryHard: ["h-aime12"] }
 };

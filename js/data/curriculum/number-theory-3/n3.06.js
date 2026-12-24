@@ -1041,5 +1041,6 @@ So the largest missing amount is $44-9=\boxed{35}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-two", "r-frob", "r-aime10", "r-amc18", "r-aime03", "r-smt21"] },
-  challenge: { title: "Challenge Problems", items: ["h-cmimc16", "h-smt22", "h-aime04", "h-bmt25", "h-aime22"] }
+  challenge: { title: "Challenge Problems", items: ["h-cmimc16", "h-smt22", "h-aime04", "h-bmt25", "h-aime22"] },
+  marks: { hard: ["p-aime11", "p-k2", "h-smt22", "h-aime04"], veryHard: ["h-bmt25", "h-aime22"] }
 };

@@ -893,5 +893,6 @@ So $E\ge-1$, with equality when $t^2+6t+2=0$, at the real values $t=-3\pm\sqrt7$
     }
   },
   review: { title: "Review Problems", items: ["r-amc02", "r-ahsme57", "r-lehigh08", "r-ahsme54", "r-own-dial", "r-ahsme70", "r-umd25", "r-own-hom", "r-amc24", "r-umd15", "r-lehigh10b", "r-aime08", "r-aime00"] },
-  challenge: { title: "Challenge Problems", items: ["h-umd09", "h-cmimc20", "h-umd19", "h-bmt18", "h-smt23"] }
+  challenge: { title: "Challenge Problems", items: ["h-umd09", "h-cmimc20", "h-umd19", "h-bmt18", "h-smt23"] },
+  marks: { hard: ["p-reverse"] }
 };

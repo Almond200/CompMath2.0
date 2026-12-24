@@ -924,5 +924,6 @@ This gives $t^2=t+1$, so $AB:BC=\tfrac{1+\sqrt5}2$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc24", "r-amc20a", "r-amc06", "r-pumac22", "r-bmt16", "r-image", "r-center", "r-fix", "r-glide", "r-scaled", "r-reverse", "r-homs", "r-indirect", "r-two"] },
-  challenge: { title: "Challenge Problems", items: ["h-kite", "h-aime17", "h-aime13", "h-cmimc19", "h-aime15"] }
+  challenge: { title: "Challenge Problems", items: ["h-kite", "h-aime17", "h-aime13", "h-cmimc19", "h-aime15"] },
+  marks: { hard: ["h-aime13", "h-cmimc19"], veryHard: ["h-aime15"] }
 };

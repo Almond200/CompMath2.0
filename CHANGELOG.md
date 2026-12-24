@@ -1,5 +1,11 @@
 # Changelog
 
+**Symbols beside textbook problems: one icon for very hard, no line above the sets, Volume III marked (Claude, 2026-12-24; owner's request).**
+
+- *Very hard* is one icon now: a star with a second one to its top right.
+- *The line at the top of a set* that explained the symbols is gone. The popup explains them, and *How to Use This Book* has a part with each icon beside its meaning, in all twelve books.
+- *Volume III:* 106 hard and 42 very hard problems, picked from their solutions. All twelve books are marked now.
+
 **The marks beside textbook problems open on a click (Claude, 2026-12-24; owner's request).** The flag and the stars are now buttons. A click, a tap or Enter opens the same small popup as add-to-list, under the mark, and a second click, a click elsewhere or Escape closes it. Pointing at a mark no longer opens anything. It opens beside the mark that was pressed; the old label was tied to the start of the title. *How to Use This Book* says so in the eight books that have marks.
 
 **Marks beside the textbooks' problems: Volume II (Claude, 2026-12-24).** 146 hard problems have one star and 42 very hard ones two, picked from their solutions like those of Volume I. No practice set here reaches twelve problems, so there are no flags. *How to Use This Book* explains the stars. Volume III follows.

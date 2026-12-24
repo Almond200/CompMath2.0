@@ -354,5 +354,6 @@ __Count, then divide.__ Each cycle gives $8\cdot2$ labelings, so $480$ of the $8
     }
   },
   review: { title: "Review Problems", items: ["r-weight", "r-modp", "r-trace"] },
-  challenge: { title: "Challenge Problems", items: ["h-eight", "h-aime01"] }
+  challenge: { title: "Challenge Problems", items: ["h-eight", "h-aime01"] },
+  marks: { hard: ["p-seven"], veryHard: ["h-aime01"] }
 };

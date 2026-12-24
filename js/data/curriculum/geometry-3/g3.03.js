@@ -1088,5 +1088,6 @@ This gives $q+6\sqrt q-26=0$, so $\sqrt q=\sqrt{35}-3$ and $q=44-6\sqrt{35}$. Th
     }
   },
   review: { title: "Review Problems", items: ["r-chord", "r-kp", "r-heptagon", "r-chain", "r-family", "r-feet", "r-coaxial", "r-four", "r-hidden", "r-tangents", "r-gimy", "r-amc09", "r-tan-dist", "r-mid", "r-medial", "r-hom", "r-perp"] },
-  challenge: { title: "Challenge Problems", items: ["h-amc15", "h-cmimc17", "h-aime08", "h-aime05", "h-aime19"] }
+  challenge: { title: "Challenge Problems", items: ["h-amc15", "h-cmimc17", "h-aime08", "h-aime05", "h-aime19"] },
+  marks: { hard: ["p-cmimc22", "h-aime05"], veryHard: ["h-aime19"] }
 };

@@ -79,6 +79,15 @@ Items are numbered through the chapter by kind: "Example 7.4" is the fourth Exam
 
 In Geometry II a section usually named its method. Here the naming fades on purpose. A Practice Problem late in a section may be best done by an earlier chapter's method, Review Problems never say what they need, and Chapter G3.12 is built of problems that could belong anywhere. When a solution could go two ways, it often shows both and says what made one shorter. Reading that comparison is part of the work.
 
+### The symbols beside a problem
+
+Some problems have a symbol after their number. Click or tap it to see what it means.
+
+- {{mark:hard}} __Hard:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- {{mark:veryHard}} __Very hard:__ one of the hardest problems in this book. Take your time, and come back another day if you need to.
+
+Hard and very hard problems occur among the Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a symbol can still take some work.
+
 ### Hints
 
 A few of the hardest Practice, Review and Challenge Problems have one or two hints, each behind a line reading Hint. A hint is a question or a pointer, never a step of the solution. Open one only after a real attempt, and the second only if the first was not enough. Examples and Checkpoints never have hints.

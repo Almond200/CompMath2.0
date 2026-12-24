@@ -623,5 +623,6 @@ $$\sum_{k=1008}^{2016}\frac{2(k+1)}{2017\cdot2018}=\frac{2\cdot1513\cdot1009}{20
     }
   },
   review: { title: "Review Problems", items: ["r-report", "r-mode", "r-kth", "r-dice", "r-wait", "r-smt"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime26", "h-aime17", "h-hmmt19"] }
+  challenge: { title: "Challenge Problems", items: ["h-aime26", "h-aime17", "h-hmmt19"] },
+  marks: { hard: ["h-aime17", "h-hmmt19"] }
 };

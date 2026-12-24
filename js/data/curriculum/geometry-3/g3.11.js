@@ -1392,5 +1392,6 @@ of the cube. The water is $216\cdot\tfrac{83}{96}=\tfrac{747}4$ cubic meters, an
     },
   },
   review: { title: "Review Problems", items: ["r-amc22", "r-aime00", "r-ahsme93", "r-amc12b", "r-pumac17", "r-amc16", "r-aime99", "r-pumac23", "r-lehigh11", "r-ahsme90", "r-amc05", "r-hmmt04", "r-amc12", "r-aime12"] },
-  challenge: { title: "Challenge Problems", items: ["h-smt13", "h-bmt23", "h-aime20", "h-aime15", "h-cmimc20", "h-aime02", "h-aime23"] }
+  challenge: { title: "Challenge Problems", items: ["h-smt13", "h-bmt23", "h-aime20", "h-aime15", "h-cmimc20", "h-aime02", "h-aime23"] },
+  marks: { hard: ["p-box", "p-wedge", "r-aime99", "h-cmimc20", "h-aime02"], veryHard: ["h-aime23"] }
 };

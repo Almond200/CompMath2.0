@@ -87,6 +87,15 @@ Every count in this book can be checked on a small case, and many of the solutio
 
 Several Practice, Review and Challenge Problems ask for a proof instead of a number. They have a box for your argument, and their solution can be opened once something is written. The theorems of this book are proved in full in the text, and the proofs are part of what is taught: most of the methods are proofs that a certain record, switch or symmetry does what it claims.
 
+### The symbols beside a problem
+
+Some problems have a symbol after their number. Click or tap it to see what it means.
+
+- {{mark:hard}} __Hard:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- {{mark:veryHard}} __Very hard:__ one of the hardest problems in this book. Take your time, and come back another day if you need to.
+
+Hard and very hard problems occur among the Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a symbol can still take some work.
+
 ### Hints
 
 A few of the hardest Practice, Review and Challenge Problems have one or two hints, each behind a line reading Hint. Open a hint only after a real attempt, and the second only if the first was not enough. Most problems have no hint, and Examples and Checkpoints never do.

@@ -593,5 +593,6 @@ __The table.__ Record the multiset of column counts. After row $1$: $\{1,1,0,0\}
     }
   },
   review: { title: "Review Problems", items: ["r-k4", "r-tile", "r-runs", "r-abc", "r-aime06", "r-aime25"] },
-  challenge: { title: "Challenge Problems", items: ["h-aime07", "h-duke18", "h-hmmt12"] }
+  challenge: { title: "Challenge Problems", items: ["h-aime07", "h-duke18", "h-hmmt12"] },
+  marks: { hard: ["h-duke18", "h-hmmt12"], veryHard: ["p-peacock"] }
 };

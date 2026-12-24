@@ -631,5 +631,6 @@ The assignments in which every delegate qualifies number $1680-540+108-18=1230$,
     }
   },
   review: { title: "Review Problems", items: ["r-onto", "r-237", "r-env", "r-hmmt05", "r-aime21", "r-smt21", "r-bmt16"] },
-  challenge: { title: "Challenge Problems", items: ["h-n7", "h-smt19", "h-aime18", "h-aime11"] }
+  challenge: { title: "Challenge Problems", items: ["h-n7", "h-smt19", "h-aime18", "h-aime11"] },
+  marks: { hard: ["p-cmimc17", "h-aime18", "h-aime11"] }
 };

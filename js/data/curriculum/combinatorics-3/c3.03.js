@@ -773,5 +773,6 @@ __Together.__ $42^2-1=41\cdot43=1763$, and the residue that is $2$ modulo $41$ a
     }
   },
   review: { title: "Review Problems", items: ["r-vdm", "r-pairs", "r-prime", "r-hmmt23", "r-smt12", "r-lehigh", "r-rlgv"] },
-  challenge: { title: "Challenge Problems", items: ["h-circ", "h-quiz", "h-bmt22", "h-hmmt21"] }
+  challenge: { title: "Challenge Problems", items: ["h-circ", "h-quiz", "h-bmt22", "h-hmmt21"] },
+  marks: { hard: ["p-aime14", "h-quiz"], veryHard: ["h-hmmt21"] }
 };

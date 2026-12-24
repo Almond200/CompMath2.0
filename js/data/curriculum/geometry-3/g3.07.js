@@ -1201,5 +1201,6 @@ $$BG:FG=270:170=\boxed{27:17}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-zero", "r-det", "r-line", "r-circle", "r-conj", "r-affine", "r-umd16", "r-mmaths23", "r-ahsme71", "r-ahsme65", "r-hmmt06", "r-aime02"] },
-  challenge: { title: "Challenge Problems", items: ["h-hmmt25", "h-aime89", "h-hmmt15", "h-aime03", "h-hmmt99"] }
+  challenge: { title: "Challenge Problems", items: ["h-hmmt25", "h-aime89", "h-hmmt15", "h-aime03", "h-hmmt99"] },
+  marks: { hard: ["p-pumac18", "h-hmmt15", "h-aime03"], veryHard: ["h-hmmt99"] }
 };

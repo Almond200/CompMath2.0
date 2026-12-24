@@ -232,10 +232,10 @@ The books teach unfamiliar mathematics to students who will then use it alone. A
 
 **A hard first Example is fine too (owner, 2026-12-24).** A textbook often has to bring in something challenging, to make the reader think. A content review found 118 lessons whose easiest Example is rated above the middle of their Practice; the owner looked at this and wants it left as it is. Don't report it again as a fault or add easy Examples only for this reason.
 
-**Marks beside problems (owner, 2026-12-24).** Three marks, all picked by hand.
+**Marks beside problems (owner, 2026-12-24).** Three marks, all picked by hand. *How to Use This Book* explains the ones that the book uses, each with its icon; no line in a chapter does.
 
 - *Essential* (a flag): in a practice set of twelve problems or more, five to eight that a student should do on the first pass. They rise in difficulty and together show the main kinds of problem in the section. No proof, and none so hard that it stops a first reading. Shorter sets have none.
-- *Hard* (one star): hard for a reader of this volume. The idea is not shown in the section, or it is hidden, or several steps have to be found and joined. *Very hard* (two stars): both, or an argument that most readers of the volume will not find in one sitting. Stars go on Practice, Review and Challenge Problems, wherever they stand.
+- *Hard* (one star): hard for a reader of this volume. The idea is not shown in the section, or it is hidden, or several steps have to be found and joined. *Very hard* (a pair of stars): both, or an argument that most readers of the volume will not find in one sitting. Stars go on Practice, Review and Challenge Problems, wherever they stand.
 - Use the rating to find candidates (from about 1900 in Volume I, 2300 in Volume II, 2800 in Volume III, and our own unrated problems), then decide from the solution. A high rating alone earns no star: many highly rated problems are one familiar step.
 - Keep stars rare in Practice and Review, about one problem in twenty. In a Challenge set about half may have one.
 

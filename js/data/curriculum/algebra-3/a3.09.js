@@ -1118,5 +1118,6 @@ __Sum.__ Over the $22$ values of $x$, the term $1$ gives $22$, and each of the s
     }
   },
   review: { title: "Review Problems", items: ["r-own-prod", "r-ahsme87", "r-own-class", "r-own-image", "r-lehigh19", "r-aime11", "r-chmmc22"] },
-  challenge: { title: "Challenge Problems", items: ["h-pumac24", "h-smt24", "h-pumac23", "h-pumac25", "h-hmmt07", "h-hmmt13"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac24", "h-smt24", "h-pumac23", "h-pumac25", "h-hmmt07", "h-hmmt13"] },
+  marks: { hard: ["p-hmmt21", "p-aime04", "h-pumac24", "h-pumac23"], veryHard: ["p-aime13", "h-hmmt07", "h-hmmt13"] }
 };
