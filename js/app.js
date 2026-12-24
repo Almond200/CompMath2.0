@@ -5324,7 +5324,7 @@
       <div class="home">
         <div class="hm-intro">
           <h1 class="hm-name">Competition Math Reference</h1>
-          <p class="hm-sub">Formulas, methods, patterns, textbooks, and real contest problems for AMC 10/12, AIME, and olympiad, all linked to each other.</p>
+          <p class="hm-sub">Formulas, methods, patterns, textbooks, and real contest problems for AMC 8, AMC 10/12, AIME, and olympiad, all linked to each other.</p>
         </div>
         <nav class="hm-spaces" aria-label="Spaces">
           ${spaceTile("arena", "Placement and rated sessions")}
@@ -7184,7 +7184,8 @@
   function textbookShelfHtml() {
     return `<section class="sh-section" id="learn-books">
         <h3>Textbooks</h3>
-        <p class="learn-note">Four subjects, each in three volumes: Volume I starts from the basics, Volume II goes deeper into each topic, and Volume III takes on the hardest problems. Open a book to see its chapters and sections.</p>
+        <p class="learn-note">Four subjects, each in three volumes. Volume I starts from the basics and fits the AMC 8 and the first half of the AMC 10. Volume II goes deeper, for the AMC 10 and 12 and the first AIME problems. Volume III takes on the AIME and harder contests. Open a book to see its chapters and sections.</p>
+        <p class="learn-note">New to contests? Start with <a href="${Textbooks.contentsHash(TEXTBOOKS[0])}">${escapeAttr(TEXTBOOKS[0].title)}</a>. Its first two chapters prepare you for the other Volume I books.</p>
         ${Textbooks.shelfHtml()}
         <button type="button" class="show-more-btn bk-more" id="bk-more" hidden></button>
       </section>`;
