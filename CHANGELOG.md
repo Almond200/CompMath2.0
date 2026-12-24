@@ -1,5 +1,11 @@
 # Changelog
 
+**Two open tabs no longer erase each other's work (Claude, 2026-12-24; owner's request).**
+
+- A practice set finished in one tab stays finished, with its answers, when an older tab of the app saves or closes. While a set is open in two tabs, answers given in both are kept, and a mock's clock never gets time back.
+- Study lists and settings: a save writes only what was changed in that tab, so a list made or a setting changed in another tab stays. Tabs also show each other's changes at once.
+- `js/tab-sync.js` does the merging. `tests/tab-sync.cjs` and `tools/check-two-tabs.cjs` (two real tabs) check it. What is stored keeps its form.
+
 **Figures on the topic results (Claude, 2026-12-24; owner's request).**
 
 - A topic found in the main search has a box like the other results: its number of problems and their years, the contests with most of them, the median rating and the range of the middle half, and the cards used most. Topics with subtopics keep their list and show the first three rows under it.

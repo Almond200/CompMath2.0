@@ -330,20 +330,29 @@
       autoGroup: P.autoGroup === false ? false : true
     };
   }
+  function settingsRecord() {
+    return {
+      filter: { tiers: [...state.filter.tiers], importances: [...state.filter.importances] },
+      prefs: {
+        layout: state.layout, diagrams: state.diagrams,
+        density: state.density, notation: state.notation, angles: state.angles,
+        text: state.text, lines: state.lines, tags: state.tags, autoGroup: state.autoGroup,
+        order: state.order, captions: state.captions, cols: state.cols, scroll: state.scroll, hoverLabels: state.hoverLabels,
+        tools: state.tools, contestLists: state.contestLists, strategy: state.strategy, strategyChosen: !!state.strategyChosen, lessonLinks: state.lessonLinks, lessonLinksChosen: !!state.lessonLinksChosen, studySidebars: state.studySidebars, bookRail: state.bookRail, arenaProblems: state.arenaProblems,
+        mockStudy: state.mockStudy, setStudy: state.setStudy, searchSpoilers: state.searchSpoilers
+      }
+    };
+  }
+  // The settings as this tab last read or saved them: a save writes only what changed here since,
+  // so a setting changed in another tab stays (js/tab-sync.js).
+  let settingsBase;
   function saveSettings() {
     try {
-      const out = {
-        filter: { tiers: [...state.filter.tiers], importances: [...state.filter.importances] },
-        prefs: {
-          layout: state.layout, diagrams: state.diagrams,
-          density: state.density, notation: state.notation, angles: state.angles,
-          text: state.text, lines: state.lines, tags: state.tags, autoGroup: state.autoGroup,
-          order: state.order, captions: state.captions, cols: state.cols, scroll: state.scroll, hoverLabels: state.hoverLabels,
-          tools: state.tools, contestLists: state.contestLists, strategy: state.strategy, strategyChosen: !!state.strategyChosen, lessonLinks: state.lessonLinks, lessonLinksChosen: !!state.lessonLinksChosen, studySidebars: state.studySidebars, bookRail: state.bookRail, arenaProblems: state.arenaProblems,
-          mockStudy: state.mockStudy, setStudy: state.setStudy, searchSpoilers: state.searchSpoilers
-        }
-      };
-      localStorage.setItem("mq-settings", JSON.stringify(out));
+      const ours = settingsRecord();
+      let stored = null;
+      try { stored = JSON.parse(localStorage.getItem("mq-settings") || "null"); } catch (e) {}
+      localStorage.setItem("mq-settings", JSON.stringify(stored ? window.TabSync.mergeSettings(settingsBase, ours, stored) : ours));
+      settingsBase = ours;
       return true;
     } catch (e) { return storageFailed(); }
   }
@@ -388,6 +397,14 @@
     tags: _loaded.tags,          // keyword chips on the card face
     autoGroup: _loaded.autoGroup // group a saved list into sections instead of one flat run
   };
+  settingsBase = settingsRecord();
+  // A setting changed in another tab applies here too, except one changed here that could not be saved.
+  function pullSettings() {
+    const ours = settingsRecord(), unsaved = {};
+    for (const key of Object.keys(ours.prefs)) if (!window.TabSync.same(ours.prefs[key], settingsBase.prefs[key])) unsaved[key] = state[key];
+    Object.assign(state, loadSettings(), unsaved);
+    settingsBase = settingsRecord();
+  }
   // Four spaces, one per kind, switched from the top bar, each with its own sidebar and tint:
   // FORMULAS (what is true), METHODS (what you can do), PATTERNS (what you are looking at) and
   // PRACTICE (can you use it: the problem database, single problems and study lists). Methods and
@@ -1504,9 +1521,11 @@
   // one-click star and the named study lists share the same storage. Older
   // installs kept a bare "mq-stars" array — migrate it into the Starred list.
   let lists;
+  let listsBase = null;   // the stored text this tab last read or wrote
   function loadLists() {
     let raw = null;
     try { raw = localStorage.getItem("mq-lists"); lists = JSON.parse(raw || "null"); } catch (e) { lists = null; }
+    listsBase = lists ? raw : null;
     if (!lists || !Array.isArray(lists.items)) {
       // Saved lists that can't be read are copied aside once before a fresh record replaces them,
       // and a note says so (audit item 107); missing lists are simply started.
@@ -1535,8 +1554,26 @@
     // (`.map(id => BY_ID[id]).filter(Boolean)`), so an id the library cannot currently see
     // is invisible rather than broken, and it reappears intact when the data does.
   }
+  // Takes in what another tab saved since this one last read or wrote the lists, keeping what
+  // changed here (js/tab-sync.js). The list objects stay the same ones, since open pages hold them.
+  function pullLists() {
+    let raw = null, stored = null;
+    try { raw = localStorage.getItem("mq-lists"); if (raw != null && raw !== listsBase) stored = JSON.parse(raw); } catch (e) {}
+    if (!stored || !Array.isArray(stored.items)) return false;
+    const merged = window.TabSync.mergeLists(JSON.parse(listsBase || "null"), lists, stored);
+    const held = new Map(lists.items.map(l => [l.id, l]));
+    lists.items = merged.items.map(l => {
+      const mine = held.get(l.id);
+      if (!mine || mine === l) return l;
+      for (const key of Object.keys(mine)) if (!(key in l)) delete mine[key];
+      return Object.assign(mine, l);
+    });
+    listsBase = raw;
+    return true;
+  }
   function saveLists() {
-    try { localStorage.setItem("mq-lists", JSON.stringify(lists)); return true; }
+    pullLists();
+    try { const text = JSON.stringify(lists); localStorage.setItem("mq-lists", text); listsBase = text; return true; }
     catch (e) { return storageFailed(); }
   }
   function getList(id) { return lists.items.find(l => l.id === id); }
@@ -5284,6 +5321,7 @@
     }
     const inc = d["mq-lists"];
     if (inc && Array.isArray(inc.items)) {
+      pullLists();
       const merged = JSON.parse(JSON.stringify(lists));   // a copy: the lists in use stay as they are until the import succeeds
       inc.items.forEach(l => {
         if (!l || typeof l.id !== "string" || !Array.isArray(l.ids)) return;
@@ -6418,7 +6456,7 @@
     clearTimeout(practiceSaveTimer);
     if (!topicPracticeSet) return;
     practiceSessions.checkpoint(topicPracticeSet);
-    try { practiceSessions.save(localStorage, topicPracticeSet); practiceSaveFailed = false; }
+    try { if (practiceSessions.save(localStorage, topicPracticeSet)) showPulledPractice(); practiceSaveFailed = false; }
     catch (err) { practiceSaveFailed = true; }
     const status = $content.querySelector('#practice-save-status');
     if (status) { status.hidden = !practiceSaveFailed; status.textContent = practiceSaveFailed ? 'Saving is unavailable in this browser. Keep this tab open to retain your set.' : ''; }
@@ -6428,9 +6466,17 @@
     practiceSessions.pause(topicPracticeSet);
     savePractice();
   }
-  window.addEventListener('pagehide', pausePractice);
+  const onPracticeSet = () => !!topicPracticeSet && location.hash.startsWith('#/practice/set/');
+  // Another tab worked on, or finished, the set this tab holds: take that in and show it.
+  function showPulledPractice() { setTimeout(() => { if (onPracticeSet() && !document.hidden) renderTopicPracticeSet(); }, 0); }
+  function pullPractice() {
+    try { if (topicPracticeSet && practiceSessions.sync(localStorage, topicPracticeSet)) showPulledPractice(); } catch (err) {}
+  }
+  // Leaving the set's page has saved it already, so a tab that has moved on writes nothing when it closes.
+  window.addEventListener('pagehide', () => { if (onPracticeSet()) pausePractice(); });
   document.addEventListener('visibilitychange', () => {
-    if (!topicPracticeSet || !location.hash.startsWith('#/practice/set/')) return;
+    if (!onPracticeSet()) return;
+    if (!document.hidden) pullPractice();
     if (document.hidden) pausePractice();
     else if (topicPracticeSet.status !== 'finished') {
       practiceSessions.resume(topicPracticeSet);
@@ -7027,7 +7073,9 @@
     clearInterval(mockClockInterval);mockClockInterval=0;
     const { practiceSetId: id, practiceReview, practiceReviewIndex } = getRoute();
     if (!topicPracticeSet || topicPracticeSet.id !== id) {
-      try { topicPracticeSet = practiceSessions.read(localStorage).find(s => s.id === id); } catch (err) { topicPracticeSet = null; }
+      try { topicPracticeSet = practiceSessions.open(localStorage, id); } catch (err) { topicPracticeSet = null; }
+    } else {
+      try { practiceSessions.sync(localStorage, topicPracticeSet); } catch (err) {}
     }
     const set = topicPracticeSet;
     if (!set) {
@@ -7569,6 +7617,21 @@
     });
     update();
   }
+  // Lists, settings and the practice set in progress saved in another tab show here as well.
+  window.addEventListener("storage", event => {
+    if (event.newValue == null) return;
+    if (event.key === practiceSessions.KEY) pullPractice();
+    if (event.key === "mq-settings") {
+      pullSettings(); applyLayout(); updateGearActive(); refreshSettingsControls();
+      if (location.hash.startsWith("#/settings")) renderSettingsPage();
+    }
+    if (event.key === "mq-lists" && pullLists()) {
+      new Set([...document.querySelectorAll(".star-btn[data-star]")].map(b => b.dataset.star)).forEach(syncStarButtons);
+      // The list editor's Undo steps were taken before the other tab's change, so they go.
+      if (groupEdit && getList(groupEdit.listId)) { groupEdit.undo = []; groupEdit.redo = []; geRefresh(); }
+      else if (["list", "lists", "learn"].includes(getRoute().type) && !document.activeElement?.closest("input, textarea, [contenteditable='true']")) render();
+    }
+  });
   // Cross-tab updates to a draft alone can leave the active text input mounted.
   window.addEventListener("storage", event => {
     if (event.key === practiceSessions.KEY || event.key === activity.KEY || event.key === window.Arena.KEY) notifyStudyUpdate();
