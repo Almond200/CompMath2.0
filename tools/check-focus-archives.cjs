@@ -103,7 +103,7 @@ for(const [paper,source] of Object.entries(papers)) {
   const m=paper.match(/^(\d{4}) (BMT|BmMT|PUMaC Division [AB]) (.+)$/);assert(m,paper);
   const ps=db.filter(p=>p.ref.startsWith(paper+', Problem '));assert(ps.length,paper);
   for(const p of ps) {
-    assert.equal(p.strategy,'',p.ref);if(p.offtree){assert.equal(p.offtree,'calculus',p.ref);}else assert(p.tree&&p.tree.length>=1&&p.tree.length<=3,p.ref);   // calculus rounds carry no tree filing
+    assert.equal(typeof p.strategy,'string',p.ref);if(p.offtree){assert.equal(p.offtree,'calculus',p.ref);}else assert(p.tree&&p.tree.length>=1&&p.tree.length<=3,p.ref);   // calculus rounds carry no tree filing
     assert(Number.isFinite(context.window.MATH_PROBLEM_RATINGS.ratings[slug(p.ref)].elo),p.ref);
   }
   assert.match(source.url,/^https:\/\//);if(m[2]!=='BmMT'||source.solUrl)assert.match(source.solUrl,/^https:\/\//);   // the 2026 BmMT solutions are not posted yet

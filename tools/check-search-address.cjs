@@ -28,7 +28,9 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   await page.goBack();
   await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
   assert.equal(await box.inputValue(), '', 'one Back leaves the search, however it was typed');
-  await page.waitForFunction(() => Math.abs(scrollY - 900) < 60);
+  await page.waitForFunction(() => Math.abs(scrollY - 900) < 60, null, { timeout: 4000 }).catch(async () => {
+    assert.fail('Back returns to the same place: ' + JSON.stringify(await page.evaluate(() => [scrollY, document.documentElement.scrollHeight, history.state])));
+  });
 
   // Emptying the box returns to where the search began, and the box keeps the focus.
   await box.click(); await box.pressSequentially('ptolemy', { delay: 30 }); await results.waitFor();

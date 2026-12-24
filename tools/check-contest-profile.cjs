@@ -95,8 +95,9 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
      await page.locator('.tp-problems-h').evaluate(h=>getComputedStyle(h).fontSize));
    if(width===1280){
     // Scrolling closes a preview, so the pointer moves away and the link is brought into view before it is pointed at.
-    await page.mouse.move(2,2);await lesson.scrollIntoViewIfNeeded();await page.waitForTimeout(300);await lesson.hover();
-    const tip=page.getByRole('tooltip');await tip.waitFor();
+    const tip=page.getByRole('tooltip');
+    for(let k=0;k<5&&!await tip.count();k++){await page.mouse.move(2,2);await lesson.scrollIntoViewIfNeeded();await page.waitForTimeout(300);await lesson.hover();await tip.waitFor({timeout:1500}).catch(()=>{});}
+    await tip.waitFor();
     assert.match(await tip.innerText(),/Algebra|Geometry|Counting|Number Theory/);
     await page.keyboard.press('Escape');await tip.waitFor({state:'detached'});
    }

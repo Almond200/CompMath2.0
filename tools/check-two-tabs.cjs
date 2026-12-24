@@ -57,7 +57,7 @@ const stored = (page, key) => page.evaluate(k => JSON.parse(localStorage.getItem
     await newer.goto(base + '/#/practice/set/' + id);
     await newer.locator('#practice-answer').fill('277');
     await newer.locator('#finish-practice').click();
-    await newer.getByRole('button', { name: 'Finish and review' }).click();
+    await newer.locator('.app-confirm').getByRole('button', { name: 'Finish and review' }).click();
     await newer.waitForFunction(id => PracticeSessions.read(localStorage).find(s => s.id === id).status === 'finished', id);
     if (!deaf) await older.locator('#practice-answer').waitFor({ state: 'detached' });
     await older.close({ runBeforeUnload: false });

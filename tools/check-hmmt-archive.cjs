@@ -98,7 +98,8 @@ for (const refs of sharedPapers) {
             assert.match(await page.locator('.elo-box .elo-num').innerText(), /^\d+$/);
             const note = await page.locator('.chain-official-note').innerText();
             const solution = year === 2000 && round === 'Algebra' ? ({4:6, 5:4, 6:5}[number] || number) : number;
-            assert(note.includes(solution !== number ? `paper problem ${number} is solution ${solution}.` : `this is problem ${number}.`));
+            // A corrected answer's grading note stands in place of the pointer into the PDF.
+            if (!note.startsWith('Grading note.')) assert(note.includes(solution !== number ? `paper problem ${number} is solution ${solution}.` : `this is problem ${number}.`));
             if (year === 2000) {
               assert(note.includes('headed “Rice Mathematics Tournament 2000.”'));
               assert.equal(await page.locator('.chain-official-note a').getAttribute('href'), 'https://www.hmmt.org/www/archive/32');

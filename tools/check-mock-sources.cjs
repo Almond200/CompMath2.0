@@ -17,7 +17,7 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   assert.equal(await submit.isDisabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /^0 eligible questions/);
   // Metadata-only sources use the established official-paper/self-check flow.
   await form.locator('[data-mock-source="PUMaC Division B"]').click();
-  assert.equal(await submit.isEnabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /closest available questions/);
+  assert.equal(await submit.isEnabled(), true); assert.match(await form.locator('#mock-contest-status').innerText(), /^\d[\d,]* eligible questions in the selected contests\./);
   await page.locator('#pr-topic .pr-fams summary').click();
   await page.locator('#pr-topic [data-pr-all="off"]').click();
   assert.equal(await form.locator('[data-mock-source="PUMaC Division B"]').getAttribute('aria-pressed'), 'true', 'concept contest changes do not replace the mock chooser');

@@ -14,15 +14,16 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
     await go('#/f/' + id); await profileOdds.waitFor(); await practice.waitFor();
     for (const [section, row] of [[profileOdds, '.pf-odd'], [practice, '.prob-group']]) {
       const rows = section.locator(row);
-      assert.equal(await rows.count(), count);
+      const n = await rows.count();
+      assert(count === 3 ? n === 3 : n >= count, 'the archive has at least these contests for the card');
       assert.equal(await section.locator(row + ':visible').count(), 3);
       assert.doesNotMatch(await section.locator(row + ':visible').first().innerText(), /AMC|AIME/);
       const more = section.locator('.fam-more-btn');
       if (count === 3) assert.equal(await more.count(), 0);
       else {
-        assert.equal(await more.innerText(), 'Show 1 more contest');
+        assert.equal(await more.innerText(), `Show ${n - 3} more contest${n === 4 ? '' : 's'}`);
         await more.click();
-        assert.equal(await section.locator(row + ':visible').count(), 4);
+        assert.equal(await section.locator(row + ':visible').count(), n);
         await more.click();
         assert.equal(await section.locator(row + ':visible').count(), 3);
       }

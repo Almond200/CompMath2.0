@@ -2912,7 +2912,12 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 :root[data-theme="dark"] .seg button[aria-checked="true"] { background: var(--accent-soft); box-shadow: none; }
 .set-body { padding: 0 0 var(--sp-3); }
 .set-body .lab-row { margin-top: 10px; }
-@media (max-width: 620px) { .set-row { flex-direction: column; align-items: flex-start; gap: var(--sp-2); } }
+@media (max-width: 620px) {
+  .set-row { flex-direction: column; align-items: flex-start; gap: var(--sp-2); }
+  /* Long choices wrap inside their buttons instead of running past the screen. */
+  .seg { flex: 0 1 auto; max-width: 100%; }
+  .seg button { white-space: normal; }
+}
 
 /* ---------- Practice: every contest year one click away, and the study lists inline ---------- */
 .ct-find { margin: 14px 0 8px; max-width: 460px; }
