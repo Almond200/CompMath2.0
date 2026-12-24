@@ -1869,6 +1869,8 @@
     if (location.hash !== href) {
       if (getRoute().searchQuery != null && !fresh) history.replaceState({ typed: !!history.state?.typed }, "", href);
       else {
+        // Typing begun during the browser's glide to the box: the page's own place is the one to keep.
+        if (searchHold && performance.now() < searchHold.until) window.scrollTo({ top: searchHold.y, behavior: "instant" });
         saveScrollPlace();
         if (onPracticeSet()) pausePractice();
         history.pushState({ typed: true }, "", href);
@@ -12390,7 +12392,7 @@
     try { $search.setSelectionRange(n, n); } catch (err) {}
   });
   // The page's place before the box had focus: the glide starts before the focus event fires.
-  let searchRestY = window.scrollY;
+  let searchRestY = window.scrollY, searchHold = null;
   window.addEventListener("scroll", () => { if (document.activeElement !== $search) searchRestY = window.scrollY; }, { passive: true });
   // A tap: focus on the finger's release, without the browser's scroll (allowed there, as the
   // tap is still the user's gesture).
@@ -12404,6 +12406,7 @@
   // Any other way in (Tab): hold the page where it was for as long as the browser's glide lasts.
   $search.addEventListener("focus", () => {
     const y = searchRestY, until = performance.now() + 450;
+    searchHold = { y, until };
     const hold = () => {
       if (document.activeElement !== $search || state.query.trim()) return;
       if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: "instant" });
