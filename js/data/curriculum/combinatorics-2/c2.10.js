@@ -1052,5 +1052,6 @@ __Total.__ $f(p)=70p^6+1120p^9+2520p^{11}-3710p^{12}$, and the sum of the absolu
   challenge: {
     title: "Challenge Problems",
     items: ["ch-aime21", "ch-aime16b", "ch-aime16", "ch-aime18", "ch-aime25"]
-  }
+  },
+  marks: { hard: ["ch-pumac22", "p-pumac17", "r-bmt18", "r-hmmt18", "r-aime26", "ch-aime18"], veryHard: ["ch-aime16b", "ch-aime21", "ch-aime16", "ch-aime25"] }
 };

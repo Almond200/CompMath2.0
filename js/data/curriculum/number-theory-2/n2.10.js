@@ -718,5 +718,6 @@ __The smallest $n$.__ The least $n>125$ with $n\equiv3\pmod4$ is $127$, with $r=
     }
   },
   review: { title: "Review Problems", items: ["r-amc21b", "r-amc13a", "r-amc12", "r-ahsme70", "r-digit", "r-umd26", "r-aime15", "r-amc20", "r-amc04", "r-amc13b"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac17", "ch-chmmc26", "ch-aime92", "ch-amc14", "ch-cmimc18", "ch-aime03"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac17", "ch-chmmc26", "ch-aime92", "ch-amc14", "ch-cmimc18", "ch-aime03"] },
+  marks: { hard: ["p-aime01", "r-amc13b", "ch-cmimc18"], veryHard: ["ch-aime03"] }
 };

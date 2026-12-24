@@ -741,5 +741,6 @@ So there are exactly $2011$ solutions when $k=2010$ and $r\ne1$, that is, $n=120
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme58", "r-lehigh06", "r-ahsme63", "r-ahsme68", "r-amc24", "r-duke15", "r-pumac20", "r-aime26", "r-bmt20", "r-aime84", "r-ahsme89"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac08", "ch-aime94", "ch-mmaths15", "ch-smt11", "ch-aime11", "ch-aime19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac08", "ch-aime94", "ch-mmaths15", "ch-smt11", "ch-aime11", "ch-aime19"] },
+  marks: { hard: ["r-bmt20", "r-aime84", "ch-aime11"], veryHard: ["ch-aime19"] }
 };

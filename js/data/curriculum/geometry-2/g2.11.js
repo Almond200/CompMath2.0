@@ -948,5 +948,6 @@ $$3\sqrt3-\frac{5\sqrt3}4-\frac{3\pi}2+\frac{9\sqrt3}4=4\sqrt3-\frac{3\pi}2.$$
     }
   },
   review: { title: "Review Problems", items: ["r-conv", "r-line", "r-columbus17", "r-sym", "r-meet", "r-tri", "r-cayley16", "r-aime03", "r-chmmc15", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-octagon", "ch-amc15", "ch-hmmt20g5", "ch-hmmt20c8"] }
+  challenge: { title: "Challenge Problems", items: ["ch-octagon", "ch-amc15", "ch-hmmt20g5", "ch-hmmt20c8"] },
+  marks: { hard: ["p-chord", "ch-hmmt20g5"], veryHard: ["ch-hmmt20c8"] }
 };

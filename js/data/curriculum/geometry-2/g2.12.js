@@ -887,5 +887,6 @@ The nearest integer is $156$.
     }
   },
   review: { title: "Review Problems", items: ["r-rot2", "r-dil", "r-area", "r-reflect", "r-two", "r-fix", "r-lehigh08", "r-smt23g", "r-lehigh16", "r-lehigh17", "r-ahsme79", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt22", "ch-aime26b", "ch-aime07", "ch-aime05", "ch-aime12", "ch-hmmt11"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt22", "ch-aime26b", "ch-aime07", "ch-aime05", "ch-aime12", "ch-hmmt11"] },
+  marks: { hard: ["p-lehigh10", "p-umd24", "p-cmimc18", "r-lehigh17", "ch-aime26b", "ch-aime07"], veryHard: ["ch-aime05", "ch-aime12", "ch-hmmt11"] }
 };

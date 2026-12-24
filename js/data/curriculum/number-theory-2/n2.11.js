@@ -687,5 +687,6 @@ For $n=30$: take $1$, $2002$ and any $28$ more of the numbers $1+29j$. Every ele
     }
   },
   review: { title: "Review Problems", items: ["r-bmt16", "r-ahsme66", "r-mbmt25", "r-amc23", "r-aime12", "r-aime01", "r-amc07", "r-smt24", "r-crt", "r-val"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime93", "ch-aime26", "ch-pumac09", "ch-pumac19", "ch-aime02", "ch-aime24"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime93", "ch-aime26", "ch-pumac09", "ch-pumac19", "ch-aime02", "ch-aime24"] },
+  marks: { hard: ["p-pumac23", "p-aime24", "ch-pumac09", "ch-aime02"], veryHard: ["ch-pumac19", "ch-aime24"] }
 };

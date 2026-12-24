@@ -1168,5 +1168,6 @@ __The circumradius.__ For the $13$–$14$–$15$ triangle, $K=84$ and $R=\frac{1
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme72", "r-umd16", "r-smt13", "r-ahsme80", "r-amc21", "r-amc04", "r-ahsme68", "r-umd13", "r-amc09", "r-amc14", "r-hmmt13", "r-smt18", "r-amc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc10", "ch-aime05", "ch-hmmt17", "ch-hmmt14", "ch-aime03", "ch-aime21"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc12", "ch-amc10", "ch-aime05", "ch-hmmt17", "ch-hmmt14", "ch-aime03", "ch-aime21"] },
+  marks: { hard: ["ch-amc10", "ch-hmmt17", "ch-hmmt14"], veryHard: ["ch-aime21"] }
 };

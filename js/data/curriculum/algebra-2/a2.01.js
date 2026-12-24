@@ -791,5 +791,6 @@ So $N=7\bigl(1+6\cdot31+15\cdot50+20\cdot6\bigr)=7\cdot1057=7399$, and the remai
     }
   },
   review: { title: "Review Problems", items: ["r-amc8", "r-ahsme89", "r-empty", "r-ahsme59", "r-umd17", "r-mbmt17", "r-subset-proof", "r-amc16", "r-aime03", "r-amc04", "r-aime90", "r-aime01", "r-aime06"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt24", "ch-aime93", "ch-amc11", "ch-amc03", "ch-aime13"] }
+  challenge: { title: "Challenge Problems", items: ["ch-smt24", "ch-aime93", "ch-amc11", "ch-amc03", "ch-aime13"] },
+  marks: { veryHard: ["ch-aime13"] }
 };

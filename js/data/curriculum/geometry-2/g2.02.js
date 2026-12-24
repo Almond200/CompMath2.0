@@ -1017,5 +1017,6 @@ __Check.__ $B=(-\tfrac92,-r)$ lies to the right of $A=(-6,r)$, on the same side 
     }
   },
   review: { title: "Review Problems", items: ["rv-ahsme54", "r1", "r3", "rv-ahsme62", "r2", "rv-hmmt02", "r4", "rv-ahsme74", "r5", "rv-amc04", "rv-hmmt11", "r6", "rv-pumac18", "rv-ahsme67", "rv-hmmt21"] },
-  challenge: { title: "Challenge Problems", items: ["ch2", "ch-hmmt26", "ch1", "ch3", "ch-duke19", "ch-aime23", "ch-aime22"] }
+  challenge: { title: "Challenge Problems", items: ["ch2", "ch-hmmt26", "ch1", "ch3", "ch-duke19", "ch-aime23", "ch-aime22"] },
+  marks: { hard: ["ch1", "ch-aime23"], veryHard: ["ch-aime22"] }
 };

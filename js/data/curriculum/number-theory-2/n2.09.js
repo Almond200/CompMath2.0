@@ -710,5 +710,6 @@ __More solutions.__ $3a^2-2b^2$ is the norm of $a\sqrt3+b\sqrt2$, and multiplyin
     }
   },
   review: { title: "Review Problems", items: ["r-col08", "r-utah14", "r-amc21", "r-umd10", "r-farey", "r-mbmt16", "r-ahsme56", "r-pell8", "r-legs", "r-bezout"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-pumac11", "ch-ahsme82", "ch-bmt18", "ch-mean", "ch-forty"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-pumac11", "ch-ahsme82", "ch-bmt18", "ch-mean", "ch-forty"] },
+  marks: { hard: ["ch-bmt18", "ch-mean"] }
 };

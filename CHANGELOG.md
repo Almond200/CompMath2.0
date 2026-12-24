@@ -1,5 +1,7 @@
 # Changelog
 
+**Marks beside the textbooks' problems: Volume II (Claude, 2026-12-24).** 146 hard problems have one star and 42 very hard ones two, picked from their solutions like those of Volume I. No practice set here reaches twelve problems, so there are no flags. *How to Use This Book* explains the stars. Volume III follows.
+
 **Marks beside the textbooks' problems: Volume I (Claude, 2026-12-24; Almond's design).** A problem's number can be followed by a flag (essential, for the first pass), one black star (hard) or two (very hard). Pointing at a mark or tapping it shows what it means.
 
 - *Flags:* 929 problems, five to eight in each of the 155 practice sets with twelve problems or more. A line at the top of the set explains them.

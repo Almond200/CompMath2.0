@@ -671,5 +671,6 @@ Starting from $2^{2012}=4^{1006}$ and halving $1005$ times reaches $4=1^2+1^2+1^
     }
   },
   review: { title: "Review Problems", items: ["r-mod45", "r-sum3", "r-sq64", "r-sq1000", "r-cube37", "r-p101", "r-utah16", "r-lehigh02", "r-hmmt22", "r-smt23"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac17", "ch-pumac25", "ch-hmmt14", "ch-cmimc19", "ch-cmimc17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac17", "ch-pumac25", "ch-hmmt14", "ch-cmimc19", "ch-cmimc17"] },
+  marks: { veryHard: ["ch-cmimc17"] }
 };

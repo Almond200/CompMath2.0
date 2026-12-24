@@ -897,5 +897,6 @@ Use induction on $n$. For $n=1$ this identity with $y=x$ is the claim, after div
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-ahsme80", "r-smt24", "r-arml09", "r-aime12", "r-hmmt09", "r-aime85", "r-ahsme98", "r-hmmt07", "r-arml19", "r-amc13", "r-amc21s", "rp-tri"] },
-  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-mmaths20", "ch-aime00", "ch-aime15i", "ch-aime15", "chp-dbl"] }
+  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-mmaths20", "ch-aime00", "ch-aime15i", "ch-aime15", "chp-dbl"] },
+  marks: { hard: ["p-lehigh09", "p-duke17", "r-hmmt07", "r-arml19", "r-amc21s", "ch-aime00"], veryHard: ["ch-aime15i", "ch-aime15"] }
 };

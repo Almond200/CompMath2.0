@@ -908,5 +908,6 @@ So $f(14,52)=\operatorname{lcm}(14,52)=364$.`
     }
   },
   review: { title: "Review Problems", items: ["r-lehigh25", "r-umd09", "r-amc03", "r-period", "r-utah14", "r-umd00", "r-factorial", "r-ahsme70", "r-duke07", "r-ahsme73", "r-umd06", "r-ahsme71", "rp-cubes", "rp-ffinj"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac14", "ch-pumac09", "ch-aime88", "ch-ahsme87", "ch-aime01", "ch-hmmt07"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac14", "ch-pumac09", "ch-aime88", "ch-ahsme87", "ch-aime01", "ch-hmmt07"] },
+  marks: { hard: ["ch-aime01"] }
 };

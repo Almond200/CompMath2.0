@@ -596,5 +596,6 @@ The sum asked for is $100+27+7+4=138$.
     }
   },
   review: { title: "Review Problems", items: ["r-tc", "r-strategy", "r-right", "r-perp", "r-vertex", "r-ahsme56", "r-two-tangents", "r-converse", "r-ahsme72", "r-tangent-num", "r-mbmt25", "r-parallel-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt24", "ch-pumac25", "ch-tangents", "ch-hmmt14", "ch-smt19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt24", "ch-pumac25", "ch-tangents", "ch-hmmt14", "ch-smt19"] },
+  marks: { hard: ["pp-equilateral", "p-gmy24", "ch-tangents"] }
 };

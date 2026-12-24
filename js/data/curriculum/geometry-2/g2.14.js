@@ -970,5 +970,6 @@ __The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+
     }
   },
   review: { title: "Review Problems", items: ["r-diag", "r-cmimc16", "r-reflect", "r-dilate", "r-umd98", "r-skew", "r-aime84", "r-amc05", "r-amc14", "r-chmmc12", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime02", "ch-aime26b", "ch-aime86", "ch-aime26a", "ch-aime06", "ch-aime16"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime02", "ch-aime26b", "ch-aime86", "ch-aime26a", "ch-aime06", "ch-aime16"] },
+  marks: { hard: ["p-aime07", "p-aime22b", "ch-aime26b", "ch-aime26a", "ch-aime86"], veryHard: ["ch-aime06", "ch-aime16"] }
 };

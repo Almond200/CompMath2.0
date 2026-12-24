@@ -615,5 +615,6 @@ So the remainder is $\equiv5\pmod6$ and $\equiv301\pmod{337}$. Among $301,638,97
     }
   },
   review: { title: "Review Problems", items: ["r-wil97", "r-n25", "r-bmt21", "r-pumac15", "r-ord97", "r-pr29", "r-x10", "r-ps", "r-prodpr", "r-prod45"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc22", "ch-pumac15a7", "ch-smt21nt7", "ch-hmmt24f6", "ch-smt21nt10", "ch-hmmt20f7"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc22", "ch-pumac15a7", "ch-smt21nt7", "ch-hmmt24f6", "ch-smt21nt10", "ch-hmmt20f7"] },
+  marks: { hard: ["ch-smt21nt7", "ch-hmmt24f6"], veryHard: ["ch-smt21nt10", "ch-hmmt20f7"] }
 };

@@ -986,5 +986,6 @@ The largest size is $11$, (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-dominoes", "r-aime84", "r-hmmt19", "r-coins", "r-pumac14", "r-aime10", "r-flora", "r-hmmt22", "r-jokers", "r-elevator", "r-subsets", "r-tiles"] },
-  challenge: { title: "Challenge Problems", items: ["ch-cosmic", "ch-umd05", "ch-umd14", "ch-mmaths", "ch-aime87", "ch-gcd"] }
+  challenge: { title: "Challenge Problems", items: ["ch-cosmic", "ch-umd05", "ch-umd14", "ch-mmaths", "ch-aime87", "ch-gcd"] },
+  marks: { hard: ["r-tiles", "ch-umd05", "ch-aime87", "ch-gcd"], veryHard: ["ch-mmaths"] }
 };

@@ -712,5 +712,6 @@ __Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid t
     }
   },
   review: { title: "Review Problems", items: ["r-phi1000", "r-sigma360", "r-80", "r-ord10", "r-sumunits100", "r-inv24", "r-half", "r-hmmt23", "r-hmmt21", "r-lehigh21", "r-amc23"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-chmmc12s", "ch-chmmc21", "ch-pumac16", "ch-bmt25", "ch-hmmt17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-chmmc12s", "ch-chmmc21", "ch-pumac16", "ch-bmt25", "ch-hmmt17"] },
+  marks: { hard: ["ch-bmt25", "ch-hmmt17"] }
 };

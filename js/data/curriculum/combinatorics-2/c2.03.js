@@ -799,5 +799,6 @@ Here $2021=43\cdot47$, and neither prime divides $4044=2^2\cdot3\cdot337$ or $40
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-vand", "r-amc21", "r-amc09", "rp-toggle", "r-inv", "r-amc12b03", "r-smt21", "r-amc24", "r-order", "r-amc07", "r-amc16"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime12", "ch-aime88", "ch-aime17", "ch-amc17", "ch-hmmt12", "ch-aime22"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime12", "ch-aime88", "ch-aime17", "ch-amc17", "ch-hmmt12", "ch-aime22"] },
+  marks: { hard: ["ch-aime88", "ch-amc17", "ch-aime22"], veryHard: ["ch-hmmt12"] }
 };

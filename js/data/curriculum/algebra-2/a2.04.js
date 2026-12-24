@@ -745,5 +745,6 @@ So the values are $k=-500,\dots,-1$ and $k=8$: $500+1=501$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc21f", "r-arml13l", "r-amc22", "r-aime94", "r-amc07a", "r-amc17b", "r-amc17", "r-ahsme90", "r-amc11", "r-amc03", "r-proof", "r-aime26"] },
-  challenge: { title: "Challenge Problems", items: ["ch-arml13", "ch-amc13", "ch-amc13b", "ch-aime07", "ch-amc09", "ch-aime17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-arml13", "ch-amc13", "ch-amc13b", "ch-aime07", "ch-amc09", "ch-aime17"] },
+  marks: { hard: ["r-proof", "ch-amc09", "ch-aime17"] }
 };

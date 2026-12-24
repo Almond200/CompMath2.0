@@ -904,5 +904,6 @@ A walk at vertex $1$ or $6$ may also continue along the path, which is why those
     }
   },
   review: { title: "Review Problems", items: ["r-pumac09", "r-pumac18", "r-chmmc18", "r-pair", "r-grid", "r-ternary", "r-amc15", "r-hmmt17", "r-amc23", "r-aime14", "r-elim", "r-ht"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-aime25", "ch-aime02", "ch-smt11", "ch-aime18b", "ch-aime18"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt15", "ch-aime25", "ch-aime02", "ch-smt11", "ch-aime18b", "ch-aime18"] },
+  marks: { hard: ["p-aime08", "p-cmimc18", "r-elim", "ch-aime02", "ch-aime18b"], veryHard: ["ch-smt11", "ch-aime18"] }
 };

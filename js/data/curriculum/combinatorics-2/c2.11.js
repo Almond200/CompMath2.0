@@ -1235,5 +1235,6 @@ __Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gi
   challenge: {
     title: "Challenge Problems",
     items: ["ch-hmmt25", "ch-bmt21", "ch-cmimc19", "ch-cmimc20", "ch-aime17", "ch-hmmt14"]
-  }
+  },
+  marks: { hard: ["p-hmmt00", "r-hmmt04", "r-hmmtnov17", "r-mantel", "ch-aime17"], veryHard: ["ch-bmt21", "ch-cmimc20", "ch-hmmt14"] }
 };

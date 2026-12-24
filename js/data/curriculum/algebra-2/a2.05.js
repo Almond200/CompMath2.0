@@ -836,5 +836,6 @@ The common difference $d$ is real but irrational and never needed; the constant 
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme54", "r-own-mono", "r-ahsme83", "r-own-sum", "r-amc03a", "r-own-parity", "r-lehigh08", "r-own-center", "r-ahsme55", "r-own-dec", "r-own-period", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-duke16", "ch-amc18", "ch-ahsme97", "ch-squeeze", "ch-aime20", "ch-bmt14"] }
+  challenge: { title: "Challenge Problems", items: ["ch-duke16", "ch-amc18", "ch-ahsme97", "ch-squeeze", "ch-aime20", "ch-bmt14"] },
+  marks: { hard: ["ch-squeeze"] }
 };

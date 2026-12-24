@@ -765,5 +765,6 @@ Suppose $p>0$ were a period. Then $f(p)=f(0)=0$, so $p=\sqrt{j\pi}$ with $j\ge1$
     }
   },
   review: { title: "Review Problems", items: ["r-amc03", "r-period", "r-tan", "r-amc24", "r-sinpi", "r-umd09", "r-lehigh17", "r-hmmt11", "r-amc21b", "r-ahsme85", "r-umd25", "rp-sqrt2", "rp-sin1"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc10", "ch-aime91", "ch-amc20", "ch-aime25", "ch-aime21", "chp-sq"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc10", "ch-aime91", "ch-amc20", "ch-aime25", "ch-aime21", "chp-sq"] },
+  marks: { hard: ["p-negline", "ch-amc10", "ch-amc20", "ch-aime25"], veryHard: ["ch-aime21"] }
 };
