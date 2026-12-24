@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Topics of the topic tree in the main search (owner, 2026-12-24): one, only for a query that is its name or a
-// clear part of it, after the first cards; the word "topic" asks for them, and then up to three lead.
+// Topics of the topic tree in the main search (owner, 2026-12-24): one, only for a query that is its name, a
+// clear part of it or a description of it, after the first cards; the word "topic" asks for them, and then up
+// to three lead. A study list that the query describes stands right after it.
 //   CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-topic-search.cjs
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
@@ -12,6 +13,17 @@ const FIND = {
   'angle bisector': 'Angle bisector theorem', 'similar triangels': 'Similar triangles', 'cyclic quadrilateral': 'geo.circ.cyclic.ptolemy', 'dice': 'Dice',
   'stars and bars': 'Stars and bars', 'functional equations': 'Functional equations', 'perimeter': 'geo.poly.general'
 };
+// Described in other words: found by meaning, with the first card in the same branch.
+const DESCRIBED = {
+  'when do the clock hands overlap': 'alg.word.rates.clock', 'what weekday will it be in 100 days': 'alg.word.units.calendar', 'folding a sheet of paper': 'geo.basic.pyth.fold',
+  'digits that add up to nine': 'nt.digit.sum.nines', 'winning strategy when taking stones': 'cp.logic.game', 'shaded part of a square': 'geo.poly.composite'
+};
+const LISTS = {
+  'how to check my answer': 'set-checking', 'how to write proofs': 'set-proof-methods', 'surprising probability results': 'set-fun-counting', 'hardest olympiad theorems': 'set-olympiad',
+  'inequalities from easy to hard': 'set-inequalities', 'trigonometry formulas to learn': 'config-trig', 'volume and surface area of solids': 'config-solid-geometry'
+};
+const NO_LIST = ['law of cosines', 'binomial theorem', 'conditional probability', 'number of terms in an arithmetic sequence', 'three dimensional shapes', 'frog jumping on lily pads', '2024 aime 1', 'hello world'];
+Object.assign(FIND, DESCRIBED);
 const ASK = { 'circles topic': 'geo.circ', 'topics on inversion': 'geo.circ.proj' };
 const NONE = ['ptolemy', 'vieta', 'heron', 'distance', 'sum', 'counting', 'inversion', 'calculus', 'hello world', '17', 'topics', '2024 aime 1', '2023 amc 10a 14', 'geometry 2',
   'mass points lesson', 'expected number of rolls', 'frog jumping on lily pads', 'how many zeros at the end of a factorial', 'mathcounts formulas', 'zzzqqq'];
@@ -31,6 +43,16 @@ const NONE = ['ptolemy', 'vieta', 'heron', 'distance', 'sum', 'counting', 'inver
       id: c.getAttribute('href')?.split('/').pop(), name: c.querySelector('.card-name')?.textContent.trim() })).filter(r => r.topic));
   };
   const is = (r, want) => /^[a-z]+\./.test(want) ? r.id === want : r.name.startsWith(want);
+  const lists = async () => {
+    const page = await open(1200, 'light');
+    for (const q of [...Object.keys(LISTS), ...NO_LIST]) {
+      await search(page, q);
+      const got = await page.locator('.search-results > *').evaluateAll(c => c.slice(0, 9).flatMap((x, i) => x.matches('.card-list-result') ? [[i, x.getAttribute('href').split('/').pop()]] : []));
+      if (NO_LIST.includes(q)) assert.equal(got.length, 0, `${q}: ${JSON.stringify(got)}`);
+      else assert.ok(got.length === 1 && got[0][1] === LISTS[q] && got[0][0] >= 3, `${q}: ${JSON.stringify(got)}`);
+    }
+    assert.deepEqual(page.errors, []); await page.close();
+  };
   const run = async queries => {
     const page = await open(1200, 'light');
     for (const q of queries) {
@@ -53,7 +75,7 @@ const NONE = ['ptolemy', 'vieta', 'heron', 'distance', 'sum', 'counting', 'inver
     assert.deepEqual(page.errors, []); await page.close();
   };
   const all = [...Object.keys(FIND), ...Object.keys(ASK), ...NONE], half = Math.ceil(all.length / 2);
-  await Promise.all([run(all.slice(0, half)), run(all.slice(half)), look(375, 'dark'), look(1200, 'light')]);
+  await Promise.all([run(all.slice(0, half)), run(all.slice(half)), lists(), look(375, 'dark'), look(1200, 'light')]);
   await browser.close();
-  console.log(`Topics in the main search: ${Object.keys(FIND).length} queries find their topic after the cards, ${Object.keys(ASK).length} ask for topics, ${NONE.length} show none.`);
+  console.log(`Topics in the main search: ${Object.keys(FIND).length} queries find their topic after the cards, ${Object.keys(ASK).length} ask for topics, ${NONE.length} show none. ${Object.keys(LISTS).length} described study lists found, ${NO_LIST.length} queries show none.`);
 })().catch(e => { console.error(e.message || e); process.exit(1); });

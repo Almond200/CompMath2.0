@@ -8237,9 +8237,42 @@
     }
     return window.LessonSearch.rank({ queries: expanded === q ? [q] : [expanded, q], cards: cards.map(e => e.formula.id), sure: namesQuery(cards[0], q), vector, ask });
   }
+  // Topics and study lists found by meaning (owner, 2026-12-24), for a query that describes one without naming
+  // it. Both compare the query with their own words as vectors from the card search's word table.
+  let meaningRows = null;
+  const nearness = (a, b) => { let n = 0; if (a && b) for (let i = 0; i < a.length; i++) n += a[i] * b[i]; return n; };
+  function meaningOf(q) {
+    const SEM = window.MathSemantic, tokens = window.LessonSearch.content(q).flatMap(wordsOf);
+    if (!SEM || !SEM.ready() || new Set(tokens).size < 2) return null;
+    if (!meaningRows) {
+      const encode = text => SEM.encode(wordsOf(text)), name = id => window.PracticeTopics.label(TOPIC_NODES.get(id)?.name || "");
+      meaningRows = {
+        topics: [...TOPIC_NODES.values()].map(n => ({ n, own: encode(name(n.id)), wide: encode([name(n.id), name(n.id), name(n.parent), ...n.children.map(name)].join(" ")) })),
+        lists: BUILTIN_LISTS.map(list => ({ list, own: encode([list.name, list.name, list.blurb || "", ...(list.sections || []).map(x => x.title || "")].join(" ")) }))
+      };
+    }
+    return { vector: SEM.encode(tokens.map(t => SEM.knows(t) ? t : correctToken(t) || t)), ...meaningRows };
+  }
+  // Two signs together: the topic is the closest one in meaning, and the first card belongs to its branch.
+  function topicByMeaning(q, card) {
+    const m = meaningOf(q), home = card && TOPIC_NODES.get(window.MATH_TOPIC_HOMES?.[card.formula.id]);
+    if (!m || !m.vector || !home) return null;
+    let best = null;
+    for (const t of m.topics) { const s = (nearness(m.vector, t.own) + nearness(m.vector, t.wide)) / 2; if (!best || s > best.s) best = { s, n: t.n }; }
+    const holds = (a, b) => a.parent && topicPath(b.id).includes(a);
+    return best.s >= 0.4 && (holds(best.n, home) || holds(home, best.n)) ? best.n : null;
+  }
+  function listByMeaning(q) {
+    const m = meaningOf(q);
+    if (!m || !m.vector) return null;
+    // One clear winner only. Two lists about as close mean the query names a subject, not a list.
+    const [best, next] = m.lists.map(l => ({ list: l.list, s: nearness(m.vector, l.own) })).sort((a, b) => b.s - a.s);
+    return best.s >= 0.42 && best.s - next.s >= 0.05 && liveCount(best.list) ? best.list : null;
+  }
   // Topics of the topic tree in the main search (owner, 2026-12-24): one, and only when the query is the
-  // topic's own name or a clear part of it (PracticeTopics.find). It stands after the first cards and the best
-  // lesson. The word "topic" in the query asks for topics, and then up to three lead. Each opens its problems.
+  // topic's own name or a clear part of it (PracticeTopics.find), or describes it (topicByMeaning). It stands
+  // after the first cards and the best lesson. The word "topic" in the query asks for topics, and then up to
+  // three lead. Each opens its problems.
   const asksTopic = w => /^topics?$/i.test(w);
   function topicMatches(q, ask) {
     const tree = window.MATH_TOPIC_TREE || [], words = q.split(/\s+/), find = text => window.PracticeTopics.find(tree, text, ask);
@@ -8352,6 +8385,9 @@
     // "circles chapter", or a number such as C2.5.3. Otherwise at most three stand among the cards.
     const lessonHits = numbered || (named || precise || bookHits.length ? [] : lessonMatches(query, sorted, askLesson));
     const topicHits = named || precise || bookHits.length || askLesson || numberedPapers.length ? [] : topicMatches(query, askTopic);
+    const describes = !named && !precise && !bookHits.length && !askLesson && !askTopic && !numberedPapers.length && !quoted.lead && !refy;
+    if (describes && !topicHits.length) { const t = topicByMeaning(query, sorted[0]); if (t && (!problemsReady || topicProblems(t.id).length)) topicHits.push(t); }
+    const describedList = describes && !listHits.some(l => l.strong) ? listByMeaning(query) : null;
     const items = [];
     const relatedContest = !named && !/\b(contests?|competitions?|tournaments?)\b/i.test(query)
       && sorted.length && !partial && !refy;
@@ -8378,13 +8414,14 @@
     cards(moreAt);
     if (relatedContest) items.splice(strongCardCount(sorted, query), 0, ...papers.map(contest => ({ contest })));
     if (!refy) probs.forEach(p => items.push({ problem: p }));
-    listHits.filter(h => !h.strong).forEach(h => items.push({ list: h.list }));
+    listHits.filter(h => !h.strong && h.list !== describedList).forEach(h => items.push({ list: h.list }));
     items.splice(askTopic ? 0 : Math.min(4, items.length), 0, ...topicHits.map(topic => ({ topic })));
+    if (describedList) items.splice(Math.min(5, items.length), 0, { list: describedList });
     items.splice(quoted.lead ? 0 : Math.min(6, items.length), 0, ...quoted.hits.map(p => ({ problem: p, excerpt: true })));
     const n = { formula: 0, method: 0, pattern: 0 };
     sorted.forEach(e => n[e.kind]++);
     const counts = [[n.formula, "formula", "formulas"], [n.method, "method", "methods"], [n.pattern, "pattern", "patterns"],
-      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [topicHits.length, "topic", "topics"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
+      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [topicHits.length, "topic", "topics"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length + (describedList && !listHits.some(h => h.list === describedList) ? 1 : 0), "study list", "study lists"]]
       .filter(c => c[0]).map(c => `${c[0]} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
     const total = items.length;
     const kindLabel = Object.fromEntries(LIST_KINDS);
