@@ -246,7 +246,7 @@ Three habits help.
 
 A __regular tetrahedron__ is a triangular pyramid with four equilateral faces. A __regular octahedron__ has eight equilateral faces. It consists of two pyramids with a common square base. All edges of such a solid have the same length $s$, and right triangles in space give everything else.
 
-:::theorem thm-regular | Regular tetrahedron and octahedron | regular tetrahedron and octahedron formulas
+:::theorem thm-regular | Regular tetrahedron and octahedron | ; volume of a regular tetrahedron; volume of a regular octahedron
 1. A regular tetrahedron with edge $s$ has height $\sqrt{\frac23}\,s=\frac{\sqrt6}3s$ and volume $\frac{\sqrt2}{12}s^3$.
 2. A regular octahedron with edge $s$ has three equal diagonals with length $s\sqrt2$ and volume $\frac{\sqrt2}3s^3$.
 :::

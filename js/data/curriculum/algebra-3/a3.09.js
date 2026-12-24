@@ -145,7 +145,7 @@ Some of the roots of $z^{12}=1$ already solve $z^4=1$ or $z^3=1$. The __order__ 
 
 Giving each order its own polynomial breaks $x^n-1$ into pieces that do not depend on $n$.
 
-:::theorem cyclotomic | Cyclotomic polynomials | cyclotomic polynomial
+:::theorem cyclotomic | Cyclotomic polynomials | ; cyclotomic polynomial
 Let $\Phi_n(x)=\prod(x-z)$ over the primitive $n$th roots of unity $z$.
 1. $x^n-1=\displaystyle\prod_{d\mid n}\Phi_d(x)$.
 2. $\Phi_n$ is monic of degree $\varphi(n)$ and has integer coefficients.
@@ -602,7 +602,7 @@ Here $z$ has modulus $1$ and argument $45^\circ$, so $z^{14}$ has argument $630^
       kind: "practice",
       slug: "2025-pumac-division-a-number-theory-6",
       answer: "3780",
-      solution: String.raw`The product is $\Phi_{2025}(x)$, with $2025=3^4\cdot5^2$. Part 3 of the {{ref:cyclotomic}} removes a prime from the index as long as it still divides what is left. Used three times with $3$ and once with $5$, it gives
+      solution: String.raw`The product is $\Phi_{2025}(x)$, with $2025=3^4\cdot5^2$. Part 3 of {{ref:cyclotomic}} removes a prime from the index as long as it still divides what is left. Used three times with $3$ and once with $5$, it gives
 $$\Phi_{2025}(x)=\Phi_{15}\left(x^{135}\right).$$
 
 __The small polynomial.__ By part 1,

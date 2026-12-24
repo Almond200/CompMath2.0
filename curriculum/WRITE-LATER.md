@@ -1,89 +1,54 @@
-# What the old textbooks had and the new ones may still need
+# What the old textbooks had and the new ones do not
 
-Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (owner: "We can rewrite some missing content later"). Nothing here is started, and nothing here is copied from the old books: they are in [archive/old-textbooks/](../archive/old-textbooks/README.md) for reference only.
+Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones. Worked through on 2026-12-24 at the owner's request: add what is truly important, and do not link every card. Nothing here is copied from the old books: they are in [archive/old-textbooks/](../archive/old-textbooks/README.md) for reference only.
 
-1. **Olympiad Proofs.** No new book covers proof writing as a subject of its own. The volumes teach proofs where they are needed.
-2. **One topic has no section:** perimeters of polygons (`geo.poly.general.perim`). Calendar problems are Section N1.7.6 since 2026-12-24 (CR-20).
-3. **Further reading.** The old books listed outside reading for every chapter (`archive/old-textbooks/js/data/learn/further-reading.js`). The new books have none.
-4. **184 cards that an old lesson taught and no new section links** (191 before CR-20 taught seven of them; Nim and the Sprague–Grundy theorem was left out on purpose). This is a list of missing *links*, not of missing mathematics: many of these ideas are taught in the new books under another name (Euler's formula and polar form are in A2.20, for example). For each card, first look for the section that teaches it and add the card to that section's Reference cards; only what is then left needs writing.
+**Added on 2026-12-24.** Perimeters of composite figures (G1.5.6), the regular tetrahedron and octahedron (G1.9.3), cyclotomic polynomials (A3.9.2) and the arc midpoint with $MB=MC=MI$ (G2.8.6). 54 cards that a section already taught, or now teaches, are linked to it.
 
-## The cards, by the first old book that taught them
+**Left out on purpose.**
+
+1. **A proof-writing book.** The owner does not want one (2026-12-24). The volumes teach proofs where they are needed.
+2. **Further reading.** The lists of outside books teach nothing by themselves.
+3. **The 139 cards below.** Most are olympiad theorems that no more than two problems of the archive use (Pascal, Brianchon, Desargues, Feuerbach, Morley, Zsigmondy, Wolstenholme, Muirhead, the uvw method and others). The others are special tools with few problems, such as the hook length formula, Zeckendorf's theorem, Descartes' rule of signs, Nim and probability generating functions, or habits that every chapter practices, such as proof by cases. The cards themselves stay in the reference section. Link one only when a section really teaches it.
+
+## The cards without a section, by the first old book that taught them
 
 ### AMC Algebra
-- Addendo, Componendo & Dividendo (`proportion-properties`), old L1.5 Ratios, proportions and percents
 - Assuming All Are of One Kind (`assume-all-one-kind`), old L2.3 Systems of linear equations
-- A Problem with Several Rates (`several-rates`), old L2.4 Rates and work
-- Scoring Rules with Right, Wrong and Blank Answers (`scoring-rules`), old L2.6 Setting up a story
-- Comparing Price Plans (the Break-Even Point) (`break-even-plans`), old L2.6 Setting up a story
 - Absolute Value Identities (`absolute-value-identities`), old L4.4 Absolute value
-- An Equation with a Floor or Fractional Part (`floor-equation`), old L4.6 Floors and ceilings
-- A Sum of Floors over a Long Range (`floor-sum-range`), old L4.6 Floors and ceilings
-- An Equation with a Repeated Block (`repeated-block-equation`), old L5.2 Naming the whole expression
-- When $a+b+c=0$ (`sum-zero-identities`), old L5.3 Symmetric sums and factoring tricks
-- Product of Pairwise Sums (`pairwise-sum-product`), old L5.3 Symmetric sums and factoring tricks
-- Triangular Numbers (`triangular-numbers`), old L6.2 Arithmetic sequences and triangular numbers
-- Factorial Telescoping Sums (`factorial-telescoping`), old L6.5 Telescoping and clever sums
 - The SOS Identity (`sos-identity`), old L8.2 A square is never negative
-- A System of Logarithmic Equations (`log-system`), old L9.3 Logarithmic and exponential equations
 - Forcing a Difference of Squares (`forced-difference-of-squares`), old L10.5 Radicals and reciprocal substitutions
-- Trigonometric Sums and Products (`trigonometric-sums-products`), old L12.3 Product-to-sum and sum-to-product
 
 ### AMC Number Theory
-- Numbers Worth Recognizing (`recognition-numbers`), old M1.2 Primes and prime factorization
 - A Polynomial Expression Divisible by a Linear One (`poly-divisible-linear`), old M4.6 When one expression divides another
 - Counting Integer-Sided Triangles by Perimeter (`integer-triangles-perimeter`), old M5.5 Pythagorean triples and integer triangles
 
 ### AMC Counting & Probability
-- Drawing Without Replacement (`drawing-without-replacement`), old R2.3 Several draws and independent events
-- Simulating the Process (`simulate-the-process`), old R5.4 Working backward and simulating
 - A Subset Avoiding a Sum, Difference, or Divisibility (`subset-avoiding-relation`), old R7.2 Subsets
 - Most Edges in a Disconnected Graph (`disconnected-graph-edges`), old R7.3 Graphs
 - Proof by Cases (`proof-by-cases`), old R7.6 Logic puzzles and cases
-- Without Loss of Generality (`wlog-symmetry`), old R7.6 Logic puzzles and cases
 - Nim & the Sprague–Grundy Theorem (`sprague-grundy`), old R8.4 Graph coloring and games
 - Product of Two Uniform Variables (`product-of-uniforms`), old R9.4 Continuous probability
 
 ### AMC Geometry
 - Consecutive Angles of a Trapezoid (`trapezoid-consecutive-angles`), old S1.2 Angles and parallel lines
-- An Animal Tethered to a Building (`tethered-animal`), old S2.4 Circles: circumference, area and sectors
 - Nested Similar Figures (`nested-similar`), old S3.3 Parallel lines and midsegments
-- 15-75-90 Triangle Ratio (`15-75-90-triangle`), old S4.2 More right-triangle facts
-- Extending Two Sides to Meet (`extend-sides-to-meet`), old S4.3 Constructions in right triangles
-- Square Inscribed in a Triangle (`inscribed-square`), old S4.4 Equilateral triangles and inscribed squares
-- The 13-14-15 Triangle (`triangle-13-14-15`), old S4.5 Heron's formula and the inradius
 - Largest Rectangle in a Triangle (`max-rectangle-in-triangle`), old S4.5 Heron's formula and the inradius
-- Equal Chords, Arcs & Distances (`equal-chords-arcs`), old S5.2 Chords and arcs
 - Quadrilateral Inscribed in a Circle (`cyclic-quadrilateral`), old S5.3 Inscribed angles and cyclic quadrilaterals
-- Angle Between Two Tangents (`two-tangents-angle`), old S5.4 Tangents and angles outside the circle
 - The Four Mean Segments of a Trapezoid (`trapezoid-special-segments`), old S6.3 Trapezoids
-- An Isosceles Trapezoid (`isosceles-trapezoid`), old S6.3 Trapezoids
 - Regions Swept by Independent Parameters (Zonogons) (`zonogon-minkowski`), old S6.4 Counting in figures
-- Drawing the Angle Bisector to Compare Distances to Two Sides (`bisector-closer-region`), old S7.3 Circles and loci
-- Rotating a Point (`rotation-90`), old S7.5 Reflections and rotations
 - Fitting Copies Together (`fit-copies`), old S7.6 Symmetry and fitting copies
 - Scaling One Level of a Repeating Figure (`scale-one-level`), old S8.3 Cubes
-- Regular Octahedron of Side $s$ (`regular-octahedron`), old S8.4 Polyhedra
 - Regular Dodecahedron & Icosahedron (`dodecahedron-icosahedron`), old S8.4 Polyhedra
-- Medial Triangle (`medial-triangle`), old S9.3 Cevians
 - Area Ratio from Base Ratios (`area-method`), old S9.3 Cevians
-- Perpendicular to an Angle Bisector (`perp-to-angle-bisector`), old S9.4 Cyclic and tangential quadrilaterals
-- Area of a Parabolic Segment (`parabolic-segment-area`), old S10.2 Conic sections
-- Writing the Tangency Equation (`tangency-equation`), old S10.3 Polar coordinates, tangency and determinants
-- Linear Change of Variables (`linear-change-of-variables`), old S10.4 Vectors and transformations
 - Isoperimetric Facts (`isoperimetric-facts`), old S10.6 Regions and neighborhoods
-- Regular Tetrahedron of Side $s$ (`regular-tetrahedron`), old S11.2 Tetrahedra and frusta
 
 ### AIME Algebra
 - Fundamental Theorem of Symmetric Polynomials (`fundamental-theorem-symmetric`), old A2.4 Symmetric polynomials and root constraints
 - Descartes' Rule of Signs (`descartes-rule-signs`), old A2.4 Symmetric polynomials and root constraints
 - Using a Derivative to Find an Extremum (`derivative-extremum`), old A5.5 Maximum and minimum with domain and discrete constraints
 - Jensen's Inequality (`jensens-inequality`), old A5.6 When a bound is sharp enough
-- Bernoulli's Inequality (`bernoulli-inequality`), old A5.6 When a bound is sharp enough
 - Summing a Trigonometric Series with $e^{i\theta}$ (`trig-series-complex`), old A6.4 Roots of unity and finite geometric sums
 - Cotangent–Tangent Telescoping (`cot-tan-telescoping`), old A7.5 Between algebra and trig: substitutions, telescoping trig sums
-- Antisymmetric $(a-b)(b-c)(c-a)$ Factorizations (`antisymmetric-factorization`), old A8.2 Symmetry, cyclic expressions, clever rearrangements
-- Sums of Fourth and Higher Powers (`higher-power-sums`), old A9.2 More interpolation and finite differences
-- Generalized Binomial Series (`generalized-binomial-series`), old A9.2 More interpolation and finite differences
 - High-Power Sine and Cosine Sums (`even-power-sin-cos-sums`), old A9.5 Inequalities and substitutions beyond routine AIME
 
 ### AIME Number Theory
@@ -94,19 +59,14 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 - Bertrand's Postulate (`bertrands-postulate`), old N8.5 Diophantine methods beyond elementary AIME
 
 ### AIME Geometry
-- Routh's Theorem (`rouths-theorem`), old G1.5 Mass points as a ratio tool
 - Triangle Half-Angle, R, r & s Identities (`triangle-half-angle-identities`), old G3.4 Trig identities inside triangles
 - Identities for Angles Summing to 180° (`triangle-angle-identities`), old G3.4 Trig identities inside triangles
 - Trig Bashing (`trig-bash`), old G3.5 Angles and lengths from trig constraints
-- Altitude, Bisector & Circumdiameter (`altitude-bisector-angle`), old G3.5 Angles and lengths from trig constraints
 - Center Coordinates as Weighted Averages (`incenter-coordinates`), old G4.3 Lines, circles, intersections, distances, slopes
-- Angle Bisector Extended to the Circumcircle (`angle-bisector-circumcircle`), old G5.2 The incenter, excenters, angle-bisector geometry
 - Triangle Area from Its Medians (`median-triangle-area`), old G5.4 Altitudes, medians, the medial and orthic triangles
 - Angle Between a Line and Its Rotated Image (`rotated-line-angle`), old G6.2 Reflections, rotations, translations
 - Angle Between the Diagonals from the Sides (`diagonal-angle-from-sides`), old G7.3 Cutting polygons into pieces
 - Perpendicular Segments Across a Square (`square-crossing-segments`), old G7.4 Symmetry and rotational structure
-- Area Under Orthogonal Projection (`projected-area-cosine`), old G8.4 Distances and angles between lines and planes
-- Equation of a Plane from Its Intercepts (`plane-intercept-form`), old G8.5 Coordinates in space
 - Spheres Tangent to Two Planes (`spheres-two-planes`), old G8.6 Solids inside and around solids
 - Euler Line Parallel to a Side (`euler-line-parallel-side`), old G9.4 More relations between triangle centers
 - Anticomplementary Triangle (`anticomplementary-triangle`), old G9.4 More relations between triangle centers
@@ -141,8 +101,6 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 - Jacobi Symbol (`jacobi-symbol`), old D1.3 Quadratic reciprocity
 - Zsigmondy's Theorem (`zsygmondy`), old D2.2 Primes in binomials and Zsigmondy
 - Wolstenholme's Theorem (`wolstenholme`), old D2.2 Primes in binomials and Zsigmondy
-- Cyclotomic Polynomials (`cyclotomic-polynomials`), old D2.3 Cyclotomic polynomials and Fermat numbers
-- Fermat Numbers (`fermat-numbers`), old D2.3 Cyclotomic polynomials and Fermat numbers
 - Dirichlet's Theorem on Primes in Progressions (`dirichlet-primes-progression`), old D2.3 Cyclotomic polynomials and Fermat numbers
 - Thue's Lemma (`thues-lemma`), old D3.2 Thue's lemma and Chevalley-Warning
 - Chevalley–Warning Theorem (`chevalley-warning`), old D3.2 Thue's lemma and Chevalley-Warning
