@@ -28458,5 +28458,35 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-amc-8-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The logo is a square with pieces cut away. The pieces are triangles, and their areas are easy to read off the grid.",
+    "check": "The square has area 16. The four corners take away 2 and the four notches take away 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the logo needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the area of a slanted piece",
+          "task": "Find the area of a triangle with base 2 and height 1, and of half a grid square.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Choosing a shape to subtract from",
+          "task": "Draw the smallest square along the grid lines that holds the whole logo. Name the pieces of it that are not in the logo."
+        },
+        "carelessness": {
+          "label": "Counting the pieces",
+          "task": "Count the corner pieces and the side notches apart, then check that there are eight in all."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the logo into whole grid squares and halves of squares, count them, and compare your total with 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

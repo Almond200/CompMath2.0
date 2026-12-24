@@ -230,6 +230,8 @@ The books teach unfamiliar mathematics to students who will then use it alone. A
 
 **Straightforward examples are allowed.** An easy first Example that builds fluency is welcome where a new idea needs it (§12). Competition problems follow once the idea is secure.
 
+**A hard first Example is fine too (owner, 2026-12-24).** A textbook often has to bring in something challenging, to make the reader think. A content review found 118 lessons whose easiest Example is rated above the middle of their Practice; the owner looked at this and wants it left as it is. Don't report it again as a fault or add easy Examples only for this reason.
+
 **Let the mathematics set the structure.** Avoid repeating the same run-in headings in every solution ("The signal", "The answer", "A check") and every other mechanical pattern. A short solution is a paragraph; a long one may have stages, named for what they do in that problem. Two Examples in a chapter should rarely be written to the same template.
 
 **Unchanged.** The independent practice quantities (§11), the interface, and the five item categories (Example, Checkpoint, Practice, Review and Challenge Problems; §7) stay as they are. There is no Guided Practice and no partial solution; hints follow §14.
