@@ -38,6 +38,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -62,14 +64,7 @@ jobs:
           curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
           COMPMATH_URL=http://127.0.0.1:8765 NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-list-sidebar.cjs
           COMPMATH_URL=http://127.0.0.1:8765 NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/check-ui-buttons.cjs
-      # Phone-width and desktop rendering of the Algebra II chapters changed by the teaching read, and of the
-      # book's contents, front and back pages, where the search box now sits in the header bars (owner, 2026-12-12).
-      - name: Check the pages of the Algebra II teaching-read chapters
-        env:
-          CHAPTERS: A2.3,A2.9,A2.10,A2.11,A2.13,A2.16,A2.20,algebra-2 matter
-          COMPMATH_URL: http://127.0.0.1:8765
-        run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/pages-http.log 2>&1 &
-          trap 'kill "$!"' EXIT
-          curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:8765/ >/dev/null
-          NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/curriculum/check-pages.cjs
+      # The pages of the textbook chapters this change touches, at phone and desktop width (owner, 2026-12-24;
+      # until then a fixed list). browser.yml runs the other browser checks on main.
+      - name: Check the pages of the changed textbook chapters
+        run: NODE_PATH="$RUNNER_TEMP/arena-browser/node_modules" node tools/browser-checks.cjs changed HEAD^1
