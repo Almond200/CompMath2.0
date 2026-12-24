@@ -1,5 +1,11 @@
 # Changelog
 
+**Topics in the main search (Claude, 2026-12-24; owner's request).**
+
+- Searching for a topic by its name shows that topic among the results: "power of a point", "geometric probability", "clock problems". Its result lists its subtopics and their numbers of problems, and opens its problems.
+- At most one shows, as the fifth result, after the first cards and the best lesson. The query has to be the topic's name or a clear part of it, so "ptolemy", "distance" or a contest shows none. With the word "topic" in the query, up to three topics come first.
+- `find` in `js/practice-topics.js` decides; `tools/check-topic-search.cjs` checks it.
+
 **Cards linked to the lessons that teach them, and the arc midpoint (Claude, 2026-12-24; owner's request).**
 
 - 54 more cards lead to a section of the textbooks, such as Triangular Numbers (A1.9.1), the 13-14-15 Triangle (G2.7.7) and Drawing Without Replacement (C2.9.2). Each was checked against the section's text.

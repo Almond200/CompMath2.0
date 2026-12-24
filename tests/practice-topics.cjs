@@ -68,6 +68,13 @@ assert.equal(real.nodes.get('geo').problems.filter(p => /HMMT/.test(p.ref)).leng
 assert(real.search('≥').some(hit => /inequalit/i.test(hit.label)), 'a search for ≥ finds inequalities');
 assert(real.search('≡').some(hit => /modular/i.test(hit.label)), 'a search for ≡ finds modular arithmetic');
 assert.deepEqual(real.search('@@'), []);
+// The main search shows a topic only for its name or a clear part of it (js/practice-topics.js, find).
+{
+  const T = require('../js/practice-topics'), tree = window.MATH_TOPIC_TREE, first = q => T.find(tree, q)[0];
+  assert.equal(first('power of a point'), 'geo.circ.power.pop'); assert.equal(first('clock problems'), 'alg.word.rates.clock'); assert.equal(first('circle'), 'geo.circ');
+  for (const q of ['ptolemy', 'distance', 'counting', 'topics', '17', '']) assert.equal(first(q), undefined, q);
+  assert.equal(T.find(tree, 'inversion', true)[0], 'geo.circ.proj');
+}
 const P = require('../js/practice-sessions');let data='[]';
 const storage={getItem:()=>data,setItem:(_,s)=>{data=s}};
 const set = P.create('Similar triangles','Any',['example']);set.topicId='geo.old.sim';P.save(storage,set);

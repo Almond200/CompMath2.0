@@ -8237,6 +8237,17 @@
     }
     return window.LessonSearch.rank({ queries: expanded === q ? [q] : [expanded, q], cards: cards.map(e => e.formula.id), sure: namesQuery(cards[0], q), vector, ask });
   }
+  // Topics of the topic tree in the main search (owner, 2026-12-24): one, and only when the query is the
+  // topic's own name or a clear part of it (PracticeTopics.find). It stands after the first cards and the best
+  // lesson. The word "topic" in the query asks for topics, and then up to three lead. Each opens its problems.
+  const asksTopic = w => /^topics?$/i.test(w);
+  function topicMatches(q, ask) {
+    const tree = window.MATH_TOPIC_TREE || [], words = q.split(/\s+/), find = text => window.PracticeTopics.find(tree, text, ask);
+    let ids = find(q);
+    if (!ids.length) ids = find(words.map(w => ABBREV[w.toLowerCase()] || w).join(" "));
+    if (!ids.length) ids = find(words.map(w => correctToken(w.toLowerCase()) || w).join(" "));
+    return ids.filter(id => TOPIC_NODES.has(id) && (!problemsReady || topicProblems(id).length)).slice(0, ask ? 3 : 1).map(id => TOPIC_NODES.get(id));
+  }
   // A textbook named by its subject and volume ("Algebra II", "geometry 1", "number theory volume 3"),
   // or by its subject with the word book ("combinatorics textbook"), is a result of its own.
   function bookMatches(q) {
@@ -8288,8 +8299,8 @@
     // "section", "lesson" and "chapter" only steer the textbooks' sections to the front; the rest of the search runs
     // without them, so "power of a point lesson" lists the same cards as "power of a point".
     const numbered = lessonByNumber(state.query), askWords = state.query.split(/\s+/);
-    const askLesson = !!numbered || askWords.some(w => asksLesson(w.toLowerCase()));
-    const query = askLesson ? (askWords.filter(w => !asksLesson(w.toLowerCase())).join(" ").trim() || state.query) : state.query;
+    const askLesson = !!numbered || askWords.some(w => asksLesson(w.toLowerCase())), askTopic = !askLesson && askWords.some(asksTopic);
+    const query = askLesson || askTopic ? (askWords.filter(w => askTopic ? !asksTopic(w) : !asksLesson(w.toLowerCase())).join(" ").trim() || state.query) : state.query;
     // Everything is searched (formulas, methods, patterns, problems and study lists) and shown
     // as one list in order of relevance, each result labelled with its kind. The card search
     // ranks the cards; a study list that the query names outright leads; problems lead when
@@ -8340,6 +8351,7 @@
     // Lessons lead only when the query asks for one (owner, 2026-11-06): "power of a point lesson",
     // "circles chapter", or a number such as C2.5.3. Otherwise at most three stand among the cards.
     const lessonHits = numbered || (named || precise || bookHits.length ? [] : lessonMatches(query, sorted, askLesson));
+    const topicHits = named || precise || bookHits.length || askLesson || numberedPapers.length ? [] : topicMatches(query, askTopic);
     const items = [];
     const relatedContest = !named && !/\b(contests?|competitions?|tournaments?)\b/i.test(query)
       && sorted.length && !partial && !refy;
@@ -8367,11 +8379,12 @@
     if (relatedContest) items.splice(strongCardCount(sorted, query), 0, ...papers.map(contest => ({ contest })));
     if (!refy) probs.forEach(p => items.push({ problem: p }));
     listHits.filter(h => !h.strong).forEach(h => items.push({ list: h.list }));
+    items.splice(askTopic ? 0 : Math.min(4, items.length), 0, ...topicHits.map(topic => ({ topic })));
     items.splice(quoted.lead ? 0 : Math.min(6, items.length), 0, ...quoted.hits.map(p => ({ problem: p, excerpt: true })));
     const n = { formula: 0, method: 0, pattern: 0 };
     sorted.forEach(e => n[e.kind]++);
     const counts = [[n.formula, "formula", "formulas"], [n.method, "method", "methods"], [n.pattern, "pattern", "patterns"],
-      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
+      [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [topicHits.length, "topic", "topics"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length, "study list", "study lists"]]
       .filter(c => c[0]).map(c => `${c[0]} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
     const total = items.length;
     const kindLabel = Object.fromEntries(LIST_KINDS);
@@ -8411,6 +8424,19 @@
             <div class="card-meta">${learnCrumb([x.b.title, x.code])}</div>
             <div class="rs-box">${inner}</div>
             <p class="card-desc">${mathHtml(lessonLead(x))}</p>
+            <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
+          </a>`;
+      }
+      if (it.topic) {
+        // A topic lists its first four subtopics and how many problems each has.
+        const t = it.topic, kids = t.children.map(id => TOPIC_NODES.get(id)), count = id => problemsReady ? topicProblems(id).length : 0, total = count(t.id);
+        const rows = kids.slice(0, 4).map(k => `<div class="rs-line"><span class="rs-v">${topicHtml(k)}</span>${count(k.id) ? `<span class="rs-n">${count(k.id).toLocaleString()}</span>` : ""}</div>`).join("")
+          + (kids.length > 4 ? `<div class="rs-line rs-more-line">+ ${kids.length - 4} more topic${kids.length > 5 ? "s" : ""}</div>` : "");
+        return `<a class="card card-result card-topic-result" href="${topicHash(t.id)}">
+            <div class="card-head"><h4 class="card-name">${topicHtml(t)}</h4><span class="card-tags"><span class="badge badge-problem">TOPIC</span></span></div>
+            <div class="card-meta">${learnCrumb(t.parent ? topicPath(t.id).slice(0, -1).map(n => window.PracticeTopics.label(n.name)) : ["Topics"])}</div>
+            ${rows ? `<div class="rs-box">${rows}</div>` : ""}
+            ${total ? `<p class="card-desc">${total.toLocaleString()} problem${total === 1 ? "" : "s"}</p>` : ""}
             <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
           </a>`;
       }

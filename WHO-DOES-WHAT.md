@@ -17,7 +17,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The owner's second list of 2026-12-24: glossaries and indexes in six books; what the old books had that is truly important; cards linked to lessons; topics in the main search | `claude/channel-1` | 2026-12-24 | In progress. Glossaries and indexes, additions and card links done; topics in the main search next. |
 | Claude | Topics a reader recommended: four new sections and five additions in the textbooks (CR-20) | `claude/loving-hopper-0ipw9l` | 2026-12-24 | Done. |
 | Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/loving-hopper-0ipw9l` | 2026-12-23 | Stopped 2026-12-24, mostly done; about 150 to 200 items could still use a figure (PLAN.md, "Start here", 3), last in priority ([guide](tools/curriculum/figures/pass/README.md)). |
 | Claude | Recent contests the archive lacks (2026 MMATHS and others), with keys, tags, ratings and follow-ups; then finding problems by their statement text | `claude/loving-hopper-0ipw9l` | 2026-12-24 | Done. |
@@ -31,6 +30,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "Current sta
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The owner's second list of 2026-12-24: glossaries and indexes in six books; four subjects from the old books; 54 cards linked to lessons; topics in the main search | [#712](https://github.com/Almond200/CompMath2.0/pull/712), [#713](https://github.com/Almond200/CompMath2.0/pull/713), [#714](https://github.com/Almond200/CompMath2.0/pull/714), [#715](https://github.com/Almond200/CompMath2.0/pull/715) | 2026-12-24 |
 | Claude | Optional lessons marked one way with one note, 13 problems moved, every section and chapter reference a link | [#694](https://github.com/Almond200/CompMath2.0/pull/694) | 2026-12-23 |
 | Claude | References to earlier theorems and lessons as ordinary sentences, all twelve books | [#693](https://github.com/Almond200/CompMath2.0/pull/693) | 2026-12-23 |
 | Claude | "About this lesson" and one Practice heading in every lesson, prerequisites tagged for all 812, who each book is for, wrong chapter references | [#691](https://github.com/Almond200/CompMath2.0/pull/691) | 2026-12-23 |
