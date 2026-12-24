@@ -1,5 +1,12 @@
 # Changelog
 
+**Ten contests on the AMC rating scale (Claude, 2026-12-24; owner's request).** Pascal, Cayley, Fermat, UKMT, Calgary Junior, Columbus State, Utah State, MBMT, BmMT and MATHCOUNTS problems were rated about 700 points too easy next to AMC problems. So Practice, mock contests and Arena mixed hard problems into easy sets.
+
+- All 6,403 ratings moved onto the scale of the AMC ratings, by one rule for each contest that keeps the order inside it. On 69 matching problems that did not set the rule, the median error fell from 720 points to 150. The method, the numbers and the way back are in [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md). This raises most of the ratings below 100 (owner approved).
+- 77 of these problems were solved again and rated one by one; 76 gained a Mark your mistake follow-up. 2010 Columbus State #23 had a card and topic that did not fit.
+- Saved Arena results keep the ratings they were earned against, so no reader's rating or history changes.
+- *The textbooks:* 177 Practice lists and 37 Challenge sets, nearly all in Volume I, are in rising order again, and the rating bands in *How to Use This Book* follow the new ratings.
+
 **Content review: the small text fixes (Claude, 2026-12-24; owner's request).** A review of how well the app teaches, from the side of a beginner, a mid-level and an advanced student, found no wrong mathematics in its sample and eleven things to improve; the owner chose nine. These four are the first.
 
 - *How to Use This Book* (all twelve books) said that Arena's placement gives a first rating in each subject. It gives one starting rating for all four, so the page now says so, and says when a subject's own rating can be trusted.

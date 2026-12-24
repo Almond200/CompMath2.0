@@ -169,9 +169,9 @@ A ratio along one cevian, such as $\frac{AP}{PD}$, is a Menelaus problem in disg
 
 ### Practice
 
-{{item:p-columbus10}}
-
 {{item:p-ahsme51}}
+
+{{item:p-columbus10}}
 
 {{item:p-ahsme75}}`
     },

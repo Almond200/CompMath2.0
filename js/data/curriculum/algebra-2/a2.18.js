@@ -153,9 +153,9 @@ On the line $y=\frac x{10}$: solutions have $|x|\le10$; for $0<x\le10$ the sine 
 
 ### Practice
 
-{{item:p-col04}}
-
 {{item:p-hmmt98}}
+
+{{item:p-col04}}
 
 {{item:p-cosabs}}
 

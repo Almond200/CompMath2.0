@@ -91,19 +91,19 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 
 {{item:p-15f}}
 
-{{item:p-14c}}
-
 {{item:p-58a}}
 
 {{item:p-17c}}
 
-{{item:p-22m}}
-
-{{item:p-near}}
+{{item:p-62a}}
 
 {{item:p-11u}}
 
+{{item:p-near}}
+
 {{item:p-64a}}
+
+{{item:p-14c}}
 
 {{item:p-int}}
 
@@ -113,11 +113,11 @@ for all $x$ except $1$ and $-1$? The right side has the numerator $a(x+1)+b(x-1)
 
 {{item:p-22y}}
 
-{{item:p-17o}}
+{{item:p-04l}}
 
-{{item:p-62a}}
+{{item:p-22m}}
 
-{{item:p-04l}}`
+{{item:p-17o}}`
     },
     "A1.7.2": {
       body: String.raw`A fraction can have fractions inside:
@@ -184,27 +184,25 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 
 ### Practice
 
+{{item:p-18a}}
+
 {{item:p-10c}}
 
 {{item:p-00p}}
 
-{{item:p-18a}}
-
 {{item:p-09a}}
 
 {{item:p-22a}}
+
+{{item:p-14b}}
+
+{{item:p-03u}}
 
 {{item:p-09c}}
 
 {{item:p-11d}}
 
 {{item:p-09d}}
-
-{{item:p-14b}}
-
-{{item:p-08c}}
-
-{{item:p-23f}}
 
 {{item:p-75a}}
 
@@ -216,11 +214,7 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 
 {{item:p-58b}}
 
-{{item:p-03u}}
-
 {{item:p-19u}}
-
-{{item:p-15m}}
 
 {{item:p-07a}}
 
@@ -230,7 +224,13 @@ The same works for $\dfrac ab+\dfrac ba$. Here the number is $\dfrac ab$, and $\
 
 {{item:p-68a}}
 
-{{item:p-53a}}`
+{{item:p-08c}}
+
+{{item:p-53a}}
+
+{{item:p-15m}}
+
+{{item:p-23f}}`
     },
     "A1.7.3": {
       body: String.raw`Solve
@@ -1290,5 +1290,5 @@ Now test $\frac{2(n+5)}{(n-1)(n-3)}$. It is $1$ for $n=-1$, $\frac{10}3$ for $0$
     }
   },
   review: { title: "Review Problems", items: ["r-97u", "r-18u", "r-17t", "r-03u", "r-17b", "r-59a", "r-19p", "r-14a", "r-hole", "r-09u", "r-05c", "r-98u", "r-08p", "r-21l", "r-02h", "r-17j"] },
-  challenge: { title: "Challenge Problems", items: ["ch-99f", "ch-22c", "ch-14u", "ch-66a", "ch-51a", "ch-92a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-66a", "ch-51a", "ch-92a", "ch-99f", "ch-14u"] }
 };

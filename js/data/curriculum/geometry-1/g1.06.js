@@ -170,13 +170,11 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula. $\squa
 
 {{item:p-len}}
 
-{{item:p-col18}}
-
-{{item:p-bm16}}
-
 {{item:p-55}}
 
 {{item:p-pu23}}
+
+{{item:p-62x}}
 
 {{item:p-54}}
 
@@ -184,9 +182,9 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula. $\squa
 
 {{item:p-67}}
 
-{{item:p-62x}}
-
 {{item:p-hm7}}
+
+{{item:p-65}}
 
 {{item:p-05semi}}
 
@@ -194,11 +192,13 @@ The hypotenuse is $c=(a-r)+(b-r)$, and solving for $r$ gives the formula. $\squa
 
 {{item:p-umd22}}
 
+{{item:p-bm16}}
+
+{{item:p-col18}}
+
 {{item:p-70}}
 
 {{item:p-51}}
-
-{{item:p-65}}
 
 {{item:p-touch}}`
     },
@@ -250,8 +250,6 @@ Do not confuse the centroid with the incenter. The three triangles at $G$ have e
 
 {{item:p-62c}}
 
-{{item:p-col16}}
-
 {{item:p-pu14}}
 
 {{item:p-65c}}
@@ -264,7 +262,9 @@ Do not confuse the centroid with the incenter. The three triangles at $G$ have e
 
 {{item:p-75}}
 
-{{item:p-umd23}}`
+{{item:p-umd23}}
+
+{{item:p-col16}}`
     },
     "G1.6.4": {
       body: String.raw`An __altitude__ is the perpendicular from a vertex to the line of the opposite side. Here neither equal distances nor midpoints are in sight. But we can bring in a triangle where the altitudes are lines we already know.
@@ -366,13 +366,13 @@ Once the area is known, much else follows: an altitude is $\frac{2K}a$, and the 
 
 {{item:p-rr}}
 
-{{item:p-col13}}
+{{item:p-ch13}}
 
 {{item:p-per16}}
 
 {{item:p-per12}}
 
-{{item:p-ch13}}
+{{item:p-col13}}
 
 {{item:p-col09}}`
     }
@@ -1318,5 +1318,5 @@ of the area. Heron's formula gives $[ABC]=\sqrt{10\cdot3\cdot2\cdot5}=10\sqrt3$.
     }
   },
   review: { title: "Review Problems", items: ["r-bmt", "r-col14", "r-74", "r-345", "r-smt", "r-64", "r-pascal", "r-17", "r-mbmt", "r-79", "r-chmmc", "r-24", "r-leh21", "r-io"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pu16", "ch-mbmt", "ch-pu17", "ch-06", "ch-hm14", "ch-hm15", "ch-hm11", "ch-leh26"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pu16", "ch-pu17", "ch-06", "ch-hm11", "ch-hm15", "ch-hm14", "ch-leh26", "ch-mbmt"] }
 };

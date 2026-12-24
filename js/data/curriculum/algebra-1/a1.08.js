@@ -103,9 +103,9 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 
 {{item:p-05p}}
 
-{{item:p-01c}}
-
 {{item:p-08j}}
+
+{{item:p-01c}}
 
 {{item:p-24p}}
 
@@ -117,8 +117,6 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 
 {{item:p-08c}}
 
-{{item:p-98f}}
-
 {{item:p-54a}}
 
 {{item:p-74a}}
@@ -126,6 +124,8 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 {{item:p-17a}}
 
 {{item:p-66a}}
+
+{{item:p-07b}}
 
 {{item:p-07j}}
 
@@ -135,7 +135,7 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 
 {{item:p-10a}}
 
-{{item:p-07b}}
+{{item:p-98f}}
 
 {{item:p-70a}}`
     },
@@ -209,29 +209,29 @@ and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ does not
 
 {{item:p-62a}}
 
-{{item:p-65a}}
-
-{{item:p-71a}}
-
-{{item:p-rat}}
-
 {{item:p-58a}}
-
-{{item:p-disc}}
 
 {{item:p-12b}}
 
-{{item:p-odd}}
-
-{{item:p-16c}}
+{{item:p-rat}}
 
 {{item:p-67b}}
 
+{{item:p-disc}}
+
 {{item:p-80a}}
+
+{{item:p-odd}}
 
 {{item:p-18u}}
 
 {{item:p-14b}}
+
+{{item:p-65a}}
+
+{{item:p-71a}}
+
+{{item:p-16c}}
 
 {{item:p-68a}}`
     },
@@ -309,6 +309,8 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-18l}}
 
+{{item:p-22a}}
+
 {{item:p-24b}}
 
 {{item:p-60b}}
@@ -323,21 +325,17 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-16b}}
 
-{{item:p-22a}}
-
 {{item:p-20a}}
-
-{{item:p-20u}}
 
 {{item:p-21f}}
 
 {{item:p-23b}}
 
+{{item:p-19g}}
+
 {{item:p-78a}}
 
 {{item:p-17h}}
-
-{{item:p-74b}}
 
 {{item:p-58b}}
 
@@ -345,9 +343,11 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 
 {{item:p-75b}}
 
+{{item:p-20u}}
+
 {{item:p-00h}}
 
-{{item:p-19g}}
+{{item:p-74b}}
 
 {{item:p-79a}}`
     },
@@ -419,31 +419,31 @@ The first is $(a-b)^2\ge0$ again. For the second add $a^2+b^2$ to both sides of 
 
 {{item:p-prod}}
 
+{{item:p-07u}}
+
+{{item:p-12s}}
+
 {{item:p-07a}}
 
 {{item:p-18s}}
 
-{{item:p-02c}}
-
 {{item:p-53a}}
+
+{{item:p-20p}}
 
 {{item:p-18j}}
 
-{{item:p-07u}}
+{{item:p-02c}}
 
 {{item:p-15c}}
 
 {{item:p-18h}}
 
-{{item:p-12s}}
-
-{{item:p-21c}}
-
 {{item:p-10d}}
 
-{{item:p-20p}}
-
 {{item:p-19u}}
+
+{{item:p-21c}}
 
 {{item:p-22m}}
 
@@ -498,19 +498,11 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 
 ### Practice
 
-{{item:p-04c}}
-
 {{item:p-90a}}
 
 {{item:p-57b}}
 
 {{item:p-11u}}
-
-{{item:p-12c}}
-
-{{item:p-73a}}
-
-{{item:p-12u}}
 
 {{item:p-01u}}
 
@@ -520,6 +512,10 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 
 {{item:p-15l}}
 
+{{item:p-14p}}
+
+{{item:p-12u}}
+
 {{item:p-16u}}
 
 {{item:p-18k}}
@@ -528,13 +524,17 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 
 {{item:p-99l}}
 
-{{item:p-17v}}
+{{item:p-04c}}
 
-{{item:p-14p}}
+{{item:p-73a}}
+
+{{item:p-17v}}
 
 {{item:p-65b}}
 
-{{item:p-74c}}`
+{{item:p-74c}}
+
+{{item:p-12c}}`
     },
     "A1.8.6": {
       body: String.raw`The line $3x+4y=12$ cuts the plane into two parts. The point $(0,0)$ gives $3\cdot0+4\cdot0=0<12$, and the point $(4,3)$ gives $24>12$. What about the other points? Take a point of the line and go up. Then $x$ stays the same and $y$ grows, so $3x+4y$ becomes greater than $12$. If we go down, it becomes less.
@@ -1780,5 +1780,5 @@ In the last two conditions, for $k=2021$ and $k=2022$, both terms are negative. 
     }
   },
   review: { title: "Review Problems", items: ["r-96a", "r-72a", "r-15m", "r-76a", "r-00u", "r-77a", "r-85a", "r-97b", "r-24a", "r-20c", "r-09a", "r-01j", "r-63a", "r-10b", "r-84a", "r-13l", "r-24f", "r-75a", "r-97c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-87a", "ch-24h", "ch-71b", "ch-88b", "ch-22h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-24h", "ch-87a", "ch-71b", "ch-88b", "ch-22h"] }
 };

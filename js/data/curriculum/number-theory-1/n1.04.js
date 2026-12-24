@@ -64,11 +64,19 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-01a}}
 
+{{item:a-18l}}
+
 {{item:a-17p}}
+
+{{item:a-94a}}
 
 {{item:a-22c}}
 
 {{item:a-01p}}
+
+{{item:a-10p}}
+
+{{item:a-12a}}
 
 {{item:a-05p}}
 
@@ -78,33 +86,23 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-18b}}
 
+{{item:a-22b}}
+
 {{item:a-20c}}
 
 {{item:a-24m}}
 
 {{item:a-19b}}
 
+{{item:a-20q}}
+
 {{item:a-19v}}
 
 {{item:a-14b}}
 
-{{item:a-09f}}
-
-{{item:a-23b}}
-
-{{item:a-20f}}
-
-{{item:a-11c}}
-
-{{item:a-18l}}
-
-{{item:a-94a}}
-
 {{item:a-19j}}
 
 {{item:a-20u}}
-
-{{item:a-10p}}
 
 {{item:a-13a}}
 
@@ -114,13 +112,7 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-97a}}
 
-{{item:a-12a}}
-
 {{item:a-20a}}
-
-{{item:a-26m}}
-
-{{item:a-26n}}
 
 {{item:a-10l}}
 
@@ -140,21 +132,27 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 
 {{item:a-03a}}
 
-{{item:a-22b}}
-
 {{item:a-17i}}
+
+{{item:a-09f}}
+
+{{item:a-12p}}
+
+{{item:a-11c}}
+
+{{item:a-23b}}
+
+{{item:a-23t}}
+
+{{item:a-26n}}
+
+{{item:a-26m}}
 
 {{item:a-18c}}
 
 {{item:a-16m}}
 
-{{item:a-20q}}
-
-{{item:a-12p}}
-
 {{item:a-74a}}
-
-{{item:a-23t}}
 
 {{item:a-86a}}
 
@@ -165,6 +163,8 @@ So at the end the lockers $1,4,9,\dots,400$ are open. These are $20$ lockers.
 {{item:a-88a}}
 
 {{item:a-00l}}
+
+{{item:a-20f}}
 
 {{item:a-20d}}`
     },
@@ -204,17 +204,19 @@ __Proof.__ Write the divisors in a row, and below each $d$ its partner $\frac nd
 
 {{item:b-16p}}
 
+{{item:b-08a}}
+
+{{item:b-15c}}
+
+{{item:b-19p}}
+
+{{item:b-10c}}
+
 {{item:b-23c}}
 
 {{item:b-23f}}
 
 {{item:b-12c}}
-
-{{item:b-06c}}
-
-{{item:b-21m}}
-
-{{item:b-08a}}
 
 {{item:b-10u}}
 
@@ -224,35 +226,33 @@ __Proof.__ Write the divisors in a row, and below each $d$ its partner $\frac nd
 
 {{item:b-07a}}
 
-{{item:b-15c}}
-
-{{item:b-19p}}
-
-{{item:b-24b}}
-
-{{item:b-10c}}
-
-{{item:b-16m}}
-
-{{item:b-19c}}
-
 {{item:b-24s}}
 
 {{item:b-25p}}
 
 {{item:b-24a}}
 
-{{item:b-17m}}
-
 {{item:b-16q}}
+
+{{item:b-21m}}
+
+{{item:b-06c}}
 
 {{item:b-18c}}
 
+{{item:b-24b}}
+
 {{item:b-22u}}
+
+{{item:b-16m}}
 
 {{item:b-11r}}
 
 {{item:b-13l}}
+
+{{item:b-19c}}
+
+{{item:b-17m}}
 
 {{item:b-13b}}`
     },
@@ -293,7 +293,15 @@ A sum of factorials looks as if we had to calculate. But $n!$ divides $(n+1)!$ a
 
 {{item:d-25p}}
 
+{{item:d-00l}}
+
+{{item:d-12p}}
+
+{{item:d-24a}}
+
 {{item:d-00f}}
+
+{{item:d-19u}}
 
 {{item:d-10c}}
 
@@ -301,21 +309,11 @@ A sum of factorials looks as if we had to calculate. But $n!$ divides $(n+1)!$ a
 
 {{item:d-20c}}
 
-{{item:d-23f}}
-
 {{item:d-10p}}
 
 {{item:d-23m}}
 
-{{item:d-00l}}
-
-{{item:d-19u}}
-
-{{item:d-12p}}
-
 {{item:d-11u}}
-
-{{item:d-24a}}
 
 {{item:d-11s}}
 
@@ -325,9 +323,11 @@ A sum of factorials looks as if we had to calculate. But $n!$ divides $(n+1)!$ a
 
 {{item:d-03a}}
 
+{{item:d-14u}}
+
 {{item:d-bin}}
 
-{{item:d-14u}}
+{{item:d-23f}}
 
 {{item:pf-bin}}`
     },
@@ -360,21 +360,13 @@ Sometimes we know the number of divisors of two multiples of $n$. Multiplying by
 
 ### Practice
 
-{{item:f-19m}}
-
-{{item:f-24b}}
-
-{{item:f-22c}}
-
 {{item:f-99u}}
+
+{{item:f-19m}}
 
 {{item:f-18u}}
 
-{{item:f-20y}}
-
 {{item:f-11d}}
-
-{{item:f-22t}}
 
 {{item:f-17b}}
 
@@ -392,13 +384,21 @@ Sometimes we know the number of divisors of two multiples of $n$. Multiplying by
 
 {{item:f-13l}}
 
+{{item:f-24b}}
+
+{{item:f-22c}}
+
 {{item:f-21s}}
 
 {{item:f-24s}}
 
+{{item:f-22t}}
+
 {{item:f-05a}}
 
 {{item:f-16a}}
+
+{{item:f-20y}}
 
 {{item:f-96a}}`
     },
@@ -491,23 +491,23 @@ The number of ordered pairs of positive integers with the least common multiple 
 
 {{item:k-20c}}
 
-{{item:k-22m}}
-
 {{item:k-10c}}
 
 {{item:k-13a}}
 
 {{item:k-13b}}
 
-{{item:k-21f}}
-
 {{item:k-19s}}
 
 {{item:k-22y}}
 
-{{item:pf-lcm}}
+{{item:k-22m}}
 
 {{item:k-19a}}
+
+{{item:pf-lcm}}
+
+{{item:k-21f}}
 
 {{item:k-91a}}
 
@@ -1533,5 +1533,5 @@ Now $m$ goes from $0$ to $n$. Add these numbers one after the other: $1,6,18,40,
     }
   },
   review: { title: "Review Problems", items: ["r-96a", "r-90a", "r-98a", "r-14s", "r-18c", "r-22b", "r-14l", "r-sq", "r-zero", "r-23a", "r-16b", "r-03a", "r-04a", "r-00h"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24f", "ch-13p", "ch-18p", "ch-26h", "ch-22g", "ch-20b", "ch-16a", "ch-23a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-13p", "ch-18p", "ch-26h", "ch-22g", "ch-20b", "ch-24f", "ch-23a", "ch-16a"] }
 };

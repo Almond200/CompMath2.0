@@ -2974,7 +2974,7 @@ The newly High formula cards whose subsection has a section in its Core list joi
 | PUMaC B, before → after | 1600 → 1300 | 2300 → 1680 | 2700 → 1950 | 3150 → 2350 | 3500 → 2820 |
 | BMT, before → after | 1275 → 1250 | 1900 → 1650 | 2475 → 2005 | 2900 → 2450 | 3500 → 3100 |
 
-PUMaC sat above HMMT February at every position and BMT level with it. Each was mapped by one increasing scale (Codex's order kept; PUMaC problems shared by both divisions stay equal), and each reason says so. The other contests sit sensibly against LIVE's AMC/AIME anchors. Separately, 415 estimates pinned at a floor of 100 now run from 10 to 90.
+PUMaC sat above HMMT February at every position and BMT level with it. Each was mapped by one increasing scale (Codex's order kept; PUMaC problems shared by both divisions stay equal), and each reason says so. The other contests sit sensibly against LIVE's AMC/AIME anchors. (Corrected on 2026-12-24: ten of them sat about 700 points too low; see DIFFICULTY-RATINGS.md, "Ten contests moved onto the AMC scale".) Separately, 415 estimates pinned at a floor of 100 now run from 10 to 90.
 
 ## Proof Methods kept olympiad-only (2026-11-21)
 

@@ -5687,9 +5687,9 @@
       "https://berkeley.mt/archives/bmmt-2019/IFa2019S.pdf"
     ],
     "ratingReview": {
-      "previous": 750,
-      "elo": 1350,
-      "reason": "750 to 1350. The cone must be unrolled, its angle found from the base circumference and a 120-degree chord computed, close to 2015 Columbus #50 at 1400."
+      "previous": 1350,
+      "elo": 1900,
+      "reason": "1350 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     }
   },
   "2022-smt-algebra-1": {
@@ -7691,7 +7691,12 @@
     "verification": "CD^2 = 320, and (1/2)*36*8*sqrt(5) = 144 sqrt(5).",
     "sources": [
       "https://mbmt.mbhs.edu/archive/2016/lobachevsky/geometry/solutions.pdf"
-    ]
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1350,
+      "reason": "900 to 1350. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
   },
   "2022-bmmt-individual-7": {
     "subject": "geometry",
@@ -9818,5 +9823,1037 @@
     "followUpsReviewed": true,
     "verification": "The logo has vertices (1,4),(2,3),(1,2),(2,1),(3,2),(4,1),(5,2),(4,3),(5,4),(4,5),(3,4),(2,5) in the figure; the shoelace formula gives 10. Bounding square 16 less four corners of 1/2 and four notches of 1. The strategy now leads with this subtraction, since Pick's theorem is out of reach for a first AMC 8 problem, and keeps Pick as the second route. Retain the LIVE rating 770.",
     "sources": []
+  },
+  "2011-pascal-contest-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Five payments of 3 make one share of 15, so the bill is 90 (A). Twin in kind of 2013 AMC 8 #4 (770).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 200,
+      "elo": 770,
+      "reason": "200 to 770. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2002-pascal-contest-22": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "375 + 275 − (500 − 40) = 190 (C).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1100,
+      "reason": "400 to 1100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2006-pascal-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "B = A + 12 and A + 18 = 2(A − 6) give A = 30, B = 42, total 72 (C).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1150,
+      "reason": "400 to 1150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2023-pascal-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "S = 32 + 39 + 40 + 44 = 155 and 155 − 96 = 59.",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023PascalSolution.pdf"
+    ],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1350,
+      "reason": "500 to 1350. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2021-pascal-contest-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With places 0 to 65, q → 2q mod 65; 46 · 2^n ≡ 23 needs 2^(n+1) ≡ 1, and 2 has order 12 modulo 65, so n = 11, 23, …, 995: 83 lists (C).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 2100,
+      "reason": "700 to 2100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-cayley-contest-24": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With ride d and walk w = 135 − d, the motorcycle covers 4d − 135 = 90t and t = d/90 + w/6, so d = 120 and t = 23/6 ≈ 3.83 (A). The two papers carry the same problem and the same rating.",
+    "sources": [],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 2050,
+      "reason": "900 to 2050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2014-cayley-contest-19": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "4 of C(5, 2) = 10 pairs contain 0: 2/5 (D).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 1000,
+      "reason": "300 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2018-cayley-contest-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(99 − 5)/2 = 47 (E).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 200,
+      "elo": 600,
+      "reason": "200 to 600. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2022-cayley-contest-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.2y = 0.5z gives z = 0.4y (D).",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2022/2022CayleySolution.pdf"
+    ],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 950,
+      "reason": "300 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-cayley-contest-19": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Corners (1, 1), (5, 2), (5, 6): area 8 (C).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1250,
+      "reason": "400 to 1250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2002-cayley-contest-22": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "75 has the odd divisors 1, 3, 5, 15, 25, 75; one of the six ways is 75 alone, so 5 remain (E).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 600,
+      "elo": 1650,
+      "reason": "600 to 1650. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-cayley-contest-25": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Pairs of consecutive prime powers with x + 1 ≤ n ≤ 2x − 1: x = 31 gives 50 to 61 (12), x = 127 gives 128 to 253 (126), x = 256 gives 257 to 511 (255); 393 (A).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 2450,
+      "reason": "1200 to 2450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2004-fermat-contest-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(x − y)(x + y) = 0 is the pair of lines y = ±x (E). Same in kind as 1964 AHSME #2 (940).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 200,
+      "elo": 940,
+      "reason": "200 to 940. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-fermat-contest-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1/12 + 1/10)/2 = 11/120 (D).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 200,
+      "elo": 880,
+      "reason": "200 to 880. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-fermat-contest-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "225 = 3² · 5², so x + y = 4 (B).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 200,
+      "elo": 900,
+      "reason": "200 to 900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2023-fermat-contest-14": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "−3 and 3/2 are 9/2 apart (E).",
+    "sources": [
+      "https://cemc.uwaterloo.ca/sites/default/files/documents/2023/2023FermatSolution.pdf"
+    ],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1150,
+      "reason": "400 to 1150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2001-fermat-contest-14": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2002 ≡ 2 (mod 4), so the digit is 4 (A).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 1020,
+      "reason": "300 to 1020. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2012-fermat-contest-15": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5·7 + 4·6 + 3·5 + 2·4 + 1·3 = 85 (D).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1100,
+      "reason": "500 to 1100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2005-fermat-contest-18": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "29 = 3a + b with a + b ≤ 10 fails, since a = 9 needs b = 2; the others work (E).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1450,
+      "reason": "400 to 1450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "1998-fermat-contest-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The maximum is 17/5 at x = 24/5 (C). Same in kind as 1980 AHSME #22 (1980).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 1800,
+      "reason": "700 to 1800. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2009-fermat-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(a + d)(b + c) = 72, (a + b)(c + d) = 77, (a + c)(b + d) = 81; the common sum of factor pairs is 18 (D).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 1950,
+      "reason": "800 to 1950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2012-fermat-contest-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1 − x/320)² = 49/64 gives x = 40, w : b = 7 : 1, sum 48 (A).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 1750,
+      "reason": "700 to 1750. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2021-fermat-contest-24": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "b² + a(a − 1) ≥ 0; the lens has area r²(2π/3 − √3/2), so p = 1/3 + √3/(2π) ≈ 0.609 (E).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 2200,
+      "reason": "1100 to 2200. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2019-fermat-contest-25": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2m(m + n)/(n − m) − 1 = m² + 2m − 1 gives 4m/d + 2 = m + 2, so d = 4 (A).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 2300,
+      "reason": "1300 to 2300. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2003-columbus-state-tournament-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5/3 · 3/5 = 1, so there is no change (B).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 950,
+      "reason": "300 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2002-columbus-state-tournament-31": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1 − (2/3)² = 5/9 (a). Same as 2001 AMC 8 #18 (1400).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1400,
+      "reason": "400 to 1400. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2020-columbus-state-tournament-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Half of 8 · 6 is 24 (B). Same as 2005 AMC 12B #7 (1270).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1270,
+      "reason": "500 to 1270. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2003-columbus-state-tournament-17": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(3a + b)/(1 − a) (C). Same as 1961 AHSME #30 (1280).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1280,
+      "reason": "500 to 1280. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2002-columbus-state-tournament-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(15 − m)/(m − 3) = m gives m² − 2m − 15 = 0, so m = 5 (b).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1350,
+      "reason": "500 to 1350. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2007-columbus-state-tournament-23": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "s² = 5d²/4 and area d², so 4s²/5 (A).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 600,
+      "elo": 1450,
+      "reason": "600 to 1450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2004-columbus-state-tournament-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5/6 + 1/n is an integer only for n = 6, so (E) is false.",
+    "sources": [],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1150,
+      "reason": "500 to 1150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2019-columbus-state-tournament-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "q = 2, 4, …, 78: 39 ways (C). Same as 1968 AHSME #19 with twice the money.",
+    "sources": [],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 1500,
+      "reason": "700 to 1500. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2003-columbus-state-tournament-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "I − 30000 = I/4 gives I = 40000 (A). Same as 2001 AMC 10 #9 (1300).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 1300,
+      "reason": "700 to 1300. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-columbus-state-tournament-34": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x² − x − 2 = 0 and x > 0 give x = 2 (B).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 1350,
+      "reason": "800 to 1350. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2008-columbus-state-tournament-33": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "C(3, 2) · C(6, 2)/C(10, 5) = 45/252 = 5/28 (A).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 1650,
+      "reason": "800 to 1650. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2009-columbus-state-tournament-34": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(ab + 1)/b = 7(ab + 1)/a gives a = 7b, 9b < 80: 8 pairs (B).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1700,
+      "reason": "900 to 1700. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2004-columbus-state-tournament-43": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Base 1: x = 1, −2; exponent 0: x = 3; base −1: x = −1 works, x = 0 gives (−1)^(−3) = −1. Four (E).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1900,
+      "reason": "900 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2010-columbus-state-tournament-23": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "((1 + xy)/x)/((xy + 1)/y) = y/x = 10, 11x ≤ 120: 10 pairs (C). The card for factoring with a shift and its topic did not fit, since nothing is factored; the topic is now simplifying an expression, as for the same problem in the 2009 paper, and no card is cited.",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1700,
+      "reason": "1000 to 1700. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2020-columbus-state-tournament-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The domains shrink to {−231} for n = 5, and f₆ would need √(36 − x) = −231. So n = 5 (B). Same as 2011 AMC 12A #21 (2270).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 2200,
+      "reason": "1300 to 2200. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2016-columbus-state-tournament-47": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "z = 0, or z^2017 = 1: 2018 pairs (E).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 2150,
+      "reason": "1400 to 2150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2018-utah-state-math-contest-junior-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "119 days after a Monday is a Monday (b). Same as 2016 AMC 10B #4 (1020).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 800,
+      "elo": 1020,
+      "reason": "800 to 1020. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2012-utah-state-math-contest-junior-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The digit is 6 (c). Same in kind as 2012 AMC 8 #12 (1020).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1020,
+      "reason": "900 to 1020. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-utah-state-math-contest-junior-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "86 − 85 = 1 (b).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1420,
+      "reason": "900 to 1420. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-utah-state-math-contest-junior-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "C(6, 2) = 15 (d). Same as 2001 AMC 10 #19 (1340).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1340,
+      "reason": "1000 to 1340. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2020-utah-state-math-contest-junior-33": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "100 = 6 · 16 + 4 and 1 + 4 + 3 − 1 = 7 (d).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1000,
+      "elo": 1450,
+      "reason": "1000 to 1450. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2012-utah-state-math-contest-junior-14": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "19 right give 95 or 96, 20 right give 100, so 97 fails (e). Same as 2001 AMC 8 #22 (1550).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1500,
+      "reason": "1100 to 1500. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2010-utah-state-math-contest-junior-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "128 − 2 = 126 (e). The Senior paper has the same problem. Same in kind as 2007 AMC 10A #12 (1330).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1330,
+      "reason": "1100 to 1330. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2010-utah-state-math-contest-junior-19": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3m = (m − 7) + 6 + (m + 9) gives m = 8 and sum 24 (a).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1220,
+      "reason": "1100 to 1220. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2020-utah-state-math-contest-junior-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The value is 2 (a). Same as 1970 AHSME #18 (1740).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1500,
+      "reason": "1100 to 1500. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2018-utah-state-math-contest-junior-33": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5 + 5 + 3 = 13 (d). Same as 2017 AMC 10A #2 (830).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 830,
+      "reason": "1200 to 830. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-utah-state-math-contest-junior-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "½ · 6 · 3√3/2 = 9√3/2 (c). Same as 2005 AMC 10B #14 (1370).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1370,
+      "reason": "1300 to 1370. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-utah-state-math-contest-junior-40": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3 · (1/2)² = 3/4 (b).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1600,
+      "elo": 1850,
+      "reason": "1600 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-utah-state-math-contest-senior-34": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x ≥ 4: mean 6, x = 17; 2 < x < 4: x = 3; sum 20 (b). Same as 2000 AMC 10 #23 (1900).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1900,
+      "reason": "1300 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-utah-state-math-contest-senior-29": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(12 − 2r)/12 = r/5 gives r = 30/11 (b). Same as 2001 AMC 10 #21 (1680).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1680,
+      "reason": "1500 to 1680. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-utah-state-math-contest-senior-28": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The value is 3f(x) (e). Same as 1972 AHSME #29 (1860).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1750,
+      "reason": "1400 to 1750. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-utah-state-math-contest-senior-34": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(π/2 − 1) + 4/3 = π/2 + 1/3 (e).",
+    "sources": [],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 1900,
+      "reason": "1700 to 1900. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2016-mbmt-upper-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n³ < 400 gives n = 7. Same in kind as 1984 AHSME #5 (1630).",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/lobachevsky/algebra/solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 1350,
+      "reason": "300 to 1350. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2024-mbmt-upper-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(1 + t) + 8/(t + 2) = 20 gives t² − 17t − 30 = 0, sum 17.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2024/godel/algebra/solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1200,
+      "elo": 1850,
+      "reason": "1200 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2019-mbmt-upper-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cycle 2, 1, 2, 3 has sum 8; 2019 = 4 · 504 + 3, so 4032 + 5 = 4037.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2019/leibniz/algebra/solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1700,
+      "elo": 2250,
+      "reason": "1700 to 2250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-mbmt-lower-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.2323…, and the 100th digit is 3.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/fermat/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 950,
+      "reason": "400 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-mbmt-lower-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "33 ends in 3. Same in kind as 1968 AHSME #21 (1130).",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/fermat/nt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1100,
+      "reason": "400 to 1100. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-mbmt-lower-counting-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "11 + 7 + 1 = 19.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2017/ramanujan/counting/solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 500,
+      "elo": 1050,
+      "reason": "500 to 1050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2016-mbmt-lower-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The area is 15/2, by both ways.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2016/euclid/geometry/solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 700,
+      "elo": 1250,
+      "reason": "700 to 1250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-mbmt-lower-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "∠ADC = 120° = 2 · 60° and DA = DC, so D is the circumcenter and BD = 4.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/fermat/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1650,
+      "reason": "900 to 1650. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-mbmt-upper-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "⅓ · 4π − ½ · 2√3 · 1 = 4π/3 − √3.",
+    "sources": [
+      "https://mbmt.mbhs.edu/archive/2015/euler/geometry/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 1650,
+      "reason": "900 to 1650. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2021-bmmt-individual-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "43 + 47 = 90.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2021/individual-solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 150,
+      "elo": 950,
+      "reason": "150 to 950. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2013-bmmt-individual-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "195° − 180° = 15°.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2013/IF2013S.pdf"
+    ],
+    "ratingReview": {
+      "previous": 200,
+      "elo": 1000,
+      "reason": "200 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2017-bmmt-individual-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "7¹ ends in 7.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2017/IF2017S.pdf"
+    ],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1150,
+      "reason": "400 to 1150. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-bmmt-individual-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1008 pairs, each ending in 0: the digit is 0.",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf"
+    ],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 1050,
+      "reason": "300 to 1050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2015-bmmt-individual-16": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "2/c = 1/20 + 1/30 gives c = 24. Same as 2013 AMC 10A #15 with doubled sides (1660).",
+    "sources": [
+      "https://berkeley.mt/archives/bmmt-2015/IF2015S.pdf"
+    ],
+    "ratingReview": {
+      "previous": 600,
+      "elo": 1660,
+      "reason": "600 to 1660. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2016-calgary-junior-math-contest-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "0.8 · 1.2 = 0.96.",
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2016-april-15_solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 300,
+      "elo": 920,
+      "reason": "300 to 920. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2024-calgary-junior-math-contest-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5 + 3 + 1 = 9.",
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2024-point_sol-v2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1000,
+      "reason": "400 to 1000. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2019-calgary-junior-math-contest-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1.1p − 10 = 0.9p gives p = 50.",
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2019-sol-v2.pdf"
+    ],
+    "ratingReview": {
+      "previous": 400,
+      "elo": 1050,
+      "reason": "400 to 1050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2013-calgary-junior-math-contest-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "8 ≡ 1 (mod 7), so the remainder is 1.",
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/jr-math-examenglish-2013_with_solutions.pdf"
+    ],
+    "ratingReview": {
+      "previous": 600,
+      "elo": 1250,
+      "reason": "600 to 1250. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2022-calgary-junior-math-contest-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The allowed pairs are 16, 25, 36, 49, 64, 81, 12, 27, 48, 75. From 4 to 5 the walks are k loops 4-8-1-6 and then 4-8-1-2-5 or 4-8-1-2-7-5, k = 0 to 23 for both: 48.",
+    "sources": [
+      "https://science.ucalgary.ca/sites/default/files/teams/7/Junior%20Math%20Contest/Jr-Math-examenglish-2022-sol.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1850,
+      "reason": "1100 to 1850. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
+  },
+  "2011-pascal-contest-25": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With ride d and walk w = 135 − d, the motorcycle covers 4d − 135 = 90t and t = d/90 + w/6, so d = 120 and t = 23/6 ≈ 3.83 (A). The two papers carry the same problem and the same rating.",
+    "sources": [],
+    "ratingReview": {
+      "previous": 900,
+      "elo": 2050,
+      "reason": "900 to 2050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
+    }
   }
 }

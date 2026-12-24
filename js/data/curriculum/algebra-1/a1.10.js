@@ -111,7 +111,13 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 
 ### Practice
 
+{{item:d-10p}}
+
 {{item:d-13f}}
+
+{{item:d-88a}}
+
+{{item:d-80a}}
 
 {{item:d-16m}}
 
@@ -119,19 +125,7 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 
 {{item:d-20f}}
 
-{{item:d-10p}}
-
-{{item:d-15c}}
-
 {{item:d-03c}}
-
-{{item:d-17c}}
-
-{{item:d-18f}}
-
-{{item:d-80a}}
-
-{{item:d-88a}}
 
 {{item:d-12l}}
 
@@ -141,17 +135,23 @@ So for a polynomial of degree $3$ the first differences have degree $2$, the sec
 
 {{item:d-98u}}
 
+{{item:d-17c}}
+
 {{item:d-15u}}
-
-{{item:d-23m}}
-
-{{item:d-12u}}
 
 {{item:d-15h}}
 
 {{item:d-17h}}
 
-{{item:d-20c}}`
+{{item:d-20c}}
+
+{{item:d-15c}}
+
+{{item:d-12u}}
+
+{{item:d-23m}}
+
+{{item:d-18f}}`
     },
     "A1.10.2": {
       body: String.raw`Let $P(x)=x^3-2x+5$. For $x=2$ the value is $8-4+5=9$. Look at the difference $P(x)-P(2)$ and sort it by powers:
@@ -236,7 +236,11 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 
 ### Practice
 
+{{item:f-60a}}
+
 {{item:f-02c}}
+
+{{item:f-99u}}
 
 {{item:f-98c}}
 
@@ -248,27 +252,15 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 
 {{item:f-09u}}
 
-{{item:f-60a}}
-
 {{item:f-09v}}
 
-{{item:f-07c}}
-
 {{item:f-16m}}
-
-{{item:f-16c}}
-
-{{item:f-04c}}
 
 {{item:f-16n}}
 
 {{item:f-13l}}
 
-{{item:f-99u}}
-
-{{item:f-15c}}
-
-{{item:f-09c}}
+{{item:f-54b}}
 
 {{item:f-74a}}
 
@@ -282,25 +274,33 @@ $$\begin{aligned}x^3-4x^2+x+6&=(x+1)(x^2-5x+6)\\&=(x+1)(x-2)(x-3).\end{aligned}$
 
 {{item:f-18a}}
 
-{{item:f-70a}}
-
 {{item:f-02l}}
 
 {{item:f-54a}}
-
-{{item:f-11u}}
 
 {{item:f-14b}}
 
 {{item:f-09p}}
 
-{{item:f-54b}}
+{{item:f-04c}}
 
 {{item:f-10r}}
 
 {{item:f-99v}}
 
+{{item:f-16c}}
+
+{{item:f-07c}}
+
+{{item:f-70a}}
+
+{{item:f-11u}}
+
 {{item:f-10u}}
+
+{{item:f-09c}}
+
+{{item:f-15c}}
 
 {{item:f-98h}}
 
@@ -358,27 +358,15 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 ### Practice
 
-{{item:y-11c}}
-
-{{item:y-18b}}
-
 {{item:y-10u}}
 
-{{item:y-00c}}
-
 {{item:y-21l}}
-
-{{item:y-09c}}
 
 {{item:y-16u}}
 
 {{item:y-19u}}
 
 {{item:y-14u}}
-
-{{item:y-17u}}
-
-{{item:y-52a}}
 
 {{item:y-13l}}
 
@@ -388,17 +376,19 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-17l}}
 
-{{item:y-25m}}
-
 {{item:y-16h}}
+
+{{item:y-17u}}
+
+{{item:y-52a}}
 
 {{item:y-06a}}
 
+{{item:y-18b}}
+
+{{item:y-11c}}
+
 {{item:y-18u}}
-
-{{item:y-18c}}
-
-{{item:y-11d}}
 
 {{item:y-26a}}
 
@@ -406,9 +396,19 @@ If we know $f(x)$, then $f(x-3)$ has the same values, but at numbers that are gr
 
 {{item:y-20u}}
 
+{{item:y-25m}}
+
+{{item:y-09c}}
+
+{{item:y-00c}}
+
 {{item:y-13i}}
 
-{{item:y-77a}}`
+{{item:y-77a}}
+
+{{item:y-11d}}
+
+{{item:y-18c}}`
     },
     "A1.10.4": {
       body: String.raw`How many real solutions does the equation $|x^2-4x|=3$ have? We can answer in three ways.
@@ -455,6 +455,10 @@ Each change of the representation can lose or add solutions. After squaring we m
 
 ### Practice
 
+{{item:m-25m}}
+
+{{item:m-07l}}
+
 {{item:m-09c}}
 
 {{item:m-11c}}
@@ -465,21 +469,17 @@ Each change of the representation can lose or add solutions. After squaring we m
 
 {{item:m-17c}}
 
-{{item:m-09f}}
-
-{{item:m-25m}}
-
-{{item:m-13d}}
-
 {{item:m-78a}}
-
-{{item:m-07l}}
 
 {{item:m-72a}}
 
 {{item:m-75a}}
 
 {{item:m-02a}}
+
+{{item:m-13d}}
+
+{{item:m-09f}}
 
 {{item:m-63a}}
 
@@ -545,17 +545,17 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 
 ### Practice
 
+{{item:v-82a}}
+
 {{item:v-04c}}
 
-{{item:v-19c}}
+{{item:v-18b}}
 
-{{item:v-82a}}
+{{item:v-19c}}
 
 {{item:v-12c}}
 
 {{item:v-19d}}
-
-{{item:v-25m}}
 
 {{item:v-76a}}
 
@@ -563,7 +563,7 @@ Each root gives a factor, each remainder gives a value. A polynomial of degree $
 
 {{item:v-13u}}
 
-{{item:v-18b}}
+{{item:v-25m}}
 
 {{item:v-79a}}
 
@@ -1551,5 +1551,5 @@ The sum of the squares is $\frac{11\cdot12\cdot23}6=506$. So $2v=36-506=-470$. T
     }
   },
   review: { title: "Review Problems", items: ["r-25f", "r-66a", "r-09c", "r-04c", "r-19c", "r-99f", "r-02u", "r-58a", "r-20l", "r-97u", "r-21c", "r-16c", "r-18c", "r-13s", "r-09u", "r-20h", "r-07u", "r-22u", "r-26m", "r-21a", "r-24a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-25f", "ch-13p", "ch-24b", "ch-22g", "ch-26a", "ch-20p", "ch-13l", "ch-16b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-13p", "ch-24b", "ch-26a", "ch-22g", "ch-20p", "ch-13l", "ch-16b", "ch-25f"] }
 };

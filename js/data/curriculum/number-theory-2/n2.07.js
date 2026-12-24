@@ -174,9 +174,9 @@ Two consequences connect back to the earlier sections. A leg $a$ with $a^2=c^2-b
 
 {{item:p-utah14}}
 
-{{item:p-cayley05}}
+{{item:p-lehigh01}}
 
-{{item:p-lehigh01}}`
+{{item:p-cayley05}}`
     },
     "N2.7.5": {
       body: String.raw`An equation $ax^2+bxy+cy^2+dx+ey=f$ whose quadratic part is positive for every $(x,y)\ne(0,0)$ has only finitely many integer solutions. The method is to complete squares until the left side is a sum of squares with positive coefficients; then each square is at most the right side, every variable is bounded, and a short list of cases remains. For example,
@@ -197,11 +197,11 @@ When the quadratic part takes both signs, as in $x^2-2y^2=1$, no bound exists: $
 
 ### Practice
 
-{{item:p-col13b}}
+{{item:p-pumac14}}
 
 {{item:p-x3y}}
 
-{{item:p-pumac14}}`
+{{item:p-col13b}}`
     }
   },
   close: {

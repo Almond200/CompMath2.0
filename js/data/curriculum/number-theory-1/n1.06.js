@@ -82,6 +82,8 @@ Each row of {{ref:fig:blocks}} is one block. In a sum or a count with $\lfloor\s
 
 {{item:a-neg}}
 
+{{item:a-09a}}
+
 {{item:a-01f}}
 
 {{item:a-24b}}
@@ -92,53 +94,51 @@ Each row of {{ref:fig:blocks}} is one block. In a sum or a count with $\lfloor\s
 
 {{item:a-05f}}
 
-{{item:a-17f}}
-
 {{item:a-fl}}
 
 {{item:a-12}}
 
+{{item:a-90a}}
+
+{{item:a-17f}}
+
+{{item:a-03a}}
+
 {{item:a-14k}}
 
-{{item:a-09a}}
+{{item:a-86a}}
+
+{{item:a-10p}}
 
 {{item:a-17g}}
 
 {{item:a-06k}}
 
-{{item:a-90a}}
-
-{{item:a-03a}}
-
-{{item:a-18m}}
-
-{{item:a-10f}}
-
-{{item:a-16f}}
-
-{{item:a-13k}}
-
-{{item:a-86a}}
-
-{{item:a-25m}}
-
-{{item:a-24m}}
-
-{{item:a-10p}}
-
 {{item:a-15l}}
-
-{{item:pf-nest}}
 
 {{item:a-12p}}
 
 {{item:a-15c}}
 
+{{item:a-18m}}
+
+{{item:a-21l}}
+
+{{item:a-10f}}
+
+{{item:a-16f}}
+
+{{item:pf-nest}}
+
+{{item:a-13k}}
+
+{{item:a-25m}}
+
 {{item:pf-half}}
 
-{{item:a-15u}}
+{{item:a-24m}}
 
-{{item:a-21l}}`
+{{item:a-15u}}`
     },
     "N1.6.2": {
       body: String.raw`A fraction of integers is an exact number. But is every number such a fraction?
@@ -201,6 +201,12 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 
 {{item:b-own}}
 
+{{item:b-16p}}
+
+{{item:b-16a}}
+
+{{item:b-52a}}
+
 {{item:b-06f}}
 
 {{item:b-24c}}
@@ -215,19 +221,7 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 
 {{item:b-11c}}
 
-{{item:b-05k}}
-
-{{item:b-07k}}
-
-{{item:b-07f}}
-
-{{item:b-16p}}
-
-{{item:b-16a}}
-
 {{item:b-09u}}
-
-{{item:b-52a}}
 
 {{item:b-13u}}
 
@@ -241,19 +235,23 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 
 {{item:b-02a}}
 
+{{item:b-05k}}
+
 {{item:b-97u}}
 
 {{item:b-04l}}
 
 {{item:b-67a}}
 
-{{item:pf-paper}}
+{{item:b-07k}}
 
 {{item:b-17r}}
 
-{{item:pf-conj}}
+{{item:pf-paper}}
 
 {{item:b-67b}}
+
+{{item:pf-conj}}
 
 {{item:b-13v}}
 
@@ -266,6 +264,8 @@ __Proof.__ We get $(b-d)\sqrt N=c-a$. If $b\ne d$, then $\sqrt N=\frac{c-a}{b-d}
 {{item:b-18s}}
 
 {{item:b-06a}}
+
+{{item:b-07f}}
 
 {{item:pf-three}}
 
@@ -310,17 +310,15 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 ### Practice
 
-{{item:c-04k}}
+{{item:c-16c}}
 
 {{item:c-o1}}
 
-{{item:c-02k}}
+{{item:c-04k}}
 
 {{item:c-o2}}
 
-{{item:c-16c}}
-
-{{item:c-24m}}
+{{item:c-02k}}
 
 {{item:c-13u}}
 
@@ -328,11 +326,7 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-09u}}
 
-{{item:c-21b}}
-
 {{item:c-20t}}
-
-{{item:c-18m}}
 
 {{item:c-16u}}
 
@@ -350,8 +344,6 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-08l}}
 
-{{item:c-17n}}
-
 {{item:c-22p}}
 
 {{item:c-21s}}
@@ -362,9 +354,15 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-22s}}
 
+{{item:c-24m}}
+
 {{item:c-18h}}
 
 {{item:c-11r}}
+
+{{item:c-21b}}
+
+{{item:c-18m}}
 
 {{item:c-13b}}
 
@@ -378,15 +376,17 @@ If two numbers have the same number of digits, the first digit from the left in 
 
 {{item:c-12s}}
 
-{{item:pf-nine}}
-
 {{item:c-25y}}
+
+{{item:pf-nine}}
 
 {{item:c-22d}}
 
 {{item:c-18s}}
 
-{{item:c-21d}}`
+{{item:c-21d}}
+
+{{item:c-17n}}`
     },
     "N1.6.4": {
       body: String.raw`A decimal like $0.7142$ is rounded. If two numbers are very close, or if we count integers near the end of an interval, a rounded value can mislead us. Exact inequalities do not.
@@ -430,25 +430,19 @@ A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which 
 
 {{item:d-19p}}
 
-{{item:d-16c}}
-
-{{item:d-20p}}
-
-{{item:d-16m}}
-
-{{item:d-07f}}
-
-{{item:d-17m}}
-
-{{item:d-21f}}
-
-{{item:d-o1}}
-
 {{item:d-88a}}
 
 {{item:d-19u}}
 
 {{item:d-17a}}
+
+{{item:d-16c}}
+
+{{item:d-20p}}
+
+{{item:d-07f}}
+
+{{item:d-o1}}
 
 {{item:d-86a}}
 
@@ -478,17 +472,21 @@ A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which 
 
 {{item:d-22l}}
 
-{{item:d-22m}}
-
 {{item:d-15u}}
+
+{{item:d-17m}}
+
+{{item:d-23a}}
+
+{{item:d-14u}}
+
+{{item:d-16m}}
 
 {{item:d-o2}}
 
 {{item:pf-med}}
 
-{{item:d-23a}}
-
-{{item:d-14u}}
+{{item:d-21f}}
 
 {{item:d-10u}}
 
@@ -506,7 +504,9 @@ A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which 
 
 {{item:d-97v}}
 
-{{item:d-20l}}`
+{{item:d-20l}}
+
+{{item:d-22m}}`
     }
   },
   close: {
@@ -1523,5 +1523,5 @@ Take all integers with the same remainder on division by $10100$. From one to th
     }
   },
   review: { title: "Review Problems", items: ["r-24f", "r-13", "r-19a", "r-20a", "r-o1", "r-12a", "r-10a", "r-18a", "r-19l", "r-pf", "r-02l", "r-12c", "r-16r", "r-15a"] },
-  challenge: { title: "Challenge Problems", items: ["h-26h", "h-12p", "h-17h", "h-13r", "h-20a", "h-20h", "h-12r", "h-02a", "h-13h"] }
+  challenge: { title: "Challenge Problems", items: ["h-26h", "h-12p", "h-17h", "h-13r", "h-20h", "h-20a", "h-12r", "h-02a", "h-13h"] }
 };

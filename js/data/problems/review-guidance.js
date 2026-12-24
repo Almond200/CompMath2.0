@@ -28488,5 +28488,2250 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2011-pascal-contest-15": {
+    "insight": "The five extra payments add up to exactly one missing share.",
+    "check": "One share is 5 · 3 = 15, and six shares make 90.",
+    "diagnostic": {
+      "question": "Which step in finding the total bill needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Seeing what the extra money pays for",
+          "task": "Write what the five extra payments add up to, and say whose share that is."
+        },
+        "carelessness": {
+          "label": "Counting the shares",
+          "task": "Decide whether the bill is five shares or six."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let the bill be T. Write the share for six people and for five, and set their difference to 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-pascal-contest-22": {
+    "practiceCard": "inclusion-exclusion",
+    "insight": "Take away the students who voted against both, and the rest voted for at least one issue. The two counts add up to more than that because some students are counted twice.",
+    "check": "460 voted for at least one issue, and 375 + 275 = 650 is 190 too many.",
+    "diagnostic": {
+      "question": "Which step in counting the students who voted for both needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting up the groups",
+          "task": "Draw two overlapping circles and write the 40 students outside them."
+        },
+        "concept": {
+          "label": "Correcting a double count",
+          "task": "Explain why 375 + 275 counts some students twice.",
+          "card": "inclusion-exclusion"
+        },
+        "carelessness": {
+          "label": "Using the right total",
+          "task": "Say how many students lie inside the circles before you subtract."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Let x students vote for both. Write the four regions in terms of x and add them to 500."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2006-pascal-contest-23": {
+    "insight": "Each sentence is one equation. A trade changes both numbers, one up by 6 and the other down by 6.",
+    "check": "Anna has 30 and Ben has 42. After the first trade they have 24 and 48, after the second 36 and 36.",
+    "diagnostic": {
+      "question": "Which step in finding the number of CDs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the first equation",
+          "task": "Write both numbers after Anna gives six away, then the equation."
+        },
+        "recognition": {
+          "label": "Using the second trade",
+          "task": "Say how much more Ben has than Anna if a move of six makes them equal."
+        },
+        "carelessness": {
+          "label": "Answering the question",
+          "task": "Check whether the question asks for one number or for the sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The total never changes. After the first trade Anna has a third of it, and after the second a half. Compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-pascal-contest-23": {
+    "practiceCard": "averages-to-totals",
+    "insight": "Each average leaves out one number. The four sums of three count every number three times.",
+    "check": "The four sums are 96, 117, 120 and 132. They add to 465, so all four numbers add to 155.",
+    "diagnostic": {
+      "question": "Which step in finding the largest integer needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning averages into sums",
+          "task": "Write the four sums of three numbers from the averages.",
+          "card": "averages-to-totals"
+        },
+        "starting": {
+          "label": "Combining the four sums",
+          "task": "Say how often each number appears when you add the four sums."
+        },
+        "recognition": {
+          "label": "Picking the right sum to subtract",
+          "task": "Decide which group leaves out the largest number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Name the numbers a, b, c, d and subtract two of the equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-pascal-contest-24": {
+    "practiceCard": "cycle-hunting",
+    "insight": "Follow one place, not the whole list. Number the places from 0: a shuffle doubles the place number modulo 65.",
+    "check": "Place 47 is number 46 and place 24 is number 23. Doubling n times takes 46 to 23 exactly when n leaves 11 on division by 12.",
+    "diagnostic": {
+      "question": "Which step in counting the lists needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the rule for one place",
+          "task": "Shuffle a list of 6 and write where each place goes."
+        },
+        "concept": {
+          "label": "Finding the length of the cycle",
+          "task": "Start at 46 and double modulo 65 until you return.",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Counting the shuffles",
+          "task": "List the first and the last n up to 1000 that leave 11 on division by 12, and count them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Track where 47 stands after each of the first few shuffles and look for a repeat."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-cayley-contest-24": {
+    "insight": "Nobody should wait. The motorcycle carries one friend ahead, turns back for the other, and all three arrive together, so both walk the same distance.",
+    "check": "Each walks 15 km and rides 120 km. That takes 2.5 h and 4/3 h, about 3.83 h.",
+    "diagnostic": {
+      "question": "Which step in finding the least time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Planning the trip",
+          "task": "Draw a line of 135 km and mark where the motorcycle turns each time."
+        },
+        "recognition": {
+          "label": "Seeing why the two walks are equal",
+          "task": "Say what goes wrong if one friend arrives before the others."
+        },
+        "concept": {
+          "label": "Writing the time in two ways",
+          "task": "Write the walker's time and the motorcycle's time for the same walk length w."
+        },
+        "carelessness": {
+          "label": "Comparing with the choices",
+          "task": "Turn the time into a decimal before you pick a range."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the time for walks of 10, 15 and 20 km and see which one makes all three arrive together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-cayley-contest-19": {
+    "insight": "A product is 0 exactly when one of the factors is 0. So count the pairs that contain 0.",
+    "check": "Of the 10 pairs, 4 contain 0.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Knowing when a product is 0",
+          "task": "Say which of the five numbers must be chosen."
+        },
+        "concept": {
+          "label": "Counting pairs",
+          "task": "Count the pairs from five numbers, with order left out."
+        },
+        "carelessness": {
+          "label": "Keeping one way of counting",
+          "task": "Check that you counted both the good pairs and all pairs without order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the chance that 0 is not chosen, first or second, and subtract from 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-cayley-contest-9": {
+    "practiceCard": "averages-to-totals",
+    "insight": "An average of three numbers fixes their sum. Take away the known number, and the other two share what is left.",
+    "check": "The sum is 99, so a + b = 94.",
+    "diagnostic": {
+      "question": "Which step in finding the average of a and b needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning an average into a sum",
+          "task": "Find the sum of three numbers with average 33.",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Dividing by the right number",
+          "task": "Say how many numbers a + b has."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The number 5 is 28 below the average. Share this difference between a and b."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-cayley-contest-10": {
+    "insight": "Both statements describe x, so set them equal.",
+    "check": "With y = 100, x = 20 and z = 40.",
+    "diagnostic": {
+      "question": "Which step in comparing z with y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing an easy number",
+          "task": "Let y = 100 and find x, then z."
+        },
+        "concept": {
+          "label": "Undoing a percentage",
+          "task": "If 20 is 50% of a number, find the number."
+        },
+        "carelessness": {
+          "label": "Naming the whole",
+          "task": "Say which number counts as 100% in the question."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 0.2y = 0.5z and solve for z."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cayley-contest-19": {
+    "insight": "The side on the line x = 5 is vertical, so take it as the base. The height is then the distance from (1, 1) to that line.",
+    "check": "The lines meet x = 5 at heights 2 and 6. The base is 4 and the height is 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the triangle",
+          "task": "Sketch both lines from (1, 1) and the line x = 5."
+        },
+        "concept": {
+          "label": "Following a slope",
+          "task": "Find how far each line rises from x = 1 to x = 5."
+        },
+        "recognition": {
+          "label": "Choosing base and height",
+          "task": "Say which side makes the height easy to read off."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the three corners and use the shoelace formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-cayley-contest-22": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The sum is the number of terms times their average. An odd number of terms has a whole average, and an even number has an average that ends in one half.",
+    "check": "37 + 38, 24 + 25 + 26, 13 to 17, 10 to 15 and 3 to 12 are the five ways.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting a search",
+          "task": "Try two terms, then three, then four, and write what each needs."
+        },
+        "concept": {
+          "label": "Writing the sum with n terms",
+          "task": "Write 75 as n times the average of the first and last term.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Knowing where to stop",
+          "task": "Find the largest n for which all terms can stay positive."
+        },
+        "carelessness": {
+          "label": "Leaving out the single term",
+          "task": "Check that 75 alone is not in your count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Each odd divisor of 75 gives one way. Match the divisors to the sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cayley-contest-25": {
+    "insight": "If n is at least 2x, then m is a multiple of 2x and so of x. And if x splits into two coprime factors, both divide m and so does x. So x and x + 1 are neighboring prime powers, and n is less than 2x.",
+    "check": "The pairs that matter are (31, 32), (127, 128) and (256, 257). They give 12, 126 and 255 values of n.",
+    "diagnostic": {
+      "question": "Which step in counting the Nella numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying small cases",
+          "task": "For n = 7, find x and m. Then test n = 6."
+        },
+        "recognition": {
+          "label": "Seeing which x can work",
+          "task": "Explain why x = 6 fails when m is divisible by 2 and by 3."
+        },
+        "concept": {
+          "label": "Listing neighboring prime powers",
+          "task": "One of two neighbors is even. List the powers of 2 up to 2048 and test both neighbors of each."
+        },
+        "carelessness": {
+          "label": "Counting inside the range",
+          "task": "For each pair count n from x + 1 to 2x − 1, and keep only 50 to 2017."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For n = 50 write all prime powers above 25 and at most 50, and look for neighbors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-fermat-contest-15": {
+    "practiceCard": "difference-of-squares",
+    "insight": "The left side is a difference of squares, and a product is 0 when one factor is 0.",
+    "check": "The equation says y = x or y = −x.",
+    "diagnostic": {
+      "question": "Which step in naming the graph needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factoring",
+          "task": "Write x² − y² as a product.",
+          "card": "difference-of-squares"
+        },
+        "recognition": {
+          "label": "Reading a product that equals 0",
+          "task": "Draw the graph of each factor set to 0."
+        },
+        "carelessness": {
+          "label": "Keeping both signs",
+          "task": "Test the points (2, 2) and (2, −2)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all points with whole coordinates from −2 to 2 that satisfy the equation, and look at the picture."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-fermat-contest-7": {
+    "insight": "The number halfway between two numbers is their average. It is not 1/11, because fractions with equal steps below the line do not have equal steps in value.",
+    "check": "5/60 + 6/60 = 11/60, and half of this is 11/120.",
+    "diagnostic": {
+      "question": "Which step in finding the number halfway needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Averaging two fractions",
+          "task": "Add 1/12 and 1/10 with a common denominator."
+        },
+        "recognition": {
+          "label": "Avoiding the tempting middle",
+          "task": "Compare the distances from 1/11 to 1/12 and to 1/10."
+        },
+        "carelessness": {
+          "label": "Halving the sum",
+          "task": "Decide whether 11/60 lies between the two numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write both fractions over 120 and find the number in the middle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-fermat-contest-8": {
+    "insight": "A number has only one prime factorization, so the exponents can be read off.",
+    "check": "225 = 9 · 25 = 3² · 5².",
+    "diagnostic": {
+      "question": "Which step in finding x + y needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Factoring into primes",
+          "task": "Factor 225 completely."
+        },
+        "recognition": {
+          "label": "Matching the exponents",
+          "task": "Say why no other whole x and y can work."
+        },
+        "carelessness": {
+          "label": "Adding the exponents",
+          "task": "Check whether the question asks for a sum or a product."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try x = 1, 2, 3 and see which leaves a power of 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-fermat-contest-14": {
+    "insight": "The x-intercept is where y = 0. Each line drops or climbs 6 to get there, and the slope says how far it moves sideways.",
+    "check": "The intercepts are −3 and 3/2, on opposite sides of 0.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding an x-intercept",
+          "task": "Write y = 2x + 6 and set y = 0."
+        },
+        "carelessness": {
+          "label": "Handling the signs",
+          "task": "Decide on which side of 0 each intercept lies."
+        },
+        "starting": {
+          "label": "Drawing the lines",
+          "task": "Sketch both lines from (0, 6)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use rise over run from (0, 6) to the x-axis for each slope."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2001-fermat-contest-14": {
+    "insight": "Only the last digit of the base matters, and the last digits of powers of 2 repeat every four.",
+    "check": "2002 leaves 2 on division by 4, so take the second entry of 2, 4, 8, 6.",
+    "diagnostic": {
+      "question": "Which step in finding the last digit needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the cycle",
+          "task": "Write the last digits of 2, 2², 2³, and so on until they repeat."
+        },
+        "carelessness": {
+          "label": "Finding the place in the cycle",
+          "task": "Divide the exponent by 4 and use the remainder."
+        },
+        "recognition": {
+          "label": "Dropping the other digits",
+          "task": "Say why 2002 · 2002 and 2 · 2 end in the same digit."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 2002 to the power 2002 as (2002²) to the power 1001 and look at the last digit of 4 to an odd power."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-15": {
+    "insight": "An orange rests on four others, so each layer is one shorter and one narrower than the layer below.",
+    "check": "The layers are 35, 24, 15, 8 and 3.",
+    "diagnostic": {
+      "question": "Which step in counting the oranges needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the next layer",
+          "task": "Draw 5 by 7 dots and mark the pockets between them."
+        },
+        "carelessness": {
+          "label": "Stopping at the right layer",
+          "task": "Say what the size of a single row is here."
+        },
+        "recognition": {
+          "label": "Listing the layers",
+          "task": "Write all the products before you add."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look at the stack from the end: how many oranges does each layer have in that view?"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2005-fermat-contest-18": {
+    "insight": "A high score leaves few questions for single points. With nine right, only one question is left.",
+    "check": "Ten right give 30. Nine right give 27 or 28. So 29 is never reached.",
+    "diagnostic": {
+      "question": "Which step in finding the impossible score needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Testing a score",
+          "task": "Write 23 as 3 times the right answers plus the blanks, with ten questions at most."
+        },
+        "recognition": {
+          "label": "Starting from the top",
+          "task": "List the scores for 10, 9 and 8 right answers."
+        },
+        "carelessness": {
+          "label": "Counting the questions",
+          "task": "Check that right answers and blanks together stay within ten."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For each choice find the fewest questions needed to reach it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "1998-fermat-contest-25": {
+    "insight": "The graph of the smallest of three lines follows the lowest line at each x. Its top is a corner where a rising line meets the falling one.",
+    "check": "x/2 + 1 and −3x/4 + 7 meet at x = 4.8 with height 3.4. There 2x + 2 is 11.6, so it is not the smallest.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum of f needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the picture",
+          "task": "Sketch the three lines on one pair of axes and trace the lowest one."
+        },
+        "recognition": {
+          "label": "Choosing the right corner",
+          "task": "Say which two of the three lines form the top corner."
+        },
+        "carelessness": {
+          "label": "Checking the third line",
+          "task": "Compute 2x + 2 at the corner you found."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute f at x = 0, 2, 4, 6 and see between which values it turns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-fermat-contest-23": {
+    "practiceCard": "symmetric-polynomial-strategies",
+    "insight": "Adding two of the equations makes a product: ab + cd + ac + bd = (a + d)(b + c). Both factors add to the sum you want.",
+    "check": "The products are 72, 77 and 81. With sum 18 they are 6 · 12, 7 · 11 and 9 · 9.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Combining the equations",
+          "task": "Add the first two equations and collect the terms with a and with d."
+        },
+        "concept": {
+          "label": "Factoring by grouping",
+          "task": "Write ab + ac + bd + cd as a product.",
+          "card": "symmetric-polynomial-strategies"
+        },
+        "recognition": {
+          "label": "Using all three products",
+          "task": "List the factor pairs of 77 and find each sum."
+        },
+        "carelessness": {
+          "label": "Ruling out extra pairs",
+          "task": "Check that a sum such as 78 fails for the other products."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look for small a, b, c, d by hand from ac + bd = 34, and test the sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-fermat-contest-23": {
+    "insight": "Follow only the white sugar. Each step keeps the same fraction of it, (320 − x)/320.",
+    "check": "49/64 is the square of 7/8, so x = 40. Then Mixture Y has white to brown 7 : 1.",
+    "diagnostic": {
+      "question": "Which step in finding x, w and b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing what to follow",
+          "task": "Say how much white sugar is in the bowl after the first step."
+        },
+        "recognition": {
+          "label": "Seeing the repeated factor",
+          "task": "Write the white sugar after the second step as 320 times a square."
+        },
+        "carelessness": {
+          "label": "Turning a ratio into a fraction",
+          "task": "Find the fraction of white sugar when white to brown is 49 : 15."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test x = 40 by following the grams through both steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-fermat-contest-24": {
+    "practiceCard": "quadratic-formula",
+    "insight": "The curves meet when a quadratic has a real root. The condition on its discriminant says that (a, b) lies outside a circle of the same size as the given disk, centered on its edge.",
+    "check": "The discriminant condition is (a − 1/2)² + b² ≥ 1/4. The two disks overlap in about 39% of the first.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting the curves equal",
+          "task": "Write one quadratic equation in x with coefficients in a and b."
+        },
+        "concept": {
+          "label": "Using the discriminant",
+          "task": "Write the condition for a real root.",
+          "card": "quadratic-formula"
+        },
+        "recognition": {
+          "label": "Reading the condition as a circle",
+          "task": "Complete the square in a.",
+          "card": "circle-basics"
+        },
+        "timing": {
+          "label": "Finding the area of the overlap",
+          "task": "Split the overlap of two circles through each other's centers into two equal segments."
+        },
+        "carelessness": {
+          "label": "Taking the right part",
+          "task": "Decide whether the overlap means that the curves meet or that they miss."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the points (1/4, 0) and (−1/4, 0) to see on which side the curves meet."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-fermat-contest-25": {
+    "practiceCard": "angle-bisector-theorem",
+    "insight": "The bisector makes QR and RS proportional to m and n, so one number k fixes the triangle. The triangle inequality then gives a range for the perimeter.",
+    "check": "The perimeter lies strictly between 2(m + n) and 2n(m + n)/(n − m). Setting the count equal to m² + 2m − 1 gives n − m = 4.",
+    "diagnostic": {
+      "question": "Which step in finding n − m needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the angle bisector",
+          "task": "Write QR and RS as km and kn.",
+          "card": "angle-bisector-theorem"
+        },
+        "starting": {
+          "label": "Bounding the perimeter",
+          "task": "Write the triangle inequalities for the sides km, kn and m + n.",
+          "card": "triangle-inequality"
+        },
+        "recognition": {
+          "label": "Counting the integers",
+          "task": "Say how many integers lie strictly between two integers."
+        },
+        "carelessness": {
+          "label": "Simplifying the equation",
+          "task": "Put n = m + d and cancel m."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose d = 1, 2, 4 with small m and compare the count with m² + 2m − 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-columbus-state-tournament-14": {
+    "insight": "The area is multiplied by both factors. An increase by two thirds is the factor 5/3, and a decrease by 40% is the factor 3/5.",
+    "check": "5/3 · 3/5 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the change in the area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning a change into a factor",
+          "task": "Write the factor for an increase by 66.66…% as a fraction."
+        },
+        "recognition": {
+          "label": "Multiplying, not adding",
+          "task": "Say why 66.6% up and 40% down do not leave 26.6% up."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take base 3 and height 5 and compute both areas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-columbus-state-tournament-31": {
+    "practiceCard": "complementary-counting",
+    "insight": "A product is a multiple of 3 when at least one die is. It is easier to count the rolls where neither is.",
+    "check": "Neither die shows 3 or 6 in 4 · 4 = 16 of 36 rolls.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Counting the opposite",
+          "task": "Say what must happen for the product not to be a multiple of 3.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Avoiding a double count",
+          "task": "Check what goes wrong if you add 1/3 and 1/3."
+        },
+        "starting": {
+          "label": "Listing the outcomes",
+          "task": "Draw a 6 by 6 table and mark the rows and columns of 3 and 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the rolls with 3 or 6 on the first die, then those with it only on the second."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-columbus-state-tournament-8": {
+    "practiceCard": "abs-value-graphing",
+    "insight": "The graph is symmetric in both axes, so it is a rhombus with its corners on the axes.",
+    "check": "The corners are (±4, 0) and (0, ±3), and the diagonals are 8 and 6.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the corners",
+          "task": "Put x = 0, then y = 0."
+        },
+        "concept": {
+          "label": "Graphing with absolute values",
+          "task": "Draw the part with x and y positive, then reflect it.",
+          "card": "abs-value-graphing"
+        },
+        "carelessness": {
+          "label": "Counting all four parts",
+          "task": "Check that you did not stop at one right triangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the area of the triangle in the first quadrant and multiply."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-columbus-state-tournament-17": {
+    "practiceCard": "change-of-base",
+    "insight": "Change to base 10. Then write 24 and 5 with 2, 3 and 10 only.",
+    "check": "log 24 = 3a + b and log 5 = 1 − a.",
+    "diagnostic": {
+      "question": "Which step in writing the logarithm needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Changing the base",
+          "task": "Write log₅ 24 as a quotient of base 10 logarithms.",
+          "card": "change-of-base"
+        },
+        "recognition": {
+          "label": "Getting the 5 from the 10",
+          "task": "Write 5 as a quotient of 10 and 2."
+        },
+        "carelessness": {
+          "label": "Counting the factors of 2",
+          "task": "Factor 24."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use a ≈ 0.301 and b ≈ 0.477 to test the choices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2002-columbus-state-tournament-11": {
+    "insight": "The slope can be written in two ways, as m and as rise over run.",
+    "check": "With m = 5 the points are (3, 5) and (5, 15), and the slope is 10/2.",
+    "diagnostic": {
+      "question": "Which step in finding m needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the slope",
+          "task": "Write rise over run for (3, m) and (m, 15)."
+        },
+        "carelessness": {
+          "label": "Solving the quadratic",
+          "task": "Clear the fraction and bring all terms to one side."
+        },
+        "recognition": {
+          "label": "Choosing the right root",
+          "task": "Say which root the condition m > 0 leaves."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test each choice in the two points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2007-columbus-state-tournament-23": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The diagonals of a rhombus cut each other in half at right angles. So the side is the hypotenuse of a small right triangle.",
+    "check": "With diagonals 2 and 4, s² = 1 + 4 = 5 and the area is 4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the diagonals",
+          "task": "Call them d and 2d and draw the four small triangles."
+        },
+        "concept": {
+          "label": "Linking the side to the diagonals",
+          "task": "Write s² in terms of d.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Finding the area from the diagonals",
+          "task": "Check whether the area is the product of the diagonals or half of it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take diagonals 2 and 4 and compare the area with s²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-columbus-state-tournament-10": {
+    "insight": "1/2 + 1/3 is 5/6, so 1/n has to supply the missing sixth.",
+    "check": "n = 6 is the only choice, and 6 is not prime.",
+    "diagnostic": {
+      "question": "Which step in finding the false statement needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Adding the known fractions",
+          "task": "Find 1/2 + 1/3 and the next whole number above it."
+        },
+        "carelessness": {
+          "label": "Reading the question",
+          "task": "Check that you look for a statement that is not true."
+        },
+        "recognition": {
+          "label": "Seeing that n is fixed",
+          "task": "Say why n = 1 does not work and no larger n does."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test each statement for n = 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-columbus-state-tournament-3": {
+    "insight": "In cents, 10d + 25q = 2000, or 2d + 5q = 400. So the number of quarters must be even.",
+    "check": "q runs through 2, 4, …, 78.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the equation",
+          "task": "Write the condition in cents and divide by 5."
+        },
+        "recognition": {
+          "label": "Finding which q work",
+          "task": "Say why an odd q cannot work."
+        },
+        "carelessness": {
+          "label": "Using both kinds of coin",
+          "task": "Decide whether q = 0 and q = 80 count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Trade 5 dimes for 2 quarters and count how often this is possible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2003-columbus-state-tournament-23": {
+    "insight": "Everyone pays t% of the whole income. The extra 1% on the part above 30,000 must equal 0.25% of all of it.",
+    "check": "1% of 10,000 is 100, and 0.25% of 40,000 is 100.",
+    "diagnostic": {
+      "question": "Which step in finding the income needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the tax",
+          "task": "Write the tax as t% of everything plus the extra part."
+        },
+        "recognition": {
+          "label": "Letting t cancel",
+          "task": "Say why the answer cannot depend on t."
+        },
+        "carelessness": {
+          "label": "Handling the percentages",
+          "task": "Write 0.25% of I as a fraction of I."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test each choice with t = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-columbus-state-tournament-34": {
+    "practiceCard": "infinite-nest",
+    "insight": "Under the first root the whole expression appears again. So x = √(2 + x).",
+    "check": "x² = x + 2 has the roots 2 and −1, and a square root is not negative.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the copy inside",
+          "task": "Cover the first \"√(2 +\" and say what is left.",
+          "card": "infinite-nest"
+        },
+        "carelessness": {
+          "label": "Choosing the root",
+          "task": "Say why x = −1 is not the answer."
+        },
+        "starting": {
+          "label": "Getting a feeling for the size",
+          "task": "Compute √2, √(2 + √2) and the next one."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the first four steps and see what they approach."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2008-columbus-state-tournament-33": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The third smallest is 3 when exactly two chosen numbers are smaller and two are larger.",
+    "check": "3 choices below, 15 above, out of 252.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the 3",
+          "task": "List the numbers smaller than 3 and those larger."
+        },
+        "concept": {
+          "label": "Counting each side",
+          "task": "Choose two from each side.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Counting 0",
+          "task": "Check that 0 is among the smaller numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the same probability for five numbers from 1 to 10 and the third smallest 4, and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2009-columbus-state-tournament-34": {
+    "insight": "Both sides hide the same factor ab + 1. It is not 0, so it cancels.",
+    "check": "a = 7b, and a + 2b = 9b is below 80 for b up to 8.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clearing the small fractions",
+          "task": "Write a + 1/b as one fraction, and b + 1/a too."
+        },
+        "recognition": {
+          "label": "Seeing the common factor",
+          "task": "Compare the two numerators."
+        },
+        "carelessness": {
+          "label": "Using the bound",
+          "task": "Write a + 2b in terms of b alone."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find one pair by trying b = 1, then guess the pattern and prove it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-columbus-state-tournament-43": {
+    "practiceCard": "casework-method",
+    "insight": "A power is 1 in three ways: the base is 1, the exponent is 0, or the base is −1 with an even exponent.",
+    "check": "The solutions are 1, −2, 3 and −1. For x = 0 the exponent is odd.",
+    "diagnostic": {
+      "question": "Which step in counting the integers x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the three ways",
+          "task": "Write when a power of integers equals 1.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Checking the exponent for base −1",
+          "task": "Solve x² + x − 1 = −1 and test each root."
+        },
+        "recognition": {
+          "label": "Checking the base for exponent 0",
+          "task": "Say why x = 3 is allowed."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test every integer from −3 to 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-columbus-state-tournament-23": {
+    "insight": "Top and bottom hide the same factor xy + 1, so the fraction is just y/x.",
+    "check": "y = 10x, and 11x is at most 120 for x up to 10.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clearing the small fractions",
+          "task": "Write 1/x + y as one fraction, and x + 1/y too."
+        },
+        "recognition": {
+          "label": "Seeing the common factor",
+          "task": "Compare the two numerators."
+        },
+        "carelessness": {
+          "label": "Using the bound",
+          "task": "Write x + y in terms of x alone."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test x = 1 and y = 10 in the equation, then look for more pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-columbus-state-tournament-28": {
+    "insight": "Work outward. The domain of each function decides which values the next inner root may take, and a root is never negative.",
+    "check": "The domains are x ≤ 1, then 3 ≤ x ≤ 4, 5 ≤ … and so on, until f₅ has only one point, −231.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the domain of f₂",
+          "task": "Write the condition on √(4 − x) that f₁ needs."
+        },
+        "recognition": {
+          "label": "Passing a condition inward",
+          "task": "From a ≤ √(n² − x) ≤ b, write the range for x."
+        },
+        "carelessness": {
+          "label": "Watching the sign",
+          "task": "Say what happens when the allowed interval has only negative numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write f₃ out in full and find its domain from the outside in."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-columbus-state-tournament-47": {
+    "practiceCard": "de-moivre",
+    "insight": "Take absolute values first: the size of z is 0 or 1. If it is 1, then the conjugate of z is 1/z, and the equation becomes z^2017 = 1.",
+    "check": "2017 roots of unity and z = 0.",
+    "diagnostic": {
+      "question": "Which step in counting the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing sizes",
+          "task": "Take the absolute value of both sides."
+        },
+        "concept": {
+          "label": "Using the conjugate on the unit circle",
+          "task": "Write the conjugate of z as a power of z when |z| = 1.",
+          "card": "de-moivre"
+        },
+        "carelessness": {
+          "label": "Counting zero",
+          "task": "Check whether z = 0 solves the equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same equation with exponent 2 and count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-1": {
+    "practiceCard": "arithmetic-series",
+    "insight": "The day depends only on how many days pass. From the first finish to the last this is 2 + 3 + … + 15.",
+    "check": "2 + 3 + … + 15 = 119 = 17 · 7, a whole number of weeks.",
+    "diagnostic": {
+      "question": "Which step in finding the day needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Adding the days",
+          "task": "Find 1 + 2 + … + 15 and take away the first book.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Using weeks",
+          "task": "Say what a multiple of 7 days does to the day of the week."
+        },
+        "carelessness": {
+          "label": "Starting at the right day",
+          "task": "Check your count with the second book, which ends on Wednesday."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the day for each book up to the eighth and look for a pattern."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-1": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "Only the last digit of the base counts, and the last digits of powers of 2 repeat every four.",
+    "check": "2012 is a multiple of 4, so take the fourth entry of 2, 4, 8, 6.",
+    "diagnostic": {
+      "question": "Which step in finding the units digit needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the cycle",
+          "task": "Write the last digits of the first eight powers of 2.",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Reading remainder 0",
+          "task": "Say which entry of the cycle an exponent divisible by 4 gives."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 2012 to the power 2012 as a power of 2012⁴ and look at the last digit of powers of 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-21": {
+    "practiceCard": "weighted-average",
+    "insight": "The percentages work like a class of 100 students. Then the mean is a weighted sum, and the median is read off by counting.",
+    "check": "The mean is 86. The first 35% are below 85 and the first 55% are at 85 or below, so the median is 85.",
+    "diagnostic": {
+      "question": "Which step in comparing mean and median needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding a weighted mean",
+          "task": "Multiply each score by its share and add.",
+          "card": "weighted-average"
+        },
+        "recognition": {
+          "label": "Finding the median from shares",
+          "task": "Add the shares until you pass half."
+        },
+        "carelessness": {
+          "label": "Finding the missing share",
+          "task": "Check that all five shares make 100%."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take 20 students, write their scores in order, and find both numbers."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-8": {
+    "practiceCard": "stars-and-bars",
+    "insight": "Only the number of each type matters. So count the ways to split 4 into three parts, where a part may be 0.",
+    "check": "Four donuts and two dividers give C(6, 2) = 15.",
+    "diagnostic": {
+      "question": "Which step in counting the selections needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using dividers",
+          "task": "Draw four circles and two bars, and say what one drawing means.",
+          "card": "stars-and-bars"
+        },
+        "starting": {
+          "label": "Listing by cases",
+          "task": "Count the selections by the number of glazed donuts."
+        },
+        "carelessness": {
+          "label": "Leaving out the order",
+          "task": "Decide whether glazed-chocolate and chocolate-glazed are different."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count separately the selections with one type, with two and with all three."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-utah-state-math-contest-junior-33": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Write out a few terms. They repeat after six, and six terms in a row add to 0.",
+    "check": "The first six are 1, 4, 3, −1, −4, −3. After 96 terms the sum is 0, and four terms are left.",
+    "diagnostic": {
+      "question": "Which step in adding the hundred terms needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing out terms",
+          "task": "Continue the sequence until two neighbors come back.",
+          "card": "periodic-sequences"
+        },
+        "recognition": {
+          "label": "Using the period",
+          "task": "Add one full period."
+        },
+        "carelessness": {
+          "label": "Counting the leftover terms",
+          "task": "Divide 100 by 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add up the first 2, 4, 6, 8 and 10 terms and look at the sums."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-utah-state-math-contest-junior-14": {
+    "practiceCard": "scoring-rules",
+    "insight": "Near the top there is little room. Every question that is not right costs at least four points.",
+    "check": "100, then 96 or 95. So 97 cannot happen.",
+    "diagnostic": {
+      "question": "Which step in finding the impossible score needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting from the top",
+          "task": "Write the scores for 20 right and for 19 right.",
+          "card": "scoring-rules"
+        },
+        "recognition": {
+          "label": "Thinking in points lost",
+          "task": "Say what a blank and a wrong answer each cost."
+        },
+        "carelessness": {
+          "label": "Counting twenty questions",
+          "task": "For 92, find the right answers and the blanks and check the number of questions."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "For each choice find right answers and blanks that give it."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-utah-state-math-contest-junior-10": {
+    "practiceCard": "surjections",
+    "insight": "Each tourist chooses one of two guides on their own. Then take away the choices that leave a guide alone.",
+    "check": "2⁷ = 128, less 2.",
+    "diagnostic": {
+      "question": "Which step in counting the groupings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the free choices",
+          "task": "Say how many choices one tourist has, and then seven."
+        },
+        "recognition": {
+          "label": "Removing the bad cases",
+          "task": "List the choices where a guide has nobody.",
+          "card": "surjections"
+        },
+        "carelessness": {
+          "label": "Telling the guides apart",
+          "task": "Decide whether swapping the guides gives a new grouping."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do it for 3 tourists by listing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2010-utah-state-math-contest-junior-19": {
+    "practiceCard": "mean-median-mode",
+    "insight": "Name the mean, and all three numbers can be written with it.",
+    "check": "The mean is 8. The numbers are 1, 6 and 17.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the unknown",
+          "task": "Let m be the mean and write the least and the greatest.",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "Writing the sum in two ways",
+          "task": "Write the sum as 3m and as the sum of the three numbers.",
+          "card": "averages-to-totals"
+        },
+        "carelessness": {
+          "label": "Keeping the signs right",
+          "task": "Say whether the least is m + 7 or m − 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The distances from the mean cancel. Find how far the median lies from the mean."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-utah-state-math-contest-junior-28": {
+    "practiceCard": "denesting-radicals",
+    "insight": "3 + 2√2 is the square of 1 + √2. The other root is √2 − 1, and the difference is a whole number.",
+    "check": "(√2 + 1) − (√2 − 1) = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the exact value needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing a square under the root",
+          "task": "Find two numbers with sum 3 and product 2.",
+          "card": "denesting-radicals"
+        },
+        "carelessness": {
+          "label": "Choosing the positive root",
+          "task": "Say whether √(3 − 2√2) is 1 − √2 or √2 − 1."
+        },
+        "recognition": {
+          "label": "Squaring the whole expression",
+          "task": "Square the difference and simplify the middle term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use √2 ≈ 1.414 to estimate the value."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-utah-state-math-contest-junior-33": {
+    "practiceCard": "casework-method",
+    "insight": "The large box is the best value, so use as many as fit. Then spend what is left as well as you can.",
+    "check": "Two boxes of five cost 6, and the last 2 buy a box of three.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing the prices",
+          "task": "Find the popsicles per dollar for each box."
+        },
+        "recognition": {
+          "label": "Checking the leftover money",
+          "task": "Say what remains after two large boxes.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Trying one large box less",
+          "task": "Compare with one large box and the rest in boxes of three."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make a table of the best number for 1, 2, 3 and up to 8 dollars."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-junior-20": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "Angle DCM is 120°, since B, C and D lie on one line. With two sides known, the area follows.",
+    "check": "CM = 3 and CD = 6, and the height from M to line BD is 3√3/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the sides",
+          "task": "Write CM and CD from the midpoints."
+        },
+        "concept": {
+          "label": "Finding the height",
+          "task": "Drop the perpendicular from M to line BD.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Comparing with the whole triangle",
+          "task": "Say what part of triangle ABC triangle BCM is.",
+          "card": "shared-angle-area-ratio"
+        },
+        "carelessness": {
+          "label": "Using the right angle",
+          "task": "Decide whether the angle at C in triangle CDM is 60° or 120°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at (0, 0) and find M and D."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-utah-state-math-contest-junior-40": {
+    "practiceCard": "geometric-probability",
+    "insight": "Three points lie on a half circle exactly when one of them is the first and the other two follow within a half turn. Only one point can be that first one, so three equal chances add up.",
+    "check": "Each point is the first with probability 1/4, and 3 · 1/4 = 3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing one point",
+          "task": "Put the first point at the top and describe where the others may lie.",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Splitting by the first point",
+          "task": "Say why two different points cannot both be the first.",
+          "card": "symmetry-probability"
+        },
+        "carelessness": {
+          "label": "Finding one chance",
+          "task": "Find the chance that two given points lie in the half turn after the first."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replace each point by a diameter and choose an end of each by a coin. Count the choices that fit in a half circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-34": {
+    "practiceCard": "mean-median-mode",
+    "insight": "The mode is 2 whatever x is, and the median can only be 2, x or 4. So there are three cases.",
+    "check": "The solutions are x = 17 and x = 3, and x ≤ 2 gives equal median and mode.",
+    "diagnostic": {
+      "question": "Which step in finding all values of x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting into cases",
+          "task": "Order the six known numbers and place x.",
+          "card": "mean-median-mode"
+        },
+        "concept": {
+          "label": "Writing the progression",
+          "task": "For the case x ≥ 4 write the three numbers in order.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Using \"non-constant\"",
+          "task": "Say which case the word rules out."
+        },
+        "recognition": {
+          "label": "Finding the mean",
+          "task": "Write the mean as (25 + x)/7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test x = 3 and x = 17 directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-utah-state-math-contest-senior-29": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "Cut the solid through its axis. The small cone above the cylinder is similar to the whole cone.",
+    "check": "With r = 30/11 the cylinder has height 60/11, and (12 − 60/11)/12 = r/5.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the cross-section",
+          "task": "Draw a triangle with base 10 and height 12 and put the rectangle in it."
+        },
+        "concept": {
+          "label": "Setting up the similar triangles",
+          "task": "Compare the small triangle on top with the whole one.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Using diameter and radius",
+          "task": "Write the height of the cylinder in terms of r."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the line from (0, 12) to (5, 0) and find where the height is twice the distance from the axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-28": {
+    "practiceCard": "functional-substitution",
+    "insight": "Put the new fraction into 1 + x over 1 − x. The numerator becomes (1 + x)³ and the denominator (1 − x)³.",
+    "check": "The logarithm of a cube is three times the logarithm.",
+    "diagnostic": {
+      "question": "Which step in writing the value with f(x) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Substituting",
+          "task": "Write 1 + u and 1 − u with u = (3x + x³)/(1 + 3x²) over a common denominator.",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Seeing the cubes",
+          "task": "Expand (1 + x)³ and compare."
+        },
+        "concept": {
+          "label": "Using the power rule",
+          "task": "Write ln of a cube in terms of ln.",
+          "card": "log-rules"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take x = 1/2 and compute both sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-utah-state-math-contest-senior-34": {
+    "practiceCard": "circular-segment",
+    "insight": "Split the region at the line y = 1, where the curves cross. Above it is a part of the circle, below it a part of the parabola.",
+    "check": "The curves meet at (±1, 1). The circular part is π/2 − 1 and the parabolic part is 4/3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding where the curves meet",
+          "task": "Solve y + y² = 2."
+        },
+        "concept": {
+          "label": "Finding the circular segment",
+          "task": "Take a quarter of the disc and remove a right triangle.",
+          "card": "circular-segment"
+        },
+        "recognition": {
+          "label": "Finding the parabolic part",
+          "task": "Use two thirds of the rectangle around it.",
+          "card": "parabolic-segment-area"
+        },
+        "carelessness": {
+          "label": "Adding the parts",
+          "task": "Check that the two parts do not overlap."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Integrate √(2 − x²) − x² from −1 to 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-upper-algebra-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Both exponents are multiples of 8. Take the eighth root and compare n³ with 20².",
+    "check": "7³ = 343 and 8³ = 512, and 20² = 400.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Simplifying the powers",
+          "task": "Write both sides as eighth powers.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Choosing the largest",
+          "task": "Compute 7³ and 8³ and compare both with 400."
+        },
+        "recognition": {
+          "label": "Seeing why roots keep the order",
+          "task": "Say why a < b follows from a⁸ < b⁸ for positive numbers."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare n with 20 to the power 2/3 by a rough estimate."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-mbmt-upper-algebra-6": {
+    "practiceCard": "change-of-base",
+    "insight": "Everything can be written with t = log₂ x. A product of solutions becomes a sum of values of t.",
+    "check": "The equation is t² − 17t − 30 = 0, and the two values of t add to 17.",
+    "diagnostic": {
+      "question": "Which step in finding log₂ y needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Changing the base",
+          "task": "Write log of 2 to the base 4x with t.",
+          "card": "change-of-base"
+        },
+        "starting": {
+          "label": "Writing the equation in t",
+          "task": "Write log₂ (2x) with t.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Using the sum of the roots",
+          "task": "Say why you need not solve the quadratic."
+        },
+        "carelessness": {
+          "label": "Clearing the fraction",
+          "task": "Multiply every term by t + 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve for both values of t and add them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-mbmt-upper-algebra-8": {
+    "insight": "Undo the functions one at a time. Outside the interval from 0 to 1 the values run away, so at each step only one function is possible.",
+    "check": "Going back from 1/3 gives 1/6, 2/3, 5/6 and 1/3 again, with the functions 2, 1, 2, 3.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undoing one step",
+          "task": "Solve f₁(x) = 1/3, f₂(x) = 1/3 and f₃(x) = 1/3."
+        },
+        "recognition": {
+          "label": "Seeing which function fits",
+          "task": "Say which part of the interval from 0 to 1 each function reaches."
+        },
+        "concept": {
+          "label": "Finding the cycle",
+          "task": "Continue until 1/3 comes back."
+        },
+        "carelessness": {
+          "label": "Adding 2019 terms",
+          "task": "Divide 2019 by the length of the cycle and add the leftover terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start from x = 1/3 with the wrong function and follow the values for a few steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-5": {
+    "practiceCard": "repeating-decimals",
+    "insight": "The digits 2 and 3 repeat, so even places all have the same digit.",
+    "check": "The decimal is 0.232323…",
+    "diagnostic": {
+      "question": "Which step in finding the 100th digit needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the decimal",
+          "task": "Write 23/99 as a decimal.",
+          "card": "repeating-decimals"
+        },
+        "carelessness": {
+          "label": "Finding the place",
+          "task": "Say which digit stands in the 2nd, 4th and 6th place."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide 23 by 99 by hand for four digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-number-theory-4": {
+    "insight": "From 5! on every factorial ends in 0, so only the first four terms count.",
+    "check": "1 + 2 + 6 + 24 = 33.",
+    "diagnostic": {
+      "question": "Which step in finding the last digit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing which terms end in 0",
+          "task": "Say why 5! and all later factorials are multiples of 10."
+        },
+        "carelessness": {
+          "label": "Adding the first terms",
+          "task": "Compute 1!, 2!, 3! and 4!."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the last digit of each of the ten factorials."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-mbmt-lower-counting-4": {
+    "practiceCard": "pigeonhole",
+    "insight": "Think of the worst luck: all balls of the two larger colors come first.",
+    "check": "11 + 7 = 18 balls can miss blue, and one more cannot.",
+    "diagnostic": {
+      "question": "Which step in finding the number of balls needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Thinking of the worst case",
+          "task": "Describe the longest run of draws without all three colors.",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Choosing the two colors",
+          "task": "Compare the three ways to leave out one color."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that 18 balls can fail, and explain why 19 cannot."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-mbmt-lower-geometry-5": {
+    "practiceCard": "shoelace-formula",
+    "insight": "Go around the corners in order and use the shoelace formula, or cut the shape out of a rectangle.",
+    "check": "The four products add to −15, and half the size of this is 15/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the shoelace formula",
+          "task": "Write the four corners in order and form the products.",
+          "card": "shoelace-formula"
+        },
+        "carelessness": {
+          "label": "Taking half and dropping the sign",
+          "task": "Say what a negative sum means."
+        },
+        "starting": {
+          "label": "Drawing the shape",
+          "task": "Plot the four points and draw the box around them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take the box from (0, 0) to (5, 3) and subtract the four corner triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-lower-geometry-7": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "The angle at D on the side of B is 120°, twice the angle at B. So D is the center of the circle through A, B and C.",
+    "check": "DA, DB and DC are radii, all equal to 4.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the figure",
+          "task": "Draw D inside triangle ABC and mark the angle of 240°."
+        },
+        "concept": {
+          "label": "Reading the angles as arcs",
+          "task": "Compare the angle at B with the angle AOC at the center of its circle.",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Seeing why D is the center",
+          "task": "Say how many points inside have DA = DC and angle ADC = 120°."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take the case AB = BC and find BD with 30-60-90 triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-mbmt-upper-geometry-5": {
+    "practiceCard": "circular-segment",
+    "insight": "The radius to the touching point is perpendicular to the chord. This gives a right triangle with sides 1 and 2, so the angles are known.",
+    "check": "The chord spans 120°. The sector is 4π/3 and the triangle is √3.",
+    "diagnostic": {
+      "question": "Which step in finding the shaded area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the radii",
+          "task": "Draw the radius to the touching point and to one end of the chord."
+        },
+        "concept": {
+          "label": "Finding the segment",
+          "task": "Take the sector and remove the triangle.",
+          "card": "circular-segment"
+        },
+        "carelessness": {
+          "label": "Finding the central angle",
+          "task": "Find the angle in the right triangle and double it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the chord length first, then the area of the triangle at the center."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2021-bmmt-individual-4": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "2021 is just below 45², so look for a difference of squares.",
+    "check": "45² − 2² = 43 · 47.",
+    "diagnostic": {
+      "question": "Which step in finding the prime factors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a factor",
+          "task": "Write 2021 as 2025 − 4."
+        },
+        "concept": {
+          "label": "Knowing when to stop",
+          "task": "Say why 43 and 47 are prime.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Adding the factors",
+          "task": "Check whether the question asks for the sum or for the factors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide 2021 by the primes up to 44."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-bmmt-individual-4": {
+    "practiceCard": "clock-angle",
+    "insight": "At half past six the hour hand has moved on. It stands halfway between 6 and 7.",
+    "check": "The hour hand moves 30° in an hour, so 15° in half an hour.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Moving the hour hand",
+          "task": "Say where the hour hand points at 6:30.",
+          "card": "clock-angle"
+        },
+        "carelessness": {
+          "label": "Finding its speed",
+          "task": "Find how many degrees the hour hand moves in one hour."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Measure both hands from 12 and subtract."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmmt-individual-10": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "The last digits of powers of 7 repeat every four, so only the remainder of the exponent modulo 4 counts.",
+    "check": "2017 leaves 1 on division by 4, and so does its square.",
+    "diagnostic": {
+      "question": "Which step in finding the units digit needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the cycle",
+          "task": "Write the last digits of 7, 7², 7³ and so on.",
+          "card": "last-digit-patterns"
+        },
+        "recognition": {
+          "label": "Handling a large exponent",
+          "task": "Find the remainder of 2017² on division by 4 without multiplying it out."
+        },
+        "carelessness": {
+          "label": "Reading the cycle",
+          "task": "Say which entry remainder 1 gives."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 3 to the power 5² and check by computing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-1": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "The powers of 9 end in 9 and 1 in turn, so neighbors add to a number ending in 0.",
+    "check": "There are 2016 terms, which make 1008 pairs.",
+    "diagnostic": {
+      "question": "Which step in finding the units digit needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the pattern",
+          "task": "Write the last digits of 1, 9, 9² and 9³.",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Counting the terms",
+          "task": "Count the terms from 9⁰ to 9^2015."
+        },
+        "recognition": {
+          "label": "Pairing neighbors",
+          "task": "Find the last digit of the sum of two neighbors."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the last digit of the sum with 2, 3 and 4 terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmmt-individual-16": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "All three altitudes come from one area, so each is twice the area over its side. The area cancels.",
+    "check": "1/c is the average of 1/20 and 1/30, which is 1/24.",
+    "diagnostic": {
+      "question": "Which step in finding the third side needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the altitudes",
+          "task": "Write each altitude with the area K and its side.",
+          "card": "triangle-area-standard"
+        },
+        "recognition": {
+          "label": "Letting the area cancel",
+          "task": "Divide the equation by 2K."
+        },
+        "carelessness": {
+          "label": "Averaging the reciprocals",
+          "task": "Say why the answer is not 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the side 24: take K = 60 and compute the three altitudes."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-calgary-junior-math-contest-7": {
+    "practiceCard": "percent-change",
+    "insight": "The second change is taken from a smaller number, so the two changes do not cancel.",
+    "check": "100 becomes 80, and 80 becomes 96.",
+    "diagnostic": {
+      "question": "Which step in finding the percentage needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Starting from 100",
+          "task": "Do both changes to the number 100.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Seeing why it is not 100%",
+          "task": "Compare 20% of 100 with 20% of 80."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply the two factors 0.8 and 1.2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-calgary-junior-math-contest-3": {
+    "practiceCard": "pigeonhole",
+    "insight": "Think of the worst luck: all the balls of two colors come first.",
+    "check": "5 + 3 = 8 balls can miss a color, and one more cannot.",
+    "diagnostic": {
+      "question": "Which step in finding the number of balls needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Thinking of the worst case",
+          "task": "Describe the longest run of draws that misses one color.",
+          "card": "pigeonhole"
+        },
+        "carelessness": {
+          "label": "Choosing the two colors",
+          "task": "Say which two colors make the longest run."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that 8 balls can fail, and explain why 9 cannot."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-calgary-junior-math-contest-2": {
+    "practiceCard": "percent-change",
+    "insight": "The price goes from 110% to 90% of the original, so the 10 dollars are 20% of it.",
+    "check": "50 becomes 55, then 45, which is 90% of 50.",
+    "diagnostic": {
+      "question": "Which step in finding the original price needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the original price",
+          "task": "Write the price after each step with p.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Comparing percentages of one number",
+          "task": "Say what percentage of the original the 10 dollars are."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start from 100 dollars, see what happens, and adjust."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-calgary-junior-math-contest-9": {
+    "practiceCard": "last-digit-patterns",
+    "insight": "The remainders of the powers of 2 modulo 7 repeat every three: 2, 4, 1.",
+    "check": "2013 is a multiple of 3.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding the cycle",
+          "task": "Find the remainders of 2, 4, 8, 16 and 32 modulo 7.",
+          "card": "last-digit-patterns"
+        },
+        "carelessness": {
+          "label": "Finding the place in the cycle",
+          "task": "Divide 2013 by 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write 2^2013 as 8 to the power 671 and use that 8 leaves 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-calgary-junior-math-contest-9": {
+    "practiceCard": "recursive-counting",
+    "insight": "Write which digit may follow which. The number then walks along arrows, and there is one loop: 4, 8, 1, 6 and back to 4.",
+    "check": "A number goes around the loop k times and then ends in 48125 or in 481275. That gives lengths 4k + 5 and 4k + 6.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the allowed pairs",
+          "task": "List the two-digit squares and three times squares."
+        },
+        "concept": {
+          "label": "Drawing the arrows",
+          "task": "Draw an arrow from each digit to those that may follow it.",
+          "card": "recursive-counting"
+        },
+        "recognition": {
+          "label": "Finding the loop",
+          "task": "Start at 4 and follow the arrows until you return or stop."
+        },
+        "carelessness": {
+          "label": "Counting the lengths",
+          "task": "For each ending find the k that keep at most 100 digits, and include k = 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all such numbers with at most 10 digits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-pascal-contest-25": {
+    "insight": "Nobody should wait. The motorcycle carries one friend ahead, turns back for the other, and all three arrive together, so both walk the same distance.",
+    "check": "Each walks 15 km and rides 120 km. That takes 2.5 h and 4/3 h, about 3.83 h.",
+    "diagnostic": {
+      "question": "Which step in finding the least time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Planning the trip",
+          "task": "Draw a line of 135 km and mark where the motorcycle turns each time."
+        },
+        "recognition": {
+          "label": "Seeing why the two walks are equal",
+          "task": "Say what goes wrong if one friend arrives before the others."
+        },
+        "concept": {
+          "label": "Writing the time in two ways",
+          "task": "Write the walker's time and the motorcycle's time for the same walk length w."
+        },
+        "carelessness": {
+          "label": "Comparing with the choices",
+          "task": "Turn the time into a decimal before you pick a range."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the time for walks of 10, 15 and 20 km and see which one makes all three arrive together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

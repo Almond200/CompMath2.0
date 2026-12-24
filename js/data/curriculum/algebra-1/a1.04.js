@@ -91,6 +91,12 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-12c}}
 
+{{item:p-15b}}
+
+{{item:p-88n}}
+
+{{item:p-02t}}
+
 {{item:p-07f}}
 
 {{item:p-09f}}
@@ -111,39 +117,21 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-11q}}
 
-{{item:p-12f}}
-
 {{item:p-05g}}
 
 {{item:p-16z}}
-
-{{item:p-00m}}
-
-{{item:p-15b}}
-
-{{item:p-10y}}
-
-{{item:p-99w}}
-
-{{item:p-07n}}
 
 {{item:p-00t}}
 
 {{item:p-92s}}
 
-{{item:p-88n}}
-
 {{item:p-23b}}
-
-{{item:p-05p}}
 
 {{item:p-13h}}
 
 {{item:p-93q}}
 
 {{item:p-94o}}
-
-{{item:p-02t}}
 
 {{item:p-21n}}
 
@@ -165,6 +153,12 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-12z}}
 
+{{item:p-00m}}
+
+{{item:p-12f}}
+
+{{item:p-04z}}
+
 {{item:p-87f}}
 
 {{item:p-51n}}
@@ -175,13 +169,19 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 
 {{item:p-93d}}
 
+{{item:p-10y}}
+
+{{item:p-07n}}
+
+{{item:p-99w}}
+
 {{item:p-71k}}
 
 {{item:p-57c}}
 
-{{item:p-04z}}
-
 {{item:p-92x}}
+
+{{item:p-05p}}
 
 {{item:pf-neg}}`
     },
@@ -266,27 +266,17 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 
 {{item:p-08q}}
 
-{{item:p-10r}}
-
-{{item:p-11n}}
-
 {{item:p-17m}}
-
-{{item:p-24c}}
 
 {{item:p-99l}}
 
 {{item:p-18l}}
 
-{{item:p-03q}}
+{{item:p-11n}}
 
-{{item:p-13a}}
-
-{{item:p-19r}}
+{{item:p-10r}}
 
 {{item:p-88}}
-
-{{item:p-10q}}
 
 {{item:p-89}}
 
@@ -306,7 +296,15 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 
 {{item:p-08x}}
 
+{{item:p-10n}}
+
 {{item:p-09u}}
+
+{{item:p-24c}}
+
+{{item:p-19r}}
+
+{{item:p-03q}}
 
 {{item:p-65n}}
 
@@ -322,9 +320,11 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 
 {{item:p-06b}}
 
-{{item:p-10n}}
-
 {{item:p-93r}}
+
+{{item:p-13a}}
+
+{{item:p-10q}}
 
 {{item:p-70s}}
 
@@ -398,7 +398,13 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 ### Practice
 
+{{item:p-21c}}
+
 {{item:p-15x}}
+
+{{item:p-22p}}
+
+{{item:p-62r}}
 
 {{item:p-19d}}
 
@@ -408,8 +414,6 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 {{item:p-14t}}
 
-{{item:p-12t}}
-
 {{item:p-16d}}
 
 {{item:p-14d}}
@@ -418,19 +422,11 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 {{item:p-13f}}
 
-{{item:p-12s}}
-
-{{item:p-21c}}
-
-{{item:p-62r}}
-
 {{item:p-20d}}
 
 {{item:p-50n}}
 
 {{item:p-58x}}
-
-{{item:p-22p}}
 
 {{item:p-73n}}
 
@@ -438,17 +434,21 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 
 {{item:p-53r}}
 
+{{item:p-22s}}
+
+{{item:p-12s}}
+
+{{item:p-12t}}
+
 {{item:p-77t}}
+
+{{item:p-86t}}
 
 {{item:p-52t}}
 
 {{item:p-76n}}
 
 {{item:p-91x}}
-
-{{item:p-86t}}
-
-{{item:p-22s}}
 
 {{item:pf-den}}`
     },
@@ -593,6 +593,12 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 ### Practice
 
+{{item:p-17l}}
+
+{{item:p-14l}}
+
+{{item:p-21g}}
+
 {{item:p-11s}}
 
 {{item:p-08f}}
@@ -625,29 +631,13 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-06f}}
 
-{{item:p-02f}}
-
 {{item:p-11e}}
-
-{{item:p-09s}}
-
-{{item:p-17l}}
-
-{{item:p-26m}}
-
-{{item:p-03m}}
-
-{{item:p-18m}}
 
 {{item:p-81s}}
 
 {{item:p-95s}}
 
 {{item:p-16x}}
-
-{{item:p-21g}}
-
-{{item:p-14l}}
 
 {{item:p-19u}}
 
@@ -660,6 +650,10 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 {{item:p-01t}}
 
 {{item:p-13p}}
+
+{{item:p-03m}}
+
+{{item:p-02f}}
 
 {{item:p-16e}}
 
@@ -677,6 +671,10 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-04q}}
 
+{{item:p-18m}}
+
+{{item:p-26m}}
+
 {{item:p-62e}}
 
 {{item:p-56e}}
@@ -689,13 +687,15 @@ Squaring can also lead to a quadratic equation, as in $\sqrt{x+4}=x$. The next c
 
 {{item:p-11z}}
 
-{{item:p-10a}}
+{{item:p-09s}}
 
 {{item:p-58e}}
 
 {{item:p-66s}}
 
 {{item:p-64s}}
+
+{{item:p-10a}}
 
 {{item:p-76p}}
 
@@ -2093,5 +2093,5 @@ The other $1995-1785=210$ numbers have $f(n)=7$, since $7.5^4>3000$. They give $
     }
   },
   review: { title: "Review Problems", items: ["r-19q", "r-03k", "r-sum", "r-22p", "r-61g", "r-50x", "r-10u", "r-15b", "r-22t", "r-17b", "r-09m", "r-22b", "r-09c", "r-19c", "r-15m", "r-25f"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-18", "ch-09", "ch-95", "ch-06", "ch-80", "ch-87"] }
+  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-95", "ch-18", "ch-09", "ch-87", "ch-80", "ch-06"] }
 };

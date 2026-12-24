@@ -68,6 +68,8 @@ So when we clear a denominator that contains $x$, we get candidates. We check ea
 
 ### Practice
 
+{{item:p-20a}}
+
 {{item:p-08p}}
 
 {{item:p-21c}}
@@ -86,25 +88,23 @@ So when we clear a denominator that contains $x$, we get candidates. We check ea
 
 {{item:p-07f}}
 
-{{item:p-20a}}
-
-{{item:p-22m}}
-
 {{item:p-85}}
 
 {{item:p-05a}}
 
 {{item:p-01a}}
 
+{{item:p-22m}}
+
 {{item:p-76}}
 
 {{item:p-90}}
 
+{{item:p-5641}}
+
 {{item:p-52}}
 
 {{item:p-589}}
-
-{{item:p-5641}}
 
 {{item:p-5646}}
 
@@ -164,8 +164,6 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 
 {{item:p-21j}}
 
-{{item:p-08b}}
-
 {{item:p-07o}}
 
 {{item:p-02s}}
@@ -194,9 +192,9 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 
 {{item:p-16f}}
 
-{{item:p-17g}}
+{{item:p-08b}}
 
-{{item:p-07u}}
+{{item:p-17g}}
 
 {{item:p-55m}}
 
@@ -208,7 +206,9 @@ The opposite order in {{ref:fig:rev}} is important. We take off our shoes before
 
 {{item:p-15d}}
 
-{{item:p-13r}}`
+{{item:p-13r}}
+
+{{item:p-07u}}`
     },
     "A1.2.3": {
       body: String.raw`Two numbers have the sum $10$. One condition leaves many pairs:
@@ -270,12 +270,6 @@ In the opening Checkpoint the question was about one pen and one pencil together
 
 ### Practice
 
-{{item:p-06p}}
-
-{{item:p-16r}}
-
-{{item:p-06k}}
-
 {{item:p-06f}}
 
 {{item:p-03g}}
@@ -287,8 +281,6 @@ In the opening Checkpoint the question was about one pen and one pencil together
 {{item:p-12z}}
 
 {{item:p-15t}}
-
-{{item:p-02q}}
 
 {{item:p-90b}}
 
@@ -304,9 +296,17 @@ In the opening Checkpoint the question was about one pen and one pencil together
 
 {{item:p-11a}}
 
+{{item:p-16r}}
+
+{{item:p-06p}}
+
 {{item:p-59y}}
 
 {{item:p-86}}
+
+{{item:p-02q}}
+
+{{item:p-06k}}
 
 {{item:p-20u}}
 
@@ -354,10 +354,6 @@ The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it 
 
 ### Practice
 
-{{item:p-06c}}
-
-{{item:p-25c}}
-
 {{item:p-77}}
 
 {{item:p-97}}
@@ -377,6 +373,10 @@ The number with the digits $a$ and $b$ is $10a+b$. With the digits exchanged it 
 {{item:p-85b}}
 
 {{item:p-96}}
+
+{{item:p-06c}}
+
+{{item:p-25c}}
 
 {{item:p-54b}}
 
@@ -491,9 +491,9 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 {{item:p-98c}}
 
-{{item:p-24p}}
-
 {{item:p-24s}}
+
+{{item:p-25b}}
 
 {{item:p-08w}}
 
@@ -505,11 +505,11 @@ To build a target, look for the multipliers. From $2x+3y+z=10$ and $x+y+z=4$ we 
 
 {{item:p-14g}}
 
+{{item:p-24p}}
+
 {{item:p-12m}}
 
 {{item:p-02a}}
-
-{{item:p-25b}}
 
 {{item:p-90w}}
 
@@ -1574,5 +1574,5 @@ and $S_6=508$.`
     }
   },
   review: { title: "Review Problems", items: ["r-56", "r-23", "r-75", "r-55", "r-98", "r-86", "r-par", "r-20", "r-68", "r-63", "r-09", "r-69", "r-11", "r-avg"] },
-  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-86", "ch-09", "ch-12", "ch-76", "ch-67", "ch-08"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-09", "ch-86", "ch-12", "ch-67", "ch-76", "ch-08"] }
 };

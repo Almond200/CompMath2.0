@@ -42,21 +42,21 @@ If a path must go through a certain crossing $M$, it consists of a part from $A$
 
 ### Practice
 
+{{item:a-13}}
+
+{{item:a-02}}
+
+{{item:a-12}}
+
+{{item:a-94}}
+
 {{item:a-05}}
 
 {{item:a-16}}
 
-{{item:a-02}}
-
 {{item:a-19}}
 
-{{item:a-13}}
-
-{{item:a-12}}
-
 {{item:a-17}}
-
-{{item:a-94}}
 
 {{item:a-11}}
 
@@ -135,6 +135,8 @@ If all edges have an arrow and we can never come back, each vertex needs only on
 
 ### Practice
 
+{{item:d-86}}
+
 {{item:d-02}}
 
 {{item:d-22}}
@@ -144,12 +146,6 @@ If all edges have an arrow and we can never come back, each vertex needs only on
 {{item:d-19}}
 
 {{item:d-05}}
-
-{{item:d-00}}
-
-{{item:d-86}}
-
-{{item:d-19b}}
 
 {{item:d-11}}
 
@@ -161,7 +157,11 @@ If all edges have an arrow and we can never come back, each vertex needs only on
 
 {{item:d-16}}
 
-{{item:d-22u}}`
+{{item:d-00}}
+
+{{item:d-22u}}
+
+{{item:d-19b}}`
     },
     "C1.8.4": {
       body: String.raw`In the staircase it was enough to know the step you stand on. Sometimes the end of the way up to now is not enough to know what may come next.
@@ -196,23 +196,23 @@ For a random process we use the same table. Instead of numbers of ways we write 
 
 ### Practice
 
-{{item:f-05}}
+{{item:f-18}}
 
 {{item:f-three}}
 
 {{item:f-ab}}
+
+{{item:f-24}}
+
+{{item:f-05}}
+
+{{item:f-26}}
 
 {{item:f-23}}
 
 {{item:f-17}}
 
 {{item:f-15}}
-
-{{item:f-24}}
-
-{{item:f-26}}
-
-{{item:f-18}}
 
 {{item:f-71}}
 
@@ -927,5 +927,5 @@ The sum is $377$.`
     }
   },
   review: { title: "Review Problems", items: ["r-17", "r-11", "r-o1", "r-claim", "r-o2", "r-77", "r-97", "r-18", "r-o4", "r-o5", "r-08", "r-o3"] },
-  challenge: { title: "Challenge Problems", items: ["ch-15", "ch-18b", "ch-25k", "ch-82", "ch-21h", "ch-18", "ch-26b", "ch-25s", "ch-26a", "ch-98", "ch-18s", "ch-09", "ch-21b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-18b", "ch-25k", "ch-21h", "ch-15", "ch-82", "ch-26b", "ch-18", "ch-18s", "ch-09", "ch-25s", "ch-26a", "ch-98", "ch-21b"] }
 };

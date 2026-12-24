@@ -75,15 +75,21 @@ The $n!$ permutations of $n$ letters can be listed in dictionary order, as in Se
 
 {{item:a-23b}}
 
-{{item:a-17m}}
+{{item:a-20b}}
 
 {{item:a-code}}
 
+{{item:a-17m}}
+
 {{item:a-18c}}
+
+{{item:a-09m}}
 
 {{item:a-13c}}
 
 {{item:a-05p}}
+
+{{item:a-90a}}
 
 {{item:a-19f}}
 
@@ -93,21 +99,15 @@ The $n!$ permutations of $n$ letters can be listed in dictionary order, as in Se
 
 {{item:a-06b}}
 
-{{item:a-09m}}
-
-{{item:a-20b}}
-
-{{item:a-14c}}
-
 {{item:a-06cs}}
-
-{{item:a-90a}}
 
 {{item:a-24m}}
 
 {{item:a-86a}}
 
-{{item:a-13s}}`
+{{item:a-13s}}
+
+{{item:a-14c}}`
     },
     "C1.2.2": {
       body: String.raw`How many sets of two letters can be chosen from A, B, C, D? We know how to count ordered pairs of different letters: $P(4,2)=4\cdot3=12$. Group them by the set they form, as in {{ref:fig:pairs}}.
@@ -167,6 +167,8 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 
 ### Practice
 
+{{item:b-17l}}
+
 {{item:b-21b}}
 
 {{item:b-19b}}
@@ -179,19 +181,15 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 
 {{item:b-04a}}
 
-{{item:b-04cs}}
+{{item:b-05l}}
 
 {{item:b-05p}}
 
 {{item:b-17bm}}
 
-{{item:b-17l}}
-
 {{item:b-13u}}
 
 {{item:b-96a}}
-
-{{item:b-12u}}
 
 {{item:b-13s}}
 
@@ -207,10 +205,6 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 
 {{item:b-16u}}
 
-{{item:b-20cs}}
-
-{{item:b-05l}}
-
 {{item:b-24s}}
 
 {{item:b-03um}}
@@ -218,6 +212,10 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 {{item:b-20a8}}
 
 {{item:b-10um}}
+
+{{item:b-12u}}
+
+{{item:b-04cs}}
 
 {{item:b-06b}}
 
@@ -230,6 +228,8 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 {{item:b-11a8}}
 
 {{item:b-00h}}
+
+{{item:b-20cs}}
 
 {{item:pf-sym}}`
     },
@@ -275,31 +275,31 @@ Some problems fix the order of some of the objects. Four people line up, and Ana
 
 ### Practice
 
+{{item:c-04a8}}
+
 {{item:c-25m}}
 
-{{item:c-04a8}}
+{{item:c-20b}}
+
+{{item:c-12um}}
+
+{{item:c-21um}}
+
+{{item:c-12a8}}
 
 {{item:c-04cs}}
 
 {{item:c-12cs}}
 
+{{item:c-miss}}
+
 {{item:c-08cs}}
 
 {{item:c-13p}}
 
-{{item:c-12um}}
-
-{{item:c-20b}}
-
-{{item:c-miss}}
-
 {{item:c-10u}}
 
-{{item:c-21um}}
-
 {{item:c-12ut}}
-
-{{item:c-12a8}}
 
 {{item:c-09b}}
 
@@ -342,21 +342,17 @@ With several conditions, choose the description that makes the cases simple. Som
 
 ### Practice
 
+{{item:d-17d}}
+
+{{item:d-91a}}
+
 {{item:d-12cs}}
 
 {{item:d-09p}}
 
-{{item:d-17d}}
-
 {{item:d-09u}}
 
-{{item:d-91a}}
-
 {{item:d-20u}}
-
-{{item:d-15cs}}
-
-{{item:d-16bm}}
 
 {{item:d-05a8}}
 
@@ -376,7 +372,11 @@ With several conditions, choose the description that makes the cases simple. Som
 
 {{item:d-13l}}
 
-{{item:d-07h}}`
+{{item:d-07h}}
+
+{{item:d-15cs}}
+
+{{item:d-16bm}}`
     },
     "C1.2.5": {
       body: String.raw`Every division in this chapter had the same justification. We built each finished object in several ways, and every object was built the same number of times. This section practices finding that number, and shows what to do when it is not the same for every object.
@@ -417,9 +417,9 @@ The surest repair is a description that every object has exactly once. Then ther
 
 {{item:e-16a8}}
 
-{{item:e-08cs}}
-
 {{item:e-59a}}
+
+{{item:e-08cs}}
 
 {{item:e-chair}}
 
@@ -489,9 +489,9 @@ In general, two groups of $n$ people can be paired with each other in $n!$ ways.
 
 {{item:f-3s}}
 
-{{item:f-22f}}
-
 {{item:f-10p}}
+
+{{item:f-22f}}
 
 {{item:pf-pair}}`
     }
@@ -1508,5 +1508,5 @@ This gives $1+5+20=26$ rows. For descending order there are $26$ more, by readin
     }
   },
   review: { title: "Review Problems", items: ["r-51a", "r-17a8", "r-06a8", "r-07c", "r-90a", "r-11am", "r-22g", "r-o1", "r-21h", "r-claim", "r-05ai", "r-20l", "r-09ar", "r-88ai", "r-09al", "r-92a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-21bm", "ch-15pa", "ch-16mm", "ch-03a", "ch-08a", "ch-20pa", "ch-13h", "ch-20ai"] }
+  challenge: { title: "Challenge Problems", items: ["ch-15pa", "ch-21bm", "ch-16mm", "ch-03a", "ch-08a", "ch-20pa", "ch-13h", "ch-20ai"] }
 };

@@ -80,6 +80,8 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 ### Practice
 
+{{item:p-99l}}
+
 {{item:p-98f}}
 
 {{item:p-15c}}
@@ -87,8 +89,6 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 {{item:p-23f}}
 
 {{item:p-12p}}
-
-{{item:p-99l}}
 
 {{item:p-22c}}
 
@@ -98,21 +98,9 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-17b}}
 
-{{item:p-10x}}
-
-{{item:p-24z}}
-
-{{item:p-19f}}
-
-{{item:p-21f}}
-
-{{item:p-18s}}
-
 {{item:p-10h}}
 
 {{item:p-07s}}
-
-{{item:p-04c}}
 
 {{item:p-10a}}
 
@@ -124,21 +112,33 @@ On the left of {{ref:fig:arrows}} the inputs are $0,1,2,3$, and no two arrows me
 
 {{item:p-93o}}
 
-{{item:p-16l}}
+{{item:p-18s}}
 
-{{item:p-18f}}
+{{item:p-24z}}
 
 {{item:p-53h}}
 
 {{item:p-54h}}
 
-{{item:p-53f}}
-
 {{item:p-96f}}
 
 {{item:p-68o}}
 
-{{item:p-67t}}`
+{{item:p-67t}}
+
+{{item:p-04c}}
+
+{{item:p-21f}}
+
+{{item:p-19f}}
+
+{{item:p-10x}}
+
+{{item:p-53f}}
+
+{{item:p-18f}}
+
+{{item:p-16l}}`
     },
     "A1.6.2": {
       body: String.raw`The __graph__ of a function $f$ is the set of all points $(x,f(x))$. So the point $(a,b)$ lies on the graph exactly when $f(a)=b$. This one sentence does most of the work in this section. It turns "the graph passes through $(2,3)$" into the equation $f(2)=3$.
@@ -195,6 +195,8 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 ### Practice
 
+{{item:p-05l}}
+
 {{item:p-18k}}
 
 {{item:p-02l}}
@@ -211,15 +213,25 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-02t}}
 
+{{item:p-50r}}
+
+{{item:p-86l}}
+
+{{item:p-18u}}
+
 {{item:p-10i}}
 
 {{item:p-15q}}
 
-{{item:p-23y}}
-
 {{item:p-16v}}
 
 {{item:p-17p}}
+
+{{item:p-64g}}
+
+{{item:p-13u}}
+
+{{item:p-23y}}
 
 {{item:p-15y}}
 
@@ -229,27 +241,11 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-11w}}
 
-{{item:p-05l}}
-
-{{item:p-24m}}
-
 {{item:p-04v}}
-
-{{item:p-50r}}
-
-{{item:p-86l}}
-
-{{item:p-18u}}
-
-{{item:p-13u}}
-
-{{item:p-17q}}
 
 {{item:p-97m}}
 
 {{item:p-04l}}
-
-{{item:p-64g}}
 
 {{item:p-57l}}
 
@@ -261,7 +257,11 @@ Use the form that fits the information. If the zeros $r$ and $s$ are known, writ
 
 {{item:p-62p}}
 
-{{item:p-10u}}`
+{{item:p-10u}}
+
+{{item:p-17q}}
+
+{{item:p-24m}}`
     },
     "A1.6.3": {
       body: String.raw`Take $f(x)=x^2$ and compare it with $g(x)=(x-3)^2+1$. What does $g$ do with the graph?
@@ -312,6 +312,8 @@ If $f(-x)=f(x)$ for all $x$, the graph is its own reflection in the $y$-axis. Su
 
 ### Practice
 
+{{item:p-16z}}
+
 {{item:p-19y}}
 
 {{item:p-21u}}
@@ -322,8 +324,6 @@ If $f(-x)=f(x)$ for all $x$, the graph is its own reflection in the $y$-axis. Su
 
 {{item:p-21m}}
 
-{{item:p-16z}}
-
 {{item:p-o31}}
 
 {{item:p-o32}}
@@ -332,13 +332,13 @@ If $f(-x)=f(x)$ for all $x$, the graph is its own reflection in the $y$-axis. Su
 
 {{item:p-o34}}
 
-{{item:p-16o}}
-
 {{item:p-18l}}
 
 {{item:p-54g}}
 
 {{item:p-12b}}
+
+{{item:p-16o}}
 
 {{item:pf-even}}`
     },
@@ -390,29 +390,9 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 ### Practice
 
-{{item:p-13d}}
-
-{{item:p-02r}}
-
-{{item:p-16f}}
-
-{{item:p-18v}}
-
-{{item:p-63g}}
-
-{{item:p-o41}}
-
-{{item:p-o42}}
-
-{{item:p-10g}}
-
-{{item:p-o43}}
-
 {{item:p-19c}}
 
 {{item:p-60c}}
-
-{{item:p-19s}}
 
 {{item:p-23t}}
 
@@ -420,7 +400,13 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 {{item:p-02i}}
 
+{{item:p-o41}}
+
+{{item:p-o42}}
+
 {{item:p-09d}}
+
+{{item:p-o43}}
 
 {{item:p-07b}}
 
@@ -430,6 +416,14 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 {{item:p-25d}}
 
+{{item:p-18v}}
+
+{{item:p-16f}}
+
+{{item:p-02r}}
+
+{{item:p-63g}}
+
 {{item:p-51r}}
 
 {{item:p-55l}}
@@ -438,7 +432,13 @@ So a picture and an equation check each other. The picture shows how many soluti
 
 {{item:p-53x}}
 
-{{item:p-23m}}`
+{{item:p-23m}}
+
+{{item:p-10g}}
+
+{{item:p-19s}}
+
+{{item:p-13d}}`
     },
     "A1.6.5": {
       body: String.raw`A taxi charges $5$ dollars for every ride of at most $2$ km. After that it takes $2$ dollars for every further kilometer, and parts of a kilometer are charged exactly. What does a ride of $x$ km cost?
@@ -561,6 +561,8 @@ The number changes only at special heights: at the highest and lowest points of 
 
 {{item:p-12w}}
 
+{{item:p-09b}}
+
 {{item:p-13c}}
 
 {{item:p-22y}}
@@ -570,10 +572,6 @@ The number changes only at special heights: at the highest and lowest points of 
 {{item:p-01w}}
 
 {{item:p-04n}}
-
-{{item:p-09b}}
-
-{{item:p-19m}}
 
 {{item:p-11b}}
 
@@ -591,7 +589,9 @@ The number changes only at special heights: at the highest and lowest points of 
 
 {{item:p-06j}}
 
-{{item:p-07c}}
+{{item:p-03f}}
+
+{{item:p-19m}}
 
 {{item:p-o61}}
 
@@ -601,7 +601,7 @@ The number changes only at special heights: at the highest and lowest points of 
 
 {{item:p-o64}}
 
-{{item:p-03f}}
+{{item:p-07c}}
 
 {{item:pf-rate}}`
     }
@@ -1799,5 +1799,5 @@ In {{ref:fig:semi}} we see why one end of the interval is included and the other
     }
   },
   review: { title: "Review Problems", items: ["r-16b", "r-22f", "r-20c", "r-24d", "r-17m", "r-09s", "r-13a", "r-14p", "r-18a", "r-20p", "r-70l", "r-19v", "r-96k", "r-08r", "r-16t", "r-01m"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24v", "ch-22c", "ch-09h", "ch-25r", "ch-17r", "ch-24q", "ch-22p", "ch-69l"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22c", "ch-25r", "ch-17r", "ch-24q", "ch-24v", "ch-22p", "ch-69l", "ch-09h"] }
 };

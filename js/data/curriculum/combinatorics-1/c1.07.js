@@ -89,13 +89,13 @@ If $X$ is what a game pays and the game costs $c$, the __expected gain__ is $E[X
 
 ### Practice
 
+{{item:b-21}}
+
 {{item:b-12}}
 
 {{item:b-08}}
 
 {{item:b-10}}
-
-{{item:b-21}}
 
 {{item:b-15}}
 
@@ -146,13 +146,11 @@ So the expected number of events that happen is the sum of their probabilities.
 
 ### Practice
 
+{{item:d-20}}
+
 {{item:d-24}}
 
 {{item:d-16}}
-
-{{item:d-20}}
-
-{{item:d-08}}
 
 {{item:d-15}}
 
@@ -162,13 +160,13 @@ So the expected number of events that happen is the sum of their probabilities.
 
 {{item:d-23p}}
 
+{{item:d-25p}}
+
 {{item:d-22m}}
 
 {{item:d-25m}}
 
 {{item:d-20b}}
-
-{{item:d-25p}}
 
 {{item:d-25s}}
 
@@ -177,6 +175,8 @@ So the expected number of events that happen is the sum of their probabilities.
 {{item:d-21}}
 
 {{item:d-23}}
+
+{{item:d-08}}
 
 {{item:d-18}}
 
@@ -207,9 +207,9 @@ So before we calculate, we ask: is the length fixed, or does it stop at a succes
 
 {{item:f-13}}
 
-{{item:f-25}}
-
 {{item:f-14}}
+
+{{item:f-25}}
 
 {{item:f-18}}
 
@@ -284,11 +284,11 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 ### Practice
 
+{{item:h-13}}
+
 {{item:h-18}}
 
 {{item:h-08}}
-
-{{item:h-13}}
 
 {{item:h-13c}}
 
@@ -298,11 +298,7 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 {{item:h-16m}}
 
-{{item:h-11}}
-
 {{item:h-24}}
-
-{{item:h-22}}
 
 {{item:h-24m}}
 
@@ -312,11 +308,15 @@ From a bag with $5$ red and $5$ blue balls we draw three balls. If we put each b
 
 {{item:h-10d}}
 
+{{item:h-10a}}
+
+{{item:h-11}}
+
+{{item:h-22}}
+
 {{item:h-22m}}
 
 {{item:h-15m}}
-
-{{item:h-10a}}
 
 {{item:h-20}}`
     }
@@ -965,5 +965,5 @@ We sum over all $i$ and all $d$. Since $\frac18+\frac1{64}+\cdots=\frac{1/8}{1-1
     }
   },
   review: { title: "Review Problems", items: ["r-16", "r-o1", "r-o2", "r-19", "r-10", "r-claim", "r-77", "r-o3", "r-21m", "r-21l", "r-o4"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-18b", "ch-21", "ch-19", "ch-15", "ch-22", "ch-18", "ch-17", "ch-21c", "ch-21b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16", "ch-21", "ch-18b", "ch-19", "ch-15", "ch-22", "ch-18", "ch-17", "ch-21c", "ch-21b"] }
 };
