@@ -148,4 +148,30 @@ for c in ((0, 0), (s, 0), (s, s), (0, s)): pr *= D(pp, c)
 assert sorted(sp.simplify(z) for z in (area(pp, (0, 0), (s, 0)), area(pp, (s, 0), (s, s)), area(pp, (s, s), (0, s)), area(pp, (0, s), (0, 0)))) == [1, 2, 3, 4]; V["ch-p"] = sp.simplify(pr); assert eq(pr, 8 * q(10))
 pp, Q, R = P(3, 5), P(6, 1), P(0, 0); tot = 55 + 66 + 110 + 264 + 660; S, W_ = at(R, pp, F(385, tot)), at(R, Q, F(231, tot)); T = meet(Q, S, pp, W_); U = meet(R, T, S, W_); sc = tot / area(pp, Q, R); assert [sc * area(*z) for z in ((R, S, T), (R, T, W_), (R, S, W_))] == [55, 66, 77]; let("ch-13", "2013-fermat-contest-24", "C", sc * area(pp, Q, U)); assert L["2013-fermat-contest-24"][1] == 840
 b = sp.solve(x ** 2 / 2 - (x - (2 - q(2))) ** 2 / 4 - 1, x)[0]; FI = lambda b: sp.simplify((b + 2 - q(2)) ** 2 / 2); let("ch-20", "2020-amc-10b-21", "B", FI(b)); assert eq(FI(b), 8 - 4 * q(2))
+
+# ---- G1.5.6, perimeters (2026-12-24)
+def per(*p): return sum(D(p[i], p[(i + 1) % len(p)]) for i in range(len(p)))
+for a1, b1, b2, h1, h2 in ((2, 5, 7, 1, 3), (3, 6, 8, 2, 4)):   # the decagon with free steps: always 44
+    dec = [P(0, 0), P(12, 0), P(12, h1), P(b2 + 1, h1), P(b2 + 1, h1 + h2), P(b1 + 1, h1 + h2), P(b1 + 1, 10), P(a1, 10), P(a1, 8), P(0, 8)]; assert per(*dec) == 44
+ex("1997-ahsme-2", "D", 44)
+def chain(ns):   # regular polygons with side 1 glued outward one after another; the sides that are used once
+    e_, a, b = {}, 0j, 1 + 0j
+    for i, n in enumerate(ns):
+        z = [a, b]; w = complex(math.cos(2 * math.pi / n), math.sin(2 * math.pi / n)); st = b - a
+        while len(z) < n: st *= w; z.append(z[-1] + st)
+        for j in range(n):
+            k_ = frozenset((round(c.real, 6) + 0., round(c.imag, 6) + 0.) for c in (z[j], z[(j + 1) % n])); e_[k_] = e_.get(k_, 0) + 1
+        m = max(2, n // 2); b, a = z[m % n - 1 if n == 3 else m], z[m % n if n == 3 else (m + 1) % n]
+    return [tuple(s_) for s_, c in e_.items() if c == 1]
+B_ = chain(range(3, 9)); dirs = {}
+for s_ in B_:
+    for v in s_: dirs.setdefault(v, []).append(s_)
+def bend(v): (p, r), (s_, u) = dirs[v]; return abs((p[0] - r[0]) * (s_[1] - u[1]) - (p[1] - r[1]) * (s_[0] - u[0])) > 1e-4
+assert all(len(v) == 2 for v in dirs.values()) and all(bend(v) for v in dirs); assert len(B_) == 23; ex("2009-amc-8-9", "B", 23)
+let("p-amc12x", "2012-amc-8-5", "E", sp.solve(1 + 1 + 1 + 2 + x - (1 + 2 + 1 + 6), x)[0])
+let("p-ajhsme90", "1990-ajhsme-15", "E", per(P(0, 5), P(5, 5), P(5, 0), P(15, 0), P(15, 5), P(10, 5), P(10, 10), P(0, 10)))
+V["p-bmt21"] = 2 * (20 + 21) + 2 * D(P(0, 0), P(20, 21))
+tr = [(a, b) for a in range(1, 10) for b in range(a, 10) if a * a + b * b == 100]; assert tr == [(6, 8)]; V["p-bmt25"] = 6 + 8 + 3 * 10
+C, B, A = P(2, 2 * q(3)), P(0, 0), P(4, 0); d = mid(A, C); E = (d[0] + 2, d[1]); G = mid(A, E); F_ = (G[0] + 1, G[1]); assert D(A, E) == 2 and D(G, E) == 1 and D(E, F_) == 1
+let("p-amc00f", "2000-amc-8-15", "C", sp.simplify(per(A, B, C, d, E, F_, G)))
 finish("geometry-1/G1.5", V, L)

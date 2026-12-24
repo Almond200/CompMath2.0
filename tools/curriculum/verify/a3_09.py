@@ -248,4 +248,25 @@ assert abs(x_ - 3) < mp.mpf(10) ** -50, x_
 V["h-pumac25"] = 3
 mp.mp.dps = 60
 
+
+# ---- roots of unity by order (2026-12-24): polynomials from the roots themselves
+def Phi(n):
+    c = [mp.mpc(1)]                                     # highest power first
+    for k in range(1, n + 1):
+        if gcd(k, n) == 1:
+            z = e(mp.mpf(2 * k) / n); c = [(c[i] if i < len(c) else 0) - (z * c[i - 1] if i else 0) for i in range(len(c) + 1)]
+    r = [int(mp.nint(v.real)) for v in c]; assert all(near(v, w) for v, w in zip(c, r)); return r
+assert Phi(9) == [1, 0, 0, 1, 0, 0, 1] and Phi(6) == [1, -1, 1] and Phi(12) == [1, 0, -1, 0, 1] and Phi(15) == [1, -1, 0, 1, -1, 1, 0, -1, 1]; V["c-cyc"] = "B"
+V["e-chmmc10"] = len({Fr(k, n) % 1 for n in range(1, 11) for k in range(n)})
+b = [0] * 1081; b[0] = 1                                # Phi_2025 as the power series of prod (1 - x^d)^mu(2025/d)
+for d, m in ((2025, 1), (675, -1), (405, -1), (135, 1)):
+    for i in (range(1080, d - 1, -1) if m == 1 else range(d, 1081)): b[i] += -b[i - d] if m == 1 else b[i - d]
+V["p-pumac25"] = sum(i for i, c in enumerate(b) if c); assert sum(1 for k in range(2025) if gcd(k, 2025) == 1) == 1080 and b[1080] == 1
+def fsize(n):                                           # log |f(n)| from the definition
+    t = [mp.log(2 * abs(mp.sinpi(mp.mpf(k) / n))) if k else 0 for k in range(n)]; cnt = [0] * n; bad = [j for j in range(n) if gcd(j, n) != 1]
+    for i in range(n):
+        if gcd(i, n) == 1:
+            for j in bad: cnt[(i - j) % n] += 1
+    return sum(c * v for c, v in zip(cnt, t))
+assert near(fsize(6), mp.log(12)); assert near(fsize(2024), 880 * mp.log(2) + 88 * mp.log(11) + 40 * mp.log(23), mp.mpf(10) ** -40); V["h-pumac24"] = 880 + 88 + 40
 finish("algebra-3/A3.9", V, LETTER)

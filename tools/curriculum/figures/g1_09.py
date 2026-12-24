@@ -406,5 +406,19 @@ Z = {"T": (0.0, -12.0), "L": (-9.0, 0.0), "R": (9.0, 0.0), "M": O}
 keep(draw("r-iris", "The hemisphere of ice cream on the cone with height 12", "The cone has the height $12$ and the radius $r$.", Z, given="LTR", aux="MT MR", curves=[(arcp(O, 9, 0, 180), "key")] + half(O, 9, g, .2), lens="MR!=r; MT=12", names={"M": ""}, hide="T L R"))
 Z = {"000": O}; Z = bx(3.0, 3.0, 3.0)
 keep(draw("r-42", "A cube with one edge and the four edges that are in no plane with it", "The blue edge and the $4$ edges (red) that neither meet it nor are parallel to it.", Z, given=vis, aux=inv, key="000-100", key2="110-111 010-011 101-111 001-011", hide=hd(Z)))
+# ---- regular solids (2026-12-24) ----
+def solids(a, k_, d_):
+    c_ = lambda p: cube(p, k_, d_); C_ = {"%d%d%d" % (i, j, k): (a * i, a * j, a * k) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+    T = {"A": C_["000"], "B": C_["110"], "C": C_["101"], "D": C_["011"]}; assert all(near(d3(T[p], T[q]), a * r2) for p in T for q in T if p < q)
+    h = a / 2; N = {"n": (h, 0, h), "s": (h, a, h), "w": (0, h, h), "e": (a, h, h), "u": (h, h, a), "l": (h, h, 0)}
+    return c_, C_, T, N
+c_, C_, T, N = solids(4.0, .46, 32); Z = {k: c_(p) for k, p in C_.items()}; Z.update({"q" + k: c_(p) for k, p in C_.items()})
+S_ = (6.6, 0.0); Z = {k: c_(p) for k, p in C_.items()}; Z.update({"x" + k: add(c_(p), S_) for k, p in C_.items()}); Z.update({k: add(c_(p), S_) for k, p in N.items()})
+xw = lambda t: " ".join("-".join("x" + p for p in q.split("-")) for q in t.split())
+keep(draw("tetcube", "Two cubes: in the first, face diagonals form a regular tetrahedron; in the second, the centers of the faces are the vertices of a regular octahedron", "Left: a regular tetrahedron on four corners of a cube. Right: a regular octahedron on the centers of the six faces.", Z, given=vis + " " + xw(vis), aux=inv + " " + xw(inv), key="000-101-011-000 000-110-101 110-011 u-n-l-e-u u-w-l n-w n-e u-s-l s-w s-e", hide=" ".join(Z), width=460))
+c_, C_, T, N = solids(4.0, .46, 32); Z = {k: c_(p) for k, p in C_.items()}; Z.update({k: c_(p) for k, p in N.items()})
+for p, q, r_, t_, n in (("000", "101", "100", "001", "n"), ("011", "110", "010", "111", "s"), ("000", "011", "001", "010", "w"), ("101", "110", "100", "111", "e"), ("101", "011", "001", "111", "u"), ("000", "110", "100", "010", "l")):
+    assert m3(C_[p], C_[q]) == m3(C_[r_], C_[t_]) == N[n]
+keep(draw("p-amc11t", "A cube with both diagonals of each face; one of each pair belongs to the first tetrahedron and the other to the second", "The two tetrahedra have different colors. Their edges cross at the centers of the faces.", Z, given=vis, aux=inv, key="000-101-011-000 000-110-101 110-011", key2="100-001-010-100 100-111-001 111-010", names={k: "" for k in N}, hide=" ".join(C_), width=340))
 # ---- end of the figure pass ----
 done()

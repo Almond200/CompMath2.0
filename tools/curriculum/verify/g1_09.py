@@ -251,4 +251,19 @@ ar = 4 * sp.integrate(sp.sqrt(4 - x ** 2) - 1, (x, 0, 1)) * 2 + 4; assert eq(ar,
 u = solid((1 - t) ** 2 / 2, 0, F(1, 2)); assert u / (F(1, 2) - u) == F(7, 17); let("ch-half", "2000-fermat-contest-25", "D", None)
 pts = [p for p in itertools.product((0, F(1, 2), 1), repeat=3) if 0 in p or 1 in p]; V["ch-tetra"] = max(tet((0, 0, 0), (F(1, 2), F(1, 2), 0), a, b) for a, b in itertools.combinations(pts, 2))
 d = 100 / q(3); s = sp.solve((120 * d - 50 * x) / 130 - x, x)[0]; let("ch-cones", "2006-fermat-contest-25", "D", None); assert min((38.9, 38.7, 38.1, 38.5, 38.3), key=lambda k: abs(k - float(s))) == 38.5
+
+# ---- G1.9.3, regular solids (2026-12-24)
+c4 = [P(0, 0, 0), P(1, 1, 0), P(1, 0, 1), P(0, 1, 1)]; assert all(D2(a, b) == 2 for a, b in itertools.combinations(c4, 2))
+assert eq(tet(*c4) / q(2) ** 3, q(2) / 12) and eq(3 * tet(*c4) / tri(*c4[1:]) / q(2), q(F(2, 3)))
+ex("1980-ahsme-16", "B", sp.simplify(6 / (4 * tri(*c4[:3]))))
+H = F(1, 2); up, dn, ring = P(H, H, 1), P(H, H, 0), [P(0, H, H), P(H, 0, H), P(1, H, H), P(H, 1, H)]
+ov = sum(tet(up, dn, ring[i], ring[i - 1]) for i in range(4)); assert D2(up, ring[0]) == H and eq(ov / q(H) ** 3, q(2) / 3)
+let("p-cols07", "2007-columbus-state-tournament-26", "C", sp.simplify(3 * tet(*c4) / tri(*c4[1:]) * q(2))); let("p-amc06o", "2006-amc-10a-24", "B", ov)
+from fractions import Fraction as Fq   # the common part of the two tetrahedra, tested at a grid of points
+def inn(p, T):
+    def f(i, j, k): n = cross(sub(T[j], T[i]), sub(T[k], T[i])); return dot(n, sub(p, T[i])) * dot(n, sub(T[6 - i - j - k], T[i])) >= 0
+    return all(f(*w) for w in itertools.combinations(range(4), 3))
+t4 = [tuple(int(v) for v in p) for p in c4]; o4 = [tuple(1 - v for v in p) for p in t4]
+for p in itertools.product([Fq(2 * k + 1, 21) for k in range(10)], repeat=3): assert (inn(p, t4) and inn(p, o4)) == (sum(abs(v - Fq(1, 2)) for v in p) <= Fq(1, 2))
+let("p-amc11t", "2011-amc-10a-24", "D", ov)
 finish("geometry-1/G1.9", V, L)

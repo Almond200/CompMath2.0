@@ -249,5 +249,14 @@ Z = {"a": O, "b": (5.0, 0.0), "c": (5.0, 3.2), "d": (3.2, 3.2), "e": (3.2, 5.0),
 keep(draw("c-corner", "A square with a small square cut out of its corner", "Two sides leave the boundary (dashed) and two equal ones join it (blue).", Z, given="defabc", key="cde", aux="cge", hide="a b c d e f g"))
 q = math.sqrt(s / 4 * 9); Z = {"A": O, "B": (3.0, 0.0), "C": (1.5, 1.5 * s), "p": (4.6, 0.0), "q": (4.6 + q, 0.0), "r": (4.6 + q, q), "t": (4.6, q)}
 keep(draw("r-03", "An equilateral triangle with side x and a square with side y of the same area", "The two areas are equal.", Z, given="ABCA pqrtp", fill="ABC pqrt", lens="AB=x; pq=y", names={k: "" for k in "ABC"}, hide="p q r t"))
+# ---- perimeters (2026-12-24) ----
+Z = {"a": O, "b": (7.0, 0.0), "c": (7.0, 1.4), "d": (5.4, 1.4), "e": (5.4, 2.8), "f": (3.2, 2.8), "g": (3.2, 4.2), "h": (0.0, 4.2), "z": (7.0, 4.2)}
+w = "abcdefgha"; assert near(sum(dist(Z[i], Z[j]) for i, j in zip(w, w[1:])), 2 * (7 + 4.2))
+for n, (i, j) in {"1": "cd", "2": "ef", "3": "de", "4": "fg"}.items(): Z["m" + n] = mid(Z[i], Z[j])
+for n in "12": Z["n" + n] = (Z["m" + n][0], 4.1)
+for n in "34": Z["n" + n] = (6.9, Z["m" + n][1])
+keep(draw("steps", "A figure with two steps at its upper right, and the rectangle around it drawn dashed, with arrows from the steps to the rectangle", "The horizontal steps slide up to the dashed side, and the vertical steps slide right.", Z, given="gha ab bc", aux="gzc", key="cd ef", key2="de fg", arrows="m1-n1 m2-n2 m3-n3 m4-n4", fill="abcdefgh", hide=" ".join(Z)))
+Z = {"A": O, "B": (20.0, 0.0), "C": (20.0, 21.0), "D": (0.0, 21.0)}; assert near(dist(Z["A"], Z["C"]), 29)
+keep(draw("p-bmt21", "The 20 by 21 rectangle cut along its diagonal", "The longest straight cut.", Z, given="ABCDA", key="AC", lens="AB=20; AD=21; AC=29"))
 # ---- end of the figure pass ----
 done()
