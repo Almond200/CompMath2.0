@@ -2198,7 +2198,7 @@ window.MATH_SECTIONS.push({
           keywords: ["count two ways", "incidence", "tournament", "rows columns", "committee counting"],
           importance: "medium",
           tier: "AMC",
-          level: ["AIME", "Olympiad"]
+          level: ["AMC10", "AMC12", "AIME", "Olympiad"]
         },
         {
           id: "gap-method",

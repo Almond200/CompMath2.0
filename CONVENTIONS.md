@@ -671,6 +671,7 @@ The failure is invisible in the UI -- the route just quietly omits a card the re
 - A list that is *not* complete by construction must not be `kind: "route"`. "Olympiad Heavy
   Hitters" was tagged one while its own blurb read "Not a syllabus", and held 16 of 192 olympiad
   cards; it is now `kind: "thinking"`, and the four real olympiad routes carry the other 192.
+- An AMC route opens with **Start Here**, 8 to 12 of the cards that AMC 10 and 12 problems since 2000 use most, in learning order (owner, 2026-12-24). They stand only there, since a card may not be listed twice. In the other sections the cards without an AMC 10/12 problem since 2000 come last, and the algebra route goes from rates and averages to trigonometry.
 - Sections of one card are reported as advisory, not fatal: that is a presentation call. 36 exist (2026-10-30).
 - **A card listed twice in one list is now fatal too.** The route check collects ids into a set, so
   it could never see a duplicate. Moving `conic-sections` into a new Conics subsection and adding a
@@ -820,7 +821,7 @@ A long explanation is never one block of prose with inline math. Put the key equ
 
 ## List kinds (2026-10-11)
 
-Built-in lists have a `kind`: `route` (a complete syllabus for one tier and subject), `core` (Starting Points: every High-importance card of a subject, so it is regenerated, not hand-picked, when importances change), `configuration`, `thinking`, and `curiosity`. (A `contest` kind, By Contest, existed from 2026-10-25 to 2026-10-31; the owner removed it because the study routes already cover it, and its old addresses open Learn.) A card that belongs to no list is a gap: add it where it fits (the audit found 17, all proof methods).
+Built-in lists have a `kind`: `route` (a complete syllabus for one tier and subject), `core` (Starting Points: every High-importance card of a subject, so its membership follows the importances and is not hand-picked; its sections and their order are written by hand in learning order, with the rarest cards last, so place a new High card by hand (owner, 2026-12-24)), `configuration`, `thinking`, and `curiosity`. (A `contest` kind, By Contest, existed from 2026-10-25 to 2026-10-31; the owner removed it because the study routes already cover it, and its old addresses open Learn.) A card that belongs to no list is a gap: add it where it fits (the audit found 17, all proof methods).
 
 ## Study routes are additive (2026-10-11)
 

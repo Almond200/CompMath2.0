@@ -2,7 +2,8 @@
  "AIME": [
   "am-gm",
   "power-of-a-point",
-  "ptolemys-theorem"
+  "ptolemys-theorem",
+  "double-counting"
  ],
  "Olympiad": [
   "inversion-facts",

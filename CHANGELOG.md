@@ -1,5 +1,11 @@
 # Changelog
 
+**Study lists in learning order (Claude, 2026-12-24; owner's request).**
+
+- *Core lists:* the four of them were sorted by the names of the library's sections, so Geometry Core opened with advanced theorems. They now go from the first ideas to the rarest, in five to nine steps with a note each. The claim that nothing in them is rare is gone; the last steps say what can wait. The cards are the same.
+- *AMC 10/12 routes:* each opens with Start Here, the eight to twelve cards that AMC problems use most. Then come the topics, and in each topic the cards that no AMC 10 or 12 problem since 2000 has used stand last. The algebra route starts with rates and averages, not with polynomials.
+- *Double Counting* is an AMC card too: nine AMC 10 and 12 problems use it.
+
 **A way in for AMC 8 beginners (Claude, 2026-12-24; owner's request).**
 
 - *Home and Learn:* the first line of the home page names the AMC 8. Learn says which contests each volume fits and where a newcomer starts, and a book's contents page says it for that book, with a link to "Who this book is for".
