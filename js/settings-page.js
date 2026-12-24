@@ -9,7 +9,7 @@ window.AppSettingsPage = function (app) {
     $content, BY_ID, getRoute, pullLists, starBtnHtml, addListBtnHtml, toast, sectionCount, renderMath, impBadgeHtml,
     tagRowHtml, kindBadgeHtml, cardHtml, fitBatch, leadBoxHtml, contestHtml, linkifyCards, pageToolsHtml,
     cardSections, cardExplanationHtml, escapeAttr, sectionHeaderHtml, subjectGroups, alphaKey, spaceHeadHtml,
-    learnDrawerInnerHtml, problemResultHtml, currentTheme, applyTheme, applyLayout, latexFor
+    currentTheme, applyTheme, applyLayout, latexFor
   } = app;
 
   // ---------- Settings page ----------
@@ -630,7 +630,7 @@ window.AppSettingsPage = function (app) {
   const PV_SECTION = Textbooks.parse("#/learn/combinatorics-2/c2.5/1");
   function pvLessonHtml() {
     if (Textbooks.needs(PV_SECTION).length) return "";
-    return Textbooks.previewHtml(PV_SECTION, state.lessonLinks === "drawer" ? learnDrawerInnerHtml("recursive-counting") : "");
+    return Textbooks.previewHtml(PV_SECTION, state.lessonLinks === "drawer" ? app.learnDrawerInnerHtml("recursive-counting") : "");
   }
 
   // A card's practice problems, folded or open as the Contest lists setting says.
@@ -646,7 +646,7 @@ window.AppSettingsPage = function (app) {
   function pvSearchHtml() {
     const ps = app.PROBLEM_DB.filter(p => p.cname === PV_SEARCH.slice(5) && p.year === +PV_SEARCH.slice(0, 4) && p.strategy && p.cards.length).slice(0, 3);
     return ps.length ? `<h1 class="results-meta"><strong>${ps.length}</strong> results for &ldquo;<strong>${PV_SEARCH}</strong>&rdquo; <span class="rm-kinds">${ps.length} problems</span></h1>
-      <div class="cards search-results">${ps.map(problemResultHtml).join("")}</div>` : "";
+      <div class="cards search-results">${ps.map(app.problemResultHtml).join("")}</div>` : "";
   }
   // Practice's own page, for "Study sidebars": its section navigation beside it, drawn with the
   // sidebar's markup, or the page alone at full width.
