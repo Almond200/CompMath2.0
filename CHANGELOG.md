@@ -1,5 +1,10 @@
 # Changelog
 
+**Fuller glossaries and subject indexes in six books (Claude, 2026-12-24; owner's request).**
+
+- Algebra I and III, Combinatorics & Probability I and III and Number Theory I and III now have 80 to 88 glossary terms and 234 to 251 index entries each, the size of the other books. New: 114 terms and 615 index entries. Every entry leads to a section, a statement or an Example, and the book search finds them too.
+- Two formulas in the Algebra III and Number Theory III Reviews no longer stick out on a phone.
+
 **Find a problem by its text (Claude, 2026-12-24; owner's request).**
 
 - The main search finds a problem from a few words of its statement, even with other words or a typo: "frog jumping on lily pads", "Aya walks coffe shop". At most three show, each with the opening of its statement. They come first when the query quotes or closely describes a problem, and otherwise after the first six results.
