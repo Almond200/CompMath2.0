@@ -90,7 +90,7 @@ Some Practice, Review and Challenge Problems ask for a proof instead of a number
 
 ### The marks beside a problem
 
-Some problems have one or two stars after their number. Point at the stars, or tap them, to see what they mean.
+Some problems have one or two stars after their number. Click or tap the stars to see what they mean.
 
 - __One star:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
 - __Two stars:__ a very hard problem. Take your time, and come back another day if you need to.

@@ -88,7 +88,7 @@ The practice sets are long, because the methods come in many variants. You need 
 
 ### The marks beside a problem
 
-Some problems have one or two small marks after their number. Point at a mark, or tap it, to see what it means.
+Some problems have one or two small marks after their number. Click or tap a mark to see what it means.
 
 - __A flag:__ an essential problem of a long practice set. Do it on your first pass.
 - __One star:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.

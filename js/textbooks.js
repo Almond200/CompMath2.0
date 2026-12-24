@@ -456,16 +456,16 @@
   }
   // Three marks after a problem's number (owner, 2026-12-24), all picked by hand and kept with the chapter:
   // essential, for the first pass through a long practice set (the section's "essential" list), one star
-  // for a hard problem and two for a very hard one ("marks" in the chapter's file). Hovering, focusing or
-  // tapping a mark shows its meaning, whatever the setting for hover captions says.
+  // for a hard problem and two for a very hard one ("marks" in the chapter's file). Each is a button: a click
+  // opens the app's small popup, which explains it; pointing at it does nothing (owner, 2026-12-24).
   const MARK_STAR = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2.05 4.35 4.75.63-3.48 3.3.88 4.72L8 11.9l-4.2 2.3.88-4.72L1.2 6.18l4.75-.63z"/></svg>';
   const MARKS = {
-    essential: { tip: "Essential: do this one on your first pass", svg: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 1.4h1.5v13.2H3.2zM5.6 2.2h7.6l-2.3 3.1 2.3 3.1H5.6z"/></svg>' },
-    hard: { tip: "Hard", svg: MARK_STAR },
-    veryHard: { tip: "Very hard", svg: MARK_STAR + MARK_STAR }
+    essential: { name: "Essential", text: "Do this problem on your first pass through the set.", svg: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.2 1.4h1.5v13.2H3.2zM5.6 2.2h7.6l-2.3 3.1 2.3 3.1H5.6z"/></svg>' },
+    hard: { name: "Hard", text: "This problem is hard for this book. Expect to look for the idea yourself.", svg: MARK_STAR },
+    veryHard: { name: "Very hard", text: "This is one of the hardest problems in this book. Take your time with it.", svg: MARK_STAR + MARK_STAR }
   };
   let essential = new Set();
-  const markHtml = kind => `<span class="cp-mark cp-mark-${kind}" role="img" tabindex="0" aria-label="${MARKS[kind].tip}" data-mark="${MARKS[kind].tip}">${MARKS[kind].svg}</span>`;
+  const markHtml = kind => `<button type="button" class="cp-mark cp-mark-${kind}" data-cp-mark="${kind}" aria-expanded="false" aria-label="${MARKS[kind].name}: ${MARKS[kind].text}">${MARKS[kind].svg}</button>`;
   const markSign = kind => `<span class="cp-mark cp-mark-${kind}" role="img" aria-label="${kind === "essential" ? "flag" : kind === "hard" ? "one star" : "two stars"}">${MARKS[kind].svg}</span>`;
   const starsOf = id => { const m = (chapter && chapter.marks) || {}; return (m.veryHard || []).includes(id) ? "veryHard" : (m.hard || []).includes(id) ? "hard" : ""; };
   const marksHtml = id => [essential.has(id) ? "essential" : "", starsOf(id)].filter(Boolean).map(markHtml).join("");
@@ -1564,9 +1564,8 @@
     });
     document.addEventListener("click", e => {
       const art = e.target.closest && e.target.closest(".cp-root"); if (!art) return;
-      // A phone has no hover: a tap on a mark focuses it, and its caption stays until the next tap elsewhere.
-      const mark = e.target.closest(".cp-mark[data-mark]");
-      if (mark) { mark.focus({ preventScroll: true }); return; }
+      const mark = e.target.closest("[data-cp-mark]");
+      if (mark) { kit.explain(mark, MARKS[mark.dataset.cpMark].name, MARKS[mark.dataset.cpMark].text); return; }
       const review = e.target.closest("a[data-cp-review]");
       if (review && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
         reviewTrip = { target: review.hash, source: hereHash(), label: chap.id + "." + curPage,
@@ -1614,7 +1613,6 @@
       }
     });
     document.addEventListener("keydown", e => {
-      if (e.key === "Escape" && e.target.matches && e.target.matches(".cp-mark[data-mark]")) { e.target.blur(); return; }
       const sbox = e.target.closest && e.target.closest(".cp-root .cp-search");
       if (sbox && e.target.matches("input")) {
         const list = sbox.querySelector('[role="listbox"]'), st = searchState.get(sbox);
