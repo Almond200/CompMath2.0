@@ -702,5 +702,6 @@ so $x_1+x_2+x_3=\tfrac2{111}$, and $m+n=113$.`
     }
   },
   review: { title: "Review Problems", items: ["r-umd13", "r-amc18", "r-amc20", "r-hmmt18", "r-proof", "r-umd14", "r-ahsme72", "r-hmmt12", "r-umd23", "r-ahsme91", "r-ahsme68", "r-ahsme85", "r-aime10"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt20", "ch-amc14", "ch-ahsme85", "ch-amc12", "ch-aime05"] }
+  challenge: { title: "Challenge Problems", items: ["ch-smt20", "ch-amc14", "ch-ahsme85", "ch-amc12", "ch-aime05"] },
+  marks: { hard: ["ch-amc12"] }
 };

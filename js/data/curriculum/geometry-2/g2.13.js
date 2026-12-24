@@ -1043,5 +1043,6 @@ So $m+n=676+5=681$.
     }
   },
   review: { title: "Review Problems", items: ["r-smt14", "r-ahsme70", "r-utah10", "r-bmt15", "r-amc24b", "r-polar", "r-ahsme91", "r-amc18", "r-aime17", "r-amc13b", "r-ahsme92", "r-chmmc19", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-aime15", "ch-hmmt26", "ch-smt13", "ch-aime86", "ch-aime09b", "ch-aime26"] }
+  challenge: { title: "Challenge Problems", items: ["ch-aime15", "ch-hmmt26", "ch-smt13", "ch-aime86", "ch-aime09b", "ch-aime26"] },
+  marks: { hard: ["ch-smt13", "ch-aime86", "ch-aime09b"], veryHard: ["ch-aime26"] }
 };

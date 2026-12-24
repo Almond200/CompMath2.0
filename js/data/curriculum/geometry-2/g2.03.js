@@ -653,5 +653,6 @@ __The isosceles triangle.__ $DE=DC$ and $\angle CDE=\angle CDA=30^\circ$, so $\a
     }
   },
   review: { title: "Review Problems", items: ["r-twice", "r-amc07", "r-isosceles", "r-hypotenuse", "r-not-cyclic", "r-parallelogram", "r-products", "r-hmmt98", "r-trapezoid", "r-ahsme72", "r-smt22", "r-reim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-cmimc17", "ch-hmmt07", "ch-hmmt13", "ch-brahmagupta2"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-cmimc17", "ch-hmmt07", "ch-hmmt13", "ch-brahmagupta2"] },
+  marks: { hard: ["ch-hmmt07", "ch-hmmt13", "ch-brahmagupta2"] }
 };

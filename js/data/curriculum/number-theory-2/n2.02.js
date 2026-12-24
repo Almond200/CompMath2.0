@@ -631,5 +631,6 @@ The same argument modulo $31$, where $527\equiv0$ again and $3$ has order $30$ (
     }
   },
   review: { title: "Review Problems", items: ["r-columbus11", "r-14", "r-77", "r-ord7", "r-lehigh18", "r-pumacb15", "r-pumac09", "r-duke13", "r-umd18", "r-bmt16", "r-bmt13", "r-chmmc14", "r-pumac22"] },
-  challenge: { title: "Challenge Problems", items: ["ch-chmmc22", "ch-hmmt16", "ch-smt22d", "ch-chmmc15", "ch-lehigh25", "ch-aime18"] }
+  challenge: { title: "Challenge Problems", items: ["ch-chmmc22", "ch-hmmt16", "ch-smt22d", "ch-chmmc15", "ch-lehigh25", "ch-aime18"] },
+  marks: { hard: ["ch-aime18"] }
 };

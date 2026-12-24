@@ -88,6 +88,15 @@ Most counts in this book can be checked by listing the smallest cases by hand. D
 
 Some Practice, Review and Challenge Problems ask for a proof instead of a number. They have a box for your argument, and their solution can be opened once something is written. Chapter C2.4 shows how existence proofs and bounds are argued, and Section C2.12.4 how a pattern found in small cases becomes a proof or meets a counterexample.
 
+### The marks beside a problem
+
+Some problems have one or two stars after their number. Point at the stars, or tap them, to see what they mean.
+
+- __One star:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- __Two stars:__ a very hard problem. Take your time, and come back another day if you need to.
+
+Stars stand on Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a star can still take some work. The first volumes also flag the essential problems of their long practice sets. The sets in this book are short enough to do whole.
+
 ### Hints
 
 A few of the hardest Practice, Review and Challenge Problems have one or two hints, each behind a line reading Hint. Open a hint only after a real attempt, and the second only if the first was not enough. Most problems have no hint, and Examples and Checkpoints never do.

@@ -710,5 +710,6 @@ Taking tangents can add a root. If $x^2=\frac{15+8\sqrt3}{33}\approx0.87$, then 
     }
   },
   review: { title: "Review Problems", items: ["r-arccos", "r-tan3", "r-col08", "r-smt22", "r-hmmt08", "r-amc21s", "r-amc07", "r-bmt25", "r-pumac22", "r-amc23b", "rp-atan", "rp-arcsin2"] },
-  challenge: { title: "Challenge Problems", items: ["ch-bmt20", "ch-amc09", "ch-aime03", "ch-amc14", "ch-arml09", "ch-aime06"] }
+  challenge: { title: "Challenge Problems", items: ["ch-bmt20", "ch-amc09", "ch-aime03", "ch-amc14", "ch-arml09", "ch-aime06"] },
+  marks: { hard: ["p-hmmt01", "ch-arml09", "ch-aime06"], veryHard: ["ch-amc14"] }
 };

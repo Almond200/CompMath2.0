@@ -741,5 +741,6 @@ With $c_m=\lfloor m/2\rfloor+1$, the numerator $1-x^{256}-x^{512}+x^{768}$ gives
     }
   },
   review: { title: "Review Problems", items: ["r-dice3", "r-odd8", "r-p12", "r-hockey", "r-vdm", "r-fib", "r-change", "r-smt22", "r-pumacb08", "r-smt14", "r-binary", "r-glaisher"] },
-  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-amc12", "ch-aime16", "ch-pumac23", "ch-pumac20", "ch-lehigh17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-bmt24", "ch-amc12", "ch-aime16", "ch-pumac23", "ch-pumac20", "ch-lehigh17"] },
+  marks: { hard: ["r-binary", "ch-pumac23", "ch-lehigh17"], veryHard: ["ch-pumac20"] }
 };

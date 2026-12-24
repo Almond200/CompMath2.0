@@ -664,5 +664,6 @@ __Equality.__ We need $x_1+x_4=x_2+x_5=x_3+x_6=\frac13$ and $A=\frac1{540}$. Try
     }
   },
   review: { title: "Review Problems", items: ["r-lehigh08", "r-utah15", "r-amc16b", "r-lehigh16a", "r-chmmc12", "r-amc00", "r-ahsme79", "r-umd05b", "r-amc11", "r-hmmt04", "r-smt19", "r-smt12", "rp-fourth", "rp-onepl"] },
-  challenge: { title: "Challenge Problems", items: ["ch-ahsme82", "ch-amc23", "ch-amc16", "ch-hmmt05", "ch-hmmt06", "ch-aime11"] }
+  challenge: { title: "Challenge Problems", items: ["ch-ahsme82", "ch-amc23", "ch-amc16", "ch-hmmt05", "ch-hmmt06", "ch-aime11"] },
+  marks: { hard: ["pp-weights", "ch-ahsme82", "ch-hmmt05", "ch-hmmt06"], veryHard: ["ch-aime11"] }
 };

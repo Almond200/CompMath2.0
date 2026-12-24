@@ -1070,5 +1070,6 @@ using {{ref:thm-cos}} twice. By the product formula (A2.16.5) this is $-\cos^2\a
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme99", "r-umd26", "r-ahsme83", "r-lehigh07", "r-lehigh10", "r-aime96", "r-amc24", "r-smt21", "r-pumac14", "r-aime91", "r-aime95", "r-arml10", "r-arml16", "rp-tri"] },
-  challenge: { title: "Challenge Problems", items: ["ch-duke11", "ch-hmmt23", "ch-amc04", "ch-amc09", "ch-hmmt18", "ch-hmmt06", "chp-cos"] }
+  challenge: { title: "Challenge Problems", items: ["ch-duke11", "ch-hmmt23", "ch-amc04", "ch-amc09", "ch-hmmt18", "ch-hmmt06", "chp-cos"] },
+  marks: { hard: ["pp-10", "ch-amc09", "ch-hmmt18", "ch-hmmt06"] }
 };

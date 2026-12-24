@@ -928,5 +928,6 @@ Taking determinants, $a_n^2-2b_n^2=\det(M^n)=(\det M)^n=(-1)^n$ by {{ref:thm-det
     }
   },
   review: { title: "Review Problems", items: ["r-amc19", "r-amc08b", "r-ahsme50", "r-amc14", "r-aime07", "r-detinv", "r-rot", "r-k4", "r-fib2", "r-vdm", "r-ellipse", "r-hmmt18", "rp-invol", "rp-center"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac20", "ch-aime20", "ch-aime11", "ch-pell"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac20", "ch-aime20", "ch-aime11", "ch-pell"] },
+  marks: { hard: ["ch-aime11"] }
 };

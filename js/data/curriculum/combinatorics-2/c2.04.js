@@ -1039,5 +1039,6 @@ Eight hundred and three pairs exist: $(i,\,i+1204)$ for $i=1,\dots,402$, with su
     }
   },
   review: { title: "Review Problems", items: ["r-umd14", "r-amc8-05", "r-amc04", "rp-coprime", "r-amc8-18", "r-pow2", "r-amc16", "r-amc8-25", "r-circle", "r-ahsme86", "r-amc06b", "r-umd03", "r-hmmt15"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-hmmt11", "ch-hmmt05", "ch-aime89", "ch-aime12", "ch-aime10", "ch-aime09"] }
+  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-hmmt11", "ch-hmmt05", "ch-aime89", "ch-aime12", "ch-aime10", "ch-aime09"] },
+  marks: { hard: ["w-21b", "ch-hmmt11", "ch-aime10", "ch-aime12"], veryHard: ["ch-aime89", "ch-aime09"] }
 };

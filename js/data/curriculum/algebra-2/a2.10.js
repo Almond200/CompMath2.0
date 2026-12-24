@@ -953,5 +953,6 @@ $u(v)=5$, so $v=1+\frac15=\frac65$, and $\frac pq=\frac{2017\cdot5}6=\frac{10085
     }
   },
   review: { title: "Review Problems", items: ["r-aime85", "r-amc08", "r-umd99", "r-smt11", "r-poly", "r-utah26", "r-lehigh00", "r-aime03", "r-umd21", "r-hmmt99", "r-utah17", "r-pumac25", "rp-fibsum", "rp-bound"] },
-  challenge: { title: "Challenge Problems", items: ["ch-fall21", "ch-hmmt16", "ch-duke22", "ch-amc19b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-fall21", "ch-hmmt16", "ch-duke22", "ch-amc19b"] },
+  marks: { hard: ["ch-pumac17"] }
 };

@@ -745,5 +745,6 @@ $$\begin{aligned}&720-12\cdot120+54\cdot24-112\cdot6\\&\quad+105\cdot2-36\cdot1+
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-cop", "r-smt11", "r-dig", "r-smt18", "rp-bonf", "r-amc14", "r-aime02", "r-surj", "r-hats", "r-amc06", "r-hmmt11"] },
-  challenge: { title: "Challenge Problems", items: ["ch-cmimc18", "ch-aime05", "ch-hmmt14", "ch-aime12", "ch-aime10", "ch-menage"] }
+  challenge: { title: "Challenge Problems", items: ["ch-cmimc18", "ch-aime05", "ch-hmmt14", "ch-aime12", "ch-aime10", "ch-menage"] },
+  marks: { hard: ["p-cmimc22", "ch-menage"] }
 };

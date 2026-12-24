@@ -654,5 +654,6 @@ $f(7975)=1595+319+63+12+2=1991$ and $f(7980)>1991$, so the values from $1$ to $1
     }
   },
   review: { title: "Review Problems", items: ["r-v5", "r-base12", "r-c100", "r-lte3", "r-odd16", "r-amc06", "r-amc15", "r-aime06", "r-lehigh15", "r-pumac13"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac08", "ch-smt25", "ch-aime92", "ch-aime20", "ch-hmmt03"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac12", "ch-pumac08", "ch-smt25", "ch-aime92", "ch-aime20", "ch-hmmt03"] },
+  marks: { hard: ["ch-aime20", "ch-hmmt03", "ch-aime92"] }
 };

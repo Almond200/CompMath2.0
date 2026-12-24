@@ -836,5 +836,6 @@ The probability is $\frac{1812}{4^8}=\frac{453}{16384}$, so $m=453$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc823", "r-cmimc16", "r-dice", "r-bmt18", "r-lehigh20", "r-lehigh12", "r-smt11", "r-pumac18", "r-aime08", "r-amc13", "r-s2", "r-ends"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt26", "ch-aime22", "ch-aime09", "ch-aime13", "ch-hmmt08", "ch-aime14"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt26", "ch-aime22", "ch-aime09", "ch-aime13", "ch-hmmt08", "ch-aime14"] },
+  marks: { hard: ["r-ends", "ch-hmmt26", "ch-hmmt08", "ch-aime14"] }
 };

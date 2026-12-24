@@ -75,6 +75,15 @@ Every chapter has the same parts, each on its own page.
 
 Items are numbered through the chapter by kind: "Example 7.4" is the fourth Example of Chapter G2.7. Theorems, Corollaries and Definitions share one count ("Theorem 2.1", "Definition 2.4"), and figures have their own ("Figure 2.3"). A result recalled from an earlier chapter appears in a box headed Recall and is not numbered again.
 
+### The marks beside a problem
+
+Some problems have one or two stars after their number. Point at the stars, or tap them, to see what they mean.
+
+- __One star:__ a hard problem for this book. It needs an idea that the section does not show directly, or several steps that you have to find by yourself.
+- __Two stars:__ a very hard problem. Take your time, and come back another day if you need to.
+
+Stars stand on Practice, Review and Challenge Problems, and not only at the end of a set. A problem without a star can still take some work. The first volumes also flag the essential problems of their long practice sets. The sets in this book are short enough to do whole.
+
 ### Hints
 
 A few of the hardest Practice, Review and Challenge Problems have one or two hints, each behind a line reading Hint. Open a hint only after a real attempt, and the second only if the first was not enough. Most problems have no hint, and Examples and Checkpoints never do.

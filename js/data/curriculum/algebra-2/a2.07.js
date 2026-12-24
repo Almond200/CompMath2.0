@@ -788,5 +788,6 @@ Equality holds at $c=\frac{20}3$, $a=b=\frac53$: then $a+b+c=10$, $ab+bc+ca=\fra
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme82", "r-umd23", "r-own-abs", "r-fall21", "r-amc03", "r-arml18", "r-smt18", "r-amc14", "r-hmmt04", "r-smt25", "r-smt23", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt25", "ch-aime85", "ch-hmmt15", "ch-aime09", "ch-amc14", "ch-aime21"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt25", "ch-aime85", "ch-hmmt15", "ch-aime09", "ch-amc14", "ch-aime21"] },
+  marks: { hard: ["ch-amc14", "ch-aime21"] }
 };

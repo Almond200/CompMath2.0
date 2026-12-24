@@ -712,5 +712,6 @@ For equality, the second step needs $a_i$ proportional to $\frac1{c_i}$, that is
     }
   },
   review: { title: "Review Problems", items: ["r-lin", "r-pow", "r-ahsme51", "r-pumac19", "r-pumac17", "r-utah17", "r-umd17", "r-smt11", "r-sq", "r-umd22", "rp-cs", "rp-cheb"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac14", "ch-pumac21", "ch-cmimc16", "ch-smt11a", "ch-smt11g", "ch-smt24"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac14", "ch-pumac21", "ch-cmimc16", "ch-smt11a", "ch-smt11g", "ch-smt24"] },
+  marks: { hard: ["ch-cmimc16", "ch-smt11a", "ch-smt24"], veryHard: ["ch-smt11g"] }
 };

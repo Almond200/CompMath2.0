@@ -888,5 +888,6 @@ __The condition.__ $p(a)\ge\frac12$ means $2a^2-88a+1808\ge1225$, that is, $2a^2
   challenge: {
     title: "Challenge Problems",
     items: ["ch-cmimc18", "ch-aime06", "ch-hmmt15", "ch-aime04", "ch-aime17", "ch-aime10"]
-  }
+  },
+  marks: { hard: ["ch-cmimc18", "ch-hmmt15", "ch-aime17", "ch-aime10"] }
 };

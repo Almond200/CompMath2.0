@@ -845,5 +845,6 @@ The member of the family through the origin ($20\lambda+25\mu=0$) is the pair of
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme69", "r-umd00", "r-ahsme66", "r-utah18", "r-amc04b", "r-ahsme58", "r-amc08", "r-aime01", "r-hmmt00", "r-umd21", "r-amc15b", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-amc05", "ch-smt25", "ch-amc14", "ch-hmmt25", "ch-cmimc17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-amc05", "ch-smt25", "ch-amc14", "ch-hmmt25", "ch-cmimc17"] },
+  marks: { hard: ["p-amc17", "ch-smt25", "ch-amc14", "ch-cmimc17"], veryHard: ["ch-hmmt25"] }
 };

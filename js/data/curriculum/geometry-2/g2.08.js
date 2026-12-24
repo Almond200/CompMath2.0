@@ -1079,5 +1079,6 @@ __Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedi
     }
   },
   review: { title: "Review Problems", items: ["r-amc00", "r-ahsme66", "r-cmimc16", "r-amc11b", "r-amc08", "r-lehigh22", "r-bmt16", "r-aime99", "r-amc05", "r-umd22", "r-pumac18", "r-chmmc22", "r-pumac14", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-aime01", "ch-bmt19", "ch-aime93", "ch-aime16", "ch-aime02"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac11", "ch-aime01", "ch-bmt19", "ch-aime93", "ch-aime16", "ch-aime02"] },
+  marks: { hard: ["r-amc11b", "ch-aime16", "ch-aime02"], veryHard: ["ch-bmt19"] }
 };

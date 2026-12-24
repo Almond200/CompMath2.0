@@ -676,5 +676,6 @@ Since $2019=5\cdot403+4$, $f^{[2019]}(2)=f^{[4]}(2)=\phi-\tfrac12=\dfrac{2\phi-1
     }
   },
   review: { title: "Review Problems", items: ["r-lehigh05", "p-ahsme74", "r-ahsme52", "r-log", "r-domain", "p-ahsme58", "r-inv-comp", "r-ahsme83", "r-quad-inverse", "p-columbus20", "r-iterate", "r-graph-sym", "r-idempotent", "r-oneone-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-lehigh24", "ch-pumac11", "ch-hmmt14", "ch-columbus19", "ch-amc10", "ch-aime97"] }
+  challenge: { title: "Challenge Problems", items: ["ch-lehigh24", "ch-pumac11", "ch-hmmt14", "ch-columbus19", "ch-amc10", "ch-aime97"] },
+  marks: { hard: ["ch-aime97"] }
 };
