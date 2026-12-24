@@ -2297,6 +2297,8 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .chain-empty { color: var(--text-faint); font-style: italic; font-size: var(--fs-ui); }
 /* "How this problem works": the strategy, then Pattern | Method | Formulas side by side. */
 .chain-strategy { margin: 0 0 var(--sp-3); font-size: calc(15px * var(--tx)); line-height: 1.6; color: var(--text); }
+.chain-list { padding-left: 1.3em; }
+.chain-solution .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 .chain-solution + .chain-solution { margin-top: 18px; }
 .prob-own-figure { margin: 14px 0; }
 /* A problem's own figure sits inside How this problem works, above the strategy. */

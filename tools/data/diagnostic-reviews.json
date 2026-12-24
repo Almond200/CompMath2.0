@@ -6294,5 +6294,565 @@
       "elo": 2300,
       "reason": "First rating, 2300: two right angles and an isosceles triangle must be turned into equations for one angle."
     }
+  },
+  "2024-pumac-division-a-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exhaustive search over 0 to 20 for a, b, c, d gives f(1) in {9, 12, 21}.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1300,
+      "reason": "First rating, 1300: group the four products and list factor pairs of 20."
+    }
+  },
+  "2024-pumac-division-a-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With g(x) = -40 - x, symbolic expansion of f(g(x)) - g(f(x)) is 2c - 7960, zero only for c = 3980.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1720,
+      "reason": "First rating, 1720: compare coefficients, or use the cubic's point of symmetry."
+    }
+  },
+  "2024-pumac-division-a-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct generation of all 512 endpoints gives a sum of squares equal to 1534.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1800,
+      "reason": "First rating, 1800: a recursion for the sum of squares in which the square of the turning factor averages to zero."
+    }
+  },
+  "2024-pumac-division-a-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The analogous count for n = 1 to 8 found by sign changes is 2n, which gives 4048.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1650,
+      "reason": "First rating, 1650: the cosine sum formula turns the equation into one sine."
+    }
+  },
+  "2024-pumac-division-a-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With c = 16^(-1/3), a = b = 2c, all three equations hold numerically, and (5c)^3 = 125/16.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1950,
+      "reason": "First rating, 1950: every equation is linear in one unknown product after clearing denominators."
+    }
+  },
+  "2024-pumac-division-a-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solving the 10 by 10 exact system for b_n = a_n^3 gives c_9 = -81 and c_0 = -59049, with a nonzero determinant.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2150,
+      "reason": "First rating, 2150: the cube of a recurrence solution has ten characteristic roots, whose sum and product are symmetric."
+    }
+  },
+  "2024-pumac-division-a-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The first 87 terms sum to 1.23370055013617, equal to pi^2/8, and 80 S = 98.696.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2250,
+      "reason": "First rating, 2250: pair the terms so that a Fibonacci arctangent identity makes a difference of squares."
+    }
+  },
+  "2024-pumac-division-a-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The rule was checked numerically against the full double product for n = 12, 18, 20 and 30, and gives (880, 88, 40) for 2024.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2650,
+      "reason": "First rating, 2650: a product of values of a cyclotomic polynomial at the other roots of unity."
+    }
+  },
+  "2024-pumac-division-b-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A = 2.8284271 numerically, and A^2 = 14 - 2*3 = 8.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1050,
+      "reason": "First rating, 1050: denest two radicals."
+    }
+  },
+  "2024-pumac-division-b-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "21^2 - 2 + 84 = 523, and x^2 + 1/x^2 = 21 has real solutions.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1150,
+      "reason": "First rating, 1150: substitute for the reciprocal expression and reject a negative root."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A program that builds S_k and counts maximal runs in the three directions gives 3, 6, 15, 42, 123, 366.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1350,
+      "reason": "First rating, 1350: a recursion where three pairs of segments join."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulation conditioned on the maximum agrees with 399/800 = 0.49875.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1450,
+      "reason": "First rating, 1450: given the maximum, the other numbers are uniform below it."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Averaging over all 720 permutations gives 49/20.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1400,
+      "reason": "First rating, 1400: indicators for the left-to-right maxima of a permutation."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact enumeration of all 24 deals and all orders of the won cards gives probability 1/16.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: follow the possible games for two starting orders."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact propagation of the joint distribution of original and flipped winners gives 19/64.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1850,
+      "reason": "First rating, 1850: find how one flipped vote passes through a round, then combine three independent blocks."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulation of all 384 configurations finds 72 that recur and 312 that do not.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2550,
+      "reason": "First rating, 2550: describe the configurations that recur by the last exits from each vertex."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact arithmetic in Z[x]/Phi_20 with a meet-in-the-middle count of all 2^20 subsets gives 1156.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2350,
+      "reason": "First rating, 2350: write the roots as products of fourth and fifth roots and use independence over the Gaussian numbers."
+    }
+  },
+  "2024-pumac-division-a-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exhaustive search gives h_1 = 2, g_1 = 3, h_2 = 24, g_2 = 36 and 8 cycles on S_2, which match the recursion.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2750,
+      "reason": "First rating, 2750: two path counts satisfy linked recursions, and the cycle count is a cube."
+    }
+  },
+  "2024-pumac-division-b-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A depth-first search counts 81 self-avoiding paths.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1100,
+      "reason": "First rating, 1100: the rows of the right moves determine the path."
+    }
+  },
+  "2024-pumac-division-b-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solving the linear system for leads -1, 0, 1 exactly gives 27/40.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1450,
+      "reason": "First rating, 1450: gambler's ruin with five states."
+    }
+  },
+  "2024-pumac-division-a-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With 13(cos t + sin t) = 17, the inner square with the same tilt has side 13/(cos t + sin t) = 169/17.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1300,
+      "reason": "First rating, 1300: equal tilts give a constant ratio of side lengths."
+    }
+  },
+  "2024-pumac-division-a-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates give A' and B' at the midpoints of ME and MF, and the area (4 - sqrt 3)/4.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1550,
+      "reason": "First rating, 1550: the folds force three equal angles at the midpoint."
+    }
+  },
+  "2024-pumac-division-a-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For AC = 4/3 the line and circle are at distance 1/3 = r; for BC = 2 the offset (sqrt 3 - 1)/2 equals r.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1650,
+      "reason": "First rating, 1650: two tangency conditions with the right-triangle inradius."
+    }
+  },
+  "2024-pumac-division-a-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates for the 13-14-15 triangle give AX = 13.5.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1750,
+      "reason": "First rating, 1750: the broken chord theorem gives the length at once."
+    }
+  },
+  "2024-pumac-division-a-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with AB = 7.5 and cos A = 1/8 put X = 5 from A on all three lines, and BC^2 = 177.75.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: two expressions for one angle and one length determine the unknown side."
+    }
+  },
+  "2024-pumac-division-a-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With B = 10, C = -10+10i, D = -20i, M = -10i, the centroid of BCM is 0 and BC^2 = 500.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2050,
+      "reason": "First rating, 2050: a repeated spiral similarity gives a quadratic for a complex number."
+    }
+  },
+  "2024-pumac-division-a-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Iterating exact convex hulls 60 times gives an octagon with area 1.6666666654, tending to 5/3.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2600,
+      "reason": "First rating, 2600: the convex hull is a sum of segments in four directions."
+    }
+  },
+  "2024-pumac-division-a-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For V = (sqrt 15/2, 0, 1/2) nine points of the ellipse all make an angle of 45 degrees with the axis.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2750,
+      "reason": "First rating, 2750: two conditions on the vertex, one of which is a hyperbola."
+    }
+  },
+  "2024-pumac-division-b-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A dynamic program over all visiting orders gives 30.955 = 8 sqrt 10 + 4 sqrt 2.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1200,
+      "reason": "First rating, 1200: list the twelve lattice points and go around the circle."
+    }
+  },
+  "2024-pumac-division-b-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Monte Carlo with 600000 points gives 7.93 against (15 sqrt 3 + 22 pi)/12 = 7.9247.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1750,
+      "reason": "First rating, 1750: five sectors overlap in five half-lenses."
+    }
+  },
+  "2024-pumac-division-a-number-theory-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checking all 729 triples (A, B, C) modulo 3 gives 162.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1500,
+      "reason": "First rating, 1500: decide when a quadratic takes every value modulo 3."
+    }
+  },
+  "2024-pumac-division-a-number-theory-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over all B up to 26461 finds 331, 353, 589, 1007, 1343, 5297, 6619, 26461, with sum 42000.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1950,
+      "reason": "First rating, 1950: coprimality sends each prime power to one factor, and the sum factors."
+    }
+  },
+  "2024-pumac-division-a-number-theory-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computing f(s) for all s from 1 to 100 gives a maximum of 2000 and a minimum of 50.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2050,
+      "reason": "First rating, 2050: the maps are multiplications by units, and the values are the numbers with a fixed gcd."
+    }
+  },
+  "2024-pumac-division-a-number-theory-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation with the stated definitions for all m < 300 gives 1, 2, 12, 24, 48, 96, 192, 252.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2250,
+      "reason": "First rating, 2250: count by gcd, then solve an equation in unit fractions."
+    }
+  },
+  "2024-pumac-division-a-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A direct search over n = 2 (mod 4) finds 1890 first.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1950,
+      "reason": "First rating, 1950: reduce to the smallest odd abundant number."
+    }
+  },
+  "2024-pumac-division-a-number-theory-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation of rows 1 to 63 finds 946 entries divisible by 4.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2150,
+      "reason": "First rating, 2150: Kummer's theorem with at most one carry in binary."
+    }
+  },
+  "2024-pumac-division-a-number-theory-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation of f(n) for n = 1, 2, 3, ... first exceeds n at n = 425, where f = 880.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2600,
+      "reason": "First rating, 2600: count grids from pairs of representations as a sum of two squares, then compare several values of n."
+    }
+  },
+  "2024-pumac-division-a-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over all integers with absolute value at most 60 gives only N = 1, 9, 10, 11.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2450,
+      "reason": "First rating, 2450: divisibility gives abc dividing a + b + c, then bounding with signs."
+    }
+  },
+  "2024-pumac-division-b-number-theory-1": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct summation of divisors gives 32 + 96 + 224 + 480 + 992 = 1824.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1150,
+      "reason": "First rating, 1150: the divisor sum is multiplicative."
+    }
+  },
+  "2024-pumac-division-b-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(2024*2025/2)^2 mod 31 = 10 by direct computation.",
+    "sources": [
+      "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1300,
+      "reason": "First rating, 1300: the double sum is a perfect square."
+    }
   }
 }

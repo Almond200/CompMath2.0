@@ -247,7 +247,15 @@
     "2026 MMATHS Individual": "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf",
     "2026 BMT Algebra": "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf",
     "2026 BMT Discrete Math": "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf",
-    "2026 BMT Geometry": "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    "2026 BMT Geometry": "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf",
+    "2024 PUMaC Division A Algebra": "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf",
+    "2024 PUMaC Division B Algebra": "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_B.pdf",
+    "2024 PUMaC Division A Combinatorics": "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf",
+    "2024 PUMaC Division B Combinatorics": "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_B.pdf",
+    "2024 PUMaC Division A Geometry": "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf",
+    "2024 PUMaC Division B Geometry": "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_B.pdf",
+    "2024 PUMaC Division A Number Theory": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf",
+    "2024 PUMaC Division B Number Theory": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf"
   },
   "ratings": {
     "2026 AMC 10A, Problem 1": [
@@ -52041,6 +52049,262 @@
     "2026 BMT Geometry, Problem 10": [
       2300,
       "Author estimate: two right angles and an isosceles triangle must be turned into equations for one angle."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 1": [
+      1300,
+      "Author estimate: group the four products and list factor pairs of 20."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 2": [
+      1720,
+      "Author estimate: compare coefficients, or use the cubic's point of symmetry."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 3": [
+      1800,
+      "Author estimate: a recursion for the sum of squares in which the square of the turning factor averages to zero."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 4": [
+      1650,
+      "Author estimate: the cosine sum formula turns the equation into one sine."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 5": [
+      1950,
+      "Author estimate: every equation is linear in one unknown product after clearing denominators."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 6": [
+      2150,
+      "Author estimate: the cube of a recurrence solution has ten characteristic roots, whose sum and product are symmetric."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 7": [
+      2250,
+      "Author estimate: pair the terms so that a Fibonacci arctangent identity makes a difference of squares."
+    ],
+    "2024 PUMaC Division A Algebra, Problem 8": [
+      2650,
+      "Author estimate: a product of values of a cyclotomic polynomial at the other roots of unity."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 1": [
+      1050,
+      "Author estimate: denest two radicals."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 2": [
+      1150,
+      "Author estimate: substitute for the reciprocal expression and reject a negative root."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 1": [
+      1350,
+      "Author estimate: a recursion where three pairs of segments join."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 2": [
+      1450,
+      "Author estimate: given the maximum, the other numbers are uniform below it."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 3": [
+      1400,
+      "Author estimate: indicators for the left-to-right maxima of a permutation."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 4": [
+      2000,
+      "Author estimate: follow the possible games for two starting orders."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 5": [
+      1850,
+      "Author estimate: find how one flipped vote passes through a round, then combine three independent blocks."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 6": [
+      2550,
+      "Author estimate: describe the configurations that recur by the last exits from each vertex."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 7": [
+      2350,
+      "Author estimate: write the roots as products of fourth and fifth roots and use independence over the Gaussian numbers."
+    ],
+    "2024 PUMaC Division A Combinatorics, Problem 8": [
+      2750,
+      "Author estimate: two path counts satisfy linked recursions, and the cycle count is a cube."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 1": [
+      1100,
+      "Author estimate: the rows of the right moves determine the path."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 2": [
+      1450,
+      "Author estimate: gambler's ruin with five states."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 1": [
+      1300,
+      "Author estimate: equal tilts give a constant ratio of side lengths."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 2": [
+      1550,
+      "Author estimate: the folds force three equal angles at the midpoint."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 3": [
+      1650,
+      "Author estimate: two tangency conditions with the right-triangle inradius."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 4": [
+      1750,
+      "Author estimate: the broken chord theorem gives the length at once."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 5": [
+      2000,
+      "Author estimate: two expressions for one angle and one length determine the unknown side."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 6": [
+      2050,
+      "Author estimate: a repeated spiral similarity gives a quadratic for a complex number."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 7": [
+      2600,
+      "Author estimate: the convex hull is a sum of segments in four directions."
+    ],
+    "2024 PUMaC Division A Geometry, Problem 8": [
+      2750,
+      "Author estimate: two conditions on the vertex, one of which is a hyperbola."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 1": [
+      1200,
+      "Author estimate: list the twelve lattice points and go around the circle."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 2": [
+      1750,
+      "Author estimate: five sectors overlap in five half-lenses."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 1": [
+      1500,
+      "Author estimate: decide when a quadratic takes every value modulo 3."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 2": [
+      1950,
+      "Author estimate: coprimality sends each prime power to one factor, and the sum factors."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 3": [
+      2050,
+      "Author estimate: the maps are multiplications by units, and the values are the numbers with a fixed gcd."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 4": [
+      2250,
+      "Author estimate: count by gcd, then solve an equation in unit fractions."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 5": [
+      1950,
+      "Author estimate: reduce to the smallest odd abundant number."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 6": [
+      2150,
+      "Author estimate: Kummer's theorem with at most one carry in binary."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 7": [
+      2600,
+      "Author estimate: count grids from pairs of representations as a sum of two squares, then compare several values of n."
+    ],
+    "2024 PUMaC Division A Number Theory, Problem 8": [
+      2450,
+      "Author estimate: divisibility gives abc dividing a + b + c, then bounding with signs."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 1": [
+      1150,
+      "Author estimate: the divisor sum is multiplicative."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 2": [
+      1300,
+      "Author estimate: the double sum is a perfect square."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 3": [
+      1300,
+      "Author estimate: group the four products and list factor pairs of 20 (shared with 2024 PUMaC Division A Algebra, Problem 1)."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 4": [
+      1720,
+      "Author estimate: compare coefficients, or use the cubic's point of symmetry (shared with 2024 PUMaC Division A Algebra, Problem 2)."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 5": [
+      1800,
+      "Author estimate: a recursion for the sum of squares in which the square of the turning factor averages to zero (shared with 2024 PUMaC Division A Algebra, Problem 3)."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 6": [
+      1650,
+      "Author estimate: the cosine sum formula turns the equation into one sine (shared with 2024 PUMaC Division A Algebra, Problem 4)."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 7": [
+      1950,
+      "Author estimate: every equation is linear in one unknown product after clearing denominators (shared with 2024 PUMaC Division A Algebra, Problem 5)."
+    ],
+    "2024 PUMaC Division B Algebra, Problem 8": [
+      2150,
+      "Author estimate: the cube of a recurrence solution has ten characteristic roots, whose sum and product are symmetric (shared with 2024 PUMaC Division A Algebra, Problem 6)."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 3": [
+      1350,
+      "Author estimate: a recursion where three pairs of segments join (shared with 2024 PUMaC Division A Combinatorics, Problem 1)."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 4": [
+      1450,
+      "Author estimate: given the maximum, the other numbers are uniform below it (shared with 2024 PUMaC Division A Combinatorics, Problem 2)."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 5": [
+      1400,
+      "Author estimate: indicators for the left-to-right maxima of a permutation (shared with 2024 PUMaC Division A Combinatorics, Problem 3)."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 6": [
+      2000,
+      "Author estimate: follow the possible games for two starting orders (shared with 2024 PUMaC Division A Combinatorics, Problem 4)."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 7": [
+      1850,
+      "Author estimate: find how one flipped vote passes through a round, then combine three independent blocks (shared with 2024 PUMaC Division A Combinatorics, Problem 5)."
+    ],
+    "2024 PUMaC Division B Combinatorics, Problem 8": [
+      2550,
+      "Author estimate: describe the configurations that recur by the last exits from each vertex (shared with 2024 PUMaC Division A Combinatorics, Problem 6)."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 3": [
+      1300,
+      "Author estimate: equal tilts give a constant ratio of side lengths (shared with 2024 PUMaC Division A Geometry, Problem 1)."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 4": [
+      1550,
+      "Author estimate: the folds force three equal angles at the midpoint (shared with 2024 PUMaC Division A Geometry, Problem 2)."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 5": [
+      1650,
+      "Author estimate: two tangency conditions with the right-triangle inradius (shared with 2024 PUMaC Division A Geometry, Problem 3)."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 6": [
+      1750,
+      "Author estimate: the broken chord theorem gives the length at once (shared with 2024 PUMaC Division A Geometry, Problem 4)."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 7": [
+      2000,
+      "Author estimate: two expressions for one angle and one length determine the unknown side (shared with 2024 PUMaC Division A Geometry, Problem 5)."
+    ],
+    "2024 PUMaC Division B Geometry, Problem 8": [
+      2050,
+      "Author estimate: a repeated spiral similarity gives a quadratic for a complex number (shared with 2024 PUMaC Division A Geometry, Problem 6)."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 3": [
+      1500,
+      "Author estimate: decide when a quadratic takes every value modulo 3 (shared with 2024 PUMaC Division A Number Theory, Problem 1)."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 4": [
+      1950,
+      "Author estimate: coprimality sends each prime power to one factor, and the sum factors (shared with 2024 PUMaC Division A Number Theory, Problem 2)."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 5": [
+      2050,
+      "Author estimate: the maps are multiplications by units, and the values are the numbers with a fixed gcd (shared with 2024 PUMaC Division A Number Theory, Problem 3)."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 6": [
+      2250,
+      "Author estimate: count by gcd, then solve an equation in unit fractions (shared with 2024 PUMaC Division A Number Theory, Problem 4)."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 7": [
+      1950,
+      "Author estimate: reduce to the smallest odd abundant number (shared with 2024 PUMaC Division A Number Theory, Problem 5)."
+    ],
+    "2024 PUMaC Division B Number Theory, Problem 8": [
+      2150,
+      "Author estimate: Kummer's theorem with at most one carry in binary (shared with 2024 PUMaC Division A Number Theory, Problem 6)."
     ]
   }
 }

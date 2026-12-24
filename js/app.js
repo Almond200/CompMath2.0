@@ -10251,7 +10251,7 @@
   const statementFile = p => { const a = archiveStatement(p); return a ? `${a.dir}/${p.year}` : p.year; };
   // Bumped by tools/fetch-live-statements.py whenever the statement files change, so a browser that
   // cached an older file loads the new one.
-  const STATEMENTS_V = 138;
+  const STATEMENTS_V = 139;
   const statementLoads = {};
   function loadStatements(file) {
     if (!statementLoads[file]) {
@@ -10849,12 +10849,18 @@
       <a class="hp-btn aops-btn" href="${escapeAttr(p.solUrl)}" target="_blank" rel="noopener noreferrer"${noteId ? ` aria-describedby="${noteId}"` : ""}>${label} <span aria-hidden="true">${uiIcon("arrow-up-right")}</span></a>
       <span class="chain-official-note"${noteId ? ` id="${noteId}"` : ""}>${note}</span></p>`;
   }
+  // A brief solution's text: a blank line starts a paragraph, and lines opening "- " are a list.
+  function chainTextHtml(text) {
+    return text.split(/\n{2,}/).map(part => /^- /.test(part)
+      ? `<ul class="chain-strategy chain-list">${part.split(/\n(?=- )/).map(item => `<li>${item.slice(2)}</li>`).join("")}</ul>`
+      : `<p class="chain-strategy">${part}</p>`).join("");
+  }
   function chainInnerHtml(p, afterChain = "", {includeStudy = true, includeOfficial = false, gradingNote = ""} = {}) {
     const official = p.solUrl && (!p.strategy || includeOfficial && (p.solKind !== "answer-key" || gradingNote))
       ? officialSolutionHtml(p, gradingNote) : "";
-    const primary = (p.strategy ? `<p class="chain-strategy">${p.strategy}</p>` : "") + official;
+    const primary = (p.strategy ? chainTextHtml(p.strategy) : "") + official;
     const solutions = [{ text: primary, cards: p.cards }];
-    if (p.alternateStrategy) solutions.push({ text: `<p class="chain-strategy">${p.alternateStrategy}</p>`, cards: p.alternateCards });
+    if (p.alternateStrategy) solutions.push({ text: chainTextHtml(p.alternateStrategy), cards: p.alternateCards });
     const routes = solutions.map(({ text, cards }) => `<div class="chain-solution">${text}${chainCardsHtml(cards)}</div>`).join("");
     return `<div class="chain-duo">${chainSec("Topic", topicTreeHtml(p))}${chainSec("Difficulty", difficultyHtml(p))}</div>
         ${chainSec("Brief solution(s)", `${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
