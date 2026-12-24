@@ -1171,11 +1171,15 @@ This means $a<-1$, choice (A). For $a=-1$ there is the double root $1$. That exc
     },
     "p-98u": {
       kind: "practice", slug: "1998-umd-hsmc-part-i-10", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-6x+a=0$ has one solution for $36=4a$. So $a=9$, choice (C).`
+      solution: String.raw`$x^2-6x+a=0$ has one solution for $36=4a$ ({{ref:fig:p-98u}}). So $a=9$, choice (C).
+
+{{fig:p-98u}}`
     },
     "p-05u": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-bx+b=0$, and $b^2-4b=0$. Since $b\ne0$, $b=4$, choice (D).`
+      solution: String.raw`$x^2-bx+b=0$, and $b^2-4b=0$ ({{ref:fig:p-05u}}). Since $b\ne0$, $b=4$, choice (D).
+
+{{fig:p-05u}}`
     },
     "p-63k": {
       kind: "practice", slug: "1963-ahsme-4", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1183,7 +1187,9 @@ This means $a<-1$, choice (A). For $a=-1$ there is the double root $1$. That exc
     },
     "p-22u": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-2", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-x-6=(x-3)(x+2)=0$. There are $2$ points, choice (C).`
+      solution: String.raw`$x^2-x-6=(x-3)(x+2)=0$ ({{ref:fig:p-22u}}). There are $2$ points, choice (C).
+
+{{fig:p-22u}}`
     },
     "p-10m": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-5", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1223,7 +1229,9 @@ This means $a<-1$, choice (A). For $a=-1$ there is the double root $1$. That exc
     },
     "p-13s": {
       kind: "practice", slug: "2013-smt-algebra-5", answer: "168", prompt: "Enter a number.",
-      solution: String.raw`$x^2+(2-b)x+20=0$ needs $(b-2)^2=80$. So $b=2\pm\sqrt{80}$. The sum of the squares is $2(4+80)=168$, because the mixed terms cancel.`
+      solution: String.raw`$x^2+(2-b)x+20=0$ needs $(b-2)^2=80$ ({{ref:fig:p-13s}}). So $b=2\pm\sqrt{80}$. The sum of the squares is $2(4+80)=168$, because the mixed terms cancel.
+
+{{fig:p-13s}}`
     },
     "p-20p": {
       kind: "practice", slug: "2020-pumac-division-b-algebra-1", answer: "17", prompt: "Enter a number.",
@@ -1867,9 +1875,11 @@ The terms $-2ay$ and $2ay$ cancel. The minimum is $1$, for $a=y=0$, that is $x=-
     },
     "r-17q": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-30", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A line $y=mx+k$ touches $y=x^2$ if $m^2+4k=0$. So write $m=2t$ and $k=-t^2$. It touches the second parabola if
+      solution: String.raw`A line $y=mx+k$ touches $y=x^2$ if $m^2+4k=0$ ({{ref:fig:r-17q}}). So write $m=2t$ and $k=-t^2$. It touches the second parabola if
 $$x^2+(2t-4)x+\frac52-t^2=0$$
-has a double root: $(t-2)^2=\frac52-t^2$. This is $4t^2-8t+3=(2t-1)(2t-3)=0$. The smaller slope belongs to $t=\frac12$. The line is $y=x-\frac14$, and it meets the $x$-axis at $\frac14$, choice (c).`
+has a double root: $(t-2)^2=\frac52-t^2$. This is $4t^2-8t+3=(2t-1)(2t-3)=0$. The smaller slope belongs to $t=\frac12$. The line is $y=x-\frac14$, and it meets the $x$-axis at $\frac14$, choice (c).
+
+{{fig:r-17q}}`
     },
     "r-23x": {
       kind: "practice", slug: "2023-amc-12a-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1893,7 +1903,9 @@ So $9x^2+10x-1000=(x-10)(9x+100)=0$, and $x=10$, choice (C).`
     },
     "r-14t": {
       kind: "practice", slug: "2014-amc-12b-17", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line is $y=m(x-20)+14$. It meets the parabola where $x^2-mx+20m-14=0$. There is no common point if $m^2-80m+56<0$. This holds exactly between the two roots of $m^2-80m+56=0$. They are real, and their sum is $80$, choice (E).`
+      solution: String.raw`The line is $y=m(x-20)+14$ ({{ref:fig:r-14t}}). It meets the parabola where $x^2-mx+20m-14=0$. There is no common point if $m^2-80m+56<0$. This holds exactly between the two roots of $m^2-80m+56=0$. They are real, and their sum is $80$, choice (E).
+
+{{fig:r-14t}}`
     },
     "r-21t": {
       kind: "practice", slug: "2021-spring-amc-12b-17", answer: "B", prompt: "Enter the letter of your choice.",

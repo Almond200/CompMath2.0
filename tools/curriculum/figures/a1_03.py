@@ -95,4 +95,44 @@ Q = [(t / 38, d / 50) for t, d in P]; axes(f, 11.6, 6.4, "seconds", "lead"); f.s
 for t in Z: f.dot((t / 38, 0))
 for d in (200, 100, -100): f.seg((-.12, d / 50), (.12, d / 50)); put(f, (-.95, d / 50), str(d).replace("-", "−"))
 f.seg((200 / 38, -.15), (200 / 38, .15)); put(f, (200 / 38 - .4, -.8), "200"); put(f, (320 / 38 + .5, .8), "320"); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+def clock(name, title, cap, h, m, lab=None, at2=None, second_=None, w=290):
+    ha = 90 - (h % 12) * 30 - m / 2; ma = 90 - 6 * m; P = {"~o": O, "~h": mul(deg(ha), .55), "~m": mul(deg(ma), .82)}
+    P |= {f"~t{i}": mul(deg(90 - 30 * i), 1) for i in range(12)}
+    return draw(name, title, cap, P, circ=[(O, 1.12, g)], given="~o-~h", key="~o-~m", names={k: "" for k in P}, hide=" ".join(k for k in P if k != "~o"), text=[(mul(deg(90 - 30 * i), .97), str(i or 12)) for i in range(12)], ang=("~o:~h-~m" + (f"={lab}" if lab else "")), width=w)
+keep(clock("p-89c", "A clock at seven o'clock; the hour hand points to 7, the minute hand to 12", "Seven o'clock: five steps of $30^\\circ$.", 7, 0, "150°"))
+keep(clock("p-51c", "A clock at a quarter past two; the minute hand points to 3, the hour hand a little past 2", "At $2{:}15$ the hour hand is a quarter of the way from $2$ to $3$.", 2, 15))
+def two(name, title, cap, times, labs):
+    P = {}; giv = []; key = []; an = []; tx = []; ci = []
+    for i, (h, m) in enumerate(times):
+        c = (2.7 * i, 0.0); ci.append((c, 1.12, g)); ha = 90 - (h % 12) * 30 - m / 2; ma = 90 - 6 * m
+        P |= {f"~o{i}": c, f"~h{i}": add(c, mul(deg(ha), .55)), f"~m{i}": add(c, mul(deg(ma), .8))}; giv.append(f"~o{i}-~h{i}"); key.append(f"~o{i}-~m{i}"); an.append(f"~o{i}:~h{i}-~m{i}")
+        tx += [(add(c, mul(deg(90 - 30 * j), .95)), str(j or 12), 13) for j in range(12)] + [(add(c, (0, -1.4)), labs[i], 14)]
+    P |= {"~l": (0, -1.5)}
+    return draw(name, title, cap, P, circ=ci, given=" ".join(giv), key=" ".join(key), ang="; ".join(an), names={k: "" for k in P}, hide=" ".join(k for k in P if k[1] != "o"), text=tx, rad=14, width=430)
+m1 = (330 - 27) / 5.5; m2 = m1 + 20; assert near(6 * m1 - (330 + m1 / 2), -27) and near(6 * m2 - 360 - (m2 / 2 - 30), 83)
+keep(two("p-23n", "Two clocks; first the minute hand is 27 degrees behind the hour hand, 20 minutes later it is 83 degrees ahead", "The minute hand (blue) is first $27^\\circ$ behind and then $83^\\circ$ ahead.", ((11, m1), (12, m2 - 60)), ("27° behind", "83° ahead")))
+m1 = 70 / 5.5; m2 = 290 / 5.5; assert near(m2 - m1, 40)
+keep(two("p-62c", "Two clocks between six and seven; first the minute hand is 110 degrees behind the hour hand, later it is 110 degrees ahead", "The minute hand (blue) is first $110^\\circ$ behind and then $110^\\circ$ ahead.", ((6, m1), (6, m2)), ("110° behind", "110° ahead")))
+f_ = lambda d: deg(90 - 360 * d / 350)
+P = {"B": f_(0), "S": f_(175), "M": f_(100), "N": f_(-50 - 0)}
+assert (100 - 150) % 350 == (100 + 200) % 350 == 300 and near(f_(300)[0], P["N"][0])
+keep(draw("p-04b", "A circular track; Brenda starts at B, Sally at the opposite point S; they first meet at M, 100 meters from B, and next at N, 150 meters past M on Sally's way", "The first meeting at $M$ and the second at $N$. Sally runs the blue arc of $150$ meters, Brenda the red arc of $200$ meters.", P, circ=[(O, 1, g)], curves=[(arcp(O, 1, 90 - 360 * 100 / 350, 90 + 360 * 50 / 350), "key"), (arcp(O, 1, 90 - 360 * 300 / 350, 90 - 360 * 100 / 350), "key2")]))
+# ---- end of the figure pass ----
 done()

@@ -1454,14 +1454,16 @@ Insert $L$: $352-3x=260-2x$, so $x=92$ and $L=38$. In all $3\cdot38=114$ ounces 
     },
     "r-69": {
       kind: "practice", slug: "1969-ahsme-18", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By the zero-product rule the first graph consists of two lines and the second of two lines, too. A common point lies on one line of each pair, so there are four systems:
+      solution: String.raw`By the zero-product rule the first graph consists of two lines and the second of two lines, too ({{ref:fig:r-69}}). A common point lies on one line of each pair, so there are four systems:
 
 - $x-y=-2$ and $x+y=2$: the point $(0,2)$.
 - $x-y=-2$ and $2x-5y=-7$: the point $(-1,1)$.
 - $3x+y=4$ and $x+y=2$: the point $(1,1)$.
 - $3x+y=4$ and $2x-5y=-7$: from $y=4-3x$ we get $17x=13$, a fourth point.
 
-The four points are different, so there are $4$, choice (B).`
+The four points are different, so there are $4$, choice (B).
+
+{{fig:r-69}}`
     },
     "r-11": {
       kind: "practice", slug: "2011-aime-ii-1", answer: "37", prompt: "Enter a number.",

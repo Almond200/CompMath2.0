@@ -81,4 +81,25 @@ for x in table_x: f.seg((x, 0), (x, v + dv))
 for y in table_y: f.seg((0, y), (t + dt, y))
 put(f, (t / 2, v / 2), "vt"); put(f, (t / 2, v + dv / 2), "5t"); put(f, (t + dt / 2, v / 2), "v"); put(f, (t + dt / 2, v + dv / 2), "5")
 f.length((0, v + dv), (t, v + dv), "t", 1, True); f.length((t, v + dv), (t + dt, v + dv), "1", 1); f.length((0, 0), (0, v), "v", 1, True); f.length((0, v), (0, v + dv), "5", 1); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+L4 = [lambda x: x + 2, lambda x: 4 - 3 * x, lambda x: 2 - x, lambda x: (2 * x + 7) / 5]
+Q = [(0, 2), (-1, 1), (1, 1)]; X4 = (13 / 17, 4 - 39 / 17); assert near(L4[1](X4[0]), L4[3](X4[0])) and near(L4[1](X4[0]), X4[1])
+keep(plot("r-69", "Two lines of the first graph and two lines of the second graph; they meet in four different points", "The first graph is blue, the second one red. They have four common points.", (-3, 3, -1, 5), (L4[0], "key"), (L4[1], "key"), (L4[2], "key2"), (L4[3], "key2"), pts={(0, 2): None, (-1, 1): None, (1, 1): None, X4: None}, sy=1))
+# ---- end of the figure pass ----
 done()

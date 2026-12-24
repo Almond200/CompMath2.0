@@ -431,9 +431,11 @@ Equality needs $\frac{18b}a=\frac{8a}b$, that is, $\frac ba=\frac23$, and then $
     "p-gmy26": {
       kind: "practice", slug: "2026-girls-in-math-at-yale-individual-3",
       answer: "240", prompt: "Enter the price in dollars.",
-      solution: String.raw`With legs of height $h$ and a tabletop $a\times b$, the wire has length $4h+2a+2b$, and $abh\ge500$. The three terms $4h$, $2a$, $2b$ have product $16abh\ge8000$, so by {{ref:thm-opt}}
+      solution: String.raw`With legs of height $h$ and a tabletop $a\times b$, the wire has length $4h+2a+2b$, and $abh\ge500$ ({{ref:fig:p-gmy26}}). The three terms $4h$, $2a$, $2b$ have product $16abh\ge8000$, so by {{ref:thm-opt}}
 $$4h+2a+2b\ge3\sqrt[3]{8000}=60.$$
-Equality needs $4h=2a=2b=20$: $h=5$ and $a=b=10$, a volume of exactly $500$. So the wire costs at least $4\cdot60=240$ dollars.`
+Equality needs $4h=2a=2b=20$: $h=5$ and $a=b=10$, a volume of exactly $500$. So the wire costs at least $4\cdot60=240$ dollars.
+
+{{fig:p-gmy26}}`
     },
     "c-nes": {
       kind: "checkpoint",

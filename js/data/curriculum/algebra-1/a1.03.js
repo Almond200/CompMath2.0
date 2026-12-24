@@ -983,11 +983,15 @@ of the room. So Chris alone needs $120$ minutes.`
     },
     "p-89c": {
       kind: "practice", slug: "1989-ajhsme-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The minute hand points to $12$ and the hour hand to $7$. Going the shorter way there are $5$ steps of $30^\circ$, so $150^\circ$, choice (D).`
+      solution: String.raw`The minute hand points to $12$ and the hour hand to $7$ ({{ref:fig:p-89c}}). Going the shorter way there are $5$ steps of $30^\circ$, so $150^\circ$, choice (D).
+
+{{fig:p-89c}}`
     },
     "p-51c": {
       kind: "practice", slug: "1951-ahsme-12", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`At $2{:}15$ the minute hand is at $90^\circ$. The hour hand is at $2\frac14\cdot30^\circ=67\frac12^\circ$. The difference is $22\frac12^\circ$, choice (C).`
+      solution: String.raw`At $2{:}15$ the minute hand is at $90^\circ$ ({{ref:fig:p-51c}}). The hour hand is at $2\frac14\cdot30^\circ=67\frac12^\circ$. The difference is $22\frac12^\circ$, choice (C).
+
+{{fig:p-51c}}`
     },
     "p-23c": {
       kind: "practice", slug: "2023-mbmt-lower-algebra-4", answer: "30", prompt: "Enter a number.",
@@ -1039,11 +1043,15 @@ So $\frac23t-\frac14t=1$, that is $\frac5{12}t=1$ and $t=\frac{12}5=2\frac25$ ho
     },
     "p-23n": {
       kind: "practice", slug: "2023-bmmt-individual-11", answer: "83", prompt: "Enter a number.",
-      solution: String.raw`At $11{:}30$ the hour hand is $165^\circ$ ahead of the minute hand, and at $12{:}00$ the two are together. So at the first look the hour hand is $27^\circ$ ahead. In $20$ minutes the minute hand gains $20\cdot5\frac12=110^\circ$. Then it is $110-27=83$ degrees ahead.`
+      solution: String.raw`At $11{:}30$ the hour hand is $165^\circ$ ahead of the minute hand, and at $12{:}00$ the two are together ({{ref:fig:p-23n}}). So at the first look the hour hand is $27^\circ$ ahead. In $20$ minutes the minute hand gains $20\cdot5\frac12=110^\circ$. Then it is $110-27=83$ degrees ahead.
+
+{{fig:p-23n}}`
     },
     "p-62c": {
       kind: "practice", slug: "1962-ahsme-35", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Shortly after $6{:}00$ the minute hand is behind the hour hand. So at first it is $110^\circ$ behind, and later it is $110^\circ$ ahead. It gained $220^\circ$. With $5\frac12^\circ$ per minute this takes $40$ minutes, choice (B).`
+      solution: String.raw`Shortly after $6{:}00$ the minute hand is behind the hour hand ({{ref:fig:p-62c}}). So at first it is $110^\circ$ behind, and later it is $110^\circ$ ahead. It gained $220^\circ$. With $5\frac12^\circ$ per minute this takes $40$ minutes, choice (B).
+
+{{fig:p-62c}}`
     },
     "p-95b": {
       kind: "practice", slug: "1995-ajhsme-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1059,7 +1067,9 @@ So $A$ needs $3$ days, choice (B).`
     "p-04b": {
       kind: "practice", slug: "2004-amc-10a-17", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How much of the track do the two cover together up to the first meeting? And from the first to the second?`],
-      solution: String.raw`Up to the first meeting they cover half a lap together. From there to the second meeting they cover a whole lap together, so it takes twice as long. Brenda ran $100$ meters in the first part and so $200$ in the second. Sally ran $150$ in the second part. One lap is $200+150=350$ meters, choice (C).`
+      solution: String.raw`Up to the first meeting they cover half a lap together ({{ref:fig:p-04b}}). From there to the second meeting they cover a whole lap together, so it takes twice as long. Brenda ran $100$ meters in the first part and so $200$ in the second. Sally ran $150$ in the second part. One lap is $200+150=350$ meters, choice (C).
+
+{{fig:p-04b}}`
     },
     "p-52c": {
       kind: "practice", slug: "1952-ahsme-48", answer: "A", prompt: "Enter the letter of your choice.",

@@ -609,7 +609,9 @@ __Pairing.__ The terms for $k$ and $100-k$ add to $1$, for $k=1,\dots,49$, and t
       kind: "practice",
       problem: String.raw`The graph of $y=\dfrac{2x+k}{x-2}$ is symmetric about the line $y=x$ for every $k$ but one. Find that exceptional $k$.`,
       answer: "-4",
-      solution: String.raw`$\dfrac{ax+b}{cx+d}$ with $d=-a$ ($a=2$, $d=-2$) is its own inverse, so its graph is symmetric about $y=x$, provided $ad-bc=-4-k\ne0$. For $k=-4$ the function is $\tfrac{2(x-2)}{x-2}=2$ (with $x\ne2$), a horizontal line, which is not symmetric about $y=x$.`
+      solution: String.raw`$\dfrac{ax+b}{cx+d}$ with $d=-a$ ($a=2$, $d=-2$) is its own inverse, so its graph is symmetric about $y=x$, provided $ad-bc=-4-k\ne0$ ({{ref:fig:r-graph-sym}}). For $k=-4$ the function is $\tfrac{2(x-2)}{x-2}=2$ (with $x\ne2$), a horizontal line, which is not symmetric about $y=x$.
+
+{{fig:r-graph-sym}}`
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-algebra-4",

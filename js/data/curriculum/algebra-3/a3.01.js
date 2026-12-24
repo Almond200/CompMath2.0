@@ -717,7 +717,9 @@ __The sum.__ The two real roots are symmetric about $-10$, so their sum is $\box
       answer: "-31",
       solution: String.raw`A common point satisfies both equations, so it satisfies their sum: $x+y=x^2+15x+32+y^2+49y+593$, that is $x^2+14x+y^2+48y+625=0$, or
 $$(x+7)^2+(y+24)^2=49+576-625=0.$$
-So $x=-7$ and $y=-24$, and indeed $49-105+32=-24$ and $576-1176+593=-7$. The sum is $\boxed{-31}$. The sum of squares also proves that this is the only common point.`
+So $x=-7$ and $y=-24$, and indeed $49-105+32=-24$ and $576-1176+593=-7$ ({{ref:fig:p-cmimc16b}}). The sum is $\boxed{-31}$. The sum of squares also proves that this is the only common point.
+
+{{fig:p-cmimc16b}}`
     },
     "p-lehigh18": {
       kind: "practice",

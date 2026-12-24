@@ -328,7 +328,9 @@ for every $x$ at which the expression is defined ($x\ne1,2,3,4$). Choice (D).`
       kind: "checkpoint",
       q: String.raw`The graph of $y=\dfrac{2x^2+3x}{x^2+1}$ has the horizontal asymptote $y=2$. At which $x$ does it cross the asymptote?`,
       answer: "2/3",
-      solution: String.raw`Division gives $\dfrac{2x^2+3x}{x^2+1}=2+\dfrac{3x-2}{x^2+1}$, so the graph meets $y=2$ where $3x-2=0$, at $x=\frac23$. For large positive $x$ the graph is above the asymptote ($3x-2>0$), and for large negative $x$ below it.`
+      solution: String.raw`Division gives $\dfrac{2x^2+3x}{x^2+1}=2+\dfrac{3x-2}{x^2+1}$, so the graph meets $y=2$ where $3x-2=0$, at $x=\frac23$ ({{ref:fig:c-cross}}). For large positive $x$ the graph is above the asymptote ($3x-2>0$), and for large negative $x$ below it.
+
+{{fig:c-cross}}`
     },
     "ex-sketch": {
       kind: "example",
@@ -376,7 +378,9 @@ For an integer $n$ in the domain, $f(n)$ is an integer exactly when $n+3$ divide
       kind: "practice",
       problem: String.raw`The graph of $y=\dfrac{ax^2+bx+c}{x-2}$ has the slant asymptote $y=2x+1$ and passes through $(3,12)$. Find $a+b+c$.`,
       answer: "2", prompt: "Enter the value.",
-      solution: String.raw`The quotient on division by $x-2$ is the asymptote, so $ax^2+bx+c=(x-2)(2x+1)+r$ for a constant $r$, and $y=2x+1+\frac r{x-2}$. At $x=3$, $7+r=12$, so $r=5$ and $ax^2+bx+c=2x^2-3x-2+5=2x^2-3x+3$. So $a+b+c=2$. Check: at $x=3$, $\frac{18-9+3}{1}=12$.`
+      solution: String.raw`The quotient on division by $x-2$ is the asymptote, so $ax^2+bx+c=(x-2)(2x+1)+r$ for a constant $r$, and $y=2x+1+\frac r{x-2}$ ({{ref:fig:pp-asym}}). At $x=3$, $7+r=12$, so $r=5$ and $ax^2+bx+c=2x^2-3x-2+5=2x^2-3x+3$. So $a+b+c=2$. Check: at $x=3$, $\frac{18-9+3}{1}=12$.
+
+{{fig:pp-asym}}`
     },
     "c-cover": {
       kind: "checkpoint",

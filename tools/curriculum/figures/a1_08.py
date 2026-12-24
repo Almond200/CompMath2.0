@@ -145,4 +145,39 @@ f.poly(H, "ff"); axes(f, -7, 7.4, -6.6, 7, d=.5); polygon(f, H, "key"); [f.dot(p
 assert all(abs(y) == abs(x) + x for x, y in ((-1, 0), (-.5, 0), (.5, 1), (.5, -1), (.25, .5)))
 f = Fig("segs", "Three segments that meet at the origin: one to (−1, 0), one to (1/2, 1) and one to (1/2, −1), inside the square with |x| ≤ 1 and |y| ≤ 1", "The three segments inside the square.", (-1.7, 1.9, -1.45, 1.7), width=260)
 polygon(f, [(-1, -1), (1, -1), (1, 1), (-1, 1)], "aux"); axes(f, -1.5, 1.7, -1.35, 1.5, d=.13); f.seg((-1, 0), (0, 0), "key"); f.seg((0, 0), (.5, 1), "key"); f.seg((0, 0), (.5, -1), "key"); put(f, (-1.22, .16), "−1"); put(f, (1.14, .16), "1"); put(f, (.5, 1.2), "½"); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+def dia(name, title, cap, a, b, c=(0, 0), la="", lb="", box=None, extra=(), pts=None):
+    m = 1.35; bx_ = box or (-a * m, a * m, -b * m, b * m); q = [(c[0] + a, c[1]), (c[0], c[1] + b), (c[0] - a, c[1]), (c[0], c[1] - b)]
+    return plot(name, title, cap, bx_, (q + q[:1], "key"), *extra, fill=[q], sy=1, tags=[((a, 0), la, -45), ((0, b), lb, 45)] if la else [], pts=pts)
+P = {"A": (0, 0), "B": (0, -1.25), "C": (2.5, -1.25), "D": (2.5, 0), "~l": (-.5, 0), "~r": (3, 0)}
+keep(draw("p-18s", "The side of the house at the top; three sides of the run below it, x, 100 - 2x and x", "The run needs a fence on three sides.", P, given="~l-~r", key="A-B-C-D", lens="AB=x; BC=100 − 2x; CD=x", names={k: "" for k in P}, hide=" ".join(P), text=[((1.25, .22), "house")]))
+P = {"A": (-3, 3), "B": (-3, 0), "C": (3, 0), "D": (3, 3)}
+keep(draw("p-18j", "The cross-section of the gutter: a bottom of 12 - 2d and two upright edges of height d", "The cross-section of the gutter.", P, key="ABCD", lens="AB=d; BC=12 − 2d; CD=d", hide="A B C D"))
+h_ = lambda x: 3 + abs(x - 4) + 2 * abs(x - 6)
+keep(plot("p-16u", "The graph of 3 + |x-4| + 2|x-6|, bent at 4 and 6, and the line 19 - 3x, which agrees with it from 2 to 4 and passes through (7, -2)", "The line $h$ (blue) agrees with the bent graph (black) only from $2$ to $4$. At $7$ the line has the height $-2$.", (-.5, 8.5, -4, 16), ([(x / 20, h_(x / 20)) for x in range(-10, 171)], "given"), (lambda x: 19 - 3 * x, "key"), pts={(2, 13): None, (4, 7): None, (7, -2): ("(7, −2)", 200)}))
+keep(dia("ex-08a", "The rhombus 3|u| + 2|v| <= 3 with the corners (1, 0) and (0, 1.5)", "The region, moved to the origin.", 1, 1.5, la="1", lb="1.5"))
+keep(dia("p-06u", "A rhombus with corners at 4 and -4 on the x-axis and 6 and -6 on the y-axis", "The diamond $D$.", 4, 6, la="4", lb="6"))
+keep(dia("p-14u", "A square with its corners 10 to the right, above, to the left and below the center (3, 6)", "The region with the center $(3,6)$.", 10, 10, c=(3, 6), box=(-9, 15, -6, 18), pts={(3, 6): ("(3, 6)", 45)}))
+keep(dia("p-05a", "A rhombus with corners at 4 and -4 on the x-axis and 3 and -3 on the y-axis", "The corners are $(\\pm4,0)$ and $(0,\\pm3)$.", 4, 3, la="4", lb="3"))
+Q2 = [(2, 0), (0, 2), (-2, 0), (0, -2)]; Q1 = [(1, 0), (0, 1), (-1, 0), (0, -1)]
+keep(plot("p-12l", "Two squares around the origin with corners on the axes at distances 2 and 1; the region between them is shaded", "The region between the two squares.", (-2.7, 2.7, -2.7, 2.7), (Q2 + Q2[:1], "key"), (Q1 + Q1[:1], "key"), fill=[Q2 + Q2[:1] + Q1[:1] + Q1[::-1]], sy=1, tags=[((2, 0), "2", -45), ((1, 0), "1", -45)]))
+Q8 = [(8, 8), (-8, 8), (-8, -8), (8, -8)]
+keep(plot("p-24s", "The square with corners (8, 8), (-8, 8), (-8, -8), (8, -8) and the lines y = x and y = -x", "The larger one of $|x|$ and $|y|$ is $8$.", (-11, 11, -11, 11), (Q8 + Q8[:1], "key"), (lambda x: x, "aux"), (lambda x: -x, "aux"), sy=1, tags=[((8, 0), "8", -45), ((0, 8), "8", 45)]))
+# ---- end of the figure pass ----
 done()

@@ -145,6 +145,48 @@ f.length(B, I, "8", side=1); f.length(B, M, "a/2", side=-1, italic=True); f.leng
 for X_, n, at in ((A, "A", 90), (B, "B", 200), (C, "C", -20), (I, "I", 0), (M, "M", -90)): f.point(X_, n, at=at)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+sn = lambda d: math.sin(math.radians(d)); cs = lambda d: math.cos(math.radians(d)); tn = lambda d: math.tan(math.radians(d))
+P = {f"~{i}": deg(75 + 30 * i) for i in range(12)}; Q = {f"m{i}": mid(P[f"~{i}"], P[f"~{(i + 1) % 12}"]) for i in range(12)}; P |= Q; P |= {"O": O}
+keep(draw("p-pumac12", "A regular 12-gon and the 12-gon of the midpoints of its sides, with the center O, a vertex A and a midpoint M", "$OM=OA\\cos15^\\circ$.", P, given="-".join(f"~{i}" for i in list(range(12)) + [0]) + " O-~1", key="-".join(f"m{i}" for i in list(range(12)) + [0]) + " O-m0", hide=" ".join(k for k in P if k not in ("O", "~1", "m0")), names={"~1": "A", "m0": "M"}, right="m0:O-~1", at={"O": -90, "~1": 105, "m0": 80}))
+n = 1 / r2
+keep(plot("r-ahsme80", "The lines L1 with slope 4n and L2 with slope n; L2 bisects the angle between the x-axis and L1", "$L_1$ makes twice the angle of $L_2$, and it is $4$ times as steep.", (-1, 3.4, -.8, 3.2), (lambda x: 4 * n * x, "key"), (lambda x: n * x, "key2"), (arcp(O, .7, 0, math.degrees(math.atan(n))), "given"), (arcp(O, .8, math.degrees(math.atan(n)), 2 * math.degrees(math.atan(n))), "given"), tags=[((1.05, 1.05 * 4 * n), "L₁", 0), ((3, 3 * n), "L₂", -60)], sy=1)); assert near(2 * math.atan(n), math.atan(4 * n))
+R = bisect(lambda r: math.asin(1 / r) + math.asin(1.5 / r) - math.asin(2 / r), 2.02, 9); assert near(math.cos(2 * math.asin(1 / R)), 17 / 32)
+P = {"O": O}; ks = []
+for i, (l, sg) in enumerate(((2, 1), (3, -1), (4, 1))): h = math.sqrt(R * R - l * l / 4) * sg; P |= {f"~a{i}": (-l / 2, h), f"~b{i}": (l / 2, h)}; ks.append(f"~a{i}-~b{i}")
+keep(draw("r-aime85", "A circle with three parallel chords of lengths 2, 3 and 4 and the radii to their ends", "The parallel chords and their central angles.", P, circ=[("O", R, g)], key=" ".join(ks), aux="~a0-O-~b0 ~a1-O-~b1 ~a2-O-~b2", names={k: "" for k in P}, lens="~a0-~b0+=2; ~a1-~b1=3; ~a2-~b2!=4"))
+sx = lambda x: abs(sn(x) + cs(x) - 1 / tn(x) - tn(x)); 
+def trap(x): c, s_, t, k = cs(x), sn(x), tn(x), 1 / tn(x); return (c + s_) - (t + k)
+def pairs(x): c, s_, t, k = cs(x), sn(x), tn(x), 1 / tn(x); return [(c + k) - (s_ + t), (c + t) - (s_ + k), (c + s_) - (t + k)]
+rts = []
+for j in range(3):
+    xs = [135.01 + i * .01 for i in range(4498)]
+    for a, b in zip(xs, xs[1:]):
+        if pairs(a)[j] * pairs(b)[j] < 0: r0 = bisect(lambda x: pairs(x)[j], a, b); rts.append((j, r0))
+good = [(j, x) for j, x in rts if near(sn(2 * x), 2 - 2 * r2, 1e-5)]; assert good, rts
+j, x = good[0]; F = {"P": cs(x), "Q": 1 / tn(x), "R": sn(x), "S": tn(x)}; pr = [("PQ", "RS"), ("PS", "RQ"), ("PR", "QS")][j]
+keep(plot("r-amc13", "Four points on the parabola y = t^2 with the two parallel chords drawn", "The four points on the parabola $y=t^2$. The two blue chords are parallel.", (-2.1, 1.3, -.2, 4), (lambda t: t * t, "given"), segs=[((F[w[0]], F[w[0]] ** 2), (F[w[1]], F[w[1]] ** 2), "key") for w in pr], pts={(F[k], F[k] ** 2): (k, 180 if F[k] < 0 else -20) for k in F}, names=("t", "y")))
+ad = 2 ** (1 / 3) - 1; ab = 1 + ad; ac = math.sqrt(1 - ad * ad); P = {"A": O, "B": (ab, 0), "C": (0, ac), "D": (ad, 0)}; P["E"] = foot(O, P["B"], P["C"]); assert near(dist(P["B"], P["E"]), 1)
+keep(draw("r-hmmt07", "Right triangle ABC with the right angle at A, D on AB with BD = CD = 1 and the altitude AE with BE = 1", "$BD=CD=BE=1$.", P, given="ABCA", key="CD AE", right="A:BC E:AB", lens="BD=1; CD=1; BE=1", ang="B:AC=β; C:DB=β", at={"D": -90}))
+t = math.degrees(math.atan(1 / math.sqrt(5))); P = {"C": O, "A": (0, 1), "D": (tn(2 * t), 0), "B": (tn(3 * t), 0)}; assert near(dist(P["A"], P["D"]), 1.5)
+keep(draw("r-ahsme98", "Right triangle ABC with the right angle at C and D on BC; angle CAD is twice angle DAB; AC to AD is 2 to 3", "$\\angle CAD=2\\theta$ and $\\angle DAB=\\theta$.", P, given="ABCA", key="AD", right="C:AB", ang="A:CD*2=2θ; A:DB=θ", at={"D": -90, "C": -120}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/a2_17.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

@@ -458,9 +458,11 @@ Choice (D).
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-b-geometry-3",
       answer: "9", prompt: "Enter $a+b+c$.",
-      solution: String.raw`Both $12$-gons are regular with the same center $O$. Each side of $A$ subtends $30^\circ$ at $O$, so the distance from $O$ to its midpoint is $\cos15^\circ$ times the distance from $O$ to a vertex. The polygons are similar, and the ratio of areas is the square of the ratio of these distances:
+      solution: String.raw`Both $12$-gons are regular with the same center $O$ ({{ref:fig:p-pumac12}}). Each side of $A$ subtends $30^\circ$ at $O$, so the distance from $O$ to its midpoint is $\cos15^\circ$ times the distance from $O$ to a vertex. The polygons are similar, and the ratio of areas is the square of the ratio of these distances:
 $$\cos^215^\circ=\frac{1+\cos30^\circ}2=\frac{2+\sqrt3}4.$$
-So $a+b+c=2+3+4=9$.`
+So $a+b+c=2+3+4=9$.
+
+{{fig:p-pumac12}}`
     },
     "p-lehigh09": {
       kind: "practice", slug: "2009-lehigh-math-contest-35",
@@ -746,7 +748,9 @@ Adding these and $8\cot8x$, everything cancels except $\cot x$. $\square$`
     "r-ahsme80": {
       kind: "practice", slug: "1980-ahsme-12",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If $L_2$ makes the angle $\theta$, then $n=\tan\theta$ and $m=\tan2\theta=\frac{2n}{1-n^2}$. If $n=0$ then $m=0$ and $L_1$ is horizontal, which is excluded. So $m=4n$ gives $\frac2{1-n^2}=4$, $n^2=\frac12$, and $mn=4n^2=2$: choice (C).`
+      solution: String.raw`If $L_2$ makes the angle $\theta$, then $n=\tan\theta$ and $m=\tan2\theta=\frac{2n}{1-n^2}$ ({{ref:fig:r-ahsme80}}). If $n=0$ then $m=0$ and $L_1$ is horizontal, which is excluded. So $m=4n$ gives $\frac2{1-n^2}=4$, $n^2=\frac12$, and $mn=4n^2=2$: choice (C).
+
+{{fig:r-ahsme80}}`
     },
     "r-aime12": {
       kind: "practice", slug: "2012-aime-ii-9",
@@ -759,9 +763,11 @@ The sum is $\frac32-\frac{19}{29}=\frac{49}{58}$, and $p+q=107$.`
       kind: "practice", slug: "1985-aime-9",
       hints: [String.raw`How is a chord's length related to the radius and half its central angle? Which identity connects the half angles of $\alpha$, $\beta$ and $\alpha+\beta$?`],
       answer: "49", prompt: "Enter the sum.",
-      solution: String.raw`Let $p=\frac\alpha2$ and $q=\frac\beta2$; they are acute with $p+q<\frac\pi2$. With $r$ the radius, $\sin p=\frac1r$, $\sin q=\frac3{2r}$ and $\sin(p+q)=\frac2r$. The sine addition formula, multiplied by $2r$, gives $4=2\cos q+3\cos p$. Square $2\cos q=4-3\cos p$:
+      solution: String.raw`Let $p=\frac\alpha2$ and $q=\frac\beta2$; they are acute with $p+q<\frac\pi2$ ({{ref:fig:r-aime85}}). With $r$ the radius, $\sin p=\frac1r$, $\sin q=\frac3{2r}$ and $\sin(p+q)=\frac2r$. The sine addition formula, multiplied by $2r$, gives $4=2\cos q+3\cos p$. Square $2\cos q=4-3\cos p$:
 $$4-\frac9{r^2}=16-24\cos p+9\left(1-\frac1{r^2}\right),$$
-so $24\cos p=21$ and $\cos p=\frac78$. Then $\cos\alpha=2\cos^2p-1=\frac{17}{32}$, and the sum is $49$.`
+so $24\cos p=21$ and $\cos p=\frac78$. Then $\cos\alpha=2\cos^2p-1=\frac{17}{32}$, and the sum is $49$.
+
+{{fig:r-aime85}}`
     },
     "r-smt24": {
       kind: "practice", slug: "2024-smt-algebra-2",
@@ -779,20 +785,24 @@ So $\tan^4\theta+\cot^4\theta=194$, hence $\left(\tan^2\theta+\cot^2\theta\right
       kind: "practice", slug: "2013-amc-12b-20",
       hints: [String.raw`On which curve do all four points lie? What is the slope of the chord between two of its points?`],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The four points lie on the parabola $y=t^2$, and a chord between $t=u$ and $t=v$ has slope $u+v$. A trapezoid has two parallel sides, so the four first coordinates split into two pairs with equal sums. Write $s=\sin x$, $c=\cos x$, $u=s+c$; for $135^\circ<x<180^\circ$, $u=\sqrt2\sin\left(x+45^\circ\right)\in(-1,0)$, and $sc=\frac{u^2-1}2$.
+      solution: String.raw`The four points lie on the parabola $y=t^2$, and a chord between $t=u$ and $t=v$ has slope $u+v$ ({{ref:fig:r-amc13}}). A trapezoid has two parallel sides, so the four first coordinates split into two pairs with equal sums. Write $s=\sin x$, $c=\cos x$, $u=s+c$; for $135^\circ<x<180^\circ$, $u=\sqrt2\sin\left(x+45^\circ\right)\in(-1,0)$, and $sc=\frac{u^2-1}2$.
 
 - $\{c,s\}$ and $\{\cot x,\tan x\}$: $u=\frac1{sc}$ gives $u^3-u-2=0$, whose real root is positive.
 - $\{c,\cot x\}$ and $\{s,\tan x\}$: $c-s=\tan x-\cot x=\frac{(s-c)(s+c)}{sc}$, so $sc=-u$, $u^2+2u-1=0$, $u=-1\pm\sqrt2$, neither in $(-1,0)$.
 - $\{c,\tan x\}$ and $\{s,\cot x\}$: $c-s=\cot x-\tan x=\frac{(c-s)(c+s)}{sc}$, so $sc=u$, $u^2-2u-1=0$, $u=1-\sqrt2$.
 
-So $\sin2x=u^2-1=2-2\sqrt2$: choice (A).`
+So $\sin2x=u^2-1=2-2\sqrt2$: choice (A).
+
+{{fig:r-amc13}}`
     },
     "r-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-geometry-9",
       answer: "2^(1/3)-1", prompt: "Enter the length.",
-      solution: String.raw`Let $\beta=\angle B$. Triangle $BDC$ is isosceles with $DB=DC=1$, so $\angle DCB=\beta$ and the exterior angle $\angle ADC=2\beta$. In the right triangle $ADC$, $AD=CD\cos2\beta=\cos2\beta$. In the right triangle $AEB$, $BE=AB\cos\beta$, so $AB=\frac1{\cos\beta}$ and $AD=\frac1{\cos\beta}-1$. With $c=\cos\beta$:
+      solution: String.raw`Let $\beta=\angle B$ ({{ref:fig:r-hmmt07}}). Triangle $BDC$ is isosceles with $DB=DC=1$, so $\angle DCB=\beta$ and the exterior angle $\angle ADC=2\beta$. In the right triangle $ADC$, $AD=CD\cos2\beta=\cos2\beta$. In the right triangle $AEB$, $BE=AB\cos\beta$, so $AB=\frac1{\cos\beta}$ and $AD=\frac1{\cos\beta}-1$. With $c=\cos\beta$:
 $$\frac1c-1=2c^2-1,\qquad c^3=\frac12.$$
-So $AD=\frac1c-1=\sqrt[3]2-1$.`
+So $AD=\frac1c-1=\sqrt[3]2-1$.
+
+{{fig:r-hmmt07}}`
     },
     "r-arml19": {
       kind: "practice", slug: "2019-arml-individual-10",
@@ -805,11 +815,13 @@ By {{ref:thm-ps}}, $\cos6^\circ\cos66^\circ=\frac12\left(\frac12+\cos72^\circ\ri
     "r-ahsme98": {
       kind: "practice", slug: "1998-ahsme-28",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $\theta=\angle DAB$, so $\angle CAD=2\theta$ and $\angle CAB=3\theta$. Then $\cos2\theta=\frac{AC}{AD}=\frac23$, so $\tan^2\theta=\frac{1-\cos2\theta}{1+\cos2\theta}=\frac15$ and $t=\tan\theta=\frac1{\sqrt5}$. By {{ref:thm-dbl}} and {{ref:thm-tri}},
+      solution: String.raw`Let $\theta=\angle DAB$, so $\angle CAD=2\theta$ and $\angle CAB=3\theta$ ({{ref:fig:r-ahsme98}}). Then $\cos2\theta=\frac{AC}{AD}=\frac23$, so $\tan^2\theta=\frac{1-\cos2\theta}{1+\cos2\theta}=\frac15$ and $t=\tan\theta=\frac1{\sqrt5}$. By {{ref:thm-dbl}} and {{ref:thm-tri}},
 $$\begin{gathered}\tan2\theta=\frac{2t}{1-t^2}=\frac{\sqrt5}2,\\\tan3\theta=\frac{3t-t^3}{1-3t^2}=\frac7{\sqrt5}.\end{gathered}$$
 With $AC=1$, $CD=\tan2\theta$ and $CB=\tan3\theta$, so
 $$\frac{CD}{BD}=\frac{\sqrt5/2}{7/\sqrt5-\sqrt5/2}=\frac{5/2}{7-5/2}=\frac59,$$
-and $m+n=14$: choice (B).`
+and $m+n=14$: choice (B).
+
+{{fig:r-ahsme98}}`
     },
     "r-amc21s": {
       kind: "practice", slug: "2021-spring-amc-12a-22",

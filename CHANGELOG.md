@@ -1,5 +1,11 @@
 # Changelog
 
+**The figure pass is finished: the visual problems of the other nine books (Claude, 2026-12-24; owner's request).**
+
+- About 240 new diagrams. Algebra I, II and III: number lines, graphs, parabolas, conics, heights and distances, the unit circle, the complex plane and linear maps. Combinatorics I, II and III and Number Theory I: boards, tilings, lattice paths, regions, graphs and colorings.
+- Each is computed from its problem's numbers, checked where its solution claims a length, an angle or an area, and looked at. No answer changed.
+- `quick.py` has two new helpers: `board` for cells, tiles, colorings and paths, and `plot` for graphs in the plane.
+
 **The figure pass: Geometry III is finished (Claude, 2026-12-24; owner's request).**
 
 - 102 new diagrams in G3.1 to G3.12, mostly for Checkpoints and for problems about similarities, radical axes, inversion and solids. The three Geometry books now have a diagram wherever there is something to see.

@@ -371,11 +371,13 @@ The bases alternate, so the inequalities flip at every second step; writing each
     "ex-amc23a": {
       kind: "example", slug: "2023-amc-12a-6",
       title: "A midpoint on the graph",
-      solution: String.raw`Let $A=(p,\log_2p)$ and $B=(q,\log_2q)$. The midpoint is $(6,2)$, so
+      solution: String.raw`Let $A=(p,\log_2p)$ and $B=(q,\log_2q)$ ({{ref:fig:ex-amc23a}}). The midpoint is $(6,2)$, so
 $$p+q=12,\qquad \log_2p+\log_2q=4.$$
 The second says $\log_2(pq)=4$, so $pq=16$. Then
 $$(p-q)^2=(p+q)^2-4pq=144-64=80,$$
-and the difference of the $x$-coordinates is $\sqrt{80}=4\sqrt5$: choice (D). Here $p$ and $q$ are the roots of $t^2-12t+16=0$, namely $6\pm2\sqrt5$, both positive, so both points exist.`
+and the difference of the $x$-coordinates is $\sqrt{80}=4\sqrt5$: choice (D). Here $p$ and $q$ are the roots of $t^2-12t+16=0$, namely $6\pm2\sqrt5$, both positive, so both points exist.
+
+{{fig:ex-amc23a}}`
     },
     "ex-amc16": {
       kind: "example", slug: "2016-amc-12a-16",
@@ -410,9 +412,11 @@ No value of $a$ or $b$ was needed, only on which side of $0$ and $1$ each one li
     "p-ahsme97": {
       kind: "practice", slug: "1997-ahsme-17",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The two points are $(k,\log_5k)$ and $(k,\log_5(k+4))$, with $k>0$. Since $k+4>k$, the second is higher ({{ref:thm-mono}}), so
+      solution: String.raw`The two points are $(k,\log_5k)$ and $(k,\log_5(k+4))$, with $k>0$ ({{ref:fig:p-ahsme97}}). Since $k+4>k$, the second is higher ({{ref:thm-mono}}), so
 $$\log_5(k+4)-\log_5k=\log_5\frac{k+4}k=\frac12,$$
-that is, $\frac{k+4}k=\sqrt5$. Then $k=\frac4{\sqrt5-1}=\sqrt5+1$, so $a=1$, $b=5$ and $a+b=6$: choice (A).`
+that is, $\frac{k+4}k=\sqrt5$. Then $k=\frac4{\sqrt5-1}=\sqrt5+1$, so $a=1$, $b=5$ and $a+b=6$: choice (A).
+
+{{fig:p-ahsme97}}`
     },
     "p-ahsme91": {
       kind: "practice", slug: "1991-ahsme-24",
@@ -618,7 +622,9 @@ The sum is $0+2+24+5991=6017$.`
     "r-amc07a": {
       kind: "practice", slug: "2007-amc-12a-23",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $A=(p,\log_ap)$ and $B=(q,2\log_aq)$. Since $AB$ is horizontal, $\log_ap=2\log_aq=\log_aq^2$, so $p=q^2$. Since $AB=6$, $|q^2-q|=6$; $q^2-q+6=0$ has no real root, so $q^2-q-6=0$, and since $q>0$ (not $-2$), $q=3$ and $p=9$. Then $C$ is directly above or below $B$, at $(3,3\log_a3)$, and $BC=|3\log_a3-2\log_a3|=|\log_a3|=6$. So $a=3^{1/6}$ or $a=3^{-1/6}$, and the listed one is $\sqrt[6]3$: choice (A).`
+      solution: String.raw`Let $A=(p,\log_ap)$ and $B=(q,2\log_aq)$ ({{ref:fig:r-amc07a}}). Since $AB$ is horizontal, $\log_ap=2\log_aq=\log_aq^2$, so $p=q^2$. Since $AB=6$, $|q^2-q|=6$; $q^2-q+6=0$ has no real root, so $q^2-q-6=0$, and since $q>0$ (not $-2$), $q=3$ and $p=9$. Then $C$ is directly above or below $B$, at $(3,3\log_a3)$, and $BC=|3\log_a3-2\log_a3|=|\log_a3|=6$. So $a=3^{1/6}$ or $a=3^{-1/6}$, and the listed one is $\sqrt[6]3$: choice (A).
+
+{{fig:r-amc07a}}`
     },
     "r-amc17b": {
       kind: "practice", slug: "2017-amc-12b-20",

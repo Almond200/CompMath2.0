@@ -334,9 +334,11 @@ The vertex form made the symmetry visible; the rest was one equation in $k$.
     "p-ahsme86": {
       kind: "practice", slug: "1986-ahsme-13",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Vertex form: $y=a(x-4)^2+2$. The point $(2,0)$ gives $4a+2=0$, so $a=-\frac12$, and
+      solution: String.raw`Vertex form: $y=a(x-4)^2+2$ ({{ref:fig:p-ahsme86}}). The point $(2,0)$ gives $4a+2=0$, so $a=-\frac12$, and
 $$y=-\tfrac12(x^2-8x+16)+2=-\tfrac12x^2+4x-6.$$
-So $abc=\left(-\frac12\right)\cdot4\cdot(-6)=12$: choice (E).`
+So $abc=\left(-\frac12\right)\cdot4\cdot(-6)=12$: choice (E).
+
+{{fig:p-ahsme86}}`
     },
     "p-lehigh04": {
       kind: "practice", slug: "2004-lehigh-math-contest-14",
@@ -346,13 +348,17 @@ So $abc=\left(-\frac12\right)\cdot4\cdot(-6)=12$: choice (E).`
     "p-amc01": {
       kind: "practice", slug: "2001-amc-12-13",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Write $f(x)=a(x-h)^2+k$. Reflecting in the line $y=k$ sends the height $y$ to $2k-y$, so the new parabola is $g(x)=2k-f(x)$. Then $a+b+c=f(1)$ and $d+e+f=g(1)=2k-f(1)$, and the sum is $2k$: choice (E).`
+      solution: String.raw`Write $f(x)=a(x-h)^2+k$ ({{ref:fig:p-amc01}}). Reflecting in the line $y=k$ sends the height $y$ to $2k-y$, so the new parabola is $g(x)=2k-f(x)$. Then $a+b+c=f(1)$ and $d+e+f=g(1)=2k-f(1)$, and the sum is $2k$: choice (E).
+
+{{fig:p-amc01}}`
     },
     "p-own-recon": {
       kind: "practice",
       problem: String.raw`A parabola $y=f(x)$ has the axis $x=2$, crosses the $x$-axis at two points $6$ units apart, and passes through $(0,-10)$. Find $f(3)$.`,
       answer: "-16", prompt: "Enter the value.",
-      solution: String.raw`The roots are symmetric about the axis and $6$ apart, so they are $2\pm3$, that is, $-1$ and $5$. In factored form $f(x)=a(x+1)(x-5)$, and $f(0)=-5a=-10$ gives $a=2$. So $f(3)=2\cdot4\cdot(-2)=-16$.`
+      solution: String.raw`The roots are symmetric about the axis and $6$ apart, so they are $2\pm3$, that is, $-1$ and $5$ ({{ref:fig:p-own-recon}}). In factored form $f(x)=a(x+1)(x-5)$, and $f(0)=-5a=-10$ gives $a=2$. So $f(3)=2\cdot4\cdot(-2)=-16$.
+
+{{fig:p-own-recon}}`
     },
     "c-compare": {
       kind: "checkpoint",
@@ -431,12 +437,16 @@ __(III).__ $g(1)=\dfrac{6m-2}{m+1}$ can be positive. For $m=1$ the equation is $
     "p-ahsme98": {
       kind: "practice", slug: "1998-ahsme-14",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The vertex $(4,-5)$ is below the axis and the graph meets the axis, so the vertex is the lowest point: $a>0$. The number $0$ lies between the roots, so $c=f(0)<0$ ({{ref:thm-loc}}, part 1). And $4=-\frac b{2a}$ gives $b=-8a<0$. Only $a$ is positive: choice (A).`
+      solution: String.raw`The vertex $(4,-5)$ is below the axis and the graph meets the axis, so the vertex is the lowest point: $a>0$ ({{ref:fig:p-ahsme98}}). The number $0$ lies between the roots, so $c=f(0)<0$ ({{ref:thm-loc}}, part 1). And $4=-\frac b{2a}$ gives $b=-8a<0$. Only $a$ is positive: choice (A).
+
+{{fig:p-ahsme98}}`
     },
     "p-amc05": {
       kind: "practice", slug: "2005-amc-12b-8",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The vertex of $y=x^2+a^2$ is $(0,a^2)$, and it lies on $y=x+a$ exactly when $a^2=a$, that is, $a=0$ or $a=1$: two values, choice (C).`
+      solution: String.raw`The vertex of $y=x^2+a^2$ is $(0,a^2)$, and it lies on $y=x+a$ exactly when $a^2=a$, that is, $a=0$ or $a=1$: two values, choice (C) ({{ref:fig:p-amc05}}).
+
+{{fig:p-amc05}}`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-40",
