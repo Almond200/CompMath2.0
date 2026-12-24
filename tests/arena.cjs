@@ -362,3 +362,21 @@ async function checkHistory() {
   console.log('Arena placement, Elo, independent subjects, options, known problems, shared activity, recommendations and backup merging passed.');
 }
 checkHistory().catch(error => { console.error(error); process.exitCode = 1; });
+
+{ // An easy start: the first five placement problems climb from 800 by results, then the usual draw takes over.
+  const easy = A.merge(null, null);
+  A.start(easy, 'mixed', 'matched', 5, true);
+  assert.equal(easy.session.easy, true);
+  assert.equal(A.PLACEMENT_SIZE, easy.session.length);
+  const pool = Array.from({length:60}, (_, i) => ({slug:'e'+i, identity:'e'+i, elo:400+i*50, subjects:['geo'], tree:['geo'], choice:false}));
+  const next = picked => A.choose(pool, new Set(picked.map(p => p.identity)), A.ratings([]), easy.session, p => p.subjects, () => 0, picked).elo;
+  const at = (elo, outcome, firstMiss) => ({identity:'x'+elo, elo, outcome, firstMiss});
+  assert.equal(next([]), 800);
+  assert.equal(next([at(800,'correct')]), 950);
+  assert.equal(next([at(800,'correct','1')]), 800);
+  assert.equal(next([at(800,'incorrect')]), 650);
+  assert.equal(next(Array.from({length:5}, () => at(800,'incorrect'))), 1750, 'the sixth problem is drawn as usual');
+  const usual = A.merge(null, null);
+  A.start(usual, 'mixed', 'matched', 5);
+  assert.equal('easy' in usual.session, false);
+}

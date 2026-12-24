@@ -599,8 +599,10 @@
   }
   // The titles of a chapter's statements and Examples come from its own file: until the book is
   // loaded, "Show sections and examples" has nothing to add and waits for it.
+  const BOOK_LEVELS = ["For the AMC 8 and the first half of the AMC 10.", "For the AMC 10 and 12 and the first AIME problems.", "For the AIME and harder contests."];
   function contentsHtml(b) {
     const units = unitsOf(b), detailed = !!progress().tocDetail;
+    const guide = units.find(c => c.matter && c.pages.some(p => p.slug === "how-to-use"));
     const read = progress().read;
     const at = continueIn(b);
     const start = at ? { href: at.href, label: `Continue with ${plain(pageLabel(at))}` }
@@ -628,6 +630,7 @@
         <h1 class="learn-h">${esc(b.title)}</h1>
         <p class="learn-note">${esc(b.subtitle || "")}</p>
         <p class="bk-stats">${b.chapters.length} chapters &middot; ${nSec} sections</p>
+        <p class="bk-level">${BOOK_LEVELS[volumeOf(b) - 1]}${guide ? ` <a href="${hashFor(b, guide, "how-to-use")}">Is this book for you?</a>` : ""}</p>
         <button type="button" class="bk-reset" data-cp-reset>Reset textbook</button>
         <a class="hp-btn bk-start" href="${start.href}">${esc(start.label)} ${kit.icon("arrow-right")}</a>
       </div></div>

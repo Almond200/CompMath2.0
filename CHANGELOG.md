@@ -1,5 +1,10 @@
 # Changelog
 
+**A way in for AMC 8 beginners (Claude, 2026-12-24; owner's request).**
+
+- *Home and Learn:* the first line of the home page names the AMC 8. Learn says which contests each volume fits and where a newcomer starts, and a book's contents page says it for that book, with a link to "Who this book is for".
+- *Arena:* before the first placement answer a reader can choose easier first problems. They start at about 800, the level of the early AMC 8, and move up or down by 150 after each result for five problems; from the sixth, placement goes on as usual. The rating is worked out the same way, from each problem's own rating. The usual start stays the default.
+
 **Ten contests on the AMC rating scale (Claude, 2026-12-24; owner's request).** Pascal, Cayley, Fermat, UKMT, Calgary Junior, Columbus State, Utah State, MBMT, BmMT and MATHCOUNTS problems were rated about 700 points too easy next to AMC problems. So Practice, mock contests and Arena mixed hard problems into easy sets.
 
 - All 6,403 ratings moved onto the scale of the AMC ratings, by one rule for each contest that keeps the order inside it. On 69 matching problems that did not set the rule, the median error fell from 720 points to 150. The method, the numbers and the way back are in [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md). This raises most of the ratings below 100 (owner approved).
