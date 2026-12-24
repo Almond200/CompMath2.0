@@ -1,5 +1,12 @@
 # Changelog
 
+**Topics a reader recommended, added to the textbooks (Claude, 2026-12-24; owner's request).**
+- Four new sections: C1.10.5 Games and winning strategies, C2.4.7 Winning and losing positions, N1.7.6 Weekdays and leap years, and N3.9.6 Complementary floor sequences (Optional).
+- Five additions inside sections: when $\sigma(n)$ is odd (N2.4.2), sums of largest odd divisors (N3.4.2), reciprocal sums over the roots (A3.3.1), integer-valued polynomials (A3.7.2) and phantom points (G3.1.5).
+- 36 archive problems and 33 items of our own, all recomputed by the verification scripts, and 11 figures. Glossaries, subject indexes, lesson links and the lesson search know the new material.
+- Fixed on the way: the closing page of C2.4 sent readers to C3.8.5 for games; they are in C3.10.5.
+- Where each topic went and why: [CR-20](curriculum/FLOW-REVIEW.md). Seven cards that no lesson taught now have one ([WRITE-LATER](curriculum/WRITE-LATER.md)).
+
 **The figure pass, G2.5, and its scripts (Claude, 2026-12-23; owner's request).**
 - 26 diagrams in G2.5, drawn and checked like those of G2.1 to G2.4. G2.6's are drafted. The pass is paused there.
 - The scripts that list the items without a figure, place new figures and show them are now in `tools/curriculum/figures/pass/`, with a guide and the draft.

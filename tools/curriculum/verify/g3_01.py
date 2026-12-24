@@ -1,5 +1,5 @@
 """Independent exact checks for the first G3 chapter. Archive letters include the value printed."""
-from sympy import Matrix, Rational as F, sqrt, pi, sin, cos, solve, symbols, simplify, acos
+from sympy import Matrix, Rational as F, sqrt, pi, sin, cos, tan, solve, symbols, simplify, acos
 from common import finish
 
 V, L = {}, {}
@@ -245,4 +245,15 @@ W=Matrix([-F(11,3),sqrt(455)/3])
 d=Matrix([-(U+W)[1],(U+W)[0]])
 assert (U-W).norm()==12 and W.norm()==8
 V["h-chords"]=simplify(4*U.dot(d)**2/length2(d))
+# CR-20: the phantom point section, in coordinates
+def meet_angles(a, b, w=1):  # apex over AB, A=(0,0), B=(w,0), with the angles a, b (degrees)
+    ta, tb = tan(pi*a/180), tan(pi*b/180); u=w*tb/(ta+tb); return Matrix([u, u*ta])
+P=meet_angles(15,15); assert all(simplify(length2(P-Matrix(q))-1)==0 for q in ([0,1],[1,1]))
+V["c-phantom"]="B"
+P=meet_angles(75,75,6); V["p-far"]=simplify(sqrt(simplify(length2(P-Matrix([6,6])))))
+R=Matrix([10,23+sqrt(23**2-100)]); X=R-Matrix([0,23]); assert all(simplify(length2(X-Matrix(q)))==529 for q in ([0,0],[20,0])) and length2(X-R)==529
+A,P=meet_angles(50,50),meet_angles(10,30)
+import math
+f=lambda z:[float(c) for c in z.evalf(30)]
+(ax,ay),(px,py)=f(A),f(P); ang=math.degrees(math.atan2(-ay,-ax)-math.atan2(py-ay,px-ax)); V["p-ten"]=round(abs(ang)); assert abs(abs(ang)-round(abs(ang)))<1e-9
 finish("geometry-3/G3.1",V,L)

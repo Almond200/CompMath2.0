@@ -169,6 +169,20 @@ One construction produced a new triangle and the other a straight line. Predict 
 
 {{item:ex-compete}}
 
+### Build the point, then check it
+
+Sometimes a point is given by conditions that are hard to use, while the conclusion would be easy to build. Turn the problem around. Build a second point that has the property you want, and show that it satisfies the given conditions. If only one point can satisfy them, the two points are the same. The second point is often called a __phantom point__, because it disappears at the end.
+
+{{item:ex-phantom}}
+
+The last step carries the logic. Without it you have proved the converse of what was asked.
+
+{{item:c-phantom}}
+
+The same idea finds the center of a circle. Do not intersect perpendicular bisectors. Guess where the center should be, build that point and check three distances.
+
+{{item:ex-lover}}
+
 ### Practice
 
 For the first two problems, write down two possible first moves and predict the next equation each would give you. Choose one, then solve. When you read the solution, check whether the other route really would have been longer.
@@ -178,6 +192,10 @@ For the first two problems, write down two possible first moves and predict the 
 {{item:p-altitude}}
 
 {{item:p-square-centers}}
+
+{{item:p-far}}
+
+{{item:p-ten}}
 
 {{item:p-exterior}}
 
@@ -288,13 +306,14 @@ At $A=120^\circ$ the enlarged angle at $A$ reaches $180^\circ$. The line $CK$ no
   close: {
     body: String.raw`### What this chapter established
 
-A directed angle lets a chord carry information past a change in point order. A parallel copies a ratio onto a different segment. A reflection can turn a foot into a midpoint, and a rotation can put three separate lengths into one triangle. In every case the requested quantity helps decide what to construct.
+A directed angle lets a chord carry information past a change in point order. A parallel copies a ratio onto a different segment. A reflection can turn a foot into a midpoint, and a rotation can put three separate lengths into one triangle. In every case the requested quantity helps decide what to construct. And if the conclusion is easy to build, you can build it, check the given conditions and show that they allow only one point.
 
 ### Signals to look for
 
 - Two right angles with the same opposite endpoints: look for the circle on that diameter, then decide whether you want an angle on a chord or a product on a secant.
 - A midpoint and an unrelated ratio: transfer one fraction to the line of the other with a parallel.
 - A sum of lengths: make it a path, and for a minimum check the order of the points where equality would occur.
+- Given angles that lead nowhere, but a simple conclusion: build the point from the conclusion and check it.
 - Several feet on one line: take that line as an axis. Two independent angle bisectors may instead give two ratios at once.
 
 ### Where this goes next
@@ -305,10 +324,65 @@ What if you know the right triangles to compare but there are too many ratios to
 
 - [[angle-chasing]] Moving an angle from one line to another, directed angles included.
 - [[power-of-a-point]] The products to use once a hidden circle is found.
+- [[phantom-point]] Building the point from its conclusion and showing that it is the given one.
 - [[rotation-trick]] A turn that joins separated lengths into one triangle.
 - [[reflect-across-the-line]] The path and midpoint consequences of a reflection.`
   },
   items: {
+    "ex-phantom": {
+      kind: "example", 
+      title: "Fifteen degrees twice",
+      problem: String.raw`The point $P$ lies inside the square $ABCD$, and $\angle PAB=\angle PBA=15^\circ$. Prove that triangle $PDC$ is equilateral.`,
+      solution: String.raw`Chasing angles from $P$ stops early: nothing is known about $PD$ or $PC$. So start from the conclusion.
+
+__Build.__ Let $Q$ be the point inside the square for which $QDC$ is equilateral, as in {{ref:fig:phantom}}.
+
+{{fig:phantom}}
+
+__Check.__ Since $DQ=DC=DA$ and $\angle ADQ=90^\circ-60^\circ=30^\circ$, the isosceles triangle $ADQ$ has $\angle DAQ=75^\circ$. So $\angle QAB=15^\circ$. By symmetry $\angle QBA=15^\circ$.
+
+__Identify.__ Inside the square only one ray from $A$ makes $15^\circ$ with $AB$, and only one ray from $B$ makes $15^\circ$ with $BA$. Both $P$ and $Q$ lie on both rays. Two different lines meet at most once, so $P=Q$, and $PDC$ is equilateral. $\square$`
+    },
+    "c-phantom": {
+      kind: "checkpoint",
+      q: String.raw`Someone builds $Q$ as in {{ref:ex-phantom}}, shows $\angle QAB=15^\circ$, and concludes $Q=P$. What is missing?`,
+      choices: [String.raw`Nothing. One angle determines the point.`, String.raw`The angle at $B$. Every point of one ray from $A$ has the correct angle at $A$.`, String.raw`A proof that $P$ exists.`, String.raw`A proof that $QD=QC$.`],
+      answer: "B",
+      solution: String.raw`The condition $\angle QAB=15^\circ$ puts $Q$ on a ray, and so many points satisfy it. Only the two conditions together fix one point. The existence of $P$ is given, and $QD=QC$ holds by construction.`
+    },
+    "ex-lover": {
+      kind: "example", slug: "2023-hmmt-november-theme-4", title: "A center without bisectors",
+      solution: String.raw`The lengths $LO=VE=RE=RL=23$ are equal. That suggests parallelograms with equal sides.
+
+__Build.__ Move $R$ by the same vector that takes $L$ to $O$ and $E$ to $V$, and call the result $X$ ({{ref:fig:lover}}).
+
+{{fig:lover}}
+
+__Check.__ $LRXO$ is a parallelogram, so $XO=RL=23$. $ERXV$ is a parallelogram, so $XV=RE=23$. And $XR=OL=23$, because $R$ was moved by that distance.
+
+So $X$ is equidistant from $R$, $O$ and $V$. Only one point has this property, the center of their circle. The radius is $23$. The length $OV=20$ was not needed.`
+    },
+    "p-far": {
+      kind: "practice", answer: "6", prompt: "Enter a number.",
+      title: "Seventy-five degrees",
+      problem: String.raw`A square $ABCD$ has side length $6$. The point $P$ is on the same side of line $AB$ as the square, and $\angle PAB=\angle PBA=75^\circ$. Find $PC$.`,
+      solution: String.raw`Build $Q$ outside the square with $QDC$ equilateral. Then $DQ=DA$ and $\angle ADQ=90^\circ+60^\circ=150^\circ$, so $\angle DAQ=15^\circ$ and $\angle QAB=75^\circ$. By symmetry $\angle QBA=75^\circ$. The two rays from $A$ and $B$ meet only once, so $P=Q$ and $PC=DC=6$.
+
+Compare this with {{ref:ex-phantom}}: the two equilateral triangles on $DC$, one on each side, give the two angles $15^\circ$ and $75^\circ$.`
+    },
+    "p-ten": {
+      kind: "practice", answer: "70", prompt: "Enter a number.",
+      title: "An angle at the apex",
+      problem: String.raw`In triangle $ABC$, $AB=AC$ and $\angle BAC=80^\circ$. The point $P$ inside the triangle satisfies $\angle PBC=10^\circ$ and $\angle PCB=30^\circ$. Find $\angle PAB$ in degrees.`,
+      hints: [String.raw`The $10^\circ$ at $B$ is the difference between $60^\circ$ and $50^\circ$.`],
+      solution: String.raw`The angles at $B$ and $C$ are $50^\circ$. Build the equilateral triangle $BCD$ on the same side as $A$, as in {{ref:fig:ten}}.
+
+{{fig:ten}}
+
+Since $AB=AC$ and $DB=DC$, line $AD$ is the axis of symmetry, so $\angle BDA=30^\circ$. Also $\angle ABD=60^\circ-50^\circ=10^\circ$. Compare triangles $ABD$ and $PBC$: $BD=BC$, the angles at $B$ are both $10^\circ$, and the angles at $D$ and $C$ are both $30^\circ$. So they are congruent, and $BA=BP$.
+
+Now $\angle ABP=50^\circ-10^\circ=40^\circ$. In the isosceles triangle $ABP$ the angle at $A$ is $\frac{180^\circ-40^\circ}2=70^\circ$.`
+    },
     "open": {
       kind: "checkpoint",
       q: String.raw`Which segment is a diameter of a circle guaranteed to go through both feet?`,

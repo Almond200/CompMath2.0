@@ -262,4 +262,16 @@ assert str(one(LIVE["2018-amc-12b-17"])).strip('"') == "A" and V["e-amc18"] == 7
 V["e-amc18"] = "A"
 assert (V["e-open"], V["c-open"], V["e-euclid"], V["e-farey"], V["e-maxrem"], V["e-transient"]) == (24, 22, 204, 21, 32, 16)
 
+# CR-20, Beatty's theorem: exact floors with integer square roots
+r2, r3 = [isqrt(2 * n * n) for n in range(1, 20001)], [isqrt(3 * n * n) for n in range(1, 2001)]
+assert sorted(r2[:10000] + [2 * n + isqrt(2 * n * n) for n in range(1, 4200)])[:14000] == list(range(1, 14001))
+assert [x for x in range(1, 1000) if x not in set(r2)][99] == 341
+V["c-ratbeatty"] = "B"; assert sorted([3 * n // 2 for n in range(1, 5)] + [3, 6]) == [1, 3, 3, 4, 6, 6]
+V["p-root3"] = 1000 - sum(x <= 1000 for x in r3)
+gold = lambda n: (n + isqrt(5 * n * n)) // 2
+V["p-golden"] = next(n for n in range(1, 3000) if 2026 in (gold(n), gold(n) + n)); assert gold(774) == 1252
+import sympy as _sp
+_a = _sp.Symbol("a", positive=True); V["p-partner"] = _sp.solve(1 / _a + 1 / (_a + 3) - 1, _a)[0]
+_d = Decimal(13).sqrt() / 2 - Decimal(1) / 2
+assert sorted([int(n * _d) for n in range(1, 2000)] + [int(n * (_d + 3)) for n in range(1, 700)])[:2500] == list(range(1, 2501))
 finish("number-theory-3/N3.9", V, LETTER)

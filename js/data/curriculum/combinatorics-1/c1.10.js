@@ -17,7 +17,7 @@ Your friend thinks for a moment and says: "Ben, Ana, Cleo. Ana is not first, and
 
 Is it solved? The order fits both hints, that is true. But to be sure, we must also know that no other order fits. {{ref:fig:orders}} shows all six orders. Go through them before you read on.
 
-In this chapter we are not asked how many ways there are to do something. We get a few statements and find out what must be true. There are always two parts: we show an example that fits, and we show that nothing else can happen. The second part is the harder one.
+In this chapter we are not asked how many ways there are to do something. We get a few statements and find out what must be true. There are always two parts: we show an example that fits, and we show that nothing else can happen. The second part is the harder one. At the end of the chapter we use the same care for games: who can always win, whatever the other player does?
 
 {{item:c-open}}
 
@@ -297,6 +297,65 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 {{item:f-96a}}
 
 {{item:f-11b}}`
+    },
+    "C1.10.5": {
+      body: String.raw`Two players share a pile of $10$ stones. They take turns, and in each turn a player removes $1$, $2$ or $3$ stones. Whoever takes the last stone wins. Would you like to go first?
+
+Play it with coins before you read on. You will see that a lucky game proves nothing: maybe the other player made a mistake. We want a plan that has an answer to __every__ move of the opponent. Such a plan is called a __winning strategy__.
+
+### Start at the end
+
+If there are $1$, $2$ or $3$ stones and it is your turn, you take them all and win. With $4$ stones you are in trouble. You must leave $3$, $2$ or $1$, and the opponent takes the rest. So we want to leave exactly $4$ stones for the opponent. From $5$, $6$ or $7$ stones we can do that. From $8$ we cannot: we must leave $7$, $6$ or $5$, and then the opponent leaves $4$.
+
+{{fig:stones}}
+
+The bad numbers in {{ref:fig:stones}} are $4$, $8$ and $12$, the multiples of $4$. With $10$ stones you go first and take $2$. Then $8$ are left. If the opponent takes $1$, you take $3$; if $2$, you take $2$; if $3$, you take $1$. In every case the two turns together remove $4$ stones.
+
+:::theorem thm-leave | Leaving a multiple | the rule of leaving a multiple
+Two players take turns, and each turn removes at least $1$ and at most $k$ stones from a pile. Whoever takes the last stone wins. If the number of stones is a multiple of $k+1$, the second player has a winning strategy. Otherwise the first player has one.
+:::
+
+__Proof.__ Let the number of stones be a multiple of $k+1$. If the first player takes $x$ stones, the second player takes $k+1-x$. This is allowed, because it is also a number from $1$ to $k$. The two turns remove $k+1$ stones, so a multiple of $k+1$ is left again. This goes on until no stone is left, and the second player took the last one.
+
+If the number is not a multiple of $k+1$, the first player removes the remainder on division by $k+1$. It is a number from $1$ to $k$. Now a multiple of $k+1$ is left, and the first player continues like the second player in the first case. $\square$
+
+{{item:c-24}}
+
+The same idea works in other games: find the positions that are bad for the player whose turn it is, beginning at the end, and then always leave such a position.
+
+{{item:ex-cal07}}
+
+### Copy the opponent
+
+Now there are two piles with $7$ stones each. In each turn a player chooses one pile and removes as many stones from it as he or she likes, at least one. Whoever takes the last stone wins.
+
+Here the second player only has to copy. If the first player takes $3$ stones from one pile, the second takes $3$ from the other, as in {{ref:fig:copy}}. After each copy the piles are equal again.
+
+{{fig:copy}}
+
+If the piles are different, the first player makes them equal and then copies.
+
+A copy works for two reasons. The position has two halves that look the same. And a move in one half does not change the other half, so the copied move is always possible. Check both before you trust the plan.
+
+{{item:ex-20b}}
+
+{{item:c-board}}
+
+### Practice
+
+{{item:g-50}}
+
+{{item:g-hund}}
+
+{{item:g-last}}
+
+{{item:g-piles}}
+
+{{item:g-bar}}
+
+{{item:g-12l}}
+
+{{item:g-coins}}`
     }
   },
   close: {
@@ -309,6 +368,7 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 - If nothing is forced, we branch: few cases, no overlap, none missing, each followed to the end.
 - One solution shows that it is possible. Only a complete case list shows that it is the only one. Two solutions disprove uniqueness.
 - In a $3\times3$ magic square the center is a third of the sum ({{ref:thm-center}}).
+- In a game we start at the end, find the positions that are bad for the player whose turn it is, and always leave such a position ({{ref:thm-leave}}). If a position has two equal halves, we can copy.
 
 ### Signals to look for
 
@@ -317,6 +377,7 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 - Statements that contradict each other: at most one is true.
 - All rows or all columns together contain each number once: add up.
 - "Must be true": look for a second solution in which it is false.
+- "Who can always win?": look at the smallest positions first, or look for a symmetry.
 
 ### Common mistakes
 
@@ -325,10 +386,11 @@ __Proof.__ Look at the four lines through the center in {{ref:fig:center}}: the 
 - Checking only the statement that led to an assumption.
 - Believing that "false" for "all" means "none".
 - A branch with a missing case.
+- Planning a game with only one answer of the opponent in mind.
 
 ### Where this goes next
 
-This is the last chapter of the book. The Review mixes problems from all ten chapters. Volume II begins with longer lists and casework (Chapter C2.1). The same careful reasoning returns in Chapter C2.4, where the pigeonhole principle grows into extremal arguments, invariants, bounds and constructions, and in Chapter C2.12, which asks for proofs and counterexamples. Random processes that can go on forever follow in Chapter C2.10.
+This is the last chapter of the book. The Review mixes problems from all ten chapters. Volume II begins with longer lists and casework (Chapter C2.1). The same careful reasoning returns in Chapter C2.4, where the pigeonhole principle grows into extremal arguments, invariants, bounds and constructions, and where we work out games whose positions follow no simple rule. It also returns in Chapter C2.12, which asks for proofs and counterexamples. Random processes that can go on forever follow in Chapter C2.10.
 
 ### Reference cards
 
@@ -337,9 +399,98 @@ This is the last chapter of the book. The Review mixes problems from all ten cha
 - [[truth-tellers-logic]] Truth-tellers and liars, with every statement checked in every case.
 - [[forced-entries]] The places that the rules leave only one option for, filled one at a time.
 - [[casework-method]] A branch into a few cases, none missing and none overlapping, each followed to the end.
+- [[strategy-stealing]] Strategies that copy the opponent's move in a symmetric position.
 - [[magic-squares]] The magic sum and the center of a $3\times3$ magic square.`
   },
   items: {
+    "c-24": {
+      kind: "checkpoint",
+      q: String.raw`A pile has $24$ stones. Each turn removes $1$, $2$, $3$ or $4$ stones, and whoever takes the last stone wins. What should the first player do?`,
+      choices: [String.raw`Nothing helps: the second player can always win.`, String.raw`Take $1$ stone.`, String.raw`Take $4$ stones.`, String.raw`Any first move is good.`],
+      answer: "C",
+      solution: String.raw`Here $k=4$, so we want to leave a multiple of $5$. Taking $4$ stones leaves $20$. If you chose the first answer, you probably looked for multiples of $4$. The important number is one more than the largest move, because it is the sum of a move and its answer.`
+    },
+    "ex-cal07": {
+      kind: "example", slug: "2007-calgary-junior-math-contest-4",
+      title: "Working back from the goal",
+      solution: String.raw`We start at the goal. From a number $m<2007$ a player can choose $2007$ exactly when $2m\ge2007$, so when $m\ge1004$. The numbers from $1004$ to $2006$ are therefore bad choices: the other player answers with $2007$.
+
+What about $1003$? After it Aris must choose a number from $1004$ to $2006$, and each of these is a bad choice. Then Aesha takes $2007$. So $1003$ wins, and every larger number loses. The largest number she could choose is $1003$.`
+    },
+    "ex-20b": {
+      kind: "example", slug: "2020-amc-10b-16",
+      title: "Take the middle, then copy",
+      solution: String.raw`The interval looks the same from both ends, so we think of copying. The copy of a number $x$ is $n-x$, on the other side of the middle. Only the middle $\frac n2$ is its own copy.
+
+So Bela chooses $\frac n2$ first. After that he answers every $x$ of Jenn with $n-x$. Is this always allowed? Before Jenn's move the chosen numbers lie symmetrically. She is more than $1$ away from all of them, so $n-x$ is more than $1$ away from all of them, too. And $x$ itself? It is more than $1$ away from the middle, so the distance between $x$ and $n-x$ is more than $2$.
+
+Bela can always answer, and the game must end because there is only room for finitely many numbers. So Jenn is the first who cannot move. Bela always wins, choice (A).
+
+Without the first move to the middle the plan fails: Jenn could choose a number so close to the middle that its copy is forbidden.`
+    },
+    "c-board": {
+      kind: "checkpoint",
+      q: String.raw`Two players take turns placing dominoes on a board. Each domino covers two free neighboring squares, and whoever cannot place one loses. The second player wants to copy each move, turned by $180^\circ$ about the center of the board. On which board does this always work?`,
+      choices: [String.raw`$8\times8$`, String.raw`$5\times6$`, String.raw`$1\times6$`, String.raw`On all three`],
+      answer: "A",
+      solution: String.raw`The copy fails only if a domino is its own copy, or overlaps it. This happens when the center of the board is the middle of the domino. On the $8\times8$ board the center is a corner of four squares, and no domino has its middle there. On the $5\times6$ and the $1\times6$ board the center is in the middle of the side between two squares. The first player can cover these two squares, and then it is the __first__ player who copies.`
+    },
+    "g-50": {
+      kind: "practice", answer: "1", prompt: "Enter a number.",
+      title: "Fifty stones",
+      problem: String.raw`A pile has $50$ stones. Two players take turns removing from $1$ to $6$ stones. Whoever takes the last stone wins. How many stones should the first player take in the first turn?`,
+      solution: String.raw`We leave multiples of $7$. Since $50=7\cdot7+1$, the first player takes $1$ stone and leaves $49$. After that every move $x$ is answered with $7-x$.`
+    },
+    "g-hund": {
+      kind: "practice", answer: "1", prompt: "Enter a number.",
+      title: "The race to one hundred",
+      problem: String.raw`Two players count up to $100$. The first player says a number from $1$ to $10$. After that each player adds a number from $1$ to $10$ to the last number and says the result. Whoever says $100$ wins. With which number should the first player begin?`,
+      solution: String.raw`An addition and its answer can always have the sum $11$. So from $100$ we go back in steps of $11$: we want to say $89,78,67,\dots$, and $100=9\cdot11+1$, so the list ends with $12$ and $1$. The first player says $1$. In the other form of the game this means: there are $100$ stones, and the first player leaves $99$, a multiple of $11$.`
+    },
+    "g-last": {
+      kind: "practice", answer: "1", prompt: "Enter a number.",
+      title: "The last stone loses",
+      problem: String.raw`A pile has $30$ stones. Each turn removes $1$, $2$ or $3$ stones. This time whoever takes the last stone __loses__. How many stones should the first player take in the first turn?`,
+      solution: String.raw`We start at the end again. Now $1$ stone is bad for the player whose turn it is. From $2$, $3$ or $4$ stones we can leave $1$. With $5$ we must leave $4$, $3$ or $2$, so $5$ is bad. The bad numbers are $1,5,9,\dots$, one more than a multiple of $4$. Since $29=4\cdot7+1$, the first player takes $1$ stone. The step is still $4$, but the end of the list is different.`
+    },
+    "g-piles": {
+      kind: "practice", answer: "7", prompt: "Enter a number.",
+      title: "Two different piles",
+      problem: String.raw`There are two piles, one with $12$ and one with $19$ stones. In each turn a player removes at least one stone from one of the piles, as many as he or she likes. Whoever takes the last stone wins. How many stones should the first player remove from the larger pile?`,
+      solution: String.raw`The first player makes the piles equal and removes $19-12=7$ stones. Then every move can be copied in the other pile. After each copy the piles are equal, so the opponent never takes the last stone.`
+    },
+    "g-bar": {
+      kind: "practice", answer: "23", prompt: "Enter a number.",
+      title: "A game without a strategy",
+      problem: String.raw`A bar of chocolate has $4\times6$ small squares. Two players take turns. In each turn a player takes one piece and breaks it along a line into two pieces. The game ends when only single squares are left. How many turns does the game have?`,
+      solution: String.raw`Each break turns one piece into two, so the number of pieces grows by exactly $1$. At the beginning there is $1$ piece, at the end there are $24$. So there are always $23$ turns, whatever the players do. The number is odd, and the first player always makes the last break. Before we look for a strategy, we should check if the players have any influence at all.`
+    },
+    "g-12l": {
+      kind: "practice", slug: "2012-lehigh-math-contest-11", answer: "10", prompt: "Enter a number.",
+      hints: [String.raw`How many numbers can you handle with one guess? And with two?`],
+      solution: String.raw`We must be prepared for the worst answer each time, as if an opponent chose it. With one guess we can handle $1$ number. With two guesses we can handle $3$ numbers: we guess the middle one, and one number is left on each side. In general, if $g$ guesses handle $M$ numbers, then $g+1$ guesses handle $M+1+M$, but not more. So we get $1,3,7,15,\dots,511,1023$. Nine guesses are enough for only $511$ numbers and ten for $1023$. So for $1000$ numbers we need $10$ guesses.`
+    },
+    "g-coins": {
+      kind: "practice", proof: true,
+      title: "Coins on a round table",
+      problem: String.raw`Two players take turns placing equal round coins on a round table. The coins may not overlap and may not stick out over the edge. Whoever cannot place a coin loses. The table is large enough for at least one coin. Prove that the first player has a winning strategy.`,
+      hints: [String.raw`Which place on the table has no partner?`],
+      solution: String.raw`The first player puts the first coin exactly in the center. After that the first player copies: if the opponent places a coin with the middle $P$, the next coin goes to the point $P'$ on the opposite side of the center, at the same distance, as in {{ref:fig:coins}}.
+
+{{fig:coins}}
+
+This is always possible. Before the opponent's move the coins lie symmetrically about the center. The new coin at $P$ does not overlap any of them, so the copy at $P'$ does not overlap any of them. The two coins at $P$ and $P'$ do not overlap each other either, because the coin in the center lies between them: $P$ and $P'$ are at least one diameter away from the center, on opposite sides.
+
+So the first player can always answer. There is only room for finitely many coins, so the game ends, and it ends when the opponent cannot move. $\square$`
+    },
+    "r-rook": {
+      kind: "practice", answer: "2", prompt: "Enter a number.",
+      title: "A rook on its way",
+      problem: String.raw`A rook stands on an $8\times8$ board, in the third column from the left and in the bottom row, as in {{ref:fig:rook}}. Two players take turns moving it. A move goes any number of squares to the right or any number of squares up, at least one. Whoever moves the rook to the top right corner wins. The first player has a winning strategy that begins with a move up. How many squares does the rook go?
+
+{{fig:rook}}`,
+      solution: String.raw`The rook still has to go $5$ squares to the right and $7$ squares up. A move makes one of these two numbers smaller. So this is a game with two piles of $5$ and $7$ stones, and whoever makes both zero wins. The first player makes them equal and goes $2$ squares up. Then the rook stands on the diagonal that leads to the corner. Each move of the opponent leaves the diagonal, and the first player returns to it.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`How many of the six orders fit both hints?`,
@@ -993,6 +1144,6 @@ The center has the remainder $0$. So $h\equiv-a$, $g\equiv-b$, and from the rows
 So $N=1+16\cdot64+8\cdot256=3073$, and the last two digits are $73$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-99", "r-17", "r-53", "r-85", "r-26", "r-o1", "r-claim", "r-o2", "r-01", "r-01l", "r-87", "r-20"] },
+  review: { title: "Review Problems", items: ["r-99", "r-17", "r-53", "r-85", "r-26", "r-o1", "r-claim", "r-o2", "r-01", "r-rook", "r-01l", "r-87", "r-20"] },
   challenge: { title: "Challenge Problems", items: ["ch-18p", "ch-26", "ch-17", "ch-25", "ch-22f", "ch-22", "ch-75", "ch-18", "ch-12", "ch-12u", "ch-25a", "ch-21", "ch-97", "ch-67", "ch-04", "ch-98", "ch-89"] }
 };

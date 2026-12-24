@@ -92,6 +92,20 @@ The power sum $1^k+2^k+\cdots+n^k$ equals a polynomial $P_k(n)$, and $P_k(x)-P_k
 
 {{item:c-step}}
 
+### Integer values without integer coefficients
+
+The polynomials $\binom xk$ take integer values at all integers, although their coefficients are fractions. In Section A2.6.3 you saw which quadratics do this. The binomial basis settles every degree at once.
+
+:::theorem intvalued | Integer-valued polynomials | ; integer-valued polynomial
+Let $P$ have degree $d$. If $P$ takes integer values at $d+1$ consecutive integers, then it takes integer values at every integer. In that case $d!$ times the leading coefficient of $P$ is an integer.
+:::
+
+__Proof.__ Shift $x$ so that the consecutive integers are $0,1,\ldots,d$. By {{ref:antidiff}}, $P(x)=\sum_{k=0}^dc_k\binom xk$, where the $c_k$ come from the values $P(0),\ldots,P(d)$ by subtraction, so they are integers. For an integer $n$ each $\binom nk$ is an integer. For $n\ge0$ it counts subsets, and for negative $n=-m$ it is $\binom{-m}k=(-1)^k\binom{m+k-1}k$. So $P(n)$ is an integer. The leading coefficient is $\frac{c_d}{d!}$, and the shift does not change it. $\square$
+
+"Consecutive" cannot be dropped. The polynomial $\frac{x^2}4$ is an integer at $0$, $2$ and $4$, but not at $1$.
+
+{{item:e-intval}}
+
 ### Practice
 
 {{item:p-ahsme84}}
@@ -99,6 +113,10 @@ The power sum $1^k+2^k+\cdots+n^k$ equals a polynomial $P_k(n)$, and $P_k(x)-P_k
 {{item:p-ahsme72}}
 
 {{item:p-own-binom}}
+
+{{item:p-intneg}}
+
+{{item:p-intc}}
 
 {{item:p-smt19}}
 
@@ -233,7 +251,7 @@ As $n$ grows, the partial products decrease to $\frac12$, and the error is exact
 
 - __Summation by parts.__ A weighted sum can be computed from running totals; only differences of neighboring weights appear, with a boundary term at each end ({{ref:parts}}).
 - __Differences.__ A sum telescopes once each term is a difference of neighbors or near neighbors; factorials and arctangents have their own differences.
-- __The binomial basis.__ A polynomial written through $\binom xk$ sums at once, with coefficients read from the difference table ({{ref:antidiff}}); antidifferences are unique up to a constant, and identities between polynomials extend beyond the integers.
+- __The binomial basis.__ A polynomial written through $\binom xk$ sums at once, with coefficients read from the difference table ({{ref:antidiff}}); antidifferences are unique up to a constant, and identities between polynomials extend beyond the integers. Integer values at $d+1$ consecutive integers make a polynomial of degree $d$ integer-valued ({{ref:intvalued}}).
 - __Inversion.__ Reversing the double sum inverts a binomial transform; only the diagonal survives ({{ref:invert}}).
 - __Geometric weights.__ Shift and subtract, keeping the tail; a polynomial times $r^n$ with $\lvert r\rvert<1$ tends to $0$ ({{ref:decay}}).
 - __Filters.__ Evaluations at $\pm1$ separate even and odd indices; cube roots of unity separate three classes ({{ref:filter}}).
@@ -244,6 +262,7 @@ As $n$ grows, the partial products decrease to $\frac12$, and the error is exact
 - A weight times a difference: sum by parts.
 - A rational term: partial fractions, possibly with a gap of two.
 - A polynomial summand: the difference table.
+- A polynomial with fractional coefficients and integer values: write it through $\binom xk$.
 - A double sum: reverse the order, or group by a product.
 - $\binom nk$ with $k$ restricted modulo $2$ or $3$: evaluate at roots of unity.
 - A product of $1+x^{2^k}$: multiply by $1-x$.
@@ -257,9 +276,32 @@ Chapter A3.8 sums trigonometric functions, where products of sines telescope thr
 - [[telescoping]] Writing a term as a difference of neighbors.
 - [[geometric-series]] Finite and infinite geometric sums.
 - [[arithmetico-geometric]] Shift and subtract for $\sum k\,r^k$.
+- [[integer-valued-polynomials]] Integer combinations of $\binom xk$.
 - [[roots-of-unity-filter]] Selecting terms by residue class.
 - [[power-sums]] Sums of powers as polynomials.` },
   items: {
+    "e-intval": {
+      kind: "example", 
+      title: "Three values and what they allow",
+      problem: String.raw`A quadratic polynomial $P$ has $P(0)=2$, $P(1)=5$ and $P(2)=11$. Find $P(-1)$ and the leading coefficient of $P$. Is there a cubic polynomial with integer values at all integers and leading coefficient $\frac14$?`,
+      solution: String.raw`The left edge of the difference table is $2,3,3$, so $P(x)=2+3x+3\binom x2$. Since $\binom{-1}2=\frac{(-1)(-2)}2=1$, we get $P(-1)=2-3+3=2$. The leading coefficient is $\frac32$. It is not an integer, but $2!\cdot\frac32=3$ is.
+
+For a cubic the theorem asks that $3!$ times the leading coefficient be an integer. Here $6\cdot\frac14=\frac32$, so there is no such cubic.`
+    },
+    "p-intneg": {
+      kind: "practice", answer: "-2", prompt: "Enter a number.",
+      title: "Backward from the table",
+      problem: String.raw`A polynomial $P$ of degree $3$ has $P(0)=1$, $P(1)=2$, $P(2)=4$ and $P(3)=8$. Find $P(-2)$.`,
+      solution: String.raw`The differences on the left edge are $1,1,1,1$, so $P(x)=1+x+\binom x2+\binom x3$. Now $\binom{-2}2=\frac{(-2)(-3)}2=3$ and $\binom{-2}3=\frac{(-2)(-3)(-4)}6=-4$. So $P(-2)=1-2+3-4=-2$. The values continue as powers of $2$ in neither direction.`
+    },
+    "p-intc": {
+      kind: "practice", answer: "16", prompt: "Enter a number.",
+      title: "One condition is enough",
+      problem: String.raw`For how many integers $c$ with $1\le c\le100$ is $\dfrac{x^3+cx}6$ an integer for every integer $x$?`,
+      solution: String.raw`By {{ref:intvalued}} it is enough to test four consecutive integers, and $-1,0,1,2$ are convenient. At $0$ the value is $0$, and at $\pm1$ it is $\pm\frac{c+1}6$. So $c+1$ must be a multiple of $6$. Then at $2$ the value $\frac{8+2c}6=1+\frac{2(c+1)}6$ is an integer as well.
+
+So $c=5,11,\ldots,95$, which are $16$ values. Indeed $\frac{x^3-x}6=\binom{x+1}3$, and $c$ may differ from $-1$ by a multiple of $6$.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`The running totals are $S_k=k^2$ for $k=0,1,\ldots,10$. Using only them, find $\sum_{k=1}^{10}k\,a_k$.`,

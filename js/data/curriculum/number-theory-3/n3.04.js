@@ -131,7 +131,25 @@ That is {{ref:swap}} again, one row at a time.
 
 Multiplying $d$ by $n/d$ over all $\tau(n)$ divisors $d$ gives $n^{\tau(n)}$, and it counts every divisor twice, once as $d$ and once as $n/d$. So the product of the divisors is $n^{\tau(n)/2}$. A condition on a product of divisors is therefore a condition on $\tau(n)$.
 
+### The largest odd divisor
+
+Not every sum of a divisor function needs an exchange. Let $u(n)$ be the largest odd divisor of $n$ and $S(N)=u(1)+u(2)+\dots+u(N)$. For odd $n$, $u(n)=n$. For even $n$, $u(n)=u\left(\frac n2\right)$. So the even terms of a sum are a shorter sum of the same kind.
+
+:::theorem oddpart | Sums of largest odd divisors
+For $n\ge1$, $\;S(2n)=n^2+S(n)$. If $N$ is odd, $S(N)=N+S(N-1)$.
+:::
+
+__Proof.__ The odd numbers up to $2n$ contribute $1+3+\dots+(2n-1)=n^2$. The even numbers $2,4,\dots,2n$ contribute $u(1)+u(2)+\dots+u(n)=S(n)$. The second formula splits off the last term. $\square$
+
+{{item:e-odd32}}
+
+The same split works for the largest divisor that is not divisible by a given prime $p$: the numbers that $p$ does not divide contribute themselves, and the multiples of $p$ repeat the sum up to $\lfloor N/p\rfloor$.
+
 ### Practice
+
+{{item:p-odd100}}
+
+{{item:p-three27}}
 
 {{item:p-lehigh25}}
 
@@ -296,7 +314,7 @@ A ratio such as $\tau(n)/n^c$ is a product over the primes of $n$ of the factors
 - A divisor sum of a multiplicative function is a product over the primes, and it is inverted at prime powers by $f\left(p^e\right)=F\left(p^e\right)-F\left(p^{e-1}\right)$ ({{ref:prodform}}).
 - A condition checked prime by prime turns a count of divisors into a product. A residue condition couples the primes; list the residues of the prime powers and count the products, settling the primes that divide the modulus first.
 - $\sum_{n\le N}\sum_{d\mid n}g(d)=\sum_{d\le N}g(d)\lfloor N/d\rfloor$, in both directions ({{ref:swap}}).
-- The lattice points under $ab=N$ lie in the strip $a\le s$ or the strip $b\le s$, which overlap in an $s\times s$ square ({{ref:hyper}}). The quotients $\lfloor N/d\rfloor$ take $2s-1$ or $2s$ values.
+- The lattice points under $ab=N$ lie in the strip $a\le s$ or the strip $b\le s$, which overlap in an $s\times s$ square ({{ref:hyper}}). A sum of largest odd divisors reduces to half its length ({{ref:oddpart}}). The quotients $\lfloor N/d\rfloor$ take $2s-1$ or $2s$ values.
 - Sorting pairs by their gcd gives $M^2=\sum_gC\left(\lfloor M/g\rfloor\right)$ ({{ref:gcdclass}}), and $\sum_{k\le n}h(\gcd(k,n))=\sum_{d\mid n}h(d)\varphi(n/d)$.
 - Möbius inversion recovers $f$ from $F=\sum_{d\mid n}f(d)$ with no multiplicativity assumed ({{ref:mobius}}), and $C(M)=\sum_d\mu(d)\lfloor M/d\rfloor^2$. The divisor-sum square root of $1$ is $\binom{2e}e/4^e$ at $p^e$ ({{ref:root}}).
 - The least $n$ with $\tau(n)=k$ uses the first primes with weakly decreasing exponents ({{ref:least}}); a residue condition can break this.
@@ -325,6 +343,38 @@ Chapter N3.5 counts solutions of quadratic congruences, which are multiplicative
 - [[mobius-inversion]] The Möbius function and inversion.`
   },
   items: {
+    "e-odd32": {
+      kind: "example", 
+      title: "Halving to the end",
+      problem: String.raw`Find the sum of the largest odd divisors of $1,2,\dots,32$.`,
+      solution: String.raw`Apply {{ref:oddpart}} five times:
+$$\begin{aligned}S(32)&=16^2+S(16)\\&=16^2+8^2+4^2+2^2+1^2+S(1)\\&=256+64+16+4+1+1=342.\end{aligned}$$
+The last $1$ is easy to lose. It is $S(1)$, the contribution of $32$ itself, whose largest odd divisor is $1$.
+
+In general $S\left(2^k\right)=\frac{4^k-1}3+1=\frac{4^k+2}3$. For large $N$ the sum is close to $\frac{N^2}3$.`
+    },
+    "p-odd100": {
+      kind: "practice", answer: "3344", prompt: "Enter a number.",
+      title: "Up to one hundred",
+      problem: String.raw`Find the sum of the largest odd divisors of $1,2,\dots,100$.`,
+      solution: String.raw`By {{ref:oddpart}},
+$$\begin{aligned}S(100)&=50^2+S(50),\\S(50)&=25^2+S(25),\\S(25)&=25+S(24)=25+12^2+S(12),\\S(12)&=6^2+3^2+S(3).\end{aligned}$$
+And $S(3)=1+1+3=5$. So $S(12)=50$, $S(25)=219$, $S(50)=844$ and $S(100)=3344$.`
+    },
+    "p-three27": {
+      kind: "practice", answer: "274", prompt: "Enter a number.",
+      title: "Without the factor three",
+      problem: String.raw`For each $n$ let $t(n)$ be the largest divisor of $n$ that is not divisible by $3$. Find $t(1)+t(2)+\dots+t(27)$.`,
+      solution: String.raw`Let $T(N)$ be the sum up to $N$. The numbers up to $3m$ that are not divisible by $3$ have the sum $\frac{3m(3m+1)}2-3\cdot\frac{m(m+1)}2=3m^2$. The multiples of $3$ contribute $T(m)$. So $T(3m)=3m^2+T(m)$, and
+$$\begin{aligned}T(27)&=3\cdot81+3\cdot9+3\cdot1+T(1)\\&=243+27+3+1=274.\end{aligned}$$`
+    },
+    "r-odd63": {
+      kind: "practice", answer: "1365", prompt: "Enter a number.",
+      title: "A sum of odd parts",
+      problem: String.raw`Every positive integer $n$ is $2^a\cdot b$ with $b$ odd in exactly one way. Find the sum of the numbers $b$ for $n=1,2,\dots,63$.`,
+      solution: String.raw`The number $b$ is the largest odd divisor of $n$. The odd $n$ contribute $1+3+\dots+63=32^2$. The even $n=2m$ with $m\le31$ contribute the same sum up to $31$, and there the odd numbers give $16^2$. Continuing,
+$$32^2+16^2+8^2+4^2+2^2+1^2=\frac{4^6-1}3=1365.$$`
+    },
     "e-open": {
       kind: "example",
       slug: "2025-hmmt-february-algebra-and-number-theory-1",
@@ -982,6 +1032,6 @@ __Gcd classes.__ $(A,B)=(ka,kb)$ runs over every pair of positive integers exact
 __Pairs on the plane.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\frac{300-3B}2\right\rfloor$ values of $A$. For $B=2t$, $t\le49$: $150-3t$, total $7350-3675=3675$. For $B=2t-1$, $t\le50$: $151-3t$, total $7550-3825=3725$. The answer is $\boxed{7400}$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-cop", "r-lcm", "r-armlloc", "r-aime25", "r-amc16", "r-aime19ii", "r-aime19i", "r-aime26", "r-aime16"] },
+  review: { title: "Review Problems", items: ["r-cop", "r-lcm", "r-odd63", "r-armlloc", "r-aime25", "r-amc16", "r-aime19ii", "r-aime19i", "r-aime26", "r-aime16"] },
   challenge: { title: "Challenge Problems", items: ["h-duke12", "h-cmimc19", "h-pumac25", "h-cmimc18", "h-aime06", "h-cmimc16", "h-hmmt23"] }
 };

@@ -28,7 +28,7 @@ The solutions also teach a habit: an example is not a proof. If a pattern holds 
 - __Divisibility and primes__ (Chapters N1.1 and N1.2): what "divides" means, and the unique factorization.
 - __Common divisors and exponents__ (Chapters N1.3 and N1.4): gcd, lcm, the Euclidean algorithm, and counting divisors.
 - __How numbers are written__ (Chapters N1.5 and N1.6): digits, other bases, decimals, the whole part, and rational and irrational numbers.
-- __Remainders and equations__ (Chapters N1.7 and N1.8): congruences, and equations that only integers may solve.
+- __Remainders and equations__ (Chapters N1.7 and N1.8): congruences, the calendar, and equations that only integers may solve.
 - __Choosing the method__ (Chapter N1.9): mixed problems without a label.
 
 ### The problems
@@ -262,6 +262,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Integer", def: String.raw`A whole number: positive, negative or $0$.`, at: "N1.1.1" },
     { term: "Inverse", def: String.raw`A number whose product with $a$ is congruent to $1$ modulo $m$. It exists exactly when $a$ and $m$ are relatively prime.`, at: "N1.7.3", card: "modular-inverse" },
     { term: "Irrational", def: String.raw`A real number that is not a fraction of two integers, for example $\sqrt2$.`, at: "N1.6:def-rat" },
+    { term: "Leap year", def: String.raw`A year with $366$ days: the number of the year is a multiple of $4$, but a multiple of $100$ only counts if it is a multiple of $400$.`, at: "N1.7:thm-year", card: "calendar-problems" },
     { term: "Least common multiple", def: String.raw`The smallest positive number that is a multiple of all the given numbers, for short the lcm.`, at: "N1.3:def-gcd", card: "gcd-lcm-product" },
     { term: "Legendre's formula", def: String.raw`The exponent of a prime $p$ in $n!$ is $\lfloor\frac np\rfloor+\lfloor\frac n{p^2}\rfloor+\cdots$`, at: "N1.4:thm-legendre", card: "legendres-formula" },
     { term: "Linear combination", def: String.raw`A number of the form $ax+by$ with integers $x$ and $y$.`, at: "N1.3:thm-comb" },
@@ -309,6 +310,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "binary", see: "base 2 (binary)" },
     { term: "bounds", at: ["N1.6.4", "N1.8.3", "N1.8.5"] },
     { term: "calendar and days of the week", find: String.raw`days? of the week|weekday|Monday|Friday` },
+    { term: "calendar and weekdays", find: String.raw`weekday|leap year` },
     { term: "candidates, testing", at: ["N1.9.2"] },
     { term: "canceling in a congruence", at: ["N1.7.3"] },
     { term: "carries", at: ["N1.5.1", "N1.5.2", "N1.6.3"] },

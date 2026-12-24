@@ -79,4 +79,22 @@ for x in range(25):
     if x % 4 == 1: disk(f, (x * s, .65), .13); put(f, (x * s, 1.12), str(x), 12)
     if x % 6 == 3: disk(f, (x * s, -.65), .13); put(f, (x * s, -1.15), str(x), 12)
 keep(f)
+# Section N1.7.6: weekdays
+assert (100 % 7, 99 % 7) == (2, 1)
+f = Fig("week", "The seven weekdays in a ring, numbered from 0 for Monday to 6 for Sunday. One arrow leads from Monday to Tuesday, another from Monday to Wednesday.", "The weekdays as remainders. From Monday, $99$ days later is Tuesday and $100$ days later is Wednesday.", (-3.5, 3.5, -3, 3.1), width=300)
+for i, d in enumerate(("Mon 0", "Tue 1", "Wed 2", "Thu 3", "Fri 4", "Sat 5", "Sun 6")):
+    disk(f, at(i, 7, 1.9), .1, "key" if i < 3 else "given"); put(f, at(i, 7, 2.65), d, 14)
+go(f, at(0, 7, 1.9), at(1, 7, 1.9), .1); go(f, at(0, 7, 1.9), at(2, 7, 1.9), .1)
+put(f, (1.1, 1.75), "99", 13); put(f, (.55, .55), "100", 13)
+keep(f)
+assert 366 - 300 + 200 == 266 == 38 * 7 and 365 - 100 + 300 == 565 and 565 % 7 == 5 and (365 - 300 + 200) % 7 == 6
+f = Fig("years", "A time line of three years, N minus 1, N and N plus 1. Day 100 of the first year, day 300 of the second and day 200 of the third are marked. Between the first two lie 565 days, between the last two 266 days.", "The three days on a time line. The question mark is the weekday that we look for.", (-.2, 11.2, -1.6, 2.1), width=460)
+f.seg((0, 0), (11, 0))
+for x in (0, 3.65, 7.31, 11): f.seg((x, -.18), (x, .18))
+for x, t in ((1.8, "year N − 1"), (5.5, "year N"), (9.15, "year N + 1")): put(f, (x, -1.25), t, 14)
+D = (1.0, 6.65, 9.31)
+for x, n, w in zip(D, (100, 300, 200), ("?", "Tue", "Tue")): f.dot((x, 0)); put(f, (x, -.55), str(n), 13); put(f, (x, .55), w, 14)
+for a, b, t in ((D[0], D[1], "565 days"), (D[1], D[2], "266 days")):
+    f.seg((a + .08, 1.1), (b - .08, 1.1), "key"); f.seg((a + .08, .95), (a + .08, 1.25), "key"); f.seg((b - .08, .95), (b - .08, 1.25), "key"); put(f, ((a + b) / 2, 1.6), t, 14)
+keep(f)
 done()

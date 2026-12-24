@@ -478,6 +478,81 @@ So we need only one meeting point, and we find it in the first block of length $
 {{item:e-14r}}
 
 {{item:e-11u}}`
+    },
+    "N1.7.6": {
+      body: String.raw`Today is a Monday. Which day of the week is it $100$ days from now? And if today is day $1$ of a list of days, which day of the week is day $100$? The two questions sound alike.
+
+{{item:c-hund}}
+
+The weekdays repeat after $7$ days, so only the remainder on division by $7$ matters. If we number the weekdays from $0$ to $6$, then "$d$ days later" means that we add $d$ modulo $7$, as in {{ref:fig:week}}.
+
+{{fig:week}}
+
+The difficult part is not the division. It is to count the days that really pass. From day $1$ to day $100$ only $99$ days pass. From day $a$ to day $b$ it is $b-a$ days. A count that includes both ends is larger by one, and here one day too many gives a wrong weekday.
+
+{{item:ex-16b}}
+
+### From year to year
+
+An ordinary year has $365=52\cdot7+1$ days. So the same date falls one weekday later in the next year. A __leap year__ has one more day, February $29$, and $366=52\cdot7+2$.
+
+:::theorem thm-year | The same date one year later | ; weekday one year later
+From a date to the same date in the next year the weekday moves ahead by $1$. It moves ahead by $2$ if a February $29$ lies between the two dates.
+:::
+
+__Proof.__ Without a February $29$ there are $365\equiv1\pmod7$ days between the dates. With one there are $366\equiv2$. $\square$
+
+A year is a leap year if its number is a multiple of $4$. But there is an exception: a multiple of $100$ is a leap year only if it is a multiple of $400$. So $2000$ was a leap year, and $1900$ was not.
+
+For the theorem it does not matter if one of the two years is a leap year. It matters if the extra day lies __between__ the dates.
+
+{{item:c-leap}}
+
+{{item:ex-12a}}
+
+We can also go the other way. Two dates with their weekdays can tell us if a year was a leap year.
+
+{{item:ex-which}}
+
+### Practice
+
+{{item:f-18p}}
+
+{{item:f-08a}}
+
+{{item:f-88a}}
+
+{{item:f-02a}}
+
+{{item:f-90a}}
+
+{{item:f-18a}}
+
+{{item:f-16b}}
+
+{{item:f-85a}}
+
+{{item:f-10b}}
+
+{{item:f-14a}}
+
+{{item:f-20l}}
+
+{{item:f-02b}}
+
+{{item:f-19a}}
+
+{{item:f-06b}}
+
+{{item:f-93a}}
+
+{{item:f-10a}}
+
+{{item:f-21s}}
+
+{{item:f-97u}}
+
+{{item:f-00a}}`
     }
   },
   close: {
@@ -489,6 +564,7 @@ So we need only one meeting point, and we find it in the first block of length $
 - $ax\equiv b\pmod m$ has a solution exactly when $\gcd(a,m)$ divides $b$.
 - Squares are $0$ or $1$ modulo $3$ and modulo $4$, and $0$, $1$ or $4$ modulo $8$. If an equation fails modulo one number, it has no solution in integers.
 - Two congruences with one common solution $x_0$ have all their solutions in the class of $x_0$ modulo the lcm.
+- Weekdays are remainders modulo $7$. The same date moves ahead by one weekday each year, and by two if a February $29$ lies in between ({{ref:thm-year}}).
 
 ### Signals to look for
 
@@ -498,6 +574,7 @@ So we need only one meeting point, and we find it in the first block of length $
 - A recursion: watch pairs or triples of neighbors, not single terms.
 - An equation in integers with squares: try $3$, $4$ and $8$.
 - Remainders that are all one less than the divisor: look at the next number.
+- A question about weekdays: count the days that pass, and only then divide by $7$.
 
 ### Common mistakes
 
@@ -506,6 +583,7 @@ So we need only one meeting point, and we find it in the first block of length $
 - Canceling a factor that has a common divisor with the modulus.
 - Thinking that an equation has a solution because it passes a test modulo $4$.
 - Comparing single terms in a recursion and calling this the period.
+- Counting both ends of a time span, or adding a leap day that does not lie between the two dates.
 
 ### Where this goes next
 
@@ -517,10 +595,135 @@ A congruence often leaves many possible values, and it cannot say which of them 
 - [[cycle-hunting]] The powers of $a$ modulo $m$ repeat, sometimes after an initial part.
 - [[periodic-sequences]] A term far down a recursion, found from pairs or triples of neighbors that come back.
 - [[last-digit-patterns]] Last digits of powers repeat every four steps.
+- [[calendar-problems]] Weekdays as remainders modulo $7$, with leap days.
 - [[squares-mod-small]] The squares modulo $3$, $4$ and $8$.
 - [[choose-modulus]] One modulus in which the two sides of an equation cannot agree.`
   },
   items: {
+    "c-hund": {
+      kind: "checkpoint",
+      q: String.raw`Today is Monday. Which weekday is it $100$ days from now, and which weekday is day $100$ if today is day $1$?`,
+      choices: [String.raw`Wednesday and Wednesday`, String.raw`Wednesday and Tuesday`, String.raw`Tuesday and Wednesday`, String.raw`Tuesday and Tuesday`],
+      answer: "B",
+      solution: String.raw`$100=14\cdot7+2$, so $100$ days from now is two weekdays after Monday, a Wednesday. Day $100$ comes only $99$ days after day $1$, and $99=14\cdot7+1$. So it is a Tuesday. If you gave the same day twice, you counted today as a day that has already passed.`
+    },
+    "ex-16b": {
+      kind: "example", slug: "2016-amc-12b-5",
+      title: "The number of days is given",
+      solution: String.raw`The treaty was signed $919$ days later. We have $919=131\cdot7+2$. Two weekdays after Thursday is Saturday, choice (B). The dates and years in the statement are not needed, because the number of days already contains every leap day.`
+    },
+    "c-leap": {
+      kind: "checkpoint",
+      q: String.raw`The year $2024$ is a leap year. From which date to the same date one year later does the weekday move ahead by only $1$?`,
+      choices: [String.raw`January $10$, $2024$`, String.raw`February $20$, $2024$`, String.raw`March $5$, $2023$`, String.raw`March $5$, $2024$`],
+      answer: "D",
+      solution: String.raw`The extra day is February $29$, $2024$. It lies after January $10$ and February $20$ of $2024$ and also after March $5$, $2023$, always within the next year. So in the first three cases the weekday moves ahead by $2$. On March $5$, $2024$ the extra day is already over. The first two answers show that the leap year can be the year in which we start, and the third that it can be the year in which we arrive.`
+    },
+    "ex-12a": {
+      kind: "example", slug: "2012-amc-10a-12",
+      title: "Two hundred years",
+      solution: String.raw`We go from February $7$, $1812$ to February $7$, $2012$. Each of the $200$ years gives one step. For each February $29$ in between there is one more.
+
+The multiples of $4$ from $1812$ to $2008$ are $\frac{2008-1812}4+1=50$ years. The year $2012$ does not count, because its February $29$ comes after February $7$. The year $1900$ was not a leap year, so $49$ remain. The weekday moved ahead by $200+49=249=35\cdot7+4$ steps.
+
+So Dickens was born four weekdays before Tuesday. That is a Friday, choice (A).`
+    },
+    "ex-which": {
+      kind: "example",
+      title: "Was it a leap year?",
+      problem: String.raw`The $100$th day of a year is a Friday, and the $10$th day of the next year is a Monday. Is the first of these years a leap year?`,
+      solution: String.raw`If the first year has $D$ days, then $D-100$ days are left after its day $100$. With $10$ more we reach day $10$ of the next year. So $D-90$ days pass.
+
+- For $D=365$ these are $275=39\cdot7+2$ days. Friday would become Sunday.
+- For $D=366$ these are $276=39\cdot7+3$ days. Friday becomes Monday.
+
+So the first year is a leap year. In such a problem we write the number of days for both cases. They differ by $1$, so the weekdays can never fit both.`
+    },
+    "f-18p": {
+      kind: "practice", slug: "2018-pascal-contest-3", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`There are $14-3=11$ days between the dates, and $11\equiv4\pmod7$. Four weekdays after Wednesday is Sunday, choice (C).`
+    },
+    "f-08a": {
+      kind: "practice", slug: "2008-amc-8-3", answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`February $1$ is $12$ days before the $13$th, and $12\equiv5$. Five weekdays before Friday is Sunday, choice (A).`
+    },
+    "f-88a": {
+      kind: "practice", slug: "1988-ajhsme-10", answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`$60=8\cdot7+4$, and four weekdays after Thursday is Monday, choice (A).`
+    },
+    "f-02a": {
+      kind: "practice", slug: "2002-amc-8-5", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`$706=101\cdot7-1$. So the day is one weekday before Saturday, a Friday, choice (C).`
+    },
+    "f-90a": {
+      kind: "practice", slug: "1990-ajhsme-10", answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`One step to the right in the calendar adds $1$, and one step down adds $7$. Let $c$ be the date behind $C$. Then $A$ is $c+1$ and $B$ is $c+13$: two rows down and one step to the left. The sum is $2c+14=c+(c+14)$. The date $c+14$ is two rows below $C$. That is $P$, choice (A).`
+    },
+    "f-18a": {
+      kind: "practice", slug: "2018-amc-10a-3", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`One day has $24\cdot60\cdot60$ seconds. We divide: $\frac{10!}{60\cdot60\cdot24}=\frac{3628800}{86400}=42$. So exactly $42$ days pass after January $1$, and we reach the $43$rd day of the year. January has $31$ days, so it is February $12$, choice (E). If we count January $1$ as a passed day, we get February $11$, which is also among the choices.`
+    },
+    "f-16b": {
+      kind: "practice", slug: "2016-amc-10b-4", answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`After the first book Zoey needs $2+3+\dots+15=119$ days until she finishes the last one. And $119=17\cdot7$. So it is a Monday again, choice (B).`
+    },
+    "f-85a": {
+      kind: "practice", slug: "1985-ajhsme-20", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`January has $31=4\cdot7+3$ days. So every weekday occurs four times, and the weekdays of January $1$, $2$ and $3$ occur a fifth time. Tuesday and Saturday are not among these three. Three weekdays in a row without Tuesday and Saturday can only be Wednesday, Thursday and Friday. So January $1$ is a Wednesday, choice (C).`
+    },
+    "f-10b": {
+      kind: "practice", slug: "2010-amc-10b-5", answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The weekdays of the first three days occur five times and the others four times. So Monday and Wednesday must both be among these three or both not. Both are among them if the month begins on Monday. Neither is among them if it begins on Thursday or Friday. If it begins on Saturday, Monday is the third day. So there are $3$ possible first days, choice (B).`
+    },
+    "f-14a": {
+      kind: "practice", slug: "2014-amc-10a-2", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The cat eats $\frac13+\frac14=\frac7{12}$ of a can each day. In $10$ days that is $\frac{70}{12}=5\frac56$ cans. The last $\frac16$ of a can is eaten on the next morning, on day $11$. Day $11$ is $10$ days after the first Monday, and $10\equiv3$. So it is a Thursday, choice (C).`
+    },
+    "f-20l": {
+      kind: "practice", slug: "2020-lehigh-math-contest-5", answer: "2048", prompt: "Enter a number.",
+      solution: String.raw`From one February $29$ to the next there are four years, and one of the steps contains the new leap day. So the weekday moves ahead by $4+1=5$. There is no exception until $2100$. After $j$ steps we need $5j\equiv0\pmod7$. Since $5$ and $7$ are relatively prime, $j=7$ is the first solution. This gives the year $2020+28=2048$.`
+    },
+    "f-02b": {
+      kind: "practice", slug: "2002-amc-10b-8", answer: "D", prompt: "Enter the letter of your choice.",
+      hints: [String.raw`Which three weekdays occur five times in a month with $31$ days?`],
+      solution: String.raw`Monday is one of the first three days of July, so July $1$ is a Saturday, a Sunday or a Monday. August begins $31\equiv3$ weekdays later, on a Tuesday, a Wednesday or a Thursday. The first three weekdays of August occur five times. They are Tue, Wed, Thu or Wed, Thu, Fri or Thu, Fri, Sat. Only Thursday is in all three lists, choice (D).`
+    },
+    "f-19a": {
+      kind: "practice", slug: "2019-amc-8-14", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The six dates are $0,10,20,30,40,50$ days after the first. Modulo $7$ these are $0,3,6,2,5,1$. Only $4$ is missing. So Sunday is four weekdays after the first date, and the first date is a Wednesday, choice (C).`
+    },
+    "f-06b": {
+      kind: "practice", slug: "2006-amc-10b-16", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`$16$ years pass, and the leap days of $2008$, $2012$, $2016$ and $2020$ are in between or at the end. So the weekday moves ahead by $16+4=20\equiv6$ steps. From Sunday this leads to Saturday, choice (E).`
+    },
+    "f-93a": {
+      kind: "practice", slug: "1993-ahsme-18", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Al's schedule repeats every $4$ days, and Barb's every $10$ days. So both together repeat after $\operatorname{lcm}(4,10)=20$ days. In the first $20$ days Al rests on days $4,8,12,16,20$ and Barb on days $8,9,10,18,19,20$. They share days $8$ and $20$. In $1000$ days there are $50$ blocks with $2$ common rest-days each, so $100$, choice (E).`
+    },
+    "f-10a": {
+      kind: "practice", slug: "2010-amc-10a-10", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`May $27$ comes after February, so the weekday moves ahead by $2$ when we __enter__ a leap year. From Tuesday in $2008$ we get Wednesday, Thursday, Friday in $2009$ to $2011$, then Sunday in $2012$, then Monday, Tuesday, Wednesday, and Friday in $2016$. In $2017$ it is a Saturday, choice (E). We jumped over Saturday in $2012$.`
+    },
+    "f-21s": {
+      kind: "practice", slug: "2021-smt-general-15", answer: "12/53", prompt: "Enter a number.",
+      hints: [String.raw`Do you need to know how many Fridays the 13th there are?`],
+      solution: String.raw`Let $F$ be the number of Fridays the 13th in $2021$. Then $p=\frac F{\text{number of Fridays}}$ and $q=\frac F{12}$, because there are $12$ days with the number $13$. So $\frac pq=\frac{12}{\text{number of Fridays}}$, and we do not need $F$. The year has $365=52\cdot7+1$ days and begins with a Friday. So it has $53$ Fridays, and the quotient is $\frac{12}{53}$.`
+    },
+    "f-97u": {
+      kind: "practice", slug: "1997-umd-hsmc-part-i-16", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`September has $30$ days. From September $k$ to October $2k$ there are $30-k+2k=30+k$ days. We need $30+k\equiv0\pmod7$, so $k\equiv5$. And $2k\le31$ gives $k\le15$. So $k=5$ or $k=12$. There are $2$ values, choice (C).`
+    },
+    "f-00a": {
+      kind: "practice", slug: "2000-amc-10-25", answer: "A", prompt: "Enter the letter of your choice.",
+      hints: [String.raw`How many days does the year $N$ have?`],
+      solution: String.raw`Let year $N$ have $D$ days. From its day $300$ to day $200$ of the next year there are $D-300+200=D-100$ days. Both are Tuesdays, so $D-100$ is a multiple of $7$. For $D=365$ we get $265\equiv6$, and for $D=366$ we get $266=38\cdot7$. So $N$ is a leap year.
+
+Then year $N-1$ is an ordinary year with $365$ days. From its day $100$ to day $300$ of year $N$ there are $265+300=565=80\cdot7+5$ days. So the day that we look for is five weekdays before Tuesday. It is a Thursday, choice (A).
+
+{{fig:years}}
+
+{{ref:fig:years}} shows the three days and the numbers of days between them.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`Lamp $2$ is on, and the light makes one jump of $30$ steps. Which lamp is on now?`,

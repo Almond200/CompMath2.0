@@ -27,7 +27,7 @@ Probability adds two more: conditioning on the right event, and replacing a hard
 The twelve chapters are one course, not twelve topics.
 
 - __Counting tools__ (Chapters C2.1 to C2.3): enumeration in order and by cases, inclusion and exclusion, bijections and double counting.
-- __Existence and proof__ (Chapter C2.4): pigeonhole, extremal reasoning, invariants, and constructions that show a bound is sharp.
+- __Existence and proof__ (Chapter C2.4): pigeonhole, extremal reasoning, invariants, constructions that show a bound is sharp, and games in which one player can force a win.
 - __Recursion__ (Chapters C2.5 to C2.8): recurrences, states and transitions, restricted distributions and Catalan structure, and generating functions.
 - __Probability__ (Chapters C2.9 and C2.10): conditional probability and distributions, then expectation, indicators and random processes.
 - __Graphs__ (Chapter C2.11): degrees, paths, trees, colorings, planar graphs and tournaments.
@@ -259,6 +259,8 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "Pigeonhole principle", def: String.raw`If more than $kn$ objects are put into $n$ boxes, some box holds at least $k+1$ of them.`, at: "C2.4:thm-php", card: "pigeonhole" },
     { term: "Averaging", def: String.raw`Some number in a list is at least the average, and some is at most the average. It is the pigeonhole principle for quantities rather than counts.`, at: "C2.4:cor-avg", card: "pigeonhole-argument" },
     { term: "Partial sums", def: String.raw`The sums $s_k=a_1+\dots+a_k$ of the first terms of a sequence. Two equal remainders among them give a block $a_{i+1}+\dots+a_j$ divisible by the modulus.`, at: "C2.4:thm-block" },
+    { term: "Winning and losing positions", def: String.raw`A position of a game is losing if every move from it leads to a winning position, and winning if some move leads to a losing one. The marks are found from the end of the game.`, at: "C2.4:thm-mark", card: "backward-induction" },
+    { term: "Strategy stealing", def: String.raw`A proof that the first player can force a win: a winning answer of the second player could have been played at once. It does not say which first move wins.`, at: "C2.4.7", card: "strategy-stealing" },
     { term: "Extremal principle", def: String.raw`Choosing a largest, smallest, first or last object, which exists in any finite nonempty set, and showing that it has a property or yields a smaller counterexample.`, at: "C2.4:thm-ext", card: "extremal-principle" },
     { term: "Invariant", def: String.raw`A quantity that a process never changes. Two positions with different values of an invariant cannot be reached from one another.`, at: "C2.4:def-inv", card: "invariants-coloring" },
     { term: "Monovariant", def: String.raw`A quantity that changes in only one direction under a process. A strictly decreasing nonnegative integer quantity shows that the process stops.`, at: "C2.4:def-inv", card: "monovariant" },
@@ -433,6 +435,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "forest", find: String.raw`forest` },
     { term: "functions, counting", find: String.raw`functions? from|onto|surjecti` },
     { term: "gambler's ruin", find: String.raw`ruin|gambler` },
+    { term: "games, winning and losing positions", find: String.raw`losing (size|position)s?|winning strateg` },
     { term: "gap method", find: String.raw`gap method|no two consecutive`, at: ["C2.3:thm-shift"] },
     { term: "generating functions", find: String.raw`generating function` },
     { term: "geometric distribution", find: String.raw`geometric distribution|first success|waiting` },
@@ -507,6 +510,7 @@ Ten short problems on the facts above. If you solve eight or more without help, 
     { term: "state", find: String.raw`\bstates?\b` },
     { term: "state graph", find: String.raw`state graph` },
     { term: "Stirling numbers of the second kind", find: String.raw`Stirling|S\(n,k\)` },
+    { term: "strategy stealing", find: String.raw`strategy stealing` },
     { term: "strings", find: String.raw`\bstrings?\b|\bwords?\b` },
     { term: "symmetry in probability", find: String.raw`by symmetry`, at: ["C2.9.3"] },
     { term: "tail-sum formula", at: ["C2.10:thm-tail"] },

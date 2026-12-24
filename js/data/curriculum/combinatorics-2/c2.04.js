@@ -14,7 +14,7 @@ The odd numbers $1,3,\dots,19$ show that ten is possible. Eleven is not, and the
 
 The answer has two halves, and both are needed. The ten odd numbers are a __construction__: they show that ten can be reached. The pairs give a __bound__: they show that eleven cannot. Neither half alone answers the question. The bound came from the simplest existence argument there is: more objects than boxes force two objects into one box.
 
-Section C2.4.1 makes that argument precise and shows how to design the boxes. Section C2.4.2 (optional) applies it to sums of consecutive terms. Section C2.4.3 looks at a largest or smallest object and asks what it must satisfy. Section C2.4.4 finds quantities that a process cannot change, or can only decrease. Section C2.4.5 builds the configurations that show a bound is sharp. Section C2.4.6 puts bound and construction together to find the largest sets with a given restriction.
+Section C2.4.1 makes that argument precise and shows how to design the boxes. Section C2.4.2 (optional) applies it to sums of consecutive terms. Section C2.4.3 looks at a largest or smallest object and asks what it must satisfy. Section C2.4.4 finds quantities that a process cannot change, or can only decrease. Section C2.4.5 builds the configurations that show a bound is sharp. Section C2.4.6 puts bound and construction together to find the largest sets with a given restriction. Section C2.4.7 turns to games and asks which player can force a win.
 
 ### What you need
 
@@ -254,6 +254,72 @@ A bound and a construction that meet are a complete answer. When they do not mee
 {{item:p-ahsme92}}
 
 {{item:p-ahsme90}}`
+    },
+    "C2.4.7": {
+      body: String.raw`Two players remove toothpicks from a pile, and each turn removes $1$, $3$ or $4$ of them. Whoever takes the last one wins. If the moves were $1$, $2$, $3$ and $4$, you would leave a multiple of $5$ every time and answer $x$ with $5-x$ (Section C1.10.5). Here $1$ is answered by $4$, but what do you answer to $3$? You are not allowed to take $2$. No fixed sum of a move and its answer works, so the losing pile sizes have to be found some other way.
+
+Work upward from the empty pile. With $0$ toothpicks the player to move has already lost. From $1$ you can take the last one. From $2$ you can only leave $1$, which hands the win to your opponent. So $0$ and $2$ are losing sizes and $1$ is a winning one.
+
+{{item:c-next}}
+
+:::theorem thm-mark | Marking positions | winning and losing positions; backward analysis of a game
+Take a two-player game without chance or hidden information, in which no play can go on forever and a player who cannot move loses. Mark positions from the end of the game backward.
+
+- A position is __losing__ if every move from it leads to a winning position. A position without a move is losing.
+- A position is __winning__ if at least one move from it leads to a losing position.
+
+Then the player to move can force a win from every winning position, and the other player can force a win from every losing one.
+:::
+
+__Proof.__ From a winning position, move to a losing one. If the opponent has no move there, you have won. Otherwise every move of the opponent leads to a winning position, and you are to move again. Repeat this. The game has to end, and it never ends on your turn, because you always have a move. So you win. From a losing position the first move, if there is one, gives the opponent a winning position, and the opponent wins in the same way. $\square$
+
+The two conditions are not symmetric, and most mistakes come from that. One good move makes a position winning. For a losing position you must check __every__ move.
+
+### Finding a pattern, and proving it
+
+Marking $2024$ positions by hand is not a plan. But the marks in {{ref:fig:marks}} seem to repeat, and in a removal game with finitely many moves they always do.
+
+{{fig:marks}}
+
+:::theorem thm-repeat | The marks repeat | periodicity of a removal game
+Let the allowed moves of a removal game be a finite set of numbers with largest element $m$. If the marks of $m$ consecutive pile sizes agree with the marks of the $m$ sizes that come $p$ later, then from there on all marks repeat with period $p$. Such an agreement always occurs.
+:::
+
+__Proof.__ The mark of $n$ depends only on the marks of $n-1,n-2,\dots,n-m$. Two equal blocks of $m$ marks are therefore followed by equal marks. Shift both blocks by one and repeat the argument. Finally, there are at most $2^m$ different blocks of $m$ marks, so by the pigeonhole principle two of the blocks that start at $0,1,\dots,2^m$ are equal. $\square$
+
+{{item:ex-cayley}}
+
+{{item:ex-24i3}}
+
+### The turn belongs to the position
+
+If the players have different moves, a pile size alone is not a position. You also have to say whose turn it is.
+
+{{item:ex-13b}}
+
+### A strategy nobody has seen
+
+Marking finds the strategy. Occasionally you can prove that a winning strategy exists without finding it. By {{ref:thm-mark}} one of the two players can force a win. So it is enough to show that the second player cannot be the one.
+
+{{item:ex-chomp}}
+
+This is called __strategy stealing__. It works only if the extra move can never hurt the first player. In a removal game it usually can, and the argument says nothing there.
+
+{{item:c-steal}}
+
+### Practice
+
+{{item:w-23}}
+
+{{item:w-18c}}
+
+{{item:w-14h}}
+
+{{item:w-25p}}
+
+{{item:w-26u}}
+
+{{item:w-21b}}`
     }
   },
   close: {
@@ -264,6 +330,7 @@ A bound and a construction that meet are a complete answer. When they do not mee
 - A finite set has extreme elements, and a set of positive integers has a least one. A largest, smallest or closest object, or a smallest counterexample, often carries the proof. Extremal labels, compared by pigeonhole, give the Erdős–Szekeres theorem.
 - An invariant proves that a position cannot be reached. A decreasing nonnegative integer proves that a process stops. Colorings supply invariants for boards.
 - "The least number that guarantees" and "the most possible" each need a bound and a construction that meet.
+- A position of a game is losing if every move leads to a winning one, and winning if some move leads to a losing one ({{ref:thm-mark}}). In a removal game with finitely many moves the marks repeat ({{ref:thm-repeat}}).
 
 ### Signals to look for
 
@@ -272,13 +339,14 @@ A bound and a construction that meet are a complete answer. When they do not mee
 - A sum of consecutive terms, or a total over days: partial sums, and two with the same remainder or a fixed difference.
 - "Show there is one with ..." for a finite collection: take the largest or smallest and argue by contradiction.
 - A process with moves: look for what does not change (parity, a sum, a color count, a residue). If the question is whether it stops, look for what always decreases.
+- "Who can force a win?": mark small positions from the end, guess the pattern, and check both conditions for it. Look for pairs or a symmetry that let you answer every move.
 - "Largest subset with no two ...": partition into pairs or chains, bound each part, then choose from every part at once.
 
 ### Where this goes next
 
 How many squares can you mark in a row of $n$ squares if neighbors cannot both be marked? Pairing consecutive squares gives an upper bound of $\lceil n/2\rceil$, attained by marking alternate squares. Now ask how many legal markings there are, including the empty one. The last square is either blank, leaving $n-1$ free squares, or marked, forcing its neighbor blank and leaving $n-2$. If $a_n$ counts the markings, then $a_n=a_{n-1}+a_{n-2}$ for $n\ge2$, with $a_0=1$ and $a_1=2$. This split by the last choice is a method you will use in Chapter C2.5.
 
-Chapter C2.5 builds objects step by step and counts them with recurrences, and Chapter C2.6 makes the step-by-step method general. Graph language, used informally here for tournaments and enemies, is developed in Chapter C2.11. Chapter C2.12 returns to pigeonhole, invariants and extremal arguments in mixed problems without labels, and Volume III extends them to edge colorings that force a one-color triangle (C3.8.4) and to threshold invariants and games (C3.8.5).
+Chapter C2.5 builds objects step by step and counts them with recurrences, and Chapter C2.6 makes the step-by-step method general. Graph language, used informally here for tournaments and enemies, is developed in Chapter C2.11. Chapter C2.12 returns to pigeonhole, invariants and extremal arguments in mixed problems without labels, and Volume III extends them to edge colorings that force a one-color triangle (C3.8.4) and to threshold invariants (C3.8.5). Games in which each side tries to make a payoff as large or as small as possible come back in Section C3.10.5.
 
 ### Reference cards
 
@@ -288,9 +356,158 @@ Chapter C2.5 builds objects step by step and counts them with recurrences, and C
 - [[monovariant]] A quantity that every move changes in one direction.
 - [[coloring-arguments]] A coloring that shows a covering or a tour is impossible.
 - [[bound-and-construct]] Proving a bound and then meeting it with a construction.
+- [[backward-induction]] Marking the positions of a game from the end.
 - [[pairing-to-bound]] Pairing elements so that a set can hold at most one from each pair.`
   },
   items: {
+    "c-next": {
+      kind: "checkpoint",
+      q: String.raw`Continue with the moves $1$, $3$ and $4$. The losing sizes begin $0,2$. What is the next one?`,
+      answer: "7",
+      solution: String.raw`From $3$ and $4$ you take everything. From $5$ you take $3$ and leave $2$, and from $6$ you take $4$ and leave $2$. From $7$ you can leave $6$, $4$ or $3$, and all three are winning for your opponent. So $7$ is the next losing size.`
+    },
+    "ex-cayley": {
+      kind: "example", slug: "2006-cayley-contest-24",
+      title: "When have you seen enough?",
+      solution: String.raw`This is the game of the opening. Brenda goes second, so she wins from the losing sizes. Continue the marks in {{ref:fig:marks}}: from $8$, take $1$. From $9$ you can leave $8$, $6$ or $5$, all winning, so $9$ is losing.
+
+The largest move is $4$, so compare blocks of four marks. The sizes $0,1,2,3$ are losing, winning, losing, winning, and so are $7,8,9,10$, since from $10$ you take $1$ or $3$. By {{ref:thm-repeat}} the marks repeat with period $7$. The losing sizes are exactly those with remainder $0$ or $2$ on division by $7$.
+
+The choices $31,32,33,34,35$ have remainders $3,4,5,6,0$. Brenda wins with $n=35$, choice (E).
+
+Without the theorem, or a direct check of the remainders, the pattern would only be a guess.`
+    },
+    "ex-24i3": {
+      kind: "example", slug: "2024-aime-i-3",
+      title: "Prove the pattern directly",
+      solution: String.raw`__Find the pattern.__ With the moves $1$ and $4$ the losing sizes begin $0,2,5,7,10,12$. Guess: $n$ is losing exactly when it leaves remainder $0$ or $2$ on division by $5$.
+
+__Prove it.__ Removing $4$ changes the remainder in the same way as adding $1$. So every move changes the remainder by $+1$ or $-1$.
+
+- From remainder $0$ you reach only $4$ and $1$, and from remainder $2$ only $1$ and $3$. No move goes from a losing size to a losing one.
+- From remainder $1$ or $3$ take one token to reach $0$ or $2$. From remainder $4$ take four tokens to reach $0$. So every winning size has a move to a losing one.
+
+These are the two conditions of {{ref:thm-mark}}.
+
+__Count.__ Bob wins from the losing sizes. From $1$ to $2024$ there are $404$ multiples of $5$ and $405$ numbers $2,7,\dots,2022$. The answer is $404+405=809$.`
+    },
+    "ex-13b": {
+      kind: "example", slug: "2013-amc-12b-18",
+      title: "Different moves for the two players",
+      solution: String.raw`Barbara removes $2$ or $4$, Jenna $1$ or $3$. A move and its answer can always add up to $5$: against $2$ and $4$ Jenna plays $3$ and $1$, against $1$ and $3$ Barbara plays $4$ and $2$. So with a multiple of $5$ on the table, __whoever has to move loses__.
+
+__$2014$ coins, Barbara first.__ She removes $4$ and leaves $2010$, a multiple of $5$. She wins.
+
+__$2013$ coins, Jenna first.__ She removes $3$ and leaves $2010$. She wins.
+
+__The other two cases.__ We claim that Jenna wins with $5k+3$ coins when Barbara moves, and with $5k+4$ coins when Jenna moves. For $k=0$: from $3$ coins Barbara must leave $1$, and Jenna takes it. From $4$ coins Jenna takes $1$ and leaves $3$, the case just done. For $k\ge1$, take $5k+3$ first. Barbara leaves $5k+1$, and Jenna removes $1$ and leaves a multiple of $5$. Or Barbara leaves $5k-1=5(k-1)+4$, and Jenna wins by the claim for $k-1$. From $5k+4$ Jenna removes $1$ and leaves $5k+3$.
+
+So Jenna wins with $2013$ coins whoever begins, and with $2014$ coins the player who goes first wins. This is choice (B).`
+    },
+    "ex-chomp": {
+      kind: "example",
+      title: "Eating a chocolate bar",
+      problem: String.raw`A rectangular chocolate bar has at least two squares. Two players take turns. In each turn a player chooses a remaining square and eats it together with all remaining squares that are above it or to the right of it, or both. The square in the lower left corner is poisoned, and whoever eats it loses. Prove that the first player can force a win.`,
+      solution: String.raw`The game ends, because each turn eats at least one square, and exactly one player eats the poisoned square. So one of the two players can force a win. Suppose it is the second.
+
+Let the first player begin by eating only the square in the upper right corner. By the assumption the second player has a winning answer. Say it is to choose the square $S$. This eats everything above and to the right of $S$, and the upper right corner belongs to that part.
+
+But then the first player could have chosen $S$ at the very beginning. The corner would have been eaten along with the rest, and exactly the same position would remain, now with the second player to move. Since that position wins for the player who leaves it, the first player wins. This contradicts the assumption. So the first player can force a win. $\square$
+
+The proof does not name the winning first move. For large rectangles no general rule for it is known.`
+    },
+    "c-steal": {
+      kind: "checkpoint",
+      q: String.raw`What does the proof show about the first move that eats only the upper right corner?`,
+      choices: [String.raw`It is always a winning move.`, String.raw`It is always a losing move.`, String.raw`Either it wins, or some other first move does.`, String.raw`It wins if the bar is a square.`],
+      answer: "C",
+      solution: String.raw`If eating the corner is a winning move, the first player plays it. If it is not, the second player has a winning answer $S$, and then choosing $S$ first is a winning move. The proof covers both cases and does not decide between them. On a bar of $2\times2$ squares, for example, eating the corner wins, because the two remaining arms can be copied. On a bar of $3$ rows and $3$ columns it loses.`
+    },
+    "w-23": {
+      kind: "practice", answer: "40", prompt: "Enter a number.",
+      title: "Two or three",
+      problem: String.raw`Two players take turns removing $2$ or $3$ stones from a pile of $n$ stones. A player who cannot move loses. For how many of the integers $n=1,2,\dots,100$ can the second player force a win?`,
+      solution: String.raw`With $0$ or $1$ stones there is no move, so both are losing. From $2$, $3$ and $4$ you can leave $0$ or $1$. From $5$ you leave $3$ or $2$, and from $6$ you leave $4$ or $3$, so both are losing. The sizes $5,6,7$ have the same marks as $0,1,2$, since from $7$ you leave $5$. The largest move is $3$, so the marks repeat with period $5$.
+
+The losing sizes have remainder $0$ or $1$ on division by $5$. From $1$ to $100$ there are $20$ of each kind, so the count is $40$. The size $1$ belongs to them: here a player can lose although a stone is left.`
+    },
+    "w-18c": {
+      kind: "practice", slug: "2018-chmmc-individual-5", answer: "20", prompt: "Enter a number.",
+      solution: String.raw`If $x>20$, $A$ can reduce the middle pile to $|10-30|=20$ matches. So look at the piles $10,20,30$. The pile of $10$ would have to go to $|20-30|=10$ and the pile of $20$ to $|10-30|=20$, and neither is a move. The only move reduces $30$ to $10$. From $10,20,10$ the only move reduces $20$ to $0$, and from $10,0,10$ there is no move.
+
+So the piles $10,20,30$ allow exactly two moves, and the player to move loses. For $x=20$ that player is $A$. For every $x>20$ it is $B$, after $A$'s first move, so $A$ wins. The largest value is $20$.`
+    },
+    "w-14h": {
+      kind: "practice", slug: "2014-hmmt-november-general-5", answer: "33", prompt: "Enter a number.",
+      hints: [String.raw`Which form do all the stored values have?`],
+      solution: String.raw`The stored value always has the form $2^k-1$: the moves turn it into $2^{k+1}-1$ and $2^{k+2}-1$. It starts with $k=1$. It exceeds $2^{100}$ as soon as $k\ge101$. So the players add $1$ or $2$ to $k$, and whoever reaches $101$ or more wins.
+
+From $k=99$ and $k=100$ the player to move wins at once. From $98$ you can only reach these two, so $98$ is losing. Going back, the losing exponents are $98,95,\dots,5,2$. Mark moves from $1$ to $2$, and after each move of William he returns to the next losing exponent. These are his only winning moves.
+
+So William moves exactly once from each of the exponents $2,5,\dots,98$. That makes $\frac{98-2}3+1=33$ moves.`
+    },
+    "w-25p": {
+      kind: "practice", slug: "2025-pumac-division-b-combinatorics-5", answer: "12", prompt: "Enter a number.",
+      hints: [String.raw`Divide squares into pairs of neighbors. Which player can always move to the partner?`],
+      solution: String.raw`Color the board like a chessboard with dark corners. There are $13$ dark and $12$ light squares, and each move changes the color. The path in {{ref:fig:snake}} visits all squares, with the dark ones at the odd places $1,3,\dots,25$.
+
+{{fig:snake}}
+
+__The stone starts on a dark square.__ Remove this square from the path. Before it and after it there is an even number of squares, so the other $24$ squares can be paired along the path into neighbors. Whenever Alice moves to a square, Bob moves to its partner. The partner is free, because the visited squares other than the start always form complete pairs. Bob always has a move, so Alice loses.
+
+__The stone starts on a light square.__ Remove the last square of the path, a dark corner, and pair the other $24$ squares. Alice always moves to the partner. Then she always arrives on a dark square, so Bob always arrives on a light one. He can never reach the unpaired corner. So Alice always has an answer and wins.
+
+Alice has a winning strategy exactly for the $12$ light squares.`
+    },
+    "w-26u": {
+      kind: "practice", slug: "2026-umd-hsmc-part-i-23", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The sizes $0$ and $2$ are losing. From $1$, $4$ and $5$ you leave $0$, and from $3$, $6$ and $7$ you leave $2$. From $8$ you leave $7$, $4$ or $3$, all winning, so $8$ is losing. The guess is that the losing sizes have remainder $0$ or $2$ on division by $8$.
+
+For the proof it is enough to look at remainders. From $0$ the moves lead to $7,4,3$ and from $2$ to $1,6,5$, never to $0$ or $2$. From $1,4,5$ one can reach $0$, and from $3,6,7$ one can reach $2$. So the pattern is right.
+
+Up to $2026=8\cdot253+2$ there are $253$ positive multiples of $8$ and $254$ numbers $2,10,\dots,2026$. The total is $507$, choice (E).`
+    },
+    "w-21b": {
+      kind: "practice", slug: "2021-spring-amc-10b-24", answer: "B", prompt: "Enter the letter of your choice.",
+      hints: [String.raw`From which wall sets can Arjun move to a set that Beth cannot escape, because every one of her moves can be copied?`],
+      solution: String.raw`If the walls can be divided into two equal groups, the player who has just moved can copy every move of the opponent in the other group. So such a position is losing for the player to move. Now try to reach one in Arjun's first move, by breaking the wall of $6$.
+
+- $(6,1,1)$: remove the two middle bricks. This leaves $(2,2,1,1)$.
+- $(6,2,2)$: the same move leaves $(2,2,2,2)$.
+- $(6,3,1)$: remove two bricks so that $3$ and $1$ remain. This leaves $(3,1,3,1)$.
+- $(6,3,2)$: remove one brick so that $3$ and $2$ remain. This leaves $(3,2,3,2)$.
+
+Arjun wins in all four cases, so Beth can win only with $(6,2,1)$, choice (B). The same move cannot help him there: he would have to leave $2$ and $1$ of the wall of $6$, and that removes three bricks.`
+    },
+    "r-pow2": {
+      kind: "practice", answer: "333", prompt: "Enter a number.",
+      title: "Powers of two",
+      problem: String.raw`Two players take turns removing stones from a pile of $n$ stones. The number removed must be a power of $2$, that is, $1,2,4,8,\dots$, and whoever takes the last stone wins. For how many of the integers $n=1,2,\dots,1000$ can the second player force a win?`,
+      solution: String.raw`Small cases give the losing sizes $0,3,6,9$. The set of moves is infinite, so the theorem about repeating marks does not apply, and the pattern needs its own proof.
+
+No power of $2$ is divisible by $3$, so no move leads from a multiple of $3$ to a multiple of $3$. From any other size, removing $1$ or $2$ stones leaves a multiple of $3$. So the losing sizes are exactly the multiples of $3$, and there are $333$ of them from $1$ to $1000$.`
+    },
+    "ch-hmmt11": {
+      kind: "practice", slug: "2011-hmmt-february-algebra-and-combinatorics-10", answer: "4022", prompt: "Enter a number.",
+      hints: [String.raw`Who makes the last move? Then only odd and even matter: try to restore a simple pattern of odd and even numbers after every move.`],
+      solution: String.raw`Only parity matters. Write O for odd and E for even. There are $n-1$ moves.
+
+__$n$ odd.__ Goliath makes the last move. If the last two numbers are both odd, he takes the sum. Otherwise he takes the product. The result is even, so he always wins.
+
+__$n$ even.__ David makes the last move, and he wins if the last two numbers are not both even: from O, O he takes the product, from O, E the sum. The row is O E O E … O E. In the first move he replaces the last two numbers by their sum. Now the row alternates and has O at both ends:
+
+$$\text{O E O E}\,\dots\,\text{E O}.$$
+
+We show that he can restore this pattern after every move of Goliath. Goliath always merges a neighboring O and E.
+
+- He makes an O. Then this O has an O next to it, where the merged E had its other neighbor. David merges the two by a product into one O.
+- He makes an E, and the merged O was not at an end. Then this E has an E next to it. David merges the two into one E.
+- He makes an E, and the merged O was at an end. Then the row has this E at the end with an O next to it. David merges the two by a sum into one O.
+
+Each time the row alternates again and is shorter by two. At last a single O remains, and David has won.
+
+So David wins exactly for the even $n$. The $2011$th even positive integer is $4022$.`
+    },
     "open-pairs": {
       kind: "checkpoint",
       q: String.raw`What is the largest number of integers you can choose from $1,2,\dots,20$ so that no two chosen numbers are consecutive?`,
@@ -817,6 +1034,6 @@ which simplifies to $5k\le4017$, so $k\le803$.
 Eight hundred and three pairs exist: $(i,\,i+1204)$ for $i=1,\dots,402$, with sums $1206,1208,\dots,2008$, and $(i,\,i+401)$ for $i=403,\dots,803$, with sums $1207,1209,\dots,2007$. The four ranges $1$–$402$, $403$–$803$, $804$–$1204$ and $1205$–$1606$ hold the numbers used, so no number is used twice, and the sums are distinct and at most $2009$. The answer is $803$.`
     }
   },
-  review: { title: "Review Problems", items: ["r-umd14", "r-amc8-05", "r-amc04", "rp-coprime", "r-amc8-18", "r-amc16", "r-amc8-25", "r-circle", "r-ahsme86", "r-amc06b", "r-umd03", "r-hmmt15"] },
-  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-hmmt05", "ch-aime89", "ch-aime12", "ch-aime10", "ch-aime09"] }
+  review: { title: "Review Problems", items: ["r-umd14", "r-amc8-05", "r-amc04", "rp-coprime", "r-amc8-18", "r-pow2", "r-amc16", "r-amc8-25", "r-circle", "r-ahsme86", "r-amc06b", "r-umd03", "r-hmmt15"] },
+  challenge: { title: "Challenge Problems", items: ["ch-smt13", "ch-hmmt11", "ch-hmmt05", "ch-aime89", "ch-aime12", "ch-aime10", "ch-aime09"] }
 };

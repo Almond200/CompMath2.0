@@ -576,6 +576,72 @@ def reduce_to(t):
     return (2 * t + 1 - (ones % 2)) if t else (ones % 2)
 assert all(reduce_to(t) == 2 * t for t in range(1, 1008)) and reduce_to(0) == 0
 
+# ---- C2.4.7: games solved by exhaustive search ----
+from functools import lru_cache
+def losing(moves, N):
+    W = []
+    for n in range(N + 1): W.append(any(m <= n and not W[n - m] for m in moves))
+    return [n for n in range(N + 1) if not W[n]]
+V["c-next"] = losing((1, 3, 4), 40)[2]; assert losing((1, 3, 4), 400) == [n for n in range(401) if n % 7 in (0, 2)]
+V["ex-cayley"] = setL("2006-cayley-contest-24", dict(zip("ABCDE", range(31, 36))), next(n for n in range(31, 36) if n in losing((1, 3, 4), 40)))
+V["ex-24i3"] = sum(n > 0 for n in losing((1, 4), 2024)); assert V["ex-24i3"] == 809
+bj = [{"B": False, "J": False}]                       # whoever has to move with no coin left has lost
+for n in range(1, 2015):
+    row = {"J": any(m <= n and not bj[n - m]["B"] for m in (1, 3))}
+    row["B"] = (not row["J"]) if n == 1 else any(m <= n and not bj[n - m]["J"] for m in (2, 4))
+    bj.append(row)
+assert bj[2013]["J"] and not bj[2013]["B"] and bj[2014]["J"] and bj[2014]["B"]; V["ex-13b"] = "B"; LETTER["2013-amc-12b-18"] = ("B", 0)
+assert all(not bj[5 * k]["J"] and not bj[5 * k]["B"] for k in range(1, 402)) and all(not bj[5 * k + 3]["B"] and bj[5 * k + 4]["J"] for k in range(402))
+@lru_cache(None)
+def chomp(rows):
+    for i in range(len(rows)):
+        for j in range(rows[i]):
+            if (i, j) != (0, 0) and not chomp(tuple(min(r, j) if k >= i else r for k, r in enumerate(rows))): return True
+    return False
+assert all(chomp((w,) * h) for h in range(1, 5) for w in range(1, 5) if h * w > 1) and not chomp((2, 1)) and chomp((3, 3, 2)); V["c-steal"] = "C"
+V["w-23"] = sum(n > 0 for n in losing((2, 3), 100))
+@lru_cache(None)
+def three(p):
+    for i in range(3):
+        r = abs(p[i - 1] - p[i - 2])
+        if r < p[i] and not three(tuple(sorted(p[:i] + (r,) + p[i + 1:]))): return True
+    return False
+lost = [x for x in range(1, 400) if not three(tuple(sorted((10, x, 30))))]; V["w-18c"] = max(lost); assert three((10, 20, 30)) is False
+@lru_cache(None)
+def expo(k):                                          # (mover wins, moves of the loser before the end, as large as the winner's free choices allow)
+    if k >= 101: return (False, 0)
+    kids = [expo(k + s) for s in (1, 2)]
+    good = [c for c in kids if not c[0]]
+    return (True, max(c[1] for c in good)) if good else (False, 1 + max(c[1] for c in kids))
+assert expo(1)[0]; V["w-14h"] = expo(1)[1]
+def stone(start):
+    @lru_cache(None)
+    def go(pos, seen):
+        r, c = pos
+        for q in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
+            if 0 <= q[0] < 5 and 0 <= q[1] < 5 and not seen >> (5 * q[0] + q[1]) & 1 and not go(q, seen | 1 << (5 * q[0] + q[1])): return True
+        return False
+    return go(start, 1 << (5 * start[0] + start[1]))
+V["w-25p"] = sum(stone((r, c)) for r in range(5) for c in range(5)); assert not stone((0, 0)) and stone((0, 1))
+V["w-26u"] = setL("2026-umd-hsmc-part-i-23", dict(zip("ABCDE", (253, 500, 505, 506, 507))), sum(n > 0 for n in losing((1, 4, 5), 2026)))
+@lru_cache(None)
+def walls(t):
+    for i, w in enumerate(t):
+        for k in (1, 2):
+            for a in range(w - k + 1):
+                if not walls(tuple(sorted(x for x in t[:i] + t[i + 1:] + (a, w - k - a) if x))): return True
+    return False
+opts = {"A": (6, 1, 1), "B": (6, 2, 1), "C": (6, 2, 2), "D": (6, 3, 1), "E": (6, 3, 2)}
+hits = [l for l, t in opts.items() if not walls(tuple(sorted(t)))]; assert len(hits) == 1
+assert not any(walls(t) for t in ((1, 1, 2, 2), (2, 2, 2, 2), (1, 1, 3, 3), (2, 2, 3, 3)))
+V["w-21b"] = hits[0]; LETTER["2021-spring-amc-10b-24"] = (hits[0], 0)
+V["r-pow2"] = sum(n > 0 for n in losing([2 ** e for e in range(11)], 1000))
+@lru_cache(None)
+def board(row, david):
+    if len(row) == 1: return row[0] == 1
+    res = (board(row[:i] + (v,) + row[i + 2:], not david) for i in range(len(row) - 1) for v in {(row[i] + row[i + 1]) % 2, row[i] * row[i + 1]})
+    return any(res) if david else all(res)
+assert [n for n in range(2, 15) if board(tuple(i % 2 for i in range(1, n + 1)), True)] == list(range(2, 15, 2)); V["ch-hmmt11"] = 2 * 2011
 if "--print" in sys.argv:
     for k_, v in V.items(): print(k_, v)
 finish("combinatorics-2/C2.4", V, LETTER)

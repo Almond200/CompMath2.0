@@ -15,7 +15,7 @@ Start with a count below a sloping line, done in two directions.
 
 Counting by columns uses floors, $\left\lfloor\frac{3x}4\right\rfloor$, and counting by rows uses ceilings, $\left\lceil\frac{4y}3\right\rceil$. The two totals agree because they count the same points. The points on the line, $(4,3)$ and $(8,6)$ in {{ref:fig:layers}}, are the ones a change from $\le$ to $<$ removes, and a careless exchange of axes counts them in the wrong set. Section 1 turns the exchange into an algorithm: the sum over columns becomes a sum over rows with the roles of slope and denominator swapped, and the new denominator is smaller, as in the Euclidean algorithm.
 
-Section 2 counts fractions with bounded denominators in the same way and finds the least denominator between two fractions. Section 3 maximizes a remainder, or counts distinct floors, by grouping the values of $k$ that give the same quotient. Section 4 returns to the least representatives (N3.6.5) for pieces given by a formula. Section 5 is a laboratory whose problems do not say which tool they need.
+Section 2 counts fractions with bounded denominators in the same way and finds the least denominator between two fractions. Section 3 maximizes a remainder, or counts distinct floors, by grouping the values of $k$ that give the same quotient. Section 4 returns to the least representatives (N3.6.5) for pieces given by a formula. Section 5 is a laboratory whose problems do not say which tool they need. An optional last section shows two floor sequences that share all positive integers between them.
 
 ### What you need
 
@@ -226,6 +226,37 @@ The first Example pairs the divisors of a common multiple.
 {{item:p-aime02}}
 
 {{item:p-hmmt22}}`
+    },
+    "N3.9.6": {
+      body: String.raw`### Two sequences that share the integers
+
+Compare $\left\lfloor n\sqrt2\right\rfloor$ and $\left\lfloor n\left(2+\sqrt2\right)\right\rfloor$ for $n=1,2,3,\dots$.
+$$\begin{array}{c|cccccccc}n&1&2&3&4&5&6&7&8\\\hline\left\lfloor n\sqrt2\right\rfloor&1&2&4&5&7&8&9&11\\\left\lfloor n(2+\sqrt2)\right\rfloor&3&6&10&13&17&20&23&27\end{array}$$
+Up to $11$ every integer appears exactly once, in the first sequence or the second. The two are linked by $\frac1{\sqrt2}+\frac1{2+\sqrt2}=1$. The first sequence takes a share of $\frac1{\sqrt2}$ of the integers in the long run, the second a share of $\frac1{2+\sqrt2}$. That the shares add to $1$ makes the pattern possible, but does not yet prove it.
+
+:::theorem beatty | Beatty's theorem | = Beatty's theorem; Rayleigh's theorem
+Let $\alpha,\beta>1$ be irrational with $\frac1\alpha+\frac1\beta=1$. Then every positive integer is a term of exactly one of the sequences $\lfloor n\alpha\rfloor$ and $\lfloor n\beta\rfloor$, $n=1,2,3,\dots$, and occurs in it only once.
+:::
+
+__Proof.__ Fix a positive integer $N$ and count the terms less than $N$. We have $\lfloor n\alpha\rfloor<N$ exactly when $n\alpha<N$, that is, $n<\frac N\alpha$. Since $\frac N\alpha$ is irrational, there are $\left\lfloor\frac N\alpha\right\rfloor$ such $n$. In the same way the other sequence has $\left\lfloor\frac N\beta\right\rfloor$ terms less than $N$.
+
+The numbers $\frac N\alpha$ and $\frac N\beta$ have the sum $N$ and neither is an integer. So their fractional parts add up to $1$, and
+$$\left\lfloor\frac N\alpha\right\rfloor+\left\lfloor\frac N\beta\right\rfloor=N-1.$$
+The two sequences together have $N-1$ terms less than $N$ and, by the same count, $N$ terms less than $N+1$. So exactly one term equals $N$. $\square$
+
+The proof used irrationality twice.
+
+{{item:c-ratbeatty}}
+
+{{item:e-missing}}
+
+### Practice
+
+{{item:p-root3}}
+
+{{item:p-golden}}
+
+{{item:p-partner}}`
     }
   },
   close: {
@@ -258,6 +289,47 @@ This chapter ends Number Theory III. The same habits run through the book: an in
 - [[chicken-mcnugget]] The largest amount two coins cannot pay.`
   },
   items: {
+    "c-ratbeatty": {
+      kind: "checkpoint",
+      q: String.raw`Take $\alpha=\frac32$ and $\beta=3$. Then $\frac1\alpha+\frac1\beta=1$, but both are rational. What happens?`,
+      choices: [String.raw`Every positive integer still appears exactly once.`, String.raw`Some integers appear twice and others never.`, String.raw`Some integers appear twice, but none is missing.`, String.raw`Some integers are missing, but none appears twice.`],
+      answer: "B",
+      solution: String.raw`The sequences are $1,3,4,6,7,9,\dots$ and $3,6,9,\dots$. The multiples of $3$ appear in both, and $2,5,8,\dots$ appear in neither. For $N=3$ both $\frac N\alpha=2$ and $\frac N\beta=1$ are integers. The floors then add up to $N$ and not $N-1$, and the count in the proof breaks down.`
+    },
+    "e-missing": {
+      kind: "example", 
+      title: "The missing integers",
+      problem: String.raw`The integers $3,6,10,13,\dots$ are the positive integers that are not of the form $\left\lfloor n\sqrt2\right\rfloor$. Which number is the $100$th in this list?`,
+      solution: String.raw`Look for the partner of $\alpha=\sqrt2$. From $\frac1\beta=1-\frac1{\sqrt2}=\frac{\sqrt2-1}{\sqrt2}$ comes
+$$\beta=\frac{\sqrt2}{\sqrt2-1}=\sqrt2\left(\sqrt2+1\right)=2+\sqrt2.$$
+By {{ref:beatty}} the missing integers are exactly the numbers $\left\lfloor n\left(2+\sqrt2\right)\right\rfloor$, in increasing order. The $100$th is $200+\left\lfloor100\sqrt2\right\rfloor=200+141=341$, since $141^2=19881<20000<142^2$.`
+    },
+    "p-root3": {
+      kind: "practice", answer: "423", prompt: "Enter a number.",
+      title: "Counting the gaps",
+      problem: String.raw`How many of the integers $1,2,\dots,1000$ are not of the form $\left\lfloor n\sqrt3\right\rfloor$ for a positive integer $n$?`,
+      solution: String.raw`It is enough to count the terms that do occur. We have $\left\lfloor n\sqrt3\right\rfloor\le1000$ exactly when $n\sqrt3<1001$, that is, $3n^2<1002001$, or $n^2\le334000$. Since $577^2=332929$ and $578^2=334084$, there are $577$ such $n$. The terms are different because $\sqrt3>1$. So $1000-577=423$ integers are missing.
+
+As a check, the partner is $\beta=\frac{\sqrt3}{\sqrt3-1}=\frac{3+\sqrt3}2\approx2.366$, and $\frac{1001}\beta\approx423.1$.`
+    },
+    "p-golden": {
+      kind: "practice", answer: "774", prompt: "Enter a number.",
+      title: "A pair linked by a sum",
+      problem: String.raw`Let $a_n=\left\lfloor n\alpha\right\rfloor$ with $\alpha=\frac{1+\sqrt5}2$, and let $b_n=a_n+n$. The pairs $(a_n,b_n)$ begin with $(1,2),(3,5),(4,7),(6,10)$. For which $n$ is $2026$ equal to $a_n$ or $b_n$?`,
+      solution: String.raw`Since $\alpha^2=\alpha+1$, we have $b_n=\lfloor n(\alpha+1)\rfloor=\left\lfloor n\alpha^2\right\rfloor$, and $\frac1\alpha+\frac1{\alpha^2}=\frac{\alpha+1}{\alpha^2}=1$. So by {{ref:beatty}} exactly one of the two cases occurs, for exactly one $n$.
+
+If $a_n=2026$, then $\frac{2026}\alpha<n<\frac{2027}\alpha$. With $\frac1\alpha=0.6180340\dots$ the bounds are $1252.14$ and $1252.75$, and no integer lies between them. So $b_n=2026$, and $\frac{2026}{\alpha^2}<n<\frac{2027}{\alpha^2}$. With $\frac1{\alpha^2}=0.3819660\dots$ the bounds are $773.86$ and $774.25$. So $n=774$.
+
+Check: $774\alpha=1252.35\dots$, so $a_{774}=1252$ and $b_{774}=1252+774=2026$.`
+    },
+    "p-partner": {
+      kind: "practice", answer: "\\frac{\\sqrt{13}-1}{2}", prompt: "Enter an exact value.",
+      title: "The partner rule",
+      problem: String.raw`Let $\alpha>1$ be irrational, and suppose that the positive integers not of the form $\lfloor n\alpha\rfloor$ are exactly the numbers $\left\lfloor n\left(\alpha+3\right)\right\rfloor$, for $n=1,2,3,\dots$. Find $\alpha$.`,
+      solution: String.raw`The two sequences share the integers. Then for each $N$ they have together $N-1$ terms less than $N$, so $\left\lfloor\frac N\alpha\right\rfloor+\left\lfloor\frac N{\alpha+3}\right\rfloor=N-1$. Divide by $N$ and let $N$ grow. This gives $\frac1\alpha+\frac1{\alpha+3}=1$.
+
+So $2\alpha+3=\alpha^2+3\alpha$, or $\alpha^2+\alpha-3=0$, with the positive solution $\alpha=\frac{\sqrt{13}-1}2\approx1.303$. It is irrational and greater than $1$, and so is $\alpha+3$. By {{ref:beatty}} it does have the required property.`
+    },
     "e-open": {
       kind: "example",
       title: "Columns and rows below a line",

@@ -32,7 +32,7 @@ There is hardly ever only one way. Many solutions show a second one, and if both
 - __Probability__ (Chapters C1.5 to C1.7): equally likely outcomes, conditions and independence, averages of data, lengths and areas, and expected values.
 - __Step by step__ (Chapter C1.8): paths, recurrences, graphs and states.
 - __Choosing the method__ (Chapter C1.9): mixed problems without a label.
-- __Logic__ (Chapter C1.10): what follows from the conditions, and how do we know that there is no second solution?
+- __Logic__ (Chapter C1.10): what follows from the conditions, and how do we know that there is no second solution? The last section asks who can always win a game.
 
 ### The problems
 
@@ -294,7 +294,8 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Universe", def: String.raw`The set of all objects that we look at in a problem.`, at: "C1.1.1" },
     { term: "Venn diagram", def: String.raw`A picture in which sets are regions. Two sets divide the universe into four pieces.`, at: "C1.1.3", card: "inclusion-exclusion" },
     { term: "Walk", def: String.raw`A sequence of points of a graph in which neighbors are joined by an edge. Points may be repeated.`, at: "C1.8:def-graph", card: "walk-counting-dp" },
-    { term: "Weighted mean", def: String.raw`A mean in which some values count more than others.`, at: "C1.6:thm-weighted", card: "weighted-average" }
+    { term: "Weighted mean", def: String.raw`A mean in which some values count more than others.`, at: "C1.6:thm-weighted", card: "weighted-average" },
+    { term: "Winning strategy", def: String.raw`A plan for a game that has an answer to every move of the opponent and leads to a win.`, at: "C1.10:thm-leave", card: "strategy-stealing" },
   ],
 
   index: [
@@ -355,6 +356,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "first or last step", at: ["C1.8.2"] },
     { term: "fixed order of some objects", at: ["C1.2.3"] },
     { term: "flags and colorings", find: String.raw`\bflags?\b|\bcolorings?\b` },
+    { term: "games and strategies", find: String.raw`winning strateg|whoever takes the last stone` },
     { term: "gaps", at: ["C1.3.1"] },
     { term: "geometric distribution", at: ["C1.7.4", "C1.7.6"] },
     { term: "graphs", at: ["C1.8.3"] },

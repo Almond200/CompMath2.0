@@ -302,4 +302,8 @@ for slug, want in (("2008-lehigh-math-contest-19", V["e-lehigh08"]), ("2006-lehi
     else:
         want = sp.Rational(want.numerator, want.denominator) if isinstance(want, F) else sp.sympify(want)
         assert sp.simplify(got - want) == 0, (slug, LIVE[slug])
+# CR-20: integer-valued polynomials
+_q = sp.interpolate([(0, 2), (1, 5), (2, 11)], x_); assert _q.subs(x_, -1) == 2 and sp.Poly(_q, x_).LC() == sp.Rational(3, 2)
+V["p-intneg"] = sp.interpolate([(0, 1), (1, 2), (2, 4), (3, 8)], x_).subs(x_, -2)
+V["p-intc"] = sum(all((k ** 3 + c * k) % 6 == 0 for k in range(-30, 31)) for c in range(1, 101))
 finish("algebra-3/A3.7", V, LETTER)
