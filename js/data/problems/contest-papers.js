@@ -62,6 +62,15 @@ window.MATH_CONTEST_PAPERS = {
     "url": "https://berkeley.mt/archives/bmmt-2026/individual-problems.pdf"
   },
   // ==== BmMT end
+  "2026 BMT Algebra": {
+    "url": "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+  },
+  "2026 BMT Discrete Math": {
+    "url": "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+  },
+  "2026 BMT Geometry": {
+    "url": "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+  },
   "2025 BMT Algebra": {
     "url": "https://berkeley.mt/archives/bmt-2025/algebra-problems.pdf",
     "solUrl": "https://berkeley.mt/archives/bmt-2025/algebra-solutions.pdf"

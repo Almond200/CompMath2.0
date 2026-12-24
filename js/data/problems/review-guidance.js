@@ -16656,5 +16656,1370 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2026-mmaths-individual-1": {
+    "practiceCard": "bound-and-construct",
+    "insight": "When the total fills the shelves with nothing left over, every shelf must be exactly full. Ask which book is hardest to fit on a full shelf.",
+    "check": "A lower bound of six from the total width is not an answer until a packing into six shelves is found or ruled out.",
+    "diagnostic": {
+      "question": "Which step in packing the books needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Turning the total into a condition",
+          "task": "Add the widths and divide by 12. What does a remainder of zero say about the empty space on each of six shelves?",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "Testing the 5-inch books",
+          "task": "List every way to make 12 inches from widths 3, 4, 5 and 6 that uses at least one 5.",
+          "card": "casework-method"
+        },
+        "connect": {
+          "label": "Showing seven shelves suffice",
+          "task": "Write out seven groups of total width at most 12 that use each book once."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your packing uses five 4s, five 5s, four 6s and one 3, and explain why one shelf fewer is impossible."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-2": {
+    "practiceCard": "functional-substitution",
+    "insight": "Keep the whole expression mx + b together. The condition turns it into a multiple of the slope, so the first coordinate is never needed.",
+    "check": "Write f(x − 1) as f(x) − m and f(x − 2) as f(x) − 2m to check the coefficient 3.",
+    "diagnostic": {
+      "question": "Which step in finding the slope needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Substituting shifted inputs",
+          "task": "Write f(x − 1) and f(x − 2) in terms of f(x) and m.",
+          "card": "functional-substitution"
+        },
+        "recognition": {
+          "label": "Seeing that 2026 drops out",
+          "task": "Solve f(x) = 2f(x) − 3m for f(x) and compare it with the given second coordinate."
+        },
+        "carelessness": {
+          "label": "Counting the slopes",
+          "task": "Find b for your slope and confirm that the line satisfies the condition at x = 2026."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your slope with a small point such as (1, 15) in place of (2026, 15). The slope should not change."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-3": {
+    "practiceCard": "completing-the-square",
+    "insight": "Three points on one circle form a right triangle exactly when two of them are ends of a diameter.",
+    "check": "A right triangle has only one hypotenuse, so counting by diameters counts each triangle once.",
+    "diagnostic": {
+      "question": "Which step in counting the right triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the circle",
+          "task": "Complete both squares and state the center and radius.",
+          "card": "completing-the-square"
+        },
+        "carelessness": {
+          "label": "Listing the lattice points",
+          "task": "Solve u² + v² = 25 in integers, including the solutions with a zero."
+        },
+        "concept": {
+          "label": "Using the diameter",
+          "task": "Explain why the hypotenuse of a triangle inscribed in this circle is a diameter.",
+          "card": "thales-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your method on the circle x² + y² = 1, whose four lattice points give 4 right triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-4": {
+    "practiceCard": "distance-midpoint",
+    "insight": "A map that preserves distance sends midpoints to midpoints. Look for the two given points whose midpoint is the target.",
+    "check": "The image should be √2/2 from all three given images, because the original point is √2/2 from all three corners.",
+    "diagnostic": {
+      "question": "Which step in locating the image needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Describing the point by distances",
+          "task": "Find the distances from (1/2, 1/2) to the three given points.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Carrying the midpoint across",
+          "task": "Explain why only one point lies at distance √2/2 from both ends of a segment of length √2."
+        },
+        "carelessness": {
+          "label": "Averaging the right images",
+          "task": "Match f(1, 0) and f(0, 1) with their values before averaging."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your image point is the same distance from (1, 3), (1, 4) and (2, 3)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-5": {
+    "practiceCard": "lcm-common-multiples",
+    "insight": "Turn each line into a set of numbers for which the speaker would say it. A statement about what the other person could work out limits the speaker's own number.",
+    "check": "Each reply is about the speaker's own number, not the listener's. Test a candidate such as 12 against Cat's \"Yes!\" to see why it fails.",
+    "diagnostic": {
+      "question": "Which step in following the conversation needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Reading a statement about an LCM",
+          "task": "Find two different two-digit numbers that have the same LCM with 12. Then try to do so with 13.",
+          "card": "lcm-common-multiples"
+        },
+        "starting": {
+          "label": "Turning \"No\" into a condition",
+          "task": "List the two-digit primes whose reversal is a different two-digit prime."
+        },
+        "recognition": {
+          "label": "Using the absolute difference",
+          "task": "For the pair 17 and 71, find the number that is equally far from both.",
+          "card": "truth-tellers-logic"
+        },
+        "connect": {
+          "label": "Finishing with divisibility by 8",
+          "task": "Compute the midpoint of each reversible prime pair and keep the multiples of 8."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Replay the conversation with your pair and check that each speaker would really give each answer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-6": {
+    "practiceCard": "unfold-the-bounces",
+    "insight": "The three coordinates move independently. Find the least total change in each one before combining them.",
+    "check": "Going to the nearer face first costs less: from 4 the total is 4 + 10, not 6 + 10.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest flight needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Working in one coordinate",
+          "task": "On the segment from 0 to 10, find the shortest walk from 4 that visits both ends."
+        },
+        "concept": {
+          "label": "Unfolding the reflections",
+          "task": "Replace each bounce by a reflection of the box and draw the resulting straight segment.",
+          "card": "unfold-the-bounces"
+        },
+        "connect": {
+          "label": "Combining the three directions",
+          "task": "Find the length of a segment whose coordinates change by 14, 13 and 11.",
+          "card": "distance-3d"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your path touches all six faces and compare its squared length with 14² + 13² + 11²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-7": {
+    "practiceCard": "forced-entries",
+    "insight": "Three terms determine the whole sequence, so the question is how long each start survives before a term becomes negative.",
+    "check": "The next term uses the third and second terms from the end, not the last one. In 0, 1, 2, 1 the term after the last 1 is 2 − 1 − 2.",
+    "diagnostic": {
+      "question": "Which step in extending the sequence needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Solving for the next term",
+          "task": "Write the equation for a₄ in terms of a₁ and a₂, then for a₅.",
+          "card": "forced-entries"
+        },
+        "concept": {
+          "label": "Limiting the starts",
+          "task": "Explain why no term with two later partners can exceed 2, and list the starts that remain.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Applying the rule in order",
+          "task": "Extend 2, 0, 1 term by term and mark which two terms each new one uses."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify your longest sequence by checking every sum aᵢ + aᵢ₊₁ + aᵢ₊₃, then test whether one more term is possible at either end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-8": {
+    "practiceCard": "cauchy-schwarz",
+    "insight": "After factoring, pair the factors so that each pair has a constant sum. That is the shape Cauchy-Schwarz needs.",
+    "check": "Use 6 − x and 8 − x, not x − 6 and x − 8, so that every factor is nonnegative on the interval.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring the radicands",
+          "task": "Factor both quadratics and write each factor with a sign that makes it nonnegative for 1 ≤ x ≤ 6."
+        },
+        "concept": {
+          "label": "Choosing the pairs for Cauchy-Schwarz",
+          "task": "Add x − 1 to each of 6 − x and 8 − x. Then do the same with x + 3 and find a pairing with constant sums.",
+          "card": "cauchy-schwarz"
+        },
+        "connect": {
+          "label": "Finding where equality holds",
+          "task": "Set the two ratios equal and solve the resulting linear equation.",
+          "card": "cauchy-schwarz"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your maximum with the value of the expression at x = 13/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-9": {
+    "practiceCard": "cyclic-perpendicular-diagonals",
+    "insight": "Perpendicular diagonals make the squares of opposite sides add to the square of the diameter. Combine that with Ptolemy and the power of the intersection point.",
+    "check": "The equation has a second root. The diagonals cross inside the circle, so 269/4 − R² must be positive.",
+    "diagnostic": {
+      "question": "Which step in finding the circumradius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Relating opposite sides to the diameter",
+          "task": "In a circle of radius R, two arcs add to 180°. Show that the squares of their chords add to 4R².",
+          "card": "cyclic-perpendicular-diagonals"
+        },
+        "concept": {
+          "label": "Applying Ptolemy",
+          "task": "Write ac + bd in terms of the diagonals and express (a + c)² with it.",
+          "card": "ptolemys-theorem"
+        },
+        "recognition": {
+          "label": "Bringing in the intersection point",
+          "task": "Express the power of P using the distances from the center to the two diagonals.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Rejecting the extra root",
+          "task": "Substitute both values of R² into 269/4 − R² and interpret the sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "With R = 7, check that a + c and b + d are 18 ± √2 and that their sum is 36."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-10": {
+    "practiceCard": "mobius-inversion",
+    "insight": "The switches are settled one at a time from the smallest label, so there is only one set that works. The question is which switches are in it.",
+    "check": "The missing switches 1 and 2 matter. Bulb 4 needs its own switch because neither 1 nor 2 exists to turn it on.",
+    "diagnostic": {
+      "question": "Which step in finding the flipped switches needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Settling switches in order",
+          "task": "Decide switches 3 through 12 one at a time and record which are flipped."
+        },
+        "recognition": {
+          "label": "Spotting the pattern",
+          "task": "Compare the flipped odd labels up to 25 with the odd squarefree numbers."
+        },
+        "concept": {
+          "label": "Inverting the divisor sum",
+          "task": "Add imaginary switches 1 and 2, write the divisor sum for bulb n modulo 2, and invert it.",
+          "card": "mobius-inversion"
+        },
+        "carelessness": {
+          "label": "Counting squarefree labels",
+          "task": "Count odd squarefree numbers up to 50, then up to 200, removing multiples of 9, 25, 49, 121 and 169."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your set for labels 3 through 12 with the one you get by settling the switches in order: 3, 4, 5, 7, 11, 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-11": {
+    "practiceCard": "uniform-overcount",
+    "insight": "Slide the polygon around the circle. The collection changes only when vertices cross division points, and at that moment each such vertex has a free choice.",
+    "check": "At a crossing position the two choices where every vertex moves the same way are the collections just before and just after it.",
+    "diagnostic": {
+      "question": "Which step in counting the collections needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning the polygon",
+          "task": "For m = 4, describe which arcs are used just before and just after a vertex reaches a division point."
+        },
+        "concept": {
+          "label": "Counting vertices on division points",
+          "task": "Find how many vertices of a regular 10-gon can be on division points at once, and explain the role of gcd(10, 12)."
+        },
+        "carelessness": {
+          "label": "Removing repeats",
+          "task": "For m = 3, list all 2³ choices at one crossing position and mark those that also come from a nearby position.",
+          "card": "uniform-overcount"
+        },
+        "connect": {
+          "label": "Treating m = 12 separately",
+          "task": "Explain why the regular 12-gon gives one collection even though every vertex has two arcs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on m = 4, which should give 45 collections."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-mmaths-individual-12": {
+    "practiceCard": "power-of-a-point",
+    "insight": "The tangent at T and the two secants through Q give three pairs of similar triangles. Multiplying their ratios removes Q from the problem.",
+    "check": "D is the foot of the altitude, so BD and DC come from the right triangles. The bisector condition is only that MB = MC.",
+    "diagnostic": {
+      "question": "Which step in reducing the tangency condition needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the tangent from Q",
+          "task": "Name the triangle similar to QAT that contains B, and write the ratio of sides.",
+          "card": "power-of-a-point"
+        },
+        "concept": {
+          "label": "Eliminating Q",
+          "task": "Write all three ratios at Q and multiply them so that QT, QB and QC cancel.",
+          "card": "triangle-similarity"
+        },
+        "recognition": {
+          "label": "Using D on two chords",
+          "task": "Show that BD/DC equals TB/TC when M is the midpoint of arc BC.",
+          "card": "angle-bisector-circumcircle"
+        },
+        "connect": {
+          "label": "Reducing to BC²",
+          "task": "Express BD, DC and MB² in terms of x = BC² and the sides 6 and 8.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your value of BC² is about 54.70 and satisfies 9x² − 392x − 5488 = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-1": {
+    "practiceCard": "linear-elimination",
+    "insight": "A point on a graph satisfies its equation. After substituting, look for a combination that is already a multiple of a + b.",
+    "check": "Solving for both variables gives a = 7/8 and b = 11/8, which should satisfy both original equations.",
+    "diagnostic": {
+      "question": "Which step in using the intersection point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Substituting the point",
+          "task": "Replace x by a − 1 and y by b − 1 in both equations."
+        },
+        "carelessness": {
+          "label": "Collecting terms",
+          "task": "Expand 4(a − 1) + 5(b − 1) = b and move every variable to one side.",
+          "card": "linear-elimination"
+        },
+        "recognition": {
+          "label": "Reading off the sum",
+          "task": "Before solving for a and b separately, compare each equation with a multiple of a + b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with a = 7/8 and b = 11/8 in both equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-2": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "The product of the two left sides involves only xy and its reciprocal, so there is no need to find x and y.",
+    "check": "The product has four terms. The two middle ones are both 1.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing to multiply",
+          "task": "Expand (x + 1/y)(y + 1/x) and collect the terms."
+        },
+        "concept": {
+          "label": "Solving p + 1/p = 2",
+          "task": "Clear the fraction and factor the quadratic.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Confirming real solutions",
+          "task": "Use xy = 1 to replace 1/y by x in the first equation and find x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with x = 3/2 and y = 2/3 in both equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-3": {
+    "practiceCard": "time-per-leg",
+    "insight": "Follow the bike. It goes forward, back at walking speed, then forward again, and the two forward rides are equal by symmetry.",
+    "check": "The time to close the gap uses the sum of the two walking speeds, because Viraj and Jonathan walk toward each other.",
+    "diagnostic": {
+      "question": "Which step in following the three travelers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the first two legs",
+          "task": "Mark everyone's position when the first ride ends and when Viraj meets Jonathan.",
+          "card": "time-per-leg"
+        },
+        "concept": {
+          "label": "Closing the gap",
+          "task": "Two people 28t miles apart walk toward each other at 7 mph each. Find the time and the meeting point.",
+          "card": "several-rates"
+        },
+        "recognition": {
+          "label": "Comparing the two rides",
+          "task": "Explain why Jessica and Jonathan must spend equal times on the bike."
+        },
+        "connect": {
+          "label": "Averaging over the trip",
+          "task": "Divide Jonathan's total distance by the total time, not the mean of the two speeds.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use t = 1 hour and check that Jessica also covers 56 miles in 4 hours."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-4": {
+    "practiceCard": "linear-recurrence",
+    "insight": "A sum of two geometric sequences obeys a recurrence whose two coefficients are the sum and product of the ratios.",
+    "check": "The pattern 1, 12, 124, 1248 invites the guess 12496, 124992. The recurrence is what proves it.",
+    "diagnostic": {
+      "question": "Which step in extending the sequence needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Writing the recurrence",
+          "task": "Show that uⁿ and vⁿ both satisfy tₙ₊₂ = (u + v)tₙ₊₁ − uv tₙ, and so does any sum of multiples of them.",
+          "card": "linear-recurrence"
+        },
+        "starting": {
+          "label": "Finding the coefficients",
+          "task": "Use the four given terms to write two linear equations for p and q."
+        },
+        "carelessness": {
+          "label": "Computing c₅ and c₆",
+          "task": "Apply the recurrence twice, keeping the minus sign on the second term."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with the ratios 10 and 2: find the two first terms and compute c₆ directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-5": {
+    "practiceCard": "vietas-general",
+    "insight": "Write the condition and the target with the elementary symmetric sums. The target turns out to be a multiple of what the condition gives.",
+    "check": "The case a = 0 also makes the cube sum zero, but then the three roots are not distinct.",
+    "diagnostic": {
+      "question": "Which step in using the condition on the roots needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the symmetric sums",
+          "task": "Write r + s + t, rs + st + tr and rst with their signs.",
+          "card": "vietas-general"
+        },
+        "concept": {
+          "label": "Expressing the cube sum",
+          "task": "Write p₃ = e₁³ − 3e₁e₂ + 3e₃ and substitute.",
+          "card": "newtons-sums"
+        },
+        "connect": {
+          "label": "Rewriting the target",
+          "task": "Expand (r − s)² + (s − t)² + (t − r)² in terms of e₁ and e₂."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve a² + 3a = 3 for one value of a and check numerically that the target is 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-6": {
+    "practiceCard": "floor-basics",
+    "insight": "Write n as m² + r. Both sides are then m plus a small correction that depends only on how r compares with m.",
+    "check": "The problem allows negative n, so show that no negative integer works before counting the positive ones.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing n between squares",
+          "task": "Write n = m² + r and state the floor and ceiling of √n for 1 ≤ r ≤ 2m.",
+          "card": "floor-basics"
+        },
+        "concept": {
+          "label": "Splitting the remainder",
+          "task": "For m = 5, compute both sides for r = 1 through 10 and find the exception.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Handling negative values",
+          "task": "Put n = −k and move the minus signs through the floor and ceiling."
+        },
+        "carelessness": {
+          "label": "Counting the exceptions",
+          "task": "Count squares up to 2026 and numbers m(m + 1) up to 2026."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the claim for n from 1 to 12. The failures should be 1, 2, 4, 6, 9 and 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-7": {
+    "practiceCard": "finite-differences",
+    "insight": "The constant term is f(0), the value just before the three given ones. Finite differences connect four consecutive values of a cubic.",
+    "check": "Every triple of digits is allowed. The polynomial may have non-integer coefficients.",
+    "diagnostic": {
+      "question": "Which step in summing the constant terms needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Linking four consecutive values",
+          "task": "Compute the third difference of x³ at x = 0, 1, 2, 3 and explain why lower-degree terms do not affect it.",
+          "card": "finite-differences"
+        },
+        "starting": {
+          "label": "Counting the polynomials",
+          "task": "Explain why each triple of values comes from exactly one monic cubic."
+        },
+        "connect": {
+          "label": "Averaging over the digits",
+          "task": "Find the average of 3f(1) − 3f(2) + f(3) − 6 when each value is uniform on 0 to 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your formula for the constant term on f(x) = x³, whose values 1, 8 and 27 give 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-8": {
+    "practiceCard": "cauchy-schwarz",
+    "insight": "The radicands do not add to a multiple of a + b + c. Give them weights first so that they do.",
+    "check": "The unweighted bound √(3(5a + 4b + 6c)) is not constant, so it does not give a maximum.",
+    "diagnostic": {
+      "question": "Which step in bounding the sum of roots needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing the weights",
+          "task": "Find u, v, w so that the coefficients of a, b and c in the weighted sum are equal."
+        },
+        "concept": {
+          "label": "Applying Cauchy-Schwarz with weights",
+          "task": "Write each root as (1/√u) · √(u · radicand) and apply the inequality.",
+          "card": "cauchy-schwarz"
+        },
+        "connect": {
+          "label": "Finding the equality case",
+          "task": "Set 2√(a + 2b) = √(2b + 3c) = √(3c + 4a) with a + b + c = 1 and solve."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Evaluate the expression at (3/25, 6/25, 16/25). It should be √15, about 3.873."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-9": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "Look for a quadratic solution first, because x² + ax + b is itself quadratic. Its powers then turn out to be the only solutions.",
+    "check": "The inequality is strict. When (a − 1)² = 4b the polynomial has one repeated root.",
+    "diagnostic": {
+      "question": "Which step in classifying the polynomials needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a quadratic solution",
+          "task": "Put P(x) = x² + ux + v and compare coefficients on both sides.",
+          "card": "comparing-coefficients"
+        },
+        "concept": {
+          "label": "Proving there are no others",
+          "task": "Suppose two monic solutions of the same degree differ by R. Compare the degrees on both sides.",
+          "card": "proving-uniqueness"
+        },
+        "recognition": {
+          "label": "Turning real roots into a condition",
+          "task": "Write the condition for x² + (a − 1)x + b to have two distinct real roots.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Counting the pairs",
+          "task": "For k = a − 1, count the b with 4b < k², and find where the cap b ≤ 200 takes over."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your quadratic with a = 3 and b = 0 by expanding both sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-algebra-10": {
+    "practiceCard": "geometric-series",
+    "insight": "The good numbers form a set made of two smaller copies of itself. Find the gap between the copies, and the area satisfies a linear equation.",
+    "check": "The triangle over a gap of length g has height g/2, because the farthest point is in the middle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the largest good fraction",
+          "task": "Sum the binary fraction 0.101010… and compare it with 1.",
+          "card": "geometric-series"
+        },
+        "concept": {
+          "label": "Splitting by the first digits",
+          "task": "Describe the good fractions that begin 0.0 and those that begin 0.10 as scaled copies of the whole set.",
+          "card": "name-the-whole-expression"
+        },
+        "recognition": {
+          "label": "Turning gaps into area",
+          "task": "Sketch f over a gap of length g and find the area under it."
+        },
+        "carelessness": {
+          "label": "Adding the gaps in [0, 2]",
+          "task": "Find every gap of the good numbers between 2/3 and 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your description with f(3/2) = 1/6 from the problem, which comes from the gap between 4/3 and 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-1": {
+    "practiceCard": "forced-entries",
+    "insight": "A card whose symbol disappears was certainly flipped. Then count how many letters are showing before and after.",
+    "check": "The B at the end is not the original B. It is on the back of card 1 or card 2.",
+    "diagnostic": {
+      "question": "Which step in tracking the flipped cards needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the forced flips",
+          "task": "List the symbols in the first row that are missing from the second row.",
+          "card": "forced-entries"
+        },
+        "recognition": {
+          "label": "Counting letters and numbers",
+          "task": "If two number cards are flipped, find how many letter cards must be flipped to keep two letters showing."
+        },
+        "carelessness": {
+          "label": "Questioning the repeated symbols",
+          "task": "Decide whether the B in the second row can be the same side as the B in the first row."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write a possible back for every card and check that your flips turn the first row into the second."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-2": {
+    "practiceCard": "exponent-tracking",
+    "insight": "In a perfect square the lone prime has to appear a second time, so it divides one of the sums.",
+    "check": "Check the remaining factor too: after 34 · 17 the other sum must be twice a square.",
+    "diagnostic": {
+      "question": "Which step in filling the boxes needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using the perfect square",
+          "task": "Explain why the prime in the last box must divide one of the two sums.",
+          "card": "exponent-tracking"
+        },
+        "starting": {
+          "label": "Listing possible sums",
+          "task": "Find the smallest and largest sum of two of the numbers, and list the even multiples of each prime in that range."
+        },
+        "carelessness": {
+          "label": "Testing each candidate",
+          "task": "For each prime, look for two other numbers with the needed sum and compute the other sum.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Square your answer and factor it. It should be 34 · 32 · 17."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-3": {
+    "practiceCard": "bijection-method",
+    "insight": "Take the sum out of the set. What remains adds to zero, and zero-sum subsets of these six numbers are easy to describe.",
+    "check": "The empty set counts as a zero-sum subset. It gives the six one-element sets.",
+    "diagnostic": {
+      "question": "Which step in counting the sumptuous sets needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Removing the sum",
+          "task": "If the set contains its own sum s, find the sum of the other elements.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "Describing zero-sum subsets",
+          "task": "Show that a zero-sum subset of {±1, ±2, ±4} is a union of opposite pairs."
+        },
+        "carelessness": {
+          "label": "Choosing the extra element",
+          "task": "For a zero-sum subset with one opposite pair, count the elements that can be added.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method on {−2, −1, 1, 2}, which has 8 sumptuous subsets."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-4": {
+    "practiceCard": "bijection-method",
+    "insight": "From any vertex the three edges are the three directions. A walk is a word in x, y, z, and the edge rule forbids equal neighbors.",
+    "check": "Returning needs every direction an even number of times, not only an even number of moves.",
+    "diagnostic": {
+      "question": "Which step in counting the walks needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Encoding the walk",
+          "task": "Write a closed walk of length 4 as a word in x, y, z and mark where the same edge would be reused.",
+          "card": "bijection-method"
+        },
+        "recognition": {
+          "label": "Finding the letter counts",
+          "task": "List the ways to split 6 into three even counts and rule out those with a 4 or a 6."
+        },
+        "concept": {
+          "label": "Forbidding equal neighbors",
+          "task": "Count arrangements of xxyyzz in which the two x's are adjacent, then those with two given pairs adjacent.",
+          "card": "pie"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on 4 moves. The words are xyxy and its relatives, 6 in all."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-5": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Think about the unhelpful answer 1. It rules out only numbers that share a factor with the guess, and large primes can never share a guess.",
+    "check": "The final guess must be the secret number itself, so ruling out every other number is not yet a win.",
+    "diagnostic": {
+      "question": "Which step in finding the number of guesses needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Following the answer 1",
+          "task": "After the guess 22 is answered with 1, list the primes that are ruled out.",
+          "card": "euclidean-algorithm"
+        },
+        "recognition": {
+          "label": "Counting the primes that need separate guesses",
+          "task": "Explain why no number up to 40 is a multiple of two of the primes 11, 13, 17, 19, 23, 29, 31 and 37. Then do the same for 5 or 7 with one of them."
+        },
+        "connect": {
+          "label": "Matching the bound",
+          "task": "Choose nine guesses so that the answer 1 each time leaves only one possible number.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Play the smaller game with numbers 1 to 6, where three guesses are enough and two are not."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-6": {
+    "practiceCard": "pie",
+    "insight": "The last draw can be fixed first. Then ask for the chance that some of its cards never appeared.",
+    "check": "Missing two given cards in one draw has probability 4/20, not (1/2)², because cards are drawn without replacement.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing the last draw",
+          "task": "Explain why the answer does not depend on which three cards come last."
+        },
+        "concept": {
+          "label": "Setting up inclusion-exclusion",
+          "task": "Let Eᵢ be the event that card i is never noted. Write the probability of no Eᵢ.",
+          "card": "pie"
+        },
+        "carelessness": {
+          "label": "Missing several cards at once",
+          "task": "Count the 3-card draws from 6 that avoid one, two and three given cards.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your answer with 0.648875, the decimal value."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-7": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Each prime contributes a factor between 5/2 and 4 to the ratio, and that fixes the number of primes.",
+    "check": "Compare the four candidates as sizes. The smallest exponent sum happens to win here because 2¹² is much larger than 3⁴.",
+    "diagnostic": {
+      "question": "Which step in finding the least number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the ratio",
+          "task": "Express d(n⁴)/d(n) as a product over the exponents of n.",
+          "card": "number-of-divisors"
+        },
+        "recognition": {
+          "label": "Bounding the number of primes",
+          "task": "Find the smallest and largest possible value of (4e + 1)/(e + 1) for e ≥ 1."
+        },
+        "concept": {
+          "label": "Solving for the exponents",
+          "task": "Expand the equation in a and b, move everything to one side and factor.",
+          "card": "sfft"
+        },
+        "carelessness": {
+          "label": "Comparing the candidates",
+          "task": "Compare 2²⁶ · 3²⁰ with 2³⁸ · 3¹⁶ by dividing one by the other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that 105 · 81 = 15 · 27 · 21 and explain which exponents this verifies."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-8": {
+    "practiceCard": "restricted-sequences",
+    "insight": "Only the newest column matters. Record its colors only as equal or different, and record which of its cells can be reached.",
+    "check": "A path may move to the left and come back. That gives nothing new, because the reachable cells of a column are settled by the columns before it and the step inside it.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Testing two columns",
+          "task": "List what can happen when the first column is red over green and the second is any pair of colors."
+        },
+        "concept": {
+          "label": "Choosing the states",
+          "task": "Explain why three types of column are enough.",
+          "card": "restricted-sequences"
+        },
+        "recognition": {
+          "label": "Finding the transitions",
+          "task": "For each type, sort the nine possible next columns into the three types or a dead end.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Running the recurrence",
+          "task": "Compute the second triple and check that it adds to 72."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the 2 × 2 case by counting the 81 colorings directly. There should be 72 that work."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-9": {
+    "practiceCard": "modular-inverse",
+    "insight": "The identity 1/6 + 1/3 + 1/2 = 1 says that n = −1 is a solution. Measure other exponents from there.",
+    "check": "The class n ≡ 1 (mod 4) is not empty. It has one solution in every 100 consecutive integers.",
+    "diagnostic": {
+      "question": "Which step in solving the congruence needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Working modulo 5",
+          "task": "Tabulate 2ⁿ, 3ⁿ and 6ⁿ modulo 5 for n from 0 to 3."
+        },
+        "recognition": {
+          "label": "Using the exponent −1",
+          "task": "Evaluate 6⁻¹ + 3⁻¹ + 2⁻¹ − 1 as fractions and explain what it says for n ≡ −1 (mod 100).",
+          "card": "modular-inverse"
+        },
+        "concept": {
+          "label": "Expanding fourth powers",
+          "task": "Write 16, 81 and 1296 as 1 plus a multiple of 5 and expand the kth powers up to the square term.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Handling n ≡ 1 (mod 4)",
+          "task": "Reduce f(4k + 1) modulo 25 and solve for k, then lift to 125."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check n = 3, where the value is 250, and n = 7, where it is 282250."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-discrete-math-10": {
+    "practiceCard": "monovariant",
+    "insight": "Look only at the leftmost switch that changes. It always goes from on to off, just like the leading digit of a binary number that is decreasing.",
+    "check": "Splitting the row into two equal halves gives a bound that cannot be reached. Leaving one switch out of both blocks gives the right one.",
+    "diagnostic": {
+      "question": "Which step in bounding the number of moves needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying short rows",
+          "task": "Find the largest number of moves for 2, 3 and 4 switches. The values are 1, 2 and 4."
+        },
+        "concept": {
+          "label": "Finding a decreasing quantity",
+          "task": "Read the row as a binary number and explain why a move always lowers it.",
+          "card": "monovariant"
+        },
+        "recognition": {
+          "label": "Improving the bound",
+          "task": "Use one number for the left part and one for the right part, and check that every move lowers at least one of them."
+        },
+        "connect": {
+          "label": "Reaching the bound",
+          "task": "For 4 switches, start with on, on, off, off and find 4 moves that each lower the total by 1.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your formula with the values 1, 4 and 10 for 2, 4 and 6 switches."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The width is removed on both sides, so each dimension of the opening is a full inch smaller.",
+    "check": "Compare with 0.5 times the average of the outer and inner perimeters, 40 and 36.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the frame needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the opening",
+          "task": "Mark the 0.5-inch width on all four sides and write the dimensions of the unshaded rectangle."
+        },
+        "concept": {
+          "label": "Subtracting areas",
+          "task": "Write the shaded area as a difference of two rectangles.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Multiplying decimals",
+          "task": "Compute 13.3 · 6.7 as (10 + 3.3)(10 − 3.3)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Split the frame into four strips without counting a corner twice, and compare the total."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-2": {
+    "practiceCard": "casework-method",
+    "insight": "The right angle can be at any of the three vertices, including the one opposite the side of length 2.",
+    "check": "The distance is to the line BC, so when the angle at B or C is right the distance is a leg.",
+    "diagnostic": {
+      "question": "Which step in listing the right triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the right angle",
+          "task": "Draw one triangle for each possible position of the right angle, with BC = 2 and height 1.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Using the altitude to the hypotenuse",
+          "task": "For the right angle at A, compare the altitude with half the hypotenuse.",
+          "card": "right-triangle-altitude"
+        },
+        "carelessness": {
+          "label": "Adding squares of lengths",
+          "task": "Compute AC² in each case and check that the three values are different.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at (0, 0) and C at (2, 0) and let A = (t, 1). Find each t that gives a right angle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-3": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The center, the house and Justin's end point form a right triangle whose hypotenuse is a radius.",
+    "check": "The question asks for the diameter, not the radius.",
+    "diagnostic": {
+      "question": "Which step in finding the diameter needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the walks",
+          "task": "Mark the center, the house and both end points, and label the distances walked."
+        },
+        "concept": {
+          "label": "Writing the right triangle",
+          "task": "Express the three sides of the triangle in terms of r and apply the Pythagorean theorem.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Solving for r",
+          "task": "Expand (r − 18)² + 576 = r² and cancel r²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Extend Justin's path to a full chord and use the two parts of the diameter through the house: 18(2r − 18) = 24²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-4": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "By symmetry only one of the six small triangles matters, and in it only two altitudes are close.",
+    "check": "At the best point the distances to the two altitudes are equal. Both are 1/6.",
+    "diagnostic": {
+      "question": "Which step in finding the farthest point needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reducing by symmetry",
+          "task": "Draw the three altitudes and label the sides and angles of one of the six small triangles.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "Comparing two distances",
+          "task": "Find the points of the small triangle that are equally far from OA and OM.",
+          "card": "bisector-closer-region"
+        },
+        "carelessness": {
+          "label": "Computing the distance",
+          "task": "In triangle OMX with a right angle at M and a 30° angle at O, find MX.",
+          "card": "special-right-triangles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put M at the origin and AB on the x-axis, and maximize the smaller of the two distances along AM."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-5": {
+    "practiceCard": "thales-theorem",
+    "insight": "Write the radius twice, once from A and once from B. The unknown diameter cancels when the two are combined.",
+    "check": "Finding the diameter first gives 14 + 2√211. It is not needed.",
+    "diagnostic": {
+      "question": "Which step in finding the small radius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the right angles",
+          "task": "Mark the angles at C and D that stand on the diameter AB.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Expressing the tangency",
+          "task": "Drop perpendiculars from the small center to AC and BD and write each as a distance times a sine.",
+          "card": "tangent-facts"
+        },
+        "connect": {
+          "label": "Eliminating the diameter",
+          "task": "From r = 18x/d and r = 28(d − x)/d, add r/18 and r/28."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use similar triangles in place of sines: the small right triangle at A is similar to triangle ABC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-6": {
+    "practiceCard": "circular-segment",
+    "insight": "Describe the chord by its midpoint. A chord misses the triangle when all three vertices lie on the center's side of it.",
+    "check": "P may be outside the triangle even when the chord meets the triangle, so the area ratio of triangle to circle is not the answer.",
+    "diagnostic": {
+      "question": "Which step in finding the region for P needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing a chord from its midpoint",
+          "task": "Draw OP and the chord perpendicular to it at P, for P close to the center and for P close to the circle."
+        },
+        "concept": {
+          "label": "Locating the boundary",
+          "task": "Suppose the chord passes through vertex A. Find the locus of its midpoint P."
+        },
+        "carelessness": {
+          "label": "Adding the area",
+          "task": "Find the area of the part of a circle of radius 1/2 through O that lies within 60° of its diameter from O.",
+          "card": "circular-segment"
+        },
+        "connect": {
+          "label": "Turning area into probability",
+          "task": "Combine the six equal pieces and divide by the area of the large circle.",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your answer with the decimal 0.7067."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-7": {
+    "practiceCard": "space-diagonal",
+    "insight": "The base circle is tilted, so it reaches less than r in the x-direction. Find that reach from the angle between the axis and the x-axis.",
+    "check": "Check the 3 and 6 directions as well: the circle reaches less than 1.5 and less than 3 from its center.",
+    "diagnostic": {
+      "question": "Which step in finding the cone needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating the center of the base",
+          "task": "Use the tangency to x = 0 and x = 2 to find the x-coordinate of the center, then the height of the cone.",
+          "card": "space-diagonal"
+        },
+        "concept": {
+          "label": "Measuring a tilted circle",
+          "task": "A circle has a plane tilted so that its normal makes angle α with the x-axis. Show that it reaches r sin α in the x-direction.",
+          "card": "vector-projection"
+        },
+        "carelessness": {
+          "label": "Computing the volume",
+          "task": "Keep r² as a fraction and substitute it into the cone formula.",
+          "card": "prism-pyramid-volumes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your r with the y-direction: the reach r√40/7 must be at most 3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-8": {
+    "practiceCard": "symmedian-lemoine",
+    "insight": "C is the meeting point of two tangents at Q and R. In triangle PQR that makes PC a symmedian.",
+    "check": "The angle at C between the tangents is the exterior angle, 180° − ∠ACB.",
+    "diagnostic": {
+      "question": "Which step in locating N needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the symmedian",
+          "task": "In triangle PQR, draw the tangents to its circumcircle at Q and R and name the line from P to their intersection.",
+          "card": "symmedian-lemoine"
+        },
+        "concept": {
+          "label": "Placing N on the arc",
+          "task": "Explain why the bisector of angle QPR meets the circle at the midpoint of arc QR.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Chasing the last angles",
+          "task": "With ∠ACB = γ, find ∠QIC and then the base angles of triangle IQN.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your relation on γ = 20°: the angle CNQ should be 95°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-9": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Both given distances end at tangency points on the same circle. The power of A with respect to that circle connects them.",
+    "check": "The equation for a and b factors. The factor 3a + b has no positive solution.",
+    "diagnostic": {
+      "question": "Which step in relating the circles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the power of A",
+          "task": "Let line AD meet ω₄ again. Use similar triangles at D to write the second length as a fraction of AD.",
+          "card": "power-of-a-point"
+        },
+        "concept": {
+          "label": "Finding the radius of ω₄",
+          "task": "Apply the Descartes theorem to the curvatures −1/R, 1/a, 1/b and 1/r.",
+          "card": "descartes-circle-theorem"
+        },
+        "recognition": {
+          "label": "Finding the ratio of the radii",
+          "task": "Equate the two expressions for the power of A and factor the quadratic in a/b."
+        },
+        "connect": {
+          "label": "Fixing the scale",
+          "task": "Place A at the origin, find the center of ω₄ in terms of r, and compute the power directly.",
+          "card": "arbelos"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your result with a = 7 and b = 1: the ratio AD² : AE² should be 13 : 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmt-geometry-10": {
+    "practiceCard": "tangent-facts",
+    "insight": "Everything can be written with AP and the angle at A. The condition AP = PT gives TE from a right triangle.",
+    "check": "Split the quadrilateral along BC. T and P are on opposite sides of BC, so the two areas add.",
+    "diagnostic": {
+      "question": "Which step in finding the triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking the right angles and radii",
+          "task": "Label BP, BD, CP and CE and mark the right angles at D and E.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Using AP = PT",
+          "task": "In right triangle PET find TE in terms of x = AP.",
+          "card": "pythagorean-theorem"
+        },
+        "recognition": {
+          "label": "Relating x and the angle at A",
+          "task": "Write the law of cosines in triangle ABP with AB = (x + 4)cos α.",
+          "card": "law-of-cosines"
+        },
+        "connect": {
+          "label": "Finding the area",
+          "task": "Use the parallel lines BC and DT to find the area of triangle BCT without coordinates."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the triangle with AB = 10, BC = 10√3 and AC = 20: B should be 14 from P."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

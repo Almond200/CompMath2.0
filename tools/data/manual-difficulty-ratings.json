@@ -243,7 +243,11 @@
     "2008 PUMaC Division A Geometry": "https://pumac.princeton.edu/s/PUMaC2008_GeometryA.pdf",
     "2008 PUMaC Division B Geometry": "https://pumac.princeton.edu/s/PUMaC2008_GeometryB.pdf",
     "2008 PUMaC Division A Number Theory": "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryA.pdf",
-    "2008 PUMaC Division B Number Theory": "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryB.pdf"
+    "2008 PUMaC Division B Number Theory": "https://pumac.princeton.edu/s/PUMaC2008_NumberTheoryB.pdf",
+    "2026 MMATHS Individual": "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf",
+    "2026 BMT Algebra": "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf",
+    "2026 BMT Discrete Math": "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf",
+    "2026 BMT Geometry": "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
   },
   "ratings": {
     "2026 AMC 10A, Problem 1": [
@@ -51869,6 +51873,174 @@
     "2026 BmMT Individual, Problem 20": [
       1100,
       "Author estimate (BmMT publishes no solve counts; placed on the collection’s scale by its route and its place in a 20-question paper, the early problems from an easy AMC 8 question up and the last ones to an AMC 10 level): Chase the inscribed angles in the two circles; power of a point at F relates the lengths."
+    ],
+    "2026 MMATHS Individual, Problem 1": [
+      1000,
+      "Author estimate: the widths fill exactly six feet, and one parity check rules six shelves out."
+    ],
+    "2026 MMATHS Individual, Problem 2": [
+      1200,
+      "Author estimate: one substitution, after which the intercept and the 2026 drop out."
+    ],
+    "2026 MMATHS Individual, Problem 3": [
+      1350,
+      "Author estimate: complete the square, list twelve points, then count by diameters."
+    ],
+    "2026 MMATHS Individual, Problem 4": [
+      1000,
+      "Author estimate: a distance-preserving map keeps midpoints, so only two of the three values are needed."
+    ],
+    "2026 MMATHS Individual, Problem 5": [
+      2000,
+      "Author estimate: a chain of statements about knowledge, each of which must be turned into a condition on the numbers."
+    ],
+    "2026 MMATHS Individual, Problem 6": [
+      1800,
+      "Author estimate: reflect the box coordinate by coordinate, then check that one straight path achieves all three bounds."
+    ],
+    "2026 MMATHS Individual, Problem 7": [
+      1700,
+      "Author estimate: the first three terms force the rest, and organized casework over them finds the longest run."
+    ],
+    "2026 MMATHS Individual, Problem 8": [
+      1900,
+      "Author estimate: factor the radicands and pair the factors so that their sums are constant."
+    ],
+    "2026 MMATHS Individual, Problem 9": [
+      2100,
+      "Author estimate: three relations for a quadrilateral with perpendicular diagonals must be combined into one equation for the radius."
+    ],
+    "2026 MMATHS Individual, Problem 10": [
+      2200,
+      "Author estimate: the switch set is unique, and Möbius inversion modulo 2 describes it."
+    ],
+    "2026 MMATHS Individual, Problem 11": [
+      2300,
+      "Author estimate: nine values of m, with choices appearing whenever several vertices land on shared endpoints."
+    ],
+    "2026 MMATHS Individual, Problem 12": [
+      2600,
+      "Author estimate: the tangency becomes one product of chord ratios, followed by a full trigonometric reduction."
+    ],
+    "2026 BMT Algebra, Problem 1": [
+      900,
+      "Author estimate: substitute the point into both lines and add."
+    ],
+    "2026 BMT Algebra, Problem 2": [
+      1080,
+      "Author estimate: multiply the equations and recognize a perfect square."
+    ],
+    "2026 BMT Algebra, Problem 3": [
+      1350,
+      "Author estimate: three legs with two walkers, simplified by a symmetry between Jessica and Jonathan."
+    ],
+    "2026 BMT Algebra, Problem 4": [
+      1550,
+      "Author estimate: a sum of two geometric sequences satisfies a second-order recurrence fixed by the four given terms."
+    ],
+    "2026 BMT Algebra, Problem 5": [
+      1650,
+      "Author estimate: both given and wanted quantities reduce to the same expression in a."
+    ],
+    "2026 BMT Algebra, Problem 6": [
+      1850,
+      "Author estimate: write n between consecutive squares and compare both sides by the size of the remainder."
+    ],
+    "2026 BMT Algebra, Problem 7": [
+      1600,
+      "Author estimate: one finite-difference identity turns the constant term into a linear expression in the three digits."
+    ],
+    "2026 BMT Algebra, Problem 8": [
+      2000,
+      "Author estimate: Cauchy-Schwarz with weights chosen so that the weighted sum is a multiple of a+b+c."
+    ],
+    "2026 BMT Algebra, Problem 9": [
+      2400,
+      "Author estimate: the quadratic solution must be found, then shown to be the only one up to powers."
+    ],
+    "2026 BMT Algebra, Problem 10": [
+      2600,
+      "Author estimate: a self-similar set of reals must be described, with the area found from an equation in itself."
+    ],
+    "2026 BMT Discrete Math, Problem 1": [
+      850,
+      "Author estimate: count how the number of letters showing can stay at two."
+    ],
+    "2026 BMT Discrete Math, Problem 2": [
+      1250,
+      "Author estimate: the unpaired prime must divide one of the two sums, which leaves little to test."
+    ],
+    "2026 BMT Discrete Math, Problem 3": [
+      1450,
+      "Author estimate: remove the sum from the set and count zero-sum subsets."
+    ],
+    "2026 BMT Discrete Math, Problem 4": [
+      1550,
+      "Author estimate: translate the walk into a word in three letters with no two equal neighbors."
+    ],
+    "2026 BMT Discrete Math, Problem 5": [
+      2150,
+      "Author estimate: the bound comes from the answer 1 repeated for every large prime, and a matching strategy must be found."
+    ],
+    "2026 BMT Discrete Math, Problem 6": [
+      1500,
+      "Author estimate: inclusion-exclusion over which cards of the last draw were never noted."
+    ],
+    "2026 BMT Discrete Math, Problem 7": [
+      1950,
+      "Author estimate: bound the number of primes first, then solve an SFFT equation and compare the results."
+    ],
+    "2026 BMT Discrete Math, Problem 8": [
+      2300,
+      "Author estimate: a three-state recurrence on columns, where the hard part is choosing the states."
+    ],
+    "2026 BMT Discrete Math, Problem 9": [
+      2350,
+      "Author estimate: one residue class comes from inverses, and the binomial expansion decides the other."
+    ],
+    "2026 BMT Discrete Math, Problem 10": [
+      2700,
+      "Author estimate: two binary counters that always decrease, with an off-center split that makes the bound sharp."
+    ],
+    "2026 BMT Geometry, Problem 1": [
+      800,
+      "Author estimate: subtract the opening from the outer rectangle."
+    ],
+    "2026 BMT Geometry, Problem 2": [
+      1150,
+      "Author estimate: three cases for the right angle, one of which is easy to overlook."
+    ],
+    "2026 BMT Geometry, Problem 3": [
+      1200,
+      "Author estimate: one right triangle from the center."
+    ],
+    "2026 BMT Geometry, Problem 4": [
+      1450,
+      "Author estimate: reduce to one small triangle, then push the point along an angle bisector to the side."
+    ],
+    "2026 BMT Geometry, Problem 5": [
+      1750,
+      "Author estimate: the diameter is irrational, and it cancels when the tangency is written with sines."
+    ],
+    "2026 BMT Geometry, Problem 6": [
+      1950,
+      "Author estimate: translate the chord into a condition on its midpoint, then find an area made of circular arcs."
+    ],
+    "2026 BMT Geometry, Problem 7": [
+      2000,
+      "Author estimate: find how far a tilted circle reaches in one coordinate direction."
+    ],
+    "2026 BMT Geometry, Problem 8": [
+      2350,
+      "Author estimate: recognize a symmedian so that the bisector becomes the bisector of angle QPR."
+    ],
+    "2026 BMT Geometry, Problem 9": [
+      2450,
+      "Author estimate: the tangent length from A links the two given distances, and the arbelos circle gives the ratio of radii."
+    ],
+    "2026 BMT Geometry, Problem 10": [
+      2300,
+      "Author estimate: two right angles and an isosceles triangle must be turned into equations for one angle."
     ]
   }
 }

@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""Add new contest problems, or follow-ups for existing ones, from a compact authoring file.
+
+python3 tools/add-problems.py FILE... [--papers papers.json] [--followups-only] [--check]
+
+One block per problem:
+
+@ 2026 BMT Algebra, Problem 1
+cards: linear-elimination            the cards the solution uses (`main:` and `alt:` are optional)
+tree: alg.eq.linear.system
+elo: 900 ; why this level            left out with --followups-only
+ans: 9/4                             a typed answer, or `letter: C` for a multiple-choice paper
+s: a brief solution                  optional; may run over several lines and paragraphs
+i: the insight shown after an attempt
+c: a check on the work
+q: using the intersection point      completes "Which step in ... needs practice?"
+C: label :: task [card]              one line per step that may need practice: C concept, S starting,
+                                     R recognition, X carelessness, T timing, N connect
+D: a task for a reader who used another route
+v: how the answer was verified (goes to the review register)
+src: https://...                     sources for the register, if not the paper itself
+
+`same: 2024 PUMaC Division A Algebra, Problem 1` makes the block a second appearance of that problem:
+it copies cards, tree, rating, answer and solution, and adds the alias.
+
+papers.json: {"2026 BMT Algebra": {"url": ..., "solUrl": ..., "place": "before 2025 BMT Algebra", "links": true,
+"ratingUrl": ...}}. `place` says where the paper's block goes in problem-db.js ("before X" or "after X");
+`links` also lists the addresses in contest-papers.js (leave it out when js/contest-sources.js builds them).
+
+The script writes problem-db.js, manual-difficulty-ratings.json, difficulty-ratings.js (its manual rows only; the
+LIVE snapshot is untouched), the answer keys, contest-papers.js, problem-aliases.json, review-guidance.js and
+diagnostic-reviews.json. Then run tools/build-problem-catalog.cjs and the tests in CLAUDE.md. --check only validates.
+"""
+import json, re, sys, argparse
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / 'js/data/problems'
+STEP = {'C': 'concept', 'S': 'starting', 'R': 'recognition', 'X': 'carelessness', 'T': 'timing', 'N': 'connect'}
+SUBJECT = {'alg': 'algebra', 'cp': 'combinatorics', 'geo': 'geometry', 'nt': 'number theory'}
+KEYS = 'cards main alt tree elo ans fmt letter s i c q D v src same note sub'.split() + list(STEP)
+slug = lambda ref: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', re.sub(r',?\s*problem\s+', '-', ref.lower())))
+J = lambda v: json.dumps(v, ensure_ascii=False)
+
+
+def parse(path):
+    blocks, cur, key = [], None, None
+    for line in path.read_text().split('\n'):
+        m = re.match(r'@ (.+)$', line)
+        if m:
+            cur = {'ref': m.group(1).strip(), 'steps': []}; blocks.append(cur); key = None; continue
+        if cur is None: continue
+        m = re.match(r'(%s): (.*)$' % '|'.join(KEYS), line)
+        if m:
+            key, value = m.groups()
+            if key in STEP:
+                label, _, task = value.partition(' :: ')
+                card = re.search(r'\s*\[([a-z0-9-]+)\]$', task)
+                assert task, (cur['ref'], line)
+                cur['steps'].append((STEP[key], label.strip(), task[:card.start()] if card else task.strip(), card and card.group(1)))
+            else:
+                assert key not in cur, (cur['ref'], 'twice', key)
+                cur[key] = value
+        elif key and key not in STEP: cur[key] += '\n' + line
+        elif line.strip(): raise SystemExit(f'{cur["ref"]}: stray line {line!r}')
+    for b in blocks:
+        for k, v in b.items():
+            if isinstance(v, str): b[k] = v.strip()
+    return blocks
+
+
+def insert_sorted(text, start, rows):
+    """Insert '    "key": value,' rows into the sorted run of one-line rows that begins after `start`."""
+    head, tail = text[:start], text[start:].split('\n')
+    end = next(i for i, l in enumerate(tail) if i and not re.match(r'\s*"', l))
+    body = tail[1:end]
+    if body and not body[-1].rstrip().endswith(','): body[-1] += ','; trail = False
+    else: trail = True
+    keyof = lambda l: re.match(r'\s*"([^"]+)"', l).group(1)
+    have = {keyof(l): i for i, l in enumerate(body)}
+    for k, row in rows.items():
+        line = f'    "{k}": {row},'
+        if k in have: body[have[k]] = line; continue
+        at = next((i for i, l in enumerate(body) if keyof(l) > k), len(body))
+        body.insert(at, line); have = {keyof(l): i for i, l in enumerate(body)}
+    if not trail: body[-1] = body[-1].rstrip(',')
+    return head + '\n'.join(tail[:1] + body + tail[end:])
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('files', nargs='+', type=Path); ap.add_argument('--papers', type=Path)
+    ap.add_argument('--followups-only', action='store_true'); ap.add_argument('--check', action='store_true')
+    a = ap.parse_args()
+    papers = json.loads(a.papers.read_text()) if a.papers else {}
+    blocks = [b for f in a.files for b in parse(f)]
+    db = (DATA / 'problem-db.js').read_text()
+    cards = set(re.findall(r'"([a-z0-9-]+)":', (ROOT / 'js/data/topic-homes.js').read_text()))
+    for f in ROOT.glob('js/data/**/*.js'):
+        if 'problems' not in f.parts and 'curriculum' not in f.parts: cards |= set(re.findall(r'\bid:\s*"([a-z0-9-]+)"', f.read_text()))
+    nodes = set(re.findall(r'^\s*\["([a-z0-9.]+)",', (ROOT / 'js/data/topic-tree.js').read_text(), re.M))
+    byref, problems = {b['ref']: b for b in blocks}, []
+    existing = {}
+    for m in re.finditer(r'^\s*\{ ref: "([^"]+)", (.*)\},?\s*$', db, re.M):
+        if m.group(1) in byref or a.followups_only: existing[m.group(1)] = m.group(2)
+    err = lambda b, t: problems.append(f'{b["ref"]}: {t}')
+    for b in blocks:
+        if 'same' in b:
+            o = byref.get(b['same'])
+            if not o: err(b, 'same: names a problem that is not in these files'); continue
+            for k in ('cards', 'main', 'alt', 'tree', 's', 'ans', 'fmt', 'letter', 'note', 'sub'):
+                if k in o: b[k] = o[k]
+            b['elo'] = o['elo'] + f' (shared with {b["same"]})'
+        if a.followups_only:
+            row = existing.get(b['ref'])
+            if row is None: err(b, 'not in the database'); continue
+            have = set(sum((re.findall(r'"([^"]+)"', x) for x in re.findall(r'(?:cards|alternateCards): \[([^\]]*)\]', row)), []))
+            tree = re.search(r'tree: \[([^\]]*)\]', row); b['nodes'] = re.findall(r'"([^"]+)"', tree.group(1))
+            b['have'] = re.findall(r'"([^"]+)"', re.search(r'cards: \[([^\]]*)\]', row).group(1))
+        else:
+            if b['ref'] in existing: err(b, 'already in the database')
+            for k in ('cards', 'tree', 'elo'):
+                if k not in b: err(b, 'missing ' + k); b[k] = 'x ; x'
+            have = set(b['cards'].split()) | set(b.get('alt', '').split()); b['nodes'] = b['tree'].split(); b['have'] = b['cards'].split()
+            for c in have | set(b.get('main', '').split()):
+                if c not in cards: err(b, 'unknown card ' + c)
+            for n in b['nodes']:
+                if n not in nodes: err(b, 'unknown topic ' + n)
+            if ('ans' in b) == ('letter' in b): err(b, 'needs ans or letter')
+            if not re.match(r'\d+ ; .', b['elo']): err(b, 'elo needs a number and a reason')
+        if 'same' in b: continue
+        for k in 'icqDv':
+            if k not in b: err(b, 'missing ' + k)
+        if len(b['steps']) < 2: err(b, 'needs at least two steps')
+        if len({s[0] for s in b['steps']}) < len(b['steps']): err(b, 'a step kind is used twice')
+        for s in b['steps']:
+            if s[3] and s[3] not in have: err(b, 'follow-up card not among the cards: ' + s[3])
+        for k in ('i', 'c', 'q', 'D'):
+            if '$' in b.get(k, ''): err(b, k + ' is plain text, without $')
+        if any('$' in s[1] + s[2] for s in b['steps']): err(b, 'steps are plain text, without $')
+        for k, v in b.items():
+            if isinstance(v, str) and ('—' in v): err(b, k + ' has an em dash')
+    if problems: raise SystemExit('\n'.join(problems))
+    print(len(blocks), 'blocks are valid'); 
+    if a.check: return
+    fresh = [b for b in blocks if not a.followups_only]
+    paper = lambda b: re.sub(r',\s*Problem\s+\d+$', '', b['ref'])
+    # problem-db.js, one block per paper
+    for name in dict.fromkeys(map(paper, fresh)):
+        P, rows = papers[name], []
+        rows.append(f'  // ---- {name}. {P.get("comment", "Cards, topics, rating and a brief solution; the official paper is linked by the app.")}')
+        for b in (x for x in fresh if paper(x) == name):
+            f = [f'ref: {J(b["ref"])}', f'cards: {J(b["cards"].split())}']
+            if 'main' in b: f.append(f'mainCards: {J(b["main"].split())}')
+            if 'alt' in b: f.append(f'alternateCards: {J(b["alt"].split())}')
+            f += [f'strategy: {J(b.get("s", ""))}', f'tree: {J(b["nodes"])}']
+            rows.append('  { ' + ', '.join(f) + ' },')
+        side, other = P['place'].split(' ', 1); lines = db.split('\n')
+        at = [i for i, l in enumerate(lines) if l.startswith(f'  {{ ref: "{other}, Problem ')]
+        i = at[0] if side == 'before' else at[-1] + 1
+        if side == 'before':
+            while lines[i - 1].lstrip().startswith('//'): i -= 1
+        elif not lines[i - 1].rstrip().endswith(','): lines[i - 1] += ','
+        db = '\n'.join(lines[:i] + rows + lines[i:])
+    if fresh: (DATA / 'problem-db.js').write_text(db)
+    # ratings
+    if fresh:
+        f = ROOT / 'tools/data/manual-difficulty-ratings.json'; manual = json.loads(f.read_text())
+        for name in dict.fromkeys(map(paper, fresh)): manual['papers'][name] = papers[name].get('ratingUrl') or papers[name]['url']
+        new = {}
+        for b in fresh:
+            n, why = b['elo'].split(' ; ', 1)
+            manual['ratings'][b['ref']] = [int(n), 'Author estimate: ' + why + '.']; new[slug(b['ref'])] = f'{{"elo":{n},"source":"manual"}}'
+        f.write_text(json.dumps(manual, indent=2, ensure_ascii=False) + '\n')
+        f = DATA / 'difficulty-ratings.js'; t = f.read_text()
+        t = insert_sorted(t, t.index('  "ratings": {'), new)
+        t = re.sub(r'("manualCount": )(\d+)', lambda m: m.group(1) + str(t.count('"source":"manual"')), t)
+        f.write_text(t)
+        # keys
+        short = {slug(b['ref']): '{' + (f'"format": {J(b["fmt"])}, ' if 'fmt' in b else '') + f'"answers": {J(b["ans"].split(" || "))}' + '}' for b in fresh if 'ans' in b}
+        letters = {slug(b['ref']): J(b['letter']) for b in fresh if 'letter' in b}
+        f = DATA / 'answer-keys-short.js'; t = f.read_text()
+        src = {slug(paper(b) + ', Problem 1')[:-2]: J(papers[paper(b)].get('solUrl') or papers[paper(b)]['url']) for b in fresh if 'ans' in b}
+        t = insert_sorted(t, t.index('  sources: {'), src); t = insert_sorted(t, t.index('  answers: {'), short)
+        notes = {slug(b['ref']): J(b['note']) for b in fresh if 'note' in b}
+        if notes: t = insert_sorted(t, t.index('  notes: {'), notes)
+        f.write_text(t)
+        if letters:
+            f = DATA / 'answer-keys-more.js'; t = f.read_text()
+            m = re.search(r'^\s*"?answers"?: \{$', t, re.M); f.write_text(insert_sorted(t, m.start(), letters))
+        # paper addresses
+        f = DATA / 'contest-papers.js'; t = f.read_text()
+        for name in dict.fromkeys(map(paper, fresh)):
+            P = papers[name]
+            if not P.get('links'): continue
+            entry = f'  {J(name)}: {{\n    "url": {J(P["url"])}' + (f',\n    "solUrl": {J(P["solUrl"])}' if 'solUrl' in P else '') + '\n  },\n'
+            side, other = P['place'].split(' ', 1); i = t.index(f'  {J(other)}: {{')
+            if side == 'after': i = t.index('\n  }', i); i = t.index('\n', i + 1) + 1
+            t = t[:i] + entry + t[i:]
+        f.write_text(t)
+        same = {slug(b['ref']): slug(b['same']) for b in fresh if 'same' in b}
+        if same:
+            f = DATA / 'problem-aliases.json'; al = json.loads(f.read_text()); al.update(same)
+            f.write_text(json.dumps(al, indent=2, ensure_ascii=False) + '\n')
+    # follow-ups and the register
+    f = DATA / 'review-guidance.js'; t = f.read_text().rstrip(); assert t.endswith('\n};'); t = t[:-3]
+    g = ROOT / 'tools/data/diagnostic-reviews.json'; reg = json.loads(g.read_text())
+    for b in blocks:
+        if 'same' in b: continue
+        s = slug(b['ref']); assert f'\n  "{s}": {{' not in t, s
+        choices = {}
+        for kind, label, task, card in b['steps']: choices[kind] = {'label': label, 'task': task, **({'card': card} if card else {})}
+        choices['different'] = {'label': 'I attempted a different approach.', 'task': b['D']}
+        choices['none'] = {'label': 'None of these describes my difficulty.'}
+        first = next((c for _, _, _, c in b['steps'] if c), b['have'][0])
+        entry = {'practiceCard': first, 'insight': b['i'], 'check': b['c'],
+                 'diagnostic': {'question': f'Which step in {b["q"]} needs practice?', 'choices': choices}}
+        t += f',\n  "{s}": ' + json.dumps(entry, indent=2, ensure_ascii=False).replace('\n', '\n  ')
+        P = papers.get(paper(b), {})
+        r = {'subject': b.get('sub') or SUBJECT[b['nodes'][0].split('.')[0]], 'mathVerified': True, 'cardsReviewed': True, 'followUpsReviewed': True,
+             'verification': b['v'], 'sources': b['src'].split() if 'src' in b else [u for u in (P.get('url'), P.get('solUrl')) if u]}
+        if 'elo' in b and not a.followups_only:
+            n, why = b['elo'].split(' ; ', 1); r['ratingReview'] = {'elo': int(n), 'reason': f'First rating, {n}: {why}.'}
+        if s in reg: raise SystemExit('already reviewed: ' + s)
+        reg[s] = r
+    f.write_text(t + '\n};\n'); g.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + '\n')
+    print('added', len(fresh) or len(blocks), 'follow-ups' if a.followups_only else 'problems')
+
+
+if __name__ == '__main__': main()

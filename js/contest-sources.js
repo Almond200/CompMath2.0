@@ -203,6 +203,7 @@ const MMATHS_SOL = { "2021": "key", "2022": "key" };
 function mmathsPdf(ref, which) {
   const m = ref.match(/^(\d{4}) MMATHS Individual,\s*Problem\s+\d+$/);
   if (!m) return null;
+  if (m[1] === "2026" && which === "solutions") return null; // none posted yet
   const y = m[1], sol = `_individual_${MMATHS_SOL[y] || "solutions"}`;
   const f = which === "solutions" || y === "2014" ? sol : "_individual";
   return `https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_${y}${f}.pdf`;

@@ -1,0 +1,76 @@
+=== algebra-1
+For some real numbers $a$ and $b$, the graphs of the equations $2x+3y=a$ and $4x+5y=b$ intersect at the point $(a-1,b-1)$. Compute $a+b$.
+=== algebra-2
+Let $x$ and $y$ be real numbers such that $x+\frac1y=3$ and $y+\frac1x=\frac43$. Compute $xy$.
+=== algebra-3
+Viraj, Jessica, and Jonathan are traveling from the start to the end of a trail. Everyone walks at $7$ mph. They also have a tandem bike that moves at $35$ mph when ridden but requires exactly two people to ride it. Starting together, Jonathan walks along the trail while Viraj and Jessica ride the tandem bike. After some time, Viraj and Jessica stop riding, and Jessica walks forward while Viraj walks with the bike back toward Jonathan, who is still walking. Once Viraj meets Jonathan, they then ride the bike together toward the end of the trail. If all three of them reach the end of the trail simultaneously, what is Jonathan's average speed during the trip, in mph?
+=== algebra-4
+Let $a_1,a_2,\dots$ and $b_1,b_2,\dots$ be geometric sequences of real numbers. The first four terms of the sequence $c_1,c_2,\dots$, defined by $c_n=a_n+b_n$ for all positive integers $n$, are $1$, $12$, $124$, and $1248$. Compute $c_6$.
+=== algebra-5
+Let $r$, $s$, and $t$ denote the three distinct complex roots of the polynomial $P(x)=x^3+ax^2-ax-a$ for some real number $a$. If $r^3+s^3+t^3=0$, compute $(r-s)^2+(s-t)^2+(t-r)^2$.
+=== algebra-6
+Find the number of nonzero integers $n$ less than or equal to $2026$ satisfying
+$$\left\lceil\frac{n}{\left\lfloor\sqrt{|n|}\right\rfloor}\right\rceil=\left\lfloor\frac{n}{\left\lceil\sqrt{|n|}\right\rceil}\right\rfloor+2.$$
+Here, $\lfloor x\rfloor$ is defined as the greatest integer less than or equal to $x$ and $\lceil x\rceil$ is defined as the smallest integer greater than or equal to $x$. For example, $\lfloor 6.7\rfloor=6$ and $\lceil -3.2\rceil=-3$.
+=== algebra-7
+A polynomial $f$ is digit-loving if each of $f(1)$, $f(2)$, and $f(3)$ is an integer between $0$ and $9$, inclusive. Compute the sum of the constant terms of all of the digit-loving polynomials with real coefficients, degree $3$, and leading coefficient $1$.
+=== algebra-8
+Let $a$, $b$, and $c$ be positive real numbers such that $a+b+c=1$. Find the greatest possible value of
+$$\sqrt{a+2b}+\sqrt{2b+3c}+\sqrt{3c+4a}.$$
+=== algebra-9
+For how many ordered pairs of integers $(a,b)$, with $1\le a\le 75$ and $1\le b\le 200$, does there exist a nonzero polynomial $P$ with real coefficients and at least two distinct real roots such that
+$$P(x)P(x+1)=P(x^2+ax+b)$$
+for every real number $x$?
+=== algebra-10
+For each nonnegative real number $x$, let $f(x)$ denote the smallest absolute difference between $x$ and a nonnegative real number with a binary representation containing no adjacent $1$s. For example,
+$$\begin{gathered}f\left(\frac37\right)=\left|\frac12-\frac37\right|=\frac1{14},\\ f\left(\frac32\right)=\left|\frac43-\frac32\right|=\frac16,\\ f\left(\frac87\right)=0.\end{gathered}$$
+Compute the area of the region in the coordinate plane defined by the inequalities $0\le x\le 2$ and $0\le y\le f(x)$.
+=== discrete-math-1
+Luciana places five cards in a row on a table. Each card has a number on one side and a letter on the other side, and different cards may have the same letter or number on them. The cards read:
+$$\boxed{\text{A}}\quad\boxed{\text{B}}\quad\boxed{1}\quad\boxed{2}\quad\boxed{3}$$
+Then, she flips some of the cards over and shuffles the cards around. Now, the cards read:
+$$\boxed{\text{B}}\quad\boxed{\text{C}}\quad\boxed{3}\quad\boxed{4}\quad\boxed{5}$$
+How many cards did Luciana flip over?
+=== discrete-math-2
+The boxes in the expression below are filled with the numbers $11$, $13$, $17$, $19$, and $23$ so that each number is used exactly once and the value of the expression is an integer. What is the value of the expression?
+$$\sqrt{(\square+\square)\times(\square+\square)\times\square}$$
+=== discrete-math-3
+Call a set of numbers sumptuous if the sum of its numbers is contained in the set. For example, the set $\{-3,-1,2,4\}$ is sumptuous because $(-3)+(-1)+2+4=2$ is in the set. The set $\{3\}$ is also sumptuous because the sum of its elements is $3$, which is in the set. How many non-empty subsets of $\{-4,-2,-1,1,2,4\}$ are sumptuous?
+=== discrete-math-4
+Ylann the Yak starts at vertex $A$ of a cube. On each move, he picks any edge incident to his current vertex and walks along it to the other end, but he never walks along the same edge twice in a row. How many different sequences of $6$ moves bring Ylann back to $A$?
+=== discrete-math-5
+Harsh and Michelle are playing a game. Before the game begins, Harsh picks a secret integer $n$ between $1$ and $40$, inclusive. On each turn, Michelle guesses a positive integer $m\le 40$. If the guess is equal to $n$, Michelle wins. Otherwise, Harsh tells her the value of the greatest common divisor of $m$ and $n$. What is the minimum number of guesses, including the final correct guess, that Michelle needs to guarantee a win?
+=== discrete-math-6
+Forrest has a deck of $6$ distinct cards. He draws $3$ cards uniformly at random, notes them down, and puts them back in the deck. He repeats this process $3$ more times, for a total of $4$ times, shuffling the deck in between draws. What is the probability that all $3$ cards in the last draw were noted down previously?
+=== discrete-math-7
+For each positive integer $n$, let $d(n)$ denote the number of positive divisors of $n$. Find the least positive integer $n$ such that $d(n^4)=15d(n)$.
+=== discrete-math-8
+Each cell of a $2\times5$ grid is colored red, green, or blue. A coloring is triversible if there is a path of orthogonally adjacent cells starting at one of the two leftmost cells and ending at one of the two rightmost cells such that each move is between two differently colored cells. An example of a triversible coloring, along with a valid path, is shown.
+@@fig:bmt2026_discrete-8.png@@
+How many colorings of the grid are triversible?
+=== discrete-math-9
+Find the number of positive integers $n$ less than or equal to $2026$ such that $6^n+3^n+2^n-1$ is divisible by $125$.
+=== discrete-math-10
+There are $2026$ switches in a row labeled with the integers from $1$ to $2026$ in order. Each switch is either on or off. In a move, Satvik chooses switches $i$ and $j$ such that $i\lt j$, switch $i$ is on, and switch $j$ is off, and then flips all switches between $i$ and $j$, inclusive. Across all possible on/off starting configurations, what is the maximum number of moves Satvik can make before there are no possible moves left?
+=== geometry-1
+A rectangular picture frame has outer dimensions of $13.3$ inches by $6.7$ inches and a uniform width of $0.5$ inches on all four sides. The shaded region below represents the frame. What is the area of the frame, in square inches?
+@@fig:bmt2026_geometry-1.png@@
+=== geometry-2
+Triangle $\triangle ABC$ is drawn such that $BC=2$ and the shortest distance from point $A$ to $\overleftrightarrow{BC}$ is $1$. If $\triangle ABC$ is a right triangle, find the sum of the squares of all possible values of side length $AC$.
+=== geometry-3
+Justin and Benji want to calculate the diameter of Circle City, which was constructed as a perfect circle. Their house is located directly east from the center of the city. Starting from their house, Justin travels north and Benji travels east, both walking at $2$ miles per hour. It takes Justin $12$ hours and Benji $9$ hours to reach the edge of the city. Find the diameter of Circle City in miles.
+=== geometry-4
+Given an equilateral triangle with side length $1$, what is the maximum possible distance between any point inside or on the triangle and the nearest altitude?
+=== geometry-5
+A semicircle with diameter $AB$ is drawn. Points $C$ and $D$ are on the arc of the semicircle such that $AD=28$ and $BC=CD=18$. Inside the semicircle, a smaller semicircle with diameter lying on $AB$ is drawn so that it is tangent to segments $AC$ and $BD$. Compute the radius of the smaller semicircle.
+@@fig:bmt2026_geometry-5.png@@
+=== geometry-6
+Equilateral triangle $\triangle ABC$ is inscribed in a circle, and a point $P$ is chosen uniformly at random from the interior of the circle. Find the probability that the chord of the circle with $P$ as its midpoint intersects $\triangle ABC$.
+=== geometry-7
+A right circular cone lies entirely within a rectangular prism of dimensions $2\times3\times6$. Its apex is a vertex of the prism, and its axis lies along the space diagonal through that vertex. The cone's base circle is tangent to each of the two opposite $3\times6$ faces. What is the volume of the cone?
+=== geometry-8
+Triangle $\triangle ABC$ has $\angle ABC=2\angle ACB$. The $A$-excircle of $\triangle ABC$ is tangent to lines $\overleftrightarrow{AB}$, $\overleftrightarrow{AC}$, and $\overleftrightarrow{BC}$ at points $P$, $Q$, and $R$ respectively. Let $M$ be the midpoint of $\overline{QR}$. The angle bisector of $\angle CPM$ intersects the $A$-excircle again at $N$. Given that $\angle CNQ=95^\circ$, find the measure of $\angle ABC$, in degrees.
+=== geometry-9
+Circle $\omega_1$ has diameter $AB$. Point $C$ is located on segment $AB$, and circles $\omega_2$ and $\omega_3$ with respective diameters $AC$ and $BC$ are drawn. Circle $\omega_4$ is drawn so that it is internally tangent to $\omega_1$ at point $D$, externally tangent to circle $\omega_2$ at point $E$, and externally tangent to circle $\omega_3$. Given that $AD=\sqrt{13}$ and $AE=\sqrt{10}$, find $AC^2$.
+=== geometry-10
+Triangle $\triangle ABC$ has a right angle at $B$. Circle $\omega_1$ has center $B$ and radius $14$, and circle $\omega_2$ has center $C$ and radius $4$. Circles $\omega_1$ and $\omega_2$ intersect segment $AC$ at the same point $P$. Extend $AB$ past $B$ to meet $\omega_1$ at point $D$, and extend $AC$ past $C$ to meet $\omega_2$ at point $E$. The tangent to $\omega_1$ at $D$ and the tangent to $\omega_2$ at $E$ meet at point $T$. Given $AP=PT$, find the area of quadrilateral $BPCT$.
