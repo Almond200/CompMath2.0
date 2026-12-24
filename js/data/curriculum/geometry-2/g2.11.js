@@ -337,20 +337,26 @@ Chapter G2.12 studies motions of the plane, and rotation about a point is the mo
       kind: "checkpoint",
       q: String.raw`The ship is $5$ km from the station in the direction $30^\circ$ counterclockwise from east. How many kilometers north of the station is it?`,
       answer: "5/2",
-      solution: String.raw`North of the station means the $y$-coordinate: $5\sin30^\circ=\frac52$. (The eastward distance is $5\cos30^\circ=\frac{5\sqrt3}2\approx4.3$, the figure in the first report.)`
+      solution: String.raw`North of the station means the $y$-coordinate: $5\sin30^\circ=\frac52$ ({{ref:fig:c-open}}). (The eastward distance is $5\cos30^\circ=\frac{5\sqrt3}2\approx4.3$, the figure in the first report.)
+
+{{fig:c-open}}`
     },
     "c-equiv": {
       kind: "checkpoint",
       q: String.raw`Which of these is __not__ a name of the point $\left(2,\frac\pi3\right)$?`,
       choices: ["$\\left(2,\\frac{7\\pi}3\\right)$", "$\\left(-2,\\frac{4\\pi}3\\right)$", "$\\left(-2,-\\frac{2\\pi}3\\right)$", "$\\left(2,-\\frac\\pi3\\right)$"],
       answer: "D",
-      solution: String.raw`$\frac{7\pi}3=\frac\pi3+2\pi$, a full turn more. $\left(-2,\frac{4\pi}3\right)$ faces $\frac{4\pi}3$ and goes backwards, which is the direction $\frac\pi3$. $\left(-2,-\frac{2\pi}3\right)$ does the same, since $-\frac{2\pi}3+\pi=\frac\pi3$. But $\left(2,-\frac\pi3\right)$ is the reflection of the point in the polar axis, a different point.`
+      solution: String.raw`$\frac{7\pi}3=\frac\pi3+2\pi$, a full turn more ({{ref:fig:c-equiv}}). $\left(-2,\frac{4\pi}3\right)$ faces $\frac{4\pi}3$ and goes backwards, which is the direction $\frac\pi3$. $\left(-2,-\frac{2\pi}3\right)$ does the same, since $-\frac{2\pi}3+\pi=\frac\pi3$. But $\left(2,-\frac\pi3\right)$ is the reflection of the point in the polar axis, a different point.
+
+{{fig:c-equiv}}`
     },
     "c-quad": {
       kind: "checkpoint",
       q: String.raw`Find the polar angle $\theta$ of the point $\left(-\sqrt3,-1\right)$, with $0\le\theta<2\pi$.`,
       answer: "7pi/6", prompt: "Enter the angle in radians.",
-      solution: String.raw`Here $r=2$, $\cos\theta=-\frac{\sqrt3}2$ and $\sin\theta=-\frac12$: the third quadrant, $\theta=\frac{7\pi}6$. The value $\tan\theta=\frac1{\sqrt3}$ alone would also allow $\frac\pi6$, the direction of $(\sqrt3,1)$.`
+      solution: String.raw`Here $r=2$, $\cos\theta=-\frac{\sqrt3}2$ and $\sin\theta=-\frac12$: the third quadrant, $\theta=\frac{7\pi}6$ ({{ref:fig:c-quad}}). The value $\tan\theta=\frac1{\sqrt3}$ alone would also allow $\frac\pi6$, the direction of $(\sqrt3,1)$.
+
+{{fig:c-quad}}`
     },
     "ex-lehigh03": {
       kind: "example", slug: "2003-lehigh-math-contest-24",
@@ -365,18 +371,24 @@ The Cartesian route works too ($P$ and $Q$ involve $\cos\frac{5\pi}{12}=\frac{\s
       kind: "practice",
       problem: String.raw`Find the $x$-coordinate of the point with polar coordinates $\left(-4,\frac{5\pi}6\right)$.`,
       answer: "2sqrt(3)", prompt: "Enter $x$.",
-      solution: String.raw`$x=r\cos\theta=-4\cos\frac{5\pi}6=-4\cdot\left(-\frac{\sqrt3}2\right)=2\sqrt3$. The negative radius sends the point in the direction $\frac{5\pi}6+\pi=\frac{11\pi}6$, into the fourth quadrant.`
+      solution: String.raw`$x=r\cos\theta=-4\cos\frac{5\pi}6=-4\cdot\left(-\frac{\sqrt3}2\right)=2\sqrt3$ ({{ref:fig:p-conv1}}). The negative radius sends the point in the direction $\frac{5\pi}6+\pi=\frac{11\pi}6$, into the fourth quadrant.
+
+{{fig:p-conv1}}`
     },
     "p-ferris": {
       kind: "practice", slug: "2002-amc-10b-24",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Measure the rider's angle $\theta$ at the center from the downward vertical. The height above the bottom is $20-20\cos\theta$, which is $10$ when $\cos\theta=\frac12$, at $\theta=60^\circ$, a sixth of a revolution. At one revolution per minute that takes $10$ seconds, choice (D).`
+      solution: String.raw`Measure the rider's angle $\theta$ at the center from the downward vertical ({{ref:fig:p-ferris}}). The height above the bottom is $20-20\cos\theta$, which is $10$ when $\cos\theta=\frac12$, at $\theta=60^\circ$, a sixth of a revolution. At one revolution per minute that takes $10$ seconds, choice (D).
+
+{{fig:p-ferris}}`
     },
     "c-line": {
       kind: "checkpoint",
       q: String.raw`The line $r\cos\left(\theta-\frac\pi3\right)=2$ crosses the polar axis at the point $(r,0)$. Find $r$.`,
       answer: "4",
-      solution: String.raw`At $\theta=0$: $r\cos\left(-\frac\pi3\right)=\frac r2=2$, so $r=4$. In the picture, the closest point of the line is $2$ away in the direction $\frac\pi3$, and the polar axis meets the line at the hypotenuse of a right triangle with a $60^\circ$ angle: $\frac2{\cos60^\circ}=4$.`
+      solution: String.raw`At $\theta=0$: $r\cos\left(-\frac\pi3\right)=\frac r2=2$, so $r=4$ ({{ref:fig:c-line}}). In the picture, the closest point of the line is $2$ away in the direction $\frac\pi3$, and the polar axis meets the line at the hypotenuse of a right triangle with a $60^\circ$ angle: $\frac2{\cos60^\circ}=4$.
+
+{{fig:c-line}}`
     },
     "ex-utah13": {
       kind: "example", slug: "2013-utah-state-math-contest-senior-30",
@@ -397,18 +409,24 @@ __By the picture.__ $\sin\left(\theta+\frac\pi3\right)=\cos\left(\theta-\frac\pi
     "p-columbus17": {
       kind: "practice", slug: "2017-columbus-state-tournament-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$r=6\cos\theta$ is $r=2a\cos\theta$ with $a=3$: the circle with diameter $6$ from the pole along the polar axis. Its radius is $3$, choice (D).`
+      solution: String.raw`$r=6\cos\theta$ is $r=2a\cos\theta$ with $a=3$: the circle with diameter $6$ from the pole along the polar axis ({{ref:fig:p-columbus17}}). Its radius is $3$, choice (D).
+
+{{fig:p-columbus17}}`
     },
     "p-utah12": {
       kind: "practice", slug: "2012-utah-state-math-contest-senior-24",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Multiply by $r$: $r^2=2r\sin\theta-r\cos\theta$, that is, $x^2+y^2=2y-x$, or $x^2+y^2+x-2y=0$, choice (c). The pole is on both forms of the curve ($\tan\theta=\frac12$ gives $r=0$), so nothing was added.`
+      solution: String.raw`Multiply by $r$: $r^2=2r\sin\theta-r\cos\theta$, that is, $x^2+y^2=2y-x$, or $x^2+y^2+x-2y=0$, choice (c) ({{ref:fig:p-utah12}}). The pole is on both forms of the curve ($\tan\theta=\frac12$ gives $r=0$), so nothing was added.
+
+{{fig:p-utah12}}`
     },
     "p-center": {
       kind: "practice",
       problem: String.raw`Find the largest $y$-coordinate of a point on the curve $r=4\cos\theta+4\sqrt3\sin\theta$.`,
       answer: "2sqrt(3)+4", prompt: "Enter the largest $y$.",
-      solution: String.raw`This is $r=2a\cos\theta+2b\sin\theta$ with $a=2$, $b=2\sqrt3$: the circle with center $\left(2,2\sqrt3\right)$ and radius $\sqrt{4+12}=4$. Its highest point has $y=2\sqrt3+4$.`
+      solution: String.raw`This is $r=2a\cos\theta+2b\sin\theta$ with $a=2$, $b=2\sqrt3$: the circle with center $\left(2,2\sqrt3\right)$ and radius $\sqrt{4+12}=4$ ({{ref:fig:p-center}}). Its highest point has $y=2\sqrt3+4$.
+
+{{fig:p-center}}`
     },
     "ex-cos2": {
       kind: "example",
@@ -422,7 +440,9 @@ Four petals, although the cosine has only two ups and downs on $[0,\pi]$. The ne
       kind: "checkpoint",
       q: String.raw`How many petals does the rose $r=3\sin5\theta$ have?`,
       answer: "5",
-      solution: String.raw`$5$ is odd, so the negative arcs retrace the positive ones: $5$ petals. The factor $3$ only sets their length.`
+      solution: String.raw`$5$ is odd, so the negative arcs retrace the positive ones: $5$ petals ({{ref:fig:c-petals}}). The factor $3$ only sets their length.
+
+{{fig:c-petals}}`
     },
     "ex-limacon": {
       kind: "example",
@@ -450,24 +470,32 @@ The same care is needed for spirals. The spiral $r=\theta$, for all real $\theta
       kind: "practice",
       problem: String.raw`How many petals does the rose $r=\cos4\theta$ have?`,
       answer: "8", prompt: "Enter the number of petals.",
-      solution: String.raw`$4$ is even, so each of the $2\cdot4=8$ arcs between zeros gives its own petal: $8$.`
+      solution: String.raw`$4$ is even, so each of the $2\cdot4=8$ arcs between zeros gives its own petal: $8$ ({{ref:fig:p-petals2}}).
+
+{{fig:p-petals2}}`
     },
     "p-cardx": {
       kind: "practice",
       problem: String.raw`Find the smallest $x$-coordinate of a point on the cardioid $r=1+\cos\theta$.`,
       answer: "-1/4", prompt: "Enter the smallest $x$.",
-      solution: String.raw`$x=(1+\cos\theta)\cos\theta=c+c^2$ with $c=\cos\theta\in[-1,1]$. This quadratic in $c$ is smallest at $c=-\frac12$, where $x=-\frac14$. The leftmost points are not at $\theta=\pi$ (that is the cusp, at $x=0$) but at $\theta=\pm\frac{2\pi}3$.`
+      solution: String.raw`$x=(1+\cos\theta)\cos\theta=c+c^2$ with $c=\cos\theta\in[-1,1]$ ({{ref:fig:p-cardx}}). This quadratic in $c$ is smallest at $c=-\frac12$, where $x=-\frac14$. The leftmost points are not at $\theta=\pi$ (that is the cusp, at $x=0$) but at $\theta=\pm\frac{2\pi}3$.
+
+{{fig:p-cardx}}`
     },
     "p-once": {
       kind: "practice",
       problem: String.raw`What is the smallest $T>0$ such that $r=\cos3\theta$, $0\le\theta\le T$, traces the whole rose?`,
       answer: "pi", prompt: "Enter $T$.",
-      solution: String.raw`$3$ is odd, so $\theta$ and $\theta+\pi$ give the same point, and $[0,\pi]$ traces all three petals. A shorter interval misses part of the last petal: the petals are traced one after another, each over an interval of length $\frac\pi3$.`
+      solution: String.raw`$3$ is odd, so $\theta$ and $\theta+\pi$ give the same point, and $[0,\pi]$ traces all three petals ({{ref:fig:p-once}}). A shorter interval misses part of the last petal: the petals are traced one after another, each over an interval of length $\frac\pi3$.
+
+{{fig:p-once}}`
     },
     "p-roll": {
       kind: "practice", slug: "1987-ahsme-13",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The paper's layers form a spiral with evenly spaced turns, which the problem replaces by $600$ circles with diameters evenly spaced from $2$ to $10$ cm. Their average diameter is $6$ cm, so the total length is $600\cdot6\pi=3600\pi$ cm $=36\pi$ m, choice (A).`
+      solution: String.raw`The paper's layers form a spiral with evenly spaced turns, which the problem replaces by $600$ circles with diameters evenly spaced from $2$ to $10$ cm ({{ref:fig:p-roll}}). Their average diameter is $6$ cm, so the total length is $600\cdot6\pi=3600\pi$ cm $=36\pi$ m, choice (A).
+
+{{fig:p-roll}}`
     },
     "ex-rose-meet": {
       kind: "example",
@@ -487,47 +515,61 @@ So there are $8$ common points, two on each of the four petals, as a sketch conf
       kind: "checkpoint",
       q: String.raw`Find the area of the triangle with vertices at the pole, $\left(4,\frac\pi6\right)$ and $\left(3,\frac{2\pi}3\right)$.`,
       answer: "6",
-      solution: String.raw`$\frac12\cdot4\cdot3\cdot\sin\left(\frac{2\pi}3-\frac\pi6\right)=6\sin\frac\pi2=6$: the angle at the pole is a right angle.`
+      solution: String.raw`$\frac12\cdot4\cdot3\cdot\sin\left(\frac{2\pi}3-\frac\pi6\right)=6\sin\frac\pi2=6$: the angle at the pole is a right angle ({{ref:fig:c-tri}}).
+
+{{fig:c-tri}}`
     },
     "ex-columbus11": {
       kind: "example", slug: "2011-columbus-state-tournament-45",
       title: "Equally spaced directions cancel",
-      solution: String.raw`Measure from the center $C=(26,22)$. The vertices are $C+R(\cos\theta_k,\sin\theta_k)$ with $\theta_k=\theta_0+\frac{2\pi k}{503}$, and $f$ is linear, so
+      solution: String.raw`Measure from the center $C=(26,22)$ ({{ref:fig:ex-columbus11}}). The vertices are $C+R(\cos\theta_k,\sin\theta_k)$ with $\theta_k=\theta_0+\frac{2\pi k}{503}$, and $f$ is linear, so
 $$f(P_k)=f(C)+23R\cos\theta_k-27R\sin\theta_k.$$
 The claim is that the vectors $(\cos\theta_k,\sin\theta_k)$ add to zero. Their sum $\mathbf s$ does not change when the polygon is rotated about $C$ by $\frac{2\pi}{503}$, because the rotation only permutes the vertices. But rotating a nonzero vector by an angle that is not a multiple of $2\pi$ changes it. So $\mathbf s=\mathbf0$, both trigonometric sums vanish, and
 $$\begin{aligned}f(P_1)+\dots+f(P_{503})&=503\,f(26,22)\\&=503\,(598-594)=2012,\end{aligned}$$
 choice (E).
 
-The size, the starting angle and even the number of sides did not matter: the vertices of any regular polygon average to its center. Polar form made that visible, because the vertices differ only in $\theta$.`
+The size, the starting angle and even the number of sides did not matter: the vertices of any regular polygon average to its center. Polar form made that visible, because the vertices differ only in $\theta$.
+
+{{fig:ex-columbus11}}`
     },
     "p-meet": {
       kind: "practice",
       problem: String.raw`How many points do the cardioids $r=1+\cos\theta$ and $r=1-\cos\theta$ have in common?`,
       answer: "3", prompt: "Enter the number of points.",
-      solution: String.raw`$1+\cos\theta=1-\cos\theta$ gives $\cos\theta=0$: the points $\left(1,\frac\pi2\right)$ and $\left(1,\frac{3\pi}2\right)$. Opposite names: $1+\cos\theta=-(1-\cos(\theta+\pi))=-(1+\cos\theta)$ forces $r=0$, the pole only. Both curves pass through the pole (at $\theta=\pi$ and at $\theta=0$). So $3$ points, one of which no single $\theta$ finds.`
+      solution: String.raw`$1+\cos\theta=1-\cos\theta$ gives $\cos\theta=0$: the points $\left(1,\frac\pi2\right)$ and $\left(1,\frac{3\pi}2\right)$ ({{ref:fig:p-meet}}). Opposite names: $1+\cos\theta=-(1-\cos(\theta+\pi))=-(1+\cos\theta)$ forces $r=0$, the pole only. Both curves pass through the pole (at $\theta=\pi$ and at $\theta=0$). So $3$ points, one of which no single $\theta$ finds.
+
+{{fig:p-meet}}`
     },
     "p-rose": {
       kind: "practice",
       problem: String.raw`How many points do the rose $r=2\sin3\theta$ and the circle $r=1$ have in common?`,
       answer: "6", prompt: "Enter the number of points.",
-      solution: String.raw`$\sin3\theta=\frac12$ has $6$ solutions in $[0,2\pi)$ and $\sin3\theta=-\frac12$ another $6$, but $3$ is odd, so the rose is traced twice as $\theta$ runs over $[0,2\pi)$, and each point is counted twice. Over $[0,\pi)$, which traces the rose once: $\sin3\theta=\frac12$ gives $\theta=\frac\pi{18},\frac{5\pi}{18},\frac{13\pi}{18},\frac{17\pi}{18}$, and $\sin3\theta=-\frac12$ gives $\theta=\frac{7\pi}{18},\frac{11\pi}{18}$, the second pair drawn with $r=-1$. That is $6$ points, two on each of the three petals.`
+      solution: String.raw`$\sin3\theta=\frac12$ has $6$ solutions in $[0,2\pi)$ and $\sin3\theta=-\frac12$ another $6$, but $3$ is odd, so the rose is traced twice as $\theta$ runs over $[0,2\pi)$, and each point is counted twice ({{ref:fig:p-rose}}). Over $[0,\pi)$, which traces the rose once: $\sin3\theta=\frac12$ gives $\theta=\frac\pi{18},\frac{5\pi}{18},\frac{13\pi}{18},\frac{17\pi}{18}$, and $\sin3\theta=-\frac12$ gives $\theta=\frac{7\pi}{18},\frac{11\pi}{18}$, the second pair drawn with $r=-1$. That is $6$ points, two on each of the three petals.
+
+{{fig:p-rose}}`
     },
     "p-star": {
       kind: "practice",
-      problem: String.raw`A hexagon has vertices with polar coordinates $(1,0)$, $\left(2,\frac\pi3\right)$, $\left(1,\frac{2\pi}3\right)$, $(2,\pi)$, $\left(1,\frac{4\pi}3\right)$, $\left(2,\frac{5\pi}3\right)$, in this order. Find its area.`,
-      answer: "3sqrt(3)", prompt: "Enter the area.",
-      solution: String.raw`The pole is inside, and the hexagon is a fan of six triangles, each with sides $1$ and $2$ from the pole and an angle of $\frac\pi3$ between them: $6\cdot\frac12\cdot1\cdot2\cdot\frac{\sqrt3}2=3\sqrt3$.`
+      problem: String.raw`A hexagon has vertices with polar coordinates $(1,0)$, $\left(3,\frac\pi3\right)$, $\left(1,\frac{2\pi}3\right)$, $(3,\pi)$, $\left(1,\frac{4\pi}3\right)$, $\left(3,\frac{5\pi}3\right)$, in this order. Find its area.`,
+      answer: "9sqrt(3)/2", prompt: "Enter the area.",
+      solution: String.raw`The pole is inside, and the hexagon is a fan of six triangles, each with sides $1$ and $3$ from the pole and an angle of $\frac\pi3$ between them: $6\cdot\frac12\cdot1\cdot3\cdot\frac{\sqrt3}2=\frac{9\sqrt3}2$ ({{ref:fig:p-star}}).
+
+{{fig:p-star}}`
     },
     "p-odell": {
       kind: "practice", slug: "2006-amc-10a-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only the angles matter: they pass each other when they are on the same ray from the center. Odell's angle changes at $\frac{250}{50}=5$ radians per minute and Kershaw's at $\frac{300}{60}=5$ in the opposite direction, so the angle between them grows at $10$ radians per minute, reaching $300$ radians in $30$ minutes. They pass whenever it reaches a multiple of $2\pi$, which happens $\left\lfloor\frac{300}{2\pi}\right\rfloor=47$ times, choice (D).`
+      solution: String.raw`Only the angles matter: they pass each other when they are on the same ray from the center ({{ref:fig:p-odell}}). Odell's angle changes at $\frac{250}{50}=5$ radians per minute and Kershaw's at $\frac{300}{60}=5$ in the opposite direction, so the angle between them grows at $10$ radians per minute, reaching $300$ radians in $30$ minutes. They pass whenever it reaches a multiple of $2\pi$, which happens $\left\lfloor\frac{300}{2\pi}\right\rfloor=47$ times, choice (D).
+
+{{fig:p-odell}}`
     },
     "c-conic": {
       kind: "checkpoint",
       q: String.raw`The conic $r=\frac6{2+\cos\theta}$ has a focus at the pole. Find the length of its major axis.`,
       answer: "8",
-      solution: String.raw`$r=\dfrac3{1+\frac12\cos\theta}$, so $e=\frac12$: an ellipse. Its vertices are at $\theta=0$, $r=2$, and $\theta=\pi$, $r=6$, on opposite sides of the focus, so the major axis is $2+6=8$.`
+      solution: String.raw`$r=\dfrac3{1+\frac12\cos\theta}$, so $e=\frac12$: an ellipse ({{ref:fig:c-conic}}). Its vertices are at $\theta=0$, $r=2$, and $\theta=\pi$, $r=6$, on opposite sides of the focus, so the major axis is $2+6=8$.
+
+{{fig:c-conic}}`
     },
     "ex-hmmt14": {
       kind: "example", slug: "2014-hmmt-november-theme-9",
@@ -552,32 +594,42 @@ The polar form did the essential step: the point of the parabola in a given dire
       kind: "practice",
       problem: String.raw`The conic $r=\frac4{1+3\cos\theta}$ has a focus at the pole. Find the distance between its two vertices.`,
       answer: "1", prompt: "Enter the distance.",
-      solution: String.raw`$e=3>1$: a hyperbola. At $\theta=0$, $r=1$, the point $(1,0)$. At $\theta=\pi$, $r=\frac4{1-3}=-2$, and the name $(-2,\pi)$ is the point $(2,0)$. Both vertices lie on the same side of the focus, one on each branch, and they are $1$ apart.`
+      solution: String.raw`$e=3>1$: a hyperbola ({{ref:fig:p-hyp}}). At $\theta=0$, $r=1$, the point $(1,0)$. At $\theta=\pi$, $r=\frac4{1-3}=-2$, and the name $(-2,\pi)$ is the point $(2,0)$. Both vertices lie on the same side of the focus, one on each branch, and they are $1$ apart.
+
+{{fig:p-hyp}}`
     },
     "p-harm": {
       kind: "practice",
       problem: String.raw`An ellipse has semi-latus rectum $3$. A chord through one focus is cut by the focus into two pieces, one of length $2$. How long is the other piece?`,
       answer: "6", prompt: "Enter the length.",
-      solution: String.raw`$\frac12+\frac1x=\frac23$, so $\frac1x=\frac16$ and $x=6$. (Such a chord exists when $e\ge\frac12$: in polar form the pieces are $\frac3{1\pm e\cos\theta}$, and $e\cos\theta=\frac12$.)`
+      solution: String.raw`$\frac12+\frac1x=\frac23$, so $\frac1x=\frac16$ and $x=6$ ({{ref:fig:p-harm}}). (Such a chord exists when $e\ge\frac12$: in polar form the pieces are $\frac3{1\pm e\cos\theta}$, and $e\cos\theta=\frac12$.)
+
+{{fig:p-harm}}`
     },
     "p-latus": {
       kind: "practice",
       problem: String.raw`The parabola $r=\frac4{1-\cos\theta}$ has its focus at the pole. Find the length of the chord through the focus perpendicular to the axis.`,
       answer: "8", prompt: "Enter the length.",
-      solution: String.raw`The chord is at $\theta=\pm\frac\pi2$, where $r=4$ on each side: length $8$. (Here the directrix is to the left, $x=-4$, which changes the sign in the denominator.)`
+      solution: String.raw`The chord is at $\theta=\pm\frac\pi2$, where $r=4$ on each side: length $8$ ({{ref:fig:p-latus}}). (Here the directrix is to the left, $x=-4$, which changes the sign in the denominator.)
+
+{{fig:p-latus}}`
     },
     "c-dist": {
       kind: "checkpoint",
       q: String.raw`Find the distance between $\left(3,\frac\pi6\right)$ and $\left(5,\frac{5\pi}6\right)$.`,
       answer: "7",
-      solution: String.raw`$9+25-30\cos\frac{2\pi}3=34+15=49$, so the distance is $7$.`
+      solution: String.raw`$9+25-30\cos\frac{2\pi}3=34+15=49$, so the distance is $7$ ({{ref:fig:c-dist}}).
+
+{{fig:c-dist}}`
     },
     "ex-lehigh99": {
       kind: "example", slug: "1999-lehigh-math-contest-14",
       title: "Clock hands",
-      solution: String.raw`The tips are at distances $12$ and $9$ from the center, $60^\circ$ apart. By the polar distance formula,
+      solution: String.raw`The tips are at distances $12$ and $9$ from the center, $60^\circ$ apart ({{ref:fig:ex-lehigh99}}). By the polar distance formula,
 $$\begin{aligned}d^2&=12^2+9^2-2\cdot12\cdot9\cos60^\circ\\&=144+81-108=117,\end{aligned}$$
-so $d=\sqrt{117}=3\sqrt{13}$. The difference of the lengths, $3$, is only the difference in distance from the center; it would be the answer only if the hands pointed the same way.`
+so $d=\sqrt{117}=3\sqrt{13}$. The difference of the lengths, $3$, is only the difference in distance from the center; it would be the answer only if the hands pointed the same way.
+
+{{fig:ex-lehigh99}}`
     },
     "ex-amc14": {
       kind: "example", slug: "2014-amc-10b-19",
@@ -598,19 +650,25 @@ Two points chosen independently are reduced to one angle, because the problem do
     "p-amc09": {
       kind: "practice", slug: "2009-amc-10b-23",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only the runners' angles matter. The picture shows the directions within $\frac18$ of a lap of the starting line. Rachel is in it when her lap count $\frac t{90}$ is within $\frac18$ of a whole number: during the minute from $t=600$ to $660$ she completes her seventh lap at $t=630$, and she is in the picture for $11.25$ seconds on each side, from $618.75$ to $641.25$. Robert's lap count is $\frac t{80}$; he passes the line at $t=640$ and is in the picture from $630$ to $650$. Both are in it from $630$ to $641.25$, that is, $11.25$ of the $60$ seconds: probability $\frac3{16}$, choice (C).`
+      solution: String.raw`Only the runners' angles matter ({{ref:fig:p-amc09}}). The picture shows the directions within $\frac18$ of a lap of the starting line. Rachel is in it when her lap count $\frac t{90}$ is within $\frac18$ of a whole number: during the minute from $t=600$ to $660$ she completes her seventh lap at $t=630$, and she is in the picture for $11.25$ seconds on each side, from $618.75$ to $641.25$. Robert's lap count is $\frac t{80}$; he passes the line at $t=640$ and is in the picture from $630$ to $650$. Both are in it from $630$ to $641.25$, that is, $11.25$ of the $60$ seconds: probability $\frac3{16}$, choice (C).
+
+{{fig:p-amc09}}`
     },
     "p-near": {
       kind: "practice",
       problem: String.raw`For every $\theta$, find the distance between the points $(4,\theta)$ and $\left(6,\theta+\frac\pi3\right)$.`,
       answer: "2sqrt(7)", prompt: "Enter the distance.",
-      solution: String.raw`$16+36-48\cos\frac\pi3=28$, so the distance is $2\sqrt7$, whatever $\theta$ is: turning both points about the pole does not change it.`
+      solution: String.raw`$16+36-48\cos\frac\pi3=28$, so the distance is $2\sqrt7$, whatever $\theta$ is: turning both points about the pole does not change it ({{ref:fig:p-near}}).
+
+{{fig:p-near}}`
     },
     "c-sph": {
       kind: "checkpoint",
       q: String.raw`Find the $z$-coordinate of the point with spherical coordinates $(\rho,\theta,\varphi)=\left(4,\frac\pi3,\frac\pi3\right)$.`,
       answer: "2",
-      solution: String.raw`$z=\rho\cos\varphi=4\cos\frac\pi3=2$. The angle $\theta$ does not affect the height.`
+      solution: String.raw`$z=\rho\cos\varphi=4\cos\frac\pi3=2$ ({{ref:fig:c-sph}}). The angle $\theta$ does not affect the height.
+
+{{fig:c-sph}}`
     },
     "ex-amc18": {
       kind: "example", slug: "2018-amc-12b-23",
@@ -624,19 +682,25 @@ so $\angle ACB=120^\circ$, choice (C). Since $A$ is on the equator, the $z$-coor
     "p-utah18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-7",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both cities are on one meridian, a great circle of radius $3960$, and their latitudes differ by $5^\circ=\frac\pi{36}$. The arc is $3960\cdot\frac\pi{36}=110\pi$ miles, choice (a).`
+      solution: String.raw`Both cities are on one meridian, a great circle of radius $3960$, and their latitudes differ by $5^\circ=\frac\pi{36}$ ({{ref:fig:p-utah18}}). The arc is $3960\cdot\frac\pi{36}=110\pi$ miles, choice (a).
+
+{{fig:p-utah18}}`
     },
     "p-cyl": {
       kind: "practice",
       problem: String.raw`Find the distance between the points with cylindrical coordinates $(r,\theta,z)=(2,0,1)$ and $\left(2,\frac\pi2,3\right)$.`,
       answer: "2sqrt(3)", prompt: "Enter the distance.",
-      solution: String.raw`The points are $(2,0,1)$ and $(0,2,3)$ in Cartesian form, so the distance is $\sqrt{4+4+4}=2\sqrt3$. Equivalently, the shadows are $2\sqrt2$ apart (polar distance with a right angle) and the heights differ by $2$.`
+      solution: String.raw`The points are $(2,0,1)$ and $(0,2,3)$ in Cartesian form, so the distance is $\sqrt{4+4+4}=2\sqrt3$ ({{ref:fig:p-cyl}}). Equivalently, the shadows are $2\sqrt2$ apart (polar distance with a right angle) and the heights differ by $2$.
+
+{{fig:p-cyl}}`
     },
     "p-cone": {
       kind: "practice",
       problem: String.raw`The cone $\varphi=\frac\pi4$ meets the plane $z=3$ in a circle. Find the area of the disk it bounds.`,
       answer: "9pi", prompt: "Enter the area.",
-      solution: String.raw`On the cone, $z=\rho\cos\frac\pi4$ and the distance from the $z$-axis is $\rho\sin\frac\pi4$, so the two are equal. At $z=3$ the circle has radius $3$, and the disk has area $9\pi$.`
+      solution: String.raw`On the cone, $z=\rho\cos\frac\pi4$ and the distance from the $z$-axis is $\rho\sin\frac\pi4$, so the two are equal ({{ref:fig:p-cone}}). At $z=3$ the circle has radius $3$, and the disk has area $9\pi$.
+
+{{fig:p-cone}}`
     },
     "ex-lens": {
       kind: "example",
@@ -663,12 +727,16 @@ So the first-quadrant part of the region is the triangle with vertices $O$, $(1,
       kind: "practice",
       problem: String.raw`Find the area of the region inside both $r=2\cos\theta$ and $r=2\sin\theta$.`,
       answer: "pi/2-1", prompt: "Enter the area.",
-      solution: String.raw`Two unit circles, centers $(1,0)$ and $(0,1)$, meeting at the pole and at $(1,1)$. The chord from $(0,0)$ to $(1,1)$ subtends a right angle at each center, so each segment has area $\frac\pi4-\frac12$, and the lens has area $\frac\pi2-1$.`
+      solution: String.raw`Two unit circles, centers $(1,0)$ and $(0,1)$, meeting at the pole and at $(1,1)$ ({{ref:fig:p-lens2}}). The chord from $(0,0)$ to $(1,1)$ subtends a right angle at each center, so each segment has area $\frac\pi4-\frac12$, and the lens has area $\frac\pi2-1$.
+
+{{fig:p-lens2}}`
     },
     "p-ahsme94": {
       kind: "practice", slug: "1994-ahsme-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put the center at the origin with the long sides horizontal, at $y=\pm\sqrt2$. The rectangle reaches $x=\pm4$, beyond the circle, so the common region is the disk minus the two caps beyond $y=\pm\sqrt2$. Each cap's chord is at distance $\sqrt2$ from the center, so it subtends the angle $\alpha$ with $2\cos\frac\alpha2=\sqrt2$, $\alpha=\frac\pi2$. A cap is the sector minus the triangle: $\frac12\cdot4\cdot\frac\pi2-\frac12\cdot4=\pi-2$. The common region is $4\pi-2(\pi-2)=2\pi+4$, choice (D).`
+      solution: String.raw`Put the center at the origin with the long sides horizontal, at $y=\pm\sqrt2$ ({{ref:fig:p-ahsme94}}). The rectangle reaches $x=\pm4$, beyond the circle, so the common region is the disk minus the two caps beyond $y=\pm\sqrt2$. Each cap's chord is at distance $\sqrt2$ from the center, so it subtends the angle $\alpha$ with $2\cos\frac\alpha2=\sqrt2$, $\alpha=\frac\pi2$. A cap is the sector minus the triangle: $\frac12\cdot4\cdot\frac\pi2-\frac12\cdot4=\pi-2$. The common region is $4\pi-2(\pi-2)=2\pi+4$, choice (D).
+
+{{fig:p-ahsme94}}`
     },
     "p-amc04b": {
       kind: "practice", slug: "2004-amc-10b-25",
@@ -687,89 +755,117 @@ Above the axis, the region inside both large circles is bounded by the arc of th
         String.raw`In polar form, what is $|u-v|+|u+v|$ in terms of $|u|$ and $|v|$?`
       ],
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In polar form, $r=3\left(|\cos\theta-\sin\theta|+|\cos\theta+\sin\theta|\right)$. The sum $|u-v|+|u+v|$ equals $2\max(|u|,|v|)$, so $r=6\max(|\cos\theta|,|\sin\theta|)$. For $|\theta|\le\frac\pi4$ this is $r=6\cos\theta$, the circle with center $(3,0)$ and radius $3$, traced from $(3,-3)$ through $(6,0)$ to $(3,3)$: a half circle on the segment from $(3,-3)$ to $(3,3)$. The other three quarters of directions give the same picture rotated. The region is the square with vertices $(\pm3,\pm3)$, area $36$, with four half-disks of radius $3$ on its sides, area $4\cdot\frac{9\pi}2=18\pi$. So $m+n=36+18=54$, choice (E).`
+      solution: String.raw`In polar form, $r=3\left(|\cos\theta-\sin\theta|+|\cos\theta+\sin\theta|\right)$ ({{ref:fig:p-amc21}}). The sum $|u-v|+|u+v|$ equals $2\max(|u|,|v|)$, so $r=6\max(|\cos\theta|,|\sin\theta|)$. For $|\theta|\le\frac\pi4$ this is $r=6\cos\theta$, the circle with center $(3,0)$ and radius $3$, traced from $(3,-3)$ through $(6,0)$ to $(3,3)$: a half circle on the segment from $(3,-3)$ to $(3,3)$. The other three quarters of directions give the same picture rotated. The region is the square with vertices $(\pm3,\pm3)$, area $36$, with four half-disks of radius $3$ on its sides, area $4\cdot\frac{9\pi}2=18\pi$. So $m+n=36+18=54$, choice (E).
+
+{{fig:p-amc21}}`
     },
     "r-conv": {
       kind: "practice",
       problem: String.raw`Find the polar angle $\theta$, with $0\le\theta<2\pi$, of the point $\left(-3,-3\sqrt3\right)$.`,
       answer: "4pi/3", prompt: "Enter the angle.",
-      solution: String.raw`$r=6$, $\cos\theta=-\frac12$, $\sin\theta=-\frac{\sqrt3}2$: the third quadrant, $\theta=\frac{4\pi}3$.`
+      solution: String.raw`$r=6$, $\cos\theta=-\frac12$, $\sin\theta=-\frac{\sqrt3}2$: the third quadrant, $\theta=\frac{4\pi}3$ ({{ref:fig:r-conv}}).
+
+{{fig:r-conv}}`
     },
     "r-line": {
       kind: "practice",
       problem: String.raw`Find the distance from the pole to the line $r=\frac4{\cos\theta+\sqrt3\sin\theta}$.`,
       answer: "2", prompt: "Enter the distance.",
-      solution: String.raw`$\cos\theta+\sqrt3\sin\theta=2\cos\left(\theta-\frac\pi3\right)$, so the line is $r\cos\left(\theta-\frac\pi3\right)=2$: distance $2$, in the direction $\frac\pi3$. (In Cartesian form, $x+\sqrt3y=4$, at distance $\frac4{\sqrt{1+3}}=2$.)`
+      solution: String.raw`$\cos\theta+\sqrt3\sin\theta=2\cos\left(\theta-\frac\pi3\right)$, so the line is $r\cos\left(\theta-\frac\pi3\right)=2$: distance $2$, in the direction $\frac\pi3$ ({{ref:fig:r-line}}). (In Cartesian form, $x+\sqrt3y=4$, at distance $\frac4{\sqrt{1+3}}=2$.)
+
+{{fig:r-line}}`
     },
     "r-sym": {
       kind: "practice",
       problem: String.raw`Which of these curves is symmetric about the $y$-axis?`,
       choices: ["$r=1+\\cos\\theta$", "$r=1+\\sin\\theta$", "$r=\\cos\\theta+\\sin\\theta$", "$r=2-\\cos\\theta$"],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The reflection of $(r,\theta)$ in the $y$-axis is $(r,\pi-\theta)$, and $\sin(\pi-\theta)=\sin\theta$, so $r=1+\sin\theta$ is symmetric (it is the cardioid pointing up). Curves (A) and (D) are symmetric about the $x$-axis instead, and (C), a circle with center $\left(\frac12,\frac12\right)$, about the line $y=x$.`
+      solution: String.raw`The reflection of $(r,\theta)$ in the $y$-axis is $(r,\pi-\theta)$, and $\sin(\pi-\theta)=\sin\theta$, so $r=1+\sin\theta$ is symmetric (it is the cardioid pointing up) ({{ref:fig:r-sym}}). Curves (A) and (D) are symmetric about the $x$-axis instead, and (C), a circle with center $\left(\frac12,\frac12\right)$, about the line $y=x$.
+
+{{fig:r-sym}}`
     },
     "r-meet": {
       kind: "practice",
       problem: String.raw`How many points do the curves $r=\sin\theta$ and $r=\cos2\theta$ have in common?`,
       answer: "4", prompt: "Enter the number of points.",
-      solution: String.raw`__Same name:__ $\sin\theta=1-2\sin^2\theta$ gives $\sin\theta=\frac12$ or $-1$: the points $\left(\frac12,\frac\pi6\right)$, $\left(\frac12,\frac{5\pi}6\right)$, and $\left(-1,\frac{3\pi}2\right)$, which is $(0,1)$. __Opposite names:__ $\sin\theta=-\cos(2\theta+2\pi)=2\sin^2\theta-1$ gives $\sin\theta=1$ or $-\frac12$; these produce $(0,1)$ and the two points already found. __The pole:__ on both curves. So there are $4$ points.`
+      solution: String.raw`__Same name:__ $\sin\theta=1-2\sin^2\theta$ gives $\sin\theta=\frac12$ or $-1$: the points $\left(\frac12,\frac\pi6\right)$, $\left(\frac12,\frac{5\pi}6\right)$, and $\left(-1,\frac{3\pi}2\right)$, which is $(0,1)$ ({{ref:fig:r-meet}}). __Opposite names:__ $\sin\theta=-\cos(2\theta+2\pi)=2\sin^2\theta-1$ gives $\sin\theta=1$ or $-\frac12$; these produce $(0,1)$ and the two points already found. __The pole:__ on both curves. So there are $4$ points.
+
+{{fig:r-meet}}`
     },
     "r-tri": {
       kind: "practice",
       problem: String.raw`Find the area of the triangle with vertices $\left(2,\frac\pi{12}\right)$, $\left(4,\frac{5\pi}{12}\right)$ and $\left(2,\frac{3\pi}4\right)$.`,
       answer: "3sqrt(3)", prompt: "Enter the area.",
-      solution: String.raw`Call the vertices $P$, $Q$, $S$ in order. The directions span only $\frac{2\pi}3<\pi$, so the pole is outside the triangle, on the side of $PS$. The fan $OPQ$ plus $OQS$ covers the triangle together with the extra triangle $OPS$, so
-$$\begin{aligned}[PQS]&=[OPQ]+[OQS]-[OPS]\\&=\tfrac12\cdot2\cdot4\sin\tfrac\pi3+\tfrac12\cdot4\cdot2\sin\tfrac\pi3\\&\quad-\tfrac12\cdot2\cdot2\sin\tfrac{2\pi}3\\&=2\sqrt3+2\sqrt3-\sqrt3=3\sqrt3.\end{aligned}$$`
+      solution: String.raw`Call the vertices $P$, $Q$, $S$ in order ({{ref:fig:r-tri}}). The directions span only $\frac{2\pi}3<\pi$, so the pole is outside the triangle, on the side of $PS$. The fan $OPQ$ plus $OQS$ covers the triangle together with the extra triangle $OPS$, so
+$$\begin{aligned}[PQS]&=[OPQ]+[OQS]-[OPS]\\&=\tfrac12\cdot2\cdot4\sin\tfrac\pi3+\tfrac12\cdot4\cdot2\sin\tfrac\pi3\\&\quad-\tfrac12\cdot2\cdot2\sin\tfrac{2\pi}3\\&=2\sqrt3+2\sqrt3-\sqrt3=3\sqrt3.\end{aligned}$$
+
+{{fig:r-tri}}`
     },
     "p-chord": {
       kind: "practice",
       problem: String.raw`A chord of the curve $r=\dfrac{6}{2-\cos\theta}$ passes through the pole, which divides it into two pieces. One piece has length $4$. Find the length of the chord.`,
       answer: "32/5", prompt: "Enter the length.",
-      solution: String.raw`The curve is a conic with a focus at the pole, and a chord through the pole is a focal chord, whose two pieces satisfy $\frac1{r_1}+\frac1{r_2}=\frac2{ed}$.
+      solution: String.raw`The curve is a conic with a focus at the pole, and a chord through the pole is a focal chord, whose two pieces satisfy $\frac1{r_1}+\frac1{r_2}=\frac2{ed}$ ({{ref:fig:p-chord}}).
 
 __The conic.__ Dividing by $2$, $r=\dfrac{3}{1-\frac12\cos\theta}$: an ellipse with $e=\frac12$ and $ed=3$. A chord through the pole is made of the radii in the directions $\theta$ and $\theta+\pi$, and
 $$\begin{aligned}\frac1{r(\theta)}+\frac1{r(\theta+\pi)}&=\frac{1-\frac12\cos\theta}3+\frac{1+\frac12\cos\theta}3\\&=\frac23.\end{aligned}$$
 
 __The chord.__ With $r_1=4$, $\frac1{r_2}=\frac23-\frac14=\frac5{12}$, so $r_2=\frac{12}5$ and the chord is $4+\frac{12}5=\frac{32}5$. (Both pieces are possible: $r$ runs from $2$ to $6$; the piece $4$ is in the directions with $\cos\theta=\frac12$.)
 
-__In Cartesian coordinates.__ $2r=6+r\cos\theta$ gives $4(x^2+y^2)=(x+6)^2$, that is, $\frac{(x-2)^2}{16}+\frac{y^2}{12}=1$, an ellipse with $a=4$, $c=2$ and a focus at the origin (G2.9.2). The point of the chord at distance $4$ is $(2,2\sqrt3)$, the line through it and the origin is $y=\sqrt3x$, and substituting gives $15x^2-12x-36=0$, with roots $2$ and $-\frac65$; the second point $\left(-\frac65,-\frac{6\sqrt3}5\right)$ is at distance $\frac{12}5$. The polar route needs no quadratic.`
+__In Cartesian coordinates.__ $2r=6+r\cos\theta$ gives $4(x^2+y^2)=(x+6)^2$, that is, $\frac{(x-2)^2}{16}+\frac{y^2}{12}=1$, an ellipse with $a=4$, $c=2$ and a focus at the origin (G2.9.2). The point of the chord at distance $4$ is $(2,2\sqrt3)$, the line through it and the origin is $y=\sqrt3x$, and substituting gives $15x^2-12x-36=0$, with roots $2$ and $-\frac65$; the second point $\left(-\frac65,-\frac{6\sqrt3}5\right)$ is at distance $\frac{12}5$. The polar route needs no quadratic.
+
+{{fig:p-chord}}`
     },
     "r-conic": {
       kind: "practice",
       problem: String.raw`The conic $r=\frac{15}{3-2\cos\theta}$ has a focus at the pole. Find the length of its major axis.`,
       answer: "18", prompt: "Enter the length.",
-      solution: String.raw`$r=\dfrac5{1-\frac23\cos\theta}$, so $e=\frac23$: an ellipse. At $\theta=0$, $r=15$; at $\theta=\pi$, $r=3$. The major axis is $15+3=18$.`
+      solution: String.raw`$r=\dfrac5{1-\frac23\cos\theta}$, so $e=\frac23$: an ellipse ({{ref:fig:r-conic}}). At $\theta=0$, $r=15$; at $\theta=\pi$, $r=3$. The major axis is $15+3=18$.
+
+{{fig:r-conic}}`
     },
     "r-sph": {
       kind: "practice",
       problem: String.raw`Find the distance between the points with spherical coordinates $\left(4,0,\frac\pi3\right)$ and $\left(4,\pi,\frac\pi3\right)$.`,
       answer: "4sqrt(3)", prompt: "Enter the distance.",
-      solution: String.raw`Both are at height $4\cos\frac\pi3=2$ and at distance $4\sin\frac\pi3=2\sqrt3$ from the $z$-axis, in opposite directions. So they are $2\cdot2\sqrt3=4\sqrt3$ apart.`
+      solution: String.raw`Both are at height $4\cos\frac\pi3=2$ and at distance $4\sin\frac\pi3=2\sqrt3$ from the $z$-axis, in opposite directions ({{ref:fig:r-sph}}). So they are $2\cdot2\sqrt3=4\sqrt3$ apart.
+
+{{fig:r-sph}}`
     },
     "r-columbus17": {
       kind: "practice", slug: "2017-columbus-state-tournament-40",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2+y^2=r^2$, and $r=2\cos\theta-2\sin\theta$ is $0$ at $\theta=\frac\pi4$: the circle passes through the pole. The minimum is $0$, choice (C).`
+      solution: String.raw`$x^2+y^2=r^2$, and $r=2\cos\theta-2\sin\theta$ is $0$ at $\theta=\frac\pi4$: the circle passes through the pole ({{ref:fig:r-columbus17}}). The minimum is $0$, choice (C).
+
+{{fig:r-columbus17}}`
     },
     "r-cayley16": {
       kind: "practice", slug: "2016-cayley-contest-22",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The track has length $50\pi$ km. When Louise starts, Alain has driven $20$ km clockwise. Driving in opposite directions, they close the gap between them (measured the way they approach each other) at $180$ km/h. The first meeting needs $50\pi-20$ km of closing, and each later one another $50\pi$. The fourth needs $200\pi-20$, which takes $\frac{200\pi-20}{180}=\frac{10\pi-1}9$ hours, choice (C).`
+      solution: String.raw`The track has length $50\pi$ km ({{ref:fig:r-cayley16}}). When Louise starts, Alain has driven $20$ km clockwise. Driving in opposite directions, they close the gap between them (measured the way they approach each other) at $180$ km/h. The first meeting needs $50\pi-20$ km of closing, and each later one another $50\pi$. The fourth needs $200\pi-20$, which takes $\frac{200\pi-20}{180}=\frac{10\pi-1}9$ hours, choice (C).
+
+{{fig:r-cayley16}}`
     },
     "r-aime03": {
       kind: "practice", slug: "2003-aime-i-2",
       answer: "301", prompt: "Enter $m+n$.",
-      solution: String.raw`The regions alternate, starting red, so the green ones are the rings between radii $k-1$ and $k$ for even $k$, of area $\pi\left(k^2-(k-1)^2\right)=\pi(2k-1)$. Their total is $\pi(3+7+\dots+199)=\pi\cdot50\cdot101=5050\pi$, and the ratio to $10000\pi$ is $\frac{101}{200}$. So $m+n=301$.`
+      solution: String.raw`The regions alternate, starting red, so the green ones are the rings between radii $k-1$ and $k$ for even $k$, of area $\pi\left(k^2-(k-1)^2\right)=\pi(2k-1)$ ({{ref:fig:r-aime03}}). Their total is $\pi(3+7+\dots+199)=\pi\cdot50\cdot101=5050\pi$, and the ratio to $10000\pi$ is $\frac{101}{200}$. So $m+n=301$.
+
+{{fig:r-aime03}}`
     },
     "r-chmmc15": {
       kind: "practice", slug: "2015-chmmc-individual-5",
       answer: "27pi", prompt: "Enter the arc length.",
-      solution: String.raw`$714=21\cdot34$, a rectangle of consecutive Fibonacci sides, which tiles by squares of sides $1,1,2,3,5,8,13,21$. The spiral is the quarter circles in these squares, of total length $\frac\pi2(1+1+2+3+5+8+13+21)=\frac\pi2\cdot54=27\pi$.`
+      solution: String.raw`$714=21\cdot34$, a rectangle of consecutive Fibonacci sides, which tiles by squares of sides $1,1,2,3,5,8,13,21$ ({{ref:fig:r-chmmc15}}). The spiral is the quarter circles in these squares, of total length $\frac\pi2(1+1+2+3+5+8+13+21)=\frac\pi2\cdot54=27\pi$.
+
+{{fig:r-chmmc15}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`A chord $AB$ of a parabola passes through its focus $F$. Prove that the circle with diameter $AB$ is tangent to the directrix.`,
-      solution: String.raw`By the focus–directrix property, the distances from $A$ and $B$ to the directrix are $AF$ and $BF$. The distance from the midpoint $M$ of $AB$ to the directrix is the average of these two distances, since the distance to a line changes linearly along the segment $AB$. So it is $\frac{AF+BF}2=\frac{AB}2$, the radius of the circle with diameter $AB$, and the circle touches the directrix.`
+      solution: String.raw`By the focus–directrix property, the distances from $A$ and $B$ to the directrix are $AF$ and $BF$ ({{ref:fig:r-proof}}). The distance from the midpoint $M$ of $AB$ to the directrix is the average of these two distances, since the distance to a line changes linearly along the segment $AB$. So it is $\frac{AF+BF}2=\frac{AB}2$, the radius of the circle with diameter $AB$, and the circle touches the directrix.
+
+{{fig:r-proof}}`
     },
     "ch-octagon": {
       kind: "practice",
@@ -778,11 +874,13 @@ __In Cartesian coordinates.__ $2r=6+r\cos\theta$ gives $4(x^2+y^2)=(x+6)^2$, tha
       ],
       problem: String.raw`The rose $r=\cos2\theta$ and the circle $r=\frac12$ meet in $8$ points. Find the area of the octagon they form.`,
       answer: "(1+sqrt(3))/4", prompt: "Enter the area.",
-      solution: String.raw`__The points.__ $\cos2\theta=\frac12$ gives the directions $\pm\frac\pi6$ and $\pi\pm\frac\pi6$. $\cos2\theta=-\frac12$ gives $\theta=\pm\frac\pi3$ and $\pi\pm\frac\pi3$ with $r=-\frac12$, that is, the opposite directions: $\frac{4\pi}3$, $\frac{2\pi}3$, $\frac\pi3$, $\frac{5\pi}3$. So the eight points are on the circle of radius $\frac12$ in the directions $\frac\pi6,\frac\pi3,\frac{2\pi}3,\frac{5\pi}6,\frac{7\pi}6,\frac{4\pi}3,\frac{5\pi}3,\frac{11\pi}6$.
+      solution: String.raw`__The points.__ $\cos2\theta=\frac12$ gives the directions $\pm\frac\pi6$ and $\pi\pm\frac\pi6$ ({{ref:fig:ch-octagon}}). $\cos2\theta=-\frac12$ gives $\theta=\pm\frac\pi3$ and $\pi\pm\frac\pi3$ with $r=-\frac12$, that is, the opposite directions: $\frac{4\pi}3$, $\frac{2\pi}3$, $\frac\pi3$, $\frac{5\pi}3$. So the eight points are on the circle of radius $\frac12$ in the directions $\frac\pi6,\frac\pi3,\frac{2\pi}3,\frac{5\pi}6,\frac{7\pi}6,\frac{4\pi}3,\frac{5\pi}3,\frac{11\pi}6$.
 
 __The area.__ Consecutive directions differ alternately by $\frac\pi6$ and $\frac\pi3$, four times each, and the pole is inside. The fan gives
 $$4\cdot\tfrac12\cdot\tfrac14\sin\tfrac\pi6+4\cdot\tfrac12\cdot\tfrac14\sin\tfrac\pi3=\tfrac14+\tfrac{\sqrt3}4=\tfrac{1+\sqrt3}4.$$
-Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.`
+Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.
+
+{{fig:ch-octagon}}`
     },
     "ch-focal": {
       kind: "practice",
@@ -791,7 +889,9 @@ Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.`
       ],
       problem: String.raw`The chord $AB$ of the parabola $y^2=4x$ passes through the focus $F$, and $AF=3$. Find the area of triangle $OAB$, where $O$ is the vertex.`,
       answer: "3sqrt(2)/2", prompt: "Enter the area.",
-      solution: String.raw`The focus is $(1,0)$ and the directrix $x=-1$, at distance $2$ from the focus, so with the pole at $F$ the parabola is $r=\frac2{1-\cos\theta}$, and the semi-latus rectum is $2$. By the harmonic property, $\frac13+\frac1{BF}=\frac22$, so $BF=\frac32$ and $AB=\frac92$. For the direction of $A$: $3=\frac2{1-\cos\theta}$ gives $\cos\theta=\frac13$, so the chord makes an angle with $\sin\theta=\frac{2\sqrt2}3$ with the axis. The vertex $O$ is at distance $OF=1$ from $F$ along the axis, so its distance to the line $AB$ is $\sin\theta=\frac{2\sqrt2}3$. The area is $\frac12\cdot\frac92\cdot\frac{2\sqrt2}3=\frac{3\sqrt2}2$.`
+      solution: String.raw`The focus is $(1,0)$ and the directrix $x=-1$, at distance $2$ from the focus, so with the pole at $F$ the parabola is $r=\frac2{1-\cos\theta}$, and the semi-latus rectum is $2$ ({{ref:fig:ch-focal}}). By the harmonic property, $\frac13+\frac1{BF}=\frac22$, so $BF=\frac32$ and $AB=\frac92$. For the direction of $A$: $3=\frac2{1-\cos\theta}$ gives $\cos\theta=\frac13$, so the chord makes an angle with $\sin\theta=\frac{2\sqrt2}3$ with the axis. The vertex $O$ is at distance $OF=1$ from $F$ along the axis, so its distance to the line $AB$ is $\sin\theta=\frac{2\sqrt2}3$. The area is $\frac12\cdot\frac92\cdot\frac{2\sqrt2}3=\frac{3\sqrt2}2$.
+
+{{fig:ch-focal}}`
     },
     "ch-hmmt20c8": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-8",
@@ -800,13 +900,15 @@ Solving only $\cos2\theta=\frac12$ would have produced a quadrilateral.`
         String.raw`Is the complement easier? When does no side meet $\Gamma_1$, in terms of the gaps between the points?`
       ],
       answer: "22/27", prompt: "Enter the probability.",
-      solution: String.raw`__One side at a time.__ Measure arcs as fractions of a full turn. A side of the quadrilateral joins two consecutive points; call the arc between them that contains no other point its __gap__ $g$. The side is a chord whose smaller central angle is $\min(g,1-g)$ of a turn. As in {{ref:ex-amc14}}, it meets $\Gamma_1$ exactly when that angle exceeds $\frac13$, that is, when $\frac13<g<\frac23$.
+      solution: String.raw`__One side at a time.__ Measure arcs as fractions of a full turn ({{ref:fig:ch-hmmt20c8}}). A side of the quadrilateral joins two consecutive points; call the arc between them that contains no other point its __gap__ $g$. The side is a chord whose smaller central angle is $\min(g,1-g)$ of a turn. As in {{ref:ex-amc14}}, it meets $\Gamma_1$ exactly when that angle exceeds $\frac13$, that is, when $\frac13<g<\frac23$.
 
 __The complement.__ The perimeter misses $\Gamma_1$ exactly when no gap lies strictly between $\frac13$ and $\frac23$. Since the four gaps add to $1$, that happens in two disjoint ways: every gap is at most $\frac13$, or one gap is at least $\frac23$ (and then the other three are small).
 
 __The gaps' distribution.__ Each point is followed by one gap. The gap after a given point exceeds $x$ exactly when the other three points avoid the arc of length $x$ after it: probability $(1-x)^3$. In the same way, the gaps after two given points both exceed $x$ (for $x\le\frac12$) with probability $(1-2x)^3$: cutting out both arcs leaves room of total length $1-2x$ for the remaining points, as when a stick is cut at random. Three gaps cannot all exceed $\frac13$. By inclusion–exclusion over the four gaps,
 $$\begin{gathered}P\left(\text{all gaps}\le\tfrac13\right)=1-4\left(\tfrac23\right)^3+6\left(\tfrac13\right)^3=\tfrac1{27},\\P\left(\text{a gap}\ge\tfrac23\right)=4\left(\tfrac13\right)^3=\tfrac4{27},\end{gathered}$$
-the second because two gaps cannot both be that large. The answer is $1-\frac1{27}-\frac4{27}=\frac{22}{27}$.`
+the second because two gaps cannot both be that large. The answer is $1-\frac1{27}-\frac4{27}=\frac{22}{27}$.
+
+{{fig:ch-hmmt20c8}}`
     },
     "ch-amc15": {
       kind: "practice", slug: "2015-amc-10b-24",
@@ -814,13 +916,15 @@ the second because two gaps cannot both be that large. The answer is $1-\frac1{2
         String.raw`How long is each whole side of the spiral, and how far does each group of four sides move the ant?`
       ],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Follow the sides of the spiral rather than the single steps. The walk goes $1$ east, $1$ north, $2$ west, $2$ south, $3$ east, $3$ north, $4$ west, $4$ south, and so on: each length is used twice, and the lengths grow by $1$ after every two sides. (Check: $p_1=(1,0)$, $p_2=(1,1)$, $p_4=(-1,1)$, $p_6=(-1,-1)$, as given.)
+      solution: String.raw`Follow the sides of the spiral rather than the single steps ({{ref:fig:ch-amc15}}). The walk goes $1$ east, $1$ north, $2$ west, $2$ south, $3$ east, $3$ north, $4$ west, $4$ south, and so on: each length is used twice, and the lengths grow by $1$ after every two sides. (Check: $p_1=(1,0)$, $p_2=(1,1)$, $p_4=(-1,1)$, $p_6=(-1,-1)$, as given.)
 
 Group the sides in fours: east and north of length $2j-1$, then west and south of length $2j$. Each group moves the walker by $(-1,-1)$ and takes $8j-2$ steps. After $22$ groups the walker has taken $\sum_{j=1}^{22}(8j-2)=1980$ steps and stands at $(-22,-22)$, the corner where the next ring begins.
 
 The next side goes east, of length $45$. Step $2015$ is the $35$th step of it, at $(-22+35,-22)=(13,-22)$, choice (D).
 
-The rings play the role of the radius and the position along a ring the role of the angle: a square version of the Archimedean spiral, whose turns are evenly spaced.`
+The rings play the role of the radius and the position along a ring the role of the angle: a square version of the Archimedean spiral, whose turns are evenly spaced.
+
+{{fig:ch-amc15}}`
     },
     "ch-hmmt20g5": {
       kind: "practice", slug: "2020-hmmt-february-geometry-5",
@@ -829,7 +933,7 @@ The rings play the role of the radius and the position along a ring the role of 
         String.raw`What are $BP$ and $BQ$, and how long is $PQ$?`
       ],
       answer: "4sqrt(3)-3pi/2", prompt: "Enter the area.",
-      solution: String.raw`Use the circle's center $A$ as the pole and work with distances and angles from $A$ and from $B$. The vertex $B$ is inside the circle ($AB=2$), while $C$, $D$, $E$ are outside ($AC=AE=2\sqrt3>3$, $AD=4$). The lines $CD$ and $DE$ are at distance $2\sqrt3>3$ from $A$, so the circle crosses the boundary of $BCDE$ only on the sides $BC$ and $EB$, at points $P$ and $Q$.
+      solution: String.raw`Use the circle's center $A$ as the pole and work with distances and angles from $A$ and from $B$ ({{ref:fig:ch-hmmt20g5}}). The vertex $B$ is inside the circle ($AB=2$), while $C$, $D$, $E$ are outside ($AC=AE=2\sqrt3>3$, $AD=4$). The lines $CD$ and $DE$ are at distance $2\sqrt3>3$ from $A$, so the circle crosses the boundary of $BCDE$ only on the sides $BC$ and $EB$, at points $P$ and $Q$.
 
 __Locating $P$ and $Q$.__ In triangle $ABP$, $AB=2$, $AP=3$ and the angle at $B$ is the hexagon's angle $120^\circ$, so $9=4+BP^2+2BP$ and $BP=\sqrt6-1$. In triangle $ABQ$ the angle at $B$ is $\angle ABE=60^\circ$ (since $BE$ is a long diagonal), so $9=4+BQ^2-2BQ$ and $BQ=\sqrt6+1$.
 
@@ -838,7 +942,9 @@ $$\begin{aligned}PQ^2&=BP^2+BQ^2-BP\cdot BQ\\&=(7-2\sqrt6)+(7+2\sqrt6)-5=9.\end{
 So $PQ=3$, triangle $APQ$ is equilateral, and the arc $PQ$ is a sixth of the circle.
 
 __The area.__ The part of $BCDE$ inside the circle is the triangle $BPQ$ together with the circular segment beyond the chord $PQ$. The triangle has area $\frac12(\sqrt6-1)(\sqrt6+1)\sin60^\circ=\frac{5\sqrt3}4$; the segment is the sector minus the equilateral triangle, $\frac{3\pi}2-\frac{9\sqrt3}4$. The quadrilateral $BCDE$ is half the hexagon, $3\sqrt3$. The answer is
-$$3\sqrt3-\frac{5\sqrt3}4-\frac{3\pi}2+\frac{9\sqrt3}4=4\sqrt3-\frac{3\pi}2.$$`
+$$3\sqrt3-\frac{5\sqrt3}4-\frac{3\pi}2+\frac{9\sqrt3}4=4\sqrt3-\frac{3\pi}2.$$
+
+{{fig:ch-hmmt20g5}}`
     }
   },
   review: { title: "Review Problems", items: ["r-conv", "r-line", "r-columbus17", "r-sym", "r-meet", "r-tri", "r-cayley16", "r-aime03", "r-chmmc15", "r-proof"] },

@@ -144,7 +144,7 @@ assert len(common_points(lambda t: 1 + math.cos(t), lambda t: 1 - math.cos(t))) 
 assert len(common_points(lambda t: 2 * math.sin(3 * t), lambda t: 1.0)) == 6; V["p-rose"] = sp.Integer(6)
 def shoelace(pts): return abs(sum(pts[i][0] * pts[(i + 1) % len(pts)][1] - pts[(i + 1) % len(pts)][0] * pts[i][1] for i in range(len(pts)))) / 2
 assert close(shoelace([(0, 0), P(4, math.pi / 6), P(3, 2 * math.pi / 3)]), 6); V["c-tri"] = sp.Integer(6)
-star = [P(1 if k % 2 == 0 else 2, k * math.pi / 3) for k in range(6)]; assert close(shoelace(star), 3 * math.sqrt(3)); V["p-star"] = 3 * S(3)
+star = [P(1 if k % 2 == 0 else 3, k * math.pi / 3) for k in range(6)]; assert close(shoelace(star), 9 * math.sqrt(3) / 2); V["p-star"] = 9 * S(3) / 2
 # 2011 Columbus 45: the sum of f over the vertices of a regular 503-gon about (26, 22) is 503 f(26, 22) = 2012
 for _ in range(5):
     R0, ph = rnd.uniform(1, 9), rnd.uniform(0, 6.3)

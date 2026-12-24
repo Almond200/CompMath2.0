@@ -291,13 +291,17 @@ Chapter G2.13 writes translations as added vectors and dilations as scaled ones,
       kind: "checkpoint",
       q: String.raw`Suppose $AP=3$, and the rotation about $A$ through $60^\circ$ sends $P$ to $P'$. How long is $PP'$?`,
       answer: "3",
-      solution: String.raw`$AP'=AP=3$ and $\angle PAP'=60^\circ$, so triangle $APP'$ is isosceles with a $60^\circ$ apex angle: equilateral. So $PP'=3$. In the opening problem the same reasoning gives $PP'=8$.`
+      solution: String.raw`$AP'=AP=3$ and $\angle PAP'=60^\circ$, so triangle $APP'$ is isosceles with a $60^\circ$ apex angle: equilateral ({{ref:fig:c-open}}). So $PP'=3$. In the opening problem the same reasoning gives $PP'=8$.
+
+{{fig:c-open}}`
     },
     "c-image": {
       kind: "checkpoint",
       q: String.raw`The dilation with center $(1,2)$ and factor $-2$ sends $(4,3)$ to which point? Enter its $x$-coordinate.`,
       answer: "-5",
-      solution: String.raw`$(4,3)-(1,2)=(3,1)$; multiplied by $-2$ it is $(-6,-2)$, so the image is $(1,2)+(-6,-2)=(-5,0)$. It is on the other side of the center, twice as far.`
+      solution: String.raw`$(4,3)-(1,2)=(3,1)$; multiplied by $-2$ it is $(-6,-2)$, so the image is $(1,2)+(-6,-2)=(-5,0)$ ({{ref:fig:c-image}}). It is on the other side of the center, twice as far.
+
+{{fig:c-image}}`
     },
     "ex-hmmt15": {
       kind: "example", slug: "2015-hmmt-february-geometry-2",
@@ -322,13 +326,17 @@ so $r^2=2$ and the small circle has area $2\pi$, choice (B).`
     "p-ahsme50": {
       kind: "practice", slug: "1950-ahsme-49",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The midpoint $M$ of $BC$ moves on the circle of radius $\frac32$ about $A$. Since $C=2M-B$, the point $C$ is the image of $M$ under the dilation with center $B$ and factor $2$. That dilation sends the circle to a circle of radius $3$ whose center is the image of $A$: the point $2A-B$, on line $BA$ beyond $A$, at distance $2\cdot AB=4$ from $B$. Choice (D).`
+      solution: String.raw`The midpoint $M$ of $BC$ moves on the circle of radius $\frac32$ about $A$ ({{ref:fig:p-ahsme50}}). Since $C=2M-B$, the point $C$ is the image of $M$ under the dilation with center $B$ and factor $2$. That dilation sends the circle to a circle of radius $3$ whose center is the image of $A$: the point $2A-B$, on line $BA$ beyond $A$, at distance $2\cdot AB=4$ from $B$. Choice (D).
+
+{{fig:p-ahsme50}}`
     },
     "p-center12": {
       kind: "practice",
       problem: String.raw`A dilation sends $(1,1)$ to $(4,7)$ and $(2,1)$ to $(6,7)$. Its center is $(a,b)$. Find $a+b$.`,
       answer: "-7", prompt: "Enter $a+b$.",
-      solution: String.raw`The segment from $(1,1)$ to $(2,1)$ has length $1$ and goes to a parallel segment of length $2$ in the same direction, so the factor is $2$. The center $Z$ satisfies $(4,7)=Z+2\big((1,1)-Z\big)$, so $Z=2(1,1)-(4,7)=(-2,-5)$, and $a+b=-7$.`
+      solution: String.raw`The segment from $(1,1)$ to $(2,1)$ has length $1$ and goes to a parallel segment of length $2$ in the same direction, so the factor is $2$ ({{ref:fig:p-center12}}). The center $Z$ satisfies $(4,7)=Z+2\big((1,1)-Z\big)$, so $Z=2(1,1)-(4,7)=(-2,-5)$, and $a+b=-7$.
+
+{{fig:p-center12}}`
     },
     "p-cmimc20": {
       kind: "practice", slug: "2020-cmimc-geometry-5",
@@ -345,7 +353,9 @@ Setting this to $20$ gives $x=76$. So $x+y=256$. (The composite dilation has cen
       kind: "checkpoint",
       q: String.raw`Rotate the point $(3,1)$ counterclockwise through $90^\circ$ about $(1,1)$. Enter the $y$-coordinate of the image.`,
       answer: "3",
-      solution: String.raw`Relative to the center the point is $(2,0)$; a quarter turn counterclockwise makes it $(0,2)$. The image is $(1,1)+(0,2)=(1,3)$.`
+      solution: String.raw`Relative to the center the point is $(2,0)$; a quarter turn counterclockwise makes it $(0,2)$ ({{ref:fig:c-rot}}). The image is $(1,1)+(0,2)=(1,3)$.
+
+{{fig:c-rot}}`
     },
     "ex-ahsme67": {
       kind: "example", slug: "1967-ahsme-40",
@@ -363,13 +373,15 @@ The rotation did the essential work: it put the three given lengths into one tri
     "ex-smt19": {
       kind: "example", slug: "2019-smt-general-17",
       title: "A 45° angle in a square",
-      solution: String.raw`First the side: $XC=s-15$ and $CY=21$, so $(s-15)^2+21^2=29^2$ gives $s-15=20$, $s=35$, and $DY=35-21=14$.
+      solution: String.raw`First the side: $XC=s-15$ and $CY=21$, so $(s-15)^2+21^2=29^2$ gives $s-15=20$, $s=35$, and $DY=35-21=14$ ({{ref:fig:ex-smt19}}).
 
 Now rotate triangle $ABX$ about $A$ through $90^\circ$ so that $B$ goes to $D$. The image $X'$ of $X$ is on line $CD$ beyond $D$ (the right angle at $B$ becomes the right angle at $D$), with $DX'=BX=15$ and $AX'=AX$. Then
 $$X'Y=X'D+DY=15+14=29=XY.$$
 Triangles $AXY$ and $AX'Y$ have equal sides ($AX=AX'$, $XY=X'Y$, $AY$ shared), so they are congruent, and $\angle XAY=\angle X'AY$. Together these two angles make $\angle XAX'=90^\circ$, the angle of the rotation. So $\angle XAY=45^\circ$.
 
-The condition behind the answer is $BX+DY=XY$, and the rotation shows it is equivalent to a $45^\circ$ angle.`
+The condition behind the answer is $BX+DY=XY$, and the rotation shows it is equivalent to a $45^\circ$ angle.
+
+{{fig:ex-smt19}}`
     },
     "ex-amc25": {
       kind: "example", slug: "2025-amc-12b-25",
@@ -386,27 +398,35 @@ choice (E). (Rotating the other way gives the same flat triangle and the same va
     "p-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-37",
       answer: "29/2", prompt: "Enter the area.",
-      solution: String.raw`Rotate about $C$ through $90^\circ$ so that $A$ goes to $B$, and let $P'$ be the image of $P$. Then $CP'=2\sqrt2$, triangle $PCP'$ is an isosceles right triangle with $PP'=4$, and $BP'=AP=3$. In triangle $PP'B$ the sides are $4$, $3$, $5$: a right angle at $P'$. So $\angle CP'B=45^\circ+90^\circ=135^\circ$, and in triangle $CP'B$,
+      solution: String.raw`Rotate about $C$ through $90^\circ$ so that $A$ goes to $B$, and let $P'$ be the image of $P$ ({{ref:fig:p-lehigh10}}). Then $CP'=2\sqrt2$, triangle $PCP'$ is an isosceles right triangle with $PP'=4$, and $BP'=AP=3$. In triangle $PP'B$ the sides are $4$, $3$, $5$: a right angle at $P'$. So $\angle CP'B=45^\circ+90^\circ=135^\circ$, and in triangle $CP'B$,
 $$\begin{aligned}BC^2&=8+9-2\cdot2\sqrt2\cdot3\cos135^\circ\\&=17+12=29.\end{aligned}$$
-The area is $\frac12BC^2=\frac{29}2$.`
+The area is $\frac12BC^2=\frac{29}2$.
+
+{{fig:p-lehigh10}}`
     },
     "p-sq": {
       kind: "practice",
       problem: String.raw`A point $P$ inside square $ABCD$ has $PA=1$, $PB=2$, $PC=3$. Find $\angle APB$ in degrees.`,
       answer: "135", prompt: "Enter the angle in degrees.",
-      solution: String.raw`Rotate about $B$ through $90^\circ$ so that $A$ goes to $C$, and $P$ to $P'$. Then $BP'=2$, $PP'=2\sqrt2$ and $CP'=AP=1$. In triangle $PP'C$, $1+8=9=PC^2$, so the angle at $P'$ is right. Hence $\angle BP'C=45^\circ+90^\circ=135^\circ$, and the rotation carries $\angle BPA$ to $\angle BP'C$: $\angle APB=135^\circ$.`
+      solution: String.raw`Rotate about $B$ through $90^\circ$ so that $A$ goes to $C$, and $P$ to $P'$ ({{ref:fig:p-sq}}). Then $BP'=2$, $PP'=2\sqrt2$ and $CP'=AP=1$. In triangle $PP'C$, $1+8=9=PC^2$, so the angle at $P'$ is right. Hence $\angle BP'C=45^\circ+90^\circ=135^\circ$, and the rotation carries $\angle BPA$ to $\angle BP'C$: $\angle APB=135^\circ$.
+
+{{fig:p-sq}}`
     },
     "p-bridge": {
       kind: "practice",
       problem: String.raw`Towns $A=(0,0)$ and $B=(6,5)$ are on opposite sides of a river between the lines $y=1$ and $y=2$. A bridge must cross the river perpendicular to its banks. Find the length of the shortest path from $A$ to $B$.`,
       answer: "1+2sqrt(13)", prompt: "Enter the length.",
-      solution: String.raw`Every path contains the bridge, of length $1$, and the bridge is a vertical unit segment. Translate the part of the path after the bridge down by $1$: it then starts where the bridge started, so the rest of the path becomes a path from $A$ to $B'=(6,4)$, of length at least $AB'=\sqrt{36+16}=2\sqrt{13}$. Equality holds when the bridge is placed where segment $AB'$ crosses the bank $y=1$. The shortest path has length $1+2\sqrt{13}$.`
+      solution: String.raw`Every path contains the bridge, of length $1$, and the bridge is a vertical unit segment ({{ref:fig:p-bridge}}). Translate the part of the path after the bridge down by $1$: it then starts where the bridge started, so the rest of the path becomes a path from $A$ to $B'=(6,4)$, of length at least $AB'=\sqrt{36+16}=2\sqrt{13}$. Equality holds when the bridge is placed where segment $AB'$ crosses the bank $y=1$. The shortest path has length $1+2\sqrt{13}$.
+
+{{fig:p-bridge}}`
     },
     "c-refl": {
       kind: "checkpoint",
       q: String.raw`Find the length of the shortest path from $(0,3)$ to a point of the $x$-axis and then to $(4,5)$.`,
       answer: "4sqrt(5)",
-      solution: String.raw`Reflect $(4,5)$ in the $x$-axis to $(4,-5)$. The shortest path has the length of the segment from $(0,3)$ to $(4,-5)$: $\sqrt{16+64}=4\sqrt5$.`
+      solution: String.raw`Reflect $(4,5)$ in the $x$-axis to $(4,-5)$ ({{ref:fig:c-refl}}). The shortest path has the length of the segment from $(0,3)$ to $(4,-5)$: $\sqrt{16+64}=4\sqrt5$.
+
+{{fig:c-refl}}`
     },
     "ex-ahsme73": {
       kind: "example", slug: "1973-ahsme-20",
@@ -427,28 +447,38 @@ The straight segment does cross the three lines in the required order (first $y=
     "p-ahsme69": {
       kind: "practice", slug: "1969-ahsme-11",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$P$ and $Q$ are on opposite sides of the line $x=1$, so no reflection is needed: $PR+RQ\ge PQ$ with equality when $R$ is on segment $PQ$. The line $PQ$ has slope $\frac45$, and at $x=1$ it is at $y=-2+\frac45\cdot2=-\frac25$. Choice (B).`
+      solution: String.raw`$P$ and $Q$ are on opposite sides of the line $x=1$, so no reflection is needed: $PR+RQ\ge PQ$ with equality when $R$ is on segment $PQ$ ({{ref:fig:p-ahsme69}}). The line $PQ$ has slope $\frac45$, and at $x=1$ it is at $y=-2+\frac45\cdot2=-\frac25$. Choice (B).
+
+{{fig:p-ahsme69}}`
     },
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-49",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$A$ and $B$ are on the same side of the $y$-axis, so reflect $B$ to $B'=(-2,1)$. The best $C$ is where $AB'$ crosses the axis. The line from $(-2,1)$ to $(5,5)$ has slope $\frac47$, and at $x=0$ it is at $y=1+\frac87=\frac{15}7=2\frac17$. Choice (E).`
+      solution: String.raw`$A$ and $B$ are on the same side of the $y$-axis, so reflect $B$ to $B'=(-2,1)$ ({{ref:fig:p-ahsme53}}). The best $C$ is where $AB'$ crosses the axis. The line from $(-2,1)$ to $(5,5)$ has slope $\frac47$, and at $x=0$ it is at $y=1+\frac87=\frac{15}7=2\frac17$. Choice (E).
+
+{{fig:p-ahsme53}}`
     },
     "p-smt18": {
       kind: "practice", slug: "2018-smt-geometry-2",
       answer: "25", prompt: "Enter $AM+MD$.",
-      solution: String.raw`The equal angles at $M$ are the law of reflection: $M$ is the point of $BC$ on the shortest path from $A$ to $BC$ to $D$. Reflect $A$ in $BC$; the image is $3$ from $BC$ on the far side, so it and $D$ are $3+4=7$ apart across $BC$ and $24$ apart along it. The path has length $\sqrt{24^2+7^2}=25$.`
+      solution: String.raw`The equal angles at $M$ are the law of reflection: $M$ is the point of $BC$ on the shortest path from $A$ to $BC$ to $D$ ({{ref:fig:p-smt18}}). Reflect $A$ in $BC$; the image is $3$ from $BC$ on the far side, so it and $D$ are $3+4=7$ apart across $BC$ and $24$ apart along it. The path has length $\sqrt{24^2+7^2}=25$.
+
+{{fig:p-smt18}}`
     },
     "p-lehigh22": {
       kind: "practice", slug: "2022-lehigh-math-contest-17",
       answer: "10", prompt: "Enter the length.",
-      solution: String.raw`A closed path from $P=(1,7)$ to the $y$-axis, to the line $y=x$, and back to $P$. Reflect $P$ in the $y$-axis to $(-1,7)$ and in $y=x$ to $(7,1)$. The three legs unfold into a path from $(-1,7)$ to $(7,1)$, so the length is at least $\sqrt{64+36}=10$, achieved by the straight segment, which crosses the $y$-axis at $\left(0,\frac{25}4\right)$ and the line $y=x$ at $\left(\frac{25}7,\frac{25}7\right)$. Visiting the lines in the other order gives the same bound.`
+      solution: String.raw`A closed path from $P=(1,7)$ to the $y$-axis, to the line $y=x$, and back to $P$ ({{ref:fig:p-lehigh22}}). Reflect $P$ in the $y$-axis to $(-1,7)$ and in $y=x$ to $(7,1)$. The three legs unfold into a path from $(-1,7)$ to $(7,1)$, so the length is at least $\sqrt{64+36}=10$, achieved by the straight segment, which crosses the $y$-axis at $\left(0,\frac{25}4\right)$ and the line $y=x$ at $\left(\frac{25}7,\frac{25}7\right)$. Visiting the lines in the other order gives the same bound.
+
+{{fig:p-lehigh22}}`
     },
     "c-recover": {
       kind: "checkpoint",
       q: String.raw`A rotation sends $X=(0,0)$ to $X'=(4,0)$ and $Y=(1,2)$ to $Y'=(3,2)$. Both perpendicular bisectors are the line $x=2$. Enter the $y$-coordinate of the center.`,
       answer: "4",
-      solution: String.raw`The direction $(1,2)$ of $XY$ turns counterclockwise to the direction $(-1,2)$ of $X'Y'$. Since $\cos\theta=\frac{-1+4}{5}=\frac35$, $\theta\approx53.13^\circ$ and $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}=\frac{4/5}{8/5}=\frac12$. The center is on $x=2$ at distance $\frac12\cdot4\cdot\cot\frac\theta2=4$ from $(2,0)$. For a counterclockwise turn carrying $X$ to $X'$ it is above the $x$-axis: $O=(2,4)$. Check: $X-O=(-2,-4)$ and $X'-O=(2,-4)$, $Y-O=(-1,-2)$ and $Y'-O=(1,-2)$, and each pair turns counterclockwise by the same $\theta$. (The lines $XY$ and $X'Y'$ also meet at $(2,4)$.)`
+      solution: String.raw`The direction $(1,2)$ of $XY$ turns counterclockwise to the direction $(-1,2)$ of $X'Y'$ ({{ref:fig:c-recover}}). Since $\cos\theta=\frac{-1+4}{5}=\frac35$, $\theta\approx53.13^\circ$ and $\tan\frac\theta2=\frac{\sin\theta}{1+\cos\theta}=\frac{4/5}{8/5}=\frac12$. The center is on $x=2$ at distance $\frac12\cdot4\cdot\cot\frac\theta2=4$ from $(2,0)$. For a counterclockwise turn carrying $X$ to $X'$ it is above the $x$-axis: $O=(2,4)$. Check: $X-O=(-2,-4)$ and $X'-O=(2,-4)$, $Y-O=(-1,-2)$ and $Y'-O=(1,-2)$, and each pair turns counterclockwise by the same $\theta$. (The lines $XY$ and $X'Y'$ also meet at $(2,4)$.)
+
+{{fig:c-recover}}`
     },
     "c-order": {
       kind: "checkpoint",
@@ -461,7 +491,9 @@ The straight segment does cross the three lines in the required order (first $y=
       kind: "checkpoint",
       q: String.raw`Two lines through $O$ make an angle of $25^\circ$. Reflecting in one and then in the other is a rotation about $O$. Through how many degrees?`,
       answer: "50",
-      solution: String.raw`Twice the angle between the lines: $50^\circ$ (in the direction from the first line to the second).`
+      solution: String.raw`Twice the angle between the lines: $50^\circ$ (in the direction from the first line to the second) ({{ref:fig:c-two}}).
+
+{{fig:c-two}}`
     },
     "ex-aime92": {
       kind: "example", slug: "1992-aime-11",
@@ -498,35 +530,45 @@ The point of the problem is to recognize the composition before computing: witho
     "p-amc23": {
       kind: "practice", slug: "2023-amc-10a-19",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$AB$ and $A'B'$ both have length $\sqrt5$, as they must. The center is equidistant from $A$ and $A'$: $4r-2s=5$; and from $B$ and $B'$: $r=\frac72$. So $s=\frac92$ and $|r-s|=1$, choice (E).`
+      solution: String.raw`$AB$ and $A'B'$ both have length $\sqrt5$, as they must ({{ref:fig:p-amc23}}). The center is equidistant from $A$ and $A'$: $4r-2s=5$; and from $B$ and $B'$: $r=\frac72$. So $s=\frac92$ and $|r-s|=1$, choice (E).
+
+{{fig:p-amc23}}`
     },
     "p-compose": {
       kind: "practice",
       problem: String.raw`Rotate the plane counterclockwise through $90^\circ$ about $(0,0)$, then counterclockwise through $90^\circ$ about $(2,0)$. The result is a rotation through $180^\circ$ about a point $(a,b)$. Find $b$.`,
       answer: "-1", prompt: "Enter $b$.",
-      solution: String.raw`The angles add to $180^\circ$, so the result is a half-turn; its center is its fixed point. Follow a general point: $(x,y)\mapsto(-y,x)$, then about $(2,0)$: $(-y-2,x)\mapsto(2-x,\,-y-2)$. The fixed point has $x=2-x$, $y=-y-2$: $(1,-1)$. So $b=-1$.`
+      solution: String.raw`The angles add to $180^\circ$, so the result is a half-turn; its center is its fixed point ({{ref:fig:p-compose}}). Follow a general point: $(x,y)\mapsto(-y,x)$, then about $(2,0)$: $(-y-2,x)\mapsto(2-x,\,-y-2)$. The fixed point has $x=2-x$, $y=-y-2$: $(1,-1)$. So $b=-1$.
+
+{{fig:p-compose}}`
     },
     "p-cmimc18": {
       kind: "practice", slug: "2018-cmimc-geometry-4",
       answer: "(1+sqrt(3))/2", prompt: "Enter the sum of the distances.",
-      solution: String.raw`Put $A=(0,0)$, $B=(1,0)$. Write each rotation as two reflections sharing the line $AB$. The rotation $f$ about $A$ through $60^\circ$ is the reflection in a line $\ell$ through $A$ at $-30^\circ$ followed by the reflection in $AB$. The rotation $g$ about $B$ through $-90^\circ$ is the reflection in $AB$ followed by the reflection in a line $m$ through $B$ at $-45^\circ$. In $g\circ f$ the two reflections in $AB$ cancel, leaving the reflection in $\ell$ followed by the reflection in $m$. That is the rotation through $-30^\circ$ about $\ell\cap m$, and its only fixed point is $\ell\cap m$.
+      solution: String.raw`Put $A=(0,0)$, $B=(1,0)$ ({{ref:fig:p-cmimc18}}). Write each rotation as two reflections sharing the line $AB$. The rotation $f$ about $A$ through $60^\circ$ is the reflection in a line $\ell$ through $A$ at $-30^\circ$ followed by the reflection in $AB$. The rotation $g$ about $B$ through $-90^\circ$ is the reflection in $AB$ followed by the reflection in a line $m$ through $B$ at $-45^\circ$. In $g\circ f$ the two reflections in $AB$ cancel, leaving the reflection in $\ell$ followed by the reflection in $m$. That is the rotation through $-30^\circ$ about $\ell\cap m$, and its only fixed point is $\ell\cap m$.
 
-Solve $y=-\frac x{\sqrt3}$ and $y=-(x-1)$: $x=\frac{3+\sqrt3}2$, $y=-\frac{1+\sqrt3}2$. The only such $P$ is at distance $\frac{1+\sqrt3}2$ from line $AB$.`
+Solve $y=-\frac x{\sqrt3}$ and $y=-(x-1)$: $x=\frac{3+\sqrt3}2$, $y=-\frac{1+\sqrt3}2$. The only such $P$ is at distance $\frac{1+\sqrt3}2$ from line $AB$.
+
+{{fig:p-cmimc18}}`
     },
     "c-area": {
       kind: "checkpoint",
       q: String.raw`A triangle of area $2$ is dilated with factor $-3$. What is the area of the image?`,
       answer: "18",
-      solution: String.raw`Areas scale by $k^2=9$: the image has area $18$. The sign only turns the triangle around.`
+      solution: String.raw`Areas scale by $k^2=9$: the image has area $18$ ({{ref:fig:c-area}}). The sign only turns the triangle around.
+
+{{fig:c-area}}`
     },
     "ex-aime06": {
       kind: "example", slug: "2006-aime-ii-9",
       title: "Internal tangents through the centers of similarity",
-      solution: String.raw`The internal tangent $t_1$ of $\mathcal C_1$ and $\mathcal C_2$ passes through their internal center of similarity, which divides the segment of centers in the ratio of the radii, $1:2$: the point $(4,0)$. Likewise $t_2$ passes through the internal center of $\mathcal C_2$ and $\mathcal C_3$, which divides the segment from $12$ to $24$ in the ratio $2:4$: the point $(16,0)$.
+      solution: String.raw`The internal tangent $t_1$ of $\mathcal C_1$ and $\mathcal C_2$ passes through their internal center of similarity, which divides the segment of centers in the ratio of the radii, $1:2$: the point $(4,0)$ ({{ref:fig:ex-aime06}}). Likewise $t_2$ passes through the internal center of $\mathcal C_2$ and $\mathcal C_3$, which divides the segment from $12$ to $24$ in the ratio $2:4$: the point $(16,0)$.
 
 From $(4,0)$, the center of $\mathcal C_1$ is $4$ away and the radius is $1$, so $t_1$ makes an angle with $\sin\alpha=\frac14$ with the $x$-axis: slope $\frac1{\sqrt{15}}$. From $(16,0)$, the center of $\mathcal C_2$ is $4$ away and the radius is $2$, so $t_2$ makes an angle of $30^\circ$: slope $-\frac1{\sqrt3}$. The lines $y=\frac{x-4}{\sqrt{15}}$ and $y=-\frac{x-16}{\sqrt3}$ meet where $\sqrt3(x-4)=-\sqrt{15}(x-16)$, that is,
 $$x=\frac{4+16\sqrt5}{1+\sqrt5}=\frac{(4+16\sqrt5)(\sqrt5-1)}4=19-3\sqrt5.$$
-So $p+q+r=19+3+5=27$. Without the centers of similarity, each tangent line needs two distance conditions solved together.`
+So $p+q+r=19+3+5=27$. Without the centers of similarity, each tangent line needs two distance conditions solved together.
+
+{{fig:ex-aime06}}`
     },
     "p-aime22": {
       kind: "practice", slug: "2022-aime-ii-7",
@@ -534,7 +576,9 @@ So $p+q+r=19+3+5=27$. Without the centers of similarity, each tangent line needs
         String.raw`Two of the three tangents meet at the external center of similarity. Where is it on the line of centers?`
       ],
       answer: "192", prompt: "Enter the area.",
-      solution: String.raw`Put the centers at $O_1=(0,0)$ and $O_2=(30,0)$; the circles touch at $T=(6,0)$, and the third common tangent is the line $x=6$. The two external tangents meet at the external center $E$ with $\frac{EO_1}{EO_2}=\frac6{24}$, so $E=(-10,0)$. Each makes an angle $\alpha$ with the axis, $\sin\alpha=\frac6{10}$, $\tan\alpha=\frac34$. They cross the line $x=6$ at height $\pm16\cdot\frac34=\pm12$. The triangle has base $24$ and height $16$: area $192$.`
+      solution: String.raw`Put the centers at $O_1=(0,0)$ and $O_2=(30,0)$; the circles touch at $T=(6,0)$, and the third common tangent is the line $x=6$ ({{ref:fig:p-aime22}}). The two external tangents meet at the external center $E$ with $\frac{EO_1}{EO_2}=\frac6{24}$, so $E=(-10,0)$. Each makes an angle $\alpha$ with the axis, $\sin\alpha=\frac6{10}$, $\tan\alpha=\frac34$. They cross the line $x=6$ at height $\pm16\cdot\frac34=\pm12$. The triangle has base $24$ and height $16$: area $192$.
+
+{{fig:p-aime22}}`
     },
     "p-smt23": {
       kind: "practice", slug: "2023-smt-geometry-6",
@@ -543,14 +587,18 @@ So $p+q+r=19+3+5=27$. Without the centers of similarity, each tangent line needs
         String.raw`How are $AX$ and $FG$ related to the semiperimeter and a side of $ADE$?`
       ],
       answer: "12", prompt: "Enter the radius.",
-      solution: String.raw`In a triangle with semiperimeter $s$ and side $a$ opposite $A$, the tangent to the incircle parallel to $a$ cuts off a triangle similar with ratio $k=1-\frac as$: its height from $A$ is the full height $h$ minus the incircle's diameter, and $\frac{2r}h=\frac{2K/s}{2K/a}=\frac as$.
+      solution: String.raw`In a triangle with semiperimeter $s$ and side $a$ opposite $A$, the tangent to the incircle parallel to $a$ cuts off a triangle similar with ratio $k=1-\frac as$: its height from $A$ is the full height $h$ minus the incircle's diameter, and $\frac{2r}h=\frac{2K/s}{2K/a}=\frac as$ ({{ref:fig:p-smt23}}).
 
-Apply this to $ADE$ (semiperimeter $s'$, side $a'=DE$): $FG=\left(1-\frac{a'}{s'}\right)a'$, and the tangent length is $AX=s'-a'$. The condition $4AX=5FG$ gives $4(s'-a')=5\left(1-\frac{a'}{s'}\right)a'$, so $4=\frac{5a'}{s'}$ and $\frac{a'}{s'}=\frac45$. The ratio $\frac as$ is the same for the similar triangles $ABC$ and $ADE$, so $ADE$ is $ABC$ shrunk by $1-\frac45=\frac15$ from $A$, and $\omega_2$ is $\omega_1$ shrunk by $\frac15$: radius $12$.`
+Apply this to $ADE$ (semiperimeter $s'$, side $a'=DE$): $FG=\left(1-\frac{a'}{s'}\right)a'$, and the tangent length is $AX=s'-a'$. The condition $4AX=5FG$ gives $4(s'-a')=5\left(1-\frac{a'}{s'}\right)a'$, so $4=\frac{5a'}{s'}$ and $\frac{a'}{s'}=\frac45$. The ratio $\frac as$ is the same for the similar triangles $ABC$ and $ADE$, so $ADE$ is $ABC$ shrunk by $1-\frac45=\frac15$ from $A$, and $\omega_2$ is $\omega_1$ shrunk by $\frac15$: radius $12$.
+
+{{fig:p-smt23}}`
     },
     "p-umd24": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$M=\frac12(X+Y)$ is the image of $X+Y$ under a dilation with factor $\frac12$ (about the origin), so the region is a quarter the area of the set of sums $X+Y$. With $Y=C+u$, $|u|=2$, the sums are the triangle's boundary shifted by $C$ and thickened: the points within $2$ of the boundary, shifted. That band has area $2\cdot18\sqrt3+4\pi$ outside the triangle (rectangles on the sides of total length $18\sqrt3$, and corner sectors making one disk), and inside it is the triangle (area $27\sqrt3$) minus the inner triangle at distance $2$ from the sides (inradius $3-2=1$, a third of the original's, area $3\sqrt3$): $24\sqrt3$. The band has area $60\sqrt3+4\pi$, and the region $15\sqrt3+\pi$, choice (D).`
+      solution: String.raw`$M=\frac12(X+Y)$ is the image of $X+Y$ under a dilation with factor $\frac12$ (about the origin), so the region is a quarter the area of the set of sums $X+Y$ ({{ref:fig:p-umd24}}). With $Y=C+u$, $|u|=2$, the sums are the triangle's boundary shifted by $C$ and thickened: the points within $2$ of the boundary, shifted. That band has area $2\cdot18\sqrt3+4\pi$ outside the triangle (rectangles on the sides of total length $18\sqrt3$, and corner sectors making one disk), and inside it is the triangle (area $27\sqrt3$) minus the inner triangle at distance $2$ from the sides (inradius $3-2=1$, a third of the original's, area $3\sqrt3$): $24\sqrt3$. The band has area $60\sqrt3+4\pi$, and the region $15\sqrt3+\pi$, choice (D).
+
+{{fig:p-umd24}}`
     },
     "ex-tangent": {
       kind: "example",
@@ -570,24 +618,32 @@ __Counting.__ The line $y=2x$ crosses the parabola twice. A line through its reg
       kind: "checkpoint",
       q: String.raw`Triangle $ABC$ has $BC=8$, $AB=7$, and the median from $A$ has length $5$. Construct $A$ as the intersection of two circles and find $AC$.`,
       answer: "sqrt(33)",
-      solution: String.raw`With $M$ the midpoint of $BC$, $A$ lies on the circle of radius $7$ about $B$ and the circle of radius $5$ about $M$, which are $4$ apart; since $7-5<4<7+5$ they meet in two points, mirror images in $BC$, so the triangle is determined up to reflection. Put $B=(0,0)$, $M=(4,0)$, $C=(8,0)$: $A$ has $x=\frac{49-25+16}8=5$ and $y^2=24$, so $AC^2=9+24=33$ and $AC=\sqrt{33}$.`
+      solution: String.raw`With $M$ the midpoint of $BC$, $A$ lies on the circle of radius $7$ about $B$ and the circle of radius $5$ about $M$, which are $4$ apart; since $7-5<4<7+5$ they meet in two points, mirror images in $BC$, so the triangle is determined up to reflection ({{ref:fig:c-median}}). Put $B=(0,0)$, $M=(4,0)$, $C=(8,0)$: $A$ has $x=\frac{49-25+16}8=5$ and $y^2=24$, so $AC^2=9+24=33$ and $AC=\sqrt{33}$.
+
+{{fig:c-median}}`
     },
     "p-ahsme93": {
       kind: "practice", slug: "1993-ahsme-8",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A circle of radius $3$ tangent to a unit circle has its center at distance $4$ (externally) or $2$ (internally, enclosing it) from that circle's center. The two unit centers are $2$ apart. Count the points at prescribed distances from both. Distances $4$ and $4$: two points. Distances $2$ and $2$: two points (an equilateral triangle on each side). Distances $4$ and $2$: since $4=2+2$, the two circles touch, one point; likewise $2$ and $4$. Total $6$, choice (D).`
+      solution: String.raw`A circle of radius $3$ tangent to a unit circle has its center at distance $4$ (externally) or $2$ (internally, enclosing it) from that circle's center ({{ref:fig:p-ahsme93}}). The two unit centers are $2$ apart. Count the points at prescribed distances from both. Distances $4$ and $4$: two points. Distances $2$ and $2$: two points (an equilateral triangle on each side). Distances $4$ and $2$: since $4=2+2$, the two circles touch, one point; likewise $2$ and $4$. Total $6$, choice (D).
+
+{{fig:p-ahsme93}}`
     },
     "p-count": {
       kind: "practice",
       problem: String.raw`A point $A$ is at distance $4$ from a line $\ell$. How many points are at distance $5$ from $A$ and at distance $3$ from $\ell$?`,
       answer: "2", prompt: "Enter the number of points.",
-      solution: String.raw`Put $A=(0,0)$ and $\ell$ the line $y=-4$. The second locus is the pair of lines $y=-1$ and $y=-7$. The circle $x^2+y^2=25$ meets $y=-1$ in two points and misses $y=-7$ (which is $7>5$ from $A$). So there are $2$ points.`
+      solution: String.raw`Put $A=(0,0)$ and $\ell$ the line $y=-4$ ({{ref:fig:p-count}}). The second locus is the pair of lines $y=-1$ and $y=-7$. The circle $x^2+y^2=25$ meets $y=-1$ in two points and misses $y=-7$ (which is $7>5$ from $A$). So there are $2$ points.
+
+{{fig:p-count}}`
     },
     "p-circle": {
       kind: "practice",
       problem: String.raw`A circle passes through $(0,2)$, is tangent to the $x$-axis, and has its center on the line $y=x$. Find its radius.`,
       answer: "2", prompt: "Enter the radius.",
-      solution: String.raw`The center $(a,a)$ has radius $|a|$ and is at distance $|a|$ from $(0,2)$: $a^2+(a-2)^2=a^2$, that is, $(a-2)^2=0$. A double root: the line $y=x$ touches the parabola of possible centers, and there is exactly one circle, of radius $2$.`
+      solution: String.raw`The center $(a,a)$ has radius $|a|$ and is at distance $|a|$ from $(0,2)$: $a^2+(a-2)^2=a^2$, that is, $(a-2)^2=0$ ({{ref:fig:p-circle}}). A double root: the line $y=x$ touches the parabola of possible centers, and there is exactly one circle, of radius $2$.
+
+{{fig:p-circle}}`
     },
     "ex-aime13": {
       kind: "example", slug: "2013-aime-i-9",
@@ -613,12 +669,16 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
     "p-lehigh15": {
       kind: "practice", slug: "2015-lehigh-math-contest-40",
       answer: "39sqrt(39)/35", prompt: "Enter the length.",
-      solution: String.raw`This is {{ref:ex-aime13}} reflected: $D$ is $3$ from $B$ instead of from $C$, and the reflection of the whole figure in the altitude from $A$ exchanges the two. The crease has the same length, $\frac{39\sqrt{39}}{35}$.`
+      solution: String.raw`This is {{ref:ex-aime13}} reflected: $D$ is $3$ from $B$ instead of from $C$, and the reflection of the whole figure in the altitude from $A$ exchanges the two ({{ref:fig:p-lehigh15}}). The crease has the same length, $\frac{39\sqrt{39}}{35}$.
+
+{{fig:p-lehigh15}}`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-geometry-1",
       answer: "14/5", prompt: "Enter BD.",
-      solution: String.raw`Folding over $AC$ reflects $B$ in line $AC$. With $A=(0,0)$, $B=(8,0)$, $C=(8,6)$, $D=(0,6)$: the foot of the perpendicular from $B$ to $AC$ is at distance $8\cdot\frac45=\frac{32}5$ from $A$ along $AC$, the point $\left(\frac{128}{25},\frac{96}{25}\right)$, so the image is $B'=\left(\frac{56}{25},\frac{192}{25}\right)$. Then $B'D=\frac1{25}\sqrt{56^2+42^2}=\frac{14}5$.`
+      solution: String.raw`Folding over $AC$ reflects $B$ in line $AC$ ({{ref:fig:p-smt21}}). With $A=(0,0)$, $B=(8,0)$, $C=(8,6)$, $D=(0,6)$: the foot of the perpendicular from $B$ to $AC$ is at distance $8\cdot\frac45=\frac{32}5$ from $A$ along $AC$, the point $\left(\frac{128}{25},\frac{96}{25}\right)$, so the image is $B'=\left(\frac{56}{25},\frac{192}{25}\right)$. Then $B'D=\frac1{25}\sqrt{56^2+42^2}=\frac{14}5$.
+
+{{fig:p-smt21}}`
     },
     "p-aime04": {
       kind: "practice", slug: "2004-aime-ii-7",
@@ -631,7 +691,9 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
     "p-aime08": {
       kind: "practice", slug: "2008-aime-i-5",
       answer: "14", prompt: "Enter $m+n$.",
-      solution: String.raw`The cone rolls about its vertex, and the point of the base on the table traces a circle of radius $L$, the slant height. Rolling without slipping, the base circle's circumference rolls along that circle: $2\pi L=17\cdot2\pi r$, so $L=17r$ and $h=\sqrt{289-1}\,r=12\sqrt2\,r$. So $m+n=14$.`
+      solution: String.raw`The cone rolls about its vertex, and the point of the base on the table traces a circle of radius $L$, the slant height ({{ref:fig:p-aime08}}). Rolling without slipping, the base circle's circumference rolls along that circle: $2\pi L=17\cdot2\pi r$, so $L=17r$ and $h=\sqrt{289-1}\,r=12\sqrt2\,r$. So $m+n=14$.
+
+{{fig:p-aime08}}`
     },
     "p-umd98": {
       kind: "practice", slug: "1998-umd-hsmc-part-i-14",
@@ -642,12 +704,16 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
       kind: "practice",
       problem: String.raw`A tight belt (not crossed) runs around two pulleys of radii $4$ and $1$ whose centers are $6$ apart. Find its length.`,
       answer: "6sqrt(3)+6pi", prompt: "Enter the length.",
-      solution: String.raw`Each straight part is an external common tangent, of length $\sqrt{6^2-(4-1)^2}=3\sqrt3$. Its direction makes the angle $\alpha$ with the line of centers where $\sin\alpha=\frac36$, so $\alpha=\frac\pi6$. The belt wraps the large pulley through $\pi+2\alpha=\frac{4\pi}3$ and the small one through $\pi-2\alpha=\frac{2\pi}3$. Total: $6\sqrt3+4\cdot\frac{4\pi}3+1\cdot\frac{2\pi}3=6\sqrt3+6\pi$.`
+      solution: String.raw`Each straight part is an external common tangent, of length $\sqrt{6^2-(4-1)^2}=3\sqrt3$ ({{ref:fig:p-belt}}). Its direction makes the angle $\alpha$ with the line of centers where $\sin\alpha=\frac36$, so $\alpha=\frac\pi6$. The belt wraps the large pulley through $\pi+2\alpha=\frac{4\pi}3$ and the small one through $\pi-2\alpha=\frac{2\pi}3$. Total: $6\sqrt3+4\cdot\frac{4\pi}3+1\cdot\frac{2\pi}3=6\sqrt3+6\pi$.
+
+{{fig:p-belt}}`
     },
     "r-lehigh16": {
       kind: "practice", slug: "2016-lehigh-math-contest-11",
       answer: "2sqrt(13)", prompt: "Enter the length.",
-      solution: String.raw`Unfold. Reflecting across the far short wall and across both long walls turns the closed path into a straight segment from the starting point to its image, which is $2\cdot3=6$ away along the table and $2\cdot2=4$ away across it (two reflections in parallel walls make a translation by twice their distance). The length is $\sqrt{36+16}=2\sqrt{13}$, whatever the starting point.`
+      solution: String.raw`Unfold ({{ref:fig:r-lehigh16}}). Reflecting across the far short wall and across both long walls turns the closed path into a straight segment from the starting point to its image, which is $2\cdot3=6$ away along the table and $2\cdot2=4$ away across it (two reflections in parallel walls make a translation by twice their distance). The length is $\sqrt{36+16}=2\sqrt{13}$, whatever the starting point.
+
+{{fig:r-lehigh16}}`
     },
     "r-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-39",
@@ -655,12 +721,16 @@ $$\tfrac\pi3\left(1+\sqrt3+2+\sqrt3+1+0\right)=\frac{2\pi\left(2+\sqrt3\right)}3
         String.raw`Where are the mirror images of the fixed midpoint in the other two sides? What does the perimeter become?`
       ],
       answer: "sqrt(10)/4", prompt: "Enter the length.",
-      solution: String.raw`Put the right angle at $C=(0,0)$, $A=(2,0)$, $B=(0,2)$, and let the fixed vertex be the midpoint $M=(1,0)$ of $CA$. The other two vertices are $R$ on $CB$ and $Q$ on $AB$. Reflect $M$ in $CB$ to $M_1=(-1,0)$ and in $AB$ to $M_2=(2,1)$. The perimeter $MR+RQ+QM=M_1R+RQ+QM_2\ge M_1M_2=\sqrt{10}$, with equality when $R$, $Q$ are on the line $M_1M_2$, $y=\frac{x+1}3$: $R=\left(0,\frac13\right)$ and $Q=\left(\frac54,\frac34\right)$. The sides are $MR=\frac{\sqrt{10}}3$, $RQ=\frac{5\sqrt{10}}{12}$ and $QM=\frac{\sqrt{10}}4$, the shortest. The midpoint of the other leg gives the mirror image.`
+      solution: String.raw`Put the right angle at $C=(0,0)$, $A=(2,0)$, $B=(0,2)$, and let the fixed vertex be the midpoint $M=(1,0)$ of $CA$ ({{ref:fig:r-lehigh17}}). The other two vertices are $R$ on $CB$ and $Q$ on $AB$. Reflect $M$ in $CB$ to $M_1=(-1,0)$ and in $AB$ to $M_2=(2,1)$. The perimeter $MR+RQ+QM=M_1R+RQ+QM_2\ge M_1M_2=\sqrt{10}$, with equality when $R$, $Q$ are on the line $M_1M_2$, $y=\frac{x+1}3$: $R=\left(0,\frac13\right)$ and $Q=\left(\frac54,\frac34\right)$. The sides are $MR=\frac{\sqrt{10}}3$, $RQ=\frac{5\sqrt{10}}{12}$ and $QM=\frac{\sqrt{10}}4$, the shortest. The midpoint of the other leg gives the mirror image.
+
+{{fig:r-lehigh17}}`
     },
     "r-smt23g": {
       kind: "practice", slug: "2023-smt-general-10",
       answer: "5/8", prompt: "Enter the area.",
-      solution: String.raw`Take the rectangle $ABCD$ with $AB=2$, $BC=1$ and the diagonal $AC$; reflect $R_1=ABC$ in $AC$. The reflected side $AB'$ crosses $DC$ at a point $E$, and the overlap is triangle $AEC$. The reflection swaps the angles $\angle BAC$ and $\angle CAB'$, and $\angle BAC=\angle ACD$ (parallel sides), so triangle $AEC$ is isosceles with $EA=EC$. With $E=(x,1)$: $x^2+1=(2-x)^2$, so $x=\frac34$ and $EC=\frac54$. The overlap has area $\frac12\cdot\frac54\cdot1=\frac58$.`
+      solution: String.raw`Take the rectangle $ABCD$ with $AB=2$, $BC=1$ and the diagonal $AC$; reflect $R_1=ABC$ in $AC$ ({{ref:fig:r-smt23g}}). The reflected side $AB'$ crosses $DC$ at a point $E$, and the overlap is triangle $AEC$. The reflection swaps the angles $\angle BAC$ and $\angle CAB'$, and $\angle BAC=\angle ACD$ (parallel sides), so triangle $AEC$ is isosceles with $EA=EC$. With $E=(x,1)$: $x^2+1=(2-x)^2$, so $x=\frac34$ and $EC=\frac54$. The overlap has area $\frac12\cdot\frac54\cdot1=\frac58$.
+
+{{fig:r-smt23g}}`
     },
     "r-ahsme79": {
       kind: "practice", slug: "1979-ahsme-28",
@@ -672,19 +742,25 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
     "r-lehigh08": {
       kind: "practice", slug: "2008-lehigh-math-contest-20",
       answer: "1/4", prompt: "Enter the smallest area.",
-      solution: String.raw`Let $O$ be the center of the first square, a vertex of the second. The two sides of the second square at $O$ are perpendicular rays from $O$. Rotating them about $O$ through $90^\circ$, $180^\circ$, $270^\circ$ gives four congruent regions that tile the first square (the quarter turn about $O$ maps the first square to itself). So the region between the two rays is always a quarter of the first square, area $\frac14$. It lies inside the second square, since its points are within $\frac{\sqrt2}2<1$ of $O$. The intersection is always $\frac14$, so the smallest value is $\frac14$.`
+      solution: String.raw`Let $O$ be the center of the first square, a vertex of the second ({{ref:fig:r-lehigh08}}). The two sides of the second square at $O$ are perpendicular rays from $O$. Rotating them about $O$ through $90^\circ$, $180^\circ$, $270^\circ$ gives four congruent regions that tile the first square (the quarter turn about $O$ maps the first square to itself). So the region between the two rays is always a quarter of the first square, area $\frac14$. It lies inside the second square, since its points are within $\frac{\sqrt2}2<1$ of $O$. The intersection is always $\frac14$, so the smallest value is $\frac14$.
+
+{{fig:r-lehigh08}}`
     },
     "r-dil": {
       kind: "practice",
       problem: String.raw`Triangles $A(0,0)$, $B(4,0)$, $C(0,4)$ and $A'(5,5)$, $B'(3,5)$, $C'(5,3)$ are related by a dilation. Find the $x$-coordinate of its center.`,
       answer: "10/3", prompt: "Enter the x-coordinate.",
-      solution: String.raw`$A'B'=(-2,0)=-\frac12\,AB$, so the factor is $-\frac12$. The center $Z$ satisfies $A'=Z-\frac12(A-Z)$, that is, $(5,5)=\frac32Z$, so $Z=\left(\frac{10}3,\frac{10}3\right)$. (Check: $Z-\frac12\left(B-Z\right)=\left(5-2,5\right)=(3,5)=B'$.)`
+      solution: String.raw`$A'B'=(-2,0)=-\frac12\,AB$, so the factor is $-\frac12$ ({{ref:fig:r-dil}}). The center $Z$ satisfies $A'=Z-\frac12(A-Z)$, that is, $(5,5)=\frac32Z$, so $Z=\left(\frac{10}3,\frac{10}3\right)$. (Check: $Z-\frac12\left(B-Z\right)=\left(5-2,5\right)=(3,5)=B'$.)
+
+{{fig:r-dil}}`
     },
     "r-rot2": {
       kind: "practice",
       problem: String.raw`Rotate $(5,1)$ counterclockwise through $90^\circ$ about $(2,3)$. Find the sum of the coordinates of the image.`,
       answer: "10", prompt: "Enter the sum.",
-      solution: String.raw`Relative to the center the point is $(3,-2)$; a quarter turn makes it $(2,3)$. The image is $(4,6)$, with sum $10$.`
+      solution: String.raw`Relative to the center the point is $(3,-2)$; a quarter turn makes it $(2,3)$ ({{ref:fig:r-rot2}}). The image is $(4,6)$, with sum $10$.
+
+{{fig:r-rot2}}`
     },
     "r-area": {
       kind: "practice",
@@ -696,24 +772,32 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
       kind: "practice",
       problem: String.raw`A ray of light from $(0,1)$ reflects off the mirror $y=0$ and passes through $(6,2)$. At what $x$ does it hit the mirror?`,
       answer: "2", prompt: "Enter $x$.",
-      solution: String.raw`Reflect $(6,2)$ to $(6,-2)$; the ray is the segment from $(0,1)$ to $(6,-2)$, which drops $3$ over $6$ and reaches $y=0$ at $x=2$.`
+      solution: String.raw`Reflect $(6,2)$ to $(6,-2)$; the ray is the segment from $(0,1)$ to $(6,-2)$, which drops $3$ over $6$ and reaches $y=0$ at $x=2$ ({{ref:fig:r-reflect}}).
+
+{{fig:r-reflect}}`
     },
     "r-two": {
       kind: "practice",
       problem: String.raw`Reflect a point in the line $x=0$ and then in the line $x=3$. How far has it moved?`,
       answer: "6", prompt: "Enter the distance.",
-      solution: String.raw`Two reflections in parallel lines $3$ apart make a translation by twice the distance, perpendicular to the lines: every point moves $6$ (to the right). For example $(x,y)\mapsto(-x,y)\mapsto(6+x,y)$.`
+      solution: String.raw`Two reflections in parallel lines $3$ apart make a translation by twice the distance, perpendicular to the lines: every point moves $6$ (to the right) ({{ref:fig:r-two}}). For example $(x,y)\mapsto(-x,y)\mapsto(6+x,y)$.
+
+{{fig:r-two}}`
     },
     "r-fix": {
       kind: "practice",
       problem: String.raw`A rotation sends $(0,0)$ to $(2,0)$ and $(2,0)$ to $(2,2)$. Through how many degrees does it turn, counterclockwise?`,
       answer: "90", prompt: "Enter the angle in degrees.",
-      solution: String.raw`The segment from $(0,0)$ to $(2,0)$ points right and its image, from $(2,0)$ to $(2,2)$, points up: a counterclockwise quarter turn, $90^\circ$. (The center, equidistant from each point and its image, is $(1,1)$.)`
+      solution: String.raw`The segment from $(0,0)$ to $(2,0)$ points right and its image, from $(2,0)$ to $(2,2)$, points up: a counterclockwise quarter turn, $90^\circ$ ({{ref:fig:r-fix}}). (The center, equidistant from each point and its image, is $(1,1)$.)
+
+{{fig:r-fix}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Equilateral triangles $ABD$ and $BCE$ are drawn outward on the sides $AB$ and $BC$ of a triangle $ABC$. Prove that $AE=DC$.`,
-      solution: String.raw`Consider the rotation about $B$ through $60^\circ$ that sends $D$ to $A$ (possible because $BD=BA$ and $\angle DBA=60^\circ$). Since both equilateral triangles are drawn outward with the same orientation, the same rotation sends $C$ to $E$ ($BC=BE$, $\angle CBE=60^\circ$ in the same sense). So it sends segment $DC$ to segment $AE$, and a rotation preserves lengths: $AE=DC$. (It also shows that the lines $AE$ and $DC$ meet at a $60^\circ$ angle.)`
+      solution: String.raw`Consider the rotation about $B$ through $60^\circ$ that sends $D$ to $A$ (possible because $BD=BA$ and $\angle DBA=60^\circ$) ({{ref:fig:r-proof}}). Since both equilateral triangles are drawn outward with the same orientation, the same rotation sends $C$ to $E$ ($BC=BE$, $\angle CBE=60^\circ$ in the same sense). So it sends segment $DC$ to segment $AE$, and a rotation preserves lengths: $AE=DC$. (It also shows that the lines $AE$ and $DC$ meet at a $60^\circ$ angle.)
+
+{{fig:r-proof}}`
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-13",
@@ -722,11 +806,13 @@ so $B'C'=1+\sqrt{3(r^2-1)}$, choice (D). The $120^\circ$ rotation about the tria
         String.raw`What are the sides of the triangle formed by $O$, its image and a vertex?`
       ],
       answer: "41", prompt: "Enter $a+b+c+d$.",
-      solution: String.raw`Let the center be $O$ and the vertices $A$, $B$, $C$ with $OA=3$, $OB=4$, $OC=5$. As in {{ref:ex-amc25}}, rotate about $A$ through $60^\circ$ so that $C$ goes to $B$; $O$ goes to $O'$ with $OO'=AO=3$ and $O'B=OC=5$. Triangle $OO'B$ has sides $3$, $4$, $5$, a right angle at $O$. So $\angle AOB=\angle AOO'\pm\angle O'OB=60^\circ\pm90^\circ$, the two signs for the two ways the right triangle can lie.
+      solution: String.raw`Let the center be $O$ and the vertices $A$, $B$, $C$ with $OA=3$, $OB=4$, $OC=5$ ({{ref:fig:ch-aime12}}). As in {{ref:ex-amc25}}, rotate about $A$ through $60^\circ$ so that $C$ goes to $B$; $O$ goes to $O'$ with $OO'=AO=3$ and $O'B=OC=5$. Triangle $OO'B$ has sides $3$, $4$, $5$, a right angle at $O$. So $\angle AOB=\angle AOO'\pm\angle O'OB=60^\circ\pm90^\circ$, the two signs for the two ways the right triangle can lie.
 
 The side is larger with the plus sign: $s^2=9+16-24\cos150^\circ=25+12\sqrt3$ (the other gives $25-12\sqrt3$). Putting the vertices on the circles in a different order exchanges the roles of the sides of the $3$–$4$–$5$ triangle, and the same computation gives the same two values. So the largest area is
 $$\frac{\sqrt3}4\left(25+12\sqrt3\right)=9+\frac{25}4\sqrt3,$$
-and $a+b+c+d=9+25+4+3=41$.`
+and $a+b+c+d=9+25+4+3=41$.
+
+{{fig:ch-aime12}}`
     },
     "ch-hmmt22": {
       kind: "practice", slug: "2022-hmmt-february-geometry-5",
@@ -734,11 +820,13 @@ and $a+b+c+d=9+25+4+3=41$.`
         String.raw`Which rotation about $A$ sends $B$ to $C$? What angle does the image of $BD$ make with $CD$?`
       ],
       answer: "36104", prompt: "Enter $100a+b$.",
-      solution: String.raw`Rotate triangle $ABD$ about $A$ so that $B$ goes to $C$ (possible since $AB=AC$), and let $D'$ be the image of $D$. Then $CD'=BD$, $AD'=AD=19$, and $\angle ACD'=\angle ABD$. So
+      solution: String.raw`Rotate triangle $ABD$ about $A$ so that $B$ goes to $C$ (possible since $AB=AC$), and let $D'$ be the image of $D$ ({{ref:fig:ch-hmmt22}}). Then $CD'=BD$, $AD'=AD=19$, and $\angle ACD'=\angle ABD$. So
 $$\begin{aligned}\angle DCD'&=\angle ACD+\angle ACD'\\&=\angle ACD+\angle ABD=90^\circ.\end{aligned}$$
 Triangle $ADD'$ is isosceles with apex angle $\angle DAD'=\angle BAC$, similar to $ABC$, so $DD'=19\cdot\frac{BC}{AB}=19\cdot\frac{11}{22}=\frac{19}2$. In the right triangle $DCD'$,
 $$BD^2+CD^2=CD'^2+CD^2=DD'^2=\frac{361}4,$$
-and $100a+b=36104$.`
+and $100a+b=36104$.
+
+{{fig:ch-hmmt22}}`
     },
     "ch-aime07": {
       kind: "practice", slug: "2007-aime-ii-11",
@@ -761,7 +849,9 @@ So $x=80\pi+96\sqrt3$ and $a+b+c=80+96+3=179$. Note that counting only the arc o
         String.raw`What are the mirror images of $C$ in the lines $AB$ and $AD$, and what triangle do they make with $A$?`
       ],
       answer: "2", prompt: "Enter the maximum.",
-      solution: String.raw`Reflect $C$ in the line $AB$ to $C_1$ and in the line $AD$ to $C_2$. Then $CP+PQ+QC=C_1P+PQ+QC_2\ge C_1C_2$, with equality when $P$ and $Q$ are on segment $C_1C_2$, which crosses the two rays because $\angle BAD=30^\circ<90^\circ$ and $C$ lies inside the angle. So $m=C_1C_2$. Now $AC_1=AC_2=AC$ and $\angle C_1AC_2=2\angle BAD=60^\circ$ (two reflections double the angle), so triangle $AC_1C_2$ is equilateral and $m=AC$. The largest chord of the unit circle is a diameter, and $AC=2$ is possible (take $C$ opposite $A$; then $\angle BCD=150^\circ$). The maximum of $m$ is $2$.`
+      solution: String.raw`Reflect $C$ in the line $AB$ to $C_1$ and in the line $AD$ to $C_2$ ({{ref:fig:ch-hmmt11}}). Then $CP+PQ+QC=C_1P+PQ+QC_2\ge C_1C_2$, with equality when $P$ and $Q$ are on segment $C_1C_2$, which crosses the two rays because $\angle BAD=30^\circ<90^\circ$ and $C$ lies inside the angle. So $m=C_1C_2$. Now $AC_1=AC_2=AC$ and $\angle C_1AC_2=2\angle BAD=60^\circ$ (two reflections double the angle), so triangle $AC_1C_2$ is equilateral and $m=AC$. The largest chord of the unit circle is a diameter, and $AC=2$ is possible (take $C$ opposite $A$; then $\angle BCD=150^\circ$). The maximum of $m$ is $2$.
+
+{{fig:ch-hmmt11}}`
     },
     "ch-aime05": {
       kind: "practice", slug: "2005-aime-i-14",
@@ -770,9 +860,11 @@ So $x=80\pi+96\sqrt3$ and $a+b+c=80+96+3=179$. Note that counting only the arc o
         String.raw`Which point, reached from $D$ by a segment perpendicular to $AC$ and as long as it, lies on the same side line as $B$?`
       ],
       answer: "936", prompt: "Enter the remainder.",
-      solution: String.raw`Suppose $A$ and $C$ are on one pair of opposite sides and $B$, $D$ on the other. Rotating the square through $90^\circ$ about its center exchanges the two directions of its sides. A segment joining the two sides of one pair and a segment joining the other two sides, perpendicular to it, have equal lengths: each is the side length divided by the cosine of the same angle. So if $E$ is the point with $DE\perp AC$ and $DE=AC$, then $E$ is on the same side line as $B$.
+      solution: String.raw`Suppose $A$ and $C$ are on one pair of opposite sides and $B$, $D$ on the other ({{ref:fig:ch-aime05}}). Rotating the square through $90^\circ$ about its center exchanges the two directions of its sides. A segment joining the two sides of one pair and a segment joining the other two sides, perpendicular to it, have equal lengths: each is the side length divided by the cosine of the same angle. So if $E$ is the point with $DE\perp AC$ and $DE=AC$, then $E$ is on the same side line as $B$.
 
-$AC=(8,-12)$, rotated by $90^\circ$ gives $(12,8)$, so $E=D+(12,8)=(8,15)$. The side through $B=(10,9)$ and $E=(8,15)$ has slope $-3$: the line $3x+y=39$. The opposite side passes through $D$: $3x+y=-5$. The side length is the distance between these lines, $\frac{44}{\sqrt{10}}$, so $K=\frac{1936}{10}$ and $10K=1936$; the remainder is $936$. (One checks that each of the four points lies on a different side of this square, as the problem requires.)`
+$AC=(8,-12)$, rotated by $90^\circ$ gives $(12,8)$, so $E=D+(12,8)=(8,15)$. The side through $B=(10,9)$ and $E=(8,15)$ has slope $-3$: the line $3x+y=39$. The opposite side passes through $D$: $3x+y=-5$. The side length is the distance between these lines, $\frac{44}{\sqrt{10}}$, so $K=\frac{1936}{10}$ and $10K=1936$; the remainder is $936$. (One checks that each of the four points lies on a different side of this square, as the problem requires.)
+
+{{fig:ch-aime05}}`
     },
     "ch-aime26b": {
       kind: "practice", slug: "2026-aime-i-10",
@@ -781,7 +873,7 @@ $AC=(8,-12)$, rotated by $90^\circ$ gives $(12,8)$, so $E=D+(12,8)=(8,15)$. The 
         String.raw`All six vertices are on the circumcircle. How does the center split the hexagon?`
       ],
       answer: "156", prompt: "Enter the integer.",
-      solution: String.raw`The circumradius of the $13$–$14$–$15$ triangle is $R=\frac{65}8$, its area is $84$, and $\cos A=\frac{33}{65}$, $\cos B=\frac5{13}$, $\cos C=\frac35$.
+      solution: String.raw`The circumradius of the $13$–$14$–$15$ triangle is $R=\frac{65}8$, its area is $84$, and $\cos A=\frac{33}{65}$, $\cos B=\frac5{13}$, $\cos C=\frac35$ ({{ref:fig:ch-aime26b}}).
 
 __The rotation.__ A rotation turns every line by its angle. Line $CA$ makes the angle $C$ with $BC$, so $A'C'\perp BC$ needs a turn through $90^\circ-C$ or $90^\circ+C$ in one of the two directions. Checking the four candidates in coordinates against the condition on $A'$ and $B$ leaves one: the clockwise rotation through $\varphi=90^\circ-C$, with $\sin\varphi=\frac35$ and $\cos\varphi=\frac45$.
 
@@ -789,7 +881,9 @@ __The hexagon.__ All six vertices are on the circumcircle, so the hexagon is six
 $$\begin{aligned}&\tfrac12R^2\left[3\sin\varphi+\textstyle\sum\sin(2X-\varphi)\right]\\&=\tfrac12R^2\cdot3\sin\varphi+\cos\varphi\cdot\tfrac12R^2\textstyle\sum\sin2X\\&\quad-\sin\varphi\cdot\tfrac12R^2\textstyle\sum\cos2X.\end{aligned}$$
 Here $\frac12R^2\sum\sin2X=[ABC]=84$, and $\sum\cos2X=\sum\left(2\cos^2X-1\right)=-\frac{6205}{4225}$. With $\frac12R^2=\frac{4225}{128}$:
 $$\begin{aligned}&\frac{4225}{128}\cdot\frac95+\frac45\cdot84+\frac35\cdot\frac{6205}{128}\\&=\frac{38025+43008+18615}{640}=\frac{99648}{640}\approx155.7.\end{aligned}$$
-The nearest integer is $156$.`
+The nearest integer is $156$.
+
+{{fig:ch-aime26b}}`
     }
   },
   review: { title: "Review Problems", items: ["r-rot2", "r-dil", "r-area", "r-reflect", "r-two", "r-fix", "r-lehigh08", "r-smt23g", "r-lehigh16", "r-lehigh17", "r-ahsme79", "r-proof"] },
