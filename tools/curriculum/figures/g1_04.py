@@ -112,4 +112,67 @@ P, Q, R_ = (0, 0), (2, 0), (0, 2 * r3); M = (1, 0); L_ = foot(P, Q, R_); F_ = in
 f = plain("pascal08", "Right triangle PQR with altitude PL, median RM and the parallel to PL through M", "$MK$ is drawn parallel to $PL$.", (-.6, 2.7, -.6, 4), 250, [P, Q, R_], "PQR"); f.seg(P, L_, "key"); f.seg(R_, M, "key2"); f.seg(M, K, "aux"); f.right(L_, P, R_, 7); f.right(K, M, R_, 6); f.point(L_, "L", at=30); f.point(M, "M", at=-90); f.point(F_, "F", at=115); f.point(K, "K", at=30); keep(f)
 A, B, C, D = (0, 0), (16, 0), (16, 24), (0, 24); E = (16, 12); F_ = (7, 24); G = foot(E, A, F_); assert close(ang(E, A, F_), 90) and close(dist(E, G), 12) and close(dist(G, F_), 9) and close(area([A, E, F_]), 150)
 f = plain("chmmc25", "Rectangle ABCD with E on BC and F on CD, the right triangle AEF and the perpendicular EG to AF", "$EG\\perp AF$.", (-2.5, 18.5, -2.5, 26.5), 240, [A, B, C, D], "ABCD"); f.poly([A, E, F_], "ff"); polygon(f, [A, E, F_], "key"); f.seg(E, G, "aux"); f.right(E, A, F_, 8); f.right(G, E, F_, 7); f.point(E, "E", at=0); f.point(F_, "F", at=90); f.point(G, "G", at=150); f.length(F_, C, "9", 1); f.length(D, F_, "7", 1); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"A": O, "B": (3.0, 0.0), "C": (3.0, 7.0), "D": (0.0, 7.0)}
+keep(draw("c-open", "The 3 by 7 doorway with its diagonal", "The diagonal is $\\sqrt{58}\\approx7.62$ feet.", Z, given="ABCDA", key="AC", right="B:AC", lens="AB=3; BC=7; AC=√58", hide="A B C D"))
+T = tri(8, 5, 6); Z = dict(T)
+keep(draw("c-type", "The triangle with sides 5, 6 and 8", "The angle opposite the side $8$ is just over $90^\\circ$.", Z, given="ABCA", ang="A:BC", lens="BC=8; CA=5; AB=6", names={k: "" for k in "ABC"}))
+Z = {"A": O, "B": (5.0, 0.0), "C": (0.0, 5.25)}
+keep(draw("p-lehigh03", "The right triangle with base 5, third side y and hypotenuse y + 2", "The hypotenuse is $2$ longer than the third side $y$.", Z, given="ABCA", right="A:BC", lens="AB=5; CA=y; BC=y + 2", names={k: "" for k in "ABC"}))
+Z = {"O": O, "A": (0.0, 24.0), "B": (7.0, 0.0), "C": (0.0, 20.0), "D": (15.0, 0.0), "a": (0.0, 27.0), "b": (19.0, 0.0)}
+keep(draw("p-ladder", "The ladder before and after its top slips 4 feet", "The ladder before (blue) and after (red).", Z, given="aOb", key="AB", key2="CD", right="O:AB", lens="AB=25; CD=25; OB=7; CA=4", names={k: "" for k in Z}, hide="a b O"))
+Z = {"A": (-3.0, 0.0), "B": (3.0, 0.0), "C": mul(deg(40), 3), "D": mul(deg(-110), 3)}
+keep(draw("p-ahsme52", "Right triangles ABC and ABD on the two sides of their common hypotenuse AB", "Both right triangles have the hypotenuse $AB$.", Z, given="AB", key="ACB", key2="ADB", right="C:AB D:AB", lens="BC=1; AC=b; AD=2"))
+Z = {"A": O, "B": (2 * s, 0.0), "C": (0.0, 6.0)}
+keep(draw("c-special", "The 30-60-90 triangle with longer leg 6", "The leg opposite $60^\\circ$ is $6$, and the hypotenuse is twice the shorter leg.", Z, given="ABCA", right="A:BC", ang="B:AC=60° C:AB=30°", lens="CA=6; AB=2√3", names={k: "" for k in "ABC"}))
+Z = {"A": O, "B": (4.0, 0.0), "C": (2.0, 2 * s)}
+keep(draw("p-ahsme60", "The equilateral triangle with side 4", "The triangle is equilateral.", Z, given="ABCA", ang="A:BC=60° B:CA=60°", lens="AB=4", names={k: "" for k in "ABC"}))
+q = math.sqrt(4 / s); Z = {"A": O, "B": (4 / s, 0.0), "C": (2 / s, 2.0), "H": (2 / s, 0.0), **{k: p for k, p in zip("pqrt", [(3.6, 0.0), (3.6 + q, 0.0), (3.6 + q, q), (3.6, q)])}}; assert near(polyarea([Z[k] for k in "ABC"]), q * q)
+Z = {k: v for k, v in Z.items()}
+keep(draw("p-umd01", "An equilateral triangle of height h and a square of side s with equal areas", "The triangle and the square have the same area.", Z, given="ABCA pqrtp", key="CH", right="H:AC", fill="ABC pqrt", lens="CH=h; pq=s", names={k: "" for k in Z}, hide="p q r t"))
+Z = {"B": O, "C": (2.0, 0.0), "A": (0.0, 2 * s)}; Z["D"] = mid(Z["A"], Z["C"])
+keep(draw("p-hmmt14", "The right triangle ABC with D the midpoint of AC and BD = BC", "Triangle $BCD$ is equilateral.", Z, given="ABCA", key="BD", right="B:AC", ticks="AD DC BD BC"))
+Z = {"A": O, "B": (3.0, 0.0), "C": (0.0, 3.0)}
+keep(draw("p-ahsme53", "The isosceles right triangle with legs x", "The hypotenuse is $x\\sqrt2$.", Z, given="ABCA", right="A:BC", ticks="AB AC", lens="AB=x; CA=x; BC=x√2", names={k: "" for k in "ABC"}))
+Z = {"A": (-5.0, 0.0), "B": (5.0, 0.0), "M": O, "C": mul(deg(55), 5)}; Z["H"] = (Z["C"][0], 0.0)
+keep(draw("c-area", "The half circle on the hypotenuse 10 with a right triangle and its altitude", "The right angle is on the circle with diameter $10$, so the altitude is at most $5$.", Z, given="ABCA", key="MC", key2="CH", curves=[(arcp(O, 5, 0, 180), "aux")], right="C:AB H:AC", lens="AM=5; MC=5", at={"M": -90, "H": -90}))
+def alt(b, a):
+    c = math.hypot(a, b); C = (0.0, 0.0); return {"C": C, "A": (b, 0.0), "B": (0.0, a), "H": foot(C, (b, 0.0), (0.0, a))}
+Z = alt(6.0, 2 * s); assert near(norm(Z["H"]), 3)
+keep(draw("p-amc14", "The right triangle with legs 6 and 2 root 3 and the altitude CH to its hypotenuse", "The third altitude is $CH$.", Z, given="ABCA", key="CH", right="C:AB H:AC", lens="CA=6; AB=4√3"))
+Z = alt(4.0, 2.0); assert near(dist(Z["B"], Z["H"]) * 4, dist(Z["A"], Z["H"]))
+keep(draw("p-ahsme54", "The right triangle with legs 1 and 2 and the altitude CH", "$BH:HA=1:4$ when the legs are $1$ and $2$.", Z, given="ABCA", key="CH", right="C:AB H:AC", lens="CA=2; CB=1"))
+Z = {"A": O, "H": (5.0, 0.0), "B": (6.6, 0.0)}; Z["C"] = (5.0, math.sqrt(8))
+keep(draw("p-umd03", "The right triangle ABC with its altitude CH and the pieces 2003 and 25 of the hypotenuse", "Not to scale. $CH$ is the geometric mean of the two pieces.", Z, given="ABCA", key="CH", right="C:AB H:AC", lens="AH=2003; HB=25", at={"H": -120}))
+Z = alt(5.0, 12.0); assert near(norm(Z["H"]), 60 / 13)
+keep(draw("p-amc15", "The triangle of the line 12x + 5y = 60 with the axes and its altitude to the line", "Two altitudes are the legs, and the third is $OH$.", {"O": O, "A": Z["A"], "B": Z["B"], "H": Z["H"]}, given="AB", key="OH", key2="OA OB", axes=(-1, 7, -1, 13.5), right="H:OA", lens="OA=5; OB=12", at={"O": 225, "A": -60, "B": 160}))
+Z = alt(4.0, 3.0)
+keep(draw("p-ahsme56", "A right triangle with legs a and b, hypotenuse c and altitude x", "The area is $\\frac12ab$ and also $\\frac12cx$.", Z, given="ABCA", key="CH", right="C:AB H:AC", lens="CA=b; CB=a; AB=c; CH=x", names={k: "" for k in "ABCH"}))
+Z = {"P": O, "Q": (1.0, 0.0), "R": (1.0, 1 / s), "T": (1.0, s)}
+keep(draw("c-tan", "Two right triangles on the base 1 with angles 30 and 60 degrees", "On the base $1$ the heights are the tangents.", Z, given="PQ", key="PRQ", key2="PT RT", ang="P:QR=30°", right="Q:PT", lens="PQ=1", names={k: "" for k in Z}, rad=60))
+Z = {"C": O, "A": (16.0, 0.0), "B": (0.0, 12.0)}
+keep(draw("p-sin", "The right triangle ABC with AB = 20 and BC = 12", "$\\sin A=\\frac{BC}{AB}=\\frac35$.", Z, given="ABCA", key="BC", right="C:AB", ang="A:BC", lens="AB=20; BC=12; CA=16"))
+Z = {"C": O, "A": (12.0, 0.0), "B": (0.0, 5.0)}
+keep(draw("p-sin2", "The right triangle with legs 5 and 12 and hypotenuse 13", "$\\tan A=\\frac5{12}$.", Z, given="ABCA", right="C:AB", ang="A:BC", lens="AB=13; BC=5; CA=12"))
+Z = {"C": O, "A": (5.0, 0.0), "B": (0.0, 3.2)}
+keep(draw("p-ident", "The right triangle with the angle A, opposite leg a, adjacent leg b and hypotenuse c", "Opposite leg $a$, adjacent leg $b$, hypotenuse $c$.", Z, given="ABCA", right="C:AB", ang="A:BC", lens="AB=c; BC=a; CA=b", names={"B": "", "C": ""}))
+T = tri(10, 12, 7); Z = dict(T); Z["H"] = (T["A"][0], 0.0); assert near(Z["H"][0], .25)
+keep(draw("c-foot", "Triangle ABC with the foot H of its altitude very close to B", "The foot $H$ is $\\frac14$ from $B$.", Z, given="ABCA", key="AH", right="H:AC", lens="AB=7; BC=10; CA=12", at={"B": 210, "H": -50}))
+Z = {"A": (0.0, 12.0), "H": O, "C": (9.0, 0.0), "B": (-5.0, 0.0), "B′": (5.0, 0.0)}
+keep(draw("p-amc12-09", "The altitude AH = 12 with C on one side and the two positions of B", "$B$ and $B'$ are the two places at distance $13$ from $A$.", Z, given="BC AC", key="AB A-B′", aux="AH", right="H:AC", lens="AH=12; AB=13; AC=15; BH=5", at={"H": -90, "B′": -90}))
+Z = {"A": (-3.0, 0.0), "B": (3.0, 0.0), "C": (0.0, 3.0), "H": O, "P": (1.6, 0.0)}
+keep(draw("p-ahsme69", "The isosceles right triangle ABC with the midpoint H of AB and a point P on AB", "$CP^2=CH^2+HP^2$.", Z, given="ABCA", key="CP", aux="CH", right="H:AC C:AB", lens="AH=m; HP=d; CH=m", at={"H": -90, "P": -90}))
+Z = {"M": O, "A": (-3.0, 0.0), "B": (3.0, 0.0), "C": mul(deg(65), 3)}
+keep(draw("r-proof", "Triangle ABC with the median CM equal to MA and MB", "Two isosceles triangles, with base angles $\\alpha$ and $\\beta$.", Z, given="ABCA", key="CM", ticks="AM MB CM", ang="A:MC=α C:AM", ang2="B:MC=β C:MB", at={"M": -90}, rad=34))
+c = (3 - s) / 4; h = math.hypot(1, c); assert near(c + h, (1 + s) / 2)
+Z = {"A": O, "B": (1.0, 0.0), "C": (0.0, c), "D": (1.35, 0.0), "E": (1.35 + s / 2, 0.0), "F": (1.35, .5)}
+keep(draw("r-lehigh16", "The first triangle with longer leg 1 beside the 30-60-90 triangle with hypotenuse 1", "Equal perimeters. The tangent of the marked angle is $x$.", Z, given="ABCA DEFD", right="A:BC D:EF", ang="B:AC", lens="AB=1; CA=x; EF=1; FD=½", names={k: "" for k in Z}, rad=40))
+p = 1.0; q = math.sqrt(4 / 3); pp = (2 * 1 / q); p1 = 1.0
+q_ = 2 / math.sqrt(s); p_ = q_ * s / 2; assert near(p_ * q_ / 2, 1)
+Z = {"A": O, "B": (q_, 0.0), "C": (0.0, p_), "D": (q_ + 1.1, 0.0), "E": (q_ + 1.1 + q_ / 2, 0.0), "F": (q_ + 1.1, p_)}; assert near(dist(Z["E"], Z["F"]), q_)
+keep(draw("ch-amc19a", "Two right triangles sharing the lengths p and q, once as legs and once as leg and hypotenuse", "In one triangle $p$ and $q$ are the legs. In the other $q$ is the hypotenuse.", Z, given="ABCA DEFD", right="A:BC D:EF", lens="AB=q; CA=p; FD=p; EF=q", names={k: "" for k in Z}))
+# ---- end of the figure pass ----
 done()

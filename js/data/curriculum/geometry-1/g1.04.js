@@ -323,14 +323,18 @@ An altitude gives a height, and a height gives an area. Chapter G1.5 compares ar
       q: String.raw`A doorway is $3$ feet wide and $7$ feet high. A thin square board has sides of $7.5$ feet. Can the board be carried through the doorway?`,
       choices: [String.raw`Yes, tilted.`, String.raw`No, since $7.5$ is more than $7$.`],
       answer: "A",
-      solution: String.raw`Tilt the board, so that its edge runs along the diagonal of the doorway. The diagonal is the hypotenuse of a right triangle with legs $3$ and $7$, and its length is $\sqrt{9+49}=\sqrt{58}\approx7.62$, just more than $7.5$. Why the squares add up like this is the first subject of this chapter.`
+      solution: String.raw`Tilt the board, so that its edge runs along the diagonal of the doorway ({{ref:fig:c-open}}). The diagonal is the hypotenuse of a right triangle with legs $3$ and $7$, and its length is $\sqrt{9+49}=\sqrt{58}\approx7.62$, just more than $7.5$. Why the squares add up like this is the first subject of this chapter.
+
+{{fig:c-open}}`
     },
     "c-type": {
       kind: "checkpoint",
       q: String.raw`The sides of a triangle are $5$, $6$ and $8$. Its largest angle is`,
       choices: [String.raw`acute`, String.raw`a right angle`, String.raw`obtuse`],
       answer: "C",
-      solution: String.raw`The longest side is $8$, and $8^2=64>25+36=61$. So the angle opposite it is obtuse, but only just: $\sqrt{61}\approx7.8$ would give a right angle.`
+      solution: String.raw`The longest side is $8$, and $8^2=64>25+36=61$ ({{ref:fig:c-type}}). So the angle opposite it is obtuse, but only just: $\sqrt{61}\approx7.8$ would give a right angle.
+
+{{fig:c-type}}`
     },
     "ex-amc17": {
       kind: "example", slug: "2017-amc-8-18",
@@ -393,15 +397,21 @@ $AC^2=18^2+21^2=324+441=765$. Keep the square: $AD^2=AC^2+14^2=765+196=961=31^2$
     },
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-9", answer: "35/2", prompt: "Enter a fraction.",
-      solution: String.raw`Let the third side be $y$. Then $25+y^2=(y+2)^2=y^2+4y+4$, so $y=\frac{21}4$. The perimeter is $5+\frac{21}4+\frac{29}4=\frac{35}2$. (The triangle is $20,21,29$, divided by $4$.)`
+      solution: String.raw`Let the third side be $y$ ({{ref:fig:p-lehigh03}}). Then $25+y^2=(y+2)^2=y^2+4y+4$, so $y=\frac{21}4$. The perimeter is $5+\frac{21}4+\frac{29}4=\frac{35}2$. (The triangle is $20,21,29$, divided by $4$.)
+
+{{fig:p-lehigh03}}`
     },
     "p-ladder": {
       kind: "practice", slug: "1950-ahsme-32", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`At first the top is $24$ feet high ($7,24,25$). After the slip it is $20$ feet high, and the foot is at $\sqrt{25^2-20^2}=15$ feet. The foot slides $15-7=8$ feet, choice (D). The two slides are not equal.`
+      solution: String.raw`At first the top is $24$ feet high ($7,24,25$) ({{ref:fig:p-ladder}}). After the slip it is $20$ feet high, and the foot is at $\sqrt{25^2-20^2}=15$ feet. The foot slides $15-7=8$ feet, choice (D). The two slides are not equal.
+
+{{fig:p-ladder}}`
     },
     "p-ahsme52": {
       kind: "practice", slug: "1952-ahsme-22", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both triangles have hypotenuse $AB$, so write $AB^2$ twice: $1+b^2=4+BD^2$. So $BD=\sqrt{b^2-3}$, choice (B).`
+      solution: String.raw`Both triangles have hypotenuse $AB$, so write $AB^2$ twice: $1+b^2=4+BD^2$ ({{ref:fig:p-ahsme52}}). So $BD=\sqrt{b^2-3}$, choice (B).
+
+{{fig:p-ahsme52}}`
     },
     "p-canteen": {
       kind: "practice", slug: "1953-ahsme-41", answer: "E", prompt: "Enter the letter of your choice.",
@@ -429,7 +439,9 @@ There are $4$ values. The triangle inequality adds nothing here: an acute triang
       q: String.raw`In a $30$-$60$-$90$ triangle the side opposite the $60^\circ$ angle is $6$. How long is the hypotenuse?`,
       choices: [String.raw`$12$`, String.raw`$4\sqrt3$`, String.raw`$6\sqrt3$`],
       answer: "B",
-      solution: String.raw`First the shortest side: $\frac6{\sqrt3}=2\sqrt3$. The hypotenuse is twice that, $4\sqrt3\approx6.9$. Doubling $6$ is the most common mistake here; $6$ is the longer leg.`
+      solution: String.raw`First the shortest side: $\frac6{\sqrt3}=2\sqrt3$ ({{ref:fig:c-special}}). The hypotenuse is twice that, $4\sqrt3\approx6.9$. Doubling $6$ is the most common mistake here; $6$ is the longer leg.
+
+{{fig:c-special}}`
     },
     "ex-amc00": {
       kind: "example", slug: "2000-amc-10-7",
@@ -462,7 +474,9 @@ To remove the root from the denominator of $s=\frac{\sqrt2}{2\sqrt2+1}$, multipl
     },
     "p-ahsme60": {
       kind: "practice", slug: "1960-ahsme-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The third angle is $60^\circ$ too, so the triangle is equilateral with side $4$. Its area is $\frac{\sqrt3}4\cdot16=4\sqrt3$, choice (C).`
+      solution: String.raw`The third angle is $60^\circ$ too, so the triangle is equilateral with side $4$ ({{ref:fig:p-ahsme60}}). Its area is $\frac{\sqrt3}4\cdot16=4\sqrt3$, choice (C).
+
+{{fig:p-ahsme60}}`
     },
     "p-utah19": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-16", answer: "C", prompt: "Enter the letter of your choice.",
@@ -498,7 +512,9 @@ So $s=\sqrt2(1-s)$ and $s=\frac{\sqrt2}{1+\sqrt2}$. Multiply top and bottom by $
     },
     "p-umd01": {
       kind: "practice", slug: "2001-umd-hsmc-part-i-19", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Half the side of $T$ is $\frac h{\sqrt3}$, so the area of $T$ is $\frac h{\sqrt3}\cdot h=\frac{h^2}{\sqrt3}$. This equals $s^2$, so $\frac{h^2}{s^2}=\sqrt3$ and $\frac hs=\sqrt{\sqrt3}=3^{1/4}$, choice (A).`
+      solution: String.raw`Half the side of $T$ is $\frac h{\sqrt3}$, so the area of $T$ is $\frac h{\sqrt3}\cdot h=\frac{h^2}{\sqrt3}$ ({{ref:fig:p-umd01}}). This equals $s^2$, so $\frac{h^2}{s^2}=\sqrt3$ and $\frac hs=\sqrt{\sqrt3}=3^{1/4}$, choice (A).
+
+{{fig:p-umd01}}`
     },
     "p-lehigh08": {
       kind: "practice", slug: "2008-lehigh-math-contest-16", answer: "1+sqrt(3)", prompt: "Enter an exact value.",
@@ -511,13 +527,17 @@ $$x=\frac2{\sqrt3-1}=\frac{2(\sqrt3+1)}{3-1}=1+\sqrt3.$$`
     },
     "p-hmmt14": {
       kind: "practice", slug: "2014-hmmt-november-general-2", answer: "sqrt(3)", prompt: "Enter an exact value.",
-      solution: String.raw`$D$ is the midpoint of the hypotenuse, so $DB=DC$ by the {{ref:cor-hmed}}. With $BD=BC$, triangle $BCD$ is equilateral and $\angle C=60^\circ$. So $\frac{AB}{BC}=\sqrt3$.`
+      solution: String.raw`$D$ is the midpoint of the hypotenuse, so $DB=DC$ by the {{ref:cor-hmed}} ({{ref:fig:p-hmmt14}}). With $BD=BC$, triangle $BCD$ is equilateral and $\angle C=60^\circ$. So $\frac{AB}{BC}=\sqrt3$.
+
+{{fig:p-hmmt14}}`
     },
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-33", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`With legs $x$, the perimeter is $x(2+\sqrt2)=2p$, so
 $$x=\frac{2p}{2+\sqrt2}=\frac{2p(2-\sqrt2)}{4-2}=(2-\sqrt2)p.$$
-The area is $\frac12x^2=\frac12(6-4\sqrt2)p^2=(3-2\sqrt2)p^2$, choice (C).`
+The area is $\frac12x^2=\frac12(6-4\sqrt2)p^2=(3-2\sqrt2)p^2$, choice (C) ({{ref:fig:p-ahsme53}}).
+
+{{fig:p-ahsme53}}`
     },
     "p-ahsme73b": {
       kind: "practice", slug: "1973-ahsme-9", answer: "E", prompt: "Enter the letter of your choice.",
@@ -532,7 +552,9 @@ $CH$ is an altitude and a bisector in triangle $ACM$, so triangles $ACH$ and $MC
       q: String.raw`The hypotenuse of a right triangle is $10$ and the altitude to it is $6$. What is the area of the triangle?`,
       choices: [String.raw`$30$`, String.raw`$24$`, String.raw`There is no such triangle.`],
       answer: "C",
-      solution: String.raw`The formula $\frac12\cdot10\cdot6=30$ is right for any triangle with this base and height, but the triangle cannot have a right angle opposite the base. The median to the hypotenuse is $5$ ({{ref:cor-hmed}}), and the altitude is the shortest way from the vertex to the hypotenuse, so it is at most $5$.`
+      solution: String.raw`The formula $\frac12\cdot10\cdot6=30$ is right for any triangle with this base and height, but the triangle cannot have a right angle opposite the base ({{ref:fig:c-area}}). The median to the hypotenuse is $5$ ({{ref:cor-hmed}}), and the altitude is the shortest way from the vertex to the hypotenuse, so it is at most $5$.
+
+{{fig:c-area}}`
     },
     "ex-amc18": {
       kind: "example", slug: "2018-amc-10a-16",
@@ -560,11 +582,15 @@ So $EF=\frac{20}3+\frac{15}4=\frac{125}{12}$, choice (C). Scaling the known tria
     },
     "p-amc14": {
       kind: "practice", slug: "2014-amc-10a-9", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The legs are $2\sqrt3$ and $6=2\sqrt3\cdot\sqrt3$, so the hypotenuse is $4\sqrt3$. The altitude to it is $\frac{2\sqrt3\cdot6}{4\sqrt3}=3$, choice (C).`
+      solution: String.raw`The legs are $2\sqrt3$ and $6=2\sqrt3\cdot\sqrt3$, so the hypotenuse is $4\sqrt3$ ({{ref:fig:p-amc14}}). The altitude to it is $\frac{2\sqrt3\cdot6}{4\sqrt3}=3$, choice (C).
+
+{{fig:p-amc14}}`
     },
     "p-ahsme54": {
       kind: "practice", slug: "1954-ahsme-29", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$p=\frac{b^2}c$ and $q=\frac{a^2}c$, so the pieces are in the ratio of the squares of the legs: $1:4$, choice (A).`
+      solution: String.raw`$p=\frac{b^2}c$ and $q=\frac{a^2}c$, so the pieces are in the ratio of the squares of the legs: $1:4$, choice (A) ({{ref:fig:p-ahsme54}}).
+
+{{fig:p-ahsme54}}`
     },
     "p-amc09b": {
       kind: "practice", slug: "2009-amc-10a-10", answer: "B", prompt: "Enter the letter of your choice.",
@@ -572,11 +598,15 @@ So $EF=\frac{20}3+\frac{15}4=\frac{125}{12}$, choice (C). Scaling the known tria
     },
     "p-umd03": {
       kind: "practice", slug: "2003-umd-hsmc-part-i-19", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The altitude is $\sqrt{2003\cdot25}=5\sqrt{2003}$ and the hypotenuse is $2028$. The area is $1014\cdot5\sqrt{2003}=5070\sqrt{2003}$, choice (A).`
+      solution: String.raw`The altitude is $\sqrt{2003\cdot25}=5\sqrt{2003}$ and the hypotenuse is $2028$ ({{ref:fig:p-umd03}}). The area is $1014\cdot5\sqrt{2003}=5070\sqrt{2003}$, choice (A).
+
+{{fig:p-umd03}}`
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-10b-13", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line meets the axes at $x=5$ and $y=12$. The triangle is right-angled, so its legs $5$ and $12$ are two of the altitudes. The third is $\frac{5\cdot12}{13}=\frac{60}{13}$. The sum is $17+\frac{60}{13}=\frac{281}{13}$, choice (E).`
+      solution: String.raw`The line meets the axes at $x=5$ and $y=12$ ({{ref:fig:p-amc15}}). The triangle is right-angled, so its legs $5$ and $12$ are two of the altitudes. The third is $\frac{5\cdot12}{13}=\frac{60}{13}$. The sum is $17+\frac{60}{13}=\frac{281}{13}$, choice (E).
+
+{{fig:p-amc15}}`
     },
     "p-ahsme84": {
       kind: "practice", slug: "1984-ahsme-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -588,7 +618,9 @@ So $EF=\frac{20}3+\frac{15}4=\frac{125}{12}$, choice (C). Scaling the known tria
     },
     "p-ahsme56": {
       kind: "practice", slug: "1956-ahsme-38", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x=\frac{ab}c$, so $\frac1{x^2}=\frac{c^2}{a^2b^2}=\frac{a^2+b^2}{a^2b^2}=\frac1{b^2}+\frac1{a^2}$, choice (D). A $3,4,5$ triangle with $x=\frac{12}5$ rules out the others quickly.`
+      solution: String.raw`$x=\frac{ab}c$, so $\frac1{x^2}=\frac{c^2}{a^2b^2}=\frac{a^2+b^2}{a^2b^2}=\frac1{b^2}+\frac1{a^2}$, choice (D) ({{ref:fig:p-ahsme56}}). A $3,4,5$ triangle with $x=\frac{12}5$ rules out the others quickly.
+
+{{fig:p-ahsme56}}`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-7", answer: "25pi/8", prompt: "Enter an exact value.",
@@ -611,7 +643,9 @@ So $BD=13-12=1$ and $DC=25$. The triangles $ABD$ and $CAD$ are similar, so $\fra
       q: String.raw`An acute angle grows from $30^\circ$ to $60^\circ$. What happens to its tangent?`,
       choices: [String.raw`It is multiplied by $2$.`, String.raw`It is multiplied by $3$.`, String.raw`It is multiplied by $\sqrt3$.`],
       answer: "B",
-      solution: String.raw`$\tan30^\circ=\frac1{\sqrt3}$ and $\tan60^\circ=\sqrt3$, which is $3$ times as much. The sine is multiplied by $\sqrt3$. These ratios do not grow in proportion to the angle.`
+      solution: String.raw`$\tan30^\circ=\frac1{\sqrt3}$ and $\tan60^\circ=\sqrt3$, which is $3$ times as much ({{ref:fig:c-tan}}). The sine is multiplied by $\sqrt3$. These ratios do not grow in proportion to the angle.
+
+{{fig:c-tan}}`
     },
     "ex-elev": {
       kind: "example",
@@ -647,12 +681,16 @@ There are three right triangles here, in three different planes. Two of them sta
     "p-sin": {
       kind: "practice", answer: "96", prompt: "Enter a number.",
       problem: String.raw`Triangle $ABC$ has a right angle at $C$, $AB=20$ and $\sin A=\frac35$. Find its area.`,
-      solution: String.raw`$BC=20\cdot\frac35=12$. The triangle is $12,16,20$, so $AC=16$ and the area is $\frac12\cdot12\cdot16=96$.`
+      solution: String.raw`$BC=20\cdot\frac35=12$ ({{ref:fig:p-sin}}). The triangle is $12,16,20$, so $AC=16$ and the area is $\frac12\cdot12\cdot16=96$.
+
+{{fig:p-sin}}`
     },
     "p-sin2": {
       kind: "practice", answer: "17/13", prompt: "Enter a fraction.",
       problem: String.raw`$A$ is an acute angle with $\tan A=\frac5{12}$. Find $\sin A+\cos A$.`,
-      solution: String.raw`Take a right triangle with legs $5$ (opposite) and $12$ (adjacent). Its hypotenuse is $13$, so $\sin A+\cos A=\frac5{13}+\frac{12}{13}=\frac{17}{13}$. Any other triangle with this angle is similar and gives the same ratios.`
+      solution: String.raw`Take a right triangle with legs $5$ (opposite) and $12$ (adjacent) ({{ref:fig:p-sin2}}). Its hypotenuse is $13$, so $\sin A+\cos A=\frac5{13}+\frac{12}{13}=\frac{17}{13}$. Any other triangle with this angle is similar and gives the same ratios.
+
+{{fig:p-sin2}}`
     },
     "p-utah10": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-17", answer: "A", prompt: "Enter the letter of your choice.",
@@ -663,10 +701,12 @@ A grade is usually a tangent, with the $100$ meters measured level. At such smal
     "p-ident": {
       kind: "practice", proof: true,
       problem: String.raw`Let $A$ be an acute angle. Prove that $(\sin A)^2+(\cos A)^2=1$ and that $\tan A=\dfrac{\sin A}{\cos A}$.`,
-      solution: String.raw`Take a right triangle with the angle $A$, opposite leg $a$, adjacent leg $b$ and hypotenuse $c$. Then $\sin A=\frac ac$ and $\cos A=\frac bc$. So
+      solution: String.raw`Take a right triangle with the angle $A$, opposite leg $a$, adjacent leg $b$ and hypotenuse $c$ ({{ref:fig:p-ident}}). Then $\sin A=\frac ac$ and $\cos A=\frac bc$. So
 $$(\sin A)^2+(\cos A)^2=\frac{a^2+b^2}{c^2}=\frac{c^2}{c^2}=1,$$
 by the Pythagorean theorem, and
-$$\frac{\sin A}{\cos A}=\frac{a/c}{b/c}=\frac ab=\tan A.$$`
+$$\frac{\sin A}{\cos A}=\frac{a/c}{b/c}=\frac ab=\tan A.$$
+
+{{fig:p-ident}}`
     },
     "p-ahsme73": {
       kind: "practice", slug: "1973-ahsme-4", answer: "D", prompt: "Enter the letter of your choice.",
@@ -693,7 +733,9 @@ What if we had not noticed the obtuse angle? With the foot between $B$ and $C$ a
       q: String.raw`In triangle $ABC$, $AB=7$, $BC=10$ and $CA=12$. Where is the foot of the altitude from $A$ on the line $BC$?`,
       choices: [String.raw`Between $B$ and $C$.`, String.raw`Beyond $B$.`, String.raw`At $B$.`],
       answer: "A",
-      solution: String.raw`The angle at $B$ is opposite the longest side: $12^2=144<49+100=149$, so it is acute. The angle at $C$ is smaller, so it is acute as well. So the foot is between $B$ and $C$, though very close to $B$: subtracting the equations gives $BH=\frac14$.`
+      solution: String.raw`The angle at $B$ is opposite the longest side: $12^2=144<49+100=149$, so it is acute ({{ref:fig:c-foot}}). The angle at $C$ is smaller, so it is acute as well. So the foot is between $B$ and $C$, though very close to $B$: subtracting the equations gives $BH=\frac14$.
+
+{{fig:c-foot}}`
     },
     "ex-fermat10": {
       kind: "example", slug: "2010-fermat-contest-19",
@@ -714,7 +756,9 @@ The segment $PM$ is not in the original figure. It is the common leg of the two 
     },
     "p-amc12-09": {
       kind: "practice", slug: "2009-amc-12b-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The altitude $AH=12$ makes the right triangles $5,12,13$ and $9,12,15$. If $H$ is between $B$ and $C$, then $BC=5+9=14$. If it is beyond $B$, then $BC=9-5=4$. The sum is $18$, choice (D).`
+      solution: String.raw`The altitude $AH=12$ makes the right triangles $5,12,13$ and $9,12,15$ ({{ref:fig:p-amc12-09}}). If $H$ is between $B$ and $C$, then $BC=5+9=14$. If it is beyond $B$, then $BC=9-5=4$. The sum is $18$, choice (D).
+
+{{fig:p-amc12-09}}`
     },
     "p-cayley05": {
       kind: "practice", slug: "2005-cayley-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -746,10 +790,12 @@ Expand and cancel $x^2+h^2+d^2$: $2hx=2hd-2hx-2dx$. So $x(4h+2d)=2hd$ and $x=\fr
     },
     "p-ahsme69": {
       kind: "practice", slug: "1969-ahsme-30", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $H$ be the midpoint of $AB$. Then $CH\perp AB$ and $CH=AH=BH=m$. Let $HP=d$. The distances from $P$ to $A$ and $B$ are $m+d$ and $m-d$ (or $d-m$ when $P$ is outside the segment, with the same square). So
+      solution: String.raw`Let $H$ be the midpoint of $AB$ ({{ref:fig:p-ahsme69}}). Then $CH\perp AB$ and $CH=AH=BH=m$. Let $HP=d$. The distances from $P$ to $A$ and $B$ are $m+d$ and $m-d$ (or $d-m$ when $P$ is outside the segment, with the same square). So
 $$AP^2+PB^2=(m+d)^2+(m-d)^2$$
 $$=2m^2+2d^2=2CP^2,$$
-because $CP^2=CH^2+HP^2$. This holds for every $P$, choice (D).`
+because $CP^2=CH^2+HP^2$. This holds for every $P$, choice (D).
+
+{{fig:p-ahsme69}}`
     },
     "p-perpd": {
       kind: "practice", proof: true,
@@ -834,17 +880,21 @@ What is left is $30\left(1-\frac{65}{169}\right)=30\cdot\frac8{13}=\frac{240}{13
     },
     "r-lehigh16": {
       kind: "practice", slug: "2016-lehigh-math-contest-28", answer: "(3-sqrt(3))/4", prompt: "Enter an exact value.",
-      solution: String.raw`Let the longer leg be $1$. The $30$-$60$-$90$ triangle with hypotenuse $1$ has perimeter $1+\frac12+\frac{\sqrt3}2$. Let the shorter leg of the first triangle be $x$. It is opposite the smallest angle, and the tangent we want is $\frac x1=x$.
+      solution: String.raw`Let the longer leg be $1$ ({{ref:fig:r-lehigh16}}). The $30$-$60$-$90$ triangle with hypotenuse $1$ has perimeter $1+\frac12+\frac{\sqrt3}2$. Let the shorter leg of the first triangle be $x$. It is opposite the smallest angle, and the tangent we want is $\frac x1=x$.
 
 Equal perimeters: $x+\sqrt{1+x^2}=k$ with $k=\frac{1+\sqrt3}2$. So $1+x^2=(k-x)^2$, which gives $x=\frac{k^2-1}{2k}$. Here $k^2=\frac{4+2\sqrt3}4=1+\frac{\sqrt3}2$, so
-$$x=\frac{\sqrt3/2}{1+\sqrt3}=\frac{\sqrt3(\sqrt3-1)}{2\cdot2}=\frac{3-\sqrt3}4.$$`
+$$x=\frac{\sqrt3/2}{1+\sqrt3}=\frac{\sqrt3(\sqrt3-1)}{2\cdot2}=\frac{3-\sqrt3}4.$$
+
+{{fig:r-lehigh16}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`A median of a triangle is half as long as the side to which it is drawn. Prove that the triangle has a right angle.`,
-      solution: String.raw`Let $M$ be the midpoint of $AB$ and $CM=\frac12AB$. Then $MA=MB=MC$, so triangles $AMC$ and $BMC$ are isosceles. Let their base angles be $\alpha$ (at $A$ and $C$) and $\beta$ (at $B$ and $C$).
+      solution: String.raw`Let $M$ be the midpoint of $AB$ and $CM=\frac12AB$ ({{ref:fig:r-proof}}). Then $MA=MB=MC$, so triangles $AMC$ and $BMC$ are isosceles. Let their base angles be $\alpha$ (at $A$ and $C$) and $\beta$ (at $B$ and $C$).
 
-The angles of triangle $ABC$ are $\alpha$, $\beta$ and $\alpha+\beta$, with sum $2\alpha+2\beta=180^\circ$. So $\angle C=\alpha+\beta=90^\circ$. This is the converse of the {{ref:cor-hmed}}.`
+The angles of triangle $ABC$ are $\alpha$, $\beta$ and $\alpha+\beta$, with sum $2\alpha+2\beta=180^\circ$. So $\angle C=\alpha+\beta=90^\circ$. This is the converse of the {{ref:cor-hmed}}.
+
+{{fig:r-proof}}`
     },
     "ch-amc07": {
       kind: "practice", slug: "2007-amc-10a-19", answer: "C", prompt: "Enter the letter of your choice.",
@@ -924,13 +974,15 @@ $M$ is the midpoint of $PQ$, so $K$ is the midpoint of $QL$ and $MK=\frac{\sqrt3
     "ch-amc19a": {
       kind: "practice", slug: "2019-amc-10b-15", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Can the two common sides be the legs of both triangles?`, String.raw`Let the common sides be $p<q$. In one triangle $q$ is a leg. What is it in the other?`],
-      solution: String.raw`Let the common sides be $p<q$. If they had the same roles in both triangles, the triangles would be congruent, and the areas are different. So in one triangle $p$ and $q$ are the legs, and in the other $q$ is the hypotenuse and $p$ a leg.
+      solution: String.raw`Let the common sides be $p<q$ ({{ref:fig:ch-amc19a}}). If they had the same roles in both triangles, the triangles would be congruent, and the areas are different. So in one triangle $p$ and $q$ are the legs, and in the other $q$ is the hypotenuse and $p$ a leg.
 
 The first has area $\frac12pq$. The second has the other leg $\sqrt{q^2-p^2}<q$, so its area is smaller. So $T_2$ is the first one:
 $$pq=4,\qquad p\sqrt{q^2-p^2}=2.$$
 Divide: $\sqrt{q^2-p^2}=\frac q2$, so $p^2=\frac34q^2$. With $p^2q^2=16$ this gives $q^4=\frac{64}3$.
 
-The third sides have squares $p^2+q^2=\frac74q^2$ and $q^2-p^2=\frac14q^2$. The square of their product is $\frac7{16}q^4=\frac7{16}\cdot\frac{64}3=\frac{28}3$, choice (A).`
+The third sides have squares $p^2+q^2=\frac74q^2$ and $q^2-p^2=\frac14q^2$. The square of their product is $\frac7{16}q^4=\frac7{16}\cdot\frac{64}3=\frac{28}3$, choice (A).
+
+{{fig:ch-amc19a}}`
     }
   },
   review: { title: "Review Problems", items: ["r-amc8-02", "r-bmmt12", "r-ahsme59", "r-bead", "r-ahsme95", "r-amc11", "r-amc09m", "r-proof", "r-gates", "r-fermat24", "r-lehigh11", "r-ahsme96", "r-amc04", "r-lehigh16"] },

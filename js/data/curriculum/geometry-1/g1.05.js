@@ -437,23 +437,29 @@ Two medians already cut a triangle into thirds. Chapter G1.6 follows the medians
       q: String.raw`A triangular cake is cut from one corner to the opposite side. The cut reaches that side at a point $4$ inches from one end and $6$ inches from the other. What fraction of the cake is the smaller piece?`,
       choices: [String.raw`$\frac25$`, String.raw`$\frac4{25}$`, String.raw`$\frac23$`, String.raw`It depends on the shape of the cake.`],
       answer: "A",
-      solution: String.raw`Seen from the corner where the cut starts, both pieces have the same height, and so does the whole cake. So the areas compare like the bases: the smaller piece is $\frac4{10}=\frac25$ of the cake. The other sides and the angles do not matter.`
+      solution: String.raw`Seen from the corner where the cut starts, both pieces have the same height, and so does the whole cake ({{ref:fig:c-open}}). So the areas compare like the bases: the smaller piece is $\frac4{10}=\frac25$ of the cake. The other sides and the angles do not matter.
+
+{{fig:c-open}}`
     },
     "c-slide": {
       kind: "checkpoint",
       q: String.raw`Points $B$ and $C$ are fixed, and $P$ moves along a line parallel to $BC$. Which quantity of triangle $PBC$ stays the same?`,
       choices: [String.raw`the perimeter`, String.raw`the area`, String.raw`the angle at $P$`, String.raw`the angle at $B$`],
       answer: "B",
-      solution: String.raw`Base $BC$ and height stay the same, so the area does. When $P$ moves far away, the sides $PB$ and $PC$ grow and the angle at $P$ shrinks.`
+      solution: String.raw`Base $BC$ and height stay the same, so the area does ({{ref:fig:c-slide}}). When $P$ moves far away, the sides $PB$ and $PC$ grow and the angle at $P$ shrinks.
+
+{{fig:c-slide}}`
     },
     "ex-locus": {
       kind: "example", slug: "2007-amc-10b-10",
       title: "All triangles with a given area",
-      solution: String.raw`The base $BC$ is fixed, so area $1$ fixes the height $\frac2{BC}$. The point $A$ must be at exactly this distance from line $BC$.
+      solution: String.raw`The base $BC$ is fixed, so area $1$ fixes the height $\frac2{BC}$ ({{ref:fig:ex-locus}}). The point $A$ must be at exactly this distance from line $BC$.
 
 The points at a given distance from a line form two lines parallel to it, one on each side. Every point of both lines works. The answer is (A).
 
-It is easy to forget one of the sides. "At distance $h$ from a line" always means two lines.`
+It is easy to forget one of the sides. "At distance $h$ from a line" always means two lines.
+
+{{fig:ex-locus}}`
     },
     "ex-peri": {
       kind: "example", slug: "2017-amc-8-16",
@@ -504,7 +510,9 @@ The area is $\frac12\cdot4\cdot6=12$, choice (A).`
     },
     "p-fermat05": {
       kind: "practice", slug: "2005-fermat-contest-20", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The altitude from $A$ halves the base, so it is a leg of a right triangle with the other leg $x-1$ and hypotenuse $x+1$. Its square is $(x+1)^2-(x-1)^2=4x$, so the height is $2\sqrt x$. The area is $(x-1)\cdot2\sqrt x$, choice (E).`
+      solution: String.raw`The altitude from $A$ halves the base, so it is a leg of a right triangle with the other leg $x-1$ and hypotenuse $x+1$ ({{ref:fig:p-fermat05}}). Its square is $(x+1)^2-(x-1)^2=4x$, so the height is $2\sqrt x$. The area is $(x-1)\cdot2\sqrt x$, choice (E).
+
+{{fig:p-fermat05}}`
     },
     "p-feet": {
       kind: "practice", slug: "1999-fermat-contest-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -551,7 +559,9 @@ Divide by $2K$: $\frac1c=\frac12\cdot\frac16=\frac1{12}$. So $c=12$, choice (D).
       q: String.raw`The diagonals of a convex quadrilateral are perpendicular, and both have length $10$. What can you be sure of?`,
       choices: [String.raw`It is a square.`, String.raw`It is a rhombus.`, String.raw`Its area is $50$.`, String.raw`Its four sides are equal.`],
       answer: "C",
-      solution: String.raw`The area is $\frac12\cdot10\cdot10=50$ for every such quadrilateral. But nothing says that the diagonals cut each other in half. If they cross away from their midpoints, the sides are unequal. Only when they halve each other as well is it a parallelogram, and then a square.`
+      solution: String.raw`The area is $\frac12\cdot10\cdot10=50$ for every such quadrilateral ({{ref:fig:c-quad}}). But nothing says that the diagonals cut each other in half. If they cross away from their midpoints, the sides are unequal. Only when they halve each other as well is it a parallelogram, and then a square.
+
+{{fig:c-quad}}`
     },
     "ex-varig": {
       kind: "example",
@@ -595,7 +605,9 @@ Were the perpendicular diagonals needed? No. The heights from $B$ and $D$ to lin
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Two perpendicular segments can cross anywhere. If they cross away from their midpoints, with four different distances to the corners, the figure need not have any equal or parallel sides. So none of the names must fit: choice (E).`
+      solution: String.raw`Two perpendicular segments can cross anywhere ({{ref:fig:p-ahsme59}}). If they cross away from their midpoints, with four different distances to the corners, the figure need not have any equal or parallel sides. So none of the names must fit: choice (E).
+
+{{fig:p-ahsme59}}`
     },
     "p-amc22": {
       kind: "practice", slug: "2022-amc-10b-2", answer: "D", prompt: "Enter the letter of your choice.",
@@ -615,7 +627,9 @@ Were the perpendicular diagonals needed? No. The heights from $B$ and $D$ to lin
     },
     "p-lehigh06": {
       kind: "practice", slug: "2006-lehigh-math-contest-19", answer: "96", prompt: "Enter a number.",
-      solution: String.raw`Let the halves of the diagonals be $p>q$. Then $p-q=2$ and $p^2+q^2=100$. From $(p-q)^2=p^2+q^2-2pq$ we get $2pq=100-4=96$. The area is $\frac12\cdot2p\cdot2q=2pq=96$. (The halves are $8$ and $6$, but we did not need them.)`
+      solution: String.raw`Let the halves of the diagonals be $p>q$ ({{ref:fig:p-lehigh06}}). Then $p-q=2$ and $p^2+q^2=100$. From $(p-q)^2=p^2+q^2-2pq$ we get $2pq=100-4=96$. The area is $\frac12\cdot2p\cdot2q=2pq=96$. (The halves are $8$ and $6$, but we did not need them.)
+
+{{fig:p-lehigh06}}`
     },
     "p-rhom": {
       kind: "practice", slug: "1961-ahsme-14", answer: "E", prompt: "Enter the letter of your choice.",
@@ -673,7 +687,9 @@ $K$ and $M$ are the same distance from the two horizontal sides and lie on the v
       q: String.raw`In trapezoid $ABCD$ with $AB\parallel CD$ the diagonals meet at $K$. The areas of $ABK$ and $CDK$ are $4$ and $9$. What is the area of $AKD$?`,
       choices: [String.raw`$5$`, String.raw`$6$`, String.raw`$6.5$`, String.raw`$36$`],
       answer: "B",
-      solution: String.raw`The areas are $a^2$ and $b^2$ parts with $a:b=2:3$, so $AKD$ is $ab$, which is $6$. The whole trapezoid is $4+6+9+6=25$, the square of $2+3$.`
+      solution: String.raw`The areas are $a^2$ and $b^2$ parts with $a:b=2:3$, so $AKD$ is $ab$, which is $6$ ({{ref:fig:c-wing}}). The whole trapezoid is $4+6+9+6=25$, the square of $2+3$.
+
+{{fig:c-wing}}`
     },
     "ex-amc03": {
       kind: "example", slug: "2003-amc-8-21",
@@ -710,7 +726,9 @@ By the {{ref:thm-wings}} the four areas are $9$, $12$, $16$ and $12$ parts. Tria
     },
     "p-ahsme53": {
       kind: "practice", slug: "1953-ahsme-13", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The areas are $\frac12\cdot18h$ and $mh$ with the same $h$. So the midsegment (called median in this problem) is $m=9$, choice (B).`
+      solution: String.raw`The areas are $\frac12\cdot18h$ and $mh$ with the same $h$ ({{ref:fig:p-ahsme53}}). So the midsegment (called median in this problem) is $m=9$, choice (B).
+
+{{fig:p-ahsme53}}`
     },
     "p-amc11": {
       kind: "practice", slug: "2011-amc-8-20", answer: "D", prompt: "Enter the letter of your choice.",
@@ -775,9 +793,11 @@ $$\frac{2+8}2\cdot\frac{8\sqrt2}3=\frac{40\sqrt2}3.$$`
     },
     "p-amc05": {
       kind: "practice", slug: "2005-amc-10b-23", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $AB=a$ and $DC=b$. Then $EF=\frac{a+b}2$, and $EF$ halves the height. The two trapezoids have equal heights, so their areas compare like the sums of their bases:
+      solution: String.raw`Let $AB=a$ and $DC=b$ ({{ref:fig:p-amc05}}). Then $EF=\frac{a+b}2$, and $EF$ halves the height. The two trapezoids have equal heights, so their areas compare like the sums of their bases:
 $$a+\frac{a+b}2=2\left(\frac{a+b}2+b\right).$$
-Multiply by $2$: $3a+b=2a+6b$, so $a=5b$. Choice (C).`
+Multiply by $2$: $3a+b=2a+6b$, so $a=5b$. Choice (C).
+
+{{fig:p-amc05}}`
     },
     "p-mmaths20": {
       kind: "practice", slug: "2020-mmaths-individual-4", answer: "16", prompt: "Enter a number.",
@@ -801,7 +821,9 @@ $[FECD]=[AECD]-[AFD]=52\cdot30-\frac12\cdot40\cdot30=1560-600=960$, choice (C).`
       q: String.raw`Point $D$ is on side $BC$ of triangle $ABC$, and $[ABD]=[ADC]$. What follows?`,
       choices: [String.raw`$AB=AC$`, String.raw`$AD\perp BC$`, String.raw`$BD=DC$`, String.raw`$AD$ halves the angle at $A$.`],
       answer: "C",
-      solution: String.raw`The two triangles share the height from $A$, so equal areas mean equal bases. The other statements hold only when the triangle is isosceles.`
+      solution: String.raw`The two triangles share the height from $A$, so equal areas mean equal bases ({{ref:fig:c-med}}). The other statements hold only when the triangle is isosceles.
+
+{{fig:c-med}}`
     },
     "ex-pascal01": {
       kind: "example", slug: "2001-pascal-contest-20",
@@ -900,7 +922,9 @@ With $at=8$ we get $\frac58bt=15$ and $bt=24$. So $[DIME]=\frac12(8+24)=16$. The
       q: String.raw`Points $B$, $C$, $D$ lie on a line in this order, with $BC=6$ and $CD=2$. Triangle $ABC$ has area $15$. What is the area of triangle $ABD$?`,
       choices: [String.raw`$5$`, String.raw`$10$`, String.raw`$20$`, String.raw`$45$`],
       answer: "C",
-      solution: String.raw`$D$ is beyond $C$, so $BD=8$, and the area is $\frac86\cdot15=20$. If $D$ were between $B$ and $C$, it would be $\frac46\cdot15=10$.`
+      solution: String.raw`$D$ is beyond $C$, so $BD=8$, and the area is $\frac86\cdot15=20$ ({{ref:fig:c-line}}). If $D$ were between $B$ and $C$, it would be $\frac46\cdot15=10$.
+
+{{fig:c-line}}`
     },
     "ex-amc05": {
       kind: "example", slug: "2005-amc-10a-25",
@@ -1040,7 +1064,9 @@ Now $\frac{12}x=\left(\frac x2+x\right):\frac x2=3$, and $x=4$.`
       q: String.raw`A small square is cut out of a corner of a large square, along lines parallel to its sides. What happens?`,
       choices: [String.raw`Area and perimeter both get smaller.`, String.raw`The area gets smaller, the perimeter stays the same.`, String.raw`The area gets smaller, the perimeter gets larger.`, String.raw`Both stay the same.`],
       answer: "B",
-      solution: String.raw`Two sides of the small square are removed from the boundary and its two other sides are added, so the perimeter does not change. If the small square is cut out of the middle of a side instead, one of its sides is removed and three are added.`
+      solution: String.raw`Two sides of the small square are removed from the boundary and its two other sides are added, so the perimeter does not change ({{ref:fig:c-corner}}). If the small square is cut out of the middle of a side instead, one of its sides is removed and three are added.
+
+{{fig:c-corner}}`
     },
     "ex-amc16": {
       kind: "example", slug: "2016-amc-10a-11",
@@ -1178,7 +1204,9 @@ The other part of the region is the upper half of circle $C$, with area $\frac\p
     },
     "r-03": {
       kind: "practice", slug: "2003-columbus-state-tournament-22", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac{\sqrt3}4x^2=y^2$, so $\frac yx=\sqrt{\frac{\sqrt3}4}=\frac{\sqrt[4]3}2$, choice (E).`
+      solution: String.raw`$\frac{\sqrt3}4x^2=y^2$, so $\frac yx=\sqrt{\frac{\sqrt3}4}=\frac{\sqrt[4]3}2$, choice (E) ({{ref:fig:r-03}}).
+
+{{fig:r-03}}`
     },
     "r-14": {
       kind: "practice", slug: "2014-columbus-state-tournament-25", answer: "D", prompt: "Enter the letter of your choice.",

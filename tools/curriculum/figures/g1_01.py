@@ -175,4 +175,19 @@ Sp = inter(H, ray(H, 40), B, sB); inn = math.degrees(math.atan2(H[1] - Sp[1], H[
 assert close(ang(P, A, H), 50) and close(ang(H, B, Sp), 40) and close(ang(Sp, B, H), 65) and close(min(ang(Vp, Sp, A), 180 - ang(Vp, Sp, A)), 80)
 f = Fig("light", "Walls v, h and s with a light path leaving v, bouncing off h at P and s at Q, and returning to v at R", "The path after its first bounce on $v$: it meets $h$, then $s$, then $v$ again.", (-1.2, 7, -1, 5.4), width=360)
 f.seg((0, 5), A); f.seg(A, B); f.seg(B, ray(B, 105, 5)); path(f, [P, H, Sp, Vp], "key"); f.point(A, "A", at=225); f.point(B, "B", at=-45); f.point(P, "O", at=180); f.point(H, "P", at=-90); f.point(Sp, "Q", at=0); f.point(Vp, "R", at=180); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+Z = {"O": O, "A": (3.0, 0.0), "B": (0.0, 3.0)}
+keep(draw("p-turn", "A circle with a right angle at its center O cutting off a quarter of it", "A right angle is a quarter of the full turn.", Z, given="OA OB", circ=[("O", 3, g)], curves=[(arcp(O, 3, 0, 90), "key")], right="O:AB"))
+Z = {"O": O, "A": (3.0, 0.0), "B": mul(deg(55), 3), "C": (0.0, 3.0), "D": (-3.0, 0.0)}
+keep(draw("p-supp", "A straight angle at O split into 55 degrees and its supplement 125 degrees, with the 35 degrees that complete the right angle", "$35^\\circ$ and $55^\\circ$ make a right angle, and $55^\\circ$ and $125^\\circ$ make a straight angle.", Z, given="AD OB", aux="OC", ang="O:AB=55°", ang2="O:BD=125°", names={k: "" for k in "ABCD"}, hide="A B C D", rad=34))
+Z = {"A": O, "B": (1.0, 0.0), "C": (5.0, 0.0), "D": (7.0, 0.0)}
+keep(draw("p-ratio", "Points A, B, C, D on a line with AB = 1, BC = 4 and CD = 2", "The lengths with $AB=1$.", Z, given="AD", key="BC", lens="AB=1; BC=4; CD=2", at={k: -90 for k in "ABCD"}))
+Z = {"A": (-6.0, 0.0), "C": O, "B": (4.0, 0.0), "D": (16.0, 0.0)}
+keep(draw("p-four", "Points A, C, B, D on a line in this order", "The order with the largest $AD$.", Z, given="AD", key="CB", lens="AC=6; CB=4; BD=12", at={k: -90 for k in "ABCD"}))
+Z = {"A": O, "B": (6.0, 0.0), "C": (1.4, 4.2)}; Z["I"] = incen(Z["A"], Z["B"], Z["C"])
+keep(draw("r-proof", "Triangle ABC with the bisectors of the angles at A and B meeting at I", "The bisectors of $\\angle A$ and $\\angle B$ make triangle $AIB$.", Z, given="ABCA", key="AIB", ang="A:BI A:IC", ang2="B:IA*2 B:CI*2", rad=34))
+# ---- end of the figure pass ----
 done()

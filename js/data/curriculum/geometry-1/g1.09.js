@@ -598,16 +598,20 @@ This was the last chapter of the book. The Geometry I Review that follows mixes 
       q: String.raw`An ant sits at a corner of a cube with edge $1$. It wants to walk on the outside of the cube to the opposite corner, the one that is farthest away. How long is the shortest way?`,
       choices: [String.raw`$3$`, String.raw`$1+\sqrt2$`, String.raw`$\sqrt5$`, String.raw`$\sqrt3$`],
       answer: "C",
-      solution: String.raw`Unfold two neighboring faces of the cube into one rectangle with sides $1$ and $2$. The two corners are opposite corners of this rectangle, and the straight segment between them has length $\sqrt{1^2+2^2}=\sqrt5\approx2.24$, choice (C).
+      solution: String.raw`Unfold two neighboring faces of the cube into one rectangle with sides $1$ and $2$ ({{ref:fig:c-open}}). The two corners are opposite corners of this rectangle, and the straight segment between them has length $\sqrt{1^2+2^2}=\sqrt5\approx2.24$, choice (C).
 
-Along three edges the way is $3$, and over the diagonal of a face and one edge it is $1+\sqrt2\approx2.41$. The length $\sqrt3$ belongs to the straight line through the inside of the cube, which the ant cannot use. In section G1.9.6 we do this for all boxes.`
+Along three edges the way is $3$, and over the diagonal of a face and one edge it is $1+\sqrt2\approx2.41$. The length $\sqrt3$ belongs to the straight line through the inside of the cube, which the ant cannot use. In section G1.9.6 we do this for all boxes.
+
+{{fig:c-open}}`
     },
     "c-parts": {
       kind: "checkpoint",
       q: String.raw`The square net of a cube is a strip of four squares in a row, numbered $1$, $2$, $3$, $4$, with square $5$ above square $2$ and square $6$ below square $3$. Which square is opposite square $5$ on the cube?`,
       choices: [String.raw`Square $4$, because it is the farthest away in the net.`, String.raw`Square $6$, because the strip becomes a ring of four walls, and $5$ and $6$ are its lid and its floor.`, String.raw`Square $3$, because it is not a neighbor of $5$ in the net.`, String.raw`There is none, because $5$ and $6$ are attached to different squares.`],
       answer: "B",
-      solution: String.raw`Fold the strip of four into a ring. These are the four walls, with $1$ across from $3$ and $2$ across from $4$. All squares above the strip fold to the lid and all squares below it to the floor, no matter to which wall they are attached. So $6$ is opposite $5$, choice (B).`
+      solution: String.raw`Fold the strip of four into a ring ({{ref:fig:c-parts}}). These are the four walls, with $1$ across from $3$ and $2$ across from $4$. All squares above the strip fold to the lid and all squares below it to the floor, no matter to which wall they are attached. So $6$ is opposite $5$, choice (B).
+
+{{fig:c-parts}}`
     },
     "ex-net": {
       kind: "example", slug: "1995-ahsme-6",
@@ -675,7 +679,9 @@ choice (D).`
     },
     "p-xyz": {
       kind: "practice", slug: "2018-amc-10b-4", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $XY=24$, $XZ=48$ and $YZ=72$. Then $(XYZ)^2=24\cdot48\cdot72=288^2$, so $XYZ=288$. Dividing by each area gives the edges $Z=12$, $Y=6$, $X=4$. The sum is $22$, choice (B).`
+      solution: String.raw`Let $XY=24$, $XZ=48$ and $YZ=72$ ({{ref:fig:p-xyz}}). Then $(XYZ)^2=24\cdot48\cdot72=288^2$, so $XYZ=288$. Dividing by each area gives the edges $Z=12$, $Y=6$, $X=4$. The sum is $22$, choice (B).
+
+{{fig:p-xyz}}`
     },
     "p-cube8": {
       kind: "practice", slug: "2008-amc-12a-8", answer: "C", prompt: "Enter the letter of your choice.",
@@ -699,7 +705,9 @@ The new level is $42$ cm, so nothing spills.`
     },
     "p-corner": {
       kind: "practice", slug: "2003-amc-10a-3", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Eight cubes with volume $27$ are removed. They do not overlap, because every edge is at least $8$ and two cubes take only $6$ of it. So $216$ of $15\cdot10\cdot8=1200$ is removed, which is $18\%$, choice (D).`
+      solution: String.raw`Eight cubes with volume $27$ are removed ({{ref:fig:p-corner}}). They do not overlap, because every edge is at least $8$ and two cubes take only $6$ of it. So $216$ of $15\cdot10\cdot8=1200$ is removed, which is $18\%$, choice (D).
+
+{{fig:p-corner}}`
     },
     "p-aqua6": {
       kind: "practice", slug: "2019-amc-8-12", answer: "A", prompt: "Enter the letter of your choice.",
@@ -739,13 +747,17 @@ If $h$ is doubled, only the side doubles: $150+300=450$, choice (A).`
     },
     "p-lid": {
       kind: "practice", slug: "2026-umd-hsmc-part-i-10", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The space inside is $30-2=28$ long, $20-2=18$ wide and $10-1=9$ high, because there is a bottom but no lid. The metal has the volume
+      solution: String.raw`The space inside is $30-2=28$ long, $20-2=18$ wide and $10-1=9$ high, because there is a bottom but no lid ({{ref:fig:p-lid}}). The metal has the volume
 $$6000-28\cdot18\cdot9=6000-4536=1464,$$
-choice (B).`
+choice (B).
+
+{{fig:p-lid}}`
     },
     "p-glue": {
       kind: "practice", slug: "2019-mbmt-lower-geometry-3", answer: "25", prompt: "Enter a number.",
-      solution: String.raw`The prism has $5+5$ edges around its two bases and $5$ standing edges, together $15$. Each pyramid adds only its $5$ slanted edges, because its base edges are edges of the prism already. The total is $15+5+5=25$.`
+      solution: String.raw`The prism has $5+5$ edges around its two bases and $5$ standing edges, together $15$ ({{ref:fig:p-glue}}). Each pyramid adds only its $5$ slanted edges, because its base edges are edges of the prism already. The total is $15+5+5=25$.
+
+{{fig:p-glue}}`
     },
     "p-slice": {
       kind: "practice", slug: "1990-ajhsme-18", answer: "C", prompt: "Enter the letter of your choice.",
@@ -789,7 +801,9 @@ The largest sum is $62+51+51=164$, choice (C).`
       q: String.raw`A paper cup has the shape of a cone with its tip down. Water fills it up to half of its height. What fraction of the cup's volume is water?`,
       choices: [String.raw`$\frac12$, because the water reaches half of the height`, String.raw`$\frac14$, because the surface of the water has half the radius`, String.raw`$\frac18$, because the water is a copy of the whole cone with lengths half as large`, String.raw`It depends on the angle at the tip`],
       answer: "C",
-      solution: String.raw`The water is a cone similar to the cup, with scale $k=\frac12$. By the {{ref:thm-scale}} its volume is $k^3=\frac18$ of the cup, choice (C). The angle does not matter. The fraction $\frac14$ is the ratio of the areas of the two circles.`
+      solution: String.raw`The water is a cone similar to the cup, with scale $k=\frac12$ ({{ref:fig:c-scale}}). By the {{ref:thm-scale}} its volume is $k^3=\frac18$ of the cup, choice (C). The angle does not matter. The fraction $\frac14$ is the ratio of the areas of the two circles.
+
+{{fig:c-scale}}`
     },
     "ex-pyr": {
       kind: "example",
@@ -845,27 +859,39 @@ The melted ice cream has the volume $\frac34\cdot\frac43\pi r^3=\pi r^3$. The co
     },
     "p-bowl": {
       kind: "practice", slug: "2017-mbmt-lower-geometry-5", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`The can holds $\pi\cdot9\cdot16=144\pi$. The bowl is half a ball: $\frac23\pi r^3=144\pi$, so $r^3=216$ and $r=6$.`
+      solution: String.raw`The can holds $\pi\cdot9\cdot16=144\pi$ ({{ref:fig:p-bowl}}). The bowl is half a ball: $\frac23\pi r^3=144\pi$, so $r^3=216$ and $r=6$.
+
+{{fig:p-bowl}}`
     },
     "p-pour": {
       kind: "practice", slug: "2021-spring-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The cone holds $\frac13\pi\cdot144\cdot18=864\pi$. The cylinder has the base area $576\pi$. So the height of the water is $\frac{864}{576}=1.5$, choice (A).`
+      solution: String.raw`The cone holds $\frac13\pi\cdot144\cdot18=864\pi$ ({{ref:fig:p-pour}}). The cylinder has the base area $576\pi$. So the height of the water is $\frac{864}{576}=1.5$, choice (A).
+
+{{fig:p-pour}}`
     },
     "p-half": {
       kind: "practice", slug: "1954-ahsme-27", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac13\pi r^2h=\frac12\cdot\frac43\pi r^3$ gives $h=2r$. The ratio is $\frac21$, choice (D).`
+      solution: String.raw`$\frac13\pi r^2h=\frac12\cdot\frac43\pi r^3$ gives $h=2r$ ({{ref:fig:p-half}}). The ratio is $\frac21$, choice (D).
+
+{{fig:p-half}}`
     },
     "p-amc98": {
       kind: "practice", slug: "1998-ahsme-18", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The common height is $2r$. Then $A=\frac23\pi r^3$, $M=2\pi r^3$ and $C=\frac43\pi r^3$. So $A+C=M$, which is $A-M+C=0$, choice (A).`
+      solution: String.raw`The common height is $2r$ ({{ref:fig:p-amc98}}). Then $A=\frac23\pi r^3$, $M=2\pi r^3$ and $C=\frac43\pi r^3$. So $A+C=M$, which is $A-M+C=0$, choice (A).
+
+{{fig:p-amc98}}`
     },
     "p-cor6": {
       kind: "practice", slug: "1999-hmmt-february-geometry-3", answer: "36", prompt: "Enter a number.",
-      solution: String.raw`Take one of the faces with the right angle as the base. It is a right triangle with legs $6$ and $6$ and area $18$. The third edge, of length $6$, is perpendicular to it and is the height. The volume is $\frac13\cdot18\cdot6=36$, one sixth of the cube.`
+      solution: String.raw`Take one of the faces with the right angle as the base ({{ref:fig:p-cor6}}). It is a right triangle with legs $6$ and $6$ and area $18$. The third edge, of length $6$, is perpendicular to it and is the height. The volume is $\frac13\cdot18\cdot6=36$, one sixth of the cube.
+
+{{fig:p-cor6}}`
     },
     "p-santa": {
       kind: "practice", slug: "2020-utah-state-math-contest-junior-20", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only the side of the cone is needed. The radius is $5$ and the height $12$, so the slant height is $13$. By {{ref:thm-cone}} the area is $\pi\cdot5\cdot13=65\pi\approx204$, choice (c).`
+      solution: String.raw`Only the side of the cone is needed ({{ref:fig:p-santa}}). The radius is $5$ and the height $12$, so the slant height is $13$. By {{ref:thm-cone}} the area is $\pi\cdot5\cdot13=65\pi\approx204$, choice (c).
+
+{{fig:p-santa}}`
     },
     "p-252": {
       kind: "practice", slug: "2001-amc-10-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -931,7 +957,9 @@ The two halves make one ball with the volume $\frac43\pi\cdot27=36\pi$. The cyli
     },
     "p-bees": {
       kind: "practice", slug: "2026-amc-10b-3", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`At each corner of the box, the region that a bee can reach is one eighth of a ball with radius $\frac12$. The shortest edge has length $1$, so two of these regions touch in one point at most and do not overlap. The eight of them make one full ball with the volume $\frac43\pi\cdot\frac18=\frac\pi6$. What is left is $6-\frac\pi6$, choice (C).`
+      solution: String.raw`At each corner of the box, the region that a bee can reach is one eighth of a ball with radius $\frac12$ ({{ref:fig:p-bees}}). The shortest edge has length $1$, so two of these regions touch in one point at most and do not overlap. The eight of them make one full ball with the volume $\frac43\pi\cdot\frac18=\frac\pi6$. What is left is $6-\frac\pi6$, choice (C).
+
+{{fig:p-bees}}`
     },
     "p-lehigh": {
       kind: "practice", slug: "2007-lehigh-math-contest-15", answer: "sqrt(6/pi)", prompt: "Enter an exact value.",
@@ -968,18 +996,22 @@ This is the analog in space of the formula for the area of a triangle in Section
       q: String.raw`A box has the edges $3$, $4$ and $12$. A student calculates the space diagonal as $\sqrt{(\sqrt{3^2+4^2})^2+12^2}=13$. Why is the angle between the face diagonal of length $5$ and the edge of length $12$ a right angle?`,
       choices: [String.raw`Because $5$, $12$, $13$ is a Pythagorean triple`, String.raw`Because the edge of length $12$ is perpendicular to the whole face, so also to every line in it through its foot`, String.raw`Because all angles in a box are right angles`, String.raw`It is not right, and the result is only an approximation`],
       answer: "B",
-      solution: String.raw`The edge is perpendicular to the face with the sides $3$ and $4$, so it is perpendicular to every line of this face through the common corner, and the face diagonal is one of them. That is choice (B).
+      solution: String.raw`The edge is perpendicular to the face with the sides $3$ and $4$, so it is perpendicular to every line of this face through the common corner, and the face diagonal is one of them ({{ref:fig:c-diag}}). That is choice (B).
 
-Choice (A) turns the argument around: we know the $13$ only after using the right angle. And (C) is false, because many angles in a box are not right, such as the one between two face diagonals.`
+Choice (A) turns the argument around: we know the $13$ only after using the right angle. And (C) is false, because many angles in a box are not right, such as the one between two face diagonals.
+
+{{fig:c-diag}}`
     },
     "ex-140": {
       kind: "example", slug: "1996-ahsme-23",
       title: "Edges, diagonal and surface",
-      solution: String.raw`Let the edges be $a$, $b$, $c$. Each length occurs four times among the twelve edges, so $a+b+c=35$. The farthest corner is at the other end of the space diagonal, so $a^2+b^2+c^2=21^2=441$.
+      solution: String.raw`Let the edges be $a$, $b$, $c$ ({{ref:fig:ex-140}}). Each length occurs four times among the twelve edges, so $a+b+c=35$. The farthest corner is at the other end of the space diagonal, so $a^2+b^2+c^2=21^2=441$.
 
 We want the surface area $2(ab+bc+ca)$, and we do not need the edges for that. Square the sum:
 $$(a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca).$$
-So the surface area is $35^2-21^2=1225-441=784$, choice (B).`
+So the surface area is $35^2-21^2=1225-441=784$, choice (B).
+
+{{fig:ex-140}}`
     },
     "ex-nest": {
       kind: "example", slug: "2007-amc-10a-21",
@@ -1078,7 +1110,9 @@ The sum of all three is $308$, so $a^2+b^2+c^2=154$. Then $c^2=90$, $a^2=54$, $b
     },
     "p-far": {
       kind: "practice", slug: "1987-aime-2", answer: "137", prompt: "Enter a number.",
-      solution: String.raw`The differences of the coordinates of the centers are $14$, $18$ and $21$. So the centers are $\sqrt{196+324+441}=\sqrt{961}=31$ apart. The two farthest points are on the line through the centers, on the outer sides. The distance is $19+31+87=137$. No two points can be farther apart, by the triangle inequality.`
+      solution: String.raw`The differences of the coordinates of the centers are $14$, $18$ and $21$ ({{ref:fig:p-far}}). So the centers are $\sqrt{196+324+441}=\sqrt{961}=31$ apart. The two farthest points are on the line through the centers, on the outer sides. The distance is $19+31+87=137$. No two points can be farther apart, by the triangle inequality.
+
+{{fig:p-far}}`
     },
     "p-angles": {
       kind: "practice", slug: "2008-hmmt-february-geometry-1", answer: "5", prompt: "Enter a number.",
@@ -1108,7 +1142,9 @@ This distance is the sum of the two radii. So the radius is $10\sqrt3-10\approx7
     },
     "p-27": {
       kind: "practice", slug: "2008-pumac-division-b-geometry-4", answer: "sqrt(3)-1/2", prompt: "Enter an exact value.",
-      solution: String.raw`The cube has edge $3$. The centers of the eight spheres are $\frac12$ away from the faces, so they are the corners of a cube with edge $2$. Its center is $\sqrt3$ away from its corners. The smallest sphere that touches all eight has its center there and touches them from outside. Its radius is $\sqrt3-\frac12$.`
+      solution: String.raw`The cube has edge $3$ ({{ref:fig:p-27}}). The centers of the eight spheres are $\frac12$ away from the faces, so they are the corners of a cube with edge $2$. Its center is $\sqrt3$ away from its corners. The smallest sphere that touches all eight has its center there and touches them from outside. Its radius is $\sqrt3-\frac12$.
+
+{{fig:p-27}}`
     },
     "p-beesfly": {
       kind: "practice", slug: "2013-amc-12b-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1218,13 +1254,15 @@ So $60-10r=12r$ and $r=\frac{60}{22}=\frac{30}{11}$, choice (B).`
     },
     "p-planes": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sort the planes by the kind of section.
+      solution: String.raw`Sort the planes by the kind of section ({{ref:fig:p-planes}}).
 
 - The $6$ faces.
 - Planes through two opposite parallel edges, which cut the cube in a rectangle. The $12$ edges form $6$ such pairs.
 - Planes through the three neighbors of a corner, which cut off this corner. There are $8$.
 
-Three vertices of a cube form one of the triangles $1,1,\sqrt2$ (in a face), $1,\sqrt2,\sqrt3$ (in a diagonal rectangle) or $\sqrt2,\sqrt2,\sqrt2$ (a corner cut). So these are all: $6+6+8=20$, choice (d).`
+Three vertices of a cube form one of the triangles $1,1,\sqrt2$ (in a face), $1,\sqrt2,\sqrt3$ (in a diagonal rectangle) or $\sqrt2,\sqrt2,\sqrt2$ (a corner cut). So these are all: $6+6+8=20$, choice (d).
+
+{{fig:p-planes}}`
     },
     "p-tank": {
       kind: "practice", slug: "1955-ahsme-36", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1285,9 +1323,11 @@ $AD$ is perpendicular to the plane of $A$, $B$, $C$, so it is perpendicular to t
     },
     "p-dist3": {
       kind: "practice", slug: "2019-chmmc-individual-1", answer: "sqrt(3)/3", prompt: "Enter an exact value.",
-      solution: String.raw`Calculate the volume of the small corner piece in two ways. Its three edges at the vertex have length $1$ and are perpendicular, so its volume is $\frac13\cdot\frac12\cdot1=\frac16$.
+      solution: String.raw`Calculate the volume of the small corner piece in two ways ({{ref:fig:p-dist3}}). Its three edges at the vertex have length $1$ and are perpendicular, so its volume is $\frac13\cdot\frac12\cdot1=\frac16$.
 
-The other face is an equilateral triangle with side $\sqrt2$ and area $\frac{\sqrt3}4\cdot2=\frac{\sqrt3}2$. If $d$ is the distance we want, the volume is $\frac13\cdot\frac{\sqrt3}2\cdot d$. So $d=\frac1{\sqrt3}=\frac{\sqrt3}3$.`
+The other face is an equilateral triangle with side $\sqrt2$ and area $\frac{\sqrt3}4\cdot2=\frac{\sqrt3}2$. If $d$ is the distance we want, the volume is $\frac13\cdot\frac{\sqrt3}2\cdot d$. So $d=\frac1{\sqrt3}=\frac{\sqrt3}3$.
+
+{{fig:p-dist3}}`
     },
     "p-octmn": {
       kind: "practice", slug: "2019-columbus-state-tournament-35", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1381,7 +1421,9 @@ The circle between the cylinder and the cone is inside and does not count. The t
     },
     "p-cats": {
       kind: "practice", slug: "2019-amc-8-9", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Alex's cans have half the radius, so a quarter of the base area, and twice the height. The ratio is $\frac14\cdot2=\frac12$, choice (B).`
+      solution: String.raw`Alex's cans have half the radius, so a quarter of the base area, and twice the height ({{ref:fig:p-cats}}). The ratio is $\frac14\cdot2=\frac12$, choice (B).
+
+{{fig:p-cats}}`
     },
     "p-sv": {
       kind: "practice", slug: "2018-bmt-geometry-1", answer: "216", prompt: "Enter a number.",
@@ -1399,11 +1441,15 @@ The $5$ cancels. This happens for every cube, because $S^3$ and $V^2$ are both m
     },
     "p-yule": {
       kind: "practice", slug: "2020-bmt-geometry-1", answer: "100", prompt: "Enter a number.",
-      solution: String.raw`For $9$ slices we need $8$ cuts. Each cut makes two new circles with radius $\frac52$ and area $\frac{25}4\pi$. The increase is $16\cdot\frac{25}4\pi=100\pi$, so $a=100$. The height does not matter.`
+      solution: String.raw`For $9$ slices we need $8$ cuts ({{ref:fig:p-yule}}). Each cut makes two new circles with radius $\frac52$ and area $\frac{25}4\pi$. The increase is $16\cdot\frac{25}4\pi=100\pi$, so $a=100$. The height does not matter.
+
+{{fig:p-yule}}`
     },
     "p-kiss": {
       kind: "practice", slug: "2019-smt-general-6", answer: "14pi/3", prompt: "Enter an exact value.",
-      solution: String.raw`The kiss has the volume $\frac13\pi\cdot4\cdot4=\frac{16\pi}3$. The bite is a similar cone with half the height, so it is $\frac18$ of this. What remains is $\frac78\cdot\frac{16\pi}3=\frac{14\pi}3$.`
+      solution: String.raw`The kiss has the volume $\frac13\pi\cdot4\cdot4=\frac{16\pi}3$ ({{ref:fig:p-kiss}}). The bite is a similar cone with half the height, so it is $\frac18$ of this. What remains is $\frac78\cdot\frac{16\pi}3=\frac{14\pi}3$.
+
+{{fig:p-kiss}}`
     },
     "p-lamp": {
       kind: "practice", slug: "2018-mbmt-upper-geometry-4", answer: "441pi", prompt: "Enter an exact value.",
@@ -1429,7 +1475,9 @@ In a regular tetrahedron with edge $1$, the foot of the height is the center of 
     },
     "p-drain": {
       kind: "practice", slug: "1998-hmmt-february-geometry-4", answer: "1/pi", prompt: "Enter an exact value.",
-      solution: String.raw`In one second, $100\cdot100\cdot1=10000$ cm³ of water leave the cube. In the cylinder this is a layer over the area $\pi\cdot100^2=10000\pi$ cm². So the level rises by $\frac1\pi$ cm each second.`
+      solution: String.raw`In one second, $100\cdot100\cdot1=10000$ cm³ of water leave the cube ({{ref:fig:p-drain}}). In the cylinder this is a layer over the area $\pi\cdot100^2=10000\pi$ cm². So the level rises by $\frac1\pi$ cm each second.
+
+{{fig:p-drain}}`
     },
     "p-23": {
       kind: "practice", slug: "1960-ahsme-23", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1466,9 +1514,11 @@ The centroid divides a median in the ratio $2:1$, so $AE=\frac23AM$ and $AF=\fra
     },
     "p-oct27": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-39", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Put the center at the origin. Let the large octahedron have its vertices on the axes at distance $3$ from the center. The face with the vertices $(3,0,0)$, $(0,3,0)$, $(0,0,3)$ has the center $(1,1,1)$, the average of the three. So the cube has its corners at $(\pm1,\pm1,\pm1)$.
+      solution: String.raw`Put the center at the origin ({{ref:fig:p-oct27}}). Let the large octahedron have its vertices on the axes at distance $3$ from the center. The face with the vertices $(3,0,0)$, $(0,3,0)$, $(0,0,3)$ has the center $(1,1,1)$, the average of the three. So the cube has its corners at $(\pm1,\pm1,\pm1)$.
 
-The centers of the faces of this cube are on the axes at distance $1$. So the scale from the small to the large octahedron is $3$, and the volumes have the ratio $27$, choice (e).`
+The centers of the faces of this cube are on the axes at distance $1$. So the scale from the small to the large octahedron is $3$, and the volumes have the ratio $27$, choice (e).
+
+{{fig:p-oct27}}`
     },
     "p-mmaths": {
       kind: "practice", slug: "2014-mmaths-individual-9", answer: "sqrt(2)/81", prompt: "Enter an exact value.",
@@ -1479,7 +1529,9 @@ The centers of the faces of this cube are on the axes at distance $1$. So the sc
       q: String.raw`You unfold two faces of a box, and the straight segment between two points leaves the net and comes back in. What does that tell you?`,
       choices: [String.raw`The segment is still the shortest path on the box.`, String.raw`The shortest path has to go along an edge of the box.`, String.raw`This segment is not a path on the box. Other nets, or a path that bends at a corner, must be compared.`, String.raw`The two points cannot be joined on the surface.`],
       answer: "C",
-      solution: String.raw`Outside of the net there is no surface, so the ant cannot follow the segment. Its length is only a lower bound for paths over these two faces. We must look at other faces, choice (C).`
+      solution: String.raw`Outside of the net there is no surface, so the ant cannot follow the segment ({{ref:fig:c-net}}). Its length is only a lower bound for paths over these two faces. We must look at other faces, choice (C).
+
+{{fig:c-net}}`
     },
     "ex-345": {
       kind: "example",
@@ -1634,7 +1686,9 @@ The five points are evenly placed, so the whole sector has $5\cdot60^\circ=300^\
       q: String.raw`Four unit cubes are glued together with whole faces. Can the surface area be different for different shapes?`,
       choices: [String.raw`Yes. A row of four has three contacts, and a $2\times2$ block has four, so the block has a smaller surface.`, String.raw`No. Four cubes always have $24$ faces, minus the same number.`, String.raw`No. The volume is the same, so the surface is the same.`, String.raw`Yes, but only if there is a hole.`],
       answer: "A",
-      solution: String.raw`By the {{ref:thm-expose}} the surface is $24-2G$. In a row, $G=3$ and the surface is $18$. In a $2\times2$ block, $G=4$ and the surface is $16$. So the answer is (A). The volume alone does not determine the surface.`
+      solution: String.raw`By the {{ref:thm-expose}} the surface is $24-2G$ ({{ref:fig:c-stack}}). In a row, $G=3$ and the surface is $18$. In a $2\times2$ block, $G=4$ and the surface is $16$. So the answer is (A). The volume alone does not determine the surface.
+
+{{fig:c-stack}}`
     },
     "ex-sculpt": {
       kind: "example", slug: "1989-ajhsme-23",
@@ -1664,11 +1718,13 @@ So one more cube is necessary, and $4$ are enough, as {{ref:fig:views03}} shows.
     "ex-red": {
       kind: "example", slug: "2005-amc-10a-11",
       title: "A quarter of all faces",
-      solution: String.raw`Count faces, not cubes. The $n^3$ unit cubes have $6n^3$ faces. The red ones are the outside of the large cube, $6n^2$. So the red part is
+      solution: String.raw`Count faces, not cubes ({{ref:fig:ex-red}}). The $n^3$ unit cubes have $6n^3$ faces. The red ones are the outside of the large cube, $6n^2$. So the red part is
 $$\frac{6n^2}{6n^3}=\frac1n=\frac14,$$
 and $n=4$, choice (B).
 
-It was not necessary to know how many cubes have one, two or three red faces.`
+It was not necessary to know how many cubes have one, two or three red faces.
+
+{{fig:ex-red}}`
     },
     "p-row": {
       kind: "practice", slug: "2019-pascal-contest-10", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1706,7 +1762,9 @@ The increase is $\frac4{24}\approx16.7\%$, closest to $17$, choice (C).`
     },
     "p-663": {
       kind: "practice", slug: "2012-pascal-contest-18", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take away one layer on every side. A $4\times4\times1$ block is left, with $16$ cubes, choice (A).`
+      solution: String.raw`Take away one layer on every side ({{ref:fig:p-663}}). A $4\times4\times1$ block is left, with $16$ cubes, choice (A).
+
+{{fig:p-663}}`
     },
     "p-1000": {
       kind: "practice", slug: "1973-ahsme-2", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1723,7 +1781,9 @@ The total is $20$, choice (D).`
     },
     "p-n20": {
       kind: "practice", slug: "1985-ahsme-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By {{ref:thm-paint}}, $6(n-2)^2=(n-2)^3$. Since $n>2$, we may divide: $n-2=6$ and $n=8$, choice (D).`
+      solution: String.raw`By {{ref:thm-paint}}, $6(n-2)^2=(n-2)^3$ ({{ref:fig:p-n20}}). Since $n>2$, we may divide: $n-2=6$ and $n=8$, choice (D).
+
+{{fig:p-n20}}`
     },
     "p-roll": {
       kind: "practice", slug: "2016-mmaths-individual-3", answer: "1/5", prompt: "Enter a fraction.",
@@ -1731,15 +1791,21 @@ The total is $20$, choice (D).`
     },
     "p-oranges": {
       kind: "practice", slug: "2004-amc-10a-7", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each layer is one shorter in both directions: $5\cdot8+4\cdot7+3\cdot6+2\cdot5+1\cdot4=40+28+18+10+4=100$, choice (C).`
+      solution: String.raw`Each layer is one shorter in both directions: $5\cdot8+4\cdot7+3\cdot6+2\cdot5+1\cdot4=40+28+18+10+4=100$, choice (C) ({{ref:fig:p-oranges}}).
+
+{{fig:p-oranges}}`
     },
     "p-white": {
       kind: "practice", slug: "2014-amc-8-19", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Hide white cubes where they show least. One is in the center and shows nothing. The other five go to the centers of faces and show one square inch each. The surface is $54$, so the fraction is $\frac5{54}$, choice (A).`
+      solution: String.raw`Hide white cubes where they show least ({{ref:fig:p-white}}). One is in the center and shows nothing. The other five go to the centers of faces and show one square inch each. The surface is $54$, so the fraction is $\frac5{54}$, choice (A).
+
+{{fig:p-white}}`
     },
     "p-red10": {
       kind: "practice", slug: "2024-pascal-contest-22", answer: "12", prompt: "Enter a number.",
-      solution: String.raw`The center cube shows no face, the $6$ cubes in the middle of the faces show one, the $12$ cubes on the edges show two, and the $8$ corners show three. Put red cubes first in the center and in the middle of the faces: $7$ cubes with $6$ red faces. The other $3$ go to edges and show $2$ each. The smallest red area is $6+6=12$.`
+      solution: String.raw`The center cube shows no face, the $6$ cubes in the middle of the faces show one, the $12$ cubes on the edges show two, and the $8$ corners show three ({{ref:fig:p-red10}}). Put red cubes first in the center and in the middle of the faces: $7$ cubes with $6$ red faces. The other $3$ go to edges and show $2$ each. The smallest red area is $6+6=12$.
+
+{{fig:p-red10}}`
     },
     "p-ring": {
       kind: "practice", slug: "2003-amc-8-13", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1753,11 +1819,15 @@ So the answer is $6$, choice (B).`
     },
     "p-dice": {
       kind: "practice", slug: "2002-amc-10a-18", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A corner cube shows three faces that meet at a corner. No two of them are opposite, so the smallest sum is $1+2+3=6$. An edge cube shows two neighboring faces, at least $1+2=3$. The cube in the middle of a face shows at least $1$. All this can be done at the same time. The sum is $8\cdot6+12\cdot3+6\cdot1=48+36+6=90$, choice (D).`
+      solution: String.raw`A corner cube shows three faces that meet at a corner ({{ref:fig:p-dice}}). No two of them are opposite, so the smallest sum is $1+2+3=6$. An edge cube shows two neighboring faces, at least $1+2=3$. The cube in the middle of a face shows at least $1$. All this can be done at the same time. The sum is $8\cdot6+12\cdot3+6\cdot1=48+36+6=90$, choice (D).
+
+{{fig:p-dice}}`
     },
     "p-towerc": {
       kind: "practice", slug: "2020-amc-10a-10", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The edges are $1,2,\ldots,7$. The sides have the area $4(1+4+9+16+25+36+49)=4\cdot140=560$. The faces that look up have, seen from above, together the area of the largest square, $49$. The bottom has $49$, too. The total is $658$, choice (B).`
+      solution: String.raw`The edges are $1,2,\ldots,7$ ({{ref:fig:p-towerc}}). The sides have the area $4(1+4+9+16+25+36+49)=4\cdot140=560$. The faces that look up have, seen from above, together the area of the largest square, $49$. The bottom has $49$, too. The total is $658$, choice (B).
+
+{{fig:p-towerc}}`
     },
     "p-long": {
       kind: "practice", slug: "2009-amc-8-25", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1781,9 +1851,11 @@ The total is $144+48=192$, choice (E).`
     },
     "p-see": {
       kind: "practice", slug: "1990-ahsme-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From one point we can see at most three faces of the cube, and these three meet at a corner. They have $3\cdot121=363$ squares. But cubes on the three common edges are seen twice: subtract $3\cdot11=33$. The corner cube was counted three times and subtracted three times, so add $1$. This gives $331$, choice (D).
+      solution: String.raw`From one point we can see at most three faces of the cube, and these three meet at a corner ({{ref:fig:p-see}}). They have $3\cdot121=363$ squares. But cubes on the three common edges are seen twice: subtract $3\cdot11=33$. The corner cube was counted three times and subtracted three times, so add $1$. This gives $331$, choice (D).
 
-Check it in another way: the cubes that are not seen form a cube with edge $10$, and $1331-1000=331$.`
+Check it in another way: the cubes that are not seen form a cube with edge $10$, and $1331-1000=331$.
+
+{{fig:p-see}}`
     },
     "r-diag": {
       kind: "practice", slug: "1997-ajhsme-17", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1799,7 +1871,9 @@ Check it in another way: the cubes that are not seen form a cube with edge $10$,
     },
     "r-green": {
       kind: "practice", slug: "2012-amc-8-21", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each face gets $\frac{300}6=50$ square feet of green. The face has $100$, so the white square has $50$, choice (D).`
+      solution: String.raw`Each face gets $\frac{300}6=50$ square feet of green ({{ref:fig:r-green}}). The face has $100$, so the white square has $50$, choice (D).
+
+{{fig:r-green}}`
     },
     "r-arch": {
       kind: "practice", slug: "2012-columbus-state-tournament-31", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1813,7 +1887,9 @@ Check it in another way: the cubes that are not seen form a cube with edge $10$,
       kind: "practice", slug: "2023-bmmt-individual-10", answer: "9", prompt: "Enter a number.",
       solution: String.raw`Two thirds of the hemisphere fill the cone:
 $$\tfrac23\cdot\tfrac23\pi r^3=\tfrac13\pi r^2\cdot12.$$
-So $\frac49r=4$ and $r=9$.`
+So $\frac49r=4$ and $r=9$ ({{ref:fig:r-iris}}).
+
+{{fig:r-iris}}`
     },
     "r-path": {
       kind: "practice", answer: "sqrt(61)", prompt: "Enter an exact value.",
@@ -1845,9 +1921,11 @@ This gives $2r^2-40r+150=0$, so $r^2-20r+75=(r-5)(r-15)=0$. The radius is $5$ or
     },
     "r-42": {
       kind: "practice", slug: "2019-amc-12b-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Two edges determine a plane if they meet or are parallel. Count the pairs that do neither. For a given edge, $4$ of the other edges meet it, two at each end, and $3$ are parallel to it. The remaining $11-7=4$ are neither.
+      solution: String.raw`Two edges determine a plane if they meet or are parallel ({{ref:fig:r-42}}). Count the pairs that do neither. For a given edge, $4$ of the other edges meet it, two at each end, and $3$ are parallel to it. The remaining $11-7=4$ are neither.
 
-So there are $\frac{12\cdot7}2=42$ pairs that determine a plane, choice (D).`
+So there are $\frac{12\cdot7}2=42$ pairs that determine a plane, choice (D).
+
+{{fig:r-42}}`
     },
     "r-84": {
       kind: "practice", slug: "2013-amc-10a-14", answer: "D", prompt: "Enter the letter of your choice.",

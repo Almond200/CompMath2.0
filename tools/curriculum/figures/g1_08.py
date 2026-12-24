@@ -147,4 +147,125 @@ assert len(cs) == 12 and close(sum(c[0] for c in cs), 36)
 f = Fig("twelve", "The segment AB with its midpoint M and the twelve points C that make a 30-60-90 triangle with it", "A half-turn around $M$ maps the twelve points to themselves.", (-6.5, 12.5, -5.2, 7.2), width=330); f.seg(A, B, "key"); f.point(A, "A", at=60); f.point(B, "B", at=-120); f.point(M, "M", at=-10); [f.dot(c, 2.8) for c in cs]; keep(f)
 f = plane("dil16", "Two circles with centers A(2,2), A'(5,6) and the images of the origin", "$\\overrightarrow{AO}$ is stretched by $\\frac32$.", (-1.2, 8.8, -1.2, 9.6), 330, g=.5); f.circle((2, 2), 2); f.circle((5, 6), 3); f.seg((2, 2), O, "key"); f.seg((5, 6), (2, 3), "key"); f.seg(O, (2, 3), "aux"); f.point((2, 2), "A", at=20); f.point((5, 6), "A′", at=20); f.point((2, 3), "O′", at=100); f.point(O, "O", at=215); keep(f)
 f = plane("amc7", "Line y = x/3 + 1 across a square of side 2 and the vertical line x = a", "The lower region is a trapezoid.", (-.4, 2.7, -.4, 2.6), 220, g=.2); a = math.sqrt(17) - 3; shade(f, O, (a, 0), (a, 1 + a / 3), (0, 1)); polygon(f, [O, (2, 0), (2, 2), (0, 2)]); f.seg((0, 1), (2, 5 / 3), "key"); f.seg((a, 0), (a, 2), "key2"); f.tag((a, 0), "a", at=-90); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def cn(p): f = lambda v: ("%g" % v).replace("-", "−"); return "(%s, %s)" % (f(p[0]), f(p[1]))
+def co(Z, *k): return {n: cn(Z[n]) for n in k}
+Z = {"O": O, "E": (30.0, 0.0), "H": (30.0, 40.0)}
+keep(draw("c-open", "The way 30 steps east and 40 steps north with the straight line back to the oak", "East and north make a right angle.", Z, given="OEH", key="OH", right="E:OH", lens="OE=30; EH=40; OH=50", names={"O": "oak", "E": "", "H": "hole"}, at={"O": 220, "H": 80}))
+Z = {"A": (2.0, -3.0), "M": (5.0, 1.0), "B": (8.0, 5.0), "p": (5.0, -3.0), "q": (8.0, 1.0)}
+keep(draw("c-dist", "The points (2, -3), M = (5, 1) and B = (8, 5) with equal steps 3 right and 4 up", "The same step twice.", Z, key="AB", aux="ApM MqB", lens="Ap=3; pM=4; Mq=3; qB=4", names=co(Z, "A", "M", "B"), hide="p q", at={"A": 200, "M": 130, "B": 90}))
+Z = {"O": O, "S": (4.0, 6.0), "T": (8.0, 12.0), "F": (2.0, 3.0)}
+keep(draw("p-car", "The segment from the origin to (8, 12) with the first stop (4, 6) and the last stop (2, 3)", "First to $(4,6)$, then halfway back to $(2,3)$.", Z, given="OT", key2="SF", key="OF", axes=(-1, 9.5, -1, 13), names=co(Z, "S", "T", "F"), at={"S": -20, "T": 0, "F": -20, "O": 225}))
+Z = {"O": O, "P": (8.0, 0.0), "Q": (8.0, 15.0)}
+keep(draw("p-22", "The rabbit's way over (8, 0) and the terrapin's straight way to (8, 15)", "The rabbit runs along the legs and the terrapin along the hypotenuse.", Z, given="OPQ", key="OQ", right="P:OQ", lens="OP=8; PQ=15; OQ=17", names={"O": "", "P": "", "Q": ""}))
+Z = {"A": (1.0, 4.0), "B": (3.0, 6.0), "C": (7.0, 0.0), "M": (2.0, 5.0)}
+keep(draw("p-15", "The points (1, 4), (3, 6) and (7, 0) with the perpendicular bisector of the base", "$(7,0)$ is on the perpendicular bisector of the base.", Z, given="AB", key="AC BC", aux="CM", right="M:AC", ticks="CA CB", axes=(-1, 8.5, -1, 7), names={**co(Z, "A", "B", "C"), "M": ""}, at={"A": 200, "B": 60, "C": -60}))
+Z = {"P": (7.0, 0.0), "M": (4.2, 1.6), "Q": (1.4, 3.2)}; Z = {"T": (1.6, 1.6), "O": O, "M": (4.2, .8), "P": (6.8, 0.0), "e": (2.6, 2.6)}
+keep(draw("p-20", "A segment from the line y = x to the x-axis with its midpoint", "Not to scale. The midpoint is half as high as $(t,t)$.", Z, given="Oe", key="TP", ticks="TM MP", axes=(-.6, 7.8, -.5, 3), names={"T": "(t, t)", "M": "(2020, 11)", "P": "(a, 0)", "O": ""}, hide="e", at={"T": 160, "M": 60, "P": -90}))
+Z = {"A": O, "P": (4.0, 0.0), "Q": (30 / 7, 0.0), "B": (10.0, 0.0)}; Z["P"], Z["Q"] = (3.8, 0.0), (4.8, 0.0)
+keep(draw("p-61", "The segment AB with P at two fifths and Q at three sevenths of it", "Not to scale: $AP=\\frac25s$ and $AQ=\\frac37s$.", Z, given="AB", key="PQ", lens="PQ=2", at={k: -90 for k in "APQB"}))
+Z = {"A": (5.0, 2.0), "B": (2.0, 6.0), "C": (2.0, -2.0), "H": (2.0, 2.0)}
+keep(draw("p-inside", "The point (5, 2) with the two points of the line x = 2 at distance 5", "$k=6$ or $k=-2$.", Z, given="BC", key="AB", aux="AC AH", right="H:AB", axes=(-1, 7, -3, 7), lens="AB=5; HB=4", names={**co(Z, "A", "B", "C"), "H": ""}, at={"A": 0, "B": 90, "C": 200}))
+Z = {"A": (-3.0, -1.0), "B": (-1.0, 0.0), "C": (1.0, 2.0), "D": (1.0, 3.0), "P": (-.5, 1.0)}
+keep(draw("p-07", "The four points with their average (-1/2, 1)", "The best point is the average $P=\\left(-\\frac12,1\\right)$.", Z, key="PA PB PC PD", axes=(-4, 2.5, -2, 4), names=co(Z, "A", "B", "C", "D"), at={"A": -90, "B": -60, "C": 0, "D": 60, "P": 140}))
+Z = {"O": O, "A": (-1.0, 0.0), "B": (1.0, 0.0), "P": mul(deg(60), 1 / r2)}
+keep(draw("p-69", "The unit circle with a diameter and the inner circle of the points P", "Every point $P$ of the blue circle works.", Z, given="AB", key2="AP PB", circ=[("O", 1, g), ("O", 1 / r2, "key")], names={"O": ""}, at={"P": 90}))
+Z = {"O": O, "A": (4.0, 3.0), "B": (-3.0, 4.0), "p": (4.0, 0.0), "q": (-3.0, 0.0)}
+keep(draw("c-slope", "The steps 4 right and 3 up and 3 left and 4 up from one point", "A quarter turn swaps the two steps.", Z, key="OA", key2="OB", aux="OpA OqB", right="O:AB", lens="Op=4; pA=3; Oq!=3; qB=4", names={"O": "", "A": "", "B": ""}, hide="p q"))
+Z = {"P": (40.0, 30.0), "A": (25.0, 0.0), "B": (35.0, 0.0), "H": (40.0, 0.0)}
+keep(draw("ex-18", "The lines with slopes 2 and 6 from (40, 30) down to the x-axis", "$30$ down means $15$ to the left with slope $2$ and $5$ with slope $6$.", Z, given="AH", key="PA", key2="PB", aux="PH", right="H:AP", lens="AB=10; BH=5; PH=30", names={"P": "(40, 30)", "A": "", "B": "", "H": ""}, at={"P": 90}))
+Z = {"A": (0.0, -6.0), "B": (6.0, 12.0), "M": (3.0, 3.0)}
+keep(draw("p-52", "The line through (0, -6) and (6, 12) with the midpoint (3, 3)", "$(3,3)$ is the midpoint.", Z, key="AB", axes=(-1.5, 9, -7, 13), names=co(Z, "A", "B", "M"), at={"A": 0, "B": 0, "M": 0}))
+Z = {"C": (-6.0, -4.0), "B": (-4.0, 0.0), "A": (0.0, 8.0)}
+keep(draw("p-71", "The line through (0, 8) and (-4, 0) at height -4", "From $(-4,0)$ go $4$ down and $2$ to the left.", Z, key="CA", axes=(-7, 2, -5, 9.5), names={"A": "(0, 8)", "B": "(−4, 0)", "C": "(x, −4)"}, at={"A": 0, "B": 140, "C": -30}))
+Z = {"A": (-2.0, 1.0), "B": (4.0, 4.0), "C": (7.0, 5.5), "p": (4.0, 1.0), "q": (7.0, 4.0)}
+keep(draw("p-smt", "The line through (-2, 1) and (4, 4) continued to (7, y)", "$6$ right and $3$ up, then $3$ right and half as much up.", Z, key="AC", aux="ApB BqC", lens="Ap=6; pB=3; Bq=3", names={"A": "(−2, 1)", "B": "(4, 4)", "C": "(7, y)"}, hide="p q", at={"A": 160, "B": 120, "C": 90}))
+Z = {"P": (0.0, 4.0), "X": (1.9, -1.7), "a": (-2.0, -3.0), "b": (7.0, 0.0), "c": (2.2, -2.6)}; assert near(1.9 + 5.1 - 7, 0)
+keep(draw("p-68", "The line x - 3y - 7 = 0 and the perpendicular to it through (0, 4)", "Slope $\\frac13$ and slope $-3$.", Z, given="ab", key="Pc", right="X:Pb", axes=(-2.4, 7.6, -3.4, 5), names={"P": "(0, 4)", "X": ""}, hide="a b c", at={"P": 20}))
+Z = {"P": (1.0, 2.0), "a": (.5 - .2 / 4 - .0, 0.0), "b": (0.0, 1.75), "c": (1.4, 3.6), "d": (2.8, 2.45)}; Z["a"] = (.5, 0.0)
+keep(draw("p-06", "The two lines crossing at (1, 2)", "The lines cut the axes at $a$ and $b$.", Z, key="ac", key2="bd", axes=(-.5, 3.3, -.4, 4), names={"P": "(1, 2)", "a": "a", "b": "b"}, hide="c d", at={"P": -40, "a": -60, "b": 160}))
+Z = {"A": (0.0, 9.0), "B": (0.0, 12.0), "C": (2.0, 8.0), "A′": (6.0, 6.0), "B′": (4.0, 4.0), "e": (7.4, 7.4), "O": O}
+keep(draw("p-04", "The points A, B, C with A' and B' on the line y = x", "$A'=(6,6)$ and $B'=(4,4)$.", Z, given="Oe", key="A-A′", key2="B-B′", axes=(-1, 8.5, -1, 13), hide="e O", at={"A": 200, "B": 160, "C": 50, "A′": 60, "B′": -20}))
+Z = {"P": (15 / 8, 15 / 8), "Q": (-7.5, 7.5), "a": (-9.0, 8.4), "b": (6.4, -.84), "c": (-1.4, -1.4), "d": (4.0, 4.0), "e": (1.4, -1.4), "f": (-8.8, 8.8)}
+keep(draw("p-60", "The line 3x + 5y = 15 crossing y = x and y = -x", "One crossing in quadrant I and one in quadrant II.", Z, key="ab", aux="cd ef", axes=(-9.4, 7, -1.8, 9), hide="a b c d e f", names={"P": "", "Q": ""}))
+Z = {"P": (-1.0, 2.0)}; ln = {}
+for i, (a, d) in enumerate(((1, 1), (2, -3), (3, -2), (1, 0))):
+    a_, b_, c_ = a, a + d, a + 2 * d; u = unit((-b_, a_)); assert near(-a_ + 2 * b_, c_); Z["u%d" % i], Z["v%d" % i] = add(Z["P"], mul(u, 2.6)), add(Z["P"], mul(u, -2.6))
+keep(draw("p-19", "Several lines ax + by = c with a, b, c in arithmetic progression through one point", "Four of the lines. All of them pass through $(-1,2)$.", Z, key=" ".join("u%d-v%d" % (i, i) for i in range(4)), axes=(-4, 2.5, -1, 5), hide=" ".join(k for k in Z if k != "P"), names={"P": "(−1, 2)"}, at={"P": 100}))
+q = 5 ** .5; Z = {"A": O, "B": (q, 2 * q), "C": (3 * q, 3 * q), "D": (2 * q, q)}
+keep(draw("p-rh", "The rhombus ABCD with sides of slope 1/2 and 2 from the origin", "$C=B+D$, on the line $y=x$.", Z, key="ABCDA", aux="AC", axes=(-1, 8, -1, 8), lens="AB=5; AD=5"))
+Z = {"P": O, "Q": (4.0, 3.0), "H": (4.0, 0.0)}
+keep(draw("p-74", "Two points of a line with slope m and the horizontal and vertical steps between them", "$|a-c|$ to the right and $m$ times as much up.", Z, given="PHQ", key="PQ", right="H:PQ", names={"P": "(a, b)", "Q": "(c, d)", "H": ""}, at={"P": 200, "Q": 60}))
+F = [(1.0, .6), (3.0, .6), (1.0, 2.0)]; Z = {}
+for n, (a, b) in zip("pqr", ((1, 1), (1, -1), (-1, -1))): Z.update({n + str(i): (a * x, b * y) for i, (x, y) in enumerate(F)})
+keep(draw("c-motion", "A triangle, its reflection in the x-axis and the reflection of that in the y-axis", "The first triangle and the last one are related by a half-turn about the origin.", Z, given="p0-p1-p2-p0", aux="q0-q1-q2-q0", key="r0-r1-r2-r0", axes=(-3.8, 3.8, -2.8, 2.8), hide=" ".join(Z)))
+Z = {"A": (1.0, 2.0), "B": (5.0, 3.0), "C": (4.0, 7.0), "D": (0.0, 6.0), "E": (6.0, -1.0), "F": (2.0, -2.0)}
+keep(draw("ex-rot", "The segment from (1, 2) to (5, 3) with the squares on both sides", "Two squares have the side $AB$.", Z, given="AB", key="BCDA", key2="BEFA", axes=(-1.5, 7.5, -3, 8), names={k: cn(Z[k]) for k in "CDEF"}, at={"A": 200, "B": 0, "C": 80, "D": 160, "E": -20, "F": -100}))
+Z = {"P": (0.0, 1.2), "Q": (0.0, -1.2), "a": (-2.4, 0.0), "b": (2.4, 0.0), "M": O}
+keep(draw("p-12", "The point (1000, 2012) reflected in the line y = 2000", "$12$ above the line and $12$ below it.", Z, given="ab", key="PQ", right="M:Pb", lens="MP=12; MQ=12", names={"P": "(1000, 2012)", "Q": "(1000, 1988)", "M": ""}, hide="a b", at={"P": 90, "Q": -90}, tags=[((2.4, 0.0), "y = 2000", 90)]))
+Z = {"P": (4.0, 8.0), "Q": (8.0, 4.0), "e": (9.0, 9.0), "O": O, "M": (6.0, 6.0), "f": (4.8, 9.6)}
+keep(draw("p-bmt2", "The point (4, 8) on y = 2x and its reflection (8, 4) in y = x", "The reflection in $y=x$ swaps the coordinates.", Z, given="Oe Of", key="PQ", right="M:PO", axes=(-1, 10, -1, 10), names={**co(Z, "P", "Q"), "M": "", "O": ""}, hide="e f", at={"P": 160, "Q": 0}))
+Z = {"O": O, "P": (5.0, 3.0), "Q": (-3.0, 5.0)}
+keep(draw("p-turn", "The point (5, 3) turned a quarter turn about the origin to (-3, 5)", "A quarter turn counterclockwise.", Z, key="OP", key2="OQ", right="O:PQ", axes=(-4.5, 6, -1, 6), names=co(Z, "P", "Q"), at={"P": 0, "Q": 160, "O": 225}))
+Z = {"A": (1.0, 0.0), "B": (3.0, 0.0), "C": (5.0, 12.0), "D": (3.0, 12.0), "M": (3.0, 6.0), "P": (0.0, 1.0), "e": (4.6, 1 + 5 / 3 * 4.6)}
+keep(draw("p-half", "The parallelogram with the line from (0, 1) through its center (3, 6)", "The line goes through the center $(3,6)$.", Z, given="ABCDA", key="Pe", aux="AC", axes=(-3, 9, -1, 13.5), names={"P": "(0, 1)", "M": "", **{k: "" for k in "ABCD"}}, hide="e", at={"P": -40}))
+Z = {"O": O, "P": (3.0, 1.2), "Q": (1.2, 3.0), "R": (-1.2, 3.0), "e": (3.4, 3.4)}
+keep(draw("p-two", "The point (x, y) reflected in y = x to (y, x) and then in the y-axis to (-y, x)", "Two reflections make a quarter turn.", Z, given="Oe", key="OP OR", aux="PQR", right="O:PR", axes=(-3, 5, -.8, 4), names={"P": "(x, y)", "Q": "(y, x)", "R": "(−y, x)", "O": ""}, hide="e", at={"P": -20, "Q": 80, "R": 120}))
+Z = {"A": (3.0, 2.0), "B": (3.0, -2.0), "C": (-3.0, -2.0), "D": (-3.0, 0.0)}
+keep(draw("p-01", "The trapezoid with vertices (3, 2), (3, -2), (-3, -2) and (-3, 0)", "$AB$ and $CD$ are parallel, $6$ apart.", Z, key="ABCDA", axes=(-4, 4.5, -3, 3), lens="AB=4; CD=2; BC=6"))
+Z = {"O": O, "A": (6.0, 6.0), "B": (-6.0, 6.0), "a": (-7.4, 6.0), "b": (7.4, 6.0), "H": (0.0, 6.0)}
+keep(draw("p-95", "The triangle bounded by y = x, y = -x and y = 6", "The base is $12$ and the height is $6$.", Z, given="ab", key="OABO", fill="OAB", axes=(-8, 8, -1, 7.6), names={"A": "(6, 6)", "B": "(−6, 6)", "O": "", "H": ""}, hide="a b H", at={"A": 80, "B": 100}))
+Z = {"O": O, "A": (4.0, 0.0), "B": (0.0, 3.0)}
+keep(draw("p-89", "The triangle of the axes and the line ax + by = 6 with intercepts 6/a and 6/b", "The legs are $OA=\\frac6a$ and $OB=\\frac6b$.", Z, key="AB", given="OA OB", fill="OAB", axes=(-.8, 5.2, -.8, 4), at={"O": 225, "A": -90, "B": 180}))
+Z = {"A": (2.0, 3.0), "B": (2.0, 6.0), "C": (4.0, 3.0), "p": (6.0, 0.0), "q": (.8, 7.8), "a": (2.0, -.6), "b": (2.0, 8.0), "c": (-.6, 3.0), "d": (6.6, 3.0)}
+keep(draw("p-umd6", "The lines x = 2, y = 3 and 2y + 3x = 18 with the right triangle between them", "The right triangle has legs $3$ and $2$.", Z, given="ab cd qp", key="ABCA", fill="ABC", axes=(-1, 7.4, -1, 8.6), lens="AB=3; AC=2", hide="a b c d p q", at={"A": 225, "B": 30, "C": 40}))
+Z = {"A": (0.0, 1.0), "B": (0.0, 10.0), "C": (3.0, 4.0), "H": (0.0, 4.0)}
+keep(draw("p-umd5", "The triangle between the y-axis, y = x + 1 and 2x + y = 10", "The base on the $y$-axis is $9$ and the height is $3$.", Z, key="ABCA", aux="CH", fill="ABC", axes=(-1, 5, -1, 11.5), lens="HC=3", names={**co(Z, "A", "B", "C"), "H": ""}, at={"A": 180, "B": 180, "C": 0}))
+Z = {"A": (1.0, 0.0), "B": (4.0, 0.0), "C": (4.0, 4 / 3), "D": (1.0, 10 / 3), "e": (0.0, 4.0), "f": (5.0, 2 / 3)}
+keep(draw("p-67", "The trapezoid between the x-axis, x = 1, x = 4 and the line y = mx + 4", "The vertical sides are $m+4$ and $4m+4$, $3$ apart.", Z, given="ef", key="ABCDA", fill="ABCD", axes=(-.6, 5.6, -.8, 4.8), names={"A": "1", "B": "4", "C": "", "D": ""}, hide="e f", at={"A": -90, "B": -90}))
+Z = {"O": O, "A": (-4.0, 0.0), "B": (0.0, 2.6), "e": (1.4, 2.6 + 1.4 * .65)}
+keep(draw("p-64", "The line through (-a, 0) cutting a right triangle from the second quadrant", "The legs are $a$ and $h$.", Z, key="Ae", given="OA OB", fill="OAB", axes=(-5, 2.4, -.8, 4), lens="OB!=h", names={"A": "(−a, 0)", "B": "", "O": ""}, hide="e", at={"A": -90}))
+Z = {"a": (1.0, 1.0), "b": (-1.0, 1.0), "c": (-1.0, -1.0), "d": (1.0, -1.0), "p": (1.0, 0.0), "q": (0.0, 1.0), "r": (-1.0, 0.0), "t": (0.0, -1.0)}
+keep(draw("c-place", "The square with vertices (1, 1), (-1, 1), (-1, -1), (1, -1) centered at the origin", "The center at the origin, and the axes through the midpoints.", Z, given="abcda", axes=(-1.7, 1.7, -1.7, 1.7), names={**{k: "" for k in "pqrt"}, "a": "(1, 1)", "b": "(−1, 1)", "c": "(−1, −1)", "d": "(1, −1)"}))
+Z = {"p%d%d" % (x, y): (float(x), y / 3) for x in range(5) for y in range(x * x + 1)}
+keep(draw("p-57", "The 35 lattice points between the x-axis, x = 4 and y = x squared", "The $y$-axis is squeezed. The columns have $1$, $2$, $5$, $10$ and $17$ points.", Z, given="p40-p416", curves=[(graph(lambda x: x * x / 3, 0, 4), "key")], axes=(-.5, 5, -.4, 6), names={k: "" for k in Z}))
+def lat(Z, V):
+    """Adds the lattice points on the boundary (b) and inside (i) of the polygon with these vertices."""
+    n = len(V); mx, my = int(max(p[0] for p in V)), int(max(p[1] for p in V)); B = I = 0
+    for x in range(mx + 1):
+        for y in range(my + 1):
+            cs = [(V[(i + 1) % n][0] - V[i][0]) * (y - V[i][1]) - (V[(i + 1) % n][1] - V[i][1]) * (x - V[i][0]) for i in range(n)]
+            if min(cs) > 0: Z["i%d_%d" % (x, y)] = (float(x), float(y)); I += 1
+            elif min(cs) == 0: Z["b%d_%d" % (x, y)] = (float(x), float(y)); B += 1
+    return B, I
+V = [O, (12.0, 0.0), (4.0, 8.0)]; Z = dict(zip("PQR", V)); B, I = lat(Z, V); assert (B, I) == (24, 37); Zi = {k: p for k, p in Z.items() if k[0] != "b"}; Zb = {k: p for k, p in Z.items() if k[0] != "i"}
+keep(draw("p-poly", "The lattice triangle with vertices (0, 0), (12, 0) and (4, 8) and the points on its boundary", "$12+8+4=24$ steps around the triangle.", Zb, key="PQRP", names={**{k: "" for k in Zb}, "P": "(0, 0)", "Q": "(12, 0)", "R": "(4, 8)"}, at={"P": 225, "Q": -45, "R": 90}))
+keep(draw("p-pickin", "The lattice triangle with vertices (0, 0), (12, 0) and (4, 8) and the 37 points inside", "The $37$ lattice points inside.", Zi, key="PQRP", names={**{k: "" for k in Zi}, "P": "(0, 0)", "Q": "(12, 0)", "R": "(4, 8)"}, at={"P": 225, "Q": -45, "R": 90}))
+Z = {"A": (1.0, 1.0), "B": (7.0, 2.0), "C": (6.0, 6.0), "D": (2.0, 5.0)}; assert near(polyarea([Z[k] for k in "ABCD"]), 20)
+keep(draw("p-shoe", "The quadrilateral with vertices (1, 1), (7, 2), (6, 6) and (2, 5)", "The vertices in order around the quadrilateral.", Z, key="ABCDA", fill="ABCD", axes=(-.8, 8.4, -.8, 7.2), names=co(Z, "A", "B", "C", "D"), at={"A": -90, "B": -40, "C": 50, "D": 130}))
+Z = {"A": (19.0, 0.0), "B": (0.0, -23.75), "p": (15.0, -5.0), "q": (11.0, -10.0), "r": (7.0, -15.0), "t": (3.0, -20.0), "O": O}
+keep(draw("p-col36", "The segment from A = (19, 0) to B on the y-axis with its five lattice points", "The lattice points are $4$ steps apart in $x$: $19,15,11,7,3$.", Z, key="AB", axes=(-2, 22, -25.5, 2), names={**{k: "" for k in "pqrt"}, "A": "A", "O": ""}, hide="O", at={"A": 90, "B": 180}))
+Z = {"A": O, "B": (6.0, 0.0), "C": (6.0, 3.6), "D": (0.0, 3.6), "M": (3.0, 1.8)}; n = perp(sub(Z["C"], O)); Z["E"], Z["F"] = meet(Z["M"], add(Z["M"], n), O, Z["B"]), meet(Z["M"], add(Z["M"], n), Z["D"], Z["C"])
+keep(draw("c-fold", "The rectangle ABCD with the crease EF through the midpoint of AC", "The crease is perpendicular to $AC$ at the center.", Z, given="ABCDA", key="EF", aux="AC", right="M:CF", ticks="AM MC", names={"M": "", "E": "", "F": ""}))
+Z = {"O": O, "e": (3.4, 3.4), "a": (4.0, 0.0), "b": (4.0, 4.0), "c": (0.0, 4.0)}
+keep(draw("p-square", "The sheet with its crease on the line y = x", "The crease halves the right angle.", Z, given="OabcO", key="Ob", ang="O:ab=45°", names={"O": ""}, hide="e a b c", rad=36))
+Z = {"A": (-1.0, 2.0), "B": (5.0, 10.0), "H": (5.0, 2.0)}
+keep(draw("r-01", "The segment from (-1, 2) to (5, 10) with its steps 6 and 8", "$6$ to the right and $8$ up.", Z, given="AHB", key="AB", right="H:AB", circ=[(mid(Z["A"], Z["B"]), 5, "aux")], lens="AH=6; HB=8; AB=10", names={"H": ""}, at={"A": 200, "B": 50}))
+Z = {"O": O, "P": (4.0, 3.0), "Q": (3.0, 4.0), "R": (3.0, -4.0), "e": (4.6, 4.6)}
+keep(draw("r-101", "The point (4, 3) reflected in y = x to (3, 4) and then in the x-axis to (3, -4)", "Together a quarter turn clockwise.", Z, given="Oe", key="OP OR", aux="PQR", right="O:PR", axes=(-1, 6, -5, 5.4), names={**co(Z, "P", "Q", "R"), "O": ""}, hide="e", at={"P": 0, "Q": 100, "R": -30}))
+Z = {"H": O, "K": (6.0, 0.0), "B": (0.0, 1.4), "C": (6.0, 4.2), "M": (3.0, 2.8), "N": (3.0, 0.0)}
+keep(draw("r-mid", "B and C above H and K with the midpoint M of BC", "$M$ is above the midpoint of $HK$.", Z, given="HK BC BH CK", key="MH MK", aux="MN", right="H:BK K:CH N:MK", ticks="BM MC", names={"N": ""}, at={"H": -90, "K": -90, "M": 100}))
+Z = {"O": O, "A": (5.0, 1.0), "P": (10.0, 10.0)}
+keep(draw("r-24", "The triangle with vertices (0, 0), (5, 1) and (10, 10)", "The third vertex is on the line $y=x$.", Z, key="OAPO", fill="OAP", axes=(-1, 11.5, -1, 11.5), names={"A": "(5, 1)", "P": "(p, p)"}, at={"A": -20, "P": 100, "O": 225}))
+Z = {"A": (2.0, 1.0), "C": (8.0, 9.0), "B": (9.0, 2.0), "D": (1.0, 8.0), "M": (5.0, 5.0)}
+keep(draw("r-dia", "The square with opposite vertices (2, 1) and (8, 9)", "The diagonals have length $10$ and meet at $(5,5)$.", Z, given="ABCDA", key="AC", aux="BD", right="M:CD", axes=(-1, 11, -1, 11), names={**co(Z, "A", "B", "C", "D"), "M": ""}, at={"A": 230, "B": -30, "C": 60, "D": 140}))
+fo = lambda v, L: (lambda m: m if m <= L else 2 * L - m)(v % (2 * L)); ts = sorted({48 * i for i in range(22)} | {126 * i for i in range(9)}); pts = [(fo(t, 126), fo(t, 48)) for t in ts]; assert pts[-1][0] in (0, 126) and pts[-1][1] in (0, 48)
+Z = {"a": O, "b": (126.0, 0.0), "c": (126.0, 48.0), "d": (0.0, 48.0), "S": O, "T": (float(pts[-1][0]), float(pts[-1][1]))}
+keep(draw("ch-laser", "The whole path of the laser beam in the 126 by 48 box", "The beam crosses the box until it reaches the corner $T$.", Z, given="abcda", curves=[([(float(x), float(y)) for x, y in pts], "key")], lens="ab=126; bc=48", hide="a b c d", at={"S": 225}))
+a = 1.7; L4 = lambda e, f: ((e * 2 * a + f * a * a) / (1 + a * a), a * (e * 2 * a + f * a * a) / (1 + a * a) - f * a); Z = dict(zip("PQRT", (L4(1, 1), L4(1, -1), L4(-1, -1), L4(-1, 1)))); assert near(Z["P"][0] + a * Z["P"][1], 2 * a) and near(polyarea([Z[k] for k in "PQRT"]), 8 * a * a / (1 + a * a))
+keep(draw("ch-rect", "The rectangle bounded by the two pairs of parallel lines, centered at the origin", "Drawn for $a=1.7$. The origin is the center.", Z, key="PQRTP", fill="PQRT", axes=(-3.4, 3.4, -3, 3), right="P:QT", names={k: "" for k in "PQRT"}))
+# ---- end of the figure pass ----
 done()

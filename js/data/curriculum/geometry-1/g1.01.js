@@ -319,11 +319,15 @@ This is {{ref:ex-line}} again with turning in place of sliding: add when the pie
     },
     "p-turn": {
       kind: "practice", slug: "1987-ajhsme-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A right angle is a quarter of a full turn whatever unit is used, so it is $500\div4=125$ clerts, choice (C). The number $90$ in choice (A) belongs to a full circle of $360$ parts.`
+      solution: String.raw`A right angle is a quarter of a full turn whatever unit is used, so it is $500\div4=125$ clerts, choice (C) ({{ref:fig:p-turn}}). The number $90$ in choice (A) belongs to a full circle of $360$ parts.
+
+{{fig:p-turn}}`
     },
     "p-supp": {
       kind: "practice", slug: "2017-mbmt-upper-geometry-1", answer: "125", prompt: "Enter a number of degrees.",
-      solution: String.raw`Work from the inside of the phrase outward. The complement of $35^\circ$ is $55^\circ$, and the supplement of that is $180^\circ-55^\circ=125^\circ$. The result is always $90^\circ$ more than the angle you started from: $180^\circ-(90^\circ-X)=90^\circ+X$.`
+      solution: String.raw`Work from the inside of the phrase outward ({{ref:fig:p-supp}}). The complement of $35^\circ$ is $55^\circ$, and the supplement of that is $180^\circ-55^\circ=125^\circ$. The result is always $90^\circ$ more than the angle you started from: $180^\circ-(90^\circ-X)=90^\circ+X$.
+
+{{fig:p-supp}}`
     },
     "p-protractor": {
       kind: "practice", slug: "1988-ajhsme-5", answer: "C", prompt: "Enter the letter of your choice.",
@@ -335,13 +339,17 @@ This is {{ref:ex-line}} again with turning in place of sliding: add when the pie
     },
     "p-ratio": {
       kind: "practice", slug: "2023-fermat-contest-10", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $AB=1$. Then $AC=5$, and since $B$ lies between $A$ and $C$, $BC=5-1=4$. From $BC:CD=2:1$ we get $CD=2$. So $AB:CD=1:2$, choice (B). The order of the points on the line is what tells us to subtract.`
+      solution: String.raw`Let $AB=1$ ({{ref:fig:p-ratio}}). Then $AC=5$, and since $B$ lies between $A$ and $C$, $BC=5-1=4$. From $BC:CD=2:1$ we get $CD=2$. So $AB:CD=1:2$, choice (B). The order of the points on the line is what tells us to subtract.
+
+{{fig:p-ratio}}`
     },
     "p-four": {
       kind: "practice", slug: "2026-mbmt-upper-geometry-1", answer: "22", prompt: "Enter a number.",
-      solution: String.raw`Put $C$ at $0$ on a number line. Then $B$ is at $4$ or $-4$. Flipping the line if necessary, take $B$ at $4$. Now $A$ is at $6$ or $-6$, and $D$, which is $12$ from $B$, is at $16$ or $-8$. The largest distance uses the two far ends: $A$ at $-6$ and $D$ at $16$, so $AD=22$.
+      solution: String.raw`Put $C$ at $0$ on a number line ({{ref:fig:p-four}}). Then $B$ is at $4$ or $-4$. Flipping the line if necessary, take $B$ at $4$. Now $A$ is at $6$ or $-6$, and $D$, which is $12$ from $B$, is at $16$ or $-8$. The largest distance uses the two far ends: $A$ at $-6$ and $D$ at $16$, so $AD=22$.
 
-The four possible values are $10$, $22$, $14$ and $2$. The greedy guess "all in a row, $6+4+12$" gives $22$ too, but writing down positions shows that nothing bigger was missed.`
+The four possible values are $10$, $22$, $14$ and $2$. The greedy guess "all in a row, $6+4+12$" gives $22$ too, but writing down positions shows that nothing bigger was missed.
+
+{{fig:p-four}}`
     },
     "p-three": {
       kind: "practice", slug: "2020-pascal-contest-9", answer: "C", prompt: "Enter the letter of your choice.",
@@ -687,9 +695,11 @@ In triangle $FXH$: $\angle FHX=180^\circ-107^\circ=73^\circ$, so $\angle FXH=180
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that if the bisectors of two angles of a triangle were perpendicular to each other, the third angle would be $0^\circ$, and conclude that two angle bisectors of a triangle are never perpendicular.`,
-      solution: String.raw`Let the bisectors of $\angle A$ and $\angle B$ meet at $I$. In triangle $AIB$ the angles at $A$ and $B$ are $\frac12\angle A$ and $\frac12\angle B$. If $\angle AIB=90^\circ$, the angle sum gives $\frac12\angle A+\frac12\angle B=90^\circ$, so $\angle A+\angle B=180^\circ$ and $\angle C=0^\circ$. A triangle has no angle of $0^\circ$, so this cannot happen. The bisectors are never perpendicular.
+      solution: String.raw`Let the bisectors of $\angle A$ and $\angle B$ meet at $I$ ({{ref:fig:r-proof}}). In triangle $AIB$ the angles at $A$ and $B$ are $\frac12\angle A$ and $\frac12\angle B$. If $\angle AIB=90^\circ$, the angle sum gives $\frac12\angle A+\frac12\angle B=90^\circ$, so $\angle A+\angle B=180^\circ$ and $\angle C=0^\circ$. A triangle has no angle of $0^\circ$, so this cannot happen. The bisectors are never perpendicular.
 
-Compare {{ref:ex-coint}}: there the two sides that would have met at $C$ are parallel, they never meet, and the bisectors are perpendicular.`
+Compare {{ref:ex-coint}}: there the two sides that would have met at $C$ are parallel, they never meet, and the bisectors are perpendicular.
+
+{{fig:r-proof}}`
     },
     "ch-ahsme61": {
       kind: "practice", slug: "1961-ahsme-8", answer: "B", prompt: "Enter the letter of your choice.",

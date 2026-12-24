@@ -268,4 +268,143 @@ f = F("half4", "A cube with edge 4 cut by the plane through the edge AB and the 
 for i in range(4): s3(f, q[i], q[i - 1], "key")
 for n, z, d in (("A", V["A"], 200), ("B", V["B"], -45), ("R", R, 0), ("T", T, 150)): p3(f, z, n, d)
 assert close(d3(V["B"], R), 2 * r5); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    """Corners p000.. of an a by b by c box (x right, y back, z up), projected; the hidden corner is p010."""
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+def bs(n=""): w = lambda s_: " ".join("-".join(n + p for p in q.split("-")) for q in s_.split()); return w("000-100-101-001-000 100-110-111-101 111-011-001"), w("000-010-110 010-011")
+hd = lambda Z: " ".join(k for k in Z)
+vis, inv = bs()
+Z = {"A": O, "p": (1.0, 0.0), "q": (2.0, 0.0), "B": (2.0, 1.0), "r": (1.0, 1.0), "t": (0.0, 1.0)}
+keep(draw("c-open", "Two neighboring faces of the cube unfolded into a 1 by 2 rectangle with the straight way from A to B", "Two faces unfolded. The straight way from $A$ to $B$ is $\\sqrt5$.", Z, given="AqBtA", aux="pr", key="AB", lens="Aq=2; qB=1", hide="p q r t"))
+Z = {}; sq = []; tg = []
+for n, (x, y) in {"1": (0, 0), "2": (1, 0), "3": (2, 0), "4": (3, 0), "5": (1, 1), "6": (2, -1)}.items():
+    for m_, (dx, dy) in zip("abcd", ((0, 0), (1, 0), (1, 1), (0, 1))): Z[m_ + n] = (float(x + dx), float(y + dy))
+    sq.append("a%s-b%s-c%s-d%s-a%s" % ((n,) * 5)); tg.append((n, (x + .5, y + .5)))
+for n, p in tg: Z["n" + n] = p
+keep(draw("c-parts", "The net with the squares 1 to 4 in a strip, 5 above 2 and 6 below 3", "The strip becomes the walls, $5$ the lid and $6$ the floor.", Z, given=" ".join(sq), fill="-".join(k + "5" for k in "abcd") + " " + "-".join(k + "6" for k in "abcd"), names={"n" + n: n for n, _ in tg}, nodot=" ".join("n" + n for n, _ in tg), at={"n" + n: 0 for n, _ in tg}, hide=" ".join(k for k in Z if k[0] != "n")))
+Z = bx(4.0, 6.0, 12.0)
+keep(draw("p-xyz", "A box with edges X, Y and Z", "$XY=24$, $XZ=48$ and $YZ=72$.", Z, given=vis, aux=inv, lens="000-100=X; 100-110=Y; 000-001=Z", hide=hd(Z)))
+Z = {**bx(15.0, 10.0, 8.0)}; k_ = []
+for i, (x, y, z) in enumerate(((12, 0, 5), (0, 0, 5), (12, 0, 0), (0, 0, 0))):
+    n = "abcd"[i]; Z.update(bx(3.0, 3.0, 3.0, x, y, z, n))
+    k_.append("%s000-%s100-%s101-%s001-%s000" % ((n,) * 5))
+k_ += ["a100-a110-a111-a101", "a111-a011-a001", "b001-b011-b111-b101", "c100-c110-c111-c101"]
+keep(draw("p-corner", "The 15 by 10 by 8 box with cubes of edge 3 marked at its corners", "Four of the eight corner cubes. Every edge is longer than two of them.", Z, given=vis, key=" ".join(k_), lens="000-100=15; 100-110=10; 000-001!=8", hide=hd(Z)))
+Z = {**bx(30.0, 20.0, 10.0), **bx(28.0, 18.0, 9.0, 1.0, 1.0, 1.0, "i")}
+keep(draw("p-lid", "The open box with walls 1 cm thick", "The space inside starts $1$ cm from each wall and from the bottom.", Z, given=vis, key="i001-i101-i111-i011-i001", aux="i001-i000-i100-i101 i000-i010-i110-i100 i010-i011 i110-i111", lens="000-100!=30; 100-110=20; 000-001=10", hide=hd(Z)))
+def ring(n, r, z, a0, nm, k=.32): return {"%s%d" % (nm, i): (r * math.cos(math.radians(a0 + 360 * i / n)), z + k * r * math.sin(math.radians(a0 + 360 * i / n))) for i in range(n)}
+Z = {**ring(5, 2, 0.0, -110, "a"), **ring(5, 2, 2.4, -110, "b"), "S": (0.0, 4.6), "T": (0.0, -2.2)}
+fr = sorted(range(5), key=lambda i: Z["a%d" % i][1])[:4]; bk = [i for i in range(5) if i not in fr]; e_ = lambda s_, i: "%s%d-%s%d" % (s_, i, s_, (i + 1) % 5); fe = [i for i in range(5) if i in fr and (i + 1) % 5 in fr]
+keep(draw("p-glue", "A pentagonal prism with a pentagonal pyramid glued to the top and to the bottom", "$15$ edges of the prism and $5$ new ones on each pyramid.", Z, given=" ".join(["a%d-b%d" % (i, i) for i in fr] + [e_(q, i) for q in "ab" for i in fe]), aux=" ".join(["a%d-b%d" % (i, i) for i in bk] + [e_(q, i) for q in "ab" for i in range(5) if i not in fe] + ["S-b%d T-a%d" % (i, i) for i in bk]), key=" ".join("S-b%d T-a%d" % (i, i) for i in fr), hide=hd(Z)))
+def ell(c, r, k=.28): return arcp(O, 1, 180, 360), arcp(O, 1, 0, 180)
+def el(c, r, k=.28): f = lambda a, b: [(c[0] + r * math.cos(math.radians(t)), c[1] + k * r * math.sin(math.radians(t))) for t in range(a, b + 1, 5)]; return f(180, 360), f(0, 180)
+def full(c, r, role, k=.28): a, b = el(c, r, k); return [(a, role), (b, role)]
+def half(c, r, role, k=.28): a, b = el(c, r, k); return [(a, role), (b, "aux")]
+Z = {"T": O, "L": (-2.0, 5.0), "R": (2.0, 5.0), "l": (-1.0, 2.5), "r": (1.0, 2.5)}
+keep(draw("c-scale", "A conical cup with its tip down, filled with water up to half its height", "The water is a cone half as large as the cup.", Z, given="LTR", curves=full((0.0, 5.0), 2, g) + half((0.0, 2.5), 1, "key"), key="lTr", hide=hd(Z)))
+Z = {"a": (-3.0, 16.0), "b": (-3.0, 0.0), "c": (3.0, 0.0), "d": (3.0, 16.0), "e": (8.0, 6.0), "f": (20.0, 6.0), "m": (14.0, 6.0), "o": O}
+keep(draw("p-bowl", "The soup can of radius 3 and height 16 and the hemispherical bowl", "The bowl holds as much as the can.", Z, given="ab cd", key="mf", curves=full((0.0, 16.0), 3, g) + half(O, 3, g) + full((14.0, 6.0), 6, "key") + [(arcp((14.0, 6.0), 6, 180, 360), "key")], aux="oc", lens="cd!=16; oc=3; mf=r", names={"m": "", "o": ""}, hide="a b c d e f"))
+Z = {"T": (0.0, 0.0), "L": (-12.0, 18.0), "R": (12.0, 18.0), "M": (0.0, 18.0), "a": (20.0, 18.0), "b": (20.0, 0.0), "c": (68.0, 0.0), "d": (68.0, 18.0), "N": (44.0, 0.0), "u": (20.0, 1.5), "v": (68.0, 1.5)}
+keep(draw("p-pour", "The full cone with radius 12 and height 18 and the cylinder with radius 24", "The water fills the wide cylinder only $1.5$ high.", Z, given="LTR ab cd", aux="MT Nc", curves=full((0.0, 18.0), 12, "key", .2) + full((44.0, 18.0), 24, g, .2) + half((44.0, 0.0), 24, g, .2) + full((44.0, 1.5), 24, "key", .2), lens="MR=12; MT!=18; Nc=24", names={"M": "", "N": ""}, hide="T L R a b c d u v", key="MR"))
+Z = {"A": (0.0, 2.0), "L": (-1.0, 0.0), "R": (1.0, 0.0), "O": O}
+keep(draw("p-half", "A cone over the equator of a sphere with height 2r", "The cone has the sphere's radius and the height $2r$.", Z, given="LAR", key="OA", circ=[("O", 1, g)], curves=half(O, 1, "key2"), lens="OA=2r; OR=r", names={"L": "", "R": "", "A": "", "O": ""}))
+Z = {"A": (-1.0, 0.0), "B": (1.0, 0.0), "C": (1.0, 2.0), "D": (-1.0, 2.0), "T": (0.0, 2.0), "O": (0.0, 1.0)}
+keep(draw("p-amc98", "A cylinder with an inscribed cone and sphere of the same radius and height", "The cone, the sphere and the cylinder with height $2r$, seen from the side.", Z, given="ABCDA", key="ATB", circ=[("O", 1, "key2")], lens="BC=2r", names={"O": "", "T": ""}, hide="A B C D"))
+Z = bx(6.0, 6.0, 6.0)
+keep(draw("p-cor6", "The corner of a cube with edge 6 cut off by the plane through the three neighbors", "The base is half a face, and the height is $6$.", Z, given=vis, aux=inv, key="001-100-110-001", key2="", fill="001-100-110", lens="000-100=6; 000-001=6", hide=hd(Z)))
+Z = {"A": (0.0, 12.0), "L": (-5.0, 0.0), "R": (5.0, 0.0), "O": O}
+keep(draw("p-santa", "The cone with radius 5, height 12 and slant height 13", "The slant height is the hypotenuse, $13$.", Z, given="LA", key="AR", aux="AOR", curves=half(O, 5, g, .22), right="O:AR", lens="OR=5; AO!=12; AR=13", names={k: "" for k in "ALRO"}))
+Z = {**bx(3.0, 2.0, 1.0)}; cv = []
+cv += [(arcp((3.0 * i, 1.0 * k), .5, *a), "key") for i, k, a in ((0, 0, (0, 90)), (1, 0, (90, 180)), (1, 1, (180, 270)), (0, 1, (270, 360)))]
+keep(draw("p-bees", "The 1 by 2 by 3 box with the regions near four of its corners on the front face", "On the front face, the regions of the bees touch and do not overlap.", Z, given=vis, aux=inv, curves=cv, lens="000-100=3; 100-110=2; 000-001=1", hide=hd(Z)))
+Z = bx(4.0, 3.0, 12.0)
+keep(draw("c-diag", "The box with edges 3, 4 and 12, the diagonal 5 of the bottom and the space diagonal", "The edge $12$ is perpendicular to the bottom, so also to the diagonal $5$.", Z, given=vis, aux=inv, key="000-111", key2="000-110", lens="000-100!=4; 100-110=3; 110-111=12", hide=hd(Z)))
+Z = bx(5.0, 7.0, 3.6)
+keep(draw("ex-140", "A box with edges a, b, c and its space diagonal 21", "Each edge length occurs four times. The space diagonal is $21$.", Z, given=vis, aux=inv, key="000-111", lens="000-100=a; 100-110=b; 000-001=c", hide=hd(Z)))
+Z = {"P": (-19.0, 0.0), "A": O, "B": (31.0, 0.0), "Q": (118.0, 0.0)}
+keep(draw("p-far", "The two spheres with centers 31 apart and the farthest points P and Q on the line of centers", "$PQ=19+31+87$. The small sphere is inside the large one.", Z, key="PQ", circ=[("A", 19, g), ("B", 87, g)], lens="AB=31; BQ=87", at={"P": 90, "Q": 0, "A": -110, "B": -80}))
+a_ = r2; Z = {"A": O, "B": (3 * r2, 0.0), "C": (3 * r2, 3.0), "D": (0.0, 3.0), "O": (1.5 * r2, 1.5)}
+for n, (sx, sz) in zip("pqrt", ((-1, -1), (1, -1), (1, 1), (-1, 1))): Z[n] = add(Z["O"], (sx * r2, sz * 1.0))
+R = math.sqrt(3) - .5; assert near(dist(Z["O"], Z["p"]), math.sqrt(3))
+keep(draw("p-27", "The section of the cube through two opposite edges with four corner spheres and the middle sphere", "The section through two opposite edges. The centers are $\\sqrt3$ apart.", Z, given="ABCDA", key="O-r", circ=[(n, .5, g) for n in "pqrt"] + [("O", R, "key")], lens="AB=3√2; BC=3; O-r=√3", names={k: "" for k in "Opqrt"}, hide="A B C D"))
+Z = {**bx(3.0, 3.0, 3.0), **bx(3.0, 3.0, 3.0, n="b", sh=(5.6, 0.0)), **bx(3.0, 3.0, 3.0, n="c", sh=(11.2, 0.0))}; w = [bs(), bs("b"), bs("c")]
+keep(draw("p-planes", "The three kinds of planes through at least three vertices of a cube", "A face, a rectangle through opposite edges and a triangle that cuts off a corner.", Z, given=" ".join(q[0] for q in w), aux=" ".join(q[1] for q in w), key="000-100-101-001-000 b000-b100-b111-b011-b000 c001-c100-c110-c001".replace("c001-c100-c110-c001", "c001-c100-c111-c001"), fill="000-100-101-001 b000-b100-b111-b011 c001-c100-c111", hide=hd(Z)))
+Z = bx(2.0, 2.0, 2.0); Z["V"] = Z["101"]; Z["P"], Z["Q"], Z["R"] = mid(Z["101"], Z["001"]), mid(Z["101"], Z["100"]), mid(Z["101"], Z["111"])
+keep(draw("p-dist3", "The cube with the midpoints P, Q, R of the three edges at the vertex V", "The corner piece $VPQR$ has three edges of length $1$ at $V$.", Z, given=vis, aux=inv, key="PQRP", fill="PQR", names={k: "" for k in "PQR"}, hide=" ".join(k for k in Z if len(k) > 1), at={"V": 40}))
+Z = {"a": (-3.0, 12.0), "b": (-3.0, 0.0), "c": (3.0, 0.0), "d": (3.0, 12.0), "e": (8.0, 6.0), "f": (8.0, 0.0), "h": (20.0, 0.0), "i": (20.0, 6.0)}
+keep(draw("p-cats", "Alex's can with diameter 6 and height 12 and Felicia's with diameter 12 and height 6", "Half the radius and twice the height.", Z, given="ab cd ef hi", curves=full((0.0, 12.0), 3, "key", .22) + half(O, 3, g, .22) + full((14.0, 6.0), 6, "key", .22) + half((14.0, 0.0), 6, g, .22), lens="ab=12; hi=6", hide=hd(Z)))
+Z = {}; cv = []; gv = []
+for i in range(4):
+    x = 3.4 * i; Z.update({"l%d" % i: (x, 2.5), "m%d" % i: (x, -2.5), "u%d" % i: (x + 1.6, 2.5), "v%d" % i: (x + 1.6, -2.5)}); gv.append("l%d-u%d m%d-v%d" % ((i,) * 4)); f_ = lambda a, b, X: [(X + .7 * math.cos(math.radians(t)), 2.5 * math.sin(math.radians(t))) for t in range(a, b + 1, 5)]
+    cv += [(f_(0, 360, x + 1.6), "key" if i < 3 else g), (f_(90, 270, x), "key" if i else g)]
+keep(draw("p-yule", "Four slices of the log lying apart, with the new circles at the cuts", "Each cut makes two new circles (blue).", Z, given=" ".join(gv), curves=cv, hide=hd(Z)))
+Z = {"A": (0.0, 4.0), "L": (-2.0, 0.0), "R": (2.0, 0.0), "l": (-1.0, 2.0), "r": (1.0, 2.0), "O": O, "M": (0.0, 2.0)}
+keep(draw("p-kiss", "The cone with height 4 and radius 2 with the top half of its height bitten off", "The bite is a cone half as large.", Z, given="Ll Rr", key2="lAr", aux="AO OR", curves=half(O, 2, g, .22) + full((0.0, 2.0), 1, "key", .22), lens="MO=2; AM=2; OR=2", names={"O": "", "M": ""}, hide="A L R l r"))
+Z = bx(100.0, 100.0, 100.0); Z.update({"a": (230.0, 100.0), "b": (230.0, 0.0), "c": (430.0, 0.0), "d": (430.0, 100.0), "N": (330.0, 0.0)})
+keep(draw("p-drain", "The cube with edge 100 and the cylinder with radius 100", "The same volume spread over a larger area.", Z, given=vis + " ab cd", aux=inv + " Nc", curves=full((330.0, 100.0), 100, g, .24) + half((330.0, 0.0), 100, g, .24), lens="000-100=100; Nc=100", names={"N": ""}, hide=" ".join(k for k in Z if k != "N")))
+Z = {k: cube(tuple(3.0 * t for t in p), .5, 28) for k, p in {"X": (1, 0, 0), "x": (-1, 0, 0), "Y": (0, 1, 0), "y": (0, -1, 0), "Z": (0, 0, 1), "z": (0, 0, -1)}.items()}
+Z.update(bx(2.0, 2.0, 2.0, -1.0, -1.0, -1.0, "c", f=lambda p: cube(p, .5, 28))); wv, wi = bs("c")
+Z.update({"s" + k: mul(Z[k], 1 / 3) for k in "XxYyZz"})
+oe = lambda n: (" ".join("%sy-%s%s" % (n, n, k) for k in "XZxz") + " " + "-".join(n + k for k in "XZxzX"), " ".join("%sY-%s%s" % (n, n, k) for k in "XZxz"))
+def octv(Z, n):
+    """Visible and hidden edges of the octahedron: the back vertex is hidden where its edges are inside the outline."""
+    return oe(n)
+keep(draw("p-oct27", "The cube with an octahedron inside it and a larger one around it", "The corners of the cube are the centers of the faces of the large octahedron.", Z, given=wv, aux=wi + " " + oe("")[1], key2=oe("")[0], key=oe("s")[0] + " " + oe("s")[1], hide=hd(Z)))
+Z = {"a": O, "b": (3.0, 0.0), "c": (3.0, 2.0), "d": (0.0, 2.0), "e": (3.0, 3.6), "f": (5.4, 3.6), "h": (5.4, 2.0), "P": (.5, 1.2), "Q": (4.9, 3.0)}
+Z["Q"] = (4.4, 3.3); x_ = meet(Z["P"], Z["Q"], Z["c"], Z["d"]); y_ = meet(Z["P"], Z["Q"], Z["c"], Z["e"]); assert x_[0] < 3 < y_[0] + 1e-6; Z["i"], Z["j"] = x_, y_
+keep(draw("c-net", "Two faces of a net with a straight segment PQ that leaves the net", "Between the two faces the segment is outside the net.", Z, given="abcda cefhc", key="Pi jQ", aux="ij", hide=" ".join(k for k in Z if k not in "PQ")))
+def cubes(L, n0="u", sh=O):
+    """Unit cubes of a set, drawn from the outside: only the visible faces, back to front."""
+    Z, e, fl = {}, set(), []; S = set(L)
+    def nm(p):
+        q = add(cube(p, .5, 32), sh); k = n0 + "%d_%d_%d" % p; Z[k] = q; return k
+    for x, y, z in L:
+        for d, c in (((1, 0, 0), ((1, 0, 0), (1, 1, 0), (1, 1, 1), (1, 0, 1))), ((0, -1, 0), ((0, 0, 0), (1, 0, 0), (1, 0, 1), (0, 0, 1))), ((0, 0, 1), ((0, 0, 1), (1, 0, 1), (1, 1, 1), (0, 1, 1)))):
+            if (x + d[0], y + d[1], z + d[2]) in S: continue
+            k = [nm((x + i, y + j, z + l)) for i, j, l in c]; fl.append("-".join(k)); e |= {tuple(sorted((k[i], k[(i + 1) % 4]))) for i in range(4)}
+    return Z, " ".join("%s-%s" % q for q in sorted(e)), fl
+Z1, e1, _ = cubes([(i, 0, 0) for i in range(4)]); Z2, e2, _ = cubes([(i, 0, k) for i in range(2) for k in range(2)], "v", (6.0, 0.0))
+keep(draw("c-stack", "Four unit cubes in a row and in a 2 by 2 block", "Three glued pairs and four glued pairs.", {**Z1, **Z2}, given=e1 + " " + e2, hide=hd({**Z1, **Z2})))
+Z, e, fl = cubes([(i, j, k) for i in range(4) for j in range(4) for k in range(4)])
+keep(draw("ex-red", "The cube cut into 4 by 4 by 4 unit cubes with its red outside", "Drawn for $n=4$. The outside is red, and all faces inside are bare.", Z, given=e, fill2=" ".join(fl), hide=hd(Z)))
+Z, e, fl = cubes([(i, j, k) for i in range(6) for j in range(6) for k in range(3)])
+keep(draw("p-663", "The 6 by 6 by 3 prism cut into unit cubes", "Under the painted layer a $4\\times4\\times1$ block is left.", Z, given=e, hide=hd(Z)))
+def clean(n, faces): Z, e, fl = cubes([(i, j, k) for i in range(n) for j in range(n) for k in range(n)]); return Z, e, fl
+Z, e, fl = clean(5, 0); f1 = [f for f in fl if all(1 <= v <= 4 for v in []) ]
+mid_ = []
+for f in fl:
+    c = [tuple(map(int, k[1:].split("_"))) for k in f.split("-")]; free = [i for i in range(3) if len({p[i] for p in c}) > 1]
+    if all(min(p[i] for p in c) >= 1 and max(p[i] for p in c) <= 4 for i in free): mid_.append(f)
+keep(draw("p-n20", "The cube with edge 5 with the squares of the one-face cubes marked", "Drawn for $n=5$: each face has $(n-2)^2$ cubes with one black face.", Z, given=e, fill=" ".join(mid_), hide=hd(Z))); assert len(mid_) == 27
+Z = {}; cs = []
+for k in range(5):
+    for i in range(5 - k):
+        for j in range(8 - k): cs.append((i + k / 2 + .5, j + k / 2 + .5, k))
+cir = [((j, i), .5, g) for i, j, k in cs if k == 0] + [((j, i), .5, "key") for i, j, k in cs if k == 1]
+keep(draw("p-oranges", "The first layer of 5 by 8 oranges and the second layer of 4 by 7 seen from above", "The second layer (blue) rests in the pockets of the first.", {"o": (0.5, 0.5)}, circ=cir, hide="o"))
+Z, e, fl = cubes([(i, j, k) for i in range(3) for j in range(3) for k in range(3)]); wh = ["-".join("u%d_%d_%d" % p for p in q) for q in (((1, 0, 1), (2, 0, 1), (2, 0, 2), (1, 0, 2)), ((3, 1, 1), (3, 2, 1), (3, 2, 2), (3, 1, 2)), ((1, 1, 3), (2, 1, 3), (2, 2, 3), (1, 2, 3)))]
+keep(draw("p-white", "The 3 by 3 by 3 cube with white cubes in the middle of its faces", "A cube in the middle of a face shows one square.", Z, given=e, fill=" ".join(wh), hide=hd(Z)))
+keep(draw("p-red10", "The 3 by 3 by 3 cube with the middle cubes of its faces marked", "In the middle of a face a cube shows one face, on an edge two and at a corner three.", Z, given=e, fill=" ".join(wh), hide=hd(Z)))
+co_ = ["-".join("u%d_%d_%d" % p for p in q) for q in (((2, 0, 2), (3, 0, 2), (3, 0, 3), (2, 0, 3)), ((3, 0, 2), (3, 1, 2), (3, 1, 3), (3, 0, 3)), ((2, 0, 3), (3, 0, 3), (3, 1, 3), (2, 1, 3)))]; ed_ = ["-".join("u%d_%d_%d" % p for p in q) for q in (((1, 0, 2), (2, 0, 2), (2, 0, 3), (1, 0, 3)), ((1, 0, 3), (2, 0, 3), (2, 1, 3), (1, 1, 3)))]
+keep(draw("p-dice", "The 3 by 3 by 3 cube of dice with a corner die and an edge die marked", "A corner die shows three faces and an edge die two.", Z, given=e, fill2=" ".join(co_), fill=" ".join(ed_), hide=hd(Z)))
+Z = {}; gv, av = [], []; z = 0.0
+for a in range(7, 0, -1):
+    n = "t%d" % a; Z.update(bx(float(a), float(a), float(a), 0.0, 0.0, z, n)); v_, i_ = bs(n); z += a
+    gv.append(v_)
+Z = {}; gv = []; z = 0.0
+for a in range(7, 0, -1): Z.update({"%s%d" % (q, a): p for q, p in zip("abcd", ((-a / 2, z), (a / 2, z), (a / 2, z + a), (-a / 2, z + a)))}); gv.append("a%d-b%d-c%d-d%d-a%d" % ((a,) * 5)); z += a
+keep(draw("p-towerc", "The tower of seven cubes with edges 7 down to 1, seen from the side", "The tower from the side. From above one sees a $7\\times7$ square.", Z, given=" ".join(gv), lens="a7-b7=7", hide=hd(Z)))
+Z, e, fl = cubes([(i, j, k) for i in range(11) for j in range(11) for k in range(11)])
+keep(draw("p-see", "The 11 by 11 by 11 cube with three faces in view", "Three faces in view. The cubes on the three common edges show more than one face.", Z, given=e, hide=hd(Z)))
+Z = {"a": O, "b": (10.0, 0.0), "c": (10.0, 10.0), "d": (0.0, 10.0)}; t = (10 - 5 * r2) / 2; Z.update({"p": (t, t), "q": (10 - t, t), "r": (10 - t, 10 - t), "t": (t, 10 - t)}); assert near(dist(Z["p"], Z["q"]) ** 2, 50)
+keep(draw("r-green", "A face with the white square centered on it and the border around it", "Each face has $100$ square feet, and the border takes $50$.", Z, given="abcda", key="pqrtp", lens="ab!=10", hide=hd(Z)))
+Z = {"T": (0.0, -12.0), "L": (-9.0, 0.0), "R": (9.0, 0.0), "M": O}
+keep(draw("r-iris", "The hemisphere of ice cream on the cone with height 12", "The cone has the height $12$ and the radius $r$.", Z, given="LTR", aux="MT MR", curves=[(arcp(O, 9, 0, 180), "key")] + half(O, 9, g, .2), lens="MR!=r; MT=12", names={"M": ""}, hide="T L R"))
+Z = {"000": O}; Z = bx(3.0, 3.0, 3.0)
+keep(draw("r-42", "A cube with one edge and the four edges that are in no plane with it", "The blue edge and the $4$ edges (red) that neither meet it nor are parallel to it.", Z, given=vis, aux=inv, key="000-100", key2="110-111 010-011 101-111 001-011", hide=hd(Z)))
+# ---- end of the figure pass ----
 done()

@@ -421,14 +421,18 @@ So far circles have served triangles. Chapter G1.7 studies circles for their own
       q: String.raw`A point $P$ is equally far from $A$ and $B$. It is also equally far from $B$ and $C$. What must be true?`,
       choices: [String.raw`$P$ is equally far from $A$ and $C$.`, String.raw`$P$ is inside triangle $ABC$.`, String.raw`Triangle $ABC$ is equilateral.`, String.raw`$P$ is the midpoint of a side of triangle $ABC$.`],
       answer: "A",
-      solution: String.raw`$PA=PB$ and $PB=PC$ give $PA=PC$. Nothing else follows: for a triangle with a very wide angle, such a point lies outside.`
+      solution: String.raw`$PA=PB$ and $PB=PC$ give $PA=PC$ ({{ref:fig:c-open}}). Nothing else follows: for a triangle with a very wide angle, such a point lies outside.
+
+{{fig:c-open}}`
     },
     "c-circ": {
       kind: "checkpoint",
       q: String.raw`The circumcenter of a triangle lies on one of its sides. What can you say about the triangle?`,
       choices: [String.raw`It is equilateral.`, String.raw`It is isosceles.`, String.raw`It has a right angle.`, String.raw`This cannot happen.`],
       answer: "C",
-      solution: String.raw`In an acute triangle the circumcenter is inside, and in an obtuse triangle it is outside. Only for a right triangle is it on a side, at the midpoint of the hypotenuse.`
+      solution: String.raw`In an acute triangle the circumcenter is inside, and in an obtuse triangle it is outside ({{ref:fig:c-circ}}). Only for a right triangle is it on a side, at the midpoint of the hypotenuse.
+
+{{fig:c-circ}}`
     },
     "ex-town": {
       kind: "example",
@@ -463,16 +467,22 @@ The number $144$ is the square of the leg. For every isosceles triangle with leg
     "p-legs": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
       problem: String.raw`The legs of a right triangle are $10$ and $24$. Find the radius of the circle through its three vertices.`,
-      solution: String.raw`The hypotenuse is $\sqrt{100+576}=26$, and the circumcenter is its midpoint. So $R=13$.`
+      solution: String.raw`The hypotenuse is $\sqrt{100+576}=26$, and the circumcenter is its midpoint ({{ref:fig:p-legs}}). So $R=13$.
+
+{{fig:p-legs}}`
     },
     "p-place": {
       kind: "practice", answer: "C", prompt: "Enter the letter of your choice.",
       problem: String.raw`A triangle has sides $5$, $6$ and $9$. Where is its circumcenter? (A) inside the triangle  (B) on a side  (C) outside the triangle  (D) this cannot be decided`,
-      solution: String.raw`Compare $5^2+6^2=61$ with $9^2=81$. The longest side is too long for a right angle, so the angle opposite it is obtuse. The circumcenter is outside, choice (C).`
+      solution: String.raw`Compare $5^2+6^2=61$ with $9^2=81$ ({{ref:fig:p-place}}). The longest side is too long for a right angle, so the angle opposite it is obtuse. The circumcenter is outside, choice (C).
+
+{{fig:p-place}}`
     },
     "p-345": {
       kind: "practice", slug: "2009-lehigh-math-contest-4", answer: "5pi", prompt: "Enter an exact value.",
-      solution: String.raw`The triangle has a right angle, because $9+16=25$. Its hypotenuse $5$ is a diameter of the circle, so the circumference is $5\pi$.`
+      solution: String.raw`The triangle has a right angle, because $9+16=25$ ({{ref:fig:p-345}}). Its hypotenuse $5$ is a diameter of the circle, so the circumference is $5\pi$.
+
+{{fig:p-345}}`
     },
     "p-eq2": {
       kind: "practice", slug: "2019-fermat-contest-20", answer: "A", prompt: "Enter the letter of your choice.",
@@ -509,11 +519,13 @@ The circle around $P$ with radius $d$ passes through both vertices and touches t
     },
     "p-03b": {
       kind: "practice", slug: "2003-amc-12a-11", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Give both figures the perimeter $12$. The square has side $3$ and its circle has the diagonal $3\sqrt2$ as a diameter, so $R^2=\frac{18}4=\frac92$.
+      solution: String.raw`Give both figures the perimeter $12$ ({{ref:fig:p-03b}}). The square has side $3$ and its circle has the diagonal $3\sqrt2$ as a diameter, so $R^2=\frac{18}4=\frac92$.
 
 The triangle has side $4$, so $R^2=\frac{16}3$. The areas compare like the squares of the radii:
 $$\frac AB=\frac92\cdot\frac3{16}=\frac{27}{32}.$$
-The answer is (C).`
+The answer is (C).
+
+{{fig:p-03b}}`
     },
     "p-coins": {
       kind: "practice", slug: "2004-amc-10b-16", answer: "D", prompt: "Enter the letter of your choice.",
@@ -558,7 +570,9 @@ $OA=OB$ gives $\angle OAB=\angle OBA=x$, and $OA=OC$ gives $\angle OAC=\angle OC
       q: String.raw`The incircle of triangle $ABC$ touches $BC$ at $D$. When is $D$ the midpoint of $BC$?`,
       choices: [String.raw`always`, String.raw`exactly when $AB=AC$`, String.raw`only when the triangle is equilateral`, String.raw`exactly when $\angle A=90^\circ$`],
       answer: "B",
-      solution: String.raw`$BD=s-b$ and $DC=s-c$. They are equal exactly when $b=c$, which means $AC=AB$.`
+      solution: String.raw`$BD=s-b$ and $DC=s-c$ ({{ref:fig:c-tan}}). They are equal exactly when $b=c$, which means $AC=AB$.
+
+{{fig:c-tan}}`
     },
     "ex-13": {
       kind: "example", slug: "1964-ahsme-13",
@@ -610,11 +624,15 @@ In general the angle at the incenter is $90^\circ+\frac12\angle B$.`
     "p-len": {
       kind: "practice", answer: "3", prompt: "Enter a number.",
       problem: String.raw`A triangle has sides $AB=9$, $AC=10$ and $BC=13$. How far from $A$ does the incircle touch side $AB$?`,
-      solution: String.raw`$s=\frac12(9+10+13)=16$, and the tangent length at $A$ is $s-BC=16-13=3$.`
+      solution: String.raw`$s=\frac12(9+10+13)=16$, and the tangent length at $A$ is $s-BC=16-13=3$ ({{ref:fig:p-len}}).
+
+{{fig:p-len}}`
     },
     "p-55": {
       kind: "practice", slug: "1955-ahsme-9", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$8^2+15^2=17^2$, so the triangle has a right angle and $r=\frac12(8+15-17)=3$, choice (D). As a check, $K=60$ and $s=20$ give $r=3$ too.`
+      solution: String.raw`$8^2+15^2=17^2$, so the triangle has a right angle and $r=\frac12(8+15-17)=3$, choice (D) ({{ref:fig:p-55}}). As a check, $K=60$ and $s=20$ give $r=3$ too.
+
+{{fig:p-55}}`
     },
     "p-col18": {
       kind: "practice", slug: "2018-columbus-state-tournament-29", answer: "A", prompt: "Enter the letter of your choice.",
@@ -626,7 +644,9 @@ choice (A).`
     },
     "p-54": {
       kind: "practice", slug: "1954-ahsme-43", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For legs $a$ and $b$, $\frac12(a+b-10)=1$, so $a+b=12$. The perimeter is $12+10=22$, choice (B). We never find the legs themselves.`
+      solution: String.raw`For legs $a$ and $b$, $\frac12(a+b-10)=1$, so $a+b=12$ ({{ref:fig:p-54}}). The perimeter is $12+10=22$, choice (B). We never find the legs themselves.
+
+{{fig:p-54}}`
     },
     "p-57e": {
       kind: "practice", slug: "1957-ahsme-7", answer: "E", prompt: "Enter the letter of your choice.",
@@ -634,7 +654,9 @@ choice (A).`
     },
     "p-67": {
       kind: "practice", slug: "1967-ahsme-5", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The area is $K=r\cdot\frac P2$. So $\frac PK=\frac2r$, choice (D). This holds for every triangle.`
+      solution: String.raw`The area is $K=r\cdot\frac P2$ ({{ref:fig:p-67}}). So $\frac PK=\frac2r$, choice (D). This holds for every triangle.
+
+{{fig:p-67}}`
     },
     "p-62x": {
       kind: "practice", slug: "1962-ahsme-7", answer: "C", prompt: "Enter the letter of your choice.",
@@ -664,9 +686,11 @@ By the {{ref:thm-touch}} it is perpendicular to $AC$. So $MT$ is the altitude to
     },
     "p-51": {
       kind: "practice", slug: "1951-ahsme-25", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The __apothem__ is the distance from the center to a side. For the square, joining the center to the vertices gives four triangles whose heights are the apothem $r$. So its area is $\frac12rP$, where $P$ is the perimeter. For the triangle the same is true.
+      solution: String.raw`The __apothem__ is the distance from the center to a side ({{ref:fig:p-51}}). For the square, joining the center to the vertices gives four triangles whose heights are the apothem $r$. So its area is $\frac12rP$, where $P$ is the perimeter. For the triangle the same is true.
 
-In both cases $\frac12rP=P$ gives $r=2$. The apothems are equal, choice (A).`
+In both cases $\frac12rP=P$ gives $r=2$. The apothems are equal, choice (A).
+
+{{fig:p-51}}`
     },
     "p-65": {
       kind: "practice", slug: "1965-ahsme-4", answer: "C", prompt: "Enter the letter of your choice.",
@@ -752,21 +776,29 @@ choice (D).`
     "p-med15": {
       kind: "practice", answer: "10", prompt: "Enter a number.",
       problem: String.raw`A median $AD$ of a triangle has length $15$. How far is the centroid from $A$?`,
-      solution: String.raw`$AG$ is two thirds of the median: $\frac23\cdot15=10$.`
+      solution: String.raw`$AG$ is two thirds of the median: $\frac23\cdot15=10$ ({{ref:fig:p-med15}}).
+
+{{fig:p-med15}}`
     },
     "p-68": {
       kind: "practice", slug: "1968-ahsme-7", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$OQ=3$ is one third of the median $CQ$, so $CQ=9$ and $OC=6$. But $OP$ is a third of the other median $AP$, and nothing is said about it. The length is undetermined, choice (E).`
+      solution: String.raw`$OQ=3$ is one third of the median $CQ$, so $CQ=9$ and $OC=6$ ({{ref:fig:p-68}}). But $OP$ is a third of the other median $AP$, and nothing is said about it. The length is undetermined, choice (E).
+
+{{fig:p-68}}`
     },
     "p-57c": {
       kind: "practice", slug: "1957-ahsme-26", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The centroid works, by the equal areas at $G$ (G1.5.4). Is it the only point? If $[PBC]=\frac13[ABC]$, then $P$ is at one third of the height above $BC$, on a line parallel to $BC$. In the same way $P$ is on a line parallel to $CA$. These two lines meet only once, so $P$ is the intersection of the medians, choice (E).`
+      solution: String.raw`The centroid works, by the equal areas at $G$ (G1.5.4) ({{ref:fig:p-57c}}). Is it the only point? If $[PBC]=\frac13[ABC]$, then $P$ is at one third of the height above $BC$, on a line parallel to $BC$. In the same way $P$ is on a line parallel to $CA$. These two lines meet only once, so $P$ is the intersection of the medians, choice (E).
+
+{{fig:p-57c}}`
     },
     "p-umd97": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-11", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The coordinates of the centroid are averages:
 $$\tfrac{0+545+751}3=432,\qquad\tfrac{0+0+915}3=305.$$
-The point is $(432,305)$, choice (D).`
+The point is $(432,305)$, choice (D) ({{ref:fig:p-umd97}}).
+
+{{fig:p-umd97}}`
     },
     "p-67h": {
       kind: "practice", slug: "1967-ahsme-37", answer: "A", prompt: "Enter the letter of your choice.",
@@ -856,7 +888,9 @@ Its area is twice $[BGD]=\frac16[ABC]$. So $[A'B'C']=\frac94\cdot\frac13[ABC]=\f
       q: String.raw`$H$ is the orthocenter of an acute triangle $ABC$. What is the orthocenter of triangle $HBC$?`,
       choices: [String.raw`$H$`, String.raw`the midpoint of $BC$`, String.raw`the circumcenter of $ABC$`, String.raw`$A$`],
       answer: "D",
-      solution: String.raw`$AB\perp CH$ and $AC\perp BH$. So line $BA$ is the altitude from $B$ in triangle $HBC$, and line $CA$ is the altitude from $C$. They meet at $A$.`
+      solution: String.raw`$AB\perp CH$ and $AC\perp BH$ ({{ref:fig:c-orth}}). So line $BA$ is the altitude from $B$ in triangle $HBC$, and line $CA$ is the altitude from $C$. They meet at $A$.
+
+{{fig:c-orth}}`
     },
     "ex-ang": {
       kind: "example",
@@ -902,7 +936,9 @@ Then $CH=\sqrt{81+\frac{225}{16}}=\sqrt{\frac{1521}{16}}=\frac{39}4$.`
     "p-right": {
       kind: "practice", answer: "B", prompt: "Enter the letter of your choice.",
       problem: String.raw`$H$ is the orthocenter and $O$ the circumcenter of a right triangle with hypotenuse $c$. How long is $OH$? (A) $0$  (B) $\frac12c$  (C) $\frac13c$  (D) it depends on the legs`,
-      solution: String.raw`$H$ is the vertex at the right angle, and $O$ is the midpoint of the hypotenuse. So $OH$ is the median to the hypotenuse, which is $\frac12c$. The answer is (B).`
+      solution: String.raw`$H$ is the vertex at the right angle, and $O$ is the midpoint of the hypotenuse ({{ref:fig:p-right}}). So $OH$ is the median to the hypotenuse, which is $\frac12c$. The answer is (B).
+
+{{fig:p-right}}`
     },
     "p-86": {
       kind: "practice", slug: "1986-ahsme-11", answer: "B", prompt: "Enter the letter of your choice.",
@@ -925,7 +961,9 @@ Triangles $BDH$ and $ADC$ are similar, so $\frac{HD}5=\frac5{12}$ and $HD=\frac{
     "p-coord": {
       kind: "practice", answer: "4", prompt: "Enter a number.",
       problem: String.raw`A triangle has vertices $(0,0)$, $(6,0)$ and $(2,4)$. Find the sum of the coordinates of its orthocenter.`,
-      solution: String.raw`One side lies on the horizontal axis, so the altitude from $(2,4)$ is the vertical line at $2$. The side from $(6,0)$ to $(2,4)$ goes $4$ left and $4$ up, so the altitude from $(0,0)$ goes $1$ right for every $1$ up. At $2$ it has height $2$. The orthocenter is $(2,2)$, and the sum is $4$.`
+      solution: String.raw`One side lies on the horizontal axis, so the altitude from $(2,4)$ is the vertical line at $2$ ({{ref:fig:p-coord}}). The side from $(6,0)$ to $(2,4)$ goes $4$ left and $4$ up, so the altitude from $(0,0)$ goes $1$ right for every $1$ up. At $2$ it has height $2$. The orthocenter is $(2,2)$, and the sum is $4$.
+
+{{fig:p-coord}}`
     },
     "p-col39": {
       kind: "practice", slug: "2018-columbus-state-tournament-39", answer: "B", prompt: "Enter the letter of your choice.",
@@ -970,11 +1008,13 @@ With $AP=42$ we get $CP^2=1764-3969+2401=196$ and $CP=14$.`
     "ex-7": {
       kind: "example", slug: "1990-ahsme-7",
       title: "Few triangles, one area",
-      solution: String.raw`First find the triangle. The longest side is less than half of the perimeter, so it is at most $3$. Three whole numbers up to $3$ with sum $8$ must be $2,3,3$.
+      solution: String.raw`First find the triangle ({{ref:fig:ex-7}}). The longest side is less than half of the perimeter, so it is at most $3$. Three whole numbers up to $3$ with sum $8$ must be $2,3,3$.
 
 Now $s=4$, and
 $$K=\sqrt{4\cdot2\cdot1\cdot1}=2\sqrt2,$$
-choice (A).`
+choice (A).
+
+{{fig:ex-7}}`
     },
     "ex-circ3": {
       kind: "example", slug: "2011-columbus-state-tournament-30",
@@ -992,9 +1032,11 @@ The radii are the tangent lengths of the triangle. The three circles and the inc
       title: "The inradius from three sides",
       solution: String.raw`$s=\frac12(5+6+7)=9$, so by Heron's formula
 $$K^2=9\cdot4\cdot3\cdot2=216.$$
-Since $r=\frac Ks$, we have $r^2=\frac{216}{81}=\frac83$, and $60r^2=160$.
+Since $r=\frac Ks$, we have $r^2=\frac{216}{81}=\frac83$, and $60r^2=160$ ({{ref:fig:ex-567}}).
 
-There was no need to take the square root of $216$.`
+There was no need to take the square root of $216$.
+
+{{fig:ex-567}}`
     },
     "p-789": {
       kind: "practice", answer: "12sqrt(5)", prompt: "Enter an exact value.",
@@ -1003,7 +1045,9 @@ There was no need to take the square root of $216$.`
     },
     "p-leh16": {
       kind: "practice", slug: "2016-lehigh-math-contest-2", answer: "48", prompt: "Enter a number.",
-      solution: String.raw`The triangle is isosceles, so one altitude does it: $\sqrt{100-64}=6$, and the area is $\frac12\cdot16\cdot6=48$. Heron's formula agrees: $\sqrt{18\cdot8\cdot8\cdot2}=48$.`
+      solution: String.raw`The triangle is isosceles, so one altitude does it: $\sqrt{100-64}=6$, and the area is $\frac12\cdot16\cdot6=48$ ({{ref:fig:p-leh16}}). Heron's formula agrees: $\sqrt{18\cdot8\cdot8\cdot2}=48$.
+
+{{fig:p-leh16}}`
     },
     "p-leh14": {
       kind: "practice", slug: "2014-lehigh-math-contest-6", answer: "12", prompt: "Enter a number.",
@@ -1027,7 +1071,9 @@ It is $\frac{72}{17}$.`
     "p-rr": {
       kind: "practice", answer: "3.5", prompt: "Enter a number.",
       problem: String.raw`Find the inradius of a triangle with sides $10$, $17$ and $21$.`,
-      solution: String.raw`$s=24$ and $K=\sqrt{24\cdot14\cdot7\cdot3}=\sqrt{7056}=84$. So $r=\frac{84}{24}=3.5$.`
+      solution: String.raw`$s=24$ and $K=\sqrt{24\cdot14\cdot7\cdot3}=\sqrt{7056}=84$ ({{ref:fig:p-rr}}). So $r=\frac{84}{24}=3.5$.
+
+{{fig:p-rr}}`
     },
     "p-col13": {
       kind: "practice", slug: "2013-columbus-state-tournament-40", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1038,9 +1084,11 @@ and $a=75$, choice (E).`
     "p-per16": {
       kind: "practice", answer: "12", prompt: "Enter a number.",
       problem: String.raw`One side of a triangle is $6$ and its perimeter is $16$. What is the largest possible area?`,
-      solution: String.raw`Let the other sides be $b$ and $c$, with $b+c=10$. Here $s=8$, so
+      solution: String.raw`Let the other sides be $b$ and $c$, with $b+c=10$ ({{ref:fig:p-per16}}). Here $s=8$, so
 $$K^2=8\cdot2\cdot(8-b)(8-c).$$
-The last two factors have the sum $16-10=6$, so their product is largest when both are $3$. (Two numbers $3+t$ and $3-t$ have the product $9-t^2$.) So $K^2=16\cdot9$ and $K=12$, with $b=c=5$.`
+The last two factors have the sum $16-10=6$, so their product is largest when both are $3$. (Two numbers $3+t$ and $3-t$ have the product $9-t^2$.) So $K^2=16\cdot9$ and $K=12$, with $b=c=5$.
+
+{{fig:p-per16}}`
     },
     "p-per12": {
       kind: "practice", answer: "4sqrt(3)", prompt: "Enter an exact value.",
@@ -1065,17 +1113,23 @@ choice (E).`
     },
     "r-bmt": {
       kind: "practice", slug: "2015-bmt-geometry-1", answer: "130", prompt: "Enter a number of degrees.",
-      solution: String.raw`The half angles at $B$ and $C$ add up to $\frac12(180^\circ-80^\circ)=50^\circ$. So $\angle BDC=180^\circ-50^\circ=130^\circ$, and this is the only possible value.`
+      solution: String.raw`The half angles at $B$ and $C$ add up to $\frac12(180^\circ-80^\circ)=50^\circ$ ({{ref:fig:r-bmt}}). So $\angle BDC=180^\circ-50^\circ=130^\circ$, and this is the only possible value.
+
+{{fig:r-bmt}}`
     },
     "r-col14": {
       kind: "practice", slug: "2014-columbus-state-tournament-29", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$25+144=169$, so the angle at $A$ is right. The median to the hypotenuse is half of it, $\frac{13}2$, choice (D).`
+      solution: String.raw`$25+144=169$, so the angle at $A$ is right ({{ref:fig:r-col14}}). The median to the hypotenuse is half of it, $\frac{13}2$, choice (D).
+
+{{fig:r-col14}}`
     },
     "r-74": {
       kind: "practice", slug: "1974-ahsme-16", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the legs be $1$, so the hypotenuse is $\sqrt2$. Then $R=\frac{\sqrt2}2$ and $r=\frac{2-\sqrt2}2$, and
+      solution: String.raw`Let the legs be $1$, so the hypotenuse is $\sqrt2$ ({{ref:fig:r-74}}). Then $R=\frac{\sqrt2}2$ and $r=\frac{2-\sqrt2}2$, and
 $$\frac Rr=\frac{\sqrt2}{2-\sqrt2}=\frac{\sqrt2(2+\sqrt2)}2=1+\sqrt2,$$
-choice (A).`
+choice (A).
+
+{{fig:r-74}}`
     },
     "r-345": {
       kind: "practice", slug: "2010-columbus-state-tournament-25", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1121,9 +1175,11 @@ By symmetry the longer base is $2x$ and the shorter one is $2y$, and a leg is $x
     },
     "r-79": {
       kind: "practice", slug: "1979-ahsme-21", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $r=\frac12(a+b-h)$ we get $a+b=h+2r$. So $s=\frac12(a+b+h)=h+r$, and the area is $r(h+r)$. The ratio is
+      solution: String.raw`From $r=\frac12(a+b-h)$ we get $a+b=h+2r$ ({{ref:fig:r-79}}). So $s=\frac12(a+b+h)=h+r$, and the area is $r(h+r)$. The ratio is
 $$\frac{\pi r^2}{r(h+r)}=\frac{\pi r}{h+r},$$
-choice (B).`
+choice (B).
+
+{{fig:r-79}}`
     },
     "r-chmmc": {
       kind: "practice", slug: "2017-chmmc-individual-3", answer: "7/3", prompt: "Enter a fraction.",
