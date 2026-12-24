@@ -1,6 +1,10 @@
 # Changelog
 
-**A first pass in long practice sets (Claude, 2026-12-24; owner's request).** The Volume I books have practice sets of up to 56 problems. In each of the 155 sets with twelve problems or more, five to eight now carry the tag First pass beside their number: they rise in difficulty and show the main kinds of problem in the section. A line at the top of the set says so, and "Long practice sets" in *How to Use This Book* explains it. Order and numbers are as before, and shorter sets have no tag.
+**Marks beside the textbooks' problems: Volume I (Claude, 2026-12-24; Almond's design).** A problem's number can be followed by a flag (essential, for the first pass), one black star (hard) or two (very hard). Pointing at a mark or tapping it shows what it means.
+
+- *Flags:* 929 problems, five to eight in each of the 155 practice sets with twelve problems or more. A line at the top of the set explains them.
+- *Stars:* 304 hard and 62 very hard problems, picked from their solutions, with the ratings only to find candidates.
+- *How to Use This Book* explains all three. Order, numbers and saved work are as before. Volumes II and III follow.
 
 **Study lists in learning order (Claude, 2026-12-24; owner's request).**
 

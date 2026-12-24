@@ -25,7 +25,7 @@ This chapter is about that difference. An __arrangement__ puts objects in order.
   },
   sections: {
     "C1.2.1": {
-      first: ["a-15m", "a-20b", "a-18c", "a-90a", "a-17u", "a-06cs"],
+      essential: ["a-15m", "a-20b", "a-18c", "a-90a", "a-17u", "a-06cs"],
       body: String.raw`To arrange objects in a row, fill the places from left to right. The first place can take any of the objects, the second any object not used yet, and so on. The number of choices for each place does not depend on which objects were used before, only on how many. So the multiplication principle of Section C1.1.4 applies.
 
 :::definition def-fact | Factorial
@@ -111,7 +111,7 @@ The $n!$ permutations of $n$ letters can be listed in dictionary order, as in Se
 {{item:a-14c}}`
     },
     "C1.2.2": {
-      first: ["b-17l", "b-05l", "b-05p", "b-14a8", "b-05a8", "b-10um", "b-04cs"],
+      essential: ["b-17l", "b-05l", "b-05p", "b-14a8", "b-05a8", "b-10um", "b-04cs"],
       body: String.raw`How many sets of two letters can be chosen from A, B, C, D? We know how to count ordered pairs of different letters: $P(4,2)=4\cdot3=12$. Group them by the set they form, as in {{ref:fig:pairs}}.
 
 {{fig:pairs}}
@@ -236,7 +236,7 @@ A rectangle on a board, with sides along the grid lines, is fixed by its two ver
 {{item:pf-sym}}`
     },
     "C1.2.3": {
-      first: ["c-04a8", "c-20b", "c-12a8", "c-08cs", "c-13p", "c-09b"],
+      essential: ["c-04a8", "c-20b", "c-12a8", "c-08cs", "c-13p", "c-09b"],
       body: String.raw`How many different words can be made from the letters A, A, B, C? Before listing them, predict: how many of the words start with A, how many with B, how many with C?
 
 A tempting guess is that each letter starts the same number of words. It does not. Let us count.
@@ -317,7 +317,7 @@ Some problems fix the order of some of the objects. Four people line up, and Ana
 {{item:c-15d}}`
     },
     "C1.2.4": {
-      first: ["d-17d", "d-09u", "d-05a8", "d-20u5", "d-24a8", "d-11a8"],
+      essential: ["d-17d", "d-09u", "d-05a8", "d-20u5", "d-24a8", "d-11a8"],
       body: String.raw`A committee is a selection, so the restrictions on it are usually about how many members come from each group. Two methods do most of the work.
 
 __Cases by the numbers in each group.__ If the people fall into groups that do not overlap, a committee is described by how many members come from each group and which ones. Split by the numbers, choose separately inside each group, multiply, and add the cases.
@@ -1512,5 +1512,6 @@ This gives $1+5+20=26$ rows. For descending order there are $26$ more, by readin
     }
   },
   review: { title: "Review Problems", items: ["r-51a", "r-17a8", "r-06a8", "r-07c", "r-90a", "r-11am", "r-22g", "r-o1", "r-21h", "r-claim", "r-05ai", "r-20l", "r-09ar", "r-88ai", "r-09al", "r-92a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-15pa", "ch-21bm", "ch-16mm", "ch-03a", "ch-08a", "ch-20pa", "ch-13h", "ch-20ai"] }
+  challenge: { title: "Challenge Problems", items: ["ch-15pa", "ch-21bm", "ch-16mm", "ch-03a", "ch-08a", "ch-20pa", "ch-13h", "ch-20ai"] },
+  marks: { hard: ["e-09l", "pf-pair", "r-92a", "ch-08a", "ch-20pa", "ch-13h"], veryHard: ["ch-20ai"] }
 };

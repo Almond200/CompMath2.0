@@ -74,7 +74,7 @@ Often a problem needs two of them, one after the other. Then we must take care t
 {{item:a-08}}`
     },
     "C1.9.2": {
-      first: ["b-02", "b-18", "b-22", "b-12", "b-06"],
+      essential: ["b-02", "b-18", "b-22", "b-12", "b-18b"],
       body: String.raw`A condition can be counted directly, or we can count what is forbidden and subtract. Which one is shorter? Look at the words of the problem. "At least one" and "not all" often have a simple opposite. "Exactly" and "in this order" usually go directly.
 
 Two things must be right if we subtract.
@@ -124,7 +124,7 @@ Two things must be right if we subtract.
 {{item:b-07}}`
     },
     "C1.9.3": {
-      first: ["d-23", "d-13", "d-20", "d-13u", "d-15", "d-26"],
+      essential: ["d-23", "d-13", "d-20", "d-13u", "d-15", "d-24"],
       body: String.raw`A probability can often be found in more than one way.
 
 - __Count__ equally likely outcomes. We must say what an outcome is.
@@ -234,7 +234,7 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 {{item:pf-circle}}`
     },
     "C1.9.5": {
-      first: ["g-17", "g-26", "g-24", "g-15", "g-12"],
+      essential: ["g-17", "g-26", "g-24", "g-16a", "g-12"],
       body: String.raw`Now we mix everything. No problem says which method it needs. Before you calculate, write down three things: What is one outcome? Are the outcomes equally likely? Is the condition easier, or its opposite?
 
 {{item:ex-tri}}
@@ -1049,5 +1049,6 @@ For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the t
     }
   },
   review: { title: "Review Problems", items: ["r-11", "r-05", "r-07", "r-04", "r-o1", "r-o2", "r-o3", "r-o4", "r-o5", "r-claim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-09", "ch-24m", "ch-18", "ch-20", "ch-19", "ch-25h", "ch-22", "ch-24b", "ch-23", "ch-25p", "ch-20f", "ch-15", "ch-16", "ch-98", "ch-13"] }
+  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-09", "ch-24m", "ch-18", "ch-20", "ch-19", "ch-25h", "ch-22", "ch-24b", "ch-23", "ch-25p", "ch-20f", "ch-15", "ch-16", "ch-98", "ch-13"] },
+  marks: { hard: ["b-17", "b-18l", "d-08", "d-00", "pf-circle", "g-13", "g-10", "g-70", "g-18", "ch-18", "ch-20", "ch-19", "ch-22", "ch-24b", "ch-23", "ch-20f"], veryHard: ["b-07", "ch-25h", "ch-25p", "ch-15", "ch-16"] }
 };

@@ -27,7 +27,7 @@ This is the main question of the chapter: which results are equally likely? If w
   },
   sections: {
     "C1.5.1": {
-      first: ["a-10", "a-21b", "a-12", "a-17", "a-04", "a-05a", "a-14b"],
+      essential: ["a-10", "a-21b", "a-12", "a-17", "a-04", "a-05a", "a-14b"],
       body: String.raw`When we throw a die or draw a card, we call what we do an __experiment__. Each result that we tell apart is an __outcome__. All outcomes together form the __sample space__. An __event__ is a set of outcomes. The event happens if the actual outcome belongs to it.
 
 :::definition def-uniform | Probability with equally likely outcomes | ; the counting rule for probability
@@ -116,7 +116,7 @@ Sometimes two events are equally likely because we can exchange the roles of two
 {{item:a-02}}`
     },
     "C1.5.2": {
-      first: ["b-19c", "b-16p", "b-04", "b-01", "b-02", "b-18a"],
+      essential: ["b-19c", "b-16p", "b-04", "b-01", "b-02", "b-18a"],
       body: String.raw`An event and its opposite share all outcomes between them. We write $\overline A$ for the event that $A$ does not happen. It is the complement, which we called $A^{c}$ in Section C1.1.1. For events the bar is more common. As with sets, $A\cup B$ means "A or B or both", and $A\cap B$ means "both A and B". The rules are the counting rules of Section C1.3.4, divided by the number of all outcomes.
 
 :::theorem thm-rules | Complement and union | the rules for complement and union
@@ -186,7 +186,7 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
 {{item:b-09}}`
     },
     "C1.5.3": {
-      first: ["c-24l", "c-19a", "c-15m", "c-06", "c-10u", "c-20", "c-05a"],
+      essential: ["c-24l", "c-19a", "c-15m", "c-06", "c-10u", "c-20", "c-19m"],
       body: String.raw`Someone throws two dice behind a screen and tells us: "The sum is $10$ or more." How likely is it now that both dice show the same number?
 
 We look at the $36$ squares again. The message leaves only six of them: $(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)$. They are still equally likely among themselves. Two of them have equal numbers. So the probability is now $\frac26=\frac13$. Without the message it was $\frac16$.
@@ -295,7 +295,7 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 {{item:c-09l}}`
     },
     "C1.5.4": {
-      first: ["d-23", "d-21a", "d-13a", "d-15u", "d-08", "d-10"],
+      essential: ["d-23", "d-21a", "d-13a", "d-15u", "d-08", "d-10"],
       body: String.raw`We toss a coin and it shows heads. Does this change the chance of heads on the next toss? No, the coin has no memory. We draw a card and it is an ace. Does this change the chance that the next card is an ace? If we put the first card back, no. If we keep it, yes: only $3$ aces are left among $51$ cards.
 
 If knowing $B$ does not change the probability of $A$, then $P(A\mid B)=P(A)$. With {{ref:def-cond}} this means $P(A\cap B)=P(A)P(B)$.
@@ -383,7 +383,7 @@ These are the terms of $(p+(1-p))^n$ in the binomial theorem. Their sum is $1^n=
 {{item:d-88}}`
     },
     "C1.5.5": {
-      first: ["e-90", "e-23", "e-21", "e-18", "e-19"],
+      essential: ["e-90", "e-23", "e-21", "e-18", "e-19"],
       body: String.raw`We bring the ideas together with one pair of experiments.
 
 - Experiment 1: we throw a red die and a blue die and add.
@@ -1366,5 +1366,6 @@ Could another sum have the same probability? From the smallest sum $n$ to the mi
     }
   },
   review: { title: "Review Problems", items: ["r-97", "r-07", "r-10", "r-o1", "r-08", "r-claim", "r-03", "r-05", "r-11", "r-93", "r-19", "r-00", "r-19l", "r-84", "r-24"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-14", "ch-21", "ch-94", "ch-96", "ch-91", "ch-15", "ch-92", "ch-06"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-14", "ch-21", "ch-94", "ch-96", "ch-91", "ch-15", "ch-92", "ch-06"] },
+  marks: { hard: ["c-11a", "c-09l", "d-88", "r-24", "ch-14", "ch-21", "ch-94", "ch-96", "ch-91", "ch-06"], veryHard: ["ch-92"] }
 };

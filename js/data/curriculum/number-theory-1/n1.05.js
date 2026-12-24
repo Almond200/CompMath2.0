@@ -29,7 +29,7 @@ Digits belong to the way of writing and not to the number. That is why questions
   },
   sections: {
     "N1.5.1": {
-      first: ["a-25a", "a-21s", "a-02u", "a-07l", "a-22u", "a-15m", "a-10c", "a-13h"],
+      essential: ["a-25a", "a-21s", "a-02u", "a-07l", "a-22u", "a-15m", "a-10c", "a-13h"],
       body: String.raw`We write $5072$ for $5\cdot10^3+0\cdot10^2+7\cdot10+2$. Every digit has a place, and the place says by which power of ten we multiply it. With another number $b\ge2$ instead of ten it works in the same way.
 
 :::definition def-base | Base | ; base notation
@@ -169,7 +169,7 @@ When we multiply by a single digit, the carries can be larger. In base $7$ we ha
 {{item:a-70a}}`
     },
     "N1.5.2": {
-      first: ["b-17a", "b-22m", "b-22n", "b-25h", "b-99a", "b-08c", "b-05a", "b-14b"],
+      essential: ["b-17a", "b-22m", "b-22n", "b-25h", "b-99a", "b-08c", "b-05a", "b-14b"],
       body: String.raw`A two-digit number with the digits $a$ and $b$ is $10a+b$. This is the whole trick. As soon as a problem speaks about digits, we write the number in this way, and then we have an equation.
 
 What happens if we exchange the digits? The new number is $10b+a$. The difference and the sum are
@@ -295,7 +295,7 @@ For large numbers we often see the digits best if we compare with a power of ten
 {{item:b-02b}}`
     },
     "N1.5.3": {
-      first: ["d-23p", "d-23q", "d-15n", "d-15u", "d-95a", "d-16b"],
+      essential: ["d-23p", "d-23q", "d-15n", "d-15u", "d-95a", "d-16b"],
       body: String.raw`We divide $1$ by $7$. The decimal places come from the remainders. $10=1\cdot7+3$, so the first digit is $1$ and the remainder is $3$. Then $30=4\cdot7+2$, so $4$, remainder $2$. Then $20=2\cdot7+6$, and so on.
 
 {{fig:cycle}}
@@ -375,7 +375,7 @@ If the block $B$ has $m$ digits, then $0.\overline B=\frac B{10^m-1}$. The denom
 {{item:d-19c}}`
     },
     "N1.5.4": {
-      first: ["f-01m", "f-86a", "f-91a", "f-09p", "f-03a", "f-02a", "f-24a", "f-06m"],
+      essential: ["f-01m", "f-86a", "f-91a", "f-09p", "f-03a", "f-02a", "f-24a", "f-06m"],
       body: String.raw`We use each of the digits $1,2,3,4,5,6$ once and build two three-digit numbers. How large can their sum be? The hundreds count most. So the largest digits $6$ and $5$ go there, then $4$ and $3$ to the tens, and $2$ and $1$ to the units. This gives $1100+70+3=1173$.
 
 How do we know that nothing is better? Suppose that a smaller digit $y$ is in the hundreds and a larger digit $x$ is in the tens. We exchange the two. The sum changes by
@@ -554,7 +554,7 @@ A fraction $\frac pq$ in lowest terms terminates in base $b$ exactly when every 
 {{item:g-99a}}`
     },
     "N1.5.6": {
-      first: ["h-19l", "h-16p", "h-17b", "h-19b", "h-12s", "h-92a"],
+      essential: ["h-19l", "h-16p", "h-17b", "h-19b", "h-12s", "h-16u"],
       body: String.raw`In Chapter N1.1 we saw that a number and its digit sum leave the same remainder on division by $9$. Why $9$? Because $10^k-1=99\dots9$ is a multiple of $9$. In base $b$ the number $b-1$ takes this role. By the factoring of $a^n-b^n$ (N1.2.6) we have
 $$b^k-1=(b-1)(b^{k-1}+\cdots+b+1).$$
 
@@ -1797,5 +1797,6 @@ The exponents are different, and the sum is $7+5+4+3+2+0=21$. By the argument wi
     }
   },
   review: { title: "Review Problems", items: ["r-50a", "r-23c", "r-24b", "r-23m", "r-13l", "r-51a", "r-01c", "r-18m", "r-10a", "r-11a", "r-base", "r-10m", "r-99l", "r-15p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-86a", "ch-20h", "ch-07a", "ch-18f", "ch-91a", "ch-97a", "ch-08a", "ch-15f"] }
+  challenge: { title: "Challenge Problems", items: ["ch-86a", "ch-20h", "ch-07a", "ch-18f", "ch-91a", "ch-97a", "ch-08a", "ch-15f"] },
+  marks: { hard: ["a-05a", "a-86a", "b-24h", "b-02b", "d-19m", "d-19c", "f-73a", "g-74a", "g-99a", "h-26m", "h-23b", "r-01c", "ch-07a", "ch-91a", "ch-97a"], veryHard: ["ch-18f", "ch-08a", "ch-15f"] }
 };

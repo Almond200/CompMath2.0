@@ -25,7 +25,7 @@ We never needed the large numbers. Only their remainders on division by $7$ matt
   },
   sections: {
     "N1.7.1": {
-      first: ["a-12a", "a-96a", "a-25a", "a-25h", "a-18s", "a-23a", "a-85a"],
+      essential: ["a-12a", "a-96a", "a-25a", "a-25h", "a-18s", "a-23a", "a-85a"],
       body: String.raw`In Section N1.1.1 we saw that two integers leave the same remainder on division by $m$ exactly when their difference is a multiple of $m$. This happens so often that it has its own sign.
 
 :::definition def-cong | Congruence
@@ -126,7 +126,7 @@ Let us try it. What is the remainder of $1234\cdot5678$ on division by $11$? We 
 {{item:a-20c}}`
     },
     "N1.7.2": {
-      first: ["b-06c", "b-13s", "b-03l", "b-16b", "b-18c", "b-99a", "b-98a"],
+      essential: ["b-06c", "b-13s", "b-03l", "b-16b", "b-18c", "b-99a", "b-98a"],
       body: String.raw`We start with $1$ and multiply by $a$ again and again. What happens to the remainders modulo $m$? Three examples show everything that can happen:
 
 - $3^k$ modulo $10$: $1,3,9,7,1,3,9,7,\dots$
@@ -216,7 +216,7 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 {{item:b-14d}}`
     },
     "N1.7.3": {
-      first: ["c-20p", "c-11u", "c-19m", "c-98u", "c-05c", "c-21y"],
+      essential: ["c-20p", "c-11u", "c-19m", "c-98u", "c-05c", "c-21y"],
       body: String.raw`Sums, differences and products behave as usual. Division does not. We have
 $$6\cdot2=12\equiv6\cdot5=30\pmod9,$$
 but $2\equiv5\pmod9$ is false. We cannot cancel the $6$. The reason is that $6$ and $9$ have the common factor $3$. When may we cancel?
@@ -297,7 +297,7 @@ What does the whole solution look like if the gcd is larger than $1$? We take $6
 {{item:c-26y}}`
     },
     "N1.7.4": {
-      first: ["d-19h", "d-26m", "d-25s", "d-99l", "d-23f", "d-18c"],
+      essential: ["d-19h", "d-26m", "d-25s", "d-99l", "d-23f", "d-18c"],
       body: String.raw`Which numbers can be squares? A list of squares modulo $4$ shows a surprise. The even squares are $0,4,16,36,\dots$, and the odd ones are $1,9,25,49,\dots$ The remainders are only $0$ and $1$. The remainders $2$ and $3$ never occur.
 
 A square $x^2$ depends only on the class of $x$. So we only need to square the numbers from $0$ to $m-1$, and because of $(-x)^2=x^2$ even half of them is enough.
@@ -377,7 +377,7 @@ An obstruction works only in one direction. If both sides disagree modulo $m$, t
 {{item:d-18d}}`
     },
     "N1.7.5": {
-      first: ["e-15p", "e-25a", "e-12p", "e-22a", "e-19u", "e-24m", "e-97a"],
+      essential: ["e-15p", "e-25a", "e-12p", "e-22a", "e-19u", "e-24m", "e-97a"],
       body: String.raw`The last digits of $7^n$ and of $3^n$ both repeat with period $4$, from the exponent $0$ on:
 
 - $7^n$: $1,7,9,3,\ 1,7,\dots$
@@ -485,7 +485,7 @@ So we need only one meeting point, and we find it in the first block of length $
 {{item:e-11u}}`
     },
     "N1.7.6": {
-      first: ["f-08a", "f-02a", "f-16b", "f-10b", "f-02b", "f-06b"],
+      essential: ["f-08a", "f-02a", "f-16b", "f-10b", "f-02b", "f-06b"],
       body: String.raw`Today is a Monday. Which day of the week is it $100$ days from now? And if today is day $1$ of a list of days, which day of the week is day $100$? The two questions sound alike.
 
 {{item:c-hund}}
@@ -1634,5 +1634,6 @@ Seven are too many. Among any three integers, two have the same parity, so their
     }
   },
   review: { title: "Review Problems", items: ["r-15b", "r-94a", "r-09u", "r-12c", "r-13c", "r-02c", "r-o1", "r-13d", "r-19p", "r-21f", "r-pf", "r-19v", "r-04a", "r-12x", "r-67a", "r-15d"] },
-  challenge: { title: "Challenge Problems", items: ["h-25c", "h-19y", "h-14p", "h-21t", "h-83a", "h-25f", "h-02l", "h-21a"] }
+  challenge: { title: "Challenge Problems", items: ["h-25c", "h-19y", "h-14p", "h-21t", "h-83a", "h-25f", "h-02l", "h-21a"] },
+  marks: { hard: ["a-18c", "b-16m", "b-14d", "c-26y", "d-20c", "d-25u", "e-10c", "e-11u", "r-15d", "h-21t", "h-83a", "h-02l"], veryHard: ["d-18d", "h-25f", "h-21a"] }
 };

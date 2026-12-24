@@ -83,7 +83,7 @@ The first example finds a right angle that nobody mentioned.
 {{item:p-acute}}`
     },
     "G1.4.2": {
-      first: ["p-lehigh10", "p-bmmt22", "p-ahsme59", "p-hmmt14", "p-amc22"],
+      essential: ["p-lehigh10", "p-bmmt22", "p-ahsme59", "p-hmmt14", "p-amc22"],
       body: String.raw`Three positive integers with $a^2+b^2=c^2$ are a __Pythagorean triple__. The ones worth knowing are
 $$3,4,5\qquad5,12,13\qquad8,15,17$$
 $$7,24,25\qquad20,21,29$$
@@ -987,5 +987,6 @@ The third sides have squares $p^2+q^2=\frac74q^2$ and $q^2-p^2=\frac14q^2$. The 
     }
   },
   review: { title: "Review Problems", items: ["r-amc8-02", "r-bmmt12", "r-ahsme59", "r-bead", "r-ahsme95", "r-amc11", "r-amc09m", "r-proof", "r-gates", "r-fermat24", "r-lehigh11", "r-ahsme96", "r-amc04", "r-lehigh16"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc24", "ch-chmmc25", "ch-amc10", "ch-amc25", "ch-pascal08", "ch-amc07", "ch-amc19a", "ch-amc19b"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc24", "ch-chmmc25", "ch-amc10", "ch-amc25", "ch-pascal08", "ch-amc07", "ch-amc19a", "ch-amc19b"] },
+  marks: { hard: ["r-fermat24"] }
 };

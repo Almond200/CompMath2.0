@@ -19,7 +19,7 @@ This chapter is about such exact calculation. Powers are short names for repeate
   },
   sections: {
     "A1.4.1": {
-      first: ["p-98p", "p-98t", "p-09g", "p-16z", "p-26t", "p-02r", "p-00m", "p-55f"],
+      essential: ["p-98p", "p-98t", "p-09g", "p-16z", "p-26t", "p-02r", "p-00m", "p-55f"],
       body: String.raw`For a positive integer $n$, the __power__ $a^n$ is the product of $n$ factors $a$. The number $a$ is the __base__ and $n$ the __exponent__. Count the factors in some products:
 $$\begin{aligned}2^3\cdot2^4&=(2\cdot2\cdot2)(2\cdot2\cdot2\cdot2)=2^7,\\(2^3)^4&=2^3\cdot2^3\cdot2^3\cdot2^3=2^{12},\\\frac{2^7}{2^3}&=2^4.\end{aligned}$$
 
@@ -187,7 +187,7 @@ For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=100
 {{item:pf-neg}}`
     },
     "A1.4.2": {
-      first: ["p-08q", "p-10r", "p-90q", "p-20s", "p-03q", "p-03n", "p-13a"],
+      essential: ["p-08q", "p-10r", "p-90q", "p-20s", "p-03q", "p-03n", "p-13a"],
       body: String.raw`A square has the area $9$. Its side is $3$. The equation $x^2=9$ also has the solution $-3$, but a side is not negative. The root sign always means the side.
 
 For $a\ge0$, the __square root__ $\sqrt a$ is the number that is __not negative__ and has the square $a$. It is also called the principal root. So $\sqrt9=3$ and never $-3$. If we want both solutions of $x^2=9$, we write $\pm\sqrt9$. For negative $a$ there is no real square root, because squares are not negative.
@@ -339,7 +339,7 @@ If it is even, as in $(-9)^{1/2}$, there is no real value. For the base $0$ we h
 {{item:pf-nest}}`
     },
     "A1.4.3": {
-      first: ["p-21c", "p-62r", "p-14t", "p-13f", "p-22s", "p-77t"],
+      essential: ["p-21c", "p-62r", "p-14t", "p-13f", "p-22s", "p-12s"],
       body: String.raw`Which is larger, $\frac1{\sqrt2}$ or $0.7$? Dividing by $1.41421\ldots$ is unpleasant. Multiply the numerator and the denominator by $\sqrt2$:
 $$\frac1{\sqrt2}=\frac{\sqrt2}{\sqrt2\cdot\sqrt2}=\frac{\sqrt2}2.$$
 This is half of $1.41421\ldots$, so it is a bit more than $0.7$. We have multiplied by $\frac{\sqrt2}{\sqrt2}=1$, and so the value is the same. This is called __rationalizing__ the denominator.
@@ -456,7 +456,7 @@ If $p+q\sqrt2=r+s\sqrt2$ with __rational__ $p,q,r,s$, then $p=r$ and $q=s$. If $
 {{item:pf-den}}`
     },
     "A1.4.4": {
-      first: ["p-11p", "p-00p", "p-05v", "p-01q", "p-04u", "p-11l"],
+      essential: ["p-11p", "p-00p", "p-05v", "p-01q", "p-04u", "p-11l"],
       body: String.raw`Between which integers does $\sqrt{50}$ lie? We do not need a calculator: $49<50<64$, so $7<\sqrt{50}<8$. It is much closer to $7$. We can go on: $7.07^2=49.9849$ and $7.08^2=50.1264$, so $7.07<\sqrt{50}<7.08$. Every such statement is exact, although it contains decimals.
 
 ### Square and compare
@@ -541,7 +541,7 @@ The number $(1+\sqrt2)^4$ is not an integer. But add $(1-\sqrt2)^4$, and all roo
 {{item:pf-gap}}`
     },
     "A1.4.5": {
-      first: ["p-14l", "p-09n", "p-16m", "p-11e", "p-13p", "p-18s", "p-18m", "p-68e"],
+      essential: ["p-14l", "p-09n", "p-16m", "p-11e", "p-13p", "p-18s", "p-18m", "p-68e"],
       body: String.raw`Solve $\sqrt{2x+1}=3$. The square of the left side is $2x+1$, so $2x+1=9$ and $x=4$. The check $\sqrt9=3$ is right.
 
 Now solve $\sqrt{2x+1}=-3$. If we square, we get the same equation $2x+1=9$ and the same number $4$. But $\sqrt9$ is $3$ and not $-3$. This equation has no solution. We could see it before any calculation: a square root is never negative. In {{ref:fig:sign}} the values of the root never reach the lower line.
@@ -2098,5 +2098,6 @@ The other $1995-1785=210$ numbers have $f(n)=7$, since $7.5^4>3000$. They give $
     }
   },
   review: { title: "Review Problems", items: ["r-19q", "r-03k", "r-sum", "r-22p", "r-61g", "r-50x", "r-10u", "r-15b", "r-22t", "r-17b", "r-09m", "r-22b", "r-09c", "r-19c", "r-15m", "r-25f"] },
-  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-95", "ch-18", "ch-09", "ch-87", "ch-80", "ch-06"] }
+  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-99", "ch-95", "ch-18", "ch-09", "ch-87", "ch-80", "ch-06"] },
+  marks: { hard: ["p-86t", "p-76n", "p-91x", "r-09c", "r-19c", "ch-95", "ch-09", "ch-87", "ch-06"], veryHard: ["p-16w", "ch-18", "ch-80"] }
 };

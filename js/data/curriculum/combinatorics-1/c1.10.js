@@ -29,7 +29,7 @@ In this chapter we are not asked how many ways there are to do something. We get
   },
   sections: {
     "C1.10.1": {
-      first: ["a-60", "a-22", "a-86", "a-03u", "a-07"],
+      essential: ["a-60", "a-22", "a-86", "a-03u", "a-07"],
       body: String.raw`From Section C1.1.1 we know statements of the form "if $P$, then $Q$" and the converse "if $Q$, then $P$". Let us test them with the three runners. Take this statement.
 
 "If Ana was first, then Ben was last."
@@ -106,7 +106,7 @@ $$\begin{array}{l|l}\text{statement}&\text{negation}\\\hline\text{every }x\text{
 {{item:a-76}}`
     },
     "C1.10.2": {
-      first: ["b-18", "b-17", "b-12", "b-99", "b-04u", "b-97"],
+      essential: ["b-18", "b-17", "b-12", "b-99", "b-04u", "b-97"],
       body: String.raw`On an island every inhabitant is either a truth-teller, who always tells the truth, or a liar, who always lies. You meet two of them. $A$ says: "$B$ is a liar." $B$ says: "We are the same kind." Who is what?
 
 There are only four cases, since each of them has two possible kinds. We write a table and check __both__ statements in each case. T stands for a truth-teller and L for a liar.
@@ -172,7 +172,7 @@ Often we do not need the full table. If $C$ says "$D$ is a liar", then $C$ and $
 {{item:pf-ring}}`
     },
     "C1.10.3": {
-      first: ["d-22", "d-13", "d-04", "d-13b", "d-16"],
+      essential: ["d-22", "d-13", "d-04", "d-13b", "d-16"],
       body: String.raw`In a ranking we write "$a$ before $b$" as $a<b$. From $a<b$ and $b<c$ it follows that $a<c$. So we can put hints together into a chain. If two people are not connected by a chain, both orders are still possible.
 
 {{item:ex-train}}
@@ -226,7 +226,7 @@ If each person gets exactly one thing and each thing goes to one person, we use 
 {{item:d-19}}`
     },
     "C1.10.4": {
-      first: ["f-24h", "f-20", "f-96", "f-26", "f-01", "f-15"],
+      essential: ["f-24h", "f-20", "f-96", "f-26", "f-01", "f-15"],
       body: String.raw`In a number puzzle one entry often forces the next one. We follow this chain as long as possible.
 
 {{item:ex-latin}}
@@ -1157,5 +1157,6 @@ So $N=1+16\cdot64+8\cdot256=3073$, and the last two digits are $73$.`
     }
   },
   review: { title: "Review Problems", items: ["r-99", "r-17", "r-53", "r-85", "r-26", "r-o1", "r-claim", "r-o2", "r-01", "r-rook", "r-01l", "r-87", "r-20"] },
-  challenge: { title: "Challenge Problems", items: ["ch-25", "ch-18", "ch-12u", "ch-75", "ch-12", "ch-18p", "ch-25a", "ch-97", "ch-26", "ch-17", "ch-04", "ch-21", "ch-22", "ch-67", "ch-98", "ch-89", "ch-22f"] }
+  challenge: { title: "Challenge Problems", items: ["ch-25", "ch-18", "ch-12u", "ch-75", "ch-12", "ch-18p", "ch-25a", "ch-97", "ch-26", "ch-17", "ch-04", "ch-21", "ch-22", "ch-67", "ch-98", "ch-89", "ch-22f"] },
+  marks: { hard: ["f-17", "g-coins", "ch-17", "ch-21", "ch-22", "ch-89", "ch-22f"], veryHard: ["ch-98"] }
 };

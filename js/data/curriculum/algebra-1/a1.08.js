@@ -32,7 +32,7 @@ An equation has a few solutions, and we can test them all. An inequality usually
   },
   sections: {
     "A1.8.1": {
-      first: ["p-25f", "p-08j", "p-10f", "p-74a", "p-07b", "p-07j"],
+      essential: ["p-25f", "p-08j", "p-10f", "p-74a", "p-07b", "p-07j"],
       body: String.raw`What does $a<b$ mean? On the number line $a$ is to the left of $b$. In a calculation it means that the difference $b-a$ is positive. With this definition we can test every rule.
 
 Start with $3<5$. Adding $4$ gives $7<9$, and multiplying by $2$ gives $6<10$. Both are true. Now multiply by $-2$. The numbers become $-6$ and $-10$, and $-6>-10$. The sign $<$ has turned around. The multiplication by $-1$ reflects the number line at $0$, so it exchanges left and right.
@@ -141,7 +141,7 @@ There is no integer between $n-1$ and $n$. So for integers $m<n$ means $m\le n-1
 {{item:p-70a}}`
     },
     "A1.8.2": {
-      first: ["p-19b", "p-12b", "p-67b", "p-18u", "p-65a"],
+      essential: ["p-19b", "p-12b", "p-67b", "p-18u", "p-65a"],
       body: String.raw`For which $x$ is $(x-2)(x+3)>0$? A product of two numbers is positive when both have the same sign. The factor $x-2$ changes its sign only at $2$, and $x+3$ only at $-3$. These two numbers cut the number line into three parts.
 
 | | $x<-3$ | $-3<x<2$ | $x>2$ |
@@ -238,7 +238,7 @@ and the solutions are $2<x\le5$. The number $5$ belongs to them and $2$ does not
 {{item:p-68a}}`
     },
     "A1.8.3": {
-      first: ["p-21b", "p-60b", "p-11a", "p-20a", "p-19g", "p-17h"],
+      essential: ["p-21b", "p-60b", "p-11a", "p-20a", "p-19g", "p-17h"],
       body: String.raw`The absolute value $|x|$ is the distance from $x$ to $0$. In the same way $|x-a|$ is the distance between $x$ and $a$. The order does not matter, so $|x-a|=|a-x|$. For $|x+2|$ write $|x-(-2)|$. This is the distance from $x$ to $-2$.
 
 So $|x-3|<2$ asks for all numbers whose distance from $3$ is less than $2$.
@@ -355,7 +355,7 @@ With $a=x-y$ and $b=y-z$ we get $|x-z|\le|x-y|+|y-z|$. The way from $x$ to $z$ i
 {{item:p-79a}}`
     },
     "A1.8.4": {
-      first: ["p-14c", "p-07u", "p-12s", "p-20p", "p-02c", "p-10d"],
+      essential: ["p-14c", "p-07u", "p-12s", "p-20p", "p-02c", "p-10d"],
       body: String.raw`A square of a real number is never negative. This simple fact gives most of the bounds in this book. We write
 $$x^2-6x+10=(x-3)^2+1\ge1.$$
 So the expression is at least $1$ for every $x$. And for $x=3$ it is equal to $1$. Therefore $1$ is its least value.
@@ -456,7 +456,7 @@ The first is $(a-b)^2\ge0$ again. For the second add $a^2+b^2$ to both sides of 
 {{item:p-18d}}`
     },
     "A1.8.5": {
-      first: ["p-90a", "p-04u", "p-05h", "p-12u", "p-17k", "p-73a"],
+      essential: ["p-90a", "p-04u", "p-05h", "p-12u", "p-17k", "p-73a"],
       body: String.raw`Solve $|x-1|+|x-4|=5$. The left side is the sum of two distances. The expressions inside the bars change their signs at $1$ and at $4$. These numbers are the __breakpoints__, and they give three cases.
 
 | | $x<1$ | $1\le x\le4$ | $x>4$ |
@@ -542,7 +542,7 @@ An inequality with bars can hide the word "and" or the word "or". We have $|x|<2
 {{item:p-12c}}`
     },
     "A1.8.6": {
-      first: ["p-05u", "p-14u", "p-05a", "p-12l", "p-09c"],
+      essential: ["p-05u", "p-14u", "p-05a", "p-12l", "p-09c"],
       body: String.raw`The line $3x+4y=12$ cuts the plane into two parts. The point $(0,0)$ gives $3\cdot0+4\cdot0=0<12$, and the point $(4,3)$ gives $24>12$. What about the other points? Take a point of the line and go up. Then $x$ stays the same and $y$ grows, so $3x+4y$ becomes greater than $12$. If we go down, it becomes less.
 
 {{fig:half}}
@@ -1786,5 +1786,6 @@ In the last two conditions, for $k=2021$ and $k=2022$, both terms are negative. 
     }
   },
   review: { title: "Review Problems", items: ["r-96a", "r-72a", "r-15m", "r-76a", "r-00u", "r-77a", "r-85a", "r-97b", "r-24a", "r-20c", "r-09a", "r-01j", "r-63a", "r-10b", "r-84a", "r-13l", "r-24f", "r-75a", "r-97c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-24h", "ch-87a", "ch-71b", "ch-88b", "ch-22h"] }
+  challenge: { title: "Challenge Problems", items: ["ch-19h", "ch-25b", "ch-24h", "ch-87a", "ch-71b", "ch-88b", "ch-22h"] },
+  marks: { hard: ["p-22m", "p-13c", "p-18d", "p-65b", "r-97c", "ch-88b"], veryHard: ["ch-22h"] }
 };

@@ -27,7 +27,7 @@ This small calculation contains the whole chapter. We found two unknown numbers 
   },
   sections: {
     "A1.5.1": {
-      first: ["p-14s", "p-21c", "p-12f", "p-78o", "p-11c", "p-26l"],
+      essential: ["p-14s", "p-21c", "p-12f", "p-78o", "p-11c", "p-26l"],
       body: String.raw`A __quadratic equation__ is an equation that can be written as $ax^2+bx+c=0$ with $a\ne0$. A number $x$ that makes it true is called a __solution__ or a __root__.
 
 Take $x^2-5x+6=0$. Factor the left side: $(x-2)(x-3)=0$. When is a product $0$?
@@ -127,7 +127,7 @@ In $x^4-5x^2+4=0$ only $x^2$ and its square appear. Call it $t=x^2$. Then $t^2-5
 {{item:p-99f}}`
     },
     "A1.5.2": {
-      first: ["p-11m", "p-70a", "p-12u", "p-55e", "p-11u", "p-18c"],
+      essential: ["p-11m", "p-70a", "p-12u", "p-55e", "p-11u", "p-18c"],
       body: String.raw`Solve $x^2+6x=7$ without factoring. {{ref:fig:square}} shows the left side as an area.
 
 {{fig:square}}
@@ -231,7 +231,7 @@ A sum of squares is $0$ only if every square is $0$. So a single equation can de
 {{item:pf-rect}}`
     },
     "A1.5.3": {
-      first: ["p-13g", "p-03l", "p-17b", "p-03f", "p-54k", "p-51d", "p-18s"],
+      essential: ["p-13g", "p-03l", "p-17b", "p-03f", "p-54k", "p-51d", "p-18s"],
       body: String.raw`The equation $x^2-4x+c=0$ becomes $(x-2)^2=4-c$. Let $c$ grow and watch the solutions.
 
 {{fig:merge}}
@@ -345,7 +345,7 @@ A point $(x,y)$ lies on both $y=x^2$ and $y=4x+k$ exactly when $x^2=4x+k$. So th
 {{item:p-51m}}`
     },
     "A1.5.4": {
-      first: ["p-14c", "p-63p", "p-66m", "p-24s", "p-50s", "p-22b"],
+      essential: ["p-14c", "p-63p", "p-66m", "p-24s", "p-50s", "p-22b"],
       body: String.raw`The equation $x^2-10x+22=0$ has the solutions $5+\sqrt3$ and $5-\sqrt3$. Add them: $10$. Multiply them: $25-3=22$. The two numbers were already in the equation.
 
 :::theorem thm-vieta | Vieta's formulas | Vieta's formulas
@@ -444,7 +444,7 @@ If the roots are integers, the product is a strong condition. Only a few pairs o
 {{item:p-78c}}`
     },
     "A1.5.5": {
-      first: ["p-23u", "p-05r", "p-06r", "p-09b", "p-51w", "p-23s"],
+      essential: ["p-23u", "p-05r", "p-06r", "p-09b", "p-51w", "p-23s"],
       body: String.raw`Return to $\sqrt{x+4}=x$ from the last chapter. Squaring gives $x^2-x-4=0$, and
 $$x=\frac{1\pm\sqrt{17}}2.$$
 The left side of the original equation is not negative. So we need $x\ge0$, and only $\frac{1+\sqrt{17}}2$ survives.
@@ -533,7 +533,7 @@ If a radical appears twice, or beside its own square, give it a name. In $x+\sqr
 {{item:p-26h}}`
     },
     "A1.5.6": {
-      first: ["p-20l", "p-57r", "p-23p", "p-59s", "p-03a", "p-63r"],
+      essential: ["p-20l", "p-57r", "p-23p", "p-59s", "p-03a", "p-63r"],
       body: String.raw`Two numbers have the sum $5$ and the product $3$. What can we say about them without finding them? Here the unknown roots are $r$ and $s$, and we want expressions that do not change when $r$ and $s$ are exchanged:
 $$\begin{aligned}r^2+s^2&=(r+s)^2-2rs=25-6=19,\\(r-s)^2&=(r+s)^2-4rs=25-12=13,\\r^3+s^3&=(r+s)^3-3rs(r+s)=125-45=80,\\\frac1r+\frac1s&=\frac{r+s}{rs}=\frac53.\end{aligned}$$
 Each line is an identity from Chapter A1.1. The last one needs $rs\ne0$. If the sum is $5$ and the product is $0$, the numbers are $5$ and $0$. Then the first three lines are still right, but $\frac1r+\frac1s$ does not exist.
@@ -615,7 +615,7 @@ If $r^2-r-3=0$, then $r^2=r+3$. With this every higher power of $r$ becomes an e
 {{item:pf-rec}}`
     },
     "A1.5.7": {
-      first: ["p-17i", "p-08x", "p-09i", "p-57i", "p-72x"],
+      essential: ["p-17i", "p-08x", "p-09i", "p-57i", "p-72x"],
       body: String.raw`The equation $(x-1)^2=-4$ has no real solution. Mathematicians decided to calculate with a new number $i$ that has the property
 $$i^2=-1.$$
 A __complex number__ is a number $p+qi$ with real $p$ and $q$. We add and multiply as with letters and replace $i^2$ by $-1$. For example $(2+3i)(1-i)=2-2i+3i-3i^2=5+i$. The real numbers are the complex numbers with $q=0$.
@@ -2003,5 +2003,6 @@ Together there are $2+1+1=4$ polynomials, choice (B).`
     }
   },
   review: { title: "Review Problems", items: ["r-12q", "r-25p", "r-24t", "r-50e", "r-15d", "r-18m", "r-17q", "r-23x", "r-25a", "r-02t", "r-65p", "r-14t", "r-21t", "r-77c"] },
-  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-14", "ch-11", "ch-22", "ch-07", "ch-17", "ch-21", "ch-19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-13", "ch-14", "ch-11", "ch-22", "ch-07", "ch-17", "ch-21", "ch-19"] },
+  marks: { hard: ["p-99f", "p-19f", "p-17z", "p-78c", "r-18m", "r-14t", "r-21t", "r-77c", "ch-22", "ch-07", "ch-17"], veryHard: ["ch-21", "ch-19"] }
 };

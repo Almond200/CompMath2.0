@@ -766,5 +766,6 @@ So $\angle DCB=(26+y)^\circ$ and $\angle DBC=180^\circ-78^\circ-(26+y)^\circ=(76
     }
   },
   review: { title: "Review Problems", items: ["r-amc17", "r-fermat09", "r-fermat01", "r-ajhsme94", "r-bend", "r-fermat15", "r-cayley12", "r-mbmt22", "r-lehigh17", "r-fermat03", "r-pascal23", "r-ajhsme95", "r-arml10", "r-proof"] },
-  challenge: { title: "Challenge Problems", items: ["ch-hmmt", "ch-lehigh11", "ch-chmmc", "ch-ahsme61", "ch-ahsme54", "ch-ahsme72", "ch-lehigh12"] }
+  challenge: { title: "Challenge Problems", items: ["ch-hmmt", "ch-lehigh11", "ch-chmmc", "ch-ahsme61", "ch-ahsme54", "ch-ahsme72", "ch-lehigh12"] },
+  marks: { hard: ["ch-ahsme72", "ch-lehigh12"] }
 };

@@ -27,7 +27,7 @@ And yet there is a method that finds the answer in three short divisions. It is 
   },
   sections: {
     "N1.3.1": {
-      first: ["a-22b", "a-17l", "a-01a", "a-14l", "a-20c", "a-19u", "a-16a", "a-15b"],
+      essential: ["a-22b", "a-17l", "a-01a", "a-14l", "a-20c", "a-19u", "a-16a", "a-15b"],
       body: String.raw`:::definition def-gcd | Greatest common divisor and least common multiple | ; definition of gcd and lcm
 Let $a$ and $b$ be positive integers. The __greatest common divisor__ $\gcd(a,b)$ is the largest integer that divides both. The __least common multiple__ $\operatorname{lcm}(a,b)$ is the smallest positive integer that is a multiple of both. For three or more numbers we use the same words.
 :::
@@ -169,7 +169,7 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 {{item:a-14c}}`
     },
     "N1.3.2": {
-      first: ["b-14u", "b-25a", "b-71a", "b-09p", "b-10c", "b-76a"],
+      essential: ["b-14u", "b-25a", "b-71a", "b-09p", "b-10c", "b-76a"],
       body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We do not know the prime factors. But we know from Chapter N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
 
 Why is nothing lost on the way?
@@ -365,7 +365,7 @@ Every common divisor of two numbers divides their difference. So consecutive int
 {{item:pf-imo}}`
     },
     "N1.3.5": {
-      first: ["h-99u", "h-13b", "h-17m", "h-18m", "h-15a"],
+      essential: ["h-99u", "h-13b", "h-17m", "h-18m", "h-15a"],
       body: String.raw`Two weights of $84$ g and $30$ g are given, as many as we like of each. On a scale with two pans we may put them on both sides. Which differences can we weigh? A weight on the left counts positive and one on the right negative. So the question is: which numbers have the form $84x+30y$ with integers $x$ and $y$?
 
 On an old note we find three lines. In each of them one number cannot be read any more:
@@ -1286,5 +1286,6 @@ So the gcd is $3$, choice (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-15p", "a-11a", "r-lin", "a-13a", "r-gcd", "f-12c", "r-78a", "r-70a", "r-frac", "b-20u", "r-19p", "b-12p", "r-stair", "a-20m"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16p", "ch-25b", "ch-12l", "ch-20a", "ch-18a", "ch-21s", "ch-23a", "ch-17c"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16p", "ch-25b", "ch-12l", "ch-20a", "ch-18a", "ch-21s", "ch-23a", "ch-17c"] },
+  marks: { hard: ["a-19c", "a-14c", "f-04c", "f-20p", "f-16m", "f-23a", "f-21a", "ch-18a", "ch-21s", "ch-23a"], veryHard: ["ch-17c"] }
 };
