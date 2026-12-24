@@ -11,6 +11,11 @@
   const SUBJECTS = ['alg','cp','geo','nt'];
   // Questions near the estimate are most informative. The outer pairs cover a broad starting range.
   const PLACEMENT_OFFSETS = [0,-350,350,0,-250,250,0,-150,150,0,-100,100,0,-50,50];
+  // An easy start, for a reader who is new to contests: the first problems climb from an early AMC 8
+  // level by results, not from the middle of the scale. Every answer still counts against its own Elo.
+  const EASY_START = {elo:800, step:150, problems:5};
+  const easyTarget = picked => Math.max(400, picked.reduce((elo,item) =>
+    elo + (item.outcome === 'correct' ? item.firstMiss ? 0 : EASY_START.step : -EASY_START.step), EASY_START.elo));
   const PACES = { warmup: -200, matched: 50, stretch: 200 };
   const LENGTHS = [2, 3, 5];
   const canonical = id => root.ProblemCatalog?.canonicalId(root.MATH_PROBLEM_CATALOG, id) || id;
@@ -61,7 +66,7 @@
       optionalText(e.invalidDraft) && (e.focus == null || validId(e.focus)) && optionalFlag(e.external) && (e.limitMs == null || Number.isFinite(e.limitMs)) &&
       (e.placementSize == null || Number.isInteger(e.placementSize) && e.placementSize > 0)) ||
       (s != null && !(validId(s.id) && Number.isFinite(s.updated) && validId(s.focus) &&
-        validPace(s.pace) && Number.isInteger(s.length) && s.length > 0 && s.length <= MAX_SESSION_LENGTH && typeof s.placement === 'boolean' &&
+        validPace(s.pace) && Number.isInteger(s.length) && s.length > 0 && s.length <= MAX_SESSION_LENGTH && typeof s.placement === 'boolean' && optionalFlag(s.easy) &&
         typeof s.closed === 'boolean' && (!s.last || validId(s.last)) &&
         (!s.slot || validDraft(s.slot)) && (!s.round || validRound(s.round,s.placement))))) {
       throw Error('This Arena record could not be read.');
@@ -117,13 +122,14 @@
     if (root.StudyStorage?.enabled) return root.StudyStorage.editArenaSession(update);
     return change(state => update(state.session));
   }
-  function start(state, focus, pace, length) {
+  function start(state, focus, pace, length, easy = false) {
     if (state.session && !state.session.closed || !validId(focus) || !validPace(pace) || !LENGTHS.includes(length)) return false;
     const stats = ratings(state.events), placement = !stats.baseline;
     if (!placement && !SUBJECTS.includes(focus)) return false;
     state.session = { id: root.crypto?.randomUUID?.() || Date.now().toString(36) + '-' + Math.random().toString(36).slice(2),
       updated: Date.now(), focus: placement ? 'mixed' : focus, pace: placement ? 'matched' : pace,
-      length: placement ? PLACEMENT_SIZE - stats.overall.count : length, placement, closed: false, slot: null, last: null };
+      length: placement ? PLACEMENT_SIZE - stats.overall.count : length, placement, closed: false, slot: null, last: null,
+      ...(placement && easy && !stats.overall.count ? {easy:true} : {}) };
   }
   function remaining(state) {
     const s = state.session;
@@ -366,7 +372,8 @@
     const center = placement ? stats.overall.rating : targetRating(stats,focus,pace);
     const remaining = Math.max(1, session.length - picked.length);
     const gap = picked.reduce((sum,p) => sum + center - p.elo,0);
-    const target = placement ? center + (PLACEMENT_OFFSETS[picked.length] || 0) :
+    const target = placement && session.easy && picked.length < EASY_START.problems ? easyTarget(picked) :
+      placement ? center + (PLACEMENT_OFFSETS[picked.length] || 0) :
       center + Math.max(-100, Math.min(100,gap / remaining));
     let best = null, bestDistance = Infinity, bestPriority = -1;
     for (const p of pool) {

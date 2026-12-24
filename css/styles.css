@@ -2683,6 +2683,7 @@ body.is-landing .content { padding: 0 0 70px; }
 .bk-hero .bk-cover { flex: 0 0 180px; width: 180px; }
 .bk-hero-text { min-width: 0; }
 .bk-stats { margin: 0 0 14px; font-size: var(--fs-ui); color: var(--text-faint); }
+.bk-level { margin: -8px 0 14px; font-size: var(--fs-ui); color: var(--text-dim); }
 /* Reset textbook (owner, 2026-12-13): a blue text button like Settings' "Reset opened strategies",
    between the book's counts and its Continue button. */
 .bk-reset { display: block; margin: -6px 0 14px; padding: 0; border: 0; background: none; font: inherit; font-size: var(--fs-ui); color: var(--accent); cursor: pointer; }
