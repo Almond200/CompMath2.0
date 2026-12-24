@@ -69,6 +69,19 @@ const NONE = ['ptolemy', 'vieta', 'heron', 'distance', 'sum', 'counting', 'inver
     await search(page, 'geometric probability');
     const card = page.locator('.card-topic-result');
     assert.match(await card.textContent(), /TOPIC/);
+    // Its box of figures, and one for a topic with no subtopics, whose numbers match the topic's page.
+    assert.deepEqual(await card.locator('.rs-stats .rs-k').allTextContents(), ['Problems', 'Contests', 'Rating']);
+    await search(page, 'clock problems');
+    assert.deepEqual(await card.locator('.rs-stats .rs-k').allTextContents(), ['Problems', 'Contests', 'Rating', 'Cards']);
+    const said = await card.locator('.rs-stats .rs-v').allTextContents();
+    assert.ok(await card.locator('.rs-wrap').evaluateAll(v => v.every(x => x.scrollWidth <= x.clientWidth)), 'no figure is cut off');
+    await card.click();
+    await page.waitForSelector('.tp-stats', { timeout: 5000 });
+    const stats = await page.locator('.tp-stats .pf-stat').allTextContents();
+    assert.equal(parseInt(said[0]), parseInt(stats[0]), `${said[0]} / ${stats[0]}`);
+    assert.ok(stats.some(x => x === said[2].match(/^Median (\d+)/)[1] + 'median rating'), `${said[2]} / ${stats.join(' | ')}`);
+    await page.goBack(); await page.waitForSelector('.card-topic-result');
+    await search(page, 'geometric probability');
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `no overflow at ${width}`);
     await card.click();
     await page.waitForFunction(() => location.hash === '#/browse/topics/cp.prob.geom', null, { timeout: 5000 });

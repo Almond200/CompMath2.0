@@ -2998,6 +2998,9 @@ a.card-result { color: var(--text); text-decoration: none; }
 .rs-k { flex: none; width: 66px; font-size: var(--fs-2xs); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); }
 .rs-v { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .rs-n { flex: none; font-size: var(--fs-sm); color: var(--text-faint); }
+/* A topic's figures wrap, so no number is cut off; its card names end in an ellipsis like a lesson's. */
+.rs-stats .rs-k { width: 72px; }
+.rs-stats .rs-wrap { white-space: normal; }
 .rs-more-line { color: var(--text-faint); font-size: var(--fs-sm); }
 /* A card's place (subject and topic) always sits on its own line under the badges. */
 .card-meta .card-crumb { flex-basis: 100%; margin-left: 0; }
