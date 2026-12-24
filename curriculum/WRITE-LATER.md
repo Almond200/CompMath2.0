@@ -3,9 +3,9 @@
 Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (owner: "We can rewrite some missing content later"). Nothing here is started, and nothing here is copied from the old books: they are in [archive/old-textbooks/](../archive/old-textbooks/README.md) for reference only.
 
 1. **Olympiad Proofs.** No new book covers proof writing as a subject of its own. The volumes teach proofs where they are needed.
-2. **Two topics have no section:** calendar problems (`alg.word.units.calendar`) and perimeters of polygons (`geo.poly.general.perim`).
+2. **One topic has no section:** perimeters of polygons (`geo.poly.general.perim`). Calendar problems are Section N1.7.6 since 2026-12-24 (CR-20).
 3. **Further reading.** The old books listed outside reading for every chapter (`archive/old-textbooks/js/data/learn/further-reading.js`). The new books have none.
-4. **191 cards that an old lesson taught and no new section links.** This is a list of missing *links*, not of missing mathematics: many of these ideas are taught in the new books under another name (Euler's formula and polar form are in A2.20, for example). For each card, first look for the section that teaches it and add the card to that section's Reference cards; only what is then left needs writing.
+4. **184 cards that an old lesson taught and no new section links** (191 before CR-20 taught seven of them; Nim and the Sprague–Grundy theorem was left out on purpose). This is a list of missing *links*, not of missing mathematics: many of these ideas are taught in the new books under another name (Euler's formula and polar form are in A2.20, for example). For each card, first look for the section that teaches it and add the card to that section's Reference cards; only what is then left needs writing.
 
 ## The cards, by the first old book that taught them
 
@@ -30,7 +30,6 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 
 ### AMC Number Theory
 - Numbers Worth Recognizing (`recognition-numbers`), old M1.2 Primes and prime factorization
-- Calendar and Day-of-the-Week Problems (`calendar-problems`), old M1.5 Counting multiples and calendars
 - A Polynomial Expression Divisible by a Linear One (`poly-divisible-linear`), old M4.6 When one expression divides another
 - Counting Integer-Sided Triangles by Perimeter (`integer-triangles-perimeter`), old M5.5 Pythagorean triples and integer triangles
 
@@ -41,7 +40,6 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 - Most Edges in a Disconnected Graph (`disconnected-graph-edges`), old R7.3 Graphs
 - Proof by Cases (`proof-by-cases`), old R7.6 Logic puzzles and cases
 - Without Loss of Generality (`wlog-symmetry`), old R7.6 Logic puzzles and cases
-- Strategy Stealing and Symmetry Strategies (`strategy-stealing`), old R8.4 Graph coloring and games
 - Nim & the Sprague–Grundy Theorem (`sprague-grundy`), old R8.4 Graph coloring and games
 - Product of Two Uniform Variables (`product-of-uniforms`), old R9.4 Continuous probability
 
@@ -85,13 +83,10 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 - Cotangent–Tangent Telescoping (`cot-tan-telescoping`), old A7.5 Between algebra and trig: substitutions, telescoping trig sums
 - Antisymmetric $(a-b)(b-c)(c-a)$ Factorizations (`antisymmetric-factorization`), old A8.2 Symmetry, cyclic expressions, clever rearrangements
 - Sums of Fourth and Higher Powers (`higher-power-sums`), old A9.2 More interpolation and finite differences
-- Integer-Valued Polynomials (`integer-valued-polynomials`), old A9.2 More interpolation and finite differences
 - Generalized Binomial Series (`generalized-binomial-series`), old A9.2 More interpolation and finite differences
 - High-Power Sine and Cosine Sums (`even-power-sin-cos-sums`), old A9.5 Inequalities and substitutions beyond routine AIME
 
 ### AIME Number Theory
-- Sum of Largest Odd Divisors (`largest-odd-divisor-sum`), old N1.4 Divisors with square, parity or residue conditions
-- Parity of $\sigma(n)$ (`sigma-parity`), old N1.4 Divisors with square, parity or residue conditions
 - Binary Quadratic Forms (`binary-quadratic-forms`), old N8.5 Diophantine methods beyond elementary AIME
 - Sums of Three and Four Squares (`sum-of-three-squares`), old N8.5 Diophantine methods beyond elementary AIME
 - Gaussian & Eisenstein Integers (`gaussian-integers`), old N8.5 Diophantine methods beyond elementary AIME
@@ -153,7 +148,6 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 - Chevalley–Warning Theorem (`chevalley-warning`), old D3.2 Thue's lemma and Chevalley-Warning
 - Cauchy–Davenport Theorem (`cauchy-davenport`), old D3.3 Sumsets: Cauchy-Davenport and Erdős-Ginzburg-Ziv
 - Erdős–Ginzburg–Ziv Theorem (`erdos-ginzburg-ziv`), old D3.3 Sumsets: Cauchy-Davenport and Erdős-Ginzburg-Ziv
-- Beatty's Theorem (Rayleigh) (`beatty-theorem`), old D4.4 Beatty sequences and floor sums
 
 ### Olympiad Combinatorics
 - Exponential Generating Functions (EGF) (`exponential-generating-functions`), old K1.2 Generating functions for labeled objects and partitions
@@ -178,7 +172,6 @@ Made on 2026-12-23, when the twelve textbooks replaced the thirteen old ones (ow
 - Hexagonal Grids and Pick's Theorem (`picks-hexagonal-grid`), old K5.3 Lattices
 
 ### Olympiad Geometry
-- Phantom Point Method (`phantom-point`), old O1.2 Directed angles and phantom points
 - $\sqrt{bc}$ Inversion (`sqrt-bc-inversion`), old O1.3 Inversion
 - Projective Transformations (`projective-transformations`), old O1.4 Projective transformations and moving points
 - The Gliding Principle (`gliding-principle`), old O1.4 Projective transformations and moving points

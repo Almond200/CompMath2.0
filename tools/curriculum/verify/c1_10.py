@@ -337,4 +337,33 @@ for z in product(range(5), repeat=8):
     if (a + b + c) % 5 or (d + e) % 5 or (f_ + g + h) % 5 or (a + d + f_) % 5 or (b + g) % 5 or (c + e + h) % 5 or (a + h) % 5 or (c + f_) % 5: continue
     tot += prod(cnt[x] for x in z)
 assert tot == 3073; let("ch-22f", tot % 100)
+# C1.10.5: every game is searched from its end
+from functools import lru_cache
+def wins(moves, n, last_loses=False):  # marks of 0..n: True if the player to move can force a win
+    W = [last_loses]
+    for s in R(1, n): W.append(any(m <= s and not W[s - m] for m in moves))
+    return W
+first = lambda moves, n, **k: [m for m in moves if not wins(moves, n, **k)[n - m]]
+assert first(R(1, 3), 10) == [2] and first(R(1, 4), 24) == [4]; let("c-24", "C")
+for k in R(1, 7): assert [s for s in R(0, 60) if not wins(R(1, k), 60)[s]] == list(R(0, 60))[::k + 1]
+G = [None] * 2008; G[2007] = False
+for m in range(2006, 1, -1): G[m] = any(G[j] is False for j in R(m + 1, min(2 * m, 2007)))
+ex("ex-cal07", max(m for m in R(2, 2006) if not G[m]))
+@lru_cache(None)
+def line(t):  # 2020 AMC 10B 16 on a grid of half units: gaps (lengths) that are still open, a move at a point more than 1 from all others
+    return any(not line(tuple(sorted(x for x in t[:i] + t[i + 1:] + (p - 3, g - p - 3) if x >= 0))) for i, g in enumerate(t) for p in R(0, g))
+assert all(line((2 * n,)) for n in R(5, 11)); ex("ex-20b", "A")
+def domino(h, w):
+    cells = [(1 << (r * w + c)) for r in range(h) for c in range(w)]
+    D = [cells[r * w + c] | cells[r * w + c + 1] for r in range(h) for c in range(w - 1)] + [cells[r * w + c] | cells[r * w + w + c] for r in range(h - 1) for c in range(w)]
+    turn = {d: sum(1 << (h * w - 1 - b) for b in range(h * w) if d >> b & 1) for d in D}
+    @lru_cache(None)
+    def win(s): return any(not s & d and not win(s | d) for d in D)
+    return win(0), any(d & turn[d] for d in D)
+assert domino(2, 4)[1] is False and not domino(2, 4)[0] and not domino(4, 4)[0] and domino(1, 6)[0] and domino(1, 6)[1] and domino(5, 6 - 2)[1] and domino(8, 8 - 7)[1] and not any(domino(h, w)[1] for h, w in ((2, 2), (4, 4), (2, 4))); let("c-board", "A")
+let("g-50", only(first(R(1, 6), 50))); let("g-hund", only(first(R(1, 10), 100))); let("g-last", only(first(R(1, 3), 30, last_loses=True)))
+@lru_cache(None)
+def two(a, b): return any(not two(a - m, b) for m in R(1, a)) or any(not two(a, b - m) for m in R(1, b))
+let("g-piles", only(m for m in R(1, 19) if not two(12, 19 - m))); let("g-bar", 4 * 6 - 1)
+let("g-12l", next(g for g in R(1, 20) if 2**g - 1 >= 1000)); let("r-rook", only(m for m in R(1, 7) if not two(8 - 3, 7 - m)))
 done()

@@ -2645,6 +2645,10 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "N1.7.5",
        "title": "Residue cycles and units digits"
+      },
+      {
+       "id": "N1.7.6",
+       "title": "Weekdays and leap years"
       }
      ]
     },
@@ -3291,6 +3295,10 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "N3.9.5",
        "title": "Integrated late-AIME problem laboratory"
+      },
+      {
+       "id": "N3.9.6",
+       "title": "Complementary floor sequences (Optional)"
       }
      ]
     }
@@ -3577,6 +3585,10 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "C1.10.4",
        "title": "Constraint propagation, casework and completeness"
+      },
+      {
+       "id": "C1.10.5",
+       "title": "Games and winning strategies"
       }
      ]
     }
@@ -3705,6 +3717,10 @@ window.MATH_CURRICULUM_SHELF = {
       {
        "id": "C2.4.6",
        "title": "Bounds, constructions and attainable equality"
+      },
+      {
+       "id": "C2.4.7",
+       "title": "Winning and losing positions"
       }
      ]
     },

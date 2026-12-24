@@ -300,3 +300,21 @@ The owner approved Volumes I and III and asked for a last look at how the materi
 - *Twelve lessons name the earlier lesson they return to:* A2.2.5 (A1.3.5), A3.7.1 (A2.10.1), G2.14.7 (G1.9.2), G3.1.2 (G1.2.4), G3.3.1 (G2.4.4), G3.4.1 (G2.13.4), N2.8.4 (N1.8.5), N2.10.3 (N1.6.3), C2.9.2 (C1.7.6), C3.1.7 (C1.2.6), C3.1.8 (C1.10.4) and C3.2.3 (C2.5.6).
 - *Prerequisite lists that named a whole book* ("N1", "A1, A2") now name the sections, in 13 chapters. C2.1 sent the reader to A2.1.3 for the number of subsets, which C1.1.4 already gives.
 - *The last chapters of A1, G1 and C1* say what Volume II opens with. A2.13.6 no longer cites a later optional lesson, and G2.11 no longer points on from one.
+
+## CR-20 · What an outside reader recommended (2026-12-24)
+
+The owner passed on a reader's list of topics to strengthen for the AMC and AIME. Each was compared with the twelve books and with unused archive problems. Every topic was added, because each has either a contest record or a card that no lesson taught. Nothing was moved or renumbered; new sections stand at the end of their chapters.
+
+| Topic | Home | Why there |
+|---|---|---|
+| Combinatorial games, first steps | C1.10.5 (new) | Follows the chapter's question "does this hold in every case?"; needs only remainders. |
+| Winning and losing positions, strategy stealing | C2.4.7 (new) | Uses the pigeonhole principle to prove that the marks repeat, and pairs squares as in the chapter's invariants. C3.10.5 continues with payoffs. |
+| Calendar arithmetic | N1.7.6 (new) | The first use of congruences on something familiar; the topic had no section. |
+| Beatty's theorem | N3.9.6 (new, optional) | A floor count, beside the floor sums; olympiad background and not needed later. |
+| Parity of $\sigma(n)$ | N2.4.2 | One line from the product formula. |
+| Largest odd divisors | N3.4.2 | The sum that does not need the divisor exchange. |
+| Reciprocal sums over the roots | A3.3.1 | The chapter's opening question is one. |
+| Integer-valued polynomials | A3.7.2 | A consequence of the binomial basis; the quadratic case is A2.6.3. |
+| Phantom points | G3.1.5 | A route to choose when the direct chase stops. |
+
+Left out: Nim sums and the Sprague–Grundy theorem. The contest problems found are solved by marking, pairing or copying. The count of concept sections is 821.

@@ -27,7 +27,7 @@ def coverage():
             target, = re.findall(r'\*\*Independent check for (\w2\.\d+)\.\*\*', doc)
             assert target in known and target[0] == c['id'][0]
             assert doc.count('**Design revision.**') == doc.count('**Author check.**') == 1
-    assert len(existing) == 207
+    assert len(existing) == 209
     sources = list((ROOT / 'js/data/curriculum').glob('*-2/??.??.js'))
     # Check explicit Volume I section references in all written Volume II chapters.
     for p in sources + list((ROOT / 'js/data/curriculum').glob('*-2/matter.js')):

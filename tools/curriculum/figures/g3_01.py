@@ -259,4 +259,25 @@ assert close(dist(A,B),5.5)
 draw("threshold","Two fixed sides and a third that can change",
      "Only the side $AB$ changes. The angle at $C$ grows with it.",
      dict(A=A,B=B,C=C),"BCA","AB","",lengths=[("CA","3",-1),("CB","4",1),("AB","d",1)])
+# Building the point first (Section G3.1.5)
+from math import tan, cos
+A,B,C,D=(0,0),(6,0),(6,6),(0,6)
+Q=(3,6-3*sqrt(3))
+assert close(Q[1]/3,tan(radians(15))) and close(dist(Q,D),6) and close(dist(Q,C),6)
+draw("phantom","A square ABCD with a point Q inside. Triangle QDC is equilateral, and QA and QB are drawn",
+     r"$Q$ is built so that $QDC$ is equilateral. The marked sides are equal.",
+     dict(A=A,B=B,C=C,D=D,Q=Q),"ABCDA","QD QC","AQB","",ticks="DA,DQ,DC,QC",width=330,prefs=dict(Q=90))
+L,O,V,E=(0,23),(0,0),(20,0),(20,23)
+R=(10,23+sqrt(23**2-100)); X=sub(R,(0,23))
+assert all(close(dist(X,p),23) for p in (O,V,R)) and close(dist(R,E),23)
+draw("lover","A rectangle LOVE with a point R above side LE. The point X is R moved down by the length of LO",
+     "All the marked segments have length $23$.",
+     dict(L=L,O=O,V=V,E=E,R=R,X=X),"LOVERL","XO XV XR","","LE",ticks="LO,VE,RE,RL,XO,XV,XR",width=330,prefs=dict(X=-90))
+B,C=(0,0),(10,0)
+A=(5,5*tan(radians(50))); D=(5,5*sqrt(3))
+P=meet(B,deg(10),C,add(C,deg(150)))
+assert close(dist(B,P),dist(B,A)) and close(dist(B,D),10)
+draw("ten","Triangle ABC with the point P inside and the equilateral triangle BCD, whose vertex D lies above A",
+     r"The equilateral triangle $BCD$. The triangles $ABD$ and $PBC$ are congruent.",
+     dict(A=A,B=B,C=C,D=D,P=P),"ABCA","BPC","BDA","DC AP",width=430,prefs=dict(A=0,P=80))
 book.write()

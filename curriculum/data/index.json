@@ -2839,6 +2839,10 @@
       {
        "id": "N1.7.5",
        "title": "Residue cycles and units digits"
+      },
+      {
+       "id": "N1.7.6",
+       "title": "Weekdays and leap years"
       }
      ],
      "basis": "Proposed",
@@ -3529,6 +3533,10 @@
       {
        "id": "N3.9.5",
        "title": "Integrated late-AIME problem laboratory"
+      },
+      {
+       "id": "N3.9.6",
+       "title": "Complementary floor sequences (Optional)"
       }
      ],
      "basis": "Proposed",
@@ -3835,6 +3843,10 @@
       {
        "id": "C1.10.4",
        "title": "Constraint propagation, casework and completeness"
+      },
+      {
+       "id": "C1.10.5",
+       "title": "Games and winning strategies"
       }
      ],
      "basis": "Proposed",
@@ -3971,6 +3983,10 @@
       {
        "id": "C2.4.6",
        "title": "Bounds, constructions and attainable equality"
+      },
+      {
+       "id": "C2.4.7",
+       "title": "Winning and losing positions"
       }
      ],
      "basis": "Proposed",

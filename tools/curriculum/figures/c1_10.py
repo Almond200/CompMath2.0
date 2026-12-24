@@ -70,4 +70,44 @@ P = (0, 2, 7, 15, 19); f.seg((0, 0), (19, 0), "key")
 for p in P: f.dot((p, 0)); put(f, (p, -1.4), str(p), 16)
 for a, b in zip(P, P[1:]): put(f, ((a + b) / 2, 1.1), str(b - a), 16)
 keep(f)
+# Section C1.10.5: games
+def stone(f, p, r, shade=False):
+    if shade: f.poly([ray(p, 10 * j, r) for j in range(36)], "ff")
+    f.circle(p, r, "key" if shade else "given")
+
+
+bad = [0]
+for n in range(1, 13):
+    if all(n - m not in bad for m in (1, 2, 3) if m <= n): bad.append(n)
+assert bad == [0, 4, 8, 12]
+f = Fig("stones", "The numbers from 1 to 12 in a row of circles. The circles with 4, 8 and 12 are shaded. Lines from 5, 6 and 7 join and lead with an arrow to 4.",
+        "The numbers of stones. The shaded numbers are bad for the player whose turn it is. From $5$, $6$ and $7$ we can leave $4$.", (.4, 12.6, -.7, 1.3), width=480)
+for n in range(1, 13): stone(f, (n, 0), .36, n in bad); put(f, (n, 0), str(n), 14)
+for m in (1, 2, 3): f.seg((4 + m, .4), (4 + m, .95))
+f.seg((7, .95), (4, .95)); f.arrow((4, .95), (4, .4))
+keep(f)
+
+f = Fig("copy", "Two piles of seven stones, drawn as two columns. In the left pile the top three stones are crossed out by a dashed frame with the label first, in the right pile the top three have a frame with the label second.",
+        "The first player takes three stones from one pile. The second player takes three from the other, and the piles are equal again.", (-1.6, 6.6, -.7, 7.3), width=300)
+for x in (0, 5):
+    for k in range(7): stone(f, (x, k), .4, k < 4)
+    for a, b in (((x - .6, 3.5), (x + .6, 3.5)), ((x + .6, 3.5), (x + .6, 6.6)), ((x + .6, 6.6), (x - .6, 6.6)), ((x - .6, 6.6), (x - .6, 3.5))): f.seg(a, b, "aux")
+put(f, (1.45, 5), "first", 15); put(f, (3.4, 5), "second", 15)
+keep(f)
+
+P = [ray((0, 0), 40, 2.6), ray((0, 0), 150, 2.4)]; Q = [mul(p, -1) for p in P]; rc = .8
+allc = [(0, 0)] + P + Q
+assert all(math.dist(a, b) >= 2 * rc for i, a in enumerate(allc) for b in allc[:i]) and all(math.hypot(*a) + rc <= 4 for a in allc)
+f = Fig("coins", "A round table with a coin in the center. A coin with middle P lies on one side and its copy with middle P prime at the opposite place. A second pair of coins lies in the same way. A dashed line joins P and P prime through the center.",
+        "After the coin in the center, each coin with the middle $P$ is answered by a coin with the middle $P'$.", (-4.2, 4.2, -4.2, 4.2), width=290)
+f.circle((0, 0), 4, "given"); stone(f, (0, 0), rc, True); f.dot((0, 0))
+for a in allc[1:]: f.circle(a, rc, "given")
+f.seg(P[0], Q[0], "aux"); f.dot(P[0]); f.dot(Q[0]); f.point(P[0], "P", at=100); f.point(Q[0], "P′", at=-80)
+keep(f)
+
+f = Fig("rook", "A board with eight columns and eight rows. A rook, drawn as a circle with the letter R, stands in the third column of the bottom row. Arrows lead from it to the right and up. The top right square is shaded.",
+        "The rook $R$ and the shaded corner.", (-.2, 8.2, -.2, 8.2), width=260)
+cell(f, 7, 7); grid(f, 8, 8); f.circle((2.5, .5), .36, "key"); put(f, (2.5, .5), "R", 14)
+f.arrow((2.95, .5), (4.5, .5), "key"); f.arrow((2.5, .95), (2.5, 2.5), "key")
+keep(f)
 done()

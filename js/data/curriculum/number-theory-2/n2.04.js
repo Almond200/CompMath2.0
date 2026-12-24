@@ -105,6 +105,20 @@ With $f(d)=1$ this gives $\tau$, and with $f(d)=d$ it gives $\sigma$. Problems a
 
 {{item:ex-pumac19}}
 
+### When is σ(n) odd?
+
+Compute a few divisor sums and look only at their parity.
+$$\begin{array}{c|cccccccccc}n&1&2&3&4&5&6&7&8&9&10\\\hline\sigma(n)&1&3&4&7&6&12&8&15&13&18\end{array}$$
+The sum is odd for $n=1,2,4,8,9$. All of these are squares or doubled squares.
+
+:::theorem thm-sigmaodd | Odd divisor sums | ; parity of σ
+$\sigma(n)$ is odd exactly when $n$ is a square or twice a square.
+:::
+
+__Proof.__ A product is odd exactly when every factor is odd, so look at one prime power at a time. For $p=2$ the factor $1+2+\dots+2^e$ is always odd. For an odd prime $p$ the factor $1+p+\dots+p^e$ is a sum of $e+1$ odd numbers, and it is odd exactly when $e$ is even. So $\sigma(n)$ is odd exactly when every odd prime has an even exponent in $n$, while the exponent of $2$ is free. If that exponent is even, $n$ is a square. If it is odd, $n$ is twice a square. $\square$
+
+{{item:ex-sigmaodd}}
+
 ### Practice
 
 {{item:p-amc21}}
@@ -112,6 +126,8 @@ With $f(d)=1$ this gives $\tau$, and with $f(d)=d$ it gives $\sigma$. Problems a
 {{item:p-hmmt02}}
 
 {{item:p-pumac10s}}
+
+{{item:p-proper}}
 
 {{item:p-smt21}}
 
@@ -240,13 +256,14 @@ Two different numbers are in play and should not be confused. The count of units
   close: {
     body: String.raw`### What this chapter established
 
-$\varphi(n)=n\prod_{p\mid n}\left(1-\frac1p\right)$, by inclusion and exclusion ({{ref:thm-phiformula}}). The functions $\varphi$, $\tau$ and $\sigma$ are multiplicative because divisors and units of $mn$ split into pairs ({{ref:thm-multfn}}), and divisor sums of multiplicative functions are multiplicative ({{ref:thm-divsumfn}}). Euler's exponent can be lowered to $\operatorname{lcm}\varphi(q_i)$ over the prime power parts ({{ref:thm-lcmexp}}), and modulo a prime exactly $\varphi(d)$ residues have order $d$ ({{ref:thm-ordcount}}). Sorting by gcd gives $\sum_{d\mid n}\varphi(d)=n$ ({{ref:thm-gauss}}), and pairing $k$ with $n-k$ gives the sum $\frac{n\varphi(n)}2$ of the units ({{ref:thm-unitsum}}).
+$\varphi(n)=n\prod_{p\mid n}\left(1-\frac1p\right)$, by inclusion and exclusion ({{ref:thm-phiformula}}). The functions $\varphi$, $\tau$ and $\sigma$ are multiplicative because divisors and units of $mn$ split into pairs ({{ref:thm-multfn}}), and divisor sums of multiplicative functions are multiplicative ({{ref:thm-divsumfn}}). $\sigma(n)$ is odd exactly for squares and doubled squares ({{ref:thm-sigmaodd}}). Euler's exponent can be lowered to $\operatorname{lcm}\varphi(q_i)$ over the prime power parts ({{ref:thm-lcmexp}}), and modulo a prime exactly $\varphi(d)$ residues have order $d$ ({{ref:thm-ordcount}}). Sorting by gcd gives $\sum_{d\mid n}\varphi(d)=n$ ({{ref:thm-gauss}}), and pairing $k$ with $n-k$ gives the sum $\frac{n\varphi(n)}2$ of the units ({{ref:thm-unitsum}}).
 
 ### Signals to look for
 
 - "How many numbers coprime to", or fractions in lowest terms with a fixed denominator: $\varphi$, and for an interval, full blocks plus a remainder.
 - A sum of the numbers coprime to $n$: pair $k$ with $n-k$.
 - A sum over all divisors, or a function given prime by prime: compute it on prime powers and multiply.
+- The parity of a divisor sum: squares and doubled squares.
 - A huge exponent modulo a composite number: the lcm of the prime power parts' $\varphi$, not $\varphi(n)$ itself.
 - "Find all $n$ with $\varphi(n)=\dots$": each prime $p$ of $n$ has $p-1\mid\varphi(n)$.
 - A sum over $k\le n$ that depends only on $\gcd(k,n)$: sort by the gcd and weight by $\varphi$.
@@ -260,10 +277,45 @@ Chapter N2.5 follows single prime exponents, $v_p$, through factorials and expre
 - [[eulers-totient]] $\varphi(n)$, found from the distinct primes of $n$.
 - [[eulers-theorem]] Euler's exponent, and how splitting the modulus lowers it.
 - [[multiplicative-functions]] $\varphi$, $\tau$ and $\sigma$, which split over coprime factors.
+- [[sigma-parity]] When $\sigma(n)$ is odd.
 - [[coprime-residue-sum]] The units modulo $n$ add up to $\frac{n\varphi(n)}2$.
 - [[totient-divisor-sum]] $\sum_{d\mid n}\varphi(d)=n$, by sorting $1,\dots,n$ by their gcd with $n$.`
   },
   items: {
+    "ex-sigmaodd": {
+      kind: "example", 
+      title: "Counting odd divisor sums",
+      problem: String.raw`For how many of the integers $n=1,2,\dots,1000$ is $\sigma(n)$ odd?`,
+      solution: String.raw`By {{ref:thm-sigmaodd}} count the squares and the doubled squares up to $1000$. There are $31$ squares, since $31^2=961$ and $32^2=1024$. A doubled square $2k^2\le1000$ needs $k^2\le500$, so $k\le22$.
+
+No number is of both kinds, since the exponent of $2$ is even in a square and odd in a doubled square. The count is $31+22=53$.`
+    },
+    "p-proper": {
+      kind: "practice", answer: "521", prompt: "Enter a number.",
+      title: "Proper divisors",
+      problem: String.raw`The proper divisors of $n$ are its positive divisors other than $n$ itself. For how many of the integers $n=1,2,\dots,1000$ is the sum of the proper divisors odd? (For $n=1$ the sum is $0$.)`,
+      solution: String.raw`The sum is $\sigma(n)-n$, which is odd exactly when $\sigma(n)$ and $n$ have different parity.
+
+- $n$ even and $\sigma(n)$ odd: $n$ is an even square or twice a square. There are $15$ even squares up to $1000$ and $22$ doubled squares, together $37$.
+- $n$ odd and $\sigma(n)$ even: $n$ is odd and not a square. There are $500$ odd numbers, and $16$ of them are squares, $1^2,3^2,\dots,31^2$. That leaves $484$.
+
+The total is $37+484=521$.`
+    },
+    "ch-bmt25": {
+      kind: "practice", slug: "2025-bmt-discrete-math-8", answer: "13328", prompt: "Enter a number.",
+      hints: [String.raw`Even divisors do not affect whether $h(k)$ is odd. Which odd divisors count?`],
+      solution: String.raw`__Reduce to odd divisors.__ Only the parity of $h(k)$ matters, and even divisors do not change it. So $h(k)$ is odd exactly when the number of odd divisors $y$ of $k$ with $\sigma(y)$ even is odd. An odd $y$ has $\sigma(y)$ odd exactly when it is a square ({{ref:thm-sigmaodd}}).
+
+__Count them.__ We have $N=2^{55}\cdot3^4\cdot5^{27}\cdot101^5$. Let $3^a5^b101^c$ be the odd part of $k$. It has $P=(a+1)(b+1)(c+1)$ divisors, and
+$$Q=\left(\left\lfloor\tfrac a2\right\rfloor+1\right)\left(\left\lfloor\tfrac b2\right\rfloor+1\right)\left(\left\lfloor\tfrac c2\right\rfloor+1\right)$$
+of them are squares. We need $P-Q$ odd, so exactly one of $P$ and $Q$ is odd.
+
+- $P$ is odd when $a,b,c$ are all even: $3\cdot14\cdot3=126$ triples with $a\le4$, $b\le27$, $c\le5$.
+- $Q$ is odd when each exponent leaves remainder $0$ or $1$ on division by $4$: $a\in\{0,1,4\}$, $14$ values of $b$, $c\in\{0,1,4,5\}$. That gives $3\cdot14\cdot4=168$ triples.
+- Both are odd when all exponents are multiples of $4$: $2\cdot7\cdot2=28$ triples.
+
+So $126+168-2\cdot28=238$ triples work. The exponent of $2$ is free, with $56$ values. The answer is $56\cdot238=13328$.`
+    },
     "open-36": {
       kind: "checkpoint",
       q: String.raw`How many of the integers $1,2,\dots,36$ have no common factor with $36$ other than $1$?`,
@@ -660,5 +712,5 @@ __Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid t
     }
   },
   review: { title: "Review Problems", items: ["r-phi1000", "r-sigma360", "r-80", "r-ord10", "r-sumunits100", "r-inv24", "r-half", "r-hmmt23", "r-hmmt21", "r-lehigh21", "r-amc23"] },
-  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-chmmc12s", "ch-chmmc21", "ch-pumac16", "ch-hmmt17"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac10", "ch-pumac25", "ch-chmmc12s", "ch-chmmc21", "ch-pumac16", "ch-bmt25", "ch-hmmt17"] }
 };

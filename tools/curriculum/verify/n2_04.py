@@ -160,6 +160,17 @@ assert order(2, 125) == 100
 V["ch-chmmc12s"] = sum(1 for a in range(1, 126) for b in range(1, 101) if pow(a, b, 125) == 1)
 assert sum(math.gcd(b, 100) for b in range(1, 101)) == 520
 
+# CR-20: parity of sigma, by listing divisors
+sig = [0] * 1001
+for d in range(1, 1001):
+    for m in range(d, 1001, d): sig[m] += d
+assert [n for n in range(1, 1001) if sig[n] % 2] == sorted({k * k for k in range(1, 32)} | {2 * k * k for k in range(1, 23)}) and sum(s % 2 for s in sig[1:]) == 53
+V["p-proper"] = sum((sig[n] - n) % 2 for n in range(1, 1001))
+def sg(f): return math.prod(sum(p ** j for j in range(e + 1)) for p, e in f)
+def h_odd(a, b, c):  # h(3^a 5^b 101^c) modulo 2, straight from the definition
+    return sum(1 for i in range(a + 1) for j in range(b + 1) for k in range(c + 1) if sg(((3, i), (5, j), (101, k))) % 2 == 0) % 2
+assert 2025 * 202 ** 5 * 20 ** 25 == 2 ** 55 * 3 ** 4 * 5 ** 27 * 101 ** 5
+V["ch-bmt25"] = 56 * sum(h_odd(a, b, c) for a in range(5) for b in range(28) for c in range(6))
 V = {k: (v if isinstance(v, str) else sp.nsimplify(v)) for k, v in V.items()}
 LETTER = {k: (l, sp.nsimplify(v)) for k, (l, v) in LETTER.items()}
 finish("number-theory-2/N2.4", V, LETTER)

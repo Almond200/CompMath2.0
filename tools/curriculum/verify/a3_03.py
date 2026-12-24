@@ -288,4 +288,10 @@ V["period"] = sum(sp.cos(2*sp.pi*j)==1 for j in [1,sp.Rational(1,2),-2])
 V["collide"] = len({i+j+2*k for i in [-1,1] for j in [-1,1] for k in [-1,1]})
 V["budget"] = sp.div(sp.prod(x-j for j in range(1,6))*(x+1)**2,sp.prod(x-j for j in range(1,5))*(x+1)**2,x)[0].as_poly(x).degree()
 assert sp.rem(3-2*(x-2)-sp.Rational(5,9)*(x-2)**2,(x-2)**2,x)==7-2*x
+# CR-20: reciprocal sums, from the numerical roots
+_t = sp.Symbol("t")
+_rt = sp.Poly(x**3 - 4*x + 1, x).nroots(n=30); assert abs(sum(1/(2 - r) for r in _rt) - 8) < 1e-20 and abs(sum(1/(2 - r)**2 for r in _rt) - 52) < 1e-18
+assert sp.expand((x**3 - x + 1).subs(x, -1 + _t)) == 1 + 2*_t - 3*_t**2 + _t**3
+V["p-omega"] = sp.nsimplify(sp.re(sum(1/(2 - r) for r in sp.Poly(x**5 - 1, x).nroots(n=30))), rational=True, tolerance=1e-20)
+V["p-smt18"] = sp.Rational(sum(range(1, 2019)), 2018 - 1345)
 finish("algebra-3/A3.3", V, LETTER)

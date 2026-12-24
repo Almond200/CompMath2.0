@@ -44,6 +44,25 @@ __Restrictions.__ The theorem says exactly which roots survive, and the practica
 
 {{item:ex-hmmt09}}
 
+### Reciprocals of distances to the roots
+
+Sums such as $\sum\frac1{r-r_i}$ are frequent enough to deserve a shortcut. Write $P(r+t)$ as a polynomial in $t$. Its lowest coefficients already contain the answer.
+
+:::theorem thm-recip | Reciprocal sums over the roots | ; sum of reciprocals of $r-r_i$
+Let $P$ have degree $n\ge2$ and roots $r_1,\dots,r_n$, let $r$ be none of them, and write $P(r+t)=c_0+c_1t+c_2t^2+\cdots$. Then
+$$\begin{aligned}\sum_{i=1}^n\frac1{r-r_i}&=\frac{c_1}{c_0},\\\sum_{i=1}^n\frac1{(r-r_i)^2}&=\left(\frac{c_1}{c_0}\right)^2-\frac{2c_2}{c_0}.\end{aligned}$$
+:::
+
+__Proof.__ If $a$ is the leading coefficient of $P$, then $P(r+t)=a\prod_i\bigl(t+(r-r_i)\bigr)$. So $c_0$ is $a$ times the product of all the numbers $d_i=r-r_i$, $c_1$ is $a$ times the sum of the products that leave out one of them, and $c_2$ is $a$ times the sum of those that leave out two. Dividing by $c_0$ gives
+$$\frac{c_1}{c_0}=\sum_i\frac1{d_i}\quad\text{and}\quad\frac{c_2}{c_0}=\sum_{i<j}\frac1{d_id_j}.$$
+The sum of the squares of the $\frac1{d_i}$ is the square of their sum minus twice the sum of their products in pairs. $\square$
+
+Watch the sign: the denominators are $r-r_i$, not $r_i-r$. In {{ref:ex-hmmt09}}, $r=-1$ and $P(-1+t)=1+2t-3t^2+t^3$, so $\sum\frac1{-1-r_i}=2$, and the requested sum is $-2$, as before. (Students who know derivatives will recognize $\frac{c_1}{c_0}=\frac{P'(r)}{P(r)}$; nothing here needs it.)
+
+{{item:ex-recip}}
+
+### Power sums
+
 __Power sums obey a recurrence.__ Section A2.13.1 proved Newton's identities; here they are again in the coefficient form this chapter uses, with a short proof. Each root satisfies the polynomial equation, so its powers satisfy a linear recurrence; adding over the roots gives one for the power sums $p_k=\sum r_i^k$.
 
 :::theorem thm-newton | Newton's identities | power-sum recurrence
@@ -91,7 +110,11 @@ Vieta's formulas give the __symmetric__ functions of the roots: those unchanged 
 
 {{item:p-amc24}}
 
-{{item:p-hmmt03}}` },
+{{item:p-omega}}
+
+{{item:p-hmmt03}}
+
+{{item:p-smt18}}` },
     "A3.3.2": { body: String.raw`A root $r$ of $P$ has __multiplicity__ $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. Repeated roots are where the number of distinct roots changes as a parameter moves, and the parity of the multiplicity decides what the graph does at a real root.
 
 :::theorem thm-parity | Crossing and touching | ; odd and even multiplicity
@@ -336,11 +359,12 @@ First isolate a single root of $g$ in an interval with opposite endpoint signs. 
   },
   close: { body: String.raw`### What this chapter established
 
-A symmetric quantity of the roots is a function of the coefficients: transform the roots ({{ref:thm-transform}}) or use the power-sum recurrence ({{ref:thm-newton}}). A repeated root shows up when the polynomial is written as $(x-r)^2S$ ({{ref:thm-double}}). Values at $n+1$ points determine a polynomial of degree $n$, and a polynomial vanishing at the nodes is a multiple of $\prod(x-x_i)$ ({{ref:thm-interp}}); differences of degree $d$ are constant at the $d$-th step ({{ref:thm-diff}}). Remainders are read off from the divisor's roots ({{ref:thm-rem}}), and too many roots force the zero polynomial ({{ref:thm-zero}}). Real roots are located by sign changes, degree and multiplicity.
+A symmetric quantity of the roots is a function of the coefficients: transform the roots ({{ref:thm-transform}}), expand around a point for sums of reciprocals ({{ref:thm-recip}}), or use the power-sum recurrence ({{ref:thm-newton}}). A repeated root shows up when the polynomial is written as $(x-r)^2S$ ({{ref:thm-double}}). Values at $n+1$ points determine a polynomial of degree $n$, and a polynomial vanishing at the nodes is a multiple of $\prod(x-x_i)$ ({{ref:thm-interp}}); differences of degree $d$ are constant at the $d$-th step ({{ref:thm-diff}}). Remainders are read off from the divisor's roots ({{ref:thm-rem}}), and too many roots force the zero polynomial ({{ref:thm-zero}}). Real roots are located by sign changes, degree and multiplicity.
 
 ### Signals to look for
 
 - A sum or product over roots of one expression: transform the roots.
+- A sum of $\frac1{r-r_i}$: the two lowest coefficients of $P(r+t)$.
 - Powers of the roots: Newton; check whether the quantity is symmetric first.
 - A polynomial known at many points: subtract the pattern and factor out the nodes.
 - High powers, or "divisible by": remainders, using the divisor's roots.
@@ -361,6 +385,28 @@ Chapter A3.4 bounds polynomial values by inequalities. Chapter A3.9 develops roo
 - [[factor-remainder-theorem]] Remainders read off from the divisor's roots.
 - [[palindromic-polynomials]] Polynomials equal to their reversal, through $y=x+\frac1x$.` },
   items: {
+    "ex-recip": {
+      kind: "example", 
+      title: "Two sums from one expansion",
+      problem: String.raw`Let $a,b,c$ be the roots of $P(x)=x^3-4x+1$. Find $\dfrac1{2-a}+\dfrac1{2-b}+\dfrac1{2-c}$ and $\dfrac1{(2-a)^2}+\dfrac1{(2-b)^2}+\dfrac1{(2-c)^2}$.`,
+      solution: String.raw`Expand around $2$:
+$$\begin{aligned}P(2+t)&=(2+t)^3-4(2+t)+1\\&=1+8t+6t^2+t^3.\end{aligned}$$
+By {{ref:thm-recip}} the first sum is $\frac81=8$, and the second is $8^2-\frac{2\cdot6}1=52$.
+
+The numbers are plausible. $P(2)=1$ is small because a root, about $1.86$, lies close to $2$. Its reciprocal distance is about $7.2$ and contributes most of each sum.`
+    },
+    "p-omega": {
+      kind: "practice", answer: "\\frac{80}{31}", prompt: "Enter an exact value.",
+      title: "Around the unit circle",
+      problem: String.raw`Let $z_1,z_2,z_3,z_4,z_5$ be the five complex solutions of $z^5=1$. Find $\dfrac1{2-z_1}+\dfrac1{2-z_2}+\dots+\dfrac1{2-z_5}$.`,
+      solution: String.raw`With $P(z)=z^5-1$ we get $P(2+t)=31+80t+\cdots$, since $2^5-1=31$ and the coefficient of $t$ in $(2+t)^5$ is $5\cdot2^4=80$. By {{ref:thm-recip}} the sum is $\frac{80}{31}$.`
+    },
+    "p-smt18": {
+      kind: "practice", slug: "2018-smt-algebra-10", answer: "3027", prompt: "Enter a number.",
+      solution: String.raw`Here $r=1$. By the binomial theorem $(1+t)^k=1+kt+\cdots$, so
+$$\begin{aligned}P(1+t)&=(2018-1345)\\&\quad+(1+2+\dots+2018)\,t+\cdots.\end{aligned}$$
+So $c_0=673$ and $c_1=\frac{2018\cdot2019}2=1009\cdot2019$. By {{ref:thm-recip}} the sum is $\frac{c_1}{c_0}$, and since $2019=3\cdot673$ it equals $3\cdot1009=3027$.`
+    },
     "m-repeat": {
       kind: "practice",
       title: "A remainder at a repeated node",

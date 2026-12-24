@@ -380,4 +380,11 @@ V["h-cmimc16"] = next(m for m in range(1, 10 ** 4)
 V["h-hmmt23"] = sum(300 // (2 * a + 3 * b) for a in range(1, 151) for b in range(1, 101)
                     if 2 * a + 3 * b <= 300 and gcd(a, b) == 1)
 
+# CR-20: largest odd divisors (and divisors free of 3), added term by term
+def free(n, p):
+    while n % p == 0: n //= p
+    return n
+part = lambda N, p=2: sum(free(n, p) for n in range(1, N + 1))
+assert all(part(2 * n) == n * n + part(n) for n in range(1, 200)) and part(32) == 342 and all(part(2 ** k) == (4 ** k + 2) // 3 for k in range(10))
+V["p-odd100"], V["p-three27"], V["r-odd63"] = part(100), part(27, 3), part(63)
 finish("number-theory-3/N3.4", V, LETTER)

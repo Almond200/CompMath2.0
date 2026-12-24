@@ -147,4 +147,32 @@ let("h-14p", ds(first(n for n in C(1) if (Q(2009, 2014) + Q(2019, n)).numerator 
 def has(n):
     N = n * 2**17 + 1; return any(N % d == 0 for d in R(4095, math.isqrt(N) + 1, 4096)) or any(N % e == 0 for e in R(4095, math.isqrt(N) + 1, 4096))
 let("h-25c", first(n for n in C(1) if has(n)))
+# N1.7.6: Python's calendar (datetime uses the same century rule)
+from datetime import date, timedelta
+D = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]; wd = lambda d: D[d.weekday()]; shift = lambda day, n: D[(D.index(day) + n) % 7]
+assert (shift("Monday", 100), shift("Monday", 99)) == ("Wednesday", "Tuesday"); let("c-hund", "B")
+def pick(slug, name):  # the printed choice with this weekday
+    hit = [c for c, t in choices(statements([slug])[slug]) if t.strip().rstrip(".").lower() == name.lower()]; assert len(hit) == 1, (slug, name, hit); return hit[0]
+y1 = lambda m, d, y: (date(y + 1, m, d) - date(y, m, d)).days % 7
+assert [y1(1, 10, 2024), y1(2, 20, 2024), y1(3, 5, 2023), y1(3, 5, 2024)] == [2, 2, 2, 1]; let("c-leap", "D")
+ex("ex-16b", pick("2016-amc-12b-5", shift("Thursday", 919))); assert wd(date(2012, 2, 7)) == "Tuesday"; ex("ex-12a", pick("2012-amc-10a-12", wd(date(1812, 2, 7))))
+assert [shift("Friday", L - 90) == "Monday" for L in (365, 366)] == [False, True]
+let("f-18p", pick("2018-pascal-contest-3", shift("Wednesday", 11))); let("f-08a", pick("2008-amc-8-3", shift("Friday", -12))); let("f-88a", pick("1988-ajhsme-10", shift("Thursday", 60))); let("f-02a", pick("2002-amc-8-5", shift("Saturday", 706)))
+let("f-90a", "A"); assert (date(2018, 1, 1) + timedelta(seconds=F(10))) == date(2018, 2, 12) and F(10) == 42 * 86400; let("f-18a", "E")
+let("f-16b", pick("2016-amc-10b-4", shift("Monday", sum(R(1, 16)) - 1)))
+count = lambda s, L: [sum((s + i) % 7 == j for i in range(L)) for j in range(7)]  # a month of L days starting on weekday s
+let("f-85a", pick("1985-ajhsme-20", D[only(s for s in range(7) if count(s, 31)[1] == count(s, 31)[5] == 4)])); let("f-10b", sum(count(s, 31)[0] == count(s, 31)[2] for s in range(7)))
+eaten = 0; n = 0
+while True:
+    n += 1; eaten += Q(1, 3)
+    if eaten >= 6: break
+    eaten += Q(1, 4)
+    if eaten >= 6: break
+let("f-14a", pick("2014-amc-10a-2", shift("Monday", n - 1))); let("f-20l", first(y for y in R(2021, 2100) if y % 4 == 0 and wd(date(y, 2, 29)) == wd(date(2020, 2, 29))))
+let("f-02b", pick("2002-amc-10b-8", D[only(j for j in range(7) if all(count((s + 31) % 7, 31)[j] == 5 for s in range(7) if count(s, 31)[0] == 5))]))
+let("f-19a", pick("2019-amc-8-14", D[only(s for s in range(7) if all((s + 10 * k) % 7 != 6 for k in range(6)))])); assert wd(date(2004, 2, 29)) == "Sunday"; let("f-06b", pick("2006-amc-10b-16", wd(date(2020, 2, 29))))
+let("f-93a", sum(d % 4 == 0 and d % 10 in (8, 9, 0) for d in R(1, 1001))); assert wd(date(2008, 5, 27)) == "Tuesday"; let("f-10a", first(y for y in R(2009, 2030) if wd(date(y, 5, 27)) == "Saturday"))
+Y = [date(2021, 1, 1) + timedelta(i) for i in range(365)]; fr = [d for d in Y if d.weekday() == 4]; t13 = [d for d in Y if d.day == 13]; ff = sum(d.day == 13 for d in fr); let("f-21s", Q(ff, len(fr)) / Q(ff, len(t13)))
+let("f-97u", sum((date(1997, 10, 2 * k) - date(1997, 9, k)).days % 7 == 0 for k in R(1, 16)))
+ok = {D[(1 - (L1 - 100 + 300)) % 7] for L1 in (365, 366) for L2 in (365, 366) if (L2 - 300 + 200) % 7 == 0 and not L1 == L2 == 366}; let("f-00a", pick("2000-amc-10-25", only(ok)))
 done()
