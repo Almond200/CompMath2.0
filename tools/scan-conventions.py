@@ -387,8 +387,10 @@ for _v in _bad:
     print("    MISMATCH: " + " vs ".join("%s %s" % (r, list(t)) for r, t in _v))
 # A strategy is a JS string, so every LaTeX backslash is doubled there. A lone backslash is eaten
 # by JS: \{ reaches KaTeX as a bare brace (2026 AIME II #15 lost the braces of {-1,0,1}) and \,
-# as a comma (2026 AIME I #7 showed f,6). Only \\ and \" may follow a backslash.
-_brace = [l.split('"')[1] for l in _db.split("\n") if re.search(r'(?<!\\)(?:\\\\)*\\(?![\\"])', l)]
+# as a comma (2026 AIME I #7 showed f,6). Only \\ and \" may follow a backslash, and an "n" that breaks a
+# line, as between two paragraphs of a brief solution: one that starts a LaTeX name ("\nu") is a mistake.
+_NAME_N = r'n(?:u|e|eq|eg|ot|otin|mid|abla|earrow|warrow|leq|geq|i|parallel)(?![a-z])'
+_brace = [l.split('"')[1] for l in _db.split("\n") if re.search(r'(?<!\\)(?:\\\\)*\\(?:(?![\\"n])|' + _NAME_N + ')', l)]
 print("  problem entries with a lone backslash: %d  (must stay 0)" % len(_brace))
 for _r in _brace[:8]:
     print("    " + _r)
@@ -965,7 +967,8 @@ for _x in _ctrl[:8]:
 # The same eaten escape in an ordinary double-quoted string: "$e^{i\theta}$" turns "\t" into a
 # tab when the page loads (a card name, 2026-10-24). LaTeX in a plain string needs "\\theta".
 _ESC_STR = re.compile(r'"(?:[^"\\\n]|\\.)*"')
-_ESC = re.compile(r'(?<!\\)\\[tfbvrn][a-z]')
+# "\n" is also how a brief solution breaks a line, so it counts only when a LaTeX name follows ("\nu", "\neq").
+_ESC = re.compile(r'(?<!\\)\\(?:[tfbvr][a-z]|' + _NAME_N + ')')
 _esc = []
 for _dp, _dn, _fn in os.walk(os.path.join(ROOT, "js", "data")):
     for _f in _fn:
