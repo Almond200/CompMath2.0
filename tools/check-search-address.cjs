@@ -1,0 +1,52 @@
+// A search has an address: Back, Forward, reload and emptying the box behave like pages do, and a
+// bad address says so. COMPMATH_URL=http://localhost:8765 node tools/check-search-address.cjs
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright');
+const base = process.env.COMPMATH_URL || 'http://localhost:8765';
+
+(async () => {
+  const browser = await chromium.launch({ executablePath: process.env.CHROME || undefined });
+  const page = await browser.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  const at = hash => page.waitForFunction(h => location.hash === h, hash);
+  const box = page.locator('#search-input'), results = page.locator('.results-meta');
+
+  await page.goto(base + '/#/formulas/geometry/circles');
+  await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
+  await page.evaluate(() => window.scrollTo(0, 900));
+  await page.waitForTimeout(300);
+  await box.pressSequentially('power of a point', { delay: 40 });
+  await at('#/search/power%20of%20a%20point');
+  await results.waitFor();
+  await page.locator('#content a[href="#/f/power-of-a-point"]').first().click();
+  await page.getByRole('heading', { name: 'Power of a Point', level: 1 }).waitFor();
+  await page.goBack(); await results.waitFor();
+  assert.equal(await box.inputValue(), 'power of a point');
+  await page.reload(); await results.waitFor();
+  assert.equal(await box.inputValue(), 'power of a point', 'a reload keeps the search');
+  await page.goBack();
+  await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
+  assert.equal(await box.inputValue(), '', 'one Back leaves the search, however it was typed');
+  await page.waitForFunction(() => Math.abs(scrollY - 900) < 60);
+
+  // Emptying the box returns to where the search began, and the box keeps the focus.
+  await box.click(); await box.pressSequentially('ptolemy', { delay: 30 }); await results.waitFor();
+  await box.fill('');
+  await at('#/formulas/geometry/circles');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'search-input');
+
+  await page.goto(base + '/#/special/search/angle%20bisector');
+  await at('#/search/angle%20bisector'); await results.waitFor();
+  await page.goto(base + '/#/search/%CF%80'); await page.reload(); await results.waitFor();
+  assert(await page.locator('#content .card-name').count() > 3, 'a symbol finds cards');
+
+  for (const hash of ['#/f/no-such-card', '#/problem/2019-no-such-1', '#/no/such/page']) {
+    await page.goto(base + '/' + hash);
+    await page.getByRole('heading', { name: 'We couldn’t find that page' }).waitFor();
+  }
+  await page.goto(base + '/#'); await page.locator('.home:not(.static-home)').waitFor();
+  assert.deepEqual(errors, []);
+  await browser.close();
+  console.log('Search addresses, Back, reload, emptying the box, symbols and bad addresses passed.');
+})().catch(error => { console.error(error); process.exit(1); });

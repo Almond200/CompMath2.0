@@ -1,5 +1,12 @@
 # Changelog
 
+**Searches have addresses, and bad addresses say so (Claude, 2026-12-24; owner's request).**
+
+- A search is at `#/search/<words>`: it can be reloaded, bookmarked and shared, and one Back returns to the page it was started from, at the same place. Typing changes the address in place, so a search is one step in the history. Emptying the box still goes back.
+- `Special:Search` works as an address too. A symbol such as π, θ or ≤ is searched as its word.
+- A mistyped or outdated address says "We couldn't find that page" instead of showing the front page.
+- `tools/check-search-address.cjs` checks all of it.
+
 **Loading failures say so, and four smaller fixes (Claude, 2026-12-24; owner's request).**
 
 - A problem statement that can't load says "The problem could not load" with Try again. If a startup file can't load, a note at the foot of the page says that part of the app didn't load, with Reload.

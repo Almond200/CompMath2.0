@@ -502,6 +502,12 @@
   // occurrences and destroy its IDF.
   const QUERY_NUMWORD = { "2": "two", "3": "three", "4": "four", "5": "five", "6": "six",
                     "7": "seven", "8": "eight", "9": "nine", "10": "ten", "12": "twelve" };
+  // Symbols typed or pasted into the box, in the words the cards use for them.
+  const SYMBOL_WORDS = { "π": "pi", "θ": "theta", "ϑ": "theta", "φ": "phi", "ϕ": "phi", "α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta",
+    "ε": "epsilon", "λ": "lambda", "μ": "mu", "σ": "sigma", "τ": "tau", "ω": "omega", "≤": "inequality", "≥": "inequality", "≡": "congruence mod",
+    "≅": "congruent", "∼": "similar", "∑": "sum", "∏": "product", "√": "square root", "∠": "angle", "△": "triangle", "⊥": "perpendicular",
+    "∥": "parallel", "∞": "infinite", "∩": "intersection", "∪": "union", "∈": "set", "⌊": "floor", "⌈": "ceiling", "°": "degrees" };
+  const SYMBOL_RE = new RegExp("[" + Object.keys(SYMBOL_WORDS).join("") + "]", "g");
   function spellOperators(q) {
     // "+" never occurs inside a word, so it can always be spelled out. "-" can (cross-ratio,
     // power-of-a-point), so it is only spelled when it joins two SINGLE characters, which is
@@ -514,7 +520,7 @@
     // the word rather than replaced, so a two-digit token like "12" still matches cards that
     // write the digits. Query-side only, for the same reason "plus" is: spelling numerals on
     // the index side would flood those words with LaTeX occurrences and destroy their IDF.
-    return q.replace(/\+/g, " plus ")
+    return q.replace(SYMBOL_RE, c => ` ${SYMBOL_WORDS[c]} `).replace(/\+/g, " plus ")
             .replace(/(?<![\w-])([a-z0-9])\s*-\s*([a-z0-9])(?![\w-])/g, "$1 minus $2")
             .replace(/(?<![\w.^-])(\d{1,2})(?![\w.^])/g,
                      (m, d) => QUERY_NUMWORD[d] ? d + " " + QUERY_NUMWORD[d] : m);
@@ -1389,6 +1395,8 @@
     else if (h === "#/learn/lists") to = null;   // a part of Learn with its own address (getRoute)
     // The By Contest lists were removed (owner, 2026-10-31): the study routes cover them.
     else if (/^#\/list\/contest-(amc8|amc10|amc12|aime)$/.test(h)) to = "#/learn";
+    // Special:Search opened as an address is that search.
+    else if ((m = h.match(/^#\/(?:special\/)?search(?:\/(.*))?$/i)) && (!m[1] || !h.startsWith("#/search/"))) to = m[1] ? "#/search/" + m[1] : "#";
     // An address of the earlier textbooks, or of no page of a textbook.
     else to = Textbooks.redirect(h);
     if (to) history.replaceState(null, "", to);
@@ -1481,6 +1489,13 @@
       let arg = m[2] || ""; try { arg = decodeURIComponent(arg); } catch (e) {}
       return { type: "special", name: m[1].toLowerCase(), arg };
     }
+    m = location.hash.match(/^#\/search\/(.+)$/);
+    if (m) {
+      let query = m[1]; try { query = decodeURIComponent(query); } catch (e) {}
+      if (query.trim()) return { type: "home", searchQuery: query };
+    }
+    // An address of the app's own form that names nothing: a mistyped or outdated link.
+    if (/^#\/./.test(location.hash)) return { type: "missing" };
     return { type: "home" };
   }
 
@@ -1506,11 +1521,13 @@
     }
     return { a: el.id, o: el.getBoundingClientRect().top };
   }
+  function saveScrollPlace() {
+    clearTimeout(scrollSaveTimer);
+    try { history.replaceState(Object.assign({}, history.state, { y: window.scrollY }, scrollAnchor() || { a: null }), ""); } catch (e) {}
+  }
   window.addEventListener("scroll", () => {
     clearTimeout(scrollSaveTimer);
-    scrollSaveTimer = setTimeout(() => {
-      try { history.replaceState(Object.assign({}, history.state, { y: window.scrollY }, scrollAnchor() || { a: null }), ""); } catch (e) {}
-    }, 150);
+    scrollSaveTimer = setTimeout(saveScrollPlace, 150);
   }, { passive: true });
   function openFormula(id) {
     location.hash = "#/f/" + id;
@@ -1841,8 +1858,36 @@
     toastTimer = setTimeout(() => t.classList.remove("show"), ms);
   }
 
-  function stripHash() {
-    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  // A search has an address, so it can be reloaded, bookmarked and shared, and Back returns to
+  // the page it was started from. Editing the words changes the address in place: one search is
+  // one step in the history, however many keys it took. `typed` marks a step made from the box.
+  const searchHref = query => "#/search/" + encodeURIComponent(query.trim());
+  function showSearch(value, { fresh = false } = {}) {
+    state.adv = null;
+    state.query = value;
+    const href = searchHref(value);
+    if (location.hash !== href) {
+      if (getRoute().searchQuery != null && !fresh) history.replaceState({ typed: !!history.state?.typed }, "", href);
+      else {
+        saveScrollPlace();
+        if (onPracticeSet()) pausePractice();
+        history.pushState({ typed: true }, "", href);
+      }
+    }
+    render();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+  function openSearch(query) { $search.value = query; showSearch(query, { fresh: true }); }
+  // The words in the box and the results follow the address: Back, Forward, a link or a reload.
+  function followSearchAddress() {
+    const route = getRoute();
+    if (route.searchQuery != null) {
+      state.adv = null;
+      if (state.query.trim() !== route.searchQuery.trim()) state.query = route.searchQuery;
+      if ($search.value.trim() !== route.searchQuery.trim()) $search.value = route.searchQuery;
+    } else if (route.type === "home" && state.query) {
+      state.query = $search.value = "";
+    }
   }
 
   function sectionCount(section) {
@@ -4305,7 +4350,7 @@
       <div class="detail" data-angles>
         <div class="back-row">
           ${backFromSearch
-            ? `<a class="back-link" href="#" data-back-search>${uiIcon("arrow-left")} Back to ${backFromSearch.adv
+            ? `<a class="back-link" href="${backFromSearch.adv ? "#" : searchHref(backFromSearch.query)}" data-back-search>${uiIcon("arrow-left")} Back to ${backFromSearch.adv
                 ? "tag results"
                 : `results for &ldquo;${escapeAttr(backFromSearch.query.trim())}&rdquo;`}</a>`
             : ""}
@@ -11618,9 +11663,8 @@
     if (!cmd) return false;
     hideSuggest();
     if (cmd.search) {
-      clearSearch();
-      state.query = $search.value = cmd.search(arg);
-      stripHash(); render(); window.scrollTo({ top: 0 });
+      const words = cmd.search(arg);
+      if (words) openSearch(words); else { clearSearch(); goHash("#"); }
       return true;
     }
     clearSearch();
@@ -12035,6 +12079,9 @@
       else renderSpaceHome(route.name, route);
     } else if (route.type === "learn") {
       renderTextbook(route);
+    } else if (route.type === "missing") {
+      shownIds = [];
+      $content.innerHTML = `<section class="route-status"><h1>We couldn’t find that page</h1><p>The link may be mistyped or out of date. Search for it in the box at the top, or go to <a href="#">Home</a>, <a href="#/learn">Learn</a> or <a href="#/practice">Practice</a>.</p></section>`;
     } else if (state.query.trim()) {
       renderSearchResults();
     } else if (state.landing) {
@@ -12065,7 +12112,7 @@
     // Study sidebars hides a space's section navigation (Learn, Practice, Arena). A list page's
     // sidebar is not that: it is the list's own "On this list" and its page tools, like a card's
     // "On this page", so it stays (the setting once hid it too, from 2026-11-28 to 2026-12-12).
-    const noSidebar = (state.studySidebars === "hide" && !!SPACE_SECTIONS[space] && route.type !== "list") || onLanding || searching || ["problems", "problem", "browse", "lists", "settings", "learn"].includes(route.type)
+    const noSidebar = (state.studySidebars === "hide" && !!SPACE_SECTIONS[space] && route.type !== "list") || onLanding || searching || ["problems", "problem", "browse", "lists", "settings", "learn", "missing"].includes(route.type)
       || (route.type === "space" && (route.practiceSet || route.playing || route.review || !SPACE_SECTIONS[route.name]))
       || (route.type === "list" && !$content.querySelector(".list-section[id]"));
     const $tree = document.getElementById("formula-nav");
@@ -12317,38 +12364,17 @@
   // ---------- Events ----------
 
   let searchTimer = null;
-  // Starting a search remembers the page it was started from, and emptying the box returns
-  // there with its scroll position, instead of falling through to the front page.
-  let preSearch = null;
+  // Emptying the box goes back to the page the search was started from, at the place it had, or to
+  // the front page when the search was opened by its address.
+  let keepSearchFocus = false;
   function applySearchQuery(value) {
     const was = state.query.trim(), now = value.trim();
-    if (!was && now && !state.adv) preSearch = { hash: location.hash, y: window.scrollY, landing: state.landing };
+    if (now) { showSearch(value); return; }
     state.query = value;
-    if (now) {
-      state.adv = null;
-      if (!getRoute().section) stripHash();
-      render();
-      window.scrollTo({ top: 0, behavior: "instant" });
-      return;
-    }
-    const back = preSearch; preSearch = null;
-    if (back && was) {
-      state.landing = back.landing;
-      history.replaceState(null, "", location.pathname + location.search + back.hash);
-      render();
-      // The page lays out its math lazily, so restore the position once it has rendered.
-      // A later pass is skipped once the page, the search box or the reader's own scroll has moved on.
-      const hash = location.hash, query = state.query;
-      let wanted = null;
-      const restore = () => {
-        if (location.hash !== hash || state.query !== query || (wanted !== null && Math.abs(window.scrollY - wanted) > 2)) return;
-        window.scrollTo({ top: back.y, behavior: "instant" }); wanted = window.scrollY;
-      };
-      restore(); setTimeout(restore, 0); setTimeout(restore, 150);
-      return;
-    }
-    render();
-    window.scrollTo({ top: 0, behavior: "instant" });
+    if (!was || getRoute().searchQuery == null) { if (was) render(); return; }
+    keepSearchFocus = true;
+    if (history.state?.typed) history.back();
+    else { history.replaceState(null, "", location.pathname + location.search); renderCurrentPage(false); keepSearchFocus = false; }
   }
   // Focusing the search box must not move the page (owner, 2026-11-08). The box sits in the
   // sticky top bar, and Chrome, scrolling a newly focused box "into view", measures from the
@@ -13083,11 +13109,7 @@
     }
     const tag = e.target.closest(".tag");
     if (tag) {
-      $search.value = tag.dataset.tag;
-      state.query = tag.dataset.tag;
-      stripHash();
-      render();
-      window.scrollTo({ top: 0 });
+      openSearch(tag.dataset.tag);
       return;
     }
     const addlistBtn = e.target.closest(".addlist-btn");
@@ -13156,10 +13178,8 @@
         });
       return;
     }
-    // Both back links go to "#", which renders search results whenever a query is live. So
-    // each sets up what "#" should show before the link navigates: the search one puts the
-    // saved query back (the box may have been edited since), the section one clears it --
-    // which it never used to, so after a search "Back to Geometry" landed on the results.
+    // Each back link sets up what its page should show before it navigates: the search one puts
+    // the saved query back (the box may have been edited since), the section one clears it.
     if (e.target.closest("[data-back-search]") && backFromSearch) {
       state.query = backFromSearch.query; $search.value = backFromSearch.query;
       state.adv = backFromSearch.adv;
@@ -13366,7 +13386,9 @@
     if (topicPracticeSet && new URL(event.oldURL).hash.startsWith('#/practice/set/') && new URL(event.oldURL).hash !== location.hash) pausePractice();
     clearTimeout(scrollSaveTimer);
     legacyRedirect();
-    renderCurrentPage(true, history.state);
+    followSearchAddress();
+    renderCurrentPage(!keepSearchFocus, history.state);
+    keepSearchFocus = false;
   });
 
   // ---------- Init ----------
@@ -13376,6 +13398,7 @@
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 
   legacyRedirect();
+  followSearchAddress();
   try { localStorage.removeItem("mq-last"); } catch (e) {}
   buildSidebar();
   renderCurrentPage(false);
