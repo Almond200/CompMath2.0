@@ -62,43 +62,33 @@ Let us try it. What is the remainder of $1234\cdot5678$ on division by $11$? We 
 
 ### Practice
 
+{{item:a-12a}}
+
+{{item:a-15p}}
+
 {{item:a-10f}}
 
 {{item:a-19m}}
 
 {{item:a-05c}}
 
-{{item:a-11c}}
-
-{{item:a-12a}}
-
-{{item:a-14u}}
-
 {{item:a-96a}}
 
 {{item:a-64a}}
 
-{{item:a-15p}}
-
 {{item:a-25a}}
 
+{{item:a-14u}}
+
+{{item:a-11c}}
+
 {{item:a-09j}}
-
-{{item:a-03c}}
-
-{{item:a-15c}}
 
 {{item:a-24a}}
 
 {{item:a-25h}}
 
 {{item:a-17u}}
-
-{{item:a-23m}}
-
-{{item:a-23a}}
-
-{{item:a-10u}}
 
 {{item:a-07a}}
 
@@ -108,21 +98,31 @@ Let us try it. What is the remainder of $1234\cdot5678$ on division by $11$? We 
 
 {{item:a-23b}}
 
+{{item:a-23a}}
+
+{{item:a-10u}}
+
+{{item:a-23m}}
+
+{{item:a-03c}}
+
+{{item:a-15c}}
+
 {{item:a-18c}}
 
 {{item:a-21c}}
-
-{{item:a-20c}}
 
 {{item:a-85a}}
 
 {{item:a-69a}}
 
-{{item:pf-poly}}
-
 {{item:a-08a}}
 
-{{item:a-17a}}`
+{{item:pf-poly}}
+
+{{item:a-17a}}
+
+{{item:a-20c}}`
     },
     "N1.7.2": {
       body: String.raw`We start with $1$ and multiply by $a$ again and again. What happens to the remainders modulo $m$? Three examples show everything that can happen:
@@ -159,17 +159,29 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 
 {{item:b-06c}}
 
-{{item:b-07c}}
-
 {{item:b-08c}}
 
+{{item:b-23u}}
+
+{{item:b-07c}}
+
+{{item:b-06u}}
+
+{{item:b-13s}}
+
+{{item:b-o1}}
+
+{{item:b-14c}}
+
 {{item:b-03c}}
+
+{{item:b-03l}}
+
+{{item:b-16b}}
 
 {{item:b-13c}}
 
 {{item:b-25b}}
-
-{{item:b-o1}}
 
 {{item:b-18c}}
 
@@ -181,25 +193,11 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 
 {{item:b-99a}}
 
-{{item:b-06u}}
-
-{{item:b-23u}}
-
-{{item:b-13s}}
-
 {{item:b-20s}}
-
-{{item:b-16b}}
 
 {{item:b-20t}}
 
 {{item:b-16l}}
-
-{{item:b-03l}}
-
-{{item:b-14c}}
-
-{{item:b-14d}}
 
 {{item:b-11a}}
 
@@ -207,11 +205,13 @@ In a sequence like $1,3,4,7,11,\dots$ each term is the sum of the two terms befo
 
 {{item:b-20p}}
 
-{{item:b-16m}}
-
 {{item:b-18a}}
 
-{{item:b-11b}}`
+{{item:b-16m}}
+
+{{item:b-11b}}
+
+{{item:b-14d}}`
     },
     "N1.7.3": {
       body: String.raw`Sums, differences and products behave as usual. Division does not. We have
@@ -259,19 +259,19 @@ What does the whole solution look like if the gcd is larger than $1$? We take $6
 
 {{item:c-25p}}
 
+{{item:c-11u}}
+
 {{item:c-23c}}
 
 {{item:c-18m}}
 
-{{item:c-19m}}
-
 {{item:c-o1}}
+
+{{item:c-19m}}
 
 {{item:c-18j}}
 
-{{item:c-05c}}
-
-{{item:c-11u}}
+{{item:c-98u}}
 
 {{item:c-o2}}
 
@@ -279,9 +279,9 @@ What does the whole solution look like if the gcd is larger than $1$? We take $6
 
 {{item:c-o4}}
 
-{{item:c-05a}}
+{{item:c-05c}}
 
-{{item:c-98u}}
+{{item:c-05a}}
 
 {{item:c-21y}}
 
@@ -326,31 +326,31 @@ An obstruction works only in one direction. If both sides disagree modulo $m$, t
 
 {{item:d-06j}}
 
+{{item:d-26l}}
+
+{{item:d-19h}}
+
 {{item:d-19b}}
 
 {{item:d-26m}}
-
-{{item:d-23m}}
-
-{{item:d-11c}}
 
 {{item:d-o1}}
 
 {{item:pf-ones}}
 
-{{item:d-23f}}
+{{item:d-23m}}
 
 {{item:pf-three}}
 
-{{item:d-10c}}
+{{item:d-25s}}
 
-{{item:d-26l}}
+{{item:d-99l}}
 
-{{item:d-18c}}
+{{item:d-18s}}
 
-{{item:d-19h}}
+{{item:d-11c}}
 
-{{item:d-11u}}
+{{item:d-23f}}
 
 {{item:d-o2}}
 
@@ -358,19 +358,19 @@ An obstruction works only in one direction. If both sides disagree modulo $m$, t
 
 {{item:pf-consec}}
 
-{{item:d-25s}}
+{{item:d-10c}}
 
-{{item:d-99l}}
+{{item:d-18c}}
+
+{{item:d-11u}}
 
 {{item:d-10u}}
 
 {{item:d-20c}}
 
-{{item:d-18s}}
+{{item:d-25u}}
 
-{{item:d-18d}}
-
-{{item:d-25u}}`
+{{item:d-18d}}`
     },
     "N1.7.5": {
       body: String.raw`The last digits of $7^n$ and of $3^n$ both repeat with period $4$, from the exponent $0$ on:
@@ -415,6 +415,16 @@ So we need only one meeting point, and we find it in the first block of length $
 
 ### Practice
 
+{{item:e-15p}}
+
+{{item:e-16a}}
+
+{{item:e-14p}}
+
+{{item:e-15a}}
+
+{{item:e-25a}}
+
 {{item:e-14c}}
 
 {{item:e-99c}}
@@ -423,37 +433,31 @@ So we need only one meeting point, and we find it in the first block of length $
 
 {{item:e-12p}}
 
-{{item:e-21b}}
-
 {{item:e-13a}}
-
-{{item:e-61a}}
 
 {{item:e-23a}}
 
 {{item:e-68a}}
 
-{{item:e-16a}}
-
 {{item:e-17a}}
+
+{{item:e-22a}}
+
+{{item:e-04u}}
+
+{{item:e-06a}}
+
+{{item:e-11r}}
+
+{{item:e-61a}}
 
 {{item:e-19u}}
 
 {{item:e-19v}}
 
-{{item:e-15a}}
-
-{{item:e-25a}}
-
 {{item:e-24m}}
 
 {{item:e-22m}}
-
-{{item:e-14p}}
-
-{{item:e-06a}}
-
-{{item:e-22a}}
 
 {{item:e-83a}}
 
@@ -463,19 +467,15 @@ So we need only one meeting point, and we find it in the first block of length $
 
 {{item:e-07a}}
 
-{{item:e-04u}}
+{{item:e-21b}}
 
 {{item:e-16n}}
 
-{{item:e-15p}}
-
-{{item:e-10c}}
+{{item:e-14r}}
 
 {{item:e-25b}}
 
-{{item:e-11r}}
-
-{{item:e-14r}}
+{{item:e-10c}}
 
 {{item:e-11u}}`
     },
@@ -1628,5 +1628,5 @@ Seven are too many. Among any three integers, two have the same parity, so their
     }
   },
   review: { title: "Review Problems", items: ["r-15b", "r-94a", "r-09u", "r-12c", "r-13c", "r-02c", "r-o1", "r-13d", "r-19p", "r-21f", "r-pf", "r-19v", "r-04a", "r-12x", "r-67a", "r-15d"] },
-  challenge: { title: "Challenge Problems", items: ["h-14p", "h-25f", "h-25c", "h-19y", "h-21t", "h-83a", "h-21a", "h-02l"] }
+  challenge: { title: "Challenge Problems", items: ["h-25c", "h-19y", "h-14p", "h-21t", "h-83a", "h-25f", "h-02l", "h-21a"] }
 };

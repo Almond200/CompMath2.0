@@ -90,29 +90,29 @@ Two things must be right if we subtract.
 
 {{item:b-02}}
 
-{{item:b-98}}
-
-{{item:b-13}}
-
 {{item:b-11}}
 
 {{item:b-09}}
 
+{{item:b-18}}
+
+{{item:b-13}}
+
+{{item:b-99}}
+
 {{item:b-25}}
 
-{{item:b-18}}
+{{item:b-22}}
+
+{{item:b-98}}
+
+{{item:b-12}}
 
 {{item:b-16}}
 
 {{item:b-18b}}
 
 {{item:b-17}}
-
-{{item:b-12}}
-
-{{item:b-99}}
-
-{{item:b-22}}
 
 {{item:b-06}}
 
@@ -150,9 +150,9 @@ It is worth doing it twice. If two different ways give the same number, an error
 
 {{item:d-12}}
 
-{{item:d-23c}}
-
 {{item:d-23}}
+
+{{item:d-21}}
 
 {{item:d-13}}
 
@@ -160,17 +160,15 @@ It is worth doing it twice. If two different ways give the same number, an error
 
 {{item:d-19}}
 
+{{item:d-17p}}
+
 {{item:d-20}}
+
+{{item:d-25}}
 
 {{item:d-16}}
 
-{{item:d-21}}
-
 {{item:d-13u}}
-
-{{item:d-17p}}
-
-{{item:d-25}}
 
 {{item:d-13b}}
 
@@ -181,6 +179,8 @@ It is worth doing it twice. If two different ways give the same number, an error
 {{item:d-24}}
 
 {{item:d-26}}
+
+{{item:d-23c}}
 
 {{item:d-08}}
 
@@ -211,9 +211,9 @@ __False independence.__ "The first number is odd with $\frac12$, the second one,
 
 ### Practice
 
-{{item:f-11}}
-
 {{item:f-14}}
+
+{{item:f-11}}
 
 {{item:f-07}}
 
@@ -1046,5 +1046,5 @@ For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the t
     }
   },
   review: { title: "Review Problems", items: ["r-11", "r-05", "r-07", "r-04", "r-o1", "r-o2", "r-o3", "r-o4", "r-o5", "r-claim"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20f", "ch-24m", "ch-16", "ch-24", "ch-09", "ch-19", "ch-20", "ch-18", "ch-23", "ch-22", "ch-24b", "ch-25h", "ch-25p", "ch-13", "ch-98", "ch-15"] }
+  challenge: { title: "Challenge Problems", items: ["ch-24", "ch-09", "ch-24m", "ch-18", "ch-20", "ch-19", "ch-25h", "ch-22", "ch-24b", "ch-23", "ch-25p", "ch-20f", "ch-15", "ch-16", "ch-98", "ch-13"] }
 };

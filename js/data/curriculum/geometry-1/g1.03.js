@@ -56,15 +56,15 @@ In a problem, similarity takes three steps.
 
 ### Practice
 
-{{item:p-bmmt13}}
-
 {{item:p-ahsme88}}
 
 {{item:p-umd08}}
 
-{{item:p-cayley20}}
+{{item:p-bmmt13}}
 
 {{item:p-cmimc17}}
+
+{{item:p-cayley20}}
 
 {{item:p-ahsme64}}
 
@@ -832,5 +832,5 @@ So $AC$ can be anything between $3$ and $15$, and $m+n=18$, choice (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-mbmt18", "r-lehigh11", "r-amc10-16", "r-cayley13", "r-ahsme65", "r-cayley03", "r-amc8-23", "r-amc03", "r-ahsme51", "r-amc07", "r-ahsme50", "r-cor", "r-cayley05", "r-columbus06"] },
-  challenge: { title: "Challenge Problems", items: ["ch-amc22", "ch-amc21", "ch-ahsme75", "ch-amc00", "ch-amc01", "ch-amc18", "ch-amc09"] }
+  challenge: { title: "Challenge Problems", items: ["ch-amc22", "ch-amc21", "ch-ahsme75", "ch-amc09", "ch-amc18", "ch-amc00", "ch-amc01"] }
 };

@@ -203,15 +203,15 @@ Tangency also finds extremes. The largest value of $ux+vy$ on an ellipse is foun
 
 ### Practice
 
-{{item:p-columbus15}}
-
 {{item:p-utah17}}
 
 {{item:p-amc12b}}
 
 {{item:p-bmt18}}
 
-{{item:p-amc04}}`
+{{item:p-amc04}}
+
+{{item:p-columbus15}}`
     },
     "G2.9.6": {
       body: String.raw`This section explains why conics reflect light the way they do. The argument is a minimization, and it is worth seeing because the same reflection trick solves shortest-path problems.

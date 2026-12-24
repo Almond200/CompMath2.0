@@ -76,9 +76,9 @@ The equality case is often the whole problem.
 
 {{item:p-umd05}}
 
-{{item:p-col17}}
-
 {{item:p-ahsme51}}
+
+{{item:p-col17}}
 
 {{item:pp-cubes}}`
     },
@@ -117,9 +117,9 @@ __A picture for two numbers.__ In {{ref:fig:means}}, the diameter $AB$ is split 
 
 {{item:p-ahsme52}}
 
-{{item:p-col18b}}
+{{item:p-ahsme64}}
 
-{{item:p-ahsme64}}`
+{{item:p-col18b}}`
     },
     "A2.11.3": {
       body: String.raw`{{item:c-x9}}

@@ -74,10 +74,6 @@ Sometimes two events are equally likely because we can exchange the roles of two
 
 {{item:a-16b}}
 
-{{item:a-00}}
-
-{{item:a-03}}
-
 {{item:a-12}}
 
 {{item:a-17}}
@@ -99,6 +95,10 @@ Sometimes two events are equally likely because we can exchange the roles of two
 {{item:a-88}}
 
 {{item:a-08}}
+
+{{item:a-03}}
+
+{{item:a-00}}
 
 {{item:a-14b}}
 
@@ -153,8 +153,6 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
 
 {{item:b-15m}}
 
-{{item:b-16b}}
-
 {{item:b-15}}
 
 {{item:b-16a}}
@@ -174,6 +172,8 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
 {{item:b-09c}}
 
 {{item:b-21f}}
+
+{{item:b-16b}}
 
 {{item:b-18a}}
 
@@ -231,9 +231,17 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 
 ### Practice
 
+{{item:c-24l}}
+
+{{item:c-14s}}
+
 {{item:c-07}}
 
+{{item:c-19a}}
+
 {{item:c-24f}}
+
+{{item:c-14j}}
 
 {{item:c-25f}}
 
@@ -243,31 +251,17 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 
 {{item:c-15m}}
 
-{{item:c-24l}}
-
-{{item:c-14s}}
-
 {{item:c-25m}}
-
-{{item:c-14j}}
-
-{{item:c-11}}
-
-{{item:c-20f}}
-
-{{item:c-19a}}
 
 {{item:c-09j}}
 
 {{item:c-14u}}
 
-{{item:c-word}}
-
-{{item:c-19m}}
-
 {{item:c-06}}
 
 {{item:c-09a}}
+
+{{item:c-word}}
 
 {{item:c-10u}}
 
@@ -281,11 +275,17 @@ In both cases somebody tells us that the word does not begin with $C$. How likel
 
 {{item:c-09s}}
 
+{{item:c-11}}
+
 {{item:c-83}}
+
+{{item:c-19m}}
 
 {{item:c-05a}}
 
 {{item:c-13d}}
+
+{{item:c-20f}}
 
 {{item:c-11a}}
 
@@ -336,10 +336,6 @@ These are the terms of $(p+(1-p))^n$ in the binomial theorem. Their sum is $1^n=
 
 {{item:d-16}}
 
-{{item:d-18b}}
-
-{{item:d-15u}}
-
 {{item:d-21a}}
 
 {{item:d-13a}}
@@ -353,6 +349,10 @@ These are the terms of $(p+(1-p))^n$ in the binomial theorem. Their sum is $1^n=
 {{item:d-94}}
 
 {{item:d-17}}
+
+{{item:d-18b}}
+
+{{item:d-15u}}
 
 {{item:d-14u}}
 
@@ -404,17 +404,15 @@ So events can overlap and be independent, or overlap and not be independent. We 
 
 ### Practice
 
-{{item:e-23}}
-
 {{item:e-90}}
 
 {{item:e-15l}}
 
 {{item:e-03}}
 
-{{item:e-ind}}
+{{item:e-23}}
 
-{{item:e-21c}}
+{{item:e-ind}}
 
 {{item:e-21}}
 
@@ -424,13 +422,15 @@ So events can overlap and be independent, or overlap and not be independent. We 
 
 {{item:e-18}}
 
-{{item:pf-seven}}
-
 {{item:e-78}}
+
+{{item:pf-seven}}
 
 {{item:e-19}}
 
 {{item:e-18s}}
+
+{{item:e-21c}}
 
 {{item:e-80}}`
     }
@@ -1361,5 +1361,5 @@ Could another sum have the same probability? From the smallest sum $n$ to the mi
     }
   },
   review: { title: "Review Problems", items: ["r-97", "r-07", "r-10", "r-o1", "r-08", "r-claim", "r-03", "r-05", "r-11", "r-93", "r-19", "r-00", "r-19l", "r-84", "r-24"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-96", "ch-14", "ch-21", "ch-94", "ch-15", "ch-91", "ch-06", "ch-92"] }
+  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-23", "ch-02", "ch-14", "ch-21", "ch-94", "ch-96", "ch-91", "ch-15", "ch-92", "ch-06"] }
 };

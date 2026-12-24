@@ -54,9 +54,9 @@ Look at {{ref:fig:quad}} once more. The three sides $a$, $b$ and $c$ form a path
 
 {{item:p-utah17}}
 
-{{item:p-mbmt16}}
-
 {{item:p-ajhsme92}}
+
+{{item:p-mbmt16}}
 
 {{item:p-amc03}}
 
@@ -254,9 +254,9 @@ This is also why the ruler-and-compass construction of a perpendicular bisector 
 
 {{item:p-rightbis}}
 
-{{item:p-mbmt18}}
-
 {{item:p-ahsme56}}
+
+{{item:p-mbmt18}}
 
 {{item:p-alts}}`
     },
@@ -281,9 +281,9 @@ Notice what happened in both problems. There was an unknown angle that the probl
 
 ### Practice
 
-{{item:p-cayley11}}
-
 {{item:p-umd11}}
+
+{{item:p-cayley11}}
 
 {{item:p-amc10-21}}
 
@@ -937,5 +937,5 @@ For $a$ to be a whole number of degrees, $2n+1$ must be an odd divisor of $180$ 
     }
   },
   review: { title: "Review Problems", items: ["r-amc8-15", "r-pascal07", "r-cayley25", "r-amc23", "r-pascal06", "r-amc17", "r-cayley03", "r-pascal12", "r-base", "r-cayley10", "r-amc25", "r-amc09", "r-amc8-00", "r-pascal17", "r-lehigh04"] },
-  challenge: { title: "Challenge Problems", items: ["ch-ahsme78", "ch-lehigh07", "ch-pumac13", "ch-mbmt24", "ch-ahsme66", "ch-amc08", "ch-cayley03"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pumac13", "ch-lehigh07", "ch-mbmt24", "ch-amc08", "ch-ahsme66", "ch-ahsme78", "ch-cayley03"] }
 };

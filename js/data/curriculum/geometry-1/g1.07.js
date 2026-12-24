@@ -152,8 +152,6 @@ For circles tangent from outside, the external tangent segment is $\sqrt{(R+r)^2
 
 {{item:p-mbmt16}}
 
-{{item:p-bm19}}
-
 {{item:p-73}}
 
 {{item:p-18b}}
@@ -163,6 +161,10 @@ For circles tangent from outside, the external tangent segment is $\sqrt{(R+r)^2
 {{item:p-04}}
 
 {{item:p-08sag}}
+
+{{item:p-53}}
+
+{{item:p-25semi}}
 
 {{item:p-69}}
 
@@ -174,15 +176,13 @@ For circles tangent from outside, the external tangent segment is $\sqrt{(R+r)^2
 
 {{item:p-52}}
 
-{{item:p-53}}
+{{item:p-bm19}}
 
 {{item:p-06hex}}
 
 {{item:p-07r}}
 
 {{item:p-14sq}}
-
-{{item:p-25semi}}
 
 {{item:p-84}}
 
@@ -232,8 +232,6 @@ The points outside a convex polygon with perimeter $P$, at distance at most $r$ 
 
 {{item:p-85}}
 
-{{item:p-belt}}
-
 {{item:p-50}}
 
 {{item:p-08c}}
@@ -253,6 +251,8 @@ The points outside a convex polygon with perimeter $P$, at distance at most $r$ 
 {{item:p-spot}}
 
 {{item:p-25key}}
+
+{{item:p-belt}}
 
 {{item:p-walk}}
 
@@ -1450,5 +1450,5 @@ $$R=\frac{\sqrt7}{\sqrt3}=\frac{\sqrt{21}}3.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-forgot", "r-61", "r-92", "r-hm98", "r-02", "r-93", "r-57", "r-18roll", "r-hm99", "r-hm23", "r-26", "r-arc", "r-circ", "r-24p"] },
-  challenge: { title: "Challenge Problems", items: ["ch-20", "ch-twice", "ch-hm21", "ch-pu20", "ch-15", "ch-hm22", "ch-leh19"] }
+  challenge: { title: "Challenge Problems", items: ["ch-pu20", "ch-twice", "ch-hm21", "ch-hm22", "ch-15", "ch-leh19", "ch-20"] }
 };

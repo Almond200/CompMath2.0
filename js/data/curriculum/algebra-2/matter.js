@@ -51,7 +51,7 @@ The levels below are ratings on the scale that this app uses for its problems an
 | 1800 to 2200 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
 | Above 2200 | __Probably too easy.__ Logarithms, polynomials, trigonometric identities and complex numbers are all routine. Go to Algebra III. |
 
-Half of the contest problems in this book are rated between 1400 and 2100; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 1500 and 2100; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in algebra, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

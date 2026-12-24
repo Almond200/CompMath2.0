@@ -72,8 +72,6 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 
 ### Practice
 
-{{item:a-23p}}
-
 {{item:a-95}}
 
 {{item:a-16}}
@@ -82,9 +80,11 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 
 {{item:a-93}}
 
+{{item:a-95t}}
+
 {{item:a-hist}}
 
-{{item:a-95t}}
+{{item:a-16x}}
 
 {{item:a-96}}
 
@@ -100,8 +100,6 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 
 {{item:a-24}}
 
-{{item:a-16x}}
-
 {{item:a-12}}
 
 {{item:a-01}}
@@ -109,6 +107,8 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 {{item:a-17}}
 
 {{item:a-17b}}
+
+{{item:a-23p}}
 
 {{item:a-02h}}
 
@@ -118,8 +118,6 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 
 {{item:a-18}}
 
-{{item:a-00}}
-
 {{item:a-86}}
 
 {{item:a-04b}}
@@ -127,6 +125,8 @@ In a histogram the numbers are put together in intervals. If all intervals have 
 {{item:a-97}}
 
 {{item:a-19}}
+
+{{item:a-00}}
 
 {{item:a-02}}
 
@@ -245,37 +245,25 @@ In most problems the condition is not given as a region. We ask: where is the co
 
 {{item:d-06}}
 
-{{item:d-14}}
-
-{{item:d-15c}}
-
-{{item:d-19}}
-
-{{item:d-13c}}
-
 {{item:d-96}}
 
 {{item:d-20u}}
 
+{{item:d-10d}}
+
 {{item:d-03}}
 
-{{item:d-16m}}
+{{item:d-15h}}
+
+{{item:d-19}}
 
 {{item:d-19m}}
 
 {{item:d-07c}}
 
-{{item:d-10c}}
-
 {{item:d-03c}}
 
 {{item:d-21}}
-
-{{item:d-10d}}
-
-{{item:d-15h}}
-
-{{item:d-12}}
 
 {{item:d-72}}
 
@@ -283,17 +271,29 @@ In most problems the condition is not given as a region. We ask: where is the co
 
 {{item:d-18}}
 
-{{item:d-87}}
-
 {{item:d-11}}
 
 {{item:d-07}}
 
 {{item:d-24}}
 
+{{item:d-15c}}
+
 {{item:d-01}}
 
-{{item:d-02}}`
+{{item:d-13c}}
+
+{{item:d-10c}}
+
+{{item:d-16m}}
+
+{{item:d-14}}
+
+{{item:d-87}}
+
+{{item:d-02}}
+
+{{item:d-12}}`
     },
     "C1.6.4": {
       body: String.raw`Now we come back to Mia and Ben. Two things are random, Mia's time and Ben's time. We need one point for both. Let $x$ be the number of minutes after $4$ when Mia comes, and $y$ the same for Ben. Then $(x,y)$ is a point in a square with the side $60$. The two times are uniform and independent, so equal areas in this square have equal probabilities.
@@ -333,23 +333,19 @@ Or suppose Ben comes in the first half hour with the probability $\frac23$ and i
 
 ### Practice
 
-{{item:e-09}}
-
-{{item:e-15}}
-
-{{item:e-11c}}
+{{item:e-14}}
 
 {{item:e-11}}
 
 {{item:e-14u}}
 
-{{item:e-bus}}
-
 {{item:e-19}}
 
-{{item:e-14}}
-
 {{item:e-13}}
+
+{{item:e-bus}}
+
+{{item:e-15}}
 
 {{item:e-26}}
 
@@ -357,11 +353,15 @@ Or suppose Ben comes in the first half hour with the probability $\frac23$ and i
 
 {{item:e-11p}}
 
+{{item:e-09}}
+
 {{item:e-02}}
 
 {{item:e-23}}
 
 {{item:e-22}}
+
+{{item:e-11c}}
 
 {{item:e-06}}`
     }
@@ -1243,5 +1243,5 @@ The sum is $11+6\sqrt2+\frac{\pi}4$. Divided by $49$ it is $\frac1{196}\left(44+
     }
   },
   review: { title: "Review Problems", items: ["r-05", "r-13", "r-03", "r-o1", "r-15", "r-claim", "r-26", "r-07", "r-82", "r-19", "r-o2", "r-24", "r-24b"] },
-  challenge: { title: "Challenge Problems", items: ["ch-84", "ch-26", "ch-25", "ch-21p", "ch-19", "ch-93", "ch-10", "ch-17", "ch-22", "ch-24", "ch-25a", "ch-16", "ch-15", "ch-12", "ch-21c"] }
+  challenge: { title: "Challenge Problems", items: ["ch-84", "ch-26", "ch-25", "ch-21p", "ch-19", "ch-10", "ch-93", "ch-24", "ch-22", "ch-17", "ch-25a", "ch-12", "ch-15", "ch-21c", "ch-16"] }
 };

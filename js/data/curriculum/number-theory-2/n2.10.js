@@ -110,13 +110,13 @@ __Where a test fails.__ In base $8$ the digit sum does not test $3$, since $3\nm
 
 ### Practice
 
-{{item:p-mbmt16}}
-
 {{item:p-gimy22}}
 
 {{item:p-amc24}}
 
-{{item:p-aime25}}`
+{{item:p-aime25}}
+
+{{item:p-mbmt16}}`
     },
     "N2.10.3": {
       body: String.raw`Section N2.5.3 counted the carries when two numbers are added in a prime base. The argument never used that the base is prime. In base $b$, each carry replaces a column total $c\ge b$ by $c-b$ and adds $1$ to the next column, which lowers the digit sum by $b-1$. So for all $x,y\ge0$,

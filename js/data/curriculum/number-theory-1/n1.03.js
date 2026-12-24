@@ -73,7 +73,19 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-22b}}
 
+{{item:a-13s}}
+
+{{item:a-14u}}
+
+{{item:a-87a}}
+
 {{item:a-25l}}
+
+{{item:a-11d}}
+
+{{item:a-14d}}
+
+{{item:a-21m}}
 
 {{item:a-17l}}
 
@@ -82,6 +94,8 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 {{item:a-15l}}
 
 {{item:a-15p}}
+
+{{item:a-01a}}
 
 {{item:a-01c}}
 
@@ -93,11 +107,13 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-23l}}
 
+{{item:a-14l}}
+
+{{item:a-22p}}
+
 {{item:a-16c}}
 
 {{item:a-16p}}
-
-{{item:a-25f}}
 
 {{item:a-20c}}
 
@@ -109,35 +125,11 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-16l}}
 
-{{item:a-03p}}
-
 {{item:a-18l}}
 
 {{item:a-13c}}
 
-{{item:a-13s}}
-
-{{item:a-14u}}
-
-{{item:a-14c}}
-
-{{item:a-15b}}
-
-{{item:a-18b}}
-
-{{item:a-11d}}
-
-{{item:a-14d}}
-
-{{item:a-87a}}
-
-{{item:a-21m}}
-
-{{item:a-14l}}
-
 {{item:a-19u}}
-
-{{item:a-01a}}
 
 {{item:a-16a}}
 
@@ -145,13 +137,19 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-07u}}
 
-{{item:a-22p}}
-
-{{item:a-26m}}
-
 {{item:a-15a}}
 
 {{item:a-11p}}
+
+{{item:a-03p}}
+
+{{item:a-25f}}
+
+{{item:a-15b}}
+
+{{item:a-18b}}
+
+{{item:a-26m}}
 
 {{item:a-98a}}
 
@@ -165,7 +163,9 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
 
 {{item:a-21g}}
 
-{{item:a-19c}}`
+{{item:a-19c}}
+
+{{item:a-14c}}`
     },
     "N1.3.2": {
       body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We do not know the prime factors. But we know from Chapter N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
@@ -201,6 +201,18 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 
 ### Practice
 
+{{item:b-54a}}
+
+{{item:b-14u}}
+
+{{item:b-25p}}
+
+{{item:b-14h}}
+
+{{item:b-25a}}
+
+{{item:b-71a}}
+
 {{item:b-06c}}
 
 {{item:b-17c}}
@@ -211,35 +223,23 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 
 {{item:b-18p}}
 
-{{item:b-54a}}
-
 {{item:b-10c}}
-
-{{item:b-14u}}
-
-{{item:b-08c}}
 
 {{item:b-17u}}
 
 {{item:b-19u}}
 
-{{item:b-14h}}
-
-{{item:b-71a}}
-
 {{item:b-76a}}
 
 {{item:b-15l}}
-
-{{item:b-25p}}
-
-{{item:b-25a}}
 
 {{item:b-26a}}
 
 {{item:b-10m}}
 
-{{item:b-17m}}`
+{{item:b-17m}}
+
+{{item:b-08c}}`
     },
     "N1.3.3": {
       body: String.raw`The {{ref:thm-euclid}} for $100$ and $37$ gives
@@ -342,17 +342,17 @@ Every common divisor of two numbers divides their difference. So consecutive int
 
 ### Practice
 
+{{item:f-23p}}
+
 {{item:f-16c}}
 
 {{item:f-23m}}
 
+{{item:f-12b}}
+
 {{item:f-04c}}
 
 {{item:f-20p}}
-
-{{item:f-12b}}
-
-{{item:f-23p}}
 
 {{item:f-16m}}
 
@@ -397,6 +397,8 @@ Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The numbe
 
 ### Practice
 
+{{item:h-99u}}
+
 {{item:h-24m}}
 
 {{item:h-12b}}
@@ -406,8 +408,6 @@ Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The numbe
 {{item:h-23p}}
 
 {{item:h-17m}}
-
-{{item:h-99u}}
 
 {{item:h-18m}}
 
@@ -1283,5 +1283,5 @@ So the gcd is $3$, choice (C).`
     }
   },
   review: { title: "Review Problems", items: ["r-15p", "a-11a", "r-lin", "a-13a", "r-gcd", "f-12c", "r-78a", "r-70a", "r-frac", "b-20u", "r-19p", "b-12p", "r-stair", "a-20m"] },
-  challenge: { title: "Challenge Problems", items: ["ch-17c", "ch-16p", "ch-25b", "ch-12l", "ch-20a", "ch-18a", "ch-21s", "ch-23a"] }
+  challenge: { title: "Challenge Problems", items: ["ch-16p", "ch-25b", "ch-12l", "ch-20a", "ch-18a", "ch-21s", "ch-23a", "ch-17c"] }
 };

@@ -113,23 +113,15 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
 
 ### Practice
 
+{{item:b-17p}}
+
 {{item:b-17}}
 
 {{item:b-11}}
 
-{{item:b-08}}
-
-{{item:b-05}}
-
 {{item:b-18}}
 
-{{item:b-08b}}
-
-{{item:b-07}}
-
 {{item:b-17u}}
-
-{{item:b-09}}
 
 {{item:b-09u}}
 
@@ -143,8 +135,6 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
 
 {{item:b-17v}}
 
-{{item:b-17p}}
-
 {{item:b-54}}
 
 {{item:b-10}}
@@ -155,13 +145,23 @@ Since $101=100+1$, the powers of $101$ show the rows of the triangle: $101^2=102
 
 {{item:b-11a}}
 
+{{item:b-08}}
+
+{{item:b-05}}
+
 {{item:b-65}}
+
+{{item:b-07}}
+
+{{item:b-08b}}
 
 {{item:b-60}}
 
 {{item:b-75}}
 
 {{item:b-21}}
+
+{{item:b-09}}
 
 {{item:b-63}}
 
@@ -344,9 +344,9 @@ If the terms of the base are powers of the same letter, different choices can le
 
 {{item:f-abc}}
 
-{{item:f-25}}
-
 {{item:f-58}}
+
+{{item:f-25}}
 
 {{item:f-50}}
 
@@ -1180,5 +1180,5 @@ So each person has played either everybody or nobody. If someone has played nobo
     }
   },
   review: { title: "Review Problems", items: ["r-12", "r-o1", "r-15", "r-11", "r-o2", "r-o3", "r-claim", "r-o4", "r-o5", "r-o6", "r-o7", "r-o8", "r-pf", "r-06"] },
-  challenge: { title: "Challenge Problems", items: ["ch-10", "ch-f25", "ch-91", "ch-22", "ch-18", "ch-01", "ch-13", "ch-09", "ch-30", "ch-p9"] }
+  challenge: { title: "Challenge Problems", items: ["ch-22", "ch-91", "ch-10", "ch-f25", "ch-18", "ch-13", "ch-01", "ch-30", "ch-09", "ch-p9"] }
 };

@@ -73,9 +73,13 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 {{item:a-09}}
 
+{{item:a-19s}}
+
 {{item:a-26}}
 
 {{item:a-16}}
+
+{{item:a-11}}
 
 {{item:a-05}}
 
@@ -85,15 +89,7 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 {{item:a-18c}}
 
-{{item:a-19s}}
-
-{{item:a-25}}
-
-{{item:a-11}}
-
 {{item:a-18u}}
-
-{{item:a-18v}}
 
 {{item:a-13}}
 
@@ -107,9 +103,13 @@ A small check: for $n=4$ and $k=2$ the formula gives $\binom32=3$, and the sets 
 
 {{item:a-19p}}
 
+{{item:a-18v}}
+
 {{item:a-01}}
 
 {{item:a-13p}}
+
+{{item:a-25}}
 
 {{item:a-19d}}
 
@@ -155,7 +155,7 @@ We divided by $n$ because each seating gave $n$ different rows. With equal objec
 
 {{item:b-18}}
 
-{{item:b-11c}}
+{{item:b-22}}
 
 {{item:b-key}}
 
@@ -163,11 +163,11 @@ We divided by $n$ because each seating gave $n$ different rows. With equal objec
 
 {{item:b-couples}}
 
+{{item:b-11c}}
+
 {{item:b-15}}
 
 {{item:b-22c}}
-
-{{item:b-22}}
 
 {{item:b-11}}
 
@@ -232,11 +232,15 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 
 {{item:c-23m}}
 
+{{item:c-15}}
+
 {{item:c-09}}
 
 {{item:c-14}}
 
 {{item:c-05}}
+
+{{item:c-19}}
 
 {{item:c-16}}
 
@@ -246,15 +250,7 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 
 {{item:c-16m}}
 
-{{item:c-19}}
-
 {{item:c-18m}}
-
-{{item:c-23f}}
-
-{{item:c-18}}
-
-{{item:c-15}}
 
 {{item:c-03}}
 
@@ -262,7 +258,11 @@ With one bound both ways are fine. With two bounds a list can break both at the 
 
 {{item:c-17}}
 
-{{item:c-25}}`
+{{item:c-25}}
+
+{{item:c-18}}
+
+{{item:c-23f}}`
     },
     "C1.3.4": {
       body: String.raw`"At least one" often means many cases. The opposite, "none", is a single case. So we count everything and take away what we do not want.
@@ -316,6 +316,10 @@ If different objects go to different groups and no group may stay empty, we take
 
 ### Practice
 
+{{item:d-11a}}
+
+{{item:d-24u}}
+
 {{item:d-23}}
 
 {{item:d-11}}
@@ -326,15 +330,7 @@ If different objects go to different groups and no group may stay empty, we take
 
 {{item:d-24}}
 
-{{item:d-22c}}
-
 {{item:d-18}}
-
-{{item:d-24u}}
-
-{{item:d-11a}}
-
-{{item:d-22b}}
 
 {{item:d-17u}}
 
@@ -344,15 +340,7 @@ If different objects go to different groups and no group may stay empty, we take
 
 {{item:d-98}}
 
-{{item:d-16}}
-
 {{item:d-15}}
-
-{{item:d-06}}
-
-{{item:d-09f}}
-
-{{item:d-17p}}
 
 {{item:d-99}}
 
@@ -375,6 +363,18 @@ If different objects go to different groups and no group may stay empty, we take
 {{item:d-10}}
 
 {{item:d-19}}
+
+{{item:d-22c}}
+
+{{item:d-22b}}
+
+{{item:d-06}}
+
+{{item:d-17p}}
+
+{{item:d-09f}}
+
+{{item:d-16}}
 
 {{item:pf-two}}`
     },
@@ -1382,5 +1382,5 @@ So three more pairs drop out, and $231-3=228$ pairs are left.`
     }
   },
   review: { title: "Review Problems", items: ["r-19", "r-25", "r-24", "r-o1", "r-00", "r-10", "r-11", "r-claim", "r-16", "r-o2", "r-98", "r-o3", "r-05", "r-25s", "r-19a"] },
-  challenge: { title: "Challenge Problems", items: ["ch-16p", "ch-20", "ch-22b", "ch-12", "ch-21", "ch-24", "ch-16", "ch-11", "ch-22"] }
+  challenge: { title: "Challenge Problems", items: ["ch-12", "ch-16p", "ch-21", "ch-20", "ch-22b", "ch-24", "ch-16", "ch-11", "ch-22"] }
 };

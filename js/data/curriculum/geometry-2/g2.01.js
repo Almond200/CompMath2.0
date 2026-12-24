@@ -156,9 +156,9 @@ $$s^2=\frac{3r^2}{6+3\sqrt3}=(2-\sqrt3)r^2.$$
 
 ### Practice
 
-{{item:p-columbus12}}
-
 {{item:p-pumac15}}
+
+{{item:p-columbus12}}
 
 {{item:p-smt23g}}`
     },

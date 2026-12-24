@@ -45,13 +45,13 @@ The levels below are ratings on the scale that this app uses for its problems an
 
 | Your rating | What to expect |
 |---|---|
-| Below 400 | __Too early.__ Most Practice Problems would be out of reach. Practice arithmetic with the self-check on the Prerequisites page first; Chapter A1.1 is the place to start as soon as it goes well. |
-| 400 to 700 | __A stretch.__ You are quick with fractions and percents, but letters in an equation are still new. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
-| 700 to 1300 | __The best fit.__ You solve the first half of an AMC 8, and the algebra on an AMC 10 is hit or miss. Read everything, and work most of the problems. |
-| 1300 to 1600 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
-| Above 1600 | __Probably too easy.__ You factor, complete the square and handle word problems without stopping to think. Go to Algebra II. |
+| Below 600 | __Too early.__ Most Practice Problems would be out of reach. Practice arithmetic with the self-check on the Prerequisites page first; Chapter A1.1 is the place to start as soon as it goes well. |
+| 600 to 950 | __A stretch.__ You are quick with fractions and percents, but letters in an equation are still new. Go slowly, do the first Practice Problems of each section, and leave the Challenge Problems for a second reading. |
+| 950 to 1400 | __The best fit.__ You solve the first half of an AMC 8, and the algebra on an AMC 10 is hit or miss. Read everything, and work most of the problems. |
+| 1400 to 1700 | __Useful in parts.__ Much is review. Try each chapter's Review Problems first, and read the sections behind the ones you miss. |
+| Above 1700 | __Probably too easy.__ You factor, complete the square and handle word problems without stopping to think. Go to Algebra II. |
 
-Half of the contest problems in this book are rated between 800 and 1400; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
+Half of the contest problems in this book are rated between 1100 and 1600; a quarter are easier and a quarter are harder. The first chapters are easier than the last, so a rating near the bottom of a band is no reason to wait.
 
 __Finding your rating.__ Arena's placement gives you one starting rating, the same for all four subjects, so it can be far off in your strongest or weakest one. As you answer rated problems in algebra, that subject gets a rating of its own, and it is reliable after about six correct answers. Until then, use the descriptions in the table and the self-check on the Prerequisites page. You can also open a section in the middle of the book: if you solve about half of its Practice Problems, the book fits.
 

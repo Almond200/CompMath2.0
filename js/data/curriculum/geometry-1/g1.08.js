@@ -55,15 +55,15 @@ The second habit also works for a parallelogram $ABCD$: the step from $A$ to $B$
 
 ### Practice
 
-{{item:p-car}}
-
 {{item:p-22}}
-
-{{item:p-15}}
 
 {{item:p-amc}}
 
 {{item:p-20}}
+
+{{item:p-car}}
+
+{{item:p-15}}
 
 {{item:p-61}}
 
@@ -120,8 +120,6 @@ In steps: if one line goes $a$ to the right and $b$ up, a perpendicular line goe
 
 ### Practice
 
-{{item:p-f07}}
-
 {{item:p-smt}}
 
 {{item:p-52}}
@@ -129,8 +127,6 @@ In steps: if one line goes $a$ to the right and $b$ up, a perpendicular line goe
 {{item:p-71}}
 
 {{item:p-58}}
-
-{{item:p-92}}
 
 {{item:p-68}}
 
@@ -141,6 +137,10 @@ In steps: if one line goes $a$ to the right and $b$ up, a perpendicular line goe
 {{item:p-60}}
 
 {{item:p-19}}
+
+{{item:p-f07}}
+
+{{item:p-92}}
 
 {{item:p-04}}
 
@@ -202,23 +202,23 @@ For every point $X$ of the axis, $XB=XB'$. So the path has length $AX+XB'$, and 
 
 {{item:p-12}}
 
-{{item:p-col22}}
-
 {{item:p-05}}
+
+{{item:p-col22}}
 
 {{item:p-195}}
 
 {{item:p-bmt2}}
 
-{{item:p-198}}
+{{item:p-pu15}}
 
 {{item:p-turn}}
+
+{{item:p-198}}
 
 {{item:p-23}}
 
 {{item:p-mb7}}
-
-{{item:p-pu15}}
 
 {{item:p-bmt21}}
 
@@ -255,15 +255,13 @@ Subtracting a vertex is a translation, so it does not change the area. The numbe
 
 ### Practice
 
-{{item:p-mb16}}
+{{item:p-umd6}}
 
-{{item:p-f22}}
+{{item:p-mb16}}
 
 {{item:p-01}}
 
 {{item:p-95}}
-
-{{item:p-umd6}}
 
 {{item:p-89}}
 
@@ -279,7 +277,9 @@ Subtracting a vertex is a translation, so it does not change the area. The numbe
 
 {{item:p-64}}
 
-{{item:p-lehpq}}`
+{{item:p-lehpq}}
+
+{{item:p-f22}}`
     },
     "G1.8.5": {
       body: String.raw`Many figures come without axes. You may put them wherever you like, because moving a figure changes no length and no area. Good choices make many coordinates $0$, or make them appear in pairs.
@@ -301,15 +301,13 @@ And before you start, look for a way without coordinates. If similar triangles o
 
 ### Practice
 
-{{item:p-rhom}}
-
 {{item:p-22a}}
+
+{{item:p-rhom}}
 
 {{item:p-96}}
 
 {{item:p-04g}}
-
-{{item:p-mb4}}
 
 {{item:p-07w}}
 
@@ -325,7 +323,9 @@ And before you start, look for a way without coordinates. If similar triangles o
 
 {{item:p-bmt6}}
 
-{{item:p-hm3}}`
+{{item:p-hm3}}
+
+{{item:p-mb4}}`
     },
     "G1.8.6": {
       body: String.raw`A __lattice point__ is a point with two whole coordinates. A __lattice polygon__ has only lattice points as vertices.
@@ -1580,5 +1580,5 @@ choice (D).
     }
   },
   review: { title: "Review Problems", items: ["r-01", "r-101", "r-gain", "r-mid", "r-lat", "r-08", "r-03m", "r-24", "r-aime", "r-dia", "r-7", "r-fold", "r-equi", "r-net"] },
-  challenge: { title: "Challenge Problems", items: ["ch-12", "ch-mm", "ch-laser", "ch-sweep", "ch-16", "ch-rect", "ch-hept"] }
+  challenge: { title: "Challenge Problems", items: ["ch-sweep", "ch-mm", "ch-laser", "ch-12", "ch-rect", "ch-16", "ch-hept"] }
 };

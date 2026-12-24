@@ -202,9 +202,9 @@ The valuations of the summands decide $v_p(a+b)$ only when they differ ({{ref:th
 
 ### Practice
 
-{{item:p-cayley}}
-
 {{item:p-umd12}}
+
+{{item:p-cayley}}
 
 {{item:p-thresh}}`
     },

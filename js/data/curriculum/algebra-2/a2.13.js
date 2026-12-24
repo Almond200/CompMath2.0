@@ -306,13 +306,13 @@ So $p$ and $q$ are the roots of $t^2-ut+v$, and the radical __denests__ when the
 
 ### Practice
 
-{{item:p-columbus11}}
-
 {{item:p-ahsme55}}
 
 {{item:p-gmy20}}
 
 {{item:p-aime90}}
+
+{{item:p-columbus11}}
 
 {{item:pp-germ}}`
     }

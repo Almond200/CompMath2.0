@@ -150,17 +150,17 @@ Chapter C2.6 takes the method further: it asks in general what must be recorded 
 
 ### Practice
 
-{{item:p-calgary22}}
-
 {{item:p-pumac13}}
 
-{{item:p-avoid}}
-
 {{item:p-lehigh03}}
+
+{{item:p-avoid}}
 
 {{item:p-smt18}}
 
 {{item:p-lehigh15}}
+
+{{item:p-calgary22}}
 
 {{item:p-lehigh26}}`
     },

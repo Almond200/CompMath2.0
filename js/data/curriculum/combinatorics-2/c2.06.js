@@ -137,9 +137,9 @@ A word may also be wanted as a scattered pattern: its letters in order, not nece
 
 ### Practice
 
-{{item:p-mbmt24}}
-
 {{item:p-chmmc16}}
+
+{{item:p-mbmt24}}
 
 {{item:p-digits}}
 

@@ -53,9 +53,9 @@ So $\sin2\theta$ and $\sin\theta+\cos\theta$ determine each other up to a sign, 
 
 ### Practice
 
-{{item:p-col16}}
-
 {{item:p-ahsme76}}
+
+{{item:p-col16}}
 
 {{item:p-mmaths15}}
 
