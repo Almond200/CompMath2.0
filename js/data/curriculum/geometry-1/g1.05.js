@@ -367,7 +367,7 @@ __Slide the steps outward.__ All angles in {{ref:fig:steps}} are right. Slide ea
 
 {{fig:steps}}
 
-:::theorem thm-steps | Perimeter of a figure with steps | staircase perimeter
+:::theorem thm-steps | Perimeter of a figure with steps | ; staircase perimeter
 All sides of a figure are horizontal or vertical. Every horizontal or vertical line that goes through the inside of the figure crosses it in a single piece. Then the figure has the same perimeter as the smallest rectangle around it.
 :::
 

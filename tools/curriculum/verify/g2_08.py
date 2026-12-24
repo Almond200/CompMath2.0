@@ -483,4 +483,11 @@ assert round(area(Dq, C, F, G)) == 148; V["ch-aime02"] = sp.Integer(148)
 
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
+# ---- the arc midpoint (2026-12-24)
+for _ in range(5):
+    A, B, C = rand_tri(); I, J = incenter(A, B, C), excenter_A(A, B, C); O = circum(A, B, C); M = lerp(I, J, .5); r_ = d(O, A)
+    assert close(d(O, M), r_) and close(d(M, B), d(M, I)) and close(d(M, C), d(M, I)) and close(d(A, I) * d(A, J), d(A, B) * d(A, C))
+V["c-arcmid"] = sp.Integer(4)
+def hm09(a): t = tri(a, 5, 16); return d(t[0], incenter(*t)) - 4
+s_ = roots(hm09, 11.001, 20.999); assert len(s_) == 1 and close(s_[0], 14); V["ex-hmmt09"] = sp.Integer(14)
 finish("geometry-2/G2.8", V, LETTER)

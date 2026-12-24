@@ -1,5 +1,11 @@
 # Changelog
 
+**Cards linked to the lessons that teach them, and the arc midpoint (Claude, 2026-12-24; owner's request).**
+
+- 54 more cards lead to a section of the textbooks, such as Triangular Numbers (A1.9.1), the 13-14-15 Triangle (G2.7.7) and Drawing Without Replacement (C2.9.2). Each was checked against the section's text.
+- One classic fact had only been an exercise: the bisector of an angle meets the circumcircle at the same distance from two vertices, the incenter and an excenter. It is now a theorem in Section G2.8.6, with a figure, a Checkpoint and an Example.
+- The other cards stay without a lesson on purpose, most of them olympiad theorems ([WRITE-LATER](curriculum/WRITE-LATER.md)).
+
 **Three subjects the old textbooks had and the new ones did not (Claude, 2026-12-24; owner's request).**
 
 - Perimeters of composite figures (Section G1.5.6): a figure with steps has the perimeter of the rectangle around it, and joined shapes lose each shared side twice. Two Examples and five Practice Problems.

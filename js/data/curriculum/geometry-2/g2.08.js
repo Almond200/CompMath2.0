@@ -285,6 +285,24 @@ __Proof.__ From each of $A$, $B$, $C$ the two tangents are equal: $BX=BZ$ and $C
 
 {{item:ex-smt22g}}
 
+### The midpoint of the arc
+
+The bisector at $A$ passes through $I$ and $I_A$, and it meets the circumcircle in one more point. That point is the center of a very useful circle.
+
+:::theorem thm-arcmid | The arc midpoint and the incenter | ; arc midpoint; incenter-excenter lemma
+Let the bisector of $\angle A$ meet the circumcircle of triangle $ABC$ again at $M$. Then
+$$MB=MC=MI=MI_A.$$
+So $B$, $C$, the incenter $I$ and the excenter $I_A$ lie on one circle with center $M$.
+:::
+
+__Proof.__ The equal angles $BAM$ and $MAC$ cut off equal arcs, so $MB=MC$ ({{ref:fig:arcmid}}). The inscribed angles give $\angle MBC=\angle MAC=\frac A2$, so $\angle MBI=\frac A2+\frac B2$. The angle $MIB$ is an exterior angle of triangle $ABI$, so it is $\frac A2+\frac B2$ as well, and $MB=MI$. The two bisectors at $B$ are perpendicular, so triangle $IBI_A$ has a right angle at $B$. Its angles at $B$ satisfy $\angle MBI_A=90^\circ-\angle MBI=90^\circ-\angle MIB=\angle MI_AB$. Hence $MI_A=MB$. $\square$
+
+{{fig:arcmid}}
+
+{{item:c-arcmid}}
+
+{{item:ex-hmmt09}}
+
 ### Practice
 
 {{item:p-bmt23}}
@@ -381,7 +399,7 @@ Isogonal lines behave well together. If cevians $AP$, $BP$, $CP$ meet at $P$, th
   close: {
     body: String.raw`### What this chapter established
 
-The centers carry angle facts, $\angle BIC=90^\circ+\frac A2$, $\angle BOC=2A$, $\angle BHC=180^\circ-A$, and the incircle carries the tangent lengths $s-a$, $s-b$, $s-c$ ({{ref:thm-center-angles}}, {{ref:thm-tangent}}). Both bisectors divide the opposite side in the ratio of the adjacent sides ({{ref:thm-bisector}}). Masses at the vertices locate crossing points and their ratios ({{ref:thm-mass}}). {{ref:thm-ceva}} tests three cevians, and {{ref:thm-menelaus}} tests three points on a line. Stewart's theorem gives cevian lengths, $AD^2=bc-BD\cdot DC$ for a bisector ({{ref:thm-bislength}}). Areas give {{ref:thm-ratio-sum}}. With the circumcenter as origin, $H=A+B+C$, so $O$, $G$, $H$ are collinear ({{ref:thm-euler}}), and the {{ref:thm-ninepoint}} has center the midpoint of $OH$. Excircles have tangent length $s$ and radius $\frac K{s-a}$ ({{ref:thm-excircle}}). Distances to the sides add up by area ({{ref:thm-viviani}}), and feet add up by squares ({{ref:thm-feet}}). The symmedian divides the opposite side as $c^2:b^2$ and passes through the tangent point ({{ref:thm-symmedian}}).
+The centers carry angle facts, $\angle BIC=90^\circ+\frac A2$, $\angle BOC=2A$, $\angle BHC=180^\circ-A$, and the incircle carries the tangent lengths $s-a$, $s-b$, $s-c$ ({{ref:thm-center-angles}}, {{ref:thm-tangent}}). Both bisectors divide the opposite side in the ratio of the adjacent sides ({{ref:thm-bisector}}). Masses at the vertices locate crossing points and their ratios ({{ref:thm-mass}}). {{ref:thm-ceva}} tests three cevians, and {{ref:thm-menelaus}} tests three points on a line. Stewart's theorem gives cevian lengths, $AD^2=bc-BD\cdot DC$ for a bisector ({{ref:thm-bislength}}). Areas give {{ref:thm-ratio-sum}}. With the circumcenter as origin, $H=A+B+C$, so $O$, $G$, $H$ are collinear ({{ref:thm-euler}}), and the {{ref:thm-ninepoint}} has center the midpoint of $OH$. Excircles have tangent length $s$ and radius $\frac K{s-a}$ ({{ref:thm-excircle}}). The bisector from $A$ meets the circumcircle in the center of the circle through $B$, $C$, $I$ and $I_A$ ({{ref:thm-arcmid}}). Distances to the sides add up by area ({{ref:thm-viviani}}), and feet add up by squares ({{ref:thm-feet}}). The symmedian divides the opposite side as $c^2:b^2$ and passes through the tangent point ({{ref:thm-symmedian}}).
 
 ### Signals to look for
 
@@ -392,6 +410,7 @@ The centers carry angle facts, $\angle BIC=90^\circ+\frac A2$, $\angle BOC=2A$, 
 - A bisector's or a median's length: Stewart, or $bc-mn$, or the median formula.
 - An orthocenter with a circumcenter: $H=A+B+C$ from $O$, and $AH=2\,OM$.
 - A circle tangent to one side and two extended sides: an excircle, tangent length $s$.
+- An incenter and a circumcircle: the arc midpoint $M$ with $MB=MC=MI$.
 - Distances from a point to the sides of an equilateral triangle: their sum is the height.
 - Tangents at $B$ and $C$, or a median reflected in a bisector: the symmedian, ratio $c^2:b^2$.
 
@@ -579,7 +598,7 @@ Compare Ceva's theorem with the same two ratios: the point of $BC$ with $\frac{B
 __The ratio on BC.__ By the {{ref:thm-bisector}}, $\frac{BD}{DC}=\frac{AB}{AC}=\frac{20}{11}$, so $\frac{DB}{BC}=\frac{20}{31}$.
 
 __Menelaus.__ In triangle $ADC$ with the transversal through $M$, $P$, $B$:
-$$\frac{DB}{BC}\cdot\frac{CP}{PA}\cdot\frac{AM}{MD}=1,\qquad\text{so}\qquad\frac{CP}{PA}=\frac{BC}{DB}=\frac{31}{20},$$
+$$\begin{gathered}\frac{DB}{BC}\cdot\frac{CP}{PA}\cdot\frac{AM}{MD}=1,\\\text{so}\quad\frac{CP}{PA}=\frac{BC}{DB}=\frac{31}{20},\end{gathered}$$
 since $AM=MD$. The answer is $31+20=51$.
 
 __Choosing the triangle.__ Menelaus in triangle $ABC$ would need a point of $BC$ on the line $BP$, but that line passes through the vertex $B$. The right triangle has the line crossing two sides and one extended side.
@@ -732,6 +751,27 @@ __The points.__ By the {{ref:thm-ninepoint}}, the circle passes through the foot
 __The area.__ The map halving every distance from $H$ takes $A$, $B$, $C$ to $I$, $J$, $K$, so triangle $IJK$ is similar to $ABC$ with ratio $\frac12$, and $[IJK]=\frac14\cdot84=21$.
 
 {{fig:ex-smt22g}}`
+    },
+    "c-arcmid": {
+      kind: "checkpoint",
+      q: String.raw`The bisector of angle $A$ in triangle $ABC$ meets the circumcircle again at $M$. If $AM=10$ and $MB=6$, how far is $A$ from the incenter?`,
+      answer: "4",
+      solution: String.raw`$MI=MB=6$ by {{ref:thm-arcmid}}, and $I$ lies between $A$ and $M$. So $AI=10-6=4$.`
+    },
+    "ex-hmmt09": {
+      kind: "example", slug: "2009-hmmt-february-geometry-9",
+      title: "Three lengths on one bisector",
+      solution: String.raw`$P$ is the incenter $I$, so $AI=4$. We look for all lengths on the bisector ({{ref:fig:arcmid}}).
+
+__The excenter.__ In triangle $AI_AC$ the angle at $A$ is $\frac A2$ and the angle at $C$ is $90^\circ+\frac C2$, so the angle at $I_A$ is $\frac B2$. Triangle $ABI$ has the angles $\frac A2$ at $A$ and $\frac B2$ at $B$. The two triangles are similar, and
+$$\frac{AI}{AC}=\frac{AB}{AI_A},\qquad AI\cdot AI_A=AB\cdot AC=80.$$
+So $AI_A=20$.
+
+__The arc midpoint.__ $M$ is the midpoint of $II_A$. So $MI=\frac{20-4}2=8$ and $AM=12$, and by {{ref:thm-arcmid}} $MB=MC=8$.
+
+__The side.__ Ptolemy's theorem in the cyclic quadrilateral $ABMC$ (G2.5.1) gives
+$$AM\cdot BC=AB\cdot MC+AC\cdot MB,$$
+that is, $12\,BC=16\cdot8+5\cdot8=168$. So $BC=14$. The sides $16$, $5$, $14$ satisfy the triangle inequality.`
     },
     "p-bmt23": {
       kind: "practice", slug: "2023-bmt-geometry-4",
