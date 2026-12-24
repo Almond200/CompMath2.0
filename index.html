@@ -11,7 +11,7 @@
        as cards near the screen, and text in a font still loading is drawn invisible. -->
   <link rel="preload" href="vendor/katex/fonts/KaTeX_Main-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="vendor/katex/fonts/KaTeX_Math-Italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=632">
+  <link rel="stylesheet" href="css/styles.css?v=633">
   <link rel="stylesheet" href="css/textbooks.css?v=50">
   <script>
     (() => {
@@ -20,9 +20,23 @@
       root.dataset.theme = "light";
       try { if (localStorage.getItem("theme") === "dark") root.dataset.theme = "dark"; } catch (error) {}
       if (!location.hash || location.hash === "#") root.classList.add("pre-landing");
+      // A startup file that did not load, or stopped with an error, leaves part of the app missing.
+      let failed = false;
+      const watch = event => {
+        const file = event.target?.tagName === "SCRIPT" ? event.target.src : event.filename;
+        if (file && file.startsWith(new URL(".", document.baseURI).href) && !/\/js\/data\/(?:curriculum\/.+\/|problems\/statements)/.test(file)) failed = true;
+      };
+      window.addEventListener("error", watch, true);
       // If the deferred app never starts, let the static reference link show.
       document.addEventListener("DOMContentLoaded", () => {
+        window.removeEventListener("error", watch, true);
         if (document.body.classList.contains("app-pending")) root.classList.remove("startup-loading");
+        if (!failed) return;
+        const note = document.createElement("div");
+        note.className = "startup-failed"; note.setAttribute("role", "alert");
+        note.innerHTML = '<span>Part of the app didn\u2019t load, so some pages may be missing or not work. Check your connection, then reload.</span><button type="button" class="hp-btn hp-btn-soft">Reload</button>';
+        note.querySelector("button").onclick = () => location.reload();
+        document.body.appendChild(note);
       }, { once: true });
     })();
   </script>
@@ -458,6 +472,6 @@
   <script defer src="js/arena.js?v=29"></script>
   <script defer src="js/learning-activity.js?v=15"></script>
   <script defer src="js/asset-loader.js?v=4"></script>
-  <script defer src="js/app.js?v=1079"></script>
+  <script defer src="js/app.js?v=1080"></script>
 </body>
 </html>

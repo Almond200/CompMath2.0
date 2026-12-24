@@ -46,6 +46,17 @@ for(const theme of ['light','dark']){
     ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`no horizontal overflow (${where})`);
     assert.deepEqual(page.errors,[]);await page.close();
   }
+  // A textbook's Start button is readable on its own page, and chapter titles are not colored as links.
+  {
+    const page=await open(browser,{theme});
+    await page.goto(base+'/#/learn/geometry-2');await page.locator('a.bk-start').waitFor();
+    const ratio=await page.locator('a.bk-start').evaluate(el=>{
+      const lum=c=>{const v=c.match(/[\d.]+/g).slice(0,3).map(x=>x/255).map(x=>x<=.03928?x/12.92:((x+.055)/1.055)**2.4);return .2126*v[0]+.7152*v[1]+.0722*v[2];};
+      const s=getComputedStyle(el),a=lum(s.color),b=lum(s.backgroundColor);return(Math.max(a,b)+.05)/(Math.min(a,b)+.05);});
+    ok(ratio>=4.5,`the Start button's contrast is ${ratio.toFixed(2)} (${theme})`);
+    eq(await style(page.locator('.bk-toc-chh .bk-toc-t').first(),'color'),await varColor(page,'--text'),`chapter titles keep the text color (${theme})`);
+    assert.deepEqual(page.errors,[]);await page.close();
+  }
   // 2. Study sidebars hides only the section navigation on the space pages.
   for(const sidebars of ['hide','show']){
     const page=await open(browser,{theme,prefs:{studySidebars:sidebars}});

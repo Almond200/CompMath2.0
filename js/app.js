@@ -4867,7 +4867,8 @@
       </div>`;
   }
 
-  function renderSettingsPage() {
+  // `opened`: the page was just opened, so an address naming a section scrolls to it; a change of setting stays put.
+  function renderSettingsPage(opened = false) {
     shownIds = [];
     const theme = currentTheme();
     const anchor = getRoute().anchor;
@@ -4963,19 +4964,19 @@
               <p>Problems from the individual rounds of <a href="https://www.hmmt.org/www/archive/problems" target="_blank" rel="noopener noreferrer">HMMT February and November</a> are listed by topic and difficulty. Individual statements and diagrams are reproduced with permission from HMMT. Problem pages link to the official papers and solutions. Mock contests also use author-restated prompts from the <a href="https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/geo/problems.pdf" target="_blank" rel="noopener noreferrer">2019 HMMT February Geometry paper</a>, with answer values checked against its <a href="https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/geo/solutions.pdf" target="_blank" rel="noopener noreferrer">official solutions</a>.</p>
               <p>Problems from the Individual round of <a href="https://www.arml.com/ARML/arml_2019/page/index.php?page_type=public&amp;page=4" target="_blank" rel="noopener noreferrer">ARML</a> (2009 to 2014 and 2016 to 2019, the years ARML has published) are listed the same way: each problem's page opens ARML's official contest booklet at the round and its solutions. The Individual round of ARML Local, ARML's own local contest, is listed the same way for 2009 to 2014, from the same book. ARML problems are &copy; American Regions Mathematics League, and the statements and diagrams shown in the app are reproduced with its permission; the MAA license above does not apply to them.</p>
               <p>Problems from the subject tests of the <a href="https://www.stanfordmathtournament.com/past-tests/problems" target="_blank" rel="noopener noreferrer">Stanford Math Tournament</a> (SMT: Algebra, Geometry, and Advanced, Discrete or in 2021 Combinatorics and Number Theory) are listed the same way: each problem's page opens SMT's official test and its official solutions. SMT problems are &copy; Stanford Math Tournament, and the statements and diagrams shown in the app are reproduced with its permission; the MAA license above does not apply to them.</p>
-              <p>Problems from Part I (the multiple-choice individual test) of the <a href="https://mathcomp.math.umd.edu/past-contests/" target="_blank" rel="noopener noreferrer">University of Maryland High School Mathematics Competition</a> (UMD HSMC) are listed the same way: each problem's page opens the year's official paper and solutions; nothing is reproduced. That material is attributed to the competition; the MAA license above does not apply to it.</p>
-              <p>Problems from the individual subject tests of the <a href="https://cmimc.math.cmu.edu/" target="_blank" rel="noopener noreferrer">Carnegie Mellon Informatics and Mathematics Competition</a> (CMIMC, 2016 to 2022) are listed the same way: each problem's page opens CMIMC's official test and solutions, kept in the <a href="https://github.com/howard36/cmimc-official" target="_blank" rel="noopener noreferrer">source repository of CMIMC's own site</a> since the archive left the site; nothing is reproduced. CMIMC material is attributed to CMIMC; the MAA license above does not apply to it.</p>
+              <p>Problems from Part I (the multiple-choice individual test) of the <a href="https://mathcomp.math.umd.edu/past-contests/" target="_blank" rel="noopener noreferrer">University of Maryland High School Mathematics Competition</a> (UMD HSMC) are listed the same way: each problem's page opens the year's official paper and solutions. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to the competition; the MAA license above does not apply to it.</p>
+              <p>Problems from the individual subject tests of the <a href="https://cmimc.math.cmu.edu/" target="_blank" rel="noopener noreferrer">Carnegie Mellon Informatics and Mathematics Competition</a> (CMIMC, 2016 to 2022) are listed the same way: each problem's page opens CMIMC's official test and solutions, kept in the <a href="https://github.com/howard36/cmimc-official" target="_blank" rel="noopener noreferrer">source repository of CMIMC's own site</a> since the archive left the site. The statements and diagrams shown in the app are reproduced with permission from the organizers. CMIMC material is attributed to CMIMC; the MAA license above does not apply to it.</p>
               <p>Problems from the 20-question test of <a href="https://mathprize.atfoundation.org/resources" target="_blank" rel="noopener noreferrer">Math Prize for Girls</a> (2009 to 2026; there was no contest in 2020) are listed the same way: each problem's page opens the Advantage Testing Foundation's official test and, where posted, its solutions; nothing is reproduced. That material is attributed to the Advantage Testing Foundation; the MAA license above does not apply to it.</p>
-              <p>Problems from the Individual test of <a href="https://www.mmaths.org/archive" target="_blank" rel="noopener noreferrer">MMATHS</a>, the Math Majors of America Tournament for High Schools run by Yale Math Competitions (2014 to 2016 and 2018 to 2026; the 2017 files are lost), are listed the same way: each problem's page opens the official test and, where posted, its solutions or answer key; nothing is reproduced. That material is attributed to Yale Math Competitions; the MAA license above does not apply to it. The Individual round of Girls in Math at Yale, from the same archive (2019 to 2026), is listed the same way.</p>
-              <p>Problems from the <a href="https://www.lehigh.edu/~dmd1/oldcontests.html" target="_blank" rel="noopener noreferrer">Lehigh University High School Math Contest</a>, a two-hour individual test, are listed the same way: each problem's page opens the year's exam and solutions as Lehigh's mathematics department posts them; nothing is reproduced. That material is attributed to Lehigh University; the MAA license above does not apply to it.</p>
-              <p>Problems from the Junior and Senior exams of the <a href="https://weber.edu/statemathcontest/exams.html" target="_blank" rel="noopener noreferrer">Utah State Math Contest</a> (Weber State University, 2009 to 2020; 2013 is a scan and is not included) are listed the same way: each problem's page opens the official exam and its solutions; nothing is reproduced. That material is attributed to Weber State University; the MAA license above does not apply to it.</p>
+              <p>Problems from the Individual test of <a href="https://www.mmaths.org/archive" target="_blank" rel="noopener noreferrer">MMATHS</a>, the Math Majors of America Tournament for High Schools run by Yale Math Competitions (2014 to 2016 and 2018 to 2026; the 2017 files are lost), are listed the same way: each problem's page opens the official test and, where posted, its solutions or answer key. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to Yale Math Competitions; the MAA license above does not apply to it. The Individual round of Girls in Math at Yale, from the same archive (2019 to 2026), is listed the same way, and its statements and diagrams are also reproduced with permission.</p>
+              <p>Problems from the <a href="https://www.lehigh.edu/~dmd1/oldcontests.html" target="_blank" rel="noopener noreferrer">Lehigh University High School Math Contest</a>, a two-hour individual test, are listed the same way: each problem's page opens the year's exam and solutions as Lehigh's mathematics department posts them. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to Lehigh University; the MAA license above does not apply to it.</p>
+              <p>Problems from the Junior and Senior exams of the <a href="https://weber.edu/statemathcontest/exams.html" target="_blank" rel="noopener noreferrer">Utah State Math Contest</a> (Weber State University, 2009 to 2020; 2013 is a scan and is not included) are listed the same way: each problem's page opens the official exam and its solutions. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to Weber State University; the MAA license above does not apply to it.</p>
               <p>Problems from the Sprint, Target and Team rounds of <a href="https://www.mathcounts.org/pastcompetition" target="_blank" rel="noopener noreferrer">MATHCOUNTS</a> Chapter, State and National competitions are listed the same way: each problem's page opens the official round and its solutions or answer key, from the papers the MATHCOUNTS Foundation posts free (2026 Chapter and State) or from the copies of the official papers kept by the <a href="https://mathteamnyc.weebly.com/mathcounts.html" target="_blank" rel="noopener noreferrer">MATHCOUNTS archive at mathteamnyc.weebly.com</a> (earlier years and the National competition); nothing is reproduced. That material is attributed to the MATHCOUNTS Foundation; the MAA license above does not apply to it.</p>
-              <p>Problems from the individual Algebra, Geometry, Counting and Number Theory rounds of the <a href="https://mbmt.mbhs.edu/archive" target="_blank" rel="noopener noreferrer">Montgomery Blair Math Tournament</a> (MBMT) are listed the same way: each problem's page opens the official round and its solutions; nothing is reproduced. That material is attributed to the MBMT organizers at Montgomery Blair High School; the MAA license above does not apply to it.</p>
-              <p>Problems from Part A of the <a href="https://science.ucalgary.ca/mathematics-statistics/engagement/educational-outreach/junior-math-contest/archive" target="_blank" rel="noopener noreferrer">Calgary Junior Mathematics Contest</a> (University of Calgary, 2004 to 2025) are listed the same way: each problem’s page opens the official paper and its solutions; nothing is reproduced. That material is attributed to the University of Calgary; the MAA license above does not apply to it.</p>
+              <p>Problems from the individual Algebra, Geometry, Counting and Number Theory rounds of the <a href="https://mbmt.mbhs.edu/archive" target="_blank" rel="noopener noreferrer">Montgomery Blair Math Tournament</a> (MBMT) are listed the same way: each problem's page opens the official round and its solutions. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to the MBMT organizers at Montgomery Blair High School; the MAA license above does not apply to it.</p>
+              <p>Problems from Part A of the <a href="https://science.ucalgary.ca/mathematics-statistics/engagement/educational-outreach/junior-math-contest/archive" target="_blank" rel="noopener noreferrer">Calgary Junior Mathematics Contest</a> (University of Calgary, 2004 to 2025) are listed the same way: each problem’s page opens the official paper and its solutions. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to the University of Calgary; the MAA license above does not apply to it.</p>
               <p>Problem pages for the <a href="https://cemc.uwaterloo.ca/resources/past-contests" target="_blank" rel="noopener noreferrer">Fermat, Cayley and Pascal contests</a> link to the official papers and solutions. Statements and diagrams shown in the app are © University of Waterloo, Centre for Education in Mathematics and Computing (CEMC), and formatted under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>.</p>
               <p>Problems from the <a href="https://ukmt.org.uk/competition-papers" target="_blank" rel="noopener noreferrer">Senior, Intermediate and Junior Mathematical Challenges</a> of the United Kingdom Mathematics Trust are listed the same way: each problem’s page opens the paper and its solutions as the UKMT posts them; nothing is reproduced. That material is © UKMT; the MAA license above does not apply to it.</p>
-              <p>Problems from the Individual test of the <a href="https://www.columbusstate.edu/math/tournament/previous-math-contest.php" target="_blank" rel="noopener noreferrer">Columbus State Invitational Mathematics Tournament</a> (Columbus State University) are listed the same way: each problem’s page opens the official test and its solutions; nothing is reproduced. That material is attributed to Columbus State University; the MAA license above does not apply to it.</p>
-              <p>Problems from the Individual round of the <a href="https://math.duke.edu/duke-math-meet" target="_blank" rel="noopener noreferrer">Duke Math Meet</a> (2007 to 2022) are listed the same way: each problem's page opens the round as Duke's mathematics department posts it, and its solutions where they were posted; nothing is reproduced. Duke Math Meet material is attributed to the Duke Math Meet; the MAA license above does not apply to it.</p>
+              <p>Problems from the Individual test of the <a href="https://www.columbusstate.edu/math/tournament/previous-math-contest.php" target="_blank" rel="noopener noreferrer">Columbus State Invitational Mathematics Tournament</a> (Columbus State University) are listed the same way: each problem’s page opens the official test and its solutions. The statements and diagrams shown in the app are reproduced with permission from the organizers. That material is attributed to Columbus State University; the MAA license above does not apply to it.</p>
+              <p>Problems from the Individual round of the <a href="https://math.duke.edu/duke-math-meet" target="_blank" rel="noopener noreferrer">Duke Math Meet</a> (2007 to 2022) are listed the same way: each problem's page opens the round as Duke's mathematics department posts it, and its solutions where they were posted. The statements and diagrams shown in the app are reproduced with permission from the organizers. Duke Math Meet material is attributed to the Duke Math Meet; the MAA license above does not apply to it.</p>
               <p>Problems from the Individual round of <a href="https://www.caltechmathmeet.org/problems" target="_blank" rel="noopener noreferrer">Caltech Math Meet (CMM)</a> are listed from 2024 onward. Earlier papers retain their original name, Caltech Harvey Mudd Math Competition (CHMMC). Problem pages credit the organizers and link to the paper and solutions in the Caltech Math Meet archive.</p>
               <p><a href="https://berkeley.mt/archives/bmt/" target="_blank" rel="noopener noreferrer">BMT</a>, its middle-school sibling <a href="https://berkeley.mt/archives/bmmt/" target="_blank" rel="noopener noreferrer">BmMT</a> (the Individual Round) and <a href="https://pumac.princeton.edu/archives" target="_blank" rel="noopener noreferrer">PUMaC</a> entries link to the official contest papers and solutions. BMT, BmMT and PUMaC problems are &copy; Berkeley Math Tournament and the Princeton University Mathematics Competition, and the BMT, BmMT and PUMaC statements and diagrams shown in the app are reproduced with their permission; the solutions are not reproduced here.</p>
             </div>
@@ -5009,7 +5010,7 @@
       </div>
       <aside class="set-preview" aria-label="Preview"></aside>
       </div>`;
-    if (anchor === "credits") setTimeout(() => $content.querySelector("#set-credits")?.scrollIntoView({ block: "start" }), 0);
+    if (opened && anchor === "credits") setTimeout(() => $content.querySelector("#set-credits")?.scrollIntoView({ block: "start" }), 0);
     fillSettingsPreview();
     const $cmdToggle = $content.querySelector(".command-toggle");
     if ($cmdToggle) $cmdToggle.addEventListener("click", () => {
@@ -5024,7 +5025,7 @@
     if (anchor === "commands") {
       if ($cmdToggle && $content.querySelector(".command-all").hidden) $cmdToggle.click();
       const grp = $content.querySelector(".command-box");
-      if (grp) setTimeout(() => grp.closest(".set-panel").scrollIntoView({ block: "start", behavior: "instant" }), 0);
+      if (grp && opened) setTimeout(() => grp.closest(".set-panel").scrollIntoView({ block: "start", behavior: "instant" }), 0);
     }
     wireProgressPanel();
     const $cmdForm = $content.querySelector(".command-box");
@@ -10456,10 +10457,22 @@
     const source = archiveStatement(p);
     const useMock = extra && (preferMock || !source);
     const archive = useMock ? null : source;
-    (useMock ? Promise.resolve(true) : loadStatements(archive ? `${archive.dir}/${p.year}` : p.year)).then(() => {
-      const st = useMock ? extra.statement : window.MATH_STATEMENTS?.[p.slug];
-      if (!st || !wrap.isConnected) return;
+    (useMock ? Promise.resolve(true) : loadStatements(archive ? `${archive.dir}/${p.year}` : p.year)).then(loaded => {
+      if (!wrap.isConnected) return;
       const body = wrap.querySelector(".prob-statement");
+      const st = useMock ? extra.statement : window.MATH_STATEMENTS?.[p.slug];
+      if (!st && !loaded) {
+        body.innerHTML = `<p class="statement-failed" role="status">The problem could not load. Check your connection. <button type="button" class="hp-btn hp-btn-soft">Try again</button></p>`;
+        body.querySelector("button").onclick = event => {
+          event.currentTarget.disabled = true;
+          // The set page also draws its answer choices from the statement.
+          if (wrap.classList.contains("practice-set-st")) renderTopicPracticeSet();
+          else showStatement(p, wrap, preferMock, hideCredit);
+        };
+        wrap.hidden = false;
+        return;
+      }
+      if (!st) return;
       body.textContent = "";
       // A figure sits in the text as @@fig:<path>@@ and uses an SVG or PNG in the figures directory.
       (typeof st === "string" ? st : st.s).split(/@@fig:([^@]+)@@/).forEach((part, i) => {
@@ -10501,7 +10514,7 @@
           });
         }
       });
-      const inPractice = box === ".practice-set-st";
+      const inPractice = wrap.classList.contains("practice-set-st");
       const credit = source?.credit || (MAA_RE.test(p.ref) ? MAA_CREDIT : "");
       if (credit && !hideCredit && !wrap.querySelector(".statement-credit")) {
         wrap.insertAdjacentHTML("beforeend", `<p class="prob-note statement-credit">${escapeAttr(credit)}</p>`);
@@ -12004,7 +12017,7 @@
     } else if (route.type === "browse") {
       renderBrowse(route);
     } else if (route.type === "settings") {
-      renderSettingsPage();
+      renderSettingsPage(true);
     } else if (route.type === "special") {
       renderSpecial(route);
     } else if (route.type === "space") {
