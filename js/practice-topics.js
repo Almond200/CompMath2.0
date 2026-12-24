@@ -82,7 +82,40 @@
     const select = (id, predicate = () => true) => unique((nodes.get(id)?.candidates || []).filter(predicate));
     return { nodes, roots, resolve, search, unique, select };
   }
-  const api = { mixedLabel, build, label };
+  // Topics in the main search (owner, 2026-12-24): only on strong evidence, which is the topic's own name.
+  // Every telling word of the query must be in the name, in any order and number, and together the words
+  // must be the whole name, one of its parts ("Clocks" in "Clocks and the hands of a clock"), or at least
+  // two words that make up two thirds of it. A single word counts as a part only when it comes first or is
+  // half of the name, and not when it begins names in two subjects ("distance"). "ask" (the query says
+  // "topic") accepts any words of a name. Returns ids, the closest name first.
+  const SMALL = new Set('a an the of and or to in on with for by from at as its between problem problems question questions topic topics practice contest contests math about how what is are do find'.split(' '));
+  const stem = w => w.length < 4 || /(ss|us|is)$/.test(w) ? w : w.endsWith('ies') ? w.slice(0, -3) + 'y'
+    : /(x|ch|sh|ss)es$/.test(w) ? w.slice(0, -2) : w === 'vertices' ? 'vertex' : w.replace(/s$/, '');
+  const telling = text => [...new Set(normalize(String(text).replace(/['’]s\b/g, '')).split(' ').filter(w => w && !SMALL.has(w)).map(stem))];
+  // Alone, these words say too little about a topic ("Counting and summing divisors").
+  const VAGUE = new Set(['counting', 'number', 'sum', 'value', 'order', 'property', 'rule', 'basic']);
+  let named = null, namedFor = null;
+  function find(tree, query, ask = false) {
+    if (namedFor !== tree) {
+      namedFor = tree;
+      named = tree.map(([id, name], order) => {
+        const text = label(name);
+        return { id, order, depth: id.split('.').length, all: telling(text), parts: text.split(/[,;:()]|\band\b/).map(telling).filter(p => p.length) };
+      });
+    }
+    const q = telling(query), same = p => p.length === q.length && q.every(w => p.includes(w));
+    if (!q.length || !q.some(w => /[a-z]{3}/.test(w))) return [];
+    const hits = named.map(n => {
+      if (!q.every(w => n.all.includes(w))) return null;
+      const at = n.parts.findIndex(same), cover = q.length / n.all.length;
+      const rank = same(n.all) ? 0 : at === 0 ? 1 : at > 0 && (q.length > 1 || cover >= 0.5) ? 2 : q.length > 1 && cover >= 2 / 3 ? 3 : ask ? 4 : 9;
+      return { id: n.id, rank, cover, depth: n.depth, order: n.order };
+    }).filter(n => n && n.rank < 9)
+      .sort((a, b) => Math.min(a.rank, 2) - Math.min(b.rank, 2) || b.cover - a.cover || a.rank - b.rank || a.depth - b.depth || a.order - b.order);
+    const subjects = new Set(hits.map(n => n.id.split('.')[0]));
+    return !ask && q.length === 1 && hits.length && hits[0].rank && (subjects.size > 1 || VAGUE.has(q[0])) ? [] : hits.map(n => n.id);
+  }
+  const api = { mixedLabel, build, label, find };
   if (typeof module !== 'undefined') module.exports = api;
   else root.PracticeTopics = api;
 })(typeof window === 'undefined' ? globalThis : window);
