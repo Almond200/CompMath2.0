@@ -59,16 +59,16 @@
 /* A problem box: its label at the left, the contest source apart from it at the right. */
 .cp-prob-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
 .cp-src { font-size: var(--fs-ui); font-weight: 500; color: var(--text-dim); }
-/* The marks after a problem's number: a flag and black stars. They are signs, not buttons, so they have no
-   frame and no gold (the Starred button is gold). The caption opens over the heading's left edge, so it
-   fits on a phone, and it shows whatever the hover-caption setting says. */
-.cp-prob-head { position: relative; }
-.cp-mark { display: inline-flex; align-items: center; gap: 1px; align-self: center; color: var(--text); cursor: help; border-radius: 4px; }
+/* The marks after a problem's number: a flag and black stars. Each is a small button without a frame; a click
+   opens the app's small popup (.listmenu), which explains it. No gold: that is the Starred button's color. */
+.cp-mark { display: inline-flex; align-items: center; gap: 1px; align-self: center; color: var(--text); }
 .cp-mark svg { width: 14px; height: 14px; fill: currentColor; }
 .cp-mark-essential { color: var(--bk-ink, var(--c-learn)); }
-.cp-mark[data-mark]:is(:hover, :focus)::after { content: attr(data-mark); position: absolute; left: 0; bottom: calc(100% + 4px); z-index: 6; max-width: 100%; padding: 4px 9px; border: 1px solid var(--border); border-radius: 7px; background: var(--bg-panel); color: var(--text); font-size: var(--fs-xs); font-weight: 500; line-height: 1.4; pointer-events: none; }
-.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.cp-marks-note .cp-mark { vertical-align: -2px; cursor: auto; }
+button.cp-mark { position: relative; min-width: 24px; min-height: 24px; justify-content: center; margin: -2px 0; padding: 0 5px; border: 0; border-radius: 6px; background: none; font: inherit; cursor: pointer; }
+button.cp-mark:is(:hover, [aria-expanded="true"]) { background: var(--bg-card-hover); }
+button.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (pointer: coarse) { button.cp-mark::after { content: ""; position: absolute; inset: -8px -5px; } }
+.cp-marks-note .cp-mark { vertical-align: -2px; }
 .cp-prob-head .cp-src { margin-left: auto; }
 .cp-root .lp-prob-head .cp-src a { color: var(--text-dim); }
 .cp-root .lp-prob-head .cp-src a:hover { color: var(--bk-ink); }

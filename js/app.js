@@ -1848,13 +1848,14 @@
   let menuEl = null;
   function closeListMenu() {
     if (!menuEl) return;
+    if (menuEl._anchor.hasAttribute("aria-expanded")) menuEl._anchor.setAttribute("aria-expanded", "false");
     menuEl.remove();
     menuEl = null;
     document.removeEventListener("mousedown", onDocDown, true);
     document.removeEventListener("keydown", onMenuKey, true);
   }
   function onDocDown(e) {
-    if (menuEl && !menuEl.contains(e.target) && !e.target.closest("[data-addlist],[data-bulkadd]")) closeListMenu();
+    if (menuEl && !menuEl.contains(e.target) && !menuEl._anchor.contains(e.target) && !e.target.closest("[data-addlist],[data-bulkadd]")) closeListMenu();
   }
   function onMenuKey(e) { if (e.key === "Escape") closeListMenu(); }
 
@@ -1863,30 +1864,41 @@
   function listGlyph(l) {
     return l.id === "starred" ? `<span class="list-star">${uiIcon("star")}</span>` : `<span class="list-ico">${uiIcon("diamond")}</span>`;
   }
-  // Add-to-list popover for one formula: membership checkboxes + create-new.
-  // (Bulk selections create their own new list instead of piling into an existing one.)
-  function openListMenu(anchor, fid) {
+  // One small popup under the button that opened it, with a title line. The add-to-list menu and the
+  // explanation of a textbook problem's mark are both this popup. A second click on the button, a click
+  // elsewhere or Escape closes it. Returns null when the click closed it.
+  function openSmallPopup(anchor, title, html) {
     const wasOpen = menuEl && menuEl._anchor === anchor;
     closeListMenu();
-    if (wasOpen) return;   // a second click on the same opener closes it
-    const rows = lists.items.map(l =>
-      `<li><label class="lm-row"><input type="checkbox" data-lm-toggle="${l.id}"${inList(l.id, fid) ? " checked" : ""}><span class="lm-emoji">${listGlyph(l)}</span><span class="lm-name">${escapeAttr(l.name)}</span></label></li>`
-    ).join("");
+    if (wasOpen) return null;
     menuEl = document.createElement("div");
     menuEl.className = "listmenu";
-    menuEl._anchor = anchor; menuEl._fid = fid;
+    menuEl._anchor = anchor;
     menuEl.innerHTML = `
-      <div class="lm-title">Add to study list</div>
-      <ul class="lm-list">${rows}</ul>
-      <form class="lm-new"><input type="text" placeholder="New list name&hellip;" aria-label="New list name" maxlength="40" autocomplete="off"><button type="submit" class="hp-btn hp-btn-soft">Create</button></form>`;
+      <div class="lm-title">${title}</div>
+      ${html}`;
     document.body.appendChild(menuEl);
     positionMenu(menuEl, anchor);
-    menuEl.addEventListener("change", onMenuChange);
-    menuEl.addEventListener("submit", onMenuSubmit);
+    if (anchor.hasAttribute("aria-expanded")) anchor.setAttribute("aria-expanded", "true");
     setTimeout(() => {
       document.addEventListener("mousedown", onDocDown, true);
       document.addEventListener("keydown", onMenuKey, true);
     }, 0);
+    return menuEl;
+  }
+  // Add-to-list popover for one formula: membership checkboxes + create-new.
+  // (Bulk selections create their own new list instead of piling into an existing one.)
+  function openListMenu(anchor, fid) {
+    const rows = lists.items.map(l =>
+      `<li><label class="lm-row"><input type="checkbox" data-lm-toggle="${l.id}"${inList(l.id, fid) ? " checked" : ""}><span class="lm-emoji">${listGlyph(l)}</span><span class="lm-name">${escapeAttr(l.name)}</span></label></li>`
+    ).join("");
+    const menu = openSmallPopup(anchor, "Add to study list", `
+      <ul class="lm-list">${rows}</ul>
+      <form class="lm-new"><input type="text" placeholder="New list name&hellip;" aria-label="New list name" maxlength="40" autocomplete="off"><button type="submit" class="hp-btn hp-btn-soft">Create</button></form>`);
+    if (!menu) return;
+    menu._fid = fid;
+    menu.addEventListener("change", onMenuChange);
+    menu.addEventListener("submit", onMenuSubmit);
   }
   function positionMenu(el, anchor) { positionFloat(el, anchor, 244); }
   // Clamps on both axes. `preferAbove` puts the box over the anchor, which is what a hover
@@ -7693,6 +7705,8 @@
     // The app's own confirmation and toast, for Reset textbook.
     confirm: o => appConfirm(o),
     toast: (msg, ms) => toast(msg, ms),
+    // The small popup under a button that explains it, the same popup as add-to-list.
+    explain: (anchor, title, text) => openSmallPopup(anchor, title, `<p class="lm-text">${text}</p>`),
     icon: name => uiIcon(name),
     // A note under a solution reads like a list's description: bold, italics, bullets and $math$.
     noteText: s => listDescriptionHtml(s),
