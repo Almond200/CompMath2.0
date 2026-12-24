@@ -65,10 +65,11 @@ class _Done:
     def svg(self): return self._o
 
 def draw(name, title, caption, P, given="", key="", key2="", aux="", circ=(), right="", ang="", ang2="", lens="", fill="", fill2="",
-         ticks="", at=None, hide="", curves=(), box=None, width=None, dots="", axes=None, crop=False, arrows="", tags=(), rad=26, nodot="", names=None):
+         ticks="", at=None, hide="", curves=(), box=None, width=None, dots="", axes=None, crop=False, arrows="", tags=(), rad=26, nodot="", names=None, text=()):
     """circ: (center, radius or a point on it, role); curves: (points, role); axes: (x0, x1, y0, y1) draws dashed axes named x and y;
     names: what a point is called in the figure when that is not its key ("" for a dot alone);
-    hide: points used only for drawing; nodot: points labelled without a dot; tags: (position, text, angle)."""
+    hide: points used only for drawing; nodot: points labelled without a dot; tags: (position, text, angle);
+    text: (position, text) or (position, text, size), upright and centered there."""
     at = at or {}; hidden = set(_word(hide)) if hide and " " not in hide else set(hide.split()); nd = set(nodot.split()) if " " in nodot else set(_word(nodot)) if nodot else set()
     g = lambda x: P[x] if isinstance(x, str) else x
     cs = [(g(c), dist(g(c), g(r)) if isinstance(r, (str, tuple)) else r, role) for c, r, role in circ]
@@ -114,7 +115,8 @@ def draw(name, title, caption, P, given="", key="", key2="", aux="", circ=(), ri
             if n in nd: f.tag(p, nm, toward=ctr if n not in at else None, at=at.get(n)) if n in at or dist(p, ctr) > 1e-9 else f.tag(p, nm, at=90)
             elif n in at: f.point(p, nm, at=at[n])
             else: f.point(p, nm, toward=ctr)
-        for p, t, a in tags: f.tag(p, t, at=a)
+        for p, t, a in tags: _tag(f, p, t, a)
+        for p, t, *z in text: put(f, p, t, *z)
         if axes: f.tag((axes[1], 0), "x", at=-60); f.tag((0, axes[3]), "y", at=180)
         for it in _items(lens):
             sg, _, t = it.partition("="); sd = 1
@@ -142,3 +144,81 @@ def bisect(fn, lo, hi):
         else: hi = m
     return (lo + hi) / 2
 def pline(p, a, l0, l1): return (pt(p, deg(a), l0), pt(p, deg(a), l1))
+
+def _tag(f, p, text, at):
+    """A label by a point: numbers, coordinates and words upright, names italic."""
+    f.tag(p, text, at=at)
+    if re.fullmatch(r"[\d(),./° −√-]+", text) or re.search(r"[A-Za-z]{3}| cm$", text): f.pending[-1] = (*f.pending[-1][:-1], False)
+def put(f, p, text, size=15, italic=False):
+    """Upright text centered at a point of the figure."""
+    x, y = f.X(p); f.free(x, y + size * .35, text, size, italic=italic)
+def _cell(f, p, s, size): put(f, p, s.lstrip("_"), size, italic=s[0] == "_" or bool(re.fullmatch("[a-z]", s)))
+def _board(f, ox, oy, w=1, h=1, fill=(), fill2=(), text=None, num=None, dom=(), lines=(), dots=None, tags=None, grid="given", cap="", size=16, numat=(.2, .2)):
+    z = lambda p: (p[0] + ox, p[1] + oy)
+    for cells, cl in ((fill, "ff"), (fill2, "ff2")):
+        for x, y in cells: f.poly([z((x, y)), z((x + 1, y)), z((x + 1, y + 1)), z((x, y + 1))], cl)
+    for x, y, a, b in dom: f.poly([z((x + .1, y + .1)), z((x + a - .1, y + .1)), z((x + a - .1, y + b - .1)), z((x + .1, y + b - .1))], "ff")
+    if grid:
+        for i in range(w + 1): f.seg(z((i, 0)), z((i, h)), "given" if i in (0, w) else grid)
+        for j in range(h + 1): f.seg(z((0, j)), z((w, j)), "given" if j in (0, h) else grid)
+    for x, y, a, b in dom:
+        q = [(x + .1, y + .1), (x + a - .1, y + .1), (x + a - .1, y + b - .1), (x + .1, y + b - .1), (x + .1, y + .1)]; f.curve([z(p) for p in q], "key")
+    for q, role in lines:
+        for a, b in zip(q, q[1:]): f.seg(z(a), z(b), role)
+    for p, n in (dots or {}).items(): f.dot(z(p))
+    for (x, y), s in (text or {}).items(): _cell(f, z((x + .5, y + .5)), str(s), size)
+    for (x, y), s in (num or {}).items(): put(f, z((x + numat[0], y + numat[1])), str(s), 13)
+    for p, n in (dots or {}).items():
+        if n: _tag(f, z(p), *n)
+    for p, n in (tags or {}).items(): _tag(f, z(p), *n)
+    if cap: put(f, z((w / 2, -.45)), cap, 14)
+def board(name, title, caption, *bs, k=36, gap=1.0, cols=9, pad=.7):
+    """Boards of unit cells side by side (`cols` in a row, `k` pixels a cell). Each is a dict: w, h; fill, fill2: cells
+    (column, row) from the lower left, counted from 0; text {cell: text in it, italic for a lowercase letter or after "_"}; num {crossing: number beside it};
+    dom: tiles (column, row, width, height); lines: (crossings, role); dots, tags {crossing: (label, angle) or None}; cap: text below."""
+    rows = [bs[i:i + cols] for i in range(0, len(bs), cols)]; y = 0; put_ = []; W_ = 0
+    for r in rows:
+        x = 0; y -= max(b.get("h", 1) for b in r)
+        for b in r: put_.append((b, x, y)); x += b.get("w", 1) + gap
+        W_ = max(W_, x - gap); y -= gap if not any(b.get("cap") for b in r) else gap + .5
+    y += gap; bx = (-pad, W_ + pad, y - pad, pad); f = Fig(name, title, caption, bx, width=round((W_ + 2 * pad) * k) + 24, pad=12)
+    for b, x, yy in put_: _board(f, x, yy, **b)
+    return _Done(name, f.svg())
+def way(p, word):
+    """The crossings on a path of steps E, N, W, S from p."""
+    q = [p]
+    for c in word: q.append(add(q[-1], {"E": (1, 0), "N": (0, 1), "W": (-1, 0), "S": (0, -1)}[c]))
+    return q
+
+def plot(name, title, caption, box, *fs, pts=None, sy=None, segs=(), xt=None, yt=None, fill=(), width=None, tags=(), axes=True, names=("x", "y")):
+    """Graphs in the plane. box: (x0, x1, y0, y1); fs: (function or points, from, to, role) or (function, role), cut off at the box;
+    pts: {(x, y): (label, angle) or None}; segs: (p, q, role); xt, yt: numbers marked on the axes {number: label};
+    fill: polygons; sy: vertical scale (default: the box becomes about square; 1 keeps equal scales)."""
+    x0, x1, y0, y1 = box; sy = sy or .85 * (x1 - x0) / (y1 - y0); z = lambda p: (p[0], p[1] * sy); err = None
+    for w in ([width] if width else (300, 330, 360, 400, 440)):
+        s = (w - 60) / (x1 - x0); m = 26 / s
+        f = Fig(name, title, caption, (x0 - m, x1 + m, y0 * sy - m, y1 * sy + m), width=w, pad=4)
+        for q in fill: f.poly([z(p) for p in q], "ff")
+        if axes:
+            if y0 <= 0 <= y1: f.seg((x0, 0), (x1, 0), "aux")
+            if x0 <= 0 <= x1: f.seg((0, y0 * sy), (0, y1 * sy), "aux")
+        for it in fs:
+            fn, role = it[0], it[-1]; q = fn if not callable(fn) else graph(fn, *(it[1:3] if len(it) > 2 else (x0, x1)), n=400); run = []
+            for p in q + [None]:
+                if p is not None and y0 - 1e-9 <= p[1] <= y1 + 1e-9: run.append(z(p))
+                else:
+                    if len(run) > 1: f.curve(run, role)
+                    run = []
+        for a, b, role in segs: f.seg(z(a), z(b), role)
+        for p in (pts or {}): f.dot(z(p))
+        for p, n in (pts or {}).items():
+            if n: _tag(f, z(p), *n)
+        for p, t, a in tags: _tag(f, z(p), t, a)
+        for x, t in (xt or {}).items(): f.seg((x, -4 / s), (x, 4 / s), "given"); _tag(f, (x, -2 / s), t, -90)
+        for y, t in (yt or {}).items(): f.seg((-4 / s, y * sy), (4 / s, y * sy), "given"); _tag(f, (-2 / s, y * sy), t, 180)
+        if axes and names:
+            if y0 <= 0 <= y1: f.tag((x1, 0), names[0], at=-60)
+            if x0 <= 0 <= x1: f.tag((0, y1 * sy), names[1], at=180)
+        try: return _Done(name, f.svg())
+        except AssertionError as e: err = e
+    raise err

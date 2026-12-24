@@ -448,7 +448,9 @@ Volume III's Section A3.9.5 compares matrices with complex multiplication for re
       kind: "checkpoint",
       q: String.raw`A linear map $T$ sends $(1,0)$ to $(3,1)$ and $(0,1)$ to $(-1,2)$. Find the second coordinate of $T(2,5)$.`,
       answer: "12",
-      solution: String.raw`$(2,5)=2\mathbf e_1+5\mathbf e_2$, so $T(2,5)=2(3,1)+5(-1,2)=(1,12)$. The second coordinate is $12$.`
+      solution: String.raw`$(2,5)=2\mathbf e_1+5\mathbf e_2$, so $T(2,5)=2(3,1)+5(-1,2)=(1,12)$ ({{ref:fig:c-images}}). The second coordinate is $12$.
+
+{{fig:c-images}}`
     },
     "ex-images": {
       kind: "example",
@@ -502,20 +504,26 @@ Comparing entries: $a=a+c$ gives $c=0$; $a+b=b+d$ gives $a=d$; the others then a
       kind: "checkpoint",
       q: String.raw`The matrix $\begin{pmatrix}3&1\\1&2\end{pmatrix}$ sends the unit square to a parallelogram. Find its area.`,
       answer: "5",
-      solution: String.raw`The parallelogram is spanned by the columns $(3,1)$ and $(1,2)$. Its area is $|3\cdot2-1\cdot1|=5$ (G2.13.4).`
+      solution: String.raw`The parallelogram is spanned by the columns $(3,1)$ and $(1,2)$ ({{ref:fig:c-det}}). Its area is $|3\cdot2-1\cdot1|=5$ (G2.13.4).
+
+{{fig:c-det}}`
     },
     "ex-ellipse": {
       kind: "example",
       title: "The area of an ellipse",
       problem: String.raw`Find the area enclosed by the ellipse $\dfrac{x^2}9+\dfrac{y^2}4=1$.`,
-      solution: String.raw`The map $(u,v)\mapsto(3u,2v)$, with matrix $\begin{pmatrix}3&0\\0&2\end{pmatrix}$, sends the unit disk onto the region: $(x,y)=(3u,2v)$ satisfies $\frac{x^2}9+\frac{y^2}4=u^2+v^2\le1$ exactly when $(u,v)$ is in the disk. By {{ref:thm-area}} the area is $|\det|\cdot\pi=6\pi$. In the same way, an ellipse with semi-axes $a$ and $b$ encloses the area $\pi ab$.`
+      solution: String.raw`The map $(u,v)\mapsto(3u,2v)$, with matrix $\begin{pmatrix}3&0\\0&2\end{pmatrix}$, sends the unit disk onto the region: $(x,y)=(3u,2v)$ satisfies $\frac{x^2}9+\frac{y^2}4=u^2+v^2\le1$ exactly when $(u,v)$ is in the disk ({{ref:fig:ex-ellipse}}). By {{ref:thm-area}} the area is $|\det|\cdot\pi=6\pi$. In the same way, an ellipse with semi-axes $a$ and $b$ encloses the area $\pi ab$.
+
+{{fig:ex-ellipse}}`
     },
     "ex-amc09": {
       kind: "example", slug: "2009-amc-12b-22",
       title: "Counting parallelograms by their determinant",
-      solution: String.raw`Write $B=(a,a)$ and $D=(b,kb)$ with $a$, $b$ positive integers (the vertices are lattice points in the first quadrant). The parallelogram on $\overrightarrow{AB}$ and $\overrightarrow{AD}$ has area
+      solution: String.raw`Write $B=(a,a)$ and $D=(b,kb)$ with $a$, $b$ positive integers (the vertices are lattice points in the first quadrant) ({{ref:fig:ex-amc09}}). The parallelogram on $\overrightarrow{AB}$ and $\overrightarrow{AD}$ has area
 $$|\det(B,D)|=|a\cdot kb-a\cdot b|=ab(k-1),$$
-and $C=B+D$ is in the first quadrant automatically. So we count triples of positive integers $(a,b,m)$, with $m=k-1\ge1$, whose product is $10^6=2^65^6$. The six factors $2$ are shared among three numbers in $\binom82=28$ ways, and so are the six factors $5$, for $28^2=784$ parallelograms: (C).`
+and $C=B+D$ is in the first quadrant automatically. So we count triples of positive integers $(a,b,m)$, with $m=k-1\ge1$, whose product is $10^6=2^65^6$. The six factors $2$ are shared among three numbers in $\binom82=28$ ways, and so are the six factors $5$, for $28^2=784$ parallelograms: (C).
+
+{{fig:ex-amc09}}`
     },
     "p-ahsme50": {
       kind: "practice", slug: "1950-ahsme-38",
@@ -531,7 +539,9 @@ and $C=B+D$ is in the first quadrant automatically. So we count triples of posit
       kind: "practice",
       problem: String.raw`The matrix $\begin{pmatrix}a&2\\1&a\end{pmatrix}$, with $a>0$, sends the triangle with vertices $(0,0)$, $(1,0)$, $(0,1)$ to a triangle of area $\frac32$. Find $a$.`,
       answer: "sqrt(5)",
-      solution: String.raw`The triangle has area $\frac12$, so by {{ref:thm-area}} its image has area $\frac12|a^2-2|$. Then $|a^2-2|=3$, so $a^2=5$ (the other case, $a^2=-1$, is impossible), and $a=\sqrt5$.`
+      solution: String.raw`The triangle has area $\frac12$, so by {{ref:thm-area}} its image has area $\frac12|a^2-2|$ ({{ref:fig:p-area}}). Then $|a^2-2|=3$, so $a^2=5$ (the other case, $a^2=-1$, is impossible), and $a=\sqrt5$.
+
+{{fig:p-area}}`
     },
     "p-detprod": {
       kind: "practice",
@@ -559,7 +569,9 @@ and $C=B+D$ is in the first quadrant automatically. So we count triples of posit
       kind: "example",
       title: "Undoing a map",
       problem: String.raw`The matrix $A=\begin{pmatrix}2&1\\1&1\end{pmatrix}$ sends a triangle to the triangle with vertices $(0,0)$, $(3,2)$ and $(1,1)$. Find the original triangle and its area.`,
-      solution: String.raw`$\det A=1$, so $A^{-1}=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$, which sends $(0,0)$, $(3,2)$, $(1,1)$ to $(0,0)$, $(1,1)$, $(0,1)$. That is the original triangle, of area $\frac12$. As a check, the image has area $\frac12|3\cdot1-2\cdot1|=\frac12$, which is the same because $|\det A|=1$.`
+      solution: String.raw`$\det A=1$, so $A^{-1}=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$, which sends $(0,0)$, $(3,2)$, $(1,1)$ to $(0,0)$, $(1,1)$, $(0,1)$ ({{ref:fig:ex-recover}}). That is the original triangle, of area $\frac12$. As a check, the image has area $\frac12|3\cdot1-2\cdot1|=\frac12$, which is the same because $|\det A|=1$.
+
+{{fig:ex-recover}}`
     },
     "p-umd06": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-3",
@@ -604,17 +616,21 @@ So $b-a=7$: (D). Going forward from $(2,9)$ gives $(-6,3)$, as a check.`
     "ex-amc20": {
       kind: "example", slug: "2020-amc-10a-23",
       title: "Counting sequences with the determinant",
-      solution: String.raw`All five maps fix the origin, so they are linear: $R_{90^\circ}$, $R_{180^\circ}$, $R_{270^\circ}$, $F_x=F_0$ and $F_y=F_{90^\circ}$. The triangle has sides $3$, $4$, $5$, so the only isometry that returns it to its position is the identity. We count sequences whose product is $I$. The determinant of the product is $(-1)^{\text{number of reflections}}$, which must be $1$, so there are $0$ or $2$ reflections.
+      solution: String.raw`All five maps fix the origin, so they are linear: $R_{90^\circ}$, $R_{180^\circ}$, $R_{270^\circ}$, $F_x=F_0$ and $F_y=F_{90^\circ}$ ({{ref:fig:ex-amc20}}). The triangle has sides $3$, $4$, $5$, so the only isometry that returns it to its position is the identity. We count sequences whose product is $I$. The determinant of the product is $(-1)^{\text{number of reflections}}$, which must be $1$, so there are $0$ or $2$ reflections.
 - No reflections: three quarter-turn multiples adding to a multiple of $4$ quarter turns. From $\{1,2,3\}$ quarter turns, the sums divisible by $4$ come from $\{1,1,2\}$ and $\{3,3,2\}$, in $3$ orders each: $6$.
 - Two reflections next to each other: $F_xF_x=F_yF_y=I$ and $F_xF_y=F_yF_x=R_{180^\circ}$ ({{ref:thm-refl}}). The product is $I$ only if the rotation is $R_{180^\circ}$ and the reflections differ: $2$ orders of the reflections, with the rotation first or last, for $4$ sequences.
 - A rotation between two reflections: $F R F'=I$ means $R=FF'$, so again $R=R_{180^\circ}$ with $F\ne F'$: $2$ sequences.
 
-In all, $6+4+2=12$: (A).`
+In all, $6+4+2=12$: (A).
+
+{{fig:ex-amc20}}`
     },
     "p-amc16": {
       kind: "practice", slug: "2016-amc-10a-16",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The two steps are $F_0$ and then $R_{90^\circ}$, so the composite is $R_{90^\circ}F_0=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, the reflection in $y=x$ ($F_{45^\circ}$, by {{ref:thm-refl}}). A reflection is its own inverse, so reflecting in $y=x$ returns the triangle: (D).`
+      solution: String.raw`The two steps are $F_0$ and then $R_{90^\circ}$, so the composite is $R_{90^\circ}F_0=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}1&0\\0&-1\end{pmatrix}=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, the reflection in $y=x$ ($F_{45^\circ}$, by {{ref:thm-refl}}) ({{ref:fig:p-amc16}}). A reflection is its own inverse, so reflecting in $y=x$ returns the triangle: (D).
+
+{{fig:p-amc16}}`
     },
     "p-amc04": {
       kind: "practice", slug: "2004-amc-12b-9",
@@ -778,12 +794,16 @@ So $k=1$ or $k=-2$, and their sum is $-1$. For $k=1$ all three equations are $x+
     "r-amc19": {
       kind: "practice", slug: "2019-amc-12b-3",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both $A'=-A$ and $B'=-B$, so the map $\mathbf v\mapsto-\mathbf v=R_{180^\circ}\mathbf v$ works: (E). A reflection in an axis changes only one coordinate's sign, and a quarter turn would send $(-2,1)$ to $(-1,-2)$.`
+      solution: String.raw`Both $A'=-A$ and $B'=-B$, so the map $\mathbf v\mapsto-\mathbf v=R_{180^\circ}\mathbf v$ works: (E) ({{ref:fig:r-amc19}}). A reflection in an axis changes only one coordinate's sign, and a quarter turn would send $(-2,1)$ to $(-1,-2)$.
+
+{{fig:r-amc19}}`
     },
     "r-amc08b": {
       kind: "practice", slug: "2008-amc-10b-14",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$A=(5,\,5\tan30^\circ)=\left(5,\frac5{\sqrt3}\right)$. A quarter turn sends $(x,y)$ to $(-y,x)$, so the image is $\left(-\frac5{\sqrt3},5\right)=\left(-\frac53\sqrt3,5\right)$: (B).`
+      solution: String.raw`$A=(5,\,5\tan30^\circ)=\left(5,\frac5{\sqrt3}\right)$ ({{ref:fig:r-amc08b}}). A quarter turn sends $(x,y)$ to $(-y,x)$, so the image is $\left(-\frac5{\sqrt3},5\right)=\left(-\frac53\sqrt3,5\right)$: (B).
+
+{{fig:r-amc08b}}`
     },
     "r-ahsme50": {
       kind: "practice", slug: "1950-ahsme-14",
@@ -793,18 +813,22 @@ So $k=1$ or $k=-2$, and their sum is $-1$. For $k=1$ all three equations are $x+
     "r-amc14": {
       kind: "practice", slug: "2014-amc-10a-18",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let one side be $\mathbf u=(a,b)$; the next side is the quarter turn $(-b,a)$, so the vertices are $P$, $P+(a,b)$, $P+(a-b,a+b)$, $P+(-b,a)$. Their $y$-coordinates are $p$, $p+b$, $p+a+b$, $p+a$. With $p$ the smallest, $\{a,b,a+b\}=\{1,4,5\}$, so $\{a,b\}=\{1,4\}$ and the area is $a^2+b^2=17$: (B).`
+      solution: String.raw`Let one side be $\mathbf u=(a,b)$; the next side is the quarter turn $(-b,a)$, so the vertices are $P$, $P+(a,b)$, $P+(a-b,a+b)$, $P+(-b,a)$ ({{ref:fig:r-amc14}}). Their $y$-coordinates are $p$, $p+b$, $p+a+b$, $p+a$. With $p$ the smallest, $\{a,b,a+b\}=\{1,4,5\}$, so $\{a,b\}=\{1,4\}$ and the area is $a^2+b^2=17$: (B).
+
+{{fig:r-amc14}}`
     },
     "r-hmmt18": {
       kind: "practice", slug: "2018-hmmt-november-general-3",
       hints: [String.raw`The diagonals of a square bisect each other. What does that say about the $x$-coordinates of opposite vertices?`, String.raw`One diagonal is the other turned through $90^\circ$. How are their horizontal and vertical components related?`],
       answer: "1168", prompt: "Enter the integer answer.",
-      solution: String.raw`The diagonals share a midpoint, so the two pairs of opposite vertices have equal sums of $x$-coordinates. The fourth coordinate is therefore $0+2-18=-16$, $0+18-2=16$ or $2+18-0=20$. One diagonal is the other turned through $90^\circ$, so the horizontal component of one is the vertical component of the other, up to sign. A diagonal $\mathbf d$ then has components equal to the two horizontal spans, and the area is $\frac12|\mathbf d|^2$:
+      solution: String.raw`The diagonals share a midpoint, so the two pairs of opposite vertices have equal sums of $x$-coordinates ({{ref:fig:r-hmmt18}}). The fourth coordinate is therefore $0+2-18=-16$, $0+18-2=16$ or $2+18-0=20$. One diagonal is the other turned through $90^\circ$, so the horizontal component of one is the vertical component of the other, up to sign. A diagonal $\mathbf d$ then has components equal to the two horizontal spans, and the area is $\frac12|\mathbf d|^2$:
 - $\{0,2,16,18\}$, diagonals $0$–$18$ and $2$–$16$: $\frac12(18^2+14^2)=260$;
 - $\{-16,0,2,18\}$, diagonals $-16$–$18$ and $0$–$2$: $\frac12(34^2+2^2)=580$;
 - $\{0,2,18,20\}$, diagonals $0$–$20$ and $2$–$18$: $\frac12(20^2+16^2)=328$.
 
-The sum is $260+580+328=1168$.`
+The sum is $260+580+328=1168$.
+
+{{fig:r-hmmt18}}`
     },
     "r-aime07": {
       kind: "practice", slug: "2007-aime-ii-4",
@@ -840,7 +864,9 @@ The sum is $260+580+328=1168$.`
       problem: String.raw`Find the area enclosed by the curve $5x^2+6xy+5y^2=8$.`,
       hints: [String.raw`Which turn of the axes removes the $xy$ term, and what does the curve become?`],
       answer: "2pi",
-      solution: String.raw`Turn the axes through $45^\circ$: $x=\frac{X-Y}{\sqrt2}$, $y=\frac{X+Y}{\sqrt2}$. Then $x^2+y^2=X^2+Y^2$ and $xy=\frac{X^2-Y^2}2$, so the curve is $8X^2+2Y^2=8$, or $X^2+\frac{Y^2}4=1$. A turn keeps areas ($\det R_\theta=1$), and by {{ref:ex-ellipse}} this ellipse, with semi-axes $1$ and $2$, encloses $2\pi$.`
+      solution: String.raw`Turn the axes through $45^\circ$: $x=\frac{X-Y}{\sqrt2}$, $y=\frac{X+Y}{\sqrt2}$ ({{ref:fig:r-ellipse}}). Then $x^2+y^2=X^2+Y^2$ and $xy=\frac{X^2-Y^2}2$, so the curve is $8X^2+2Y^2=8$, or $X^2+\frac{Y^2}4=1$. A turn keeps areas ($\det R_\theta=1$), and by {{ref:ex-ellipse}} this ellipse, with semi-axes $1$ and $2$, encloses $2\pi$.
+
+{{fig:r-ellipse}}`
     },
     "r-vdm": {
       kind: "practice",

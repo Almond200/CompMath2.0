@@ -130,4 +130,52 @@ for i in range(4): P += [ray(ray((4, 4), 90 * i, 2), 90 * i - 45 + 90 * j / 12, 
 f.poly(P, "ff"); polygon(f, P, "key"); polygon(f, [ray((4, 4), 90 * i, 2) for i in range(4)], "given")
 box(f, 0, 0, 8, 8); box(f, .5, .5, 7.5, 7.5, "aux")
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def sq(a, b, x0=0, y0=0): return {"~1": (x0, y0), "~2": (x0 + a, y0), "~3": (x0 + a, y0 + b), "~4": (x0, y0 + b)}
+H4 = {f"~{i}": "" for i in range(1, 9)}; SQ = "~1-~2-~3-~4-~1"
+P = {"O": O, "A": deg(90), "B": deg(150), "C": deg(30)}
+keep(draw("d-13c", "A circle with center O and a point A on it; the points B and C are one radius away from A, 60 degrees along the circle on each side", "The points closer to $A$ than one radius are on the arc from $B$ through $A$ to $C$.", P, circ=[("O", 1, g)], given="OA OB OC", key="AB AC",
+          ang="O:AB=60°; O:AC=60°", curves=[(arcp(O, 1, 30, 150), "key")], at={"O": -90}))
+P = {"O": O, "~h": (.5, 0), "~e": (1, 0)}
+keep(draw("d-96", "A circle and a circle with the same center and half the radius", "The points inside the smaller circle are closer to the center.", P, circ=[("O", 1, g), ("O", .5, "key")], given="O-~e", names={"~h": "", "~e": ""}, lens="O-~h!=1/2; ~h-~e!=1/2", at={"O": 180}))
+P = sq(4, 1)
+keep(draw("d-03", "A rectangle with width 4 and height 1; the triangle with vertices (0,0), (0,1), (1,1) at the left end is shaded", "The points with $x<y$ are above the line $y=x$.", {**P, "~5": (1, 1)}, given=SQ, key="~1-~5", fill="~1-~5-~4", hide="~1 ~2 ~3 ~4 ~5",
+          tags=[((0, 0), "(0, 0)", -90), ((4, 0), "(4, 0)", -90), ((1, 1), "(1, 1)", 90), ((0, 1), "(0, 1)", 110)], box=(-.7, 4.7, -.6, 1.6), width=360))
+P = {**sq(1, 1, -.5, -.5), "L": O, "M": (.28, .22)}
+keep(draw("d-16m", "A unit square with the lattice point L in the middle and the circle of radius one half around L; a disk with center M inside this circle covers L", "The center $M$ of a disk that contains the lattice point $L$ lies in the solid circle.", P, given=SQ, circ=[("L", .5, "key"), ("M", .5, "aux")], hide="~1 ~2 ~3 ~4", at={"L": -135, "M": 45}))
+P = {**sq(5, 3), "~x": (2.5, 1.5), "P": (1.7, .4), "Q": (3.0, .7), "R": (4.3, 1.9)}
+keep(draw("d-19m", "A rectangle with both diagonals; P and Q lie in the lower triangle, R in the right triangle; the segment PQ crosses no diagonal and the segment QR crosses one", "The segment $PQ$ stays in one triangle. The segment $QR$ crosses a diagonal.", P, given=SQ + " ~1-~3 ~2-~4", key="PQ", key2="QR", fill="~1-~2-~x", hide="~1 ~2 ~3 ~4 ~x", at={"P": -90, "Q": -90, "R": 90}))
+P = {"O": O, "A": deg(100), "B": deg(40), "C": deg(70), "D": deg(10)}
+keep(draw("d-11", "A circle with center O; the chord from A clockwise to B has the length of the radius, and the chord from C, a point between A and B, clockwise to D crosses it", "The chord from $C$ crosses $AB$ because $C$ is less than $60^\\circ$ after $A$.", P, circ=[("O", 1, g)], given="OA OB", key="AB", key2="CD", ang="O:AB=60°", at={"O": -120}))
+P = {"~1": (8, 0), "~2": (0, 8), "~3": (-8, 0), "~4": (0, -8)}; a, b = math.sqrt(18), math.sqrt(32); assert near(b, 8 / r2)
+keep(draw("d-24", "The square with vertices (8,0), (0,8), (-8,0), (0,-8) and two circles around the origin; the larger one touches the sides of the square", "The target is the ring between the circles with radii $\\sqrt{18}$ and $\\sqrt{32}$.", P, given=SQ, circ=[(O, a, "key"), (O, b, "key")], hide="~1 ~2 ~3 ~4",
+          axes=(-9.4, 9.8, -9.4, 9.8), tags=[((8, 0), "8", 60), ((0, 8), "8", 30)]))
+def corner(name, title, cap, S_, c, labx, laby):
+    q = {**sq(S_, S_), "~5": (c, 0), "~6": (S_, S_ - c), "~7": (0, c), "~8": (S_ - c, S_)}
+    return draw(name, title, cap, q, given=SQ, key="~5-~6 ~7-~8", fill="~5-~2-~6 ~7-~4-~8", hide=" ".join(q), tags=[((S_ / 2, 0), labx, -90), ((0, S_ / 2), laby, 180)])
+keep(corner("ex-08", "A square with side 2 for the centers a and b; two small right triangles in the lower right and the upper left corner are shaded", "The circles do not meet when $|a-b|>\\sqrt3$, in the two shaded corners.", 2, s, "a", "b"))
+keep(corner("e-14", "A square with side pi for the two points; two right triangles with legs 1 in the lower right and the upper left corner are shaded", "The square with the side $\\pi$. In the shaded corners the distance is at least $\\pi-1$.", math.pi, math.pi - 1, "x", "y"))
+P = sq(2, 2)
+keep(draw("e-26", "A square with side 2 and a quarter circle with radius 2 around its lower left corner", "The points $(a,b)$ with $a^2+b^2>4$ are outside the quarter circle.", P, given=SQ, curves=[(arcp(O, 2, 0, 90), "key")], hide=" ".join(P), tags=[((1, 0), "a", -90), ((0, 1), "b", 180), ((2, 0), "2", -90), ((0, 2), "2", 180)]))
+P = {**sq(1, 1), "X": (.75, 0), "Y": (0, .8)}
+keep(draw("e-11p", "A unit square with a point X on the lower side at distance x from the lower left corner and a point Y on the left side at distance y from it; X and Y are joined", "Points on neighboring sides, at the distances $x$ and $y$ from the common corner.", P, given=SQ, key="XY", hide="~1 ~2 ~3 ~4", lens="~1-X=x; ~1-Y=y"))
+P = {**sq(5, 5), "~5": (3.7, .3), "~6": (4.7, .3), "~7": (4.7, 1.3), "~8": (3.7, 1.3), "P": (4.5, .5)}
+P2 = {"~a": (0, 0), "~b": (4, 0), "~c": (4, 4), "~d": (0, 4), "~e": (3.5, 0), "~f": (3.5, .5), "~g": (4, .5)}
+keep(draw("e-02", "A square with side 5 and a unit square near its lower right corner that contains the point P at (4.5, 0.5). A dashed square with side 4 shows where the lower left corner of the unit square can be; its lower right corner region with side one half is shaded", "The lower left corner of the unit square is anywhere in the dashed square. For $P$ to be inside, it must be in the shaded square.", {**P, **P2}, given=SQ, key="~5-~6-~7-~8-~5", aux="~b-~c-~d", fill="~e-~b-~g-~f", hide="~1 ~2 ~3 ~4 ~5 ~6 ~7 ~8 ~a ~b ~c ~d ~e ~f ~g", at={"P": 45}, width=400))
+P = {**sq(6, 1), "~5": (1, 1)}
+keep(draw("e-23", "A rectangle with width 6 for x and height 1 for y; the triangle above the line y = x at the left end is shaded", "Sonya lands outside when $y>x$, in the shaded triangle.", P, given=SQ, key="~1-~5", fill="~1-~5-~4", hide=" ".join(P), tags=[((3, 0), "x", -90), ((0, .5), "y", 180), ((6, 0), "6", -90), ((0, 1), "1", 180)], width=430))
+A_, B_, C_ = deg(90), deg(90 + 2 * 60), deg(90 - 2 * 75)
+assert near(angle_at(A_, B_, C_), 45) and near(angle_at(B_, A_, C_), 75) and near(angle_at(C_, A_, B_), 60)
+P = {"A": A_, "B": B_, "C": C_, "O": O, "M": deg(150), "N": deg(15)}
+keep(draw("ch-16", "Triangle ABC with angle 45 degrees at A in its circumcircle with center O. The radii to the middle M of the arc AB and to the middle N of the arc AC bound a sector that contains A", "The points closest to $A$ form the sector $MON$.", P, circ=[("O", 1, g)], given="ABCA", key="MON", ang="A:BC", text=[((-.01, .55), "45°")], curves=[(arcp(O, 1, 15, 150), "key")], at={"O": -90}))
+P = sq(1, 1); q = graph(lambda x: .5 / x, .5, 1)
+keep(draw("ch-24", "The unit square for x and y; the curve xy = 1/2 runs from (1/2, 1) to (1, 1/2) inside the upper right quarter of the square", "Only above the curve $xy=\\frac12$ is the area at least half, and this part does not fill the dashed quarter.", {**P, "~5": (.5, .5), "~6": (.5, 1), "~7": (1, .5)}, given=SQ, aux="~6-~5-~7", curves=[(q, "key")], hide="~1 ~2 ~3 ~4 ~5 ~6 ~7",
+          tags=[((.5, 0), "x", -90), ((0, .5), "y", 180), ((1, 0), "1", -90), ((0, 1), "1", 180)]))
+S12 = [(.1, .7), (-.7, .1), (-.1, -.7), (.7, -.1)]
+P = {f"~{i+1}": v for i, v in enumerate(S12)}; P |= {f"~{i+5}": add(v, (1, 0)) for i, v in enumerate(S12)}; P |= {"M": O, "N": (1, 0)}
+keep(draw("ch-12", "Two copies of the square S around the neighboring lattice points M and N; they overlap in a small rectangle", "The copies of $S$ around two neighboring lattice points $M$ and $N$. Both points are in $T(v)$ when $v$ is in the overlap.", P, key=SQ, key2="~5-~6-~7-~8-~5", hide=" ".join(f"~{i}" for i in range(1, 9))))
+# ---- end of the figure pass ----
 done()

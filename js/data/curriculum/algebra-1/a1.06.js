@@ -859,7 +859,9 @@ So $t=\pm4$. For a positive $x$ take $t=4$ and $x=6$. The other value is $x=-2$.
       q: String.raw`The graph of $y=ax^2+bx+c$ passes through $(1,5)$ and $(9,5)$, and $a\ne0$. What is certain?`,
       choices: [String.raw`The vertex has the height $5$.`, String.raw`$b=-10a$`, String.raw`$a>0$`, String.raw`The zeros are $1$ and $9$.`],
       answer: "B",
-      solution: String.raw`Two points with the same height lie symmetric to the axis. So the axis is $x=\frac{1+9}2=5$. The axis is also $x=-\frac b{2a}$, and this gives $b=-10a$. The parabola may open upwards or downwards, so $a>0$ is not certain. The vertex is lower or higher than $5$, never at $5$. And $1$ and $9$ are the inputs for the height $5$, not for the height $0$.`
+      solution: String.raw`Two points with the same height lie symmetric to the axis ({{ref:fig:c-gr}}). So the axis is $x=\frac{1+9}2=5$. The axis is also $x=-\frac b{2a}$, and this gives $b=-10a$. The parabola may open upwards or downwards, so $a>0$ is not certain. The vertex is lower or higher than $5$, never at $5$. And $1$ and $9$ are the inputs for the height $5$, not for the height $0$.
+
+{{fig:c-gr}}`
     },
     "ex-rec": {
       kind: "example",
@@ -874,11 +876,13 @@ The three numbers of the problem were used one after another. The zeros gave two
     "ex-06h": {
       kind: "example", slug: "2006-amc-10a-8",
       title: "Two points with the same height",
-      solution: String.raw`Both points have the height $3$. So $2$ and $4$ are the two solutions of $x^2+bx+c=3$. This means
+      solution: String.raw`Both points have the height $3$ ({{ref:fig:ex-06h}}). So $2$ and $4$ are the two solutions of $x^2+bx+c=3$. This means
 $$x^2+bx+c-3=(x-2)(x-4)=x^2-6x+8.$$
 So $c-3=8$ and $c=11$, choice (E).
 
-The usual way is to insert both points and solve the system $2b+c=-1$, $4b+c=-13$. It gives $b=-6$ and $c=11$ too. The first way needs no system, because it uses the equal heights.`
+The usual way is to insert both points and solve the system $2b+c=-1$, $4b+c=-13$. It gives $b=-6$ and $c=11$ too. The first way needs no system, because it uses the equal heights.
+
+{{fig:ex-06h}}`
     },
     "ex-07g": {
       kind: "example", slug: "2007-fermat-contest-20",
@@ -941,7 +945,9 @@ We did not need the number $b$ of $mx+b$. It is easier to start at the point $(1
     },
     "p-10i": {
       kind: "practice", slug: "2010-cayley-contest-9", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each line crosses the $y$-axis at the height $4$. The two axes make a right angle, so the triangle is isosceles only if both legs are equal. Then the line meets the $x$-axis at $4$ or $-4$, and its slope is $-1$ or $1$. Only $y=-x+4$ is offered, choice (C).`
+      solution: String.raw`Each line crosses the $y$-axis at the height $4$ ({{ref:fig:p-10i}}). The two axes make a right angle, so the triangle is isosceles only if both legs are equal. Then the line meets the $x$-axis at $4$ or $-4$, and its slope is $-1$ or $1$. Only $y=-x+4$ is offered, choice (C).
+
+{{fig:p-10i}}`
     },
     "p-15q": {
       kind: "practice", slug: "2015-cayley-contest-12", answer: "E", prompt: "Enter the letter of your choice.",
@@ -995,15 +1001,21 @@ The others are possible: $(0,1997)$ with $b=1997$, $(0,-1997)$ with $b=-1997$, a
     },
     "p-24m": {
       kind: "practice", slug: "2024-cayley-contest-22", answer: "49", prompt: "Enter a number.",
-      solution: String.raw`The line through the origin turns between the two endpoints. The slopes to them are $\frac{24}{20}=1.2$ and $\frac{202}4=50.5$. Every slope between these values meets the segment. The integers are $2,3,\ldots,50$, and these are $49$.`
+      solution: String.raw`The line through the origin turns between the two endpoints ({{ref:fig:p-24m}}). The slopes to them are $\frac{24}{20}=1.2$ and $\frac{202}4=50.5$. Every slope between these values meets the segment. The integers are $2,3,\ldots,50$, and these are $49$.
+
+{{fig:p-24m}}`
     },
     "p-64g": {
       kind: "practice", slug: "1964-ahsme-2", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$(x-2y)(x+2y)=0$. So the point lies on $x=2y$ or on $x=-2y$. This is a pair of lines, choice (C).`
+      solution: String.raw`$(x-2y)(x+2y)=0$ ({{ref:fig:p-64g}}). So the point lies on $x=2y$ or on $x=-2y$. This is a pair of lines, choice (C).
+
+{{fig:p-64g}}`
     },
     "p-16v": {
       kind: "practice", slug: "2016-columbus-state-tournament-8", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-2x+3=(x-1)^2+2$. The vertex is $(1,2)$, choice (A).`
+      solution: String.raw`$x^2-2x+3=(x-1)^2+2$ ({{ref:fig:p-16v}}). The vertex is $(1,2)$, choice (A).
+
+{{fig:p-16v}}`
     },
     "p-17p": {
       kind: "practice", slug: "2017-fermat-contest-5", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1070,9 +1082,11 @@ The factor $-2$ turned the picture upside down. So the highest corner of $f$ bec
     "ex-23p": {
       kind: "example", slug: "2023-bmmt-individual-17",
       title: "A half turn",
-      solution: String.raw`A half turn keeps the shape and turns the parabola upside down. So the new equation has the leading coefficient $-1$:
+      solution: String.raw`A half turn keeps the shape and turns the parabola upside down ({{ref:fig:ex-23p}}). So the new equation has the leading coefficient $-1$:
 $$y=-(x-40)(x-48).$$
-Its axis is $x=44$, and its vertex has the height $-(4)(-4)=16$. So the vertex $(0,0)$ went to $(44,16)$. The center of a half turn is the midpoint of a point and its image, here $(22,8)$. So $a+b=30$.`
+Its axis is $x=44$, and its vertex has the height $-(4)(-4)=16$. So the vertex $(0,0)$ went to $(44,16)$. The center of a half turn is the midpoint of a point and its image, here $(22,8)$. So $a+b=30$.
+
+{{fig:ex-23p}}`
     },
     "ex-08d": {
       kind: "example", slug: "2008-amc-12a-12",
@@ -1086,11 +1100,13 @@ The change inside acts only on the domain. The changes outside act only on the r
     "ex-03r": {
       kind: "example", slug: "2003-amc-12a-19",
       title: "Two parabolas that cancel",
-      solution: String.raw`Write the parabola as $y=a(x-h)^2+k$. Its reflection is $y=-a(x-h)^2-k$. Move the first one by $5$ to the right and the second one by $5$ to the left:
+      solution: String.raw`Write the parabola as $y=a(x-h)^2+k$ ({{ref:fig:ex-03r}}). Its reflection is $y=-a(x-h)^2-k$. Move the first one by $5$ to the right and the second one by $5$ to the left:
 $$\begin{aligned}f(x)&=a(x-h-5)^2+k,\\g(x)&=-a(x-h+5)^2-k.\end{aligned}$$
 Add. The numbers $k$ cancel, and with $t=x-h$
 $$a\left((t-5)^2-(t+5)^2\right)=-20at.$$
-So $(f+g)(x)=-20a(x-h)$. Since $a\ne0$, this is a line that is not horizontal, choice (D). If the shifts are made in the other directions, only the sign changes.`
+So $(f+g)(x)=-20a(x-h)$. Since $a\ne0$, this is a line that is not horizontal, choice (D). If the shifts are made in the other directions, only the sign changes.
+
+{{fig:ex-03r}}`
     },
     "ex-25t": {
       kind: "example", slug: "2025-amc-10a-9",
@@ -1129,7 +1145,9 @@ $$f(t)=100t(t-1)(t-2).$$
     "p-o31": {
       kind: "practice", answer: "-2", prompt: "Enter the sum of the coordinates.",
       problem: String.raw`The graph of $y=x^2-4x+1$ is moved $3$ units to the left and $2$ units up. What is the sum of the coordinates of the new vertex?`,
-      solution: String.raw`$x^2-4x+1=(x-2)^2-3$ has the vertex $(2,-3)$. It moves to $(-1,-1)$. The sum is $-2$.`
+      solution: String.raw`$x^2-4x+1=(x-2)^2-3$ has the vertex $(2,-3)$ ({{ref:fig:p-o31}}). It moves to $(-1,-1)$. The sum is $-2$.
+
+{{fig:p-o31}}`
     },
     "p-o32": {
       kind: "practice", answer: "31", prompt: "Enter a number.",
@@ -1152,7 +1170,9 @@ $$f(t)=100t(t-1)(t-2).$$
     },
     "p-12b": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-25", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We need $ax^2+b<5x^2$, or $(a-5)x^2+b<0$, for all $x$. For $x=0$ this says $b<0$. If $a>5$, the first term becomes larger than $-b$ for large $x$. So $a\le5$. Conversely, $a\le5$ and $b<0$ are enough. Choice (B).`
+      solution: String.raw`We need $ax^2+b<5x^2$, or $(a-5)x^2+b<0$, for all $x$ ({{ref:fig:p-12b}}). For $x=0$ this says $b<0$. If $a>5$, the first term becomes larger than $-b$ for large $x$. So $a\le5$. Conversely, $a\le5$ and $b<0$ are enough. Choice (B).
+
+{{fig:p-12b}}`
     },
     "p-16o": {
       kind: "practice", slug: "2016-columbus-state-tournament-21", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1212,20 +1232,24 @@ So $S$ consists of all $y$ with $\frac32\le y<2$. The number $m=\frac32$ belongs
     "ex-08k": {
       kind: "example", slug: "2008-fermat-contest-22",
       title: "Where and whether two parabolas meet",
-      solution: String.raw`At a common point $-\frac18x^2+4=x^2-k$. So $\frac98x^2=k+4$ and
+      solution: String.raw`At a common point $-\frac18x^2+4=x^2-k$ ({{ref:fig:ex-08k}}). So $\frac98x^2=k+4$ and
 $$x^2=\frac{8(k+4)}9.$$
 There is a real $x$ only for $k\ge-4$. Now calculate the height:
 $$y=4-\frac18x^2=4-\frac{k+4}9.$$
 It must be at least $0$, so $k+4\le36$ and $k\le32$.
 
-The integers from $-4$ to $32$ are $37$, choice (E). There were two conditions: that the graphs meet at all, and that they meet high enough.`
+The integers from $-4$ to $32$ are $37$, choice (E). There were two conditions: that the graphs meet at all, and that they meet high enough.
+
+{{fig:ex-08k}}`
     },
     "ex-26m": {
       kind: "example", slug: "2026-hmmt-november-general-2",
       title: "A line through two points of a parabola",
-      solution: String.raw`The slope of the line is $m=\frac{12}4=3$. The $x$-coordinates of the common points are the solutions of $x^2=3x+b$, or $x^2-3x-b=0$. Their sum is $3$ and their difference is $4$. So they are $\frac72$ and $-\frac12$. Their product is $-b=-\frac74$, and $b=\frac74$.
+      solution: String.raw`The slope of the line is $m=\frac{12}4=3$ ({{ref:fig:ex-26m}}). The $x$-coordinates of the common points are the solutions of $x^2=3x+b$, or $x^2-3x-b=0$. Their sum is $3$ and their difference is $4$. So they are $\frac72$ and $-\frac12$. Their product is $-b=-\frac74$, and $b=\frac74$.
 
-The picture explained the slope, and Vieta did the rest. The other sign of the slope, $m=-3$, is excluded by the problem.`
+The picture explained the slope, and Vieta did the rest. The other sign of the slope, $m=-3$, is excluded by the problem.
+
+{{fig:ex-26m}}`
     },
     "p-63g": {
       kind: "practice", slug: "1963-ahsme-1", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1264,7 +1288,9 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     "p-o43": {
       kind: "practice", answer: "1", prompt: "Enter a number.",
       problem: String.raw`In how many points do the graphs of $y=\sqrt{x+6}$ and $y=x$ meet?`,
-      solution: String.raw`Square $\sqrt{x+6}=x$: $x^2-x-6=(x-3)(x+2)=0$. At $x=3$ both heights are $3$. At $x=-2$ the root is $2$, and the line has the height $-2$. So there is only $1$ common point.`
+      solution: String.raw`Square $\sqrt{x+6}=x$: $x^2-x-6=(x-3)(x+2)=0$ ({{ref:fig:p-o43}}). At $x=3$ both heights are $3$. At $x=-2$ the root is $2$, and the line has the height $-2$. So there is only $1$ common point.
+
+{{fig:p-o43}}`
     },
     "p-11s": {
       kind: "practice", slug: "2011-umd-hsmc-part-i-2", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1272,15 +1298,21 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-02i": {
       kind: "practice", slug: "2002-umd-hsmc-part-i-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$3-x=3x-x^2$ gives $x^2-4x+3=0$, so $x=1$ or $x=3$. The heights are $2$ and $0$. The sum is $2$, choice (A).`
+      solution: String.raw`$3-x=3x-x^2$ gives $x^2-4x+3=0$, so $x=1$ or $x=3$ ({{ref:fig:p-02i}}). The heights are $2$ and $0$. The sum is $2$, choice (A).
+
+{{fig:p-02i}}`
     },
     "p-09d": {
       kind: "practice", slug: "2009-umd-hsmc-part-i-8", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line has the slope $3$ and the equation $y=3x-1$. Then $x^2+x=3x-1$, or $(x-1)^2=0$. So $x=1$, choice (C). The path of the dog only touches the line there.`
+      solution: String.raw`The line has the slope $3$ and the equation $y=3x-1$ ({{ref:fig:p-09d}}). Then $x^2+x=3x-1$, or $(x-1)^2=0$. So $x=1$, choice (C). The path of the dog only touches the line there.
+
+{{fig:p-09d}}`
     },
     "p-57d": {
       kind: "practice", slug: "1957-ahsme-23", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$10-x^2=10-x$ gives $x=0$ or $x=1$. The points are $(0,10)$ and $(1,9)$. The distance is $\sqrt2$, choice (C).`
+      solution: String.raw`$10-x^2=10-x$ gives $x=0$ or $x=1$ ({{ref:fig:p-57d}}). The points are $(0,10)$ and $(1,9)$. The distance is $\sqrt2$, choice (C).
+
+{{fig:p-57d}}`
     },
     "p-07b": {
       kind: "practice", slug: "2007-umd-hsmc-part-i-3", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1288,7 +1320,9 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-06s": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-6", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2=2x^2-3x+2$ gives $x^2-3x+2=0$, so $x=1$ or $x=2$. The points are $(1,1)$ and $(2,4)$. The slope is $3$, choice (D).`
+      solution: String.raw`$x^2=2x^2-3x+2$ gives $x^2-3x+2=0$, so $x=1$ or $x=2$ ({{ref:fig:p-06s}}). The points are $(1,1)$ and $(2,4)$. The slope is $3$, choice (D).
+
+{{fig:p-06s}}`
     },
     "p-25d": {
       kind: "practice", slug: "2025-umd-hsmc-part-i-8", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1304,7 +1338,9 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-55l": {
       kind: "practice", slug: "1955-ahsme-46", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Add the first two equations: $6x=12$, so $x=2$, and then $y=\frac23$. The other two lines $x=2$ and $y=\frac23$ pass through the same point. So all four meet in $1$ point, choice (B).`
+      solution: String.raw`Add the first two equations: $6x=12$, so $x=2$, and then $y=\frac23$ ({{ref:fig:p-55l}}). The other two lines $x=2$ and $y=\frac23$ pass through the same point. So all four meet in $1$ point, choice (B).
+
+{{fig:p-55l}}`
     },
     "p-53x": {
       kind: "practice", slug: "1953-ahsme-8", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1314,7 +1350,9 @@ The second factor is $(x-1)^2+3$ and never $0$. Only $x=0$ remains, choice (C).`
     },
     "p-60c": {
       kind: "practice", slug: "1960-ahsme-5", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$y^2=9$ in the first equation gives $x^2=0$. So the common points are $(0,3)$ and $(0,-3)$, choice (C). The two horizontal lines touch the circle.`
+      solution: String.raw`$y^2=9$ in the first equation gives $x^2=0$ ({{ref:fig:p-60c}}). So the common points are $(0,3)$ and $(0,-3)$, choice (C). The two horizontal lines touch the circle.
+
+{{fig:p-60c}}`
     },
     "p-10y": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-15", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1330,7 +1368,9 @@ The second factor is $(x-1)^2+3$ and never $0$. Only $x=0$ remains, choice (C).`
     },
     "p-23m": {
       kind: "practice", slug: "2023-hmmt-november-general-4", answer: "61", prompt: "Enter a number.",
-      solution: String.raw`The $x$-coordinates are the roots of $x^2-ax-b=0$. Their sum is $a$, and the midpoint says $\frac a2=5$. So $a=10$. The midpoint lies on the line: $10\cdot5+b=101$, so $b=51$. The sum is $61$.`
+      solution: String.raw`The $x$-coordinates are the roots of $x^2-ax-b=0$ ({{ref:fig:p-23m}}). Their sum is $a$, and the midpoint says $\frac a2=5$. So $a=10$. The midpoint lies on the line: $10\cdot5+b=101$, so $b=51$. The sum is $61$.
+
+{{fig:p-23m}}`
     },
     "c-pw": {
       kind: "checkpoint",
@@ -1602,7 +1642,9 @@ It was enough to measure all rates from one fixed point.`
     "r-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-14", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look at the symmetry of the parabola and of the circle.`],
-      solution: String.raw`The axis of the parabola is $x=3$. The two points on the $x$-axis are symmetric to it, so the center of the circle lies on the line $x=3$. Both curves are symmetric to this line. So the partner of the common point $(0,2)$ is also common to both. It is $(6,2)$, and the sum is $8$, choice (D).`
+      solution: String.raw`The axis of the parabola is $x=3$ ({{ref:fig:r-20c}}). The two points on the $x$-axis are symmetric to it, so the center of the circle lies on the line $x=3$. Both curves are symmetric to this line. So the partner of the common point $(0,2)$ is also common to both. It is $(6,2)$, and the sum is $8$, choice (D).
+
+{{fig:r-20c}}`
     },
     "r-24d": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-3", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1625,9 +1667,11 @@ For $x=-1$ both terms with $m$ disappear. Then $y=2-1+2=3$. So the common point 
     },
     "r-14p": {
       kind: "practice", slug: "2014-columbus-state-tournament-42", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The points give $a-b+c=4$ and $4a+2b+c=1$. Subtract: $3a+3b=-3$, so $b=-1-a$ and $c=3-2a$. Then $b+c=2-3a$, and we want $a$ as small as possible. The discriminant must be positive:
+      solution: String.raw`The points give $a-b+c=4$ and $4a+2b+c=1$ ({{ref:fig:r-14p}}). Subtract: $3a+3b=-3$, so $b=-1-a$ and $c=3-2a$. Then $b+c=2-3a$, and we want $a$ as small as possible. The discriminant must be positive:
 $$\begin{aligned}(a+1)^2-4a(3-2a)&=9a^2-10a+1\\&=(9a-1)(a-1)>0.\end{aligned}$$
-For $a=1$ it is $0$. For $a=2$ it is positive. So the maximum is $2-6=-4$, choice (D).`
+For $a=1$ it is $0$. For $a=2$ it is positive. So the maximum is $2-6=-4$, choice (D).
+
+{{fig:r-14p}}`
     },
     "r-18a": {
       kind: "practice", slug: "2018-fermat-contest-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1635,15 +1679,21 @@ For $a=1$ it is $0$. For $a=2$ it is positive. So the maximum is $2-6=-4$, choic
     },
     "r-20p": {
       kind: "practice", slug: "2020-columbus-state-tournament-5", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A line $y=mx$ meets the parabola where $x^2-mx-3=0$. The product of the two solutions is $-3$, whatever $m$ is. For four lines the product is $(-3)^4=81$, choice (E).`
+      solution: String.raw`A line $y=mx$ meets the parabola where $x^2-mx-3=0$ ({{ref:fig:r-20p}}). The product of the two solutions is $-3$, whatever $m$ is. For four lines the product is $(-3)^4=81$, choice (E).
+
+{{fig:r-20p}}`
     },
     "r-70l": {
       kind: "practice", slug: "1970-ahsme-26", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first graph consists of the lines $x+y=5$ and $2x-3y=-5$. They meet at $(2,3)$. The second one consists of $x-y=-1$ and $3x+2y=12$, and both also pass through $(2,3)$. The four slopes $-1,\frac23,1,-\frac32$ are different. So no two of the lines meet anywhere else. There is $1$ common point, choice (B).`
+      solution: String.raw`The first graph consists of the lines $x+y=5$ and $2x-3y=-5$ ({{ref:fig:r-70l}}). They meet at $(2,3)$. The second one consists of $x-y=-1$ and $3x+2y=12$, and both also pass through $(2,3)$. The four slopes $-1,\frac23,1,-\frac32$ are different. So no two of the lines meet anywhere else. There is $1$ common point, choice (B).
+
+{{fig:r-70l}}`
     },
     "r-19v": {
       kind: "practice", slug: "2019-columbus-state-tournament-25", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The length is $|x|+x^2+3x+2$. For $x\ge0$ it is $x^2+4x+2$, and this is at least $2$. For $x<0$ it is $x^2+2x+2=(x+1)^2+1$, with the least value $1$ at $x=-1$. So the smallest length is $1$, choice (A).`
+      solution: String.raw`The length is $|x|+x^2+3x+2$ ({{ref:fig:r-19v}}). For $x\ge0$ it is $x^2+4x+2$, and this is at least $2$. For $x<0$ it is $x^2+2x+2=(x+1)^2+1$, with the least value $1$ at $x=-1$. So the smallest length is $1$, choice (A).
+
+{{fig:r-19v}}`
     },
     "r-96k": {
       kind: "practice", slug: "1996-ajhsme-20", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1659,7 +1709,9 @@ For $a=1$ it is $0$. For $a=2$ it is positive. So the maximum is $2-6=-4$, choic
     },
     "r-01m": {
       kind: "practice", slug: "2001-fermat-contest-20", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $P=(p,5p+3)$. Then $M=\left(\frac{p+3}2,\frac{5p+1}2\right)$. With $x=\frac{p+3}2$ we have $p=2x-3$, and $y=\frac{5(2x-3)+1}2=5x-7$. This is choice (E). The new line has the same slope, because halving all distances from $Q$ does not turn a line.`
+      solution: String.raw`Let $P=(p,5p+3)$ ({{ref:fig:r-01m}}). Then $M=\left(\frac{p+3}2,\frac{5p+1}2\right)$. With $x=\frac{p+3}2$ we have $p=2x-3$, and $y=\frac{5(2x-3)+1}2=5x-7$. This is choice (E). The new line has the same slope, because halving all distances from $Q$ does not turn a line.
+
+{{fig:r-01m}}`
     },
     "ch-22p": {
       kind: "practice", slug: "2022-aime-i-1", answer: "116", prompt: "Enter a number.",

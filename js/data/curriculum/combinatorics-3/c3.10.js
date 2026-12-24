@@ -591,12 +591,14 @@ The objective matters. Without a cost, $A$ is better. If instead the goal is to 
       title: "No crossing at all",
       answer: "1/3",
       problem: String.raw`Three chords are drawn in a disk, each joining two independent uniformly random points of the circle. What is the probability that no two of them cross? Compare it with $\left(\frac23\right)^3$.`,
-      solution: String.raw`Given the six endpoints, all $5\cdot3\cdot1=15$ ways to pair them are equally likely. Count the pairings without a crossing. Label the endpoints $1,\dots,6$ around the circle. The partner of $1$ must leave an even number of points on each side, so it is $2$, $4$ or $6$.
+      solution: String.raw`Given the six endpoints, all $5\cdot3\cdot1=15$ ways to pair them are equally likely ({{ref:fig:p-nocross}}). Count the pairings without a crossing. Label the endpoints $1,\dots,6$ around the circle. The partner of $1$ must leave an even number of points on each side, so it is $2$, $4$ or $6$.
 
 - Partner $2$ or $6$: the other four points are on one side and have $2$ pairings without a crossing. That is $2+2=4$.
 - Partner $4$: two points on each side, paired in $1$ way.
 
-So $5$ of the $15$ pairings have no crossing, and the probability is $\boxed{\frac13}$. It is larger than $\left(\frac23\right)^3=\frac8{27}$, because the three pairs of chords share chords and their crossings are not independent. The mean number of crossings, $3\cdot\frac13=1$, needs no independence.`
+So $5$ of the $15$ pairings have no crossing, and the probability is $\boxed{\frac13}$. It is larger than $\left(\frac23\right)^3=\frac8{27}$, because the three pairs of chords share chords and their crossings are not independent. The mean number of crossings, $3\cdot\frac13=1$, needs no independence.
+
+{{fig:p-nocross}}`
     },
     "p-fifty": {
       kind: "practice",

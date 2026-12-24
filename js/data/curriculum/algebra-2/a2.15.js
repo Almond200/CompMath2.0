@@ -292,20 +292,26 @@ Chapter A2.16 defines sine and cosine for every angle through the whole unit cir
       kind: "checkpoint",
       q: String.raw`A right triangle has an acute angle $\theta$ whose opposite side is $3$ and adjacent side is $4$. A second right triangle has an acute angle of the same size and hypotenuse $15$. How long is the side opposite that angle in the second triangle?`,
       answer: "9",
-      solution: String.raw`The first triangle has hypotenuse $5$. The triangles are similar, with ratio $\frac{15}5=3$, so the opposite side is $3\cdot3=9$. Put another way, the opposite side divided by the hypotenuse is $\frac35$ in both, so it is $\frac35\cdot15=9$.`
+      solution: String.raw`The first triangle has hypotenuse $5$ ({{ref:fig:open-ratio}}). The triangles are similar, with ratio $\frac{15}5=3$, so the opposite side is $3\cdot3=9$. Put another way, the opposite side divided by the hypotenuse is $\frac35$ in both, so it is $\frac35\cdot15=9$.
+
+{{fig:open-ratio}}`
     },
     "c-ratio": {
       kind: "checkpoint",
       q: String.raw`A right triangle has legs $8$ and $15$. Let $\theta$ be its smaller acute angle. Find $\sec\theta$.`,
       answer: "17/15",
-      solution: String.raw`The hypotenuse is $\sqrt{64+225}=17$. The smaller angle is opposite the shorter leg $8$, so its adjacent leg is $15$ and $\sec\theta=\frac{\text{hypotenuse}}{\text{adjacent}}=\frac{17}{15}$.`
+      solution: String.raw`The hypotenuse is $\sqrt{64+225}=17$ ({{ref:fig:c-ratio}}). The smaller angle is opposite the shorter leg $8$, so its adjacent leg is $15$ and $\sec\theta=\frac{\text{hypotenuse}}{\text{adjacent}}=\frac{17}{15}$.
+
+{{fig:c-ratio}}`
     },
     "ex-ahsme83": {
       kind: "example", slug: "1983-ahsme-5",
       title: "One ratio gives the triangle",
-      solution: String.raw`The ratios do not depend on the size of the triangle ({{ref:thm-well}}), so scale it to make the hypotenuse $AB=3$. Then $BC=AB\sin A=2$, the side opposite $A$, and $AC=\sqrt{9-4}=\sqrt5$. The side opposite $B$ is $AC$ and the side adjacent to $B$ is $BC$, so $\tan B=\frac{\sqrt5}{2}$: choice (D).
+      solution: String.raw`The ratios do not depend on the size of the triangle ({{ref:thm-well}}), so scale it to make the hypotenuse $AB=3$ ({{ref:fig:ex-ahsme83}}). Then $BC=AB\sin A=2$, the side opposite $A$, and $AC=\sqrt{9-4}=\sqrt5$. The side opposite $B$ is $AC$ and the side adjacent to $B$ is $BC$, so $\tan B=\frac{\sqrt5}{2}$: choice (D).
 
-Notice that $\tan B=\cot A$: the complementary angle swaps opposite and adjacent.`
+Notice that $\tan B=\cot A$: the complementary angle swaps opposite and adjacent.
+
+{{fig:ex-ahsme83}}`
     },
     "ex-ahsme72": {
       kind: "example", slug: "1972-ahsme-20",
@@ -325,9 +331,11 @@ The legs $a^2-b^2$, $2ab$ and hypotenuse $a^2+b^2$ form the familiar parametriza
       kind: "practice",
       problem: String.raw`In triangle $ABC$ the angle at $C$ is right, $\cot A=2$, and the altitude from $C$ to $AB$ has length $2$. Find $AB$.`,
       answer: "5", prompt: "Enter the length.",
-      solution: String.raw`Let $H$ be the foot of the altitude. The right triangle $AHC$ has the angle $A$, so $CH=AC\sin A$. From $\cot A=2$, a right triangle with legs $2$ and $1$ has hypotenuse $\sqrt5$, so $\sin A=\frac1{\sqrt5}$ and $\cos A=\frac2{\sqrt5}$. Then $AC=\dfrac{CH}{\sin A}=2\sqrt5$, and in triangle $ABC$, $AB=\dfrac{AC}{\cos A}=\dfrac{2\sqrt5\cdot\sqrt5}2=5$.
+      solution: String.raw`Let $H$ be the foot of the altitude ({{ref:fig:pp-alt}}). The right triangle $AHC$ has the angle $A$, so $CH=AC\sin A$. From $\cot A=2$, a right triangle with legs $2$ and $1$ has hypotenuse $\sqrt5$, so $\sin A=\frac1{\sqrt5}$ and $\cos A=\frac2{\sqrt5}$. Then $AC=\dfrac{CH}{\sin A}=2\sqrt5$, and in triangle $ABC$, $AB=\dfrac{AC}{\cos A}=\dfrac{2\sqrt5\cdot\sqrt5}2=5$.
 
-Check: the legs are $AC=2\sqrt5$ and $BC=\frac12AC=\sqrt5$, and $\frac{AC\cdot BC}{AB}=\frac{10}5=2$ (G1.4).`
+Check: the legs are $AC=2\sqrt5$ and $BC=\frac12AC=\sqrt5$, and $\frac{AC\cdot BC}{AB}=\frac{10}5=2$ (G1.4).
+
+{{fig:pp-alt}}`
     },
     "c-75": {
       kind: "checkpoint",
@@ -495,7 +503,9 @@ using $2ab\le a^2+b^2$, which is $(a-b)^2\ge0$. Both sides are positive, so $\si
       kind: "checkpoint",
       q: String.raw`An isosceles triangle has legs of length $10$ and apex angle $120^\circ$. Find its base.`,
       answer: "10sqrt(3)",
-      solution: String.raw`The altitude from the apex bisects the apex angle and the base, making two right triangles with hypotenuse $10$ and an angle of $60^\circ$ at the apex. Half the base is $10\sin60^\circ=5\sqrt3$, so the base is $10\sqrt3$.`
+      solution: String.raw`The altitude from the apex bisects the apex angle and the base, making two right triangles with hypotenuse $10$ and an angle of $60^\circ$ at the apex ({{ref:fig:c-iso}}). Half the base is $10\sin60^\circ=5\sqrt3$, so the base is $10\sqrt3$.
+
+{{fig:c-iso}}`
     },
     "ex-alt": {
       kind: "example",
@@ -510,11 +520,13 @@ The altitude was chosen because it is the side the two right triangles share, an
     "ex-lehigh05": {
       kind: "example", slug: "2005-lehigh-math-contest-24",
       title: "Two conditions on the legs give the angle",
-      solution: String.raw`Let the legs be $a<b$. The conditions say $a^2+b^2=64$ and $\frac12ab=8$, that is, $ab=16$. The smallest angle is opposite the shorter leg, so its tangent is $t=\frac ab$, and
+      solution: String.raw`Let the legs be $a<b$ ({{ref:fig:ex-lehigh05}}). The conditions say $a^2+b^2=64$ and $\frac12ab=8$, that is, $ab=16$. The smallest angle is opposite the shorter leg, so its tangent is $t=\frac ab$, and
 $$\begin{gathered}t+\frac1t=\frac{a^2+b^2}{ab}=\frac{64}{16}=4,\\t^2-4t+1=0,\qquad t=2\pm\sqrt3.\end{gathered}$$
 The smallest angle is less than $45^\circ$, so $t<1$ ({{ref:thm-mono}}), and $t=2-\sqrt3$: the smallest angle is $15^\circ$. In the required form, $a+b\sqrt c$ is $2-\sqrt3$.
 
-The two roots are $\tan15^\circ$ and $\tan75^\circ$, the tangents of the two acute angles, which is why their product is $1$.`
+The two roots are $\tan15^\circ$ and $\tan75^\circ$, the tangents of the two acute angles, which is why their product is $1$.
+
+{{fig:ex-lehigh05}}`
     },
     "ex-col13": {
       kind: "example", slug: "2013-columbus-state-tournament-42",
@@ -528,48 +540,60 @@ choice (B). The same problem appears as 2015 Columbus State 44.`
     "p-amc07": {
       kind: "practice", slug: "2007-amc-12b-19",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Taping $\overline{AB}$ to $\overline{DC}$ puts $A$ on $D$ and $B$ on $C$, so the sides $\overline{AD}$ and $\overline{BC}$ close up into the two circles at the ends of the cylinder. Each has circumference $6$, so the radius is $\frac3\pi$. The height of the cylinder is the distance between the lines $AD$ and $BC$, the height of the rhombus on the base $BC$, which is $AB\sin\angle ABC=6\sin\theta$ with $\theta=\angle ABC$ (A2.15.5). So
+      solution: String.raw`Taping $\overline{AB}$ to $\overline{DC}$ puts $A$ on $D$ and $B$ on $C$, so the sides $\overline{AD}$ and $\overline{BC}$ close up into the two circles at the ends of the cylinder ({{ref:fig:p-amc07}}). Each has circumference $6$, so the radius is $\frac3\pi$. The height of the cylinder is the distance between the lines $AD$ and $BC$, the height of the rhombus on the base $BC$, which is $AB\sin\angle ABC=6\sin\theta$ with $\theta=\angle ABC$ (A2.15.5). So
 $$\pi\left(\frac3\pi\right)^2\cdot6\sin\theta=\frac{54\sin\theta}{\pi}=6,\qquad\sin\theta=\frac\pi9,$$
 choice (A).
 
-This assumes $\angle ABC$ is acute, as it is in the rhombus drawn with $\overline{AB}$ and $\overline{DC}$ to be taped. If it were obtuse, the height would use the acute angle $\angle BAD=180^\circ-\angle ABC$, and Chapter A2.16 shows that the two angles have the same sine, so the answer is the same.`
+This assumes $\angle ABC$ is acute, as it is in the rhombus drawn with $\overline{AB}$ and $\overline{DC}$ to be taped. If it were obtuse, the height would use the acute angle $\angle BAD=180^\circ-\angle ABC$, and Chapter A2.16 shows that the two angles have the same sine, so the answer is the same.
+
+{{fig:p-amc07}}`
     },
     "p-ahsme73": {
       kind: "practice", slug: "1973-ahsme-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the sector have center $O$ and arc from $A$ to $B$. The circumscribed circle passes through $O$, $A$ and $B$; by symmetry its center $K$ lies on the bisector of $\angle AOB$. $K$ is equidistant from $O$ and $A$, so it lies on the perpendicular bisector of $OA$, whose foot $M$ has $OM=3$. In the right triangle $OMK$ the angle at $O$ is $\frac\theta2$, so $OK=\dfrac{OM}{\cos\frac\theta2}=3\sec\frac\theta2$: choice (D).
+      solution: String.raw`Let the sector have center $O$ and arc from $A$ to $B$ ({{ref:fig:p-ahsme73}}). The circumscribed circle passes through $O$, $A$ and $B$; by symmetry its center $K$ lies on the bisector of $\angle AOB$. $K$ is equidistant from $O$ and $A$, so it lies on the perpendicular bisector of $OA$, whose foot $M$ has $OM=3$. In the right triangle $OMK$ the angle at $O$ is $\frac\theta2$, so $OK=\dfrac{OM}{\cos\frac\theta2}=3\sec\frac\theta2$: choice (D).
 
-The circle does contain the whole sector. Put $O$ at the origin with the bisector along the $x$-axis, so $K=(R,0)$ with $R=OK$. A point of the arc at the angle $\varphi$ from the bisector is $(6\cos\varphi,6\sin\varphi)$, and its squared distance from $K$ is $36-12R\cos\varphi+R^2$ ({{ref:thm-pyth}}). This grows with $\varphi$, so the points of the arc farthest from $K$ are its ends $A$ and $B$, which lie on the circle.`
+The circle does contain the whole sector. Put $O$ at the origin with the bisector along the $x$-axis, so $K=(R,0)$ with $R=OK$. A point of the arc at the angle $\varphi$ from the bisector is $(6\cos\varphi,6\sin\varphi)$, and its squared distance from $K$ is $36-12R\cos\varphi+R^2$ ({{ref:thm-pyth}}). This grows with $\varphi$, so the points of the arc farthest from $K$ are its ends $A$ and $B$, which lie on the circle.
+
+{{fig:p-ahsme73}}`
     },
     "pp-trap": {
       kind: "practice",
       problem: String.raw`An isosceles trapezoid $ABCD$ has $AB\parallel CD$, $AB>CD$, legs $AD=BC=6$ and base angles $\angle A=\angle B=60^\circ$, and its diagonal $BD$ is perpendicular to the leg $AD$. Find the area of the trapezoid.`,
       answer: "27sqrt(3)", prompt: "Enter the exact value.",
-      solution: String.raw`The triangle $ABD$ has a right angle at $D$ and the angle $60^\circ$ at $A$, so $AB=\dfrac{AD}{\cos60^\circ}=12$. The height of the trapezoid is $AD\sin60^\circ=3\sqrt3$, and each leg reaches $AD\cos60^\circ=3$ along $AB$ beyond the short base, so $CD=12-2\cdot3=6$. The area is $\frac{12+6}2\cdot3\sqrt3=27\sqrt3$.`
+      solution: String.raw`The triangle $ABD$ has a right angle at $D$ and the angle $60^\circ$ at $A$, so $AB=\dfrac{AD}{\cos60^\circ}=12$ ({{ref:fig:pp-trap}}). The height of the trapezoid is $AD\sin60^\circ=3\sqrt3$, and each leg reaches $AD\cos60^\circ=3$ along $AB$ beyond the short base, so $CD=12-2\cdot3=6$. The area is $\frac{12+6}2\cdot3\sqrt3=27\sqrt3$.
+
+{{fig:pp-trap}}`
     },
     "pp-bis": {
       kind: "practice",
       problem: String.raw`In triangle $ABC$ the angle at $C$ is right and $AC=3$. The bisector of $\angle A$ meets $BC$ at $D$, and $CD=1$. Find $\tan A$.`,
       hints: [String.raw`Which right triangle contains the angle $\frac A2$? What else do you know about $\tan\frac A2$ in triangle $ABC$?`],
       answer: "3/4", prompt: "Enter the exact value.",
-      solution: String.raw`In the right triangle $ACD$, $\tan\frac A2=\frac{CD}{AC}=\frac13$. By {{ref:thm-half}} in triangle $ABC$, $\tan\frac A2=\dfrac{BC}{AC+AB}$. Write $BC=a$, so $AB=\sqrt{9+a^2}$:
+      solution: String.raw`In the right triangle $ACD$, $\tan\frac A2=\frac{CD}{AC}=\frac13$ ({{ref:fig:pp-bis}}). By {{ref:thm-half}} in triangle $ABC$, $\tan\frac A2=\dfrac{BC}{AC+AB}$. Write $BC=a$, so $AB=\sqrt{9+a^2}$:
 $$\frac a{3+\sqrt{9+a^2}}=\frac13,\qquad3a-3=\sqrt{9+a^2}.$$
 Squaring, $9a^2-18a+9=9+a^2$, so $8a^2=18a$ and $a=\frac94$ (and $3a-3=\frac{15}4>0$, so the squaring added nothing). Then $\tan A=\frac{BC}{AC}=\frac34$.
 
-The angle bisector theorem (G1.3.4) gives the same: $\frac{BD}{DC}=\frac{AB}{AC}$, so $AB=3\left(a-1\right)$, and $9\left(a-1\right)^2=9+a^2$ again.`
+The angle bisector theorem (G1.3.4) gives the same: $\frac{BD}{DC}=\frac{AB}{AC}$, so $AB=3\left(a-1\right)$, and $9\left(a-1\right)^2=9+a^2$ again.
+
+{{fig:pp-bis}}`
     },
     "c-dep": {
       kind: "checkpoint",
       q: String.raw`From the top of a tower $30$ m tall, the angle of depression of a car on the level ground is $30^\circ$. How far is the car from the foot of the tower?`,
       answer: "30sqrt(3)",
-      solution: String.raw`The angle of elevation from the car to the top is also $30^\circ$. In the right triangle with the tower as the side opposite that angle, the distance is $30\cot30^\circ=30\sqrt3$ m.`
+      solution: String.raw`The angle of elevation from the car to the top is also $30^\circ$ ({{ref:fig:c-dep}}). In the right triangle with the tower as the side opposite that angle, the distance is $30\cot30^\circ=30\sqrt3$ m.
+
+{{fig:c-dep}}`
     },
     "ex-umd06": {
       kind: "example", slug: "2006-umd-hsmc-part-i-10",
       title: "Choose the ratio that contains the two lengths",
-      solution: String.raw`The friends, the foot of the tree and Pooh form a right triangle with the right angle at the foot. The angle $15^\circ$ is at the friends; $H$ is the side opposite it and the $200$ feet is the side adjacent to it. The ratio of opposite to adjacent is the tangent, so $H=200\tan15^\circ$: Eeyore, choice (C).
+      solution: String.raw`The friends, the foot of the tree and Pooh form a right triangle with the right angle at the foot ({{ref:fig:ex-umd06}}). The angle $15^\circ$ is at the friends; $H$ is the side opposite it and the $200$ feet is the side adjacent to it. The ratio of opposite to adjacent is the tangent, so $H=200\tan15^\circ$: Eeyore, choice (C).
 
-Rabbit's and Kanga's formulas treat $200$ as the hypotenuse. The others are wrong too, though Piglet's comes close: $100\tan30^\circ=\frac{100}{\sqrt3}\approx57.7$, while $200\tan15^\circ=200\left(2-\sqrt3\right)\approx53.6$.`
+Rabbit's and Kanga's formulas treat $200$ as the hypotenuse. The others are wrong too, though Piglet's comes close: $100\tan30^\circ=\frac{100}{\sqrt3}\approx57.7$, while $200\tan15^\circ=200\left(2-\sqrt3\right)\approx53.6$.
+
+{{fig:ex-umd06}}`
     },
     "ex-two": {
       kind: "example",
@@ -577,26 +601,34 @@ Rabbit's and Kanga's formulas treat $200$ as the hypotenuse. The others are wron
       title: "Two sightings",
       solution: String.raw`By {{ref:thm-two}} with $d=100$, $\alpha=30^\circ$ and $\beta=60^\circ$,
 $$\begin{aligned}h&=\frac{100}{\cot30^\circ-\cot60^\circ}=\frac{100}{\sqrt3-\frac{\sqrt3}3}\\&=\frac{100\cdot3}{2\sqrt3}=50\sqrt3\text{ m}.\end{aligned}$$
-There is also a shortcut here. The angle at the top in the triangle formed by the two observation points and the top is $60^\circ-30^\circ=30^\circ$ (exterior angle), so that triangle is isosceles and the second line of sight has length $100$. Then $h=100\sin60^\circ=50\sqrt3$.`
+There is also a shortcut here ({{ref:fig:ex-two}}). The angle at the top in the triangle formed by the two observation points and the top is $60^\circ-30^\circ=30^\circ$ (exterior angle), so that triangle is isosceles and the second line of sight has length $100$. Then $h=100\sin60^\circ=50\sqrt3$.
+
+{{fig:ex-two}}`
     },
     "p-lehigh18": {
       kind: "practice", slug: "2018-lehigh-math-contest-10",
       answer: "10(sqrt(3)+1)", prompt: "Enter the exact value.",
-      solution: String.raw`By {{ref:thm-two}}, $h=\dfrac{20}{\cot30^\circ-\cot45^\circ}=\dfrac{20}{\sqrt3-1}=10\left(\sqrt3+1\right)$ feet.`
+      solution: String.raw`By {{ref:thm-two}}, $h=\dfrac{20}{\cot30^\circ-\cot45^\circ}=\dfrac{20}{\sqrt3-1}=10\left(\sqrt3+1\right)$ feet ({{ref:fig:p-lehigh18}}).
+
+{{fig:p-lehigh18}}`
     },
     "pp-cliff": {
       kind: "practice",
       problem: String.raw`From the top of a vertical cliff $60$ m above the sea, the angles of depression of two buoys due east of the cliff are $45^\circ$ and $30^\circ$. How far apart are the buoys?`,
       answer: "60sqrt(3)-60", prompt: "Enter the exact value.",
-      solution: String.raw`The angles of elevation from the buoys to the top are $45^\circ$ and $30^\circ$, so the buoys are $60\cot45^\circ=60$ m and $60\cot30^\circ=60\sqrt3$ m from the foot of the cliff. They are on the same side, so they are $60\sqrt3-60=60\left(\sqrt3-1\right)\approx43.9$ m apart.`
+      solution: String.raw`The angles of elevation from the buoys to the top are $45^\circ$ and $30^\circ$, so the buoys are $60\cot45^\circ=60$ m and $60\cot30^\circ=60\sqrt3$ m from the foot of the cliff ({{ref:fig:pp-cliff}}). They are on the same side, so they are $60\sqrt3-60=60\left(\sqrt3-1\right)\approx43.9$ m apart.
+
+{{fig:pp-cliff}}`
     },
     "pp-cloud": {
       kind: "practice",
       problem: String.raw`From a point $20$ m above a still lake, the angle of elevation of a cloud is $30^\circ$ and the angle of depression of the cloud's reflection in the lake is $60^\circ$. How high is the cloud above the lake?`,
       answer: "40", prompt: "Enter the height in meters.",
-      solution: String.raw`Let the cloud be $H$ m above the lake and $d$ m away horizontally. The reflection is $H$ m below the surface, the same horizontal distance away. From the observer, the cloud is $H-20$ above eye level and the reflection $H+20$ below it, so
+      solution: String.raw`Let the cloud be $H$ m above the lake and $d$ m away horizontally ({{ref:fig:pp-cloud}}). The reflection is $H$ m below the surface, the same horizontal distance away. From the observer, the cloud is $H-20$ above eye level and the reflection $H+20$ below it, so
 $$\tan30^\circ=\frac{H-20}d,\qquad\tan60^\circ=\frac{H+20}d.$$
-Dividing, $\frac{H+20}{H-20}=\frac{\sqrt3}{1/\sqrt3}=3$, so $H+20=3H-60$ and $H=40$.`
+Dividing, $\frac{H+20}{H-20}=\frac{\sqrt3}{1/\sqrt3}=3$, so $H+20=3H-60$ and $H=40$.
+
+{{fig:pp-cloud}}`
     },
     "r-ahsme87": {
       kind: "practice", slug: "1987-ahsme-20",
@@ -606,22 +638,28 @@ Dividing, $\frac{H+20}{H-20}=\frac{\sqrt3}{1/\sqrt3}=3$, so $H+20=3H-60$ and $H=
     "r-amc25": {
       kind: "practice", slug: "2025-amc-12b-16",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2025$ minutes is $33$ hours $45$ minutes, so the clock shows $9{:}45$. The minute hand points at the $9$, $270^\circ$ clockwise from $12$. The hour hand has moved three quarters of the way from $9$ to $10$, to $270^\circ+22.5^\circ$. The angle between them is $22.5^\circ$.
+      solution: String.raw`$2025$ minutes is $33$ hours $45$ minutes, so the clock shows $9{:}45$ ({{ref:fig:r-amc25}}). The minute hand points at the $9$, $270^\circ$ clockwise from $12$. The hour hand has moved three quarters of the way from $9$ to $10$, to $270^\circ+22.5^\circ$. The angle between them is $22.5^\circ$.
 
-Halve $45^\circ$ ({{ref:thm-half}}): $\tan22.5^\circ=\dfrac{1}{1+\sqrt2}=\sqrt2-1$, choice (B).`
+Halve $45^\circ$ ({{ref:thm-half}}): $\tan22.5^\circ=\dfrac{1}{1+\sqrt2}=\sqrt2-1$, choice (B).
+
+{{fig:r-amc25}}`
     },
     "r-iso": {
       kind: "practice",
       problem: String.raw`An isosceles triangle has base $2$ and apex angle $30^\circ$. Find its area.`,
       answer: "2+sqrt(3)", prompt: "Enter the exact value.",
-      solution: String.raw`The altitude from the apex bisects the base and the apex angle, giving right triangles with the leg $1$ opposite an angle of $15^\circ$. The altitude is the adjacent leg: $1\cdot\cot15^\circ=2+\sqrt3$ (A2.15.2). The area is $\frac12\cdot2\cdot\left(2+\sqrt3\right)=2+\sqrt3$.`
+      solution: String.raw`The altitude from the apex bisects the base and the apex angle, giving right triangles with the leg $1$ opposite an angle of $15^\circ$ ({{ref:fig:r-iso}}). The altitude is the adjacent leg: $1\cdot\cot15^\circ=2+\sqrt3$ (A2.15.2). The area is $\frac12\cdot2\cdot\left(2+\sqrt3\right)=2+\sqrt3$.
+
+{{fig:r-iso}}`
     },
     "r-dodec": {
       kind: "practice",
       problem: String.raw`A regular $12$-gon is inscribed in a circle of radius $1$. Find its side length.`,
       hints: [String.raw`What triangle do the center and two adjacent vertices form, and what is its angle at the center?`],
       answer: "(sqrt(6)-sqrt(2))/2", prompt: "Enter the exact value.",
-      solution: String.raw`Two adjacent vertices and the center form an isosceles triangle with legs $1$ and apex angle $\frac{360^\circ}{12}=30^\circ$. Its base is $2\sin15^\circ=2\cdot\frac{\sqrt6-\sqrt2}4=\frac{\sqrt6-\sqrt2}2\approx0.518$ (A2.15.5).`
+      solution: String.raw`Two adjacent vertices and the center form an isosceles triangle with legs $1$ and apex angle $\frac{360^\circ}{12}=30^\circ$ ({{ref:fig:r-dodec}}). Its base is $2\sin15^\circ=2\cdot\frac{\sqrt6-\sqrt2}4=\frac{\sqrt6-\sqrt2}2\approx0.518$ (A2.15.5).
+
+{{fig:r-dodec}}`
     },
     "r-diff": {
       kind: "practice",
@@ -635,19 +673,25 @@ taking the positive root since both are positive. Adding and subtracting, $\sin\
       kind: "practice",
       problem: String.raw`A flagpole $10$ m tall stands on top of a building. From a point on the level ground, the angle of elevation of the bottom of the pole is $45^\circ$ and of the top of the pole is $60^\circ$. Find the height of the building.`,
       answer: "5(sqrt(3)+1)", prompt: "Enter the exact value.",
-      solution: String.raw`Let the building have height $h$ and the point be $d$ from its foot. The two lines of sight make right triangles with the common adjacent leg $d$: $h=d\tan45^\circ=d$ and $h+10=d\tan60^\circ=h\sqrt3$. So $h\left(\sqrt3-1\right)=10$ and $h=\frac{10}{\sqrt3-1}=5\left(\sqrt3+1\right)\approx13.7$ m.`
+      solution: String.raw`Let the building have height $h$ and the point be $d$ from its foot ({{ref:fig:r-flag}}). The two lines of sight make right triangles with the common adjacent leg $d$: $h=d\tan45^\circ=d$ and $h+10=d\tan60^\circ=h\sqrt3$. So $h\left(\sqrt3-1\right)=10$ and $h=\frac{10}{\sqrt3-1}=5\left(\sqrt3+1\right)\approx13.7$ m.
+
+{{fig:r-flag}}`
     },
     "r-build": {
       kind: "practice",
       problem: String.raw`Two buildings stand on level ground. From the top of the first, which is $20$ m tall, the angle of elevation of the top of the second is $30^\circ$ and the angle of depression of its foot is $45^\circ$. Find the height of the second building.`,
       answer: "20+20sqrt(3)/3", prompt: "Enter the exact value.",
-      solution: String.raw`Draw the horizontal line through the observer. It meets the second building at a point $20$ m above the ground. The depression of $45^\circ$ to the foot gives the horizontal distance $20\cot45^\circ=20$. The elevation of $30^\circ$ to the top gives the part above the horizontal line: $20\tan30^\circ=\frac{20\sqrt3}3$. The height is $20+\frac{20\sqrt3}3\approx31.5$ m.`
+      solution: String.raw`Draw the horizontal line through the observer ({{ref:fig:r-build}}). It meets the second building at a point $20$ m above the ground. The depression of $45^\circ$ to the foot gives the horizontal distance $20\cot45^\circ=20$. The elevation of $30^\circ$ to the top gives the part above the horizontal line: $20\tan30^\circ=\frac{20\sqrt3}3$. The height is $20+\frac{20\sqrt3}3\approx31.5$ m.
+
+{{fig:r-build}}`
     },
     "r-alt": {
       kind: "practice",
       problem: String.raw`In triangle $ABC$, $AB=6$, $\angle B=60^\circ$ and $\angle C=45^\circ$. Find $AC$.`,
       answer: "3sqrt(6)", prompt: "Enter the exact value.",
-      solution: String.raw`Drop the altitude $AD$ to $BC$; both base angles are acute, so $D$ is between $B$ and $C$. In the right triangle $ABD$, $AD=6\sin60^\circ=3\sqrt3$. In the right triangle $ACD$, $AC=\dfrac{AD}{\sin45^\circ}=3\sqrt3\cdot\sqrt2=3\sqrt6$.`
+      solution: String.raw`Drop the altitude $AD$ to $BC$; both base angles are acute, so $D$ is between $B$ and $C$ ({{ref:fig:r-alt}}). In the right triangle $ABD$, $AD=6\sin60^\circ=3\sqrt3$. In the right triangle $ACD$, $AC=\dfrac{AD}{\sin45^\circ}=3\sqrt3\cdot\sqrt2=3\sqrt6$.
+
+{{fig:r-alt}}`
     },
     "r-min": {
       kind: "practice",
@@ -660,9 +704,11 @@ taking the positive root since both are positive. Adding and subtracting, $\sin\
       kind: "practice",
       problem: String.raw`A right triangle has hypotenuse $10$ and an acute angle of $15^\circ$. Find its area.`,
       answer: "25/2", prompt: "Enter the exact value.",
-      solution: String.raw`The legs are $10\sin15^\circ$ and $10\cos15^\circ$, so the area is $50\sin15^\circ\cos15^\circ=50\cdot\frac14=\frac{25}2$, using the product found in Section A2.15.2.
+      solution: String.raw`The legs are $10\sin15^\circ$ and $10\cos15^\circ$, so the area is $50\sin15^\circ\cos15^\circ=50\cdot\frac14=\frac{25}2$, using the product found in Section A2.15.2 ({{ref:fig:r-area15}}).
 
-Another way: the altitude to the hypotenuse is $10\sin15^\circ\cos15^\circ=\frac52$, and $\frac12\cdot10\cdot\frac52=\frac{25}2$.`
+Another way: the altitude to the hypotenuse is $10\sin15^\circ\cos15^\circ=\frac52$, and $\frac12\cdot10\cdot\frac52=\frac{25}2$.
+
+{{fig:r-area15}}`
     },
     "r-col26": {
       kind: "practice", slug: "2013-columbus-state-tournament-26",
@@ -711,21 +757,25 @@ by {{ref:thm-pyth}}, and $L=\dfrac{QC}{\sin\theta}=3\sec^2\theta\csc\theta$: cho
       kind: "practice", slug: "1994-aime-10",
       hints: [String.raw`The angle $B$ lies in two right triangles, $BDC$ and $BCA$. What does that say about $BC^2$?`, String.raw`What must $AB$ look like for $BC^2$ to be a square? What does the third side then require?`],
       answer: "450", prompt: "Enter the integer.",
-      solution: String.raw`__Two right triangles.__ The angle $B$ is in the right triangles $BDC$ and $BCA$, so $\cos B=\dfrac{BD}{BC}=\dfrac{BC}{AB}$. Hence $BC^2=BD\cdot AB=29^3\cdot AB$.
+      solution: String.raw`__Two right triangles.__ The angle $B$ is in the right triangles $BDC$ and $BCA$, so $\cos B=\dfrac{BD}{BC}=\dfrac{BC}{AB}$ ({{ref:fig:ch-aime94}}). Hence $BC^2=BD\cdot AB=29^3\cdot AB$.
 
 __Integrality.__ $29^3\cdot AB$ is a square, so $29\cdot AB$ is a square, and $AB=29k^2$ for a positive integer $k$. Then $BC=29^2k$ and $\cos B=\dfrac{BC}{AB}=\dfrac{29}k$.
 
-__The third side.__ $AC^2=AB^2-BC^2=29^2k^2\left(k^2-29^2\right)$, so $k^2-29^2$ is the square of the rational number $\frac{AC}{29k}$, hence the square of an integer $j$. Then $(k-j)(k+j)=29^2$ with $0<k-j<k+j$ (since $j>0$), so $k-j=1$ and $k+j=841$: $k=421$. So $\cos B=\frac{29}{421}$, in lowest terms since $421$ is not a multiple of $29$, and $m+n=450$.`
+__The third side.__ $AC^2=AB^2-BC^2=29^2k^2\left(k^2-29^2\right)$, so $k^2-29^2$ is the square of the rational number $\frac{AC}{29k}$, hence the square of an integer $j$. Then $(k-j)(k+j)=29^2$ with $0<k-j<k+j$ (since $j>0$), so $k-j=1$ and $k+j=841$: $k=421$. So $\cos B=\frac{29}{421}$, in lowest terms since $421$ is not a multiple of $29$, and $m+n=450$.
+
+{{fig:ch-aime94}}`
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-12",
       hints: [String.raw`In which triangle is $\overline{CE}$ a special line, and what ratio does that give?`, String.raw`The angle $DCB$ is $60^\circ$. Which right triangle with a vertex at $D$ contains the angle $B$?`],
       answer: "18", prompt: "Enter the integer.",
-      solution: String.raw`__A ratio.__ The trisectors make $\angle DCE=\angle ECB=30^\circ$, so $\overline{CE}$ bisects $\angle DCB$ in triangle $DCB$. By the angle bisector theorem (G1.3.4), $\frac{CD}{CB}=\frac{DE}{EB}=\frac8{15}$. Scale so that $CB=15$ and $CD=8$.
+      solution: String.raw`__A ratio.__ The trisectors make $\angle DCE=\angle ECB=30^\circ$, so $\overline{CE}$ bisects $\angle DCB$ in triangle $DCB$ ({{ref:fig:ch-aime12}}). By the angle bisector theorem (G1.3.4), $\frac{CD}{CB}=\frac{DE}{EB}=\frac8{15}$. Scale so that $CB=15$ and $CD=8$.
 
 __A right triangle.__ Drop the perpendicular $DF$ to $CB$. Since $\angle DCB=60^\circ$, $CF=8\cos60^\circ=4$ and $DF=8\sin60^\circ=4\sqrt3$. The point $D$ is on $AB$, so in the right triangle $DFB$, with the angle $B$,
 $$\tan B=\frac{DF}{FB}=\frac{4\sqrt3}{15-4}=\frac{4\sqrt3}{11}.$$
-So $m+n+p=4+11+3=18$.`
+So $m+n+p=4+11+3=18$.
+
+{{fig:ch-aime12}}`
     },
     "ch-75": {
       kind: "practice",

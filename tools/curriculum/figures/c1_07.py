@@ -72,4 +72,14 @@ for i in range(5):
 f.poly([(0, 2), (2, 2), (2, 4), (0, 4)], "ff"); f.poly([(2, 0), (4, 0), (4, 2), (2, 2)], "ff")
 f.seg((2, 0), (2, 4), "key"); f.seg((0, 2), (4, 2), "key")
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+P = {"O": O, "A": (3, 0), "B": mul(deg(120), 4), "C": mul(deg(240), 5)}
+keep(draw("d-13", "Three segments OA, OB, OC from O with angles of 120 degrees between them, and triangle ABC around them", "The case $OA=3$, $OB=4$, $OC=5$. The triangle $ABC$ consists of three triangles at $O$.", P, given="ABCA", key="OA OB OC", ang="O:AB=120°; O:BC; O:CA=120°", lens="OA=3; OB=4; OC=5", at={"O": 180}, rad=18, width=430))
+# ---- end of the figure pass ----
 done()

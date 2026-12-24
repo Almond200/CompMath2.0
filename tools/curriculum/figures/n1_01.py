@@ -83,4 +83,24 @@ for k, c in enumerate(C, 1):
     if c % 2: f.poly([ray((k, 0), 10 * j, .42) for j in range(36)], "ff")
     f.circle((k, 0), .42, "key" if c % 2 else "given"); put(f, (k, 0), str(k), 12); put(f, (k, -1.1), str(c))
 put(f, (-.7, -1.1), "flips"); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+V = [(x, y) for x in range(-5, 6) for y in range(-5, 6) if x * x + y * y == 25]; assert len(V) == 12
+keep(draw("ch-22c", "The circle with radius 5 around the origin and the 12 lattice points on it, such as (3,4), (4,3) and (5,0)", "The $12$ points after the first hop. The largest value of $x+y$ is $7$.", {f"~{i}": p for i, p in enumerate(V)}, circ=[(O, 5, "aux")], key=" ".join(f"o-~{V.index(q)}" for q in ()), names={f"~{i}": "" for i in range(12)}, axes=(-6, 6.6, -6, 6.6), tags=[((3, 4), "(3, 4)", 45), ((4, 3), "(4, 3)", 20)]))
+# ---- end of the figure pass ----
 done()

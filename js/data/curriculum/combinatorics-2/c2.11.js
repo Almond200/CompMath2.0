@@ -652,7 +652,9 @@ __Total.__ $2(15+70)=170$: (B).`
     "p-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-advanced-topics-8",
       answer: "4", prompt: "Enter the number of graphs.",
-      solution: String.raw`Pass to the complement: each vertex is joined to $6$ of the other $8$, so in the complement each vertex has degree $2$. Two graphs are isomorphic exactly when their complements are, so we count $2$-regular graphs on $9$ vertices up to isomorphism. A $2$-regular graph is a set of disjoint cycles (walk from any vertex; with every degree $2$ the walk closes up), each of length at least $3$, and two of them are isomorphic exactly when they have the same cycle lengths. The lengths are a partition of $9$ into parts at least $3$: $9$, $6+3$, $5+4$, $3+3+3$. There are $4$.`
+      solution: String.raw`Pass to the complement: each vertex is joined to $6$ of the other $8$, so in the complement each vertex has degree $2$ ({{ref:fig:p-hmmt00}}). Two graphs are isomorphic exactly when their complements are, so we count $2$-regular graphs on $9$ vertices up to isomorphism. A $2$-regular graph is a set of disjoint cycles (walk from any vertex; with every degree $2$ the walk closes up), each of length at least $3$, and two of them are isomorphic exactly when they have the same cycle lengths. The lengths are a partition of $9$ into parts at least $3$: $9$, $6+3$, $5+4$, $3+3+3$. There are $4$.
+
+{{fig:p-hmmt00}}`
     },
     "c-dist": {
       kind: "checkpoint",
@@ -692,16 +694,20 @@ The total is $4+12=16$: (D).`
     "p-hmmt22": {
       kind: "practice", slug: "2022-hmmt-november-general-5",
       answer: "257", prompt: "Enter the number of ways.",
-      solution: String.raw`Pair each room with the room opposite it: $10$ with $20$, $11$ with $1$, and so on, giving ten pairs that we place in order $0,1,\dots,9$ around the circle (pair $j$ is $\{10+j,j\}$, pair $0$ being $\{10,20\}$). A clockwise step moves to the next pair, and a move across the center stays in the same pair.
+      solution: String.raw`Pair each room with the room opposite it: $10$ with $20$, $11$ with $1$, and so on, giving ten pairs that we place in order $0,1,\dots,9$ around the circle (pair $j$ is $\{10+j,j\}$, pair $0$ being $\{10,20\}$) ({{ref:fig:p-hmmt22}}). A clockwise step moves to the next pair, and a move across the center stays in the same pair.
 
 One route goes straight across, from $10$ to $20$. Any other route starts with the step to $11$ and must come back to pair $0$, which it can reach only by a clockwise step from pair $9$. It passes the pairs $1,2,\dots,9$ in order, crossing within each pair or not: it cannot go around a second time, because the only way back into pair $0$ that avoids $10$ is to arrive at $20$, which ends the route. Going clockwise from $19$ leads to $20$, and from $9$ leads back to $10$, which is forbidden. So the route must be in room $19$ at pair $9$: it started on the side of $10,11,\dots,19$ and must cross an even number of times among the $9$ pairs. That is $2^8=256$ choices.
 
-The total is $1+256=257$.`
+The total is $1+256=257$.
+
+{{fig:p-hmmt22}}`
     },
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-17",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The cube has $8$ vertices. Before it reaches a vertex a second time, the fly arrives only at new vertices, at most $7$ of them, and then makes one more move: at most $8$ edges, $24$ inches. A Hamilton cycle ({{ref:def-ham}}) attains this: with vertices labeled by three bits, $000,001,011,010,110,111,101,100$ and back to $000$. So the answer is $24$ inches: (A).`
+      solution: String.raw`The cube has $8$ vertices ({{ref:fig:p-ahsme57}}). Before it reaches a vertex a second time, the fly arrives only at new vertices, at most $7$ of them, and then makes one more move: at most $8$ edges, $24$ inches. A Hamilton cycle ({{ref:def-ham}}) attains this: with vertices labeled by three bits, $000,001,011,010,110,111,101,100$ and back to $000$. So the answer is $24$ inches: (A).
+
+{{fig:p-ahsme57}}`
     },
     "c-forest": {
       kind: "checkpoint",
@@ -880,7 +886,9 @@ Some vertex has degree at most the average, which is less than $6$, so at most $
       kind: "checkpoint",
       q: String.raw`How many closed walks of length $3$ start and end at a given vertex of the octahedron?`,
       answer: "8",
-      solution: String.raw`The vertex lies on $4$ triangular faces, and every triangle of the octahedron's graph is a face (its vertices are three pairwise adjacent vertices, no two opposite). By {{ref:cor-trace}} the count is $2\cdot4=8$.`
+      solution: String.raw`The vertex lies on $4$ triangular faces, and every triangle of the octahedron's graph is a face (its vertices are three pairwise adjacent vertices, no two opposite) ({{ref:fig:c-octa3}}). By {{ref:cor-trace}} the count is $2\cdot4=8$.
+
+{{fig:c-octa3}}`
     },
     "ex-smt11": {
       kind: "example", slug: "2011-smt-general-9",
@@ -922,15 +930,19 @@ The total is $6+42=48$.`
       kind: "practice",
       problem: String.raw`How many walks of length $4$ go from a vertex of the octahedron to the opposite vertex?`,
       answer: "48", prompt: "Enter the number of walks.",
-      solution: String.raw`Merge by distance from the start $v$: the start, the $4$ vertices at distance $1$ (the "equator"), and the opposite vertex. From the start there are $4$ edges to the equator; from each equator vertex, $1$ to the start, $2$ along the equator and $1$ to the opposite vertex; from the opposite vertex, $4$ to the equator. The counts at (start, equator, opposite) go
+      solution: String.raw`Merge by distance from the start $v$: the start, the $4$ vertices at distance $1$ (the "equator"), and the opposite vertex ({{ref:fig:p-octa}}). From the start there are $4$ edges to the equator; from each equator vertex, $1$ to the start, $2$ along the equator and $1$ to the opposite vertex; from the opposite vertex, $4$ to the equator. The counts at (start, equator, opposite) go
 $$(1,0,0),\ (0,4,0),\ (4,8,4),\ (8,48,8),$$
-and after the fourth step the opposite vertex has $48\cdot1=48$.`
+and after the fourth step the opposite vertex has $48\cdot1=48$.
+
+{{fig:p-octa}}`
     },
     "c-k6": {
       kind: "checkpoint",
       q: String.raw`What is the least number of edges that must be deleted from $K_6$ so that the remaining graph has an Euler circuit?`,
       answer: "3",
-      solution: String.raw`Every vertex of $K_6$ has degree $5$, so each of the $6$ vertices must lose an odd number of edges, and one deleted edge serves two vertices: at least $3$. Deleting a perfect matching of $3$ edges leaves every degree $4$ and the graph connected, so it has an Euler circuit by {{ref:thm-euler}}.`
+      solution: String.raw`Every vertex of $K_6$ has degree $5$, so each of the $6$ vertices must lose an odd number of edges, and one deleted edge serves two vertices: at least $3$ ({{ref:fig:c-k6}}). Deleting a perfect matching of $3$ edges leaves every degree $4$ and the graph connected, so it has an Euler circuit by {{ref:thm-euler}}.
+
+{{fig:c-k6}}`
     },
     "ex-aime98": {
       kind: "example", slug: "1998-aime-15",
@@ -1141,7 +1153,9 @@ The bound is attained for even $n$ by $K_{n/2,n/2}$, which is bipartite and so h
     "r-cheese": {
       kind: "practice", proof: true,
       problem: String.raw`A $3\times3\times3$ cube of cheese is cut into $27$ unit cubes. A mouse starts by eating a corner cube, and each cube it eats next shares a face with the cube it has just eaten. Prove that the mouse cannot eat the center cube last.`,
-      solution: String.raw`Give the unit cubes coordinates $(x,y,z)$ with entries $0,1,2$ and color them by the parity of $x+y+z$. Cubes sharing a face differ by $1$ in one coordinate, so the graph of the cubes is bipartite with this coloring. The even side has $14$ cubes, including the corners, and the odd side $13$, including the center $(1,1,1)$. The mouse's order is a Hamilton path, and by {{ref:lem-hamimb}} a Hamilton path in a bipartite graph whose sides have $14$ and $13$ vertices starts and ends on the larger side. It ends at an even cube, so not at the center. $\square$`
+      solution: String.raw`Give the unit cubes coordinates $(x,y,z)$ with entries $0,1,2$ and color them by the parity of $x+y+z$ ({{ref:fig:r-cheese}}). Cubes sharing a face differ by $1$ in one coordinate, so the graph of the cubes is bipartite with this coloring. The even side has $14$ cubes, including the corners, and the odd side $13$, including the center $(1,1,1)$. The mouse's order is a Hamilton path, and by {{ref:lem-hamimb}} a Hamilton path in a bipartite graph whose sides have $14$ and $13$ vertices starts and ends on the larger side. It ends at an even cube, so not at the center. $\square$
+
+{{fig:r-cheese}}`
     },
     "ch-cmimc19": {
       kind: "practice", slug: "2019-cmimc-combinatorics-and-computer-science-9",

@@ -433,7 +433,9 @@ Without the first move to the middle the plan fails: Jenn could choose a number 
       q: String.raw`Two players take turns placing dominoes on a board. Each domino covers two free neighboring squares, and whoever cannot place one loses. The second player wants to copy each move, turned by $180^\circ$ about the center of the board. On which board does this always work?`,
       choices: [String.raw`$8\times8$`, String.raw`$5\times6$`, String.raw`$1\times6$`, String.raw`On all three`],
       answer: "A",
-      solution: String.raw`The copy fails only if a domino is its own copy, or overlaps it. This happens when the center of the board is the middle of the domino. On the $8\times8$ board the center is a corner of four squares, and no domino has its middle there. On the $5\times6$ and the $1\times6$ board the center is in the middle of the side between two squares. The first player can cover these two squares, and then it is the __first__ player who copies.`
+      solution: String.raw`The copy fails only if a domino is its own copy, or overlaps it ({{ref:fig:c-board}}). This happens when the center of the board is the middle of the domino. On the $8\times8$ board the center is a corner of four squares, and no domino has its middle there. On the $5\times6$ and the $1\times6$ board the center is in the middle of the side between two squares. The first player can cover these two squares, and then it is the __first__ player who copies.
+
+{{fig:c-board}}`
     },
     "g-50": {
       kind: "practice", answer: "1", prompt: "Enter a number.",
@@ -981,7 +983,9 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
     },
     "r-01l": {
       kind: "practice", slug: "2001-lehigh-math-contest-14", answer: "4096", prompt: "Enter a number.",
-      solution: String.raw`The three rows contain all nine numbers. Their product is $2^{0+1+\dots+8}=2^{36}$. So each row has the product $2^{12}=4096$. The exponents form a magic square, so this is possible.`
+      solution: String.raw`The three rows contain all nine numbers ({{ref:fig:r-01l}}). Their product is $2^{0+1+\dots+8}=2^{36}$. So each row has the product $2^{12}=4096$. The exponents form a magic square, so this is possible.
+
+{{fig:r-01l}}`
     },
     "r-87": {
       kind: "practice", slug: "1987-ahsme-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1053,11 +1057,13 @@ The sum is $60+15+20=95$.`
     "ch-25": {
       kind: "practice", slug: "2025-hmmt-november-general-2", answer: "12", prompt: "Enter a number.",
       hints: [String.raw`How large can the sum be for a given $n$? And is it even or odd?`],
-      solution: String.raw`Going around the circle the numbers alternate between even and odd. So $n$ is even, $n=2m$, and there are $m$ odd numbers. So the sum is even exactly if $m$ is even. Since $24$ is even, $m$ is even.
+      solution: String.raw`Going around the circle the numbers alternate between even and odd ({{ref:fig:ch-25}}). So $n$ is even, $n=2m$, and there are $m$ odd numbers. So the sum is even exactly if $m$ is even. Since $24$ is even, $m$ is even.
 
 We begin at a $0$. The number $k$ steps away is at most $k$. So the sum is at most $0+1+2+\dots+m+\dots+2+1=m^2$. So $m^2\ge24$ and $m\ge5$. Since $m$ is even, $m\ge6$.
 
-For $m=6$ it works: the circle $0,1,2,3,4,3,2,1,2,3,2,1$ has the sum $24$. So $n=12$.`
+For $m=6$ it works: the circle $0,1,2,3,4,3,2,1,2,3,2,1$ has the sum $24$. So $n=12$.
+
+{{fig:ch-25}}`
     },
     "ch-12u": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1097,9 +1103,11 @@ $C$ is also connected with $D$ and $E$, and $F$ with $E$ and $G$. The grades $3$
     "ch-04": {
       kind: "practice", slug: "2004-amc-12b-22", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which entry plays the role that the center plays in an ordinary magic square?`],
-      solution: String.raw`We multiply the four lines through the center. As with sums, we get $P^4=P^3\cdot e^3$, so $P=e^3$. The diagonal gives $50\cdot e\cdot2=P=e^3$. So $e=10$ and $P=1000$.
+      solution: String.raw`We multiply the four lines through the center ({{ref:fig:ch-04}}). As with sums, we get $P^4=P^3\cdot e^3$, so $P=e^3$. The diagonal gives $50\cdot e\cdot2=P=e^3$. So $e=10$ and $P=1000$.
 
-The other diagonal gives $cg=100$. From the first row, $bc=20$, and from the first column, $dg=20$. So $c$ and $g$ both divide $20$ and have the product $100$: $g=5$, $10$ or $20$. Then $f=\frac{500}c$ and $h=\frac{500}g$ are integers as well. The sum is $35$, choice (C).`
+The other diagonal gives $cg=100$. From the first row, $bc=20$, and from the first column, $dg=20$. So $c$ and $g$ both divide $20$ and have the product $100$: $g=5$, $10$ or $20$. Then $f=\frac{500}c$ and $h=\frac{500}g$ are integers as well. The sum is $35$, choice (C).
+
+{{fig:ch-04}}`
     },
     "ch-97": {
       kind: "practice", slug: "1997-ahsme-16", answer: "D", prompt: "Enter the letter of your choice.",

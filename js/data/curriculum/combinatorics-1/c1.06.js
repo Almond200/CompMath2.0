@@ -785,11 +785,15 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-13c": {
       kind: "practice", slug: "2013-columbus-state-tournament-34", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We fix the first point. The distance is equal to the radius for the two points $60^\circ$ away. The second point must be outside this arc of $120^\circ$: $\frac{240}{360}=\frac23$, choice (B).`
+      solution: String.raw`We fix the first point ({{ref:fig:d-13c}}). The distance is equal to the radius for the two points $60^\circ$ away. The second point must be outside this arc of $120^\circ$: $\frac{240}{360}=\frac23$, choice (B).
+
+{{fig:d-13c}}`
     },
     "d-96": {
       kind: "practice", slug: "1996-ajhsme-25", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point is closer to the center if its distance from it is less than half of the radius. This circle has $\frac14$ of the area, choice (A).`
+      solution: String.raw`The point is closer to the center if its distance from it is less than half of the radius ({{ref:fig:d-96}}). This circle has $\frac14$ of the area, choice (A).
+
+{{fig:d-96}}`
     },
     "d-20u": {
       kind: "practice", slug: "2020-utah-state-math-contest-senior-13", answer: "E", prompt: "Enter the letter of your choice.",
@@ -797,15 +801,21 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-03": {
       kind: "practice", slug: "2003-amc-10a-12", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The points with $x<y$ form the triangle with the vertices $(0,0)$, $(0,1)$ and $(1,1)$ and the area $\frac12$. The rectangle has the area $4$. So $\frac18$, choice (A).`
+      solution: String.raw`The points with $x<y$ form the triangle with the vertices $(0,0)$, $(0,1)$ and $(1,1)$ and the area $\frac12$ ({{ref:fig:d-03}}). The rectangle has the area $4$. So $\frac18$, choice (A).
+
+{{fig:d-03}}`
     },
     "d-16m": {
       kind: "practice", slug: "2016-mbmt-upper-geometry-6", answer: "pi/4", prompt: "Enter an exact value.",
-      solution: String.raw`The disk contains a lattice point if its center is at most $\frac12$ away from it. In the unit square around each lattice point, with this point in the middle, these centers form a circle with the radius $\frac12$. So the probability is $\frac{\pi}4$.`
+      solution: String.raw`The disk contains a lattice point if its center is at most $\frac12$ away from it ({{ref:fig:d-16m}}). In the unit square around each lattice point, with this point in the middle, these centers form a circle with the radius $\frac12$. So the probability is $\frac{\pi}4$.
+
+{{fig:d-16m}}`
     },
     "d-19m": {
       kind: "practice", slug: "2019-mbmt-lower-counting-5", answer: "3/4", prompt: "Enter a fraction.",
-      solution: String.raw`The diagonals divide the rectangle into four triangles with the same area. The segment crosses no diagonal exactly when both points are in the same triangle. Whatever triangle the first point is in, the second one is in the same with $\frac14$. So the answer is $\frac34$.`
+      solution: String.raw`The diagonals divide the rectangle into four triangles with the same area ({{ref:fig:d-19m}}). The segment crosses no diagonal exactly when both points are in the same triangle. Whatever triangle the first point is in, the second one is in the same with $\frac14$. So the answer is $\frac34$.
+
+{{fig:d-19m}}`
     },
     "d-07c": {
       kind: "practice", slug: "2007-columbus-state-tournament-49", answer: "E", prompt: "Enter the letter of your choice.",
@@ -863,7 +873,9 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-11": {
       kind: "practice", slug: "2011-amc-10a-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A chord with the length $r$ belongs to an arc of $60^\circ$. The chords intersect if one of the starting points lies on the arc of the other chord. So the second starting point must be less than $60^\circ$ before or after the first one: $\frac{120}{360}=\frac13$, choice (D).`
+      solution: String.raw`A chord with the length $r$ belongs to an arc of $60^\circ$ ({{ref:fig:d-11}}). The chords intersect if one of the starting points lies on the arc of the other chord. So the second starting point must be less than $60^\circ$ before or after the first one: $\frac{120}{360}=\frac13$, choice (D).
+
+{{fig:d-11}}`
     },
     "d-07": {
       kind: "practice", slug: "2007-amc-8-25", answer: "B", prompt: "Enter the letter of your choice.",
@@ -871,7 +883,9 @@ Each has the weight $\frac15$: $\frac15\cdot\frac74=\frac7{20}$, choice (E).`
     },
     "d-24": {
       kind: "practice", slug: "2024-amc-10b-14", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$(r^2-25)^2\le49$ with $r^2=x^2+y^2$ means $18\le r^2\le32$. So $T$ is a ring with the area $32\pi-18\pi=14\pi$. $B$ is a square with diagonals $16$ and the area $128$. The distance from the origin to its sides is $\frac8{\sqrt2}=\sqrt{32}$, so the ring lies in $B$. The probability is $\frac{14\pi}{128}=\frac7{64}\pi$, and $m+n=71$, choice (B).`
+      solution: String.raw`$(r^2-25)^2\le49$ with $r^2=x^2+y^2$ means $18\le r^2\le32$ ({{ref:fig:d-24}}). So $T$ is a ring with the area $32\pi-18\pi=14\pi$. $B$ is a square with diagonals $16$ and the area $128$. The distance from the origin to its sides is $\frac8{\sqrt2}=\sqrt{32}$, so the ring lies in $B$. The probability is $\frac{14\pi}{128}=\frac7{64}\pi$, and $m+n=71$, choice (B).
+
+{{fig:d-24}}`
     },
     "d-01": {
       kind: "practice", slug: "2001-amc-12-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -900,11 +914,13 @@ The point $(u,v)$ lies in a rectangle with the sides $30$ and $10$. The border $
     "ex-08": {
       kind: "example", slug: "2008-amc-12b-21",
       title: "From a distance to a band",
-      solution: String.raw`Let the centers be $(a,0)$ and $(b,1)$. Two circles with the radius $1$ intersect if their centers are at most $2$ apart: $(a-b)^2+1\le4$, so $|a-b|\le\sqrt3$.
+      solution: String.raw`Let the centers be $(a,0)$ and $(b,1)$ ({{ref:fig:ex-08}}). Two circles with the radius $1$ intersect if their centers are at most $2$ apart: $(a-b)^2+1\le4$, so $|a-b|\le\sqrt3$.
 
 Both $a$ and $b$ are uniform between $0$ and $2$. By {{ref:thm-meet}} the probability is
 $$1-\left(\frac{2-\sqrt3}2\right)^2=1-\frac{7-4\sqrt3}4=\frac{4\sqrt3-3}4,$$
-choice (E).`
+choice (E).
+
+{{fig:ex-08}}`
     },
     "ex-04": {
       kind: "example", slug: "2004-amc-12a-20",
@@ -956,7 +972,9 @@ Together $\frac38+\frac1{16}=\frac7{16}$, choice (D).`
     },
     "e-14": {
       kind: "practice", slug: "2014-duke-math-meet-individual-6", answer: "1/pi^2", prompt: "Enter an exact value.",
-      solution: String.raw`The distance is at least $\pi-1$ in two right triangles with the legs $1$. Together their area is $1$, and the square has the area $\pi^2$. So $\frac1{\pi^2}$.`
+      solution: String.raw`The distance is at least $\pi-1$ in two right triangles with the legs $1$ ({{ref:fig:e-14}}). Together their area is $1$, and the square has the area $\pi^2$. So $\frac1{\pi^2}$.
+
+{{fig:e-14}}`
     },
     "e-13": {
       kind: "practice", slug: "2013-smt-advanced-3", answer: "3/8", prompt: "Enter a fraction.",
@@ -964,7 +982,9 @@ Together $\frac38+\frac1{16}=\frac7{16}$, choice (D).`
     },
     "e-26": {
       kind: "practice", slug: "2026-amc-12b-14", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If the ends have the $x$-coordinates $a$ and $b$, the midpoint has the $y$-coordinate $\frac{a^2+b^2}2$. So we need $a^2+b^2>4$. In the square with the side $2$ that is everything outside a quarter circle with the radius $2$. The probability is $1-\frac{\pi}4\approx0.2146$, choice (B).`
+      solution: String.raw`If the ends have the $x$-coordinates $a$ and $b$, the midpoint has the $y$-coordinate $\frac{a^2+b^2}2$ ({{ref:fig:e-26}}). So we need $a^2+b^2>4$. In the square with the side $2$ that is everything outside a quarter circle with the radius $2$. The probability is $1-\frac{\pi}4\approx0.2146$, choice (B).
+
+{{fig:e-26}}`
     },
     "e-21": {
       kind: "practice", slug: "2021-pumac-division-b-combinatorics-2", answer: "67", prompt: "Enter a number.",
@@ -976,17 +996,23 @@ With $m=60-n$ this is $(m+10)^2+(m-10)^2=2m^2+200\le3600$, so $m^2\le1700$. The 
     "e-11p": {
       kind: "practice", slug: "2011-pumac-division-a-combinatorics-3", answer: "35", prompt: "Enter a number.",
       hints: [String.raw`If the first point is on the bottom side, on which sides can the second point be?`],
-      solution: String.raw`The second point lies on the same side with $\frac14$, on the opposite side with $\frac14$ and on a neighboring side with $\frac12$. On the same side the distance is never more than $1$. On the opposite side it is always more than $1$, except for one point. On a neighboring side let $x$ and $y$ be the distances from the common corner. We need $x^2+y^2>1$, which has the probability $1-\frac{\pi}4$. So
+      solution: String.raw`The second point lies on the same side with $\frac14$, on the opposite side with $\frac14$ and on a neighboring side with $\frac12$ ({{ref:fig:e-11p}}). On the same side the distance is never more than $1$. On the opposite side it is always more than $1$, except for one point. On a neighboring side let $x$ and $y$ be the distances from the common corner. We need $x^2+y^2>1$, which has the probability $1-\frac{\pi}4$. So
 $$p=\frac14+\frac12\left(1-\frac{\pi}4\right)=\frac34-\frac{\pi}8\approx0.357.$$
-So $\lfloor100p\rfloor=35$.`
+So $\lfloor100p\rfloor=35$.
+
+{{fig:e-11p}}`
     },
     "e-02": {
       kind: "practice", slug: "2002-hmmt-february-geometry-6", answer: "1/64", prompt: "Enter a fraction.",
-      solution: String.raw`The lower left corner $(a,b)$ of the small square is uniform in a square with the side $4$. The point lies in the small square if $3.5\le a\le4$ and $0\le b\le0.5$. So $\left(\frac18\right)^2=\frac1{64}$.`
+      solution: String.raw`The lower left corner $(a,b)$ of the small square is uniform in a square with the side $4$ ({{ref:fig:e-02}}). The point lies in the small square if $3.5\le a\le4$ and $0\le b\le0.5$. So $\left(\frac18\right)^2=\frac1{64}$.
+
+{{fig:e-02}}`
     },
     "e-23": {
       kind: "practice", slug: "2023-amc-10b-19", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Whatever direction she hops in, she only needs her distance $x$ from the side of the square in this direction. It is uniform between $0$ and $6$. The length $y$ of the hop is uniform between $0$ and $1$. She lands outside if $y>x$. That is a triangle with the area $\frac12$ in a rectangle with the area $6$. So $\frac1{12}$, choice (B).`
+      solution: String.raw`Whatever direction she hops in, she only needs her distance $x$ from the side of the square in this direction ({{ref:fig:e-23}}). It is uniform between $0$ and $6$. The length $y$ of the hop is uniform between $0$ and $1$. She lands outside if $y>x$. That is a triangle with the area $\frac12$ in a rectangle with the area $6$. So $\frac1{12}$, choice (B).
+
+{{fig:e-23}}`
     },
     "e-22": {
       kind: "practice", slug: "2022-smt-discrete-3", answer: "131/243", prompt: "Enter a fraction.",
@@ -1147,9 +1173,11 @@ Together $\frac12\cdot\frac12+\frac12\cdot\frac56=\frac23$, choice (C).`
     "ch-16": {
       kind: "practice", slug: "2016-duke-math-meet-individual-5", answer: "3/8", prompt: "Enter a fraction.",
       hints: [String.raw`The borders are two perpendicular bisectors. Where do they meet?`],
-      solution: String.raw`Let $A$ be the vertex with $45^\circ$ and $O$ the center of the circle. The points closer to $A$ than to $B$ and $C$ lie between the perpendicular bisectors of $AB$ and $AC$. Both go through $O$. So the region is a sector.
+      solution: String.raw`Let $A$ be the vertex with $45^\circ$ and $O$ the center of the circle ({{ref:fig:ch-16}}). The points closer to $A$ than to $B$ and $C$ lie between the perpendicular bisectors of $AB$ and $AC$. Both go through $O$. So the region is a sector.
 
-It goes from the middle of the arc $AB$ to the middle of the arc $AC$. The arc $AB$ has twice the angle at $C$ and the arc $AC$ twice the angle at $B$. So the halves of both together have the angle $B+C=135^\circ$. The probability is $\frac{135}{360}=\frac38$.`
+It goes from the middle of the arc $AB$ to the middle of the arc $AC$. The arc $AB$ has twice the angle at $C$ and the arc $AC$ twice the angle at $B$. So the halves of both together have the angle $B+C=135^\circ$. The probability is $\frac{135}{360}=\frac38$.
+
+{{fig:ch-16}}`
     },
     "ch-25a": {
       kind: "practice", slug: "2025-amc-12a-22", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1159,11 +1187,13 @@ It goes from the middle of the arc $AB$ to the middle of the arc $AC$. The arc $
     "ch-24": {
       kind: "practice", slug: "2024-amc-12a-20", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`If $AP$ and $AQ$ are the fractions $x$ and $y$ of the sides, which region of the unit square is good? Between which simple shapes does it lie?`],
-      solution: String.raw`Let $x$ and $y$ be the parts $\frac{AP}{AB}$ and $\frac{AQ}{AC}$. The area of $APQ$ is $xy$ times the area of $ABC$. So we need $xy<\frac12$ in the unit square.
+      solution: String.raw`Let $x$ and $y$ be the parts $\frac{AP}{AB}$ and $\frac{AQ}{AC}$ ({{ref:fig:ch-24}}). The area of $APQ$ is $xy$ times the area of $ABC$. So we need $xy<\frac12$ in the unit square.
 
 The opposite, $xy\ge\frac12$, needs $x\ge\frac12$ and $y\ge\frac12$. So this region lies in a square with the area $\frac14$ and does not fill it. So the probability we look for is more than $\frac34$.
 
-The curve $xy=\frac12$ goes from $\left(\frac12,1\right)$ to $\left(1,\frac12\right)$. It is bent toward the origin, so it lies below the segment between these points. For a check, on the segment $x+y=\frac32$ and $xy=x\left(\frac32-x\right)=\frac12+(1-x)\left(x-\frac12\right)\ge\frac12$. So the region contains the triangle with the area $\frac18$ above the segment, and more. So the probability is less than $\frac78$. That is choice (D).`
+The curve $xy=\frac12$ goes from $\left(\frac12,1\right)$ to $\left(1,\frac12\right)$. It is bent toward the origin, so it lies below the segment between these points. For a check, on the segment $x+y=\frac32$ and $xy=x\left(\frac32-x\right)=\frac12+(1-x)\left(x-\frac12\right)\ge\frac12$. So the region contains the triangle with the area $\frac18$ above the segment, and more. So the probability is less than $\frac78$. That is choice (D).
+
+{{fig:ch-24}}`
     },
     "ch-10": {
       kind: "practice", slug: "2010-amc-12b-18", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1190,11 +1220,13 @@ So $a+b+c=26+1+32=59$, choice (A).`
     "ch-12": {
       kind: "practice", slug: "2012-amc-12a-23", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The square contains the lattice point $(m,n)$ exactly when $v$ lies in a copy of $S$ around this point. Where do two copies overlap?`],
-      solution: String.raw`The diagonal of $S$ has the length $\sqrt{0.04+1.96}=\sqrt2$, so $S$ has the side $1$ and the area $1$. $T(v)$ contains a lattice point if $v$ lies in the copy of $S$ around this point. So it contains two points if $v$ lies in the overlap of two copies.
+      solution: String.raw`The diagonal of $S$ has the length $\sqrt{0.04+1.96}=\sqrt2$, so $S$ has the side $1$ and the area $1$ ({{ref:fig:ch-12}}). $T(v)$ contains a lattice point if $v$ lies in the copy of $S$ around this point. So it contains two points if $v$ lies in the overlap of two copies.
 
 The other two vertices of $S$ are $(0.7,-0.1)$ and $(-0.7,0.1)$. One side goes from $(0.1,0.7)$ to $(0.7,-0.1)$, so it has the direction $(0.6,-0.8)$, and the other sides have this direction or $(0.8,0.6)$. We move a copy by $(1,0)=0.6\cdot(0.6,-0.8)+0.8\cdot(0.8,0.6)$. So it moves by $0.6$ along one side and by $0.8$ along the other one. The overlap is a rectangle with the sides $0.4$ and $0.2$ and the area $0.08$. A move by $(0,1)$ gives $0.08$, too. For $(1,1)$ and $(1,-1)$ one of the parts is $1.4$, so there is no overlap. So no point is in three copies.
 
-In each unit square there is one overlap of each kind for each lattice point. The probability is $0.16$, choice (C).`
+In each unit square there is one overlap of each kind for each lattice point. The probability is $0.16$, choice (C).
+
+{{fig:ch-12}}`
     },
     "ch-21c": {
       kind: "practice", slug: "2021-spring-amc-10b-23", answer: "C", prompt: "Enter the letter of your choice.",

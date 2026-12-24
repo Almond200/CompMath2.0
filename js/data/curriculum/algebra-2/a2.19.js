@@ -527,7 +527,9 @@ If $s=c$, then $\tan\theta=1$ ($\theta=\frac\pi4$ works) and $\tan^2\theta=1$. I
       kind: "checkpoint",
       q: String.raw`Find the acute angle, in degrees, between the lines $y=3x$ and $y=-2x$.`,
       answer: "45",
-      solution: String.raw`By {{ref:thm-lines}}, $\tan\theta=\left|\frac{-2-3}{1+3(-2)}\right|=1$, so $\theta=45^\circ$.`
+      solution: String.raw`By {{ref:thm-lines}}, $\tan\theta=\left|\frac{-2-3}{1+3(-2)}\right|=1$, so $\theta=45^\circ$ ({{ref:fig:c-lines}}).
+
+{{fig:c-lines}}`
     },
     "c-sinC": {
       kind: "checkpoint",
@@ -540,11 +542,13 @@ If $s=c$, then $\tan\theta=1$ ($\theta=\frac\pi4$ works) and $\tan^2\theta=1$. I
       kind: "example",
       problem: String.raw`Find the direction, in $[0,2\pi)$, of the vector $\left(-2,-2\sqrt3\right)$, and the angle between it and the vector $(1,1)$.`,
       title: "The quadrant decides",
-      solution: String.raw`The ratio is $\frac{-2\sqrt3}{-2}=\sqrt3$, and $\arctan\sqrt3=\frac\pi3$. But the vector points into the third quadrant, so its direction is $\frac\pi3+\pi=\frac{4\pi}3$; indeed $\left(-2,-2\sqrt3\right)=4\left(\cos\frac{4\pi}3,\sin\frac{4\pi}3\right)$.
+      solution: String.raw`The ratio is $\frac{-2\sqrt3}{-2}=\sqrt3$, and $\arctan\sqrt3=\frac\pi3$ ({{ref:fig:ex-vector}}). But the vector points into the third quadrant, so its direction is $\frac\pi3+\pi=\frac{4\pi}3$; indeed $\left(-2,-2\sqrt3\right)=4\left(\cos\frac{4\pi}3,\sin\frac{4\pi}3\right)$.
 
 For the angle with $(1,1)$, the dot product is $-2-2\sqrt3$ and the lengths are $4$ and $\sqrt2$, so the cosine of the angle is
 $$\frac{-2-2\sqrt3}{4\sqrt2}=-\frac{\sqrt2+\sqrt6}4=-\cos\frac\pi{12}=\cos\frac{11\pi}{12}$$
-(A2.15.2, A2.16.3), and the angle is $\frac{11\pi}{12}$, or $165^\circ$. The directions $\frac{4\pi}3$ and $\frac\pi4$ differ by $\frac{13\pi}{12}$; the angle between the vectors is the other way round, $2\pi-\frac{13\pi}{12}=\frac{11\pi}{12}$.`
+(A2.15.2, A2.16.3), and the angle is $\frac{11\pi}{12}$, or $165^\circ$. The directions $\frac{4\pi}3$ and $\frac\pi4$ differ by $\frac{13\pi}{12}$; the angle between the vectors is the other way round, $2\pi-\frac{13\pi}{12}=\frac{11\pi}{12}$.
+
+{{fig:ex-vector}}`
     },
     "ex-wheel30": {
       kind: "example",
@@ -569,13 +573,17 @@ $$\tan\theta=\frac{\sin\varphi}{1+\cos\varphi}=\frac{\frac35}{\frac95}=\frac13.$
       kind: "practice",
       problem: String.raw`Find both slopes $m$ for which the line $y=mx$ makes an angle of $45^\circ$ with the line $y=2x$.`,
       answer: "-3,1/3", prompt: "Enter all values, separated by commas.",
-      solution: String.raw`By {{ref:thm-lines}}, $\left|\frac{m-2}{1+2m}\right|=1$. Either $m-2=1+2m$, giving $m=-3$, or $m-2=-1-2m$, giving $m=\frac13$. Check with inclinations: $\arctan2\approx63.4^\circ$ and $\arctan\frac13\approx18.4^\circ$ differ by $45^\circ$, while $\arctan(-3)\approx-71.6^\circ$ differs from $63.4^\circ$ by $135^\circ$, so those lines also meet at $45^\circ$.`
+      solution: String.raw`By {{ref:thm-lines}}, $\left|\frac{m-2}{1+2m}\right|=1$ ({{ref:fig:p-slopes}}). Either $m-2=1+2m$, giving $m=-3$, or $m-2=-1-2m$, giving $m=\frac13$. Check with inclinations: $\arctan2\approx63.4^\circ$ and $\arctan\frac13\approx18.4^\circ$ differ by $45^\circ$, while $\arctan(-3)\approx-71.6^\circ$ differs from $63.4^\circ$ by $135^\circ$, so those lines also meet at $45^\circ$.
+
+{{fig:p-slopes}}`
     },
     "p-ssa": {
       kind: "practice",
       problem: String.raw`In triangle $ABC$, $AB=10$, $BC=6$ and $\angle A=30^\circ$. Find the sum, in degrees, of all possible values of $\angle C$.`,
       answer: "180", prompt: "Enter the sum.",
-      solution: String.raw`By the law of sines (G2.7), $\sin C=\frac{AB\sin A}{BC}=\dfrac{10\cdot\frac12}6=\frac56$. So $C=\arcsin\frac56\approx56.4^\circ$ or $C=180^\circ-\arcsin\frac56\approx123.6^\circ$. Both are possible: with $A=30^\circ$, $A+C$ is below $180^\circ$ in each case, leaving $B\approx93.6^\circ$ or $B\approx26.4^\circ$. This is the ambiguous case (G2.7.6). The two values add to $180^\circ$.`
+      solution: String.raw`By the law of sines (G2.7), $\sin C=\frac{AB\sin A}{BC}=\dfrac{10\cdot\frac12}6=\frac56$ ({{ref:fig:p-ssa}}). So $C=\arcsin\frac56\approx56.4^\circ$ or $C=180^\circ-\arcsin\frac56\approx123.6^\circ$. Both are possible: with $A=30^\circ$, $A+C$ is below $180^\circ$ in each case, leaving $B\approx93.6^\circ$ or $B\approx26.4^\circ$. This is the ambiguous case (G2.7.6). The two values add to $180^\circ$.
+
+{{fig:p-ssa}}`
     },
     "p-tide2": {
       kind: "practice",

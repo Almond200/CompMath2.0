@@ -171,4 +171,12 @@ for k, p in enumerate(K): f.dot(p); put(f, (p[0] + (-.4 if p[0] == 0 else .4), p
 assert math.comb(4, 2) == 6
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+P = {"A": (0, 0), "B": (1.3, 0), "C": (2.5, 0), "D": (4, 0), "E": (.6, 1.5), "F": (2.9, 1.8), "G": (2.1, -1.4)}
+keep(draw("ex-00p", "Four points A, B, C, D on a line and three points E, F, G off it; a triangle with two corners on the line and one corner off it is drawn", "Four of the points are on a line. A triangle has at most two corners there.", P,
+          aux="AD", key="BDEB", at={"B": -120, "D": -60, "A": -100, "C": -90}))
+# ---- end of the figure pass ----
 done()

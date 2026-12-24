@@ -331,7 +331,9 @@ Chapter A3.10 closes the book. It starts from the last point of Section A3.9.3: 
       kind: "checkpoint",
       q: String.raw`The vertices are the roots of $x^5-1$. What is the product of the five distances from $2$ to the vertices?`,
       answer: "31",
-      solution: String.raw`The distance from $2$ to a vertex $z$ is $|2-z|$, and $\prod(x-z)=x^5-1$. At $x=2$ the product is $2^5-1=31$.`
+      solution: String.raw`The distance from $2$ to a vertex $z$ is $|2-z|$, and $\prod(x-z)=x^5-1$ ({{ref:fig:c-open}}). At $x=2$ the product is $2^5-1=31$.
+
+{{fig:c-open}}`
     },
     "c-open2": {
       kind: "checkpoint",
@@ -713,7 +715,9 @@ choice $\boxed{\text{(E)}}$. {{ref:fig:amc17}} shows the six vertices.
       kind: "checkpoint",
       q: String.raw`The circle $|z-2|=1$ is mapped by $w=\frac1z$. What is the radius of the image?`,
       answer: "1/3",
-      solution: String.raw`$|z|^2-4\operatorname{Re}z+3=0$, so $A=1$, $B=-2$, $C=3$, and the image is $3|w|^2-4\operatorname{Re}w+1=0$. Its center is $\frac23$ and its radius is $\frac{\sqrt{4-3}}3=\frac13$. The points $z=1$ and $z=3$ go to $1$ and $\frac13$, the ends of a diameter. The center $2$ goes to $\frac12$, which is not the center of the image.`
+      solution: String.raw`$|z|^2-4\operatorname{Re}z+3=0$, so $A=1$, $B=-2$, $C=3$, and the image is $3|w|^2-4\operatorname{Re}w+1=0$ ({{ref:fig:c-inv}}). Its center is $\frac23$ and its radius is $\frac{\sqrt{4-3}}3=\frac13$. The points $z=1$ and $z=3$ go to $1$ and $\frac13$, the ends of a diameter. The center $2$ goes to $\frac12$, which is not the center of the image.
+
+{{fig:c-inv}}`
     },
     "e-own-image": {
       kind: "example",
@@ -743,7 +747,9 @@ __The missing point.__ $w=0$ satisfies the last equation, but it was excluded wh
       q: String.raw`Which of these circles is sent to a line by $w=\dfrac{z+1}{z-2}$?`,
       choices: [String.raw`$|z|=1$`, String.raw`$|z|=2$`, String.raw`$|z-2|=1$`, String.raw`$|z+1|=2$`],
       answer: "B",
-      solution: String.raw`(B). The image is a line exactly when the circle passes through the pole $z=2$, and only $|z|=2$ does. The tempting (A) passes through $z=-1$, where $w=0$; a zero of the map is an ordinary point. (C) is centered at the pole, and its image is the circle $|w-1|=3$, since $w=1+\frac3{z-2}$.`
+      solution: String.raw`(B) ({{ref:fig:c-line}}). The image is a line exactly when the circle passes through the pole $z=2$, and only $|z|=2$ does. The tempting (A) passes through $z=-1$, where $w=0$; a zero of the map is an ordinary point. (C) is centered at the pole, and its image is the circle $|w-1|=3$, since $w=1+\frac3{z-2}$.
+
+{{fig:c-line}}`
     },
     "e-pumac22": {
       kind: "example",

@@ -157,4 +157,44 @@ polygon(f, [(0, 0), (4, 0), (4, 4), (0, 4)], "given")
 f.seg((0, 2), (4, 2), "given"); f.seg((1, 2), (1, 4), "given"); f.seg((3, 2), (3, 4), "given"); f.seg((1, 3), (3, 3), "given")
 f.seg((2, 0), (2, 4), "key"); put(f, (1, 1), "2 ways", 15); put(f, (3, 1), "2 ways", 15)
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+AB = lambda p, q: {p: ("A", -135), q: ("B", 45)}
+keep(board("c-mult", "A grid with four steps in each direction from A to B, with the points (3,0), (2,1), (1,2), (0,3) marked on a falling diagonal", "After three steps every path is at one of the four marked points.",
+           dict(w=4, h=4, dots={(0, 0): ("(0, 0)", -90), (4, 4): ("(4, 4)", 90), (2, 1): None, (1, 2): None, (3, 0): None, (0, 3): None}, lines=[([(0, 3), (3, 0)], "aux"), (way((0, 0), "ENNEENNE"), "key")]), k=48))
+keep(board("a-02", "A grid with six blocks from west to east and three blocks from south to north, with a route from the lower left to the upper right corner", "Seven avenues and four streets, with one of the shortest paths.",
+           dict(w=6, h=3, dots=AB((0, 0), (6, 3)), lines=[(way((0, 0), "EENEENEEN"), "key")]), k=46))
+D22 = dict(w=4, h=2, grid="aux")
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+T = tilings(4, 2, [(1, 2), (2, 1), (2, 2)]); assert len(T) == 11
+keep(board("c-rec", "The three endings of a board with two rows: an upright domino, two lying dominoes, a two by two square", "The three possible endings at the right.", *[dict(w=4, h=2, grid="aux", dom=d) for d in ([(3, 0, 1, 2)], [(2, 0, 2, 1), (2, 1, 2, 1)], [(2, 0, 2, 2)])], k=26, gap=.9))
+Z = bx(1, 1, 1)
+keep(draw("d-19", "A cube with the corners A and B at the ends of a space diagonal and a path of three edges from A to B", "One of the paths of length $3$ from $A$ to $B$.", Z, given=vis, aux=inv, key="000-100-110-111", names={**{k: "" for k in Z}, "000": "A", "111": "B"}, nodot="", hide="100 010 001 110 101 011", at={"000": -135, "111": 45}))
+keep(draw("c-walk", "A cube with a vertex V and its three neighbors joined to it by thick edges", "The first step goes along one of the three edges at $V$, and the second step goes back.", Z, given=vis, aux=inv, key="000-100 000-001 000-010", names={**{k: "" for k in Z}, "000": "V"}, hide="110 101 011 111", at={"000": -135}))
+P = {c: deg(60 - 60 * i) for i, c in enumerate("ABCDEF")}
+keep(draw("f-23", "A regular hexagon ABCDEF; the food points C and E are ringed in one color, the crocodile points B and D in another", "Food at $C$ and $E$ (blue), crocodiles at $B$ and $D$ (red).", P, given="ABCDEFA", circ=[(P[c], .1, "key") for c in "CE"] + [(P[c], .1, "key2") for c in "BD"]))
+keep(board("g-21", "A grid from (1,1) to (5,5) with the point (3,3) in the middle crossed out; a path goes around it", "A path from $(1,1)$ to $(5,5)$ that avoids $(3,3)$.", dict(w=4, h=4, dots={(0, 0): ("(1, 1)", -90), (4, 4): ("(5, 5)", 90)}, lines=[(way((0, 0), "ENEENNNE"), "key"), ([(1.8, 1.8), (2.2, 2.2)], "key2"), ([(1.8, 2.2), (2.2, 1.8)], "key2")]), k=48))
+keep(board("r-11", "A grid with three steps to the right and four steps up and a path from (0,0) to (3,4)", "One of the paths from $(0,0)$ to $(3,4)$.", dict(w=3, h=4, dots={(0, 0): ("(0, 0)", -90), (3, 4): ("(3, 4)", 90)}, lines=[(way((0, 0), "NENNENE"), "key")]), k=46))
+W5 = [w for w in ("".join("N" * n[i] + "E" * (i < 4) for i in range(5)) for n in __import__("itertools").product((0, 1), repeat=5)) if w.count("N") == 4]; assert len(W5) == 5
+keep(board("r-o1", "The five paths from (0,0) to (4,4) that never go up twice in a row", "The five paths.", *[dict(w=4, h=4, grid="aux", lines=[(way((0, 0), w), "key")]) for w in W5], k=22, gap=1, cols=3))
+keep(board("r-o2", "A board with two rows and seven columns with an upright domino in the fourth column; three columns are left on each side", "An upright domino in the fourth column leaves two boards with three columns.", dict(w=7, h=2, dom=[(3, 0, 1, 2)], tags={(1.5, 0): ("3 ways", -90), (5.5, 0): ("3 ways", -90)}), k=40))
+T = [t for t in tilings(4, 3, [(1, 2), (2, 1)]) if any(x == 1 and a == 2 for x, y, a, b in t)]; assert len(T) == 2 and len(tilings(4, 3, [(1, 2), (2, 1)])) == 11
+keep(board("r-o5", "The two coverings of a board with three rows and four columns in which two dominoes cross the middle line", "The two coverings in which dominoes cross the middle line.", *[dict(w=4, h=3, grid="aux", dom=t) for t in T], k=36))
+R3 = [(x, y) for x in range(-3, 4) for y in range(-3, 4) if abs(x) + abs(y) <= 3 and (x + y) % 2]; assert len(R3) == 16
+keep(draw("r-08", "The points Kermit can reach in exactly 3 hops: 16 points that form a tilted square with 4 points on each side", "With $3$ Joules there are $4^2=16$ places, a tilted square of points.", {f"~{i}": p for i, p in enumerate(R3)}, names={f"~{i}": "" for i in range(16)}, axes=(-4, 4, -4, 4)))
+# ---- end of the figure pass ----
 done()

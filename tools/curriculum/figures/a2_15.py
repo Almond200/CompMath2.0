@@ -148,6 +148,80 @@ keep(square_fig("square-equi", "A unit square ABCD with A at the top left, B at 
 keep(square_fig("square-small", "The unit square ABCD with the equilateral triangle AEF as before, the angles BAE and DAF marked 15 degrees, and a small dashed square in the corner B whose opposite corner P lies on AE",
                 "The equilateral triangle $AEF$, with $\\angle BAE=15^\\circ$, and the small square with corner $B$ (dashed); its opposite corner $P=(s,s)$ lies on $AE$.", True))
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+sn = lambda d: math.sin(math.radians(d)); cs = lambda d: math.cos(math.radians(d)); tn = lambda d: math.tan(math.radians(d))
+P = {"~A": (0, 0), "~C": (4, 0), "~B": (4, 3), "~P": (6.2, 0), "~R": (18.2, 0), "~Q": (18.2, 9)}
+keep(draw("open-ratio", "Two similar right triangles; one with sides 3, 4, 5, the other three times as large with the hypotenuse 15", "The second triangle is $3$ times as large.", P, given="~A-~C-~B-~A ~P-~R-~Q-~P", ang="~A:~C-~B; ~P:~R-~Q", hide=" ".join(P), lens="~C-~B=3; ~A-~C!=4; ~A-~B+=5; ~P-~Q+=15; ~R-~Q=9", width=430))
+def rt(name, title, cap, a, b, la, lb, lc, th="θ", **k):
+    P = {"A": (0, 0), "C": (b, 0), "B": (b, a)}
+    return draw(name, title, cap, P, given="ACBA", right="C:AB", lens=f"CB={la}; AC={lb}; AB+={lc}", ang="A:BC" + (f"={th}" if th else ""), **k)
+keep(rt("c-ratio", "A right triangle with legs 8 and 15 and the hypotenuse 17; the angle opposite 8 is marked", "The smaller angle $\\theta$ is opposite the leg $8$.", 8, 15, 8, 15, 17, names={"A": "", "B": "", "C": ""}, rad=44))
+P = {"C": (0, 0), "A": (math.sqrt(5), 0), "B": (0, 2)}
+keep(draw("ex-ahsme83", "The right triangle with the hypotenuse AB = 3 and the legs BC = 2 and AC = sqrt 5", "The triangle with the hypotenuse $3$.", P, given="ABCA", right="C:AB", lens="AB=3; CB=2; CA=√5"))
+P = {"A": (0, 0), "B": (5, 0), "H": (4, 0), "C": (4, 2)}
+keep(draw("pp-alt", "Right triangle ABC with the altitude CH = 2 to the hypotenuse AB; AH = 4 and HB = 1", "The altitude $CH$. With $\\cot A=2$ the parts of $AB$ are $4$ and $1$.", P, given="ABCA", key="CH", right="C:AB H:CA", lens="CH=2; AH=4; HB=1", at={"H": -90, "C": 90}))
+P = {"A": (0, 5), "B": (-5 * s, 0), "C": (5 * s, 0), "D": (0, 0)}
+keep(draw("c-iso", "Isosceles triangle ABC with legs 10 and the apex angle 120 degrees; the altitude AD divides it into two right triangles", "The altitude halves the apex angle and the base.", P, given="ABCA", key="AD", right="D:AC", lens="AB=10; AC=10", ang="A:BD=60°; A:DC=60°", at={"D": -90}, rad=18))
+aa, bb = 8 * sn(15), 8 * cs(15); assert near(aa * bb, 16)
+keep(rt("ex-lehigh05", "A right triangle with legs a and b and the hypotenuse 8; its smallest angle is opposite a", "The smallest angle is opposite the shorter leg $a$.", aa, bb, "a", "b", 8, th="", names={"A": "", "B": "", "C": ""}, rad=60))
+hh = 6 / (math.pi * (3 / math.pi) ** 2); al = math.degrees(math.asin(hh / 6)); assert near(sn(al), math.pi / 9)
+P = {"B": (0, 0), "C": (6, 0), "A": (6 * cs(al), 6 * sn(al)), "D": (6 + 6 * cs(al), 6 * sn(al))}; P["H"] = (P["A"][0], 0)
+keep(draw("p-amc07", "Rhombus ABCD with side 6 and the height h from A to BC; the sides BC and AD become the two circles", "The sides $AD$ and $BC$ become the circles, and $h$ becomes the height of the cylinder.", P, given="ABCDA", key="AH", right="H:AC", lens="AH=h; AB=6; BC=6", at={"H": -90}))
+th = 64; P = {"O": O, "A": mul(deg(90 + th / 2), 6), "B": mul(deg(90 - th / 2), 6)}; P["K"] = circum(P["O"], P["A"], P["B"]); P["M"] = mid(P["O"], P["A"]); assert near(dist(P["K"], P["O"]), 3 / cs(th / 2))
+keep(draw("p-ahsme73", "The sector OAB and the circle through O, A and B with center K on the bisector of the angle; M is the midpoint of OA", "The center $K$ is on the bisector, and $KM\\perp OA$ at the midpoint of $OA$.", P, given="AOB", circ=[("K", dist(P["K"], O), g)], curves=[(arcp(O, 6, 90 - th / 2, 90 + th / 2), "given")], key="OKM", right="M:KO", lens="OM=3", at={"O": -90, "K": 20, "M": 200}))
+P = {"A": (0, 0), "B": (12, 0), "C": (9, 3 * s), "D": (3, 3 * s)}; assert near(dot(sub(P["D"], P["A"]), sub(P["D"], P["B"])), 0)
+keep(draw("pp-trap", "Isosceles trapezoid ABCD with AB = 12 and CD = 6; the diagonal BD is perpendicular to AD", "Triangle $ABD$ has the angles $60^\\circ$, $90^\\circ$ and $30^\\circ$.", P, given="ABCDA", key="BD", right="D:AB", ang="A:BD=60°", lens="AD=6; BC=6; CD=6; AB=12"))
+P = {"A": (0, 0), "C": (3, 0), "B": (3, 9 / 4), "D": (3, 1)}; assert near(angle_at(P["A"], P["C"], P["D"]) * 2, angle_at(P["A"], P["C"], P["B"]))
+keep(draw("pp-bis", "Right triangle ABC with AC = 3; the bisector from A meets BC at D with CD = 1", "The bisector of $\\angle A$ meets $BC$ at $D$.", P, given="ABCA", key="AD", right="C:AB", lens="AC=3; CD=1", ang="A:CD; A:DB", rad=46))
+def ground(name, title, cap, top, pts, angs, w=None, extra="", lens="", **k):
+    """A height at x = 0 and observers on the ground to the right."""
+    P = {"F": (0, 0), "T": (0, top), **{n: (x, 0) for n, x in pts.items()}}
+    last = max(pts, key=pts.get)
+    return draw(name, title, cap, P, given=f"T-F-{last}", key=" ".join("T" + n for n in pts), right=f"F:T-{last}", ang="; ".join(f"{n}:TF={a}°" for n, a in angs.items()), lens=lens, width=w, at={"F": -90, **{n: -90 for n in pts}}, **{"rad": 52, **k})
+keep(ground("c-dep", "A tower FT of height 30 and a car C on the ground; the angle at C is 30 degrees", "The angle of elevation at the car $C$ is $30^\\circ$, too.", 30, {"C": 30 * s}, {"C": 30}, lens="F-T=30"))
+keep(draw("ex-umd06", "Pooh P at height H in the tree with foot T and the friends F 200 feet away; the angle at F is 15 degrees", "Pooh is at $P$, his friends are at $F$.", {"F": (0, 0), "T": (200, 0), "P": (200, 200 * tn(15))}, given="FTP", key="FP", right="T:FP", ang="F:TP=15°", lens="FT=200; TP=H", rad=100))
+ht = 50 * s
+keep(ground("ex-two", "A tower FT; the angle of elevation is 30 degrees at A and 60 degrees at B, 100 m closer", "The two points of observation $A$ and $B$. Triangle $ABT$ is isosceles.", ht, {"B": 50, "A": 150}, {"A": 30, "B": 60}, lens="B-A!=100"))
+h2 = 10 * (s + 1)
+keep(ground("p-lehigh18", "A building FT; the angle of elevation is 45 degrees at B and 30 degrees at A, 20 feet farther away", "The angles $45^\\circ$ at $B$ and $30^\\circ$ at $A$.", h2, {"B": h2, "A": h2 * s}, {"B": 45, "A": 30}, lens="B-A!=20")); assert near(h2 * s - h2, 20)
+keep(ground("pp-cliff", "A cliff FT of height 60 and two buoys at B and A with the angles 45 and 30 degrees", "The buoys $B$ and $A$ and the cliff.", 60, {"B": 60, "A": 60 * s}, {"B": 45, "A": 30}, lens="F-T=60"))
+d_ = 20 * s; P = {"P": (0, 20), "~g": (0, 0), "C": (d_, 40), "R": (d_, -40), "E": (d_, 20), "~w": (d_, 0), "~x": (-8, 0), "~y": (d_ + 10, 0)}; assert near(tn(30), 20 / d_) and near(tn(60), 60 / d_)
+keep(draw("pp-cloud", "The observer P 20 m above the lake, the cloud C above and its reflection R as far below the surface; the angles at P are 30 and 60 degrees", "The cloud $C$, its reflection $R$ and the observer $P$. The surface of the lake is the lower dashed line.", P, given="C-R P-~g", key="PC PR", aux="~x-~y PE", ang="P:EC=30°; P:RE=60°", lens="P-~g=20", hide="~g ~w ~x ~y", at={"P": 150, "E": 0}, rad=44))
+ha = 90 - 9.75 * 30; P = {"O": O, "~h": mul(deg(ha), .55), "~m": mul(deg(180), .8)}; assert near(180 - (ha % 360), 22.5)
+keep(draw("r-amc25", "A clock at a quarter to ten; the minute hand points to 9, the hour hand is three quarters of the way from 9 to 10", "At $9{:}45$ the hour hand is $22.5^\\circ$ past the $9$.", P, circ=[(O, 1.12, g)], given="O-~h", key="O-~m", hide="~h ~m", names={"O": ""}, text=[(mul(deg(90 - 30 * i), .97), str(i or 12)) for i in range(12)], ang="O:~h-~m"))
+tt = 2 + s; P = {"A": (0, tt), "B": (-1, 0), "C": (1, 0), "D": (0, 0)}
+keep(draw("r-iso", "Isosceles triangle ABC with the base 2 and the apex angle 30 degrees; the altitude AD makes two right triangles with the angle 15 degrees", "The altitude divides the angle into $15^\\circ$ and $15^\\circ$.", P, given="ABCA", key="AD", right="D:AC", lens="BD=1; DC=1", ang="A:BD; A:DC", at={"D": -90}, rad=60))
+P = {f"~{i}": deg(75 + 30 * i) for i in range(12)}; P |= {"O": O, "M": mul(deg(90), cs(15)), "A": deg(105), "B": deg(75)}
+keep(draw("r-dodec", "A regular 12-gon with center O; triangle OAB for one side AB with the angle 30 degrees at O and the midpoint M of AB", "One side $AB$ and the triangle $OAB$ with $30^\\circ$ at $O$.", {k: P[k] for k in P if k not in ("~0", "~1")}, given="-".join(["B", "A"] + [f"~{i}" for i in range(2, 12)] + ["B"]), key="AOB", aux="OM", ang="O:AB", names={f"~{i}": "" for i in range(2, 12)}, hide=" ".join(f"~{i}" for i in range(2, 12)), lens="OA=1", at={"O": -90, "M": 90}, rad=60))
+hb = 5 * (s + 1); P = {"X": (0, 0), "F": (hb, 0), "R": (hb, hb), "T": (hb, hb + 10)}
+keep(draw("r-flag", "A building FR with a flagpole RT of 10 m on top; from X the angles of elevation are 45 degrees to R and 60 degrees to T", "The building $FR$ and the pole $RT$ seen from $X$.", P, given="XFT", key="XR XT", right="F:XR", lens="R-T!=10; F-R!=h", ang="X:FR=45°", ang2="X:FT", at={"X": -120, "F": -60, "R": 0}, rad=40))
+top = 20 + 20 * s / 3; P = {"A": (0, 0), "P": (0, 20), "F": (20, 0), "E": (20, 20), "T": (20, top)}
+keep(draw("r-build", "The first building AP of height 20 and the second building FT; from P the horizontal line meets the second building at E; T is 30 degrees above it, F 45 degrees below", "The view from the top $P$ of the first building.", P, given="PAFT", key="PT PF", aux="PE", ang="P:ET=30°; P:FE=45°", lens="A-P=20; F-E!=20", at={"A": -120, "F": -60, "E": 0}, right="E:PT", rad=44))
+P = {"B": (0, 0), "D": (3, 0), "A": (3, 3 * s), "C": (3 + 3 * s, 0)}
+keep(draw("r-alt", "Triangle ABC with the altitude AD; AB = 6, the angles at B and C are 60 and 45 degrees", "The altitude $AD$ is in both right triangles.", P, given="ABCA", key="AD", right="D:AC", lens="AB=6; AD+=3√3", ang="B:CA=60°; C:AB=45°", at={"D": -90}))
+P = {"A": (0, 0), "B": (10, 0), "C": (10 * cs(15) ** 2, 2.5)}; P["H"] = (P["C"][0], 0); P["M"] = (5, 0); assert near(dist(P["M"], P["C"]), 5)
+keep(draw("r-area15", "The right triangle ABC with hypotenuse 10 and the angle 15 degrees at A; the altitude from C has length 5/2", "The altitude to the hypotenuse is $\\frac52$.", P, given="ABCA", key="CH", right="C:AB H:CA", ang="A:BC=15°", lens="AB=10", names={"M": ""}, hide="M", at={"H": -90}, rad=100))
+P = {"C": (0, 0), "A": (0, 3), "B": (4, 0)}; P["D"] = foot(P["C"], P["A"], P["B"])
+keep(draw("ch-aime94", "Right triangle ABC with the right angle at C and the altitude CD to the hypotenuse; the angle B is in the triangles BDC and BCA", "The angle $B$ is in both right triangles $BDC$ and $BCA$.", P, given="ABCA", key="CD", right="C:AB D:CB", ang="B:AC", rad=36))
+P = {"C": (0, 0), "B": (15, 0)}; D = mul(deg(60), 8); P["D"] = D; P["A"] = meet(P["B"], D, O, (0, 1)); P["E"] = meet(O, deg(30), P["B"], D); P["F"] = (4, 0); assert near(dist(P["D"], P["E"]) / dist(P["E"], P["B"]), 8 / 15)
+keep(draw("ch-aime12", "Right triangle ABC with the trisectors CD and CE of the right angle; CB = 15, CD = 8 and the perpendicular DF to CB", "The trisectors $CD$ and $CE$, with $CB=15$ and $CD=8$.", P, given="ABCA", key="CD CE", aux="DF", right="F:DB", lens="CD=8; CB=15", ang="C:BE; C:ED; C:DA", at={"F": -90}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/a2_15.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

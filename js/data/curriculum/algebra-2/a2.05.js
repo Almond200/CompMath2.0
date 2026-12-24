@@ -576,7 +576,9 @@ The symmetry gave the sum without the roots, as Vieta's formulas do for a polyno
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Look for $a$ with $f(a+t)=f(a-t)$ for every $t$, where $f(x)=e^{x+1}+e^{-x}-2$:
 $$e^{a+1}e^t+e^{-a}e^{-t}=e^{a+1}e^{-t}+e^{-a}e^t.$$
-This holds for every $t$ when $e^{a+1}=e^{-a}$, that is, $a=-\frac12$. (Then both sides are $e^{1/2}\left(e^t+e^{-t}\right)$.) The axis is $x=-\frac12$, and the reflection of $\left(-1,\tfrac12\right)$ is $\left(2\left(-\tfrac12\right)+1,\tfrac12\right)=\left(0,\tfrac12\right)$: choice (D).`
+This holds for every $t$ when $e^{a+1}=e^{-a}$, that is, $a=-\frac12$ ({{ref:fig:p-amc24}}). (Then both sides are $e^{1/2}\left(e^t+e^{-t}\right)$.) The axis is $x=-\frac12$, and the reflection of $\left(-1,\tfrac12\right)$ is $\left(2\left(-\tfrac12\right)+1,\tfrac12\right)=\left(0,\tfrac12\right)$: choice (D).
+
+{{fig:p-amc24}}`
     },
     "p-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-5",
@@ -590,7 +592,9 @@ So each of the $2018$ pairs $f_n(a)+f_n(1-a)$ equals $1$, and the expression equ
       kind: "practice",
       problem: String.raw`For which real number $a$ is the graph of $y=|x-1|+|x-a|$ symmetric in the line $x=3$?`,
       answer: "5", prompt: "Enter $a$.",
-      solution: String.raw`Reflection in $x=\frac{1+a}2$ sends $x$ to $1+a-x$, and $|(1+a-x)-1|+|(1+a-x)-a|=|a-x|+|1-x|$, so the graph is symmetric in $x=\frac{1+a}2$. Conversely, the axis must be this line. For $a\ne1$, the function takes its smallest value, $|a-1|$, exactly on the segment between $1$ and $a$ (A1.8.5), and a symmetry in $x=3$ maps that set to itself, so its midpoint $\frac{1+a}2$ is $3$. For $a=1$ the minimum is at $x=1$ only, which would have to lie on the axis. So $a=5$.`
+      solution: String.raw`Reflection in $x=\frac{1+a}2$ sends $x$ to $1+a-x$, and $|(1+a-x)-1|+|(1+a-x)-a|=|a-x|+|1-x|$, so the graph is symmetric in $x=\frac{1+a}2$ ({{ref:fig:p-abs-own}}). Conversely, the axis must be this line. For $a\ne1$, the function takes its smallest value, $|a-1|$, exactly on the segment between $1$ and $a$ (A1.8.5), and a symmetry in $x=3$ maps that set to itself, so its midpoint $\frac{1+a}2$ is $3$. For $a=1$ the minimum is at $x=1$ only, which would have to lie on the axis. So $a=5$.
+
+{{fig:p-abs-own}}`
     },
     "c-mult": {
       kind: "checkpoint",
@@ -705,7 +709,9 @@ So $t_{n+2}=-\dfrac1{t_n}$, and $t_{n+4}=t_n$. The terms are $2$, $\frac13$, $-\
     "r-ahsme54": {
       kind: "practice", slug: "1954-ahsme-42",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Replacing $x$ by $-x$ in (1) gives (2), so the graphs are mirror images in the $y$-axis. The vertex of (1) is at $x=\frac14$ and that of (2) at $x=-\frac14$, at the same height, so (1) is the graph of (2) moved $\frac12$ to the right: choice (D).`
+      solution: String.raw`Replacing $x$ by $-x$ in (1) gives (2), so the graphs are mirror images in the $y$-axis ({{ref:fig:r-ahsme54}}). The vertex of (1) is at $x=\frac14$ and that of (2) at $x=-\frac14$, at the same height, so (1) is the graph of (2) moved $\frac12$ to the right: choice (D).
+
+{{fig:r-ahsme54}}`
     },
     "r-ahsme55": {
       kind: "practice", slug: "1955-ahsme-28",

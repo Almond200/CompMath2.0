@@ -422,22 +422,28 @@ that is $y_1+\dots+y_5\le10$. With a slack variable this is six nonnegative vari
       q: String.raw`To count the lattice paths from $(0,0)$ to $(3,3)$ that may touch the diagonal $y=x$ but never go above it, which paths should be subtracted from all $\binom63=20$?`,
       choices: [String.raw`The paths that touch $y=x$`, String.raw`The paths that touch $y=x+1$`, String.raw`The paths that end above $y=x$`, String.raw`Half of them, since the diagonal splits the paths evenly`],
       answer: "B",
-      solution: String.raw`Going above $y=x$ means reaching a point with $y-x=1$, and since $y-x$ changes by $1$ at a time, that is exactly touching $y=x+1$. Reflecting $(0,0)$ in that line gives $(-1,1)$, and there are $\binom62=15$ paths from it to $(3,3)$, so $20-15=5$ paths stay on or below the diagonal. The tempting choice is the first: the forbidden region's edge looks like the line to reflect in, but touching $y=x$ is allowed, and every path already touches it at both ends. Reflect in the line the path must __not__ touch. Halving fails because many paths cross the diagonal both ways: $5$ is not $10$.`
+      solution: String.raw`Going above $y=x$ means reaching a point with $y-x=1$, and since $y-x$ changes by $1$ at a time, that is exactly touching $y=x+1$ ({{ref:fig:c-strict}}). Reflecting $(0,0)$ in that line gives $(-1,1)$, and there are $\binom62=15$ paths from it to $(3,3)$, so $20-15=5$ paths stay on or below the diagonal. The tempting choice is the first: the forbidden region's edge looks like the line to reflect in, but touching $y=x$ is allowed, and every path already touches it at both ends. Reflect in the line the path must __not__ touch. Halving fails because many paths cross the diagonal both ways: $5$ is not $10$.
+
+{{fig:c-strict}}`
     },
     "c-touch": {
       kind: "checkpoint",
       q: String.raw`How many lattice paths from $(0,0)$ to $(4,4)$ touch the line $y=x+1$?`,
       answer: "56",
-      solution: String.raw`Both ends are below the line. By {{ref:thm-reflect}} these paths match all paths from the reflection $(-1,1)$ of the start to $(4,4)$: $5$ steps $R$ and $3$ steps $U$, so $\binom83=56$. (The other $70-56=14$ paths stay weakly below the diagonal.)`
+      solution: String.raw`Both ends are below the line ({{ref:fig:c-touch}}). By {{ref:thm-reflect}} these paths match all paths from the reflection $(-1,1)$ of the start to $(4,4)$: $5$ steps $R$ and $3$ steps $U$, so $\binom83=56$. (The other $70-56=14$ paths stay weakly below the diagonal.)
+
+{{fig:c-touch}}`
     },
     "ex-smt21": {
       kind: "example", slug: "2021-smt-combinatorics-6",
       title: "A river below the diagonal",
-      solution: String.raw`__The line.__ The frog may stand on $y=x-6$ but not cross it, so it must keep $y\ge x-6$. A path breaks this exactly when it touches $L:\ y=x-7$, since $y-x$ changes by $1$ at a time. The start $(0,0)$ and the end $(13,7)$ (where $7-13=-6$) are both strictly above $L$.
+      solution: String.raw`__The line.__ The frog may stand on $y=x-6$ but not cross it, so it must keep $y\ge x-6$ ({{ref:fig:ex-smt21}}). A path breaks this exactly when it touches $L:\ y=x-7$, since $y-x$ changes by $1$ at a time. The start $(0,0)$ and the end $(13,7)$ (where $7-13=-6$) are both strictly above $L$.
 
 __Reflect.__ The reflection of $(0,0)$ in $y=x-7$ is $(0-(-7),\,0+(-7))=(7,-7)$. By {{ref:thm-reflect}} the bad paths are all paths from $(7,-7)$ to $(13,7)$: $6$ steps $R$ and $14$ steps $U$, $\binom{20}6=38760$.
 
-__Subtract.__ All paths number $\binom{20}{7}=77520$, so $N=77520-38760=38760$ and $N/120=323$.`
+__Subtract.__ All paths number $\binom{20}{7}=77520$, so $N=77520-38760=38760$ and $N/120=323$.
+
+{{fig:ex-smt21}}`
     },
     "ex-aime92": {
       kind: "example", slug: "1992-aime-12",
@@ -455,13 +461,17 @@ __A path.__ The boundary of a staircase, from the top-left corner of the board t
       kind: "practice",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(8,5)$ never go above the line $y=x$?`,
       answer: "572", prompt: "Enter the number of paths.",
-      solution: String.raw`A bad path touches $y=x+1$. The start reflects to $(-1,1)$, and the paths from there to $(8,5)$ have $9$ steps $R$ and $4$ steps $U$. So the answer is $\binom{13}5-\binom{13}4=1287-715=572$.`
+      solution: String.raw`A bad path touches $y=x+1$ ({{ref:fig:p-below}}). The start reflects to $(-1,1)$, and the paths from there to $(8,5)$ have $9$ steps $R$ and $4$ steps $U$. So the answer is $\binom{13}5-\binom{13}4=1287-715=572$.
+
+{{fig:p-below}}`
     },
     "p-river": {
       kind: "practice",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(9,6)$ never go below the line $y=x-3$?`,
       answer: "2002", prompt: "Enter the number of paths.",
-      solution: String.raw`A bad path touches $y=x-4$, and $(9,6)$, with $6-9=-3$, is above that line, as is the start. The reflection of $(0,0)$ in $y=x-4$ is $(4,-4)$, and the paths from $(4,-4)$ to $(9,6)$ have $5$ steps $R$ and $10$ steps $U$. So the answer is $\binom{15}6-\binom{15}5=5005-3003=2002$.`
+      solution: String.raw`A bad path touches $y=x-4$, and $(9,6)$, with $6-9=-3$, is above that line, as is the start ({{ref:fig:p-river}}). The reflection of $(0,0)$ in $y=x-4$ is $(4,-4)$, and the paths from $(4,-4)$ to $(9,6)$ have $5$ steps $R$ and $10$ steps $U$. So the answer is $\binom{15}6-\binom{15}5=5005-3003=2002$.
+
+{{fig:p-river}}`
     },
     "c-paren": {
       kind: "checkpoint",
@@ -516,7 +526,9 @@ __No stops.__ A path with no level move is a Dyck path of semilength $4$: $C_4=1
       kind: "practice",
       problem: String.raw`How many Dyck paths of semilength $5$ touch the diagonal only at their two ends?`,
       answer: "14", prompt: "Enter the number of paths.",
-      solution: String.raw`In the proof of {{ref:thm-catrec}}, these are the paths whose first return is at the end, $k=4$: an $R$, then a Dyck path of semilength $4$ shifted below $y=x-1$, then a $U$. There are $C_4\,C_0=14$.`
+      solution: String.raw`In the proof of {{ref:thm-catrec}}, these are the paths whose first return is at the end, $k=4$: an $R$, then a Dyck path of semilength $4$ shifted below $y=x-1$, then a $U$ ({{ref:fig:p-prime}}). There are $C_4\,C_0=14$.
+
+{{fig:p-prime}}`
     },
     "c-word": {
       kind: "checkpoint",
@@ -614,7 +626,9 @@ possible output permutations.`
       kind: "practice",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(7,7)$ never go above the line $y=x+1$?`,
       answer: "1430", prompt: "Enter the number of paths.",
-      solution: String.raw`By {{ref:cor-shift}} with $s=1$: a bad path touches $y=x+2$, the start reflects to $(-2,2)$, and the bad paths have $9$ steps $R$ and $5$ steps $U$. So $\binom{14}7-\binom{14}5=3432-2002=1430$. (This is $C_8$: adding a step $R$ at the start and a step $U$ at the end turns these paths into the Dyck paths of semilength $8$.)`
+      solution: String.raw`By {{ref:cor-shift}} with $s=1$: a bad path touches $y=x+2$, the start reflects to $(-2,2)$, and the bad paths have $9$ steps $R$ and $5$ steps $U$ ({{ref:fig:p-shift}}). So $\binom{14}7-\binom{14}5=3432-2002=1430$. (This is $C_8$: adding a step $R$ at the start and a step $U$ at the end turns these paths into the Dyck paths of semilength $8$.)
+
+{{fig:p-shift}}`
     },
     "c-pos": {
       kind: "checkpoint",
@@ -763,7 +777,9 @@ __By the recurrence.__ $S(1,2)=0=2^0-1$. For $n\ge2$, $S(n,2)=2S(n-1,2)+S(n-1,1)
     "r-ends": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that for $n\ge1$ the lattice paths from $(0,0)$ to $(n,n)$ that meet the diagonal $y=x$ only at their two ends number $2C_{n-1}$. Check the count for $n=2$.`,
-      solution: String.raw`Such a path is either below the diagonal between its ends or above it, since crossing from one side to the other would need a point on the diagonal; by the reflection in $y=x$ the two kinds are equally many. A path below the diagonal between its ends starts with $R$ and ends with $U$, and between them runs from $(1,0)$ to $(n,n-1)$ never above $y=x-1$: a Dyck path of semilength $n-1$, shifted. Conversely every such Dyck path, with $R$ before and $U$ after, gives one. So there are $2C_{n-1}$. For $n=2$ these are $RRUU$ and $UURR$, and $2C_1=2$. $\square$`
+      solution: String.raw`Such a path is either below the diagonal between its ends or above it, since crossing from one side to the other would need a point on the diagonal; by the reflection in $y=x$ the two kinds are equally many ({{ref:fig:r-ends}}). A path below the diagonal between its ends starts with $R$ and ends with $U$, and between them runs from $(1,0)$ to $(n,n-1)$ never above $y=x-1$: a Dyck path of semilength $n-1$, shifted. Conversely every such Dyck path, with $R$ before and $U$ after, gives one. So there are $2C_{n-1}$. For $n=2$ these are $RRUU$ and $UURR$, and $2C_1=2$. $\square$
+
+{{fig:r-ends}}`
     },
     "ch-hmmt26": {
       kind: "practice", slug: "2026-hmmt-february-combinatorics-5",

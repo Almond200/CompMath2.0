@@ -1432,13 +1432,15 @@ Since $x$ and $y$ are at most $18$, they are $0$ or $11$. The digit $a$ is not $
     "ch-22c": {
       kind: "practice", slug: "2022-columbus-state-tournament-8", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How large can the change of $x+y$ be in one hop?`, String.raw`Which parity does the change of $x+y$ have?`],
-      solution: String.raw`Each hop changes the coordinates by $(\pm3,\pm4)$, $(\pm4,\pm3)$, $(\pm5,0)$ or $(0,\pm5)$, because $25=9+16=25+0$ are the only ways to write $25$ as a sum of two squares.
+      solution: String.raw`Each hop changes the coordinates by $(\pm3,\pm4)$, $(\pm4,\pm3)$, $(\pm5,0)$ or $(0,\pm5)$, because $25=9+16=25+0$ are the only ways to write $25$ as a sum of two squares ({{ref:fig:ch-22c}}).
 
 Look at $x+y$. It must grow from $0$ to $4044$. One hop changes it by at most $7$, and $4044=7\cdot577+5$. So at least $578$ hops are needed. The changes are $\pm7$, $\pm1$ or $\pm5$, all odd. So the parity of the number of hops is the parity of $4044$, which is even. That fits $578$.
 
 Now we need an example with $578$ hops. The greatest total is $578\cdot7=4046$, which is $2$ too much. So take one hop $(5,0)$ with the sum $5$ and $577$ hops with the sum $7$. Let $p$ of these be $(3,4)$ and $q$ be $(4,3)$. Then $p+q=577$ and $3p+4q=2022-5=2017$. So $q=2017-3\cdot577=286$ and $p=291$. The other coordinate is $4\cdot291+3\cdot286=1164+858=2022$, as it should be.
 
-So $N=578$, and its digit sum is $20$, choice (A).`
+So $N=578$, and its digit sum is $20$, choice (A).
+
+{{fig:ch-22c}}`
     },
     "ch-20s": {
       kind: "practice", slug: "2020-smt-general-22", answer: "64", prompt: "Enter a number.",

@@ -136,6 +136,46 @@ f.angle(C, D, F, 1, 30, role="key2"); f.angle_label(C, D, F, "25°", 30)
 for X_, n, at in ((A, "A", 225), (B, "B", -90), (C, "C", 45), (D, "D", 180), (E, "E", -60), (F, "F", 150)): f.point(X_, n, at=at)
 keep(f)
 
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+sn = lambda d: math.sin(math.radians(d)); cs = lambda d: math.cos(math.radians(d)); tn = lambda d: math.tan(math.radians(d))
+UC = (arcp(O, 1, 0, 360), "given")
+t_ = math.degrees(2); P = {"O": O, "A": (5, 0), "B": mul(deg(t_), 5)}
+keep(draw("ex-sector", "A sector with the radii r and the angle theta", "The best sector, with $r=5$ and $\\theta=2$.", P, given="AOB", curves=[(arcp(O, 5, 0, t_), "key")], lens="OA=r; OB=r", ang="O:AB=θ", names={"A": "", "B": ""}, at={"O": -90}))
+P = {"O": O, "A": deg(120), "B": deg(60)}
+keep(draw("pp-seg", "A circle with center O and a chord AB as long as the radius; triangle OAB is equilateral, and the region between the chord and the arc is shaded", "The region is the sector $OAB$ without the triangle.", {**P, **{f"~{i}": deg(60 + 3 * i) for i in range(21)}}, circ=[("O", 1, g)], given="AOB", key="AB", fill="-".join(f"~{i}" for i in range(21)), hide=" ".join(f"~{i}" for i in range(21)), lens="OA=6; AB!=6", ang="O:AB=60°", at={"O": -90}))
+P = {"A": (-5, 0), "B": (5, 0)}; sc = [(5 * x, y) for x in (cs(math.degrees(math.asin(.4))), -cs(math.degrees(math.asin(.4)))) for y in (2, -2)]
+P |= {f"~{i}": p for i, p in enumerate(sc)}; assert all(near(norm(p), 5) for p in sc)
+keep(draw("ex-ahsme98", "The circle with diameter AB = 10; the lines at the distance 2 above and below AB meet it in four points", "The four third vertices are on the lines at the distance $2$ from $AB$.", P, circ=[(O, 5, g)], given="AB A-~0-B", aux="~0-~2 ~1-~3", names={f"~{i}": "" for i in range(4)}))
+P = {"O": O, "P": deg(100), "Q": deg(40), "~e": (1, 0)}
+keep(draw("c-chord", "The unit circle with P at 100 degrees and Q at 40 degrees; triangle OPQ is equilateral", "Triangle $OPQ$ has the angle $60^\\circ$ at $O$ and two equal sides.", P, circ=[("O", 1, g)], given="POQ", aux="O-~e", key="PQ", ang="O:PQ=60°", hide="~e", names={"~e": ""}, at={"O": -120}))
+P = {"A": O, "B": deg(30), "D": deg(120), "C": mul(deg(75), r2), "~l": (-1, 0), "~r": (1.4, 0)}; P["F"] = (P["C"][0], 0)
+keep(draw("p-umd18", "The square ABCD above the line l through A; AB makes 30 degrees with l; CF is the distance from C to l", "The distance from $C$ to $\\ell$ is $CF$, and $AC$ makes $75^\\circ$ with $\\ell$.", P, given="ABCDA ~l-~r", key="CF", aux="AC", right="F:C-~r", ang="A:~r-B=30°", hide="~l ~r", at={"A": -90, "F": -90, "C": 90}, rad=56))
+P = {"O": O, "A": (6, 2), "B": rot((6, 2), O, 60)}
+keep(draw("ex-rot", "The equilateral triangle with vertices O = (0,0), A = (6,2) and the third vertex B above OA", "Turning $A$ about $O$ through $60^\\circ$ gives $B$.", P, given="OABO", ang="O:AB", rad=40, axes=(-1, 7, -1, 7), at={"O": -135}, text=[(mul(deg(48.4), 2.2), "60°")]))
+P = {"D": (0, 0), "B": (-3, 0), "C": (17, 0), "A": (0, 11)}; assert near(tn(angle_at(P["A"], P["B"], P["C"])), 22 / 7)
+keep(draw("ex-aime88", "Triangle ABC with the altitude AD = 11; BD = 3 and DC = 17", "The altitude $AD$ splits $\\angle A$ into two acute angles.", P, given="ABCA", key="AD", right="D:AC", lens="BD=3; DC=17; AD=h", ang="A:BD; A:DC*2", at={"D": -90}))
+keep(plot("p-amc23", "The lines y = 2x and y = x/3 through the origin; the angle between them is 45 degrees", "The lines with the slopes $2$ and $\\frac13$.", (-1.2, 3.4, -1, 3.2), (lambda x: 2 * x, "key"), (lambda x: x / 3, "key2"), (arcp(O, .8, math.degrees(math.atan(1 / 3)), math.degrees(math.atan(2))), "given"), tags=[(mul(deg(40), .85), "45°", 40)], sy=1))
+al = math.degrees(math.atan(.6)); assert near(tn(al + 45), 4)
+keep(plot("p-amc20", "The line l with slope 3/5 and the line k with slope 4 through (20, 20); k meets the x-axis at 15", "The line $k$ through $(20,20)$ meets the $x$-axis at $15$.", (-4, 38, -5, 34), (lambda x: (3 * x + 40) / 5, "key"), (lambda x: 4 * (x - 15), "key2"), (arcp((20, 20), 6, al, al + 45), "given"), pts={(20, 20): ("(20, 20)", -40), (15, 0): ("15", -40)}, tags=[((36, 29.6), "ℓ", -80), ((23, 32), "k", 0), (add((20, 20), mul(deg(al + 22), 6)), "45°", al + 22)], sy=1))
+P = {"O": O, "B": (4, 2), "C": (5, 1)}; assert near(tn(angle_at(P["B"], O, P["C"])), -3)
+keep(draw("r-lehigh10", "The triangle with vertices O = (0,0), B = (4,2), C = (5,1); the angle at B is obtuse", "The angle at $B(4,2)$ is obtuse.", P, given="OBCO", ang="B:OC", axes=(-1, 6, -.6, 2.8), at={"O": -135, "B": 90, "C": 0}))
+# ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/a2_16.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"
       f"window.MATH_CURRICULUM_FIGURES[\"{KEY}\"] = {json.dumps(FIGS, ensure_ascii=False, indent=1)};\n")

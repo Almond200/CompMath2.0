@@ -59,4 +59,23 @@ for row in range(3):
         else: f.seg((k, y - .14), (k, y + .14))
 assert sorted(n for n in R if n <= 210) == [0, 30, 60, 84, 90, 114, 120, 144, 150, 168, 174, 180, 198, 204, 210]
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+keep(board("c-open", "A rectangle with 7 squares along one side and 5 along the other", "Tiles with the side $18$ cm: $126=7\\cdot18$ and $90=5\\cdot18$.", dict(w=7, h=5, tags={(3.5, 0): ("126 cm", -90), (0, 2.5): ("90 cm", 180)}), k=36, pad=2.4))
+# ---- end of the figure pass ----
 done()

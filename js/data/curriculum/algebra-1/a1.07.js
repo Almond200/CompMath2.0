@@ -1035,7 +1035,9 @@ The point $P(3,2)$ is the midpoint of $AB$.`
     "p-sum": {
       kind: "practice", answer: "4", prompt: "Enter a number.",
       problem: String.raw`The graph of $y=\dfrac{3x+5}{x-1}$ has the asymptotes $x=p$ and $y=q$. Find $p+q$.`,
-      solution: String.raw`Split off the whole part: $\frac{3(x-1)+8}{x-1}=3+\frac8{x-1}$. So $p=1$ and $q=3$, and the sum is $4$.`
+      solution: String.raw`Split off the whole part: $\frac{3(x-1)+8}{x-1}=3+\frac8{x-1}$ ({{ref:fig:p-sum}}). So $p=1$ and $q=3$, and the sum is $4$.
+
+{{fig:p-sum}}`
     },
     "p-match": {
       kind: "practice", answer: "-2", prompt: "Enter a number.",
@@ -1051,7 +1053,9 @@ The point $P(3,2)$ is the midpoint of $AB$.`
     "p-miss": {
       kind: "practice", answer: "2", prompt: "Enter a number.",
       problem: String.raw`For which $k$ does the line $y=k$ not meet the graph of $y=\dfrac{4x-1}{2x+3}$?`,
-      solution: String.raw`We have $\frac{2(2x+3)-7}{2x+3}=2-\frac7{2x+3}$. The second part is never $0$, and it takes every other value. So only the height $2$ is missing.`
+      solution: String.raw`We have $\frac{2(2x+3)-7}{2x+3}=2-\frac7{2x+3}$ ({{ref:fig:p-miss}}). The second part is never $0$, and it takes every other value. So only the height $2$ is missing.
+
+{{fig:p-miss}}`
     },
     "p-50a": {
       kind: "practice", slug: "1950-ahsme-40", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1066,12 +1070,16 @@ For $x=-1$ the simplified form is $\frac3{-2}=-\frac32$, choice (E).`
     "p-hgt": {
       kind: "practice", answer: "-1", prompt: "Enter a number.",
       problem: String.raw`The graph of $y=\dfrac{x^2-5x+6}{x-2}$ has a hole. What is its $y$-coordinate?`,
-      solution: String.raw`The numerator is $(x-2)(x-3)$, so the graph is the line $y=x-3$ without the point for $x=2$. The height of the hole is $2-3=-1$.`
+      solution: String.raw`The numerator is $(x-2)(x-3)$, so the graph is the line $y=x-3$ without the point for $x=2$ ({{ref:fig:p-hgt}}). The height of the hole is $2-3=-1$.
+
+{{fig:p-hgt}}`
     },
     "p-vert": {
       kind: "practice", answer: "2", prompt: "Enter a number.",
       problem: String.raw`How many vertical asymptotes does the graph of $y=\dfrac{x^2-4x+3}{x^3-x}$ have?`,
-      solution: String.raw`Factor: $\frac{(x-1)(x-3)}{x(x-1)(x+1)}$. The forbidden numbers are $0$, $1$ and $-1$. The factor $x-1$ cancels, so at $1$ there is a hole. At $0$ and $-1$ a factor stays in the denominator and the numerator is not $0$. So there are $2$ vertical asymptotes.`
+      solution: String.raw`Factor: $\frac{(x-1)(x-3)}{x(x-1)(x+1)}$ ({{ref:fig:p-vert}}). The forbidden numbers are $0$, $1$ and $-1$. The factor $x-1$ cancels, so at $1$ there is a hole. At $0$ and $-1$ a factor stays in the denominator and the numerator is not $0$. So there are $2$ vertical asymptotes.
+
+{{fig:p-vert}}`
     },
     "p-09f": {
       kind: "practice", slug: "2009-fermat-contest-11", answer: "D", prompt: "Enter the letter of your choice.",

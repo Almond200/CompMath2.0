@@ -608,7 +608,9 @@ Then $g(20,23)=47\cdot20-529-23=388$.`
     "p-fall21sym": {
       kind: "practice", slug: "2021-fall-amc-10a-16",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Replace $x$ by $1-x$: $f(1-x)=|\lfloor1-x\rfloor|-|\lfloor x\rfloor|=-f(x)$, which is symmetry about the point $\left(\frac12,0\right)$ (Section A2.5.4): choice (D). The values $f(-1)=-1$, $f(0)=-1$, $f(1)=1$ and $f(2)=1$ rule out the others: $f(1)\ne f(-1)$ (the $y$-axis), $f(0)\ne0$ (the origin), $f(0)\ne f(2)$ (the line $x=1$), and $f(1)\ne0$ (the point $(1,0)$).`
+      solution: String.raw`Replace $x$ by $1-x$: $f(1-x)=|\lfloor1-x\rfloor|-|\lfloor x\rfloor|=-f(x)$, which is symmetry about the point $\left(\frac12,0\right)$ (Section A2.5.4): choice (D) ({{ref:fig:p-fall21sym}}). The values $f(-1)=-1$, $f(0)=-1$, $f(1)=1$ and $f(2)=1$ rule out the others: $f(1)\ne f(-1)$ (the $y$-axis), $f(0)\ne0$ (the origin), $f(0)\ne f(2)$ (the line $x=1$), and $f(1)\ne0$ (the point $(1,0)$).
+
+{{fig:p-fall21sym}}`
     },
     "c-maxform": {
       kind: "checkpoint",

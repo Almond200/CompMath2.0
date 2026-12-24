@@ -266,7 +266,9 @@ Chapter C2.7 counts paths and distributions with global restrictions by formulas
       kind: "checkpoint",
       q: String.raw`A path from $(0,0)$ to $(4,4)$ uses unit steps $R$ (right) and $U$ (up). How many such paths never take two $U$ steps in a row?`,
       answer: "5",
-      solution: String.raw`The four $R$ steps leave five gaps (before, between and after them), and the four $U$ steps must go into different gaps. So there are $\binom54=5$ paths.`
+      solution: String.raw`The four $R$ steps leave five gaps (before, between and after them), and the four $U$ steps must go into different gaps ({{ref:fig:open-uu}}). So there are $\binom54=5$ paths.
+
+{{fig:open-uu}}`
     },
     "c-letter": {
       kind: "checkpoint",
@@ -539,7 +541,9 @@ The answer is $70\cdot9=630$.`
       kind: "checkpoint",
       q: String.raw`How many ways are there to tile a $3\times2$ board with three $1\times2$ dominoes?`,
       answer: "3",
-      solution: String.raw`Either all three dominoes are horizontal, or one is horizontal in the top or bottom row and the other two cells of each column are covered by a vertical domino. That gives $1+2=3$ tilings.`
+      solution: String.raw`Either all three dominoes are horizontal, or one is horizontal in the top or bottom row and the other two cells of each column are covered by a vertical domino ({{ref:fig:c-profile}}). That gives $1+2=3$ tilings.
+
+{{fig:c-profile}}`
     },
     "ex-squares": {
       kind: "example",
@@ -604,7 +608,7 @@ With $a_0=a_1=1$, $c_1=0$: $c_2=1$, $a_2=2$; $a_3=5$, $c_3=2$; $a_4=11$, $c_4=4$
       kind: "checkpoint",
       q: String.raw`How many paths from $(0,0)$ to $(4,4)$ with unit steps $R$ and $U$ never go above the line $y=x$?`,
       answer: "14",
-      solution: String.raw`Fill in the table with $0$ above the diagonal. Each entry is the sum of the entry to the left and the entry below:
+      solution: String.raw`Fill in the table with $0$ above the diagonal ({{ref:fig:c-diag}}). Each entry is the sum of the entry to the left and the entry below:
 
 | | $x=0$ | $1$ | $2$ | $3$ | $4$ |
 | $y=4$ | | | | | $14$ |
@@ -613,7 +617,9 @@ With $a_0=a_1=1$, $c_1=0$: $c_2=1$, $a_2=2$; $a_3=5$, $c_3=2$; $a_4=11$, $c_4=4$
 | $y=1$ | | $1$ | $2$ | $3$ | $4$ |
 | $y=0$ | $1$ | $1$ | $1$ | $1$ | $1$ |
 
-So there are $14$ paths.`
+So there are $14$ paths.
+
+{{fig:c-diag}}`
     },
     "ex-elevator": {
       kind: "example",

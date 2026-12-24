@@ -101,4 +101,28 @@ f = Fig("three", "The hyperbola y = 1/x and the parabola y = 4 − x² meet in t
 axes(f, -4.1, 4.5, -3.9, 5.6); hyp(f, 1, 0, 0, (-3.8, 4.1, -3.7, 5.2)); curve(f, lambda x: 4 - x * x, -2.75, 2.75, "given")
 for x in Z: assert isclose(1 / x, 4 - x * x, abs_tol=1e-9); f.dot((x, 1 / x))
 ticks(f, (-2, 2), (4,), skip=(-2, 2, 4)); put(f, (1.6, -.45), "2"); put(f, (-2.6, .45), "−2"); put(f, (-.4, 4.35), "4"); keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+def hyp(p, q, k, a, b, e=.02): f = lambda x: q + k / (x - p); return [(f, a, p - e, "key"), (f, p + e, b, "key")]
+keep(plot("p-sum", "The hyperbola y = (3x+5)/(x-1) with its asymptotes x = 1 and y = 3", "The asymptotes $x=1$ and $y=3$.", (-9, 11, -7, 13), *hyp(1, 3, 8, -9, 11), segs=[((1, -7), (1, 13), "key2"), ((-9, 3), (11, 3), "key2")], tags=[((1, 11.5), "x = 1", 0), ((-6, 3), "y = 3", 90)]))
+keep(plot("p-miss", "The hyperbola y = (4x-1)/(2x+3) with the horizontal asymptote y = 2, which it never meets", "The graph never reaches the height $2$.", (-9, 6, -5, 9), *hyp(-1.5, 2, -3.5, -9, 6), segs=[((-9, 2), (6, 2), "key2"), ((-1.5, -5), (-1.5, 9), "aux")], tags=[((4, 2), "y = 2", 90)]))
+keep(plot("p-hgt", "The line y = x - 3 with a small open circle at (2, -1), where a point is missing", "The line $y=x-3$ without the point $(2,-1)$.", (-1.5, 5, -4, 2), (lambda x: x - 3, -1, 1.88, "key"), (lambda x: x - 3, 2.12, 5, "key"), (arcp((2, -1), .15, 0, 360), "key"), tags=[((2, -1), "(2, −1)", -45)], sy=1))
+fv = lambda x: (x - 3) / (x * (x + 1))
+keep(plot("p-vert", "The graph of (x-3)/(x(x+1)) has vertical asymptotes at x = -1 and x = 0; at x = 1 there is a hole at height -1", "Asymptotes at $-1$ and $0$, and a hole at $1$.", (-4.5, 5, -12, 20), (fv, -4.5, -1.05, "key"), (fv, -.99, -.01, "key"), (fv, .05, .85, "key"), (fv, 1.15, 5, "key"), ([(1 + .15 * math.cos(t / 10), -1 + .55 * math.sin(t / 10)) for t in range(64)], "key"), segs=[((-1, -12), (-1, 20), "key2"), ((0, -12), (0, 20), "key2")], tags=[((-1, 18), "−1", 180), ((0, 18), "0", 0)], names=None))
+# ---- end of the figure pass ----
 done()

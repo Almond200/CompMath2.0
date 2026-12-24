@@ -380,7 +380,9 @@ If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This
     "a-08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-1", answer: "60", prompt: "Enter a number.",
       hints: [String.raw`In which position must a flat block of nine cubes stand?`],
-      solution: String.raw`The line goes up at $45^\circ$, so the block must stand upright. The large cube has $3$ upright blocks that face the front and $3$ that face the side. In such a block, a square of $3\times3$, we need two squares on a diagonal line. One direction has diagonals with $2$, $3$ and $2$ squares: $1+3+1=5$ pairs. With the other direction that is $10$. No pair belongs to two of the blocks. So the answer is $6\cdot10=60$.`
+      solution: String.raw`The line goes up at $45^\circ$, so the block must stand upright ({{ref:fig:a-08}}). The large cube has $3$ upright blocks that face the front and $3$ that face the side. In such a block, a square of $3\times3$, we need two squares on a diagonal line. One direction has diagonals with $2$, $3$ and $2$ squares: $1+3+1=5$ pairs. With the other direction that is $10$. No pair belongs to two of the blocks. So the answer is $6\cdot10=60$.
+
+{{fig:a-08}}`
     },
     "ex-duke": {
       kind: "example", slug: "2018-duke-math-meet-individual-3",
@@ -536,7 +538,9 @@ The four events are not independent, because the couples compete for the same ch
     },
     "d-17": {
       kind: "practice", slug: "2017-bmmt-individual-13", answer: "3/5", prompt: "Enter a fraction.",
-      solution: String.raw`Wherever Bob sits, $2$ of the other $5$ seats are next to him. So Alice is not next to him with $\frac35$.`
+      solution: String.raw`Wherever Bob sits, $2$ of the other $5$ seats are next to him ({{ref:fig:d-17}}). So Alice is not next to him with $\frac35$.
+
+{{fig:d-17}}`
     },
     "d-12": {
       kind: "practice", slug: "2012-bmmt-individual-13", answer: "6/7", prompt: "Enter a fraction.",
@@ -605,7 +609,9 @@ Two turtles cannot both stay alone, because then $2015$ turtles would have becom
     },
     "d-25": {
       kind: "practice", slug: "2025-umd-hsmc-part-i-18", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The two children take any of the $\binom82=28$ pairs of seats with the same probability. At each long side there are $2$ pairs of neighbors. So $\frac4{28}=\frac17$, choice (D).`
+      solution: String.raw`The two children take any of the $\binom82=28$ pairs of seats with the same probability ({{ref:fig:d-25}}). At each long side there are $2$ pairs of neighbors. So $\frac4{28}=\frac17$, choice (D).
+
+{{fig:d-25}}`
     },
     "d-24": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-20", answer: "A", prompt: "Enter the letter of your choice.",
@@ -658,7 +664,9 @@ Exactly two runners tie, so there are four groups: one pair and three single run
     },
     "f-96": {
       kind: "practice", slug: "1996-ahsme-22", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We may first choose the four points and then give them the names. Whatever the four points are, only the partner of $A$ matters: $B$ is one of the three other points. The chords cross only if $B$ is the point opposite to $A$ in the order around the circle. So $\frac13$, choice (B).`
+      solution: String.raw`We may first choose the four points and then give them the names ({{ref:fig:f-96}}). Whatever the four points are, only the partner of $A$ matters: $B$ is one of the three other points. The chords cross only if $B$ is the point opposite to $A$ in the order around the circle. So $\frac13$, choice (B).
+
+{{fig:f-96}}`
     },
     "f-11": {
       kind: "practice", slug: "2011-pascal-contest-23", answer: "B", prompt: "Enter the letter of your choice.",
@@ -714,9 +722,11 @@ Together $\frac{111}{216}=\frac{37}{72}$.`
     "ex-nine": {
       kind: "example", slug: "2019-amc-10a-20",
       title: "Only the parity matters",
-      solution: String.raw`We need the numbers only as odd or even. So an outcome is the set of the four squares with even numbers: $\binom94=126$ equally likely sets.
+      solution: String.raw`We need the numbers only as odd or even ({{ref:fig:ex-nine}}). So an outcome is the set of the four squares with even numbers: $\binom94=126$ equally likely sets.
 
-Each row and each column must contain $0$ or $2$ even numbers, because it has three numbers and an odd sum. Four even numbers then lie in exactly two rows and in exactly two columns. So we choose two rows and two columns: $3\cdot3=9$ sets. The probability is $\frac9{126}=\frac1{14}$, choice (B).`
+Each row and each column must contain $0$ or $2$ even numbers, because it has three numbers and an odd sum. Four even numbers then lie in exactly two rows and in exactly two columns. So we choose two rows and two columns: $3\cdot3=9$ sets. The probability is $\frac9{126}=\frac1{14}$, choice (B).
+
+{{fig:ex-nine}}`
     },
     "c-lab": {
       kind: "checkpoint",
@@ -747,14 +757,18 @@ Each row and each column must contain $0$ or $2$ even numbers, because it has th
     },
     "g-99": {
       kind: "practice", slug: "1999-ahsme-24", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`An outcome is a set of four of the $15$ chords: $\binom{15}4=1365$. Four points have exactly one convex quadrilateral, and there are $\binom64=15$ sets of four points. So $\frac{15}{1365}=\frac1{91}$, choice (B).`
+      solution: String.raw`An outcome is a set of four of the $15$ chords: $\binom{15}4=1365$ ({{ref:fig:g-99}}). Four points have exactly one convex quadrilateral, and there are $\binom64=15$ sets of four points. So $\frac{15}{1365}=\frac1{91}$, choice (B).
+
+{{fig:g-99}}`
     },
     "g-15": {
       kind: "practice", slug: "2015-hmmt-november-theme-6", answer: "1/561", prompt: "Enter a fraction.",
       hints: [String.raw`Not every square has sides parallel to the grid. In which larger square does it lie?`],
-      solution: String.raw`Every square lies in a smallest upright square with $k$ steps on each side, where $k=1,\dots,5$. There are $(6-k)^2$ such upright squares. In each of them there are $k$ squares: we choose a corner on the lower side, at $0,1,\dots,k-1$ steps from the left. So there are
+      solution: String.raw`Every square lies in a smallest upright square with $k$ steps on each side, where $k=1,\dots,5$ ({{ref:fig:g-15}}). There are $(6-k)^2$ such upright squares. In each of them there are $k$ squares: we choose a corner on the lower side, at $0,1,\dots,k-1$ steps from the left. So there are
 $$25\cdot1+16\cdot2+9\cdot3+4\cdot4+1\cdot5=105$$
-squares, and $\binom{36}4=58\,905$ sets. The probability is $\frac1{561}$.`
+squares, and $\binom{36}4=58\,905$ sets. The probability is $\frac1{561}$.
+
+{{fig:g-15}}`
     },
     "g-16a": {
       kind: "practice", slug: "2016-amc-10a-17", answer: "A", prompt: "Enter the letter of your choice.",
@@ -795,7 +809,7 @@ For divisibility by $11$ we compare the sum of the first, third and fifth digit 
     "g-24": {
       kind: "practice", slug: "2024-girls-in-math-at-yale-individual-3", answer: "118", prompt: "Enter a number.",
       hints: [String.raw`How many lines of zeros can there be, and how many lines of ones?`],
-      solution: String.raw`There are $\binom94=126$ grids and $8$ lines (rows, columns, diagonals).
+      solution: String.raw`There are $\binom94=126$ grids and $8$ lines (rows, columns, diagonals) ({{ref:fig:g-24}}).
 
 A line of zeros: the fourth zero is in one of the $6$ other squares. Two such lines would need five zeros. So $8\cdot6=48$ grids.
 
@@ -803,11 +817,15 @@ A line of ones: the other two ones are in $\binom62=15$ ways, so $120$. Two line
 
 Both kinds: the two lines do not meet, so they are two rows or two columns. For rows we choose the row of zeros, the row of ones and the place of the last zero: $3\cdot2\cdot3=18$. With columns that is $36$.
 
-Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.`
+Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.
+
+{{fig:g-24}}`
     },
     "g-18": {
       kind: "practice", slug: "2018-bmt-discrete-math-7", answer: "5/11", prompt: "Enter a fraction.",
-      solution: String.raw`Two segments can share a vertex, or they cross inside. There are $\binom{21}2=210$ segments and $\binom{210}2=21\,945$ pairs. A common vertex can be chosen in $21$ ways, and then two of the $20$ segments there: $21\cdot190=3990$. Every set of four vertices gives exactly one crossing pair: $\binom{21}4=5985$. The sum is $9975$, and $\frac{9975}{21\,945}=\frac5{11}$.`
+      solution: String.raw`Two segments can share a vertex, or they cross inside ({{ref:fig:g-18}}). There are $\binom{21}2=210$ segments and $\binom{210}2=21\,945$ pairs. A common vertex can be chosen in $21$ ways, and then two of the $20$ segments there: $21\cdot190=3990$. Every set of four vertices gives exactly one crossing pair: $\binom{21}4=5985$. The sum is $9975$, and $\frac{9975}{21\,945}=\frac5{11}$.
+
+{{fig:g-18}}`
     },
     "r-11": {
       kind: "practice", slug: "2011-amc-10a-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -848,9 +866,11 @@ Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.`
     "r-o5": {
       kind: "practice", answer: "3/5", prompt: "Enter a fraction.",
       problem: String.raw`All shortest paths on a grid from $(0,0)$ to $(3,3)$ are written on slips of paper, and one slip is drawn. What is the probability that this path goes through $(1,1)$?`,
-      solution: String.raw`All $\binom63=20$ paths are equally likely. Through $(1,1)$ there are $\binom21\cdot\binom42=12$. So $\frac{12}{20}=\frac35$.
+      solution: String.raw`All $\binom63=20$ paths are equally likely ({{ref:fig:r-o5}}). Through $(1,1)$ there are $\binom21\cdot\binom42=12$. So $\frac{12}{20}=\frac35$.
 
-With another way of choosing we would get another answer. If somebody starts at $(0,0)$ and flips a coin for each step, this person is at $(1,1)$ after two steps with $\frac12$.`
+With another way of choosing we would get another answer. If somebody starts at $(0,0)$ and flips a coin for each step, this person is at $(1,1)$ after two steps with $\frac12$.
+
+{{fig:r-o5}}`
     },
     "r-claim": {
       kind: "practice", answer: "B", prompt: "Enter the letter of your choice.",
@@ -892,9 +912,11 @@ So $7560-150=7410$.`
     "ch-19": {
       kind: "practice", slug: "2019-arml-individual-4", answer: "9/32", prompt: "Enter a fraction.",
       hints: [String.raw`Every corner of the cube has one face from each pair of opposite faces. What does this mean for the pairs?`],
-      solution: String.raw`At each corner three faces meet, one from each of the three pairs of opposite faces. And every choice of one face from each pair gives a corner. So there is a corner with three red faces exactly if every pair contains a red face. We do not want this. So at least one pair must be completely blue. In the same way at least one pair must be completely red.
+      solution: String.raw`At each corner three faces meet, one from each of the three pairs of opposite faces ({{ref:fig:ch-19}}). And every choice of one face from each pair gives a corner. So there is a corner with three red faces exactly if every pair contains a red face. We do not want this. So at least one pair must be completely blue. In the same way at least one pair must be completely red.
 
-A pair is completely blue with $\frac14$, completely red with $\frac14$ and mixed with $\frac12$. No blue pair: $\left(\frac34\right)^3=\frac{27}{64}$, and the same for red. No pair of one color at all: $\left(\frac12\right)^3=\frac8{64}$. So the probability is $1-2\cdot\frac{27}{64}+\frac8{64}=\frac{18}{64}=\frac9{32}$.`
+A pair is completely blue with $\frac14$, completely red with $\frac14$ and mixed with $\frac12$. No blue pair: $\left(\frac34\right)^3=\frac{27}{64}$, and the same for red. No pair of one color at all: $\left(\frac12\right)^3=\frac8{64}$. So the probability is $1-2\cdot\frac{27}{64}+\frac8{64}=\frac{18}{64}=\frac9{32}$.
+
+{{fig:ch-19}}`
     },
     "ch-20": {
       kind: "practice", slug: "2020-girls-in-math-at-yale-individual-12", answer: "1/25", prompt: "Enter a fraction.",
@@ -910,11 +932,13 @@ So $\frac{15+120}{15^3}=\frac{135}{3375}=\frac1{25}$.`
     "ch-23": {
       kind: "practice", slug: "2023-hmmt-november-general-9", answer: "3/10", prompt: "Enter a fraction.",
       hints: [String.raw`Which numbers must a saddle point be compared with? Can there be two saddle points?`],
-      solution: String.raw`Look at one cell with its row and its column. That is five numbers, and all their orders are equally likely. The cell is a saddle point if the two others in its row are smaller and the two others in its column are larger. So it must be the third in order, with the two of the row below: $\frac{2!\cdot2!}{5!}=\frac1{30}$.
+      solution: String.raw`Look at one cell with its row and its column ({{ref:fig:ch-23}}). That is five numbers, and all their orders are equally likely. The cell is a saddle point if the two others in its row are smaller and the two others in its column are larger. So it must be the third in order, with the two of the row below: $\frac{2!\cdot2!}{5!}=\frac1{30}$.
 
 Can there be two saddle points $s$ and $t$? In the same row both would have to be the largest number, so no, and in the same column it is the same. If they are in different rows and columns, let $u$ be the number in the row of $s$ and the column of $t$. Then $s>u>t$. The other corner gives $t>s$ in the same way, a contradiction.
 
-So the nine events exclude each other, and the probability is $\frac9{30}=\frac3{10}$.`
+So the nine events exclude each other, and the probability is $\frac9{30}=\frac3{10}$.
+
+{{fig:ch-23}}`
     },
     "ch-22": {
       kind: "practice", slug: "2022-bmt-discrete-math-6", answer: "111/128", prompt: "Enter a fraction.",

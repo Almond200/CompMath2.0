@@ -555,7 +555,9 @@ and the average is $\frac{165}{45}=\frac{11}3$. The average of the whole sum is 
     },
     "d-13": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-1", answer: "15", prompt: "Enter a number.",
-      solution: String.raw`The triangle $OAB$ with the angle $120^\circ$ has the height $OB\cdot\frac{\sqrt3}2$ over the line $OA$. So its area is $\frac{\sqrt3}4\cdot OA\cdot OB$. The triangle $ABC$ consists of three such triangles. The product $OA\cdot OB$ has nine equally likely cases with the sum $(3+4+5)(3+4+5)=144$, so its average is $16$. The average area is $\frac{\sqrt3}4\cdot3\cdot16=12\sqrt3$. So $m+n=15$.`
+      solution: String.raw`The triangle $OAB$ with the angle $120^\circ$ has the height $OB\cdot\frac{\sqrt3}2$ over the line $OA$ ({{ref:fig:d-13}}). So its area is $\frac{\sqrt3}4\cdot OA\cdot OB$. The triangle $ABC$ consists of three such triangles. The product $OA\cdot OB$ has nine equally likely cases with the sum $(3+4+5)(3+4+5)=144$, so its average is $16$. The average area is $\frac{\sqrt3}4\cdot3\cdot16=12\sqrt3$. So $m+n=15$.
+
+{{fig:d-13}}`
     },
     "d-22": {
       kind: "practice", slug: "2022-smt-general-2", answer: "2/3", prompt: "Enter a fraction.",

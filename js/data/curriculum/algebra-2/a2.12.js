@@ -255,7 +255,9 @@ Section A2.14.5 uses AM–GM and the discriminant method to find the ranges of r
       kind: "checkpoint",
       q: String.raw`The point $\left(\frac35,\frac45\right)$ lies on the unit circle. What is $3x+4y$ there?`,
       answer: "5",
-      solution: String.raw`$\frac95+\frac{16}5=5$. Section A2.12.1 proves that no point of the circle does better.`
+      solution: String.raw`$\frac95+\frac{16}5=5$ ({{ref:fig:open-line}}). Section A2.12.1 proves that no point of the circle does better.
+
+{{fig:open-line}}`
     },
     "c-lag": {
       kind: "checkpoint",

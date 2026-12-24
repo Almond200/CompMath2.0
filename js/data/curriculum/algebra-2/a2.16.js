@@ -422,11 +422,13 @@ Chapter A2.17 takes $\beta=\alpha$ and $\beta=-\alpha$ in the sum formulas and d
       kind: "example",
       problem: String.raw`A sector of a circle has perimeter $20$: two radii and the arc between them. What central angle, in radians, gives the sector the largest possible area, and what is that area?`,
       title: "A sector of largest area",
-      solution: String.raw`Let the radius be $r$ and the angle $\theta$ radians. The arc is $r\theta$ ({{ref:thm-arc}}), so $2r+r\theta=20$ and $r\theta=20-2r$. The area is
+      solution: String.raw`Let the radius be $r$ and the angle $\theta$ radians ({{ref:fig:ex-sector}}). The arc is $r\theta$ ({{ref:thm-arc}}), so $2r+r\theta=20$ and $r\theta=20-2r$. The area is
 $$\frac12r^2\theta=\frac12r(20-2r)=r(10-r)=25-(r-5)^2,$$
 which is largest, $25$, at $r=5$. Then $\theta=\frac{20-10}5=2$ radians, a little under $115^\circ$, and this is a genuine sector since $0<2\le2\pi$.
 
-In degrees the area would be $\frac{\pi r^2\theta}{360}$ and the arc $\frac{\pi r\theta}{180}$; the same computation carries the factor $\frac\pi{180}$ along and reaches the angle $\frac{360^\circ}\pi$.`
+In degrees the area would be $\frac{\pi r^2\theta}{360}$ and the arc $\frac{\pi r\theta}{180}$; the same computation carries the factor $\frac\pi{180}$ along and reaches the angle $\frac{360^\circ}\pi$.
+
+{{fig:ex-sector}}`
     },
     "ex-clock": {
       kind: "example",
@@ -440,7 +442,9 @@ Check with coterminal angles: $-\frac{9\pi}2=-2\cdot2\pi-\frac\pi2$, a quarter-t
       kind: "practice",
       problem: String.raw`A chord of length $6$ is drawn in a circle of radius $6$. Find the area of the smaller of the two regions into which the chord divides the disk.`,
       answer: "6pi-9sqrt(3)", prompt: "Enter the area.",
-      solution: String.raw`The chord and the two radii to its ends form an equilateral triangle of side $6$, so the central angle is $\frac\pi3$. The sector has area $\frac12\cdot6^2\cdot\frac\pi3=6\pi$ ({{ref:thm-arc}}) and the triangle has area $\frac{\sqrt3}4\cdot36=9\sqrt3$. The region between the chord and the shorter arc is the difference, $6\pi-9\sqrt3\approx3.27$.`
+      solution: String.raw`The chord and the two radii to its ends form an equilateral triangle of side $6$, so the central angle is $\frac\pi3$ ({{ref:fig:pp-seg}}). The sector has area $\frac12\cdot6^2\cdot\frac\pi3=6\pi$ ({{ref:thm-arc}}) and the triangle has area $\frac{\sqrt3}4\cdot36=9\sqrt3$. The region between the chord and the shorter arc is the difference, $6\pi-9\sqrt3\approx3.27$.
+
+{{fig:pp-seg}}`
     },
     "ch-hmmt06": {
       kind: "practice", slug: "2006-hmmt-february-algebra-5",
@@ -469,9 +473,11 @@ The square root gave two candidates, $\pm\frac{\sqrt5}3$; the quadrant chose one
     "ex-ahsme98": {
       kind: "example", slug: "1998-ahsme-19",
       title: "Points on a circle at a given height",
-      solution: String.raw`The point $(5\cos\theta,5\sin\theta)$ runs over the circle of radius $5$ about the origin; coterminal angles give the same point, hence the same triangle. The other two vertices lie on the $x$-axis, $10$ apart, so the triangle has base $10$ and height $|5\sin\theta|$, and area
+      solution: String.raw`The point $(5\cos\theta,5\sin\theta)$ runs over the circle of radius $5$ about the origin; coterminal angles give the same point, hence the same triangle ({{ref:fig:ex-ahsme98}}). The other two vertices lie on the $x$-axis, $10$ apart, so the triangle has base $10$ and height $|5\sin\theta|$, and area
 $$\frac12\cdot10\cdot5|\sin\theta|=25|\sin\theta|.$$
-The area is $10$ when $\sin\theta=\pm\frac25$, that is, when the third vertex is at height $2$ or $-2$. Each of the lines $y=2$ and $y=-2$ meets the circle at two points, since $2<5$. So there are $4$ triangles: choice (C).`
+The area is $10$ when $\sin\theta=\pm\frac25$, that is, when the third vertex is at height $2$ or $-2$. Each of the lines $y=2$ and $y=-2$ meets the circle at two points, since $2<5$. So there are $4$ triangles: choice (C).
+
+{{fig:ex-ahsme98}}`
     },
     "p-ahsme58": {
       kind: "practice", slug: "1958-ahsme-38",
@@ -577,7 +583,9 @@ which is the identity. Since $a,b\ge0$, $ab\ge0$, with equality exactly when $\s
       kind: "checkpoint",
       q: String.raw`The points $P$ and $Q$ of the unit circle are at angles $100^\circ$ and $40^\circ$. Find the distance $PQ$.`,
       answer: "1",
-      solution: String.raw`The radii $OP$ and $OQ$ have length $1$ and meet at $\angle POQ=100^\circ-40^\circ=60^\circ$. An isosceles triangle with a $60^\circ$ apex angle has all three angles $60^\circ$, so triangle $POQ$ is equilateral and $PQ=1$. No sine or cosine of $100^\circ$ or $40^\circ$ was needed.`
+      solution: String.raw`The radii $OP$ and $OQ$ have length $1$ and meet at $\angle POQ=100^\circ-40^\circ=60^\circ$ ({{ref:fig:c-chord}}). An isosceles triangle with a $60^\circ$ apex angle has all three angles $60^\circ$, so triangle $POQ$ is equilateral and $PQ=1$. No sine or cosine of $100^\circ$ or $40^\circ$ was needed.
+
+{{fig:c-chord}}`
     },
     "ex-ahsme83": {
       kind: "example", slug: "1983-ahsme-11",
@@ -608,9 +616,11 @@ for every such $x$ and $y$: each product is a nonnegative number times something
     "p-umd18": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-15",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The square meets $\ell$ only at $A$, so it lies on one side of $\ell$. Take $\ell$ as the $x$-axis, $A$ as the origin and the square above the axis, with $AB$ at $30^\circ$ to $\ell$. Then $B$ is at angle $30^\circ$ and $D$ at angle $120^\circ$, both at distance $1$, and the diagonal $AC$, of length $\sqrt2$, bisects the right angle $BAD$, so it points at angle $75^\circ$. The distance from $C$ to $\ell$ is its height,
+      solution: String.raw`The square meets $\ell$ only at $A$, so it lies on one side of $\ell$ ({{ref:fig:p-umd18}}). Take $\ell$ as the $x$-axis, $A$ as the origin and the square above the axis, with $AB$ at $30^\circ$ to $\ell$. Then $B$ is at angle $30^\circ$ and $D$ at angle $120^\circ$, both at distance $1$, and the diagonal $AC$, of length $\sqrt2$, bisects the right angle $BAD$, so it points at angle $75^\circ$. The distance from $C$ to $\ell$ is its height,
 $$\begin{aligned}\sqrt2\sin75^\circ&=\sqrt2\sin45^\circ\cos30^\circ\\&\qquad+\sqrt2\cos45^\circ\sin30^\circ\\&=\frac{\sqrt3}2+\frac12=\frac{\sqrt3+1}2.\end{aligned}$$
-Choice (B).`
+Choice (B).
+
+{{fig:p-umd18}}`
     },
     "pp-120": {
       kind: "practice", proof: true,
@@ -637,9 +647,11 @@ The cosine is positive and the sine negative, so $\alpha+\beta$ lies in Quadrant
       kind: "example",
       problem: String.raw`An equilateral triangle has vertices $(0,0)$ and $(6,2)$, and its third vertex lies above the line through them. Find the third vertex.`,
       title: "A rotation in coordinates",
-      solution: String.raw`The third vertex is the image of $(6,2)$ under the rotation about $(0,0)$ through $60^\circ$ or through $-60^\circ$; turning counterclockwise from a direction that points to the right moves the point above the line. By {{ref:thm-rot}} with $\cos60^\circ=\frac12$ and $\sin60^\circ=\frac{\sqrt3}2$, it is
+      solution: String.raw`The third vertex is the image of $(6,2)$ under the rotation about $(0,0)$ through $60^\circ$ or through $-60^\circ$; turning counterclockwise from a direction that points to the right moves the point above the line ({{ref:fig:ex-rot}}). By {{ref:thm-rot}} with $\cos60^\circ=\frac12$ and $\sin60^\circ=\frac{\sqrt3}2$, it is
 $$\begin{gathered}\left(6\cdot\tfrac12-2\cdot\tfrac{\sqrt3}2,\ 6\cdot\tfrac{\sqrt3}2+2\cdot\tfrac12\right)\\=\left(3-\sqrt3,\ 1+3\sqrt3\right).\end{gathered}$$
-Check: its distance from the origin is $\sqrt{\left(3-\sqrt3\right)^2+\left(1+3\sqrt3\right)^2}=\sqrt{40}$, the length of the side from $(0,0)$ to $(6,2)$.`
+Check: its distance from the origin is $\sqrt{\left(3-\sqrt3\right)^2+\left(1+3\sqrt3\right)^2}=\sqrt{40}$, the length of the side from $(0,0)$ to $(6,2)$.
+
+{{fig:ex-rot}}`
     },
     "p-ahsme84": {
       kind: "practice", slug: "1984-ahsme-15",
@@ -685,23 +697,29 @@ Choice (B). Neither $\tan20^\circ$ nor $\tan25^\circ$ has a simple exact value, 
     "ex-aime88": {
       kind: "example", slug: "1988-aime-7",
       title: "An angle split by an altitude",
-      solution: String.raw`Let $D$ be the foot of the altitude, with $BD=3$ and $DC=17$, and let $h=AD$. The altitude splits $\angle CAB$ into the acute angles of the right triangles $ABD$ and $ACD$, whose tangents are $\frac3h$ and $\frac{17}h$. By {{ref:thm-tan}},
+      solution: String.raw`Let $D$ be the foot of the altitude, with $BD=3$ and $DC=17$, and let $h=AD$ ({{ref:fig:ex-aime88}}). The altitude splits $\angle CAB$ into the acute angles of the right triangles $ABD$ and $ACD$, whose tangents are $\frac3h$ and $\frac{17}h$. By {{ref:thm-tan}},
 $$\frac{22}7=\frac{\frac3h+\frac{17}h}{1-\frac{51}{h^2}}=\frac{20h}{h^2-51}.$$
-So $22h^2-140h-1122=0$, that is, $11h^2-70h-561=(11h+51)(h-11)=0$, and $h=11$. The area is $\frac12\cdot20\cdot11=110$.`
+So $22h^2-140h-1122=0$, that is, $11h^2-70h-561=(11h+51)(h-11)=0$, and $h=11$. The area is $\frac12\cdot20\cdot11=110$.
+
+{{fig:ex-aime88}}`
     },
     "p-amc23": {
       kind: "practice", slug: "2023-amc-12a-11",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The acute angle $\varphi$ between lines with slopes $m_1$ and $m_2$ has
 $$\tan\varphi=\left|\frac{m_1-m_2}{1+m_1m_2}\right|=\frac{2-\frac13}{1+\frac23}=\frac{5/3}{5/3}=1,$$
-so $\varphi=45^\circ$: choice (C).`
+so $\varphi=45^\circ$: choice (C) ({{ref:fig:p-amc23}}).
+
+{{fig:p-amc23}}`
     },
     "p-amc20": {
       kind: "practice", slug: "2020-amc-12a-12",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point $(20,20)$ lies on $\ell$, since $60-100+40=0$, so the rotation keeps it on the line and adds $45^\circ$ to the inclination $\alpha$ of $\ell$, whose slope is $\tan\alpha=\frac35$. The slope of $k$ is
+      solution: String.raw`The point $(20,20)$ lies on $\ell$, since $60-100+40=0$, so the rotation keeps it on the line and adds $45^\circ$ to the inclination $\alpha$ of $\ell$, whose slope is $\tan\alpha=\frac35$ ({{ref:fig:p-amc20}}). The slope of $k$ is
 $$\tan\left(\alpha+45^\circ\right)=\frac{\frac35+1}{1-\frac35}=4.$$
-So $k$ is $y-20=4(x-20)$, which meets the $x$-axis at $x=15$: choice (B).`
+So $k$ is $y-20=4(x-20)$, which meets the $x$-axis at $x=15$: choice (B).
+
+{{fig:p-amc20}}`
     },
     "p-duke18": {
       kind: "practice", slug: "2018-duke-math-meet-individual-6",
@@ -892,9 +910,11 @@ and $rs=\frac p{q^2}$: choice (C).`
     "r-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-24",
       answer: "-3", prompt: "Enter the exact value.",
-      solution: String.raw`At $B=(4,2)$ the sides go to $O=(0,0)$, along a line of slope $\frac12$, and to $C=(5,1)$, along a line of slope $-1$. The lines have inclinations $\beta$ with $\tan\beta=\frac12$ and $\alpha=135^\circ$, so they meet at angles $\alpha-\beta$ and its supplement, where
+      solution: String.raw`At $B=(4,2)$ the sides go to $O=(0,0)$, along a line of slope $\frac12$, and to $C=(5,1)$, along a line of slope $-1$ ({{ref:fig:r-lehigh10}}). The lines have inclinations $\beta$ with $\tan\beta=\frac12$ and $\alpha=135^\circ$, so they meet at angles $\alpha-\beta$ and its supplement, where
 $$\tan(\alpha-\beta)=\frac{-1-\frac12}{1+(-1)\cdot\frac12}=-3.$$
-Which of the two is the triangle's angle? $OB^2+BC^2=20+2<26=OC^2$, so the angle at $B$ is obtuse (G1.4), and its tangent is the negative one, $-3$. (The acute angle between the lines has tangent $3$.)`
+Which of the two is the triangle's angle? $OB^2+BC^2=20+2<26=OC^2$, so the angle at $B$ is obtuse (G1.4), and its tangent is the negative one, $-3$. (The acute angle between the lines has tangent $3$.)
+
+{{fig:r-lehigh10}}`
     },
     "r-aime96": {
       kind: "practice", slug: "1996-aime-10",

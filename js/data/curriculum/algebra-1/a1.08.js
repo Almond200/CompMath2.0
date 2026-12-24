@@ -1160,11 +1160,15 @@ This is $(T-10)(T-38)\le0$, so $10\le T\le38$. Both ends are reached with $B=M$:
     },
     "p-18s": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the two equal sides have the length $x$ feet. The side opposite the house has $100-2x$ feet, and the area is $x(100-2x)=2\cdot x(50-x)$. The numbers $x$ and $50-x$ have the fixed sum $50$, so $x=25$ is the best. The other side is $50$ feet, choice (D). The best rectangle is not a square here, because the house replaces one side.`
+      solution: String.raw`Let the two equal sides have the length $x$ feet ({{ref:fig:p-18s}}). The side opposite the house has $100-2x$ feet, and the area is $x(100-2x)=2\cdot x(50-x)$. The numbers $x$ and $50-x$ have the fixed sum $50$, so $x=25$ is the best. The other side is $50$ feet, choice (D). The best rectangle is not a square here, because the house replaces one side.
+
+{{fig:p-18s}}`
     },
     "p-18j": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-30", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With the depth $d$ the bottom is $12-2d$ inches wide. The area is $d(12-2d)=2d(6-d)$. The sum of $d$ and $6-d$ is $6$, so $d=3$ is the best, choice (E).`
+      solution: String.raw`With the depth $d$ the bottom is $12-2d$ inches wide ({{ref:fig:p-18j}}). The area is $d(12-2d)=2d(6-d)$. The sum of $d$ and $6-d$ is $6$, so $d=3$ is the best, choice (E).
+
+{{fig:p-18j}}`
     },
     "p-07u": {
       kind: "practice", slug: "2007-umd-hsmc-part-i-13", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1339,7 +1343,9 @@ There are $2$ solutions, $2$ and $4$.`
     },
     "p-16u": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-19", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $2\le x\le4$ we have $|x-4|=4-x$ and $|x-6|=6-x$. So $h(x)=3+4-x+12-2x=19-3x$. This straight line continues, and $h(7)=19-21=-2$, choice (B). Putting $x=7$ into the formula with the bars would be wrong, because it holds only from $2$ to $4$.`
+      solution: String.raw`For $2\le x\le4$ we have $|x-4|=4-x$ and $|x-6|=6-x$ ({{ref:fig:p-16u}}). So $h(x)=3+4-x+12-2x=19-3x$. This straight line continues, and $h(7)=19-21=-2$, choice (B). Putting $x=7$ into the formula with the bars would be wrong, because it holds only from $2$ to $4$.
+
+{{fig:p-16u}}`
     },
     "p-18k": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-37", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1430,9 +1436,11 @@ The best is $340$ dollars, with $2$ tonnes of wheat flour and $3$ tonnes of spel
       title: "A rhombus away from the origin",
       solution: String.raw`Write the two terms as multiples of distances:
 $$3|x-6|+2|y+3.5|\le3.$$
-The numbers $x-6$ and $y+3.5$ only move the region. So we look at $3|u|+2|v|\le3$ with the same area. Its corners are $(\pm1,0)$ and $(0,\pm1.5)$.
+The numbers $x-6$ and $y+3.5$ only move the region ({{ref:fig:ex-08a}}). So we look at $3|u|+2|v|\le3$ with the same area. Its corners are $(\pm1,0)$ and $(0,\pm1.5)$.
 
-The region consists of four right triangles with the legs $1$ and $1.5$. The area is $4\cdot\frac{1\cdot1.5}2=3$, choice (A).`
+The region consists of four right triangles with the legs $1$ and $1.5$. The area is $4\cdot\frac{1\cdot1.5}2=3$, choice (A).
+
+{{fig:ex-08a}}`
     },
     "ex-07d": {
       kind: "example", slug: "2007-columbus-state-tournament-33",
@@ -1460,19 +1468,27 @@ Between two neighboring corners no term changes its sign, so the boundary is str
     },
     "p-06u": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-2", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`On the $x$-axis $|3x|\le12$ gives $|x|\le4$, and on the $y$-axis $|y|\le6$. The four right triangles have the legs $4$ and $6$. The area is $4\cdot12=48$, choice (C).`
+      solution: String.raw`On the $x$-axis $|3x|\le12$ gives $|x|\le4$, and on the $y$-axis $|y|\le6$ ({{ref:fig:p-06u}}). The four right triangles have the legs $4$ and $6$. The area is $4\cdot12=48$, choice (C).
+
+{{fig:p-06u}}`
     },
     "p-14u": {
       kind: "practice", slug: "2014-umd-hsmc-part-i-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The region is $|u|+|v|\le10$, moved to the center $(3,6)$. Moving does not change the area. The four triangles have the legs $10$ and $10$, so the area is $4\cdot50=200$, choice (D).`
+      solution: String.raw`The region is $|u|+|v|\le10$, moved to the center $(3,6)$ ({{ref:fig:p-14u}}). Moving does not change the area. The four triangles have the legs $10$ and $10$, so the area is $4\cdot50=200$, choice (D).
+
+{{fig:p-14u}}`
     },
     "p-05a": {
       kind: "practice", slug: "2005-amc-12b-7", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The corners are $(\pm4,0)$ and $(0,\pm3)$. The area is $4\cdot\frac{4\cdot3}2=24$, choice (D).`
+      solution: String.raw`The corners are $(\pm4,0)$ and $(0,\pm3)$ ({{ref:fig:p-05a}}). The area is $4\cdot\frac{4\cdot3}2=24$, choice (D).
+
+{{fig:p-05a}}`
     },
     "p-12l": {
       kind: "practice", slug: "2012-lehigh-math-contest-9", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`The square $|x|+|y|\le2$ has the area $4\cdot2=8$. The square $|x|+|y|\le1$ has the area $4\cdot\frac12=2$. The region is the large square without the inside of the small one, so its area is $6$.`
+      solution: String.raw`The square $|x|+|y|\le2$ has the area $4\cdot2=8$ ({{ref:fig:p-12l}}). The square $|x|+|y|\le1$ has the area $4\cdot\frac12=2$. The region is the large square without the inside of the small one, so its area is $6$.
+
+{{fig:p-12l}}`
     },
     "p-12v": {
       kind: "practice", slug: "2012-utah-state-math-contest-senior-25", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1482,9 +1498,11 @@ The region is a triangle ({{ref:fig:tri}}). Its corners are $(1,0)$ on $y=x-1$ a
     },
     "p-24s": {
       kind: "practice", slug: "2024-smt-general-6", answer: "256", prompt: "Enter a number.",
-      solution: String.raw`Fix $y$. Then $|x+y|+|x-y|$ is the sum of the distances from $x$ to $-y$ and to $y$. If $x$ lies between them, so $|x|\le|y|$, the sum is $2|y|$. Otherwise it is $2|x|$. So the left side is twice the larger one of $|x|$ and $|y|$.
+      solution: String.raw`Fix $y$ ({{ref:fig:p-24s}}). Then $|x+y|+|x-y|$ is the sum of the distances from $x$ to $-y$ and to $y$. If $x$ lies between them, so $|x|\le|y|$, the sum is $2|y|$. Otherwise it is $2|x|$. So the left side is twice the larger one of $|x|$ and $|y|$.
 
-The relation says that the larger one is $8$. These points form the boundary of the square with $-8\le x\le8$ and $-8\le y\le8$. The area is $16^2=256$.`
+The relation says that the larger one is $8$. These points form the boundary of the square with $-8\le x\le8$ and $-8\le y\le8$. The area is $16^2=256$.
+
+{{fig:p-24s}}`
     },
     "p-pts": {
       kind: "practice", answer: "19", prompt: "Enter a number.",

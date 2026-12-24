@@ -440,9 +440,11 @@ and $x=\frac2{2.9}=\frac{20}{29}$.`
     "ex-aime94": {
       kind: "example", slug: "1994-aime-8",
       title: String.raw`Turning through $60^\circ$`,
-      solution: String.raw`Treat the points as $0$, $a+11i$ and $b+37i$. The triangle is equilateral exactly when turning $a+11i$ about $0$ through $\pm60^\circ$ gives $b+37i$. With $+60^\circ$,
+      solution: String.raw`Treat the points as $0$, $a+11i$ and $b+37i$ ({{ref:fig:ex-aime94}}). The triangle is equilateral exactly when turning $a+11i$ about $0$ through $\pm60^\circ$ gives $b+37i$. With $+60^\circ$,
 $$\begin{aligned}b+37i&=(a+11i)\cdot\frac{1+\sqrt3\,i}2\\&=\frac{a-11\sqrt3}2+\frac{\sqrt3\,a+11}2\,i.\end{aligned}$$
-The imaginary parts give $\sqrt3\,a+11=74$, so $a=21\sqrt3$, and then $b=\frac{21\sqrt3-11\sqrt3}2=5\sqrt3$. So $ab=315$. With $-60^\circ$ the same steps give $a=-21\sqrt3$, $b=-5\sqrt3$, the mirror image, and again $ab=315$.`
+The imaginary parts give $\sqrt3\,a+11=74$, so $a=21\sqrt3$, and then $b=\frac{21\sqrt3-11\sqrt3}2=5\sqrt3$. So $ab=315$. With $-60^\circ$ the same steps give $a=-21\sqrt3$, $b=-5\sqrt3$, the mirror image, and again $ab=315$.
+
+{{fig:ex-aime94}}`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-12a-9",
@@ -504,9 +506,11 @@ $$\begin{aligned}&\sqrt2\left(1+2\cos30^\circ+2\cos60^\circ\right)\\&=\sqrt2\lef
     "ex-amc18a": {
       kind: "example", slug: "2018-amc-12a-22",
       title: "Square roots from real and imaginary parts",
-      solution: String.raw`For $(p+qi)^2=4+4\sqrt{15}\,i$ we need $p^2-q^2=4$ and $pq=2\sqrt{15}$, with $p^2+q^2=\left|4+4\sqrt{15}\,i\right|=16$. So $p^2=10$, $q^2=6$, and the roots are $\pm\left(\sqrt{10}+\sqrt6\,i\right)$. In the same way the square roots of $2+2\sqrt3\,i$ are $\pm\left(\sqrt3+i\right)$. The four points are $\pm u$ and $\pm v$ with $u=\left(\sqrt{10},\sqrt6\right)$ and $v=\left(\sqrt3,1\right)$. The parallelogram is made of four triangles at $0$, each the triangle $0uv$ or its mirror image, of area $\frac12\left|\sqrt{10}\cdot1-\sqrt6\cdot\sqrt3\right|$ by the signed-area formula (G2.13). So its area is
+      solution: String.raw`For $(p+qi)^2=4+4\sqrt{15}\,i$ we need $p^2-q^2=4$ and $pq=2\sqrt{15}$, with $p^2+q^2=\left|4+4\sqrt{15}\,i\right|=16$ ({{ref:fig:ex-amc18a}}). So $p^2=10$, $q^2=6$, and the roots are $\pm\left(\sqrt{10}+\sqrt6\,i\right)$. In the same way the square roots of $2+2\sqrt3\,i$ are $\pm\left(\sqrt3+i\right)$. The four points are $\pm u$ and $\pm v$ with $u=\left(\sqrt{10},\sqrt6\right)$ and $v=\left(\sqrt3,1\right)$. The parallelogram is made of four triangles at $0$, each the triangle $0uv$ or its mirror image, of area $\frac12\left|\sqrt{10}\cdot1-\sqrt6\cdot\sqrt3\right|$ by the signed-area formula (G2.13). So its area is
 $$\begin{aligned}2\left|\sqrt{10}\cdot1-\sqrt6\cdot\sqrt3\right|&=2\left(3\sqrt2-\sqrt{10}\right)\\&=6\sqrt2-2\sqrt{10}.\end{aligned}$$
-Then $p+q+r+s=6+2+2+10=20$: (A).`
+Then $p+q+r+s=6+2+2+10=20$: (A).
+
+{{fig:ex-amc18a}}`
     },
     "p-chmmc14": {
       kind: "practice", slug: "2014-chmmc-individual-9",
@@ -532,15 +536,19 @@ So $S=2^{1004}$ and $\log_2S=1004$.`
       kind: "practice", slug: "2024-amc-12b-12",
       hints: [String.raw`Which diagonal cuts the quadrilateral into two triangles with a vertex at $0$? What are their angles there?`],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Write $z=2\left(\cos\theta+i\sin\theta\right)$; $\operatorname{Re}z>1$ means $0<\theta<60^\circ$. Then $z$, $z^2$, $z^3$ are at distances $2$, $4$, $8$ from $0$ and angles $\theta$, $2\theta$, $3\theta$, with $3\theta<180^\circ$, so the quadrilateral is the triangles $0zz^2$ and $0z^2z^3$, each with angle $\theta$ at $0$:
+      solution: String.raw`Write $z=2\left(\cos\theta+i\sin\theta\right)$; $\operatorname{Re}z>1$ means $0<\theta<60^\circ$ ({{ref:fig:p-amc24}}). Then $z$, $z^2$, $z^3$ are at distances $2$, $4$, $8$ from $0$ and angles $\theta$, $2\theta$, $3\theta$, with $3\theta<180^\circ$, so the quadrilateral is the triangles $0zz^2$ and $0z^2z^3$, each with angle $\theta$ at $0$:
 $$\frac12\cdot2\cdot4\sin\theta+\frac12\cdot4\cdot8\sin\theta=20\sin\theta=15.$$
-So $\sin\theta=\frac34$ and $\operatorname{Im}z=\frac32$: (D). Check: $\cos\theta=\frac{\sqrt7}4>\frac12$.`
+So $\sin\theta=\frac34$ and $\operatorname{Im}z=\frac32$: (D). Check: $\cos\theta=\frac{\sqrt7}4>\frac12$.
+
+{{fig:p-amc24}}`
     },
     "p-hmmtn16": {
       kind: "practice", slug: "2016-hmmt-november-theme-6",
       answer: "9sqrt(3)", prompt: "Enter the exact value.",
-      solution: String.raw`The equation factors as $\left(x^3+18\right)\left(x^3-12\right)=0$. The cube roots of $12$ have modulus $a=\sqrt[3]{12}$ and arguments $0^\circ$, $120^\circ$, $240^\circ$; those of $-18$ have modulus $b=\sqrt[3]{18}$ and arguments $60^\circ$, $180^\circ$, $300^\circ$. Going around, the moduli alternate $a,b,a,b,\dots$ at $60^\circ$ steps, so the hexagon is six triangles at $0$, each of area $\frac12ab\sin60^\circ$:
-$$6\cdot\frac{\sqrt3}4\sqrt[3]{12\cdot18}=\frac{3\sqrt3}2\cdot6=9\sqrt3.$$`
+      solution: String.raw`The equation factors as $\left(x^3+18\right)\left(x^3-12\right)=0$ ({{ref:fig:p-hmmtn16}}). The cube roots of $12$ have modulus $a=\sqrt[3]{12}$ and arguments $0^\circ$, $120^\circ$, $240^\circ$; those of $-18$ have modulus $b=\sqrt[3]{18}$ and arguments $60^\circ$, $180^\circ$, $300^\circ$. Going around, the moduli alternate $a,b,a,b,\dots$ at $60^\circ$ steps, so the hexagon is six triangles at $0$, each of area $\frac12ab\sin60^\circ$:
+$$6\cdot\frac{\sqrt3}4\sqrt[3]{12\cdot18}=\frac{3\sqrt3}2\cdot6=9\sqrt3.$$
+
+{{fig:p-hmmtn16}}`
     },
     "p-ahsme90": {
       kind: "practice", slug: "1990-ahsme-22",
@@ -551,7 +559,9 @@ $$6\cdot\frac{\sqrt3}4\sqrt[3]{12\cdot18}=\frac{3\sqrt3}2\cdot6=9\sqrt3.$$`
       kind: "practice", slug: "2018-amc-12b-16",
       hints: [String.raw`With the center joined to the three vertices, how do the three central angles determine the area?`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The solutions are $z=-6+\sqrt3\left(\cos45k^\circ+i\sin45k^\circ\right)$: a regular octagon with circumradius $R=\sqrt3$ about $-6$. Join the center to $A$, $B$, $C$; the arcs between consecutive chosen vertices are $45^\circ$ times positive integers $p,q,r$ with $p+q+r=8$. Each piece is an isosceles triangle with legs $R$ and apex angle $45p^\circ$, of area $\frac12R^2\sin45p^\circ$, and an apex angle over $180^\circ$ gives a negative sine, which subtracts the piece when the center is outside the triangle. So the area is $\frac32\left(\sin45p^\circ+\sin45q^\circ+\sin45r^\circ\right)$. Over $(p,q,r)=(1,1,6),(1,2,5),(1,3,4),(2,2,4),(2,3,3)$ the sums are $\sqrt2-1$, $1$, $\sqrt2$, $2$, $1+\sqrt2$. The least is $\sqrt2-1$, three consecutive vertices, with area $\frac32\sqrt2-\frac32$: (B).`
+      solution: String.raw`The solutions are $z=-6+\sqrt3\left(\cos45k^\circ+i\sin45k^\circ\right)$: a regular octagon with circumradius $R=\sqrt3$ about $-6$ ({{ref:fig:p-amc18b}}). Join the center to $A$, $B$, $C$; the arcs between consecutive chosen vertices are $45^\circ$ times positive integers $p,q,r$ with $p+q+r=8$. Each piece is an isosceles triangle with legs $R$ and apex angle $45p^\circ$, of area $\frac12R^2\sin45p^\circ$, and an apex angle over $180^\circ$ gives a negative sine, which subtracts the piece when the center is outside the triangle. So the area is $\frac32\left(\sin45p^\circ+\sin45q^\circ+\sin45r^\circ\right)$. Over $(p,q,r)=(1,1,6),(1,2,5),(1,3,4),(2,2,4),(2,3,3)$ the sums are $\sqrt2-1$, $1$, $\sqrt2$, $2$, $1+\sqrt2$. The least is $\sqrt2-1$, three consecutive vertices, with area $\frac32\sqrt2-\frac32$: (B).
+
+{{fig:p-amc18b}}`
     },
     "c-omega": {
       kind: "checkpoint",
@@ -670,7 +680,9 @@ $$\begin{aligned}\sum_{n\ge0}\frac{a_nb_n}{7^n}&=\frac12\operatorname{Im}\frac1{
     "p-amc19b": {
       kind: "practice", slug: "2019-amc-12b-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The triangle with vertices $0$, $z$, $z^3$ is equilateral exactly when $z^3$ is $z$ turned about $0$ through $\pm60^\circ$: $z^3=z\,e^{\pm i\pi/3}$. As $z\ne0$, $z^2=e^{\pm i\pi/3}$, so $z=\pm e^{\pm i\pi/6}$: four numbers. For each, $z^2\ne1$, so the three vertices are distinct: (D).`
+      solution: String.raw`The triangle with vertices $0$, $z$, $z^3$ is equilateral exactly when $z^3$ is $z$ turned about $0$ through $\pm60^\circ$: $z^3=z\,e^{\pm i\pi/3}$ ({{ref:fig:p-amc19b}}). As $z\ne0$, $z^2=e^{\pm i\pi/3}$, so $z=\pm e^{\pm i\pi/6}$: four numbers. For each, $z^2\ne1$, so the three vertices are distinct: (D).
+
+{{fig:p-amc19b}}`
     },
     "p-chmmc22": {
       kind: "practice", slug: "2022-chmmc-individual-6",
@@ -711,7 +723,9 @@ $$\begin{aligned}\sum_{n\ge0}\frac{a_nb_n}{7^n}&=\frac12\operatorname{Im}\frac1{
     "r-amc25a": {
       kind: "practice", slug: "2025-amc-12a-17",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $w=z+2i$. The polynomial is $(w-i)w(w+i)+10=w^3+w+10=(w+2)\left(w^2-2w+5\right)$, with roots $w=-2$ and $1\pm2i$. Moving every root by $-2i$ does not change the area: the triangle has a vertical side of length $4$ and height $3$, area $6$: (A).`
+      solution: String.raw`Let $w=z+2i$ ({{ref:fig:r-amc25a}}). The polynomial is $(w-i)w(w+i)+10=w^3+w+10=(w+2)\left(w^2-2w+5\right)$, with roots $w=-2$ and $1\pm2i$. Moving every root by $-2i$ does not change the area: the triangle has a vertical side of length $4$ and height $3$, area $6$: (A).
+
+{{fig:r-amc25a}}`
     },
     "r-amc21b": {
       kind: "practice", slug: "2021-spring-amc-12b-18",
@@ -775,7 +789,9 @@ The roots of $z^2-z+1$ divide $z^3+1=(z+1)\left(z^2-z+1\right)$, so they are $e^
       kind: "practice", slug: "2008-amc-12a-23",
       hints: [String.raw`Where have you seen the coefficients $1,4,6,4,1$? Which fourth power does the left side resemble?`, String.raw`The four solutions are a square. What is its circumradius?`],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$(z+i)^4=z^4+4iz^3-6z^2-4iz+1$, so the equation is $(z+i)^4=1+i$. The four values of $z+i$ are the fourth roots of $1+i=\sqrt2e^{i\pi/4}$: a square with circumradius $R=2^{1/8}$, moved by $-i$. Its area is $2R^2=2\cdot2^{1/4}=2^{5/4}$: (D).`
+      solution: String.raw`$(z+i)^4=z^4+4iz^3-6z^2-4iz+1$, so the equation is $(z+i)^4=1+i$ ({{ref:fig:ch-amc08}}). The four values of $z+i$ are the fourth roots of $1+i=\sqrt2e^{i\pi/4}$: a square with circumradius $R=2^{1/8}$, moved by $-i$. Its area is $2R^2=2\cdot2^{1/4}=2^{5/4}$: (D).
+
+{{fig:ch-amc08}}`
     },
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-i-4",
