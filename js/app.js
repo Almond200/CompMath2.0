@@ -3289,14 +3289,31 @@
   // for the problems filed under the topic and its subtopics, and in place of a card's Topics
   // row, the cards those problems cite most. It folds away, and stays folded while browsing.
   let topicProfileOpen = true;
+  // The cards that a set of problems cites most, and in how many of them each stands.
+  function citedCards(probs, most) {
+    const cited = {};
+    probs.forEach(p => new Set([...p.cards, ...p.alternateCards]).forEach(id => { if (BY_ID[id]) cited[id] = (cited[id] || 0) + 1; }));
+    return { cited, top: Object.keys(cited).sort((x, y) => cited[y] - cited[x] || x.localeCompare(y)).slice(0, most) };
+  }
+  // The same figures in short, for the topic's result in the main search (owner, 2026-12-24). Beside a list
+  // of subtopics (brief) two contests are named and no cards, so the result stays as tall as its neighbors.
+  function topicStatsHtml(probs, brief) {
+    if (!probs.length) return "";
+    const elos = probs.map(p => p.elo).filter(Number.isFinite).sort((x, y) => x - y), fams = {};
+    probs.forEach(p => { fams[p.fam] = (fams[p.fam] || 0) + 1; });
+    const years = probs.map(p => p.year), y0 = Math.min(...years), y1 = Math.max(...years);
+    const rows = [["Problems", `${probs.length.toLocaleString("en-US")}, ${y0 === y1 ? `from ${y0}` : `from ${y0} to ${y1}`}`],
+      ["Contests", Object.keys(fams).sort((a, b) => fams[b] - fams[a] || a.localeCompare(b)).slice(0, brief ? 2 : 3).map(f => `${escapeAttr(f)}&nbsp;(${fams[f].toLocaleString("en-US")})`).join(", ")],
+      ["Rating", !elos.length ? "" : elos.length === 1 ? `${elos[0]}` : `Median ${quantile(elos, 0.5)}` + (elos.length >= 8 ? `, half from ${quantile(elos, 0.25)}&nbsp;to&nbsp;${quantile(elos, 0.75)}` : `, from ${elos[0]} to ${elos[elos.length - 1]}`)],
+      ["Cards", brief ? "" : citedCards(probs, 3).top.map(id => BY_ID[id].formula.name).join(", ")]];
+    return `<div class="rs-box rs-stats">${rows.filter(x => x[1]).map(([k, v]) => `<div class="rs-line"><span class="rs-k">${k}</span><span class="rs-v${k === "Cards" ? "" : " rs-wrap"}">${v}</span></div>`).join("")}</div>`;
+  }
   function topicProfileHtml(node, probs) {
     const P = profileParts(probs), { N, row, duo, dots, few } = P;
     if (!N) return "";
     const stats = `<div class="pf-stats tp-stats">${[P.tiles.count, P.tiles.share, P.tiles.med, P.tiles.years].join("")}</div>`;
     const rows = [P.rows.contests, P.rows.difficulty, P.rows.time].filter(Boolean);
-    const cited = {};
-    probs.forEach(p => new Set([...p.cards, ...p.alternateCards]).forEach(id => { if (BY_ID[id]) cited[id] = (cited[id] || 0) + 1; }));
-    const top = Object.keys(cited).sort((x, y) => cited[y] - cited[x] || x.localeCompare(y)).slice(0, 6);
+    const { cited, top } = citedCards(probs, 6);
     const link = id => `<a class="card-link" href="#/f/${id}" data-card="${id}">${BY_ID[id].formula.name}</a>`, kind = id => { const k = kindOf(BY_ID[id].formula); return k.charAt(0).toUpperCase() + k.slice(1); };
     if (top.length && few) rows.push(row("Cards", dots(top.map(id => `${link(id)} <span class="pf-sub">${cited[id]}</span>`))));
     else if (top.length) rows.push(row("Cards", `<table class="pf-table pf-topics tp-cards"><thead><tr><th scope="col" aria-label="Card"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of its problems", "Share")}</th></tr></thead><tbody>${top.map(id =>
@@ -8465,15 +8482,15 @@
           </a>`;
       }
       if (it.topic) {
-        // A topic lists its first four subtopics and how many problems each has.
-        const t = it.topic, kids = t.children.map(id => TOPIC_NODES.get(id)), count = id => problemsReady ? topicProblems(id).length : 0, total = count(t.id);
+        // A topic lists its first four subtopics with their numbers of problems, then its own figures.
+        const t = it.topic, kids = t.children.map(id => TOPIC_NODES.get(id)), count = id => problemsReady ? topicProblems(id).length : 0;
         const rows = kids.slice(0, 4).map(k => `<div class="rs-line"><span class="rs-v">${topicHtml(k)}</span>${count(k.id) ? `<span class="rs-n">${count(k.id).toLocaleString()}</span>` : ""}</div>`).join("")
           + (kids.length > 4 ? `<div class="rs-line rs-more-line">+ ${kids.length - 4} more topic${kids.length > 5 ? "s" : ""}</div>` : "");
         return `<a class="card card-result card-topic-result" href="${topicHash(t.id)}">
             <div class="card-head"><h4 class="card-name">${topicHtml(t)}</h4><span class="card-tags"><span class="badge badge-problem">TOPIC</span></span></div>
             <div class="card-meta">${learnCrumb(t.parent ? topicPath(t.id).slice(0, -1).map(n => window.PracticeTopics.label(n.name)) : ["Topics"])}</div>
             ${rows ? `<div class="rs-box">${rows}</div>` : ""}
-            ${total ? `<p class="card-desc">${total.toLocaleString()} problem${total === 1 ? "" : "s"}</p>` : ""}
+            ${problemsReady ? topicStatsHtml(topicProblems(t.id), kids.length > 0) : ""}
             <div class="more-hint">Open ${uiIcon("chevron-right")}</div>
           </a>`;
       }

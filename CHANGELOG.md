@@ -1,5 +1,10 @@
 # Changelog
 
+**Figures on the topic results (Claude, 2026-12-24; owner's request).**
+
+- A topic found in the main search has a box like the other results: its number of problems and their years, the contests with most of them, the median rating and the range of the middle half, and the cards used most. Topics with subtopics keep their list and show the first three rows under it.
+- The figures are the ones of the topic's own page. `tools/check-topic-search.cjs` compares them.
+
 **Topics and study lists found by meaning (Claude, 2026-12-24; owner's request).**
 
 - A topic or a study list can be described instead of named: "when do the clock hands overlap" shows the topic on clock hands, "how to check my answer" shows Checking Your Work. At most one of each, after the first cards; their thresholds favor showing nothing over a wrong one.
