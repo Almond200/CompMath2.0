@@ -5706,5 +5706,593 @@
       "elo": 1700,
       "reason": "Unchanged. The conjugate must be chosen for a numerator that turns into a difference of cubes before the sum collapses."
     }
+  },
+  "2026-mmaths-individual-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Total width 72 forces six full shelves; 5+7 can only be completed by 3+4 and there is a single 3. An explicit seven-shelf packing is listed.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1000,
+      "reason": "First rating, 1000: the widths fill exactly six feet, and one parity check rules six shelves out."
+    }
+  },
+  "2026-mmaths-individual-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The condition reduces to f(x)=3m, so m=5 whatever the first coordinate is.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1200,
+      "reason": "First rating, 1200: one substitution, after which the intercept and the 2026 drop out."
+    }
+  },
+  "2026-mmaths-individual-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of all triples from the twelve lattice points confirms 60.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1350,
+      "reason": "First rating, 1350: complete the square, list twelve points, then count by diameters."
+    }
+  },
+  "2026-mmaths-individual-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(3/2, 7/2) is at distance sqrt(2)/2 from (1,3), (1,4) and (2,3), matching the preimage.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1000,
+      "reason": "First rating, 1000: a distance-preserving map keeps midpoints, so only two of the three values are needed."
+    }
+  },
+  "2026-mmaths-individual-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An exhaustive simulation over all two-digit pairs leaves (97, 88) only.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: a chain of statements about knowledge, each of which must be turned into a condition on the numbers."
+    }
+  },
+  "2026-mmaths-individual-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The coordinatewise bound 14, 13, 11 is attained by the unfolded straight segment.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1800,
+      "reason": "First rating, 1800: reflect the box coordinate by coordinate, then check that one straight path achieves all three bounds."
+    }
+  },
+  "2026-mmaths-individual-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checking all starts by computer gives maximum length 12, attained only from 2, 0, 1.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1700,
+      "reason": "First rating, 1700: the first three terms force the rest, and organized casework over them finds the longest run."
+    }
+  },
+  "2026-mmaths-individual-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Cauchy-Schwarz bound 55 is attained at x=13/3; numeric maximization agrees.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1900,
+      "reason": "First rating, 1900: factor the radicands and pair the factors so that their sums are constant."
+    }
+  },
+  "2026-mmaths-individual-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical reconstruction with R=7 gives perimeter 36; the other root 1369/4 makes the power of the interior point negative.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2100,
+      "reason": "First rating, 2100: three relations for a quadrilateral with perpendicular diagonals must be combined into one equation for the radius."
+    }
+  },
+  "2026-mmaths-individual-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The greedy triangular solution over labels 3 to 200 has exactly 100 flipped switches.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2200,
+      "reason": "First rating, 2200: the switch set is unique, and Möbius inversion modulo 2 describes it."
+    }
+  },
+  "2026-mmaths-individual-11": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct enumeration of all rotations and endpoint choices gives 28, 45, 12, 126, 12, 45, 28, 18, 12 and 1 for m from 3 to 12.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: nine values of m, with choices appearing whenever several vertices land on shared endpoints."
+    }
+  },
+  "2026-mmaths-individual-12": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A 50-digit coordinate construction gives BC² = 54.70268298..., the positive root of 9x²−392x−5488.",
+    "sources": [
+      "https://yalemathcompetitions-files.s3.amazonaws.com/mmaths_2026_individual.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2600,
+      "reason": "First rating, 2600: the tangency becomes one product of chord ratios, followed by a full trigonometric reduction."
+    }
+  },
+  "2026-bmt-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The system a+3b=5, 4a+4b=9 has solution (7/8, 11/8).",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 900,
+      "reason": "First rating, 900: substitute the point into both lines and add."
+    }
+  },
+  "2026-bmt-algebra-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x=3/2, y=2/3 satisfies both equations and the product equation has the double root 1.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1080,
+      "reason": "First rating, 1080: multiply the equations and recognize a perfect square."
+    }
+  },
+  "2026-bmt-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With first ride t, positions 35t and 21t and a second ride t give 56t miles in 4t hours for all three.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1350,
+      "reason": "First rating, 1350: three legs with two walkers, simplified by a symmetry between Jessica and Jonathan."
+    }
+  },
+  "2026-bmt-algebra-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Ratios 10 and 2 with first terms 5/4 and −1/4 reproduce 1, 12, 124, 1248 and give c6=124992.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1550,
+      "reason": "First rating, 1550: a sum of two geometric sequences satisfies a second-order recurrence fixed by the four given terms."
+    }
+  },
+  "2026-bmt-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Substituting either root of a^2+3a-3=0 gives a cube sum of 0 and a target of 6.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1650,
+      "reason": "First rating, 1650: both given and wanted quantities reduce to the same expression in a."
+    }
+  },
+  "2026-bmt-algebra-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct evaluation gives 1937 solutions among 1 to 2026 and none among −1 to −20000.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1850,
+      "reason": "First rating, 1850: write n between consecutive squares and compare both sides by the size of the remainder."
+    }
+  },
+  "2026-bmt-algebra-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Summing f(3)−3f(2)+3f(1)−6 over all 1000 digit triples gives −1500.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1600,
+      "reason": "First rating, 1600: one finite-difference identity turns the constant term into a linear expression in the three digits."
+    }
+  },
+  "2026-bmt-algebra-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "At (3/25, 6/25, 16/25) the radicands are 3/5, 12/5 and 12/5, with sum sqrt(15); numerical maximization agrees.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: Cauchy-Schwarz with weights chosen so that the weighted sum is a multiple of a+b+c."
+    }
+  },
+  "2026-bmt-algebra-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Expanding confirms Q(x)Q(x+1)=Q(x^2+ax+b); counting (a−1)^2>4b in the given ranges gives 11111.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2400,
+      "reason": "First rating, 2400: the quadratic solution must be found, then shown to be the only one up to powers."
+    }
+  },
+  "2026-bmt-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The self-similar equation gives S=1/99 and total 5/33, consistent with the sample values f(3/7)=1/14 and f(3/2)=1/6.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/algebra-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2600,
+      "reason": "First rating, 2600: a self-similar set of reals must be described, with the area found from an equation in itself."
+    }
+  },
+  "2026-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Letters showing change by (numbers flipped) − (letters flipped) = 0 with A, 1, 2 flipped, which forces 2 and 2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 850,
+      "reason": "First rating, 850: count how the number of letters showing can stay at two."
+    }
+  },
+  "2026-bmt-discrete-math-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Trying all 120 assignments gives 136 as the only integer value.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1250,
+      "reason": "First rating, 1250: the unpaired prime must divide one of the two sums, which leaves little to test."
+    }
+  },
+  "2026-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checking all 63 non-empty subsets gives 24.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1450,
+      "reason": "First rating, 1450: remove the sum from the set and count zero-sum subsets."
+    }
+  },
+  "2026-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A step-by-step count over positions and last edges gives 30.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1550,
+      "reason": "First rating, 1550: translate the walk into a word in three letters with no two equal neighbors."
+    }
+  },
+  "2026-bmt-discrete-math-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The bound is 8+1+1. A search confirms that the listed order wins in ten: every answer above 1 leaves a list that can be finished in the guesses left.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2150,
+      "reason": "First rating, 2150: the bound comes from the answer 1 repeated for every large prime, and a matching strategy must be found."
+    }
+  },
+  "2026-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumerating all 8000 outcomes of the first three draws gives 5191 favorable ones.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1500,
+      "reason": "First rating, 1500: inclusion-exclusion over which cards of the last draw were never noted."
+    }
+  },
+  "2026-bmt-discrete-math-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "105·81 = 8505 = 15·27·21, and the other three pairs give larger numbers.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1950,
+      "reason": "First rating, 1950: bound the number of primes first, then solve an SFFT equation and compare the results."
+    }
+  },
+  "2026-bmt-discrete-math-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over all 3^10 colorings gives 31488.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: a three-state recurrence on columns, where the hard part is choosing the states."
+    }
+  },
+  "2026-bmt-discrete-math-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct evaluation finds solutions modulo 100 at n=25 and all n with remainder 3 modulo 4, giving 527 up to 2026.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2350,
+      "reason": "First rating, 2350: one residue class comes from inverses, and the binomial expansion decides the other."
+    }
+  },
+  "2026-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exhaustive search for 2 to 12 switches gives 1, 2, 4, 6, 10, 14, 22, 30, 46, 62, 94, matching 3*2^(k-1)-2 for 2k switches.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/discrete-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2700,
+      "reason": "First rating, 2700: two binary counters that always decrease, with an off-center split that makes the bound sharp."
+    }
+  },
+  "2026-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "13.3·6.7−12.3·5.7=19; four strips of width 0.5 with total midline length 38 give the same.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 800,
+      "reason": "First rating, 800: subtract the opening from the outer rectangle."
+    }
+  },
+  "2026-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With A=(t,1), right angles occur at t=0, 2 and 1, giving AC^2=5, 1, 2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1150,
+      "reason": "First rating, 1150: three cases for the right angle, one of which is easy to overlook."
+    }
+  },
+  "2026-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The triangle 7-24-25 fits: house 7 miles from the center, radius 25.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1200,
+      "reason": "First rating, 1200: one right triangle from the center."
+    }
+  },
+  "2026-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With M=(0,0) and A=(1/2,0), the point (1/6,0) is 1/6 from both altitudes, and moving it lowers one of the distances.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1450,
+      "reason": "First rating, 1450: reduce to one small triangle, then push the point along an angle bisector to the side."
+    }
+  },
+  "2026-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With d=14+2 sqrt(211) both distances equal 252/23 numerically.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1750,
+      "reason": "First rating, 1750: the diameter is irrational, and it cancels when the tangency is written with sines."
+    }
+  },
+  "2026-bmt-geometry-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical integration over the disk gives 0.70675, matching the closed form.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1950,
+      "reason": "First rating, 1950: translate the chord into a condition on its midpoint, then find an area made of circular arcs."
+    }
+  },
+  "2026-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "r^2=49/45 and h=7/2 give 343 pi/270; the reaches in y and z are 0.94 and 0.54, within 1.5 and 3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: find how far a tilted circle reaches in one coordinate direction."
+    }
+  },
+  "2026-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A coordinate construction for several values of angle C gives angle CNQ = 90 + C/4 degrees, so 95 forces C=20 and B=40.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2350,
+      "reason": "First rating, 2350: recognize a symmedian so that the bisector becomes the bisector of angle QPR."
+    }
+  },
+  "2026-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Solving the tangency system numerically gives AC^2=10.15625=325/32.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2450,
+      "reason": "First rating, 2450: the tangent length from A links the two given distances, and the arbelos circle gives the ratio of radii."
+    }
+  },
+  "2026-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with BC=10 sqrt(3) satisfy AP=PT=16 and give area 80 sqrt(3); scanning BC between 10 and 17.9 finds no other nondegenerate solution.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2026/geometry-problems.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: two right angles and an isosceles triangle must be turned into equations for one angle."
+    }
   }
 }

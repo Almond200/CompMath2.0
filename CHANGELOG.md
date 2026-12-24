@@ -1,5 +1,10 @@
 # Changelog
 
+**New contests: the 2026 MMATHS Individual and the 2026 BMT (Claude, 2026-12-24; owner's request).**
+
+- 42 problems, each with its statement and figures, topic, cards, rating, answer key, a brief solution and a Mark your mistake follow-up. Neither tournament has posted solutions yet, so every answer was solved here and checked by computation ([short-answers](tools/answer-keys/short-answers.md)).
+- `tools/add-problems.py` adds problems from a compact authoring file: it validates cards and topics and writes the database, ratings, keys, paper links, twins, follow-ups and the review register.
+
 **The figure pass is finished: the visual problems of the other nine books (Claude, 2026-12-24; owner's request).**
 
 - About 240 new diagrams. Algebra I, II and III: number lines, graphs, parabolas, conics, heights and distances, the unit circle, the complex plane and linear maps. Combinatorics I, II and III and Number Theory I: boards, tilings, lattice paths, regions, graphs and colorings.
