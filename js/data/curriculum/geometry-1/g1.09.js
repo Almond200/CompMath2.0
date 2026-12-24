@@ -242,6 +242,28 @@ Three habits help.
 
 {{item:ex-balls}}
 
+### Two regular solids
+
+A __regular tetrahedron__ is a triangular pyramid with four equilateral faces. A __regular octahedron__ has eight equilateral faces. It consists of two pyramids with a common square base. All edges of such a solid have the same length $s$, and right triangles in space give everything else.
+
+:::theorem thm-regular | Regular tetrahedron and octahedron | regular tetrahedron and octahedron formulas
+1. A regular tetrahedron with edge $s$ has height $\sqrt{\frac23}\,s=\frac{\sqrt6}3s$ and volume $\frac{\sqrt2}{12}s^3$.
+2. A regular octahedron with edge $s$ has three equal diagonals with length $s\sqrt2$ and volume $\frac{\sqrt2}3s^3$.
+:::
+
+__Proof.__ Drop the height of the tetrahedron from one vertex, and let $H$ be its foot. The three edges from this vertex are equal, so by HL the distances from $H$ to the other three vertices are equal too. So $H$ is the center of the base. The altitude of the base is $\frac{\sqrt3}2s$, and $H$ is at $\frac23$ of it, so the distance from $H$ to a vertex is $\frac s{\sqrt3}$. The Pythagorean theorem gives
+$$h^2=s^2-\frac{s^2}3=\frac23s^2.$$
+The base has area $\frac{\sqrt3}4s^2$, so the volume is
+$$\frac13\cdot\frac{\sqrt3}4s^2\cdot\frac{\sqrt2}{\sqrt3}s=\frac{\sqrt2}{12}s^3.$$
+
+In the octahedron, four vertices form the common base, a square with side $s$ and diagonal $s\sqrt2$. The two apexes are above and below its center $O$. The distance from $O$ to a corner of the square is $\frac{\sqrt2}2s$, so the height of each pyramid is $\sqrt{s^2-\frac12s^2}=\frac{\sqrt2}2s$. Hence the third diagonal is $s\sqrt2$ as well, and the volume is $2\cdot\frac13\cdot s^2\cdot\frac{\sqrt2}2s=\frac{\sqrt2}3s^3$. $\square$
+
+You do not have to remember these numbers if you remember the cube. In {{ref:fig:tetcube}} four corners of a cube, no two of them joined by an edge, are the vertices of a regular tetrahedron. Its six edges are face diagonals, one on each face. The centers of the six faces are the vertices of a regular octahedron. So a problem about one of these solids can become a problem about a cube, where all angles are right.
+
+{{fig:tetcube}}
+
+{{item:ex-ahsme80}}
+
 ### Practice
 
 {{item:p-dist}}
@@ -253,6 +275,8 @@ Three habits help.
 {{item:p-seven}}
 
 {{item:p-ball}}
+
+{{item:p-cols07}}
 
 {{item:p-volume}}
 
@@ -281,6 +305,10 @@ Three habits help.
 {{item:p-beesfly}}
 
 {{item:p-fold}}
+
+{{item:p-amc06o}}
+
+{{item:p-amc11t}}
 
 {{item:p-2dd}}`
     },
@@ -1040,6 +1068,15 @@ The perimeter of the triangle is
 $$2\sqrt{48}+2\sqrt{60}+2\sqrt{80}\approx47.24.$$
 The largest integer below it is $47$.`
     },
+    "ex-ahsme80": {
+      kind: "example", slug: "1980-ahsme-16",
+      title: "A tetrahedron in a cube",
+      solution: String.raw`Let the cube have edge $a$. Its surface area is $6a^2$.
+
+Each edge of the tetrahedron is a face diagonal of the cube, so it has length $a\sqrt2$ ({{ref:fig:tetcube}}). The surface of the tetrahedron consists of four equilateral triangles with this side:
+$$4\cdot\frac{\sqrt3}4\cdot\left(a\sqrt2\right)^2=2\sqrt3\,a^2.$$
+The ratio is $\frac6{2\sqrt3}=\sqrt3$, choice (B).`
+    },
     "p-dist": {
       kind: "practice", slug: "2026-mbmt-upper-geometry-2", answer: "13", prompt: "Enter a number.",
       solution: String.raw`$\sqrt{9+16+144}=\sqrt{169}=13$.`
@@ -1140,6 +1177,10 @@ The diagonal is $\frac94$, choice (D). The volume was not needed. (It only shows
 
 This distance is the sum of the two radii. So the radius is $10\sqrt3-10\approx7.32$, choice (B).`
     },
+    "p-cols07": {
+      kind: "practice", slug: "2007-columbus-state-tournament-26", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The foot of the height is the center of the base, at distance $\frac23\cdot\sqrt3=\frac2{\sqrt3}$ from the corners. So $h^2=4-\frac43=\frac83$ and $h=\sqrt{\frac83}=\frac{2\sqrt6}3$, choice (C).`
+    },
     "p-27": {
       kind: "practice", slug: "2008-pumac-division-b-geometry-4", answer: "sqrt(3)-1/2", prompt: "Enter an exact value.",
       solution: String.raw`The cube has edge $3$ ({{ref:fig:p-27}}). The centers of the eight spheres are $\frac12$ away from the faces, so they are the corners of a cube with edge $2$. Its center is $\sqrt3$ away from its corners. The smallest sphere that touches all eight has its center there and touches them from outside. Its radius is $\sqrt3-\frac12$.
@@ -1163,6 +1204,23 @@ In step $8$, $A$ goes east and $B$ goes west. The difference becomes $7$, $7$, $
 Triangle $SCD$ is isosceles with $NC=60$, so $SN^2=6400-3600=2800$. In the paper, $MN=80$. By symmetry, $H$ is on $MN$. Let $HM=x$. The triangles $SHM$ and $SHN$ have right angles at $H$ and share $SH$:
 $$3600-x^2=2800-(80-x)^2.$$
 This gives $3600=2800-6400+160x$, so $x=\frac{7200}{160}=45$.`
+    },
+    "p-amc06o": {
+      kind: "practice", slug: "2006-amc-10a-24", answer: "B", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Cut the octahedron through the centers of the four side faces ({{ref:fig:tetcube}}). The cut is a square, and its diagonals join the centers of opposite faces, so they have length $1$. Its area is $\frac12\cdot1\cdot1=\frac12$. Above and below it there is a pyramid with height $\frac12$. The volume is
+$$2\cdot\frac13\cdot\frac12\cdot\frac12=\frac16,$$
+choice (B).`
+    },
+    "p-amc11t": {
+      kind: "practice", slug: "2011-amc-10a-24", answer: "D", prompt: "Enter the letter of your choice.",
+      hints: [String.raw`Where do the edges of the two tetrahedra meet?`],
+      solution: String.raw`On each face of the cube, one diagonal is an edge of the first tetrahedron and the other diagonal is an edge of the second ({{ref:fig:p-amc11t}}). They cross at the center of the face.
+
+{{fig:p-amc11t}}
+
+Each tetrahedron is the cube with four corners cut off. The two together use all eight corners, so the common region is the cube with all eight corners cut off. The cut at a corner goes through the three neighboring corners, so it contains the centers of the three faces that meet there.
+
+What is left is the solid with the six face centers as its vertices. This is the octahedron of {{ref:p-amc06o}}, with volume $\frac16$, choice (D).`
     },
     "p-2dd": {
       kind: "practice", proof: true,

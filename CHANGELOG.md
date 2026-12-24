@@ -1,5 +1,12 @@
 # Changelog
 
+**Three subjects the old textbooks had and the new ones did not (Claude, 2026-12-24; owner's request).**
+
+- Perimeters of composite figures (Section G1.5.6): a figure with steps has the perimeter of the rectangle around it, and joined shapes lose each shared side twice. Two Examples and five Practice Problems.
+- The regular tetrahedron and octahedron (Section G1.9.3): height, diagonals and volumes with proofs, and both solids inside a cube. One Example and three Practice Problems.
+- Cyclotomic polynomials (Section A3.9.2): roots of unity sorted by order, and how $x^n-1$ factors. One Checkpoint, one Example, one Practice Problem and one Challenge Problem.
+- Every answer was recomputed. All keys were right. Three long formulas in A3.9 no longer stick out on a phone.
+
 **Fuller glossaries and subject indexes in six books (Claude, 2026-12-24; owner's request).**
 
 - Algebra I and III, Combinatorics & Probability I and III and Number Theory I and III now have 80 to 88 glossary terms and 234 to 251 index entries each, the size of the other books. New: 114 terms and 615 index entries. Every entry leads to a section, a statement or an Example, and the book search finds them too.

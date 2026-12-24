@@ -359,7 +359,34 @@ The piece between a chord and its arc, a __segment__ of the circle, is a sector 
 
 {{item:ex-arches}}
 
+### Perimeters
+
+For the perimeter of a composite figure, do not add the perimeters of the pieces. Only the outside counts. Two ideas do most of the work.
+
+__Slide the steps outward.__ All angles in {{ref:fig:steps}} are right. Slide each horizontal step straight up. Together the steps cover the top of the dashed rectangle, without a gap and without an overlap. In the same way, the vertical steps cover its right side.
+
+{{fig:steps}}
+
+:::theorem thm-steps | Perimeter of a figure with steps | staircase perimeter
+All sides of a figure are horizontal or vertical. Every horizontal or vertical line that goes through the inside of the figure crosses it in a single piece. Then the figure has the same perimeter as the smallest rectangle around it.
+:::
+
+__Proof.__ Move a vertical line across the figure from left to right. At each moment it enters the figure at one point of a lower side and leaves it at one point of an upper side. So the lower horizontal sides together are as long as the width of the rectangle, and so are the upper ones. Moving a horizontal line gives the same for the vertical sides and the height. $\square$
+
+The condition matters. A notch in the middle of a side adds twice its depth, because we walk down into it and up again.
+
+__Subtract the shared sides twice.__ When two shapes are joined along a side, this side was in both perimeters, and now it is inside:
+$$\begin{aligned}&\text{outside perimeter}\\&\quad=\text{sum of the perimeters}\\&\qquad-2\cdot\text{shared length}.\end{aligned}$$
+
+{{item:ex-ahsme97}}
+
+{{item:ex-amc09g}}
+
 ### Practice
+
+{{item:p-amc12x}}
+
+{{item:p-ajhsme90}}
 
 {{item:p-fermat06c}}
 
@@ -375,6 +402,10 @@ The piece between a chord and its arc, a __segment__ of the circle, is a sector 
 
 {{item:p-ahsme91}}
 
+{{item:p-bmt21}}
+
+{{item:p-bmt25}}
+
 {{item:p-amc02f}}
 
 {{item:p-amc04u}}
@@ -386,6 +417,8 @@ The piece between a chord and its arc, a __segment__ of the circle, is a sector 
 {{item:p-amc04s}}
 
 {{item:p-amc24m}}
+
+{{item:p-amc00f}}
 
 {{item:p-amc15}}
 
@@ -399,7 +432,7 @@ The piece between a chord and its arc, a __segment__ of the circle, is a sector 
   close: {
     body: String.raw`### What this chapter established
 
-Triangles with a common height compare like their bases, and a vertex may slide parallel to the base without changing the area ({{ref:thm-share}}). A parallelogram is recognized by its sides or by diagonals that halve each other ({{ref:thm-para}}), and its diagonals show whether it is a rectangle or a rhombus ({{ref:thm-diag}}). Perpendicular diagonals give the area $\frac12d_1d_2$ ({{ref:thm-perp}}). A trapezoid has area $mh$ ({{ref:thm-mid}}), and its diagonals cut it into triangles in the ratio $a^2:ab:b^2:ab$ ({{ref:thm-wings}}). Medians cut a triangle into equal parts ({{ref:thm-med}}). For other cuts, multiply the ratios along the two sides, or compare across a line from a vertex ({{ref:thm-ratio}}).
+Triangles with a common height compare like their bases, and a vertex may slide parallel to the base without changing the area ({{ref:thm-share}}). A parallelogram is recognized by its sides or by diagonals that halve each other ({{ref:thm-para}}), and its diagonals show whether it is a rectangle or a rhombus ({{ref:thm-diag}}). Perpendicular diagonals give the area $\frac12d_1d_2$ ({{ref:thm-perp}}). A trapezoid has area $mh$ ({{ref:thm-mid}}), and its diagonals cut it into triangles in the ratio $a^2:ab:b^2:ab$ ({{ref:thm-wings}}). Medians cut a triangle into equal parts ({{ref:thm-med}}). For other cuts, multiply the ratios along the two sides, or compare across a line from a vertex ({{ref:thm-ratio}}). A figure with steps has the perimeter of the rectangle around it ({{ref:thm-steps}}), and joined shapes lose each shared side twice.
 
 ### Signals to look for
 
@@ -410,6 +443,7 @@ Triangles with a common height compare like their bases, and a vertex may slide 
 - A trapezoid with four known sides: draw a parallel to one leg.
 - Two large triangles that share a piece: the difference of the areas ignores it.
 - A small triangle in each corner: subtract them from the whole.
+- A perimeter with too few lengths: slide the steps out to the rectangle.
 
 ### Common mistakes
 
@@ -1103,6 +1137,24 @@ The covered region is $\frac56\pi+2\cdot\frac{\sqrt3}4$, and the shaded area is
 $$2\pi-\frac56\pi-\frac{\sqrt3}2=\frac76\pi-\frac{\sqrt3}2,$$
 choice (E).`
     },
+    "ex-ahsme97": {
+      kind: "example", slug: "1997-ahsme-2",
+      title: "Three lengths for ten sides",
+      solution: String.raw`Only three of the ten lengths are given, and the others cannot be found. But every line through the figure crosses it in one piece, so we only need the rectangle around it ({{ref:thm-steps}}).
+
+Its width is $12$. Its height is $8+2=10$, because the step at the top left goes $2$ higher than the left side. So the perimeter is $2(12+10)=44$, choice (D).
+
+The sizes of the steps on the right are not given because they do not matter.`
+    },
+    "ex-amc09g": {
+      kind: "example", slug: "2009-amc-8-9",
+      title: "Count sides like lengths",
+      solution: String.raw`All sides have the same length, so counting sides is the same as measuring the perimeter. The six polygons have
+$$3+4+5+6+7+8=33$$
+sides. There are five joints. At each joint one side of each polygon disappears into the inside, so $33-2\cdot5=23$ sides are left, choice (B).
+
+One more check: could two sides at a joint form one straight side? The two angles there would have to add up to $180^\circ$. The first joint has $60^\circ+90^\circ=150^\circ$. The next one has $90^\circ+108^\circ=198^\circ$, and the later sums are larger. So it does not happen.`
+    },
     "p-fermat06c": {
       kind: "practice", slug: "2006-fermat-contest-16", answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`The circle is half of the rectangle, so $\pi r^2=36$ and $r=\frac6{\sqrt\pi}$, choice (C).`
@@ -1122,6 +1174,30 @@ choice (E).`
     "p-ahsme91": {
       kind: "practice", slug: "1991-ahsme-5", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`Cut along $CF$. The rectangle has area $20\cdot10=200$. The triangle $ABG$ is right and isosceles with hypotenuse $BG=5+10+5=20$. Its height is half of that, $10$, so its area is $100$. The total is $300$, choice (E).`
+    },
+    "p-amc12x": {
+      kind: "practice", slug: "2012-amc-8-5", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The vertical sides on the left together are as long as the vertical sides on the right, because both give the height of the figure ({{ref:thm-steps}}). On the right they are $1+2+1+6=10$. On the left they are $1+1+1+2+X=5+X$. So $X=5$, choice (E).`
+    },
+    "p-ajhsme90": {
+      kind: "practice", slug: "1990-ajhsme-15", answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Each square has area $25$, so its side is $5$ and its perimeter $20$. The four squares are joined along three sides. So the perimeter is $4\cdot20-2\cdot3\cdot5=50$ cm, choice (E).`
+    },
+    "p-bmt21": {
+      kind: "practice", slug: "2021-bmt-geometry-1", answer: "140", prompt: "Enter a number.",
+      solution: String.raw`This is a joint in reverse. A cut with length $c$ becomes a side of both pieces, so the total perimeter grows by $2c$. The longest straight cut is a diagonal ({{ref:fig:p-bmt21}}): $c=\sqrt{20^2+21^2}=29$.
+
+{{fig:p-bmt21}}
+
+The total is $2(20+21)+2\cdot29=140$.`
+    },
+    "p-bmt25": {
+      kind: "practice", slug: "2025-bmt-geometry-1", answer: "44", prompt: "Enter a number.",
+      solution: String.raw`The only right triangle with integer sides and hypotenuse $10$ is $6$, $8$, $10$. Its perimeter is $24$, and the square has perimeter $40$. They share the side $AC$, so the pentagon has perimeter $24+40-2\cdot10=44$.`
+    },
+    "p-amc00f": {
+      kind: "practice", slug: "2000-amc-8-15", answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The sides of the three triangles are $4$, then $AD=\frac42=2$, then $EG=\frac22=1$. The perimeters add up to $12+6+3=21$. The first two triangles share $AD=2$, and the last two share $EG=1$. So the perimeter is $21-2(2+1)=15$, choice (C).`
     },
     "p-amc02f": {
       kind: "practice", slug: "2002-amc-10a-8", answer: "A", prompt: "Enter the letter of your choice.",

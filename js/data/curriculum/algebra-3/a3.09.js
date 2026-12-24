@@ -137,6 +137,30 @@ The numbers $|1-z|$ are the distances from one vertex of a regular $n$-gon to th
 
 A sum $\sum kz^k$ is handled as in Section A3.7.4: multiply by $1-z$ and subtract. With $z^n=1$ and $z\ne1$ the geometric part vanishes and only the last term is left. An infinite series $1+z+z^2+\cdots=\frac1{1-z}$ needs $|z|<1$, and its real and imaginary parts are two real series at once.
 
+### Sorting the roots by order
+
+Some of the roots of $z^{12}=1$ already solve $z^4=1$ or $z^3=1$. The __order__ of a root of unity $z$ is the least $d\ge1$ with $z^d=1$, and then $z^n=1$ exactly when $d\mid n$. The roots of order exactly $n$ are the __primitive__ $n$th roots of unity. They are the powers $e^{2\pi ik/n}$ with $\gcd(k,n)=1$, so there are $\varphi(n)$ of them (N2.4.1). {{ref:fig:orders}} shows the orders for $n=12$.
+
+{{fig:orders}}
+
+Giving each order its own polynomial breaks $x^n-1$ into pieces that do not depend on $n$.
+
+:::theorem cyclotomic | Cyclotomic polynomials | cyclotomic polynomial
+Let $\Phi_n(x)=\prod(x-z)$ over the primitive $n$th roots of unity $z$.
+1. $x^n-1=\displaystyle\prod_{d\mid n}\Phi_d(x)$.
+2. $\Phi_n$ is monic of degree $\varphi(n)$ and has integer coefficients.
+3. If the prime $p$ divides $n$, then $\Phi_{pn}(x)=\Phi_n\left(x^p\right)$.
+:::
+
+__Proof.__ Every root of $x^n-1$ has exactly one order $d$, a divisor of $n$, and every number of such an order is a root. This is part 1. For part 2, suppose that all $\Phi_d$ with $d<n$ are monic with integer coefficients. By part 1, $\Phi_n$ is the quotient of $x^n-1$ by a product of some of them, and division by a monic polynomial with integer coefficients keeps the coefficients integers. For part 3, if $z$ has order $pn$, then $z^p$ has order $n$. So the $\varphi(pn)$ different roots of $\Phi_{pn}$ are roots of $\Phi_n\left(x^p\right)$. Since $p\mid n$, $\varphi(pn)=p\,\varphi(n)$, which is the degree of $\Phi_n\left(x^p\right)$, and both polynomials are monic. $\square$
+
+For a prime $p$, only the root $1$ is removed, so $\Phi_p(x)=1+x+\dots+x^{p-1}$. The others follow by division: $\Phi_1=x-1$, $\Phi_2=x+1$, $\Phi_4=x^2+1$, $\Phi_6=x^2-x+1$, and
+$$x^6-1=(x-1)(x+1)\left(x^2+x+1\right)\left(x^2-x+1\right).$$
+
+{{item:c-cyc}}
+
+{{item:e-chmmc10}}
+
 ### Practice
 
 {{item:p-chmmc19}}
@@ -144,6 +168,8 @@ A sum $\sum kz^k$ is handled as in Section A3.7.4: multiply by $1-z$ and subtrac
 {{item:p-ahsme64}}
 
 {{item:p-bmt19}}
+
+{{item:p-pumac25}}
 
 {{item:p-pumac17}}
 
@@ -303,6 +329,7 @@ A single complex number is the simplest state of all. The pair of real rules $a'
 
 - __Reversal.__ A product of $G$ over the roots of $F$ equals a product of $F$ over the roots of $G$, up to leading coefficients and the sign $(-1)^{mn}$ ({{ref:reverse}}).
 - __Reciprocals.__ When $z^n=1$, $\frac1{a-z}$ is a polynomial in $z$ ({{ref:recip}}). If $z=1$ must be left out, remove it from the polynomial before evaluating ({{ref:deleted}}).
+- __Orders.__ Sorted by order, the roots of $x^n-1$ split it into the polynomials $\Phi_d$ with $d\mid n$, whose coefficients are integers ({{ref:cyclotomic}}).
 - __Filters.__ Samples at $c,c\zeta,\dots,c\zeta^{n-1}$ determine the $n$ weighted class totals and nothing finer ({{ref:wfilter}}). A new radius gives new information; a rotation by a multiple of $\frac{2\pi}n$ does not.
 - __Loci.__ A fractional-linear map sends circles and lines to circles and lines. The image is a line when the curve passes through the pole, and the image of a line misses one point ({{ref:locus}}).
 - __Modes.__ A cyclic rule multiplies each list $\zeta^{rj}$ by a number, so many steps cost a few powers ({{ref:modes}}).
@@ -311,6 +338,7 @@ A single complex number is the simplest state of all. The pair of real rules $a'
 
 - A product over all $n$th roots of unity: evaluate at the roots of the factor instead.
 - A sum of fractions over roots of unity: turn each into a polynomial, or pair $w$ with $\bar w=1-w$.
+- A product over the $k$ with $\gcd(k,n)=1$: it is $\Phi_n$, and repeated primes come out of the index.
 - Coefficients in one residue class: average the samples. An alternating pattern of period $4$: evaluate at $i$.
 - Points of modulus $1$: replace $\bar z$ by $\frac1z$.
 - A condition on $\frac1z$ or $\frac{z-p}{z-q}$: compare distances, and look for the point that is lost.
@@ -323,6 +351,7 @@ Chapter A3.10 closes the book. It starts from the last point of Section A3.9.3: 
 ### Reference cards
 
 - [[roots-of-unity]] The roots, their sum and their factorization.
+- [[cyclotomic-polynomials]] Factoring $x^n-1$ by the orders of its roots.
 - [[roots-of-unity-filter]] Selecting terms by residue class.
 - [[roots-unity-distance-product]] Distances from a point to the vertices of a regular polygon.
 - [[complex-modulus-argument]] Products of moduli and sums of arguments.` },
@@ -436,7 +465,7 @@ The power sums satisfy $s_{k+1}=s_k+s_{k-1}$ with $s_0=2$, $s_1=1$: $2,1,3,4,7,1
       slug: "2024-lehigh-math-contest-28",
       answer: "15625",
       solution: String.raw`Let $P(x)=x^7-5=\prod(x-r_j)$. For each $i$,
-$$\prod_{j=1}^7\left(r_i+r_j\right)=(-1)^7P(-r_i)=-(-5-5)=10.$$
+$$\begin{aligned}\prod_{j=1}^7\left(r_i+r_j\right)&=(-1)^7P(-r_i)\\&=-(-5-5)=10.\end{aligned}$$
 Multiplying over all $i$ gives $10^7$. This counts every pair $i<j$ twice, which is the square we want, and also the diagonal factors $2r_i$, whose product is $2^7\cdot5=640$. So the answer is $\dfrac{10^7}{640}=\boxed{15625}$.`
     },
     "p-pumac19": {
@@ -503,7 +532,7 @@ The {{ref:recip}} with $a=-1$, $n=9$ also gives a polynomial, of degree $8$, nam
 $$\frac{5+\operatorname{Re}z}{|5+z|^2}=\operatorname{Re}\frac{5+\bar z}{|5+z|^2}=\operatorname{Re}\frac1{5+z}.$$
 
 __Sum.__ By the {{ref:recip}} with $a=-5$ and $n$ even,
-$$\sum\frac1{5+z}=-\sum\frac1{-5-z}=-\frac{n(-5)^{n-1}}{5^n-1}=\frac{n\,5^{n-1}}{5^n-1}.$$
+$$\begin{aligned}\sum\frac1{5+z}&=-\sum\frac1{-5-z}\\&=-\frac{n(-5)^{n-1}}{5^n-1}=\frac{n\,5^{n-1}}{5^n-1}.\end{aligned}$$
 This is real, so the sum is $\boxed{\dfrac{2018\cdot5^{2017}}{5^{2018}-1}}$.
 
 __A check on size.__ The mean of the terms is $\frac15$ times $\frac{5^{2018}}{5^{2018}-1}$, almost exactly $\frac15=\frac1{5+0}$. The mean of $\frac1{5+z}$ around the circle is nearly its value at the center.`
@@ -524,6 +553,23 @@ __The meaning.__ A square of a complex number need not be positive. The four num
       choices: [String.raw`It equals $\frac n2$ for every $n\ge1$.`, String.raw`It equals $\frac n2$ when $n$ is odd, and is undefined when $n$ is even.`, String.raw`It equals $0$ when $n$ is odd, because the roots cancel in pairs.`, String.raw`It equals $\frac{n-1}2$ for every $n\ge2$.`],
       answer: "B",
       solution: String.raw`(B). Take $a=-1$ in the {{ref:recip}}: for odd $n$, $\sum\frac1{-1-z}=\frac{n}{-2}$, so the sum is $\frac n2$. For even $n$ the root $z=-1$ makes a denominator $0$. The tempting (A) forgets that condition, which is $a^n\ne1$ in the theorem. (D) is the value after removing the bad root when $n$ is even, by symmetry with part 1 of the {{ref:deleted}}, but then the sum is no longer over all $n$ roots. (C) fails already for $n=1$.`
+    },
+    "c-cyc": {
+      kind: "checkpoint",
+      q: String.raw`Which polynomial is $\Phi_9(x)$?`,
+      choices: [String.raw`$x^8+x^7+\dots+x+1$`, String.raw`$x^6+x^3+1$`, String.raw`$x^6-x^3+1$`, String.raw`$x^4+x^2+1$`],
+      answer: "B",
+      solution: String.raw`By part 3 with $p=3$, $\Phi_9(x)=\Phi_3\left(x^3\right)=x^6+x^3+1$. Also $x^9-1=\left(x^3-1\right)\left(x^6+x^3+1\right)$, and the first factor holds the orders $1$ and $3$. The first choice is $\Phi_3\Phi_9$: it still contains the two roots of order $3$. The degree has to be $\varphi(9)=6$.`
+    },
+    "e-chmmc10": {
+      kind: "example",
+      slug: "2010-chmmc-winter-individual-1",
+      title: "A least common multiple of polynomials",
+      solution: String.raw`__Factor.__ $x^n-1$ is the product of $\Phi_d$ over the divisors $d$ of $n$. Different $\Phi_d$ have no common root, and none of them occurs twice in any $x^n-1$. So the least common multiple needs each of $\Phi_1,\dots,\Phi_{10}$ exactly once.
+
+__Degree.__ It is
+$$\begin{aligned}&\varphi(1)+\varphi(2)+\dots+\varphi(10)\\&\quad=1+1+2+2+4+2+6+4+6+4=\boxed{32}.\end{aligned}$$
+Adding the degrees $1+2+\dots+10=55$ would count the root $1$ ten times.`
     },
     "p-chmmc19": {
       kind: "practice",
@@ -551,6 +597,17 @@ choice $\boxed{\text{(C)}}$. For $n=0$ this gives $1$, as it should.`
       solution: String.raw`The numbers $\zeta=e^{ki\pi/7}$ are the fourteen $14$th roots of unity, and $\dfrac1{1-z\zeta}=\dfrac{z^{-1}}{z^{-1}-\zeta}$. With $a=z^{-1}$ and $n=14$, the sum is
 $$\frac{a\cdot14a^{13}}{a^{14}-1}=\frac{14}{1-z^{14}}.$$
 Here $z$ has modulus $1$ and argument $45^\circ$, so $z^{14}$ has argument $630^\circ$, that is $z^{14}=-i$. The sum is $\dfrac{14}{1+i}=7-7i$, and $a+b=7+7=\boxed{14}$.`
+    },
+    "p-pumac25": {
+      kind: "practice",
+      slug: "2025-pumac-division-a-number-theory-6",
+      answer: "3780",
+      solution: String.raw`The product is $\Phi_{2025}(x)$, with $2025=3^4\cdot5^2$. Part 3 of the {{ref:cyclotomic}} removes a prime from the index as long as it still divides what is left. Used three times with $3$ and once with $5$, it gives
+$$\Phi_{2025}(x)=\Phi_{15}\left(x^{135}\right).$$
+
+__The small polynomial.__ By part 1,
+$$\begin{aligned}\Phi_{15}(x)&=\frac{\left(x^{15}-1\right)(x-1)}{\left(x^3-1\right)\left(x^5-1\right)}\\&=x^8-x^7+x^5-x^4+x^3-x+1.\end{aligned}$$
+Its exponents add up to $8+7+5+4+3+1+0=28$. Each is multiplied by $135$, so the sum is $28\cdot135=\boxed{3780}$.`
     },
     "p-ahsme84": {
       kind: "practice",
@@ -974,7 +1031,7 @@ So the double sum is $2n\cdot\dfrac{n^2}4=\dfrac{n^3}2=\boxed{\dfrac{1030301}2}$
       answer: "197250119/119",
       hints: [String.raw`How does $f(0)$ depend on the five values $f(1),\dots,f(5)$, and which values can each take? Does every choice of values give a polynomial of degree $4$?`],
       solution: String.raw`__The constant term.__ A polynomial of degree at most $4$ is determined by its values at $1,\dots,5$, and its fifth difference is $0$ (A3.3.3). So
-$$f(0)=5f(1)-10f(2)+10f(3)-5f(4)+f(5).$$
+$$\begin{aligned}f(0)&=5f(1)-10f(2)+10f(3)\\&\qquad-5f(4)+f(5).\end{aligned}$$
 Here $f(1)=1$, and $f(2)=\alpha$, $f(3)=\beta$, $f(4)=\gamma$, $f(5)=\delta$ run independently over the square, cube, fourth and fifth roots of unity: $120$ choices.
 
 __The mean over all choices.__ Expand $(5-10\alpha+10\beta-5\gamma+\delta)^5$. The mean of a power of $\alpha$ is $1$ if the exponent is even and $0$ otherwise, and similarly for the others with $3$, $4$ and $5$. In a term of total degree $5$ the exponents of $\alpha,\beta,\gamma,\delta$ must be multiples of $2,3,4,5$, so the surviving terms are
@@ -996,6 +1053,23 @@ So exactly one choice fails, the constant polynomial $f=1$. Its constant term is
 
 The average over the remaining choices is
 $$\frac{120\cdot1643751-1}{119}=\boxed{\frac{197250119}{119}}.$$`
+    },
+    "h-pumac24": {
+      kind: "practice",
+      slug: "2024-pumac-division-a-algebra-8",
+      answer: "1008",
+      hints: [String.raw`After taking out $\omega_n^i$, which numbers $1-\zeta$ are left, and what are their products over all $\zeta$ of one order?`, String.raw`For which orders of $\zeta=\omega_n^{j-i}$ can $i$ have no common factor with $n$ while $j$ has one?`],
+      solution: String.raw`Let $n=2024=8\cdot11\cdot23$, so $\varphi(n)=880$.
+
+__Factors by order.__ $\omega_n^i-\omega_n^j=\omega_n^i(1-\zeta)$ with $\zeta=\omega_n^m$ and $m=j-i$. The numbers $\omega_n^i$ have modulus $1$, so up to such a factor $f(n)$ is a product of numbers $1-\zeta$. The product of $1-\zeta$ over all $\zeta$ of order $d>1$ is $\Phi_d(1)$. It is $q$ if $d$ is a power of the prime $q$, and $1$ otherwise (the argument is in {{ref:p-chmmc20}}).
+
+Multiplying $i$, $j$ and $m$ by a number prime to $n$ only permutes the pairs. So for each $\zeta$ of a given order $d$, the number $N_d$ of pairs $(i,j)$ is the same, and the order $d$ contributes $\Phi_d(1)^{N_d}$. Only prime powers $d$ matter.
+
+__Counting the pairs.__ Let $q^v$ be the full power of $q$ in $n$, and let $\zeta$ have order $q^a$. Then $m$ is a multiple of $\frac n{q^a}$. The other primes of $n$ divide $m$, so they do not divide $j=i+m$. Hence $\gcd(j,n)\ne1$ means $q\mid i+m$. Since $q\nmid i$, this needs $q\nmid m$, that is, $a=v$. In that case $i\equiv-m\pmod q$, which is one of the $q-1$ nonzero classes, and these are equally frequent among the $i$ prime to $n$. So $N=\frac{\varphi(n)}{q-1}$.
+
+__Result.__ The exponents of $2$, $11$ and $23$ are $\frac{880}1$, $\frac{880}{10}$ and $\frac{880}{22}$, and their sum is $880+88+40=\boxed{1008}$.
+
+__A small case.__ For $n=6$ the rule predicts $|f(6)|=2^2\cdot3^1=12$.`
     },
     "h-hmmt07": {
       kind: "practice",
@@ -1044,5 +1118,5 @@ __Sum.__ Over the $22$ values of $x$, the term $1$ gives $22$, and each of the s
     }
   },
   review: { title: "Review Problems", items: ["r-own-prod", "r-ahsme87", "r-own-class", "r-own-image", "r-lehigh19", "r-aime11", "r-chmmc22"] },
-  challenge: { title: "Challenge Problems", items: ["h-smt24", "h-pumac23", "h-pumac25", "h-hmmt07", "h-hmmt13"] }
+  challenge: { title: "Challenge Problems", items: ["h-pumac24", "h-smt24", "h-pumac23", "h-pumac25", "h-hmmt07", "h-hmmt13"] }
 };
