@@ -1,5 +1,10 @@
 # Changelog
 
+**Mark your mistake for every older corrected problem (Claude, 2026-12-24; owner's request).**
+
+- 223 follow-ups, covering every problem whose key, statement or grading was corrected and that had none. Twins share theirs. Many of the answers were recomputed on the way, and no key changed.
+- In `tools/add-problems.py`, `also:` gives a problem's follow-up to the same problem on other papers, and `sub:` serves a problem without a topic.
+
 **The 2026 Pascal, Cayley and Fermat Contests (Claude, 2026-12-24; owner's request).**
 
 - 75 problems, three of them on two papers. Each has its statement and figures, topic, cards, rating, key and a Mark your mistake follow-up. All 75 official answers agree with an independent solution or computation.

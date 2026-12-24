@@ -19,6 +19,8 @@ C: label :: task [card]              one line per step that may need practice: C
                                      R recognition, X carelessness, T timing, N connect
 D: a task for a reader who used another route
 v: how the answer was verified (goes to the review register)
+sub: algebra                         the subject, where the problem has no topic
+also: REF | REF                      the same follow-up for the same problem in other papers
 src: https://...                     sources for the register, if not the paper itself
 
 `same: 2024 PUMaC Division A Algebra, Problem 1` makes the block a second appearance of that problem:
@@ -38,7 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'js/data/problems'
 STEP = {'C': 'concept', 'S': 'starting', 'R': 'recognition', 'X': 'carelessness', 'T': 'timing', 'N': 'connect'}
 SUBJECT = {'alg': 'algebra', 'cp': 'combinatorics', 'geo': 'geometry', 'nt': 'number theory'}
-KEYS = 'cards main alt as tree elo ans fmt letter s i c q D v src same note sub'.split() + list(STEP)
+KEYS = 'cards main alt as tree elo ans fmt letter s i c q D v src same also note sub'.split() + list(STEP)
 slug = lambda ref: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', re.sub(r',?\s*problem\s+', '-', ref.lower())))
 J = lambda v: json.dumps(v, ensure_ascii=False)
 
@@ -95,6 +97,7 @@ def main():
     a = ap.parse_args()
     papers = json.loads(a.papers.read_text()) if a.papers else {}
     blocks = [b for f in a.files for b in parse(f)]
+    blocks += [{**b, 'ref': r} for b in blocks for r in filter(None, b.get('also', '').split(' | '))]
     db = (DATA / 'problem-db.js').read_text()
     cards = set(re.findall(r'"([a-z0-9-]+)":', (ROOT / 'js/data/topic-homes.js').read_text()))
     for f in ROOT.glob('js/data/**/*.js'):
@@ -117,7 +120,8 @@ def main():
             row = existing.get(b['ref'])
             if row is None: err(b, 'not in the database'); continue
             have = set(sum((re.findall(r'"([^"]+)"', x) for x in re.findall(r'(?:cards|alternateCards): \[([^\]]*)\]', row)), []))
-            tree = re.search(r'tree: \[([^\]]*)\]', row); b['nodes'] = re.findall(r'"([^"]+)"', tree.group(1))
+            tree = re.search(r'tree: \[([^\]]*)\]', row); b['nodes'] = re.findall(r'"([^"]+)"', tree.group(1)) if tree else []
+            if not tree and 'sub' not in b: err(b, 'has no topic: give sub:')
             b['have'] = re.findall(r'"([^"]+)"', re.search(r'cards: \[([^\]]*)\]', row).group(1))
         else:
             if b['ref'] in existing: err(b, 'already in the database')
@@ -210,6 +214,8 @@ def main():
     # follow-ups and the register
     f = DATA / 'review-guidance.js'; t = f.read_text().rstrip(); assert t.endswith('\n};'); t = t[:-3]
     g = ROOT / 'tools/data/diagnostic-reviews.json'; reg = json.loads(g.read_text())
+    keyfile = (DATA / 'answer-keys-short.js').read_text()
+    keyed = lambda s: re.findall(r'^    "' + re.escape(s.rsplit('-', 1)[0]) + r'": "(http[^"]+)"', keyfile, re.M)[:1]
     for b in blocks:
         if 'same' in b: continue
         s = slug(b['ref']); assert f'\n  "{s}": {{' not in t, s
@@ -223,7 +229,7 @@ def main():
         t += f',\n  "{s}": ' + json.dumps(entry, indent=2, ensure_ascii=False).replace('\n', '\n  ')
         P = papers.get(paper(b), {})
         r = {'subject': b.get('sub') or SUBJECT[b['nodes'][0].split('.')[0]], 'mathVerified': True, 'cardsReviewed': True, 'followUpsReviewed': True,
-             'verification': b['v'], 'sources': b['src'].split() if 'src' in b else [u for u in (P.get('url'), P.get('solUrl')) if u]}
+             'verification': b['v'], 'sources': b['src'].split() if 'src' in b else [u for u in (P.get('url'), P.get('solUrl')) if u] or keyed(s)}
         if 'elo' in b and not a.followups_only:
             n, why = b['elo'].split(' ; ', 1); r['ratingReview'] = {'elo': int(n), 'reason': f'First rating, {n}: {why}.'}
         if s in reg: raise SystemExit('already reviewed: ' + s)
