@@ -300,28 +300,36 @@ Chapter G2.10 describes curves by a moving point, $(a\cos t,b\sin t)$ for the el
       kind: "checkpoint",
       q: String.raw`A point $(4,y)$ is as far from $(0,1)$ as from the line $y=-1$. Find $y$.`,
       answer: "4",
-      solution: String.raw`The distance to the line is $y+1$ (the point is above it) and the distance to $(0,1)$ is $\sqrt{16+(y-1)^2}$. Squaring, $16+y^2-2y+1=y^2+2y+1$, so $4y=16$ and $y=4$. The point $(4,4)$ satisfies $y=\frac{x^2}4$, as do $(0,0)$ and $(2,1)$.`
+      solution: String.raw`The distance to the line is $y+1$ (the point is above it) and the distance to $(0,1)$ is $\sqrt{16+(y-1)^2}$ ({{ref:fig:c-open}}). Squaring, $16+y^2-2y+1=y^2+2y+1$, so $4y=16$ and $y=4$. The point $(4,4)$ satisfies $y=\frac{x^2}4$, as do $(0,0)$ and $(2,1)$.
+
+{{fig:c-open}}`
     },
     "c-focus": {
       kind: "checkpoint",
       q: String.raw`The parabola $y=\frac{x^2}8$ has its focus at $(0,f)$. Find $f$.`,
       answer: "2",
-      solution: String.raw`$x^2=8y=4\cdot2\cdot y$, so $p=2$ and the focus is $(0,2)$.`
+      solution: String.raw`$x^2=8y=4\cdot2\cdot y$, so $p=2$ and the focus is $(0,2)$ ({{ref:fig:c-focus}}).
+
+{{fig:c-focus}}`
     },
     "c-focal": {
       kind: "checkpoint",
       q: String.raw`The point $P$ on the parabola $y=\frac{x^2}4$ has $x$-coordinate $6$. How far is $P$ from the focus?`,
       answer: "10",
-      solution: String.raw`Here $x^2=4y$, so $p=1$ and $P=(6,9)$. The focal distance is the height plus $p$: $9+1=10$ ({{ref:thm-parabola}}). The direct computation $\sqrt{36+64}=10$ agrees, but the height needs no square root.`
+      solution: String.raw`Here $x^2=4y$, so $p=1$ and $P=(6,9)$ ({{ref:fig:c-focal}}). The focal distance is the height plus $p$: $9+1=10$ ({{ref:thm-parabola}}). The direct computation $\sqrt{36+64}=10$ agrees, but the height needs no square root.
+
+{{fig:c-focal}}`
     },
     "ex-amc11": {
       kind: "example", slug: "2011-amc-12b-14",
       title: "The latus rectum fixes the angle",
-      solution: String.raw`No size is given, so the answer is the same for every parabola, and we may take $x^2=4py$ with any $p$. The segment through the focus perpendicular to $FV$ is the latus rectum, with ends $A=(2p,p)$ and $B=(-2p,p)$, and $V$ is the origin.
+      solution: String.raw`No size is given, so the answer is the same for every parabola, and we may take $x^2=4py$ with any $p$ ({{ref:fig:ex-amc11}}). The segment through the focus perpendicular to $FV$ is the latus rectum, with ends $A=(2p,p)$ and $B=(-2p,p)$, and $V$ is the origin.
 
 Then $VA=VB=\sqrt{4p^2+p^2}=\sqrt5\,p$ and $AB=4p$, and the law of cosines in triangle $AVB$ gives
 $$\cos\angle AVB=\frac{5p^2+5p^2-16p^2}{2\cdot5p^2}=-\frac35,$$
-choice (D). The parameter $p$ cancels, as it had to: all parabolas are similar.`
+choice (D). The parameter $p$ cancels, as it had to: all parabolas are similar.
+
+{{fig:ex-amc11}}`
     },
     "ex-hmmt14": {
       kind: "example", slug: "2014-hmmt-november-theme-7",
@@ -342,29 +350,39 @@ Substituting $y=20-p$ gives $4p(20-p)+(20-p)^2=441$, which simplifies to $3p^2-4
     "p-amc16": {
       kind: "practice", slug: "2016-amc-10b-9",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$B$ and $C$ are symmetric: $(\pm t,t^2)$. The triangle has base $2t$ and height $t^2$ above $A$, so its area is $t^3=64$, $t=4$ and $BC=8$, choice (C).`
+      solution: String.raw`$B$ and $C$ are symmetric: $(\pm t,t^2)$ ({{ref:fig:p-amc16}}). The triangle has base $2t$ and height $t^2$ above $A$, so its area is $t^3=64$, $t=4$ and $BC=8$, choice (C).
+
+{{fig:p-amc16}}`
     },
     "p-umd12": {
       kind: "practice", slug: "2012-umd-hsmc-part-i-7",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The intercepts are $(0,-1)$ and $\left(\pm\frac1{\sqrt a},0\right)$. The triangle is isosceles with base $\frac2{\sqrt a}$ and height $1$; it is equilateral when the height is $\frac{\sqrt3}2$ times the base, $1=\frac{\sqrt3}{\sqrt a}$, so $a=3$, choice (E).`
+      solution: String.raw`The intercepts are $(0,-1)$ and $\left(\pm\frac1{\sqrt a},0\right)$ ({{ref:fig:p-umd12}}). The triangle is isosceles with base $\frac2{\sqrt a}$ and height $1$; it is equilateral when the height is $\frac{\sqrt3}2$ times the base, $1=\frac{\sqrt3}{\sqrt a}$, so $a=3$, choice (E).
+
+{{fig:p-umd12}}`
     },
     "p-amc15k": {
       kind: "practice", slug: "2015-amc-12a-12",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first parabola meets the axes at $(0,-2)$ and $\left(\pm\sqrt{2/a},0\right)$, the second at $(0,4)$ and $\left(\pm\sqrt{4/b},0\right)$. Exactly four points means the $x$-intercepts coincide: $\frac2a=\frac4b$. The kite has diagonals $2\sqrt{2/a}$ and $6$, so its area is $6\sqrt{2/a}=12$, giving $a=\frac12$ and $b=1$: $a+b=1.5$, choice (B).`
+      solution: String.raw`The first parabola meets the axes at $(0,-2)$ and $\left(\pm\sqrt{2/a},0\right)$, the second at $(0,4)$ and $\left(\pm\sqrt{4/b},0\right)$ ({{ref:fig:p-amc15k}}). Exactly four points means the $x$-intercepts coincide: $\frac2a=\frac4b$. The kite has diagonals $2\sqrt{2/a}$ and $6$, so its area is $6\sqrt{2/a}=12$, giving $a=\frac12$ and $b=1$: $a+b=1.5$, choice (B).
+
+{{fig:p-amc15k}}`
     },
     "c-ellipse": {
       kind: "checkpoint",
       q: String.raw`The foci are $(\pm4,0)$ and the sum of the distances is $10$. Where does the curve cross the positive $y$-axis? Enter the $y$-coordinate.`,
       answer: "3",
-      solution: String.raw`On the $y$-axis the two distances are equal, so each is $5$: $\sqrt{16+y^2}=5$, $y=3$. The curve also crosses the $x$-axis at $(\pm5,0)$, where the distances are $9$ and $1$.`
+      solution: String.raw`On the $y$-axis the two distances are equal, so each is $5$: $\sqrt{16+y^2}=5$, $y=3$ ({{ref:fig:c-ellipse}}). The curve also crosses the $x$-axis at $(\pm5,0)$, where the distances are $9$ and $1$.
+
+{{fig:c-ellipse}}`
     },
     "c-area": {
       kind: "checkpoint",
       q: String.raw`Find the area enclosed by $9x^2+25y^2=225$.`,
       answer: "15pi",
-      solution: String.raw`Dividing by $225$, $\frac{x^2}{25}+\frac{y^2}9=1$, so $a=5$, $b=3$ and the area is $\pi ab=15\pi$.`
+      solution: String.raw`Dividing by $225$, $\frac{x^2}{25}+\frac{y^2}9=1$, so $a=5$, $b=3$ and the area is $\pi ab=15\pi$ ({{ref:fig:c-area}}).
+
+{{fig:c-area}}`
     },
     "ex-amc19": {
       kind: "example", slug: "2019-amc-10b-10",
@@ -389,7 +407,9 @@ The equilateral triangle becomes a non-equilateral triangle in the ellipse, and 
     "p-amc06": {
       kind: "practice", slug: "2006-amc-12b-21",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the rectangle have sides $x$, $y$, so $xy=2006$. The ellipse has foci $B$, $D$ and passes through $A$, so $2a=AB+AD=x+y$, and $2c=BD=\sqrt{x^2+y^2}$. Then $b^2=a^2-c^2=\frac{(x+y)^2-(x^2+y^2)}4=\frac{xy}2=1003$. The area $\pi ab=2006\pi$ gives $a=\frac{2006}{\sqrt{1003}}=2\sqrt{1003}$, and the perimeter is $2(x+y)=4a=8\sqrt{1003}$, choice (C).`
+      solution: String.raw`Let the rectangle have sides $x$, $y$, so $xy=2006$ ({{ref:fig:p-amc06}}). The ellipse has foci $B$, $D$ and passes through $A$, so $2a=AB+AD=x+y$, and $2c=BD=\sqrt{x^2+y^2}$. Then $b^2=a^2-c^2=\frac{(x+y)^2-(x^2+y^2)}4=\frac{xy}2=1003$. The area $\pi ab=2006\pi$ gives $a=\frac{2006}{\sqrt{1003}}=2\sqrt{1003}$, and the perimeter is $2(x+y)=4a=8\sqrt{1003}$, choice (C).
+
+{{fig:p-amc06}}`
     },
     "p-amc25": {
       kind: "practice", slug: "2025-amc-12a-14",
@@ -399,20 +419,26 @@ The equilateral triangle becomes a non-equilateral triangle in the ellipse, and 
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-geometry-4",
       answer: "21", prompt: "Enter $a+b+c$.",
-      solution: String.raw`By symmetry the square is centered at the ellipse's center with sides parallel to the axes: vertices $(\pm2,\pm2)$, and the sides $x=\pm2$ pass through the foci, so $c=2$. The vertex $(2,2)$ is at distances $2$ and $\sqrt{16+4}=2\sqrt5$ from the foci, so $2a=2+2\sqrt5$ and $b^2=a^2-c^2=(1+\sqrt5)^2-4=2+2\sqrt5$. The minor axis squared is $4b^2=8+8\sqrt5$, and $a+b+c=8+8+5=21$.`
+      solution: String.raw`By symmetry the square is centered at the ellipse's center with sides parallel to the axes: vertices $(\pm2,\pm2)$, and the sides $x=\pm2$ pass through the foci, so $c=2$ ({{ref:fig:p-pumac12}}). The vertex $(2,2)$ is at distances $2$ and $\sqrt{16+4}=2\sqrt5$ from the foci, so $2a=2+2\sqrt5$ and $b^2=a^2-c^2=(1+\sqrt5)^2-4=2+2\sqrt5$. The minor axis squared is $4b^2=8+8\sqrt5$, and $a+b+c=8+8+5=21$.
+
+{{fig:p-pumac12}}`
     },
     "c-empty": {
       kind: "checkpoint",
       q: String.raw`Two points $F_1$ and $F_2$ are $6$ apart. What is the set of points $P$ with $|PF_1-PF_2|=10$?`,
       choices: ["A hyperbola", "Two rays on line $F_1F_2$", "The empty set", "A pair of crossing lines"],
       answer: "C",
-      solution: String.raw`By the triangle inequality $|PF_1-PF_2|\le F_1F_2=6$ for every $P$, with equality only on the line $F_1F_2$ outside the segment. A difference of $10$ never occurs. A difference of exactly $6$ would give the two rays; a difference less than $6$ gives a hyperbola.`
+      solution: String.raw`By the triangle inequality $|PF_1-PF_2|\le F_1F_2=6$ for every $P$, with equality only on the line $F_1F_2$ outside the segment ({{ref:fig:c-empty}}). A difference of $10$ never occurs. A difference of exactly $6$ would give the two rays; a difference less than $6$ gives a hyperbola.
+
+{{fig:c-empty}}`
     },
     "c-asym": {
       kind: "checkpoint",
       q: String.raw`Far from the origin, the points of $\frac{x^2}9-\frac{y^2}{16}=1$ lie close to the lines $y=\pm mx$. Find $m$.`,
       answer: "4/3",
-      solution: String.raw`$m=\frac ba=\frac43$: from $y^2=\frac{16}9\left(x^2-9\right)$, $\left(\frac yx\right)^2=\frac{16}9\left(1-\frac9{x^2}\right)\to\frac{16}9$.`
+      solution: String.raw`$m=\frac ba=\frac43$: from $y^2=\frac{16}9\left(x^2-9\right)$, $\left(\frac yx\right)^2=\frac{16}9\left(1-\frac9{x^2}\right)\to\frac{16}9$ ({{ref:fig:c-asym}}).
+
+{{fig:c-asym}}`
     },
     "ex-hyp": {
       kind: "example",
@@ -441,12 +467,16 @@ The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a
       kind: "practice",
       problem: String.raw`$F_1=(-5,0)$ and $F_2=(5,0)$ are the foci of $\frac{x^2}9-\frac{y^2}{16}=1$. A point $P$ on the right branch has $PF_1=10$. Find $PF_2$.`,
       answer: "4", prompt: "Enter the distance.",
-      solution: String.raw`On the right branch $PF_1-PF_2=2a=6$, so $PF_2=4$. (Directly, $PF_1=ex+a=\frac53x+3=10$ gives $x=\frac{21}5$, and $PF_2=\frac53x-3=4$.)`
+      solution: String.raw`On the right branch $PF_1-PF_2=2a=6$, so $PF_2=4$ ({{ref:fig:p-hyp}}). (Directly, $PF_1=ex+a=\frac53x+3=10$ gives $x=\frac{21}5$, and $PF_2=\frac53x-3=4$.)
+
+{{fig:p-hyp}}`
     },
     "p-ahsme56": {
       kind: "practice", slug: "1956-ahsme-21",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A line that is not tangent meets a hyperbola in $0$, $1$ or $2$ points: one point happens for lines parallel to an asymptote. Each line here meets the hyperbola, so in $1$ or $2$ points, and the two lines together in $2$, $3$ or $4$. All three occur: for $x^2-y^2=1$, the lines $x=2$ and $y=0$ give $4$ points (two each); $y=0$ and the line $y=x-\frac12$, parallel to an asymptote, give $3$; two lines parallel to the two asymptotes give $2$. Choice (E).`
+      solution: String.raw`A line that is not tangent meets a hyperbola in $0$, $1$ or $2$ points: one point happens for lines parallel to an asymptote ({{ref:fig:p-ahsme56}}). Each line here meets the hyperbola, so in $1$ or $2$ points, and the two lines together in $2$, $3$ or $4$. All three occur: for $x^2-y^2=1$, the lines $x=2$ and $y=0$ give $4$ points (two each); $y=0$ and the line $y=x-\frac12$, parallel to an asymptote, give $3$; two lines parallel to the two asymptotes give $2$. Choice (E).
+
+{{fig:p-ahsme56}}`
     },
     "p-amc17": {
       kind: "practice", slug: "2017-amc-10b-24",
@@ -455,7 +485,9 @@ The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a
         String.raw`The quartic has four roots, and three of them are the vertices. How does the sum of all four compare with the sum of the three?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The vertices of $xy=1$ are $(1,1)$ and $(-1,-1)$; by symmetry let the centroid be $G=(-1,-1)$. An equilateral triangle's centroid is its circumcenter, so the vertices lie on a circle about $G$: $(x+1)^2+\left(\frac1x+1\right)^2=r^2$, which becomes the quartic $x^4+2x^3+\left(2-r^2\right)x^2+2x+1=0$. Its roots add to $-2$, while the three vertices' $x$-coordinates add to $3\cdot(-1)=-3$, so the fourth root is $1$. That root gives $r^2=8$, and the quartic is $(x-1)^2\left(x^2+4x+1\right)$: the vertices are at $x=1$ and $x=-2\pm\sqrt3$. The area is $\frac{3\sqrt3}4r^2=6\sqrt3$, whose square is $108$, choice (C).`
+      solution: String.raw`The vertices of $xy=1$ are $(1,1)$ and $(-1,-1)$; by symmetry let the centroid be $G=(-1,-1)$ ({{ref:fig:p-amc17}}). An equilateral triangle's centroid is its circumcenter, so the vertices lie on a circle about $G$: $(x+1)^2+\left(\frac1x+1\right)^2=r^2$, which becomes the quartic $x^4+2x^3+\left(2-r^2\right)x^2+2x+1=0$. Its roots add to $-2$, while the three vertices' $x$-coordinates add to $3\cdot(-1)=-3$, so the fourth root is $1$. That root gives $r^2=8$, and the quartic is $(x-1)^2\left(x^2+4x+1\right)$: the vertices are at $x=1$ and $x=-2\pm\sqrt3$. The area is $\frac{3\sqrt3}4r^2=6\sqrt3$, whose square is $108$, choice (C).
+
+{{fig:p-amc17}}`
     },
     "ex-complete": {
       kind: "example",
@@ -463,15 +495,19 @@ The invariant $\frac1{r_1^2}+\frac1{r_2^2}$ is the key: perpendicular radii of a
       problem: String.raw`Describe the curve $4x^2+9y^2-8x+18y-23=0$: its center, its semi-axes and its foci.`,
       solution: String.raw`Group the $x$ terms and the $y$ terms, and complete each square:
 $$\begin{gathered}4\left(x^2-2x+1\right)+9\left(y^2+2y+1\right)=23+4+9,\\4(x-1)^2+9(y+1)^2=36.\end{gathered}$$
-Dividing by $36$, $\frac{(x-1)^2}9+\frac{(y+1)^2}4=1$: an ellipse centered at $(1,-1)$ with semi-axes $3$ (horizontal) and $2$ (vertical). Then $c=\sqrt{9-4}=\sqrt5$, and the foci are $\left(1\pm\sqrt5,-1\right)$.
+Dividing by $36$, $\frac{(x-1)^2}9+\frac{(y+1)^2}4=1$: an ellipse centered at $(1,-1)$ with semi-axes $3$ (horizontal) and $2$ (vertical) ({{ref:fig:ex-complete}}). Then $c=\sqrt{9-4}=\sqrt5$, and the foci are $\left(1\pm\sqrt5,-1\right)$.
 
-The only care needed is in the constants: the $+1$ added inside each bracket is multiplied by the coefficient outside, so $4$ and $9$, not $1$ and $1$, go to the right side.`
+The only care needed is in the constants: the $+1$ added inside each bracket is multiplied by the coefficient outside, so $4$ and $9$, not $1$ and $1$, go to the right side.
+
+{{fig:ex-complete}}`
     },
     "c-semi": {
       kind: "checkpoint",
       q: String.raw`The curve $x^2+4y^2-6x+8y-3=0$ is an ellipse. Find its semi-major axis.`,
       answer: "4",
-      solution: String.raw`$(x-3)^2+4(y+1)^2=3+9+4=16$, so $\frac{(x-3)^2}{16}+\frac{(y+1)^2}4=1$: the semi-axes are $4$ and $2$.`
+      solution: String.raw`$(x-3)^2+4(y+1)^2=3+9+4=16$, so $\frac{(x-3)^2}{16}+\frac{(y+1)^2}4=1$: the semi-axes are $4$ and $2$ ({{ref:fig:c-semi}}).
+
+{{fig:c-semi}}`
     },
     "c-degen": {
       kind: "checkpoint",
@@ -497,13 +533,17 @@ The rearrangement was chosen to make perfect squares appear: the terms $y^4$ and
     "p-utah11": {
       kind: "practice", slug: "2011-utah-state-math-contest-senior-31",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac{(x-h)^2}4+\frac{(y-k)^2}9=1$ is an ellipse with horizontal semi-axis $2$ and vertical semi-axis $3$, centered at $(h,k)$. It touches the $y$-axis when $|h|=2$ and the $x$-axis when $|k|=3$, so $h+k\in\{5,1,-1,-5\}$. Of the choices only $-1$ appears, choice (c).`
+      solution: String.raw`$\frac{(x-h)^2}4+\frac{(y-k)^2}9=1$ is an ellipse with horizontal semi-axis $2$ and vertical semi-axis $3$, centered at $(h,k)$ ({{ref:fig:p-utah11}}). It touches the $y$-axis when $|h|=2$ and the $x$-axis when $|k|=3$, so $h+k\in\{5,1,-1,-5\}$. Of the choices only $-1$ appears, choice (c).
+
+{{fig:p-utah11}}`
     },
     "c-tangent": {
       kind: "checkpoint",
       q: String.raw`The line $y=2x+k$ with $k>0$ is tangent to $\frac{x^2}4+\frac{y^2}9=1$. Find $k$.`,
       answer: "5",
-      solution: String.raw`$k^2=a^2m^2+b^2=4\cdot4+9=25$ ({{ref:thm-tangent-line}}), so $k=5$. Notice that $a^2=4$ goes with $x$ and multiplies $m^2$.`
+      solution: String.raw`$k^2=a^2m^2+b^2=4\cdot4+9=25$ ({{ref:thm-tangent-line}}), so $k=5$ ({{ref:fig:c-tangent}}). Notice that $a^2=4$ goes with $x$ and multiplies $m^2$.
+
+{{fig:c-tangent}}`
     },
     "ex-ahsme71": {
       kind: "example", slug: "1971-ahsme-19",
@@ -541,27 +581,37 @@ The small circle touches the parabola at two symmetric points; the large one tou
     "p-bmt18": {
       kind: "practice", slug: "2018-bmt-geometry-7",
       answer: "21/10", prompt: "Enter the slope.",
-      solution: String.raw`The line is $y=mx+29$, and here $a^2=100$ goes with $x$ and $b^2=400$ with $y$. By {{ref:thm-tangent-line}}, $29^2=100m^2+400$, so $m^2=\frac{441}{100}$ and the positive slope is $\frac{21}{10}$.`
+      solution: String.raw`The line is $y=mx+29$, and here $a^2=100$ goes with $x$ and $b^2=400$ with $y$ ({{ref:fig:p-bmt18}}). By {{ref:thm-tangent-line}}, $29^2=100m^2+400$, so $m^2=\frac{441}{100}$ and the positive slope is $\frac{21}{10}$.
+
+{{fig:p-bmt18}}`
     },
     "p-amc12b": {
       kind: "practice", slug: "2012-amc-12b-10",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Eliminate $y^2=25-x^2$: $(x-4)^2+9\left(25-x^2\right)=81$, which simplifies to $x^2+x-20=0$, so $x=4$ or $x=-5$. At $x=4$, $y=\pm3$; at $x=-5$, $y=0$ (one point). The triangle with vertices $(4,\pm3)$ and $(-5,0)$ has area $\frac12\cdot6\cdot9=27$, choice (B).`
+      solution: String.raw`Eliminate $y^2=25-x^2$: $(x-4)^2+9\left(25-x^2\right)=81$, which simplifies to $x^2+x-20=0$, so $x=4$ or $x=-5$ ({{ref:fig:p-amc12b}}). At $x=4$, $y=\pm3$; at $x=-5$, $y=0$ (one point). The triangle with vertices $(4,\pm3)$ and $(-5,0)$ has area $\frac12\cdot6\cdot9=27$, choice (B).
+
+{{fig:p-amc12b}}`
     },
     "p-amc04": {
       kind: "practice", slug: "2004-amc-12b-21",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The extreme values of $\frac yx$ are the slopes of the lines through the origin tangent to the ellipse. Substituting $y=kx$ gives $\left(3k^2+k+2\right)x^2-(11+20k)x+40=0$, which has a double root when $(11+20k)^2=160\left(3k^2+k+2\right)$, that is, $80k^2-280k+199=0$. The two tangent slopes are its roots, and their sum is $\frac{280}{80}=\frac72$, choice (C).`
+      solution: String.raw`The extreme values of $\frac yx$ are the slopes of the lines through the origin tangent to the ellipse ({{ref:fig:p-amc04}}). Substituting $y=kx$ gives $\left(3k^2+k+2\right)x^2-(11+20k)x+40=0$, which has a double root when $(11+20k)^2=160\left(3k^2+k+2\right)$, that is, $80k^2-280k+199=0$. The two tangent slopes are its roots, and their sum is $\frac{280}{80}=\frac72$, choice (C).
+
+{{fig:p-amc04}}`
     },
     "p-columbus15": {
       kind: "practice", slug: "2015-columbus-state-tournament-26",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line $3x+4y=12$ meets the ellipse at $A=(4,0)$ and $B=(0,3)$, so $AB=5$, and an area of $4$ needs a distance of $\frac85$ from $P$ to the line: $3x+4y=12\pm8$. The largest value of $3x+4y$ on the ellipse is $\sqrt{16\cdot9+9\cdot16}=12\sqrt2\approx16.97$, so $3x+4y=20$ misses the ellipse, while $3x+4y=4$ cuts it twice. Two points, choice (B).`
+      solution: String.raw`The line $3x+4y=12$ meets the ellipse at $A=(4,0)$ and $B=(0,3)$, so $AB=5$, and an area of $4$ needs a distance of $\frac85$ from $P$ to the line: $3x+4y=12\pm8$ ({{ref:fig:p-columbus15}}). The largest value of $3x+4y$ on the ellipse is $\sqrt{16\cdot9+9\cdot16}=12\sqrt2\approx16.97$, so $3x+4y=20$ misses the ellipse, while $3x+4y=4$ cuts it twice. Two points, choice (B).
+
+{{fig:p-columbus15}}`
     },
     "p-utah17": {
       kind: "practice", slug: "2017-utah-state-math-contest-senior-36",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The squared distance from $(16,\frac12)$ to $(x,x^2)$ is $(x-16)^2+\left(x^2-\frac12\right)^2=x^4-32x+256+\frac14$. By AM–GM, $x^4+16+16+16\ge4\sqrt[4]{16^3x^4}=32|x|\ge32x$, so $x^4-32x\ge-48$, with equality at $x=2$. The least squared distance is $208.25=\frac{833}4$, and the distance is $\frac{\sqrt{833}}2=\frac72\sqrt{17}$, choice (a).`
+      solution: String.raw`The squared distance from $(16,\frac12)$ to $(x,x^2)$ is $(x-16)^2+\left(x^2-\frac12\right)^2=x^4-32x+256+\frac14$ ({{ref:fig:p-utah17}}). By AM–GM, $x^4+16+16+16\ge4\sqrt[4]{16^3x^4}=32|x|\ge32x$, so $x^4-32x\ge-48$, with equality at $x=2$. The least squared distance is $208.25=\frac{833}4$, and the distance is $\frac{\sqrt{833}}2=\frac72\sqrt{17}$, choice (a).
+
+{{fig:p-utah17}}`
     },
     "ex-aime85": {
       kind: "example", slug: "1985-aime-11",
@@ -576,13 +626,17 @@ Without the reflective property, one would minimize $PF_1+PF_2$ over points $P$ 
       kind: "practice",
       problem: String.raw`An ellipse has foci $(0,0)$ and $(6,8)$ and is tangent to the line $y=-1$. Find the length of its major axis.`,
       answer: "2sqrt(34)", prompt: "Enter the length.",
-      solution: String.raw`Reflect $(0,0)$ in $y=-1$ to get $(0,-2)$. The major axis is its distance to $(6,8)$: $\sqrt{36+100}=2\sqrt{34}$.`
+      solution: String.raw`Reflect $(0,0)$ in $y=-1$ to get $(0,-2)$ ({{ref:fig:p-reflect}}). The major axis is its distance to $(6,8)$: $\sqrt{36+100}=2\sqrt{34}$.
+
+{{fig:p-reflect}}`
     },
     "c-rot": {
       kind: "checkpoint",
       q: String.raw`Through what angle (in degrees, between $0$ and $90$) must the axes be turned to remove the $xy$ term from $3x^2+2xy+3y^2=8$?`,
       answer: "45",
-      solution: String.raw`$A=C=3$, so $\cot2\theta=0$ and $\theta=45^\circ$ ({{ref:thm-rotate}}). With $B^2-4AC=4-36<0$ it is an ellipse, with axes along $y=\pm x$.`
+      solution: String.raw`$A=C=3$, so $\cot2\theta=0$ and $\theta=45^\circ$ ({{ref:thm-rotate}}) ({{ref:fig:c-rot}}). With $B^2-4AC=4-36<0$ it is an ellipse, with axes along $y=\pm x$.
+
+{{fig:c-rot}}`
     },
     "ex-columbus21": {
       kind: "example", slug: "2021-columbus-state-tournament-28",
@@ -596,32 +650,44 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
     "p-utah12": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-28",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The focal sum $2$ makes $a=1$; the foci are $\sqrt2$ apart, so $c=\frac{\sqrt2}2$ and $b^2=\frac12$. The center is $\left(\frac12,\frac12\right)$, the major axis runs along $x+y=1$, and the minor axis along $y=x$, so the ends of the minor axis are $(0,0)$ and $(1,1)$. Only equation (e) passes through both: $0=0$ and $3+2+3-4-4=0$. (Squaring $\sqrt{x^2+(y-1)^2}=2-\sqrt{(x-1)^2+y^2}$ twice derives (e) directly.)`
+      solution: String.raw`The focal sum $2$ makes $a=1$; the foci are $\sqrt2$ apart, so $c=\frac{\sqrt2}2$ and $b^2=\frac12$ ({{ref:fig:p-utah12}}). The center is $\left(\frac12,\frac12\right)$, the major axis runs along $x+y=1$, and the minor axis along $y=x$, so the ends of the minor axis are $(0,0)$ and $(1,1)$. Only equation (e) passes through both: $0=0$ and $3+2+3-4-4=0$. (Squaring $\sqrt{x^2+(y-1)^2}=2-\sqrt{(x-1)^2+y^2}$ twice derives (e) directly.)
+
+{{fig:p-utah12}}`
     },
     "p-hmmt14b": {
       kind: "practice", slug: "2014-hmmt-november-theme-8",
       answer: "-1/2", prompt: "Enter the minimum.",
-      solution: String.raw`Use the tilted coordinates $u=y-x$ and $v=y+x$, which the equation suggests: $v=u^2+3u+3$. Then $y=\frac{u+v}2=\frac{u^2+4u+3}2=\frac{(u+2)^2-1}2$, which is least, $-\frac12$, at $u=-2$ (the point $x=\frac32$, $y=-\frac12$).`
+      solution: String.raw`Use the tilted coordinates $u=y-x$ and $v=y+x$, which the equation suggests: $v=u^2+3u+3$ ({{ref:fig:p-hmmt14b}}). Then $y=\frac{u+v}2=\frac{u^2+4u+3}2=\frac{(u+2)^2-1}2$, which is least, $-\frac12$, at $u=-2$ (the point $x=\frac32$, $y=-\frac12$).
+
+{{fig:p-hmmt14b}}`
     },
     "p-smt21": {
       kind: "practice", slug: "2021-smt-algebra-5",
       answer: "sqrt((sqrt(101)-1)/2)", prompt: "Enter tan(theta).",
-      solution: String.raw`Turning the curve by $\theta$ to reach $(5,0)$ is the same as turning $(5,0)$ by $-\theta$ (or $+\theta$) onto $y=x^2$. A point at distance $5$ from the origin on the parabola has $x^2=y$ and $x^2+y^2=25$, so $y^2+y-25=0$ and $y=\frac{\sqrt{101}-1}2$, $x^2=y$. The smallest turn reaches the nearer such point, whose angle above the $x$-axis has $\tan\theta=\frac yx=\sqrt y=\sqrt{\frac{\sqrt{101}-1}2}$.`
+      solution: String.raw`Turning the curve by $\theta$ to reach $(5,0)$ is the same as turning $(5,0)$ by $-\theta$ (or $+\theta$) onto $y=x^2$ ({{ref:fig:p-smt21}}). A point at distance $5$ from the origin on the parabola has $x^2=y$ and $x^2+y^2=25$, so $y^2+y-25=0$ and $y=\frac{\sqrt{101}-1}2$, $x^2=y$. The smallest turn reaches the nearer such point, whose angle above the $x$-axis has $\tan\theta=\frac yx=\sqrt y=\sqrt{\frac{\sqrt{101}-1}2}$.
+
+{{fig:p-smt21}}`
     },
     "r-umd00": {
       kind: "practice", slug: "2000-umd-hsmc-part-i-16",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`By symmetry the upper vertices are $(\pm t,15-t^2)$ and the side is $2t$, so $15-t^2=2t$, $t=3$, and the area is $36$, choice (E).`
+      solution: String.raw`By symmetry the upper vertices are $(\pm t,15-t^2)$ and the side is $2t$, so $15-t^2=2t$, $t=3$, and the area is $36$, choice (E) ({{ref:fig:r-umd00}}).
+
+{{fig:r-umd00}}`
     },
     "r-amc04b": {
       kind: "practice", slug: "2004-amc-12b-18",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`If $A=(t,4t^2+7t-1)$, then $B=-A$ must also be on the parabola: $-(4t^2+7t-1)=4t^2-7t-1$, so $8t^2=2$ and $t=\pm\frac12$. Then $A=\left(\frac12,\frac72\right)$ and $AB=2\sqrt{\frac14+\frac{49}4}=5\sqrt2$, choice (E).`
+      solution: String.raw`If $A=(t,4t^2+7t-1)$, then $B=-A$ must also be on the parabola: $-(4t^2+7t-1)=4t^2-7t-1$, so $8t^2=2$ and $t=\pm\frac12$ ({{ref:fig:r-amc04b}}). Then $A=\left(\frac12,\frac72\right)$ and $AB=2\sqrt{\frac14+\frac{49}4}=5\sqrt2$, choice (E).
+
+{{fig:r-amc04b}}`
     },
     "r-amc08": {
       kind: "practice", slug: "2008-amc-12b-17",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $A=(-a,a^2)$, $B=(a,a^2)$ and $C=(c,c^2)$. The right angle cannot be at $A$ or $B$ (a vertical line through $A$ meets the parabola only at $A$), so it is at $C$: $(-a-c)(a-c)+\left(a^2-c^2\right)^2=0$, that is, $\left(a^2-c^2\right)^2=a^2-c^2$, so $a^2-c^2=1$. The area is $\frac12\cdot2a\cdot1=a=2008$, and $c^2=2008^2-1=4032063$, whose digits add to $18$, choice (C).`
+      solution: String.raw`Let $A=(-a,a^2)$, $B=(a,a^2)$ and $C=(c,c^2)$ ({{ref:fig:r-amc08}}). The right angle cannot be at $A$ or $B$ (a vertical line through $A$ meets the parabola only at $A$), so it is at $C$: $(-a-c)(a-c)+\left(a^2-c^2\right)^2=0$, that is, $\left(a^2-c^2\right)^2=a^2-c^2$, so $a^2-c^2=1$. The area is $\frac12\cdot2a\cdot1=a=2008$, and $c^2=2008^2-1=4032063$, whose digits add to $18$, choice (C).
+
+{{fig:r-amc08}}`
     },
     "r-ahsme69": {
       kind: "practice", slug: "1969-ahsme-26",
@@ -631,12 +697,16 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
     "r-ahsme58": {
       kind: "practice", slug: "1958-ahsme-22",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`At height $6$, $x^2-x-12=0$, so $x=4$ or $x=-3$. At height $-6$, $x^2-x=0$, so $x=0$ or $x=1$. Rolling down from $x=4$ the particle first reaches $x=1$; from $x=-3$ it first reaches $x=0$. Either way the horizontal distance is $3$, choice (C).`
+      solution: String.raw`At height $6$, $x^2-x-12=0$, so $x=4$ or $x=-3$ ({{ref:fig:r-ahsme58}}). At height $-6$, $x^2-x=0$, so $x=0$ or $x=1$. Rolling down from $x=4$ the particle first reaches $x=1$; from $x=-3$ it first reaches $x=0$. Either way the horizontal distance is $3$, choice (C).
+
+{{fig:r-ahsme58}}`
     },
     "r-amc15b": {
       kind: "practice", slug: "2015-amc-12a-21",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The ellipse $\frac{x^2}{16}+y^2=1$ has foci $\left(\pm\sqrt{15},0\right)$, so the circle's center is $(0,k)$ with $r^2=15+k^2$. Substituting $x^2=16-16y^2$ into the circle $x^2+(y-k)^2=15+k^2$ gives $15y^2+2ky-1=0$. Its roots have product $-\frac1{15}<0$: one positive height and one negative. Each height $y$ gives two points of the ellipse if $|y|<1$, one if $|y|=1$. So there are exactly four points when both roots lie strictly between $-1$ and $1$, that is, when the quadratic is positive at $\pm1$: $14+2k>0$ and $14-2k>0$, or $|k|<7$. Then $r^2=15+k^2$ runs over $[15,64)$, so $r\in\left[\sqrt{15},8\right)$ and $a+b=\sqrt{15}+8$, choice (D).`
+      solution: String.raw`The ellipse $\frac{x^2}{16}+y^2=1$ has foci $\left(\pm\sqrt{15},0\right)$, so the circle's center is $(0,k)$ with $r^2=15+k^2$ ({{ref:fig:r-amc15b}}). Substituting $x^2=16-16y^2$ into the circle $x^2+(y-k)^2=15+k^2$ gives $15y^2+2ky-1=0$. Its roots have product $-\frac1{15}<0$: one positive height and one negative. Each height $y$ gives two points of the ellipse if $|y|<1$, one if $|y|=1$. So there are exactly four points when both roots lie strictly between $-1$ and $1$, that is, when the quadratic is positive at $\pm1$: $14+2k>0$ and $14-2k>0$, or $|k|<7$. Then $r^2=15+k^2$ runs over $[15,64)$, so $r\in\left[\sqrt{15},8\right)$ and $a+b=\sqrt{15}+8$, choice (D).
+
+{{fig:r-amc15b}}`
     },
     "r-aime01": {
       kind: "practice", slug: "2001-aime-i-5",
@@ -644,7 +714,9 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
         String.raw`What angle do the sides from $(0,1)$ make with the $y$-axis? Can the other two vertices be written with one unknown?`
       ],
       answer: "937", prompt: "Enter $m+n$.",
-      solution: String.raw`The other two vertices are $\left(\pm t,1-\sqrt3\,t\right)$, since the sides from $(0,1)$ make $30^\circ$ with the vertical altitude. On the ellipse: $t^2+4\left(1-\sqrt3t\right)^2=4$, so $13t^2=8\sqrt3t$ and $t=\frac{8\sqrt3}{13}$. The side is $2t$, with square $\frac{768}{169}$, and $m+n=937$.`
+      solution: String.raw`The other two vertices are $\left(\pm t,1-\sqrt3\,t\right)$, since the sides from $(0,1)$ make $30^\circ$ with the vertical altitude ({{ref:fig:r-aime01}}). On the ellipse: $t^2+4\left(1-\sqrt3t\right)^2=4$, so $13t^2=8\sqrt3t$ and $t=\frac{8\sqrt3}{13}$. The side is $2t$, with square $\frac{768}{169}$, and $m+n=937$.
+
+{{fig:r-aime01}}`
     },
     "r-hmmt00": {
       kind: "practice", slug: "2000-hmmt-february-geometry-7",
@@ -653,17 +725,23 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
         String.raw`A triangle in a circle whose centroid is the center has its centroid at its circumcenter. What kind of triangle is it?`
       ],
       answer: "9sqrt(3)/2", prompt: "Enter the area.",
-      solution: String.raw`Map the ellipse to the unit circle by $(x,y)\mapsto\left(\frac x2,\frac y3\right)$. This map keeps centroids (it keeps averages of coordinates) and multiplies every area by $\frac16$. A triangle inscribed in a circle with its centroid at the center has centroid equal to circumcenter, so it is equilateral, with area $\frac{3\sqrt3}4$. Back in the ellipse the area is $6\cdot\frac{3\sqrt3}4=\frac{9\sqrt3}2$, whichever triangle it was.`
+      solution: String.raw`Map the ellipse to the unit circle by $(x,y)\mapsto\left(\frac x2,\frac y3\right)$ ({{ref:fig:r-hmmt00}}). This map keeps centroids (it keeps averages of coordinates) and multiplies every area by $\frac16$. A triangle inscribed in a circle with its centroid at the center has centroid equal to circumcenter, so it is equilateral, with area $\frac{3\sqrt3}4$. Back in the ellipse the area is $6\cdot\frac{3\sqrt3}4=\frac{9\sqrt3}2$, whichever triangle it was.
+
+{{fig:r-hmmt00}}`
     },
     "r-ahsme66": {
       kind: "practice", slug: "1966-ahsme-17",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Eliminate $y^2=4-4x^2$: $x^2+16-16x^2=1$, so $x^2=1$, and then $y=0$. The curves meet at $(\pm1,0)$ only, two points, choice (C). (They touch there: both ellipses have $(\pm1,0)$ as vertices.)`
+      solution: String.raw`Eliminate $y^2=4-4x^2$: $x^2+16-16x^2=1$, so $x^2=1$, and then $y=0$ ({{ref:fig:r-ahsme66}}). The curves meet at $(\pm1,0)$ only, two points, choice (C). (They touch there: both ellipses have $(\pm1,0)$ as vertices.)
+
+{{fig:r-ahsme66}}`
     },
     "r-utah18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-30",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A line through $(1,1)$ with slope $s$ meets $y=x^2$ where $x^2-sx+s-1=0$, with roots $1$ and $s-1$. It meets the parabola nowhere else when $s-1=1$, that is, $s=2$, choice (c). (The vertical line $x=1$ also meets the parabola only once, but it has no slope.)`
+      solution: String.raw`A line through $(1,1)$ with slope $s$ meets $y=x^2$ where $x^2-sx+s-1=0$, with roots $1$ and $s-1$ ({{ref:fig:r-utah18}}). It meets the parabola nowhere else when $s-1=1$, that is, $s=2$, choice (c). (The vertical line $x=1$ also meets the parabola only once, but it has no slope.)
+
+{{fig:r-utah18}}`
     },
     "r-umd21": {
       kind: "practice", slug: "2021-umd-hsmc-part-i-25",
@@ -671,14 +749,18 @@ Rotating by the angle with $\tan\theta=3$ would also work, but the square roots 
         String.raw`What is $\frac1{|OA|^2}$ for the point of the ellipse in the direction $\phi$?`
       ],
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A point at angle $\phi$ and distance $r$ from $O$ on the ellipse satisfies $\frac{r^2\cos^2\phi}2+\frac{r^2\sin^2\phi}5=1$, so $\frac1{r^2}=\frac{\cos^2\phi}2+\frac{\sin^2\phi}5$. The angles are $0^\circ,18^\circ,\dots,342^\circ$; over these twenty angles $\sum\cos^2\phi=\sum\sin^2\phi=10$ (the two sums are equal by symmetry and add to $20$). The total is $\frac{10}2+\frac{10}5=7$, choice (E).`
+      solution: String.raw`A point at angle $\phi$ and distance $r$ from $O$ on the ellipse satisfies $\frac{r^2\cos^2\phi}2+\frac{r^2\sin^2\phi}5=1$, so $\frac1{r^2}=\frac{\cos^2\phi}2+\frac{\sin^2\phi}5$ ({{ref:fig:r-umd21}}). The angles are $0^\circ,18^\circ,\dots,342^\circ$; over these twenty angles $\sum\cos^2\phi=\sum\sin^2\phi=10$ (the two sums are equal by symmetry and add to $20$). The total is $\frac{10}2+\frac{10}5=7$, choice (E).
+
+{{fig:r-umd21}}`
     },
     "r-proof": {
       kind: "practice", proof: true,
       problem: String.raw`Prove that the product of the distances from the two foci of the ellipse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ to any tangent line is $b^2$.`,
-      solution: String.raw`A non-vertical tangent is $y=mx+k$ with $k^2=a^2m^2+b^2$ ({{ref:thm-tangent-line}}). The distances from $(\pm c,0)$ are $\frac{|\pm cm+k|}{\sqrt{1+m^2}}$, and their product is
+      solution: String.raw`A non-vertical tangent is $y=mx+k$ with $k^2=a^2m^2+b^2$ ({{ref:thm-tangent-line}}) ({{ref:fig:r-proof}}). The distances from $(\pm c,0)$ are $\frac{|\pm cm+k|}{\sqrt{1+m^2}}$, and their product is
 $$\begin{aligned}\frac{\left|k^2-c^2m^2\right|}{1+m^2}&=\frac{\left|a^2m^2+b^2-\left(a^2-b^2\right)m^2\right|}{1+m^2}\\&=\frac{b^2\left(1+m^2\right)}{1+m^2}=b^2.\end{aligned}$$
-The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.`
+The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.
+
+{{fig:r-proof}}`
     },
     "ch-amc05": {
       kind: "practice", slug: "2005-amc-12b-24",
@@ -687,7 +769,9 @@ The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.`
         String.raw`If one side has slope $2$, what are the slopes of the other two sides of an equilateral triangle?`
       ],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The chord of $y=x^2$ between $x=p$ and $x=q$ has slope $\frac{q^2-p^2}{q-p}=p+q$. So if the vertices have $x$-coordinates $a$, $b$, $c$, the side slopes are $a+b$, $b+c$, $c+a$, and they add to $2(a+b+c)$. The sides of an equilateral triangle make angles $60^\circ$ apart: with one slope $2=\tan\alpha$, the others are $\tan(\alpha\pm60^\circ)=\frac{2\pm\sqrt3}{1\mp2\sqrt3}$, which simplify to $-\frac{8+5\sqrt3}{11}$ and $-\frac{8-5\sqrt3}{11}$ and add to $-\frac{16}{11}$. Then $2(a+b+c)=2-\frac{16}{11}=\frac6{11}$, so the sum is $\frac3{11}$ and $m+n=14$, choice (A).`
+      solution: String.raw`The chord of $y=x^2$ between $x=p$ and $x=q$ has slope $\frac{q^2-p^2}{q-p}=p+q$ ({{ref:fig:ch-amc05}}). So if the vertices have $x$-coordinates $a$, $b$, $c$, the side slopes are $a+b$, $b+c$, $c+a$, and they add to $2(a+b+c)$. The sides of an equilateral triangle make angles $60^\circ$ apart: with one slope $2=\tan\alpha$, the others are $\tan(\alpha\pm60^\circ)=\frac{2\pm\sqrt3}{1\mp2\sqrt3}$, which simplify to $-\frac{8+5\sqrt3}{11}$ and $-\frac{8-5\sqrt3}{11}$ and add to $-\frac{16}{11}$. Then $2(a+b+c)=2-\frac{16}{11}=\frac6{11}$, so the sum is $\frac3{11}$ and $m+n=14$, choice (A).
+
+{{fig:ch-amc05}}`
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-12a-25",
@@ -696,11 +780,13 @@ The vertical tangents $x=\pm a$ give $(a-c)(a+c)=a^2-c^2=b^2$.`
         String.raw`Which coordinates, measured along $(4,3)$ and across it, make both conditions simple?`
       ],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The directrix.__ Both given points are $5$ from the focus, so both are $5$ from the directrix. Write the directrix as $\alpha x+\beta y=\gamma$ with $\alpha^2+\beta^2=1$; then $|4\alpha+3\beta-\gamma|=|{-4\alpha}-3\beta-\gamma|=5$. Either $\gamma=0$, so the directrix passes through the focus and there is no parabola, or $4\alpha+3\beta=0$ and $|\gamma|=5$: the directrix is parallel to $(4,3)$, namely $3x-4y=\pm25$. The two choices are mirror images through the origin and give the same count; take $3x-4y=-25$.
+      solution: String.raw`__The directrix.__ Both given points are $5$ from the focus, so both are $5$ from the directrix ({{ref:fig:ch-amc14}}). Write the directrix as $\alpha x+\beta y=\gamma$ with $\alpha^2+\beta^2=1$; then $|4\alpha+3\beta-\gamma|=|{-4\alpha}-3\beta-\gamma|=5$. Either $\gamma=0$, so the directrix passes through the focus and there is no parabola, or $4\alpha+3\beta=0$ and $|\gamma|=5$: the directrix is parallel to $(4,3)$, namely $3x-4y=\pm25$. The two choices are mirror images through the origin and give the same count; take $3x-4y=-25$.
 
 __The equation.__ Use the perpendicular coordinates $u=4x+3y$ and $v=3x-4y$, for which $u^2+v^2=25\left(x^2+y^2\right)$. The distance to the directrix is $\frac{|v+25|}5$, so the parabola is $u^2+v^2=(v+25)^2$, that is, $u^2=50v+625$.
 
-__The count.__ If $x$ and $y$ are integers, so are $u$ and $v$, and $u^2=50v+625$ makes $5\mid u$; write $u=5w$, so $v=\frac{w^2-25}2$. From $25x=4u+3v=20w+3v$, $5\mid v$, so $5\mid w$: $u=25z$ and $v=\frac{25(z^2-1)}2$, which needs $z$ odd. Conversely every odd $z$ gives integers $x=4z+\frac{3(z^2-1)}2$ and $y=3z-2(z^2-1)$. The condition $|4x+3y|=|u|=25|z|\le1000$ allows the odd $z$ from $-39$ to $39$: $40$ points, choice (B).`
+__The count.__ If $x$ and $y$ are integers, so are $u$ and $v$, and $u^2=50v+625$ makes $5\mid u$; write $u=5w$, so $v=\frac{w^2-25}2$. From $25x=4u+3v=20w+3v$, $5\mid v$, so $5\mid w$: $u=25z$ and $v=\frac{25(z^2-1)}2$, which needs $z$ odd. Conversely every odd $z$ gives integers $x=4z+\frac{3(z^2-1)}2$ and $y=3z-2(z^2-1)$. The condition $|4x+3y|=|u|=25|z|\le1000$ allows the odd $z$ from $-39$ to $39$: $40$ points, choice (B).
+
+{{fig:ch-amc14}}`
     },
     "ch-cmimc17": {
       kind: "practice", slug: "2017-cmimc-geometry-8",
@@ -709,11 +795,13 @@ __The count.__ If $x$ and $y$ are integers, so are $u$ and $v$, and $u^2=50v+625
         String.raw`The distance to the directrix is a linear function of the point. In which direction does it grow fastest?`
       ],
       answer: "96", prompt: "Enter the value.",
-      solution: String.raw`__Distances along BC.__ Put $D$ at the origin with $BC$ on the $x$-axis and $A=(0,h)$. From $AB^2-BD^2=AC^2-DC^2$, $529-BD^2=729-(20-BD)^2$, so $BD=5$, $DC=15$ and $h^2=504$. The directrix $\ell$ is at distance $AB=23$ from $B$ and $AC=27$ from $C$ (both are on the parabola). Along the line $BC$ the distance to $\ell$ changes linearly (both points are on the same side of $\ell$, the side of the focus), by $\frac{27-23}{20}=\frac15$ per unit, so $D$, $5$ units from $B$, is at distance $24$.
+      solution: String.raw`__Distances along BC.__ Put $D$ at the origin with $BC$ on the $x$-axis and $A=(0,h)$ ({{ref:fig:ch-cmimc17}}). From $AB^2-BD^2=AC^2-DC^2$, $529-BD^2=729-(20-BD)^2$, so $BD=5$, $DC=15$ and $h^2=504$. The directrix $\ell$ is at distance $AB=23$ from $B$ and $AC=27$ from $C$ (both are on the parabola). Along the line $BC$ the distance to $\ell$ changes linearly (both points are on the same side of $\ell$, the side of the focus), by $\frac{27-23}{20}=\frac15$ per unit, so $D$, $5$ units from $B$, is at distance $24$.
 
 __The directrix itself.__ Write the distance from $X$ to $\ell$ as $n\cdot X+24$, with $n$ a unit vector; along the $x$-axis it grows at the rate $\frac15$, so $n=\left(\frac15,n_2\right)$ with $n_2^2=\frac{24}{25}$. The point $T=(0,t)$ of line $AD$ on $\ell$ has $n_2t+24=0$, so $t^2=\frac{576}{n_2^2}=600$.
 
-So $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's focal property was used only to turn $AB$ and $AC$ into distances to $\ell$.`
+So $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's focal property was used only to turn $AB$ and $AC$ into distances to $\ell$.
+
+{{fig:ch-cmimc17}}`
     },
     "ch-smt25": {
       kind: "practice", slug: "2025-smt-geometry-6",
@@ -722,7 +810,9 @@ So $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's focal proper
         String.raw`What does the focal distance $FB$ equal?`
       ],
       answer: "54sqrt(6)/25", prompt: "Enter the area.",
-      solution: String.raw`Put the vertex at the origin with the parabola $y^2=4px$ and focus $(p,0)$. The centroid of $A$, $B$, $C$ is on the axis, so the $y$-coordinates of $B$ and $C$ are opposite, and then (since $x=\frac{y^2}{4p}$) their $x$-coordinates are equal: $B=(x_0,y_0)$, $C=(x_0,-y_0)$. The centroid's $x$-coordinate is $\frac{2x_0}3=p$, so $x_0=\frac32p$. The focal distance is $FB=x_0+p=\frac52p=3$, so $p=\frac65$, $x_0=\frac95$ and $y_0^2=4px_0=6p^2$. The area is $\frac12\cdot2y_0\cdot x_0=\sqrt6\,p\cdot\frac32p=\frac32\sqrt6\cdot\frac{36}{25}=\frac{54\sqrt6}{25}$.`
+      solution: String.raw`Put the vertex at the origin with the parabola $y^2=4px$ and focus $(p,0)$ ({{ref:fig:ch-smt25}}). The centroid of $A$, $B$, $C$ is on the axis, so the $y$-coordinates of $B$ and $C$ are opposite, and then (since $x=\frac{y^2}{4p}$) their $x$-coordinates are equal: $B=(x_0,y_0)$, $C=(x_0,-y_0)$. The centroid's $x$-coordinate is $\frac{2x_0}3=p$, so $x_0=\frac32p$. The focal distance is $FB=x_0+p=\frac52p=3$, so $p=\frac65$, $x_0=\frac95$ and $y_0^2=4px_0=6p^2$. The area is $\frac12\cdot2y_0\cdot x_0=\sqrt6\,p\cdot\frac32p=\frac32\sqrt6\cdot\frac{36}{25}=\frac{54\sqrt6}{25}$.
+
+{{fig:ch-smt25}}`
     },
     "ch-smt13": {
       kind: "practice", slug: "2013-smt-geometry-7",
@@ -730,7 +820,9 @@ So $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's focal proper
         String.raw`$CD$ is parallel to $AB$, so it lies on a line $y=x+k$. Can both sides of the square be written through $k$?`
       ],
       answer: "68", prompt: "Enter the sum.",
-      solution: String.raw`$CD$ is parallel to $AB$: it lies on a line $y=x+k$. Its ends are on $y^2=x$, so $y^2-y+k=0$, and the two $y$-values differ by $\sqrt{1-4k}$; the side $CD$ is $\sqrt2\sqrt{1-4k}$. The side $AD$ is the distance between the parallel lines, $\frac{|4-k|}{\sqrt2}$. Equal sides: $(4-k)^2=4(1-4k)$, so $k^2+8k+12=0$ and $k=-2$ or $k=-6$, both with $1-4k>0$. The areas are $\frac{(4-k)^2}2=18$ and $50$, with sum $68$.`
+      solution: String.raw`$CD$ is parallel to $AB$: it lies on a line $y=x+k$ ({{ref:fig:ch-smt13}}). Its ends are on $y^2=x$, so $y^2-y+k=0$, and the two $y$-values differ by $\sqrt{1-4k}$; the side $CD$ is $\sqrt2\sqrt{1-4k}$. The side $AD$ is the distance between the parallel lines, $\frac{|4-k|}{\sqrt2}$. Equal sides: $(4-k)^2=4(1-4k)$, so $k^2+8k+12=0$ and $k=-2$ or $k=-6$, both with $1-4k>0$. The areas are $\frac{(4-k)^2}2=18$ and $50$, with sum $68$.
+
+{{fig:ch-smt13}}`
     },
     "ch-hmmt25": {
       kind: "practice", slug: "2025-hmmt-november-theme-10",
@@ -741,13 +833,15 @@ So $DT^2-DA^2=600-504=96$, for either sign of $n_2$. The parabola's focal proper
       answer: "(sqrt(7)+1)/2", prompt: "Enter the slope.",
       solution: String.raw`__A family of curves through the four points.__ For any numbers $\lambda$, $\mu$, the curve
 $$\begin{aligned}&\lambda\left(x^2+xy+y^2-20\right)\\&\quad+\mu\left(2x^2-xy+y^2-25\right)=0\end{aligned}$$
-passes through all four intersection points. A pair of opposite sides of the parallelogram is a pair of parallel lines, $(y-sx)^2=c^2$, which is a degenerate conic through the four points; so look for members of the family whose quadratic part is a perfect square, $B^2-4AC=0$.
+passes through all four intersection points ({{ref:fig:ch-hmmt25}}). A pair of opposite sides of the parallelogram is a pair of parallel lines, $(y-sx)^2=c^2$, which is a degenerate conic through the four points; so look for members of the family whose quadratic part is a perfect square, $B^2-4AC=0$.
 
 __The condition.__ With $\mu=1$ the quadratic part is $(\lambda+2)x^2+(\lambda-1)xy+(\lambda+1)y^2$, and $B^2-4AC=(\lambda-1)^2-4(\lambda+2)(\lambda+1)=-\left(3\lambda^2+14\lambda+7\right)$. So $\lambda=\frac{-7\pm2\sqrt7}3$, one value for each pair of opposite sides.
 
 __The slopes.__ For such $\lambda$ the quadratic part is $(\lambda+1)\left(y+\frac{\lambda-1}{2(\lambda+1)}x\right)^2$, so the sides have slope $s=\frac{1-\lambda}{2(\lambda+1)}$. With $\lambda=\frac{-7+2\sqrt7}3$, $s=\frac{10-2\sqrt7}{2\left(2\sqrt7-4\right)}=\frac{(5-\sqrt7)(2\sqrt7+4)}{12}=\frac{\sqrt7+1}2$; the other value gives the smaller slope $\frac{1-\sqrt7}2$. The largest slope is $\frac{\sqrt7+1}2$.
 
-The member of the family through the origin ($20\lambda+25\mu=0$) is the pair of diagonals instead: $3x^2-9xy-y^2=0$.`
+The member of the family through the origin ($20\lambda+25\mu=0$) is the pair of diagonals instead: $3x^2-9xy-y^2=0$.
+
+{{fig:ch-hmmt25}}`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme69", "r-umd00", "r-ahsme66", "r-utah18", "r-amc04b", "r-ahsme58", "r-amc08", "r-aime01", "r-hmmt00", "r-umd21", "r-amc15b", "r-proof"] },
