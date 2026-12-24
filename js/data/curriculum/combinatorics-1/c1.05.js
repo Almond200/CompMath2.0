@@ -1251,7 +1251,9 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
     },
     "r-11": {
       kind: "practice", slug: "2011-amc-12a-14", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Above the parabola means $b>a\cdot a^2-b\cdot a$, so $b(a+1)>a^3$. For $a=1$: $b>\frac12$, all $9$ values. For $a=2$: $b>\frac83$, so $7$ values. For $a=3$: $b>\frac{27}4$, so $7,8,9$. For $a=4$: $b>\frac{64}5$, no value, and for larger $a$ the bound is even larger. So $\frac{19}{81}$, choice (E).`
+      solution: String.raw`Above the parabola means $b>a\cdot a^2-b\cdot a$, so $b(a+1)>a^3$ ({{ref:fig:r-11}}). For $a=1$: $b>\frac12$, all $9$ values. For $a=2$: $b>\frac83$, so $7$ values. For $a=3$: $b>\frac{27}4$, so $7,8,9$. For $a=4$: $b>\frac{64}5$, no value, and for larger $a$ the bound is even larger. So $\frac{19}{81}$, choice (E).
+
+{{fig:r-11}}`
     },
     "r-93": {
       kind: "practice", slug: "1993-ahsme-24", answer: "E", prompt: "Enter the letter of your choice.",

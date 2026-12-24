@@ -1023,7 +1023,9 @@ choice (D). With the complement: all committees minus those with both, $\binom{1
     "ex-00p": {
       kind: "example", slug: "2000-pascal-contest-24",
       title: "Subtract the sets that make no triangle",
-      solution: String.raw`Any three of the seven points make a triangle unless they lie on one line. There are $\binom73=35$ sets of three. The bad ones consist of three of the four points on the line: $\binom43=4$. So there are $31$ triangles, choice (D).`
+      solution: String.raw`Any three of the seven points make a triangle unless they lie on one line ({{ref:fig:ex-00p}}). There are $\binom73=35$ sets of three. The bad ones consist of three of the four points on the line: $\binom43=4$. So there are $31$ triangles, choice (D).
+
+{{fig:ex-00p}}`
     },
     "ex-17a": {
       kind: "example", slug: "2017-amc-10a-8",

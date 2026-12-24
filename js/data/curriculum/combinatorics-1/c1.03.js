@@ -690,9 +690,11 @@ Suppose the wife of the man on chair $1$ sits on chair $4$. The man on chair $7$
     },
     "b-15": {
       kind: "practice", slug: "2015-bmmt-individual-6", answer: "18", prompt: "Enter a number.",
-      solution: String.raw`Let $T$ be the set of vertices that are __not__ in $S$. An edge without an endpoint in $S$ has both endpoints in $T$. So the condition says that no two vertices in $T$ are neighbors on the hexagon.
+      solution: String.raw`Let $T$ be the set of vertices that are __not__ in $S$ ({{ref:fig:b-15}}). An edge without an endpoint in $S$ has both endpoints in $T$. So the condition says that no two vertices in $T$ are neighbors on the hexagon.
 
-If $T$ has $0$ or $1$ elements, there are $1$ and $6$ ways. With $2$ elements there are $\binom62-6=9$ ways, since $6$ pairs are neighbors. With $3$ elements every second vertex belongs to $T$, which gives $2$ ways. The sum is $18$.`
+If $T$ has $0$ or $1$ elements, there are $1$ and $6$ ways. With $2$ elements there are $\binom62-6=9$ ways, since $6$ pairs are neighbors. With $3$ elements every second vertex belongs to $T$, which gives $2$ ways. The sum is $18$.
+
+{{fig:b-15}}`
     },
     "b-22c": {
       kind: "practice", slug: "2022-columbus-state-tournament-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -705,12 +707,14 @@ So $N=5\cdot4\cdot(12+39)=1020$ and $x=2040-2022=18$, choice (D).`
     "b-22": {
       kind: "practice", slug: "2022-hmmt-november-general-2", answer: "8", prompt: "Enter a number.",
       hints: [String.raw`Where on the hexagon can the three large numbers stand?`],
-      solution: String.raw`Two numbers of this kind cannot be neighbors, so the three of them are at every second vertex. We call them peaks. The other three numbers are smaller than both neighbors. So $1$ is not a peak and $6$ is one.
+      solution: String.raw`Two numbers of this kind cannot be neighbors, so the three of them are at every second vertex ({{ref:fig:b-22}}). We call them peaks. The other three numbers are smaller than both neighbors. So $1$ is not a peak and $6$ is one.
 - Peaks $4,5,6$: the low numbers $1,2,3$ can go anywhere. The three peaks can be rotated and reflected into a fixed position in exactly one way, and then the low numbers have $3!=6$ orders.
 - Peaks $3,5,6$: the $4$ must stand between $5$ and $6$. The numbers $1$ and $2$ take the other two places in $2$ ways.
 - Any other set fails. The $2$ cannot be a peak, because it would need two smaller neighbors. And with peaks $3,4,6$ the $5$ would have $3$ or $4$ as a neighbor.
 
-There are $6+2=8$ ways.`
+There are $6+2=8$ ways.
+
+{{fig:b-22}}`
     },
     "b-11": {
       kind: "practice", slug: "2011-hmmt-november-theme-1", answer: "5", prompt: "Enter a number.",
@@ -728,13 +732,15 @@ Rotations and reflections are different here. The $7$ can stand at any of $7$ pl
     "b-14": {
       kind: "practice", slug: "2014-amc-10b-24", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The sums from $1$ to $5$ are always possible. What about the numbers that are left out?`, String.raw`For each $n$ the only question is which numbers are neighbors.`],
-      solution: String.raw`All five numbers have the sum $15$. The numbers that are not used in a sum are also consecutive on the circle. So if we can get $n$, we can get $15-n$, too. The sums $1$ to $5$ are single numbers, and so we also get $10$ to $15$. Only $6$ and $9$, and $7$ and $8$ can fail.
+      solution: String.raw`All five numbers have the sum $15$ ({{ref:fig:b-14}}). The numbers that are not used in a sum are also consecutive on the circle. So if we can get $n$, we can get $15-n$, too. The sums $1$ to $5$ are single numbers, and so we also get $10$ to $15$. Only $6$ and $9$, and $7$ and $8$ can fail.
 
 __No sum 6.__ We can write $6$ as $1+5$, $2+4$ or $1+2+3$. The last one means that $4$ and $5$ are neighbors. So in a bad arrangement of this kind $1,5$ are not neighbors, $2,4$ are not, and $4,5$ are not. Then $4$ has the neighbors $1$ and $3$, and $5$ has the neighbors $2$ and $3$. This fixes the circle $1,4,3,5,2$.
 
 __No sum 7.__ We can write $7$ as $2+5$, $3+4$ or $1+2+4$. The last one means that $3$ and $5$ are neighbors. So $3$ has the neighbors $1$ and $2$, and $5$ has the neighbors $1$ and $4$. This fixes the circle $1,3,2,4,5$.
 
-The two circles are different, so there are $2$ bad arrangements, choice (B).`
+The two circles are different, so there are $2$ bad arrangements, choice (B).
+
+{{fig:b-14}}`
     },
     "ex-01": {
       kind: "example", slug: "2001-amc-10-19",
@@ -1057,9 +1063,11 @@ For the smallest number we look at what is missing. $197$ houses have no dog, $3
     "d-19": {
       kind: "practice", slug: "2019-hmmt-november-theme-6", answer: "360", prompt: "Enter a number.",
       hints: [String.raw`Which pieces cannot be eaten at the start? What must happen first?`],
-      solution: String.raw`A corner piece has only $2$ neighbors, so it can always be eaten. Each of the two middle pieces has $3$ neighbors. So a middle piece can be eaten as soon as at least one of its neighbors is gone. An order is bad if a middle piece comes before all of its three neighbors.
+      solution: String.raw`A corner piece has only $2$ neighbors, so it can always be eaten ({{ref:fig:d-19}}). Each of the two middle pieces has $3$ neighbors. So a middle piece can be eaten as soon as at least one of its neighbors is gone. An order is bad if a middle piece comes before all of its three neighbors.
 
-Take one middle piece and its three neighbors. In one fourth of all $6!=720$ orders the middle piece is the first of these four. So $180$ orders are bad because of this piece, and $180$ because of the other one. Both cannot happen at once, because the two middle pieces are neighbors and only one of them comes first. So there are $720-180-180=360$ orders.`
+Take one middle piece and its three neighbors. In one fourth of all $6!=720$ orders the middle piece is the first of these four. So $180$ orders are bad because of this piece, and $180$ because of the other one. Both cannot happen at once, because the two middle pieces are neighbors and only one of them comes first. So there are $720-180-180=360$ orders.
+
+{{fig:d-19}}`
     },
     "pf-two": {
       kind: "practice", proof: true,
@@ -1350,11 +1358,13 @@ So we first arrange $3,4,5,6$ in any order: $4!=24$ ways. Then we put in the $2$
     "ch-11": {
       kind: "practice", slug: "2011-aime-i-5", answer: "144", prompt: "Enter a number.",
       hints: [String.raw`Two neighboring triples share two vertices. What follows for the two vertices they do not share?`, String.raw`How many different positions does the nonagon have when it is rotated?`],
-      solution: String.raw`Two sums of neighbors differ only in one number: $x_1+x_2+x_3$ and $x_2+x_3+x_4$. Both are multiples of $3$, so $x_1$ and $x_4$ have the same remainder on division by $3$. So the vertices $1,4,7$ have equal remainders, and so do $2,5,8$ and $3,6,9$.
+      solution: String.raw`Two sums of neighbors differ only in one number: $x_1+x_2+x_3$ and $x_2+x_3+x_4$ ({{ref:fig:ch-11}}). Both are multiples of $3$, so $x_1$ and $x_4$ have the same remainder on division by $3$. So the vertices $1,4,7$ have equal remainders, and so do $2,5,8$ and $3,6,9$.
 
 Each remainder occurs exactly three times among the digits $1$ to $9$. So the three groups of vertices have the three different remainders. Then each sum has the remainders $0+1+2$, and it is a multiple of $3$. We assign the remainders to the groups in $3!=6$ ways, and within each group we arrange the three digits in $6$ ways: $6\cdot6^3=1296$ labelings.
 
-The digits are all different, so the nine rotations of a labeling are all different. So there are $\frac{1296}9=144$ arrangements.`
+The digits are all different, so the nine rotations of a labeling are all different. So there are $\frac{1296}9=144$ arrangements.
+
+{{fig:ch-11}}`
     },
     "ch-22": {
       kind: "practice", slug: "2022-aime-i-6", answer: "228", prompt: "Enter a number.",

@@ -311,9 +311,11 @@ This chapter ends Volume II. Volume III takes each thread further: Ramsey's theo
       kind: "checkpoint",
       q: String.raw`A __lattice point__ is a point with integer coordinates. What is the least $n$ such that among any $n$ lattice points there are two whose midpoint is also a lattice point?`,
       answer: "5", prompt: "Enter the least $n$.",
-      solution: String.raw`The midpoint of $(a,b)$ and $(c,d)$ is a lattice point exactly when $a+c$ and $b+d$ are both even, that is, when $a\equiv c$ and $b\equiv d\pmod 2$. So sort lattice points by the parities of their coordinates: there are four classes, (even, even), (even, odd), (odd, even), (odd, odd).
+      solution: String.raw`The midpoint of $(a,b)$ and $(c,d)$ is a lattice point exactly when $a+c$ and $b+d$ are both even, that is, when $a\equiv c$ and $b\equiv d\pmod 2$ ({{ref:fig:open-mid}}). So sort lattice points by the parities of their coordinates: there are four classes, (even, even), (even, odd), (odd, even), (odd, odd).
 
-The four points $(0,0)$, $(0,1)$, $(1,0)$, $(1,1)$ lie in different classes, so no two have a lattice midpoint, and $n\ge5$. Among any five lattice points, two lie in the same class by the pigeonhole principle, and their midpoint is a lattice point. So $n=5$.`
+The four points $(0,0)$, $(0,1)$, $(1,0)$, $(1,1)$ lie in different classes, so no two have a lattice midpoint, and $n\ge5$. Among any five lattice points, two lie in the same class by the pigeonhole principle, and their midpoint is a lattice point. So $n=5$.
+
+{{fig:open-mid}}`
     },
     "c-tags": {
       kind: "checkpoint",
@@ -419,9 +421,11 @@ The $n$ even numbers $2,4,\dots,2n$ share the factor $2$, so no two of them are 
       q: String.raw`The rows of an $8\times8$ board are $a$ to $h$ from top to bottom, and the columns $1$ to $8$ from left to right. Two squares are removed. Can the rest be covered by $31$ dominoes when the removed squares are (1) $1a$ and $8a$; (2) $1a$ and $8b$; (3) $1a$ and $8h$?`,
       choices: [String.raw`yes, yes, yes`, String.raw`yes, no, no`, String.raw`no, yes, no`, String.raw`no, no, yes`, String.raw`no, no, no`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Color the board like a chessboard. A domino covers one square of each color, so the two removed squares must have different colors. In (2) and (3) they have the same color: from $1a$ to $8b$ is $7$ columns and $1$ row, and from $1a$ to $8h$ is $7$ columns and $7$ rows, an even number of steps in each case. So (2) and (3) are impossible.
+      solution: String.raw`Color the board like a chessboard ({{ref:fig:c-board}}). A domino covers one square of each color, so the two removed squares must have different colors. In (2) and (3) they have the same color: from $1a$ to $8b$ is $7$ columns and $1$ row, and from $1a$ to $8h$ is $7$ columns and $7$ rows, an even number of steps in each case. So (2) and (3) are impossible.
 
-In (1) the colors differ, but that alone proves nothing: an invariant proves only impossibility, and a covering must be shown. The squares $2a$ to $7a$ take three horizontal dominoes, and each of the seven full rows $b$ to $h$ takes four. The answer is yes, no, no, (B).`
+In (1) the colors differ, but that alone proves nothing: an invariant proves only impossibility, and a covering must be shown. The squares $2a$ to $7a$ take three horizontal dominoes, and each of the seven full rows $b$ to $h$ takes four. The answer is yes, no, no, (B).
+
+{{fig:c-board}}`
     },
     "ex-tokens": {
       kind: "example", slug: "2013-amc-10b-17",
@@ -826,9 +830,11 @@ $$\begin{aligned}E&=\frac23\cdot1+\frac8{30}\cdot2+\frac2{30}\cdot6\\&=\frac{20+
     "r-dominoes": {
       kind: "practice", slug: "2011-pumac-division-a-combinatorics-2",
       answer: "328", prompt: "Enter the number of patterns.",
-      solution: String.raw`Look at the board column by column. A vertical domino makes a column whose two squares differ ($2$ ways). Two horizontal dominoes stacked in columns $i,i+1$ make either two differing columns, a pattern a pair of vertical dominoes also gives, or columns $(c,c)$ and $(\bar c,\bar c)$ with both squares of a column alike ($2$ ways).
+      solution: String.raw`Look at the board column by column ({{ref:fig:r-dominoes}}). A vertical domino makes a column whose two squares differ ($2$ ways). Two horizontal dominoes stacked in columns $i,i+1$ make either two differing columns, a pattern a pair of vertical dominoes also gives, or columns $(c,c)$ and $(\bar c,\bar c)$ with both squares of a column alike ($2$ ways).
 
-So a pattern is a sequence of units: a differing column ($2$ ways) or a pair of alike columns of opposite colors ($2$ ways). The decomposition is unique: reading from the left, an alike column must pair with the next column. If $a_n$ counts patterns of length $n$, then $a_n=2a_{n-1}+2a_{n-2}$ with $a_0=1$, $a_1=2$: $a_2=6$, $a_3=16$, $a_4=44$, $a_5=120$, $a_6=328$.`
+So a pattern is a sequence of units: a differing column ($2$ ways) or a pair of alike columns of opposite colors ($2$ ways). The decomposition is unique: reading from the left, an alike column must pair with the next column. If $a_n$ counts patterns of length $n$, then $a_n=2a_{n-1}+2a_{n-2}$ with $a_0=1$, $a_1=2$: $a_2=6$, $a_3=16$, $a_4=44$, $a_5=120$, $a_6=328$.
+
+{{fig:r-dominoes}}`
     },
     "r-aime84": {
       kind: "practice", slug: "1984-aime-11",
@@ -838,7 +844,9 @@ So a pattern is a sequence of units: a differing column ($2$ ways) or a pair of 
     "r-hmmt19": {
       kind: "practice", slug: "2019-hmmt-november-general-10",
       answer: "175", prompt: "Enter the expected number of paths.",
-      solution: String.raw`There are $\binom{10}5=252$ paths, each through $11$ of the $36$ points. The expected number of paths through the random point is, by double counting the pairs (path, point on it), $\frac{252\cdot11}{36}=77$. So the expected number avoiding it is $252-77=175$.`
+      solution: String.raw`There are $\binom{10}5=252$ paths, each through $11$ of the $36$ points ({{ref:fig:r-hmmt19}}). The expected number of paths through the random point is, by double counting the pairs (path, point on it), $\frac{252\cdot11}{36}=77$. So the expected number avoiding it is $252-77=175$.
+
+{{fig:r-hmmt19}}`
     },
     "r-coins": {
       kind: "practice", slug: "2015-pumac-division-b-combinatorics-2",
@@ -885,11 +893,13 @@ the expected number is $1+\frac73=\frac{10}3$, and $100m+n=1003$.`
     "r-elevator": {
       kind: "practice", slug: "2020-hmmt-november-theme-6",
       answer: "44", prompt: "Enter the number of arrangements.",
-      solution: String.raw`Two lit patterns look the same exactly when one is a translate of the other. Classify a pattern by its bounding box, $h$ rows by $w$ columns with $h\le3$, $w\le2$; the pattern is a subset of that box meeting all four sides, and different subsets of one box look different.
+      solution: String.raw`Two lit patterns look the same exactly when one is a translate of the other ({{ref:fig:r-elevator}}). Classify a pattern by its bounding box, $h$ rows by $w$ columns with $h\le3$, $w\le2$; the pattern is a subset of that box meeting all four sides, and different subsets of one box look different.
 
 $1\times1$: $1$. $1\times2$ and $2\times1$: $1$ each. $3\times1$: the ends lit, the middle free: $2$. $2\times2$: subsets meeting both rows and both columns: the two diagonals, four sets of three, and all four: $7$. $3\times2$: by inclusion–exclusion over the four sides, $64-48+21-6+1=32$.
 
-In all $1+1+1+2+7+32=44$.`
+In all $1+1+1+2+7+32=44$.
+
+{{fig:r-elevator}}`
     },
     "r-subsets": {
       kind: "practice", proof: true,

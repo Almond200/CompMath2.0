@@ -686,7 +686,9 @@ This is $2025$. If $a=2$, it would be too large, so $a=1$ and $111b+11c+d=914$. 
     "a-24m": {
       kind: "practice", slug: "2024-mbmt-upper-algebra-7", answer: "1073", prompt: "Enter a number.",
       hints: [String.raw`For which $x$ is the factor $\lfloor\sqrt x\rfloor$ constant?`],
-      solution: String.raw`For $k^2\le x<(k+1)^2$ the function is $kx$. The region there is a trapezoid with the width $(k+1)^2-k^2=2k+1$ and the parallel sides $k\cdot k^2$ and $k(k+1)^2$. For $k=1$ the area is $\frac{1+4}2\cdot3=\frac{15}2$. For $k=2$ it is $\frac{8+18}2\cdot5=65$. For $k=3$ it is $\frac{27+48}2\cdot7=\frac{525}2$, and for $k=4$ it is $\frac{64+100}2\cdot9=738$. The sum is $270+65+738=1073$.`
+      solution: String.raw`For $k^2\le x<(k+1)^2$ the function is $kx$ ({{ref:fig:a-24m}}). The region there is a trapezoid with the width $(k+1)^2-k^2=2k+1$ and the parallel sides $k\cdot k^2$ and $k(k+1)^2$. For $k=1$ the area is $\frac{1+4}2\cdot3=\frac{15}2$. For $k=2$ it is $\frac{8+18}2\cdot5=65$. For $k=3$ it is $\frac{27+48}2\cdot7=\frac{525}2$, and for $k=4$ it is $\frac{64+100}2\cdot9=738$. The sum is $270+65+738=1073$.
+
+{{fig:a-24m}}`
     },
     "a-10p": {
       kind: "practice", slug: "2010-pumac-division-a-algebra-2", answer: "2077", prompt: "Enter a number.",

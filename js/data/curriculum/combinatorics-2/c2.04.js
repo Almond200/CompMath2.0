@@ -408,13 +408,15 @@ So Jenna wins with $2013$ coins whoever begins, and with $2014$ coins the player
       kind: "example",
       title: "Eating a chocolate bar",
       problem: String.raw`A rectangular chocolate bar has at least two squares. Two players take turns. In each turn a player chooses a remaining square and eats it together with all remaining squares that are above it or to the right of it, or both. The square in the lower left corner is poisoned, and whoever eats it loses. Prove that the first player can force a win.`,
-      solution: String.raw`The game ends, because each turn eats at least one square, and exactly one player eats the poisoned square. So one of the two players can force a win. Suppose it is the second.
+      solution: String.raw`The game ends, because each turn eats at least one square, and exactly one player eats the poisoned square ({{ref:fig:ex-chomp}}). So one of the two players can force a win. Suppose it is the second.
 
 Let the first player begin by eating only the square in the upper right corner. By the assumption the second player has a winning answer. Say it is to choose the square $S$. This eats everything above and to the right of $S$, and the upper right corner belongs to that part.
 
 But then the first player could have chosen $S$ at the very beginning. The corner would have been eaten along with the rest, and exactly the same position would remain, now with the second player to move. Since that position wins for the player who leaves it, the first player wins. This contradicts the assumption. So the first player can force a win. $\square$
 
-The proof does not name the winning first move. For large rectangles no general rule for it is known.`
+The proof does not name the winning first move. For large rectangles no general rule for it is known.
+
+{{fig:ex-chomp}}`
     },
     "c-steal": {
       kind: "checkpoint",
@@ -704,7 +706,9 @@ Now suppose the total $W$ is more than $30$. Among all divisions into two groups
       kind: "checkpoint",
       q: String.raw`Two opposite corner squares are removed from an $8\times8$ chessboard. The remaining $62$ squares are colored as on a chessboard. How many more squares does one color have than the other?`,
       answer: "2",
-      solution: String.raw`Opposite corners have the same color (their row and column numbers have the same parity). The board had $32$ of each color, so $30$ of that color and $32$ of the other remain. The difference is $2$.`
+      solution: String.raw`Opposite corners have the same color (their row and column numbers have the same parity) ({{ref:fig:c-board}}). The board had $32$ of each color, so $30$ of that color and $32$ of the other remain. The difference is $2$.
+
+{{fig:c-board}}`
     },
     "ex-swaps": {
       kind: "example", slug: "2024-amc-10a-6",

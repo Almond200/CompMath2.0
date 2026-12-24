@@ -467,7 +467,9 @@ We know the factorization $360=2^3\cdot3^2\cdot5$. How many divisors does $360$ 
       q: String.raw`Which square tiles cover a floor of $90$ cm by $126$ cm without cutting, and are as large as possible?`,
       choices: [String.raw`$9$ cm`, String.raw`$6$ cm`, String.raw`$18$ cm`, String.raw`$630$ cm`],
       answer: "C",
-      solution: String.raw`$90=2\cdot3^2\cdot5$ and $126=2\cdot3^2\cdot7$. Both have $2\cdot3^2=18$. Tiles of $6$ cm or $9$ cm would fit, too, but they are not the largest. The number $630$ is the smallest length that is a multiple of $90$ and $126$. That is another question.`
+      solution: String.raw`$90=2\cdot3^2\cdot5$ and $126=2\cdot3^2\cdot7$ ({{ref:fig:c-open}}). Both have $2\cdot3^2=18$. Tiles of $6$ cm or $9$ cm would fit, too, but they are not the largest. The number $630$ is the smallest length that is a multiple of $90$ and $126$. That is another question.
+
+{{fig:c-open}}`
     },
     "ex-22a": {
       kind: "example", slug: "2022-amc-10a-7",

@@ -82,4 +82,12 @@ V = cube(f); h = .5
 q = lambda x, y: cubept(x, y, h)
 f.seg(q(0, 0), q(1, 0), "key"); f.seg(q(1, 0), q(1, 1), "key"); f.seg(q(1, 1), q(0, 1), "aux"); f.seg(q(0, 1), q(0, 0), "aux")
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+W15 = [(a, b) for a in range(1, 10) for b in range(1, 10) if b * (a + 1) > a ** 3]; assert len(W15) == 19
+keep(board("r-11", "A board for a from 1 to 9 and b from 1 to 9; in column 1 all nine cells are shaded, in column 2 the cells from 3 up, in column 3 the cells 7, 8, 9", "The $19$ pairs $(a,b)$ that work, with $a$ to the right and $b$ upward.",
+           dict(w=9, h=9, fill=[(a - 1, b - 1) for a, b in W15], tags={**{(i + .5, 0): (str(i + 1), -90) for i in range(9)}, **{(0, i + .5): (str(i + 1), 180) for i in range(9)}}), k=30, pad=1.1))
+# ---- end of the figure pass ----
 done()

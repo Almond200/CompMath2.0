@@ -140,4 +140,34 @@ for x in range(1, 9):
 for x, y in R9: put(f, (x - .5, y - .5), "R", 16)
 put(f, (2.5, 3.5), "P", 16)
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def ring(name, title, cap, rs, r=1, gap=1.2, text=(), w=None):
+    P, giv, circ, tg = {}, "", [], []
+    for i, lab in enumerate(rs):
+        c = (i * (2 * r + gap), 0.0); circ.append((c, r, g))
+        for k, x in enumerate(lab): P[f"~{i}{k}"] = add(c, mul(deg(90 - 360 * k / len(lab)), r)); tg.append((P[f"~{i}{k}"], str(x), 90 - 360 * k / len(lab)))
+    return draw(name, title, cap, P, circ=circ, names={k: "" for k in P}, tags=tg, text=text, width=w)
+from itertools import permutations
+def sums(q): n = len(q); return {sum(q[(i + j) % n] for j in range(l)) for i in range(n) for l in range(1, n + 1)}
+bad = {min(min(p[i:] + p[:i] for i in range(5)), min(p[::-1][i:] + p[::-1][:i] for i in range(5))) for p in permutations(range(1, 6)) if sums(p) != set(range(1, 16))}
+bad = sorted(bad); assert len(bad) == 2
+keep(draw("b-14", "Two circles with the numbers 1 to 5 in the two bad orders", "The two bad arrangements.", {f"~{i}{k}": add((3.4 * i, 0), deg(90 - 72 * k)) for i in range(2) for k in range(5)},
+          circ=[((3.4 * i, 0.0), 1, g) for i in range(2)], names={f"~{i}{k}": "" for i in range(2) for k in range(5)}, tags=[(add((3.4 * i, 0), deg(90 - 72 * k)), str(bad[i][k]), 90 - 72 * k) for i in range(2) for k in range(5)],
+          text=[((3.4 * i, 0), "no " + " or ".join(str(v) for v in range(1, 9) if v not in sums(bad[i]))) for i in range(2)]))
+def hexes(n, d=3.2, k=6): return {f"~{i}{j}": add((d * i, 0), deg(90 - 360 * j / k)) for i in range(n) for j in range(k)}
+P = hexes(2); H = " ".join("-".join(f"~{i}{j}" for j in (0, 1, 2, 3, 4, 5, 0)) for i in range(2))
+keep(draw("b-15", "Two regular hexagons; in the first two opposite vertices are left out, in the second three vertices, every second one", "Vertices that are not in $S$ are marked with a ring. No two of them are neighbors.", P, given=H,
+          names={k: "" for k in P}, circ=[(P[k], .16, "key") for k in ("~00", "~03", "~10", "~12", "~14")]))
+P = {f"~{j}": deg(90 - 60 * j) for j in range(6)}; lab = [6, 1, 4, 2, 5, 3]
+assert all(lab[j] > max(lab[j - 1], lab[(j + 1) % 6]) for j in (0, 2, 4))
+keep(draw("b-22", "A regular hexagon with 6, 1, 4, 2, 5, 3 around it; the numbers 6, 4 and 5 at every second vertex are ringed", "One arrangement. The three peaks are ringed.", P, given="-".join(f"~{j}" for j in (0, 1, 2, 3, 4, 5, 0)),
+          names={k: "" for k in P}, circ=[(P[f"~{j}"], .13, "key") for j in (0, 2, 4)], tags=[(add(P[f"~{j}"], mul(deg(90 - 60 * j), .12 * (j % 2 == 0))), str(lab[j]), 90 - 60 * j) for j in range(6)]))
+keep(board("d-19", "A grid with two rows and three columns; the upper middle piece M and its three neighbors, left, right and below, are shaded", "The middle piece $M$ and its three neighbors.", dict(w=3, h=2, fill=[(1, 1)], fill2=[(0, 1), (2, 1), (1, 0)], text={(1, 1): "_M"}), k=52))
+P = {f"~{j}": deg(90 - 40 * j) for j in range(9)}
+keep(draw("ch-11", "A regular nonagon with vertices 1 to 9. The triangle through vertices 1, 4, 7 is drawn, and the triangle through 2, 5, 8", "Vertices three apart have equal remainders.", P, given="-".join(f"~{j}" for j in list(range(9)) + [0]),
+          key="~0-~3-~6-~0", key2="~1-~4-~7-~1", names={f"~{j}": str(j + 1) for j in range(9)}))
+# ---- end of the figure pass ----
 done()

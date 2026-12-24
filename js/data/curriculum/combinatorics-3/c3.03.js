@@ -309,7 +309,9 @@ __The answer.__ $9-6=\boxed{3}$. Directly: $P$ must avoid $A_2$, so $P$ starts e
       kind: "checkpoint",
       answer: "6",
       q: String.raw`Keep $A_1=(0,0)$ and $A_2=(0,1)$ from {{ref:e-open}}, but move the ends to $B_1=(3,1)$ and $B_2=(3,2)$. Compute $e(A_1,B_1)e(A_2,B_2)-e(A_1,B_2)e(A_2,B_1)$, where $e(X,Y)$ is the number of east-north paths from $X$ to $Y$.`,
-      solution: String.raw`$e(A_1,B_1)=\binom41=4$, $e(A_2,B_2)=\binom41=4$, $e(A_1,B_2)=\binom52=10$ and $e(A_2,B_1)=1$, so the value is $16-10=\boxed6$. By the switching argument of {{ref:e-open}} it is the number of disjoint pairs ($A_1\to B_1$, $A_2\to B_2$).`
+      solution: String.raw`$e(A_1,B_1)=\binom41=4$, $e(A_2,B_2)=\binom41=4$, $e(A_1,B_2)=\binom52=10$ and $e(A_2,B_1)=1$, so the value is $16-10=\boxed6$ ({{ref:fig:c-open}}). By the switching argument of {{ref:e-open}} it is the number of disjoint pairs ($A_1\to B_1$, $A_2\to B_2$).
+
+{{fig:c-open}}`
     },
     "e-partial": {
       kind: "example",
@@ -618,7 +620,9 @@ __The power of two.__ The factor $\frac7{37}$ is odd over odd, so $m$ is the exp
       kind: "checkpoint",
       answer: "0",
       q: String.raw`In the grid of {{ref:e-open}}, how many pairs (path from $A_1$ to $B_2$, path from $A_2$ to $B_1$) share no point?`,
-      solution: String.raw`$\boxed0$: the only path from $A_2=(0,1)$ to $B_1=(2,1)$ runs along $y=1$, and every path from $(0,0)$ to $(2,2)$ crosses that line at a lattice point. This is the hypothesis of {{ref:planar}}.`
+      solution: String.raw`$\boxed0$: the only path from $A_2=(0,1)$ to $B_1=(2,1)$ runs along $y=1$, and every path from $(0,0)$ to $(2,2)$ crosses that line at a lattice point ({{ref:fig:c-order}}). This is the hypothesis of {{ref:planar}}.
+
+{{fig:c-order}}`
     },
     "c-stress": {
       kind: "checkpoint",

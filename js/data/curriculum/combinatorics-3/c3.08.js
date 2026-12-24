@@ -389,15 +389,19 @@ $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{1
       title: "Five people, no triangle",
       answer: "12",
       problem: String.raw`How many red and blue colorings of the edges of $K_5$ (with labeled vertices) have no monochromatic triangle?`,
-      solution: String.raw`__Each vertex.__ If a vertex had three edges of one color, the argument of {{ref:ramsey}} would give a monochromatic triangle. So each vertex has exactly two red and two blue edges, and the red edges form a graph in which every vertex has degree $2$: a union of cycles. With $5$ vertices and no red triangle, it is a single $5$-cycle; and then the blue edges form the complementary $5$-cycle, which has no triangle either.
+      solution: String.raw`__Each vertex.__ If a vertex had three edges of one color, the argument of {{ref:ramsey}} would give a monochromatic triangle ({{ref:fig:e-k5}}). So each vertex has exactly two red and two blue edges, and the red edges form a graph in which every vertex has degree $2$: a union of cycles. With $5$ vertices and no red triangle, it is a single $5$-cycle; and then the blue edges form the complementary $5$-cycle, which has no triangle either.
 
-__The count.__ The $5$-cycles on $5$ labeled vertices number $\frac{4!}2=\boxed{12}$.`
+__The count.__ The $5$-cycles on $5$ labeled vertices number $\frac{4!}2=\boxed{12}$.
+
+{{fig:e-k5}}`
     },
     "c-mantel": {
       kind: "checkpoint",
       answer: "20",
       q: String.raw`What is the largest number of edges in a graph on $9$ vertices with no triangle?`,
-      solution: String.raw`By {{ref:mantel}}, $\left\lfloor\frac{81}4\right\rfloor=\boxed{20}$, attained by the complete bipartite graph with parts of sizes $4$ and $5$.`
+      solution: String.raw`By {{ref:mantel}}, $\left\lfloor\frac{81}4\right\rfloor=\boxed{20}$, attained by the complete bipartite graph with parts of sizes $4$ and $5$ ({{ref:fig:c-mantel}}).
+
+{{fig:c-mantel}}`
     },
     "e-cmimc20": {
       kind: "example",
@@ -414,9 +418,11 @@ __The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2
       title: "At least two triangles",
       answer: "2",
       problem: String.raw`What is the least number of monochromatic triangles in a red and blue coloring of the edges of $K_6$?`,
-      solution: String.raw`__Bound.__ Count the triangles that are not monochromatic by their two vertices where the colors meet: a non-monochromatic triangle has exactly two vertices at which its two edges have different colors. At a vertex with $r$ red and $5-r$ blue edges there are $r(5-r)\le6$ such pairs. So there are at most $\frac{6\cdot6}2=18$ non-monochromatic triangles, and at least $20-18=2$ monochromatic ones.
+      solution: String.raw`__Bound.__ Count the triangles that are not monochromatic by their two vertices where the colors meet: a non-monochromatic triangle has exactly two vertices at which its two edges have different colors ({{ref:fig:p-goodman}}). At a vertex with $r$ red and $5-r$ blue edges there are $r(5-r)\le6$ such pairs. So there are at most $\frac{6\cdot6}2=18$ non-monochromatic triangles, and at least $20-18=2$ monochromatic ones.
 
-__Construction.__ Color red two disjoint triangles and blue the edges between them (the complete bipartite graph $K_{3,3}$): exactly the $\boxed2$ red triangles are monochromatic.`
+__Construction.__ Color red two disjoint triangles and blue the edges between them (the complete bipartite graph $K_{3,3}$): exactly the $\boxed2$ red triangles are monochromatic.
+
+{{fig:p-goodman}}`
     },
     "p-c6": {
       kind: "practice",
@@ -440,7 +446,9 @@ __Construction.__ The order $2,4,1,3$ along the path gives $2+3+2=\boxed7$ ({{re
       kind: "checkpoint",
       answer: "8",
       q: String.raw`Place $1,2,3,4$ on the vertices of a $4$-cycle. What is the largest possible sum of the absolute differences across the $4$ edges?`,
-      solution: String.raw`The bounds are $c_1\le2$, $c_2\le4$, $c_3\le2$, so $M\le8$, and the order $1,3,2,4$ around the cycle gives $2+1+2+3=\boxed8$.`
+      solution: String.raw`The bounds are $c_1\le2$, $c_2\le4$, $c_3\le2$, so $M\le8$, and the order $1,3,2,4$ around the cycle gives $2+1+2+3=\boxed8$ ({{ref:fig:c-cycle}}).
+
+{{fig:c-cycle}}`
     },
     "e-grid23": {
       kind: "example",

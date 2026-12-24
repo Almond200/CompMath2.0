@@ -533,9 +533,11 @@ Times $1000$ this is a solution: $x_0=-5000$, $y_0=12000$. So $x=-5000+18t$ and 
     "ex-00a": {
       kind: "example", slug: "2000-amc-12-16",
       title: "The same number twice",
-      solution: String.raw`Let the square be in row $i$ and column $j$. In the first numbering there are $i-1$ full rows of $17$ before it, so its number is $17(i-1)+j$. In the second one it is $13(j-1)+i$. The two are equal when
+      solution: String.raw`Let the square be in row $i$ and column $j$ ({{ref:fig:ex-00a}}). In the first numbering there are $i-1$ full rows of $17$ before it, so its number is $17(i-1)+j$. In the second one it is $13(j-1)+i$. The two are equal when
 $$16i-12j=4,\qquad\text{so}\qquad4i-3j=1.$$
-One solution is $i=j=1$. All others are $i=1+3t$, $j=1+4t$. With $i\le13$ and $j\le17$ we get $t=0,1,2,3,4$. From one of these squares to the next the number grows by $17\cdot3+4=55$. So the numbers are $1,56,111,166,221$. Their sum is $5\cdot111=555$, choice (D).`
+One solution is $i=j=1$. All others are $i=1+3t$, $j=1+4t$. With $i\le13$ and $j\le17$ we get $t=0,1,2,3,4$. From one of these squares to the next the number grows by $17\cdot3+4=55$. So the numbers are $1,56,111,166,221$. Their sum is $5\cdot111=555$, choice (D).
+
+{{fig:ex-00a}}`
     },
     "ex-13u": {
       kind: "example", slug: "2013-utah-state-math-contest-senior-16",
@@ -674,7 +676,9 @@ and so $y$ is positive, too.`
     "ex-17m": {
       kind: "example", slug: "2017-mbmt-upper-algebra-5",
       title: "The muffins",
-      solution: String.raw`$(a-2)(b-2)=2$ gives the factors $1$ and $2$, so the box has $3$ rows and $4$ columns, or the other way around. With the factors $-1$ and $-2$ one side would be $0$. So $n=12$. Check: a row and a column together have $3+4-1=6$ muffins, which is half.`
+      solution: String.raw`$(a-2)(b-2)=2$ gives the factors $1$ and $2$, so the box has $3$ rows and $4$ columns, or the other way around ({{ref:fig:ex-17m}}). With the factors $-1$ and $-2$ one side would be $0$. So $n=12$. Check: a row and a column together have $3+4-1=6$ muffins, which is half.
+
+{{fig:ex-17m}}`
     },
     "ex-24l": {
       kind: "example", slug: "2024-lehigh-math-contest-13",
@@ -816,7 +820,9 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     },
     "b-21a": {
       kind: "practice", slug: "2021-spring-amc-10b-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With $a$ and $b$ pieces along the sides there are $(a-2)(b-2)$ interior pieces, and they are half of all pieces. So $2(a-2)(b-2)=ab$, or $ab-4a-4b+8=0$. This gives $(a-4)(b-4)=8$. The factors $1\cdot8$ give $5\cdot12=60$, and $2\cdot4$ gives $6\cdot8=48$. Negative factors would make $a$ or $b$ smaller than $3$. The greatest number is $60$, choice (D).`
+      solution: String.raw`With $a$ and $b$ pieces along the sides there are $(a-2)(b-2)$ interior pieces, and they are half of all pieces ({{ref:fig:b-21a}}). So $2(a-2)(b-2)=ab$, or $ab-4a-4b+8=0$. This gives $(a-4)(b-4)=8$. The factors $1\cdot8$ give $5\cdot12=60$, and $2\cdot4$ gives $6\cdot8=48$. Negative factors would make $a$ or $b$ smaller than $3$. The greatest number is $60$, choice (D).
+
+{{fig:b-21a}}`
     },
     "b-15a": {
       kind: "practice", slug: "2015-amc-12a-10", answer: "E", prompt: "Enter the letter of your choice.",
@@ -863,7 +869,9 @@ So $x=4$, choice (E). Megan has $9\cdot4+2\cdot3=42$ coins.`
     "b-15h": {
       kind: "practice", slug: "2015-hmmt-november-theme-2", answer: "88", prompt: "Enter a number.",
       hints: [String.raw`Which product is the sum of the four products, and how is it related to the four numbers?`],
-      solution: String.raw`Let the rows be $a,b$ and $c,d$. The products have the sum $ab+cd+ac+bd=(a+d)(b+c)$. Let $s=a+d$ and $t=b+c$. The eight numbers have the sum $s+t+st=2015$, so $(s+1)(t+1)=2016$. For a small sum the factors should be close together. $44^2<2016<45^2$, and $44$ and $43$ are not divisors, but $42\cdot48=2016$. So the smallest value of $s+t$ is $90-2=88$. It is possible, for example with $a=1,d=40,b=1,c=46$.`
+      solution: String.raw`Let the rows be $a,b$ and $c,d$ ({{ref:fig:b-15h}}). The products have the sum $ab+cd+ac+bd=(a+d)(b+c)$. Let $s=a+d$ and $t=b+c$. The eight numbers have the sum $s+t+st=2015$, so $(s+1)(t+1)=2016$. For a small sum the factors should be close together. $44^2<2016<45^2$, and $44$ and $43$ are not divisors, but $42\cdot48=2016$. So the smallest value of $s+t$ is $90-2=88$. It is possible, for example with $a=1,d=40,b=1,c=46$.
+
+{{fig:b-15h}}`
     },
     "b-18m": {
       kind: "practice", slug: "2018-mmaths-individual-6", answer: "50", prompt: "Enter a number.",

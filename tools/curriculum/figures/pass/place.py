@@ -11,7 +11,7 @@ if gal: code="def keep(f):\n    assert f.name not in %s.figs, f.name\n    %s.fig
 fs.write_text(t[:i]+M+"from quick import *  # noqa: F401,F403,E402\n"+code+"# ---- end of the figure pass ----\n"+t[i:])
 r=subprocess.run([sys.executable,str(fs)],capture_output=True,text=True); print((r.stdout+r.stderr).strip()[-900:])
 if r.returncode: sys.exit(1)
-d=dj.read_text(); names=re.findall(r'draw\("([\w-]+)"',code); done=0
+d=dj.read_text(); names=re.findall(r'(?:draw|keep\(\w+)\("([\w-]+)"',code); done=0
 def cite(s,f):
     # after the first sentence, outside math
     for m in re.finditer(r"\.(?=\s|$)",s):

@@ -579,7 +579,9 @@ __Digit by digit.__ One digit: $1,2,3,4$, so $4$. Two digits: the leading digit 
       kind: "checkpoint",
       answer: "8",
       q: String.raw`How many triples of collinear points are there among the $9$ points of a $3\times3$ grid?`,
-      solution: String.raw`In a grid three points wide, a collinear triple is a whole line of three, and its middle point is the midpoint of the other two. Count by the middle point: the center is the middle of $4$ lines (two axes, two diagonals), each edge midpoint is the middle of $1$ (its side), and a corner of none. The total is $4+4\cdot1=\boxed{8}$.`
+      solution: String.raw`In a grid three points wide, a collinear triple is a whole line of three, and its middle point is the midpoint of the other two ({{ref:fig:c-mid}}). Count by the middle point: the center is the middle of $4$ lines (two axes, two diagonals), each edge midpoint is the middle of $1$ (its side), and a corner of none. The total is $4+4\cdot1=\boxed{8}$.
+
+{{fig:c-mid}}`
     },
     "e-ahsme93": {
       kind: "example",
@@ -699,7 +701,9 @@ Every choice of position and order gives exactly one arrangement: $2002\cdot2=\b
       answer: "C",
       q: String.raw`For the octagon version of {{ref:e-hmmt02}} (numbers $1$ to $8$, adjacent numbers differing by at most $2$), four consecutive vertices read $2,1,3,4$. Which statement is true?`,
       choices: [String.raw`The start breaks a constraint already.`, String.raw`It has exactly two completions, one for each direction around the octagon.`, String.raw`It breaks no constraint, but it has no completion.`, String.raw`Whether it has a completion depends on the numbers placed last.`],
-      solution: String.raw`(C). The differences $1$, $2$, $1$ are allowed, so nothing is broken yet, and (A) is false. The empty neighbor of $2$ needs a value within $2$ of $2$: $1$, $3$ and $4$ are used, so no value remains. By part 3 of {{ref:forced}} the start has no completion, whatever is placed later, which rules out (B) and (D).`
+      solution: String.raw`(C) ({{ref:fig:c-deadend}}). The differences $1$, $2$, $1$ are allowed, so nothing is broken yet, and (A) is false. The empty neighbor of $2$ needs a value within $2$ of $2$: $1$, $3$ and $4$ are used, so no value remains. By part 3 of {{ref:forced}} the start has no completion, whatever is placed later, which rules out (B) and (D).
+
+{{fig:c-deadend}}`
     },
     "e-qi": {
       kind: "example",

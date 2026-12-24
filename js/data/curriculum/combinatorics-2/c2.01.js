@@ -381,7 +381,9 @@ The answer is $6+14+16+15+10=61$.`
       kind: "checkpoint",
       q: String.raw`How many squares, of all sizes, are formed by the lines of a $4\times4$ grid of unit squares?`,
       answer: "30",
-      solution: String.raw`A $k\times k$ square fits in $(5-k)^2$ positions: $16+9+4+1=30$.`
+      solution: String.raw`A $k\times k$ square fits in $(5-k)^2$ positions: $16+9+4+1=30$ ({{ref:fig:c-squares}}).
+
+{{fig:c-squares}}`
     },
     "ex-ahsme95": {
       kind: "example", slug: "1995-ahsme-9",

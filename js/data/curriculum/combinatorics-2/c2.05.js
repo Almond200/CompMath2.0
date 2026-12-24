@@ -302,7 +302,9 @@ Chapter C2.6 makes the table a general method: it asks what must be recorded at 
       kind: "checkpoint",
       q: String.raw`In how many ways can a $2\times4$ board be tiled by four $1\times2$ dominoes? List them.`,
       answer: "5",
-      solution: String.raw`By the number of vertical dominoes: four vertical ($1$ way); two vertical and one horizontal pair (the pair stacked in columns $1$–$2$, $2$–$3$ or $3$–$4$: $3$ ways); no vertical (two horizontal pairs: $1$ way). Total $5$.`
+      solution: String.raw`By the number of vertical dominoes: four vertical ($1$ way); two vertical and one horizontal pair (the pair stacked in columns $1$–$2$, $2$–$3$ or $3$–$4$: $3$ ways); no vertical (two horizontal pairs: $1$ way) ({{ref:fig:open-list}}). Total $5$.
+
+{{fig:open-list}}`
     },
     "c-stairs": {
       kind: "checkpoint",
@@ -430,21 +432,27 @@ __Counting.__ The lengths are $4j+5$ and $4j+6$, at most $100$: $j=0,\dots,23$ i
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-29",
       answer: "64", prompt: "Enter the number of paths.",
-      solution: String.raw`__The state is the distance from the diagonal.__ The letter in row $r$, column $c$ depends only on $d=|r-c|$: $\mathrm L,\mathrm E,\mathrm H,\mathrm I,\mathrm G,\mathrm H$ for $d=0,1,\dots,5$. Each move changes $d$ by exactly $1$. Spelling LEHIGH needs $d=0,1,2,3,4$ and then an $\mathrm H$; from $d=4$ the next square has $d=3$ (an $\mathrm I$) or $d=5$. So $d$ rises by $1$ at every move, and the path ends at a corner with $d=5$.
+      solution: String.raw`__The state is the distance from the diagonal.__ The letter in row $r$, column $c$ depends only on $d=|r-c|$: $\mathrm L,\mathrm E,\mathrm H,\mathrm I,\mathrm G,\mathrm H$ for $d=0,1,\dots,5$ ({{ref:fig:p-lehigh03}}). Each move changes $d$ by exactly $1$. Spelling LEHIGH needs $d=0,1,2,3,4$ and then an $\mathrm H$; from $d=4$ the next square has $d=3$ (an $\mathrm I$) or $d=5$. So $d$ rises by $1$ at every move, and the path ends at a corner with $d=5$.
 
-__Count backward from the corner.__ From the top-right corner, a path back to the diagonal makes $5$ moves, each left or down; every such choice stays in the table and ends on the diagonal. That is $2^5=32$ paths, and $32$ more for the other corner: $64$.`
+__Count backward from the corner.__ From the top-right corner, a path back to the diagonal makes $5$ moves, each left or down; every such choice stays in the table and ends on the diagonal. That is $2^5=32$ paths, and $32$ more for the other corner: $64$.
+
+{{fig:p-lehigh03}}`
     },
     "c-block": {
       kind: "checkpoint",
       q: String.raw`How many paths with unit steps right and up go from $(0,0)$ to $(2,2)$ without passing through $(1,1)$?`,
       answer: "2",
-      solution: String.raw`Of the $\binom42=6$ words, the four that start $RU$ or $UR$ pass through $(1,1)$. Only $RRUU$ and $UURR$ are left: $2$ paths.`
+      solution: String.raw`Of the $\binom42=6$ words, the four that start $RU$ or $UR$ pass through $(1,1)$ ({{ref:fig:c-block}}). Only $RRUU$ and $UURR$ are left: $2$ paths.
+
+{{fig:c-block}}`
     },
     "c-arrive": {
       kind: "checkpoint",
       q: String.raw`With unit steps right and up and no blocked points, $3$ paths go from $(0,0)$ to $(1,2)$ and $3$ go to $(2,1)$. How many go to $(2,2)$?`,
       answer: "6",
-      solution: String.raw`Every path to $(2,2)$ arrives from $(1,2)$ or from $(2,1)$, and each path to one of those points extends to $(2,2)$ in one way. So $3+3=6$, which agrees with $\binom42=6$.`
+      solution: String.raw`Every path to $(2,2)$ arrives from $(1,2)$ or from $(2,1)$, and each path to one of those points extends to $(2,2)$ in one way ({{ref:fig:c-arrive}}). So $3+3=6$, which agrees with $\binom42=6$.
+
+{{fig:c-arrive}}`
     },
     "ex-aime18": {
       kind: "example", slug: "2018-aime-ii-8",
@@ -499,7 +507,9 @@ Every such choice keeps away from the forbidden points, since only the sums matt
       kind: "checkpoint",
       q: String.raw`Fill in the table for paths with unit steps right and up from $(0,0)$ to $(3,2)$. How many are there?`,
       answer: "10",
-      solution: String.raw`Rows from the bottom: $1,1,1,1$; then $1,2,3,4$; then $1,3,6,10$. This agrees with $\binom52=10$.`
+      solution: String.raw`Rows from the bottom: $1,1,1,1$; then $1,2,3,4$; then $1,3,6,10$ ({{ref:fig:c-lattice}}). This agrees with $\binom52=10$.
+
+{{fig:c-lattice}}`
     },
     "ex-lattice": {
       kind: "example",

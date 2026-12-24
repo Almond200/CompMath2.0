@@ -461,7 +461,9 @@ __Inversion.__ By part 3, the allowed assignments number $24-7\cdot6+15\cdot2-10
       problem: String.raw`How many permutations $\sigma$ of $\{1,2,3,4\}$ avoid the cells $(1,1),(1,2),(2,1)$ and $(3,3),(3,4),(4,3),(4,4)$, where the cell $(i,j)$ means $\sigma(i)=j$?`,
       solution: String.raw`The two groups of cells use rows $\{1,2\}$, columns $\{1,2\}$ and rows $\{3,4\}$, columns $\{3,4\}$, so by part 2 of {{ref:rook}} the rook polynomial is
 $$\begin{aligned}&(1+3x+x^2)(1+4x+2x^2)\\&\quad=1+7x+15x^2+10x^3+2x^4.\end{aligned}$$
-By part 3 the count is $24-42+30-10+2=\boxed4$. The rook numbers agree with those of {{ref:e-stair}} except $r_4$, and the counts differ by exactly that.`
+By part 3 the count is $24-42+30-10+2=\boxed4$ ({{ref:fig:p-blocks}}). The rook numbers agree with those of {{ref:e-stair}} except $r_4$, and the counts differ by exactly that.
+
+{{fig:p-blocks}}`
     },
     "p-hmmt20": {
       kind: "practice",
@@ -476,7 +478,9 @@ __Counting.__ Choose the two odd rows and two odd columns of the white squares t
       kind: "checkpoint",
       answer: "7",
       q: String.raw`In a $3\times3$ grid, how many cells must be red for two diagonal $2\times2$ squares (top left and bottom right) to be red at the same time?`,
-      solution: String.raw`They share only the center cell, so $4+4-1=\boxed7$ cells. Two side-by-side squares share two cells and need only $6$: two pairs of squares of the same size have different intersections.`
+      solution: String.raw`They share only the center cell, so $4+4-1=\boxed7$ cells ({{ref:fig:c-pattern}}). Two side-by-side squares share two cells and need only $6$: two pairs of squares of the same size have different intersections.
+
+{{fig:c-pattern}}`
     },
     "e-aime01": {
       kind: "example",

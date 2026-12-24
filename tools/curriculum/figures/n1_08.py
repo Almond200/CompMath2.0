@@ -95,4 +95,28 @@ f = Fig("ngon", "A regular polygon with the vertices A1, A2 and An, an equilater
 polygon(f, L, "aux"); polygon(f, V, "given"); polygon(f, [A1, T, A2], "key")
 for t, v in (("A₁", (A1[0] + .25, A1[1] - .4)), ("A₂", (A2[0] + .1, A2[1] - .42)), ("Aₙ", (An[0] + .42, An[1] - .12)), ("B", (T[0] + .35, T[1] + .15))): put(f, v, t)
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+def tilings(w, h, tiles):
+    out = []
+    def go(done, used):
+        fr = [(x, y) for x in range(w) for y in range(h) if (x, y) not in used]
+        if not fr: out.append(tuple(done)); return
+        x, y = fr[0]
+        for a, b in tiles:
+            c = {(x + i, y + j) for i in range(a) for j in range(b)}
+            if x + a <= w and y + b <= h and not c & used: go(done + [(x, y, a, b)], used | c)
+    go([], set()); return out
+keep(board("ex-17m", "An array with 3 rows and 4 columns; the top row and the left column are shaded, 6 of the 12 squares", "The top row and the left column have $6$ of the $12$ muffins.", dict(w=4, h=3, fill=[(x, y) for x in range(4) for y in range(3) if y == 2 or x == 0]), k=40))
+keep(board("b-21a", "A pan cut into 5 by 12 pieces; the 30 pieces along the border are shaded and 30 are inside", "The $5\\times12$ pan with $30$ pieces along the perimeter and $3\\cdot10=30$ inside.", dict(w=12, h=5, fill=[(x, y) for x in range(12) for y in range(5) if x in (0, 11) or y in (0, 4)]), k=27))
+keep(board("b-15h", "A 2 by 2 grid with a, b in the upper and c, d in the lower row; the products ab, cd stand at the rows and ac, bd below the columns", "The four numbers and the four products.", dict(w=2, h=2, text={(0, 1): "a", (1, 1): "b", (0, 0): "c", (1, 0): "d"}, tags={(2, 1.5): ("ab", 0), (2, .5): ("cd", 0), (.5, 0): ("ac", -90), (1.5, 0): ("bd", -90)}), k=52, pad=.9))
+Q = [(1 + 3 * t, 1 + 4 * t) for t in range(5)]; assert all(17 * (i - 1) + j == 13 * (j - 1) + i for i, j in Q)
+keep(board("ex-00a", "A board with 13 rows and 17 columns; the five squares with equal numbers are shaded, from the upper left to the lower right corner in steps of 3 rows and 4 columns", "The five squares: $1,56,111,166,221$.", dict(w=17, h=13, grid="aux", fill=[(j - 1, 13 - i) for i, j in Q], text={}), k=20))
+assert [17 * (i - 1) + j for i, j in Q] == [1, 56, 111, 166, 221]
+# ---- end of the figure pass ----
 done()

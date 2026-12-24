@@ -110,4 +110,22 @@ f = Fig("rook", "A board with eight columns and eight rows. A rook, drawn as a c
 cell(f, 7, 7); grid(f, 8, 8); f.circle((2.5, .5), .36, "key"); put(f, (2.5, .5), "R", 14)
 f.arrow((2.95, .5), (4.5, .5), "key"); f.arrow((2.5, .95), (2.5, 2.5), "key")
 keep(f)
+# ---- problems drawn in the figure pass (2026-12-23) ----
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
+    return {n + "%d%d%d" % (i, j, k): add(f((x0 + a * i, y0 + b * j, z0 + c * k)), sh) for i in (0, 1) for j in (0, 1) for k in (0, 1)}
+vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
+keep(board("c-board", "Two boards with the center marked. On the 2 by 4 board the center is a corner of four squares; a domino and its turned copy do not overlap. On the 1 by 6 board the middle domino is its own copy", "Left: a domino and its turned copy. Right: the domino in the middle is its own copy.", dict(w=4, h=4, dom=[(0, 2, 2, 1), (2, 1, 2, 1)], dots={(2, 2): None}), dict(w=6, h=1, dom=[(2, 0, 2, 1)], dots={(3, .5): None}), k=32))
+M = [[2, 7, 6], [9, 5, 1], [4, 3, 8]]; X = [[v - 1 for v in r] for r in M]; assert all(sum(r) == 12 for r in X) and all(sum(c) == 12 for c in zip(*X))
+keep(board("r-01l", "Two 3 by 3 squares. The first has the exponents 1 6 5, 8 4 0, 3 2 7 with the sum 12 in every row and column; the second has the powers of two 2 64 32, 256 16 1, 8 4 128", "The exponents, with the sum $12$ in each line, and the powers of $2$.", dict(w=3, h=3, text={(c, 2 - r): X[r][c] for r in range(3) for c in range(3)}), dict(w=3, h=3, text={(c, 2 - r): 2 ** X[r][c] for r in range(3) for c in range(3)}), k=44))
+Q = [0, 1, 2, 3, 4, 3, 4, 3, 2, 1, 0, 1]; Q = [0, 1, 2, 3, 4, 3, 2, 3, 2, 1, 2, 1]; assert sum(Q) == 24 and all(abs(Q[i] - Q[i - 1]) == 1 for i in range(12))
+P = {f"~{i}": deg(90 - 30 * i) for i in range(12)}
+keep(draw("ch-25", "Twelve numbers around a circle: 0, 1, 2, 3, 4, 3, 2, 3, 2, 1, 2, 1", "Twelve integers with the sum $24$.", P, circ=[(O, 1, g)], names={k: "" for k in P}, tags=[(P[f"~{i}"], str(Q[i]), 90 - 30 * i) for i in range(12)]))
+def mm(c): gg = 100 // c; b = 20 // c; d = 20 // gg; return [[50, b, c], [d, 10, 1000 // (d * 10)], [gg, 1000 // (gg * 2), 2]]
+MM = [mm(c) for c in (20, 10, 5)]
+for m in MM: assert all(math.prod(r) == 1000 for r in m) and all(math.prod(c) == 1000 for c in zip(*m)) and m[0][2] * 10 * m[2][0] == 1000
+keep(board("ch-04", "The three multiplicative magic squares, with g equal to 5, 10 and 20", "The three squares. Every line has the product $1000$.", *[dict(w=3, h=3, fill=[(0, 0)], text={(c, 2 - r): m[r][c] for r in range(3) for c in range(3)}) for m in MM], k=34, gap=.7))
+# ---- end of the figure pass ----
 done()

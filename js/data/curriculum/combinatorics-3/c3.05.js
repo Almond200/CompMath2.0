@@ -377,7 +377,9 @@ __Check.__ A nonconstant word is cut by its runs into pairs of letters: choose a
       title: "Tiling a ring",
       answer: "123",
       problem: String.raw`A ring of $10$ cells (cell $10$ next to cell $1$) is tiled by squares covering one cell and dominoes covering two neighboring cells; a domino may cover cells $10$ and $1$. How many tilings are there?`,
-      solution: String.raw`Read the cells $1,\dots,10$ with the state "the previous cell was the first half of a domino" or not. The matrix is $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ (from a free cell, place a square or start a domino; after a first half, finish it). Each tiling gives one closed history, the state at cell $1$ telling whether a domino covers cells $10$ and $1$. So the count is $\operatorname{tr}\begin{pmatrix}1&1\\1&0\end{pmatrix}^{10}=L_{10}=\boxed{123}$, the Lucas number, where $L_n=L_{n-1}+L_{n-2}$ with $L_1=1$, $L_2=3$.`
+      solution: String.raw`Read the cells $1,\dots,10$ with the state "the previous cell was the first half of a domino" or not ({{ref:fig:p-lucas}}). The matrix is $\begin{pmatrix}1&1\\1&0\end{pmatrix}$ (from a free cell, place a square or start a domino; after a first half, finish it). Each tiling gives one closed history, the state at cell $1$ telling whether a domino covers cells $10$ and $1$. So the count is $\operatorname{tr}\begin{pmatrix}1&1\\1&0\end{pmatrix}^{10}=L_{10}=\boxed{123}$, the Lucas number, where $L_n=L_{n-1}+L_{n-2}$ with $L_1=1$, $L_2=3$.
+
+{{fig:p-lucas}}`
     },
     "e-stress": {
       kind: "example",

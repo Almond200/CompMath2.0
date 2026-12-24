@@ -326,7 +326,9 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
       q: String.raw`Two friends count the shortest paths from $(0,0)$ to $(4,4)$ that go through $(1,2)$ or through $(2,1)$, or through both. What is right?`,
       choices: [String.raw`$\binom31\binom52+\binom31\binom52$, but the paths through both points are counted twice, so we must subtract some.`, String.raw`$\binom31\binom52\cdot2\cdot2$, because there are two points.`, String.raw`$\binom31\binom52+\binom31\binom52$, because no shortest path goes through both points.`, String.raw`$\binom84$, because every path goes through one of the points.`],
       answer: "C",
-      solution: String.raw`Both points are three steps away from $(0,0)$. A shortest path is at only one point after three steps. So nothing is counted twice, and the sum is $30+30=60$. There are also paths through $(3,0)$ and $(0,3)$, so $\binom84=70$ is too large.`
+      solution: String.raw`Both points are three steps away from $(0,0)$ ({{ref:fig:c-mult}}). A shortest path is at only one point after three steps. So nothing is counted twice, and the sum is $30+30=60$. There are also paths through $(3,0)$ and $(0,3)$, so $\binom84=70$ is too large.
+
+{{fig:c-mult}}`
     },
     "a-05": {
       kind: "practice", slug: "2005-columbus-state-tournament-44", answer: "C", prompt: "Enter the letter of your choice.",
@@ -338,7 +340,9 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
     },
     "a-02": {
       kind: "practice", slug: "2002-umd-hsmc-part-i-20", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Seven avenues have six blocks between them, and four streets have three. So $\binom93=84$, choice (D).`
+      solution: String.raw`Seven avenues have six blocks between them, and four streets have three ({{ref:fig:a-02}}). So $\binom93=84$, choice (D).
+
+{{fig:a-02}}`
     },
     "a-19": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-23", answer: "D", prompt: "Enter the letter of your choice.",
@@ -399,7 +403,9 @@ In {{ref:fig:circles}} the third circle has four arcs and makes four new regions
       q: String.raw`A board with $2$ rows and $4$ columns is covered with dominoes and squares of size $2\times2$. In how many ways is this possible?`,
       choices: [String.raw`$5$`, String.raw`$8$`, String.raw`$9$`, String.raw`$11$`],
       answer: "D",
-      solution: String.raw`At the right end there is one upright domino, or two lying dominoes, or a square. So $a_n=a_{n-1}+2a_{n-2}$. From $a_1=1$ and $a_2=3$ we get $a_3=5$ and $a_4=11$. The value $8$ comes from $a_n=a_{n-1}+a_{n-2}$ and forgets one of the two endings with two columns.`
+      solution: String.raw`At the right end there is one upright domino, or two lying dominoes, or a square ({{ref:fig:c-rec}}). So $a_n=a_{n-1}+2a_{n-2}$. From $a_1=1$ and $a_2=3$ we get $a_3=5$ and $a_4=11$. The value $8$ comes from $a_n=a_{n-1}+a_{n-2}$ and forgets one of the two endings with two columns.
+
+{{fig:c-rec}}`
     },
     "b-04": {
       kind: "practice", slug: "2004-pascal-contest-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -468,7 +474,9 @@ $9$ edges are possible: $A,B,C,D,A,E,F,G,H,D$. So the greatest distance is $9\cd
       q: String.raw`How many walks of length $2$ begin at a vertex of a cube and end at the same vertex?`,
       choices: [String.raw`$3$`, String.raw`$6$`, String.raw`$9$`, String.raw`$1$`],
       answer: "A",
-      solution: String.raw`The first step goes to one of three neighbors, and the second one must go back. So there are $3$. All walks of length $2$ from this vertex are $3\cdot3=9$, and $6$ of them end at another vertex.`
+      solution: String.raw`The first step goes to one of three neighbors, and the second one must go back ({{ref:fig:c-walk}}). So there are $3$. All walks of length $2$ from this vertex are $3\cdot3=9$, and $6$ of them end at another vertex.
+
+{{fig:c-walk}}`
     },
     "d-02": {
       kind: "practice", slug: "2002-cayley-contest-15", answer: "B", prompt: "Enter the letter of your choice.",
@@ -484,7 +492,9 @@ $9$ edges are possible: $A,B,C,D,A,E,F,G,H,D$. So the greatest distance is $9\cd
     },
     "d-19": {
       kind: "practice", slug: "2019-mbmt-lower-counting-2", answer: "6", prompt: "Enter a number.",
-      solution: String.raw`A path of length $3$ to the opposite corner goes once in each of the three directions. So $3!=6$.`
+      solution: String.raw`A path of length $3$ to the opposite corner goes once in each of the three directions ({{ref:fig:d-19}}). So $3!=6$.
+
+{{fig:d-19}}`
     },
     "d-05": {
       kind: "practice", slug: "2005-pascal-contest-23", answer: "E", prompt: "Enter the letter of your choice.",
@@ -567,7 +577,9 @@ After $4$ hops it is $\frac7{27}$, choice (E).`
     },
     "f-23": {
       kind: "practice", slug: "2023-bmmt-individual-12", answer: "1/6", prompt: "Enter a fraction.",
-      solution: String.raw`Only the points $B$, $C$, $D$, $E$ matter. The first of them that Luke visits is food with $\frac24$, because all four are equally likely. Of the other three points one is food. So the next one he visits is food with $\frac13$. Together $\frac16$.`
+      solution: String.raw`Only the points $B$, $C$, $D$, $E$ matter ({{ref:fig:f-23}}). The first of them that Luke visits is food with $\frac24$, because all four are equally likely. Of the other three points one is food. So the next one he visits is food with $\frac13$. Together $\frac16$.
+
+{{fig:f-23}}`
     },
     "f-17": {
       kind: "practice", slug: "2017-cayley-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
@@ -686,7 +698,9 @@ A check: the moves up are $1,1,1$ or $1,2$ or $2,1$. We mix them with two moves 
     },
     "g-21": {
       kind: "practice", slug: "2021-smt-general-2", answer: "34", prompt: "Enter a number.",
-      solution: String.raw`The ant goes four steps in each direction: $\binom84=70$. Through $(3,3)$ there are $\binom42\cdot\binom42=36$. So $34$.`
+      solution: String.raw`The ant goes four steps in each direction: $\binom84=70$ ({{ref:fig:g-21}}). Through $(3,3)$ there are $\binom42\cdot\binom42=36$. So $34$.
+
+{{fig:g-21}}`
     },
     "g-134": {
       kind: "practice", answer: "25", prompt: "Enter a number.",
@@ -723,12 +737,16 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
     },
     "r-11": {
       kind: "practice", slug: "2011-lehigh-math-contest-28", answer: "35", prompt: "Enter a number.",
-      solution: String.raw`$\binom73=35$.`
+      solution: String.raw`$\binom73=35$ ({{ref:fig:r-11}}).
+
+{{fig:r-11}}`
     },
     "r-o1": {
       kind: "practice", answer: "5", prompt: "Enter a number.",
       problem: String.raw`How many shortest paths from $(0,0)$ to $(4,4)$ never go up twice in a row?`,
-      solution: String.raw`The path is a word with four letters E and four letters N, and no two letters N are neighbors. The four letters E leave five gaps, counting both ends. We choose four of them for the letters N: $\binom54=5$.`
+      solution: String.raw`The path is a word with four letters E and four letters N, and no two letters N are neighbors ({{ref:fig:r-o1}}). The four letters E leave five gaps, counting both ends. We choose four of them for the letters N: $\binom54=5$.
+
+{{fig:r-o1}}`
     },
     "r-claim": {
       kind: "practice", answer: "C", prompt: "Enter the letter of your choice.",
@@ -746,7 +764,9 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
     "r-o2": {
       kind: "practice", answer: "12", prompt: "Enter a number.",
       problem: String.raw`In how many ways can a board with $2$ rows and $7$ columns be covered with dominoes if no upright domino stands in the fourth column?`,
-      solution: String.raw`There are $21$ ways in all. If an upright domino stands in the fourth column, two boards with three columns are left: $3\cdot3=9$ ways. So $21-9=12$.`
+      solution: String.raw`There are $21$ ways in all ({{ref:fig:r-o2}}). If an upright domino stands in the fourth column, two boards with three columns are left: $3\cdot3=9$ ways. So $21-9=12$.
+
+{{fig:r-o2}}`
     },
     "r-77": {
       kind: "practice", slug: "1977-ahsme-20", answer: "E", prompt: "Enter the letter of your choice.",
@@ -770,14 +790,18 @@ The last row is the top row, and $Q$ is its last unshaded square. So $28$, choic
       kind: "practice", answer: "11", prompt: "Enter a number.",
       problem: String.raw`In how many ways can a board with $3$ rows and $4$ columns be covered with dominoes?`,
       hints: [String.raw`Where is the first vertical line that no domino crosses?`],
-      solution: String.raw`A board with $3$ rows and $2$ columns has $3$ coverings: three lying dominoes, or a lying one above or below two upright ones. If no domino crosses the middle line of our board, we get $3\cdot3=9$ ways. The left half has $6$ squares, so an even number of dominoes crosses the middle line, and $2$ is the only other possibility.
+      solution: String.raw`A board with $3$ rows and $2$ columns has $3$ coverings: three lying dominoes, or a lying one above or below two upright ones ({{ref:fig:r-o5}}). If no domino crosses the middle line of our board, we get $3\cdot3=9$ ways. The left half has $6$ squares, so an even number of dominoes crosses the middle line, and $2$ is the only other possibility.
 
-If two dominoes cross, four squares remain in the left half: the first column and one square of the second one. If this square is in the middle row, a lying domino covers it, and the two other squares of the first column cannot be covered. If it is at the top or at the bottom, there is one way. The right half has the same shape, so it can be covered in one way, too. That gives $2$ more ways. Together $11$.`
+If two dominoes cross, four squares remain in the left half: the first column and one square of the second one. If this square is in the middle row, a lying domino covers it, and the two other squares of the first column cannot be covered. If it is at the top or at the bottom, there is one way. The right half has the same shape, so it can be covered in one way, too. That gives $2$ more ways. Together $11$.
+
+{{fig:r-o5}}`
     },
     "r-08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-4", answer: "10201", prompt: "Enter a number.",
       hints: [String.raw`What does one hop do to $x+y$ and to $x-y$?`],
-      solution: String.raw`Let $u=x+y$ and $v=x-y$. Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That is $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10\,201$ places.`
+      solution: String.raw`Let $u=x+y$ and $v=x-y$ ({{ref:fig:r-08}}). Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That is $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10\,201$ places.
+
+{{fig:r-08}}`
     },
     "r-o3": {
       kind: "practice", answer: "41", prompt: "Enter a number.",
