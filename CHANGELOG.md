@@ -1,5 +1,11 @@
 # Changelog
 
+**Topics and study lists found by meaning (Claude, 2026-12-24; owner's request).**
+
+- A topic or a study list can be described instead of named: "when do the clock hands overlap" shows the topic on clock hands, "how to check my answer" shows Checking Your Work. At most one of each, after the first cards; their thresholds favor showing nothing over a wrong one.
+- Measured on hand-written descriptions: topics went from 0 to 18 shown out of 70, 17 of them right; study lists from 1 to 14 out of 32, all right. The card results did not change on any of the 187 benchmark queries.
+- Contests, years, problem references and books stay matched by name, where a near match would be the wrong one.
+
 **Topics in the main search (Claude, 2026-12-24; owner's request).**
 
 - Searching for a topic by its name shows that topic among the results: "power of a point", "geometric probability", "clock problems". Its result lists its subtopics and their numbers of problems, and opens its problems.
