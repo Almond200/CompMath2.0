@@ -9810,5 +9810,13 @@
     "followUpsReviewed": true,
     "verification": "1 - 9/16 = 7/16 for independent candies.",
     "sources": []
+  },
+  "2022-amc-8-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The logo has vertices (1,4),(2,3),(1,2),(2,1),(3,2),(4,1),(5,2),(4,3),(5,4),(4,5),(3,4),(2,5) in the figure; the shoelace formula gives 10. Bounding square 16 less four corners of 1/2 and four notches of 1. The strategy now leads with this subtraction, since Pick's theorem is out of reach for a first AMC 8 problem, and keeps Pick as the second route. Retain the LIVE rating 770.",
+    "sources": []
   }
 }

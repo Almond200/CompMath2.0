@@ -1,5 +1,12 @@
 # Changelog
 
+**Content review: the small text fixes (Claude, 2026-12-24; owner's request).** A review of how well the app teaches, from the side of a beginner, a mid-level and an advanced student, found no wrong mathematics in its sample and eleven things to improve; the owner chose nine. These four are the first.
+
+- *How to Use This Book* (all twelve books) said that Arena's placement gives a first rating in each subject. It gives one starting rating for all four, so the page now says so, and says when a subject's own rating can be trusted.
+- The Triangle Inequality example asked about a stick of length 11 that was not on the table. Its second part is now a question of its own.
+- Cauchy's Functional Equations, a rare and hard card, no longer opens Algebra Formulas: it closes its group, and the quadratic formula comes first.
+- 2022 AMC 8 #1 was explained only with Pick's Theorem. The brief solution now subtracts triangles from a square, with Pick as the second route, and the problem has a Mark your mistake follow-up.
+
 **Small fixes across the app and its records (Claude, 2026-12-24; owner's request).**
 
 - *Loading:* the mistake notes (about 270 KB compressed) load with Practice instead of at startup, and with a browser's data saver on the search doesn't fetch its 5 MB word table.

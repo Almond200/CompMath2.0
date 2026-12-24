@@ -12,16 +12,6 @@ window.MATH_SECTIONS.push({
       blurb: "Roots and coefficients: the quadratic formula, Vieta, the remainder and rational root theorems, and tests for factoring.",
       formulas: [
         {
-          id: "cauchy-functional-equations",
-          name: "Cauchy's Functional Equations",
-          latex: String.raw`f(x+y) = f(x)+f(y) \Rightarrow cx; \quad f(x+y) = f(x)f(y) \Rightarrow c^x; \quad f(xy) = f(x)+f(y) \Rightarrow \log; \quad f(xy) = f(x)f(y) \Rightarrow x^c`,
-          description: String.raw`The four classical templates, with $c$ a constant: additive → linear, additive-to-multiplicative → exponential, multiplicative-to-additive → logarithmic, multiplicative → power (each assuming continuity, monotonicity, or boundedness — contest problems always supply enough regularity). Recognizing the template usually solves the problem outright.`,
-          keywords: ["cauchy equation", "additive", "multiplicative", "exponential form", "standard solutions"],
-          importance: "low",
-          tier: "AMC",
-          level: ["AMC12", "AIME"]
-        },
-        {
           id: "quadratic-formula",
           name: "Quadratic Formula & Discriminant",
           latex: String.raw`x = \frac{-b \pm \sqrt{\Delta}}{2a}, \quad \Delta = b^2 - 4ac, \qquad \Delta > 0,\ \Delta = 0,\ \Delta < 0 \implies 2,\ 1,\ 0 \text{ real roots}`,
@@ -256,6 +246,16 @@ window.MATH_SECTIONS.push({
           importance: "lower",
           tier: "Olympiad",
           level: ["Olympiad"]
+        },
+        {
+          id: "cauchy-functional-equations",
+          name: "Cauchy's Functional Equations",
+          latex: String.raw`f(x+y) = f(x)+f(y) \Rightarrow cx; \quad f(x+y) = f(x)f(y) \Rightarrow c^x; \quad f(xy) = f(x)+f(y) \Rightarrow \log; \quad f(xy) = f(x)f(y) \Rightarrow x^c`,
+          description: String.raw`The four classical templates, with $c$ a constant: additive → linear, additive-to-multiplicative → exponential, multiplicative-to-additive → logarithmic, multiplicative → power (each assuming continuity, monotonicity, or boundedness — contest problems always supply enough regularity). Recognizing the template usually solves the problem outright.`,
+          keywords: ["cauchy equation", "additive", "multiplicative", "exponential form", "standard solutions"],
+          importance: "low",
+          tier: "AMC",
+          level: ["AMC12", "AIME"]
         }
       ]
     },
