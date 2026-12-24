@@ -139,6 +139,30 @@ window.MATH_CONTEST_PAPERS = {
     "url": "https://berkeley.mt/archives/bmt-2023/geometry-problems.pdf",
     "solUrl": "https://berkeley.mt/archives/bmt-2023/geometry-solutions.pdf"
   },
+  "2024 PUMaC Division A Algebra": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_A.pdf"
+  },
+  "2024 PUMaC Division B Algebra": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Algebra_B.pdf"
+  },
+  "2024 PUMaC Division A Combinatorics": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_A.pdf"
+  },
+  "2024 PUMaC Division B Combinatorics": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Combinatorics_B.pdf"
+  },
+  "2024 PUMaC Division A Geometry": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_A.pdf"
+  },
+  "2024 PUMaC Division B Geometry": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Geometry_B.pdf"
+  },
+  "2024 PUMaC Division A Number Theory": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_A.pdf"
+  },
+  "2024 PUMaC Division B Number Theory": {
+    "url": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf"
+  },
   "2023 PUMaC Division A Algebra": {
     "url": "https://pumac.princeton.edu/s/Algebra_A_2023.pdf",
     "solUrl": "https://pumac.princeton.edu/s/Algebra_A_2023-2.pdf"

@@ -18021,5 +18021,1346 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2024-pumac-division-a-algebra-1": {
+    "practiceCard": "factor-pair-counting",
+    "insight": "Each product pairs one of a, c with one of b, d, so the sum factors. The wanted value f(1) is the sum of the same two factors.",
+    "check": "Swapping the two factors gives the same value of f(1), so there are three values, not six.",
+    "diagnostic": {
+      "question": "Which step in finding the values of f(1) needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the condition",
+          "task": "Group ab + ad and cb + cd, and take out the common factor."
+        },
+        "concept": {
+          "label": "Listing factor pairs",
+          "task": "Write 20 as a product of two positive integers in every way.",
+          "card": "factor-pair-counting"
+        },
+        "carelessness": {
+          "label": "Counting distinct values",
+          "task": "Add the two factors in each pair and remove repeats."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Give a, b, c, d for each of the three values and check the condition."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-2": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "A cubic has a half-turn symmetry about its inflection point. A linear function that commutes with it must be that half-turn, so the inflection point lies on y = x.",
+    "check": "The slope satisfies m³ = m. The value m = 0 is the constant case that the corrected wording excludes.",
+    "diagnostic": {
+      "question": "Which step in using f(g(x)) = g(f(x)) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing g(x) = mx + k",
+          "task": "Substitute it on both sides and compare the x³ coefficients."
+        },
+        "concept": {
+          "label": "Comparing the x² coefficients",
+          "task": "Find k for each possible slope m.",
+          "card": "comparing-coefficients"
+        },
+        "timing": {
+          "label": "Finding c quickly",
+          "task": "Evaluate both sides at the point that g leaves fixed instead of comparing constant terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Move the origin to the inflection point and explain why the shifted cubic is odd."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-3": {
+    "practiceCard": "complex-basics",
+    "insight": "Work with averages over the endpoints. The squares of the two turning factors cancel, so the average of the squares depends only on the average one level down.",
+    "check": "L₂ is {(3 + i)/2, (3 − i)/2}, with squares adding to 4, and the formula gives 2(1 + 1) = 4.",
+    "diagnostic": {
+      "question": "Which step in building the tree in the complex plane needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing a turn as multiplication",
+          "task": "Show that a branch turned 45° and shortened by √2 is the old one times (1 ± i)/2.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Splitting the tree at the first branch",
+          "task": "Write every endpoint of T₍ₙ₎ from an endpoint of T₍ₙ₋₁₎.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Expanding (1 + uℓ)²",
+          "task": "Average the three terms over both values of u."
+        },
+        "carelessness": {
+          "label": "Counting endpoints",
+          "task": "Find how many endpoints L₁₀ has, and multiply the average by it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the four endpoints of T₃ and add their squares directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-4": {
+    "practiceCard": "sin-cos-ap-sum",
+    "insight": "The right side ½ is exactly the constant in the formula for a sum of cosines, so one sine must vanish.",
+    "check": "At θ = 0 and θ = 2π the formula divides by zero. Check those two values in the original sum.",
+    "diagnostic": {
+      "question": "Which step in solving the cosine equation needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the sum",
+          "task": "Multiply 1/2 + cos θ + … + cos nθ by 2 sin(θ/2) and telescope.",
+          "card": "sin-cos-ap-sum"
+        },
+        "concept": {
+          "label": "Solving the sine equation",
+          "task": "List the values of θ in [0, 2π] with sin(4049θ/2) = 0."
+        },
+        "carelessness": {
+          "label": "Checking the endpoints",
+          "task": "Evaluate the original left side at θ = 0 and θ = 2π."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same equation with 2 in place of 2024 and check the four solutions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-5": {
+    "practiceCard": "name-the-whole-expression",
+    "insight": "Each cleared equation has a product with one square and a multiple of abc. Naming abc makes all three products known in terms of one number.",
+    "check": "The three products multiply to 6(abc)³. Do not lose the factors 2 and 3.",
+    "diagnostic": {
+      "question": "Which step in solving the cyclic system needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clearing denominators",
+          "task": "Multiply the first equation by ab, and do the same with the other two."
+        },
+        "recognition": {
+          "label": "Naming the shared product",
+          "task": "Put t = abc and write each squared product in terms of t.",
+          "card": "name-the-whole-expression"
+        },
+        "concept": {
+          "label": "Solving the cubic",
+          "task": "Look for a rational root of 12t³ − 11t² + 6t − 1.",
+          "card": "rational-root-theorem"
+        },
+        "connect": {
+          "label": "Recovering the variables",
+          "task": "Divide ab², bc² and a²c by abc to compare a, b and c."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the solution a = b = 2c, c³ = 1/16 in the first original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-6": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Cubing a sum of three exponentials gives ten exponentials. The first and last coefficients of the new recurrence are their sum and their product.",
+    "check": "The number of products of three roots with repetition is C(5, 2) = 10, not 27 or 3.",
+    "diagnostic": {
+      "question": "Which step in finding the recurrence for the cubes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the closed form",
+          "task": "Express the nth term through the three characteristic roots.",
+          "card": "linear-recurrence"
+        },
+        "recognition": {
+          "label": "Listing the new roots",
+          "task": "Cube a sum of three exponentials and list which products of roots appear."
+        },
+        "concept": {
+          "label": "Computing the sum of the ten products",
+          "task": "Express it through the elementary symmetric sums.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Computing the product of the ten products",
+          "task": "Count how often each root appears in total."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Practice on the squares of a two-term recurrence, where three products of roots appear."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-7": {
+    "practiceCard": "arctan-telescoping",
+    "insight": "The hint is the first case of an identity for every even index. It turns two neighboring products into a difference of squares.",
+    "check": "The pairs begin at n = 2. The first term, arctan(1)·arctan(1) = π²/16, is added separately.",
+    "diagnostic": {
+      "question": "Which step in summing the products of arctangents needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Generalizing the hint",
+          "task": "Test arctan(1/3) = arctan(1/5) + arctan(1/8) and state the pattern.",
+          "card": "arctan-telescoping"
+        },
+        "concept": {
+          "label": "Proving the identity",
+          "task": "Apply the tangent addition formula and a Fibonacci product identity."
+        },
+        "connect": {
+          "label": "Pairing the terms",
+          "task": "Take out the common factor from two consecutive products and look for a difference of squares.",
+          "card": "telescoping"
+        },
+        "carelessness": {
+          "label": "Handling the first term",
+          "task": "Decide where the pairs start and what is left over."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first ten terms numerically and compare with π²/8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-algebra-8": {
+    "practiceCard": "cyclotomic-polynomials",
+    "insight": "Group the second product by the order of the root of unity. Two cyclotomic polynomials interact only when their orders differ by a prime power factor.",
+    "check": "The case n/d = 2, 4 or 8 all give powers of 2. Include all three divisors.",
+    "diagnostic": {
+      "question": "Which step in evaluating the double product needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing one factor",
+          "task": "For a fixed root z, name the polynomial whose roots run over the first product.",
+          "card": "cyclotomic-polynomials"
+        },
+        "recognition": {
+          "label": "Grouping by order",
+          "task": "Sort the numbers with gcd(j, n) ≠ 1 by the order of the root of unity."
+        },
+        "concept": {
+          "label": "Using the resultant rule",
+          "task": "Decide which divisors d make n/d a prime power, and what each contributes."
+        },
+        "carelessness": {
+          "label": "Adding totients",
+          "task": "Compute the totients of 1012, 506, 253, 184 and 88.",
+          "card": "eulers-totient"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the rule on f(6) or f(12) by computing the product numerically."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-algebra-1": {
+    "practiceCard": "square-of-sum",
+    "insight": "The expression 7 ± 2√10 is a perfect square of √5 ± √2, because 5 + 2 = 7 and 5 · 2 = 10.",
+    "check": "The second root is √5 − √2, which is positive. Taking √2 − √5 would give 2√5 instead.",
+    "diagnostic": {
+      "question": "Which step in simplifying the nested radicals needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing a perfect square",
+          "task": "Find two numbers with sum 7 and product 10.",
+          "card": "square-of-sum"
+        },
+        "carelessness": {
+          "label": "Choosing the sign of the root",
+          "task": "Decide which of √5 − √2 and √2 − √5 is positive."
+        },
+        "concept": {
+          "label": "Another route",
+          "task": "Square A itself and simplify the product of the two radicals."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Square A directly: use √(7 + 2√10) · √(7 − 2√10) = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-algebra-2": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "The expression is a quadratic in x² + 1/x², which is also what the question asks for.",
+    "check": "Squaring x² + 1/x² leaves a middle term of 2. The root −25 is impossible for real x.",
+    "diagnostic": {
+      "question": "Which step in finding x² + 1/x² needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the substitution",
+          "task": "Name the quantity asked for and write the other terms with it.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Squaring correctly",
+          "task": "Expand (x² + 1/x²)² and keep the middle term."
+        },
+        "concept": {
+          "label": "Choosing the root",
+          "task": "Decide which root of the quadratic a real x allows."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer: 21² − 2 + 4 · 21."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-1": {
+    "practiceCard": "recursive-counting",
+    "insight": "Count what the three copies bring and subtract the segments that merge where they meet.",
+    "check": "The formula gives a₁ = 6, the value stated in the problem.",
+    "diagnostic": {
+      "question": "Which step in counting the maximal segments needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Setting up a recursion",
+          "task": "Compare the segments of Sₙ₊₁ with those of its three copies of Sₙ.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Finding which segments merge",
+          "task": "Mark, in S₂, the places where segments from two copies lie on one line and touch."
+        },
+        "carelessness": {
+          "label": "Iterating carefully",
+          "task": "Apply the recursion five times from a₀ = 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the 15 maximal segments of S₂ from the drawing."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-2": {
+    "practiceCard": "order-statistics",
+    "insight": "Once the maximum is known, the remaining numbers are ordinary uniform numbers on a shorter interval.",
+    "check": "Divide by 20, not 19: the average includes the largest number.",
+    "diagnostic": {
+      "question": "Which step in finding the expected average needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Conditioning on the maximum",
+          "task": "Describe the distribution of the other 19 numbers.",
+          "card": "order-statistics"
+        },
+        "starting": {
+          "label": "Adding expectations",
+          "task": "Write the expected sum as the maximum plus 19 equal terms.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Averaging over all 20",
+          "task": "Include the largest number in both the sum and the count."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same problem with 2 numbers and maximum m, where the average is 3m/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-3": {
+    "practiceCard": "indicator-variables",
+    "insight": "Ask for each position separately. The largest of the first k numbers is equally likely to be in any of the k places.",
+    "check": "The first number always stays, which matches the probability 1/1.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number remaining needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using linearity",
+          "task": "Write the number remaining as a sum of six indicators.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "Probability for one position",
+          "task": "Find the chance that the kth number is the largest of the first k."
+        },
+        "carelessness": {
+          "label": "Adding the fractions",
+          "task": "Use the common denominator 60 and reduce."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all six permutations of 1, 2, 3 and average the numbers remaining."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-4": {
+    "practiceCard": "simulate-the-process",
+    "insight": "Four wins and one loss in five rounds leave little room. The loss must come right after a small card has entered Michael's hand.",
+    "check": "The two cards won go to the bottom in random order, so each round doubles the possibilities, each with probability ½.",
+    "diagnostic": {
+      "question": "Which step in following the card game needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting wins and losses",
+          "task": "Find how many of the five rounds Michael wins and which round the loss can be.",
+          "card": "simulate-the-process"
+        },
+        "concept": {
+          "label": "Splitting by the starting order",
+          "task": "Fix Michael's first card and Steven's order, and find which starts can last five rounds.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Tracking the random order",
+          "task": "After each round, list both possible orders of the two cards that go to the bottom."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Play out Steven's order 1, 2, 3 against the 4 and draw the tree of possible games."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-5": {
+    "practiceCard": "independent-events",
+    "insight": "Follow the change, not the votes. A single flip survives a round with probability ½ because it matters only when the other two are split.",
+    "check": "When two of the three winners flip, the result changes only if those two were equal to each other.",
+    "diagnostic": {
+      "question": "Which step in finding the chance the outcome changes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the three ballots",
+          "task": "Find the groups of 1, 15 and 27 in the first and second rounds."
+        },
+        "concept": {
+          "label": "Passing one flip through a round",
+          "task": "Decide when flipping one of three votes changes the majority.",
+          "card": "independent-events"
+        },
+        "recognition": {
+          "label": "Splitting the final by how many flips arrive",
+          "task": "Treat one, two and three changed winners separately.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Checking the two-flip case",
+          "task": "Try the votes A, A, B and A, B, B with the first two flipped."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same problem for nine voters with ballots 1, 5 and 9 flipped."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-6": {
+    "practiceCard": "complementary-counting",
+    "insight": "The instruction on a vertex records the last way Ezzie left it. In a state that recurs, those last exits must all lead to where he is now.",
+    "check": "A configuration includes his position, so there are 6 · 64 = 384 in all, not 64.",
+    "diagnostic": {
+      "question": "Which step in counting the irrepeatable configurations needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Counting the complement",
+          "task": "Decide which configurations lie on a cycle of the process, and subtract from the total.",
+          "card": "complementary-counting"
+        },
+        "starting": {
+          "label": "Reading an instruction",
+          "task": "Say what a vertex's instruction tells you about his last exit from it."
+        },
+        "concept": {
+          "label": "Following last exits",
+          "task": "Explain why the last exits from the other five vertices lead to his position.",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Counting the patterns",
+          "task": "Count the ways the five other arrows can point toward him along the hexagon."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same count on a triangle by listing all 24 configurations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-7": {
+    "practiceCard": "roots-of-unity",
+    "insight": "Split the 20 roots into five rotated copies of {1, i, −1, −i}. The five copies must have the same sum.",
+    "check": "Subsets made of opposite pairs give only 2¹⁰ = 1024. The full count must also include those using regular pentagons.",
+    "diagnostic": {
+      "question": "Which step in counting subsets with sum 0 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the roots as products",
+          "task": "Express each 20th root of unity as a fourth root times a fifth root.",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "Using independence",
+          "task": "State when a combination of 1, ζ, ζ², ζ³, ζ⁴ with Gaussian coefficients is 0."
+        },
+        "recognition": {
+          "label": "Separating real and imaginary parts",
+          "task": "Count the choices of 1 and −1 with a given sum, and do the same for i and −i.",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Counting all common values",
+          "task": "Include the values 1 and −1 as well as 0.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same count for the 12th roots of unity, using 12 = 4 · 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-combinatorics-8": {
+    "practiceCard": "recursive-counting",
+    "insight": "A cycle is forced to go around the three copies, so it splits into three paths. Two kinds of path, with and without the third corner, are enough for a recursion.",
+    "check": "The recursion begins at S₁, not S₀, because a single triangle has no interior vertices to visit.",
+    "diagnostic": {
+      "question": "Which step in counting the cycles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cutting the cycle at the merged corners",
+          "task": "Describe the part of the cycle inside one copy.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Defining two path counts",
+          "task": "Say why you need both the paths that visit the third corner and those that skip it."
+        },
+        "recognition": {
+          "label": "Assigning the shared corner",
+          "task": "Decide which copy visits the merged corner that the path does not cross.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Starting values",
+          "task": "List the paths in S₁ between two corners with and without the third corner."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the 8 cycles on S₂ and match them with 2 · 2 · 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-combinatorics-1": {
+    "practiceCard": "bijection-method",
+    "insight": "A path without moves to the left is fixed by the height at which it crosses each vertical line.",
+    "check": "Vertical moves inside one column cannot reverse, because that would revisit a square.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding what determines a path",
+          "task": "Suppose you know the row of every right move. Reconstruct the rest of the path.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "Multiplying choices",
+          "task": "Count the rows available for each right move."
+        },
+        "carelessness": {
+          "label": "Counting right moves",
+          "task": "Check how many times he moves right on a board 5 squares wide."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all 3 paths on a board 2 squares wide and 3 squares tall."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-combinatorics-2": {
+    "practiceCard": "gamblers-ruin",
+    "insight": "Only the lead matters. It moves up with probability ¾ and down with probability ¼ until it reaches 2 or −2.",
+    "check": "Connor needs just one more point at the start, while Ben needs a net gain of three.",
+    "diagnostic": {
+      "question": "Which step in finding the probability that Ben wins needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting up the states",
+          "task": "List the possible leads and mark where the game ends."
+        },
+        "concept": {
+          "label": "Using the ruin formula",
+          "task": "Identify the starting distance from each end and the ratio of the two probabilities.",
+          "card": "gamblers-ruin"
+        },
+        "carelessness": {
+          "label": "Placing the start",
+          "task": "Check whether Ben's lead starts at 1 or −1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the three equations for the leads −1, 0 and 1 directly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-1": {
+    "practiceCard": "nested-similar",
+    "insight": "An inscribed square's size depends only on its tilt. Equal tilts mean equal ratios, so the three sides form a geometric sequence.",
+    "check": "The smallest side should be a little under 10, less than 13 by the same factor as 13 is less than 17.",
+    "diagnostic": {
+      "question": "Which step in relating the three squares needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Comparing the two tilts",
+          "task": "Explain why the middle square makes the same angle with both of the others."
+        },
+        "concept": {
+          "label": "Setting the ratio",
+          "task": "Write the equal ratios of consecutive side lengths.",
+          "card": "nested-similar"
+        },
+        "carelessness": {
+          "label": "Solving the proportion",
+          "task": "Solve x/13 = 13/17 and check that the fraction is reduced."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use side s and tilt θ to show that the outer side is s(cos θ + sin θ)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-2": {
+    "practiceCard": "folded-paper",
+    "insight": "Each fold copies an angle at M onto the angle next to it. That makes all three angles at M equal.",
+    "check": "The folded corners lie on top of triangle MEF, so they add no new area.",
+    "diagnostic": {
+      "question": "Which step in finding the folded shape needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking equal angles",
+          "task": "Mark the angles at M that each fold makes equal.",
+          "card": "folded-paper"
+        },
+        "concept": {
+          "label": "Finding AF and BE",
+          "task": "Use the angle at M and AM = ½ to find both lengths.",
+          "card": "equilateral-triangle-facts"
+        },
+        "recognition": {
+          "label": "Seeing where the corners land",
+          "task": "Decide whether the folded triangles stick out of triangle MEF."
+        },
+        "carelessness": {
+          "label": "Adding the pieces",
+          "task": "Subtract the height √3/2 from 1 to get the uncovered rectangle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Fold a real square with 60° angles at the midpoint of a side."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-3": {
+    "practiceCard": "right-triangle-inradius",
+    "insight": "A line perpendicular to a side is tangent to the incircle when its distance from the touch point on that side is the inradius.",
+    "check": "For AC = 4/3 the triangle is a 3-4-5 triangle with inradius 1/3, and the bisector is 2/3 from AB.",
+    "diagnostic": {
+      "question": "Which step in using the two tangency conditions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the incircle",
+          "task": "Mark its touch points and the distance r from each leg.",
+          "card": "right-triangle-inradius"
+        },
+        "concept": {
+          "label": "Writing the condition on BC",
+          "task": "Find how far the touch point on BC is from the midpoint of BC.",
+          "card": "incircle-tangent-lengths"
+        },
+        "connect": {
+          "label": "Solving for x",
+          "task": "Use the Pythagorean theorem for BC in terms of x.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Considering both cases",
+          "task": "Solve for y when AC is longer than AB and when it is shorter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check both answers on the triangles 1, 4/3, 5/3 and 1, √3, 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-4": {
+    "practiceCard": "archimedes-broken-chord",
+    "insight": "P is the midpoint of the arc through C. That is exactly the setting of the broken chord theorem.",
+    "check": "AX must be less than AC = 14, and 13.5 is.",
+    "diagnostic": {
+      "question": "Which step in finding AX needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the arc midpoint",
+          "task": "Say what AP = BP and the side of AB tell you about P.",
+          "card": "archimedes-broken-chord"
+        },
+        "concept": {
+          "label": "Proving the length",
+          "task": "On ray AC beyond C, mark D with CD = CB and show that PD = PB."
+        },
+        "carelessness": {
+          "label": "Choosing the longer side",
+          "task": "Check that the foot lies on the longer of the two sides CA and CB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the answer with coordinates for the 13-14-15 triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-5": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Work in triangle ABN, where N is the midpoint of AC. There AX is an angle bisector and XA = XB.",
+    "check": "The corrected question asks for m + n, not for BC² itself.",
+    "diagnostic": {
+      "question": "Which step in combining the three lines needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing a smaller triangle",
+          "task": "Replace triangle ABC by triangle ABN and mark all known lengths.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "Finding XN",
+          "task": "Use the angle bisector from A in triangle ABN.",
+          "card": "angle-bisector-theorem"
+        },
+        "recognition": {
+          "label": "Getting an equation for AB",
+          "task": "Use the length of the bisector AX in terms of the sides and the two parts of BN.",
+          "card": "stewarts-theorem"
+        },
+        "connect": {
+          "label": "Returning to triangle ABC",
+          "task": "Find cos A from the half angle and apply the law of cosines.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place A at the origin with AC on the x-axis and check that X lies on all three lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-6": {
+    "practiceCard": "spiral-similarity",
+    "insight": "Directly similar triangles that share a vertex are related by one multiplication. Applying it twice takes B to C and then to D.",
+    "check": "Here z − 1 = −2 ± i has modulus √5, so BC is longer than AC = 10√2.",
+    "diagnostic": {
+      "question": "Which step in using the similar triangles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing A at the origin",
+          "task": "Write C and D as multiples of B by powers of one complex number.",
+          "card": "spiral-similarity"
+        },
+        "concept": {
+          "label": "Writing the centroid condition",
+          "task": "Set the sum of the three vertices of BCM equal to 0.",
+          "card": "centroid-division"
+        },
+        "connect": {
+          "label": "Solving for z",
+          "task": "Solve the quadratic and find |z − 1|.",
+          "card": "complex-bash"
+        },
+        "carelessness": {
+          "label": "Squaring the length",
+          "task": "The question asks for BC², so square 10√5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take B = 10 and z = −1 + i, plot the points, and check the centroid."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-7": {
+    "practiceCard": "complex-basics",
+    "insight": "Each step either adds a fixed vector or not. Allowing part of each vector gives the convex hull, a sum of segments in only four directions.",
+    "check": "The area of I₀ is ½ and each step keeps it, so the hull's area must be more than ½. It is 5/3.",
+    "diagnostic": {
+      "question": "Which step in finding the convex hull needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Unrolling the recursion",
+          "task": "Write a point of the limit as a sum of rotated and shrunken copies of one vector.",
+          "card": "complex-basics"
+        },
+        "recognition": {
+          "label": "Passing to the convex hull",
+          "task": "Explain why the hull allows every coefficient between 0 and 1.",
+          "card": "zonogon-minkowski"
+        },
+        "concept": {
+          "label": "Grouping parallel segments",
+          "task": "Add the lengths of the segments that are four steps apart.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Adding the six parallelograms",
+          "task": "List every pair of directions and the sine of the angle between them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the hull of I₁ and I₂ and compare the areas with 5/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-geometry-8": {
+    "practiceCard": "thales-theorem",
+    "insight": "The major axis gives one condition, a right angle at the vertex. The minor axis gives the second, by asking that its end also makes 45° with the axis.",
+    "check": "The points also satisfy x²/3 − z² = 1, the hyperbola of vertices of all cones through this ellipse.",
+    "diagnostic": {
+      "question": "Which step in locating the vertex of the cone needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the plane of symmetry",
+          "task": "Find the angle at which the vertex sees the major axis.",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Finding a second condition",
+          "task": "Use an end of the minor axis, which must also lie on the cone.",
+          "card": "cone-formulas"
+        },
+        "concept": {
+          "label": "Writing it with distances",
+          "task": "Express the projections onto the axis with the distances from V to the ends of the major axis."
+        },
+        "connect": {
+          "label": "Another route",
+          "task": "Intersect the circle x² + z² = 4 with the hyperbola x²/3 − z² = 1.",
+          "card": "hyperbola-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that V = (√15/2, 0, 1/2) makes 45° with its axis for several points of the ellipse."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-geometry-1": {
+    "practiceCard": "lattice-points-circle",
+    "insight": "A shortest closed route through points in convex position never crosses itself, so it follows the polygon around the circle.",
+    "check": "The form √a + √b needs the coefficients moved inside: 8√10 = √640 and 4√2 = √32.",
+    "diagnostic": {
+      "question": "Which step in finding the shortest route needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing the points",
+          "task": "Find all integer solutions of x² + y² = 25.",
+          "card": "lattice-points-circle"
+        },
+        "concept": {
+          "label": "Measuring the steps",
+          "task": "Find the three distances in the first quadrant.",
+          "card": "distance-midpoint"
+        },
+        "recognition": {
+          "label": "Choosing the order",
+          "task": "Explain why a route that crosses itself can be shortened."
+        },
+        "carelessness": {
+          "label": "Moving the coefficients inside",
+          "task": "Write 8√10 and 4√2 as single square roots."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the 12 points and compare your route with one that skips a point and returns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-geometry-2": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Rolling a triangle of the same side length is a series of turns about the vertices, so the region is a union of five equal sectors.",
+    "check": "The five overlaps are counted twice in the total of the sectors, so subtract each once.",
+    "diagnostic": {
+      "question": "Which step in finding the covered area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following one turn",
+          "task": "Find the point the triangle turns about and the angles its sides sweep.",
+          "card": "polygon-angle-sums"
+        },
+        "concept": {
+          "label": "Finding the overlap",
+          "task": "Compute the area within distance 1 of both ends of a side, on the outside.",
+          "card": "circular-segment"
+        },
+        "recognition": {
+          "label": "Checking other overlaps",
+          "task": "Compare the distance between vertices that are not neighbors with the radii."
+        },
+        "carelessness": {
+          "label": "Combining over one denominator",
+          "task": "Write 11π/6 + 5√3/4 as a fraction with denominator 12."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate the area from a careful drawing and compare it with about 7.92."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-1": {
+    "practiceCard": "modular-basics",
+    "insight": "Adding multiples of 3 reaches everything large in the classes that f already hits. So only the values of f modulo 3 matter.",
+    "check": "A = 0 is not allowed, so there are three choices for A, not four.",
+    "diagnostic": {
+      "question": "Which step in deciding which polynomials are full needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reducing modulo 3",
+          "task": "Say which integers are reached when f(x) has a given remainder.",
+          "card": "modular-basics"
+        },
+        "concept": {
+          "label": "Quadratic case",
+          "task": "Check how many remainders x² + Bx + C takes modulo 3."
+        },
+        "starting": {
+          "label": "Splitting on A",
+          "task": "Treat A divisible by 3 and A not divisible by 3 separately.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting digits",
+          "task": "Count the digits from 1 to 9 that are and are not multiples of 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test 3x² + x + 1 and x² + x + 1 by listing their remainders modulo 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-2": {
+    "practiceCard": "casework-method",
+    "insight": "The gcd condition means no prime is split between the two factors. The remaining choices are independent, so the sum of products is a product of sums.",
+    "check": "Swapping the two factors gives the same B. The 16 choices give 8 different values.",
+    "diagnostic": {
+      "question": "Which step in summing the possible values of B needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring over the integers",
+          "task": "Write the quadratic as (ax + b)(cx + d) and express B."
+        },
+        "concept": {
+          "label": "Using the gcd condition",
+          "task": "Find what happens if 2 divides both a and c, and treat 7, 3 and 5 alike.",
+          "card": "casework-method"
+        },
+        "recognition": {
+          "label": "Summing without listing",
+          "task": "Write the sum of all products ad as a product of smaller sums.",
+          "card": "sum-of-divisors"
+        },
+        "carelessness": {
+          "label": "Allowing for repeats",
+          "task": "Decide how many choices give the same B."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all eight values of B and add them: the smallest is 331."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-3": {
+    "practiceCard": "eulers-totient",
+    "insight": "An additive map is decided by the image of 1, so it is multiplication by a unit. The images of s are all numbers with the same gcd with 100.",
+    "check": "The element 100 plays the part of 0 modulo 100. Its only image is 100, so f(100) = 100, which is not the least value.",
+    "diagnostic": {
+      "question": "Which step in finding the possible values of σ(s) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding all such maps",
+          "task": "Express every σ(s) through σ(1), and decide which values of σ(1) give a permutation."
+        },
+        "concept": {
+          "label": "Describing the images of s",
+          "task": "Compare the gcd of s with 100 and the gcd of its images with 100.",
+          "card": "eulers-totient"
+        },
+        "recognition": {
+          "label": "Summing the images",
+          "task": "Pair each number coprime to n with n minus it.",
+          "card": "coprime-residue-sum"
+        },
+        "carelessness": {
+          "label": "Checking the small cases",
+          "task": "Find f(50) and f(100) separately."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same problem with 12 in place of 100."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-4": {
+    "practiceCard": "eulers-totient",
+    "insight": "Sort the numbers by which prime the gcd is. Every count is a simple fraction of φ(m), so the condition becomes a sum of unit fractions equal to 1.",
+    "check": "Read the definition of φ in the problem: a is less than m. That decides the case m = 1.",
+    "diagnostic": {
+      "question": "Which step in solving r(m) = φ(m) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting by gcd",
+          "task": "For one prime p dividing m, count the a with gcd(a, m) = p.",
+          "card": "eulers-totient"
+        },
+        "concept": {
+          "label": "Comparing φ(m/p) with φ(m)",
+          "task": "Treat p² dividing m and p dividing m only once separately."
+        },
+        "connect": {
+          "label": "Solving the fraction equation",
+          "task": "Find sets of primes whose terms add to 1, starting with the prime 2.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Checking m = 1",
+          "task": "Apply the problem's definitions of r and φ to m = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify m = 12 by listing the gcd of every a up to 12 with 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-5": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "For twice an odd number, the even divisors are the odd ones doubled. The condition turns into a familiar one on the odd part.",
+    "check": "Only proper divisors count, so n itself is removed from the even sum.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest nice number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pairing even and odd divisors",
+          "task": "Write n = 2m and list the even divisors through the divisors of m."
+        },
+        "concept": {
+          "label": "Simplifying the condition",
+          "task": "Turn it into an inequality between σ(m) and m.",
+          "card": "sum-of-divisors"
+        },
+        "recognition": {
+          "label": "Searching for m",
+          "task": "Bound σ(m)/m by the primes of m to see which primes are needed."
+        },
+        "carelessness": {
+          "label": "Removing n itself",
+          "task": "Check that n is subtracted from the even divisors and not from the odd ones."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute σ for 315, 495, 585 and 945 and compare each with twice the number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-6": {
+    "practiceCard": "complementary-counting",
+    "insight": "Divisible by 4 means at least two carries. Pairs with no carry or one carry are easy to count digit by digit.",
+    "check": "A carry out of the top position would leave the first 64 rows, so there are only five places for a single carry.",
+    "diagnostic": {
+      "question": "Which step in counting entries divisible by 4 needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Counting the complement",
+          "task": "Count the entries whose power of 2 is 0 or 1.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "Using carries",
+          "task": "Say what the number of carries in binary tells you about the entry.",
+          "card": "kummers-theorem"
+        },
+        "starting": {
+          "label": "Counting entries with no carry",
+          "task": "List the digit pairs allowed in each position.",
+          "card": "pascal-parity"
+        },
+        "carelessness": {
+          "label": "Placing the single carry",
+          "task": "Find the digit pairs forced at the carry and just above it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the method on rows 0 to 7 by writing them out."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-7": {
+    "practiceCard": "sum-of-two-squares",
+    "insight": "A grid is fixed by its two row sums, two column sums and one entry. So counting grids is counting pairs of ways to write n as a sum of two squares.",
+    "check": "Entries must be distinct, so the same representation cannot be used for both rows and columns.",
+    "diagnostic": {
+      "question": "Which step in counting perfectly perfect squares needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing the row and column sums",
+          "task": "Show that the row sums and the column sums are two ways to write n as a sum of two squares."
+        },
+        "concept": {
+          "label": "Finding candidates for n",
+          "task": "List numbers with several representations as a sum of two squares.",
+          "card": "sum-of-two-squares"
+        },
+        "recognition": {
+          "label": "Counting the free entry",
+          "task": "With s < t, find the range of the entry in the small row and small column.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Removing equal entries",
+          "task": "Check when two entries in the same row or column are equal."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute f(65) and f(85) by hand and compare them with n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-a-number-theory-8": {
+    "practiceCard": "reduce-divisibility-constant",
+    "insight": "Pairwise coprime denominators force each number to divide the sum of all three. The product of the numbers is then at most the size of their sum, which leaves few cases.",
+    "check": "The problem says integers, not positive integers. The case 1, b, −1 gives N = 1.",
+    "diagnostic": {
+      "question": "Which step in finding every value of N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Clearing denominators",
+          "task": "Multiply out and read the equation modulo a."
+        },
+        "concept": {
+          "label": "Getting abc | a + b + c",
+          "task": "Use that the three numbers are pairwise coprime.",
+          "card": "reduce-divisibility-constant"
+        },
+        "recognition": {
+          "label": "Bounding the positive case",
+          "task": "Compare abc with 3 times the largest number.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Allowing negative numbers",
+          "task": "Repeat the argument with one negative number.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Verify N for (1, 1, 2) and (1, 2, 3) in the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-number-theory-1": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "The factor 32 is common to every term, so add the five numbers 2ⁿ⁺¹ − 1 first.",
+    "check": "The sum starts at n = 0, where f(0) = 32.",
+    "diagnostic": {
+      "question": "Which step in adding the divisor sums needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Finding f(n)",
+          "task": "Use the formula for the sum of divisors of a product of prime powers.",
+          "card": "sum-of-divisors"
+        },
+        "starting": {
+          "label": "Taking out the common factor",
+          "task": "Write the five values with the factor 32 outside."
+        },
+        "carelessness": {
+          "label": "Starting at n = 0",
+          "task": "Check that five values of n are included."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the factors of 62 and add them to check f(1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-pumac-division-b-number-theory-2": {
+    "practiceCard": "double-summation",
+    "insight": "Each term is a product of a part with x and a part with y, so the double sum is a product of two single sums.",
+    "check": "Reduce 1012 and 2025 modulo 31 first: they leave 20 and 10.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the double sum",
+          "task": "Take x out of the inner sum.",
+          "card": "double-summation"
+        },
+        "starting": {
+          "label": "Adding 1 to 2024",
+          "task": "Use the formula for the sum of the first n whole numbers.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "Reducing modulo 31",
+          "task": "Replace each factor by its remainder before multiplying.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Squaring at the end",
+          "task": "Square the remainder and reduce once more."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Split 1 to 2024 into blocks of 31 and use that each block's sum is a multiple of 31."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

@@ -1,5 +1,11 @@
 # Changelog
 
+**The 2024 PUMaC, missing from the archive until now (Claude, 2026-12-24; owner's request).**
+
+- 64 problems: Algebra, Combinatorics, Geometry and Number Theory in Divisions A and B, 24 of them shared by the two divisions. Each has its statement and figures, topic, cards, rating, key, brief solution and a Mark your mistake follow-up.
+- Princeton has posted no solutions, so every answer was solved here and checked by computation. Four need a note, such as the scrapped Algebra A #2 ([short-answers](tools/answer-keys/short-answers.md)).
+- A brief solution now shows its paragraphs and lists as such, and a long formula in it scrolls on a phone instead of sticking out.
+
 **New contests: the 2026 MMATHS Individual and the 2026 BMT (Claude, 2026-12-24; owner's request).**
 
 - 42 problems, each with its statement and figures, topic, cards, rating, answer key, a brief solution and a Mark your mistake follow-up. Neither tournament has posted solutions yet, so every answer was solved here and checked by computation ([short-answers](tools/answer-keys/short-answers.md)).

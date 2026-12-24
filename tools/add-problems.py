@@ -6,7 +6,8 @@ python3 tools/add-problems.py FILE... [--papers papers.json] [--followups-only] 
 One block per problem:
 
 @ 2026 BMT Algebra, Problem 1
-cards: linear-elimination            the cards the solution uses (`main:` and `alt:` are optional)
+cards: linear-elimination            the cards the solution uses (`main:` is optional; `alt:` with `as:`, a second
+                                     route opening "Alternatively, ", too)
 tree: alg.eq.linear.system
 elo: 900 ; why this level            left out with --followups-only
 ans: 9/4                             a typed answer, or `letter: C` for a multiple-choice paper
@@ -37,7 +38,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / 'js/data/problems'
 STEP = {'C': 'concept', 'S': 'starting', 'R': 'recognition', 'X': 'carelessness', 'T': 'timing', 'N': 'connect'}
 SUBJECT = {'alg': 'algebra', 'cp': 'combinatorics', 'geo': 'geometry', 'nt': 'number theory'}
-KEYS = 'cards main alt tree elo ans fmt letter s i c q D v src same note sub'.split() + list(STEP)
+KEYS = 'cards main alt as tree elo ans fmt letter s i c q D v src same note sub'.split() + list(STEP)
 slug = lambda ref: re.sub(r'^-+|-+$', '', re.sub(r'[^a-z0-9]+', '-', re.sub(r',?\s*problem\s+', '-', ref.lower())))
 J = lambda v: json.dumps(v, ensure_ascii=False)
 
@@ -107,7 +108,7 @@ def main():
         if 'same' in b:
             o = byref.get(b['same'])
             if not o: err(b, 'same: names a problem that is not in these files'); continue
-            for k in ('cards', 'main', 'alt', 'tree', 's', 'ans', 'fmt', 'letter', 'note', 'sub'):
+            for k in ('cards', 'main', 'alt', 'as', 'tree', 's', 'ans', 'fmt', 'letter', 'note', 'sub'):
                 if k in o: b[k] = o[k]
             b['elo'] = o['elo'] + f' (shared with {b["same"]})'
         if a.followups_only:
@@ -125,6 +126,9 @@ def main():
                 if c not in cards: err(b, 'unknown card ' + c)
             for n in b['nodes']:
                 if n not in nodes: err(b, 'unknown topic ' + n)
+            if ('alt' in b) != ('as' in b): err(b, 'alt: and as: go together')
+            for k in ('s', 'as'):   # a raw < in maths would be read as an HTML tag
+                if k in b: b[k] = re.sub(r'\$[^$]*\$', lambda m: re.sub(r'<\s*', r'\\lt ', m.group(0)), b[k])
             if ('ans' in b) == ('letter' in b): err(b, 'needs ans or letter')
             if not re.match(r'\d+ ; .', b['elo']): err(b, 'elo needs a number and a reason')
         if 'same' in b: continue
@@ -151,7 +155,7 @@ def main():
         for b in (x for x in fresh if paper(x) == name):
             f = [f'ref: {J(b["ref"])}', f'cards: {J(b["cards"].split())}']
             if 'main' in b: f.append(f'mainCards: {J(b["main"].split())}')
-            if 'alt' in b: f.append(f'alternateCards: {J(b["alt"].split())}')
+            if 'alt' in b: f += [f'alternateCards: {J(b["alt"].split())}', f'alternateStrategy: {J(b["as"])}']
             f += [f'strategy: {J(b.get("s", ""))}', f'tree: {J(b["nodes"])}']
             rows.append('  { ' + ', '.join(f) + ' },')
         side, other = P['place'].split(' ', 1); lines = db.split('\n')
