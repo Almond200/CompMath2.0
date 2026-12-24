@@ -316,7 +316,7 @@ def main():
         lines.append("});")
         open(os.path.join(outdir, "%s.js" % year), "w").write("\n".join(lines) + "\n")
     # A browser may have cached an older statement file: bump the version the page asks for.
-    app = os.path.join(ROOT, "js", "app.js"); src = open(app, encoding="utf-8").read()
+    app = os.path.join(ROOT, "js", "contest-pages.js"); src = open(app, encoding="utf-8").read()
     m = re.search(r"const STATEMENTS_V = (\d+);", src)
     if m:
         open(app, "w", encoding="utf-8").write(src.replace(m.group(0), "const STATEMENTS_V = %d;" % (int(m.group(1)) + 1), 1))

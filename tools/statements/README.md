@@ -2,7 +2,7 @@
 
 The owner has permission to show the statements of the link-only contests (2026-11-20). SMT is done (all 667 problems, 2011 to 2014 and 2018 to 2025). Next: BMT (355 problems, 2013 to 2025), then ARML Individual (100) and ARML Local Individual (60). After those, the other link-only contests (PLAN.md, "Current state").
 
-The app side is ready for SMT, BMT and ARML: `PERMITTED_STATEMENTS` in `js/app.js` gives each family its folder and credit line, and `tools/check-statements.py` accepts the folders `smt`, `bmt` and `arml`. A new contest needs both: an entry in `PERMITTED_STATEMENTS` (family name → folder and credit), and the folder, its credit text and its paper-link check in `check-statements.py`. The About page's credit paragraph for the contest (Settings → Credits) must also say the statements are reproduced with permission.
+The app side is ready for SMT, BMT and ARML: `PERMITTED_STATEMENTS` in `js/contest-pages.js` gives each family its folder and credit line, and `tools/check-statements.py` accepts the folders `smt`, `bmt` and `arml`. A new contest needs both: an entry in `PERMITTED_STATEMENTS` (family name → folder and credit), and the folder, its credit text and its paper-link check in `check-statements.py`. The About page's credit paragraph for the contest (Settings → Credits) must also say the statements are reproduced with permission.
 
 ## The procedure, one year at a time
 
@@ -21,7 +21,7 @@ pip install pymupdf                               # the extractor needs it
 5. **Figures**: put `@@fig:bmt2025_geometry-4.png@@` (the cropped file) where the figure belongs, usually after the text. Check each crop by eye: the extractor files a figure under the problem whose text holds its middle, and misses figures made of tiny boxes (write those as LaTeX, e.g. `$\square\times\square$`).
 6. **Build and check**: `python3 tools/statements/build.py bmt`, then `node tools/statements/katex-check.cjs js/data/problems/statements/bmt/*.js` (0 errors) and `python3 tools/check-statements.py`. Open two or three problem pages (`#/problem/<slug>`) at 1280 and 375 px in both themes.
 7. **Tags**: while reading, compare each problem with its cards and tree filing (`grep 'ref: "2025 BMT' js/data/problems/problem-db.js`). Fix a wrong tag where the right card is clear, record it in AUDITS.md, and put a missing card in QUESTIONS.md instead of guessing.
-8. After every year or two: bump `STATEMENTS_V` in `js/app.js` if statement files changed, `python3 tools/bump-versions.py --changed`, `python3 tools/sync-lab-versions.py`, `./tools/gates.sh`, then update "Current state" in PLAN.md and CHANGELOG.md, commit and push.
+8. After every year or two: bump `STATEMENTS_V` in `js/contest-pages.js` if statement files changed, `python3 tools/bump-versions.py --changed`, `python3 tools/sync-lab-versions.py`, `./tools/gates.sh`, then update "Current state" in PLAN.md and CHANGELOG.md, commit and push.
 
 ## Known traps
 
