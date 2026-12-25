@@ -52,7 +52,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   const chart=rowOf(pf,'Difficulty').locator('.elo-chart');assert.equal(await chart.locator('.elo-bar').count(),NB);assert.deepEqual(await chart.locator('a.elo-bar').evaluateAll(xs=>xs.map(x=>x.getAttribute('href'))),Array.from({length:NB},(_,i)=>'#/browse/difficulty/'+(LO+200*i)),'every bar opens its range');assert.equal(await chart.evaluate(el=>el.classList.contains('has-cur')),false,'no bar is singled out');assert.equal(await chart.locator('.elo-mark').count(),1);
   const topics=rowOf(pf,'Topics');assert.equal(await topics.locator('tbody tr').count(),5);assert.equal(await topics.locator('tbody tr').first().locator('td').nth(1).innerText(),String(e.top));
   const tn=(await topics.locator('tbody tr td:nth-child(3)').allInnerTexts()).map(Number);assert.deepEqual(tn,[...tn].sort((a,b)=>b-a),'most used topic first');
-  const time=rowOf(pf,'Over time');assert.match(await time.locator('.pf-words').innerText(),new RegExp(`${e.recent} of the ${e.n} are from ${e.last} on\\.$`));
+  const time=rowOf(pf,'Over time');assert.match(await time.locator('.pf-words').innerText(),new RegExp(`${e.recent.toLocaleString('en-US')} of the ${e.n.toLocaleString('en-US')} are from ${e.last} on\\.$`));
   assert(await time.locator('.pf-era').count()>=8);
   if(width===1280)assert(await contests.locator('.pf-meter').first().isVisible());else assert.equal(await contests.locator('.pf-meter').first().isVisible(),false,'no bars on a phone');
   assert.doesNotMatch(await pf.innerText(),/LIVE/);await fits();
@@ -83,7 +83,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.deepEqual(await tp.locator('.pf-k').allInnerTexts(),['Contests:','Difficulty:','Over time:','Cards:']);
   assert.equal(await rowOf(tp,'Difficulty').locator('.pf-words').innerText(),`Median rating ${med}. Half of its problems are rated ${q(elos,.25)} to ${q(elos,.75)}; the full range is ${Math.min(...elos)} to ${Math.max(...elos)}. The median is harder than ${Math.round(db.filter(p=>p.elo<med).length/db.length*100)}% of all problems.`);
   const aimeN=ps.filter(p=>/ AIME\b/.test(p.ref)).length;assert.equal(await rowOf(tp,'Contests').locator('tbody tr').filter({hasText:'AIME'}).locator('td').nth(1).innerText(),String(aimeN));
-  const cards=rowOf(tp,'Cards').locator('tbody tr');assert.equal(await cards.count(),6);assert.equal(await cards.first().locator('td').nth(1).innerText(),String(Math.max(...Object.values(cited))));
+  const cards=rowOf(tp,'Cards').locator('tbody tr');assert.equal(await cards.count(),6);assert.equal(await cards.first().locator('td').nth(1).innerText(),Math.max(...Object.values(cited)).toLocaleString('en-US'));
   assert.match(await cards.first().locator('a').getAttribute('href'),/^#\/f\/[\w-]+$/);assert.equal(await rowOf(tp,'Difficulty').locator('.elo-chart a.elo-bar').count(),NB);
   // It folds away and stays folded on the next topic; the problems keep their own heading below it.
   const hasLessons=await page.evaluate(id=>!!(window.MATH_LESSON_LINKS.topic[id]||[]).length,id);

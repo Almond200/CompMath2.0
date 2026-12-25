@@ -29,10 +29,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Install Playwright and Chromium
+      - name: Install Playwright and its browsers
         run: |
           npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.62.1
-          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium webkit
+          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium webkit firefox
       - name: Browser checks
         env:
           WHAT: ${{ github.event_name == 'schedule' && 'pages' || github.event.inputs.what || 'app' }}

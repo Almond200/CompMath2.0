@@ -30,7 +30,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const pool=await page.evaluate(()=>{
   return MATH_PRACTICE_POOL('geo.tri');
  });
- assert.equal(await page.locator('#topic-practice-status').innerText(),pool.length+' matching problems available, including subtopics.');
+ assert.equal(await page.locator('#topic-practice-status').innerText(),pool.length.toLocaleString('en-US')+' matching problems available, including subtopics.');
  await page.locator('#topic-band').evaluate(el=>{el.value=3;el.dispatchEvent(new Event('input',{bubbles:true}))});
  const filtered=+(await page.locator('#topic-practice-status').innerText()).match(/^\d+/)[0];assert(filtered>0&&filtered<pool.length);
  await page.locator('#topic-band').evaluate(el=>{el.value=0;el.dispatchEvent(new Event('input',{bubbles:true}))});

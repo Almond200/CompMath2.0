@@ -2804,7 +2804,15 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
 #topic-practice-form button:disabled, #card-practice-form button:disabled { opacity: var(--btn-disabled); cursor: not-allowed; }
 #topic-practice-status, #card-practice-status { color: var(--text-dim); font-size: var(--fs-ui); }
 .rand-diff[hidden] { display: none; }
-.rand-diff input { flex: 1; max-width: 260px; accent-color: var(--space); }
+/* The sliders' own track: a browser's is gray, which looks olive on the dark theme's blue. --at is how
+   far along the slider is, 0 to 1; js/practice-page.js keeps it (fillSlider). */
+.rand-diff input { -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; max-width: 260px; height: 20px; margin: 0; border-radius: 6px; background: none; cursor: pointer;
+  --track: linear-gradient(to right, var(--space) calc(8px + (100% - 16px) * var(--at, 0)), var(--border-light) 0); }
+.rand-diff input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--track); }
+.rand-diff input::-moz-range-track { height: 6px; border-radius: 3px; background: var(--track); }
+.rand-diff input::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; margin-top: -5px; border: 0; border-radius: 50%; background: var(--space); }
+.rand-diff input::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 50%; background: var(--space); }
+@media (forced-colors: active) { .rand-diff input { -webkit-appearance: auto; appearance: auto; } }
 .rand-diff-note { margin: var(--sp-2) 0 0; max-width: 620px; min-height: 2.9em; font-size: calc(12.5px * var(--tx)); line-height: 1.45; color: var(--text-dim); }
 .space-home { max-width: none; }
 /* A card's own page: name and actions on one line, then the same badge line as the card face. */
@@ -4412,7 +4420,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 }
 
 /* ---------- A contest paper's page (2026-11-11): figures, problem tiles, statistics ---------- */
-.pp-stats { margin: 18px 0 4px; }
+.pp-stats { margin-block: 18px 4px; }
 .pp-sec { margin-top: 26px; }
 .pp-h { margin: 0 0 var(--sp-3); padding-bottom: 7px; border-bottom: 1px solid var(--border); font-size: calc(15px * var(--tx)); font-weight: 750; color: var(--text); }
 /* A section heading with an action beside it: the hairline runs under both. */

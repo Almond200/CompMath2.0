@@ -1,5 +1,12 @@
 # Changelog
 
+**Browser checks for what had none, and two repairs to the last change (Claude, 2026-12-25; owner's request).**
+
+- GitHub now also checks Flashcards and Quiz (`tools/check-study-pages.cjs`: a whole session of each, in Chrome's and Safari's engines), all 116 interactive tools on the cards with known answers (`tools/check-math-tools.cjs`), printing (`tools/check-print.cjs`), and the app in Firefox's engine (`tools/check-firefox.cjs`).
+- Practice's sliders draw their own track. Telling the browser that the theme is dark was not enough: its gray track still looked olive on the dark blue.
+- A contest paper's figures start at the left edge again; the last change had moved them in by a step.
+- Counts in Practice's topic and card suggestions, and in "matching problems available", have commas too.
+
 **Eleven small app fixes from the interface audit (Claude, 2026-12-25; owner's request).**
 
 - By tag: every tag has the same look, so none seems selected when it isn't, and tags that differ only by an s, a hyphen or an "&" ("median" and "medians", "digits & bases" and "digits and bases") are one tag that finds the cards of both. Four pairs whose meanings differ, such as "inversion" and "inversions", stay apart.
