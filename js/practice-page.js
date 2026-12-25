@@ -295,10 +295,14 @@ window.AppPracticePage = function (app) {
       const q=input.value.trim().toLowerCase();
       if(!q){choices=[];menu.show('');return;}
       const words=app.contestSearchWords(q);
-      const score=app.contestWordScorer(words);
+      const ranked=partial=>{
+        const score=app.contestWordScorer(words,partial);
+        return catalog.map(p=>({p,rank:score(p.words,p.aliases)})).filter(x=>Number.isFinite(x.rank));
+      };
       const exact=selectedPaper();
-      choices=exact?[exact]:catalog.map(p=>({p,rank:score(p.words,p.aliases)})).filter(x=>Number.isFinite(x.rank))
-        .sort((a,b)=>a.rank-b.rank).slice(0,8).map(x=>x.p);
+      let found=exact?[]:ranked(false);
+      if(!exact&&!found.length)found=ranked(true);   // a year or number still being typed: "mmaths 202"
+      choices=exact?[exact]:found.sort((a,b)=>a.rank-b.rank).slice(0,8).map(x=>x.p);
       menu.show(choices.length?choices.map((g,i)=>`<button type="button" class="set-find-opt" id="mock-paper-${i}" role="option" aria-selected="false">${escapeAttr(g.label)}</button>`).join(''):'<div class="set-find-empty">No contest matches.</div>');
     }
     function update(clearStatus=true){

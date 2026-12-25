@@ -1,5 +1,7 @@
 # Changelog
 
+**The contest finder reads a year that is still being typed (Claude, 2026-12-25; owner's request).** "mmaths 202" said "No contest matches." until the last digit. When nothing matches a number as it stands, it now counts as the start of a longer one: "mmaths 202" lists the papers of 2020 to 2026, and "amc 1" offers the AMC 10 and AMC 12. The past paper box of Mock a contest and the main search (three digits only) do the same.
+
 **The figure pass, second round (Claude, 2026-12-25; owner's request).** The items that the first round left without a figure, where a picture helps. Pure computations stay without one.
 
 - *Geometry II:* G2.2 (11 figures) and G2.3 (10).
