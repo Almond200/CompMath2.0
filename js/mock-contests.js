@@ -1,29 +1,16 @@
 // Past-paper mocks and Elo-curve matching. All choices retain stable source problem IDs.
 (function (root) {
   'use strict';
-  const formats = Object.freeze({
-    'AMC 8': { count:25, minutes:40, correct:1, blank:0 },
-    'AMC 10': { count:25, minutes:75, correct:6, blank:1.5 },
-    'AMC 12': { count:25, minutes:75, correct:6, blank:1.5 },
-    'AIME': { count:15, minutes:180, correct:1, blank:0 }
-  });
-  // Organizer and historical sources are recorded in MOCK-CONTESTS.md.
-  const pastMinutes = Object.freeze({
-    'BMT': 60, 'BmMT': 60, 'HMMT February': 50, 'HMMT November': 50,
-    'PUMaC Division A': 50, 'PUMaC Division B': 50, 'CMIMC': 60,
-    'CHMMC': 60, 'CMM': 90, 'UMD HSMC': 75, 'Math Prize for Girls': 150,
-    'MMATHS': 75, 'Girls in Math at Yale': 75, 'Lehigh': 120,
-    'Utah State Math Contest': 150, 'Columbus State Tournament': 90,
-    'MBMT Lower': 30, 'MBMT Upper': 30, 'Fermat Contest': 60, 'Cayley Contest': 60,
-    'Pascal Contest': 60, 'UKMT JMC': 60, 'UKMT IMC': 60, 'UKMT SMC': 90
-  });
+  const { contest, CONTESTS } = typeof module !== 'undefined' ? require('./contest-facts.js') : root.ContestFacts;
+  const formats = Object.freeze(Object.fromEntries(CONTESTS.filter(c => c.format).map(c => [c.name, c.format])));
+  // Papers whose time differs from their contest's usual one (js/contest-facts.js). Organizer and historical
+  // sources are recorded in MOCK-CONTESTS.md.
   const pastExceptions = Object.freeze({
     '2021 CHMMC Individual': 75,
     '2024 CMM Individual': 60,
     '2021 Columbus State Tournament': null,
     '2022 Columbus State Tournament': 240
   });
-  const pairedFamilies = new Set(['ARML', 'ARML Local', 'Duke Math Meet']);
   const isAhsme = label => / AHSME$/.test(label);
   function paperTiming({family, label, year}) {
     if (isAhsme(label)) {
@@ -31,7 +18,7 @@
       if (year >= 1960) return { minutes: 80 };
       return { minutes: null };
     }
-    if (pairedFamilies.has(family)) {
+    if (contest(family).pairs) {
       const pairs = family === 'Duke Math Meet' && year <= 2008 ? 4 : 5;
       return { minutes: pairs * 10, minutesPerPair: 10 };
     }
@@ -43,7 +30,7 @@
     }
     if (family === 'SMT') return { minutes: label.endsWith(' SMT General') ? 110 : 50 };
     if (Object.hasOwn(pastExceptions, label)) return { minutes: pastExceptions[label] };
-    return { minutes: formats[family]?.minutes ?? pastMinutes[family] ?? null };
+    return { minutes: formats[family]?.minutes ?? contest(family).minutes ?? null };
   }
   const mean = a => a.reduce((s,x)=>s+x,0)/a.length;
   function identity(p) { return p.identity || p.slug; }

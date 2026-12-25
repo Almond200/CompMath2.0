@@ -151,6 +151,7 @@ js/settings-page.js            the Settings page, its preview, and the progress 
 js/practice-page.js            Practice: sets, mocks, answers, results and study suggestions
 js/learn-search.js             the textbook shelf, the card drawer, and what search finds besides cards
 js/list-editor.js              saved lists: automatic sections, their pages and the section editor
+js/contest-facts.js            one row per contest: color, group, short name, time, statements, archive
 js/contest-pages.js            contest and year pages, problem statements, written solutions
 js/special-pages.js            special pages and the special: commands
 js/ui-icons.js                 shared font-independent SVG UI symbols
