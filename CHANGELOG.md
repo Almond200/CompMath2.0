@@ -1,5 +1,10 @@
 # Changelog
 
+**Code clean-up, part 3: functions and values nothing uses (Claude, 2026-12-25; owner's request).**
+
+- 32 functions and values in eight files of `js/` that nothing called or read are gone, among them two ways of ordering problems from before every problem had a rating. So are the styles that only they used, such as the old contest badges on cards.
+- CONTRIBUTING and DIFFICULTY-RATINGS described a card's Contest profile as it was before November 11; they now say what it shows.
+
 **Code clean-up, part 2: styles and clicks with nothing behind them (Claude, 2026-12-25; owner's request).**
 
 - 105 selectors in `css/styles.css` styled things the app no longer draws: the old list cards, the first version of the lesson page and its check boxes, the old front page, the book-by-book sidebar. They are gone, with two unused values and the comments that described them. Every other style keeps exactly the value it had.

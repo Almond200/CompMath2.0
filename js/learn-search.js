@@ -579,7 +579,6 @@ window.AppLearnSearch = function (app) {
     return Math.max(1, n);
   }
   const learnCrumb = parts => `<span class="card-crumb">${parts.map(escapeAttr).join(" " + uiIcon("chevron-right") + " ")}</span>`;
-  const capFirst = t => String(t || "").replace(/^./, ch => ch.toUpperCase());
   // The opening paragraph of a section, or of a chapter's first section, for its result card (the card clamps it).
   const lessonLead = x => sectionSummary((x.section || x.c.sections[0]).id).lead;
 

@@ -3,7 +3,7 @@
 // A name that changes while the app runs, or is set later in js/app.js, is read as `app.name`.
 window.AppCardFace = function (app) {
   const {
-    uiIcon, LEVEL_LABELS, tierKey, state, $content, wordsOf, starBtnHtml, addListBtnHtml, splitLatexParts,
+    uiIcon, tierKey, state, $content, wordsOf, starBtnHtml, addListBtnHtml, splitLatexParts,
     renderMath, fitInlineMath, cardLeadHtml, fillContestProblemRows, firstSentences, escapeAttr, latexFor
   } = app;
 
@@ -372,13 +372,6 @@ window.AppCardFace = function (app) {
     lower: ["LOWER", "Lower importance: marginal use, needed perhaps once in ten years"],
     lowest: ["LOWEST", "Lowest importance: never expected on a contest; here for completeness or beauty"]
   };
-
-  function badgeHtml(f) {
-    const kind = f.type === "method" ? `<span class="badge badge-method">METHOD</span>`
-              : f.type === "pattern" ? `<span class="badge badge-pattern">PATTERN</span>`
-              : `<span class="badge badge-formula">FORMULA</span>`;
-    return kind + f.level.map(l => `<span class="badge badge-${l}">${LEVEL_LABELS[l]}</span>`).join("");
-  }
 
   const TIER_LABELS = {
     "amc": ["AMC", "AMC: needed for AMC 10 and 12 problems 1 to 25"],

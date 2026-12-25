@@ -43,11 +43,6 @@ window.AppListEditor = function (app) {
     return out;
   })();
 
-  function homeSubsection(id) {
-    const e = BY_ID[id];
-    return e ? e.subsection.title : "";
-  }
-
   // Greedy set cover. The score is |hit|^2 / |candidate| rather than plain |hit|: a 37-card
   // route section overlapping six of your cards would otherwise win on raw count while saying
   // almost nothing about them, so the denominator demands the heading actually be ABOUT the
@@ -141,7 +136,6 @@ window.AppListEditor = function (app) {
         <div class="list-add-results" hidden></div>
       </div>`;
     const glyph = isBuiltin ? `<span class="list-ico">${uiIcon("diamond")}</span>` : `<span class="list-emoji">${listGlyph(l)}</span>`;
-    const kindName = isBuiltin ? ((app.LIST_KINDS.find(([k]) => k === l.kind) || [null, "Study list"])[1]) : "Your list";
     return `
       <div class="detail">
         <div class="back-row"><a class="back-link" href="#/learn/lists" data-goto="pr-study">${uiIcon("arrow-left")} Learn</a></div>

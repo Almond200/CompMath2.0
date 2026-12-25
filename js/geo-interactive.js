@@ -58,7 +58,6 @@
   function polyS(pts, cls) { return '<polygon points="' + pts.map(function (p) { return r1(p[0]) + "," + r1(p[1]); }).join(" ") + '" class="' + (cls || "gtri") + '"/>'; }
   function txt(p, s, cls) { return '<text x="' + r1(p[0]) + '" y="' + r1(p[1]) + '" class="' + (cls || "gt") + '">' + s + "</text>"; }
   function lbl(p, from, s, cls) { var d = norm(sub(p, from)); return txt(add(p, mul(d, 15)), s, cls); }
-  function ext(a, b, k) { var d = norm(sub(b, a)); return [add(a, mul(d, -k)), add(b, mul(d, k))]; }  // extend segment both ways
 
   // The full line through a and b, clipped to the widget frame (Liang-Barsky).
   // Extending a segment by a guessed number of pixels leaves the line stopping
@@ -406,7 +405,6 @@
   var U = 44;                                              // px per "unit" for readable numbers
   function uL(px) { return Math.round(px / U * 100) / 100; }
   function uA(px2) { return Math.round(px2 / (U * U) * 100) / 100; }
-  function gcdi(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
   function angleDeg(V, X, Y) { var u = sub(X, V), w = sub(Y, V); var c = dot(u, w) / ((len(u) * len(w)) || 1); return Math.acos(Math.max(-1, Math.min(1, c))) * 180 / Math.PI; }
   function sarea(v) { var s = 0; for (var i = 0; i < v.length; i++) { var j = (i + 1) % v.length; s += v[i][0] * v[j][1] - v[j][0] * v[i][1]; } return s / 2; }
   function incenter(A, B, C) { var a = dist(B, C), b = dist(C, A), c = dist(A, B), s = a + b + c || 1; return [(a * A[0] + b * B[0] + c * C[0]) / s, (a * A[1] + b * B[1] + c * C[1]) / s]; }
@@ -474,7 +472,7 @@
       drag: { A: {}, B: {}, C: {} },
       render: function (p) {
         var O = circum(p.A, p.B, p.C), R = dist(O, p.A);
-        var a = dist(p.B, p.C), b = dist(p.C, p.A), c = dist(p.A, p.B);
+        var a = dist(p.B, p.C);
         var Ang = angleDeg(p.A, p.B, p.C);
         var ratio = a / Math.sin(Ang * Math.PI / 180);
         var body = circ(O, R, "gc") + polyS([p.A, p.B, p.C], "gtri") +
@@ -1005,7 +1003,7 @@
         P: { constrain: function (xy, pts) { var t = dot(sub(xy, pts.A), sub(pts.B, pts.A)) / (dot(sub(pts.B, pts.A), sub(pts.B, pts.A)) || 1); t = Math.max(0.05, Math.min(0.95, t)); return add(pts.A, mul(sub(pts.B, pts.A), t)); } }
       },
       render: function (p) {
-        var m = dist(p.A, p.P), n = dist(p.P, p.B), g = gcdi(Math.round(m), Math.round(n)) || 1;
+        var m = dist(p.A, p.P), n = dist(p.P, p.B);
         var body = seg(p.A, p.B, "gl") + seg(p.A, p.P, "gl-acc") +
           dotS(p.A, "gd-acc", 5) + dotS(p.B, "gd-acc", 5) + dotS(p.P, "gd-gold", 5.5) +
           txt(add(p.A, [-6, -12]), "A") + txt(add(p.B, [6, -12]), "B") + txt(add(p.P, [-2, -14]), "P", "gt-gold") +
@@ -1722,7 +1720,6 @@
         var arcAC = Math.min(arcDeg(p.A, p.C), arcDeg(p.C, p.A));
         var arcBD = Math.min(arcDeg(p.B, p.D), arcDeg(p.D, p.B));
         var inside = dist(P, O) < R - 2;
-        var ang = angleDeg(P, p.A, p.C);
         var body = circ(O, R, "gc") + seg(p.A, p.B, "gl-acc") + seg(p.C, p.D, "gl-gold") +
           dotS(O, "gd", 2.5) + dotS(P, "gd-grn", 5) +
           dotS(p.A, "gd-acc", 4) + dotS(p.B, "gd-acc", 4) + dotS(p.C, "gd-gold", 4) + dotS(p.D, "gd-gold", 4) +

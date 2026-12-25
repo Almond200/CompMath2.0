@@ -59,8 +59,6 @@
     get ELO_HI() { return ELO_HI; },
     get ELO_LO() { return ELO_LO; },
     get escapeAttr() { return escapeAttr; },
-    get expansionBrowseKind() { return expansionBrowseKind; },
-    get expansionPage() { return expansionPage; },
     get FAM_BY_SLUG() { return FAM_BY_SLUG; },
     get FAM_LENGTH() { return FAM_LENGTH; },
     get famCount() { return famCount; },
@@ -95,7 +93,6 @@
     get LESSON_LINK_MODES() { return LESSON_LINK_MODES; },
     get lessonForCard() { return lessonForCard; },
     get levBounded() { return levBounded; },
-    get LEVEL_LABELS() { return LEVEL_LABELS; },
     get linkifyCards() { return linkifyCards; },
     get LIST_KINDS() { return LIST_KINDS; },
     get listDescriptionHtml() { return listDescriptionHtml; },
@@ -213,14 +210,6 @@
   const uiIcon = window.AppIcons.svg;
   // The template lists current versioned URLs without requesting any of them.
   const { loadAsset, loadAssets, loadedAssets, assetGroups, solutionRequirements } = window.AppAssets;
-  const LEVELS = ["MATHCOUNTS", "AMC10", "AMC12", "AIME", "Olympiad"];
-  const LEVEL_LABELS = {
-    MATHCOUNTS: "MATHCOUNTS",
-    AMC10: "AMC 10",
-    AMC12: "AMC 12",
-    AIME: "AIME",
-    Olympiad: "Olympiad"
-  };
 
   // Query-token synonyms expanded before matching against tags.
   const SYNONYMS = {
@@ -458,7 +447,6 @@
   // The chapter rail beside a textbook's pages has its own setting under Learn, hidden by default
   // (owner, 2026-12-13); Study sidebars no longer touches it.
   const BOOK_RAIL_MODES = ["hide", "show"];
-  const SECTION_IDS = SECTIONS.map(s => s.id);
 
   // Every write to localStorage can fail -- Safari private browsing refuses outright, and
   // any browser refuses at quota. Both writers used to swallow that, so a reader could
@@ -660,9 +648,6 @@
   // The sidebar shows only the current space's group.
   function openGroupId() {
     return SPACES[state.space] ? state.space : "formulas";
-  }
-  function activeFilter() {
-    return state.filter;
   }
 
   const $sidebar = document.getElementById("sidebar");
@@ -1806,7 +1791,6 @@
   }
   function getList(id) { return lists.items.find(l => l.id === id); }
   function inList(listId, fid) { const l = getList(listId); return !!l && l.ids.indexOf(fid) !== -1; }
-  function listCountFor(fid) { return lists.items.reduce((n, l) => n + (l.ids.indexOf(fid) !== -1 ? 1 : 0), 0); }
   function toggleMembership(listId, fid) {
     const l = getList(listId); if (!l) return;
     const i = l.ids.indexOf(fid);
@@ -2731,12 +2715,6 @@
     (f.uses || []).forEach(t => (USED_BY[t] = USED_BY[t] || []).push(id));
     (f.suggests || []).forEach(t => (SUGGESTED_BY[t] = SUGGESTED_BY[t] || []).push(id));
   });
-  const cardChip = id => BY_ID[id]
-    ? `<a class="related-item" href="#/f/${id}">${BY_ID[id].formula.name}</a>`
-    : `<span class="related-item related-planned">${redLink(id)}</span>`;
-  const chipRow = (title, ids, cls) => ids.length
-    ? `<div class="related kind-row${cls ? " " + cls : ""}"><h4>${title}</h4><div class="related-grid">${ids.map(cardChip).join("")}</div></div>`
-    : "";
   function resourceList(items) {
     return items.length ? `<ul class="resource-list">${items.map(item => `<li>${item}</li>`).join("")}</ul>` : "";
   }
@@ -2875,24 +2853,6 @@
   // Contest profile: what the problem corpus says about this card, kind by kind. One authored
   // sentence (the "## Contest profile" section; it never names a problem) over computed
   // counts. Only converted cards carry one; the others keep their "On contests" prose.
-  // Historical paper-position thirds, kept for the statistics page's chart.
-  // Picker difficulty uses equal-width Elo intervals within the selected pool, independently of these charts.
-  let FAM_MAXNUM = null;
-  // Where the problem sits in its paper, from near 0 (the first problem) to 1 (the last).
-  function paperPos(p) {
-    if (!FAM_MAXNUM) { FAM_MAXNUM = {}; PROBLEM_DB.forEach(q => { FAM_MAXNUM[q.fam] = Math.max(FAM_MAXNUM[q.fam] || 0, q.num); }); }
-    return p.num / (FAM_LENGTH[p.fam] || FAM_MAXNUM[p.fam] || 25);
-  }
-  function paperPositionBand(p) {
-    const r = paperPos(p);
-    return r <= 1 / 3 ? "easy" : r <= 2 / 3 ? "medium" : "hard";
-  }
-  // An estimate of difficulty across contests, for putting a mixed list in rising order
-  // (owner, 2026-10-31): the contest's level plus the place in its paper. The offsets say roughly
-  // where each contest starts against the others (an early AIME problem is about as hard as a
-  // late AMC 12 one); they order a list, they are not a rating.
-  const FAM_LEVEL = { "AMC 8": 0, "MATHCOUNTS Chapter": 0.25, "MATHCOUNTS State": 0.5, "MATHCOUNTS National": 0.8, "BmMT": 0.15, "MBMT Lower": 0.2, "MBMT Upper": 0.55, "Calgary Junior Math Contest": 0.35, "Columbus State Tournament": 1.1, "Fermat Contest": 0.75, "Cayley Contest": 0.6, "Pascal Contest": 0.4, "UKMT SMC": 0.8, "UKMT IMC": 0.35, "UKMT JMC": 0.1, "AMC 10": 0.6, "AMC 12": 0.85, "AIME": 1.7, "HMMT November": 1.9, "ARML": 1.8, "ARML Local": 1.2, "SMT": 1.9, "Duke Math Meet": 1.5, "CHMMC": 1.6, "CMM": 1.6, "UMD HSMC": 1.0, "CMIMC": 2.0, "Math Prize for Girls": 1.4, "MMATHS": 1.3, "Girls in Math at Yale": 1.0, "Lehigh": 0.9, "Utah State Math Contest": 0.8, "BMT": 2.2, "PUMaC Division A": 2.2, "PUMaC Division B": 1.9, "HMMT February": 2.2, "HMMT": 2.2, "Putnam": 3 };
-  function difficultyScore(p) { return (FAM_LEVEL[p.fam] != null ? FAM_LEVEL[p.fam] : 2) + paperPos(p); }
   // Contest profile (rebuilt 2026-11-11, now that every problem has a rating and a place in the
   // topic tree): a strip of headline figures, then label-and-value rows. Everything is computed
   // from the card's tagged problems except the authored Role sentence.
@@ -3144,9 +3104,6 @@
   }
 
   // ---------- Problem database (tags + link only) ----------
-  function problemSlug(ref) {
-    return ref.toLowerCase().replace(/,?\s*problem\s+/, "-").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-  }
   // The display form of a reference. Round names are long ("2019 HMMT February Algebra and Number
   // Theory, Problem 3"), so the month, the round and the division are shortened: "2019 HMMT Feb Alg & NT #3",
   // "2021 CMIMC Combo & CS Div 1 #4", "2022 PUMaC A NT #2", "2015 Utah Senior #7" (owner: abbreviate titles).
@@ -3164,7 +3121,6 @@
     const m = ref.match(new RegExp(`^(\\d{4}) (?:${ROUNDED}) (.+?),\\s*Problem\\s+(\\d+)$`));
     return m ? `${m[1]} ${shortRound(m[2])} #${m[3]}` : refShort(ref);
   }
-  function yearOf(ref) { const m = ref.match(/^(\d{4})/); return m ? +m[1] : 0; }
   function stepChevron(dir) {
     return `<svg class="step-chevron" width="12" height="18" viewBox="0 0 12 18" aria-hidden="true" focusable="false"><path d="${dir < 0 ? 'M9 3L3 9L9 15' : 'M3 3L9 9L3 15'}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   }
@@ -3211,9 +3167,8 @@
     // one algebra card reads "Geometry · Algebra".
     return out.sort((a, b) => (n[b] || 0) - (n[a] || 0) || SUBJECT_ORDER.indexOf(a) - SUBJECT_ORDER.indexOf(b));
   }
-  const subjectChips = p => p.subjects.map(s => `<span class="ptype-chip subject-chip">${SUBJECT_LABELS[s]}</span>`).join("");
   const problemDifficulty = window.ProblemDifficulty;
-  let PROBLEM_DB = [], FAMILIES = [], DEFAULT_FAM = null;
+  let PROBLEM_DB = [], FAMILIES = [];
   let PROBLEM_BY_SLUG = {}, PROBLEMS_BY_CARD = {}, CONTEST_TREE = {}, DB_TREE = {}, FAM_BY_SLUG = {};
   let problemCatalog;
   let problemsReady = false, problemsLoading;
@@ -3240,7 +3195,6 @@
     for (const [a, b] of problemCatalog.splitCards) {
       if (BY_ID[a] && BY_ID[b]) { TWIN_OF[a] = b; TWIN_OF[b] = a; }
     }
-    DEFAULT_FAM = FAMILIES.slice().sort((a, b) => famCount(b) - famCount(a))[0] || null;
     if (state.contestLists === "show") FAMILIES.forEach(f => ctYearsOpen.add(f));
   }
   const famCount = f => Object.keys(DB_TREE[f]).reduce((n, y) => n + DB_TREE[f][y].length, 0);
@@ -3812,7 +3766,7 @@
     const ownGroup = bySubject(entry.section) && entry.subsection.groups ? entry.subsection.groups.findIndex(g => g.ids.indexOf(f.id) !== -1) : -1;
     state.activeCluster = ownGroup >= 0 ? ownGroup : null;
     const sec = cardSections(entry);
-    const { formsHtml, kind, converted, prof, supp, trapSec, trySec, whenSec, rest } = sec;
+    const { prof } = sec;
     state.landing = false;
     const hasDiagram = !!((window.MATH_DIAGRAMS || {})[f.id] || []).length;
     const exHtml = practiceHtml(f);
@@ -4501,7 +4455,6 @@
       localStorage.setItem(RECENT_LABELS_KEY, JSON.stringify(out));
     } catch (e) { /* a convenience only */ }
   }
-  const LOGO_HTML = `<span class="brand-sigma" aria-hidden="true">&Sigma;</span>`;
 
   // ---------- Front-page panels ----------
   // Did you know: a striking fact from the curiosity lists, the first Useful observation of one

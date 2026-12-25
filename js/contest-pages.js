@@ -725,7 +725,6 @@ window.AppContestPages = function (app) {
   const CORE_FAMS = new Set(["AMC 8", "AMC 10", "AMC 12", "AIME"]);
   const contestExpansions = new Map();
   const famsOpen = key => contestExpansions.get(key) ?? state.contestLists === "show";
-  const famShown = (f, key = "browse-contests") => famsOpen(key) || CORE_FAMS.has(f);
   // n counts the contests hidden when the list is folded.
   const famMoreLabel = (n, open) => open ? "Show fewer contests" : `Show ${n} more contest${n === 1 ? "" : "s"}`;
   const famMoreBtn = (n, cls = "show-more-btn", key = "browse-contests") => n > 0 ? `<button type="button" class="${cls} fam-more-btn" data-fam-list="${key}" data-fam-n="${n}" aria-expanded="${famsOpen(key)}">${famMoreLabel(n, famsOpen(key))}</button>` : "";
