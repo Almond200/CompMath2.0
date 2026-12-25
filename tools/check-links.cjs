@@ -23,7 +23,7 @@ const TEXT_BUTTONS = '.toc-tool, .pt-act, .strategy-reset, .bk-reset, .adv-link,
     for (const hash of PAGES) {
       await page.goto('about:blank');
       await page.goto(base + '/' + hash);
-      await page.locator('#content a, #content button').first().waitFor();
+      await page.locator('#content :is(a, button):visible').first().waitFor();
       await page.waitForTimeout(700);
       await page.addStyleTag({ content: '*, *::before, *::after { transition: none !important; animation: none !important; }' });
       await page.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
