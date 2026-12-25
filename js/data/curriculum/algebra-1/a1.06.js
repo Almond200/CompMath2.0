@@ -919,7 +919,9 @@ We did not need the number $b$ of $mx+b$. It is easier to start at the point $(1
     },
     "p-18k": {
       kind: "practice", slug: "2018-fermat-contest-8", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Parallel to the $x$-axis means equal heights: $2k+1=4k-5$. So $k=3$, choice (A).`
+      solution: String.raw`Parallel to the $x$-axis means equal heights: $2k+1=4k-5$ ({{ref:fig:p-18k}}). So $k=3$, choice (A).
+
+{{fig:p-18k}}`
     },
     "p-02l": {
       kind: "practice", slug: "2002-fermat-contest-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -931,7 +933,9 @@ We did not need the number $b$ of $mx+b$. It is easier to start at the point $(1
     },
     "p-02y": {
       kind: "practice", slug: "2002-cayley-contest-7", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $x=-2$ to $x=0$ the height grows by $2\cdot\frac12=1$. So it is $5$, choice (A).`
+      solution: String.raw`From $x=-2$ to $x=0$ the height grows by $2\cdot\frac12=1$ ({{ref:fig:p-02y}}). So it is $5$, choice (A).
+
+{{fig:p-02y}}`
     },
     "p-22p": {
       kind: "practice", slug: "2022-pascal-contest-9", answer: "E", prompt: "Enter the letter of your choice.",
@@ -961,11 +965,15 @@ We did not need the number $b$ of $mx+b$. It is easier to start at the point $(1
     },
     "p-23y": {
       kind: "practice", slug: "2023-fermat-contest-14", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2x+6=0$ gives $x=-3$, and $-4x+6=0$ gives $x=\frac32$. The distance is $\frac92$, choice (E).`
+      solution: String.raw`$2x+6=0$ gives $x=-3$, and $-4x+6=0$ gives $x=\frac32$ ({{ref:fig:p-23y}}). The distance is $\frac92$, choice (E).
+
+{{fig:p-23y}}`
     },
     "p-15y": {
       kind: "practice", slug: "2015-fermat-contest-19", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A line with the slope $m$ and the $y$-intercept $b$ meets the $x$-axis at $-\frac bm$. The sum is $-\frac{2+3+4}m=36$. So $m=-\frac14$, choice (E).`
+      solution: String.raw`A line with the slope $m$ and the $y$-intercept $b$ meets the $x$-axis at $-\frac bm$ ({{ref:fig:p-15y}}). The sum is $-\frac{2+3+4}m=36$. So $m=-\frac14$, choice (E).
+
+{{fig:p-15y}}`
     },
     "p-17a": {
       kind: "practice", slug: "2017-fermat-contest-13", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1029,11 +1037,15 @@ The others are possible: $(0,1997)$ with $b=1997$, $(0,-1997)$ with $b=-1997$, a
     },
     "p-57l": {
       kind: "practice", slug: "1957-ahsme-10", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$2x^2+4x+3=2(x+1)^2+1$. The coefficient $2$ is positive, so the vertex $(-1,1)$ is the lowest point, choice (C).`
+      solution: String.raw`$2x^2+4x+3=2(x+1)^2+1$ ({{ref:fig:p-57l}}). The coefficient $2$ is positive, so the vertex $(-1,1)$ is the lowest point, choice (C).
+
+{{fig:p-57l}}`
     },
     "p-65v": {
       kind: "practice", slug: "1965-ahsme-9", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-8x+c=(x-4)^2+c-16$. The vertex has the height $c-16=0$, so $c=16$, choice (E).`
+      solution: String.raw`$x^2-8x+c=(x-4)^2+c-16$ ({{ref:fig:p-65v}}). The vertex has the height $c-16=0$, so $c=16$, choice (E).
+
+{{fig:p-65v}}`
     },
     "p-63p": {
       kind: "practice", slug: "1963-ahsme-29", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1054,7 +1066,9 @@ The others are possible: $(0,1997)$ with $b=1997$, $(0,-1997)$ with $b=-1997$, a
     },
     "p-62p": {
       kind: "practice", slug: "1962-ahsme-19", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point $(0,5)$ gives $c=5$. The others give $a-b=7$ and $4a+2b=-8$, or $2a+b=-4$. Add: $3a=3$. So $a=1$, $b=-6$, and $a+b+c=0$, choice (C).`
+      solution: String.raw`The point $(0,5)$ gives $c=5$ ({{ref:fig:p-62p}}). The others give $a-b=7$ and $4a+2b=-8$, or $2a+b=-4$. Add: $3a=3$. So $a=1$, $b=-6$, and $a+b+c=0$, choice (C).
+
+{{fig:p-62p}}`
     },
     "p-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-34", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1070,7 +1084,9 @@ The others are possible: $(0,1997)$ with $b=1997$, $(0,-1997)$ with $b=-1997$, a
       q: String.raw`The point $(2,7)$ is on the graph of $y=f(x)$. Which point is on the graph of $y=f(x+3)-1$?`,
       choices: [String.raw`$(5,6)$`, String.raw`$(-1,6)$`, String.raw`$(-1,8)$`, String.raw`$(5,8)$`],
       answer: "B",
-      solution: String.raw`The rule $f$ must see the number $2$. So $x+3=2$ and $x=-1$. Then the output is $7-1=6$. The point is $(-1,6)$. The $+3$ inside moves the graph to the left, and the $-1$ outside moves it down.`
+      solution: String.raw`The rule $f$ must see the number $2$ ({{ref:fig:c-tr}}). So $x+3=2$ and $x=-1$. Then the output is $7-1=6$. The point is $(-1,6)$. The $+3$ inside moves the graph to the left, and the $-1$ outside moves it down.
+
+{{fig:c-tr}}`
     },
     "ex-fol": {
       kind: "example",
@@ -1134,15 +1150,21 @@ $$f(t)=100t(t-1)(t-2).$$
     },
     "p-24r": {
       kind: "practice", slug: "2024-cayley-contest-18", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Replace $x$ by $x-2$: $y=3(x-2)+5=3x-1$, choice (B). Two to the right on a line with the slope $3$ is the same as $6$ down.`
+      solution: String.raw`Replace $x$ by $x-2$: $y=3(x-2)+5=3x-1$, choice (B) ({{ref:fig:p-24r}}). Two to the right on a line with the slope $3$ is the same as $6$ down.
+
+{{fig:p-24r}}`
     },
     "p-18t": {
       kind: "practice", slug: "2018-fermat-contest-14", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$y=(x-3)-2=x-5$. The $y$-intercept is $-5$, choice (C).`
+      solution: String.raw`$y=(x-3)-2=x-5$ ({{ref:fig:p-18t}}). The $y$-intercept is $-5$, choice (C).
+
+{{fig:p-18t}}`
     },
     "p-21m": {
       kind: "practice", slug: "2021-cayley-contest-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The old line meets the $x$-axis at $3$. The reflection in the $y$-axis brings this point to $-3$, choice (D).`
+      solution: String.raw`The old line meets the $x$-axis at $3$ ({{ref:fig:p-21m}}). The reflection in the $y$-axis brings this point to $-3$, choice (D).
+
+{{fig:p-21m}}`
     },
     "p-16z": {
       kind: "practice", slug: "2016-mmaths-individual-1", answer: "2", prompt: "Enter a number.",
@@ -1163,7 +1185,9 @@ $$f(t)=100t(t-1)(t-2).$$
     "p-o33": {
       kind: "practice", answer: "-2", prompt: "Enter the value of $b+c$.",
       problem: String.raw`The parabola $y=x^2+6x+11$ is first reflected in the $x$-axis. Then it is moved $5$ units to the right. The new equation is $y=-x^2+bx+c$. Find $b+c$.`,
-      solution: String.raw`The vertex of $(x+3)^2+2$ is $(-3,2)$. It goes to $(-3,-2)$ and then to $(2,-2)$. The parabola now opens downwards: $y=-(x-2)^2-2=-x^2+4x-6$. So $b+c=4-6=-2$.`
+      solution: String.raw`The vertex of $(x+3)^2+2$ is $(-3,2)$ ({{ref:fig:p-o33}}). It goes to $(-3,-2)$ and then to $(2,-2)$. The parabola now opens downwards: $y=-(x-2)^2-2=-x^2+4x-6$. So $b+c=4-6=-2$.
+
+{{fig:p-o33}}`
     },
     "p-o34": {
       kind: "practice", answer: "7", prompt: "Enter a number.",
@@ -1172,7 +1196,9 @@ $$f(t)=100t(t-1)(t-2).$$
     },
     "p-54g": {
       kind: "practice", slug: "1954-ahsme-17", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The graph of $x^3$ goes up to the right and down to the left. Stretching the heights by $2$ and moving everything down by $7$ does not change this. Choice (A).`
+      solution: String.raw`The graph of $x^3$ goes up to the right and down to the left ({{ref:fig:p-54g}}). Stretching the heights by $2$ and moving everything down by $7$ does not change this. Choice (A).
+
+{{fig:p-54g}}`
     },
     "p-12b": {
       kind: "practice", slug: "2012-utah-state-math-contest-junior-25", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1259,7 +1285,9 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-63g": {
       kind: "practice", slug: "1963-ahsme-1", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $x=-1$ the denominator is $0$. So the graph has no point with this $x$, choice (D). The other four points fit.`
+      solution: String.raw`For $x=-1$ the denominator is $0$ ({{ref:fig:p-63g}}). So the graph has no point with this $x$, choice (D). The other four points fit.
+
+{{fig:p-63g}}`
     },
     "p-18v": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-35", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1322,7 +1350,9 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-07b": {
       kind: "practice", slug: "2007-umd-hsmc-part-i-3", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2-8x-b=0$ must have exactly one solution. So $64+4b=0$ and $b=-16$, choice (A).`
+      solution: String.raw`$x^2-8x-b=0$ must have exactly one solution ({{ref:fig:p-07b}}). So $64+4b=0$ and $b=-16$, choice (A).
+
+{{fig:p-07b}}`
     },
     "p-06s": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-6", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1336,11 +1366,15 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-19c": {
       kind: "practice", slug: "2019-umd-hsmc-part-i-3", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^5-x=x(x^2-1)(x^2+1)$ is $0$ for $x=0,1,-1$. At each of these exactly one factor changes its sign, so the path really crosses the axis. These are $3$ times, choice (C).`
+      solution: String.raw`$x^5-x=x(x^2-1)(x^2+1)$ is $0$ for $x=0,1,-1$ ({{ref:fig:p-19c}}). At each of these exactly one factor changes its sign, so the path really crosses the axis. These are $3$ times, choice (C).
+
+{{fig:p-19c}}`
     },
     "p-51r": {
       kind: "practice", slug: "1951-ahsme-33", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Set the two expressions equal in each choice. (A), (B), (D) and (E) all give $x^2-2x=0$. In (C) we get $x=x-2$, and this has no solution. The lines are parallel. Choice (C).`
+      solution: String.raw`Set the two expressions equal in each choice ({{ref:fig:p-51r}}). (A), (B), (D) and (E) all give $x^2-2x=0$. In (C) we get $x=x-2$, and this has no solution. The lines are parallel. Choice (C).
+
+{{fig:p-51r}}`
     },
     "p-55l": {
       kind: "practice", slug: "1955-ahsme-46", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1350,9 +1384,11 @@ The picture explained the slope, and Vieta did the rest. The other sign of the s
     },
     "p-53x": {
       kind: "practice", slug: "1953-ahsme-8", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac8{x^2+4}=2-x$ gives $8=(2-x)(x^2+4)=8-4x+2x^2-x^3$. So
+      solution: String.raw`$\frac8{x^2+4}=2-x$ gives $8=(2-x)(x^2+4)=8-4x+2x^2-x^3$ ({{ref:fig:p-53x}}). So
 $$x^3-2x^2+4x=x(x^2-2x+4)=0.$$
-The second factor is $(x-1)^2+3$ and never $0$. Only $x=0$ remains, choice (C).`
+The second factor is $(x-1)^2+3$ and never $0$. Only $x=0$ remains, choice (C).
+
+{{fig:p-53x}}`
     },
     "p-60c": {
       kind: "practice", slug: "1960-ahsme-5", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1444,7 +1480,9 @@ After three steps we are back at $0.4$, choice (E). In the second step the compa
     },
     "p-57g": {
       kind: "practice", slug: "1957-ahsme-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number of fish is one of $1,2,\ldots,12$. There are no half fish. So the graph consists of $12$ separate points, choice (D).`
+      solution: String.raw`The number of fish is one of $1,2,\ldots,12$ ({{ref:fig:p-57g}}). There are no half fish. So the graph consists of $12$ separate points, choice (D).
+
+{{fig:p-57g}}`
     },
     "p-12s": {
       kind: "practice", slug: "2012-smt-general-4", answer: "96", prompt: "Enter a number.",
@@ -1468,7 +1506,9 @@ The order is A, C, B, choice (D).`
     "p-o52": {
       kind: "practice", answer: "3", prompt: "Enter a number.",
       problem: String.raw`Let $f(x)=ax+1$ for $x\le2$ and $f(x)=x^2+3$ for $x>2$. For which $a$ do the two pieces of the graph fit together without a jump?`,
-      solution: String.raw`The second piece starts at the height $2^2+3=7$. The first one ends at $2a+1$. So $2a+1=7$ and $a=3$.`
+      solution: String.raw`The second piece starts at the height $2^2+3=7$ ({{ref:fig:p-o52}}). The first one ends at $2a+1$. So $2a+1=7$ and $a=3$.
+
+{{fig:p-o52}}`
     },
     "p-o53": {
       kind: "practice", answer: "3", prompt: "Enter a number.",
@@ -1501,13 +1541,15 @@ How many solutions does $f(x)=3$ have?`,
       kind: "example",
       title: "A graph that stops",
       problem: String.raw`Let $f(x)=x^2-4x+3$ for $0\le x<5$. For which $k$ does the line $y=k$ meet the graph twice? How many fixed points does $f$ have?`,
-      solution: String.raw`Write $f(x)=(x-2)^2-1$. The lowest point is $(2,-1)$. The left end is $(0,3)$ and belongs to the graph. The right end $(5,8)$ is an open circle.
+      solution: String.raw`Write $f(x)=(x-2)^2-1$ ({{ref:fig:ex-int}}). The lowest point is $(2,-1)$. The left end is $(0,3)$ and belongs to the graph. The right end $(5,8)$ is an open circle.
 
 Move a horizontal line upwards. At $k=-1$ it meets the graph once. Just above it there are two common points, one on each side of $x=2$. The left branch ends at the height $3$, and this end belongs to it. So for $k=3$ there are still two, at $x=0$ and $x=4$. For $3<k<8$ only the right branch is left. For $k\ge8$ there is nothing.
 
 The answer to the first question is $-1<k\le3$.
 
-A fixed point fulfills $x^2-4x+3=x$, or $x^2-5x+3=0$. The solutions are $\frac{5\pm\sqrt{13}}2$, about $0.70$ and $4.30$. Both are in the domain. So there are $2$ fixed points.`
+A fixed point fulfills $x^2-4x+3=x$, or $x^2-5x+3=0$. The solutions are $\frac{5\pm\sqrt{13}}2$, about $0.70$ and $4.30$. Both are in the domain. So there are $2$ fixed points.
+
+{{fig:ex-int}}`
     },
     "ex-20n": {
       kind: "example", slug: "2020-amc-8-11",
@@ -1617,7 +1659,9 @@ The highest point shows the most money, not the highest rate.`
     "p-o63": {
       kind: "practice", answer: "4", prompt: "Enter a number.",
       problem: String.raw`The function $f(x)=x^2-6x+5$ accepts only $1\le x\le7$. For how many integers $k$ does the line $y=k$ meet its graph exactly twice?`,
-      solution: String.raw`The lowest point is $(3,-4)$. The left end is $(1,0)$, and the right end is $(7,12)$. There are two common points for $-4<k\le0$, because the end $(1,0)$ belongs to the graph. The integers are $-3,-2,-1,0$. These are $4$.`
+      solution: String.raw`The lowest point is $(3,-4)$ ({{ref:fig:p-o63}}). The left end is $(1,0)$, and the right end is $(7,12)$. There are two common points for $-4<k\le0$, because the end $(1,0)$ belongs to the graph. The integers are $-3,-2,-1,0$. These are $4$.
+
+{{fig:p-o63}}`
     },
     "p-o64": {
       kind: "practice", answer: "17.6", prompt: "Enter the speed in km per hour.",
@@ -1654,14 +1698,18 @@ It was enough to measure all rates from one fixed point.`
     },
     "r-24d": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-3", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Huey: $3x-5=4x-8$ gives $(3,4)$ with the distance $5$. Dewey: the vertex $(0,5)$ also has the distance $5$. Louie is on a circle around the origin with the radius $\sqrt{30}>5$. So Huey and Dewey are closest, choice (D).`
+      solution: String.raw`Huey: $3x-5=4x-8$ gives $(3,4)$ with the distance $5$ ({{ref:fig:r-24d}}). Dewey: the vertex $(0,5)$ also has the distance $5$. Louie is on a circle around the origin with the radius $\sqrt{30}>5$. So Huey and Dewey are closest, choice (D).
+
+{{fig:r-24d}}`
     },
     "r-17m": {
       kind: "practice", slug: "2017-columbus-state-tournament-29", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The point must not depend on $m$. Which parts of the right side contain $m$, and which do not?`],
       solution: String.raw`Sort by powers of $m$:
 $$y=m^2(x^2+x)-2m(x+1)+2x^2+x+2.$$
-For $x=-1$ both terms with $m$ disappear. Then $y=2-1+2=3$. So the common point is $(-1,3)$ and $(a+b)^2=4$, choice (E).`
+For $x=-1$ both terms with $m$ disappear ({{ref:fig:r-17m}}). Then $y=2-1+2=3$. So the common point is $(-1,3)$ and $(a+b)^2=4$, choice (E).
+
+{{fig:r-17m}}`
     },
     "r-09s": {
       kind: "practice", slug: "2009-columbus-state-tournament-33", answer: "C", prompt: "Enter the letter of your choice.",

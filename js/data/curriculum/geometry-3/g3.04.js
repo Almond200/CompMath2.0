@@ -340,7 +340,9 @@ Check: $f(B)=(1,2)+(2,4)=(3,6)=D$, and $|f(E)-C|=\sqrt{4+\tfrac{49}4}=\tfrac{\sq
       answer: "130",
       prompt: "Enter the number of degrees.",
       q: String.raw`The direct similarity taking $A$ to $C$ and $B$ to $D$ turns by $50^\circ$ counterclockwise. By how many degrees counterclockwise, from $0$ to $360$, does the direct similarity taking $C$ to $B$ and $D$ to $A$ turn?`,
-      solution: String.raw`The map in the question takes $D-C$ to $A-B$. The first map turns $B-A$ by $50^\circ$ to the direction of $D-C$, so going back from $D-C$ to $B-A$ is a turn of $-50^\circ$. The vector $A-B$ points the opposite way, another $180^\circ$. The turn is $180^\circ-50^\circ=130^\circ$. It is not the inverse map, which would take $C$ to $A$ and $D$ to $B$.`
+      solution: String.raw`The map in the question takes $D-C$ to $A-B$ ({{ref:fig:c-reverse}}). The first map turns $B-A$ by $50^\circ$ to the direction of $D-C$, so going back from $D-C$ to $B-A$ is a turn of $-50^\circ$. The vector $A-B$ points the opposite way, another $180^\circ$. The turn is $180^\circ-50^\circ=130^\circ$. It is not the inverse map, which would take $C$ to $A$ and $D$ to $B$.
+
+{{fig:c-reverse}}`
     },
     "e-mirror": {
       kind: "example",
@@ -359,7 +361,9 @@ The sizes check out as well: $15=\tfrac54\cdot12$, and $\tfrac54=k^2$, as the de
       answer: "B",
       q: String.raw`Triangle $DEF$ has sides $DE=2AB$, $EF=2BC$ and $FD=2CA$. What can you conclude about the similarity taking $A,B,C$ to $D,E,F$?`,
       choices: [String.raw`It is a direct similarity.`, String.raw`It may be direct or indirect, and the lengths cannot tell which.`, String.raw`It is direct if we list the image as $D,F,E$ instead.`, String.raw`Nothing, until an angle of the two triangles is known.`],
-      solution: String.raw`Choice B. Proportional sides give a similarity, but a triangle and its mirror image have the same side lengths. Only the signs of $\det(B-A,C-A)$ and $\det(E-D,F-D)$ decide. Choice C changes the correspondence, which spoils the side ratios. Choice D is too cautious: the angles are already equal, so knowing one adds nothing about orientation.`
+      solution: String.raw`Choice B ({{ref:fig:c-prop}}). Proportional sides give a similarity, but a triangle and its mirror image have the same side lengths. Only the signs of $\det(B-A,C-A)$ and $\det(E-D,F-D)$ decide. Choice C changes the correspondence, which spoils the side ratios. Choice D is too cautious: the angles are already equal, so knowing one adds nothing about orientation.
+
+{{fig:c-prop}}`
     },
     "p-image": {
       kind: "practice",
@@ -375,7 +379,9 @@ So $p+q=-2$. Check: $|f(E)-C|=\sqrt{20}$ and $AE=\sqrt{10}$, a ratio of $\sqrt2=
       kind: "practice",
       answer: "250",
       problem: String.raw`The direct similarity taking $A$ to $C$ and $B$ to $D$ has scale $3$ and turn $70^\circ$. The direct similarity taking $A$ to $D$ and $B$ to $C$ has turn $\varphi^\circ$ with $0\le\varphi<360$. Find $\varphi$.`,
-      solution: String.raw`The new map must take $B-A$ to $C-D=-(D-C)$. The vector $D-C$ is $B-A$ turned by $70^\circ$ and scaled, and its negative is turned by a further $180^\circ$. So $\varphi=250$, and the scale is still $3$.`
+      solution: String.raw`The new map must take $B-A$ to $C-D=-(D-C)$ ({{ref:fig:p-turn}}). The vector $D-C$ is $B-A$ turned by $70^\circ$ and scaled, and its negative is turned by a further $180^\circ$. So $\varphi=250$, and the scale is still $3$.
+
+{{fig:p-turn}}`
     },
     "p-hmmt21g7": {
       kind: "practice",

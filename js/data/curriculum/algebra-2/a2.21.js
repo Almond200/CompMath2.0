@@ -456,9 +456,11 @@ Volume III's Section A3.9.5 compares matrices with complex multiplication for re
       kind: "example",
       title: "Images of two other vectors",
       problem: String.raw`A linear map $T$ sends $(1,1)$ to $(3,5)$ and $(1,-1)$ to $(1,-1)$. Find its matrix.`,
-      solution: String.raw`The columns are $T(\mathbf e_1)$ and $T(\mathbf e_2)$, so write $\mathbf e_1$ and $\mathbf e_2$ with the given vectors: $\mathbf e_1=\frac12\big((1,1)+(1,-1)\big)$ and $\mathbf e_2=\frac12\big((1,1)-(1,-1)\big)$. By linearity,
+      solution: String.raw`The columns are $T(\mathbf e_1)$ and $T(\mathbf e_2)$, so write $\mathbf e_1$ and $\mathbf e_2$ with the given vectors: $\mathbf e_1=\frac12\big((1,1)+(1,-1)\big)$ and $\mathbf e_2=\frac12\big((1,1)-(1,-1)\big)$ ({{ref:fig:ex-images}}). By linearity,
 $$\begin{aligned}T(\mathbf e_1)&=\tfrac12\big((3,5)+(1,-1)\big)=(2,2),\\ T(\mathbf e_2)&=\tfrac12\big((3,5)-(1,-1)\big)=(1,3),\end{aligned}$$
-and the matrix is $\begin{pmatrix}2&1\\2&3\end{pmatrix}$. Check: it sends $(1,1)$ to $(3,5)$ and $(1,-1)$ to $(1,-1)$. Any two vectors that are not parallel would do, because $\mathbf e_1$ and $\mathbf e_2$ are combinations of them (A2.21.3 finds the combinations in general).`
+and the matrix is $\begin{pmatrix}2&1\\2&3\end{pmatrix}$. Check: it sends $(1,1)$ to $(3,5)$ and $(1,-1)$ to $(1,-1)$. Any two vectors that are not parallel would do, because $\mathbf e_1$ and $\mathbf e_2$ are combinations of them (A2.21.3 finds the combinations in general).
+
+{{fig:ex-images}}`
     },
     "c-square": {
       kind: "checkpoint",
@@ -599,7 +601,9 @@ and $C=B+D$ is in the first quadrant automatically. So we count triples of posit
       kind: "checkpoint",
       q: String.raw`The point $(5,0)$ is reflected in the line $y=2x$. Find the $y$-coordinate of its image.`,
       answer: "4",
-      solution: String.raw`The line makes the angle $\varphi$ with $\tan\varphi=2$, so by the double-angle formulas (A2.17.1) $\cos2\varphi=\frac{1-4}{1+4}=-\frac35$ and $\sin2\varphi=\frac{2\cdot2}{1+4}=\frac45$. The image of $(5,0)$ is $5$ times the first column of $F_\varphi$: $(-3,4)$. Check: the midpoint $(1,2)$ is on the line, and $(-8,4)$ is perpendicular to $(1,2)$.`
+      solution: String.raw`The line makes the angle $\varphi$ with $\tan\varphi=2$, so by the double-angle formulas (A2.17.1) $\cos2\varphi=\frac{1-4}{1+4}=-\frac35$ and $\sin2\varphi=\frac{2\cdot2}{1+4}=\frac45$ ({{ref:fig:c-refl}}). The image of $(5,0)$ is $5$ times the first column of $F_\varphi$: $(-3,4)$. Check: the midpoint $(1,2)$ is on the line, and $(-8,4)$ is perpendicular to $(1,2)$.
+
+{{fig:c-refl}}`
     },
     "ex-amc24": {
       kind: "example", slug: "2024-amc-10a-13",
@@ -609,9 +613,11 @@ and $C=B+D$ is in the first quadrant automatically. So we count triples of posit
     "ex-amc21": {
       kind: "example", slug: "2021-spring-amc-10b-9",
       title: "Working backwards through an affine map",
-      solution: String.raw`Undo the maps in reverse order. Reflection in $y=-x$ is $(x,y)\mapsto(-y,-x)$, which is its own inverse, so before it the point was $(-3,6)$. The turn about $Q=(1,5)$ is $\mathbf v\mapsto Q+R_{90^\circ}(\mathbf v-Q)$, so undo it with $R_{-90^\circ}$, which sends $(x,y)$ to $(y,-x)$:
+      solution: String.raw`Undo the maps in reverse order ({{ref:fig:ex-amc21}}). Reflection in $y=-x$ is $(x,y)\mapsto(-y,-x)$, which is its own inverse, so before it the point was $(-3,6)$. The turn about $Q=(1,5)$ is $\mathbf v\mapsto Q+R_{90^\circ}(\mathbf v-Q)$, so undo it with $R_{-90^\circ}$, which sends $(x,y)$ to $(y,-x)$:
 $$\begin{aligned}(-3,6)-Q&=(-4,1),\\ R_{-90^\circ}(-4,1)&=(1,4),\\ P&=(1,4)+Q=(2,9).\end{aligned}$$
-So $b-a=7$: (D). Going forward from $(2,9)$ gives $(-6,3)$, as a check.`
+So $b-a=7$: (D). Going forward from $(2,9)$ gives $(-6,3)$, as a check.
+
+{{fig:ex-amc21}}`
     },
     "ex-amc20": {
       kind: "example", slug: "2020-amc-10a-23",
@@ -635,18 +641,24 @@ In all, $6+4+2=12$: (A).
     "p-amc04": {
       kind: "practice", slug: "2004-amc-12b-9",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A clockwise quarter turn is $R_{-90^\circ}$: $(x,y)\mapsto(y,-x)$, so $B=(2,3)$. Reflection in $y=x$ swaps the coordinates: $C=(3,2)$. (E).`
+      solution: String.raw`A clockwise quarter turn is $R_{-90^\circ}$: $(x,y)\mapsto(y,-x)$, so $B=(2,3)$ ({{ref:fig:p-amc04}}). Reflection in $y=x$ swaps the coordinates: $C=(3,2)$. (E).
+
+{{fig:p-amc04}}`
     },
     "p-amc22": {
       kind: "practice", slug: "2022-amc-12b-5",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A $270^\circ$ counterclockwise turn is $R_{-90^\circ}$: $(x,y)\mapsto(y,-x)$. About $Q=(3,1)$: $(-1,-2)-Q=(-4,-3)$, which turns to $(-3,4)$, and adding $Q$ gives $(0,5)$: (B).`
+      solution: String.raw`A $270^\circ$ counterclockwise turn is $R_{-90^\circ}$: $(x,y)\mapsto(y,-x)$ ({{ref:fig:p-amc22}}). About $Q=(3,1)$: $(-1,-2)-Q=(-4,-3)$, which turns to $(-3,4)$, and adding $Q$ gives $(0,5)$: (B).
+
+{{fig:p-amc22}}`
     },
     "p-tworefl": {
       kind: "practice",
       problem: String.raw`A point is reflected in the line through the origin at $20^\circ$ to the positive $x$-axis, and the image is reflected in the line through the origin at $50^\circ$. The result is a counterclockwise rotation about the origin through $\theta$, with $0^\circ\le\theta<360^\circ$. Find $\theta$ in degrees.`,
       answer: "60",
-      solution: String.raw`The first reflection is applied first, so the composite is $F_{50^\circ}F_{20^\circ}=R_{2(50^\circ-20^\circ)}=R_{60^\circ}$ by {{ref:thm-refl}}. In the other order it would be $R_{-60^\circ}$, a clockwise turn.`
+      solution: String.raw`The first reflection is applied first, so the composite is $F_{50^\circ}F_{20^\circ}=R_{2(50^\circ-20^\circ)}=R_{60^\circ}$ by {{ref:thm-refl}} ({{ref:fig:p-tworefl}}). In the other order it would be $R_{-60^\circ}$, a clockwise turn.
+
+{{fig:p-tworefl}}`
     },
     "c-pow": {
       kind: "checkpoint",
@@ -913,10 +925,12 @@ $M$ is not a multiple of $I$ (its lower left entry is $1$), so we need $t^2=\Del
       kind: "practice", slug: "2020-aime-i-8",
       hints: [String.raw`How is each day's walk related to the walk of the day before? Which matrix does that?`, String.raw`The total walk is $(I+M+M^2+\cdots)\mathbf w_1$. What is this sum, if $M^n\to O$?`],
       answer: "103", prompt: "Enter the integer answer.",
-      solution: String.raw`Day $n$'s walk is $\mathbf w_n=M^{n-1}\mathbf w_1$ with $\mathbf w_1=(5,0)$ and $M=\frac12R_{60^\circ}$. The partial sums satisfy $(I-M)(I+M+\cdots+M^{n-1})=I-M^n$, and $M^n=2^{-n}R_{60n^\circ}$ tends to $O$, so $P=(I-M)^{-1}\mathbf w_1$. Here
+      solution: String.raw`Day $n$'s walk is $\mathbf w_n=M^{n-1}\mathbf w_1$ with $\mathbf w_1=(5,0)$ and $M=\frac12R_{60^\circ}$ ({{ref:fig:ch-aime20}}). The partial sums satisfy $(I-M)(I+M+\cdots+M^{n-1})=I-M^n$, and $M^n=2^{-n}R_{60n^\circ}$ tends to $O$, so $P=(I-M)^{-1}\mathbf w_1$. Here
 $$I-M=\begin{pmatrix}\frac34&\frac{\sqrt3}4\\-\frac{\sqrt3}4&\frac34\end{pmatrix},$$
 $$\det(I-M)=\tfrac9{16}+\tfrac3{16}=\tfrac34.$$
-$I-M$ is $\sqrt{3/4}$ times a rotation, so $|(I-M)^{-1}\mathbf w_1|^2=\frac{|\mathbf w_1|^2}{3/4}=\frac{100}3$. So $OP^2=\frac{100}3$ and $m+n=103$. This is the complex geometric series $5\sum\left(\frac12e^{i\pi/3}\right)^k$ of Chapter A2.20, written with matrices.`
+$I-M$ is $\sqrt{3/4}$ times a rotation, so $|(I-M)^{-1}\mathbf w_1|^2=\frac{|\mathbf w_1|^2}{3/4}=\frac{100}3$. So $OP^2=\frac{100}3$ and $m+n=103$. This is the complex geometric series $5\sum\left(\frac12e^{i\pi/3}\right)^k$ of Chapter A2.20, written with matrices.
+
+{{fig:ch-aime20}}`
     },
     "ch-pell": {
       kind: "practice", proof: true,

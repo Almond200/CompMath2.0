@@ -432,16 +432,20 @@ Chapter G3.9 uses inversion, which turns circles through a point into lines, for
       answer: "B",
       q: String.raw`Four points satisfy $\dfrac{d-c}{b-a}=-2$. What follows?`,
       choices: [String.raw`$AB\perp CD$ and $CD=2AB$`, String.raw`$CD=2AB$, and the lines $AB$ and $CD$ are parallel or equal, with $\overrightarrow{AB}$ and $\overrightarrow{CD}$ opposite`, String.raw`$CD=2AB$, and $\overrightarrow{AB}$ and $\overrightarrow{CD}$ have the same direction`, String.raw`$AB=2CD$ and the lines $AB$ and $CD$ are parallel or equal`],
-      solution: String.raw`The quotient is real, so by {{ref:tests}} the lines are parallel or equal. Its absolute value $2$ is $\tfrac{CD}{AB}$, and its argument $180^\circ$ is the turn from $\overrightarrow{AB}$ to $\overrightarrow{CD}$, so the arrows are opposite. A single number carries the ratio of the lengths, the angle and the sense.`
+      solution: String.raw`The quotient is real, so by {{ref:tests}} the lines are parallel or equal ({{ref:fig:c-zero}}). Its absolute value $2$ is $\tfrac{CD}{AB}$, and its argument $180^\circ$ is the turn from $\overrightarrow{AB}$ to $\overrightarrow{CD}$, so the arrows are opposite. A single number carries the ratio of the lengths, the angle and the sense.
+
+{{fig:c-zero}}`
     },
     "c-origin": {
       kind: "checkpoint",
       answer: "C",
       q: String.raw`Points $A$, $B$, $C$ lie on a circle with center $O$ and radius $R$, and $P$ is any point. Which origin makes $PA^2+PB^2+PC^2$ simplest to write?`,
       choices: [String.raw`$A$`, String.raw`The midpoint of $AB$`, String.raw`$O$`, String.raw`The midpoint of $OP$`],
-      solution: String.raw`The center $O$. Then $|a|=|b|=|c|=R$, and
+      solution: String.raw`The center $O$ ({{ref:fig:c-origin}}). Then $|a|=|b|=|c|=R$, and
 $$\sum|p-a|^2=3|p|^2+3R^2-2\operatorname{Re}\bigl(\bar p(a+b+c)\bigr).$$
-Only one term depends on the direction of $p$, and it involves $a+b+c$, which Section 3 identifies as the orthocenter.`
+Only one term depends on the direction of $p$, and it involves $a+b+c$, which Section 3 identifies as the orthocenter.
+
+{{fig:c-origin}}`
     },
     "e-aime19": {
       kind: "example",

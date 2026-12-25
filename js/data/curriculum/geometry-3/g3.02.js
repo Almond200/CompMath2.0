@@ -758,7 +758,9 @@ The roots $20$ and $180/41$ are positive and both satisfy every condition, so bo
       answer: "B",
       q: String.raw`In an acute triangle, what is $EF/BC$?`,
       choices: [String.raw`$\sin A$`, String.raw`$\cos A$`, String.raw`$\tan A$`],
-      solution: String.raw`The right triangles $ABE$ and $ACF$ give $AE=AB\cos A$ and $AF=AC\cos A$. So triangle $AEF$ is $ABC$ scaled by $\cos A$, and $EF=BC\cos A$.`
+      solution: String.raw`The right triangles $ABE$ and $ACF$ give $AE=AB\cos A$ and $AF=AC\cos A$ ({{ref:fig:c-scale}}). So triangle $AEF$ is $ABC$ scaled by $\cos A$, and $EF=BC\cos A$.
+
+{{fig:c-scale}}`
     },
     "e-perimeter": {
       kind: "example",

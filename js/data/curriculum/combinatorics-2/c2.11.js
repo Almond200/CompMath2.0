@@ -586,7 +586,9 @@ Chapter C2.12 mixes these tools with the rest of the volume in problems that car
       kind: "checkpoint",
       q: String.raw`Eight people meet, and each shakes hands with exactly three of the others. How many handshakes take place?`,
       answer: "12",
-      solution: String.raw`Each person counts their own handshakes: $8\cdot3=24$. Every handshake was counted twice, once by each of its two people, so there are $12$.`
+      solution: String.raw`Each person counts their own handshakes: $8\cdot3=24$ ({{ref:fig:open-shake}}). Every handshake was counted twice, once by each of its two people, so there are $12$.
+
+{{fig:open-shake}}`
     },
     "c-edges": {
       kind: "checkpoint",
@@ -608,7 +610,7 @@ Person $3$'s friends are $5$, $7$ and $8$, with sum $20$.`
     "ex-amc12a": {
       kind: "example", slug: "2012-amc-10a-23",
       title: "Everyone with the same number of friends",
-      solution: String.raw`__The model.__ We count graphs on six labeled vertices in which every vertex has the same degree $d$. "Some, but not all" rules out $d=0$ and $d=5$, so $1\le d\le4$.
+      solution: String.raw`__The model.__ We count graphs on six labeled vertices in which every vertex has the same degree $d$ ({{ref:fig:ex-amc12a}}). "Some, but not all" rules out $d=0$ and $d=5$, so $1\le d\le4$.
 
 __Complements.__ A graph is $d$-regular exactly when its complement is $(5-d)$-regular, and complementing is a bijection. So the $4$-regular graphs are as many as the $1$-regular ones, and the $3$-regular as the $2$-regular.
 
@@ -616,7 +618,9 @@ __$d=1$.__ The friendships pair the six people off: $5\cdot3\cdot1=15$ ways.
 
 __$d=2$.__ A $2$-regular graph splits into cycles: start anywhere and keep walking, and with every degree $2$ the walk must close up. Six vertices give either one $6$-cycle or two triangles. Arranging six labeled vertices in a cycle, up to rotation and reflection, can be done in $\frac{5!}2=60$ ways; splitting them into two triangles in $\frac12\binom63=10$. So there are $70$.
 
-__Total.__ $2(15+70)=170$: (B).`
+__Total.__ $2(15+70)=170$: (B).
+
+{{fig:ex-amc12a}}`
     },
     "c-comp": {
       kind: "checkpoint",
@@ -637,7 +641,9 @@ __Total.__ $2(15+70)=170$: (B).`
     "p-cmimc20": {
       kind: "practice", slug: "2020-cmimc-combinatorics-and-computer-science-1",
       answer: "2", prompt: "Enter the number of games.",
-      solution: String.raw`Start from the extremes. Daniel played $4$ games, so played everyone. Albert played only one game, which is his game against Daniel. Clara played $3$ games, none against Albert, so she played Daniel, Bassim and Eugene. Bassim's two games are now found (Daniel and Clara). So Eugene played Daniel and Clara and no one else: $2$ games.`
+      solution: String.raw`Start from the extremes ({{ref:fig:p-cmimc20}}). Daniel played $4$ games, so played everyone. Albert played only one game, which is his game against Daniel. Clara played $3$ games, none against Albert, so she played Daniel, Bassim and Eugene. Bassim's two games are now found (Daniel and Clara). So Eugene played Daniel and Clara and no one else: $2$ games.
+
+{{fig:p-cmimc20}}`
     },
     "p-ahsme78h": {
       kind: "practice", slug: "1978-ahsme-16",
@@ -780,7 +786,9 @@ The answer is (C).`
       kind: "checkpoint",
       q: String.raw`What is the chromatic number of a cycle of length $7$?`,
       answer: "3",
-      solution: String.raw`An odd cycle is not bipartite ({{ref:thm-bip}}), so it needs at least $3$ colors. Color the vertices $1,2,1,2,1,2,3$ in order around the cycle: $3$ colors suffice.`
+      solution: String.raw`An odd cycle is not bipartite ({{ref:thm-bip}}), so it needs at least $3$ colors ({{ref:fig:c-chrom}}). Color the vertices $1,2,1,2,1,2,3$ in order around the cycle: $3$ colors suffice.
+
+{{fig:c-chrom}}`
     },
     "ex-bmt16": {
       kind: "example", slug: "2016-bmt-discrete-math-7",
@@ -794,9 +802,11 @@ The lower bound and the coloring agree: the chromatic number is $10$.`
     "ex-hmmt03": {
       kind: "example", slug: "2003-hmmt-february-combinatorics-6",
       title: "Everyone moves one seat",
-      solution: String.raw`__Color the room.__ Color the $35$ chairs like a chessboard with the corners black: $18$ black and $17$ white. The center chair, in row $3$ and column $4$, is white, so the students sit on $18$ black chairs and $16$ white ones.
+      solution: String.raw`__Color the room.__ Color the $35$ chairs like a chessboard with the corners black: $18$ black and $17$ white ({{ref:fig:ex-hmmt03}}). The center chair, in row $3$ and column $4$, is white, so the students sit on $18$ black chairs and $16$ white ones.
 
-__The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bip}}). So the $18$ students now on black chairs must move to $18$ different white chairs. There are only $17$ white chairs, the empty center included. By {{ref:lem-match}} there is no such reassignment, and the number of ways is $0$.`
+__The obstruction.__ A move to an adjacent chair changes the color ({{ref:def-bip}}). So the $18$ students now on black chairs must move to $18$ different white chairs. There are only $17$ white chairs, the empty center included. By {{ref:lem-match}} there is no such reassignment, and the number of ways is $0$.
+
+{{fig:ex-hmmt03}}`
     },
     "p-amc11": {
       kind: "practice", slug: "2011-amc-10a-22",
@@ -810,9 +820,11 @@ which is (C).
     "p-hmmt20": {
       kind: "practice", slug: "2020-hmmt-february-combinatorics-1",
       answer: "8", prompt: "Enter the number of colorings.",
-      solution: String.raw`Each vertex must have at least two of its three neighbors in its own color. Suppose both colors are used. The red vertices then form a graph in which every vertex has degree at least $2$, which contains a cycle: walk without stepping straight back until a vertex repeats. The cube is bipartite with no cycle shorter than $4$, so there are at least $4$ red vertices, and likewise at least $4$ blue. So each color has exactly $4$ vertices containing a cycle of length $4$, and a $4$-cycle of the cube is a face. So the red vertices are a face and the blue ones the opposite face, which does work: every vertex has its two neighbors in its own face.
+      solution: String.raw`Each vertex must have at least two of its three neighbors in its own color ({{ref:fig:p-hmmt20}}). Suppose both colors are used. The red vertices then form a graph in which every vertex has degree at least $2$, which contains a cycle: walk without stepping straight back until a vertex repeats. The cube is bipartite with no cycle shorter than $4$, so there are at least $4$ red vertices, and likewise at least $4$ blue. So each color has exactly $4$ vertices containing a cycle of length $4$, and a $4$-cycle of the cube is a face. So the red vertices are a face and the blue ones the opposite face, which does work: every vertex has its two neighbors in its own face.
 
-That gives $3\cdot2=6$ colorings, and with the $2$ one-color colorings, $8$.`
+That gives $3\cdot2=6$ colorings, and with the $2$ one-color colorings, $8$.
+
+{{fig:p-hmmt20}}`
     },
     "c-faces": {
       kind: "checkpoint",
@@ -880,7 +892,9 @@ Some vertex has degree at most the average, which is less than $6$, so at most $
       kind: "checkpoint",
       q: String.raw`Let $A$ be the adjacency matrix of $K_4$. What is an entry of $A^2$ off the diagonal?`,
       answer: "2",
-      solution: String.raw`By {{ref:thm-adjwalks}} the entry counts walks of length $2$ between two different vertices $u$ and $v$: $u,x,v$ with $x$ adjacent to both, which are the other $2$ vertices.`
+      solution: String.raw`By {{ref:thm-adjwalks}} the entry counts walks of length $2$ between two different vertices $u$ and $v$: $u,x,v$ with $x$ adjacent to both, which are the other $2$ vertices ({{ref:fig:c-k4}}).
+
+{{fig:c-k4}}`
     },
     "c-octa3": {
       kind: "checkpoint",
@@ -980,9 +994,11 @@ __Count.__ The first step goes to one of $3$ neighbors, say $100$, and the next 
     "p-pumac12": {
       kind: "practice", slug: "2012-pumac-division-a-combinatorics-2",
       answer: "72", prompt: "Enter the number of ways.",
-      solution: String.raw`__The graph.__ Two different permutations of $(1,2,3)$ that agree in a place agree in exactly one place, and the other two entries are swapped. So they are adjacent exactly when they differ by a swap of two entries. A swap changes the parity of a permutation, and any two permutations of opposite parity differ by a swap (the three odd permutations of three objects are the three swaps). So the graph is $K_{3,3}$, with the $3$ even and the $3$ odd permutations as its sides.
+      solution: String.raw`__The graph.__ Two different permutations of $(1,2,3)$ that agree in a place agree in exactly one place, and the other two entries are swapped ({{ref:fig:p-pumac12}}). So they are adjacent exactly when they differ by a swap of two entries. A swap changes the parity of a permutation, and any two permutations of opposite parity differ by a swap (the three odd permutations of three objects are the three swaps). So the graph is $K_{3,3}$, with the $3$ even and the $3$ odd permutations as its sides.
 
-__Hamilton paths.__ A valid sequence is a Hamilton path, which alternates sides ({{ref:lem-hamimb}}). Choose the side it starts on ($2$ ways) and the orders within the two sides ($3!\cdot3!$): $2\cdot36=72$.`
+__Hamilton paths.__ A valid sequence is a Hamilton path, which alternates sides ({{ref:lem-hamimb}}). Choose the side it starts on ($2$ ways) and the orders within the two sides ($3!\cdot3!$): $2\cdot36=72$.
+
+{{fig:p-pumac12}}`
     },
     "c-rr": {
       kind: "checkpoint",
@@ -1024,7 +1040,9 @@ __Symmetry.__ Every pair of the $32$ players plays at most once, and the pairing
     "p-amc12b": {
       kind: "practice", slug: "2012-amc-10b-15",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The $15$ games give $15$ wins ({{ref:thm-scores}}). All $6$ teams cannot tie, since $15$ is not a multiple of $6$. Five teams can tie with $3$ wins each: let the five play a regular tournament among themselves, each winning $2$ (seat them around a table, each beating the next two), and let each beat the sixth team. So the answer is $5$: (D).`
+      solution: String.raw`The $15$ games give $15$ wins ({{ref:thm-scores}}) ({{ref:fig:p-amc12b}}). All $6$ teams cannot tie, since $15$ is not a multiple of $6$. Five teams can tie with $3$ wins each: let the five play a regular tournament among themselves, each winning $2$ (seat them around a table, each beating the next two), and let each beat the sixth team. So the answer is $5$: (D).
+
+{{fig:p-amc12b}}`
     },
     "p-amc23": {
       kind: "practice", slug: "2023-amc-10a-16",
@@ -1071,14 +1089,18 @@ which is $\frac{29}{31}\cdot\frac{12+264}{435}=\frac{92}{155}$. Then $m+n=247$.`
     "r-umd05": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-23",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From any island at most $3$ others are one bridge away, and each of those has at most $2$ further bridges, so at most $6$ are two bridges away. With every island within two bridges, $N\le1+3+6=10$. The Petersen graph attains $10$: its vertices are the $2$-element subsets of $\{1,2,3,4,5\}$, adjacent when disjoint. Each vertex has $\binom32=3$ neighbors. Two vertices that are not adjacent share one element, say $\{a,b\}$ and $\{a,c\}$, and the pair of the two remaining numbers is disjoint from both, a common neighbor. So $N=10$: (D).`
+      solution: String.raw`From any island at most $3$ others are one bridge away, and each of those has at most $2$ further bridges, so at most $6$ are two bridges away ({{ref:fig:r-umd05}}). With every island within two bridges, $N\le1+3+6=10$. The Petersen graph attains $10$: its vertices are the $2$-element subsets of $\{1,2,3,4,5\}$, adjacent when disjoint. Each vertex has $\binom32=3$ neighbors. Two vertices that are not adjacent share one element, say $\{a,b\}$ and $\{a,c\}$, and the pair of the two remaining numbers is disjoint from both, a common neighbor. So $N=10$: (D).
+
+{{fig:r-umd05}}`
     },
     "r-aime12": {
       kind: "practice", slug: "2012-aime-ii-14",
       answer: "16", prompt: "Enter the remainder.",
-      solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in Section C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
+      solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$ ({{ref:fig:r-aime12}}). As in Section C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
 $$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20{,}160+5{,}040+4{,}536+280=30{,}016,\end{aligned}$$
-and the remainder is $16$.`
+and the remainder is $16$.
+
+{{fig:r-aime12}}`
     },
     "r-hmmtnov19": {
       kind: "practice", slug: "2019-hmmt-november-general-7",

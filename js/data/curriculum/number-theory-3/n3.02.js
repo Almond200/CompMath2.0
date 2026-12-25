@@ -634,7 +634,9 @@ __The periods.__ $u\in\{1,3,7,21\}$ gives $\operatorname{ord}_u(2)=1,2,3,6$. Mod
       kind: "practice",
       answer: "10",
       problem: String.raw`The order of $7$ modulo $1{,}000$ is $20$. How many different residues modulo $1{,}000$ occur among $7^5,7^{11},7^{17},\dots$, the powers $7^{5+6j}$ with $j\ge0$?`,
-      solution: String.raw`$7$ is a unit, so the onset is $0$ and the period is $20$. Sampling with $d=6$ gives period $20/\gcd(20,6)=10$ and onset $0$, by {{ref:decimate}}, and for powers this period is exact. A purely periodic record with least period $10$ takes $10$ different values, since $7^{5+6j}\equiv7^{5+6j'}$ needs $20\mid6(j-j')$, that is $10\mid j-j'$. The answer is $\boxed{10}$.`
+      solution: String.raw`$7$ is a unit, so the onset is $0$ and the period is $20$ ({{ref:fig:p-stride}}). Sampling with $d=6$ gives period $20/\gcd(20,6)=10$ and onset $0$, by {{ref:decimate}}, and for powers this period is exact. A purely periodic record with least period $10$ takes $10$ different values, since $7^{5+6j}\equiv7^{5+6j'}$ needs $20\mid6(j-j')$, that is $10\mid j-j'$. The answer is $\boxed{10}$.
+
+{{fig:p-stride}}`
     },
     "p-decimal": {
       kind: "practice",

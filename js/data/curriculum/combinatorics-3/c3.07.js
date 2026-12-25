@@ -426,7 +426,9 @@ __Reflections.__ Each of these five reads the same backwards up to rotation, so 
       kind: "checkpoint",
       answer: "9",
       q: String.raw`On a ring of $9$ positions, the words with no two adjacent $1$'s fall into $10$ classes up to rotation. Each reflection fixes one position and swaps four pairs; its quotient graph is a path of five cycles with a loop at the far end. How many classes are there up to rotation and reflection?`,
-      solution: String.raw`There are $76$ such words. A reflection's quotient is the path (fixed bead)$-\{1,8\}-\{2,7\}-\{3,6\}-\{4,5\}$, and the loop at $\{4,5\}$ (positions $4$ and $5$ are neighbors) forces it to be $0$; the first four vertices form a path, with $8$ choices of no two adjacent $1$'s. So each of the $9$ reflections fixes $8$ words, and the rotations fix $10\cdot9=90$ words in total. By {{ref:burnside}}, $\frac{90+72}{18}=\boxed9$. One chiral pair appears at this length: $101001000$ and its mirror image.`
+      solution: String.raw`There are $76$ such words ({{ref:fig:c-chiral9}}). A reflection's quotient is the path (fixed bead)$-\{1,8\}-\{2,7\}-\{3,6\}-\{4,5\}$, and the loop at $\{4,5\}$ (positions $4$ and $5$ are neighbors) forces it to be $0$; the first four vertices form a path, with $8$ choices of no two adjacent $1$'s. So each of the $9$ reflections fixes $8$ words, and the rotations fix $10\cdot9=90$ words in total. By {{ref:burnside}}, $\frac{90+72}{18}=\boxed9$. One chiral pair appears at this length: $101001000$ and its mirror image.
+
+{{fig:c-chiral9}}`
     },
     "e-proper6": {
       kind: "example",
@@ -493,14 +495,18 @@ The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{r
       title: "Two black beads of eight",
       answer: "4",
       problem: String.raw`How many necklaces of $8$ beads, $2$ black and $6$ white, are there, up to rotation?`,
-      solution: String.raw`By {{ref:rings}}, two black beads fill whole cycles only for the identity ($\binom82=28$) and the rotation by $4$ (four cycles of $2$: $\binom41=4$). So $\frac{28+4}8=\boxed4$: the black beads are $1$, $2$, $3$ or $4$ steps apart.`
+      solution: String.raw`By {{ref:rings}}, two black beads fill whole cycles only for the identity ($\binom82=28$) and the rotation by $4$ (four cycles of $2$: $\binom41=4$) ({{ref:fig:r-eight}}). So $\frac{28+4}8=\boxed4$: the black beads are $1$, $2$, $3$ or $4$ steps apart.
+
+{{fig:r-eight}}`
     },
     "r-three": {
       kind: "practice",
       title: "Three black beads of six, turned over",
       answer: "3",
       problem: String.raw`How many bracelets of $6$ beads, $3$ black and $3$ white, are there, up to rotation and reflection?`,
-      solution: String.raw`Rotations: the identity fixes $\binom63=20$, the rotations by $2$ and $4$ (two cycles of $3$) fix $2$ each, and the others fix none, since $3$ black beads cannot fill cycles of length $2$ or $6$. Reflections: an axis through two beads fixes $2\cdot2=4$ (one fixed bead and one pair), and an axis between beads fixes none. By {{ref:burnside}}, $\frac{24+3\cdot4}{12}=\boxed3$. The $4$ necklaces become $3$ bracelets, because $110100$ and its mirror image form a chiral pair.`
+      solution: String.raw`Rotations: the identity fixes $\binom63=20$, the rotations by $2$ and $4$ (two cycles of $3$) fix $2$ each, and the others fix none, since $3$ black beads cannot fill cycles of length $2$ or $6$ ({{ref:fig:r-three}}). Reflections: an axis through two beads fixes $2\cdot2=4$ (one fixed bead and one pair), and an axis between beads fixes none. By {{ref:burnside}}, $\frac{24+3\cdot4}{12}=\boxed3$. The $4$ necklaces become $3$ bracelets, because $110100$ and its mirror image form a chiral pair.
+
+{{fig:r-three}}`
     },
     "h-venn": {
       kind: "practice",

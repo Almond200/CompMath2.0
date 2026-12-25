@@ -328,6 +328,42 @@ keep(draw("c-k6", "The complete graph on six vertices with three edges dashed th
 P = {f"~{i}": deg(-90 - 18 * i) for i in range(1, 21)}
 keep(draw("p-hmmt22", "Twenty rooms in a circle; from room 10 the route goes clockwise to 12, across to 2, clockwise to 5, across to 15 and clockwise to 20", "A route from room $10$ to room $20$ with two moves across.", {k: deg(90 - 18 * int(k[1:])) for k in P}, circ=[(O, 1, g)], key="~10-~11-~12-~2-~3-~4-~5-~15-~16-~17-~18-~19-~20", names={k: (k[1:] if k[1:] in ("10", "20", "12", "2", "5", "15") else "") for k in P}))
 keep(board("r-cheese", "The three layers of the cheese as 3 by 3 boards colored like a chessboard; the corners are shaded and the center of the middle layer is not", "The three layers. The corners are shaded, and the center C is not.", *[dict(w=3, h=3, fill=[(x, y) for x in range(3) for y in range(3) if (x + y + z) % 2 == 0], text={(1, 1): "C"} if z == 1 else {}, cap=("bottom", "middle", "top")[z]) for z in range(3)], k=32))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+g = "given"
+def gr_(n, vs, es, r=1.0, c=(0.0, 0.0), a0=90): return {n + v: add(c, mul(deg(a0 - 360 * i / len(vs)), r)) for i, v in enumerate(vs)}, " ".join("%s-%s" % (n + a, n + b) for a, b in es)
+V = {"%d%d%d" % (i, j, k): cube((2.0 * i, 2.0 * j, 2.0 * k), .5, 35) for i in (0, 1) for j in (0, 1) for k in (0, 1)}; ce = [(a, b) for a in V for b in V if a < b and sum(x != y for x, y in zip(a, b)) == 1]; assert len(ce) == 12
+keep(draw("open-shake", "The cube as a graph with 8 vertices of degree 3 and 12 edges", "One such meeting: eight people, three handshakes each, $12$ edges.", V, given=" ".join("%s-%s" % e for e in ce), names={k: "" for k in V}))
+P1, e1 = gr_("p", "abcdef", ("ad", "be", "cf")); P2, e2 = gr_("q", "abcdef", ("ab", "bc", "cd", "de", "ef", "fa"), c=(3.0, 0.0)); P3, e3 = gr_("r", "abcdef", ("ac", "ce", "ea", "bd", "df", "fb"), c=(6.0, 0.0)); Z = {**P1, **P2, **P3}
+keep(draw("ex-amc12a", "Six people with one friend each, and with two friends each in a cycle of six or in two triangles", "Degree $1$: three pairs. Degree $2$: one cycle of six or two triangles.", Z, key=" ".join((e1, e2, e3)), names={k: "" for k in Z}, width=430))
+Z = cyc("ABCDE", (90, 18, -54, -126, 162)); es = "DA DB DC DE CB CE"; assert [sum(v in e for e in es.split()) for v in "ABCDE"] == [1, 2, 3, 4, 2]
+keep(draw("p-cmimc20", "The games as a graph on A, B, C, D, E with the degrees 1, 2, 3, 4 and 2", "Each edge is a game. $E$ has two.", Z, key=es))
+Z = cyc(["%d" % i for i in range(1, 8)], [90 - 360 * i / 7 for i in range(7)]); co_ = [1, 2, 1, 2, 1, 2, 3]
+assert all(co_[i] != co_[(i + 1) % 7] for i in range(7))
+keep(draw("c-chrom", "A cycle of length 7 with the colors 1, 2, 1, 2, 1, 2, 3", "The numbers are the colors.", Z, given="-".join(str(i % 7 + 1) for i in range(8)), names={str(i + 1): str(co_[i]) for i in range(7)}, nodot=""))
+keep(board("ex-hmmt03", "The 5 by 7 room colored like a chessboard, with the empty chair in the middle", "$18$ dark chairs and $17$ light ones. The empty chair in the middle is a light one.", dict(w=7, h=5, fill=[(x, y) for x in range(7) for y in range(5) if (x + y) % 2 == 0], dots={(3.5, 2.5): None}))); assert (3 + 2) % 2 == 1
+Z = {k: cube((2.0 * int(k[0]), 2.0 * int(k[1]), 2.0 * int(k[2])), .5, 35) for k in V}
+keep(draw("p-hmmt20", "A cube with a red face and a blue face opposite each other", "One of the six colorings with both colors: the top is red and the bottom is blue.", Z, key="001-101-111-011-001", key2="000-100-110-010-000", aux="000-001 100-101 110-111 010-011", names={k: ("R" if k[2] == "1" else "B") for k in Z}))
+Z = {k: v for k, v in cyc("ABCD", (90, 210, 330, 0)).items()}; Z["D"] = (0.0, 0.0)
+keep(draw("c-k4", "The complete graph with vertices A, B, C, D and the two walks of length 2 from A to B", "From $A$ to $B$ in two steps: over $C$ or over $D$.", Z, given="AB CD", key="ACB", key2="ADB", at={"D": -90}))
+ev = ("123", "231", "312"); od = ("132", "213", "321"); Z = {**{p: (0.0, 2.0 - i) for i, p in enumerate(ev)}, **{p: (2.6, 2.0 - i) for i, p in enumerate(od)}}; assert all(sum(a == b for a, b in zip(p, q)) == 1 for p in ev for q in od)
+keep(draw("p-pumac12", "The six permutations with each even one joined to each odd one", "Left the even permutations, right the odd ones. Every left one is joined to every right one.", Z, key=" ".join("%s-%s" % (p, q) for p in ev for q in od), at={**{p: 180 for p in ev}, **{p: 0 for p in od}}))
+Z = cyc("ABCDE", (90, 18, -54, -126, 162), 2.0); ab = "AB BC CD DE EA AC BD CE DA EB"; f_ = lambda a, b: (lerp(Z[a], Z[b], .07), lerp(Z[a], Z[b], .93)); W = dict(Z)
+for i, w in enumerate(ab.split()): W["s%d" % i], W["t%d" % i] = f_(*w)
+assert all(sum(w[0] == v for w in ab.split()) == 2 for v in "ABCDE")
+keep(draw("p-amc12b", "Five teams around a table, each with arrows to the two teams that it beats", "Each arrow goes from the winner to the loser. Each of the five also beats the sixth team.", W, arrows=" ".join("s%d-t%d" % (i, i) for i in range(10)), hide=" ".join(k for k in W if len(k) == 2)))
+Z = {**cyc(["o%d" % i for i in range(5)], [90 - 72 * i for i in range(5)], 2.0), **cyc(["i%d" % i for i in range(5)], [90 - 72 * i for i in range(5)], 1.0)}; es = [("o%d" % i, "o%d" % ((i + 1) % 5)) for i in range(5)] + [("i%d" % i, "i%d" % ((i + 2) % 5)) for i in range(5)] + [("o%d" % i, "i%d" % i) for i in range(5)]
+nb = {v: {b if a == v else a for a, b in es if v in (a, b)} for v in Z}; assert all(len(nb[v]) == 3 for v in Z) and all(u in nb[v] or nb[u] & nb[v] for u in Z for v in Z if u != v)
+keep(draw("r-umd05", "The Petersen graph: ten islands with three bridges each", "The Petersen graph. From each of the ten islands every other one is at most two bridges away.", Z, key=" ".join("%s-%s" % e for e in es), names={k: "" for k in Z}))
+Z = {}; ks = []
+for j, sizes in enumerate(((9,), (6, 3), (5, 4), (3, 3, 3))):
+    x = 0.0
+    for q, n in enumerate(sizes):
+        r = .3 * n / 3 ** .75 * .9; r = {9: .95, 6: .72, 5: .65, 4: .55, 3: .45}[n]; nm = ["v%d_%d_%d" % (j, q, i) for i in range(n)]; cx = [0.0, 2.9, 7.2, 11.0][j] + (x + r if len(sizes) > 1 else .95) - (0 if len(sizes) == 1 else .4); x += 2 * r + .4
+        Z.update(cyc(nm, [90 + 360 * i / n for i in range(n)], r, (cx, 0.0))); ks.append("-".join(nm + nm[:1]))
+keep(draw("r-aime12", "The four ways to split nine people into cycles: 9, 6 + 3, 5 + 4 and 3 + 3 + 3", "The four shapes: $9$, $6+3$, $5+4$ and $3+3+3$.", Z, key=" ".join(ks), names={k: "" for k in Z}, width=460))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/c2_11.py; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

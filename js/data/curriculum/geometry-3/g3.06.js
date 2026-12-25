@@ -746,7 +746,9 @@ The count of lines and the count of parameters differ, and a question has to say
       answer: "A",
       q: String.raw`In the same family, how many lines pass through $(-1,\tfrac12)$?`,
       choices: [String.raw`$0$`, String.raw`$1$`, String.raw`$2$`, String.raw`$4$`],
-      solution: String.raw`None. With $a=t^2$ the condition is $a^2+2a+\tfrac12=0$, with roots $a=-1\pm\tfrac{\sqrt2}2$. Both are real, since two tangents to the whole parabola pass through the point, but both are negative, and $a=t^2$ must be in $[0,1]$.`
+      solution: String.raw`None ({{ref:fig:c-family2}}). With $a=t^2$ the condition is $a^2+2a+\tfrac12=0$, with roots $a=-1\pm\tfrac{\sqrt2}2$. Both are real, since two tangents to the whole parabola pass through the point, but both are negative, and $a=t^2$ must be in $[0,1]$.
+
+{{fig:c-family2}}`
     },
     "p-count": {
       kind: "practice",

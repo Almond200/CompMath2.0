@@ -81,5 +81,13 @@ def bx(a, b, c, x0=0.0, y0=0.0, z0=0.0, n="", sh=O, f=cube):
 vis, inv = "000-100-101-001-000 100-110-111-101 111-011-001", "000-010-110 010-011"
 P = {"O": O, "A": (3, 0), "B": mul(deg(120), 4), "C": mul(deg(240), 5)}
 keep(draw("d-13", "Three segments OA, OB, OC from O with angles of 120 degrees between them, and triangle ABC around them", "The case $OA=3$, $OB=4$, $OC=5$. The triangle $ABC$ consists of three triangles at $O$.", P, given="ABCA", key="OA OB OC", ang="O:AB=120°; O:BC; O:CA=120°", lens="OA=3; OB=4; OC=5", at={"O": 180}, rad=18, width=430))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+g = "given"
+keep(board("ex-max", "The 36 outcomes of two dice with the larger number in each square", "Both numbers are at most $3$ in the $3\\times3$ corner. $X=3$ belongs to the marked squares.", dict(w=6, h=6, fill=[(x, y) for x in range(6) for y in range(6) if max(x, y) == 2], text={(x, y): max(x, y) + 1 for x in range(6) for y in range(6)}, tags={**{(x + .5, 0): (str(x + 1), -90) for x in range(6)}, **{(0, y + .5): (str(y + 1), 180) for y in range(6)}})))
+assert sum(abs(x - y) == 1 for x in range(6) for y in range(6)) == 10
+keep(board("g-mode", "The 36 outcomes of two throws with the difference in each square", "The difference $1$ fills the most squares.", dict(w=6, h=6, fill=[(x, y) for x in range(6) for y in range(6) if abs(x - y) == 1], text={(x, y): abs(x - y) for x in range(6) for y in range(6)}, tags={**{(x + .5, 0): (str(x + 1), -90) for x in range(6)}, **{(0, y + .5): (str(y + 1), 180) for y in range(6)}})))
 # ---- end of the figure pass ----
 done()

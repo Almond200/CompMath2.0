@@ -139,6 +139,35 @@ keep(draw("r-hmmt18", "The square for the fourth coordinate -16: the diagonals g
 el2 = el(1, 2, 45); assert all(near(5 * x * x + 6 * x * y + 5 * y * y, 8) for x, y in el2)
 q1, q2_ = rot((1, 0), O, 45), rot((0, 2), O, 45)
 keep(plot("r-ellipse", "The ellipse 5x^2 + 6xy + 5y^2 = 8 with the semi-axes 1 and 2, turned through 45 degrees", "The semi-axes $1$ and $2$ are turned through $45^\\circ$.", (-2.1, 2.3, -2, 2.1), (el2, "key"), segs=[(O, q1, "key2"), (O, q2_, "key2")], tags=[(mul(q1, .5), "1", -45), (mul(q2_, .5), "2", 45)], sy=1))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+g = "given"
+O = (0.0, 0.0); cn = lambda p: "(%s, %s)" % tuple(("%g" % v).replace("-", "−") for v in p)
+def cr(p, a, c=O): return add(c, rot(sub(p, c), O, a)) if 0 else rot(p, c, a)
+T_ = lambda p: (2 * p[0] + p[1], 2 * p[0] + 3 * p[1]); assert T_((1, 1)) == (3, 5) and T_((1, -1)) == (1, -1)
+Z = {"O": O, "u": (1.0, 1.0), "v": (1.0, -1.0), "e": (1.0, 0.0), "a": (7.0, 0.0), "b": (10.0, 5.0), "c": (8.0, -1.0), "d": (9.0, 2.0)}
+keep(draw("ex-images", "The vectors (1,1) and (1,-1) with e1 halfway between their tips, and the images (3,5) and (1,-1) with T(e1) halfway", "$\\mathbf e_1$ is halfway between the tips of the given vectors, and $T(\\mathbf e_1)=(2,2)$ is halfway between the tips of their images.", Z, arrows="Ou Ov ab ac Oe ad", aux="uv bc", names={"O": "", "a": "", "u": "(1, 1)", "v": "(1, −1)", "e": "", "b": "(3, 5)", "c": "(1, −1)", "d": "(2, 2)"}, at={"u": 90, "v": -90, "b": 90, "c": -90, "d": 0}, nodot="O u v e a b c d"))
+P = (5.0, 0.0); Q = refl(P, O, (1.0, 2.0)); assert near(Q[0], -3) and near(Q[1], 4)
+Z = {"P": P, "Q": Q, "u": (-1.0, -2.0), "v": (2.6, 5.2), "M": mid(P, Q)}
+keep(draw("c-refl", "The point (5, 0) and its reflection (-3, 4) in the line y = 2x", "The segment to the image is perpendicular to the line $y=2x$.", Z, given="uv", key="PQ", right="M:Pv", axes=(-4, 6, -2, 5.6), names={"P": "(5, 0)", "Q": "(−3, 4)"}, hide="u v M", at={"P": -90, "Q": 120}))
+c_ = (1.0, 5.0); P = (2.0, 9.0); P1 = rot(P, c_, 90); P2 = (-P1[1], -P1[0]); assert near(dist(P1, (-3, 6)), 0) and near(dist(P2, (-6, 3)), 0)
+Z = {"P": P, "Q": c_, "P₁": P1, "P₂": P2, "u": (-7.0, 7.0), "v": (1.0, -1.0)}
+keep(draw("ex-amc21", "P at (2, 9), its image after the quarter turn about (1, 5) and the reflection of that in y = -x", "$P=(2,9)$ turns about $Q=(1,5)$ to $(-3,6)$, and the reflection in $y=-x$ takes that to $(-6,3)$.", Z, given="uv", key="P-Q-P₁", key2="P₁-P₂", right="Q:P-P₁", axes=(-7.5, 3.5, -1.5, 10), hide="u v", at={"P": 60, "Q": -40, "P₁": 90, "P₂": 200}))
+A = (-3.0, 2.0); B = rot(A, O, -90); C = (B[1], B[0]); assert near(dist(B, (2, 3)), 0) and near(dist(C, (3, 2)), 0)
+Z = {"A": A, "O": O, "B": B, "C": C, "u": (-1.0, -1.0), "v": (3.6, 3.6)}
+keep(draw("p-amc04", "A at (-3, 2), B at (2, 3) after the clockwise quarter turn and C at (3, 2) after the reflection in y = x", "$A=(-3,2)$, $B=(2,3)$ and $C=(3,2)$.", Z, aux="uv", key="AOB", key2="BC", right="O:AB", axes=(-3.8, 4.2, -1.2, 4.2), names={"O": ""}, hide="u v", at={"A": 120, "B": 100, "C": -20}))
+c_ = (3.0, 1.0); A = (-1.0, -2.0); B = rot(A, c_, 270); assert near(dist(B, (0, 5)), 0)
+Z = {"A": A, "Q": c_, "B": B}; t0 = math.degrees(math.atan2(-3, -4)); r5 = 5.0
+keep(draw("p-amc22", "The point (-1, -2) turned about Q = (3, 1) to (0, 5)", "The turn by $270^\\circ$ about $Q=(3,1)$ ends where a clockwise quarter turn ends.", Z, key="AQB", right="Q:AB", curves=[(param(lambda t: add(c_, mul(deg(t0 + t), 1.4)), 0, 270), "key2")], axes=(-2.5, 6, -3, 6), names={"A": "(−1, −2)", "B": "(0, 5)"}, at={"A": -90, "B": 150, "Q": -45}))
+P = mul(deg(5), 4); P1 = mul(deg(35), 4); P2 = mul(deg(65), 4); assert near(dist(refl(P, O, deg(20)), P1), 0) and near(dist(refl(P1, O, deg(50)), P2), 0)
+Z = {"O": O, "P": P, "P₁": P1, "P₂": P2, "a": mul(deg(20), 5), "b": mul(deg(50), 5)}
+keep(draw("p-tworefl", "A point P reflected in the lines at 20 and at 50 degrees", "$P$ is reflected in the first line to $P_1$ and then in the second line to $P_2$. Together this is a turn by $60^\\circ$.", Z, given="Oa Ob", aux="OP O-P₂", key="P-P₁-P₂", ang="O:P-P₂=60°", hide="a b", at={"O": 200, "P": 0, "P₁": 35, "P₂": 90}, tags=[(mul(deg(20), 5), "20°", 20), (mul(deg(50), 5), "50°", 50)], rad=40))
+W = [O]
+for n in range(8): W.append(add(W[-1], mul(deg(60 * n), 5 / 2 ** n)))
+E_ = (5 * .75 / .75, 5 * (math.sqrt(3) / 4) / .75); assert near(dot(E_, E_), 100 / 3); Z = {"q%d" % i: p for i, p in enumerate(W)}; Z.update({"O": O, "P": E_})
+keep(draw("ch-aime20", "The spiral path of the bug from O with steps 5, 5/2, 5/4 and so on, closing in on P", "The first eight days. The path closes in on $P$.", Z, key="-".join("q%d" % i for i in range(9)), aux="OP", lens="q0-q1!=5; q1-q2!=5/2; q2-q3!=5/4", hide=" ".join("q%d" % i for i in range(9)), at={"O": 200, "P": 150}))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/a2_21.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

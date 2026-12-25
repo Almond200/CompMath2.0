@@ -731,5 +731,31 @@ T = {"A": (2.0, 5.0), "B": O, "C": (7.0, 0.0)}; Z = {**T, "D": lerp(T["B"], T["C
 keep(draw("e-stretch", "Triangle ABC with D, E, F at a third of the sides", "$DEF$ has a third of the area.", Z, given="ABCA", key="DEFD", fill="DEF"))
 T = tri(14, 15, 13); I = incen(T["A"], T["B"], T["C"]); Z = {**T, "I": I, "F": foot(I, T["A"], T["B"])}; assert near(dist(Z["F"], T["A"]), 7) and near(dist(T["A"], I) ** 2, 65)
 keep(draw("e-incenter", "The 13-14-15 triangle with its incircle and the right triangle AFI", "$AF=7$ and $IF=4$ give $AI=\\sqrt{65}$.", Z, given="ABCA", key="AIF", circ=[("I", 4, g)], right="F:IA", lens="AF=7; IF=4"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+T = tri(7.6, 4.4, 7); I_ = incen(T["A"], T["B"], T["C"]); Z = dict(T); a, b, c = 7.6, 4.4, 7
+Z["K"] = mul(add(add(mul(T["A"], a * a), mul(T["B"], b * b)), mul(T["C"], c * c)), 1 / (a * a + b * b + c * c)); Z["G"] = mul(add(add(T["A"], T["B"]), T["C"]), 1 / 3)
+for k, (p, q) in {"A": "BC", "B": "CA", "C": "AB"}.items():
+    assert near(angle_at(T[k], T[p], Z["K"]), angle_at(T[k], T[q], Z["G"])); Z["m" + k] = meet(T[k], Z["G"], T[p], T[q]); Z["s" + k] = meet(T[k], Z["K"], T[p], T[q])
+keep(draw("c-cent", "Triangle ABC with its three medians through G and the three reflected lines through K", "The medians (blue) meet at the centroid. Their reflections in the bisectors (orange) meet at $(a^2:b^2:c^2)$.", Z, given="ABCA", key="A-mA B-mB C-mC", key2="A-sA B-sB C-sC", hide="mA mB mC sA sB sC", names={"K": "", "G": ""}, width=430))
+T = tri(6, 4.6, 5.6); Z = dict(T); Z["P"] = lerp(T["B"], T["C"], .6); Z["I"] = incen(T["A"], T["B"], T["C"]); Z["u"] = meet(T["B"], Z["I"], T["A"], T["C"]); Z["v"] = meet(T["C"], Z["I"], T["A"], T["B"])
+keep(draw("c-side", "Triangle ABC with P on BC and the bisectors at B and C", "Reflected in the bisectors (dashed), the line $BC$ becomes $BA$ and $CA$.", Z, key="BC", given="BAC", aux="Bu Cv", ang="B:Cu B:uA", ang2="C:Bv*2 C:vA*2", hide="I u v", at={"P": -90}, rad=24))
+T = tri(7, 6, 8); ce = circum(T["A"], T["B"], T["C"]); R_ = dist(ce, T["A"]); P = add(ce, mul(deg(235), R_)); Z = dict(T); Z["P"] = P; ds = []
+for k in "ABC":
+    I_ = incen(T["A"], T["B"], T["C"]); w_ = unit(sub(refl(P, T[k], I_), T[k])); ds.append(w_); Z["u" + k] = add(T[k], mul(w_, 2.6 if k != "A" else 7)); Z["v" + k] = add(T[k], mul(w_, -1.6))
+    if w_[1] > 0: Z["u" + k], Z["v" + k] = add(T[k], mul(w_, 1.6)), add(T[k], mul(w_, -2.6))
+assert all(abs(ds[0][0] * d[1] - ds[0][1] * d[0]) < 1e-9 for d in ds)
+keep(draw("c-circ", "A point P on the circumcircle of ABC with its three cevians and their reflections, which are parallel", "For $P$ on the circumcircle the three reflected lines (orange) are parallel.", Z, given="ABCA", key="PA PB PC", key2="uA-vA uB-vB uC-vC", circ=[(ce, R_, "aux")], hide="uA uB uC vA vB vC", at={"A": 60, "B": 160, "C": 20}))
+T = tri(8, 7, 5); E_ = tri(7, 7, 7); Z = {**cp_("p", T), **cp_("q", E_, 1.0, 10.0)}
+for n in "pq":
+    P = mul(add(add(Z[n + "A"], mul(Z[n + "B"], 2)), mul(Z[n + "C"], 3)), 1 / 6); Z[n + "P"] = P; Z[n + "D"] = meet(Z[n + "A"], P, Z[n + "B"], Z[n + "C"]); t_ = lambda *k: polyarea([Z[n + q] for q in k]); assert near(t_("P", "C", "A"), 2 * t_("P", "B", "C")) and near(t_("P", "A", "B"), 3 * t_("P", "B", "C")) and near(dist(Z[n + "B"], Z[n + "D"]) * 2, dist(Z[n + "D"], Z[n + "C"]) * 3)
+keep(draw("c-choose", "Triangle ABC with sides 8, 7, 5 and an equilateral triangle, each with the point P with weights 1, 2, 3", "In both triangles $AP$ divides $BC$ in the ratio $3:2$.", Z, given=cl_("p", "ABCA") + " " + cl_("q", "ABCA"), key="pA-pD qA-qD", aux="pB-pP-pC qB-qP-qC", lens=ol_("p", "AB=5 BC=8 CA=7"), names={n + k: ("" if k == "D" else k) for n in "pq" for k in "ABCPD"}, at={"pP": 62, "qP": 165, "pA": 90, "qA": 90, "pB": 200, "qB": 200, "pC": -20, "qC": -20}, width=460))
 # ---- end of the figure pass ----
 gallery.write()

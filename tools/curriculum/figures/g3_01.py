@@ -289,5 +289,18 @@ O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
 def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
 Z = {"A": O, "B": (6.0, 0.0), "C": (6.0, 6.0), "D": (0.0, 6.0), "P": (3.0, 6 + 3 * s)}; assert near(angle_at(Z["A"], Z["P"], Z["B"]), 75)
 keep(draw("p-far", "The square with the equilateral triangle PDC built outside on DC", "$PDC$ is equilateral, and $\\angle PAB=\\angle PBA=75^\\circ$.", Z, given="ABCDA", key="DPC", aux="PA PB", ticks="PD PC DC", ang="A:BP=75°"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = {"A": O, "B": (4.0, 0.0), "K": (2.0, -2 * s), "P": None}; ce = circum(Z["A"], Z["B"], Z["K"]); R_ = dist(ce, Z["A"]); Z["P"] = add(ce, mul(deg(75), R_)); Z["O"] = ce; assert near(angle_at(Z["P"], Z["A"], Z["B"]), 120)
+keep(draw("c-locus", "The equilateral triangle ABK and its circumcircle with P on the short arc AB", "On the circle around $ABK$, the points across $AB$ from $K$ see $AB$ under $120^\\circ$.", Z, given="ABKA", key="APB", curves=[(arcp(ce, R_, 30, 150), "key"), (arcp(ce, R_, 150, 390), "aux")], ang2="P:AB=120°", hide="O", text=[(add(Z["K"], (0, .95)), "60°")]))
+Z = {"A": (1.4, 4.0), "B": O, "C": (5.0, 0.0)}; Z["D"] = lerp(Z["B"], Z["C"], .4); Z["E"] = mid(Z["A"], Z["D"]); Z["F"] = meet(Z["B"], Z["E"], Z["A"], Z["C"]); Z["G"] = meet(Z["D"], add(Z["D"], sub(Z["F"], Z["B"])), Z["A"], Z["C"]); assert near(dist(Z["A"], Z["F"]), dist(Z["F"], Z["G"]))
+keep(draw("c-parallel", "Triangle ABC with the line through D parallel to BE, meeting AC at G", "With $DG\\parallel BF$, the point $F$ is the midpoint of $AG$.", Z, given="ABCA AD", key="BF DG", ticks="AE ED AF*2 FG*2", at={"E": -50, "G": 40, "F": 40}))
 # ---- end of the figure pass ----
 book.write()

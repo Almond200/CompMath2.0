@@ -590,7 +590,9 @@ __Check.__ On the segment, $f=x^2+12x-36$ and $g=-2x^2+36x-108$ for $P=(x,0)$, $
       answer: "B",
       q: String.raw`The vectors from the centroid $G$ of a triangle to its vertices add to $0$. Why does that not make $G$ the minimizer of $PA+PB+PC$?`,
       choices: [String.raw`It does make $G$ the minimizer.`, String.raw`For unsquared distances what must balance is the unit vectors toward the vertices, not the vectors themselves.`, String.raw`The minimizer of $PA+PB+PC$ is always a vertex.`, String.raw`$PA+PB+PC$ has no least value.`],
-      solution: String.raw`For squared distances the cross terms are $2(P-G)\cdot\sum\alpha_i(G-A_i)$, which vanish when the vectors $A_i-G$ balance. A plain distance has no such expansion. Section 2 shows that the condition for $PA+PB+PC$ is that the unit vectors from $P$ toward the vertices balance, and at the centroid they usually do not. In the $3$-$4$-$5$ right triangle the centroid gives about $6.92$, while the balancing point gives about $6.77$.`
+      solution: String.raw`For squared distances the cross terms are $2(P-G)\cdot\sum\alpha_i(G-A_i)$, which vanish when the vectors $A_i-G$ balance ({{ref:fig:c-unsq}}). A plain distance has no such expansion. Section 2 shows that the condition for $PA+PB+PC$ is that the unit vectors from $P$ toward the vertices balance, and at the centroid they usually do not. In the $3$-$4$-$5$ right triangle the centroid gives about $6.92$, while the balancing point gives about $6.77$.
+
+{{fig:c-unsq}}`
     },
     "p-feas": {
       kind: "practice",
@@ -672,7 +674,9 @@ __Check.__ The products also follow: $xy+yz+zx=\dfrac{4K}{\sqrt3}=40$. Solving t
       answer: "B",
       q: String.raw`$ABCD$ is a unit square with $AB$ at the bottom, and $e$ is the upward unit vector. A student writes $PA\ge(A-P)\cdot(-e)$, $PB\ge(B-P)\cdot(-e)$, $PC\ge(C-P)\cdot e$, $PD\ge(D-P)\cdot e$ and adds, to get $PA+PB+PC+PD\ge2$ for every $P$. What is right?`,
       choices: [String.raw`The bound is false.`, String.raw`The bound is true but never attained; the least value is $2\sqrt2$.`, String.raw`The bound is attained at the center.`, String.raw`The bound holds only for $P$ inside the square.`],
-      solution: String.raw`The vectors $-e,-e,e,e$ add to $0$, so the terms in $P$ cancel and the sum is $(C+D-A-B)\cdot e=2$. The bound is true for every $P$. Equality would need $A-P$ and $B-P$ to point straight down and $C-P$, $D-P$ straight up, so all four vertices would be on one vertical line. With unit vectors from the center toward the vertices instead, opposite vectors cancel, and {{ref:balance}} gives the least value $AC+BD=2\sqrt2$.`
+      solution: String.raw`The vectors $-e,-e,e,e$ add to $0$, so the terms in $P$ cancel and the sum is $(C+D-A-B)\cdot e=2$ ({{ref:fig:c-proj}}). The bound is true for every $P$. Equality would need $A-P$ and $B-P$ to point straight down and $C-P$, $D-P$ straight up, so all four vertices would be on one vertical line. With unit vectors from the center toward the vertices instead, opposite vectors cancel, and {{ref:balance}} gives the least value $AC+BD=2\sqrt2$.
+
+{{fig:c-proj}}`
     },
     "p-120": {
       kind: "practice",

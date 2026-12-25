@@ -687,5 +687,18 @@ V = ngon(12, 2, 0); Z = {"p%d" % i: v for i, v in enumerate(V)}
 keep(draw("c-step", "The regular 12-gon with the triangle of the token's three vertices", "The token goes around the triangle $0,8,4$ four times.", Z, given="-".join("p%d" % i for i in range(12)) + "-p0", key="p0-p8-p4-p0", names={"p%d" % i: str(i) for i in range(12)}))
 Z = {"A": (-2.0, 0.0), "B": (2.0, 0.0), "O": O, "H": (1.5, 0.0), "a": (1.5, 2.2), "b": (1.5, -1.6), "P": (1.5, 1.4)}; assert near(dist(Z["P"], Z["A"]) ** 2 - dist(Z["P"], Z["B"]) ** 2, 12)
 keep(draw("c-route", "A and B with the origin O at their midpoint and the locus perpendicular to AB", "Drawn with $AB=4$. The locus is a line perpendicular to $AB$.", Z, given="AB", key="ab", aux="PA PB", right="H:Aa", names={"H": ""}, hide="a b"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = {"A": O, "B": (1.5, .5), "C": (5.0, 2.2)}; Z["D"] = add(Z["C"], mul(sub(Z["B"], Z["A"]), -2)); assert near(dist(Z["C"], Z["D"]), 2 * dist(Z["A"], Z["B"]))
+keep(draw("c-zero", "The arrow from A to B and the arrow from C to D, twice as long and opposite", "$\\overrightarrow{CD}=-2\\,\\overrightarrow{AB}$.", Z, arrows="AB CD", at={"A": 200, "B": 0, "C": 0, "D": 160}))
+Z = cyc("ABC", (100, 215, 330), 3.0); Z["O"] = O; Z["P"] = (4.4, 2.0)
+keep(draw("c-origin", "A, B, C on a circle with center O and a point P with its three distances", "With the origin at $O$ all three radii are $R$.", Z, given="ABCA", key="PA PB PC", aux="OA OB OC", circ=[("O", 3, g)], lens="OA!=R", at={"O": -90, "P": 30}))
 # ---- end of the figure pass ----
 gallery.write()

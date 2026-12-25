@@ -425,7 +425,9 @@ Chapter G3.10 turns to bounds and the configurations that attain them, the quest
       answer: "B",
       q: String.raw`How is the map $z\mapsto 1/z$ of the complex plane related to inversion in the unit circle centered at $0$?`,
       choices: [String.raw`They are the same map.`, String.raw`It is the inversion followed by reflection in the real axis.`, String.raw`It is the inversion followed by the half-turn about $0$.`, String.raw`It is the inversion followed by reflection in the imaginary axis.`],
-      solution: String.raw`The inversion is $z\mapsto 1/\bar z$, and $1/z$ is the conjugate of $1/\bar z$. Conjugation is reflection in the real axis. So $1/z$ moves each point to its inverse and then reflects it.`
+      solution: String.raw`The inversion is $z\mapsto 1/\bar z$, and $1/z$ is the conjugate of $1/\bar z$ ({{ref:fig:c-recip}}). Conjugation is reflection in the real axis. So $1/z$ moves each point to its inverse and then reflects it.
+
+{{fig:c-recip}}`
     },
     "e-hmmt11": {
       kind: "example",
@@ -817,7 +819,9 @@ choice (C). Its center is $\tfrac{640}{1024}\left(-26,8\sqrt6\right)=\left(-\tfr
       answer: "C",
       q: String.raw`In {{ref:e-umd26}}, replace the two semicircles by full circles. How many circles now touch $\ell$, touch the larger circle internally and touch the smaller one externally, and have radius $\tfrac{15}4$?`,
       choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Four`],
-      solution: String.raw`Two. In the image the center is $(-26,y)$ with $y=\pm8\sqrt6$, and both signs now count. The two circles are mirror images in line $AB$, so they have the same radius. The original problem has only the upper one, since there are no semicircles below $AB$. The solution $y=0$ is a different circle, of radius $6$.`
+      solution: String.raw`Two ({{ref:fig:c-admit}}). In the image the center is $(-26,y)$ with $y=\pm8\sqrt6$, and both signs now count. The two circles are mirror images in line $AB$, so they have the same radius. The original problem has only the upper one, since there are no semicircles below $AB$. The solution $y=0$ is a different circle, of radius $6$.
+
+{{fig:c-admit}}`
     },
     "e-arb": {
       kind: "example",

@@ -340,7 +340,9 @@ __One point on each set.__ At $P=(7,0)$, $\sigma_1=25-(9+9)=7$ and $\sigma_2=25-
       answer: "C",
       q: String.raw`Triangles $T_1$ and $T_2$ have circumradii $3$ and $4$, and their circumcenters are $10$ apart. Where is $\sigma_1(P)=-\sigma_2(P)$?`,
       choices: [String.raw`On a circle about the midpoint $M$ of the centers, of radius $\sqrt{12.5}$`, String.raw`Only at $M$`, String.raw`Nowhere`, String.raw`On the radical axis`],
-      solution: String.raw`By {{ref:twopedal}} the condition is $MP^2=\tfrac12(9+16)-\tfrac14\cdot100=12.5-25<0$, which no point satisfies. Directly: $O_1P^2+O_2P^2\ge\tfrac12O_1O_2^2=50$ at every point, so $\sigma_1+\sigma_2=25-\left(O_1P^2+O_2P^2\right)$ is always negative. The radius $\sqrt{12.5}$ drops the term $\tfrac14O_1O_2^2$, and the radical axis is where the values are equal, not opposite.`
+      solution: String.raw`By {{ref:twopedal}} the condition is $MP^2=\tfrac12(9+16)-\tfrac14\cdot100=12.5-25<0$, which no point satisfies ({{ref:fig:c-far}}). Directly: $O_1P^2+O_2P^2\ge\tfrac12O_1O_2^2=50$ at every point, so $\sigma_1+\sigma_2=25-\left(O_1P^2+O_2P^2\right)$ is always negative. The radius $\sqrt{12.5}$ drops the term $\tfrac14O_1O_2^2$, and the radical axis is where the values are equal, not opposite.
+
+{{fig:c-far}}`
     },
     "e-midcircle": {
       kind: "example",

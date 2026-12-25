@@ -310,7 +310,9 @@ The exponent is $\sum_{k=1}^{39}(k+1)=2+3+\dots+40=819$, which is odd. So the pr
       kind: "checkpoint",
       q: String.raw`Modulo a prime $p$, the residue $a$ has order $12$. What is the order of $a^8$?`,
       answer: "3",
-      solution: String.raw`By {{ref:thm-ordpow}}, $\dfrac{12}{\gcd(12,8)}=\dfrac{12}4=3$. Directly: $\left(a^8\right)^3=a^{24}\equiv1$, while $a^8$ and $a^{16}$ are not $1$ because $12\nmid8,16$.`
+      solution: String.raw`By {{ref:thm-ordpow}}, $\dfrac{12}{\gcd(12,8)}=\dfrac{12}4=3$ ({{ref:fig:c-ordpow}}). Directly: $\left(a^8\right)^3=a^{24}\equiv1$, while $a^8$ and $a^{16}$ are not $1$ because $12\nmid8,16$.
+
+{{fig:c-ordpow}}`
     },
     "ex-aime19": {
       kind: "example", slug: "2019-aime-i-14",

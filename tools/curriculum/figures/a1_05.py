@@ -89,5 +89,18 @@ keep(plot("r-17q", "The parabolas y = x^2 and y = -x^2 + 4x - 5/2 with their two
 for t in (.5, 1.5): assert near((2 * t - 4) ** 2, 4 * (2.5 - t * t))
 r_, s_ = 40 - math.sqrt(1544), 40 + math.sqrt(1544)
 keep(plot("r-14t", "The parabola y = x^2 with the point Q = (20, 14) below it on the right; a line through Q that meets the parabola and one that does not", "A flat line through $Q$ with a small slope meets the parabola only if the slope is at most $r$ (red). With a slope between $r$ and $s$ it misses it (orange).", (-10, 26, -30, 90), (sq_, "given"), (lambda x: 14 + r_ * (x - 20), "key"), (lambda x: 14 + 4 * (x - 20), "key2"), pts={(20, 14): ("Q", -20), (r_ / 2, r_ * r_ / 4): None}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+g = "given"
+Z = {"A": (0.0, 0.0), "B": (5.0, 0.0), "C": (5.0, 5.0), "D": (0.0, 5.0), "a": (8.0, 0.0), "b": (16.0, 0.0), "c": (16.0, 2.0), "d": (8.0, 2.0)}
+keep(draw("p-67d", "The square with side 5 and the rectangle 8 by 2, each with a diagonal", "Both have the perimeter $20$. The square has the shorter diagonal.", Z, given="ABCDA abcda", key="AC ac", lens="AB!=5; BC!=5; ab!=8; bc!=2", hide="A B C D a b c d"))
+keep(plot("p-51d", "A parabola that touches the x-axis at its vertex", "Drawn for $y=(x-2)^2$: the only zero is at the vertex.", (-1, 5, -1, 8), (lambda x: (x - 2) ** 2, "key"), pts={(2, 0): None}))
+keep(plot("p-10m", "The parabola y = x squared for a = 0 above the line y = 2x - 4", "Drawn for $a=0$: the parabola $y=x^2$ stays above the line.", (-3, 4, -6, 10), (lambda x: x * x, "key"), (lambda x: 2 * x - 4, "key2")))
+keep(plot("p-23u", "The height of the arrow over the time, from 96 feet to the ground at t = 6", "The height over the time. The arrow starts at $96$ feet.", (0, 6.6, 0, 210), (lambda t: -16 * t * t + 80 * t + 96, 0, 6, "key"), pts={(0, 96): ("96", 180), (6, 0): ("6", -90)}, names=("t", "h")))
+keep(plot("p-25u", "The height of the bomb over the time with the highest point at t = 15", "The height over the time. The highest point is at $t=15$.", (0, 32, 0, 3900), (lambda t: -16 * t * t + 480 * t, 0, 30, "key"), segs=(((15, 0), (15, 3600), "aux"),), pts={(15, 3600): ("(15, 3600)", 60)}, xt={15: "15", 30: "30"}, names=("t", "h")))
+Z = {"A": (0.0, 0.0), "B": (6.0, 0.0), "C": (6.0, 2.0), "D": (0.0, 2.0), "P": (8.0, 0.0), "Q": (8.0, 4.0), "R": (0.0, 4.0), "u": (6.0, 4.0), "v": (8.0, 2.0)}; assert 6 * 2 == 12 and 8 * 4 == 32
+keep(draw("p-23b", "The rectangle 6 by 2 inside the rectangle 8 by 4", "The old area $ab$, two strips $2a$ and $2b$ and a square with the area $4$.", Z, given="ABCDA", key="BPQRD", aux="Cu Cv", fill="ABCD", lens="AB!=a; DA!=b; BP!=2; RD!=2", hide=" ".join(Z)))
 # ---- end of the figure pass ----
 done()

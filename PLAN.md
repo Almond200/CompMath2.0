@@ -14,11 +14,11 @@
 
 **Start here.** The app is complete in its main parts, and everything on `main` is live:
 - **The cards** are all written, on the template of their kind, with proofs read and completed. No card rewriting is planned (CONVENTIONS, opening).
-- **The twelve textbooks** are written, audited, approved by the owner (Volumes I and III "for now", 2026-12-23) and live as the Learn section since 2026-12-23. The thirteen old ones are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked.
+- **The twelve textbooks** are written, audited, approved by the owner (Volumes I and III "for now", 2026-12-23) and live as the Learn section since 2026-12-23. The figure pass is finished (2026-12-25): the visual problems, Checkpoints and Examples have diagrams; what is left without one was judged from its text, so a stray one may turn up, and how to draw it is in [the guide](tools/curriculum/figures/pass/README.md). The thirteen old ones are in [archive/old-textbooks/](archive/old-textbooks/README.md), not loaded or linked.
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** the figure pass, second round (item 1 below).
+**Running:** the walk through the app (item 1 below), then the 2026 papers (item 2).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -26,18 +26,16 @@
 
 ### Asked for
 
-1. **The figure pass.** A diagram for every visual problem, Checkpoint and Example of the textbooks. The first round covered all of Geometry I, II and III and about 240 visual problems of the other books. The second round (since 2026-12-25) does what it missed, by a rough estimate 150 to 200 items: G2.2 to G2.6 and G1 are done; next G3, A1.5, A1.6, A2.6, A2.21, C1.7, C1.8, C2.11 and C3.7, then N2 and N3. `node tools/curriculum/figures/pass/nofig.cjs <chapter>` lists the items without one, and [the guide](tools/curriculum/figures/pass/README.md) says how to draw them.
+1. **Use the app as a student would** (owner, 2026-12-25). Follow real study paths between Learn, the cards and Practice, on a computer and a phone, and mend what gets in the way.
+2. **The 2026 papers** (owner, 2026-12-25), after that: check the problems of the papers that are in the app, and add the contests that have been posted since (`tools/add-problems.py`). Still missing on 2026-12-25: PUMaC and SMT 2026; the ten 2026 Math Prize for Girls filings are to be checked again when the official solutions appear.
 
-2. **Use the app as a student would** (owner, 2026-12-25), after the figure pass. Follow real study paths between Learn, the cards and Practice, on a computer and a phone, and mend what gets in the way.
-3. **The 2026 papers** (owner, 2026-12-25), after that: check the problems of the papers that are in the app, and add the contests that have been posted since (`tools/add-problems.py`). Still missing on 2026-12-25: PUMaC and SMT 2026; the ten 2026 Math Prize for Girls filings are to be checked again when the official solutions appear.
-
-After these three, stop and explain the small study features (6) to the owner.
+After these two, stop and explain the small study features (5) to the owner.
 
 ### Long term, when the owner asks
 
-4. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
-5. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-6. **Small study features,** such as a study history or sharing lists.
+3. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
+4. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+5. **Small study features,** such as a study history or sharing lists.
 
 ### Not wanted (owner)
 

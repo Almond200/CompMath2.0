@@ -296,7 +296,9 @@ Chapter A2.7 studies functions whose rule changes from one part of the line to a
       q: String.raw`What is the vertex of the graph of $y=2x^2-12x+5$?`,
       choices: [String.raw`$(3,-13)$`, String.raw`$(-3,59)$`, String.raw`$(3,5)$`, String.raw`$(6,5)$`],
       answer: "A",
-      solution: String.raw`$h=-\frac{-12}{2\cdot2}=3$ and $f(3)=18-36+5=-13$; in vertex form, $y=2(x-3)^2-13$. Choice (D) is the second point at the height of the $y$-intercept $(0,5)$, mirrored in the axis.`
+      solution: String.raw`$h=-\frac{-12}{2\cdot2}=3$ and $f(3)=18-36+5=-13$; in vertex form, $y=2(x-3)^2-13$ ({{ref:fig:c-vertex}}). Choice (D) is the second point at the height of the $y$-intercept $(0,5)$, mirrored in the axis.
+
+{{fig:c-vertex}}`
     },
     "c-factored": {
       kind: "checkpoint",
@@ -308,9 +310,11 @@ Chapter A2.7 studies functions whose rule changes from one part of the line to a
     "ex-amc06b": {
       kind: "example", slug: "2006-amc-12b-12",
       title: "The vertex form with a parameter",
-      solution: String.raw`The vertex is given, so use the vertex form: $y=a(x-p)^2+p$. The $y$-intercept gives $ap^2+p=-p$, so $a=-\frac2p$ (allowed, since $p\ne0$). The coefficient of $x$ in $a(x-p)^2+p$ is $-2ap$, so
+      solution: String.raw`The vertex is given, so use the vertex form: $y=a(x-p)^2+p$ ({{ref:fig:ex-amc06b}}). The $y$-intercept gives $ap^2+p=-p$, so $a=-\frac2p$ (allowed, since $p\ne0$). The coefficient of $x$ in $a(x-p)^2+p$ is $-2ap$, so
 $$b=-2ap=-2\cdot\left(-\frac2p\right)p=4,$$
-whatever $p$ is: choice (D). As a check, $p=1$ gives $y=-2(x-1)^2+1=-2x^2+4x-1$, with vertex $(1,1)$ and $y$-intercept $-1$.`
+whatever $p$ is: choice (D). As a check, $p=1$ gives $y=-2(x-1)^2+1=-2x^2+4x-1$, with vertex $(1,1)$ and $y$-intercept $-1$.
+
+{{fig:ex-amc06b}}`
     },
     "c-which": {
       kind: "checkpoint",
@@ -421,7 +425,9 @@ The two real solutions are symmetric about $x=\frac12$, the axis of the inner qu
       q: String.raw`For which $k$ does $2$ lie strictly between the roots of $x^2+kx-10$?`,
       choices: [String.raw`$k<3$`, String.raw`$k>3$`, String.raw`every real $k$`, String.raw`$k>-3$`],
       answer: "A",
-      solution: String.raw`By {{ref:thm-loc}}, part 1, exactly when $f(2)=4+2k-10=2k-6<0$, that is, $k<3$.`
+      solution: String.raw`By {{ref:thm-loc}}, part 1, exactly when $f(2)=4+2k-10=2k-6<0$, that is, $k<3$ ({{ref:fig:c-between}}).
+
+{{fig:c-between}}`
     },
     "ex-umd23": {
       kind: "example", slug: "2023-umd-hsmc-part-i-14",
@@ -451,7 +457,9 @@ __(III).__ $g(1)=\dfrac{6m-2}{m+1}$ can be positive. For $m=1$ the equation is $
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-40",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The vertex is on the $x$-axis exactly when the vertex value $-\frac{\Delta}{4a}$ is $0$, that is, $\Delta=b^2-32=0$. So $b=\pm4\sqrt2$, which may be positive or negative and is irrational: choice (D).`
+      solution: String.raw`The vertex is on the $x$-axis exactly when the vertex value $-\frac{\Delta}{4a}$ is $0$, that is, $\Delta=b^2-32=0$ ({{ref:fig:p-ahsme57}}). So $b=\pm4\sqrt2$, which may be positive or negative and is irrational: choice (D).
+
+{{fig:p-ahsme57}}`
     },
     "p-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-algebra-3",
@@ -604,8 +612,10 @@ The second pair are not fixed points of $f$: $f$ exchanges them, since their sum
 $$\begin{gathered}x^2-(2+m)x+(5-k)\ge0,\\x^2+mx+(k-1)\ge0.\end{gathered}$$
 By {{ref:thm-nonneg}}, $(2+m)^2\le4(5-k)$ and $m^2\le4(k-1)$, that is,
 $$1+\frac{m^2}4\le k\le5-\frac{(2+m)^2}4.$$
-A $k$ exists exactly when $4+m^2\le20-(2+m)^2$, that is, $m^2+2m-6\le0$, so $m\in\left[-1-\sqrt7,\,-1+\sqrt7\right]$. Then $a^2=8+2\sqrt7$ and $b^2=8-2\sqrt7$, so
-$$\begin{aligned}a^4+b^4&=\left(a^2+b^2\right)^2-2a^2b^2\\&=256-2\cdot36=184.\end{aligned}$$`
+A $k$ exists exactly when $4+m^2\le20-(2+m)^2$, that is, $m^2+2m-6\le0$, so $m\in\left[-1-\sqrt7,\,-1+\sqrt7\right]$ ({{ref:fig:p-pumac22}}). Then $a^2=8+2\sqrt7$ and $b^2=8-2\sqrt7$, so
+$$\begin{aligned}a^4+b^4&=\left(a^2+b^2\right)^2-2a^2b^2\\&=256-2\cdot36=184.\end{aligned}$$
+
+{{fig:p-pumac22}}`
     },
     "p-ahsme74": {
       kind: "practice", slug: "1974-ahsme-10",

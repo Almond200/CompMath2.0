@@ -500,5 +500,19 @@ Z = {"O": O, "C": (5.0, 0.0), "X": X}
 keep(draw("c-orth", "The unit circle and the circle with center (5, 0) that crosses it at right angles", "The radii to the crossing point $X$ are perpendicular.", Z, given="OC", key="OX", key2="XC", circ=[("O", 1, "aux"), ("C", R, g)], right="X:OC", names={"C": ""}, at={"O": 200, "X": 100}))
 Z = {"A": mul(deg(160), 2), "C": mul(deg(85), 2), "B": mul(deg(10), 2), "D": mul(deg(250), 2)}
 keep(draw("c-ptol", "Four points on a circle in the order A, C, B, D with the diagonals AB and CD", "In the order $A,C,B,D$ the diagonals are $AB$ and $CD$.", Z, given="ACBDA", key="AB CD", circ=[(O, 2, g)]))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+z_ = (1.5, .9); m_ = z_[0] ** 2 + z_[1] ** 2; Z = {"O": O, "z": z_, "w": mul(z_, 1 / m_), "v": (z_[0] / m_, -z_[1] / m_)}; assert near(dist(O, Z["z"]) * dist(O, Z["w"]), 1)
+keep(draw("c-recip", "The unit circle with z, its inverse and the reflection of the inverse in the real axis", "Inversion takes $z$ to $1/\\bar z$. The reflection in the real axis takes that to $1/z$.", Z, aux="Oz Ov", key="wv", circ=[("O", 1, g)], axes=(-1.4, 2.1, -1.3, 1.4), names={"O": "", "w": "1/z\u0304", "v": "1/z"}, at={"w": 100, "v": -40, "z": 20}))
+Z = {"B": O, "A": (-32.0, 0.0), "C": (-20.0, 0.0), "l": (-20.0, 17.0), "m": (-20.0, -17.0), "P": (-16.25, 12.25 * 0)}; y_ = math.sqrt(150); Z["P"] = (-16.25, y_); Z["Q"] = (-16.25, -y_)
+assert near(dist(Z["P"], (-16, 0)), 16 - 3.75) and near(dist(Z["P"], (-10, 0)), 10 + 3.75) and near(-16.25 + 20, 3.75)
+keep(draw("c-admit", "The full circles on AB and CB with the line through C and the two circles of radius 15/4, mirror images in AB", "The two circles that touch the line and both full circles, inside the larger one.", Z, given="AB lm", circ=[((-16.0, 0.0), 16, g), ((-10.0, 0.0), 10, g), ("P", 3.75, "key"), ("Q", 3.75, "key")], hide="l m P Q", at={"A": 180, "B": 0, "C": 215}, tags=[((-20.0, 17.0), "\u2113", 60)]))
 # ---- end of the figure pass ----
 gallery.write()

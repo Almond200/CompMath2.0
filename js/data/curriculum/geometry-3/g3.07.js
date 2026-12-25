@@ -758,7 +758,9 @@ By {{ref:isotomic}}, its isotomic conjugate is $N=(s-a:s-b:s-c)$, the __Nagel po
       answer: "C",
       q: String.raw`What is the isogonal conjugate of the centroid $(1:1:1)$?`,
       choices: [String.raw`$(1:1:1)$`, String.raw`$(a:b:c)$`, String.raw`$(a^2:b^2:c^2)$`, String.raw`$(\tfrac1{a^2}:\tfrac1{b^2}:\tfrac1{c^2})$`],
-      solution: String.raw`$(a^2:b^2:c^2)$, by {{ref:isogonal}} with $x=y=z=1$. The reflected medians are the symmedians, so this is the point where they meet.`
+      solution: String.raw`$(a^2:b^2:c^2)$, by {{ref:isogonal}} with $x=y=z=1$ ({{ref:fig:c-cent}}). The reflected medians are the symmedians, so this is the point where they meet.
+
+{{fig:c-cent}}`
     },
     "e-sym": {
       kind: "example",
@@ -775,14 +777,18 @@ Since $c<b$, the symmedian meets $BC$ nearer to $B$ than the median does.`
       answer: "A",
       q: String.raw`Let $P=(0:2:3)$, a point of side $BC$. Reflect its cevians from $B$ and from $C$ in the bisectors at $B$ and at $C$. Where do the two reflected lines meet?`,
       choices: [String.raw`At the vertex $A$.`, String.raw`At $(0:3:2)$.`, String.raw`At $(0:\tfrac12:\tfrac13)$.`, String.raw`Nowhere; they are parallel.`],
-      solution: String.raw`At $A$. Both cevians are line $BC$. Reflected in the bisector at $B$ it becomes line $BA$, and reflected in the bisector at $C$ it becomes line $CA$. These meet at $A$ whatever $P$ on $BC$ is chosen, which is why the map cannot be undone there.`
+      solution: String.raw`At $A$ ({{ref:fig:c-side}}). Both cevians are line $BC$. Reflected in the bisector at $B$ it becomes line $BA$, and reflected in the bisector at $C$ it becomes line $CA$. These meet at $A$ whatever $P$ on $BC$ is chosen, which is why the map cannot be undone there.
+
+{{fig:c-side}}`
     },
     "c-circ": {
       kind: "checkpoint",
       answer: "B",
       q: String.raw`For which points $P$ are the three reflected cevians of {{ref:isogonal}} parallel?`,
       choices: [String.raw`The points of the incircle.`, String.raw`The points of the circumcircle.`, String.raw`The points of the side lines.`, String.raw`There are no such points.`],
-      solution: String.raw`The circumcircle. The reflected lines are parallel exactly when the conjugate triple has sum zero. Clearing denominators turns that sum into $a^2yz+b^2zx+c^2xy$, which vanishes exactly on the circumcircle by {{ref:circum}}.`
+      solution: String.raw`The circumcircle ({{ref:fig:c-circ}}). The reflected lines are parallel exactly when the conjugate triple has sum zero. Clearing denominators turns that sum into $a^2yz+b^2zx+c^2xy$, which vanishes exactly on the circumcircle by {{ref:circum}}.
+
+{{fig:c-circ}}`
     },
     "e-exc": {
       kind: "example",
@@ -968,7 +974,9 @@ Both give $AI=\sqrt{65}$. The weighted route gives the general formula at no ext
       answer: "B",
       q: String.raw`Triangle $ABC$ has $BC=8$, $CA=7$, $AB=5$, and $P$ inside it has $[PBC]:[PCA]:[PAB]=1:2:3$. Which of these could be found in an equilateral triangle instead and the answer carried back?`,
       choices: [String.raw`The length $AP$.`, String.raw`The ratio in which line $AP$ divides $BC$.`, String.raw`The angle $BPC$.`, String.raw`The sum $PA+PB+PC$.`],
-      solution: String.raw`The ratio on $BC$. An affine map keeps the weights of $P$ and every ratio along a line. Lengths, angles and sums of lengths in different directions change, so they must be computed with the original side lengths.`
+      solution: String.raw`The ratio on $BC$ ({{ref:fig:c-choose}}). An affine map keeps the weights of $P$ and every ratio along a line. Lengths, angles and sums of lengths in different directions change, so they must be computed with the original side lengths.
+
+{{fig:c-choose}}`
     },
     "p-unlabeled": {
       kind: "practice",
