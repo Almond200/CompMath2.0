@@ -570,7 +570,6 @@
     filter: _loaded.filter,      // the one filter: { tiers:Set, importances:Set }
     activeSectionId: SECTIONS.length ? SECTIONS[0].id : null,
     adv: null,                   // advanced search: { sections:Set, subs:Set, topics:Set, desc:string } or null
-    openGroup: null,             // sidebar: explicitly opened group, or null to follow the active section
     navCollapsed: null,          // sidebar: "sectionId:subject" of the open subject the reader folded away
     activeSub: null,             // Methods/Patterns: the one subject shown (index into subsections), or null for all
     landing: !location.hash || location.hash === "#",  // the home page, until a section is chosen
@@ -658,8 +657,6 @@
     bySubject(section) && subIdx != null && section.subsections[subIdx]
       ? (section.subsections[subIdx].title.endsWith(section.title) ? section.subsections[subIdx].title : `${section.subsections[subIdx].title} ${section.title}`)
       : bookOf(section) === "formulas" ? `${section.title} Formulas` : section.title;
-  // The group standing open right now. An explicit click on a group header wins;
-  // otherwise it is simply the book the active section lives in.
   // The sidebar shows only the current space's group.
   function openGroupId() {
     return SPACES[state.space] ? state.space : "formulas";
@@ -1899,7 +1896,7 @@
   // Turning a phone or resizing the window moves the button, so the popup is placed beside it again.
   function placeMenu() { if (menuEl) positionMenu(menuEl, menuEl._anchor); }
   function onDocDown(e) {
-    if (menuEl && !menuEl.contains(e.target) && !menuEl._anchor.contains(e.target) && !e.target.closest("[data-addlist],[data-bulkadd]")) closeListMenu();
+    if (menuEl && !menuEl.contains(e.target) && !menuEl._anchor.contains(e.target) && !e.target.closest("[data-addlist]")) closeListMenu();
   }
   function onMenuKey(e) { if (e.key === "Escape") closeListMenu(); }
 
@@ -2583,7 +2580,7 @@
       // LaTeX ("Powers of $x + 1/x$", "Trailing Zeros of $n!$"), and a surface left off here
       // shows the raw dollar signs instead of typesetting them (the link rows, the recent rows
       // and the Did-you-know footer were, until 2026-10-30).
-      container.querySelectorAll(".book-search-option, .practice-answer-math, .practice-explanation, .practice-topic-option, .lar-name, .card-desc, .card-name, .card-example, .detail-body, .key-forms, .related-item, .problem-q, .problem-sol, .strat-name, .prob-strategy, .prob-strategy-box, .trick-prose, .cp-head, .cp-desc, .wiki-list a, .dym-link, .card-lead, .lead-box, .contest-profile, .supp-math, .prob-chain, .lp-sol, .prob-think, .sp-chain, .tt-title, .tt-sample, .tt-blurb, .topic-blurb, .topic-step, .ix-cards, .ix-topic, .rc-name, .rs-box, .hw-example, .back-link, .prob-statement, .dyk-fact, .dyk-foot, .card-link, .rc-meta, .lb-shelf, .learn-h, .lb-lessons, .lb-chapters, .bk-bar-t, .bk-foot-t, .bk-ch-title, .bk-toc, .home-cotd, .lc-q, .lc-result, .lx-q, .lx-s, .lp-related, .study-links, [data-resource-practice], .lp-strategies, .ge, .list-section-title, .lesson-practice, .topic-header h1, .special-page, .red-link").forEach(el => {
+      container.querySelectorAll(".book-search-option, .practice-answer-math, .practice-explanation, .practice-topic-option, .lar-name, .card-desc, .card-name, .detail-body, .key-forms, .related-item, .problem-q, .problem-sol, .cp-head, .cp-desc, .wiki-list a, .card-lead, .lead-box, .contest-profile, .prob-chain, .lp-sol, .topic-blurb, .topic-step, .rc-name, .rs-box, .back-link, .prob-statement, .dyk-fact, .dyk-foot, .card-link, .rc-meta, .learn-h, .lb-lessons, .bk-bar-t, .bk-foot-t, .bk-toc, .home-cotd, .lc-result, .study-links, [data-resource-practice], .ge, .list-section-title, .lesson-practice, .topic-header h1, .special-page, .red-link").forEach(el => {
         if (skip(el) || el.hasAttribute("data-description-formatted")) return;
         renderMathInElement(el, {
           delimiters: [
@@ -3814,7 +3811,6 @@
     state.activeTopic = bySubject(entry.section) ? null : entry.section.subsections.indexOf(entry.subsection);
     const ownGroup = bySubject(entry.section) && entry.subsection.groups ? entry.subsection.groups.findIndex(g => g.ids.indexOf(f.id) !== -1) : -1;
     state.activeCluster = ownGroup >= 0 ? ownGroup : null;
-    state.openGroup = null;
     const sec = cardSections(entry);
     const { formsHtml, kind, converted, prof, supp, trapSec, trySec, whenSec, rest } = sec;
     state.landing = false;
@@ -5725,17 +5721,8 @@
         document.getElementById(spaceToggle.getAttribute("aria-controls")).inert = !expanded;
         return;
       }
-      // The list nav emits the same nav-* classes so the two trees look identical, so it
-      // must claim its own clicks before the formula branches below see them.
-      const groupBtn = e.target.closest(".nav-group-btn");
-      if (groupBtn) {
-        // Exactly one book is open at a time: choosing one opens it and folds the other.
-        state.openGroup = groupBtn.dataset.group;
-        updateNavActive();
-        return;
-      }
       const btn = e.target.closest(".nav-section-btn");
-      const link = e.target.closest(".nav-sub-link[data-section], .nav-cluster-link[data-section]");
+      const link = e.target.closest(".nav-sub-link[data-section]");
       if (link && (e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) return;
       // In the mobile drawer, the first tap on a section opens it (revealing its
       // sub-subjects) and keeps the drawer up; tapping that same (already-open)
@@ -5761,7 +5748,6 @@
         }
         state.navCollapsed = null;
         clearSearch();
-        state.openGroup = null;
         goHash(sectionHash(secId, { sub: subj }));
       } else if (link) {
         e.preventDefault();
@@ -5787,10 +5773,8 @@
       const mine = el.dataset.group === open;
       el.classList.toggle("open", mine);
       el.hidden = !mine;
-      const btn = el.querySelector(".nav-group-btn");
-      if (btn) btn.setAttribute("aria-expanded", mine ? "true" : "false");
     });
-    tree.querySelectorAll(".nav-sub-link[data-section], .nav-cluster-link[data-section]").forEach(a => {
+    tree.querySelectorAll(".nav-sub-link[data-section]").forEach(a => {
       a.classList.toggle("active", onHome && !state.landing && !state.query.trim() && !state.adv
         && a.dataset.section === state.activeSectionId
         && (a.dataset.cluster === undefined
@@ -5809,7 +5793,7 @@
       }
     });
     // Keep the marked link on screen inside the sidebar itself (never moving the page).
-    const mark = tree.querySelector(".nav-sub-link.active, .nav-cluster-link.active");
+    const mark = tree.querySelector(".nav-sub-link.active");
     if (mark && $sidebar.scrollHeight > $sidebar.clientHeight) {
       const sr = $sidebar.getBoundingClientRect(), mr = mark.getBoundingClientRect();
       if (mr.top < sr.top + 40) $sidebar.scrollTop -= (sr.top + 40 - mr.top);
@@ -6114,7 +6098,6 @@
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     clearSearch();
-    state.openGroup = null;
     goHash("");   // the logo returns to the front page
   });
 
@@ -6541,15 +6524,6 @@
 
   $content.addEventListener("click", e => {
     if (e.target.closest("[data-history-back]")) { e.preventDefault(); history.back(); return; }
-    // Home page: a book or subject opens its section page.
-    const go = e.target.closest("[data-go-section]");
-    if (go) {
-      e.preventDefault();
-      clearSearch();
-      const num = v => v === undefined ? null : +v;
-      goHash(sectionHash(go.dataset.goSection, { sub: num(go.dataset.goSub), topic: num(go.dataset.goTopic), cluster: num(go.dataset.goCluster) }));
-      return;
-    }
     const asyBtn = e.target.closest(".copy-asy-btn");
     if (asyBtn) {
       const svgs = [...$content.querySelectorAll(".detail .diagram svg")];

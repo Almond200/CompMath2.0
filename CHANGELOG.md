@@ -1,5 +1,11 @@
 # Changelog
 
+**Code clean-up, part 2: styles and clicks with nothing behind them (Claude, 2026-12-25; owner's request).**
+
+- 105 selectors in `css/styles.css` styled things the app no longer draws: the old list cards, the first version of the lesson page and its check boxes, the old front page, the book-by-book sidebar. They are gone, with two unused values and the comments that described them. Every other style keeps exactly the value it had.
+- `js/app.js` no longer waits for clicks on four kinds of button that no page has.
+- `tools/check-pages.js` counted broken card links under a name the app does not use, so it could never find one. It looks for the red links now, and CONVENTIONS names them too.
+
 **Code clean-up, part 1: styles set twice (Claude, 2026-12-25; owner's request).**
 
 - 79 style values in `css/styles.css` were set twice for the same style, and only the later one ever applied. The older ones are gone, with the 15 rules that they left empty. Nothing looks different: the value that wins for every style is the same as before.

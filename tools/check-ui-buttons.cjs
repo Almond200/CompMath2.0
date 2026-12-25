@@ -362,13 +362,11 @@ for(const theme of ['light','dark']){
     ['amc','aime-early','aime-late','olympiad'].map(t=>`<span class="tagpill tagpill-${t}"><span class="tp-tier">${t}</span><span class="tp-imp tp-imp-lowest">LOWEST</span></span>`).join('')+
     ['MATHCOUNTS','AMC10','AMC12','AIME','Olympiad'].map(b=>`<span class="badge badge-${b}">${b}</span>`).join('')+
     '<span class="tp-imp tp-imp-lower">LOWER</span><span class="rs-verify ok">ok</span><span class="rs-verify bad">bad</span><span class="nl-error">error</span>'+
-    '<p class="card-example">x</p><span class="pt-cell hl">10</span>';document.querySelector('.content').prepend(d);});
+    '<span class="pt-cell hl">10</span>';document.querySelector('.content').prepend(d);});
   for(const q of ['.tp-tier','.tp-imp','.badge','.rs-verify','.nl-error','.pt-cell.hl']){
     const all=page.locator('#cx '+q),n=await all.count();
     for(let i=0;i<n;i++){const c=await contrast(all.nth(i)),t=(await all.nth(i).innerText()).trim();ok(c>=4.5,`${q} "${t}" reads at 4.5:1 (${theme}): ${c}`);}
   }
-  const ex=await page.locator('#cx .card-example').evaluate(el=>getComputedStyle(el,'::before').color);
-  eq(ex,await varColor(page,'--gold-ink'),`the Example label uses the gold for words (${theme})`);
   eq(await style(page.locator('#cx .tp-imp-lowest').first(),'opacity'),'1',`importance labels are not faded (${theme})`);
   // Filled buttons in each area's color: white (light) or dark (dark) words.
   for(const a of ['methods','patterns','arena','practice','learn','formulas']){

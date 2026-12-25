@@ -179,9 +179,9 @@ body {
 /* A link that also holds a number, a count or a note underlines only its name. */
 :is(.lb-title, .bk-toc-t, .ct-t, .hm-ref-link b):is(a:hover *, a:focus-visible *) { text-decoration: underline; text-underline-offset: 3px; }
 /* A card's name in running text stays without a line, so a paragraph with several still reads as prose;
-   on hover its color moves toward the text's. A lesson reference such as (L3.4) looks the same (owner, 2026-11-01). */
-.card-link, .lp-ref { color: var(--accent); text-decoration: none; }
-:is(.card-link, .lp-ref):is(:hover, :focus-visible) { color: var(--link-hover); }
+   on hover its color moves toward the text's. */
+.card-link { color: var(--accent); text-decoration: none; }
+.card-link:is(:hover, :focus-visible) { color: var(--link-hover); }
 
 /* ---------- Top bar ---------- */
 
@@ -327,20 +327,6 @@ input[type="search"]::-webkit-search-cancel-button {
   font-family: inherit;
 }
 
-#sort-select {
-  font-size: var(--fs-sm);
-  font-weight: 600;
-  color: var(--text-dim);
-  background: var(--bg-panel);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: var(--sp-1) var(--sp-2);
-  cursor: pointer;
-  font-family: inherit;
-}
-
-#sort-select:focus { outline: none; border-color: var(--accent); }
-
 /* ---------- Layout ---------- */
 
 .layout {
@@ -373,27 +359,9 @@ input[type="search"]::-webkit-search-cancel-button {
   padding: 20px 10px 40px 16px;
 }
 
-/* Separates the formula reference from the pattern catalog in the sidebar. */
-/* The two books. Only one is unfolded at a time: opening Formulas folds Patterns away
-   and the reverse, so the sidebar reads as two folders rather than one long list. */
 /* Only one space's group is shown at a time; spacing between groups counts visible ones only,
    so every space's sidebar starts at the same height. */
 .nav-group:not([hidden]) ~ .nav-group:not([hidden]) { margin-top: 14px; }
-
-.nav-group-btn {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  width: 100%;
-  padding: 7px 12px;
-  background: none;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-family: inherit;
-  text-align: left;
-}
-.nav-group-btn:hover { background: var(--bg-panel); }
 
 .nav-group-body {
   display: grid;
@@ -477,9 +445,8 @@ input[type="search"]::-webkit-search-cancel-button {
 }
 /* A subsection the section's filters have emptied: shown, so the outline stays whole,
    but dimmed and inert, since there is nothing on the page to jump to. */
-.nav-sub-link.nav-empty, .nav-cluster-link.nav-empty { opacity: 0.4; cursor: default; }
+.nav-sub-link.nav-empty { opacity: 0.4; cursor: default; }
 .nav-sub-link.nav-empty:hover { color: var(--text-dim); border-left-color: var(--border); }
-.nav-cluster-link.nav-empty:hover { color: var(--text-faint); border-left-color: var(--border); }
 
 /* ---------- Adding cards from a list's own page ---------- */
 
@@ -551,8 +518,6 @@ input[type="search"]::-webkit-search-cancel-button {
 }
 
 /* ---------- Card cross-links ---------- */
-
-.card-link-broken { color: #dc2626; cursor: help; }
 
 /* Square-cornered card with a small arrow pointing at the linked word, the way a wiki
    preview does it. The arrow is a rotated square sharing the card's border and background,
@@ -682,39 +647,15 @@ dialog .card-preview { position: fixed; }
 .cluster { margin-top: 22px; scroll-margin-top: 76px; }
 .cluster:first-child { margin-top: 0; }
 
-.nav-cluster-link {
-  display: block;
-  padding: 3px 12px 3px 26px;
-  font-size: var(--fs-xs);
-  color: var(--text-faint);
-  text-decoration: none;
-  border-left: 2px solid var(--border);
-  cursor: pointer;
-}
-
-/* ---------- Nav for the Lists surfaces ----------
-   Built on the Database navigator: .ln-sec/.ln-btn/.ln-items/.ln-item are joined onto the
-   .db-fam/.db-fam-btn/.db-years/.db-year rules above rather than restated, so the two
-   navigators are the same control and cannot drift apart. The search field is .db-search
-   unchanged. What makes sharing #sidebar with the formula tree safe lives in app.js: the
-   trees sit in #formula-nav and #list-nav, updateNavActive() is scoped to the former, and
-   the delegated sidebar listener hands anything inside #list-nav to listNavClick(). */
+/* ---------- The sidebar of a list's page ----------
+   It shares #sidebar with the sections: their tree sits in #formula-nav, the list's in #list-nav. */
 
 #list-nav { display: flex; flex-direction: column; gap: var(--sp-3); padding-right: var(--sp-2); }
-.list-nav-back { display: block; padding: 2px 10px; font-size: var(--fs-sm); color: var(--accent); }
-
-/* "Did you mean": the library's best answer when it sits outside the list being searched.
-   One suggestion per line under the question, each marked with a turnstile, so two of them
-   read as a short list rather than as a row of chips. */
-
-.dym-link { font-size: var(--fs-ui); font-weight: 650; color: var(--accent); }
 
 /* ---------- Sections inside a study route ----------
    A 141-card route is only usable if it is broken up. The heading is deliberately quieter
    than the list's own title and louder than a card name, and the note sits directly under
    it so the reader can decide whether to read the section at all. */
-
-.list-blurb { margin: 2px 0 18px; font-size: var(--fs-md); line-height: 1.6; color: var(--text-dim); }
 
 .list-section { margin-top: 34px; }
 .list-section:first-child { margin-top: var(--sp-2); }
@@ -772,7 +713,6 @@ html[data-text="large"] .related h4,
 html[data-text="large"] .connected h4,
 html[data-text="large"] .practice h4,
 html[data-text="large"] .prob-chain h4,
-html[data-text="large"] .prob-think h4,
 html[data-text="large"] .interactive h4 { font-size: 16px; }
 
 /* body */
@@ -881,18 +821,6 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
   border-radius: 8px;
 }
 
-.card-example {
-  font-size: var(--fs-ui);
-  color: var(--text-dim);
-  margin: 0;
-}
-
-.card-example::before {
-  content: "Example. ";
-  color: var(--gold-ink);
-  font-weight: 700;
-}
-
 .diagram {
   display: flex;
   flex-direction: column;
@@ -916,8 +844,6 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
 }
 
 .diagram { margin-bottom: 14px; }
-
-.diagram + .card-example { margin-top: var(--sp-1); }
 
 .tag-row {
   display: flex;
@@ -1141,7 +1067,6 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
 .connected h4,
 .practice h4,
 .prob-chain h4,
-.prob-think h4,
 .interactive h4 {
   color: var(--text);
   font-size: var(--fs-md);
@@ -1152,7 +1077,7 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
   gap: 10px;
 }
 .key-forms h4 { margin: 22px 0 8px; }
-.related h4, .connected h4, .practice h4, .interactive h4, .prob-think h4 { margin: 0 0 10px; }
+.related h4, .connected h4, .practice h4, .interactive h4 { margin: 0 0 10px; }
 
 .detail-body p { font-weight: 400; }
 
@@ -1172,7 +1097,6 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
 .connected h4::after,
 .practice h4::after,
 .prob-chain h4::after,
-.prob-think h4::after,
 .interactive h4::after {
   content: "";
   flex: 1;
@@ -1209,7 +1133,6 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
 /* Inline math should flow with the surrounding prose, not stand out from it. */
 .detail-body .katex,
 .card-desc .katex,
-.card-example .katex,
 .problem-q .katex,
 .problem-sol .katex,
 .detail-summary .katex {
@@ -1244,50 +1167,14 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
 .prob-row .prob-open:hover { color: var(--accent); }
 .prob-row .ref-ext-link { margin-left: auto; font-size: var(--fs-xs); color: var(--accent); white-space: nowrap; }
 
-/* Browse page: competition/year navigator */
-/* Column geometry matches the Lists sidebar exactly -- 24px left edge, 214px wide, content
-   starting at 260 -- so moving between Database and Lists does not resize the navigator or
-   shift the page. 214 is what .sidebar leaves after its 24/12 padding and its stable
-   scrollbar gutter; the -4px on .db-nav reconciles .content's 28px padding with the
-   sidebar's 24px, since this navigator lives inside the content column rather than in
-   .sidebar the way #list-nav does. The matching +4px on the right keeps the box 214 wide
-   rather than letting the negative margin stretch it to 218.
-   The column is 220 rather than 214 because .db-nav scrolls on its own and so reserves a ~10px
-   scrollbar gutter INSIDE the column, where on Lists that gutter belongs to .sidebar and sits
-   outside the 214. 220 - 4 padding - 10 gutter leaves the same 206px of usable width, so the
-   search box and the buttons end on the same pixel as #list-nav's.
-   The gap then carries the rest: on Lists the main column is .content, whose own 28px padding
-   puts its text at 288; .db-main sits inside that padding with none of its own, so
-   28 + 220 + 40 = 288 lines the two surfaces up. */
-
 .db-main-year { color: var(--text-faint); font-weight: 600; }
 .db-group { margin-top: 22px; }
-/* Stack the navigator above the problems on narrow screens (placed after the base
-   .db-layout rule so it wins in source order). */
-@media (max-width: 900px) {
-  /* margin-left goes back to 0: stacked, the navigator should sit on the content's own left
-     edge, not 4px outside it. */
-
-}
 .ptype-chip { font-size: var(--fs-xs); color: var(--text-dim); background: var(--bg-panel); border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; text-decoration: none; }
 a.ptype-chip:hover { border-color: var(--accent); color: var(--accent); }
 /* The subject chip leads the row: the same pill, in full-strength text, so it reads as the
    problem's subject rather than one more topic. */
 .subject-chip { color: var(--text); font-weight: 600; }
-.prob-strategy { margin-top: var(--sp-2); font-size: var(--fs-sm); color: var(--text-dim); line-height: 1.5; }
 
-/* Per-problem detail */
-.prob-strategy-box { margin: 14px 0; padding: 12px 14px; background: var(--bg-panel); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; }
-.prob-strategy-box h4 { margin: 0 0 5px; font-size: var(--fs-sm); text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-faint); }
-.prob-strategy-box p { margin: 0; font-size: var(--fs-md); color: var(--text); line-height: 1.6; }
-.strat-name { font-size: var(--fs-md); font-weight: 600; color: var(--accent); }
-
-/* Tricks: the optional second route on a problem, faster than the main solution but
-   leaning on something a solver would not normally reach for. Gold rather than the
-   accent blue, so it reads as a different kind of thing from the standard route. It
-   comes after the standard route, which is what a reader meets first. */
-
-.trick-prose { margin: 0 0 10px; font-size: var(--fs-md); color: var(--text); line-height: 1.6; }
 .prob-note { font-size: var(--fs-sm); color: var(--text-faint); margin: 14px 0 12px; }
 /* An AMC or AIME statement, with its credit line directly beneath, small and muted. */
 .prob-st { margin: 14px 0 6px; }
@@ -1366,8 +1253,6 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 }
 
 .related-item:hover { border-color: var(--accent); color: var(--accent); }
-
-/* ---------- Starred filter chip ---------- */
 
 /* ---------- Star buttons ---------- */
 .star-btn {
@@ -1544,38 +1429,11 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 }
 .lists-new button:hover { background: var(--accent); color: #fff; }
 
-.list-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  /* stretch, not start: a name long enough to wrap ("MATHCOUNTS Counting & Probability")
-     would otherwise leave its neighbours a line shorter and the row ragged again. */
-  align-items: stretch;
-  gap: 14px;
-  margin-bottom: 30px;
-}
-.list-card {
-  display: block;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 15px 16px;
-  text-decoration: none;
-  color: var(--text);
-  transition: border-color 0.14s, background 0.14s, transform 0.1s;
-}
-.list-card:hover { border-color: var(--accent); background: var(--bg-card-hover); transform: translateY(-2px); }
-.list-card-top { display: flex; align-items: flex-start; gap: var(--sp-2); }
 .list-emoji { font-size: var(--fs-2xl); }
-.list-name { font-weight: 700; font-size: var(--fs-body); flex: 1; min-width: 0; line-height: 1.3; overflow-wrap: break-word; }
-.list-card-count { font-size: var(--fs-sm); color: var(--accent); font-weight: 600; margin-top: var(--sp-2); }
-.list-card-preview { font-size: var(--fs-sm); color: var(--text-dim); margin-top: 6px; line-height: 1.45; }
-.list-card-preview.empty { color: var(--text-faint); font-style: italic; }
 
-/* ---------- List builder ---------- */
 /* ---------- List detail ---------- */
 .list-detail-head { display: flex; align-items: baseline; gap: var(--sp-3); flex-wrap: wrap; margin: 4px 0 2px; }
 .list-detail-head :is(h1, h2) { margin: 0; font-size: 24px; }
-.list-detail-count { color: var(--accent); font-weight: 600; font-size: var(--fs-md); }
 /* margin-left:auto pushes the group to the far right of the header row, so the two
    destructive buttons sit away from the list body rather than just above it. */
 .list-head-tools { display: flex; gap: var(--sp-2); flex-wrap: wrap; margin-left: auto; }
@@ -2239,9 +2097,6 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 
 .kind-row { margin-top: 26px; }
 .family-note { margin: 10px 0 0; font-size: var(--fs-ui); color: var(--text-dim); }
-.supp-math .detail-body p { margin: 0 0 6px; }
-.supp-math .formula-display { padding: var(--sp-2) var(--sp-3); margin: 6px 0 0; }
-.supp-math .formula-display .katex { font-size: 1em; }
 .pf-k { color: var(--text-faint); font-weight: 650; margin-right: 6px; }
 .pf-sub { color: var(--text-dim); }
 
@@ -2293,10 +2148,6 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .chain-study-link { font-size: inherit; color: var(--accent); }
 .chain-study-l { margin-left: 6px; font-size: 0.86em; color: var(--text-faint); }
 
-/* Problems under the search results. */
-
-.sp-chain { color: var(--text-dim); font-size: var(--fs-sm); }
-
 /* The sidebar shows one space at a time, headed by its name and question. */
 .nav-space-head { padding: 4px 12px 10px; flex-direction: column; gap: 2px; }
 .nsh-label { font-size: var(--fs-sm); font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--space); }
@@ -2309,8 +2160,6 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .nav-sub-link.active { color: var(--space); border-left-color: var(--space); font-weight: 650; }
 .book-eyebrow { color: var(--space); }
 .lead-box { border-left-color: var(--space); }
-
-/* ---------- Card page tabs ---------- */
 
 /* ---------- Calmer browsing cards ---------- */
 .card-meta { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; margin: -2px 0 2px; }
@@ -2363,7 +2212,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
    dark in the dark theme, where light text on the blue or purple fill read at about 2:1. */
 :root {
   --btn-radius: 9px; --btn-pill: 999px;
-  --btn-h: 34px; --btn-h-sm: 28px; --btn-touch: 40px;
+  --btn-h-sm: 28px; --btn-touch: 40px;
   --btn-font: var(--fs-ui); --btn-font-sm: var(--fs-sm);
   --btn-weight: 650; --btn-weight-strong: 700;
   --btn-disabled: 0.45; --btn-hover: brightness(1.08);
@@ -2455,15 +2304,6 @@ body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { backgro
   .space-switch .space-ref-menu button { height: 44px; padding: 0 14px; font-size: var(--fs-ui); }
 }
 
-/* ---------- Group tiles (a subject's topics, method groups or pattern families) ---------- */
-
-.tt-title { font-size: var(--fs-body); font-weight: 720; line-height: 1.3; }
-.tt-blurb { font-size: var(--fs-ui); color: var(--text-dim); line-height: 1.45; }
-.tt-sample {
-  margin-top: auto; padding-top: 2px; font-size: var(--fs-sm); color: var(--text-faint); line-height: 1.45;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-}
-
 /* ---------- One group's page ---------- */
 .topic-header { margin-top: 6px; }
 .topic-header .topic-blurb { margin: 6px 0 0; max-width: 760px; font-size: var(--fs-body); line-height: 1.55; color: var(--text-dim); }
@@ -2533,7 +2373,6 @@ body .hp-btn.hp-btn-soft:not(:disabled):hover,
 /* ---------- Front page ---------- */
 body.is-landing .nav-toggle { display: none; }
 body.is-landing .layout { max-width: none; }
-.hub { margin: 0 auto; padding: 30px 24px 0; }
 
 /* ---------- Space pages: how the space fits, then a way into everything in it ---------- */
 .space-home-head { margin: 4px 0 14px; }
@@ -2547,21 +2386,11 @@ body.is-landing .layout { max-width: none; }
 .rc-chips .rc-row:hover { border-color: var(--space); }
 .rc-chips .badge, .rc-chips .rc-meta { display: none; }
 .rc-chips .rc-name { font-size: var(--fs-ui); }
-.ix-topic { display: flex; justify-content: space-between; gap: var(--sp-2); padding: 6px 0; font-size: var(--fs-ui); color: var(--text); text-decoration: none; border-top: 1px solid var(--border); }
-.ix-cards { list-style: none; margin: 0; padding: 0; }
-.ix-cards li { padding: 2px 0; font-size: var(--fs-ui); line-height: 1.4; }
-.ix-cards a { color: var(--text); }
-.ix-cards a:hover { color: var(--space); }
-.ix-topic[hidden], .ix-cards li[hidden] { display: none; }
-
-/* The Problems space */
 
 /* ---------- Learn: the textbook shelf (PLAN step L4) ---------- */
 .learn-note { margin: 0 0 14px; color: var(--text-dim); font-size: calc(14px * var(--tx)); line-height: 1.6; }
 .learn-sub { margin: 22px 0 10px; font-size: calc(13px * var(--tx)); text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
-.lb-shelf { display: flex; flex-direction: column; gap: 10px; }
 .lb-n { color: var(--text-faint); font-size: var(--fs-sm); white-space: nowrap; }
-.lb-chapters { list-style: none; margin: 0; padding: 0 var(--sp-4) var(--sp-3); }
 .lb-code { flex: 0 0 auto; min-width: 2.6em; font-variant-numeric: tabular-nums; font-weight: 650; color: var(--c-learn); font-size: var(--fs-ui); }
 .lb-title { flex: 1 1 auto; min-width: 0; color: var(--text); }
 .lb-lessons { list-style: none; margin: 0 0 10px; padding: 0 0 0 22px; }
@@ -2582,31 +2411,15 @@ body.is-landing .layout { max-width: none; }
 .lp-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); align-items: start; }
 .lp-grid.has-drawer { grid-template-columns: minmax(0, 1fr) minmax(280px, 380px); }
 .lp-main { min-width: 0; }
-.lp-cards { margin: 0 0 14px; display: flex; flex-direction: column; gap: 6px; }
-.lp-cards-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-1) var(--sp-2); }
-.lp-cards-label { font-size: var(--fs-sm); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-faint); min-width: 13em; margin-right: 10px; }
-@media (max-width: 600px) { .lp-cards-label { min-width: 0; flex-basis: 100%; } }
 .lp-h3 { margin: 30px 0 10px; font-size: calc(18px * var(--tx)); }
 
-/* A check, answered with the math keyboard */
-.lc-check { margin: 18px 0; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border); border-left: 3px solid var(--c-learn); background: var(--bg-card); }
-.lc-q { margin-bottom: 10px; line-height: 1.6; }
-.lc-n { display: inline-block; margin-right: 6px; font-size: var(--fs-sm); font-weight: 750; text-transform: uppercase; letter-spacing: 0.05em; color: var(--c-learn); }
 .lc-result { margin-top: 10px; padding: var(--sp-2) var(--sp-3); border-radius: 8px; line-height: 1.6; font-size: var(--fs-md); }
 .lc-right { background: var(--cs-learn); }
 .lc-right strong { color: var(--c-learn); }
 .lc-wrong { background: var(--cs-patterns); }
 .lc-wrong strong { color: var(--c-patterns); }
 .lc-unread { background: var(--bg-panel); color: var(--text-dim); }
-.mk { position: relative; max-width: 360px; }
-/* The keypad pops up under the answer box while the box is in use. */
-/* The lesson's Check is a primary button (.hp-btn) in Learn's green. */
 
-/* The problem list: statement, the student's box, then Show Solution */
-.lp-problems { list-style: none; margin: 0; padding: 0; }
-.lp-notes { display: block; width: 100%; box-sizing: border-box; margin: 10px 0 8px; font: inherit; font-size: var(--fs-md); line-height: 1.5;
-  padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); resize: vertical; }
-.lp-notes:focus { outline: none; }
 /* The solution opens inside the problem's box: a hairline, an italic label, then the strategy. */
 .lp-sol { padding-top: var(--sp-3); border-top: 1px solid var(--border); }
 .lp-sol-title { margin: 0 0 var(--sp-2); font-style: italic; font-size: calc(15px * var(--tx)); color: var(--text-dim); }
@@ -2616,7 +2429,6 @@ body.is-landing .layout { max-width: none; }
 .bk-shelf .bk-tile[hidden] { display: none; }
 .bk-more { margin-top: var(--sp-4); }
 .bk-shelf-m { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); margin-top: 14px; }
-.bk-shelf-s { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
 .bk-tile { display: flex; flex-direction: column; gap: 9px; text-decoration: none; color: var(--text); }
 .bk-tile-role { font-size: var(--fs-ui); line-height: 1.45; color: var(--text-dim); }
 .bk-cover {
@@ -2656,22 +2468,16 @@ body.is-landing .layout { max-width: none; }
 /* Reset textbook (owner, 2026-12-13): a blue text button like Settings' "Reset opened strategies",
    between the book's counts and its Continue button. */
 .bk-reset { display: block; margin: -6px 0 14px; padding: 0; border: 0; background: none; font: inherit; font-size: var(--fs-ui); color: var(--accent); cursor: pointer; }
-.lp-main a.bk-start, .lp-main a.bk-start:visited, .bk-contents a.bk-start { background: var(--c-learn); color: #0d1a07; }
-:root[data-theme="light"] :is(.lp-main, .bk-contents) a.bk-start { color: #fff; }
-/* Dark text on the light green buttons in the dark theme (the theme's general button rule would make it pale). */
-.bk-levels { margin-top: 6px; }
+.lp-main a.bk-start, .lp-main a.bk-start:visited { background: var(--c-learn); color: #0d1a07; }
+:root[data-theme="light"] .lp-main a.bk-start { color: #fff; }
 @media (max-width: 600px) {
   .bk-hero { flex-direction: column; gap: 14px; }
   .bk-hero .bk-cover { flex-basis: auto; }
   .bk-shelf-m { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  /* The small covers keep a readable size and the row scrolls sideways. */
-  .bk-shelf-s { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
-  .bk-shelf-s .bk-tile { flex: 0 0 92px; scroll-snap-align: start; }
   .bk-shelf-m .bk-name { font-size: var(--fs-xl); }
   .bk-hero .bk-cover { width: 150px; padding: 12px 12px 10px 18px; }
   .bk-l .bk-name { font-size: 19px; }
   .bk-shelf-m .bk-name-long { font-size: var(--fs-ui); }
-  .bk-shelf-s .bk-name-long { font-size: var(--fs-2xs); }
   .bk-l .bk-name-long { font-size: var(--fs-lg); }
 }
 
@@ -2899,12 +2705,7 @@ a.card-result { color: var(--text); text-decoration: none; }
 @media (max-width: 760px) { .space-switch > button { font-size: var(--fs-ui); padding: 0 var(--sp-1); } }
 
 /* ---------- Round 2 polish ---------- */
-/* Settings is one click from the front page too, since the top bar is hidden there. */
 
-/* Index rows stay one line each; the full name shows on hover. Formula topics take the space's
-   colour, as method groups and pattern families do. */
-.ix-topic { align-items: baseline; }
-.ix-cards li { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 /* Search results: three to a row on a wide screen. */
 .content .cards.search-results { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1100px) { .content .cards.search-results { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -2934,7 +2735,7 @@ a.card-result { color: var(--text); text-decoration: none; }
 .rc-chips .rc-name { flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Sidebar hover takes the space's colour, like the active link. */
-.nav-sub-link:hover, .nav-cluster-link:hover { border-left-color: var(--space); color: var(--space); }
+.nav-sub-link:hover { border-left-color: var(--space); color: var(--space); }
 .nav-section-btn:hover { color: var(--space); }
 
 /* ---------- Round 3: subjects scroll again; Practice holds contests and lists ---------- */
@@ -3006,7 +2807,6 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
 .rand-diff[hidden] { display: none; }
 .rand-diff input { flex: 1; max-width: 260px; accent-color: var(--space); }
 .rand-diff-note { margin: var(--sp-2) 0 0; max-width: 620px; min-height: 2.9em; font-size: calc(12.5px * var(--tx)); line-height: 1.45; color: var(--text-dim); }
-.hub { max-width: 1320px; }
 .space-home { max-width: none; }
 /* A card's own page: name and actions on one line, then the same badge line as the card face. */
 .detail-head { flex-wrap: nowrap; align-items: flex-start; margin-bottom: 6px; }
@@ -3199,7 +2999,7 @@ html[data-text="large"] .detail p.sec-note, html[data-text="large"] .detail .det
 html[data-density="compact"] .content { padding: 16px 16px 90px; }
 html[data-density="compact"] .sidebar { padding: 14px 8px 30px 12px; }
 html[data-density="compact"] .nav-section-btn { padding-top: 5px; padding-bottom: 5px; }
-html[data-density="compact"] .nav-sub-link, html[data-density="compact"] .nav-cluster-link { padding-top: 2px; padding-bottom: 2px; }
+html[data-density="compact"] .nav-sub-link { padding-top: 2px; padding-bottom: 2px; }
 html[data-density="compact"] .grp { margin-top: 22px; }
 html[data-density="compact"] .section-header + .grp { margin-top: var(--sp-3); }
 html[data-density="compact"] .grp-blurb { margin: 2px 0 8px; }
@@ -3215,7 +3015,6 @@ html[data-density="compact"] .detail-diagrams { margin: 10px 0 4px; }
 html[data-density="compact"] .detail .detail-body p, html[data-density="compact"] .detail .detail-body li,
 html[data-density="compact"] .detail .key-forms li, html[data-density="compact"] .detail .detail-summary { line-height: 1.55; }
 html[data-density="compact"] .hp-panel { padding: 10px 12px; }
-html[data-density="compact"] .ix-topic { padding: var(--sp-1) 0; }
 html[data-density="compact"] .settings-page { gap: 10px; }
 html[data-density="compact"] .set-row { padding: var(--sp-2) 0; }
 
@@ -3313,8 +3112,6 @@ html[data-text="large"] .try-block .try-sub, html[data-text="large"] .detail-bod
 .info-label { margin-bottom: 6px; font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
 .info-modal .modal-head h3 { color: var(--text); }
 
-/* Front page: after the chain, every subject of every space as plain links in four columns. */
-
 /* A long subject page holds two hundred cards and some fifty thousand elements of typeset math.
    Cards off screen are skipped for layout and paint until they come near the screen; each
    keeps the height it last had, so the scrollbar does not jump. Scripts that measure a card
@@ -3327,7 +3124,7 @@ html[data-text="large"] .try-block .try-sub, html[data-text="large"] .detail-bod
 html[data-density="spacious"] .content { padding: 24px 34px 140px; }
 html[data-density="spacious"] .sidebar { padding: 26px 12px 48px 20px; }
 html[data-density="spacious"] .nav-section-btn { padding-top: var(--sp-3); padding-bottom: var(--sp-3); }
-html[data-density="spacious"] .nav-sub-link, html[data-density="spacious"] .nav-cluster-link { padding-top: 6px; padding-bottom: 6px; }
+html[data-density="spacious"] .nav-sub-link { padding-top: 6px; padding-bottom: 6px; }
 html[data-density="spacious"] .cards { gap: 22px; }
 html[data-density="spacious"] .card { padding: 22px 24px 18px; }
 html[data-density="spacious"] .cards > .card .formula-display { margin: 12px 0 14px; padding: 14px 16px; }
@@ -3465,7 +3262,6 @@ html[data-text="larger"] .related h4,
 html[data-text="larger"] .connected h4,
 html[data-text="larger"] .practice h4,
 html[data-text="larger"] .prob-chain h4,
-html[data-text="larger"] .prob-think h4,
 html[data-text="larger"] .interactive h4 { font-size: 19px; }
 html[data-text="larger"] .card .card-name { font-size: 20.5px; }
 html[data-text="larger"] .card-desc { font-size: 19px; }
@@ -3503,7 +3299,7 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
   .lead-title,                                 /* Overview */
   .nav-section-btn,                            /* sidebar */
   .card-name, .grp-title, .sh-ask, .info-ask, .st-head,
-  .detail h4, .detail-body h4, .prob-chain h4, .prob-think h4,
+  .detail h4, .detail-body h4, .prob-chain h4,
   .interactive h4, .detail h3, h1, h2, h3, .ts-name,   /* headers */
   .pf-row .pf-k,        /* contest profile labels */
   .problem-q strong,                           /* Example 1. */
@@ -3518,10 +3314,6 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
 :root[data-theme="dark"] .related-item { color: var(--text-head); }
 :root[data-theme="dark"] :is(.hp-btn-soft, .rand-btns button[aria-checked="true"], .concept-modes button[aria-selected="true"]) { color: #d3dae9; }
 :root[data-theme="dark"] .formula-display, :root[data-theme="dark"] .formula-display .katex { color: #cdd5e8; }
-
-/* Front page buttons: the same softer shade. Dark only. */
-:root[data-theme="dark"] .hub :is(button, .hp-btn) { color: #d3dae9; }
-:root[data-theme] .hub .hp-btn:not(.hp-btn-soft) { color: var(--btn-on); }
 
 /* Dark mode, popups, tabs and problem text (from screenshots of the Filters and Browse by Tag
    windows, the year tabs, and a problem statement). Dark only. */
@@ -3736,7 +3528,7 @@ body.is-landing .content { padding: 0 0 50px; }
 /* The book view starts right under the top bar in every density (the density rules set the
    content padding with more weight, which once left a gap above the rail and the bars). */
 html .content:has(> .bk-view), html[data-density] .content:has(> .bk-view) { padding-top: 0; }
-.bk-view, .bk-contents { --bk-ink: var(--bk-b); --bk-soft: color-mix(in srgb, var(--bk-a) 16%, transparent); }
+.bk-view { --bk-ink: var(--bk-b); --bk-soft: color-mix(in srgb, var(--bk-a) 16%, transparent); }
 .bk-view {
   --bk-rail-w: 40px; --bk-text-w: 1080px;
   /* The book view spans the whole content width (its .learn-page class would cap it at 1180px,
@@ -3750,7 +3542,7 @@ html .content:has(> .bk-view), html[data-density] .content:has(> .bk-view) { pad
 .bk-view > .bk-body { grid-column: 2; }
 [data-book-rail="hide"] .bk-view { grid-template-columns: minmax(0, 1fr) minmax(0, var(--bk-text-w)) minmax(0, 1fr); column-gap: 0; }
 [data-book-rail="hide"] .bk-view > .bk-rail { display: none; }
-:root[data-theme="dark"] :is(.bk-view, .bk-contents) { --bk-soft: color-mix(in srgb, var(--bk-a) 22%, transparent); }
+:root[data-theme="dark"] .bk-view { --bk-soft: color-mix(in srgb, var(--bk-a) 22%, transparent); }
 /* The rail starts at the top like the header, and stays beside the page as it scrolls (the owner
    asked for the sidebar not to scroll away); it is a side rail, not a header. */
 /* A compact rail (owner, 2026-12-13): with seventeen or more chapters the old 36px tabs ran far
@@ -3809,34 +3601,19 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .ch-open-k { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bk-ink); }
 .ch-open-t { font-size: 28px; font-weight: 800; line-height: 1.15; color: var(--text); }
 @media (max-width: 600px) { .ch-open-n { font-size: 54px; } .ch-open-t { font-size: 22px; } }
-/* The Summary's Problem Solving Strategies: one soft panel in the book's tint. */
-.lp-strategies { margin: 22px 0 8px; padding: 14px 18px 8px; border: 1px solid var(--border); border-radius: 12px; background: var(--bk-soft, var(--bg-card)); }
-.lp-strategies .lp-h3 { margin-top: 0; }
-.lp-strategies ul { margin: 0 0 6px; padding-left: 20px; }
-.lp-strategies li { margin: 0 0 var(--sp-2); line-height: 1.6; }
 .bk-view .learn-h { color: var(--text); }
-.bk-view .learn-h .lb-code, .bk-view .lb-code, .bk-view .lc-n { color: var(--bk-ink); }
-.bk-view .lc-check { border-left-color: var(--bk-ink); }
+.bk-view .learn-h .lb-code, .bk-view .lb-code { color: var(--bk-ink); }
 .bk-view .lb-lessons li > a .lb-title { color: var(--bk-ink); }
 /* Problems keep their first look (owner, 2026-10-31): a rounded card, the number and reference,
    the statement, the box, and Show Solution under it. */
 .lp-prob { margin: 0 0 18px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); }
 .lp-prob-head { font-weight: 700; margin-bottom: var(--sp-2); font-size: calc(16px * var(--tx)); }
 .lp-prob-n { color: var(--bk-ink, var(--c-learn)); margin-right: var(--sp-1); }
-.lp-prob-sep { color: var(--text-faint); margin-right: var(--sp-1); }
 .lp-prob-head a { color: var(--text); }
 .lp-prob-head a:hover { color: var(--bk-ink, var(--c-learn)); }
 .lp-prob .prob-st { margin: 0 0 10px; }
 /* The statement is plain text in the card, not a box inside it (owner, 2026-10-31). */
 .lp-prob .prob-statement { background: none; border: none; padding: 0; border-radius: 0; }
-/* The work box and Show Solution side by side; the box starts two lines tall, grows with its
-   text, and has no resize handle. */
-.lp-work { display: flex; align-items: flex-start; gap: 10px; margin-top: 10px; }
-.lp-work .lp-notes { flex: 1 1 auto; margin: 0; resize: none; overflow: hidden; min-height: 0; }
-.lp-work .lp-show { flex: 0 0 auto; padding-inline: var(--sp-4); }
-@media (max-width: 600px) { .lp-work { flex-direction: column; align-items: stretch; } .lp-work .lp-show { align-self: flex-end; } }
-.lp-notes:focus { border-color: var(--bk-ink, var(--c-learn)); }
-.lp-show { cursor: pointer; background: var(--c-learn); }
 .lp-sol { margin: var(--sp-3) 0 0; }
 .bk-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: var(--sp-3); margin: 36px 0 0; padding-top: 14px; border-top: 1px solid var(--border); }
 .bk-foot-link, .bk-foot-top { display: inline-flex; align-items: baseline; gap: 6px; min-width: 0; max-width: 100%; padding: 6px 10px; border-radius: 8px;
@@ -3867,18 +3644,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
    name the book and chapter, so the page's own eyebrow line is dropped. */
 .bk-view .book-eyebrow { display: none; }
 
-/* The book's own page (owner, 2026-10-31): no rail and no header, the cover and a few lines,
-   then the table of contents: each chapter a heading over its lessons, divided by hairlines. */
-.bk-contents { max-width: 980px; }
-.bk-contents .bk-hero { margin-top: var(--sp-2); }
-.bk-contents .learn-h { color: var(--text); }
-.bk-contents .lb-code { color: var(--bk-ink); }
-.bk-contents .lb-lessons li > a .lb-title { color: var(--bk-ink); }
-/* The Start button and Show Solution take the book's own colour, solid and muted (mostly the
-   cover's lighter shade, so the contrast with the page stays soft): no gradients on buttons
-   (owner, 2026-10-31; the covers are the one exception). */
-.learn-page.bk-contents a.bk-start, :root[data-theme] .learn-page.bk-contents a.bk-start,
-:root[data-theme] .lesson-page.bk-view .lp-main .lp-show { background: color-mix(in srgb, var(--bk-a) var(--bk-button-mix, 72%), var(--bk-b)); color: #fff; }
 .bk-toc-h { margin: 30px 0 4px; font-size: calc(13px * var(--tx)); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); }
 .bk-toc { list-style: none; margin: 0; padding: 0; }
 .bk-toc-ch { padding: 14px 0 6px; border-top: 1px solid var(--border); }
@@ -3887,11 +3652,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .bk-toc-chh .lb-code { font-size: var(--fs-xl); min-width: 2.2em; }
 .bk-toc-t { font-size: calc(18px * var(--tx)); font-weight: 750; }
 .bk-toc-chh:hover .bk-toc-t { color: var(--bk-ink); }
-/* The first entry of the contents: a heading over Contents and How to Use This Book. */
-.bk-toc-intro .bk-toc-chh:hover .bk-toc-t { color: inherit; text-decoration: none; }
-.bk-toc-intro .lb-lessons { padding-left: calc(2.2em + 10px); }
-.bk-toc-intro .lb-lesson.is-current .lb-title { font-weight: 650; }
-.bk-howto { max-width: 760px; }
 .bk-toc-meta { margin-left: auto; display: inline-flex; align-items: baseline; gap: 10px; }
 .bk-toc .lb-lessons { margin: 6px 0 4px; padding-left: calc(2.2em + 10px); }
 .bk-toc .lb-lessons li { padding: 3px 0; font-size: var(--fs-md); }
@@ -3908,23 +3668,12 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .lp-body .body-sub { margin: 22px 0 8px; font-size: calc(19px * var(--tx)); font-weight: 750; letter-spacing: -0.01em; color: var(--text); text-transform: none; }
 .lp-body > .body-sub:first-child, .lp-body > :first-child .body-sub:first-child { margin-top: var(--sp-1); }
 @media (max-width: 600px) { .lp-body p, .lp-body .detail-list li { font-size: calc(15.5px * var(--tx)); } }
-.lesson-page .lc-q { font-size: var(--fs-body); }
 
-/* A lesson's own problems, each in its own card like the contest problems, with "Jump to
-   solution"; then the solutions, plain and divided by hairlines, each with "Back to problem"
-   (owner, 2026-10-31). */
-/* A hairline across the card under the label and "Jump to solution" (owner, 2026-10-31). */
-/* A solution: the problem's card again, then "Solution for Problem ...:" and the worked solution. */
-.lx-q, .lx-s { font-size: calc(15.5px * var(--tx)); line-height: 1.75; color: var(--text); }
-
-/* A lesson's card rows are plain links (owner, 2026-10-31), and its Related cards a short list. */
 /* Study links follow the typography of the app's cross-references. */
 .study-links, .card-resources .resource-list, .chain-study-links { font-size: calc(14.5px * var(--tx)); line-height: 1.6; }
 .study-links, .card-resources .resource-list { overflow-wrap: anywhere; }
 .lesson-practice .resource-list, .topic-lessons .resource-list { font-size: calc(14.5px * var(--tx)); overflow-wrap: anywhere; }
 .study-link-sep { margin: 0 2px; color: var(--text-faint); }
-.lp-related { margin: 0; padding-left: 20px; }
-.lp-related li { margin: 0 0 var(--sp-2); font-size: calc(15.5px * var(--tx)); line-height: 1.7; color: var(--text); }
 
 /* ---------- The book view on a phone (owner, 2026-10-31) ----------
    No rail and no title bars: a line naming the book and the place in it, then a row with the
@@ -3972,11 +3721,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
   .search-wrap { min-width: 56px; }
   #search-input { padding-left: 10px; padding-right: var(--sp-2); }
 }
-
-/* A book's parts (Foundations, Core topics, Advanced topics, Toward the AIME): a plain heading in
-   the contents, no box (owner, 2026-10-31: no boxes inside boxes). */
-.bk-toc-part { list-style: none; margin: 22px 0 2px; }
-.bk-toc-part h4 { margin: 0; font-size: calc(12px * var(--tx)); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bk-ink, var(--text-dim)); }
 
 /* Practice sessions use two panels, with unboxed statements and review content. */
 .practice-session-top, .practice-session-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap; }
@@ -4216,11 +3960,10 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
    strong colour, which reads dim on the navy page; it is now that colour lightened with a
    little of the body white, staying saturated. Lesson prose drops one step from white, like a card's page. The contest
    profile's pie, bars and line are dimmed slightly, keeping their saturation. Dark only. */
-:root[data-theme="dark"] :is(.bk-view, .bk-contents) {
+:root[data-theme="dark"] .bk-view {
   --bk-ink: color-mix(in srgb, var(--bk-a) 68%, #e8ecf6);
 }
 :root[data-theme="dark"] .bk-view .lp-main :is(p, li, .katex) { color: #c9d1e4; }
-:root[data-theme="dark"] .bk-view .lp-main .lp-cards-label { color: var(--text-dim); }
 /* Not the contents page's button and chapter titles, which keep their own colors. */
 :root[data-theme="dark"] .bk-view .lp-main :is(a:where(:not(.bk-start, .bk-toc-chh, .cp-src a)), a .katex) { color: var(--accent); }
 :root[data-theme="dark"] .bk-view .lp-main .card-link:is(:hover, :focus-visible), :root[data-theme="dark"] .bk-view .lp-main .card-link:is(:hover, :focus-visible) .katex { color: var(--link-hover); }
@@ -4454,7 +4197,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 /* Full-row controls keep their ring inside their own bounds, so dense rows neither overlap
    their neighbours nor clip at a panel edge. Ordinary buttons and inline links retain breathing room. */
 :root :is([role="button"], .rc-chips .rc-row, .rc-list .rc-row, .hm-book, .hm-space, .pg-row, .pl-item,
-  .bk-tab, .set-find-opt, .list-add-row, .nav-section-btn, .nav-group-btn, .nav-sub-link, .nav-cluster-link, .toc-link):focus-visible {
+  .bk-tab, .set-find-opt, .list-add-row, .nav-section-btn, .nav-sub-link, .toc-link):focus-visible {
   outline-offset: -3px !important;
 }
 /* Text entry uses its border (or the editor's inset underline), rather than a second ring. */
@@ -4500,7 +4243,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .nsh-info .ui-icon { width: 16px; height: 16px; }
 
 /* Shared SVG UI symbols: text/KaTeX mathematics keeps its own typography. */
-:root { --ui-triangle-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m7.5 5 9 7-9 7Z'/%3E%3C/svg%3E"); --ui-return-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 3v10h15m-6-6 6 6-6 6' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+:root { --ui-triangle-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m7.5 5 9 7-9 7Z'/%3E%3C/svg%3E"); }
 .ui-icon { display: inline-block; width: 1em; height: 1em; flex: none; vertical-align: -0.125em; pointer-events: none; }
 .nav-toggle .ui-icon { display: block; width: 20px; height: 20px; }
 .star-btn .ui-icon { display: block; width: 18px; height: 18px; }
@@ -5009,13 +4752,13 @@ input:is([type="checkbox"], [type="radio"], [type="range"]) { accent-color: var(
 .app-confirm:has(.app-dialog-x) h3 { padding-right: 28px; }
 /* Text fields: one corner size and one fill. Their text size follows their role (the search bar
    and answer boxes are larger on purpose), and the focus border follows the area as every hover does. */
-:is(#search-input, #sort-select, .list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .mk-input, .set-find-input,
+:is(#search-input, .list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .set-find-input,
   .ct-yb-select, .ge-rename, .ge-note-input, .ge-find-input, .lm-new input, .lists-new input, .study-filter, .cp-input,
   #practice-answer, .adv-tag-search) { border-radius: var(--field-radius); }
-:is(#sort-select, .list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .mk-input, .set-find-input, .ct-yb-select,
+:is(.list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .set-find-input, .ct-yb-select,
   .ge-find-input, .lm-new input, .lists-new input, .study-filter, #practice-answer, .adv-tag-search) { background: var(--bg-card); }
 /* Small menus and popovers under a box or button: one border, corner and inner spacing. */
-:is(.listmenu, .cmd-suggest, .space-ref-menu, .set-find-list, .mk-pop) { border: 1px solid var(--border); border-radius: var(--menu-radius); padding: 6px; }
+:is(.listmenu, .cmd-suggest, .space-ref-menu, .set-find-list) { border: 1px solid var(--border); border-radius: var(--menu-radius); padding: 6px; }
 .card-preview { border-radius: var(--menu-radius); }
 /* App hover labels: a control's title shows in the app's own label (the textbook rail's look). */
 .app-tip { position: fixed; z-index: 1000; max-width: 320px; padding: 6px 11px; border: 1px solid var(--border-light); border-radius: 8px;

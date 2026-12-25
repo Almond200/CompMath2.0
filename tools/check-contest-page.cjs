@@ -50,7 +50,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
   assert.equal(stats[5][0],ord(e.rank));assert.match(stats[5][1],new RegExp('^hardest of all '+e.papers+' '));
   // Tiles: a number and a rating, nothing else.
   assert.deepEqual(await g.locator('.pp-tiles .br-row').allInnerTexts().then(x=>x.map(t=>t.replace(/\s+/g,' '))),e.elos.map((r,i)=>`Problem ${i+1} ${r}`));
-  assert.equal(await g.locator('.ptype-chip, .ptype-row, .prob-strategy, .prob-card').count(),0,'no chips or solution text');
+  assert.equal(await g.locator('.ptype-chip, .ptype-row, .prob-card').count(),0,'no chips or solution text');
   // The chart: a bar per problem, opening it, with the usual rating marked.
   assert.equal(await g.locator('a.pq-bar').count(),e.n);assert.equal(await g.locator('.pq-col b').count(),e.n);
   assert.match(await g.locator('a.pq-bar').nth(2).getAttribute('href'),/^#\/problem\/[\w-]+-3$/);

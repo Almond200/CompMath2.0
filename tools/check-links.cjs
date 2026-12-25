@@ -9,7 +9,7 @@ const PAGES = ['#/', '#/formulas/geometry', '#/methods', '#/f/pythagorean-theore
   '#/special/statistics', '#/special/allpages', '#/special/newcards', '#/special/whatlinkshere/pythagorean-theorem',
   '#/search/angle%20bisector', '#/settings/credits', '#/no-such-page'];
 // A card's name in running text only changes color; the logo and a book's small cover are pictures.
-const PLAIN = '.card-link, .lp-ref', PICTURES = '.brand, .bk-bars-cover';
+const PLAIN = '.card-link', PICTURES = '.brand, .bk-bars-cover';
 // Buttons that look like links.
 const TEXT_BUTTONS = '.toc-tool, .pt-act, .strategy-reset, .bk-reset, .adv-link, .ge-link, .ge-inline, .cp-hint-btn, .letter-jump button';
 

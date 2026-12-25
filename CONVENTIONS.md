@@ -301,7 +301,7 @@ card's full Title Case name, which rarely fits a sentence.
 - **Never put `$...$` inside a link's display text.** `linkifyCards` (`js/app.js`) splits the prose on
   `$...$` *before* it matches `[[...]]`, so a link whose label contains math is torn across two parts,
   the pattern never matches, and the raw `[[id|...]]` is printed to the reader. It fails silently: the
-  validator passes, and `.card-link-broken` does not fire because no link was ever produced. Write
+  validator passes, and no red link (`.red-link`) shows because no link was ever produced. Write
   `[[trig-area|the sine area formula]] $\tfrac12ab\sin C$`, never `[[trig-area|$\tfrac12ab\sin C$]]`.
   Three occurrences existed when this was found; a corpus check is one grep for `\[\[[^\]]*\$`.
 - **No `*italics*` either.** Same reason as bold: markdown emphasis is not processed, so it reaches the
@@ -622,7 +622,7 @@ The search index is rebuilt once at the end of a step that changed cards, not af
   keywords narrowed because it out-ranked the general card it specialises.
   Adding a card jostles neighbouring queries by a rank or two; what must not move is the top-1 count.
 - On the rendered page: correct breadcrumb, the write-up headings required for its kind, the example block, 0
-  `.katex-error`, 0 `.card-link-broken`, and no literal `**`.
+  `.katex-error`, 0 `.red-link`, and no literal `**`.
 
 ---
 
@@ -937,7 +937,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 - **Links** (owner, 2026-12-25; the shared rules are at the top of `css/styles.css`, and `tools/check-links.cjs` hovers one link of every kind on the main pages). *On hover and on keyboard focus:*
   - A **text link** underlines, 3px under the text. It needs no rule: every link does it by default, and a button that looks like a link joins the list beside that rule. A link that also holds a number, a count or a note underlines only its name.
   - A link that is a **box** (tile, row, button, chip, number, chart bar, navigation entry) never underlines. Its own rule says `text-decoration: none`, and its background or border changes.
-  - *Exception:* a **card's name in running text** (`.card-link`) and a lesson reference like it (`.lp-ref`) get no line, so a paragraph with several still reads as prose. Their color moves toward the text's (`--link-hover`).
+  - *Exception:* a **card's name in running text** (`.card-link`) gets no line, so a paragraph with several still reads as prose. Its color moves toward the text's (`--link-hover`).
   - *Exception:* a **picture** that is a link (the Σ in the top bar, a book's cover over its pages) does nothing on hover.
   - *Color at rest:* **blue** in sentences, for actions and for anything not listed here; the **text color** for names in lists, tables and headings (All cards, topics, contest and problem names); **gray** for small side links (a problem's source, the foot of a problem page's contest box, the links under home's Your library); the **section's or book's color** for lesson and chapter titles in a contents list and home's See all, Formulas, Methods and Patterns. Links that are not blue take the color of their place, or blue, on hover.
 - **Small action buttons** (the new-list +, Show / Hide) are solid tints that only brighten slightly on hover.
