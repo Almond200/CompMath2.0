@@ -601,6 +601,6 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(await routes.count(),2);
  assert.match(await routes.nth(1).locator('.chain-strategy').innerText(),/^Alternatively/);
  assert.equal(await routes.nth(0).locator('a[href="#/f/small-cases-pattern"]').count(),0);
- assert.equal(await routes.nth(1).locator('a[href="#/f/small-cases-pattern"]').innerText(),'Engineer’s Induction');
+ assert.equal(await routes.nth(1).locator('a[href="#/f/small-cases-pattern"]').innerText(),"Engineer's Induction");
  assert.equal(await p.locator('.katex-error').count(),0);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.deepEqual(errors,[]);console.log(theme,width,'clear/persistence/invalid input, cancel/Escape, partial confirmation, one-click complete/voided, locked review, timeout and route cleanup: passed');await p.close();
 }await b.close()})().catch(e=>{console.error(e);process.exit(1)});
