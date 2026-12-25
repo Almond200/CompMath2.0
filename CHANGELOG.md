@@ -1,5 +1,11 @@
 # Changelog
 
+**Code clean-up, part 4: notes that pointed to the wrong place (Claude, 2026-12-25; owner's request).**
+
+- The notes for agents (CLAUDE, CONVENTIONS, CONTRIBUTING) and a few comments sent readers to files that the split of `js/app.js` had emptied, to line numbers that had moved, or to names and tests that are gone. They name the right place now, without line numbers.
+- GitHub now runs three small tests that nothing ran: `tests/tree-audit.cjs`, `tests/tree-risk-audit.cjs` and `tests/statement-context.py`.
+- Two hidden Finder files (`.DS_Store`) are out of the repository.
+
 **Code clean-up, part 3: functions and values nothing uses (Claude, 2026-12-25; owner's request).**
 
 - 32 functions and values in eight files of `js/` that nothing called or read are gone, among them two ways of ordering problems from before every problem had a rating. So are the styles that only they used, such as the old contest badges on cards.

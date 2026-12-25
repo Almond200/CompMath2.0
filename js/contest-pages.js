@@ -911,8 +911,8 @@ window.AppContestPages = function (app) {
   // problem works". The solutions are stored one file per year under js/data/problems/solutions/
   // and loaded when a problem page opens, like the statements. A file may also register figures
   // as MATH_BODY_DIAGRAMS["sol:<slug>"], placed in the text with the {{figure:name}} marker the
-  // write-ups use. SOLUTION_YEARS lists the files that exist (tools/check-solutions.py keeps it
-  // in step), so a year with none makes no request.
+  // write-ups use. SOLUTION_YEARS lists the files that exist, so a year with none makes no
+  // request. Full written solutions are deferred (CONVENTIONS, 2026-10-16), so it is empty.
   const SOLUTION_YEARS = new Set([]);
   const SOLUTIONS_V = 1;
   const solutionLoads = {};

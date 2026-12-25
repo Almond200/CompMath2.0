@@ -416,18 +416,18 @@ and should only happen where a figure is actually wrong.
 The honest finding is the opposite of the obvious guess: **stay in SVG and put the 3D in the
 coordinates.** Projecting real $(x,y,z)$ points down to 2D gives genuine three dimensions, and it
 keeps every existing pass working. A rotatable figure is reachable too, since `mountGeo`
-(`js/geo-interactive.js:79`) already maps pointer events through `getScreenCTM().inverse()`, so a
+(`js/geo-interactive.js`) already maps pointer events through `getScreenCTM().inverse()`, so a
 drag could set azimuth and elevation instead of moving a point.
 
 **What exists now.** No projection maths, no `<canvas>`, no WebGL, no CSS 3D anywhere in the app.
 All 19 Solid Geometry cards fake depth by hand, and four of them independently open-code the *same*
 oblique box shift with *different* tuned constants — `dx,dy` of `70,50`, `65,45`, `60,45`, `64,48`
-at `js/data/diagrams/geometry-diagrams.js:976`, `:1339`, `:2118`, `:1429`. Tetrahedra are four
+in `js/data/diagrams/geometry-diagrams.js`. Tetrahedra are four
 literal screen points; round solids use a squashed ellipse; `regular-octahedron` says
 `// Schematic projection:` outright. A shared projector would unify all of that.
 
 **There is working prior art, used once and never generalised** —
-`js/data/diagrams/geometry-diagrams.js:3431`, inside `plane-intercept-form`:
+`js/data/diagrams/geometry-diagrams.js`, inside `plane-intercept-form`:
 
 ```js
 const ex = [-0.62, 0.36], ey = [1, 0.17], ez = [0, -1];
@@ -439,15 +439,15 @@ const P = (u, v, w) => [O[0] + ex[0]*u + ey[0]*v + ez[0]*w, O[1] + ex[1]*u + ey[
 occluded edges come out dashed the way the hand-drawn boxes already do.
 
 **Why not canvas, CSS 3D or WebGL.** `MATH_DIAGRAMS` entries are inert HTML strings inserted by
-`innerHTML` in three places (`js/app.js:1933`, `:2387`, `:2512`) with **no mount hook**, and the
+`innerHTML` in three places (`js/app.js`) with **no mount hook**, and the
 same string can be live in two places at once (card face plus hover preview). So any non-SVG
 surface needs a new mount contract, device-pixel-ratio handling, and a theme-redraw hook — the
-theme toggle (`js/app.js:3416`) re-renders nothing today, because SVG recolours for free from CSS
+theme toggle (`js/app.js`) re-renders nothing today, because SVG recolours for free from CSS
 variables. On top of that, all three lose the same four working features:
 
 - **copy-asy silently no-ops.** The button still appears, since `hasDiagram` only checks that a
-  `MATH_DIAGRAMS` entry exists (`js/app.js:2484`), but the handler finds zero `svg` elements
-  (`js/app.js:3571`) and neither copies nor reports a failure.
+  `MATH_DIAGRAMS` entry exists (`js/app.js`), but the handler finds zero `svg` elements
+  (`js/app.js`) and neither copies nor reports a failure.
 - **Label de-collision stops running** — `tidyDiagrams` selects `".diagram svg"` (`js/card-face.js`).
 - **Dead-height trimming stops** — `cropDiagramHeight` rewrites a viewBox (`js/card-face.js`).
 - **The out-of-viewBox check has no analogue**, and that check is the acceptance test the diagram
@@ -525,7 +525,7 @@ undefined count and warned about a healthy index.
 
 The Formulas / Additional Tools split (since 2026-09-27 shown as three books, Formulas, Methods and
 Patterns, with the tools section split by subject in the sidebar only) is decided by the **section's** `group` field
-(`js/app.js:242`), not by a card's `type`. A card's `type` only paints its badge, so a
+(`js/app.js`), not by a card's `type`. A card's `type` only paints its badge, so a
 `type: "method"` card left in a subject file would render inside Formulas wearing a METHOD
 badge and nothing in code would stop it. The invariant is therefore worth checking by hand after
 any move: no `type:` field may appear in the four subject files at all.
@@ -599,7 +599,7 @@ $n = cx + dy$ and the area factor $|ad - bc|$) and `polar-coordinates` (Geometry
 
 ## Writing a cross-link
 
-`linkifyCards` (`js/app.js:2324`) renders `[[id|label]]` with **`label` verbatim**. The visible
+`linkifyCards` (`js/app.js`) renders `[[id|label]]` with **`label` verbatim**. The visible
 text therefore has nothing to do with the target's name, and never did. Two hard constraints:
 
 - **A label may not contain maths.** The function splits on `$…$` *before* matching `[[…]]`, so
@@ -829,10 +829,9 @@ later pass can act on it without re-deriving anything.
 
 | Mechanism | Where | Failure mode |
 |---|---|---|
-| `ALSO_LISTED_IN` | `js/app.js` ~809 | Hardcodes the literal string `"Trigonometric Identities"` and the section id `"algebra"`. `find(x => x.title === title)` then `if (!sub) return;` — renaming that subsection **silently drops five mirrored cards** with no warning. The single most fragile string in the file. |
-| `TOPIC_RULES` | `js/app.js` ~882 | `sub.title` is concatenated into the haystack the topic regexes run against, so subsection titles *create* topic chips. Renaming changes which cards a topic's tag page (`#/tag/...`) lists. Roughly 30 topic assignments exist only because of a title. |
-| `ctxWords` | `js/app.js` ~849 | Section and subsection titles are an indexed search field. Renaming moves keyword-search rankings. |
-| `sectionFilters` | `js/app.js` ~1302 | Keyed by **section id** in `localStorage`. Renaming a section id silently resets saved filters for existing readers. |
+| `ALSO_LISTED_IN` | `js/app.js` | Hardcodes the literal string `"Trigonometric Identities"` and the section id `"algebra"`. `find(x => x.title === title)` then `if (!sub) return;` — renaming that subsection **silently drops five mirrored cards** with no warning. The single most fragile string in the file. |
+| `TOPIC_RULES` | `js/app.js` | `sub.title` is concatenated into the haystack the topic regexes run against, so subsection titles *create* topic chips. Renaming changes which cards a topic's tag page (`#/tag/...`) lists. Roughly 30 topic assignments exist only because of a title. |
+| `ctxWords` | `js/app.js` | Section and subsection titles are an indexed search field. Renaming moves keyword-search rankings. |
 | Addresses | `sectionHash` / `getRoute` in `js/app.js` | A formula section's id, and the slug of every subject, topic, method group and pattern family title, is part of its address (`#/formulas/geometry/circles`). Renaming one breaks bookmarks to it; the subject page itself still opens. |
 
 Subsection *order* is safe: anchors are positional but regenerated every render, and no route
@@ -1015,7 +1014,7 @@ review and are worth keeping:
   late-typeset math does not flash invisible.
 - **Punctuation stays with its math.** `bindMathPunctuation` wraps short inline math and the
   comma, period or bracket touching it in one unbreakable span, so ", so" never wraps alone.
-- **Split cards share practice problems** (`SPLIT_TWINS`: LTE, PIE, homothety, symmetric
+- **Split cards share practice problems** (`splitCards` in `tools/build-problem-catalog.cjs`: LTE, PIE, homothety, symmetric
   polynomials, inversion, Lagrange): a problem tagged on either half lists on both, and neither
   counts its twin as a statistical neighbour.
 - **Hand-picked and statistical lists are labelled apart.** "Related formulas / methods /

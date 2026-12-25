@@ -2,8 +2,8 @@
 """Assert every id in built-in-lists.js resolves to a real card.
 
 This exists because both failure paths in js/app.js are silent:
-  - app.js ~1123 drops unknown ids, and DELETES a whole list from the UI if all of them fail
-  - app.js ~1090 rewrites the user's localStorage, permanently discarding ids that fail to resolve
+  - app.js drops unknown ids, and DELETES a whole list from the UI if all of them fail
+  - app.js rewrites the user's localStorage, permanently discarding ids that fail to resolve
 So a typo costs a list, or a reader's saved collection, with nothing printed anywhere.
 """
 import io, re, glob, sys, json

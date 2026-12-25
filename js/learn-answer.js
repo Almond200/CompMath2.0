@@ -2,7 +2,7 @@
 // expression such as 3/4, 2sqrt(3), 7pi/2, -5 or a comma list such as 4, 9. It is read into a
 // small tree, which gives its value (answers are compared by value) and its typeset form (the
 // box shows the answer typeset as it is built, so the student never types LaTeX).
-// The browser reads window.LearnAnswer; tools/check-learn.js loads the same file in Node.
+// The browser reads window.LearnAnswer; tools/curriculum/check-chapters.cjs loads the same file in Node.
 (function (root) {
   "use strict";
   // What a student might reasonably type is first brought to the plain grammar: sqrt(2), sqrt 2,

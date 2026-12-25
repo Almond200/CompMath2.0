@@ -8,7 +8,7 @@ Run from the repository root; downloads and caches go to `$KEYS_WORK` (default `
 
 ```bash
 mkdir -p /tmp/answer-keys-work/{cemc,umd,utah,col,ukmt}
-node tools/answer-keys/urls.cjs > /tmp/answer-keys-work/urls.json   # the file lists from js/app.js
+node tools/answer-keys/urls.cjs > /tmp/answer-keys-work/urls.json   # the file lists from js/contest-sources.js
 python3 tools/answer-keys/cemc.py      # Pascal, Cayley, Fermat: "Answer: (X)", 25 per paper or the paper is reported
 python3 tools/answer-keys/umd.py       # downloads the UMD solutions; umd2.py parses them
 python3 tools/answer-keys/umd2.py      # "the answer is x"; a value alone is matched to the statement's choices

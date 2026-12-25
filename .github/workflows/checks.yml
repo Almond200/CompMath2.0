@@ -33,6 +33,10 @@ jobs:
           for t in answer-keys short-answer-keys practice-sessions tab-sync mock-contests problem-difficulty card-text search-index textbook-search; do
             echo "== $t"; node tests/$t.cjs
           done
+          for t in tree-audit tree-risk-audit; do   # the reports on the topic tree's tags
+            echo "== $t"; node tests/$t.cjs
+          done
+          echo "== statement-context"; python3 tests/statement-context.py   # importing statements that share a premise
   arena-browser:
     runs-on: ubuntu-latest
     timeout-minutes: 30
