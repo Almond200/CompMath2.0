@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiz — experimental</title>
+<title>Quiz (experimental)</title>
 <link rel="stylesheet" href="../vendor/katex/katex.min.css?v=1">
 <style>
   /* The full diagram palette has to be redeclared here: MATH_DIAGRAMS SVG strings carry
@@ -129,14 +129,14 @@
 <script src="../js/data/number-theory.js?v=216"></script>
 <script src="../js/data/counting.js?v=223"></script>
 <script src="../js/data/patterns.js?v=368"></script>
-<script src="../js/data/details/geometry-details.js?v=429"></script>
+<script src="../js/data/details/geometry-details.js?v=430"></script>
 <script src="../js/data/details/algebra-details.js?v=313"></script>
 <script src="../js/data/details/number-theory-details.js?v=320"></script>
 <script src="../js/data/details/counting-details.js?v=285"></script>
 <script src="../js/data/details/proof-details.js?v=10"></script>
 <script src="../js/data/built-in-lists.js?v=149"></script>
-<script src="../js/data/diagrams/geometry-diagrams.js?v=322"></script>
-<script src="../js/data/diagrams/general-diagrams.js?v=189"></script>
+<script src="../js/data/diagrams/geometry-diagrams.js?v=323"></script>
+<script src="../js/data/diagrams/general-diagrams.js?v=190"></script>
 <script src="../js/ui-icons.js?v=4"></script>
 <script src="lab-common.js?v=3"></script>
 <script src="../js/study-storage.js?v=6"></script>
@@ -221,7 +221,7 @@
     app.innerHTML =
       '<label class="f" for="src">List</label>' +
       '<select id="src">' + sources.map(function (s, i) {
-        return '<option value="' + i + '">' + esc(s.name) + " — " + s.ids.length + " cards</option>";
+        return '<option value="' + i + '">' + esc(s.name) + " (" + s.ids.length + " cards)</option>";
       }).join("") + "</select>" +
       '<label class="f" for="n">Questions</label>' +
       '<input type="number" id="n" min="4" max="40" value="10">' +
@@ -240,7 +240,7 @@
       '<div class="row"><button class="primary" id="go">Start</button>' +
       (msg ? '<span style="color:var(--text-faint);font-size:13px">' + esc(msg) + "</span>" : "") +
       "</div>" +
-      '<p class="note">Only cards whose statement is a real formula are asked — ' + pool.length +
+      '<p class="note">Only cards whose statement is a real formula are asked: ' + pool.length +
       " of " + cards.length + ". Methods and the prose-y cards sit this out, since " +
       "&ldquo;name this&rdquo; needs something to show.</p>";
     // Coming back from a round keeps its list and settings chosen.
@@ -404,7 +404,7 @@
     });
     var last = Q.i === Q.qs.length - 1;
     document.getElementById("after").innerHTML =
-      '<div class="after"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">' + (right ? "Correct: " : "Not this one. The answer is ") + "</span><b>" + esc(q.card.name) + "</b> — " + esc(q.card.sectionTitle) +
+      '<div class="after"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">' + (right ? "Correct: " : "Not this one. The answer is ") + "</span><b>" + esc(q.card.name) + "</b>, " + esc(q.card.sectionTitle) +
       " " + window.AppIcons.svg("chevron-right") + " " + esc(q.card.subsection) +
       ' &middot; <a href="../index.html#/f/' + q.card.id + '" target="_blank">open the card</a></div>' +
       '<div class="row"><button class="primary" id="next">' + (last ? "See score" : "Next") + "</button></div>";

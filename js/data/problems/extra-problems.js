@@ -24,7 +24,7 @@
   // ---------- Linear recurrences (absorbed from the merged method card) ----------
   add("linear-recurrence",
     { q: String.raw`Solve $a_n = 4a_{n-1} - 4a_{n-2}$ with $a_0 = 1$, $a_1 = 6$.`,
-      s: String.raw`The characteristic equation $x^2 - 4x + 4 = 0$ has the repeated root $x = 2$, so the general solution is $a_n = (A + Bn)2^n$. From $a_0 = A = 1$ and $a_1 = (1+B)\cdot 2 = 6$ we get $B = 2$, giving $a_n = (1 + 2n)2^n$. Check: $a_2 = 5\cdot4 = 20 = 4\cdot6 - 4\cdot1$ ✓ — the $n$ factor is what a repeated root always contributes.` },
+      s: String.raw`The characteristic equation $x^2 - 4x + 4 = 0$ has the repeated root $x = 2$, so the general solution is $a_n = (A + Bn)2^n$. From $a_0 = A = 1$ and $a_1 = (1+B)\cdot 2 = 6$ we get $B = 2$, giving $a_n = (1 + 2n)2^n$. Check: $a_2 = 5\cdot4 = 20 = 4\cdot6 - 4\cdot1$ ✓. The $n$ factor is what a repeated root always contributes.` },
     { q: String.raw`Solve the non-homogeneous recurrence $a_n = 3a_{n-1} + 2^n$ with $a_0 = 1$.`,
       s: String.raw`The homogeneous part gives $A\cdot3^n$. For the particular solution try $C\cdot2^n$: substituting gives $C2^n = 3C2^{n-1} + 2^n$, so $2C = 3C + 2$ and $C = -2$. Then $a_n = A3^n - 2^{n+1}$, and $a_0 = A - 2 = 1$ forces $A = 3$, so $a_n = 3^{n+1} - 2^{n+1}$. Check: $a_1 = 9 - 4 = 5 = 3\cdot1 + 2$ ✓.` });
 
@@ -51,7 +51,7 @@
   );
   add("constructive-counting",
     { q: String.raw`How many integers from $1$ to $9999$ have strictly increasing digits (left to right)?`,
-      s: String.raw`A strictly increasing number is determined by which digits it uses — any nonempty subset of $\{1,\dots,9\}$ (a $0$ could only lead, which is disallowed) written in order. With lengths $1$–$4$: $\binom91+\binom92+\binom93+\binom94=9+36+84+126=\mathbf{255}$.` },
+      s: String.raw`A strictly increasing number is determined by which digits it uses, and that is any nonempty subset of $\{1,\dots,9\}$ (a $0$ could only lead, which is disallowed) written in order. With lengths $1$–$4$: $\binom91+\binom92+\binom93+\binom94=9+36+84+126=\mathbf{255}$.` },
     { q: String.raw`How many integers from $1$ to $999$ contain no digit $7$?`,
       s: String.raw`View each as a 3-digit string (leading zeros allowed) over the $9$ digits $\{0,\dots,9\}\setminus\{7\}$: $9^3 = 729$ strings, minus $000$, gives $\mathbf{728}$.` }
   );
@@ -77,7 +77,7 @@
   );
   add("smoothing-method",
     { q: String.raw`For nonnegative reals with $a+b+c=10$, find the maximum and minimum of $ab+bc+ca$.`,
-      s: String.raw`Since $ab+bc+ca=\frac{(a+b+c)^2-(a^2+b^2+c^2)}{2}$, it is largest when $a^2+b^2+c^2$ is smallest — smoothing to $a=b=c=\tfrac{10}{3}$ gives $\frac{100-100/3}{2}=\frac{100}{3}$. Pushing to the boundary $a=10,\,b=c=0$ gives the minimum $\mathbf{0}$.` },
+      s: String.raw`Since $ab+bc+ca=\frac{(a+b+c)^2-(a^2+b^2+c^2)}{2}$, it is largest when $a^2+b^2+c^2$ is smallest: smoothing to $a=b=c=\tfrac{10}{3}$ gives $\frac{100-100/3}{2}=\frac{100}{3}$. Pushing to the boundary $a=10,\,b=c=0$ gives the minimum $\mathbf{0}$.` },
     { q: String.raw`Four positive integers add to $10$. What is the least possible value of the sum of their squares?`,
       s: String.raw`Smooth any two parts that differ by at least $2$: replacing $x$ and $y$, with $x\ge y+2$, by $x-1$ and $y+1$ keeps the total and changes $x^2+y^2$ by $-2x+2y+2=-2(x-y-1)\lt0$. So at the minimum no two parts differ by more than $1$, which for four parts adding to $10$ forces $3,3,2,2$, and the least sum of squares is $9+9+4+4=\mathbf{26}$.` }
   );
@@ -97,7 +97,7 @@
   );
   add("contact-triangle",
     { q: String.raw`Show the contact triangle of an equilateral triangle is its medial triangle, and give the area ratio.`,
-      s: String.raw`For an equilateral triangle $r=\tfrac R2$, so $[\text{contact}]=\frac{r}{2R}[ABC]=\frac14[ABC]$ — and the incircle touches the sides at their midpoints, i.e. the contact triangle is the medial triangle.` }
+      s: String.raw`For an equilateral triangle $r=\tfrac R2$, so $[\text{contact}]=\frac{r}{2R}[ABC]=\frac14[ABC]$, and the incircle touches the sides at their midpoints, i.e. the contact triangle is the medial triangle.` }
   );
   add("excentral-triangle",
     { q: String.raw`A triangle has $R=8$ and $r=3$. Find its excentral triangle's circumradius and its area relative to $[ABC]$.`,
@@ -149,13 +149,13 @@
   );
   add("chevalley-warning",
     { q: String.raw`Show that a system of homogeneous polynomials over $\mathbb{F}_p$ in $n$ variables with total degree sum $< n$ has a nonzero common root.`,
-      s: String.raw`Homogeneous polynomials vanish at $\mathbf 0$, so it is one common root. Chevalley–Warning makes the number of common roots $\equiv 0\pmod p$, hence at least $p\ge 2$; beyond $\mathbf 0$ there is another — a nonzero solution.` }
+      s: String.raw`Homogeneous polynomials vanish at $\mathbf 0$, so it is one common root. Chevalley–Warning makes the number of common roots $\equiv 0\pmod p$, hence at least $p\ge 2$; beyond $\mathbf 0$ there is another, a nonzero solution.` }
   );
 
   // ---------- Algebra ----------
   add("chebyshev-polynomials",
     { q: String.raw`Solve $8x^4-8x^2+1=\tfrac12$ on $[-1,1]$.`,
-      s: String.raw`The left side is $T_4(x)=\cos 4\theta$ with $x=\cos\theta$. $\cos4\theta=\tfrac12$ gives $4\theta\in\{\tfrac{\pi}{3},\tfrac{5\pi}{3},\tfrac{7\pi}{3},\tfrac{11\pi}{3}\}$, so $x=\cos15^\circ,\cos75^\circ,\cos105^\circ,\cos165^\circ$ — four roots.` }
+      s: String.raw`The left side is $T_4(x)=\cos 4\theta$ with $x=\cos\theta$. $\cos4\theta=\tfrac12$ gives $4\theta\in\{\tfrac{\pi}{3},\tfrac{5\pi}{3},\tfrac{7\pi}{3},\tfrac{11\pi}{3}\}$, so $x=\cos15^\circ,\cos75^\circ,\cos105^\circ,\cos165^\circ$, four roots.` }
   );
   add("resultant-discriminant",
     { q: String.raw`For which real $k$ does $x^3-3x+k$ have a repeated root?`,
@@ -181,7 +181,7 @@
   );
   add("zeckendorf-theorem",
     { q: String.raw`Find the Zeckendorf representation of $2024$.`,
-      s: String.raw`Greedily subtract the largest Fibonacci $\le$ the remainder: $2024=1597+377+34+13+3$ ($F_{16}+F_{13}+F_{8}+F_{6}+F_{3}$) — no two consecutive.` }
+      s: String.raw`Greedily subtract the largest Fibonacci $\le$ the remainder: $2024=1597+377+34+13+3$ ($F_{16}+F_{13}+F_{8}+F_{6}+F_{3}$), with no two consecutive.` }
   );
 
   // ---------- Cool facts ----------
@@ -195,17 +195,17 @@
   );
   add("consecutive-product-factorial",
     { q: String.raw`Prove $\dfrac{(2n)!}{2^n\,n!}$ is an odd integer for every $n\ge 1$.`,
-      s: String.raw`$\frac{(2n)!}{2^n n!}=\frac{(2n)!}{2\cdot4\cdots(2n)}=1\cdot3\cdot5\cdots(2n-1)$, the product of the first $n$ odd numbers — an integer, and odd since every factor is odd.` }
+      s: String.raw`$\frac{(2n)!}{2^n n!}=\frac{(2n)!}{2\cdot4\cdots(2n)}=1\cdot3\cdot5\cdots(2n-1)$, the product of the first $n$ odd numbers. It is an integer, and odd since every factor is odd.` }
   );
   add("base10-curiosities",
     { q: String.raw`Compute $142857^2$ and split the result into its last six digits plus the rest. What happens?`,
-      s: String.raw`$142857^2=20408122449$. Splitting: $122449+20408=142857$ — the cyclic number reappears (a "cast-out" quirk of numbers built from $\tfrac{10^k-1}{q}$).` }
+      s: String.raw`$142857^2=20408122449$. Splitting: $122449+20408=142857$, so the cyclic number reappears (a "cast-out" quirk of numbers built from $\tfrac{10^k-1}{q}$).` }
   );
   add("trig-substitution",
     { q: String.raw`Let $x_0=\cos 12^\circ$ and $x_{n+1}=2x_n^2-1$. Express $x_3$ as a single cosine.`,
       s: String.raw`The map $x\mapsto 2x^2-1$ is $\cos\theta\mapsto\cos 2\theta$, so $x_n=\cos(2^n\cdot 12^\circ)$. Hence $x_3=\cos(8\cdot 12^\circ)=\cos 96^\circ$.` },
     { q: String.raw`Positive reals satisfy $a+b+c=abc$. Show that $a,b,c$ are the tangents of the angles of a triangle.`,
-      s: String.raw`Set $a=\tan A,\ b=\tan B,\ c=\tan C$ with $A,B,C\in(0,\tfrac\pi2)$. The identity $\tan A+\tan B+\tan C=\tan A\tan B\tan C$ holds precisely when $A+B+C=\pi$, which the hypothesis $a+b+c=abc$ forces — so $A,B,C$ are the angles of a triangle.` }
+      s: String.raw`Set $a=\tan A,\ b=\tan B,\ c=\tan C$ with $A,B,C\in(0,\tfrac\pi2)$. The identity $\tan A+\tan B+\tan C=\tan A\tan B\tan C$ holds precisely when $A+B+C=\pi$, which the hypothesis $a+b+c=abc$ forces, so $A,B,C$ are the angles of a triangle.` }
   );
   // ---------- Step F (2026-10-24): two practice problems on every card ----------
   add("determinant-basics",

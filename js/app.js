@@ -459,7 +459,7 @@
     if (!storageWarned) {
       storageWarned = true;
       try {
-        toast("This browser is blocking storage &mdash; lists and settings will not be saved.", 6000);
+        toast("This browser is blocking storage, so lists and settings will not be saved.", 6000);
       } catch (e) { /* toast not ready yet; the return value still tells the caller */ }
     }
     return false;
@@ -6494,7 +6494,7 @@
       btn.classList.add("copied");
       setTimeout(() => { btn.textContent = label; btn.classList.remove("copied"); }, 1200);
     }).catch(() => {
-      toast("Couldn't copy &mdash; this browser blocks clipboard access here.", 6000);
+      toast("Couldn't copy: this browser blocks clipboard access here.", 6000);
     });
   }
 

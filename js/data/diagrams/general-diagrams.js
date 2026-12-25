@@ -575,7 +575,7 @@
       rect(x + a, y + a, b, b, GLD, 1.8, GLDS), txt([x + a + b / 2, y + a + b / 2 + 5], "b²", GLD, 14),
       txt([x + a / 2, y - 10], "a", DIM, 12.5), txt([x + a + b / 2, y - 10], "b", DIM, 12.5),
       txt([x - 13, y + a / 2 + 4], "a", DIM, 12.5), txt([x - 13, y + a + b / 2 + 4], "b", DIM, 12.5),
-      cap(440, 340, "(a + b)² = a² + 2ab + b² — the two ab rectangles are the cross term")
+      cap(440, 340, "(a + b)² = a² + 2ab + b², where the two ab rectangles are the cross term")
     ]);
   })()];
 
@@ -598,7 +598,7 @@
         cy += h;
       }
     }
-    parts.push(cap(410, 340, "keep taking half of what remains: ½ + ¼ + ⅛ + ⋯ = 1 — the whole unit square gets filled"));
+    parts.push(cap(410, 340, "keep taking half of what remains: ½ + ¼ + ⅛ + ⋯ = 1, and the whole unit square gets filled"));
     return wrap(410, 340, parts);
   })()];
 
@@ -954,7 +954,7 @@
       ...V.map(v => dot(m.pt(v[0], v[1]), ACC, 3.4)),
       txt(add(m.pt(1.62, 1.18), [0, 0]), "y = x", GRN, 11),
       txt(add(m.pt(0.52, 1.5), [0, 0]), bad.length ? "CHECK FAILED" : "|x|+|y|+|x\u2212y| = 2", ACC, 12),
-      cap(410, 358, "the mixed term folds on y = x too, so six sectors give six edges \u2014 a centrally symmetric hexagon, area 3")
+      cap(410, 358, "the mixed term folds on y = x too, so six sectors give six edges: a centrally symmetric hexagon, area 3")
     ]);
   })()];
 
@@ -1156,7 +1156,7 @@
     // In the open cell up and to the right of the 13, clear of every grid line.
     parts.push(txt(add(P(2.5, 2.5), [0, 4]), "5 + 5 + 3 = 13", ACC, 11));
     parts.push(txt(add(P(0, 0), [-4, 26]), "start", FNT, 11.5, "end"));
-    parts.push(cap(430, 330, "allow a diagonal step and each cell adds three sources, not two — on a clear grid that is the Delannoy numbers, 1, 3, 13, 63 down the main diagonal"));
+    parts.push(cap(430, 330, "allow a diagonal step and each cell adds three sources, not two. On a clear grid that is the Delannoy numbers, 1, 3, 13, 63 down the main diagonal"));
     return wrap(430, 330, parts);
   })()];
 

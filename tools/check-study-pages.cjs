@@ -91,7 +91,7 @@ async function quiz(page) {
   await page.click('#back');
   const ids = await page.evaluate(() => { const ids = window.__draw(null, 4); localStorage.setItem('mq-quiz-misses', JSON.stringify(Object.fromEntries(ids.map(id => [id, 1])))); return ids; });
   await page.reload(); await page.locator('#go').waitFor();
-  assert.match(await page.locator('#src option').first().innerText(), /^Your misses — 4 cards$/);
+  assert.match(await page.locator('#src option').first().innerText(), /^Your misses \(4 cards\)$/);
   await page.fill('#n', '4'); await page.click('#go');
   assert.deepEqual((await page.evaluate(() => window.__lastDraw)).slice().sort(), ids.slice().sort(), 'the misses are what is asked');
   for (let i = 0; i < 4; i++) await answer(i, true);

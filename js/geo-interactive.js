@@ -174,7 +174,7 @@
           dotS(fa, "gd-gold", 3.5) + dotS(fb, "gd-gold", 3.5) + dotS(fc, "gd-gold", 3.5) +
           dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.C, "gd") + dotS(p.P, "gd-acc", 5) +
           lbl(p.A, c, "A") + lbl(p.B, c, "B") + lbl(p.C, c, "C") + lbl(p.P, c, "P", "gt-acc");
-        return { body: body, caption: "The three feet (gold) of the perpendiculars from P to the sides are always collinear — the <b>Simson line</b> of P." };
+        return { body: body, caption: "The three feet (gold) of the perpendiculars from P to the sides are always collinear, on the <b>Simson line</b> of P." };
       }
     });
   } };
@@ -200,7 +200,7 @@
           [Ea, Eb, Ec].map(function (q) { return dotS(q, "gd-grn", 3.5); }).join("") +
           dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.C, "gd") +
           lbl(p.A, N, "A") + lbl(p.B, N, "B") + lbl(p.C, N, "C");
-        return { body: body, caption: "Side midpoints (blue), altitude feet (gold) and Euler points (green) — all <b>nine</b> lie on one circle of radius R/2 = " + fmt(R) + "." };
+        return { body: body, caption: "Side midpoints (blue), altitude feet (gold) and Euler points (green): all <b>nine</b> lie on one circle of radius R/2 = " + fmt(R) + "." };
       }
     });
   } };
@@ -316,7 +316,7 @@
           cap = "PX · PY = <b>" + fmt(pxpy) + "</b> &nbsp;=&nbsp; |OP² − r²| = <b>" + fmt(power) + "</b>. " +
             "Swing the secant with D: the two lengths trade off, the product does not move.";
         } else {
-          cap = "The secant missed the circle — drag D back around the rim.";
+          cap = "The secant missed the circle. Drag D back around the rim.";
         }
 
         // Outside the circle the tangent is real, and PT^2 is the power directly, which
@@ -458,7 +458,7 @@
         var body = polyS([p.A, p.B, p.C], ok ? "gtri-fill" : "gfill-none") +
           txt(add(mid(p.B, p.C), [0, 18]), "a", "gt") + txt(add(mid(p.C, p.A), [10, 0]), "b", "gt") + txt(add(mid(p.A, p.B), [-14, 0]), "c", "gt") +
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc");
-        return { body: body, caption: "Longest side " + longest[0] + " = <b>" + uL(longest[1]) + "</b>; the other two sum to <b>" + Math.round(other * 100) / 100 + "</b>. " + (ok ? "Since the two shorter sides still out-reach the longest, they close up into a triangle." : "They can no longer reach across — the triangle collapses.") };
+        return { body: body, caption: "Longest side " + longest[0] + " = <b>" + uL(longest[1]) + "</b>; the other two sum to <b>" + Math.round(other * 100) / 100 + "</b>. " + (ok ? "Since the two shorter sides still out-reach the longest, they close up into a triangle." : "They can no longer reach across: the triangle collapses.") };
       }
     });
   } };
@@ -478,7 +478,7 @@
         var body = circ(O, R, "gc") + polyS([p.A, p.B, p.C], "gtri") +
           dotS(O, "gd", 2.5) + dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") +
           lbl(p.A, O, "A") + lbl(p.B, O, "B") + lbl(p.C, O, "C") + txt(add(O, [7, 4]), "O");
-        return { body: body, caption: "a / sin A = " + uL(a) + " / sin " + fmt(Ang) + "° = <b>" + uL(ratio) + "</b> &nbsp;=&nbsp; 2R = <b>" + uL(2 * R) + "</b> — and the same holds for b and c." };
+        return { body: body, caption: "a / sin A = " + uL(a) + " / sin " + fmt(Ang) + "° = <b>" + uL(ratio) + "</b> &nbsp;=&nbsp; 2R = <b>" + uL(2 * R) + "</b>, and the same holds for b and c." };
       }
     });
   } };
@@ -517,7 +517,7 @@
         var body = polyS([p.A, p.B, p.C], "gtri-fill") +
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") +
           txt(add(mid(p.B, p.C), [0, 18]), "a") + txt(add(mid(p.C, p.A), [10, 0]), "b") + txt(add(mid(p.A, p.B), [-14, 0]), "c");
-        return { body: body, caption: "s = (a+b+c)/2 = <b>" + uL(s) + "</b>. Area = √(s(s−a)(s−b)(s−c)) = <b>" + uA(area) + "</b> — matching the shoelace area " + uA(shoe) + "." };
+        return { body: body, caption: "s = (a+b+c)/2 = <b>" + uL(s) + "</b>. Area = √(s(s−a)(s−b)(s−c)) = <b>" + uA(area) + "</b>, matching the shoelace area " + uA(shoe) + "." };
       }
     });
   } };
@@ -537,7 +537,7 @@
           polyS([p.A, B, C], "gtri-fill") + seg(p.A, f, "gl-acc") +
           seg(B, C, "gl") + dotS(f, "gd", 3) + dotS(B, "gd") + dotS(C, "gd") + dotS(p.A, "gd-acc", 5) +
           txt(add(mid(p.A, f), [8, 0]), "h", "gt-acc") + txt(add(mid(B, C), [0, 18]), "base") + lbl(p.A, f, "A", "gt-acc");
-        return { body: body, caption: "Area = ½ · " + uL(base) + " · " + uL(h) + " = <b>" + uA(base * h) + "</b>. Slide A along the dashed line — height (and area) never change." };
+        return { body: body, caption: "Area = ½ · " + uL(base) + " · " + uL(h) + " = <b>" + uA(base * h) + "</b>. Slide A along the dashed line: height (and area) never change." };
       }
     });
   } };
@@ -557,7 +557,7 @@
           dotS(Ma, "gd-gold", 3.5) + dotS(Mb, "gd", 3) + dotS(Mc, "gd", 3) +
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") + dotS(G, "gd-grn", 5) +
           lbl(p.A, G, "A") + txt(add(G, [8, -8]), "G", "gt-grn") + lbl(Ma, p.A, "M", "gt-gold");
-        return { body: body, caption: "On median AM: AG = <b>" + uL(ag) + "</b>, GM = <b>" + uL(gm) + "</b> — a 2 : 1 ratio (AG / GM ≈ " + fmt(ag / (gm || 1)) + "). The centroid cuts every median the same way." };
+        return { body: body, caption: "On median AM: AG = <b>" + uL(ag) + "</b>, GM = <b>" + uL(gm) + "</b>, a 2 : 1 ratio (AG / GM ≈ " + fmt(ag / (gm || 1)) + "). The centroid cuts every median the same way." };
       }
     });
   } };
@@ -597,7 +597,7 @@
           dotS(D, "gd-gold", 3.5) + dotS(E, "gd-gold", 3.5) + dotS(F, "gd-gold", 3.5) +
           dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.C, "gd") + dotS(p.P, "gd-grn", 5) +
           lbl(p.A, p.P, "A") + lbl(p.B, p.P, "B") + lbl(p.C, p.P, "C") + txt(add(p.P, [8, -6]), "P", "gt-grn");
-        return { body: body, caption: "(BD/DC)(CE/EA)(AF/FB) = <b>" + fmt(prod) + "</b> ≈ 1 for any interior point P — that&rsquo;s exactly when the three cevians concur." };
+        return { body: body, caption: "(BD/DC)(CE/EA)(AF/FB) = <b>" + fmt(prod) + "</b> ≈ 1 for any interior point P, and that&rsquo;s exactly when the three cevians concur." };
       }
     });
   } };
@@ -617,7 +617,7 @@
           seg(O, p.A, "gl-dash") + dotS(O, "gd-gold", 4.5) +
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") +
           lbl(p.A, O, "A") + lbl(p.B, O, "B") + lbl(p.C, O, "C") + txt(add(mid(O, p.A), [0, -6]), "R", "gt-gold");
-        return { body: body, caption: "R = abc / 4K = <b>" + uL(Rformula) + "</b> — matching the distance from O to each vertex (" + uL(R) + ")." };
+        return { body: body, caption: "R = abc / 4K = <b>" + uL(Rformula) + "</b>, matching the distance from O to each vertex (" + uL(R) + ")." };
       }
     });
   } };
@@ -637,7 +637,7 @@
           seg(I, fa, "gl-dash") + dotS(I, "gd-gold", 4.5) + dotS(fa, "gd", 3) +
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") +
           lbl(p.A, I, "A") + lbl(p.B, I, "B") + lbl(p.C, I, "C") + txt(add(I, [7, 4]), "I", "gt-gold");
-        return { body: body, caption: "r = Area / s = " + uA(K) + " / " + uL(s) + " = <b>" + uL(r) + "</b> — the incircle touches all three sides." };
+        return { body: body, caption: "r = Area / s = " + uA(K) + " / " + uL(s) + " = <b>" + uL(r) + "</b>: the incircle touches all three sides." };
       }
     });
   } };
@@ -759,7 +759,7 @@
           seg(p.A, X, "gl-acc") + seg(X, p.B, "gl-acc") + seg(X, Bp, "gl-dash") +
           dotS(p.A, "gd-acc", 5) + dotS(p.B, "gd-acc", 5) + dotS(Bp, "gd-gold", 4) + dotS(X, "gd-grn", 4.5) +
           txt(add(p.A, [-6, -12]), "A", "gt-acc") + txt(add(p.B, [8, -8]), "B", "gt-acc") + txt(add(Bp, [8, 6]), "B′", "gt-gold") + txt(add(X, [0, 22]), "X", "gt-grn") + txt([360, my - 8], "mirror");
-        return { body: body, caption: "Reflect B to B′ across the line. The straight segment A→B′ crosses at X, and AX + XB = AB′ = <b>" + uL(dist(p.A, Bp)) + "</b> — the shortest path that touches the mirror." };
+        return { body: body, caption: "Reflect B to B′ across the line. The straight segment A→B′ crosses at X, and AX + XB = AB′ = <b>" + uL(dist(p.A, Bp)) + "</b>, the shortest path that touches the mirror." };
       }
     });
   } };
@@ -865,7 +865,7 @@
           dotS(A, "gd") + dotS(B, "gd") + dotS(C, "gd") +
           lbl(A, [210, 200], "A") + lbl(B, [210, 200], "B") + lbl(C, [210, 200], "C") +
           txt(add(p.D, [0, 18]), "D", "gt-gold") + txt(add(p.E, [10, 0]), "E", "gt-gold") + txt(add(F, [-16, 0]), "F", "gt-gold");
-        return { body: body, caption: "A line cuts the three sides (extended) at D, E, F: (BD/DC)(CE/EA)(AF/FB) = <b>" + fmt(prod) + "</b> ≈ 1 — the transversal companion to Ceva." };
+        return { body: body, caption: "A line cuts the three sides (extended) at D, E, F: (BD/DC)(CE/EA)(AF/FB) = <b>" + fmt(prod) + "</b> ≈ 1, the transversal companion to Ceva." };
       }
     });
   } };
@@ -885,7 +885,7 @@
           [p.A, p.B, p.C, p.D].map(function (q) { return dotS(q, "gd-acc"); }).join("") +
           lbl(p.A, [230, 190], "A") + lbl(p.B, [230, 190], "B") + lbl(p.C, [230, 190], "C") + lbl(p.D, [230, 190], "D");
         var s1 = dist(M[0], M[1]), s3 = dist(M[2], M[3]);
-        return { body: body, caption: "Joining the side midpoints of <i>any</i> quadrilateral gives a parallelogram — each side runs parallel to a diagonal and is half its length (opposite sides " + uL(s1) + " = " + uL(s3) + ")." };
+        return { body: body, caption: "Joining the side midpoints of <i>any</i> quadrilateral gives a parallelogram: each side runs parallel to a diagonal and is half its length (opposite sides " + uL(s1) + " = " + uL(s3) + ")." };
       }
     });
   } };
@@ -964,7 +964,7 @@
         var body = circ(cen, r, "gc") + polyS([p.A, p.B, p.C, p.D], "gtri-fill") +
           ["A", "B", "C", "D"].map(function (k) { return dotS(p[k], "gd-acc"); }).join("") +
           lbl(p.A, cen, "A") + lbl(p.B, cen, "B") + lbl(p.C, cen, "C") + lbl(p.D, cen, "D");
-        return { body: body, caption: "∠A + ∠C = " + fmt(angA) + "° + " + fmt(angC) + "° = <b>" + fmt(angA + angC) + "°</b>, and ∠B + ∠D = <b>" + fmt(angB + angD) + "°</b> — opposite angles are supplementary." };
+        return { body: body, caption: "∠A + ∠C = " + fmt(angA) + "° + " + fmt(angC) + "° = <b>" + fmt(angA + angC) + "°</b>, and ∠B + ∠D = <b>" + fmt(angB + angD) + "°</b>: opposite angles are supplementary." };
       }
     });
   } };
@@ -986,7 +986,7 @@
         var body = circ(cen, r, "gc") + polyS([p.A, p.B, p.C, p.D], "gtri-fill") +
           ["A", "B", "C", "D"].map(function (k) { return dotS(p[k], "gd-acc"); }).join("") +
           lbl(p.A, cen, "A") + lbl(p.B, cen, "B") + lbl(p.C, cen, "C") + lbl(p.D, cen, "D");
-        return { body: body, caption: "Area = √((s−a)(s−b)(s−c)(s−d)) = <b>" + fmt(area) + "</b> — matching the shoelace area " + fmt(shoe) + " (s = semiperimeter " + fmt(s) + ")." };
+        return { body: body, caption: "Area = √((s−a)(s−b)(s−c)(s−d)) = <b>" + fmt(area) + "</b>, matching the shoelace area " + fmt(shoe) + " (s = semiperimeter " + fmt(s) + ")." };
       }
     });
   } };
@@ -1008,7 +1008,7 @@
           dotS(p.A, "gd-acc", 5) + dotS(p.B, "gd-acc", 5) + dotS(p.P, "gd-gold", 5.5) +
           txt(add(p.A, [-6, -12]), "A") + txt(add(p.B, [6, -12]), "B") + txt(add(p.P, [-2, -14]), "P", "gt-gold") +
           txt(add(mid(p.A, p.P), [0, 20]), "m") + txt(add(mid(p.P, p.B), [0, 20]), "n");
-        return { body: body, caption: "AP : PB = " + uL(m) + " : " + uL(n) + " ≈ <b>" + fmt(m / (n || 1)) + " : 1</b>. Then P = (n·A + m·B)/(m + n) — a weighted average of the endpoints." };
+        return { body: body, caption: "AP : PB = " + uL(m) + " : " + uL(n) + " ≈ <b>" + fmt(m / (n || 1)) + " : 1</b>. Then P = (n·A + m·B)/(m + n), a weighted average of the endpoints." };
       }
     });
   } };
@@ -1051,7 +1051,7 @@
           [na, nb, nc].map(function (q) { return dotS(q, "gd-gold", 4.5); }).join("") +
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc");
         var e1 = dist(na, nb), e2 = dist(nb, nc), e3 = dist(nc, na);
-        return { body: body, caption: "Build an equilateral triangle outward on each side; their centers (gold) are always equidistant: " + uL(e1) + ", " + uL(e2) + ", " + uL(e3) + " — an equilateral triangle." };
+        return { body: body, caption: "Build an equilateral triangle outward on each side; their centers (gold) are always equidistant: " + uL(e1) + ", " + uL(e2) + ", " + uL(e3) + ", so they form an equilateral triangle." };
       }
     });
   } };
@@ -1088,7 +1088,7 @@
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") +
           lbl(p.A, mid(p.B, p.C), "A") + lbl(p.B, p.C, "B") + lbl(p.C, p.B, "C") +
           txt(add(M, [-14, 0]), "M", "gt-gold") + txt(add(N, [8, 0]), "N", "gt-gold");
-        return { body: body, caption: "MN joins two midpoints: it is parallel to BC and exactly half its length — MN = " + uL(dist(M, N)) + ", BC = " + uL(dist(p.B, p.C)) + "." };
+        return { body: body, caption: "MN joins two midpoints: it is parallel to BC and exactly half its length: MN = " + uL(dist(M, N)) + ", BC = " + uL(dist(p.B, p.C)) + "." };
       }
     });
   } };
@@ -1296,7 +1296,7 @@
         var body = circ(O, R, "gc") + seg(tp1, tp2, "gl") + seg(p.T, p.A, "gl-acc") + seg(p.B, p.T, "gl-dash") + seg(p.B, p.A, "gl-dash") +
           dotS(O, "gd", 2) + dotS(p.T, "gd-gold", 5) + dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") +
           txt(add(p.T, [0, -12]), "T", "gt-gold") + lbl(p.A, O, "A", "gt-acc") + lbl(p.B, O, "B");
-        return { body: body, caption: "The angle between the tangent at T and chord TA is <b>" + fmt(tcAngle) + "°</b> — equal to the inscribed angle ∠TBA = <b>" + fmt(insc) + "°</b> in the alternate segment." };
+        return { body: body, caption: "The angle between the tangent at T and chord TA is <b>" + fmt(tcAngle) + "°</b>, equal to the inscribed angle ∠TBA = <b>" + fmt(insc) + "°</b> in the alternate segment." };
       }
     });
   } };
@@ -1317,13 +1317,13 @@
           var mm = mid(p.A, p.B), nrm = norm(perp(sub(p.B, p.A)));
           body += seg(sub(mm, mul(nrm, 150)), add(mm, mul(nrm, 150)), "gc-acc");
           body += dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.P, "gd-gold", 5) + txt(add(p.A, [-16, 0]), "A") + txt(add(p.B, [8, 0]), "B") + txt(add(p.P, [8, -6]), "P", "gt-gold");
-          return { body: body, caption: "PA/PB = <b>" + fmt(lam) + "</b> ≈ 1 — the locus is the perpendicular bisector of AB (the limiting Apollonius &ldquo;circle&rdquo;)." };
+          return { body: body, caption: "PA/PB = <b>" + fmt(lam) + "</b> ≈ 1, so the locus is the perpendicular bisector of AB (the limiting Apollonius &ldquo;circle&rdquo;)." };
         }
         var X1 = add(p.A, mul(sub(p.B, p.A), lam / (1 + lam))), X2 = add(p.A, mul(sub(p.B, p.A), lam / (lam - 1)));
         var cen = mid(X1, X2), rad = dist(X1, X2) / 2;
         body += circ(cen, rad, "gc-acc") + dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.P, "gd-gold", 5) +
           txt(add(p.A, [-16, 0]), "A") + txt(add(p.B, [8, 0]), "B") + txt(add(p.P, [8, -6]), "P", "gt-gold");
-        return { body: body, caption: "PA/PB = <b>" + fmt(lam) + "</b>. Every point on the drawn circle keeps this same ratio to A and B — the Apollonius circle." };
+        return { body: body, caption: "PA/PB = <b>" + fmt(lam) + "</b>. Every point on the drawn circle keeps this same ratio to A and B: it is the Apollonius circle." };
       }
     });
   } };
@@ -1410,7 +1410,7 @@
           cap = "From Q the tangent lengths are <b>" + fmt(t1) + "</b> and <b>" + fmt(t2) + "</b>. " +
             "Slide Q anywhere along the axis, or move a circle: they stay equal, because equal power is what the line means.";
         } else {
-          cap = "Q has slid inside a circle, where no tangent exists — the powers are still equal, both negative. Slide Q outward.";
+          cap = "Q has slid inside a circle, where no tangent exists. The powers are still equal, both negative. Slide Q outward.";
         }
         // txt() has no text-anchor, so a label always runs to the RIGHT of its x. At [-8, 5]
         // the O₁ label therefore started just left of the centre and ran straight back over
@@ -1550,7 +1550,7 @@
         var body = polyS(v, "gtri") + seg(v[0], v[1], "gl-gold") + seg(v[0], v[2], "gl-acc") +
           v.map(function (q, i) { return dotS(q, i === 0 ? "gd-acc" : "gd", i === 0 ? 5 : 3.5); }).join("") +
           txt(add(mid(v[0], v[1]), [0, -6]), "side", "gt-gold") + txt(add(mid(v[0], v[2]), [6, 0]), "diagonal", "gt-acc");
-        return { body: body, caption: "diagonal / side = " + uL(diag) + " / " + uL(side) + " = <b>" + fmt(diag / (side || 1)) + "</b> ≈ φ = 1.618… — the golden ratio lives in every regular pentagon." };
+        return { body: body, caption: "diagonal / side = " + uL(diag) + " / " + uL(side) + " = <b>" + fmt(diag / (side || 1)) + "</b> ≈ φ = 1.618…: the golden ratio lives in every regular pentagon." };
       }
     });
   } };
@@ -1574,7 +1574,7 @@
           txt(add(mid(mid(p.A, p.B), P), [-6, 0]), "Area₁", "gt-acc") + txt(add(mid(mid(p.C, p.D), P), [6, 6]), "Area₂", "gt-red") +
           dotS(P, "gd", 4) + dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") + dotS(p.D, "gd-acc") +
           lbl(p.A, P, "A") + lbl(p.B, P, "B") + lbl(p.C, P, "C") + lbl(p.D, P, "D") + txt(add(P, [8, -6]), "P");
-        return { body: body, caption: "[ABD] / [CBD] = " + uA(area1) + " / " + uA(area2) + " = <b>" + fmt(area1 / (area2 || 1)) + "</b> &nbsp;=&nbsp; AP / PC = " + uL(ap) + " / " + uL(pc) + " = <b>" + fmt(ap / (pc || 1)) + "</b> — both triangles share base BD." };
+        return { body: body, caption: "[ABD] / [CBD] = " + uA(area1) + " / " + uA(area2) + " = <b>" + fmt(area1 / (area2 || 1)) + "</b> &nbsp;=&nbsp; AP / PC = " + uL(ap) + " / " + uL(pc) + " = <b>" + fmt(ap / (pc || 1)) + "</b>, because both triangles share base BD." };
       }
     });
   } };
@@ -1602,7 +1602,7 @@
           dotS(M, "gd-gold", 4.5) + dotS(p.A, "gd") + dotS(p.B, "gd") + dotS(p.C, "gd-acc", 5) +
           txt(add(mid(p.C, M), [8, -4]), "m", "gt-acc") + txt(add(M, [-4, 20]), "M", "gt-gold") +
           lbl(p.A, M, "A") + lbl(p.B, M, "B") + lbl(p.C, M, "C", "gt-acc");
-        return { body: body, caption: "Angle C = <b>" + fmt(ang) + "°</b>, and the median CM = <b>" + uL(med) + "</b> = half the hypotenuse AB/2 = " + uL(hyp) + "/2 = <b>" + uL(hyp / 2) + "</b>. C is right precisely because M is equidistant from all three vertices — M is the circumcenter." };
+        return { body: body, caption: "Angle C = <b>" + fmt(ang) + "°</b>, and the median CM = <b>" + uL(med) + "</b> = half the hypotenuse AB/2 = " + uL(hyp) + "/2 = <b>" + uL(hyp / 2) + "</b>. C is right precisely because M is equidistant from all three vertices, so M is the circumcenter." };
       }
     });
   } };
@@ -1751,7 +1751,7 @@
           dotS(Cn, "gd", 3) + dotS(A, "gd-acc", 5) + dotS(B, "gd") + dotS(C, "gd") +
           txt(add(mid(A, M), [10, 0]), "h", "gt-acc") + txt(add(mid(Cn, A), [-14, 0]), "R", "gt-gold") + txt(add(mid(Cn, M), [10, 6]), "r", "gt-grn") +
           txt(add(mid(B, C), [-6, 20]), "s", "gt");
-        return { body: body, caption: "s = <b>" + uL(s) + "</b> → h = s√3/2 = <b>" + uL(h) + "</b>, area = s²√3/4 = <b>" + uA(area) + "</b>, R = s/√3 = <b>" + uL(R) + "</b>, r = s/(2√3) = <b>" + uL(r) + "</b>. Note R = 2r and h = R + r — the center is the same point for all four triangle centers." };
+        return { body: body, caption: "s = <b>" + uL(s) + "</b> → h = s√3/2 = <b>" + uL(h) + "</b>, area = s²√3/4 = <b>" + uA(area) + "</b>, R = s/√3 = <b>" + uL(R) + "</b>, r = s/(2√3) = <b>" + uL(r) + "</b>. Note R = 2r and h = R + r: the center is the same point for all four triangle centers." };
       }
     });
   } };
