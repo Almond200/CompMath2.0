@@ -359,7 +359,7 @@ A new kind of defect found here becomes a lint rule or a browser check, so the n
 
 The owner asked for the books to be consistent and, where they differed on a large scale, for the choice that makes them best overall ([audit](reviews/consistency-audit.md)). These rules hold for all twelve books and for any later writing.
 
-- **Language.** American spelling; no contractions; straight quotation marks; no em dashes in prose; a comma in quantities of four digits or more, `$1{,}274$` (exceptions in CONVENTIONS §2).
+- **Language.** American spelling; no contractions; straight quotation marks; commas or a new sentence rather than em dashes, as a preference and not a rule; a comma in quantities of four digits or more, `$1{,}274$` (exceptions in CONVENTIONS §2).
 - **The close** has, in this order: What this chapter established, Signals to look for, Common mistakes (Volume I only), Where this goes next, Reference cards. Signals are bullets, "what you see in a problem: what to do". Where this goes next names chapters as "Chapter X.Y" and says only what those chapters contain. Reference cards are a bullet list, one card per line: `- [[card-id]] One line on what the card summarizes`, 3 to 7 cards in a chapter.
 - **Proofs.** A proof that follows its statement opens with `__Proof.__` (or a run-in such as `__Proof by induction.__`) and its last sentence ends with ` $\square$`; when it ends in a display, the square is inside it (`\qquad\square$$`). A remark after a proof starts a new paragraph after the square. Reasoning that comes before its statement stays as prose.
 - **Optional sections** end in "(Optional)" in their title and carry no opening of their own; the app prints the note (§7).
