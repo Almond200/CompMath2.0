@@ -258,7 +258,8 @@
     "2024 PUMaC Division B Number Theory": "https://pumac.princeton.edu/s/PUMaC_2024_Number_Theory_B.pdf",
     "2026 Pascal Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
     "2026 Cayley Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
-    "2026 Fermat Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html"
+    "2026 Fermat Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
+    "2026 Duke Math Meet Individual": "https://dukemathmeet.org/2026/indiv.pdf"
   },
   "ratings": {
     "2026 AMC 10A, Problem 1": [
@@ -4542,84 +4543,84 @@
       "Official results: 0 of the 389 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 1": [
-      950,
-      "Author estimate (November 2026 results not yet published): forced cells in a short row"
+      1060,
+      "Official results: 502 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 2": [
-      1250,
-      "Author estimate (November 2026 results not yet published): Vieta on the line and the parabola"
+      1070,
+      "Official results: 498 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 3": [
-      1500,
-      "Author estimate (November 2026 results not yet published): a bijection for the survival schedules"
+      1320,
+      "Official results: 335 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 4": [
-      1650,
-      "Author estimate (November 2026 results not yet published): congruent right triangles around the square"
+      1200,
+      "Official results: 421 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 5": [
-      1700,
-      "Author estimate (November 2026 results not yet published): rational and irrational parts compared"
+      1530,
+      "Official results: 194 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 6": [
-      1900,
-      "Author estimate (November 2026 results not yet published): the circumcircle and similar triangles on BC"
+      1750,
+      "Official results: 89 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 7": [
       2200,
-      "Author estimate (November 2026 results not yet published): counting rectangle partitions cell type by cell type"
+      "Official results: 14 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 8": [
-      2000,
-      "Author estimate (November 2026 results not yet published): the hexagon of centres and its circumradius"
+      2470,
+      "Official results: 4 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 9": [
       2300,
-      "Author estimate (November 2026 results not yet published): a closed form for the delayed recurrence, checked by induction"
+      "Official results: 9 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November General, Problem 10": [
-      2500,
-      "Author estimate (November 2026 results not yet published): an expected value over forests, the round's last problem"
+      2730,
+      "Official results: 1 of the 656 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 1": [
-      1100,
-      "Author estimate (November 2026 results not yet published): adding and subtracting plank areas"
+      740,
+      "Official results: 640 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 2": [
-      1300,
-      "Author estimate (November 2026 results not yet published): common multiples of the group sizes"
+      1250,
+      "Official results: 404 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 3": [
-      1550,
-      "Author estimate (November 2026 results not yet published): a recursion for the regions added at each draft"
+      1070,
+      "Official results: 522 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 4": [
-      1450,
-      "Author estimate (November 2026 results not yet published): a product recurrence that telescopes"
+      1340,
+      "Official results: 334 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 5": [
-      1650,
-      "Author estimate (November 2026 results not yet published): guessing the pattern and proving it by induction"
+      1710,
+      "Official results: 111 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 6": [
-      1850,
-      "Author estimate (November 2026 results not yet published): removing the wind and taking a distance to a line"
+      2080,
+      "Official results: 25 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 7": [
-      1950,
-      "Author estimate (November 2026 results not yet published): pairs of facing neighbours counted along the line"
+      2040,
+      "Official results: 29 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 8": [
-      2000,
-      "Author estimate (November 2026 results not yet published): tangent circles on a line and their horizontal distances"
+      1770,
+      "Official results: 89 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 9": [
-      2050,
-      "Author estimate (November 2026 results not yet published): factoring the difference of the two equations"
+      2060,
+      "Official results: 27 of the 689 students who sat the round solved it."
     ],
     "2026 HMMT November Theme, Problem 10": [
-      2400,
-      "Author estimate (November 2026 results not yet published): vector conditions from the centroid and a maximum, the round's last problem"
+      2620,
+      "Official results: 2 of the 689 students who sat the round solved it."
     ],
     "2023 HMMT November General, Problem 1": [
       1120,
@@ -14634,8 +14635,8 @@
       "Author estimate (Math Prize for Girls publishes no solve counts; placed on the collection’s scale by its route, the test running from a mid AMC 10 problem to a mid-to-late AIME one): the order within a type is forced; count words in A, B, C, four each, with no letter repeated."
     ],
     "2026 Math Prize for Girls, Problem 20": [
-      2700,
-      "Author estimate (Math Prize for Girls publishes no solve counts; placed on the collection’s scale by its route, the test running from a mid AMC 10 problem to a mid-to-late AIME one): the best play is eventually periodic; its growth rate comes from a linear recurrence."
+      2900,
+      "Author estimate (Math Prize for Girls publishes no solve counts; placed on the collection’s scale by its route, the test running from a mid AMC 10 problem to a mid-to-late AIME one): the best play repeats a block of four moves; its growth rate is the larger eigenvalue of the block's matrix."
     ],
     "2014 MMATHS Individual, Problem 1": [
       900,
@@ -52608,6 +52609,46 @@
     "2026 Fermat Contest, Problem 25": [
       2220,
       "Author estimate: place the numbers in an order that keeps the conditions simple."
+    ],
+    "2026 Duke Math Meet Individual, Problem 1": [
+      900,
+      "Author estimate: subtract three right triangles from the square.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 2": [
+      1700,
+      "Author estimate: the angle between chords turns the condition into a sum of opposite arcs, then a short count.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 3": [
+      1500,
+      "Author estimate: the four products factor as (a + c)(b + d), and the rest is one small quadratic.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 4": [
+      2300,
+      "Author estimate: see that only the two neighbors matter, then find the expected time until both of two exclusive events have happened.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 5": [
+      1700,
+      "Author estimate: parity, then a table modulo 5, with the prime 5 itself as the exception.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 6": [
+      2100,
+      "Author estimate: linearity over positions, after showing that an entry is missed only when all four neighbors lie on one side of it.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 7": [
+      2000,
+      "Author estimate: reduce to a divisor of 8105, then rule out 8105 itself by size.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 8": [
+      2300,
+      "Author estimate: translate the waiting rule into equal or neighboring intervals, then find the telescoping form of the sum.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 9": [
+      1000,
+      "Author estimate: one identity, used five times.."
+    ],
+    "2026 Duke Math Meet Individual, Problem 10": [
+      2500,
+      "Author estimate: trace seven bounces, then cut a seven-vertex solid into tetrahedra and find each volume.."
     ]
   }
 }

@@ -18,7 +18,7 @@
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** the 2026 papers (item 1 below). The walk through the app is finished (CHANGELOG, 2026-12-25).
+**Running:** the audit from the owner's friend (item 1 below). The 2026 papers are done (CHANGELOG, 2026-12-25).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -26,9 +26,9 @@
 
 ### Asked for
 
-1. **The 2026 papers** (owner, 2026-12-25): check the problems of the papers that are in the app, and add the contests that have been posted since (`tools/add-problems.py`). Still missing on 2026-12-25: PUMaC and SMT 2026; the ten 2026 Math Prize for Girls filings are to be checked again when the official solutions appear.
+1. **An audit of the app by the owner's friend** (owner, 2026-12-25), in three parts: answer grading and the interface, learning, and the repository. Check each finding for correctness first, fix what holds, and in the subjective ones (the repository cleanup above all) do only what is safe and helpful. The findings and what became of each go in AUDITS.md.
 
-After that, stop and explain the small study features (4) to the owner.
+The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
 ### Long term, when the owner asks
 

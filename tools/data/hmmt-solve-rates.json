@@ -1184,6 +1184,38 @@
     1
    ],
    "source": "https://hmmt-archive.s3.amazonaws.com/tournaments/2025/nov/results/long.htm"
+  },
+  "2026 nov-gen": {
+   "n": 656,
+   "solved": [
+    502,
+    498,
+    335,
+    421,
+    194,
+    89,
+    14,
+    4,
+    9,
+    1
+   ],
+   "source": "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/results/long.htm"
+  },
+  "2026 nov-thm": {
+   "n": 689,
+   "solved": [
+    640,
+    404,
+    522,
+    334,
+    111,
+    25,
+    29,
+    89,
+    27,
+    2
+   ],
+   "source": "https://hmmt-archive.s3.amazonaws.com/tournaments/2026/nov/results/long.htm"
   }
  }
 }
