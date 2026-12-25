@@ -162,7 +162,7 @@ __Finding the 246th.__ Write each choice as a bit: at the first digit, $0$ for $
       solution: String.raw`A sum over all orders of a count inside each order is a count of pairs (order, increasing subsequence), and it is easier taken the other way: fix the positions first and count the orders that are increasing there ({{go:C2.3:thm-double|double counting}}).
 
 Fix a set of $k\ge2$ positions among the six. An order is increasing on them when the $k$ values there appear in increasing order; by symmetry that happens in $\frac1{k!}$ of the $6!=720$ orders. So
-$$\begin{aligned}\sum_\pi S(\pi)&=\sum_{k=2}^{6}\binom6k\frac{720}{k!}\\&=5{,}400+2{,}400+450+36+1=8{,}287.\end{aligned}$$
+$$\begin{aligned}\sum_\pi S(\pi)&=\sum_{k=2}^{6}\binom6k\frac{720}{k!}\\&=5{,}400+2{,}400+450+36+1\\&=8{,}287.\end{aligned}$$
 
 In the language of {{go:C2.10:thm-ind|indicators}}, this is $720$ times the expected number of increasing subsequences of a random order, and each set of positions contributes the probability $\frac1{k!}$.`
     },

@@ -35,7 +35,7 @@ while w and h:
     s = min(w, h); n = max(w, h) // s; seen.append((n, s)); r = roles[len(seen) - 1]
     for _ in range(n):
         box(f, x, y, s, s, r, "ff" if s == 12 else None)
-        if s > 20: put(f, (x + s / 2, y + s / 2), str(s), 13 if s > 30 else 11)
+        if s > 20: put(f, (x + s / 2, y + s / 2), str(s), 16 if s > 30 else 14)
         if w >= h: x += s; w -= s
         else: y += s; h -= s
 assert seen == [(4, 84), (3, 24), (2, 12)]

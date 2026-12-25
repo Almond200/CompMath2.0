@@ -55,7 +55,7 @@ M = [k for k in range(1, 18) if k % 5 == 0]; assert M == [5, 10, 15] and 17 // 5
 f = Fig("groups", "The numbers 1 to 17 in a row, in groups of five that end at 5, 10 and 15; the numbers 16 and 17 form no full group; a bracket marks the range from 10 to 17", "Three full groups up to $17$. From $10$ to $17$ we take away only the group up to $9$, that is $\\lfloor\\frac95\\rfloor=1$.", (.2, 17.8, -1.6, 1.5), width=520)
 for k in range(1, 18):
     if k in M: f.poly([(k - .45, -.45), (k + .45, -.45), (k + .45, .45), (k - .45, .45)], "ff")
-    box(f, k - .45, -.45, .9, .9, "key" if k in M else "aux"); put(f, (k, 0), str(k), 12)
+    box(f, k - .45, -.45, .9, .9, "key" if k in M else "aux"); put(f, (k, 0), str(k), 16)
 for g in range(3): path(f, [(5 * g + .6, .75), (5 * g + .6, 1.1), (5 * g + 5.4, 1.1), (5 * g + 5.4, .75)])
 path(f, [(9.6, -.75), (9.6, -1.1), (17.4, -1.1), (17.4, -.75)], "key2"); keep(f)
 
@@ -81,7 +81,7 @@ C = [sum(k % d == 0 for d in (2, 3, 4)) for k in range(1, 13)]; assert C == [0, 
 f = Fig("bulbs", "Twelve bulbs with the numbers 1 to 12 and below them the number of flips 0, 1, 1, 2, 0, 2, 0, 2, 1, 1, 0, 3; the bulbs with an odd number are filled", "Below each bulb is the number of flips.", (-1.6, 12.7, -1.6, .8), width=430)
 for k, c in enumerate(C, 1):
     if c % 2: f.poly([ray((k, 0), 10 * j, .42) for j in range(36)], "ff")
-    f.circle((k, 0), .42, "key" if c % 2 else "given"); put(f, (k, 0), str(k), 12); put(f, (k, -1.1), str(c))
+    f.circle((k, 0), .42, "key" if c % 2 else "given"); put(f, (k, 0), str(k), 15); put(f, (k, -1.1), str(c))
 put(f, (-.7, -1.1), "flips"); keep(f)
 # ---- problems drawn in the figure pass (2026-12-23) ----
 from quick import *  # noqa: F401,F403,E402

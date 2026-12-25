@@ -1347,7 +1347,7 @@ Vieta gives the same. After expanding, the equation is $2x^2-(a+2b+c)x+\ldots=0$
     "p-24s": {
       kind: "practice", slug: "2024-smt-general-10", answer: "5530", prompt: "Enter a number.",
       solution: String.raw`The roots are $r$ and $40-r$ with $r=1,2,\ldots,20$. The products $r(40-r)$ are all different. Their sum is
-$$40\cdot\frac{20\cdot21}2-\frac{20\cdot21\cdot41}6=8{,}400-2{,}870=5{,}530.$$
+$$\begin{aligned}40\cdot\frac{20\cdot21}2-\frac{20\cdot21\cdot41}6&=8{,}400-2{,}870\\&=5{,}530.\end{aligned}$$
 Here we used the sums of the first $20$ integers and of the first $20$ squares.`
     },
     "p-22b": {

@@ -1,5 +1,10 @@
 # Changelog
 
+**Eight displays and seven figures in the textbooks fit a phone (Claude, 2026-12-25; owner's request).** A run of every textbook page on GitHub found them once its measurements were right.
+
+- *Displays:* one line too long for a phone in A1.5, A2.4, N2.4, N3.9, C2.11, C2.12 and the reviews of Combinatorics & Probability II and Number Theory II, most of them since the commas in large numbers. Each is broken over two or three lines.
+- *Figures:* the small numbers in Figures 1.5 and 1.7 of N1.1, 3.4 of N1.3, 2.3 of N3.2, 7.2 of N3.7, 2.12 of C1.2 and 4.3 of C3.4 are larger. They were about 9 or 10 px on a phone, and the least is 11 (AUTHORING-STANDARD, "Readable on a phone").
+
 **The textbook page check no longer reports displays that fit a phone (Claude, 2026-12-25; owner's request).** After PR 779 GitHub reported displays wider than a phone's column on 21 pages. They fit: GitHub's browser rounds each letter's width to a whole pixel, which makes math about 2% wider than on a phone. The check now measures letters the way a phone does. The math is unchanged. A page that does not open within 20 seconds is now named and counted as a failure, where it used to stop the whole check without saying which page it was.
 
 **The card search index is rebuilt, and its benchmark has 60 new searches (Claude, 2026-12-25; owner's request).**

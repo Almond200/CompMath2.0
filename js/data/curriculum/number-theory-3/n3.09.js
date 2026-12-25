@@ -628,7 +628,7 @@ __A size bound.__ $n=2$ needs $\frac1a+\frac1b=1$ with $a\ne b$, impossible. For
 $$\frac12+\frac15+\frac18+\frac1{11}+\frac1{14}<0.99<1.$$
 
 __A witness for $n=8$.__
-$$\frac12+\frac15+\frac18+\frac1{11}+\frac1{20}+\frac1{41}+\frac1{110}+\frac1{1{,}640}=1,$$
+$$\begin{aligned}&\frac12+\frac15+\frac18+\frac1{11}\\&\qquad+\frac1{20}+\frac1{41}+\frac1{110}+\frac1{1{,}640}=1,\end{aligned}$$
 and every denominator is $\equiv2\pmod3$. The minimum is $\boxed{8}$. The congruence alone would allow $5$; the size bound removes it.`
     },
     "e-hmmt23": {

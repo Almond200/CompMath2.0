@@ -604,7 +604,7 @@ A sequence in both is a block of zeros next to a block of ones: all zeros, all o
       solution: String.raw`Read the condition as the official answer does: in each of the two fighting couples, the two partners may not sit side by side. Call the fighting couples $A$ and $B$, and use inclusion–exclusion on the events "the members of $A$ are adjacent" and "the members of $B$ are adjacent".
 
 If the members of $A$ are adjacent, glue them into one block, in $2$ orders, and arrange $7$ blocks: $2\cdot7!=10{,}080$ seatings. The same for $B$. If both couples are adjacent: $2\cdot2\cdot6!=2{,}880$. So the allowed seatings number
-$$\begin{aligned}8!-2\cdot10{,}080+2{,}880&=40{,}320-20{,}160+2{,}880\\&=23{,}040.\end{aligned}$$`
+$$\begin{aligned}&8!-2\cdot10{,}080+2{,}880\\&\qquad=40{,}320-20{,}160+2{,}880\\&\qquad=23{,}040.\end{aligned}$$`
     },
     "p-cmimc17": {
       kind: "practice", slug: "2017-cmimc-combinatorics-4",

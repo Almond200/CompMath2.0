@@ -65,7 +65,7 @@ f.seg((-16, 0), (16, 0))
 for x in range(-12, 13, 6): f.seg((x, -0.5), (x, 0.5), "key2" if x in (0, 6) else "aux")
 for x in plus: f.dot((x, 0), 4.5); text_at(f, (x, 0.95), "+", 17)
 for x in minus: f.circle((x, 0), 0.32, "key"); text_at(f, (x, 0.95), "−", 17)
-for x in (-12, -6, 0, 6, 12): text_at(f, (x, -1.05), str(x).replace("-", "−"), 12)
+for x in (-12, -6, 0, 6, 12): text_at(f, (x, -1.05), str(x).replace("-", "−"), 16)
 keep(f)
 
 # ---- handouts ----

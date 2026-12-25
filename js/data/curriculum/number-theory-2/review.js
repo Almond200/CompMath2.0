@@ -61,7 +61,7 @@ The two primes are $23$ and $29$, with sum $52$.`
       solution: String.raw`The largest fraction below $\frac{1257}{2009}$ with a bounded denominator is its left neighbor. By {{go:N2.9:thm-neighbors|Farey neighbors}}, a fraction $\frac pq$ with $1257q-2009p=1$ has no fraction between it and $\frac{1257}{2009}$ unless that fraction's denominator is at least $q+2009$. So finding the answer means solving one linear congruence, $1257q\equiv1\pmod{2009}$: $q$ is the {{go:N2.1:def-inverse|inverse}} of $1257$.
 
 First, $2009=7^2\cdot41$ and $1257=3\cdot419$ are coprime, so the inverse exists. The Euclidean algorithm gives
-$$1257\cdot366-2009\cdot229=460{,}062-460{,}061=1.$$
+$$\begin{aligned}1257\cdot366-2009\cdot229&=460{,}062-460{,}061\\&=1.\end{aligned}$$
 So $\frac{229}{366}<\frac{1257}{2009}$, and every fraction strictly between them has denominator at least $366+2009>2009$. No element of $S$ is larger than $\frac{229}{366}$, which is in lowest terms because $229$ and $366$ satisfy an equation with right side $1$. So $p_0+q_0=229+366=595$.`
     },
     "rv-pumac08": {
