@@ -1,5 +1,11 @@
 # Changelog
 
+**Code clean-up, part 6: one suggestion list for the search boxes (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
+
+- The main search, the settings search, the contest finder, the past paper, topic and card pickers and "Search this book..." each had their own copy of the code that opens and closes the list, moves the highlight and answers the arrow keys, Enter and Escape. They now share `js/suggest-list.js`, and each keeps only its own search and rows.
+- Compared before and after: about 2,200 steps (typing, arrow keys, Enter, Escape, pointing, clicking, leaving) over the seven boxes gave the same rows, highlight, field and page each time.
+- Two small fixes for screen readers: the message that no contest matches is no longer marked as a choice, and the topic picker no longer points to a row that is gone when nothing matches.
+
 **Code clean-up, part 5: one list of contest facts (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
 
 - `js/contest-facts.js` has one row for each of the 38 contests: its heading, series, color, short name, time limit, answer format, other names, statements folder and credit line, and archive. Six files each kept some of this in lists of their own, so a new contest had to be added in about ten places. Its row, its color in `css/styles.css` and its credits paragraph are now enough.
