@@ -43,7 +43,10 @@ const fails = [];
 const fail = m => { fails.push(m); console.log("FAIL", m); };
 
 (async () => {
-  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
+  // Without this, Chromium on GitHub's Linux rounds each letter's width to a whole pixel, which makes math about
+  // 2% wider than on a phone, and displays that fit a phone are reported as too wide.
+  const args = ["--font-render-hinting=none"];
+  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME, args } : { args });
   // ---------- 1. rendering ----------
   const seen = {};   // "G2.3|Example 3.1" -> pages
   // The four views are independent, so they are checked at the same time, each in its own browser context.
@@ -53,7 +56,8 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
     const pg = await ctx.newPage(); const errs = [];
     pg.on("pageerror", e => errs.push(e.message)); pg.on("console", m => { if (m.type() === "error") errs.push(m.text()); });
     for (const [p, chap] of PAGES) {
-      await pg.goto(BASE + "/" + p); await pg.waitForSelector(".cp-root", { timeout: 20000 });
+      await pg.goto(BASE + "/" + p);
+      if (!await pg.waitForSelector(".cp-root", { timeout: 20000 }).catch(() => null)) { fail(`${width}/${theme} ${p}: the page did not open in 20 seconds`); continue; }
       await pg.waitForFunction(() => [...document.querySelectorAll("[data-cp-statement]")].every(e => !e.hidden), null, { timeout: 15000 }).catch(() => {});
       await pg.waitForTimeout(150);
       const refresher = pg.locator(".cp-refresher");

@@ -1,5 +1,7 @@
 # Changelog
 
+**The textbook page check no longer reports displays that fit a phone (Claude, 2026-12-25; owner's request).** After PR 779 GitHub reported displays wider than a phone's column on 21 pages. They fit: GitHub's browser rounds each letter's width to a whole pixel, which makes math about 2% wider than on a phone. The check now measures letters the way a phone does. The math is unchanged. A page that does not open within 20 seconds is now named and counted as a failure, where it used to stop the whole check without saying which page it was.
+
 **The card search index is rebuilt, and its benchmark has 60 new searches (Claude, 2026-12-25; owner's request).**
 
 - *The index:* 83 cards moved in the search by meaning, after the rewording of 2026-12-25. The lesson index and the index of problems by their text are made from the same word table, so they were rebuilt too.
