@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | A walk through the app as a student, mending what gets in the way, then the 2026 papers (PLAN.md, "What is left", 1 and 2) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress |
+| Claude | The 2026 papers: checking those in the app and adding the ones posted since (PLAN.md, "What is left", 1) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | A walk through the app as a student, mending what got in the way | [#792](https://github.com/Almond200/CompMath2.0/pull/792) and the one after | 2026-12-25 |
 | Claude | The figure pass, second round: Geometry I to III, and the visual problems of algebra, combinatorics and number theory | [#789](https://github.com/Almond200/CompMath2.0/pull/789), [#790](https://github.com/Almond200/CompMath2.0/pull/790) and the one after | 2026-12-25 |
 | Claude | The documentation brought up to date: the Markdown files checked against the app, and the false "216 of 793 cards" removed at its source | [#787](https://github.com/Almond200/CompMath2.0/pull/787) and [#788](https://github.com/Almond200/CompMath2.0/pull/788) | 2026-12-25 |
 | Claude | The contest finder reads a year that is still being typed | [#786](https://github.com/Almond200/CompMath2.0/pull/786) | 2026-12-25 |

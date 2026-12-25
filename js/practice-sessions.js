@@ -150,7 +150,7 @@
       const deadline = set.clock.deadline;
       set.clock.remainingMs = timeLeft(set, now);
       if (set.clock.remainingMs === 0) {
-        set.status = 'finished'; set.timedOut = true; set.finishedAt = Number.isFinite(deadline) ? deadline : now;
+        set.status = 'finished'; set.current = 0; set.timedOut = true; set.finishedAt = Number.isFinite(deadline) ? deadline : now;
         set.clock.deadline = null;
       }
     }
@@ -171,7 +171,8 @@
   }
   function finish(set, now = Date.now()) {
     checkpoint(set, now);
-    if (set.status !== 'finished') set.finishedAt = now;
+    // The review of a finished set starts at its first problem.
+    if (set.status !== 'finished') { set.finishedAt = now; set.current = 0; }
     if (set.clock) set.clock.deadline = null;
     set.status = 'finished';
   }

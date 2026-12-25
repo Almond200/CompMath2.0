@@ -18,7 +18,7 @@
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** the walk through the app (item 1 below), then the 2026 papers (item 2).
+**Running:** the 2026 papers (item 1 below). The walk through the app is finished (CHANGELOG, 2026-12-25).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -26,16 +26,15 @@
 
 ### Asked for
 
-1. **Use the app as a student would** (owner, 2026-12-25). Follow real study paths between Learn, the cards and Practice, on a computer and a phone, and mend what gets in the way.
-2. **The 2026 papers** (owner, 2026-12-25), after that: check the problems of the papers that are in the app, and add the contests that have been posted since (`tools/add-problems.py`). Still missing on 2026-12-25: PUMaC and SMT 2026; the ten 2026 Math Prize for Girls filings are to be checked again when the official solutions appear.
+1. **The 2026 papers** (owner, 2026-12-25): check the problems of the papers that are in the app, and add the contests that have been posted since (`tools/add-problems.py`). Still missing on 2026-12-25: PUMaC and SMT 2026; the ten 2026 Math Prize for Girls filings are to be checked again when the official solutions appear.
 
-After these two, stop and explain the small study features (5) to the owner.
+After that, stop and explain the small study features (4) to the owner.
 
 ### Long term, when the owner asks
 
-3. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
-4. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-5. **Small study features,** such as a study history or sharing lists.
+2. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
+3. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+4. **Small study features,** such as a study history or sharing lists.
 
 ### Not wanted (owner)
 

@@ -1048,7 +1048,7 @@ window.AppPracticePage = function (app) {
     const inlinePaper = paper && app.archiveStatement(p);
     const external = p && !paper && externalPracticePrompt(p);
     const typedAnswer = aime || exact || paper;
-    const exactLabel = practiceExactLabel(exact);
+    const exactLabel = aime ? 'Whole number from 0 to 999' : practiceExactLabel(exact);
     const paperNum = paper ? (p.ref.match(/Problem\s+(\d+)$/) || [])[1] : null, paperWhere = paper && /artofproblemsolving/.test(p.url) ? "AoPS" : "the official paper";
     const acceptedChoices = practiceSessions.choiceAnswers(slug);
     const correct = voidNote ? '' : !paper && exact ? exact.answers.map(value => exactAnswerHtml(value, exact)).join(' or ') :
@@ -1138,6 +1138,7 @@ window.AppPracticePage = function (app) {
       practiceSessions.finish(set);
       savePractice();
       redraw();
+      window.scrollTo(0, 0);
       updatePageTitle(getRoute()); window.AppAccessibility.focusMain();
     };
     $content.querySelector('#finish-practice')?.addEventListener('click', () => submitPractice(false));
