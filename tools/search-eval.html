@@ -81,7 +81,7 @@ async function load() {
 }
 
 function run(api) {
-  const rows = CASES.map(([q, want, group]) => {
+  const rows = CASES.map(([q, want, group, added]) => {
     // `want` is one id or several equally-acceptable ones; score the best-placed.
     const accept = Array.isArray(want) ? want : [want];
     let ids = [];
@@ -92,13 +92,25 @@ function run(api) {
       const r = ids.indexOf(a) + 1;
       if (r && (!rank || r < rank)) rank = r;      // 0 when none is in the top 10
     }
-    return { q, want: accept.join(" | "), group, rank, got: ids.slice(0, 3), err };
+    return { q, want: accept.join(" | "), group, added, rank, got: ids.slice(0, 3), err };
   });
+  return { ...score(rows), rows };
+}
+
+// The original 187 searches and each later batch (a case's fourth item, the month it was
+// added) are scored apart, so a new batch never moves the figure past results compare with.
+function score(rows) {
   const n = rows.length;
   const top1 = rows.filter(r => r.rank === 1).length;
   const top3 = rows.filter(r => r.rank >= 1 && r.rank <= 3).length;
   const mrr = rows.reduce((s, r) => s + (r.rank ? 1 / r.rank : 0), 0) / n;
-  return { n, top1, top3, mrr, rows };
+  return { n, top1, top3, mrr };
+}
+
+function sets(rows) {
+  const by = {};
+  rows.forEach(r => { const k = r.added || "original"; (by[k] = by[k] || []).push(r); });
+  return Object.fromEntries(Object.entries(by).map(([k, v]) => [k, score(v)]));
 }
 
 function pct(a, b) { return (100 * a / b).toFixed(1) + "%"; }
@@ -121,9 +133,12 @@ function render(res) {
   });
 
   $("#stats").innerHTML =
-    stat(pct(res.top1, res.n), "top-1 (" + res.top1 + "/" + res.n + ")") +
-    stat(pct(res.top3, res.n), "top-3") +
-    stat(res.mrr.toFixed(3), "MRR") +
+    Object.entries(sets(res.rows)).map(([k, s]) => {
+      const name = k === "original" ? "original" : "added " + k;
+      return stat(s.top1 + "/" + s.n, name + " top-1") + stat(s.top3 + "/" + s.n, name + " top-3") +
+        stat(s.mrr.toFixed(3), name + " MRR");
+    }).join("") +
+    stat(pct(res.top1, res.n), "all top-1 (" + res.top1 + "/" + res.n + ")") +
     (BASE ? stat(improved, "improved") + stat(regressed, "REGRESSED") : "") +
     Object.entries(byGroup).map(([g, v]) => stat(pct(v.top1, v.n), g + " top-1")).join("");
 
@@ -168,8 +183,8 @@ $("#save").onclick = () => {
   if (!LAST) return;
   const blob = new Blob([JSON.stringify(
     { when: new Date().toISOString(), top1: LAST.top1, top3: LAST.top3, n: LAST.n,
-      mrr: +LAST.mrr.toFixed(4),
-      rows: LAST.rows.map(r => ({ q: r.q, want: r.want, rank: r.rank })) }, null, 1)],
+      mrr: +LAST.mrr.toFixed(4), sets: sets(LAST.rows),
+      rows: LAST.rows.map(r => ({ q: r.q, want: r.want, rank: r.rank, added: r.added })) }, null, 1)],
     { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob); a.download = "eval-baseline.json"; a.click();

@@ -1,10 +1,24 @@
 {
- "when": "2026-11-09T02:05:07.671Z",
- "top1": 160,
- "top3": 181,
- "n": 187,
- "mrr": 0.91,
- "cards": 774,
+ "when": "2026-12-25",
+ "top1": 216,
+ "top3": 234,
+ "n": 247,
+ "mrr": 0.9142,
+ "sets": {
+  "original": {
+   "n": 187,
+   "top1": 167,
+   "top3": 181,
+   "mrr": 0.931
+  },
+  "2026-12": {
+   "n": 60,
+   "top1": 49,
+   "top3": 53,
+   "mrr": 0.8617
+  }
+ },
+ "cards": 793,
  "backend": "model2vec",
  "vectorsPerCard": 4,
  "rows": [
@@ -116,7 +130,7 @@
   {
    "q": "expected value",
    "want": "expected-value",
-   "rank": 2
+   "rank": 1
   },
   {
    "q": "euler's totient function",
@@ -136,7 +150,7 @@
   {
    "q": "lucas theorem",
    "want": "lucas-theorem",
-   "rank": 2
+   "rank": 1
   },
   {
    "q": "chinese remainder theorem",
@@ -290,8 +304,8 @@
   },
   {
    "q": "gambler's ruin",
-   "want": "states-recursion-prob",
-   "rank": 2
+   "want": "gamblers-ruin | states-recursion-prob",
+   "rank": 1
   },
   {
    "q": "coupon collector",
@@ -351,7 +365,7 @@
   {
    "q": "most edges without a triangle",
    "want": "turans-theorem",
-   "rank": 3
+   "rank": 1
   },
   {
    "q": "draw without lifting your pencil",
@@ -371,7 +385,7 @@
   {
    "q": "prove no integer solutions exist",
    "want": "choose-modulus",
-   "rank": 7
+   "rank": 8
   },
   {
    "q": "trap a number between consecutive squares",
@@ -531,7 +545,7 @@
   {
    "q": "how many divisors does a number have",
    "want": "number-of-divisors",
-   "rank": 3
+   "rank": 1
   },
   {
    "q": "sum of all divisors of n",
@@ -575,8 +589,8 @@
   },
   {
    "q": "regions formed by chords of a circle",
-   "want": "moser-circle",
-   "rank": 2
+   "want": "plane-regions",
+   "rank": 7
   },
   {
    "q": "maximum regions from n lines",
@@ -711,7 +725,7 @@
   {
    "q": "recurrance relation",
    "want": "linear-recurrence",
-   "rank": 3
+   "rank": 2
   },
   {
    "q": "pythagorean theorm",
@@ -751,7 +765,7 @@
   {
    "q": "length of segment in triangle from one vertex to opposite side",
    "want": "stewarts-theorem",
-   "rank": 2
+   "rank": 1
   },
   {
    "q": "cevian length",
@@ -766,7 +780,7 @@
   {
    "q": "perpendicular from a vertex to the opposite side",
    "want": "orthocenter-properties | altitude-bisector-angle",
-   "rank": 8
+   "rank": 10
   },
   {
    "q": "radius of the circle passing through all three vertices",
@@ -776,7 +790,7 @@
   {
    "q": "radius of the circle touching all three sides",
    "want": "inradius-area",
-   "rank": 2
+   "rank": 3
   },
   {
    "q": "permutation where nothing stays in its original place",
@@ -916,7 +930,7 @@
   {
    "q": "is this equation an ellipse or a hyperbola",
    "want": "conic-classification",
-   "rank": 0
+   "rank": 1
   },
   {
    "q": "ray from one focus bounces to the other",
@@ -942,6 +956,366 @@
    "q": "which numbers have an odd number of divisors",
    "want": "number-of-divisors",
    "rank": 1
+  },
+  {
+   "q": "parking functions",
+   "want": "parking-functions",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "nesbitt",
+   "want": "nesbitt-inequality",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "intermediate value theorem",
+   "want": "intermediate-value-theorem",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "monge's theorem",
+   "want": "monges-theorem",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "cayley hamilton theorem",
+   "want": "cayley-hamilton",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "partial fraction decomposition",
+   "want": "partial-fractions",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "lagrange interpolation",
+   "want": "lagrange-interpolation-formula | lagrange-interpolation",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "erdos ko rado",
+   "want": "erdos-ko-rado",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "cyclotomic polynomials",
+   "want": "cyclotomic-polynomials",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "wlog",
+   "want": "wlog-symmetry",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "humpty point",
+   "want": "humpty-queue-points",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "root bc inversion",
+   "want": "sqrt-bc-inversion",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "uvw",
+   "want": "uvw-method",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "moving points",
+   "want": "zacks-lemma",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "engineers induction",
+   "want": "small-cases-pattern",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "knights and knaves",
+   "want": "truth-tellers-logic",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "how much grass can a goat on a rope reach around a barn",
+   "want": "tethered-animal",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "how many times does a coin turn when it goes around another coin",
+   "want": "rolling-without-slipping",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "big cube dipped in paint then cut into little cubes",
+   "want": "painted-cubes",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "fold one corner of a rectangle onto the opposite corner",
+   "want": "folded-paper",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "ball bouncing off the sides of a pool table",
+   "want": "unfold-the-bounces",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "biggest ball that fits inside an ice cream cone",
+   "want": "cone-insphere",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "all the points at most 1 away from a square",
+   "want": "steiner-neighborhood",
+   "rank": 0,
+   "added": "2026-12"
+  },
+  {
+   "q": "price goes up 20% and then down 20%",
+   "want": "percent-change",
+   "rank": 0,
+   "added": "2026-12"
+  },
+  {
+   "q": "chickens and cows with 30 heads and 84 legs",
+   "want": "assume-all-one-kind | linear-elimination",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "you lose a point for every question you get wrong on the test",
+   "want": "scoring-rules",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "how old will she be when her dad is twice her age",
+   "want": "age-problems",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "which phone plan is cheaper after how many minutes",
+   "want": "break-even-plans",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "problem makes up its own symbol like a star b",
+   "want": "defined-operation",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "squaring both sides gave me an answer that doesn't work",
+   "want": "transforming-equations",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "polynomial with fractions in it that always comes out whole",
+   "want": "integer-valued-polynomials",
+   "rank": 4,
+   "added": "2026-12"
+  },
+  {
+   "q": "what day of the week will it be 100 days from now",
+   "want": "calendar-problems",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "how many times do you write a 7 going from 1 to 1000",
+   "want": "digit-occurrences",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "two lights blink at different speeds when do they blink together",
+   "want": "lcm-common-multiples | gcd-lcm-product",
+   "rank": 9,
+   "added": "2026-12"
+  },
+  {
+   "q": "two primes that add up to an odd number",
+   "want": "only-even-prime",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "ways to pay 47 cents with nickels dimes and pennies",
+   "want": "coins-and-prices",
+   "rank": 0,
+   "added": "2026-12"
+  },
+  {
+   "q": "how many games if everybody plays everybody",
+   "want": "round-robin-tournaments | handshakes-diagonals",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "cover a chessboard with dominoes",
+   "want": "tiling-a-board | coloring-arguments",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "pull two marbles out of a bag and keep them",
+   "want": "drawing-without-replacement | hypergeometric",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "trees planted every 10 feet along a road",
+   "want": "fencepost-counting",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "fewest switches to sort a row of books",
+   "want": "inversions-adjacent-swaps",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "win a game by copying what the other player does",
+   "want": "strategy-stealing",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "assume the opposite and get something impossible",
+   "want": "proof-by-contradiction",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "isoceles triangle",
+   "want": "isosceles-triangle",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "simillar triangles",
+   "want": "triangle-similarity | similar-figures-ratios",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "three circles all touching each other find the radius",
+   "want": "triangle-of-centers | tangent-circle-packing | descartes-circle-theorem",
+   "rank": 2,
+   "added": "2026-12"
+  },
+  {
+   "q": "how do i solve two equations with two unknowns",
+   "want": "linear-elimination | cramers-rule",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "how do i raise a matrix to the 100th power",
+   "want": "matrix-power-diagonalizing | matrix-multiplication",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "last digits of a really big fibonacci number",
+   "want": "fibonacci-doubling | pisano-periods",
+   "rank": 2,
+   "added": "2026-12"
+  },
+  {
+   "q": "how do you prove there is only one answer",
+   "want": "proving-uniqueness",
+   "rank": 5,
+   "added": "2026-12"
+  },
+  {
+   "q": "how many triangles are in this picture",
+   "want": "counting-shapes",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "area of a regular octagon",
+   "want": "regular-octagon | regular-polygon-area",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "distance between two parallel lines",
+   "want": "parallel-lines-distance",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "angle between two faces of a pyramid",
+   "want": "dihedral-angle",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "area between a parabola and a line",
+   "want": "parabolic-segment-area",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "sum of the first n fourth powers",
+   "want": "higher-power-sums",
+   "rank": 2,
+   "added": "2026-12"
+  },
+  {
+   "q": "when is a polynomial greater than zero",
+   "want": "sign-chart",
+   "rank": 7,
+   "added": "2026-12"
+  },
+  {
+   "q": "number of edges in a tree",
+   "want": "tree-basics",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "chance the product of two random numbers is less than a half",
+   "want": "product-of-uniforms | geometric-probability",
+   "rank": 1,
+   "added": "2026-12"
+  },
+  {
+   "q": "number that leaves the same remainder when divided into three numbers",
+   "want": "subtract-equal-remainders",
+   "rank": 2,
+   "added": "2026-12"
   }
  ]
 }
