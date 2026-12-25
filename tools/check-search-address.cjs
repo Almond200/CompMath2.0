@@ -46,9 +46,11 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   assert(back && back.card === place.card && Math.abs(back.top - place.top) < 60, 'Back returns to the same place: ' + JSON.stringify([place, back]));
 
   // Emptying the box returns to where the search began, and the box keeps the focus.
+  // The address names the group in view, so it is read here rather than taken from the first visit.
+  const from = await page.evaluate(() => location.hash);
   await box.click(); await box.pressSequentially('ptolemy', { delay: 30 }); await results.waitFor();
   await box.fill('');
-  await at('#/formulas/geometry/circles');
+  await at(from);
   assert.equal(await page.evaluate(() => document.activeElement.id), 'search-input');
 
   await page.goto(base + '/#/special/search/angle%20bisector');

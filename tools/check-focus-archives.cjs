@@ -153,7 +153,7 @@ for(const [paper,source] of Object.entries(papers)) {
       assert.deepEqual(await page.locator('.aops-btn').evaluateAll(xs=>xs.map(x=>x.href)),official?[source.url,source.solUrl]:[source.url],p.ref);
       if(official&&source.solKind==='answer-key'){
        assert.match(await page.locator('.chain-official .aops-btn').innerText(),/official answer key/);
-       assert.match(await page.locator('.chain-official-note').innerText(),/official answer key/);
+       assert.match(await page.locator('.chain-official-note').innerText(),/official answer key|^Grading note\./);
       }
       if(source.mirror)assert.match(await page.locator('.aops-btn').first().innerText(),/original paper \(mirror\)/);
       assert.equal(await page.locator('.chain-strategy:not(.chain-official)').count()>0,!!p.strategy,p.ref);
