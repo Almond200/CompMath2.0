@@ -3537,7 +3537,7 @@ Take a split with the largest product and look at its parts. A $1$ is wasteful: 
 
 Three $2$'s lose to two $3$'s, which have the same sum $6$ but $8 \lt 9$, so there are at most two $2$'s. The count of $2$'s is then forced by $n \bmod 3$: none when $r = 0$, two when $r = 1$ (that is, $4 \cdot 3^{q-1}$), and one when $r = 2$.
 
-For real parts, [[am-gm|AM–GM]] makes $k$ parts with sum $s$ best when all equal $\frac sk$, giving $\left(\frac sk\right)^k$. As a function of a real $k$ this peaks where $\frac sk = e$, which explains why $3$, the integer nearest $e \approx 2.718$, is the best integer part.
+For real parts, AM–GM makes $k$ parts with sum $s$ best when all equal $\frac sk$, giving $\left(\frac sk\right)^k$. As a function of a real $k$ this peaks where $\frac sk = e$, which explains why $3$, the integer nearest $e \approx 2.718$, is the best integer part.
 
 ## Useful observations
 - Writing $n = 3q + r$ gives the split at once: $r = 0$ gives $3^q$; $r = 1$ gives $4 \cdot 3^{q-1}$, since a leftover $1$ and a $3$ become a $4$ (or two $2$'s); $r = 2$ gives $2 \cdot 3^q$.
@@ -6539,7 +6539,7 @@ Choose the operation that sends the angles already on the page to another angle 
 - [[trig-telescoping-product]]: supply $\sin x$ to a chain of doubling cosines. Three uses of [[double-angle|the sine double-angle identity]] give $8\sin x\cos x\cos 2x\cos 4x=\sin 8x$.
 - [[reduction-identities]]: with denominator $n$, reduce the numerator modulo $2n$ and reflect about $0$ or $\pi$. For example, $\cos(8\pi/7)=\cos(6\pi/7)$, while $\cos(8\pi/7)=-\cos(\pi/7)$.
 - [[trig-power-reduction]]: if $S=a+b+c$ is known, then $ab+bc+ca=(S^2-a^2-b^2-c^2)/2$. For $a,b,c$ equal to the cosines of $2\pi/7,4\pi/7,6\pi/7$, doubling permutes the three cosine values. Thus $a^2+b^2+c^2=(3+S)/2$.
-- [[chebyshev-polynomials]]: look for an integer $m$ for which all the angles have the same $\cos(m\theta)$. For $20^\circ,100^\circ,140^\circ$, tripling gives cosine $1/2$ each time. By [[triple-angle|the triple-angle identity]], their three distinct cosines are precisely the roots of $8u^3-6u-1=0$. Now [[vietas-general|Vieta's formulas]] give their product as $1/8$.
+- [[chebyshev-polynomials]]: look for an integer $m$ for which all the angles have the same $\cos(m\theta)$. For $20^\circ,100^\circ,140^\circ$, tripling gives cosine $1/2$ each time. By [[triple-angle|the triple-angle identity]], their three distinct cosines are precisely the roots of $8u^3-6u-1=0$. Now [[vietas-general|Vieta's Formulas]] give their product as $1/8$.
 
 ## Common traps
 - When dividing by $\sin d$ or $\sin x$, check the angles that make the divisor zero in the original expression.

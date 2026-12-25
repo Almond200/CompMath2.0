@@ -11,11 +11,13 @@ load("js/data/examples-supplement.js");
 load("js/data/problems/geometry-problems.js");
 load("js/data/problems/extra-problems.js");
 var E = window.MATH_EXAMPLES || {}, P = window.MATH_PROBLEMS || {};
+// A comma in a large number is written 2{,}048; it is one number.
+function bare(t) { return String(t).replace(/\{,\}/g, ""); }
 function toks(t) {
-  return String(t).toLowerCase().replace(/\\[a-z]+/g, " ").replace(/[^a-z0-9 ]/g, " ")
+  return bare(t).toLowerCase().replace(/\\[a-z]+/g, " ").replace(/[^a-z0-9 ]/g, " ")
     .split(/\s+/).filter(function (w) { return w.length > 2 || /\d/.test(w); });
 }
-function nums(t) { return (String(t).match(/\d+(\.\d+)?/g) || []).sort().join(","); }
+function nums(t) { return (bare(t).match(/\d+(\.\d+)?/g) || []).sort().join(","); }
 Object.keys(P).forEach(function (id) {
   var ex = E[id]; if (!ex) return;
   var exs = Array.isArray(ex) ? ex : [ex];

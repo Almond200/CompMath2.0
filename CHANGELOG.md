@@ -1,5 +1,11 @@
 # Changelog
 
+**Suggestions can be clicked in Safari, and what GitHub's checks caught today (Claude, 2026-12-25; owner's request).**
+
+- In Safari, pressing the mouse on a suggestion took focus out of the search box, so the list closed before the click landed. This was so in the contest finder, Practice's paper, topic and card pickers, and "Search this book...". The shared list (`js/suggest-list.js`) now keeps focus in the box while a row is pressed, as the main and settings searches already did. Tried with an imitation of Safari's focus rule, not in Safari itself.
+- *Two card slips:* the Maximum Product with a Fixed Sum card links AM–GM at its first mention, and "Vieta's Formulas" has its capitals on the trigonometric sums card.
+- *Two checks brought up to date:* the check for repeated examples reads $2{,}048$ as one number, and the Arena check expects the fold-out arrow that replaced ▸.
+
 **Code clean-up, part 6: one suggestion list for the search boxes (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
 
 - The main search, the settings search, the contest finder, the past paper, topic and card pickers and "Search this book..." each had their own copy of the code that opens and closes the list, moves the highlight and answers the arrow keys, Enter and Escape. They now share `js/suggest-list.js`, and each keeps only its own search and rows.
