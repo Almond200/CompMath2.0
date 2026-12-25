@@ -151,6 +151,10 @@ html[data-text="larger"] { --tx: 1.3; }
    the taller narrow-screen bar is handled by the same rule. */
 html { scroll-behavior: smooth; scrollbar-gutter: stable;
        scroll-padding-top: calc(var(--topbar-h) + 12px); }
+/* The bar's own controls sit inside those obscured pixels, so on focus, and again on every key typed
+   in the search box, the browser scrolled the page up to bring them out, and never got there because
+   the bar moves with the page. While one of them has the focus, nothing counts as obscured. */
+html:has(.topbar :focus) { scroll-padding-top: 0; }
 
 body {
   margin: 0;
