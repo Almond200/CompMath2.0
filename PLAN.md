@@ -34,10 +34,10 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 2. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
 3. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-4. **Small study features,** such as a study history or sharing lists.
 
 ### Not wanted (owner)
 
+- A study history page or links for sharing lists: Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25).
 A proof-writing book (2026-12-24); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
 
 **On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; `QUESTIONS.md`, LQ9).

@@ -762,7 +762,7 @@ window.AppPracticePage = function (app) {
       ? 'The answer was checked independently from the official problem paper.' : ''));
     return `<div class="practice-explanation"><h4>How this problem works</h4>
       ${fallback ? `<p class="prob-note">${escapeAttr(fallback)}</p>` : ''}
-      ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource), {includeStudy:false, gradingNote:note})}</div>`;
+      ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource && !p.solAops), {includeStudy:false, gradingNote:note})}</div>`;
   }
   // Open in app and Open in AoPS under a solution's three columns (practice review, textbooks).
   function solutionLinksHtml(p, showSource = true) {
@@ -1075,7 +1075,7 @@ window.AppPracticePage = function (app) {
       </section>
       <section class="sh-section practice-question"><h3>Problem ${practiceProblemNumber(set, set.current)}${p && (!mock || finished) ? ' · ' + (finished ? `<a class="practice-prob-link" href="#/problem/${p.slug}">${escapeAttr(refShort(p.ref))}</a>` : escapeAttr(refShort(p.ref))) : ''}</h3>
         ${paper ? `${inlinePaper ? `<div class="practice-set-st" data-slug="${p.slug}" hidden><div class="prob-statement"></div></div>` : ''}
-          <div class="practice-paper"><p data-statement-fallback>${finished ? `This is Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, read in ${paperWhere}. ${p.solUrl ? 'Compare your answer with the official solution and mark it below.' : 'Check your answer and mark it below.'}` : `This problem is read in ${paperWhere}: open it, find Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, and enter your answer below. ${p.solUrl ? 'When you review, you check it against the official solution.' : 'You can check your answer during review.'}`}</p><a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${app.problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
+          <div class="practice-paper"><p data-statement-fallback>${finished ? `This is Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, read in ${paperWhere}. ${p.solUrl && !p.solAops ? 'Compare your answer with the official solution and mark it below.' : 'Check your answer and mark it below.'}` : `This problem is read in ${paperWhere}: open it, find Problem ${paperNum}${paperWhere === "AoPS" ? "" : ` of ${escapeAttr(p.cname)}`}, and enter your answer below. ${p.solUrl && !p.solAops ? 'When you review, you check it against the official solution.' : 'You can check your answer during review.'}`}</p><a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${app.problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
           : external ? `<div class="practice-paper"><p>Read Problem ${p.num} in the original paper.</p><a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${app.problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`
           : p ? `<div class="practice-set-st" data-slug="${p.slug}"><div class="prob-statement">Loading statement…</div></div>` : '<p>This problem is no longer available in the current database.</p>'}
         ${finished ? `</section><section class="sh-section practice-review detail"><h3>${voidNote ? "Voided" : "Your answer"}</h3>

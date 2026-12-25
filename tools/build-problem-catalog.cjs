@@ -60,7 +60,7 @@ const rows = db.map((entry, i) => {
   const url = entry.url || archive?.url || sources.officialPdf(entry.ref, 'problems') || fallback;
   const officialSolution = archive?.solUrl || sources.officialPdf(entry.ref, 'solutions');
   const urlLabel = sources.linkLabel(fam);
-  const aopsSolution = !officialSolution && !entry.strategy && urlLabel === 'AoPS' && !!fallback;
+  const aopsSolution = !officialSolution && urlLabel === 'AoPS' && !!fallback;
   const source = intern(links, linkIds, [urlLabel === "AoPS" && url === fallback ? true : url, officialSolution || (aopsSolution ? true : null),
     archive?.solKind || null, !!archive?.mirror, aopsSolution, urlLabel]);
   const rating = window.MATH_PROBLEM_RATINGS.ratings[slug];
