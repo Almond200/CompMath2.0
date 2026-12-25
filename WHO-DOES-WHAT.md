@@ -17,32 +17,33 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The card search index rebuilt, 60 new benchmark searches, and GitHub's checks on `main` | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | Done (PRs 780, 781 and the one after). |
-| Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | `claude/channel-1` | 2026-12-25 | Done (PR 765 and the one after). |
-| Claude | Code clean-up: styles set twice, styles and code nothing uses, notes that point to the wrong place | `claude/code-cleanup` | 2026-12-25 | Done, parts 1 to 4 (PRs 760, 762, 763, 764) part 5, one list of contest facts (PR 772), and part 6, one shared suggestion list for the search boxes. |
-| Claude | The 22 contest typos, checked against the official papers | `claude/contest-typos` | 2026-12-25 | Done: 20 are the contests' own, 2 fixed (PR 758). |
-| Claude | One style for the choice buttons in Practice and Arena; the new rule on checks | `claude/channel-1` | 2026-12-25 | Done. |
-| Claude | A preview for every setting that can show one | `claude/channel-1` | 2026-12-25 | Done. |
-| Claude | Quick content fixes: wrong lines, wording, study lists, card openings, Ceva outside the triangle | `claude/content-fixes` | 2026-12-25 | Done (PRs 755, 756 and the one after). |
-| Claude | Style pass: titles, dashes, contractions, American spelling, AM–GM, commas in large numbers | `claude/content-fixes` | 2026-12-25 | Done. |
-| Claude | Four fixes from the interface and storage audit: keeping saved progress, backups without Arena's storage, dropped connections, popups on Back | `claude/channel-1` | 2026-12-25 | Done. |
-| Claude | The content review's fixes: ratings of ten contests, Volume I practice order, a way in for beginners, study lists, a marked first pass (PLAN.md, "Start here", 7) | `claude/content-fixes` | 2026-12-24 | Done. |
-| Claude | Small interface changes from the owner: black flags, one set of rules for links, Arena's starting choice, the Settings preview arrows | `claude/small-ui-changes` | 2026-12-25 | Done. |
-| Claude | The app's remaining issues: two tabs, loading failures, search addresses, browser checks on GitHub, small fixes, splitting `js/app.js` (PLAN.md, "Start here", 6) | `claude/channel-1` | 2026-12-24 | Done. |
-| Claude | Topics a reader recommended: four new sections and five additions in the textbooks (CR-20) | `claude/loving-hopper-0ipw9l` | 2026-12-24 | Done. |
-| Claude | The figure pass, second round: the items the first round left without a figure, G2.2 to G2.6 first, then the rest of PLAN.md, "Start here", 3 | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress; CHANGELOG lists the finished chapters. |
-| Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/loving-hopper-0ipw9l` | 2026-12-23 | First round done 2026-12-24 ([guide](tools/curriculum/figures/pass/README.md)). |
-| Claude | Recent contests the archive lacks (2026 MMATHS and others), with keys, tags, ratings and follow-ups; then finding problems by their statement text | `claude/loving-hopper-0ipw9l` | 2026-12-24 | Done. |
-| Claude | Lessons in the main search | `claude/clever-goodall-4l3odz` | 2026-12-23 | Done. |
-| Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook | `claude/channel-1` | 2026-12-12 | Taken up as the owner asks; nothing open. The latest merged in PR #586. |
+| Claude | The figure pass, second round: the items the first round left without a figure, G2.2 to G2.6 first, then the rest of PLAN.md, "What is left", 1 | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress; CHANGELOG lists the finished chapters. |
+| Claude | The documentation brought up to date: every Markdown file checked against the app | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress. |
 
-All twelve books are written, audited and live in the app; PLAN.md, "Current state", "Start here", lists what is left.
-
+All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
 ## Finished
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The contest finder reads a year that is still being typed | [#786](https://github.com/Almond200/CompMath2.0/pull/786) | 2026-12-25 |
+| Claude | The card search index rebuilt, 60 new benchmark searches, and GitHub's checks on `main` | [#780](https://github.com/Almond200/CompMath2.0/pull/780), [#781](https://github.com/Almond200/CompMath2.0/pull/781) and the one after | 2026-12-25 |
+| Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | [#765](https://github.com/Almond200/CompMath2.0/pull/765) and the one after | 2026-12-25 |
+| Claude | Code clean-up: styles set twice, styles and code nothing uses, notes that point to the wrong place; one list of contest facts; one suggestion list for the search boxes | [#760](https://github.com/Almond200/CompMath2.0/pull/760), [#762](https://github.com/Almond200/CompMath2.0/pull/762), [#763](https://github.com/Almond200/CompMath2.0/pull/763), [#764](https://github.com/Almond200/CompMath2.0/pull/764), [#772](https://github.com/Almond200/CompMath2.0/pull/772) | 2026-12-25 |
+| Claude | The 22 contest typos, checked against the official papers: 20 are the contests' own, 2 fixed | [#758](https://github.com/Almond200/CompMath2.0/pull/758) | 2026-12-25 |
+| Claude | One style for the choice buttons in Practice and Arena; the new rule on checks | CHANGELOG | 2026-12-25 |
+| Claude | A preview for every setting that can show one | CHANGELOG | 2026-12-25 |
+| Claude | Quick content fixes: wrong lines, wording, study lists, card openings, Ceva outside the triangle | [#755](https://github.com/Almond200/CompMath2.0/pull/755), [#756](https://github.com/Almond200/CompMath2.0/pull/756) and the one after | 2026-12-25 |
+| Claude | Style pass: titles, dashes, contractions, American spelling, AM–GM, commas in large numbers | CHANGELOG | 2026-12-25 |
+| Claude | Four fixes from the interface and storage audit: keeping saved progress, backups without Arena's storage, dropped connections, popups on Back | CHANGELOG | 2026-12-25 |
+| Claude | The content review's fixes: ratings of ten contests, Volume I practice order, a way in for beginners, study lists, a marked first pass | CHANGELOG | 2026-12-24 |
+| Claude | Small interface changes from the owner: black flags, one set of rules for links, Arena's starting choice, the Settings preview arrows | CHANGELOG | 2026-12-25 |
+| Claude | The app's remaining issues: two tabs, loading failures, search addresses, browser checks on GitHub, small fixes, splitting `js/app.js` | CHANGELOG | 2026-12-24 |
+| Claude | Topics a reader recommended: four new sections and five additions in the textbooks (CR-20) | CHANGELOG | 2026-12-24 |
+| Claude | The figure pass, first round: Geometry I, II and III and about 240 visual problems of the other books ([guide](tools/curriculum/figures/pass/README.md)) | CHANGELOG | 2026-12-23 |
+| Claude | Recent contests the archive lacks (2026 MMATHS and others), with keys, tags, ratings and follow-ups; then finding problems by their statement text | CHANGELOG | 2026-12-24 |
+| Claude | Lessons in the main search | CHANGELOG | 2026-12-23 |
+| Claude | App interface requests from the owner: buttons, the textbook chapter sidebar, Reset textbook (taken up as the owner asked) | [#586](https://github.com/Almond200/CompMath2.0/pull/586) | 2026-12-19 |
 | Claude | The owner's second list of 2026-12-24: glossaries and indexes in six books; four subjects from the old books; 54 cards linked to lessons; topics in the main search | [#712](https://github.com/Almond200/CompMath2.0/pull/712), [#713](https://github.com/Almond200/CompMath2.0/pull/713), [#714](https://github.com/Almond200/CompMath2.0/pull/714), [#715](https://github.com/Almond200/CompMath2.0/pull/715) | 2026-12-24 |
 | Claude | Optional lessons marked one way with one note, 13 problems moved, every section and chapter reference a link | [#694](https://github.com/Almond200/CompMath2.0/pull/694) | 2026-12-23 |
 | Claude | References to earlier theorems and lessons as ordinary sentences, all twelve books | [#693](https://github.com/Almond200/CompMath2.0/pull/693) | 2026-12-23 |
@@ -63,7 +64,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "Current sta
 | Claude | Combinatorics & Probability III, the whole book: C3.1 to C3.11, front and back matter, the Review and the read-through ([findings](curriculum/reviews/C3-review.md)) | [#615](https://github.com/Almond200/CompMath2.0/pull/615), [#616](https://github.com/Almond200/CompMath2.0/pull/616), [#619](https://github.com/Almond200/CompMath2.0/pull/619), [#620](https://github.com/Almond200/CompMath2.0/pull/620) | 2026-12-22 |
 | Claude | Algebra III rewrite, A3.1 to A3.8 (stopped at the owner's word; the rest finished in #621) | [#617](https://github.com/Almond200/CompMath2.0/pull/617) | 2026-12-22 |
 | Claude | Number Theory III, full review of N3.1 to N3.6 ([findings](curriculum/reviews/N3.1-6-review.md)) | [#618](https://github.com/Almond200/CompMath2.0/pull/618) | 2026-12-22 |
-| Claude | Geometry III, the whole book: G3.1 reviewed, G3.2 to G3.12, front and back matter, the Geometry III Review and the accuracy review of every chapter (handoff: PLAN.md, "Geometry III handoff") | PRs 592 to [#614](https://github.com/Almond200/CompMath2.0/pull/614) | 2026-12-19 |
+| Claude | Geometry III, the whole book: G3.1 reviewed, G3.2 to G3.12, front and back matter, the Geometry III Review and the accuracy review of every chapter (handoff: PLAN-HISTORY.md, "Geometry III handoff") | PRs 592 to [#614](https://github.com/Almond200/CompMath2.0/pull/614) | 2026-12-19 |
 | Codex | Verify the December 18 audit and fix confirmed progress, grading and interface issues | [#609](https://github.com/Almond200/CompMath2.0/pull/609) | 2026-12-19 |
 | Codex | Algebra III drafts, A3.1 onward (stopped 2026-12-17 when the owner asked Claude to rewrite the whole book; replaced by the rewrite above) | `codex/algebra-iii-03` | 2026-12-17 |
 | Codex | Geometry III from G3.2 onward (stopped 2026-12-17 when the owner handed the book to Claude) | none merged | 2026-12-17 |
@@ -88,7 +89,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "Current sta
 
 ## Standing arrangements
 
-- **Branches and merges.** Claude works on `claude/` branches and Codex on `codex/` branches. Each push goes with a pull request that has a description. Each agent merges its own pull request into `main` right after each chapter (or other finished piece of work), so that pull requests do not pile up and clash in the shared files (owner, 2026-12-22). Before merging: pull `main` into the branch and settle any conflict by keeping both sides. Then push and merge right away, without running the test suites or waiting for GitHub's; look at its results on `main` now and then, and fix anything red in a later push (owner, 2026-12-25) ([CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session"). Never merge another agent's pull request. After merging, bring the branch up to date with `main` before the next chapter. The owner still reviews the books, which are live in the app since 2026-12-23.
+- **Branches and merges.** Claude works on `claude/` branches and Codex on `codex/` branches. Each push goes with a pull request that has a description. Each agent merges its own pull request into `main` right after each chapter (or other finished piece of work), so that pull requests do not pile up and clash in the shared files (owner, 2026-12-22). Before merging: pull `main` into the branch and settle any conflict by keeping both sides. Then push and merge right away, without running the test suites or waiting for GitHub's; look at its results on `main` now and then, and fix anything red in a later push (owner, 2026-12-25) ([CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session"). Never merge another agent's pull request. After merging, bring the branch up to date with `main` before the next chapter. The books are live in the app since 2026-12-23, so a merged change is live.
 - **Checks.** Push and merge without running the test suites or waiting for GitHub's; look at its results now and then (owner, 2026-12-25; [CLAUDE.md](CLAUDE.md), "Running the checks in a cloud session").
 - **Shared files.** Any agent may edit `PLAN.md`, `CHANGELOG.md`, `curriculum/TRACKER.md`, `QUESTIONS.md` and the `?v=` numbers in `index.html`. When branches meet, keep both sides' changes (CONTRIBUTING, "Shared files and merges").
 - **Textbook work goes to Claude** (owner, 2026-12-17). Codex takes no book, chapter or review of the new curriculum unless the owner hands one over by name.

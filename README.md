@@ -25,9 +25,9 @@ and updated URLs together. The repository checks catch stale generated files.
 Keep each appearance's slug for its URL, rating and answer key. Add a new alias only
 when the appearances contain the same mathematical problem.
 
-## Practice a topic
+## Practice a concept
 
-Search for a subject or technique, choose a question count and difficulty, then generate an
+The panel builds a set from a topic of the topic tree, or from a card. Search for the topic, choose a question count and difficulty, then generate an
 untimed practice set. Difficulty offers **Any**, **Very easy**, **Easy**, **Medium**, **Hard** and
 **Very hard**. Each level covers an Elo interval within your selected pool. **Any** includes all difficulties. Topic and Card sets draw matching problems you haven’t attempted first. If you ask for five and only two matches are new, those two come first, followed by three matching repeats. Each group is ordered from lower to higher Elo. An unanswered slot stays eligible as new. Working a recognized copy in another contest counts for both appearances. [Rating sources and selection](DIFFICULTY-RATINGS.md#selection)
 
@@ -38,10 +38,7 @@ with its own full-width **Show all / Show less** control.
 
 **Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A problem's own page shows the same grading note under **How this problem works**. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator. For an audited problem, expand **Mark your mistake** on an incorrect result in Practice or Arena. Selecting a different follow-up replaces the suggested activity or card.
 
-| Indexed questions | Automatically graded | Voided | Self-check |
-| --- | ---: | ---: | ---: |
-| 10,936 multiple-choice | 10,929 | 7 | 0 |
-| 8,520 typed, including AIME | 8,475 | 28 | 17 |
+Almost every question is graded automatically. On 2026-12-25, 38 of the 19,637 were voided and about 30 were left to self-check.
 
 Sources, corrections and exceptions are recorded in the [short-answer audit](tools/answer-keys/short-answers.md) and [multiple-choice audit](tools/answer-keys/README.md).
 
@@ -104,7 +101,7 @@ CONVENTIONS §0 has the full model.
   so do the sidebar's group links. The sidebar shows only the current space; clicking the open
   subject's header folds it.
 - **Problem pages** (`#/problem/<slug>`): a subject chip and topic chips, the statement with its
-  figures (AMC and AIME problems; other contests link out), then "How this problem
+  figures (a contest whose statements the app may not show links to its paper), then "How this problem
   works", opened and closed with "+ Show" / "− Hide" beside its heading, which holds any figure we
   drew, the strategy, and the chain of cards the problem uses (Pattern → Method → Formulas).
 - **Learn** (`#/learn`) opens with the twelve textbooks: Algebra, Geometry, Number Theory, and
@@ -138,7 +135,7 @@ Run the startup browser check with `COMPMATH_URL=http://localhost:8688 CHROME=/u
 
 ## Structure
 
-Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree, its rules and its test filings). `PLAN.md` opens with "Current state": what is finished, what is in progress, and the next action. It is updated after every major change, so a new chat can pick up from it.
+Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree, its rules and its test filings). `PLAN.md` says where things stand and what is left; it is updated after every major change, so a new chat can pick up from it.
 
 ```
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
@@ -166,14 +163,18 @@ js/data/details/*.js           long write-ups, keyed by card id
 js/data/examples-supplement.js worked examples, keyed by card id
 js/data/diagrams/*.js          computed SVG figures, keyed by card id
 js/data/problems/problem-db.js contest problem database: tags, strategies and topic-tree nodes
-js/data/problems/difficulty-ratings.js  all 19,456 Elo values (6,600 from LIVE, the rest manual estimates)
-js/problem-difficulty.js       contextual rank quintiles and uniform random selection
+js/data/problems/difficulty-ratings.js  every problem's Elo value (from LIVE, official results or author estimates)
+js/problem-difficulty.js       five Elo intervals within the chosen pool, and uniform random selection
 js/mock-contests.js            full-paper catalog, recent Elo curves, generation and scoring
 js/practice-sessions.js        saved topic/mock sets, answer grading and active-time clocks
 js/data/problems/mock-extras.js  ten separately attributed HMMT prompts/answer values
 js/data/topic-tree.js          the topic tree, generated from TOPIC-TREE.md by tools/build-topic-tree.py
 js/textbooks.js                the textbooks (Learn): pages, answers and book search
 js/textbook-progress.js        the textbooks' saved progress
+js/arena.js, js/arena-view.js  Arena: its ratings and choice of problems, and its pages
+js/study-storage.js            saved study activity (IndexedDB), shared by Arena and Practice
+js/keep-progress.js            asks the browser to keep saved progress, and reminds the reader to export it
+js/tab-sync.js                 keeps two open tabs in step
 js/data/textbook-summary.js    each section's opening, cards and topics, generated from the chapter files
 js/learn-answer.js             answer comparison
 js/lesson-search.js            ranks the lessons in the main search
@@ -219,12 +220,13 @@ tools/bump-versions.py         bumps ?v= in index.html for changed files (--chan
 tools/check-pages.js           browser check of pages: KaTeX errors, broken links, overflow, at 1280 and 375, light and dark
 tools/add-cards.py             inserts a batch of new cards with write-ups, examples and registrations
 tools/add-to-list.py           adds cards to a section of a built-in list and keeps its blurb's count true
-tools/untagged.js              step D: the next problems without a write-up, newest paper first
-tools/near-twins.js            step D: AMC 12 problems whose statement nearly matches a written AMC 10 one
+tools/add-problems.py          adds a contest round: tags, topics, ratings, answers, brief solutions and follow-ups
+tools/untagged.js              the next problems without a brief solution, newest paper first
+tools/near-twins.js            AMC 12 problems whose statement nearly matches a written AMC 10 one
 tools/show.js                  prints problem statements by slug
 tools/practice-set.js          writes problem entries from a JSON file of edits
 tools/add-tag.js               adds a card to problems and to their AMC 10/12 twins
-tools/few-tags.js              the tag pass: problems by number of cards cited, with strategies and LIVE hints
+tools/few-tags.js              problems by number of cards cited, with strategies and LIVE hints
 tools/practice-gaps.js         cards under two practice problems (--check is a gate)
 tools/live-cache/              LIVE's concept tags for every paper (hints only, never a source of tags)
 ```
@@ -270,18 +272,12 @@ the card in `tools/data/rewrite-register.json` and in a batch of `js/data/new-ca
 If the `latex` uses `\sum` or `\prod`, add a `latexPlain` right after it with the terms written
 out ($a_1 + a_2 + \cdots + a_n$); a Key forms bullet with a sigma writes both forms as
 `\alt{sigma form}{written-out form}`. The notation setting picks one, and `scan-conventions.py`
-- C5.1's Exercises are basic rather than easy (owner: basic means simple techniques, not an easy problem): 2023 AMC 10A #20 (a 3 x 3 coloring the first squares force), 2023 AIME II #10 (a grid filled by residues), 2026 AIME II #7 (states of a race of coins), replacing three AMC 8 problems. The books stay high level (a standing preference in CLAUDE.md, and CONVENTIONS §14).
-- Learn: a lesson's contest problems are headed Exercises (was Contest practice problems), and C5.1 Introduction has Exercises too (1986 AJHSME #9, 2014 AMC 8 #11, 2024 AMC 8 #7: a backward route table, paths avoiding a corner, a tiling invariant); How to Use This Book and the docs say so.
-- Docs: PLAN's Current state records the bug-report fixes; CONVENTIONS §13 adds the rules for dialogs, import, and the lab pages' keys and storage.
-- Fixes from a user's report, each confirmed first: Import progress is all or nothing (everything staged and the old values kept; on a failed write every key is put back, and the message says whether that worked); the answer parser caps ± at three per item and 24 answers in all (sixteen ± signs had made 65,536); Quiz and Flashcards leave Enter and Space to a focused link or button, and say once when the browser is not saving; Flashcards' Forget this deck clears both directions, its empty session says why (no cards for the direction, new cards set to 0, or all scheduled later) with the next due date from this deck only, its labels are tied to their controls, the setup counts update in place, and the first rating takes the focus after a reveal; Formula Web's search lists its matches with Start and End, so a route can be chosen from the keyboard.
-- Accessibility (a user's report): Filters, Browse by tag and a space's "i" box are real modal dialogs: opening one moves the focus into it, Tab and Shift+Tab stay inside, the "/" shortcut is off while it is open, and closing returns the focus to what opened it (not after following a link to a new page). The dialogs say aria-modal, and each filter chip says aria-pressed.
-- Docs, a full pass: PLAN's Current state and road ahead rewritten (finished steps folded into one Done list, what replaced the checks and the overview pages, the remaining work in order); LEARN-OUTLINE's status, levels and lesson standard brought to the current format; CONVENTIONS §14 (the C5 chapter shape, the addresses, the rail and the phone view); the README's overview (front page, problem pages, Learn, Practice, Settings); QUESTIONS marks LQ4, LQ5 and LQ8 as later changed; CLAUDE.md notes the phone exception to sticky headers.
 fails on a sigma with no written-out twin. To give a broad card a Connected formulas row, add it
 to `js/data/connected.js` (CONVENTIONS §12).
 
 ## Uploading to GitHub
 
-The app folder is already a git clone of `Almond200/CompMath2.0`, so the steps are the same as in `CONTRIBUTING.md`: open it in GitHub Desktop (File, Add Local Repository), commit, and push; or run `git add -A && git commit -m "..." && git push` in Terminal. Do not drag files into a second folder (Finder moves them), and do not use the web uploader once there are more than 100 files.
+The steps are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Changelog
 

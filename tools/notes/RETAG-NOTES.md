@@ -1,6 +1,6 @@
 # Retagging notes — running tally
 
-> **Historical record.** This file preserves its dated migration, review or proposal. Counts, pending language and “now” describe that snapshot, not the current app. Use [PLAN.md](../PLAN.md) for current status and [QUESTIONS.md](../QUESTIONS.md) for outstanding decisions. Current card metadata lives in `js/data/`; these tables are not an import specification.
+> **Historical record.** This file preserves its dated migration, review or proposal. Counts, pending language and “now” describe that snapshot, not the current app. Use [PLAN.md](../../PLAN.md) for current status and [QUESTIONS.md](../../QUESTIONS.md) for outstanding decisions. Current card metadata lives in `js/data/`; these tables are not an import specification.
 
 Working backwards through the problem database, checking every tag against the AoPS solution
 set and fixing tags that merely *could* apply.
@@ -662,7 +662,7 @@ names all of them:
 
 Each is general, each is stated without reference to its problem, and each has no owner:
 the digit-sum drop of $9$ per carry, the $\cos\theta$ area factor under projection, and the
-coin-rotation count $\frac Rr + 1$. They are on the register in `CONTRIBUTING.md`.
+coin-rotation count $\frac Rr + 1$. They are on the register in `CONTRIBUTING-HISTORY.md`.
 
 **Totals: 576 entries, all reviewed or newly written; 171 defective tags fixed; 51 entries added.**
 
@@ -711,7 +711,7 @@ wrong: the solution says outright "Use Power of Point $D$ to find $DE$".
 2011 AIME I #1 is an acid-mixture problem, and the library has no mixtures card at all — the
 section is even named "Rates, Work & Mixtures" but holds only `work-rates`, `average-speed`,
 `relative-motion` and `proportion-properties`. Alligation is now on the register in
-`CONTRIBUTING.md`. The same shape recurs for multi-leg distance-rate-time problems (2013 I #1,
+`CONTRIBUTING-HISTORY.md`. The same shape recurs for multi-leg distance-rate-time problems (2013 I #1,
 2012 I #4, 2012 II #4), where `average-speed` is the closest true owner but not an exact one.
 
 

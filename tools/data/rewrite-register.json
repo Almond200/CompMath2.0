@@ -1,6 +1,6 @@
 {
-  "_comment": "Cards whose intro (description) and explanation (Why it works, plus Full proof where one fits) have been rewritten to the standard in CONVENTIONS.md. The rewrite runs over many sessions; scan-conventions.py reports progress from this file and fails on an id that is not a card. Add an entry only after the card has been read rendered and every derivation checked by hand.",
-  "done": [
+  "_comment": "Not a progress list. The rewriting of the cards is finished: every card is on the template of its kind (conversion), and the pass over explanations and proofs ended on 2026-10-25 (CONVENTIONS section 1). paragraphLimit lists the 216 cards rewritten first, 2026-09-25 to 2026-10-03; scan-conventions.py holds only these to its limit of 500 characters a paragraph. ledger records where the old sections of a converted formula card went.",
+  "paragraphLimit": [
     {
       "id": "pythagorean-theorem",
       "date": "2026-09-25",

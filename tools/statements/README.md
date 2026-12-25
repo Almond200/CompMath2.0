@@ -1,8 +1,8 @@
 # Problem statements for permitted contests
 
-The owner has permission to show the statements of the link-only contests (2026-11-20). SMT is done (all 667 problems, 2011 to 2014 and 2018 to 2025). Next: BMT (355 problems, 2013 to 2025), then ARML Individual (100) and ARML Local Individual (60). After those, the other link-only contests (PLAN.md, "Current state").
+The owner has permission to show the statements of these contests (2026-11-20), and they are done: on 2026-12-25 the app showed 18,112 of its 19,637 statements. The others stay links to the paper. This page is the procedure for the next paper or contest; for the Pascal, Cayley and Fermat use `cemc-import.py`.
 
-The app side is ready for SMT, BMT and ARML: `statements` in a contest's row in `js/contest-facts.js` gives its folder and credit line, and `tools/check-statements.py` accepts the folders `smt`, `bmt` and `arml`. A new contest needs both: `statements` in its row (folder and credit), and the folder, its credit text and its paper-link check in `check-statements.py`. The About page's credit paragraph for the contest (Settings → Credits) must also say the statements are reproduced with permission.
+`statements` in a contest's row in `js/contest-facts.js` gives its folder and credit line, and `tools/check-statements.py` knows the folders. A new contest needs both: `statements` in its row (folder and credit), and the folder, its credit text and its paper-link check in `check-statements.py`. The About page's credit paragraph for the contest (Settings → Credits) must also say the statements are reproduced with permission.
 
 ## The procedure, one year at a time
 
@@ -15,13 +15,13 @@ pip install pymupdf                               # the extractor needs it
 ```
 
 1. **Download** each paper the problems link to (`url` in `probs.json`, without `#page=`) into `$STATEMENTS_WORK/papers`.
-2. **Draft**: `python3 tools/statements/extract.py PAPER.pdf all $STATEMENTS_WORK/drafts/bmt2025_algebra.json $STATEMENTS_WORK/figs/bmt bmt2025_algebra` writes one draft per problem (LaTeX guessed from the fonts) and crops every figure to `figs/bmt/bmt2025_algebra-<n>.png`. For ARML, give the page range of the round in the book (`ARML_PAGES` and `ARML_LOCAL_PAGES` in `js/app.js`).
+2. **Draft**: `python3 tools/statements/extract.py PAPER.pdf all $STATEMENTS_WORK/drafts/bmt2025_algebra.json $STATEMENTS_WORK/figs/bmt bmt2025_algebra` writes one draft per problem (LaTeX guessed from the fonts) and crops every figure to `figs/bmt/bmt2025_algebra-<n>.png`. For ARML, give the page range of the round in the book (`ARML_PAGES` and `ARML_LOCAL_PAGES` in `js/contest-sources.js`).
 3. **Read every page image** (`pdftoppm -r 80 -png PAPER.pdf $STATEMENTS_WORK/img/x`). The draft is only an aid: it silently drops numerators, misplaces exponents of exponents, loses overlines and arcs, and some fonts extract as gibberish (SMT 2025 General). The statement is what the image shows. Zoom (`pdftoppm -r 200 -x -y -W -H`) on anything small.
 4. **Write the spec**: `tools/statements/spec/<dir>/<year>.txt`, a block `=== <slug tail>` per problem in the database (the tail is the slug after `<year>-<dir>-`: `algebra-3`, `individual-7`, `local-individual-2`). Include only problems in `probs.json`; leave out tiebreakers and anything the database left out (calculus). Conventions: `$...$` inline, `$$...$$` display, `\begin{gathered}` or `\begin{aligned}` for stacked equations, `\frac`, `\overline{AB}` for segments named with a bar, `\overset{\frown}{AB}` for arcs, `\operatorname{lcm}`, `\pmod{n}`, `\{\}` for sets, `\%` and `\$`, numbers inside `$...$`, "• " for bullets, a blank line between paragraphs. Keep the paper's wording; fix only obvious typos.
 5. **Figures**: put `@@fig:bmt2025_geometry-4.png@@` (the cropped file) where the figure belongs, usually after the text. Check each crop by eye: the extractor files a figure under the problem whose text holds its middle, and misses figures made of tiny boxes (write those as LaTeX, e.g. `$\square\times\square$`).
 6. **Build and check**: `python3 tools/statements/build.py bmt`, then `node tools/statements/katex-check.cjs js/data/problems/statements/bmt/*.js` (0 errors) and `python3 tools/check-statements.py`. Open two or three problem pages (`#/problem/<slug>`) at 1280 and 375 px in both themes.
 7. **Tags**: while reading, compare each problem with its cards and tree filing (`grep 'ref: "2025 BMT' js/data/problems/problem-db.js`). Fix a wrong tag where the right card is clear, record it in AUDITS.md, and put a missing card in QUESTIONS.md instead of guessing.
-8. After every year or two: bump `STATEMENTS_V` in `js/contest-pages.js` if statement files changed, `python3 tools/bump-versions.py --changed`, `python3 tools/sync-lab-versions.py`, `./tools/gates.sh`, then update "Current state" in PLAN.md and CHANGELOG.md, commit and push.
+8. After every year or two: bump `STATEMENTS_V` in `js/contest-pages.js` if statement files changed, `python3 tools/bump-versions.py --changed`, then an entry in CHANGELOG.md, commit and push.
 
 ## Known traps
 
@@ -30,4 +30,3 @@ pip install pymupdf                               # the extractor needs it
 - A figure drawn as small boxes (blank squares to fill) is skipped by the cropper.
 - Older SMT papers (2011 to 2014) put numbers in text fonts, so the draft leaves them outside math; the spec puts them in `$...$`.
 - BMT 2017 Geometry links a mirror of the official paper (`oss.linstitute.net`); its statements still credit BMT.
-- PUMaC's archive is unreachable from the cloud container (certificate error); leave it for last.

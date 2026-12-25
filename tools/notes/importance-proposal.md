@@ -1,6 +1,6 @@
 # Importance proposal (2026-10-10)
 
-> **Historical record.** This file preserves its dated migration, review or proposal. Counts, pending language and “now” describe that snapshot, not the current app. Use [PLAN.md](../PLAN.md) for current status and [QUESTIONS.md](../QUESTIONS.md) for outstanding decisions. Current card metadata lives in `js/data/`; these tables are not an import specification.
+> **Historical record.** This file preserves its dated migration, review or proposal. Counts, pending language and “now” describe that snapshot, not the current app. Use [PLAN.md](../../PLAN.md) for current status and [QUESTIONS.md](../../QUESTIONS.md) for outstanding decisions. Current card metadata lives in `js/data/`; these tables are not an import specification.
 
 Importance is High / Medium / Low / Lower **within each card's own subsection** (formulas: the topic; methods and patterns: the subject), independent of the contest tier. **Lower** marks a card that is pretty much never used (old importance Lower or Lowest, and at most one tagged problem). For the rest, score = half the percentile of its problem-db tag count in the subsection plus half the percentile of its old importance; the top quarter of a subsection is High, the bottom quarter Low, the middle Medium. Tell me any card to move.
 
@@ -324,7 +324,7 @@ Importance is High / Medium / Low / Lower **within each card's own subsection** 
 | desargues-theorem | geometry / Projective Geometry & Cross-Ratio | Olympiad | lower | 0 | **lower** |
 | mobius-transformations | geometry / Projective Geometry & Cross-Ratio | Olympiad | lowest | 0 | **lower** |
 | complete-quadrilateral-miquel | geometry / Projective Geometry & Cross-Ratio | Olympiad | lowest | 0 | **lower** |
-| brocards-theorem | geometry / Projective Geometry & Cross-Ratio | Olympiad | new (2026-10-10, Stanley asked for it) | 0 | **lower** |
+| brocards-theorem | geometry / Projective Geometry & Cross-Ratio | Olympiad | new (2026-10-10, the owner asked for it) | 0 | **lower** |
 | equilateral-triangle-facts | geometry / Ratios & Constants to Memorize | AMC | high | 19 | **high** |
 | golden-ratio-pentagon | geometry / Ratios & Constants to Memorize | AMC | medium | 4 | **high** |
 | 15-75-90-triangle | geometry / Ratios & Constants to Memorize | AMC | low | 2 | **medium** |
@@ -653,11 +653,11 @@ Importance is High / Medium / Low / Lower **within each card's own subsection** 
 
 | Card | Subsection | Tier | Old | Problems | New |
 |---|---|---|---|---|---|
-| brocards-theorem | geometry / Projective Geometry & Cross-Ratio | Olympiad | new (Stanley asked for it) | 0 | **lower** |
-| cardano-cubic | algebra / Polynomials & Equations | Olympiad | lower | 1 | **lowest** (Stanley: confidently never used) |
-| morleys-theorem | geometry / Advanced Triangle Theorems | Olympiad | lowest | 0 | **lowest** (Stanley) |
-| chebyshev-sum-inequality | algebra / Inequalities | Olympiad | lower | 0 | **lower** (Stanley) |
-| ramsey-33 | counting / Pigeonhole & Ramsey Theory | AIME Late | medium | 0 | **lowest** (Stanley: just a fact that is never needed) |
+| brocards-theorem | geometry / Projective Geometry & Cross-Ratio | Olympiad | new (the owner asked for it) | 0 | **lower** |
+| cardano-cubic | algebra / Polynomials & Equations | Olympiad | lower | 1 | **lowest** (owner: confidently never used) |
+| morleys-theorem | geometry / Advanced Triangle Theorems | Olympiad | lowest | 0 | **lowest** (owner) |
+| chebyshev-sum-inequality | algebra / Inequalities | Olympiad | lower | 0 | **lower** (owner) |
+| ramsey-33 | counting / Pigeonhole & Ramsey Theory | AIME Late | medium | 0 | **lowest** (owner: just a fact that is never needed) |
 | odd-even-functions | algebra / Functions & Symmetry | AMC | new | 0 | **medium** |
 | inverse-function-properties | algebra / Functions & Symmetry | AMC | new | 0 | **medium** |
 | function-symmetry-equation | algebra (method) / Working with Functions | AIME Early | new | 0 | **medium** |

@@ -36,7 +36,7 @@ The top-right countdown counts active time only. Save and exit, Back to Practice
 
 ## Archived paper limits
 
-The timing table covers 1,053 of the 1,085 indexed papers. Published paper instructions take precedence over a tournament's general rules. When a cover omits timing, use the published rules for the corresponding round and format.
+The timing table covers every indexed paper except those named under it. Published paper instructions take precedence over a tournament's general rules. When a cover omits timing, use the published rules for the corresponding round and format.
 
 | Past-paper format | Minutes | Sources |
 |---|---:|---|
@@ -70,10 +70,8 @@ In a paired paper, the countdown shows the remaining time in the current pair an
 
 `js/data/problems/mock-extras.js` contains author-restated 2019 HMMT Geometry prompts and independently checked answer values. Problem 5 accepts either official area or both together. Problem 7 uses the same clarified enclosing-circle wording in topic sets and mocks. [Official paper](https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/geo/problems.pdf) · [Official solutions](https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/geo/solutions.pdf)
 
-## Validation and handoff
+## Checks
 
-Implementation merged in PR #299 (2fee86f); picker/title/review polish merged in PR #300 (8d640f1). The subsequent formatting and centered-chevron work merged in PR #301 (0331709). Results overview keeps the owner’s final blue-hover preference.
-
-`tests/mock-contests.cjs` checks the complete-paper catalog, 160 seeded generated mocks across all formats, difficulty matching, monotone curves, source cutoffs, twin removal, HMMT keys, scoring and clock persistence/freeze/expiry. Chromium checks cover all formats and modes at 1280/375 pixels in light/dark, plus mixed answer formats, invalid-input preservation, reload, hiding/resuming, automatic expiry, locked review, untimed topic sets and voided credit. Screenshots were inspected. Before committing, run the gates, regression suites and generated-notes/shelf checks that apply to the change (CLAUDE.md, "Running the checks in a cloud session").
+`tests/mock-contests.cjs` checks the catalog of complete papers, 160 seeded generated mocks in all formats, difficulty matching, monotone curves, source cutoffs, twin removal, HMMT keys, scoring and the clock. In a browser, `tools/check-mock-settings.cjs`, `check-mock-sources.cjs` and `check-practice-actions.cjs` check the panel, its options and the end of a set.
 
 The current grading rules and exceptions are recorded in the [short-answer audit](tools/answer-keys/short-answers.md) and [multiple-choice audit](tools/answer-keys/README.md).
