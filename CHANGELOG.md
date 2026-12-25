@@ -1,12 +1,11 @@
 # Changelog
 
-**Contest typos checked against the official papers, part 1 (Claude, 2026-12-25; owner's request).**
+**Contest typos checked against the official papers (Claude, 2026-12-25; owner's request).**
 
-- Of the 22 contest statements with a misspelled or doubled word, seven have been compared with the official paper so far. Five print it that way and stay as they are: 2003 HMMT February Geometry 4 and 9, 2008 HMMT February Geometry 5, and the problem that 2011 HMMT February uses twice (Algebra and Combinatorics 18, Combinatorics and Geometry 17).
+- All 22 contest statements with a misspelled or doubled word were compared with the official papers. Twenty print it that way and stay as they are: HMMT February 2003 Geometry 4 and 9, 2008 Geometry 5, and 2011 Algebra and Combinatorics 18 (also Combinatorics and Geometry 17); BmMT 2019 Individual 14 and 2022 Individual 19; PUMaC 2009 Combinatorics A1 and B2, 2010 Algebra B2, and 2014 Combinatorics A8, B4 and B8; SMT General 2018 #24, 2020 #12 and 2022 #22; 2008 Cayley 19 and Pascal 23; 2013 Lehigh 15; and 2016 Utah State Senior 40.
 - Two were not in the paper and are fixed: "serios" in 1998 HMMT February Advanced Topics 10, and "miniumum" in 2017 CMIMC Combinatorics 7 (the paper has a different typo there, "mininum"; the app now says "minimum").
 - Both were solved again (34/73 and 2189), keep their ratings, and got their Mark your mistake questions and register entries. The CMIMC problem is now also filed under Regions from Lines and Circles, whose count its second half needs.
-- The other 15 wait: their papers are on sites that this session cannot open (PLAN.md, "Start here", 8).
-- *Also:* Ceva's Theorem, Menelaus' Theorem and Pick's Theorem with Holes linked another card twice, or not at its first mention, since the content fixes; each links it once now, at the first mention.
+- *Also:* Ceva's Theorem, Menelaus' Theorem and Pick's Theorem with Holes linked another card twice, or not at its first mention, since the content fixes; each links it once now, at the first mention. Arctangent Addition & Telescoping said "look for" on a formula page, where instructions don't belong, and now describes the pattern instead.
 
 **69 card openings (Claude, 2026-12-25; owner's request).**
 

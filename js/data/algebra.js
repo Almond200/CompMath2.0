@@ -1197,7 +1197,7 @@ window.MATH_SECTIONS.push({
           id: "arctan-telescoping",
           name: "Arctangent Addition & Telescoping",
           latex: String.raw`\arctan a - \arctan b = \arctan\frac{a - b}{1 + ab} \qquad (ab > -1)`,
-          description: String.raw`A difference of two arctangents is a single arctangent. Read from right to left, the formula splits a term $\arctan\frac{a-b}{1+ab}$ into a difference, so a sum of arctangents telescopes; look for denominators like $n^2 + n + 1 = 1 + n(n+1)$. The formula needs $ab > -1$; when $ab < -1$ the true difference is off by $\pi$.`,
+          description: String.raw`A difference of two arctangents is a single arctangent. Read from right to left, the formula splits a term $\arctan\frac{a-b}{1+ab}$ into a difference, so a sum of arctangents telescopes, for example when each denominator is $n^2 + n + 1 = 1 + n(n+1)$. The formula needs $ab > -1$; when $ab < -1$ the true difference is off by $\pi$.`,
           keywords: ["arctan sum", "telescoping arctangent", "inverse tangent", "tan difference"],
           importance: "medium",
           tier: "AMC",
