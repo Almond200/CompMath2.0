@@ -310,7 +310,7 @@
         `<form id="arena-start">${placed ? `${selector('focus', 'Subject', [...opts], opts.has(prev.focus) ? prev.focus : opts.keys().next().value)}
         ${selector('pace','Difficulty',Object.entries(paceNames),prev.pace || 'matched')}
         ${selector('length','Problems',A.LENGTHS.map(n => [String(n), String(n)]), String(A.LENGTHS.includes(prev.length) ? prev.length : 5))}<p class="arena-note" data-arena-target aria-live="polite"></p>` :
-        `<p class="arena-note">Work at your own pace.</p>${t.count ? '' : selector('level','First problems',[['usual','AMC 10 level'],['easy','Easier, AMC 8 level']],'usual')}${t.count ? '' : '<p class="arena-note">If contests are new to you, take the easier start. The problems get harder as you solve them, and your rating is worked out the same way.</p>'}`}
+        `<p class="arena-note">Work at your own pace.</p>${t.count ? '' : selector('level','Your experience',[['easy','I’m new to math competition'],['usual','I have some experience']],'usual')}${t.count ? '' : '<p class="arena-note">If you’re new, your first problems will be easier, and they get harder as you solve them. Your final rating should come out about the same whichever you pick.</p>'}`}
         <button class="hp-btn arena-primary">${placed ? 'Start rated session' : t.count ? 'Continue placement' : 'Start placement'} ${ctx.icon('arrow-right')}</button></form>`}${rules}</section>
       <section class="sh-section" id="arena-subjects"><h3>Subject ratings</h3>
         <div class="arena-table-wrap"><table class="arena-subject-table"><thead><tr><th>Subject</th><th>Elo</th><th>Accuracy on submitted answers</th></tr></thead><tbody>
