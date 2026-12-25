@@ -673,7 +673,7 @@ The total is $7+8+8=23$.`
       answer: "49140", prompt: "Enter the sum.",
       hints: [String.raw`How does the symmetry in $a$, $b$ and $c$ simplify the sum? Since $2{,}310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
       solution: String.raw`By symmetry among $a,b,c$, the sum is $3\sum_{abc=2310}a$. Now $2{,}310=2\cdot3\cdot5\cdot7\cdot11$, and a triple is a choice, for each prime, of which of $a,b,c$ it goes into. The value of $a$ is the product of the primes sent to $a$. So
-$$\sum a=\prod_{p}(p+1+1)=4\cdot5\cdot7\cdot9\cdot13=16{,}380,$$
+$$\begin{aligned}\sum a=\prod_{p}(p+1+1)&=4\cdot5\cdot7\cdot9\cdot13\\&=16{,}380,\end{aligned}$$
 each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$). The answer is $3\cdot16{,}380=49{,}140$.`
     },
     "ch-chmmc21": {

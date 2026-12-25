@@ -704,7 +704,7 @@ __Making it an integer.__ This is an integer exactly when $m^7n^6$ is the eighth
       hints: [String.raw`For which $k$ is $\lceil t\rceil-\lfloor t\rfloor$ equal to $0$, where $t=\log_{\sqrt2}k$?`],
       answer: "477", prompt: "Enter the remainder.",
       solution: String.raw`For any real $t$, $\lceil t\rceil-\lfloor t\rfloor$ is $0$ when $t$ is an integer and $1$ otherwise. Here $t=\log_{\sqrt2}k=2\log_2k$, which is an integer $m$ exactly when $k=2^{m/2}$. For odd $m$, $2^{m/2}=2^{(m-1)/2}\sqrt2$ is irrational, so the integers $k$ with integer $t$ are exactly the powers of $2$: $1,2,4,\dots,512$, whose sum is $1{,}023$. So
-$$N=\sum_{k=1}^{1000}k-1{,}023=500{,}500-1{,}023=499{,}477,$$
+$$\begin{aligned}N=\sum_{k=1}^{1000}k-1{,}023&=500{,}500-1{,}023\\&=499{,}477,\end{aligned}$$
 and the remainder is $477$.`
     },
     "ch-amc09": {

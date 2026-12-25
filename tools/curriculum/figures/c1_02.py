@@ -133,7 +133,7 @@ for i, b in enumerate(range(2, 7)):
     for j, c in enumerate(left[1:]):
         p2 = (p1[0] - 1 + j, 1); f.seg(p1, p2); f.dot(p2)
         rest = [x for x in left if x not in (left[0], c)]
-        put(f, (p2[0], .35), str(left[0]) + str(c), 12); put(f, (p2[0], -.35), "".join(map(str, rest)), 12)
+        put(f, (p2[0], .35), str(left[0]) + str(c), 14); put(f, (p2[0], -.35), "".join(map(str, rest)), 14)
 keep(f)
 
 # C1.2.6: ten people on a circle, each knows the two neighbors and the person opposite

@@ -853,7 +853,7 @@ __Integer counts.__ Counting (vertex, triangle) pairs, $VT=3t$, and likewise $VP
       solution: String.raw`__Count the polyhedron.__ Each vertex lies on exactly one square, and the squares have $12\cdot4=48$ vertices, so $V=48$. The faces have $12\cdot4+8\cdot6+6\cdot8=144$ edges in all, each counted twice, so $E=72$. (Check: $48-72+26=2$.)
 
 __Segments on the surface.__ Two vertices on a common face are joined by an edge or a face diagonal. The diagonals number $2$ in a square, $9$ in a hexagon and $20$ in an octagon. So
-$$\begin{aligned}\binom{48}2-72-12\cdot2-8\cdot9-6\cdot20&=1{,}128-288\\&=840.\end{aligned}$$
+$$\begin{aligned}&\binom{48}2-72-12\cdot2-8\cdot9-6\cdot20\\&\qquad=1{,}128-288=840.\end{aligned}$$
 The other segments lie in the interior, since the polyhedron is convex.`
     },
     "p-hmmtnov17": {
