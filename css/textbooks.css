@@ -59,12 +59,12 @@
 /* A problem box: its label at the left, the contest source apart from it at the right. */
 .cp-prob-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
 .cp-src { font-size: var(--fs-ui); font-weight: 500; color: var(--text-dim); }
-/* The marks after a problem's number: a flag and black stars. Each is a small button without a frame; a click
+/* The marks after a problem's number: a flag and stars, all in the text color in every book (owner,
+   2026-12-24): black, or near white in the dark theme. Each is a small button without a frame; a click
    opens the app's small popup (.listmenu), which explains it. No gold: that is the Starred button's color. */
 .cp-mark { display: inline-flex; align-items: center; align-self: center; color: var(--text); }
 .cp-mark svg { width: 14px; height: 14px; fill: currentColor; }
 .cp-mark-veryHard svg { width: 18px; height: 18px; }
-.cp-mark-essential { color: var(--bk-ink, var(--c-learn)); }
 button.cp-mark { position: relative; min-width: 24px; min-height: 24px; justify-content: center; margin: -2px 0; padding: 0 5px; border: 0; border-radius: 6px; background: none; font: inherit; cursor: pointer; }
 button.cp-mark:is(:hover, [aria-expanded="true"]) { background: var(--bg-card-hover); }
 button.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }

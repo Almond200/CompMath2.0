@@ -1,5 +1,10 @@
 # Changelog
 
+**Black flags and underlined links (Claude, 2026-12-25; owner's request).**
+
+- *The flag* beside an essential problem is black in every book, like the stars, instead of the book's color. In the dark theme both are near white. The same goes for the flag in the line above a long set and in *How to Use This Book*.
+- *Links:* "Is this book for you?" on a book's contents page and the "Algebra I" link in Learn are underlined on hover, like links to chapters. The rule is now written in CONVENTIONS ("Interface rules").
+
 **Symbols beside textbook problems: one icon for very hard, a shorter line above long sets, Volume III marked (Claude, 2026-12-24; owner's request).**
 
 - *Very hard* is one icon now: a star with a second one to its top right.

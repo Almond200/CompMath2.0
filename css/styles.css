@@ -2588,6 +2588,8 @@ body.is-landing .content { padding: 0 0 70px; }
 
 /* ---------- Learn: the textbook shelf (PLAN step L4) ---------- */
 .learn-note { margin: 0 0 14px; color: var(--text-dim); font-size: calc(14px * var(--tx)); line-height: 1.6; }
+/* A link in a line of text underlines on hover (CONVENTIONS, "Interface rules"; owner, 2026-12-24). */
+:is(.learn-note, .bk-level) a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .learn-sub { margin: 22px 0 10px; font-size: calc(13px * var(--tx)); text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
 .lb-shelf { display: flex; flex-direction: column; gap: 10px; }
 .lb-n { color: var(--text-faint); font-size: var(--fs-sm); white-space: nowrap; }
