@@ -259,7 +259,10 @@
     "2026 Pascal Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026PascalContest.html",
     "2026 Cayley Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026CayleyContest.html",
     "2026 Fermat Contest": "https://cemc.uwaterloo.ca/sites/default/files/documents/2026/2026FermatContest.html",
-    "2026 Duke Math Meet Individual": "https://dukemathmeet.org/2026/indiv.pdf"
+    "2026 Duke Math Meet Individual": "https://dukemathmeet.org/2026/indiv.pdf",
+    "2023 Duke Math Meet Individual": "https://dukemathmeet.org/2023/indiv.pdf",
+    "2024 Duke Math Meet Individual": "https://dukemathmeet.org/2024/indiv.pdf",
+    "2025 Duke Math Meet Individual": "https://dukemathmeet.org/2025/indiv.pdf"
   },
   "ratings": {
     "2026 AMC 10A, Problem 1": [
@@ -52649,6 +52652,126 @@
     "2026 Duke Math Meet Individual, Problem 10": [
       2500,
       "Author estimate: trace seven bounces, then cut a seven-vertex solid into tetrahedra and find each volume.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 1": [
+      1200,
+      "Author estimate: absorb the constant 1, then add f(3) five times.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 2": [
+      1500,
+      "Author estimate: the gaps between the four odd numbers settle the parity condition.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 3": [
+      1700,
+      "Author estimate: a quadratic in sin x whose solutions are equally spaced.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 4": [
+      1900,
+      "Author estimate: pair the factors so that both products contain the same block.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 5": [
+      2000,
+      "Author estimate: two counts of a prime and a careful division.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 6": [
+      1800,
+      "Author estimate: linearity over the cards, then a sum of i(i - 1).."
+    ],
+    "2023 Duke Math Meet Individual, Problem 7": [
+      2100,
+      "Author estimate: unfold both reflections, then place two image points exactly.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 8": [
+      2000,
+      "Author estimate: recognize a standard Young tableau, or do careful casework.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 9": [
+      1100,
+      "Author estimate: put the reciprocals over the number itself.."
+    ],
+    "2023 Duke Math Meet Individual, Problem 10": [
+      2300,
+      "Author estimate: read the signed sum as an expanded product, then reduce it modulo 4 and 25.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 1": [
+      2000,
+      "Author estimate: see the last number as a weighted average, then find an order that reaches the bound.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 2": [
+      1800,
+      "Author estimate: match crossing pairs with choices of two points on each side.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 3": [
+      1800,
+      "Author estimate: the length of an angle bisector with the angle bisector theorem.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 4": [
+      2400,
+      "Author estimate: full diagonals are natural, but showing that no other coloring is better takes a real idea.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 5": [
+      1300,
+      "Author estimate: apply the rule for 4 twice and split by the middle digit.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 6": [
+      2000,
+      "Author estimate: factor the four terms, then see that a sum of two squares leaves nothing for the second.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 7": [
+      1900,
+      "Author estimate: turn the condition into rows that agree everywhere or differ everywhere.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 8": [
+      2100,
+      "Author estimate: read each term as the paths through one lattice point.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 9": [
+      1500,
+      "Author estimate: compute f(f(x)) once and see that it returns to x.."
+    ],
+    "2024 Duke Math Meet Individual, Problem 10": [
+      2300,
+      "Author estimate: find two of the angles of the small triangle, then only one length is needed.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 1": [
+      800,
+      "Author estimate: equal letters plus pairs of different letters.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 2": [
+      1700,
+      "Author estimate: the values repeat with period 9, and one block is enough.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 3": [
+      1100,
+      "Author estimate: add the three limits, then check that all of them can be reached together.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 4": [
+      2200,
+      "Author estimate: fix one variable at a time and count roots against the degree.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 5": [
+      1700,
+      "Author estimate: read both circles as facts about one right triangle.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 6": [
+      2000,
+      "Author estimate: find q by parity, then use the order of 2 and a rough size.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 7": [
+      2200,
+      "Author estimate: rule out the perfect score, then build a number one point short of it.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 8": [
+      2500,
+      "Author estimate: correct for overlapping patterns with alternating signs, then use linearity.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 9": [
+      1300,
+      "Author estimate: the product of the roots gives the middle root.."
+    ],
+    "2025 Duke Math Meet Individual, Problem 10": [
+      2600,
+      "Author estimate: two tangents along the midline turn the circles into two lengths.."
     ]
   }
 }

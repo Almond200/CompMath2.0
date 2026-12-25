@@ -52,6 +52,9 @@ const DMM_NEW = "https://math.duke.edu/sites/math.duke.edu/files/documents/", DM
 const DMM_ARCHIVE = "https://dukemathmeet.org/";
 const DMM_FILES = {
   2026: [DMM_ARCHIVE + "2026/indiv.pdf", DMM_ARCHIVE + "2026/indiv_sol.pdf"],
+  2025: [DMM_ARCHIVE + "2025/indiv.pdf", DMM_ARCHIVE + "2025/indiv_sol.pdf"],
+  2024: [DMM_ARCHIVE + "2024/indiv.pdf", DMM_ARCHIVE + "2024/indiv_sol.pdf"],
+  2023: [DMM_ARCHIVE + "2023/indiv.pdf", DMM_ARCHIVE + "2023/indiv_sol.pdf"],
   2022: [DMM_NEW + "Individual%20Round.pdf", DMM_NEW + "Solution%20Booklet.pdf"],
   2021: [DMM_NEW + "DMM_2021_Individual_Round.pdf", DMM_NEW + "DMM_2021_Solutions_Updated.pdf"],
   2020: [DMM_NEW + "DMM_2020_Problems_And_Solutions.pdf", DMM_NEW + "DMM_2020_Problems_And_Solutions.pdf"],

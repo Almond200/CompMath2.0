@@ -11079,5 +11079,455 @@
     "sources": [
       "https://mathprize.atfoundation.org/resources/past-tests/2026/mathprize2026solutions.pdf"
     ]
+  },
+  "2023-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(6) = 3, f(12) = 5, f(15) = 6 directly from the equation; f(x) = x/3 + 1 attains it. Official answer 6.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1200,
+      "reason": "First rating, 1200: absorb the constant 1, then add f(3) five times.."
+    }
+  },
+  "2023-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of all 720 circular arrangements gives 144. Official answer 144.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1500,
+      "reason": "First rating, 1500: the gaps between the four odd numbers settle the parity condition.."
+    }
+  },
+  "2023-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct sum of the 80 smallest positive solutions is 2120 pi. Official answer 2120.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1700,
+      "reason": "First rating, 1700: a quadratic in sin x whose solutions are equally spaced.."
+    }
+  },
+  "2023-duke-math-meet-individual-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Substituting (-5 + sqrt 33)/24 gives 2 exactly to double precision. Official answer 52.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1900,
+      "reason": "First rating, 1900: pair the factors so that both products contain the same block.."
+    }
+  },
+  "2023-duke-math-meet-individual-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed: v17 of the factorial is 255782, n = 251736 = 2023 * 124 + 884. Official answer 1008.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: two counts of a prime and a careful division.."
+    }
+  },
+  "2023-duke-math-meet-individual-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Sum of i(i - 1)/59 for i up to 60 is 1220. Official answer 1220.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1800,
+      "reason": "First rating, 1800: linearity over the cards, then a sum of i(i - 1).."
+    }
+  },
+  "2023-duke-math-meet-individual-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates give T = 6/5 from E on a side of 2, S inside BC, and equal angles at both mirrors. Official answer 2/3.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2100,
+      "reason": "First rating, 2100: unfold both reflections, then place two image points exactly.."
+    }
+  },
+  "2023-duke-math-meet-individual-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Hook lengths give 362880/8640 = 42. Official answer 42.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: recognize a standard Young tableau, or do careful casework.."
+    }
+  },
+  "2023-duke-math-meet-individual-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact sums for 6, 28, 496 and 8128 are all 2. Official answer 2.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1100,
+      "reason": "First rating, 1100: put the reciprocals over the number itself.."
+    }
+  },
+  "2023-duke-math-meet-individual-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation of the 32 terms gives 25 modulo 100. Official answer 25.",
+    "sources": [
+      "https://dukemathmeet.org/2023/indiv.pdf",
+      "https://dukemathmeet.org/2023/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: read the signed sum as an expanded product, then reduce it modulo 4 and 25.."
+    }
+  },
+  "2024-duke-math-meet-individual-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exhaustive search over merge orders finds 10, 11, 12, 13, 14 ending at 11, and 11 is impossible as a minimum. The official 9 assumes a constant sum, which fails when two numbers become one.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: see the last number as a weighted average, then find an order that reaches the bound.."
+    }
+  },
+  "2024-duke-math-meet-individual-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of all 378 pairs with exact fractions gives 36 crossings, 2/21. Official answer 23.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1800,
+      "reason": "First rating, 1800: match crossing pairs with choices of two points on each side.."
+    }
+  },
+  "2024-duke-math-meet-individual-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The lengths give BC = 9.69 and area 23.9, not 12. The paper states that the problem was voided in the contest.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1800,
+      "reason": "First rating, 1800: the length of an angle bisector with the angle bisector theorem.."
+    }
+  },
+  "2024-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Lower bound by 28 full diagonals (210 tiles); upper bound by a uniform random monotone path with weights 1/n. Official answer 28.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2400,
+      "reason": "First rating, 2400: full diagonals are natural, but showing that no other coloring is better takes a real idea.."
+    }
+  },
+  "2024-duke-math-meet-individual-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration gives 40. Official answer 40.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1300,
+      "reason": "First rating, 1300: apply the rule for 4 twice and split by the middle digit.."
+    }
+  },
+  "2024-duke-math-meet-individual-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The example a = t, b = 2t, c = 2, d = 1 with t = sqrt(31)/16 satisfies both conditions; ratio 4. Official answer 4.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: factor the four terms, then see that a sum of two squares leaves nothing for the second.."
+    }
+  },
+  "2024-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Rows r and columns c with entry r + c modulo 2 leave three free components, 2^3 = 8. Official answer 8.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1900,
+      "reason": "First rating, 1900: turn the condition into rows that agree everywhere or differ everywhere.."
+    }
+  },
+  "2024-duke-math-meet-individual-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct evaluation of the 49 terms gives 12012. Official answer 12012.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2100,
+      "reason": "First rating, 2100: read each term as the paths through one lattice point.."
+    }
+  },
+  "2024-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(f(x)) = x for x > 1, checked numerically at 2 and 2024. Official answer 2026.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1500,
+      "reason": "First rating, 1500: compute f(f(x)) once and see that it returns to x.."
+    }
+  },
+  "2024-duke-math-meet-individual-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates give circumradius 6.6667 = 20/3. Official answer 23.",
+    "sources": [
+      "https://dukemathmeet.org/2024/indiv.pdf",
+      "https://dukemathmeet.org/2024/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: find two of the angles of the small triangle, then only one length is needed.."
+    }
+  },
+  "2025-duke-math-meet-individual-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "26 + 325 = 351. Official answer 351.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 800,
+      "reason": "First rating, 800: equal letters plus pairs of different letters.."
+    }
+  },
+  "2025-duke-math-meet-individual-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration over x in steps of 1/10 gives 1350 values from 1 to 2025. Official answer 1350.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1700,
+      "reason": "First rating, 1700: the values repeat with period 9, and one block is enough.."
+    }
+  },
+  "2025-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The bound 44/2 = 22 is attained at (14, -3, 11). Official answer 22.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1100,
+      "reason": "First rating, 1100: add the three limits, then check that all of them can be reached together.."
+    }
+  },
+  "2025-duke-math-meet-individual-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The polynomial (x^2-1)(x^2-4)(x^2-9)(y^2-1)(y^2-4)(y^2-9) meets every condition; 36^2 = 1296. Official answer 1296.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2200,
+      "reason": "First rating, 2200: fix one variable at a time and count roots against the degree.."
+    }
+  },
+  "2025-duke-math-meet-individual-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Circle equations give x = 180/13, |y| = 120/13, MN = 240/13. Official answer 253.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1700,
+      "reason": "First rating, 1700: read both circles as facts about one right triangle.."
+    }
+  },
+  "2025-duke-math-meet-individual-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The product of the listed primes equals 2^107 - 2 exactly. Official answer 109.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: find q by parity, then use the order of 2 and a rough size.."
+    }
+  },
+  "2025-duke-math-meet-individual-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A dynamic program over remainders modulo 11 gives a maximum of 749 for 500 digits. Official answer 749.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2200,
+      "reason": "First rating, 2200: rule out the perfect score, then build a number one point short of it.."
+    }
+  },
+  "2025-duke-math-meet-individual-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of all 495 rows gives 698 oreos in total. Official answer 1193.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2500,
+      "reason": "First rating, 2500: correct for overlapping patterns with alternating signs, then use linearity.."
+    }
+  },
+  "2025-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x^3 - 20x^2 + 100x - 125 has roots 5 and (15 ± 5 sqrt 5)/2, in geometric sequence. Official answer 100.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1300,
+      "reason": "First rating, 1300: the product of the roots gives the middle root.."
+    }
+  },
+  "2025-duke-math-meet-individual-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates for a = 6, c = 10, BC = 8 give KL = 4 and PL = 2 with TC/BC = 1/2. Official answer 3.",
+    "sources": [
+      "https://dukemathmeet.org/2025/indiv.pdf",
+      "https://dukemathmeet.org/2025/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2600,
+      "reason": "First rating, 2600: two tangents along the midline turn the circles into two lengths.."
+    }
   }
 }

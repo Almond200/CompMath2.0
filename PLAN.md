@@ -18,7 +18,7 @@
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
-**Running:** nothing. The 2026 papers are done (CHANGELOG, 2026-12-25), and the audit from the owner's friend is on hold (item 1 below).
+**Running:** the audit from the owner's friend (item 1 below). The Duke Math Meet rounds of 2023 to 2026 are in (CHANGELOG, 2026-12-25).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -26,7 +26,7 @@
 
 ### Asked for
 
-1. **An audit of the app by the owner's friend. On hold: do not start it until the owner says so** (owner, 2026-12-25). It has three parts: answer grading and the interface, learning, and the repository. Check each finding for correctness first, fix what holds, and in the subjective ones (the repository cleanup above all) do only what is safe and helpful. The findings are listed in [AUDITS.md](AUDITS.md#audit-by-the-owners-friend-2026-12-25-on-hold).
+1. **An audit of the app by the owner's friend** (owner, 2026-12-25; started again the same day). It has three parts: answer grading and the interface, learning, and the repository. Check each finding for correctness first, fix what holds, and in the subjective ones (the repository cleanup above all) do only what is safe and helpful. The findings are listed in [AUDITS.md](AUDITS.md#audit-by-the-owners-friend-2026-12-25).
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
@@ -37,8 +37,7 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 ### Not wanted (owner)
 
-- A study history page or links for sharing lists: Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25).
-A proof-writing book (2026-12-24); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
+A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
 
 **On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; `QUESTIONS.md`, LQ9).
 

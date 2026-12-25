@@ -1,0 +1,23 @@
+=== math-meet-individual-1
+$5$ distinct positive integers are written on the board. Every second a computer selects two of the integers and replaces them with their average. Eventually, only one number is left: $11$. Given this, what is the largest possible value of the minimum of the five integers at the beginning, among all such possibilities?
+=== math-meet-individual-2
+Consider the eight points $(0,0),(0,1),(0,2),(0,3),(1,0),(1,1),(1,2),(1,3)$. These points define $\binom82$ line segments. Suppose we choose two of these segments uniformly at random. Let the $x$-coordinate of the intersection of the lines (if an intersection exists) be $x'$. The probability that $x'$ exists and that $0<x'<1$ can be expressed as $\frac ab$, where $\gcd(a,b)=1$. Find $a+b$.
+=== math-meet-individual-3
+Let $\triangle ABC$ be a triangle with angle bisector $AD$ such that the area of $\triangle ABC$ is $12$, $AC=8$, $AD=5$, and $AB=6$. What is the value of $BD^2$?
+=== math-meet-individual-4
+Harry and Chris are playing a game on a $100$ by $100$ square grid of tiles. Chris will choose $210$ of the tiles to paint red, and then Harry will pick a path from the bottom left tile of the grid to the top right tile of the grid based on Chris's selection. For the sake of this problem, a "path" is a sequence of tiles such that every tile is adjacent (horizontally or vertically, but not diagonally) to the tile preceding it. Chris's goal is to maximize the number of red tiles in Harry's path, while Harry's goal is to minimize the same quantity. Given that Chris picks the red tiles optimally, what is the minimum number of red tiles Harry's path can contain?
+=== math-meet-individual-5
+How many positive integers exist with three not necessarily distinct digits $\overline{abc}$ satisfying $a\ne0$ and $c\ne0$ such that $\overline{abc}$ and $\overline{cba}$ are divisible by $4$?
+=== math-meet-individual-6
+Given that there exist real numbers $a,b,c,d$ such that $4b^2c^2+16b^2d^2+16a^2c^2+64a^2d^2=31$ and $ac+bd=\frac{\sqrt{31}}4$, compute $\frac{bc}{ad}$.
+=== math-meet-individual-7
+Consider the following partially filled-in grid. A galactic grid is a grid such that, for any pair of rows and pair of columns, the four squares determined by their intersections have an even sum. How many ways are there to fill in the blank entries in the following grid with either a $0$ or $1$ such that the grid is galactic?
+
+$$\begin{array}{|c|c|c|c|c|}\hline\phantom0&\phantom0&\phantom0&0&1\\\hline&1&&0&\\\hline&&&&\phantom0\\\hline&&&1&0\\\hline&0&&&\\\hline\end{array}$$
+=== math-meet-individual-8
+Find the value of
+$$\sum_{m=0}^6\sum_{n=0}^6\binom{12-m-n}{6-m}\binom{m+n}m.$$
+=== math-meet-individual-9
+Let $f(x)=\frac x{\sqrt{x^2-1}}$. Define $f^n(x)=f(f(f\cdots(f(x))\cdots))$ with $f$ applied recursively $n$ times. The value $f^{2024}(2024)$ can be written as $\frac{a\sqrt b}c$. Find $a+b+c$.
+=== math-meet-individual-10
+Triangle $ABC$ has side lengths $AB=17$, $BC=25$, and $CA=28$. Point $D$ lies on $\overline{BC}$ such that $AD\perp BC$. Point $E$ lies on $\overline{AC}$ such that $BE\perp AC$. Let $P$ be the point on $\overline{AC}$ such that $\angle BPC=180^\circ-\angle BAC$. Let $Q$ be the intersection of lines $DE$ and $BP$. The circumradius of triangle $PQE$ can be expressed as $\frac ab$, where $\gcd(a,b)=1$. Find $a+b$.
