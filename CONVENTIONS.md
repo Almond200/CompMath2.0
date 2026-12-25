@@ -608,7 +608,13 @@ python3 tools/build-cross-links.py --seed && python3 tools/build-cross-links.py 
 ~/Downloads/competition-math-buildenv/bin/python tools/build-search-index.py   # on the Mac; in the cloud, the venv in §13
 ```
 
-The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). Measured 2026-12-24 with 793 cards: 165/187 top-1 and 181 top-3 (in jsdom, `searchFormulas` with the word table loaded; 158 before nine cards gained everyday keywords the same day). The last rebuild's warm benchmark (2026-11-12): 160/187 top-1, 181/187 top-3, MRR 0.910, with all 779 cards indexed (the 2026-11-08 run had the same figures on 774 cards). The refreshed baseline is `tools/eval-baseline.json`; the earlier 765-card 157/187 run (2026-10-30) is historical.
+The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). **Last rebuild and warm benchmark, 2026-12-25, 793 cards:**
+- *The original 187 searches:* 167/187 top-1, 181/187 top-3, MRR 0.931.
+- *The 60 added in December 2026:* 49/60 top-1, 53/60 top-3, MRR 0.862. They cover mostly cards added since the benchmark was last extended, and were written before any of them was tried.
+- The index from before the rebuild gave the same rank for all 247. These figures are in `tools/eval-baseline.json`.
+- *Earlier runs of the 187:* 165 (2026-12-24, in jsdom, after nine cards gained everyday keywords; 158 before), 160 (2026-11-12, 779 cards; the same on 2026-11-08), 157 (2026-10-30, 765 cards).
+
+A later batch of searches goes at the end of `tools/eval-queries.json` with the month as its fourth item, and the page scores it on its own. Never change or drop a search because it fails.
 
 - Bump `?v=` in `index.html` for **every** file you touched, including ones a build step regenerated
   (`search-glossary.js`). The exception is `search-vectors.{json,bin}`, which revalidate themselves.
@@ -620,7 +626,7 @@ The search index is rebuilt once at the end of a step that changed cards, not af
   A cold first run and a warm re-run differ by a point or two because the semantic index loads
   lazily; warm runs are reproducible to the query. Measured 2026-09-20 over 539 cards, the
   original 171 queries give **154 warm**, against a previously recorded warm **155**. The query
-  set at that historical checkpoint was **185** (the current suite contains 187), and the renovation's clearer intros have lifted it to **170/185 warm, MRR
+  set at that historical checkpoint was **185** (the original set now has 187), and the renovation's clearer intros have lifted it to **170/185 warm, MRR
   0.950** (2026-09-27, 556 cards; 172/187 with the two queries added for the 557th card and the
   linear-change-of-variables paraphrase). Two probe sets, `probe-queries.json` (64/78) and
   `probe2-queries.json` (48/77), are run alongside it after every batch to catch regressions
@@ -927,7 +933,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 - Never edit a source file with a slice-and-replace that is not checked afterwards (a mis-sliced edit to `js/app.js` once deleted a block). Check syntax (`node --check`, `new Function(text)` or `jsc`) after any large edit.
 - Serve pages with `python3 -m http.server 8765`, started and killed by PID inside one command, after `curl -s -o /dev/null -w '%{http_code}' localhost:8765/` prints `000` (the port is free). Never `pkill -f http.server`, which kills the calling shell.
 - `node tools/check-pages.js '#/f/<id>' ...` prints only light 1280 rows and FAIL rows, so no FAIL means all four modes passed.
-- **The search index in a cloud chat:** test `curl -sI https://huggingface.co` and `curl -sI https://us.aws.cdn.hf.co` (the weights also come from `cas-server.xethub.hf.co`), then `python3 -m venv <scratchpad>/buildenv && <scratchpad>/buildenv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu && <scratchpad>/buildenv/bin/pip install "model2vec[distill]==0.9.0"` (the CPU-only torch first: the default GPU build is several GB and stalled on 2026-10-30) and `SSL_CERT_FILE=/root/.ccr/ca-bundle.crt <scratchpad>/buildenv/bin/python tools/build-search-index.py --backend model2vec`. Otherwise it is rebuilt on the Mac. Then the warm eval (`tools/search-eval.html`, at least 160/187) and `MathSemantic.info().cards` equal to the card count. `tests/search-index.cjs` also requires exact current card-id coverage and agreement between the JSON, binary and script-fallback artifacts, so a newly added card cannot silently miss the semantic index.
+- **The search index in a cloud chat:** test `curl -sI https://huggingface.co` and `curl -sI https://us.aws.cdn.hf.co` (the weights also come from `cas-server.xethub.hf.co`), then `python3 -m venv <scratchpad>/buildenv && <scratchpad>/buildenv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu && <scratchpad>/buildenv/bin/pip install "model2vec[distill]==0.9.0"` (the CPU-only torch first: the default GPU build is several GB and stalled on 2026-10-30) and `SSL_CERT_FILE=/root/.ccr/ca-bundle.crt <scratchpad>/buildenv/bin/python tools/build-search-index.py --backend model2vec`. Otherwise it is rebuilt on the Mac. Then the warm eval (`tools/search-eval.html`, compared with the last run in §7) and `MathSemantic.info().cards` equal to the card count. `tests/search-index.cjs` also requires exact current card-id coverage and agreement between the JSON, binary and script-fallback artifacts, so a newly added card cannot silently miss the semantic index.
 
 
 **Interface rules from the seventeenth chat (owner, 2026-10-31):**

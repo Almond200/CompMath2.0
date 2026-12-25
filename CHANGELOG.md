@@ -1,5 +1,22 @@
 # Changelog
 
+**The card search index is rebuilt, and its benchmark has 60 new searches (Claude, 2026-12-25; owner's request).**
+
+- *The index:* 83 cards moved in the search by meaning, after the rewording of 2026-12-25. The lesson index and the index of problems by their text are made from the same word table, so they were rebuilt too.
+- *The benchmark:* the 187 old searches are unchanged and scored on their own: 167 first and 181 in the first three. The 60 new ones, mostly plain-English searches for cards added since October: 49 first and 53 in the first three. The index from before the rebuild gave every search the same rank.
+- *For the owner to decide:* the new searches whose card did not come first. Neither the search nor the cards were changed for them.
+  - "all the points at most 1 away from a square": wanted `steiner-neighborhood` (not in the first ten); first came `squares-on-triangle-flanks`
+  - "price goes up 20% and then down 20%": wanted `percent-change` (not in the first ten); first came `dodecahedron-icosahedron`
+  - "polynomial with fractions in it that always comes out whole": wanted `integer-valued-polynomials` (place 4); first came `poly-divisible-linear`
+  - "two lights blink at different speeds when do they blink together": wanted `lcm-common-multiples` or `gcd-lcm-product` (place 9); first came `several-rates`
+  - "ways to pay 47 cents with nickels dimes and pennies": wanted `coins-and-prices` (not in the first ten); first came `conway-circle`
+  - "three circles all touching each other find the radius": wanted `triangle-of-centers` or `tangent-circle-packing` or `descartes-circle-theorem` (place 2); first came `corner-circle-chain`
+  - "last digits of a really big fibonacci number": wanted `fibonacci-doubling` or `pisano-periods` (place 2); first came `binets-formula`
+  - "how do you prove there is only one answer": wanted `proving-uniqueness` (place 5); first came `proving-both-directions`
+  - "sum of the first n fourth powers": wanted `higher-power-sums` (place 2); first came `even-power-sin-cos-sums`
+  - "when is a polynomial greater than zero": wanted `sign-chart` (place 7); first came `mason-stothers`
+  - "number that leaves the same remainder when divided into three numbers": wanted `subtract-equal-remainders` (place 2); first came `modular-basics`
+
 **Large numbers written one way in each textbook passage (Claude, 2026-12-25; owner's request).** Some lessons and solutions still had both 1,000 and 1000, sometimes in one line. In about 230 of them every large number now has its comma. Only the way numbers are written changed.
 
 - *Lists:* the end of a range has its comma ($1,2,\dots,1{,}000$), and lists and pairs of large numbers have a space between their items. CONVENTIONS §2 has the new rule.

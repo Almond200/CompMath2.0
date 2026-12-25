@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | The card search index rebuilt, 60 new benchmark searches, and GitHub's checks on `main` | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress. |
 | Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | `claude/channel-1` | 2026-12-25 | Done (PR 765 and the one after). |
 | Claude | Code clean-up: styles set twice, styles and code nothing uses, notes that point to the wrong place | `claude/code-cleanup` | 2026-12-25 | Done, parts 1 to 4 (PRs 760, 762, 763, 764) part 5, one list of contest facts (PR 772), and part 6, one shared suggestion list for the search boxes. |
 | Claude | The 22 contest typos, checked against the official papers | `claude/contest-typos` | 2026-12-25 | Done: 20 are the contests' own, 2 fixed (PR 758). |
