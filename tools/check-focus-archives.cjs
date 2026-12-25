@@ -120,7 +120,7 @@ for(const [paper,source] of Object.entries(papers)) {
    page.on('pageerror',e=>errors.push(e.message));
    await page.addInitScript(t=>localStorage.setItem('theme',t),theme);
    const base=process.env.COMPMATH_URL||'http://localhost:8898';
-   await page.goto(base+'/#/practice');await page.locator('.ct-row').first().waitFor();
+   await page.goto(base+'/#/practice');await page.locator('#pr-contests .ct-group').first().waitFor();   // the groups start closed, so their rows are there but not visible
    const more=page.locator('#pr-contests .fam-more-btn[aria-expanded="false"]');
    if(await more.count())await more.click();
    const latest=new Map();
