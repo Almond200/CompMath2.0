@@ -509,7 +509,7 @@ window.AppContestPages = function (app) {
   }
   // Difficulty: Elo ratings in bins of 200. Each contest has its own colour (the level tokens),
   // so one chart can stack every contest and still show which is which.
-  const FAM_COLOR = { "AMC 8": "var(--level-mc)", "AMC 10": "var(--level-10)", "AMC 12": "var(--level-12)", "AIME": "var(--level-aime)", "HMMT November": "var(--level-hmmtn)", "ARML": "var(--level-arml)", "ARML Local": "var(--level-arml-local)", "SMT": "var(--level-smt)", "Duke Math Meet": "var(--level-dmm)", "CHMMC": "var(--level-chmmc)", "CMM": "var(--level-chmmc)", "UMD HSMC": "var(--level-umd)", "CMIMC": "var(--level-cmimc)", "Math Prize for Girls": "var(--level-mpfg)", "MMATHS": "var(--level-mmaths)", "Girls in Math at Yale": "var(--level-gim)", "Lehigh": "var(--level-lehigh)", "Utah State Math Contest": "var(--level-utah)", "MATHCOUNTS Chapter": "var(--level-mcc)", "MATHCOUNTS State": "var(--level-mcs)", "MATHCOUNTS National": "var(--level-mcn)", "MBMT Lower": "var(--level-mbl)", "MBMT Upper": "var(--level-mbu)", "Calgary Junior Math Contest": "var(--level-calg)", "Columbus State Tournament": "var(--level-cols)", "Fermat Contest": "var(--level-fermat)", "Cayley Contest": "var(--level-cayley)", "Pascal Contest": "var(--level-pascal)", "UKMT SMC": "var(--level-ukmt)", "UKMT IMC": "var(--level-ukmti)", "UKMT JMC": "var(--level-ukmtj)" };
+  const FAM_COLOR = { "AMC 8": "var(--level-mc)", "AMC 10": "var(--level-10)", "AMC 12": "var(--level-12)", "AIME": "var(--level-aime)", "HMMT November": "var(--level-hmmtn)", "PUMaC Division A": "var(--level-pumac-a)", "PUMaC Division B": "var(--level-pumac-b)", "BMT": "var(--level-bmt)", "BmMT": "var(--level-bmmt)", "ARML": "var(--level-arml)", "ARML Local": "var(--level-arml-local)", "SMT": "var(--level-smt)", "Duke Math Meet": "var(--level-dmm)", "CHMMC": "var(--level-chmmc)", "CMM": "var(--level-chmmc)", "UMD HSMC": "var(--level-umd)", "CMIMC": "var(--level-cmimc)", "Math Prize for Girls": "var(--level-mpfg)", "MMATHS": "var(--level-mmaths)", "Girls in Math at Yale": "var(--level-gim)", "Lehigh": "var(--level-lehigh)", "Utah State Math Contest": "var(--level-utah)", "MATHCOUNTS Chapter": "var(--level-mcc)", "MATHCOUNTS State": "var(--level-mcs)", "MATHCOUNTS National": "var(--level-mcn)", "MBMT Lower": "var(--level-mbl)", "MBMT Upper": "var(--level-mbu)", "Calgary Junior Math Contest": "var(--level-calg)", "Columbus State Tournament": "var(--level-cols)", "Fermat Contest": "var(--level-fermat)", "Cayley Contest": "var(--level-cayley)", "Pascal Contest": "var(--level-pascal)", "UKMT SMC": "var(--level-ukmt)", "UKMT IMC": "var(--level-ukmti)", "UKMT JMC": "var(--level-ukmtj)" };
   const famColor = f => FAM_COLOR[f] || "var(--level-oly)";
 
   // The scale ends at 3800 unless a problem is rated above that (owner, 2026-11-12: harder
@@ -605,10 +605,10 @@ window.AppContestPages = function (app) {
     return ctGroupsOf(fams).map(g => {
       const n = g.items.reduce((t, f) => t + famCount(f), 0);
       return `<details class="ct-group" data-ct-group="${g.key}" id="ct-group-${g.key}"${ctGroupsOpen.has(g.key) ? " open" : ""}>
-            <summary><span class="ct-group-name">${escapeAttr(g.label)}</span><span class="ct-group-n">${g.items.length} contest${g.items.length === 1 ? "" : "s"} &middot; ${n.toLocaleString()} problems</span></summary>
+            <summary><span class="ct-group-name">${escapeAttr(g.label)}</span><span class="ct-group-n">${g.items.length} contest${g.items.length === 1 ? "" : "s"} &middot; ${n.toLocaleString("en-US")} problems</span></summary>
             <div class="ct-group-rows">${g.items.map((f, i, a) => `
             <div class="ct-row${i && famSeries(a[i - 1]) === famSeries(f) ? " ct-same" : ""}" data-ct-fam="${escapeAttr(f)}">
-              <a class="ct-name" href="#/problems/${famSlug(f)}/${yearsOf(f)[0]}"><span class="ct-t">${f}</span><span class="ct-n">${famCount(f).toLocaleString()} problem${famCount(f) === 1 ? "" : "s"}</span></a>
+              <a class="ct-name" href="#/problems/${famSlug(f)}/${yearsOf(f)[0]}"><span class="ct-t">${f}</span><span class="ct-n">${famCount(f).toLocaleString("en-US")} problem${famCount(f) === 1 ? "" : "s"}</span></a>
               <div class="ct-years">${ctYearsHtml(f, yearsOf(f))}</div>
             </div>`).join("")}</div></details>`;
     }).join("");
@@ -763,7 +763,7 @@ window.AppContestPages = function (app) {
     const offN = all.filter(f => browseOff.has(f)).length;
     return `<div class="fam-bulk"><button type="button" class="fam-bulk-btn" data-br-all="on"${offN ? "" : " disabled"}>Select all</button><button type="button" class="fam-bulk-btn" data-br-all="off"${offN === all.length ? " disabled" : ""}>Deselect all</button></div>
       <div class="fam-chips" role="group" aria-label="Contests shown">${fams.map(f =>
-      `<button type="button" class="fam-chip" data-br-fam="${escapeAttr(f)}" aria-pressed="${!browseOff.has(f)}"${famExtra(!CORE_FAMS.has(f), "browse-contests")}>${famDot(f)}${f}<span class="br-count">${problems.filter(p => p.fam === f).length.toLocaleString()}</span></button>`).join("")}${famMoreBtn(extraFams(all), "fam-chip")}</div>`;
+      `<button type="button" class="fam-chip" data-br-fam="${escapeAttr(f)}" aria-pressed="${!browseOff.has(f)}"${famExtra(!CORE_FAMS.has(f), "browse-contests")}>${famDot(f)}${f}<span class="br-count">${problems.filter(p => p.fam === f).length.toLocaleString("en-US")}</span></button>`).join("")}${famMoreBtn(extraFams(all), "fam-chip")}</div>`;
   }
   function browseGroupsHtml(key, problems, sort) {
     if (app.browseKey !== key) { app.browseKey = key; app.browseOpen = new Set(state.contestLists === "show" ? app.FAMILIES : []); }
@@ -771,7 +771,7 @@ window.AppContestPages = function (app) {
       const list = problems.filter(p => p.fam === f).sort(sort);
       if (!list.length) return "";
       const shown = app.browseOpen.has(f) ? list : list.slice(0, BROWSE_PAGE);
-      return `<section class="br-group"><h3 class="br-group-h">${famDot(f)}${f}<span class="br-count">${list.length} problem${list.length === 1 ? "" : "s"}</span></h3>
+      return `<section class="br-group"><h3 class="br-group-h">${famDot(f)}${f}<span class="br-count">${list.length.toLocaleString("en-US")} problem${list.length === 1 ? "" : "s"}</span></h3>
         <div class="br-list">${shown.map(p => `<a class="br-row" href="#/problem/${p.slug}" title="${escapeAttr(refShort(p.ref))}"><span class="br-ref">${refInGroup(p.ref)}</span><span class="br-elo">${Number.isFinite(p.elo) ? p.elo : "–"}</span></a>`).join("")}</div>
         ${list.length > shown.length ? `<button type="button" class="show-more-btn" data-br-more="${escapeAttr(f)}">Show ${list.length - shown.length} more problem${list.length - shown.length === 1 ? "" : "s"}</button>`
           : list.length > BROWSE_PAGE ? `<button type="button" class="show-more-btn" data-br-less="${escapeAttr(f)}">Show fewer</button>` : ""}</section>`;
@@ -789,7 +789,7 @@ window.AppContestPages = function (app) {
       const kids = n.children.length, open = kids && ttOpen.has(n.id);
       return `<li><div class="tt-row${n.id === sel ? " is-cur" : ""}" style="--d:${d}">${kids
         ? `<button type="button" class="tt-tw" data-tt="${n.id}" aria-expanded="${!!open}" aria-label="${open ? "Collapse" : "Expand"} ${topicLabel(n)}">${uiIcon("chevron-right")}</button>`
-        : `<span class="tt-tw" aria-hidden="true"></span>`}<a class="tt-name" href="${topicHash(n.id)}"${n.id === sel ? ' aria-current="page"' : ""}>${topicHtml(n)}</a><span class="br-count">${topicProblems(n.id).length.toLocaleString()}</span></div>${open ? `<ul>${n.children.map(c => row(TOPIC_NODES.get(c), d + 1)).join("")}</ul>` : ""}</li>`;
+        : `<span class="tt-tw" aria-hidden="true"></span>`}<a class="tt-name" href="${topicHash(n.id)}"${n.id === sel ? ' aria-current="page"' : ""}>${topicHtml(n)}</a><span class="br-count">${topicProblems(n.id).length.toLocaleString("en-US")}</span></div>${open ? `<ul>${n.children.map(c => row(TOPIC_NODES.get(c), d + 1)).join("")}</ul>` : ""}</li>`;
     };
     return `<ul class="tt-list">${TOPIC_ROOTS.map(r => row(r, 0)).join("")}</ul>`;
   }
@@ -857,14 +857,14 @@ window.AppContestPages = function (app) {
       if (!node) {
         main = `<div class="detail-head"><h1 class="card-name">Problems by topic</h1></div>
           <p class="practice-panel-intro">Every problem is filed in one tree of topics, from a subject down to a specific kind of problem. Choose a topic to see its problems, grouped by contest.</p>
-          <div class="br-subjects">${TOPIC_ROOTS.map(r => `<section class="br-subject"><h3><a href="${topicHash(r.id)}">${topicHtml(r)}</a><span class="br-count">${topicProblems(r.id).length.toLocaleString()} problems</span></h3>
+          <div class="br-subjects">${TOPIC_ROOTS.map(r => `<section class="br-subject"><h3><a href="${topicHash(r.id)}">${topicHtml(r)}</a><span class="br-count">${topicProblems(r.id).length.toLocaleString("en-US")} problems</span></h3>
             <ul>${r.children.map(c => TOPIC_NODES.get(c)).map(c => `<li><a href="${topicHash(c.id)}">${topicHtml(c)}</a><span class="br-count">${topicProblems(c.id).length}</span></li>`).join("")}</ul></section>`).join("")}</div>`;
       } else {
         const all = topicProblems(node.id), kids = node.children.map(c => TOPIC_NODES.get(c));
         const crumbs = [`<a href="#/browse/topics">Topics</a>`, ...topicPath(node.id).slice(0, -1).map(n => `<a href="${topicHash(n.id)}">${topicHtml(n)}</a>`)].join(` <span aria-hidden="true">›</span> `);
         main = `<div class="br-crumbs">${crumbs}</div>
           <div class="detail-head"><h1 class="card-name">${node.name}</h1></div>
-          <p class="practice-panel-intro">${all.length.toLocaleString()} problem${all.length === 1 ? "" : "s"}${kids.length ? ", including its subtopics" : ""}. Each contest's problems run from easiest to hardest.</p>
+          <p class="practice-panel-intro">${all.length.toLocaleString("en-US")} problem${all.length === 1 ? "" : "s"}${kids.length ? ", including its subtopics" : ""}. Each contest's problems run from easiest to hardest.</p>
           ${kids.length ? `<div class="br-kids"><span class="br-kids-l">Subtopics</span>${kids.map(c => `<a class="br-kid" href="${topicHash(c.id)}">${topicHtml(c)}<span class="br-count">${topicProblems(c.id).length}</span></a>`).join("")}</div>` : ""}
           ${topicProfileHtml(node, all)}
           ${topicLessonsHtml(node.id)}
@@ -900,7 +900,7 @@ window.AppContestPages = function (app) {
         <div class="detail-head"><h1 class="card-name">Problems by difficulty</h1></div>
         <p class="practice-panel-intro">Every problem has an Elo rating: the higher the rating, the harder the problem. The chart shows how the ratings spread; choose a bar to list the problems in that range.</p>
         <section class="elo-panel">${famChipsHtml(rated)}${eloChartHtml({ active, selected: bin })}</section>
-        <div class="br-band">${step(prev, "left", "Easier range")}<h3 class="br-band-h">Rated ${bin} to ${bin + ELO_BIN - 1}</h3>${step(next, "right", "Harder range")}<span class="br-count">${shownN.toLocaleString()} problem${shownN === 1 ? "" : "s"}</span></div>
+        <div class="br-band">${step(prev, "left", "Easier range")}<h3 class="br-band-h">Rated ${bin} to ${bin + ELO_BIN - 1}</h3>${step(next, "right", "Harder range")}<span class="br-count">${shownN.toLocaleString("en-US")} problem${shownN === 1 ? "" : "s"}</span></div>
         ${browseGroupsHtml("d:" + bin, inBin, byNewest)}</div>`;
     }
     renderMath($content);

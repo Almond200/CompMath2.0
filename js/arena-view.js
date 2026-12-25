@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   const A = window.Arena, grade = window.PracticeSessions;
-  const number = n => n.toLocaleString(), signed = n => (n > 0 ? '+' : '') + n;
+  const number = n => String(Math.round(n)), signed = n => (n > 0 ? '+' : '') + n;
   const hasAnswer = event => !!(event.answer || event.firstMiss);
   const paceNames = { warmup: 'Warm-up', matched: 'Matched', stretch: 'Stretch' };
   const trendRanges = [[0,'All time'],[1,'Past 1 month'],[3,'Past 3 months'],[12,'Past 1 year']];

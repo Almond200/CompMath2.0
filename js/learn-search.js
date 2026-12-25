@@ -691,7 +691,7 @@ window.AppLearnSearch = function (app) {
     sorted.forEach(e => n[e.kind]++);
     const counts = [[n.formula, "formula", "formulas"], [n.method, "method", "methods"], [n.pattern, "pattern", "patterns"],
       [bookHits.length, "book", "books"], [lessonHits.length, "lesson", "lessons"], [topicHits.length, "topic", "topics"], [papers.length, "contest", "contests"], [probs.length + quoted.hits.length, "problem", "problems"], [listHits.length + (describedList && !listHits.some(h => h.list === describedList) ? 1 : 0), "study list", "study lists"]]
-      .filter(c => c[0]).map(c => `${c[0]} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
+      .filter(c => c[0]).map(c => `${c[0].toLocaleString("en-US")} ${c[0] === 1 ? c[1] : c[2]}`).join(" &middot; ");
     const total = items.length;
     const kindLabel = Object.fromEntries(app.LIST_KINDS);
     const PAGE = 24;
@@ -736,7 +736,7 @@ window.AppLearnSearch = function (app) {
       if (it.topic) {
         // A topic lists its first four subtopics with their numbers of problems, then its own figures.
         const t = it.topic, kids = t.children.map(id => app.TOPIC_NODES.get(id)), count = id => app.problemsReady ? app.topicProblems(id).length : 0;
-        const rows = kids.slice(0, 4).map(k => `<div class="rs-line"><span class="rs-v">${app.topicHtml(k)}</span>${count(k.id) ? `<span class="rs-n">${count(k.id).toLocaleString()}</span>` : ""}</div>`).join("")
+        const rows = kids.slice(0, 4).map(k => `<div class="rs-line"><span class="rs-v">${app.topicHtml(k)}</span>${count(k.id) ? `<span class="rs-n">${count(k.id).toLocaleString("en-US")}</span>` : ""}</div>`).join("")
           + (kids.length > 4 ? `<div class="rs-line rs-more-line">+ ${kids.length - 4} more topic${kids.length > 5 ? "s" : ""}</div>` : "");
         return `<a class="card card-result card-topic-result" href="${app.topicHash(t.id)}">
             <div class="card-head"><h4 class="card-name">${app.topicHtml(t)}</h4><span class="card-tags"><span class="badge badge-problem">TOPIC</span></span></div>
@@ -770,7 +770,7 @@ window.AppLearnSearch = function (app) {
         </a>`;
     };
     const parts = [];
-    parts.push(`<h1 class="results-meta"><strong>${total}</strong> result${total === 1 ? "" : "s"} for &ldquo;<strong>${escapeAttr(state.query.trim())}</strong>&rdquo;${counts ? ` <span class="rm-kinds">${counts}</span>` : ""}${partialNote}</h1>`);
+    parts.push(`<h1 class="results-meta"><strong>${total.toLocaleString("en-US")}</strong> result${total === 1 ? "" : "s"} for &ldquo;<strong>${escapeAttr(state.query.trim())}</strong>&rdquo;${counts ? ` <span class="rm-kinds">${counts}</span>` : ""}${partialNote}</h1>`);
     if (precise && !named && numberedPapers.length) parts.push(`<p class="practice-panel-intro">No problem #${number.num} appears in the matching papers.</p>`);
     const moreLabel = n => { const k = Math.min(PAGE, n); return `Show ${k} more result${k === 1 ? "" : "s"}`; };
     if (!total) {

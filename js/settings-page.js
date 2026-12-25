@@ -108,8 +108,8 @@ window.AppSettingsPage = function (app) {
             </form>
             <p class="settings-hint command-msg" hidden></p>
             <p class="settings-hint">Commands also run from the search box: type one and press Enter. Arguments follow a slash and combine in any order, as in Special:Random/Formula/Geometry/Medium.</p>
-            <button type="button" class="show-more-btn command-toggle" aria-expanded="false">Show all commands</button>
-            <div class="command-all" hidden>${app.commandListHtml()}</div>
+            <div class="command-all" id="command-all" hidden>${app.commandListHtml()}</div>
+            <button type="button" class="show-more-btn command-toggle" aria-expanded="false" aria-controls="command-all">Show all commands</button>
           </div>
         </section>
         <section class="set-panel" id="set-progress">
@@ -536,7 +536,13 @@ window.AppSettingsPage = function (app) {
       const incoming = app.practiceSessions.read({ getItem: () => JSON.stringify(d["mq-practice-sets"]) });
       const merged = new Map(app.practiceSessions.read(localStorage).map(s => [s.id, s]));
       for (const set of incoming) if (!merged.has(set.id) || set.updated > merged.get(set.id).updated) merged.set(set.id, set);
-      staged["mq-practice-sets"] = JSON.stringify([...merged.values()]);
+      // Sets this version can't read, here or in the file, come along as they are, as when a set is saved.
+      const own = JSON.parse(localStorage.getItem("mq-practice-sets") || "[]"), unread = new Map();
+      for (const set of own.concat(d["mq-practice-sets"])) {
+        const id = set && typeof set.id === "string" ? set.id : null, key = id || JSON.stringify(set);
+        if (set && !merged.has(id) && !unread.has(key)) unread.set(key, set);
+      }
+      staged["mq-practice-sets"] = JSON.stringify([...merged.values(), ...unread.values()]);
     }
     const keys = Object.keys(staged);
     if (!keys.length && skipped) throw new Error("Your browser could not open the storage for Arena results and study history, so nothing was imported. Reload the page and try again.");

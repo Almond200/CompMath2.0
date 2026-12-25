@@ -229,7 +229,7 @@ window.AppSpecialPages = function (app) {
     { name: "Statistics", example: "Special:Statistics",
       desc: "Counts of cards, problems, contests, topics, textbooks, connections, figures and your own use.",
       page: () => {
-        const fmt = n => typeof n === "number" ? n.toLocaleString() : n;
+        const fmt = n => typeof n === "number" ? n.toLocaleString("en-US") : n;
         const row = (k, v) => `<tr><th scope="row">${k}</th><td>${fmt(v)}</td></tr>`;
         const sub = (k, v) => row("&nbsp;&nbsp;&nbsp;" + k, v);
         const pct = (n, d) => d ? ` <span class="st-pct">(${Math.round(100 * n / d)}%)</span>` : "";
@@ -483,7 +483,7 @@ window.AppSpecialPages = function (app) {
     }
     if (cmd.name === "RandomProblem") {
       arg = romanAime(arg);
-      const plural = n => `${n.toLocaleString()} problem${n === 1 ? "" : "s"}`;
+      const plural = n => `${n.toLocaleString("en-US")} problem${n === 1 ? "" : "s"}`;
       // After a contest and a slash: the five difficulty levels, counted within that contest.
       const cut = arg.lastIndexOf("/");
       if (cut >= 0) {
@@ -504,11 +504,11 @@ window.AppSpecialPages = function (app) {
     }
     if (cmd.name === "Contest") {
       return (arg.trim() ? contestMatches(arg).slice(0, 10) : app.FAMILIES.map(f => ({ label: f, n: famCount(f) })))
-        .map(c => ({ text: full(c.label), note: c.n ? `${c.n.toLocaleString()} problems` : "open this contest page" }));
+        .map(c => ({ text: full(c.label), note: c.n ? `${c.n.toLocaleString("en-US")} problems` : "open this contest page" }));
     }
     if (cmd.name === "Topic") {
       const nodes = arg.trim() ? rankBy(arg, topicList(), topicPlain, 10) : topicList().filter(n => !n.parent || TOPIC_NODES.get(n.parent) && !TOPIC_NODES.get(n.parent).parent);
-      return nodes.map(n => ({ text: full(n.name.includes("$") ? n.id : n.name), label: "Special:Topic/" + topicHtml(n), note: `${topicPath(n.id).map(x => x.name).slice(0, -1).join(" › ") || "Subject"} · ${topicProblems(n.id).length.toLocaleString()} problems` }));
+      return nodes.map(n => ({ text: full(n.name.includes("$") ? n.id : n.name), label: "Special:Topic/" + topicHtml(n), note: `${topicPath(n.id).map(x => x.name).slice(0, -1).join(" › ") || "Subject"} · ${topicProblems(n.id).length.toLocaleString("en-US")} problems` }));
     }
     if (cmd.name === "Book") {
       return (arg.trim() ? [...new Set([...bookMatches(arg), ...rankBy(arg, TEXTBOOKS, b => b.title, 12)])] : TEXTBOOKS).map(b => ({ text: full(b.title), note: `${textbookSections(b)} sections` }));

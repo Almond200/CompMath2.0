@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | `claude/channel-1` | 2026-12-25 | In progress: the fixes are merged; the checks come next. |
 | Claude | Code clean-up: styles set twice, styles and code nothing uses, notes that point to the wrong place | `claude/code-cleanup` | 2026-12-25 | Done (PRs 760, 762, 763 and the one after). |
 | Claude | The 22 contest typos, checked against the official papers | `claude/contest-typos` | 2026-12-25 | Done: 20 are the contests' own, 2 fixed (PR 758). |
 | Claude | One style for the choice buttons in Practice and Arena; the new rule on checks | `claude/channel-1` | 2026-12-25 | Done. |
