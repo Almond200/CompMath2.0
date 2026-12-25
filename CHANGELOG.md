@@ -1,5 +1,13 @@
 # Changelog
 
+**Saved progress is safer, and popups close with their page (Claude, 2026-12-25; owner's request).**
+
+- *Kept by the browser:* once a reader has something to lose, the app asks the browser to keep it (`js/keep-progress.js`). Where the browser hasn't agreed, and always in Safari, one line at most once a month reminds them to export a copy; not in the first week, nor within a month of an export. Settings, Your progress says which it is and when progress was last exported.
+- *Backups without Arena's storage:* when the browser can't open the storage of Arena results and study history, Export and Import carry on with everything else and say what was left out. Before, both stopped with an error.
+- *Arena after a dropped connection:* the app opens a new connection to that storage and does the work again, once. Before, Arena stayed unavailable, and answers went unsaved, until the page was reloaded.
+- *Popups:* Back, Forward or any link closes Browse by tag, Filters, Add to list, the New list and Export boxes and every confirmation. An open question counts as cancelled.
+- `tools/check-saved-progress.cjs` tries all of it in Chrome's engine and Safari's.
+
 **The page no longer drifts up behind the search box (Claude, 2026-12-25; owner's report).**
 
 - *The cause:* the page tells the browser that a strip at its top is hidden by the top bar. The search box is in that strip, so the browser scrolled the page up to bring the box out, when it got the focus and again at every key typed. The bar moves with the page, so it never got there. Earlier fixes (2026-10-12, 2026-11-08 and 2026-12-24) each held the page still for one way into the box and missed the typing.

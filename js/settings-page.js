@@ -115,7 +115,7 @@ window.AppSettingsPage = function (app) {
         <section class="set-panel" id="set-progress">
           <h3 class="set-panel-title">Your progress</h3>
           <div class="set-row">
-            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, quiz mistakes, settings, lists, flashcards, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div></div>
+            <div class="set-text"><div class="set-name">Export progress</div><div class="set-desc">Back up textbook work, quiz mistakes, settings, lists, flashcards, study activity, Practice sets and Arena ratings as one file, or move them to another browser.</div><p class="settings-hint progress-kept" hidden></p></div>
             <div class="set-btns"><button type="button" class="hp-btn hp-btn-soft progress-export">Export</button></div>
           </div>
           <div class="set-row">
@@ -407,13 +407,16 @@ window.AppSettingsPage = function (app) {
     "mq-practice-off", "mq-mock-sources-off", "mq-mock-same-format", "mq-mock-options", activity.KEY, window.Arena.KEY];
   const studyStore = window.StudyStorage;
   const studyKeys = new Set([activity.KEY, window.Arena.KEY]);
+  // The Arena results and study history sit in a database of their own. When the browser can't open it,
+  // the rest is exported without them and the answer is false.
   async function exportProgress(prefix = "compmath-progress-") {
     const data = {};
-    if (studyStore.enabled) {
+    let complete = true;
+    if (studyStore.enabled) try {
       const snapshot = await studyStore.snapshot();
       data[window.Arena.KEY] = snapshot.arena;
       data[activity.KEY] = snapshot.activity;
-    }
+    } catch (e) { complete = false; }
     PROGRESS_KEYS.forEach(k => {
       if (studyStore.enabled && studyKeys.has(k)) return;
       const raw = localStorage.getItem(k);
@@ -427,12 +430,15 @@ window.AppSettingsPage = function (app) {
     a.download = prefix + out.exported.slice(0, 10) + ".json";
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    window.KeepProgress.exported();
+    return complete;
   }
   // Returns a message for the reader; throws on a file that is not a progress file, or when the
   // browser will not store it. The import is all or nothing (a user's report, 2026-10-31): the
   // file is checked and every new value worked out first (lists merged on a copy), the current
   // values are kept, then everything is written; if any write fails, every key is put back as it
-  // was, and the message says whether that worked.
+  // was, and the message says whether that worked. The one exception is known before anything is written:
+  // Arena results and study history are left out when the browser can't open their database, `skipped`.
   function parseProgress(text) {
     const obj = JSON.parse(text);
     if (!obj || obj.format !== PROGRESS_FORMAT || !obj.data || Array.isArray(obj.data) || typeof obj.data !== "object") throw new Error("This is not a progress file exported from this app.");
@@ -483,7 +489,8 @@ window.AppSettingsPage = function (app) {
       if (!(k in d) || k === "mq-lists" || k === "mq-practice-sets" || k === activity.KEY || k === window.Arena.KEY || d[k] == null) return;
       staged[k] = typeof d[k] === "string" ? d[k] : JSON.stringify(d[k]);
     });
-    const hasStudyData = studyStore.enabled && [...studyKeys].some(key => d[key] != null);
+    let hasStudyData = studyStore.enabled && [...studyKeys].some(key => d[key] != null), skipped = false;
+    if (hasStudyData) try { await studyStore.snapshot(); } catch (e) { hasStudyData = false; skipped = true; }
     if (!studyStore.enabled && d[window.Arena.KEY] != null)
       staged[window.Arena.KEY] = JSON.stringify(window.Arena.merge(await window.Arena.read(), d[window.Arena.KEY]));
     if (!studyStore.enabled && d[activity.KEY] != null) {
@@ -532,6 +539,7 @@ window.AppSettingsPage = function (app) {
       staged["mq-practice-sets"] = JSON.stringify([...merged.values()]);
     }
     const keys = Object.keys(staged);
+    if (!keys.length && skipped) throw new Error("Your browser could not open the storage for Arena results and study history, so nothing was imported. Reload the page and try again.");
     if (!keys.length && !hasStudyData) throw new Error("This file holds no progress to import.");
     // 2. Keep what is there now.
     const before = {};
@@ -551,14 +559,26 @@ window.AppSettingsPage = function (app) {
         ? "The import failed. Your previous progress was kept. " + e.message
         : "The import stopped partway and your previous progress could not be fully put back. Export what you have now before trying again.");
     }
-    return "Imported progress from " + (obj.exported ? String(obj.exported).slice(0, 10) : "the file") + ". Reloading\u2026";
+    return { skipped, message: "Imported progress from " + (obj.exported ? String(obj.exported).slice(0, 10) : "the file") + ". Reloading\u2026" };
   }
   function wireProgressPanel() {
     const ex = $content.querySelector(".progress-export"), im = $content.querySelector(".progress-import");
     const file = $content.querySelector(".progress-file"), msg = $content.querySelector(".progress-msg");
     if (!ex || !im) return;
     const say = t => { msg.hidden = false; msg.textContent = t; };
-    ex.addEventListener("click", async () => { try { await exportProgress(); say("Exported."); } catch (e) { say("Export failed: " + e.message); } });
+    // What this browser does with progress, and when a copy was last exported.
+    const showKept = async () => {
+      const line = $content.querySelector(".progress-kept"), safe = await window.KeepProgress.safe(), last = window.KeepProgress.lastExport();
+      line.textContent = (safe ? "This browser has agreed to keep your progress."
+        : "This browser may clear your progress if you stay away for a while or it runs out of space, so export a copy now and then.")
+        + (last ? " Last exported " + new Date(last).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) + "." : "");
+      line.hidden = false;
+    };
+    showKept();
+    ex.addEventListener("click", async () => { try {
+      say(await exportProgress() ? "Exported." : "Exported, but without Arena results and study history: your browser could not open their storage. Reload the page and export again to include them.");
+      showKept();
+    } catch (e) { say("Export failed: " + e.message); } });
     im.addEventListener("click", () => file.click());
     file.addEventListener("change", async () => {
       const f = file.files && file.files[0];
@@ -567,8 +587,13 @@ window.AppSettingsPage = function (app) {
       try {
         const selected = await chooseProgress(parseProgress(await f.text()));
         if (!selected) return;
-        say(await importProgress(selected));
-        setTimeout(() => location.reload(), 800);
+        const { message, skipped } = await importProgress(selected);
+        say(message);
+        if (skipped) {
+          await app.appConfirm({ title: "Imported without Arena results", ok: "Reload",
+            text: "Everything else was imported. Your browser could not open the storage for Arena results and study history. After the page reloads, import the same file again and choose only that part." });
+          location.reload();
+        } else setTimeout(() => location.reload(), 800);
       } catch (e) {
         say(e instanceof SyntaxError ? "That file is not valid JSON." : e.message);
       } finally {
