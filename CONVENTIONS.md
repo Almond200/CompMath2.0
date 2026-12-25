@@ -695,7 +695,7 @@ Settings, lists, recent items, Learn chapter progress, saved Practice sets, and 
   top level at first and silently ignored the Expanded setting on every card.
 
 - **Merge into stored state; never rebuild it from anything derived from the data files.** `BY_ID`
-  and `SECTION_IDS` are both empty when a data script fails to load, so code that rebuilds storage
+  and `SECTIONS` are both empty when a data script fails to load, so code that rebuilds storage
   from them turns a transient outage into permanent loss on the reader's next click. The full
   account, including the reproduction, is in CONTRIBUTING under "Persisted state must never be
   rebuilt from loaded data".

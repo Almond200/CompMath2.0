@@ -752,12 +752,6 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
   color: #0f1420;
 }
 
-.badge-MATHCOUNTS { background: var(--level-mc); }
-.badge-AMC10 { background: var(--level-10); }
-.badge-AMC12 { background: var(--level-12); }
-.badge-AIME { background: var(--level-aime); }
-.badge-Olympiad { background: var(--level-oly); }
-
 /* The one split oval beside a card's name: the left half is the contest tier, the right half is
    the card's importance within its subsection, in a tint of the same color. Colors come from the
    theme variables, so one rule serves both themes. */
@@ -769,7 +763,7 @@ html[data-text="large"] .card-crumb { font-size: 13px; }
 .tagpill-olympiad { --tp-c: #f4727c; }  /* a lighter red, so the dark label reads in both themes */
 .tp-tier { padding: 2px 8px; color: #0f1420; background: var(--tp-c); }
 /* Light mode: the blue, violet and red tier fills are dark enough that white reads better (5:1). */
-:root[data-theme="light"] :is(.tagpill-amc .tp-tier, .badge-AMC10, .badge-AMC12, .badge-Olympiad) { color: #fff; }
+:root[data-theme="light"] .tagpill-amc .tp-tier { color: #fff; }
 .tp-imp { padding: 2px 8px 2px 7px; color: var(--text);
   background: rgba(128, 128, 128, 0.16); background: color-mix(in srgb, var(--tp-c) 24%, var(--bg-card));
   border-left: 1.5px solid var(--bg-card); }
@@ -1169,11 +1163,6 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
 
 .db-main-year { color: var(--text-faint); font-weight: 600; }
 .db-group { margin-top: 22px; }
-.ptype-chip { font-size: var(--fs-xs); color: var(--text-dim); background: var(--bg-panel); border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; text-decoration: none; }
-a.ptype-chip:hover { border-color: var(--accent); color: var(--accent); }
-/* The subject chip leads the row: the same pill, in full-strength text, so it reads as the
-   problem's subject rather than one more topic. */
-.subject-chip { color: var(--text); font-weight: 600; }
 
 .prob-note { font-size: var(--fs-sm); color: var(--text-faint); margin: 14px 0 12px; }
 /* An AMC or AIME statement, with its credit line directly beneath, small and muted. */
@@ -1236,7 +1225,6 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
   line-height: 1.7;
 }
 
-.related-grid { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 /* Used by methods, Related formulas: inline blue links that open the hover preview. */
 .resource-list { margin: 0; padding-inline-start: 1.4em; list-style: disc outside; line-height: 1.55; }
 .resource-list li + li { margin-top: 3px; }
@@ -2049,8 +2037,8 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 
 /* ---------- Connected formulas ----------
    On a few broad cards, a curated set of the cards that belong to the same idea
-   (js/data/connected.js). Sits after Practice problems, before Related, and reuses Related's
-   chips (.related-grid / .related-item) so the two sections read as one style. */
+   (js/data/connected.js). Sits after Practice problems, before Related, and reads as
+   one style with it. */
 .connected { margin-top: 26px; }
 
 /* ---------- Four kinds: formula / method / pattern / problem ----------
@@ -2086,9 +2074,6 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
 .lead-signals { margin: 0; padding-left: 18px; font-size: var(--fs-md); line-height: 1.55; color: var(--text); }
 .lead-try { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; font-size: var(--fs-md); line-height: 1.45; }
 .lead-try a { font-weight: 400; }
-.related-planned { color: var(--text-faint); }
-.related-planned { cursor: default; }
-.related-planned:hover { border-color: var(--border); color: var(--text-faint); }
 
 /* Card face of a converted method or pattern: two labeled lines in place of the formula. */
 .card-lead { margin: 9px 0 7px; display: grid; gap: 5px; }
@@ -3077,7 +3062,6 @@ html[data-density="compact"] .pv-inner { padding: var(--sp-4) var(--sp-4); }
 /* A card that is planned but not written yet: a red link, as for a missing Wikipedia article. */
 .red-link { color: #ba0000; cursor: help; }
 :root[data-theme="dark"] .red-link { color: #ff8a80; }
-.related-planned { font-style: normal; }
 /* A pattern's "Methods and Formulas to Try": two short labelled lists. */
 /* Tables inside a write-up (a step-by-step probability table, for instance). The wrapper scrolls
    sideways on a narrow screen instead of squeezing the cells. */
@@ -3190,7 +3174,7 @@ html[data-density="compact"] .page-toc { margin-top: 14px; padding-top: 10px; }
 html[data-density="compact"] .toc-link { padding-top: 2px; padding-bottom: 2px; }
 html[data-density="compact"] .toc-head { margin-bottom: var(--sp-1); }
 html[data-density="compact"] .nav-space-head { padding-bottom: 6px; }
-html[data-density="compact"] .related-grid, html[data-density="compact"] .tag-row { gap: 5px; }
+html[data-density="compact"] .tag-row { gap: 5px; }
 html[data-density="compact"] .lead-box { padding: 9px 12px; gap: var(--sp-2); margin: var(--sp-1) 0 var(--sp-3); }
 html[data-density="compact"] .pf-row { gap: var(--sp-2); line-height: 1.45; }
 html[data-density="compact"] .profile-rows { row-gap: var(--sp-1); }
@@ -3214,7 +3198,7 @@ html[data-density="spacious"] .page-toc { margin-top: 30px; padding-top: 18px; }
 html[data-density="spacious"] .toc-link { padding-top: 6px; padding-bottom: 6px; }
 html[data-density="spacious"] .toc-head { margin-bottom: 10px; }
 html[data-density="spacious"] .nav-space-head { padding-bottom: 14px; }
-html[data-density="spacious"] .related-grid, html[data-density="spacious"] .tag-row { gap: 10px; }
+html[data-density="spacious"] .tag-row { gap: 10px; }
 html[data-density="spacious"] .lead-box { padding: 16px 19px; gap: 14px; margin: 10px 0 22px; }
 html[data-density="spacious"] .pf-row { gap: var(--sp-4); line-height: 1.75; }
 html[data-density="spacious"] .profile-rows { row-gap: 10px; }

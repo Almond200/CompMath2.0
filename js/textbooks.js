@@ -1190,7 +1190,7 @@
   function searchEntries(b, k) {
     if (searchCache.has(b)) return searchCache.get(b);
     k = k || kit;
-    const out = [], M = matterOf(b) || {}, code = searchCode(b);
+    const out = [], M = matterOf(b) || {};
     const add = (kind, group, title, snip, href, anchor, more) => {
       const e = Object.assign({ kind, group, title, snip, href, anchor }, more || {});
       e.t = norm(title); e.s = norm([e.label || "", title, e.words !== undefined ? e.words : snip, e.src || ""].join(" "));

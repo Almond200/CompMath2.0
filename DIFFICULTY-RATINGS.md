@@ -76,7 +76,7 @@ For example, Very hard AMC 8 uses the upper Elo interval for the chosen AMC 8 po
 
 Topic and card sets draw from the selected contests. They admit automatically graded and documented self-check questions, exclude voids, and deduplicate recognized twins. Practice loads local prompts or links to the source paper. The mixed-source generator uses the same eligibility with its format, source and rating filters. Saved sets keep their problems, responses and difficulty label when ratings are refreshed. [Mock details](MOCK-CONTESTS.md)
 
-The reference card-profile/statistics charts still summarize early/middle/late paper position, and textbook exercise ordering still uses its existing cross-contest teaching order. Those displays are unchanged by this picker task; their helper is named `paperPositionBand` to keep it separate from Elo selection.
+Contest profiles on cards show the ratings of the card's problems (median, middle half and range) and the question number they usually sit at in each contest. Textbook exercises keep their own teaching order.
 
 ## Refresh and validation
 

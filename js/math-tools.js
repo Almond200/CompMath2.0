@@ -244,7 +244,6 @@
   function makeEval(expr) {
     // tokenize
     var s = expr.replace(/\s+/g, ""), i = 0;
-    function peek() { return s[i]; }
     function num() { var j = i; while (i < s.length && /[0-9.]/.test(s[i])) i++; return parseFloat(s.slice(j, i)); }
     var FUNCS = { sin: Math.sin, cos: Math.cos, tan: Math.tan, sqrt: Math.sqrt, abs: Math.abs, ln: Math.log, log: function (v) { return Math.log(v) / Math.LN10; }, exp: Math.exp };
     function parseE(x) {
@@ -343,7 +342,6 @@
   function factorize(n) { n = Math.abs(n); var f = []; for (var d = 2; d * d <= n; d++) { if (n % d === 0) { var e = 0; while (n % d === 0) { n /= d; e++; } f.push([d, e]); } } if (n > 1) f.push([n, 1]); return f; }
   function factorTex(f) { return f.length ? f.map(function (pe) { return pe[1] === 1 ? pe[0] : pe[0] + "^{" + pe[1] + "}"; }).join(" \\cdot ") : "1"; }
   function nCr(n, k) { if (k < 0 || k > n) return 0; k = Math.min(k, n - k); var r = 1; for (var i = 0; i < k; i++) r = r * (n - i) / (i + 1); return Math.round(r); }
-  function nPr(n, k) { if (k < 0 || k > n) return 0; var r = 1; for (var i = 0; i < k; i++) r *= (n - i); return r; }
   function isPrime(n) { if (n < 2) return false; for (var d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; }
   // BigInt inside, so a product of two residues never passes 2^53 and silently loses digits.
   function modpow(b, e, m) { var M = BigInt(m), B = ((BigInt(b) % M) + M) % M, E = BigInt(e), R = 1n % M; while (E > 0n) { if (E & 1n) R = R * B % M; B = B * B % M; E >>= 1n; } return Number(R); }
@@ -1097,7 +1095,7 @@
       if (!(h >= 0 && h <= 23) || !(m >= 0 && m < 60)) { cap.innerHTML = '<span class="tool-err">Enter a time from 0:00 to 23:59.</span>'; svg.innerHTML = ""; return; }
       var H = h % 12, minAng = m * 6, hrAng = H * 30 + m * 0.5;
       var raw = Math.abs(hrAng - minAng), diff = raw > 180 ? 360 - raw : raw;
-      var cx = 120, cy = 120, R = 100;
+      var cx = 120, cy = 120;
       function hand(angDeg, len, cls) { var a = (angDeg - 90) * Math.PI / 180; return '<line x1="' + cx + '" y1="' + cy + '" x2="' + r2(cx + len * Math.cos(a)) + '" y2="' + r2(cy + len * Math.sin(a)) + '" class="' + cls + '"/>'; }
       var ticks = ""; for (var t = 0; t < 12; t++) { var a = (t * 30 - 90) * Math.PI / 180; ticks += '<circle cx="' + r2(cx + 88 * Math.cos(a)) + '" cy="' + r2(cy + 88 * Math.sin(a)) + '" r="2.5" class="gd"/>'; }
       svg.innerHTML = '<circle cx="120" cy="120" r="100" class="gc"/>' + ticks +

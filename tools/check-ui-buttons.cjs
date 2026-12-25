@@ -360,7 +360,7 @@ for(const theme of ['light','dark']){
   // Labels, badges and feedback, drawn on a card.
   await page.evaluate(()=>{const d=document.createElement('div');d.id='cx';d.className='card';d.innerHTML=
     ['amc','aime-early','aime-late','olympiad'].map(t=>`<span class="tagpill tagpill-${t}"><span class="tp-tier">${t}</span><span class="tp-imp tp-imp-lowest">LOWEST</span></span>`).join('')+
-    ['MATHCOUNTS','AMC10','AMC12','AIME','Olympiad'].map(b=>`<span class="badge badge-${b}">${b}</span>`).join('')+
+    ['formula','method','pattern'].map(b=>`<span class="badge badge-${b}">${b}</span>`).join('')+
     '<span class="tp-imp tp-imp-lower">LOWER</span><span class="rs-verify ok">ok</span><span class="rs-verify bad">bad</span><span class="nl-error">error</span>'+
     '<span class="pt-cell hl">10</span>';document.querySelector('.content').prepend(d);});
   for(const q of ['.tp-tier','.tp-imp','.badge','.rs-verify','.nl-error','.pt-cell.hl']){

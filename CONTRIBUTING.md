@@ -1038,9 +1038,8 @@ review and are worth keeping:
   for the formulas a method depends on. Every paragraph and list item on card and problem pages
   shares one size and colour (the summary's), lists are plain bullets, and the name, kind, level
   range and importance sit on one line.
-- **Contest profile is labelled rows:** Problems, Difficulty (easy / medium / hard by where a
-  problem sits in its paper, `paperPositionBand`; the random-problem picker separately uses contextual Elo rank),
-  Contests (the count on each contest, with a pie chart), a line of where the problems sit in their papers from early to late, Role (the authored sentence plus how often the card is the recorded main idea), and the common
+- **Contest profile is labelled rows:** Problems, Difficulty (the median, middle half and range of its
+  problems' ratings), Contests (each contest's count, share and typical question number), how its share changed over time, Role (the authored sentence plus how often the card is the recorded main idea), and the common
   partners: a formula lists Common methods; a method lists Common patterns and "Often used with"
   (formulas that appear beside it in problems, kept distinct from "Formulas it uses"); a pattern
   lists "Often used with" formulas only, since its methods are already in "Methods and Formulas
