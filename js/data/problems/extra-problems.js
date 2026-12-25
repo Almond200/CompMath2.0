@@ -989,7 +989,7 @@
   );
   add("erdos-szekeres",
     { q: String.raw`Five students of different heights stand in a line. Show that some three of them, in line order, are increasing or decreasing in height. Does it work with four students?`,
-      s: String.raw`With $m = n = 2$, any $mn + 1 = 5$ distinct heights contain a monotone run of length $3$. Four is not enough: heights $2, 1, 4, 3$ have no increasing or decreasing triple.` },
+      s: String.raw`With $m = n = 2$, any $mn + 1 = 5$ distinct heights contain a monotone subsequence of length $3$. Four is not enough: heights $2, 1, 4, 3$ have no increasing or decreasing triple.` },
     { q: String.raw`What is the shortest length of a sequence of distinct numbers that is sure to contain an increasing subsequence of length $6$ or a decreasing one of length $6$?`,
       s: String.raw`The theorem with $m = n = 5$ gives $26$. And $25$ is not enough: five decreasing blocks of five increasing numbers, such as $21\ldots25, 16\ldots20, \ldots, 1\ldots5$, have no monotone subsequence of length $6$.` }
   );
