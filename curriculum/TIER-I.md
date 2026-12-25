@@ -1,5 +1,7 @@
 # Tier I curriculum audit and redesign
 
+> **A finished plan, kept as a record (2026-12-25).** The owner approved it on 2026-12-17, and all four Volume I books are written and live in the app since 2026-12-23. "Proposal" and "specifications" below are of its time.
+
 **CR-13 · Proposal for review.** Keep an easy entrance. By graduation, students should be able to solve an unfamiliar problem with elementary tools, explain how they chose the model and verify that their answer works. Tier II can then spend time on the mathematics the elementary approach cannot yet reach.
 
 [Exit forms and worked checks](TIER-I-ASSESSMENTS.md) · [Series standard](AUTHORING-STANDARD.md) · [Level guide](spec/shelf-and-levels.md) · [Verification script](../tools/curriculum/check-tier-i.py)

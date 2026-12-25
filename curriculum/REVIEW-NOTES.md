@@ -91,7 +91,7 @@ Fix these during authoring, under change control.
 
 Cross-volume repeats are intended where the objective changes; G1.6/G2.8.1 and C2.6/C3.3.4 are examples. → Decision D11.
 
-**2.7 A deferred proof with no home.** N2.3.3 says the existence of primitive roots modulo a prime is proved "later in N3 or cited". No N3 section proves it; N3.2.4 assumes a known generator. Decide whether to prove it (as N3.2.4 or an extension) or cite it with conditions. N2.9.4's deferral of Pell completeness does have a home: N3.7.2.
+**2.7 A deferred proof with no home.** N2.3.3 says the existence of primitive roots modulo a prime is proved "later in N3 or cited". No N3 section proves it; N3.2.4 assumes a known generator. *Settled by CR-4: cited, not proved.* N2.9.4's deferral of Pell completeness does have a home: N3.7.2.
 
 **2.8 A move recorded but not made.** G2.6.10 says the common-tangent-length derivations move from G3.3.3 into G2. G3.3.3 still derives the same two formulas. When authoring, G3.3.3 should become strategic use: G3.3.6 already is.
 
@@ -109,7 +109,7 @@ Cross-volume repeats are intended where the objective changes; G1.6/G2.8.1 and C
 
 **2.10 Snapshot data.** The coverage audit is computed from catalog blob `0df84b05…` (retrieved 2026-11-27, before Codex's 2020 and 2021 BMT audits revised ratings). Its figures (314 terminal topic nodes, the Elo bands, strategy flags) are a dated snapshot; recompute them in Phase 3.
 
-- The AMC 12 row lists 1,350 of 3,160 appearances with a stored strategy, while PLAN.md says every indexed AMC 10 and 12 problem has a brief solution. The difference is presumably the AHSME years in that row; confirm when recomputing.
+- The AMC 12 row lists 1,350 of 3,160 appearances with a stored strategy, while PLAN.md says every indexed AMC 10 and 12 problem has a brief solution. The difference is presumably the AHSME years in that row. (Confirmed 2026-12-25: all 1,350 AMC 12 problems have one, and 1 of the 1,810 AHSME problems does.)
 - The 190 topic-to-chapter rules the audit used were not supplied as data (TECHNICAL-CHANGES.md T6).
 
 **2.11 Year 2 source materials.** The 22 anchor chapters cite workbook and slide pages, for example "Lesson 1 workbook, pp. 2–23". Those PDFs are not in the repository. Authors of the anchor chapters will need them. → Decision D10.
@@ -132,17 +132,17 @@ All twelve decisions are made. Each now governs the work; AUTHORING-STANDARD.md 
 | # | Decision |
 |---|---|
 | D1 | **Identifiers.** Keep the curriculum's IDs and qualify them by book wherever needed (`geometry-2/G2.7.4`). Legacy identifiers do not change. |
-| D2 | **Ownership.** Claude plans, authors and implements the new textbooks under `js/data/curriculum/`. Claude also keeps the problem database, tags and ratings (owner, 2026-12-13). Since 2026-12-14 Codex writes Geometry III; the current split is in WHO-DOES-WHAT.md. |
-| D3 | **Preview.** A separate preview route, kept out of normal Learn navigation, search and recommendations until a release is approved. The existing Learn experience is preserved. (PREVIEW-PLAN.md) |
+| D2 | **Ownership.** Claude plans, authors and implements the new textbooks under `js/data/curriculum/`. Claude also keeps the problem database, tags and ratings (owner, 2026-12-13). From 2026-12-14 to 2026-12-17 Codex had Geometry III; since then all textbook work is Claude's (WHO-DOES-WHAT.md). |
+| D3 | **Preview.** A separate preview route, kept out of normal Learn navigation, search and recommendations until a release is approved. The existing Learn experience is preserved. (PREVIEW-PLAN.md) *Ended with the release of all twelve books on 2026-12-23; there is no preview now.* |
 | D4 | **Teaching standard.** The new standard applies to the new books only. Explorations and explanation come before reference cards. Meaningful subheadings are allowed, without a uniform template. The no-hints rule stays: use partly worked examples, staged questions and independent checkpoints. Chapter introductions and summaries are unnumbered. The priority is genuine, coherent teaching that explains how approaches are discovered. (AUTHORING-STANDARD.md) |
 | D5 | **Levels.** No Core or Core II; volumes carry the progression. Optional and enrichment distinctions stay. |
 | D6 | **Placement.** One primary teaching placement per card, with intentional revisits that teach a new capability. One primary placement per contest problem, with a justified advanced transfer placement where appropriate. Prefer fresh problems for independent transfer. Use canonical identities to avoid duplication. |
-| D7 | **Olympiad books.** Unchanged; decide their future after the twelve-book series is developed. |
+| D7 | **Olympiad books.** Unchanged; decide their future after the twelve-book series is developed. *Settled 2026-12-23: retired with the other old books to `archive/old-textbooks/`.* |
 | D8 | **Calculus.** A2.22 is deferred and excluded from the core release. Keep elementary convergence, infinite geometric series and other useful precalculus elsewhere; no differential or integral calculus. (CR-6) |
 | D9 | **End-of-book Notes.** Generate useful indexes, glossaries and references for the new books. |
 | D10 | **Think Academy PDFs.** The owner supplies them when needed; never claim to have reviewed what is unavailable; never publish them. All 22 were supplied on 2026-11-27 and are not in the repository. Only their structure guides us, never their text or exercises. (YEAR2-SOURCES.md) |
 | D11 | **Repeated sections.** Keep the IDs; give each section a distinct purpose (synthesis, contrast, independent application); do not repeat definitions and derivations. (CR-7) |
-| D12 | **Branches.** Redesign work stays isolated on `claude/textbook-redesign`; new implementation is not merged without approval. Pull requests are opened for review and not merged. |
+| D12 | **Branches.** Redesign work stays isolated on `claude/textbook-redesign`; new implementation is not merged without approval. Pull requests are opened for review and not merged. *Replaced 2026-12-22: each agent merges its own pull request (CLAUDE.md, "Standing preferences").* |
 
 **Status of §2.** All resolved under change control (§4): 2.1 by D1; 2.2 by CR-1; 2.3 by CR-2; 2.4 on `main` (TEXTBOOK-REVISION.md now says 595); 2.5 by CR-3; 2.6 by CR-7; 2.7 by CR-4 (the existence of primitive roots is cited, not proved; the curriculum is not expanded for it); 2.8 by CR-5; 2.9 by CR-8; 2.10 stays a Phase 3 task (recompute the coverage tables); 2.11 by D10; 2.12 by D8 and CR-6. The frozen import in `source/` is untouched.
 

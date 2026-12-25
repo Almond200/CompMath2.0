@@ -1,5 +1,7 @@
 # Volume III · design review before drafting
 
+> **A finished plan, kept as a record (2026-12-25).** The owner approved it on 2026-12-17, and all four books are written (42 chapters) and live in the app since 2026-12-23. The table's "Plans only", "pilot" and "in preview", and the count of two chapters with teaching pages, are of the day it was written.
+
 [Read the I → II → III progression review](PROGRESSION.md) for the follow-up across all four subjects, worked examples and optional Tier II notes. The follow-up refines section plans, including Geometry III, within the existing chapter structure.
 
 **Original design decision.** Review the four volumes together before writing another chapter. CR-12 revises the Algebra, Number Theory and Combinatorics & Probability specifications. It leaves the [Geometry III proposal](G3-ARCHITECTURE.md) unchanged. The question for each chapter is what a reader can now establish and what they can choose without being told how to start.

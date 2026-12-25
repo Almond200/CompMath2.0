@@ -10,9 +10,11 @@
 
 **Expected mastery.** Use systematic enumeration, generalized inclusion–exclusion, bijections and recursive states to count complicated objects; analyze conditional probabilities, expectations and random processes.
 
-**Instructional approach.** Year 2 Lessons 17–19 are retained in detail. The proposed additions extend the supplied course to the breadth needed for intermediate contest combinatorics and probability.
+**Instructional approach.** Year 2 Lessons 17–19 are retained in detail. Our own additions extend the supplied course to the breadth needed for intermediate contest combinatorics and probability.
 
 ## Chapter contents
+
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23 ([tracker](../../TRACKER.md)).
 
 | **Chapter**     | **Focus**                                                     | **Basis**  |
 |-----------------|---------------------------------------------------------------|------------|

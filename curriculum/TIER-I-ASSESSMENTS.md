@@ -1,5 +1,7 @@
 # Volume I exit assessments
 
+> **Approved on 2026-12-17.** The Volume I books are written and live since 2026-12-23. These forms are for a teacher to hand out; the app does not show them.
+
 [Audit and progression](TIER-I.md) · [Author checks](../tools/curriculum/check-tier-i.py)
 
 **Proposed forms for review.** The student blocks below are original. Give one subject at a time after its entire core, including C1.10 for counting. Use an unmarked sketch or let the student draw. Ask for a first move, an exact answer and enough reasoning to check it. No multiple-choice options, section headings, solution sketches or hints on the first attempt. If a prompt was needed, record what it supplied. Save the separate return problem for another session.

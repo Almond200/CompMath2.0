@@ -10891,5 +10891,13 @@
     "sources": [
       "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Combinatorics.pdf"
     ]
+  },
+  "2023-aime-i-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "|u+v|^2 + |u-v|^2 = 31 + 21 = 52 = 4|u|^2, so |u|^2 = 13 and u.v = ±5/2. Squared volumes 3969/2 and 1922, ratio (63/62)^2, answer 125. The solution wrote 2|u|^2 = 52 before the correct 13; corrected to 4|u|^2 = 31 + 21 = 52. Key, tags and LIVE rating kept.",
+    "sources": []
   }
 }

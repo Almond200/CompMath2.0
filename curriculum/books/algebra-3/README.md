@@ -12,9 +12,11 @@
 
 **Instructional approach.** Start each chapter with a deceptively approachable exploration; move from guided structural examples to unlabeled mixed problems. Proofs justify transformations and completeness, rather than being the sole objective.
 
-**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../A3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All ten chapters, the front and back matter and the [Algebra III Review](../../packets/A3-review.md) are written and in the preview ([read-through](../../reviews/A3-review.md)).
+**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../A3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All ten chapters, the front and back matter and the [Algebra III Review](../../packets/A3-review.md) are written and live in the app ([read-through](../../reviews/A3-review.md)).
 
 ## Chapter contents
+
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23 ([tracker](../../TRACKER.md)).
 
 | **Chapter**     | **Focus**                                           | **Basis** |
 |-----------------|-----------------------------------------------------|-----------|

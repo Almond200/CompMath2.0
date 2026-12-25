@@ -14,6 +14,8 @@
 
 ## Chapter contents
 
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23, except A2.22 (optional), which is shelved ([tracker](../../TRACKER.md)).
+
 | **Chapter**     | **Focus**                                                     | **Basis**           |
 |-----------------|---------------------------------------------------------------|---------------------|
 | [A2.1](../../books/algebra-2/A2.01-sets-and-mappings.md)   | Sets and Mappings                                             | Year 2 L1           |

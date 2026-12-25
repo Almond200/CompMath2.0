@@ -30875,5 +30875,40 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2023-aime-i-13": {
+    "practiceCard": "gram-determinant-volume",
+    "insight": "The faces fix every edge length and the size of every dot product. The only freedom left is the signs, and reversing an edge changes two of them at once, so only the sign of the product of the three dot products matters.",
+    "check": "The squared volumes are $2197+\\tfrac{125}4-\\tfrac{975}4=\\tfrac{3969}2$ and $2197-\\tfrac{125}4-\\tfrac{975}4=1922$. Their ratio is $\\tfrac{3969}{3844}=\\left(\\tfrac{63}{62}\\right)^2$.",
+    "diagnostic": {
+      "question": "Which step in comparing the two volumes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From the diagonals to the edges",
+          "task": "Add and subtract $|u+v|^2=31$ and $|u-v|^2=21$, using that the edges of a rhombus are equal. Find $|u|^2$ and $u\\cdot v$.",
+          "card": "vector-dot-product"
+        },
+        "recognition": {
+          "label": "Why there are two solids",
+          "task": "Write down the eight sign choices for the three dot products. Reverse one edge vector and see which choices describe the same solid."
+        },
+        "concept": {
+          "label": "The volume from the dot products",
+          "task": "Write the $3\\times3$ matrix of dot products of $u$, $v$ and $w$ when all three are positive, and explain why its determinant is the square of the volume.",
+          "card": "gram-determinant-volume"
+        },
+        "carelessness": {
+          "label": "Working out the determinants",
+          "task": "Compute $13^3+2xyz-13(x^2+y^2+z^2)$ for $x=y=z=\\tfrac52$ and again for $x=y=z=-\\tfrac52$. Then take the square root of the ratio."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your two volumes against $\\tfrac{63\\sqrt2}2$ and $31\\sqrt2$, or check that their ratio is $\\tfrac{63}{62}$."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

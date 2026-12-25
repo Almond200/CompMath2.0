@@ -1,5 +1,7 @@
 # Combinatorics & Probability III · route audit
 
+> **A finished plan, kept as a record (2026-12-25).** Approved on 2026-12-17; Combinatorics & Probability III is written and live since 2026-12-23. "Plans" and "preview" below are of its time.
+
 [Series plan](VOLUME-III.md) · [Chapter specifications](books/combinatorics-3/README.md) · [Recompute](../tools/curriculum/check-volume-iii.py)
 
 Author diagnostics for CR-12. All eleven chapters are plans. Archive keys check the outputs of specific routes. In particular, a successful enumeration is only an editorial cross-check where the intended student argument requires a proof of sufficiency, uniformity or optimality.

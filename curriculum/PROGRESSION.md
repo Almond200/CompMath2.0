@@ -1,5 +1,7 @@
 # From the first book to the third
 
+> **A finished plan, kept as a record (2026-12-25).** The review was done when only Volume II was written. All twelve books are now written and live in the app (2026-12-23), so "plans" and "teaching previews" below are of its time.
+
 [Volume I plan](TIER-I.md) · [Volume I exit forms](TIER-I-ASSESSMENTS.md) · [Volume III design](VOLUME-III.md) · [Geometry III plan](G3-ARCHITECTURE.md)
 
 **Recommendation.** Keep the chapter order in all four subjects. Bring a few decisions into the first books earlier, then make the third books test what happens when a reliable second-book shortcut breaks. The biggest scheduling issue lies between algebra and geometry. The biggest risk of repeating material lies in counting and number theory, where even some advanced techniques appear in the second books' challenges.

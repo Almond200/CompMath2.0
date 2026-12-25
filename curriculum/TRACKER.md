@@ -26,7 +26,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra I — Algebraic Foundations and Problem Solving
 
-[Volume file](books/algebra-1/README.md) · 10 chapters · 58 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Algebra I Review ([packet](packets/A1-review.md), 30 problems). Batch 29 ([plan](batches/B29-algebra-i.md)); the whole book was read through ([findings](reviews/A1-review.md)). Preview only.**
+[Volume file](books/algebra-1/README.md) · 10 chapters · 58 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Algebra I Review ([packet](packets/A1-review.md), 30 problems). Batch 29 ([plan](batches/B29-algebra-i.md)); the whole book was read through ([findings](reviews/A1-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -43,7 +43,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra II — Advanced Algebra and Precalculus
 
-[Volume file](books/algebra-2/README.md) · 22 chapters · 128 concept sections (21 chapters and 123 sections in the app; A2.22 is shelved) · **Written as a volume (2026-12-12): all 21 core chapters, with front and back matter and the Algebra II Review ([packet](packets/A2-review.md)). Batch 13 ([plan](batches/B13-algebra-ii-review.md)) finished the volume (second chapter pass, volume pass, technical review, supporting material); every chapter read in full by 2026-12-13 (B13 §7). Approved by the owner on 2026-12-17: the 21 chapters are at S5. A2.22 is deferred (D8). Preview only.**
+[Volume file](books/algebra-2/README.md) · 22 chapters · 128 concept sections (21 chapters and 123 sections in the app; A2.22 is shelved) · **Written as a volume (2026-12-12): all 21 core chapters, with front and back matter and the Algebra II Review ([packet](packets/A2-review.md)). Batch 13 ([plan](batches/B13-algebra-ii-review.md)) finished the volume (second chapter pass, volume pass, technical review, supporting material); every chapter read in full by 2026-12-13 (B13 §7). Approved by the owner on 2026-12-17: the 21 chapters are at S5. A2.22 is deferred (D8).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -72,7 +72,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Algebra III — Advanced Algebraic Problem Solving
 
-[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections · **Rewritten by Claude from 2026-12-20: all ten chapters, the front and back matter and the Algebra III Review ([packet](packets/A3-review.md)) written; every chapter read through (2026-12-22, [findings](reviews/A3-review.md)). Awaiting the owner's review, after which the chapters move to S5. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).** **Front and back matter reviewed against the chapters (2026-12-22, [findings](reviews/N3-A3-matter-review.md)).**
+[Volume file](books/algebra-3/README.md) · 10 chapters · 57 concept sections · **Rewritten by Claude from 2026-12-20: all ten chapters, the front and back matter and the Algebra III Review ([packet](packets/A3-review.md)) written; every chapter read through (2026-12-22, [findings](reviews/A3-review.md)). Awaiting the owner's review, after which the chapters move to S5.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).** **Front and back matter reviewed against the chapters (2026-12-22, [findings](reviews/N3-A3-matter-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -89,7 +89,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry I — Euclidean Foundations and Visual Reasoning
 
-[Volume file](books/geometry-1/README.md) · 9 chapters · 53 concept sections · **All 9 chapters written (2026-12-22), with front and back matter and the Geometry I Review ([packet](packets/G1-review.md), 29 problems). Batch 28 ([plan](batches/B28-geometry-i.md)); the whole book was read through ([findings](reviews/G1-review.md)). Preview only.**
+[Volume file](books/geometry-1/README.md) · 9 chapters · 53 concept sections · **All 9 chapters written (2026-12-22), with front and back matter and the Geometry I Review ([packet](packets/G1-review.md), 29 problems). Batch 28 ([plan](batches/B28-geometry-i.md)); the whole book was read through ([findings](reviews/G1-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -126,7 +126,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Geometry III — Advanced Geometric Problem Solving
 
-[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Awaiting the owner's review, after which the chapters move to S5. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)) and read for teaching, chapter by chapter (2026-12-22, [findings](reviews/G3-review.md)).**
+[Volume file](books/geometry-3/README.md) · 12 chapters · 81 concept sections · **All 12 chapters written (2026-12-19), with front and back matter and the Geometry III Review ([packet](packets/G3-review.md), 24 problems). Batch 24 ([plan](batches/B24-geometry-iii-constructions.md)); the accuracy review of every chapter is done (2026-12-19: hints cut back to §14, 32 phone displays reset, no key changed). Awaiting the owner's review, after which the chapters move to S5.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)) and read for teaching, chapter by chapter (2026-12-22, [findings](reviews/G3-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -145,7 +145,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory I — Integers, Divisibility and Remainders
 
-[Volume file](books/number-theory-1/README.md) · 9 chapters · 50 concept sections · **All 9 chapters written (2026-12-23), with front and back matter and the Number Theory I Review ([packet](packets/N1-review.md), 30 problems), and read through as a whole ([findings](reviews/N1-review.md)). Batch 30 ([plan](batches/B30-number-theory-i.md)) is done. Preview only.**
+[Volume file](books/number-theory-1/README.md) · 9 chapters · 50 concept sections · **All 9 chapters written (2026-12-23), with front and back matter and the Number Theory I Review ([packet](packets/N1-review.md), 30 problems), and read through as a whole ([findings](reviews/N1-review.md)). Batch 30 ([plan](batches/B30-number-theory-i.md)) is done.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -161,7 +161,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory II — Congruences, Arithmetic Functions and Integer Equations
 
-[Volume file](books/number-theory-2/README.md) · 11 chapters · 59 concept sections · **All 11 chapters written (2026-12-14), with a light finish, front and back matter and the Number Theory II Review ([packet](packets/N2-review.md), 26 problems). Batch 25 ([plan](batches/B25-number-theory-ii-review.md)); all 11 chapters reviewed in full (N2.10 and N2.11 on 2026-12-15, N2.1 to N2.9 on 2026-12-22, [findings](reviews/N2.1-9-review.md)). Approved by the owner on 2026-12-17: the 11 chapters are at S5. Preview only.**
+[Volume file](books/number-theory-2/README.md) · 11 chapters · 59 concept sections · **All 11 chapters written (2026-12-14), with a light finish, front and back matter and the Number Theory II Review ([packet](packets/N2-review.md), 26 problems). Batch 25 ([plan](batches/B25-number-theory-ii-review.md)); all 11 chapters reviewed in full (N2.10 and N2.11 on 2026-12-15, N2.1 to N2.9 on 2026-12-22, [findings](reviews/N2.1-9-review.md)). Approved by the owner on 2026-12-17: the 11 chapters are at S5.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -179,7 +179,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Number Theory III — Advanced Number-Theoretic Problem Solving
 
-[Volume file](books/number-theory-3/README.md) · 9 chapters · 51 concept sections · **Written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters); front and back matter and the Number Theory III Review written (2026-12-20, [packet](packets/N3-review.md)). Every chapter reviewed (N3.1 to N3.6 on 2026-12-21, N3.7 to N3.9 on 2026-12-22). Awaiting the owner's review, after which the chapters move to S5. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).** **Front and back matter reviewed against the chapters (2026-12-22, [findings](reviews/N3-A3-matter-review.md)).**
+[Volume file](books/number-theory-3/README.md) · 9 chapters · 51 concept sections · **Written by Claude from 2026-12-19 (Batch 26, [plan](batches/B26-number-theory-iii.md)): N3.1 to N3.9 written (all nine chapters); front and back matter and the Number Theory III Review written (2026-12-20, [packet](packets/N3-review.md)). Every chapter reviewed (N3.1 to N3.6 on 2026-12-21, N3.7 to N3.9 on 2026-12-22). Awaiting the owner's review, after which the chapters move to S5.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).** **Front and back matter reviewed against the chapters (2026-12-22, [findings](reviews/N3-A3-matter-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -195,7 +195,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability I — Counting Models and Finite Probability
 
-[Volume file](books/combinatorics-1/README.md) · 10 chapters · 54 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Combinatorics & Probability I Review ([packet](packets/C1-review.md), 30 problems), and read through as a whole ([findings](reviews/C1-review.md)). Batch 31 ([plan](batches/B31-combinatorics-i.md)) is done. Preview only.**
+[Volume file](books/combinatorics-1/README.md) · 10 chapters · 54 concept sections · **All 10 chapters written (2026-12-23), with front and back matter and the Combinatorics & Probability I Review ([packet](packets/C1-review.md), 30 problems), and read through as a whole ([findings](reviews/C1-review.md)). Batch 31 ([plan](batches/B31-combinatorics-i.md)) is done.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -212,7 +212,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability II — Enumeration, Recurrences and Advanced Probability
 
-[Volume file](books/combinatorics-2/README.md) · 12 chapters · 74 concept sections · **Written as a volume (2026-12-12): all 12 chapters, with front and back matter and the Combinatorics & Probability II Review ([packet](packets/C2-review.md), 29 problems). Batch 19 ([plan](batches/B19-combinatorics-ii-review.md)) finished the volume (full reading of every chapter, volume pass, supporting material, review note in §5). Approved by the owner on 2026-12-17: the 12 chapters are at S5. Preview only.**
+[Volume file](books/combinatorics-2/README.md) · 12 chapters · 74 concept sections · **Written as a volume (2026-12-12): all 12 chapters, with front and back matter and the Combinatorics & Probability II Review ([packet](packets/C2-review.md), 29 problems). Batch 19 ([plan](batches/B19-combinatorics-ii-review.md)) finished the volume (full reading of every chapter, volume pass, supporting material, review note in §5). Approved by the owner on 2026-12-17: the 12 chapters are at S5.**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|
@@ -231,7 +231,7 @@ A chapter can hold S2 and still be at S0 for the rest of its sections; the Notes
 
 ## Combinatorics & Probability III — Advanced Combinatorial Problem Solving
 
-[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Written and reviewed by Claude (2026-12-20 to 2026-12-22; Batch 27, [plan](batches/B27-combinatorics-iii.md)): all eleven chapters, the front and back matter and the Combinatorics & Probability III Review ([packet](packets/C3-review.md)); every chapter read through (2026-12-22, [findings](reviews/C3-review.md)). Awaiting the owner's review, after which the chapters move to S5. Preview only.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
+[Volume file](books/combinatorics-3/README.md) · 11 chapters · 65 concept sections · **Written and reviewed by Claude (2026-12-20 to 2026-12-22; Batch 27, [plan](batches/B27-combinatorics-iii.md)): all eleven chapters, the front and back matter and the Combinatorics & Probability III Review ([packet](packets/C3-review.md)); every chapter read through (2026-12-22, [findings](reviews/C3-review.md)). Awaiting the owner's review, after which the chapters move to S5.** **Reviewed with the other third volumes (2026-12-22, [log](reviews/Volume-III-review.md)).**
 
 | ID | Chapter | Basis | Sections | Stage | Notes |
 |---|---|---|---:|---|---|

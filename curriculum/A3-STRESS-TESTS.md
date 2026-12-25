@@ -1,5 +1,7 @@
 # Algebra III · route audit
 
+> **A finished plan, kept as a record (2026-12-25).** Approved on 2026-12-17; Algebra III is written and live since 2026-12-23. "Plans" and "preview" below are of its time.
+
 [Series plan](VOLUME-III.md) · [Chapter specifications](books/algebra-3/README.md) · [Recompute](../tools/curriculum/check-volume-iii.py)
 
 Author diagnostics for CR-12. Each chapter has a constructed test and a check against the archive. The archive IDs are for review only. A3.3 has an existing [pilot](packets/A3.3.md). Its published-in-preview examples are familiar controls. No test here supplies evidence about student performance.

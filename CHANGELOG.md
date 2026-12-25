@@ -7,6 +7,8 @@
 - *CONTRIBUTING.md* keeps the reasons and procedures; the finished work of September 2026 is in CONTRIBUTING-HISTORY.md.
 - *QUESTIONS.md* says at the top that nothing is open. *WHO-DOES-WHAT.md* lists only running work under "Current work".
 - *README.md* had five old changelog entries in the middle of "Adding a card"; they are gone. Old counts, panel names, paths and links are corrected in the other files, and DIFFICULTY-RATINGS.md now describes the five levels as the app makes them.
+- *The textbooks' documents (`curriculum/`)* said that Volumes I and III were waiting for review, that the Volume I and III chapters were only plans, and that Geometry III was paused. All were approved and live by 2026-12-23. Every finished plan now says so at the top, and each volume's file explains that "Proposed" in its table is about where the plan came from.
+- *One error found on the way:* the brief solution of 2023 AIME I #13 wrote $2|u|^2=52$ where it is $4|u|^2=52$. The answer, 125, was right. It has a Mark your mistake follow-up now.
 
 **The contest finder reads a year that is still being typed (Claude, 2026-12-25; owner's request).** "mmaths 202" said "No contest matches." until the last digit. When nothing matches a number as it stands, it now counts as the start of a longer one: "mmaths 202" lists the papers of 2020 to 2026, and "amc 1" offers the AMC 10 and AMC 12. The past paper box of Mock a contest and the main search (three digits only) do the same.
 

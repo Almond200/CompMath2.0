@@ -1,5 +1,7 @@
 # Geometry III · stress tests for CR-11
 
+> **A finished plan, kept as a record (2026-12-25).** Approved on 2026-12-17; Geometry III is written and live since 2026-12-23.
+
 [Audit](G3-AUDIT.md) · [Proposed architecture](G3-ARCHITECTURE.md) · [Reproducible checks](../tools/curriculum/check-g3-architecture.py)
 
 **What was tested.** Twenty-four archive questions across seven competition series, plus constructed failure cases. The first pass used twelve problems. The second added two transfer tests and checked the revised dependencies. A third pass checked the spatial benchmark against the stored solution. Five further problems tested the expanded design. Four more from the second review test attainment, inversion, reconstruction and global optimality. The sample deliberately includes questions that collapse to G2, a question where the prescribed answer form determines orientation, and a maximum that needs a construction. These are author-side diagnostics, with no new placements or edits to contest keys. The results concern the sufficiency of planned solution routes. They cannot establish how a student will perform after reading unwritten lessons.
@@ -84,7 +86,7 @@ Now $|q|=\sin\beta\,|1-p|=\sin\theta=1/2$ and $|q|=\sqrt3|p|$. The sine law give
 
 **15. 2023 AIME I 13 · G3.11.8 · 125.** The squared diagonals give $|u+v|^2+|u-v|^2=52=4|u|^2$ for equal-length edges. Thus each diagonal entry of the Gram matrix is 13 and each off-diagonal entry is $\pm5/2$. Reversing one edge changes two signs. By making the first two dot products positive we see that the sign of the product of all three distinguishes the two classes. The leading two-by-two minor is $169-25/4>0$ and the full determinants are $3969/2$ and $1922$, both positive. Both solids exist. The ratio of volumes is $63/62$, giving **125**.
 
-**Editorial finding.** The archive solution in [2020.js](../js/data/problems/solutions/2020.js) for this ID writes $2|u|^2=52$ before giving the correct squared length 13. The coefficient should be 4. The key is correct. Keep this as a benchmark pending correction and placement review. No archive text has been changed here.
+**Editorial finding.** The archive solution in [2020.js](../js/data/problems/solutions/2020.js) for this ID writes $2|u|^2=52$ before giving the correct squared length 13. The coefficient should be 4. The key is correct. *Corrected on 2026-12-25;* the problem is worked in G3.11.
 
 ## Failure cases used in the re-audit
 

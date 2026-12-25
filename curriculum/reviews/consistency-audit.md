@@ -4,7 +4,7 @@ The owner asked for "a final audit of consistency within the textbooks" with the
 
 **Scope.** All twelve books on `main` after PR #682: 138 chapters, 12 front and back matters, 12 volume Reviews, 11,942 chapter items. Every chapter was loaded and measured by script (the openings, every section, the closes, every item, hint, proof and figure), so the counts below are of the whole shelf, not of a sample. The judgment work (hints, closes, cards, proofs) was then done book by book, reading each chapter's text.
 
-**Merged in** PR #683 (part 1) and PR #685 (part 2). `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tests/curriculum-search.cjs` pass. No answer, answer key, problem slug, item id or figure changed.
+**Merged in** PR #683 (part 1) and PR #685 (part 2). `check-chapters.cjs`, `check-matter.cjs`, `check-display-width.cjs` and `tests/curriculum-search.cjs` (now `tests/textbook-search.cjs`) pass. No answer, answer key, problem slug, item id or figure changed.
 
 ## Decisions taken for the whole shelf
 

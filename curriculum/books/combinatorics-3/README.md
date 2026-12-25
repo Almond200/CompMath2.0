@@ -12,9 +12,11 @@
 
 **Instructional approach.** Each chapter develops a problem family through small examples, a reusable representation and increasingly subtle variations. Use proofs to establish a counting model and avoid overcounting.
 
-**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../C3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All chapters are plans.
+**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../C3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All chapters are written, and they are live in the app.
 
 ## Chapter contents
+
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23 ([tracker](../../TRACKER.md)).
 
 | **Chapter**     | **Focus**                                                 | **Basis** |
 |-----------------|-----------------------------------------------------------|-----------|

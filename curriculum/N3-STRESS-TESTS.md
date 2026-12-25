@@ -1,5 +1,7 @@
 # Number Theory III · route audit
 
+> **A finished plan, kept as a record (2026-12-25).** Approved on 2026-12-17; Number Theory III is written and live since 2026-12-23. "Plans" and "preview" below are of its time.
+
 [Series plan](VOLUME-III.md) · [Chapter specifications](books/number-theory-3/README.md) · [Recompute](../tools/curriculum/check-volume-iii.py)
 
 Author diagnostics for CR-12. All nine chapters are plans. The archive provides varied levels of resistance. The constructed changes test a specific mathematical claim that a short contest solution can miss. No new placements.
