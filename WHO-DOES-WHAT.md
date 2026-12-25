@@ -17,7 +17,8 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The content review's fixes: ratings of ten contests, Volume I practice order, a way in for beginners, study lists, a marked first pass (PLAN.md, "Start here", 7) | `claude/content-fixes` | 2026-12-24 | In progress |
+| Claude | The content review's fixes: ratings of ten contests, Volume I practice order, a way in for beginners, study lists, a marked first pass (PLAN.md, "Start here", 7) | `claude/content-fixes` | 2026-12-24 | Done. |
+| Claude | Small interface changes from the owner: black flags, one set of rules for links, Arena's starting choice, the Settings preview arrows | `claude/small-ui-changes` | 2026-12-25 | Done. |
 | Claude | The app's remaining issues: two tabs, loading failures, search addresses, browser checks on GitHub, small fixes, splitting `js/app.js` (PLAN.md, "Start here", 6) | `claude/channel-1` | 2026-12-24 | Done. |
 | Claude | Topics a reader recommended: four new sections and five additions in the textbooks (CR-20) | `claude/loving-hopper-0ipw9l` | 2026-12-24 | Done. |
 | Claude | The figure pass: a diagram for every visual problem in the twelve books, Geometry II first, then G1, G3 and the others | `claude/loving-hopper-0ipw9l` | 2026-12-23 | Stopped 2026-12-24, mostly done; about 150 to 200 items could still use a figure (PLAN.md, "Start here", 3), last in priority ([guide](tools/curriculum/figures/pass/README.md)). |

@@ -6436,8 +6436,11 @@
       $search.focus({ preventScroll: true });
       $search.select();
     } else if (e.key === "Escape" && document.activeElement === $search) {
-      clearSearch();
-      render();
+      // Closes a search like emptying the box does; with none open the page behind isn't drawn again,
+      // which moved a page still filling in.
+      clearTimeout(searchTimer);
+      $search.value = "";
+      if (state.query.trim()) applySearchQuery("");
       $search.blur();
     }
   });

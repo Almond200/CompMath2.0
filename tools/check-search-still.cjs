@@ -19,13 +19,25 @@ const PAGES = ['#/formulas/geometry/circles', '#/f/power-of-a-point', '#/learn/g
       // From the very top the page can't move up, so one way in is enough there.
       const cases = PAGES.flatMap(hash => [...ways.map(way => ({ hash, far: true, way })), { hash, far: false, way: ways[0] }]);
       const worker = async () => {
+        const context = await browser.newContext({ viewport: { width, height }, hasTouch: phone });
+        const page = await context.newPage(), errors = [];
+        let now = '';
         try {
-          const context = await browser.newContext({ viewport: { width, height }, hasTouch: phone });
-          const page = await context.newPage(), errors = [];
           page.on('pageerror', e => errors.push(e.message));
           const y = () => page.evaluate(() => scrollY);
+          // Once the page is drawn again, pixels above change with what is typeset, so its place is where
+          // the first thing with an id on screen sits.
+          const mark = () => page.evaluate(() => {
+            const e = [...document.querySelectorAll('#content [id]')].find(e => { const r = e.getBoundingClientRect(); return r.height && r.top > 90 && r.top < innerHeight; });
+            return e ? { id: e.id, top: e.getBoundingClientRect().top } : { y: scrollY };
+          });
+          const moved = m => page.evaluate(m => {
+            const e = m.id && document.getElementById(m.id);
+            return Math.round(Math.abs(e ? e.getBoundingClientRect().top - m.top : scrollY - m.y)) || 0;
+          }, { y: 0, ...m });
           while (cases.length) {
             const { hash, far, way } = cases.shift();
+            now = hash + ' ' + way + (far ? ' far' : ' top');
             const box = page.locator('#search-input');
             await page.goto('about:blank'); await page.goto(base + '/' + hash);
             await page.waitForFunction(() => document.querySelector('#content')?.textContent.trim().length > 40 && !/^\s*Loading/.test(document.querySelector('#content').textContent));
@@ -34,7 +46,7 @@ const PAGES = ['#/formulas/geometry/circles', '#/f/power-of-a-point', '#/learn/g
             await page.waitForTimeout(700);
             const seen = await box.evaluate(e => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; });
             if (!seen) continue;   // on a phone a textbook's bar scrolls away with the page
-            const start = await y();
+            const start = await y(), place = await mark();
             let most = 0;
             const settle = async ms => { for (let t = 0; t < ms; t += 50) { most = Math.max(most, Math.abs(await y() - start)); await page.waitForTimeout(50); } };
             // The pointer itself, not Playwright's click(), which first scrolls the page on its own account.
@@ -53,17 +65,22 @@ const PAGES = ['#/formulas/geometry/circles', '#/f/power-of-a-point', '#/learn/g
             if (way === 'click') await box.fill(''); else { for (let i = 0; i < 12; i++) await page.keyboard.press('Backspace'); }
             await page.waitForFunction(() => !document.querySelector('.results-meta'));
             await page.waitForTimeout(1700);
-            const back = Math.abs(await y() - start);
+            const back = await moved(place);
             for (let i = 0; i < 3; i++) await page.keyboard.press('Space');
             await page.keyboard.press('Escape'); await page.waitForTimeout(500);
-            const closed = Math.abs(await y() - start);
-            const row = { engine, width, hash, far: far ? start : 0, way, focused, typed, back, closed };
+            const closed = await moved(place);
+            // Escape with the results open goes back to the page as well.
+            await page.mouse.click(...at); await page.keyboard.type('circle', { delay: 60 }); await page.locator('.results-meta').waitFor();
+            await page.keyboard.press('Escape'); await page.waitForFunction(() => !document.querySelector('.results-meta'));
+            await page.waitForTimeout(1700);
+            const escaped = await moved(place);
+            const row = { engine, width, hash, far: far ? start : 0, way, focused, typed, back, closed, escaped };
             rows.push(row);
-            if (typed > 2 || back > 20 || closed > 20) failures.push(row);
+            if (typed > 2 || back > 20 || closed > 20 || escaped > 20) failures.push(row);
           }
           if (errors.length) failures.push({ engine, width, errors });
           await context.close();
-        } catch (e) { failures.push({ engine, width, error: String(e).slice(0, 400) }); }
+        } catch (e) { failures.push({ engine, width, case: now, at: await page.evaluate(() => [location.hash, document.querySelector('#search-input').value, JSON.stringify(history.state), document.querySelector('#content').textContent.trim().slice(0, 80)]).catch(() => 0), error: String(e).slice(0, 200) }); }
       };
       await Promise.all([1, 2, 3, 4].map(worker));   // four pages at a time
     }

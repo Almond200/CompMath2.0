@@ -585,7 +585,7 @@ window.AppSettingsPage = function (app) {
   // width and scaled down to fit, so card size changes how many cards fit across exactly as
   // it does in the app.
   const PV_W = 1100, PV_H = 640, PV_MEDIA = "(min-width: 1280px)";
-  let pvStart = 0;   // the first preview screen shown, kept while Settings re-draws
+  let pvStart = 0;   // the first screen of the preview set shown, kept while Settings re-draws
   // Chosen so every setting changes something: several formula rows (Formula lines), a sigma
   // in the first row (Notation), and figures (Figures on cards).
   // No card here is also the card-page screen's card (owner, 2026-10-31: no screen repeats another).
@@ -706,8 +706,9 @@ window.AppSettingsPage = function (app) {
   function fillSettingsPreview() {
     const aside = $content.querySelector(".set-preview");
     if (!aside || !window.matchMedia(PV_MEDIA).matches) return;
-    // Three screens at a time, large enough to read, with an arrow on each side to step through
-    // them (owner, 2026-10-31); pointing at a setting brings the screen it changes into view.
+    // Three screens at a time, large enough to read, with an arrow on each side that turns to a whole
+    // new set of them: 3, 3 and 2 (owner, 2026-10-31 and 2026-12-24); pointing at a setting brings the
+    // set with the screen it changes into view.
     aside.innerHTML = `<div class="pv-title">Preview</div>
       <button type="button" class="pv-nav pv-prev" aria-label="Earlier previews">${uiIcon("chevron-left")}</button>
       <div class="pv-track" inert>` +
@@ -724,18 +725,19 @@ window.AppSettingsPage = function (app) {
     const SHOW = 3, screens = [...aside.querySelectorAll(".pv-screen")];
     let start = pvStart;
     const showFrom = k => {
-      start = pvStart = Math.max(0, Math.min(screens.length - SHOW, k));
+      const page = Math.floor(Math.max(0, Math.min(screens.length - 1, k)) / SHOW);
+      start = pvStart = page * SHOW;
       screens.forEach((sc, i) => { sc.hidden = i < start || i >= start + SHOW; });
       aside.querySelector(".pv-prev").disabled = start === 0;
       aside.querySelector(".pv-next").disabled = start + SHOW >= screens.length;
     };
-    aside.querySelector(".pv-prev").addEventListener("click", () => showFrom(start - 1));
-    aside.querySelector(".pv-next").addEventListener("click", () => showFrom(start + 1));
+    aside.querySelector(".pv-prev").addEventListener("click", () => showFrom(start - SHOW));
+    aside.querySelector(".pv-next").addEventListener("click", () => showFrom(start + SHOW));
     aside.pvReveal = keys => {
       const want = String(keys || "").split(/\s+/).filter(Boolean);
       if (!want.length || screens.some((sc, i) => !sc.hidden && want.includes(sc.dataset.pv))) return;
       const i = screens.findIndex(sc => want.includes(sc.dataset.pv));
-      if (i >= 0) showFrom(i < start ? i : i - SHOW + 1);
+      if (i >= 0) showFrom(i);
     };
     showFrom(pvStart);   // a setting changed re-draws the page; the preview stays where it was
     renderMath(aside);

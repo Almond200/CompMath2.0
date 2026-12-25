@@ -7,6 +7,25 @@
 - `tools/check-search-still.cjs` tries clicks, taps, Tab and "/", then typing, deleting, clearing and closing, from the top and from far down seven kinds of page, wide and phone, in Chrome's engine and Safari's.
 - *Two checks caught up with the app:* `check-focus-archives` and `check-search-address`.
 
+**One set of rules for links (Claude, 2026-12-25; owner's request).**
+
+- *Underline:* every text link now underlines on hover and on keyboard focus. 12 kinds did not: eight did nothing (home's See all, the lesson and practice links under a card, a problem or a section, Contest profile topics and study suggestions, Statistics, the About boxes and credits, error messages, sources, a past paper's comparison) and four only changed color (home's Your library, a problem page's contest box, contest names in Practice, the chapter title over a textbook page).
+- *How:* one default at the top of `css/styles.css` replaces about 20 separate rules, so a new link follows it without a rule of its own. The line sits 3px under the text everywhere; it was 2px, 3px or the browser's own.
+- *Boxes:* numbers in a practice review brighten on hover like other number boxes, instead of underlining.
+- *Card names in text:* still no line, and now their color changes slightly on hover. The rule for that named a color that was never defined, so nothing happened.
+- *A textbook problem's source* is gray in the dark theme too, as in light.
+- *Written down:* CONVENTIONS ("Links") has the rules, the exceptions and the colors; `tools/check-links.cjs` hovers one link of every kind on GitHub.
+
+**Arena's starting choice in plain words; the Settings preview turns three screens at a time (Claude, 2026-12-25; owner's request).**
+
+- *Arena:* before placement the reader now picks "I'm new to math competition" or "I have some experience" under "Your experience", in place of AMC 8 and AMC 10 levels. The caption says that new readers get easier first problems and that the final rating should come out about the same. In 300 simulated placements per level, the two starts ended within 20 points of each other up to a true level of 1500; a strong student who takes the easy start ends lower (about 40 points at 1800, 110 at 2200), so experience stays the default.
+- *Settings preview:* an arrow shows a completely new set, 3, 3 and then 2 of the eight screens, and turns off at each end. Before, it moved by one screen.
+
+**Black flags and underlined links (Claude, 2026-12-25; owner's request).**
+
+- *The flag* beside an essential problem is black in every book, like the stars, instead of the book's color. In the dark theme both are near white. The same goes for the flag in the line above a long set and in *How to Use This Book*.
+- *Links:* "Is this book for you?" on a book's contents page and the "Algebra I" link in Learn are underlined on hover, like links to chapters. The rule is now written in CONVENTIONS ("Interface rules").
+
 **Symbols beside textbook problems: one icon for very hard, a shorter line above long sets, Volume III marked (Claude, 2026-12-24; owner's request).**
 
 - *Very hard* is one icon now: a star with a second one to its top right.

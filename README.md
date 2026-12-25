@@ -201,6 +201,7 @@ tools/check-diagrams.py        every figure fits its canvas and no two labels co
 tools/check-labels.py          as rendered in Chrome: no label sits on a dot, a line or another label
 tools/check-accessibility.cjs  browser checks for keyboard access, contrast, motion and target sizes
 tools/check-ui-icons.cjs       browser checks for SVG centering and icon interactions
+tools/check-links.cjs          browser check that every kind of link underlines or changes its box on hover
 tools/check-practice-actions.cjs browser checks for finish confirmation and answer clearing
 tools/label-audit.html         the page check-labels drives; #show draws every offending figure
 tools/check-lists.py           list ids resolve, every route is complete, Connected formulas resolve
