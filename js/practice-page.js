@@ -1287,6 +1287,9 @@ window.AppPracticePage = function (app) {
     return problems;
   }
 
+  // How far along a slider is, 0 to 1, for the filled part of its track (css, .rand-diff input).
+  const fillSlider = el => el.style.setProperty("--at", (el.value - el.min) / (el.max - el.min || 1));
+
   function wireTopicPractice(root, initialId, similarTo) {
     const form = root.querySelector("#topic-practice-form");
     if (!form) return;
@@ -1338,6 +1341,7 @@ window.AppPracticePage = function (app) {
       const match = findTopic(), pool = matchingProblems();
       count.max = match ? Math.max(1, Math.min(30, pool.length)) : 30;
       count.value = Math.min(desiredCount, Number(count.max));
+      [count, difficulty].forEach(fillSlider);
       form.querySelector("#topic-count-value").textContent = count.value;
       form.querySelector("#topic-band-value").textContent = difficultyLabel();
       difficulty.setAttribute("aria-valuetext", difficultyLabel());
@@ -1352,7 +1356,7 @@ window.AppPracticePage = function (app) {
           timerNote = ` For this drill, try ${duration} minutes per problem.`;
         }
       }
-      status.textContent = match ? pool.length + " matching problem" + (pool.length === 1 ? "" : "s") + " available" + (match.children.length ? ", including subtopics." : ".") + timerNote
+      status.textContent = match ? pool.length.toLocaleString("en-US") + " matching problem" + (pool.length === 1 ? "" : "s") + " available" + (match.children.length ? ", including subtopics." : ".") + timerNote
         : topic.value.trim() ? "Choose a topic from the suggestions." : "";
       form.querySelector("button[type=submit]").disabled = generating || !pool.length;
     }
@@ -1502,7 +1506,7 @@ window.AppPracticePage = function (app) {
       }
       choices = named.concat(found).slice(0, 8);
       options.innerHTML = choices.map((id, i) => { const n = problemDifficulty.filter(selectedPool(id), DIFFS[band.valueAsNumber]).length;
-        return `<button type="button" class="set-find-opt practice-topic-option" id="card-practice-${i}" role="option" aria-selected="false"><span class="practice-topic-name">${BY_ID[id].formula.name}</span><span class="practice-topic-context">${KIND_NAME[kindOf(BY_ID[id].formula)] || "Card"} · ${n} problem${n === 1 ? "" : "s"}</span></button>`; }).join("");
+        return `<button type="button" class="set-find-opt practice-topic-option" id="card-practice-${i}" role="option" aria-selected="false"><span class="practice-topic-name">${BY_ID[id].formula.name}</span><span class="practice-topic-context">${KIND_NAME[kindOf(BY_ID[id].formula)] || "Card"} · ${n.toLocaleString("en-US")} problem${n === 1 ? "" : "s"}</span></button>`; }).join("");
       [...options.children].forEach((b, i) => {
         b.addEventListener("mousemove", () => { if (active !== i) { active = i; highlight(); } });
         b.addEventListener("click", () => { chosen = choices[i]; input.value = plain(BY_ID[chosen].formula.name); update(); input.focus({ preventScroll: true }); close(); });
@@ -1514,13 +1518,14 @@ window.AppPracticePage = function (app) {
       const ps = pool();
       count.max = chosen ? Math.max(1, Math.min(30, ps.length)) : 30;
       count.value = Math.min(desired, Number(count.max));
+      [count, band].forEach(fillSlider);
       form.querySelector("#card-count-value").textContent = count.value;
       form.querySelector("#card-band-value").textContent = level();
       band.setAttribute("aria-valuetext", level());
       form.querySelector("#card-band-note").textContent = chosen
         ? problemDifficulty.describe(selectedPool(chosen), DIFFS[band.valueAsNumber], "this card")
         : "Choose a card to see five similar Elo intervals for the selected contests.";
-      status.textContent = chosen ? `${ps.length} matching problem${ps.length === 1 ? "" : "s"} available.` : input.value.trim() ? "Choose a card from the suggestions." : "";
+      status.textContent = chosen ? `${ps.length.toLocaleString("en-US")} matching problem${ps.length === 1 ? "" : "s"} available.` : input.value.trim() ? "Choose a card from the suggestions." : "";
       submit.disabled = generating || !ps.length;
     }
     input.addEventListener("focus", suggest);

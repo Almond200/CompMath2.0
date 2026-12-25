@@ -19,7 +19,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  const input=page.locator('#card-practice-name'),opts=page.locator('#card-practice-options button');
  await input.click();assert.equal(await page.locator('#card-practice-options').isVisible(),false);assert.equal(await opts.count(),0);
  await input.fill('e');assert.equal(await opts.count(),8);
- const num=t=>+t.match(/(\d+) problems?$/)[1],order=(await opts.locator('.practice-topic-context').allInnerTexts()).map(num);assert((await opts.locator('.practice-topic-context').allInnerTexts()).every(t=>/^(Formula|Method|Pattern) · \d+ problems?$/.test(t)),'each suggestion names its kind');assert.deepEqual(order,[...order].sort((a,b)=>b-a));
+ const num=t=>+t.match(/([\d,]+) problems?$/)[1].replace(',',''),order=(await opts.locator('.practice-topic-context').allInnerTexts()).map(num);assert((await opts.locator('.practice-topic-context').allInnerTexts()).every(t=>/^(Formula|Method|Pattern) · [\d,]+ problems?$/.test(t)),'each suggestion names its kind');assert.deepEqual(order,[...order].sort((a,b)=>b-a));
  await input.fill('');assert.equal(await page.locator('#card-practice-options').isVisible(),false);
  // Typing narrows by name; the keyboard chooses.
  await input.fill('pyth');assert((await opts.allInnerTexts()).every(t=>/pyth/i.test(t)));assert.equal(await opts.first().locator('.practice-topic-name').innerText(),'Pythagorean Theorem');
@@ -43,7 +43,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  // Methods and patterns come from the same search; a card with few problems caps the count.
  await page.goto(base+'/#/practice');await page.locator('#concept-card-tab').click();await form.waitFor();assert.equal(await input.getAttribute('placeholder'),"Search the reference's cards...");
  await input.fill('casework');assert.equal(await opts.first().locator('.practice-topic-name').innerText(),'Casework');assert.match(await opts.first().locator('.practice-topic-context').innerText(),/^Method · /);
- await opts.first().click();assert.match(await page.locator('#card-practice-status').innerText(),/^\d+ matching problems? available\.$/);
+ await opts.first().click();assert.match(await page.locator('#card-practice-status').innerText(),/^[\d,]+ matching problems? available\.$/);
  await input.fill('hook');await opts.first().click();const n=parseInt(await page.locator('#card-practice-status').innerText());
  assert(n>=1&&n<30);assert.equal(await page.locator('#card-count').getAttribute('max'),String(n));
  await input.fill('zzzz');assert.equal(await page.locator('#card-practice-options').isVisible(),false);assert.equal(await page.locator('#card-practice-status').innerText(),'Choose a card from the suggestions.');assert.equal(await form.locator('[type="submit"]').isDisabled(),true);
