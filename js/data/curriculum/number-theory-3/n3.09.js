@@ -302,15 +302,15 @@ This chapter ends Number Theory III. The same habits run through the book: an in
       problem: String.raw`The integers $3,6,10,13,\dots$ are the positive integers that are not of the form $\left\lfloor n\sqrt2\right\rfloor$. Which number is the $100$th in this list?`,
       solution: String.raw`Look for the partner of $\alpha=\sqrt2$. From $\frac1\beta=1-\frac1{\sqrt2}=\frac{\sqrt2-1}{\sqrt2}$ comes
 $$\beta=\frac{\sqrt2}{\sqrt2-1}=\sqrt2\left(\sqrt2+1\right)=2+\sqrt2.$$
-By {{ref:beatty}} the missing integers are exactly the numbers $\left\lfloor n\left(2+\sqrt2\right)\right\rfloor$, in increasing order. The $100$th is $200+\left\lfloor100\sqrt2\right\rfloor=200+141=341$, since $141^2=19881<20000<142^2$.`
+By {{ref:beatty}} the missing integers are exactly the numbers $\left\lfloor n\left(2+\sqrt2\right)\right\rfloor$, in increasing order. The $100$th is $200+\left\lfloor100\sqrt2\right\rfloor=200+141=341$, since $141^2=19{,}881<20{,}000<142^2$.`
     },
     "p-root3": {
       kind: "practice", answer: "423", prompt: "Enter a number.",
       title: "Counting the gaps",
       problem: String.raw`How many of the integers $1,2,\dots,1000$ are not of the form $\left\lfloor n\sqrt3\right\rfloor$ for a positive integer $n$?`,
-      solution: String.raw`It is enough to count the terms that do occur. We have $\left\lfloor n\sqrt3\right\rfloor\le1000$ exactly when $n\sqrt3<1001$, that is, $3n^2<1002001$, or $n^2\le334000$. Since $577^2=332929$ and $578^2=334084$, there are $577$ such $n$. The terms are different because $\sqrt3>1$. So $1000-577=423$ integers are missing.
+      solution: String.raw`It is enough to count the terms that do occur. We have $\left\lfloor n\sqrt3\right\rfloor\le1{,}000$ exactly when $n\sqrt3<1{,}001$, that is, $3n^2<1{,}002{,}001$, or $n^2\le334{,}000$. Since $577^2=332{,}929$ and $578^2=334{,}084$, there are $577$ such $n$. The terms are different because $\sqrt3>1$. So $1{,}000-577=423$ integers are missing.
 
-As a check, the partner is $\beta=\frac{\sqrt3}{\sqrt3-1}=\frac{3+\sqrt3}2\approx2.366$, and $\frac{1001}\beta\approx423.1$.`
+As a check, the partner is $\beta=\frac{\sqrt3}{\sqrt3-1}=\frac{3+\sqrt3}2\approx2.366$, and $\frac{1{,}001}\beta\approx423.1$.`
     },
     "p-golden": {
       kind: "practice", answer: "774", prompt: "Enter a number.",
@@ -377,8 +377,8 @@ The denominators went $10,7,3,1$, the remainders of the Euclidean algorithm on $
       kind: "example",
       slug: "2011-lehigh-math-contest-37",
       answer: "363636",
-      solution: String.raw`$[.729n]=\left\lfloor\frac{729n}{1000}\right\rfloor$, and $\gcd(729,1000)=1$ because $729=3^6$. Part 4 of {{ref:floorsum}} with $a=729$, $m=1000$, $d=1$ gives
-$$\sum_{n=1}^{999}\left\lfloor\frac{729n}{1000}\right\rfloor=\frac{728\cdot999}2=\boxed{363636}.$$
+      solution: String.raw`$[.729n]=\left\lfloor\frac{729n}{1{,}000}\right\rfloor$, and $\gcd(729,1000)=1$ because $729=3^6$. Part 4 of {{ref:floorsum}} with $a=729$, $m=1{,}000$, $d=1$ gives
+$$\sum_{n=1}^{999}\left\lfloor\frac{729n}{1{,}000}\right\rfloor=\frac{728\cdot999}2=\boxed{363{,}636}.$$
 The sum runs over exactly one period, $n=0,\dots,999$, with the term $n=0$ equal to $0$.`
     },
     "c-recip": {
@@ -394,7 +394,7 @@ The sum runs over exactly one period, $n=0,\dots,999$, with the term $n=0$ equal
       solution: String.raw`__Inverse functions.__ Let $g(x)=x^{3/2}$ on $[0,100]$. It is increasing with $g(0)=0$ and $g(100)=1000$, and $g^{-1}(y)=y^{2/3}$. The terms with $i=0$ are $0$, so the expression is
 $$\sum_{i=1}^{100}\lfloor g(i)\rfloor+\sum_{j=1}^{1000}\left\lfloor g^{-1}(j)\right\rfloor.$$
 
-__Part 5.__ By part 5 of {{ref:floorsum}} it equals $100\cdot1000+L$, where $L$ counts the $i$ from $1$ to $100$ with $i^{3/2}$ an integer. That happens exactly when $i$ is a perfect square, $i=1,4,\dots,100$, so $L=10$. The value is $\boxed{100010}$.`
+__Part 5.__ By part 5 of {{ref:floorsum}} it equals $100\cdot1000+L$, where $L$ counts the $i$ from $1$ to $100$ with $i^{3/2}$ an integer. That happens exactly when $i$ is a perfect square, $i=1,4,\dots,100$, so $L=10$. The value is $\boxed{100{,}010}$.`
     },
     "p-gcd": {
       kind: "practice",
@@ -522,8 +522,8 @@ __The answer.__ The maximum is $\boxed{32}$, at $k=34$. The first block won here
     "c-odd": {
       kind: "checkpoint",
       answer: "330",
-      q: String.raw`Find the largest remainder when $1000$ is divided by an odd integer $k$ with $1\le k\le500$.`,
-      solution: String.raw`The first block is $333<k\le500$. By part 3 of {{ref:blocks}}, the best allowed $k$ is the least odd one, $335$, with remainder $1000-670=\boxed{330}$. On the second block, $250<k\le333$, the left end gives only $1000-3\cdot251=247$, and every later block has $k\le250$, so a remainder below $250$.`
+      q: String.raw`Find the largest remainder when $1{,}000$ is divided by an odd integer $k$ with $1\le k\le500$.`,
+      solution: String.raw`The first block is $333<k\le500$. By part 3 of {{ref:blocks}}, the best allowed $k$ is the least odd one, $335$, with remainder $1{,}000-670=\boxed{330}$. On the second block, $250<k\le333$, the left end gives only $1{,}000-3\cdot251=247$, and every later block has $k\le250$, so a remainder below $250$.`
     },
     "e-lehigh10": {
       kind: "example",
@@ -550,7 +550,7 @@ $$\left\lceil\frac L{2021}\right\rceil>\left\lfloor\frac L{2000}\right\rfloor.$$
 
 __Blocks of $L$.__ Group $L$ by $k=\left\lfloor\frac L{2000}\right\rfloor$, so $2000k\le L\le2000k+1999$. The condition needs $\left\lceil\frac L{2021}\right\rceil\ge k+1$, that is, $L>2021k$. On the block, the right end $L=2000k+1999$ is best, and it works when $2000k+1999>2021k$, that is, $21k<1999$, or $k\le95$.
 
-__The answer.__ $k=95$ gives $L=2000\cdot95+1999=\boxed{191999}$, which exceeds $2021\cdot95=191995$.`
+__The answer.__ $k=95$ gives $L=2000\cdot95+1999=\boxed{191{,}999}$, which exceeds $2021\cdot95=191{,}995$.`
     },
     "p-hmmt21c": {
       kind: "practice",
@@ -586,7 +586,7 @@ __The answer.__ $p_N\le\frac{27}{100}$, with equality exactly when $10\mid N$. S
 $$\begin{array}{c|cccccccc}r&0&1&2&3&4&5&6&7\\\hline t_r&0&9&18&19&28&37&38&47\end{array}$$
 For example $37=19+18$ beats $9\cdot5=45$, and $47=19+19+9$.
 
-__The missing scores.__ By the least representatives (N3.6.5), in class $r$ the missing scores are $t_r-8,t_r-16,\dots$ down to $r$. The largest are $47-8=39$, then $47-16=31$ in the same class, then $38-8=30$ and $37-8=29$. So the two greatest are $39$ and $31$, and their product is $\boxed{1209}$.
+__The missing scores.__ By the least representatives (N3.6.5), in class $r$ the missing scores are $t_r-8,t_r-16,\dots$ down to $r$. The largest are $47-8=39$, then $47-16=31$ in the same class, then $38-8=30$ and $37-8=29$. So the two greatest are $39$ and $31$, and their product is $\boxed{1{,}209}$.
 
 The second largest comes from the same class as the largest. Taking the top entry of each class would give $30$, which is wrong.`
     },
@@ -628,7 +628,7 @@ __A size bound.__ $n=2$ needs $\frac1a+\frac1b=1$ with $a\ne b$, impossible. For
 $$\frac12+\frac15+\frac18+\frac1{11}+\frac1{14}<0.99<1.$$
 
 __A witness for $n=8$.__
-$$\frac12+\frac15+\frac18+\frac1{11}+\frac1{20}+\frac1{41}+\frac1{110}+\frac1{1640}=1,$$
+$$\frac12+\frac15+\frac18+\frac1{11}+\frac1{20}+\frac1{41}+\frac1{110}+\frac1{1{,}640}=1,$$
 and every denominator is $\equiv2\pmod3$. The minimum is $\boxed{8}$. The congruence alone would allow $5$; the size bound removes it.`
     },
     "e-hmmt23": {
@@ -676,9 +676,9 @@ __Inside block $i$.__ On the falling half, $u$ steps before the end of the block
 $$D(n)=\frac{(J^2-1)(J-300)}3-\frac{u(u-199)}2.$$
 On the rising half ($n=i^2+s$ with $0\le s\le i$), $D(n)=D\left(i^2-1\right)+(s+1)\left(\frac s2-100\right)$.
 
-__The first zero.__ In block $i=299$ ($J=300$) the falling half gives $D=-\frac{u(u-199)}2$, which is negative for $199<u\le298$ and zero at $u=199$, that is, $n=89999-199=89800$. The rising half of this block has $D\le-29800+300\cdot49.5<0$.
+__The first zero.__ In block $i=299$ ($J=300$) the falling half gives $D=-\frac{u(u-199)}2$, which is negative for $199<u\le298$ and zero at $u=199$, that is, $n=89{,}999-199=89{,}800$. The rising half of this block has $D\le-29{,}800+300\cdot49.5<0$.
 
-__Nothing earlier.__ For $i\le296$, $S(n)\le\frac{i(i+1)(i+2)}3$ and $n\ge i^2$, so $\frac{S(n)}n\le\frac i3+1+\frac2{3i}<100$. For $i=297$ and $298$, the falling half has $D\le\frac{(J^2-1)(J-300)}3+4950.125<0$, and the rising half has $D\le\frac{(i^2-1)(i-300)}3+(i+1)\left(\frac i2-100\right)<0$. The answer is $\boxed{89800}$.`
+__Nothing earlier.__ For $i\le296$, $S(n)\le\frac{i(i+1)(i+2)}3$ and $n\ge i^2$, so $\frac{S(n)}n\le\frac i3+1+\frac2{3i}<100$. For $i=297$ and $298$, the falling half has $D\le\frac{(J^2-1)(J-300)}3+4{,}950.125<0$, and the rising half has $D\le\frac{(i^2-1)(i-300)}3+(i+1)\left(\frac i2-100\right)<0$. The answer is $\boxed{89{,}800}$.`
     },
     "p-amc26": {
       kind: "practice",
@@ -718,7 +718,7 @@ __The areas.__ In the square $[0,4]^2$, the area with $x+y\ge k$ is $16-\frac{k^
 - $f(4,3,5,13)$: $Y=\left\lfloor\frac{51}5\right\rfloor=10$, so it is $130-f(5,5,4,10)$.
 - $f(5,5,4,10)=\binom{10}2+10+f(1,1,4,10)=55+10=65$, since the floors of $\frac{x+1}4$ for $x=0,\dots,9$ add to $10$.
 
-Back up: $f(4,3,5,13)=65$, $f(9,13,5,13)=169$, $f(5,0,9,26)=169$, $f(14,18,9,26)=546$, and the sum is $1066-546=\boxed{520}$.`
+Back up: $f(4,3,5,13)=65$, $f(9,13,5,13)=169$, $f(5,0,9,26)=169$, $f(14,18,9,26)=546$, and the sum is $1{,}066-546=\boxed{520}$.`
     },
     "r-near": {
       kind: "practice",
@@ -806,7 +806,7 @@ __The sum.__ Over $n=20,\dots,100$: $\sum\left\lfloor\frac n3\right\rfloor=1593$
 
 __The closure.__ Adding $8$ to the gap $(u,y)$ gives $(u-1,y)$, a gap or (when $u=1$) a sum; adding $9$ gives $(u,y+1)$, a gap when $y<7$ and a sum when $y=7$. So $S$ is decided by a set $G$ of gaps that is closed under lowering $u$ and raising $y$ within the triangle, and every such $G$ gives a supported set.
 
-__Catalan.__ Such a $G$ is cut off from the rest of the triangle by a staircase: in each row $y$ it contains the cells $u\le h_y$, and closure forces $h_y\le h_{y+1}$ with $0\le h_y\le y$. These staircases are the lattice paths that stay on one side of the diagonal of an $8\times8$ grid, counted by the Catalan number (C2.7.3) $C_8=\frac1{9}\binom{16}8=\boxed{1430}$.`
+__Catalan.__ Such a $G$ is cut off from the rest of the triangle by a staircase: in each row $y$ it contains the cells $u\le h_y$, and closure forces $h_y\le h_{y+1}$ with $0\le h_y\le y$. These staircases are the lattice paths that stay on one side of the diagonal of an $8\times8$ grid, counted by the Catalan number (C2.7.3) $C_8=\frac1{9}\binom{16}8=\boxed{1{,}430}$.`
     },
     "h-aime15": {
       kind: "practice",

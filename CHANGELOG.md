@@ -1,11 +1,13 @@
 # Changelog
 
+**Number Theory III gets the same style as the other books (Claude, 2026-12-25; owner's request).** About 390 commas in large numbers, by the rule in CONVENTIONS §2, the dash in AM–GM (N3.6, twice), and a straight apostrophe in the title of N3.5.1. The book had no contractions, em dashes or British spellings. N3.8, the chapter on digits and bases, keeps its numbers bare. The math is unchanged.
+
 **No more em dashes in card descriptions (Claude, 2026-12-25; owner's request).** The last 60 old descriptions that had them use commas, colons or a new sentence instead. The dash that sets off a note in a write-up's Key forms list is house style and stays.
 
 **Commas in large numbers (Claude, 2026-12-25; owner's request).** About 2,100 numbers in the textbooks and on the cards now have a comma, as in $1{,}274$, and the thin spaces are gone.
 
 - *Without a comma, on purpose:* years, exponents and subscripts, lists of numbers, digit strings, numbers in problems about digits or bases, and numbers that a contest statement prints without one. The rule is in CONVENTIONS §2.
-- *Not touched:* Number Theory III, contest statements, and the explanations of contest problems outside the books.
+- *Not touched:* contest statements, and the explanations of contest problems outside the books.
 - Typed answers were already accepted with or without commas.
 
 **One style for spelling, dashes and apostrophes (Claude, 2026-12-25; owner's request).**
@@ -14,7 +16,7 @@
 - *Books:* 11 contractions written out, "any more" replaced in nine sentences, and the last British spellings gone.
 - *Cards:* the British spellings that old cards still had are American now, in the write-ups, examples, practice problems and figure captions. The rule that said to leave them is replaced (CONTRIBUTING, CONVENTIONS).
 - *AM–GM* and its relatives have the dash everywhere in the cards and books.
-- *Left alone:* Number Theory III, contest statements, published titles, and search keywords.
+- *Left alone:* contest statements, published titles, and search keywords.
 
 **Browser checks for what had none, and two repairs to the last change (Claude, 2026-12-25; owner's request).**
 

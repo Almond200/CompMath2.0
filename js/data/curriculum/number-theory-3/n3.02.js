@@ -412,10 +412,10 @@ The answer is $\boxed{295}$.`
     "p-period": {
       kind: "practice",
       answer: "1376",
-      problem: String.raw`Find the onset and the period of $18^n$ modulo $1400$, and then find $18^{1000}\bmod1400$.`,
-      solution: String.raw`$1400=2^3\cdot5^2\cdot7$ and $18=2\cdot3^2$, so $m_0=8$ with $s=3$, and $m_1=175$. Modulo $25$, $18^2=324\equiv-1$, so the order is $4$. Modulo $7$, $18\equiv4$ and $4^3=64\equiv1$, so the order is $3$. Hence $t=\operatorname{lcm}(4,3)=12$. As $1000\ge3$ and $1000\equiv4\pmod{12}$,
-$$18^{1000}\equiv18^4=104976\equiv\boxed{1376}.$$
-Check: $1376\equiv0\pmod8$, $\equiv1\pmod{25}$ and $\equiv4\pmod7$.`
+      problem: String.raw`Find the onset and the period of $18^n$ modulo $1{,}400$, and then find $18^{1000}\bmod1{,}400$.`,
+      solution: String.raw`$1{,}400=2^3\cdot5^2\cdot7$ and $18=2\cdot3^2$, so $m_0=8$ with $s=3$, and $m_1=175$. Modulo $25$, $18^2=324\equiv-1$, so the order is $4$. Modulo $7$, $18\equiv4$ and $4^3=64\equiv1$, so the order is $3$. Hence $t=\operatorname{lcm}(4,3)=12$. As $1{,}000\ge3$ and $1{,}000\equiv4\pmod{12}$,
+$$18^{1000}\equiv18^4=104{,}976\equiv\boxed{1{,}376}.$$
+Check: $1{,}376\equiv0\pmod8$, $\equiv1\pmod{25}$ and $\equiv4\pmod7$.`
     },
     "p-amc26": {
       kind: "practice",
@@ -517,7 +517,7 @@ The sum is $\boxed{2}$ modulo $2020$. (Separately the first and fifth terms are 
       kind: "checkpoint",
       answer: "43",
       q: String.raw`Find $7^{7^7}\bmod100$.`,
-      solution: String.raw`$7$ is a unit modulo $100$ with $7^2=49$ and $7^4=2401\equiv1$, so the order is $4$ and the onset $0$. The exponent $7^7\equiv(-1)^7\equiv3\pmod4$, so $7^{7^7}\equiv7^3=343\equiv\boxed{43}$.`
+      solution: String.raw`$7$ is a unit modulo $100$ with $7^2=49$ and $7^4=2{,}401\equiv1$, so the order is $4$ and the onset $0$. The exponent $7^7\equiv(-1)^7\equiv3\pmod4$, so $7^{7^7}\equiv7^3=343\equiv\boxed{43}$.`
     },
     "p-pumac12": {
       kind: "practice",
@@ -540,8 +540,8 @@ All three values occur, and their sum is $25+7+43=\boxed{75}$.`
     "p-tower3": {
       kind: "practice",
       answer: "387",
-      problem: String.raw`Find $3^{3^{3^3}}\bmod1000$.`,
-      solution: String.raw`$3$ is a unit modulo $1000$ of order $100$ ({{ref:e-exact}}), so we need $3^{27}$ modulo $100$. Modulo $100$ the order of $3$ is $20$, and $27\equiv7\pmod{20}$, so $3^{27}\equiv3^7=2187\equiv87$. Then
+      problem: String.raw`Find $3^{3^{3^3}}\bmod1{,}000$.`,
+      solution: String.raw`$3$ is a unit modulo $1{,}000$ of order $100$ ({{ref:e-exact}}), so we need $3^{27}$ modulo $100$. Modulo $100$ the order of $3$ is $20$, and $27\equiv7\pmod{20}$, so $3^{27}\equiv3^7=2{,}187\equiv87$. Then
 $$\begin{aligned}3^{87}&=3^{80}\cdot3^7,\\3^{80}&\equiv801^2\equiv601,\\3^{87}&\equiv601\cdot187\equiv387,\end{aligned}$$
 using $3^{40}\equiv801$ and $3^7\equiv187$. The answer is $\boxed{387}$.`
     },
@@ -603,11 +603,11 @@ $$\sum_{i=0}^{2015}\left\lfloor\frac{2^i}{25}\right\rfloor=\frac{2^{2016}-1-R}{2
 To know this modulo $100$ we need the numerator modulo $2500$.
 
 __The remainders.__ The order of $2$ modulo $25$ is $20=\varphi(25)$, so every block of $20$ consecutive $r_i$ is the list of all $20$ units modulo $25$, which pair as $u,25-u$ and sum to $250$. With $2016=100\cdot20+16$ and $r_0,\dots,r_{15}$ equal to $1,2,4,8,16,7,14,3,6,12,24,23,21,17,9,18$, summing to $185$,
-$$R=100\cdot250+185=25185.$$
+$$R=100\cdot250+185=25{,}185.$$
 
-__The power.__ Modulo $625$ the order of $2$ is $500$, and $2016\equiv16\pmod{500}$, so $2^{2016}\equiv2^{16}=65536\equiv536\pmod{625}$. It is also $0$ modulo $4$, and $536$ is divisible by $4$, so $2^{2016}\equiv536\pmod{2500}$.
+__The power.__ Modulo $625$ the order of $2$ is $500$, and $2016\equiv16\pmod{500}$, so $2^{2016}\equiv2^{16}=65{,}536\equiv536\pmod{625}$. It is also $0$ modulo $4$, and $536$ is divisible by $4$, so $2^{2016}\equiv536\pmod{2500}$.
 
-__Combine.__ The numerator is $\equiv536-1-25185\equiv350\pmod{2500}$, so the sum is $\equiv350/25=\boxed{14}\pmod{100}$.`
+__Combine.__ The numerator is $\equiv536-1-25{,}185\equiv350\pmod{2500}$, so the sum is $\equiv350/25=\boxed{14}\pmod{100}$.`
     },
     "p-amc16": {
       kind: "practice",
@@ -633,7 +633,7 @@ __The periods.__ $u\in\{1,3,7,21\}$ gives $\operatorname{ord}_u(2)=1,2,3,6$. Mod
     "p-stride": {
       kind: "practice",
       answer: "10",
-      problem: String.raw`The order of $7$ modulo $1000$ is $20$. How many different residues modulo $1000$ occur among $7^5,7^{11},7^{17},\dots$, the powers $7^{5+6j}$ with $j\ge0$?`,
+      problem: String.raw`The order of $7$ modulo $1{,}000$ is $20$. How many different residues modulo $1{,}000$ occur among $7^5,7^{11},7^{17},\dots$, the powers $7^{5+6j}$ with $j\ge0$?`,
       solution: String.raw`$7$ is a unit, so the onset is $0$ and the period is $20$. Sampling with $d=6$ gives period $20/\gcd(20,6)=10$ and onset $0$, by {{ref:decimate}}, and for powers this period is exact. A purely periodic record with least period $10$ takes $10$ different values, since $7^{5+6j}\equiv7^{5+6j'}$ needs $20\mid6(j-j')$, that is $10\mid j-j'$. The answer is $\boxed{10}$.`
     },
     "p-decimal": {
@@ -703,7 +703,7 @@ __Total.__ $40+28+30+15=\boxed{113}$.`
       kind: "practice",
       answer: "3",
       problem: String.raw`How many different residues modulo $37$ have the form $x^{12}$ with $x$ a unit?`,
-      solution: String.raw`$n=36$ and $\gcd(36,12)=12$, so the image has $36/12=\boxed{3}$ elements. They are the cube roots of $1$: $1$, $10$ and $26$, as $10^3=1000=27\cdot37+1$ and $26\equiv10^2$.`
+      solution: String.raw`$n=36$ and $\gcd(36,12)=12$, so the image has $36/12=\boxed{3}$ elements. They are the cube roots of $1$: $1$, $10$ and $26$, as $10^3=1{,}000=27\cdot37+1$ and $26\equiv10^2$.`
     },
     "e-prod": {
       kind: "example",
@@ -726,7 +726,7 @@ __By the roots of $x^2\equiv1$.__ There are $2\cdot2\cdot2=8$ roots: $1,11,19,29
       answer: "B",
       q: String.raw`Which statement is true?`,
       choices: [String.raw`$8!\equiv-1\pmod9$, because the product of the units modulo $9$ is $-1$.`, String.raw`$8!\equiv0\pmod9$.`, String.raw`$(m-1)!\equiv0\pmod m$ for every composite $m$, including $m=4$.`, String.raw`The product of the units modulo $16$ is $-1$, because $16$ is a prime power.`],
-      solution: String.raw`$8!$ contains the nonunits $3$ and $6$, and $3\cdot6=18$ is divisible by $9$, so $8!\equiv0$ and (B) is true. (A) is the tempting mistake: it treats $8!$ as the product of the units. The units alone, $1,2,4,5,7,8$, do multiply to $2240\equiv-1$, but $8!$ also contains $3$ and $6$. In (C), $3!=6\equiv2\pmod4$: $m=4$ is the one exception. In (D), $x^2\equiv1$ has four roots modulo $16$, and the product of the units is $1$; only $4$, $p^e$ and $2p^e$ with $p$ odd give $-1$.`
+      solution: String.raw`$8!$ contains the nonunits $3$ and $6$, and $3\cdot6=18$ is divisible by $9$, so $8!\equiv0$ and (B) is true. (A) is the tempting mistake: it treats $8!$ as the product of the units. The units alone, $1,2,4,5,7,8$, do multiply to $2{,}240\equiv-1$, but $8!$ also contains $3$ and $6$. In (C), $3!=6\equiv2\pmod4$: $m=4$ is the one exception. In (D), $x^2\equiv1$ has four roots modulo $16$, and the product of the units is $1$; only $4$, $p^e$ and $2p^e$ with $p$ odd give $-1$.`
     },
     "e-hmmt16": {
       kind: "example",
@@ -765,7 +765,7 @@ as $6\cdot12=72\equiv1$. Hence $m\equiv\boxed{12}$.`
     "p-prod2": {
       kind: "practice",
       answer: "1",
-      problem: String.raw`Find the product $1\cdot3\cdot5\cdots1023$ of all odd numbers below $1024$, modulo $1024$.`,
+      problem: String.raw`Find the product $1\cdot3\cdot5\cdots1{,}023$ of all odd numbers below $1{,}024$, modulo $1{,}024$.`,
       solution: String.raw`These are the units modulo $2^{10}$. There are four roots of $x^2\equiv1$: $\pm1$ and $\pm1+512$. Their product is $1\cdot(-1)\cdot(512^2-1)\equiv1$, since $512^2=2^{18}$. So the product of all the units is $\boxed{1}$.`
     },
     "p-hmmt18": {
@@ -823,13 +823,13 @@ $$\begin{aligned}k=2:&\quad(p-1)\mid28,\\k=3:&\quad(p-1)\mid32,\\k=4:&\quad(p-1)
 
 __The candidates.__ For $k=2$: $p=29$ gives $q=73$. For $k=3$: $p=17$ gives $q=29$. For $k=4$: $p=13$ gives $q=17$, while $p=7,19,37$ give $q=\frac{38}4,\frac{98}4$ or $q=47$ with $36\nmid234$. The other divisors give no prime $q>p$.
 
-__Check.__ For $(13,17)$, $(17,29)$ and $(29,73)$, $5N-1$ is $1104$, $2464$ and $10584$. Each is divisible by $4$ and by its $p-1$ and $q-1$: $12$ and $16$, $16$ and $28$, $28$ and $72$. The sum of the $p$ is $13+17+29=\boxed{59}$.`
+__Check.__ For $(13,17)$, $(17,29)$ and $(29,73)$, $5N-1$ is $1{,}104$, $2{,}464$ and $10{,}584$. Each is divisible by $4$ and by its $p-1$ and $q-1$: $12$ and $16$, $16$ and $28$, $28$ and $72$. The sum of the $p$ is $13+17+29=\boxed{59}$.`
     },
     "p-lambda": {
       kind: "practice",
       answer: "160",
-      problem: String.raw`How many units modulo $1000$ have order exactly $\lambda(1000)=100$?`,
-      solution: String.raw`The order modulo $1000$ is the lcm of the orders modulo $8$ and modulo $125$. Modulo $8$ every unit has order $1$ or $2$. So the lcm is $100$ exactly when the order modulo $125$ is $100$; an order $50$ or $25$ would give at most $50$. Modulo $125$ there is a generator, and $\varphi(100)=40$ units of order $100$. With any of the $4$ units modulo $8$, that gives $4\cdot40=\boxed{160}$.`
+      problem: String.raw`How many units modulo $1{,}000$ have order exactly $\lambda(1{,}000)=100$?`,
+      solution: String.raw`The order modulo $1{,}000$ is the lcm of the orders modulo $8$ and modulo $125$. Modulo $8$ every unit has order $1$ or $2$. So the lcm is $100$ exactly when the order modulo $125$ is $100$; an order $50$ or $25$ would give at most $50$. Modulo $125$ there is a generator, and $\varphi(100)=40$ units of order $100$. With any of the $4$ units modulo $8$, that gives $4\cdot40=\boxed{160}$.`
     },
     "p-aime17": {
       kind: "practice",
@@ -871,8 +871,8 @@ __Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence
     "r-tower": {
       kind: "practice",
       answer: "343",
-      problem: String.raw`Find $7^{7^{7^7}}\bmod1000$.`,
-      solution: String.raw`$7$ has order $20$ modulo $1000$: $7^4=2401\equiv401$, $7^{10}\equiv249$ and $7^{20}\equiv1$, and {{ref:exact}} applies. So we need $7^{7^7}$ modulo $20$. Modulo $20$, $7^2=49\equiv9$ and $7^4\equiv81\equiv1$, so the order is $4$, and $7^7\equiv(-1)^7\equiv3\pmod4$. Hence $7^{7^7}\equiv7^3=343\equiv3\pmod{20}$, and $7^{7^{7^7}}\equiv7^3=\boxed{343}\pmod{1000}$.`
+      problem: String.raw`Find $7^{7^{7^7}}\bmod1{,}000$.`,
+      solution: String.raw`$7$ has order $20$ modulo $1{,}000$: $7^4=2{,}401\equiv401$, $7^{10}\equiv249$ and $7^{20}\equiv1$, and {{ref:exact}} applies. So we need $7^{7^7}$ modulo $20$. Modulo $20$, $7^2=49\equiv9$ and $7^4\equiv81\equiv1$, so the order is $4$, and $7^7\equiv(-1)^7\equiv3\pmod4$. Hence $7^{7^7}\equiv7^3=343\equiv3\pmod{20}$, and $7^{7^{7^7}}\equiv7^3=\boxed{343}\pmod{1{,}000}$.`
     },
     "r-prod": {
       kind: "practice",
@@ -889,8 +889,8 @@ __Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence
     "r-lambda": {
       kind: "practice",
       answer: "180",
-      problem: String.raw`Find the least $L\ge1$ such that $a^{n+L}\equiv a^n\pmod{2700}$ for every integer $a$ and every $n\ge3$.`,
-      solution: String.raw`For units, $n$ can be canceled, so $L$ must be a multiple of every order: $\lambda(2700)\mid L$. Conversely, for every $a$ the onset is at most $3$ (the largest exponent in $2700=2^2\cdot3^3\cdot5^2$), and the period divides $\lambda(2700)$. So $L=\lambda(2700)=\operatorname{lcm}(2,18,20)=\boxed{180}$.`
+      problem: String.raw`Find the least $L\ge1$ such that $a^{n+L}\equiv a^n\pmod{2{,}700}$ for every integer $a$ and every $n\ge3$.`,
+      solution: String.raw`For units, $n$ can be canceled, so $L$ must be a multiple of every order: $\lambda(2{,}700)\mid L$. Conversely, for every $a$ the onset is at most $3$ (the largest exponent in $2{,}700=2^2\cdot3^3\cdot5^2$), and the period divides $\lambda(2{,}700)$. So $L=\lambda(2{,}700)=\operatorname{lcm}(2,18,20)=\boxed{180}$.`
     },
     "h-aime23": {
       kind: "practice",
@@ -914,7 +914,7 @@ __Count.__ $j=1,\dots,250$ and $250=3\cdot83+1$, so the number of $j\not\equiv0\
 
 __Doubling.__ $F_{2n}=F_n\left(2F_{n+1}-F_n\right)$ and $F_{2n+1}=F_n^2+F_{n+1}^2$. Starting from $(F_1,F_2)=(1,1)$, the pairs $\left(F_{2^k},F_{2^k+1}\right)$ modulo $127$ are
 $$\begin{array}{c|cccccccc}2^k&1&2&4&8&16&32&64&128\\\hline F&1&1&3&21&98&5&80&0\\F_{+1}&1&2&5&34&73&74&40&126\end{array}$$
-For example $F_{16}=21\cdot47=987\equiv98$ and $F_{17}=21^2+34^2=1597\equiv73$.
+For example $F_{16}=21\cdot47=987\equiv98$ and $F_{17}=21^2+34^2=1{,}597\equiv73$.
 
 __Conclude.__ $F_{128}\equiv0$ and $F_{129}\equiv-1$, so $F_{127}\equiv-1$ and $Q^{128}\equiv-I$. Then $Q^{256}\equiv I$, so the order divides $256$, and it does not divide $128$. The only such divisor is $\boxed{256}$.`
     },
@@ -926,10 +926,10 @@ __Conclude.__ $F_{128}\equiv0$ and $F_{129}\equiv-1$, so $F_{127}\equiv-1$ and $
       solution: String.raw`__Exponents.__ $167$ is prime and $166=2\cdot83$. Let $g$ be a generator and $a_i=g^{x_i}$. Since $2\le a_i\le166$, $x_i\not\equiv0\pmod{166}$. The conditions are
 $$b_ix_i\equiv2x_{i+1}\pmod{166},\quad x_8=x_1.$$
 
-__Modulo $83$.__ If some $x_i\equiv0\pmod{83}$, then $x_{i+1}\equiv0$ (as $2$ is a unit), and so all are. Then every $x_i\equiv83$ is odd, and modulo $2$ the condition $b_ix_i\equiv0$ makes every $b_i$ even. That gives $\prod b_i\ge2^7$ and $\sum b_i\ge14$, a value at least $1792$. Otherwise every $x_i$ is a unit modulo $83$, and multiplying the seven conditions around the cycle gives
+__Modulo $83$.__ If some $x_i\equiv0\pmod{83}$, then $x_{i+1}\equiv0$ (as $2$ is a unit), and so all are. Then every $x_i\equiv83$ is odd, and modulo $2$ the condition $b_ix_i\equiv0$ makes every $b_i$ even. That gives $\prod b_i\ge2^7$ and $\sum b_i\ge14$, a value at least $1{,}792$. Otherwise every $x_i$ is a unit modulo $83$, and multiplying the seven conditions around the cycle gives
 $$b_1\cdots b_7\equiv2^7=128\equiv45\pmod{83}.$$
 
-__Minimize.__ So $P=\prod b_i$ is $45$, $128$, $211,\dots$ For $P\ge211$ the value is at least $211\cdot7>675$. For $P=128$ the sum is at least $7\cdot2=14$, as $128=2^7$ with seven factors, so the value is at least $1792$. For $P=45$, the factorizations into seven factors are, up to order, $45\cdot1^6$, $15\cdot3\cdot1^5$, $9\cdot5\cdot1^5$ and $5\cdot3\cdot3\cdot1^4$, with sums $51$, $23$, $19$ and $15$. The least value is $45\cdot15=675$.
+__Minimize.__ So $P=\prod b_i$ is $45$, $128$, $211,\dots$ For $P\ge211$ the value is at least $211\cdot7>675$. For $P=128$ the sum is at least $7\cdot2=14$, as $128=2^7$ with seven factors, so the value is at least $1{,}792$. For $P=45$, the factorizations into seven factors are, up to order, $45\cdot1^6$, $15\cdot3\cdot1^5$, $9\cdot5\cdot1^5$ and $5\cdot3\cdot3\cdot1^4$, with sums $51$, $23$, $19$ and $15$. The least value is $45\cdot15=675$.
 
 __It occurs.__ Take $b=(1,1,1,1,3,3,5)$, all $x_i$ even, and choose $x_1\not\equiv0\pmod{83}$ and $x_{i+1}\equiv b_ix_i\cdot2^{-1}\pmod{83}$. Going around returns to $x_1$, because $45\cdot2^{-7}\equiv1\pmod{83}$. The conditions hold modulo $2$ and modulo $83$. The answer is $\boxed{675}$.`
     },
@@ -984,7 +984,7 @@ __Assemble.__ $n\equiv2^{97}\pmod{125}$, and $2^{97}=2^{100}/8\equiv8^{-1}\equiv
 __One unit.__ Let $x=\varepsilon5^k$ with $\varepsilon=\pm1$. Then $x^n\equiv161$ means $\varepsilon^n=1$ and $kn\equiv8u\pmod{64}$. Let $v=v_2(k)$. If $v\ge4$ (including $k=0$), $v_2(kn)\ge4$, impossible. If $v\le3$, the solutions are $n\equiv2^{3-v}w\pmod{2^{6-v}}$, where $w\equiv u\left(k/2^v\right)^{-1}\pmod8$ is odd. The least is $n_0=2^{3-v}w$ with $w\in\{1,3,5,7\}$. For $\varepsilon=-1$ we also need $n$ even: for $v\le2$ $n_0$ is even, and for $v=3$ every solution is odd, so $\phi=0$.
 
 __Sum.__ For a fixed $v\le3$ there are $2^{5-v}$ residues $k$ with $v_2(k)=v$, and as $k/2^v$ runs over the odd residues modulo $2^{6-v}$, each $w$ occurs $2^{3-v}$ times. So the $n_0$ for these $k$ sum to $2^{3-v}\cdot2^{3-v}(1+3+5+7)=16\cdot4^{3-v}$: that is $1024,256,64,16$ for $v=0,1,2,3$. Both signs count for $v\le2$ and only $+$ for $v=3$:
-$$2(1024+256+64)+16=\boxed{2704}.$$`
+$$2(1{,}024+256+64)+16=\boxed{2{,}704}.$$`
     }
   },
   review: { title: "Review Problems", items: ["r-onset", "r-power", "r-prod", "r-umd10", "r-tower", "r-hmmt04"] },

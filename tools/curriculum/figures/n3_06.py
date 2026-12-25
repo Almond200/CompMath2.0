@@ -25,7 +25,7 @@ pick = [p for p in sols if p[0] % 5 == 3]
 assert pick == [(28, 67), (88, 32)]
 assert not [p for p in sols if p[0] % 5 == 3 and p[1] % 5 == 3]
 f = Fig("band", "The line 7x + 12y = 1000 in the first quadrant, from about (0, 83) to about (143, 0), with twelve dots on it at the positive integer solutions, from (4, 81) down to (136, 4). Moving along the line from one dot to the next adds 12 to x and subtracts 7 from y. Two dots, (28, 67) and (88, 32), are ringed: the solutions with x congruent to 3 modulo 5",
-        "The positive solutions of $7x+12y=1000$ are $(4+12t,\\,81-7t)$ for $0\\le t\\le11$. The ringed ones, $t=2$ and $t=7$, have $x\\equiv3\\pmod5$.",
+        "The positive solutions of $7x+12y=1{,}000$ are $(4+12t,\\,81-7t)$ for $0\\le t\\le11$. The ringed ones, $t=2$ and $t=7$, have $x\\equiv3\\pmod5$.",
         (-8, 150, -8, 92), width=460)
 f.arrow((0, 0), (150, 0)); f.arrow((0, 0), (0, 92))
 f.seg((0, 1000 / 12), (1000 / 7, 0), "aux")
