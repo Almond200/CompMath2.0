@@ -1,5 +1,7 @@
 # Changelog
 
+**No more em dashes in card descriptions (Claude, 2026-12-25; owner's request).** The last 60 old descriptions that had them use commas, colons or a new sentence instead. The dash that sets off a note in a write-up's Key forms list is house style and stays.
+
 **Commas in large numbers (Claude, 2026-12-25; owner's request).** About 2,100 numbers in the textbooks and on the cards now have a comma, as in $1{,}274$, and the thin spaces are gone.
 
 - *Without a comma, on purpose:* years, exponents and subscripts, lists of numbers, digit strings, numbers in problems about digits or bases, and numbers that a contest statement prints without one. The rule is in CONVENTIONS §2.
