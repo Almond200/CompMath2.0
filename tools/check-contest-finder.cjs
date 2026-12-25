@@ -13,6 +13,9 @@ const base=process.env.COMPMATH_URL||'http://localhost:8765';
   assert.deepEqual(await opts('hmmt geometry 2025'),['2025 HMMT February Geometry']);
   assert.deepEqual(await opts('hmmt feb geom 2025'),['2025 HMMT February Geometry']);
   assert.deepEqual(await opts('amc10a 2023'),['2023 AMC 10A']);
+  for(const [q,want] of [['mmaths 202',/^202\d MMATHS/],['mmaths 20',/^20\d\d MMATHS/],['hmmt feb geom 202',/^202\d HMMT February Geometry$/],['amc10a 202',/^202\d (Fall |Spring )?AMC 10A$/],['amc 1',/^AMC 1[02]/],['202',/^202\d /]]){
+    const got=await opts(q);assert.ok(got.length>1&&got.every(x=>want.test(x)),q+' (a number still being typed): '+got);
+  }
   assert.ok((await opts('2019')).length>20,'a year alone lists that year\'s papers');
   const h=await opts('hmmt');assert.ok(h.includes('HMMT February Geometry')&&h.includes('HMMT November General'),'a contest is offered round by round: '+h);
   assert.deepEqual(await opts('pumac nt'),['PUMaC Division A Number Theory','PUMaC Division B Number Theory']);

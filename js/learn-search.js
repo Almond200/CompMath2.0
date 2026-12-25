@@ -362,11 +362,13 @@ window.AppLearnSearch = function (app) {
     const { aka = [], statements } = contest(family);
     return [...new Set(contestSearchWords([family, "math", statements?.credit || "", ...aka].join(" ")))];
   }
-  function contestWordScorer(tokens) {
+  // `partial` also lets a number stand for the start of a longer one: "amc 1" for the AMC 10, "202" for 2022.
+  function contestWordScorer(tokens, partial = false) {
     // Memoize by candidate word for this keystroke. Hundreds of papers reuse the same names.
     const cache = new Map();
     function cost(token, word) {
       if (word === token) return 0;
+      if (partial && /^\d+$/.test(token) && /^\d+$/.test(word)) return word.startsWith(token) ? 1 : Infinity;
       if (/\d/.test(token + word) || /^[abi]+$/.test(token)) return Infinity;
       if (word.startsWith(token)) return 1;
       if (token.length < 3 || word.length < 3) return Infinity;

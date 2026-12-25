@@ -574,7 +574,18 @@ window.AppContestPages = function (app) {
   }
   // Index paper titles once. A search without a year offers the latest sitting of each round.
   let contestFinderIndex;
+  // A number still being typed counts as the start of a longer one, but only when nothing matches it as it stands:
+  // first in a contest's name ("amc 1"), then as a year ("mmaths 202"). The main search reads only three digits so.
+  const PARTIAL_YEAR = /^(?:19|20)\d$/;
   function contestMatches(query, globalSearch = false) {
+    const exact = contestMatchesFor(query, globalSearch, "");
+    if (exact.length) return exact;
+    const tokens = contestSearchWords(query), last = tokens[tokens.length - 1] || "";
+    if (!tokens.some(w => PARTIAL_YEAR.test(w)) && (globalSearch || !/^(?:1|2|19|20)$/.test(last))) return [];
+    const named = globalSearch ? [] : contestMatchesFor(query, false, "name");
+    return named.length ? named : contestMatchesFor(query, globalSearch, "year");
+  }
+  function contestMatchesFor(query, globalSearch, partial) {
     if (!app.FAMILIES.length) return [];
     if (!contestFinderIndex) {
       contestFinderIndex = [];
@@ -596,18 +607,19 @@ window.AppContestPages = function (app) {
       }
     }
     const tokens = contestSearchWords(query);
-    const yearTokens = tokens.filter(w => /^\d{4}$/.test(w));
+    const yearTokens = tokens.filter((w, i) => /^\d{4}$/.test(w)
+      || partial === "year" && (PARTIAL_YEAR.test(w) || i === tokens.length - 1 && /^(?:1|2|19|20)$/.test(w)));
     const words = tokens.filter(w => !yearTokens.includes(w));
     const descriptor = /\b(?:contests?|competitions?|tournaments?)\b/i.test(query);
     if (!tokens.length && !descriptor) return [];
     const identify = words.filter(w => !/^(math|high|school|university|state|junior|senior|individual|team|number|theory|algebra|geometry|division|[abi]|\d+)$/.test(w));
     if (globalSearch && !descriptor && !identify.length) return [];
-    const score = contestWordScorer(words);
+    const score = contestWordScorer(words, partial === "name");
     const identities = identify.map(w => contestWordScorer([w]));
     const version = words.some(w => /^(a|b|i|ii|fall|spring|ahsme|ajhsme)$/.test(w));
     const out = [];
     for (const p of contestFinderIndex) {
-      if (yearTokens.length ? !yearTokens.includes(String(p.year)) : !p.latest) continue;
+      if (yearTokens.length ? !yearTokens.some(y => String(p.year).startsWith(y)) : !p.latest) continue;
       if (!yearTokens.length && /^(AMC |AIME$)/.test(p.fam) && !version
           && !p.latestYear) continue;
       if (globalSearch && !descriptor && !identities.some(matches => Number.isFinite(matches(p.aliases)))) continue;
