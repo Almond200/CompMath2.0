@@ -608,7 +608,7 @@ window.AppContestPages = function (app) {
             <summary><span class="ct-group-name">${escapeAttr(g.label)}</span><span class="ct-group-n">${g.items.length} contest${g.items.length === 1 ? "" : "s"} &middot; ${n.toLocaleString()} problems</span></summary>
             <div class="ct-group-rows">${g.items.map((f, i, a) => `
             <div class="ct-row${i && famSeries(a[i - 1]) === famSeries(f) ? " ct-same" : ""}" data-ct-fam="${escapeAttr(f)}">
-              <a class="ct-name" href="#/problems/${famSlug(f)}/${yearsOf(f)[0]}">${f}<span class="ct-n">${famCount(f).toLocaleString()} problem${famCount(f) === 1 ? "" : "s"}</span></a>
+              <a class="ct-name" href="#/problems/${famSlug(f)}/${yearsOf(f)[0]}"><span class="ct-t">${f}</span><span class="ct-n">${famCount(f).toLocaleString()} problem${famCount(f) === 1 ? "" : "s"}</span></a>
               <div class="ct-years">${ctYearsHtml(f, yearsOf(f))}</div>
             </div>`).join("")}</div></details>`;
     }).join("");

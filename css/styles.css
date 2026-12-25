@@ -80,6 +80,8 @@ html[data-text="larger"] { --tx: 1.3; }
 /* Every link is the app's blue and stays blue after a visit (owner, 2026-11-01): no purple
    visited links. Zero specificity, so a component's own colour still wins. */
 :where(a), :where(a:visited) { color: var(--accent); }
+/* A card's name in running text, on hover (CONVENTIONS, "Links"). */
+:root { --link-hover: color-mix(in srgb, var(--accent) 60%, var(--text)); }
 
 /* Light theme — toggled via data-theme="light" on <html>. Everything is driven
    by these variables, so only the palette changes. */
@@ -160,7 +162,22 @@ body {
   line-height: 1.55;
 }
 
-:where(a:any-link) { text-decoration: none; }
+/* ---------- Links (CONVENTIONS, "Links") ----------
+   A text link underlines on hover and keyboard focus, everywhere, with no rule of its own. A link that is
+   a box (tile, row, button, chip, number) says "text-decoration: none" in its own rule and changes its
+   background or border instead. These rules weigh nothing, so any class overrides them.
+   tools/check-links.cjs hovers one link of every kind on the main pages. */
+:where(a:any-link) { text-decoration: none; text-underline-offset: 3px; }
+:where(a:any-link:is(:hover, :focus-visible)) { text-decoration: underline; }
+/* A button that looks like a link behaves like one. */
+:is(.toc-tool, .pt-act, .strategy-reset, .bk-reset, .practice-answer-clear, .review-mistake-clear, .adv-link,
+  .ge-link, .ge-inline, .cp-hint-btn, .letter-jump button):is(:hover, :focus-visible):not(:disabled) { text-decoration: underline; text-underline-offset: 3px; }
+/* A link that also holds a number, a count or a note underlines only its name. */
+:is(.lb-title, .bk-toc-t, .ct-t, .hm-ref-link b):is(a:hover *, a:focus-visible *) { text-decoration: underline; text-underline-offset: 3px; }
+/* A card's name in running text stays without a line, so a paragraph with several still reads as prose;
+   on hover its color moves toward the text's. A lesson reference such as (L3.4) looks the same (owner, 2026-11-01). */
+.card-link, .lp-ref { color: var(--accent); text-decoration: none; }
+:is(.card-link, .lp-ref):is(:hover, :focus-visible) { color: var(--link-hover); }
 
 /* ---------- Top bar ---------- */
 
@@ -536,18 +553,6 @@ input[type="search"]::-webkit-search-cancel-button {
 
 /* ---------- Card cross-links ---------- */
 
-/* Colour alone marks a cross-link, with no underline, so a paragraph carrying three of
-   them still reads as prose rather than as a menu. */
-.card-link {
-  color: var(--accent);
-  text-decoration: none;
-  cursor: pointer;
-}
-.card-link:hover { color: var(--accent-strong, var(--accent)); }
-/* A lesson reference such as (L3.4) looks like a card link (owner, 2026-11-01). */
-.lp-ref { color: var(--accent); text-decoration: none; }
-.lp-ref:hover { color: var(--accent-strong, var(--accent)); }
-
 .card-link-broken { color: #dc2626; cursor: help; }
 
 /* Square-cornered card with a small arrow pointing at the linked word, the way a wiki
@@ -700,15 +705,13 @@ dialog .card-preview { position: fixed; }
    the delegated sidebar listener hands anything inside #list-nav to listNavClick(). */
 
 #list-nav { display: flex; flex-direction: column; gap: var(--sp-3); padding-right: var(--sp-2); }
-.list-nav-back { display: block; padding: 2px 10px; font-size: var(--fs-sm); color: var(--accent); text-decoration: none; }
-.list-nav-back:hover { text-decoration: underline; }
+.list-nav-back { display: block; padding: 2px 10px; font-size: var(--fs-sm); color: var(--accent); }
 
 /* "Did you mean": the library's best answer when it sits outside the list being searched.
    One suggestion per line under the question, each marked with a turnstile, so two of them
    read as a short list rather than as a row of chips. */
 
-.dym-link { font-size: var(--fs-ui); font-weight: 650; color: var(--accent); text-decoration: none; }
-.dym-link:hover { text-decoration: underline; }
+.dym-link { font-size: var(--fs-ui); font-weight: 650; color: var(--accent); }
 
 /* ---------- Sections inside a study route ----------
    A 141-card route is only usable if it is broken up. The heading is deliberately quieter
@@ -1082,11 +1085,8 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
   display: inline-block;
   font-size: var(--fs-ui);
   color: var(--accent);
-  text-decoration: none;
   margin-bottom: 14px;
 }
-
-.back-link:hover { text-decoration: underline; }
 
 /* Back links stack, one per line, and read as equals — the one-step breadcrumb is a second
    way out, not a louder one. It goes on top: retracing the step you just took is the likelier
@@ -1254,10 +1254,9 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
             border-radius: 6px; transition: background 0.12s; }
 .prob-row:hover, .prob-row:focus-within { background: var(--accent-soft); }
 .prob-row:hover .prob-open, .prob-row:focus-within .prob-open { color: var(--accent); }
-.prob-row .prob-open { font-size: var(--fs-ui); color: var(--text); text-decoration: none; font-weight: 600; }
-.prob-row .prob-open:hover { color: var(--accent); text-decoration: underline; }
-.prob-row .ref-ext-link { margin-left: auto; font-size: var(--fs-xs); color: var(--accent); text-decoration: none; white-space: nowrap; }
-.prob-row .ref-ext-link:hover { text-decoration: underline; }
+.prob-row .prob-open { font-size: var(--fs-ui); color: var(--text); font-weight: 600; }
+.prob-row .prob-open:hover { color: var(--accent); }
+.prob-row .ref-ext-link { margin-left: auto; font-size: var(--fs-xs); color: var(--accent); white-space: nowrap; }
 
 /* Browse page: competition/year navigator */
 /* Column geometry matches the Lists sidebar exactly -- 24px left edge, 214px wide, content
@@ -1761,9 +1760,9 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 }
 .wiki-list a {
   font-size: var(--fs-ui); line-height: 1.5;
-  color: var(--text); text-decoration: none;
+  color: var(--text);
 }
-.wiki-list a:hover { color: var(--accent); text-decoration: underline; }
+.wiki-list a:hover { color: var(--accent); }
 /* Special:NewCards: one card per row, in the order written, with its kind, subject, and group. */
 .newcards-list { columns: auto; margin-bottom: 18px; }
 .newcards-meta { font-size: var(--fs-sm); color: var(--text-dim); margin-left: 6px; }
@@ -2049,10 +2048,9 @@ select.tool-in { cursor: pointer; }
 .adv-apply:disabled { opacity: var(--btn-disabled); cursor: not-allowed; filter: none; }
 .adv-link {
   font: inherit; font-size: var(--fs-sm); color: var(--accent); background: none;
-  border: none; cursor: pointer; padding: 0; text-decoration: none;
+  border: none; cursor: pointer; padding: 0;
 }
 .strategy-reset { margin-top: 6px; padding: 0; border: 0; background: none; font: inherit; color: var(--accent); cursor: pointer; }
-.adv-link:hover { text-decoration: underline; text-underline-offset: 2px; }
 .results-hint { font-size: var(--fs-sm); color: var(--text-faint); margin: -8px 0 14px; }
 
 /* ---------- Tag-picker search + selected chips ---------- */
@@ -2088,7 +2086,7 @@ select.tool-in { cursor: pointer; }
   border-bottom: 1px solid var(--border);
   font-weight: 600;
 }
-.cn-head a { color: var(--text); text-decoration: none; }
+.cn-head a { color: var(--text); }
 .cn-head a:hover { color: var(--btn-hi); }
 
 .cn-sides { display: grid; grid-template-columns: 1fr 1fr; }
@@ -2129,7 +2127,7 @@ select.tool-in { cursor: pointer; }
   border-top: 1px solid var(--border);
   font-size: var(--fs-xs);
 }
-.cn-foot a { color: var(--text-dim); text-decoration: none; }
+.cn-foot a { color: var(--text-dim); }
 .cn-foot a:hover { color: var(--btn-hi); }
 
 @media (max-width: 560px) {
@@ -2182,11 +2180,9 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
   font: inherit; font-size: var(--fs-body); font-weight: 600; min-width: 1.4em; padding: 0 2px; cursor: pointer;
   color: var(--accent); background: none; border: 0; border-radius: 4px; text-align: center; line-height: inherit;
 }
-.letter-jump button:hover { text-decoration: underline; text-underline-offset: 3px; }
 .special-page .wiki-letter { scroll-margin-top: 76px; }
 /* Only the one-line notes link in the accent colour; the card lists stay black like the wiki index. */
-.special-note a, .section-header p a { color: var(--accent); text-decoration: none; }
-.special-note a:hover, .section-header p a:hover { text-decoration: underline; }
+.special-note a, .section-header p a { color: var(--accent); }
 .settings-group { scroll-margin-top: 76px; }
 
 /* ---------- Command suggestions ----------
@@ -2313,8 +2309,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
    How this problem works (the .prob-chain h4 rules) or the practice review's and textbook's (below). */
 .chain-study-h { font-size: calc(14px * var(--tx)); font-weight: 600; color: var(--text); margin: 0 0 var(--sp-2); }
 .chain-study-links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
-.chain-study-link { font-size: inherit; color: var(--accent); text-decoration: none; }
-.chain-study-link:hover { color: var(--accent-strong, var(--accent)); }
+.chain-study-link { font-size: inherit; color: var(--accent); }
 .chain-study-l { margin-left: 6px; font-size: 0.86em; color: var(--text-faint); }
 
 /* Problems under the search results. */
@@ -2509,7 +2504,7 @@ body[data-space="patterns"] .space-ref-menu [data-space-go="patterns"] { backgro
 .hp-panel { padding: 14px 16px; border-radius: 12px; background: var(--bg-card); border: 1px solid var(--border); }
 .hp-label { font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); margin-bottom: var(--sp-2); }
 .hp-empty { margin: 0; font-size: var(--fs-ui); color: var(--text-dim); line-height: 1.5; }
-.hp-empty a { color: var(--accent); font-weight: 650; text-decoration: none; }
+.hp-empty a { color: var(--accent); font-weight: 650; }
 .rc-list { display: flex; flex-direction: column; }
 .rc-row {
   display: flex; align-items: center; gap: 9px; padding: 7px 6px; border-radius: 8px; text-decoration: none; color: var(--text);
@@ -2550,9 +2545,9 @@ body .hp-btn.hp-btn-soft:not(:disabled):hover,
 /* The add-to-list popup works the same on every page, so its Create button hovers in the app's
    blue everywhere; it was green on list pages and blue on card pages (owner, 2026-12-13). */
 :root body .lm-new .hp-btn.hp-btn-soft:not(:disabled):hover { border-color: var(--accent); color: var(--accent); }
-.hp-link { display: inline-block; margin-top: 6px; font-size: var(--fs-ui); font-weight: 700; color: var(--accent); text-decoration: none; }
+.hp-link { display: inline-block; margin-top: 6px; font-size: var(--fs-ui); font-weight: 700; color: var(--accent); }
 .hp-mine-foot { margin-top: 10px; display: flex; gap: 14px; flex-wrap: wrap; font-size: var(--fs-ui); }
-.hp-mine-foot a { color: var(--text-dim); text-decoration: none; font-weight: 600; }
+.hp-mine-foot a { color: var(--text-dim); font-weight: 600; }
 .hp-mine-foot a:hover { color: var(--accent); }
 .rand-btns { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 
@@ -2568,8 +2563,6 @@ body.is-landing .content { padding: 0 0 70px; }
 .space-home-head :is(h1, h2) { margin: 0; font-size: calc(30px * var(--tx)); font-weight: 800; letter-spacing: -0.02em; color: var(--space); }
 .sh-ask { margin: 2px 0 0; font-size: calc(15px * var(--tx)); font-weight: 650; color: var(--text); }
 .sh-intro { margin: 6px 0 0; max-width: 780px; font-size: calc(14.5px * var(--tx)); line-height: 1.55; color: var(--text-dim); }
-.sh-intro a { color: var(--text); font-weight: 650; text-decoration: underline; text-decoration-color: var(--border-light); text-underline-offset: 2px; }
-.sh-intro a:hover { color: var(--space); }
 .sh-recent { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
 .sh-recent .hp-label { margin: 0; }
 .rc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -2580,7 +2573,7 @@ body.is-landing .content { padding: 0 0 70px; }
 .ix-topic { display: flex; justify-content: space-between; gap: var(--sp-2); padding: 6px 0; font-size: var(--fs-ui); color: var(--text); text-decoration: none; border-top: 1px solid var(--border); }
 .ix-cards { list-style: none; margin: 0; padding: 0; }
 .ix-cards li { padding: 2px 0; font-size: var(--fs-ui); line-height: 1.4; }
-.ix-cards a { color: var(--text); text-decoration: none; }
+.ix-cards a { color: var(--text); }
 .ix-cards a:hover { color: var(--space); }
 .ix-topic[hidden], .ix-cards li[hidden] { display: none; }
 
@@ -2588,8 +2581,6 @@ body.is-landing .content { padding: 0 0 70px; }
 
 /* ---------- Learn: the textbook shelf (PLAN step L4) ---------- */
 .learn-note { margin: 0 0 14px; color: var(--text-dim); font-size: calc(14px * var(--tx)); line-height: 1.6; }
-/* A link in a line of text underlines on hover (CONVENTIONS, "Interface rules"; owner, 2026-12-24). */
-:is(.learn-note, .bk-level) a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .learn-sub { margin: 22px 0 10px; font-size: calc(13px * var(--tx)); text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); }
 .lb-shelf { display: flex; flex-direction: column; gap: 10px; }
 .lb-n { color: var(--text-faint); font-size: var(--fs-sm); white-space: nowrap; }
@@ -2604,7 +2595,6 @@ body.is-landing .content { padding: 0 0 70px; }
 }
 .lb-lessons li > a { display: flex; flex: 1 1 auto; align-items: baseline; gap: 10px; min-width: 0; color: inherit; text-decoration: none; }
 .lb-lessons li > a .lb-title { color: var(--c-learn); }
-.lb-lessons li > a:hover .lb-title { text-decoration: underline; }
 
 /* ---------- Learn: book, chapter, lesson and review pages (PLAN step L5) ---------- */
 .learn-page { max-width: 1180px; }
@@ -2743,8 +2733,8 @@ body.is-landing .content { padding: 0 0 70px; }
 .lp-preview .detail-diagram svg { max-width: 100%; height: auto; }
 .lp-preview .detail-body h3 { font-size: var(--fs-body); }
 /* The card's name opens the full card. */
-.lp-preview-name { color: inherit; text-decoration: none; }
-.lp-preview-name:hover { color: var(--bk-ink, var(--accent)); text-decoration: underline; text-underline-offset: 3px; }
+.lp-preview-name { color: inherit; }
+.lp-preview-name:hover { color: var(--bk-ink, var(--accent)); }
 @media (max-width: 1100px) {
   /* No room for three columns: the drawer floats over the right edge instead. */
   .lp-grid.has-drawer { grid-template-columns: minmax(0, 1fr); }
@@ -2771,9 +2761,7 @@ body.is-landing .content { padding: 0 0 70px; }
 .cy-grid tbody tr:last-child th, .cy-grid tbody tr:last-child td { border-bottom: none; }
 .cy-grid thead th { font-size: var(--fs-sm); font-weight: 700; color: var(--text-faint); }
 .cy-grid tbody th { text-align: left; font-weight: 700; }
-.cy-grid a { color: var(--text); text-decoration: none; font-weight: 650; }
-.cy-grid tbody th a:hover { color: var(--space); }
-.cy-grid td a { display: inline-block; min-width: 30px; padding: 2px 8px; border-radius: 7px; background: var(--space-soft); color: var(--space); }
+.cy-grid td a { font-weight: 650; display: inline-block; min-width: 30px; padding: 2px 8px; border-radius: 7px; background: var(--space-soft); color: var(--space); text-decoration: none; }
 .cy-grid td a:hover { filter: brightness(1.15); }
 /* On a phone the study routes are one row per subject with a chip per level, not a table that
    scrolls sideways (owner, 2026-10-31). */
@@ -3096,8 +3084,6 @@ html[data-cols="spacious"] .content .cards { grid-template-columns: repeat(auto-
 /* Page tools on card pages (.pt-act and its links) and list pages (.toc-tool): one list of text
    buttons, blue, underlined on hover, Hide page tools included (owner, 2026-12-13). */
 .toc-tool { display: block; width: 100%; padding: 3px 0; border: none; background: none; color: var(--accent); font: inherit; font-size: var(--fs-ui); text-align: left; cursor: pointer; }
-/* Text buttons (owner, 2026-12-13): accent text, no outline, underlined on hover. */
-:is(.toc-tool, .pt-act, .strategy-reset, .bk-reset, .practice-answer-clear, .review-mistake-clear):is(:hover, :focus-visible):not(:disabled) { text-decoration: underline; text-underline-offset: 2px; }
 .toc-link {
   display: block; padding: 4px 10px; border-left: 2px solid var(--border); font-size: var(--fs-ui); line-height: 1.35;
   color: var(--text-dim); text-decoration: none;
@@ -3411,7 +3397,7 @@ html[data-density="spacious"] .pv-main { padding: 24px 34px; }
 .st-head { margin: 22px 0 6px; font-size: var(--fs-body); font-weight: 750; color: var(--text); }
 .st-head:first-child { margin-top: var(--sp-1); }
 .special-table .st-pct { color: var(--text-faint); }
-.special-table td a { color: var(--accent); text-decoration: none; }
+.special-table td a { color: var(--accent); }
 
 /* A list page's sidebar is only its sections ("On this list"): the space tree is hidden, so the
    panel loses the rule that separates it from that tree. */
@@ -3549,7 +3535,7 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
   .tp-imp,                                     /* the HIGH / MED / LOW half of the tag */
   .lead-title,                                 /* Overview */
   .nav-section-btn,                            /* sidebar */
-  .card-name, .grp-title, .sh-ask, .sh-intro a, .info-ask, .st-head,
+  .card-name, .grp-title, .sh-ask, .info-ask, .st-head,
   .detail h4, .detail-body h4, .prob-chain h4, .prob-think h4,
   .interactive h4, .detail h3, h1, h2, h3, .ts-name,   /* headers */
   .pf-row .pf-k,        /* contest profile labels */
@@ -3581,7 +3567,7 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
    Did you know, Newest cards, and Practice at a glance. */
 .dyk-fact { font-size: var(--fs-body); line-height: 1.65; color: var(--text); margin: 4px 0 10px; }
 .dyk-foot { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-3); font-size: var(--fs-ui); }
-.dyk-foot a { color: var(--accent); text-decoration: none; }
+.dyk-foot a { color: var(--accent); }
 .pg-list { display: flex; flex-direction: column; }
 .pg-row { display: grid; grid-template-columns: 90px 1fr auto; gap: 10px; align-items: baseline; padding: 7px 0; border-top: 1px solid var(--border); text-decoration: none; color: var(--text); font-size: var(--fs-md); }
 .pg-row:first-child { border-top: 0; }
@@ -3614,8 +3600,7 @@ html[data-density="compact"] .page-tools { margin: -16px 0 -90px; padding-top: v
 html[data-density="spacious"] .page-tools { margin: -24px 0 -140px; padding-top: var(--sp-5); }
 .pt-block { display: flex; flex-direction: column; gap: var(--sp-1); }
 .pt-head { font-size: var(--fs-xs); font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); padding-bottom: 5px; margin-bottom: 3px; border-bottom: 1px solid var(--border); }
-.pt-block a, .pt-act { color: var(--accent); text-decoration: none; background: none; border: 0; padding: 3px 0; font: inherit; text-align: left; cursor: pointer; }
-.pt-block a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.pt-block a, .pt-act { color: var(--accent); background: none; border: 0; padding: 3px 0; font: inherit; text-align: left; cursor: pointer; }
 .pt-hide { margin-top: var(--sp-1); }
 .pt-n { color: var(--text-faint); font-size: var(--fs-sm); margin-left: var(--sp-1); }
 .pt-info { display: flex; justify-content: space-between; gap: 10px; color: var(--text-dim); }
@@ -3702,7 +3687,6 @@ body.is-landing .content { padding: 0 0 50px; }
 .hm-ref-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .hm-ref-link { font-size: var(--fs-xs); color: var(--text-faint); text-decoration: none; white-space: nowrap; }
 .hm-ref-link b { margin-right: 6px; font-size: var(--fs-ui); font-weight: 750; color: var(--tint); }
-.hm-ref-link:hover b { text-decoration: underline; }
 :root[data-theme="dark"] .home :is(.hm-ref-link b, .hm-ref-bar) { filter: saturate(1.05) brightness(0.86); }
 .hm-cols { display: grid; grid-template-columns: minmax(0, 3fr) minmax(250px, 2fr); gap: 0 36px; margin-top: 6px; align-items: start; }
 .hm-main, .hm-rail { min-width: 0; }
@@ -3711,7 +3695,7 @@ body.is-landing .content { padding: 0 0 50px; }
 .hm-main > :first-child, .hm-rail > :first-child { border-top: none; }
 .home .hm-h, .home .hp-label { margin: 0 0 var(--sp-2); font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); }
 .hm-h-row { display: flex; justify-content: space-between; align-items: baseline; }
-.hm-more { font-size: var(--fs-sm); font-weight: 650; color: var(--c-learn); text-decoration: none; }
+.hm-more { font-size: var(--fs-sm); font-weight: 650; color: var(--c-learn); }
 .hm-more-practice { color: var(--c-practice); }
 /* Problem of the day: the whole section opens the problem. On hover its background is filled in
    a rectangle, like a card row's (owner, 2026-10-31). The section reaches 12px past the column
@@ -3833,7 +3817,7 @@ html .content:has(> .bk-view), html[data-density] .content:has(> .bk-view) { pad
    page: no sticky headers (owner, 2026-10-31). */
 .bk-bars { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px;
   padding: 10px 12px; border: 1px solid var(--border); border-top: none; border-radius: 0 0 12px 12px; background: var(--bg-card); }
-.bk-bars-cover { grid-row: 1 / span 2; align-self: center; display: block; }
+.bk-bars-cover { grid-row: 1 / span 2; align-self: center; display: block; text-decoration: none; }
 .bk-bars-cover .bk-cover { width: 40px; padding: var(--sp-1); border-radius: 2px 6px 6px 2px; box-shadow: inset 3px 0 0 rgba(0, 0, 0, 0.2), 0 2px 6px var(--ui-shadow-color); }
 .bk-bars-cover .bk-series, .bk-bars-cover .bk-name { display: none; }
 .bk-bars-cover .bk-motif { width: 100%; margin: 0; stroke-width: 5; }
@@ -3841,7 +3825,7 @@ html .content:has(> .bk-view), html[data-density] .content:has(> .bk-view) { pad
 .bk-bar1 { padding-bottom: 6px; border-bottom: 1px solid var(--border); font-size: var(--fs-lg); font-weight: 780; }
 .bk-bar2 { padding-top: 6px; font-size: var(--fs-md); font-weight: 650; color: var(--text-dim); }
 .bk-bar-k { flex: 0 0 auto; min-width: 74px; font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bk-ink); }
-.bk-bar-t { position: relative; flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: inherit; text-decoration: none; }
+.bk-bar-t { position: relative; flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: inherit; }
 a.bk-bar-t:hover { color: var(--bk-ink); }
 .bk-arrows { flex: 0 0 auto; display: flex; gap: var(--sp-1); }
 .bk-arrow { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 26px; border-radius: 7px; border: 1px solid var(--border);
@@ -3873,8 +3857,8 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .lp-prob-head { font-weight: 700; margin-bottom: var(--sp-2); font-size: calc(16px * var(--tx)); }
 .lp-prob-n { color: var(--bk-ink, var(--c-learn)); margin-right: var(--sp-1); }
 .lp-prob-sep { color: var(--text-faint); margin-right: var(--sp-1); }
-.lp-prob-head a { color: var(--text); text-decoration: none; }
-.lp-prob-head a:hover { color: var(--bk-ink, var(--c-learn)); text-decoration: underline; }
+.lp-prob-head a { color: var(--text); }
+.lp-prob-head a:hover { color: var(--bk-ink, var(--c-learn)); }
 .lp-prob .prob-st { margin: 0 0 10px; }
 /* The statement is plain text in the card, not a box inside it (owner, 2026-10-31). */
 .lp-prob .prob-statement { background: none; border: none; padding: 0; border-radius: 0; }
@@ -3935,7 +3919,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .bk-toc-chh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; text-decoration: none; color: var(--text); }
 .bk-toc-chh .lb-code { font-size: var(--fs-xl); min-width: 2.2em; }
 .bk-toc-t { font-size: calc(18px * var(--tx)); font-weight: 750; }
-.bk-toc-chh:hover .bk-toc-t { color: var(--bk-ink); text-decoration: underline; text-underline-offset: 3px; }
+.bk-toc-chh:hover .bk-toc-t { color: var(--bk-ink); }
 /* The first entry of the contents: a heading over Contents and How to Use This Book. */
 .bk-toc-intro .bk-toc-chh:hover .bk-toc-t { color: inherit; text-decoration: none; }
 .bk-toc-intro .lb-lessons { padding-left: calc(2.2em + 10px); }
@@ -3972,8 +3956,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .study-links, .card-resources .resource-list { overflow-wrap: anywhere; }
 .lesson-practice .resource-list, .topic-lessons .resource-list { font-size: calc(14.5px * var(--tx)); overflow-wrap: anywhere; }
 .study-link-sep { margin: 0 2px; color: var(--text-faint); }
-:is(.study-links, [data-resource-practice], .contest-profile, .insight-notes) a:not(.elo-bar, .review-problem-link) { text-decoration: none; }
-:is(.study-links, [data-resource-practice], .contest-profile, .insight-notes) a:not(.elo-bar):hover { color: var(--accent-strong, var(--accent)); }
 .lp-related { margin: 0; padding-left: 20px; }
 .lp-related li { margin: 0 0 var(--sp-2); font-size: calc(15.5px * var(--tx)); line-height: 1.7; color: var(--text); }
 
@@ -4112,8 +4094,8 @@ body[data-space="practice"] .practice-panel-intro, .pv-inner[data-space="practic
 .practice-review > h3 { margin: 0 0 10px; }
 /* In review, the problem's name in the heading opens its page (owner, 2026-11-08); not while
    working, where it would lead to the solution. */
-.practice-prob-link { color: inherit; text-decoration: none; }
-.practice-prob-link:hover { color: var(--space, var(--c-practice)); text-decoration: underline; }
+.practice-prob-link { color: inherit; }
+.practice-prob-link:hover { color: var(--space, var(--c-practice)); }
 .practice-explanation h4, .lp-sol h4 { margin: 0 0 10px; font-size: calc(15px * var(--tx)); font-weight: 700; }
 .practice-result { font-size: calc(14px * var(--tx)); margin: 10px 0 20px; }
 .practice-solution-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--sp-4); }
@@ -4179,7 +4161,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .insight-track { display: flex; height: 9px; border-radius: 4px; overflow: hidden; }
 .insight-cells, .insight-legend { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
 .insight-cells a { display: grid; place-items: center; min-width: 27px; min-height: 27px; border-radius: 4px; color: white; font-size: var(--fs-ui); text-decoration: none; font-variant-numeric: tabular-nums; }
-.insight-cells a:hover { text-decoration: underline; }
+.insight-cells a:hover { filter: var(--btn-hover); }
 .insight-right { background: #267751; }
 .insight-wrong { background: #a33c47; }
 .insight-pending { background: #84611c; }
@@ -4273,7 +4255,8 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 :root[data-theme="dark"] .bk-view .lp-main :is(p, li, .katex) { color: #c9d1e4; }
 :root[data-theme="dark"] .bk-view .lp-main .lp-cards-label { color: var(--text-dim); }
 /* Not the contents page's button and chapter titles, which keep their own colors. */
-:root[data-theme="dark"] .bk-view .lp-main :is(a:where(:not(.bk-start, .bk-toc-chh)), a .katex) { color: var(--accent); }
+:root[data-theme="dark"] .bk-view .lp-main :is(a:where(:not(.bk-start, .bk-toc-chh, .cp-src a)), a .katex) { color: var(--accent); }
+:root[data-theme="dark"] .bk-view .lp-main .card-link:is(:hover, :focus-visible), :root[data-theme="dark"] .bk-view .lp-main .card-link:is(:hover, :focus-visible) .katex { color: var(--link-hover); }
 :root[data-theme="dark"] .bk-view .lp-main a.bk-start { color: #0d1a07; }
 /* The charts dim without losing saturation (owner: mixing toward the card background made colours dull). */
 /* Small grey text added with the newer search results and book pages read under 4:1 on a card in
@@ -4333,8 +4316,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
   border: none; border-radius: var(--btn-radius); padding: 5px 12px; cursor: pointer; }
 .ge-pill-new, .ge-pill-soft { color: var(--btn-hi); background: var(--btn-hi-soft); }
 .ge-pill:hover:not(:disabled) { filter: var(--btn-hover); }
-.ge-link { font: inherit; font-size: var(--fs-sm); color: var(--accent); background: none; border: none; padding: var(--sp-1); cursor: pointer; text-decoration: none; }
-.ge-link:hover { text-decoration: underline; text-underline-offset: 2px; }
+.ge-link { font: inherit; font-size: var(--fs-sm); color: var(--accent); background: none; border: none; padding: var(--sp-1); cursor: pointer; }
 .ge-sec { margin: 0 0 22px; }
 .ge-sec-h { display: flex; align-items: baseline; gap: var(--sp-2); margin: 0 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--border);
   font-size: calc(17px * var(--tx)); }
@@ -4342,7 +4324,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .ge-sec-n { font-size: var(--fs-sm); font-weight: 500; color: var(--text-faint); }
 .ge-loose .ge-sec-h { color: var(--text-dim); }
 .ge-note { display: block; font: inherit; font-size: var(--fs-ui); color: var(--text-dim); background: none; border: none; padding: 0; margin: 0 0 var(--sp-2); text-align: left; cursor: text; }
-.ge-add-note { display: block; margin: 0 0 6px; padding: 0; text-decoration: none; }
+.ge-add-note { display: block; margin: 0 0 6px; padding: 0; }
 .ge-zone { display: flex; flex-wrap: wrap; gap: var(--sp-2); min-height: 46px; padding: var(--sp-2); border: 1px dashed var(--border);
   border-radius: 10px; transition: background 0.12s, border-color 0.12s; }
 .ge-zone.ge-over { border-color: var(--space, var(--accent)); background: var(--space-soft, var(--accent-soft)); }
@@ -4360,8 +4342,7 @@ body.ge-dragging, body.ge-dragging * { cursor: grabbing !important; user-select:
   .ge-body { grid-template-columns: 1fr; }
   .ge-side { position: static; max-height: none; order: 2; }
 }
-.ge-inline { font: inherit; color: var(--accent); background: none; border: none; padding: 0; cursor: pointer; text-decoration: none; }
-.ge-inline:hover { text-decoration: underline; text-underline-offset: 2px; }
+.ge-inline { font: inherit; color: var(--accent); background: none; border: none; padding: 0; cursor: pointer; }
 .ge-note { font-size: var(--fs-ui); line-height: 1.55; }
 /* Undo and Redo side by side, and the editor's keyboard shortcuts (owner, 2026-11-08). */
 .ge-undo-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-1); }
@@ -4522,7 +4503,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
   outline: none !important; border-color: var(--accent); box-shadow: none;
 }
 .modal-head h3:focus { outline: none; }
-.skip-link { position: fixed; z-index: 10000; top: 8px; left: 12px; transform: translateY(-160%);
+.skip-link { text-decoration: none; position: fixed; z-index: 10000; top: 8px; left: 12px; transform: translateY(-160%);
   padding: 9px 14px; border-radius: 6px; background: var(--bg-card); color: var(--accent); font-weight: 700; }
 .skip-link:focus { transform: none; }
 /* Dense card actions meet the 24px minimum; touch controls gain room without larger glyphs. */
@@ -4606,7 +4587,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .elo-chart { position: relative; }
 .elo-bars { position: relative; display: flex; align-items: flex-end; gap: 3px; height: 190px; border-bottom: 1px solid var(--border); }
 .elo-chart.is-compact .elo-bars { height: 76px; gap: 2px; }
-.elo-bar { position: relative; flex: 1; height: 100%; display: flex; align-items: flex-end; }
+.elo-bar { text-decoration: none; position: relative; flex: 1; height: 100%; display: flex; align-items: flex-end; }
 .elo-bar > span { display: flex; flex-direction: column-reverse; width: 100%; border-radius: 4px 4px 0 0; overflow: hidden; }
 .elo-bar i { display: block; min-height: 0; }
 /* The chosen range (or the problem's own) stays in full colour; the rest step back. */
@@ -4666,17 +4647,16 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 .tt-list > li > .tt-row .tt-name { font-weight: 750; }
 .tt-mobile-btn { display: none; }
 .br-crumbs { margin: 0 0 var(--sp-2); font-size: var(--fs-ui); color: var(--text-faint); }
-.br-crumbs a { color: var(--accent); text-decoration: none; }
-.br-crumbs a:hover { text-decoration: underline; }
+.br-crumbs a { color: var(--accent); }
 .br-subjects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); align-items: start; margin-top: var(--sp-4); }
 @media (max-width: 1100px) { .br-subjects { grid-template-columns: 1fr; } }
 .br-subject { padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-card); }
 .br-subject h3 { margin: 0 0 var(--sp-2); font-size: var(--fs-lg); font-weight: 750; display: flex; align-items: baseline; }
-.br-subject h3 a { color: var(--text); text-decoration: none; }
+.br-subject h3 a { color: var(--text); }
 .br-subject ul { list-style: none; margin: 0; padding: 0; }
 .br-subject li { display: flex; align-items: baseline; padding: var(--sp-1) 0; border-top: 1px solid var(--border); font-size: var(--fs-md); }
-.br-subject li a { color: var(--text); text-decoration: none; }
-.br-subject a:hover { color: var(--space, var(--accent)); text-decoration: underline; }
+.br-subject li a { color: var(--text); }
+.br-subject a:hover { color: var(--space, var(--accent)); }
 .br-subject .br-count { margin-left: auto; padding-left: 10px; white-space: nowrap; }
 .br-kids { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 12px 0 14px; }
 .br-kids-l { margin-right: var(--sp-1); font-size: var(--fs-2xs); font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); }
@@ -4697,7 +4677,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 .elo-panel .fam-chips { margin-bottom: 18px; }
 .br-band { display: flex; align-items: center; gap: 6px; margin: 22px 0 0; }
 .br-band-h { margin: 0 var(--sp-1); font-size: var(--fs-xl); font-weight: 780; font-variant-numeric: tabular-nums; }
-.br-step { width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-card); color: var(--text); }
+.br-step { text-decoration: none; width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-card); color: var(--text); }
 .br-step:hover { border-color: var(--space, var(--accent)); color: var(--space, var(--accent)); }
 .br-step.is-off { opacity: 0.35; }
 .br-step svg { width: 13px; height: 13px; }
@@ -4734,8 +4714,8 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 .pp-mock { flex: none; display: inline-flex; align-items: center; height: 30px; padding: 0 14px; font-size: var(--fs-ui); }
 .pp-tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 .pp-table { max-width: 640px; font-size: var(--fs-md); }
-.pp-table tbody th a { color: var(--text); text-decoration: none; }
-.pp-table tbody th a:hover { color: var(--space, var(--accent)); text-decoration: underline; }
+.pp-table tbody th a { color: var(--text); }
+.pp-table tbody th a:hover { color: var(--space, var(--accent)); }
 .pp-areas { margin: 0; }
 .pp-twice { margin: var(--sp-2) 0 0; font-size: calc(13px * var(--tx)); color: var(--text-dim); }
 .pp-base { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 var(--sp-4); }
@@ -5016,7 +4996,6 @@ body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .la
 .arena-study-row li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: var(--sp-2); }
 .arena-study-row li > span { color: var(--text-dim); font-weight: 650; }
 .arena-history-row { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; padding: var(--sp-3) 0; }
-:is(.review-problem-link, .arena-history-row a):is(:hover, :focus-visible) { text-decoration: underline; }
 .arena-history-row small { display: inline; margin-inline-start: 6px; }
 .arena-options + [data-arena-target] { min-height: 2.9em; }
 
