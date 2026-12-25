@@ -1016,7 +1016,6 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
 }
 
 .detail-head .card-name { font-size: 25px; margin: 0; }
-.detail-head .copy-btn { position: static; opacity: 1; }
 
 .detail-formula { padding: 22px 18px; }
 .detail-formula .katex { font-size: 1.45em; }
@@ -3496,7 +3495,7 @@ body.is-landing .content { padding: 0 0 50px; }
   .hm-spaces { display: none; }
   .home { padding: var(--sp-4) var(--sp-4) 0; }
   .hm-sub { display: none; }
-  .hm-cols { display: flex; flex-direction: column; reading-flow: flex-visual; }
+  .hm-cols { display: flex; flex-direction: column; align-items: stretch; reading-flow: flex-visual; }
   .hm-main, .hm-rail { display: contents; }
   .home .hm-cols > * > * { border-top: 1px solid var(--border); }
   .home .hm-resume { order: 1; border-top: none; }
