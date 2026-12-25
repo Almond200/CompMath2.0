@@ -147,13 +147,16 @@ for(const [paper,source] of Object.entries(papers)) {
       await page.goto(`${base}/#/problem/${slug(p.ref)}`);
       const toggle=page.locator('.prob-chain .chain-toggle');await toggle.waitFor();
       if(await toggle.getAttribute('aria-expanded')==='false')await toggle.click();
-      assert.deepEqual(await page.locator('.aops-btn').evaluateAll(xs=>xs.map(x=>x.href)),source.solUrl?[source.url,source.solUrl]:[source.url]);
-      if(source.solKind==='answer-key'){
+      // A problem with a brief solution of its own shows that, and the official link only beside a grading note.
+      const official=await page.locator('.chain-official').count()>0;
+      if(!p.strategy)assert.equal(official,!!source.solUrl,p.ref);
+      assert.deepEqual(await page.locator('.aops-btn').evaluateAll(xs=>xs.map(x=>x.href)),official?[source.url,source.solUrl]:[source.url],p.ref);
+      if(official&&source.solKind==='answer-key'){
        assert.match(await page.locator('.chain-official .aops-btn').innerText(),/official answer key/);
        assert.match(await page.locator('.chain-official-note').innerText(),/official answer key/);
       }
       if(source.mirror)assert.match(await page.locator('.aops-btn').first().innerText(),/original paper \(mirror\)/);
-      assert.equal(await page.locator('.chain-strategy:not(.chain-official)').count(),0);
+      assert.equal(await page.locator('.chain-strategy:not(.chain-official)').count()>0,!!p.strategy,p.ref);
       if(!p.offtree)assert(await page.locator('.ptree-node.is-filed').count()>0);   // calculus rounds have no tree filing
       assert.equal(await page.locator('.katex-error').count(),0);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));

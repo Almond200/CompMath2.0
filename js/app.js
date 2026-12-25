@@ -5879,16 +5879,20 @@
     const n = $search.value.length;
     try { $search.setSelectionRange(n, n); } catch (err) {}
   }, { passive: false });
-  // Any other way in (Tab): hold the page where it was for as long as the browser's glide lasts.
-  $search.addEventListener("focus", () => {
-    const y = searchRestY, until = performance.now() + 450;
-    searchHold = { y, until };
+  // Any other way in (Tab), and each key typed before the results show, starts the same glide: hold
+  // the page where it was for as long as the glide lasts.
+  function holdPage(y) {
+    const held = searchHold = { y, until: performance.now() + 450 };
     const hold = () => {
-      if (document.activeElement !== $search || state.query.trim()) return;
+      if (searchHold !== held || document.activeElement !== $search || state.query.trim()) return;
       if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: "instant" });
-      if (performance.now() < until) requestAnimationFrame(hold);
+      if (performance.now() < held.until) requestAnimationFrame(hold);
     };
     hold();
+  }
+  $search.addEventListener("focus", () => holdPage(searchRestY));
+  $search.addEventListener("beforeinput", () => {
+    if (!state.query.trim()) holdPage(searchHold && performance.now() < searchHold.until ? searchHold.y : window.scrollY);
   });
   $search.addEventListener("focus", loadLessonIndex, { once: true });
   $search.addEventListener("input", () => {
