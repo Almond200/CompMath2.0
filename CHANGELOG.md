@@ -1,5 +1,10 @@
 # Changelog
 
+**One style for choice buttons, and no more waiting for checks (Claude, 2026-12-25; owner's request).**
+
+- Practice's choice buttons were bold and Arena's were regular, a little smaller and gray. Both now have the same semi-bold text, size, color and corners, from one rule in `css/styles.css`.
+- Agents no longer run the test suites or wait for GitHub's before merging (CLAUDE.md, "Running the checks in a cloud session").
+
 **A preview for every setting (Claude, 2026-12-25; owner's request).**
 
 - *What was missing:* five settings had no preview (Hover captions, Scroll speed, the two Arena recommendation settings, Arena problem pool), and two pointed at a screen that they don't change: Angles on cards at a card with no angle, and Notation at the cards while browsing.
