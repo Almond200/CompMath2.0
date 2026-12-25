@@ -245,7 +245,7 @@ def sim(A, B, C, D):
     a, b, c, d = (complex(*p) for p in (A, B, C, D)); m = (d - c) / (b - a); S = (c - m * a) / (1 - m); f = lambda p: (lambda w: (w.real, w.imag))(m * complex(*p) + c - m * a); return f, (S.real, S.imag), m
 def cn(p): f = lambda v: ("%g" % round(v, 6)).replace("-", "−"); return "(%s, %s)" % (f(p[0]), f(p[1]))
 P4 = {"A": O, "B": (4.0, 0.0), "C": (1.0, 2.0), "D": (3.0, 6.0), "E": (2.0, 3.0)}; f, _, m = sim(*(P4[k] for k in "ABCD")); Z = {**P4, "E′": f(P4["E"])}; assert near(Z["E′"][0], -1) and near(Z["E′"][1], 5.5)
-keep(draw("e-map", "Triangle ABE and its image CDE' under the direct similarity", "Triangle $ABE$ (black) goes to triangle $CDE'$ (blue).", Z, given="ABEA", key="C-D-E′-C", axes=(-2, 5, -.8, 7)))
+keep(draw("e-map", "Triangle ABE and its image CDE' under the direct similarity", "Triangle $ABE$ goes to triangle $CDE'$ (blue).", Z, given="ABEA", key="C-D-E′-C", axes=(-2, 5, -.8, 7)))
 P4 = {"A": (1.0, 1.0), "B": (3.0, 2.0), "C": O, "D": (-1.0, 3.0), "E": (2.0, 4.0)}; f, _, m = sim(*(P4[k] for k in "ABCD")); Z = {**P4, "E′": f(P4["E"])}; assert near(Z["E′"][0], -4) and near(Z["E′"][1], 2)
 keep(draw("p-image", "Triangle ABE and its image CDE' under the direct similarity", "Triangle $ABE$ goes to triangle $CDE'$, with $E'=(-4,2)$.", Z, given="ABEA", key="C-D-E′-C", axes=(-5, 4, -.8, 5), at={"C": -45}))
 P4 = {"A": O, "B": (4.0, 0.0), "C": (5.0, 2.0), "D": (5.0, 6.0)}; f, S_, m = sim(*(P4[k] for k in "ABCD")); assert near(S_[0], 1.5) and near(S_[1], 3.5); Z = {**P4, "S": S_, "X": (5.0, 0.0)}; c1, c2 = circum(Z["A"], Z["C"], Z["X"]), circum(Z["B"], Z["D"], Z["X"])

@@ -687,7 +687,7 @@ keep(draw("c-chord", "The parabola y = x squared with the point (2, 5) inside an
 Z = {"P": (3.0, 9.0), "a": (1.3, -1.2), "b": (3.35, 11.1), "c": (3.0, -1.0), "d": (3.0, 11.2)}
 keep(draw("c-vertical", "The parabola y = x squared with the tangent at (3, 9) and the vertical line x = 3", "The tangent and the vertical line.", Z, key="ab", key2="cd", curves=[(graph(lambda x: x * x, -2.4, 3.3), g)], axes=(-3, 5, -1.4, 11.4), names={"P": "(3, 9)"}, hide="a b c d", at={"P": -20}))
 Z = {"O": O, "P": (3.0, 0.0), "Q": (5.0, 0.0), "a": (4 / 3, 2.4), "b": (4 / 3, -2.4), "c": (.8, 2.4), "d": (.8, -2.4)}
-keep(draw("c-center", "A circle with two points P and Q on a ray and their polars", "The polar of $P$ is blue and the polar of $Q$ red. The farther point has the nearer polar.", Z, given="OQ", key="ab", key2="cd", circ=[("O", 2, g)], hide="a b c d", at={"P": -90, "Q": -90, "O": 180}))
+keep(draw("c-center", "A circle with two points P and Q on a ray and their polars", "The polar of $P$ is blue and the polar of $Q$ orange. The farther point has the nearer polar.", Z, given="OQ", key="ab", key2="cd", circ=[("O", 2, g)], hide="a b c d", at={"P": -90, "Q": -90, "O": 180}))
 p = mul(deg(35), 2); u = perp(unit(p)); Z = {"O": O, "P": p, "a": add(p, mul(u, 2.2)), "b": sub(p, mul(u, 2.2))}
 keep(draw("c-tangent", "A circle with P on it and the tangent at P", "On the circle the polar is the tangent.", Z, given="OP", key="ab", circ=[("O", 2, g)], right="P:Oa", hide="a b"))
 Z = {"O": (3.0, 1.0), "a": (-1.6, -1.6), "b": (3.6, 3.6), "c": (-1.6, 0.0), "d": (4.2, 0.0), "P": (2.0, 0.0), "e": (4.4, 2.4), "Q": (1.0, 0.0), "R": (-1.0, -1.0)}

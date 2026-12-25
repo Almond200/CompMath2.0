@@ -312,7 +312,7 @@ for (i, j), s_ in lab.items():
     nb = [(i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1)]
     assert val == sum(({"a": a_, "b": b_, "c": c_, "1/2": Fr(1, 2)}[lab[q]] if q in lab else (Fr(1) if q[0] in (0, 4) else Fr(0))) for q in nb) / 4
 f = Fig("frog-square", "The square with corners (0, 0) and (4, 4), its vertical sides heavy in the book's color and its horizontal sides in the second color. The nine interior lattice points are labeled by symmetry: a at the four points (1, 1), (1, 3), (3, 1), (3, 3); b at (1, 2) and (3, 2); c at (2, 1) and (2, 3); and one half at the center. The start (1, 2) is a larger dot",
-        "The interior points, labeled by symmetry. A vertical side (blue) counts $1$ and a horizontal side (orange) $0$; the center is $\\tfrac12$ by symmetry. The frog starts at the larger dot.",
+        "The interior points, labeled by symmetry. A vertical side (green) counts $1$ and a horizontal side (orange) $0$; the center is $\\tfrac12$ by symmetry. The frog starts at the larger dot.",
         (-0.6, 4.6, -0.6, 4.6), width=300)
 grid(f, 0, 4, 0, 4)
 f.seg((0, 0), (0, 4), "key"); f.seg((4, 0), (4, 4), "key"); f.seg((0, 0), (4, 0), "key2"); f.seg((0, 4), (4, 4), "key2")

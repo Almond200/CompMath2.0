@@ -76,7 +76,7 @@ keep(f)
 X0, SX = 0.86, 6.0
 def X(x): return (x - X0) * SX
 f = Fig("amc25b", "The graphs of y = sin(20 pi x) and y = log base 20 of x for x from 0.86 to 1.24; the sine oscillates between -1 and 1 and the logarithm is a nearly flat curve through (1, 0), crossing each wave.",
-        r"Near $x=1$ the curve $y=\log_{20}x$ (blue) is almost flat. Left of $1$ it meets only the dips of the sine, right of $1$ only the peaks, and both graphs pass through $(1,0)$.",
+        r"Near $x=1$ the curve $y=\log_{20}x$ (red) is almost flat. Left of $1$ it meets only the dips of the sine, right of $1$ only the peaks, and both graphs pass through $(1,0)$.",
         (-0.2, X(1.24) + 0.4, -1.3, 1.35), width=380)
 f.seg((0, 0), (X(1.24), 0), "aux")
 f.curve([(X(x), sin(20 * pi * x)) for x in [X0 + (1.24 - X0) * i / 800 for i in range(801)]], "given")

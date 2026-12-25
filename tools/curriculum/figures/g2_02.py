@@ -554,6 +554,36 @@ keep(draw("rv-hmmt21", "A unit square ABCD with a circle through D touching AB a
 Z = {"P": (-10.0, 0.0), "O": O}; Z["A"], Z["B"] = chord(Z["P"], bisect(lambda t: dist(Z["P"], chord(Z["P"], t, 6)[1]) - 2 * dist(Z["P"], chord(Z["P"], t, 6)[0]), 1, 36.8), 6); Z["M"] = mid(Z["A"], Z["B"])
 assert near(dist(Z["P"], Z["A"]), 4 * math.sqrt(2))
 keep(draw("r6", "A secant from P meeting a circle at A and B with PA equal to AB, and the perpendicular OM", "$A$ is the midpoint of $PB$. $M$ is the midpoint of the chord.", Z, key="PB", aux="PO OM", circ=[("O", 6, "given")], right="M:OA", lens="PO=10; PA=x; AB=x", at={"P": 180, "O": -30, "M": 110}))
+# more figures, 2026-12-25
+Z = {"O": O, "P": (2.0, 0.0)}; Z["A"], Z["B"] = chord(Z["P"], 160, 5)[::-1]; Z["C"], Z["D"] = chord(Z["P"], 75, 5); Z["C′"], Z["D′"] = chord(Z["P"], 40, 5)
+assert near(dist(Z["P"], Z["C"]) * dist(Z["P"], Z["D"]), 21) and near(dist(Z["P"], Z["C′"]) * dist(Z["P"], Z["D′"]), 21) and near(dist(Z["P"], Z["A"]) * dist(Z["P"], Z["B"]), 21)
+keep(draw("ch-rotate", "A circle with a fixed chord AB through P and two positions CD and C-prime D-prime of a chord turning about P", "Chord $CD$ turns about $P$ to the position $C'D'$. The product of its two pieces stays the same.", Z, given="AB", key="CD", aux="C′D′", circ=[(O, 5, "given")], hide="O", at={"P": 118}))
+def cross(a, b, c, d, t):                                            # chords APB and CPD through P with these pieces, t degrees apart
+    Z = {"P": (0.0, 0.0), "A": (-a, 0.0), "B": (b, 0.0), "C": mul(deg(t), c), "D": mul(deg(t), -d)}; o = circum(Z["A"], Z["B"], Z["C"]); assert near(dist(o, Z["D"]), dist(o, Z["A"])); return Z, o
+Z, o_ = cross(4.0, 6.0, 3.0, 8.0, 75)
+keep(draw("c-basic", "Chords AB and CD of a circle crossing at P, with pieces 4 and 6, and 3 and x", "The two pieces of each chord have the same product.", Z, key="AB", key2="CD", circ=[(o_, dist(o_, Z["A"]), "given")], lens="AP!=4; PB=6; PC+=3; PD+=x", at={"P": 135}))
+r_ = 3.6; Z = {"P": (-math.sqrt(36 + r_ ** 2), 0.0)}; al = bisect(lambda t: dist(Z["P"], chord(Z["P"], t, r_)[0]) - 4, .01, math.degrees(math.asin(r_ / dist(Z["P"], O))) - 1e-6)
+Z["A"], Z["B"] = chord(Z["P"], al, r_); Z["T"] = min(tangents(Z["P"], O, r_), key=lambda q: q[1]); assert near(dist(Z["P"], Z["B"]), 9) and near(dist(Z["P"], Z["T"]), 6)
+keep(draw("c-tangent", "A tangent PT and a secant PAB to a circle from an outside point P", "The secant $PAB$ and the tangent $PT$ from the same point.", Z, key="PT", key2="PB", circ=[(O, r_, "given")], lens="PA+=4; AB+=5; PT=x", at={"P": 180}))
+Z = {"O": O, "M": (0.0, 3.0), "A": (-4.0, 3.0), "B": (4.0, 3.0), "P": (-1.0, 3.0)}
+keep(draw("ch-outside", "A chord AB with midpoint M and a point P between A and M, joined to the center O", "$P$ inside the circle: $PA=MA-PM$ and $PB=MA+PM$.", Z, given="AB", aux="OM OA", key="OP", circ=[("O", 5, "given")], right="M:OB", lens="OA=r", ticks="AM MB", at={"O": -90, "P": 105, "M": 60}))
+Z = {"O": O, "P": (-13.0, 0.0)}; Z["T"] = max(tangents(Z["P"], O, 5), key=lambda q: q[1])
+keep(draw("c-power-out", "A tangent PT to a circle of radius 5 from a point P at distance 13 from the center O", "The tangent, the radius and $OP$ form a right triangle.", Z, given="OT", aux="PO", key="PT", circ=[("O", 5, "given")], right="T:PO", lens="PO=13; OT=5; PT=x", at={"P": 180, "O": -30}))
+Z = {"O": O, "P": (3.0, 0.0)}; al = bisect(lambda t: dist(Z["P"], chord(Z["P"], t, 7)[0]) - 5, 0, 90); Z["A"], Z["B"] = chord(Z["P"], al, 7); assert near(dist(Z["P"], Z["B"]), 8)
+keep(draw("c-power-in", "A circle of radius 7 with a point P at distance 3 from the center O and a chord AB through P", "The chord through $P$, with one piece $5$ and the other $x$.", Z, aux="OP", key="AB", circ=[("O", 7, "given")], lens="OP=3; PA=5; PB=x", at={"O": 180, "P": -45}))
+Z, o_ = cross(5.0, 8.0, 4.0, 10.0, 70)
+keep(draw("r1", "Chords AB and CD of a circle crossing at P; AP is 5, PB is 8, and the pieces of CD are t and 14 minus t", "The pieces of $CD$ are $t$ and $14-t$.", Z, key="AB", key2="CD", circ=[(o_, dist(o_, Z["A"]), "given")], lens="AP!=5; PB=8; PC+=t; PD+=14 − t", at={"P": 135}))
+r_ = 6.0; Z = {"P": (-math.sqrt(144 + 36), 0.0)}; al = bisect(lambda t: dist(Z["P"], chord(Z["P"], t, r_)[0]) - 9, .01, math.degrees(math.asin(r_ / dist(Z["P"], O))) - 1e-6)
+Z["A"], Z["B"] = chord(Z["P"], al, r_); Z["T"] = min(tangents(Z["P"], O, r_), key=lambda q: q[1]); assert near(dist(Z["A"], Z["B"]), 7) and near(dist(Z["P"], Z["T"]), 12)
+keep(draw("r2", "A tangent PT of length 12 and a secant PAB with AB equal to 7", "The tangent $PT$ and the secant $PAB$.", Z, key="PT", key2="PB", circ=[(O, r_, "given")], lens="PA+=x; AB+=7; PT=12", at={"P": 180}))
+Z = {"O": O, "P": (8.0, 0.0)}; al = bisect(lambda t: dist(Z["P"], chord(Z["P"], t, 10)[0]) - 4, 0, 90); Z["A"], Z["B"] = chord(Z["P"], al, 10); assert near(dist(Z["P"], Z["B"]), 9)
+keep(draw("r3", "A circle of radius 10 with a chord AB cut by P into pieces 4 and 9, and the segment OP", "$P$ cuts the chord $AB$ into pieces $4$ and $9$.", Z, key="AB", aux="OP OA", circ=[("O", 10, "given")], lens="PA=4; PB!=9; OA=10", at={"O": 180, "P": 215}))
+Z = {"P": (-15.0, 0.0), "A": (-9.0, 0.0), "O": O, "B": (9.0, 0.0)}
+keep(draw("r4", "A secant from P through the center O of a circle, meeting it at A and B", "With $PA=x$ and $AB=3x$, the secant passes through the center.", Z, key="PB", circ=[("O", 9, "given")], lens="PA=x", at={"P": 180, "O": -90, "A": 135, "B": 0}))
+r_ = 4.2; Z = {"P": (-math.sqrt(60 + r_ ** 2), 0.0)}; mx = math.degrees(math.asin(r_ / dist(Z["P"], O))) - 1e-6
+Z["A"], Z["B"] = chord(Z["P"], bisect(lambda t: dist(Z["P"], chord(Z["P"], t, r_)[0]) - 5, .01, mx), r_); Z["C"], Z["D"] = chord(Z["P"], -bisect(lambda t: dist(Z["P"], chord(Z["P"], t, r_)[0]) - 6, .01, mx), r_)
+assert near(dist(Z["A"], Z["B"]), 7) and near(dist(Z["C"], Z["D"]), 4)
+keep(draw("pp-reverse", "Two secants from P, one meeting the circle at A and B, the other at C and D", "The secants $PAB$ and $PCD$.", Z, key="PB", key2="PD", circ=[(O, r_, "given")], lens="PA=5; AB=7; PC=x; CD=4", at={"P": 180}))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_02.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

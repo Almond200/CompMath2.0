@@ -106,8 +106,8 @@ cyc = [(1, 0)]
 for _ in range(3): cyc.append(rot(cyc[-1]))
 pair = [(2, 4), (4, 2)]
 assert turn(2, frozenset(pair)) == frozenset(pair) and turn(1, frozenset(pair)) != frozenset(pair)
-f = Fig("board7", "A 7 by 7 board with its center marked. Four squares shaded blue, one near each side, are carried around in a cycle by a quarter turn about the center. Two squares shaded orange are placed symmetrically about the center, so a half turn swaps them",
-        "Blue: a cycle of four squares that a quarter turn carries around. Orange: two squares symmetric about the center, which a half turn swaps, so it fixes that scheme.",
+f = Fig("board7", "A 7 by 7 board with its center marked. Four squares shaded green, one near each side, are carried around in a cycle by a quarter turn about the center. Two squares shaded orange are placed symmetrically about the center, so a half turn swaps them",
+        "Green: a cycle of four squares that a quarter turn carries around. Orange: two squares symmetric about the center, which a half turn swaps, so it fixes that scheme.",
         (-0.3, 7.3, -0.3, 7.3), width=260)
 for c in cyc: sq(f, *c)
 for c in pair: sq(f, *c, "ff2")

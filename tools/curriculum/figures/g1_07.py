@@ -235,7 +235,7 @@ keep(draw("p-56", "The equilateral triangle ABC with the circle about C through 
 Z = on(A=100, B=222, C=341)
 keep(draw("p-69a", "Triangle ABC in a circle with arcs of 122, 119 and 119 degrees", "The arcs $AB$, $BC$, $CA$ have $122^\\circ$, $119^\\circ$, $119^\\circ$.", Z, given="ABCA", aux="OA OB OC", circ=[("O", 3, g)]))
 Z = on(A=70, B=160, C=235, D=330, P=115, Q=200, R=280, S=20)
-keep(draw("p-54q", "A quadrilateral ABCD in a circle with an angle inscribed in each of the four outer arcs", "Each red angle sees the whole circle except its own arc.", Z, given="ABCDA", key2="APB BQC CRD DSA", circ=[("O", 3, g)], hide="O"))
+keep(draw("p-54q", "A quadrilateral ABCD in a circle with an angle inscribed in each of the four outer arcs", "Each orange angle sees the whole circle except its own arc.", Z, given="ABCDA", key2="APB BQC CRD DSA", circ=[("O", 3, g)], hide="O"))
 Z = {"A": mul(deg(210), 3), "B": mul(deg(330), 3), "P": (0.0, 3.0), "Q": (0.0, 1.2), "S": (0.0, 5.0)}
 keep(draw("c-arcs", "Points Q inside, P on and S outside a circle, all seeing the chord AB", "$\\angle AQB>\\angle APB>\\angle ASB$.", Z, given="AB", key="APB", key2="AQB", aux="ASB", circ=[(O, 3, g)], at={"P": 60, "S": 90, "Q": 90}))
 Z = on(A=200, B=310, C=35, D=95); Z["X"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(angle_at(Z["X"], Z["A"], Z["B"]), 85)
