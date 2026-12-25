@@ -26,7 +26,7 @@
 
 ### Asked for
 
-1. **The figure pass.** A diagram for every visual problem, Checkpoint and Example of the textbooks. The first round covered all of Geometry I, II and III and about 240 visual problems of the other books. The second round (since 2026-12-25) does what it missed, by a rough estimate 150 to 200 items: G2.2 and G2.3 are done; next G2.4 to G2.6, then G1, G3, A1.5, A1.6, A2.6, A2.21, C1.7, C1.8, C2.11 and C3.7, then N2 and N3. `node tools/curriculum/figures/pass/nofig.cjs <chapter>` lists the items without one, and [the guide](tools/curriculum/figures/pass/README.md) says how to draw them.
+1. **The figure pass.** A diagram for every visual problem, Checkpoint and Example of the textbooks. The first round covered all of Geometry I, II and III and about 240 visual problems of the other books. The second round (since 2026-12-25) does what it missed, by a rough estimate 150 to 200 items: G2.2 to G2.6 are done; next G1, G3, A1.5, A1.6, A2.6, A2.21, C1.7, C1.8, C2.11 and C3.7, then N2 and N3. `node tools/curriculum/figures/pass/nofig.cjs <chapter>` lists the items without one, and [the guide](tools/curriculum/figures/pass/README.md) says how to draw them.
 
 ### Long term, when the owner asks
 

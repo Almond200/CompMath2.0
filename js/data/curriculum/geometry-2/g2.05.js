@@ -279,14 +279,18 @@ Chapter G2.6 puts figures on coordinates, where a circle is an equation and powe
       kind: "checkpoint",
       q: String.raw`$ABCD$ is a rectangle with $AB=CD=3$ and $BC=DA=4$. Compute $AB\cdot CD+AD\cdot BC-AC\cdot BD$.`,
       answer: "0",
-      solution: String.raw`$AB\cdot CD+AD\cdot BC=9+16=25$, and both diagonals are $5$, so $AC\cdot BD=25$. The difference is $0$. In general a rectangle with sides $p$, $q$ gives $p^2+q^2=AC^2$: the Pythagorean theorem.`
+      solution: String.raw`$AB\cdot CD+AD\cdot BC=9+16=25$, and both diagonals are $5$, so $AC\cdot BD=25$ ({{ref:fig:open-rect}}). The difference is $0$. In general a rectangle with sides $p$, $q$ gives $p^2+q^2=AC^2$: the Pythagorean theorem.
+
+{{fig:open-rect}}`
     },
     "c-order": {
       kind: "checkpoint",
       q: String.raw`Points $P$, $Q$, $R$, $S$ lie on a circle in the order $P$, $R$, $Q$, $S$. Which equation does Ptolemy's theorem give?`,
       choices: [String.raw`$PQ\cdot RS=PR\cdot QS+PS\cdot QR$`, String.raw`$PR\cdot QS=PQ\cdot RS+PS\cdot QR$`, String.raw`$PS\cdot QR=PQ\cdot RS+PR\cdot QS$`],
       answer: "A",
-      solution: String.raw`In the order $P$, $R$, $Q$, $S$ the sides are $PR$, $RQ$, $QS$, $SP$, and the diagonals are $PQ$ and $RS$. The opposite pairs of sides are $PR$, $QS$ and $RQ$, $SP$.`
+      solution: String.raw`In the order $P$, $R$, $Q$, $S$ the sides are $PR$, $RQ$, $QS$, $SP$, and the diagonals are $PQ$ and $RS$ ({{ref:fig:c-order}}). The opposite pairs of sides are $PR$, $QS$ and $RQ$, $SP$.
+
+{{fig:c-order}}`
     },
     "c-equilateral": {
       kind: "checkpoint",
@@ -360,22 +364,28 @@ __The diagonal.__ Then $BD=\dfrac{24}{5}$. Check another way: $BD$ is twice the 
       kind: "practice",
       problem: String.raw`$ABC$ is an equilateral triangle with side $7$, and $P$ is a point inside the angle $BAC$, on the other side of line $BC$ from $A$, with $PB+PC=8$. Find the largest possible value of $PA$.`,
       answer: "8",
-      solution: String.raw`__The bound.__ $ABPC$ is a convex quadrilateral (segment $AP$ crosses $BC$), so the {{ref:thm-ptolemy-ineq}} gives $PA\cdot BC\le AB\cdot PC+AC\cdot PB$, that is, $PA\le PB+PC=8$.
+      solution: String.raw`__The bound.__ $ABPC$ is a convex quadrilateral (segment $AP$ crosses $BC$), so the {{ref:thm-ptolemy-ineq}} gives $PA\cdot BC\le AB\cdot PC+AC\cdot PB$, that is, $PA\le PB+PC=8$ ({{ref:fig:pp-largest}}).
 
-__Reaching it.__ Equality needs $P$ on arc $BC$ of the circumcircle, where $PA=PB+PC$ by the {{ref:cor-equilateral}}; so we need a point of the arc with $PA=8$. As $P$ moves along the arc from $B$ to its midpoint, $PA$ grows from $AB=7$ to the diameter $\tfrac{14}{\sqrt3}\approx8.08$, so it passes $8$. At that point $PB+PC=PA=8$, and the largest value is $8$.`
+__Reaching it.__ Equality needs $P$ on arc $BC$ of the circumcircle, where $PA=PB+PC$ by the {{ref:cor-equilateral}}; so we need a point of the arc with $PA=8$. As $P$ moves along the arc from $B$ to its midpoint, $PA$ grows from $AB=7$ to the diameter $\tfrac{14}{\sqrt3}\approx8.08$, so it passes $8$. At that point $PB+PC=PA=8$, and the largest value is $8$.
+
+{{fig:pp-largest}}`
     },
     "pp-amgm": {
       kind: "practice",
       problem: String.raw`The sides of a convex quadrilateral satisfy $AB^2+BC^2+CD^2+DA^2=50$. Find the largest possible value of $AC\cdot BD$.`,
       answer: "25",
-      solution: String.raw`By the {{ref:thm-ptolemy-ineq}} and AM–GM, $AC\cdot BD\le AB\cdot CD+AD\cdot BC\le\tfrac12\left(AB^2+CD^2\right)+\tfrac12\left(AD^2+BC^2\right)=25$. Both steps are equalities for a square ($AB=CD$, $AD=BC$, cyclic) with side $\tfrac5{\sqrt2}$, whose diagonals are $5$. So the largest value is $25$.`
+      solution: String.raw`By the {{ref:thm-ptolemy-ineq}} and AM–GM, $AC\cdot BD\le AB\cdot CD+AD\cdot BC\le\tfrac12\left(AB^2+CD^2\right)+\tfrac12\left(AD^2+BC^2\right)=25$ ({{ref:fig:pp-amgm}}). Both steps are equalities for a square ($AB=CD$, $AD=BC$, cyclic) with side $\tfrac5{\sqrt2}$, whose diagonals are $5$. So the largest value is $25$.
+
+{{fig:pp-amgm}}`
     },
     "c-converse": {
       kind: "checkpoint",
       q: String.raw`A rhombus has side $5$ and diagonals $6$ and $8$. Is it cyclic?`,
       choices: ["Yes", "No"],
       answer: "B",
-      solution: String.raw`$AC\cdot BD=48$, but $AB\cdot CD+AD\cdot BC=25+25=50$. The equality of the {{ref:thm-ptolemy-converse}} fails, and by {{ref:thm-ptolemy}} a cyclic quadrilateral would satisfy it. (Directly: a cyclic parallelogram is a rectangle, and this rhombus has unequal diagonals.)`
+      solution: String.raw`$AC\cdot BD=48$, but $AB\cdot CD+AD\cdot BC=25+25=50$ ({{ref:fig:c-converse}}). The equality of the {{ref:thm-ptolemy-converse}} fails, and by {{ref:thm-ptolemy}} a cyclic quadrilateral would satisfy it. (Directly: a cyclic parallelogram is a rectangle, and this rhombus has unequal diagonals.)
+
+{{fig:c-converse}}`
     },
     "ex-pompeiu": {
       kind: "example",
@@ -435,7 +445,9 @@ __The number.__ This is the golden ratio $\varphi\approx1.618$. The same quadril
       kind: "checkpoint",
       q: String.raw`A regular pentagon has diagonals of length $2$. Find its side.`,
       answer: "sqrt(5)-1",
-      solution: String.raw`By {{ref:ex-pentagon}}, diagonal $=\varphi\cdot$side, so the side is $\dfrac{2}{\varphi}=\dfrac{4}{1+\sqrt5}=\sqrt5-1$.`
+      solution: String.raw`By {{ref:ex-pentagon}}, diagonal $=\varphi\cdot$side, so the side is $\dfrac{2}{\varphi}=\dfrac{4}{1+\sqrt5}=\sqrt5-1$ ({{ref:fig:c-pentagon}}).
+
+{{fig:c-pentagon}}`
     },
     "c-simson": {
       kind: "checkpoint",
@@ -483,7 +495,9 @@ __Parallel.__ So $\angle EDQ=\angle AQD$. The points $E$ and $A$ are on opposite
       kind: "checkpoint",
       q: String.raw`Find the length of the median to the hypotenuse of a right triangle with legs $6$ and $8$.`,
       answer: "5",
-      solution: String.raw`By the {{ref:cor-median}}, $m^2=\dfrac{2\cdot36+2\cdot64-100}{4}=25$, so $m=5$: half the hypotenuse, as it must be (the midpoint of the hypotenuse is the circumcenter).`
+      solution: String.raw`By the {{ref:cor-median}}, $m^2=\dfrac{2\cdot36+2\cdot64-100}{4}=25$, so $m=5$: half the hypotenuse, as it must be (the midpoint of the hypotenuse is the circumcenter) ({{ref:fig:c-median}}).
+
+{{fig:c-median}}`
     },
     "ex-lehigh05": {
       kind: "example", slug: "2005-lehigh-math-contest-31",
@@ -533,7 +547,9 @@ Multiplying by $d$: $a\left(d^2+mn\right)=b^2m+c^2n$.
       kind: "checkpoint",
       q: String.raw`A cyclic quadrilateral has sides $2$, $3$, $4$, $5$ in some order. Find its area.`,
       answer: "2sqrt(30)",
-      solution: String.raw`$s=7$, and by {{ref:thm-brahmagupta}} $K^2=5\cdot4\cdot3\cdot2=120$, so $K=2\sqrt{30}$. The order of the sides does not matter.`
+      solution: String.raw`$s=7$, and by {{ref:thm-brahmagupta}} $K^2=5\cdot4\cdot3\cdot2=120$, so $K=2\sqrt{30}$ ({{ref:fig:c-brahmagupta}}). The order of the sides does not matter.
+
+{{fig:c-brahmagupta}}`
     },
     "ex-ahsme90": {
       kind: "example", slug: "1990-ahsme-28",
@@ -549,7 +565,9 @@ __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110
     "p-bmt16": {
       kind: "practice", slug: "2016-bmt-geometry-2",
       answer: "42", prompt: "Enter the area.",
-      solution: String.raw`$s=13$, and {{ref:thm-brahmagupta}} gives $K^2=7\cdot6\cdot6\cdot7$, so $K=42$. (Directly: the kite is symmetric about $AC$, which is then a diameter, so the angle at $B$ is right and $K=2\cdot\tfrac12\cdot6\cdot7$.)`
+      solution: String.raw`$s=13$, and {{ref:thm-brahmagupta}} gives $K^2=7\cdot6\cdot6\cdot7$, so $K=42$ ({{ref:fig:p-bmt16}}). (Directly: the kite is symmetric about $AC$, which is then a diameter, so the angle at $B$ is right and $K=2\cdot\tfrac12\cdot6\cdot7$.)
+
+{{fig:p-bmt16}}`
     },
     "p-lehigh12b": {
       kind: "practice", slug: "2012-lehigh-math-contest-13",
@@ -569,24 +587,32 @@ __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110
       kind: "practice",
       problem: String.raw`A cyclic quadrilateral $ABCD$ has $AB=3$, $BC=4$, $CD=5$ and $DA=6$. Find $AC\cdot BD$.`,
       answer: "39",
-      solution: String.raw`By {{ref:thm-ptolemy}}, $AC\cdot BD=AB\cdot CD+AD\cdot BC=15+24=39$, whatever the individual diagonals are.`
+      solution: String.raw`By {{ref:thm-ptolemy}}, $AC\cdot BD=AB\cdot CD+AD\cdot BC=15+24=39$, whatever the individual diagonals are ({{ref:fig:r-ptolemy}}).
+
+{{fig:r-ptolemy}}`
     },
     "r-median": {
       kind: "practice",
       problem: String.raw`A triangle has sides $5$, $6$, $7$. Find the length of the median to the side of length $6$.`,
       answer: "2sqrt(7)",
-      solution: String.raw`By the {{ref:cor-median}}, $m^2=\dfrac{2\cdot25+2\cdot49-36}{4}=28$, so $m=2\sqrt7$.`
+      solution: String.raw`By the {{ref:cor-median}}, $m^2=\dfrac{2\cdot25+2\cdot49-36}{4}=28$, so $m=2\sqrt7$ ({{ref:fig:r-median}}).
+
+{{fig:r-median}}`
     },
     "r-lehigh12": {
       kind: "practice", slug: "2012-lehigh-math-contest-35",
       answer: "sqrt(95)", prompt: "Enter the length.",
-      solution: String.raw`$C$ is the midpoint of $BD$, so $AC$ is a median of triangle $ABD$, with $BD=8$. The {{ref:cor-median}} gives $36=\dfrac{2\cdot9+2\,AD^2-64}{4}$, so $AD^2=95$ and $AD=\sqrt{95}$.`
+      solution: String.raw`$C$ is the midpoint of $BD$, so $AC$ is a median of triangle $ABD$, with $BD=8$ ({{ref:fig:r-lehigh12}}). The {{ref:cor-median}} gives $36=\dfrac{2\cdot9+2\,AD^2-64}{4}$, so $AD^2=95$ and $AD=\sqrt{95}$.
+
+{{fig:r-lehigh12}}`
     },
     "r-pitot": {
       kind: "practice",
       problem: String.raw`A quadrilateral with an incircle of radius $2$ has sides $5$, $6$, $8$ and a fourth side. Find its area, given that the sides $5$ and $8$ are opposite.`,
       answer: "26",
-      solution: String.raw`Pitot's theorem: the fourth side is $5+8-6=7$, so $s=13$ and $K=rs=26$.`
+      solution: String.raw`Pitot's theorem: the fourth side is $5+8-6=7$, so $s=13$ and $K=rs=26$ ({{ref:fig:r-pitot}}).
+
+{{fig:r-pitot}}`
     },
     "r-converse": {
       kind: "practice",

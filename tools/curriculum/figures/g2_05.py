@@ -271,6 +271,45 @@ z = math.sqrt(165) - 9; d = 2 * math.degrees(math.acos((z + 20) / 44)); R = 11 /
 keep(draw("ch-aime01", "Four points on a circle, each d degrees after the one before, with the quadrilateral and its diagonals", "Ptolemy's theorem is applied to $P_0P_1P_2P_3$. The marked chords are $22$, and the dashed diagonals have length $y$.", Z, given="P₀P₁P₂P₃", key="P₀P₃", aux="P₀P₂ P₁P₃", circ=[(O, R, "given")], ticks="P₀P₁ P₁P₂ P₂P₃", lens="P₁P₂!=22; P₀P₃=z", at={"P₀": 110, "P₃": 70}))
 T = tri(6, 5, 5.6); T["X"] = (3.0, -3 * math.sqrt(3)); T["P"] = (2.6, 1.5); s = sum(dist(T["P"], T[k]) for k in "ABC"); assert s > dist(T["A"], T["X"]) and dist(T["P"], T["B"]) + dist(T["P"], T["C"]) > dist(T["P"], T["X"])
 keep(draw("ch-fermat", "Triangle ABC with the equilateral triangle BCX outside it and a point P inside", "$PBXC$ is a convex quadrilateral, and $PB+PC\\ge PX$.", T, given="ABCA", key="AP PX", key2="PB PC", aux="BXC", at={"P": 20}))
+# more figures, 2026-12-25
+O = (0.0, 0.0)
+def cycq(a, b, c, d):                                                # cyclic ABCD with AB = a, BC = b, CD = c, DA = d; the center is O
+    x = math.degrees(math.acos((a * a + b * b - c * c - d * d) / (2 * (a * b + c * d)))); Z = {"B": (0.0, 0.0), "C": (float(b), 0.0), "A": mul(deg(x), a)}
+    o = circum(Z["A"], Z["B"], Z["C"]); R = dist(o, Z["B"]); D = [p for p in circle_circle(Z["A"], d, Z["C"], c) if near(dist(o, p), R)]
+    Z["D"] = max(D, key=lambda p: dist(p, Z["B"])); assert near(dist(Z["C"], Z["D"]), c) and near(dist(Z["D"], Z["A"]), d); return Z, o, R
+Z = {"A": (0.0, 3.0), "B": (0.0, 0.0), "C": (4.0, 0.0), "D": (4.0, 3.0)}
+keep(draw("open-rect", "A 3 by 4 rectangle ABCD with its diagonals, in its circumscribed circle", "Both diagonals of the rectangle are $5$.", Z, given="ABCDA", key="AC BD", circ=[((2, 1.5), 2.5, "aux")], lens="AB=3; BC!=4"))
+Z = cyc("PRQS", (150, 60, 330, 220))
+keep(draw("c-order", "Points P, R, Q, S in this order on a circle; PQ and RS are the diagonals", "In the order $P$, $R$, $Q$, $S$ the diagonals are $PQ$ and $RS$.", Z, given="PRQSP", key="PQ RS", circ=[(O, 1, "given")]))
+s_ = 7.0; Z = {"B": (0.0, 0.0), "C": (s_, 0.0), "A": (s_ / 2, s_ * math.sqrt(3) / 2)}; o_ = circum(Z["A"], Z["B"], Z["C"]); R_ = dist(o_, Z["A"])
+al = bisect(lambda t: dist(add(o_, mul(deg(t), R_)), Z["B"]) + dist(add(o_, mul(deg(t), R_)), Z["C"]) - 8, 211, 270); Z["P"] = add(o_, mul(deg(al), R_)); assert near(dist(Z["P"], Z["A"]), 8, 1e-5)
+keep(draw("pp-largest", "An equilateral triangle ABC with P on the arc BC of its circumcircle", "The largest $PA$: $P$ is on arc $BC$, where $PA=PB+PC$.", Z, given="ABCA", key="PA", key2="PB PC", circ=[(o_, R_, "aux")], lens="AC=7", at={"P": -100}))
+h_ = 2.5; Z = {"A": (0.0, h_), "B": (-h_, 0.0), "C": (0.0, -h_), "D": (h_, 0.0)}
+keep(draw("pp-amgm", "A square with its two diagonals of length 5, in a circle", "Both steps are equalities for this square, whose diagonals are $5$.", Z, given="ABCDA", key="AC", key2="BD", circ=[(O, h_, "aux")]))
+Z = {"A": (-4.0, 0.0), "B": (0.0, 3.0), "C": (4.0, 0.0), "D": (0.0, -3.0)}; o_ = circum(Z["A"], Z["B"], Z["C"]); Z["M"] = O; assert dist(o_, Z["D"]) < dist(o_, Z["A"])
+keep(draw("c-converse", "A rhombus ABCD with side 5 and diagonals 6 and 8; the circle through A, B and C misses D", "The circle through $A$, $B$ and $C$ misses $D$.", Z, given="ABCDA", key="AC", key2="BD", circ=[(o_, dist(o_, Z["A"]), "aux")], right="M:BC", lens="AB!=5; MC=4; BM=3", hide="M", box=(-6.2, 6.2, -5.5, 4.6), width=330, crop=True))
+H = dict(zip("ABCDE", ngon(5))); assert near(dist(H["A"], H["C"]) / dist(H["A"], H["B"]), (1 + math.sqrt(5)) / 2)
+keep(draw("c-pentagon", "A regular pentagon ABCDE with one side x and one diagonal of length 2", "The ratio of diagonal to side is $\\varphi$.", H, given="ABCDEA", key="AC", key2="AB", lens="AC=2; AB=x"))
+Z = {"C": (0.0, 0.0), "A": (0.0, 6.0), "B": (8.0, 0.0)}; Z["M"] = mid(Z["A"], Z["B"]); assert near(dist(Z["C"], Z["M"]), 5)
+keep(draw("c-median", "A right triangle with legs 6 and 8 and the median to its hypotenuse", "The midpoint $M$ of the hypotenuse is equally far from $A$, $B$ and $C$.", Z, given="ABCA", key="CM", right="C:AB", ticks="AM MB", lens="AC=6; CB=8; CM=m"))
+Z, o_, R_ = cycq(2.0, 3.0, 4.0, 5.0); assert near(polyarea([Z[k] for k in "ABCD"]) ** 2, 120)
+keep(draw("c-brahmagupta", "A cyclic quadrilateral with sides 2, 3, 4 and 5", "One order of the four sides. Every other order gives the same area.", Z, given="ABCDA", circ=[(o_, R_, "aux")], fill="ABCD", lens="AB=2; BC+=3; CD=4; DA=5"))
+Z = {"A": (0.0, 0.0), "C": (math.sqrt(85), 0.0)}; e_, f_ = circle_circle(Z["A"], 6, Z["C"], 7); Z["B"], Z["D"] = (e_, f_) if e_[1] > 0 else (f_, e_); assert near(angle_at(Z["B"], Z["A"], Z["C"]), 90)
+keep(draw("p-bmt16", "The kite ABCD with sides 6, 7, 7, 6; its axis AC is a diameter of the circle", "The kite is symmetric about $AC$, a diameter.", Z, given="ABCDA", key="AC", circ=[(mid(Z["A"], Z["C"]), math.sqrt(85) / 2, "aux")], right="B:AC D:AC", lens="AB!=6; BC!=7; CD!=7; DA!=6"))
+Z, o_, R_ = cycq(3.0, 4.0, 5.0, 6.0); assert near(dist(Z["A"], Z["C"]) * dist(Z["B"], Z["D"]), 39)
+keep(draw("r-ptolemy", "A cyclic quadrilateral ABCD with sides 3, 4, 5, 6 and its diagonals", "Opposite sides are $3$ and $5$, and $4$ and $6$.", Z, given="ABCDA", key="AC BD", circ=[(o_, R_, "aux")], lens="AB+=3; BC+=4; CD=5; DA=6"))
+Z = tri(6, 7, 5); Z["M"] = mid(Z["B"], Z["C"]); assert near(dist(Z["A"], Z["M"]) ** 2, 28)
+keep(draw("r-median", "A triangle with sides 5, 6 and 7 and the median to the side of length 6", "The median $AM$ to the side $BC=6$.", Z, given="ABCA", key="AM", ticks="BM MC", lens="AB=5; AC=7; AM=m"))
+Z = tri(4, 6, 3); Z["D"] = (8.0, 0.0); assert near(dist(Z["A"], Z["D"]) ** 2, 95)
+keep(draw("r-lehigh12", "Triangle ABC with BC extended through C to D so that CD equals BC", "$AC$ is the median of triangle $ABD$.", Z, given="AB BD", key="AC", key2="AD", ticks="BC CD", lens="AB=3; AC!=6", at={"C": -90}))
+def gap(a): return sum(math.degrees(math.atan(2 / x)) for x in (a, 5 - a, 1 + a, 7 - a)) - 180
+a_ = bisect(gap, .05, 2); te = (a_, 5 - a_, 1 + a_, 7 - a_); q = [0.0]
+for x in te: q.append(q[-1] + 180 - 2 * math.degrees(math.atan(2 / x)))
+assert near(q[-1], 360, 1e-5); V = []                                # touch points at angles q; vertex k between touch points k and k + 1
+for k in range(4): V.append(mul(deg((q[k] + q[k + 1]) / 2), math.hypot(2, te[k])))
+Z = dict(zip("ABCD", [rot(v, O, 60) for v in V])); assert near(dist(Z["A"], Z["B"]), 5, 1e-5) and near(dist(Z["B"], Z["C"]), 6, 1e-5) and near(dist(Z["C"], Z["D"]), 8, 1e-5) and near(dist(Z["D"], Z["A"]), 7, 1e-5)
+Z["I"] = O; Z["F"] = foot(O, Z["C"], Z["D"])
+keep(draw("r-pitot", "A quadrilateral with sides 5, 6, 8 and x around its inscribed circle of radius 2", "All four sides touch the circle of radius $2$. The sides $5$ and $8$ are opposite.", Z, given="ABCDA", aux="IF", circ=[("I", 2, "key")], right="F:IC", lens="AB=5; BC=6; CD=8; DA=x; IF=2", hide="F", at={"I": 150}))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_05.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

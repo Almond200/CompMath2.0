@@ -312,6 +312,40 @@ keep(draw("ch-lehigh24", "The circle of radius 3 about the origin and the circle
 A, B = O, (1.0, 2.0); u = unit(B); s5 = math.sqrt(5); X, Y = mul(u, -1), mul(u, s5 + 2); m_ = mid(X, Y); r = (3 + s5) / 2; assert near(r, dist(m_, A) + 1) and near(r, dist(m_, B) + 2)
 Z = {"A": A, "B": B, "X": X, "Y": Y}
 keep(draw("ch-lehigh05", "The circles of radius 1 about the origin and radius 2 about (1, 2) inside the smallest circle that contains both", "The centers are $A=(0,0)$ and $B=(1,2)$. The diameter $XY$ of the large circle is $1+\\sqrt5+2$.", Z, key="XY", circ=[(A, 1, "given"), (B, 2, "given"), (m_, r, "key")], at={"A": -20, "B": 0}))
+# more figures, 2026-12-25
+O = (0.0, 0.0)
+def cut(a, b, c, x0, x1, y0, y1):                                    # the part of the line ax + by = c in a box
+    q = []
+    if abs(b) > 1e-9: q += [(x, (c - a * x) / b) for x in (x0, x1)]
+    if abs(a) > 1e-9: q += [((c - b * y) / a, y) for y in (y0, y1)]
+    q = sorted({(round(x, 9), round(y, 9)) for x, y in q if x0 - 1e-6 <= x <= x1 + 1e-6 and y0 - 1e-6 <= y <= y1 + 1e-6}); return q[0], q[-1]
+Z = {"R": (6.0, 0.0), "S": (0.0, 8.0), "Q": O, "M": (3.0, 4.0)}
+keep(draw("open-which", "The circle through (0,0), (6,0) and (0,8), with the segment from (6,0) to (0,8) as a diameter", "The right angle at the origin stands on a diameter.", Z, given="RQS", key="RS", circ=[("M", 5, "given")], right="Q:RS", names={"R": "(6, 0)", "S": "(0, 8)", "Q": "(0, 0)", "M": "(3, 4)"}, at={"R": -30, "S": 150, "Q": 215, "M": 30}))
+Z = {"P": (1.0, 2.0)}; l_ = cut(3, 4, 1, -2, 3, -2, 2); Z["U"], Z["V"] = l_; Z["F"] = foot(Z["P"], *l_); assert near(dist(Z["P"], Z["F"]), 2)
+keep(draw("c-dist", "The point (1,2), the line 3x + 4y = 1 and the perpendicular from the point to the line", "The distance is measured along the perpendicular.", Z, given="UV", key="PF", right="F:PV", axes=(-2, 3, -2, 2.6), names={"P": "(1, 2)", "F": ""}, hide="UV", at={"P": 60}, lens="PF+=2"))
+Z = {"U": (0.0, 5.0), "V": (12.0, 0.0), "O": O}; Z["F"] = foot(O, Z["U"], Z["V"]); assert near(dist(O, Z["F"]), 60 / 13)
+keep(draw("p-ahsme61b", "The line 5x + 12y = 60 with intercepts (0,5) and (12,0), and the perpendicular to it from the origin", "The nearest point of the line is the foot $F$ of the perpendicular from the origin.", Z, given="UV", key="OF", right="F:OV", axes=(-1, 13, -1, 6), names={"U": "5", "V": "12"}, at={"U": 200, "V": -90, "O": 220, "F": 60}))
+Z = {"P": (3.0, 1.0), "M": (1.0, -2.0), "Q": (-1.0, -5.0)}
+keep(draw("c-reflect", "The point (3,1), its image (-1,-5) and their midpoint (1,-2)", "$(1,-2)$ is the midpoint of the point and its image.", Z, key="PQ", ticks="PM MQ", axes=(-2, 4, -5.5, 2), names={"P": "(3, 1)", "M": "(1, −2)", "Q": "(−1, −5)"}, at={"P": 20, "M": -10, "Q": -10}))
+b1 = cut(1, -3, -11, -12, 4, -6, 6); b2 = cut(1, 3, -11, -12, 4, -6, 6)
+Z = {"A": b1[0], "B": b1[1], "C": b2[0], "D": b2[1], "E": (-11.0, 0.0)}
+keep(draw("p-ahsme92", "The line x - 3y + 11 = 0 and its mirror image in the x-axis", "The line (solid) and its image, which meet on the $x$-axis.", Z, given="AB", key="CD", axes=(-12.5, 4.5, -6, 6), hide="ABCDE"))
+Z = {"M": (3.0, -2.0), "P": (6.0, 2.0)}; assert near(dist(Z["M"], Z["P"]), 5)
+keep(draw("c-radius", "The circle with center (3,-2) and radius 5", "Center $(3,-2)$ and radius $5$.", Z, key="MP", circ=[("M", 5, "given")], axes=(-3, 9, -8, 4), names={"M": "(3, −2)", "P": ""}, at={"M": -90}, lens="MP!=5"))
+Z = {"M": (1.0, 1.0), "P": (4.0, 5.0)}
+keep(draw("c-classify", "The circle with center (1,1) and radius 5, and the point (4,5) on it", "$(4,5)$ is at distance $5$ from the center.", Z, key="MP", circ=[("M", 5, "given")], axes=(-5, 7, -5, 7), names={"M": "(1, 1)", "P": "(4, 5)"}, at={"M": -60, "P": 45}, lens="MP!=5"))
+Z = {"M": (1.0, 2.0), "P": (7.0, 1.0)}; Z["A"], Z["B"] = chord(Z["P"], 162, 5, Z["M"]); assert near(dist(Z["P"], Z["A"]) * dist(Z["P"], Z["B"]), 12)
+keep(draw("p-power", "The point P = (7,1) outside a circle and a secant from P meeting it at A and B", "Every line through $P$ that meets the circle gives the same product.", Z, given="", key="PB", circ=[("M", 5, "given")], axes=(-5, 9, -4, 8), names={"M": ""}, hide="M", at={"P": -30, "A": 50}))
+c_ = 4.0; l_ = cut(1, -1, -c_, -5, 2, -2, 6); Z = {"O": O, "T": (-2.0, 2.0), "U": l_[0], "V": l_[1]}; assert near(dist(O, foot(O, *l_)), math.sqrt(8))
+keep(draw("c-tangent", "The line y = x + 4 tangent to the circle with center O and radius root 8", "The radius to the point of tangency is perpendicular to the line.", Z, given="UV", key="OT", circ=[("O", math.sqrt(8), "given")], right="T:OV", axes=(-4.5, 4, -3.5, 6), hide="UV", at={"T": 160, "O": -45}))
+r2 = math.sqrt(2); Z = {"O": O, "T": (r2 / 2, r2 / 2), "U": (-.3, r2 + .3), "V": (r2 + .3, -.3)}
+keep(draw("p-utah18", "The line x + y = a tangent to the unit circle in the first quadrant", "The distance from $O$ to the line is the radius $1$.", Z, given="UV", key="OT", circ=[("O", 1, "given")], right="T:OV", axes=(-1.3, 2, -1.3, 2), hide="UV", lens="OT!=1", at={"O": 215, "T": 45}))
+Z = {"O": O, "M": (3.0, 4.0)}; Z["T"] = mul(deg(math.degrees(math.atan2(4, 3))), 3)
+keep(draw("p-tangent-param", "The circle with center O and radius 3 and the circle with center (3,4) and radius 2, touching from outside", "The centers are $3+2=5$ apart.", Z, key="OM", circ=[("O", 3, "given"), ("M", 2, "given")], axes=(-3.5, 5.5, -3.5, 6.5), names={"M": "(3, 4)", "T": ""}, at={"O": 215, "M": 30}, lens="OT!=3; TM!=2"))
+d_ = math.sqrt(49); Z = {"A": (4.0, -3.0), "B": (-3.0, 4.0), "U": (5.2, -4.2), "V": (-4.2, 5.2)}; assert near(dist(O, Z["A"]), 5) and near(dist(O, Z["B"]), 5)
+keep(draw("r-ahsme57", "The line x + y = 1 crossing the circle with center at the origin and radius 5", "The solutions are the chord without its two endpoints.", Z, aux="UA BV", key="AB", circ=[(O, 5, "aux")], axes=(-5.8, 5.8, -5.8, 5.8), names={"A": "(4, −3)", "B": "(−3, 4)"}, hide="UV", at={"A": -10, "B": 200}))
+c1, r1, c2, r2_ = (3.0, -2.0), 4.0, (-2.0, 2.0), 5.0; q = sorted(circle_circle(c1, r1, c2, r2_)); Z = {"A": q[0], "B": q[1]}; assert near((q[1][1] - q[0][1]) / (q[1][0] - q[0][0]), 1.25)
+keep(draw("r-lehigh01b", "Two circles meeting at A and B, and the common chord AB", "The line through $A$ and $B$ is where the two equations agree.", Z, key="AB", circ=[(c1, r1, "given"), (c2, r2_, "given")], axes=(-7.5, 7.5, -6.5, 7.5), at={"A": 215, "B": 60}))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_06.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

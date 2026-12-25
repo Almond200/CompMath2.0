@@ -199,7 +199,9 @@ Chapter G2.5 replaces many of these angle chases with single equations among len
       q: String.raw`In a figure, $\angle ABD=\angle ACD=90^\circ$. Which four points does that make concyclic?`,
       choices: [String.raw`$A$, $B$, $C$, $D$, on the circle with diameter $AD$`, String.raw`$A$, $B$, $C$, $D$, on the circle with diameter $BC$`, String.raw`None: right angles at different vertices give no circle`, String.raw`$B$, $C$ and the midpoint of $AD$ only`],
       answer: "A",
-      solution: String.raw`Both right angles stand on the segment $AD$: $B$ and $C$ see $AD$ at right angles, so both lie on the circle with diameter $AD$ (the common-segment test, Section G2.3.3).`
+      solution: String.raw`Both right angles stand on the segment $AD$: $B$ and $C$ see $AD$ at right angles, so both lie on the circle with diameter $AD$ (the common-segment test, Section G2.3.3) ({{ref:fig:open-choose}}).
+
+{{fig:open-choose}}`
     },
     "c-hidden": {
       kind: "checkpoint",
@@ -255,7 +257,9 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
       q: String.raw`Chord $AB$ cuts off an arc of $100^\circ$, and $C$ moves along the other arc toward $A$. What happens to $\angle ACB$?`,
       choices: [String.raw`It stays $50^\circ$`, String.raw`It grows toward $90^\circ$`, String.raw`It shrinks toward $0^\circ$`, String.raw`It grows toward $100^\circ$`],
       answer: "A",
-      solution: String.raw`An inscribed angle depends only on its arc, so it stays $\tfrac12\cdot100^\circ=50^\circ$ wherever $C$ is on that arc. In the limit, the angle between the tangent at $A$ and the chord $AB$ is still $50^\circ$: that is the {{ref:thm-tc}}.`
+      solution: String.raw`An inscribed angle depends only on its arc, so it stays $\tfrac12\cdot100^\circ=50^\circ$ wherever $C$ is on that arc ({{ref:fig:c-limit}}). In the limit, the angle between the tangent at $A$ and the chord $AB$ is still $50^\circ$: that is the {{ref:thm-tc}}.
+
+{{fig:c-limit}}`
     },
     "ex-vertex": {
       kind: "example",
@@ -273,7 +277,9 @@ __A similarity for later.__ Triangles $PAB$ and $PCA$ share the angle at $P$, an
       kind: "checkpoint",
       q: String.raw`The tangent at $A$ to a circle makes an angle of $35^\circ$ with the chord $AB$. Find the inscribed angle $\angle ACB$ for a point $C$ on the arc on the other side, in degrees.`,
       answer: "35",
-      solution: String.raw`By the {{ref:thm-tc}} they are equal: $35^\circ$. (The arc inside the angle is $70^\circ$.)`
+      solution: String.raw`By the {{ref:thm-tc}} they are equal: $35^\circ$ ({{ref:fig:c-tc}}). (The arc inside the angle is $70^\circ$.)
+
+{{fig:c-tc}}`
     },
     "ex-mbmt22": {
       kind: "example", slug: "2022-mbmt-upper-geometry-7",
@@ -314,7 +320,9 @@ The central angle on that arc is $\angle DOE=80^\circ$. (The arc inside $\angle 
       kind: "checkpoint",
       q: String.raw`Chords $AC$ and $BD$ of a circle are perpendicular, and arc $AB$ (the one not containing $C$ or $D$) is $70^\circ$. Find arc $CD$ in degrees.`,
       answer: "110",
-      solution: String.raw`Let the chords cross at $P$. The angle between crossing chords is half the sum of the arcs they cut off, so $90^\circ=\angle APB=\tfrac12(70^\circ+\overset{\frown}{CD})$, and arc $CD=110^\circ$.`
+      solution: String.raw`Let the chords cross at $P$ ({{ref:fig:c-arcs}}). The angle between crossing chords is half the sum of the arcs they cut off, so $90^\circ=\angle APB=\tfrac12(70^\circ+\overset{\frown}{CD})$, and arc $CD=110^\circ$.
+
+{{fig:c-arcs}}`
     },
     "ex-perp": {
       kind: "example",
@@ -331,26 +339,34 @@ __A check with the other pair.__ $BC^2=4^2+8^2=80$ and $DA^2=4^2+2^2=20$ also ad
     "p-ahsme57": {
       kind: "practice", slug: "1957-ahsme-46",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The chords cross at right angles, so by the {{ref:thm-perp}} the diameter $2R$ satisfies $4R^2=3^2+4^2+6^2+2^2=65$ (one side from each pair of adjacent pieces, as in {{ref:ex-perp}}). So the diameter is $\sqrt{65}$, choice (E). (The pieces are consistent: $3\cdot4=6\cdot2$.)`
+      solution: String.raw`The chords cross at right angles, so by the {{ref:thm-perp}} the diameter $2R$ satisfies $4R^2=3^2+4^2+6^2+2^2=65$ (one side from each pair of adjacent pieces, as in {{ref:ex-perp}}) ({{ref:fig:p-ahsme57}}). So the diameter is $\sqrt{65}$, choice (E). (The pieces are consistent: $3\cdot4=6\cdot2$.)
+
+{{fig:p-ahsme57}}`
     },
     "pp-arcs": {
       kind: "practice",
       problem: String.raw`Chords $AC$ and $BD$ are perpendicular, with $A$, $B$, $C$, $D$ in this order on the circle. Arc $AB$ is $80^\circ$ and arc $BC$ is $130^\circ$. Find arc $DA$ in degrees.`,
       answer: "50",
-      solution: String.raw`By the {{ref:thm-perp}}, $\overset{\frown}{BC}+\overset{\frown}{DA}=180^\circ$, so arc $DA=50^\circ$. (And arc $CD=100^\circ$; the four add to $360^\circ$.)`
+      solution: String.raw`By the {{ref:thm-perp}}, $\overset{\frown}{BC}+\overset{\frown}{DA}=180^\circ$, so arc $DA=50^\circ$ ({{ref:fig:pp-arcs}}). (And arc $CD=100^\circ$; the four add to $360^\circ$.)
+
+{{fig:pp-arcs}}`
     },
     "pp-radius": {
       kind: "practice",
       problem: String.raw`Perpendicular chords $AC$ and $BD$ cross inside a circle, with $AB=6$ and $CD=8$. Find the radius.`,
       answer: "5",
-      solution: String.raw`$4R^2=AB^2+CD^2=100$ by the {{ref:thm-perp}}, so $R=5$. The position of the crossing point does not matter.`
+      solution: String.raw`$4R^2=AB^2+CD^2=100$ by the {{ref:thm-perp}}, so $R=5$ ({{ref:fig:pp-radius}}). The position of the crossing point does not matter.
+
+{{fig:pp-radius}}`
     },
     "c-signs": {
       kind: "checkpoint",
       q: String.raw`Lines $AB$ and $CD$ meet at $P$. $P$ lies between $A$ and $B$, but $C$ and $D$ are on the same side of $P$, and $PA\cdot PB=PC\cdot PD$ as lengths. Can $A$, $B$, $C$, $D$ be concyclic?`,
       choices: ["Yes, always", "No: the signed products have opposite signs", "Only if the lines are perpendicular", "Only if PA = PC"],
       answer: "B",
-      solution: String.raw`For concyclic points the signed products along the two lines both equal the power of $P$ (Section G2.2.5). Here one signed product is negative ($A$, $B$ on opposite sides of $P$) and the other positive, so they cannot both equal one number. $P$ would have to be inside and outside the circle at once.`
+      solution: String.raw`For concyclic points the signed products along the two lines both equal the power of $P$ (Section G2.2.5) ({{ref:fig:c-signs}}). Here one signed product is negative ($A$, $B$ on opposite sides of $P$) and the other positive, so they cannot both equal one number. $P$ would have to be inside and outside the circle at once.
+
+{{fig:c-signs}}`
     },
     "ex-tangent-test": {
       kind: "example",
@@ -369,7 +385,9 @@ __Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triang
       q: String.raw`Points $P$, $A$, $B$ lie on a line in this order, with $PA=2$ and $PB=8$, and $T$ is a point off the line with $PT=4$. Is line $PT$ tangent to the circle through $A$, $B$, $T$?`,
       choices: ["Yes", "No", "It depends on the angle at P"],
       answer: "A",
-      solution: String.raw`$PT^2=16=2\cdot8=PA\cdot PB$, so the {{ref:thm-tangent-test}} applies, whatever the angle at $P$.`
+      solution: String.raw`$PT^2=16=2\cdot8=PA\cdot PB$, so the {{ref:thm-tangent-test}} applies, whatever the angle at $P$ ({{ref:fig:c-tangent-len}}).
+
+{{fig:c-tangent-len}}`
     },
     "c-which": {
       kind: "checkpoint",
@@ -396,7 +414,9 @@ __Why it matters.__ The equation $AB^2=AD\cdot AC$ is the same as similar triang
     "pp-tangent-test": {
       kind: "practice", proof: true,
       problem: String.raw`Triangle $ABC$ has $AB=6$ and $AC=9$, and $D$ is the point of side $AC$ with $AD=4$. Prove that $\angle ABD=\angle ACB$.`,
-      solution: String.raw`$AB^2=36=4\cdot9=AD\cdot AC$, with $D$ between $A$ and $C$. By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $B$, $C$, $D$, and by the {{ref:thm-tc}} the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle $\angle BCD$: $\angle ABD=\angle ACB$. (This is {{ref:ex-tangent-test}} with numbers; recognizing the pattern $36=4\cdot9$ is the step.)`
+      solution: String.raw`$AB^2=36=4\cdot9=AD\cdot AC$, with $D$ between $A$ and $C$ ({{ref:fig:pp-tangent-test}}). By the {{ref:thm-tangent-test}}, $AB$ is tangent at $B$ to the circle through $B$, $C$, $D$, and by the {{ref:thm-tc}} the angle between the tangent $BA$ and the chord $BD$ equals the inscribed angle $\angle BCD$: $\angle ABD=\angle ACB$. (This is {{ref:ex-tangent-test}} with numbers; recognizing the pattern $36=4\cdot9$ is the step.)
+
+{{fig:pp-tangent-test}}`
     },
     "ex-hmmt12": {
       kind: "example", slug: "2012-hmmt-february-geometry-4",
@@ -423,7 +443,9 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
       kind: "practice",
       problem: String.raw`Triangle $ABC$ has $AB=4$ and $AC=6$. The tangent at $A$ to its circumcircle meets line $BC$ at $P$. Find $\dfrac{PB}{PC}$.`,
       answer: "4/9",
-      solution: String.raw`As in {{ref:ex-vertex}}, triangles $PAB$ and $PCA$ are similar ($\angle P$ shared, $\angle PAB=\angle PCA$ by the {{ref:thm-tc}}), with ratio $\dfrac{AB}{CA}=\dfrac23$. So $\dfrac{PA}{PC}=\dfrac23$ and $\dfrac{PB}{PA}=\dfrac23$, and multiplying, $\dfrac{PB}{PC}=\dfrac49$. (Power of $P$ agrees: $PA^2=PB\cdot PC$.)`
+      solution: String.raw`As in {{ref:ex-vertex}}, triangles $PAB$ and $PCA$ are similar ($\angle P$ shared, $\angle PAB=\angle PCA$ by the {{ref:thm-tc}}), with ratio $\dfrac{AB}{CA}=\dfrac23$ ({{ref:fig:pp-ratio}}). So $\dfrac{PA}{PC}=\dfrac23$ and $\dfrac{PB}{PA}=\dfrac23$, and multiplying, $\dfrac{PB}{PC}=\dfrac49$. (Power of $P$ agrees: $PA^2=PB\cdot PC$.)
+
+{{fig:pp-ratio}}`
     },
     "p-gmy24": {
       hints: [
@@ -445,7 +467,9 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2{,}200}{21}+\tfrac{2{,}420}{21}+11=220+11=2
       kind: "practice",
       problem: String.raw`Chord $AB$ cuts off a minor arc of $100^\circ$. Find the acute angle between $AB$ and the tangent at $A$, in degrees.`,
       answer: "50",
-      solution: String.raw`By the {{ref:thm-tc}}, it is half the minor arc: $50^\circ$.`
+      solution: String.raw`By the {{ref:thm-tc}}, it is half the minor arc: $50^\circ$ ({{ref:fig:r-tc}}).
+
+{{fig:r-tc}}`
     },
     "r-vertex": {
       kind: "practice",
@@ -468,13 +492,17 @@ __The perimeter.__ $PD+PF+DF=\tfrac{2{,}200}{21}+\tfrac{2{,}420}{21}+11=220+11=2
       problem: String.raw`Lines $AB$ and $CD$ meet at $P$, outside both segments, with $A$ between $P$ and $B$ and $C$ between $P$ and $D$. $PA=3$, $PB=8$, $PC=4$ and $PD=6$. What can be concluded?`,
       choices: [String.raw`$A$, $B$, $C$, $D$ are concyclic`, String.raw`$A$, $B$, $C$, $D$ are not concyclic`, "Nothing: the products only work for chords that cross inside", String.raw`$PB$ is tangent to the circle through $A$, $C$, $D$`],
       answer: "A",
-      solution: String.raw`$PA\cdot PB=24=PC\cdot PD$, with both pairs on the same side of $P$, so the {{ref:thm-outside}} applies.`
+      solution: String.raw`$PA\cdot PB=24=PC\cdot PD$, with both pairs on the same side of $P$, so the {{ref:thm-outside}} applies ({{ref:fig:r-converse}}).
+
+{{fig:r-converse}}`
     },
     "r-tangent-num": {
       kind: "practice",
       problem: String.raw`$P$, $A$, $B$ lie on a line in this order, with $PA=4$ and $AB=5$, and $T$ is a point off the line. For which length $PT$ is line $PT$ tangent to the circle through $A$, $B$, $T$?`,
       answer: "6",
-      solution: String.raw`Tangency is equivalent to $PT^2=PA\cdot PB=4\cdot9=36$: the {{ref:thm-tangent-test}} gives one direction and power of a point the other. So $PT=6$.`
+      solution: String.raw`Tangency is equivalent to $PT^2=PA\cdot PB=4\cdot9=36$: the {{ref:thm-tangent-test}} gives one direction and power of a point the other ({{ref:fig:r-tangent-num}}). So $PT=6$.
+
+{{fig:r-tangent-num}}`
     },
     "r-right": {
       kind: "practice",
