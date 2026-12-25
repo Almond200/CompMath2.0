@@ -14,8 +14,7 @@
 
 .cp-root .cp-bars { grid-template-columns: minmax(0, 1fr); }
 .cp-note { margin: 0 0 14px; font-size: var(--fs-ui); line-height: 1.5; color: var(--text-faint); }
-.cp-note a, .cp-root .cp-ref { color: var(--accent); text-decoration: none; font-weight: 600; }
-.cp-note a:hover, .cp-root .cp-ref:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cp-note a, .cp-root .cp-ref { color: var(--accent); font-weight: 600; }
 
 /* Running text: inline math keeps its trailing punctuation; a wide display scrolls by itself. */
 .cp-root .cp-nw, .cp-root .katex.cp-nobr { white-space: nowrap; }
@@ -152,7 +151,6 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-hints { margin: 6px 0 2px; }
 .cp-hint { margin: var(--sp-1) 0; }
 .cp-hint-btn { background: none; border: 0; padding: 0; font: inherit; font-size: calc(15px * var(--tx)); color: var(--accent); cursor: pointer; }
-.cp-hint-btn:hover { text-decoration: underline; }
 .cp-hint-btn:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 3px; }
 .cp-hint.is-open .cp-hint-btn { font-style: italic; }
 
