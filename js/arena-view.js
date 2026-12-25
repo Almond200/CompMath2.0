@@ -241,6 +241,8 @@
         </ul></article>`;
     }).join('')}</div>`;
   }
+  const studyHeading = `<h3>What to study</h3>
+        <p class="arena-note">Based on the Arena problems you’ve worked on recently.</p>`;
   function studyHtml(ctx, rows) {
     return rows.length ? studyRowsHtml(ctx,rows) :
       '<p class="arena-note">Study recommendations will appear here when your recent results show what to review.</p>';
@@ -318,8 +320,7 @@
           return `<tr><th scope="row"><button type="button" class="arena-subject-toggle" data-subject-toggle aria-expanded="false" aria-controls="arena-subject-${id}">${label}</button></th><td>${placed && r ? number(r.rating) : '—'}${placed && r && r.wins < A.SUBJECT_PROVISIONAL ? '<small>Provisional</small>' : ''}</td>
           <td>${accuracy(stats.points.filter(p => hasAnswer(p.event) && p.event.subjects.includes(id)))}</td></tr>
           <tr class="arena-subject-details" id="arena-subject-${id}" data-subject="${id}" hidden><td colspan="3">${subjectDetails(ctx,id,label,stats,reviews)}</td></tr>`; }).join('')}</tbody></table></div></section>
-      <section class="sh-section" id="arena-study"><h3>What to study</h3>
-        <p class="arena-note">Based on the Arena problems you’ve worked on recently.</p>
+      <section class="sh-section" id="arena-study">${studyHeading}
         <div data-study-items aria-live="polite">${initialStudy}</div>
         <button type="button" class="show-more-btn" data-study-all aria-haspopup="dialog"${allStudy.length > studyPreviewSize ? '' : ' hidden'}>See all</button></section>
       <section class="sh-section" id="arena-history"><h3>Contest history</h3><div id="arena-history-list"></div><button type="button" class="show-more-btn" data-arena-history-toggle aria-controls="arena-history-list" aria-expanded="false" hidden>Show all</button></section></div>`;
@@ -633,6 +634,8 @@
     });
     if (current()) ctx.refresh();
   }
+  const questionPrompt = (ctx, p, external) => external ? ctx.paperPrompt(p) :
+    `<div class="arena-st" data-slug="${p.slug}"><div class="prob-statement"></div></div>`;
   function showQuestion(ctx, box, id, p, slot, commit, isPlacement = false) {
     const exact = grade.exactKey(p.slug), numeric = !exact && /^\d+$/.test(grade.officialKey(p.slug) || '');
     const locked = !!slot.outcome, retry = !!slot.firstMiss;
@@ -640,8 +643,7 @@
     let response = box.querySelector('.arena-response');
     const opened = !response;
     if (opened) {
-      box.insertAdjacentHTML('beforeend', `${slot.external ? ctx.paperPrompt(p) :
-        `<div class="arena-st" data-slug="${p.slug}"><div class="prob-statement"></div></div>`}<div class="arena-response"></div>`);
+      box.insertAdjacentHTML('beforeend', `${questionPrompt(ctx,p,slot.external)}<div class="arena-response"></div>`);
       response = box.querySelector('.arena-response');
       if (!slot.external) ctx.showPrompt(p,true);
       box.querySelector('h1, h2').focus({preventScroll:true});
@@ -999,5 +1001,13 @@
       ctx.container.innerHTML = '<section class="sh-section"><h1>Arena progress is unavailable</h1><p>Your browser could not open it. Reload the page to try again. If this keeps happening, the browser may be blocking storage for this site; what else you have done here can still be exported in <a href="#/settings">Settings</a>.</p></section>';
     }
   }
-  window.ArenaView = { render, ratingPreview };
+  // Settings' preview of Arena: what it recommends from a made-up history, and one question of a set.
+  function settingsPreview(ctx, history, p, external) {
+    const rows = A.studyRecommendations(history.filter(event => inStudy(ctx,event)), ctx.lookup, Date.now(),
+      row => row.kind === 'topic' && ctx.studyItem(row));
+    return `<div class="space-home arena">${overviewHeader}<div class="pv-arena">
+      <section class="sh-section">${studyHeading}${studyHtml(ctx,rows)}</section>
+      <section class="sh-section"><h3>Problem 1</h3>${questionPrompt(ctx,p,external)}</section></div></div>`;
+  }
+  window.ArenaView = { render, ratingPreview, settingsPreview };
 })();

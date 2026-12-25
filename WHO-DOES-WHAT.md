@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | A preview for every setting that can show one | `claude/channel-1` | 2026-12-25 | Done. |
 | Claude | Four fixes from the interface and storage audit: keeping saved progress, backups without Arena's storage, dropped connections, popups on Back | `claude/channel-1` | 2026-12-25 | Done. |
 | Claude | The content review's fixes: ratings of ten contests, Volume I practice order, a way in for beginners, study lists, a marked first pass (PLAN.md, "Start here", 7) | `claude/content-fixes` | 2026-12-24 | Done. |
 | Claude | Small interface changes from the owner: black flags, one set of rules for links, Arena's starting choice, the Settings preview arrows | `claude/small-ui-changes` | 2026-12-25 | Done. |

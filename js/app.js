@@ -12,6 +12,7 @@
     get alphaKey() { return alphaKey; },
     get ANGLE_MODES() { return ANGLE_MODES; },
     get appConfirm() { return appConfirm; },
+    get arenaContext() { return arenaContext; },
     get applyLayout() { return applyLayout; },
     get applyTheme() { return applyTheme; },
     get archiveStatement() { return archiveStatement; },
@@ -4881,10 +4882,13 @@
         all: available.filter(p => arenaHasText(p) || p.url)
       };
     }
-    window.ArenaView.render({
-      container: $content,
-      pool: arenaPools[state.arenaProblems],
-      allowExternal: state.arenaProblems === "all", lookup: slug => PROBLEM_BY_SLUG[slug],
+    window.ArenaView.render({ ...arenaContext(), container: $content, pool: arenaPools[state.arenaProblems],
+      allowExternal: state.arenaProblems === "all" }, route);
+  }
+  // What Arena's pages, and their preview in Settings, take from the app.
+  function arenaContext() {
+    return {
+      lookup: slug => PROBLEM_BY_SLUG[slug],
       roots: TOPIC_ROOTS, nodes: TOPIC_NODES, topicPath, topicLabel, refShort, escape: escapeAttr, icon: uiIcon,
       priorSeen: () => [...textbookProblems(), ...readRecent().filter(key => key.startsWith("p:")).map(key => key.slice(2)),
         ...answeredPracticeSlugs()],
@@ -4930,7 +4934,7 @@
       showPrompt: (p, hideCredit) => showStatement(p, ".arena-st", true, hideCredit),
       choices: practiceAnswerChoices, exactLabel: practiceExactLabel, keypad: practiceMathKeysHtml, wireKeys: wirePracticeMathKeys,
       answerHtml: exactAnswerHtml, renderMath, confirm: appConfirm, openDialog: appDialog, refresh: render
-    }, route);
+    };
   }
   function renderSpaceHome(name, route) {
     if (route.practiceMode) practiceConceptMode = route.practiceMode;
@@ -5466,11 +5470,12 @@
     if (route.name === "arena") requireGroup("arena");
     if (route.type === "learn") requirements.push(...Textbooks.needs(route).map(loadAsset));
     if (route.type === "settings") {
-      // The previews' solution and textbook page are only pictures of other pages: if one can't load,
+      // The previews' solution, textbook page and Arena are only pictures of other pages: if one can't load,
       // Settings still opens and that screen is left out (audit item 120).
       const optional = requirements.length;
       requirements.push(...solutionRequirements([+PV_PROBLEM.slice(0, 4)]));
       requirements.push(...Textbooks.needs(PV_SECTION).map(loadAsset));
+      requireGroup("arena");
       for (let i = optional; i < requirements.length; i++) requirements[i] = Promise.resolve(requirements[i]).catch(() => null);
     }
     const token = {};
