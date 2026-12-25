@@ -420,7 +420,7 @@ $AC^2=18^2+21^2=324+441=765$. Keep the square: $AD^2=AC^2+14^2=765+196=961=31^2$
 
 {{fig:canteen}}
 
-$FK=400-x$, so $300^2+(400-x)^2=x^2$. The $x^2$ cancels: $250000=800x$ and $x=312.5$ rods. This is not among the first four choices, so the answer is (E).`
+$FK=400-x$, so $300^2+(400-x)^2=x^2$. The $x^2$ cancels: $250{,}000=800x$ and $x=312.5$ rods. This is not among the first four choices, so the answer is (E).`
     },
     "p-amc08": {
       kind: "practice", slug: "2008-amc-10b-15", answer: "A", prompt: "Enter the letter of your choice.",
@@ -856,9 +856,9 @@ Square: $x^2+32x+256=x^2+18x+306$. So $14x=50$ and $x=\frac{25}7=3\frac47$, choi
     },
     "r-fermat24": {
       kind: "practice", slug: "2024-fermat-contest-23", answer: "50", prompt: "Enter a number.",
-      solution: String.raw`Let $DE=x$ and $BE=AC=y$. Then $BC=288-x$, and $x^2+y^2=120^2=14400$ in triangle $BED$. The triangles $BED$ and $BCA$ are similar, so $\frac{DE}{BE}=\frac{AC}{BC}$, that is, $\frac xy=\frac y{288-x}$.
+      solution: String.raw`Let $DE=x$ and $BE=AC=y$. Then $BC=288-x$, and $x^2+y^2=120^2=14{,}400$ in triangle $BED$. The triangles $BED$ and $BCA$ are similar, so $\frac{DE}{BE}=\frac{AC}{BC}$, that is, $\frac xy=\frac y{288-x}$.
 
-So $y^2=288x-x^2$. Put this into the first equation: $288x=14400$ and $x=50$.`
+So $y^2=288x-x^2$. Put this into the first equation: $288x=14{,}400$ and $x=50$.`
     },
     "r-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-30", answer: "90/7", prompt: "Enter a fraction.",

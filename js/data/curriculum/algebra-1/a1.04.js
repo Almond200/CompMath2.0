@@ -72,7 +72,7 @@ For the second line, $a^n=a^m\cdot a^{n-m}$. If $n>m$, the second factor is a pr
 
 So there are two ways to compare large powers. Make the bases equal and compare the exponents. Or make the exponents equal and compare the bases: $2^{300}=8^{100}$ is less than $3^{200}=9^{100}$.
 
-For estimates remember one near coincidence: $2^{10}=1024$ is close to $10^3=1000$.
+For estimates remember one near coincidence: $2^{10}=1{,}024$ is close to $10^3=1{,}000$.
 
 {{item:c-exp}}
 
@@ -759,7 +759,7 @@ The equation $x^2=2$ has the two solutions $\pm\sqrt2$. What about $x^2-2x=1$? H
       q: String.raw`A sheet of paper is $0.1$ millimeters thick. Suppose we could fold it in half $30$ times. About how thick would the stack be?`,
       choices: [String.raw`about $3$ millimeters`, String.raw`about $6$ meters`, String.raw`about $100$ meters`, String.raw`about $100$ kilometers`],
       answer: "D",
-      solution: String.raw`Each folding doubles the thickness. After $30$ foldings there are $2\cdot2\cdots2$ layers with $30$ factors, that is $2^{30}$. Ten factors give $2^{10}=1024$, about a thousand. So $30$ factors give about $1000\cdot1000\cdot1000=10^9$ layers. The stack is about $10^8$ millimeters thick, and this is $100$ kilometers. The answer $3$ millimeters adds $0.1$ thirty times instead of doubling.`
+      solution: String.raw`Each folding doubles the thickness. After $30$ foldings there are $2\cdot2\cdots2$ layers with $30$ factors, that is $2^{30}$. Ten factors give $2^{10}=1{,}024$, about a thousand. So $30$ factors give about $1{,}000\cdot1{,}000\cdot1{,}000=10^9$ layers. The stack is about $10^8$ millimeters thick, and this is $100$ kilometers. The answer $3$ millimeters adds $0.1$ thirty times instead of doubling.`
     },
     "c-exp": {
       kind: "checkpoint",
@@ -869,7 +869,7 @@ choice (E).`
     },
     "p-13h": {
       kind: "practice", slug: "2013-amc-8-9", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Jump number $n$ has $2^{n-1}$ meters. Since $2^9=512$ and $2^{10}=1024$, we need $n-1=10$. This is the $11$th jump, choice (C).`
+      solution: String.raw`Jump number $n$ has $2^{n-1}$ meters. Since $2^9=512$ and $2^{10}=1{,}024$, we need $n-1=10$. This is the $11$th jump, choice (C).`
     },
     "p-03c": {
       kind: "practice", slug: "2003-cayley-contest-16", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1223,7 +1223,7 @@ choice (B).`
     },
     "p-19r": {
       kind: "practice", slug: "2019-mbmt-lower-algebra-5", answer: "4", prompt: "Enter a number.",
-      solution: String.raw`After $k$ presses the number is $2019^{1/2^k}$. It is less than $2.019$ exactly when $2019<2.019^{2^k}$. Square again and again, with rough bounds: $2.019^2<4.1$, $2.019^4<17$, $2.019^8<289$. So $k=3$ is not enough. But $2.019^{16}>2^{16}=65536$. So he needs $4$ presses.`
+      solution: String.raw`After $k$ presses the number is $2019^{1/2^k}$. It is less than $2.019$ exactly when $2019<2.019^{2^k}$. Square again and again, with rough bounds: $2.019^2<4.1$, $2.019^4<17$, $2.019^8<289$. So $k=3$ is not enough. But $2.019^{16}>2^{16}=65{,}536$. So he needs $4$ presses.`
     },
     "p-93r": {
       kind: "practice", slug: "1993-ahsme-6", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1251,7 +1251,7 @@ For $x\ne0$ the numbers $x^4+1$ and $2x^2$ are positive. The root is $\frac{x^4+
 
 - $\sqrt{\pi^2}=\pi$ is irrational.
 - $\sqrt[3]{0.8}=\sqrt[3]{\frac{100}{125}}=\frac{\sqrt[3]{100}}5$ is irrational.
-- $\sqrt[4]{0.00016}=\sqrt[4]{\frac{1.6}{10^4}}=\frac1{10}\sqrt[4]{\frac{1000}{625}}=\frac{\sqrt[4]{1000}}{50}$ is irrational.
+- $\sqrt[4]{0.00016}=\sqrt[4]{\frac{1.6}{10^4}}=\frac1{10}\sqrt[4]{\frac{1{,}000}{625}}=\frac{\sqrt[4]{1{,}000}}{50}$ is irrational.
 - $\sqrt[3]{-1}\cdot\sqrt{\frac1{0.09}}=-1\cdot\frac1{0.3}=-\frac{10}3$ is rational.
 
 Only the fourth, choice (D).`
@@ -1491,7 +1491,7 @@ The second denominator is about $102$ and the first about $20$. So $51-10\sqrt{2
       solution: String.raw`All five are square roots and cube roots inside each other. So take the sixth power of each:
 
 - (A) $\sqrt{\sqrt[3]{30}}$ becomes $30$,
-- (B) $\sqrt{6\sqrt[3]5}$ becomes $6^3\cdot5=1080$,
+- (B) $\sqrt{6\sqrt[3]5}$ becomes $6^3\cdot5=1{,}080$,
 - (C) $\sqrt{5\sqrt[3]6}$ becomes $5^3\cdot6=750$,
 - (D) $\sqrt[3]{5\sqrt6}$ becomes $5^2\cdot6=150$,
 - (E) $\sqrt[3]{6\sqrt5}$ becomes $6^2\cdot5=180$.
@@ -1603,8 +1603,8 @@ The order is $c<a<b$, choice (E).`
     "p-16w": {
       kind: "practice", slug: "2016-lehigh-math-contest-34", answer: "3904", prompt: "Enter a number.",
       solution: String.raw`Let $u=(\sqrt5+\sqrt3)^2=8+2\sqrt{15}$ and $v=(\sqrt5-\sqrt3)^2=8-2\sqrt{15}$. Then $u+v=16$ and $uv=64-60=4$. So
-$$\begin{aligned}u^3+v^3&=(u+v)^3-3uv(u+v)\\&=4096-192=3904.\end{aligned}$$
-Here $u^3$ is our number. And $v^3$ is between $0$ and $1$, because $0<\sqrt5-\sqrt3<1$. So the next integer above $u^3$ is $3904$.`
+$$\begin{aligned}u^3+v^3&=(u+v)^3-3uv(u+v)\\&=4{,}096-192=3{,}904.\end{aligned}$$
+Here $u^3$ is our number. And $v^3$ is between $0$ and $1$, because $0<\sqrt5-\sqrt3<1$. So the next integer above $u^3$ is $3{,}904$.`
     },
     "pf-sum": {
       kind: "practice", proof: true,
@@ -1756,7 +1756,7 @@ For the choices with imaginary roots, square: from $\sqrt{x+4}+1=\sqrt{x-3}$ we 
     },
     "p-13n": {
       kind: "practice", slug: "2013-fermat-contest-13", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$512=2^9$ and $64^{240}=2^{1440}$. So $9x=1440$ and $x=160$, choice (D).`
+      solution: String.raw`$512=2^9$ and $64^{240}=2^{1440}$. So $9x=1{,}440$ and $x=160$, choice (D).`
     },
     "p-16x": {
       kind: "practice", slug: "2016-amc-10a-2", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1880,7 +1880,7 @@ There is no other pair: $2^m-2^n=2^n(2^{m-n}-1)$ is a power of $2$ times an odd 
     },
     "p-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-12", answer: "10", prompt: "Enter a number.",
-      solution: String.raw`The product is $10^{(1+2+\cdots+n)/11}=10^{n(n+1)/22}$. For $n=10$ the exponent is $5$, and $100000>99999$. For $n=9$ the exponent is $\frac{90}{22}<4.5$, and $10^{4.5}<32000$. So $n=10$.`
+      solution: String.raw`The product is $10^{(1+2+\cdots+n)/11}=10^{n(n+1)/22}$. For $n=10$ the exponent is $5$, and $100{,}000>99{,}999$. For $n=9$ the exponent is $\frac{90}{22}<4.5$, and $10^{4.5}<32{,}000$. So $n=10$.`
     },
     "p-04q": {
       kind: "practice", slug: "2004-lehigh-math-contest-13", answer: "71", prompt: "Enter a number.",
@@ -1958,7 +1958,7 @@ This argument assumes that there is a solution, and the problem says so. For $x=
     },
     "r-15b": {
       kind: "practice", slug: "2015-bmmt-individual-4", answer: "1000000", prompt: "Enter a number.",
-      solution: String.raw`Raise the equation to the power $x$: $10=x^x$. The wanted number is $(x^3)^{2x}=x^{6x}=(x^x)^6=10^6=1000000$. We never find $x$. It is a bit more than $2.5$.`
+      solution: String.raw`Raise the equation to the power $x$: $10=x^x$. The wanted number is $(x^3)^{2x}=x^{6x}=(x^x)^6=10^6=1{,}000{,}000$. We never find $x$. It is a bit more than $2.5$.`
     },
     "r-22t": {
       kind: "practice", slug: "2022-amc-10a-11", answer: "C", prompt: "Enter the letter of your choice.",

@@ -321,7 +321,7 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
     "ex-3d": {
       kind: "example", slug: "2020-smt-general-2",
       title: "The third direction",
-      solution: String.raw`A way to $(3,3,3)$ has nine steps: three in each direction. It is a word with three letters $x$, three letters $y$ and three letters $z$. So there are $\frac{9!}{3!\,3!\,3!}=1680$ ways.`
+      solution: String.raw`A way to $(3,3,3)$ has nine steps: three in each direction. It is a word with three letters $x$, three letters $y$ and three letters $z$. So there are $\frac{9!}{3!\,3!\,3!}=1{,}680$ ways.`
     },
     "c-mult": {
       kind: "checkpoint",
@@ -546,8 +546,8 @@ After one jump there are $4$ walks, all at middles. After two jumps: $4$ reach a
       kind: "example", slug: "2016-cayley-contest-25",
       title: "Vowels and consonants",
       solution: String.raw`After a vowel only the $3$ consonants are allowed. After a consonant we may write the $2$ vowels or the $2$ other consonants. So we need two states. Let $v$ and $c$ be the numbers of words that end with a vowel and with a consonant. The next numbers are $2c$ and $3v+2c$. We start with $v=2$ and $c=0$, because the word begins with a vowel.
-$$\begin{array}{r|rr}n&v&c\\\hline1&2&0\\2&0&6\\3&12&12\\4&24&60\\5&120&192\\6&384&744\\7&1488&2640\\8&5280&9744\\9&19488&35328\\10&70656&129120\end{array}$$
-The sum in the last row is $199\,776$, choice (E).`
+$$\begin{array}{r|rr}n&v&c\\\hline1&2&0\\2&0&6\\3&12&12\\4&24&60\\5&120&192\\6&384&744\\7&1{,}488&2{,}640\\8&5{,}280&9{,}744\\9&19{,}488&35{,}328\\10&70{,}656&129{,}120\end{array}$$
+The sum in the last row is $199{,}776$, choice (E).`
     },
     "ex-22c": {
       kind: "example", slug: "2022-amc-8-25",
@@ -610,7 +610,7 @@ We remember only the distance from the start, as in {{ref:fig:cube}}. From dista
     },
     "f-18": {
       kind: "practice", slug: "2018-hmmt-november-theme-5", answer: "9", prompt: "Enter a number.",
-      solution: String.raw`Let $p$ be the probability of rain on one day. The next one is $\frac34p+\frac14(1-p)=\frac14+\frac p2$. So the distance from $\frac12$ is halved each day, because $\frac12-\left(\frac14+\frac p2\right)=\frac12\left(\frac12-p\right)$. Today the distance is $\frac12$, and after $n$ days it is $\frac1{2^{n+1}}$. It must be less than $\frac1{1000}$. Since $2^9=512$ and $2^{10}=1024$, $n=9$.`
+      solution: String.raw`Let $p$ be the probability of rain on one day. The next one is $\frac34p+\frac14(1-p)=\frac14+\frac p2$. So the distance from $\frac12$ is halved each day, because $\frac12-\left(\frac14+\frac p2\right)=\frac12\left(\frac12-p\right)$. Today the distance is $\frac12$, and after $n$ days it is $\frac1{2^{n+1}}$. It must be less than $\frac1{1{,}000}$. Since $2^9=512$ and $2^{10}=1{,}024$, $n=9$.`
     },
     "f-71": {
       kind: "practice", slug: "1971-ahsme-23", answer: "A", prompt: "Enter the letter of your choice.",
@@ -623,7 +623,7 @@ $$\left(\frac23\right)^5+3\cdot\frac13\left(\frac23\right)^2=\frac{32+108}{243}=
     },
     "f-19": {
       kind: "practice", slug: "2019-smt-general-25", answer: "9842/19683", prompt: "Enter a fraction.",
-      solution: String.raw`As with the weather, we look at the distance from $\frac12$. If $p$ is the probability on one day, the next one is $\frac23p+\frac13(1-p)=\frac13+\frac p3$. Its distance from $\frac12$ is a third of the old one. On Day $1$ it is $\frac12$. After nine more days it is $\frac1{2\cdot3^9}$. So the probability is $\frac12+\frac1{39\,366}=\frac{19\,684}{39\,366}=\frac{9842}{19\,683}$.`
+      solution: String.raw`As with the weather, we look at the distance from $\frac12$. If $p$ is the probability on one day, the next one is $\frac23p+\frac13(1-p)=\frac13+\frac p3$. Its distance from $\frac12$ is a third of the old one. On Day $1$ it is $\frac12$. After nine more days it is $\frac1{2\cdot3^9}$. So the probability is $\frac12+\frac1{39{,}366}=\frac{19{,}684}{39{,}366}=\frac{9{,}842}{19{,}683}$.`
     },
     "f-21a": {
       kind: "practice", slug: "2021-aime-i-1", answer: "97", prompt: "Enter a number.",
@@ -801,7 +801,7 @@ If two dominoes cross, four squares remain in the left half: the first column an
     "r-08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-4", answer: "10201", prompt: "Enter a number.",
       hints: [String.raw`What does one hop do to $x+y$ and to $x-y$?`],
-      solution: String.raw`Let $u=x+y$ and $v=x-y$ ({{ref:fig:r-08}}). Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That is $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10\,201$ places.
+      solution: String.raw`Let $u=x+y$ and $v=x-y$ ({{ref:fig:r-08}}). Every hop changes both $u$ and $v$ by $1$, up or down, and all four combinations are possible. So $u$ and $v$ move independently. After $100$ hops each of them can be any even number from $-100$ to $100$. That is $101$ values. The point belongs to exactly one pair $(u,v)$. So there are $101^2=10{,}201$ places.
 
 {{fig:r-08}}`
     },
@@ -829,12 +829,12 @@ Together $25+1+4+4+1+1=36$, and $5\cdot36=180$, choice (A).`
       hints: [String.raw`If the people sat in a row, which rolls would be counted wrongly once the ends become neighbors?`],
       solution: String.raw`Let $r_n$ be the number of valid rolls for $n$ people around the table. In a row of $n$ people, neighbors have different numbers in $6\cdot5^{n-1}$ ways. If the two ends are different, we have a valid roll for the table. If they are equal, we take away the last person. The new last person is different from the first one. So we get a valid roll for $n-1$ people, and every one of these comes from exactly one row. So
 $$r_n=6\cdot5^{n-1}-r_{n-1}.$$
-With $r_2=6\cdot5=30$ we get $r_3=150-30=120$, $r_4=750-120=630$, $r_5=3750-630=3120$ and $r_6=18\,750-3120=15\,630$.`
+With $r_2=6\cdot5=30$ we get $r_3=150-30=120$, $r_4=750-120=630$, $r_5=3{,}750-630=3{,}120$ and $r_6=18{,}750-3{,}120=15{,}630$.`
     },
     "ch-25k": {
       kind: "practice", slug: "2025-hmmt-november-general-6", answer: "81920", prompt: "Enter a number.",
       hints: [String.raw`Between two moves in the directions of $x$ and $y$, what can Kelvin do?`],
-      solution: String.raw`Kelvin makes three moves in the $x$-direction and three in the $y$-direction, in $\binom63=20$ orders. Between them he moves up and down in one column. In a column he enters at some height and chooses the height at which he leaves it. There are $4$ choices, and only one way to get there without visiting a point twice. This holds for the first six columns. In the seventh one he must go to the height $3$. So $20\cdot4^6=81\,920$ paths.`
+      solution: String.raw`Kelvin makes three moves in the $x$-direction and three in the $y$-direction, in $\binom63=20$ orders. Between them he moves up and down in one column. In a column he enters at some height and chooses the height at which he leaves it. There are $4$ choices, and only one way to get there without visiting a point twice. This holds for the first six columns. In the seventh one he must go to the height $3$. So $20\cdot4^6=81{,}920$ paths.`
     },
     "ch-82": {
       kind: "practice", slug: "1982-ahsme-25", answer: "D", prompt: "Enter the letter of your choice.",
@@ -848,7 +848,7 @@ choice (D).`
     "ch-18": {
       kind: "practice", slug: "2018-hmmt-february-combinatorics-4", answer: "310235040", prompt: "Enter a number.",
       hints: [String.raw`What do you know about the first and the last step if the number of changes is odd?`],
-      solution: String.raw`With an odd number of changes the first and the last step have different directions, and the other way around. Suppose the first step goes right and the last one up. Between them there is any shortest path from $(1,0)$ to $(16,15)$. There are $\binom{30}{15}$ of them. The other case gives the same number. So the answer is $2\binom{30}{15}=310\,235\,040$.`
+      solution: String.raw`With an odd number of changes the first and the last step have different directions, and the other way around. Suppose the first step goes right and the last one up. Between them there is any shortest path from $(1,0)$ to $(16,15)$. There are $\binom{30}{15}$ of them. The other case gives the same number. So the answer is $2\binom{30}{15}=310{,}235{,}040$.`
     },
     "ch-25s": {
       kind: "practice", slug: "2025-hmmt-february-combinatorics-4", answer: "2304", prompt: "Enter a number.",
@@ -857,7 +857,7 @@ choice (D).`
 
 Two kinds of steps make $x+y$ larger by $1$. The other two do not change it. They lead along a diagonal of {{ref:fig:diag}}. So Sophie passes through the diagonals $x+y=0,1,\dots,6$ in order. On a diagonal she can go from any point to any other one in exactly one way without visiting a point twice.
 
-So a path is given by the six steps from one diagonal to the next. The numbers of possible steps are the numbers of grid edges between the diagonals: $2,4,6,6,4,2$. The product is $2304$.`
+So a path is given by the six steps from one diagonal to the next. The numbers of possible steps are the numbers of grid edges between the diagonals: $2,4,6,6,4,2$. The product is $2{,}304$.`
     },
     "ch-26a": {
       kind: "practice", slug: "2026-aime-ii-2", answer: "243", prompt: "Enter a number.",
@@ -883,7 +883,7 @@ choice (C).`
 The next point must be a neighbor on the circle. Otherwise some of the remaining points lie on each side of the segment, and the ant would have to cross it later. After that, the visited points always form a block of neighbors ({{ref:fig:arc}}), and the next point must be one of the two at the ends of the block, for the same reason. So there are $2$ choices for each step except the last one, where one point is left. That is $k\cdot2^{k-2}$ routes for $k\ge2$.
 
 There are $\binom8k$ sets of $k$ points, and $k\binom8k=8\binom7{k-1}$. So the number is
-$$\begin{aligned}\sum_{k=2}^8\binom8kk\,2^{k-2}&=4\sum_{k=2}^8\binom7{k-1}2^{k-1}\\&=4(3^7-1)=8744.\end{aligned}$$
+$$\begin{aligned}\sum_{k=2}^8\binom8kk\,2^{k-2}&=4\sum_{k=2}^8\binom7{k-1}2^{k-1}\\&=4(3^7-1)=8{,}744.\end{aligned}$$
 Here we used the binomial theorem for $(1+2)^7$.`
     },
     "ch-98": {

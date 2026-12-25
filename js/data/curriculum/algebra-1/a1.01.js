@@ -213,7 +213,7 @@ $$\begin{aligned}(a+b)^2&=a^2+2ab+b^2,\\(a-b)^2&=a^2-2ab+b^2,\\(a+b)(a-b)&=a^2-b
 
 {{fig:dos}}
 
-These identities are also useful for numbers: $103^2=10000+600+9=10609$, and $48\cdot52=50^2-2^2=2496$.
+These identities are also useful for numbers: $103^2=10{,}000+600+9=10{,}609$, and $48\cdot52=50^2-2^2=2{,}496$.
 
 For three terms we draw a square with nine parts, as in {{ref:fig:tri}}.
 
@@ -557,7 +557,7 @@ So far we rewrote expressions without changing their value. Chapter A1.2 asks a 
 Who gets the right answer?`,
       choices: [String.raw`only Ada`, String.raw`only Ada and Ben`, String.raw`all three`, String.raw`only Cem`],
       answer: "C",
-      solution: String.raw`Ada has $10100-101=9999$. Ben has $9900+99=9999$. Cem has $10000-1=9999$. All three rewrote the same product, and Cem's form needs almost no calculation.`
+      solution: String.raw`Ada has $10{,}100-101=9{,}999$. Ben has $9{,}900+99=9{,}999$. Cem has $10{,}000-1=9{,}999$. All three rewrote the same product, and Cem's form needs almost no calculation.`
     },
     "c-group": {
       kind: "checkpoint",
@@ -894,7 +894,7 @@ Then $1$ is added. For $x=4$ the value is $10+1=11$, choice (D).`
     },
     "p-08f": {
       kind: "practice", slug: "2008-fermat-contest-17", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$(n+1)^2-n^2=2n+1=199$, so $n=99$. The sum of the squares is $9801+10000=19801$, choice (A).`
+      solution: String.raw`$(n+1)^2-n^2=2n+1=199$, so $n=99$. The sum of the squares is $9{,}801+10{,}000=19{,}801$, choice (A).`
     },
     "p-15m": {
       kind: "practice", slug: "2015-mbmt-lower-algebra-6", answer: "-15", prompt: "Enter a number.",
@@ -916,11 +916,11 @@ choice (A). The $3$ plays no role.`
     },
     "p-84": {
       kind: "practice", slug: "1984-ahsme-1", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$252^2-248^2=500\cdot4=2000$. So the value is $\frac{1000000}{2000}=500$, choice (C).`
+      solution: String.raw`$252^2-248^2=500\cdot4=2000$. So the value is $\frac{1{,}000{,}000}{2000}=500$, choice (C).`
     },
     "p-bmt": {
       kind: "practice", slug: "2016-bmt-analysis-1", answer: "3003001", prompt: "Enter a number.",
-      solution: String.raw`Put $n=1000$. Then $(n+1)^3-n^3=3n^2+3n+1=3000000+3000+1=3003001$.`
+      solution: String.raw`Put $n=1000$. Then $(n+1)^3-n^3=3n^2+3n+1=3{,}000{,}000+3000+1=3{,}003{,}001$.`
     },
     "p-18m": {
       kind: "practice", slug: "2018-mbmt-lower-algebra-8", answer: "16", prompt: "Enter a number.",
@@ -950,7 +950,7 @@ and so on. The last step uses $3^{64}+2^{64}$ and gives $3^{128}-2^{128}$, choic
       kind: "practice", slug: "2019-duke-math-meet-individual-1", answer: "64000000", prompt: "Enter a number.",
       hints: [String.raw`Where have you seen the coefficients $1,-6,12,-8$ before?`],
       solution: String.raw`In $(a-b)^3=a^3-3a^2b+3ab^2-b^3$ take $a=818$ and $b=2\cdot209$. Then $3a^2b=6\cdot818^2\cdot209$, $3ab^2=12\cdot818\cdot209^2$ and $b^3=8\cdot209^3$. So
-$$N=(818-418)^3=400^3=64000000.$$`
+$$N=(818-418)^3=400^3=64{,}000{,}000.$$`
     },
     "pf-two": {
       kind: "practice", proof: true,
@@ -995,7 +995,7 @@ Can $x^2+1$ and $x^4+1$ be factored further? They are never $0$, so they have no
 $$(x+1)(y+1)=35.$$
 Now the integers help. The factors are at least $2$, and $35=5\cdot7$ is the only such product. So $x+1$ and $y+1$ are $5$ and $7$ in some order, and the pairs are $(4,6)$ and $(6,4)$.
 
-Trying $x=1,2,3,\ldots$ also works here. For $xy+x+y=3000$ the product form would still give a short list.`
+Trying $x=1,2,3,\ldots$ also works here. For $xy+x+y=3{,}000$ the product form would still give a short list.`
     },
     "ex-89": {
       kind: "example", slug: "1989-aime-1",
@@ -1079,7 +1079,7 @@ This is choice (E).`
     },
     "p-16m": {
       kind: "practice", slug: "2016-mmaths-individual-10", answer: "2525", prompt: "Enter a number.",
-      solution: String.raw`Take out the common factor $25$: the number under the root is $25\,(21\cdot22\cdot23\cdot24+1)$. As in {{ref:ex-89}}, multiply the outer factors and the inner factors: $21\cdot24=504$ and $22\cdot23=506$. So $504\cdot506+1=505^2$, and the root is $5\cdot505=2525$.`
+      solution: String.raw`Take out the common factor $25$: the number under the root is $25\,(21\cdot22\cdot23\cdot24+1)$. As in {{ref:ex-89}}, multiply the outer factors and the inner factors: $21\cdot24=504$ and $22\cdot23=506$. So $504\cdot506+1=505^2$, and the root is $5\cdot505=2{,}525$.`
     },
     "p-16a": {
       kind: "practice", slug: "2016-amc-12a-7", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1414,7 +1414,7 @@ The second factor is choice (E).`
 
 Then $a+b=32-c$, $ab=40$ and $a^2+b^2=c^2$. The square of the sum contains all of these:
 $$(32-c)^2=c^2+80.$$
-On both sides $c^2$ cancels, and $1024-64c=80$. So $c=\frac{944}{64}=\frac{59}4$, choice (B).`
+On both sides $c^2$ cancels, and $1{,}024-64c=80$. So $c=\frac{944}{64}=\frac{59}4$, choice (B).`
     },
     "r-75": {
       kind: "practice", slug: "1975-ahsme-12", answer: "B", prompt: "Enter the letter of your choice.",

@@ -643,7 +643,7 @@ __The alternative.__ Computing both circumradii with the {{ref:cor-abc}} in term
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-43",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Heron's formula (G1.6.5) with $s=52$ gives $K=\sqrt{52\cdot27\cdot13\cdot12}=\sqrt{219024}=468$ ({{ref:fig:p-ahsme59}}). By the {{ref:cor-abc}}, $2R=\frac{abc}{2K}=\frac{25\cdot39\cdot40}{936}=\frac{125}3$, choice (B).
+      solution: String.raw`Heron's formula (G1.6.5) with $s=52$ gives $K=\sqrt{52\cdot27\cdot13\cdot12}=\sqrt{219{,}024}=468$ ({{ref:fig:p-ahsme59}}). By the {{ref:cor-abc}}, $2R=\frac{abc}{2K}=\frac{25\cdot39\cdot40}{936}=\frac{125}3$, choice (B).
 
 {{fig:p-ahsme59}}`
     },
@@ -678,8 +678,8 @@ __The alternative.__ Computing both circumradii with the {{ref:cor-abc}} in term
       solution: String.raw`A $120^\circ$ angle and the other sides given in terms of the unknown ({{ref:fig:ex-lehigh09}}). The law of cosines at $A$ is one equation in one unknown.
 
 __The equation.__ With $a=BC$, the other sides are $c=21-a$ and $b=20-a$. Since $\cos120^\circ=-\frac12$, the {{ref:thm-loc}} reads $a^2=b^2+c^2+bc$:
-$$\begin{aligned}a^2&=(20-a)^2+(21-a)^2+(20-a)(21-a)\\&=3a^2-123a+1261.\end{aligned}$$
-So $2a^2-123a+1261=0$, with discriminant $123^2-8\cdot1261=5041=71^2$, and $a=\frac{123\pm71}4$, that is, $a=13$ or $a=\frac{97}2$.
+$$\begin{aligned}a^2&=(20-a)^2+(21-a)^2+(20-a)(21-a)\\&=3a^2-123a+1{,}261.\end{aligned}$$
+So $2a^2-123a+1{,}261=0$, with discriminant $123^2-8\cdot1{,}261=5{,}041=71^2$, and $a=\frac{123\pm71}4$, that is, $a=13$ or $a=\frac{97}2$.
 
 __Checking the roots.__ The root $\frac{97}2$ makes $b=20-\frac{97}2$ negative, so it is not a triangle. With $a=13$, the sides are $b=7$, $c=8$, and indeed $49+64+56=169$. So $BC=13$.
 
@@ -758,11 +758,11 @@ A $60^\circ$ angle opposite the third side is the first case. The two triangles 
       kind: "example",
       title: "Everything about the 13–14–15 triangle",
       problem: String.raw`A triangle has sides $13$, $14$ and $15$. Find its area, its inradius and its circumradius.`,
-      solution: String.raw`__The area, two ways.__ By {{ref:thm-heron}}, $s=21$ and $K=\sqrt{21\cdot8\cdot7\cdot6}=\sqrt{7056}=84$. In a contest the faster route is to see the triangle as two Pythagorean triangles: the altitude to the side $14$ is $12$, splitting it into $5$ and $9$, since $5^2+12^2=13^2$ and $9^2+12^2=15^2$. Then $K=\frac12\cdot14\cdot12=84$ again ({{ref:fig:heron}}).
+      solution: String.raw`__The area, two ways.__ By {{ref:thm-heron}}, $s=21$ and $K=\sqrt{21\cdot8\cdot7\cdot6}=\sqrt{7{,}056}=84$. In a contest the faster route is to see the triangle as two Pythagorean triangles: the altitude to the side $14$ is $12$, splitting it into $5$ and $9$, since $5^2+12^2=13^2$ and $9^2+12^2=15^2$. Then $K=\frac12\cdot14\cdot12=84$ again ({{ref:fig:heron}}).
 
 {{fig:heron}}
 
-__The radii.__ $r=\frac Ks=\frac{84}{21}=4$, and by the {{ref:cor-abc}}, $R=\frac{13\cdot14\cdot15}{4\cdot84}=\frac{2730}{336}=\frac{65}8$.
+__The radii.__ $r=\frac Ks=\frac{84}{21}=4$, and by the {{ref:cor-abc}}, $R=\frac{13\cdot14\cdot15}{4\cdot84}=\frac{2{,}730}{336}=\frac{65}8$.
 
 __Why this triangle.__ The $13$–$14$–$15$ triangle is the most common non-right triangle in contests because every quantity in it is rational: its area, both radii, all three altitudes, and the cosines $\frac35$, $\frac5{13}$, $\frac{33}{65}$ of its angles. Recognizing it saves the computation.`
     },
@@ -858,7 +858,7 @@ __The area.__ $\frac12\cdot AB\cdot AC\sin60^\circ=\frac12\cdot12(\sqrt3+1)\cdot
     "p-amc25b": {
       kind: "practice", slug: "2025-amc-10a-23",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`__The angle B.__ By the {{ref:cor-angle}}, $\cos B=\frac{80^2+45^2-75^2}{2\cdot80\cdot45}=\frac{2800}{7200}=\frac7{18}$ ({{ref:fig:p-amc25b}}).
+      solution: String.raw`__The angle B.__ By the {{ref:cor-angle}}, $\cos B=\frac{80^2+45^2-75^2}{2\cdot80\cdot45}=\frac{2{,}800}{7{,}200}=\frac7{18}$ ({{ref:fig:p-amc25b}}).
 
 __The foot of the altitude.__ The altitude from $C$ meets $AB$ at $H$ with $BH=BC\cos B=45\cdot\frac7{18}=\frac{35}2$.
 
@@ -873,11 +873,11 @@ __Along the bisector.__ $P$ is on the altitude, so triangle $BHP$ has a right an
 
 __The equation.__ After $t$ seconds Allie is $8t$ from $A$ on her line, and Billie, moving straight, can be there only if that point is $7t$ from $B$. By the {{ref:thm-loc}},
 $$(7t)^2=100^2+(8t)^2-2\cdot100\cdot8t\cos60^\circ,$$
-that is, $15t^2-800t+10000=0$, or $3t^2-160t+2000=0$, with roots $t=20$ and $t=\frac{100}3$.
+that is, $15t^2-800t+10{,}000=0$, or $3t^2-160t+2000=0$, with roots $t=20$ and $t=\frac{100}3$.
 
 __Which root.__ Both are real meetings: Billie can aim at either point and arrive exactly when Allie does. The problem asks for the earliest, $t=20$, so Allie skates $8\cdot20=160$ meters.
 
-__A check.__ At $t=20$, Billie skates $140$: $100^2+160^2-100\cdot160=19600=140^2$. For $t$ less than $20$ the quadratic is positive, so no meeting point is reachable sooner.`
+__A check.__ At $t=20$, Billie skates $140$: $100^2+160^2-100\cdot160=19{,}600=140^2$. For $t$ less than $20$ the quadratic is positive, so no meeting point is reachable sooner.`
     },
     "p-umd10": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-13",

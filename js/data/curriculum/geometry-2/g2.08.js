@@ -1064,7 +1064,7 @@ __The area.__ The shoelace sum for $B$, $C$, $N$, $M$ is $1-\frac12-\frac{55}{32
       answer: "196/197", prompt: "Enter the length.",
       solution: String.raw`__A lemma.__ For a point $P$ inside a triangle with isogonal conjugate $Q$, the reflections $P_B$, $P_C$ of $P$ in $CA$ and $AB$ are equidistant from $Q$: $AP_B=AP=AP_C$, and $\angle P_BAQ=\angle P_BAC+\angle CAQ=\angle PAC+\angle BAP=A$, and likewise $\angle P_CAQ=A$, so triangles $AP_BQ$ and $AP_CQ$ are congruent (SAS) ({{ref:fig:ch-bmt19}}). The same at the other vertices makes $Q$ the circumcenter of the three reflections.
 
-__Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedian point, and $X$ is the foot of the symmedian from $A$: $\frac{BX}{XC}=\frac{13^2}{15^2}$, so $BX=14\cdot\frac{169}{394}=\frac{1183}{197}$. $Y$ is the midpoint, $BY=7=\frac{1379}{197}$. So $XY=\frac{196}{197}$.
+__Here.__ $P=G$, so $O_G$ is the isogonal conjugate of the centroid, the symmedian point, and $X$ is the foot of the symmedian from $A$: $\frac{BX}{XC}=\frac{13^2}{15^2}$, so $BX=14\cdot\frac{169}{394}=\frac{1{,}183}{197}$. $Y$ is the midpoint, $BY=7=\frac{1{,}379}{197}$. So $XY=\frac{196}{197}$.
 
 {{fig:ch-bmt19}}`
     },

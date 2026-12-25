@@ -488,7 +488,7 @@ Time is read as $H$ hours $M$ minutes on a $12$-hour clock, with $H$ from $0$ to
 ## Why it works
 The minute hand moves $360^\circ$ per hour, which is $6^\circ$ per minute, and the hour hand moves $30^\circ$ per hour, which is $0.5^\circ$ per minute. At $H{:}M$ the hour hand sits at $30H + 0.5M$ degrees from $12$ and the minute hand at $6M$ degrees, and subtracting gives $|30H - 5.5M|$.
 
-The gap between the hands changes at $6 - 0.5 = 5.5^\circ$ per minute, so it grows by a full $360^\circ$ every $\frac{360}{5.5} = \frac{720}{11}$ minutes. That is the time between overlaps, and a day of $1440$ minutes holds $1440 \div \frac{720}{11} = 22$ of them.
+The gap between the hands changes at $6 - 0.5 = 5.5^\circ$ per minute, so it grows by a full $360^\circ$ every $\frac{360}{5.5} = \frac{720}{11}$ minutes. That is the time between overlaps, and a day of $1{,}440$ minutes holds $1{,}440 \div \frac{720}{11} = 22$ of them.
 
 ## Useful observations
 - The hands are together when $30H - 5.5M = 0$, that is, at $M = \frac{60H}{11}$ minutes past hour $H$; overlaps are $\frac{720}{11}$ minutes apart, $22$ times in a day.
@@ -5241,7 +5241,7 @@ The sides are exactly $13$, $14$, $15$, or a scaled copy. A similar copy with sc
 ## Why it works
 Everything follows from one accident: the foot of the altitude to the side of length $14$ lands at a lattice point. Placing that side from $(0,0)$ to $(14,0)$ and solving $x^2 + y^2 = 13^2$ against $(x-14)^2 + y^2 = 15^2$ gives $x = 5$, $y = 12$ — the two equations differ by a linear one, and here it happens to resolve to integers.
 
-So the apex sits at $(5,12)$ and the triangle is literally two Pythagorean triples sharing a leg. [[herons-formula|Heron]] then has nothing left to do: $s - a$, $s - b$, $s - c$ are $8$, $7$, $6$, and $21 \cdot 8 \cdot 7 \cdot 6 = 7056 = 84^2$ comes out square.
+So the apex sits at $(5,12)$ and the triangle is literally two Pythagorean triples sharing a leg. [[herons-formula|Heron]] then has nothing left to do: $s - a$, $s - b$, $s - c$ are $8$, $7$, $6$, and $21 \cdot 8 \cdot 7 \cdot 6 = 7{,}056 = 84^2$ comes out square.
 
 Once the area is rational every derived length is too, because $r$, $R$, the altitudes, and the exradii are all ratios built from the sides and the area: $r = \frac{A}{s}$, $R = \frac{abc}{4A}$, $h_a = \frac{2A}{a}$, $r_a = \frac{A}{s-a}$.
 

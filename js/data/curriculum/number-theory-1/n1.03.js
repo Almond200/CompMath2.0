@@ -12,7 +12,7 @@ window.MATH_CURRICULUM["number-theory-1/N1.3"] = {
 
 The side of a tile must divide $360$ and $84$. Tiles with a side of $4$ cm would work, or of $6$ cm. {{ref:fig:floor}} shows the largest possible ones. Their side is $12$ cm. With the prime factorizations $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$ we can see it: we take what both have, $2^2\cdot3$.
 
-Now the floor of a hall is $5183$ mm by $4453$ mm. The question is the same, but both numbers resist. The divisors $2,3,5,7,11,\dots$ all fail, and it takes a long time until the first one works.
+Now the floor of a hall is $5{,}183$ mm by $4{,}453$ mm. The question is the same, but both numbers resist. The divisors $2,3,5,7,11,\dots$ all fail, and it takes a long time until the first one works.
 
 And yet there is a method that finds the answer in three short divisions. It is older than algebra, and it never asks for a prime. We will see why it works, and we will also see that it gives more than it promises. With it we can finally prove that a number has only one prime factorization.
 
@@ -40,7 +40,7 @@ For each prime, take its exponents in $a$ and $b$. The smaller one is its expone
 
 {{fig:minmax}}
 
-{{ref:fig:minmax}} shows this for $360$ and $84$. The shared boxes form $12$, and all boxes that occur at least once form $2520$.
+{{ref:fig:minmax}} shows this for $360$ and $84$. The shared boxes form $12$, and all boxes that occur at least once form $2{,}520$.
 
 For one prime let the exponents be $x$ and $y$. One of them is the smaller and the other one the larger. So $\min(x,y)+\max(x,y)=x+y$. This is true for every prime, so we get a useful equation.
 
@@ -48,7 +48,7 @@ For one prime let the exponents be $x$ and $y$. One of them is the smaller and t
 For positive integers $a$ and $b$ we have $\gcd(a,b)\cdot\operatorname{lcm}(a,b)=ab$.
 :::
 
-Check it: $12\cdot2520=30240=360\cdot84$. For three numbers it is false. For $2,2,2$ the gcd and the lcm are both $2$, but the product is $8$.
+Check it: $12\cdot2{,}520=30{,}240=360\cdot84$. For three numbers it is false. For $2,2,2$ the gcd and the lcm are both $2$, but the product is $8$.
 
 {{item:ex-22a}}
 
@@ -170,7 +170,7 @@ So instead of two unknown numbers we have $g$ and two numbers without a common f
     },
     "N1.3.2": {
       essential: ["b-14u", "b-25a", "b-71a", "b-09p", "b-10c", "b-76a"],
-      body: String.raw`Back to the hall with $5183$ mm and $4453$ mm. We do not know the prime factors. But we know from Chapter N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4453$ and $730$. Again we can take away: $4453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
+      body: String.raw`Back to the hall with $5{,}183$ mm and $4{,}453$ mm. We do not know the prime factors. But we know from Chapter N1.1 that a common divisor of two numbers also divides their difference. The difference is $730$. So instead of the large pair we can look at $4{,}453$ and $730$. Again we can take away: $4{,}453-6\cdot730=73$. And $730=10\cdot73$. So the greatest common divisor is $73$.
 
 Why is nothing lost on the way?
 
@@ -248,7 +248,7 @@ The algorithm also works when the numbers contain a letter. For example, $\gcd(n
 $$\begin{aligned}100&=2\cdot37+26,\\37&=1\cdot26+11,\\26&=2\cdot11+4,\\11&=2\cdot4+3,\\4&=1\cdot3+1.\end{aligned}$$
 So the gcd is $1$. But the lines say more. Solve each one for the remainder. The number $26$ is $100-2\cdot37$. Then $11=37-26=3\cdot37-100$. Every remainder is made from hundreds and thirty-sevens:
 $$\begin{aligned}26&=1\cdot100-2\cdot37,\\11&=-1\cdot100+3\cdot37,\\4&=3\cdot100-8\cdot37,\\3&=-7\cdot100+19\cdot37,\\1&=10\cdot100-27\cdot37.\end{aligned}$$
-Check: $1000-999=1$.
+Check: $1{,}000-999=1$.
 
 A number of the form $sa+tb$ with integers $s$ and $t$ is a __linear combination__ of $a$ and $b$. The coefficients may be negative or $0$.
 
@@ -488,7 +488,7 @@ This gives $n=60$, and the digit sum is $6$, choice (B).`
     "ex-10a": {
       kind: "example", slug: "2010-arml-local-individual-4",
       title: "The gcd occurs twice",
-      solution: String.raw`Let the numbers be $gx$ and $gy$. Then $g^2xy=326700$. So $g^2$ divides $326700=2^2\cdot3^3\cdot5^2\cdot11^2$. The exponents of $g^2$ are even, so $g^2$ is at most $2^2\cdot3^2\cdot5^2\cdot11^2$, and $g\le330$.
+      solution: String.raw`Let the numbers be $gx$ and $gy$. Then $g^2xy=326{,}700$. So $g^2$ divides $326{,}700=2^2\cdot3^3\cdot5^2\cdot11^2$. The exponents of $g^2$ are even, so $g^2$ is at most $2^2\cdot3^2\cdot5^2\cdot11^2$, and $g\le330$.
 
 The value $330$ is possible: then $xy=3$, and the numbers are $330$ and $990$. The answer is $330$.`
     },
@@ -623,13 +623,13 @@ Together there are $1+6+4=11$, choice (C).`
       kind: "practice", slug: "2015-bmmt-individual-12", answer: "1260", prompt: "Enter a number.",
       solution: String.raw`By {{ref:thm-prod}} $ab=2\cdot30=60$. The number $a$ divides $42$ and $30$, so $a\mid6$, and $2\mid a$. The number $b$ is a multiple of $2$ and $3$. If $3\mid a$, then $3$ would divide $\gcd(a,b)$. So $a=2$ and $b=30$.
 
-Now $\operatorname{lcm}(2,c)=42$, so $c$ is $21$ or $42$. Since $\gcd(30,c)=3$, $c$ is odd, so $c=21$. The product is $60\cdot21=1260$.`
+Now $\operatorname{lcm}(2,c)=42$, so $c$ is $21$ or $42$. Since $\gcd(30,c)=3$, $c$ is odd, so $c=21$. The product is $60\cdot21=1{,}260$.`
     },
     "a-18b": {
       kind: "practice", slug: "2018-bmmt-individual-17", answer: "599", prompt: "Enter a number.",
       solution: String.raw`$16500=2^2\cdot3\cdot5^3\cdot11$ and $990=2\cdot3^2\cdot5\cdot11$. So $ab=2^2\cdot3^2\cdot5^3\cdot11$. Since $a$ and $b$ have no common factor, each prime power belongs completely to one of them. $b\mid990$ cannot have $2^2$ or $5^3$, so these belong to $a$. And $a\mid16500$ cannot have $3^2$, so it belongs to $b$. Only $11$ is free.
 
-The possible sums are $500+99=599$ and $5500+9$. The minimum is $599$.`
+The possible sums are $500+99=599$ and $5{,}500+9$. The minimum is $599$.`
     },
     "a-11d": {
       kind: "practice", slug: "2011-duke-math-meet-individual-1", answer: "120", prompt: "Enter a number.",
@@ -653,7 +653,7 @@ The possible sums are $500+99=599$ and $5500+9$. The minimum is $599$.`
     },
     "a-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-29", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The common primes are $11$, $13$ and $2$. The first number has $11^2$, $13^5$ and $2^2$, and the second has $11^8$, $13$ and $2^5$. So the gcd is $11^2\cdot13\cdot2^2=6292$, choice (A).`
+      solution: String.raw`The common primes are $11$, $13$ and $2$. The first number has $11^2$, $13^5$ and $2^2$, and the second has $11^8$, $13$ and $2^5$. So the gcd is $11^2\cdot13\cdot2^2=6{,}292$, choice (A).`
     },
     "a-01a": {
       kind: "practice", slug: "2001-amc-10-8", answer: "B", prompt: "Enter the letter of your choice.",
@@ -733,11 +733,11 @@ Prime $2$: $b$ and $c$ have at most the exponent $1$, and one of them has $1$. S
 
 Prime $3$: $a$ and $c$ have at most $1$, and one of them has $1$. So $b$ has $2$. The sum of the exponents is $3$ or $4$.
 
-The minimum volume is $2^4\cdot3^3=432$ and the maximum is $2^5\cdot3^4=2592$. The sum is $3024$.`
+The minimum volume is $2^4\cdot3^3=432$ and the maximum is $2^5\cdot3^4=2{,}592$. The sum is $3{,}024$.`
     },
     "a-19c": {
       kind: "practice", slug: "2019-cmimc-algebra-and-number-theory-2", answer: "11", prompt: "Enter a number.",
-      solution: String.raw`If $f(n)>k$, then $1,2,\dots,k$ all divide $n$, so $n$ is a multiple of their lcm. For $k=10$ the lcm is $2520$, which is at most $3000$. For $k=11$ it is $27720$, which is too large. So $f(n)\le11$, and $f(2520)=11$. The answer is $11$.`
+      solution: String.raw`If $f(n)>k$, then $1,2,\dots,k$ all divide $n$, so $n$ is a multiple of their lcm. For $k=10$ the lcm is $2520$, which is at most $3000$. For $k=11$ it is $27{,}720$, which is too large. So $f(n)\le11$, and $f(2520)=11$. The answer is $11$.`
     },
     "c-euc": {
       kind: "checkpoint",
@@ -829,7 +829,7 @@ There are $1+3+4+2+2+1=13$, choice (E).`
     },
     "b-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-38", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take the first $96$ ones of $a$. They form $12$ blocks of $8$ ones, so this part is a multiple of $b$. What is left are the last $4$ ones. So the gcd is $\gcd(b,1111)$, and $11111111=1111\cdot10001$. The answer is $1111$, choice (D).`
+      solution: String.raw`Take the first $96$ ones of $a$. They form $12$ blocks of $8$ ones, so this part is a multiple of $b$. What is left are the last $4$ ones. So the gcd is $\gcd(b,1{,}111)$, and $11{,}111{,}111=1{,}111\cdot10{,}001$. The answer is $1{,}111$, choice (D).`
     },
     "b-14h": {
       kind: "practice", slug: "2014-hmmt-november-general-3", answer: "15", prompt: "Enter a number.",
@@ -847,11 +847,11 @@ So the gcd is $\gcd(2^{16}-1,2^4-1)$. The number $2^4-1$ divides $(2^4)^4-1$. Th
     },
     "b-15l": {
       kind: "practice", slug: "2015-lehigh-math-contest-27", answer: "179", prompt: "Enter a number.",
-      solution: String.raw`$193499-180253=13246$ and $180253-160921=19332$. Now $19332-13246=6086$ and $13246-2\cdot6086=1074$. Next $6086-5\cdot1074=716$ and $1074-716=358$, and $716=2\cdot358$. So the common prime divides $358=2\cdot179$. The numbers are odd, so it is $179$. (It divides all three: $193499=179\cdot1081$, and the differences are multiples of $179$.)`
+      solution: String.raw`$193499-180253=13246$ and $180253-160921=19332$. Now $19332-13246=6{,}086$ and $13246-2\cdot6{,}086=1{,}074$. Next $6{,}086-5\cdot1{,}074=716$ and $1{,}074-716=358$, and $716=2\cdot358$. So the common prime divides $358=2\cdot179$. The numbers are odd, so it is $179$. (It divides all three: $193499=179\cdot1{,}081$, and the differences are multiples of $179$.)`
     },
     "b-25p": {
       kind: "practice", slug: "2025-pumac-division-a-number-theory-1", answer: "409860", prompt: "Enter a number.",
-      solution: String.raw`$2n+1$ is odd, so we may multiply by $4$: $4(n^2+1)=(2n+1)(2n-1)+5$. So the gcd is $1$ or $5$, and it is $5$ exactly when $5\mid2n+1$. This is true for $n=2,7,12,\dots,2022$. These are $405$ numbers with the average $1012$. The sum is $405\cdot1012=409860$.`
+      solution: String.raw`$2n+1$ is odd, so we may multiply by $4$: $4(n^2+1)=(2n+1)(2n-1)+5$. So the gcd is $1$ or $5$, and it is $5$ exactly when $5\mid2n+1$. This is true for $n=2,7,12,\dots,2022$. These are $405$ numbers with the average $1012$. The sum is $405\cdot1012=409{,}860$.`
     },
     "b-25a": {
       kind: "practice", slug: "2025-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -909,7 +909,7 @@ In Chapter N1.1 we could use this only when we already knew multiples of $a$ and
     "d-inv": {
       kind: "practice", answer: "73", prompt: "Enter a number.",
       problem: String.raw`What is the smallest positive integer $x$ for which $37x$ leaves the remainder $1$ on division by $100$?`,
-      solution: String.raw`We have found $1=10\cdot100-27\cdot37$. So $37\cdot(-27)=1-10\cdot100$, and $x=-27$ works. If we add $100$ to $x$, then $37x$ grows by a multiple of $100$. So $x=73$ works, too: $37\cdot73=2701$. If a smaller positive $x$ worked, then $37(73-x)$ would be a multiple of $100$, and by the {{ref:thm-lemma}} $100\mid73-x$. This is impossible.`
+      solution: String.raw`We have found $1=10\cdot100-27\cdot37$. So $37\cdot(-27)=1-10\cdot100$, and $x=-27$ works. If we add $100$ to $x$, then $37x$ grows by a multiple of $100$. So $x=73$ works, too: $37\cdot73=2{,}701$. If a smaller positive $x$ worked, then $37(73-x)$ would be a multiple of $100$, and by the {{ref:thm-lemma}} $100\mid73-x$. This is impossible.`
     },
     "d-20p": {
       kind: "practice", slug: "2020-pascal-contest-13", answer: "E", prompt: "Enter the letter of your choice.",
@@ -917,7 +917,7 @@ In Chapter N1.1 we could use this only when we already knew multiples of $a$ and
     },
     "d-63": {
       kind: "practice", answer: "200", prompt: "Enter a number.",
-      problem: String.raw`For how many positive integers $n\le1000$ is $63n$ a multiple of $45$?`,
+      problem: String.raw`For how many positive integers $n\le1{,}000$ is $63n$ a multiple of $45$?`,
       solution: String.raw`$\gcd(63,45)=9$. We divide both by $9$: $5\mid7n$. Since $\gcd(5,7)=1$, this means $5\mid n$. There are $200$ such numbers.`
     },
     "d-05u": {
@@ -998,7 +998,7 @@ Since $7x-1\le419<301^2$, the number $7x-1$ must be prime and greater than $301$
     },
     "f-20p": {
       kind: "practice", slug: "2020-pascal-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$205800=2^3\cdot3\cdot5^2\cdot7^3$ and $35k=5\cdot7\cdot k$. All exponents of the gcd must be even.
+      solution: String.raw`$205{,}800=2^3\cdot3\cdot5^2\cdot7^3$ and $35k=5\cdot7\cdot k$. All exponents of the gcd must be even.
 
 - Prime $5$: the exponent in $35k$ is at least $1$, so the gcd has $1$ or $2$. We need $5\mid k$.
 - Prime $7$: the gcd has $1$, $2$ or $3$. We need $2$, so $7$ divides $k$ exactly once.
@@ -1115,9 +1115,9 @@ We have $41=2\cdot13+3\cdot5$, $59=3\cdot13+4\cdot5$, $61=2\cdot13+7\cdot5$, $66
     "h-26h": {
       kind: "practice", slug: "2026-hmmt-november-theme-2", answer: "3500", prompt: "Enter a number.",
       hints: [String.raw`Which part of $102a+103b$ already is a multiple of $100$?`],
-      solution: String.raw`The total is $102a+103b=100(a+b)+(2a+3b)$. So $2a+3b$ must be a multiple of $100$, and it is not $0$. For $2a+3b=100$ the number $a+b$ is smallest when $b$ is as large as possible: $b$ is even, so $b=32$ and $a=2$. The total is $100\cdot34+100=3500$.
+      solution: String.raw`The total is $102a+103b=100(a+b)+(2a+3b)$. So $2a+3b$ must be a multiple of $100$, and it is not $0$. For $2a+3b=100$ the number $a+b$ is smallest when $b$ is as large as possible: $b$ is even, so $b=32$ and $a=2$. The total is $100\cdot34+100=3{,}500$.
 
-For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The answer is $3500$.`
+For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The answer is $3{,}500$.`
     },
     "h-13d": {
       kind: "practice", slug: "2013-duke-math-meet-individual-7", answer: "7/10", prompt: "Enter a fraction.",
@@ -1129,8 +1129,8 @@ For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The a
     },
     "r-15p": {
       kind: "practice", answer: "36", prompt: "Enter a number.",
-      problem: String.raw`The product of two positive integers is $1296$ and their lcm is $36$. What is their gcd?`,
-      solution: String.raw`By {{ref:thm-prod}} the gcd is $\frac{1296}{36}=36$. So both numbers are $36$.`
+      problem: String.raw`The product of two positive integers is $1{,}296$ and their lcm is $36$. What is their gcd?`,
+      solution: String.raw`By {{ref:thm-prod}} the gcd is $\frac{1{,}296}{36}=36$. So both numbers are $36$.`
     },
     "a-11a": {
       kind: "practice", slug: "2011-amc-12b-5", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1148,7 +1148,7 @@ For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The a
     "r-gcd": {
       kind: "practice", answer: "97", prompt: "Enter a number.",
       problem: String.raw`What is $\gcd(9991,8051)$?`,
-      solution: String.raw`$9991-8051=1940$. Then $8051-4\cdot1940=291$, and $1940-6\cdot291=194$, and $291-194=97$, and $194=2\cdot97$. So the gcd is $97$.`
+      solution: String.raw`$9{,}991-8{,}051=1{,}940$. Then $8{,}051-4\cdot1{,}940=291$, and $1{,}940-6\cdot291=194$, and $291-194=97$, and $194=2\cdot97$. So the gcd is $97$.`
     },
     "f-12c": {
       kind: "practice", slug: "2012-chmmc-spring-individual-2", answer: "6", prompt: "Enter a number.",
@@ -1156,11 +1156,11 @@ For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The a
     },
     "r-78a": {
       kind: "practice", slug: "1978-ahsme-27", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number minus $1$ is a multiple of $2,3,\dots,11$. The lcm is $2^3\cdot3^2\cdot5\cdot7\cdot11=27720$. The two smallest numbers are $27721$ and $55441$, and their difference is $27720$, choice (C).`
+      solution: String.raw`The number minus $1$ is a multiple of $2,3,\dots,11$. The lcm is $2^3\cdot3^2\cdot5\cdot7\cdot11=27{,}720$. The two smallest numbers are $27{,}721$ and $55{,}441$, and their difference is $27{,}720$, choice (C).`
     },
     "r-70a": {
       kind: "practice", slug: "1970-ahsme-34", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The differences are $13903-13511=392$ and $14589-13903=686$. $686=392+294$, $392=294+98$ and $294=3\cdot98$. So the answer is $98$, choice (C).`
+      solution: String.raw`The differences are $13{,}903-13{,}511=392$ and $14{,}589-13{,}903=686$. $686=392+294$, $392=294+98$ and $294=3\cdot98$. So the answer is $98$, choice (C).`
     },
     "r-frac": {
       kind: "practice", answer: "-3", prompt: "Enter a number.",

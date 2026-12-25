@@ -548,7 +548,7 @@ __The chord.__ By the {{ref:cor-chord}}, its length is $2\sqrt{9-1}=4\sqrt2$ ({{
 
 {{fig:chord}}
 
-__The other way.__ Substituting $x=\tfrac{4y-5}3$ gives $25y^2-40y-56=0$, whose roots differ by $\tfrac{\sqrt{1600+5600}}{25}=\tfrac{12\sqrt2}{5}$; the chord, of slope $\tfrac34$, is $\tfrac53$ times as long, $4\sqrt2$. The distance method avoids all of this.`
+__The other way.__ Substituting $x=\tfrac{4y-5}3$ gives $25y^2-40y-56=0$, whose roots differ by $\tfrac{\sqrt{1{,}600+5{,}600}}{25}=\tfrac{12\sqrt2}{5}$; the chord, of slope $\tfrac34$, is $\tfrac53$ times as long, $4\sqrt2$. The distance method avoids all of this.`
     },
     "p-utah18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-36",
@@ -821,7 +821,7 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
         String.raw`Where is the center? When does a circle contain the whole open unit disk, in terms of the distance between the centers?`
       ],
       answer: "61", prompt: "Enter the radius.",
-      solution: String.raw`The center is on the perpendicular bisector of the two points, the $x$-axis: $(h,0)$, with $R=\sqrt{h^2+121}$ ({{ref:fig:ch-hmmt21}}). The open unit disk is inside exactly when the circle of radius $1$ about the origin fits inside, $|h|+1\le R$ (Section G2.6.7). Squaring, $h^2+2|h|+1\le h^2+121$, so $|h|\le60$. The largest radius is $\sqrt{3600+121}=61$.
+      solution: String.raw`The center is on the perpendicular bisector of the two points, the $x$-axis: $(h,0)$, with $R=\sqrt{h^2+121}$ ({{ref:fig:ch-hmmt21}}). The open unit disk is inside exactly when the circle of radius $1$ about the origin fits inside, $|h|+1\le R$ (Section G2.6.7). Squaring, $h^2+2|h|+1\le h^2+121$, so $|h|\le60$. The largest radius is $\sqrt{3{,}600+121}=61$.
 
 {{fig:ch-hmmt21}}`
     },

@@ -958,7 +958,7 @@ In one step it is twice the first bill minus the second: $6-5=1$ avocado and $4-
     "p-07s": {
       kind: "practice", slug: "2007-amc-10a-5", answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`In cents, $7p+8n=415$ and $5p+3n=177$. Take $3$ times the first and $8$ times the second:
-$$\begin{aligned}21p+24n&=1245\\40p+24n&=1416\end{aligned}$$
+$$\begin{aligned}21p+24n&=1{,}245\\40p+24n&=1{,}416\end{aligned}$$
 So $19p=171$ and $p=9$. Then $3n=132$ and $n=44$. Now $16\cdot9+10\cdot44=584$ cents, choice (B).`
     },
     "p-14t": {
@@ -1094,7 +1094,7 @@ So $n=6$, and there are $8$ coins of $25$ cents. The difference is $2$, choice (
     },
     "p-85b": {
       kind: "practice", slug: "1985-ahsme-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With $p$ pennies there are $2p$ dimes and $6p$ quarters. The value is $p+20p+150p=171p$ cents. So the amount in cents is a multiple of $171$. Of the choices only $34200=200\cdot171$ is one, choice (C).
+      solution: String.raw`With $p$ pennies there are $2p$ dimes and $6p$ quarters. The value is $p+20p+150p=171p$ cents. So the amount in cents is a multiple of $171$. Of the choices only $34{,}200=200\cdot171$ is one, choice (C).
 
 A shorter test: $171=9\cdot19$, so the amount in dollars must be divisible by $9$ and by $19$. Only $342=9\cdot38=18\cdot19$ passes both.`
     },

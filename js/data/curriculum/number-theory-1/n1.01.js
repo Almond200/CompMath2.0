@@ -234,9 +234,9 @@ The first bracket is a multiple of $9$. The number and its digit sum $18$ leave 
 
 ### Alternating signs
 
-For $11$ the powers of ten alternate. We have $10=11-1$, $100=99+1$, $1000=1001-1$ and $10{,}000=9999+1$. Going two places to the left adds $99\cdot10^k$, a multiple of $11$, so the pattern goes on. For example,
-$$\begin{aligned}5274&=5(1001-1)+2(99+1)\\&\quad+7(11-1)+4.\end{aligned}$$
-After taking away multiples of $11$ we have $-5+2-7+4=-6$. This is not a multiple of $11$, so $11\nmid5274$.
+For $11$ the powers of ten alternate. We have $10=11-1$, $100=99+1$, $1{,}000=1{,}001-1$ and $10{,}000=9{,}999+1$. Going two places to the left adds $99\cdot10^k$, a multiple of $11$, so the pattern goes on. For example,
+$$\begin{aligned}5{,}274&=5(1{,}001-1)+2(99+1)\\&\quad+7(11-1)+4.\end{aligned}$$
+After taking away multiples of $11$ we have $-5+2-7+4=-6$. This is not a multiple of $11$, so $11\nmid5{,}274$.
 
 :::theorem thm-tests | Divisibility tests | divisibility tests
 Let $n$ be a positive integer.
@@ -977,7 +977,7 @@ Together there are $50$ numbers, choice (E).`
     },
     "d-06y": {
       kind: "practice", slug: "2006-calgary-junior-math-contest-9", answer: "1002", prompt: "Enter a number.",
-      solution: String.raw`Dividing $1111$ by $11$ gives $101$, and dividing $111111$ by $11$ gives $10101$. In general each pair of ones gives a $1$ in the quotient, and between two neighboring ones of the quotient there is one $0$.
+      solution: String.raw`Dividing $1111$ by $11$ gives $101$, and dividing $111{,}111$ by $11$ gives $10{,}101$. In general each pair of ones gives a $1$ in the quotient, and between two neighboring ones of the quotient there is one $0$.
 
 There are $2006\div2=1003$ pairs. So the quotient has $1003$ ones and $1002$ zeros. The answer is $1002$.`
     },
@@ -1227,7 +1227,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
       kind: "practice", slug: "2015-utah-state-math-contest-junior-15", answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Whether a number is divisible by $2$, $3$ or $5$ does not change when we add $30$. So look at a block of $30$. The numbers without the factors $2,3,5$ are $1,7,11,13,17,19,23,29$, eight numbers.
 
-We have $1000=33\cdot30+10$. The $33$ blocks give $33\cdot8=264$. The numbers $991,\dots,1000$ behave like $1,\dots,10$, and there we find $1$ and $7$. The total is $266$, choice (B).`
+We have $1{,}000=33\cdot30+10$. The $33$ blocks give $33\cdot8=264$. The numbers $991,\dots,1000$ behave like $1,\dots,10$, and there we find $1$ and $7$. The total is $266$, choice (B).`
     },
     "e-16u": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-18", answer: "C", prompt: "Enter the letter of your choice.",

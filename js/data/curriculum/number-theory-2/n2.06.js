@@ -116,7 +116,7 @@ So modulo $24=8\cdot3$ there are $4\cdot2=8$ square roots of $1$, and in fact ev
 {{item:p-cmimc21}}`
     },
     "N2.6.3": {
-      body: String.raw`Tables do not scale: to decide whether $5$ is a square modulo $1009$ nobody lists $504$ squares. Fermat's little theorem gives a test, and a theorem about polynomials makes it exact.
+      body: String.raw`Tables do not scale: to decide whether $5$ is a square modulo $1{,}009$ nobody lists $504$ squares. Fermat's little theorem gives a test, and a theorem about polynomials makes it exact.
 
 :::theorem thm-lagrange | Lagrange's theorem on roots modulo a prime | Lagrange's theorem
 Let $p$ be prime and $f(x)=c_dx^d+\dots+c_0$ a polynomial with integer coefficients and $p\nmid c_d$. Then $f(x)\equiv0\pmod p$ has at most $d$ solutions modulo $p$.
@@ -559,9 +559,9 @@ The argument works because the equation is homogeneous (every term has degree $2
     },
     "r-sq1000": {
       kind: "practice",
-      problem: String.raw`How many $x$ with $0\le x<1000$ satisfy $x^2\equiv1\pmod{1000}$?`,
+      problem: String.raw`How many $x$ with $0\le x<1{,}000$ satisfy $x^2\equiv1\pmod{1{,}000}$?`,
       answer: "8",
-      solution: String.raw`$1000=8\cdot125$: $4\cdot2=8$.`
+      solution: String.raw`$1{,}000=8\cdot125$: $4\cdot2=8$.`
     },
     "r-cube37": {
       kind: "practice",

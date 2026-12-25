@@ -289,7 +289,7 @@ Chapter N2.6 turns from exponents to residues of squares. Lucas's theorem return
       kind: "example", slug: "2017-amc-8-19",
       title: "Factor out the smallest factorial",
       solution: String.raw`The three terms have the same $v_5$, so the sum rule gives only a lower bound. Factor out $98!$:
-$$\begin{aligned}98!+99!+100!&=98!\,(1+99+99\cdot100)\\&=98!\cdot10000=98!\cdot2^4\cdot5^4.\end{aligned}$$
+$$\begin{aligned}98!+99!+100!&=98!\,(1+99+99\cdot100)\\&=98!\cdot10{,}000=98!\cdot2^4\cdot5^4.\end{aligned}$$
 $98!$ contains $19$ multiples of $5$ and $3$ multiples of $25$, so $v_5(98!)=22$, and the total is $22+4=26$. Choice (D).`
     },
     "ex-amc09": {
@@ -298,7 +298,7 @@ $98!$ contains $19$ multiples of $5$ and $3$ multiples of $25$, so $v_5(98!)=22$
       solution: String.raw`$I_k=10^{k+2}+64=2^{k+2}5^{k+2}+2^6$. The two terms have $v_2$ equal to $k+2$ and $6$.
 - If $k+2<6$, that is $k\le3$: $N(k)=k+2\le5$.
 - If $k+2>6$, that is $k\ge5$: $N(k)=6$.
-- If $k=4$, the valuations tie: $I_4=2^6\left(5^6+1\right)$, and $5^6+1=15626=2\cdot7813$, so $N(4)=7$.
+- If $k=4$, the valuations tie: $I_4=2^6\left(5^6+1\right)$, and $5^6+1=15{,}626=2\cdot7{,}813$, so $N(4)=7$.
 
 The maximum is $7$, choice (B). It comes exactly from the case the sum rule leaves open.`
     },
@@ -534,7 +534,7 @@ The nine products have exponents $72,56,48,40,24,16,24,8,0$; the two $x^{24}$ ca
     },
     "r-v5": {
       kind: "practice",
-      problem: String.raw`How many zeros does $1000!$ end with?`,
+      problem: String.raw`How many zeros does $1{,}000!$ end with?`,
       answer: "249",
       solution: String.raw`$200+40+8+1=249$.`
     },
@@ -606,7 +606,7 @@ So some $m\in\{n,\dots,n-3\}$ is a multiple of $625$ and some $m'$ within $3$ of
 
 __$p=3$ and $p=7$.__ $149-2=147=3\cdot7^2$, so {{ref:thm-lte}} applies: $v_3=1+v_3(n)\ge3$ needs $9\mid n$, and $v_7=2+v_7(n)\ge7$ needs $7^5\mid n$.
 
-__$p=5$.__ $5\nmid147$. Modulo $5$, $149\equiv4\equiv2\cdot2$, so $149^n\equiv2^n$ needs $2^n\equiv1$, that is $4\mid n$. Write $n=4m$; then $149^4-2^4=492884385$ has $v_5=1$, and $v_5\left(\left(149^4\right)^m-\left(2^4\right)^m\right)=1+v_5(m)\ge5$ needs $5^4\mid m$.
+__$p=5$.__ $5\nmid147$. Modulo $5$, $149\equiv4\equiv2\cdot2$, so $149^n\equiv2^n$ needs $2^n\equiv1$, that is $4\mid n$. Write $n=4m$; then $149^4-2^4=492{,}884{,}385$ has $v_5=1$, and $v_5\left(\left(149^4\right)^m-\left(2^4\right)^m\right)=1+v_5(m)\ge5$ needs $5^4\mid m$.
 
 So $n=\operatorname{lcm}\left(9,7^5,4\cdot5^4\right)=2^2\cdot3^2\cdot5^4\cdot7^5$, with $3\cdot3\cdot5\cdot6=270$ divisors.`
     },

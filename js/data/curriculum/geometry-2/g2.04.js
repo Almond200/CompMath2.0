@@ -234,7 +234,7 @@ __The angles.__ Arc $MA=40^\circ$ gives the central angle $\angle MCA=40^\circ$,
       ],
       kind: "practice", slug: "1998-ahsme-26",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The right angles at $B$ and $D$ make $AC$ a diameter of a circle through all four points, so $AC$ is the hypotenuse of right triangle $ABC$; we need $BC$ ({{ref:fig:p-ahsme98}}). Extend $BA$ beyond $A$ and $CD$ beyond $D$ to meet at $E$. In triangle $ADE$ the angle at $D$ is $90^\circ$ and $\angle DAE=180^\circ-120^\circ=60^\circ$, so it is a $30$–$60$–$90$ triangle with $AE=2\cdot AD=92$. Then $BE=92+13=105$, and in right triangle $EBC$ the angle at $E$ is $30^\circ$, so $BC=\dfrac{105}{\sqrt3}=35\sqrt3$. Finally $AC^2=13^2+(35\sqrt3)^2=169+3675=3844$, and $AC=62$, choice (B).
+      solution: String.raw`The right angles at $B$ and $D$ make $AC$ a diameter of a circle through all four points, so $AC$ is the hypotenuse of right triangle $ABC$; we need $BC$ ({{ref:fig:p-ahsme98}}). Extend $BA$ beyond $A$ and $CD$ beyond $D$ to meet at $E$. In triangle $ADE$ the angle at $D$ is $90^\circ$ and $\angle DAE=180^\circ-120^\circ=60^\circ$, so it is a $30$–$60$–$90$ triangle with $AE=2\cdot AD=92$. Then $BE=92+13=105$, and in right triangle $EBC$ the angle at $E$ is $30^\circ$, so $BC=\dfrac{105}{\sqrt3}=35\sqrt3$. Finally $AC^2=13^2+(35\sqrt3)^2=169+3{,}675=3{,}844$, and $AC=62$, choice (B).
 
 {{fig:p-ahsme98}}`
     },

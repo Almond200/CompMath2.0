@@ -311,13 +311,13 @@ Directly: one variable is $4$ and the other three, each at most $3$, sum to $8$;
       answer: "651",
       problem: String.raw`Five ordinary dice are rolled. In how many of the $6^5$ outcomes is the total $20$?`,
       solution: String.raw`Write each die as $1+x_i$ with $0\le x_i\le5$: then $\sum x_i=15$. By {{ref:caps}} with five caps of $5$,
-$$\begin{aligned}&\binom{19}4-5\binom{13}4+10\binom74\\&\quad=3876-3575+350=\boxed{651}.\end{aligned}$$`
+$$\begin{aligned}&\binom{19}4-5\binom{13}4+10\binom74\\&\quad=3{,}876-3{,}575+350=\boxed{651}.\end{aligned}$$`
     },
     "p-aime98": {
       kind: "practice",
       slug: "1998-aime-7",
       answer: "196",
-      solution: String.raw`Write $x_i=2y_i+1$ with $y_i\ge0$: then $y_1+y_2+y_3+y_4=47$, with $\binom{50}3=19600$ solutions. So $\frac n{100}=\boxed{196}$.`
+      solution: String.raw`Write $x_i=2y_i+1$ with $y_i\ge0$: then $y_1+y_2+y_3+y_4=47$, with $\binom{50}3=19{,}600$ solutions. So $\frac n{100}=\boxed{196}$.`
     },
     "p-aime26": {
       kind: "practice",
@@ -404,7 +404,7 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       title: "Fourteen steps",
       answer: "1458",
       problem: String.raw`How many walks of $14$ steps $\pm1$ from $0$ to $0$ stay between $-2$ and $2$ inclusive?`,
-      solution: String.raw`As in {{ref:e-twelve}}, with $n=14$: $N_{14}(0)-2N_{14}(6)+2N_{14}(12)-2N_{14}(18)=3432-2\cdot1001+2\cdot14-0=\boxed{1458}$.`
+      solution: String.raw`As in {{ref:e-twelve}}, with $n=14$: $N_{14}(0)-2N_{14}(6)+2N_{14}(12)-2N_{14}(18)=3{,}432-2\cdot1001+2\cdot14-0=\boxed{1{,}458}$.`
     },
     "e-hmmt06": {
       kind: "example",
@@ -522,11 +522,11 @@ $$10+8+2\cdot7+2\cdot5+2\cdot4+3+2=\boxed{55}.$$`
       kind: "example",
       slug: "2016-aime-ii-8",
       answer: "728",
-      solution: String.raw`__Labeled first.__ The product is $11\cdot21\cdot31\cdot41\cdot51\cdot61=3^2\cdot7\cdot11\cdot17\cdot31\cdot41\cdot61$. Ordered triples $(a,b,c)$ with this product: $\binom42=6$ ways to split $3^2$, and $3$ ways for each of the six other primes, $6\cdot3^6=4374$.
+      solution: String.raw`__Labeled first.__ The product is $11\cdot21\cdot31\cdot41\cdot51\cdot61=3^2\cdot7\cdot11\cdot17\cdot31\cdot41\cdot61$. Ordered triples $(a,b,c)$ with this product: $\binom42=6$ ways to split $3^2$, and $3$ ways for each of the six other primes, $6\cdot3^6=4{,}374$.
 
 __Equal entries.__ The boxes $a,b,c$ are identical, and an ordered triple is fixed by a swap only when two entries are equal. If $a=b$, then $a^2$ divides the product, so $a=1$ or $a=3$: two triples with $a=b$, and $6$ ordered triples with exactly two equal entries in all. All three cannot be equal.
 
-__Divide.__ The $4374-6=4368$ ordered triples with distinct entries come in groups of $6$, so there are $\boxed{728}$ sets.`
+__Divide.__ The $4{,}374-6=4{,}368$ ordered triples with distinct entries come in groups of $6$, so there are $\boxed{728}$ sets.`
     },
     "c-empty": {
       kind: "checkpoint",
@@ -547,9 +547,9 @@ __Divide.__ The $4374-6=4368$ ordered triples with distinct entries come in grou
       answer: "3507",
       solution: String.raw`__Cycles.__ Each celebrity shakes two hands, so the handshakes split the eight celebrities into cycles, each of length at least $3$. The cycle lengths are $8$, $5+3$ or $4+4$.
 
-__Count each pattern.__ A cycle on $\ell$ labeled people can be drawn in $\frac{(\ell-1)!}2$ ways. One $8$-cycle: $\frac{7!}2=2520$. A $5$-cycle and a $3$-cycle: $\binom85\cdot12\cdot1=672$. Two $4$-cycles: the two blocks have equal size, so choose the split in $\frac12\binom84=35$ ways and each cycle in $3$ ways: $35\cdot9=315$.
+__Count each pattern.__ A cycle on $\ell$ labeled people can be drawn in $\frac{(\ell-1)!}2$ ways. One $8$-cycle: $\frac{7!}2=2{,}520$. A $5$-cycle and a $3$-cycle: $\binom85\cdot12\cdot1=672$. Two $4$-cycles: the two blocks have equal size, so choose the split in $\frac12\binom84=35$ ways and each cycle in $3$ ways: $35\cdot9=315$.
 
-The total is $2520+672+315=\boxed{3507}$.`
+The total is $2{,}520+672+315=\boxed{3{,}507}$.`
     },
     "r-caps": {
       kind: "practice",
@@ -576,14 +576,14 @@ The total is $2520+672+315=\boxed{3507}$.`
       kind: "practice",
       slug: "1990-aime-9",
       answer: "73",
-      solution: String.raw`A sequence with $k$ heads and no two consecutive is a choice of $k$ of the $10$ positions with no two neighbors, $\binom{11-k}k$ ways by the staircase. Over $k=0,\dots,5$: $1+10+36+56+35+6=144$. The probability is $\frac{144}{1024}=\frac9{64}$, and $i+j=\boxed{73}$.`
+      solution: String.raw`A sequence with $k$ heads and no two consecutive is a choice of $k$ of the $10$ positions with no two neighbors, $\binom{11-k}k$ ways by the staircase. Over $k=0,\dots,5$: $1+10+36+56+35+6=144$. The probability is $\frac{144}{1{,}024}=\frac9{64}$, and $i+j=\boxed{73}$.`
     },
     "r-amc08": {
       kind: "practice",
       slug: "2008-amc-12b-22",
       answer: "E",
       choices: [String.raw`$\dfrac{11}{20}$`, String.raw`$\dfrac47$`, String.raw`$\dfrac{81}{140}$`, String.raw`$\dfrac35$`, String.raw`$\dfrac{17}{28}$`],
-      solution: String.raw`The four empty spaces are a uniformly random $4$-element subset of the $16$. Auntie Em cannot park exactly when no two of them are adjacent: $\binom{13}4=715$ of the $\binom{16}4=1820$ subsets. The probability that she can park is $1-\frac{715}{1820}=\frac{17}{28}$, choice $\boxed{\text{E}}$.`
+      solution: String.raw`The four empty spaces are a uniformly random $4$-element subset of the $16$. Auntie Em cannot park exactly when no two of them are adjacent: $\binom{13}4=715$ of the $\binom{16}4=1{,}820$ subsets. The probability that she can park is $1-\frac{715}{1{,}820}=\frac{17}{28}$, choice $\boxed{\text{E}}$.`
     },
     "r-aime19": {
       kind: "practice",
@@ -611,8 +611,8 @@ __Empty poles.__ A pole is empty when the marker is at an end of the row with no
       answer: "107616",
       hints: [String.raw`Where are the walls after a shift, and which images of the start lie within $20$ of the end?`],
       problem: String.raw`How many walks of $20$ steps $\pm1$ from $0$ to $0$ stay between $-3$ and $3$ inclusive?`,
-      solution: String.raw`Add $4$: walks from $4$ to $4$ between the walls $0$ and $8$. By {{ref:images}} with $m=8$ the terms are $N_{20}(-16k)-N_{20}(8-16k)$. The nonzero ones are $N_{20}(0)=184756$, $N_{20}(\pm16)=190$ each, and $N_{20}(8)=N_{20}(-8)=38760$ with sign $-$. The count is
-$$184756-2\cdot38760+2\cdot190=\boxed{107616}.$$`
+      solution: String.raw`Add $4$: walks from $4$ to $4$ between the walls $0$ and $8$. By {{ref:images}} with $m=8$ the terms are $N_{20}(-16k)-N_{20}(8-16k)$. The nonzero ones are $N_{20}(0)=184{,}756$, $N_{20}(\pm16)=190$ each, and $N_{20}(8)=N_{20}(-8)=38{,}760$ with sign $-$. The count is
+$$184{,}756-2\cdot38{,}760+2\cdot190=\boxed{107{,}616}.$$`
     },
     "h-hmmt09": {
       kind: "practice",

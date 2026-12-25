@@ -323,7 +323,7 @@ Chapter C3.11 combines these with counting and symmetry, and changes one observa
       kind: "example",
       slug: "2009-hmmt-february-combinatorics-7",
       answer: "147/2",
-      solution: String.raw`Use one indicator for each of the $\binom{49}2=1176$ pairs of numbers. In one random arrangement, once the first number is placed, $12$ of the other $48$ cells share its row or column, so a pair is aligned with probability $\frac{12}{48}=\frac14$. The two arrangements are independent, so a pair is aligned in both with probability $\frac1{16}$. By {{ref:indicators}} the expected number is $\frac{1176}{16}=\boxed{\frac{147}2}$. {{ref:fig:aligned}} shows the $12$ cells.
+      solution: String.raw`Use one indicator for each of the $\binom{49}2=1{,}176$ pairs of numbers. In one random arrangement, once the first number is placed, $12$ of the other $48$ cells share its row or column, so a pair is aligned with probability $\frac{12}{48}=\frac14$. The two arrangements are independent, so a pair is aligned in both with probability $\frac1{16}$. By {{ref:indicators}} the expected number is $\frac{1{,}176}{16}=\boxed{\frac{147}2}$. {{ref:fig:aligned}} shows the $12$ cells.
 
 {{fig:aligned}}`
     },
@@ -353,8 +353,8 @@ The bound is not sharp: for $20$ disjoint copies of a complete graph on $5$ vert
       slug: "2016-cmimc-combinatorics-7",
       answer: "1759",
       solution: String.raw`Number the horses $1$ to $8$ from left to right, and call each person by the number of their horse. Person $k$ reaches the horse exactly when no horse among $1,\dots,k-1$ is mounted at that moment. If some person $j<k$ went earlier, either $j$ mounted (and blocks $k$) or $j$ was blocked by a mounted horse $i<j<k$ (which blocks $k$). So $k$ succeeds exactly when $k$ comes first among the people $1,\dots,k$: probability $\frac1k$. By {{ref:indicators}}, the expected number who scurry home is
-$$8-\sum_{k=1}^8\frac1k=8-\frac{761}{280}=\frac{1479}{280},$$
-and $m+n=\boxed{1759}$.`
+$$8-\sum_{k=1}^8\frac1k=8-\frac{761}{280}=\frac{1{,}479}{280},$$
+and $m+n=\boxed{1{,}759}$.`
     },
     "p-hmmt18": {
       kind: "practice",
@@ -401,7 +401,7 @@ __The first moment.__ Write $A=\frac{S+D}2$ with $S=A+B$ and $D=A-B$. Over $A\ge
 
 __Divide at the end.__
 $$E[A\mid A\ge B]=\frac{5\cdot2^{40}+10C}{(2^{40}+C)/2}=10+\frac{10C}{2^{40}+C},$$
-which reduces to $\boxed{\frac{3438011713540}{309339539149}}$. The ties must stay in: dropping the diagonal answers a different question.`
+which reduces to $\boxed{\frac{3{,}438{,}011{,}713{,}540}{309{,}339{,}539{,}149}}$. The ties must stay in: dropping the diagonal answers a different question.`
     },
     "p-hhvar": {
       kind: "practice",

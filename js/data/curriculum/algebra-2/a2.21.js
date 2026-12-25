@@ -660,14 +660,14 @@ In all, $6+4+2=12$: (A).
       problem: String.raw`Find $B^{10}$ for $B=\begin{pmatrix}3&-2\\1&0\end{pmatrix}$.`,
       solution: String.raw`Here $t=3$ and $\Delta=2$, so $p_{n+1}=3p_n-2p_{n-1}$ with $p_0=0$, $p_1=1$. The roots of $r^2-3r+2=0$ are $1$ and $2$, and $p_n=2^n-1$ fits both starting values. By {{ref:thm-ch}},
 $$\begin{aligned}B^n&=(2^n-1)B-2(2^{n-1}-1)I\\&=(2^n-1)B+(2-2^n)I,\end{aligned}$$
-so $B^{10}=1023B-1022I=\begin{pmatrix}2047&-2046\\1023&-1022\end{pmatrix}$. The matrix $B$ is the step of the recurrence $a_{n+1}=3a_n-2a_{n-1}$, whose characteristic equation is the same quadratic.`
+so $B^{10}=1{,}023B-1{,}022I=\begin{pmatrix}2{,}047&-2{,}046\\1023&-1{,}022\end{pmatrix}$. The matrix $B$ is the step of the recurrence $a_{n+1}=3a_n-2a_{n-1}$, whose characteristic equation is the same quadratic.`
     },
     "ex-amc08": {
       kind: "example", slug: "2008-amc-12a-25",
       title: "A turn and a stretch, many times",
       solution: String.raw`The step is $M=\begin{pmatrix}\sqrt3&-1\\1&\sqrt3\end{pmatrix}$, which is $2R_{30^\circ}$ since $\sqrt3+i=2(\cos30^\circ+i\sin30^\circ)$. So $(a_{100},b_{100})=M^{99}(a_1,b_1)$, and
 $$(a_1,b_1)=M^{-99}(2,4)=2^{-99}R_{-2970^\circ}(2,4).$$
-Now $-2970^\circ=-8\cdot360^\circ-90^\circ$, and $R_{-90^\circ}(2,4)=(4,-2)$. So $(a_1,b_1)=2^{-99}(4,-2)$ and $a_1+b_1=2^{-99}\cdot2=\frac1{2^{98}}$: (D).`
+Now $-2{,}970^\circ=-8\cdot360^\circ-90^\circ$, and $R_{-90^\circ}(2,4)=(4,-2)$. So $(a_1,b_1)=2^{-99}(4,-2)$ and $a_1+b_1=2^{-99}\cdot2=\frac1{2^{98}}$: (D).`
     },
     "ex-walk": {
       kind: "example",
@@ -686,7 +686,7 @@ By {{ref:thm-walk}} there are $15$ closed walks of length $4$ at vertex $1$ and 
       kind: "practice",
       problem: String.raw`Given $F_9=34$, $F_{10}=55$ and $F_{11}=89$, find $F_{20}$.`,
       answer: "6765",
-      solution: String.raw`By {{ref:thm-fib}} with $m=n=10$, $F_{20}=F_{11}F_{10}+F_{10}F_9=55(89+34)=6765$.`
+      solution: String.raw`By {{ref:thm-fib}} with $m=n=10$, $F_{20}=F_{11}F_{10}+F_{10}F_9=55(89+34)=6{,}765$.`
     },
     "p-k3": {
       kind: "practice",
@@ -826,7 +826,7 @@ So $k=1$ or $k=-2$, and their sum is $-1$. For $k=1$ all three equations are $x+
 - $\{-16,0,2,18\}$, diagonals $-16$–$18$ and $0$–$2$: $\frac12(34^2+2^2)=580$;
 - $\{0,2,18,20\}$, diagonals $0$–$20$ and $2$–$18$: $\frac12(20^2+16^2)=328$.
 
-The sum is $260+580+328=1168$.
+The sum is $260+580+328=1{,}168$.
 
 {{fig:r-hmmt18}}`
     },
@@ -857,7 +857,7 @@ The sum is $260+580+328=1168$.
       kind: "practice",
       problem: String.raw`Given $F_{15}=610$ and $F_{16}=987$, find $\dfrac{F_{30}}{F_{15}}$.`,
       answer: "1364",
-      solution: String.raw`By {{ref:thm-fib}} with $m=n=15$, $F_{30}=F_{16}F_{15}+F_{15}F_{14}$, so $\frac{F_{30}}{F_{15}}=F_{16}+F_{14}$. Here $F_{14}=F_{16}-F_{15}=377$, and the answer is $987+377=1364$.`
+      solution: String.raw`By {{ref:thm-fib}} with $m=n=15$, $F_{30}=F_{16}F_{15}+F_{15}F_{14}$, so $\frac{F_{30}}{F_{15}}=F_{16}+F_{14}$. Here $F_{14}=F_{16}-F_{15}=377$, and the answer is $987+377=1{,}364$.`
     },
     "r-ellipse": {
       kind: "practice",

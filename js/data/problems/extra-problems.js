@@ -89,7 +89,7 @@
   // ---------- Derived triangles ----------
   add("orthic-triangle",
     { q: String.raw`Find the perimeter of the orthic triangle of the $13$-$14$-$15$ triangle.`,
-      s: String.raw`Perimeter $=\frac{2[ABC]}{R}$. Here $[ABC]=84$ and $R=\frac{abc}{4[ABC]}=\frac{2730}{336}=\frac{65}{8}$, so the perimeter is $\frac{2\cdot84}{65/8}=\frac{1344}{65}\approx 20.7$.` }
+      s: String.raw`Perimeter $=\frac{2[ABC]}{R}$. Here $[ABC]=84$ and $R=\frac{abc}{4[ABC]}=\frac{2{,}730}{336}=\frac{65}{8}$, so the perimeter is $\frac{2\cdot84}{65/8}=\frac{1{,}344}{65}\approx 20.7$.` }
   );
   add("medial-triangle",
     { q: String.raw`The medial triangle of the medial triangle of $\triangle ABC$ has area $3$. Find $[ABC]$.`,
@@ -218,7 +218,7 @@
   );
   add("nine-point-circle",
     { q: String.raw`Find the center and radius of the nine-point circle of the triangle with vertices $A(0, 0)$, $B(6, 0)$, $C(0, 8)$, and check that it passes through the foot of the altitude from $A$.`,
-      s: String.raw`The right angle at $A$ puts the circumcenter at the midpoint of the hypotenuse, $O = (3, 4)$, with $R = 5$, and the orthocenter at $H = A = (0, 0)$. So the center is the midpoint of $OH$, $\left(\tfrac32, 2\right)$, and the radius is $\tfrac52$. The foot of the altitude from $A$ to $BC$ ($4x + 3y = 24$) is $\left(\tfrac{96}{25}, \tfrac{72}{25}\right)$, whose distance from the center satisfies $\left(\tfrac{96}{25} - \tfrac32\right)^2 + \left(\tfrac{72}{25} - 2\right)^2 = \tfrac{117^2 + 44^2}{50^2} = \tfrac{15625}{2500} = \tfrac{25}4$, as it should.` }
+      s: String.raw`The right angle at $A$ puts the circumcenter at the midpoint of the hypotenuse, $O = (3, 4)$, with $R = 5$, and the orthocenter at $H = A = (0, 0)$. So the center is the midpoint of $OH$, $\left(\tfrac32, 2\right)$, and the radius is $\tfrac52$. The foot of the altitude from $A$ to $BC$ ($4x + 3y = 24$) is $\left(\tfrac{96}{25}, \tfrac{72}{25}\right)$, whose distance from the center satisfies $\left(\tfrac{96}{25} - \tfrac32\right)^2 + \left(\tfrac{72}{25} - 2\right)^2 = \tfrac{117^2 + 44^2}{50^2} = \tfrac{15{,}625}{2{,}500} = \tfrac{25}4$, as it should.` }
   );
   add("hyperbola-properties",
     { q: String.raw`A point $P$ on $\frac{x^2}{9} - \frac{y^2}{16} = 1$ is $10$ from the focus $(5, 0)$. How far can it be from the other focus?`,
@@ -318,7 +318,7 @@
     { q: String.raw`Show that $n^4 + n^2 + 1$ is composite for every integer $n \ge 2$.`,
       s: String.raw`The first identity with $a = n$, $b = 1$ gives $n^4 + n^2 + 1 = (n^2 + n + 1)(n^2 - n + 1)$. For $n \ge 2$ the smaller factor is $n^2 - n + 1 = n(n - 1) + 1 \ge 3$, so both factors exceed $1$. For example, $n = 2$ gives $21 = 7\cdot3$.` },
     { q: String.raw`Compute $(2 + 3 + 5)^3 - 2^3 - 3^3 - 5^3$ by factoring.`,
-      s: String.raw`The second identity gives $3(2 + 3)(3 + 5)(5 + 2) = 3\cdot5\cdot8\cdot7 = 840$. Check: $1000 - 8 - 27 - 125 = 840$.` }
+      s: String.raw`The second identity gives $3(2 + 3)(3 + 5)(5 + 2) = 3\cdot5\cdot8\cdot7 = 840$. Check: $1{,}000 - 8 - 27 - 125 = 840$.` }
   );
   add("bernoulli-inequality",
     { q: String.raw`Show that $\left(1 - \tfrac1{2n}\right)^n \ge \tfrac12$ for every positive integer $n$.`,
@@ -364,7 +364,7 @@
     { q: String.raw`A club of $6$ people elects a committee of $4$, and the committee then names a working group from its own members (possibly nobody, possibly all four). How many outcomes are there?`,
       s: String.raw`This is the $k = 4$ term of the sum: choose the committee in $\binom64 = 15$ ways, then the working group as any of its $2^4 = 16$ subsets, for $240$ outcomes.` },
     { q: String.raw`Evaluate $\displaystyle\sum_{k=0}^{7}\binom7k2^k$ by a counting argument.`,
-      s: String.raw`The sum counts pairs $A \subseteq B$ inside a $7$-element set by the size $k$ of $B$. Counting by element instead, each element is in $A$, in $B$ only, or in neither, so the sum is $3^7 = 2187$.` }
+      s: String.raw`The sum counts pairs $A \subseteq B$ inside a $7$-element set by the size $k$ of $B$. Counting by element instead, each element is in $A$, in $B$ only, or in neither, so the sum is $3^7 = 2{,}187$.` }
   );
   add("squared-binomial-sum",
     { q: String.raw`Evaluate $\binom50^2 + \binom51^2 + \cdots + \binom55^2$.`,
@@ -472,7 +472,7 @@
   );
   add("contact-triangle",
     { q: String.raw`For the triangle with $BC = 14$, $CA = 15$, $AB = 13$, find the tangent lengths from each vertex and the area of the contact triangle.`,
-      s: String.raw`With $s = 21$ the tangent lengths are $s - a = 7$ from $A$, $s - b = 6$ from $B$ and $s - c = 8$ from $C$. The area is $84$, so $r = 4$ and $R = \tfrac{13\cdot14\cdot15}{4\cdot84} = \tfrac{65}8$. The contact triangle has area $\tfrac r{2R}\cdot84 = \tfrac{16}{65}\cdot84 = \tfrac{1344}{65}$.` }
+      s: String.raw`With $s = 21$ the tangent lengths are $s - a = 7$ from $A$, $s - b = 6$ from $B$ and $s - c = 8$ from $C$. The area is $84$, so $r = 4$ and $R = \tfrac{13\cdot14\cdot15}{4\cdot84} = \tfrac{65}8$. The contact triangle has area $\tfrac r{2R}\cdot84 = \tfrac{16}{65}\cdot84 = \tfrac{1{,}344}{65}$.` }
   );
   add("euler-line-ratio",
     { q: String.raw`A triangle has circumradius $5$ and $a^2 + b^2 + c^2 = 200$. How far is the orthocenter from the circumcenter, and the centroid from the circumcenter?`,
@@ -514,7 +514,7 @@
   );
   add("brahmaguptas-formula",
     { q: String.raw`A cyclic quadrilateral has sides $7$, $15$, $20$, $24$ in order. Find its area, and check it against the circle's diameter.`,
-      s: String.raw`Here $s = 33$, so the area is $\sqrt{26\cdot18\cdot13\cdot9} = \sqrt{54756} = 234$. Check: $7^2 + 24^2 = 15^2 + 20^2 = 25^2$, so the diagonal between the sides $7, 15$ and the sides $20, 24$ can be a diameter of length $25$, splitting the quadrilateral into right triangles of areas $84$ and $150$.` }
+      s: String.raw`Here $s = 33$, so the area is $\sqrt{26\cdot18\cdot13\cdot9} = \sqrt{54{,}756} = 234$. Check: $7^2 + 24^2 = 15^2 + 20^2 = 25^2$, so the diagonal between the sides $7, 15$ and the sides $20, 24$ can be a diameter of length $25$, splitting the quadrilateral into right triangles of areas $84$ and $150$.` }
   );
   add("cyclic-perpendicular-diagonals",
     { q: String.raw`A quadrilateral with perpendicular diagonals is inscribed in a circle, and two opposite sides are $5$ and $12$. Find the radius and $b^2 + d^2$ for the other two sides.`,
@@ -576,7 +576,7 @@
     { q: String.raw`With $f(k)$ the largest odd divisor of $k$, find $f(1) + f(2) + \cdots + f(10)$ from the recurrence, and check it directly.`,
       s: String.raw`$S(10) = 5^2 + S(5)$, $S(5) = 3^2 + S(2)$ and $S(2) = 1^2 + S(1) = 2$, so $S(5) = 11$ and $S(10) = 36$. Directly: $1 + 1 + 3 + 1 + 5 + 3 + 7 + 1 + 9 + 5 = 36$.` },
     { q: String.raw`Find $f(1) + f(2) + \cdots + f(100)$.`,
-      s: String.raw`Halve repeatedly: $S(100) = 2500 + S(50)$, $S(50) = 625 + S(25)$, $S(25) = 13^2 + S(12)$, $S(12) = 36 + S(6)$, $S(6) = 9 + S(3)$ and $S(3) = 2^2 + S(1) = 5$. Back up: $S(6) = 14$, $S(12) = 50$, $S(25) = 219$, $S(50) = 844$, $S(100) = 3344$.` }
+      s: String.raw`Halve repeatedly: $S(100) = 2{,}500 + S(50)$, $S(50) = 625 + S(25)$, $S(25) = 13^2 + S(12)$, $S(12) = 36 + S(6)$, $S(6) = 9 + S(3)$ and $S(3) = 2^2 + S(1) = 5$. Back up: $S(6) = 14$, $S(12) = 50$, $S(25) = 219$, $S(50) = 844$, $S(100) = 3{,}344$.` }
   );
   add("multiplicative-functions",
     { q: String.raw`Compute $\varphi(360)$ and $d(360)$.`,
@@ -590,7 +590,7 @@
     { q: String.raw`Find $\lambda(100)$, and conclude that $a^{20} \equiv 1 \pmod{100}$ for every $a$ coprime to $100$.`,
       s: String.raw`$\lambda(100) = \operatorname{lcm}(\lambda(4), \lambda(25)) = \operatorname{lcm}(2, 20) = 20$, half of $\varphi(100) = 40$. So every $a$ coprime to $100$ has $a^{20} \equiv 1$; for example $3^{20} = 3486784401$ ends in $01$.` },
     { q: String.raw`Find the smallest $m$ with $a^m \equiv 1 \pmod{240}$ for every $a$ coprime to $240$.`,
-      s: String.raw`$240 = 16\cdot3\cdot5$, so $m = \lambda(240) = \operatorname{lcm}(\lambda(16), \lambda(3), \lambda(5)) = \operatorname{lcm}(4, 2, 4) = 4$, although $\varphi(240) = 64$. Check: $7^4 = 2401 = 10\cdot240 + 1$.` }
+      s: String.raw`$240 = 16\cdot3\cdot5$, so $m = \lambda(240) = \operatorname{lcm}(\lambda(16), \lambda(3), \lambda(5)) = \operatorname{lcm}(4, 2, 4) = 4$, although $\varphi(240) = 64$. Check: $7^4 = 2{,}401 = 10\cdot240 + 1$.` }
   );
   add("crt-solution-counting",
     { q: String.raw`Count the integers $x$ from $0$ to $90$ whose cube leaves remainder $1$ on division by $91$.`,
@@ -648,7 +648,7 @@
     { q: String.raw`Find the altitude to the side of length $14$ in the triangle with sides $13$, $14$, $15$.`,
       s: String.raw`Let the altitude cut the side $14$ into $x$ (next to the side $13$) and $14 - x$. Then $13^2 - x^2 = 15^2 - (14 - x)^2$, so $169 = 29 + 28x$ and $x = 5$. The altitude is $\sqrt{169 - 25} = 12$.` },
     { q: String.raw`Find the altitude to the side of length $56$ in the triangle with sides $25$, $39$, $56$.`,
-      s: String.raw`With pieces $x$ and $56 - x$, $25^2 - x^2 = 39^2 - (56 - x)^2$ gives $625 = -1615 + 112x$, so $x = 20$ and the altitude is $\sqrt{625 - 400} = 15$.` }
+      s: String.raw`With pieces $x$ and $56 - x$, $25^2 - x^2 = 39^2 - (56 - x)^2$ gives $625 = -1{,}615 + 112x$, so $x = 20$ and the altitude is $\sqrt{625 - 400} = 15$.` }
   );
   add("ravi-substitution",
     { q: String.raw`A triangle has incircle tangent lengths $1$, $2$, $3$. Find its sides and its area.`,
@@ -669,8 +669,8 @@
       s: String.raw`$8i = 8e^{i\pi/2}$, so $z = 2e^{i(\pi/6 + 2\pi k/3)}$ for $k = 0, 1, 2$: $2e^{i\pi/6} = \sqrt3 + i$, $2e^{5\pi i/6} = -\sqrt3 + i$ and $2e^{3\pi i/2} = -2i$.` }
   );
   add("take-logs-linearize",
-    { q: String.raw`Positive reals satisfy $a^2b = 128$ and $ab^3 = 2048$. Find $a$ and $b$.`,
-      s: String.raw`With $A = \log_2a$ and $B = \log_2b$ the equations are linear: $2A + B = 7$ and $A + 3B = 11$. Then $A = 2$ and $B = 3$, so $a = 4$ and $b = 8$. Check: $16\cdot8 = 128$ and $4\cdot512 = 2048$.` }
+    { q: String.raw`Positive reals satisfy $a^2b = 128$ and $ab^3 = 2{,}048$. Find $a$ and $b$.`,
+      s: String.raw`With $A = \log_2a$ and $B = \log_2b$ the equations are linear: $2A + B = 7$ and $A + 3B = 11$. Then $A = 2$ and $B = 3$, so $a = 4$ and $b = 8$. Check: $16\cdot8 = 128$ and $4\cdot512 = 2{,}048$.` }
   );
   add("palindromic-polynomials",
     { q: String.raw`Solve $x^4 - 5x^3 + 8x^2 - 5x + 1 = 0$.`,
@@ -713,7 +713,7 @@
       s: String.raw`$b^2 + 3b + 2 = 56$ gives $b^2 + 3b - 54 = (b + 9)(b - 6) = 0$, so $b = 6$, which allows the digit $3$. Check: $36 + 18 + 2 = 56$.` }
   );
   add("subtract-equal-remainders",
-    { q: String.raw`Find the largest $d$ for which $437$, $563$ and $1067$ leave the same remainder on division by $d$, and find that remainder.`,
+    { q: String.raw`Find the largest $d$ for which $437$, $563$ and $1{,}067$ leave the same remainder on division by $d$, and find that remainder.`,
       s: String.raw`$d$ must divide the differences $126$ and $504$, so it divides $\gcd(126, 504) = 126$, and $d = 126$ works. The common remainder is $437 - 3\cdot126 = 59$.` }
   );
   add("reduce-divisibility-constant",
@@ -863,7 +863,7 @@
   );
   add("factorial-telescoping",
     { q: String.raw`Show that $1\cdot1! + 2\cdot2! + \cdots + n\cdot n!$ is always one less than a factorial, and compute it for $n = 6$.`,
-      s: String.raw`Write $k\cdot k! = (k + 1)! - k!$. The sum telescopes to $(n + 1)! - 1$, which for $n = 6$ is $7! - 1 = 5039$.` }
+      s: String.raw`Write $k\cdot k! = (k + 1)! - k!$. The sum telescopes to $(n + 1)! - 1$, which for $n = 6$ is $7! - 1 = 5{,}039$.` }
   );
   add("generalized-binomial-series",
     { q: String.raw`Find the coefficient of $x^3$ in $\dfrac1{(1 - x)^4}$.`,
@@ -1071,7 +1071,7 @@
     { q: String.raw`Each cevian of triangle $ABC$ cuts its side in the ratio $2 : 1$, going around the triangle the same way ($BD : DC = CE : EA = AF : FB = 2 : 1$). What fraction of the area is the small inner triangle?`,
       s: String.raw`With $x = y = z = 2$, Routh gives $\tfrac{(8 - 1)^2}{(4 + 2 + 1)^3} = \tfrac{49}{343} = \tfrac17$.` },
     { q: String.raw`What does Routh's Theorem give when every ratio is $3$, and when every ratio is $1$?`,
-      s: String.raw`At $x = y = z = 3$: $\tfrac{(27 - 1)^2}{(9 + 3 + 1)^3} = \tfrac{676}{2197} = \tfrac4{13}$. At $x = y = z = 1$ the numerator $(1 - 1)^2$ is $0$: the cevians are the medians, which meet in a point, so the inner triangle has shrunk to nothing.` }
+      s: String.raw`At $x = y = z = 3$: $\tfrac{(27 - 1)^2}{(9 + 3 + 1)^3} = \tfrac{676}{2{,}197} = \tfrac4{13}$. At $x = y = z = 1$ the numerator $(1 - 1)^2$ is $0$: the cevians are the medians, which meet in a point, so the inner triangle has shrunk to nothing.` }
   );
   add("van-aubel-cevians",
     { q: String.raw`Check Van Aubel's Theorem at the centroid.`,
@@ -1127,7 +1127,7 @@
     { q: String.raw`For the right triangle with legs $6$ and $8$, find $OH$ and $OI$ from the formulas and check them in coordinates.`,
       s: String.raw`Here $R = 5$, $r = 2$ and $a^2 + b^2 + c^2 = 200$. So $OH^2 = 225 - 200 = 25$ and $OI^2 = 25 - 20 = 5$. With the right angle at $(0, 0)$ and legs on the axes to $(8, 0)$ and $(0, 6)$, $H = (0, 0)$, $O = (4, 3)$ and $I = (2, 2)$: $OH = 5$ and $OI = \sqrt5$.` },
     { q: String.raw`For the triangle with sides $13$, $14$, $15$, find $OI$ and $OH$.`,
-      s: String.raw`With $R = \tfrac{65}8$ and $r = 4$, $OI^2 = R^2 - 2Rr = \tfrac{4225}{64} - 65 = \tfrac{65}{64}$, so $OI = \tfrac{\sqrt{65}}8$. And $OH^2 = 9R^2 - 590 = \tfrac{38025 - 37760}{64} = \tfrac{265}{64}$, so $OH = \tfrac{\sqrt{265}}8$.` }
+      s: String.raw`With $R = \tfrac{65}8$ and $r = 4$, $OI^2 = R^2 - 2Rr = \tfrac{4{,}225}{64} - 65 = \tfrac{65}{64}$, so $OI = \tfrac{\sqrt{65}}8$. And $OH^2 = 9R^2 - 590 = \tfrac{38{,}025 - 37{,}760}{64} = \tfrac{265}{64}$, so $OH = \tfrac{\sqrt{265}}8$.` }
   );
   add("lemoine-point",
     { q: String.raw`For the $3$-$4$-$5$ right triangle, find the barycentric coordinates of the Lemoine point and its distances to the three sides.`,
@@ -1269,7 +1269,7 @@
     { q: String.raw`Find the largest area of a rectangle with perimeter $20$, and of a triangle with perimeter $12$.`,
       s: String.raw`The square wins among rectangles: $\tfrac{20^2}{16} = 25$. The equilateral triangle wins among triangles: $\tfrac{144}{12\sqrt3} = 4\sqrt3$, the area of the triangle with side $4$.` },
     { q: String.raw`A farmer has $100$ m of fence to enclose land along a straight river, which needs no fence. What is the largest area for a rectangle, and for any shape?`,
-      s: String.raw`A rectangle with sides $x$, $y$, $x$ has $2x + y = 100$, and $x(100 - 2x)$ is largest at $x = 25$: $1250$ m$^2$. For any shape, reflect it in the river: a closed curve of length $200$ encloses at most $\tfrac{200^2}{4\pi}$, so the half has at most $\tfrac{5000}\pi \approx 1592$ m$^2$, reached by a semicircle.` }
+      s: String.raw`A rectangle with sides $x$, $y$, $x$ has $2x + y = 100$, and $x(100 - 2x)$ is largest at $x = 25$: $1{,}250$ m$^2$. For any shape, reflect it in the river: a closed curve of length $200$ encloses at most $\tfrac{200^2}{4\pi}$, so the half has at most $\tfrac{5{,}000}\pi \approx 1{,}592$ m$^2$, reached by a semicircle.` }
   );
   add("harmonic-quadrilateral",
     { q: String.raw`Which rectangles inscribed in a circle are harmonic quadrilaterals?`,
@@ -1464,8 +1464,8 @@
       s: String.raw`$30 = 2\cdot11 + 8$, $11 = 8 + 3$, $8 = 2\cdot3 + 2$, $3 = 2 + 1$. Working back, $1 = 3\cdot3 - 8 = 3\cdot11 - 4\cdot8 = 11\cdot11 - 4\cdot30$. So the inverse is $11$: indeed $121 = 4\cdot30 + 1$.` }
   );
   add("choose-modulus",
-    { q: String.raw`Show that $x^2 + y^2 = 1003$ has no integer solutions.`,
-      s: String.raw`Squares are $0$ or $1$ modulo $4$, so $x^2 + y^2$ is $0$, $1$ or $2$ modulo $4$, while $1003 \equiv 3$.` },
+    { q: String.raw`Show that $x^2 + y^2 = 1{,}003$ has no integer solutions.`,
+      s: String.raw`Squares are $0$ or $1$ modulo $4$, so $x^2 + y^2$ is $0$, $1$ or $2$ modulo $4$, while $1{,}003 \equiv 3$.` },
     { q: String.raw`Show that $y^2 = 3x^2 + 2$ has no integer solutions.`,
       s: String.raw`Modulo $3$ the right side is $2$, but squares are $0$ or $1$ modulo $3$.` }
   );
@@ -1927,7 +1927,7 @@
     { q: String.raw`Take the square $A = (0, 0)$, $B = (2, 0)$, $C = (2, 2)$, $D = (0, 2)$. Find the four incenters of $ABC$, $BCD$, $CDA$, $DAB$ and the shape they make.`,
       s: String.raw`Each triangle is right isosceles with legs $2$, so $r = \frac{2 + 2 - 2\sqrt2}{2} = 2 - \sqrt2$, and each incenter sits $r$ from both legs: $(\sqrt2, 2 - \sqrt2)$, $(\sqrt2, \sqrt2)$, $(2 - \sqrt2, \sqrt2)$, $(2 - \sqrt2, 2 - \sqrt2)$. That is a square of side $2\sqrt2 - 2 \approx 0.83$, a rectangle as promised.` },
     { q: String.raw`Cyclic $ABCD$ has $AB = 25$, $BC = 39$, $CD = 52$, $DA = 60$, so $BD = 65$ and $AC = 56$. Compare the sum of the inradii on each side of $BD$ with the sum on each side of $AC$.`,
-      s: String.raw`Across $BD$: triangles $25, 60, 65$ and $39, 52, 65$ are right, with inradii $\frac{25 + 60 - 65}2 = 10$ and $\frac{39 + 52 - 65}2 = 13$, total $23$. Across $AC$: triangle $25, 39, 56$ has area $420$ and $s = 60$, so $r = 7$; triangle $52, 60, 56$ has area $1344$ and $s = 84$, so $r = 16$; total $23$. The equal sums are the companion of the rectangle: they hold for every cyclic polygon and every triangulation.` }
+      s: String.raw`Across $BD$: triangles $25, 60, 65$ and $39, 52, 65$ are right, with inradii $\frac{25 + 60 - 65}2 = 10$ and $\frac{39 + 52 - 65}2 = 13$, total $23$. Across $AC$: triangle $25, 39, 56$ has area $420$ and $s = 60$, so $r = 7$; triangle $52, 60, 56$ has area $1{,}344$ and $s = 84$, so $r = 16$; total $23$. The equal sums are the companion of the rectangle: they hold for every cyclic polygon and every triangulation.` }
   );
   add("poncelet-closure",
     { q: String.raw`The outer circle has radius $10$ and the inner circle's center is $6$ from its center. What inner radius makes bicentric triangles possible?`,
@@ -1939,7 +1939,7 @@
     { q: String.raw`An isosceles trapezoid has bases $8$ and $2$ and legs $5$. Find its circumradius with the four-side formula, and check it with coordinates.`,
       s: String.raw`The height is $4$, so $K = \frac{8 + 2}2 \cdot 4 = 20$. With sides $2, 5, 8, 5$ in order the products are $10 + 40 = 50$, $16 + 25 = 41$, $10 + 40 = 50$, so $R = \frac{50\sqrt{41}}{80} = \frac{5\sqrt{41}}8$. Check: with vertices $(\pm4, 0)$, $(\pm1, 4)$, the center $(0, k)$ needs $16 + k^2 = 1 + (4 - k)^2$, so $k = \frac18$ and $R^2 = \frac{1025}{64}$, the same.` },
     { q: String.raw`What is $R$ for the cyclic quadrilateral with sides $7, 15, 20, 24$ in that order?`,
-      s: String.raw`$7^2 + 24^2 = 15^2 + 20^2 = 625$, so the diagonal between them is $25$ and $K = 84 + 150 = 234$. The products are $105 + 480 = 585$, $140 + 360 = 500$, $168 + 300 = 468$, and $\sqrt{585 \cdot 500 \cdot 468} = 11700$, so $R = \frac{11700}{936} = \frac{25}2$, half the diameter $25$.` }
+      s: String.raw`$7^2 + 24^2 = 15^2 + 20^2 = 625$, so the diagonal between them is $25$ and $K = 84 + 150 = 234$. The products are $105 + 480 = 585$, $140 + 360 = 500$, $168 + 300 = 468$, and $\sqrt{585 \cdot 500 \cdot 468} = 11{,}700$, so $R = \frac{11{,}700}{936} = \frac{25}2$, half the diameter $25$.` }
   );
   add("newtons-line",
     { q: String.raw`Quadrilateral $A = (0, 0)$, $B = (4, 0)$, $C = (3, 2)$, $D = (0, 4)$. Extend opposite sides to meet at $E = AB \cap CD$ and $F = BC \cap DA$, and find the line through the midpoints of $AC$, $BD$, $EF$.`,
@@ -2015,25 +2015,25 @@
   );
   add("wolstenholme",
     { q: String.raw`Check Wolstenholme's Theorem for $p = 7$ using $\binom{14}{7}$.`,
-      s: String.raw`$\binom{14}7 = 3432 = 10 \cdot 343 + 2$, so $\binom{14}7 \equiv 2 \pmod{7^3}$.` },
+      s: String.raw`$\binom{14}7 = 3{,}432 = 10 \cdot 343 + 2$, so $\binom{14}7 \equiv 2 \pmod{7^3}$.` },
     { q: String.raw`Why does the theorem start at $p = 5$? Compute $\binom{2p}{p} \bmod p^3$ for $p = 3$ and $p = 5$.`,
       s: String.raw`For $p = 3$, $\binom63 = 20$, which is $20 \not\equiv 2 \pmod{27}$. For $p = 5$, $\binom{10}5 = 252 = 2 \cdot 125 + 2 \equiv 2 \pmod{125}$. Small primes fail because the harmonic-sum step needs $p \ge 5$.` }
   );
   add("zsygmondy",
-    { q: String.raw`$2^{10} - 1 = 1023 = 3 \cdot 11 \cdot 31$. Which of these primes is primitive?`,
+    { q: String.raw`$2^{10} - 1 = 1{,}023 = 3 \cdot 11 \cdot 31$. Which of these primes is primitive?`,
       s: String.raw`$3$ divides $2^2 - 1$ and $31$ divides $2^5 - 1$, so they appeared earlier. The order of $2$ mod $11$ is $10$, so $11$ divides no earlier $2^k - 1$: it is the primitive prime divisor Zsigmondy promises.` },
     { q: String.raw`Show that $2^6 - 1$ has no primitive prime divisor, then find the primitive ones of $3^4 - 1$.`,
       s: String.raw`$63 = 3^2 \cdot 7$, with $3 \mid 2^2 - 1$ and $7 \mid 2^3 - 1$: this is the exception. $3^4 - 1 = 80 = 2^4 \cdot 5$; $2$ divides $3 - 1$, but $5$ divides none of $2, 8, 26$, so $5$ is primitive.` }
   );
   add("fermat-numbers",
     { q: String.raw`Show $641 \mid F_5 = 2^{32} + 1$ using $641 = 5 \cdot 2^7 + 1 = 5^4 + 2^4$.`,
-      s: String.raw`Mod $641$, $5 \cdot 2^7 \equiv -1$, so $5^4 \cdot 2^{28} \equiv 1$. Also $5^4 \equiv -2^4$, so $-2^4 \cdot 2^{28} = -2^{32} \equiv 1$, i.e. $2^{32} + 1 \equiv 0$. Indeed $F_5 = 641 \cdot 6700417$.` },
+      s: String.raw`Mod $641$, $5 \cdot 2^7 \equiv -1$, so $5^4 \cdot 2^{28} \equiv 1$. Also $5^4 \equiv -2^4$, so $-2^4 \cdot 2^{28} = -2^{32} \equiv 1$, i.e. $2^{32} + 1 \equiv 0$. Indeed $F_5 = 641 \cdot 6{,}700{,}417$.` },
     { q: String.raw`Use the product identity to show $F_2$ and $F_5$ share no factor.`,
       s: String.raw`$F_5 - 2 = F_0F_1F_2F_3F_4$, so a common divisor of $F_2$ and $F_5$ divides $F_5 - (F_5 - 2) = 2$. Fermat numbers are odd, so the divisor is $1$.` }
   );
   add("carmichael-numbers",
-    { q: String.raw`Is $1105$ a Carmichael number?`,
-      s: String.raw`$1105 = 5 \cdot 13 \cdot 17$ is squarefree, and $4$, $12$, $16$ all divide $1104 = 16 \cdot 69$ ($1104 = 12 \cdot 92$). By Korselt, yes.` },
+    { q: String.raw`Is $1{,}105$ a Carmichael number?`,
+      s: String.raw`$1{,}105 = 5 \cdot 13 \cdot 17$ is squarefree, and $4$, $12$, $16$ all divide $1{,}104 = 16 \cdot 69$ ($1{,}104 = 12 \cdot 92$). By Korselt, yes.` },
     { q: String.raw`$341 = 11 \cdot 31$ satisfies $2^{340} \equiv 1 \pmod{341}$. Is it a Carmichael number?`,
       s: String.raw`It is a pseudoprime to base $2$: $2^{10} = 1024 = 3 \cdot 341 + 1$, so $2^{340} = (2^{10})^{34} \equiv 1$. But $31 - 1 = 30 \nmid 340$, so Korselt fails, and indeed $3^{340} \equiv 56 \pmod{341}$. Not Carmichael.` }
   );
@@ -2113,7 +2113,7 @@
     { q: String.raw`$(a, b) = (30, 8)$ solves $a^2 + b^2 = k(ab + 1)$. Find $k$, then jump down until a coordinate is $0$. What does that show about $k$?`,
       s: String.raw`$900 + 64 = 964 = 4 \cdot 241$, so $k = 4$. The jump $a' = kb - a$ gives $(30, 8) \to (8, 2)$, since $32 - 30 = 2$, and then $(8, 2) \to (2, 0)$, since $8 - 8 = 0$. At $(2, 0)$ the equation reads $4 = k$, so $k = 2^2$ is a perfect square, as the classic result says.` },
     { q: String.raw`Starting from $(1, 1)$, jump upward to list four more solutions of $a^2 + b^2 + 1 = 3ab$.`,
-      s: String.raw`Replacing the smaller entry $b$ of $(a, b)$ by $3a - b$ gives $(1, 1) \to (2, 1) \to (5, 2) \to (13, 5) \to (34, 13)$. Check: $169 + 25 + 1 = 195 = 3 \cdot 65$, and $1156 + 169 + 1 = 1326 = 3 \cdot 442$.` }
+      s: String.raw`Replacing the smaller entry $b$ of $(a, b)$ by $3a - b$ gives $(1, 1) \to (2, 1) \to (5, 2) \to (13, 5) \to (34, 13)$. Check: $169 + 25 + 1 = 195 = 3 \cdot 65$, and $1{,}156 + 169 + 1 = 1{,}326 = 3 \cdot 442$.` }
   );
   add("mason-stothers",
     { q: String.raw`Apply Mason–Stothers to the identity $a = t^3$, $b = 1$, $c = t^3 + 1$, so $a + b = c$. Is the bound tight?`,
@@ -2284,7 +2284,7 @@
     { q: String.raw`For which positive integers $n$ is $1^4 + 2^4 + \cdots + n^4$ divisible by $1 + 2 + \cdots + n$?`,
       s: String.raw`The quotient is $\frac{n(n+1)(2n+1)(3n^2+3n-1)/30}{n(n+1)/2} = \frac{(2n+1)(3n^2+3n-1)}{15}$, so the question is when $15$ divides $(2n+1)(3n^2+3n-1)$. Modulo $3$ the second factor is $-1$, so $3 \mid 2n+1$, that is $n \equiv 1 \pmod 3$. Modulo $5$, $2n+1 \equiv 0$ at $n \equiv 2$, and $3n^2+3n-1 \equiv 0$ at $n \equiv 1$ and $n \equiv 3$ (it is $5$ and $35$ there), so $n \equiv 1, 2, 3 \pmod 5$. Together, by the Chinese Remainder Theorem, the answer is $n \equiv 1, 7, 13 \pmod{15}$: $n = 1, 7, 13, 16, 22, 28, \ldots$` },
     { q: String.raw`Show that $(1^5 + 2^5 + \cdots + n^5) + (1^7 + 2^7 + \cdots + n^7) = 2(1 + 2 + \cdots + n)^4$, and check it for $n = 10$.`,
-      s: String.raw`Write $T = \frac{n(n+1)}2$, so $n^2(n+1)^2 = 4T^2$ and $n^2 + n = 2T$. The fifth-power sum is $\frac{n^2(n+1)^2(2n^2+2n-1)}{12} = \frac{4T^2(4T - 1)}{12}$, and the seventh-power sum, found the same way by telescoping, is $\frac{n^2(n+1)^2(3n^4 + 6n^3 - n^2 - 4n + 2)}{24}$, where $3n^4 + 6n^3 - n^2 - 4n + 2 = 3(n^2 + n)^2 - 4(n^2 + n) + 2 = 12T^2 - 8T + 2$, so it equals $\frac{4T^2(12T^2 - 8T + 2)}{24}$. Adding, $\frac{4T^2\left(2(4T - 1) + 12T^2 - 8T + 2\right)}{24} = \frac{4T^2 \cdot 12T^2}{24} = 2T^4$. For $n = 10$: $220825 + 18080425 = 18301250 = 2 \cdot 55^4$.` }
+      s: String.raw`Write $T = \frac{n(n+1)}2$, so $n^2(n+1)^2 = 4T^2$ and $n^2 + n = 2T$. The fifth-power sum is $\frac{n^2(n+1)^2(2n^2+2n-1)}{12} = \frac{4T^2(4T - 1)}{12}$, and the seventh-power sum, found the same way by telescoping, is $\frac{n^2(n+1)^2(3n^4 + 6n^3 - n^2 - 4n + 2)}{24}$, where $3n^4 + 6n^3 - n^2 - 4n + 2 = 3(n^2 + n)^2 - 4(n^2 + n) + 2 = 12T^2 - 8T + 2$, so it equals $\frac{4T^2(12T^2 - 8T + 2)}{24}$. Adding, $\frac{4T^2\left(2(4T - 1) + 12T^2 - 8T + 2\right)}{24} = \frac{4T^2 \cdot 12T^2}{24} = 2T^4$. For $n = 10$: $220{,}825 + 18{,}080{,}425 = 18{,}301{,}250 = 2 \cdot 55^4$.` }
   );
 
   // ---------- Zack's Lemma, moving points (2026-10-30) ----------

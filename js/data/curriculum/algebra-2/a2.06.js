@@ -324,7 +324,7 @@ whatever $p$ is: choice (D). As a check, $p=1$ gives $y=-2(x-1)^2+1=-2x^2+4x-1$,
       solution: String.raw`Write $f(x)=(x-h)^2+k$. The condition $|f(x)|=2020$ means $f(x)=2020$ or $f(x)=-2020$, and each of these equations has at most two solutions, symmetric about $h$. Four distinct solutions require two of each, so $k<-2020$, and then
 $$\begin{aligned}f(x)=-2020&\iff x=h\pm u,\\f(x)=2020&\iff x=h\pm v,\end{aligned}$$
 with $u=\sqrt{-2020-k}$ and $v=\sqrt{2020-k}$, so $0<u<v$. In increasing order the four solutions are $h-v$, $h-u$, $h+u$, $h+v$ ({{ref:fig:abs-levels}}). The gaps are $v-u$, $2u$, $v-u$, so the progression needs $v-u=2u$, that is, $v=3u$:
-$$\begin{gathered}2020-k=9(-2020-k),\\8k=-20200,\qquad k=-2525.\end{gathered}$$
+$$\begin{gathered}2020-k=9(-2020-k),\\8k=-20{,}200,\qquad k=-2525.\end{gathered}$$
 The roots of $f$ are $h\pm\sqrt{2525}$, and their difference is $2\sqrt{2525}=10\sqrt{101}$. As a check, $u^2=505$ and $v^2=4545=9\cdot505$.
 
 The vertex form made the symmetry visible; the rest was one equation in $k$.
@@ -647,7 +647,7 @@ choice (D).`
     "r-hmmt22": {
       kind: "practice", slug: "2022-hmmt-february-algebra-and-number-theory-1",
       answer: "64", prompt: "Enter the value.",
-      solution: String.raw`Exactly one real solution means $b^2=4ac$, and then $r=\frac b{2a}$. With $a=k^\alpha$, $b=k^\beta$, $c=k^\gamma$, the condition reads $k^{2\beta}=4k^{\alpha+\gamma}$, so $4$ is a power of $k$: $k=2$ or $k=4$. For $k=2$, $r=2^{\beta-\alpha-1}$ is a power of $2$, at most $64$ below $100$; and $64$ occurs, for $x^2-128x+4096=(x-64)^2$, with $a=1$, $b=2^7$, $c=2^{12}$. For $k=4$, $r=\frac{4^{\beta-\alpha}}2$, at most $32$ below $100$. The answer is $64$.`
+      solution: String.raw`Exactly one real solution means $b^2=4ac$, and then $r=\frac b{2a}$. With $a=k^\alpha$, $b=k^\beta$, $c=k^\gamma$, the condition reads $k^{2\beta}=4k^{\alpha+\gamma}$, so $4$ is a power of $k$: $k=2$ or $k=4$. For $k=2$, $r=2^{\beta-\alpha-1}$ is a power of $2$, at most $64$ below $100$; and $64$ occurs, for $x^2-128x+4{,}096=(x-64)^2$, with $a=1$, $b=2^7$, $c=2^{12}$. For $k=4$, $r=\frac{4^{\beta-\alpha}}2$, at most $32$ below $100$. The answer is $64$.`
     },
     "r-own-int": {
       kind: "practice",
@@ -679,7 +679,7 @@ So $a+b=a(1-t)+\dfrac{2a-1}t$. For $t\ge2$, $a(1-t)\le-a$, and $\frac{2a-1}t\le\
       kind: "practice", slug: "2013-smt-algebra-3",
       answer: "8960", prompt: "Enter the value.",
       solution: String.raw`Such a polynomial is $(x-17)(x-r)$, and its coefficient of $x$ is $-(17+r)$, so $r$ is an integer ({{ref:thm-int}}, part 2); the condition $|r-17|\le17$ means $0\le r\le34$. The sum of the coefficients is the value at $1$: $(1-17)(1-r)=16(r-1)$. Summing over $r=0,\dots,34$:
-$$16\left(\sum_{r=0}^{34}r-35\right)=16(595-35)=8960.$$`
+$$16\left(\sum_{r=0}^{34}r-35\right)=16(595-35)=8{,}960.$$`
     },
     "r-own-comp": {
       kind: "practice",
@@ -743,7 +743,7 @@ Now $c-9=-s^2$, so $-3-s=-s^2$, that is, $s^2-s-3=0$, and $s=\frac{1+\sqrt{13}}2
       answer: "195", prompt: "Enter the integer answer.",
       solution: String.raw`Let $n^2+85n+2017=m^2$ with $m>0$. Multiply by $4$ and complete the square: $(2n+85)^2+843=4m^2$, so
 $$(2m-2n-85)(2m+2n+85)=843=3\cdot281,$$
-with $281$ prime. The second factor is positive, so the first is too, and it is the smaller: the pairs are $(1,843)$ and $(3,281)$. Subtracting, $4n+170=842$ or $278$, so $n=168$ or $n=27$. Both work: $27^2+85\cdot27+2017=5041=71^2$ and $168^2+85\cdot168+2017=44521=211^2$. The sum is $195$.`
+with $281$ prime. The second factor is positive, so the first is too, and it is the smaller: the pairs are $(1,843)$ and $(3,281)$. Subtracting, $4n+170=842$ or $278$, so $n=168$ or $n=27$. Both work: $27^2+85\cdot27+2017=5041=71^2$ and $168^2+85\cdot168+2017=44{,}521=211^2$. The sum is $195$.`
     },
     "ch-own-abc": {
       kind: "practice",

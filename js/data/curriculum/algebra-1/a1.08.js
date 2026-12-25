@@ -1567,11 +1567,11 @@ The corners are on the lines $y=0$ and $x=y$. For $y=0$ we get $2|x|=2$, so $(1,
       hints: [String.raw`What happens to $|x+y|$ if $x$ and $y$ have the same sign, and if they have different signs?`],
       solution: String.raw`{{fig:hex}}
 
-If $x$ and $y$ are both at least $0$, then the condition is $2(x+y)\le1000$, so $x+y\le500$. This is a right triangle with the legs $500$ and the area $125\,000$. By symmetry the same is true if both are at most $0$.
+If $x$ and $y$ are both at least $0$, then the condition is $2(x+y)\le1000$, so $x+y\le500$. This is a right triangle with the legs $500$ and the area $125{,}000$. By symmetry the same is true if both are at most $0$.
 
-If they have different signs, let $m$ be the larger one of $|x|$ and $|y|$ and $s$ the smaller one. Then $|x+y|=m-s$, and the condition is $m+s+(m-s)=2m\le1000$. So $|x|\le500$ and $|y|\le500$. In each of the two quadrants this is a square with the area $250\,000$.
+If they have different signs, let $m$ be the larger one of $|x|$ and $|y|$ and $s$ the smaller one. Then $|x+y|=m-s$, and the condition is $m+s+(m-s)=2m\le1000$. So $|x|\le500$ and $|y|\le500$. In each of the two quadrants this is a square with the area $250{,}000$.
 
-The total area is $2\cdot125\,000+2\cdot250\,000=750\,000$. The region is the hexagon in {{ref:fig:hex}}.`
+The total area is $2\cdot125{,}000+2\cdot250{,}000=750{,}000$. The region is the hexagon in {{ref:fig:hex}}.`
     },
     "r-96a": {
       kind: "practice", slug: "1996-ahsme-5", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1621,9 +1621,9 @@ The set is $\{-4,0,4\}$, choice (B).`
     "r-24a": {
       kind: "practice", slug: "2024-amc-10b-5", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The sum of the first $k$ odd numbers is a square. How large does the sum of the changed numbers have to be?`],
-      solution: String.raw`The sum $1+3+\dots+99$ is $50^2=2500$: the $25$ pairs $1+99$, $3+97$ and so on are $100$ each. In general the first $k$ odd numbers have the sum $k^2$, which Section A1.9.1 proves. If the changed numbers have the sum $C$, the new value is $2500-2C$. So we need $C>1250$. To use few numbers, change the largest ones.
+      solution: String.raw`The sum $1+3+\dots+99$ is $50^2=2{,}500$: the $25$ pairs $1+99$, $3+97$ and so on are $100$ each. In general the first $k$ odd numbers have the sum $k^2$, which Section A1.9.1 proves. If the changed numbers have the sum $C$, the new value is $2{,}500-2C$. So we need $C>1{,}250$. To use few numbers, change the largest ones.
 
-If we change the $k$ largest, the other $50-k$ numbers are the first odd numbers, and their sum is $(50-k)^2$. So we need $2500-(50-k)^2>1250$, or $(50-k)^2<1250$. Since $35^2=1225$ and $36^2=1296$, this means $50-k\le35$. So $k\ge15$, choice (B).`
+If we change the $k$ largest, the other $50-k$ numbers are the first odd numbers, and their sum is $(50-k)^2$. So we need $2{,}500-(50-k)^2>1{,}250$, or $(50-k)^2<1{,}250$. Since $35^2=1{,}225$ and $36^2=1{,}296$, this means $50-k\le35$. So $k\ge15$, choice (B).`
     },
     "r-20c": {
       kind: "practice", slug: "2020-columbus-state-tournament-23", answer: "D", prompt: "Enter the letter of your choice.",

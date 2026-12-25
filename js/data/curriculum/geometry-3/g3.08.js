@@ -493,8 +493,8 @@ $$\omega=\frac{1+\lambda}2\pm\frac{\sqrt3}2(\lambda-1)\,i.$$
 Now $|\omega|=2016$ gives
 $$\frac{(1+\lambda)^2+3(\lambda-1)^2}4=2016^2,$$
 that is, $\lambda^2-\lambda+1=2016^2$. The root larger than $1$ is
-$$\lambda=\frac{1+\sqrt{4\cdot2016^2-3}}2=\frac{1+\sqrt{16257021}}2,$$
-and $16257021$ is squarefree. So $a+b+c=16257024=4032^2$, and the answer is $\boxed{4032}$.
+$$\lambda=\frac{1+\sqrt{4\cdot2016^2-3}}2=\frac{1+\sqrt{16{,}257{,}021}}2,$$
+and $16{,}257{,}021$ is squarefree. So $a+b+c=16{,}257{,}024=4032^2$, and the answer is $\boxed{4032}$.
 
 {{fig:cmimc16}}`
     },
@@ -517,7 +517,7 @@ to be real: $16-4x=0$, so $x=\boxed{4}$ ({{ref:fig:concyc}}). Check: the circle 
       solution: String.raw`Multiplying $\frac1{z+w}=\frac1z+\frac1w$ by $zw(z+w)$ gives $zw=(z+w)^2$, that is,
 $$z^2+zw+w^2=0.$$
 So $w/z$ is a primitive cube root of unity, $w=z\omega$ or $w=z\omega^2$ with $\omega=e^{2\pi i/3}$. The polygon is the triangle $z$, $z\omega$, $z\omega^2$: each vertex is the previous one turned by $120^\circ$ about $0$, so it is equilateral with circumradius $2014$ ({{ref:fig:aime14ii}}). Its area is $\tfrac{3\sqrt3}4\cdot2014^2$, so
-$$n=3\cdot1007^2=3042147,$$
+$$n=3\cdot1007^2=3{,}042{,}147,$$
 and the remainder is $\boxed{147}$.
 
 {{fig:aime14ii}}`
@@ -631,7 +631,7 @@ $$\pi\Bigl(\frac{\sqrt5}6\Bigr)^2=\boxed{\frac{5\pi}{36}}.$$
 $$40x\le x^2+y^2,\qquad 40y\le x^2+y^2.$$
 These say that $z$ is outside the circles of radius $20$ centered at $20$ and at $20i$ ({{ref:fig:aime92}}). Each circle covers half a disk inside the square, $200\pi$, and the two half disks overlap in a lens of area $2(100\pi-200)$. So the excluded area is
 $$400\pi-(200\pi-400)=200\pi+400,$$
-and the region has area $1600-400-200\pi=1200-200\pi\approx571.7$. The nearest integer is $\boxed{572}$.
+and the region has area $1{,}600-400-200\pi=1{,}200-200\pi\approx571.7$. The nearest integer is $\boxed{572}$.
 
 {{fig:aime92}}`
     },
@@ -862,8 +862,8 @@ The left side is $20-20-40=-40$, so $\operatorname{Re}p=2$. The diagonal $BD$ is
 $$\begin{aligned}\sum_{j,k}|v_j-v_k|^2&=\sum_{j,k}\bigl(2-2\operatorname{Re}(v_j\bar v_k)\bigr)\\&=2\cdot400-2\Bigl|\sum_jv_j\Bigr|^2=800,\end{aligned}$$
 since the twenty vertices add to $0$ by {{ref:cancel}}. Each unordered pair is counted twice, so the pairs give $400$.
 
-A random triangle $ABC$ uses three of the pairs. Every pair lies in $18$ of the $\binom{20}3=1140$ triangles, so the total of $AB^2+BC^2+CA^2$ over all triangles is $18\cdot400$, and the expected value is
-$$\frac{18\cdot400}{1140}=\frac{120}{19}.$$
+A random triangle $ABC$ uses three of the pairs. Every pair lies in $18$ of the $\binom{20}3=1{,}140$ triangles, so the total of $AB^2+BC^2+CA^2$ over all triangles is $18\cdot400$, and the expected value is
+$$\frac{18\cdot400}{1{,}140}=\frac{120}{19}.$$
 So $m+n=\boxed{139}$ ({{ref:fig:gimy26}}).
 
 {{fig:gimy26}}`
@@ -905,7 +905,7 @@ Over the six vertices, $\sum v_k=\sum v_k^2=0$ by {{ref:cancel}}, so the four no
       solution: String.raw`The indices $1,\dots,5$ give the five fifth roots of unity. Each square is
 $$(\omega^i-\omega^j)^2=-(\omega^i-\omega^j)(\omega^j-\omega^i),$$
 and there are $10$ factors, so the product equals $(-1)^{10}\prod_{i\ne j}(\omega^i-\omega^j)$, over ordered pairs. By {{ref:product}}, $z^5-1=\prod_j(z-\omega^j)$, so for fixed $i$ the product over $j\ne i$ is the derivative $5z^4$ at $z=\omega^i$. Hence
-$$\begin{aligned}\prod_{i\ne j}(\omega^i-\omega^j)&=\prod_i5\omega^{4i}=5^5\,\omega^{4(1+2+3+4+5)}\\&=5^5\omega^{60}=\boxed{3125}.\end{aligned}$$`
+$$\begin{aligned}\prod_{i\ne j}(\omega^i-\omega^j)&=\prod_i5\omega^{4i}=5^5\,\omega^{4(1+2+3+4+5)}\\&=5^5\omega^{60}=\boxed{3{,}125}.\end{aligned}$$`
     },
     "p-amc11": {
       kind: "practice",
@@ -928,7 +928,7 @@ since $\sqrt2\,r=\sqrt2\cdot\tfrac{\sqrt6+\sqrt2}2=\sqrt3+1$. Every other pair o
 $$\prod_q|s-q|=|s^5-32\beta^5|.$$
 The four values $s=\alpha i^k$ have $s^5=\alpha^5i^k$, and $\prod_k(x-\alpha^5i^k)=x^4-\alpha^{20}$. With $x=32\beta^5$ the whole product is
 $$\bigl|2^{20}\beta^{20}-\alpha^{20}\bigr|\le2^{20}+1,$$
-with equality when $\beta^{20}=-\alpha^{20}$, which a turn of the pentagon arranges. The maximum is $\boxed{1048577}$ ({{ref:fig:hmmt18}}).
+with equality when $\beta^{20}=-\alpha^{20}$, which a turn of the pentagon arranges. The maximum is $\boxed{1{,}048{,}577}$ ({{ref:fig:hmmt18}}).
 
 {{fig:hmmt18}}`
     },
@@ -1086,9 +1086,9 @@ Then $z^4=125(1+2i)^2=-375+500i$, so $c+d=\boxed{125}$. The condition $b>0$ pick
       hints: [String.raw`What does $AH$ determine about the triangle, and what does $AI$ add?`, String.raw`Which formula of this chapter gives $OH^2$ from $R$ and the three sides? What are $b+c$ and $bc$?`],
       solution: String.raw`Since $AO=R=13$ and $AH=2R\cos A=13$, we get $\cos A=\tfrac12$ and $A=60^\circ$. Then $AI=\dfrac r{\sin30^\circ}=2r=11$, so $r=\tfrac{11}2$. The side $a=2R\sin A=13\sqrt3$. The tangent length from $A$ is $s-a=r\cot30^\circ=\tfrac{11\sqrt3}2$, so $s=\tfrac{37\sqrt3}2$ and $b+c=2s-a=24\sqrt3$. The law of cosines with $A=60^\circ$ gives
 $$a^2=(b+c)^2-3bc,$$
-$$507=1728-3bc,\qquad bc=407.$$
-So $b^2+c^2=1728-814=914$ and $a^2+b^2+c^2=1421$. With the circumcenter at $0$, $h=a+b+c$ as in {{ref:orth}}, and the computation of Section 3 gives
-$$\begin{aligned}OH^2&=9R^2-(a^2+b^2+c^2)\\&=1521-1421=100.\end{aligned}$$
+$$507=1{,}728-3bc,\qquad bc=407.$$
+So $b^2+c^2=1{,}728-814=914$ and $a^2+b^2+c^2=1{,}421$. With the circumcenter at $0$, $h=a+b+c$ as in {{ref:orth}}, and the computation of Section 3 gives
+$$\begin{aligned}OH^2&=9R^2-(a^2+b^2+c^2)\\&=1{,}521-1{,}421=100.\end{aligned}$$
 So $OH=\boxed{10}$ ({{ref:fig:hcmimc22}}).
 
 {{fig:hcmimc22}}`
@@ -1140,7 +1140,7 @@ If $k$ is odd, $2m-k$ is odd, and it is a multiple of $5$ only when $|2m-k|\ge5$
 
 If $k$ is even and $k<10$, only $2m=k$ survives. The $x$-side gives $2^{-k}\binom k{k/2}\cdot5r^k$ and the $y$-side gives $(2i)^{-k}(-1)^{k/2}\binom k{k/2}\cdot5r^k$, which is the same since $(2i)^{-k}(-1)^{k/2}=2^{-k}$. So $k=2,4,6,8$ work. For even $k\ge10$ the terms with $2m-k=\pm10$ survive, with opposite signs on the two sides, and equality fails for some $\theta$.
 
-The values are $k=1,2,3,4,6,8$, with product $\boxed{1152}$.`
+The values are $k=1,2,3,4,6,8$, with product $\boxed{1{,}152}$.`
     },
     "h-aime12": {
       kind: "practice",

@@ -611,7 +611,7 @@ In each of the other four $45^\circ$ windows, between a corner's final position 
         String.raw`A circle through $P$ tangent to $C$ from inside has its center $X$ with $XO+XP$ equal to what?`
       ],
       answer: "2500", prompt: "Enter the ratio.",
-      solution: String.raw`Let $C$ have radius $R$ ({{ref:fig:r-pumac20}}). A circle through $P$ tangent to $C$ (internally, since $P$ is inside) with center $X$ has radius $XP$, and tangency means $XO+XP=R$. So the centers lie on the ellipse with foci $O$, $P$ and major axis $R$: $a=\frac R2$, $c=\frac{OP}2$, $b^2=\frac{R^2-OP^2}4=\frac{PQ^2}4$, since $PQ^2=R^2-OP^2$. Its area $\pi ab=\pi\frac R2\cdot\frac{PQ}2$ is $\frac{\pi R^2}{100}$, so $PQ=\frac R{25}$. The circle $D$ has area $\frac{\pi PQ^2}4=\frac{\pi R^2}{2500}$, and the ratio is $2500$.
+      solution: String.raw`Let $C$ have radius $R$ ({{ref:fig:r-pumac20}}). A circle through $P$ tangent to $C$ (internally, since $P$ is inside) with center $X$ has radius $XP$, and tangency means $XO+XP=R$. So the centers lie on the ellipse with foci $O$, $P$ and major axis $R$: $a=\frac R2$, $c=\frac{OP}2$, $b^2=\frac{R^2-OP^2}4=\frac{PQ^2}4$, since $PQ^2=R^2-OP^2$. Its area $\pi ab=\pi\frac R2\cdot\frac{PQ}2$ is $\frac{\pi R^2}{100}$, so $PQ=\frac R{25}$. The circle $D$ has area $\frac{\pi PQ^2}4=\frac{\pi R^2}{2{,}500}$, and the ratio is $2{,}500$.
 
 {{fig:r-pumac20}}`
     },

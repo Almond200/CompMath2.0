@@ -283,7 +283,7 @@ The tempting "none" carries over the opening's condition. There the bound $3x+4y
       kind: "example", slug: "2023-pumac-division-a-algebra-1",
       title: "Lagrange's identity for three terms",
       solution: String.raw`The expression is the right side of Lagrange's identity for the lists $(a,b,c)$ and $(d,e,f)$: the three pairs give $ae-bd$, $af-cd$ and $bf-ce$. So
-$$\begin{aligned}&(bf-ce)^2+(cd-af)^2+(ae-bd)^2\\&\quad=14\cdot77-32^2=1078-1024=54.\end{aligned}$$
+$$\begin{aligned}&(bf-ce)^2+(cd-af)^2+(ae-bd)^2\\&\quad=14\cdot77-32^2=1{,}078-1{,}024=54.\end{aligned}$$
 Cauchy–Schwarz says only that this is at least $0$; the identity gives its exact value.`
     },
     "ex-amc13": {
@@ -385,7 +385,7 @@ and find when equality holds.`,
 
 __Bound the others.__ By {{ref:thm-engel}} with all numerators $1$, the reciprocals of $99$ positive numbers add up to at least $\frac{99^2}{\text{their sum}}$. So
 $$\left(101-x\right)\left(101-\frac1x\right)\ge99^2.$$
-Expanding, $10201-101\left(x+\frac1x\right)+1\ge9801$, so $x+\frac1x\le\frac{401}{101}$.
+Expanding, $10{,}201-101\left(x+\frac1x\right)+1\ge9{,}801$, so $x+\frac1x\le\frac{401}{101}$.
 
 Equality needs the other $99$ numbers equal. Take $x$ with $x+\frac1x=\frac{401}{101}$, and the others equal to $\frac{101-x}{99}$; then the condition on reciprocals holds exactly because the inequality above is an equality. So the largest value is $\frac{401}{101}$.`
     },
@@ -473,7 +473,7 @@ so $\lvert x+y+z\rvert\le3^{3/4}$, with equality when $\lvert x\rvert=\lvert y\r
       hints: [String.raw`Into which equal parts can the five terms be split, so that the product of all the parts is a power of $xyz$?`],
       answer: "18", prompt: "Enter the minimum.",
       solution: String.raw`__Choose the parts.__ The product of the parts must be a power of $xyz$. Splitting $x^2$, $6xy$, $12yz$, $4z^2$ into halves and keeping $18y^2$ gives nine parts with product
-$$\begin{aligned}&\frac{x^4}4\cdot9x^2y^2\cdot18y^2\cdot36y^2z^2\cdot4z^4\\&\quad=5832(xyz)^6=5832\cdot\frac{64}{729}=512.\end{aligned}$$
+$$\begin{aligned}&\frac{x^4}4\cdot9x^2y^2\cdot18y^2\cdot36y^2z^2\cdot4z^4\\&\quad=5{,}832(xyz)^6=5{,}832\cdot\frac{64}{729}=512.\end{aligned}$$
 __AM–GM.__ So the sum is at least $9\sqrt[9]{512}=18$.
 
 Equality holds when all nine parts equal $2$: $x^2=4$, $3xy=2$, $18y^2=2$, $6yz=2$, $2z^2=2$, satisfied by $x=2$, $y=\frac13$, $z=1$, and $xyz=\frac23$. The minimum is $18$.`
@@ -662,7 +662,7 @@ __Compute $\mu$.__ $a=\sqrt{\frac{2\mu}3}$ and $b=c=\sqrt{\frac\mu6}$, so $a^3+2
 $$\begin{aligned}\lvert p(-1)\rvert&=\left(1+\tfrac rq\right)(1+r)(1+rq)\\&=1+10+10r+r^3,\end{aligned}$$
 because the pairwise products add up to $\frac{r^2}q+r^2q+r^2=r\cdot10$ and the product of the roots is $r^3$.
 
-Now $q+\frac1q\ge2$, so $10\ge3r$ and $r\le\frac{10}3$; the expression increases with $r$. At $q=1$ (a triple root $\frac{10}3$), $\lvert p(-1)\rvert=11+\frac{100}3+\frac{1000}{27}=\frac{2197}{27}$, and $m+n=2224$.`
+Now $q+\frac1q\ge2$, so $10\ge3r$ and $r\le\frac{10}3$; the expression increases with $r$. At $q=1$ (a triple root $\frac{10}3$), $\lvert p(-1)\rvert=11+\frac{100}3+\frac{1{,}000}{27}=\frac{2{,}197}{27}$, and $m+n=2{,}224$.`
     },
     "ch-cmimc16": {
       kind: "practice", slug: "2016-cmimc-algebra-7",
@@ -678,11 +678,11 @@ __It is attained.__ At $s=26$: $a+d=b+c=13$; $a+b=13+\sqrt{26}$ and $c+d=13-\sqr
       kind: "practice", slug: "2011-smt-advanced-8",
       hints: [String.raw`What is the product of the four terms $a_ib_ic_i$, whatever the permutations?`],
       answer: "44", prompt: "Enter the minimum.",
-      solution: String.raw`__A bound.__ The product of the four terms is $(1\cdot2\cdot3\cdot4)^3=13824$, whatever the permutations. By AM–GM the sum is at least $4\sqrt[4]{13824}$, and $13824>10.75^4\approx13355$, so the sum exceeds $43$. It is an integer, so it is at least $44$.
+      solution: String.raw`__A bound.__ The product of the four terms is $(1\cdot2\cdot3\cdot4)^3=13{,}824$, whatever the permutations. By AM–GM the sum is at least $4\sqrt[4]{13{,}824}$, and $13{,}824>10.75^4\approx13{,}355$, so the sum exceeds $43$. It is an integer, so it is at least $44$.
 
 __A construction.__ The triples $(1,2,4)$, $(2,3,2)$, $(3,4,1)$, $(4,1,3)$ use each of $1,2,3,4$ once in each position, and their products are $8,12,12,12$, adding up to $44$. So the minimum is $44$.
 
-The products cannot all be equal, since $13824$ is not a fourth power; the construction makes them as nearly equal as the integers allow.`
+The products cannot all be equal, since $13{,}824$ is not a fourth power; the construction makes them as nearly equal as the integers allow.`
     },
     "ch-smt11g": {
       kind: "practice", slug: "2011-smt-general-25",

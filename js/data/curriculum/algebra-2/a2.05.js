@@ -496,7 +496,7 @@ The other choices are not forced, as one function shows: $f(x)=x^2$ satisfies th
       kind: "checkpoint",
       q: String.raw`What is the sum of the coefficients of the odd powers of $x$ in the expansion of $(2+x)^{10}$?`,
       answer: "29524",
-      solution: String.raw`By {{ref:cor-coef}}, it is $\dfrac{p(1)-p(-1)}2=\dfrac{3^{10}-1^{10}}2=\dfrac{59049-1}2=29524$.`
+      solution: String.raw`By {{ref:cor-coef}}, it is $\dfrac{p(1)-p(-1)}2=\dfrac{3^{10}-1^{10}}2=\dfrac{59{,}049-1}2=29{,}524$.`
     },
     "ex-amc03b": {
       kind: "example", slug: "2003-amc-12b-20",

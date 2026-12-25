@@ -522,7 +522,7 @@ The law of cosines in triangle $MPN$ gives the same value, $\frac{5+5-2}{2\cdot5
       solution: String.raw`The only unknown is $y$, and the only condition that can fix it is the right angle at $A$: $\overrightarrow{AB}\perp\overrightarrow{AD}$ ({{ref:fig:amc06}}). With $\overrightarrow{AB}=(2000,200)$ and $\overrightarrow{AD}=(2,\,y+22)$,
 $$\overrightarrow{AB}\cdot\overrightarrow{AD}=4000+200(y+22)=0,$$
 so $y+22=-20$ and $\overrightarrow{AD}=(2,-20)$. The area is
-$$|\overrightarrow{AB}|\cdot|\overrightarrow{AD}|=200\sqrt{101}\cdot2\sqrt{101}=40400,$$
+$$|\overrightarrow{AB}|\cdot|\overrightarrow{AD}|=200\sqrt{101}\cdot2\sqrt{101}=40{,}400,$$
 choice (E).
 
 {{fig:amc06}}
@@ -790,7 +790,7 @@ The relation $BC^2+AC^2=5AB^2$ holds in every triangle whose medians from $A$ an
       title: "The distance from the circumcenter to the orthocenter",
       problem: String.raw`Find $OH$, the distance between the circumcenter and the orthocenter, for the triangle with sides $13$, $14$ and $15$.`,
       solution: String.raw`The triangle has area $84$, so $R=\frac{abc}{4K}=\frac{13\cdot14\cdot15}{336}=\frac{65}8$ (Chapter G2.7). By the {{ref:cor-oh}},
-$$\begin{aligned}OH^2&=9R^2-(a^2+b^2+c^2)\\&=\frac{9\cdot4225}{64}-590=\frac{265}{64},\end{aligned}$$
+$$\begin{aligned}OH^2&=9R^2-(a^2+b^2+c^2)\\&=\frac{9\cdot4{,}225}{64}-590=\frac{265}{64},\end{aligned}$$
 so $OH=\frac{\sqrt{265}}8\approx2.03$.
 
 {{fig:oh}}
@@ -1004,8 +1004,8 @@ Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The t
       answer: "5sqrt(1023)/4", prompt: "Enter the area.",
       solution: String.raw`Let $\rho$ be the quarter turn that points outward from side $CA$; for the other two sides, traversed $A\to B$ and $B\to C$, the outward quarter turn is $-\rho$ ({{ref:fig:ch-smt13}}). Then $E=A+\rho(C-A)$, $D=C+\rho(C-A)$, $G=A-\rho(B-A)$ and $H=C-\rho(C-B)$, where these signs follow the order of the vertices in the names $ACDE$, $ABFG$, $BCHI$. With $L=\frac12(A+C)$,
 $$\begin{aligned}J&=\tfrac12(E+H)=L+\tfrac12\rho(B-A),\\K&=\tfrac12(D+G)=L+\tfrac12\rho(C-B).\end{aligned}$$
-So $LJ=\frac12AB=8$, $LK=\frac12BC=10$, and the angle $JLK$ equals the angle between $\overrightarrow{AB}$ and $\overrightarrow{BC}$, which is $180^\circ-\angle B$. By the law of cosines, $\cos B=\frac{16^2+20^2-26^2}{2\cdot16\cdot20}=-\frac1{32}$, so $\sin B=\frac{\sqrt{1023}}{32}$, and
-$$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1023}}4.$$
+So $LJ=\frac12AB=8$, $LK=\frac12BC=10$, and the angle $JLK$ equals the angle between $\overrightarrow{AB}$ and $\overrightarrow{BC}$, which is $180^\circ-\angle B$. By the law of cosines, $\cos B=\frac{16^2+20^2-26^2}{2\cdot16\cdot20}=-\frac1{32}$, so $\sin B=\frac{\sqrt{1{,}023}}{32}$, and
+$$[JKL]=\tfrac12\cdot8\cdot10\cdot\sin B=\frac{5\sqrt{1{,}023}}4.$$
 
 {{fig:ch-smt13}}`
     },

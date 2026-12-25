@@ -232,10 +232,10 @@ $$4n^2+4n=8m^2\iff(2n+1)^2-2(2m)^2=1.$$
 So $x=2n+1$, $y=2m$ solve $x^2-2y^2=1$. Reverse the step: every solution with $y>0$ has $x$ odd, since $x^2=1+2y^2$, and $y$ even, since $x^2\equiv1\pmod8$ forces $2y^2\equiv0\pmod8$. So every solution gives $n=\frac{x-1}2$, $m=\frac y2$, and by the completeness proved in Section N2.8.3 these are all:
 
 | $(x,y)$ | $(3,2)$ | $(17,12)$ | $(99,70)$ | $(577,408)$ | $(3363,2378)$ |
-| $n$ | $1$ | $8$ | $49$ | $288$ | $1681$ |
-| $m$ | $1$ | $6$ | $35$ | $204$ | $1189$ |
+| $n$ | $1$ | $8$ | $49$ | $288$ | $1{,}681$ |
+| $m$ | $1$ | $6$ | $35$ | $204$ | $1{,}189$ |
 
-Each solution is the previous one times $3+2\sqrt2$: $x'=3x+4y$, $y'=2x+3y$. A search through $n$ up to $1681$ finds the same five values; the recurrence reaches the hundredth in a hundred steps.
+Each solution is the previous one times $3+2\sqrt2$: $x'=3x+4y$, $y'=2x+3y$. A search through $n$ up to $1{,}681$ finds the same five values; the recurrence reaches the hundredth in a hundred steps.
 
 {{item:c-tri}}
 
@@ -305,7 +305,7 @@ Number Theory III proves that powers of the fundamental solution give every solu
       kind: "checkpoint",
       q: String.raw`Which fraction with denominator at most $10$ is closest to $\sqrt2$?`,
       answer: "7/5", prompt: "Enter a fraction.",
-      solution: String.raw`For each denominator $q$, the best numerator is the integer nearest $q\sqrt2$. Comparing $p^2$ with $2q^2$ decides which side each fraction is on, and the two closest are $\frac75$ (since $49<50$, just below) and $\frac{10}7$ (since $100>98$, just above); the others, such as $\frac{13}9$ and $\frac{11}8$, are at least $0.03$ away. Then $\frac75$ is closer exactly when $\sqrt2-\frac75<\frac{10}7-\sqrt2$, that is, $2\sqrt2<\frac{99}{35}$. Squaring, $8<\frac{9801}{1225}=8+\frac1{1225}$, which is true. So $\frac75$ wins, by a very small margin.`
+      solution: String.raw`For each denominator $q$, the best numerator is the integer nearest $q\sqrt2$. Comparing $p^2$ with $2q^2$ decides which side each fraction is on, and the two closest are $\frac75$ (since $49<50$, just below) and $\frac{10}7$ (since $100>98$, just above); the others, such as $\frac{13}9$ and $\frac{11}8$, are at least $0.03$ away. Then $\frac75$ is closer exactly when $\sqrt2-\frac75<\frac{10}7-\sqrt2$, that is, $2\sqrt2<\frac{99}{35}$. Squaring, $8<\frac{9{,}801}{1{,}225}=8+\frac1{1{,}225}$, which is true. So $\frac75$ wins, by a very small margin.`
     },
     "c-mediant": {
       kind: "checkpoint",
@@ -422,7 +422,7 @@ __All solutions.__ They are $x=4+27t$, $y=9+61t$ (N1.8), so the smallest positiv
       kind: "checkpoint",
       q: String.raw`The convergents of $\sqrt2=\left[1;\overline2\right]$ continue $\frac{17}{12},\frac{41}{29},\frac{99}{70}$. What is the next one?`,
       answer: "239/169", prompt: "Enter a fraction.",
-      solution: String.raw`By {{ref:thm-conv}} with $a_6=2$: $p_6=2\cdot99+41=239$ and $q_6=2\cdot70+29=169$. Check: $239^2-2\cdot169^2=57121-57122=-1$.`
+      solution: String.raw`By {{ref:thm-conv}} with $a_6=2$: $p_6=2\cdot99+41=239$ and $q_6=2\cdot70+29=169$. Check: $239^2-2\cdot169^2=57{,}121-57{,}122=-1$.`
     },
     "ex-utah14s": {
       kind: "example", slug: "2014-utah-state-math-contest-senior-9",
@@ -457,7 +457,7 @@ Decimals would also settle it, but only with enough digits of $\sqrt3$ to be sur
       kind: "practice",
       problem: String.raw`Find the continued fraction of $\sqrt5$, and give its convergent $\frac{p_2}{q_2}$ (the convergents are $\frac{p_0}{q_0}=\frac21$, $\frac{p_1}{q_1}$, $\frac{p_2}{q_2}$, ...).`,
       answer: "38/17", prompt: "Enter a fraction.",
-      solution: String.raw`$a_0=2$ and $x_1=\frac1{\sqrt5-2}=\sqrt5+2$, so $a_1=4$ and the expansion repeats: $\sqrt5=\left[2;\overline4\right]$. By {{ref:thm-conv}}, $\frac{p_1}{q_1}=\frac{4\cdot2+1}{4}=\frac94$ and $\frac{p_2}{q_2}=\frac{4\cdot9+2}{4\cdot4+1}=\frac{38}{17}$. Check: $38^2-5\cdot17^2=1444-1445=-1$.`
+      solution: String.raw`$a_0=2$ and $x_1=\frac1{\sqrt5-2}=\sqrt5+2$, so $a_1=4$ and the expansion repeats: $\sqrt5=\left[2;\overline4\right]$. By {{ref:thm-conv}}, $\frac{p_1}{q_1}=\frac{4\cdot2+1}{4}=\frac94$ and $\frac{p_2}{q_2}=\frac{4\cdot9+2}{4\cdot4+1}=\frac{38}{17}$. Check: $38^2-5\cdot17^2=1{,}444-1{,}445=-1$.`
     },
     "p-value": {
       kind: "practice",
@@ -467,9 +467,9 @@ Decimals would also settle it, but only with enough digits of $\sqrt3$ to be sur
     },
     "p-err": {
       kind: "practice",
-      problem: String.raw`Which convergent of $\sqrt2$ is the first that lies within $\frac1{10000}$ of $\sqrt2$?`,
+      problem: String.raw`Which convergent of $\sqrt2$ is the first that lies within $\frac1{10{,}000}$ of $\sqrt2$?`,
       answer: "99/70", prompt: "Enter a fraction.",
-      solution: String.raw`The convergents are $\frac11,\frac32,\frac75,\frac{17}{12},\frac{41}{29},\frac{99}{70},\frac{239}{169},\dots$. By {{ref:thm-alternate}}, $\frac{41}{29}$ is more than $\frac1{29(29+70)}=\frac1{2871}$ away, too far, and the earlier ones are farther. $\frac{99}{70}$ is less than $\frac1{70\cdot169}=\frac1{11830}$ away. The answer is $\frac{99}{70}$.`
+      solution: String.raw`The convergents are $\frac11,\frac32,\frac75,\frac{17}{12},\frac{41}{29},\frac{99}{70},\frac{239}{169},\dots$. By {{ref:thm-alternate}}, $\frac{41}{29}$ is more than $\frac1{29(29+70)}=\frac1{2{,}871}$ away, too far, and the earlier ones are farther. $\frac{99}{70}$ is less than $\frac1{70\cdot169}=\frac1{11{,}830}$ away. The answer is $\frac{99}{70}$.`
     },
     "c-pell12": {
       kind: "checkpoint",
@@ -489,7 +489,7 @@ __The fundamental solution.__ The convergents are $\frac21,\frac31,\frac52,\frac
 
 __The next one.__ All solutions are powers of the least one ({{ref:thm-pellcf}}), so the next solution is the square:
 $$\left(8+3\sqrt7\right)^2=64+63+48\sqrt7=127+48\sqrt7.$$
-Check: $127^2-7\cdot48^2=16129-16128=1$. The answer is $127$.
+Check: $127^2-7\cdot48^2=16{,}129-16{,}128=1$. The answer is $127$.
 
 Searching $y$ directly finds $(8,3)$ at once, but $(127,48)$ only after $48$ tries, and the third solution, $(2024,765)$, after $765$. The convergents and powers get there in a few lines.`
     },
@@ -528,7 +528,7 @@ So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first peri
       kind: "checkpoint",
       q: String.raw`The next solution of $x^2-2y^2=1$ after the table is $(19601,13860)$. Which $n$ does it give, with $\frac{n(n+1)}2$ a perfect square?`,
       answer: "9800", prompt: "Enter $n$.",
-      solution: String.raw`$x=2n+1$, so $n=\frac{19601-1}2=9800$; and $m=\frac{13860}2=6930$. Check: $\frac{9800\cdot9801}2=48024900=6930^2$.`
+      solution: String.raw`$x=2n+1$, so $n=\frac{19{,}601-1}2=9{,}800$; and $m=\frac{13{,}860}2=6{,}930$. Check: $\frac{9{,}800\cdot9{,}801}2=48{,}024{,}900=6{,}930^2$.`
     },
     "ex-amc22": {
       kind: "example", slug: "2022-amc-12a-16",
@@ -546,7 +546,7 @@ Guessing a pattern from $1,8,49$ (for instance "multiply by about $6$") gives $n
       title: "Consecutive legs",
       solution: String.raw`As in Section N2.9.5 and {{ref:fig:legs}}, $a^2+(a+1)^2=b^2$ becomes $(2a+1)^2-2b^2=-1$, and the solutions are the odd powers of $1+\sqrt2$:
 $$\begin{gathered}1+\sqrt2,\quad 7+5\sqrt2,\\41+29\sqrt2,\quad 239+169\sqrt2,\dots\end{gathered}$$
-The first gives $a=0$, not positive. The next three give $a=3$, $20$, $119$: the triples $(3,4,5)$, $(20,21,29)$, $(119,120,169)$. The third is $a=119$. Check: $119^2+120^2=14161+14400=28561=169^2$.`
+The first gives $a=0$, not positive. The next three give $a=3$, $20$, $119$: the triples $(3,4,5)$, $(20,21,29)$, $(119,120,169)$. The third is $a=119$. Check: $119^2+120^2=14{,}161+14{,}400=28{,}561=169^2$.`
     },
     "ex-ahsme75": {
       kind: "example", slug: "1975-ahsme-29",
@@ -623,7 +623,7 @@ Each $n$ is about $5.83$ times the last. Eight values are at most $10^6$.`
     },
     "r-legs": {
       kind: "practice",
-      problem: String.raw`How many right triangles have integer sides, legs that are consecutive integers, and hypotenuse less than $1000$?`,
+      problem: String.raw`How many right triangles have integer sides, legs that are consecutive integers, and hypotenuse less than $1{,}000$?`,
       answer: "4", prompt: "Enter the number.",
       solution: String.raw`Legs $a$, $a+1$ and hypotenuse $b$ mean $(2a+1)^2-2b^2=-1$, and the positive solutions are the odd powers of $1+\sqrt2$ (N2.9.5): $b=1,5,29,169,985,5741,\dots$. The first gives $a=0$. The next four give the triangles $(3,4,5)$, $(20,21,29)$, $(119,120,169)$, $(696,697,985)$. There are $4$.`
     },
@@ -682,7 +682,7 @@ $$\begin{gathered}h^2=(a-1)^2-\left(\tfrac a2-2\right)^2=\frac{3a^2}4-3,\\\text{
 __Parity.__ If $a$ is odd, $3a^2(a^2-4)$ is odd, so $\text{Area}^2$ is not an integer. So $a=2m$, and $\text{Area}=m\sqrt{3\left(m^2-1\right)}$. A square root of an integer is an integer or irrational, so $3(m^2-1)=9u^2$ for an integer $u$, that is,
 $$m^2-3u^2=1.$$
 
-__Pell.__ The solutions are the powers of $2+\sqrt3$ ({{ref:thm-pellcf}}): $m=2,7,26,97,\dots$, so $a=4,14,52,\dots$. The least $a>14$ is $52$: the triangle $51,52,53$ has $h=45$ and area $\frac{52\cdot45}2=1170$.`
+__Pell.__ The solutions are the powers of $2+\sqrt3$ ({{ref:thm-pellcf}}): $m=2,7,26,97,\dots$, so $a=4,14,52,\dots$. The least $a>14$ is $52$: the triangle $51,52,53$ has $h=45$ and area $\frac{52\cdot45}2=1{,}170$.`
     },
     "ch-mean": {
       kind: "practice",
@@ -695,7 +695,7 @@ __The second case is impossible.__ Then $b^2=2n+1=12a^2-1\equiv3\pmod4$.
 
 __The first case is Pell.__ $3b^2=2n+1=4a^2-1$, so $(2a)^2-3b^2=1$: the first coordinate is even. The solutions of $X^2-3Y^2=1$ are the powers of $2+\sqrt3$: $(2,1)$, $(7,4)$, $(26,15)$, $(97,56)$, $\dots$, alternately even and odd. $X=2$ gives $a=1$ and $n=1$, excluded. $X=26$ gives $a=13$ and $n=2\cdot169-1=337$.
 
-__Check.__ $\frac{338\cdot675}6=38025=195^2$. So $n=337$.`
+__Check.__ $\frac{338\cdot675}6=38{,}025=195^2$. So $n=337$.`
     },
     "ch-forty": {
       kind: "practice",
@@ -706,7 +706,7 @@ __Check.__ $\frac{338\cdot675}6=38025=195^2$. So $n=337$.`
 
 __Search.__ For $n>0$, $a\ge3$. The odd $a$ below $9$ give $\frac{a^2-1}2=4,12,24$, and $3n+1=13,37,73$, none a square. $a=9$ gives $n=40$ and $3n+1=121=11^2$. So $n=40$.
 
-__More solutions.__ $3a^2-2b^2$ is the norm of $a\sqrt3+b\sqrt2$, and multiplying by $5+2\sqrt6$ (norm $1$) gives $(5a+4b)\sqrt3+(6a+5b)\sqrt2$. From $(1,1)$ this produces $(9,11)$, then $(89,109)$, which gives $n=3960$, and so on: infinitely many, as with Pell's equation.`
+__More solutions.__ $3a^2-2b^2$ is the norm of $a\sqrt3+b\sqrt2$, and multiplying by $5+2\sqrt6$ (norm $1$) gives $(5a+4b)\sqrt3+(6a+5b)\sqrt2$. From $(1,1)$ this produces $(9,11)$, then $(89,109)$, which gives $n=3{,}960$, and so on: infinitely many, as with Pell's equation.`
     }
   },
   review: { title: "Review Problems", items: ["r-col08", "r-utah14", "r-amc21", "r-umd10", "r-farey", "r-mbmt16", "r-ahsme56", "r-pell8", "r-legs", "r-bezout"] },

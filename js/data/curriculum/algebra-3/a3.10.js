@@ -360,7 +360,7 @@ $$\begin{aligned}P(x)&=c_0+c_1x+c_2x(x-1)\\&\qquad+\dots+c_5x(x-1)\cdots(x-4).\e
 (Divide by $x$, then by $x-1$, and so on; all the divisors are monic.) Once $c_0,\dots,c_{k-1}$ are fixed, the values $P(0),\dots,P(k-1)$ are fixed, and $P(k)$ equals a fixed integer plus $k!\,c_k$.
 
 __Choices for each value.__ So $P(k)$ may be any number in a fixed residue class modulo $k!$. Since $k!$ divides $120$ for $k\le5$, there are exactly $\frac{120}{k!}$ choices in the range $0\le P(k)<120$. In all
-$$120\cdot120\cdot60\cdot20\cdot5\cdot1=\boxed{86400000}.$$`
+$$120\cdot120\cdot60\cdot20\cdot5\cdot1=\boxed{86{,}400{,}000}.$$`
     },
     "c-dim": {
       kind: "checkpoint",
@@ -419,9 +419,9 @@ That is $8$ values of $n$ in each block of $60$. None of them is $0$ or $59$ mod
       kind: "practice",
       slug: "2017-aime-ii-5",
       answer: "791",
-      solution: String.raw`__Complementary pairs.__ The six sums form three pairs with the same total $T$, the sum of all four numbers. No two disjoint pairs among $189,234,287,320$ have equal totals ($509$ and $521$, $476$ and $554$, $423$ and $607$), so $x$ and $y$ are not complementary to each other. Hence exactly one complementary pair lies among the four known sums, which add to $1030$. The other two known sums add to $1030-T$, and each of them is completed to $T$ by $x$ or $y$. So $x+y=2T-(1030-T)=3T-1030$.
+      solution: String.raw`__Complementary pairs.__ The six sums form three pairs with the same total $T$, the sum of all four numbers. No two disjoint pairs among $189,234,287,320$ have equal totals ($509$ and $521$, $476$ and $554$, $423$ and $607$), so $x$ and $y$ are not complementary to each other. Hence exactly one complementary pair lies among the four known sums, which add to $1{,}030$. The other two known sums add to $1{,}030-T$, and each of them is completed to $T$ by $x$ or $y$. So $x+y=2T-(1{,}030-T)=3T-1{,}030$.
 
-__Maximize.__ The largest possible $T$ is $287+320=607$, giving $x+y=1821-1030=\boxed{791}$.
+__Maximize.__ The largest possible $T$ is $287+320=607$, giving $x+y=1{,}821-1{,}030=\boxed{791}$.
 
 __It occurs.__ Then $x=607-189=418$ and $y=607-234=373$. The numbers $51.5,\ 137.5,\ 182.5,\ 235.5$ have the six sums $189,234,287,320,373,418$.`
     },
@@ -687,11 +687,11 @@ The answer is $720-6=\boxed{714}$.`
     "e-aime24": {
       kind: "example",
       slug: "2024-aime-ii-11",
-      solution: String.raw`__Symmetric functions.__ Let $s=a+b+c=300$, $q=ab+bc+ca$ and $p=abc$. The second expression is $sq-3p$, so $300q-3p=6000000$, or
-$$p=100q-2000000.$$
+      solution: String.raw`__Symmetric functions.__ Let $s=a+b+c=300$, $q=ab+bc+ca$ and $p=abc$. The second expression is $sq-3p$, so $300q-3p=6{,}000{,}000$, or
+$$p=100q-2{,}000{,}000.$$
 
 __A product.__ The relation between $p$ and $q$ is linear with factor $100$, which suggests shifting every variable by $100$:
-$$\begin{aligned}&(a-100)(b-100)(c-100)\\&\qquad=p-100q+100^2\cdot300-100^3\\&\qquad=-2000000+3000000-1000000=0.\end{aligned}$$
+$$\begin{aligned}&(a-100)(b-100)(c-100)\\&\qquad=p-100q+100^2\cdot300-100^3\\&\qquad=-2{,}000{,}000+3{,}000{,}000-1{,}000{,}000=0.\end{aligned}$$
 So the condition says exactly that at least one of the numbers is $100$.
 
 __Three overlapping families.__ If $a=100$, then $b+c=200$, with $201$ solutions. The same holds for $b=100$ and $c=100$. If two of the numbers are $100$, so is the third, so the three families share exactly one triple, and any two of them share only that one. The count is $3\cdot201-3+1=\boxed{601}$.`
@@ -904,7 +904,7 @@ __The height $M$.__ For $y=M$ the values are $u=2h$ and $u=-h$.
 
 __Check.__ For $f(x)=x^3-3x$ we have $M=2$ ({{ref:fig:nested}}). If $|y|>2$, $g(y)=1$. If $y=2$, then $u=2$ gives $2$ solutions and $u=-1$ gives $3$: together $5$. If $|y|<2$, all three $u$ lie strictly between $-2$ and $2$, and $g(y)=9$. By symmetry $g(-2)=5$. So the set of values is $\{1,5,9\}$.
 
-There is one such $f$, and $f(10)=1000-30=\boxed{970}$.
+There is one such $f$, and $f(10)=1{,}000-30=\boxed{970}$.
 
 {{fig:nested}}`
     },

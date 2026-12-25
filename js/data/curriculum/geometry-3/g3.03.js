@@ -558,7 +558,7 @@ Suppose first that $O$ is on the arc not containing $B$, so the order is $A,B,C,
 So the order is $A,O,B,C$, as in {{ref:fig:arml}}. Ptolemy gives $37r=7r+17\,AC$, so $AC=30r/17$. The angles $AOC$ and $ABC$ stand on the same arc of $\omega_2$ from the same side, so they are equal. The cosine law in triangle $AOC$ gives
 $$\Big(\frac{30r}{17}\Big)^2=2r^2(1-\cos B),$$
 so $\cos B=-161/289$. In triangle $ABC$,
-$$AC^2=37^2+7^2+2\cdot37\cdot7\cdot\frac{161}{289}=\frac{493200}{289}.$$
+$$AC^2=37^2+7^2+2\cdot37\cdot7\cdot\frac{161}{289}=\frac{493{,}200}{289}.$$
 Comparing with $AC^2=900r^2/289$ gives $r^2=548$, and the area is $548\pi$.
 
 {{fig:arml}}`
@@ -694,7 +694,7 @@ So the axis crosses the line of centers strictly between the two circles, and th
       slug: "2019-pumac-division-a-geometry-4",
       solution: String.raw`The points $Z$ with a fixed value of $ZB^2-ZC^2$ form a line perpendicular to $BC$, by {{ref:axis}} with $B$ and $C$ as circles of radius zero. Line $AX$ is such a line ({{ref:fig:pumac4}}), so
 $$AB^2-AC^2=XB^2-XC^2=9-25=-16.$$
-The median formula gives $AB^2+AC^2=2AF^2+\tfrac12BC^2=494+18=512$. So $AB^2=248$ and $AC^2=264$, and $2c+3b=496+792=1288$.
+The median formula gives $AB^2+AC^2=2AF^2+\tfrac12BC^2=494+18=512$. So $AB^2=248$ and $AC^2=264$, and $2c+3b=496+792=1{,}288$.
 
 {{fig:pumac4}}`
     },
@@ -743,7 +743,7 @@ The power of $A$ with respect to circle $BFK$ is $AF\cdot AB=120$, and with resp
 
 {{fig:pumac5}}
 
-Stewart's theorem on cevian $AD$ gives $225\cdot16+400\cdot6=22(AD^2+96)$, so $AD^2=1944/11$. Then $AK=\tfrac{11}{18}AD$ gives $AK^2=66$. So $AL=120/\sqrt{66}$ and $KL=(120-66)/\sqrt{66}=54/\sqrt{66}$, giving $KL^2=486/11$ and the answer $497$.`
+Stewart's theorem on cevian $AD$ gives $225\cdot16+400\cdot6=22(AD^2+96)$, so $AD^2=1{,}944/11$. Then $AK=\tfrac{11}{18}AD$ gives $AK^2=66$. So $AL=120/\sqrt{66}$ and $KL=(120-66)/\sqrt{66}=54/\sqrt{66}$, giving $KL^2=486/11$ and the answer $497$.`
     },
     "p-hmmt08": {
       kind: "practice",
@@ -1047,7 +1047,7 @@ $$\frac{x^2}{100}+\frac{(y-12)^2}{75}=1.$$
 
 {{fig:aime05}}
 
-The origin is outside the ellipse, so the smallest positive slope of a line $y=ax$ meeting it is the slope of a tangent. Substituting gives $(3+4a^2)x^2-96ax+276=0$, and a zero discriminant gives $9216a^2=1104(3+4a^2)$, so $a^2=69/100$. The answer is $169$.`
+The origin is outside the ellipse, so the smallest positive slope of a line $y=ax$ meeting it is the slope of a tangent. Substituting gives $(3+4a^2)x^2-96ax+276=0$, and a zero discriminant gives $9{,}216a^2=1{,}104(3+4a^2)$, so $a^2=69/100$. The answer is $169$.`
     },
     "h-amc15": {
       kind: "practice",

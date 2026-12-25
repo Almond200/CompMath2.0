@@ -658,10 +658,10 @@ A forbidden input appeared here only on the side. In Chapter A1.7 it moves to th
   items: {
     "c-open": {
       kind: "checkpoint",
-      q: String.raw`For $x=100$ the expression $x^2-6x+5$ has the value $9405$. For which other $x$ does it have the same value?`,
+      q: String.raw`For $x=100$ the expression $x^2-6x+5$ has the value $9{,}405$. For which other $x$ does it have the same value?`,
       choices: [String.raw`$-100$`, String.raw`$-94$`, String.raw`$94$`, String.raw`$106$`],
       answer: "B",
-      solution: String.raw`In the table the inputs $0$ and $6$, $1$ and $5$, $2$ and $4$ belong together. Their sum is always $6$. So the partner of $100$ is $6-100=-94$. Check: $(-94)^2+6\cdot94+5=8836+564+5=9405$. It is also Vieta's formula: the two solutions of $x^2-6x+5=9405$ have the sum $6$.`
+      solution: String.raw`In the table the inputs $0$ and $6$, $1$ and $5$, $2$ and $4$ belong together. Their sum is always $6$. So the partner of $100$ is $6-100=-94$. Check: $(-94)^2+6\cdot94+5=8{,}836+564+5=9{,}405$. It is also Vieta's formula: the two solutions of $x^2-6x+5=9{,}405$ have the sum $6$.`
     },
     "c-fn": {
       kind: "checkpoint",
@@ -1454,9 +1454,9 @@ After three steps we are back at $0.4$, choice (E). In the second step the compa
       kind: "practice", slug: "1999-umd-hsmc-part-i-13", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Think of $10$ calls with the lengths $1,5,10,10,10,20,20,20,30,30$. Together they last $156$ minutes.
 
-- Plan A: eight calls cost $99$ cents, and two cost $99+50=149$ cents. Together $1090$ cents.
-- Plan B: $1560$ cents.
-- Plan C: $10\cdot25+8\cdot156=1498$ cents.
+- Plan A: eight calls cost $99$ cents, and two cost $99+50=149$ cents. Together $1{,}090$ cents.
+- Plan B: $1{,}560$ cents.
+- Plan C: $10\cdot25+8\cdot156=1{,}498$ cents.
 
 The order is A, C, B, choice (D).`
     },

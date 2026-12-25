@@ -436,12 +436,12 @@ __Recovering $x$.__ The squares of $P=\sqrt{x+2}$ and $Q=\sqrt{x-2}$ differ by $
       kind: "example",
       slug: "2018-hmmt-november-general-5",
       answer: "6156",
-      solution: String.raw`__Squaring a conjugate sum.__ Let $S=\sqrt{100+\sqrt n}+\sqrt{100-\sqrt n}$, defined for $n\le10000$. The product of the two radicals is $\sqrt{10000-n}$, so
-$$S^2=200+2\sqrt{10000-n}.$$
+      solution: String.raw`__Squaring a conjugate sum.__ Let $S=\sqrt{100+\sqrt n}+\sqrt{100-\sqrt n}$, defined for $n\le10{,}000$. The product of the two radicals is $\sqrt{10{,}000-n}$, so
+$$S^2=200+2\sqrt{10{,}000-n}.$$
 
-__The possible integers.__ For $0<n\le10000$ the root $\sqrt{10000-n}$ lies in $[0,100)$, so $200\le S^2<400$ and $S\in\{15,16,17,18,19\}$. Then $\sqrt{10000-n}=r$ with $r=\frac{S^2-200}2$, and $n=10000-r^2$ is an integer exactly when $r$ is: for odd $S$, $r$ is half an odd integer and $r^2$ is not an integer.
+__The possible integers.__ For $0<n\le10{,}000$ the root $\sqrt{10{,}000-n}$ lies in $[0,100)$, so $200\le S^2<400$ and $S\in\{15,16,17,18,19\}$. Then $\sqrt{10{,}000-n}=r$ with $r=\frac{S^2-200}2$, and $n=10{,}000-r^2$ is an integer exactly when $r$ is: for odd $S$, $r$ is half an odd integer and $r^2$ is not an integer.
 
-__The smallest $n$.__ $n$ decreases as $S$ increases, so take the largest even $S$: $S=18$ gives $r=62$ and $n=10000-3844=\boxed{6156}$.`
+__The smallest $n$.__ $n$ decreases as $S$ increases, so take the largest even $S$: $S=18$ gives $r=62$ and $n=10{,}000-3{,}844=\boxed{6{,}156}$.`
     },
     "e-lehigh10": {
       kind: "example",
@@ -681,9 +681,9 @@ Expanding to a quartic and minimizing it would need the methods of a later chapt
       kind: "example",
       slug: "2009-lehigh-math-contest-38",
       answer: "4034036",
-      solution: String.raw`__What signaled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1296=36^2$. Let $v=2000\cdot2017=4034000$. Then $2008\cdot2009=4034072=v+72$, so the radicand is
+      solution: String.raw`__What signaled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1296=36^2$. Let $v=2000\cdot2017=4{,}034{,}000$. Then $2008\cdot2009=4{,}034{,}072=v+72$, so the radicand is
 $$v(v+72)+36^2=(v+36)^2.$$
-The square root is $v+36=\boxed{4034036}$.
+The square root is $v+36=\boxed{4{,}034{,}036}$.
 
 The pairing is the numerical form of {{ref:pair}}: the four numbers are $x+a,\dots,x+d$ for $x=2000$ and shifts $0,8,9,17$, whose two pairs have the same sum.`
     },
@@ -717,7 +717,7 @@ __The sum.__ The two real roots are symmetric about $-10$, so their sum is $\box
       answer: "-31",
       solution: String.raw`A common point satisfies both equations, so it satisfies their sum: $x+y=x^2+15x+32+y^2+49y+593$, that is $x^2+14x+y^2+48y+625=0$, or
 $$(x+7)^2+(y+24)^2=49+576-625=0.$$
-So $x=-7$ and $y=-24$, and indeed $49-105+32=-24$ and $576-1176+593=-7$ ({{ref:fig:p-cmimc16b}}). The sum is $\boxed{-31}$. The sum of squares also proves that this is the only common point.
+So $x=-7$ and $y=-24$, and indeed $49-105+32=-24$ and $576-1{,}176+593=-7$ ({{ref:fig:p-cmimc16b}}). The sum is $\boxed{-31}$. The sum of squares also proves that this is the only common point.
 
 {{fig:p-cmimc16b}}`
     },
@@ -818,7 +818,7 @@ __The two factors.__ $y=3$ gives $x=17$. Otherwise $18\left(y^2-16\right)+8\left
       kind: "practice",
       slug: "2008-aime-ii-1",
       answer: "100",
-      solution: String.raw`Group the terms in blocks of four, $(4k)^2+(4k-1)^2-(4k-2)^2-(4k-3)^2$ for $k=1,\dots,25$. Pairing each square with the one two places later, $(4k)^2-(4k-2)^2=2(8k-2)$ and $(4k-1)^2-(4k-3)^2=2(8k-4)$, so a block is $32k-12$. The total is $32\cdot325-25\cdot12=10100$, with remainder $\boxed{100}$.`
+      solution: String.raw`Group the terms in blocks of four, $(4k)^2+(4k-1)^2-(4k-2)^2-(4k-3)^2$ for $k=1,\dots,25$. Pairing each square with the one two places later, $(4k)^2-(4k-2)^2=2(8k-2)$ and $(4k-1)^2-(4k-3)^2=2(8k-4)$, so a block is $32k-12$. The total is $32\cdot325-25\cdot12=10{,}100$, with remainder $\boxed{100}$.`
     },
     "r-aime00": {
       kind: "practice",

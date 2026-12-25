@@ -899,7 +899,7 @@ Expand: $B^3-4B^2+B-4=0$. Group: $B^2(B-4)+(B-4)=(B^2+1)(B-4)=0$. The first fact
       kind: "practice", slug: "1999-fermat-contest-22", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`$yz=48$ and $a=y+z$. Also $c=mn$ with $m+n=-8$. The largest $|a|$ comes from the factors $1$ and $48$: $a=\pm49$.
 
-Positive $c$ are small: $c=mn\le16$, since $m=-4+d$ and $n=-4-d$ give $c=16-d^2$. Negative $c$ can be large in size. The largest $d$ is $45$, with the numbers $41$ and $-49$. This gives $c=-2009$. With $a=-49$ the product is $49\cdot2009=98441$, choice (E).`
+Positive $c$ are small: $c=mn\le16$, since $m=-4+d$ and $n=-4-d$ give $c=16-d^2$. Negative $c$ can be large in size. The largest $d$ is $45$, with the numbers $41$ and $-49$. This gives $c=-2009$. With $a=-49$ the product is $49\cdot2009=98{,}441$, choice (E).`
     },
     "c-sq": {
       kind: "checkpoint",
@@ -1017,7 +1017,7 @@ The equation was obtained under the assumption that the infinite fraction has a 
       kind: "practice", slug: "2009-pumac-division-b-algebra-1", answer: "4038096", prompt: "Enter a number.",
       solution: String.raw`With $x=\phi_{2009}$: $x^2-2009x-1=0$. The positive root is
 $$x=\frac{2009+\sqrt{2009^2+4}}2.$$
-So $a=2009$, $b=4036085$, $c=2$. The greatest common divisor of $2009$ and $2$ is $1$, and the sum is $4038096$.`
+So $a=2009$, $b=4{,}036{,}085$, $c=2$. The greatest common divisor of $2009$ and $2$ is $1$, and the sum is $4{,}038{,}096$.`
     },
     "p-67d": {
       kind: "practice", slug: "1967-ahsme-11", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1347,12 +1347,12 @@ Vieta gives the same. After expanding, the equation is $2x^2-(a+2b+c)x+\ldots=0$
     "p-24s": {
       kind: "practice", slug: "2024-smt-general-10", answer: "5530", prompt: "Enter a number.",
       solution: String.raw`The roots are $r$ and $40-r$ with $r=1,2,\ldots,20$. The products $r(40-r)$ are all different. Their sum is
-$$40\cdot\frac{20\cdot21}2-\frac{20\cdot21\cdot41}6=8400-2870=5530.$$
+$$40\cdot\frac{20\cdot21}2-\frac{20\cdot21\cdot41}6=8{,}400-2{,}870=5{,}530.$$
 Here we used the sums of the first $20$ integers and of the first $20$ squares.`
     },
     "p-22b": {
       kind: "practice", slug: "2022-bmmt-individual-14", answer: "2464", prompt: "Enter a number.",
-      solution: String.raw`The roots are $50+d$ and $50-d$ with an integer $d\ge1$. So $k=2500-d^2$. We need the smallest $d$ for which this is divisible by $14$. It must be even, so $d$ is even. And $2500=7\cdot357+1$, so $d^2$ leaves the remainder $1$ after division by $7$. The numbers $d=2$ and $d=4$ give the remainders $4$ and $2$. For $d=6$ the remainder is $1$. So $k=2500-36=2464$.`
+      solution: String.raw`The roots are $50+d$ and $50-d$ with an integer $d\ge1$. So $k=2{,}500-d^2$. We need the smallest $d$ for which this is divisible by $14$. It must be even, so $d$ is even. And $2{,}500=7\cdot357+1$, so $d^2$ leaves the remainder $1$ after division by $7$. The numbers $d=2$ and $d=4$ give the remainders $4$ and $2$. For $d=6$ the remainder is $1$. So $k=2{,}500-36=2{,}464$.`
     },
     "p-06c": {
       kind: "practice", slug: "2006-columbus-state-tournament-12", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1451,11 +1451,11 @@ A speed is positive, so $s=\frac52$. The first walk takes $\frac9{2.5}=3.6$ hour
     "ex-15p": {
       kind: "example", slug: "2015-pumac-division-b-algebra-1",
       title: "Watch the units",
-      solution: String.raw`The price is $1050$ cents. So $(n+20)(n+15)=1050$, or
+      solution: String.raw`The price is $1{,}050$ cents. So $(n+20)(n+15)=1{,}050$, or
 $$n^2+35n-750=(n-15)(n+50)=0.$$
 A number of cupcakes is positive, so $n=15$. Roy needs $1.5$ hours, and this is $90$ minutes.
 
-One can also see it directly: $1050=35\cdot30$, and these factors differ by $5$.`
+One can also see it directly: $1{,}050=35\cdot30$, and these factors differ by $5$.`
     },
     "ex-09l": {
       kind: "example", slug: "2009-lehigh-math-contest-13",
@@ -1481,7 +1481,7 @@ If we forget the condition and count $t=-3$, too, we may arrive at the wrong cho
     },
     "p-25u": {
       kind: "practice", slug: "2025-umd-hsmc-part-i-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$-16(t^2-30t)=-16(t-15)^2+3600$. The highest point is reached for $t=15$, choice (C).`
+      solution: String.raw`$-16(t^2-30t)=-16(t-15)^2+3{,}600$. The highest point is reached for $t=15$, choice (C).`
     },
     "p-23b": {
       kind: "practice", slug: "2023-bmmt-individual-4", answer: "16", prompt: "Enter a number.",
@@ -1751,8 +1751,8 @@ The same way, $-\frac r2=6$ gives $r=-12$. One nonreal root determines both unkn
       kind: "example", slug: "2011-pumac-division-b-algebra-2",
       title: "Powers without the roots",
       solution: String.raw`The roots are $1\pm2i$, but we do not need them. We have $a+b=2$ and $ab=5$. Square three times:
-$$\begin{aligned}a^2+b^2&=2^2-2\cdot5=-6,\\a^4+b^4&=(-6)^2-2\cdot5^2=-14,\\a^8+b^8&=(-14)^2-2\cdot5^4=-1054.\end{aligned}$$
-The absolute value is $1054$.
+$$\begin{aligned}a^2+b^2&=2^2-2\cdot5=-6,\\a^4+b^4&=(-6)^2-2\cdot5^2=-14,\\a^8+b^8&=(-14)^2-2\cdot5^4=-1{,}054.\end{aligned}$$
+The absolute value is $1{,}054$.
 
 The sum of the squares is negative. For real numbers this is impossible. It is another sign that the roots are not real.`
     },
@@ -1904,9 +1904,9 @@ Then $(v-1)^2=2$ and $v=1+\sqrt2$. This is also the distance, choice (A).`
     },
     "r-65p": {
       kind: "practice", slug: "1965-ahsme-32", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first loss is $x$ percent of $100$. So $C=100+x$. For the resale $S'=100+\frac x{100}S'$, so $S'=\frac{10000}{100-x}$. The difference is
-$$\frac{10000-(100+x)(100-x)}{100-x}=\frac{x^2}{100-x}=\frac{10}9.$$
-So $9x^2+10x-1000=(x-10)(9x+100)=0$, and $x=10$, choice (C).`
+      solution: String.raw`The first loss is $x$ percent of $100$. So $C=100+x$. For the resale $S'=100+\frac x{100}S'$, so $S'=\frac{10{,}000}{100-x}$. The difference is
+$$\frac{10{,}000-(100+x)(100-x)}{100-x}=\frac{x^2}{100-x}=\frac{10}9.$$
+So $9x^2+10x-1{,}000=(x-10)(9x+100)=0$, and $x=10$, choice (C).`
     },
     "r-14t": {
       kind: "practice", slug: "2014-amc-12b-17", answer: "E", prompt: "Enter the letter of your choice.",

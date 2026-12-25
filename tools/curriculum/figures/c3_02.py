@@ -45,7 +45,7 @@ for x in range(1, 1001):
     key = tuple(x % p == 0 for p in (2, 3, 5)); reg[key] = reg.get(key, 0) + 1
 assert reg[(True, True, True)] == 33 and sum(v for k, v in reg.items() if sum(k) == 2) == 233
 f = Fig("venn235", "Three overlapping circles labeled divisible by 2, by 3 and by 5 inside a rectangle. The counts in the regions are: only 2, 267; only 3, 134; only 5, 67; 2 and 3 only, 133; 2 and 5 only, 67; 3 and 5 only, 33; all three, 33; outside, 266",
-        "The integers from $1$ to $1000$ by divisibility by $2$, $3$ and $5$. The regions in exactly two circles hold $133+67+33=233$ integers.",
+        "The integers from $1$ to $1{,}000$ by divisibility by $2$, $3$ and $5$. The regions in exactly two circles hold $133+67+33=233$ integers.",
         (-3.2, 3.2, -3.0, 3.3), width=360)
 C2, C3, C5 = (-0.75, 0.55), (0.75, 0.55), (0.0, -0.75)
 R = 1.45

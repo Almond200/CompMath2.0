@@ -576,7 +576,7 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
       kind: "example",
       title: String.raw`Build a triangle from pieces of its perimeter`,
       problem: String.raw`In {{ref:fig:in}}, the tangent lengths from $A,B,C$ to the incircle are $7,6,8$, respectively. Find the exradius opposite $A$ and the squared distance $OI_a^2$.`,
-      solution: String.raw`Add adjacent tangent lengths to get $a=14$, $b=15$, $c=13$. Thus $s=21$, $K=\sqrt{21\cdot7\cdot6\cdot8}=84$, $R=abc/(4K)=65/8$ and $r_a=K/(s-a)=84/7=12$. The excenter relation gives $OI_a^2=(65/8)^2+2\cdot\tfrac{65}8\cdot12=\tfrac{65}8\cdot\tfrac{257}8=16705/64$. Using $r=4$ in place of $r_a$ would put the wrong center into the calculation; it would give $OI^2=65/64$ instead.`
+      solution: String.raw`Add adjacent tangent lengths to get $a=14$, $b=15$, $c=13$. Thus $s=21$, $K=\sqrt{21\cdot7\cdot6\cdot8}=84$, $R=abc/(4K)=65/8$ and $r_a=K/(s-a)=84/7=12$. The excenter relation gives $OI_a^2=(65/8)^2+2\cdot\tfrac{65}8\cdot12=\tfrac{65}8\cdot\tfrac{257}8=16{,}705/64$. Using $r=4$ in place of $r_a$ would put the wrong center into the calculation; it would give $OI^2=65/64$ instead.`
     },
     "p-radii": {
       kind: "practice",
@@ -617,9 +617,9 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
       problem: String.raw`An acute triangle has sides $13,14,15$. Find the area of the triangle formed by the feet of its altitudes.`,
       solution: String.raw`Computing the three feet would take three projections. Instead use the circumcenter. Here $K=84$ and $R=65/8$, and the sum of the squared sides is $590$. So $OH^2=9R^2-590=265/64$ and $R^2-OH^2=495/8$. By {{ref:pedal}} the area is
 
-$$84\cdot\frac{495/8}{4\cdot 4225/64}=84\cdot\frac{198}{845}=\frac{16632}{845}.$$
+$$84\cdot\frac{495/8}{4\cdot 4{,}225/64}=84\cdot\frac{198}{845}=\frac{16{,}632}{845}.$$
 
-For a check, the cosines of the angles opposite $13,14,15$ are $3/5$, $33/65$ and $5/13$. Their product is $99/845$, and $2K$ times it is again $16632/845$. The feet are drawn in {{ref:fig:orthic}}.`
+For a check, the cosines of the angles opposite $13,14,15$ are $3/5$, $33/65$ and $5/13$. Their product is $99/845$, and $2K$ times it is again $16{,}632/845$. The feet are drawn in {{ref:fig:orthic}}.`
     },
     "e-pedal": {
       kind: "example",
@@ -698,9 +698,9 @@ A direct check: the feet are $F=(9,0)$, $E=(0,8)$ and $D=(24/5,12/5)$, two of th
 
 Use $z=PB^2$. The two squared distances give $12x-36=PA^2-PB^2=3z$, so $x=3+z/4$. The area is $3y$, and it also equals $PA\cdot PB\cdot AB/(4\cdot5)=6z/10$, so $y=z/5$. Substituting in $(x-6)^2+y^2=z$ gives
 
-$$41z^2-1000z+3600=0.$$
+$$41z^2-1{,}000z+3{,}600=0.$$
 
-The roots $20$ and $180/41$ are positive and both satisfy every condition, so both give triangles with circumradius $5$. Their sum is $1000/41$. In {{ref:fig:paired}} the two positions use different centers, which is why neither center alone finds both answers.
+The roots $20$ and $180/41$ are positive and both satisfy every condition, so both give triangles with circumradius $5$. Their sum is $1{,}000/41$. In {{ref:fig:paired}} the two positions use different centers, which is why neither center alone finds both answers.
 
 {{fig:paired}}`
     },
@@ -764,7 +764,7 @@ The roots $20$ and $180/41$ are positive and both satisfy every condition, so bo
       kind: "example",
       title: String.raw`The perimeter without the feet`,
       problem: String.raw`Find the perimeter of the orthic triangle of the triangle with sides $13,14,15$.`,
-      solution: String.raw`The triangle is acute, $K=84$ and $R=65/8$. So the perimeter is $2K/R=168\cdot 8/65=1344/65$. As a check, the sides $a\cos A$ are $13\cdot\tfrac35$, $14\cdot\tfrac{33}{65}$ and $15\cdot\tfrac5{13}$, and they add to $(507+462+375)/65=1344/65$. {{ref:fig:perimeter}} shows the two triangles.
+      solution: String.raw`The triangle is acute, $K=84$ and $R=65/8$. So the perimeter is $2K/R=168\cdot 8/65=1{,}344/65$. As a check, the sides $a\cos A$ are $13\cdot\tfrac35$, $14\cdot\tfrac{33}{65}$ and $15\cdot\tfrac5{13}$, and they add to $(507+462+375)/65=1{,}344/65$. {{ref:fig:perimeter}} shows the two triangles.
 
 {{fig:perimeter}}`
     },

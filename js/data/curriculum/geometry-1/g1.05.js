@@ -1390,7 +1390,7 @@ So $AB=14+36=50$, choice (A).`
 
 {{fig:rv13}}
 
-The right triangle $PTS$ gives $(x+50)^2=x^2+120^2$, so $100x=11\,900$ and $x=119$. So $PQ=PR=390$. The height of $PQR$ is $\sqrt{390^2-150^2}=360$, since $390,150$ are $30\cdot13$ and $30\cdot5$. The areas are $\frac12\cdot300\cdot360=54\,000$ and $\frac12\cdot119\cdot120=7140$. The difference is $46\,860$, choice (C).`
+The right triangle $PTS$ gives $(x+50)^2=x^2+120^2$, so $100x=11{,}900$ and $x=119$. So $PQ=PR=390$. The height of $PQR$ is $\sqrt{390^2-150^2}=360$, since $390,150$ are $30\cdot13$ and $30\cdot5$. The areas are $\frac12\cdot300\cdot360=54{,}000$ and $\frac12\cdot119\cdot120=7140$. The difference is $46{,}860$, choice (C).`
     },
     "ch-14": {
       kind: "practice", slug: "2014-amc-10a-16", answer: "E", prompt: "Enter the letter of your choice.",

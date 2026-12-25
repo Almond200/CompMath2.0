@@ -412,7 +412,7 @@ $$\begin{gathered}\frac{x}{1-x^2}\cdot\frac{x(1+x)}{1-x^3}=\frac{x^2}{(1-x)(1-x^
 The factor $1-x^3$ cancels, and the product is $\dfrac{x^3}{(1-x)^2(1-x^4)}$.
 
 __Extract.__ $[x^{2020}]$ is $[x^{2017}]\frac1{(1-x)^2}\cdot\frac1{1-x^4}$. By {{ref:thm-conv}}, with $[x^m]\frac1{(1-x)^2}=m+1$ and the second factor contributing $x^{4j}$,
-$$\begin{aligned}\sum_{j=0}^{504}(2018-4j)&=505\cdot2018-4\cdot\frac{504\cdot505}2\\&=1019090-509040=510050.\end{aligned}$$
+$$\begin{aligned}\sum_{j=0}^{504}(2018-4j)&=505\cdot2018-4\cdot\frac{504\cdot505}2\\&=1{,}019{,}090-509{,}040=510{,}050.\end{aligned}$$
 Inclusion–exclusion over three divisibility conditions would also work, but the cancellation shows that the problem is really about two unrestricted variables and one multiple of $4$.`
     },
     "p-bmt15": {
@@ -487,7 +487,7 @@ whose coefficients $1,2,3,5,8,\dots$ are the Fibonacci numbers shifted by two pl
       kind: "practice",
       problem: String.raw`Using the closed form of {{ref:ex-pf}}, how many tilings has a $1\times6$ board?`,
       answer: "547", prompt: "Enter the number of tilings.",
-      solution: String.raw`$t_6=\frac{3^7+1}{4}=\frac{2188}{4}=547$. By the recurrence: $1,2,7,20,61,182,547$.`
+      solution: String.raw`$t_6=\frac{3^7+1}{4}=\frac{2{,}188}{4}=547$. By the recurrence: $1,2,7,20,61,182,547$.`
     },
     "c-p7": {
       kind: "checkpoint",
@@ -511,7 +511,7 @@ The factor for $a$ is $\frac1{1-x^3}$ because increasing the smallest pile by on
 
 __Subtract the staircase.__ If $b_1>b_2>\cdots>b_5\ge0$, then $b_i-(5-i)$ is weakly decreasing and nonnegative, adding to $18-(4+3+2+1+0)=8$. Conversely, adding the staircase back gives different amounts. So we need the partitions of $8$ into at most $5$ parts.
 
-__Conjugate.__ By {{ref:thm-conj}} these are the partitions of $8$ with every part at most $5$: all $22$ partitions of $8$ except $8$, $7+1$, $6+2$, $6+1+1$, that is $18$. The answer is $120\cdot18=2160$.`
+__Conjugate.__ By {{ref:thm-conj}} these are the partitions of $8$ with every part at most $5$: all $22$ partitions of $8$ except $8$, $7+1$, $6+2$, $6+1+1$, that is $18$. The answer is $120\cdot18=2{,}160$.`
     },
     "c-euler": {
       kind: "checkpoint",
@@ -582,7 +582,7 @@ __Count.__ $b>0$ exactly when $|2k-100|>10$, that is $|k-50|>5$: $k\le44$ or $k\
     "p-amc25": {
       kind: "practice", slug: "2025-amc-10a-19",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Write row $r$ as the coefficients of a polynomial. Summing neighbors, with the end numbers kept, is multiplying by $1+x$, so row $r$ is $(-1+3x+x^2)(1+x)^{r-1}$. Its sum, the value at $x=1$, is $3\cdot2^{r-1}=12288$, so $r-1=12$. The third number is
+      solution: String.raw`Write row $r$ as the coefficients of a polynomial. Summing neighbors, with the end numbers kept, is multiplying by $1+x$, so row $r$ is $(-1+3x+x^2)(1+x)^{r-1}$. Its sum, the value at $x=1$, is $3\cdot2^{r-1}=12{,}288$, so $r-1=12$. The third number is
 $$\begin{aligned}&[x^2](-1+3x+x^2)(1+x)^{12}\\&\quad=-\binom{12}2+3\binom{12}1+1\\&\quad=-66+36+1=-29,\end{aligned}$$
 (A).`
     },
@@ -611,13 +611,13 @@ $$\begin{aligned}&[x^2](-1+3x+x^2)(1+x)^{12}\\&\quad=-\binom{12}2+3\binom{12}1+1
 $$\sum_{k=0}^{2008}(-1)^k\binom xk=\binom{x-1}{2008},$$
 since $(-1)^{2008}=1$. Both sides are polynomials in $x$ of degree $2008$ (with $\binom xk=\frac{x(x-1)\cdots(x-k+1)}{k!}$), and they agree at infinitely many integers $x\ge2009$, so they are the same polynomial.
 
-__The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanishes exactly at $x=1,2,\dots,2008$. Their sum is $\frac{2008\cdot2009}{2}=2017036$.`
+__The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanishes exactly at $x=1,2,\dots,2008$. Their sum is $\frac{2008\cdot2009}{2}=2{,}017{,}036$.`
     },
     "p-sumsq": {
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^{10}\binom{10}{k}^2$.`,
       answer: "184756", prompt: "Enter the value.",
-      solution: String.raw`By {{ref:thm-vdm}}, $\binom{20}{10}=184756$.`
+      solution: String.raw`By {{ref:thm-vdm}}, $\binom{20}{10}=184{,}756$.`
     },
     "p-bmt18": {
       kind: "practice", slug: "2018-bmt-discrete-math-6",
@@ -657,12 +657,12 @@ __The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanish
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^{6}\binom6k\binom8k$.`,
       answer: "3003", prompt: "Enter the value.",
-      solution: String.raw`Write $\binom8k=\binom8{8-k}$. By Vandermonde's identity (C2.3.3) with $m=6$, $n=8$, $r=8$: $\sum_k\binom6k\binom8{8-k}=\binom{14}8=3003$.`
+      solution: String.raw`Write $\binom8k=\binom8{8-k}$. By Vandermonde's identity (C2.3.3) with $m=6$, $n=8$, $r=8$: $\sum_k\binom6k\binom8{8-k}=\binom{14}8=3{,}003$.`
     },
     "r-pumacb08": {
       kind: "practice", slug: "2008-pumac-division-b-combinatorics-7",
       answer: "1200", prompt: "Enter the number of ways.",
-      solution: String.raw`As in {{ref:ex-pumac08}}: order the five people by amount ($120$ ways), subtract the staircase $4,3,2,1,0$ to get a partition of $16-10=6$ into at most $5$ parts, that is, with parts at most $5$: all $11$ partitions of $6$ except $6$ itself, $10$. The answer is $1200$.`
+      solution: String.raw`As in {{ref:ex-pumac08}}: order the five people by amount ($120$ ways), subtract the staircase $4,3,2,1,0$ to get a partition of $16-10=6$ into at most $5$ parts, that is, with parts at most $5$: all $11$ partitions of $6$ except $6$ itself, $10$. The answer is $1{,}200$.`
     },
     "r-change": {
       kind: "practice",

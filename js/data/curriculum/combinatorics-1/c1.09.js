@@ -324,14 +324,14 @@ In all these problems the conditions were clear, and we counted what fits. In Ch
     "ex-rook": {
       kind: "example", slug: "2012-hmmt-november-general-5",
       title: "A set that hides an assignment",
-      solution: String.raw`One outcome is a set of three squares, because the rooks look alike. No two squares share a row or a column. So we need three rows and three columns, and each chosen row gets one of the chosen columns. That is $\binom63$ ways for the rows, $\binom63$ for the columns and $3!$ for the assignment: $20\cdot20\cdot6=2400$.
+      solution: String.raw`One outcome is a set of three squares, because the rooks look alike. No two squares share a row or a column. So we need three rows and three columns, and each chosen row gets one of the chosen columns. That is $\binom63$ ways for the rows, $\binom63$ for the columns and $3!$ for the assignment: $20\cdot20\cdot6=2{,}400$.
 
-If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This counts each set in $3!$ orders, and $14\,400\div6=2400$. Here we may divide, because every set is counted exactly six times.`
+If we place the rooks one after another, we get $36\cdot25\cdot16=14{,}400$. This counts each set in $3!$ orders, and $14{,}400\div6=2{,}400$. Here we may divide, because every set is counted exactly six times.`
     },
     "ex-jody": {
       kind: "example", slug: "2020-hmmt-november-general-3",
       title: "Groups without names",
-      solution: String.raw`First we divide the balls into two triangles. The two groups have no names, so there are $\binom63\div2=10$ ways. Now the balls are different, and so are the six places between them. The six sticks can be put into these places in $6!=720$ ways. If we turn or reflect a triangle, the same sticks connect the same balls. So we have already counted each arrangement only once. The answer is $10\cdot720=7200$.`
+      solution: String.raw`First we divide the balls into two triangles. The two groups have no names, so there are $\binom63\div2=10$ ways. Now the balls are different, and so are the six places between them. The six sticks can be put into these places in $6!=720$ ways. If we turn or reflect a triangle, the same sticks connect the same balls. So we have already counted each arrangement only once. The answer is $10\cdot720=7{,}200$.`
     },
     "c-model": {
       kind: "checkpoint",
@@ -362,7 +362,7 @@ If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This
     },
     "a-12": {
       kind: "practice", slug: "2012-arml-local-individual-3", answer: "5/432", prompt: "Enter a fraction.",
-      solution: String.raw`Any four different numbers have exactly one increasing order. So good sequences belong to sets: $\binom64=15$. All sequences are $6^4=1296$. The probability is $\frac{15}{1296}=\frac5{432}$.`
+      solution: String.raw`Any four different numbers have exactly one increasing order. So good sequences belong to sets: $\binom64=15$. All sequences are $6^4=1{,}296$. The probability is $\frac{15}{1{,}296}=\frac5{432}$.`
     },
     "a-15": {
       kind: "practice", slug: "2015-umd-hsmc-part-i-13", answer: "A", prompt: "Enter the letter of your choice.",
@@ -390,13 +390,13 @@ If we place the rooks one after another, we get $36\cdot25\cdot16=14\,400$. This
     "ex-duke": {
       kind: "example", slug: "2018-duke-math-meet-individual-3",
       title: "The same circle, two ways",
-      solution: String.raw`__Subtract.__ An outcome is a set of three students: $\binom{20}3=1140$. Three students side by side: $20$ sets. Exactly two of them side by side: $20$ pairs, and the third one is not one of these two and not next to them, so $16$ choices. That is $320$ sets. So $1140-340=800$ sets are good, and the probability is $\frac{800}{1140}=\frac{40}{57}$.
+      solution: String.raw`__Subtract.__ An outcome is a set of three students: $\binom{20}3=1{,}140$. Three students side by side: $20$ sets. Exactly two of them side by side: $20$ pairs, and the third one is not one of these two and not next to them, so $16$ choices. That is $320$ sets. So $1{,}140-340=800$ sets are good, and the probability is $\frac{800}{1{,}140}=\frac{40}{57}$.
 
 {{fig:ring}}
 
 __Directly.__ We ask what happens after the first student is chosen (see {{ref:fig:ring}}). The other $19$ seats form a row, and all $\binom{19}2=171$ pairs are equally likely. The two seats at the ends are forbidden. In the $17$ seats between them we need two that are not neighbors: $\binom{16}2=120$. So $\frac{120}{171}=\frac{40}{57}$.
 
-The two ways use different universes, $1140$ sets and $171$ pairs. Each of them is right, because we stayed in one universe for the total and for the good outcomes.`
+The two ways use different universes, $1{,}140$ sets and $171$ pairs. Each of them is right, because we stayed in one universe for the total and for the good outcomes.`
     },
     "ex-gap": {
       kind: "example", slug: "2002-hmmt-february-advanced-topics-5",
@@ -436,15 +436,15 @@ The two ways use different universes, $1140$ sets and $171$ pairs. Each of them 
     },
     "b-18": {
       kind: "practice", slug: "2018-pumac-division-b-combinatorics-1", answer: "109", prompt: "Enter a number.",
-      solution: String.raw`A product is prime only if one factor is the prime number and the others are $1$. So one die shows $2$, $3$ or $5$, and the other three show $1$: $4\cdot3=12$ outcomes. $\frac{12}{1296}=\frac1{108}$, and $a+b=109$.`
+      solution: String.raw`A product is prime only if one factor is the prime number and the others are $1$. So one die shows $2$, $3$ or $5$, and the other three show $1$: $4\cdot3=12$ outcomes. $\frac{12}{1{,}296}=\frac1{108}$, and $a+b=109$.`
     },
     "b-12": {
       kind: "practice", slug: "2012-hmmt-november-general-4", answer: "7/72", prompt: "Enter a fraction.",
-      solution: String.raw`Exactly three equal: $6$ values, $4$ places for the other die, $5$ values for it, so $120$. All four equal: $6$. Together $\frac{126}{1296}=\frac7{72}$.`
+      solution: String.raw`Exactly three equal: $6$ values, $4$ places for the other die, $5$ values for it, so $120$. All four equal: $6$. Together $\frac{126}{1{,}296}=\frac7{72}$.`
     },
     "b-16": {
       kind: "practice", slug: "2016-mbmt-upper-counting-6", answer: "467/512", prompt: "Enter a fraction.",
-      solution: String.raw`The opposite is that no type occurs three times. With $6$ pies and three types, each type must then occur exactly twice. That happens in $\frac{6!}{2!\,2!\,2!}=90$ orders, each with $\frac1{2^2}\cdot\frac1{4^2}\cdot\frac1{4^2}=\frac1{1024}$. So $1-\frac{90}{1024}=\frac{467}{512}$.`
+      solution: String.raw`The opposite is that no type occurs three times. With $6$ pies and three types, each type must then occur exactly twice. That happens in $\frac{6!}{2!\,2!\,2!}=90$ orders, each with $\frac1{2^2}\cdot\frac1{4^2}\cdot\frac1{4^2}=\frac1{1{,}024}$. So $1-\frac{90}{1{,}024}=\frac{467}{512}$.`
     },
     "b-18b": {
       kind: "practice", slug: "2018-mbmt-upper-counting-5", answer: "10/27", prompt: "Enter a fraction.",
@@ -502,7 +502,7 @@ For one family there are $\binom83=56$ sets of seats, and $8$ of them are blocks
       title: "Counting and going step by step",
       solution: String.raw`The question is whether the three tallest athletes get three different colors.
 
-__Counting.__ An outcome is a word with the letters B, R, G, three of each, one letter for each athlete: $\frac{9!}{3!\,3!\,3!}=1680$ words. For a good word the three tallest get different colors in $3!$ ways, and the others get two of each color: $\frac{6!}{2!\,2!\,2!}=90$. So $\frac{6\cdot90}{1680}=\frac9{28}$.
+__Counting.__ An outcome is a word with the letters B, R, G, three of each, one letter for each athlete: $\frac{9!}{3!\,3!\,3!}=1{,}680$ words. For a good word the three tallest get different colors in $3!$ ways, and the others get two of each color: $\frac{6!}{2!\,2!\,2!}=90$. So $\frac{6\cdot90}{1{,}680}=\frac9{28}$.
 
 __Step by step.__ Let the three tallest draw first. The order of drawing does not change the chances. The first one gets any band. The second one gets another color with $\frac68$, and the third one the last color with $\frac37$. So $\frac68\cdot\frac37=\frac9{28}$, choice (C).`
     },
@@ -555,7 +555,7 @@ The four events are not independent, because the couples compete for the same ch
     },
     "d-13": {
       kind: "practice", slug: "2013-hmmt-november-general-4", answer: "73/1225", prompt: "Enter a fraction.",
-      solution: String.raw`There are $\binom{50}2=1225$ pairs of cards. The labels $1$ to $12$ give $\binom42=6$ pairs each, and the label $13$ gives one. So $\frac{73}{1225}$.`
+      solution: String.raw`There are $\binom{50}2=1{,}225$ pairs of cards. The labels $1$ to $12$ give $\binom42=6$ pairs each, and the label $13$ gives one. So $\frac{73}{1{,}225}$.`
     },
     "d-13b": {
       kind: "practice", slug: "2013-hmmt-february-combinatorics-1", answer: "15/52", prompt: "Enter a fraction.",
@@ -581,7 +581,7 @@ The sum is $\frac{14}{32}=\frac7{16}$, and $a+b=23$.`
     },
     "d-16": {
       kind: "practice", slug: "2016-mbmt-upper-counting-7", answer: "1/1820", prompt: "Enter a fraction.",
-      solution: String.raw`Only the $16$ aces and face cards matter. The first four of them must be the aces. All sets of four places among $16$ are equally likely: $\frac1{\binom{16}4}=\frac1{1820}$.`
+      solution: String.raw`Only the $16$ aces and face cards matter. The first four of them must be the aces. All sets of four places among $16$ are equally likely: $\frac1{\binom{16}4}=\frac1{1{,}820}$.`
     },
     "d-13u": {
       kind: "practice", slug: "2013-utah-state-math-contest-senior-29", answer: "E", prompt: "Enter the letter of your choice.",
@@ -693,7 +693,7 @@ The sum is $25$. All $4^3=64$ outcomes are equally likely, so $\frac{25}{64}$.`
     "f-ace": {
       kind: "practice", answer: "1/33", prompt: "Enter a fraction.",
       problem: String.raw`Two cards are drawn from a deck of $52$ cards. We learn that at least one of them is an ace. What is the probability that both are aces?`,
-      solution: String.raw`An outcome is a set of two cards. There are $\binom{52}2=1326$ sets, and $\binom{48}2=1128$ of them contain no ace. So $198$ sets remain, and $\binom42=6$ of them have two aces: $\frac6{198}=\frac1{33}$.
+      solution: String.raw`An outcome is a set of two cards. There are $\binom{52}2=1{,}326$ sets, and $\binom{48}2=1{,}128$ of them contain no ace. So $198$ sets remain, and $\binom42=6$ of them have two aces: $\frac6{198}=\frac1{33}$.
 
 The answer $\frac3{51}=\frac1{17}$ belongs to another question. There we would know that the __first__ card is an ace.`
     },
@@ -744,7 +744,7 @@ Each row and each column must contain $0$ or $2$ even numbers, because it has th
     },
     "g-17": {
       kind: "practice", slug: "2017-hmmt-february-combinatorics-1", answer: "11/200", prompt: "Enter a fraction.",
-      solution: String.raw`For the sum $s$ from $0$ to $9$ there are $s+1$ pairs, and then the third roll is fixed. So $1+2+\dots+10=55$ of $1000$ outcomes: $\frac{11}{200}$.`
+      solution: String.raw`For the sum $s$ from $0$ to $9$ there are $s+1$ pairs, and then the third roll is fixed. So $1+2+\dots+10=55$ of $1{,}000$ outcomes: $\frac{11}{200}$.`
     },
     "g-25": {
       kind: "practice", slug: "2025-amc-10a-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -769,7 +769,7 @@ Each row and each column must contain $0$ or $2$ even numbers, because it has th
       hints: [String.raw`Not every square has sides parallel to the grid. In which larger square does it lie?`],
       solution: String.raw`Every square lies in a smallest upright square with $k$ steps on each side, where $k=1,\dots,5$ ({{ref:fig:g-15}}). There are $(6-k)^2$ such upright squares. In each of them there are $k$ squares: we choose a corner on the lower side, at $0,1,\dots,k-1$ steps from the left. So there are
 $$25\cdot1+16\cdot2+9\cdot3+4\cdot4+1\cdot5=105$$
-squares, and $\binom{36}4=58\,905$ sets. The probability is $\frac1{561}$.
+squares, and $\binom{36}4=58{,}905$ sets. The probability is $\frac1{561}$.
 
 {{fig:g-15}}`
     },
@@ -826,7 +826,7 @@ Together $48+98-36=110$, and $\frac{110}{126}=\frac{55}{63}$. So $m+n=118$.
     },
     "g-18": {
       kind: "practice", slug: "2018-bmt-discrete-math-7", answer: "5/11", prompt: "Enter a fraction.",
-      solution: String.raw`Two segments can share a vertex, or they cross inside ({{ref:fig:g-18}}). There are $\binom{21}2=210$ segments and $\binom{210}2=21\,945$ pairs. A common vertex can be chosen in $21$ ways, and then two of the $20$ segments there: $21\cdot190=3990$. Every set of four vertices gives exactly one crossing pair: $\binom{21}4=5985$. The sum is $9975$, and $\frac{9975}{21\,945}=\frac5{11}$.
+      solution: String.raw`Two segments can share a vertex, or they cross inside ({{ref:fig:g-18}}). There are $\binom{21}2=210$ segments and $\binom{210}2=21{,}945$ pairs. A common vertex can be chosen in $21$ ways, and then two of the $20$ segments there: $21\cdot190=3{,}990$. Every set of four vertices gives exactly one crossing pair: $\binom{21}4=5{,}985$. The sum is $9{,}975$, and $\frac{9{,}975}{21{,}945}=\frac5{11}$.
 
 {{fig:g-18}}`
     },
@@ -896,12 +896,12 @@ With another way of choosing we would get another answer. If somebody starts at 
     "ch-98": {
       kind: "practice", slug: "1998-aime-4", answer: "17", prompt: "Enter a number.",
       hints: [String.raw`How many odd tiles must each player have? There are five of them.`],
-      solution: String.raw`Each player needs $1$ or $3$ odd tiles. There are $5$ odd tiles, so the numbers are $3,1,1$. An outcome is a division of the tiles among the players: $\binom93\binom63=1680$. For a good one we choose the player with three odd tiles, $3$ ways, and these tiles, $\binom53=10$ ways. The other two odd tiles go to the two other players in $2$ ways, and the four even tiles in $\binom42=6$ ways. So $\frac{3\cdot10\cdot2\cdot6}{1680}=\frac{360}{1680}=\frac3{14}$, and $m+n=17$.`
+      solution: String.raw`Each player needs $1$ or $3$ odd tiles. There are $5$ odd tiles, so the numbers are $3,1,1$. An outcome is a division of the tiles among the players: $\binom93\binom63=1{,}680$. For a good one we choose the player with three odd tiles, $3$ ways, and these tiles, $\binom53=10$ ways. The other two odd tiles go to the two other players in $2$ ways, and the four even tiles in $\binom42=6$ ways. So $\frac{3\cdot10\cdot2\cdot6}{1{,}680}=\frac{360}{1{,}680}=\frac3{14}$, and $m+n=17$.`
     },
     "ch-24": {
       kind: "practice", slug: "2024-amc-12a-16", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`If all twelve tokens are different, how many black tokens does each player need?`],
-      solution: String.raw`We treat all tokens as different. Then there are $\frac{12!}{4!\,4!\,4!}=34\,650$ equally likely divisions. In a good one the three colors go to the players in $3!$ ways. The player with the red tokens gets $1$ black one, the one with the white tokens $2$, and the one with the blue token $3$: $\frac{6!}{1!\,2!\,3!}=60$ ways. So $\frac{360}{34\,650}=\frac4{385}$, and $m+n=389$, choice (C).`
+      solution: String.raw`We treat all tokens as different. Then there are $\frac{12!}{4!\,4!\,4!}=34{,}650$ equally likely divisions. In a good one the three colors go to the players in $3!$ ways. The player with the red tokens gets $1$ black one, the one with the white tokens $2$, and the one with the blue token $3$: $\frac{6!}{1!\,2!\,3!}=60$ ways. So $\frac{360}{34{,}650}=\frac4{385}$, and $m+n=389$, choice (C).`
     },
     "ch-24m": {
       kind: "practice", slug: "2024-mbmt-upper-counting-6", answer: "7410", prompt: "Enter a number.",
@@ -930,7 +930,7 @@ If all three are equal, it is true: $15$ choices. If exactly two are equal, say 
 
 If all three are different, the common union $U$ has $3$ or $4$ elements. If it has four, $a$ and $b$ are disjoint, and $c$ must fill up both of them to $U$. Then $c=b$, a contradiction. If $U$ has three elements, $a,b,c$ are its three pairs. That is always right: $\binom63\cdot3!=120$ choices.
 
-So $\frac{15+120}{15^3}=\frac{135}{3375}=\frac1{25}$.`
+So $\frac{15+120}{15^3}=\frac{135}{3{,}375}=\frac1{25}$.`
     },
     "ch-23": {
       kind: "practice", slug: "2023-hmmt-november-general-9", answer: "3/10", prompt: "Enter a fraction.",
@@ -1021,7 +1021,7 @@ Now we count the chains with an even length.
 - Four members: $26\le k\le75$. That is $50$ numbers without $17$ multiples of $3$: $33$ chains with $3$ choices.
 - Six members: $3\le k\le8$, so $k=4,5,7,8$: $4$ chains with $4$ choices.
 
-So $n=2^{302}\cdot3^{33}\cdot4^4=2^{310}\cdot3^{33}$, and $N=4+9+310^2+33^2=97\,202$. The last three digits are $202$, choice (A).`
+So $n=2^{302}\cdot3^{33}\cdot4^4=2^{310}\cdot3^{33}$, and $N=4+9+310^2+33^2=97{,}202$. The last three digits are $202$, choice (A).`
     },
     "ch-25p": {
       kind: "practice", slug: "2025-pumac-division-a-combinatorics-6", answer: "337/675", prompt: "Enter a fraction.",
@@ -1045,7 +1045,7 @@ At least two moons are full at $S-2g=11$ moments. At least one is full at $I+E+G
 
 Let $x=\gcd(I,E)$, $y=\gcd(E,G)$ and $z=\gcd(G,I)$. No two of them have a common divisor, because it would divide all three numbers. Three numbers with an odd sum are all odd, or exactly two of them are even. The second case is impossible here. The odd ones with the sum $13$ are $1,1,11$ and $1,3,9$ and $1,5,7$ and $3,3,7$ and $3,5,5$. Without a common divisor only $1,1,11$ and $1,5,7$ remain.
 
-For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the third one is, too, and $g$ would be $11$. That is wrong. For $1,5,7$ one number is a multiple of $5$, one of $7$ and one of $35$. The last one is $35$, because $70$ is too large. The others have the sum $31=5p+7r$, so $p=2$ and $r=3$. The numbers are $10$, $21$ and $35$, and their common divisors are $1$, $5$, $7$. The product is $7350$.`
+For $1,1,11$ two of the numbers are multiples of $11$. The sum is $66$, so the third one is, too, and $g$ would be $11$. That is wrong. For $1,5,7$ one number is a multiple of $5$, one of $7$ and one of $35$. The last one is $35$, because $70$ is too large. The others have the sum $31=5p+7r$, so $p=2$ and $r=3$. The numbers are $10$, $21$ and $35$, and their common divisors are $1$, $5$, $7$. The product is $7{,}350$.`
     }
   },
   review: { title: "Review Problems", items: ["r-11", "r-05", "r-07", "r-04", "r-o1", "r-o2", "r-o3", "r-o4", "r-o5", "r-claim"] },

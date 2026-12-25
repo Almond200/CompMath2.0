@@ -254,9 +254,9 @@ Chapter N2.4 counts the units, $\varphi(m)$, and names the number of primitive r
   items: {
     "open-wil": {
       kind: "checkpoint",
-      q: String.raw`Find the remainder when $10!=3628800$ is divided by $11$.`,
+      q: String.raw`Find the remainder when $10!=3{,}628{,}800$ is divided by $11$.`,
       answer: "10",
-      solution: String.raw`$3628800=329890\cdot11+10$. So $10!\equiv10\equiv-1\pmod{11}$.`
+      solution: String.raw`$3{,}628{,}800=329{,}890\cdot11+10$. So $10!\equiv10\equiv-1\pmod{11}$.`
     },
     "c-wil12": {
       kind: "checkpoint",
@@ -363,7 +363,7 @@ So the four smallest prime divisors are $5,13,31,479$, with sum $528$. Writing $
       problem: String.raw`Find the smallest positive primitive root modulo $23$.`,
       solution: String.raw`Here $p-1=22=2\cdot11$, so by {{ref:thm-prtest}} a candidate $g$ needs $g^{11}\not\equiv1$ and $g^2\not\equiv1$. The second only fails for $g\equiv\pm1$.
 
-__$g=2$__: $2^{11}=2048=89\cdot23+1$. So $2^{11}\equiv1$, and $2$ is not a primitive root (its order is $11$).
+__$g=2$__: $2^{11}=2{,}048=89\cdot23+1$. So $2^{11}\equiv1$, and $2$ is not a primitive root (its order is $11$).
 
 __$g=3$__: $3^3=27\equiv4$, $3^9\equiv64\equiv-5$, $3^{11}\equiv-5\cdot9=-45\equiv1$. Not a primitive root.
 
@@ -396,7 +396,7 @@ Two tests per candidate replaced listing up to $21$ powers. Since $5^{11}\equiv-
       kind: "practice",
       problem: String.raw`Find the smallest positive primitive root modulo $41$.`,
       answer: "6",
-      solution: String.raw`$40=2^3\cdot5$, so test $g^{20}$ and $g^8$. $2^{10}=1024\equiv-1$, so $2^{20}\equiv1$: not $2$, nor $4=2^2$. $3^4=81\equiv-1$, so $3^8\equiv1$: not $3$. For $5$: $5^4=625\equiv10$, $5^8\equiv100\equiv18$, $5^{16}\equiv324\equiv-4$, $5^{20}\equiv-4\cdot10=-40\equiv1$: not $5$. For $6$: $6^2\equiv-5$, $6^4\equiv25$, $6^8\equiv625\equiv10\not\equiv1$, $6^{16}\equiv100\equiv18$, $6^{20}\equiv18\cdot25=450\equiv-1\not\equiv1$. So $6$ is the smallest primitive root.`
+      solution: String.raw`$40=2^3\cdot5$, so test $g^{20}$ and $g^8$. $2^{10}=1{,}024\equiv-1$, so $2^{20}\equiv1$: not $2$, nor $4=2^2$. $3^4=81\equiv-1$, so $3^8\equiv1$: not $3$. For $5$: $5^4=625\equiv10$, $5^8\equiv100\equiv18$, $5^{16}\equiv324\equiv-4$, $5^{20}\equiv-4\cdot10=-40\equiv1$: not $5$. For $6$: $6^2\equiv-5$, $6^4\equiv25$, $6^8\equiv625\equiv10\not\equiv1$, $6^{16}\equiv100\equiv18$, $6^{20}\equiv18\cdot25=450\equiv-1\not\equiv1$. So $6$ is the smallest primitive root.`
     },
     "ex-x3": {
       kind: "example",
@@ -451,13 +451,13 @@ Knowing there are exactly three cube roots of $1$ meant the search could stop at
     "ex-smt19": {
       kind: "example", slug: "2019-smt-discrete-7",
       title: "Wilson modulo one part, the CRT for the rest",
-      solution: String.raw`$S=\frac{100\cdot101}2=5050=2\cdot5^2\cdot101$, and $N=\frac{100!}{4!}=5\cdot6\cdots100$ is an integer. Split the modulus.
+      solution: String.raw`$S=\frac{100\cdot101}2=5{,}050=2\cdot5^2\cdot101$, and $N=\frac{100!}{4!}=5\cdot6\cdots100$ is an integer. Split the modulus.
 
 __Modulo $2$ and $25$__: $N$ contains the factors $6$ and $5\cdot10$, so $N\equiv0\pmod{50}$.
 
-__Modulo $101$__: Wilson gives $100!\equiv-1$, so $N\equiv-\left(4!\right)^{-1}=-24^{-1}$. Since $24\cdot80=1920=19\cdot101+1$, $24^{-1}\equiv80$ and $N\equiv-80\equiv21$.
+__Modulo $101$__: Wilson gives $100!\equiv-1$, so $N\equiv-\left(4!\right)^{-1}=-24^{-1}$. Since $24\cdot80=1{,}920=19\cdot101+1$, $24^{-1}\equiv80$ and $N\equiv-80\equiv21$.
 
-__Combine__: $N\equiv0\pmod{50}$ and $N\equiv21\pmod{101}$. Write $N=50t$; then $50t\equiv21\pmod{101}$. Here $50\equiv-51$, and $2\cdot50=100\equiv-1$, so $50^{-1}\equiv-2$ and $t\equiv-42\equiv59$. So $N\equiv50\cdot59=2950\pmod{5050}$.
+__Combine__: $N\equiv0\pmod{50}$ and $N\equiv21\pmod{101}$. Write $N=50t$; then $50t\equiv21\pmod{101}$. Here $50\equiv-51$, and $2\cdot50=100\equiv-1$, so $50^{-1}\equiv-2$ and $t\equiv-42\equiv59$. So $N\equiv50\cdot59=2{,}950\pmod{5{,}050}$.
 
 The factorial was large compared with the small prime powers, which it swallows, and Wilson handled the one large prime.`
     },
@@ -469,9 +469,9 @@ The factorial was large compared with the small prime powers, which it swallows,
     },
     "p-prod1000": {
       kind: "practice",
-      problem: String.raw`Find the remainder when the product of all odd integers from $1$ to $999$ that are not multiples of $5$ is divided by $1000$.`,
+      problem: String.raw`Find the remainder when the product of all odd integers from $1$ to $999$ that are not multiples of $5$ is divided by $1{,}000$.`,
       answer: "1",
-      solution: String.raw`These are the units modulo $1000=8\cdot125$. The congruence $x^2\equiv1$ has $4$ solutions modulo $8$ and $2$ modulo $125$, so $8$ modulo $1000$. Since $8>2$, the product is $\equiv1$ by {{ref:thm-unitprod}}.`
+      solution: String.raw`These are the units modulo $1{,}000=8\cdot125$. The congruence $x^2\equiv1$ has $4$ solutions modulo $8$ and $2$ modulo $125$, so $8$ modulo $1{,}000$. Since $8>2$, the product is $\equiv1$ by {{ref:thm-unitprod}}.`
     },
     "r-wil97": {
       kind: "practice",
@@ -507,7 +507,7 @@ There are $22$ primes from $7$ to $97$. Total: $22+2+3=27$.`
       kind: "practice",
       problem: String.raw`Find the order of $2$ modulo $97$.`,
       answer: "48",
-      solution: String.raw`$2^7=128\equiv31$, $2^8\equiv62$, $2^{16}\equiv62^2=3844\equiv61$, $2^{24}\equiv61\cdot62=3782\equiv-1$. So $2^{48}\equiv1$, the order divides $48$, and it does not divide $24$ ($2^{24}\equiv-1$) or $16$ ($2^{16}\equiv61$). Every proper divisor of $48$ divides $24$ or $16$, so the order is $48$.`
+      solution: String.raw`$2^7=128\equiv31$, $2^8\equiv62$, $2^{16}\equiv62^2=3{,}844\equiv61$, $2^{24}\equiv61\cdot62=3{,}782\equiv-1$. So $2^{48}\equiv1$, the order divides $48$, and it does not divide $24$ ($2^{24}\equiv-1$) or $16$ ($2^{16}\equiv61$). Every proper divisor of $48$ divides $24$ or $16$, so the order is $48$.`
     },
     "r-pr29": {
       kind: "practice",

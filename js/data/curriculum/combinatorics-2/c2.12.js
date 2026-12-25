@@ -603,8 +603,8 @@ A sequence in both is a block of zeros next to a block of ones: all zeros, all o
       answer: "23040", prompt: "Enter the number of seatings.",
       solution: String.raw`Read the condition as the official answer does: in each of the two fighting couples, the two partners may not sit side by side. Call the fighting couples $A$ and $B$, and use inclusion–exclusion on the events "the members of $A$ are adjacent" and "the members of $B$ are adjacent".
 
-If the members of $A$ are adjacent, glue them into one block, in $2$ orders, and arrange $7$ blocks: $2\cdot7!=10080$ seatings. The same for $B$. If both couples are adjacent: $2\cdot2\cdot6!=2880$. So the allowed seatings number
-$$\begin{aligned}8!-2\cdot10080+2880&=40320-20160+2880\\&=23040.\end{aligned}$$`
+If the members of $A$ are adjacent, glue them into one block, in $2$ orders, and arrange $7$ blocks: $2\cdot7!=10{,}080$ seatings. The same for $B$. If both couples are adjacent: $2\cdot2\cdot6!=2{,}880$. So the allowed seatings number
+$$\begin{aligned}8!-2\cdot10{,}080+2{,}880&=40{,}320-20{,}160+2{,}880\\&=23{,}040.\end{aligned}$$`
     },
     "p-cmimc17": {
       kind: "practice", slug: "2017-cmimc-combinatorics-4",
@@ -626,7 +626,7 @@ __Unordered.__ $P=Q$ means every topping is "both" or "neither", and at most one
       solution: String.raw`Terry's pair is two reds with probability $\frac{\binom{10}2}{\binom{20}2}=\frac{45}{190}$, two blues with the same probability, and one of each with probability $\frac{100}{190}$.
 
 Given two reds, Mary takes two reds from $8$ reds and $10$ blues with probability $\frac{\binom82}{\binom{18}2}=\frac{28}{153}$; given one of each, she takes one of each from $9$ and $9$ with probability $\frac{81}{153}$. So the probability is
-$$\begin{aligned}2\cdot\frac{45}{190}\cdot\frac{28}{153}+\frac{100}{190}\cdot\frac{81}{153}&=\frac{2520+8100}{29070}\\&=\frac{118}{323},\end{aligned}$$
+$$\begin{aligned}2\cdot\frac{45}{190}\cdot\frac{28}{153}+\frac{100}{190}\cdot\frac{81}{153}&=\frac{2{,}520+8{,}100}{29{,}070}\\&=\frac{118}{323},\end{aligned}$$
 and $m+n=441$.`
     },
     "p-hmmt14": {
@@ -641,14 +641,14 @@ and $m+n=441$.`
 
 If a set of $i$ rows is all heads, each column has $3-i$ free coins and already contains $i$ heads. For $i\ge1$ no column can be all tails, so the $2^{3(3-i)}$ fillings all avoid all-tails columns. For $i=0$, each column is free but must not be all tails: $7^3$ ways. So the grids with no all-head row and no all-tail column number
 $$\begin{aligned}&7^3-\binom31 2^6+\binom32 2^3-\binom33 2^0\\&\quad=343-192+24-1=174.\end{aligned}$$
-The probability is $\frac{174}{512}=\frac{87}{256}$, and $100a+b=8956$.`
+The probability is $\frac{174}{512}=\frac{87}{256}$, and $100a+b=8{,}956$.`
     },
     "p-penta": {
       kind: "practice", slug: "2021-fall-amc-10b-23",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Count the colorings of the $10$ segments with __no__ triangle of one color. At each vertex, the four segments must split $2$ and $2$: if three had the same color, say red, to $u,v,w$, then $uv$, $vw$, $uw$ would all be blue, or one of them red would complete a red triangle. So each color class is a graph on $5$ vertices in which every vertex has degree $2$ with no triangle, which means a single $5$-cycle (C2.11).
 
-The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle ({{ref:fig:penta-cycles}}). There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1024}=\frac{253}{256}$, (D).
+The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle ({{ref:fig:penta-cycles}}). There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1{,}024}=\frac{253}{256}$, (D).
 
 {{fig:penta-cycles}}`
     },
@@ -815,7 +815,7 @@ __Check by a second count.__ Split by $d_3$. If $d_3\le6$, both $d_2$ and $d_3$ 
       kind: "practice", slug: "2026-hmmt-february-combinatorics-4",
       answer: "63/256", prompt: "Enter the expected length.",
       solution: String.raw`During minute $m$ there are $m$ sticks, and the red stick is the one broken with probability $\frac1m$, in which case its length halves (the red endpoint stays on one half). Conditioning on the lengths so far, the expected red length after minute $m$ is the length before it times $\left(1-\frac1m\right)+\frac1m\cdot\frac12=\frac{2m-1}{2m}$. By the law of total expectation, after $5$ minutes
-$$E=\frac12\cdot\frac34\cdot\frac56\cdot\frac78\cdot\frac9{10}=\frac{945}{3840}=\frac{63}{256}.$$`
+$$E=\frac12\cdot\frac34\cdot\frac56\cdot\frac78\cdot\frac9{10}=\frac{945}{3{,}840}=\frac{63}{256}.$$`
     },
     "p-magnets": {
       kind: "practice", slug: "2024-smt-discrete-6",
@@ -888,7 +888,7 @@ Let $g(v)$ count the allowed sets inside the part of the tree below $v$ that con
 
 Only the relative order of $a,a$ and the four jokers $x,x,y,y$ matters. Among the $6$ equally likely orders of the jokers, $xxyy$ and $yyxx$ stop at the second joker and the other $4$ at the third. Independently, the positions of the two $a$'s among the six cards are equally likely, and both precede the $k$th joker with probability $\binom{k+1}2\big/\binom62$: $\frac3{15}$ for $k=2$ and $\frac6{15}$ for $k=3$. So
 $$p=\frac13\cdot\frac15+\frac23\cdot\frac25=\frac13,$$
-the expected number is $1+\frac73=\frac{10}3$, and $100m+n=1003$.`
+the expected number is $1+\frac73=\frac{10}3$, and $100m+n=1{,}003$.`
     },
     "r-elevator": {
       kind: "practice", slug: "2020-hmmt-november-theme-6",

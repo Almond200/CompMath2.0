@@ -85,7 +85,7 @@ With two groups of sizes $k$ and $n - k$ the formula is $\frac{n!}{k!\,(n - k)!}
 ## Useful observations
 - Any arrangement of objects that are not all distinct is this formula: list the multiset, take $n!$, and divide by a factorial for each repeated type.
 - Grid paths are the most common disguise, since a path across a $5 \times 3$ grid is a word of five R's and three U's, and there are $\frac{8!}{5!\,3!} = 56$ of them.
-- With a restriction the formula is not patched. The unrestricted objects are arranged first and the repeated ones placed into the gaps between them: for "no two I's adjacent" in MISSISSIPPI, arrange the other seven letters in $\frac{7!}{4!\,2!} = 105$ ways, then choose $4$ of the $8$ gaps for the I's, $\binom84 = 70$ ways, for $7350$ in all. With several restricted types, the most constrained goes first, or inclusion-exclusion handles the adjacency conditions.
+- With a restriction the formula is not patched. The unrestricted objects are arranged first and the repeated ones placed into the gaps between them: for "no two I's adjacent" in MISSISSIPPI, arrange the other seven letters in $\frac{7!}{4!\,2!} = 105$ ways, then choose $4$ of the $8$ gaps for the I's, $\binom84 = 70$ ways, for $7{,}350$ in all. With several restricted types, the most constrained goes first, or inclusion-exclusion handles the adjacency conditions.
 - Identical-looking steps or objects are the letters of a word, which turns many problems into this one formula.
 
 ## Applications
@@ -634,7 +634,7 @@ The two-question checklist comes first. The AMC and AIME sample every cell of th
 
 "pie": String.raw`
 ## When to use
-"How many integers up to $1000$ are divisible by none of $2$, $3$ and $5$", "how many seatings leave nobody in their own seat", "how many functions are onto": counts of objects that avoid several properties, where each property and each overlap of properties is easy to count. It often follows complementary counting, which turns "at least one" into "none".
+"How many integers up to $1{,}000$ are divisible by none of $2$, $3$ and $5$", "how many seatings leave nobody in their own seat", "how many functions are onto": counts of objects that avoid several properties, where each property and each overlap of properties is easy to count. It often follows complementary counting, which turns "at least one" into "none".
 
 If the properties can never hold together, plain addition is enough, and if the overlaps are hard to count, casework on how many properties hold may be shorter.
 
@@ -2605,7 +2605,7 @@ Advanced olympiad and Putnam counting, where EGFs handle counts that ordinary ge
 3. Choose distinct gaps for the restricted items, $\binom{n + 1}{k}$ ways in a row.
 4. Multiply by $k!$ if the restricted items are distinct.
 
-Four boys and three girls stand in a row with no two girls adjacent. The boys stand in $4! = 24$ orders and leave $5$ gaps; choosing $3$ of them takes $\binom53 = 10$ ways, and the girls stand in $3! = 6$ orders. Total $24 \cdot 10 \cdot 6 = 1440$.
+Four boys and three girls stand in a row with no two girls adjacent. The boys stand in $4! = 24$ orders and leave $5$ gaps; choosing $3$ of them takes $\binom53 = 10$ ways, and the girls stand in $3! = 6$ orders. Total $24 \cdot 10 \cdot 6 = 1{,}440$.
 
 ## Why it works
 Once the unrestricted items are in place, two restricted items are adjacent exactly when they share a gap, so the arrangements with no two adjacent are exactly those that put the restricted items in distinct gaps. Each choice of distinct gaps, together with an order of the items, gives one arrangement, and each arrangement comes from one such choice. With identical items it says that $k$ non-consecutive numbers can be chosen from $1$ to $n$ in $\binom{n - k + 1}{k}$ ways, since the other $n - k$ numbers leave $n - k + 1$ gaps. The figure shows the example's gaps.
@@ -3768,7 +3768,7 @@ A token moves along the edges of a figure, a polyhedron's vertices, a ring of li
 5. Save work with symmetry: places that the figure's symmetries exchange always carry equal numbers, so track one number per class.
 6. If the totals grow by a constant factor from round to round, use the pattern only after checking why it continues.
 
-On the ten points of a triangular grid of side $3$, with every point allowed as a start, the first round gives each point its number of neighbors, $2$ at a corner, $4$ at an edge point and $6$ at the center. After five rounds the total is $9216$ walks.
+On the ten points of a triangular grid of side $3$, with every point allowed as a start, the first round gives each point its number of neighbors, $2$ at a corner, $4$ at an edge point and $6$ at the center. After five rounds the total is $9{,}216$ walks.
 
 ## Why it works
 Let $w_k(v)$ be the number of walks of exactly $k$ steps that start at an allowed place and end at $v$. A walk of $k + 1$ steps ending at $v$ is determined by its first $k$ steps, a walk ending at some neighbor $u$ of $v$, together with the last step from $u$ to $v$. Different neighbors give different walks, and every walk of $k + 1$ steps arises from exactly one walk of $k$ steps, so $w_{k+1}(v) = \sum_{u \sim v} w_k(u)$. At $k = 0$ the only walks are the empty ones, one at each allowed start, which is the starting table. By induction on $k$ the table after $n$ rounds counts the walks of length $n$ ending at each place, and the walks that end at an allowed finish are counted by adding those entries. A forbidden place, given $0$ in every table, never passes a walk on; a stopping place that is never updated from collects the walks that first reach it.

@@ -238,7 +238,7 @@ The units are $1,7,11,13,17,19,23,29$ and their partners $60-k$.
 
 __As fractions.__ The fractions $\frac k{60}$ with $0<k<60$ that are already in lowest terms are exactly the $16$ with $k$ a unit; by {{ref:thm-unitsum}} they add up to $\frac1{60}\cdot\frac{60\cdot16}2=8$. All the others reduce to a smaller denominator $d\mid60$, which is {{ref:thm-gauss}} again.
 
-__As an exponent.__ Euler gives $a^{16}\equiv1\pmod{60}$ for every unit. {{ref:thm-lcmexp}} improves this to $a^4\equiv1$, since $\operatorname{lcm}\big(\varphi(4),\varphi(3),\varphi(5)\big)=\operatorname{lcm}(2,2,4)=4$. So $7^{100}\equiv\left(7^4\right)^{25}\equiv1\pmod{60}$, and directly $7^2=49$, $7^4\equiv49^2=2401=40\cdot60+1$.
+__As an exponent.__ Euler gives $a^{16}\equiv1\pmod{60}$ for every unit. {{ref:thm-lcmexp}} improves this to $a^4\equiv1$, since $\operatorname{lcm}\big(\varphi(4),\varphi(3),\varphi(5)\big)=\operatorname{lcm}(2,2,4)=4$. So $7^{100}\equiv\left(7^4\right)^{25}\equiv1\pmod{60}$, and directly $7^2=49$, $7^4\equiv49^2=2{,}401=40\cdot60+1$.
 
 Two different numbers are in play and should not be confused. The count of units is $\varphi(60)=16$; the order of one unit is a divisor of $4$ here: $7$ has order $4$, $11$ has order $2$ ($121=2\cdot60+1$), and $1$ has order $1$. No unit modulo $60$ has order $16$.
 
@@ -286,7 +286,7 @@ Chapter N2.5 follows single prime exponents, $v_p$, through factorials and expre
       kind: "example", 
       title: "Counting odd divisor sums",
       problem: String.raw`For how many of the integers $n=1,2,\dots,1000$ is $\sigma(n)$ odd?`,
-      solution: String.raw`By {{ref:thm-sigmaodd}} count the squares and the doubled squares up to $1000$. There are $31$ squares, since $31^2=961$ and $32^2=1024$. A doubled square $2k^2\le1000$ needs $k^2\le500$, so $k\le22$.
+      solution: String.raw`By {{ref:thm-sigmaodd}} count the squares and the doubled squares up to $1{,}000$. There are $31$ squares, since $31^2=961$ and $32^2=1{,}024$. A doubled square $2k^2\le1{,}000$ needs $k^2\le500$, so $k\le22$.
 
 No number is of both kinds, since the exponent of $2$ is even in a square and odd in a doubled square. The count is $31+22=53$.`
     },
@@ -296,7 +296,7 @@ No number is of both kinds, since the exponent of $2$ is even in a square and od
       problem: String.raw`The proper divisors of $n$ are its positive divisors other than $n$ itself. For how many of the integers $n=1,2,\dots,1000$ is the sum of the proper divisors odd? (For $n=1$ the sum is $0$.)`,
       solution: String.raw`The sum is $\sigma(n)-n$, which is odd exactly when $\sigma(n)$ and $n$ have different parity.
 
-- $n$ even and $\sigma(n)$ odd: $n$ is an even square or twice a square. There are $15$ even squares up to $1000$ and $22$ doubled squares, together $37$.
+- $n$ even and $\sigma(n)$ odd: $n$ is an even square or twice a square. There are $15$ even squares up to $1{,}000$ and $22$ doubled squares, together $37$.
 - $n$ odd and $\sigma(n)$ even: $n$ is odd and not a square. There are $500$ odd numbers, and $16$ of them are squares, $1^2,3^2,\dots,31^2$. That leaves $484$.
 
 The total is $37+484=521$.`
@@ -314,7 +314,7 @@ of them are squares. We need $P-Q$ odd, so exactly one of $P$ and $Q$ is odd.
 - $Q$ is odd when each exponent leaves remainder $0$ or $1$ on division by $4$: $a\in\{0,1,4\}$, $14$ values of $b$, $c\in\{0,1,4,5\}$. That gives $3\cdot14\cdot4=168$ triples.
 - Both are odd when all exponents are multiples of $4$: $2\cdot7\cdot2=28$ triples.
 
-So $126+168-2\cdot28=238$ triples work. The exponent of $2$ is free, with $56$ values. The answer is $56\cdot238=13328$.`
+So $126+168-2\cdot28=238$ triples work. The exponent of $2$ is free, with $56$ values. The answer is $56\cdot238=13{,}328$.`
     },
     "open-36": {
       kind: "checkpoint",
@@ -351,9 +351,9 @@ The symmetry $k\leftrightarrow n-k$ will return in Section N2.4.4 as the sum of 
     },
     "p-phi1001": {
       kind: "practice",
-      problem: String.raw`How many positive integers less than $1001$ are coprime to $1001$?`,
+      problem: String.raw`How many positive integers less than $1{,}001$ are coprime to $1{,}001$?`,
       answer: "720",
-      solution: String.raw`$1001=7\cdot11\cdot13$, and $1001$ itself is not coprime to $1001$, so the count is $\varphi(1001)=6\cdot10\cdot12=720$.`
+      solution: String.raw`$1{,}001=7\cdot11\cdot13$, and $1{,}001$ itself is not coprime to $1{,}001$, so the count is $\varphi(1{,}001)=6\cdot10\cdot12=720$.`
     },
     "p-red72": {
       kind: "practice",
@@ -363,9 +363,9 @@ The symmetry $k\leftrightarrow n-k$ will return in Section N2.4.4 as the sum of 
     },
     "p-int1000": {
       kind: "practice",
-      problem: String.raw`How many integers from $1$ to $1000$ are coprime to $30$?`,
+      problem: String.raw`How many integers from $1$ to $1{,}000$ are coprime to $30$?`,
       answer: "266",
-      solution: String.raw`Each block of $30$ consecutive integers contains $\varphi(30)=8$. Now $1000=33\cdot30+10$: the $33$ full blocks give $264$, and among $991,\dots,1000$ (the same residues as $1,\dots,10$) the coprime ones are $\equiv1,7$. Total $266$.`
+      solution: String.raw`Each block of $30$ consecutive integers contains $\varphi(30)=8$. Now $1{,}000=33\cdot30+10$: the $33$ full blocks give $264$, and among $991,\dots,1000$ (the same residues as $1,\dots,10$) the coprime ones are $\equiv1,7$. Total $266$.`
     },
     "p-phipk": {
       kind: "practice",
@@ -443,9 +443,9 @@ So $186=3\cdot62$, giving $n=2\cdot61=122$, or $186=6\cdot31$ with different pri
       problem: String.raw`Find the remainder when $2^{1000}$ is divided by $63$.`,
       solution: String.raw`Euler's theorem gives a period $\varphi(63)=36$. {{ref:thm-lcmexp}} does better: $63=9\cdot7$, $\varphi(9)=\varphi(7)=6$, so every unit satisfies $a^6\equiv1\pmod{63}$.
 
-Indeed $2^6=64\equiv1$. Since $1000=6\cdot166+4$, $2^{1000}\equiv2^4=16$.
+Indeed $2^6=64\equiv1$. Since $1{,}000=6\cdot166+4$, $2^{1000}\equiv2^4=16$.
 
-With $36$ one would reduce $1000$ to $28$ and still have to compute $2^{28}$; the lcm brings the exponent down to $4$.`
+With $36$ one would reduce $1{,}000$ to $28$ and still have to compute $2^{28}$; the lcm brings the exponent down to $4$.`
     },
     "c-ord17": {
       kind: "checkpoint",
@@ -519,7 +519,7 @@ So $n=2^a$ or $n=2^a3^b$ with $a,b\ge1$, and these all work ($\frac n{\varphi(n)
     "p-bmmt22": {
       kind: "practice", slug: "2022-bmmt-individual-18",
       answer: "5940", prompt: "Enter the sum.",
-      solution: String.raw`$198=2\cdot3^2\cdot11$, $\varphi(198)=1\cdot6\cdot10=60$, so by {{ref:thm-unitsum}} the sum is $\frac{198\cdot60}2=5940$.`
+      solution: String.raw`$198=2\cdot3^2\cdot11$, $\varphi(198)=1\cdot6\cdot10=60$, so by {{ref:thm-unitsum}} the sum is $\frac{198\cdot60}2=5{,}940$.`
     },
     "p-mbmt26": {
       kind: "practice", slug: "2026-mbmt-upper-number-theory-8",
@@ -569,15 +569,15 @@ Each totient counts a row of fractions $\frac an$ in lowest terms, so this is th
     },
     "r-phi1000": {
       kind: "practice",
-      problem: String.raw`Compute $\varphi(1000)$.`,
+      problem: String.raw`Compute $\varphi(1{,}000)$.`,
       answer: "400",
-      solution: String.raw`$1000\cdot\frac12\cdot\frac45=400$.`
+      solution: String.raw`$1{,}000\cdot\frac12\cdot\frac45=400$.`
     },
     "r-sigma360": {
       kind: "practice",
       problem: String.raw`Compute the sum of the positive divisors of $360$.`,
       answer: "1170",
-      solution: String.raw`$360=2^3\cdot3^2\cdot5$, so $\sigma(360)=15\cdot13\cdot6=1170$.`
+      solution: String.raw`$360=2^3\cdot3^2\cdot5$, so $\sigma(360)=15\cdot13\cdot6=1{,}170$.`
     },
     "r-80": {
       kind: "practice",
@@ -611,7 +611,7 @@ The largest is $90$, with $\varphi(90)=1\cdot6\cdot4=24$.`
     },
     "r-half": {
       kind: "practice",
-      problem: String.raw`How many positive integers $n\le1000$ satisfy $\varphi(n)=\dfrac n2$?`,
+      problem: String.raw`How many positive integers $n\le1{,}000$ satisfy $\varphi(n)=\dfrac n2$?`,
       answer: "9",
       solution: String.raw`The condition is $\prod_{p\mid n}\frac p{p-1}=2$. If $n$ is odd, the product has an odd numerator and an even denominator, so it is not $2$. If $n$ is even, the factor for $2$ is already $2$ and each odd prime would multiply it by more than $1$. So $n=2^a$, $a\ge1$: $2,4,\dots,512$, which is $9$ values.`
     },
@@ -621,8 +621,8 @@ The largest is $90$, with $\varphi(90)=1\cdot6\cdot4=24$.`
       hints: [String.raw`Both $a$ and $b$ are products of one factor per prime of $d$. What does that make their sums over all divisors?`],
       solution: String.raw`$8!=2^7\cdot3^2\cdot5\cdot7$. For $d=\prod p^{e_p}$, $a=\prod p^{\lfloor e_p/2\rfloor}$ and $b=\prod p^{e_p\bmod2}$. As $d$ runs over the divisors, the exponents run independently, so each sum over $d$ is a product over primes:
 $$\begin{aligned}\sum a&=(1+1+2+2+4+4+8+8)\\&\qquad\cdot(1+1+3)(1+1)(1+1)\\&=30\cdot5\cdot2\cdot2=600,\end{aligned}$$
-$$\begin{aligned}\sum b&=(4\cdot1+4\cdot2)(1+3+1)(1+5)(1+7)\\&=12\cdot5\cdot6\cdot8=2880.\end{aligned}$$
-The total is $600+2880=3480$.`
+$$\begin{aligned}\sum b&=(4\cdot1+4\cdot2)(1+3+1)(1+5)(1+7)\\&=12\cdot5\cdot6\cdot8=2{,}880.\end{aligned}$$
+The total is $600+2{,}880=3{,}480$.`
     },
     "r-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-algebra-and-number-theory-5",
@@ -630,7 +630,7 @@ The total is $600+2880=3480$.`
       hints: [String.raw`Since $n$ is squarefree, each prime of $n$ goes into $x$, into $y$, or into neither. What does one prime contribute?`],
       solution: String.raw`$n$ is a product of distinct primes, and $xy\mid n$ means each prime $p\mid n$ divides $x$, or $y$, or neither (not both). The term $\varphi(x)y$ is a product of one factor per prime: $p-1$ if $p\mid x$, $p$ if $p\mid y$, $1$ otherwise. So
 $$S=\prod_{p\mid n}\big((p-1)+p+1\big)=\prod_{p\mid n}2p=2^{10}n,$$
-and $\frac Sn=1024$.`
+and $\frac Sn=1{,}024$.`
     },
     "r-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-25",
@@ -673,22 +673,22 @@ The total is $7+8+8=23$.`
       answer: "49140", prompt: "Enter the sum.",
       hints: [String.raw`How does the symmetry in $a$, $b$ and $c$ simplify the sum? Since $2310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
       solution: String.raw`By symmetry among $a,b,c$, the sum is $3\sum_{abc=2310}a$. Now $2310=2\cdot3\cdot5\cdot7\cdot11$, and a triple is a choice, for each prime, of which of $a,b,c$ it goes into. The value of $a$ is the product of the primes sent to $a$. So
-$$\sum a=\prod_{p}(p+1+1)=4\cdot5\cdot7\cdot9\cdot13=16380,$$
-each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$). The answer is $3\cdot16380=49140$.`
+$$\sum a=\prod_{p}(p+1+1)=4\cdot5\cdot7\cdot9\cdot13=16{,}380,$$
+each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$). The answer is $3\cdot16{,}380=49{,}140$.`
     },
     "ch-chmmc21": {
       kind: "practice", slug: "2021-chmmc-individual-12",
       answer: "2311", prompt: "Enter $N$.",
       hints: [String.raw`Which $n$ have $\varphi(n)$ small compared with $n$? How small can $\frac{\varphi(n)}n$ be when $n$ has $r$ distinct primes?`],
-      solution: String.raw`The condition is $\varphi(n)\ge484$. Since $\varphi(2310)=1\cdot2\cdot4\cdot6\cdot10=480$, $N>2310$. We show $\varphi(n)\ge484$ for all $n\ge2311$.
+      solution: String.raw`The condition is $\varphi(n)\ge484$. Since $\varphi(2{,}310)=1\cdot2\cdot4\cdot6\cdot10=480$, $N>2{,}310$. We show $\varphi(n)\ge484$ for all $n\ge2{,}311$.
 
 Let $n$ have $r$ distinct primes $p_1<\dots<p_r$. Since $p_i$ is at least the $i$-th prime, $\frac{\varphi(n)}n=\prod\left(1-\frac1{p_i}\right)$ is at least the same product over the first $r$ primes.
-- $r\le4$: $\varphi(n)\ge\frac12\cdot\frac23\cdot\frac45\cdot\frac67\,n=\frac8{35}n\ge\frac{8\cdot2311}{35}>528$.
-- $r=5$ and the primes are $2,3,5,7,11$: $n$ is a multiple of $2310$ above it, so $n\ge4620$ and $\varphi(n)=\frac{16}{77}n\ge960$.
-- $r=5$ otherwise: then $p_5\ge13$, so $\varphi(n)\ge\frac8{35}\cdot\frac{12}{13}\,n\ge\frac{96\cdot2311}{455}>487$.
-- $r\ge6$: $\varphi(n)\ge\prod(p_i-1)\ge1\cdot2\cdot4\cdot6\cdot10\cdot12=5760$.
+- $r\le4$: $\varphi(n)\ge\frac12\cdot\frac23\cdot\frac45\cdot\frac67\,n=\frac8{35}n\ge\frac{8\cdot2{,}311}{35}>528$.
+- $r=5$ and the primes are $2,3,5,7,11$: $n$ is a multiple of $2{,}310$ above it, so $n\ge4{,}620$ and $\varphi(n)=\frac{16}{77}n\ge960$.
+- $r=5$ otherwise: then $p_5\ge13$, so $\varphi(n)\ge\frac8{35}\cdot\frac{12}{13}\,n\ge\frac{96\cdot2{,}311}{455}>487$.
+- $r\ge6$: $\varphi(n)\ge\prod(p_i-1)\ge1\cdot2\cdot4\cdot6\cdot10\cdot12=5{,}760$.
 
-So $N=2311$.`
+So $N=2{,}311$.`
     },
     "ch-pumac16": {
       kind: "practice", slug: "2016-pumac-division-a-number-theory-7",
@@ -698,7 +698,7 @@ So $N=2311$.`
 
 For $r$ of order $d$, $r^s\equiv1$ exactly when $d\mid s$: $\frac{p-1}d$ values of $s$. By {{ref:thm-ordcount}} there are $\varphi(d)$ such $r$. So the count is
 $$\sum_{d\mid2016}\varphi(d)\cdot\frac{2016}d.$$
-As a function of $n$, $h(n)=\sum_{d\mid n}\varphi(d)\frac nd$ is multiplicative: for coprime $m,n$, write $d=d_1d_2$ as in the proof of {{ref:thm-multfn}}, and both factors split. For $q^e$ it is $\sum_{j=0}^e\varphi\left(q^j\right)q^{e-j}=q^e+e\left(q^e-q^{e-1}\right)$. With $2016=2^5\cdot3^2\cdot7$: $32+5\cdot16=112$, $9+2\cdot6=21$, $7+6=13$. The answer is $112\cdot21\cdot13=30576$.`
+As a function of $n$, $h(n)=\sum_{d\mid n}\varphi(d)\frac nd$ is multiplicative: for coprime $m,n$, write $d=d_1d_2$ as in the proof of {{ref:thm-multfn}}, and both factors split. For $q^e$ it is $\sum_{j=0}^e\varphi\left(q^j\right)q^{e-j}=q^e+e\left(q^e-q^{e-1}\right)$. With $2016=2^5\cdot3^2\cdot7$: $32+5\cdot16=112$, $9+2\cdot6=21$, $7+6=13$. The answer is $112\cdot21\cdot13=30{,}576$.`
     },
     "ch-chmmc12s": {
       kind: "practice", slug: "2012-chmmc-spring-individual-15",
@@ -706,7 +706,7 @@ As a function of $n$, $h(n)=\sum_{d\mid n}\varphi(d)\frac nd$ is multiplicative:
       hints: [String.raw`Is there a unit modulo $125$ whose powers give every unit? For a fixed $b$, how many units satisfy $a^b\equiv1$?`],
       solution: String.raw`$a$ must be a unit modulo $125$; among $1,\dots,125$ there are $\varphi(125)=100$, one per unit residue.
 
-__$2$ has order $100$.__ It divides $\varphi(125)=100$; $2^{10}=1024\equiv24$, $2^{20}\equiv576\equiv76$, $2^{40}\equiv76^2\equiv26$, $2^{50}\equiv26\cdot24=624\equiv-1$. So the order divides neither $50$ nor $20$, and it is $100$. Hence the units are $2^t$, $0\le t\le99$.
+__$2$ has order $100$.__ It divides $\varphi(125)=100$; $2^{10}=1{,}024\equiv24$, $2^{20}\equiv576\equiv76$, $2^{40}\equiv76^2\equiv26$, $2^{50}\equiv26\cdot24=624\equiv-1$. So the order divides neither $50$ nor $20$, and it is $100$. Hence the units are $2^t$, $0\le t\le99$.
 
 __Counting.__ For fixed $b$, $\left(2^t\right)^b\equiv1$ exactly when $100\mid tb$, that is, when $\frac{100}{\gcd(b,100)}\mid t$: $\gcd(b,100)$ values of $t$. So the answer is $\sum_{b=1}^{100}\gcd(b,100)$. Sorting $b$ by $g=\gcd(b,100)$ as in {{ref:thm-gauss}}, $g$ occurs $\varphi\left(\frac{100}g\right)$ times, so the sum is $\sum_{g\mid100}g\,\varphi\left(\frac{100}g\right)$. This splits over $4\cdot25$: $4+2\cdot2=8$ and $25+2\cdot20=65$ (a prime power $q^e$ gives $q^e$ from $g=q^e$ and $q^e-q^{e-1}$ from each of the $e$ smaller $g$), and $8\cdot65=520$.`
     }

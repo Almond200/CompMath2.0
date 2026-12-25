@@ -396,10 +396,10 @@ The four arms between the two points form a rectangle with sides of slopes $\pm1
     "ex-amc10": {
       kind: "example", slug: "2010-amc-12a-22",
       title: "A weighted median",
-      solution: String.raw`Write $|kx-1|=k\left|x-\frac1k\right|$. This is a weighted sum of distances, with the point $\frac1k$ carrying the weight $k$ ({{ref:thm-median}}, part 3). The total weight is $1+2+\dots+119=7140$. The slope at $x$ is the weight of the points $\frac1k$ below $x$ minus the weight of those above, so it changes sign where the weight of the points below $x$ reaches half the total, $3570$.
+      solution: String.raw`Write $|kx-1|=k\left|x-\frac1k\right|$. This is a weighted sum of distances, with the point $\frac1k$ carrying the weight $k$ ({{ref:thm-median}}, part 3). The total weight is $1+2+\dots+119=7{,}140$. The slope at $x$ is the weight of the points $\frac1k$ below $x$ minus the weight of those above, so it changes sign where the weight of the points below $x$ reaches half the total, $3{,}570$.
 
-The points below $x$ are those with large $k$. Now $1+2+\dots+84=\frac{84\cdot85}2=3570$, so $85+86+\dots+119=3570$ as well. For $\frac1{85}<x<\frac1{84}$ the points below $x$ are $\frac1{85},\dots,\frac1{119}$, of weight $3570$, and those above are $\frac11,\dots,\frac1{84}$, also of weight $3570$: the slope is $0$. Left of $\frac1{85}$ it is negative and right of $\frac1{84}$ positive, so the least value is taken on $\left[\frac1{85},\frac1{84}\right]$. At $x=\frac1{84}$,
-$$\begin{aligned}f\left(\tfrac1{84}\right)&=\sum_{k=1}^{84}\left(1-\frac k{84}\right)+\sum_{k=85}^{119}\left(\frac k{84}-1\right)\\&=\left(84-\frac{3570}{84}\right)+\left(\frac{3570}{84}-35\right)=49.\end{aligned}$$
+The points below $x$ are those with large $k$. Now $1+2+\dots+84=\frac{84\cdot85}2=3{,}570$, so $85+86+\dots+119=3{,}570$ as well. For $\frac1{85}<x<\frac1{84}$ the points below $x$ are $\frac1{85},\dots,\frac1{119}$, of weight $3{,}570$, and those above are $\frac11,\dots,\frac1{84}$, also of weight $3{,}570$: the slope is $0$. Left of $\frac1{85}$ it is negative and right of $\frac1{84}$ positive, so the least value is taken on $\left[\frac1{85},\frac1{84}\right]$. At $x=\frac1{84}$,
+$$\begin{aligned}f\left(\tfrac1{84}\right)&=\sum_{k=1}^{84}\left(1-\frac k{84}\right)+\sum_{k=85}^{119}\left(\frac k{84}-1\right)\\&=\left(84-\frac{3{,}570}{84}\right)+\left(\frac{3{,}570}{84}-35\right)=49.\end{aligned}$$
 The least value is $49$: choice (A).`
     },
     "p-hmmt18": {
@@ -560,15 +560,15 @@ So $n=2,6,7,8$, four solutions: choice (E).`
     "ex-amc18": {
       kind: "example", slug: "2018-amc-10b-25",
       title: "A parabola across the teeth",
-      solution: String.raw`The equation says $\{x\}=\frac{x^2}{10000}$. Since $\{x\}<1$, every solution has $x^2<10000$, so $|x|<100$, and only the teeth $[n,n+1)$ with $-100\le n\le99$ can contain solutions. Work tooth by tooth ({{ref:thm-stair}}): on $[n,n+1)$ the equation is $H(x)=0$, where
-$$H(x)=(x-n)-\frac{x^2}{10000}.$$
+      solution: String.raw`The equation says $\{x\}=\frac{x^2}{10{,}000}$. Since $\{x\}<1$, every solution has $x^2<10{,}000$, so $|x|<100$, and only the teeth $[n,n+1)$ with $-100\le n\le99$ can contain solutions. Work tooth by tooth ({{ref:thm-stair}}): on $[n,n+1)$ the equation is $H(x)=0$, where
+$$H(x)=(x-n)-\frac{x^2}{10{,}000}.$$
 For $u<v$ in $[n,n+1]$ with $|u|,|v|\le100$,
-$$H(v)-H(u)=(v-u)\left(1-\frac{u+v}{10000}\right)>0,$$
-so $H$ is increasing there and has at most one zero. At the left end, $H(n)=-\frac{n^2}{10000}\le0$; at the right end, $H(n+1)=1-\frac{(n+1)^2}{10000}$.
+$$H(v)-H(u)=(v-u)\left(1-\frac{u+v}{10{,}000}\right)>0,$$
+so $H$ is increasing there and has at most one zero. At the left end, $H(n)=-\frac{n^2}{10{,}000}\le0$; at the right end, $H(n+1)=1-\frac{(n+1)^2}{10{,}000}$.
 - If $|n+1|<100$, then $H(n+1)>0$, and $H$, a quadratic with no breaks, has exactly one zero in $[n,n+1)$ (Section A2.2.6).
 - Otherwise $H(n+1)\le0$, and $H<H(n+1)\le0$ on $[n,n+1)$: no zero.
 
-So each $n$ with $-100\le n\le98$ contributes exactly one solution: $199$ solutions, choice (C). The tooth $[99,100)$ gives none: there the parabola reaches height $1$ only at $x=100$, where the sawtooth has dropped back to $0$. {{ref:fig:sawtooth}} shows the same picture with $16$ in place of $10000$: seven solutions, for $n=-4,\dots,2$.`
+So each $n$ with $-100\le n\le98$ contributes exactly one solution: $199$ solutions, choice (C). The tooth $[99,100)$ gives none: there the parabola reaches height $1$ only at $x=100$, where the sawtooth has dropped back to $0$. {{ref:fig:sawtooth}} shows the same picture with $16$ in place of $10{,}000$: seven solutions, for $n=-4,\dots,2$.`
     },
     "ex-amc25": {
       kind: "example", slug: "2025-amc-10b-18",

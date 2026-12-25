@@ -124,7 +124,7 @@ __Proof.__ A Dyck path of semilength $n+1$ starts with $R$, at $(1,0)$, below th
 {{ref:fig:firstret}} shows the decomposition for a path of semilength $5$ that first returns at $(3,3)$. The recurrence gives
 
 | $n$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ |
-| $C_n$ | $1$ | $1$ | $2$ | $5$ | $14$ | $42$ | $132$ | $429$ | $1430$ |
+| $C_n$ | $1$ | $1$ | $2$ | $5$ | $14$ | $42$ | $132$ | $429$ | $1{,}430$ |
 
 ### Recognizing a Catalan family
 
@@ -361,7 +361,7 @@ Chapter C2.8 encodes these counts as generating functions: the cap of {{ref:thm-
       solution: String.raw`__Shift the lower bound.__ Give everyone one cookie first: with $y_i=x_i-1$, the problem is $y_1+\dots+y_5=13$ with $0\le y_i\le5$.
 
 __Inclusion–exclusion.__ By {{ref:thm-cap}} with $k=5$, $c=5$, $n=13$: a broken cap means $y_i\ge6$, and $j$ broken caps leave the total $13-6j$:
-$$\begin{aligned}&\binom{17}4-\binom51\binom{11}4+\binom52\binom54\\&\quad=2380-1650+50=780.\end{aligned}$$
+$$\begin{aligned}&\binom{17}4-\binom51\binom{11}4+\binom52\binom54\\&\quad=2{,}380-1{,}650+50=780.\end{aligned}$$
 Three broken caps would need $18>13$ cookies, so the sum stops at $j=2$. There are $780$ ways.`
     },
     "ex-hmmt14": {
@@ -415,7 +415,7 @@ Three broken caps would need $30>27$. The answer is $220$, (D).`
       answer: "3003", prompt: "Enter the number of ways.",
       solution: String.raw`Since at least $35$ pieces remain at the end, at least $35\ge i$ remain when person $i$ chooses, so each person's set is nonempty and person $i$ takes $t_i=i+5y_i$ with $y_i\ge0$. Conversely, any such takes with total at most $65$ are possible and leave at least $35$. The condition is
 $$t_1+\dots+t_5=15+5(y_1+\dots+y_5)\le65,$$
-that is $y_1+\dots+y_5\le10$. With a slack variable this is six nonnegative variables adding to $10$: $\binom{15}5=3003$.`
+that is $y_1+\dots+y_5\le10$. With a slack variable this is six nonnegative variables adding to $10$: $\binom{15}5=3{,}003$.`
     },
     "c-strict": {
       kind: "checkpoint",
@@ -439,9 +439,9 @@ that is $y_1+\dots+y_5\le10$. With a slack variable this is six nonnegative vari
       title: "A river below the diagonal",
       solution: String.raw`__The line.__ The frog may stand on $y=x-6$ but not cross it, so it must keep $y\ge x-6$ ({{ref:fig:ex-smt21}}). A path breaks this exactly when it touches $L:\ y=x-7$, since $y-x$ changes by $1$ at a time. The start $(0,0)$ and the end $(13,7)$ (where $7-13=-6$) are both strictly above $L$.
 
-__Reflect.__ The reflection of $(0,0)$ in $y=x-7$ is $(0-(-7),\,0+(-7))=(7,-7)$. By {{ref:thm-reflect}} the bad paths are all paths from $(7,-7)$ to $(13,7)$: $6$ steps $R$ and $14$ steps $U$, $\binom{20}6=38760$.
+__Reflect.__ The reflection of $(0,0)$ in $y=x-7$ is $(0-(-7),\,0+(-7))=(7,-7)$. By {{ref:thm-reflect}} the bad paths are all paths from $(7,-7)$ to $(13,7)$: $6$ steps $R$ and $14$ steps $U$, $\binom{20}6=38{,}760$.
 
-__Subtract.__ All paths number $\binom{20}{7}=77520$, so $N=77520-38760=38760$ and $N/120=323$.
+__Subtract.__ All paths number $\binom{20}{7}=77{,}520$, so $N=77{,}520-38{,}760=38{,}760$ and $N/120=323$.
 
 {{fig:ex-smt21}}`
     },
@@ -461,7 +461,7 @@ __A path.__ The boundary of a staircase, from the top-left corner of the board t
       kind: "practice",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(8,5)$ never go above the line $y=x$?`,
       answer: "572", prompt: "Enter the number of paths.",
-      solution: String.raw`A bad path touches $y=x+1$ ({{ref:fig:p-below}}). The start reflects to $(-1,1)$, and the paths from there to $(8,5)$ have $9$ steps $R$ and $4$ steps $U$. So the answer is $\binom{13}5-\binom{13}4=1287-715=572$.
+      solution: String.raw`A bad path touches $y=x+1$ ({{ref:fig:p-below}}). The start reflects to $(-1,1)$, and the paths from there to $(8,5)$ have $9$ steps $R$ and $4$ steps $U$. So the answer is $\binom{13}5-\binom{13}4=1{,}287-715=572$.
 
 {{fig:p-below}}`
     },
@@ -534,7 +534,7 @@ __No stops.__ A path with no level move is a Dyck path of semilength $4$: $C_4=1
       kind: "checkpoint",
       q: String.raw`How many different words can be made from all the letters of MISSISSIPPI?`,
       answer: "34650",
-      solution: String.raw`Eleven letters: one $M$, four $I$, four $S$, two $P$. By {{ref:thm-multi}}, $\frac{11!}{1!\,4!\,4!\,2!}=34650$.`
+      solution: String.raw`Eleven letters: one $M$, four $I$, four $S$, two $P$. By {{ref:thm-multi}}, $\frac{11!}{1!\,4!\,4!\,2!}=34{,}650$.`
     },
     "c-pairs": {
       kind: "checkpoint",
@@ -557,13 +557,13 @@ __Count.__ By {{ref:thm-multi}}, $\frac{8!}{3!\,3!\,2!}=560$.`
       solution: String.raw`__Which terms survive.__ By {{ref:thm-multi}}, $(x+y+z)^{2006}$ has a positive coefficient on every $x^ay^bz^c$ with $a+b+c=2006$. In $(x-y-z)^{2006}$ the same term has the same coefficient times $(-1)^{b+c}$. So the terms with $b+c$ odd cancel and those with $b+c$ even double. The answer is the number of exponent triples with $a+b+c=2006$ and $b+c$ even, that is, $a$ even.
 
 __Count.__ For $a=2006-2j$, with $0\le j\le1003$, the pairs $(b,c)$ with $b+c=2j$ number $2j+1$. So the count is
-$$\sum_{j=0}^{1003}(2j+1)=1004^2=1008016,$$
+$$\sum_{j=0}^{1003}(2j+1)=1004^2=1{,}008{,}016,$$
 (D).`
     },
     "p-amc19b": {
       kind: "practice", slug: "2019-amc-10a-17",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Case on the cube left out. Leaving out a red: $\frac{8!}{1!\,3!\,4!}=280$. A blue: $\frac{8!}{2!\,2!\,4!}=420$. A green: $\frac{8!}{2!\,3!\,3!}=560$. Total $1260$, (D). Faster: adding the left-out cube on top as a ninth cube is a bijection to all towers of all $9$ cubes, $\frac{9!}{2!\,3!\,4!}=1260$.`
+      solution: String.raw`Case on the cube left out. Leaving out a red: $\frac{8!}{1!\,3!\,4!}=280$. A blue: $\frac{8!}{2!\,2!\,4!}=420$. A green: $\frac{8!}{2!\,3!\,3!}=560$. Total $1{,}260$, (D). Faster: adding the left-out cube on top as a ninth cube is a bijection to all towers of all $9$ cubes, $\frac{9!}{2!\,3!\,4!}=1{,}260$.`
     },
     "p-aime07": {
       kind: "practice", slug: "2007-aime-ii-1",
@@ -620,7 +620,7 @@ possible output permutations.`
       kind: "practice",
       problem: String.raw`A soccer game ends $7$ to $7$. In how many orders could the $14$ goals have been scored if the home team was never behind?`,
       answer: "429", prompt: "Enter the number of orders.",
-      solution: String.raw`A home goal is $R$ and an away goal is $U$; "never behind" is "never above $y=x$". So the orders are the Dyck paths of semilength $7$: $C_7=\frac18\binom{14}7=\frac{3432}8=429$.`
+      solution: String.raw`A home goal is $R$ and an away goal is $U$; "never behind" is "never above $y=x$". So the orders are the Dyck paths of semilength $7$: $C_7=\frac18\binom{14}7=\frac{3{,}432}8=429$.`
     },
     "p-shift": {
       kind: "practice",
@@ -710,7 +710,7 @@ $$\begin{aligned}&1\cdot1+2\cdot15+6\cdot25+24\cdot10+120\cdot1\\&\quad=1+30+150
     "r-bmt18": {
       kind: "practice", slug: "2018-bmt-discrete-math-2",
       answer: "1190", prompt: "Enter the number of distributions.",
-      solution: String.raw`A distribution is the list $(n_1,\dots,n_5)$ of how many students take each subject. The $12$ choices give $n_1+\dots+n_5=12$, and no subject can be taken by more than the $6$ students, so $n_i\le6$. Every such list occurs: write the subjects in a row, $n_1$ copies of subject $1$, then $n_2$ of subject $2$, and so on, and give student $j$ the subjects in places $j$ and $j+6$; these differ, because a run of equal subjects has length at most $6$. By {{ref:thm-cap}}, $\binom{16}4-5\binom94=1820-630=1190$; two broken caps would need $14>12$.`
+      solution: String.raw`A distribution is the list $(n_1,\dots,n_5)$ of how many students take each subject. The $12$ choices give $n_1+\dots+n_5=12$, and no subject can be taken by more than the $6$ students, so $n_i\le6$. Every such list occurs: write the subjects in a row, $n_1$ copies of subject $1$, then $n_2$ of subject $2$, and so on, and give student $j$ the subjects in places $j$ and $j+6$; these differ, because a run of equal subjects has length at most $6$. By {{ref:thm-cap}}, $\binom{16}4-5\binom94=1{,}820-630=1{,}190$; two broken caps would need $14>12$.`
     },
     "r-lehigh20": {
       kind: "practice", slug: "2020-lehigh-math-contest-33",
@@ -736,8 +736,8 @@ $$T_0+\sum_{j=1}^{1005}(2j+1)=\sum_{j=0}^{1005}(2j+1)=1006^2.$$`
       kind: "practice", slug: "2008-aime-i-9",
       answer: "190", prompt: "Enter $m$.",
       solution: String.raw`Each of the $10$ crates stands $3$, $4$ or $6$ feet tall, each with probability $\frac13$. With $a,b,c$ crates of heights $3,4,6$: $a+b+c=10$ and $3a+4b+6c=41$, so $b+3c=11$, giving $(a,b,c)=(1,8,1)$, $(3,5,2)$, $(5,2,3)$. The height sequences number
-$$\begin{aligned}&\frac{10!}{1!\,8!\,1!}+\frac{10!}{3!\,5!\,2!}+\frac{10!}{5!\,2!\,3!}\\&\quad=90+2520+2520=5130,\end{aligned}$$
-and $\frac{5130}{3^{10}}=\frac{190}{2187}$. So $m=190$.`
+$$\begin{aligned}&\frac{10!}{1!\,8!\,1!}+\frac{10!}{3!\,5!\,2!}+\frac{10!}{5!\,2!\,3!}\\&\quad=90+2{,}520+2{,}520=5{,}130,\end{aligned}$$
+and $\frac{5{,}130}{3^{10}}=\frac{190}{2{,}187}$. So $m=190$.`
     },
     "r-amc13": {
       kind: "practice", slug: "2013-amc-10a-24",
@@ -822,7 +822,7 @@ and the remainder is $106$.
       solution: String.raw`__Combine each pair.__ Let $c_k=a_k+(k+1)b_k$. Division with remainder by $k+1$ shows that every integer $c_k\ge0$ arises from exactly one pair with $0\le a_k\le k$ and $b_k\ge0$. And the equation becomes
 $$\begin{aligned}&c_1+c_2+c_3+c_4\\&\quad=a_1+a_2+a_3+a_4\\&\qquad+2b_1+3b_2+4b_3+5b_4\\&\quad=19.\end{aligned}$$
 
-__Count.__ The $8$-tuples correspond one to one with the solutions of $c_1+c_2+c_3+c_4=19$ in nonnegative integers: $\binom{22}3=1540$.
+__Count.__ The $8$-tuples correspond one to one with the solutions of $c_1+c_2+c_3+c_4=19$ in nonnegative integers: $\binom{22}3=1{,}540$.
 
 The caps $a_k\le k$ looked like a job for {{ref:thm-cap}}; the bijection removes them, because each cap is exactly the range of a remainder.`
     },
@@ -831,8 +831,8 @@ The caps $a_k\le k$ looked like a job for {{ref:thm-cap}}; the bijection removes
       hints: [String.raw`Given the range $R$ of $f$, how many functions have exactly this range, and how many functions $g$ avoid it?`],
       answer: "453", prompt: "Enter $m$.",
       solution: String.raw`For a set $R$ of $r$ values, the functions $f$ with range exactly $R$ are the onto functions to $R$: $r!\,S(4,r)$, that is $1,14,36,24$ for $r=1,2,3,4$. The functions $g$ whose range misses $R$ map into the other $4-r$ values: $(4-r)^4$. Summing over $R$,
-$$\begin{aligned}&4\cdot1\cdot3^4+6\cdot14\cdot2^4+4\cdot36\cdot1^4+1\cdot24\cdot0\\&\quad=324+1344+144=1812.\end{aligned}$$
-The probability is $\frac{1812}{4^8}=\frac{453}{16384}$, so $m=453$.`
+$$\begin{aligned}&4\cdot1\cdot3^4+6\cdot14\cdot2^4+4\cdot36\cdot1^4+1\cdot24\cdot0\\&\quad=324+1{,}344+144=1{,}812.\end{aligned}$$
+The probability is $\frac{1{,}812}{4^8}=\frac{453}{16{,}384}$, so $m=453$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc823", "r-cmimc16", "r-dice", "r-bmt18", "r-lehigh20", "r-lehigh12", "r-smt11", "r-pumac18", "r-aime08", "r-amc13", "r-s2", "r-ends"] },

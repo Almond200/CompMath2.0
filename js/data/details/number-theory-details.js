@@ -192,7 +192,7 @@ The product $(e_1 + 1)\cdots(e_k + 1)$ is odd only if every factor is odd, that 
 
 ## Useful observations
 - Running the formula backwards lists the shapes with a given count: exactly $12$ divisors means $p^{11}$, $p^5q$, $p^3q^2$ or $p^2qr$.
-- To make a number with a given divisor count as small as possible, give the largest exponents to the smallest primes and compare the shapes: for $12$ divisors they give $2048$, $96$, $72$, and $60 = 2^2 \cdot 3 \cdot 5$, the smallest.
+- To make a number with a given divisor count as small as possible, give the largest exponents to the smallest primes and compare the shapes: for $12$ divisors they give $2{,}048$, $96$, $72$, and $60 = 2^2 \cdot 3 \cdot 5$, the smallest.
 - The divisors of $n$ that are perfect squares number $\prod\left(\left\lfloor \frac{e_i}{2} \right\rfloor + 1\right)$.
 - Divisors pair as $m$ and $\frac nm$, with only $\sqrt n$ paired with itself, which is why only squares have an odd number of divisors: anything switched once per divisor, like lockers toggled by every $k$th student, ends switched exactly at the perfect squares.
 
@@ -282,7 +282,7 @@ For a prime power it is a direct count: among $1, \ldots, p^k$ the numbers shari
 Multiplying the prime-power values gives the product formula, which inclusion-exclusion on the multiples of each prime also produces.
 
 ## Useful observations
-- The product form needs only the distinct primes, not their exponents: $\varphi(1000) = 1000 \cdot \frac12 \cdot \frac45 = 400$.
+- The product form needs only the distinct primes, not their exponents: $\varphi(1{,}000) = 1{,}000 \cdot \frac12 \cdot \frac45 = 400$.
 - $\varphi(n)$ is even for $n \gt 2$, since $k$ and $n - k$ are coprime to $n$ together.
 - The fractions $\frac an$ in lowest terms with $0 \lt a \lt n$ number $\varphi(n)$, and the pairs of positive coprime integers with sum $n$ also number $\varphi(n)$.
 - If a prime $p$ divides $n$, then $p - 1$ divides $\varphi(n)$, which bounds the solutions of $\varphi(n) = k$.
@@ -503,7 +503,7 @@ For the second form, write $k = q\varphi(n) + r$ with $0 \le r \lt \varphi(n)$; 
 
 ## Useful observations
 - Exponents reduce modulo $\varphi(n)$, and often a smaller exponent already gives $1$: with $\varphi(100) = 40$, $3^{100} \equiv 3^{20} = (3^{10})^2 \equiv 49^2 \equiv 1 \pmod{100}$.
-- Exponent towers reduce down a chain of totients, $1000 \to 400 \to 160 \to \cdots$.
+- Exponent towers reduce down a chain of totients, $1{,}000 \to 400 \to 160 \to \cdots$.
 - The order of $a$ divides $\varphi(n)$, and the Carmichael function gives a universal exponent that is often smaller.
 
 ## Applications
@@ -557,14 +557,14 @@ Coprime moduli measure independent things. For $3$ and $5$, each of $0, \ldots, 
 
 ## Useful observations
 - Congruences combine one at a time, each step multiplying the modulus: $x \equiv 2 \pmod 3$ and $x \equiv 3 \pmod 5$ give $x \equiv 8 \pmod{15}$, and adding $x \equiv 2 \pmod 7$ gives $x \equiv 23 \pmod{105}$.
-- A question mod $1000$ splits into one mod $8$ and one mod $125$.
+- A question mod $1{,}000$ splits into one mod $8$ and one mod $125$.
 - For coprime $m$ and $n$, the number of solutions of a polynomial congruence mod $mn$ is the product of the numbers mod $m$ and mod $n$.
 
 ## Applications
 Remainders modulo composite numbers, systems of congruences, counting solutions of congruences, and the multiplicativity of $\varphi$.
 
 ## Contest profile
-A frequent AIME step, most often splitting a modulus such as $1000$ into $8$ and $125$ and recombining.
+A frequent AIME step, most often splitting a modulus such as $1{,}000$ into $8$ and $125$ and recombining.
 
 ## Full proof
 Let $N = n_1\cdots n_k$ with the $n_i$ pairwise coprime. If $x$ and $y$ both solve the system, every $n_i$ divides $x - y$, and since their lcm is their product, $N$ divides $x - y$. For existence, $N_i = \frac{N}{n_i}$ is coprime to $n_i$, so it has an inverse $M_i$ modulo $n_i$, and $x = \sum_i a_iN_iM_i$ works: modulo $n_i$, every term but the $i$th contains the factor $n_i$, and the $i$th is $a_i \cdot N_iM_i \equiv a_i$.
@@ -1679,7 +1679,7 @@ Mod $2^k$ with $k \ge 3$ they do not. An odd square is $1 + 8t$, and squaring $1
 The Chinese Remainder Theorem splits congruences mod $n$ into congruences mod each prime power, and an exponent works for all of them exactly when it is a multiple of each one's universal exponent, that is, of their lcm. Each $\lambda(p^a)$ divides $\varphi(p^a)$, so the lcm divides the product, $\varphi(n)$.
 
 ## Useful observations
-- $\lambda$ can be much smaller than $\varphi$, since the cycles of the prime-power parts need only a common multiple: $\lambda(1000) = \operatorname{lcm}(\lambda(8), \lambda(125)) = \operatorname{lcm}(2, 100) = 100$, against $\varphi(1000) = 400$.
+- $\lambda$ can be much smaller than $\varphi$, since the cycles of the prime-power parts need only a common multiple: $\lambda(1{,}000) = \operatorname{lcm}(\lambda(8), \lambda(125)) = \operatorname{lcm}(2, 100) = 100$, against $\varphi(1{,}000) = 400$.
 - Every odd $a$ has $a^2 \equiv 1 \pmod 8$, which is $\lambda(8) = 2$.
 - Composite $n$ with $\lambda(n) \mid n - 1$ are exactly the Carmichael numbers, such as $561$.
 
@@ -1896,7 +1896,7 @@ For which positive integers is $N = n^4 + n^3 + n^2 + n + 1$ a square? Multiply 
 ## Why it works
 No perfect square lies strictly between $m^2$ and $(m + 1)^2$, so a number trapped there is not a square, and its square root has floor $m$. The gap $(m + 1)^2 - m^2 = 2m + 1$ grows with $m$, while the difference between a polynomial expression and the square of its nearest polynomial root grows more slowly. Eventually the expression fits strictly inside a gap and stays there, and only the small values before that point need checking.
 
-The figure shows $n = 5$: $4N = 3124$ sits between $55^2 = 3025$ and $56^2 = 3136$.
+The figure shows $n = 5$: $4N = 3{,}124$ sits between $55^2 = 3{,}025$ and $56^2 = 3{,}136$.
 
 ## Formulas it uses
 - [[square-of-sum]]: expands the candidate root, such as $(2n^2 + n + 1)^2$, term by term for the comparison with the expression.
@@ -2700,7 +2700,7 @@ For a power of $2$ the recurrence telescopes: $$S(2^k) = 4^{k-1} + 4^{k-2} + \cd
 
 ## Useful observations
 - Every $k$ is its largest odd divisor times the highest power of $2$ dividing it, $k = 2^{v_2(k)} f(k)$, the same split the [[odd-part-chains|odd-part chains]] method uses, so a sum of those powers of $2$ yields to the same halving.
-- $S(n)$ is close to $\frac{n^2}{3}$, a quick check on any computed value: $S(64) = 1366$ against $\frac{64^2}{3} \approx 1365$.
+- $S(n)$ is close to $\frac{n^2}{3}$, a quick check on any computed value: $S(64) = 1{,}366$ against $\frac{64^2}{3} \approx 1{,}365$.
 
 ## Applications
 Sums over $1, 2, \ldots, n$ of a quantity that depends only on the odd part of each number, such as the largest odd divisor or the highest power of $2$.
@@ -2773,7 +2773,7 @@ AMC and AIME problems asking for all $n$ that make a polynomial quotient an inte
 
 "subtract-equal-remainders": String.raw`
 ## When to use
-"$701$, $1107$, and $1658$ leave the same remainder on division by $d$", or "$n$ leaves remainder $3$ when divided by $4$, $4$ when divided by $5$, and $5$ when divided by $6$". The same subtraction shows that a sequence with $a_{k+1} \equiv a_k$ has constant remainder, finds which modulus makes a congruence hold, and explains why $a \equiv b$ lets equal remainders be canceled from both sides of an equation. Unrelated remainders, not the same one, call for the Chinese Remainder Theorem.
+"$701$, $1{,}107$, and $1{,}658$ leave the same remainder on division by $d$", or "$n$ leaves remainder $3$ when divided by $4$, $4$ when divided by $5$, and $5$ when divided by $6$". The same subtraction shows that a sequence with $a_{k+1} \equiv a_k$ has constant remainder, finds which modulus makes a congruence hold, and explains why $a \equiv b$ lets equal remainders be canceled from both sides of an equation. Unrelated remainders, not the same one, call for the Chinese Remainder Theorem.
 
 ## How
 1. If several numbers share an unknown remainder modulo an unknown $d$, subtract them in pairs; $d$ divides every difference.
@@ -3011,7 +3011,7 @@ An olympiad citation, quoted in one line; the special cases for $1$ and $3$ modu
 - Not this pattern: a clock problem about the angle between the hands or the time after some hours, which works modulo $12$ or $60$ and has [[clock-angle|its own card]].
 
 ## Methods and Formulas to Try
-Only the number of days between the dates matters, and only modulo $7$. An ordinary year has $365 \equiv 1 \pmod 7$ days and a leap year $366 \equiv 2$; the months have $31 \equiv 3$, $30 \equiv 2$, $28 \equiv 0$, and $29 \equiv 1$. A year is a leap year when it is divisible by $4$, except century years, which must be divisible by $400$, so 2000 was a leap year and 1900 was not. The full $400$-year cycle has $146097$ days, an exact number of weeks, so the calendar repeats every $400$ years.
+Only the number of days between the dates matters, and only modulo $7$. An ordinary year has $365 \equiv 1 \pmod 7$ days and a leap year $366 \equiv 2$; the months have $31 \equiv 3$, $30 \equiv 2$, $28 \equiv 0$, and $29 \equiv 1$. A year is a leap year when it is divisible by $4$, except century years, which must be divisible by $400$, so 2000 was a leap year and 1900 was not. The full $400$-year cycle has $146{,}097$ days, an exact number of weeks, so the calendar repeats every $400$ years.
 
 ### Methods to try
 - [[choose-modulus]]: work modulo $7$ from the start, reducing each month and year as it is added.
@@ -3113,7 +3113,7 @@ The remainder form is the same fact for $N - r$: $N \equiv r$ modulo each diviso
 
 ## Useful observations
 - The first time several cycles of lengths $a$, $b$, $c$ line up again is after $\operatorname{lcm}(a, b, c)$ steps: buses, lights, and repeating patterns all meet at the lcm.
-- $\operatorname{lcm}(1, 2, \ldots, 6) = 60$ and $\operatorname{lcm}(1, \ldots, 10) = 2520$ come up often.
+- $\operatorname{lcm}(1, 2, \ldots, 6) = 60$ and $\operatorname{lcm}(1, \ldots, 10) = 2{,}520$ come up often.
 - A remainder that is $1$ less than each divisor, as in remainders $1, 2, 3$ on division by $2, 3, 4$, signals $N + 1$ as the common multiple.
 
 ## Applications

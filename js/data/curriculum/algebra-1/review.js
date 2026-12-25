@@ -31,9 +31,9 @@ __The chain.__ The innermost brackets give some number. Then comes $4\diamond(\c
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Two sums are given, and only one number is asked. Compare the sums term by term instead of using the sum formula twice.
 
-Let $d$ be the common difference. The term $a_{101}$ is $100$ steps after $a_1$, $a_{102}$ is $100$ steps after $a_2$, and so on. So each of the $100$ terms in the second sum is greater by $100d$. The second sum is greater by $100\cdot100d$, and we know that it is greater by $100$. So $d=\frac{100}{10\,000}=0.01$, choice (C).
+Let $d$ be the common difference. The term $a_{101}$ is $100$ steps after $a_1$, $a_{102}$ is $100$ steps after $a_2$, and so on. So each of the $100$ terms in the second sum is greater by $100d$. The second sum is greater by $100\cdot100d$, and we know that it is greater by $100$. So $d=\frac{100}{10{,}000}=0.01$, choice (C).
 
-__With the formula.__ The {{go:A1.9:thm-ap|sum formula}} gives $100a_1+4950d=100$ and $100a_1+14\,950d=200$. Subtract: $10\,000d=100$. This is the same result.`
+__With the formula.__ The {{go:A1.9:thm-ap|sum formula}} gives $100a_1+4{,}950d=100$ and $100a_1+14{,}950d=200$. Subtract: $10{,}000d=100$. This is the same result.`
     },
     "rv-frac": {
       kind: "review", slug: "2004-amc-10a-15", uses: ["A1.1", "A1.8"],
@@ -208,7 +208,7 @@ Test: the terms are $-\frac{69}{40},-\frac{21}{40},\frac{27}{40},\frac{75}{40}$,
       answer: "18", prompt: "Enter a number.",
       solution: String.raw`The first terms are $1,5,13,29,61$. They nearly double each time. The {{go:A1.9:thm-lin|fixed number}} of the rule $x\to2x+3$ satisfies $x=2x+3$, so it is $-3$. Measure from there: $4,8,16,32,64$. These are powers of $2$.
 
-So the $n$th term is $2^{n+1}-3$. We need $2^{n+1}<1\,000\,003$. Since $2^{10}=1024$, we have $2^{20}=1024^2>1\,000\,003$. And $2^{19}=\frac{1\,048\,576}2=524\,288$ is small enough. So $n+1\le19$, and there are $18$ terms.`
+So the $n$th term is $2^{n+1}-3$. We need $2^{n+1}<1{,}000{,}003$. Since $2^{10}=1{,}024$, we have $2^{20}=1{,}024^2>1{,}000{,}003$. And $2^{19}=\frac{1{,}048{,}576}2=524{,}288$ is small enough. So $n+1\le19$, and there are $18$ terms.`
     },
     "rv-pairs": {
       kind: "review", slug: "2021-fall-amc-10a-20", uses: ["A1.5", "A1.8"],
@@ -343,7 +343,7 @@ Multiply by $50$ and put in $5w=m+12$:
 $$\begin{aligned}&10(m+12)+(m+12)^2+625\\&\quad-2m(m+12)+20n=1350.\end{aligned}$$
 This becomes $20n=m^2-10m+461=(m-5)^2+436$.
 
-__Counting.__ Let $k=m-5$. Then $k\ge-4$, and $k^2+436$ must be a multiple of $20$. So $k$ is even, and $k^2$ ends in $4$ (because $k^2+6$ must end in $0$). So $k$ ends in $2$ or $8$. Then $k=2j$ with $4j^2+436=4(j^2+109)$, where $j^2$ ends in $1$ or $6$, so this is really a multiple of $20$. From $n\le1000$ we get $k^2\le19\,564$, so $k\le139$.
+__Counting.__ Let $k=m-5$. Then $k\ge-4$, and $k^2+436$ must be a multiple of $20$. So $k$ is even, and $k^2$ ends in $4$ (because $k^2+6$ must end in $0$). So $k$ ends in $2$ or $8$. Then $k=2j$ with $4j^2+436=4(j^2+109)$, where $j^2$ ends in $1$ or $6$, so this is really a multiple of $20$. From $n\le1000$ we get $k^2\le19{,}564$, so $k\le139$.
 
 The positive values are $2,8,12,18,\dots,132,138$, two for each of the $14$ tens. These are $28$. The only negative value is $k=-2$. So there are $29$ pairs, choice (D).`
     },

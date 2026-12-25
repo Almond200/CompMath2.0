@@ -1069,7 +1069,7 @@ __A certificate from the cap.__ The numbers are the roots of $f_s(t)=t^3-st^2+9t
 $$f_s\left(\tfrac72\right)=\left(\tfrac72-x\right)\left(\tfrac72-y\right)\left(\tfrac72-z\right)\ge0.$$
 But $f_s\left(\tfrac72\right)=\tfrac{343}8-\tfrac{49}4s+\tfrac{63}2-4=\tfrac{563}8-\tfrac{49}4s$, so $s\le\tfrac{563}{98}$.
 
-__A witness.__ Equality needs a root at $\tfrac72$. With $z=\tfrac72$: $xy=\tfrac87$ and $x+y=\left(9-\tfrac87\right)\cdot\tfrac27=\tfrac{110}{49}$. The quadratic $t^2-\tfrac{110}{49}t+\tfrac87$ has discriminant $\tfrac{1124}{2401}>0$, so its roots are real, positive and less than $\tfrac72$. The largest sum is $\boxed{\tfrac{563}{98}}\approx5.74$.
+__A witness.__ Equality needs a root at $\tfrac72$. With $z=\tfrac72$: $xy=\tfrac87$ and $x+y=\left(9-\tfrac87\right)\cdot\tfrac27=\tfrac{110}{49}$. The quadratic $t^2-\tfrac{110}{49}t+\tfrac87$ has discriminant $\tfrac{1{,}124}{2{,}401}>0$, so its roots are real, positive and less than $\tfrac72$. The largest sum is $\boxed{\tfrac{563}{98}}\approx5.74$.
 
 The other repeated-root triple, about $2.37,2.37,0.71$, satisfies the cap but has sum about $5.46$. With an active extra constraint, the optimum has no repeated root.`
     },
@@ -1169,7 +1169,7 @@ As $a$ increases from $0$ to $5\pi$, both $b$ and $d$ decrease, so $n$ decreases
       solution: String.raw`The cut triangle has a vertex $V$ of $ABC$ and two sides $p$, $q$ along the sides at $V$. Both pieces share the cut, so equal perimeters mean $p+q=21$, half the perimeter of $ABC$. The area is $\tfrac12pq\sin V$, and $pq\le\left(\tfrac{21}2\right)^2$ by AM–GM, attained at $p=q=\tfrac{21}2$ when both sides at $V$ are longer than $\tfrac{21}2$.
 
 Compare the three vertices. $\sin B=\tfrac{12}{13}$, $\sin C=\tfrac45$, $\sin A=\tfrac{56}{65}$, and every side exceeds $\tfrac{21}2$, so each vertex allows $p=q=\tfrac{21}2$. The largest sine is at $B$ ({{ref:fig:hmmt17f}}). The maximum is
-$$\frac12\cdot\frac{441}4\cdot\frac{12}{13}=\boxed{\frac{1323}{26}}.$$
+$$\frac12\cdot\frac{441}4\cdot\frac{12}{13}=\boxed{\frac{1{,}323}{26}}.$$
 
 {{fig:hmmt17f}}`
     },
@@ -1350,11 +1350,11 @@ __The nearest point.__ $C$ is at distance $\sqrt{49+64}=\sqrt{113}$ from the cen
       answer: "540",
       hints: [String.raw`What are the area and the inradius in terms of the three tangent lengths?`, String.raw`What does "largest side $39$" say about the third tangent length?`],
       solution: String.raw`__Tangent lengths.__ Let the incircle cut the sides into tangent lengths $x$, $y$, $z$, with the side of length $39$ equal to $x+y$, the others $y+z$ and $x+z$, and $s=x+y+z$. Heron's formula gives $[ABC]^2=sxyz$, and $[ABC]=rs=10s$, so
-$$\begin{aligned}&xyz=100s=100(39+z),\\&z(xy-100)=3900.\end{aligned}$$
+$$\begin{aligned}&xyz=100s=100(39+z),\\&z(xy-100)=3{,}900.\end{aligned}$$
 The area $10(39+z)$ is largest when $z$ is.
 
-__The extra constraint.__ The side $39$ is the largest, so $y+z\le39=x+y$ and $x+z\le39$: that is $z\le x$ and $z\le y$. Take $x\le y$, so $y=39-x$ and $x\le\tfrac{39}2$. Then $z=\dfrac{3900}{x(39-x)-100}$, which decreases as $x$ increases on this range. The constraint $z\le x$ is active at the optimum:
-$$\begin{aligned}&x\bigl(x(39-x)-100\bigr)=3900,\\&(x-15)(x^2-24x-260)=0,\end{aligned}$$
+__The extra constraint.__ The side $39$ is the largest, so $y+z\le39=x+y$ and $x+z\le39$: that is $z\le x$ and $z\le y$. Take $x\le y$, so $y=39-x$ and $x\le\tfrac{39}2$. Then $z=\dfrac{3{,}900}{x(39-x)-100}$, which decreases as $x$ increases on this range. The constraint $z\le x$ is active at the optimum:
+$$\begin{aligned}&x\bigl(x(39-x)-100\bigr)=3{,}900,\\&(x-15)(x^2-24x-260)=0,\end{aligned}$$
 and the only root in range is $x=15$, with $z=15$. For $x<15$ we get $z>15>x$, which is not allowed, and for $x\ge15$ we get $z\le15$. So $z\le15$, with equality at $x=z=15$, $y=24$: the triangle with sides $39$, $39$, $30$, whose inradius is $\tfrac{540}{54}=10$ ({{ref:fig:bmt18}}). The largest area is $10(39+15)=\boxed{540}$.
 
 Without the constraint $z$ would be unbounded as $xy$ approaches $100$. The repeated side $39$, $39$ comes from the active constraint, not from a repeated root.
@@ -1404,7 +1404,7 @@ This is the balance certificate read backward: the unit vectors that certify the
 __Splitting the sum.__ For every $X$,
 $$\begin{aligned}f(X)&=(BX+EX)+(AX+CX+DX)\\&\ge BE+(AX+CX+DX).\end{aligned}$$
 Triangle $ACD$ has sides $7\sqrt3$, $24$, $13\sqrt3$, with $\cos A=\tfrac17$, $\cos C=\tfrac{3\sqrt3}{14}$ and $\angle D=30^\circ$, all less than $120^\circ$. Its point $F$ that sees each side at $120^\circ$ minimizes $AX+CX+DX$. With $\sin C=\tfrac{13}{14}$ its area is $78\sqrt3$, so
-$$\begin{aligned}&(FA+FC+FD)^2\\&\quad=\frac{147+576+507}2+2\sqrt3\cdot78\sqrt3\\&\quad=615+468=1083,\end{aligned}$$
+$$\begin{aligned}&(FA+FC+FD)^2\\&\quad=\frac{147+576+507}2+2\sqrt3\cdot78\sqrt3\\&\quad=615+468=1{,}083,\end{aligned}$$
 and $FA+FC+FD=19\sqrt3$.
 
 __$F$ is on segment $BE$.__ $\angle AFC=120^\circ$ and $\angle ABC=60^\circ$, with $B$ and $F$ on opposite sides of $AC$, so $ABCF$ is cyclic and $\angle AFB=\angle ACB=90^\circ$. In the same way $AEDF$ is cyclic and $\angle AFE=\angle ADE=90^\circ$. So $\angle BFE=180^\circ$, and $F$ lies on segment $BE$ ({{ref:fig:aime25}}). Then $f(F)=BE+19\sqrt3$, and the bound is attained.

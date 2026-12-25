@@ -32,7 +32,7 @@ This chapter is about that difference. An __arrangement__ puts objects in order.
 For a positive integer $n$, the __factorial__ of $n$ is $n!=n\cdot(n-1)\cdots2\cdot1$. We also set $0!=1$.
 :::
 
-So $1!=1$, $2!=2$, $3!=6$, $4!=24$, $5!=120$, $6!=720$, $7!=5040$. Factorials grow very fast, and they cancel well: $\dfrac{10!}{7!}=10\cdot9\cdot8$, because the product $7!$ is the tail of $10!$. The value $0!=1$ says that there is exactly one way to arrange nothing; it makes the formulas below work for $k=n$.
+So $1!=1$, $2!=2$, $3!=6$, $4!=24$, $5!=120$, $6!=720$, $7!=5{,}040$. Factorials grow very fast, and they cancel well: $\dfrac{10!}{7!}=10\cdot9\cdot8$, because the product $7!$ is the tail of $10!$. The value $0!=1$ says that there is exactly one way to arrange nothing; it makes the formulas below work for $k=n$.
 
 :::definition def-perm | Permutations
 An ordered list of $k$ different objects chosen from $n$ objects is a __permutation__ of $k$ from $n$. Their number is written $P(n,k)$. A permutation of all $n$ objects is simply called a permutation of the $n$ objects.
@@ -554,7 +554,7 @@ Chapter C1.3 adds rules about positions. Some objects must be next to each other
     "ex-00l": {
       kind: "example", slug: "2000-lehigh-math-contest-22",
       title: "Officers are an ordered list",
-      solution: String.raw`The four positions are different, so a board is an ordered list (president, vice-president, secretary, treasurer) of four different students. There are $P(10,4)=10\cdot9\cdot8\cdot7=5040$ boards. As a check with factorials: $\frac{10!}{6!}=5040$.`
+      solution: String.raw`The four positions are different, so a board is an ordered list (president, vice-president, secretary, treasurer) of four different students. There are $P(10,4)=10\cdot9\cdot8\cdot7=5{,}040$ boards. As a check with factorials: $\frac{10!}{6!}=5{,}040$.`
     },
     "c-perm": {
       kind: "checkpoint",
@@ -809,7 +809,7 @@ In the same way, a polygon with $n$ sides has $\binom n2-n=\frac{n(n-3)}2$ diago
     },
     "b-16u": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-29", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From each vertex $197$ diagonals start, and each diagonal has two ends. So there are $\frac{200\cdot197}2=19700$, choice (D). The number $20000$ is $\frac{200\cdot200}2$, which counts segments from a vertex to itself and to its neighbors, too.`
+      solution: String.raw`From each vertex $197$ diagonals start, and each diagonal has two ends. So there are $\frac{200\cdot197}2=19{,}700$, choice (D). The number $20{,}000$ is $\frac{200\cdot200}2$, which counts segments from a vertex to itself and to its neighbors, too.`
     },
     "b-20cs": {
       kind: "practice", slug: "2020-columbus-state-tournament-20", answer: "C", prompt: "Enter the letter of your choice.",
@@ -958,7 +958,7 @@ choice (D).`
       kind: "practice", answer: "34650", prompt: "Enter a number.",
       problem: String.raw`How many different arrangements do the letters of MISSISSIPPI have?`,
       solution: String.raw`There are $11$ letters: one M, four Is, four Ss and two Ps. So the number is
-$$\frac{11!}{4!\,4!\,2!}=\frac{39916800}{1152}=34650.$$`
+$$\frac{11!}{4!\,4!\,2!}=\frac{39{,}916{,}800}{1{,}152}=34{,}650.$$`
     },
     "c-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-22", answer: "C", prompt: "Enter the letter of your choice.",
@@ -999,7 +999,7 @@ $$\frac{11!}{4!\,4!\,2!}=\frac{39916800}{1152}=34650.$$`
     },
     "c-15d": {
       kind: "practice", slug: "2015-duke-math-meet-individual-5", answer: "1260", prompt: "Enter a number.",
-      solution: String.raw`There are $7$ things to put on. The only rule is that each sock comes before the shoe on the same foot. So we use the same letter twice for the left foot and the same letter twice for the right foot. Shirt, sweater and pants are different and free. This gives $\frac{7!}{2!\,2!}=1260$ orders.`
+      solution: String.raw`There are $7$ things to put on. The only rule is that each sock comes before the shoe on the same foot. So we use the same letter twice for the left foot and the same letter twice for the right foot. Shirt, sweater and pants are different and free. This gives $\frac{7!}{2!\,2!}=1{,}260$ orders.`
     },
     "ex-21bt": {
       kind: "example", slug: "2021-bmt-discrete-math-1",
@@ -1070,7 +1070,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     },
     "d-20u": {
       kind: "practice", slug: "2020-utah-state-math-contest-junior-12", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The women and the men are chosen separately: $\binom{12}4\cdot\binom83=495\cdot56=27720$, choice (D).`
+      solution: String.raw`The women and the men are chosen separately: $\binom{12}4\cdot\binom83=495\cdot56=27{,}720$, choice (D).`
     },
     "d-15cs": {
       kind: "practice", slug: "2015-columbus-state-tournament-34", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1079,7 +1079,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     "d-16bm": {
       kind: "practice", slug: "2016-bmmt-individual-19", answer: "11760", prompt: "Enter a number.",
       hints: [String.raw`Once the first committee is fixed, how many students can the second one share with it?`],
-      solution: String.raw`The first committee has $\binom{10}3=120$ choices. For the second one there are two cases. With no student in common, it comes from the other seven: $\binom73=35$. With exactly one in common, it is $3\cdot\binom72=63$. So there are $120\cdot(35+63)=120\cdot98=11760$ ways. The committees are distinguishable, so no division is needed.`
+      solution: String.raw`The first committee has $\binom{10}3=120$ choices. For the second one there are two cases. With no student in common, it comes from the other seven: $\binom73=35$. With exactly one in common, it is $3\cdot\binom72=63$. So there are $120\cdot(35+63)=120\cdot98=11{,}760$ ways. The committees are distinguishable, so no division is needed.`
     },
     "d-05a8": {
       kind: "practice", slug: "2005-amc-8-21", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1162,7 +1162,7 @@ So we count by cases. Two equal colors: $3$ ways. Two different colors: $\binom3
       title: "Find the finished object first",
       solution: String.raw`The process has cases: with one leader the others choose four people, with two leaders three people, and so on. What does the finished object look like? It is a committee of $5$ people, and some of them are marked as leaders. At least one is marked, and not all of them.
 
-So we count the finished objects directly. There are $\binom{10}5=252$ committees. In each one the leaders are a subset of the five that is neither empty nor everything: $2^5-2=30$ ways. The process builds each marked committee exactly once, because the leaders are elected in one step and the rest are chosen in one step. So there are $252\cdot30=7560$ ways.`
+So we count the finished objects directly. There are $\binom{10}5=252$ committees. In each one the leaders are a subset of the five that is neither empty nor everything: $2^5-2=30$ ways. The process builds each marked committee exactly once, because the leaders are elected in one step and the rest are chosen in one step. So there are $252\cdot30=7{,}560$ ways.`
     },
     "ex-04a8": {
       kind: "example", slug: "2004-amc-8-5",
@@ -1215,7 +1215,7 @@ Every result of the race has exactly one description of this kind. The sum is $4
     "e-chair": {
       kind: "practice", answer: "1512", prompt: "Enter a number.",
       problem: String.raw`A club with $9$ members chooses a committee of four. One member of the committee is the chair, and another one is the secretary. In how many ways can this be done?`,
-      solution: String.raw`We choose the chair ($9$ ways), the secretary ($8$ ways) and then two more members from the other seven, in $\binom72=21$ ways: $9\cdot8\cdot21=1512$. As a check, choose the committee first and then the two roles: $\binom94\cdot4\cdot3=126\cdot12=1512$.`
+      solution: String.raw`We choose the chair ($9$ ways), the secretary ($8$ ways) and then two more members from the other seven, in $\binom72=21$ ways: $9\cdot8\cdot21=1{,}512$. As a check, choose the committee first and then the two roles: $\binom94\cdot4\cdot3=126\cdot12=1{,}512$.`
     },
     "e-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-30", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1316,7 +1316,7 @@ The sum is $2+5+5+1=13$, choice (C).`
       kind: "practice", answer: "280", prompt: "Enter a number.",
       problem: String.raw`Nine people split into three groups of three. The groups have no names. In how many ways can they do this?`,
       hints: [String.raw`Who can share a group with one fixed person?`],
-      solution: String.raw`We fix the first person and choose two partners from the other eight: $\binom82=28$ ways. Then we fix the first of the remaining six people and choose two partners from five: $\binom52=10$ ways. The last three form the last group. So there are $28\cdot10=280$ ways. As a check: $\frac{9!}{(3!)^3\cdot3!}=\frac{362880}{1296}=280$.`
+      solution: String.raw`We fix the first person and choose two partners from the other eight: $\binom82=28$ ways. Then we fix the first of the remaining six people and choose two partners from five: $\binom52=10$ ways. The last three form the last group. So there are $28\cdot10=280$ ways. As a check: $\frac{9!}{(3!)^3\cdot3!}=\frac{362{,}880}{1{,}296}=280$.`
     },
     "f-22f": {
       kind: "practice", slug: "2022-fermat-contest-21", answer: "19", prompt: "Enter a number.",
@@ -1414,7 +1414,7 @@ So $br(n-2)=50$ with $n=b+r$. The number $n-2$ is a divisor of $50$, and $br\ge 
     },
     "r-88ai": {
       kind: "practice", slug: "1988-aime-1", answer: "770", prompt: "Enter a number.",
-      solution: String.raw`There are $2^{10}$ subsets of the ten buttons. We leave out the empty set and the set of all ten. So there are $1024-2=1022$ combinations with one to nine buttons. The old lock had $\binom{10}5=252$ of them. So there are $770$ additional ones.`
+      solution: String.raw`There are $2^{10}$ subsets of the ten buttons. We leave out the empty set and the set of all ten. So there are $1{,}024-2=1{,}022$ combinations with one to nine buttons. The old lock had $\binom{10}5=252$ of them. So there are $770$ additional ones.`
     },
     "r-09al": {
       kind: "practice", slug: "2009-arml-local-individual-7", answer: "90", prompt: "Enter a number.",
@@ -1489,7 +1489,7 @@ Coin $5$ is always there, so two of the coins $1,2,3,4$ are taken in each step. 
 - Coins $1$ and $3$: coin $2$ twice and coin $3$ twice, $\binom42=6$ orders.
 - Coins $2$ and $3$: coin $1$ once, coin $2$ once, coin $3$ twice, $\frac{4!}{2!}=12$ orders.
 
-So for fixed roles there are $5\cdot(4+6+12)=110$ orders. The number is $720\cdot110=79200$.`
+So for fixed roles there are $5\cdot(4+6+12)=110$ orders. The number is $720\cdot110=79{,}200$.`
     },
     "ch-13h": {
       kind: "practice", slug: "2013-hmmt-february-combinatorics-4", answer: "4608", prompt: "Enter a number.",
@@ -1498,7 +1498,7 @@ So for fixed roles there are $5\cdot(4+6+12)=110$ orders. The number is $720\cdo
 
 Which sets of four numbers have the sum $18$? If the $8$ belongs to the set, the other three have the sum $10$: $\{1,2,7\},\{1,3,6\},\{1,4,5\},\{2,3,5\}$. If the $8$ does not belong to it, then the complement is one of these four sets. So there are $8$ sets.
 
-For each set, the four numbers fill the odd places in $4!$ ways, and the others fill the even places in $4!$ ways. The number is $8\cdot24\cdot24=4608$.`
+For each set, the four numbers fill the odd places in $4!$ ways, and the others fill the even places in $4!$ ways. The number is $8\cdot24\cdot24=4{,}608$.`
     },
     "ch-20ai": {
       kind: "practice", slug: "2020-aime-i-5", answer: "52", prompt: "Enter a number.",

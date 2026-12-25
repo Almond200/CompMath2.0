@@ -393,7 +393,7 @@ As $4041=9\cdot449$ is odd, the fraction is in lowest terms, and $m+n=4045$.`
       solution: String.raw`By {{ref:thm-atan}} with $a=b=\frac15$ ($ab<1$), and then with $a=b=\frac5{12}$ ($ab=\frac{25}{144}<1$),
 $$\begin{gathered}2\arctan\frac15=\arctan\frac{\frac25}{1-\frac1{25}}=\arctan\frac5{12},\\ 4\arctan\frac15=\arctan\frac{\frac56}{1-\frac{25}{144}}=\arctan\frac{120}{119}.\end{gathered}$$
 By the difference formula with $a=\frac{120}{119}$ and $b=\frac1{239}$ ($ab>0>-1$), multiplying numerator and denominator by $119\cdot239$,
-$$\begin{aligned}&\arctan\frac{120}{119}-\arctan\frac1{239}\\ &\quad=\arctan\frac{120\cdot239-119}{119\cdot239+120}\\ &\quad=\arctan\frac{28561}{28561}=\frac\pi4.\ \square\end{aligned}$$`
+$$\begin{aligned}&\arctan\frac{120}{119}-\arctan\frac1{239}\\ &\quad=\arctan\frac{120\cdot239-119}{119\cdot239+120}\\ &\quad=\arctan\frac{28{,}561}{28{,}561}=\frac\pi4.\ \square\end{aligned}$$`
     },
     "c-sum": {
       kind: "checkpoint",
@@ -415,7 +415,7 @@ $$\begin{aligned}&\arctan\frac{120}{119}-\arctan\frac1{239}\\ &\quad=\arctan\fra
     "ex-amc21f": {
       kind: "example", slug: "2021-fall-amc-12a-19",
       title: "Two families in degrees",
-      solution: String.raw`In degrees, {{ref:thm-same}} says that $\sin x=\sin x^2$ exactly when $x^2=x+360k$ or $x^2=180-x+360k$. For $x>1$, $x^2-x>0$, so the first needs $k\ge1$, and its least root is then $x=\frac{1+\sqrt{1441}}2\approx19.5$. The second needs $x^2+x=180+360k>2$, so $k\ge0$; $k=0$ gives
+      solution: String.raw`In degrees, {{ref:thm-same}} says that $\sin x=\sin x^2$ exactly when $x^2=x+360k$ or $x^2=180-x+360k$. For $x>1$, $x^2-x>0$, so the first needs $k\ge1$, and its least root is then $x=\frac{1+\sqrt{1{,}441}}2\approx19.5$. The second needs $x^2+x=180+360k>2$, so $k\ge0$; $k=0$ gives
 $$x=\frac{-1+\sqrt{721}}2\approx12.93,$$
 which is smaller. So $x\approx12.93$, which rounds up to $13$: (B).`
     },
@@ -632,8 +632,8 @@ The cotangent is $\frac{25}{23}$.`
       solution: String.raw`By {{ref:thm-same}}, $nx=x+2k\pi$ or $nx=\pi-x+2k\pi$: $x=\frac{2k\pi}{n-1}$ or $x=\frac{(2k+1)\pi}{n+1}$. On $[0,\pi]$ the first family has $\left\lfloor\frac{n-1}2\right\rfloor+1$ members and the second $\left\lfloor\frac n2\right\rfloor+1$; since $\left\lfloor\frac{n-1}2\right\rfloor+\left\lfloor\frac n2\right\rfloor=n-1$, that is $n+1$ in all.
 
 A common member satisfies $2k(n+1)=(2j+1)(n-1)$. If $n$ is even, the right side is odd and the left even: there is none. If $n$ is odd, write $n-1=2a$; then $2k(a+1)=(2j+1)a$, and as $a$ and $a+1$ have no common factor, $a$ divides $2k$, where $0<2k\le2a$. If $2k=2a$, then $2a+2=2j+1$, impossible; so $2k=a$ and $x=\frac\pi2$. The first family contains $\frac\pi2$ exactly when $n-1=4k$, that is when $n$ leaves remainder $1$ on division by $4$; then $\frac{n+1}2$ is odd and $\frac\pi2=\frac{(n+1)/2}{n+1}\pi$ is in the second family too. So $F(n)=n+1$, less $1$ when $n\equiv1\pmod4$. Then
-$$\sum_{n=2}^{2007}(n+1)=\frac{2008\cdot2009}2-3=2017033,$$
-and the $501$ values $n=5,9,\dots,2005$ each lose $1$: $2016532$, (D).`
+$$\sum_{n=2}^{2007}(n+1)=\frac{2008\cdot2009}2-3=2{,}017{,}033,$$
+and the $501$ values $n=5,9,\dots,2005$ each lose $1$: $2{,}016{,}532$, (D).`
     },
     "r-bmt25": {
       kind: "practice", slug: "2025-bmt-algebra-6",

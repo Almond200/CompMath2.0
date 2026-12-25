@@ -929,7 +929,7 @@ Triangles $CDH$ and $CEH$ both have the hypotenuse $CH$. The midpoint of a hypot
 
 To find $CH$, start from $AD$. With $BD=p$ we have $169-p^2=225-(14-p)^2$, so $p=5$, $CD=9$ and $AD=12$. The similar triangles $BDH$ and $ADC$ give
 $$\frac{HD}{BD}=\frac{CD}{AD}=\frac9{12},\qquad HD=\frac{15}4.$$
-Then $CH=\sqrt{81+\frac{225}{16}}=\sqrt{\frac{1521}{16}}=\frac{39}4$.`
+Then $CH=\sqrt{81+\frac{225}{16}}=\sqrt{\frac{1{,}521}{16}}=\frac{39}4$.`
     },
     "p-ang2": {
       kind: "practice", answer: "116", prompt: "Enter a number of degrees.",
@@ -999,7 +999,7 @@ Every point $P$ on line $BE$ satisfies
 $$AP^2-CP^2=AE^2-CE^2,$$
 because $PE^2$ cancels. This is the same for $P$ and for $B$, so
 $$AP^2-CP^2=AB^2-CB^2.$$
-With $AP=42$ we get $CP^2=1764-3969+2401=196$ and $CP=14$.`
+With $AP=42$ we get $CP^2=1{,}764-3{,}969+2{,}401=196$ and $CP=14$.`
     },
     "c-heron": {
       kind: "checkpoint",
@@ -1074,7 +1074,7 @@ It is $\frac{72}{17}$.`
     "p-rr": {
       kind: "practice", answer: "3.5", prompt: "Enter a number.",
       problem: String.raw`Find the inradius of a triangle with sides $10$, $17$ and $21$.`,
-      solution: String.raw`$s=24$ and $K=\sqrt{24\cdot14\cdot7\cdot3}=\sqrt{7056}=84$ ({{ref:fig:p-rr}}). So $r=\frac{84}{24}=3.5$.
+      solution: String.raw`$s=24$ and $K=\sqrt{24\cdot14\cdot7\cdot3}=\sqrt{7{,}056}=84$ ({{ref:fig:p-rr}}). So $r=\frac{84}{24}=3.5$.
 
 {{fig:p-rr}}`
     },
@@ -1108,10 +1108,10 @@ The sides are in the ratio $3:4:5$, so the triangle has a right angle and $K=\fr
     "p-col09": {
       kind: "practice", slug: "2009-columbus-state-tournament-42", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What is the ratio of the three sides?`],
-      solution: String.raw`The sides are $\frac{2K}{210}$, $\frac{2K}{195}$ and $\frac{2K}{182}$. All three altitudes divide $2730$: it is $210\cdot13$, $195\cdot14$ and $182\cdot15$. So the sides are $13k$, $14k$ and $15k$.
+      solution: String.raw`The sides are $\frac{2K}{210}$, $\frac{2K}{195}$ and $\frac{2K}{182}$. All three altitudes divide $2{,}730$: it is $210\cdot13$, $195\cdot14$ and $182\cdot15$. So the sides are $13k$, $14k$ and $15k$.
 
-Heron's formula gives $K=\sqrt{21\cdot8\cdot7\cdot6}\,k^2=84k^2$. The altitude to the side $13k$ gives $2K=13k\cdot210=2730k$. So $168k^2=2730k$, and $k=16.25$. Then
-$$K=\tfrac12\cdot2730\cdot16.25=22181.25,$$
+Heron's formula gives $K=\sqrt{21\cdot8\cdot7\cdot6}\,k^2=84k^2$. The altitude to the side $13k$ gives $2K=13k\cdot210=2{,}730k$. So $168k^2=2{,}730k$, and $k=16.25$. Then
+$$K=\tfrac12\cdot2{,}730\cdot16.25=22181.25,$$
 choice (E).`
     },
     "r-bmt": {
@@ -1265,7 +1265,7 @@ The triangle inequality needs $AB<AC+2016$, so $AB<4032-AB+2016$ and $AB<3024$. 
 {{fig:hmmt15}}
 
 So the perimeter of $CMN$ is $CA+CB=48$. With legs $a$ and $b$, we have $a+b=48$ and $a^2+b^2=36^2$. Then
-$$2ab=48^2-36^2=12\cdot84=1008,$$
+$$2ab=48^2-36^2=12\cdot84=1{,}008,$$
 and the area is $\frac12ab=252$.`
     },
     "ch-mbmt": {

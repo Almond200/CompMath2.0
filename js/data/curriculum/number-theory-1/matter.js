@@ -129,7 +129,7 @@ Every section of this book is part of the course. In the later volumes, a sectio
 - Long division with a remainder. For example, $100=7\cdot14+2$.
 - The multiplication table backwards: $91=7\cdot13$ is easy to miss.
 - Fractions: common denominators and lowest terms.
-- Powers of small numbers. $2^{10}=1024$ is worth knowing, and so are the squares up to $30^2$ and the cubes up to $10^3$.
+- Powers of small numbers. $2^{10}=1{,}024$ is worth knowing, and so are the squares up to $30^2$ and the cubes up to $10^3$.
 
 ### Algebra
 
@@ -203,9 +203,9 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
       answer: "49",
       solution: String.raw`$41\cdot50=2050$ is one $41$ too much. So $41\cdot49=2009$.` },
     "pre-remainder": { kind: "checkpoint",
-      q: String.raw`Divide $1000$ by $37$. What is the remainder?`,
+      q: String.raw`Divide $1{,}000$ by $37$. What is the remainder?`,
       answer: "1",
-      solution: String.raw`$37\cdot27=999$. So $1000=37\cdot27+1$, and the remainder is $1$.` },
+      solution: String.raw`$37\cdot27=999$. So $1{,}000=37\cdot27+1$, and the remainder is $1$.` },
     "pre-lowest": { kind: "checkpoint",
       q: String.raw`Write $\frac{84}{126}$ in lowest terms.`,
       answer: "2/3",
@@ -283,7 +283,7 @@ Ten short problems. Work without a calculator. If two or more go wrong, practice
     { term: "Necessary condition", def: String.raw`A condition that every solution satisfies. It can exclude numbers, but it does not prove that one works.`, at: "N1.9:def-necessary" },
     { term: "Odd", def: String.raw`Not a multiple of $2$, so of the form $2k+1$.`, at: "N1.1:def-par" },
     { term: "Pairwise relatively prime", def: String.raw`Several numbers of which any two are relatively prime.`, at: "N1.3.4" },
-    { term: "Palindrome", def: String.raw`A number that reads the same from both sides, like $1331$.`, at: ["N1.5.2", "N1.9.2"] },
+    { term: "Palindrome", def: String.raw`A number that reads the same from both sides, like $1{,}331$.`, at: ["N1.5.2", "N1.9.2"] },
     { term: "Parameter", def: String.raw`A letter that runs through the integers and names the members of a family.`, at: ["N1.8.1", "N1.8.5"] },
     { term: "Parity", def: String.raw`The property of being even or odd.`, at: "N1.1.2" },
     { term: "Perfect cube", def: String.raw`A number $n^3$ with an integer $n$. All exponents in its prime factorization are multiples of $3$.`, at: "N1.2:thm-power" },

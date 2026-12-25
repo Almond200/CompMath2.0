@@ -54,7 +54,7 @@ The next problem looks like it is about $\gcd$ and $\operatorname{lcm}$ of large
 
 {{item:ex-bmt23}}
 
-__When to use blocks.__ The signal is a condition that is periodic: it depends on $n\bmod m$ for some $m$ you can name. Inclusion and exclusion is shorter for two or three conditions of the form "a multiple of $d$"; blocks are shorter for residue conditions that are not about multiples, for many conditions, and for long intervals. __The failure case__ is a condition that is not periodic, such as "$n$ is prime" or "$n^2<1000$"; there neither method applies directly, and the count needs a bound or a list.
+__When to use blocks.__ The signal is a condition that is periodic: it depends on $n\bmod m$ for some $m$ you can name. Inclusion and exclusion is shorter for two or three conditions of the form "a multiple of $d$"; blocks are shorter for residue conditions that are not about multiples, for many conditions, and for long intervals. __The failure case__ is a condition that is not periodic, such as "$n$ is prime" or "$n^2<1{,}000$"; there neither method applies directly, and the count needs a bound or a list.
 
 ### Practice
 
@@ -220,11 +220,11 @@ This chapter ends Number Theory II. Number Theory III returns to each of its thr
   items: {
     "open-synth": {
       kind: "checkpoint",
-      q: String.raw`How many integers $n$ with $1\le n\le1000$ are coprime to $30$?`,
+      q: String.raw`How many integers $n$ with $1\le n\le1{,}000$ are coprime to $30$?`,
       answer: "266", prompt: "Enter the number.",
       solution: String.raw`By inclusion and exclusion on the multiples of $2$, $3$ and $5$:
-$$\begin{aligned}1000&-500-333-200\\&+166+100+66-33=266.\end{aligned}$$
-By blocks: $1000=33\cdot30+10$, each block of $30$ holds $\varphi(30)=8$, and $1,\dots,10$ holds $1$ and $7$. So $33\cdot8+2=266$.`
+$$\begin{aligned}1{,}000&-500-333-200\\&+166+100+66-33=266.\end{aligned}$$
+By blocks: $1{,}000=33\cdot30+10$, each block of $30$ holds $\varphi(30)=8$, and $1,\dots,10$ holds $1$ and $7$. So $33\cdot8+2=266$.`
     },
     "c-crt": {
       kind: "checkpoint",
@@ -262,7 +262,7 @@ The requested sum is $7\cdot2+3+2\cdot17=51$.`
     "p-aime07": {
       kind: "practice", slug: "2007-aime-i-1",
       answer: "83", prompt: "Enter the number.",
-      solution: String.raw`$n^2$ is a multiple of $24=2^3\cdot3$ when $2v_2(n)\ge3$ and $3\mid n$, that is, when $12\mid n$. And $n^2<10^6$ means $n<1000$. The multiples of $12$ below $1000$ are $12,24,\dots,996=12\cdot83$, so there are $83$.`
+      solution: String.raw`$n^2$ is a multiple of $24=2^3\cdot3$ when $2v_2(n)\ge3$ and $3\mid n$, that is, when $12\mid n$. And $n^2<10^6$ means $n<1{,}000$. The multiples of $12$ below $1{,}000$ are $12,24,\dots,996=12\cdot83$, so there are $83$.`
     },
     "p-aime20": {
       kind: "practice", slug: "2020-aime-ii-1",
@@ -325,7 +325,7 @@ The two smallest are $202606$ and $420261$, so the answer is $420261=101\cdot416
     "p-aime85": {
       kind: "practice", slug: "1985-aime-7",
       answer: "757", prompt: "Enter the number.",
-      solution: String.raw`$a^5=b^4$ forces every exponent of $a$ to be a multiple of $4$, so $a=t^4$ and $b=t^5$ for a positive integer $t$. Likewise $c=u^2$ and $d=u^3$. Then $u^2-t^4=19$, so $(u-t^2)(u+t^2)=19$, and since $19$ is prime, $u-t^2=1$ and $u+t^2=19$. So $u=10$, $t=3$, and $d-b=1000-243=757$.`
+      solution: String.raw`$a^5=b^4$ forces every exponent of $a$ to be a multiple of $4$, so $a=t^4$ and $b=t^5$ for a positive integer $t$. Likewise $c=u^2$ and $d=u^3$. Then $u^2-t^4=19$, so $(u-t^2)(u+t^2)=19$, and since $19$ is prime, $u-t^2=1$ and $u+t^2=19$. So $u=10$, $t=3$, and $d-b=1{,}000-243=757$.`
     },
     "p-pumac23": {
       kind: "practice", slug: "2023-pumac-division-a-number-theory-4",
@@ -359,7 +359,7 @@ __The least $y$.__ $y(y+1)\ge x(x+1)$ and $y\ne x$, so $y>x$. For $x\ge20$, $x^2
       answer: "C",
       solution: String.raw`By lifting the exponent for $p=2$ and even $n$ (N2.5),
 $$\begin{aligned}v_2\!\left(3^{20}-1\right)&=v_2(3-1)+v_2(3+1)+v_2(20)-1\\&=1+2+2-1=4.\end{aligned}$$
-Directly: $3^{20}-1=(3^5-1)(3^5+1)(3^{10}+1)=242\cdot244\cdot59050$, with $1+2+1=4$ factors of $2$. So the answer is $4$. The tempting $3$ uses the form for odd primes, $v_2(3-1)+v_2(20)=1+2$, which does not hold for $p=2$ and an even exponent: the factor $3+1$ brings two more $2$s. The $5$ comes from $v_2\left(3^2-1\right)+v_2(20)$, which counts the squaring twice; the correct version of that route is $v_2\left(3^2-1\right)+v_2(10)=3+1$.`
+Directly: $3^{20}-1=(3^5-1)(3^5+1)(3^{10}+1)=242\cdot244\cdot59{,}050$, with $1+2+1=4$ factors of $2$. So the answer is $4$. The tempting $3$ uses the form for odd primes, $v_2(3-1)+v_2(20)=1+2$, which does not hold for $p=2$ and an even exponent: the factor $3+1$ brings two more $2$s. The $5$ comes from $v_2\left(3^2-1\right)+v_2(20)$, which counts the squaring twice; the correct version of that route is $v_2\left(3^2-1\right)+v_2(10)=3+1$.`
     },
     "ex-amc10": {
       kind: "example", slug: "2010-amc-10a-24",
@@ -414,8 +414,8 @@ That gives $6\cdot4\cdot1\cdot2=48$, choice (D).`
       kind: "practice", slug: "2023-aime-i-4",
       answer: "12", prompt: "Enter the number.",
       solution: String.raw`$13!=2^{10}3^55^27\cdot11\cdot13$. $\frac{13!}m$ is a square when each exponent of $m$ has the same parity as in $13!$, so the sum of all $m$ factors prime by prime:
-$$\begin{aligned}&(1+4+\dots+4^5)(3+27+243)\\&\quad\cdot(1+25)\cdot7\cdot11\cdot13\\&=1365\cdot273\cdot26\cdot7\cdot11\cdot13.\end{aligned}$$
-With $1365=3\cdot5\cdot7\cdot13$, $273=3\cdot7\cdot13$ and $26=2\cdot13$, this is $2\cdot3^2\cdot5\cdot7^3\cdot11\cdot13^4$, and $1+2+1+3+1+4=12$.`
+$$\begin{aligned}&(1+4+\dots+4^5)(3+27+243)\\&\quad\cdot(1+25)\cdot7\cdot11\cdot13\\&=1{,}365\cdot273\cdot26\cdot7\cdot11\cdot13.\end{aligned}$$
+With $1{,}365=3\cdot5\cdot7\cdot13$, $273=3\cdot7\cdot13$ and $26=2\cdot13$, this is $2\cdot3^2\cdot5\cdot7^3\cdot11\cdot13^4$, and $1+2+1+3+1+4=12$.`
     },
     "p-aime02": {
       kind: "practice", slug: "2002-aime-ii-5",
@@ -467,9 +467,9 @@ The answer is $10+361=371$.`
       title: "Positive or nonnegative",
       solution: String.raw`__Shift to nonnegative.__ With $x=x'+1$, $y=y'+1$, $z=z'+1$, the question is which $n-6027$ are $2008x'+2009y'+2010z'$ with nonnegative $x',y',z'$.
 
-__The nonnegative problem.__ Let $s=x'+y'+z'$. Then $2008x'+2009y'+2010z'=2008s+(y'+2z')$, and for fixed $s$ the quantity $y'+2z'$ takes every value from $0$ to $2s$. So the representable numbers are the union of the intervals $[2008s,2010s]$. Consecutive intervals leave a gap when $2010s+1<2008(s+1)$, that is, $s\le1003$. The last gap is between $2010\cdot1003=2016030$ and $2008\cdot1004=2016032$; from $s=1004$ on, each interval reaches the start of the next. So the largest number that is not representable is $2016031$.
+__The nonnegative problem.__ Let $s=x'+y'+z'$. Then $2008x'+2009y'+2010z'=2008s+(y'+2z')$, and for fixed $s$ the quantity $y'+2z'$ takes every value from $0$ to $2s$. So the representable numbers are the union of the intervals $[2008s,2010s]$. Consecutive intervals leave a gap when $2010s+1<2008(s+1)$, that is, $s\le1003$. The last gap is between $2010\cdot1003=2{,}016{,}030$ and $2008\cdot1004=2{,}016{,}032$; from $s=1004$ on, each interval reaches the start of the next. So the largest number that is not representable is $2{,}016{,}031$.
 
-__Back to positive.__ The answer is $2016031+6027=2022058$. The answer $2016031$ is what a solution gets if it forgets that $x,y,z$ must be positive.`
+__Back to positive.__ The answer is $2{,}016{,}031+6027=2{,}022{,}058$. The answer $2{,}016{,}031$ is what a solution gets if it forgets that $x,y,z$ must be positive.`
     },
     "p-odd": {
       kind: "practice",
@@ -634,7 +634,7 @@ The two factors add up to $3987$, which is odd and not a multiple of $5$, so one
 - $125\mid1993-k$ and $32\mid1994+k$: $k\equiv118\pmod{125}$ and $k\equiv22\pmod{32}$, solved by $k=118$;
 - $32\mid1993-k$ and $125\mid1994+k$: $k\equiv9\pmod{32}$ and $k\equiv6\pmod{125}$, whose least solution is $3881$.
 
-So the answer is $118$. Check: $\frac{1993\cdot1994}2-\frac{118\cdot119}2=1987021-7021=1980000$.`
+So the answer is $118$. Check: $\frac{1993\cdot1994}2-\frac{118\cdot119}2=1{,}987{,}021-7021=1{,}980{,}000$.`
     },
     "ch-aime26": {
       kind: "practice", slug: "2026-aime-i-8",
@@ -650,7 +650,7 @@ The remainder is $244$.`
       hints: [String.raw`If $p\mid n^4+1$, what is the order of $n$ modulo $p$, and which primes allow that order? How does a root modulo $p$ lead to roots modulo $p^2$?`],
       solution: String.raw`__Find $p$.__ $n^4+1$ is never a multiple of $4$, so $p$ is odd. Then $n^4\equiv-1$ and $n^8\equiv1$, so $\operatorname{ord}_p(n)=8$ and $8\mid p-1$ (N2.3). The least prime $\equiv1\pmod8$ is $17$, and $17^2$ does divide some $n^4+1$, as the lifting shows.
 
-__Lift.__ Modulo $17$, the solutions of $n^4\equiv-1$ are the elements of order $8$: $2$, $8$, $9$ and $15$. Each lifts to exactly one solution modulo $289$, because the derivative $4n^3$ is not $\equiv0\pmod{17}$ (N2.5). For $n=8+17t$: $8^4+1=4097=14\cdot289+51$ and $4\cdot8^3=2048\equiv8\pmod{17}$, so
+__Lift.__ Modulo $17$, the solutions of $n^4\equiv-1$ are the elements of order $8$: $2$, $8$, $9$ and $15$. Each lifts to exactly one solution modulo $289$, because the derivative $4n^3$ is not $\equiv0\pmod{17}$ (N2.5). For $n=8+17t$: $8^4+1=4{,}097=14\cdot289+51$ and $4\cdot8^3=2{,}048\equiv8\pmod{17}$, so
 $$n^4+1\equiv17(3+8t)\pmod{289},$$
 which needs $8t\equiv-3\pmod{17}$, so $t\equiv6$ and $n=110$. The other three lift to $155$, $179$ and $134$. All four solutions modulo $289$ are found, so the least positive $m$ is $110$.`
     },
@@ -663,8 +663,8 @@ which needs $8t\equiv-3\pmod{17}$, so $t\equiv6$ and $n=110$. The other three li
 __$p=2$.__ $\frac{q^2-1}2=s^2$ is the Pell equation $q^2-2s^2=1$ (N2.9), with $q=3,17,99,577,\dots$. The primes up to $200$ are $3$ and $17$.
 
 __Odd $p$.__ Let $\Phi=1+q+\dots+q^{p-1}$. By lifting the exponent, $v_p\!\left(q^p-1\right)=v_p(q-1)+1$, so $v_p(\Phi)=1$. And $\Phi\equiv p\pmod{q-1}$, so $\gcd(q-1,\Phi)\mid p$; hence $q-1$ and $\frac\Phi p$ are coprime. Their product is a square, so $q-1$ is a square. The primes $q\le200$ with $q-1$ a square are $2,5,17,37,101,197$, and an odd prime $p$ dividing $q-1$ leaves $(p,q)=(3,37)$, $(5,101)$, $(7,197)$. None works:
-- $\frac\Phi3=\frac{1+37+1369}3=469$, between $21^2$ and $22^2$;
-- $\frac\Phi5=21020201$, between $4584^2$ and $4585^2$;
+- $\frac\Phi3=\frac{1+37+1{,}369}3=469$, between $21^2$ and $22^2$;
+- $\frac\Phi5=21{,}020{,}201$, between $4{,}584^2$ and $4{,}585^2$;
 - for $q=197\equiv5\pmod8$, $\Phi\equiv1+5+1+5+1+5+1\equiv3$, so $\frac\Phi7\equiv5\pmod8$, not a square.
 
 So the pairs are $(2,3)$ and $(2,17)$, and the sum is $5+19=24$.`

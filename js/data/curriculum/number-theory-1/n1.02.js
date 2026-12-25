@@ -284,7 +284,7 @@ __Proof.__ If $n=m^k$, the exponents of $n$ are $k$ times those of $m$. If all e
 
 ### The smallest multiplier
 
-By which smallest positive integer must we multiply $360=2^3\cdot3^2\cdot5$ to get a square? The exponents $3$ and $1$ are odd. We need at least one more $2$ and one more $5$. So the multiplier is at least $10$, and $3600=60^2$ shows that $10$ is enough.
+By which smallest positive integer must we multiply $360=2^3\cdot3^2\cdot5$ to get a square? The exponents $3$ and $1$ are odd. We need at least one more $2$ and one more $5$. So the multiplier is at least $10$, and $3{,}600=60^2$ shows that $10$ is enough.
 
 {{fig:fill}}
 
@@ -354,7 +354,7 @@ __Proof.__ Take any finite list of primes $p_1,p_2,\dots,p_k$. We find a prime t
 $$N=p_1p_2\cdots p_k+1.$$
 The number $N$ is greater than $1$, so it has a prime factor $q$. If $q$ were on the list, it would divide $p_1p_2\cdots p_k$ and $N$, and then their difference $1$. This is impossible. So $q$ is not on the list. No finite list contains all primes. $\square$
 
-The proof does not say that $N$ itself is prime. For $2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30031$ we get $59\cdot509$. But $59$ is a prime that was not on the list.
+The proof does not say that $N$ itself is prime. For $2\cdot3\cdot5\cdot7\cdot11\cdot13+1=30{,}031$ we get $59\cdot509$. But $59$ is a prime that was not on the list.
 
 {{item:c-euc}}
 
@@ -451,7 +451,7 @@ What about a number that already is what we want? For $64=2^6$ all three multipl
     },
     "N1.2.6": {
       essential: ["k-18p", "k-10p", "k-12h", "k-24m", "k-21u", "k-11l"],
-      body: String.raw`Is $n=3127$ prime? A search through all numbers below it would be silly. The {{ref:thm-root}} says that primes up to $\sqrt{3127}<56$ are enough. The reason is worth repeating: divisors come in pairs $a\cdot b=n$, and the smaller partner is never greater than the root.
+      body: String.raw`Is $n=3{,}127$ prime? A search through all numbers below it would be silly. The {{ref:thm-root}} says that primes up to $\sqrt{3{,}127}<56$ are enough. The reason is worth repeating: divisors come in pairs $a\cdot b=n$, and the smaller partner is never greater than the root.
 
 {{fig:pairs}}
 
@@ -580,7 +580,7 @@ Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest num
     "ex-11a": {
       kind: "example", slug: "2011-amc-8-24",
       title: "One of them must be 2",
-      solution: String.raw`The sum $10001$ is odd. So one of the primes is even and one is odd. The only even prime is $2$, so the other number is $9999$. But $9999=9\cdot1111$ is not prime. There is no way at all, choice (A).
+      solution: String.raw`The sum $10001$ is odd. So one of the primes is even and one is odd. The only even prime is $2$, so the other number is $9{,}999$. But $9{,}999=9\cdot1{,}111$ is not prime. There is no way at all, choice (A).
 
 We had to check one number and not five thousand.`
     },
@@ -710,7 +710,7 @@ For the largest prime begin at the top: $97$ is prime and $9+7=16$. For the smal
     },
     "a-20g": {
       kind: "practice", slug: "2020-girls-in-math-at-yale-individual-3", answer: "1102", prompt: "Enter a number.",
-      solution: String.raw`The sum is even, so one prime is $2$. The other two have the sum $48$, and their product is largest when they are close together. The pair $23+25$ fails, $21+27$ fails, and $19+29$ works. (Primes need odd distances from $24$.) The product is $2\cdot19\cdot29=1102$.`
+      solution: String.raw`The sum is even, so one prime is $2$. The other two have the sum $48$, and their product is largest when they are close together. The pair $23+25$ fails, $21+27$ fails, and $19+29$ works. (Primes need odd distances from $24$.) The product is $2\cdot19\cdot29=1{,}102$.`
     },
     "a-25s": {
       kind: "practice", slug: "2025-smt-discrete-1", answer: "107", prompt: "Enter a number.",
@@ -853,7 +853,7 @@ The sum of the factors is $5$. It is also $30-(a+b+c+d+e)$. So the sum is $25$, 
     },
     "b-02y": {
       kind: "practice", slug: "2002-cayley-contest-16", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$358800=100\cdot3588=2^2\cdot5^2\cdot(2^2\cdot3\cdot13\cdot23)$. The four numbers contain multiples of $23$ and $13$ and are near $\sqrt[4]{358800}$, which is between $20$ and $30$. So we test $23,24,25,26$: $23\cdot26=598$, $24\cdot25=600$ and $598\cdot600=358800$. The sum is $98$, choice (B).`
+      solution: String.raw`$358{,}800=100\cdot3{,}588=2^2\cdot5^2\cdot(2^2\cdot3\cdot13\cdot23)$. The four numbers contain multiples of $23$ and $13$ and are near $\sqrt[4]{358{,}800}$, which is between $20$ and $30$. So we test $23,24,25,26$: $23\cdot26=598$, $24\cdot25=600$ and $598\cdot600=358{,}800$. The sum is $98$, choice (B).`
     },
     "b-99c": {
       kind: "practice", slug: "1999-cayley-contest-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -927,7 +927,7 @@ The factor with $29$ is $29$ or $87$. If it were $29$, the other two would have 
     },
     "b-25g": {
       kind: "practice", slug: "2025-girls-in-math-at-yale-individual-5", answer: "44550", prompt: "Enter a number.",
-      solution: String.raw`Each prime factor $p$ adds $p$ to the value. So $f(n)$ is the sum of all prime factors, each counted as often as it occurs. For $2025=3^4\cdot5^2$ this is $4\cdot3+2\cdot5=22$. In $2025^{2025}$ every factor occurs $2025$ times as often. So the value is $22\cdot2025=44550$.`
+      solution: String.raw`Each prime factor $p$ adds $p$ to the value. So $f(n)$ is the sum of all prime factors, each counted as often as it occurs. For $2025=3^4\cdot5^2$ this is $4\cdot3+2\cdot5=22$. In $2025^{2025}$ every factor occurs $2025$ times as often. So the value is $22\cdot2025=44{,}550$.`
     },
     "b-18r": {
       kind: "practice", slug: "2018-arml-individual-1", answer: "23", prompt: "Enter a number.",
@@ -941,7 +941,7 @@ Here $4830=2\cdot3\cdot5\cdot7\cdot23$ and $1183=7\cdot169=7\cdot13^2$. The grea
     },
     "b-11a": {
       kind: "practice", slug: "2011-amc-10a-10", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$1771=7\cdot253=7\cdot11\cdot23$. The number of students is more than $15$ and at most $30$, so it is $23$. The other two factors are $7$ and $11$. The cost of a pencil is greater than the number of pencils. So it is $11$ cents, choice (B).`
+      solution: String.raw`$1{,}771=7\cdot253=7\cdot11\cdot23$. The number of students is more than $15$ and at most $30$, so it is $23$. The other two factors are $7$ and $11$. The cost of a pencil is greater than the number of pencils. So it is $11$ cents, choice (B).`
     },
     "b-01a": {
       kind: "practice", slug: "2001-amc-10-14", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1013,7 +1013,7 @@ There are $8$ triples, choice (B).`
     },
     "d-17f": {
       kind: "practice", slug: "2017-fermat-contest-20", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The exponent $n$ divides $25$ and $40$. With $n>1$ it must be $5$, because the divisors of $25$ are $1,5,25$ and $25\nmid40$. So $m=2^5\cdot3^8=32\cdot6561=209952$, and $m+n=209957$, choice (C).`
+      solution: String.raw`The exponent $n$ divides $25$ and $40$. With $n>1$ it must be $5$, because the divisors of $25$ are $1,5,25$ and $25\nmid40$. So $m=2^5\cdot3^8=32\cdot6561=209{,}952$, and $m+n=209{,}957$, choice (C).`
     },
     "d-18c": {
       kind: "practice", slug: "2018-columbus-state-tournament-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1041,7 +1041,7 @@ There are $8$ triples, choice (B).`
     },
     "d-07l": {
       kind: "practice", slug: "2007-lehigh-math-contest-12", answer: "4096", prompt: "Enter a number.",
-      solution: String.raw`All exponents are multiples of $3$ and of $4$, so of $12$. The number is a twelfth power $m^{12}$. For $m=1$ we have $1=1^3=1^4$, but the two integers should be different. For $m=2$ we get $4096=16^3=8^4$. The answer is $4096$.`
+      solution: String.raw`All exponents are multiples of $3$ and of $4$, so of $12$. The number is a twelfth power $m^{12}$. For $m=1$ we have $1=1^3=1^4$, but the two integers should be different. For $m=2$ we get $4{,}096=16^3=8^4$. The answer is $4{,}096$.`
     },
     "d-02b": {
       kind: "practice", slug: "2002-amc-10b-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1075,7 +1075,7 @@ This is an integer exactly when both exponents are at least $0$. Since $2$ and $
       q: String.raw`The product of the first $k$ primes plus $1$ is $N$. What do we know for sure?`,
       choices: [String.raw`Every prime factor of $N$ is greater than all of the first $k$ primes.`, String.raw`$N$ is prime.`, String.raw`$N$ is the next prime after the first $k$ primes.`, String.raw`$N$ is composite.`],
       answer: "A",
-      solution: String.raw`Dividing $N$ by any of the first $k$ primes leaves the remainder $1$. So every prime factor of $N$ is a later prime. The choice "$N$ is prime" is a common mistake. It is true for $2\cdot3+1=7$ and $2\cdot3\cdot5+1=31$, but it fails for $30031$.`
+      solution: String.raw`Dividing $N$ by any of the first $k$ primes leaves the remainder $1$. So every prime factor of $N$ is a later prime. The choice "$N$ is prime" is a common mistake. It is true for $2\cdot3+1=7$ and $2\cdot3\cdot5+1=31$, but it fails for $30{,}031$.`
     },
     "ex-60": {
       kind: "example", slug: "1960-ahsme-33",
@@ -1135,11 +1135,11 @@ The total is $23$.`
       kind: "practice", slug: "2019-lehigh-math-contest-18", answer: "1944", prompt: "Enter a number.",
       solution: String.raw`Let $p$ be the largest prime factor. Then $n=pm$ with $m\ge600$.
 
-If $p\ge5$, then $n\ge3000$. If $p=2$, then $n$ is a power of $2$ and at least $1200$, so $n\ge2048$. If $p=3$, then $m\ge600$ has only the factors $2$ and $3$. The numbers of this kind near $600$ are $576$, $648$, $729$, $768$. So $m=648$ and $n=1944$. This is the smallest.`
+If $p\ge5$, then $n\ge3{,}000$. If $p=2$, then $n$ is a power of $2$ and at least $1{,}200$, so $n\ge2{,}048$. If $p=3$, then $m\ge600$ has only the factors $2$ and $3$. The numbers of this kind near $600$ are $576$, $648$, $729$, $768$. So $m=648$ and $n=1{,}944$. This is the smallest.`
     },
     "f-12a": {
       kind: "practice", slug: "2012-arml-local-individual-9", answer: "120", prompt: "Enter a number.",
-      solution: String.raw`The product must contain a multiple of $11$ and a multiple of $7$, and they differ by at most $2$. (Or one number is a multiple of $77$, which is larger.) Compare the multiples of $11$ with those of $7$: $11$ lies between $7$ and $14$, too far from both. But $22$ is next to $21$. So the smallest product is $20\cdot21\cdot22=9240=77\cdot120$. The answer is $120$.`
+      solution: String.raw`The product must contain a multiple of $11$ and a multiple of $7$, and they differ by at most $2$. (Or one number is a multiple of $77$, which is larger.) Compare the multiples of $11$ with those of $7$: $11$ lies between $7$ and $14$, too far from both. But $22$ is next to $21$. So the smallest product is $20\cdot21\cdot22=9{,}240=77\cdot120$. The answer is $120$.`
     },
     "f-24s": {
       kind: "practice", slug: "2024-smt-general-4", answer: "9", prompt: "Enter a number.",
@@ -1180,7 +1180,7 @@ Now use the last expression: $2\cdot55p+550p=660p$ and $8\cdot55p+12\cdot55=440p
     },
     "f-80a": {
       kind: "practice", slug: "1980-ahsme-15", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the price be $x$ cents. With the tax it is $\frac{104}{100}x=100n$, so $104x=10000n$ and $13x=1250n$. The prime $13$ divides $1250n$, and $1250=2\cdot5^4$. So $13\mid n$. For $n=13$ we get $x=1250$, a price of $12.50$ dollars. The answer is choice (B).`
+      solution: String.raw`Let the price be $x$ cents. With the tax it is $\frac{104}{100}x=100n$, so $104x=10{,}000n$ and $13x=1{,}250n$. The prime $13$ divides $1{,}250n$, and $1{,}250=2\cdot5^4$. So $13\mid n$. For $n=13$ we get $x=1{,}250$, a price of $12.50$ dollars. The answer is choice (B).`
     },
     "f-15b": {
       kind: "practice", slug: "2015-amc-12b-18", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1206,7 +1206,7 @@ And $k=648$ works: $72\cdot648=2^6\cdot3^6=216^2=36^3$.`
     "ex-09a": {
       kind: "example", slug: "2009-amc-8-17",
       title: "Two goals for one number",
-      solution: String.raw`$360=2^3\cdot3^2\cdot5$. For a square the exponents become $4,2,2$, so $x=2\cdot5=10$. For a cube they become $3,3,3$, so $y=3\cdot5^2=75$. The sum is $85$, choice (B). Check: $3600=60^2$ and $27000=30^3$.`
+      solution: String.raw`$360=2^3\cdot3^2\cdot5$. For a square the exponents become $4,2,2$, so $x=2\cdot5=10$. For a cube they become $3,3,3$, so $y=3\cdot5^2=75$. The sum is $85$, choice (B). Check: $3{,}600=60^2$ and $27{,}000=30^3$.`
     },
     "c-rep": {
       kind: "checkpoint",
@@ -1277,8 +1277,8 @@ So the answer is $3127$, choice (A). A person who tests only the primes up to $5
       kind: "example", slug: "2001-hmmt-february-algebra-4",
       title: "One less than a cube",
       solution: String.raw`The number is $8\cdot10^9-1=2000^3-1^3$. The {{ref:thm-anbn}} gives
-$$(2000-1)(2000^2+2000+1)=1999\cdot4002001.$$
-We are told that there are at most two prime factors. So these two are the primes, and the largest is $4002001$.`
+$$(2000-1)(2000^2+2000+1)=1999\cdot4{,}002{,}001.$$
+We are told that there are at most two prime factors. So these two are the primes, and the largest is $4{,}002{,}001$.`
     },
     "ex-21f": {
       kind: "example", slug: "2021-fall-amc-10b-8",
@@ -1326,11 +1326,11 @@ We are told that there are at most two prime factors. So these two are the prime
     },
     "k-10p": {
       kind: "practice", slug: "2010-pumac-division-a-number-theory-1", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`The values are $1+16=17$, $16+81=97$, $81+256=337$, $256+625=881$ and $625+1296=1921$. The numbers $17$ and $97$ are prime. For $337$ we test the primes up to $17$, for $881$ the primes up to $29$. None divides. But $1921=17\cdot113$. So $n=5$.`
+      solution: String.raw`The values are $1+16=17$, $16+81=97$, $81+256=337$, $256+625=881$ and $625+1{,}296=1{,}921$. The numbers $17$ and $97$ are prime. For $337$ we test the primes up to $17$, for $881$ the primes up to $29$. None divides. But $1{,}921=17\cdot113$. So $n=5$.`
     },
     "k-22b": {
       kind: "practice", slug: "2022-amc-10b-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$121=11\cdot11$, $11211=111\cdot101$, $1112111=1111\cdot1001$. In general let there be $k$ ones on each side of the $2$. Take a number of $k+1$ ones, shift it by $k$ places and add the two copies. They overlap in one place, and there we get the $2$. So the term is $11\dots1\cdot10\dots01$, a product of two numbers greater than $1$. Every term is composite, choice (A).`
+      solution: String.raw`$121=11\cdot11$, $11211=111\cdot101$, $1112111=1{,}111\cdot1{,}001$. In general let there be $k$ ones on each side of the $2$. Take a number of $k+1$ ones, shift it by $k$ places and add the two copies. They overlap in one place, and there we get the $2$. So the term is $11\dots1\cdot10\dots01$, a product of two numbers greater than $1$. Every term is composite, choice (A).`
     },
     "k-12h": {
       kind: "practice", slug: "2012-hmmt-november-general-1", answer: "28", prompt: "Enter a number.",

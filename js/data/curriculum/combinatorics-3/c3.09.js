@@ -322,7 +322,7 @@ If the parent had instead answered yes to "Is at least one a boy?", the likeliho
       title: "The most likely number of red",
       answer: "4",
       problem: String.raw`An urn holds $12$ red and $8$ blue balls, and $7$ are drawn without replacement. What is the most likely number of red balls drawn?`,
-      solution: String.raw`By {{ref:ratio}} with $N=20$, $K=12$, $n=7$: $\frac{(K+1)(n+1)}{N+2}=\frac{13\cdot8}{22}=\frac{52}{11}$, which lies between $4$ and $5$. So $p_4>p_5$ and $p_4>p_3$, and the mode is $\boxed4$. Directly, $p_3,p_4,p_5$ are proportional to $\binom{12}3\binom84=15400$, $\binom{12}4\binom83=27720$ and $\binom{12}5\binom82=22176$.`
+      solution: String.raw`By {{ref:ratio}} with $N=20$, $K=12$, $n=7$: $\frac{(K+1)(n+1)}{N+2}=\frac{13\cdot8}{22}=\frac{52}{11}$, which lies between $4$ and $5$. So $p_4>p_5$ and $p_4>p_3$, and the mode is $\boxed4$. Directly, $p_3,p_4,p_5$ are proportional to $\binom{12}3\binom84=15{,}400$, $\binom{12}4\binom83=27{,}720$ and $\binom{12}5\binom82=22{,}176$.`
     },
     "e-aime26": {
       kind: "example",
@@ -507,7 +507,7 @@ and $m+n=\boxed{341}$.`
       answer: "701",
       solution: String.raw`__Weights.__ Let $q=\frac{99}{100}$. Alice plays exactly $a$ times with probability $q^{a-1}\frac1{100}$, and Bob exactly $2a$ times with probability $q^{2a-1}\frac1{100}$. So the history "Alice $a$, Bob $2a$" has weight proportional to $q^{3a}$.
 
-__Divide at the end.__ By {{ref:hist}}, given the record, $P(A=a)$ is proportional to $(q^3)^a$: a geometric distribution with ratio $q^3$, whose mean is $\frac1{1-q^3}$. Here $1-q^3=\frac{29701}{10^6}$, so $E[A]=\frac{1000000}{29701}$, already in lowest terms, and $a+b=1029701$ leaves $\boxed{701}$.`
+__Divide at the end.__ By {{ref:hist}}, given the record, $P(A=a)$ is proportional to $(q^3)^a$: a geometric distribution with ratio $q^3$, whose mean is $\frac1{1-q^3}$. Here $1-q^3=\frac{29{,}701}{10^6}$, so $E[A]=\frac{1{,}000{,}000}{29{,}701}$, already in lowest terms, and $a+b=1{,}029{,}701$ leaves $\boxed{701}$.`
     },
     "c-told": {
       kind: "checkpoint",
@@ -565,7 +565,7 @@ __Compare $HT$.__ After a head, a tail completes $HT$ and a head keeps the progr
       title: "The smallest of four dice",
       answer: "175/1296",
       problem: String.raw`Four fair dice are rolled. What is the probability that the smallest number shown is $3$?`,
-      solution: String.raw`All four are at least $3$ in $4^4=256$ ways and at least $4$ in $3^4=81$ ways, so the smallest is exactly $3$ in $175$ of the $1296$ outcomes: $\boxed{\frac{175}{1296}}$.`
+      solution: String.raw`All four are at least $3$ in $4^4=256$ ways and at least $4$ in $3^4=81$ ways, so the smallest is exactly $3$ in $175$ of the $1{,}296$ outcomes: $\boxed{\frac{175}{1{,}296}}$.`
     },
     "r-report": {
       kind: "practice",
@@ -592,11 +592,11 @@ __Compare $HT$.__ After a head, a tail completes $HT$ and a head keeps the progr
       slug: "2026-aime-i-9",
       answer: "29",
       hints: [String.raw`In terms of the six rolls, when is the sticker $2$ still visible at the end? Which histories form the new sample space?`],
-      solution: String.raw`__The record.__ Let the rolls be $r_1,\dots,r_6$. Sticker $6$ is always visible. Sticker $2$ is visible exactly when $r_3,r_4,r_5,r_6\ne r_2$, and sticker $4$ when $r_5,r_6\ne r_4$. Counting choices in order: $6\cdot6\cdot5\cdot5\cdot4\cdot4=14400$ histories ($r_4\ne r_2$, and $r_5,r_6$ avoid both).
+      solution: String.raw`__The record.__ Let the rolls be $r_1,\dots,r_6$. Sticker $6$ is always visible. Sticker $2$ is visible exactly when $r_3,r_4,r_5,r_6\ne r_2$, and sticker $4$ when $r_5,r_6\ne r_4$. Counting choices in order: $6\cdot6\cdot5\cdot5\cdot4\cdot4=14{,}400$ histories ($r_4\ne r_2$, and $r_5,r_6$ avoid both).
 
 __The event.__ Exactly one blank face means exactly five different faces: exactly one pair $i<j$ with $r_i=r_j$, all else distinct. The record forbids $i=2$ and $i=4$, so the pair is one of $(1,j)$ for $j=2,\dots,6$, $(3,j)$ for $j=4,5,6$, or $(5,6)$: $9$ pairs, each with $6\cdot5\cdot4\cdot3\cdot2=720$ histories.
 
-__Divide at the end.__ $p=\frac{9\cdot720}{14400}=\frac9{20}$, and $m+n=\boxed{29}$.`
+__Divide at the end.__ $p=\frac{9\cdot720}{14{,}400}=\frac9{20}$, and $m+n=\boxed{29}$.`
     },
     "h-aime17": {
       kind: "practice",
@@ -605,9 +605,9 @@ __Divide at the end.__ $p=\frac{9\cdot720}{14400}=\frac9{20}$, and $m+n=\boxed{2
       hints: [String.raw`In a $7\times7$ grid of the cards, rows for colors and columns for numbers, eight cells meet every row and every column. What does that force?`],
       solution: String.raw`__Shapes.__ As cells of a $7\times7$ grid, $8$ cells meeting every row and column put two cells in exactly one row and two in exactly one column. A card can be discarded exactly when its row and its column both hold two cards, that is, when the doubled row and the doubled column meet at a chosen cell.
 
-__Count both shapes.__ Meeting: choose the shared cell ($49$), the other cell in its row ($6$) and in its column ($6$), and match the other $5$ rows with the other $5$ columns ($120$): $211680$. Not meeting: choose the doubled row and column ($7\cdot7$), the two cells of the row away from that column ($\binom62$) and of the column away from that row ($\binom62$), and match the remaining $4$ rows and $4$ columns ($24$): $264600$.
+__Count both shapes.__ Meeting: choose the shared cell ($49$), the other cell in its row ($6$) and in its column ($6$), and match the other $5$ rows with the other $5$ columns ($120$): $211{,}680$. Not meeting: choose the doubled row and column ($7\cdot7$), the two cells of the row away from that column ($\binom62$) and of the column away from that row ($\binom62$), and match the remaining $4$ rows and $4$ columns ($24$): $264{,}600$.
 
-__Divide at the end.__ $\frac{211680}{211680+264600}=\frac49$, and $p+q=\boxed{13}$.`
+__Divide at the end.__ $\frac{211{,}680}{211{,}680+264{,}600}=\frac49$, and $p+q=\boxed{13}$.`
     },
     "h-hmmt19": {
       kind: "practice",

@@ -151,7 +151,7 @@ A real number is __rational__ if it equals $\frac ab$ for integers $a$ and $b\ne
 
 Every integer is rational, and so is every terminating or repeating decimal: we can turn it into a fraction (N1.5.3). In the other direction, dividing $a$ by $b$ always ends or runs into a cycle of remainders. So the irrational numbers are exactly the decimals that neither end nor repeat. This tells us what they look like. But nobody can check infinitely many digits. To prove that a number is irrational we need another idea.
 
-Take a square with the side $12$. Its diagonal $d$ satisfies $d^2=2\cdot144=288$, and $17^2=289$. So $\frac{17}{12}$ is almost $\sqrt2$. With $\frac{99}{70}$ we also miss by only one: $99^2=9801$ and $2\cdot70^2=9800$. Can we hit it exactly with larger numbers?
+Take a square with the side $12$. Its diagonal $d$ satisfies $d^2=2\cdot144=288$, and $17^2=289$. So $\frac{17}{12}$ is almost $\sqrt2$. With $\frac{99}{70}$ we also miss by only one: $99^2=9{,}801$ and $2\cdot70^2=9{,}800$. Can we hit it exactly with larger numbers?
 
 :::theorem thm-two | The square root of 2 | ; irrationality of $\sqrt2$
 The number $\sqrt2$ is irrational.
@@ -426,7 +426,7 @@ So the number of integers with $x\le n<y$ is $\lceil y\rceil-\lceil x\rceil$. If
 
 ### Large powers
 
-A power can be estimated by a simple power nearby. We know $2^{10}=1024$, which is a bit more than $10^3$. So $2^{100}=(2^{10})^{10}$ is a bit more than $10^{30}$. In the same way we find a root of a large number: we look for two simple numbers on both sides.
+A power can be estimated by a simple power nearby. We know $2^{10}=1{,}024$, which is a bit more than $10^3$. So $2^{100}=(2^{10})^{10}$ is a bit more than $10^{30}$. In the same way we find a root of a large number: we look for two simple numbers on both sides.
 
 {{item:ex-13u}}
 
@@ -609,7 +609,7 @@ $$3\cdot(1+2+\cdots+9)+9\cdot4=135+36=171.$$`
     },
     "a-23p": {
       kind: "practice", slug: "2023-pascal-contest-12", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The second column has the numbers with remainder $1$ on division by $3$, from $4$ to $1201$. The remainders of the choices are $1,1,2,1,1$. So $131=3\cdot43+2$ does not appear, choice (C).`
+      solution: String.raw`The second column has the numbers with remainder $1$ on division by $3$, from $4$ to $1{,}201$. The remainders of the choices are $1,1,2,1,1$. So $131=3\cdot43+2$ does not appear, choice (C).`
     },
     "a-13p": {
       kind: "practice", slug: "2013-pascal-contest-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -630,8 +630,8 @@ $$3\cdot(1+2+\cdots+9)+9\cdot4=135+36=171.$$`
     },
     "a-12": {
       kind: "practice", answer: "167", prompt: "Enter a number.",
-      problem: String.raw`How many multiples of $12$ are there from $-1000$ to $1000$?`,
-      solution: String.raw`$\lfloor\frac{1000}{12}\rfloor=83$. So the multiples are $12q$ with $-83\le q\le83$, and there are $2\cdot83+1=167$. The number $0$ is a multiple, too.`
+      problem: String.raw`How many multiples of $12$ are there from $-1{,}000$ to $1{,}000$?`,
+      solution: String.raw`$\lfloor\frac{1{,}000}{12}\rfloor=83$. So the multiples are $12q$ with $-83\le q\le83$, and there are $2\cdot83+1=167$. The number $0$ is a multiple, too.`
     },
     "a-14k": {
       kind: "practice", slug: "2014-columbus-state-tournament-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -668,9 +668,9 @@ $$3\cdot(1+2+\cdots+9)+9\cdot4=135+36=171.$$`
     "a-16f": {
       kind: "practice", slug: "2016-fermat-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Look at all $k$ with the same value $m=\lfloor\sqrt k\rfloor$. Where does this block begin and end?`],
-      solution: String.raw`For $\lfloor\sqrt k\rfloor=m$ the block goes from $m^2$ to $m^2+2m$. It has the three multiples $m^2$, $m^2+m$ and $m^2+2m$ of $m$, with the sum $3m^2+3m=3m(m+1)$. Since $1000^2=10^6$, the blocks $m=1,\dots,999$ are complete.
+      solution: String.raw`For $\lfloor\sqrt k\rfloor=m$ the block goes from $m^2$ to $m^2+2m$. It has the three multiples $m^2$, $m^2+m$ and $m^2+2m$ of $m$, with the sum $3m^2+3m=3m(m+1)$. Since $1{,}000^2=10^6$, the blocks $m=1,\dots,999$ are complete.
 
-Now $3m(m+1)=m(m+1)(m+2)-(m-1)m(m+1)$. When we add this for $m=1,\dots,999$, everything cancels except $999\cdot1000\cdot1001=999999000$, choice (C).`
+Now $3m(m+1)=m(m+1)(m+2)-(m-1)m(m+1)$. When we add this for $m=1,\dots,999$, everything cancels except $999\cdot1{,}000\cdot1{,}001=999{,}999{,}000$, choice (C).`
     },
     "a-13k": {
       kind: "practice", slug: "2013-columbus-state-tournament-32", answer: "C", prompt: "Enter the letter of your choice.",
@@ -690,7 +690,7 @@ This is $2025$. If $a=2$, it would be too large, so $a=1$ and $111b+11c+d=914$. 
     "a-24m": {
       kind: "practice", slug: "2024-mbmt-upper-algebra-7", answer: "1073", prompt: "Enter a number.",
       hints: [String.raw`For which $x$ is the factor $\lfloor\sqrt x\rfloor$ constant?`],
-      solution: String.raw`For $k^2\le x<(k+1)^2$ the function is $kx$ ({{ref:fig:a-24m}}). The region there is a trapezoid with the width $(k+1)^2-k^2=2k+1$ and the parallel sides $k\cdot k^2$ and $k(k+1)^2$. For $k=1$ the area is $\frac{1+4}2\cdot3=\frac{15}2$. For $k=2$ it is $\frac{8+18}2\cdot5=65$. For $k=3$ it is $\frac{27+48}2\cdot7=\frac{525}2$, and for $k=4$ it is $\frac{64+100}2\cdot9=738$. The sum is $270+65+738=1073$.
+      solution: String.raw`For $k^2\le x<(k+1)^2$ the function is $kx$ ({{ref:fig:a-24m}}). The region there is a trapezoid with the width $(k+1)^2-k^2=2k+1$ and the parallel sides $k\cdot k^2$ and $k(k+1)^2$. For $k=1$ the area is $\frac{1+4}2\cdot3=\frac{15}2$. For $k=2$ it is $\frac{8+18}2\cdot5=65$. For $k=3$ it is $\frac{27+48}2\cdot7=\frac{525}2$, and for $k=4$ it is $\frac{64+100}2\cdot9=738$. The sum is $270+65+738=1{,}073$.
 
 {{fig:a-24m}}`
     },
@@ -712,14 +712,14 @@ $$2009+43+11+5+3+2+4\cdot1=2077.$$`
     "a-12p": {
       kind: "practice", slug: "2012-pumac-division-b-algebra-5", answer: "1995", prompt: "Enter a number.",
       hints: [String.raw`How large is the step from $\frac{k^3}{2012}$ to $\frac{(k+1)^3}{2012}$, and when is it less than $1$?`],
-      solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2107$. So up to $k=26$ each step is less than $1$, and the floors do not jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
+      solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2107$. So up to $k=26$ each step is less than $1$, and the floors do not jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17{,}576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
     },
     "a-15c": {
       kind: "practice", slug: "2015-chmmc-individual-8", answer: "1015055", prompt: "Enter a number.",
       hints: [String.raw`Call the common value $q$. In which interval must $n$ lie?`],
       solution: String.raw`Let both floors be $q$. Then $n\ge2016q$ and $n<2014(q+1)$. The integers from $2016q$ to $2014q+2013$ are $2014-2q$ numbers, as long as this is positive, so for $q=0,\dots,1006$. Their total is
-$$\begin{aligned}2014+2012+\cdots+2&=2\cdot\frac{1007\cdot1008}2\\&=1015056.\end{aligned}$$
-The number $n=0$ is not positive, so we take away $1$ and get $1015055$.`
+$$\begin{aligned}2014+2012+\cdots+2&=2\cdot\frac{1007\cdot1008}2\\&=1{,}015{,}056.\end{aligned}$$
+The number $n=0$ is not positive, so we take away $1$ and get $1{,}015{,}055$.`
     },
     "pf-half": {
       kind: "practice", proof: true,
@@ -825,7 +825,7 @@ choice (C).`
     },
     "b-09u": {
       kind: "practice", slug: "2009-utah-state-math-contest-senior-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Such a number is a sixth power. $6^6=46656$ is less than $100000$, and $7^6=117649$ is not. So there are $6$, choice (A).`
+      solution: String.raw`Such a number is a sixth power. $6^6=46{,}656$ is less than $100{,}000$, and $7^6=117{,}649$ is not. So there are $6$, choice (A).`
     },
     "b-52a": {
       kind: "practice", slug: "1952-ahsme-1", answer: "B", prompt: "Enter the letter of your choice.",
@@ -862,7 +862,7 @@ choice (C).`
     "b-04l": {
       kind: "practice", slug: "2004-lehigh-math-contest-31", answer: "12", prompt: "Enter a number.",
       hints: [String.raw`What kind of number is $2^8+2^{11}$, and what does the equation then say about $2^n$?`],
-      solution: String.raw`$2^8+2^{11}=256\cdot9=48^2$. If $48^2+2^n=m^2$, then $2^n=(m-48)(m+48)$. Both factors are powers of $2$, and their difference is $96$. So $2^s(2^t-1)=96=2^5\cdot3$, where $2^s$ is the smaller factor. This gives $s=5$ and $t=2$. The factors are $32$ and $128$, and $2^n=2^{12}$. The only solution is $n=12$. Check: $2304+4096=6400=80^2$.`
+      solution: String.raw`$2^8+2^{11}=256\cdot9=48^2$. If $48^2+2^n=m^2$, then $2^n=(m-48)(m+48)$. Both factors are powers of $2$, and their difference is $96$. So $2^s(2^t-1)=96=2^5\cdot3$, where $2^s$ is the smaller factor. This gives $s=5$ and $t=2$. The factors are $32$ and $128$, and $2^n=2^{12}$. The only solution is $n=12$. Check: $2{,}304+4{,}096=6{,}400=80^2$.`
     },
     "b-67a": {
       kind: "practice", slug: "1967-ahsme-31", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1171,7 +1171,7 @@ With $m$ digits there are $2^m$ such numbers. From $3$ on we need $m\ge2$. For $
       kind: "practice", slug: "2022-duke-math-meet-individual-6", answer: "1173", prompt: "Enter a number.",
       hints: [String.raw`What happens to the binary digits in one step?`],
       solution: String.raw`In base $2$ the step $4x+1$ appends $01$, and $8x+1$ appends $001$. So the last number is a $1$ followed by blocks $01$ and $001$. A number with ten binary digits that starts with $10$ is less than $768$. So the last number has at least eleven digits, a $1$ and ten more. With blocks of length $2$ and $3$ ten digits can be made from five blocks $01$, or from two blocks of each kind. To make the number small, the ones should come as late as possible. So the long blocks come first:
-$$\begin{aligned}1\,001\,001\,01\,01_2&=1024+128+16+4+1\\&=1173.\end{aligned}$$
+$$\begin{aligned}1{,}001{,}001\,01\,01_2&=1024+128+16+4+1\\&=1173.\end{aligned}$$
 The number before it is $\frac{1173-1}4=293$, so the game does not end earlier.`
     },
     "c-18s": {
@@ -1255,7 +1255,7 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     },
     "d-17a": {
       kind: "practice", slug: "2017-amc-8-4", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The product is close to $0.0003\cdot8000000=2400$, choice (D). More exactly, $0.000315\cdot7900000$ is about $2490$. The nearest other choice is $2100$, and it is much further away.`
+      solution: String.raw`The product is close to $0.0003\cdot8{,}000{,}000=2{,}400$, choice (D). More exactly, $0.000315\cdot7{,}900{,}000$ is about $2{,}490$. The nearest other choice is $2{,}100$, and it is much further away.`
     },
     "d-86a": {
       kind: "practice", slug: "1986-ajhsme-7", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1339,7 +1339,7 @@ Both hold for $\frac5{14}\le c<\frac38$. Now $20c$ is at least $\frac{100}{14}=7
     },
     "d-14u": {
       kind: "practice", slug: "2014-umd-hsmc-part-i-7", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\pi>3$ gives $A>600=C$. For $B$ we take the square: $B^2=1.5^3\cdot266\cdot400=3.375\cdot106400=359100$. This is less than $600^2=360000$. So $B<C<A$, choice (E).`
+      solution: String.raw`$\pi>3$ gives $A>600=C$. For $B$ we take the square: $B^2=1.5^3\cdot266\cdot400=3.375\cdot106{,}400=359{,}100$. This is less than $600^2=360{,}000$. So $B<C<A$, choice (E).`
     },
     "d-10u": {
       kind: "practice", slug: "2010-utah-state-math-contest-senior-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1367,11 +1367,11 @@ On division by $3$ the numbers $84$ and $27$ leave $0$, $133$ leaves $1$, and $1
     "d-21a": {
       kind: "practice", slug: "2021-spring-amc-10a-16", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How many numbers of the list are at most $n$?`],
-      solution: String.raw`There are $\frac{200\cdot201}2=20100$ numbers, so we look for the numbers $10050$ and $10051$ in the list. Up to the last $n$ the list has $\frac{n(n+1)}2$ numbers. This should be close to $10050$, so $n^2$ is close to $20100$, and $141^2=19881$. For $n=141$ we get $10011$, and for $n=142$ we get $10153$. So both numbers are $142$, choice (C).`
+      solution: String.raw`There are $\frac{200\cdot201}2=20{,}100$ numbers, so we look for the numbers $10{,}050$ and $10{,}051$ in the list. Up to the last $n$ the list has $\frac{n(n+1)}2$ numbers. This should be close to $10{,}050$, so $n^2$ is close to $20{,}100$, and $141^2=19{,}881$. For $n=141$ we get $10{,}011$, and for $n=142$ we get $10{,}153$. So both numbers are $142$, choice (C).`
     },
     "d-25u": {
       kind: "practice", slug: "2025-umd-hsmc-part-i-15", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The number $1$ is a perfect power. For the others we look at the exponents $2,3,5,7$, since every larger exponent below $10$ is a multiple of one of them. There are $30$ squares from $2^2$ to $31^2=961$. There are $9$ cubes from $2^3$ to $10^3$, but $64$ and $729$ are squares, so $7$ are new. The fifth powers $32$ and $243$ and the seventh power $128$ are new. $4^5=1024$ is too large. Together there are $1+30+7+2+1=41$, choice (E).`
+      solution: String.raw`The number $1$ is a perfect power. For the others we look at the exponents $2,3,5,7$, since every larger exponent below $10$ is a multiple of one of them. There are $30$ squares from $2^2$ to $31^2=961$. There are $9$ cubes from $2^3$ to $10^3$, but $64$ and $729$ are squares, so $7$ are new. The fifth powers $32$ and $243$ and the seventh power $128$ are new. $4^5=1{,}024$ is too large. Together there are $1+30+7+2+1=41$, choice (E).`
     },
     "d-97v": {
       kind: "practice", slug: "1997-umd-hsmc-part-i-23", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1383,7 +1383,7 @@ On division by $3$ the numbers $84$ and $27$ leave $0$, $133$ leaves $1$, and $1
       hints: [String.raw`Between $m^2$ and the first integer after it there must be room. When does the upper bound pass $m^2+1$?`],
       solution: String.raw`The interval begins just above $m^2$. The upper end is $m^2+\frac{2m}{2020}+\frac1{2020^2}$. For $m\le1009$ this is at most $m^2+\frac{2018}{2020}+\frac1{2020^2}$, which is less than $m^2+1$. So there is no integer in the interval. For $m=1010$ it is $m^2+1+\frac1{2020^2}$, so it is greater than $m^2+1$. The lower end is
 $$m^2+\frac{2020}{2021}+\frac1{2021^2}<m^2+1,$$
-because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1020101$.`
+because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1{,}020{,}101$.`
     },
     "r-24f": {
       kind: "practice", slug: "2024-fermat-contest-6", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1421,7 +1421,7 @@ because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1020101$.`
     },
     "r-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-19", answer: "1807", prompt: "Enter a number.",
-      solution: String.raw`If $\lfloor\sqrt n\rfloor=k$, then $k^2\le n\le k^2+2k$. In this block $k^2$, $k^2+k$ and $k^2+2k$ are multiples of $k$, so three numbers. $603^2=363609$ is less than $363636$. The blocks $k=1,\dots,602$ are complete and give $1806$. In the last block $363609$ counts, but $363609+603$ is too large. The count is $1807$.`
+      solution: String.raw`If $\lfloor\sqrt n\rfloor=k$, then $k^2\le n\le k^2+2k$. In this block $k^2$, $k^2+k$ and $k^2+2k$ are multiples of $k$, so three numbers. $603^2=363609$ is less than $363636$. The blocks $k=1,\dots,602$ are complete and give $1{,}806$. In the last block $363609$ counts, but $363609+603$ is too large. The count is $1{,}807$.`
     },
     "r-pf": {
       kind: "practice", proof: true,
@@ -1473,11 +1473,11 @@ We add this for $i=1,\dots,k$. The floors cancel except for the first and the la
     "h-17h": {
       kind: "practice", slug: "2017-hmmt-november-general-6", answer: "1330", prompt: "Enter a number.",
       hints: [String.raw`If $n$ is not a square, how are $\lceil\sqrt n\rceil$ and $\lfloor\sqrt n\rfloor$ related?`, String.raw`For which $b$ do the outer floor and ceiling meet in the same integer $t$?`],
-      solution: String.raw`Let $b=\lfloor\sqrt n\rfloor$. If $n=b^2$, both sides are taken from the same number $b$. The floor and the ceiling of $\sqrt b$ are equal exactly when $b$ is a square, so when $n=t^4$. Up to $10000$ these are $10$ numbers.
+      solution: String.raw`Let $b=\lfloor\sqrt n\rfloor$. If $n=b^2$, both sides are taken from the same number $b$. The floor and the ceiling of $\sqrt b$ are equal exactly when $b$ is a square, so when $n=t^4$. Up to $10{,}000$ these are $10$ numbers.
 
 If $n$ is not a square, we need $\lfloor\sqrt{b+1}\rfloor=\lceil\sqrt b\rceil$. Call this $t$. Then $t^2\le b+1$ and $b\le t^2$. So $b=t^2$ or $b=t^2-1$. Both work: for $b=t^2$ both sides are $t$, and for $b=t^2-1$, with $t\ge2$, we have $\sqrt{b+1}=t$, and $\sqrt b$ is rounded up to $t$.
 
-Between $b^2$ and $(b+1)^2$ there are $2b$ numbers. Here $b\le99$. For $b=t^2$ with $t=1,\dots,9$ we get $2\cdot285=570$. For $b=t^2-1$ with $t=2,\dots,10$ we get $2\cdot(384-9)=750$. The total is $10+570+750=1330$.`
+Between $b^2$ and $(b+1)^2$ there are $2b$ numbers. Here $b\le99$. For $b=t^2$ with $t=1,\dots,9$ we get $2\cdot285=570$. For $b=t^2-1$ with $t=2,\dots,10$ we get $2\cdot(384-9)=750$. The total is $10+570+750=1{,}330$.`
     },
     "h-13r": {
       kind: "practice", slug: "2013-arml-local-individual-10", answer: "5,14,21", prompt: "Enter all values, separated by commas.",
@@ -1505,9 +1505,9 @@ For example, $M_{15}=225=15\cdot15$ gives $M_{14}\le15\cdot16-2=238=14\cdot17$. 
     "h-12r": {
       kind: "practice", slug: "2012-arml-individual-6", answer: "4096", prompt: "Enter a number.",
       hints: [String.raw`The eight numbers get smaller from left to right. How large must the last ones be?`, String.raw`Suppose first that $\lfloor\sqrt[8]n\rfloor=1$. What follows for $\lfloor\sqrt[6]n\rfloor$?`],
-      solution: String.raw`The numbers never increase from left to right. If they are distinct, each one is at least $1$ more than the next. If the last one is $1$, then $n<2^8=256$. But then $\lfloor\sqrt[7]n\rfloor\ge2$ and $\lfloor\sqrt[6]n\rfloor\ge3$, so $n\ge3^6=729$, a contradiction. So the last one is at least $2$, the one before at least $3$, and $\lfloor\sqrt[6]n\rfloor\ge4$. This gives $n\ge4^6=4096$.
+      solution: String.raw`The numbers never increase from left to right. If they are distinct, each one is at least $1$ more than the next. If the last one is $1$, then $n<2^8=256$. But then $\lfloor\sqrt[7]n\rfloor\ge2$ and $\lfloor\sqrt[6]n\rfloor\ge3$, so $n\ge3^6=729$, a contradiction. So the last one is at least $2$, the one before at least $3$, and $\lfloor\sqrt[6]n\rfloor\ge4$. This gives $n\ge4^6=4{,}096$.
 
-Now we check $n=4096=2^{12}$. The numbers are $4096$, $64$, $16$, $8$, then $5$ because $5^5=3125$ and $6^5=7776$, then $4$, then $3$ because $3^7=2187$ and $4^7=16384$, and $2$ because $3^8=6561$. They are distinct, so the answer is $4096$.`
+Now we check $n=4{,}096=2^{12}$. The numbers are $4{,}096$, $64$, $16$, $8$, then $5$ because $5^5=3{,}125$ and $6^5=7{,}776$, then $4$, then $3$ because $3^7=2{,}187$ and $4^7=16{,}384$, and $2$ because $3^8=6{,}561$. They are distinct, so the answer is $4{,}096$.`
     },
     "h-02a": {
       kind: "practice", slug: "2002-aime-ii-8", answer: "49", prompt: "Enter a number.",
@@ -1521,9 +1521,9 @@ The integers $44,43,42,41$ belong to $k=45,46,47,48$. For $k=49$ the interval go
     "h-13h": {
       kind: "practice", slug: "2013-hmmt-february-algebra-6", answer: "10100", prompt: "Enter a number.",
       hints: [String.raw`Let $f(n)$ be the right side minus the floor on the left. What happens to $f$ when $n$ grows by $100\cdot101$?`],
-      solution: String.raw`Let $f(n)=\lceil\frac{99n}{100}\rceil-\lfloor\frac{100n}{101}\rfloor$. We look for all $n$ with $f(n)=1$. Now we replace $n$ by $n+10100$. The first fraction grows by $99\cdot101=9999$ and the second by $100\cdot100=10000$. These are integers, so we can take them out of the ceiling and the floor. So
-$$f(n+10100)=f(n)-1.$$
-Take all integers with the same remainder on division by $10100$. From one to the next, $f$ goes down by exactly $1$. So each value occurs exactly once, also the value $1$. There are $10100$ remainders, so there are $10100$ integers $n$.`
+      solution: String.raw`Let $f(n)=\lceil\frac{99n}{100}\rceil-\lfloor\frac{100n}{101}\rfloor$. We look for all $n$ with $f(n)=1$. Now we replace $n$ by $n+10{,}100$. The first fraction grows by $99\cdot101=9{,}999$ and the second by $100\cdot100=10{,}000$. These are integers, so we can take them out of the ceiling and the floor. So
+$$f(n+10{,}100)=f(n)-1.$$
+Take all integers with the same remainder on division by $10{,}100$. From one to the next, $f$ goes down by exactly $1$. So each value occurs exactly once, also the value $1$. There are $10{,}100$ remainders, so there are $10{,}100$ integers $n$.`
     }
   },
   review: { title: "Review Problems", items: ["r-24f", "r-13", "r-19a", "r-20a", "r-o1", "r-12a", "r-10a", "r-18a", "r-19l", "r-pf", "r-02l", "r-12c", "r-16r", "r-15a"] },

@@ -81,7 +81,7 @@ This {{go:N1.5:thm-rep|repeating decimal}} is $\frac{12}{99}=\frac4{33}$, in low
 
 So $n$ ends in a $3$ and then some nines, perhaps none. We count by the number of nines:
 
-- ending $3$: $1000$ numbers below $10\,000$,
+- ending $3$: $1000$ numbers below $10{,}000$,
 - ending $39$: $100$ numbers,
 - ending $399$: $10$ numbers,
 - $3999$: one number.
@@ -124,7 +124,7 @@ So $N$ is a divisor of $45$. But a remainder is smaller than the divisor, so $N>
       answer: "432", prompt: "Enter a number.",
       solution: String.raw`The number of divisors is a product of exponents plus $1$. $20=10\cdot2=5\cdot4=5\cdot2\cdot2$, so the exponents are $(19)$, $(9,1)$, $(4,3)$ or $(4,1,1)$. The number is a multiple of $2\cdot3^2$. So it has at least two primes, and the exponent of $3$ is at least $2$.
 
-- $(9,1)$: the $3$ needs the exponent $9$. This gives $2\cdot3^9$, more than $30\,000$.
+- $(9,1)$: the $3$ needs the exponent $9$. This gives $2\cdot3^9$, more than $30{,}000$.
 - $(4,3)$: $2^4\cdot3^3=432$ or $2^3\cdot3^4=648$.
 - $(4,1,1)$: the $3$ needs the exponent $4$, so the smallest is $2\cdot3^4\cdot5=810$.
 
@@ -269,8 +269,8 @@ $H=D$ would give $T=-D$, and this is not an age. So $H=4D$ and $T=5D$. All ages 
       answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The first two digits are a square $a^2$. How far can the whole square $n^2$ be from $(100a)^2$?`, String.raw`Write $n=100a+k$ and look at each block of two digits.`],
       solution: String.raw`Let the first two digits be $a^2$, so $a$ is from $4$ to $9$. Then $n^2$ lies between $(100a)^2$ and $(100a)^2+10^4$. Let $n=100a+k$:
-$$n^2=10\,000a^2+200ak+k^2.$$
-From $200ak<10\,000$ we get $ak<50$, so $k\le12$. The last two digits are those of $k^2$. They must be a square without a $0$, so $k=4,\dots,9$. ($k=11$ and $k=12$ give $21$ and $44$.)
+$$n^2=10{,}000a^2+200ak+k^2.$$
+From $200ak<10{,}000$ we get $ak<50$, so $k\le12$. The last two digits are those of $k^2$. They must be a square without a $0$, so $k=4,\dots,9$. ($k=11$ and $k=12$ give $21$ and $44$.)
 
 Then $k^2$ stays below $100$, and the middle two digits are $2ak$. This must be one of $16,25,36,49,64,81$, and it is even: $ak=8$, $18$ or $32$. With $a$ and $k$ from $4$ to $9$ only $32=4\cdot8=8\cdot4$ is possible. So there are $2$ numbers, choice (B): $408^2=166464$ and $804^2=646416$.`
     },

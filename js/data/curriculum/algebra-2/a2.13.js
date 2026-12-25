@@ -425,7 +425,7 @@ so $3e_3=-\frac3{16}$ and $abc=e_3=-\frac1{16}$: choice (B).`
     "p-amc20": {
       kind: "practice", slug: "2020-amc-10a-14",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Over the common denominator $x^2y^2=4$, the expression is $x+y+\frac{x^5+y^5}{4}$. With $s=4$, $q=-2$, the power sums satisfy $p_k=4p_{k-1}+2p_{k-2}$, from $p_0=2$, $p_1=4$: $p_2=20$, $p_3=88$, $p_4=392$, $p_5=1744$. So the value is $4+436=440$: choice (D).`
+      solution: String.raw`Over the common denominator $x^2y^2=4$, the expression is $x+y+\frac{x^5+y^5}{4}$. With $s=4$, $q=-2$, the power sums satisfy $p_k=4p_{k-1}+2p_{k-2}$, from $p_0=2$, $p_1=4$: $p_2=20$, $p_3=88$, $p_4=392$, $p_5=1{,}744$. So the value is $4+436=440$: choice (D).`
     },
     "p-smt22": {
       kind: "practice", slug: "2022-smt-general-11",
@@ -524,8 +524,8 @@ and $f(-2)=1004$: choice (A).`
       solution: String.raw`__A difference polynomial.__ $g(x)=f(x+6)-f(x)$ has degree $5$, and the data say $g(k)=k^4$ for $k=1,\dots,5$. So $g(x)-x^4$, of degree $5$, vanishes at $1,\dots,5$:
 $$\begin{aligned}g(x)&=x^4+c(x-1)(x-2)\\&\qquad\cdot(x-3)(x-4)(x-5).\end{aligned}$$
 
-__Telescope.__ $f(15)-f(-3)=g(9)+g(3)+g(-3)$. The products are $8\cdot7\cdot6\cdot5\cdot4=6720$ at $9$, $0$ at $3$, and $(-4)(-5)(-6)(-7)(-8)=-6720$ at $-3$, so $c$ cancels:
-$$\begin{aligned}f(15)-f(-3)&=9^4+3^4+(-3)^4\\&=6561+81+81=6723.\end{aligned}$$`
+__Telescope.__ $f(15)-f(-3)=g(9)+g(3)+g(-3)$. The products are $8\cdot7\cdot6\cdot5\cdot4=6{,}720$ at $9$, $0$ at $3$, and $(-4)(-5)(-6)(-7)(-8)=-6{,}720$ at $-3$, so $c$ cancels:
+$$\begin{aligned}f(15)-f(-3)&=9^4+3^4+(-3)^4\\&=6{,}561+81+81=6{,}723.\end{aligned}$$`
     },
     "c-rrt": {
       kind: "checkpoint",
@@ -550,9 +550,9 @@ __The count.__ The absolute values multiply to $6$ and are $1$, $1$, $6$ or $1$,
     "ex-smt19": {
       kind: "example", slug: "2019-smt-algebra-4",
       title: "A sum of cube roots",
-      solution: String.raw`Let $u$, $v$ be the two cube roots and $t=u+v$. Then $u^3+v^3=700$ and $uv=\sqrt[3]{350^2-90^2\cdot15}=\sqrt[3]{1000}=10$. So
+      solution: String.raw`Let $u$, $v$ be the two cube roots and $t=u+v$. Then $u^3+v^3=700$ and $uv=\sqrt[3]{350^2-90^2\cdot15}=\sqrt[3]{1{,}000}=10$. So
 $$t^3=u^3+v^3+3uv(u+v)=700+30t.$$
-By {{ref:thm-rrt}} an integer root of $t^3-30t-700$ divides $700$, and $t=10$ works: $1000-300-700=0$. The other factor $t^2+10t+70$ has negative discriminant, so $10$ is the only real root, and $t=10$.`
+By {{ref:thm-rrt}} an integer root of $t^3-30t-700$ divides $700$, and $t=10$ works: $1{,}000-300-700=0$. The other factor $t^2+10t+70$ has negative discriminant, so $10$ is the only real root, and $t=10$.`
     },
     "p-mmaths15": {
       kind: "practice", slug: "2015-mmaths-individual-3",
@@ -591,7 +591,7 @@ The tempting "yes, by part 1" forgets that part 1 says nothing about whether $Q(
       title: "Values that must be multiples",
       solution: String.raw`__Divisibility.__ By {{ref:thm-diff}}, $7-1\mid f(7)-f(1)=f(7)$ and $8-1\mid f(8)$. The only multiple of $6$ strictly between $50$ and $60$ is $54$, and the only multiple of $7$ between $70$ and $80$ is $77$.
 
-__The polynomial.__ $f(x)=(x-1)(ax+d)$ with integers $a$, $d$. Then $6(7a+d)=54$ and $7(8a+d)=77$, so $7a+d=9$ and $8a+d=11$: $a=2$, $d=-5$. So $f(x)=(x-1)(2x-5)$ and $f(100)=99\cdot195=19305$, between $15000$ and $20000$: $k=3$, choice (C).`
+__The polynomial.__ $f(x)=(x-1)(ax+d)$ with integers $a$, $d$. Then $6(7a+d)=54$ and $7(8a+d)=77$, so $7a+d=9$ and $8a+d=11$: $a=2$, $d=-5$. So $f(x)=(x-1)(2x-5)$ and $f(100)=99\cdot195=19{,}305$, between $15{,}000$ and $20{,}000$: $k=3$, choice (C).`
     },
     "c-multi": {
       kind: "checkpoint",
@@ -812,7 +812,7 @@ Then $\sum\frac1{y_i}=\frac{e_2}{e_3}=\frac{67}{-109}=-\frac{67}{109}$.`
       solution: String.raw`__Factor.__ With $b=3$, $x^4+324=\left(x^2-6x+18\right)\left(x^2+6x+18\right)=\left((x-3)^2+9\right)\left((x+3)^2+9\right)$.
 
 __Telescope.__ Write $g(m)=m^2+9$. The numerator's $x=10,22,34,46,58$ give the factors $g(7)g(13),\ g(19)g(25),\ \dots,\ g(55)g(61)$; the denominator's $x=4,16,28,40,52$ give $g(1)g(7),\ g(13)g(19),\ \dots,\ g(49)g(55)$. Every factor cancels except $g(61)$ above and $g(1)$ below:
-$$\frac{g(61)}{g(1)}=\frac{3730}{10}=373.$$`
+$$\frac{g(61)}{g(1)}=\frac{3{,}730}{10}=373.$$`
     },
     "ch-hmmt21": {
       kind: "practice", slug: "2021-hmmt-february-algebra-and-number-theory-4",

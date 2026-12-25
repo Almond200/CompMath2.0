@@ -454,7 +454,7 @@ Check with coterminal angles: $-\frac{9\pi}2=-2\cdot2\pi-\frac\pi2$, a quarter-t
 
 __The two clocks.__ Measure time $t$ in minutes from noon. On the correct clock the minute hand gains $6^\circ-0.5^\circ=5.5^\circ$ a minute on the hour hand, so $\varphi=5.5t$; on the slow clock $\psi=2.75t$. The angles agree when
 $$2.75t\equiv0\quad\text{or}\quad8.25t\equiv0\pmod{360},$$
-that is, when $t$ is a multiple of $\frac{1440}{11}$ or of $\frac{480}{11}$. Every multiple of $\frac{1440}{11}=3\cdot\frac{480}{11}$ is also a multiple of $\frac{480}{11}$, so the times are the multiples of $\frac{480}{11}$ minutes. A day lasts $1440=33\cdot\frac{480}{11}$ minutes, so it contains $33$ of them.`
+that is, when $t$ is a multiple of $\frac{1{,}440}{11}$ or of $\frac{480}{11}$. Every multiple of $\frac{1{,}440}{11}=3\cdot\frac{480}{11}$ is also a multiple of $\frac{480}{11}$, so the times are the multiples of $\frac{480}{11}$ minutes. A day lasts $1{,}440=33\cdot\frac{480}{11}$ minutes, so it contains $33$ of them.`
     },
     "c-point": {
       kind: "checkpoint",
@@ -699,7 +699,7 @@ Choice (B). Neither $\tan20^\circ$ nor $\tan25^\circ$ has a simple exact value, 
       title: "An angle split by an altitude",
       solution: String.raw`Let $D$ be the foot of the altitude, with $BD=3$ and $DC=17$, and let $h=AD$ ({{ref:fig:ex-aime88}}). The altitude splits $\angle CAB$ into the acute angles of the right triangles $ABD$ and $ACD$, whose tangents are $\frac3h$ and $\frac{17}h$. By {{ref:thm-tan}},
 $$\frac{22}7=\frac{\frac3h+\frac{17}h}{1-\frac{51}{h^2}}=\frac{20h}{h^2-51}.$$
-So $22h^2-140h-1122=0$, that is, $11h^2-70h-561=(11h+51)(h-11)=0$, and $h=11$. The area is $\frac12\cdot20\cdot11=110$.
+So $22h^2-140h-1{,}122=0$, that is, $11h^2-70h-561=(11h+51)(h-11)=0$, and $h=11$. The area is $\frac12\cdot20\cdot11=110$.
 
 {{fig:ex-aime88}}`
     },
@@ -921,7 +921,7 @@ Which of the two is the triangle's angle? $OB^2+BC^2=20+2<26=OC^2$, so the angle
       answer: "159", prompt: "Enter the integer.",
       solution: String.raw`Divide the numerator and the denominator by $\cos96^\circ\ne0$:
 $$\begin{aligned}&\frac{\cos96^\circ+\sin96^\circ}{\cos96^\circ-\sin96^\circ}\\&=\frac{1+\tan96^\circ}{1-\tan96^\circ}\\&=\tan\left(45^\circ+96^\circ\right)=\tan141^\circ.\end{aligned}$$
-Two angles have the same tangent exactly when they differ by a multiple of $180^\circ$ (A2.16.3), so $19x\equiv141\pmod{180}$. Since $19\cdot19=361\equiv1\pmod{180}$, multiply by $19$: $x\equiv19\cdot141=2679\equiv159\pmod{180}$. The smallest positive solution is $159$.`
+Two angles have the same tangent exactly when they differ by a multiple of $180^\circ$ (A2.16.3), so $19x\equiv141\pmod{180}$. Since $19\cdot19=361\equiv1\pmod{180}$, multiply by $19$: $x\equiv19\cdot141=2{,}679\equiv159\pmod{180}$. The smallest positive solution is $159$.`
     },
     "r-amc24": {
       kind: "practice", slug: "2024-amc-12b-21",

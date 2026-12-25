@@ -423,7 +423,7 @@ The configuration exists: a circle of radius about $6.92$ fits all the data ({{r
       kind: "practice",
       answer: "34560/169",
       problem: String.raw`Find the sum of the areas of all triangles $ABC$, up to congruence, with circumradius $13$, $BC=24$ and $CA=10$.`,
-      solution: String.raw`By {{ref:chord}}, $\sin A=\tfrac{24}{26}=\tfrac{12}{13}$ and $\sin B=\tfrac{10}{26}=\tfrac5{13}$. Since $BC>CA$, $B$ is acute, $\cos B=\tfrac{12}{13}$, and $\cos A=\pm\tfrac5{13}$. Then $\sin C=\tfrac{144}{169}\pm\tfrac{25}{169}$, which is $1$ or $\tfrac{119}{169}$, and both triangles exist ({{ref:fig:two13}}). The areas $120\sin C$ are $120$ and $\tfrac{14280}{169}$, with sum $\tfrac{34560}{169}$.
+      solution: String.raw`By {{ref:chord}}, $\sin A=\tfrac{24}{26}=\tfrac{12}{13}$ and $\sin B=\tfrac{10}{26}=\tfrac5{13}$. Since $BC>CA$, $B$ is acute, $\cos B=\tfrac{12}{13}$, and $\cos A=\pm\tfrac5{13}$. Then $\sin C=\tfrac{144}{169}\pm\tfrac{25}{169}$, which is $1$ or $\tfrac{119}{169}$, and both triangles exist ({{ref:fig:two13}}). The areas $120\sin C$ are $120$ and $\tfrac{14{,}280}{169}$, with sum $\tfrac{34{,}560}{169}$.
 
 {{fig:two13}}`
     },
@@ -760,7 +760,7 @@ In triangle $BCD$, $\angle BCD=165^\circ$ and $BD^2=x^2+y^2-2xy\cos165^\circ$, w
       answer: "A",
       q: String.raw`A walker takes steps of length $1$ and turns $50^\circ$ to the left after each step. Which statement is true?`,
       choices: [String.raw`The walker first returns to the start after $36$ steps.`, String.raw`The walker never returns, because $50$ does not divide $360$.`, String.raw`The walker returns after $8$ steps, when the turns pass $360^\circ$.`, String.raw`The walker returns after $7$ steps, the nearest whole number to $\tfrac{360}{50}$.`],
-      solution: String.raw`Choice A ({{ref:fig:c-drift}}). The steps point at $0^\circ,50^\circ,100^\circ,\dots$, so by {{ref:closure}} the walker is back after $n$ steps exactly when $\sum_{k=0}^{n-1}\cos50k^\circ$ and $\sum_{k=0}^{n-1}\sin50k^\circ$ are both $0$. These are the coordinates of a sum of unit vectors whose directions advance by $50^\circ$, and such a sum is $0$ exactly when the directions spread evenly around the circle, that is, when $50n$ is a multiple of $360$. The least such $n$ is $36$, after $1800^\circ$ of turning. After $8$ steps the turns have passed $360^\circ$, but the steps do not balance.
+      solution: String.raw`Choice A ({{ref:fig:c-drift}}). The steps point at $0^\circ,50^\circ,100^\circ,\dots$, so by {{ref:closure}} the walker is back after $n$ steps exactly when $\sum_{k=0}^{n-1}\cos50k^\circ$ and $\sum_{k=0}^{n-1}\sin50k^\circ$ are both $0$. These are the coordinates of a sum of unit vectors whose directions advance by $50^\circ$, and such a sum is $0$ exactly when the directions spread evenly around the circle, that is, when $50n$ is a multiple of $360$. The least such $n$ is $36$, after $1{,}800^\circ$ of turning. After $8$ steps the turns have passed $360^\circ$, but the steps do not balance.
 
 {{fig:c-drift}}`
     },

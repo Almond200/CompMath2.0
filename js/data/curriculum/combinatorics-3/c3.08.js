@@ -332,7 +332,7 @@ $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{1
       title: "A vertex of degree three",
       answer: "2160",
       problem: String.raw`How many trees on the vertices $1,\dots,7$ have vertex $1$ of degree $3$?`,
-      solution: String.raw`By {{ref:pruefer}}, these are the sequences of length $5$ in which $1$ appears exactly $3-1=2$ times: choose the two positions, $\binom52=10$, and fill the other three with the labels $2,\dots,7$, $6^3$ ways. The count is $10\cdot216=\boxed{2160}$. {{ref:fig:tree7}} shows one of these trees.
+      solution: String.raw`By {{ref:pruefer}}, these are the sequences of length $5$ in which $1$ appears exactly $3-1=2$ times: choose the two positions, $\binom52=10$, and fill the other three with the labels $2,\dots,7$, $6^3$ ways. The count is $10\cdot216=\boxed{2{,}160}$. {{ref:fig:tree7}} shows one of these trees.
 
 {{fig:tree7}}`
     },
@@ -346,14 +346,14 @@ $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{1
       kind: "practice",
       slug: "2017-bmt-discrete-math-6",
       answer: "1296",
-      solution: String.raw`Draw an arrow from $s$ to $f(s)$. Since $f^5(1)=1$ and $f^5(f(1))=f(1)$ must also be $1$, $f(1)=1$, a loop at $1$. Every other element reaches $1$, so the arrows form a tree on $\{1,\dots,6\}$ with every arrow pointing toward $1$; a path to $1$ has at most $5$ steps, so the condition holds automatically. Conversely each tree on the six labels, directed toward $1$, gives one such $f$. So the answer is the number of trees, $6^4=\boxed{1296}$.`
+      solution: String.raw`Draw an arrow from $s$ to $f(s)$. Since $f^5(1)=1$ and $f^5(f(1))=f(1)$ must also be $1$, $f(1)=1$, a loop at $1$. Every other element reaches $1$, so the arrows form a tree on $\{1,\dots,6\}$ with every arrow pointing toward $1$; a path to $1$ has at most $5$ steps, so the condition holds automatically. Conversely each tree on the six labels, directed toward $1$, gives one such $f$. So the answer is the number of trees, $6^4=\boxed{1{,}296}$.`
     },
     "p-forbid": {
       kind: "practice",
       title: "Avoiding one edge",
       answer: "864",
       problem: String.raw`How many trees on the vertices $1,\dots,6$ do not contain the edge $\{1,2\}$?`,
-      solution: String.raw`By the symmetry argument after {{ref:degrees}}, each edge lies in $2\cdot6^{3}=432$ of the $6^4=1296$ trees. So $1296-432=\boxed{864}$ avoid it.`
+      solution: String.raw`By the symmetry argument after {{ref:degrees}}, each edge lies in $2\cdot6^{3}=432$ of the $6^4=1{,}296$ trees. So $1{,}296-432=\boxed{864}$ avoid it.`
     },
     "p-twodeg": {
       kind: "practice",
@@ -409,7 +409,7 @@ __The count.__ The $5$-cycles on $5$ labeled vertices number $\frac{4!}2=\boxed{
       answer: "1019090",
       solution: String.raw`__The structure.__ Fix a vertex $v$, and let $X$ be the other vertices joined to $v$ by a marked edge and $Y$ the rest. For $u,w\ne v$, the triangle $vuw$ has an odd number of marked edges, so $uw$ is marked exactly when $vu$ and $vw$ are both marked or both unmarked: when $u$ and $w$ lie in the same class. So the marked edges are the edges inside $X\cup\{v\}$ and the edges inside $Y$. Conversely, for any split of the vertices into two classes, marking the edges inside each class gives every triangle $1$ or $3$ marked edges.
 
-__The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2+\binom{2020-a}2$, smallest when $a=1010$: $2\binom{1010}2=1010\cdot1009=\boxed{1019090}$. Here the parity condition, not a matching or an extremal theorem, gives the right model. {{ref:fig:parity}} shows the structure for seven vertices.
+__The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2+\binom{2020-a}2$, smallest when $a=1010$: $2\binom{1010}2=1010\cdot1009=\boxed{1{,}019{,}090}$. Here the parity condition, not a matching or an extremal theorem, gives the right model. {{ref:fig:parity}} shows the structure for seven vertices.
 
 {{fig:parity}}`
     },
@@ -618,7 +618,7 @@ __Construction.__ The order $2,4,1,5,3$ gives $2+3+4+2=\boxed{11}$. {{ref:fig:pa
       hints: [String.raw`If the $5$ tests are vertices and each student is an edge joining the two tests the student takes, what must this graph look like, and how many students are there per edge?`],
       solution: String.raw`__A graph.__ Join the two tests chosen by each student: $5$ edges (labeled by the students) on $5$ test vertices, each vertex of degree $2$, possibly with a double edge (two students with the same pair). So the graph is a union of cycles covering the tests, where a "cycle" of length $2$ is a double edge.
 
-__Cycle types.__ A $5$-cycle: $\frac{4!}2=12$ cycles, and $5!$ ways to put the students on the edges: $1440$. A triangle and a double edge: $\binom53=10$ choices, $1$ triangle each, $5!=120$ ways to assign students, divided by $2$ for the two students on the double edge being an unordered pair: $10\cdot60=600$. The total is $1440+600=\boxed{2040}$.`
+__Cycle types.__ A $5$-cycle: $\frac{4!}2=12$ cycles, and $5!$ ways to put the students on the edges: $1{,}440$. A triangle and a double edge: $\binom53=10$ choices, $1$ triangle each, $5!=120$ ways to assign students, divided by $2$ for the two students on the double edge being an unordered pair: $10\cdot60=600$. The total is $1{,}440+600=\boxed{2{,}040}$.`
     },
     "h-cmimc6": {
       kind: "practice",

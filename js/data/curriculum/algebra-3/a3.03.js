@@ -686,7 +686,7 @@ __Eliminate $\sqrt3$.__ $\alpha^3-9\alpha=2\sqrt2$, so $P(x)=\dfrac{x^3-9x}2$ sa
 
 __Least degree, and only one.__ Suppose a rational polynomial $p+q\alpha+r\alpha^2$ of degree at most $2$ worked. It equals $(p+5r)+q\sqrt2+q\sqrt3+2r\sqrt6$, so it equals $\sqrt2$ only if $(p+5r)+(q-1)\sqrt2+q\sqrt3+2r\sqrt6=0$. By {{ref:lem-indep}} this needs $q=1$ and $q=0$ at once, so no such polynomial exists. A second polynomial of degree at most $3$ with value $\sqrt2$ at $\alpha$ would agree with $P$ at $\alpha$, and so would equal $P$, by the lemma's second consequence.
 
-So $P$ is the least-degree polynomial, and $P(10)=\dfrac{1000-90}2=455$.`,
+So $P$ is the least-degree polynomial, and $P(10)=\dfrac{1{,}000-90}2=455$.`,
     },
     "c-pal": {
       kind: "checkpoint",
@@ -705,7 +705,7 @@ __When are there exactly seven?__ Eight values, exactly one coincidence. A coinc
 
 __The forced condition.__ With $a+b+c=0$, let $p=ab+bc+ca$ and $q=abc$. Then
 $$\begin{gathered}a^2+b^2+c^2=-2p,\qquad a^2b^2c^2=q^2,\\a^2b^2+b^2c^2+c^2a^2=p^2-2q(a+b+c)=p^2.\end{gathered}$$
-By Vieta for the given cubic: $-2p=\tfrac n6$, $p^2=n-11$, $q^2=400$. Eliminating $p$: $\tfrac{n^2}{144}=n-11$, so $n^2-144n+1584=0$ and $n=132$ or $n=12$.
+By Vieta for the given cubic: $-2p=\tfrac n6$, $p^2=n-11$, $q^2=400$. Eliminating $p$: $\tfrac{n^2}{144}=n-11$, so $n^2-144n+1{,}584=0$ and $n=132$ or $n=12$.
 
 __Existence.__ For $n=132$: $p=-11$, $q=\pm20$, so $a,b,c$ are the roots of $t^3-11t-20=(t-4)(t^2+4t+5)$: $4$ and $-2\pm i$. Their squares $16$ and $3\mp4i$ are the roots of the given cubic, and the eight signed sums take exactly seven values (only $\pm(a+b+c)$ coincide). So the greatest $n$ is $132$.
 
@@ -729,7 +729,7 @@ __Nothing of lower degree.__ $\alpha^3=\alpha\cdot\alpha^2=46\sqrt7+34\sqrt{13}$
 $$\begin{aligned}&(d_0+20d_2)+(d_1+46d_3)\sqrt7\\&\quad+(d_1+34d_3)\sqrt{13}+2d_2\sqrt{91}=0.\end{aligned}$$
 By {{ref:lem-indep}} (with the primes $7$ and $13$), $d_2=0$, then $d_0=0$, and $d_1+46d_3=d_1+34d_3=0$ gives $d_1=d_3=0$. So no polynomial of degree below $4$ with rational, let alone integer, coefficients has root $\alpha$.
 
-A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a polynomial of degree at most $3$ vanishing at $\alpha$, which must be $0$. So $f=x^4-40x^2+36$ and $f(10)=6036$.`,
+A monic integer quartic $f$ with $f(\alpha)=0$ differs from $x^4-40x^2+36$ by a polynomial of degree at most $3$ vanishing at $\alpha$, which must be $0$. So $f=x^4-40x^2+36$ and $f(10)=6{,}036$.`,
     },
     "p-umd97": {
       kind: "practice",
@@ -912,7 +912,7 @@ __The values.__ $P(0)=c\cdot1\cdot2\cdot5\cdot10\cdot17=1700c$. Between $1$ and 
       hints: [String.raw`Every factor of $K$ appears twice in $K^2$. For a fixed $i$, the numbers $r_i+r_j$ are $r_i$ minus the roots of which polynomial?`],
       solution: String.raw`__Square the product over pairs.__ $K^2=\prod_{i\ne j}(r_i+r_j)$, the product over ordered pairs. For fixed $i$, $\prod_{j}(r_i+r_j)=-P(-r_i)=-(-r_i^7-7)=14$, including the term $j=i$, which is $2r_i$. So $\prod_{j\ne i}(r_i+r_j)=\tfrac{14}{2r_i}=\tfrac7{r_i}$.
 
-__Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfrac{7^7}7=7^6=117649$.`,
+__Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfrac{7^7}7=7^6=117{,}649$.`,
     },
     "ch-hmmt10": {
       kind: "practice",

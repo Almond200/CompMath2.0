@@ -502,7 +502,7 @@ The equation looked like one condition on three unknowns, which would leave many
     "p-lehigh99": {
       kind: "practice", slug: "1999-lehigh-math-contest-23",
       answer: "7", prompt: "Enter $n$.",
-      solution: String.raw`By the quotient law the left side is $\log\dfrac{225!}{223!}=\log(225\cdot224)=\log50400$. The right side is $\log\left(10\cdot n!\right)$. By {{ref:thm-one}}, $10\cdot n!=50400$, so $n!=5040=7!$, and $n=7$.`
+      solution: String.raw`By the quotient law the left side is $\log\dfrac{225!}{223!}=\log(225\cdot224)=\log50{,}400$. The right side is $\log\left(10\cdot n!\right)$. By {{ref:thm-one}}, $10\cdot n!=50{,}400$, so $n!=5{,}040=7!$, and $n=7$.`
     },
     "p-umd14": {
       kind: "practice", slug: "2014-umd-hsmc-part-i-8",
@@ -683,8 +683,8 @@ and their sum is $-s=\frac{13}{12}$. Each equation is $2a-s=\frac12$ and so on, 
       hints: [String.raw`In terms of the three logarithms, which symmetric expressions do the two conditions give?`],
       answer: "75", prompt: "Enter the value.",
       solution: String.raw`Let $a=\log x$, $b=\log y$, $c=\log z$. The first condition gives $a+b+c=81$. The second is $a(b+c)+bc=ab+bc+ca=468$. So
-$$\begin{aligned}a^2+b^2+c^2&=(a+b+c)^2-2(ab+bc+ca)\\&=6561-936=5625,\end{aligned}$$
-and the answer is $\sqrt{5625}=75$. (Such numbers exist: with $c=0$, $a$ and $b$ are the roots of $t^2-81t+468=0$, whose discriminant $6561-1872$ is positive.)`
+$$\begin{aligned}a^2+b^2+c^2&=(a+b+c)^2-2(ab+bc+ca)\\&=6{,}561-936=5{,}625,\end{aligned}$$
+and the answer is $\sqrt{5{,}625}=75$. (Such numbers exist: with $c=0$, $a$ and $b$ are the roots of $t^2-81t+468=0$, whose discriminant $6{,}561-1{,}872$ is positive.)`
     },
     "ch-amc23": {
       kind: "practice", slug: "2023-amc-12a-19",

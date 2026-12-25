@@ -12,7 +12,7 @@ window.MATH_CURRICULUM["combinatorics-1/C1.3"] = {
 
 We list all orders and shade the good ones ({{ref:fig:rows}}). There are $12$ of them, exactly half. Is it always half? With more friends there are more seats far away from Ben, so it should not be.
 
-A list with $24$ rows is fine, but for eight friends there are $40320$ orders. So we need a way to build only the good ones. For Ana and Ben there is a simple idea: they hold hands and move around as one person. For two people who do not want to sit together, the idea is a different one. And if people sit around a table, there is no first seat at all, so even the count without any rule changes.
+A list with $24$ rows is fine, but for eight friends there are $40{,}320$ orders. So we need a way to build only the good ones. For Ana and Ben there is a simple idea: they hold hands and move around as one person. For two people who do not want to sit together, the idea is a different one. And if people sit around a table, there is no first seat at all, so even the count without any rule changes.
 
 In this chapter the objects are arranged or distributed under rules. For each rule we look for a construction that makes every allowed outcome exactly once. If no such construction is in sight, we count what is forbidden and take it away.
 
@@ -32,7 +32,7 @@ In this chapter the objects are arranged or distributed under rules. For each ru
 
 Suppose some objects must stand next to each other. Then we tie them together into one __block__. First we arrange the blocks and the other objects in a row, and then we arrange the objects inside each block. From a finished row we can read both steps, so every allowed row is built exactly once.
 
-With eight people of whom Ana, Ben and Cal stay together, there are $6$ things to arrange, one block and five people, and $3!$ orders inside the block. So there are $6!\cdot3!=4320$ rows.
+With eight people of whom Ana, Ben and Cal stay together, there are $6$ things to arrange, one block and five people, and $3!$ orders inside the block. So there are $6!\cdot3!=4{,}320$ rows.
 
 {{item:ex-18a8}}
 
@@ -508,7 +508,7 @@ __Gaps.__ We place the Aggie and the Bumblebee first, in $2$ ways. They leave $3
     "ex-10pu": {
       kind: "example", slug: "2010-pumac-division-b-combinatorics-1",
       title: "Three tiring songs",
-      solution: String.raw`We arrange the $5$ other songs first, in $5!=120$ ways. They make $6$ gaps. The three tiring songs go into three different gaps. The first one has $6$ choices, the second $5$ and the third $4$. So there are $120\cdot6\cdot5\cdot4=14400$ setlists.`
+      solution: String.raw`We arrange the $5$ other songs first, in $5!=120$ ways. They make $6$ gaps. The three tiring songs go into three different gaps. The first one has $6$ choices, the second $5$ and the third $4$. So there are $120\cdot6\cdot5\cdot4=14{,}400$ setlists.`
     },
     "c-gap": {
       kind: "checkpoint",
@@ -542,7 +542,7 @@ The empty set belongs to the count, since it has no two consecutive elements.`
     },
     "a-12": {
       kind: "practice", slug: "2012-bmmt-individual-15", answer: "2400", prompt: "Enter a number.",
-      solution: String.raw`The other letters B, R, K, L, Y can be arranged in $5!=120$ ways. They make $6$ gaps, and we choose $3$ of them for the Es: $\binom63=20$. So there are $120\cdot20=2400$ ways.`
+      solution: String.raw`The other letters B, R, K, L, Y can be arranged in $5!=120$ ways. They make $6$ gaps, and we choose $3$ of them for the Es: $\binom63=20$. So there are $120\cdot20=2{,}400$ ways.`
     },
     "a-17": {
       kind: "practice", slug: "2017-bmmt-individual-20", answer: "34", prompt: "Enter a number.",
@@ -575,7 +575,7 @@ $$\begin{aligned}&\tbinom80+\tbinom71+\tbinom62+\tbinom53+\tbinom44\\&=1+7+15+10
     },
     "a-13": {
       kind: "practice", slug: "2013-smt-general-16", answer: "2880", prompt: "Enter a number.",
-      solution: String.raw`There are two blocks and four other people, so $6$ things: $6!=720$ ways. Each block has $2$ orders. So there are $720\cdot4=2880$ ways.`
+      solution: String.raw`There are two blocks and four other people, so $6$ things: $6!=720$ ways. Each block has $2$ orders. So there are $720\cdot4=2{,}880$ ways.`
     },
     "a-91": {
       kind: "practice", slug: "1991-ajhsme-17", answer: "C", prompt: "Enter the letter of your choice.",
@@ -593,7 +593,7 @@ choice (C).`
     },
     "a-20": {
       kind: "practice", slug: "2020-utah-state-math-contest-senior-24", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The mathematics block and the statistics block stand next to each other. They form a larger block, with $2$ orders of its two parts. The larger block and the skiing block can be placed in $2$ orders. The books within the subjects can be arranged in $3!$, $5!$ and $4!$ ways. So there are $2\cdot2\cdot6\cdot120\cdot24=69120$ ways, choice (C).`
+      solution: String.raw`The mathematics block and the statistics block stand next to each other. They form a larger block, with $2$ orders of its two parts. The larger block and the skiing block can be placed in $2$ orders. The books within the subjects can be arranged in $3!$, $5!$ and $4!$ ways. So there are $2\cdot2\cdot6\cdot120\cdot24=69{,}120$ ways, choice (C).`
     },
     "a-19p": {
       kind: "practice", slug: "2019-pumac-division-b-combinatorics-1", answer: "280", prompt: "Enter a number.",
@@ -611,7 +611,7 @@ $$1+9+28+35+15+1=89.$$`
     },
     "a-19d": {
       kind: "practice", slug: "2019-smt-discrete-3", answer: "7350", prompt: "Enter a number.",
-      solution: String.raw`The other letters are M, four Ss and two Ps: $\frac{7!}{4!\,2!}=105$ arrangements. They make $8$ gaps, and we choose $4$ of them for the Is: $\binom84=70$. So there are $105\cdot70=7350$ rearrangements.`
+      solution: String.raw`The other letters are M, four Ss and two Ps: $\frac{7!}{4!\,2!}=105$ arrangements. They make $8$ gaps, and we choose $4$ of them for the Is: $\binom84=70$. So there are $105\cdot70=7{,}350$ rearrangements.`
     },
     "a-21": {
       kind: "practice", slug: "2021-cmimc-combinatorics-and-computer-science-division-1-1", answer: "990", prompt: "Enter a number.",
@@ -771,7 +771,7 @@ The two circles are different, so there are $2$ bad arrangements, choice (B).
     "ex-14": {
       kind: "example", slug: "2014-lehigh-math-contest-32",
       title: "A box for the rest",
-      solution: String.raw`The sum may be anything up to $15$. We could add sixteen cases. It is shorter to write down what is missing: let $e=15-(a+b+c+d)$. Then $e\ge0$ and $a+b+c+d+e=15$. Each allowed list $(a,b,c,d)$ gives exactly one $e$. So we count the solutions with five variables: $\binom{19}4=\frac{19\cdot18\cdot17\cdot16}{24}=3876$.`
+      solution: String.raw`The sum may be anything up to $15$. We could add sixteen cases. It is shorter to write down what is missing: let $e=15-(a+b+c+d)$. Then $e\ge0$ and $a+b+c+d+e=15$. Each allowed list $(a,b,c,d)$ gives exactly one $e$. So we count the solutions with five variables: $\binom{19}4=\frac{19\cdot18\cdot17\cdot16}{24}=3{,}876$.`
     },
     "ex-cap": {
       kind: "example",
@@ -810,7 +810,7 @@ __Directly.__ For a fixed $a$ there are $11-a$ lists, because $b$ can be anythin
     },
     "c-07": {
       kind: "practice", slug: "2007-columbus-state-tournament-31", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\binom{2009}2=\frac{2009\cdot2008}2=2009\cdot1004=2017036$, choice (B).`
+      solution: String.raw`$\binom{2009}2=\frac{2009\cdot2008}2=2009\cdot1004=2{,}017{,}036$, choice (B).`
     },
     "c-24": {
       kind: "practice", slug: "2024-mbmt-upper-counting-5", answer: "286", prompt: "Enter a number.",
@@ -881,9 +881,9 @@ We look at the steps between them. The numbers $i-1$, $j-i$, $k-j$, $l-k-1$ and 
     "ex-13p": {
       kind: "example", slug: "2013-pumac-division-b-combinatorics-7",
       title: "Two wishes for one meal",
-      solution: String.raw`There are $4^5=1024$ meals. A meal is bad if it has no spicy course, or if it has no course with meat.
+      solution: String.raw`There are $4^5=1{,}024$ meals. A meal is bad if it has no spicy course, or if it has no course with meat.
 
-If no course is spicy, only $2$ of the $4$ options are left for each course: $2^5=32$ meals. In the same way there are $32$ meals without meat. A meal without both consists of five courses that are neither spicy nor with meat. There is only $1$ such meal, and we took it away twice. So there are $1024-32-32+1=961$ meals.`
+If no course is spicy, only $2$ of the $4$ options are left for each course: $2^5=32$ meals. In the same way there are $32$ meals without meat. A meal without both consists of five courses that are neither spicy nor with meat. There is only $1$ such meal, and we took it away twice. So there are $1{,}024-32-32+1=961$ meals.`
     },
     "c-not": {
       kind: "checkpoint",
@@ -902,9 +902,9 @@ Can it be exactly $10$? Yes, if no customer missed two items. Then exactly $90$ 
     "ex-18b": {
       kind: "example", slug: "2018-bmt-discrete-math-3",
       title: "The complement has a simple description",
-      solution: String.raw`There are $9$ vertical and $9$ horizontal lines, so there are $\binom92^2=36^2=1296$ rectangles in all.
+      solution: String.raw`There are $9$ vertical and $9$ horizontal lines, so there are $\binom92^2=36^2=1{,}296$ rectangles in all.
 
-When does the point $(4,4)$ lie inside a rectangle, and not on its boundary? The left side must be one of the lines $x=0,1,2,3$ and the right side one of $x=5,6,7,8$. That is $4\cdot4=16$ ways, and there are $16$ ways for the lower and upper sides ({{ref:fig:hole}}). So $16^2=256$ rectangles contain the point in the interior, and $1296-256=1040$ do not.
+When does the point $(4,4)$ lie inside a rectangle, and not on its boundary? The left side must be one of the lines $x=0,1,2,3$ and the right side one of $x=5,6,7,8$. That is $4\cdot4=16$ ways, and there are $16$ ways for the lower and upper sides ({{ref:fig:hole}}). So $16^2=256$ rectangles contain the point in the interior, and $1{,}296-256=1{,}040$ do not.
 
 {{fig:hole}}`
     },
@@ -923,11 +923,11 @@ For the sum $8$ there are $\binom{10}2-2\binom42=45-12=33$ lists. Here $6\cdot6$
     "ex-19": {
       kind: "example", slug: "2019-bmmt-individual-16",
       title: "Every mentor gets a student",
-      solution: String.raw`Each of the $7$ students has one of $3$ mentors, so there are $3^7=2187$ assignments. In the bad ones not all mentors are used.
+      solution: String.raw`Each of the $7$ students has one of $3$ mentors, so there are $3^7=2{,}187$ assignments. In the bad ones not all mentors are used.
 - Exactly one mentor is used: $3$ assignments.
 - Exactly two mentors are used: we choose the two in $3$ ways. Each student goes to one of these two, $2^7=128$ ways, but the $2$ assignments that use only one of them do not belong here. So these are $3\cdot126=378$.
 
-So there are $2187-3-378=1806$ assignments.`
+So there are $2{,}187-3-378=1{,}806$ assignments.`
     },
     "c-over": {
       kind: "checkpoint",
@@ -1087,9 +1087,9 @@ For the example, we number the people from $1$ to $10$. Let the people $1$ to $7
 (a) Eight people sit down. Ana and Ben want to be neighbors, but Cal and Dan do not. How many ways are there?
 (b) Only three people sit down, and no two of them are neighbors. How many ways are there?
 (c) Three seats get a sticker "reserved", and no two of these seats are neighbors. How many ways are there?`,
-      solution: String.raw`(a) The rule is about people. Ana and Ben become a block, so there are $2\cdot7!=10080$ rows. In $2\cdot2\cdot6!=2880$ of them Cal and Dan are neighbors, too. So there are $10080-2880=7200$ ways.
+      solution: String.raw`(a) The rule is about people. Ana and Ben become a block, so there are $2\cdot7!=10{,}080$ rows. In $2\cdot2\cdot6!=2{,}880$ of them Cal and Dan are neighbors, too. So there are $10{,}080-2{,}880=7{,}200$ ways.
 
-The gaps give the same. The block and the other four people are $5$ things with $2\cdot5!=240$ arrangements. They make $6$ gaps, and Cal and Dan go into two of them in $6\cdot5=30$ ways: $240\cdot30=7200$.
+The gaps give the same. The block and the other four people are $5$ things with $2\cdot5!=240$ arrangements. They make $6$ gaps, and Cal and Dan go into two of them in $6\cdot5=30$ ways: $240\cdot30=7{,}200$.
 
 (b) Now there are five empty seats. They are all equal, and they make $6$ gaps. The three people take different gaps in $6\cdot5\cdot4=120$ ways.
 
@@ -1126,7 +1126,7 @@ We can also count the free places. There is room for $12$ mugs, so $3$ places st
       title: "Read the limit first",
       solution: String.raw`The colors repeat every $5$ steps, so we only choose the colors of the first $5$ steps. Each of these is used on $\frac{35}5=7$ steps. If a color were used for two of the first five steps, it would cover $14$ steps, more than $10$. So the five colors are different.
 
-Blue and gold must be used. We choose their steps in $5\cdot4=20$ ways. The other three steps get three different colors out of the other $12$: $12\cdot11\cdot10=1320$ ways. So there are $20\cdot1320=26400$ ways.`
+Blue and gold must be used. We choose their steps in $5\cdot4=20$ ways. The other three steps get three different colors out of the other $12$: $12\cdot11\cdot10=1{,}320$ ways. So there are $20\cdot1{,}320=26{,}400$ ways.`
     },
     "e-09": {
       kind: "practice", slug: "2009-hmmt-february-combinatorics-1", answer: "128", prompt: "Enter a number.",
@@ -1225,7 +1225,7 @@ The five couples are assigned to the dominoes in $5!=120$ ways, and each couple 
     "r-o1": {
       kind: "practice", answer: "2880", prompt: "Enter a number.",
       problem: String.raw`Three teachers and five students stand in a row for a photo. A teacher stands at each end, and the third teacher stands somewhere between the students. How many orders are there?`,
-      solution: String.raw`The two teachers at the ends are chosen in order: $3\cdot2=6$ ways. The third teacher and the five students stand between them. The third teacher must have a student on each side, so the teacher takes one of the $4$ gaps between the five students. The students have $5!=120$ orders. So there are $6\cdot4\cdot120=2880$ orders.`
+      solution: String.raw`The two teachers at the ends are chosen in order: $3\cdot2=6$ ways. The third teacher and the five students stand between them. The third teacher must have a student on each side, so the teacher takes one of the $4$ gaps between the five students. The students have $5!=120$ orders. So there are $6\cdot4\cdot120=2{,}880$ orders.`
     },
     "r-00": {
       kind: "practice", slug: "2000-amc-8-8", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1328,7 +1328,7 @@ So there are $288+36-16=308$ permutations.`
       hints: [String.raw`With an empty board there is room for only eight rooks. How can a ninth one help?`, String.raw`Where must there be two rooks in one row?`],
       solution: String.raw`The pawn splits its own row into two parts and its own column into two parts. Every other row holds at most one rook. So nine rooks are only possible if the row of the pawn holds two, one on each side of the pawn, and each other row holds one. In the same way the column of the pawn holds two, one above and one below.
 
-In the row of the pawn there are $2$ squares on the left and $5$ on the right: $10$ ways. In the column of the pawn there are $3$ squares below and $4$ above: $12$ ways. These four rooks use $2$ more columns and $2$ more rows. So $5$ rows and $5$ columns are left for the other five rooks, and they can be placed in $5!=120$ ways ({{ref:fig:rook}}). The number is $10\cdot12\cdot120=14400$.
+In the row of the pawn there are $2$ squares on the left and $5$ on the right: $10$ ways. In the column of the pawn there are $3$ squares below and $4$ above: $12$ ways. These four rooks use $2$ more columns and $2$ more rows. So $5$ rows and $5$ columns are left for the other five rooks, and they can be placed in $5!=120$ ways ({{ref:fig:rook}}). The number is $10\cdot12\cdot120=14{,}400$.
 
 {{fig:rook}}`
     },

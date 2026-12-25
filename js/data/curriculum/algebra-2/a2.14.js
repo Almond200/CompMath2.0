@@ -443,8 +443,8 @@ So $A-B+C-D=\frac16+\frac12+\frac12+\frac16=\frac43$. (And $A+B+C+D=0$.)`
 $$\frac{2m}{m^4+m^2+1}=\frac1{m^2-m+1}-\frac1{m^2+m+1}.$$
 
 __The telescope.__ With $g(m)=m^2-m+1$, we have $g(m+1)=m^2+m+1$, so the term is $\frac1{g(m)}-\frac1{g(m+1)}$, and the sum is
-$$\frac1{g(1)}-\frac1{g(2024)}=1-\frac1{4094553}=\frac{4094552}{4094553}.$$
-Consecutive integers are coprime, so $a+b=8189105$, which leaves $105$ on division by $1000$.
+$$\frac1{g(1)}-\frac1{g(2024)}=1-\frac1{4{,}094{,}553}=\frac{4{,}094{,}552}{4{,}094{,}553}.$$
+Consecutive integers are coprime, so $a+b=8{,}189{,}105$, which leaves $105$ on division by $1000$.
 
 Neither quadratic factor has a real root, and the full decomposition with linear numerators gives the same split: here the coefficients happen to be constants.`
     },
@@ -541,7 +541,7 @@ So there are $3$ such $k$. The range of the fraction is $\left[\frac{5-\sqrt2}2,
       solution: String.raw`__The split.__ $\frac1{k(k+1)}-\frac1{(k+1)(k+2)}=\frac{(k+2)-k}{k(k+1)(k+2)}=\frac2{k(k+1)(k+2)}$. So with $g(k)=\frac1{k(k+1)}$, the term is $\frac12\left(g(k)-g(k+1)\right)$.
 
 __The telescope.__ The sum over $k=1,\dots,98$ is
-$$\begin{aligned}\frac12\left(g(1)-g(99)\right)&=\frac12\left(\frac12-\frac1{9900}\right)\\&=\frac12\cdot\frac{4949}{9900}=\frac{4949}{19800}.\end{aligned}$$
+$$\begin{aligned}\frac12\left(g(1)-g(99)\right)&=\frac12\left(\frac12-\frac1{9{,}900}\right)\\&=\frac12\cdot\frac{4{,}949}{9{,}900}=\frac{4{,}949}{19{,}800}.\end{aligned}$$
 
 __Another route.__ The cover-up rule gives $\frac1{k(k+1)(k+2)}=\frac1{2k}-\frac1{k+1}+\frac1{2(k+2)}$, which also telescopes, but three sums must be lined up instead of one. Grouping the factors keeps the gap at one.`
     },
@@ -623,7 +623,7 @@ where $\varepsilon=\frac1{9999}+\frac1{10000}+\frac1{10001}+\frac1{10002}$ is ab
       hints: [String.raw`How is the numerator $2k+3$ related to products of two consecutive factors of the denominator?`],
       answer: "832/2499", prompt: "Enter the exact value.",
       solution: String.raw`The $k$-th term is $\frac{2k+3}{k(k+1)(k+2)(k+3)}$ for $k=1,\dots,48$. Since $(k+2)(k+3)-k(k+1)=4k+6$, it equals $\frac12\left(\frac1{k(k+1)}-\frac1{(k+2)(k+3)}\right)$: with $g(k)=\frac1{k(k+1)}$, a gap of two. The sum is
-$$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left(\frac23-\frac{100}{49\cdot50\cdot51}\right)\\&\quad=\frac13-\frac1{2499}=\frac{832}{2499}.\end{aligned}$$`
+$$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left(\frac23-\frac{100}{49\cdot50\cdot51}\right)\\&\quad=\frac13-\frac1{2{,}499}=\frac{832}{2{,}499}.\end{aligned}$$`
     },
     "r-bmt20": {
       kind: "practice", slug: "2020-bmt-algebra-6",
@@ -649,7 +649,7 @@ $$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left
     "r-duke19": {
       kind: "practice", slug: "2019-duke-math-meet-individual-6",
       answer: "6667", prompt: "Enter $m+n$.",
-      solution: String.raw`$\frac{k+3}{k(k+1)(k+2)}=\frac1{(k+1)(k+2)}+\frac3{k(k+1)(k+2)}$. For $k=1,\dots,98$ the first part sums to $\frac12-\frac1{100}$ and the second, as in {{ref:ex-lehigh21}}, to $\frac32\left(\frac12-\frac1{9900}\right)$. So $S=\frac54-\frac1{100}-\frac1{6600}$ and $T=\frac{66+1}{6600}=\frac{67}{6600}$, in lowest terms since $67$ is prime and does not divide $6600$. So $m+n=6667$.`
+      solution: String.raw`$\frac{k+3}{k(k+1)(k+2)}=\frac1{(k+1)(k+2)}+\frac3{k(k+1)(k+2)}$. For $k=1,\dots,98$ the first part sums to $\frac12-\frac1{100}$ and the second, as in {{ref:ex-lehigh21}}, to $\frac32\left(\frac12-\frac1{9{,}900}\right)$. So $S=\frac54-\frac1{100}-\frac1{6{,}600}$ and $T=\frac{66+1}{6{,}600}=\frac{67}{6{,}600}$, in lowest terms since $67$ is prime and does not divide $6{,}600$. So $m+n=6{,}667$.`
     },
     "r-ahsme86": {
       kind: "practice", slug: "1986-ahsme-9",

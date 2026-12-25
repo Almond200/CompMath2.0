@@ -14,7 +14,7 @@ window.MATH_CURRICULUM["combinatorics-1/C1.7"] = {
 
 Sam says: "Game A is better. I usually win." Lou says: "Game B is better. The prize is four times as large."
 
-Let us play each game $600$ times. In Game A we expect about $400$ prizes of $3$ dollars. That is $1200$ dollars, or $2$ dollars for each game. In Game B we expect about $100$ prizes of $12$ dollars. That is also $1200$ dollars. So in the long run the games pay the same, and we get back what we have paid. But one evening at the fair will feel very different in the two games.
+Let us play each game $600$ times. In Game A we expect about $400$ prizes of $3$ dollars. That is $1{,}200$ dollars, or $2$ dollars for each game. In Game B we expect about $100$ prizes of $12$ dollars. That is also $1{,}200$ dollars. So in the long run the games pay the same, and we get back what we have paid. But one evening at the fair will feel very different in the two games.
 
 A number like these $2$ dollars is called an expected value. In this chapter we learn to find it, sometimes in one line where a full list would have thousands of cases. We also learn what it does not tell us.
 
@@ -419,7 +419,7 @@ The sum is $1$, because $1+3+5+7+9+11=36$.`
     },
     "a-19": {
       kind: "practice", slug: "2019-pumac-division-a-combinatorics-1", answer: "751", prompt: "Enter a number.",
-      solution: String.raw`There are $2500$ pairs of numbers, $50$ of them equal, and $1225$ with a larger number for Dukejukem. With tails he needs the larger number: $\frac{1225}{2500}=\frac{49}{100}$. With heads equal numbers are enough, too: $\frac{51}{100}$. So $\frac25\cdot\frac{49}{100}+\frac35\cdot\frac{51}{100}=\frac{98+153}{500}=\frac{251}{500}$ and $m+n=751$.`
+      solution: String.raw`There are $2{,}500$ pairs of numbers, $50$ of them equal, and $1{,}225$ with a larger number for Dukejukem. With tails he needs the larger number: $\frac{1{,}225}{2{,}500}=\frac{49}{100}$. With heads equal numbers are enough, too: $\frac{51}{100}$. So $\frac25\cdot\frac{49}{100}+\frac35\cdot\frac{51}{100}=\frac{98+153}{500}=\frac{251}{500}$ and $m+n=751$.`
     },
     "a-00": {
       kind: "practice", slug: "2000-amc-8-21", answer: "B", prompt: "Enter the letter of your choice.",
@@ -458,7 +458,7 @@ The points at the border between two rings have the area $0$ and do not matter.`
     },
     "b-08": {
       kind: "practice", slug: "2008-columbus-state-tournament-22", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The expected prize is $\frac{5000}{10\,000}=0.5$ dollars. With the cost of $1$ dollar it is $-0.5$, choice (E).`
+      solution: String.raw`The expected prize is $\frac{5000}{10{,}000}=0.5$ dollars. With the cost of $1$ dollar it is $-0.5$, choice (E).`
     },
     "b-10": {
       kind: "practice", slug: "2010-columbus-state-tournament-30", answer: "A", prompt: "Enter the letter of your choice.",
@@ -549,11 +549,11 @@ and the average is $\frac{165}{45}=\frac{11}3$. The average of the whole sum is 
     },
     "d-08": {
       kind: "practice", slug: "2008-cayley-contest-25", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each of the six terms has the average of $(x-y)^2$ over all pairs of different numbers. The numbers have the sum $56$, and their squares have the sum $644$. Over all $42$ ordered pairs, the sum of $(x-y)^2$ is $2\cdot7\cdot644-2\cdot56^2=2744$. Pairs with equal numbers add $0$, so they do not matter here. The average is $\frac{2744}{42}=\frac{196}3$, and six times this is $392$, choice (D).`
+      solution: String.raw`Each of the six terms has the average of $(x-y)^2$ over all pairs of different numbers. The numbers have the sum $56$, and their squares have the sum $644$. Over all $42$ ordered pairs, the sum of $(x-y)^2$ is $2\cdot7\cdot644-2\cdot56^2=2{,}744$. Pairs with equal numbers add $0$, so they do not matter here. The average is $\frac{2{,}744}{42}=\frac{196}3$, and six times this is $392$, choice (D).`
     },
     "d-15": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-2", answer: "4439", prompt: "Enter a number.",
-      solution: String.raw`Each color is missing in all four draws with $0.9^4=0.6561$. So it occurs with $0.3439$. For ten colors the expected number is $3.439=\frac{3439}{1000}$. So $p+q=4439$.`
+      solution: String.raw`Each color is missing in all four draws with $0.9^4=0.6561$. So it occurs with $0.3439$. For ten colors the expected number is $3.439=\frac{3{,}439}{1{,}000}$. So $p+q=4{,}439$.`
     },
     "d-13": {
       kind: "practice", slug: "2013-pumac-division-a-geometry-1", answer: "15", prompt: "Enter a number.",
@@ -726,11 +726,11 @@ Then the values fall further, and smaller sums than $9$ give less than $54$, too
       title: "Three questions about the same die",
       problem: String.raw`A die is thrown again and again, and a six is a success. Find the probabilities of these events:
 (a) exactly two sixes in five throws, (b) at least two sixes in five throws, (c) the second six comes in the fifth throw.`,
-      solution: String.raw`(a) $\binom52\left(\frac16\right)^2\left(\frac56\right)^3=\frac{10\cdot125}{7776}=\frac{1250}{7776}$.
+      solution: String.raw`(a) $\binom52\left(\frac16\right)^2\left(\frac56\right)^3=\frac{10\cdot125}{7{,}776}=\frac{1{,}250}{7{,}776}$.
 
-(b) The opposite is no six or one six: $5^5+5\cdot5^4=6250$ outcomes. So $\frac{7776-6250}{7776}=\frac{1526}{7776}$.
+(b) The opposite is no six or one six: $5^5+5\cdot5^4=6{,}250$ outcomes. So $\frac{7{,}776-6{,}250}{7{,}776}=\frac{1{,}526}{7{,}776}$.
 
-(c) The fifth throw is a six, and among the first four there is exactly one six, in one of four places. So $4\cdot5^3=500$ outcomes and $\frac{500}{7776}$.
+(c) The fifth throw is a six, and among the first four there is exactly one six, in one of four places. So $4\cdot5^3=500$ outcomes and $\frac{500}{7{,}776}$.
 
 In (a) and (b) the length is fixed. In (c) we wait, but for the second success. Then the last trial is fixed, and only the earlier ones can be arranged.`
     },
@@ -761,7 +761,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "h-08": {
       kind: "practice", slug: "2008-columbus-state-tournament-23", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Four or five right: $5\cdot\left(\frac15\right)^4\cdot\frac45+\left(\frac15\right)^5=\frac{21}{3125}\approx0.0067$, choice (A).`
+      solution: String.raw`Four or five right: $5\cdot\left(\frac15\right)^4\cdot\frac45+\left(\frac15\right)^5=\frac{21}{3{,}125}\approx0.0067$, choice (A).`
     },
     "h-13": {
       kind: "practice", slug: "2013-utah-state-math-contest-senior-26", answer: "A", prompt: "Enter the letter of your choice.",
@@ -875,11 +875,11 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "r-21m": {
       kind: "practice", slug: "2021-mmaths-individual-6", answer: "831", prompt: "Enter a number.",
-      solution: String.raw`If the difference is $0$ after ten flips, it grows for sure. Otherwise it grows with $\frac12$. The difference is $0$ with $\frac{252}{1024}=\frac{63}{256}$. So the probability is $\frac12+\frac12\cdot\frac{63}{256}=\frac{319}{512}$, and $a+b=831$.`
+      solution: String.raw`If the difference is $0$ after ten flips, it grows for sure. Otherwise it grows with $\frac12$. The difference is $0$ with $\frac{252}{1{,}024}=\frac{63}{256}$. So the probability is $\frac12+\frac12\cdot\frac{63}{256}=\frac{319}{512}$, and $a+b=831$.`
     },
     "r-21l": {
       kind: "practice", slug: "2021-lehigh-math-contest-8", answer: "32/455", prompt: "Enter a fraction.",
-      solution: String.raw`The four cards are a random set of four of the $16$ high cards: $\binom{16}4=1820$ sets. For $13$ points they are $4,4,4,1$ in $4\cdot4=16$ ways, $4,4,3,2$ in $6\cdot4\cdot4=96$ ways or $4,3,3,3$ in $4\cdot4=16$ ways. So $\frac{128}{1820}=\frac{32}{455}$.`
+      solution: String.raw`The four cards are a random set of four of the $16$ high cards: $\binom{16}4=1{,}820$ sets. For $13$ points they are $4,4,4,1$ in $4\cdot4=16$ ways, $4,4,3,2$ in $6\cdot4\cdot4=96$ ways or $4,3,3,3$ in $4\cdot4=16$ ways. So $\frac{128}{1{,}820}=\frac{32}{455}$.`
     },
     "r-o4": {
       kind: "practice", answer: "5", prompt: "Enter a number.",
@@ -889,7 +889,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     "ch-16": {
       kind: "practice", slug: "2016-pumac-division-a-combinatorics-4", answer: "10080", prompt: "Enter a number.",
       hints: [String.raw`The first two turns change the $x$-coordinate by $x_1$ and $x_2$. What is the average of $x_1x_2$?`],
-      solution: String.raw`Let the knight move by $(x_i,y_i)$ in turn $i$. The square of the distance is $(x_1+\cdots+x_{2016})^2+(y_1+\cdots+y_{2016})^2$. We expand. For each turn we get $x_i^2+y_i^2=1+4=5$. All other terms are products like $2x_1x_2$. For every value of $x_1$, the values $x_2$ and $-x_2$ are equally likely. So these products have the average $0$. By linearity the expected value is $2016\cdot5=10\,080$.`
+      solution: String.raw`Let the knight move by $(x_i,y_i)$ in turn $i$. The square of the distance is $(x_1+\cdots+x_{2016})^2+(y_1+\cdots+y_{2016})^2$. We expand. For each turn we get $x_i^2+y_i^2=1+4=5$. All other terms are products like $2x_1x_2$. For every value of $x_1$, the values $x_2$ and $-x_2$ are equally likely. So these products have the average $0$. By linearity the expected value is $2016\cdot5=10{,}080$.`
     },
     "ch-18b": {
       kind: "practice", slug: "2018-bmt-discrete-math-4", answer: "1279/2^16", prompt: "Enter an exact value.",
@@ -912,7 +912,7 @@ So $m+n=28$.`
       hints: [String.raw`What is the probability that Marko moves up in one given second and right in another one? And that he does both in the same second?`],
       solution: String.raw`Let $X_i$ be $1$ if Marko moves right in second $i$, and $Y_j$ be $1$ if he moves up in second $j$. Then $A\cdot B$ is the sum of all products $X_iY_j$. There are $2019^2$ of them.
 
-$X_i$ is $1$ with $\frac29+\frac49=\frac23$, and the same holds for $Y_j$. For $i\ne j$ the seconds are independent, so $X_iY_j=1$ with $\frac49$. For $i=j$ he must move both right and up, and that also has the probability $\frac49$. So the expected value is $2019^2\cdot\frac49=(2\cdot673)^2=1346^2=1\,811\,716$.`
+$X_i$ is $1$ with $\frac29+\frac49=\frac23$, and the same holds for $Y_j$. For $i\ne j$ the seconds are independent, so $X_iY_j=1$ with $\frac49$. For $i=j$ he must move both right and up, and that also has the probability $\frac49$. So the expected value is $2019^2\cdot\frac49=(2\cdot673)^2=1346^2=1{,}811{,}716$.`
     },
     "ch-15": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-4", answer: "308253", prompt: "Enter a number.",
@@ -923,7 +923,7 @@ The first three digits are a random set of three numbers from $1$ to $9$ in orde
 
 The last three digits read backward are $a\le b\le c$. Then $a,b+1,c+2$ are three different numbers from $1$ to $11$. In the same way their averages are $3$, $6$ and $9$. So $a,b,c$ have the averages $3,5,7$. The digits in the number are $c,b,a$.
 
-The average is $250\,000+50\,000+7500+700+50+3=308\,253$.`
+The average is $250{,}000+50{,}000+7500+700+50+3=308{,}253$.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-smt-discrete-7", answer: "2019/1001", prompt: "Enter a fraction.",
@@ -939,7 +939,7 @@ Why the same chance? For any $1001$ numbers, all ways to leave exactly one of th
 
 Let there be $n$ sets with the sum of sizes $S$. We take two at random. On average they have the sum $\frac{2S}n$, and the new set has the average size $\frac Sn$. So after the step the expected sum is $S-\frac{2S}n+\frac Sn=S\cdot\frac{n-1}n$. There are $n-1$ sets now. So the expected mean size is still $\frac Sn$.
 
-So the expected size of the last set is the mean size at the beginning. Each of the $8$ elements is in $2^7=128$ subsets. That is $\frac{8\cdot128}{255}=\frac{1024}{255}$.`
+So the expected size of the last set is the mean size at the beginning. Each of the $8$ elements is in $2^7=128$ subsets. That is $\frac{8\cdot128}{255}=\frac{1{,}024}{255}$.`
     },
     "ch-22": {
       kind: "practice", slug: "2022-bmt-discrete-math-7", answer: "689/45", prompt: "Enter a fraction.",
@@ -956,7 +956,7 @@ $$2\cdot\frac{53}5-\frac{53}9=53\cdot\frac{18-5}{45}=\frac{689}{45}.$$`
 - No shared mine: $4$ of the upper five and $1$ of the lower five, and $22$ mines among the others: $5\cdot5\cdot\binom{66}{22}$ boards.
 - One shared mine: $3$ of the upper five and none of the lower five, and $23$ mines among the others: $3\cdot10\cdot1\cdot\binom{66}{23}$ boards.
 
-Since $\binom{66}{23}=\binom{66}{22}\cdot\frac{44}{23}$, the numbers are in the ratio $25:\frac{1320}{23}$, which is $575:1320$. In a third of the second case the center is the mine. So the probability is $\frac{440}{575+1320}=\frac{440}{1895}=\frac{88}{379}$.`
+Since $\binom{66}{23}=\binom{66}{22}\cdot\frac{44}{23}$, the numbers are in the ratio $25:\frac{1{,}320}{23}$, which is $575:1{,}320$. In a third of the second case the center is the mine. So the probability is $\frac{440}{575+1{,}320}=\frac{440}{1{,}895}=\frac{88}{379}$.`
     },
     "ch-21b": {
       kind: "practice", slug: "2021-spring-amc-12b-23", answer: "A", prompt: "Enter the letter of your choice.",

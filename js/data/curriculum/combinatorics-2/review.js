@@ -22,7 +22,7 @@ window.MATH_CURRICULUM_REVIEW["combinatorics-2"] = {
 
 Number the coordinates $1$ to $2023$. The pair $(x_1,y_1),(x_2,y_2)$ toggles the light $(x,y)$ when the first light is above and to the left of it ($x_1<x$, $y_1>y$) and the second below and to the right ($x_2>x$, $y_2<y$). The first can be chosen in $(x-1)(2023-y)$ ways and the second in $(2023-x)(y-1)$ ways, independently, so the light is toggled
 $$(x-1)(2023-x)\cdot(y-1)(2023-y)$$
-times. A product is odd exactly when every factor is odd. Now $x-1$ and $2023-x$ are both odd exactly when $x$ is even, and the same holds for $y$. So the lights left on are those with both coordinates even, and there are $1011^2=1022121$ of them.`
+times. A product is odd exactly when every factor is odd. Now $x-1$ and $2023-x$ are both odd exactly when $x$ is even, and the same holds for $y$. So the lights left on are those with both coordinates even, and there are $1011^2=1{,}022{,}121$ of them.`
     },
     "rv-utah20": {
       kind: "review", slug: "2020-utah-state-math-contest-senior-9", uses: ["C2.2", "C2.9"],
@@ -65,7 +65,7 @@ Those two demands agree. The last row is even when the corner matches the parity
 
 Let $i$ be the number of interior vertices. Since each side of the square is a whole side of one triangle, the only vertices on the boundary are the four corners, so $V=i+4$. The faces are the $30$ triangles and the outside, $F=31$. Each of the $30$ triangles has $3$ sides, and each edge inside the square is a side of two triangles while each of the $4$ sides of the square is a side of one; so $2E=3\cdot30+4$ and $E=47$. Then $V-E+F=2$ gives $i+4-47+31=2$, so $i=14$.
 
-The same count follows from angles, a second {{go:C2.3:thm-double|double count}}. The angles of the triangles add up to $30\cdot180^\circ$. Grouped by vertex instead, they fill $360^\circ$ around each interior vertex and $90^\circ$ at each corner: $5400^\circ=360^\circ i+360^\circ$, so again $i=14$.`
+The same count follows from angles, a second {{go:C2.3:thm-double|double count}}. The angles of the triangles add up to $30\cdot180^\circ$. Grouped by vertex instead, they fill $360^\circ$ around each interior vertex and $90^\circ$ at each corner: $5{,}400^\circ=360^\circ i+360^\circ$, so again $i=14$.`
     },
     "rv-pumac13": {
       kind: "review", slug: "2013-pumac-division-b-combinatorics-1", uses: ["C2.7", "C2.1"],
@@ -77,7 +77,7 @@ Let the gaps before, between and after the vowels hold $g_0,g_1,g_2,g_3$ consona
 - $\{g_1,g_2\}=\{1,2\}$: then $g_0+g_3=3$, so $\{g_0,g_3\}=\{1,2\}$; $2\cdot2=4$ patterns.
 - $g_1=g_2=2$: then $g_0+g_3=2$, with $(g_0,g_3)=(0,2),(1,1),(2,0)$; $3$ patterns.
 
-That is $8$ patterns. In each, the vowels can be ordered in $3!=6$ ways and the consonants P, R, N, C, T, N in $\frac{6!}{2!}=360$ ways (the two N's are alike). So there are $8\cdot6\cdot360=17280$ arrangements.`
+That is $8$ patterns. In each, the vowels can be ordered in $3!=6$ ways and the consonants P, R, N, C, T, N in $\frac{6!}{2!}=360$ ways (the two N's are alike). So there are $8\cdot6\cdot360=17{,}280$ arrangements.`
     },
     "rv-hmmt26": {
       kind: "review", slug: "2026-hmmt-february-combinatorics-1", uses: ["C2.2", "C2.9"],
@@ -110,14 +110,14 @@ Since all $2^n$ strings are equally likely, $P(n)=1-\frac{a_n}{2^n}$, and $P(n)\
 
 __Two neighbors across a corner have one color.__ Take cells $A=(r+1,c)$ and $B=(r,c+1)$ (row, column, counted from the bottom-left), both in the grid. Then $(r,c)$ and $(r+1,c+1)$ are in the grid too. Some route reaches $(r,c)$, goes through $A$ to $(r+1,c+1)$ and on to the end; changing its two steps there to go through $B$ gives a second route that differs only in that one cell. The two routes see the same colors, so $A$ and $B$ have the same color.
 
-So each anti-diagonal, the set of cells with the same $r+c$, is one color. Conversely, every route meets each of the $9$ anti-diagonals exactly once, so a coloring constant on anti-diagonals works exactly when $3$ anti-diagonals are red, $3$ white and $3$ blue. There are $\frac{9!}{3!\,3!\,3!}=1680$ such colorings.`
+So each anti-diagonal, the set of cells with the same $r+c$, is one color. Conversely, every route meets each of the $9$ anti-diagonals exactly once, so a coloring constant on anti-diagonals works exactly when $3$ anti-diagonals are red, $3$ white and $3$ blue. There are $\frac{9!}{3!\,3!\,3!}=1{,}680$ such colorings.`
     },
     "rv-hmmt10": {
       kind: "review", slug: "2010-hmmt-february-combinatorics-5", uses: ["C2.7", "C2.8"],
       answer: "20503", prompt: "Enter the number of ways.",
       solution: String.raw`A way to pay is a solution of $2a+5b+10c=2010$ in nonnegative integers. Parity removes one variable at once, and what remains is a distribution count with a slack variable ({{go:C2.7.1|stars and bars}}).
 
-The left side is even only if $b$ is even; put $b=2t$. Then $a+5t+5c=1005$. For any $t,c\ge0$ with $5(t+c)\le1005$, that is $t+c\le201$, there is exactly one $a\ge0$. So we count pairs with $t+c+s=201$, where $s\ge0$ is the slack: $\binom{203}2=20503$.
+The left side is even only if $b$ is even; put $b=2t$. Then $a+5t+5c=1005$. For any $t,c\ge0$ with $5(t+c)\le1005$, that is $t+c\le201$, there is exactly one $a\ge0$. So we count pairs with $t+c+s=201$, where $s\ge0$ is the slack: $\binom{203}2=20{,}503$.
 
 In {{go:C2.8:thm-encode|generating functions}}, the answer is the coefficient of $x^{2010}$ in $\frac1{(1-x^2)(1-x^5)(1-x^{10})}$. The substitution $b=2t$ is the step that makes this coefficient easy to read: grouping the notes as $2$s and pairs of $5$s leaves the coefficient of $x^{1005}$ in $\frac1{(1-x)(1-x^5)^2}$, which is the slack count above.`
     },
@@ -162,7 +162,7 @@ __Finding the 246th.__ Write each choice as a bit: at the first digit, $0$ for $
       solution: String.raw`A sum over all orders of a count inside each order is a count of pairs (order, increasing subsequence), and it is easier taken the other way: fix the positions first and count the orders that are increasing there ({{go:C2.3:thm-double|double counting}}).
 
 Fix a set of $k\ge2$ positions among the six. An order is increasing on them when the $k$ values there appear in increasing order; by symmetry that happens in $\frac1{k!}$ of the $6!=720$ orders. So
-$$\begin{aligned}\sum_\pi S(\pi)&=\sum_{k=2}^{6}\binom6k\frac{720}{k!}\\&=5400+2400+450+36+1=8287.\end{aligned}$$
+$$\begin{aligned}\sum_\pi S(\pi)&=\sum_{k=2}^{6}\binom6k\frac{720}{k!}\\&=5{,}400+2{,}400+450+36+1=8{,}287.\end{aligned}$$
 
 In the language of {{go:C2.10:thm-ind|indicators}}, this is $720$ times the expected number of increasing subsequences of a random order, and each set of positions contributes the probability $\frac1{k!}$.`
     },
@@ -247,11 +247,11 @@ __Classes.__ Rotating the sequence one place at a time gives up to four sequence
 
 __The condition.__ Let $a,b,c,d$ be the numbers of red striped, red dotted, blue striped and blue dotted balls, so $a+b+c+d=6$. Frida's ball is red and striped with probability $\frac a6$, red with probability $\frac{a+b}6$ and striped with probability $\frac{a+c}6$. Independence says $6a=(a+b)(a+c)$, that is, $a(6-a-b-c)=bc$, or $ad=bc$.
 
-Each ball is one of the four kinds with probability $\frac14$, so Pablo's $4^6=4096$ outcomes, sequences of kinds for the six balls, are equally likely.
+Each ball is one of the four kinds with probability $\frac14$, so Pablo's $4^6=4{,}096$ outcomes, sequences of kinds for the six balls, are equally likely.
 - __$ad=bc=0$.__ Then $a$ or $d$ is $0$ and $b$ or $c$ is $0$, so the balls are all red, all blue, all striped or all dotted. Each of these four events has $2^6=64$ sequences, and two of them overlap only when they are a color and a pattern, in one sequence. By inclusion and exclusion there are $4\cdot64-4=252$ sequences.
 - __$ad=bc>0$.__ With $a+b+c+d=6$, the only possibility is $ad=bc=2$, with $\{a,d\}=\{b,c\}=\{1,2\}$: four choices of $(a,b,c,d)$, each with $\frac{6!}{1!\,1!\,2!\,2!}=180$ sequences, so $720$.
 
-The probability is $\frac{252+720}{4096}=\frac{972}{4096}=\frac{243}{1024}$, so $m=243$, choice (A).`
+The probability is $\frac{252+720}{4{,}096}=\frac{972}{4{,}096}=\frac{243}{1{,}024}$, so $m=243$, choice (A).`
     },
     "rv-pumac17": {
       kind: "review", slug: "2017-pumac-division-a-combinatorics-6", uses: ["C2.9", "C2.10", "C2.3"],
@@ -263,7 +263,7 @@ With $p=0.15$ and $q=0.85$, by the {{go:C2.10:def-exp|definition of expected val
 $$\begin{aligned}E_n&=\sum_{k=0}^{n}\binom nk p^kq^{n-k}\frac1{k+1}\\&=\frac1{(n+1)p}\sum_{k=0}^{n}\binom{n+1}{k+1}p^{k+1}q^{n-k}\\&=\frac{1-q^{n+1}}{(n+1)p},\end{aligned}$$
 since the last sum is $(p+q)^{n+1}$ without its term $q^{n+1}$. So
 $$\frac1{E_n}=\frac{0.15(n+1)}{1-0.85^{n+1}}.$$
-For $n$ in the thousands, $0.85^{n+1}$ is far below $10^{-900}$, so $\frac1{E_n}$ exceeds $0.15(n+1)$ by a negligible amount. We need $0.15(n+1)>2017$ up to that amount: $n+1>13446.\overline6$. For $n=13445$, $0.15\cdot13446=2016.9$, which stays below $2017$; for $n=13446$, $0.15\cdot13447=2017.05>2017$. The least $n$ is $13446$.`
+For $n$ in the thousands, $0.85^{n+1}$ is far below $10^{-900}$, so $\frac1{E_n}$ exceeds $0.15(n+1)$ by a negligible amount. We need $0.15(n+1)>2017$ up to that amount: $n+1>13{,}446.\overline6$. For $n=13{,}445$, $0.15\cdot13{,}446=2016.9$, which stays below $2017$; for $n=13{,}446$, $0.15\cdot13{,}447=2017.05>2017$. The least $n$ is $13{,}446$.`
     },
     "rv-pumac25": {
       kind: "review", slug: "2025-pumac-division-a-combinatorics-3", uses: ["C2.4", "C2.11"],
@@ -289,7 +289,7 @@ __Necessary.__ The board has $2008\cdot2009$ squares, half of each color. If bot
 
 __Sufficient.__ There is a closed route through every square, moving between neighbors. Take the board with $2008$ rows. Go right along the top row; then snake back and forth through the other $2007$ rows, using every column but the first. Since the snake covers an odd number of rows and starts at the right, it ends at the left, in the second column of the bottom row; step into the first column and return up it to the start. Colors alternate along the route, so a black square and a white square are an odd number of steps apart on it, and the squares strictly between them, on either side, are even in number. Removing the two squares therefore cuts the route into two pieces of even length; cut each into consecutive pairs of neighbors, which are dominoes.
 
-So the pairs that work are exactly a black square with a white square: $\left(\frac{2008\cdot2009}2\right)^2=2017036^2=4068434225296$.`
+So the pairs that work are exactly a black square with a white square: $\left(\frac{2008\cdot2009}2\right)^2=2{,}017{,}036^2=4{,}068{,}434{,}225{,}296$.`
     },
     "rv-hmmtn26": {
       kind: "review", slug: "2026-hmmt-november-general-10", uses: ["C2.11", "C2.10"],
@@ -301,7 +301,7 @@ __No cycle.__ Suppose the built tunnels contained a cycle of $k$ cities and $k$ 
 
 __Counting.__ The $100$ cities fund $100$ tunnels, counted with repetition, and a tunnel is counted twice exactly when both its ends fund it. So the number of tunnels built is $100-M$, where $M$ is the number of tunnels funded by both ends, and the number of components is $100-(100-M)=M$.
 
-A tunnel between $u$ and $v$ is funded by both ends when it is the cheapest of the $99+99-1=197$ tunnels at $u$ or $v$. All orders of those costs are equally likely, so this has probability $\frac1{197}$. By {{go:C2.10:thm-linear|linearity}}, the expected number of components is $\binom{100}2\cdot\frac1{197}=\frac{4950}{197}$.`
+A tunnel between $u$ and $v$ is funded by both ends when it is the cheapest of the $99+99-1=197$ tunnels at $u$ or $v$. All orders of those costs are equally likely, so this has probability $\frac1{197}$. By {{go:C2.10:thm-linear|linearity}}, the expected number of components is $\binom{100}2\cdot\frac1{197}=\frac{4{,}950}{197}$.`
     }
   }
 };

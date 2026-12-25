@@ -254,7 +254,7 @@ for x, y in arc1[1:-1] + arc2[1:-1]:
     assert x * x + y * y >= 40 * x - 1e-9 and x * x + y * y >= 40 * y - 1e-9
 assert close(1200 - 200 * pi, 571.68, 0.01)
 f = Fig("aime92", "The square with corners 0 and 40 plus 40i, with the half disks of radius 20 about 20 and about 20i removed; the remaining region shaded",
-        "The region is the square $[0,40]^2$ outside the circles of radius $20$ about $20$ and about $20i$. Its area is $1200-200\\pi$.",
+        "The region is the square $[0,40]^2$ outside the circles of radius $20$ about $20$ and about $20i$. Its area is $1{,}200-200\\pi$.",
         (-3, 43, -3, 43), width=320)
 f.poly([(40, 40), (0, 40)] + arc1 + arc2[1:] + [(40, 0)], "ff")
 poly(f, [0, 40, 40 + 40j, 40j]); f.curve([P(20j + 20 * E(t)) for t in range(-90, 91, 3)], "key"); f.curve([P(20 + 20 * E(t)) for t in range(0, 181, 3)], "key")

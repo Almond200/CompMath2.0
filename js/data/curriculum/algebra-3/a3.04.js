@@ -436,7 +436,7 @@ The right side no longer depends on the variables, because the supports are line
       q: String.raw`For which real $x$ does $x^3\ge12x-16$ hold?`,
       choices: [String.raw`For all real $x$.`, String.raw`For $x\ge0$ only.`, String.raw`Exactly for $x\ge-4$.`, String.raw`Exactly for $x\le2$.`],
       answer: "C",
-      solution: String.raw`$x^3-12x+16=(x-2)^2(x+4)$, which is at least $0$ exactly when $x\ge-4$. A supporting line is only one-sided. If a variable may be below $-4$, the added supports prove nothing, and the bound can fail: $x=-20$, $y=z=13$ has sum $6$ but $x^3+y^3+z^3=-3606$.`
+      solution: String.raw`$x^3-12x+16=(x-2)^2(x+4)$, which is at least $0$ exactly when $x\ge-4$. A supporting line is only one-sided. If a variable may be below $-4$, the added supports prove nothing, and the bound can fail: $x=-20$, $y=z=13$ has sum $6$ but $x^3+y^3+z^3=-3{,}606$.`
     },
     "e-sq": {
       kind: "example",
@@ -480,8 +480,8 @@ attained at $x=\frac83$, $y=\frac{56}{17}$, $z=\frac{28}5$ ({{ref:fig:chmmc10}})
       solution: String.raw`__The contact points.__ By {{ref:support}}, $x^3\ge3a^2x-2a^3$ and $4y^3\ge12b^2y-8b^3$, for $x,y\ge0$ and $a,b>0$. The sum of the right sides depends only on $x+y$ when $3a^2=12b^2$, that is $a=2b$; with $a+b=8$, $a=\frac{16}3$ and $b=\frac83$.
 
 __The bound.__ Then the slopes are both $3a^2=\frac{256}3$, and
-$$\begin{aligned}x^3+4y^3&\ge\tfrac{256}3\cdot8-2a^3-8b^3\\&=\tfrac{2048}3-\tfrac{8192}{27}-\tfrac{4096}{27}=\tfrac{2048}9.\end{aligned}$$
-Equality holds at $x=\frac{16}3$, $y=\frac83$, which satisfy $x+y=8$. The least value is $\boxed{\frac{2048}9}$.`
+$$\begin{aligned}x^3+4y^3&\ge\tfrac{256}3\cdot8-2a^3-8b^3\\&=\tfrac{2{,}048}3-\tfrac{8{,}192}{27}-\tfrac{4{,}096}{27}=\tfrac{2{,}048}9.\end{aligned}$$
+Equality holds at $x=\frac{16}3$, $y=\frac83$, which satisfy $x+y=8$. The least value is $\boxed{\frac{2{,}048}9}$.`
     },
     "p-own-mean": {
       kind: "practice",
@@ -579,7 +579,7 @@ __The two ends are different in kind.__ At $r=0$ the cubic is $X(X^2-5X+4)=X(X-1
       title: "Three real roots",
       answer: "-16",
       problem: String.raw`Find the least real $q$ for which $z^3-12z+q$ has three real roots, counted with multiplicity.`,
-      solution: String.raw`By {{ref:disc}}, $\Delta=-4(-12)^3-27q^2=6912-27q^2\ge0$, that is $q^2\le256$. The least value is $q=\boxed{-16}$, where $z^3-12z-16=(z-4)(z+2)^2$ has a double root.`
+      solution: String.raw`By {{ref:disc}}, $\Delta=-4(-12)^3-27q^2=6{,}912-27q^2\ge0$, that is $q^2\le256$. The least value is $q=\boxed{-16}$, where $z^3-12z-16=(z-4)(z+2)^2$ has a double root.`
     },
     "p-umd21": {
       kind: "practice",
@@ -709,7 +709,7 @@ __$u=3$ works.__ $13-7-5+2=3$, and the rest add to $5$. The least value is $2+32
       solution: String.raw`__The cost as a sum over pairs.__ Call the step that raises the width from $i$ to $i+1$ column $i$, and the step that raises the height from $j$ to $j+1$ row $j$. Column $i$ costs $h^2$, where $h$ is the height at that moment, and $h^2=1+\sum(2j+1)$ over the rows $j$ already added. Likewise row $j$ costs $1+\sum(2i+1)$ over the columns $i$ already added. For each pair $(i,j)$ exactly one of the two steps comes first: if row $j$ comes first it adds $c_{ij}=2j+1$ to the cost of column $i$, and otherwise column $i$ adds $c_{ij}=2i+1$ to the cost of row $j$. The $38$ steps also cost $1$ each, so the cost is $38+\sum c_{ij}$. Since $c_{ij}\ge2\min(i,j)+1$,
 $$\text{cost}\ge38+\sum_{i,j=1}^{19}\bigl(2\min(i,j)+1\bigr).$$
 
-__Equality.__ Adding a column and a row alternately makes the step with the smaller index come first in every pair. The bound is $38+361+2\sum_{i,j}\min(i,j)=399+2\cdot2470=\boxed{5339}$, using $\sum_{i,j=1}^n\min(i,j)=\frac{n(n+1)(2n+1)}6$.`
+__Equality.__ Adding a column and a row alternately makes the step with the smaller index come first in every pair. The bound is $38+361+2\sum_{i,j}\min(i,j)=399+2\cdot2{,}470=\boxed{5{,}339}$, using $\sum_{i,j=1}^n\min(i,j)=\frac{n(n+1)(2n+1)}6$.`
     },
     "c-schur": {
       kind: "checkpoint",
@@ -811,7 +811,7 @@ using $P\le\frac{s^2}3=\frac13$. If $4P<1$, then $P-2r\le P<\frac14<\frac7{27}$.
       kind: "practice",
       slug: "2018-pumac-division-a-algebra-5",
       answer: "174762",
-      solution: String.raw`Let $S=\sum_{k=0}^9\epsilon_k2^k$. Then $S^2=\sum_k4^k+2\sum_{i>j}\epsilon_i\epsilon_j2^{i+j}$, so the double sum is $\frac{S^2-\sum_k4^k}2=\frac{S^2-349525}2$, using $\sum_{k=0}^94^k=\frac{4^{10}-1}3$. Now $S$ is odd, so $S^2\ge1$, and $S=1$ occurs: $512-(1+2+\dots+256)=1$. So $m=\frac{1-349525}2=-174762$ and $\lvert m\rvert=\boxed{174762}$.`
+      solution: String.raw`Let $S=\sum_{k=0}^9\epsilon_k2^k$. Then $S^2=\sum_k4^k+2\sum_{i>j}\epsilon_i\epsilon_j2^{i+j}$, so the double sum is $\frac{S^2-\sum_k4^k}2=\frac{S^2-349{,}525}2$, using $\sum_{k=0}^94^k=\frac{4^{10}-1}3$. Now $S$ is odd, so $S^2\ge1$, and $S=1$ occurs: $512-(1+2+\dots+256)=1$. So $m=\frac{1-349{,}525}2=-174{,}762$ and $\lvert m\rvert=\boxed{174{,}762}$.`
     },
     "r-lehigh16": {
       kind: "practice",
@@ -842,9 +842,9 @@ __The largest $b$.__ So $(a+1)^2+(b-1)^2=5$, and $b\le1+\sqrt5$, with equality a
       solution: String.raw`__Reduce.__ If $M=0$ there is nothing to prove; replacing every $x_i$ by $-x_i$ changes the sign of $M$, so assume $M>0$. Sort the numbers; the $51$ largest are at least $M$, and the other $50$ add to $-T$, where $T$ is the sum of the $51$ largest, so $T\ge51M$.
 
 __Two bounds.__ The $51$ largest have squares adding to at least $51M^2$. The other $50$ add to $-T$, so by the QM–AM inequality their squares add to at least $\frac{T^2}{50}\ge\frac{51^2M^2}{50}$. Together,
-$$\sum x_i^2\ge51M^2+\frac{2601}{50}M^2=\frac{5151}{50}M^2.$$
+$$\sum x_i^2\ge51M^2+\frac{2{,}601}{50}M^2=\frac{5{,}151}{50}M^2.$$
 
-__Sharp.__ Fifty numbers equal to $-\frac{51}{50}$ and fifty-one equal to $1$ add to $0$, have median $1$, and give equality. So $c=\boxed{\frac{5151}{50}}$.`
+__Sharp.__ Fifty numbers equal to $-\frac{51}{50}$ and fifty-one equal to $1$ add to $0$, have median $1$, and give equality. So $c=\boxed{\frac{5{,}151}{50}}$.`
     },
     "h-arml14": {
       kind: "practice",

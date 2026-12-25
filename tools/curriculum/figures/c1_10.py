@@ -126,6 +126,6 @@ keep(draw("ch-25", "Twelve numbers around a circle: 0, 1, 2, 3, 4, 3, 2, 3, 2, 1
 def mm(c): gg = 100 // c; b = 20 // c; d = 20 // gg; return [[50, b, c], [d, 10, 1000 // (d * 10)], [gg, 1000 // (gg * 2), 2]]
 MM = [mm(c) for c in (20, 10, 5)]
 for m in MM: assert all(math.prod(r) == 1000 for r in m) and all(math.prod(c) == 1000 for c in zip(*m)) and m[0][2] * 10 * m[2][0] == 1000
-keep(board("ch-04", "The three multiplicative magic squares, with g equal to 5, 10 and 20", "The three squares. Every line has the product $1000$.", *[dict(w=3, h=3, fill=[(0, 0)], text={(c, 2 - r): m[r][c] for r in range(3) for c in range(3)}) for m in MM], k=34, gap=.7))
+keep(board("ch-04", "The three multiplicative magic squares, with g equal to 5, 10 and 20", "The three squares. Every line has the product $1{,}000$.", *[dict(w=3, h=3, fill=[(0, 0)], text={(c, 2 - r): m[r][c] for r in range(3) for c in range(3)}) for m in MM], k=34, gap=.7))
 # ---- end of the figure pass ----
 done()

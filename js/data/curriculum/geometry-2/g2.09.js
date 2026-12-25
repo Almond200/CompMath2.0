@@ -343,7 +343,7 @@ So the area is $\frac12\cdot20\cdot14=140$. The equation of the parabola was nev
       title: "Two parabolas from two distances",
       solution: String.raw`Put the vertex at the origin and the focus at $(0,p)$, so the parabola is $x^2=4py$ and $FV=p$. Let $A=(x,y)$. The focal distance is the height plus $p$, so $y+p=20$. The distance to the vertex is $AV^2=x^2+y^2=4py+y^2=441$.
 
-Substituting $y=20-p$ gives $4p(20-p)+(20-p)^2=441$, which simplifies to $3p^2-40p+41=0$. Both roots, $\frac{40\pm\sqrt{1108}}6\approx12.2$ and $1.1$, are positive and less than $20$, so each gives a real point $A$ with $y=20-p\ge0$ and $x^2=4py\ge0$. By Vieta ({{ref:fig:amc21}} shows one solution), the sum of the possible values of $FV$ is $\frac{40}3$, choice (B), without computing either root.
+Substituting $y=20-p$ gives $4p(20-p)+(20-p)^2=441$, which simplifies to $3p^2-40p+41=0$. Both roots, $\frac{40\pm\sqrt{1{,}108}}6\approx12.2$ and $1.1$, are positive and less than $20$, so each gives a real point $A$ with $y=20-p\ge0$ and $x^2=4py\ge0$. By Vieta ({{ref:fig:amc21}} shows one solution), the sum of the possible values of $FV$ is $\frac{40}3$, choice (B), without computing either root.
 
 {{fig:amc21}}`
     },
@@ -444,7 +444,7 @@ The equilateral triangle becomes a non-equilateral triangle in the ellipse, and 
       kind: "example",
       title: "A hyperbola from its foci and one point",
       problem: String.raw`A hyperbola has foci $(\pm5,0)$ and passes through $\left(5,\frac{16}3\right)$. Find its equation.`,
-      solution: String.raw`Measure the two focal distances of the given point $P$: $PF_2=\frac{16}3$ (straight up from $(5,0)$) and $PF_1=\sqrt{10^2+\left(\frac{16}3\right)^2}=\sqrt{\frac{1156}9}=\frac{34}3$. The difference is $2a=6$, so $a=3$, and with $c=5$, $b^2=c^2-a^2=16$. The hyperbola is $\frac{x^2}9-\frac{y^2}{16}=1$ ({{ref:fig:hyp}}).
+      solution: String.raw`Measure the two focal distances of the given point $P$: $PF_2=\frac{16}3$ (straight up from $(5,0)$) and $PF_1=\sqrt{10^2+\left(\frac{16}3\right)^2}=\sqrt{\frac{1{,}156}9}=\frac{34}3$. The difference is $2a=6$, so $a=3$, and with $c=5$, $b^2=c^2-a^2=16$. The hyperbola is $\frac{x^2}9-\frac{y^2}{16}=1$ ({{ref:fig:hyp}}).
 
 The check: at $x=5$ the equation gives $y^2=16\left(\frac{25}9-1\right)=\frac{256}9$, so $y=\frac{16}3$. The length $\frac{16}3=\frac{b^2}a$ is the half-chord through the focus, the hyperbola's latus rectum.
 
@@ -616,7 +616,7 @@ The small circle touches the parabola at two symmetric points; the large one tou
     "ex-aime85": {
       kind: "example", slug: "1985-aime-11",
       title: "One reflection gives the major axis",
-      solution: String.raw`The ellipse touches the $x$-axis at some point $P$. By {{ref:thm-reflect}}, the reflection of the focus $(9,20)$ in that tangent line, which is $(9,-20)$, lies on the line through $P$ and the other focus, at distance $2a$ from it. So the major axis is the distance from $(9,-20)$ to $(49,55)$ ({{ref:fig:aime85}}): $\sqrt{40^2+75^2}=\sqrt{7225}=85$.
+      solution: String.raw`The ellipse touches the $x$-axis at some point $P$. By {{ref:thm-reflect}}, the reflection of the focus $(9,20)$ in that tangent line, which is $(9,-20)$, lies on the line through $P$ and the other focus, at distance $2a$ from it. So the major axis is the distance from $(9,-20)$ to $(49,55)$ ({{ref:fig:aime85}}): $\sqrt{40^2+75^2}=\sqrt{7{,}225}=85$.
 
 Without the reflective property, one would minimize $PF_1+PF_2$ over points $P$ of the $x$-axis, which is the same reflection argument: the smallest focal sum on the tangent line is reached at the point of tangency, and equals $2a$.
 

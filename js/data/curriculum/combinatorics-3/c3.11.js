@@ -236,7 +236,7 @@ In all $2+1+2+8=\boxed{13}$.`
       answer: "579",
       problem: String.raw`Seven workers $0,\dots,6$ are assigned to seven tasks $0,\dots,6$, one each. Worker $i$ cannot do task $i$ or task $i+1$ (modulo $7$). In how many ways can this be done? Check your count modulo $7$ by a second route.`,
       solution: String.raw`__The count.__ As in Section C3.8.2, the $14$ forbidden cells form a cycle in which neighbors share a row or a column. A set of $j\ge1$ of them can be used together in $\frac{14}j\binom{13-j}{j-1}$ ways, which is $14,77,210,294,196,49,2$ for $j=1,\dots,7$. With $(7-j)!$ ways to finish,
-$$\begin{aligned}N&=5040-14\cdot720+77\cdot120-210\cdot24\\&\quad+294\cdot6-196\cdot2+49\cdot1-2\cdot1\\&=\boxed{579}.\end{aligned}$$
+$$\begin{aligned}N&=5{,}040-14\cdot720+77\cdot120-210\cdot24\\&\quad+294\cdot6-196\cdot2+49\cdot1-2\cdot1\\&=\boxed{579}.\end{aligned}$$
 
 __The second route.__ Raise every worker's number and every task's number by $1$ modulo $7$. The rule does not change, so this turns each assignment into an assignment. Repeating it groups the assignments into sets of $7$, except for those that do not change at all, in which worker $i$ does task $i+c$ for one fixed $c$. The rule allows $c=2,3,4,5,6$, so there are $5$ of these and $N\equiv5\pmod7$. Indeed $579=7\cdot82+5$. An error in one term of the long sum would very likely fail this test.`
     },
@@ -257,7 +257,7 @@ __The second route.__ Raise every worker's number and every task's number by $1$
       kind: "checkpoint",
       answer: "1",
       q: String.raw`The number of rotation classes of black and white rings of $11$ sites is $\frac{2^{11}+10\cdot2}{11}$. Find it modulo $11$ by working modulo $121$.`,
-      solution: String.raw`$2^{11}=2048\equiv2048-16\cdot121=112\pmod{121}$, so the numerator is $\equiv132$ and the count is $\equiv\frac{132}{11}=12\equiv\boxed1\pmod{11}$. The count is $188$.`
+      solution: String.raw`$2^{11}=2{,}048\equiv2{,}048-16\cdot121=112\pmod{121}$, so the numerator is $\equiv132$ and the count is $\equiv\frac{132}{11}=12\equiv\boxed1\pmod{11}$. The count is $188$.`
     },
     "e-aime26": {
       kind: "example",
@@ -283,7 +283,7 @@ __Total.__ $1+42+56+42+168+84=\boxed{393}$. Listing all $3^7$ tuples gives the s
       kind: "practice",
       slug: "2014-aime-ii-13",
       answer: "28",
-      solution: String.raw`The child's pairing is a permutation $\sigma$: the left shoe of adult $i$ goes with the right shoe of adult $\sigma(i)$. A collection of $k$ pairs holds the shoes of exactly $k$ adults exactly when it is a union of cycles of $\sigma$. So the condition says no union of cycles has size $1$ to $4$: every cycle has length at least $5$, and the cycle type is $10$ or $5+5$. These number $9!+\frac12\binom{10}5(4!)^2=362880+72576$, and the probability is $\frac{435456}{10!}=\frac3{25}$, so $m+n=\boxed{28}$.`
+      solution: String.raw`The child's pairing is a permutation $\sigma$: the left shoe of adult $i$ goes with the right shoe of adult $\sigma(i)$. A collection of $k$ pairs holds the shoes of exactly $k$ adults exactly when it is a union of cycles of $\sigma$. So the condition says no union of cycles has size $1$ to $4$: every cycle has length at least $5$, and the cycle type is $10$ or $5+5$. These number $9!+\frac12\binom{10}5(4!)^2=362{,}880+72{,}576$, and the probability is $\frac{435{,}456}{10!}=\frac3{25}$, so $m+n=\boxed{28}$.`
     },
     "p-aime17": {
       kind: "practice",
@@ -322,7 +322,7 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
       title: "Thirteen sites",
       answer: "8",
       problem: String.raw`Find the number of rotation classes of black and white rings of $13$ sites, $\frac{2^{13}+12\cdot2}{13}$, modulo $13$.`,
-      solution: String.raw`$2^{13}=8192\equiv8192-48\cdot169=80\pmod{169}$, so the numerator is $\equiv104$ and the count is $\equiv\frac{104}{13}=\boxed8\pmod{13}$. (The count is $632$.)`
+      solution: String.raw`$2^{13}=8{,}192\equiv8{,}192-48\cdot169=80\pmod{169}$, so the numerator is $\equiv104$ and the count is $\equiv\frac{104}{13}=\boxed8\pmod{13}$. (The count is $632$.)`
     },
     "r-trace": {
       kind: "practice",
@@ -348,7 +348,7 @@ $$\begin{aligned}&\sum_k\binom5k\sum_j\binom mjk^jj^{m-j}\\&\quad=5\cdot41+10\cd
 
 __The cycles.__ The cycle changes color only along opposite pairs, an even number of times. Twice: a path through one color class ($12$ undirected Hamiltonian paths of a complete graph on $4$ corners), across, a path through the other class between the two fixed opposite corners ($2$ ways), and back: $24$. Four times: the first class splits into two adjacent pairs ($3$ ways) and the second is then joined in $2$ ways: $6$. So there are $30$ cycles.
 
-__Count, then divide.__ Each cycle gives $8\cdot2$ labelings, so $480$ of the $8!$ placements work: $\frac{480}{40320}=\frac1{84}$, and $m+n=\boxed{85}$. Using the octahedron's $24$ rotations here would only complicate the count; the direct count of cycles is shorter. {{ref:fig:aime01}} shows one of the cycles, of the kind that changes color twice.
+__Count, then divide.__ Each cycle gives $8\cdot2$ labelings, so $480$ of the $8!$ placements work: $\frac{480}{40{,}320}=\frac1{84}$, and $m+n=\boxed{85}$. Using the octahedron's $24$ rotations here would only complicate the count; the direct count of cycles is shorter. {{ref:fig:aime01}} shows one of the cycles, of the kind that changes color twice.
 
 {{fig:aime01}}`
     }

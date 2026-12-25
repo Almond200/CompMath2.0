@@ -131,7 +131,7 @@ These rules hold for all experiments, not only for equally likely outcomes. In g
 
 ### "At least one"
 
-"At least one six in four throws" has many cases. Its opposite is "no six", and that is a single count: $5^4$ of the $6^4$ outcomes. So the probability is $1-\frac{625}{1296}=\frac{671}{1296}$, a little more than one half.
+"At least one six in four throws" has many cases. Its opposite is "no six", and that is a single count: $5^4$ of the $6^4$ outcomes. So the probability is $1-\frac{625}{1{,}296}=\frac{671}{1{,}296}$, a little more than one half.
 
 {{item:ex-22}}
 
@@ -619,7 +619,7 @@ Together $28\cdot56+28\cdot55=28\cdot111$. The probability is $\frac{28\cdot111}
     },
     "a-14b": {
       kind: "practice", slug: "2014-amc-10b-16", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All four equal: $6$ outcomes. Exactly three equal: the different die can be any of $4$, the common value any of $6$, and the other value any of $5$: $120$ outcomes. So $\frac{126}{6^4}=\frac{126}{1296}=\frac7{72}$, choice (B).`
+      solution: String.raw`All four equal: $6$ outcomes. Exactly three equal: the different die can be any of $4$, the common value any of $6$, and the other value any of $5$: $120$ outcomes. So $\frac{126}{6^4}=\frac{126}{1{,}296}=\frac7{72}$, choice (B).`
     },
     "a-98": {
       kind: "practice", slug: "1998-ajhsme-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -660,7 +660,7 @@ That is $40$ of $100$ pairs: $\frac25$, choice (E).`
       title: "How often do we need to try?",
       solution: String.raw`In one roll of the pair, the sum is $7$ for $6$ of $36$ outcomes. So it is not $7$ for $\frac56$ of them. In $n$ rolls there are $36^n$ outcomes, and $30^n$ of them have no $7$ at all. So the probability of at least one $7$ is $1-\left(\frac56\right)^n$.
 
-We need $\left(\frac56\right)^n<\frac12$. For $n=3$ it is $\frac{125}{216}$, which is more than a half. For $n=4$ it is $\frac{625}{1296}$, which is less than $\frac{648}{1296}=\frac12$. So $n=4$, choice (C).`
+We need $\left(\frac56\right)^n<\frac12$. For $n=3$ it is $\frac{125}{216}$, which is more than a half. For $n=4$ it is $\frac{625}{1{,}296}$, which is less than $\frac{648}{1{,}296}=\frac12$. So $n=4$, choice (C).`
     },
     "ex-18": {
       kind: "example", slug: "2018-duke-math-meet-individual-5",
@@ -708,7 +708,7 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-16b": {
       kind: "practice", slug: "2016-bmmt-individual-16", answer: "37/72", prompt: "Enter a fraction.",
-      solution: String.raw`We count the $6^4=1296$ outcomes in which no number of Alice is one of Bob's. If Alice has two equal numbers, $6$ outcomes, Bob has $5\cdot5=25$. If she has two different ones, $30$ outcomes, Bob has $4\cdot4=16$. That is $150+480=630$. So the probability is $\frac{666}{1296}=\frac{37}{72}$.`
+      solution: String.raw`We count the $6^4=1{,}296$ outcomes in which no number of Alice is one of Bob's. If Alice has two equal numbers, $6$ outcomes, Bob has $5\cdot5=25$. If she has two different ones, $30$ outcomes, Bob has $4\cdot4=16$. That is $150+480=630$. So the probability is $\frac{666}{1{,}296}=\frac{37}{72}$.`
     },
     "b-15": {
       kind: "practice", slug: "2015-amc-8-7", answer: "E", prompt: "Enter the letter of your choice.",
@@ -740,7 +740,7 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     },
     "b-20": {
       kind: "practice", slug: "2020-bmt-discrete-math-2", answer: "3", prompt: "Enter a number.",
-      solution: String.raw`There are $\binom{100}2=4950$ pairs. The product is not a multiple of $4$ if both numbers are odd, $\binom{50}2=1225$ pairs, or if one is odd and the other one is even but not a multiple of $4$, $50\cdot25=1250$ pairs. Together $2475$, exactly half. So the probability is $\frac12$ and $m+n=3$.`
+      solution: String.raw`There are $\binom{100}2=4{,}950$ pairs. The product is not a multiple of $4$ if both numbers are odd, $\binom{50}2=1{,}225$ pairs, or if one is odd and the other one is even but not a multiple of $4$, $50\cdot25=1{,}250$ pairs. Together $2{,}475$, exactly half. So the probability is $\frac12$ and $m+n=3$.`
     },
     "b-09c": {
       kind: "practice", slug: "2009-amc-10b-19", answer: "A", prompt: "Enter the letter of your choice.",
@@ -762,7 +762,7 @@ Both ends are possible. Think of twelve equally likely outcomes, nine in $A$ and
     "b-19s": {
       kind: "practice", slug: "2019-smt-general-18", answer: "893/1020", prompt: "Enter a fraction.",
       hints: [String.raw`Which numbers of colors are not allowed?`],
-      solution: String.raw`There are $\binom{18}4=3060$ sets. One color: $0+\binom44+\binom54+\binom64=1+5+15=21$ sets. Four colors: one of each, $3\cdot4\cdot5\cdot6=360$ sets. So $3060-381=2679$ sets are allowed. The probability is $\frac{2679}{3060}=\frac{893}{1020}$.`
+      solution: String.raw`There are $\binom{18}4=3{,}060$ sets. One color: $0+\binom44+\binom54+\binom64=1+5+15=21$ sets. Four colors: one of each, $3\cdot4\cdot5\cdot6=360$ sets. So $3{,}060-381=2{,}679$ sets are allowed. The probability is $\frac{2{,}679}{3{,}060}=\frac{893}{1{,}020}$.`
     },
     "b-09": {
       kind: "practice", slug: "2009-amc-10a-24", answer: "C", prompt: "Enter the letter of your choice.",
@@ -821,7 +821,7 @@ What if we put all balls in one bag and draw a red one? Then two of the three re
     "ex-test": {
       kind: "example", slug: "2010-columbus-state-tournament-45",
       title: "A good test and a rare disease",
-      solution: String.raw`We think of $1000$ people. About $10$ of them have the disease and $990$ do not. The test finds $9$ of the $10$. It is also wrong for $10\%$ of the $990$ healthy people, and that is $99$ people.
+      solution: String.raw`We think of $1{,}000$ people. About $10$ of them have the disease and $990$ do not. The test finds $9$ of the $10$. It is also wrong for $10\%$ of the $990$ healthy people, and that is $99$ people.
 
 So $108$ people get the message that they have the disease, but only $9$ of them do: $\frac9{108}\approx8\%$, choice (D). The test is not bad. But there are so many more healthy people that even a small share of them is more than all the sick ones.`
     },
@@ -895,8 +895,8 @@ This is choice (C).`
     "c-19m": {
       kind: "practice", slug: "2019-mbmt-upper-counting-6", answer: "2160/16807", prompt: "Enter a fraction.",
       solution: String.raw`For $n$ dice the sum $6$ comes from $\binom5{n-1}$ outcomes, by stars and bars (Section C1.3.3). So its probability is $\frac{\binom5{n-1}}{6^n}$. All $n$ are equally likely. We multiply all weights by $6^6$:
-$$\begin{aligned}&6^5+5\cdot6^4+10\cdot6^3+10\cdot6^2+5\cdot6+1\\&=(6+1)^5=16807.\end{aligned}$$
-The term for $n=3$ is $10\cdot216=2160$. So the probability is $\frac{2160}{16807}$.`
+$$\begin{aligned}&6^5+5\cdot6^4+10\cdot6^3+10\cdot6^2+5\cdot6+1\\&=(6+1)^5=16{,}807.\end{aligned}$$
+The term for $n=3$ is $10\cdot216=2{,}160$. So the probability is $\frac{2{,}160}{16{,}807}$.`
     },
     "c-06": {
       kind: "practice", slug: "2006-amc-10b-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -981,7 +981,7 @@ A cube is put in randomly, so its painted face is a hidden one with the probabil
       kind: "example",
       title: "The order also counts",
       problem: String.raw`A player hits a target with the probability $\frac14$ on each shot, independently. What is the probability of exactly two hits in five shots?`,
-      solution: String.raw`Hit, hit, miss, miss, miss has the probability $\left(\frac14\right)^2\left(\frac34\right)^3=\frac{27}{1024}$. Every other order of two hits and three misses has the same product. There are $\binom52=10$ orders, and they are disjoint. So the probability is $\frac{270}{1024}=\frac{135}{512}$.`
+      solution: String.raw`Hit, hit, miss, miss, miss has the probability $\left(\frac14\right)^2\left(\frac34\right)^3=\frac{27}{1{,}024}$. Every other order of two hits and three misses has the same product. There are $\binom52=10$ orders, and they are disjoint. So the probability is $\frac{270}{1{,}024}=\frac{135}{512}$.`
     },
     "c-ind": {
       kind: "checkpoint",
@@ -1110,7 +1110,7 @@ So $m+n=71$.`
     "d-88": {
       kind: "practice", slug: "1988-ahsme-28", answer: "D", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Is there a simple fraction $p$ that works? What happens to $w$ between that value and $p=1$?`],
-      solution: String.raw`$10p^3(1-p)^2=\frac{144}{625}$ means $p^3(1-p)^2=\frac{72}{3125}$. For $p=\frac25$ we get $\frac8{125}\cdot\frac9{25}=\frac{72}{3125}$, which fits. For $p=\frac35$ we get $\frac{108}{3125}$, which is too large, and for $p=\frac45$ we get $\frac{64}{3125}$, which is too small. So there is another solution between $\frac35$ and $\frac45$. So $p$ is not determined, choice (D).`
+      solution: String.raw`$10p^3(1-p)^2=\frac{144}{625}$ means $p^3(1-p)^2=\frac{72}{3{,}125}$. For $p=\frac25$ we get $\frac8{125}\cdot\frac9{25}=\frac{72}{3{,}125}$, which fits. For $p=\frac35$ we get $\frac{108}{3{,}125}$, which is too large, and for $p=\frac45$ we get $\frac{64}{3{,}125}$, which is too small. So there is another solution between $\frac35$ and $\frac45$. So $p$ is not determined, choice (D).`
     },
     "ex-01": {
       kind: "example", slug: "2001-amc-10-23",
@@ -1252,7 +1252,7 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
     },
     "r-05": {
       kind: "practice", slug: "2005-amc-10b-21", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both probabilities have the same number of all sets below, so we compare counts. All four equal: $10$ sets. Two and two: $\binom{10}2\binom42\binom42=45\cdot36=1620$ sets. So $\frac qp=162$, choice (A).`
+      solution: String.raw`Both probabilities have the same number of all sets below, so we compare counts. All four equal: $10$ sets. Two and two: $\binom{10}2\binom42\binom42=45\cdot36=1{,}620$ sets. So $\frac qp=162$, choice (A).`
     },
     "r-11": {
       kind: "practice", slug: "2011-amc-12a-14", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1274,7 +1274,7 @@ So $\frac{14}{36}=\frac7{18}$, choice (B).`
     },
     "r-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-23", answer: "697/2048", prompt: "Enter a fraction.",
-      solution: String.raw`$A$ lies in $B$ if no element is in $A$ but not in $B$. For each element that is $3$ of $4$ cases, so $\left(\frac34\right)^6=\frac{729}{4096}$. The same holds for $B$ in $A$. Both hold if $A=B$: $\frac{64}{4096}$. So $\frac{2\cdot729-64}{4096}=\frac{1394}{4096}=\frac{697}{2048}$.`
+      solution: String.raw`$A$ lies in $B$ if no element is in $A$ but not in $B$. For each element that is $3$ of $4$ cases, so $\left(\frac34\right)^6=\frac{729}{4{,}096}$. The same holds for $B$ in $A$. Both hold if $A=B$: $\frac{64}{4{,}096}$. So $\frac{2\cdot729-64}{4{,}096}=\frac{1{,}394}{4{,}096}=\frac{697}{2{,}048}$.`
     },
     "r-84": {
       kind: "practice", slug: "1984-ahsme-19", answer: "D", prompt: "Enter the letter of your choice.",

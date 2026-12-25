@@ -485,7 +485,7 @@ All three are cases of one pattern. As a polynomial in $a$, $a^n - b^n$ is zero 
 - Against a Diophantine equation it turns solving into counting: $n = a^2 - b^2 = (a - b)(a + b)$ makes every representation a factorization of $n$, so the question becomes how many factor pairs $n$ has, filtered by parity.
 - Against a radical it clears the denominator, since $(\sqrt a - \sqrt b)(\sqrt a + \sqrt b) = a - b$ leaves no radical behind; that is all [[rationalizing|rationalizing]] is.
 - Against a product it telescopes: multiplying the chain of conjugates by $1 - x$ collapses it completely, because each factor is the conjugate the previous step was waiting for.
-- Against arithmetic it is a shortcut: $51 \cdot 49 = 2500 - 1$, and when $a$ and $b$ are close together $a^2 - b^2$ is small, which is often the bound a problem needs.
+- Against arithmetic it is a shortcut: $51 \cdot 49 = 2{,}500 - 1$, and when $a$ and $b$ are close together $a^2 - b^2$ is small, which is often the bound a problem needs.
 - "One less than a power" is factorable: $2^{32} - 1$, $10^4 - 1$, and $n^2 - 1$ factor before they are evaluated, and the [[sophie-germain|Sophie Germain]] identity is the same idea for $a^4 + 4b^4$, which becomes a difference of squares after adding and subtracting $4a^2b^2$.
 
 ## Applications
@@ -565,7 +565,7 @@ Questions that ask which term of a binomial expansion is largest, such as the la
 4. The peak is at the first $k$ where the ratio drops to $1$ or below. If the ratio equals $1$ exactly, two neighbors tie.
 5. Check that the ratio really decreases in $k$, so there is only one crossing.
 
-Which coefficient of $(1 + 2x)^{20}$ is largest? The coefficient of $x^k$ is $a_k = \binom{20}{k}2^k$, and $$\frac{a_{k+1}}{a_k} = \frac{20 - k}{k + 1} \cdot 2.$$ This exceeds $1$ when $40 - 2k > k + 1$, that is $k < 13$, and equals $1$ at $k = 13$. So the coefficients climb up to $a_{13}$, and $a_{14} = a_{13}$: two coefficients tie for the largest, $a_{13} = a_{14} = 635043840$.
+Which coefficient of $(1 + 2x)^{20}$ is largest? The coefficient of $x^k$ is $a_k = \binom{20}{k}2^k$, and $$\frac{a_{k+1}}{a_k} = \frac{20 - k}{k + 1} \cdot 2.$$ This exceeds $1$ when $40 - 2k > k + 1$, that is $k < 13$, and equals $1$ at $k = 13$. So the coefficients climb up to $a_{13}$, and $a_{14} = a_{13}$: two coefficients tie for the largest, $a_{13} = a_{14} = 635{,}043{,}840$.
 
 {{figure:bars}}
 
@@ -855,7 +855,7 @@ A sum that no rewriting turns into $f(k) - f(k + 1)$ is not telescoping, and wri
 4. Keep the survivors: one term at each end for a gap of $1$, and $d$ terms at each end for a gap of $d$.
 5. For a product, write each factor as $\frac{g(k)}{g(k+1)}$ and cancel the same way.
 
-Compute $\sum_{k=2}^{100}\frac{1}{k^2 - 1}$. Since $k^2 - 1 = (k - 1)(k + 1)$, a gap of $2$, the term is $\frac12\left(\frac{1}{k-1} - \frac{1}{k+1}\right)$. Two terms survive at each end: $$\frac12\left(1 + \frac12 - \frac{1}{100} - \frac{1}{101}\right) = \frac{14949}{20200}.$$
+Compute $\sum_{k=2}^{100}\frac{1}{k^2 - 1}$. Since $k^2 - 1 = (k - 1)(k + 1)$, a gap of $2$, the term is $\frac12\left(\frac{1}{k-1} - \frac{1}{k+1}\right)$. Two terms survive at each end: $$\frac12\left(1 + \frac12 - \frac{1}{100} - \frac{1}{101}\right) = \frac{14{,}949}{20{,}200}.$$
 
 {{figure:staircase}}
 
@@ -1464,7 +1464,7 @@ For a condition on one small value, such as a total of exactly $7$, the coeffici
 3. To keep the indices congruent to $r$, multiply each value by $\omega^{-jr}$ before averaging.
 4. Evaluate each $f(\omega^j)$, using $1 + \omega + \cdots + \omega^{n-1} = 0$ and polar form.
 
-Find $\binom{10}{0} + \binom{10}{3} + \binom{10}{6} + \binom{10}{9}$. With $f(x) = (1 + x)^{10}$ and $\omega = e^{2\pi i/3}$, the sum is $\frac{f(1) + f(\omega) + f(\omega^2)}{3}$. Since $1 + \omega = e^{i\pi/3}$ and $1 + \omega^2 = e^{-i\pi/3}$, the last two values add to $2\cos\frac{10\pi}{3} = -1$. So the sum is $\frac{1024 - 1}{3} = 341$.
+Find $\binom{10}{0} + \binom{10}{3} + \binom{10}{6} + \binom{10}{9}$. With $f(x) = (1 + x)^{10}$ and $\omega = e^{2\pi i/3}$, the sum is $\frac{f(1) + f(\omega) + f(\omega^2)}{3}$. Since $1 + \omega = e^{i\pi/3}$ and $1 + \omega^2 = e^{-i\pi/3}$, the last two values add to $2\cos\frac{10\pi}{3} = -1$. So the sum is $\frac{1{,}024 - 1}{3} = 341$.
 
 {{figure:average}}
 
@@ -4226,7 +4226,7 @@ So a triangular number always gives an odd square, and an odd square $(2n + 1)^2
 
 ## Useful observations
 - The shape is recognized rather than the formula: any count of pairs, handshakes, or unordered choices of two is triangular, as on [[handshakes-diagonals|the handshakes card]].
-- To test a number, check whether $8T + 1$ is an odd square and read off $n = \frac{\sqrt{8T + 1} - 1}{2}$. For $5050$, $8 \cdot 5050 + 1 = 40401 = 201^2$, so it is $T_{100}$; for $5051$, $40409$ falls strictly between $201^2$ and $202^2$, so it is not triangular.
+- To test a number, check whether $8T + 1$ is an odd square and read off $n = \frac{\sqrt{8T + 1} - 1}{2}$. For $5{,}050$, $8 \cdot 5{,}050 + 1 = 40{,}401 = 201^2$, so it is $T_{100}$; for $5{,}051$, $40{,}409$ falls strictly between $201^2$ and $202^2$, so it is not triangular.
 - A sequence whose second differences are constantly $1$ is $T_n$ plus a linear term, so that form is fitted rather than three unknown coefficients solved for.
 
 ## Applications
@@ -4621,10 +4621,10 @@ A quantity grows in step with another at a fixed rate: laps and minutes at a con
 1. Find the quantity that stays fixed: a speed, a scale, a share, or a price per item.
 2. Write it twice as a fraction, once with known numbers and once with the unknown, keeping the same units in the same places, $\frac ab = \frac cx$.
 3. Cross-multiply to $ax = bc$ and solve.
-4. For a change of units, multiply by fractions equal to $1$, such as $\frac{1000\ \text{m}}{1\ \text{km}}$, arranged so that each unwanted unit cancels.
+4. For a change of units, multiply by fractions equal to $1$, such as $\frac{1{,}000\ \text{m}}{1\ \text{km}}$, arranged so that each unwanted unit cancels.
 5. Check the size of the answer against the ratio: twice the time should give twice the laps.
 
-If $4$ of $50$ fish in a sample are tagged, and $120$ fish were tagged in a lake of $x$ fish, then $\frac{4}{50} = \frac{120}{x}$, so $4x = 6000$ and $x = 1500$.
+If $4$ of $50$ fish in a sample are tagged, and $120$ fish were tagged in a lake of $x$ fish, then $\frac{4}{50} = \frac{120}{x}$, so $4x = 6{,}000$ and $x = 1{,}500$.
 
 ## Why it works
 A fixed rate means the ratio of the two quantities is the same number $k$ every time, $\frac ab = k = \frac cx$. Multiplying both sides by $bx$, which is allowed because neither is $0$, clears both denominators and gives $ax = bc$. A conversion factor such as $\frac{1.6\ \text{km}}{1\ \text{mi}}$ is a ratio equal to $1$, so multiplying by it changes the units and not the amount. The move stops being valid when the relation is not a straight proportion: a fixed charge plus a rate, as in a taxi fare, or a rate that changes.
@@ -4989,7 +4989,7 @@ A MATHCOUNTS and AMC 8 and 10 staple: lists with a given mean, median, and mode,
 - $\text{new} = \text{old} \cdot \left(1 + \frac{p}{100}\right)$ — a change of $p$ percent, with $p$ negative for a decrease
 - $\frac{\text{new} - \text{old}}{\text{old}} \cdot 100\%$ — the percent change from old to new
 - $\left(1 + \frac{p}{100}\right)\left(1 + \frac{q}{100}\right)$ — the factor for two successive changes, in either order
-- $\left(1 + \frac{x}{100}\right)\left(1 - \frac{x}{100}\right) = 1 - \frac{x^2}{10000}$ — up $x\%$ then down $x\%$ is a net loss of $\frac{x^2}{100}$ percent
+- $\left(1 + \frac{x}{100}\right)\left(1 - \frac{x}{100}\right) = 1 - \frac{x^2}{10{,}000}$ — up $x\%$ then down $x\%$ is a net loss of $\frac{x^2}{100}$ percent
 - $A = P(1 + r)^n$ — compound growth at rate $r$ per period for $n$ periods; simple interest is $A = P(1 + rn)$, and compounding $k$ times a year gives $P\left(1 + \frac rk\right)^{kn}$
 
 ## Conditions
@@ -4998,7 +4998,7 @@ Each percent is taken of the value at that moment, not of the original, unless t
 ## Why it works
 Percent means per hundred, so $p\%$ of a quantity is $\frac{p}{100}$ of it, and adding that to the quantity multiplies it by $1 + \frac{p}{100}$. Each later change multiplies the current value again, so successive changes multiply, and since multiplication does not care about order, neither do the changes. The same reasoning applied $n$ times at one rate gives $(1 + r)^n$, and $k$ compoundings a year at $\frac rk$ each give $\left(1 + \frac rk\right)^{kn}$; simple interest adds the same $rP$ each period instead.
 
-The observations are factor arithmetic. Undoing a factor $1 + \frac p{100}$ needs its reciprocal, which is $1 - \frac{p}{100 + p}$. Both $x\%$ of $y$ and $y\%$ of $x$ are $\frac{xy}{100}$. The factor $1 - \frac{x^2}{10000}$ is below $1$. For doubling, $(1 + \frac r{100})^n = 2$ gives $n = \frac{\ln 2}{\ln(1 + r/100)} \approx \frac{69.3}{r}$ for small $r$; $72$ is the customary round number, slightly better for rates of several percent.
+The observations are factor arithmetic. Undoing a factor $1 + \frac p{100}$ needs its reciprocal, which is $1 - \frac{p}{100 + p}$. Both $x\%$ of $y$ and $y\%$ of $x$ are $\frac{xy}{100}$. The factor $1 - \frac{x^2}{10{,}000}$ is below $1$. For doubling, $(1 + \frac r{100})^n = 2$ gives $n = \frac{\ln 2}{\ln(1 + r/100)} \approx \frac{69.3}{r}$ for small $r$; $72$ is the customary round number, slightly better for rates of several percent.
 
 ## Useful observations
 - Undoing a change of $p\%$ takes a change of $\frac{-p}{100 + p} \cdot 100\%$: undoing a $25\%$ increase is a $20\%$ decrease, since $\frac{1}{1.25} = 0.8$.
@@ -5761,7 +5761,7 @@ The question asks which choice is closest, or the choices differ by factors of t
 4. Compute the rough value, and if it lands near a boundary, make a lower and an upper estimate.
 5. Choose the only answer within the bounds.
 
-For $\tfrac{1024 \cdot 243}{2401}$, round to $\tfrac{1000 \cdot 250}{2400} \approx 104$; the errors are a few percent each, so the value is close to $100$.
+For $\tfrac{1{,}024 \cdot 243}{2{,}401}$, round to $\tfrac{1{,}000 \cdot 250}{2{,}400} \approx 104$; the errors are a few percent each, so the value is close to $100$.
 
 ## Why it works
 A product or quotient changes by about the sum of the relative errors of its parts, so rounding each part by a few percent moves the result by only a few percent. If the gap between the estimate and the next-closest choice is larger than that, the estimate picks the answer.
@@ -6098,7 +6098,7 @@ Addition is associative and commutative, so the terms may be bracketed in any bl
 - [[difference-of-squares]]: a pair of neighboring squares is a sum times a difference.
 
 ## Common traps
-- Miscounting the blocks: from $1$ to $2018$ there are $1009$ pairs, and an odd number of terms leaves one over.
+- Miscounting the blocks: from $1$ to $2018$ there are $1{,}009$ pairs, and an odd number of terms leaves one over.
 - Starting the blocks at the wrong place, so that a block does not repeat the sign pattern exactly.
 - Forgetting the leftover terms after the last full block.
 

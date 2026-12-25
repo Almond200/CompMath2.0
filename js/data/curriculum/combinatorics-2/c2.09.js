@@ -538,7 +538,7 @@ $$2\cdot\frac{100}{200}\cdot\frac{99}{199}\cdot\frac{100}{198}=\frac{50}{199},$$
       solution: String.raw`__The square.__ Measure the arrival times $x,y$ in minutes after $9$; the point $(x,y)$ is uniform in the square $[0,60]^2$. One arrives while the other is there exactly when $|x-y|\le m$, the band of {{ref:fig:band}}.
 
 __The complement.__ Outside the band are two right triangles with legs $60-m$, of total area $(60-m)^2$. So
-$$\begin{gathered}1-\frac{(60-m)^2}{3600}=\frac25,\qquad(60-m)^2=2160,\\ 60-m=12\sqrt{15},\end{gathered}$$
+$$\begin{gathered}1-\frac{(60-m)^2}{3{,}600}=\frac25,\qquad(60-m)^2=2{,}160,\\ 60-m=12\sqrt{15},\end{gathered}$$
 taking the positive root as $m<60$. So $m=60-12\sqrt{15}$ and $a+b+c=60+12+15=87$.`
     },
     "ex-bertrand": {
@@ -602,7 +602,7 @@ The probability is $\frac{86}{256}=\frac{43}{128}$, and $m+n=171$.`
     "p-amc03": {
       kind: "practice", slug: "2003-amc-12b-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A chord is shorter than the radius exactly when its central angle is less than $60^\circ$. Fix the first point at angle $0$; the angles $u,v\in(-180^\circ,180^\circ]$ of the other two are independent and uniform. All three distances are short when $|u|<60^\circ$, $|v|<60^\circ$ and $|u-v|<60^\circ$: a $120^\circ\times120^\circ$ square without two corner triangles with legs $60^\circ$ ({{ref:fig:three-points}}), of area $14400-3600=10800$ out of $360^2=129600$. The probability is $\frac1{12}$, (D).
+      solution: String.raw`A chord is shorter than the radius exactly when its central angle is less than $60^\circ$. Fix the first point at angle $0$; the angles $u,v\in(-180^\circ,180^\circ]$ of the other two are independent and uniform. All three distances are short when $|u|<60^\circ$, $|v|<60^\circ$ and $|u-v|<60^\circ$: a $120^\circ\times120^\circ$ square without two corner triangles with legs $60^\circ$ ({{ref:fig:three-points}}), of area $14{,}400-3{,}600=10{,}800$ out of $360^2=129{,}600$. The probability is $\frac1{12}$, (D).
 
 {{fig:three-points}}`
     },
@@ -685,10 +685,10 @@ __Posterior.__ The same die was rolled twice with probability $\frac{4+4}{4+4+6+
       kind: "example", slug: "2004-hmmt-february-combinatorics-5",
       title: "A series that goes to seven games",
       solution: String.raw`__Two ways to need seven games.__ Either team can win the series in exactly seven games, and these are disjoint. By {{ref:thm-negbin}} with $r=5$ and $k=7$, the Mathletes win their fifth game in game $7$ with probability
-$$\binom64\Bigl(\frac23\Bigr)^5\Bigl(\frac13\Bigr)^2=\frac{15\cdot32}{2187}=\frac{480}{2187},$$
-and their opponents with probability $\binom64\bigl(\frac13\bigr)^5\bigl(\frac23\bigr)^2=\frac{60}{2187}$.
+$$\binom64\Bigl(\frac23\Bigr)^5\Bigl(\frac13\Bigr)^2=\frac{15\cdot32}{2{,}187}=\frac{480}{2{,}187},$$
+and their opponents with probability $\binom64\bigl(\frac13\bigr)^5\bigl(\frac23\bigr)^2=\frac{60}{2{,}187}$.
 
-__Add.__ $\frac{540}{2187}=\frac{20}{81}$.`
+__Add.__ $\frac{540}{2{,}187}=\frac{20}{81}$.`
     },
     "ex-aime09b": {
       kind: "example", slug: "2009-aime-ii-8",
@@ -733,9 +733,9 @@ so the answer is $\frac6{11}$.`
       problem: String.raw`Team A wins each game against team B with probability $\frac23$, independently. They play a best-of-seven series: the first team to win four games wins. Find the probability that A wins the series, once as a sum over the length of the series and once as a binomial tail.`,
       answer: "1808/2187", prompt: "Enter the probability.",
       solution: String.raw`__By length.__ A wins in $4+j$ games with probability $\binom{3+j}{3}\bigl(\frac23\bigr)^4\bigl(\frac13\bigr)^j$, $j=0,1,2,3$:
-$$\frac{16}{81}\Bigl(1+\frac43+\frac{10}9+\frac{20}{27}\Bigr)=\frac{16}{81}\cdot\frac{113}{27}=\frac{1808}{2187}.$$
+$$\frac{16}{81}\Bigl(1+\frac43+\frac{10}9+\frac{20}{27}\Bigr)=\frac{16}{81}\cdot\frac{113}{27}=\frac{1{,}808}{2{,}187}.$$
 
-__As a tail.__ A wins the series exactly when A would win at least $4$ of all $7$ games: $\dfrac{\binom74 2^4+\binom75 2^5+\binom76 2^6+2^7}{3^7}=\dfrac{560+672+448+128}{2187}=\dfrac{1808}{2187}$. The two agree, as {{ref:thm-negbin}} says they must.`
+__As a tail.__ A wins the series exactly when A would win at least $4$ of all $7$ games: $\dfrac{\binom74 2^4+\binom75 2^5+\binom76 2^6+2^7}{3^7}=\dfrac{560+672+448+128}{2{,}187}=\dfrac{1{,}808}{2{,}187}$. The two agree, as {{ref:thm-negbin}} says they must.`
     },
     "r-amc19b": {
       kind: "practice", slug: "2019-amc-10b-21",
@@ -777,7 +777,7 @@ The total is $\frac18+\frac14+\frac1{16}=\frac7{16}$, (B).`
     "r-amc12": {
       kind: "practice", slug: "2012-amc-10a-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The point $(x,y,z)$ is uniform in the cube $[0,n]^3$, and the six orders of the three numbers have equal volume. Within the order $x<y<z$, the condition is $y-x>1$ and $z-y>1$, and $(x,y,z)\mapsto(x,\,y-1,\,z-2)$ moves this region onto $\{0\le x'<y'<z'\le n-2\}$ without changing volume. That has volume $\frac{(n-2)^3}6$, so the probability is $\frac{(n-2)^3}{n^3}$. For $n=9$ it is $\frac{343}{729}<\frac12$; for $n=10$ it is $\frac{512}{1000}>\frac12$. The answer is $10$, (D).`
+      solution: String.raw`The point $(x,y,z)$ is uniform in the cube $[0,n]^3$, and the six orders of the three numbers have equal volume. Within the order $x<y<z$, the condition is $y-x>1$ and $z-y>1$, and $(x,y,z)\mapsto(x,\,y-1,\,z-2)$ moves this region onto $\{0\le x'<y'<z'\le n-2\}$ without changing volume. That has volume $\frac{(n-2)^3}6$, so the probability is $\frac{(n-2)^3}{n^3}$. For $n=9$ it is $\frac{343}{729}<\frac12$; for $n=10$ it is $\frac{512}{1{,}000}>\frac12$. The answer is $10$, (D).`
     },
     "r-aime91": {
       kind: "practice", slug: "1991-aime-13",
@@ -829,7 +829,7 @@ so $P(A\mid B)-P(A)=\bigl(1-P(B)\bigr)\bigl(P(A\mid B)-P(A\mid\overline B)\bigr)
 __The cases.__ Either the first even was an E: then before the final E come one E and $j\le19$ P's in any order, with probability $(j+1)\bigl(\frac25\bigr)^{j}\cdot\frac25\cdot\frac25$. Or it was the B, which is also a prime: then $j\le18$ P's and the B in any order, with probability $(j+1)\bigl(\frac25\bigr)^j\cdot\frac15\cdot\frac25$. So, with $x=\frac25$ and $S_N=\sum_{j=0}^{N}(j+1)x^j=\dfrac{1-(N+2)x^{N+1}+(N+1)x^{N+2}}{(1-x)^2}$,
 $$\begin{aligned}P(\text{last roll not prime})&=\frac4{25}S_{19}+\frac2{25}S_{18}\\&=\frac23-\frac{76}{15}\Bigl(\frac25\Bigr)^{19}.\end{aligned}$$
 
-__Answer.__ $P(\text{last roll prime})=\frac13+\frac{76}{15}\bigl(\frac25\bigr)^{19}=\frac{31789157162171}{5^{20}}=\frac{31789157162171}{95367431640625}$.
+__Answer.__ $P(\text{last roll prime})=\frac13+\frac{76}{15}\bigl(\frac25\bigr)^{19}=\frac{31{,}789{,}157{,}162{,}171}{5^{20}}=\frac{31{,}789{,}157{,}162{,}171}{95{,}367{,}431{,}640{,}625}$.
 
 The answer is barely above $\frac13$, and that has a reason: twenty primes take long, so the game almost always ends at the second even, and by {{ref:lem-first}} among the even rolls that is a $2$ with probability $\frac{1/5}{3/5}=\frac13$.`
     },
@@ -837,7 +837,7 @@ The answer is barely above $\frac13$, and that has a reason: twenty primes take 
       kind: "practice", slug: "2006-aime-ii-10",
       hints: [String.raw`Apart from the game between $A$ and $B$, are the numbers of games they win related?`],
       answer: "831", prompt: "Enter $m+n$.",
-      solution: String.raw`Apart from their game with each other, $A$ and $B$ each play five games, and these ten games are all different, so $A$'s further wins $a$ and $B$'s further wins $b$ are independent, each binomial with $n=5$, $p=\frac12$. $A$ finishes ahead exactly when $a+1>b$, that is, $a\ge b$. By symmetry $P(a>b)=P(b>a)$, so $P(a\ge b)=\frac{1+P(a=b)}2$, and $P(a=b)=\sum_k\binom5k^2/2^{10}=\binom{10}5/1024=\frac{63}{256}$ by Vandermonde. So $P=\frac{319}{512}$, and $m+n=831$.`
+      solution: String.raw`Apart from their game with each other, $A$ and $B$ each play five games, and these ten games are all different, so $A$'s further wins $a$ and $B$'s further wins $b$ are independent, each binomial with $n=5$, $p=\frac12$. $A$ finishes ahead exactly when $a+1>b$, that is, $a\ge b$. By symmetry $P(a>b)=P(b>a)$, so $P(a\ge b)=\frac{1+P(a=b)}2$, and $P(a=b)=\sum_k\binom5k^2/2^{10}=\binom{10}5/1{,}024=\frac{63}{256}$ by Vandermonde. So $P=\frac{319}{512}$, and $m+n=831$.`
     },
     "ch-hmmt15": {
       kind: "practice", slug: "2015-hmmt-february-combinatorics-9",
@@ -875,10 +875,10 @@ The chord $QR$ subtends the angle $\angle QOR=|a-b|$ at the point $O$ of that ci
       kind: "practice", slug: "2010-aime-ii-13",
       hints: [String.raw`Given the cards of Alex and Dylan, what do you know about the cards of Blair and Corey? Where must those cards be for Alex and Dylan to be on the same team?`],
       answer: "263", prompt: "Enter $m+n$.",
-      solution: String.raw`__The formula.__ By {{ref:thm-condcount}}, given the cards $a$ and $a+9$ of Alex and Dylan, the pair of cards of Blair and Corey is uniform among the $\binom{50}2=1225$ pairs of other cards. Alex and Dylan are together exactly when both other cards are below $a$ ($a-1$ choices each) or both above $a+9$ ($43-a$ choices), so
-$$\begin{aligned}p(a)&=\frac{\binom{a-1}2+\binom{43-a}2}{1225}\\&=\frac{(a-1)(a-2)+(43-a)(42-a)}{2450}.\end{aligned}$$
+      solution: String.raw`__The formula.__ By {{ref:thm-condcount}}, given the cards $a$ and $a+9$ of Alex and Dylan, the pair of cards of Blair and Corey is uniform among the $\binom{50}2=1{,}225$ pairs of other cards. Alex and Dylan are together exactly when both other cards are below $a$ ($a-1$ choices each) or both above $a+9$ ($43-a$ choices), so
+$$\begin{aligned}p(a)&=\frac{\binom{a-1}2+\binom{43-a}2}{1{,}225}\\&=\frac{(a-1)(a-2)+(43-a)(42-a)}{2{,}450}.\end{aligned}$$
 
-__The condition.__ $p(a)\ge\frac12$ means $2a^2-88a+1808\ge1225$, that is, $2a^2-88a+583\ge0$. The roots are $22\pm\frac{\sqrt{3080}}{4}\approx22\pm13.9$, so $a\le8$ or $a\ge36$. Since $p(a)=p(44-a)$ and $p$ decreases toward $a=22$, the smallest value with $p(a)\ge\frac12$ is $p(8)=p(36)=\frac{42+1190}{2450}=\frac{88}{175}$, and $m+n=263$.`
+__The condition.__ $p(a)\ge\frac12$ means $2a^2-88a+1{,}808\ge1{,}225$, that is, $2a^2-88a+583\ge0$. The roots are $22\pm\frac{\sqrt{3{,}080}}{4}\approx22\pm13.9$, so $a\le8$ or $a\ge36$. Since $p(a)=p(44-a)$ and $p$ decreases toward $a=22$, the smallest value with $p(a)\ge\frac12$ is $p(8)=p(36)=\frac{42+1{,}190}{2{,}450}=\frac{88}{175}$, and $m+n=263$.`
     }
   },
   review: {

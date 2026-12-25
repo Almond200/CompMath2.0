@@ -268,7 +268,7 @@ __Proof.__ The formula is total divided by total. Multiply by $m+n$ and sort: $m
 
 The last equation is the law of the lever ({{ref:fig:lever}}). The distances of $w$ from $p$ and $q$ are inversely proportional to the amounts. From $10$, $22$, $30$ we read the distances $12$ and $8$, and the amounts are in the ratio $8:12=2:3$.
 
-The same theorem holds for averages of groups. If a class of $20$ has the mean $70$ and a class of $30$ the mean $80$, the sum of all points is $1400+2400=3800$, and the mean of all is $76$. The mean of the two means, $75$, is right only for groups of equal size.
+The same theorem holds for averages of groups. If a class of $20$ has the mean $70$ and a class of $30$ the mean $80$, the sum of all points is $1{,}400+2{,}400=3{,}800$, and the mean of all is $76$. The mean of the two means, $75$, is right only for groups of equal size.
 
 ### Follow what stays
 
@@ -347,7 +347,7 @@ There are red and blue balls in the ratio $2:3$. After $4$ red balls are added, 
     "A1.3.4": {
       essential: ["p-16m", "p-01s", "p-14g", "p-11t", "p-08w", "p-51e"],
       body: String.raw`How fast is $72$ kilometers per hour in meters per second? Replace each unit by what it is equal to:
-$$72\,\frac{\text{km}}{\text h}=72\cdot\frac{1000\,\text m}{3600\,\text s}=20\,\frac{\text m}{\text s}.$$
+$$72\,\frac{\text{km}}{\text h}=72\cdot\frac{1{,}000\,\text m}{3{,}600\,\text s}=20\,\frac{\text m}{\text s}.$$
 Units are treated like factors. If the units of a result are wrong, the calculation is wrong. This is the cheapest check there is.
 
 For areas and volumes the factor is used more than once. A square yard is $3\cdot3=9$ square feet, and a square meter is $100\cdot100=10{,}000$ square centimeters.
@@ -755,7 +755,7 @@ Test it: $4$ men need $6$ days. With $r=2$ more men it should be $\frac{24}6=4$ 
       title: "Joint variation with a square",
       solution: String.raw`"Varies jointly as the area and the square of the velocity" means $P=kAV^2$. First find $k$ from the given data, with $A$ in square feet:
 $$1=k\cdot1\cdot16^2,\quad k=\frac1{256}.$$
-A square yard is $9$ square feet. So $36=\frac{9V^2}{256}$ and $V^2=4\cdot256=1024$. The velocity is $V=32$, choice (C).
+A square yard is $9$ square feet. So $36=\frac{9V^2}{256}$ and $V^2=4\cdot256=1{,}024$. The velocity is $V=32$, choice (C).
 
 It also works without $k$. The pressure per square foot is now $\frac{36}9=4$ times as large. So $V^2$ is $4$ times as large and $V$ twice as large.`
     },
@@ -794,7 +794,7 @@ A faster way with the same idea is to choose numbers: $m=4$, $n=3$, $r=9$, $t=14
     },
     "p-22u": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-1", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There are $100\cdot22=2200$ cookies. For $20$ days they feed $2200\div20=110$ people. So $N=10$, choice (A).`
+      solution: String.raw`There are $100\cdot22=2{,}200$ cookies. For $20$ days they feed $2{,}200\div20=110$ people. So $N=10$, choice (A).`
     },
     "p-51y": {
       kind: "practice", slug: "1951-ahsme-17", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1045,7 +1045,7 @@ So $\frac23t-\frac14t=1$, that is $\frac5{12}t=1$ and $t=\frac{12}5=2\frac25$ ho
     },
     "p-52p": {
       kind: "practice", slug: "1952-ahsme-25", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sound travels $1080$ feet or $360$ yards per second. He hears the blast at the time $t$ when the sound has caught him: $8t=360(t-30)$. So $352t=10800$ and $t\approx30.68$. He has run $8t\approx245$ yards, choice (D).`
+      solution: String.raw`Sound travels $1080$ feet or $360$ yards per second. He hears the blast at the time $t$ when the sound has caught him: $8t=360(t-30)$. So $352t=10{,}800$ and $t\approx30.68$. He has run $8t\approx245$ yards, choice (D).`
     },
     "p-23n": {
       kind: "practice", slug: "2023-bmmt-individual-11", answer: "83", prompt: "Enter a number.",
@@ -1149,7 +1149,7 @@ This is the lever for two mixtures at once. The equations with amounts of acid w
     },
     "p-04o": {
       kind: "practice", slug: "2004-amc-8-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The juice is $200+240=440$ mL. The large container holds $1200$ mL. The fraction is $\frac{440}{1200}=\frac{11}{30}$, choice (C).`
+      solution: String.raw`The juice is $200+240=440$ mL. The large container holds $1{,}200$ mL. The fraction is $\frac{440}{1{,}200}=\frac{11}{30}$, choice (C).`
     },
     "p-06t": {
       kind: "practice", slug: "2006-cayley-contest-10", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1157,7 +1157,7 @@ This is the lever for two mixtures at once. The equations with amounts of acid w
     },
     "p-88w": {
       kind: "practice", slug: "1988-ajhsme-18", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The total weight is $900+480=1380$ pounds for $10$ children. The average is $138$ pounds, choice (C).`
+      solution: String.raw`The total weight is $900+480=1{,}380$ pounds for $10$ children. The average is $138$ pounds, choice (C).`
     },
     "p-73d": {
       kind: "practice", slug: "1973-ahsme-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1191,7 +1191,7 @@ percent.`
     },
     "p-98t": {
       kind: "practice", slug: "1998-ahsme-9", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Take $100$ people. $20$ of them heard $60$ minutes, $10$ heard $0$, $35$ heard $20$ and $35$ heard $40$ minutes. The sum is $1200+0+700+1400=3300$. The average is $33$ minutes, choice (D).`
+      solution: String.raw`Take $100$ people. $20$ of them heard $60$ minutes, $10$ heard $0$, $35$ heard $20$ and $35$ heard $40$ minutes. The sum is $1{,}200+0+700+1{,}400=3{,}300$. The average is $33$ minutes, choice (D).`
     },
     "p-14q": {
       kind: "practice", slug: "2014-amc-10a-5", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1318,7 +1318,7 @@ In every other choice at least one of the three errors goes the other way, and t
 - Atlanta: the actual number is within $10\%$ of the __estimate__ $50{,}000$. So it is between $45{,}000$ and $55{,}000$.
 - Boston: the __estimate__ $60{,}000$ is within $10\%$ of the actual number $B$. So $0.9B\le60{,}000\le1.1B$. The largest possible $B$ is $\frac{60{,}000}{0.9}\approx66{,}667$.
 
-The largest difference uses the largest number for Boston and the smallest for Atlanta: $66{,}667-45{,}000=21{,}667$. To the nearest $1000$ this is $22{,}000$, choice (E).
+The largest difference uses the largest number for Boston and the smallest for Atlanta: $66{,}667-45{,}000=21{,}667$. To the nearest $1{,}000$ this is $22{,}000$, choice (E).
 
 If we took $10\%$ of $60{,}000$ in Boston, we would get $66{,}000$ and the wrong choice (D).`
     },
@@ -1332,7 +1332,7 @@ If we took $10\%$ of $60{,}000$ in Boston, we would get $66{,}000$ and the wrong
     },
     "p-87a": {
       kind: "practice", slug: "1987-ajhsme-14", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$10{,}000\cdot3600=36{,}000{,}000$, choice (B).`
+      solution: String.raw`$10{,}000\cdot3{,}600=36{,}000{,}000$, choice (B).`
     },
     "p-88e": {
       kind: "practice", slug: "1988-ajhsme-7", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1352,7 +1352,7 @@ If we took $10\%$ of $60{,}000$ in Boston, we would get $66{,}000$ and the wrong
     },
     "p-23j": {
       kind: "practice", slug: "2023-amc-10b-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In centimeters the strip is $0.65$ wide and $2500$ long. The area is $1625$ square centimeters, choice (C).`
+      solution: String.raw`In centimeters the strip is $0.65$ wide and $2{,}500$ long. The area is $1{,}625$ square centimeters, choice (C).`
     },
     "p-00d": {
       kind: "practice", slug: "2000-lehigh-math-contest-6", answer: "69", prompt: "Enter a number.",
@@ -1372,8 +1372,8 @@ If we took $10\%$ of $60{,}000$ in Boston, we would get $66{,}000$ and the wrong
     },
     "p-84d": {
       kind: "practice", slug: "1984-ahsme-7", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Dave's way has $90\cdot75\cdot16$ centimeters. Jack covers $100\cdot60=6000$ centimeters per minute. So Jack needs
-$$\frac{90\cdot75\cdot16}{6000}=18$$
+      solution: String.raw`Dave's way has $90\cdot75\cdot16$ centimeters. Jack covers $100\cdot60=6{,}000$ centimeters per minute. So Jack needs
+$$\frac{90\cdot75\cdot16}{6{,}000}=18$$
 minutes, choice (C).`
     },
     "p-11t": {
@@ -1399,7 +1399,7 @@ minutes, choice (C).`
     },
     "p-53r": {
       kind: "practice", slug: "1953-ahsme-31", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the train go $v$ miles per hour. In one hour it passes $5280v$ feet, that is $\frac{5280v}{30}=176v$ joints. We want the time for $v$ clicks. This is $\frac1{176}$ of an hour, about $\frac{3600}{176}\approx20$ seconds, choice (A).`
+      solution: String.raw`Let the train go $v$ miles per hour. In one hour it passes $5{,}280v$ feet, that is $\frac{5{,}280v}{30}=176v$ joints. We want the time for $v$ clicks. This is $\frac1{176}$ of an hour, about $\frac{3{,}600}{176}\approx20$ seconds, choice (A).`
     },
     "p-70t": {
       kind: "practice", slug: "1970-ahsme-21", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1414,11 +1414,11 @@ Divide by the correct value $\frac1{1+y}$, and $y^2$ is left, choice (B). For $y
     },
     "p-64w": {
       kind: "practice", slug: "1964-ahsme-40", answer: "A", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`How many minutes does the watch show while $1440$ true minutes pass?`],
-      solution: String.raw`While $1440$ minutes pass, the watch advances by $1437\frac12$ and loses $2\frac12$. The loss is proportional to the time __shown__ as well: $2\frac12$ for every $1437\frac12$ shown minutes.
+      hints: [String.raw`How many minutes does the watch show while $1{,}440$ true minutes pass?`],
+      solution: String.raw`While $1{,}440$ minutes pass, the watch advances by $1{,}437\frac12$ and loses $2\frac12$. The loss is proportional to the time __shown__ as well: $2\frac12$ for every $1{,}437\frac12$ shown minutes.
 
-From March 15, $1$ P.M., to March 21, $9$ A.M., the watch shows $5$ days and $20$ hours, $8400$ minutes. So
-$$n=8400\cdot\frac{2.5}{1437.5}=\frac{8400}{575}=14\frac{14}{23},$$
+From March 15, $1$ P.M., to March 21, $9$ A.M., the watch shows $5$ days and $20$ hours, $8{,}400$ minutes. So
+$$n=8{,}400\cdot\frac{2.5}{1{,}437.5}=\frac{8{,}400}{575}=14\frac{14}{23},$$
 choice (A).`
     },
     "p-71c": {
@@ -1493,7 +1493,7 @@ No price and no distance is given, and none is needed. If the factors confuse yo
 $$\frac1{1+\frac p{100}}=\frac{100}{100+p}.$$
 So $y$ loses the fraction $1-\frac{100}{100+p}=\frac p{100+p}$. As a percentage this is $\frac{100p}{100+p}\%$, choice (E).
 
-Test $p=100$: $x$ is doubled and $y$ halved, a decrease of $50\%$. The formula gives $\frac{10000}{200}=50$. Choice (D) has the same fraction but forgets the factor $100$ for percent.`
+Test $p=100$: $x$ is doubled and $y$ halved, a decrease of $50\%$. The formula gives $\frac{10{,}000}{200}=50$. Choice (D) has the same fraction but forgets the factor $100$ for percent.`
     },
     "p-05t": {
       kind: "practice", slug: "2005-amc-12a-1", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1541,7 +1541,7 @@ Test $p=100$: $x$ is doubled and $y$ halved, a decrease of $50\%$. The formula g
     },
     "p-55h": {
       kind: "practice", slug: "1955-ahsme-26", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$B$ pays $11{,}000$ dollars and gets back $0.9\cdot11{,}000=9900$. So $A$ has the house again and $1100$ dollars more, and $B$ has lost $1100$. None of (A) to (D) is true, so the choice is (E).`
+      solution: String.raw`$B$ pays $11{,}000$ dollars and gets back $0.9\cdot11{,}000=9{,}900$. So $A$ has the house again and $1{,}100$ dollars more, and $B$ has lost $1{,}100$. None of (A) to (D) is true, so the choice is (E).`
     },
     "p-08c": {
       kind: "practice", slug: "2008-amc-10a-12", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1612,7 +1612,7 @@ choice (C).`
     "p-52i": {
       kind: "practice", slug: "1952-ahsme-34", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The original price $x$ satisfies $x\left(1+\frac p{100}\right)\left(1-\frac p{100}\right)=1$. So
-$$x=\frac1{1-\frac{p^2}{10000}}=\frac{10000}{10000-p^2},$$
+$$x=\frac1{1-\frac{p^2}{10{,}000}}=\frac{10{,}000}{10{,}000-p^2},$$
 choice (E).`
     },
     "p-15s": {
@@ -1627,8 +1627,8 @@ choice (E).`
       kind: "practice", proof: true,
       problem: String.raw`A price is raised by $p\%$ and then reduced by $p\%$, with $0<p<100$. Show that the final price is always lower than the first. By how many percent? Would it help to reduce first and raise afterward?`,
       solution: String.raw`The factor is
-$$\left(1+\frac p{100}\right)\left(1-\frac p{100}\right)=1-\frac{p^2}{10000}.$$
-This is less than $1$. The loss is the fraction $\frac{p^2}{10000}$, that is $\frac{p^2}{100}$ percent. For $p=20$ it is $4\%$, and for $p=50$ already $25\%$.
+$$\left(1+\frac p{100}\right)\left(1-\frac p{100}\right)=1-\frac{p^2}{10{,}000}.$$
+This is less than $1$. The loss is the fraction $\frac{p^2}{10{,}000}$, that is $\frac{p^2}{100}$ percent. For $p=20$ it is $4\%$, and for $p=50$ already $25\%$.
 
 In the other order the same two factors are multiplied. The result is the same.`
     },
@@ -1709,7 +1709,7 @@ Multiply by $25$: $300-4w=100-w+5w$, so $w=25$. The time is $\frac{75}{25}+\frac
     },
     "p-57a": {
       kind: "practice", slug: "1957-ahsme-20", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$$\frac{2\cdot50\cdot45}{50+45}=\frac{4500}{95}=\frac{900}{19}=47\frac7{19},$$
+      solution: String.raw`$$\frac{2\cdot50\cdot45}{50+45}=\frac{4{,}500}{95}=\frac{900}{19}=47\frac7{19},$$
 choice (A). It is a little less than the mean $47\frac12$.`
     },
     "p-13t": {
@@ -1754,7 +1754,7 @@ choice (A). It is a little less than the mean $47\frac12$.`
     },
     "p-16a": {
       kind: "practice", slug: "2016-lehigh-math-contest-14", answer: "900", prompt: "Enter a number.",
-      solution: String.raw`Up to the first meeting they walk the length $d$ of the street together, and Alice walks $400$ yards of it. Up to the second meeting they walk $3d$ together. So Alice has walked $3\cdot400=1200$ yards. She went to Bill's house and $300$ yards back: $1200=d+300$. So $d=900$.`
+      solution: String.raw`Up to the first meeting they walk the length $d$ of the street together, and Alice walks $400$ yards of it. Up to the second meeting they walk $3d$ together. So Alice has walked $3\cdot400=1{,}200$ yards. She went to Bill's house and $300$ yards back: $1{,}200=d+300$. So $d=900$.`
     },
     "p-13a": {
       kind: "practice", slug: "2013-aime-i-1", answer: "150", prompt: "Enter a number.",
@@ -1878,7 +1878,7 @@ So $t=\frac{26}3$, and Al is at $6t=52$ feet. Bob is then at $66\frac23$, still 
       kind: "practice", slug: "2020-smt-algebra-3", answer: "48", prompt: "Enter a number.",
       solution: String.raw`Take each half of the way as $1$. If the first car drives $v$, then
 $$\frac2v=\frac1{v-12}+\frac1{72}.$$
-Multiply by $72v(v-12)$: $144(v-12)=72v+v(v-12)$. This is $v^2-84v+1728=0$, or $(v-36)(v-48)=0$. The first car was faster than $40$, so $v=48$. Check: $\frac2{48}=\frac1{24}$ and $\frac1{36}+\frac1{72}=\frac1{24}$.`
+Multiply by $72v(v-12)$: $144(v-12)=72v+v(v-12)$. This is $v^2-84v+1{,}728=0$, or $(v-36)(v-48)=0$. The first car was faster than $40$, so $v=48$. Check: $\frac2{48}=\frac1{24}$ and $\frac1{36}+\frac1{72}=\frac1{24}$.`
     },
     "r-90x": {
       kind: "practice", slug: "1990-ahsme-24", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1918,7 +1918,7 @@ They meet $5$ times, choice (B).`
 $$\begin{aligned}(8-L)(P+h)&=0.50\\(6.2-L)h&=0.24\\(11.2-L)P&=0.26.\end{aligned}$$
 Notice that $0.24+0.26=0.50$. So $(8-L)(P+h)=(6.2-L)h+(11.2-L)P$. The terms with $L$ go away: $1.8h=3.2P$, that is $h=\frac{16}9P$.
 
-Divide the second equation by the third: $\frac{6.2-L}{11.2-L}\cdot\frac{16}9=\frac{12}{13}$. So $208(6.2-L)=108(11.2-L)$ and $100L=1289.6-1209.6=80$. The lunch took $0.8$ hours, that is $48$ minutes, choice (D).`
+Divide the second equation by the third: $\frac{6.2-L}{11.2-L}\cdot\frac{16}9=\frac{12}{13}$. So $208(6.2-L)=108(11.2-L)$ and $100L=1{,}289.6-1{,}209.6=80$. The lunch took $0.8$ hours, that is $48$ minutes, choice (D).`
     },
     "r-87": {
       kind: "practice", slug: "1987-ahsme-18", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1995,7 +1995,7 @@ We assumed that each train is faster than the rider it passes. This is what the 
 
 There remain
 $$4-1-\frac{10}9-\frac54=\frac{144-36-40-45}{36}=\frac{23}{36}$$
-units. For the last quarter we need $w$ workers with $\frac{1000}w\le\frac{23}{36}$, so $w\ge\frac{36000}{23}\approx1565.2$. So at least $1566$ workers are needed, and $1566-800=766$ have to be hired.`
+units. For the last quarter we need $w$ workers with $\frac{1000}w\le\frac{23}{36}$, so $w\ge\frac{36{,}000}{23}\approx1565.2$. So at least $1566$ workers are needed, and $1566-800=766$ have to be hired.`
     }
   },
   review: { title: "Review Problems", items: ["r-price", "r-10", "r-61", "r-98", "r-72", "r-54", "r-90", "r-88", "r-07", "r-20", "r-90x", "r-66", "r-08", "r-12", "r-87"] },

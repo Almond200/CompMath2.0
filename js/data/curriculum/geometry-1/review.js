@@ -18,7 +18,7 @@ window.MATH_CURRICULUM_REVIEW["geometry-1"] = {
     "rv-circ16": {
       kind: "review", slug: "2026-amc-10a-6", uses: ["G1.4", "G1.7"],
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Three given sides are worth a test: is the triangle right? Here $16^2+30^2=256+900=1156=34^2$, so it is, with hypotenuse $34$ (it is $8$-$15$-$17$ doubled).
+      solution: String.raw`Three given sides are worth a test: is the triangle right? Here $16^2+30^2=256+900=1{,}156=34^2$, so it is, with hypotenuse $34$ (it is $8$-$15$-$17$ doubled).
 
 __The circle.__ The midpoint of the hypotenuse of a right triangle is equally far from all three vertices ({{go:G1.4:cor-hmed|median to the hypotenuse}}), so it is the center of the circle. The hypotenuse is a diameter, and the radius is $17$.
 

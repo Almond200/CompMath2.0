@@ -387,10 +387,10 @@ For $n=4$: $3^{1/3}<5^{1/4}$ (twelfth powers: $81<125$), so a solution exists. F
       kind: "example", slug: "2001-hmmt-february-advanced-topics-7",
       title: "A common exponent for three, a crude bound for the fourth",
       solution: String.raw`The exponents $56$, $35$ and $28$ are all multiples of $7$:
-$$\begin{aligned}5^{56}&=(5^8)^7=390625^7,\\ 17^{35}&=(17^5)^7=1419857^7,\\ 31^{28}&=(31^4)^7=923521^7.\end{aligned}$$
+$$\begin{aligned}5^{56}&=(5^8)^7=390{,}625^7,\\ 17^{35}&=(17^5)^7=1{,}419{,}857^7,\\ 31^{28}&=(31^4)^7=923{,}521^7.\end{aligned}$$
 So $5^{56}<31^{28}<17^{35}$.
 
-The exponent $51$ shares no useful factor with the others, so compare $17^{35}$ with $10^{51}$ by a bound instead. Since $17^5=1419857<1.5\cdot10^6$,
+The exponent $51$ shares no useful factor with the others, so compare $17^{35}$ with $10^{51}$ by a bound instead. Since $17^5=1{,}419{,}857<1.5\cdot10^6$,
 $$17^{35}<(1.5\cdot10^6)^7=1.5^7\cdot10^{42}<10^2\cdot10^{42}<10^{51},$$
 using $1.5^7\approx17.1$. The order from least to greatest is $5^{56},\ 31^{28},\ 17^{35},\ 10^{51}$.
 
@@ -399,7 +399,7 @@ The bound is deliberately generous: when one number is far larger than another, 
     "p-umd06": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-4",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Compare $5^{1/3}$ with each of the others by raising both to a common power: with $2^{1/2}$, sixth powers $25>8$; with $8^{1/4}=2^{3/4}$, twelfth powers $5^4=625>2^9=512$; with $11^{1/5}$, fifteenth powers $5^5=3125>11^3=1331$; with $14^{1/6}$, sixth powers $25>14$. So $5^{1/3}$ is the largest: choice (B).`
+      solution: String.raw`Compare $5^{1/3}$ with each of the others by raising both to a common power: with $2^{1/2}$, sixth powers $25>8$; with $8^{1/4}=2^{3/4}$, twelfth powers $5^4=625>2^9=512$; with $11^{1/5}$, fifteenth powers $5^5=3{,}125>11^3=1{,}331$; with $14^{1/6}$, sixth powers $25>14$. So $5^{1/3}$ is the largest: choice (B).`
     },
     "p-umd98": {
       kind: "practice", slug: "1998-umd-hsmc-part-i-7",
@@ -495,7 +495,7 @@ They agree, so $y^x=x^y$: choice (C). The pairs $(x,y)$ for $t=2$ and $t=3$ are 
       problem: String.raw`The amount of a medicine in the blood halves every $6$ hours. After how many whole hours is less than one tenth of the initial amount left for the first time?`,
       solution: String.raw`After $t$ hours the fraction left is $\left(\tfrac12\right)^{t/6}$. It is less than $\tfrac1{10}$ exactly when $2^{t/6}>10$, and raising both sides to the sixth power (both are positive) turns this into a comparison of integers:
 $$2^{t/6}>10\iff 2^t>10^6.$$
-Since $2^{10}=1024$, we have $2^{20}=1048576>10^6$ and $2^{19}=524288<10^6$. The fraction decreases with $t$ ({{ref:fig:decay}}), so the first whole hour is $t=20$.
+Since $2^{10}=1{,}024$, we have $2^{20}=1{,}048{,}576>10^6$ and $2^{19}=524{,}288<10^6$. The fraction decreases with $t$ ({{ref:fig:decay}}), so the first whole hour is $t=20$.
 
 {{fig:decay}}
 
@@ -586,12 +586,12 @@ $t=1$ is a root, and $t^3-19t^2+50t-32=(t-1)(t^2-18t+32)=(t-1)(t-2)(t-16)$. All 
     "r-umd13": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-14",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Bound $10^{10^n}$ by powers of $2$: since $2^3<10<2^4$, we have $2^{3\cdot10^n}<10^{10^n}<2^{4\cdot10^n}$. If $2^{2^n}\le3\cdot10^n$, the inequality holds; if $2^{2^n}\ge4\cdot10^n$, it fails. For $n=1,2,3$, $2^{2^n}=4,16,256$ is at most $30,300,3000$: it holds. For $n=4$, $2^{16}=65536\ge40000$, and from then on squaring keeps the left side ahead: if $2^{2^n}\ge4\cdot10^n$, then $2^{2^{n+1}}=\left(2^{2^n}\right)^2\ge16\cdot10^{2n}\ge4\cdot10^{n+1}$. So exactly $3$ values: choice (C).`
+      solution: String.raw`Bound $10^{10^n}$ by powers of $2$: since $2^3<10<2^4$, we have $2^{3\cdot10^n}<10^{10^n}<2^{4\cdot10^n}$. If $2^{2^n}\le3\cdot10^n$, the inequality holds; if $2^{2^n}\ge4\cdot10^n$, it fails. For $n=1,2,3$, $2^{2^n}=4,16,256$ is at most $30,300,3000$: it holds. For $n=4$, $2^{16}=65{,}536\ge40{,}000$, and from then on squaring keeps the left side ahead: if $2^{2^n}\ge4\cdot10^n$, then $2^{2^{n+1}}=\left(2^{2^n}\right)^2\ge16\cdot10^{2n}\ge4\cdot10^{n+1}$. So exactly $3$ values: choice (C).`
     },
     "r-amc18": {
       kind: "practice", slug: "2018-amc-10a-14",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Write the fraction as $\dfrac{81\cdot3^{96}+16\cdot2^{96}}{3^{96}+2^{96}}=81-\dfrac{65\cdot2^{96}}{3^{96}+2^{96}}$. The subtracted term is positive, and it is less than $1$ because $65\cdot2^{96}<3^{96}$: indeed $\left(\tfrac32\right)^{96}>\left(\tfrac32\right)^{12}=\tfrac{531441}{4096}>129>65$. So the value lies strictly between $80$ and $81$, and its floor is $80$: choice (A).`
+      solution: String.raw`Write the fraction as $\dfrac{81\cdot3^{96}+16\cdot2^{96}}{3^{96}+2^{96}}=81-\dfrac{65\cdot2^{96}}{3^{96}+2^{96}}$. The subtracted term is positive, and it is less than $1$ because $65\cdot2^{96}<3^{96}$: indeed $\left(\tfrac32\right)^{96}>\left(\tfrac32\right)^{12}=\tfrac{531{,}441}{4{,}096}>129>65$. So the value lies strictly between $80$ and $81$, and its floor is $80$: choice (A).`
     },
     "r-amc20": {
       kind: "practice", slug: "2020-amc-12a-13",
@@ -611,7 +611,7 @@ $t=1$ is a root, and $t^3-19t^2+50t-32=(t-1)(t^2-18t+32)=(t-1)(t-2)(t-16)$. All 
     "r-ahsme72": {
       kind: "practice", slug: "1972-ahsme-5",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Compare by raising to common powers. $3^{1/3}>2^{1/2}$ (sixth powers $9>8$). $2^{1/2}=4^{1/4}>8^{1/8}$ (eighth powers $16>8$). $8^{1/8}>9^{1/9}$ (seventy-second powers $8^9=2^{27}>9^8=3^{16}$, since $2^{27}=134217728>43046721$). The greatest is $3^{1/3}$ and the next is $2^{1/2}$: choice (A).`
+      solution: String.raw`Compare by raising to common powers. $3^{1/3}>2^{1/2}$ (sixth powers $9>8$). $2^{1/2}=4^{1/4}>8^{1/8}$ (eighth powers $16>8$). $8^{1/8}>9^{1/9}$ (seventy-second powers $8^9=2^{27}>9^8=3^{16}$, since $2^{27}=134{,}217{,}728>43{,}046{,}721$). The greatest is $3^{1/3}$ and the next is $2^{1/2}$: choice (A).`
     },
     "r-proof": {
       kind: "practice", proof: true,
@@ -656,9 +656,9 @@ If $a>b$, the base $\tfrac ab$ exceeds $1$ and the exponent $a-b$ is positive, s
       kind: "practice", slug: "2020-smt-discrete-5",
       hints: [String.raw`Which power of $2$ is $16^{16^{16^{16}}}$? How do towers of $2$ compare with it, level by level?`],
       answer: "7",
-      solution: String.raw`Let $T_1=2$ and $T_{k+1}=2^{T_k}$, the tower of $k$ twos: $T_2=4$, $T_3=16$, $T_4=65536$. The right side is $16^{16^{16^{16}}}=2^{4\cdot16^{16^{16}}}$, and $4\cdot16^{16^{16}}=2^{2+4\cdot16^{16}}$, and $2+4\cdot16^{16}=2+2^{66}$.
+      solution: String.raw`Let $T_1=2$ and $T_{k+1}=2^{T_k}$, the tower of $k$ twos: $T_2=4$, $T_3=16$, $T_4=65{,}536$. The right side is $16^{16^{16^{16}}}=2^{4\cdot16^{16^{16}}}$, and $4\cdot16^{16^{16}}=2^{2+4\cdot16^{16}}$, and $2+4\cdot16^{16}=2+2^{66}$.
 
-Comparing powers of $2$ by their exponents three times, $T_n\ge16^{16^{16^{16}}}$ means $T_{n-1}\ge2^{2+4\cdot16^{16}}$, which means $T_{n-2}\ge2+2^{66}$. Now $T_{n-2}$ is a power of $2$, and the powers of $2$ that are at least $2+2^{66}$ are those at least $2^{67}$; so the condition is $T_{n-3}\ge67$. The towers jump from $T_3=16$ to $T_4=65536$, so $n-3\ge4$, and the smallest $n$ is $7$.`
+Comparing powers of $2$ by their exponents three times, $T_n\ge16^{16^{16^{16}}}$ means $T_{n-1}\ge2^{2+4\cdot16^{16}}$, which means $T_{n-2}\ge2+2^{66}$. Now $T_{n-2}$ is a power of $2$, and the powers of $2$ that are at least $2+2^{66}$ are those at least $2^{67}$; so the condition is $T_{n-3}\ge67$. The towers jump from $T_3=16$ to $T_4=65{,}536$, so $n-3\ge4$, and the smallest $n$ is $7$.`
     },
     "ch-amc14": {
       kind: "practice", slug: "2014-amc-10a-25",

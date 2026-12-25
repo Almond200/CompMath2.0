@@ -482,7 +482,7 @@ __What to notice.__ One pair of equal inscribed angles, $\angle DBC=\angle DAC$,
       answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`__Equal arcs.__ $\angle BEC=\angle CED=30^\circ$ are inscribed angles on arcs $BC$ and $CD$, so those arcs are equal ({{ref:fig:p-amc25}}). Then $\angle BAC=\angle CAD=30^\circ$ (inscribed on the same arcs): $AC$ bisects $\angle BAD=60^\circ$.
 
-__The diagonal $BD$.__ Drop the perpendicular from $B$ to $AD$, with foot $H$. With $\angle A=60^\circ$, triangle $ABH$ is a $30$–$60$–$90$ triangle: $AH=\tfrac92$ and $BH=\tfrac{9\sqrt3}{2}$. Then $HD=24-\tfrac92=\tfrac{39}2$ and $BD^2=\left(\tfrac{39}2\right)^2+\left(\tfrac{9\sqrt3}2\right)^2=\tfrac{1521+243}{4}=441$, so $BD=21$.
+__The diagonal $BD$.__ Drop the perpendicular from $B$ to $AD$, with foot $H$. With $\angle A=60^\circ$, triangle $ABH$ is a $30$–$60$–$90$ triangle: $AH=\tfrac92$ and $BH=\tfrac{9\sqrt3}{2}$. Then $HD=24-\tfrac92=\tfrac{39}2$ and $BD^2=\left(\tfrac{39}2\right)^2+\left(\tfrac{9\sqrt3}2\right)^2=\tfrac{1{,}521+243}{4}=441$, so $BD=21$.
 
 __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{FD}=\dfrac{AB}{AD}=\dfrac{9}{24}$ (the angle bisector theorem), and $BF=21\cdot\dfrac{9}{33}=\dfrac{63}{11}$, choice (E).
 
@@ -566,7 +566,7 @@ The vertices $A$ and $P$ of the convex quadrilateral $ACQP$ lie on the same side
         String.raw`Are there right angles hidden among the side lengths?`
       ],
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$25^2+60^2=4225=65^2$ and $39^2+52^2=4225$ ({{ref:fig:r-ahsme72}}). The diagonal joining the vertex between sides $25$ and $39$ to the vertex between $52$ and $60$ splits the quadrilateral into triangles with sides $25,60$ and $39,52$ around it. If it were longer than $65$, both opposite angles would be obtuse, which is impossible since they add to $180^\circ$; if shorter, both would be acute. So it is $65$, the opposite angles are right angles, and the diagonal is a diameter: $65$, choice (C).
+      solution: String.raw`$25^2+60^2=4{,}225=65^2$ and $39^2+52^2=4{,}225$ ({{ref:fig:r-ahsme72}}). The diagonal joining the vertex between sides $25$ and $39$ to the vertex between $52$ and $60$ splits the quadrilateral into triangles with sides $25,60$ and $39,52$ around it. If it were longer than $65$, both opposite angles would be obtuse, which is impossible since they add to $180^\circ$; if shorter, both would be acute. So it is $65$, the opposite angles are right angles, and the diagonal is a diameter: $65$, choice (C).
 
 {{fig:r-ahsme72}}`
     },

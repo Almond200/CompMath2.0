@@ -12,7 +12,7 @@ The two buses meet at minute $31$, and after that every $35$ minutes: $31, 66, 1
 
 {{fig:meet}}
 
-In Chapter N1.7 you could test the five possible remainders of $t$ in $x=3+7t$ to see which one also gives a departure of bus B. What if the second bus came every $1009$ minutes? For the original schedule, solving $3+7t\equiv1\pmod5$ for $t$ means dividing by $7$ modulo $5$, so the chapter starts with division: when it is possible, and how to do it. Then it builds the meeting point of any number of progressions whose steps share no factor (the Chinese remainder theorem), handles steps that do share a factor (where progressions may never meet), and ends by counting solutions of congruences such as $x^2\equiv x$ modulo a composite number.
+In Chapter N1.7 you could test the five possible remainders of $t$ in $x=3+7t$ to see which one also gives a departure of bus B. What if the second bus came every $1{,}009$ minutes? For the original schedule, solving $3+7t\equiv1\pmod5$ for $t$ means dividing by $7$ modulo $5$, so the chapter starts with division: when it is possible, and how to do it. Then it builds the meeting point of any number of progressions whose steps share no factor (the Chinese remainder theorem), handles steps that do share a factor (where progressions may never meet), and ends by counting solutions of congruences such as $x^2\equiv x$ modulo a composite number.
 
 ### What you need
 
@@ -279,7 +279,7 @@ Without the inverse one would try $x=1,2,\dots$; with it, the right $x$ is found
       kind: "practice",
       problem: String.raw`Find the inverse of $37$ modulo $101$, as a number from $0$ to $100$.`,
       answer: "71",
-      solution: String.raw`Euclid: $101=2\cdot37+27$, $37=27+10$, $27=2\cdot10+7$, $10=7+3$, $7=2\cdot3+1$. Working backward, $1=7-2\cdot3=3\cdot7-2\cdot10=3\cdot27-8\cdot10=11\cdot27-8\cdot37=11\cdot101-30\cdot37$. So $37^{-1}\equiv-30\equiv71$. Check: $37\cdot71=2627=26\cdot101+1$.`
+      solution: String.raw`Euclid: $101=2\cdot37+27$, $37=27+10$, $27=2\cdot10+7$, $10=7+3$, $7=2\cdot3+1$. Working backward, $1=7-2\cdot3=3\cdot7-2\cdot10=3\cdot27-8\cdot10=11\cdot27-8\cdot37=11\cdot101-30\cdot37$. So $37^{-1}\equiv-30\equiv71$. Check: $37\cdot71=2{,}627=26\cdot101+1$.`
     },
     "p-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-25",
@@ -383,9 +383,9 @@ __Note the modulus.__ The answer is unique modulo $\operatorname{lcm}(4,6)=12$, 
       title: "Many conditions, one in disguise",
       solution: String.raw`__Rewrite each condition.__ "$k$ divides $n+(k-3)$" means $n\equiv-(k-3)\equiv3\pmod k$. So the conditions are $n\equiv3$ modulo $3,4,5,6,7,8,9$.
 
-__Merge.__ The moduli are not coprime, but the conditions agree (they all say the same thing), so by {{ref:thm-compat}} they merge into $n\equiv3\pmod L$ with $L=\operatorname{lcm}(3,4,\dots,9)=2^3\cdot3^2\cdot5\cdot7=2520$.
+__Merge.__ The moduli are not coprime, but the conditions agree (they all say the same thing), so by {{ref:thm-compat}} they merge into $n\equiv3\pmod L$ with $L=\operatorname{lcm}(3,4,\dots,9)=2^3\cdot3^2\cdot5\cdot7=2{,}520$.
 
-The solutions are $3, 2523, 5043,\dots$; the next after $3$ is $2523$.`
+The solutions are $3, 2523, 5043,\dots$; the next after $3$ is $2{,}523$.`
     },
     "p-ahsme51": {
       kind: "practice", slug: "1951-ahsme-37",
@@ -409,7 +409,7 @@ __Count.__ Three-digit values: $194,392,590,788,986$, five in all, choice (E).`
     "ex-full": {
       kind: "example",
       title: "One system, two constructions, then counting",
-      problem: String.raw`Solve $x\equiv2\pmod3$, $x\equiv3\pmod5$, $x\equiv2\pmod7$. How many solutions lie between $1$ and $1000$?`,
+      problem: String.raw`Solve $x\equiv2\pmod3$, $x\equiv3\pmod5$, $x\equiv2\pmod7$. How many solutions lie between $1$ and $1{,}000$?`,
       solution: String.raw`__By successive substitution.__ From the first, $x=2+3t$. The second: $2+3t\equiv3\pmod5$, so $3t\equiv1$, $t\equiv2$, and $x\equiv8\pmod{15}$. Write $x=8+15s$. The third: $8+15s\equiv2\pmod7$, so $1+s\equiv2$, $s\equiv1$, and $x\equiv23\pmod{105}$.
 
 __By the construction formula.__ $M=105$; $M_1=35\equiv2\pmod3$ with inverse $2$; $M_2=21\equiv1\pmod5$ with inverse $1$; $M_3=15\equiv1\pmod7$ with inverse $1$. So
@@ -441,14 +441,14 @@ __The range.__ The bag holds more than $500$: $47+462=509$.`
     "p-smt21": {
       kind: "practice", slug: "2021-smt-general-22",
       answer: "4001", prompt: "Enter the number of students.",
-      solution: String.raw`Substitute one condition at a time. $n=1+5t\equiv4\pmod7$: $5t\equiv3$, $t\equiv2$ ($5^{-1}\equiv3$), so $n\equiv11\pmod{35}$. $n=11+35s\equiv5\pmod9$: $2+8s\equiv5$, $-s\equiv3$, $s\equiv6$, so $n\equiv221\pmod{315}$. $n=221+315u\equiv10\pmod{13}$: $221=17\cdot13$ and $315\equiv3$, so $3u\equiv10$, $u\equiv10\cdot9\equiv12$ ($3^{-1}\equiv9$). So $n=221+315\cdot12=4001$.`
+      solution: String.raw`Substitute one condition at a time. $n=1+5t\equiv4\pmod7$: $5t\equiv3$, $t\equiv2$ ($5^{-1}\equiv3$), so $n\equiv11\pmod{35}$. $n=11+35s\equiv5\pmod9$: $2+8s\equiv5$, $-s\equiv3$, $s\equiv6$, so $n\equiv221\pmod{315}$. $n=221+315u\equiv10\pmod{13}$: $221=17\cdot13$ and $315\equiv3$, so $3u\equiv10$, $u\equiv10\cdot9\equiv12$ ($3^{-1}\equiv9$). So $n=221+315\cdot12=4{,}001$.`
     },
     "p-pumac13": {
       kind: "practice", slug: "2013-pumac-division-b-number-theory-3",
       answer: "12703", prompt: "Enter $x$.",
-      solution: String.raw`__Spot the shortcut.__ The first four conditions all say $x\equiv-2$: modulo $3$, $5$, $7$ and $11$. So $x\equiv-2\pmod{1155}$, that is $x=1153+1155k$.
+      solution: String.raw`__Spot the shortcut.__ The first four conditions all say $x\equiv-2$: modulo $3$, $5$, $7$ and $11$. So $x\equiv-2\pmod{1{,}155}$, that is $x=1{,}153+1{,}155k$.
 
-__The last condition.__ $1153\equiv9$ and $1155\equiv11\pmod{13}$, so $9+11k\equiv2$, $11k\equiv6$, $-2k\equiv6$, $k\equiv-3\equiv10$. So $x=1153+11550=12703$.`
+__The last condition.__ $1{,}153\equiv9$ and $1{,}155\equiv11\pmod{13}$, so $9+11k\equiv2$, $11k\equiv6$, $-2k\equiv6$, $k\equiv-3\equiv10$. So $x=1{,}153+11{,}550=12{,}703$.`
     },
     "p-duke20": {
       kind: "practice", slug: "2020-duke-math-meet-individual-3",
@@ -572,7 +572,7 @@ __Combine.__ $n\equiv5\pmod{14}$ and $n\equiv3\pmod5$: $n=5+14t$, $4t\equiv3$, $
     "r-mbmt18": {
       kind: "practice", slug: "2018-mbmt-upper-number-theory-7",
       answer: "8508", prompt: "Enter $n$.",
-      solution: String.raw`Double each condition: $2n\equiv6\equiv-1\pmod7$, $2n\equiv10\equiv-1\pmod{11}$, $2n\equiv12\equiv-1\pmod{13}$, $2n\equiv16\equiv-1\pmod{17}$. So $2n+1$ is a multiple of $7\cdot11\cdot13\cdot17=17017$. The least is $2n+1=17017$, so $n=8508$.`
+      solution: String.raw`Double each condition: $2n\equiv6\equiv-1\pmod7$, $2n\equiv10\equiv-1\pmod{11}$, $2n\equiv12\equiv-1\pmod{13}$, $2n\equiv16\equiv-1\pmod{17}$. So $2n+1$ is a multiple of $7\cdot11\cdot13\cdot17=17{,}017$. The least is $2n+1=17{,}017$, so $n=8{,}508$.`
     },
     "r-pumac22": {
       kind: "practice", slug: "2022-pumac-division-b-number-theory-2",
