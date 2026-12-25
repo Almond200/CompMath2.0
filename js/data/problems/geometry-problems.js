@@ -7,11 +7,11 @@ Object.assign(window.MATH_PROBLEMS, {
 "pythagorean-theorem": [
   {
     q: String.raw`A right triangle has one leg of length $20$ and hypotenuse of length $29$. Find the other leg.`,
-    s: String.raw`Let the missing leg be $b$. Then $b^2 = 29^2 - 20^2 = 841 - 400 = 441$, so $b = 21$. This is the primitive triple $(20, 21, 29)$ — recognizing it would have skipped the arithmetic entirely.`
+    s: String.raw`Let the missing leg be $b$. Then $b^2 = 29^2 - 20^2 = 841 - 400 = 441$, so $b = 21$. This is the primitive triple $(20, 21, 29)$, and recognizing it would have skipped the arithmetic entirely.`
   },
   {
     q: String.raw`A $25$-foot ladder leans against a wall with its base $7$ feet from the wall. How high up the wall does it reach?`,
-    s: String.raw`The ladder, wall, and ground form a right triangle with hypotenuse $25$ and one leg $7$. The height is $\sqrt{25^2 - 7^2} = \sqrt{625 - 49} = \sqrt{576} = 24$ feet — the $(7, 24, 25)$ triple.`
+    s: String.raw`The ladder, wall, and ground form a right triangle with hypotenuse $25$ and one leg $7$. The height is $\sqrt{25^2 - 7^2} = \sqrt{625 - 49} = \sqrt{576} = 24$ feet, from the $(7, 24, 25)$ triple.`
   }
 ],
 
@@ -25,7 +25,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "triangle-inequality": [
   {
     q: String.raw`Two sides of a triangle have lengths $5$ and $9$. How many integer values are possible for the third side?`,
-    s: String.raw`The third side $x$ must satisfy $|9 - 5| < x < 9 + 5$, i.e. $4 < x < 14$. The integers in this open interval are $5, 6, \dots, 13$ — that's $13 - 5 + 1 = 9$ values.`
+    s: String.raw`The third side $x$ must satisfy $|9 - 5| < x < 9 + 5$, i.e. $4 < x < 14$. The integers in this open interval are $5, 6, \dots, 13$, so there are $13 - 5 + 1 = 9$ values.`
   }
 ],
 
@@ -46,7 +46,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "midsegment-theorem": [
   {
     q: String.raw`The triangle formed by joining the midpoints of the sides of $\triangle ABC$ has perimeter $15$. What is the perimeter of $\triangle ABC$?`,
-    s: String.raw`Each midsegment is half the length of the side it parallels, so the medial triangle's perimeter is exactly half of the original's. The answer is $2 \cdot 15 = 30$. (Its area would be one quarter of the original — lengths halve, areas quarter.)`
+    s: String.raw`Each midsegment is half the length of the side it parallels, so the medial triangle's perimeter is exactly half of the original's. The answer is $2 \cdot 15 = 30$. (Its area would be one quarter of the original: lengths halve, areas quarter.)`
   }
 ],
 
@@ -74,7 +74,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "triangle-area-standard": [
   {
     q: String.raw`The area of a triangle is $90$, and two of its sides are $15$ and $20$. Find the sine of the included angle.`,
-    s: String.raw`Use $[\triangle] = \tfrac12 ab\sin C$: $90 = \tfrac12(15)(20)\sin C = 150\sin C$, so $\sin C = \tfrac{3}{5}$. Two triangles fit — the included angle can be acute or obtuse — and neither is right, since $\sin C \ne 1$.`
+    s: String.raw`Use $[\triangle] = \tfrac12 ab\sin C$: $90 = \tfrac12(15)(20)\sin C = 150\sin C$, so $\sin C = \tfrac{3}{5}$. Two triangles fit, since the included angle can be acute or obtuse, and neither is right, since $\sin C \ne 1$.`
   }
 ],
 
@@ -116,7 +116,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "law-of-sines": [
   {
     q: String.raw`In a triangle, $\angle A = 30^\circ$ and the side opposite it has length $7$. Find the circumradius.`,
-    s: String.raw`The extended law of sines says $\frac{a}{\sin A} = 2R$. So $2R = \frac{7}{\sin 30^\circ} = \frac{7}{1/2} = 14$, giving $R = 7$. No other information about the triangle is needed — every triangle with a $30^\circ$ angle opposite a side of $7$ has the same circumcircle size.`
+    s: String.raw`The extended law of sines says $\frac{a}{\sin A} = 2R$. So $2R = \frac{7}{\sin 30^\circ} = \frac{7}{1/2} = 14$, giving $R = 7$. No other information about the triangle is needed: every triangle with a $30^\circ$ angle opposite a side of $7$ has the same circumcircle size.`
   }
 ],
 
@@ -144,14 +144,14 @@ Object.assign(window.MATH_PROBLEMS, {
 "menelaus-theorem": [
   {
     q: String.raw`A line crosses side $BC$ of $\triangle ABC$ at $D$, side $CA$ at $E$, and the extension of $AB$ at $F$. If $\frac{BD}{DC} = 2$ and $\frac{CE}{EA} = \frac{1}{3}$, find $\frac{AF}{FB}$.`,
-    s: String.raw`Menelaus (unsigned) gives $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$. So $\frac{AF}{FB} \cdot 2 \cdot \frac{1}{3} = 1$, giving $\frac{AF}{FB} = \frac{3}{2}$. The transversal must cross one side externally — here $F$ lies beyond $B$ on line $AB$, consistent with the signed version's $-1$.`
+    s: String.raw`Menelaus (unsigned) gives $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$. So $\frac{AF}{FB} \cdot 2 \cdot \frac{1}{3} = 1$, giving $\frac{AF}{FB} = \frac{3}{2}$. The transversal must cross one side externally: here $F$ lies beyond $B$ on line $AB$, consistent with the signed version's $-1$.`
   }
 ],
 
 "simson-line": [
   {
     q: String.raw`$\triangle ABC$ has a right angle at $C$, and $P$ is the point of the circumcircle diametrically opposite $C$. Identify the Simson line of $P$.`,
-    s: String.raw`Since $CP$ is a diameter, $\angle CAP = 90^\circ$, so the foot of the perpendicular from $P$ to line $CA$ is $A$ itself; likewise the foot on line $CB$ is $B$. Two of the three feet are $A$ and $B$, so the Simson line is line $AB$ — and the third foot (on $AB$) automatically lands on it, as the theorem promises.`
+    s: String.raw`Since $CP$ is a diameter, $\angle CAP = 90^\circ$, so the foot of the perpendicular from $P$ to line $CA$ is $A$ itself; likewise the foot on line $CB$ is $B$. Two of the three feet are $A$ and $B$, so the Simson line is line $AB$, and the third foot (on $AB$) automatically lands on it, as the theorem promises.`
   }
 ],
 
@@ -183,7 +183,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "inscribed-angle-theorem": [
   {
     q: String.raw`Points $A$ and $B$ on a circle cut off an arc of $100^\circ$. What angle does $AB$ subtend at a point $C$ on the major arc? What if $AC$ is a diameter?`,
-    s: String.raw`An inscribed angle is half its intercepted arc: $\angle ACB = \frac{100^\circ}{2} = 50^\circ$, the same for every position of $C$ on the major arc. If $AC$ is a diameter, then $\angle ABC$ intercepts a semicircle ($180^\circ$), so $\angle ABC = 90^\circ$ — Thales' theorem.`
+    s: String.raw`An inscribed angle is half its intercepted arc: $\angle ACB = \frac{100^\circ}{2} = 50^\circ$, the same for every position of $C$ on the major arc. If $AC$ is a diameter, then $\angle ABC$ intercepts a semicircle ($180^\circ$), so $\angle ABC = 90^\circ$, which is Thales' theorem.`
   }
 ],
 
@@ -197,28 +197,28 @@ Object.assign(window.MATH_PROBLEMS, {
 "tangent-facts": [
   {
     q: String.raw`A point $P$ is $17$ units from the center of a circle of radius $15$. Find the length of a tangent segment from $P$ to the circle.`,
-    s: String.raw`The radius to the tangency point is perpendicular to the tangent, forming a right triangle with hypotenuse $OP = 17$ and leg $15$. The tangent length is $\sqrt{17^2 - 15^2} = \sqrt{64} = 8$ — an $(8, 15, 17)$ triple.`
+    s: String.raw`The radius to the tangency point is perpendicular to the tangent, forming a right triangle with hypotenuse $OP = 17$ and leg $15$. The tangent length is $\sqrt{17^2 - 15^2} = \sqrt{64} = 8$, an $(8, 15, 17)$ triple.`
   }
 ],
 
 "common-tangent-lengths": [
   {
     q: String.raw`Two circles have radii $3$ and $5$, and their centers are $10$ apart. Find the lengths of the common internal and external tangents.`,
-    s: String.raw`Internal: $\sqrt{d^2 - (r_1 + r_2)^2} = \sqrt{100 - 64} = 6$. External: $\sqrt{d^2 - (r_1 - r_2)^2} = \sqrt{100 - 4} = \sqrt{96} = 4\sqrt{6}$. Internal tangents are always shorter — they must "cross between" the circles.`
+    s: String.raw`Internal: $\sqrt{d^2 - (r_1 + r_2)^2} = \sqrt{100 - 64} = 6$. External: $\sqrt{d^2 - (r_1 - r_2)^2} = \sqrt{100 - 4} = \sqrt{96} = 4\sqrt{6}$. Internal tangents are always shorter: they must "cross between" the circles.`
   }
 ],
 
 "caseys-theorem": [
   {
     q: String.raw`Show that Casey's theorem contains Ptolemy's theorem as a special case.`,
-    s: String.raw`Let all four circles shrink to points (radius $0$) on the host circle. The "external tangent length" between two point-circles is simply the distance between the points, so $t_{ij} = P_iP_j$. Casey's relation $t_{12}t_{34} + t_{14}t_{23} = t_{13}t_{24}$ becomes $P_1P_2 \cdot P_3P_4 + P_1P_4 \cdot P_2P_3 = P_1P_3 \cdot P_2P_4$ — exactly Ptolemy for the cyclic quadrilateral $P_1P_2P_3P_4$.`
+    s: String.raw`Let all four circles shrink to points (radius $0$) on the host circle. The "external tangent length" between two point-circles is simply the distance between the points, so $t_{ij} = P_iP_j$. Casey's relation $t_{12}t_{34} + t_{14}t_{23} = t_{13}t_{24}$ becomes $P_1P_2 \cdot P_3P_4 + P_1P_4 \cdot P_2P_3 = P_1P_3 \cdot P_2P_4$, exactly Ptolemy for the cyclic quadrilateral $P_1P_2P_3P_4$.`
   }
 ],
 
 "butterfly-theorem": [
   {
     q: String.raw`$M$ is the midpoint of a chord $PQ$ of length $12$. Chords $AB$ and $CD$ pass through $M$, and lines $AD$, $BC$ meet $PQ$ at $X$ and $Y$. If $MX = 2.5$, find $XY$.`,
-    s: String.raw`The Butterfly Theorem says $M$ is the midpoint of $XY$, so $MY = MX = 2.5$ and $XY = 5$. (The chord length $12$ is a red herring — only the midpoint property matters, as long as $X, Y$ land inside the chord.)`
+    s: String.raw`The Butterfly Theorem says $M$ is the midpoint of $XY$, so $MY = MX = 2.5$ and $XY = 5$. (The chord length $12$ is a red herring: only the midpoint property matters, as long as $X, Y$ land inside the chord.)`
   }
 ],
 
@@ -232,14 +232,14 @@ Object.assign(window.MATH_PROBLEMS, {
 "ptolemys-theorem": [
   {
     q: String.raw`An isosceles trapezoid has parallel sides $6$ and $12$ and legs of length $5$. Find the length of its diagonals.`,
-    s: String.raw`Every isosceles trapezoid is cyclic, and its two diagonals are equal — call the length $d$. Ptolemy on $ABCD$ (sides in order $6, 5, 12, 5$): $d \cdot d = 5 \cdot 5 + 6 \cdot 12$, so $d^2 = 25 + 72 = 97$ and $d = \sqrt{97}$. Coordinate check: height $= \sqrt{25 - 9} = 4$, diagonal $= \sqrt{9^2 + 4^2} = \sqrt{97}$. ✓`
+    s: String.raw`Every isosceles trapezoid is cyclic, and its two diagonals are equal. Call the length $d$. Ptolemy on $ABCD$ (sides in order $6, 5, 12, 5$): $d \cdot d = 5 \cdot 5 + 6 \cdot 12$, so $d^2 = 25 + 72 = 97$ and $d = \sqrt{97}$. Coordinate check: height $= \sqrt{25 - 9} = 4$, diagonal $= \sqrt{9^2 + 4^2} = \sqrt{97}$. ✓`
   }
 ],
 
 "ptolemys-inequality": [
   {
     q: String.raw`Let $P$ be any point in the plane of equilateral $\triangle ABC$. Prove $PA \le PB + PC$.`,
-    s: String.raw`Apply Ptolemy's inequality to the four points $A, B, P, C$ (in that order): $AB \cdot PC + BP \cdot CA \ge AP \cdot BC$. Since $AB = BC = CA$, dividing by the common side gives $PC + PB \ge PA$. Equality holds exactly when $ABPC$ is cyclic in that order — i.e. $P$ on arc $BC$ of the circumcircle, recovering the Ptolemy-on-equilateral identity.`
+    s: String.raw`Apply Ptolemy's inequality to the four points $A, B, P, C$ (in that order): $AB \cdot PC + BP \cdot CA \ge AP \cdot BC$. Since $AB = BC = CA$, dividing by the common side gives $PC + PB \ge PA$. Equality holds exactly when $ABPC$ is cyclic in that order, i.e. $P$ on arc $BC$ of the circumcircle, recovering the Ptolemy-on-equilateral identity.`
   }
 ],
 
@@ -274,14 +274,14 @@ Object.assign(window.MATH_PROBLEMS, {
 "prism-pyramid-volumes": [
   {
     q: String.raw`A pyramid has a square base of side $6$ and height $10$. Find its volume.`,
-    s: String.raw`$V = \frac{1}{3}Bh = \frac{1}{3} \cdot 36 \cdot 10 = 120$. The matching prism (same base and height) would hold $360$ — pointed solids are always exactly a third.`
+    s: String.raw`$V = \frac{1}{3}Bh = \frac{1}{3} \cdot 36 \cdot 10 = 120$. The matching prism (same base and height) would hold $360$: pointed solids are always exactly a third.`
   }
 ],
 
 "sphere-formulas": [
   {
     q: String.raw`A cylinder is circumscribed about a sphere of radius $5$ (the sphere touches the curved wall and both bases). Find the ratio of the sphere's volume to the cylinder's, and of their surface areas.`,
-    s: String.raw`The cylinder has radius $5$ and height $10$. Volumes: sphere $\tfrac43\pi(125)=\tfrac{500\pi}{3}$, cylinder $\pi(25)(10)=250\pi$, ratio $\tfrac23$. Surface areas: sphere $4\pi(25)=100\pi$, cylinder $2\pi(25)+2\pi(5)(10)=150\pi$, ratio $\tfrac23$. Both ratios are exactly $\tfrac23$ — Archimedes' theorem.`
+    s: String.raw`The cylinder has radius $5$ and height $10$. Volumes: sphere $\tfrac43\pi(125)=\tfrac{500\pi}{3}$, cylinder $\pi(25)(10)=250\pi$, ratio $\tfrac23$. Surface areas: sphere $4\pi(25)=100\pi$, cylinder $2\pi(25)+2\pi(5)(10)=150\pi$, ratio $\tfrac23$. Both ratios are exactly $\tfrac23$, which is Archimedes' theorem.`
   }
 ],
 
@@ -309,7 +309,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "spiral-similarity": [
   {
     q: String.raw`A spiral similarity centered at the origin sends $1$ to $2i$ (as complex numbers). Where does it send $1 + i$?`,
-    s: String.raw`The map is $z \mapsto \frac{2i}{1} \cdot z = 2iz$ — a rotation by $90^\circ$ (the argument of $2i$) combined with scaling by $2$ (its modulus). So $1 + i \mapsto 2i(1 + i) = 2i + 2i^2 = -2 + 2i$.`
+    s: String.raw`The map is $z \mapsto \frac{2i}{1} \cdot z = 2iz$, a rotation by $90^\circ$ (the argument of $2i$) combined with scaling by $2$ (its modulus). So $1 + i \mapsto 2i(1 + i) = 2i + 2i^2 = -2 + 2i$.`
   }
 ],
 

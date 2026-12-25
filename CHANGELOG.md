@@ -6,6 +6,8 @@
 - Compared before and after: about 2,200 steps (typing, arrow keys, Enter, Escape, pointing, clicking, leaving) over the seven boxes gave the same rows, highlight, field and page each time.
 - Two small fixes for screen readers: the message that no contest matches is no longer marked as a choice, and the topic picker no longer points to a row that is gone when nothing matches.
 
+**Fewer em dashes in the app's own text (Claude, 2026-12-25; owner's request).** About 160 more are gone: figure captions, examples and practice problems on cards, the captions of the interactive figures and math tools, a few messages, and the experimental pages' titles. For new writing this is a preference, not a rigid rule (owner, 2026-12-25; CONVENTIONS §2). Eight of them went back the same day, where the dash had become a second colon in one sentence.
+
 **Code clean-up, part 5: one list of contest facts (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
 
 - `js/contest-facts.js` has one row for each of the 38 contests: its heading, series, color, short name, time limit, answer format, other names, statements folder and credit line, and archive. Six files each kept some of this in lists of their own, so a new contest had to be added in about ten places. Its row, its color in `css/styles.css` and its credits paragraph are now enough.

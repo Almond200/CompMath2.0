@@ -53,7 +53,7 @@ Each route may mark several central ideas. List distinct card IDs in `mainCards`
 
 **Groups.** Each subject is divided into groups: topics for Formulas (the subsections), method
 groups and pattern families for Methods and Patterns (`groups` in `patterns.js`). Every group has
-a one-sentence `blurb` saying what the group is, written to the prose rules (no em dashes, no bold,
+a one-sentence `blurb` saying what the group is, written to the prose rules (commas rather than em dashes, no bold,
 Oxford comma). The subject page shows each group under its heading with its blurb, and a group's
 title is slugged into its address, so renaming one changes a bookmarkable URL.
 
@@ -246,10 +246,9 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 
 - **No `**bold**` anywhere.** Markdown emphasis is never processed; it reaches the reader as literal
   asterisks. **0 of 759** write-ups contain `**`. This rule is unbroken — do not be the first.
-- **Em dashes: median 0 per write-up, 90th percentile 4, and 392 write-ups use none (2026-10-30).** Prefer
-  commas. A rewritten card uses none at all in its prose, description, example or figure
-  captions; the renovation is steadily removing the rest. (The ` — ` separator in Key forms is
-  structural and exempt.)
+- **Em dashes: a preference, not a rule** (owner, 2026-12-25: "just a suggestion for more natural writing, not something that
+  is like a rigid rule"). Write naturally and prefer a comma, a colon, or a new sentence, but an em dash is fine where it
+  reads best. Nobody needs to sweep for them. (The ` — ` in Key forms is a structural separator and does not count.)
 - **The Oxford comma, always**: "$7$, $11$, and $13$", "acute, right, or obtuse". Adopted
   2026-09-27; 303 series were corrected by hand review (a pattern cannot tell a series from a
   pair inside a longer phrase, so there is no gate: "a sum or difference" and "right and up"

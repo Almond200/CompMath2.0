@@ -415,7 +415,7 @@
       dot(O, GLD, 4), txt(add(O, [0, 20]), "O", GLD),
       seg(O, A, GLD, 2, "5 4"), txt(add(mid(O, A), [12, 0]), "R", GLD),
       txt(add(mid(B, C), [0, 18]), "a", GRN), txt(add(mid(C, A), [16, -4]), "b", ORG), txt(add(mid(A, B), [-16, -4]), "c", PNK),
-      cap(430, 395, "A = abc / 4R  —  the three sides and the circumradius R, each colored to match")
+      cap(430, 395, "A = abc / 4R, with the three sides and the circumradius R, each colored to match")
     ]);
   })()];
 
@@ -428,7 +428,7 @@
       poly([P, [P[0] + r, P[1]], [P[0] + r, P[1] - r], [P[0], P[1] - r]], GLD, 1.3, "none"),
       txt([P[0] + r / 2, P[1] - r - 6], "r", GLD),
       txt([205, 282], "a"), txt([62, 180], "b"), txt([225, 162], "c"),
-      cap(420, 310, "r = (a + b − c) / 2 — the corner square")
+      cap(420, 310, "r = (a + b − c) / 2, the side of the corner square")
     ]);
   })()];
 
@@ -467,7 +467,7 @@
     angleArc(C, B, A, 26, GLD, true),
     txt(add(mid(B, C), [0, 20]), "a", GRN, 13), txt(add(mid(C, A), [16, -2]), "b", ORG, 13),
     txt(add(mid(A, B), [-14, -4]), "c", ACC, 14),
-    cap(430, 320, "c² = a² + b² − 2ab cos C  —  side c (blue) is opposite the marked angle C")
+    cap(430, 320, "c² = a² + b² − 2ab cos C, where side c (blue) is opposite the marked angle C")
   ]))()];
 
   DIAGRAMS["angle-bisector-theorem"] = [(() => {
@@ -581,7 +581,7 @@
       txt(add(mid(A, D), [13, 0]), "d", ACC, 14),
       txt(add(mid(B, D), [0, 18]), "m", GLD, 13), txt(add(mid(D, C), [0, 18]), "n", PUR, 13),
       txt(add(mid(A, B), [-14, -4]), "c", GRN, 13), txt(add(mid(A, C), [16, -2]), "b", ORG, 13),
-      cap(430, 330, "a(d² + mn) = b²m + c²n  —  each length is colored to match its label (a = m + n is the base)")
+      cap(430, 330, "a(d² + mn) = b²m + c²n: each length is colored to match its label (a = m + n is the base)")
     ]);
   })()];
 
@@ -604,7 +604,7 @@
       seg(lerp(F, D, -0.1), lerp(F, D, 1.08), GLD, 2),
       dot(D, ACC, 3.8), dot(E, ACC, 3.8), dot(F, ACC, 3.8),
       txt(add(D, [4, 20]), "D", ACC), txt(add(E, [18, -4]), "E", ACC), txt(add(F, [-16, -2]), "F", ACC),
-      cap(480, 330, "one transversal cuts sides AB, CA — and BC extended beyond C")
+      cap(480, 330, "one transversal cuts sides AB, CA, and BC extended beyond C")
     ]);
   })()];
 
@@ -621,7 +621,7 @@
       txt(add(mid(A, M), [16, 0]), "mₐ", ACC),
       txt(add(mid(B, M), [0, -8]), "a/2", GRN, 10.5), txt(add(mid(M, C), [0, -8]), "a/2", GRN, 10.5),
       txt(add(mid(C, A), [12, -2]), "b", ORG, 11.5), txt(add(mid(A, B), [-12, -2]), "c", PNK, 11.5),
-      cap(430, 330, "b² + c² = 2(mₐ² + (a/2)²)  —  the median mₐ to side a, whose halves are tick-marked")
+      cap(430, 330, "b² + c² = 2(mₐ² + (a/2)²), with mₐ the median to side a, whose halves are tick-marked")
     ]);
   })()];
 
@@ -828,7 +828,7 @@
       seg(V[0], V[2], ACC, 2.2), txt(add(mid(V[0], V[2]), [18, -4]), "d₂", ACC, 12.5),
       seg(V[0], V[3], GRN, 2), txt(add(mid(V[0], V[3]), [-14, -4]), "d₃", GRN, 12.5),
       ...V.map(p => dot(p, DIM, 3)),
-      cap(420, 330, "a regular n-gon's diagonals are chords of its circumcircle: dₖ = 2R sin(kπ/n) — here n = 8, so d₂ = R√2 and d₃ = 2R sin(67.5°)")
+      cap(420, 330, "a regular n-gon's diagonals are chords of its circumcircle: dₖ = 2R sin(kπ/n). Here n = 8, so d₂ = R√2 and d₃ = 2R sin(67.5°)")
     ]);
   })()];
 
@@ -979,7 +979,7 @@
       seg(c1, T1, GLD, 1.8), seg(c2, T2, PUR, 1.8),
       txt(add(mid(c1, T1), [-12, -2]), "r₁", GLD, 12), txt(add(mid(c2, T2), [14, 2]), "r₂", PUR, 12),
       txt(add(mid(T1, T2), [-16, -6]), "t", ACC),
-      cap(430, 330, "t² = d² − (r₁ + r₂)²  (internal tangent — it crosses the center line, so the radii add)")
+      cap(430, 330, "t² = d² − (r₁ + r₂)²  (internal tangent: it crosses the center line, so the radii add)")
     ]);
   })(), (() => {
     // Externally tangent circles: the tangent-length belt is 2√(r₁r₂).
@@ -994,7 +994,7 @@
       txt(add(mid(c1, T1), [-12, 0]), "r₁", GLD, 12), txt(add(mid(c2, T2), [14, 0]), "r₂", GLD, 12),
       seg(T1, T2, ACC, 2.2), dot(T1, ACC, 3.5), dot(T2, ACC, 3.5),
       txt(add(mid(T1, T2), [12, 17]), "2√(r₁r₂)", ACC, 12),
-      cap(430, 330, "circles tangent at the green point (d = r₁ + r₂): the external tangent segment collapses to t = 2√(r₁r₂) — the workhorse for chains of tangent circles")
+      cap(430, 330, "circles tangent at the green point (d = r₁ + r₂): the external tangent segment collapses to t = 2√(r₁r₂), the workhorse for chains of tangent circles")
     ]);
   })()];
 
@@ -1059,7 +1059,7 @@
       angleArc(QD, QC2, QA, 21, GRN, true),         // interior angle at D
       dot(F, DIM, 3.2), txt(add(F, [11, 5]), "E", DIM, 12),
       txt(add(QB, [46, -1]), "exterior", GRN, 11),
-      cap(430, 340, "produce AB to E: the exterior angle ∠CBE is 180° − ∠B, and so is ∠D — the ticked angles are equal, which is the supplementary rule said the other way round")
+      cap(430, 340, "produce AB to E: the exterior angle ∠CBE is 180° − ∠B, and so is ∠D. The ticked angles are equal, which is the supplementary rule said the other way round")
     ]);
   })()];
 
@@ -1083,7 +1083,7 @@
       txt(add(A, [-15, 4]), "A", DIM, 12.5), txt(add(B, [15, 4]), "B", DIM, 12.5),
       txt(add(C, [-4, 20]), "C", ACC, 12.5), txt(add(D, [8, 19]), "D", ACC, 12.5),
       txt(add(E, [2, -12]), "E", GLD, 12.5),
-      cap(430, 330, "C and D are on the same side of AB, so the ticked angles are equal; E is on the far side, so its angle is the supplement — the two angle tests are one picture")
+      cap(430, 330, "C and D are on the same side of AB, so the ticked angles are equal; E is on the far side, so its angle is the supplement. The two angle tests are one picture")
     ]);
   })(), (() => {
     // Panel 2: the metric tests, on ONE labeling. A, B, C, D go round the circle in order, so
@@ -1113,7 +1113,7 @@
     txt(add(mid(QA, QB), [8, -8]), "a", GRN, 12), txt(add(mid(QB, QC2), [14, 0]), "b", ORG, 12),
     txt(add(mid(QC2, QD), [0, 16]), "c", PUR, 12), txt(add(mid(QD, QA), [-14, 0]), "d", PNK, 12),
     txt(add(lerp(QA, QC2, 0.3), [12, 4]), "p", ACC, 12.5), txt(add(lerp(QB, QD, 0.3), [0, -8]), "q", GLD, 12.5),
-    cap(430, 340, "ac + bd = pq  —  the four sides and two diagonals, each colored to match its label")
+    cap(430, 340, "ac + bd = pq, with the four sides and two diagonals, each colored to match its label")
   ])];
 
   DIAGRAMS["brahmaguptas-formula"] = [wrap(430, 340, [
@@ -1147,7 +1147,7 @@
       txt(add(r, [14, 10]), "C", DIM, 12.5), txt(add(s, [-14, 10]), "D", DIM, 12.5),
       txt(add(m1, [0, -10]), "M₁", GLD, 11), txt(add(m2, [16, 0]), "M₂", GLD, 11),
       txt(add(m3, [0, 14]), "M₃", GLD, 11), txt(add(m4, [-17, 0]), "M₄", GLD, 11),
-      cap(430, 330, "side midpoints M₁M₂M₃M₄ form a parallelogram — sides parallel to the diagonals (dashed), area half of ABCD")
+      cap(430, 330, "side midpoints M₁M₂M₃M₄ form a parallelogram, with sides parallel to the diagonals (dashed), area half of ABCD")
     ]);
   })()];
 
@@ -1165,7 +1165,7 @@
       ...pts.map(p => dot(p, GLD, 4)),
       txt(add(pts[0], [-6, 18]), "(0,0)", GLD, 11.5), txt(add(pts[1], [10, 18]), "(5,0)", GLD, 11.5),
       txt(add(pts[2], [18, -2]), "(6,4)", GLD, 11.5), txt(add(pts[3], [-24, -6]), "(1,3)", GLD, 11.5),
-      cap(430, 330, "vertices (xᵢ, yᵢ) in order — cross-multiply around: here A = ½|Σ(xᵢyᵢ₊₁ − yᵢxᵢ₊₁)| = 17")
+      cap(430, 330, "vertices (xᵢ, yᵢ) in order, cross-multiplied around: here A = ½|Σ(xᵢyᵢ₊₁ − yᵢxᵢ₊₁)| = 17")
     ]);
   })()];
 
@@ -1231,7 +1231,7 @@
       `<path d="M ${pf(sp2)} A ${sr} ${sr} 0 0 0 ${pf(sp1)}" fill="none" stroke="${GLD}" stroke-width="2.5"/>`,
       txt(add(mid(sc, sp2), [-12, -4]), "ℓ", ACC, 13),
       txt(onC(sc, sr + 16, 90), "arc = 2πr", GLD, 12),
-      cap(440, 320, "unrolled: a sector of radius ℓ — lateral area πrℓ")
+      cap(440, 320, "unrolled: a sector of radius ℓ, with lateral area πrℓ")
     ]);
   })()];
 
@@ -1433,7 +1433,7 @@
       massBadge(add(away(A, CEN, 30), [16, 0]), "3"),
       massBadge(add(B, [-34, 2]), "4"),
       massBadge(add(C, [34, 2]), "2"),
-      cap(430, 330, "the masses force the third cevian: only AF:FB = m<sub>B</sub>:m<sub>A</sub> = 4:3 (green) reaches P — any other ratio (pink) misses, which is exactly Ceva's condition")
+      cap(430, 330, "the masses force the third cevian: only AF:FB = m<sub>B</sub>:m<sub>A</sub> = 4:3 (green) reaches P. Any other ratio (pink) misses, which is exactly Ceva's condition")
     ]);
   })()];
 
@@ -1550,7 +1550,7 @@
       angleArc(v, w, u, 24, GLD), txt(add(v, [2, -40]), "C = 120°", GLD, 11.5),
       txt(add(mid(v, w), [0, 18]), "a = 3", GRN), txt(add(mid(v, u), [-24, 0]), "b = 5", ORG),
       txt(add(mid(w, u), [28, 0]), "c = 7", ACC, 13),
-      cap(420, 300, "c² = a² + b² + ab at 120°: 49 = 9 + 25 + 15 — the (3, 5, 7) triangle")
+      cap(420, 300, "c² = a² + b² + ab at 120°: 49 = 9 + 25 + 15, the (3, 5, 7) triangle")
     ]);
   })(), (() => {
     // The 60° companion: c² = a² + b² − ab, with the (5, 8, 7) triangle.
@@ -1562,7 +1562,7 @@
       angleArc(v, w, u, 26, GLD), txt(add(v, [42, -14]), "C = 60°", GLD, 11.5),
       txt(add(mid(v, w), [0, 18]), "a = 8", GRN), txt(add(mid(v, u), [-28, 0]), "b = 5", ORG),
       txt(add(mid(w, u), [30, 0]), "c = 7", ACC, 13),
-      cap(420, 300, "c² = a² + b² − ab at 60°: 49 = 64 + 25 − 40 — the (5, 8, 7) triangle")
+      cap(420, 300, "c² = a² + b² − ab at 60°: 49 = 64 + 25 − 40, the (5, 8, 7) triangle")
     ]);
   })()];
 
@@ -1599,7 +1599,7 @@
       txt(add(mid(p12a, p12b), [14, -4]), "t₁₂", ACC, 11), txt(add(mid(p23a, p23b), [14, 4]), "t₂₃", ACC, 11),
       txt(add(mid(p34a, p34b), [-14, 6]), "t₃₄", ACC, 11), txt(add(mid(p14a, p14b), [-14, -4]), "t₁₄", ACC, 11),
       txt(add(mid(p13a, p13b), [16, 0]), "t₁₃", GLD, 11), txt(add(mid(p24a, p24b), [0, -8]), "t₂₄", GLD, 11),
-      cap(440, 340, "tᵢⱼ = external tangent length between circles i, j: t₁₂t₃₄ + t₁₄t₂₃ = t₁₃t₂₄ — Ptolemy with circles for vertices")
+      cap(440, 340, "tᵢⱼ = external tangent length between circles i, j: t₁₂t₃₄ + t₁₄t₂₃ = t₁₃t₂₄, Ptolemy with circles for vertices")
     ]);
   })()];
 
@@ -1624,7 +1624,7 @@
       txt(add(p, [22, 22]), "A", GLD), txt(add(r, [-22, -16]), "C", GLD),
       txt(add(mid(p, q), [0, -8]), "a", DIM, 12), txt(add(mid(q, r), [14, 0]), "b", DIM, 12),
       txt(add(mid(r, s), [0, 16]), "c", DIM, 12), txt(add(mid(s, p), [-14, 0]), "d", DIM, 12),
-      cap(420, 310, "sides a, b, c, d with opposite angles A, C — the cos²((A+C)/2) term corrects Brahmagupta")
+      cap(420, 310, "sides a, b, c, d with opposite angles A, C: the cos²((A+C)/2) term corrects Brahmagupta")
     ]);
   })()];
 
@@ -1710,7 +1710,7 @@
       seg([300, ct], [300, cb], ACC, 1.5, "4 3"), txt([312, 180], "h", ACC),
       seg([120, ct], [120, cb], ACC, 1.5, "4 3"), txt([132, 180], "h", ACC),
       txt([120, 285], "V = Bh", DIM, 12.5), txt([300, 285], "V = ⅓Bh", DIM, 12.5),
-      cap(430, 320, "same base and height — the pointed solid holds a third")
+      cap(430, 320, "same base and height: the pointed solid holds a third")
     ]);
   })()];
 
@@ -1768,7 +1768,7 @@
       txt(add(mid(D, C), [11, 2]), "d", ACC),
       txt(add(mid(B, C), [-5, -7]), "e", ACC),
       txt(add(mid(A, C), [-8, -4]), "f", ACC),
-      cap(430, 320, "volume from all six edge lengths — the 3D Heron's formula")
+      cap(430, 320, "volume from all six edge lengths: the 3D Heron's formula")
     ]);
   })()];
 
@@ -1898,7 +1898,7 @@
       dot(cen, ACC, 3.5), txt(add(cen, [-16, -7]), "I", ACC, 12.5),
       seg(cen, add(cen, [0, r]), GLD, 1.6, "4 3"),
       txt(add(cen, [11, r - 7]), "r", GLD, 12),
-      cap(430, 310, "the sphere touching every face: joining I to each face cuts the solid into pyramids of height r, so V = ⅓ r S — the 3D twin of A = rs")
+      cap(430, 310, "the sphere touching every face: joining I to each face cuts the solid into pyramids of height r, so V = ⅓ r S, the 3D twin of A = rs")
     ]);
   })()];
 
@@ -1975,7 +1975,7 @@
       txt([340, 104], "sphere", DIM, 11.5),
       txt([250, 300], "torus", ACC, 11.5),
       txt([116, 348], "cutting plane", FNT, 10.5, "start"),
-      cap(430, 360, "a torus inside a sphere, and the plane through their common axis — it meets the tube in the two bold rings, which are the circles panel 2 draws")
+      cap(430, 360, "a torus inside a sphere, and the plane through their common axis: it meets the tube in the two bold rings, which are the circles panel 2 draws")
     ]);
   })(), (() => {
     // Panel 2 is that same plane, now looked at straight on. The two bold rings above become
@@ -2072,7 +2072,7 @@
       txt(add(E, [4, 16]), "E", GRN, 12), txt(add(I, [11, 4]), "I", GLD, 12),
       dot(A, ACC, 4), dot(B, ACC, 4), dot(C, ACC, 4),
       vlab(A, "A"), vlab(B, "B"), vlab(C, "C"),
-      cap(430, 330, "the dilation at A sends the incircle to the excircle, D′ to E — so A, D′, E are collinear")
+      cap(430, 330, "the dilation at A sends the incircle to the excircle, D′ to E, so A, D′, E are collinear")
     ]);
   })()];
 
@@ -2165,7 +2165,7 @@
       r *= k;
     }
     parts.push(dot(V, DIM, 3.5), txt(add(V, [-11, 5]), "V", DIM, 12));
-    parts.push(cap(430, 330, "centers on the bisector, r = d sin θ — so the radii form a geometric progression"));
+    parts.push(cap(430, 330, "centers on the bisector, r = d sin θ, so the radii form a geometric progression"));
     return wrap(430, 330, parts);
   })()];
 
@@ -2212,7 +2212,7 @@
       rightAngle(F, c2, A, 11, GLD),
       dot(c1, DIM, 3), dot(c2, DIM, 3),
       txt(add(c1, [-8, 16]), "O\u2081", DIM, 12), txt(add(c2, [8, 16]), "O\u2082", DIM, 12),
-      cap(430, 330, "when the circles meet, the common chord AB is the radical axis \u2014 subtract the equations to get it without finding A or B")
+      cap(430, 330, "when the circles meet, the common chord AB is the radical axis: subtract the equations to get it without finding A or B")
     ]);
   })()];
 
@@ -2327,7 +2327,7 @@
       txt(add(D, [0, 17]), "D", DIM, 11.5), txt(add(E, [15, -2]), "E", DIM, 11.5), txt(add(F, [-15, -2]), "F", DIM, 11.5),
       dot(M, "var(--text)", 5),
       txt(add(M, [14, 4]), "M", "var(--text)", 13),
-      cap(430, 330, "three circles, one per vertex — all through the Miquel point M")
+      cap(430, 330, "three circles, one per vertex, all through the Miquel point M")
     ]);
   })()];
 
@@ -2418,7 +2418,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       seg(P, f1, GLD, 1.7, "4 3"), seg(P, f2, GLD, 1.7, "4 3"), seg(P, f3, GLD, 1.7, "4 3"),
       dot(P, "var(--text)", 4.5), txt(add(P, [12, -6]), "P", "var(--text)"),
       txt(add(mid(P, f1), [10, 4]), "dₐ", GLD, 11), txt(add(mid(P, f2), [15, 5]), subT("d", "b"), GLD, 11), txt(add(mid(P, f3), [-12, 8]), subT("d", "c"), GLD, 11),
-      cap(430, 330, "PA + PB + PC ≥ 2(dₐ + d<sub>b</sub> + d<sub>c</sub>) — distances to vertices vs. perpendiculars to sides")
+      cap(430, 330, "PA + PB + PC ≥ 2(dₐ + d<sub>b</sub> + d<sub>c</sub>): distances to vertices vs. perpendiculars to sides")
     ]);
   })()];
 
@@ -2616,7 +2616,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(mid(A, fc), [-14, 0]), "x", ACC, 13), txt(add(mid(A, fb), [16, 0]), "x", ACC, 13),
       txt(add(mid(B, fc), [-14, 0]), "y", GLD, 13), txt(add(mid(B, fa), [0, 18]), "y", GLD, 13),
       txt(add(mid(C, fb), [18, 0]), "z", GRN, 13), txt(add(mid(C, fa), [0, 18]), "z", GRN, 13),
-      cap(430, 330, "a = y + z, b = z + x, c = x + y — positivity replaces the triangle inequality")
+      cap(430, 330, "a = y + z, b = z + x, c = x + y: positivity replaces the triangle inequality")
     ]);
   })()];
 
@@ -2668,7 +2668,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       dot(I, ACC, 4.5), txt(add(I, [0, 24]), "I = (1, 1)", ACC, 12.5),
       txt(add(Aa, [-16, 0]), "(0,3)", DIM, 11.5), txt(add(Bb, [8, 18]), "(4,0)", DIM, 11.5),
       txt(add(Cc, [-14, 18]), "(0,0)", DIM, 11.5),
-      cap(430, 340, "I = (aA + bB + cC)/(a + b + c) — here (4A + 3B + 5C)/12 = (1, 1)")
+      cap(430, 340, "I = (aA + bB + cC)/(a + b + c), here (4A + 3B + 5C)/12 = (1, 1)")
     ]);
   })()];
 
@@ -2808,7 +2808,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       poly([TL, TR, BR, BL], DIM, 2),
       seg(TL, BR, FNT, 1.2, "4 4"), seg(TR, BL, FNT, 1.2, "4 4"),
       mk(qm, GRN, "QM"), mk(am, ACC, "AM"), mk(gm, GLD, "GM"), mk(hm, "var(--level-oly)", "HM"),
-      cap(470, 350, "four parallel segments, one per mean of the bases — in mean-inequality order")
+      cap(470, 350, "four parallel segments, one per mean of the bases, in mean-inequality order")
     ]);
   })()];
 
@@ -2832,7 +2832,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
     txt(add(lerp(QA, QC2, 0.3), [12, 4]), "p", ACC, 13), txt(add(lerp(QB, QD, 0.3), [0, -8]), "q", GLD, 13),
     txt(add(mid(QA, QB), [8, -8]), "a", DIM, 12), txt(add(mid(QB, QC2), [14, 0]), "b", DIM, 12),
     txt(add(mid(QC2, QD), [0, 16]), "c", DIM, 12), txt(add(mid(QD, QA), [-14, 0]), "d", DIM, 12),
-    cap(430, 340, "p/q = (ad+bc)/(ab+cd) — with Ptolemy's pq = ac+bd, both diagonals follow")
+    cap(430, 340, "p/q = (ad+bc)/(ab+cd): with Ptolemy's pq = ac+bd, both diagonals follow")
   ])];
 
   DIAGRAMS["angle-between-lines"] = [(() => {
@@ -2856,7 +2856,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       seg(P, Pr, FNT, 1.4, "5 4"), rightAngle(f, P, L2, 10, FNT),
       txt(add(P, [-14, 0]), "P", ACC), txt(add(Pr, [16, 0]), "P′", GLD),
       txt(add(f, [16, -6]), "M", DIM, 12), txt(add(L2, [-30, -10]), "ℓ", DIM, 13),
-      cap(430, 330, "reflect P over line ℓ: the foot M is the midpoint of PP′ — step twice the signed distance along the normal (a, b)")
+      cap(430, 330, "reflect P over line ℓ: the foot M is the midpoint of PP′, so step twice the signed distance along the normal (a, b)")
     ]);
   })()];
 
@@ -2967,7 +2967,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       seg(f[1], bk[1], DIM, 1.8), seg(f[2], bk[2], DIM, 1.8), seg(f[3], bk[3], DIM, 1.8),
       seg(bk[1], bk[2], DIM, 1.8), seg(bk[2], bk[3], DIM, 1.8),
       txt(mid(mid(f[0], bk[2]), mid(f[1], bk[3])), "slice", ACC, 12.5),
-      cap(430, 320, "slice, coordinatize, unfold, or recount the volume — one of the four always works")
+      cap(430, 320, "slice, coordinatize, unfold, or recount the volume: one of the four always works")
     ]);
   })()];
 
@@ -2988,7 +2988,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       dot(D2, ACC, 3.5),
       txt(add(A2, [0, -10]), "A", DIM, 12.5), txt(add(B2, [-13, 6]), "B", DIM, 12.5),
       txt(add(C2, [13, 6]), "C", DIM, 12.5), txt(add(D2, [14, -4]), "D", ACC, 12.5),
-      cap(430, 340, "label ∠A = 36° and push: base angles 72°, the bisector makes 36°, so ∠BDC = 72° — triangle BDC is isosceles (BD = BC)")
+      cap(430, 340, "label ∠A = 36° and push: base angles 72°, the bisector makes 36°, so ∠BDC = 72°, and triangle BDC is isosceles (BD = BC)")
     ]);
   })()];
 
@@ -3002,7 +3002,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(P, [0, -14]), "P", GLD, 13),
       txt(add(mid(A, P), [0, 20]), "m = 1", DIM, 12),
       txt(add(mid(P, B), [0, 20]), "n = 3", DIM, 12),
-      cap(440, 300, "P divides AB with AP : PB = m : n, so P = (m·B + n·A)/(m + n) — here a quarter of the way from A to B")
+      cap(440, 300, "P divides AB with AP : PB = m : n, so P = (m·B + n·A)/(m + n), here a quarter of the way from A to B")
     ]);
   })()];
 
@@ -3105,7 +3105,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(Z, [15, 6]), "z", ACC, 13.5),
       txt(add(W, [14, -6]), "w", GLD, 13.5),
       angleArc(P, Z, W, 40, GLD), txt(add(P, [48, -20]), "θ", GLD, 12.5),
-      cap(440, 330, "rotating z about p by θ is a single multiplication: w = p + e<sup>iθ</sup>(z − p) — the dashed circle shows |z − p| is preserved")
+      cap(440, 330, "rotating z about p by θ is a single multiplication: w = p + e<sup>iθ</sup>(z − p). The dashed circle shows |z − p| is preserved")
     ]);
   })()];
 
@@ -3547,7 +3547,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       poly([Ma, Mb, Mc], ACC, 2, ACCS),
       dot(Ma, ACC, 3.5), dot(Mb, ACC, 3.5), dot(Mc, ACC, 3.5),
       vlab(A, "A"), vlab(B, "B"), vlab(C, "C"),
-      cap(430, 340, "Side midpoints form the medial triangle — similar to ABC with ratio ½, a quarter of the area, cutting it into four congruent triangles.")
+      cap(430, 340, "Side midpoints form the medial triangle, similar to ABC with ratio ½, a quarter of the area, cutting it into four congruent triangles.")
     ]);
   })()];
 
@@ -4064,7 +4064,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       dot(H, "var(--text)", 5),
       vlab(A, "A"), vlab(B, "B"), vlab(C, "C"),
       txt(add(H, [10, 5]), "H", "var(--text)", 12.5),
-      cap(430, 340, "A, B, C, H — each is the orthocenter of the other three; all four triangles share the gold nine-point circle")
+      cap(430, 340, "A, B, C, H: each is the orthocenter of the other three; all four triangles share the gold nine-point circle")
     ]);
   })()];
 
@@ -4085,7 +4085,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(O, [10, 4]), "O", GRN, 11.5),
       txt(add(fa, [-4, 18]), "alt", ACC, 10.5), txt(add(L, [6, 18]), "bis", GLD, 10.5),
       txt(add(A, [46, 44]), "|B−C|/2", GLD, 10.5),
-      cap(430, 392, "the A-bisector (gold) bisects the angle between the A-altitude and AO — they are isogonal — so each half is |B−C|/2")
+      cap(430, 392, "the A-bisector (gold) bisects the angle between the A-altitude and AO, so they are isogonal and each half is |B−C|/2")
     ]);
   })()];
 
@@ -4431,7 +4431,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(A, [16, 6]), "A", GLD, 13),
       txt(add(A2, [6, -12]), "A′", ACC, 13),
       txt(add(onC(O, 60, a0 - th / 2), [8, -4]), "θ", ORG, 13),
-      cap(430, 312, "R<sub>θ</sub> turns A to A′ about the origin — det = +1, so orientation is kept")
+      cap(430, 312, "R<sub>θ</sub> turns A to A′ about the origin: det = +1, so orientation is kept")
     ]);
   })(), (() => {
     // Reflection in the line through the origin at angle alpha: the image sits
@@ -4448,7 +4448,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(B, [-3, -12]), "B", GLD, 13),
       txt(add(B2, [14, 10]), "B′", ACC, 13),
       txt(add(M1, [4, -8]), "α", ORG, 13, "start"),
-      cap(430, 312, "F<sub>α</sub> reflects B in the mirror at angle α — det = −1, so orientation is reversed")
+      cap(430, 312, "F<sub>α</sub> reflects B in the mirror at angle α: det = −1, so orientation is reversed")
     ]);
   })()];
 
@@ -4679,7 +4679,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(P, [11, -4]), "P", ACC, 13, "start"),
       txt([V[0] - 2 * p + 26, F[1] - 10], "4p", GLD, 12),
       txt([70, dy + 18], "directrix", PNK, 11.5, "start"),
-      cap(430, 340, "PF equals the vertical drop from P to the directrix — that is the definition, and the chord through F has length 4p")
+      cap(430, 340, "PF equals the vertical drop from P to the directrix: that is the definition, and the chord through F has length 4p")
     ]);
   })()];
 
@@ -4858,7 +4858,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(mid(Ap, H), [-11, 4]), "2t", ACC, 12.5, "end"),
       txt(add(mid(H, D), [-11, 4]), "t", ORG, 12.5, "end"),
       txt([eR[0] - 6, O[1] - 10], "Euler line", GLD, 11, "end"),
-      cap(430, 340, "O and H stand at the same height above BC, and that height is always half of AH — so AH = 2·HD, and in angles tan B · tan C = 3. O drops onto the midpoint M, since the perpendicular from a circumcenter bisects its chord")
+      cap(430, 340, "O and H stand at the same height above BC, and that height is always half of AH, so AH = 2·HD, and in angles tan B · tan C = 3. O drops onto the midpoint M, since the perpendicular from a circumcenter bisects its chord")
     ]);
   })()];
 
@@ -4881,7 +4881,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(A, [-14, 6]), "A", DIM, 13), txt(add(B, [14, 6]), "B", DIM, 13),
       txt(add(M, [-15, 17]), "M", DIM, 12.5),
       txt(add(P, [0, -13]), "P", ACC, 13), txt(add(Q, [15, 6]), "Q", PNK, 13),
-      cap(430, 340, "every point of the dashed line is the same distance from A and B, and every point that is, lies on it — PA = PB and QA = QB")
+      cap(430, 340, "every point of the dashed line is the same distance from A and B, and every point that is, lies on it: PA = PB and QA = QB")
     ]);
   })()];
 
@@ -4954,7 +4954,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
         txt(add(add(pt, mul(norm(sub(pt, hit)), 19)), [0, 4]), t, c, 13)),
       txt(add(hit, [-15, -10]), "O", ORG, 13, "end"),
       txt(add(add(hit, mul(norm(add(norm(sub(P, hit)), norm(sub(Pp, hit)))), 52)), [0, 4]), "θ", ORG, 13),
-      cap(430, 380, "O is equidistant from each point and its image, so it sits on both dashed perpendicular bisectors — two pairs are enough to find it")
+      cap(430, 380, "O is equidistant from each point and its image, so it sits on both dashed perpendicular bisectors: two pairs are enough to find it")
     ]);
   })()];
 
@@ -5052,7 +5052,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(anti[0], [0, -12]), "A′", ACC, 13),
       txt(add(anti[1], [-13, 11]), "B′", ACC, 13, "end"),
       txt(add(anti[2], [14, 11]), "C′", ACC, 13, "start"),
-      cap(430, 360, "A, B, C (gold) are the midpoints of A′B′C′ — the homothety at G of ratio −2, so R doubles and A′B′C′ has its circumcenter at H")
+      cap(430, 360, "A, B, C (gold) are the midpoints of A′B′C′, by the homothety at G of ratio −2, so R doubles and A′B′C′ has its circumcenter at H")
     ]);
   })()];
 
@@ -5103,7 +5103,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       dot(O, DIM, 4), dot(I, GLD, 4),
       txt(add(O, [-13, -8]), "O", DIM, 12.5, "end"),
       txt(add(I, [11, -7]), "I", GLD, 12.5, "start"),
-      cap(430, 360, "d² = R² − 2Rr holds here, so a bicentric triangle exists — and by Poncelet every starting point gives one, as the dashed second triangle shows" + (ok ? "" : " MISMATCH"))
+      cap(430, 360, "d² = R² − 2Rr holds here, so a bicentric triangle exists, and by Poncelet every starting point gives one, as the dashed second triangle shows" + (ok ? "" : " MISMATCH"))
     ]);
   })()];
 
@@ -5181,7 +5181,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       ...[I1, I2, I3, I4].map(q => dot(q, ACC, 4.2)),
       ...V.map((v, k) => dot(v, DIM, 4)),
       ...V.map((v, k) => txt(add(add(v, mul(norm(sub(v, O)), 16)), [0, 4]), "ABCD"[k], DIM, 13)),
-      cap(430, 360, "the four incenters are computed independently, one per triangle cut off by a diagonal — and they come out as a rectangle")
+      cap(430, 360, "the four incenters are computed independently, one per triangle cut off by a diagonal, and they come out as a rectangle")
     ]);
   })()];
 
@@ -5333,7 +5333,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
     parts.push(txt(add(apexU, [15, -10]), "I = " + (has(cu) ? 1 : 0), ACC, 12.5));
     parts.push(txt(add(apexD, [0, 22]), "I = " + (has(cd) ? 1 : 0), GLD, 12.5));
     parts.push(cap(430, 330, "both triangles are equilateral of side √3 with B = 3 and the same area, " +
-      "yet I differs — so no formula in I and B can give the area on a honeycomb"));
+      "yet I differs, so no formula in I and B can give the area on a honeycomb"));
     return wrap(430, 330, parts);
   })()];
 

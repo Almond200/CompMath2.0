@@ -364,7 +364,7 @@
       html += '<table class="rs-check"><thead><tr><th>n</th><th>by recurrence</th><th>by formula</th></tr></thead><tbody>';
       res.check.rows.forEach(function (r) { html += "<tr><td>" + r.n + "</td><td>" + r.rec + "</td><td>" + r.closed + (r.match ? "" : " ✗") + "</td></tr>"; });
       html += "</tbody></table>";
-      html += '<div class="rs-verify ' + (res.check.allMatch ? "ok" : "bad") + '">' + (res.check.allMatch ? "✓ formula matches the recurrence" : "✗ mismatch — please report") + "</div>";
+      html += '<div class="rs-verify ' + (res.check.allMatch ? "ok" : "bad") + '">' + (res.check.allMatch ? "✓ formula matches the recurrence" : "✗ mismatch, please report") + "</div>";
       out.innerHTML = html;
       if (window.katex) host.querySelectorAll(".rs-formula[data-tex]").forEach(function (el) {
         try { katex.render(el.dataset.tex, el, { throwOnError: false, displayMode: !el.classList.contains("rs-inline") }); } catch (e) { el.textContent = el.dataset.tex; }

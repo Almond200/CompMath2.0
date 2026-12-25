@@ -61,10 +61,9 @@ it and On contests; none does now.
   and then typeset by KaTeX, so `**like this**` reaches the reader as literal asterisks. (A
   widget caption in `js/geo-interactive.js` or `js/math-tools.js` is a different context: those
   are raw HTML strings and `<b>` there does render, which is the existing precedent.)
-- **Em dashes: none in a rewritten card, and prefer commas everywhere.** The ` — ` inside a
-  Key forms bullet is a structural separator and does not count. The corpus measured a median
-  of 2 per write-up when this was first written; on 2026-10-23 it is a median of 0, a 90th
-  percentile of 4, and 375 write-ups use none (`scan-conventions.py` prints the current figures).
+- **Em dashes: prefer commas, a colon, or a new sentence.** This is a suggestion for natural writing, not a rigid rule
+  (owner, 2026-12-25), so an em dash is fine where it reads best, and nobody needs to sweep for them. The ` — ` inside a
+  Key forms bullet is a structural separator and does not count.
 - **American spellings.** `center`, not `centre`. Likewise `-ize`, not `-ise`:
   `recognize`, `normalize`, `minimize`; one `l` in `canceled`, `labeled`, `traveling`; `toward`,
   not `towards`. Every card and textbook was brought to American spelling on 2026-12-25 (owner),
