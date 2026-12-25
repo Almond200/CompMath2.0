@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The audit by the owner's friend: checking each finding and fixing what holds (PLAN.md, "What is left", 1) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress |
+| Claude | The audit by the owner's friend: checking each finding and fixing what holds (PLAN.md, "What is left", 1) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | On hold (owner) |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 

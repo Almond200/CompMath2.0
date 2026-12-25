@@ -762,7 +762,7 @@ window.AppPracticePage = function (app) {
       ? 'The answer was checked independently from the official problem paper.' : ''));
     return `<div class="practice-explanation"><h4>How this problem works</h4>
       ${fallback ? `<p class="prob-note">${escapeAttr(fallback)}</p>` : ''}
-      ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource), {includeStudy:false, includeOfficial:true, gradingNote:note})}</div>`;
+      ${app.chainInnerHtml(p, solutionLinksHtml(p, showSource), {includeStudy:false, gradingNote:note})}</div>`;
   }
   // Open in app and Open in AoPS under a solution's three columns (practice review, textbooks).
   function solutionLinksHtml(p, showSource = true) {

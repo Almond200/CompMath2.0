@@ -1,5 +1,7 @@
 # Changelog
 
+**The official solution comes first (Claude, 2026-12-25; owner's request).** Under "Brief solution(s)", the button "Open the official solution" and its note now stand at the top, and our own solution follows with its Pattern, Method and Formulas boxes directly below it. A problem's own page shows the button too when we have written a solution; before, only the review after a practice set did.
+
 **The 2026 papers (Claude, 2026-12-25; owner's request).**
 - *New:* the 2026 Duke Math Meet Individual round, 10 problems with statements, topics, cards, ratings, answers, brief solutions and Mark your mistake follow-ups. The contest's own archive (`dukemathmeet.org`) posts it with official solutions, and every answer was also computed here.
 - *2026 Math Prize for Girls:* the official solutions are out and are now linked. All twenty answers in the app agree with them. Three problems got a better card, topic or rating ([AUDITS](AUDITS.md), "Math Prize for Girls").
