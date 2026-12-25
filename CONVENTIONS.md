@@ -610,8 +610,8 @@ python3 tools/build-cross-links.py --seed && python3 tools/build-cross-links.py 
 
 The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). **Last rebuild and warm benchmark, 2026-12-25, 793 cards:**
 - *The original 187 searches:* 167/187 top-1, 181/187 top-3, MRR 0.931.
-- *The 60 added in December 2026:* 49/60 top-1, 53/60 top-3, MRR 0.862. They cover mostly cards added since the benchmark was last extended, and were written before any of them was tried.
-- The index from before the rebuild gave the same rank for all 247. These figures are in `tools/eval-baseline.json`.
+- *The 60 added in December 2026:* 60/60 top-1. On their first run, before 12 cards gained everyday keywords for the 11 that missed, they scored 49/60 top-1, 53/60 top-3, MRR 0.862. That first run is the fair measure of how a new search does: the cards have been adjusted to these 60 since. They cover mostly cards added since the benchmark was last extended, and were written before any of them was tried.
+- The 187 were at 167 and 181 before and after both rebuilds of that day. These figures are in `tools/eval-baseline.json`.
 - *Earlier runs of the 187:* 165 (2026-12-24, in jsdom, after nine cards gained everyday keywords; 158 before), 160 (2026-11-12, 779 cards; the same on 2026-11-08), 157 (2026-10-30, 765 cards).
 
 A later batch of searches goes at the end of `tools/eval-queries.json` with the month as its fourth item, and the page scores it on its own. Never change or drop a search because it fails.

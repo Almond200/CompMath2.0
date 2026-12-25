@@ -1,21 +1,21 @@
 {
  "when": "2026-12-25",
- "top1": 216,
- "top3": 234,
+ "top1": 227,
+ "top3": 241,
  "n": 247,
- "mrr": 0.9142,
+ "mrr": 0.9477,
  "sets": {
   "original": {
    "n": 187,
    "top1": 167,
    "top3": 181,
-   "mrr": 0.931
+   "mrr": 0.9309
   },
   "2026-12": {
    "n": 60,
-   "top1": 49,
-   "top3": 53,
-   "mrr": 0.8617
+   "top1": 60,
+   "top3": 60,
+   "mrr": 1
   }
  },
  "cards": 793,
@@ -385,7 +385,7 @@
   {
    "q": "prove no integer solutions exist",
    "want": "choose-modulus",
-   "rank": 8
+   "rank": 9
   },
   {
    "q": "trap a number between consecutive squares",
@@ -1092,13 +1092,13 @@
   {
    "q": "all the points at most 1 away from a square",
    "want": "steiner-neighborhood",
-   "rank": 0,
+   "rank": 1,
    "added": "2026-12"
   },
   {
    "q": "price goes up 20% and then down 20%",
    "want": "percent-change",
-   "rank": 0,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1140,7 +1140,7 @@
   {
    "q": "polynomial with fractions in it that always comes out whole",
    "want": "integer-valued-polynomials",
-   "rank": 4,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1158,7 +1158,7 @@
   {
    "q": "two lights blink at different speeds when do they blink together",
    "want": "lcm-common-multiples | gcd-lcm-product",
-   "rank": 9,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1170,7 +1170,7 @@
   {
    "q": "ways to pay 47 cents with nickels dimes and pennies",
    "want": "coins-and-prices",
-   "rank": 0,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1230,7 +1230,7 @@
   {
    "q": "three circles all touching each other find the radius",
    "want": "triangle-of-centers | tangent-circle-packing | descartes-circle-theorem",
-   "rank": 2,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1248,13 +1248,13 @@
   {
    "q": "last digits of a really big fibonacci number",
    "want": "fibonacci-doubling | pisano-periods",
-   "rank": 2,
+   "rank": 1,
    "added": "2026-12"
   },
   {
    "q": "how do you prove there is only one answer",
    "want": "proving-uniqueness",
-   "rank": 5,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1290,13 +1290,13 @@
   {
    "q": "sum of the first n fourth powers",
    "want": "higher-power-sums",
-   "rank": 2,
+   "rank": 1,
    "added": "2026-12"
   },
   {
    "q": "when is a polynomial greater than zero",
    "want": "sign-chart",
-   "rank": 7,
+   "rank": 1,
    "added": "2026-12"
   },
   {
@@ -1314,7 +1314,7 @@
   {
    "q": "number that leaves the same remainder when divided into three numbers",
    "want": "subtract-equal-remainders",
-   "rank": 2,
+   "rank": 1,
    "added": "2026-12"
   }
  ]
