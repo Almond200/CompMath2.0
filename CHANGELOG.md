@@ -1,5 +1,11 @@
 # Changelog
 
+**The 11 benchmark searches that missed now find their card (Claude, 2026-12-25; owner's request).** Twelve cards gained one to three everyday keywords each, and the search index was rebuilt.
+
+- *The cards:* Percent Change & Compound Growth, Coins and Prices, Sign Chart, Proving Uniqueness, Area of a Neighborhood, Integer-Valued Polynomials, Common Multiples, Several Tangent Circles, Joining the Centers of Tangent Circles, Pisano Periods, Sums of Fourth and Higher Powers, and Subtracting Equal Remainders. Their topic chips are the same.
+- *The benchmark:* the 60 new searches all come first (49 before), and the 187 old ones stay at 167 first and 181 in the first three. The cards were adjusted to those 60, so the first run is the fairer measure.
+- *Still missed:* other wordings tried on the side, such as "shirt is 30% off then another 10% off" and "two buses leave together when do they next leave together". The search ignores the % sign.
+
 **Eight displays and seven figures in the textbooks fit a phone (Claude, 2026-12-25; owner's request).** A run of every textbook page on GitHub found them once its measurements were right.
 
 - *Displays:* one line too long for a phone in A1.5, A2.4, N2.4, N3.9, C2.11, C2.12 and the reviews of Combinatorics & Probability II and Number Theory II, most of them since the commas in large numbers. Each is broken over two or three lines.

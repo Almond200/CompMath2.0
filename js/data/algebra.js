@@ -99,7 +99,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`P(\mathbb{Z}) \subseteq \mathbb{Z} \iff P(x) = \sum_{k=0}^{n} c_k \binom{x}{k},\ \ c_k \in \mathbb{Z}`,
           latexPlain: String.raw`P(\mathbb{Z}) \subseteq \mathbb{Z} \iff P(x) = c_0 + c_1\binom{x}{1} + c_2\binom{x}{2} + \cdots + c_n\binom{x}{n},\ \ c_k \in \mathbb{Z}`,
           description: String.raw`A polynomial $P$ of degree $n$ can take whole-number values at every integer without having whole-number coefficients: $\frac{x(x - 1)}{2}$ is one. The integer-valued ones are exactly the integer combinations of the binomial polynomials $\binom{x}{k} = \frac{x(x - 1)\cdots(x - k + 1)}{k!}$, and the coefficients $c_k$ are the [[finite-differences|finite differences]] of $P$ at $0$. So $n + 1$ consecutive values decide the question: if they are whole numbers, every value at an integer is.`,
-          keywords: ["integer-valued polynomial", "binomial basis", "x choose k polynomial", "integer values at integers", "fractional coefficients but integer values", "newton forward differences", "n! P(x) has integer coefficients"],
+          keywords: ["integer-valued polynomial", "binomial basis", "x choose k polynomial", "integer values at integers", "fractional coefficients but integer values", "newton forward differences", "n! P(x) has integer coefficients", "always a whole number", "polynomial with fractions"],
           importance: "lower",
           tier: "Olympiad",
           level: ["Olympiad"]
@@ -603,7 +603,7 @@ window.MATH_SECTIONS.push({
           latex: String.raw`\sum_{k=1}^{n} k^4 = \frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}, \qquad \sum_{k=1}^{n} k^5 = \frac{n^2(n+1)^2(2n^2+2n-1)}{12}`,
           latexPlain: String.raw`1^4 + 2^4 + \cdots + n^4 = \tfrac{n(n+1)(2n+1)(3n^2+3n-1)}{30}, \qquad 1^5 + 2^5 + \cdots + n^5 = \tfrac{n^2(n+1)^2(2n^2+2n-1)}{12}`,
           description: String.raw`Past the cubes, the sum $1^m + 2^m + \cdots + n^m$ is still a polynomial in $n$, of degree $m + 1$: the fourth powers add up to $\frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}$ and the fifth powers to $\frac{n^2(n+1)^2(2n^2+2n-1)}{12}$. These are rarely worth memorizing, because any of them can be rebuilt on the spot: telescope $(k+1)^{m+1} - k^{m+1}$ over $k$, or write $k^m$ as a combination of binomial coefficients $\binom kj$ and sum each one with the [[hockey-stick|hockey stick identity]].`,
-          keywords: ["sum of fourth powers", "sum of fifth powers", "1^4 + 2^4 + ... + n^4", "sum of k^4", "faulhaber", "power sum polynomial", "higher power sums"],
+          keywords: ["sum of fourth powers", "sum of fifth powers", "1^4 + 2^4 + ... + n^4", "sum of k^4", "faulhaber", "power sum polynomial", "higher power sums", "fourth powers of the first n numbers"],
           importance: "lower",
           tier: "AIME Late",
           level: ["AIME"]
@@ -1383,7 +1383,7 @@ window.MATH_SECTIONS.push({
           name: "Percent Change & Compound Growth",
           latex: String.raw`\text{new} = \text{old} \cdot \left(1 + \tfrac{p}{100}\right), \qquad \left(1 + \tfrac{p}{100}\right)\left(1 + \tfrac{q}{100}\right), \qquad A = P(1 + r)^n`,
           description: String.raw`A change of $p$ percent multiplies a quantity by $1 + \frac{p}{100}$, so percent changes combine by multiplying, not by adding. Raising by $x\%$ and then lowering by $x\%$ leaves a net loss of $\frac{x^2}{100}$ percent, and repeated growth at a rate $r$ per period gives compound growth: a starting amount $P$ becomes $A$ after $n$ periods, with two successive changes of $p$ and $q$ percent multiplying as the box shows.`,
-          keywords: ["percent", "percent change", "percent increase", "percent decrease", "successive percent changes", "compound interest", "simple interest", "discount", "markup", "growth rate"],
+          keywords: ["percent", "percent change", "percent increase", "percent decrease", "successive percent changes", "compound interest", "simple interest", "discount", "markup", "growth rate", "price goes up then down", "percent off", "sale price"],
           importance: "high",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12"]

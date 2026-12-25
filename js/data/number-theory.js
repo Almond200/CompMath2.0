@@ -26,7 +26,7 @@ window.MATH_SECTIONS.push({
           name: "Common Multiples Are Multiples of the LCM",
           latex: String.raw`a \mid N,\ b \mid N,\ c \mid N \iff \operatorname{lcm}(a, b, c) \mid N, \qquad N \equiv r \text{ mod each} \iff N \equiv r \pmod{\operatorname{lcm}}`,
           description: String.raw`A number divisible by each of $a$, $b$, $c$ is exactly a multiple of their least common multiple $\operatorname{lcm}(a, b, c)$, so a list of divisibility conditions collapses into one. "When are they together again", "divisible by all of these", and "leaves the same remainder $r$ on division by each" all become a single condition on the lcm, and the answers are the multiples of the lcm, shifted by $r$.`,
-          keywords: ["common multiple", "together again", "divisible by each", "same remainder", "least common multiple", "lcm", "one less than a multiple", "every number from 1 to n"],
+          keywords: ["common multiple", "together again", "divisible by each", "same remainder", "least common multiple", "lcm", "one less than a multiple", "every number from 1 to n", "happen at the same time", "blinking lights", "ringing bells"],
           importance: "medium",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12"]
@@ -863,7 +863,7 @@ window.MATH_SECTIONS.push({
           name: "Pisano Periods",
           latex: String.raw`F_n \bmod m \text{ is periodic}; \qquad \pi(2) = 3, \;\; \pi(5) = 20, \;\; \pi(10) = 60`,
           description: String.raw`The Fibonacci sequence taken modulo $m$ eventually repeats, and since the recurrence runs backward too, it repeats from the very start. The period $\pi(m)$ controls every question about $F_n \bmod m$, and the last digit of $F_n$ cycles with period $\pi(10) = 60$. To find $F_n \bmod m$, the index $n$ is reduced modulo $\pi(m)$.`,
-          keywords: ["pisano period", "fibonacci mod m", "last digit of fibonacci", "periodic recurrence", "cycle"],
+          keywords: ["pisano period", "fibonacci mod m", "last digit of fibonacci", "periodic recurrence", "cycle", "last digits of fibonacci numbers", "big fibonacci number"],
           importance: "lower",
           tier: "AMC",
           level: ["AIME", "Olympiad"]

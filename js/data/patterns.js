@@ -166,7 +166,7 @@ window.MATH_SECTIONS.push({
           uses: ["tangent-circles", "pythagorean-theorem", "law-of-cosines"],
           latex: String.raw`\begin{gathered} O_1O_2 = r_1 \pm r_2 \\ d(O, \ell) = r \end{gathered}`,
           description: String.raw`Joining the centers replaces circles by points. Tangent circles touch on the line through their centers, so the distance between the centers $O_1$, $O_2$ is fixed by the radii $r_1$, $r_2$ alone (and a circle of center $O$ and radius $r$ tangent to a line $\ell$ is $r$ from it), and a picture of curves becomes a triangle, or a few triangles, with known sides.`,
-          keywords: ["triangle of centers", "center distance", "tangent circles", "circle packing", "join the centers", "method"],
+          keywords: ["triangle of centers", "center distance", "tangent circles", "circle packing", "join the centers", "three circles touching", "method"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -1477,7 +1477,7 @@ window.MATH_SECTIONS.push({
           uses: ["factor-remainder-theorem"],
           latex: String.raw`P(x) = (x - r_1)\cdots(x - r_k) \qquad \operatorname{sign} P(x) = (-1)^{m(x)}`,
           description: String.raw`A sign chart solves a polynomial or rational inequality by reading signs instead of values. With $P$ factored into $x - r_1, \ldots, x - r_k$, each factor keeps its sign between consecutive roots, so the product does too, and that sign is $(-1)^{m(x)}$, where $m(x)$ is the number of roots to the right of $x$ (for $x$ not a root). Mark the roots on a number line, read off each interval, and add the roots themselves when the inequality allows equality. A factor that appears squared touches $0$ without changing the sign.`,
-          keywords: ["sign chart", "sign analysis", "polynomial inequality", "rational inequality", "number line test", "intervals between roots", "count negative factors", "method"],
+          keywords: ["sign chart", "sign analysis", "polynomial inequality", "rational inequality", "number line test", "intervals between roots", "count negative factors", "where a polynomial is positive", "greater than zero", "less than zero", "method"],
           importance: "medium",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -1759,7 +1759,7 @@ window.MATH_SECTIONS.push({
           uses: ["euclidean-algorithm", "gcd-lcm-product", "crt"],
           latex: String.raw`a \equiv b \pmod d \iff d \mid a - b`,
           description: String.raw`Subtracting equal remainders removes the one unknown that the numbers share. Two numbers with the same remainder modulo $d$ differ by a multiple of $d$, so differences turn a statement about remainders into a statement about divisibility, which a gcd or an lcm then settles.`,
-          keywords: ["same remainder", "equal remainders", "unknown divisor", "differences divisible", "gcd of differences", "remainder one less than divisor", "method"],
+          keywords: ["same remainder", "equal remainders", "unknown divisor", "differences divisible", "gcd of differences", "remainder one less than divisor", "leaves the same remainder", "method"],
           importance: "medium",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12", "AIME"]
@@ -2655,7 +2655,7 @@ window.MATH_SECTIONS.push({
           uses: [],
           latex: String.raw`P(x) \text{ and } P(y) \Rightarrow x = y`,
           description: String.raw`"Exactly one" is two claims: there is at least one, and there is at most one. Uniqueness is usually proved by taking two objects with the property and forcing them to agree, or by deriving what any such object must be, which then also gives the candidate whose existence has to be checked.`,
-          keywords: ["uniqueness", "exactly one", "existence and uniqueness", "suppose two solutions", "find all functions", "proof technique", "method"],
+          keywords: ["uniqueness", "exactly one", "existence and uniqueness", "suppose two solutions", "find all functions", "proof technique", "only one solution", "only one answer", "no other solution", "method"],
           importance: "low",
           tier: "Olympiad",
           level: ["AIME", "Olympiad"]
@@ -3037,7 +3037,7 @@ window.MATH_SECTIONS.push({
           tryFirst: ["triangle-of-centers", "tangent-circles", "descartes-circle-theorem"],
           latex: String.raw`O_1O_2 = r_1 \pm r_2`,
           description: String.raw`This is the configuration of circles that touch: a packing of coins, a ring of circles around a center, or a circle wedged between others. Each tangency is one exact length between centers, $O_1O_2 = r_1 + r_2$ outside or $r_1 - r_2$ inside for radii $r_1 \ge r_2$, so a crowd of curves is really a framework of segments, and the question is which triangles in that framework to solve.`,
-          keywords: ["tangent circles", "circle packing", "kissing circles", "chain of circles", "arbelos", "wedged circle", "pattern"],
+          keywords: ["tangent circles", "circle packing", "kissing circles", "chain of circles", "arbelos", "wedged circle", "circles touching each other", "pattern"],
           importance: "high",
           tier: "AMC",
           level: ["AMC10", "AMC12", "AIME"]
@@ -3435,7 +3435,7 @@ window.MATH_SECTIONS.push({
           tryFirst: ["choose-modulus", "chicken-mcnugget", "bezouts-identity"],
           latex: String.raw`v_1x_1 + v_2x_2 + \cdots + v_kx_k = T, \qquad x_i \in \mathbb{Z}_{\ge 0}`,
           description: String.raw`This is the problem in which a total $T$ is made from items of given values $v_1, \dots, v_k$, coins, stamps, or goods at fixed prices, in counts $x_1, \dots, x_k$ that must be whole numbers. The single equation has many real solutions but few in whole numbers, so the work is to use divisibility to fix one count and bounds to finish the list.`,
-          keywords: ["coins", "money problem", "prices", "stamps", "total amount", "whole number counts", "making change", "coin values", "pattern"],
+          keywords: ["coins", "money problem", "prices", "stamps", "total amount", "whole number counts", "making change", "coin values", "ways to pay", "ways to make change", "pennies nickels dimes quarters", "pattern"],
           importance: "low",
           tier: "AMC",
           level: ["MATHCOUNTS", "AMC10", "AMC12"]
