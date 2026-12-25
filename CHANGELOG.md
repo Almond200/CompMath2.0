@@ -1,5 +1,7 @@
 # Changelog
 
+**Editing a saved list's sections works again (Claude, 2026-12-25).** PR 766 had the editor read a name that its file doesn't have, so opening Edit sections on a list stopped with an error. It reads the shared one now.
+
 **Number Theory III gets the same style as the other books (Claude, 2026-12-25; owner's request).** About 390 commas in large numbers, by the rule in CONVENTIONS §2, the dash in AM–GM (N3.6, twice), and a straight apostrophe in the title of N3.5.1. The book had no contractions, em dashes or British spellings. N3.8, the chapter on digits and bases, keeps its numbers bare. The math is unchanged.
 
 **No more em dashes in card descriptions (Claude, 2026-12-25; owner's request).** The last 60 old descriptions that had them use commas, colons or a new sentence instead. The dash that sets off a note in a write-up's Key forms list is house style and stays.
