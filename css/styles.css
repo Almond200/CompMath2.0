@@ -3014,13 +3014,13 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
 .card-thumb { padding: 6px 4px; }
 .card-thumb .card-glance { width: 100%; }
 .card-thumb .card-glance svg { width: 100%; max-width: 100%; height: auto; max-height: 300px; }
-/* The random-problem picker. */
-.rand-btns button {
-  font: inherit; font-size: var(--fs-ui); font-weight: 700; padding: 7px 12px; border-radius: 9px; cursor: pointer;
+/* Choice buttons: Practice's and Arena's share one style. */
+.rand-btns button, .arena-options span {
+  font: inherit; font-size: var(--fs-ui); font-weight: var(--btn-weight); padding: 7px 12px; border-radius: 9px; cursor: pointer;
   background: var(--bg-panel); color: var(--text); border: 1px solid var(--border);
 }
 /* Hovering a choice changes only its border, never its text (owner, 2026-12-13). */
-.rand-btns button:where(:not(:disabled):not([aria-disabled="true"])):hover { border-color: var(--space); }
+.rand-btns button:where(:not(:disabled):not([aria-disabled="true"])):hover, .arena-options label:hover span { border-color: var(--space); }
 .rand-btns button[aria-checked="true"], .concept-modes button[aria-selected="true"] { background: var(--space); border-color: var(--space); color: #fff; }
 .rand-diff { display: flex; align-items: center; gap: var(--sp-3); margin-top: 14px; font-size: var(--fs-ui); font-weight: 650; color: var(--text-dim); }
 #topic-practice-form .hp-btn, #card-practice-form .hp-btn { white-space: nowrap; }
@@ -4918,8 +4918,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-options div, .arena-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .arena-options label { position: relative; }
 .arena-options input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.arena-options span { display: inline-block; color: var(--text-dim); padding: 6px 12px; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; font-size: calc(13px * var(--tx)); }
-.arena-options input:checked + span, .arena-options label:hover span { background: var(--space-soft); color: var(--space); border-color: var(--space); }
+.arena-options span { display: inline-block; }
 .arena-options input:focus-visible + span { outline: 2px solid var(--space); outline-offset: 2px; }
 .arena-rules { margin-top: 15px; color: var(--text-dim); font-size: calc(13px * var(--tx)); }
 .arena-rules summary, .arena-log summary{ cursor: pointer; }
@@ -4973,14 +4972,16 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena :is([data-arena-history-toggle], [data-study-all])[hidden] { display: none; }
 
 /* Selections in study forms use a quiet tint; the submit action keeps the solid fill. */
-body:is([data-space="practice"], [data-space="arena"]) .rand-btns button { background: var(--bg-card); }
+body:is([data-space="practice"], [data-space="arena"]) .rand-btns button, .arena-options span { background: var(--bg-card); }
 :root body:is([data-space="practice"], [data-space="arena"]) .rand-btns button:is([aria-checked="true"], [aria-pressed="true"], [aria-selected="true"]),
+.arena-options input:checked + span,
 body[data-space="practice"] .ct-years a[aria-current="page"] {
   color: var(--space); background: var(--space-soft); border: 1px solid var(--space);
 }
 /* Dark mode: the area's color on its own tint is about 4:1, so the words take a lighter shade
    of it (5:1 or better). */
 :root[data-theme="dark"] body:is([data-space="practice"], [data-space="arena"]) .rand-btns button:is([aria-checked="true"], [aria-pressed="true"], [aria-selected="true"]),
+:root[data-theme="dark"] .arena-options input:checked + span,
 :root[data-theme="dark"] body[data-space="practice"] .ct-years a[aria-current="page"] { color: color-mix(in srgb, var(--space) 80%, #fff); }
 
 /* Center reading and problem-solving surfaces within their available column. */
