@@ -614,7 +614,7 @@ The search index is rebuilt once at the end of a step that changed cards, not af
 - The 187 were at 167 and 181 before and after both rebuilds of that day. These figures are in `tools/eval-baseline.json`.
 - *Earlier runs of the 187:* 165 (2026-12-24, in jsdom, after nine cards gained everyday keywords; 158 before), 160 (2026-11-12, 779 cards; the same on 2026-11-08), 157 (2026-10-30, 765 cards).
 
-A later batch of searches goes at the end of `tools/eval-queries.json` with the month as its fourth item, and the page scores it on its own. Never change or drop a search because it fails.
+A later batch of searches goes at the end of `tools/eval-queries.json` with the month as its fourth item, and the page scores it on its own. Never change or drop a search because it fails. A miss is not a bug by itself: mend what is off by a lot or helps many searches, not one phrase (owner, 2026-12-25).
 
 - Bump `?v=` in `index.html` for **every** file you touched, including ones a build step regenerated
   (`search-glossary.js`). The exception is `search-vectors.{json,bin}`, which revalidate themselves.

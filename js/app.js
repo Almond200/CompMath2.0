@@ -692,7 +692,7 @@
   const SYMBOL_WORDS = { "π": "pi", "θ": "theta", "ϑ": "theta", "φ": "phi", "ϕ": "phi", "α": "alpha", "β": "beta", "γ": "gamma", "δ": "delta",
     "ε": "epsilon", "λ": "lambda", "μ": "mu", "σ": "sigma", "τ": "tau", "ω": "omega", "≤": "inequality", "≥": "inequality", "≡": "congruence mod",
     "≅": "congruent", "∼": "similar", "∑": "sum", "∏": "product", "√": "square root", "∠": "angle", "△": "triangle", "⊥": "perpendicular",
-    "∥": "parallel", "∞": "infinite", "∩": "intersection", "∪": "union", "∈": "set", "⌊": "floor", "⌈": "ceiling", "°": "degrees" };
+    "∥": "parallel", "∞": "infinite", "∩": "intersection", "∪": "union", "∈": "set", "⌊": "floor", "⌈": "ceiling", "°": "degrees", "%": "percent" };
   const SYMBOL_RE = new RegExp("[" + Object.keys(SYMBOL_WORDS).join("") + "]", "g");
   function spellOperators(q) {
     // "+" never occurs inside a word, so it can always be spelled out. "-" can (cross-ratio,
