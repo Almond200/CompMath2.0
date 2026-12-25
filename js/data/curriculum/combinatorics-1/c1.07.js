@@ -381,9 +381,11 @@ Together $\frac12\cdot\frac38+\frac14\cdot\frac3{32}=\frac{24+3}{128}=\frac{27}{
       kind: "example",
       title: "The larger of two dice",
       problem: String.raw`Two dice are thrown, and $X$ is the larger of the two numbers, or their common value. What is the distribution of $X$?`,
-      solution: String.raw`It is easier to say when $X$ is at most $k$. Then both numbers are at most $k$, and that is $k^2$ outcomes. So $X=k$ for $k^2-(k-1)^2=2k-1$ outcomes. For $k=1,\dots,6$ the probabilities are
+      solution: String.raw`It is easier to say when $X$ is at most $k$ ({{ref:fig:ex-max}}). Then both numbers are at most $k$, and that is $k^2$ outcomes. So $X=k$ for $k^2-(k-1)^2=2k-1$ outcomes. For $k=1,\dots,6$ the probabilities are
 $$\frac1{36},\frac3{36},\frac5{36},\frac7{36},\frac9{36},\frac{11}{36}.$$
-The sum is $1$, because $1+3+5+7+9+11=36$.`
+The sum is $1$, because $1+3+5+7+9+11=36$.
+
+{{fig:ex-max}}`
     },
     "c-rv": {
       kind: "checkpoint",
@@ -709,7 +711,9 @@ Then the values fall further, and smaller sums than $9$ give less than $54$, too
     "g-mode": {
       kind: "practice", answer: "17/18", prompt: "Enter a fraction.",
       problem: String.raw`A die is thrown twice. $X$ is the difference of the two numbers, the larger one minus the smaller one. How much larger is the expected value of $X$ than its most likely value?`,
-      solution: String.raw`The difference $0$ has $6$ outcomes. The differences $1,2,3,4,5$ have $10,8,6,4,2$. So $1$ is the most likely value. The expected value is $\frac{10+16+18+16+10}{36}=\frac{70}{36}=\frac{35}{18}$. That is $\frac{17}{18}$ more.`
+      solution: String.raw`The difference $0$ has $6$ outcomes ({{ref:fig:g-mode}}). The differences $1,2,3,4,5$ have $10,8,6,4,2$. So $1$ is the most likely value. The expected value is $\frac{10+16+18+16+10}{36}=\frac{70}{36}=\frac{35}{18}$. That is $\frac{17}{18}$ more.
+
+{{fig:g-mode}}`
     },
     "g-10": {
       kind: "practice", slug: "2010-utah-state-math-contest-junior-32", answer: "A", prompt: "Enter the letter of your choice.",

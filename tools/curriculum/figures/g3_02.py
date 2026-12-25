@@ -431,5 +431,16 @@ T = {"A": (4.6, 4.0), "B": (3.0, 0.0), "C": (6.0, 0.0)}; Z = dict(T); Z["P"] = m
 keep(draw("r-sign", "Triangle ABC with P outside and the line AP meeting BC beyond B at D", "$D$ is beyond $B$, and $DC$ is twice as long as $BD$.", Z, given="ABCA", key="AD", aux="DB", ticks="DB BC"))
 k = 4 / (2 * math.sqrt(16 * 1 * 11 * 4) / 15); T = tri(15 * k, 5 * k, 12 * k); Z = {**T, "D": foot(T["A"], T["B"], T["C"]), "E": foot(T["B"], T["C"], T["A"]), "F": foot(T["C"], T["A"], T["B"])}; assert near(dist(T["B"], Z["E"]), 12) and near(dist(T["C"], Z["F"]), 5)
 keep(draw("r-alt", "The triangle with altitudes 4, 12 and 5", "The triangle with altitudes $4$, $12$ and $5$. Two feet are outside.", Z, given="ABCA", key="AD BE CF", aux="AE AF", right="D:AC E:BA F:CA", lens="AD=4; BE=12; CF=5", names={"D": "", "E": "", "F": ""}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+T = {"A": (2.0, 5.0), "B": O, "C": (6.0, 0.0)}; Z = dict(T); Z["E"] = foot(T["B"], T["A"], T["C"]); Z["F"] = foot(T["C"], T["A"], T["B"]); ca = math.cos(math.radians(angle_at(T["A"], T["B"], T["C"]))); assert near(dist(Z["E"], Z["F"]), 6 * ca) and near(dist(Z["A"], Z["E"]), dist(T["A"], T["B"]) * ca)
+keep(draw("c-scale", "An acute triangle ABC with the feet E and F of two altitudes and triangle AEF", "Triangle $AEF$ is similar to $ABC$, with the ratio $\\cos A$.", Z, given="ABCA", key="EF", aux="BE CF", fill="AEF", right="E:BC F:CB"))
 # ---- end of the figure pass ----
 gallery.write()

@@ -1021,7 +1021,9 @@ So $a=2009$, $b=4{,}036{,}085$, $c=2$. The greatest common divisor of $2009$ and
     },
     "p-67d": {
       kind: "practice", slug: "1967-ahsme-11", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sides are $5+d$ and $5-d$. By the Pythagorean theorem the square of the diagonal is $(5+d)^2+(5-d)^2=50+2d^2$. The least value is $50$, for the square. The diagonal is $\sqrt{50}$, choice (B).`
+      solution: String.raw`The sides are $5+d$ and $5-d$ ({{ref:fig:p-67d}}). By the Pythagorean theorem the square of the diagonal is $(5+d)^2+(5-d)^2=50+2d^2$. The least value is $50$, for the square. The diagonal is $\sqrt{50}$, choice (B).
+
+{{fig:p-67d}}`
     },
     "p-64d": {
       kind: "practice", slug: "1964-ahsme-30", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1166,7 +1168,9 @@ This means $a<-1$, choice (A). For $a=-1$ there is the double root $1$. That exc
     },
     "p-51d": {
       kind: "practice", slug: "1951-ahsme-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$c=\frac{b^2}{4a}$ means $b^2-4ac=0$. Then $f(x)=a\left(x+\frac b{2a}\right)^2$ has exactly one zero, and the graph only touches the $x$-axis there. Choice (C). Whether there is a maximum or a minimum depends on the sign of $a$.`
+      solution: String.raw`$c=\frac{b^2}{4a}$ means $b^2-4ac=0$ ({{ref:fig:p-51d}}). Then $f(x)=a\left(x+\frac b{2a}\right)^2$ has exactly one zero, and the graph only touches the $x$-axis there. Choice (C). Whether there is a maximum or a minimum depends on the sign of $a$.
+
+{{fig:p-51d}}`
     },
     "p-16k": {
       kind: "practice", slug: "2016-columbus-state-tournament-6", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1200,7 +1204,9 @@ This means $a<-1$, choice (A). For $a=-1$ there is the double root $1$. That exc
     },
     "p-10m": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$x^2+2ax=2x-4$, or $x^2+2(a-1)x+4=0$. There is no common point if $4(a-1)^2-16<0$, that is $(a-1)^2<4$. So $a-1$ lies between $-2$ and $2$, and $-1<a<3$, choice (A).`
+      solution: String.raw`$x^2+2ax=2x-4$, or $x^2+2(a-1)x+4=0$ ({{ref:fig:p-10m}}). There is no common point if $4(a-1)^2-16<0$, that is $(a-1)^2<4$. So $a-1$ lies between $-2$ and $2$, and $-1<a<3$, choice (A).
+
+{{fig:p-10m}}`
     },
     "p-18u": {
       kind: "practice", slug: "2018-utah-state-math-contest-junior-26", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1477,15 +1483,21 @@ If we forget the condition and count $t=-3$, too, we may arrive at the wrong cho
     },
     "p-23u": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-5", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$-16(t^2-5t-6)=-16(t-6)(t+1)=0$. The time is positive, so $t=6$, choice (E).`
+      solution: String.raw`$-16(t^2-5t-6)=-16(t-6)(t+1)=0$ ({{ref:fig:p-23u}}). The time is positive, so $t=6$, choice (E).
+
+{{fig:p-23u}}`
     },
     "p-25u": {
       kind: "practice", slug: "2025-umd-hsmc-part-i-4", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$-16(t^2-30t)=-16(t-15)^2+3{,}600$. The highest point is reached for $t=15$, choice (C).`
+      solution: String.raw`$-16(t^2-30t)=-16(t-15)^2+3{,}600$ ({{ref:fig:p-25u}}). The highest point is reached for $t=15$, choice (C).
+
+{{fig:p-25u}}`
     },
     "p-23b": {
       kind: "practice", slug: "2023-bmmt-individual-4", answer: "16", prompt: "Enter a number.",
-      solution: String.raw`$(a+2)(b+2)=ab+2(a+b)+4=32$. With $ab=12$ we get $2(a+b)=16$, and this is the perimeter. The sides $2$ and $6$ fit.`
+      solution: String.raw`$(a+2)(b+2)=ab+2(a+b)+4=32$ ({{ref:fig:p-23b}}). With $ab=12$ we get $2(a+b)=16$, and this is the perimeter. The sides $2$ and $6$ fit.
+
+{{fig:p-23b}}`
     },
     "p-09b": {
       kind: "practice", slug: "2009-amc-8-23", answer: "B", prompt: "Enter the letter of your choice.",

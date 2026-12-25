@@ -713,5 +713,19 @@ keep(draw("p-count", "The arc of the parabola from 0 to 1 with the one member th
 Z = {"P": (4.0, 1.0), "Q": (2.0, 2.0), "R": (-4.0, -1.0), "T": (-2.0, -2.0), "a": (7.0, -.5), "b": (-1.6, 3.8), "c": (-7.0, .5), "d": (1.6, -3.8)}
 hy = [graph(lambda x: 4 / x, 1.1, 6), graph(lambda x: 4 / x, -6, -1.1)]
 keep(draw("c-circles", "The ellipse and the hyperbola through four points with the two parallel lines through them", "The lines $x+2y=\\pm6$ go through the four points.", Z, key="ab cd", curves=[(param(lambda t: (math.sqrt(20) * math.cos(t), math.sqrt(5) * math.sin(t)), 0, 2 * math.pi), g)] + [(h, "key2") for h in hy], axes=(-7.4, 7.4, -4.4, 4.4), names={k: "" for k in "PQRT"}, hide="a b c d"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+X_ = lambda a: fl2(2 * a, -a * a, max(-1.3, (a * a - 1.0) / (2 * a)) if a else -1.3, 1.45); Z = {}; ks = []
+for i, a in enumerate((0, .25, .5, .75, 1)): Z["a%d" % i], Z["b%d" % i] = X_(a); ks.append("a%d-b%d" % (i, i))
+for i, a in enumerate((-1 + r2 / 2, -1 - r2 / 2)):
+    Z["P"] = (-1.0, .5); assert near(2 * a * -1 - a * a, .5); q = (a, a * a); w_ = sorted([lerp(q, Z["P"], -.5 if i else -.8), lerp(q, Z["P"], 1.9 if i else 2.6)]); Z["c%d" % i], Z["d%d" % i] = w_
+keep(draw("c-family2", "The parabola Y = X squared, lines of the family for a from 0 to 1, and the two tangents through the point (-1, 1/2)", "The blue lines belong to the family. The two dashed tangents through $P=(-1,\\frac12)$ have negative $a$.", Z, key=" ".join(ks), aux="c0-d0 c1-d1", curves=[(graph(lambda x: x * x, -1.9, 1.5), "given")], hide=" ".join(k for k in Z if k != "P"), at={"P": 0}))
 # ---- end of the figure pass ----
 gallery.write()

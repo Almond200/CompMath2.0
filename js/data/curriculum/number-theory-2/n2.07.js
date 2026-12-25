@@ -369,7 +369,9 @@ The largest irrational distance: the diameter $10$ is rational, and the next lon
     "p-bmt19": {
       kind: "practice", slug: "2019-bmt-algebra-3",
       answer: "72", prompt: "Enter the number.",
-      solution: String.raw`Complete the squares: $(a-2)^2+(b-4)^2=50$. By {{ref:thm-r2}}, $50=2\cdot5^2$ has $12$ representations $u^2+v^2$: $(\pm1,\pm7)$, $(\pm7,\pm1)$, $(\pm5,\pm5)$. The points are $(a,b)=(2+u,4+v)$. The $u$ and $v$ values cancel in pairs, so the total of $a+b$ is $12\cdot(2+4)=72$.`
+      solution: String.raw`Complete the squares: $(a-2)^2+(b-4)^2=50$ ({{ref:fig:p-bmt19}}). By {{ref:thm-r2}}, $50=2\cdot5^2$ has $12$ representations $u^2+v^2$: $(\pm1,\pm7)$, $(\pm7,\pm1)$, $(\pm5,\pm5)$. The points are $(a,b)=(2+u,4+v)$. The $u$ and $v$ values cancel in pairs, so the total of $a+b$ is $12\cdot(2+4)=72$.
+
+{{fig:p-bmt19}}`
     },
     "c-ppt": {
       kind: "checkpoint",

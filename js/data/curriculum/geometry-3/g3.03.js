@@ -436,7 +436,9 @@ For the nested pair, $d=1$ and $h=(1+25-4)/2=11$. The axis $x=11$ lies outside b
       kind: "checkpoint",
       answer: "5",
       q: String.raw`For the circles $x^2+y^2=4$ and $x^2+y^2=9$, the difference $p_1-p_2$ has the same value at every point. What is it?`,
-      solution: String.raw`$p_1-p_2=(x^2+y^2-4)-(x^2+y^2-9)=5$. It is never zero, so no point has equal power.`
+      solution: String.raw`$p_1-p_2=(x^2+y^2-4)-(x^2+y^2-9)=5$ ({{ref:fig:c-concentric}}). It is never zero, so no point has equal power.
+
+{{fig:c-concentric}}`
     },
     "e-aime": {
       kind: "example",
@@ -476,7 +478,9 @@ It is positive, so the point is outside all three circles and the tangents exist
       answer: "A",
       q: String.raw`What is the set of points with equal power with respect to $x^2+y^2=1$, $x^2+y^2=4$ and $(x-3)^2+y^2=1$?`,
       choices: [String.raw`No point.`, String.raw`Exactly one point.`, String.raw`A whole line.`],
-      solution: String.raw`The first two circles are concentric with different radii, and their powers always differ by $3$. No point has equal power with respect to those two, so none works for all three.`
+      solution: String.raw`The first two circles are concentric with different radii, and their powers always differ by $3$ ({{ref:fig:c-empty}}). No point has equal power with respect to those two, so none works for all three.
+
+{{fig:c-empty}}`
     },
     "c-third": {
       kind: "checkpoint",

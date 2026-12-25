@@ -385,23 +385,29 @@ The sum runs over exactly one period, $n=0,\dots,999$, with the term $n=0$ equal
       kind: "checkpoint",
       answer: "22",
       q: String.raw`Compute $\displaystyle\sum_{x=1}^{11}\left\lfloor\frac{5x}{12}\right\rfloor$.`,
-      solution: String.raw`By part 4 of {{ref:floorsum}} with $\gcd(5,12)=1$, the sum is $\frac{4\cdot11}2=\boxed{22}$.`
+      solution: String.raw`By part 4 of {{ref:floorsum}} with $\gcd(5,12)=1$, the sum is $\frac{4\cdot11}2=\boxed{22}$ ({{ref:fig:c-recip}}).
+
+{{fig:c-recip}}`
     },
     "e-lehigh25": {
       kind: "example",
       slug: "2025-lehigh-math-contest-14",
       answer: "100010",
-      solution: String.raw`__Inverse functions.__ Let $g(x)=x^{3/2}$ on $[0,100]$. It is increasing with $g(0)=0$ and $g(100)=1{,}000$, and $g^{-1}(y)=y^{2/3}$. The terms with $i=0$ are $0$, so the expression is
+      solution: String.raw`__Inverse functions.__ Let $g(x)=x^{3/2}$ on $[0,100]$ ({{ref:fig:e-lehigh25}}). It is increasing with $g(0)=0$ and $g(100)=1{,}000$, and $g^{-1}(y)=y^{2/3}$. The terms with $i=0$ are $0$, so the expression is
 $$\sum_{i=1}^{100}\lfloor g(i)\rfloor+\sum_{j=1}^{1000}\left\lfloor g^{-1}(j)\right\rfloor.$$
 
-__Part 5.__ By part 5 of {{ref:floorsum}} it equals $100\cdot1{,}000+L$, where $L$ counts the $i$ from $1$ to $100$ with $i^{3/2}$ an integer. That happens exactly when $i$ is a perfect square, $i=1,4,\dots,100$, so $L=10$. The value is $\boxed{100{,}010}$.`
+__Part 5.__ By part 5 of {{ref:floorsum}} it equals $100\cdot1{,}000+L$, where $L$ counts the $i$ from $1$ to $100$ with $i^{3/2}$ an integer. That happens exactly when $i$ is a perfect square, $i=1,4,\dots,100$, so $L=10$. The value is $\boxed{100{,}010}$.
+
+{{fig:e-lehigh25}}`
     },
     "p-gcd": {
       kind: "practice",
       title: "A period with a common factor",
       answer: "96",
       problem: String.raw`Compute $\displaystyle\sum_{x=0}^{17}\left\lfloor\frac{12x}{18}\right\rfloor$.`,
-      solution: String.raw`Part 4 of {{ref:floorsum}} with $a=12$, $m=18$ and $d=\gcd(12,18)=6$ gives $\frac{11\cdot17+6-1}2=\frac{192}2=\boxed{96}$. Directly: $\frac{12x}{18}=\frac{2x}3$, and for $x=3k,3k+1,3k+2$ the floors are $2k,2k,2k+1$, adding to $6k+1$. Over $k=0,\dots,5$ that is $6\cdot15+6=96$.`
+      solution: String.raw`Part 4 of {{ref:floorsum}} with $a=12$, $m=18$ and $d=\gcd(12,18)=6$ gives $\frac{11\cdot17+6-1}2=\frac{192}2=\boxed{96}$ ({{ref:fig:p-gcd}}). Directly: $\frac{12x}{18}=\frac{2x}3$, and for $x=3k,3k+1,3k+2$ the floors are $2k,2k,2k+1$, adding to $6k+1$. Over $k=0,\dots,5$ that is $6\cdot15+6=96$.
+
+{{fig:p-gcd}}`
     },
     "p-aime07": {
       kind: "practice",

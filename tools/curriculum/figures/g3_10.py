@@ -775,5 +775,19 @@ Z = {**dict(zip("ABCD", q)), "a": (x0, 0.0), "b": (x1, 0.0), "c": (x1, y1), "d":
 keep(draw("c-width", "A tilted unit square between two pairs of parallel lines, each pair 7/5 apart", "The tilted square has the width $\\frac75$ in both directions.", Z, given="ABCDA", aux="abcda", lens="ab!=7/5; AB=1", hide=" ".join(Z)))
 Z = {"B": O, "C": (4.0, 0.0), "P": (1.0, 3.0), "Q": (4.6, -1.0), "X": (2.8, 1.0)}
 keep(draw("c-affine", "Points P above and Q below line BC with X halfway between them", "$X$ is halfway: $[XBC]=\\frac12(3-1)=1$.", Z, given="BC", key="PQ", aux="PB PC", fill="XBC", ticks="PX XQ", at={"B": 180, "C": 60}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = {"C": O, "A": (4.0, 0.0), "B": (0.0, 3.0), "G": (4 / 3, 1.0)}; us = [unit(sub(Z[k], Z["G"])) for k in "ABC"]; su = add(add(us[0], us[1]), us[2]); assert dist(su, O) > .1
+for k, u in zip("abc", us): Z[k] = add(Z["G"], mul(u, .8))
+keep(draw("c-unsq", "The 3-4-5 triangle with its centroid G and unit vectors from G toward the vertices", "The arrows are unit vectors. Together they give $%s0.2$ in length, not $0$." % "\\approx" if near(round(dist(su, O), 1), .2) else "The arrows are unit vectors. They do not add to $0$.", Z, given="ABCA", aux="GA GB GC", arrows="Ga Gb Gc", lens="BC=3; CA=4; AB=5", hide="a b c", at={"G": 80}))
+Z = {"A": O, "B": (1.0, 0.0), "C": (1.0, 1.0), "D": (0.0, 1.0), "P": (.36, .56), "u": (.36, 0.0), "v": (.36, 1.0)}
+keep(draw("c-proj", "The unit square with a point P inside and the vertical line through P", "$PA$ and $PB$ are at least as long as the way straight down, and $PC$ and $PD$ as the way straight up.", Z, given="ABCDA", key="PA PB PC PD", aux="uv", hide="u v", at={"P": 0}, lens="AB!=1"))
 # ---- end of the figure pass ----
 gallery.write()

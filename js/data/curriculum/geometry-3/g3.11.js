@@ -462,7 +462,9 @@ Chapter G3.12 mixes the problems of the whole volume, solids among them, with no
       answer: "C",
       q: String.raw`In a tetrahedron, $AB=7$, $AC=8$ and $BC=9$. What is $\overrightarrow{AB}\cdot\overrightarrow{AC}$?`,
       choices: [String.raw`$8$`, String.raw`$-16$`, String.raw`$16$`, String.raw`$32$`],
-      solution: String.raw`By {{ref:polar}}, $\overrightarrow{AB}\cdot\overrightarrow{AC}=\tfrac12\left(49+64-81\right)=16$. The value $32$ forgets the factor $\tfrac12$, and $-16$ subtracts in the wrong order. The other edges of the tetrahedron play no part: the dot product depends only on the triangle $ABC$.`
+      solution: String.raw`By {{ref:polar}}, $\overrightarrow{AB}\cdot\overrightarrow{AC}=\tfrac12\left(49+64-81\right)=16$ ({{ref:fig:c-polar}}). The value $32$ forgets the factor $\tfrac12$, and $-16$ subtracts in the wrong order. The other edges of the tetrahedron play no part: the dot product depends only on the triangle $ABC$.
+
+{{fig:c-polar}}`
     },
     "e-recon": {
       kind: "example",
@@ -606,7 +608,9 @@ __By symmetry.__ Equal edges $DA=DB=DC$ put the foot of $D$ at the circumcenter 
       answer: "D",
       q: String.raw`Four points are proposed with $AB=BC=CD=DA=1$ and $AC=BD=2$. Which is true?`,
       choices: [String.raw`They are the points $0$, $1$, $2$, $3$ of a line.`, String.raw`They are the vertices of a square.`, String.raw`They are the vertices of a tetrahedron.`, String.raw`No four points have these distances, although every three of them do.`],
-      solution: String.raw`Each triple has distances $1$, $1$, $2$, which three points of a line realize. But $AB+BC=2=AC$ puts $B$ at the midpoint of $AC$, and $AD+DC=2=AC$ puts $D$ there too. Then $B=D$, contradicting $BD=2$. So no four points work. A square of side $1$ has diagonals $\sqrt2$, and the points $0$, $1$, $2$, $3$ have one distance $3$. This is why the method for points on a line tests the remaining distances after placing the points.`
+      solution: String.raw`Each triple has distances $1$, $1$, $2$, which three points of a line realize ({{ref:fig:c-line}}). But $AB+BC=2=AC$ puts $B$ at the midpoint of $AC$, and $AD+DC=2=AC$ puts $D$ there too. Then $B=D$, contradicting $BD=2$. So no four points work. A square of side $1$ has diagonals $\sqrt2$, and the points $0$, $1$, $2$, $3$ have one distance $3$. This is why the method for points on a line tests the remaining distances after placing the points.
+
+{{fig:c-line}}`
     },
     "e-aime17": {
       kind: "example",
@@ -676,7 +680,9 @@ The four points always lie in a plane, since three of them are collinear, and $B
       answer: "A",
       q: String.raw`$P$ is a point inside a regular tetrahedron of edge $1$. What is the sum of its distances to the four faces?`,
       choices: [String.raw`$\tfrac{\sqrt6}3$, the height, for every $P$`, String.raw`It depends on $P$.`, String.raw`$\tfrac{\sqrt6}{12}$, the inradius`, String.raw`$\tfrac{\sqrt3}2$`],
-      solution: String.raw`All four faces have the same area $S$, so {{ref:heights}} gives $S\left(d_A+d_B+d_C+d_D\right)=3V=S\,h$, where $h$ is the height. The sum is $h=\sqrt{1-\tfrac13}=\tfrac{\sqrt6}3$ for every interior point, since the foot of a vertex is the center of the opposite face, at distance $\tfrac1{\sqrt3}$ from its vertices. The inradius $\tfrac{\sqrt6}{12}$ is the value of each distance at the incenter, a quarter of the sum.`
+      solution: String.raw`All four faces have the same area $S$, so {{ref:heights}} gives $S\left(d_A+d_B+d_C+d_D\right)=3V=S\,h$, where $h$ is the height ({{ref:fig:c-weights}}). The sum is $h=\sqrt{1-\tfrac13}=\tfrac{\sqrt6}3$ for every interior point, since the foot of a vertex is the center of the opposite face, at distance $\tfrac1{\sqrt3}$ from its vertices. The inradius $\tfrac{\sqrt6}{12}$ is the value of each distance at the incenter, a quarter of the sum.
+
+{{fig:c-weights}}`
     },
     "e-aime24": {
       kind: "example",
@@ -791,7 +797,9 @@ So $CD=\boxed{2\sqrt5}$ when $\theta$ is acute and $\boxed{2\sqrt{14}}$ when it 
       answer: "B",
       q: String.raw`Triangles $ABC$ and $ABD$ share the edge $AB=4$ and have areas $6$ and $10$. They are hinged along $AB$. For how many values of $CD$ does the tetrahedron $ABCD$ have volume $10$?`,
       choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Infinitely many`],
-      solution: String.raw`One. The volume is $\tfrac{2\cdot6\cdot10\sin\theta}{3\cdot4}=10\sin\theta$, and it equals $10$ only for $\theta=90^\circ$. The two triangles are fixed, so $\theta$ decides $CD$. Any volume between $0$ and $10$ comes from two angles, $\theta$ and $180^\circ-\theta$, and so from two values of $CD$.`
+      solution: String.raw`One ({{ref:fig:c-supp}}). The volume is $\tfrac{2\cdot6\cdot10\sin\theta}{3\cdot4}=10\sin\theta$, and it equals $10$ only for $\theta=90^\circ$. The two triangles are fixed, so $\theta$ decides $CD$. Any volume between $0$ and $10$ comes from two angles, $\theta$ and $180^\circ-\theta$, and so from two values of $CD$.
+
+{{fig:c-supp}}`
     },
     "c-proj": {
       kind: "checkpoint",

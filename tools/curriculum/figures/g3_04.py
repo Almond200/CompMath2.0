@@ -289,5 +289,21 @@ Z = {"A": O, "B": (2.0, 0.0), "C": (1.0, 1.0), "D": (1.0, 3.0), "E": (1.0, 1.0),
 keep(draw("r-indirect", "E = C = (1, 1) reflected in AB to (1, -1) and then moved to (2, 2)", "Here $E$ is the point $C$. It is reflected to $E_1$, and the direct map takes $E_1$ to $E'$.", Z, given="AB", key="CD", aux="CF", key2="", names={"C": "C = E", "F": "E₁", "G": "E′"}, at={"C": 180, "D": 90, "G": 0}))
 Z = {"S": O, "A": (2.0, 0.0), "B": mul(deg(55), 5), "C": mul(deg(40), 3.0), "D": mul(deg(95), 7.5)}
 keep(draw("r-two", "S with A, B and their images C, D under the spiral similarity", "$SA:SB=SC:SD=2:5$, with equal angles $ASB$ and $CSD$.", Z, given="SABS", key="SCDS", lens="SA=2"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = {"A": O, "B": (1.5, .3), "C": (4.6, .6)}; Z["D"] = add(Z["C"], rot(mul(sub(Z["B"], Z["A"]), 1.7), O, 50))
+keep(draw("c-reverse", "The segments AB and CD, where CD is AB turned by 50 degrees and scaled", "From $\\overrightarrow{AB}$ to $\\overrightarrow{CD}$ is a turn of $50^\\circ$. From $\\overrightarrow{CD}$ to $\\overrightarrow{BA}$ is another one.", {**Z, "u": add(Z["C"], (1.8, .36))}, arrows="AB CD", aux="Cu", ang="C:uD=50°", hide="u"))
+Z = {"A": O, "B": (1.0, 0.0), "C": (2.6, 0.0)}; Z["D"] = add(Z["C"], mul(deg(70), 3)); Z["u"] = (4.4, 0.0); Z["v"] = add(Z["D"], (1.8, 0.0)); assert near(angle_at(Z["D"], Z["C"], Z["v"]), 110)
+keep(draw("p-turn", "The vector from A to B and the vector from C to D, three times as long and turned by 70 degrees", "$\\overrightarrow{CD}$ is turned by $70^\\circ$, so $\\overrightarrow{DC}$ is turned by $70^\\circ+180^\\circ$.", Z, arrows="AB CD", aux="Cu", ang="C:uD=70°", hide="u v", at={"A": -90, "B": -90, "C": -90}))
+T = {"A": (.6, 1.5), "B": O, "C": (1.7, 0.0)}; Z = {**cp_("p", T), **cp_("q", T, 2.0, 2.4), **cp_("r", {k: (-x, y) for k, (x, y) in T.items()}, 2.0, 10.0)}
+nm = {n + k: v for n, w in (("p", "ABC"), ("q", "DEF"), ("r", "DEF")) for k, v in zip("ABC", w)}
+keep(draw("c-prop", "Triangle ABC with two triangles DEF twice as large, one of them mirrored", "Both triangles $DEF$ have twice the sides of $ABC$. The orange one is mirrored.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), key2=cl_("r", "ABCA"), names=nm, width=460, at={"pB": -90, "pC": -90, "qB": -90, "qC": -90, "rB": -90, "rC": -90, "pA": 90, "qA": 90, "rA": 90}))
 # ---- end of the figure pass ----
 gallery.write()

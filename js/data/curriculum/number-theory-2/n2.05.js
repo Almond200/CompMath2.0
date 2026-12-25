@@ -560,7 +560,9 @@ The nine products have exponents $72,56,48,40,24,16,24,8,0$; the two $x^{24}$ ca
       kind: "practice",
       problem: String.raw`How many odd numbers are there in rows $0$ to $15$ of Pascal's triangle, together?`,
       answer: "81",
-      solution: String.raw`Row $n$ has $2^{s_2(n)}$ odd entries. As $n$ runs over the $4$-digit binary strings, $\sum2^{s_2(n)}=\prod_{4\text{ digits}}\left(2^0+2^1\right)=3^4=81$.`
+      solution: String.raw`Row $n$ has $2^{s_2(n)}$ odd entries ({{ref:fig:r-odd16}}). As $n$ runs over the $4$-digit binary strings, $\sum2^{s_2(n)}=\prod_{4\text{ digits}}\left(2^0+2^1\right)=3^4=81$.
+
+{{fig:r-odd16}}`
     },
     "r-amc06": {
       kind: "practice", slug: "2006-amc-12b-22",

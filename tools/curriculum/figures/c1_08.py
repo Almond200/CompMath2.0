@@ -196,5 +196,28 @@ T = [t for t in tilings(4, 3, [(1, 2), (2, 1)]) if any(x == 1 and a == 2 for x, 
 keep(board("r-o5", "The two coverings of a board with three rows and four columns in which two dominoes cross the middle line", "The two coverings in which dominoes cross the middle line.", *[dict(w=4, h=3, grid="aux", dom=t) for t in T], k=36))
 R3 = [(x, y) for x in range(-3, 4) for y in range(-3, 4) if abs(x) + abs(y) <= 3 and (x + y) % 2]; assert len(R3) == 16
 keep(draw("r-08", "The points Kermit can reach in exactly 3 hops: 16 points that form a tilted square with 4 points on each side", "With $3$ Joules there are $4^2=16$ places, a tilted square of points.", {f"~{i}": p for i, p in enumerate(R3)}, names={f"~{i}": "" for i in range(16)}, axes=(-4, 4, -4, 4)))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+g = "given"
+import itertools
+keep(board("c-open", "Two routes from A over one block east and one block north", "The two routes: north and then east, or east and then north.", *[dict(w=1, h=1, grid="aux", lines=[(way((0, 0), w), "key")], tags={(0, 0): ("A", 225)}, dots={(0, 0): None, (1, 1): None}) for w in ("NE", "EN")], k=64))
+gr = lambda a, b: [(0, y) for y in range(2 - a, 2)] + [(1, y) for y in range(2 - b, 2)]; ps = [(a, b) for a in range(3) for b in range(3) if a <= b]; assert len(ps) == 6
+keep(board("a-94", "The six paintings, with the green squares marked", "The six paintings. The marked squares are green.", *[dict(w=2, h=2, fill=gr(a, b)) for a, b in ps], k=26, cols=6))
+keep(board("b-col", "Three of the coverings of a strip with 5 squares", "Three of the coverings. A long tile is green, a small one R (red) or B (blue).", *[dict(w=5, h=1, grid="aux", dom=d, text=t) for d, t in (([(0, 0, 1, 1), (1, 0, 2, 1), (3, 0, 1, 1), (4, 0, 1, 1)], {(0, 0): "R", (3, 0): "B", (4, 0): "R"}), ([(0, 0, 2, 1), (2, 0, 2, 1), (4, 0, 1, 1)], {(4, 0): "B"}), ([(i, 0, 1, 1) for i in range(5)], {(i, 0): "RRBRB"[i] for i in range(5)}))], cols=1, gap=.6))
+w_ = "NNNESSENNNESSSSENNNN"; W_ = way((0, 0), w_); assert W_[-1] == (4, 4) and len(set(W_)) == len(W_) and w_.count("E") == 4 and all(0 <= x <= 4 and 0 <= y <= 4 for x, y in W_)
+keep(board("d-19b", "One of Sally's ways from (0,0) to (4,4)", "One of the ways. She leaves the columns at the heights $3$, $1$, $4$ and $0$.", dict(w=4, h=4, grid="aux", lines=[(W_, "key")], dots={(0, 0): ("(0, 0)", -90), (4, 4): ("(4, 4)", 90)})))
+keep(board("d-22u", "The square with the center, the four middles M and the four corners C of the inner square", "The inner points: the center, four middles $M$ and four corners $C$.", dict(w=4, h=4, grid="aux", dots={(2, 2): None, **{p: ("M", 45) for p in ((1, 2), (3, 2), (2, 1), (2, 3))}, **{p: ("C", 45) for p in ((1, 1), (1, 3), (3, 1), (3, 3))}}), k=46))
+N_ = [w for w in {"".join(p) for p in itertools.permutations("EEENN")} if (1, 1) not in way((0, 0), w)]; assert len(N_) == 4
+def cnt(w, h, ok, steps):
+    f = {}
+    for y in range(h + 1):
+        for x in range(w + 1): f[x, y] = 0 if not ok((x, y)) else 1 if (x, y) == (0, 0) else sum(f.get((x - a, y - b), 0) for a, b in steps)
+    return f
+f_ = cnt(3, 2, lambda p: p != (1, 1), ((1, 0), (0, 1))); assert f_[3, 2] == 4
+keep(board("g-14", "The crossings from Jack's house to Jill's house with the number of ways to each", "The number of ways to each crossing. The dangerous one counts $0$.", dict(w=3, h=2, grid="aux", dots={p: (str(v), 135) for p, v in f_.items()}), k=54))
+f_ = cnt(2, 3, lambda p: True, ((1, 0), (0, 1), (0, 2))); assert f_[2, 3] == 22 and [f_[1, y] for y in range(4)] == [1, 2, 5, 10]
+keep(board("ex-new", "The points from (0,0) to (2,3) with the number of ways to each", "The number of ways to each point.", dict(w=2, h=3, grid="aux", dots={p: (str(v), 135) for p, v in f_.items()}), k=54))
 # ---- end of the figure pass ----
 done()

@@ -818,5 +818,24 @@ keep(draw("c-mid", "The two squares seen from above with the regular octagon of 
 A1, A2 = ngon(3, 2, 90), ngon(3, 2, 30); hu = sorted({(round(p[0], 9), round(p[1], 9)) for p in (mid(a, b) for a in A1 for b in A2) if near(dist(p, O), s)}, key=lambda p: math.atan2(p[1], p[0])); assert len(hu) == 6 and near(dist(hu[0], hu[1]), s)
 Z = {**dict(zip("abc", A1)), **dict(zip("efg", A2)), **{"m%d" % i: p for i, p in enumerate(hu)}}
 keep(draw("c-twist", "The two triangles seen from above with the regular hexagon of the middle section", "Seen from above. The middle section is a regular hexagon.", Z, given="abca", aux="efge", key="-".join("m%d" % i for i in range(6)) + "-m0", fill="-".join("m%d" % i for i in range(6)), hide=" ".join(Z)))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = tri(9, 8, 7)
+keep(draw("c-polar", "Triangle ABC with AB = 7, AC = 8 and BC = 9", "The dot product depends only on this triangle.", Z, given="BC", arrows="AB AC", lens="BA!=7; CB!=8; BC!=9".replace("CB!=8", "AC!=8").replace("BA!=7", "BA!=7") if 0 else "AB!=7; CA!=8; BC!=9"))
+Z = {"A": O, "B": (1.0, 0.0), "C": (2.0, 0.0)}
+keep(draw("c-line", "The points A, B, C on a line with B in the middle, where D would have to be as well", "$B$ is forced to the midpoint of $AC$, and so is $D$.", Z, given="AC", lens="AB!=1; BC!=1", names={"B": "B = D"}, at={"A": -90, "B": 90, "C": -90}))
+def cb(p): return cube(p, .5, 40)
+T3 = {"A": (0, 0, 0), "B": (1, 0, 0), "C": (.5, s / 2, 0), "D": (.5, s / 6, math.sqrt(2 / 3))}; Z = {k: cb(p) for k, p in T3.items()}; P3 = (.5, .30, .24); Z["P"] = cb(P3)
+keep(draw("c-weights", "A regular tetrahedron with a point P inside, joined to the four vertices", "$P$ cuts the tetrahedron into four, one over each face.", Z, given="ABDA BCD", aux="AC", key="PA PB PC PD", at={"P": 150}))
+h1, h2 = 3.0, 5.0; T3 = {"A": (0, 0, 0), "B": (4, 0, 0), "C": (2.4, 3, 0), "D": (1.4, 0, 5)}; Z = {k: cube(p, .55, 38) for k, p in T3.items()}; Z["H"] = cube((1.4, 0, 0), .55, 38); Z["K"] = cube((2.4, 0, 0), .55, 38)
+assert near(4 * h1 / 2, 6) and near(4 * h2 / 2, 10) and near(6 * h2 / 3, 10)
+keep(draw("c-supp", "Triangles ABC and ABD hinged along AB at a right angle, with their heights 3 and 5", "The two triangles at a right angle: the base has area $6$ and the height is $5$.", Z, given="ABDA BCD", aux="AC", key="DH", key2="CK", lens="DH!=5", hide="K H", at={"D": 90}))
 # ---- end of the figure pass ----
 gallery.write()

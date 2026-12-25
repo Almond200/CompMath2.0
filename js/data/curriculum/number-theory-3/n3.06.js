@@ -551,13 +551,15 @@ __The first case.__ $2b^2=p^3+1$. Try the primes in order: $p^3+1$ is $9$, $28$,
       kind: "example",
       title: "The first triangles with a $120^\\circ$ angle",
       problem: String.raw`Use {{ref:eis}} to list the primitive integer triangles with a $120^\circ$ angle from the pairs $(m,n)=(2,1)$, $(3,1)$, $(3,2)$ and $(4,1)$.`,
-      solution: String.raw`__$(2,1)$.__ $m^2-n^2=3$, $2mn+n^2=5$, $m^2+mn+n^2=7$: the triangle $3,5,7$. Check: $9+15+25=49$.
+      solution: String.raw`__$(2,1)$.__ $m^2-n^2=3$, $2mn+n^2=5$, $m^2+mn+n^2=7$: the triangle $3,5,7$ ({{ref:fig:e-120}}). Check: $9+15+25=49$.
 
 __$(3,1)$.__ $8$, $7$ and $13$: $64+56+49=169$.
 
 __$(3,2)$.__ $5$, $16$ and $19$: $25+80+256=361$.
 
-__$(4,1)$.__ Here $m\equiv n\pmod3$, and the numbers $15$, $9$, $21$ share the factor $3$. Dividing gives $5,3,7$: the first triangle again, with $x$ and $y$ exchanged. The pair that maps to it is $m'=\frac{4+2}3=2$, $n'=\frac{4-1}3=1$.`
+__$(4,1)$.__ Here $m\equiv n\pmod3$, and the numbers $15$, $9$, $21$ share the factor $3$. Dividing gives $5,3,7$: the first triangle again, with $x$ and $y$ exchanged. The pair that maps to it is $m'=\frac{4+2}3=2$, $n'=\frac{4-1}3=1$.
+
+{{fig:e-120}}`
     },
     "c-52": {
       kind: "checkpoint",

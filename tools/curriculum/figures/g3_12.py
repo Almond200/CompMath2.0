@@ -768,5 +768,16 @@ ax = octant; Z = {"O": O, "A": ax((1, 0, 0)), "B": ax((0, 1, 0)), "C": ax((0, 0,
 keep(draw("c-corner", "The corner tetrahedron with its centroid G joined to the vertices", "The four unit vectors from $G$ do not add to zero.", Z, given="ABCA", aux="OA OB OC", key="GO GA GB GC", at={"O": 200, "G": 60}))
 Z = {"A": O, "B": (4.0, 3.0), "H": (4.0, 0.0)}
 keep(draw("c-tilt", "The segment AB over its shadow of length 4, rising 3", "The shadow is $4$ and the rise is $3$.", Z, given="AH", key="AB", aux="HB", right="H:AB", lens="AH=4; HB=3; AB=5", names={"H": ""}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = {"O₁": O, "O₂": (10.0, 0.0), "M": (5.0, 0.0)}
+keep(draw("c-far", "Two circles with radii 3 and 4 whose centers are 10 apart", "The circles are too far apart: $MP^2$ would be $-12.5$.", Z, aux="O₁-O₂", circ=[("O₁", 3, "key"), ("O₂", 4, "key2")], lens="O₁-O₂!=10", at={"O₁": 100, "O₂": 100, "M": 90}))
 # ---- end of the figure pass ----
 gallery.write()

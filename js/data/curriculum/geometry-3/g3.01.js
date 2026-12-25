@@ -424,7 +424,9 @@ Why can a short chase inside the circle give the wrong answer? The {{ref:chord}}
     "c-parallel": {
       kind: "checkpoint", q: String.raw`Which line through $D$ would let the midpoint theorem make $F$ a midpoint on $AC$?`,
       choices: ["Parallel to $AC$", "Parallel to $BE$", "Perpendicular to $AD$"], answer: "B",
-      solution: String.raw`The segment joining midpoints would be $EF$. The opposite side must be parallel to that very segment. A parallel to $AC$ cannot even meet $AC$.`
+      solution: String.raw`The segment joining midpoints would be $EF$ ({{ref:fig:c-parallel}}). The opposite side must be parallel to that very segment. A parallel to $AC$ cannot even meet $AC$.
+
+{{fig:c-parallel}}`
     },
     "ex-ratio": {
       kind: "example", title: "Copy a midpoint onto a side", problem: String.raw`Find $AF:FC$ in {{ref:fig:cevian}}.`,
@@ -687,7 +689,9 @@ Both factors in the last product are nonpositive. The minimum is $5+\sqrt{17}$, 
     "c-locus": {
       kind: "checkpoint", q: String.raw`Which familiar circle contains points on the $C$ side of $AB$ that see $AB$ under $120^\circ$?`,
       choices: ["The circle with diameter $AB$", "The circumcircle of $ABK$", "The circle centered at $A$ through $K$"], answer: "B",
-      solution: String.raw`The opposite vertex $K$ already sees $AB$ under $60^\circ$. Its circumcircle gives the supplementary angle on the other arc. A diameter would give a right angle.`
+      solution: String.raw`The opposite vertex $K$ already sees $AB$ under $60^\circ$ ({{ref:fig:c-locus}}). Its circumcircle gives the supplementary angle on the other arc. A diameter would give a right angle.
+
+{{fig:c-locus}}`
     },
     "c-boundary": {
       kind: "checkpoint", q: String.raw`If $\angle A=130^\circ$, why is an interior point with three $120^\circ$ gaps impossible?`,

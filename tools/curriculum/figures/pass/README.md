@@ -1,6 +1,6 @@
 # The figure pass
 
-A diagram for every visual problem, Checkpoint and Example that has none (owner, 2026-12-23). The rules are in [AUTHORING-STANDARD.md §9](../../../../curriculum/AUTHORING-STANDARD.md); what is done and what is next is in [PLAN.md](../../../../PLAN.md), "What is left". Run everything from the root of the repository.
+A diagram for every visual problem, Checkpoint and Example that has none (owner, 2026-12-23). The rules are in [AUTHORING-STANDARD.md §9](../../../../curriculum/AUTHORING-STANDARD.md). Both rounds are finished (2026-12-23 and 2026-12-25); this is how to draw another. Run everything from the root of the repository.
 
 ## One chapter
 

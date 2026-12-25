@@ -403,5 +403,19 @@ Z = {**T, "D": lerp(T["B"], T["C"], .45), "E": lerp(T["C"], T["A"], .5), "F": le
 keep(draw("c-miquel", "Triangle ABC with the three circles through a vertex and the two points on its sides, meeting at M", "The three circles meet at $M$. Here $\\angle A=50^\\circ$.", Z, given="ABCA", key="ME MF", circ=[(c1, dist(c1, Z["A"]), "key2"), (c2, dist(c2, Z["B"]), "aux"), (c3, dist(c3, Z["C"]), "aux")], ang="M:EF=130°", ang2="A:BC"))
 Z = {"O": O, "C": (5 / 3, 0.0), "P": (3.0, 0.0)}; cs = [((5 / 3, 0.0), 4 / 3, "key")] + [((t, 0.0), math.sqrt(t * t - 1), "aux") for t in (1.15, 2.3, -1.15, -5 / 3)]
 keep(draw("c-radius", "Members of the family of circles with the one through (3, 0)", "Members of the family. The one through $(3,0)$ has center $\\left(\\frac53,0\\right)$.", Z, key="CP", circ=cs, axes=(-3.6, 5, -2.4, 2.4), names={k: "" for k in "OCP"}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+from quick import *  # noqa: F401,F403,E402
+O = (0.0, 0.0); s = math.sqrt(3); g = "given"; r2 = math.sqrt(2)
+def arcp(c, r, a, b): return param(lambda t: add(c, mul(deg(t), r)), a, b)
+def fl2(a, b, x0, x1): return ((x0, a * x0 + b), (x1, a * x1 + b))
+def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
+Z = {"O": O, "a": (2.0, 0.0), "b": mul(deg(120), 3)}
+keep(draw("c-concentric", "Two concentric circles with radii 2 and 3", "Same center, radii $2$ and $3$.", Z, key="Oa", key2="Ob", circ=[("O", 2, "key"), ("O", 3, "key2")], lens="Oa=2; Ob=3", names={"O": ""}, hide="a b"))
+Z = {"O": O, "Q": (3.0, 0.0), "u": (1.5, 2.6), "v": (1.5, -2.6), "p": (2.0, 2.6), "q": (2.0, -2.6)}
+for x, r_ in ((1.5, 1.0), (2.0, 2.0)): assert near(x * x - r_ ** 2, (x - 3) ** 2 - 1)
+keep(draw("c-empty", "The circles with center O and radii 1 and 2, the circle with center (3, 0) and radius 1, and two parallel radical axes", "The third circle has a radical axis with each of the other two. These axes are parallel.", Z, aux="uv pq", circ=[("O", 1, g), ("O", 2, "key"), ("Q", 1, "key2")], hide="u v p q", names={"O": "", "Q": ""}))
 # ---- end of the figure pass ----
 gallery.write()

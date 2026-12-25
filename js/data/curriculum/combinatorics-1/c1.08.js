@@ -309,7 +309,9 @@ We have now met lists, products, combinations, identities, probabilities, expect
       q: String.raw`How many routes with two blocks lead from $A$ to the crossing one block east and one block north of $A$?`,
       choices: [String.raw`$1$`, String.raw`$2$`, String.raw`$3$`, String.raw`$4$`],
       answer: "B",
-      solution: String.raw`Kim comes from the west or from the south, and one route leads to each of these two crossings. So there are $1+1=2$ routes: first east and then north, or the other way.`
+      solution: String.raw`Kim comes from the west or from the south, and one route leads to each of these two crossings ({{ref:fig:c-open}}). So there are $1+1=2$ routes: first east and then north, or the other way.
+
+{{fig:c-open}}`
     },
     "ex-13": {
       kind: "example", slug: "2013-amc-8-21",
@@ -365,7 +367,9 @@ The way has three parts, as in {{ref:fig:park}}. From her house to the corner of
     "a-94": {
       kind: "practice", slug: "1994-ajhsme-24", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`How many green squares can the left column have, and what follows for the right column?`],
-      solution: String.raw`If a square is green, the squares above it and to its right are green, too. So in each column the green squares stand at the top, and the right column has at least as many as the left one. The numbers in the two columns are $0,0$ or $0,1$ or $0,2$ or $1,1$ or $1,2$ or $2,2$. So there are $6$ ways, choice (B). The border between red and green is a shortest path from one corner of the square to the opposite one. That is why $\binom42=6$ appears.`
+      solution: String.raw`If a square is green, the squares above it and to its right are green, too ({{ref:fig:a-94}}). So in each column the green squares stand at the top, and the right column has at least as many as the left one. The numbers in the two columns are $0,0$ or $0,1$ or $0,2$ or $1,1$ or $1,2$ or $2,2$. So there are $6$ ways, choice (B). The border between red and green is a shortest path from one corner of the square to the opposite one. That is why $\binom42=6$ appears.
+
+{{fig:a-94}}`
     },
     "a-11": {
       kind: "practice", slug: "2011-lehigh-math-contest-26", answer: "198", prompt: "Enter a number.",
@@ -420,7 +424,9 @@ In {{ref:fig:circles}} the third circle has four arcs and makes four new regions
     "b-col": {
       kind: "practice", answer: "70", prompt: "Enter a number.",
       problem: String.raw`A strip with $5$ squares is covered with tiles. There are red tiles and blue tiles with one square and green tiles with two squares. In how many ways can this be done?`,
-      solution: String.raw`The last tile is red, blue or green: $a_n=2a_{n-1}+a_{n-2}$. With $a_1=2$ and $a_2=5$ (four ways with two small tiles and one green tile) we get $a_3=12$, $a_4=29$ and $a_5=70$.`
+      solution: String.raw`The last tile is red, blue or green: $a_n=2a_{n-1}+a_{n-2}$ ({{ref:fig:b-col}}). With $a_1=2$ and $a_2=5$ (four ways with two small tiles and one green tile) we get $a_3=12$, $a_4=29$ and $a_5=70$.
+
+{{fig:b-col}}`
     },
     "b-zero": {
       kind: "practice", answer: "34", prompt: "Enter a number.",
@@ -514,7 +520,9 @@ In the circle, the digit at a place that is a multiple of $5$ is $2$. So the $20
     },
     "d-19b": {
       kind: "practice", slug: "2019-bmmt-individual-18", answer: "625", prompt: "Enter a number.",
-      solution: String.raw`Sally moves right exactly four times. In each of the columns $x=0,1,2,3$ she chooses the height at which she leaves it: $5$ ways. Within a column there is only one way to go to this height without visiting a point twice. In the last column she must go to $(4,4)$. So $5^4=625$ ways.`
+      solution: String.raw`Sally moves right exactly four times ({{ref:fig:d-19b}}). In each of the columns $x=0,1,2,3$ she chooses the height at which she leaves it: $5$ ways. Within a column there is only one way to go to this height without visiting a point twice. In the last column she must go to $(4,4)$. So $5^4=625$ ways.
+
+{{fig:d-19b}}`
     },
     "d-11": {
       kind: "practice", slug: "2011-utah-state-math-contest-junior-1", answer: "D", prompt: "Enter the letter of your choice.",
@@ -538,9 +546,11 @@ In the circle, the digit at a place that is a multiple of $5$ is $2$. So the $20
     },
     "d-22u": {
       kind: "practice", slug: "2022-umd-hsmc-part-i-16", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The inner points are the center, four points next to it (we call them middles), and four corners of the inner square. From a middle, one jump leads to a side, one to the center and two to corners. From a corner, two jumps lead to a side and two to middles.
+      solution: String.raw`The inner points are the center, four points next to it (we call them middles), and four corners of the inner square ({{ref:fig:d-22u}}). From a middle, one jump leads to a side, one to the center and two to corners. From a corner, two jumps lead to a side and two to middles.
 
-After one jump there are $4$ walks, all at middles. After two jumps: $4$ reach a side, $4$ are at the center and $8$ at corners. After three jumps: $16$ from the corners reach a side, and $4\cdot4+8\cdot2=32$ are at middles. After four jumps $32$ more reach a side. Together $4+16+32=52$, choice (E).`
+After one jump there are $4$ walks, all at middles. After two jumps: $4$ reach a side, $4$ are at the center and $8$ at corners. After three jumps: $16$ from the corners reach a side, and $4\cdot4+8\cdot2=32$ are at middles. After four jumps $32$ more reach a side. Together $4+16+32=52$, choice (E).
+
+{{fig:d-22u}}`
     },
     "ex-16": {
       kind: "example", slug: "2016-cayley-contest-25",
@@ -677,11 +687,13 @@ That is right: for $3$ mm we take three gold coins or one silver coin. Then $a_4
       kind: "example",
       title: "A new rule",
       problem: String.raw`A token starts at $(0,0)$. In one move it goes $1$ to the right, or $1$ up, or $2$ up. In how many ways can it reach $(2,3)$?`,
-      solution: String.raw`The last move came from the left, from one below or from two below. So
+      solution: String.raw`The last move came from the left, from one below or from two below ({{ref:fig:ex-new}}). So
 $$f(x,y)=f(x-1,y)+f(x,y-1)+f(x,y-2),$$
 where $f(0,0)=1$ and all numbers outside are $0$. For $x=0$ we get $1,1,2,3$ from bottom to top. For $x=1$ we get $1$, then $1+1=2$, then $2+2+1=5$ and $3+5+2=10$. For $x=2$ we get $1$, then $2+1=3$, then $5+3+1=9$ and $10+9+3=22$. So there are $22$ ways.
 
-A check: the moves up are $1,1,1$ or $1,2$ or $2,1$. We mix them with two moves to the right: $\binom52+2\cdot\binom42=10+12=22$.`
+A check: the moves up are $1,1,1$ or $1,2$ or $2,1$. We mix them with two moves to the right: $\binom52+2\cdot\binom42=10+12=22$.
+
+{{fig:ex-new}}`
     },
     "c-empty": {
       kind: "checkpoint",
@@ -696,7 +708,9 @@ A check: the moves up are $1,1,1$ or $1,2$ or $2,1$. We mix them with two moves 
     },
     "g-14": {
       kind: "practice", slug: "2014-amc-8-11", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All paths: $\binom52=10$. Through the dangerous intersection: $2\cdot\binom31=6$. So $4$, choice (A).`
+      solution: String.raw`All paths: $\binom52=10$ ({{ref:fig:g-14}}). Through the dangerous intersection: $2\cdot\binom31=6$. So $4$, choice (A).
+
+{{fig:g-14}}`
     },
     "g-21": {
       kind: "practice", slug: "2021-smt-general-2", answer: "34", prompt: "Enter a number.",
