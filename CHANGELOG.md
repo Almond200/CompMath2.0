@@ -1,5 +1,12 @@
 # Changelog
 
+**The page no longer drifts up behind the search box (Claude, 2026-12-25; owner's report).**
+
+- *The cause:* the page tells the browser that a strip at its top is hidden by the top bar. The search box is in that strip, so the browser scrolled the page up to bring the box out, when it got the focus and again at every key typed. The bar moves with the page, so it never got there. Earlier fixes (2026-10-12, 2026-11-08 and 2026-12-24) each held the page still for one way into the box and missed the typing.
+- *The fix:* while something in the top bar has the focus, no strip counts as hidden (`css/styles.css`). The code that held the page still is gone, since nothing moves it now.
+- `tools/check-search-still.cjs` tries clicks, taps, Tab and "/", then typing, deleting, clearing and closing, from the top and from far down seven kinds of page, wide and phone, in Chrome's engine and Safari's.
+- *Two checks caught up with the app:* `check-focus-archives` and `check-search-address`.
+
 **Symbols beside textbook problems: one icon for very hard, a shorter line above long sets, Volume III marked (Claude, 2026-12-24; owner's request).**
 
 - *Very hard* is one icon now: a star with a second one to its top right.

@@ -2091,8 +2091,6 @@
     if (location.hash !== href) {
       if (getRoute().searchQuery != null && !fresh) history.replaceState({ typed: !!history.state?.typed }, "", href);
       else {
-        // Typing begun during the browser's glide to the box: the page's own place is the one to keep.
-        if (searchHold && performance.now() < searchHold.until) window.scrollTo({ top: searchHold.y, behavior: "instant" });
         saveScrollPlace();
         if (onPracticeSet()) pausePractice();
         history.pushState({ typed: true }, "", href);
@@ -5855,11 +5853,10 @@
     if (history.state?.typed) history.back();
     else { history.replaceState(null, "", location.pathname + location.search); renderCurrentPage(false); keepSearchFocus = false; }
   }
-  // Focusing the search box must not move the page (owner, 2026-11-08). The box sits in the
-  // sticky top bar, and Chrome, scrolling a newly focused box "into view", measures from the
-  // bar's place in the page, so the page used to glide part of the way up on every click into
-  // the box. A mouse click now focuses it without scrolling (the caret goes to the end, where
-  // a query is edited); focus reached any other way (Tab, a tap) puts the page back at once.
+  // The search box must not move the page (owner, 2026-11-08). What moved it, on focus and again on
+  // every key typed, was the page's scroll-padding: the box sits in the strip it calls obscured, so the
+  // browser scrolled to bring it out. css/styles.css lifts the padding while the top bar has the focus.
+  // A click or a tap also puts the caret at the end, where a query is edited.
   $search.addEventListener("mousedown", e => {
     if (e.button !== 0 || document.activeElement === $search || e.sourceCapabilities?.firesTouchEvents) return;
     e.preventDefault();
@@ -5867,11 +5864,7 @@
     const n = $search.value.length;
     try { $search.setSelectionRange(n, n); } catch (err) {}
   });
-  // The page's place before the box had focus: the glide starts before the focus event fires.
-  let searchRestY = window.scrollY, searchHold = null;
-  window.addEventListener("scroll", () => { if (document.activeElement !== $search) searchRestY = window.scrollY; }, { passive: true });
-  // A tap: focus on the finger's release, without the browser's scroll (allowed there, as the
-  // tap is still the user's gesture).
+  // A tap: focus on the finger's release (allowed there, as the tap is still the user's gesture).
   $search.addEventListener("touchend", e => {
     if (document.activeElement === $search || e.touches.length) return;
     e.preventDefault();
@@ -5879,21 +5872,6 @@
     const n = $search.value.length;
     try { $search.setSelectionRange(n, n); } catch (err) {}
   }, { passive: false });
-  // Any other way in (Tab), and each key typed before the results show, starts the same glide: hold
-  // the page where it was for as long as the glide lasts.
-  function holdPage(y) {
-    const held = searchHold = { y, until: performance.now() + 450 };
-    const hold = () => {
-      if (searchHold !== held || document.activeElement !== $search || state.query.trim()) return;
-      if (Math.abs(window.scrollY - y) > 1) window.scrollTo({ top: y, behavior: "instant" });
-      if (performance.now() < held.until) requestAnimationFrame(hold);
-    };
-    hold();
-  }
-  $search.addEventListener("focus", () => holdPage(searchRestY));
-  $search.addEventListener("beforeinput", () => {
-    if (!state.query.trim()) holdPage(searchHold && performance.now() < searchHold.until ? searchHold.y : window.scrollY);
-  });
   $search.addEventListener("focus", loadLessonIndex, { once: true });
   $search.addEventListener("input", () => {
     clearTimeout(searchTimer);
@@ -6454,7 +6432,7 @@
       const r = $search.getBoundingClientRect();
       // The bar is at the top of the page, so going to the very top shows it; scrolling to just
       // short of the top let the cards above, still being typeset, push the page back down.
-      if (r.top < 0 || r.bottom > innerHeight) { window.scrollTo({ top: 0, behavior: "instant" }); searchRestY = 0; }
+      if (r.top < 0 || r.bottom > innerHeight) { window.scrollTo({ top: 0, behavior: "instant" }); }
       $search.focus({ preventScroll: true });
       $search.select();
     } else if (e.key === "Escape" && document.activeElement === $search) {
