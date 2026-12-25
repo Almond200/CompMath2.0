@@ -2075,8 +2075,6 @@ select.tool-in { cursor: pointer; }
    in the paper. Numbers we have not tagged render as inert cells rather than being omitted,
    so the strip shows coverage honestly instead of implying a short paper. */
 .contest-nav {
-  margin: 20px auto 0;   /* centred like the AoPS box it mirrors */
-  max-width: 560px;
   border: 1px solid var(--border);
   border-radius: 10px;
   overflow: hidden;
@@ -3051,7 +3049,7 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
 .contest-nav { margin: var(--sp-5) 0 0; border-radius: 12px; background: var(--bg-card);
   /* As wide as the boxes above it: the 25 problem numbers of a paper sit on one line on a laptop, and
      wrap where there is no room. */
-  width: 100%; box-sizing: border-box; }
+  width: 100%; max-width: none; box-sizing: border-box; }
 .contest-nav .cn-head { justify-content: center; padding: 10px 14px; background: none; }
 .contest-nav .cn-nums { gap: 6px; }
 

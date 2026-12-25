@@ -134,6 +134,14 @@ for(const theme of ['light','dark']){
     const page=await open(browser,{theme});
     await page.goto(base+'/#/problem/2018-amc-10a-1');const here=page.locator('.contest-nav .cn-here').first();await here.waitFor();
     eq(await style(here,'backgroundColor'),await varColor(page,'--c-practice'),`the current contest problem is filled purple (${theme})`);
+    // The box is as wide as the one above it. A paper's 25 numbers fit one line on a laptop and wrap on a phone.
+    for(const [width,oneLine] of [[1440,true],[375,false]]){
+      await page.setViewportSize({width,height:900});await page.waitForTimeout(200);
+      const m=await page.evaluate(()=>{const box=s=>document.querySelector(s).getBoundingClientRect(),n=[...document.querySelectorAll('.contest-nav .cn-nums > *')];
+        return {nav:box('.contest-nav').width,above:box('.prob-chain').width,count:n.length,lines:new Set(n.map(e=>Math.round(e.getBoundingClientRect().top))).size,out:document.documentElement.scrollWidth-innerWidth};});
+      assert(Math.abs(m.nav-m.above)<2,`the contest box is as wide as the box above it at ${width}: ${JSON.stringify(m)}`);
+      assert(m.count===25&&(m.lines===1)===oneLine&&m.out<=0,`the contest numbers at ${width}: ${JSON.stringify(m)}`);
+    }
     assert.deepEqual(page.errors,[]);await page.close();
   }
   // 8. Reset textbook: a blue text button between the counts and Continue; the app's confirm
