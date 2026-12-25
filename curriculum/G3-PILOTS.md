@@ -1,5 +1,7 @@
 # Geometry III · lesson plans and acceptance problems
 
+> **A finished plan, kept as a record (2026-12-25).** Approved on 2026-12-17; Geometry III is written and live since 2026-12-23.
+
 [Architecture and prerequisites](G3-ARCHITECTURE.md) · [G2 boundary](G3-AUDIT.md) · [Stress tests](G3-STRESS-TESTS.md) · [G3.1 packet](packets/G3.1.md)
 
 **Status.** Proposed teaching sequences and author checks for CR-11. Only G3.1 has pages on this branch. The tasks below have visible solution targets for reviewers. None has been placed in a student set or tried with learners. Keep fresh variants in reserve for actual assessment.

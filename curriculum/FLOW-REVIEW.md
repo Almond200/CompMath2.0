@@ -1,5 +1,7 @@
 # Flow review: Volume I to II to III in each series
 
+> **Finished, kept as a record (2026-12-25).** The review of 2026-12-16 and 2026-12-17. "The preview" is the page the books had before their release on 2026-12-23.
+
 Claude, 2026-12-16, at the owner's request ("an independent review of how the curriculum flows from I to II to III in each of the 4 series ... audit and edit"). Change-log entry: [CR-14](REVIEW-NOTES.md). This review is independent of [PROGRESSION.md](PROGRESSION.md): it was done from the books themselves, not from that audit.
 
 ## How it was checked

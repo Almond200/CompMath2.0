@@ -30,8 +30,8 @@
 
 ### Long term, when the owner asks
 
-2. **Brief solutions for the rest of the archive.** AMC 8, AMC 10 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
-3. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 839 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+2. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
+3. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
 4. **Use the app as a student would.** Follow real study paths between Learn, the cards and Practice, on a computer and a phone, and mend what gets in the way.
 5. **Small study features,** such as a study history or sharing lists.
 6. **New papers.** The 2026 PUMaC and SMT once they are posted (`tools/add-problems.py`), and the ten 2026 Math Prize for Girls filings to check again when the official solutions appear.

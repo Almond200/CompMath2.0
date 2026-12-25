@@ -10,9 +10,11 @@
 
 **Expected mastery.** Solve simultaneous congruences, calculate orders and modular powers, use valuations and arithmetic functions, and analyze integer equations by structural constraints.
 
-**Instructional approach.** This is proposed coverage, not a reconstruction of the unprovided Think Academy Year 1 or later number-theory lessons. The totient and coprime-counting material in Year 2 Lesson 18 is explicitly shared with C2.
+**Instructional approach.** This is our own coverage, not a reconstruction of the unprovided Think Academy Year 1 or later number-theory lessons. The totient and coprime-counting material in Year 2 Lesson 18 is explicitly shared with C2.
 
 ## Chapter contents
+
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23 ([tracker](../../TRACKER.md)).
 
 | **Chapter**     | **Focus**                                                      | **Basis** |
 |-----------------|----------------------------------------------------------------|-----------|

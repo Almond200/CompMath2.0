@@ -18,7 +18,6 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
 | Claude | The figure pass, second round: the items the first round left without a figure, G2.2 to G2.6 first, then the rest of PLAN.md, "What is left", 1 | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress; CHANGELOG lists the finished chapters. |
-| Claude | The documentation brought up to date: every Markdown file checked against the app | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress. |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
@@ -26,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The documentation brought up to date: the Markdown files checked against the app, and the false "216 of 793 cards" removed at its source | [#787](https://github.com/Almond200/CompMath2.0/pull/787) and [#788](https://github.com/Almond200/CompMath2.0/pull/788) | 2026-12-25 |
 | Claude | The contest finder reads a year that is still being typed | [#786](https://github.com/Almond200/CompMath2.0/pull/786) | 2026-12-25 |
 | Claude | The card search index rebuilt, 60 new benchmark searches, and GitHub's checks on `main` | [#780](https://github.com/Almond200/CompMath2.0/pull/780), [#781](https://github.com/Almond200/CompMath2.0/pull/781) and the one after | 2026-12-25 |
 | Claude | The interface audit's remaining fixes, then browser checks for Flashcards, Quiz, the math tools, printing and Firefox | [#765](https://github.com/Almond200/CompMath2.0/pull/765) and the one after | 2026-12-25 |

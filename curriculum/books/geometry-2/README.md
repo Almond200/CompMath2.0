@@ -10,9 +10,11 @@
 
 **Expected mastery.** Construct concyclicity proofs, apply power of a point and Ptolemy, use coordinates and tangency conditions, and solve multi-stage metric problems through sine/cosine laws and cevian tools.
 
-**Instructional approach.** Year 2 Lessons 11–16 are retained as full chapters. Sine/cosine laws and subsequent chapters are proposed additions; the uploaded course outline lists two later sine/cosine-law lessons, but those lessons themselves were not supplied.
+**Instructional approach.** Year 2 Lessons 11–16 are retained as full chapters. Sine/cosine laws and subsequent chapters are additions of our own; the uploaded course outline lists two later sine/cosine-law lessons, but those lessons themselves were not supplied.
 
 ## Chapter contents
+
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23 ([tracker](../../TRACKER.md)).
 
 | **Chapter**     | **Focus**                                               | **Basis**  |
 |-----------------|---------------------------------------------------------|------------|

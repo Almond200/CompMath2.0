@@ -1,5 +1,7 @@
 # Geometry III · architecture for owner review
 
+> **A finished plan, kept as a record (2026-12-25).** The owner approved it on 2026-12-17, and all twelve chapters are written and live in the app since 2026-12-23. The text below is as it was proposed; "paused", "proposed" and "for review" are of its time.
+
 **CR-11 · Drafting is paused for review.** The earlier G3.2 draft is held separately. Only G3.1 has teaching pages on this branch. The remaining chapters are specifications.
 
 [Topic map and chapter audit](G3-AUDIT.md) · [Twelve specifications](books/geometry-3/README.md) · [Stress tests and revisions](G3-STRESS-TESTS.md) · [Authoring standard](AUTHORING-STANDARD.md#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14)

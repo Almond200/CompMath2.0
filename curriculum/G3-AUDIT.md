@@ -1,5 +1,7 @@
 # Geometry III · prerequisite boundary and audit
 
+> **A finished plan, kept as a record (2026-12-25).** Approved on 2026-12-17; Geometry III is written and live since 2026-12-23. The text below is of 14 December 2026.
+
 **For review · 14 December 2026.** [Proposed architecture and dependencies](G3-ARCHITECTURE.md) · [Review standard](AUTHORING-STANDARD.md#121-from-geometry-ii-to-geometry-iii-owner-2026-12-14)
 
 **Finding.** G3.1 is a strong transition after focused revision. The existing G3.2 manuscript has a real mathematical core but spends too long rediscovering G2. The sharpest risks in the original numbering were G3.6, G3.9 and G3.4. Their original outlines devote central sections to methods already derived in G2. Move their strongest new mathematics to the center of the course. The [current revision and crosswalk](G3-ARCHITECTURE.md) expand that original ten-chapter design to twelve. Further drafting awaits review.

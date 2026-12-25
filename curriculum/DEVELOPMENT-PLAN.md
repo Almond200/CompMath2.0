@@ -2,6 +2,8 @@
 
 # Development plan
 
+> **Done (2026-12-23): all twelve books are written, approved and live in the app.** Kept as a record of how they were made. The one step never done is a trial with learners (Phase 5, step 1), and nobody has asked for it. What is left in the app as a whole is in [PLAN.md](../PLAN.md).
+
 This plan turns the roadmap's five stages (spec/roadmap.md, "Execution sequence and release gates") into phases with exits. TRACKER.md records each chapter's stage. Numbers of lessons or nominal topic coverage are never a release gate. The test is whether a learner can follow the reasoning, choose a method in an unfamiliar problem and verify the result independently (spec/roadmap.md).
 
 ## Phase 0: Adopt the specification (roadmap Stage 1). Done 2026-11-27
@@ -83,7 +85,7 @@ Each chapter goes to the volume's open PR as it is finished; nothing reaches the
 
 Combinatorics & Probability II and Number Theory II were planned the same way: batches of three to five chapters in reading order, each with a plan in `batches/`, and a final batch by §15.2.
 
-**After Volume II (status 2026-12-22).** Volume III is written in preview and waits for the owner's review: Geometry III ([Batch 24](batches/B24-geometry-iii-constructions.md)), Algebra III (Claude's rewrite; [findings](reviews/A3-review.md)), Number Theory III ([Batch 26](batches/B26-number-theory-iii.md)) and Combinatorics & Probability III ([Batch 27](batches/B27-combinatorics-iii.md)), each finished with a read-through of the whole book and reviewed together ([log](reviews/Volume-III-review.md)). Volume I comes next, in the order G1, A1, N1, C1, each its own task and two at a time, once the owner starts it (owner, 2026-12-20); it is not started.
+**After Volume II (status 2026-12-22).** Volume III is written (approved and live on 2026-12-23): Geometry III ([Batch 24](batches/B24-geometry-iii-constructions.md)), Algebra III (Claude's rewrite; [findings](reviews/A3-review.md)), Number Theory III ([Batch 26](batches/B26-number-theory-iii.md)) and Combinatorics & Probability III ([Batch 27](batches/B27-combinatorics-iii.md)), each finished with a read-through of the whole book and reviewed together ([log](reviews/Volume-III-review.md)). Volume I comes next, in the order G1, A1, N1, C1, each its own task and two at a time, once the owner starts it (owner, 2026-12-20); it is not started.
 
 ## Phase 5: Test and migrate (roadmap Stage 5)
 
@@ -98,4 +100,4 @@ Combinatorics & Probability II and Number Theory II were planned the same way: b
 
 - Every finished step updates README.md "Current state" and the relevant TRACKER.md rows, then commits and pushes; the repository's PLAN.md "Current state" and CHANGELOG.md get the same step (CLAUDE.md, item 2).
 - REVIEW-NOTES.md §4 records changes to the specification and the owner's approvals; a batch's work is recorded in its plan in `batches/` and the chapters' packets.
-- The work reaches `main` through pull requests, and each agent merges its own right after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)) and is live as soon as it is merged.
+- The work reaches `main` through pull requests, and each agent merges its own right after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)) and a merged change is live at once.

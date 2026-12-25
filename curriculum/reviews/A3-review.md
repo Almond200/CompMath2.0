@@ -31,4 +31,4 @@ Hints that handed over the method were rewritten as questions or pointers (AUTHO
 
 ## Checks
 
-`check-chapters.cjs`, `check-matter.cjs` and the display-width check report no errors, and `check-preview.cjs` passes on all ten chapters and the front and back matter at both widths and in both themes.
+`check-chapters.cjs`, `check-matter.cjs` and the display-width check report no errors, and `check-preview.cjs` (now `check-pages.cjs`) passes on all ten chapters and the front and back matter at both widths and in both themes.

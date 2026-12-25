@@ -12,9 +12,11 @@
 
 **Instructional approach.** Use explicit examples and small counterexamples. Require students to explain why a divisibility claim follows, not merely verify it for examples.
 
-**Progression into Volume II.** See the [curriculum audit](../../TIER-I.md) and [exit assessments](../../TIER-I-ASSESSMENTS.md). Each chapter ends with an independent check for later mixed practice. All checks and lessons here are proposed.
+**Progression into Volume II.** See the [curriculum audit](../../TIER-I.md) and [exit assessments](../../TIER-I-ASSESSMENTS.md). Each chapter ends with an independent check for later mixed practice. The lessons are written, and they are live in the app.
 
 ## Chapter contents
+
+Basis says where the chapter's plan came from: *Year 2* names the supplied lesson it follows, and *Proposed* means that no supplied lesson covers it. It says nothing about progress. Every chapter is written and live in the app since 2026-12-23 ([tracker](../../TRACKER.md)).
 
 | **Chapter**   | **Focus**                                           | **Basis** |
 |---------------|-----------------------------------------------------|-----------|

@@ -287,7 +287,7 @@ Where it lives: `js/data/curriculum/<book>/matter.js` (front pages, self-check, 
 3. **Volume pass** (§15.4).
 4. **Technical and visual review** (§15.5).
 5. **Supporting material** (§15.1). Its form is settled by this section, so it needs no separate approval unless the volume departs from it.
-6. **A review note for the owner** at the end of the batch plan: where to look first, what was done, and the decisions asked for. The owner's approval moves every chapter of the volume to S5 together. The merge into `main` does not wait for it: each agent merges its own pull request after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)). Release into the live Learn (S7) is a separate decision.
+6. **A review note for the owner** at the end of the batch plan: where to look first, what was done, and the decisions asked for. The owner's approval moves every chapter of the volume to S5 together. The merge into `main` does not wait for it: each agent merges its own pull request after each chapter ([rule](../WHO-DOES-WHAT.md#standing-arrangements)). Release into Learn (S7) was a separate decision; the owner made it for all twelve books on 2026-12-23, so a change to a chapter is live as soon as it is merged.
 
 Defects found in one stage are fixed where they are found and recorded in the batch plan's status table; a stage is not reopened for its own sake.
 
