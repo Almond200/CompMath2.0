@@ -338,7 +338,7 @@ window.AppPracticePage = function (app) {
       }
       submit.textContent=mode==='paper'?(paper?.minutes?'Start mock':'Start paper'):'Generate mock';submit.disabled=busy||(mode==='paper'?!paper:pool.length<f.count);
       if(!busy&&clearStatus){
-        status.textContent=mode==='generated'?`${pool.length.toLocaleString()} eligible questions in the selected contests.${pool.length<f.count?` Choose more contests to reach ${f.count} questions.`:''}`:'';
+        status.textContent=mode==='generated'?`${pool.length.toLocaleString("en-US")} eligible questions in the selected contests.${pool.length<f.count?` Choose more contests to reach ${f.count} questions.`:''}`:'';
         if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t-(Number(adv.difficulty)||0))<=350)))status.textContent+=' The selected sources do not cover the full target difficulty; the closest available questions will be used.';
       }
     }
@@ -1322,7 +1322,7 @@ window.AppPracticePage = function (app) {
       suggestions.innerHTML = choices.map((node,i) => {
         const size = problemDifficulty.filter(selectedPool(node.id), DIFFS[difficulty.valueAsNumber]).length;
         const context = node.path.slice(0, -1).join(' › ');
-        return `<button type="button" class="set-find-opt practice-topic-option${i === 0 ? ' is-cur' : ''}" role="option" id="practice-topic-${i}" data-topic-id="${node.id}" aria-selected="${i === 0}"><span class="practice-topic-name">${mathHtml(node.name)}</span><span class="practice-topic-context">${escapeAttr(context)}${context ? ' · ' : ''}${size} problem${size === 1 ? '' : 's'}</span></button>`;
+        return `<button type="button" class="set-find-opt practice-topic-option${i === 0 ? ' is-cur' : ''}" role="option" id="practice-topic-${i}" data-topic-id="${node.id}" aria-selected="${i === 0}"><span class="practice-topic-name">${mathHtml(node.name)}</span><span class="practice-topic-context">${escapeAttr(context)}${context ? ' · ' : ''}${size.toLocaleString('en-US')} problem${size === 1 ? '' : 's'}</span></button>`;
       }).join('');
       suggestions.querySelectorAll('button').forEach((b,i) => {
         b.addEventListener('click', () => { selectedTopicId = choices[i].id; topic.value = choices[i].label; topic.focus({preventScroll:true}); update(); closeTopics(); });

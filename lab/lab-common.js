@@ -13,6 +13,8 @@ window.LabData = (function () {
     document.documentElement.setAttribute("data-theme", t);
     return t;
   }
+  // The app's theme changed in another tab: this page follows.
+  window.addEventListener("storage", function (e) { if (e.key === "theme") applyTheme(); });
 
   var SECTION_COLOR = {
     "geometry":       "#5b8cff",

@@ -2921,7 +2921,7 @@
       if (few) out.rows.contests = row("Contests", fams.map((x, i) =>
         `<span${famExtra(i >= CONTEST_PREVIEW, "profile-contests")}>${i ? ' <span class="pf-dot">&middot;</span> ' : ''}${famDot(x.fam)}${escapeAttr(x.fam)} <span class="pf-sub">${x.ps.map(p => "#" + p.num).join(", ")}</span></span>`).join("") + moreContests);
       else out.rows.contests = row("Contests", `<table class="pf-table"><thead><tr><th scope="col" aria-label="Contest"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of the contest", "Share")}</th><th scope="col">${duo("Typical question", "Typical #")}</th></tr></thead><tbody>${fams.map((x, i) =>
-        `<tr${famExtra(i >= CONTEST_PREVIEW, "profile-contests")}><th scope="row">${famDot(x.fam)}${escapeAttr(x.fam)}</th><td class="pf-meter-cell"><span class="pf-meter">${sized(x) ? `<i style="width:${Math.max(2, x.share / shareMax * 100).toFixed(1)}%;background:${famColor(x.fam)}"></i>` : ""}</span></td><td>${x.ps.length}</td><td>${sized(x) ? pfPct(x.share) : `${x.ps.length} of ${all.fam[x.fam]}`}</td><td>#${x.at}</td></tr>`).join("")}</tbody></table>${moreContests}`, true);
+        `<tr${famExtra(i >= CONTEST_PREVIEW, "profile-contests")}><th scope="row">${famDot(x.fam)}${escapeAttr(x.fam)}</th><td class="pf-meter-cell"><span class="pf-meter">${sized(x) ? `<i style="width:${Math.max(2, x.share / shareMax * 100).toFixed(1)}%;background:${famColor(x.fam)}"></i>` : ""}</span></td><td>${x.ps.length.toLocaleString("en-US")}</td><td>${sized(x) ? pfPct(x.share) : `${x.ps.length} of ${all.fam[x.fam]}`}</td><td>#${x.at}</td></tr>`).join("")}</tbody></table>${moreContests}`, true);
 
       // Difficulty: the ratings in words, then their spread, stacked by contest in the colours
       // of the rows above. A handful of ratings is listed, not charted.
@@ -2944,9 +2944,9 @@
         const eraMax = Math.max(...per.map(x => x.share));
         const span = e => `${String(e).slice(2)}&ndash;${String(e + PF_ERA - 1).slice(2)}`, last = eras[eras.length - 1];
         const recent = probs.filter(p => p.year >= last).length;
-        out.rows.time = row("Over time", `<p class="pf-words">${per.some(x => !x.n) ? "Up to" : `Between ${pfPct(Math.min(...per.map(x => x.share)))} and`} ${pfPct(eraMax)} of ${per.some(x => !x.n) ? "a" : "each"} five-year period's problems. ${recent} of the ${N} are from ${last} on.</p>
+        out.rows.time = row("Over time", `<p class="pf-words">${per.some(x => !x.n) ? "Up to" : `Between ${pfPct(Math.min(...per.map(x => x.share)))} and`} ${pfPct(eraMax)} of ${per.some(x => !x.n) ? "a" : "each"} five-year period's problems. ${recent.toLocaleString("en-US")} of the ${N.toLocaleString("en-US")} are from ${last} on.</p>
           <div class="pf-eras" role="img" aria-label="Share of each five-year period's problems: ${per.map(x => `${x.e} to ${x.e + PF_ERA - 1}, ${pfPct(x.share)}`).join("; ")}">${per.map(x =>
-          `<span class="pf-era" data-tip="${x.e}–${x.e + PF_ERA - 1}: ${x.n} problem${x.n === 1 ? "" : "s"}, ${pfPct(x.share)} of the period's"><span class="pf-era-bar"><i style="height:${x.n ? Math.max(4, x.share / eraMax * 100).toFixed(1) : 0}%"></i></span><span class="pf-era-l">${span(x.e)}</span></span>`).join("")}</div>`, true);
+          `<span class="pf-era" data-tip="${x.e}–${x.e + PF_ERA - 1}: ${x.n.toLocaleString("en-US")} problem${x.n === 1 ? "" : "s"}, ${pfPct(x.share)} of the period's"><span class="pf-era-bar"><i style="height:${x.n ? Math.max(4, x.share / eraMax * 100).toFixed(1) : 0}%"></i></span><span class="pf-era-l">${span(x.e)}</span></span>`).join("")}</div>`, true);
       }
     return out;
   }
@@ -2989,7 +2989,7 @@
     // A formula is never said to solve a problem, only to be its central idea.
     const withMain = probs.filter(p => p.mainCards.length);
     const mainTxt = withMain.length
-      ? ` ${k === "formula" ? "A main idea" : k === "method" ? "A primary move" : "A main shape"} in ${withMain.filter(p => p.mainCards.includes(f.id) || p.mainCards.includes(TWIN_OF[f.id])).length} of the ${withMain.length} problem${withMain.length === 1 ? "" : "s"} with main ideas recorded.`
+      ? ` ${k === "formula" ? "A main idea" : k === "method" ? "A primary move" : "A main shape"} in ${withMain.filter(p => p.mainCards.includes(f.id) || p.mainCards.includes(TWIN_OF[f.id])).length.toLocaleString("en-US")} of the ${withMain.length.toLocaleString("en-US")} problem${withMain.length === 1 ? "" : "s"} with main ideas recorded.`
       : "";
     if (authored || mainTxt) rows.push(row("Role", `${authored ? linkifyCards(authored) : ""}${mainTxt}`));
     // A pattern's methods are listed under "Methods and Formulas to Try", so its profile does not
@@ -3036,7 +3036,7 @@
     const link = id => `<a class="card-link" href="#/f/${id}" data-card="${id}">${BY_ID[id].formula.name}</a>`, kind = id => { const k = kindOf(BY_ID[id].formula); return k.charAt(0).toUpperCase() + k.slice(1); };
     if (top.length && few) rows.push(row("Cards", dots(top.map(id => `${link(id)} <span class="pf-sub">${cited[id]}</span>`))));
     else if (top.length) rows.push(row("Cards", `<table class="pf-table pf-topics tp-cards"><thead><tr><th scope="col" aria-label="Card"></th><th class="pf-meter-cell"></th><th scope="col">Problems</th><th scope="col">${duo("Of its problems", "Share")}</th></tr></thead><tbody>${top.map(id =>
-      `<tr><th scope="row">${link(id)}<span class="pf-sub">${kind(id)}</span></th><td class="pf-meter-cell"><span class="pf-meter"><i style="width:${Math.max(2, cited[id] / cited[top[0]] * 100).toFixed(1)}%"></i></span></td><td>${cited[id]}</td><td>${pfPct(cited[id] / N)}</td></tr>`).join("")}</tbody></table>`, true));
+      `<tr><th scope="row">${link(id)}<span class="pf-sub">${kind(id)}</span></th><td class="pf-meter-cell"><span class="pf-meter"><i style="width:${Math.max(2, cited[id] / cited[top[0]] * 100).toFixed(1)}%"></i></span></td><td>${cited[id].toLocaleString("en-US")}</td><td>${pfPct(cited[id] / N)}</td></tr>`).join("")}</tbody></table>`, true));
     return `<section class="tp">${stats}<div class="pp-head"><h3 class="pp-h">Topic profile</h3><button type="button" class="hp-btn hp-btn-soft tp-toggle" data-tp-toggle aria-expanded="${topicProfileOpen}" aria-controls="tp-body">${topicProfileOpen ? "Hide" : "Show"}</button></div>
       <p class="sec-note">What the tagged contest problems say about this topic. (Statistically generated)</p>
       <div class="contest-profile tp-body" id="tp-body"${topicProfileOpen ? "" : " hidden"}><div class="profile-rows">${rows.join("")}</div></div></section>`;
@@ -3431,7 +3431,7 @@
       const count = topicProblems(topic.id).length;
       content = `<div class="cp-head">${topicHtml(topic)}</div>
         ${path ? `<div class="cp-crumb">${path}</div>` : ""}
-        ${problemsReady ? `<div class="cp-desc">${count.toLocaleString()} tagged contest problem${count === 1 ? "" : "s"}</div>` : ""}`;
+        ${problemsReady ? `<div class="cp-desc">${count.toLocaleString("en-US")} tagged contest problem${count === 1 ? "" : "s"}</div>` : ""}`;
     } else {
       const f = e.formula;
       const kind = f.type === "method" ? `<span class="badge badge-method">METHOD</span>`
@@ -3676,7 +3676,7 @@
           ${row("Subject", escapeAttr(entry.section.title))}
           ${tl ? row("Tier", tl[0]) : ""}
           ${il ? row("Importance", il[0]) : ""}
-          ${row("Write-up", `${words.toLocaleString()} words, ${sections} section${sections === 1 ? "" : "s"}`)}
+          ${row("Write-up", `${words.toLocaleString("en-US")} words, ${sections} section${sections === 1 ? "" : "s"}`)}
           ${row("Figures", figures)}
           ${row("Examples", examples)}
           ${row("Links out / in", `${linksOut} / ${linksIn}`)}
@@ -4512,7 +4512,7 @@
       const all = years.reduce((n, y) => n + DB_TREE[f][y].length, 0);
       const done = famWritten(f);
       const latest = years[years.length - 1];
-      return `<a class="pg-row" href="#/problems/${famSlug(f)}/${latest}"><span class="pg-fam">${f}</span><span class="pg-n">${all.toLocaleString()} problems, ${years[0]}&ndash;${latest}</span><span class="pg-done">${done.toLocaleString()} written up</span></a>`;
+      return `<a class="pg-row" href="#/problems/${famSlug(f)}/${latest}"><span class="pg-fam">${f}</span><span class="pg-n">${all.toLocaleString("en-US")} problems, ${years[0]}&ndash;${latest}</span><span class="pg-done">${done.toLocaleString("en-US")} written up</span></a>`;
     }).join("");
     return `<section class="hp-panel hm-glance">
         <div class="hm-h-row"><h2 class="hp-label">Practice at a glance</h2><a class="hm-more hm-more-practice" href="#/practice/contests">See all ${uiIcon("arrow-right")}</a></div>
@@ -4543,7 +4543,7 @@
       panel.outerHTML = dailyProblemHtml();
       if (focusDaily) $content.querySelector(".hp-daily")?.focus({ preventScroll: true });
       $content.querySelector("[data-home-practice]").outerHTML = practiceGlanceHtml();
-      $content.querySelector('[data-tint="practice"] .hm-space-n').textContent = PROBLEM_DB.length.toLocaleString() + " problems";
+      $content.querySelector('[data-tint="practice"] .hm-space-n').textContent = PROBLEM_DB.length.toLocaleString("en-US") + " problems";
       const recent = recentRowsHtml(6, ["formula", "method", "pattern", "problem"]);
       if (recent) {
         const slot = $content.querySelector("[data-home-recent]");
@@ -4645,7 +4645,7 @@
     }
     const provisional = [...stats.subjects.values()].some(subject => subject.wins < arena.SUBJECT_PROVISIONAL);
     arenaLink.hidden = false;
-    progress.innerHTML = `<div class="arena-big">${stats.overall.rating.toLocaleString()} <small>Elo</small></div><p class="arena-note">Overall rating${provisional ? " · Provisional" : ""}</p>
+    progress.innerHTML = `<div class="arena-big">${stats.overall.rating.toLocaleString("en-US")} <small>Elo</small></div><p class="arena-note">Overall rating${provisional ? " · Provisional" : ""}</p>
       <div data-home-rating-trend></div>`;
     const trend = progress.querySelector("[data-home-rating-trend]");
     loadAssets("arena").then(() => {
@@ -4673,7 +4673,7 @@
   function renderLanding() {
     shownIds = [];
     const count = kind => ALL.filter(e => e.kind === kind).length;
-    const nProblems = problemsReady ? PROBLEM_DB.length.toLocaleString() + " problems" : "Contest problems";
+    const nProblems = problemsReady ? PROBLEM_DB.length.toLocaleString("en-US") + " problems" : "Contest problems";
     const spaceTile = (sp, detail) => `
           <a class="hm-space" data-tint="${sp}" href="#/${sp}">
             <span class="hm-space-name">${SPACES[sp].label}</span>
@@ -4793,6 +4793,10 @@
     if (event.key === practiceSessions.KEY) pullPractice();
     if (event.key === "mq-settings") {
       pullSettings(); applyLayout(); updateGearActive(); refreshSettingsControls();
+      if (location.hash.startsWith("#/settings")) renderSettingsPage();
+    }
+    if (event.key === "theme") {
+      setTheme(event.newValue);
       if (location.hash.startsWith("#/settings")) renderSettingsPage();
     }
     if (event.key === "mq-lists" && pullLists()) {
@@ -5010,10 +5014,21 @@
   // Does this card carry the tag label `L`: one of its topics, one of its keywords, or a
   // curated tag group, matched exactly (a label that only appears inside a longer keyword does
   // not count, which kept "inversion" from collecting "mobius inversion").
+  // One spelling per tag: "median" and "medians", "digits & bases" and "digits and bases" are one tag,
+  // so either one finds the cards of both (app audit item 5, 2026-12-25). A few pairs that
+  // differ only by an s mean different things: inversion in a circle and a permutation's inversions,
+  // the power of a point and powers, a Gaussian integer's norm and vector norms, a cycle and cycles.
+  const TAG_KEYS = new Map(), TAGS_APART = new Set(["inversions", "powers", "norms", "cycles"]);
+  function tagKey(label) {
+    const text = String(label).toLowerCase().trim();
+    if (!TAG_KEYS.has(text)) TAG_KEYS.set(text, TAGS_APART.has(text) ? text
+      : text.replace(/&/g, " and ").replace(/([a-z])-(?=[a-z])/g, "$1 ").replace(/['\u2019]/g, "")
+        .split(/\s+/).map(w => w.length < 4 ? w : w.replace(/ies$/, "y").replace(/([^siu])s$/, "$1")).join(" "));
+    return TAG_KEYS.get(text);
+  }
   function entryHasTag(entry, L) {
-    return entry.tagPhrases.indexOf(L) !== -1 ||
-      entry.topics.some(t => t.label === L) ||
-      (entry.groupTags || []).indexOf(L) !== -1;
+    if (!entry.tagKeys) entry.tagKeys = new Set([...entry.tagPhrases, ...entry.topics.map(t => t.label), ...(entry.groupTags || [])].map(tagKey));
+    return entry.tagKeys.has(tagKey(L));
   }
   const tagHash = labels => "#/tag/" + labels.map(encodeURIComponent).join("+");
   // Moving from one tag page to another (Edit tags, or a tag on a card) replaces the page in the
@@ -5047,40 +5062,43 @@
   function allTags() {
     if (ALL_TAGS_CACHE) return ALL_TAGS_CACHE;
     const m = new Map();
-    const add = (label, w, kind) => {
-      const key = String(label).toLowerCase().trim();
-      if (!key) return;
-      const e = m.get(key) || { label: key, weight: 0, kind: kind };
+    const add = (label, w) => {
+      const text = String(label).toLowerCase().trim(), key = tagKey(text);
+      if (!text) return;
+      const e = m.get(key) || { key, weight: 0, labels: new Map() };
       e.weight += w;
-      if (kind === "topic") e.kind = "topic";
+      e.labels.set(text, (e.labels.get(text) || 0) + w);
       m.set(key, e);
     };
     for (const entry of ALL) {
       const w = TAG_W[tierKey(entry.formula)] || 1;
-      entry.formula.keywords.forEach(k => add(k, w, "tag"));
-      entry.topics.forEach(t => add(t.label, w + 2, "topic"));
+      entry.formula.keywords.forEach(k => add(k, w));
+      entry.topics.forEach(t => add(t.label, w + 2));
       // Curated groups sort above raw keywords, since building a list is what they are for.
-      (entry.groupTags || []).forEach(g => add(g, w + 4, "group"));
+      (entry.groupTags || []).forEach(g => add(g, w + 4));
     }
+    // Shown under the spelling that carries the most weight, so a topic's or a group's own name.
+    for (const e of m.values()) e.label = [...e.labels].sort((a, b) => b[1] - a[1])[0][0];
     ALL_TAGS_CACHE = [...m.values()];
     return ALL_TAGS_CACHE;
   }
   function suggestTags(q, selected, limit) {
     q = (q || "").toLowerCase().trim();
-    const pool = allTags().filter(t => !selected.has(t.label));
+    const chosen = new Set([...selected].map(tagKey)), key = tagKey(q);
+    const pool = allTags().filter(t => !chosen.has(t.key));
     let cand;
     if (!q) {
       cand = pool.slice();
       cand.sort((a, b) => b.weight - a.weight || a.label.localeCompare(b.label));
     } else {
-      cand = pool.filter(t => t.label.indexOf(q) !== -1);
+      cand = pool.filter(t => t.label.includes(q) || t.key.includes(key));
       cand.sort((a, b) =>
         (a.label.startsWith(q) ? 0 : 1) - (b.label.startsWith(q) ? 0 : 1) ||
         b.weight - a.weight || a.label.localeCompare(b.label));
     }
     return cand.slice(0, limit || 12);
   }
-  const advTagChipHtml = t => `<button class="adv-tag-chip${t.kind === "topic" ? " adv-tag-topic" : t.kind === "group" ? " adv-tag-group" : ""}" data-adv-tag="${escapeAttr(t.label)}">${escapeAttr(t.label)}</button>`;
+  const advTagChipHtml = t => `<button class="adv-tag-chip" data-adv-tag="${escapeAttr(t.label)}">${escapeAttr(t.label)}</button>`;
   const advTagSelHtml = l => `<button class="filter-chip active adv-tag-sel" data-adv-tag-remove="${escapeAttr(l)}" aria-label="Remove tag ${escapeAttr(l)}">${escapeAttr(l)} <span class="adv-tag-x">${uiIcon("close")}</span></button>`;
   // How many cards carry at least one of the currently-drafted tags.
   function advTagCount() {
@@ -5538,11 +5556,11 @@
     // index.html hides the top bar before the first paint when the page opens on the front
     // page, so it never flashes; from here on body.is-landing decides.
     document.documentElement.classList.remove("pre-landing");
-    // Settings belongs to no space: it highlights none and takes a neutral tint.
+    // Settings and a page that isn't found belong to no space: they highlight none and take a neutral tint.
     // Search results belong to no space either: they span all four kinds, so they get the whole
     // width and no sidebar.
     const searching = (route.type === "home" && (!!state.query.trim() || !!state.adv)) || route.type === "topic" || route.type === "special";
-    const space = onLanding ? "home" : route.type === "settings" || searching ? "none" : state.space;
+    const space = onLanding ? "home" : route.type === "settings" || route.type === "missing" || searching ? "none" : state.space;
     document.body.dataset.space = space;
     updateSpaceNavigation(space);
     // A list page's sidebar holds only the list's sections, under "On this list", drawn in the
@@ -6023,14 +6041,15 @@
       closeRefMenu(true);
     });
   }
-  // A phone's search box gets a short placeholder; the long one would be cut off.
+  // A phone's and a tablet's search box get a shorter placeholder; the long one would be cut off.
   (() => {
     const box = document.getElementById("search-input"), mq = window.matchMedia && window.matchMedia("(max-width: 760px)");
     if (!box || !mq) return;
+    const tablet = window.matchMedia("(max-width: 1080px)");
     const long = box.getAttribute("placeholder");
-    const fit = () => box.setAttribute("placeholder", mq.matches ? "Search\u2026" : long);
+    const fit = () => box.setAttribute("placeholder", mq.matches ? "Search\u2026" : tablet.matches ? "Search the reference\u2026" : long);
     fit();
-    if (mq.addEventListener) mq.addEventListener("change", fit);
+    for (const q of [mq, tablet]) if (q.addEventListener) q.addEventListener("change", fit);
   })();
   if ($spaceSwitch) $spaceSwitch.addEventListener("click", e => {
     const b = e.target.closest("[data-space-go]");
@@ -6121,9 +6140,13 @@
   function currentTheme() {
     return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
-  function applyTheme(v) {
+  function setTheme(v) {
     const next = v === "light" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
+    return next;
+  }
+  function applyTheme(v) {
+    const next = setTheme(v);
     try { localStorage.setItem("theme", next); } catch (e) { /* ignore */ }
   }
 

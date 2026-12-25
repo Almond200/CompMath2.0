@@ -1,5 +1,18 @@
 # Changelog
 
+**Eleven small app fixes from the interface audit (Claude, 2026-12-25; owner's request).**
+
+- By tag: every tag has the same look, so none seems selected when it isn't, and tags that differ only by an s, a hyphen or an "&" ("median" and "medians", "digits & bases" and "digits and bases") are one tag that finds the cards of both. Four pairs whose meanings differ, such as "inversion" and "inversions", stay apart.
+- PUMaC Division A, PUMaC Division B, BMT and BmMT have colors of their own; they shared HMMT February's red.
+- Counts of problems, cards and results have a comma from 1,000 on, everywhere. Ratings never do, Arena's included.
+- Dark mode tells the browser that it is dark, so sliders, menus, check boxes and scroll bars match. A theme changed in one tab changes in every open tab, the experimental pages included.
+- Problems by topic: on a tablet the list of topics takes the whole width.
+- A contest's figures no longer open a second row with a stray line.
+- The small fold-outs of Practice and Arena (Math keypad, Mark your mistake, How ratings work, the subjects under Subject ratings) and the recurrence solver's working have the thin arrow that Contests has.
+- Importing progress keeps practice sets that this version of the app can't read, here or in the file, as saving a set already did.
+- Settings: Show all commands stands below the list, like the app's other show-more buttons.
+- A page that isn't found highlights no section in the top bar. On a tablet the menu button is as big as its neighbors and the search box's hint fits. The editor of an empty list says that it has no cards. Practice's Topic box is as tall as its Past paper box. On Arena's start box, "Your experience" lines up with the rest and the note has room above the button.
+
 **Code clean-up, part 4: notes that pointed to the wrong place (Claude, 2026-12-25; owner's request).**
 
 - The notes for agents (CLAUDE, CONVENTIONS, CONTRIBUTING) and a few comments sent readers to files that the split of `js/app.js` had emptied, to line numbers that had moved, or to names and tests that are gone. They name the right place now, without line numbers.

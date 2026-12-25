@@ -386,8 +386,9 @@ window.AppListEditor = function (app) {
     else if (e.key === "ArrowUp") $content.querySelector(".ge-find-input").focus();
   });
   function geZoneHtml(ids, key, sel) {
+    const empty = !getList(groupEdit.listId)?.ids.length;
     return `<div class="ge-zone" data-ge-zone="${key}">${ids.length ? ids.map(id => geChipHtml(id, sel)).join("")
-      : `<p class="ge-empty">${key === "loose" ? "Every card is in a section." : "Drag cards here, or select cards and press this section under Move to."}</p>`}</div>`;
+      : `<p class="ge-empty">${key === "loose" ? empty ? "This list has no cards yet." : "Every card is in a section." : "Drag cards here, or select cards and press this section under Move to."}</p>`}</div>`;
   }
   function groupEditorHtml(l) {
     const sel = app.groupEdit.selected, secs = l.customSections, loose = geLoose(l);

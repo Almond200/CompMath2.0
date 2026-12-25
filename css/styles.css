@@ -20,6 +20,10 @@
    3: between rows and inside a panel; 4: between blocks; 5 and 6: between sections. */
 :root { --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; }
 :root { --tx: 1; }
+/* What the browser draws itself (sliders, menus, check boxes, scroll bars) follows the theme. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+@media print { :root:root { color-scheme: light; } }
 html[data-text="large"] { --tx: 1.14; }
 html[data-text="larger"] { --tx: 1.3; }
 :root {
@@ -49,6 +53,10 @@ html[data-text="larger"] { --tx: 1.3; }
   --level-arml: #b5b843;
   --level-arml-local: #8fb84a;
   --level-smt: #c46a6a;
+  --level-pumac-a: #debfda;
+  --level-pumac-b: #f08af9;
+  --level-bmt: #ada6f3;
+  --level-bmmt: #dfc98e;
   --level-dmm: #5f8fd6;
   --level-chmmc: #e07a3f;
   --level-umd: #d0a04a;
@@ -114,6 +122,10 @@ html[data-text="larger"] { --tx: 1.3; }
   --level-arml: #73761a;
   --level-arml-local: #4f7a1c;
   --level-smt: #a63d3d;
+  --level-pumac-a: #b347ad;
+  --level-pumac-b: #836b85;
+  --level-bmt: #401695;
+  --level-bmmt: #473c1c;
   --level-dmm: #1f4f9a;
   --level-chmmc: #a5501f;
   --level-umd: #8a5e12;
@@ -590,13 +602,6 @@ dialog .card-preview { position: fixed; }
 }
 .card-preview .katex { font-size: 1em; }
 
-/* Curated list-building groups sit above raw keywords in the advanced picker. */
-.adv-tag-chip.adv-tag-group {
-  border-color: var(--accent);
-  color: var(--accent);
-  font-weight: 600;
-}
-
 /* ---------- Content ---------- */
 
 .content { padding: 24px 22px 120px; min-width: 0; }
@@ -899,7 +904,7 @@ body.nav-open .nav-backdrop { opacity: 1; }
     padding: 10px 16px;
     gap: 10px 12px;
   }
-  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; order: 0; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; order: 0; width: 40px; height: 40px; }
   .brand { order: 1; }
   /* One row on a tablet: the menu, the logo, the spaces, the search and the tools (owner,
      2026-10-31: the search stays in the top bar instead of taking a row of its own). */
@@ -1660,7 +1665,7 @@ input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 .rs-note { font-size: var(--fs-sm); color: var(--text-dim); margin: 6px 0; font-style: italic; }
 .rs-err { color: var(--danger); font-size: var(--fs-ui); padding: 6px 0; }
 .rs-steps { margin: var(--sp-2) 0; }
-.rs-steps summary { cursor: pointer; color: var(--accent); font-size: var(--fs-ui); font-weight: 600; }
+.rs-steps summary { color: var(--accent); font-size: var(--fs-ui); font-weight: 600; }
 .rs-general { margin: 10px 0; }
 .rs-step { display: flex; flex-direction: column; gap: 2px; margin: var(--sp-2) 0; padding-left: 6px; border-left: 2px solid var(--border); }
 .rs-step-label { font-size: var(--fs-sm); color: var(--text-faint); }
@@ -1867,8 +1872,6 @@ select.tool-in { cursor: pointer; }
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--btn-pill);
   padding: 0 13px; cursor: pointer; transition: all 0.12s;
 }
-.adv-tag-chip.adv-tag-topic { font-weight: 650; color: var(--text); }
-/* After the topic rule, so a topic tag's text turns blue on hover too (it kept its dark text). */
 .adv-tag-chip:hover { border-color: var(--btn-hi); color: var(--btn-hi); }
 .adv-modal-actions { flex: 0 0 auto; padding: 14px 18px; border-top: 1px solid var(--border); justify-content: space-between; align-items: center; }
 .adv-apply {
@@ -2001,6 +2004,7 @@ html[data-captions="hide"] .card-glance .diagram-cap { display: none; }
    lab names 14px, buttons 13px (the app's show-more size), option labels, notes, hints and
    descriptions 12.5px. */
 .command-toggle { margin-top: var(--sp-3); }
+.command-all:not([hidden]) { margin-top: var(--sp-3); }
 /* The letter row on the special pages (All cards, Lonely pages) and the A to Z view:
    plain blue letters, as in a book's glossary and index (textbooks.css, .cp-az). */
 .letter-jump { display: flex; flex-wrap: wrap; gap: 2px 6px; margin: 4px 0 6px; line-height: 2; }
@@ -2631,6 +2635,16 @@ details[open] > summary.set-panel-title::after { transform: rotate(90deg); }
 .ct-group > summary::before { content: ""; flex: none; width: 8px; height: 8px; margin-right: 2px; border-right: 2px solid var(--text-dim); border-bottom: 2px solid var(--text-dim); transform: translateY(-2px) rotate(-45deg); transition: transform .15s; }
 .ct-group[open] > summary::before { transform: translateY(-3px) rotate(45deg); }
 @media (prefers-reduced-motion: reduce) { .ct-group > summary::before { transition: none; } }
+/* The same thin arrow on the small fold-outs of Practice, Arena and the solver, sized to their text,
+   in place of the browser's solid triangle. */
+:is(.practice-math-keys, .review-mistake, .arena-rules, .arena-log, .rs-steps) > summary { cursor: pointer; list-style: none; }
+:is(.practice-math-keys, .review-mistake, .arena-rules, .arena-log, .rs-steps) > summary::-webkit-details-marker { display: none; }
+:is(:is(.practice-math-keys, .review-mistake, .arena-rules, .arena-log, .rs-steps) > summary, .arena-subject-toggle)::before {
+  content: ""; display: inline-block; flex: none; width: 6px; height: 6px; margin-inline: 1px 8px; border-right: 1.5px solid var(--text-dim); border-bottom: 1.5px solid var(--text-dim);
+  transform: translateY(-1.5px) rotate(-45deg); transition: transform .15s; }
+.arena-subject-table .arena-subject-toggle::before { margin-inline-end: 2px; transform: rotate(-45deg); }
+:is(:is(.practice-math-keys, .review-mistake, .arena-rules, .arena-log, .rs-steps)[open] > summary, .arena-subject-toggle[aria-expanded="true"])::before { transform: translateY(-3px) rotate(45deg); }
+@media (prefers-reduced-motion: reduce) { :is(.practice-math-keys, .review-mistake, .arena-rules, .arena-log, .rs-steps) > summary::before, .arena-subject-toggle::before { transition: none; } }
 .ct-group-name { font-size: var(--fs-body); font-weight: 800; color: var(--text); }
 .ct-group > summary:hover .ct-group-name { color: var(--space); }
 .ct-group-n { font-size: var(--fs-sm); font-weight: 600; color: var(--text-faint); }
@@ -2931,9 +2945,10 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
 /* Contest profile (rebuilt 2026-11-11): a strip of headline figures over the label-and-value
    rows. Contest colours are the level tokens, as in the difficulty charts; everything else is
    in the space's colour. */
-.pf-stats { display: flex; flex-wrap: wrap; gap: var(--sp-3) 0; margin: 4px 0 18px; }
+/* Every figure has a line on its left; the row starts one step out and the first line of each row is cut
+   off there, so a figure that moves to a new row never opens with a stray line. */
+.pf-stats { display: flex; flex-wrap: wrap; gap: var(--sp-3) 0; margin: 4px 0 18px calc(-1px - var(--sp-5)); clip-path: inset(-6px -6px -6px 1px); }
 .pf-stat { display: flex; flex-direction: column; gap: 2px; padding: 0 var(--sp-5); border-left: 1px solid var(--border); }
-.pf-stat:first-child { padding-left: 0; border-left: 0; }
 .pf-stat b { font-size: calc(22px * var(--tx)); font-weight: 800; line-height: 1.2; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .pf-stat span { font-size: calc(12.5px * var(--tx)); color: var(--text-dim); }
 /* The odds tile: one line per contest, the odds in bold and the contest beside them. */
@@ -2963,7 +2978,7 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
 .pf-era-bar i { display: block; width: 100%; border-radius: 4px 4px 0 0; background: var(--space, var(--accent)); }
 .pf-era-l { padding-top: var(--sp-1); font-size: var(--fs-xs); line-height: 1.3; color: var(--text-faint); text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) {
-  .pf-stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3) var(--sp-4); }
+  .pf-stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3) var(--sp-4); margin-left: 0; clip-path: none; }
   .pf-stat { padding: 0; border-left: 0; }
   .pf-table .pf-meter-cell { display: none; }
   .pf-table th, .pf-table td { padding-left: var(--sp-3); }
@@ -3753,7 +3768,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 #practice-answer-error:empty { margin: 0; }
 [data-theme="dark"] #practice-answer-error { color: #fca5a5; }
 .practice-math-keys { margin: var(--sp-2) 0; }
-.practice-math-keys summary { cursor: pointer; font-size: var(--fs-ui); color: var(--text-dim); width: fit-content; }
+.practice-math-keys summary { font-size: var(--fs-ui); color: var(--text-dim); width: fit-content; }
 .practice-math-keys > div { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--sp-2); }
 .practice-math-keys button { min-width: 36px; min-height: 36px; padding: var(--sp-1) var(--sp-2); }
 .practice-answer-clear { display: block; margin-top: 6px; padding: var(--sp-1) 0; border: 0; background: none; color: var(--accent); font: inherit; font-size: var(--fs-sm); line-height: 1.4; cursor: pointer; }
@@ -3796,7 +3811,7 @@ body[data-space="practice"] .practice-panel-intro, .pv-inner[data-space="practic
 .practice-solution-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: var(--sp-4); }
 .practice-explanation .chain-strategy { margin-top: 0; }
 .review-mistake { margin: 0 0 20px; font-size: calc(14px * var(--tx)); }
-.review-mistake summary { cursor: pointer; font-weight: 650; }
+.review-mistake summary { font-weight: 650; }
 .review-mistake summary span { margin-inline-start: var(--sp-2); color: var(--text-dim); font-size: .88em; font-weight: 500; }
 .review-mistake > p { margin: 10px 0; color: var(--text-dim); }
 .review-follow-ups fieldset { border: 0; padding: 0; margin: var(--sp-3) 0; }
@@ -3838,7 +3853,6 @@ body[data-space="practice"] .practice-panel-intro, .pv-inner[data-space="practic
 #past-practice-sets > h4 { font-size: calc(14px * var(--tx)); margin: 16px 0 10px; }
 body[data-space="practice"] .sh-recent { display: block; }
 body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 10px; }
-#topic-name, #card-practice-name { padding: 6px 10px; }
 
 /* Completed practice overview. */
 .practice-results :is(h1, h2) { margin: 0 0 6px; font-size: calc(20px * var(--tx)); }
@@ -4377,7 +4391,7 @@ button.tt-tw:hover { background: var(--border); color: var(--text); }
 @media (max-width: 860px) {
   /* On a narrow page the tree is the index page itself; once a topic is chosen it folds away
      behind "All topics", which opens it above the topic. */
-  .browse-topics { display: flex; flex-direction: column; gap: var(--sp-3); }
+  .browse-topics { display: flex; flex-direction: column; align-items: stretch; gap: var(--sp-3); }
   /* Not a scroll box on a phone: it is as tall as its list, and a box that could scroll but has
      nothing to scroll swallowed the swipe (owner, 2026-11-12: dragging on the rail did nothing). */
   .tt { position: static; max-height: none; display: none; overflow: visible; overscroll-behavior: auto; }
@@ -4477,7 +4491,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 
 /* ---------- A topic's profile on its Problems by topic page (T6, 2026-11-11) ---------- */
 .tp { margin: 14px 0 22px; }
-.tp-stats { margin: 0 0 var(--sp-4); }
+.tp-stats { margin-top: 0; margin-bottom: var(--sp-4); }
 .tp-toggle { flex: none; display: inline-flex; align-items: center; height: 30px; padding: 0 14px; font-size: var(--fs-ui); }
 .tp-body[hidden] { display: none; }
 .tp-cards tbody th .card-link { font-weight: 400; }
@@ -4599,14 +4613,14 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena .hp-btn { cursor: pointer; font-family: inherit; }
 .arena .hp-btn.arena-primary { background: var(--c-arena); }
 .arena-options { border: 0; margin: var(--sp-3) 0; padding: 0; }
-.arena-options legend { color: var(--text-dim); font-size: calc(13px * var(--tx)); font-weight: 650; margin-bottom: var(--sp-1); }
+.arena-options legend { padding: 0; color: var(--text-dim); font-size: calc(13px * var(--tx)); font-weight: 650; margin-bottom: var(--sp-1); }
 .arena-options div, .arena-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.arena-options + .arena-note:not([data-arena-target]) { margin-bottom: var(--sp-3); }
 .arena-options label { position: relative; }
 .arena-options input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .arena-options span { display: inline-block; }
 .arena-options input:focus-visible + span { outline: 2px solid var(--space); outline-offset: 2px; }
 .arena-rules { margin-top: 15px; color: var(--text-dim); font-size: calc(13px * var(--tx)); }
-.arena-rules summary, .arena-log summary{ cursor: pointer; }
 .arena-table-wrap { overflow-x: auto; }
 .arena-subject-table { width: 100%; border-collapse: collapse; text-align: right; font-variant-numeric: tabular-nums; font-size: calc(14px * var(--tx)); margin-top: 10px; }
 .arena-subject-table th:first-child { text-align: left; }
@@ -4696,8 +4710,6 @@ body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .la
 .arena-question-heading,
 .practice-play > .practice-question.sh-section > h3 { margin: 0 0 var(--sp-2); font-size: calc(18px * var(--tx)); }
 .arena-subject-toggle { display: inline-flex; gap: var(--sp-2); align-items: center; text-align: start; font: inherit; color: inherit; padding: 6px 0; border: 0; background: none; cursor: pointer; }
-.arena-subject-toggle::before { content: "▸" / ""; color: var(--text-dim); flex: none; }
-.arena-subject-toggle[aria-expanded="true"]::before { transform: rotate(90deg); }
 .arena-subject-table .arena-subject-details td { text-align: start; padding-inline: 20px; }
 .arena-subject-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 12px 28px; }
 .arena-subject-details p { margin: 5px 0; }
