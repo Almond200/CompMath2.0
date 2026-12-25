@@ -3158,7 +3158,7 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "N3.5.1",
-       "title": "Square residues and Euler’s criterion"
+       "title": "Square residues and Euler's criterion"
       },
       {
        "id": "N3.5.2",

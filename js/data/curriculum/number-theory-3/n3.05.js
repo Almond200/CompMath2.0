@@ -357,7 +357,7 @@ __Back to $x$.__ The residue of $x$ modulo $81$ fixes $u$ modulo $27$, not modul
       kind: "checkpoint",
       answer: "12",
       q: String.raw`Find the product of the quadratic residues modulo $13$, reduced modulo $13$.`,
-      solution: String.raw`Here $h=6$. The constant term of $\prod_s(X-s)$ is $(-1)^6\prod s$, and that of $X^6-1$ is $-1$, so $\prod s\equiv-1$, the residue $\boxed{12}$. Directly: the residues are $1,4,9,3,12,10$, and $1\cdot4\cdot9\cdot3\cdot12\cdot10=12960=996\cdot13+12$.`
+      solution: String.raw`Here $h=6$. The constant term of $\prod_s(X-s)$ is $(-1)^6\prod s$, and that of $X^6-1$ is $-1$, so $\prod s\equiv-1$, the residue $\boxed{12}$. Directly: the residues are $1,4,9,3,12,10$, and $1\cdot4\cdot9\cdot3\cdot12\cdot10=12{,}960=996\cdot13+12$.`
     },
     "e-circle": {
       kind: "example",
@@ -469,15 +469,15 @@ Two residues out of every ten: $20$ numbers in $1,\dots,100$. The answer is $\bo
       title: "A quadratic with one root modulo $243$",
       answer: "167",
       problem: String.raw`How many residues $x$ modulo $243$ satisfy $3x^2+x+1\equiv0\pmod{243}$? Find them.`,
-      solution: String.raw`__Complete the square.__ Here $a=3$ and $D=1-12=-11$. By {{ref:complete}}, $x$ is a solution exactly when $y=6x+1$ satisfies $y^2\equiv-11\pmod{2916}$, where $2916=4\cdot3\cdot243=4\cdot729$, with $y\equiv1\pmod6$ and $y$ read modulo $1458=2\cdot729$.
+      solution: String.raw`__Complete the square.__ Here $a=3$ and $D=1-12=-11$. By {{ref:complete}}, $x$ is a solution exactly when $y=6x+1$ satisfies $y^2\equiv-11\pmod{2{,}916}$, where $2{,}916=4\cdot3\cdot243=4\cdot729$, with $y\equiv1\pmod6$ and $y$ read modulo $1{,}458=2\cdot729$.
 
-__One root survives.__ Modulo $4$, $-11\equiv1$, so $y$ must be odd, which $y\equiv1\pmod6$ already says. Modulo $729=3^6$, $-11\equiv1\pmod3$ is a residue, so $y^2\equiv-11$ has exactly two roots $\pm r$, each lifting uniquely (N3.3.6). They are not congruent modulo $3$, so exactly one is $\equiv1\pmod3$. That leaves one residue $y$ modulo $1458$, so exactly one solution $x$.
+__One root survives.__ Modulo $4$, $-11\equiv1$, so $y$ must be odd, which $y\equiv1\pmod6$ already says. Modulo $729=3^6$, $-11\equiv1\pmod3$ is a residue, so $y^2\equiv-11$ has exactly two roots $\pm r$, each lifting uniquely (N3.3.6). They are not congruent modulo $3$, so exactly one is $\equiv1\pmod3$. That leaves one residue $y$ modulo $1{,}458$, so exactly one solution $x$.
 
 __Naive completion fails.__ The formula $x\equiv(-1\pm\sqrt{-11})/6$ has no meaning modulo $243$, since $6$ is not invertible there, and "two roots or none" is false.
 
 __Find it.__ Write $f(x)=3x^2+x+1$. The count above works for every power of $3$, so there is exactly one root modulo $81$ too. Modulo $3$ the congruence reads $x+1\equiv0$, so $x\equiv2$; trying $x=2$ and $5$ gives $f(2)=15$ and $f(5)=81$, so the root modulo $81$ is $x\equiv5$. For $x=5+81u$,
-$$\begin{aligned}f(5+81u)&=81+2511u+3^9u^2\\&\equiv81(1+31u)\pmod{243},\end{aligned}$$
-so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167}$: $f(167)=83835=243\cdot345$.`
+$$\begin{aligned}f(5+81u)&=81+2{,}511u+3^9u^2\\&\equiv81(1+31u)\pmod{243},\end{aligned}$$
+so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167}$: $f(167)=83{,}835=243\cdot345$.`
     },
     "c-twelve": {
       kind: "checkpoint",
@@ -515,7 +515,7 @@ __Solve.__ With $A=(5,5)$, $B=(2,6)$, $C=(7,11)$ the two conditions are $-6x+2y\
 
 __The common value.__
 $$d(O,A)\equiv\left(\tfrac92-5\right)^2+\left(\tfrac{17}2-5\right)^2=\tfrac14+\tfrac{49}4=\tfrac{25}2.$$
-Since $2\cdot1009=2018\equiv1$, $\frac{25}2\equiv25\cdot1009=25225=12\cdot2017+1021$. The answer is $\boxed{1021}$.`
+Since $2\cdot1009=2018\equiv1$, $\frac{25}2\equiv25\cdot1009=25{,}225=12\cdot2017+1021$. The answer is $\boxed{1021}$.`
     },
     "e-729": {
       kind: "example",
@@ -602,17 +602,17 @@ __Find a root.__ $-7\equiv1\pmod8$, so start at $y=1$ and use part 3 of {{ref:tw
 - modulo $16$: $1^2\not\equiv9$, so $y=5$, and $25\equiv9$;
 - modulo $32$: $25\equiv-7$, keep $5$;
 - modulo $64$: $25\not\equiv57$, so $y=21$, and $441=6\cdot64+57$;
-- modulo $128$: $441\not\equiv121$, so $y=53$, and $2809=21\cdot128+121$;
-- modulo $256$: $2809=10\cdot256+249\equiv-7$, keep $53$;
-- modulo $512$: $2809\not\equiv505$, so $y=181$, and $181^2=32761=63\cdot512+505$.
+- modulo $128$: $441\not\equiv121$, so $y=53$, and $2{,}809=21\cdot128+121$;
+- modulo $256$: $2{,}809=10\cdot256+249\equiv-7$, keep $53$;
+- modulo $512$: $2{,}809\not\equiv505$, so $y=181$, and $181^2=32{,}761=63\cdot512+505$.
 
-__Back to $x$.__ The roots modulo $512$ are $\pm181$ and $\pm181+256$, that is, $y\equiv181$ or $75\pmod{256}$. Then $x=\frac{y-1}2\equiv90$ or $37\pmod{128}$. The least is $\boxed{37}$: $37^2+37+2=1408=11\cdot128$.`
+__Back to $x$.__ The roots modulo $512$ are $\pm181$ and $\pm181+256$, that is, $y\equiv181$ or $75\pmod{256}$. Then $x=\frac{y-1}2\equiv90$ or $37\pmod{128}$. The least is $\boxed{37}$: $37^2+37+2=1{,}408=11\cdot128$.`
     },
     "p-tri": {
       kind: "practice",
       title: "Triangular residues modulo $1000$",
       answer: "424",
-      problem: String.raw`How many of the residues $0,1,\dots,999$ are triangular numbers $\frac{n(n+1)}2$ modulo $1000$?`,
+      problem: String.raw`How many of the residues $0,1,\dots,999$ are triangular numbers $\frac{n(n+1)}2$ modulo $1{,}000$?`,
       solution: String.raw`__Independence.__ $T_n$ modulo $8$ depends on $n$ modulo $16$, and $T_n$ modulo $125$ on $n$ modulo $125$, since $T_{n+125}-T_n=125(n+63)$. By the Chinese remainder theorem the two residues can be chosen independently, so the answer is a product.
 
 __Modulo $8$.__ Every residue is triangular, by the argument of {{ref:e-tri}}.
@@ -706,14 +706,14 @@ each a product of two primes. So the least $n$ is $\boxed{30277}$.`
       kind: "example",
       title: String.raw`The least $n$ with $1625\mid n^2+1$`,
       answer: "57",
-      problem: String.raw`Find the least positive integer $n$ such that $1625$ divides $n^2+1$.`,
-      solution: String.raw`__No obstruction.__ $1625=5^3\cdot13$, and $5\equiv13\equiv1\pmod4$, so $-1$ is a residue modulo both primes. Each prime power contributes two roots, and there are $2\cdot2=4$ residues modulo $1625$.
+      problem: String.raw`Find the least positive integer $n$ such that $1{,}625$ divides $n^2+1$.`,
+      solution: String.raw`__No obstruction.__ $1{,}625=5^3\cdot13$, and $5\equiv13\equiv1\pmod4$, so $-1$ is a residue modulo both primes. Each prime power contributes two roots, and there are $2\cdot2=4$ residues modulo $1{,}625$.
 
-__Modulo $125$.__ $2^2\equiv-1\pmod5$. Lift: $7^2=49\equiv-1\pmod{25}$; then $x=7+25s$ needs $49+350s\equiv-1\pmod{125}$, that is, $100s\equiv75$, $4s\equiv3\pmod5$, $s=2$: $x\equiv57$, and $57^2=3249=26\cdot125-1$. The roots are $\pm57\pmod{125}$.
+__Modulo $125$.__ $2^2\equiv-1\pmod5$. Lift: $7^2=49\equiv-1\pmod{25}$; then $x=7+25s$ needs $49+350s\equiv-1\pmod{125}$, that is, $100s\equiv75$, $4s\equiv3\pmod5$, $s=2$: $x\equiv57$, and $57^2=3{,}249=26\cdot125-1$. The roots are $\pm57\pmod{125}$.
 
 __Modulo $13$.__ $5^2=25\equiv-1$: the roots are $\pm5$.
 
-__Match the classes to integers.__ The least positive integers in the classes $\pm57\pmod{125}$ are $57$ and $68$. Now $57=4\cdot13+5\equiv5\pmod{13}$, a root, while $68\equiv3$ is not. So $\boxed{57}$ is the least: $57^2+1=3250=2\cdot1625$. (The four residues modulo $1625$ are $57,307,1318,1568$.)`
+__Match the classes to integers.__ The least positive integers in the classes $\pm57\pmod{125}$ are $57$ and $68$. Now $57=4\cdot13+5\equiv5\pmod{13}$, a root, while $68\equiv3$ is not. So $\boxed{57}$ is the least: $57^2+1=3{,}250=2\cdot1{,}625$. (The four residues modulo $1{,}625$ are $57,307,1318,1568$.)`
     },
     "c-650": {
       kind: "checkpoint",
@@ -729,11 +729,11 @@ __Match the classes to integers.__ The least positive integers in the classes $\
 
 __The obstruction.__ $-43\equiv2\pmod3$, $\equiv2\pmod5$ and $\equiv-1\pmod7$, all non-residues: $\left(\frac23\right)=\left(\frac25\right)=-1$ and $\left(\frac{-1}7\right)=-1$ by {{ref:supp}}. So every prime factor is at least $11$.
 
-__The bound.__ Four prime factors of at least $11$ make the value at least $11^4=14641$, so $m(m-1)\ge14630$ and $m\ge122$, since $121\cdot120=14520$.
+__The bound.__ Four prime factors of at least $11$ make the value at least $11^4=14{,}641$, so $m(m-1)\ge14{,}630$ and $m\ge122$, since $121\cdot120=14{,}520$.
 
-__The gap.__ The products of four or more primes, each at least $11$, are $11^4=14641$, then $11^3\cdot13=17303$, then larger ones. The value $14641$ would need $m(m-1)=14630$, which lies strictly between $121\cdot120$ and $122\cdot121=14762$. For $122\le m\le131$ the value runs from $14773$ to $17041$, strictly between $14641$ and $17303$.
+__The gap.__ The products of four or more primes, each at least $11$, are $11^4=14{,}641$, then $11^3\cdot13=17{,}303$, then larger ones. The value $14{,}641$ would need $m(m-1)=14{,}630$, which lies strictly between $121\cdot120$ and $122\cdot121=14{,}762$. For $122\le m\le131$ the value runs from $14{,}773$ to $17{,}041$, strictly between $14{,}641$ and $17{,}303$.
 
-__The witness.__ $m=132$: $132\cdot131+11=17303=11^3\cdot13$. The answer is $\boxed{132}$.`
+__The witness.__ $m=132$: $132\cdot131+11=17{,}303=11^3\cdot13$. The answer is $\boxed{132}$.`
     },
     "p-euler41": {
       kind: "practice",
@@ -746,9 +746,9 @@ __The obstruction.__ For the odd primes below $41$, $-163$ reduces to $2,2,5,2,6
 $$\begin{gathered}\left(\tfrac23\right)=\left(\tfrac25\right)=\left(\tfrac2{11}\right)=-1,\\\left(\tfrac8{19}\right)=\left(\tfrac2{19}\right)^3=-1,\\\left(\tfrac57\right)=\left(\tfrac75\right)=\left(\tfrac25\right)=-1,\\\left(\tfrac6{13}\right)=\left(\tfrac2{13}\right)\left(\tfrac3{13}\right)=(-1)(1)=-1,\\\left(\tfrac7{17}\right)=\left(\tfrac{17}7\right)=\left(\tfrac37\right)=-1,\\\left(\tfrac{21}{23}\right)=\left(\tfrac{-1}{23}\right)\left(\tfrac2{23}\right)=(-1)(1)=-1,\\\left(\tfrac{11}{29}\right)=\left(\tfrac7{11}\right)=-\left(\tfrac4{7}\right)=-1,\\\left(\tfrac{23}{31}\right)=\left(\tfrac{-1}{31}\right)\left(\tfrac2{31}\right)^3=-1,\\\left(\tfrac{22}{37}\right)=\left(\tfrac2{37}\right)\left(\tfrac{11}{37}\right)=(-1)\left(\tfrac4{11}\right)=-1.\end{gathered}$$
 So every prime factor is at least $41$.
 
-__The bound.__ A composite value has at least two such factors, so it is at least $41^2=1681$. For $m\le39$ the value is at most $39\cdot40+41=1601$, so it is prime.
+__The bound.__ A composite value has at least two such factors, so it is at least $41^2=1{,}681$. For $m\le39$ the value is at most $39\cdot40+41=1{,}601$, so it is prime.
 
-__The witness.__ $40^2+40+41=1681=41^2$. The answer is $\boxed{40}$.`
+__The witness.__ $40^2+40+41=1{,}681=41^2$. The answer is $\boxed{40}$.`
     },
     "p-lehigh08": {
       kind: "practice",
@@ -815,7 +815,7 @@ __Remainder.__ $n^2-1\equiv64-1=\boxed{63}\pmod{1000}$.`
       kind: "practice",
       title: "A quadratic modulo $6125$",
       answer: "4",
-      problem: String.raw`How many residues $x$ modulo $6125=5^3\cdot7^2$ satisfy $x^2+x+5\equiv0$?`,
+      problem: String.raw`How many residues $x$ modulo $6{,}125=5^3\cdot7^2$ satisfy $x^2+x+5\equiv0$?`,
       solution: String.raw`$2$ is a unit, so the condition is $(2x+1)^2\equiv-19$. Modulo $5$, $-19\equiv1$, a nonzero residue; modulo $7$, $-19\equiv2\equiv3^2$, also a nonzero residue. Each has two roots that lift uniquely to $5^3$ and $7^2$. Total $2\cdot2=\boxed{4}$.`
     },
     "r-sumsq": {
@@ -877,9 +877,9 @@ $$W_j(c)=\Big(\sum_{y^2\equiv c+2}W_{j+1}(y)\Big)^2.$$
 The squares modulo $17$ are $0,1,2,4,8,9,13,15,16$, and the nonzero values are:
 - $W_3=4$ when $c+2$ is a nonzero residue, $c\in\{0,2,6,7,11,13,14,16\}$, and $W_3(15)=1$;
 - $W_2(0)=64$, $W_2(2)=25$, and $W_2=16$ at $c=7,13,14,15,16$;
-- $W_1(2)=41^2=1681$, $W_1(15)=64^2=4096$, and $W_1=256$ at $c=7,13,14,16$.
+- $W_1(2)=41^2=1{,}681$, $W_1(15)=64^2=4{,}096$, and $W_1=256$ at $c=7,13,14,16$.
 
-__The root.__ The node $1$ has the single child $-1$. If $f(1)=2$, then $f(-1)=\pm2$: $W_1(2)+W_1(15)=5777$ ways. If $f(1)=-1$, then $f(-1)=\pm1$: $W_1(1)+W_1(16)=0+256$. So the units give $6033$ ways, and with the $2$ choices of $f(0)$ the answer is $\boxed{12066}$.`
+__The root.__ The node $1$ has the single child $-1$. If $f(1)=2$, then $f(-1)=\pm2$: $W_1(2)+W_1(15)=5{,}777$ ways. If $f(1)=-1$, then $f(-1)=\pm1$: $W_1(1)+W_1(16)=0+256$. So the units give $6{,}033$ ways, and with the $2$ choices of $f(0)$ the answer is $\boxed{12{,}066}$.`
     },
     "h-hmmt15": {
       kind: "practice",

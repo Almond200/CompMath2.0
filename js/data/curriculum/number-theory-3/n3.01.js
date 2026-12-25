@@ -330,7 +330,7 @@ __Check.__ $x=9$: $81=10\cdot8+1$ and $81-9=72=12\cdot6$.`
       slug: "2002-aime-ii-7",
       answer: "112",
       title: String.raw`Look at the most restrictive prime power first`,
-      solution: String.raw`__Translate.__ The sum is $S=k(k+1)(2k+1)/6$, an integer, so $200\mid S$ exactly when $1200=2^4\cdot3\cdot5^2$ divides $k(k+1)(2k+1)$. The three factors are pairwise coprime: consecutive integers are coprime, $\gcd(k,2k+1)=\gcd(k,1)=1$, and $\gcd(k+1,2k+1)=\gcd(k+1,-1)=1$. So each prime power must divide a single factor.
+      solution: String.raw`__Translate.__ The sum is $S=k(k+1)(2k+1)/6$, an integer, so $200\mid S$ exactly when $1{,}200=2^4\cdot3\cdot5^2$ divides $k(k+1)(2k+1)$. The three factors are pairwise coprime: consecutive integers are coprime, $\gcd(k,2k+1)=\gcd(k,1)=1$, and $\gcd(k+1,2k+1)=\gcd(k+1,-1)=1$. So each prime power must divide a single factor.
 
 __The factor $3$.__ One of $k$, $k+1$, $2k+1$ is always divisible by $3$ (for $k\equiv0,2,1$ respectively), so $3$ gives no condition.
 
@@ -340,7 +340,7 @@ __Merge.__ The moduli are coprime, so there are $2\cdot3=6$ classes modulo $400$
 $$\begin{array}{c|ccc}&k\equiv0&k\equiv24&k\equiv12\ (25)\\\hline k\equiv0\ (16)&400&224&112\\k\equiv15\ (16)&175&399&287\end{array}$$
 For instance $112=7\cdot16$ and $112=4\cdot25+12$. The least is $\boxed{112}$.
 
-__Check.__ $112\cdot113\cdot225/6=474600=200\cdot2373$.`
+__Check.__ $112\cdot113\cdot225/6=474{,}600=200\cdot2{,}373$.`
     },
     "e-cmimc16": {
       kind: "example",
@@ -379,10 +379,10 @@ The four classes modulo $200$, for $(n\bmod8,\ n\bmod25)=(0,0),(0,24),(7,0),(7,2
     "p-root91": {
       kind: "practice",
       answer: "44",
-      problem: String.raw`For how many integers $n$ with $1\le n\le1000$ is $n^2+n+1$ divisible by $91$?`,
+      problem: String.raw`For how many integers $n$ with $1\le n\le1{,}000$ is $n^2+n+1$ divisible by $91$?`,
       solution: String.raw`$91=7\cdot13$. Modulo $7$ the roots of $n^2+n+1$ are $2$ and $4$ ($7$ and $21$). Modulo $13$ they are $3$ and $9$ ($13$ and $91$). The four pairs give four classes modulo $91$:
 $$\begin{gathered}(2,3)\to16,\quad(2,9)\to9,\\(4,3)\to81,\quad(4,9)\to74.\end{gathered}$$
-Since $1000=10\cdot91+90$, the ten full blocks contain $40$ solutions, and the last block $911,\dots,1000$ covers the residues $1$ to $90$, which include all four classes. Total $\boxed{44}$.`
+Since $1{,}000=10\cdot91+90$, the ten full blocks contain $40$ solutions, and the last block $911,\dots,1000$ covers the residues $1$ to $90$, which include all four classes. Total $\boxed{44}$.`
     },
     "p-aime17": {
       kind: "practice",
@@ -464,13 +464,13 @@ For example $17\equiv1\pmod4$, $17\equiv5\pmod6$ and $17\equiv7\pmod{10}$. The f
       slug: "2013-aime-i-11",
       answer: "148",
       title: String.raw`Apply the gcd obstruction first`,
-      solution: String.raw`__The fixed part.__ $14$, $15$ and $16$ all divide $N$, so $N\equiv0\pmod{1680}$, where $1680=\operatorname{lcm}(14,15,16)=2^4\cdot3\cdot5\cdot7$.
+      solution: String.raw`__The fixed part.__ $14$, $15$ and $16$ all divide $N$, so $N\equiv0\pmod{1{,}680}$, where $1{,}680=\operatorname{lcm}(14,15,16)=2^4\cdot3\cdot5\cdot7$.
 
-__The obstruction.__ A remainder of $3$ needs $x\ge4$. For $N\equiv3\pmod x$ to be compatible with $N\equiv0\pmod{1680}$, the gcd $\gcd(x,1680)$ must divide $3$. Among $4,\dots,13$, this leaves only $x$ that are odd and prime to $5$ and $7$: that is $9$, $11$ and $13$, whose gcds with $1680$ are $3$, $1$ and $1$. Exactly three values are needed, so $\{x,y,z\}=\{9,11,13\}$. Testing this first removes every other choice of three numbers at once.
+__The obstruction.__ A remainder of $3$ needs $x\ge4$. For $N\equiv3\pmod x$ to be compatible with $N\equiv0\pmod{1{,}680}$, the gcd $\gcd(x,1{,}680)$ must divide $3$. Among $4,\dots,13$, this leaves only $x$ that are odd and prime to $5$ and $7$: that is $9$, $11$ and $13$, whose gcds with $1{,}680$ are $3$, $1$ and $1$. Exactly three values are needed, so $\{x,y,z\}=\{9,11,13\}$. Testing this first removes every other choice of three numbers at once.
 
-__Merge.__ $N\equiv3\pmod{1287}$ with $1287=9\cdot11\cdot13$, and $N=1680t$. The moduli share the factor $3$, and $3\equiv0\pmod3$ is compatible. Dividing $1680t\equiv3\pmod{1287}$ by $3$, and the modulus too (N2.1.2), gives
+__Merge.__ $N\equiv3\pmod{1{,}287}$ with $1{,}287=9\cdot11\cdot13$, and $N=1{,}680t$. The moduli share the factor $3$, and $3\equiv0\pmod3$ is compatible. Dividing $1{,}680t\equiv3\pmod{1{,}287}$ by $3$, and the modulus too (N2.1.2), gives
 $$560t\equiv1\pmod{429},\qquad 131t\equiv1\pmod{429}.$$
-Since $131^2=17161=40\cdot429+1$, the least $t$ is $131$, so $N=1680\cdot131=220080$.
+Since $131^2=17{,}161=40\cdot429+1$, the least $t$ is $131$, so $N=1{,}680\cdot131=220{,}080$.
 
 __Answer.__ $N=2^4\cdot3\cdot5\cdot7\cdot131$, and the sum of its distinct prime divisors is $2+3+5+7+131=\boxed{148}$.`
     },
@@ -491,9 +491,9 @@ __Answer.__ $N=2^4\cdot3\cdot5\cdot7\cdot131$, and the sum of its distinct prime
       slug: "2012-aime-ii-12",
       answer: "958",
       hints: [String.raw`Which residues modulo $p$ make $n$ $p$-safe, and how many are there for each of the three primes?`],
-      solution: String.raw`$n$ is $p$-safe exactly when $n\bmod p\in\{3,4,\dots,p-3\}$, a set of $p-5$ residues. So the three conditions are sets of $2$, $6$ and $8$ residues modulo the coprime numbers $7$, $11$, $13$, and they merge into $2\cdot6\cdot8=96$ classes modulo $1001$.
+      solution: String.raw`$n$ is $p$-safe exactly when $n\bmod p\in\{3,4,\dots,p-3\}$, a set of $p-5$ residues. So the three conditions are sets of $2$, $6$ and $8$ residues modulo the coprime numbers $7$, $11$, $13$, and they merge into $2\cdot6\cdot8=96$ classes modulo $1{,}001$.
 
-$10000=9\cdot1001+991$. The nine full blocks contain $864$ safe numbers. The last block $9010,\dots,10000$ covers the residues $1$ to $991$, so it misses the residues $992,\dots,1000$ and $0$, which are $-9,\dots,0$. Of these, $-4$ and $-3$ are safe for all three primes ($-4\equiv3,7,9$ and $-3\equiv4,8,10$ modulo $7,11,13$), and the others fail modulo $7$. So the last block has $96-2=94$, and the total is $864+94=\boxed{958}$.`
+$10{,}000=9\cdot1{,}001+991$. The nine full blocks contain $864$ safe numbers. The last block $9010,\dots,10000$ covers the residues $1$ to $991$, so it misses the residues $992,\dots,1000$ and $0$, which are $-9,\dots,0$. Of these, $-4$ and $-3$ are safe for all three primes ($-4\equiv3,7,9$ and $-3\equiv4,8,10$ modulo $7,11,13$), and the others fail modulo $7$. So the last block has $96-2=94$, and the total is $864+94=\boxed{958}$.`
     },
     "p-aime01": {
       kind: "practice",
@@ -533,7 +533,7 @@ since $625\cdot120=75000$, and $9376\cdot1248-1248=(15\cdot625)(16\cdot78)$ is a
 $$(a',b',c',d')=(3-a,\ 11-b,\ 13-c,\ 19-d).$$
 The ranges are preserved, and $a'+b'+c'+d'=46-23=23$, so this is a pairing of the quadruples in the sum (no quadruple is its own partner, since $3-a=a$ is impossible). Since $f'\equiv-f$ modulo each prime, $f+f'\equiv0\pmod M$. Neither is $0$, because $a\not\equiv0\pmod3$, so $f+f'=M$, and the sum is $M/2$ times the number of quadruples.
 
-Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]\cap[1,12]$, giving $10,11,12,12,12,12,12,12,12,11$ for $b=1,\dots,10$: $116$ in all. For $a=2$, $c\in[3-b,20-b]\cap[1,12]$ gives $11,12,12,12,12,12,12,12,11,10$: also $116$. So there are $232$ quadruples, and the sum is $116\cdot8151=\boxed{945516}$.`
+Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]\cap[1,12]$, giving $10,11,12,12,12,12,12,12,12,11$ for $b=1,\dots,10$: $116$ in all. For $a=2$, $c\in[3-b,20-b]\cap[1,12]$ gives $11,12,12,12,12,12,12,12,11,10$: also $116$. So there are $232$ quadruples, and the sum is $116\cdot8151=\boxed{945{,}516}$.`
     },
     "e-aime85": {
       kind: "example",
@@ -544,7 +544,7 @@ Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]
 $$4(100+n^2)-(2n+1)(2n-1)=400+1=401.$$
 So $d_n$ divides $401$, which is prime.
 
-__Test the candidate.__ By the converse in {{ref:elim}}, $d=401$ occurs exactly when $100+n^2$ and $2n+1$ have a common root modulo $401$. The linear condition gives $n\equiv200\pmod{401}$, and then $100+200^2=40100=100\cdot401$. So $d_{200}=401$, and the maximum is $\boxed{401}$.`
+__Test the candidate.__ By the converse in {{ref:elim}}, $d=401$ occurs exactly when $100+n^2$ and $2n+1$ have a common root modulo $401$. The linear condition gives $n\equiv200\pmod{401}$, and then $100+200^2=40{,}100=100\cdot401$. So $d_{200}=401$, and the maximum is $\boxed{401}$.`
     },
     "c-elim": {
       kind: "checkpoint",
@@ -616,7 +616,7 @@ so it divides $\gcd(2004,4002)=\gcd(2004,6)=6$. Conversely $6$ divides every ter
       answer: "40400",
       solution: String.raw`A common divisor $d$ of $a+201b$ and $201a+b$ divides
 $$\begin{aligned}201(a+201b)-(201a+b)&=(201^2-1)b,\\201(201a+b)-(a+201b)&=(201^2-1)a,\end{aligned}$$
-so it divides $(201^2-1)\gcd(a,b)=40400$. The bound is attained: with $b=1$ and $a=40400-201=40199$, we get $a+201b=40400$ and $201a+b=8080000=200\cdot40400$. The answer is $\boxed{40400}$.`
+so it divides $(201^2-1)\gcd(a,b)=40{,}400$. The bound is attained: with $b=1$ and $a=40{,}400-201=40{,}199$, we get $a+201b=40{,}400$ and $201a+b=8{,}080{,}000=200\cdot40{,}400$. The answer is $\boxed{40{,}400}$.`
     },
     "p-pumac08": {
       kind: "practice",
@@ -661,7 +661,7 @@ __$m$ odd.__ $100\equiv17$, so $m\mid83$, and $m>17$ gives $m=83$, $n=78$.
 
 __$m$ even.__ Write $m=2k$, so $T\equiv k+10\pmod{2k}$ and $T^2\equiv k^2+20k+100\equiv k^2+100$. Modulo $2k$, $k^2\equiv0$ if $k$ is even and $k^2\equiv k$ if $k$ is odd. For even $k$ we would need $2k\mid83$, impossible. For odd $k$ we need $2k\mid k+83$, so $k\mid83$. Since $m>17$ rules out $k=1$, only $k=83$ remains, and it works: $2\cdot83\mid166$. So $m=166$ and $n=161$.
 
-__Answer.__ $78+161=\boxed{239}$. The shortcut $T\equiv10$ finds only $n=78$. Check $n=161$: $T=13041\equiv93\pmod{166}$ and $93^2=8649=52\cdot166+17$.`
+__Answer.__ $78+161=\boxed{239}$. The shortcut $T\equiv10$ finds only $n=78$. Check $n=161$: $T=13{,}041\equiv93\pmod{166}$ and $93^2=8{,}649=52\cdot166+17$.`
     },
     "e-pumac22": {
       kind: "example",
@@ -698,7 +698,7 @@ This is an integer exactly when $n+1\mid12$, so $n+1\in\{2,3,4,6,12\}$: five val
       slug: "2005-amc-10b-22",
       prompt: "Enter the letter of your choice.",
       answer: "C",
-      solution: String.raw`$\dfrac{n!}{n(n+1)/2}=\dfrac{2\,(n-1)!}{n+1}$. If $n+1$ is an odd prime $p$, then $p\nmid2\,(p-2)!$, so the quotient is not an integer. Otherwise it is: $n+1=2$ gives $1$. If $n+1=ab$ with $1<a<b$, then $a$ and $b$ are different factors of $(n-1)!$. If $n+1=q^2$ with $q$ an odd prime, then $q$ and $2q$ are factors of $(n-1)!$, as in $\frac{2\cdot7!}9=1120$, and $n+1=4$ gives $\frac{2\cdot2!}4=1$. For $n\le24$ the bad values are $n+1\in\{3,5,7,11,13,17,19,23\}$, so $24-8=16$ values work: $\boxed{\textbf{(C)}}$.`
+      solution: String.raw`$\dfrac{n!}{n(n+1)/2}=\dfrac{2\,(n-1)!}{n+1}$. If $n+1$ is an odd prime $p$, then $p\nmid2\,(p-2)!$, so the quotient is not an integer. Otherwise it is: $n+1=2$ gives $1$. If $n+1=ab$ with $1<a<b$, then $a$ and $b$ are different factors of $(n-1)!$. If $n+1=q^2$ with $q$ an odd prime, then $q$ and $2q$ are factors of $(n-1)!$, as in $\frac{2\cdot7!}9=1{,}120$, and $n+1=4$ gives $\frac{2\cdot2!}4=1$. For $n\le24$ the bad values are $n+1\in\{3,5,7,11,13,17,19,23\}$, so $24-8=16$ values work: $\boxed{\textbf{(C)}}$.`
     },
     "p-sq32": {
       kind: "practice",
@@ -770,7 +770,7 @@ For $m=85=45+40$: $\tfrac59$ and $-\tfrac58$ have cross product $5\cdot8+5\cdot9
       kind: "practice",
       answer: "7/9",
       problem: String.raw`A probability $p=a/b$ in lowest terms with $0\le a\le b\le10$ is computed modulo the prime $211$, and the result is $118$. Find $p$.`,
-      solution: String.raw`The box $|a|\le10$, $1\le b\le10$ has $2AB=200<211$, so $p$ is determined. With $a=118b-211k$, $k\le(1180+10)/211<6$, and $k=0$ would need $b\le\tfrac{10}{118}$. The intervals $\frac{211k-10}{118}\le b\le\frac{211k+10}{118}$ are $[1.70,1.87]$, $[3.49,3.66]$, $[5.28,5.45]$, $[7.07,7.24]$ for $k=1,2,3,4$, with no integer, and $[8.86,9.03]$ for $k=5$, giving $b=9$ and $a=1062-1055=7$. So $p=\tfrac79$.`
+      solution: String.raw`The box $|a|\le10$, $1\le b\le10$ has $2AB=200<211$, so $p$ is determined. With $a=118b-211k$, $k\le(1{,}180+10)/211<6$, and $k=0$ would need $b\le\tfrac{10}{118}$. The intervals $\frac{211k-10}{118}\le b\le\frac{211k+10}{118}$ are $[1.70,1.87]$, $[3.49,3.66]$, $[5.28,5.45]$, $[7.07,7.24]$ for $k=1,2,3,4$, with no integer, and $[8.86,9.03]$ for $k=5$, giving $b=9$ and $a=1{,}062-1{,}055=7$. So $p=\tfrac79$.`
     },
     "p-amc22": {
       kind: "practice",
@@ -841,7 +841,7 @@ __Cancel the unit.__ $2^k$ is a unit modulo $67$, so $67$ divides the entry exac
     "r-gcd": {
       kind: "practice",
       answer: "373",
-      problem: String.raw`For how many integers $1\le n\le1000$ is the fraction $\dfrac{n^2+2}{n+7}$ not in lowest terms?`,
+      problem: String.raw`For how many integers $1\le n\le1{,}000$ is the fraction $\dfrac{n^2+2}{n+7}$ not in lowest terms?`,
       solution: String.raw`A common divisor divides $n^2+2-(n+7)(n-7)=51=3\cdot17$. By {{ref:elim}} each prime factor occurs exactly when $n\equiv-7$ modulo it, since then $n^2+2\equiv51\equiv0$. So the fraction is not reduced when $n\equiv2\pmod3$ ($333$ values) or $n\equiv10\pmod{17}$ ($59$ values); both hold when $n\equiv44\pmod{51}$ ($19$ values). The count is $333+59-19=373$.`
     },
     "r-sq144": {
@@ -899,7 +899,7 @@ __Which $k$.__ $f(k)$ has only the prime factors $2,3,5,7$, so $k=2^a3^b5^c7^d$,
 
 __The factor $2$.__ $v_2(f(k))$ is the exponent from $2^8$ plus the number of odd primes contributing a $2$, which is $3$ when $c\le4$ and $2$ when $c=5$. For $a\le3$ there is room to spare. For $a\ge4$ the condition is $a\le4+3=7$ when $c\le4$ and $a\le6$ when $c=5$. So $a$ has $8$ choices when $c\le4$ and $7$ when $c=5$.
 
-__Count.__ $(5\cdot8+1\cdot7)\cdot5\cdot6=47\cdot30=\boxed{1410}$.`
+__Count.__ $(5\cdot8+1\cdot7)\cdot5\cdot6=47\cdot30=\boxed{1{,}410}$.`
     },
     "h-pumac23": {
       kind: "practice",
@@ -919,7 +919,7 @@ __Case $r_2=1$: the primes of $P$.__ The values $k-1$ for $k\notin P$ are taken,
 
 __Each assignment is one class.__ Set $n\equiv-1$ modulo the largest power of each prime up to $50$, and $n\equiv r_p\pmod p$ for $p\in P$; each $p\in P$ has no other multiple up to $100$, so these moduli are coprime and the CRT gives one class modulo $L$. For $k\notin P$, $k$ divides the product of the first kind, so $r_k=k-1$, and the remainders are distinct by construction.
 
-__Total.__ $2^{10}+1=\boxed{1025}$.`
+__Total.__ $2^{10}+1=\boxed{1{,}025}$.`
     },
     "h-aime12": {
       kind: "practice",

@@ -11,7 +11,7 @@ Start with a search. Which pairs of positive integers $x\le y$ satisfy $x^2+y^2+
 
 {{item:c-open}}
 
-The search finds eight pairs below $1000$ and suggests a rule: each pair $(x,y)$ leads to $(y,3y-x)$. But no search shows that the rule produces every solution. A ninth pair, unrelated to the others, could appear at $y=10^9$. Section 4 proves that it cannot, by running the rule backwards. From any solution, the move $(x,y)\to(3x-y,x)$ gives a smaller solution, until $(1,1)$ is reached. The proof needs two facts about the reverse move: it produces positive integers, and it strictly decreases. Both are inequalities, and the chapter keeps returning to the same two questions. What must decrease, and which assumptions make the step legal?
+The search finds eight pairs below $1{,}000$ and suggests a rule: each pair $(x,y)$ leads to $(y,3y-x)$. But no search shows that the rule produces every solution. A ninth pair, unrelated to the others, could appear at $y=10^9$. Section 4 proves that it cannot, by running the rule backwards. From any solution, the move $(x,y)\to(3x-y,x)$ gives a smaller solution, until $(1,1)$ is reached. The proof needs two facts about the reverse move: it produces positive integers, and it strictly decreases. Both are inequalities, and the chapter keeps returning to the same two questions. What must decrease, and which assumptions make the step legal?
 
 The other sections make the same demand on finite problems. A count of solutions of a linear equation needs exact endpoints (Section 1). A reciprocal equation is classified by divisors without listing them (Section 2). A quadratic form is parametrized completely, including the point the parametrization misses (Section 3). The largest sum that several coin values cannot make is certified by a table that proves its own minimality (Section 5). Section 6 uses orders and valuations to cut an exponential equation down to a finite search.
 
@@ -205,7 +205,7 @@ With three variables, each variable has its own move. In Markov's equation $x^2+
 
 ### Bound first, then search
 
-A finite solution set calls for two parts. The bound must be complete: it covers every case, including every ordering of the variables. Only then does a search finish the problem, and the search checks every surviving candidate. Useful bounds come from comparing a product with a sum, from the AM-GM inequality (A2.11.1), and from the ordering of the variables.
+A finite solution set calls for two parts. The bound must be complete: it covers every case, including every ordering of the variables. Only then does a search finish the problem, and the search checks every surviving candidate. Useful bounds come from comparing a product with a sum, from the AM–GM inequality (A2.11.1), and from the ordering of the variables.
 
 ### Practice
 
@@ -329,20 +329,20 @@ Chapter N3.7 replaces the integer descent step by multiplication by a unit: the 
       kind: "example",
       title: "A search for $x^2+y^2+1=3xy$",
       answer: "8",
-      problem: String.raw`Find all pairs of positive integers $(x,y)$ with $x\le y\le1000$ and $x^2+y^2+1=3xy$. How many are there?`,
+      problem: String.raw`Find all pairs of positive integers $(x,y)$ with $x\le y\le1{,}000$ and $x^2+y^2+1=3xy$. How many are there?`,
       solution: String.raw`__A quadratic in $y$.__ For fixed $x$, $y^2-3x\cdot y+\left(x^2+1\right)=0$, with discriminant $9x^2-4\left(x^2+1\right)=5x^2-4$. So $y=\frac{3x\pm\sqrt{5x^2-4}}2$, and $5x^2-4$ must be a perfect square.
 
-__The search.__ $x=1$ gives $1$ and $y=1$ or $2$. $x=2$ gives $16$ and $y=1$ or $5$. $x=5$ gives $121$ and $y=2$ or $13$. $x=13$ gives $841=29^2$ and $y=5$ or $34$. Checking every $x\le1000$ finds $5x^2-4$ square only for $x=1,2,5,13,34,89,233,610$, and the pairs with $x\le y\le1000$ are
+__The search.__ $x=1$ gives $1$ and $y=1$ or $2$. $x=2$ gives $16$ and $y=1$ or $5$. $x=5$ gives $121$ and $y=2$ or $13$. $x=13$ gives $841=29^2$ and $y=5$ or $34$. Checking every $x\le1{,}000$ finds $5x^2-4$ square only for $x=1,2,5,13,34,89,233,610$, and the pairs with $x\le y\le1{,}000$ are
 $$\begin{gathered}(1,1),(1,2),(2,5),(5,13),\\(13,34),(34,89),(89,233),(233,610),\end{gathered}$$
 so there are $\boxed{8}$. The next pair, $(610,1597)$, is too large.
 
-__A pattern.__ In each pair the larger entry of one pair is the smaller entry of the next, and the new entry is $3y-x$: $3\cdot5-2=13$, $3\cdot13-5=34$. The entries are the Fibonacci numbers $F_1,F_3,F_5,\dots$. A check up to $1000$ cannot show that the pattern continues forever, or that nothing else appears; Section 4 proves both.`
+__A pattern.__ In each pair the larger entry of one pair is the smaller entry of the next, and the new entry is $3y-x$: $3\cdot5-2=13$, $3\cdot13-5=34$. The entries are the Fibonacci numbers $F_1,F_3,F_5,\dots$. A check up to $1{,}000$ cannot show that the pattern continues forever, or that nothing else appears; Section 4 proves both.`
     },
     "c-open": {
       kind: "checkpoint",
       answer: "1597",
       q: String.raw`Apply the rule $(x,y)\to(y,3y-x)$ to $(233,610)$. What is the larger entry of the new pair? Check that the new pair satisfies $x^2+y^2+1=3xy$.`,
-      solution: String.raw`$3\cdot610-233=\boxed{1597}$. Check: $610^2+1597^2+1=372100+2550409+1=2922510$ and $3\cdot610\cdot1597=2922510$.`
+      solution: String.raw`$3\cdot610-233=\boxed{1{,}597}$. Check: $610^2+1{,}597^2+1=372{,}100+2{,}550{,}409+1=2{,}922{,}510$ and $3\cdot610\cdot1{,}597=2{,}922{,}510$.`
     },
     "e-smt23": {
       kind: "example",
@@ -357,31 +357,31 @@ __The minimum.__ There is only one positive solution, so the minimum of $x+y$ is
     "c-lin": {
       kind: "checkpoint",
       answer: "13",
-      q: String.raw`How many solutions in positive integers does $7x+11y=1000$ have?`,
-      solution: String.raw`Modulo $11$, $1000\equiv10$, and $7^{-1}\equiv8$ ($56\equiv1$), so $x\equiv80\equiv3$. With $x=3$, $y=\frac{979}{11}=89$. So $x=3+11t$, $y=89-7t$, and positivity needs $0\le t\le12$: $\boxed{13}$ solutions.`
+      q: String.raw`How many solutions in positive integers does $7x+11y=1{,}000$ have?`,
+      solution: String.raw`Modulo $11$, $1{,}000\equiv10$, and $7^{-1}\equiv8$ ($56\equiv1$), so $x\equiv80\equiv3$. With $x=3$, $y=\frac{979}{11}=89$. So $x=3+11t$, $y=89-7t$, and positivity needs $0\le t\le12$: $\boxed{13}$ solutions.`
     },
     "e-band": {
       kind: "example",
       title: "A residue condition on a linear family",
       answer: "2",
-      problem: String.raw`How many pairs of positive integers $(x,y)$ satisfy $7x+12y=1000$ and $x\equiv3\pmod5$? Show that none of the positive solutions has $x\equiv y\equiv3\pmod5$.`,
-      solution: String.raw`__The family.__ $(4,81)$ is a solution: $28+972=1000$. By {{ref:lin}}, $x=4+12t$ and $y=81-7t$, a step of $+12$ in $x$ and $-7$ in $y$. Positivity needs $t\ge0$ and $81-7t\ge1$, that is, $0\le t\le11$: twelve positive solutions.
+      problem: String.raw`How many pairs of positive integers $(x,y)$ satisfy $7x+12y=1{,}000$ and $x\equiv3\pmod5$? Show that none of the positive solutions has $x\equiv y\equiv3\pmod5$.`,
+      solution: String.raw`__The family.__ $(4,81)$ is a solution: $28+972=1{,}000$. By {{ref:lin}}, $x=4+12t$ and $y=81-7t$, a step of $+12$ in $x$ and $-7$ in $y$. Positivity needs $t\ge0$ and $81-7t\ge1$, that is, $0\le t\le11$: twelve positive solutions.
 
 __The residue condition.__ $x=4+12t\equiv4+2t\pmod5$, so $x\equiv3$ means $2t\equiv4$, that is, $t\equiv2\pmod5$. In $0\le t\le11$ this gives $t=2$ and $t=7$: the solutions $(28,67)$ and $(88,32)$. So there are $\boxed{2}$.
 
-__An empty intersection.__ $y=81-7t\equiv1-2t\pmod5$, so $y\equiv3$ means $t\equiv4\pmod5$. That class does not meet $t\equiv2$, whatever the interval. The reason lies in the equation: $x\equiv y\equiv3$ would give $7x+12y\equiv2\cdot3+2\cdot3\equiv2\pmod5$, while $1000\equiv0$. {{ref:fig:band}} shows the twelve solutions and the two in the class.`
+__An empty intersection.__ $y=81-7t\equiv1-2t\pmod5$, so $y\equiv3$ means $t\equiv4\pmod5$. That class does not meet $t\equiv2$, whatever the interval. The reason lies in the equation: $x\equiv y\equiv3$ would give $7x+12y\equiv2\cdot3+2\cdot3\equiv2\pmod5$, while $1{,}000\equiv0$. {{ref:fig:band}} shows the twelve solutions and the two in the class.`
     },
     "c-xy": {
       kind: "checkpoint",
       answer: "1",
-      q: String.raw`How many positive solutions of $7x+12y=1000$ have both $x>y$ and $x\equiv3\pmod5$?`,
+      q: String.raw`How many positive solutions of $7x+12y=1{,}000$ have both $x>y$ and $x\equiv3\pmod5$?`,
       solution: String.raw`$x>y$ means $4+12t>81-7t$, that is, $19t>77$, so $t\ge5$. With $t\equiv2\pmod5$ and $t\le11$, only $t=7$ remains: $(88,32)$, so $\boxed{1}$.`
     },
     "p-first": {
       kind: "practice",
       title: "The first bound with room for three",
       answer: "1002",
-      problem: String.raw`Find the least integer $N\ge1000$ for which $7x+12y=N$ has at least three solutions in positive integers $(x,y)$ with $x\equiv3\pmod5$.`,
+      problem: String.raw`Find the least integer $N\ge1{,}000$ for which $7x+12y=N$ has at least three solutions in positive integers $(x,y)$ with $x\equiv3\pmod5$.`,
       solution: String.raw`__The class of $x$.__ Modulo $12$, $7x\equiv N$ and $7^{-1}\equiv7$ ($49\equiv1$), so $x\equiv7N\pmod{12}$. With $x\equiv3\pmod5$, $x$ lies in one class modulo $60$. Let $x_0$ be its least positive member, $1\le x_0\le60$.
 
 __Room for three.__ The admissible solutions are $x=x_0+60s$, and $y=\frac{N-7x}{12}$ falls by $35$ at each step. There are at least three positive ones exactly when the third, $x=x_0+120$, has $y\ge1$:
@@ -389,11 +389,11 @@ $$7\left(x_0+120\right)+12\le N,$$
 that is, $N\ge7x_0+852$.
 
 __The first $N$.__
-- $N=1000$: $7N\equiv4\pmod{12}$, and $x\equiv4\pmod{12}$, $x\equiv3\pmod5$ give $x_0=28$. The bound $7\cdot28+852=1048$ exceeds $1000$.
-- $N=1001$: $7N\equiv11$, so $x_0=23$, and $161+852=1013>1001$.
-- $N=1002$: $7N\equiv6$, so $x_0=18$, and $126+852=978\le1002$.
+- $N=1{,}000$: $7N\equiv4\pmod{12}$, and $x\equiv4\pmod{12}$, $x\equiv3\pmod5$ give $x_0=28$. The bound $7\cdot28+852=1{,}048$ exceeds $1{,}000$.
+- $N=1{,}001$: $7N\equiv11$, so $x_0=23$, and $161+852=1{,}013>1{,}001$.
+- $N=1{,}002$: $7N\equiv6$, so $x_0=18$, and $126+852=978\le1{,}002$.
 
-The three solutions for $N=1002$ are $(18,73)$, $(78,38)$ and $(138,3)$. So $N=\boxed{1002}$.`
+The three solutions for $N=1{,}002$ are $(18,73)$, $(78,38)$ and $(138,3)$. So $N=\boxed{1{,}002}$.`
     },
     "c-3var": {
       kind: "checkpoint",
@@ -415,9 +415,9 @@ $$13+11+10+8+7+5+4+2+1=\boxed{61}.$$`
       answer: "153",
       solution: String.raw`__An exchange.__ The coins are $5^{4-i}2^i$ for $i=0,\dots,4$, and two coins of one kind are worth five of the next: $2\cdot5^{4-i}2^i=5\cdot5^{3-i}2^{i+1}$. Each such exchange keeps the total and adds $3$ coins. So in a maximal choice, $a,b,c,d\le1$.
 
-__Parity.__ $625a$ is the only odd term, and $15^3=3375$ is odd, so $a=1$. Then $250b+100c+40d+16e=2750$ with $b,c,d\in\{0,1\}$.
+__Parity.__ $625a$ is the only odd term, and $15^3=3{,}375$ is odd, so $a=1$. Then $250b+100c+40d+16e=2{,}750$ with $b,c,d\in\{0,1\}$.
 
-__Modulo $16$.__ $2750\equiv14$, and $250\equiv10$, $100\equiv4$, $40\equiv8$. So $10b+4c+8d\equiv14\pmod{16}$. The left side is $\equiv2b\pmod4$, so $b=1$, and then $4c+8d\equiv4$, so $c=1$ and $d=0$. Then $16e=2750-350=2400$, $e=150$.
+__Modulo $16$.__ $2{,}750\equiv14$, and $250\equiv10$, $100\equiv4$, $40\equiv8$. So $10b+4c+8d\equiv14\pmod{16}$. The left side is $\equiv2b\pmod4$, so $b=1$, and then $4c+8d\equiv4$, so $c=1$ and $d=0$. Then $16e=2{,}750-350=2{,}400$, $e=150$.
 
 __Total.__ $1+1+1+0+150=\boxed{153}$.`
     },
@@ -500,7 +500,7 @@ __One entry equal to $1$.__ The others satisfy $\frac1y+\frac1z=\frac1{2017}$, s
 
 __No entry equal to $1$.__ If all entries are at least $3$, the sum is at most $1$. So some entry is $2$, say $x=2$, and $\frac1y+\frac1z=\frac12+\frac1{2017}$ with $2\le y\le z$. If $y\ge4$, the left side is at most $\frac12$. If $y=3$, then $\frac1z=\frac16+\frac1{2017}$, so $z<6$; but $\frac1z-\frac16$ is $\frac16$, $\frac1{12}$ or $\frac1{30}$ for $z=3,4,5$. So $y=2$ and $z=2017$: $3$ triples, the arrangements of $(2,2,2017)$.
 
-__The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\left(1+8068\right)\right]=3\cdot8152719=24458157$, and the second gives $3\cdot2021=6063$. The total $24464220$ leaves remainder $\boxed{220}$.`
+__The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\left(1+8068\right)\right]=3\cdot8{,}152{,}719=24{,}458{,}157$, and the second gives $3\cdot2021=6063$. The total $24{,}464{,}220$ leaves remainder $\boxed{220}$.`
     },
     "p-chmmc26": {
       kind: "practice",
@@ -508,11 +508,11 @@ __The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\le
       answer: "3",
       solution: String.raw`__Clear denominators.__ $\frac1c=\frac1{2026}-\frac a{b^2}=\frac D{2026b^2}$ with $D=b^2-2026a$. So $D>0$ and $D\mid2026b^2$. Since $b^2=D+2026a$, $D\mid2026\left(D+2026a\right)$ gives $D\mid2026^2a$.
 
-__$a=1$.__ $D$ divides $2026^2=4\cdot1013^2$ ($1013$ is prime), and $b^2=2026+D$. The nine divisors give $b^2\in\{2027,2028,2030,3039,4052,6078,1028195,2054364,4106702\}$, and none is a square ($45^2=2025$, $46^2=2116$, $55^2=3025$, $56^2=3136$, $63^2=3969$, $64^2=4096$, $77^2=5929$, $78^2=6084$, $1014^2=1028196$, $1433^2=2053489$, $1434^2=2056356$, $2026^2=4104676$, $2027^2=4108729$).
+__$a=1$.__ $D$ divides $2026^2=4\cdot1013^2$ ($1013$ is prime), and $b^2=2026+D$. The nine divisors give $b^2\in\{2027,2028,2030,3039,4052,6078,1028195,2054364,4106702\}$, and none is a square ($45^2=2025$, $46^2=2116$, $55^2=3025$, $56^2=3136$, $63^2=3969$, $64^2=4096$, $77^2=5929$, $78^2=6084$, $1014^2=1{,}028{,}196$, $1433^2=2{,}053{,}489$, $1434^2=2{,}056{,}356$, $2026^2=4{,}104{,}676$, $2027^2=4{,}108{,}729$).
 
-__$a=2$.__ $D\mid8\cdot1013^2$ and $b^2=4052+D$. The twelve divisors give $4053$, $4054$, $4056$, $4060$, $5065$, $6078$, $8104$, $12156$, $1030221$, $2056390$, $4108728$ and $8213404$. None is a square: they lie strictly between $63^2$ and $64^2$, $71^2$ and $72^2$, $77^2$ and $78^2$, $90^2$ and $91^2$, $110^2$ and $111^2$, $1014^2$ and $1015^2$, $1434^2$ and $1435^2$, $2026^2$ and $2027^2$, $2865^2$ and $2866^2$.
+__$a=2$.__ $D\mid8\cdot1013^2$ and $b^2=4052+D$. The twelve divisors give $4053$, $4054$, $4056$, $4060$, $5065$, $6078$, $8104$, $12{,}156$, $1{,}030{,}221$, $2{,}056{,}390$, $4{,}108{,}728$ and $8{,}213{,}404$. None is a square: they lie strictly between $63^2$ and $64^2$, $71^2$ and $72^2$, $77^2$ and $78^2$, $90^2$ and $91^2$, $110^2$ and $111^2$, $1014^2$ and $1015^2$, $1434^2$ and $1435^2$, $2026^2$ and $2027^2$, $2865^2$ and $2866^2$.
 
-__$a=3$.__ $b=78$ gives $D=6084-6078=6$, and $c=\frac{2026\cdot6084}6=2054364$. So the least $a$ is $\boxed{3}$.`
+__$a=3$.__ $b=78$ gives $D=6084-6078=6$, and $c=\frac{2026\cdot6084}6=2{,}054{,}364$. So the least $a$ is $\boxed{3}$.`
     },
     "p-umd18": {
       kind: "practice",
@@ -545,7 +545,7 @@ __Total.__ $34+1=35$, answer $\boxed{\text{(D)}}$.`
 
 __The second case fails.__ It gives $2b^2=p(p+1)$. For $p=2$, $b^2=3$. For odd $p$, $p\mid b$, so $p^2\mid2b^2=p(p+1)$, which forces $p\mid p+1$.
 
-__The first case.__ $2b^2=p^3+1$. Try the primes in order: $p^3+1$ is $9$, $28$, $126$, $344$, $1332$, $2198$, $4914$, $6860$ for $p=2,\dots,19$, and half of each even one is $14$, $63$, $172$, $666$, $1099$, $2457$, $3430$, none a square. For $p=23$, $\frac{12168}2=6084=78^2$, with $a=78^2-1=6083$. So $p=\boxed{23}$.`
+__The first case.__ $2b^2=p^3+1$. Try the primes in order: $p^3+1$ is $9$, $28$, $126$, $344$, $1{,}332$, $2{,}198$, $4{,}914$, $6{,}860$ for $p=2,\dots,19$, and half of each even one is $14$, $63$, $172$, $666$, $1{,}099$, $2{,}457$, $3{,}430$, none a square. For $p=23$, $\frac{12{,}168}2=6{,}084=78^2$, with $a=78^2-1=6{,}083$. So $p=\boxed{23}$.`
     },
     "e-120": {
       kind: "example",
@@ -614,7 +614,7 @@ The total is $\boxed{23}$; the first few are $(1,2,3)$, $(7,4,9)$, $(7,6,11)$, $
 
 __Complete the square.__ $4\cdot2011=(2a+b)^2+3b^2=8044$, so $3b^2\le8044$ and $|b|\le51$. By symmetry take $b\ge0$. Among $b=0,\dots,51$, $8044-3b^2$ is a square only for $b=10$ ($7744=88^2$), $b=39$ ($3481=59^2$) and $b=49$ ($841=29^2$).
 
-__The roots.__ $b=10$ and $2a+10=\pm88$ give $a=39$ or $a=-49$; in both cases the three roots are $\{39,10,-49\}$. The other values of $b$ give the same set, up to order and sign. So $|a|+|b|+|c|=39+10+49=\boxed{98}$, and $m=-abc=-(39\cdot10\cdot(-49))=19110$.`
+__The roots.__ $b=10$ and $2a+10=\pm88$ give $a=39$ or $a=-49$; in both cases the three roots are $\{39,10,-49\}$. The other values of $b$ give the same set, up to order and sign. So $|a|+|b|+|c|=39+10+49=\boxed{98}$, and $m=-abc=-(39\cdot10\cdot(-49))=19{,}110$.`
     },
     "e-hmmt17": {
       kind: "example",
@@ -637,20 +637,20 @@ The next entries, $3\cdot90-1-35=234$ and $4\cdot77-1-21=286$, exceed $100$. Eve
       kind: "practice",
       title: "A second Vieta equation",
       answer: "6",
-      problem: String.raw`How many pairs of positive integers $(x,y)$ with $x\le y\le1000$ have $x^2+y^2+2$ divisible by $xy$?`,
+      problem: String.raw`How many pairs of positive integers $(x,y)$ with $x\le y\le1{,}000$ have $x^2+y^2+2$ divisible by $xy$?`,
       solution: String.raw`__The jump.__ Write $x^2+y^2+2=kxy$. By {{ref:jump}}, $y'=kx-y=\frac{x^2+2}y$ is a positive integer.
 
 __Descent.__ Let $x<y$. For $x\ge3$, $y'\le\frac{x^2+2}{x+1}=x-1+\frac3{x+1}<x$. For $x=1$, $y\mid3$, so $y=3$ and $y'=1$. For $x=2$, $y\mid6$ with $y\ge3$, but $(2,3)$ and $(2,6)$ give $15$ and $42$, not multiples of $6$ and $12$. So the descent $(x,y)\to(y',x)$ always continues and ends at a seed with $x=y$.
 
 __The seed.__ $2x^2+2=kx^2$ gives $x^2\mid2$, so $x=1$ and $k=4$.
 
-__The chain.__ From $(1,1)$ the reverse move $(x,y)\to(y,4y-x)$ gives $(1,3)$, $(3,11)$, $(11,41)$, $(41,153)$, $(153,571)$, $(571,2131)$. Together with $(1,1)$, six pairs have $y\le1000$: $\boxed{6}$.`
+__The chain.__ From $(1,1)$ the reverse move $(x,y)\to(y,4y-x)$ gives $(1,3)$, $(3,11)$, $(11,41)$, $(41,153)$, $(153,571)$, $(571,2131)$. Together with $(1,1)$, six pairs have $y\le1{,}000$: $\boxed{6}$.`
     },
     "e-markov": {
       kind: "example",
       title: "Markov triples in a box",
       answer: "13",
-      problem: String.raw`How many triples of positive integers $x\le y\le z\le1000$ satisfy $x^2+y^2+z^2=3xyz$?`,
+      problem: String.raw`How many triples of positive integers $x\le y\le z\le1{,}000$ satisfy $x^2+y^2+z^2=3xyz$?`,
       solution: String.raw`__The move.__ As a quadratic in $z$, the equation has roots $z$ and $z'=3xy-z=\frac{x^2+y^2}z$. So $(x,y,z')$ is a positive integer solution.
 
 __Descent.__ Let $f(t)=t^2-3xyt+x^2+y^2$, whose roots are $z$ and $z'$. Then
@@ -667,13 +667,13 @@ __The tree.__ Run the moves backwards. From a sorted triple $(x,y,z)$ the new tr
 - from $(2,29,169)$: $(2,169,985)$;
 - along the edge $x=1$: $(1,34,89)$, $(1,89,233)$, $(1,233,610)$.
 
-Every other new triple exceeds $1000$; for instance $(13,34,1325)$ and $(1,610,1597)$. With the two seeds the count is $\boxed{13}$.`
+Every other new triple exceeds $1{,}000$; for instance $(13,34,1325)$ and $(1,610,1597)$. With the two seeds the count is $\boxed{13}$.`
     },
     "c-markov": {
       kind: "checkpoint",
       answer: "14701",
       q: String.raw`In the Markov triple $(2,29,169)$, replace $2$ by the other root of the quadratic in that variable. What is the new entry?`,
-      solution: String.raw`The other root is $3\cdot29\cdot169-2=14703-2=\boxed{14701}$, and it is the new largest entry, so this triple lies outside the box of {{ref:e-markov}}. Check: $29^2+169^2+14701^2=216148803=3\cdot29\cdot169\cdot14701$.`
+      solution: String.raw`The other root is $3\cdot29\cdot169-2=14{,}703-2=\boxed{14{,}701}$, and it is the new largest entry, so this triple lies outside the box of {{ref:e-markov}}. Check: $29^2+169^2+14{,}701^2=216{,}148{,}803=3\cdot29\cdot169\cdot14{,}701$.`
     },
     "p-hmmt09": {
       kind: "practice",
@@ -694,7 +694,7 @@ __Total.__ $1+25+80+10=\boxed{116}$.`
       kind: "practice",
       slug: "2024-girls-in-math-at-yale-individual-8",
       answer: "227",
-      solution: String.raw`__A bound before the search.__ By the AM-GM inequality, $\left(\prod\frac1{k_i}\right)^{1/n}\le\frac1n\sum\frac1{k_i}=\frac1n$, so $\prod k_i\ge n^n$. As $5^5=3125>2024$, $n\le4$.
+      solution: String.raw`__A bound before the search.__ By the AM–GM inequality, $\left(\prod\frac1{k_i}\right)^{1/n}\le\frac1n\sum\frac1{k_i}=\frac1n$, so $\prod k_i\ge n^n$. As $5^5=3125>2024$, $n\le4$.
 
 __$n\le3$.__ $n=1$: $(1)$. $n=2$: $\{2,2\}$, one tuple. $n=3$: $\{3,3,3\}$, $\{2,4,4\}$, $\{2,3,6\}$, giving $1+3+6=10$ tuples.
 

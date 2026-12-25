@@ -372,7 +372,7 @@ __Not in the chain.__ The chain of $4+\sqrt3\approx5.73$ is $\dots,\ 5-2\sqrt3\a
       kind: "checkpoint",
       answer: "40",
       q: String.raw`Multiply $4+\sqrt3$, of norm $13$, by $7+4\sqrt3$, of norm $1$. Enter $x$ of the product $x+y\sqrt3$.`,
-      solution: String.raw`$28+16\sqrt3+7\sqrt3+12=40+23\sqrt3$, and $1600-3\cdot529=13$. So $x=40$.`
+      solution: String.raw`$28+16\sqrt3+7\sqrt3+12=40+23\sqrt3$, and $1{,}600-3\cdot529=13$. So $x=40$.`
     },
     "e-normalize": {
       kind: "example",
@@ -383,7 +383,7 @@ __Not in the chain.__ The chain of $4+\sqrt3\approx5.73$ is $\dots,\ 5-2\sqrt3\a
 $$\begin{aligned}\left(41+29\sqrt2\right)\left(3-2\sqrt2\right)&=7+5\sqrt2\approx14.07,\\\left(7+5\sqrt2\right)\left(3-2\sqrt2\right)&=1+\sqrt2\approx2.41.\end{aligned}$$
 The first is still at least $\varepsilon\approx5.83$, and the second lies in $[1,\varepsilon)$. So $k=\boxed{2}$ and the normalized number is $1+\sqrt2$.
 
-__The norm survives.__ $N\left(41+29\sqrt2\right)=1681-1682=-1$, and $N\left(1+\sqrt2\right)=-1$ too. Normalizing by a norm-one unit never changes the norm, so $41+29\sqrt2$ is not a power of $\varepsilon$. Section 2 shows that it is a power of $1+\sqrt2$.`
+__The norm survives.__ $N\left(41+29\sqrt2\right)=1{,}681-1{,}682=-1$, and $N\left(1+\sqrt2\right)=-1$ too. Normalizing by a norm-one unit never changes the norm, so $41+29\sqrt2$ is not a power of $\varepsilon$. Section 2 shows that it is a power of $1+\sqrt2$.`
     },
     "c-norm": {
       kind: "checkpoint",
@@ -398,7 +398,7 @@ __The norm survives.__ $N\left(41+29\sqrt2\right)=1681-1682=-1$, and $N\left(1+\
       problem: String.raw`Write $\left(4+\sqrt3\right)\left(2+\sqrt3\right)^3=x+y\sqrt3$ and check that $x^2-3y^2=13$. Enter $x$.`,
       solution: String.raw`$\left(2+\sqrt3\right)^2=7+4\sqrt3$ and $\left(7+4\sqrt3\right)\left(2+\sqrt3\right)=26+15\sqrt3$. Then
 $$\left(4+\sqrt3\right)\left(26+15\sqrt3\right)=149+86\sqrt3,$$
-and $149^2-3\cdot86^2=22201-22188=13$. So $x=\boxed{149}$.`
+and $149^2-3\cdot86^2=22{,}201-22{,}188=13$. So $x=\boxed{149}$.`
     },
     "p-units2": {
       kind: "practice",
@@ -422,7 +422,7 @@ __Least.__ For $y=1$ and $y=2$, $7y^2+1=8$ and $29$ are not squares. So $\vareps
 
 __All solutions.__ By {{ref:fund}} the positive solutions are $\varepsilon_1^k$ with $k\ge1$ (powers with $k\le0$ are at most $1$). Multiplying by $8+3\sqrt7$, that is, $(x,y)\to(8x+21y,\ 3x+8y)$:
 $$\begin{gathered}(8,3),\ (127,48),\ (2024,765),\\(32257,12192),\ (514088,194307),\end{gathered}$$
-and the next has $x=8193151$. So there are $\boxed{5}$.`
+and the next has $x=8{,}193{,}151$. So there are $\boxed{5}$.`
     },
     "c-thirteen": {
       kind: "checkpoint",
@@ -434,7 +434,7 @@ and the next has $x=8193151$. So there are $\boxed{5}$.`
       kind: "example",
       title: "A unit that misses solutions",
       answer: "3",
-      problem: String.raw`The least solution of $x^2-12y^2=1$ is $(7,2)$, and the solutions of that equation give solutions $(x,2y)$ of $x^2-3y^2=1$. Which solutions of $x^2-3y^2=1$ in positive integers with $x<1000$ are not obtained this way?`,
+      problem: String.raw`The least solution of $x^2-12y^2=1$ is $(7,2)$, and the solutions of that equation give solutions $(x,2y)$ of $x^2-3y^2=1$. Which solutions of $x^2-3y^2=1$ in positive integers with $x<1{,}000$ are not obtained this way?`,
       solution: String.raw`__The fundamental unit.__ For $D=3$, $y=1$ already works: $4-3=1$. So $\varepsilon_1=2+\sqrt3$, and the unit $7+2\sqrt{12}=7+4\sqrt3$ is $\varepsilon_1^2$.
 
 __The split.__ The positive solutions of $x^2-3y^2=1$ are $\varepsilon_1^k$, $k\ge1$:
@@ -452,7 +452,7 @@ then $(1351,780)$. By part 3 of {{ref:fund}}, the powers of $\varepsilon_1^2$ gi
       title: "When $x^2-Dy^2=-1$ has no solution",
       answer: "35",
       problem: String.raw`Find the least solution of $x^2-34y^2=1$ with $y\ge1$, and decide whether $x^2-34y^2=-1$ has a solution.`,
-      solution: String.raw`__The fundamental unit.__ For $y=1,\dots,6$, $34y^2+1=35,137,307,545,851,1225$, and only $1225=35^2$ is a square. So $\varepsilon_1=35+6\sqrt{34}$, and the answer to the first part is $x=\boxed{35}$.
+      solution: String.raw`__The fundamental unit.__ For $y=1,\dots,6$, $34y^2+1=35,137,307,545,851,1225$, and only $1{,}225=35^2$ is a square. So $\varepsilon_1=35+6\sqrt{34}$, and the answer to the first part is $x=\boxed{35}$.
 
 __The test.__ If a unit of norm $-1$ exists, part 2 of {{ref:fund}} gives $\varepsilon_1=\varepsilon_0^2$. Conversely, if $\varepsilon_1=\eta^2$ for a unit $\eta>1$, then $N(\eta)=-1$, since a norm-one unit $\eta$ with $1<\eta<\varepsilon_1$ cannot exist. So $x^2-34y^2=-1$ is solvable exactly when $35+6\sqrt{34}$ is the square of some $a+b\sqrt{34}$ with $a,b\ge1$. That needs $2ab=6$ and $a^2+34b^2=35$. The pairs $(a,b)=(1,3)$ and $(3,1)$ give $307$ and $43$. So there is no solution.
 
@@ -475,12 +475,12 @@ So $x=\boxed{9801}$.`
       kind: "practice",
       title: "Units $x+y\\sqrt5$ below $1000$",
       answer: "4",
-      problem: String.raw`How many numbers $\eta=x+y\sqrt5$ with integers $x$, $y$ and $x^2-5y^2=\pm1$ satisfy $1<\eta<1000$?`,
+      problem: String.raw`How many numbers $\eta=x+y\sqrt5$ with integers $x$, $y$ and $x^2-5y^2=\pm1$ satisfy $1<\eta<1{,}000$?`,
       solution: String.raw`__The least unit.__ $y=1$: $5-1=4=2^2$, so $2+\sqrt5$ is a unit of norm $-1$, and by {{ref:unitpos}} it is the least unit greater than $1$.
 
 __All units.__ By part 2 of {{ref:fund}}, the units greater than $1$ are $\left(2+\sqrt5\right)^k$ for $k\ge1$:
 $$2+\sqrt5,\ 9+4\sqrt5,\ 38+17\sqrt5,\ 161+72\sqrt5,$$
-about $4.24$, $17.9$, $76.0$ and $322$, and the next is about $1364$. So there are $\boxed{4}$.`
+about $4.24$, $17.9$, $76.0$ and $322$, and the next is about $1{,}364$. So there are $\boxed{4}$.`
     },
     "e-seeds7": {
       kind: "example",
@@ -508,7 +508,7 @@ __The second chain.__ $(3-\sqrt2)(3+2\sqrt2)=5+3\sqrt2$, so the chain of the see
       kind: "example",
       title: "Seeds with a negative coordinate",
       answer: "10",
-      problem: String.raw`Find the seeds of $x^2-3y^2=13$ for $\varepsilon=2+\sqrt3$, and count the solutions in positive integers with $x<1000$.`,
+      problem: String.raw`Find the seeds of $x^2-3y^2=13$ for $\varepsilon=2+\sqrt3$, and count the solutions in positive integers with $x<1{,}000$.`,
       solution: String.raw`__The box.__ $\varepsilon<3.74$, so $|x|<\frac{3.74+13}2<8.4$ and $|y|\sqrt3<8.4$: $|x|\le8$, $|y|\le4$. $x^2=13+3y^2$ gives $13,16,25,40,61$, so the candidates are $(\pm4,\pm1)$ and $(\pm5,\pm2)$.
 
 __The seeds.__ In $[1,3.74)$ lie $4-\sqrt3\approx2.27$ and $5-2\sqrt3\approx1.54$; $4+\sqrt3$ and $5+2\sqrt3$ are too large. Both seeds have $y<0$. One step up each chain swaps the two familiar solutions:
@@ -519,7 +519,7 @@ __The count.__ Here $n>0$, so every positive solution has $x>0$, and in each cha
 - chain of $5+2\sqrt3$: $x=5,16,59,220,821$;
 - chain of $4+\sqrt3$: $x=4,11,40,149,556$.
 
-The next members have $x=3064$ and $2075$. So there are $\boxed{10}$.`
+The next members have $x=3{,}064$ and $2{,}075$. So there are $\boxed{10}$.`
     },
     "c-chains": {
       kind: "checkpoint",
@@ -535,18 +535,18 @@ The next members have $x=3064$ and $2075$. So there are $\boxed{10}$.`
       problem: String.raw`How many solutions of $x^2-7y^2=2$ in positive integers have $x<10^4$?`,
       solution: String.raw`__The seeds.__ $\varepsilon_1=8+3\sqrt7<15.95$ ({{ref:e-seven}}), so a seed has $|x|<\frac{15.95+2}2<9$ and $|y|\sqrt7<9$: $|y|\le3$. $x^2=2+7y^2$ gives $2,9,30,65$, so the candidates are $(\pm3,\pm1)$. Only $3+\sqrt7\approx5.65$ lies in $[1,15.95)$; $3-\sqrt7\approx0.35$ is below $1$. One seed, one chain.
 
-__The chain.__ $(x,y)\to(8x+21y,\ 3x+8y)$ gives $(3,1)$, $(45,17)$, $(717,271)$, then $x=11427$. So there are $\boxed{3}$.`
+__The chain.__ $(x,y)\to(8x+21y,\ 3x+8y)$ gives $(3,1)$, $(45,17)$, $(717,271)$, then $x=11{,}427$. So there are $\boxed{3}$.`
     },
     "p-neg7": {
       kind: "practice",
       title: "$x^2-2y^2=-7$",
       answer: "7",
-      problem: String.raw`How many solutions of $x^2-2y^2=-7$ in positive integers have $x<1000$?`,
+      problem: String.raw`How many solutions of $x^2-2y^2=-7$ in positive integers have $x<1{,}000$?`,
       solution: String.raw`__The seeds.__ By {{ref:c-neg7}} they are $1+2\sqrt2$ and $-1+2\sqrt2$. Here $n<0$, so every positive solution has $y>0$, and $x$ changes sign at most once along a chain.
 
 __The chains.__ $(x,y)\to(3x+4y,\ 2x+3y)$:
-- from $(1,2)$: $(11,8)$, $(65,46)$, $(379,268)$, then $x=2209$;
-- from $(-1,2)$: $(5,4)$, $(31,22)$, $(181,128)$, then $x=1055$.
+- from $(1,2)$: $(11,8)$, $(65,46)$, $(379,268)$, then $x=2{,}209$;
+- from $(-1,2)$: $(5,4)$, $(31,22)$, $(181,128)$, then $x=1{,}055$.
 
 The first chain gives $4$ solutions with $x>0$ (including $(1,2)$) and the second $3$. So there are $\boxed{7}$.`
     },
@@ -567,7 +567,7 @@ __A check.__ The list reads the same backwards from $k=30$, as it should: $x_{-k
       kind: "checkpoint",
       answer: "3363",
       q: String.raw`The $x$-coordinates of $\left(3+2\sqrt2\right)^k$ begin $1,3,17,99,577$. Use the recurrence to find the next one.`,
-      solution: String.raw`$6\cdot577-99=3363$. Check: $\left(577+408\sqrt2\right)\left(3+2\sqrt2\right)=3363+2378\sqrt2$.`
+      solution: String.raw`$6\cdot577-99=3{,}363$. Check: $\left(577+408\sqrt2\right)\left(3+2\sqrt2\right)=3{,}363+2{,}378\sqrt2$.`
     },
     "e-zero": {
       kind: "example",
@@ -607,7 +607,7 @@ A check: the recurrence gives $F_3=\frac74+3=\frac{19}4$, and the invariant at $
 
 __The filter.__ $y_{k+1}=6y_k-y_{k-1}\equiv-y_{k-1}\pmod3$. In the first chain $y_0=1$ and $y_1=9$; in the second $y_0=-1$ and $y_1=3$. In both, $y_1\equiv0$ and $y_0\not\equiv0$, so $3\mid y_k$ exactly for odd $k$.
 
-__The count.__ The first chain has $x_k=3,13,75,437,2547,14845,86523,504293$ for $k=0,\dots,7$, then $2939235$. The second has $x_k=5,27,157,915,5333,31083,181165$ for $k=1,\dots,7$, then $1055907$. The odd $k$ are $1,3,5,7$ in each chain, so there are $\boxed{8}$.`
+__The count.__ The first chain has $x_k=3,13,75,437,2547,14845,86523,504293$ for $k=0,\dots,7$, then $2{,}939{,}235$. The second has $x_k=5,27,157,915,5333,31083,181165$ for $k=1,\dots,7$, then $1{,}055{,}907$. The odd $k$ are $1,3,5,7$ in each chain, so there are $\boxed{8}$.`
     },
     "p-bmt16": {
       kind: "practice",
@@ -624,14 +624,14 @@ __Modulo $100$.__ The remainders are $2,26,74,98,74,26,2,26,\dots$, with period 
       kind: "example",
       title: "Fractions just above $\\sqrt2$",
       answer: "4",
-      problem: String.raw`How many fractions $\frac xy$ with positive integers $x$, $y$ and $y\le1000$ satisfy $0<\frac xy-\sqrt2<\frac1{2y^2}$?`,
+      problem: String.raw`How many fractions $\frac xy$ with positive integers $x$, $y$ and $y\le1{,}000$ satisfy $0<\frac xy-\sqrt2<\frac1{2y^2}$?`,
       solution: String.raw`__The norm.__ Let $N=x^2-2y^2$. By {{ref:approx}}, $\frac xy>\sqrt2$ means $N>0$, and
 $$N=y\left(x+y\sqrt2\right)\left(\frac xy-\sqrt2\right)<\frac{x+y\sqrt2}{2y}.$$
 Since $\frac xy<\sqrt2+\frac12$, the right side is below $\sqrt2+\frac14<2$. So $N=1$.
 
 __The converse.__ If $N=1$, then $\frac xy-\sqrt2=\frac1{y\left(x+y\sqrt2\right)}$, which is below $\frac1{2y^2}$ exactly when $x+y\sqrt2>2y$. That holds, since $x>y$.
 
-__The count.__ The positive solutions of $x^2-2y^2=1$ are $\left(3+2\sqrt2\right)^k$: $y=2,12,70,408$, then $2378$. So there are $\boxed{4}$ fractions: $\frac32$, $\frac{17}{12}$, $\frac{99}{70}$ and $\frac{577}{408}$.`
+__The count.__ The positive solutions of $x^2-2y^2=1$ are $\left(3+2\sqrt2\right)^k$: $y=2,12,70,408$, then $2{,}378$. So there are $\boxed{4}$ fractions: $\frac32$, $\frac{17}{12}$, $\frac{99}{70}$ and $\frac{577}{408}$.`
     },
     "c-sign": {
       kind: "checkpoint",
@@ -643,7 +643,7 @@ __The count.__ The positive solutions of $x^2-2y^2=1$ are $\left(3+2\sqrt2\right
       kind: "practice",
       title: "Fractions just below $\\sqrt2$",
       answer: "9",
-      problem: String.raw`How many fractions $\frac xy$ with positive integers $x$, $y$ and $y\le1000$ satisfy $0<\sqrt2-\frac xy<\frac1{y^2}$?`,
+      problem: String.raw`How many fractions $\frac xy$ with positive integers $x$, $y$ and $y\le1{,}000$ satisfy $0<\sqrt2-\frac xy<\frac1{y^2}$?`,
       solution: String.raw`__The possible norms.__ $N=x^2-2y^2<0$, and $|N|=y\left(x+y\sqrt2\right)\left(\sqrt2-\frac xy\right)<\frac xy+\sqrt2<2\sqrt2$. So $N=-1$ or $N=-2$.
 
 __Which solutions qualify.__ For $N=-1$ the error is $\frac1{y\left(x+y\sqrt2\right)}$, below $\frac1{y^2}$ exactly when $x+y\sqrt2>y$: always. For $N=-2$ it is $\frac2{y\left(x+y\sqrt2\right)}$, below $\frac1{y^2}$ exactly when $x>\left(2-\sqrt2\right)y$. That holds, since $x^2=2y^2-2\ge y^2$ for $y\ge2$ gives $x\ge y$.
@@ -659,14 +659,14 @@ The total is $\boxed{9}$.`
       slug: "1998-aime-8",
       answer: "618",
       solution: String.raw`__The terms.__ With $a_1=1000$ and $a_2=x$, the rule $a_{n+2}=a_n-a_{n+1}$ gives
-$$\begin{gathered}1000-x,\ 2x-1000,\ 2000-3x,\\5x-3000,\ \dots,\ a_{12}=89x-55000,\\a_{13}=89000-144x,\end{gathered}$$
+$$\begin{gathered}1000-x,\ 2x-1000,\ 2000-3x,\\5x-3000,\ \dots,\ a_{12}=89x-55{,}000,\\a_{13}=89{,}000-144x,\end{gathered}$$
 with Fibonacci coefficients of alternating sign.
 
 __The window.__ A sequence with at least $13$ nonnegative terms needs every inequality up to $a_{13}\ge0$. The last two give
-$$\frac{55000}{89}\le x\le\frac{89000}{144},$$
-that is, $617.98\dots\le x\le618.05\dots$, and the earlier inequalities give wider windows around the same point (the ratios $\frac{F_{k-1}}{F_k}$ approach $\frac1\varphi$ from alternating sides). So $x=618$, and then $a_{14}=233\cdot618-144000=-6$ is the first negative term: $14$ terms.
+$$\frac{55{,}000}{89}\le x\le\frac{89{,}000}{144},$$
+that is, $617.98\dots\le x\le618.05\dots$, and the earlier inequalities give wider windows around the same point (the ratios $\frac{F_{k-1}}{F_k}$ approach $\frac1\varphi$ from alternating sides). So $x=618$, and then $a_{14}=233\cdot618-144{,}000=-6$ is the first negative term: $14$ terms.
 
-__No longer sequence.__ $15$ terms would need $a_{14}=233x-144000\ge0$, so $x\ge618.02\dots$, together with $x\le618.05\dots$: no integer. So the answer is $x=\boxed{618}$.`
+__No longer sequence.__ $15$ terms would need $a_{14}=233x-144{,}000\ge0$, so $x\ge618.02\dots$, together with $x\le618.05\dots$: no integer. So the answer is $x=\boxed{618}$.`
     },
     "e-gcd": {
       kind: "example",
@@ -696,13 +696,13 @@ and then $0,1$ again. The second row is the first times $-1$: the zero at $n=8$ 
       kind: "checkpoint",
       answer: "6765",
       q: String.raw`Given $F_{10}=55$ and $F_{11}=89$, use doubling to find $F_{20}$.`,
-      solution: String.raw`$F_{20}=F_{10}\left(2F_{11}-F_{10}\right)=55\cdot123=6765$.`
+      solution: String.raw`$F_{20}=F_{10}\left(2F_{11}-F_{10}\right)=55\cdot123=6{,}765$.`
     },
     "c-count12": {
       kind: "checkpoint",
       answer: "83",
-      q: String.raw`For how many $n$ with $1\le n\le1000$ is $F_n$ divisible by $12$?`,
-      solution: String.raw`$z(4)=6$ ($F_6=8$) and $z(3)=4$ ($F_4=3$). So $12\mid F_n$ exactly when $6\mid n$ and $4\mid n$, that is, $12\mid n$: $\left\lfloor\frac{1000}{12}\right\rfloor=83$ values.`
+      q: String.raw`For how many $n$ with $1\le n\le1{,}000$ is $F_n$ divisible by $12$?`,
+      solution: String.raw`$z(4)=6$ ($F_6=8$) and $z(3)=4$ ($F_4=3$). So $12\mid F_n$ exactly when $6\mid n$ and $4\mid n$, that is, $12\mid n$: $\left\lfloor\frac{1{,}000}{12}\right\rfloor=83$ values.`
     },
     "e-amc24": {
       kind: "example",
@@ -743,7 +743,7 @@ __Count.__ One period has three $1$s, three $2$s and two $0$s. The $100$ terms a
 $$N=\sum_{j=0}^{49}F_{2j+1}=F_{100},$$
 since $F_1+F_3+\dots+F_{2k-1}=F_{2k}$ (each $F_{2j+1}=F_{2j+2}-F_{2j}$, and the sum telescopes).
 
-__Modulo $144$.__ $144=F_{12}$, so $z(144)=12$ and $c=F_{13}=233\equiv89$. By part 5 of {{ref:fibdiv}}, $F_{12+n}\equiv89F_n$, and $89^2=7921=55\cdot144+1$. Then $F_{100}=F_{12\cdot8+4}\equiv89^8F_4=3$. So the remainder is $\boxed{3}$.`
+__Modulo $144$.__ $144=F_{12}$, so $z(144)=12$ and $c=F_{13}=233\equiv89$. By part 5 of {{ref:fibdiv}}, $F_{12+n}\equiv89F_n$, and $89^2=7{,}921=55\cdot144+1$. Then $F_{100}=F_{12\cdot8+4}\equiv89^8F_4=3$. So the remainder is $\boxed{3}$.`
     },
     "p-chmmc17": {
       kind: "practice",
@@ -756,7 +756,7 @@ so $c_{n+1}=c_n+c_{n-1}$ works provided $c_{n-2}=c_n-c_{n-1}$, which is the same
 
 __Lucky.__ With $c=F_{m-1}$, $a_m=\frac{4^c+1}{2^c}$ in lowest terms, so $p+q=4^c+2^c+1$. Since $(2^c-1)\left(4^c+2^c+1\right)=8^c-1$, the condition $13\mid4^c+2^c+1$ says that $2^c$ has order $3$ modulo $13$. $2$ has order $12$, so this holds exactly when $4\mid c$ and $3\nmid c$.
 
-__Indices.__ $4\mid F_k$ exactly when $6\mid k$ ($z(4)=6$), and $3\mid F_k$ exactly when $4\mid k$ ($z(3)=4$). So $k=m-1$ must be divisible by $6$ but not by $4$: $k\equiv6\pmod{12}$, $m\equiv7\pmod{12}$. The lucky numbers are $7,19,31,\dots$, and the $101$st is $7+12\cdot100=\boxed{1207}$.`
+__Indices.__ $4\mid F_k$ exactly when $6\mid k$ ($z(4)=6$), and $3\mid F_k$ exactly when $4\mid k$ ($z(3)=4$). So $k=m-1$ must be divisible by $6$ but not by $4$: $k\equiv6\pmod{12}$, $m\equiv7\pmod{12}$. The lucky numbers are $7,19,31,\dots$, and the $101$st is $7+12\cdot100=\boxed{1{,}207}$.`
     },
     "p-pumac11": {
       kind: "practice",
@@ -794,7 +794,7 @@ __Count.__ The four-place decimals in that interval run from $0.2679$ to $0.3095
       title: "$x^2-6y^2=1$",
       answer: "4",
       problem: String.raw`How many solutions of $x^2-6y^2=1$ in positive integers have $x<10^4$?`,
-      solution: String.raw`$y=1$ gives $7$ and $y=2$ gives $25=5^2$, so $\varepsilon_1=5+2\sqrt6$ ({{ref:fund}}). By {{ref:trace}}, $x_{k+1}=10x_k-x_{k-1}$: $x=5,49,485,4801$, then $47525$. So there are $\boxed{4}$.`
+      solution: String.raw`$y=1$ gives $7$ and $y=2$ gives $25=5^2$, so $\varepsilon_1=5+2\sqrt6$ ({{ref:fund}}). By {{ref:trace}}, $x_{k+1}=10x_k-x_{k-1}$: $x=5,49,485,4801$, then $47{,}525$. So there are $\boxed{4}$.`
     },
     "r-gen5": {
       kind: "practice",
@@ -819,7 +819,7 @@ __The seeds.__ In $[1,17.95)$ lie $2$, $3+\sqrt5\approx5.24$ and $7+3\sqrt5\appr
       problem: String.raw`How many solutions of $x^2-2y^2=-1$ in positive integers have $x<10^4$?`,
       solution: String.raw`By part 2 of {{ref:fund}}, the units of norm $-1$ greater than $1$ are the odd powers of $1+\sqrt2$. Multiplying by $\left(1+\sqrt2\right)^2=3+2\sqrt2$:
 $$\begin{gathered}(1,1),\ (7,5),\ (41,29),\\(239,169),\ (1393,985),\ (8119,5741),\end{gathered}$$
-and the next has $x=47321$. So there are $\boxed{6}$.`
+and the next has $x=47{,}321$. So there are $\boxed{6}$.`
     },
     "h-amc22": {
       kind: "practice",
