@@ -253,7 +253,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "distance-midpoint": [
   {
     q: String.raw`Find the point dividing the segment from $(1, 2)$ to $(7, 11)$ in the ratio $2 : 1$.`,
-    s: String.raw`The section formula with $k = 2$ gives $\left(\frac{1 + 2 \cdot 7}{3}, \frac{2 + 2 \cdot 11}{3}\right) = (5, 8)$. Sanity check: $(5,8)$ is twice as far from $(1,2)$ as from $(7,11)$: differences $(4,6)$ vs. $(2,3)$. ✓`
+    s: String.raw`The section formula with $k = 2$ gives $\left(\frac{1 + 2 \cdot 7}{3}, \frac{2 + 2 \cdot 11}{3}\right) = (5, 8)$. Sanity check: $(5,8)$ is twice as far from $(1,2)$ as from $(7,11)$ — differences $(4,6)$ vs. $(2,3)$. ✓`
   }
 ],
 

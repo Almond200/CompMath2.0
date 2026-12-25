@@ -1088,7 +1088,7 @@
           dotS(p.A, "gd-acc") + dotS(p.B, "gd-acc") + dotS(p.C, "gd-acc") +
           lbl(p.A, mid(p.B, p.C), "A") + lbl(p.B, p.C, "B") + lbl(p.C, p.B, "C") +
           txt(add(M, [-14, 0]), "M", "gt-gold") + txt(add(N, [8, 0]), "N", "gt-gold");
-        return { body: body, caption: "MN joins two midpoints: it is parallel to BC and exactly half its length: MN = " + uL(dist(M, N)) + ", BC = " + uL(dist(p.B, p.C)) + "." };
+        return { body: body, caption: "MN joins two midpoints: it is parallel to BC and exactly half its length — MN = " + uL(dist(M, N)) + ", BC = " + uL(dist(p.B, p.C)) + "." };
       }
     });
   } };

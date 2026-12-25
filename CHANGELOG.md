@@ -1,6 +1,6 @@
 # Changelog
 
-**No em dashes left in the app's own text (Claude, 2026-12-25; owner's request).** About 160 more are gone: figure captions, examples and practice problems on cards, the captions of the interactive figures and math tools, a few messages, and the experimental pages' titles. For new writing this is a preference, not a rigid rule (owner, 2026-12-25; CONVENTIONS §2).
+**Fewer em dashes in the app's own text (Claude, 2026-12-25; owner's request).** About 160 more are gone: figure captions, examples and practice problems on cards, the captions of the interactive figures and math tools, a few messages, and the experimental pages' titles. For new writing this is a preference, not a rigid rule (owner, 2026-12-25; CONVENTIONS §2). Eight of them went back the same day, where the dash had become a second colon in one sentence.
 
 **Code clean-up, part 5: one list of contest facts (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
 
