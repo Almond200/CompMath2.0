@@ -1,5 +1,10 @@
 # Changelog
 
+**Arena's starting choice in plain words; the Settings preview turns three screens at a time (Claude, 2026-12-25; owner's request).**
+
+- *Arena:* before placement the reader now picks "I'm new to math competition" or "I have some experience" under "Your experience", in place of AMC 8 and AMC 10 levels. The caption says that new readers get easier first problems and that the final rating should come out about the same. In 300 simulated placements per level, the two starts ended within 20 points of each other up to a true level of 1500; a strong student who takes the easy start ends lower (about 40 points at 1800, 110 at 2200), so experience stays the default.
+- *Settings preview:* an arrow shows a completely new set, 3, 3 and then 2 of the eight screens, and turns off at each end. Before, it moved by one screen.
+
 **Black flags and underlined links (Claude, 2026-12-25; owner's request).**
 
 - *The flag* beside an essential problem is black in every book, like the stars, instead of the book's color. In the dark theme both are near white. The same goes for the flag in the line above a long set and in *How to Use This Book*.
