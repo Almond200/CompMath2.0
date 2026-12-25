@@ -147,9 +147,9 @@ for(const [paper,source] of Object.entries(papers)) {
       await page.goto(`${base}/#/problem/${slug(p.ref)}`);
       const toggle=page.locator('.prob-chain .chain-toggle');await toggle.waitFor();
       if(await toggle.getAttribute('aria-expanded')==='false')await toggle.click();
-      // A problem with a brief solution of its own shows that, and the official link only beside a grading note.
+      // The official solution is always linked; a bare answer key only without a brief solution of our own, or beside a grading note.
       const official=await page.locator('.chain-official').count()>0;
-      if(!p.strategy)assert.equal(official,!!source.solUrl,p.ref);
+      if(!p.strategy||source.solKind!=='answer-key')assert.equal(official,!!source.solUrl,p.ref);
       assert.deepEqual(await page.locator('.aops-btn').evaluateAll(xs=>xs.map(x=>x.href)),official?[source.url,source.solUrl]:[source.url],p.ref);
       if(official&&source.solKind==='answer-key'){
        assert.match(await page.locator('.chain-official .aops-btn').innerText(),/official answer key/);

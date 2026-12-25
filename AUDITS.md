@@ -4967,3 +4967,19 @@ Ratings and cards are unchanged. No Mark your mistake follow-up is added, so the
 ## Mark your mistake for the older corrected problems (2026-12-24)
 
 The owner made a follow-up the default for every edited problem on 2026-12-24. Every problem with a grading note and every statement or key repair recorded above was checked against `review-guidance.js`. The 223 without a follow-up now have one, with an entry in the review register. This replaces the lines above that say no follow-up was added. No key, card or rating changed. Many answers were recomputed, and all of those agree with their keys. A few problems whose answer depends on an unstated assumption keep their self-check.
+
+## Audit by the owner's friend (2026-12-25, on hold)
+
+Three reports on a snapshot of the app: technical and interface (T), learning (L), repository (C). **On hold (owner, 2026-12-25): nothing starts until the owner says so.** When it does, check each finding for correctness first, and in the subjective ones do only what is safe and helpful.
+
+Confirmed so far, by running the code:
+- **T1:** five list answers in the books, such as "161, 529" in the Geometry I review, are read as one number (161,529), so the right list is refused and 161529 is accepted.
+- **T2:** four answers with named places (N1.6 `b-98h`, two in the Algebra III review, one in the Number Theory III review) are accepted in the wrong order.
+- **T3:** the books refuse `sqrt(2)^2-1` for 1, because of rounding.
+- **T4:** "Correct" stays on the screen while the checked answer is edited.
+- **T12:** 64 checkpoints have an instruction, such as "Enter the angle in radians", that is never shown.
+
+Reported, not checked yet:
+- **T5** a solution's formula runs past the edge at 360 px (N1.6). **T6** the book's color doubles as the color of a right answer, and hovering looks the same. **T7** in Arena, pressing Submit twice uses up the second try. **T8** subject totals overlap without a note. **T9** a partial export resets the backup reminder. **T10** Practice does not open if `review-guidance.js` fails to load. **T11** the home page loads about 12 MB.
+- **L1** A2.9.1 says a correct proof uses every hypothesis. **L3** wrong answers get no hint about format. **L4** opening a page marks it "Read" and its Examples as seen. **L5** long sets have no jump to the next essential problem. **L6** 24 sections have no checkpoint. **L7** 179 problems have neither a solution nor a link to one. **L8** follow-ups are uneven between contests. **L9** 169 cards have no lesson link. **L10** 101 cards have no contest problem to practice. **L11** "Practice this more" shows only four links.
+- **C1** `browser-checks.cjs` passes when a check's name is misspelled. **C2** answer checks test only the stored key. **C3** `practice-gaps.js` counts and the picker's counts differ. **C4** the README overstates card links. **C5 to C7** generated files, `bump-versions.py` failures and old formats. **C8 to C11** splitting shared code.

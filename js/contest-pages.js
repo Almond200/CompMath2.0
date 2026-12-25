@@ -941,15 +941,16 @@ window.AppContestPages = function (app) {
       ? `<ul class="chain-strategy chain-list">${part.split(/\n(?=- )/).map(item => `<li>${item.slice(2)}</li>`).join("")}</ul>`
       : `<p class="chain-strategy">${part}</p>`).join("");
   }
-  function chainInnerHtml(p, afterChain = "", {includeStudy = true, includeOfficial = false, gradingNote = ""} = {}) {
-    const official = p.solUrl && (!p.strategy || includeOfficial && (p.solKind !== "answer-key" || gradingNote))
+  // The official solution's button always leads, with our solutions below it, each with its own boxes
+  // (owner, 2026-12-25). A bare answer key adds nothing to a written solution, so it stays out there.
+  function chainInnerHtml(p, afterChain = "", {includeStudy = true, gradingNote = ""} = {}) {
+    const official = p.solUrl && (!p.strategy || p.solKind !== "answer-key" || gradingNote)
       ? officialSolutionHtml(p, gradingNote) : "";
-    const primary = (p.strategy ? chainTextHtml(p.strategy) : "") + official;
-    const solutions = [{ text: primary, cards: p.cards }];
+    const solutions = [{ text: p.strategy ? chainTextHtml(p.strategy) : "", cards: p.cards }];
     if (p.alternateStrategy) solutions.push({ text: chainTextHtml(p.alternateStrategy), cards: p.alternateCards });
     const routes = solutions.map(({ text, cards }) => `<div class="chain-solution">${text}${chainCardsHtml(cards)}</div>`).join("");
     return `<div class="chain-duo">${chainSec("Topic", topicTreeHtml(p))}${chainSec("Difficulty", difficultyHtml(p))}</div>
-        ${chainSec("Brief solution(s)", `${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
+        ${chainSec("Brief solution(s)", `${official}${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
   }
   // Study a concept more (owner, 2026-11-01): under the three columns, one link per card the problem
   // uses, to the textbook section that teaches that card. An AIME problem prefers Volume II, then III;
@@ -1027,7 +1028,7 @@ window.AppContestPages = function (app) {
     // the reader who opens a solution with another answer learns why the app's differs. It comes with the solution file (tools/build-problem-catalog.cjs).
     const note = p.gradingNote;
     const inner = (note && !p.solUrl ? `<p class="prob-note"><strong>Grading note.</strong> ${escapeAttr(note)}</p>` : "")
-      + chainInnerHtml(p, "", {includeOfficial:!!note, gradingNote:note});
+      + chainInnerHtml(p, "", {gradingNote:note});
     // A small "+ Show" / "- Hide" beside the heading opens and closes the strategy, like the
     // new-list + (owner, 2026-10-31). Click to show starts it closed; Shown starts it open.
     // Every problem gets the button, calculus and other off-tree ones with nothing classified
