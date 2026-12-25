@@ -996,7 +996,7 @@
       if (current()) ctx.didRender();
     } catch {
       if (!current()) return;
-      ctx.container.innerHTML = '<section class="sh-section"><h1>Arena progress is unavailable</h1><p>Check browser storage or restore a progress backup in <a href="#/settings">Settings</a>.</p></section>';
+      ctx.container.innerHTML = '<section class="sh-section"><h1>Arena progress is unavailable</h1><p>Your browser could not open it. Reload the page to try again. If this keeps happening, the browser may be blocking storage for this site; what else you have done here can still be exported in <a href="#/settings">Settings</a>.</p></section>';
     }
   }
   window.ArenaView = { render, ratingPreview };

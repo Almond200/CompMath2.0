@@ -4675,7 +4675,7 @@
       arenaState = await arena.read();
     } catch {
       if (!board.isConnected) return;
-      progress.innerHTML = '<p class="hp-empty">Arena progress is unavailable.</p>';
+      progress.innerHTML = '<p class="hp-empty">Arena progress is unavailable. Reload the page to try again.</p>';
       arenaLink.hidden = false;
       recommendations.innerHTML = '<p class="hp-empty">Study recommendations are unavailable.</p>';
       return;
@@ -6020,7 +6020,12 @@
     e.preventDefault();
     closeSpaceInfo();
   });
-  window.addEventListener("hashchange", () => closeSpaceInfo(false));
+  // A popup belongs to the page it was opened on: Back, Forward or a link closes it, and a question it
+  // asked counts as cancelled.
+  window.addEventListener("hashchange", () => {
+    closeSpaceInfo(false); closeAdvanced(false); closeSettings(false); closeListMenu();
+    document.querySelectorAll("dialog.app-confirm[open]").forEach(d => d.close("cancel"));
+  });
 
   // Space switcher in the top bar: Learn and Practice open their own pages; the other spaces
   // open the subject last visited in them.
@@ -6352,12 +6357,12 @@
   }
   let settingsEl = null;
   function onSettingsKey(e) { if (e.key === "Escape") closeSettings(); }
-  function closeSettings() {
+  function closeSettings(restore = true) {
     if (!settingsEl) return;
     const el = settingsEl;
     settingsEl = null;
     el.remove();
-    releaseModal(el);
+    releaseModal(el, restore);
     document.removeEventListener("keydown", onSettingsKey, true);
     updateGearActive();
   }
@@ -6885,6 +6890,8 @@
       if (assetGroups.get("practice").some(src => !loadedAssets.has(src))) loadAssets("practice").catch(() => {});
     }).catch(() => {});
   };
+  window.addEventListener("hashchange", () => window.KeepProgress.ask());
+  setTimeout(() => { window.KeepProgress.ask(); window.KeepProgress.remind(text => toast(text, 9000)); }, 4000);
   if ("requestIdleCallback" in window) requestIdleCallback(warmProblems, { timeout: 5000 });
   else setTimeout(warmProblems, 2000);
 

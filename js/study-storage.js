@@ -47,23 +47,29 @@
     }
     store.put(event);
   }
-  function importInto(db, arena, activity) {
-    return transaction(db, ALL, "readwrite", async tx => {
-      if (arena != null) {
-        const merged = root.Arena.merge(await arenaIn(tx), arena);
-        const entries = tx.objectStore(ATTEMPTS);
-        entries.clear();
-        for (const event of merged.events) entries.put(event);
-        tx.objectStore(SESSION).put(merged.session, "current");
-      }
-      if (activity != null) {
-        if (activity.version !== 1 || !Array.isArray(activity.events)) throw Error("Invalid study activity backup.");
-        const events = root.LearningActivity.merge(null, activity).events;
-        if (events.length !== new Set(activity.events.map(e => e?.id)).size) throw Error("Invalid study activity record.");
-        const store = tx.objectStore(ACTIVITY);
-        await Promise.all(events.map(event => putActivity(store, event)));
-      }
-    });
+  const importing = (arena, activity) => async tx => {
+    if (arena != null) {
+      const merged = root.Arena.merge(await arenaIn(tx), arena);
+      const entries = tx.objectStore(ATTEMPTS);
+      entries.clear();
+      for (const event of merged.events) entries.put(event);
+      tx.objectStore(SESSION).put(merged.session, "current");
+    }
+    if (activity != null) {
+      if (activity.version !== 1 || !Array.isArray(activity.events)) throw Error("Invalid study activity backup.");
+      const events = root.LearningActivity.merge(null, activity).events;
+      if (events.length !== new Set(activity.events.map(e => e?.id)).size) throw Error("Invalid study activity record.");
+      const store = tx.objectStore(ACTIVITY);
+      await Promise.all(events.map(event => putActivity(store, event)));
+    }
+  };
+  // A browser can drop an open connection (Safari does after a long time in the background). Every
+  // later use of it fails, so it is let go, and the next one opens a new connection.
+  const dropped = new WeakSet();
+  let current;
+  function drop(db) {
+    dropped.add(db);
+    if (db === current) current = connection = preparing = null;
   }
   function open() {
     if (connection) return connection;
@@ -76,8 +82,9 @@
       };
       req.onerror = () => reject(req.error);
       req.onsuccess = () => {
-        const db = req.result;
-        db.onversionchange = () => { db.close(); connection = null; preparing = null; };
+        const db = current = req.result;
+        db.onversionchange = () => { db.close(); drop(db); };
+        db.onclose = () => drop(db);
         resolve(db);
       };
     }).catch(error => { connection = null; throw error; });
@@ -88,8 +95,8 @@
     const keys = [root.Arena?.KEY, root.LearningActivity.KEY].filter(Boolean);
     const legacy = new Map(keys.map(key => [key, root.localStorage.getItem(key)]).filter(([, raw]) => raw !== null));
     if (legacy.size) {
-      await importInto(db, JSON.parse(legacy.get(root.Arena?.KEY) || "null"),
-        JSON.parse(legacy.get(root.LearningActivity.KEY) || "null"));
+      await transaction(db, ALL, "readwrite", importing(JSON.parse(legacy.get(root.Arena?.KEY) || "null"),
+        JSON.parse(legacy.get(root.LearningActivity.KEY) || "null")));
       for (const [key, raw] of legacy) if (root.localStorage.getItem(key) === raw) root.localStorage.removeItem(key);
     }
     return db;
@@ -97,15 +104,28 @@
   function ready() {
     return preparing ||= prepare().catch(error => { preparing = null; throw error; });
   }
+  // A transaction is all or nothing, and its work starts from what is stored, so one that a dropped
+  // connection cut short is done again, once, on a new connection.
+  async function run(names, mode, work) {
+    const db = await ready();
+    try { return await transaction(db, names, mode, work); }
+    catch (error) {
+      if (!dropped.has(db) && !["InvalidStateError", "UnknownError"].includes(error?.name)) throw error;
+      drop(db);
+      try { db.close(); } catch {}
+      return transaction(await ready(), names, mode, work);
+    }
+  }
   async function snapshot() {
-    return transaction(await ready(), ALL, "readonly", async tx => {
+    return run(ALL, "readonly", async tx => {
       const [arena, events] = await Promise.all([arenaIn(tx), request(tx.objectStore(ACTIVITY).getAll())]);
       return { arena, activity: {version: 1, events} };
     });
   }
   async function changeArena(update) {
-    let written = false;
-    const state = await transaction(await ready(), [ATTEMPTS, SESSION], "readwrite", async tx => {
+    let written;
+    const state = await run([ATTEMPTS, SESSION], "readwrite", async tx => {
+      written = false;
       const state = await arenaIn(tx), oldCount = state.events.length;
       if (update(state) === false) return state;
       written = true;
@@ -118,7 +138,7 @@
     return state;
   }
   async function editArenaSession(update) {
-    const wrote = await transaction(await ready(), [SESSION], "readwrite", async tx => {
+    const wrote = await run([SESSION], "readwrite", async tx => {
       const store = tx.objectStore(SESSION), s = await request(store.get("current"));
       if (!update(s)) return false;
       s.updated = Math.max(Date.now(), s.updated + 1);
@@ -128,17 +148,17 @@
     if (wrote) changed("draft");
   }
   async function appendActivity(event) {
-    await transaction(await ready(), [ACTIVITY], "readwrite", tx => putActivity(tx.objectStore(ACTIVITY), event));
+    await run([ACTIVITY], "readwrite", tx => putActivity(tx.objectStore(ACTIVITY), event));
     if (event.type === "mistake") changed("mistake");
   }
   async function restore(arena, activity) {
-    await importInto(await ready(), arena, activity);
+    await run(ALL, "readwrite", importing(arena, activity));
     changed("arena");
   }
   root.StudyStorage = { enabled: !!root.indexedDB, subscribe, snapshot, changeArena, editArenaSession, appendActivity, restore,
-    async readArena() { return transaction(await ready(), [ATTEMPTS, SESSION], "readonly", arenaIn); },
+    async readArena() { return run([ATTEMPTS, SESSION], "readonly", arenaIn); },
     async readActivity(kind) {
-      return transaction(await ready(), [ACTIVITY], "readonly", tx => {
+      return run([ACTIVITY], "readonly", tx => {
         const store = tx.objectStore(ACTIVITY);
         return request(kind ? store.index("kind").getAll(kind) : store.getAll());
       });
