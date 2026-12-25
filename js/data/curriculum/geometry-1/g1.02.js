@@ -333,7 +333,9 @@ Congruent triangles have the same shape and the same size. Chapter G1.3 keeps th
       q: String.raw`You and a friend each draw a triangle from the same description, without looking at each other's paper. For which description must your two triangles be exact copies?`,
       choices: [String.raw`Its angles are $50^\circ$, $60^\circ$ and $70^\circ$.`, String.raw`Its sides are $4$, $5$ and $6$.`, String.raw`It has a side of length $5$ and an angle of $40^\circ$.`],
       answer: "B",
-      solution: String.raw`With three given sides there is only one triangle, apart from turning it or flipping it over: Section G1.2.1 shows how the third vertex is forced. For (A), a small and a large triangle can have the same three angles, because angles say nothing about size. For (C) there is far too much freedom: the other side of the $40^\circ$ angle can have any length.`
+      solution: String.raw`With three given sides there is only one triangle, apart from turning it or flipping it over: Section G1.2.1 shows how the third vertex is forced ({{ref:fig:c-open}}). For (A), a small and a large triangle can have the same three angles, because angles say nothing about size. For (C) there is far too much freedom: the other side of the $40^\circ$ angle can have any length.
+
+{{fig:c-open}}`
     },
     "c-degen": {
       kind: "checkpoint",
@@ -347,11 +349,13 @@ Congruent triangles have the same shape and the same size. Chapter G1.3 keeps th
     "ex-iso23": {
       kind: "example", slug: "2005-amc-8-15",
       title: "Counting with the longest side",
-      solution: String.raw`Let the equal sides be $k$. Then the base is $23-2k$, so one number decides the triangle.
+      solution: String.raw`Let the equal sides be $k$ ({{ref:fig:ex-iso23}}). Then the base is $23-2k$, so one number decides the triangle.
 
 The base must be positive: $2k<23$, so $k\le11$. And the base must be less than the two legs together: $23-2k<2k$, so $4k>23$ and $k\ge6$. The other inequalities say that $k$ is less than $k$ plus the base, which is always true.
 
-So $k=6,7,8,9,10,11$, and there are $6$ triangles, choice (C). The perimeter is odd and is not a multiple of $3$, so none of them is equilateral.`
+So $k=6,7,8,9,10,11$, and there are $6$ triangles, choice (C). The perimeter is odd and is not a multiple of $3$, so none of them is equilateral.
+
+{{fig:ex-iso23}}`
     },
     "ex-shared": {
       kind: "example", slug: "2009-amc-10a-12",
@@ -378,7 +382,9 @@ In triangle $BCD$ the other sides are $17$ and $5$, so $12<BD<22$. In triangle $
     },
     "p-amc03": {
       kind: "practice", slug: "2003-amc-10a-7", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The longest side is less than the sum of the other two, so it is less than half of $7$: at most $3$. It is also at least a third of $7$, so it is exactly $3$. The other two sides add to $4$ and are at most $3$: $3,1$ or $2,2$. The triangles $3,3,1$ and $3,2,2$ make $2$, choice (B).`
+      solution: String.raw`The longest side is less than the sum of the other two, so it is less than half of $7$: at most $3$ ({{ref:fig:p-amc03}}). It is also at least a third of $7$, so it is exactly $3$. The other two sides add to $4$ and are at most $3$: $3,1$ or $2,2$. The triangles $3,3,1$ and $3,2,2$ make $2$, choice (B).
+
+{{fig:p-amc03}}`
     },
     "p-amc00": {
       kind: "practice", slug: "2000-amc-10-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -386,7 +392,9 @@ In triangle $BCD$ the other sides are $17$ and $5$, so $12<BD<22$. In triangle $
     },
     "p-amc06": {
       kind: "practice", slug: "2006-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The sides are $x$, $3x$ and $15$. If $3x$ is the longest, we need $3x<x+15$, so $x<7.5$. The largest integer is $x=7$, and the sides $7$, $21$, $15$ do form a triangle since $21<22$. The perimeter is $43$, choice (A).`
+      solution: String.raw`The sides are $x$, $3x$ and $15$ ({{ref:fig:p-amc06}}). If $3x$ is the longest, we need $3x<x+15$, so $x<7.5$. The largest integer is $x=7$, and the sides $7$, $21$, $15$ do form a triangle since $21<22$. The perimeter is $43$, choice (A).
+
+{{fig:p-amc06}}`
     },
     "p-umd10": {
       kind: "practice", slug: "2010-umd-hsmc-part-i-15", answer: "B", prompt: "Enter the letter of your choice.",
@@ -439,7 +447,9 @@ Matching the letters is the whole art here: $B$ goes with $C$, and $E$ goes with
     },
     "p-ahsme99": {
       kind: "practice", slug: "1999-ahsme-2", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Statement (A) is false. Equilateral triangles with sides $1$ and $2$ have the same angles, but no motion fits one on the other. The word "similar" in (E) means having the same shape, which is the subject of the next chapter.`
+      solution: String.raw`Statement (A) is false ({{ref:fig:p-ahsme99}}). Equilateral triangles with sides $1$ and $2$ have the same angles, but no motion fits one on the other. The word "similar" in (E) means having the same shape, which is the subject of the next chapter.
+
+{{fig:p-ahsme99}}`
     },
     "p-amc8-06": {
       kind: "practice", slug: "2006-amc-8-19", answer: "D", prompt: "Enter the letter of your choice.",
@@ -665,9 +675,11 @@ A true conclusion does not make an argument valid.`
     },
     "p-ahsme56": {
       kind: "practice", slug: "1956-ahsme-26", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In (A) both parts are angles. They fix the shape and not the size, and the second one adds nothing, since the vertex angle follows from the base angle.
+      solution: String.raw`In (A) both parts are angles ({{ref:fig:p-ahsme56}}). They fix the shape and not the size, and the second one adds nothing, since the vertex angle follows from the base angle.
 
-The others do determine the triangle. In (B) the base angles follow from the vertex angle, and with the base this is ASA. In (C), lines from the center to the vertices make three equal angles of $120^\circ$, so SAS fixes the side. In (D), put a circle of the given radius in the right angle, touching both arms. The third side starts at the far end of the given arm and touches the circle, and only one line besides the arm itself does that. (E) is AAS. The answer is (A).`
+The others do determine the triangle. In (B) the base angles follow from the vertex angle, and with the base this is ASA. In (C), lines from the center to the vertices make three equal angles of $120^\circ$, so SAS fixes the side. In (D), put a circle of the given radius in the right angle, touching both arms. The third side starts at the far end of the given arm and touches the circle, and only one line besides the arm itself does that. (E) is AAS. The answer is (A).
+
+{{fig:p-ahsme56}}`
     },
     "p-mbmt18": {
       kind: "practice", slug: "2018-mbmt-upper-geometry-6", answer: "55", prompt: "Enter a number of degrees.",
@@ -784,7 +796,9 @@ But $\angle ADC$ is also an exterior angle of triangle $ABD$: $\angle ADC=\beta+
     },
     "r-amc23": {
       kind: "practice", slug: "2023-amc-10a-4", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The longest side is less than the sum of the other three, so it is less than half of the perimeter: less than $13$. It can be $12$, with other sides $4$, $5$ and $5$, since $12<14$. The answer is $12$, choice (D).`
+      solution: String.raw`The longest side is less than the sum of the other three, so it is less than half of the perimeter: less than $13$ ({{ref:fig:r-amc23}}). It can be $12$, with other sides $4$, $5$ and $5$, since $12<14$. The answer is $12$, choice (D).
+
+{{fig:r-amc23}}`
     },
     "r-pascal06": {
       kind: "practice", slug: "2006-pascal-contest-17", answer: "A", prompt: "Enter the letter of your choice.",

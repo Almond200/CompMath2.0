@@ -251,5 +251,33 @@ Z = {"O": O, "C": (75.0, 0.0), "T": (100.0, 0.0), "D": mul(deg(90), 75)}
 keep(draw("r-18roll", "Circle B rolling inside circle A, drawn with radius 25", "Drawn with $r=25$, when circle $B$ turns out its circumference $4$ times.", Z, circ=[("O", 100, g), ("C", 25, "key"), ("D", 25, "aux")], names={"O": "", "C": "", "D": ""}, at={"T": 0}))
 Z = on(A=195, B=345, P=70); assert near(angle_at(Z["P"], Z["A"], Z["B"]), 75)
 keep(draw("r-arc", "The inscribed angle APB of 75 degrees and the arc of 150 degrees that it sees", "The arc has twice the angle, $150^\\circ$.", Z, given="OA OB", key="APB", circ=[("O", 3, g)], curves=[(arcp(O, 3, 195, 345), "key2")], ang="P:AB=75°", ang2="O:AB=150°", at={"O": 90}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+V = ngon(14, 3.0, 90 + 180 / 14); Z = {"p%d" % i: v for i, v in enumerate(V)}; Z["q"] = add(V[7], mul(unit(sub(V[7], V[6])), 1.9)); assert near(angle_at(V[7], Z["q"], V[8]), 180 / 7) and near(angle_at(V[7], V[6], V[8]), 6 * 180 / 7)
+keep(draw("p-pu10", "A regular polygon with 14 sides, one of them extended to show an exterior angle", "An interior angle (orange) is six times the exterior angle beside it.", Z, given="-".join("p%d" % (i % 14) for i in range(15)), aux="p7-q", ang="p7:q-p8", ang2="p7:p6-p8", hide=" ".join(Z), rad=34))
+V = ngon(8, 3.0, 22.5); Z = {"p%d" % i: v for i, v in enumerate(V)}
+keep(draw("p-diag", "An octagon with the five diagonals from one vertex", "The same count in an octagon: $8-3=5$ diagonals from each vertex, and $\\frac{8\\cdot5}2=20$ in all.", Z, given="-".join("p%d" % (i % 8) for i in range(9)), key=" ".join("p2-p%d" % i for i in (4, 5, 6, 7, 0)), hide=" ".join(Z)))
+An = [100, 124, 132, 116, 108, 140]; d_ = [0.0]
+for a in An[1:]: d_.append(d_[-1] + 180 - a)
+assert near(d_[-1] + 180 - An[0], 360); U = [deg(x) for x in d_]
+a11, a12, a22 = sum(u[0] ** 2 for u in U), sum(u[0] * u[1] for u in U), sum(u[1] ** 2 for u in U); sx, sy = sum(u[0] for u in U), sum(u[1] for u in U); D_ = a11 * a22 - a12 ** 2
+lx, ly = (sx * a22 - sy * a12) / D_, (sy * a11 - sx * a12) / D_; L_ = [1 - lx * u[0] - ly * u[1] for u in U]; assert min(L_) > .3
+Q = [O]
+for u, l in zip(U, L_): Q.append(add(Q[-1], mul(u, l)))
+assert dist(Q[6], O) < 1e-9; Z = dict(zip("ABCDEF", Q[:6]))
+for i, k in enumerate("ABCDEF"): assert near(angle_at(Z[k], Z["ABCDEF"[i - 1]], Z["ABCDEF"[(i + 1) % 6]]), An[i], 1e-5)
+c_ = mul(add(add(add(Q[0], Q[1]), add(Q[2], Q[3])), add(Q[4], Q[5])), 1 / 6)
+keep(draw("p-76", "A convex hexagon with the angles 100, 108, 116, 124, 132 and 140 degrees", "The six angles $100^\\circ,108^\\circ,\\ldots,140^\\circ$ have the average $120^\\circ$.", Z, given="ABCDEFA", text=[(lerp(Z[k], c_, .24), "%d°" % An[i]) for i, k in enumerate("ABCDEF")], hide="A B C D E F"))
+Z = {"A": O, "a": mul(deg(20), 2), "b": mul(deg(65), 2), "B": (6.5, 0.0), "c": add((6.5, 0.0), mul(deg(20), 3)), "d": add((6.5, 0.0), mul(deg(50), 3))}
+keep(draw("ex-02", "Circle A with an arc of 45 degrees and the larger circle B with an arc of 30 degrees, equally long", "The two marked arcs are equally long, so $B$ is larger.", Z, aux="aAb cBd", circ=[("A", 2, g), ("B", 3, g)], curves=[(arcp(O, 2, 20, 65), "key"), (arcp((6.5, 0.0), 3, 20, 50), "key")], text=((mul(deg(42.5), 1.15), "45°"), (add((6.5, 0.0), mul(deg(35), 2.1)), "30°")), hide="a b c d", at={"A": 225, "B": 225}, width=430))
+Z = cyc("ABCD", (200, 325, 45, 120), 3.0); Z.update(cyc("PQRS", (262, 5, 82, 160), 3.0)); f_ = [angle_at(Z[p], Z[q], Z[r_]) for p, q, r_ in ("PAB", "QBC", "RCD", "SDA")]; assert near(sum(f_), 540)
+keep(draw("r-circ", "A quadrilateral in a circle with an inscribed angle in each of the four arcs", "Four inscribed angles, one in each arc.", Z, given="ABCDA", key="APBQCRDSA", circ=[(O, 3, g)], ang2="P:AB Q:BC R:CD S:DA", hide="A B C D P Q R S", rad=18))
+H_ = [O]
+for l, a in zip((2.0, 1.3, 1.6, 1.7), (0, 60, 120, 180)): H_.append(add(H_[-1], mul(deg(a), l)))
+H_.append(meet(H_[-1], add(H_[-1], deg(240)), O, deg(300))); Z = {"p" + k: add(v, (4.6, 0.0)) for k, v in zip("ABCDEF", H_)}; Z.update({"q" + k: v for k, v in zip("ABC", (O, (2.6, 0.0), (1.3, 1.3 * s)))})
+for i in range(6): assert near(angle_at(H_[i], H_[i - 1], H_[(i + 1) % 6]), 120)
+keep(draw("r-61", "An equilateral triangle and a hexagon with six angles of 120 degrees", "Every angle is $60^\\circ$ in the triangle and $120^\\circ$ in the hexagon, whose sides need not be equal.", Z, given=cl_("q", "ABCA"), key=cl_("p", "ABCDEFA"), ang="qA:qB-qC=60° pA:pB-pF=120°", hide=" ".join(Z)))
 # ---- end of the figure pass ----
 done()

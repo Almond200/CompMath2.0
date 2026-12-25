@@ -258,5 +258,13 @@ for n in "34": Z["n" + n] = (6.9, Z["m" + n][1])
 keep(draw("steps", "A figure with two steps at its upper right, and the rectangle around it drawn dashed, with arrows from the steps to the rectangle", "The horizontal steps slide up to the dashed side, and the vertical steps slide right.", Z, given="gha ab bc", aux="gzc", key="cd ef", key2="de fg", arrows="m1-n1 m2-n2 m3-n3 m4-n4", fill="abcdefgh", hide=" ".join(Z)))
 Z = {"A": O, "B": (20.0, 0.0), "C": (20.0, 21.0), "D": (0.0, 21.0)}; assert near(dist(Z["A"], Z["C"]), 29)
 keep(draw("p-bmt21", "The 20 by 21 rectangle cut along its diagonal", "The longest straight cut.", Z, given="ABCDA", key="AC", lens="AB=20; AD=21; AC=29"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+Z = {"B": O, "C": (6.0, 0.0), "D": (2.0, 0.0), "A": (0.0, 4.0), "A′": (0.0, 6.0)}; assert near(polyarea([Z[k] for k in ("A′", "B", "D")]) * 2, polyarea([Z[k] for k in "ABC"]))
+keep(draw("p-ahsme61", "A triangle with base b and height h, and the taller one with height h + m and the base shortened by x", "The new triangle (shaded) has the height $h+m$ and the base $b-x$.", Z, given="ABCA", key="B-A′-D-B", fill="B-A′-D", lens="AB=h; A-A′=m; DC=x", names={"D": "", "A": "", "A′": "", "B": "", "C": ""}))
+Z = tri(12, 15, 10); Z.update({"D": foot(Z["A"], Z["B"], Z["C"]), "E": foot(Z["B"], Z["A"], Z["C"]), "F": foot(Z["C"], Z["A"], Z["B"])}); assert near(2 * dist(Z["A"], Z["D"]), dist(Z["B"], Z["E"]) + dist(Z["C"], Z["F"]))
+keep(draw("p-heights", "The triangle with sides 10, 15 and 12 and its three altitudes", "The altitude $AD$ is the average of $BE$ and $CF$.", Z, given="ABCA", key="AD", key2="BE CF", right="D:AC E:BC F:CB", lens="AB!=10; AC=15; BC=12", at={"D": -90}))
 # ---- end of the figure pass ----
 done()

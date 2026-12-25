@@ -244,5 +244,24 @@ T = {"C": O, "A": (4.0, 0.0), "B": (0.0, 4.0)}; Z, r = inc(T); Z["O"] = (2.0, 2.
 keep(draw("r-74", "The isosceles right triangle with its incircle and circumcircle", "The two circles of the isosceles right triangle.", Z, given="ABCA", key="ID", key2="OC", circ=[("I", r, "key"), ("O", 2 * r2, "key2")], right="C:AB", lens="ID=r; OC=R", names={k: "" for k in "ABCDEFIO"}))
 T = {"C": O, "A": (5.6, 0.0), "B": (0.0, 3.8)}; Z, r = inc(T)
 keep(draw("r-79", "A right triangle with hypotenuse h and its incircle of radius r", "The hypotenuse is $h$ and the inradius is $r$.", Z, given="ABCA", key="ID IE", circ=[("I", r, "key")], right="C:AB", lens="AB=h; IE=r", names={k: "" for k in "ABCDEFI"}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+Z = {"C": O, "A": (12.0, 0.0), "B": (0.0, 5.0), "I": (2.0, 2.0)}; assert near(polyarea([Z[k] for k in "ABC"]), 30) and near(pdist(Z["I"], Z["A"], Z["B"]), 2); Z["T"] = (2.0, 0.0)
+keep(draw("p-70", "The triangle with sides 5, 12, 13 and its incircle of radius 2", "One such triangle: area $30$, perimeter $5+12+13=30$.", Z, given="ABCA", key="IT", circ=[("I", 2, "key")], right="C:AB", lens="BC=5; CA=12; AB=13; IT!=2", hide="A B C T"))
+Z = tri(4, 6, 6); Z["G"] = mul(add(add(Z["A"], Z["B"]), Z["C"]), 1 / 3); Z["I"] = incen(Z["A"], Z["B"], Z["C"]); Z["M"] = mid(Z["B"], Z["C"])
+keep(draw("c-cen", "An isosceles triangle with G and I at different heights on its axis", "$G$ and $I$ are both on the axis, but they are not the same point.", Z, given="ABCA", aux="AM", hide="M", at={"G": 0, "I": 180}))
+Z = tri(8, 9, 7)
+keep(draw("p-789", "The triangle with sides 7, 8 and 9", "The sides $7$, $8$ and $9$.", Z, given="ABCA", lens="AB!=7; BC!=8; CA!=9", hide="A B C"))
+Z = {**cp_("p", tri(2, 5, 5)), **cp_("q", tri(4, 5, 3), 1.0, 4.4), **cp_("r", tri(4, 4, 4), 1.0, 10.8)}
+keep(draw("p-per12", "The three triangles with whole sides and perimeter 12", "All three have the perimeter $12$. The equilateral one has the largest area.", Z, given=cl_("p", "ABCA") + " " + cl_("q", "ABCA"), key=cl_("r", "ABCA"), fill=cl_("r", "ABC"), width=460, lens=ol_("p", "AB=5 BC=2 CA=5") + "; " + ol_("q", "AB=3 BC=4 CA=5") + "; " + ol_("r", "AB=4 BC=4 CA=4"), hide=" ".join(Z)))
+Z = {"C": O, "A": (4.0, 0.0), "B": (0.0, 3.0)}
+keep(draw("p-ch13", "The right triangle with sides 3, 4 and 5 times the square root of 7", "The sides are $\\sqrt{63}$, $\\sqrt{112}$ and $\\sqrt{175}$.", Z, given="ABCA", right="C:AB", lens="BC!=3√7; CA!=4√7; AB!=5√7", hide="A B C"))
+k_ = 16.25; Z = {n: mul(p, k_) for n, p in tri(14, 13, 15).items()}; Z.update({"D": foot(Z["A"], Z["B"], Z["C"]), "E": foot(Z["B"], Z["A"], Z["C"]), "F": foot(Z["C"], Z["A"], Z["B"])})
+assert near(dist(Z["A"], Z["D"]), 195) and near(dist(Z["B"], Z["E"]), 210) and near(dist(Z["C"], Z["F"]), 182)
+keep(draw("p-col09", "The triangle with sides 13k, 14k, 15k and its three altitudes", "The altitudes $195$, $210$ and $182$ belong to $14k$, $13k$ and $15k$.", Z, given="ABCA", key="AD BE CF", right="D:AC E:BC F:CB", lens="AB!=15k; BC!=14k; CA!=13k", hide="A B C D E F"))
+Z = tri(6, 4, 8); Z["G"] = mul(add(add(Z["A"], Z["B"]), Z["C"]), 1 / 3); Z["I"] = incen(Z["A"], Z["B"], Z["C"]); assert near(Z["G"][1], Z["I"][1]); Z["u"] = (2.2, Z["G"][1]); Z["v"] = (6.6, Z["G"][1])
+keep(draw("ch-pu16", "A triangle ABC with b + c = 2a, where G and I have the same height above BC", "Equal areas on the base $BC$ mean that $G$ and $I$ have the same height. Drawn with sides $4$, $6$, $8$.", Z, given="ABCA", key="BGC", key2="BIC", aux="uv", hide="u v", at={"G": 110, "I": 60}))
 # ---- end of the figure pass ----
 done()

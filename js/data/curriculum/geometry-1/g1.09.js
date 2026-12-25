@@ -720,11 +720,15 @@ choice (D).`
     },
     "p-cube8": {
       kind: "practice", slug: "2008-amc-12a-8", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The cube with volume $1$ has surface area $6$. The other has surface area $12$, so each face has area $2$ and the edge is $\sqrt2$. Its volume is $(\sqrt2)^3=2\sqrt2$, choice (C).`
+      solution: String.raw`The cube with volume $1$ has surface area $6$ ({{ref:fig:p-cube8}}). The other has surface area $12$, so each face has area $2$ and the edge is $\sqrt2$. Its volume is $(\sqrt2)^3=2\sqrt2$, choice (C).
+
+{{fig:p-cube8}}`
     },
     "p-ratio": {
       kind: "practice", slug: "2016-amc-10a-5", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The edges are $k$, $3k$, $4k$ with a whole number $k$, so the volume is $12k^3$: $12$, $96$, $324$, … Of the choices, only $96$ is possible, choice (D).`
+      solution: String.raw`The edges are $k$, $3k$, $4k$ with a whole number $k$, so the volume is $12k^3$: $12$, $96$, $324$, … Of the choices, only $96$ is possible, choice (D) ({{ref:fig:p-ratio}}).
+
+{{fig:p-ratio}}`
     },
     "p-aqua": {
       kind: "practice", slug: "2007-amc-10a-3", answer: "D", prompt: "Enter the letter of your choice.",
@@ -758,9 +762,11 @@ The volume is $x(14-2x)(10-2x)=140x-48x^2+4x^3$, choice (A).`
     },
     "p-ten": {
       kind: "practice", slug: "2015-amc-10a-9", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The second base area is $1.1^2=1.21$ times the first. The volumes are equal, so $h_1=1.21h_2$. The first height is $21\%$ more than the second, choice (D).
+      solution: String.raw`The second base area is $1.1^2=1.21$ times the first ({{ref:fig:p-ten}}). The volumes are equal, so $h_1=1.21h_2$. The first height is $21\%$ more than the second, choice (D).
 
-Choice (C) is wrong: $h_2=\frac{h_1}{1.21}$ is only about $17\%$ less than $h_1$.`
+Choice (C) is wrong: $h_2=\frac{h_1}{1.21}$ is only about $17\%$ less than $h_1$.
+
+{{fig:p-ten}}`
     },
     "p-film": {
       kind: "practice", slug: "1991-ahsme-8", answer: "C", prompt: "Enter the letter of your choice.",
@@ -812,7 +818,9 @@ So $6$ positions work, choice (E).`
     },
     "p-two25": {
       kind: "practice", slug: "2024-umd-hsmc-part-i-7", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Two adjacent faces share an edge $b$. If the other edges are $a$ and $c$, then $ab+bc=b(a+c)=25$. All edges are at least $2$, so $a+c\ge4$ and $b\ge2$. The only way to write $25$ as such a product is $5\cdot5$. So $b=5$ and $a+c=5$, which means that $a$ and $c$ are $2$ and $3$. The volume is $2\cdot3\cdot5=30$, choice (C).`
+      solution: String.raw`Two adjacent faces share an edge $b$ ({{ref:fig:p-two25}}). If the other edges are $a$ and $c$, then $ab+bc=b(a+c)=25$. All edges are at least $2$, so $a+c\ge4$ and $b\ge2$. The only way to write $25$ as such a product is $5\cdot5$. So $b=5$ and $a+c=5$, which means that $a$ and $c$ are $2$ and $3$. The volume is $2\cdot3\cdot5=30$, choice (C).
+
+{{fig:p-two25}}`
     },
     "p-bottle": {
       kind: "practice", slug: "2001-fermat-contest-22", answer: "A", prompt: "Enter the letter of your choice.",
@@ -890,7 +898,9 @@ The melted ice cream has the volume $\frac34\cdot\frac43\pi r^3=\pi r^3$. The co
     },
     "p-coin": {
       kind: "practice", slug: "2018-smt-general-3", answer: "3/2", prompt: "Enter a fraction.",
-      solution: String.raw`The coin has the volume $\pi\cdot9\cdot\frac12=\frac92\pi$. From $\frac43\pi r^3=\frac92\pi$ we get $r^3=\frac{27}8$, so $r=\frac32$.`
+      solution: String.raw`The coin has the volume $\pi\cdot9\cdot\frac12=\frac92\pi$ ({{ref:fig:p-coin}}). From $\frac43\pi r^3=\frac92\pi$ we get $r^3=\frac{27}8$, so $r=\frac32$.
+
+{{fig:p-coin}}`
     },
     "p-bowl": {
       kind: "practice", slug: "2017-mbmt-lower-geometry-5", answer: "6", prompt: "Enter a number.",
@@ -998,9 +1008,11 @@ The two halves make one ball with the volume $\frac43\pi\cdot27=36\pi$. The cyli
     },
     "p-lehigh": {
       kind: "practice", slug: "2007-lehigh-math-contest-15", answer: "sqrt(6/pi)", prompt: "Enter an exact value.",
-      solution: String.raw`Let the sphere have radius $1$ and the cube edge $a$. Then $6a^2=4\pi$, so $a^2=\frac{2\pi}3$. The square of the ratio of the volumes is
+      solution: String.raw`Let the sphere have radius $1$ and the cube edge $a$ ({{ref:fig:p-lehigh}}). Then $6a^2=4\pi$, so $a^2=\frac{2\pi}3$. The square of the ratio of the volumes is
 $$\frac{16\pi^2}{9a^6}=\frac{16\pi^2}9\cdot\frac{27}{8\pi^3}=\frac6\pi.$$
-So the ratio is $\sqrt{\frac6\pi}\approx1.38$. With the same surface, the ball holds more than the cube.`
+So the ratio is $\sqrt{\frac6\pi}\approx1.38$. With the same surface, the ball holds more than the cube.
+
+{{fig:p-lehigh}}`
     },
     "p-bucket": {
       kind: "practice", slug: "2023-bmt-geometry-3", answer: "1560pi", prompt: "Enter an exact value.",
@@ -1086,7 +1098,9 @@ The ratio is $\frac6{2\sqrt3}=\sqrt3$, choice (B).`
     },
     "p-dist": {
       kind: "practice", slug: "2026-mbmt-upper-geometry-2", answer: "13", prompt: "Enter a number.",
-      solution: String.raw`$\sqrt{9+16+144}=\sqrt{169}=13$.`
+      solution: String.raw`$\sqrt{9+16+144}=\sqrt{169}=13$ ({{ref:fig:p-dist}}).
+
+{{fig:p-dist}}`
     },
     "p-longest": {
       kind: "practice", slug: "2010-columbus-state-tournament-16", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1172,9 +1186,11 @@ In the last triangle the legs are different, so the acute angles are not $45^\ci
     },
     "p-box13": {
       kind: "practice", slug: "2023-amc-10b-17", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$a+b+c=\frac{13}4$ and $2(ab+bc+ca)=\frac{11}2$. As in {{ref:ex-140}},
+      solution: String.raw`$a+b+c=\frac{13}4$ and $2(ab+bc+ca)=\frac{11}2$ ({{ref:fig:p-box13}}). As in {{ref:ex-140}},
 $$a^2+b^2+c^2=\tfrac{169}{16}-\tfrac{88}{16}=\tfrac{81}{16}.$$
-The diagonal is $\frac94$, choice (D). The volume was not needed. (It only shows which box it is: the edges are $2$, $1$ and $\frac14$.)`
+The diagonal is $\frac94$, choice (D). The volume was not needed. (It only shows which box it is: the edges are $2$, $1$ and $\frac14$.)
+
+{{fig:p-box13}}`
     },
     "p-ball": {
       kind: "practice", slug: "2009-pascal-contest-24", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1498,7 +1514,9 @@ The $5$ cancels. This happens for every cube, because $S^3$ and $V^2$ are both m
     },
     "p-248": {
       kind: "practice", slug: "2016-bmt-geometry-1", answer: "16", prompt: "Enter a number.",
-      solution: String.raw`The volume is $64$, so the cube has edge $4$ and surface area $96$. The prism has $2(8+16+32)=112$. The difference is $16$.`
+      solution: String.raw`The volume is $64$, so the cube has edge $4$ and surface area $96$ ({{ref:fig:p-248}}). The prism has $2(8+16+32)=112$. The difference is $16$.
+
+{{fig:p-248}}`
     },
     "p-melt": {
       kind: "practice", slug: "2009-utah-state-math-contest-junior-1", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1534,9 +1552,11 @@ Between the cuts is $\frac8{27}-\frac1{27}=\frac7{27}$, choice (b).`
     },
     "p-tetra8": {
       kind: "practice", slug: "2015-pumac-division-b-geometry-2", answer: "7", prompt: "Enter a number.",
-      solution: String.raw`The volume is $\frac18$, so the lengths are scaled by $\frac12$, and the edge of $EFGH$ is $\frac12$.
+      solution: String.raw`The volume is $\frac18$, so the lengths are scaled by $\frac12$, and the edge of $EFGH$ is $\frac12$ ({{ref:fig:p-tetra8}}).
 
-In a regular tetrahedron with edge $1$, the foot of the height is the center of the opposite face, at distance $\frac23\cdot\frac{\sqrt3}2=\frac1{\sqrt3}$ from its corners. So the height is $\sqrt{1-\frac13}=\sqrt{\frac23}$. Half of it is $\sqrt{\frac16}$, so $a+b=7$.`
+In a regular tetrahedron with edge $1$, the foot of the height is the center of the opposite face, at distance $\frac23\cdot\frac{\sqrt3}2=\frac1{\sqrt3}$ from its corners. So the height is $\sqrt{1-\frac13}=\sqrt{\frac23}$. Half of it is $\sqrt{\frac16}$, so $a+b=7$.
+
+{{fig:p-tetra8}}`
     },
     "p-drain": {
       kind: "practice", slug: "1998-hmmt-february-geometry-4", answer: "1/pi", prompt: "Enter an exact value.",
@@ -1823,7 +1843,9 @@ The increase is $\frac4{24}\approx16.7\%$, closest to $17$, choice (C).`
     },
     "p-cut3": {
       kind: "practice", slug: "1991-ajhsme-24", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Cubes with edge $3$ would be the whole cube, so only the edges $1$ and $2$ are possible. Two cubes with edge $2$ do not fit next to each other in a cube with edge $3$. The sizes are not all the same, so there is exactly one cube with edge $2$. The remaining volume $27-8=19$ is filled with unit cubes. $N=20$, choice (E).`
+      solution: String.raw`Cubes with edge $3$ would be the whole cube, so only the edges $1$ and $2$ are possible ({{ref:fig:p-cut3}}). Two cubes with edge $2$ do not fit next to each other in a cube with edge $3$. The sizes are not all the same, so there is exactly one cube with edge $2$. The remaining volume $27-8=19$ is filled with unit cubes. $N=20$, choice (E).
+
+{{fig:p-cut3}}`
     },
     "p-663": {
       kind: "practice", slug: "2012-pascal-contest-18", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1928,7 +1950,9 @@ Check it in another way: the cubes that are not seen form a cube with edge $10$,
     },
     "r-areas": {
       kind: "practice", slug: "1951-ahsme-6", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`With the edges $a$, $b$, $c$ the product is $ab\cdot bc\cdot ca=(abc)^2$, the square of the volume, choice (D).`
+      solution: String.raw`With the edges $a$, $b$, $c$ the product is $ab\cdot bc\cdot ca=(abc)^2$, the square of the volume, choice (D) ({{ref:fig:r-areas}}).
+
+{{fig:r-areas}}`
     },
     "r-notch": {
       kind: "practice", slug: "1991-ajhsme-15", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1980,9 +2004,11 @@ $AB$ is perpendicular to the right face, so it is perpendicular to $BR$. The sec
     },
     "r-room": {
       kind: "practice", slug: "2019-lehigh-math-contest-13", answer: "5,15", prompt: "Enter all values, separated by commas.",
-      solution: String.raw`Let the sphere have radius $r$. Its center is $r$ from each wall and $r$ from the floor. The point is $5$, $5$ and $10$ from them. So the way from the point to the center has the parts $r-5$, $r-5$ and $r-10$, up to signs:
+      solution: String.raw`Let the sphere have radius $r$ ({{ref:fig:r-room}}). Its center is $r$ from each wall and $r$ from the floor. The point is $5$, $5$ and $10$ from them. So the way from the point to the center has the parts $r-5$, $r-5$ and $r-10$, up to signs:
 $$(r-5)^2+(r-5)^2+(r-10)^2=r^2.$$
-This gives $2r^2-40r+150=0$, so $r^2-20r+75=(r-5)(r-15)=0$. The radius is $5$ or $15$.`
+This gives $2r^2-40r+150=0$, so $r^2-20r+75=(r-5)(r-15)=0$. The radius is $5$ or $15$.
+
+{{fig:r-room}}`
     },
     "r-42": {
       kind: "practice", slug: "2019-amc-12b-11", answer: "D", prompt: "Enter the letter of your choice.",

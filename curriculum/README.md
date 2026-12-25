@@ -1,6 +1,6 @@
 # CompMath curriculum redesign
 
-**The plans, standards and records of the twelve textbooks in Learn.** All twelve are written, approved and live in the app (2026-12-23): 138 chapters, with one optional chapter (A2.22, Limits, Continuity and Convergence) shelved. The books' text is in `js/data/curriculum/`. This directory holds the specification they were written from, the authoring standard, and the record of how each was made and checked. To change a chapter, read [AUTHORING-STANDARD.md](AUTHORING-STANDARD.md); for how the app uses the books, CONVENTIONS §14.
+**The plans, standards and records of the twelve textbooks in Learn.** All twelve are written, approved and live in the app (2026-12-23): 138 chapters, with one optional chapter (A2.22, Limits, Continuity and Convergence) planned but not to be written (owner, 2026-12-25). The books' text is in `js/data/curriculum/`. This directory holds the specification they were written from, the authoring standard, and the record of how each was made and checked. To change a chapter, read [AUTHORING-STANDARD.md](AUTHORING-STANDARD.md); for how the app uses the books, CONVENTIONS §14.
 
 **The specification.** On 2026-11-27 the owner adopted the *Master Curriculum and Development Roadmap* as the canonical specification for a complete redesign of the CompMath textbooks. It covers four subjects in three volumes each, now 139 chapters and 821 numbered concept sections. (It began with 136 and 791; the changes are CR-10, CR-11, CR-13 and CR-20 in REVIEW-NOTES §4.)
 

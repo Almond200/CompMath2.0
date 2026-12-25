@@ -525,11 +525,15 @@ The large triangle gives $4$ pieces, and the hexagon gives $6$. So the areas are
     },
     "p-pu10": {
       kind: "practice", slug: "2010-pumac-division-b-geometry-1", answer: "14", prompt: "Enter a number.",
-      solution: String.raw`Let the exterior angle be $x$. The interior angle is $6x$, and together they make $180^\circ$, so $x=\frac{180^\circ}7$. The number of sides is $\frac{360}{180/7}=14$.`
+      solution: String.raw`Let the exterior angle be $x$ ({{ref:fig:p-pu10}}). The interior angle is $6x$, and together they make $180^\circ$, so $x=\frac{180^\circ}7$. The number of sides is $\frac{360}{180/7}=14$.
+
+{{fig:p-pu10}}`
     },
     "p-diag": {
       kind: "practice", slug: "1950-ahsme-45", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From one vertex we can draw a diagonal to every other vertex except the two neighbors, which makes $97$. Over $100$ vertices this counts every diagonal twice, once from each end. So there are $\frac{100\cdot97}2=4850$, choice (A).`
+      solution: String.raw`From one vertex we can draw a diagonal to every other vertex except the two neighbors, which makes $97$ ({{ref:fig:p-diag}}). Over $100$ vertices this counts every diagonal twice, once from each end. So there are $\frac{100\cdot97}2=4850$, choice (A).
+
+{{fig:p-diag}}`
     },
     "p-07pent": {
       kind: "practice", slug: "2007-amc-10b-7", answer: "E", prompt: "Enter the letter of your choice.",
@@ -589,7 +593,9 @@ Equal angles do not force equal sides, so $P$ may or may not be regular. The ans
     },
     "p-76": {
       kind: "practice", slug: "1976-ahsme-14", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The numbers are evenly spaced, so their average is halfway between the smallest and the largest, $120^\circ$. Then the average exterior angle is $60^\circ$, and $\frac{360}{60}=6$, choice (A).`
+      solution: String.raw`The numbers are evenly spaced, so their average is halfway between the smallest and the largest, $120^\circ$ ({{ref:fig:p-76}}). Then the average exterior angle is $60^\circ$, and $\frac{360}{60}=6$, choice (A).
+
+{{fig:p-76}}`
     },
     "p-bmt25": {
       kind: "practice", slug: "2025-bmt-geometry-3", answer: "165", prompt: "Enter a number of degrees.",
@@ -827,7 +833,9 @@ The sector is a third of the disk, $\frac{4\pi}3$. The triangle $OAB$ has area $
       title: "Equal arcs, different circles",
       solution: String.raw`Write both lengths with the radii $a$ and $b$ of the two circles:
 $$\tfrac{45}{360}\cdot2\pi a=\tfrac{30}{360}\cdot2\pi b.$$
-So $45a=30b$ and $\frac ab=\frac23$. The areas are in the ratio $\left(\frac23\right)^2=\frac49$, choice (A).`
+So $45a=30b$ and $\frac ab=\frac23$ ({{ref:fig:ex-02}}). The areas are in the ratio $\left(\frac23\right)^2=\frac49$, choice (A).
+
+{{fig:ex-02}}`
     },
     "ex-08near": {
       kind: "example", slug: "2008-amc-10a-17",
@@ -1287,7 +1295,9 @@ The sector at $O$ has $360^\circ-90^\circ-90^\circ-120^\circ=60^\circ$ and area 
     },
     "r-61": {
       kind: "practice", slug: "1961-ahsme-27", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The angles of an equiangular polygon are $60^\circ,90^\circ,108^\circ,120^\circ,\ldots$, always less than $180^\circ$. So $kx<180$ with $k\ge2$ needs $x<90$. The only choice is $x=60$, and then $k=2$. The angle $120^\circ$ does belong to a hexagon. There is one pair, choice (D).`
+      solution: String.raw`The angles of an equiangular polygon are $60^\circ,90^\circ,108^\circ,120^\circ,\ldots$, always less than $180^\circ$ ({{ref:fig:r-61}}). So $kx<180$ with $k\ge2$ needs $x<90$. The only choice is $x=60$, and then $k=2$. The angle $120^\circ$ does belong to a hexagon. There is one pair, choice (D).
+
+{{fig:r-61}}`
     },
     "r-92": {
       kind: "practice", slug: "1992-ahsme-11", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1364,9 +1374,11 @@ The line $OR$ makes $180^\circ-135^\circ=45^\circ$ with the extension of $HO$. L
     },
     "r-circ": {
       kind: "practice", slug: "1954-ahsme-13", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each of the four angles sees the whole circle except its own arc. If the arcs are $a,b,c,d$, the sum of the angles is
+      solution: String.raw`Each of the four angles sees the whole circle except its own arc ({{ref:fig:r-circ}}). If the arcs are $a,b,c,d$, the sum of the angles is
 $$\tfrac12\bigl(4\cdot360^\circ-(a+b+c+d)\bigr)=540^\circ,$$
-choice (B).`
+choice (B).
+
+{{fig:r-circ}}`
     },
     "r-24p": {
       kind: "practice", proof: true,

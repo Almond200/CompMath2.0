@@ -420,5 +420,40 @@ c_, C_, T, N = solids(4.0, .46, 32); Z = {k: c_(p) for k, p in C_.items()}; Z.up
 for p, q, r_, t_, n in (("000", "101", "100", "001", "n"), ("011", "110", "010", "111", "s"), ("000", "011", "001", "010", "w"), ("101", "110", "100", "111", "e"), ("101", "011", "001", "111", "u"), ("000", "110", "100", "010", "l")):
     assert m3(C_[p], C_[q]) == m3(C_[r_], C_[t_]) == N[n]
 keep(draw("p-amc11t", "A cube with both diagonals of each face; one of each pair belongs to the first tetrahedron and the other to the second", "The two tetrahedra have different colors. Their edges cross at the centers of the faces.", Z, given=vis, aux=inv, key="000-101-011-000 000-110-101 110-011", key2="100-001-010-100 100-111-001 111-010", names={k: "" for k in N}, hide=" ".join(C_), width=340))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+def pre_(n, w): return " ".join("-".join(n + q for q in x.split("-")) for x in w.split())
+Z = {**bx(1.0, 1.0, 1.0, n="a"), **bx(r2, r2, r2, n="b", sh=(2.4, 0.0))}
+keep(draw("p-cube8", "A cube with edge 1 and a cube with edge root 2", "The surface area is doubled when the edge is $\\sqrt2$ times as long.", Z, given=pre_("a", vis), key=pre_("b", vis), aux=pre_("a", inv) + " " + pre_("b", inv), lens="a000-a100!=1; b000-b100!=√2", hide=hd(Z)))
+Z = bx(6.0, 2.0, 8.0)
+keep(draw("p-ratio", "A box with edges 2, 6 and 8", "The box with $k=2$: the volume is $2\\cdot6\\cdot8=96$.", Z, given=vis, aux=inv, lens="000-100!=6; 100-110!=2; 000-001+=8", hide=hd(Z)))
+Z = {"a": (-10.0, 0.0), "b": (10.0, 0.0), "c": (10.0, 12.1), "d": (-10.0, 12.1), "e": (17.0, 0.0), "f": (39.0, 0.0), "h": (39.0, 10.0), "i": (17.0, 10.0)}; assert near(100 * 12.1, 121 * 10)
+keep(draw("p-ten", "Two cylinders with equal volume: the wider one is lower", "Drawn to scale: the radii are $10$ and $11$, and the heights are $12.1$ and $10$.", Z, given="ad bc", key="ei fh", curves=full((0.0, 12.1), 10, g) + half(O, 10, g) + full((28.0, 10.0), 11, "key") + half((28.0, 0.0), 11, "key"), hide=hd(Z)))
+Z = bx(2.0, 5.0, 3.0, f=lambda p: cube(p, .5, 32))
+keep(draw("p-two25", "The box with edges 2, 5 and 3 with two adjacent faces shaded", "The two shaded faces share the edge $5$: $5\\cdot2+5\\cdot3=25$.", Z, given=vis, aux=inv, key="101-111", fill="001-101-111-011", fill2="100-110-111-101", lens="000-100!=2; 100-110!=5; 000-001+=3", hide=hd(Z)))
+Z = {"a": (-3.0, 0.0), "b": (3.0, 0.0), "c": (3.0, .5), "d": (-3.0, .5), "M": (0.0, .5), "R": (3.0, .5), "S": (6.4, 1.0), "T": (7.9, 1.0)}
+keep(draw("p-coin", "The coin, a flat cylinder of radius 3 and height one half, and the ball of radius 3/2", "The flat coin and the ball have equal volumes.", Z, given="ad bc", key="ST", curves=full((0.0, .5), 3, g) + half(O, 3, g), circ=[("S", 1.5, "key")], aux="MR", lens="MR=3; ST=r", names={"M": "", "S": ""}, hide="a b c d R T"))
+r_ = math.sqrt(3 / (2 * math.pi)); assert near(4 * math.pi * r_ ** 2, 6); Z = {**bx(1.0, 1.0, 1.0), "S": (2.6, .6), "T": (2.6 + r_, .6)}
+keep(draw("p-lehigh", "A cube and a sphere with the same surface area", "Equal surfaces, drawn to scale.", Z, given=vis, aux=inv, circ=[("S", r_, "key")], curves=half((2.6, .6), r_, "key"), hide=hd(Z)))
+Z = bx(3.0, 4.0, 12.0, f=lambda p: cube(p, .6, 32)); Z["O"] = Z["000"]
+keep(draw("p-dist", "A box with edges 3, 4 and 12 and its space diagonal from the origin", "The distance is the space diagonal of a $3\\times4\\times12$ box.", Z, given=vis, aux=inv, key="000-111", lens="000-100!=3; 100-110!=4; 000-001+=12", names={"O": "O", "111": "(3, 4, 12)"}, hide=" ".join(k for k in Z if k not in ("O", "111")), at={"O": 215, "111": 40}))
+Z = bx(2.0, 1.0, .25, f=lambda p: cube(p, .6, 32)); assert near(d3((0, 0, 0), (2, 1, .25)), 9 / 4)
+keep(draw("p-box13", "The box with edges 2, 1 and one quarter and its space diagonal", "The box has the edges $2$, $1$ and $\\frac14$.", Z, given=vis, aux=inv, key="000-111", lens="000-100!=2; 100-110!=1", hide=hd(Z)))
+Z = {**bx(8.0, 4.0, 2.0, n="a"), **bx(4.0, 4.0, 4.0, n="b", sh=(12.6, 0.0))}
+keep(draw("p-248", "The 2 by 4 by 8 prism and the cube with edge 4", "Both have the volume $64$.", Z, given=pre_("a", vis), key=pre_("b", vis), aux=pre_("a", inv) + " " + pre_("b", inv), lens="a000-a100!=8; a100-a110!=4; a000-a001+=2; b000-b100!=4", hide=hd(Z)))
+T3 = {"A": (0, 0, 0), "B": (1, 0, 0), "C": (.5, s / 2, 0), "D": (.5, s / 6, math.sqrt(2 / 3))}; assert all(near(d3(T3[p], T3[q]), 1) for p in T3 for q in T3 if p < q); Z = {k: cube(p, .5, 40) for k, p in T3.items()}
+Z.update({k.lower(): lerp(Z["D"], Z[k], .5) for k in "ABC"}); Z["H"] = cube((.5, s / 6, 0), .5, 40)
+keep(draw("p-tetra8", "A regular tetrahedron ABCD with a tetrahedron half as large at the corner D", "The small tetrahedron has edge $\\frac12$, and half of the height $DH$.", Z, given="ABDA BCD", aux="AC DH", key="abDa bcD ac", hide="a b c", at={"D": 90, "H": -90}))
+Z, e, fl = cubes([(i, j, k) for i in range(3) for j in range(3) for k in range(3)]); n_ = lambda *q: "-".join("u%d_%d_%d" % p for p in q)
+big = [n_((1, 0, 1), (3, 0, 1), (3, 0, 3), (1, 0, 3), (1, 0, 1)), n_((3, 0, 1), (3, 2, 1), (3, 2, 3), (3, 0, 3)), n_((1, 0, 3), (1, 2, 3), (3, 2, 3))]
+inn = {tuple(sorted(q)) for q in (("u2_0_1", "u2_0_2"), ("u2_0_2", "u2_0_3"), ("u1_0_2", "u2_0_2"), ("u2_0_2", "u3_0_2"), ("u3_1_1", "u3_1_2"), ("u3_1_2", "u3_1_3"), ("u3_0_2", "u3_1_2"), ("u3_1_2", "u3_2_2"), ("u2_0_3", "u2_1_3"), ("u2_1_3", "u2_2_3"), ("u1_1_3", "u2_1_3"), ("u2_1_3", "u3_1_3"))}
+e = " ".join(x for x in e.split() if tuple(sorted(x.split("-"))) not in inn)
+keep(draw("p-cut3", "The cube with edge 3 with one cube of edge 2 in a corner and unit cubes around it", "One cube with edge $2$ and $19$ unit cubes.", Z, given=e, key=" ".join(big), fill=n_((1, 0, 1), (3, 0, 1), (3, 0, 3), (1, 0, 3)) + " " + n_((3, 0, 1), (3, 2, 1), (3, 2, 3), (3, 0, 3)) + " " + n_((1, 0, 3), (3, 0, 3), (3, 2, 3), (1, 2, 3)), hide=hd(Z)))
+Z = bx(3.0, 2.4, 1.8)
+keep(draw("r-areas", "A box with edges a, b and c", "The three areas are $ab$, $bc$ and $ca$.", Z, given=vis, aux=inv, lens="000-100!=a; 100-110!=b; 000-001+=c", hide=hd(Z)))
+Z = {"O": O, "x": (37.0, 0.0), "z": (0.0, 31.0), "P": (5 * r2, 10.0), "M": (5 * r2, 5.0), "N": (15 * r2, 15.0)}; assert near(dist(Z["P"], Z["M"]), 5) and near(dist(Z["P"], Z["N"]), 15)
+keep(draw("r-room", "A vertical section through the corner edge and the centers of the two spheres of radius 5 and 15, both through P", "The section through the edge between the walls and both centers. $P$ is on both spheres.", Z, given="Ox Oz", key="MP", key2="NP", circ=[("M", 5, "key"), ("N", 15, "key2")], names={"M": "", "N": "", "O": ""}, hide="x z O", lens="MP!=5; NP!=15", at={"P": 110}))
 # ---- end of the figure pass ----
 done()

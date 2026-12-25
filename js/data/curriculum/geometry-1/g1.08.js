@@ -688,11 +688,15 @@ The lines are different, so $C$ is not on the perpendicular bisector, and $CA\ne
     },
     "p-58": {
       kind: "practice", slug: "1958-ahsme-27", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The slope is $\frac{3-(-3)}{4-2}=3$. From $(4,3)$ one step to the right gives the height $6=\frac k2$. So $k=12$, choice (A).`
+      solution: String.raw`The slope is $\frac{3-(-3)}{4-2}=3$ ({{ref:fig:p-58}}). From $(4,3)$ one step to the right gives the height $6=\frac k2$. So $k=12$, choice (A).
+
+{{fig:p-58}}`
     },
     "p-92": {
       kind: "practice", slug: "1992-ahsme-3", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\frac{3-m}{m-1}=m$ gives $3-m=m^2-m$, so $m^2=3$. Since $m>0$, $m=\sqrt3$, choice (C).`
+      solution: String.raw`$\frac{3-m}{m-1}=m$ gives $3-m=m^2-m$, so $m^2=3$ ({{ref:fig:p-92}}). Since $m>0$, $m=\sqrt3$, choice (C).
+
+{{fig:p-92}}`
     },
     "p-68": {
       kind: "practice", slug: "1968-ahsme-3", answer: "A", prompt: "Enter the letter of your choice.",
@@ -702,7 +706,9 @@ The lines are different, so $C$ is not on the perpendicular bisector, and $CA\ne
     },
     "p-637": {
       kind: "practice", slug: "1963-ahsme-7", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The slopes are $\frac23$, $-\frac23$, $-\frac23$ and $-\frac32$. The product is $-1$ only for the first and the last, choice (A).`
+      solution: String.raw`The slopes are $\frac23$, $-\frac23$, $-\frac23$ and $-\frac32$ ({{ref:fig:p-637}}). The product is $-1$ only for the first and the last, choice (A).
+
+{{fig:p-637}}`
     },
     "p-06": {
       kind: "practice", slug: "2006-amc-10b-12", answer: "E", prompt: "Enter the letter of your choice.",
@@ -740,7 +746,9 @@ The angles $ABP$ and $CBQ$ add up to $90^\circ$, so the right triangles $APB$ an
     },
     "p-14b": {
       kind: "practice", slug: "2014-amc-10a-21", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The $x$-intercepts are $-\frac5a$ and $-\frac b3$. They are equal when $ab=15$. So $a=1,3,5,15$, and the intercepts are $-5,-\frac53,-1,-\frac13$. The sum is $-8$, choice (E).`
+      solution: String.raw`The $x$-intercepts are $-\frac5a$ and $-\frac b3$ ({{ref:fig:p-14b}}). They are equal when $ab=15$. So $a=1,3,5,15$, and the intercepts are $-5,-\frac53,-1,-\frac13$. The sum is $-8$, choice (E).
+
+{{fig:p-14b}}`
     },
     "p-rh": {
       kind: "practice", slug: "2007-lehigh-math-contest-16", answer: "(3sqrt(5),3sqrt(5))", prompt: "Enter the point in the form $(x,y)$.",
@@ -826,9 +834,11 @@ So there are two squares. In each one all sides are $\sqrt{17}$.
     },
     "p-195": {
       kind: "practice", slug: "2019-amc-10b-5", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The reflection swaps coordinates, so (A) holds, and it keeps areas, so (B) holds. The segments $AA'$, $BB'$, $CC'$ are all perpendicular to $y=x$, so (C) and (D) hold.
+      solution: String.raw`The reflection swaps coordinates, so (A) holds, and it keeps areas, so (B) holds ({{ref:fig:p-195}}). The segments $AA'$, $BB'$, $CC'$ are all perpendicular to $y=x$, so (C) and (D) hold.
 
-If $AB$ has slope $m$, then $A'B'$ has slope $\frac1m$. The product is $1$, never $-1$. So (E) is not always true.`
+If $AB$ has slope $m$, then $A'B'$ has slope $\frac1m$. The product is $1$, never $-1$. So (E) is not always true.
+
+{{fig:p-195}}`
     },
     "p-col22": {
       kind: "practice", slug: "2004-columbus-state-tournament-22", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1181,7 +1191,9 @@ From $E$ to $K$ we go $\frac12$ across and $\frac12$ up, and $EK=\frac{\sqrt2}2$
       q: String.raw`A lattice triangle has exactly $3$ lattice points on its boundary and none inside. What is its area?`,
       choices: [String.raw`$1$`, String.raw`$\frac12$`, String.raw`$\frac32$`, String.raw`It depends on the shape of the triangle.`],
       answer: "B",
-      solution: String.raw`$K=0+\frac32-1=\frac12$. Such a triangle can be very long and thin, and its area is still $\frac12$.`
+      solution: String.raw`$K=0+\frac32-1=\frac12$ ({{ref:fig:c-pick}}). Such a triangle can be very long and thin, and its area is still $\frac12$.
+
+{{fig:c-pick}}`
     },
     "ex-89": {
       kind: "example", slug: "1989-ahsme-16",
@@ -1220,7 +1232,9 @@ This gives $I(1)=1$, $I(2)=4$, $I(3)=10$, as stated. And $I(9)=\frac32\cdot72+1=
     },
     "p-58a": {
       kind: "practice", slug: "1958-ahsme-35", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The area is half of a determinant of whole numbers. So it is a whole number or half of an odd one, and always rational. It need not be a whole number: $(0,0),(1,0),(0,1)$ has area $\frac12$. The answer is (D).`
+      solution: String.raw`The area is half of a determinant of whole numbers ({{ref:fig:p-58a}}). So it is a whole number or half of an odd one, and always rational. It need not be a whole number: $(0,0),(1,0),(0,1)$ has area $\frac12$. The answer is (D).
+
+{{fig:p-58a}}`
     },
     "p-57": {
       kind: "practice", slug: "1957-ahsme-43", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1483,7 +1497,9 @@ The other two vertices can be found as well. The center is $(5,5)$, and from the
     "r-7": {
       kind: "practice", answer: "13", prompt: "Enter a number.",
       problem: String.raw`A lattice polygon has area $20$ and $16$ lattice points on its boundary. How many are inside?`,
-      solution: String.raw`$I=20-8+1=13$.`
+      solution: String.raw`$I=20-8+1=13$ ({{ref:fig:r-7}}).
+
+{{fig:r-7}}`
     },
     "r-fold": {
       kind: "practice", answer: "25/8", prompt: "Enter a fraction.",

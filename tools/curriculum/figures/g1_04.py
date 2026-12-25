@@ -174,5 +174,21 @@ p = 1.0; q = math.sqrt(4 / 3); pp = (2 * 1 / q); p1 = 1.0
 q_ = 2 / math.sqrt(s); p_ = q_ * s / 2; assert near(p_ * q_ / 2, 1)
 Z = {"A": O, "B": (q_, 0.0), "C": (0.0, p_), "D": (q_ + 1.1, 0.0), "E": (q_ + 1.1 + q_ / 2, 0.0), "F": (q_ + 1.1, p_)}; assert near(dist(Z["E"], Z["F"]), q_)
 keep(draw("ch-amc19a", "Two right triangles sharing the lengths p and q, once as legs and once as leg and hypotenuse", "In one triangle $p$ and $q$ are the legs. In the other $q$ is the hypotenuse.", Z, given="ABCA DEFD", right="A:BC D:EF", lens="AB=q; CA=p; FD=p; EF=q", names={k: "" for k in Z}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+be = math.degrees(math.acos(8 / 15)); Z = {"B": O, "C": (15.0, 0.0), "P": (0.0, 8.0), "Q": mul(deg(be), 8), "A": mul(deg((90 + be) / 2), 8)}; assert near(dist(Z["P"], Z["C"]), 17) and near(dist(Z["Q"], Z["C"]) ** 2, 161) and near(angle_at(Z["Q"], Z["B"], Z["C"]), 90); del Z["A"]
+keep(draw("p-acute", "Segment BC of length 15 with the circle of radius 8 about B and the two right triangles on it", "The side $8$ turns about $B$. The triangle is acute only while the end of that side is between $P$ and $Q$.", Z, given="BC", key="BPC", key2="BQC", curves=[(arcp(O, 8, 20, 120), "aux"), (arcp(O, 8, be, 90), "given")], right="B:CP Q:BC", lens="BC!=15; PB!=8", at={"P": 120, "Q": 45}))
+Z = {"C": O, "A": (36.0, 0.0), "B": (0.0, 15.0)}; assert near(dist(Z["A"], Z["B"]), 39)
+keep(draw("p-lehigh10", "The right triangle with legs 15 and 36 and hypotenuse 39", "The triangle $5,12,13$, three times as large.", Z, given="ABCA", right="C:AB", lens="BC!=15; CA!=36; AB!=39", hide="A B C"))
+Z = {"C": O, "A": (s, 0.0), "B": (0.0, 1.0)}; assert near(angle_at(Z["A"], Z["B"], Z["C"]), 30)
+keep(draw("p-utah19", "The right triangle with angles 30, 60 and 90 degrees and sides 1 and 2", "The angles are $30^\\circ$ apart.", Z, given="ABCA", right="C:AB", ang="A:BC=30° B:CA=60°", lens="BC!=1; AB!=2", hide="A B C", width=430))
+Z = {"C": O, "A": (4.0, 0.0), "B": (0.0, 3.0)}
+keep(draw("p-ahsme59", "The right triangle with sides 3d, 4d and 5d", "The sides grow by $d$ each time.", Z, given="ABCA", right="C:AB", lens="BC!=3d; CA!=4d; AB!=5d", hide="A B C"))
+Z = {"C": O, "A": (1.0, 0.0), "B": (0.0, 1.0)}
+keep(draw("r-ahsme59", "An isosceles right triangle with acute angles of 45 degrees", "Equal legs make equal acute angles.", Z, given="ABCA", right="C:AB", ang="A:BC=45° B:CA=45°", ticks="CA CB", hide="A B C"))
+c_ = 90 / 7; S_, P_ = 30 - c_, 5 * c_; a_ = (S_ + math.sqrt(S_ * S_ - 4 * P_)) / 2; Z = tri(c_, a_, S_ - a_); Z = {"C": Z["A"], "A": Z["B"], "B": Z["C"]}; Z["D"] = foot(Z["C"], Z["A"], Z["B"]); assert near(dist(Z["C"], Z["D"]), 5) and near(angle_at(Z["C"], Z["A"], Z["B"]), 90)
+keep(draw("r-lehigh11", "The right triangle ABC with the altitude 5 to its hypotenuse", "Twice the area is $ab$ and also $5c$.", Z, given="ABCA", key="CD", right="C:AB D:CB", lens="CD=5; BC=a; CA=b; AB=c"))
 # ---- end of the figure pass ----
 done()

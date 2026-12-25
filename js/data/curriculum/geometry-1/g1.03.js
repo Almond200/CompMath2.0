@@ -453,7 +453,9 @@ The other diagonal does the same for $PS$ and $QR$. The shape of the quadrilater
       q: String.raw`Two similar triangles have areas $4$ and $100$. The perimeter of the smaller one is $10$. What is the perimeter of the larger one?`,
       choices: [String.raw`$50$`, String.raw`$250$`, String.raw`It cannot be found from this.`],
       answer: "A",
-      solution: String.raw`The areas have ratio $25=k^2$, so $k=5$. The perimeter is a length, so it is multiplied by $5$ and not by $25$. It is $50$.`
+      solution: String.raw`The areas have ratio $25=k^2$, so $k=5$ ({{ref:fig:c-perim}}). The perimeter is a length, so it is multiplied by $5$ and not by $25$. It is $50$.
+
+{{fig:c-perim}}`
     },
     "ex-amc18": {
       kind: "example", slug: "2018-amc-10a-9",
@@ -485,7 +487,9 @@ choice (A). This is about $12.2$. The other one is $x=15\sqrt{\frac13}=5\sqrt3$,
     },
     "p-chmmc10": {
       kind: "practice", slug: "2010-chmmc-fall-individual-2", answer: "24", prompt: "Enter a number.",
-      solution: String.raw`The triangles are similar with scale factor $4$, so $[DEF]=16[ABC]$. The difference is $15[ABC]=360$, so $[ABC]=24$.`
+      solution: String.raw`The triangles are similar with scale factor $4$, so $[DEF]=16[ABC]$ ({{ref:fig:p-chmmc10}}). The difference is $15[ABC]=360$, so $[ABC]=24$.
+
+{{fig:p-chmmc10}}`
     },
     "p-amc26": {
       kind: "practice", slug: "2026-amc-10a-3", answer: "D", prompt: "Enter the letter of your choice.",
@@ -505,7 +509,9 @@ The triangle above it is similar to the whole with scale factor $\frac9{10}$, so
     },
     "p-ahsme67": {
       kind: "practice", slug: "1967-ahsme-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the smaller area be $S$ and let the ratio of the areas be $n^2$ with an integer $n>1$. Then $(n^2-1)S=18$, so $n^2-1$ is a divisor of $18$. The numbers $n^2-1$ are $3$, $8$, $15$ and so on, and only $3$ divides $18$. So $n=2$ and $S=6$. The lengths have ratio $2$, and the side is $2\cdot3=6$ feet, choice (D).`
+      solution: String.raw`Let the smaller area be $S$ and let the ratio of the areas be $n^2$ with an integer $n>1$ ({{ref:fig:p-ahsme67}}). Then $(n^2-1)S=18$, so $n^2-1$ is a divisor of $18$. The numbers $n^2-1$ are $3$, $8$, $15$ and so on, and only $3$ divides $18$. So $n=2$ and $S=6$. The lengths have ratio $2$, and the side is $2\cdot3=6$ feet, choice (D).
+
+{{fig:p-ahsme67}}`
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-2", answer: "D", prompt: "Enter the letter of your choice.",
@@ -683,7 +689,9 @@ So the perimeter is $19+17=36$, choice (A). There are no parallel lines or simil
     },
     "r-amc10-16": {
       kind: "practice", slug: "2016-amc-10b-10", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The weight is proportional to the area, since the thickness is the same. The scale factor is $\frac53$, so the weight is $12\cdot\frac{25}9=\frac{100}3\approx33.3$ ounces, choice (D).`
+      solution: String.raw`The weight is proportional to the area, since the thickness is the same ({{ref:fig:r-amc10-16}}). The scale factor is $\frac53$, so the weight is $12\cdot\frac{25}9=\frac{100}3\approx33.3$ ounces, choice (D).
+
+{{fig:r-amc10-16}}`
     },
     "r-cayley03": {
       kind: "practice", slug: "2003-cayley-contest-22", answer: "D", prompt: "Enter the letter of your choice.",

@@ -198,5 +198,24 @@ keep(draw("p-median", "Triangle ABC with the median AM doubled to D", "With $MD=
 def iso(ap, x, w): h_ = 3.0 / 2 / math.tan(math.radians(ap / 2)); return {"p" + x: (w, 0.0), "q" + x: (w + 3.0, 0.0), "r" + x: (w + 1.5, h_)}
 Z = {**iso(40, "₁", 0.0), **iso(70, "₂", 4.6), **iso(40, "₃", 9.2)}
 keep(draw("ex-cases", "Three isosceles triangles with an angle of 70 degrees, showing the angle x in each", "From the left: $x=70$, $x=55$ and $x=40$.", Z, given="p₁-q₁-r₁-p₁ p₂-q₂-r₂-p₂ p₃-q₃-r₃-p₃", ticks="p₁-r₁ q₁-r₁ p₂-r₂ q₂-r₂ p₃-r₃ q₃-r₃", names={"p₁": "70°", "q₁": "x", "r₁": "", "p₂": "", "q₂": "x", "r₂": "70°", "p₃": "70°", "q₃": "", "r₃": "x"}, at={"p₁": -90, "q₁": -90, "q₂": -90, "r₂": 90, "p₃": -90, "r₃": 90}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+T = {"B": O, "C": (3.0, 0.0)}; T["A"] = meet(T["B"], deg(60), T["C"], add(T["C"], deg(130))); assert near(angle_at(T["A"], T["B"], T["C"]), 70)
+Z = {**cp_("p", T), **cp_("q", T, 1.7, 5.0)}
+keep(draw("c-open", "A small and a large triangle, both with angles 50, 60 and 70 degrees", "Both triangles have the angles of (A).", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), ang="qB:qC-qA qC:qA-qB*2 qA:qB-qC*3 pB:pC-pA pC:pA-pB*2 pA:pB-pC*3", rad=16, hide=" ".join(Z)))
+T1, T2 = tri(11, 6, 6), tri(1, 11, 11); Z = {**cp_("p", T1), **cp_("q", T2, 1.0, 14.5)}
+keep(draw("ex-iso23", "The isosceles triangles with sides 6, 6, 11 and 11, 11, 1", "The two extremes, with legs $6$ and legs $11$.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), lens=ol_("p", "AB=6 BC=11 CA=6") + "; " + ol_("q", "AB=11 BC=1 CA=11"), hide=" ".join(Z)))
+T1, T2 = tri(1, 3, 3), tri(3, 2, 2); Z = {**cp_("p", T1), **cp_("q", T2, 1.0, 3.0)}
+keep(draw("p-amc03", "The triangles with sides 3, 3, 1 and 3, 2, 2", "The only two triangles.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), lens=ol_("p", "AB=3 BC=1 CA=3") + "; " + ol_("q", "AB=2 BC=3 CA=2"), hide=" ".join(Z)))
+Z = tri(21, 15, 7)
+keep(draw("p-amc06", "The triangle with sides 7, 15 and 21", "The two shorter sides are together only $1$ longer than the longest.", Z, given="ABCA", lens="AB!=7; CA!=15; BC!=21", hide="A B C"))
+T = {"A": O, "B": (1.0, 0.0), "C": (.5, s / 2)}; Z = {**cp_("p", T), **cp_("q", T, 2.0, 2.0)}
+keep(draw("p-ahsme99", "Equilateral triangles with sides 1 and 2", "The angles are all $60^\\circ$, but the triangles are not congruent.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), lens="pA-pB!=1; qA-qB!=2", hide=" ".join(Z)))
+Z = {"C": O, "A": (4.0, 0.0), "B": (0.0, 3.0), "I": (1.0, 1.0)}; assert near(pdist(Z["I"], Z["A"], Z["B"]), 1); Z["X"] = (5.2, 0.0); Z["Y"] = (0.0, 3.9)
+keep(draw("p-ahsme56", "A right angle at C with a circle touching both arms and the tangent from A to the circle, meeting the other arm at B", "Case (D): from $A$ only one other line touches the circle.", Z, given="CX CY", key="AB", circ=[("I", 1, "key2")], right="C:AB", names={"I": ""}, hide="X Y", at={"A": -90, "B": 180}))
+A_, D_ = O, (12.0, 0.0); B_ = mul(deg(38), 4); C_ = max(circle_circle(B_, 5, D_, 5), key=lambda p: p[1]); Z = {"A": A_, "B": B_, "C": C_, "D": D_}
+keep(draw("r-amc23", "A quadrilateral with sides 12, 4, 5 and 5", "The side $12$ is shorter than the way around, $4+5+5=14$.", Z, given="ABCD", key="AD", lens="BA!=4; CB!=5; DC!=5; AD!=12", hide="A B C D"))
 # ---- end of the figure pass ----
 done()
