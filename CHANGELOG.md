@@ -1,5 +1,7 @@
 # Changelog
 
+**AMC and AIME problems link to the solutions on AoPS (Claude, 2026-12-25; owner's request).** The button "Open the solutions on AoPS" and a note now stand at the top of "Brief solution(s)" on every AMC 8, AMC 10, AMC 12, AHSME and AIME problem, where other contests have the official solution. Before, only the AHSME problems without a solution of ours had it. In a review it replaces "Open in AoPS" at the bottom, which opened the same page.
+
 **The official solution comes first (Claude, 2026-12-25; owner's request).** Under "Brief solution(s)", the button "Open the official solution" and its note now stand at the top, and our own solution follows with its Pattern, Method and Formulas boxes directly below it. A problem's own page shows the button too when we have written a solution; before, only the review after a practice set did.
 
 **The 2026 papers (Claude, 2026-12-25; owner's request).**

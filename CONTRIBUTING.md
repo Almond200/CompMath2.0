@@ -510,8 +510,8 @@ the interface and the textbooks. The reasons behind some of the behavior, worth 
   studying, Recently opened, Your progress), one thing to try, and the way to the textbooks and
   the library. The four-step chain left it in the home-page rework (2026-10-16).
 - **A problem page leads with the problem.** The statement with its figures and credit comes
-  first, then a link to the solutions on AoPS, then "How this problem works": the topic, the
-  difficulty, the brief solution, and the Pattern, Method and Formulas it uses.
+  first, then a link to its source, then "How this problem works": the topic, the difficulty,
+  the link to the official or AoPS solutions, the brief solution, and the Pattern, Method and Formulas it uses.
 - **Custom list grouping.** A new or older custom list without a grouping choice opens flat.
   At eight visible cards, Auto group saves the current card IDs in that list's `groupedIds`.
   Later additions appear under New cards, and the button becomes Regroup until the reader

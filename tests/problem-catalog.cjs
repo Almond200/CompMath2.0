@@ -29,7 +29,7 @@ for (const [i, entry] of window.MATH_PROBLEM_DB.entries()) {
   assert.equal(p.gradingNote, noteFor(slug), entry.ref);
   assert.equal(p.url, entry.url || archive?.url || sources.officialPdf(entry.ref, 'problems') || fallback, entry.ref);
   assert.equal(p.solUrl, archive?.solUrl || sources.officialPdf(entry.ref, 'solutions') ||
-    (!entry.strategy && sources.linkLabel(p.fam) === 'AoPS' ? fallback : null), entry.ref);
+    (sources.linkLabel(p.fam) === 'AoPS' ? fallback : null), entry.ref);
   assert.deepEqual(p.cards, entry.cards || []);
   assert.deepEqual(p.alternateCards, entry.alternateCards || []);
   assert.deepEqual(p.mainCards, Array.isArray(entry.mainCards) ? entry.mainCards : entry.mainCards ? [entry.mainCards] : [], entry.ref);

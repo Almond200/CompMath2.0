@@ -928,7 +928,7 @@ window.AppContestPages = function (app) {
       p.solKind === "answer-key" ? "Open the official answer key" : "Open the official solution";
     const noteId = gradingNote ? `grading-note-${p.slug}` : "";
     const note = gradingNote ? `<strong>Grading note.</strong> ${escapeAttr(gradingNote)}` :
-      p.solAops ? "The Art of Problem Solving wiki's page for this problem, with its solutions." :
+      p.solAops ? "The Art of Problem Solving wiki's page for this problem, with solutions by its members." :
       /^ARML/.test(p.fam) ? `The contest's official booklet, open at the Individual round's solutions${p.num ? `; this is problem I-${p.num}` : ""}.` :
       officialSolutionNote(p);
     return `<p class="chain-strategy chain-official">
