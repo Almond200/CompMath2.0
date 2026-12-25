@@ -159,7 +159,7 @@
       var shown = seq.slice(0, 60);
       var html = '<div class="mp-seq">' + shown.map(function (v, i) { return '<span class="mp-cell' + (cycleStart >= 0 && i >= cycleStart ? " mp-cyc" : "") + '">' + v + "</span>"; }).join('<span class="mp-arrow">→</span>') + (seq.length > 60 ? '<span class="mp-arrow">→ …</span>' : "") + "</div>";
       if (g === 1) { var ord = seq.length - (cycleStart <= 0 ? 0 : cycleStart); // cycle returns to a^0 = 1
-        html += '<div class="tool-cap">gcd(a, m) = 1, so a is invertible. The powers cycle with <b>order ' + ord + '</b> — the smallest k with a<sup>k</sup> ≡ 1.</div>'; }
+        html += '<div class="tool-cap">gcd(a, m) = 1, so a is invertible. The powers cycle with <b>order ' + ord + '</b>, the smallest k with a<sup>k</sup> ≡ 1.</div>'; }
       else html += '<div class="tool-cap">gcd(a, m) = ' + g + " ≠ 1, so a isn&rsquo;t invertible; the powers fall into a cycle that never returns to 1.</div>";
       out.innerHTML = html;
     }
@@ -203,12 +203,12 @@
     function run() {
       var a = intIn(host, ".cm-a"), b = intIn(host, ".cm-b");
       if (!(a > 0) || !(b > 0) || a > 1e6 || b > 1e6) { out.innerHTML = '<div class="tool-err">Enter positive integers up to 1,000,000.</div>'; return; }
-      if (gcd2(a, b) !== 1) { out.innerHTML = '<div class="tool-cap">gcd(' + a + ", " + b + ") = " + gcd2(a, b) + " ≠ 1 — only multiples of the gcd are reachable, so infinitely many totals are impossible. Try coprime a, b.</div>"; return; }
+      if (gcd2(a, b) !== 1) { out.innerHTML = '<div class="tool-cap">gcd(' + a + ", " + b + ") = " + gcd2(a, b) + " ≠ 1, so only multiples of the gcd are reachable and infinitely many totals are impossible. Try coprime a, b.</div>"; return; }
       if (a === 1 || b === 1) { out.innerHTML = '<div class="tool-cap">With a coin of 1, every total 0, 1, 2, … is reachable, so <b>no</b> total is impossible. (The formula ab − a − b gives −1 here: there is no largest impossible total.)</div>'; return; }
       var frob = a * b - a - b;
       var impossibleCount = (a - 1) * (b - 1) / 2;
       if (frob > 20000) {
-        out.innerHTML = '<div class="tool-cap">Frobenius number = ab − a − b = <b>' + frob + '</b> — the largest total you can’t make; every total above it is reachable, and exactly (a−1)(b−1)/2 = <b>' + impossibleCount + '</b> totals are impossible. (Grid hidden — the numbers are too large to draw.)</div>';
+        out.innerHTML = '<div class="tool-cap">Frobenius number = ab − a − b = <b>' + frob + '</b>, the largest total you can’t make; every total above it is reachable, and exactly (a−1)(b−1)/2 = <b>' + impossibleCount + '</b> totals are impossible. (Grid hidden: the numbers are too large to draw.)</div>';
         return;
       }
       var top = frob + 2;                                     // everything past frob is reachable
@@ -536,7 +536,7 @@
       moves.forEach(function (mv) { if (mv === "R") px++; else py++; d += "L" + r2(X(px)) + " " + r2(Y(py)) + " "; });
       s += '<path d="' + d + '" class="fg-curve"/><circle cx="' + r2(X(0)) + '" cy="' + r2(Y(0)) + '" r="4" class="gd"/><circle cx="' + r2(X(w)) + '" cy="' + r2(Y(h)) + '" r="4.5" class="gd-gold"/>';
       svg.innerHTML = s;
-      cap.innerHTML = "Number of monotone paths = C(w+h, w) = C(" + (w + h) + ", " + w + ") = <b>" + nCr(w + h, w) + "</b>. (One random path shown — hit “New path”.)";
+      cap.innerHTML = "Number of monotone paths = C(w+h, w) = C(" + (w + h) + ", " + w + ") = <b>" + nCr(w + h, w) + "</b>. (One random path shown. Hit “New path”.)";
     }
     host.querySelector(".gp-go").addEventListener("click", function () { draw(false); });
     host.querySelector(".gp-path").addEventListener("click", function () { draw(true); });
@@ -835,7 +835,7 @@
       out.innerHTML =
         '<div class="tool-sub">' + K("P(" + n + "," + k + ")=\\frac{" + n + "!}{" + (n - k) + "!}=" + nPrBig(n, k)) + "</div>" +
         '<div class="tool-sub">' + K("\\binom{" + n + "}{" + k + "}=\\frac{" + n + "!}{" + k + "!\\," + (n - k) + "!}=" + nCrBig(n, k)) + "</div>" +
-        '<div class="tool-cap">Permutations count ordered choices; combinations count unordered ones — differing by the k! orderings of each group.</div>';
+        '<div class="tool-cap">Permutations count ordered choices; combinations count unordered ones, and they differ by the k! orderings of each group.</div>';
     }
     host.querySelector(".pc-go").addEventListener("click", run); wireEnter(host, ".pc-n,.pc-k", run); run();
   } };
@@ -1078,7 +1078,7 @@
       var fan = ""; for (var j = 2; j < n; j++) fan += '<line x1="' + r2(pts[0][0]) + '" y1="' + r2(pts[0][1]) + '" x2="' + r2(pts[j][0]) + '" y2="' + r2(pts[j][1]) + '" class="gl-dash"/>';
       svg.innerHTML = '<polygon points="' + pts.map(function (p) { return r2(p[0]) + "," + r2(p[1]); }).join(" ") + '" class="gtri-fill"/>' + fan +
         pts.map(function (p) { return '<circle cx="' + r2(p[0]) + '" cy="' + r2(p[1]) + '" r="3" class="gd-acc"/>'; }).join("");
-      cap.innerHTML = "Interior angles sum to (n − 2)·180° = <b>" + ((n - 2) * 180) + "°</b> — the polygon splits into n − 2 = " + (n - 2) + " triangles (dashed). Exterior angles always sum to <b>360°</b>; a regular one has each interior angle " + r2((n - 2) * 180 / n) + "°.";
+      cap.innerHTML = "Interior angles sum to (n − 2)·180° = <b>" + ((n - 2) * 180) + "°</b>, since the polygon splits into n − 2 = " + (n - 2) + " triangles (dashed). Exterior angles always sum to <b>360°</b>; a regular one has each interior angle " + r2((n - 2) * 180 / n) + "°.";
     }
     host.querySelector(".pa-go").addEventListener("click", run); wireEnter(host, ".pa-n", run); run();
   } };
@@ -1145,7 +1145,7 @@
         '<div class="tool-sub">' + (neg ? "-" : "") + p + "/" + q + (g > 1 ? " = " + (neg ? "-" : "") + pr + "/" + qr : "") + " = <b>" + shown + "</b></div>" +
         '<div class="tool-fact">' + K(tex) + "</div>" +
         '<div class="tool-cap">' + (period
-          ? (cut ? "The repeating block has " + period + " digits; the first " + (400 - pre) + " are shown. " : "") + "Denominator " + qr + " = 2<sup>" + a + "</sup>·5<sup>" + b + "</sup>·" + co + ". The 2s and 5s give <b>" + pre + "</b> non-repeating digit" + (pre === 1 ? "" : "s") + "; the coprime part " + co + " gives period <b>" + period + "</b> — the multiplicative order of 10 mod " + co + ", which always divides φ(" + co + ")."
+          ? (cut ? "The repeating block has " + period + " digits; the first " + (400 - pre) + " are shown. " : "") + "Denominator " + qr + " = 2<sup>" + a + "</sup>·5<sup>" + b + "</sup>·" + co + ". The 2s and 5s give <b>" + pre + "</b> non-repeating digit" + (pre === 1 ? "" : "s") + "; the coprime part " + co + " gives period <b>" + period + "</b>, the multiplicative order of 10 mod " + co + ", which always divides φ(" + co + ")."
           : "Denominator " + qr + " = 2<sup>" + a + "</sup>·5<sup>" + b + "</sup> has no prime other than 2 and 5, so the decimal <b>terminates</b> after max(" + a + ", " + b + ") = " + pre + " digits.") + "</div>";
     }
     host.querySelector(".rd-go").addEventListener("click", run); wireEnter(host, ".rd-p,.rd-q", run); run();
@@ -1172,7 +1172,7 @@
         [4, "last two digits " + tailNum(2) + " divisible by 4", modOf(4) === 0],
         [5, "last digit " + ds[L - 1] + " is 0 or 5", modOf(5) === 0],
         [6, "divisible by both 2 and 3", modOf(6) === 0],
-        [7, "no easy rule — just divide (remainder " + modOf(7) + ")", modOf(7) === 0],
+        [7, "no easy rule: just divide (remainder " + modOf(7) + ")", modOf(7) === 0],
         [8, "last three digits " + tailNum(3) + " divisible by 8", modOf(8) === 0],
         [9, "digit sum " + dsum + " divisible by 9", dsum % 9 === 0],
         [10, "last digit is 0", modOf(10) === 0],
@@ -1215,7 +1215,7 @@
         '<div class="tool-fact">' + K(n + " = " + factorTex(f)) + "</div>" +
         '<div class="tool-sub">d(n) = <b>' + d + "</b> divisors &nbsp;·&nbsp; σ(n) = <b>" + sig + "</b> &nbsp;·&nbsp; product of divisors = " + K("n^{d(n)/2}=" + n + "^{" + (d / 2) + "}") + "</div>" +
         '<div class="tool-fact">' + K("\\sigma(" + n + ") = " + parts.join(" \\cdot ") + " = " + sig) + "</div>" +
-        '<div class="tool-cap">Divisors: ' + list + '. Each exponent e contributes a factor (e+1) to d(n) and the geometric sum 1+p+…+p<sup>e</sup> to σ(n) — that is exactly the expansion of ∏(1+p+…+p<sup>e</sup>), one term per divisor. ' +
+        '<div class="tool-cap">Divisors: ' + list + '. Each exponent e contributes a factor (e+1) to d(n) and the geometric sum 1+p+…+p<sup>e</sup> to σ(n). That is exactly the expansion of ∏(1+p+…+p<sup>e</sup>), one term per divisor. ' +
         (sig - n === n ? "This n is <b>perfect</b> (σ(n) = 2n)." : sig - n > n ? "Here σ(n) − n = " + (sig - n) + " &gt; n, so n is <b>abundant</b>." : "Here σ(n) − n = " + (sig - n) + " &lt; n, so n is <b>deficient</b>.") + "</div>";
     }
     host.querySelector(".sd-go").addEventListener("click", run); wireEnter(host, ".sd-n", run); run();
@@ -1236,7 +1236,7 @@
       out.innerHTML =
         '<div class="tool-fact">' + K("\\bar v = \\frac{2ab}{a+b} = \\frac{2\\cdot" + r2(a) + "\\cdot" + r2(b) + "}{" + r2(a + b) + "} = " + r2(harm)) + "</div>" +
         (a === b ? '<div class="tool-sub">Average speed = <b>' + r2(harm) + "</b>: with equal speeds both averages are the same.</div>" : '<div class="tool-sub">Average speed = <b>' + r2(harm) + "</b>, <i>not</i> " + r2(arith) + ".</div>") +
-        '<div class="tool-cap">Check with a ' + d + '-unit leg each way: total distance ' + (2 * d) + ", total time " + r2(t1) + " + " + r2(t2) + " = " + r2(t1 + t2) + ", so " + (2 * d) + "/" + r2(t1 + t2) + " = <b>" + r2(2 * d / (t1 + t2)) + "</b>." + (a === b ? " Try two different speeds to see the averages split." : "") + " " + (a === b ? "In general the slower leg takes longer," : "The slow leg takes longer,") + " so it gets more weight — this is the <b>harmonic mean</b>, always ≤ the arithmetic mean " + r2(arith) + " (equal only when the speeds match). Equal <i>times</i> instead of equal distances would give the plain average.</div>";
+        '<div class="tool-cap">Check with a ' + d + '-unit leg each way: total distance ' + (2 * d) + ", total time " + r2(t1) + " + " + r2(t2) + " = " + r2(t1 + t2) + ", so " + (2 * d) + "/" + r2(t1 + t2) + " = <b>" + r2(2 * d / (t1 + t2)) + "</b>." + (a === b ? " Try two different speeds to see the averages split." : "") + " " + (a === b ? "In general the slower leg takes longer," : "The slow leg takes longer,") + " so it gets more weight. This is the <b>harmonic mean</b>, always ≤ the arithmetic mean " + r2(arith) + " (equal only when the speeds match). Equal <i>times</i> instead of equal distances would give the plain average.</div>";
     }
     host.querySelector(".as-go").addEventListener("click", run); wireEnter(host, ".as-a,.as-b", run); run();
   } };
@@ -1258,7 +1258,7 @@
         '<div class="tool-fact">' + K("\\sum_{k=1}^{" + n + "} k = \\frac{" + n + "\\cdot" + (n + 1) + "}{2} = " + s1) + "</div>" +
         '<div class="tool-fact">' + K("\\sum k^2 = \\frac{" + n + "\\cdot" + (n + 1) + "\\cdot" + (2 * n + 1) + "}{6} = " + s2) + "</div>" +
         '<div class="tool-fact">' + K("\\sum k^3 = \\left(\\frac{" + n + "\\cdot" + (n + 1) + "}{2}\\right)^{2} = " + s3) + "</div>" +
-        '<div class="tool-cap">The cube sum is the <b>square of the linear sum</b>: ' + s1 + "² = " + s3 + ". Also 1 + 3 + 5 + … + " + (2 * n - 1) + " = n² = <b>" + odd + "</b>, and the sum of the first " + n + " even numbers is n(n+1) = <b>" + (N * (N + 1n)) + "</b>. Every one of these is a polynomial in n of degree one higher than the power — the reason finite differences pin them down.</div>";
+        '<div class="tool-cap">The cube sum is the <b>square of the linear sum</b>: ' + s1 + "² = " + s3 + ". Also 1 + 3 + 5 + … + " + (2 * n - 1) + " = n² = <b>" + odd + "</b>, and the sum of the first " + n + " even numbers is n(n+1) = <b>" + (N * (N + 1n)) + "</b>. Every one of these is a polynomial in n of degree one higher than the power, the reason finite differences pin them down.</div>";
     }
     host.querySelector(".ps-go").addEventListener("click", run); wireEnter(host, ".ps-n", run); run();
   } };
@@ -1283,7 +1283,7 @@
       out.innerHTML =
         '<div class="tool-fact">' + K("P(D\\mid +) = \\frac{P(+\\mid D)P(D)}{P(+\\mid D)P(D) + P(+\\mid \\neg D)P(\\neg D)} \\approx \\frac{" + fr(tp) + "}{" + fr(tp + fp) + "} \\approx " + Math.round(post * 1000) / 10 + "\\%") + "</div>" +
         '<div class="tool-sub">A positive test means only a <b>' + (Math.round(post * 1000) / 10) + "%</b> chance of actually having it.</div>" +
-        (a + b === 0 ? '<div class="tool-cap">Positive tests are rarer than 1 in ' + N.toLocaleString("en-US") + ' here, so counting whole people doesn&rsquo;t help; the formula above gives the answer.</div>' : '<div class="tool-cap">Out of ' + N.toLocaleString("en-US") + " people: <b>" + a.toLocaleString("en-US") + "</b> true positives and <b>" + b.toLocaleString("en-US") + "</b> false positives, so " + a.toLocaleString("en-US") + " / " + (a + b).toLocaleString("en-US") + " = " + (Math.round(post * 1000) / 10) + "%. Counting whole people like this is usually faster on contests than the formula. Drag the base rate up and watch the answer swing — a rare condition drowns even a very accurate test in false positives.</div>");
+        (a + b === 0 ? '<div class="tool-cap">Positive tests are rarer than 1 in ' + N.toLocaleString("en-US") + ' here, so counting whole people doesn&rsquo;t help; the formula above gives the answer.</div>' : '<div class="tool-cap">Out of ' + N.toLocaleString("en-US") + " people: <b>" + a.toLocaleString("en-US") + "</b> true positives and <b>" + b.toLocaleString("en-US") + "</b> false positives, so " + a.toLocaleString("en-US") + " / " + (a + b).toLocaleString("en-US") + " = " + (Math.round(post * 1000) / 10) + "%. Counting whole people like this is usually faster on contests than the formula. Drag the base rate up and watch the answer swing: a rare condition drowns even a very accurate test in false positives.</div>");
     }
     host.querySelector(".by-go").addEventListener("click", run); wireEnter(host, ".by-pr,.by-se,.by-sp", run); run();
   } };
@@ -1300,7 +1300,7 @@
       if (!isFinite(a) || !(m > 1 && m <= 1e15)) { out.innerHTML = '<div class="tool-err">Enter an integer a and a modulus m from 2 to 10¹⁵.</div>'; return; }
       var ar = ((a % m) + m) % m, g = gcd2(ar, m);
       if (g !== 1) {
-        out.innerHTML = '<div class="tool-sub">gcd(' + a + ", " + m + ") = <b>" + g + "</b> ≠ 1 — <b>no inverse exists</b>.</div>" +
+        out.innerHTML = '<div class="tool-sub">gcd(' + a + ", " + m + ") = <b>" + g + "</b> ≠ 1, so <b>no inverse exists</b>.</div>" +
           '<div class="tool-cap">a is invertible mod m exactly when gcd(a, m) = 1. Here a and m share the factor ' + g + ", so a·x runs only through multiples of " + g + " and can never hit 1.</div>";
         return;
       }
@@ -1347,7 +1347,7 @@
         '<text x="' + r2(pc[0] + 10) + '" y="' + r2(pc[1] + 14) + '" class="gt-gold">z̄</text>' +
         '<text x="296" y="152" class="gt">Re</text><text x="166" y="24" class="gt">Im</text>';
       var th = Math.atan2(z.im, z.re) * 180 / Math.PI, argText = r ? "Argument ≈ " + r2(th) + "°" : "z = 0 has no argument";
-      cap.innerHTML = "z = <b>" + r2(z.re) + (z.im < 0 ? " − " : " + ") + Math.abs(r2(z.im)) + "i</b>, conjugate z̄ = " + r2(z.re) + (z.im < 0 ? " + " : " − ") + Math.abs(r2(z.im)) + "i (the mirror across the real axis). |z| = √(" + r2(z.re) + "² + " + r2(z.im) + "²) = <b>" + r2(r) + "</b>, and z·z̄ = |z|² = <b>" + r2(r * r) + "</b> — always a real number, which is why you multiply by the conjugate to clear a complex denominator. " + argText + "; multiplying by i rotates z a quarter turn counterclockwise, so i⁴ = 1 and the powers of i cycle 1, i, −1, −i.";
+      cap.innerHTML = "z = <b>" + r2(z.re) + (z.im < 0 ? " − " : " + ") + Math.abs(r2(z.im)) + "i</b>, conjugate z̄ = " + r2(z.re) + (z.im < 0 ? " + " : " − ") + Math.abs(r2(z.im)) + "i (the mirror across the real axis). |z| = √(" + r2(z.re) + "² + " + r2(z.im) + "²) = <b>" + r2(r) + "</b>, and z·z̄ = |z|² = <b>" + r2(r * r) + "</b>, always a real number, which is why you multiply by the conjugate to clear a complex denominator. " + argText + "; multiplying by i rotates z a quarter turn counterclockwise, so i⁴ = 1 and the powers of i cycle 1, i, −1, −i.";
     }
     function setFrom(e) {
       var b = svg.getBoundingClientRect(), t = (e.touches && e.touches[0]) || e;

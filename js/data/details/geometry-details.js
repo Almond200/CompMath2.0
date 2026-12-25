@@ -5239,7 +5239,7 @@ Connect-the-midpoints configurations, area quartering, and the bridge into Euler
 The sides are exactly $13$, $14$, $15$, or a scaled copy. A similar copy with scale factor $k$ has area $84k^2$, inradius $4k$, and circumradius $\frac{65k}{8}$.
 
 ## Why it works
-Everything follows from one accident: the foot of the altitude to the side of length $14$ lands at a lattice point. Placing that side from $(0,0)$ to $(14,0)$ and solving $x^2 + y^2 = 13^2$ against $(x-14)^2 + y^2 = 15^2$ gives $x = 5$, $y = 12$ — the two equations differ by a linear one, and here it happens to resolve to integers.
+Everything follows from one accident: the foot of the altitude to the side of length $14$ lands at a lattice point. Placing that side from $(0,0)$ to $(14,0)$ and solving $x^2 + y^2 = 13^2$ against $(x-14)^2 + y^2 = 15^2$ gives $x = 5$, $y = 12$: the two equations differ by a linear one, and here it happens to resolve to integers.
 
 So the apex sits at $(5,12)$ and the triangle is literally two Pythagorean triples sharing a leg. [[herons-formula|Heron]] then has nothing left to do: $s - a$, $s - b$, $s - c$ are $8$, $7$, $6$, and $21 \cdot 8 \cdot 7 \cdot 6 = 7{,}056 = 84^2$ comes out square.
 

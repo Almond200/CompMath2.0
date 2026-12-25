@@ -607,7 +607,7 @@ window.AppLearnSearch = function (app) {
     const sorted = sortEntries(results);
     const queryTokens = wordsOf(spellOperators(query.toLowerCase()));
     const partialNote = partial
-      ? ` <em>(no formula matched every keyword &mdash; showing closest matches)</em>`
+      ? ` <em>(no formula matched every keyword, so these are the closest matches)</em>`
       : "";
     app.shownIds = sorted.map(e => e.formula.id);
     const quoted = named || precise || bookHits.length || askLesson || numberedPapers.length ? { hits: [], lead: false } : statementMatches(query, partial);

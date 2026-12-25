@@ -246,10 +246,10 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 
 - **No `**bold**` anywhere.** Markdown emphasis is never processed; it reaches the reader as literal
   asterisks. **0 of 759** write-ups contain `**`. This rule is unbroken — do not be the first.
-- **Em dashes: median 0 per write-up, 90th percentile 4, and 392 write-ups use none (2026-10-30).** Prefer
-  commas. A rewritten card uses none at all in its prose, description, example or figure
-  captions; the renovation is steadily removing the rest. (The ` — ` separator in Key forms is
-  structural and exempt.)
+- **No em dashes in the app's own text** (owner, 2026-12-25): card prose, descriptions, examples, practice problems, captions,
+  tool messages, books, and lists use a comma, a colon, parentheses, or a new sentence. Kept: the ` — ` separator in
+  Key forms (structural, never shown), a lone `—` for an empty value, contest statements, and names with an en dash
+  such as AM–GM.
 - **The Oxford comma, always**: "$7$, $11$, and $13$", "acute, right, or obtuse". Adopted
   2026-09-27; 303 series were corrected by hand review (a pattern cannot tell a series from a
   pair inside a longer phrase, so there is no gate: "a sum or difference" and "right and up"

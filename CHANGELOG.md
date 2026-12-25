@@ -1,5 +1,7 @@
 # Changelog
 
+**No em dashes left in the app's own text (Claude, 2026-12-25; owner's request).** About 160 more are gone: figure captions, examples and practice problems on cards, the captions of the interactive figures and math tools, a few messages, and the experimental pages' titles. The rule in CONVENTIONS §2 now says so for all of the app's own text.
+
 **Code clean-up, part 5: one list of contest facts (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
 
 - `js/contest-facts.js` has one row for each of the 38 contests: its heading, series, color, short name, time limit, answer format, other names, statements folder and credit line, and archive. Six files each kept some of this in lists of their own, so a new contest had to be added in about ten places. Its row, its color in `css/styles.css` and its credits paragraph are now enough.
