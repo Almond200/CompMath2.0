@@ -235,7 +235,8 @@ async function check(browser) {
   assert.equal(await recommendations.locator('select').count(),0);
   assert.equal(await page.locator('#arena-start [name="focus"][value="mixed"]').count(),0);
   const subject = page.getByRole('button',{name:'Algebra',exact:true});
-  assert.match(await subject.evaluate(el => getComputedStyle(el,'::before').content), /▸/);
+  // The fold-out arrow is drawn with two borders, not a character.
+  assert.notEqual(await subject.evaluate(el => getComputedStyle(el,'::before').borderRightWidth), '0px');
   await subject.click();
   assert.equal(await subject.getAttribute('aria-expanded'),'true');
   assert(await page.locator('#arena-subject-alg').isVisible());

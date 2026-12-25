@@ -571,8 +571,6 @@ window.AppSpecialPages = function (app) {
   }
   const hideSuggest = menu.close, moveSuggestion = menu.step;
   function activeSuggestion() { return $suggest.hidden ? null : menu.row(); }
-  // Keep focus in the box while a row is pressed, so the click lands before the box blurs.
-  $suggest.addEventListener("mousedown", e => e.preventDefault());
   document.addEventListener("mousedown", e => { if (!$search.parentElement.contains(e.target)) hideSuggest(); });
   function refreshCommandSuggestions() {
     const query = $search.value;

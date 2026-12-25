@@ -359,7 +359,6 @@ window.AppSettingsPage = function (app) {
       box.addEventListener("keydown", e => {
         if (!list.hidden && (hits.length || e.key === "Escape")) menu.keys(e);
       });
-      list.addEventListener("mousedown", e => e.preventDefault());
       menu.pointer();
       box.addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== box) close(); }, 120));
     })();

@@ -55,6 +55,9 @@
         if (row) { e.preventDefault(); choose(row, active); }
       }
     }
+    // Keep focus in the box while the list is pressed. Otherwise Safari, whose buttons take no focus, leaves
+    // the box on the press, and the list closes before the click lands (owner, 2026-12-25).
+    list.addEventListener("mousedown", e => e.preventDefault());
     // The pointer moves the highlight, so only one row is ever highlighted (owner, 2026-11-07).
     function follow(e) {
       const row = e.target.closest('[role="option"]'), i = row ? rows().indexOf(row) : -1;
