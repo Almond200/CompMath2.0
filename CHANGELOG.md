@@ -6,6 +6,7 @@
 - Two were not in the paper and are fixed: "serios" in 1998 HMMT February Advanced Topics 10, and "miniumum" in 2017 CMIMC Combinatorics 7 (the paper has a different typo there, "mininum"; the app now says "minimum").
 - Both were solved again (34/73 and 2189), keep their ratings, and got their Mark your mistake questions and register entries. The CMIMC problem is now also filed under Regions from Lines and Circles, whose count its second half needs.
 - The other 15 wait: their papers are on sites that this session cannot open (PLAN.md, "Start here", 8).
+- *Also:* Ceva's Theorem, Menelaus' Theorem and Pick's Theorem with Holes linked another card twice, or not at its first mention, since the content fixes; each links it once now, at the first mention.
 
 **69 card openings (Claude, 2026-12-25; owner's request).**
 
