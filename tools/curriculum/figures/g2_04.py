@@ -212,6 +212,53 @@ keep(draw("ch-pumac25", "An isosceles trapezoid ABCD in its circumcircle, with t
 c1, c2 = (-1.3, 0.0), (1.5, 0.0); P_, Q_ = circle_circle(c1, 1.7, c2, 1.9); P_, Q_ = (P_, Q_) if P_[1] > Q_[1] else (Q_, P_)
 Z = {"P": P_, "Q": Q_, "A": second(add(P_, deg(6)), P_, c1), "B": second(add(P_, deg(6)), P_, c2)}; Z["T"] = meet(Z["A"], add(Z["A"], perp(sub(Z["A"], c1))), Z["B"], add(Z["B"], perp(sub(Z["B"], c2)))); cc = circum(Z["A"], Z["B"], Z["Q"]); assert near(dist(cc, Z["T"]), dist(cc, Z["A"]))
 keep(draw("ch-tangents", "Two circles meeting at P and Q, a line APB, the tangents at A and B meeting at T, and the triangle AQB", "Equal angles have equal marks: $\\angle TAB=\\angle AQP$ and $\\angle TBA=\\angle PQB$.", Z, given="AB", key="ATB", aux="QA QB QP", circ=[(c1, 1.7, "given"), (c2, 1.9, "given")], ang="A:TB Q:AP", ang2="B:TA*2 Q:PB*2", at={"P": 100, "Q": -90}))
+# more figures, 2026-12-25
+O = (0.0, 0.0)
+def cross(a, b, c, d, t):                                            # AC and BD cross at P: PA = a, PC = b, PB = c, PD = d
+    Z = {"P": (0.0, 0.0), "A": (-a, 0.0), "C": (b, 0.0), "B": mul(deg(t), -c), "D": mul(deg(t), d)}; o = circum(Z["A"], Z["B"], Z["C"]); assert near(dist(o, Z["D"]), dist(o, Z["A"])); return Z, o
+def outside(a, b, r):                                                # a secant PAB of the circle (O, r) with PA = a, PB = b, and the tangent PT
+    P = (-math.sqrt(a * b + r * r), 0.0); al = bisect(lambda t: dist(P, chord(P, t, r)[0]) - a, .01, math.degrees(math.asin(r / dist(P, O))) - 1e-6)
+    Z = {"P": P, **dict(zip("AB", chord(P, al, r)))}; Z["T"] = min(tangents(P, O, r), key=lambda q: q[1]); assert near(dist(P, Z["B"]), b) and near(dist(P, Z["T"]) ** 2, a * b); return Z
+Z = {"A": (-1.0, 0.0), "D": (1.0, 0.0), "B": deg(125), "C": deg(55)}
+keep(draw("open-choose", "Right angles ABD and ACD standing on the segment AD, with the circle on the diameter AD", "$B$ and $C$ see $AD$ at right angles.", Z, given="ABD ACD", key="AD", circ=[(O, 1, "aux")], right="B:AD C:AD"))
+Z = {**cyc("ABC", (-140, -40, 85)), "C′": deg(170)}; Z["T"] = add(Z["A"], mul(deg(-140 - 90 + 180), -1.0)); ta = deg(-140 + 90); Z["T"] = add(Z["A"], mul(ta, .95))
+assert near(angle_at(Z["C"], Z["A"], Z["B"]), 50) and near(angle_at(Z["C′"], Z["A"], Z["B"]), 50) and near(angle_at(Z["A"], Z["T"], Z["B"]), 50)
+keep(draw("c-limit", "A chord AB, two inscribed angles on it with vertices C and C-prime, and the tangent at A", "The angle at $C$ stays $50^\\circ$ as $C$ moves to $C'$ and on toward $A$. The angle between the tangent and the chord is its limit.", Z, given="ACB AB", aux="A-C′-B", key="AT", circ=[(O, 1, "given")], ang2="C:AB C′:AB", ang="A:TB", hide="T"))
+Z = {**cyc("ABC", (-125, -55, 100))}; Z["T"] = add(Z["A"], mul(deg(-35), 1.0)); Z["S"] = sub(Z["A"], mul(deg(-35), .5)); assert near(angle_at(Z["A"], Z["T"], Z["B"]), 35) and near(angle_at(Z["C"], Z["A"], Z["B"]), 35)
+keep(draw("c-tc", "The tangent at A, the chord AB and the inscribed angle ACB on the other side", "Both marked angles are $35^\\circ$.", Z, given="ACB", key="ST", key2="AB", circ=[(O, 1, "given")], ang="A:TB", ang2="C:AB", hide="ST", at={"A": 215}))
+a0 = 100.0; Z = cyc("ABCD", (a0 + 70, a0 + 70 + 95, a0 - 110, a0)); Z = cyc("ABDC", (190, 260, 90, 340)); Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"])
+def arcs(names, *ar, start=0.0):                                     # points in order with these arcs between them
+    q = [start]
+    for x in ar: q.append(q[-1] + x)
+    return cyc(names, q[:len(names)])
+Z = arcs("ABCD", 70, 100, 110, 80, start=145); Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(angle_at(Z["P"], Z["A"], Z["B"]), 90)
+def arc(a, b, n=40): return [mul(deg(a + (b - a) * i / n), 1.0) for i in range(n + 1)]
+keep(draw("c-arcs", "Perpendicular chords AC and BD crossing at P, with the arcs AB and CD", "The right angle at $P$ is half the sum of the arcs $AB$ and $CD$.", Z, given="AC BD", circ=[(O, 1, "given")], curves=[(arc(145, 215), "key"), (arc(315, 425), "key2")], right="P:AB", tags=[(mul(deg(180), 1.0), "70°", 180), (mul(deg(10), 1.0), "x", 10)], at={"P": 45}))
+Z, o_ = cross(3.0, 4.0, 2.0, 6.0, 90); assert near(4 * dist(o_, Z["A"]) ** 2, 65)
+keep(draw("p-ahsme57", "Two perpendicular chords crossing at P, one cut into 3 and 4, the other into 2 and 6", "The chords $AC$ and $BD$ cross at a right angle.", Z, key="AC", key2="BD", circ=[(o_, dist(o_, Z["A"]), "given")], right="P:CD", lens="AP=3; PC!=4; PB!=2; PD!=6", at={"P": 135}))
+Z = arcs("ABCD", 80, 130, 100, 50, start=140); Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(angle_at(Z["P"], Z["A"], Z["B"]), 90)
+keep(draw("pp-arcs", "Perpendicular chords AC and BD, with arcs AB of 80 degrees and BC of 130 degrees", "Arcs $BC$ and $DA$ are opposite each other, and so are $AB$ and $CD$.", Z, given="AC BD", circ=[(O, 1, "given")], curves=[(arc(220, 350), "key"), (arc(90, 140), "key")], right="P:AB", tags=[(deg(180), "80°", 180), (deg(285), "130°", 285), (deg(115), "x", 115)], at={"P": 45}))
+al = 2 * math.degrees(math.asin(.6)); assert near(al + 2 * math.degrees(math.asin(.8)), 180)
+Z = {k: mul(p, 5) for k, p in arcs("ABCD", al, 95, 180 - al, 85, start=145).items()}; Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(dist(Z["A"], Z["B"]), 6) and near(dist(Z["C"], Z["D"]), 8) and near(angle_at(Z["P"], Z["A"], Z["B"]), 90)
+keep(draw("pp-radius", "Perpendicular chords AC and BD with AB equal to 6 and CD equal to 8", "The opposite sides $AB$ and $CD$ of the perpendicular chords.", Z, given="AC BD", key="AB", key2="CD", circ=[(O, 5, "given")], right="P:AB", lens="AB=6; CD=8", at={"P": 45}))
+Z = {"P": (0.0, 0.0), "A": (-4.0, 0.0), "B": (3.0, 0.0), "C": mul(deg(62), 2.0), "D": mul(deg(62), 6.0)}; o_ = circum(Z["A"], Z["B"], Z["C"])
+keep(draw("c-signs", "Point P between A and B on one line, with C and D on the same side of P on another line; the circle through A, B and C misses D", "The circle through $A$, $B$ and $C$ has $P$ inside, so its second point on line $CD$ is on the other side of $P$.", Z, key="AB", key2="PD", circ=[(o_, dist(o_, Z["A"]), "aux")], lens="PA=4; PB=3; PC=2; CD=4", at={"P": -90, "C": 170, "D": 60}))
+Z = outside(2.0, 8.0, 3.4)
+keep(draw("c-tangent-len", "Points P, A, B on a line and T off it, with the circle through A, B and T", "$PT^2=PA\\cdot PB$, so $PT$ is tangent to the circle through $A$, $B$ and $T$.", Z, key="PT", key2="PB", circ=[(O, 3.4, "aux")], lens="PA+=2; AB=6; PT=4", at={"P": 180}))
+Z = {"A": (0.0, 0.0), "C": (9.0, 0.0), "D": (4.0, 0.0), "B": mul(deg(58), 6)}; o_ = circum(Z["B"], Z["C"], Z["D"]); assert near(dot(sub(Z["A"], Z["B"]), sub(o_, Z["B"])), 0) and near(angle_at(Z["B"], Z["A"], Z["D"]), angle_at(Z["C"], Z["A"], Z["B"]))
+keep(draw("pp-tangent-test", "Triangle ABC with D on AC, and the circle through B, C and D, tangent to AB at B", "$AB$ is tangent at $B$ to the circle through $B$, $C$ and $D$.", Z, given="ACB BD", key="AB", circ=[(o_, dist(o_, Z["B"]), "aux")], ang2="B:AD C:AB", lens="AB=6; AD!=4; DC+=5", at={"D": -90}))
+Z = tri(5.2, 6, 4); o_ = circum(Z["A"], Z["B"], Z["C"]); t_ = perp(sub(Z["A"], o_)); Z["P"] = meet(Z["A"], add(Z["A"], t_), Z["B"], Z["C"]); assert near(dist(Z["P"], Z["B"]) / dist(Z["P"], Z["C"]), 4 / 9)
+keep(draw("pp-ratio", "Triangle ABC in its circumcircle, with the tangent at A meeting line BC at P", "Triangles $PAB$ and $PCA$ are similar.", Z, given="PC AC", key="PA", key2="AB", circ=[(o_, dist(o_, Z["A"]), "given")], ang="A:PB C:PA", lens="AB+=4; AC=6", at={"P": 200, "B": -110}))
+Z = {"O": O, **cyc("AB", (-140, -40))}; Z["T"] = add(Z["A"], mul(deg(-50), 1.0)); Z["S"] = sub(Z["A"], mul(deg(-50), .5)); assert near(angle_at(Z["A"], Z["T"], Z["B"]), 50)
+keep(draw("r-tc", "A chord AB with a minor arc of 100 degrees and the tangent at A", "The arc inside the angle between tangent and chord is the minor arc.", Z, given="AB", key="ST", aux="AOB", circ=[("O", 1, "given")], ang="A:TB", ang2="O:AB=100°", hide="ST", at={"O": 90, "A": 200}))
+def two(a, b, c, d, r):                                              # secants PAB and PCD of the circle (O, r)
+    assert near(a * b, c * d); P = (-math.sqrt(a * b + r * r), 0.0); mx = math.degrees(math.asin(r / dist(P, O))) - 1e-6
+    Z = {"P": P, **dict(zip("AB", chord(P, bisect(lambda t: dist(P, chord(P, t, r)[0]) - a, .01, mx), r))), **dict(zip("CD", chord(P, -bisect(lambda t: dist(P, chord(P, t, r)[0]) - c, .01, mx), r)))}
+    assert near(dist(P, Z["B"]), b) and near(dist(P, Z["D"]), d); return Z
+Z = two(3.0, 8.0, 4.0, 6.0, 2.9)
+keep(draw("r-converse", "Lines AB and CD meeting at P outside both segments, with the circle through A, B, C and D", "The two products from $P$ are equal, so the four points are on one circle.", Z, key="PB", key2="PD", circ=[(O, 2.9, "aux")], lens="PA=3; AB=5; PC=4; CD+=2", at={"P": 180}))
+Z = outside(4.0, 9.0, 3.0)
+keep(draw("r-tangent-num", "Points P, A, B on a line and a tangent PT to the circle through A, B and T", "$PT$ is tangent to the circle through $A$, $B$ and $T$.", Z, key="PT", key2="PB", circ=[(O, 3.0, "aux")], lens="PA+=4; AB!=5; PT=x", at={"P": 180}))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_04.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

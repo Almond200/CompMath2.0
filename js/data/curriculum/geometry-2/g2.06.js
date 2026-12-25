@@ -334,7 +334,9 @@ Chapter G2.7 extends trigonometric ratios to all triangles: the laws of sines an
       kind: "checkpoint",
       q: String.raw`A circle passes through $(0,0)$, $(6,0)$ and $(0,8)$. Without coordinates you would notice that the angle at $(0,0)$ is right. What is the radius?`,
       answer: "5",
-      solution: String.raw`The right angle at the origin stands on the segment from $(6,0)$ to $(0,8)$, so that segment is a diameter (Section G2.3.1). Its length is $10$, and the radius is $5$. In coordinates the center is the midpoint $(3,4)$. Either way, the synthetic observation is the shortcut.`
+      solution: String.raw`The right angle at the origin stands on the segment from $(6,0)$ to $(0,8)$, so that segment is a diameter (Section G2.3.1) ({{ref:fig:open-which}}). Its length is $10$, and the radius is $5$. In coordinates the center is the midpoint $(3,4)$. Either way, the synthetic observation is the shortcut.
+
+{{fig:open-which}}`
     },
     "c-perp": {
       kind: "checkpoint",
@@ -375,7 +377,9 @@ __Solving.__ With $b=a$: $a+10=5a-2$, so $a=3$ and $c=13$, choice (E). (Check: $
       kind: "checkpoint",
       q: String.raw`Find the distance from $(1,2)$ to the line $3x+4y-1=0$.`,
       answer: "2",
-      solution: String.raw`$\dfrac{|3+8-1|}{\sqrt{9+16}}=\dfrac{10}5=2$.`
+      solution: String.raw`$\dfrac{|3+8-1|}{\sqrt{9+16}}=\dfrac{10}5=2$ ({{ref:fig:c-dist}}).
+
+{{fig:c-dist}}`
     },
     "c-origin": {
       kind: "checkpoint",
@@ -407,13 +411,17 @@ __A common slip.__ Comparing $6$ and $c$ directly, as if the distance were $|6-c
     "p-ahsme61b": {
       kind: "practice", slug: "1961-ahsme-40",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\sqrt{x^2+y^2}$ is the distance from the origin to a point of the line, and its minimum is the distance to the line: $\dfrac{|0+0-60|}{\sqrt{25+144}}=\dfrac{60}{13}$, choice (A).`
+      solution: String.raw`$\sqrt{x^2+y^2}$ is the distance from the origin to a point of the line, and its minimum is the distance to the line: $\dfrac{|0+0-60|}{\sqrt{25+144}}=\dfrac{60}{13}$, choice (A) ({{ref:fig:p-ahsme61b}}).
+
+{{fig:p-ahsme61b}}`
     },
     "c-reflect": {
       kind: "checkpoint",
       q: String.raw`Reflect the point $(3,1)$ in the point $(1,-2)$. What is the sum of the coordinates of the image?`,
       answer: "-6",
-      solution: String.raw`The image is $(2\cdot1-3,\ 2(-2)-1)=(-1,-5)$, with sum $-6$.`
+      solution: String.raw`The image is $(2\cdot1-3,\ 2(-2)-1)=(-1,-5)$, with sum $-6$ ({{ref:fig:c-reflect}}).
+
+{{fig:c-reflect}}`
     },
     "ex-utah20": {
       kind: "example", slug: "2020-utah-state-math-contest-junior-21",
@@ -429,7 +437,9 @@ __A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3
     "p-ahsme92": {
       kind: "practice", slug: "1992-ahsme-12",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Reflecting in the $x$-axis replaces $y$ by $-y$: the image is $x+3y+11=0$, that is, $y=-\tfrac13x-\tfrac{11}3$. So $m+b=-4$, choice (C).`
+      solution: String.raw`Reflecting in the $x$-axis replaces $y$ by $-y$: the image is $x+3y+11=0$, that is, $y=-\tfrac13x-\tfrac{11}3$ ({{ref:fig:p-ahsme92}}). So $m+b=-4$, choice (C).
+
+{{fig:p-ahsme92}}`
     },
     "p-ahsme98": {
       kind: "practice", slug: "1998-ahsme-25",
@@ -450,7 +460,9 @@ __A check by the definition.__ The midpoint of $PQ$ is $(1,3)$, which is on $y=3
       kind: "checkpoint",
       q: String.raw`Find the radius of the circle $x^2+y^2-6x+4y-12=0$.`,
       answer: "5",
-      solution: String.raw`Completing the square: $(x-3)^2+(y+2)^2=12+9+4=25$. Center $(3,-2)$, radius $5$.`
+      solution: String.raw`Completing the square: $(x-3)^2+(y+2)^2=12+9+4=25$ ({{ref:fig:c-radius}}). Center $(3,-2)$, radius $5$.
+
+{{fig:c-radius}}`
     },
     "c-empty": {
       kind: "checkpoint",
@@ -487,7 +499,9 @@ __The synthetic view.__ The angle at the origin is right, so the circle has diam
       q: String.raw`Where is the point $(4,5)$ relative to the circle $(x-1)^2+(y-1)^2=25$?`,
       choices: ["Inside", "On the circle", "Outside"],
       answer: "B",
-      solution: String.raw`$S=9+16-25=0$ ({{ref:thm-point-circle}}).`
+      solution: String.raw`$S=9+16-25=0$ ({{ref:thm-point-circle}}) ({{ref:fig:c-classify}}).
+
+{{fig:c-classify}}`
     },
     "c-secants": {
       kind: "checkpoint",
@@ -513,7 +527,9 @@ __A check.__ The circle is $(x-2)^2+(y-3)^2=25$: center $O=(2,3)$, radius $5$. T
       kind: "practice",
       problem: String.raw`A line through $P=(7,1)$ meets the circle $x^2+y^2-2x-4y-20=0$ at $A$ and $B$. Find $PA\cdot PB$.`,
       answer: "12",
-      solution: String.raw`$S(P)=49+1-14-4-20=12>0$, so $P$ is outside and $PA\cdot PB=12$ for every such line ({{ref:thm-point-circle}}).`
+      solution: String.raw`$S(P)=49+1-14-4-20=12>0$, so $P$ is outside and $PA\cdot PB=12$ for every such line ({{ref:thm-point-circle}}) ({{ref:fig:p-power}}).
+
+{{fig:p-power}}`
     },
     "p-lattice": {
       kind: "practice",
@@ -536,7 +552,9 @@ __The tangent.__ It is perpendicular to the radius ({{ref:fig:umd13}}), so its s
       kind: "checkpoint",
       q: String.raw`For which $c>0$ is the line $y=x+c$ tangent to the circle $x^2+y^2=8$?`,
       answer: "4",
-      solution: String.raw`The distance from the origin to $x-y+c=0$ is $\tfrac{c}{\sqrt2}$, which must equal $\sqrt8$: $c=4$.`
+      solution: String.raw`The distance from the origin to $x-y+c=0$ is $\tfrac{c}{\sqrt2}$, which must equal $\sqrt8$: $c=4$ ({{ref:fig:c-tangent}}).
+
+{{fig:c-tangent}}`
     },
     "ex-chord": {
       kind: "example",
@@ -553,7 +571,9 @@ __The other way.__ Substituting $x=\tfrac{4y-5}3$ gives $25y^2-40y-56=0$, whose 
     "p-utah18": {
       kind: "practice", slug: "2018-utah-state-math-contest-senior-36",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Tangency means the distance from the origin to $x+y-a=0$ equals $1$: $\tfrac{a}{\sqrt2}=1$, so $a=\sqrt2$, choice (b).`
+      solution: String.raw`Tangency means the distance from the origin to $x+y-a=0$ equals $1$: $\tfrac{a}{\sqrt2}=1$, so $a=\sqrt2$, choice (b) ({{ref:fig:p-utah18}}).
+
+{{fig:p-utah18}}`
     },
     "p-ahsme65": {
       kind: "practice", slug: "1965-ahsme-13",
@@ -601,7 +621,9 @@ __Why it works.__ Both common points satisfy both equations, hence their differe
       kind: "practice",
       problem: String.raw`For which $a>0$ are the circles $x^2+y^2=9$ and $(x-a)^2+(y-4)^2=4$ tangent?`,
       answer: "3",
-      solution: String.raw`The centers are $\sqrt{a^2+16}$ apart. External tangency needs $\sqrt{a^2+16}=5$, so $a=3$. Internal tangency would need $\sqrt{a^2+16}=1$, which is impossible. So $a=3$.`
+      solution: String.raw`The centers are $\sqrt{a^2+16}$ apart ({{ref:fig:p-tangent-param}}). External tangency needs $\sqrt{a^2+16}=5$, so $a=3$. Internal tangency would need $\sqrt{a^2+16}=1$, which is impossible. So $a=3$.
+
+{{fig:p-tangent-param}}`
     },
     "ex-apollonius": {
       kind: "example",
@@ -765,7 +787,9 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "r-ahsme57": {
       kind: "practice", slug: "1957-ahsme-34",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The line $x+y=1$ is $\tfrac1{\sqrt2}<5$ from the origin, so it crosses the circle $x^2+y^2=25$ in a chord. The strict inequality keeps the inside of the chord and drops its endpoints: choice (C).`
+      solution: String.raw`The line $x+y=1$ is $\tfrac1{\sqrt2}<5$ from the origin, so it crosses the circle $x^2+y^2=25$ in a chord ({{ref:fig:r-ahsme57}}). The strict inequality keeps the inside of the chord and drops its endpoints: choice (C).
+
+{{fig:r-ahsme57}}`
     },
     "r-ahsme90": {
       kind: "practice", slug: "1990-ahsme-6",
@@ -791,7 +815,9 @@ because $X$ and $Y$ lie on segment $PQ$ with $PX+QX=PQ=PY+QY$. The two external 
     "r-lehigh01b": {
       kind: "practice", slug: "2001-lehigh-math-contest-31",
       answer: "5/4", prompt: "Enter the slope.",
-      solution: String.raw`Subtracting the equations: $-10x+8y=-14$, the line through $A$ and $B$, with slope $\tfrac{10}8=\tfrac54$.`
+      solution: String.raw`Subtracting the equations: $-10x+8y=-14$, the line through $A$ and $B$, with slope $\tfrac{10}8=\tfrac54$ ({{ref:fig:r-lehigh01b}}).
+
+{{fig:r-lehigh01b}}`
     },
     "r-common-chord": {
       kind: "practice",

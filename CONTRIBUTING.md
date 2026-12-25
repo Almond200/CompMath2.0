@@ -501,6 +501,21 @@ the interface and the textbooks. The reasons behind some of the behavior, worth 
   scrolling page with that group's heading placed just under the top bar (`scrollForRoute`), and
   it is placed again once fonts settle, unless the reader has scrolled. An earlier version
   scrolled to a cluster and left the page title off screen, which read as "a random spot".
+- **Formulas, Methods and Patterns have no main page.** Rankings, "essentials" and usage bars
+  were tried and judged "interesting at a glance but useless in the long run"; the index page
+  that replaced them was then judged unnecessary too. A space's address opens its last-visited
+  subject (`spaceEntry`), and its purpose and recently opened cards sit behind the "i" beside
+  its name in the sidebar (`openSpaceInfo`). Learn and Practice keep their pages.
+- **The front page is mostly navigation:** the search box, what the reader was doing (Continue
+  studying, Recently opened, Your progress), one thing to try, and the way to the textbooks and
+  the library. The four-step chain left it in the home-page rework (2026-10-16).
+- **A problem page leads with the problem.** The statement with its figures and credit comes
+  first, then a link to the solutions on AoPS, then "How this problem works": the topic, the
+  difficulty, the brief solution, and the Pattern, Method and Formulas it uses.
+- **Custom list grouping.** A new or older custom list without a grouping choice opens flat.
+  At eight visible cards, Auto group saves the current card IDs in that list's `groupedIds`.
+  Later additions appear under New cards, and the button becomes Regroup until the reader
+  applies it, then Ungroup. Refresh the sidebar as well as the card grid when list membership changes.
 - **No holes from alignment.** Card grids are even rows: each face shows at most as many rows of
   its formulas as the Formula lines setting allows, 1 by default (`cardFormulaHtml` and `formulaRows`, with "+ N more lines"), a long formula is scaled to fit and,
   when that would be unreadable, cut back to its first equality or stacked at its arrows

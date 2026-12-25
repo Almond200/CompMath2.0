@@ -1,5 +1,7 @@
 # Changelog
 
+**The figure pass, second round: G2.4 to G2.6 (Claude, 2026-12-25).** 40 new diagrams in the solutions of Geometry II: 14 in G2.4 (inscribed angles, tangents and the power of a point), 13 in G2.5 (Ptolemy, Brahmagupta and quadrilaterals around a circle) and 13 in G2.6 (lines and circles in coordinates). Every length and angle a figure shows is checked by computation when it is drawn. Four notes on why the interface is as it is went back from CONTRIBUTING-HISTORY.md to CONTRIBUTING.md, since they still hold.
+
 **The documentation, brought up to date (Claude, 2026-12-25; owner's request).** The owner was told that a long rewrite of the cards was only at 216 of 793. That was wrong: the rewrite ended on 2026-10-25. The number came from a checklist that nobody had updated since 2026-10-03 and that the convention scanner still printed as progress.
 
 - *The false count:* the list now says what it is, the 216 cards held to the scanner's paragraph limit, and the progress line is gone. CONVENTIONS opens with "The cards are finished". On the other cards 205 paragraphs are longer than the limit; they are correct, and nothing is planned.
