@@ -1667,6 +1667,6 @@
   }
 
   root.Textbooks = { parse, redirect, byCode, needs, use, render, previewHtml, progress, shelfHtml, coverHtml, contentsHash, continueIn, pageLabel, pageCount, volumeOf, STORE,
-    // For tools/curriculum/check-matter.cjs and tests/curriculum-search.cjs.
+    // For tools/curriculum/check-matter.cjs and tests/textbook-search.cjs.
     matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm, word: searchWordScore, acronyms: searchAcronyms } };
 })(window);
