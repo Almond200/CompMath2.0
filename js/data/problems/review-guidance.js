@@ -30804,5 +30804,76 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "1998-hmmt-february-advanced-topics-10": {
+    "practiceCard": "states-recursion-prob",
+    "insight": "The Gammas' lead just before a game in San Francisco can only be -2, 0 or 2, so three unknowns describe the whole Series. An earthquake never finds a tie, because an odd number of games has been played by then.",
+    "check": "With x the chance from a tied Series, y from a lead of 2 and z from a deficit of 2, the solution is x = 34/73, y = 133/146 and z = 4/73. Put them back into all three equations.",
+    "diagnostic": {
+      "question": "Which step in following the Series from one San Francisco game to the next needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the states",
+          "task": "List the leads the Gammas can have just before a game in San Francisco, and say why no other lead is possible.",
+          "card": "states-recursion-prob"
+        },
+        "concept": {
+          "label": "One step from a state",
+          "task": "From a tied Series, follow one game in San Francisco, the possible earthquake and one game in Oakland, and give the chance of each way it can go.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "Solving the three equations",
+          "task": "Write y and z in terms of x, substitute them into the equation for x, and solve.",
+          "card": "linear-elimination"
+        },
+        "connect": {
+          "label": "What an earthquake does",
+          "task": "The Gammas lead by 1 after a game in San Francisco. Find the chance that the Series ends right there, and say who is declared the winner."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use five states instead, the leads from -2 to 2 with the city of the next game, and check that you get the same chance from a tied Series in San Francisco."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-cmimc-combinatorics-7": {
+    "practiceCard": "bound-and-construct",
+    "insight": "The two halves are separate questions. The worst set of points forces one plane between every two neighbors on a line, and the best set is limited only by how many regions k planes can make in space.",
+    "check": "Ten planes make at most 1 + 10 + 45 + 120 = 176 regions and eleven make at most 1 + 11 + 55 + 165 = 232. Since 176 < 200 ≤ 232, m(200) = 11, and the product is 199 · 11 = 2189.",
+    "diagnostic": {
+      "question": "Which step in finding the most and the fewest planes needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The worst arrangement",
+          "task": "Put 5 points on a line. How many planes are needed to separate them, and why can one plane separate only one pair of neighbors?",
+          "card": "bound-and-construct"
+        },
+        "starting": {
+          "label": "Why 199 planes always work",
+          "task": "Explain why any 200 points can be ordered along some direction, and how parallel planes then separate them."
+        },
+        "concept": {
+          "label": "Regions made by planes",
+          "task": "Find the greatest number of regions that 4 planes can make in space, by adding the fourth plane and counting the regions the first three cut on it.",
+          "card": "plane-regions"
+        },
+        "carelessness": {
+          "label": "The first k that is large enough",
+          "task": "Compute the greatest number of regions for 10 and for 11 planes, and compare each with 200."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your reasoning on 8 points: find M(8) and m(8), and give an arrangement of points for each."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | The 22 contest typos, checked against the official papers | `claude/contest-typos` | 2026-12-25 | 7 checked, 2 fixed; 15 wait for papers this session cannot open. |
 | Claude | One style for the choice buttons in Practice and Arena; the new rule on checks | `claude/channel-1` | 2026-12-25 | Done. |
 | Claude | A preview for every setting that can show one | `claude/channel-1` | 2026-12-25 | Done. |
 | Claude | Quick content fixes: wrong lines, wording, study lists, card openings, Ceva outside the triangle | `claude/content-fixes` | 2026-12-25 | Done (PRs 755, 756 and the one after). |

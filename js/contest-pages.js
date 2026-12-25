@@ -368,7 +368,7 @@ window.AppContestPages = function (app) {
   const statementFile = p => { const a = archiveStatement(p); return a ? `${a.dir}/${p.year}` : p.year; };
   // Bumped by tools/fetch-live-statements.py whenever the statement files change, so a browser that
   // cached an older file loads the new one.
-  const STATEMENTS_V = 140;
+  const STATEMENTS_V = 141;
   const statementLoads = {};
   function loadStatements(file) {
     if (!statementLoads[file]) {
