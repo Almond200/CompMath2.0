@@ -2,6 +2,11 @@
 
 **No em dashes left in the app's own text (Claude, 2026-12-25; owner's request).** About 160 more are gone: figure captions, examples and practice problems on cards, the captions of the interactive figures and math tools, a few messages, and the experimental pages' titles. The rule in CONVENTIONS §2 now says so for all of the app's own text.
 
+**Code clean-up, part 5: one list of contest facts (Claude, 2026-12-25; owner's request).** Nothing looks or works differently.
+
+- `js/contest-facts.js` has one row for each of the 38 contests: its heading, series, color, short name, time limit, answer format, other names, statements folder and credit line, and archive. Six files each kept some of this in lists of their own, so a new contest had to be added in about ten places. Its row, its color in `css/styles.css` and its credits paragraph are now enough.
+- Compared before and after: every value for every contest, the name, link, statement folder, credit and answer format of all 19,637 problems, the time limit of every paper, the Practice page, and what 37 contest searches find. All the same.
+
 **Editing a saved list's sections works again (Claude, 2026-12-25).** PR 766 had the editor read a name that its file doesn't have, so opening Edit sections on a list stopped with an error. It reads the shared one now.
 
 **Number Theory III gets the same style as the other books (Claude, 2026-12-25; owner's request).** About 390 commas in large numbers, by the rule in CONVENTIONS §2, the dash in AM–GM (N3.6, twice), and a straight apostrophe in the title of N3.5.1. The book had no contractions, em dashes or British spellings. N3.8, the chapter on digits and bases, keeps its numbers bare. The math is unchanged.

@@ -9,6 +9,7 @@ window.AppLearnSearch = function (app) {
     SUBJECT_LABELS, linkifyCards, hideCardPreview, noteRecent, cardSections, cardExplanationHtml, wireProofToggles,
     mathHtml, escapeAttr, render, latexFor
   } = app;
+  const { contest, contestNames, CONTESTS } = window.ContestFacts;
 
   // ---------- Learn: the textbooks (CONVENTIONS §14) ----------
   // js/textbooks.js draws a book's pages and keeps its progress. Here: what the rest of the app asks
@@ -344,27 +345,6 @@ window.AppLearnSearch = function (app) {
     const named = [out.fam, out.year, out.num].filter(x => x != null).length;
     return named >= 2 ? out : null;
   }
-  const CONTEST_QUERY_ALIASES = {
-    AHSME: ["AMC 12"], AJHSME: ["AMC 8"],
-    CEMC: ["Pascal Contest", "Cayley Contest", "Fermat Contest"],
-    HMMT: ["HMMT February", "HMMT November"],
-    MATHCOUNTS: ["MATHCOUNTS Chapter", "MATHCOUNTS State", "MATHCOUNTS National"],
-    BMT: ["BMT", "BmMT"], Berkeley: ["BMT", "BmMT"],
-    MBMT: ["MBMT Lower", "MBMT Upper"],
-    PUMaC: ["PUMaC Division A", "PUMaC Division B"],
-    UKMT: ["UKMT JMC", "UKMT IMC", "UKMT SMC"],
-    "Girls in Math": ["Girls in Math at Yale"],
-    "Yale Math Competitions": ["MMATHS", "Girls in Math at Yale"],
-    "Math Prize": ["Math Prize for Girls"], GMAY: ["Girls in Math at Yale"],
-    "Math Majors of America Tournament for High Schools": ["MMATHS"],
-    "Harvard MIT Mathematics Tournament": ["HMMT February", "HMMT November"],
-    "Berkeley mini Math Tournament": ["BmMT"],
-    "University of Waterloo": ["Pascal Contest", "Cayley Contest", "Fermat Contest"],
-    "Junior Mathematical Challenge": ["UKMT JMC"], "Intermediate Mathematical Challenge": ["UKMT IMC"],
-    "Senior Mathematical Challenge": ["UKMT SMC"],
-    "Caltech Math Meet": ["CMM"],
-    "Caltech Harvey Mudd Math Competition": ["CHMMC"]
-  };
   const CONTEST_QUERY_SHORT = { feb: "february", nov: "november", div: "division", alg: "algebra", combo: "combinatorics", geo: "geometry", nt: "number theory", cs: "computer science" };
   function contestQueryWords(text) {
     const words = famSlug(text.replace(/([a-z])(?=\d)|(\d)(?=[a-z])/gi, "$& ")).split("-");
@@ -379,8 +359,8 @@ window.AppLearnSearch = function (app) {
       .map(w => /^(maths|mathematical|mathematics)$/.test(w) ? "math" : w);
   }
   function contestAliasWords(family) {
-    const names = Object.keys(CONTEST_QUERY_ALIASES).filter(name => CONTEST_QUERY_ALIASES[name].includes(family));
-    return [...new Set(contestSearchWords([family, "math", app.PERMITTED_STATEMENTS[family]?.credit || "", ...names].join(" ")))];
+    const { aka = [], statements } = contest(family);
+    return [...new Set(contestSearchWords([family, "math", statements?.credit || "", ...aka].join(" ")))];
   }
   function contestWordScorer(tokens) {
     // Memoize by candidate word for this keystroke. Hundreds of papers reuse the same names.
@@ -413,7 +393,7 @@ window.AppLearnSearch = function (app) {
   let contestNamesForSearch;
   const contestQueryNames = () => contestNamesForSearch ||= [
     ...app.FAMILIES.filter(f => !/^(AMC |AIME$|Putnam$)/.test(f)).map(f => [f, [f]]),
-    ...Object.entries(CONTEST_QUERY_ALIASES)
+    ...[...new Set(CONTESTS.flatMap(c => c.aka || []))].map(name => [name, contestNames(c => c.aka?.includes(name))])
   ].map(([name, families]) => ({ families, name: contestQueryWords(name).join(" ") }))
     .sort((a, b) => b.name.length - a.name.length);
   function parseContestYearQuery(q, number) {

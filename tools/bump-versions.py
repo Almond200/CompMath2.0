@@ -36,7 +36,7 @@ if any(f.startswith(("js/data/problems/statements", "js/data/search-vectors")) o
         files.append(index)
 html = open("index.html").read()
 catalog_sources = {
-    "js/contest-sources.js", "tools/build-problem-catalog.cjs",
+    "js/contest-facts.js", "js/contest-sources.js", "tools/build-problem-catalog.cjs",
     "js/data/problems/problem-db.js", "js/data/problems/contest-papers.js",
     "js/data/problems/problem-aliases.json", "js/data/problems/difficulty-ratings.js",
     "js/data/topic-tree.js", "js/data/curriculum/shelf.js", "js/data/textbook-summary.js",

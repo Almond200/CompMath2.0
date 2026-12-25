@@ -1,5 +1,6 @@
 // Contest reference normalization and archive URLs for the catalog build.
 "use strict";
+const { contest, contestNames, nameRe } = require("./contest-facts.js");
 
 // A contest reference like "2007 AIME II, Problem 15" maps deterministically
 // to its Art of Problem Solving wiki page, where the full solution lives.
@@ -7,45 +8,10 @@
 // "2021 Fall AMC 12B, Prob 23"-> .../2021_Fall_AMC_12B_Problems/Problem_23
 // Where a problem links out to. The AoPS wiki has a page per problem for the MAA contests
 // and only those; other tournaments publish their own archives, by round rather than by
-// problem. So the family decides, and an entry may override with its own `url`.
-const ARCHIVE_URL = {
-  "HMMT February": "https://www.hmmt.org/www/archive/problems",
-  "HMMT November": "https://www.hmmt.org/www/archive/problems",
-  "HMMT": "https://www.hmmt.org/www/archive/problems",
-  "ARML": "https://www.arml.com/ARML/arml_2019/page/index.php?page_type=public&page=4",
-  "ARML Local": "https://www.arml.com/ARML/arml_2019/page/index.php?page_type=public&page=4",
-  "SMT": "https://www.stanfordmathtournament.com/past-tests/problems",
-  "Duke Math Meet": "https://math.duke.edu/duke-math-meet",
-  "CHMMC": "https://www.caltechmathmeet.org/problems",
-  "CMM": "https://www.caltechmathmeet.org/problems",
-  "UMD HSMC": "https://mathcomp.math.umd.edu/past-contests/",
-  "CMIMC": "https://github.com/howard36/cmimc-official/tree/master/public/assets/docs/past-tests",
-  "Math Prize for Girls": "https://mathprize.atfoundation.org/resources",
-  "MMATHS": "https://www.mmaths.org/archive",
-  "Girls in Math at Yale": "https://www.mmaths.org/archive",
-  "Lehigh": "https://www.lehigh.edu/~dmd1/oldcontests.html",
-  "Utah State Math Contest": "https://weber.edu/statemathcontest/exams.html",
-  "BMT": "https://berkeley.mt/archives/bmt/",
-  "BmMT": "https://berkeley.mt/archives/bmmt/",
-  "PUMaC Division A": "https://pumac.princeton.edu/archives",
-  "PUMaC Division B": "https://pumac.princeton.edu/archives",
-  "MATHCOUNTS Chapter": "https://www.mathcounts.org/pastcompetition",
-  "MATHCOUNTS State": "https://www.mathcounts.org/pastcompetition",
-  "MATHCOUNTS National": "https://www.mathcounts.org/pastcompetition",
-  "MBMT Lower": "https://mbmt.mbhs.edu/archive",
-  "MBMT Upper": "https://mbmt.mbhs.edu/archive",
-  "Calgary Junior Math Contest": "https://science.ucalgary.ca/mathematics-statistics/engagement/educational-outreach/junior-math-contest/archive",
-  "Columbus State Tournament": "https://www.columbusstate.edu/math/tournament/previous-math-contest.php",
-  "Fermat Contest": "https://cemc.uwaterloo.ca/resources/past-contests",
-  "Cayley Contest": "https://cemc.uwaterloo.ca/resources/past-contests",
-  "Pascal Contest": "https://cemc.uwaterloo.ca/resources/past-contests",
-  "UKMT SMC": "https://ukmt.org.uk/competition-papers",
-  "UKMT IMC": "https://ukmt.org.uk/competition-papers",
-  "UKMT JMC": "https://ukmt.org.uk/competition-papers"
-};
+// problem. So the family decides (`archive` in js/contest-facts.js), and an entry may override with its own `url`.
 // The button has to say where it goes: an HMMT link lands on a round's archive, not on a
 // per-problem page, and calling that "AoPS" would be simply false.
-function linkLabel(fam) { return ARCHIVE_URL[fam] ? "archive" : "AoPS"; }
+function linkLabel(fam) { return contest(fam).archive ? "archive" : "AoPS"; }
 // HMMT publishes each round as two PDFs, the paper and its solutions. A reference names the
 // year, the tournament and the round, which is the whole address.
 const HMMT_CODE = { "Advanced Topics": "adv", "General": "gen", "Theme": "thm", "Algebra": "alg", "Algebra and Combinatorics": "algcomb", "Algebra and Geometry": "alggeo", "Combinatorics and Geometry": "combgeo", "Algebra and Number Theory": "algnt", "Combinatorics": "comb", "Geometry": "geo" };
@@ -332,7 +298,7 @@ function ukmtPdf(ref, which) {
 // The official paper or solutions as a PDF, for the contests that publish them.
 const officialPdf = (ref, which) => hmmtPdf(ref, which) || armlPdf(ref, which) || smtPdf(ref, which) || dmmPdf(ref, which) || chmmcPdf(ref, which) || umdPdf(ref, which) || cmimcPdf(ref, which) || mathPrizePdf(ref, which) || mmathsPdf(ref, which) || gimPdf(ref, which) || lehighPdf(ref, which) || utahPdf(ref, which) || mathcountsPdf(ref, which) || mbmtPdf(ref, which) || calgaryPdf(ref, which) || columbusPdf(ref, which) || fermatPdf(ref, which) || ukmtPdf(ref, which);
 function aopsUrl(ref, fam) {
-  if (fam && ARCHIVE_URL[fam]) return ARCHIVE_URL[fam];
+  if (contest(fam).archive) return contest(fam).archive;
   const m = ref.match(/^(.*),\s*Problem\s+(\d+)\s*$/);
   if (!m) return null;
   // Only the MAA families have per-problem wiki pages; building one for anything else
@@ -346,6 +312,8 @@ function aopsUrl(ref, fam) {
 function problemSlug(ref) {
   return ref.toLowerCase().replace(/,?\s*problem\s+/, "-").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
+// A reference that starts with a contest's name; the round stays in `cname`.
+const NAMED = new RegExp(`^(?:${nameRe()})\\b`);
 // Parse a ref into { year, cname (contest incl. A/B/I/II/season), fam (family), num }.
 function parseRef(ref) {
   const m = ref.match(/^(\d{4})\s+(.*?),\s*Problem\s+(\d+)$/);
@@ -358,24 +326,6 @@ function parseRef(ref) {
   else if (/AHSME/i.test(core)) fam = "AMC 12";           // the AMC 12's name until 1999 (owner, 2026-11-13)
   else if ((fm = core.match(/AMC\s*(8|10|12)/i))) fam = "AMC " + fm[1];
   else if (/Putnam/i.test(core)) fam = "Putnam";
-  else if (/^ARML Local\b/i.test(core)) fam = "ARML Local";  // ARML's local contest, Individual round (owner, 2026-11-13)
-  else if (/^ARML\b/i.test(core)) fam = "ARML";            // the Individual round only (owner, 2026-11-13)
-  else if (/^SMT\b/i.test(core)) fam = "SMT";                        // the subject tests (owner, 2026-11-13); the round stays in cname
-  else if (/^Duke Math Meet\b/i.test(core)) fam = "Duke Math Meet";
-  else if (/^(?:CHMMC|CMM)\b/.test(core)) fam = core.match(/^(?:CHMMC|CMM)\b/)[0];
-  else if (/^UMD HSMC\b/i.test(core)) fam = "UMD HSMC";              // Part I only (owner, 2026-11-13)
-  else if (/^CMIMC\b/i.test(core)) fam = "CMIMC";                    // the individual subject tests (owner, 2026-11-13)
-  else if (/^Math Prize for Girls\b/i.test(core)) fam = "Math Prize for Girls";  // the 20-question test (owner, 2026-11-13)
-  else if (/^MMATHS\b/i.test(core)) fam = "MMATHS";                  // the Individual test (owner, 2026-11-13)
-  else if (/^Girls in Math at Yale\b/i.test(core)) fam = "Girls in Math at Yale";  // the Individual round (owner, 2026-11-13)
-  else if (/^Lehigh\b/i.test(core)) fam = "Lehigh";                  // the High School Math Contest (owner, 2026-11-13)
-  else if (/^Utah State Math Contest\b/i.test(core)) fam = "Utah State Math Contest";  // Junior and Senior exams (owner, 2026-11-13)
-  else if (/^MATHCOUNTS (Chapter|State|National)\b/.test(core)) fam = core.match(/^MATHCOUNTS (Chapter|State|National)/)[0];  // Sprint and Target rounds (owner, 2026-11-14)
-  else if (/^Columbus State Tournament\b/.test(core)) fam = "Columbus State Tournament";  // the Individual test (2026-11-14)
-  else if (/^(Fermat|Cayley|Pascal) Contest\b/.test(core)) fam = core.match(/^(Fermat|Cayley|Pascal) Contest/)[0];  // CEMC Grades 11, 10 and 9 (2026-11-14)
-  else if (/^UKMT (SMC|IMC|JMC)\b/.test(core)) fam = core.match(/^UKMT (SMC|IMC|JMC)/)[0];  // the Senior, Intermediate and Junior Mathematical Challenges (2026-11-14)
-  else if (/^Calgary Junior Math Contest\b/.test(core)) fam = "Calgary Junior Math Contest";  // Part A (2026-11-14)
-  else if (/^MBMT (Lower|Upper)\b/.test(core)) fam = core.match(/^MBMT (Lower|Upper)/)[0];  // the four individual rounds (2026-11-14)
   // HMMT runs two tournaments a year of quite different difficulty, so they are separate
   // families rather than one pile. The round (Algebra, Combinatorics, Guts, Team) stays in
   // `cname`, which dbMainHtml already uses as the heading within a year.
@@ -383,17 +333,12 @@ function parseRef(ref) {
     const season = core.match(/\b(February|November)\b/i);
     fam = season ? "HMMT " + season[1][0].toUpperCase() + season[1].slice(1).toLowerCase() : "HMMT";
   }
-  else if (/^BMT\b/.test(core)) fam = "BMT";
-  else if (/^BmMT\b/.test(core)) fam = "BmMT";  // the Berkeley mini Math Tournament, Individual Round (owner, 2026-11-21)
-  else if (/^PUMaC Division [AB]\b/.test(core)) fam = core.match(/^PUMaC Division [AB]/)[0];
+  else if ((fm = core.match(NAMED))) fam = fm[0];
   else fam = core.replace(/\s*[AB]$|\s*I{1,3}$/, "").trim() || core;
   return { year, cname, fam, num };
 }
 function famSlug(f) { return f.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
-// A paper within a year's page: "2025 AIME I" -> "aime-i", "2021 Fall AMC 10A" -> "fall-amc-10a".
-// By prestige (owner, 2026-11-15): the AMC and AIME, then the national and university tournaments, then
-// the other contests; a series (AMC, HMMT, PUMaC, ARML, MATHCOUNTS, UKMT, CEMC, MBMT) stays together, junior first.
-const FAM_ORDER = ["AMC 8", "AMC 10", "AMC 12", "AIME", "HMMT February", "HMMT November", "PUMaC Division A", "PUMaC Division B", "CMIMC", "SMT", "BMT", "BmMT", "ARML", "ARML Local", "Math Prize for Girls", "CHMMC", "CMM", "Duke Math Meet", "MATHCOUNTS Chapter", "MATHCOUNTS State", "MATHCOUNTS National", "UKMT JMC", "UKMT IMC", "UKMT SMC", "Pascal Contest", "Cayley Contest", "Fermat Contest", "MMATHS", "Girls in Math at Yale", "UMD HSMC", "Lehigh", "MBMT Lower", "MBMT Upper", "Columbus State Tournament", "Utah State Math Contest", "Calgary Junior Math Contest", "Putnam", "HMMT"];
+const FAM_ORDER = contestNames();
 
 module.exports = { aopsUrl, officialPdf, linkLabel, parseRef, problemSlug, famSlug, FAM_ORDER,
   UMD_FILES_BASE, UMD_FILES, UTAH_FILES, COLUMBUS_FILES, UKMT_SMC_FILES, UKMT_IMC_FILES, UKMT_JMC_FILES };

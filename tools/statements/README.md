@@ -2,7 +2,7 @@
 
 The owner has permission to show the statements of the link-only contests (2026-11-20). SMT is done (all 667 problems, 2011 to 2014 and 2018 to 2025). Next: BMT (355 problems, 2013 to 2025), then ARML Individual (100) and ARML Local Individual (60). After those, the other link-only contests (PLAN.md, "Current state").
 
-The app side is ready for SMT, BMT and ARML: `PERMITTED_STATEMENTS` in `js/contest-pages.js` gives each family its folder and credit line, and `tools/check-statements.py` accepts the folders `smt`, `bmt` and `arml`. A new contest needs both: an entry in `PERMITTED_STATEMENTS` (family name → folder and credit), and the folder, its credit text and its paper-link check in `check-statements.py`. The About page's credit paragraph for the contest (Settings → Credits) must also say the statements are reproduced with permission.
+The app side is ready for SMT, BMT and ARML: `statements` in a contest's row in `js/contest-facts.js` gives its folder and credit line, and `tools/check-statements.py` accepts the folders `smt`, `bmt` and `arml`. A new contest needs both: `statements` in its row (folder and credit), and the folder, its credit text and its paper-link check in `check-statements.py`. The About page's credit paragraph for the contest (Settings → Credits) must also say the statements are reproduced with permission.
 
 ## The procedure, one year at a time
 
