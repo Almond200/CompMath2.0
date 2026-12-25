@@ -1,5 +1,7 @@
 # Changelog
 
+**Editing a saved list's sections works again (Claude, 2026-12-25).** PR 766 had the editor read a name that its file doesn't have, so opening Edit sections on a list stopped with an error. It reads the shared one now.
+
 **No more em dashes in card descriptions (Claude, 2026-12-25; owner's request).** The last 60 old descriptions that had them use commas, colons or a new sentence instead. The dash that sets off a note in a write-up's Key forms list is house style and stays.
 
 **Commas in large numbers (Claude, 2026-12-25; owner's request).** About 2,100 numbers in the textbooks and on the cards now have a comma, as in $1{,}274$, and the thin spaces are gone.
