@@ -204,7 +204,7 @@ for(const theme of ['light','dark']){
     {
       const off=await open(browser,{theme});await off.goto(base+'/#/settings');await off.locator('[data-set="hoverLabels"]').first().waitFor();
       eq(await off.locator('[data-set="hoverLabels"][aria-checked="true"]').innerText(),'Off',`hover captions start off (${theme})`);
-      const shown=async()=>{await off.mouse.move(5,600);await off.locator('#settings-btn').hover();await off.waitForTimeout(700);return off.locator('.app-tip:visible').count();};
+      const shown=async()=>{await off.mouse.move(5,600);await off.locator('#settings-btn').hover();await off.waitForTimeout(700);return off.locator('#app-tip:visible').count();};   // by id: Settings' preview pictures one too
       eq(await shown(),0,`no caption shows by default (${theme})`);
       eq(await off.locator('#settings-btn').getAttribute('title'),null,`nor the browser's own (${theme})`);
       ok(await off.locator('#settings-btn').getAttribute('aria-label'),`the button keeps its name (${theme})`);
