@@ -1,5 +1,10 @@
 # Changelog
 
+**Code clean-up, part 1: styles set twice (Claude, 2026-12-25; owner's request).**
+
+- 79 style values in `css/styles.css` were set twice for the same style, and only the later one ever applied. The older ones are gone, with the 15 rules that they left empty. Nothing looks different: the value that wins for every style is the same as before.
+- This is how the contest box went short on December 25: a later copy of its width won over the one that was meant. `tools/check-doubled-styles.cjs` now finds such a pair, and `tools/gates.sh` runs it.
+
 **Contest typos checked against the official papers, part 1 (Claude, 2026-12-25; owner's request).**
 
 - Of the 22 contest statements with a misspelled or doubled word, seven have been compared with the official paper so far. Five print it that way and stay as they are: 2003 HMMT February Geometry 4 and 9, 2008 HMMT February Geometry 5, and the problem that 2011 HMMT February uses twice (Algebra and Combinatorics 18, Combinatorics and Geometry 17).
