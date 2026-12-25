@@ -8,6 +8,8 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
 const PAGES = ['#/formulas/geometry/circles', '#/f/power-of-a-point', '#/learn/geometry-1/g1.5/1', '#/practice', '#/problems/amc-10/2021',
   '#/settings', '#/'];
 
+const RESULTS = '#content .results-meta:not(.set-preview *)';   // the Settings preview shows results of its own
+
 (async () => {
   const rows = [], failures = [];
   for (const engine of ['chromium', 'webkit']) {
@@ -43,7 +45,8 @@ const PAGES = ['#/formulas/geometry/circles', '#/f/power-of-a-point', '#/learn/g
             await page.waitForFunction(() => document.querySelector('#content')?.textContent.trim().length > 40 && !/^\s*Loading/.test(document.querySelector('#content').textContent));
             await page.waitForTimeout(400);
             await page.evaluate(n => window.scrollTo({ top: n, behavior: 'instant' }), far ? 1500 : 0);
-            await page.waitForTimeout(700);
+            // Still once nothing has moved for a second: on a first visit fonts and math are still arriving.
+            for (let last = '', same = 0, n = 0; same < 5 && n < 40; n++) { const now = JSON.stringify([await mark(), await y()]); same = now === last ? same + 1 : 0; last = now; await page.waitForTimeout(200); }
             const seen = await box.evaluate(e => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; });
             if (!seen) continue;   // on a phone a textbook's bar scrolls away with the page
             const start = await y(), place = await mark();
@@ -60,18 +63,18 @@ const PAGES = ['#/formulas/geometry/circles', '#/f/power-of-a-point', '#/learn/g
             for (let i = 0; i < 3; i++) { await page.keyboard.press('Backspace'); await settle(150); }
             const typed = most;
             await page.keyboard.type('circle', { delay: 90 });
-            await page.locator('.results-meta').waitFor();
+            await page.locator(RESULTS).waitFor();
             await page.waitForTimeout(300);
             if (way === 'click') await box.fill(''); else { for (let i = 0; i < 12; i++) await page.keyboard.press('Backspace'); }
-            await page.waitForFunction(() => !document.querySelector('.results-meta'));
+            await page.locator(RESULTS).waitFor({ state: 'detached' });
             await page.waitForTimeout(1700);
             const back = await moved(place);
             for (let i = 0; i < 3; i++) await page.keyboard.press('Space');
             await page.keyboard.press('Escape'); await page.waitForTimeout(500);
             const closed = await moved(place);
             // Escape with the results open goes back to the page as well.
-            await page.mouse.click(...at); await page.keyboard.type('circle', { delay: 60 }); await page.locator('.results-meta').waitFor();
-            await page.keyboard.press('Escape'); await page.waitForFunction(() => !document.querySelector('.results-meta'));
+            await page.mouse.click(...at); await page.keyboard.type('circle', { delay: 60 }); await page.locator(RESULTS).waitFor();
+            await page.keyboard.press('Escape'); await page.locator(RESULTS).waitFor({ state: 'detached' });
             await page.waitForTimeout(1700);
             const escaped = await moved(place);
             const row = { engine, width, hash, far: far ? start : 0, way, focused, typed, back, closed, escaped };
