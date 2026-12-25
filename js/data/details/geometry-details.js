@@ -1031,7 +1031,7 @@ Only one of the lines $AP$, $BP$, $CP$ enters the triangle. A line through $A$ d
 With [[directed-lengths|directed lengths]], a point on an extension makes its ratio negative. Two negative ratios give the product $+1$, the same as none, and the converse then holds for points on the extensions too, unless the three lines are parallel.
 
 ## Useful observations
-- With plain lengths, a product of $1$ does not settle whether three lines meet or three points are on a line, because [[menelaus-theorem|Menelaus' Theorem]] has the same product. Count the points on extensions of the sides. None or two means that $AD$, $BE$, and $CF$ meet or are parallel, and one or three means that $D$, $E$, and $F$ are on a line.
+- With plain lengths, a product of $1$ does not settle whether three lines meet or three points are on a line, because Menelaus' Theorem has the same product. Count the points on extensions of the sides. None or two means that $AD$, $BE$, and $CF$ meet or are parallel, and one or three means that $D$, $E$, and $F$ are on a line.
 - The altitudes of an obtuse triangle meet at a point outside it: two of the feet are on extensions of the sides.
 - Medians, angle bisectors, and altitudes pass the test at once, which proves each set concurrent: for the bisectors the [[angle-bisector-theorem|Angle Bisector Theorem]] makes the product $\frac ba \cdot \frac cb \cdot \frac ac = 1$.
 - Taking the ratios in different directions around the triangle inverts the product, so the direction is the thing to check first.
@@ -1062,7 +1062,7 @@ For the converse, suppose $D$, $E$, $F$ give the product $-1$, and let line $EF$
 
 ## Useful observations
 - Menelaus' Theorem is the collinearity counterpart of Ceva's: three points on a line instead of three cevians through a point.
-- Both theorems allow points on extensions of the sides, and the number of such points tells them apart: one or three for Menelaus, none or two for [[cevas-theorem|Ceva's Theorem]].
+- Both theorems allow points on extensions of the sides, and the number of such points tells them apart: one or three for Menelaus, none or two for Ceva's Theorem.
 - The skill is choosing the triangle: pick the one whose three side lines the known line crosses, and a chain of intersection points often needs two applications.
 - [[mass-points|Mass points]] with a negative mass are Menelaus in disguise.
 - The unsigned converse needs the count of points outside the sides; the directed form needs nothing. The three midpoints show why: their unsigned product is $1$, yet they are not collinear.
@@ -6985,7 +6985,7 @@ The region is a lattice polygon with polygonal holes whose vertices are lattice 
 Let the outer polygon be $Q$ and the holes $H_1, \ldots, H_h$, all lattice polygons, with the holes disjoint from each other and from the outer boundary. The area of the region is $[Q] - \sum_j[H_j]$. Its boundary points are those of $Q$ and of every hole, and its interior points are those interior to $Q$ that are neither inside nor on a hole:
 $$B = B(Q) + \sum_j B(H_j), \qquad I = I(Q) - \sum_j\big(I(H_j) + B(H_j)\big).$$
 
-Apply [[picks-theorem|Pick's Theorem]] to $Q$ and to each hole and subtract:
+Apply Pick's Theorem to $Q$ and to each hole and subtract:
 $$A = \Big(I(Q) + \tfrac{B(Q)}2 - 1\Big) - \sum_j\Big(I(H_j) + \tfrac{B(H_j)}2 - 1\Big) = I + \tfrac B2 - 1 + h.$$
 The clean statement is $A = I + \frac B2 - \chi$, where $\chi$ is $1$ for a disc and $1 - h$ with $h$ holes, so it is not a patch on Pick but the same theorem with the constant showing what it always was.
 
