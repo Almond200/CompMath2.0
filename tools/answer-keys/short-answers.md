@@ -196,7 +196,7 @@ The MATHCOUNTS competition errata records three corrections for rounds outside t
 
 ### Short-response audit results
 
-The index contains 7,455 typed short-response questions across the archived contests. Practice grades 7,425 automatically, voids 13, and records an individual self-check explanation for the remaining 17. The separate AIME key covers all 1,065 indexed AIME problems.
+At the time of this audit the index contained 7,455 typed short-response questions across the archived contests. Practice graded 7,425 of them automatically, voided 13, and recorded an individual self-check explanation for the remaining 17. (On 2026-12-25 there were 7,502 short-answer keys.) The separate AIME key covers all 1,065 indexed AIME problems.
 
 The audit reconciled the question IDs and numbers with the Practice index, checked local prompt or external paper coverage, and traced the short-answer key registry to 611 distinct source documents. It compared 636 groups of exactly matching local prompts and checked numeric grades against 2,207 independently extracted numbered answers. The recorded disagreement was 2023 MBMT Lower Number Theory #5, where the printed prompt includes negative integers. Source notices for corrections, withdrawals, and accepted alternatives were checked against the displayed version. Examples of ambiguities and unsupported constructions are documented above and explained in Practice review.
 

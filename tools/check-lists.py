@@ -91,7 +91,7 @@ for blk in blocks[1:]:
     have = set()
     for blob in re.findall(r'ids: \[([^\]]*)\]', blk):
         have |= set(re.findall(r'"([a-z0-9-]+)"', blob))
-    # Routes are additive (Stanley, 2026-10-11): a card belongs to the route of the LOWEST contest
+    # Routes are additive (owner, 2026-10-11): a card belongs to the route of the LOWEST contest
     # tier it carries, so the AIME route holds only what is new beyond AMC 10/12, and the Olympiad route
     # only what is new beyond AIME. A card may repeat in a higher route only if tools/data/route-repeats.json
     # names it (a card whose use at that level is broader, such as the pigeonhole principle).

@@ -1,4 +1,4 @@
-"""Statements typed in from PDFs Stanley supplied (LIVE has no Fall 2021 AMC). Read by tools/fetch-live-statements.py,
+"""Statements typed in from PDFs the owner supplied (LIVE has no Fall 2021 AMC). Read by tools/fetch-live-statements.py,
 which writes them into js/data/problems/statements/2021.js on every run. Only the problems and answer choices are used,
 never the solutions. Each answer was checked against the answer key (10B) or the official solutions booklet (10A), and
 the numbers were re-derived by computation when this was added. Figures are cropped from the PDFs into

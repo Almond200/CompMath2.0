@@ -457,10 +457,9 @@ for _x in fig_bad[:10]:
     print("    " + _x)
 
 # ---- Four kinds: formula, method, pattern (CONVENTIONS §0) ----
-# tools/data/rewrite-register.json records each card's migration state under "conversion":
-# formula / method / pattern (converted to that kind's template), split (one card becoming a
-# formula plus a method), review (not yet classified). A card not in it is unconverted and keeps
-# the old template. "placeholders" names planned method ids a pattern may already suggest.
+# tools/data/rewrite-register.json records each card's kind under "conversion": formula / method /
+# pattern, or split and review for a card between kinds. Every card has been on its kind's template
+# since 2026-10-16, and a new card is written on it. "placeholders" names planned method ids a pattern may already suggest.
 try:
     _reg_all = _js.load(io.open("tools/data/rewrite-register.json", encoding="utf-8"))
 except FileNotFoundError:
@@ -645,18 +644,19 @@ print("  procedure left on a converted formula page: %d  (must stay 0)" % len(_p
 for _x in _proc_hits[:12]:
     print("    " + _x)
 
-# Progress of the intro-and-explanation rewrite, which runs over many sessions.
+# The cards held to the paragraph limit below: the 216 rewritten first (2026-09-25 to 2026-10-03).
+# This is not a count of finished cards; the rewriting of all cards ended on 2026-10-25.
 try:
     _rr = _js.load(io.open("tools/data/rewrite-register.json", encoding="utf-8"))
-    _done = [e["id"] for e in _rr.get("done", [])]
+    _done = [e["id"] for e in _rr.get("paragraphLimit", [])]
     _unknown = [i for i in _done if i not in {c["id"] for c in CARDS}]
-    print("  rewritten intros and explanations: %d/%d%s"
-          % (len(set(_done)), len(CARDS), ("  (unknown ids: %s)" % ", ".join(_unknown)) if _unknown else ""))
+    if _unknown:
+        print("  paragraph limit: ids that are not cards: %s" % ", ".join(_unknown))
 except FileNotFoundError:
     _unknown = []
     _done = []
 
-# Digestible paragraphs, measured on rewritten cards only: one idea per paragraph, and a long
+# Digestible paragraphs, measured on those cards only: one idea per paragraph, and a long
 # derivation goes on its own line as display math rather than through a sentence. Source length
 # with display math and link targets removed; lists, figures and Key forms are exempt.
 _PARA_LIMIT = 500
@@ -672,13 +672,13 @@ for _id in set(_done):
         _plain = re.sub(r"\[\[[\w-]+\|([^\]]*)\]\]", r"\1", re.sub(r"\$\$.*?\$\$", "", _blk, flags=re.S))
         if len(_plain) > _PARA_LIMIT:
             _long_paras.append((_id, _sec, len(_plain)))
-print("  rewritten-card paragraphs over %d characters: %d  (must stay 0)" % (_PARA_LIMIT, len(_long_paras)))
+print("  paragraphs over %d characters on the %d cards held to the limit: %d  (must stay 0)" % (_PARA_LIMIT, len(set(_done)), len(_long_paras)))
 for _id, _sec, _n in sorted(_long_paras)[:8]:
     print("    %s / %s: %d" % (_id, _sec, _n))
 
 # _lt (raw "<" inside maths) was printed as "must stay 0" but never counted towards the exit
 # code, so a planted fault showed in the output and the run still passed.
-# ---- card text never names a specific problem (Stanley, 2026-09-26) ----
+# ---- card text never names a specific problem (owner, 2026-09-26) ----
 # Problems are listed under each card from problem-db; the card's own prose stays general.
 _PROBREF = re.compile(r"(?:19|20)\d\d\s+(?:AIME|AMC|HMMT|USAMO|USAJMO|IMO|ARML|PUMaC|CMIMC|BMT|Putnam|MATHCOUNTS)"
                       r"|(?:AIME|AMC\s*1[02][AB]?|HMMT|USAMO|IMO)\s+(?:19|20)\d\d"
@@ -693,7 +693,7 @@ print("  card text naming a specific problem: %d  (must stay 0)" % len(_probref_
 for _h in _probref_hits[:10]:
     print("    %s: %s" % _h)
 
-# ---- Expanded notation (Stanley, 2026-09-27) ----
+# ---- Expanded notation (owner, 2026-09-27) ----
 # The "Expanded" setting promises terms written out in every formula box and Key-forms list.
 # A formula box does that through latexPlain; a Key-forms bullet writes each sum as
 # \alt{sigma form}{expanded form}, resolved by notate() in js/app.js. The explanations may
@@ -899,7 +899,7 @@ print("  legacy practice question repeating the card's example: %d  (must stay 0
 for _x in _repeats[:8]:
     print("    %s (overlap %.2f): %s" % (_x["id"], _x["j"], _x["q"]))
 
-# Examples are not copied between cards (Stanley, 2026-10-10; amended 2026-10-12): two converted
+# Examples are not copied between cards (owner, 2026-10-10; amended 2026-10-12): two converted
 # cards whose worked examples are about triangles may use the same three numbers (the 13-14-15
 # triangle is fine on two cards) only when they ask different questions. A pair sharing the
 # numbers AND reading as a near-copy (word overlap of at least 0.45, the measure in

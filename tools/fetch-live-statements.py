@@ -150,7 +150,7 @@ MANUAL_STATEMENTS = {
 (A) $\frac{5\sqrt{3}}{2} - \pi$  (B) $3\sqrt{3}-\pi$  (C) $4\sqrt{3}-\frac{3\pi}{2}$  (D) $\pi - \frac{\sqrt{3}}{2}$  (E) $\frac{\pi + \sqrt{3}}{2}$""", "u": "https://artofproblemsolving.com/wiki/index.php/2021_Fall_AMC_10B_Problems/Problem_11"},
 }
 
-# The Fall 2021 AMC 10A and 10B problems typed in from the PDFs Stanley supplied (tools/manual_statements.py).
+# The Fall 2021 AMC 10A and 10B problems typed in from the PDFs the owner supplied (tools/manual_statements.py).
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from manual_statements import FALL_2021_PDF
 MANUAL_STATEMENTS.update({k: {"s": v[1], "u": v[0]} for k, v in FALL_2021_PDF.items()})

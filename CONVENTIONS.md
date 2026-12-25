@@ -1,11 +1,12 @@
 # CONVENTIONS
 
-Every rule here was measured against the cards of its day, and the count that proves it is quoted
-(most against 557 cards in September 2026, some against 700 in October; there are 774 now (checked 2026-11-08), and
-`tools/scan-conventions.py` prints the current counts). If a rule has no number, it is not a rule. `CONTRIBUTING.md` holds the reasoning, the gap register and
-the per-year retag notes; this file is the checklist you follow while actually adding a card.
+This file is the checklist you follow while adding or changing a card, a problem or a page. `CONTRIBUTING.md` holds the
+writing style and the working procedures.
 
-Regenerate the numbers with `tools/scan-conventions.py`.
+The rules about cards were measured against the cards of their day. A count with a date is the evidence for its rule on that date, not the
+size of the app now: `python3 tools/scan-conventions.py` prints the current counts of the cards, and Special:Statistics in the app those of the problems.
+
+**The cards are finished (2026-10-25).** All of them are on the template of their kind, and the pass over their explanations and proofs is done; their openings were reviewed again on 2026-12-25. No card rewriting is planned. A new or edited card follows the rules below.
 
 ---
 
@@ -38,7 +39,7 @@ card **appears in** problems (derived from problem tags). A formula never says "
 Y"; a method is never a formula with a process attached; a pattern never solves the problem; a
 problem never teaches a theorem.
 
-**Converting a card.** A card moves to its kind's template in `tools/data/rewrite-register.json`, under `conversion` (`formula`, `method`, `pattern`, `split` or `review`); a card not listed keeps the old template. `scan-conventions.py` then enforces the kind:
+**The template of each kind.** Every card's kind is recorded in `tools/data/rewrite-register.json`, under `conversion` (`formula`, `method` or `pattern`); `tools/add-cards.py` adds a new card there. `scan-conventions.py` enforces the kind:
 
 - a method needs `when`, `move` and `uses` (formula ids), plus a short `latex`, the gist at a glance: it is the browsing-card thumbnail and, on the method's own page, the formula box above the Overview box (When to use and Core move), as on a pattern page; a pattern needs `recognize` (2 to 5 signals) and `suggests` (method ids, or a planned id listed under `placeholders`); a formula carries none of these;
 - each kind allows only its own `##` headings (formula: Key forms, Conditions, Why it works, Useful observations, Applications, Full proof, Contest profile; method: When to use, How, Why it works, Formulas it uses, Common traps, Full proof, Contest profile; pattern: Distinguishing clues, Methods and Formulas to Try, Common traps, Contest profile);
@@ -63,7 +64,7 @@ title is slugged into its address, so renaming one changes a bookmarkable URL.
 
 Exactly two field orders exist, and nothing else. Copy one of these.
 
-**Subject file** (`geometry.js`, `algebra.js`, `number-theory.js`, `counting.js`) — 546 of 546 cards (2026-10-30):
+**Subject file** (`geometry.js`, `algebra.js`, `number-theory.js`, `counting.js`):
 
 ```js
         {
@@ -78,16 +79,16 @@ Exactly two field orders exist, and nothing else. Copy one of these.
         },
 ```
 
-**`patterns.js`** — 213 of 213 cards. Same, plus `type` and `subject` immediately after `name`:
+**`patterns.js`** (methods and patterns). Same, plus `type` and `subject` immediately after `name`:
 
 ```js
           type: "method",       // or "pattern"
           subject: "counting",  // geometry | algebra | number-theory | counting
 ```
 
-- `type` and `subject` appear on **213/213** `patterns.js` cards and on **0/546** subject-file cards (2026-10-30).
+- `type` and `subject` appear on every `patterns.js` card and on no subject-file card.
   Putting either in a subject file, or omitting either from `patterns.js`, is always wrong.
-- `latex` uses `String.raw` (the recorded 2026-10-30 census was **759/759** cards). Use it even when there is no backslash.
+- `latex` uses `String.raw` on every card. Use it even when there is no backslash.
 - **never write a raw `<` followed by a letter inside `$...$`** — write `\lt`. Every one of these
   strings reaches the page through `innerHTML`, so the HTML parser sees `<j` as the start of a tag
   and eats everything up to the next `>` before KaTeX is ever called. This shipped once as
@@ -96,10 +97,8 @@ Exactly two field orders exist, and nothing else. Copy one of these.
   literal in the data files — descriptions, `latex`, write-ups and examples alike — and it looks
   only *inside* math spans, because matching across the gap between two formulas just flags the
   intentional `<br>` in examples.
-- One card deviates: `periodic-sequences` in `patterns.js` orders its fields
-  `id, type, subject, name, ...`. That card was corrected. The 2026-10-30 census recorded all 759 cards using one of the four canonical orders, the extra two being the same pair with an
-  optional `latexPlain` after `latex` (85 cards carry one on 2026-10-30; see "Expanded notation" below).
-  `tools/scan-conventions.py` reports deviations. On 2026-11-06 it still reports two legacy field-order exceptions: `closing-polygon-vectors` and `trig-series-complex` omit `level`. Do not copy those omissions into new cards.
+- A `latexPlain`, where a card needs one, comes right after `latex` (see "Expanded notation" below).
+  `tools/scan-conventions.py` reports any other order; the five method cards it lists have all their fields and a `latexPlain`.
 - Every card has a `latex` and a `description`. **0** cards omit either.
 
 ### Tiers
@@ -128,18 +127,18 @@ A card's `tier` says where it is **first needed**; later stages still use the ea
 |---|---|
 | `importance` | five values: `high`, `medium`, `low`, `lower`, `lowest`, judged within the card's subsection (see "Tiers"); shown in the split oval beside the tier |
 | `tier` | the default label, one of `AMC`, `AIME Early`, `AIME Late`, `Olympiad` (see "Tiers" below); every card carries one, after `importance` and before `level` |
-| `level` | drawn from `MATHCOUNTS` (147), `AMC10` (303), `AMC12` (412), `AIME` (516), `Olympiad` (287) on 2026-10-30. No other string appears |
-| `keywords` | min 4, median 7, 90th percentile 9, max 18 (2026-10-30). Four is the floor — never ship fewer |
-| `name` | median 25 chars, max 60. 66 names use ` & `, 44 carry a parenthetical like `(PIE)` (2026-10-30) |
-| `description` | median 403 chars, 90th percentile 582, max 1046 (2026-10-30). Three to five sentences, to the intro standard below |
+| `level` | drawn from `MATHCOUNTS`, `AMC10`, `AMC12`, `AIME`, `Olympiad`. No other string appears |
+| `keywords` | median 7, max 18. Four is the floor — never ship fewer |
+| `name` | median 25 characters, max 60 |
+| `description` | median about 410 characters, 90th percentile about 590. Three to five sentences, to the intro standard below |
 
 ### The intro (`description`) standard
 
 The description is the card's introduction. It is the first prose on the card's page, and its
 **first two sentences are all the section grid and search results show** (`firstSentences` in
-`js/app.js`), so those two must stand on their own. Adopted 2026-09-25, after a reader put it
+`js/app.js`), so those two must stand on their own. Adopted 2026-09-25 and met by every card, after a reader put it
 exactly: the old intros read "like someone who knows what they are talking about but isn't doing
-a good job of explaining it". Progress is tracked in `tools/data/rewrite-register.json`.
+a good job of explaining it".
 
 - **Sentence one defines the topic of the card** — what the object, result or method is — before
   any formula variant, use case or caveat. A term is defined ("Two integers are congruent modulo
@@ -170,7 +169,7 @@ rest matched `\sum\b`, which misses `\sum_`, so it saw 17 of the 93.
 
 - **A `latex` containing `\sum` or `\prod` needs a `latexPlain`**, directly after it, with the
   terms written out: `a_1 b_1 + a_2 b_2 + \cdots + a_n b_n`, not a sigma with its index spelled
-  differently. Every such card has one (83 of 83 on 2026-10-30).
+  differently. Every such card has one.
 - **A Key forms bullet with a sigma writes both forms**, `\alt{sigma form}{expanded form}`.
   `notate()` in `js/app.js` picks the side the reader chose, and `sigma_form()` in
   `tools/build-search-index.py` indexes the sigma side so search is unaffected.
@@ -187,17 +186,17 @@ rest matched `\sum\b`, which misses `\sum_`, so it saw 17 of the 93.
 
 ### Headings, subheadings and labels
 
-One format, so every page reads alike (Stanley, 2026-10-03):
+One format, so every page reads alike (owner, 2026-10-03):
 
 - **Section headings** are the write-up's `##` headings, in sentence case ("Common traps",
-  "Why it works"), each with its one-line note underneath. A heading Stanley named keeps his
+  "Why it works"), each with its one-line note underneath. A heading the owner named keeps their
   capitals ("Methods and Formulas to Try", "Practice Problems").
 - **Subheadings** inside a section are `###` in the write-up, rendered as a short line of
   semibold, dimmed text in sentence case: "Methods to try", "Formulas to try".
 - **Box labels** (a method's "When to use" and "Core move", a pattern's "Look for" and "Try")
   are small capitals in the box.
 - **None of these ends in a colon.** The one exception is a row of label and value, where the
-  colon separates the two: the Contest profile rows ("Difficulty:", "Role:"), which Stanley asked
+  colon separates the two: the Contest profile rows ("Difficulty:", "Role:"), which the owner asked
   to have colons, and "Pattern family:".
 
 ### Naming
@@ -209,20 +208,20 @@ This is exactly why the duplicate check in §5 must search names, not ids.
 
 ## 2. The write-up — mandatory, in `js/data/details/<subject>-details.js`
 
-**One write-up for every card (759 of 759 on 2026-10-30), no orphans, no card without one.**
+**One write-up for every card, no orphans, no card without one.**
 
-The headings depend on the card's kind (counts as of 2026-10-30; the scan fails on a heading the kind does not allow):
+The headings depend on the card's kind (the scan fails on a heading the kind does not allow):
 
 ```
-formula (546)   ## Key forms, ## Conditions, ## Why it works, ## Useful observations,
+formula         ## Key forms, ## Conditions, ## Why it works, ## Useful observations,
                 ## Applications, ## Contest profile, and optionally ## Full proof
-method (167)    ## When to use, ## How, ## Why it works, ## Formulas it uses,
+method          ## When to use, ## How, ## Why it works, ## Formulas it uses,
                 ## Common traps, ## Contest profile, and optionally ## Full proof
-pattern (46)    ## Distinguishing clues, ## Methods and Formulas to Try,
+pattern         ## Distinguishing clues, ## Methods and Formulas to Try,
                 ## Common traps, ## Contest profile
 ```
 
-The denesting-radicals method also has a Key forms section for the general two-root identity. Key forms is optional on a formula card (on 542 of 546). `## Full proof` renders collapsed behind a "Show
+The denesting-radicals method also has a Key forms section for the general two-root identity. Key forms is optional on a formula card (all but three have it). `## Full proof` renders collapsed behind a "Show
 full proof" button. "Pattern and method anatomy" at the end of this file says what each section holds.
 
 - **Why it works explains; Full proof proves.** Open Why it works with the idea in one plain
@@ -245,7 +244,7 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 ### Prose rules
 
 - **No `**bold**` anywhere.** Markdown emphasis is never processed; it reaches the reader as literal
-  asterisks. **0 of 759** write-ups contain `**`. This rule is unbroken — do not be the first.
+  asterisks. No write-up contains `**`. This rule is unbroken — do not be the first.
 - **Em dashes: a preference, not a rule** (owner, 2026-12-25: "just a suggestion for more natural writing, not something that
   is like a rigid rule"). Write naturally and prefer a comma, a colon, or a new sentence, but an em dash is fine where it
   reads best. Nobody needs to sweep for them. (The ` — ` in Key forms is a structural separator and does not count.)
@@ -269,8 +268,8 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 - **Similarity and congruence tests are named without marks.** AA, SAS, and SSS are the names of both families; the card says in words which one it is about, rather than adding a `~` to some and not others.
 - **A formula's Key forms hold facts about that formula only.** A fact that belongs to another card moves there (the equal base angles and cyclic test of the isosceles trapezoid left Consecutive Angles of a Trapezoid for the figure's own card).
 - **Names say what the card is at a glance, including its setting.** A parenthesis in a name is for the technique's common label, as in "First-Step Analysis (States)" and "Counting Restricted Sequences (State Machines)".
-- **A paragraph begins with explanation, never with an example.** Say what the idea is and why it holds, then bring in a case as part of the explanation (2026-10-10, Stanley).
-- **Examples are not copied between cards.** Each worked example asks its own question and shows its own nuance. Two cards may use the same lengths (the 13-14-15 triangle, 3-4-5) when the questions differ, so that each example teaches what its own card is about; what is banned is the same question with the same numbers on two cards (amended 2026-10-12, Stanley: "it's ok if triangles in examples have the same lengths, just make sure that their nuances are different, not copied"). `scan-conventions.py` fails when two converted cards' triangle examples share three numbers and their questions are near-copies (word overlap of at least 0.45), and lists the pairs that share only the numbers.
+- **A paragraph begins with explanation, never with an example.** Say what the idea is and why it holds, then bring in a case as part of the explanation (2026-10-10, owner).
+- **Examples are not copied between cards.** Each worked example asks its own question and shows its own nuance. Two cards may use the same lengths (the 13-14-15 triangle, 3-4-5) when the questions differ, so that each example teaches what its own card is about; what is banned is the same question with the same numbers on two cards (amended 2026-10-12, the owner: "it's ok if triangles in examples have the same lengths, just make sure that their nuances are different, not copied"). `scan-conventions.py` fails when two converted cards' triangle examples share three numbers and their questions are near-copies (word overlap of at least 0.45), and lists the pairs that share only the numbers.
 - **Several forms in the thumbnail when the card has several case forms.** "Acute, Right, or Obtuse from the Sides" shows $c^2 < a^2 + b^2$, $c^2 = a^2 + b^2$, and $c^2 > a^2 + b^2$, each with its angle condition; an inequality shows its equality case; a result with a converse shows both directions. Forms are separated by `\qquad` and stack in one block. Check this on every card you convert.
 - **Calculus is typeset properly:** the differential is upright and thin-spaced, `\int A(h)\,\mathrm{d}h`; `\lim`, `\sin`, `\log` always carry their backslash. `scan-conventions.py` flags an integral with a slanted or unspaced differential.
 - **Math in a card name typesets everywhere the name appears**, back links included (`.back-link` is on the `renderMath` list).
@@ -281,8 +280,7 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 
 ### Cross-links
 
-Always `[[card-id|display text]]`, effectively never bare `[[card-id]]`. Measured on 2026-10-30: **1093 piped
-links** (898 in write-ups, 195 in card fields), **0 bare in prose**; the list bullets of "Formulas it uses" and "Methods to try" use `- [[id]]: ...` by design. A bare link renders the
+Always `[[card-id|display text]]`, never bare `[[card-id]]` in prose; the list bullets of "Formulas it uses" and "Methods to try" use `- [[id]]: ...` by design. A bare link renders the
 card's full Title Case name, which rarely fits a sentence.
 
 - **Link the first mention, once.** Read the page in order: the description, then Key forms, Why
@@ -347,7 +345,7 @@ positives and should be rejected every time they reappear:
 
 ## 3. The example — mandatory, in `js/data/examples-supplement.js`
 
-**One example key for every card (759 of 759 on 2026-10-30). Zero cards lack one.**
+**One example key for every card. Zero cards lack one.**
 
 Shape is `{ q, s }`: a clean question, and its solution behind a Show solution button. A printed card shows every solution, and hides the buttons, the AoPS links and the back links (owner, 2026-10-17).
 
@@ -387,14 +385,14 @@ Search the whole archive for real routes first (`node tools/few-tags.js`, LIVE's
 
 ## 4. The diagram — mandatory for geometry
 
-**Every geometry card has a diagram (257 of 257 in `geometry.js` on 2026-10-30, and every geometry method in `patterns.js` too).** It is not a strong tendency, it is the rule: a
+**Every geometry card has a diagram (all of `geometry.js`, and every geometry method in `patterns.js` too).** It is not a strong tendency, it is the rule: a
 geometry card without a figure is incomplete. The count first reached 200/200 only after a card shipped
 without one and had to be fixed, which is why `tools/scan-conventions.py` exits non-zero on any
 geometry card missing a diagram.
 
-Elsewhere it is the exception, reserved for configuration-heavy figures: `patterns.js` 103/213,
-`algebra.js` 13/122, `counting.js` 8/82, `number-theory.js` 2/85 (2026-10-30). In-text figures are counted
-separately: 210 placed on 182 cards, in every subject.
+Elsewhere it is the exception, reserved for configuration-heavy figures: about one card in ten in algebra and
+counting, almost none in number theory. In-text figures are counted
+separately: a little over 200, on 182 cards, in every subject.
 
 - **Figures inside the text.** A paragraph that is nothing but `{{figure:name}}` draws
   `BODY["card-id"]["name"]` at that point in the write-up. Use one wherever a paragraph describes
@@ -409,8 +407,9 @@ separately: 210 placed on 182 cards, in every subject.
 - **Keep paragraphs digestible.** One idea per paragraph, about 450 characters at most, and a
   multi-step derivation or the key equation goes on its own line as display math (`$$...$$`)
   instead of being threaded through a long sentence. A paragraph that walks through several steps
-  is split at the step boundaries. `scan-conventions.py` reports rewritten-card paragraphs over the
-  limit.
+  is split at the step boundaries. `scan-conventions.py` fails over 500 characters, but only on the 216 cards that were
+  rewritten first (`paragraphLimit` in `tools/data/rewrite-register.json`). On the other cards 205 paragraphs were longer on
+  2026-12-25. They are complete and correct, only long; shorten one when its card is edited for another reason.
 - **Never name a specific problem on a card.** On contests, the write-up, the example and the
   description describe problem types in general ("a cubic with no $x^2$ term", "two circles in a
   corner") and may quote the tag counts, but never cite "2024 AIME II Problem 4" or similar; the
@@ -605,7 +604,7 @@ node tools/check-topic-tree.js           # the tree, every card's home, every pr
 python3 tools/check-statements.py        # every statement and figure resolves, no stray markup
 python3 tools/find-duplicate-forms.py    # lists formulas stated twice (rule 17); a report, not a gate
 python3 tools/build-cross-links.py --seed && python3 tools/build-cross-links.py --report
-~/Downloads/competition-math-buildenv/bin/python tools/build-search-index.py   # on the Mac; in the cloud, the venv in §13
+python3 tools/build-search-index.py      # in the environment described in §13
 ```
 
 The search index is rebuilt once at the end of a step that changed cards, not after each card (owner, 2026-10-25). **Last rebuild and warm benchmark, 2026-12-25, 793 cards:**
@@ -624,16 +623,8 @@ A later batch of searches goes at the end of `tools/eval-queries.json` with the 
   `index.html` itself, and a `?nocache=` parameter is the reliable way.
 - Measure search with `tools/search-eval.html`, never by eye, and **always compare warm to warm**.
   A cold first run and a warm re-run differ by a point or two because the semantic index loads
-  lazily; warm runs are reproducible to the query. Measured 2026-09-20 over 539 cards, the
-  original 171 queries give **154 warm**, against a previously recorded warm **155**. The query
-  set at that historical checkpoint was **185** (the original set now has 187), and the renovation's clearer intros have lifted it to **170/185 warm, MRR
-  0.950** (2026-09-27, 556 cards; 172/187 with the two queries added for the 557th card and the
-  linear-change-of-variables paraphrase). Two probe sets, `probe-queries.json` (64/78) and
-  `probe2-queries.json` (48/77), are run alongside it after every batch to catch regressions
-  the labelled set does not cover. Every point lost across this work was traced before
-  being accepted, and one was not accepted -- see CONTRIBUTING for the card that had to have its
-  keywords narrowed because it out-ranked the general card it specialises.
-  Adding a card jostles neighbouring queries by a rank or two; what must not move is the top-1 count.
+  lazily; warm runs are reproducible to the query. The figures to compare with are the ones above.
+  Adding a card jostles neighbouring queries by a rank or two; a clear drop of the top-1 count is what to look into.
 - On the rendered page: correct breadcrumb, the write-up headings required for its kind, the example block, 0
   `.katex-error`, 0 `.red-link`, and no literal `**`.
 
@@ -747,7 +738,7 @@ are untouched.
 - A trick-only card still lists the problem among its practice problems, with the row rendered
   exactly like any other.
 - **Order of work inside a card:** AMC 10 and AMC 12 problems first, then AMC 8, then HMMT, with
-  AIME alongside the AMC 10/12 (Stanley, 2026-10-17).
+  AIME alongside the AMC 10/12 (owner, 2026-10-17).
 - **AA similarity versus scaling.** Two triangles shown similar by their angles (parallel lines,
   a shared angle and a right angle) cite Triangle Similarity Criteria; Similar Figures is cited
   only where lengths, areas or volumes are scaled by a known ratio. A strategy states its
@@ -816,7 +807,7 @@ browsing; the figures stay. `profileParts` in `js/app.js` builds the shared part
 
 ## Every claim is proved, or points to the card that proves it (2026-10-10)
 
-Stanley's note on Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle: the cards were
+The owner's note on Lucas' Theorem and Odd Entries in a Row of Pascal's Triangle: the cards were
 "cool" but did not prove every idea they mentioned. The standard from now on: each Key form and
 each named corollary has an argument in Why it works (a lemma, the steps, the conclusion), or it
 is a cited theorem whose own card proves it. A long argument goes in a Full proof section. Short
@@ -830,7 +821,7 @@ A long explanation is never one block of prose with inline math. Put the key equ
 ## Problem text and the Contests box (2026-10-11)
 
 - **Every AMC and AIME problem has its text**, imported from LIVE by `tools/fetch-live-statements.py` (run with `--all` to find new sittings), even when it has no strategy or tags yet. A problem with no card is an entry `{ ref, formulas: [] }` and its page says "Not classified yet"; tagging it is a later, separate step and only ever uses existing cards.
-- **The number beside a contest reads "N problems written"** and counts only problems that have a strategy in the app (since 2026-10-24; a problem with cards but no strategy is not counted), not those that have only their text. A contest still to come is listed in `js/data/problems/contests-planned.js`, is hidden until the reader presses Show unwritten contests, and carries no number. Proof-based competitions are not listed for now.
+- **The number beside a contest** counts all of its problems in the app. A contest still to come is listed in `js/data/problems/contests-planned.js`, is hidden until the reader presses Show unwritten contests, and carries no number. Proof-based competitions are not listed for now.
 - **Answer choices are blocks.** Each `(A)` to `(E)` line renders as its own block with vertical padding so a fraction can never touch its neighbor; a choice that is a picture is marked `@@ci:file|height@@` and shown small beside its letter.
 - **A statement unavailable during an import** can be added by hand in `MANUAL_STATEMENTS` in the importer and credited to the source it came from, never to LIVE: Fall 2021 AMC 10B #11 (the AoPS Wiki), and the Fall 2021 AMC 10A and 10B papers typed from the owner's PDFs (`tools/manual_statements.py`, credited to the MAA). The Fall 2021 AMC 12A and 12B come from LIVE, filed there as its 2021 C and D papers.
 
@@ -871,11 +862,11 @@ What a method card and a pattern card hold, section by section. The scanner repo
 **Shared.** One idea per bullet, no paragraph over 500 characters, plain lead-ins, no bold or italics, links once at first mention.
 
 ## A card's thumbnail and description stand on their own (2026-10-11)
-From Stanley's review of the cards. The thumbnail (the formula box) and the description must be readable without the write-up: every symbol in the thumbnail is defined there or in the description (not only in the write-up: a $P$ or an $E$ that only Key forms defines is a bug); a formula that needs a hypothesis states it beside the formula (with or without replacement, $ab > -1$, $N$ independent of the terms or a stopping time, $n \ge 2$, an absolute value on an area, which unit a count is in); two counts that could be confused (unit triangles versus cells) get their unit named; `\gg` and `\ll` mean "much greater" and are never used for "at least 2 apart" (write $k_i \ge k_{i+1} + 2$); and a title and its description spell a name the same way. **One fact, one home:** a formula appears on the card that owns it and nowhere else, as a thumbnail form, a Key form, or a description sentence; other cards point to it with one link. A keyword is listed once per card. Mechanical checks in `tools/scan-conventions.py`: a tab or other control character in any `js/data` file, and a repeated keyword inside a card, both fail. `tools/find-duplicate-forms.py` lists formulas on two or more thumbnails and thumbnail formulas repeated in the card's own description, as candidates for a person to judge.
+From the owner's review of the cards. The thumbnail (the formula box) and the description must be readable without the write-up: every symbol in the thumbnail is defined there or in the description (not only in the write-up: a $P$ or an $E$ that only Key forms defines is a bug); a formula that needs a hypothesis states it beside the formula (with or without replacement, $ab > -1$, $N$ independent of the terms or a stopping time, $n \ge 2$, an absolute value on an area, which unit a count is in); two counts that could be confused (unit triangles versus cells) get their unit named; `\gg` and `\ll` mean "much greater" and are never used for "at least 2 apart" (write $k_i \ge k_{i+1} + 2$); and a title and its description spell a name the same way. **One fact, one home:** a formula appears on the card that owns it and nowhere else, as a thumbnail form, a Key form, or a description sentence; other cards point to it with one link. A keyword is listed once per card. Mechanical checks in `tools/scan-conventions.py`: a tab or other control character in any `js/data` file, and a repeated keyword inside a card, both fail. `tools/find-duplicate-forms.py` lists formulas on two or more thumbnails and thumbnail formulas repeated in the card's own description, as candidates for a person to judge.
 
 ## Lines in figures run to where they meet (2026-10-12)
 
-From Stanley's review of the Iran Lemma figure, whose bisector and contact chord stopped short of the point $K$ they meet at. A line that passes through a labeled point of the figure is drawn all the way to that point: never cut short of it, and never run far past it. Where a line leaves the triangle (or the main shape) to reach the point, the part inside the shape is solid and the part outside is dashed (`"5 4"`), ending at the point; the helper `segIn(P, Q, shape, colour)` in `geometry-diagrams.js` draws exactly that. A midline or a midpoint carries equal-segment tick marks (`ticksOn(P, Q, n, colour)`: one tick for one pair of equal halves, two for the next), so a reader can see that the line joins midpoints without reading the caption. Ticks are for when nothing else shows it (Stanley, 2026-10-12): where the equal parts are already plain from color, labels, or the caption's numbers, use judgment and leave them off. `check-diagrams.py` enforces the first half mechanically: it fails when a drawn line stops short of a dot lying on its extension (reviewed exceptions sit in `LINE_GAP_ALLOW` with a reason). It also fails on raw TeX in figure text: a label or caption is plain text, so a subscript goes in a `<tspan>` (`subT(base, sub)`) inside the figure and in `<sub>`/`<sup>` in a caption, never `d_b` or `e^(iθ)`. A figure placed in a write-up is introduced by the text before it: the paragraph says what the picture is and why it belongs there (the zigzag on the exterior-angle card had no lead-in).
+From the owner's review of the Iran Lemma figure, whose bisector and contact chord stopped short of the point $K$ they meet at. A line that passes through a labeled point of the figure is drawn all the way to that point: never cut short of it, and never run far past it. Where a line leaves the triangle (or the main shape) to reach the point, the part inside the shape is solid and the part outside is dashed (`"5 4"`), ending at the point; the helper `segIn(P, Q, shape, colour)` in `geometry-diagrams.js` draws exactly that. A midline or a midpoint carries equal-segment tick marks (`ticksOn(P, Q, n, colour)`: one tick for one pair of equal halves, two for the next), so a reader can see that the line joins midpoints without reading the caption. Ticks are for when nothing else shows it (owner, 2026-10-12): where the equal parts are already plain from color, labels, or the caption's numbers, use judgment and leave them off. `check-diagrams.py` enforces the first half mechanically: it fails when a drawn line stops short of a dot lying on its extension (reviewed exceptions sit in `LINE_GAP_ALLOW` with a reason). It also fails on raw TeX in figure text: a label or caption is plain text, so a subscript goes in a `<tspan>` (`subT(base, sub)`) inside the figure and in `<sub>`/`<sup>` in a caption, never `d_b` or `e^(iθ)`. A figure placed in a write-up is introduced by the text before it: the paragraph says what the picture is and why it belongs there (the zigzag on the exterior-angle card had no lead-in).
 
 ## New cards are registered (2026-10-12)
 
@@ -916,12 +907,11 @@ See `MIGRATION-NOTES.md` for the full answers.
 - One idea per card. A card shows its kind and one split-oval tag (tier left, importance right), and level text is never repeated beside it.
 - Calculus uses an upright, thin-spaced differential: `\int A(h)\,\mathrm{d}h`.
 - Prose formula boxes are rewritten only after the owner approves the list; a box that cannot be shortened stays as it is.
-- Things LIVE has that the app lacks are listed in `tools/notes/live-missing.md` and wait for the owner's approval.
+- LIVE's concept tags were compared with the cards on 2026-10-11, and the cards that were missing are written (`tools/notes/live-missing.md`).
 
 **Problems.**
-- A problem page gets a strategy paragraph, plus "Alternatively, ..." when a second good route exists. Full written solutions are deferred (2026-10-16).
-- Problem figures fit one 420 by 280 box (thin strips up to 600 px wide, §Rules recorded from the previous chat).
-- The number beside a contest counts only problems with a strategy.
+- A problem page gets a strategy paragraph, plus "Alternatively, ..." when a second good route exists. The page shows it under Brief solution(s). Full written solutions are deferred (2026-10-16).
+- Problem figures fit one 420 by 280 box (thin strips up to 600 px wide).
 - The routine for one problem, all in one edit: re-solve it and check its statement and figures; tag the best route's specific cards (§11); write the strategy with its intermediate values and a written-out last step (AMC: name the choice letter); check every number, intermediate ones too, with a Python/sympy script (a fresh container needs `pip install sympy scipy`); draw a figure if §11 asks for one.
 - Tools: `node tools/practice-scan.js <card>` lists a card's problems (VAGUE = unchecked, or a bare final answer); `node tools/practice-card.js <card>` prints them in full; `node tools/practice-file.js <file>` gives a card file's counts; `node tools/practice-set.js <edits.json>` writes entries (built from Python raw strings) and keeps every field it is not given.
 - Citation decisions from the practice pass: a distance in space cites `distance-3d`; a 13-14-15 triangle cites `triangle-13-14-15`; a hexagonal row offset cites `equilateral-triangle-facts`; a fold cites `folded-paper`; a 45-45-90 diagonal cites `special-right-triangles`; grid distances cite `distance-midpoint`; lattice points on a circle cite `lattice-points-circle`; a product of chord pieces cites `power-of-a-point`; a dihedral angle cites `dihedral-angle`; an isosceles trapezoid cut by its altitudes cites the `isosceles-trapezoid` pattern; touching spheres cite `triangle-of-centers` (join the centers), with `cross-section-method` only where one plane holds the whole picture.
@@ -929,7 +919,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 - Before drawing a figure, check `PROB["<slug>"]` does not exist (`check-statements.py` fails on a duplicate). A new helper used in `problem-diagrams.js` goes into its `GEO_KIT` import list (a missing `rotv` once made the whole file fail to load). `check-diagrams.py` fails when an `ok` self-check prints MISMATCH.
 
 **Working safely.**
-- Commit only after the gates that apply to the change pass (CLAUDE.md, "Running the checks in a cloud session"): chain the commit after them with `&&`, never `;`.
+- Don't run the test suites before a push; look at GitHub's results now and then (owner, 2026-12-25; CLAUDE.md, "Running the checks in a cloud session").
 - Never edit a source file with a slice-and-replace that is not checked afterwards (a mis-sliced edit to `js/app.js` once deleted a block). Check syntax (`node --check`, `new Function(text)` or `jsc`) after any large edit.
 - Serve pages with `python3 -m http.server 8765`, started and killed by PID inside one command, after `curl -s -o /dev/null -w '%{http_code}' localhost:8765/` prints `000` (the port is free). Never `pkill -f http.server`, which kills the calling shell.
 - `node tools/check-pages.js '#/f/<id>' ...` prints only light 1280 rows and FAIL rows, so no FAIL means all four modes passed.
@@ -1049,7 +1039,7 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 ## 15. The topic tree (Step T, owner, 2026-11-06)
 
-One classification of contest mathematics, used by Practice sets, problem labels and contest profiles. The plan and the tagging procedure are in `PLAN-HISTORY.md` (the order of work, step 1) and `PLAN.md` ("The tagging pass (T3)"); the tree, its rules and the test filings are in `TOPIC-TREE.md`; open candidates are in `QUESTIONS.md`.
+One classification of contest mathematics, used by Practice sets, problem labels and contest profiles. The plan and the tagging procedure are in `PLAN-HISTORY.md` (the order of work, step 1, and "The tagging pass (T3)"); the tree, its rules and the test filings are in `TOPIC-TREE.md`; open candidates are in `QUESTIONS.md`.
 
 **The files.**
 - `TOPIC-TREE.md` is the source of the tree: four subjects, Subject › Area › Topic › Subtopic, with a fifth level only where a subtopic still splits. Each node is a list item ending in its dotted id in brackets.

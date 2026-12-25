@@ -1,6 +1,6 @@
 # The figure pass
 
-A diagram for every visual problem, Checkpoint and Example that has none (owner, 2026-12-23). The rules are in [AUTHORING-STANDARD.md §9](../../../../curriculum/AUTHORING-STANDARD.md); what is done and what is next is in [PLAN.md](../../../../PLAN.md), "Start here". Run everything from the root of the repository.
+A diagram for every visual problem, Checkpoint and Example that has none (owner, 2026-12-23). The rules are in [AUTHORING-STANDARD.md §9](../../../../curriculum/AUTHORING-STANDARD.md); what is done and what is next is in [PLAN.md](../../../../PLAN.md), "What is left". Run everything from the root of the repository.
 
 ## One chapter
 
@@ -10,4 +10,4 @@ A diagram for every visual problem, Checkpoint and Example that has none (owner,
 4. Look at every one: `node tools/curriculum/figures/pass/look.cjs G2.7 <picture>.png [names]`. The usual faults are a length whose label sits by the wrong segment (`AB!=5` and `AB+=5` choose the side) and a label far from its point (`at={"P": 90}`).
 5. Run `python3 tools/bump-versions.py --changed`, `check-chapters.cjs`, `check-display-width.cjs`, and `check-pages.cjs` with `PART=pages CHAPTERS=G2.7`. Merge a chapter or two at a time.
 
-`place.py` finds the figure file as `tools/curriculum/figures/g2_07.py`. Volume I and III geometry keep some figures in `geometry1.py`, `geometry3.py` and the `_review.py` files; look there first.
+`place.py` finds the figure file as `tools/curriculum/figures/g2_07.py`. Volume I and III geometry keep some figures in `geometry1.py`, `geometry3.py` and the `<chapter>_review.py` files; look there first.
