@@ -163,5 +163,21 @@ Z = {"A": (1.0, 2.4), "B": O, "C": (4.0, 0.0), "A′": (3.0, 2.4), "A″": (5.0,
 keep(draw("r-ahsme51", "Triangles on one base with their third vertices on a parallel line", "The same base and height, and many shapes.", Z, given="BC", key="AB AC", key2="A′-B A′-C", aux="ab A″-B A″-C", names={k: "" for k in Z}, hide="a b"))
 T = {"A": (2.0, 6.0), "B": O, "C": (7.0, 0.0)}; k = math.sqrt(2 / 3); Z = dict(T); Z["D"], Z["E"] = lerp(T["A"], T["B"], k), lerp(T["A"], T["C"], k)
 keep(draw("r-ahsme65", "Triangle ABC with the parallel DE cutting off a trapezoid with a third of the area", "Triangle $ADE$ has two thirds of the area.", Z, given="ABCA", key="DE", fill="ADE", lens="BC=18"))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+b_ = bisect(lambda b: b * b * (25 - 5 * b) - 64, 1, 3); T = tri(b_, 5 - b_ / 2, 5 - b_ / 2); assert near(polyarea([T[k] for k in "ABC"]), 4, 1e-5)
+Z = {**cp_("p", T), **cp_("q", T, 5.0, 6.0)}
+keep(draw("c-perim", "Two similar triangles with areas 4 and 100", "The areas are $4$ and $100$. Every length is multiplied by $5$.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), text=((add(incen(*[Z["q" + k] for k in "ABC"]), (0, 0)), "100"), ((b_ / 2, -1.6), "4")), hide=" ".join(Z)))
+T = tri(5, 4, 4.4); Z = {n: mul(T[k], 4) for n, k in zip("DEF", "ABC")}; al = []
+for i in (1, 2, 3):
+    t = i / 4
+    for n, (p, q, r_) in {"u": "DEF", "v": "EFD", "w": "FDE"}.items(): Z["%s%d" % (n, i)] = lerp(Z[p], Z[q], t); Z["%s%d" % (n + n, i)] = lerp(Z[p], Z[r_], t); al.append("%s%d-%s%d" % (n, i, n + n, i))
+keep(draw("p-chmmc10", "Triangle DEF cut into 16 copies of triangle ABC, one of them shaded", "$DEF$ consists of $16$ copies of $ABC$. The difference is the $15$ others.", Z, given="DEFD", aux=" ".join(al), fill="D-u1-uu1", hide=" ".join(k for k in Z if k not in "DEF")))
+T = {"A": (1.2, 4.0), "B": O, "C": (3.0, 0.0)}; Z = {**cp_("p", T), **cp_("q", T, 2.0, 5.0)}; assert near(polyarea([Z["q" + k] for k in "ABC"]) - polyarea([Z["p" + k] for k in "ABC"]), 18)
+keep(draw("p-ahsme67", "Similar triangles with areas 6 and 24 and corresponding sides 3 and 6", "The areas are $6$ and $24$. Their difference is $18$.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), lens="pB-pC!=3; qB-qC!=6", text=((incen(*[Z["p" + k] for k in "ABC"]), "6"), (incen(*[Z["q" + k] for k in "ABC"]), "24")), hide=" ".join(Z)))
+T = {"A": O, "B": (1.0, 0.0), "C": (.5, s / 2)}; Z = {**cp_("p", T, 3.0), **cp_("q", T, 5.0, 4.5)}
+keep(draw("r-amc10-16", "Equilateral triangles with sides 3 and 5", "The sides are $3$ and $5$ inches, and the weights are as $9$ to $25$.", Z, given=cl_("p", "ABCA"), key=cl_("q", "ABCA"), lens="pA-pB!=3; qA-qB!=5", hide=" ".join(Z)))
 # ---- end of the figure pass ----
 done()

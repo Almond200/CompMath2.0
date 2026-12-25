@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The figure pass, second round: the items the first round left without a figure, G2.2 to G2.6 (done), then the rest of PLAN.md, "What is left", 1 | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress; CHANGELOG lists the finished chapters. |
+| Claude | The figure pass, second round: the items the first round left without a figure, G2.2 to G2.6 and G1 (done), then the rest of PLAN.md, "What is left", 1 | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress; CHANGELOG lists the finished chapters. |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 

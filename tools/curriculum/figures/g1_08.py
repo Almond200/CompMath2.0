@@ -267,5 +267,29 @@ Z = {"a": O, "b": (126.0, 0.0), "c": (126.0, 48.0), "d": (0.0, 48.0), "S": O, "T
 keep(draw("ch-laser", "The whole path of the laser beam in the 126 by 48 box", "The beam crosses the box until it reaches the corner $T$.", Z, given="abcda", curves=[([(float(x), float(y)) for x, y in pts], "key")], lens="ab=126; bc=48", hide="a b c d", at={"S": 225}))
 a = 1.7; L4 = lambda e, f: ((e * 2 * a + f * a * a) / (1 + a * a), a * (e * 2 * a + f * a * a) / (1 + a * a) - f * a); Z = dict(zip("PQRT", (L4(1, 1), L4(1, -1), L4(-1, -1), L4(-1, 1)))); assert near(Z["P"][0] + a * Z["P"][1], 2 * a) and near(polyarea([Z[k] for k in "PQRT"]), 8 * a * a / (1 + a * a))
 keep(draw("ch-rect", "The rectangle bounded by the two pairs of parallel lines, centered at the origin", "Drawn for $a=1.7$. The origin is the center.", Z, key="PQRTP", fill="PQRT", axes=(-3.4, 3.4, -3, 3), right="P:QT", names={k: "" for k in "PQRT"}))
+# more figures, 2026-12-25
+def ol_(n, s_): return "; ".join("%s%s-%s%s!=%s" % (n, w[0], n, w[1], w[3:]) for w in s_.split())   # labels outside a counterclockwise polygon
+def cp_(n, T, k=1.0, dx=0.0, dy=0.0): return {n + m: add(mul(p, k), (dx, dy)) for m, p in T.items()}   # a copy with names in front, k times as large
+def cl_(n, ks): return "-".join(n + q for q in ks)
+def fl_(a, b, c, x0, x1, y0, y1):                                    # the ends of the line ax + by = c in a box
+    q = [(x, (c - a * x) / b) for x in (x0, x1)] if abs(b) > 1e-9 else []
+    if abs(a) > 1e-9: q += [((c - b * y) / a, y) for y in (y0, y1)]
+    q = sorted({(round(x, 9), round(y, 9)) for x, y in q if x0 - 1e-6 <= x <= x1 + 1e-6 and y0 - 1e-6 <= y <= y1 + 1e-6}); return q[0], q[-1]
+Z = {"P": (2.0, -3.0), "Q": (4.0, 3.0), "R": (5.0, 6.0), "a": (4.0, -3.0), "b": (5.0, 3.0)}
+keep(draw("p-58", "The points (2,-3), (4,3) and (5,6) on a line with its slope steps", "From $(4,3)$ the line goes $1$ to the right and $3$ up.", Z, key="PR", aux="PaQ QbR", axes=(-1, 7, -4, 7), names=co(Z, *"PQR"), hide="a b", at={"P": 180, "Q": 160, "R": 0}))
+Z = {"P": (1.0, s), "Q": (s, 3.0), "O": O}; assert near((3 - s) / (s - 1), s)
+keep(draw("p-92", "The points (1, m) and (m, 3) on the line y = mx", "For $m=\\sqrt3$ both points are on the line $y=\\sqrt3x$.", Z, key="OQ", axes=(-.6, 3, -.6, 3.6), names={"P": "(1, m)", "Q": "(m, 3)"}, at={"P": 0, "Q": 0, "O": 225}))
+P_ = (6 / 13, (2 * 6 / 13 + 12) / 3); assert near(2 * P_[1] + 3 * P_[0], 10); u_ = fl_(-2, 3, 12, -6.5, 5, -2, 7); v_ = fl_(3, 2, 10, -6.5, 5, -2, 7); Z = {"a": u_[0], "b": u_[1], "c": v_[0], "d": v_[1], "P": P_}
+keep(draw("p-637", "The lines 3y - 2x = 12 and 2y + 3x = 10 meeting at a right angle", "The lines of (1), with slope $\\frac23$, and of (4), with slope $-\\frac32$.", Z, given="ab", key="cd", right="P:bc", axes=(-6.5, 5, -2, 7), names={"P": ""}, hide="a b c d"))
+Z = {"Y": (0.0, 5.0)}
+for a, k in zip((1, 3, 5, 15), "abcd"): Z[k] = (-5 / a, 0.0); Z[k + "1"] = (-5 / a - 1 / a, -1.0)
+keep(draw("p-14b", "Four lines through (0,5) meeting the x-axis at -5, -5/3, -1 and -1/3", "The lines $y=ax+5$ for $a=1,3,5,15$. Each meets the $x$-axis at a point that a line $y=3x+b$ also goes through.", Z, key="Y-a1 Y-b1 Y-c1 Y-d1", axes=(-6.5, 1.5, -1.3, 6), names={"Y": "5", "a": "−5", "b": "", "c": "", "d": ""}, hide="a1 b1 c1 d1", at={"Y": 0, "a": 120}))
+T = {"A": (2.0, .8), "B": (4.6, 1.2), "C": (3.8, 3.0)}; Z = dict(T); Z.update({k + "′": (p[1], p[0]) for k, p in T.items()}); Z.update({"u": (-.4, -.4), "v": (5.0, 5.0)})
+keep(draw("p-195", "Triangle ABC and its mirror image in the line y = x, with the segments between matching points", "$AA'$, $BB'$ and $CC'$ all meet the line $y=x$ at right angles.", Z, given="ABCA", key="A′-B′-C′-A′", key2="uv", aux="A-A′ B-B′ C-C′", axes=(-.6, 5.4, -.6, 5.4), hide="u v", at={"A": -60, "B": 0, "C": 20, "A′": 150, "B′": 90, "C′": 80}))
+keep(board("c-pick", "The lattice triangle with vertices (0,0), (5,3) and (7,4), with no other lattice points", "The vertices are the only lattice points of this triangle.", dict(w=7, h=4, grid="aux", lines=[([(0, 0), (5, 3), (7, 4), (0, 0)], "key")], dots={(0, 0): None, (5, 3): None, (7, 4): None}))); assert near(polyarea([(0, 0), (5, 3), (7, 4)]), .5)
+q = [(2, 0), (6, 0), (6, 2), (4, 4), (0, 4), (0, 2)]; bd = [(x, y) for x in range(7) for y in range(5) if (x in (0, 6) or y in (0, 4) or x + y in (2, 8)) and 2 <= x + y <= 8]; ins = [(x, y) for x in range(1, 6) for y in range(1, 4) if 2 < x + y < 8]
+assert near(polyarea(q), 20) and len(bd) == 16 and len(ins) == 13
+keep(board("r-7", "A lattice hexagon with area 20, 16 boundary points and 13 points inside", "One such polygon, with its $16$ boundary points marked.", dict(w=6, h=4, grid="aux", lines=[(q + [q[0]], "key")], dots={p: None for p in bd})))
+keep(draw("p-58a", "The triangle with vertices (0,0), (1,0) and (0,1)", "The area is $\\frac12$.", {"A": O, "B": (1.0, 0.0), "C": (0.0, 1.0)}, key="ABCA", axes=(-.3, 1.6, -.3, 1.6), names={"A": "", "B": "1", "C": "1"}, at={"B": -90, "C": 180}))
 # ---- end of the figure pass ----
 done()

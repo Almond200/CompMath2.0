@@ -429,11 +429,13 @@ $FK=400-x$, so $300^2+(400-x)^2=x^2$. The $x^2$ cancels: $250{,}000=800x$ and $x
     "p-acute": {
       kind: "practice", answer: "4", prompt: "Enter a number.",
       problem: String.raw`Two sides of a triangle are $8$ and $15$, and the third side is an integer $x$. For how many values of $x$ are all three angles of the triangle acute?`,
-      solution: String.raw`Only the largest angle can fail to be acute, so test the longest side.
+      solution: String.raw`Only the largest angle can fail to be acute, so test the longest side ({{ref:fig:p-acute}}).
 
 If $x\ge15$, then $x$ is the longest: $x^2<64+225=289$, so $x<17$ and $x=15,16$. If $x<15$, then $15$ is the longest: $225<64+x^2$, so $x^2>161$ and $x=13,14$.
 
-There are $4$ values. The triangle inequality adds nothing here: an acute triangle has to satisfy much more.`
+There are $4$ values. The triangle inequality adds nothing here: an acute triangle has to satisfy much more.
+
+{{fig:p-acute}}`
     },
     "c-special": {
       kind: "checkpoint",
@@ -471,7 +473,9 @@ To remove the root from the denominator of $s=\frac{\sqrt2}{2\sqrt2+1}$, multipl
     },
     "p-lehigh10": {
       kind: "practice", slug: "2010-lehigh-math-contest-2", answer: "15", prompt: "Enter a number.",
-      solution: String.raw`The triangle is a multiple of $5,12,13$, and $39=3\cdot13$. The shortest leg is $3\cdot5=15$.`
+      solution: String.raw`The triangle is a multiple of $5,12,13$, and $39=3\cdot13$ ({{ref:fig:p-lehigh10}}). The shortest leg is $3\cdot5=15$.
+
+{{fig:p-lehigh10}}`
     },
     "p-ahsme60": {
       kind: "practice", slug: "1960-ahsme-4", answer: "C", prompt: "Enter the letter of your choice.",
@@ -481,11 +485,15 @@ To remove the root from the denominator of $s=\frac{\sqrt2}{2\sqrt2+1}$, multipl
     },
     "p-utah19": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-16", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the angles be $90^\circ$, $90^\circ-d$ and $90^\circ-2d$. The sum is $270^\circ-3d=180^\circ$, so $d=30^\circ$ and the angles are $30^\circ,60^\circ,90^\circ$. The shortest side is half the hypotenuse, choice (C).`
+      solution: String.raw`Let the angles be $90^\circ$, $90^\circ-d$ and $90^\circ-2d$ ({{ref:fig:p-utah19}}). The sum is $270^\circ-3d=180^\circ$, so $d=30^\circ$ and the angles are $30^\circ,60^\circ,90^\circ$. The shortest side is half the hypotenuse, choice (C).
+
+{{fig:p-utah19}}`
     },
     "p-ahsme59": {
       kind: "practice", slug: "1959-ahsme-7", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$a^2+(a+d)^2=(a+2d)^2$ becomes $a^2-2ad-3d^2=0$, that is, $(a-3d)(a+d)=0$. So $a=3d$, choice (D). The sides are $3d,4d,5d$: the only right triangles with equally spaced sides are the multiples of $3,4,5$.`
+      solution: String.raw`$a^2+(a+d)^2=(a+2d)^2$ becomes $a^2-2ad-3d^2=0$, that is, $(a-3d)(a+d)=0$ ({{ref:fig:p-ahsme59}}). So $a=3d$, choice (D). The sides are $3d,4d,5d$: the only right triangles with equally spaced sides are the multiples of $3,4,5$.
+
+{{fig:p-ahsme59}}`
     },
     "p-bmmt22": {
       kind: "practice", slug: "2022-bmmt-individual-10", answer: "2", prompt: "Enter a number.",
@@ -818,7 +826,9 @@ Both are the sum of the squares of the same four segments.`
     },
     "r-ahsme59": {
       kind: "practice", slug: "1959-ahsme-15", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$a^2+b^2=c^2=2ab$, so $(a-b)^2=0$ and $a=b$. The acute angles are $45^\circ$, choice (C).`
+      solution: String.raw`$a^2+b^2=c^2=2ab$, so $(a-b)^2=0$ and $a=b$ ({{ref:fig:r-ahsme59}}). The acute angles are $45^\circ$, choice (C).
+
+{{fig:r-ahsme59}}`
     },
     "r-ahsme95": {
       kind: "practice", slug: "1995-ahsme-8", answer: "C", prompt: "Enter the letter of your choice.",
@@ -862,7 +872,9 @@ So $y^2=288x-x^2$. Put this into the first equation: $288x=14{,}400$ and $x=50$.
     },
     "r-lehigh11": {
       kind: "practice", slug: "2011-lehigh-math-contest-30", answer: "90/7", prompt: "Enter a fraction.",
-      solution: String.raw`$a+b=30-c$, and $ab=5c$ from the two ways to write the area. Square the first: $a^2+b^2+2ab=(30-c)^2$. The left side is $c^2+10c$ and the right side is $900-60c+c^2$. So $70c=900$ and $c=\frac{90}7$.`
+      solution: String.raw`$a+b=30-c$, and $ab=5c$ from the two ways to write the area ({{ref:fig:r-lehigh11}}). Square the first: $a^2+b^2+2ab=(30-c)^2$. The left side is $c^2+10c$ and the right side is $900-60c+c^2$. So $70c=900$ and $c=\frac{90}7$.
+
+{{fig:r-lehigh11}}`
     },
     "r-ahsme96": {
       kind: "practice", slug: "1996-ahsme-17", answer: "E", prompt: "Enter the letter of your choice.",

@@ -26,21 +26,24 @@
 
 ### Asked for
 
-1. **The figure pass.** A diagram for every visual problem, Checkpoint and Example of the textbooks. The first round covered all of Geometry I, II and III and about 240 visual problems of the other books. The second round (since 2026-12-25) does what it missed, by a rough estimate 150 to 200 items: G2.2 to G2.6 are done; next G1, G3, A1.5, A1.6, A2.6, A2.21, C1.7, C1.8, C2.11 and C3.7, then N2 and N3. `node tools/curriculum/figures/pass/nofig.cjs <chapter>` lists the items without one, and [the guide](tools/curriculum/figures/pass/README.md) says how to draw them.
+1. **The figure pass.** A diagram for every visual problem, Checkpoint and Example of the textbooks. The first round covered all of Geometry I, II and III and about 240 visual problems of the other books. The second round (since 2026-12-25) does what it missed, by a rough estimate 150 to 200 items: G2.2 to G2.6 and G1 are done; next G3, A1.5, A1.6, A2.6, A2.21, C1.7, C1.8, C2.11 and C3.7, then N2 and N3. `node tools/curriculum/figures/pass/nofig.cjs <chapter>` lists the items without one, and [the guide](tools/curriculum/figures/pass/README.md) says how to draw them.
+
+2. **Use the app as a student would** (owner, 2026-12-25), after the figure pass. Follow real study paths between Learn, the cards and Practice, on a computer and a phone, and mend what gets in the way.
+3. **The 2026 papers** (owner, 2026-12-25), after that: check the problems of the papers that are in the app, and add the contests that have been posted since (`tools/add-problems.py`). Still missing on 2026-12-25: PUMaC and SMT 2026; the ten 2026 Math Prize for Girls filings are to be checked again when the official solutions appear.
+
+After these three, stop and explain the small study features (6) to the owner.
 
 ### Long term, when the owner asks
 
-2. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
-3. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
-4. **Use the app as a student would.** Follow real study paths between Learn, the cards and Practice, on a computer and a phone, and mend what gets in the way.
-5. **Small study features,** such as a study history or sharing lists.
-6. **New papers.** The 2026 PUMaC and SMT once they are posted (`tools/add-problems.py`), and the ten 2026 Math Prize for Girls filings to check again when the official solutions appear.
-7. **Flashcards, Quiz and Formula Web** stay in Settings → Experimental; moving them into the app proper is on hold (`QUESTIONS.md`, LQ9).
-8. **Chapter A2.22** (limits, continuity and convergence, optional) is shelved, and what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md).
+4. **Brief solutions for the rest of the archive.** AMC 8, AMC 10, AMC 12 and AIME are complete; about 14,300 problems, mostly of the other contests and the AHSME, have an answer key and no brief solution (2026-12-25). Full written solutions are deferred (owner, 2026-10-16).
+5. **The problem diagnostics** (re-solving problems and writing Mark your mistake follow-ups), paused at 840 reviewed problems ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+6. **Small study features,** such as a study history or sharing lists.
 
 ### Not wanted (owner)
 
-A proof-writing book (2026-12-24); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts.
+A proof-writing book (2026-12-24); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
+
+**On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; `QUESTIONS.md`, LQ9).
 
 ## Limits every step keeps
 

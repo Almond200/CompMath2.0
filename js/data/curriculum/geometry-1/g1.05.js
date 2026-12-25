@@ -564,9 +564,11 @@ and $DE+DF=24$, choice (C). The sum does not depend on where $D$ is on $BC$.`
     },
     "p-ahsme61": {
       kind: "practice", slug: "1961-ahsme-16", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $x$ be the length taken away. Half of the area means $(b-x)(h+m)=\frac12bh$, so
+      solution: String.raw`Let $x$ be the length taken away ({{ref:fig:p-ahsme61}}). Half of the area means $(b-x)(h+m)=\frac12bh$, so
 $$x=b-\frac{bh}{2(h+m)}=\frac{b(2m+h)}{2(h+m)}.$$
-This is choice (E).`
+This is choice (E).
+
+{{fig:p-ahsme61}}`
     },
     "p-sixpts": {
       kind: "practice", slug: "2009-amc-10b-12", answer: "A", prompt: "Enter the letter of your choice.",
@@ -588,9 +590,11 @@ So there are $4$ points on each line and $8$ in all, choice (D).`
     },
     "p-heights": {
       kind: "practice", slug: "2013-amc-10a-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the area be $K$ and the third side $c$. The altitudes to the sides $10$, $15$ and $c$ are $\frac{2K}{10}$, $\frac{2K}{15}$ and $\frac{2K}c$. The condition is
+      solution: String.raw`Let the area be $K$ and the third side $c$ ({{ref:fig:p-heights}}). The altitudes to the sides $10$, $15$ and $c$ are $\frac{2K}{10}$, $\frac{2K}{15}$ and $\frac{2K}c$. The condition is
 $$\frac{2K}c=\frac12\left(\frac{2K}{10}+\frac{2K}{15}\right).$$
-Divide by $2K$: $\frac1c=\frac12\cdot\frac16=\frac1{12}$. So $c=12$, choice (D). Sides $10,12,15$ do form a triangle.`
+Divide by $2K$: $\frac1c=\frac12\cdot\frac16=\frac1{12}$. So $c=12$, choice (D). Sides $10,12,15$ do form a triangle.
+
+{{fig:p-heights}}`
     },
     "c-quad": {
       kind: "checkpoint",

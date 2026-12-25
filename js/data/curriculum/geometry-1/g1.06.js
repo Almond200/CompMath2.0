@@ -685,7 +685,9 @@ By the {{ref:thm-touch}} it is perpendicular to $AC$. So $MT$ is the altitude to
     },
     "p-70": {
       kind: "practice", slug: "1970-ahsme-27", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The area is $rs$ and the perimeter is $2s$. From $rs=2s$ we get $r=2$, choice (A).`
+      solution: String.raw`The area is $rs$ and the perimeter is $2s$ ({{ref:fig:p-70}}). From $rs=2s$ we get $r=2$, choice (A).
+
+{{fig:p-70}}`
     },
     "p-51": {
       kind: "practice", slug: "1951-ahsme-25", answer: "A", prompt: "Enter the letter of your choice.",
@@ -749,7 +751,9 @@ $$d^2=18^2+1^2=325.$$`
       q: String.raw`For which triangles is the centroid also the incenter?`,
       choices: [String.raw`for all triangles`, String.raw`for all isosceles triangles`, String.raw`for all right triangles`, String.raw`only for equilateral triangles`],
       answer: "D",
-      solution: String.raw`At $G$ the triangles $GAB$, $GBC$, $GCA$ have equal areas. At $I$ they have equal heights. If $G=I$, equal areas and equal heights force equal bases, so $AB=BC=CA$. An isosceles triangle has both points on its axis, but at different heights.`
+      solution: String.raw`At $G$ the triangles $GAB$, $GBC$, $GCA$ have equal areas ({{ref:fig:c-cen}}). At $I$ they have equal heights. If $G=I$, equal areas and equal heights force equal bases, so $AB=BC=CA$. An isosceles triangle has both points on its axis, but at different heights.
+
+{{fig:c-cen}}`
     },
     "ex-13b": {
       kind: "example", slug: "2013-amc-10b-16",
@@ -1044,7 +1048,9 @@ There was no need to take the square root of $216$.
     "p-789": {
       kind: "practice", answer: "12sqrt(5)", prompt: "Enter an exact value.",
       problem: String.raw`Find the area of a triangle with sides $7$, $8$ and $9$.`,
-      solution: String.raw`$s=12$, and $K=\sqrt{12\cdot5\cdot4\cdot3}=\sqrt{720}=12\sqrt5$.`
+      solution: String.raw`$s=12$, and $K=\sqrt{12\cdot5\cdot4\cdot3}=\sqrt{720}=12\sqrt5$ ({{ref:fig:p-789}}).
+
+{{fig:p-789}}`
     },
     "p-leh16": {
       kind: "practice", slug: "2016-lehigh-math-contest-2", answer: "48", prompt: "Enter a number.",
@@ -1096,23 +1102,29 @@ The last two factors have the sum $16-10=6$, so their product is largest when bo
     "p-per12": {
       kind: "practice", answer: "4sqrt(3)", prompt: "Enter an exact value.",
       problem: String.raw`The sides of a triangle are whole numbers with sum $12$. What is the largest possible area?`,
-      solution: String.raw`The longest side is less than $6$. That leaves $2,5,5$ and $3,4,5$ and $4,4,4$. With $s=6$ the areas are $\sqrt{6\cdot4}=2\sqrt6$, then $6$, then $\sqrt{6\cdot8}=4\sqrt3$. The largest is $4\sqrt3\approx6.93$, from the equilateral triangle.`
+      solution: String.raw`The longest side is less than $6$ ({{ref:fig:p-per12}}). That leaves $2,5,5$ and $3,4,5$ and $4,4,4$. With $s=6$ the areas are $\sqrt{6\cdot4}=2\sqrt6$, then $6$, then $\sqrt{6\cdot8}=4\sqrt3$. The largest is $4\sqrt3\approx6.93$, from the equilateral triangle.
+
+{{fig:p-per12}}`
     },
     "p-ch13": {
       kind: "practice", slug: "2013-chmmc-individual-1", answer: "168", prompt: "Enter a number.",
       hints: [String.raw`What do the four factors look like if you name the three roots $a$, $b$, $c$?`],
-      solution: String.raw`The square roots are $a=3\sqrt7$, $b=4\sqrt7$ and $c=5\sqrt7$. The product under the root is $(a+b+c)(b+c-a)(a+c-b)(a+b-c)=16K^2$, where $K$ is the area of the triangle with these sides. So the number is $4K$.
+      solution: String.raw`The square roots are $a=3\sqrt7$, $b=4\sqrt7$ and $c=5\sqrt7$ ({{ref:fig:p-ch13}}). The product under the root is $(a+b+c)(b+c-a)(a+c-b)(a+b-c)=16K^2$, where $K$ is the area of the triangle with these sides. So the number is $4K$.
 
-The sides are in the ratio $3:4:5$, so the triangle has a right angle and $K=\frac12\cdot3\sqrt7\cdot4\sqrt7=42$. The answer is $168$.`
+The sides are in the ratio $3:4:5$, so the triangle has a right angle and $K=\frac12\cdot3\sqrt7\cdot4\sqrt7=42$. The answer is $168$.
+
+{{fig:p-ch13}}`
     },
     "p-col09": {
       kind: "practice", slug: "2009-columbus-state-tournament-42", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`What is the ratio of the three sides?`],
-      solution: String.raw`The sides are $\frac{2K}{210}$, $\frac{2K}{195}$ and $\frac{2K}{182}$. All three altitudes divide $2{,}730$: it is $210\cdot13$, $195\cdot14$ and $182\cdot15$. So the sides are $13k$, $14k$ and $15k$.
+      solution: String.raw`The sides are $\frac{2K}{210}$, $\frac{2K}{195}$ and $\frac{2K}{182}$ ({{ref:fig:p-col09}}). All three altitudes divide $2{,}730$: it is $210\cdot13$, $195\cdot14$ and $182\cdot15$. So the sides are $13k$, $14k$ and $15k$.
 
 Heron's formula gives $K=\sqrt{21\cdot8\cdot7\cdot6}\,k^2=84k^2$. The altitude to the side $13k$ gives $2K=13k\cdot210=2{,}730k$. So $168k^2=2{,}730k$, and $k=16.25$. Then
 $$K=\tfrac12\cdot2{,}730\cdot16.25=22{,}181.25,$$
-choice (E).`
+choice (E).
+
+{{fig:p-col09}}`
     },
     "r-bmt": {
       kind: "practice", slug: "2015-bmt-geometry-1", answer: "130", prompt: "Enter a number of degrees.",
@@ -1252,10 +1264,12 @@ $$K=\sqrt{14\cdot8\cdot4\cdot2}=\sqrt{896}=8\sqrt{14}.$$`
     "ch-pu16": {
       kind: "practice", slug: "2016-pumac-division-a-geometry-4", answer: "3023", prompt: "Enter a number.",
       hints: [String.raw`What fraction of the whole area $K$ is each of the two triangles?`, String.raw`What does the condition say about $b+c$?`],
-      solution: String.raw`Let $a=BC=2016$. The centroid gives $[BGC]=\frac13K=\frac13rs$. The incenter gives $[BIC]=\frac12ar$. If they are equal, $s=\frac32a$, so $a+b+c=3a$ and
+      solution: String.raw`Let $a=BC=2016$ ({{ref:fig:ch-pu16}}). The centroid gives $[BGC]=\frac13K=\frac13rs$. The incenter gives $[BIC]=\frac12ar$. If they are equal, $s=\frac32a$, so $a+b+c=3a$ and
 $$b+c=2a=4032.$$
 
-The triangle inequality needs $AB<AC+2016$, so $AB<4032-AB+2016$ and $AB<3024$. The largest whole number is $3023$. Then $AC=1009$, and $1009+2016=3025>3023$, so the triangle exists.`
+The triangle inequality needs $AB<AC+2016$, so $AB<4032-AB+2016$ and $AB<3024$. The largest whole number is $3023$. Then $AC=1009$, and $1009+2016=3025>3023$, so the triangle exists.
+
+{{fig:ch-pu16}}`
     },
     "ch-hm15": {
       kind: "practice", slug: "2015-hmmt-november-general-7", answer: "252", prompt: "Enter a number.",
