@@ -1,5 +1,10 @@
 # Changelog
 
+**Code clean-up, part 1: styles set twice (Claude, 2026-12-25; owner's request).**
+
+- 79 style values in `css/styles.css` were set twice for the same style, and only the later one ever applied. The older ones are gone, with the 15 rules that they left empty. Nothing looks different: the value that wins for every style is the same as before.
+- This is how the contest box went short on December 25: a later copy of its width won over the one that was meant. `tools/check-doubled-styles.cjs` now finds such a pair, and `tools/gates.sh` runs it.
+
 **Contest typos checked against the official papers (Claude, 2026-12-25; owner's request).**
 
 - All 22 contest statements with a misspelled or doubled word were compared with the official papers. Twenty print it that way and stay as they are: HMMT February 2003 Geometry 4 and 9, 2008 Geometry 5, and 2011 Algebra and Combinatorics 18 (also Combinatorics and Geometry 17); BmMT 2019 Individual 14 and 2022 Individual 19; PUMaC 2009 Combinatorics A1 and B2, 2010 Algebra B2, and 2014 Combinatorics A8, B4 and B8; SMT General 2018 #24, 2020 #12 and 2022 #22; 2008 Cayley 19 and Pascal 23; 2013 Lehigh 15; and 2016 Utah State Senior 40.
