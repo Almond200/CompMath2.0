@@ -335,7 +335,7 @@ window.AppContestPages = function (app) {
   const statementFile = p => { const a = archiveStatement(p); return a ? `${a.dir}/${p.year}` : p.year; };
   // Bumped by tools/fetch-live-statements.py whenever the statement files change, so a browser that
   // cached an older file loads the new one.
-  const STATEMENTS_V = 142;
+  const STATEMENTS_V = 143;
   const statementLoads = {};
   function loadStatements(file) {
     if (!statementLoads[file]) {
@@ -928,7 +928,7 @@ window.AppContestPages = function (app) {
       p.solKind === "answer-key" ? "Open the official answer key" : "Open the official solution";
     const noteId = gradingNote ? `grading-note-${p.slug}` : "";
     const note = gradingNote ? `<strong>Grading note.</strong> ${escapeAttr(gradingNote)}` :
-      p.solAops ? "The Art of Problem Solving wiki's page for this problem, with solutions by its members." :
+      p.solAops ? "The Art of Problem Solving wiki's page for this problem, with solutions by its community." :
       /^ARML/.test(p.fam) ? `The contest's official booklet, open at the Individual round's solutions${p.num ? `; this is problem I-${p.num}` : ""}.` :
       officialSolutionNote(p);
     return `<p class="chain-strategy chain-official">

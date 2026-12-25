@@ -38,7 +38,7 @@ with its own full-width **Show all / Show less** control.
 
 **Finish and review** opens a results overview. Each result links to the submitted answer and any grading or source note. A problem's own page shows the same grading note under **How this problem works**. A question with distinct accepted answers earns full credit for any nonempty subset of those answers. A question that asks for all values requires the full set. Self-check questions explain the issue and let you mark your answer. Voided questions are omitted from new topic and card sets and from the untimed score denominator. For an audited problem, expand **Mark your mistake** on an incorrect result in Practice or Arena. Selecting a different follow-up replaces the suggested activity or card.
 
-Almost every question is graded automatically. On 2026-12-25, 38 of the 19,647 were voided and about 30 were left to self-check.
+Almost every question is graded automatically. On 2026-12-25, 39 of the 19,677 were voided and about 30 were left to self-check.
 
 Sources, corrections and exceptions are recorded in the [short-answer audit](tools/answer-keys/short-answers.md) and [multiple-choice audit](tools/answer-keys/README.md).
 

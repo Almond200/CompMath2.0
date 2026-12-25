@@ -31309,5 +31309,905 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2023-duke-math-meet-individual-1": {
+    "practiceCard": "cauchy-functional-equations",
+    "insight": "The −1 in the equation disappears when you follow f(x) − 1 in place of f(x).",
+    "check": "The function f(x) = x/3 + 1 satisfies every condition, and f(15) = 6.",
+    "diagnostic": {
+      "question": "Which step in finding f(15) needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Removing the constant",
+          "task": "Write g(x) = f(x) − 1 and find the equation that g satisfies.",
+          "card": "cauchy-functional-equations"
+        },
+        "carelessness": {
+          "label": "Adding step by step",
+          "task": "Compute f(6), f(9), f(12) and f(15) in turn from the original equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method by finding f(6), which should be 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-2": {
+    "practiceCard": "circular-permutations",
+    "insight": "With four odd and three even numbers one odd pair can't be avoided, so everything else has to alternate.",
+    "check": "Counting positions instead: 7 places for the odd pair, 4! orders of the odd numbers and 3! of the even ones, divided by 7 rotations, is again 144.",
+    "diagnostic": {
+      "question": "Which step in counting the arrangements needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing one parity first",
+          "task": "Place 1, 3, 5, 7 around a circle and mark the gaps where the even numbers can go."
+        },
+        "concept": {
+          "label": "Rotations of a circle",
+          "task": "In how many ways can 4 different numbers be placed around a circle?",
+          "card": "circular-permutations"
+        },
+        "carelessness": {
+          "label": "Counting the empty gap",
+          "task": "Explain why no gap can hold two even numbers here."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on the integers 1, 2, 3, where every one of the 2 arrangements has exactly one pair of the same parity."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-3": {
+    "practiceCard": "double-angle",
+    "insight": "The three solutions in each turn are 120° apart, so all the solutions together form one arithmetic sequence.",
+    "check": "The 80th solution is π/6 + 79 · 2π/3 = 317π/6, and the average of the first and last times 80 is 40 · 318π/6 = 2120π.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the solutions needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Writing everything in sin x",
+          "task": "Rewrite cos 2x in terms of sin x and factor the equation.",
+          "card": "double-angle"
+        },
+        "starting": {
+          "label": "Listing the solutions in order",
+          "task": "Write the first six positive solutions and find the difference between neighbors."
+        },
+        "carelessness": {
+          "label": "Adding an arithmetic sequence",
+          "task": "Add the first 6 solutions as an arithmetic sequence and check by direct addition.",
+          "card": "arithmetic-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on the sum of the 3 smallest positive solutions, which is 5π/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-4": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Pair 3 with 12 and 4 with 6, since 3 · 12 and 4 · 6 are in the same ratio as 3 + 12 and 4 + 6.",
+    "check": "The greater root is about 0.031, and 1.093 · 1.124 · 1.186 · 1.372 is about 2.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the pairs",
+          "task": "Multiply 3z + 1 by 12z + 1 and 4z + 1 by 6z + 1, and compare the terms with z² and z."
+        },
+        "recognition": {
+          "label": "Substituting for the repeated block",
+          "task": "Solve (x² + x + 1)(x² + x + 2) = 12 for real x with one substitution.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Finishing the quadratic",
+          "task": "Solve 72z² + 30z − 1 = 0 and simplify √1188.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Substitute your greater root back, or its decimal value 0.031, and check that the product is 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-5": {
+    "practiceCard": "legendres-formula",
+    "insight": "Write 2023² as 49 · 17⁴ and every floor in Legendre's formula but the last is exact.",
+    "check": "251736 is close to 2023²/16 − 2 · 2023, which is about 251,737.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting factors of a prime in a factorial",
+          "task": "Find the number of factors 7 in 100!.",
+          "card": "legendres-formula"
+        },
+        "carelessness": {
+          "label": "The last floor",
+          "task": "List the multiples of 17⁵ up to 49 · 17⁴."
+        },
+        "starting": {
+          "label": "Subtracting the denominator",
+          "task": "Say how many factors 17 are in 2023, and then in 2023 to the power 2023."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on (17²)! divided by 17¹⁷, which has exactly one factor 17."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-6": {
+    "practiceCard": "indicator-variables",
+    "insight": "Ask how much each card contributes on average, not what the pairs look like.",
+    "check": "The kept cards average 1220/30 = 40 2/3, which is 2/3 of 61, as expected for the larger of two random cards.",
+    "diagnostic": {
+      "question": "Which step in finding the expected sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One card at a time",
+          "task": "Find the probability that card 20 is kept.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "Adding expected contributions",
+          "task": "Find the expected sum of the kept cards for a deck of 4 cards.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Adding i(i − 1)",
+          "task": "Find 1 · 0 + 2 · 1 + 3 · 2 + 4 · 3 with a formula and check by hand."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on a deck of 4 cards, where the expected sum is 20/3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-7": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect the end of the path as well as the start, and the three-part path becomes one straight segment.",
+    "check": "The same line meets BC at (9/4, 7√3/4), which is between B and C, so the path does hit the mirrors in the order drawn.",
+    "diagnostic": {
+      "question": "Which step in finding where the light hits DE needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Straightening the path",
+          "task": "Draw the images of A in lines BC and DE, and mark the points of the path that lie between them.",
+          "card": "reflect-across-the-line"
+        },
+        "concept": {
+          "label": "Placing the image of A",
+          "task": "Find the coordinates of the reflection of A in line BC when the side is 2."
+        },
+        "carelessness": {
+          "label": "Reading off the ratio",
+          "task": "Use similar triangles to find where the line from (0, −2√3) to (3, 3√3) crosses the x-axis.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that angle ATE equals angle STD for your point T."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-8": {
+    "practiceCard": "hook-length-formula",
+    "insight": "The condition only orders the numbers along rows and columns, which is what the hook length formula counts.",
+    "check": "The formula gives 4!/(3 · 2 · 2 · 1) = 2 for a 2 × 2 grid, and listing agrees.",
+    "diagnostic": {
+      "question": "Which step in counting the labelings needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the ordered grid",
+          "task": "Say where 9 and 1 must go, and which squares can hold 8."
+        },
+        "concept": {
+          "label": "The hook length formula",
+          "task": "Count the ways to fill a 2 × 3 grid with 1 to 6 so that rows and columns increase.",
+          "card": "hook-length-formula"
+        },
+        "carelessness": {
+          "label": "Finding the hooks",
+          "task": "Write the hook length of every square of a 3 × 3 grid and multiply them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on a 2 × 2 grid with 1 to 4, which has 2 labelings."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-9": {
+    "practiceCard": "sum-of-divisors",
+    "insight": "You never need the fourth perfect number, since the same argument works for each of them.",
+    "check": "For 6 the sum is 1 + 1/2 + 1/3 + 1/6 = 2.",
+    "diagnostic": {
+      "question": "Which step in adding the reciprocals needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying a small case",
+          "task": "Add the reciprocals of the divisors of 28."
+        },
+        "concept": {
+          "label": "Reciprocals of divisors",
+          "task": "Write the sum of the reciprocals of the divisors of 12 as one fraction with denominator 12.",
+          "card": "sum-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer on 6 and on 28."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2023-duke-math-meet-individual-10": {
+    "practiceCard": "generating-function-method",
+    "insight": "A sum over all binary strings, where each digit acts on its own, is a product with one factor for each digit.",
+    "check": "With two digits the sum is 1 − 2 − 4 + 8 = 3, and the product is (2 − 1)(4 − 1) = 3.",
+    "diagnostic": {
+      "question": "Which step in finding the last two digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying fewer digits",
+          "task": "Compute the sum for two-digit binary strings, k = 0 to 3, and factor it."
+        },
+        "recognition": {
+          "label": "Turning the sum into a product",
+          "task": "Write the sum for three binary digits as a product and check it by expanding.",
+          "card": "generating-function-method"
+        },
+        "concept": {
+          "label": "Splitting 100",
+          "task": "Find the number from 0 to 99 that is 0 modulo 25 and 3 modulo 4.",
+          "card": "crt"
+        },
+        "carelessness": {
+          "label": "Reducing each factor",
+          "task": "Find each of the five factors modulo 4 and modulo 25."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on three digits, where the sum is 45."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-1": {
+    "practiceCard": "weighted-average",
+    "insight": "The numbers averaged last count the most, so the smallest number should be saved for the end.",
+    "check": "Each step of the example averages two numbers that differ by 0 or 2, so every number stays an integer.",
+    "diagnostic": {
+      "question": "Which step in finding the largest possible minimum needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The last number as a weighted average",
+          "task": "Write the last number in terms of a, b and c when a and b are averaged first and then c is included.",
+          "card": "weighted-average"
+        },
+        "recognition": {
+          "label": "Finding an upper bound",
+          "task": "Explain why the last number is strictly between the smallest and the greatest starting number."
+        },
+        "starting": {
+          "label": "Building an example",
+          "task": "Start from 1, 2, 3 and choose the order so that the last number is as small as possible.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your starting numbers are five different positive integers and carry out your four steps."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-2": {
+    "practiceCard": "bijection-method",
+    "insight": "Four points, two on each side, can be joined across in two ways, and only one of them crosses.",
+    "check": "Two lines from the same left point meet at x = 0, which doesn't count, and parallel lines never meet.",
+    "diagnostic": {
+      "question": "Which step in counting the crossing pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which segments can cross",
+          "task": "Sort the 28 segments into vertical ones and ones that join the two columns."
+        },
+        "recognition": {
+          "label": "One crossing for each four points",
+          "task": "Choose two points on each column and draw both ways of joining them across.",
+          "card": "bijection-method"
+        },
+        "carelessness": {
+          "label": "Counting the pairs of segments",
+          "task": "Find the number of ways to choose 2 of 28 segments, and simplify 36 over that number.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on the four points (0,0), (0,1), (1,0), (1,1), where the probability is 1/15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-4": {
+    "practiceCard": "bound-and-construct",
+    "insight": "A tile near a corner is worth more to Chris, because fewer tiles share its diagonal.",
+    "check": "On a 2 by 2 grid with 2 red tiles, Chris paints the two corners and Harry must take both.",
+    "diagnostic": {
+      "question": "Which step in finding the least number of red tiles needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Blocking every path",
+          "task": "On a 3 by 3 grid with 4 red tiles, find a coloring that forces 3 red tiles."
+        },
+        "recognition": {
+          "label": "Using whole diagonals",
+          "task": "Explain why every path from corner to corner meets every diagonal, and find how many short diagonals 210 tiles can fill.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Averaging over random paths",
+          "task": "Suppose a random path meets each tile of a diagonal of n tiles equally often. Find the expected number of red tiles it meets when that diagonal has r of them.",
+          "card": "expected-value"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer on a 3 by 3 grid with 2 red tiles, where Harry must take 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-5": {
+    "practiceCard": "divisibility-rules",
+    "insight": "Only the parity of the middle digit matters, and both parities give the same count.",
+    "check": "212, 216, 612 and 616 are the numbers with middle digit 1, and each reversal is divisible by 4.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The rule for 4",
+          "task": "Say which digits c make 53c divisible by 4.",
+          "card": "divisibility-rules"
+        },
+        "starting": {
+          "label": "Splitting by the middle digit",
+          "task": "List the last digits that work when b = 0 and when b = 1.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Leaving out zero",
+          "task": "Say why c = 0 is not allowed, and how the count would change if it were."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all your numbers with middle digit 0 and check both conditions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-6": {
+    "practiceCard": "lagranges-identity",
+    "insight": "Two equations in four unknowns can still fix a ratio when they force a square to be 0.",
+    "check": "With d = 1, c = 2, a = t and b = 2t the ratio is 4, and both conditions give t = √31/16.",
+    "diagnostic": {
+      "question": "Which step in finding bc/(ad) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring the four terms",
+          "task": "Write 4b²c² + 16b²d² + 16a²c² + 64a²d² as a product of two sums of squares."
+        },
+        "recognition": {
+          "label": "Splitting the product into two squares",
+          "task": "Write (1² + 2²)(3² + 4²) as a sum of two squares in the form given by the identity.",
+          "card": "lagranges-identity"
+        },
+        "carelessness": {
+          "label": "Comparing the numbers",
+          "task": "Find (2ac + 2bd)² from ac + bd = √31/4."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your ratio on a = √31/16, b = √31/8, c = 2, d = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-7": {
+    "practiceCard": "constructive-counting",
+    "insight": "One row and a choice of same or opposite for each other row determine the whole grid.",
+    "check": "An empty 5 by 5 grid can be filled in 2⁵ · 2⁴ = 512 ways, and six independent conditions leave 512/2⁶ = 8.",
+    "diagnostic": {
+      "question": "Which step in counting the grids needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Comparing two rows",
+          "task": "Fill in a second row under 0, 1, 1 in every way that makes the grid galactic."
+        },
+        "starting": {
+          "label": "Using the given entries",
+          "task": "For each row with a given entry, say whether it is the same as the first row or its opposite."
+        },
+        "carelessness": {
+          "label": "Counting the free choices",
+          "task": "List the entries of the first row and the rows that are still undecided.",
+          "card": "constructive-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write out two of your grids and check a few pairs of rows and columns."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-8": {
+    "practiceCard": "grid-paths",
+    "insight": "A sum over points of the paths through them is also a sum over paths of the points on them.",
+    "check": "For a 1 by 1 grid the terms are 2, 1, 1, 2, with sum 6 = 3 · 2.",
+    "diagnostic": {
+      "question": "Which step in finding the double sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading one term",
+          "task": "Find the number of paths from (0,0) to (6,6) through (2,3), and compare it with the term for m = 2, n = 3.",
+          "card": "grid-paths"
+        },
+        "starting": {
+          "label": "Trying a small grid",
+          "task": "Compute the sum with 6 replaced by 1 and 12 by 2."
+        },
+        "concept": {
+          "label": "Counting in two ways",
+          "task": "Say how many times one path is counted in the whole sum.",
+          "card": "double-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on a 2 by 2 grid, where the sum is 30."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-9": {
+    "practiceCard": "cycle-hunting",
+    "insight": "When a function is applied many times, compute the first two or three results before anything else.",
+    "check": "f(2) = 2/√3, and f(2/√3) = (2/√3)/√(1/3) = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying one number",
+          "task": "Compute f(2) and then f of the result.",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Simplifying the second step",
+          "task": "Simplify x²/(x² − 1) − 1."
+        },
+        "concept": {
+          "label": "Even and odd numbers of steps",
+          "task": "Say what f applied 2025 times to 2024 gives."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your result with x = 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2024-duke-math-meet-individual-10": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The small triangle has the same angles as ABC, so one side of it is enough.",
+    "check": "The circumradius of ABC is 25/(2 sin A) = 85/6, and the side PE = 8 against the corresponding side AB = 17 gives 85/6 · 8/17 = 20/3.",
+    "diagnostic": {
+      "question": "Which step in finding the circumradius needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating P",
+          "task": "Find angle BPA and say what kind of triangle BAP is.",
+          "card": "isosceles-triangle"
+        },
+        "recognition": {
+          "label": "The angle at E",
+          "task": "Explain why A, B, D and E lie on one circle, and find angle DEC.",
+          "card": "cyclic-quadrilateral"
+        },
+        "concept": {
+          "label": "The extended law of sines",
+          "task": "Find the circumradius of a triangle that has a side of length 8 opposite an angle with sine 3/5.",
+          "card": "law-of-sines"
+        },
+        "carelessness": {
+          "label": "Finding the altitude",
+          "task": "Find the area of the triangle with sides 17, 25, 28 and its altitude to the side of length 28."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place B, C and A at (0,0), (25,0) and (13/5, 84/5), and check your circumradius with coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-1": {
+    "practiceCard": "permutations-combinations",
+    "insight": "Once the two letters are chosen, the order leaves no choice.",
+    "check": "By first letter the counts are 26, 25, ..., 1, with sum 26 · 27/2 = 351.",
+    "diagnostic": {
+      "question": "Which step in counting the names needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Two different letters",
+          "task": "Count the names with two different letters.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Equal letters",
+          "task": "Say whether AA is a possible name, and count the names of this kind."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on an alphabet with 3 letters, which gives 6 names."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-2": {
+    "practiceCard": "floor-basics",
+    "insight": "Follow the jumps. At 0.5 the first floor jumps and is doubled, so a value is skipped.",
+    "check": "The remainders that are missed are 3, 7 and 8: one value is skipped at 0.5, and two at the next integer, where the sum jumps by 3.",
+    "diagnostic": {
+      "question": "Which step in counting the values needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following one block",
+          "task": "List the values of 2⌊2x⌋ + ⌊5x⌋ as x goes from 0 to 1.",
+          "card": "floor-basics"
+        },
+        "recognition": {
+          "label": "Finding the period",
+          "task": "Compare the value at x + 1 with the value at x.",
+          "card": "cycle-hunting"
+        },
+        "carelessness": {
+          "label": "Counting the blocks",
+          "task": "Check whether 2025 itself can be expressed, and whether 0 is counted."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the integers from 1 to 18 that can be expressed. There are 12."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-3": {
+    "practiceCard": "add-all-equations",
+    "insight": "Each vertex is on two edges, so adding the three edge limits counts the wanted sum twice.",
+    "check": "14 − 3 = 11, −3 + 11 = 8 and 14 + 11 = 25.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Adding the three conditions",
+          "task": "Write the three inequalities and add them.",
+          "card": "add-all-equations"
+        },
+        "starting": {
+          "label": "Reaching the bound",
+          "task": "Find x, y, z with x + y = 11, y + z = 8 and x + z = 25."
+        },
+        "carelessness": {
+          "label": "Checking the conditions",
+          "task": "Say how the answer would change if the values had to be at least 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your three values on each edge."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-4": {
+    "practiceCard": "factor-remainder-theorem",
+    "insight": "One value of y at a time, P is an ordinary polynomial with more roots than its degree.",
+    "check": "The formula is 0 at every other point of the 7 by 7 grid, because one of the two coordinates is not 0.",
+    "diagnostic": {
+      "question": "Which step in finding P(0, 0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing one variable",
+          "task": "Count the roots of P(x, 1) as a polynomial in x and compare the number with its degree.",
+          "card": "factor-remainder-theorem"
+        },
+        "recognition": {
+          "label": "Collecting the factors",
+          "task": "Write the factor in y that P must contain, and explain why nothing else depends on y."
+        },
+        "carelessness": {
+          "label": "Evaluating at the origin",
+          "task": "Compute (0 − 1)(0 − 4)(0 − 9)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method with S = {−1, 0, 1} and degree 2 in each variable, where P(0,0) = 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-5": {
+    "practiceCard": "thales-theorem",
+    "insight": "You need neither equation, because each circle says one thing about triangle AMB.",
+    "check": "The foot of the altitude is 9/13 of the way from A, at x = 180/13, and (180/13)(80/13) = (120/13)².",
+    "diagnostic": {
+      "question": "Which step in finding MN needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading the two circles",
+          "task": "Say what each circle tells you about triangle AMB.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "The altitude to the hypotenuse",
+          "task": "Find the altitude to the hypotenuse of a right triangle with legs 6 and 4.",
+          "card": "altitude-hypotenuse"
+        },
+        "carelessness": {
+          "label": "From half the chord to the chord",
+          "task": "Explain why AB cuts MN in half."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the center and the radius of ω and check your chord with the equations of the circles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-6": {
+    "practiceCard": "multiplicative-order",
+    "insight": "The exponent must divide p − 1, so the factorization offers only a few candidates.",
+    "check": "2¹⁰⁷ is about 1.62 · 10³², which agrees with the product of the given primes.",
+    "diagnostic": {
+      "question": "Which step in finding q and r needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding q",
+          "task": "Say whether 1 + p is even or odd, and what that means for q."
+        },
+        "concept": {
+          "label": "The order of 2",
+          "task": "Find the order of 2 modulo 31 and check that it divides 30.",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "Using the factorization",
+          "task": "List the divisors of p − 1 that are less than 300.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "Estimating the size",
+          "task": "Estimate the number of digits of p from the seven given primes."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on p = 127, where p − 1 = 2 · 3² · 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-7": {
+    "practiceCard": "divisibility-rules",
+    "insight": "One extra digit between blocks swaps odd and even places, so later blocks count with the opposite sign.",
+    "check": "The number has 2 · 249 + 2 = 500 digits, and 3 · 249 + 2 = 749.",
+    "diagnostic": {
+      "question": "Which step in finding the largest score needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting points",
+          "task": "Find the score of 66767 and of 7667."
+        },
+        "concept": {
+          "label": "Divisibility by 11",
+          "task": "Use alternating sums to check whether 6767 and 676767 are divisible by 11.",
+          "card": "divisibility-rules"
+        },
+        "recognition": {
+          "label": "Shifting the blocks",
+          "task": "Find the alternating sum of 67667, and compare the contributions of its two blocks 67."
+        },
+        "carelessness": {
+          "label": "Reaching the bound",
+          "task": "Build a number with 249 blocks 67 and two more digits whose alternating sum is 0.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your number has 500 digits and that its alternating sum is a multiple of 11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-8": {
+    "practiceCard": "expected-value",
+    "insight": "The maximum number of oreos isn't a plain count of patterns, but it is an alternating sum of such counts.",
+    "check": "698 and 495 = 9 · 5 · 11 have no common factor, and the average is about 1.41, a little below 840/495, about 1.70.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of oreos needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Counting one pattern",
+          "task": "Find the expected number of places where BWB stands in a random row of 8 B's and 4 W's.",
+          "card": "expected-value"
+        },
+        "recognition": {
+          "label": "Correcting for overlaps",
+          "task": "For BWBWBWB, count the patterns BWB, BWBWB and BWBWBWB, and combine them to get 2.",
+          "card": "pie"
+        },
+        "starting": {
+          "label": "Placing a chain",
+          "task": "In how many rows does BWBWB stand at the first five places?"
+        },
+        "carelessness": {
+          "label": "Adding the totals",
+          "task": "List the number of starting places and of arrangements of the other discs for chains with 1, 2, 3 and 4 whites."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on 3 B's and 2 W's, where the expected number is 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-9": {
+    "practiceCard": "vietas-general",
+    "insight": "In a geometric sequence of three terms the product shows the middle one at once.",
+    "check": "x³ − 20x² + 100x − 125 = (x − 5)(x² − 15x + 25), whose other roots are real with product 25 = 5².",
+    "diagnostic": {
+      "question": "Which step in finding b needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Naming the roots",
+          "task": "Write three terms of a geometric sequence so that their product is as simple as possible."
+        },
+        "concept": {
+          "label": "Vieta's formulas for a cubic",
+          "task": "Find the product and the sum of the roots of x³ − 20x² + bx − 125.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Using the root",
+          "task": "Put x = 5 into the cubic and solve for b."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Factor your cubic and check that the other two roots are real."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2025-duke-math-meet-individual-10": {
+    "practiceCard": "midsegment-theorem",
+    "insight": "Every point but P, Q, R and T is on the midline or a vertex, and the midline is tangent to both circles.",
+    "check": "With a = 6 and c = 10 the leg BC is 8, and then LQ = 25/4, LR = 9/4 and PL = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lengths on the midline",
+          "task": "Find LM, LN and KL when AB = 6 and CD = 10.",
+          "card": "midsegment-theorem"
+        },
+        "recognition": {
+          "label": "Seeing the tangent",
+          "task": "Explain why the midline is tangent at N to the circle through A, B and N."
+        },
+        "concept": {
+          "label": "Power of a point from L",
+          "task": "A tangent from L has length 5 and a line through L meets the circle at B and Q with LB = 4. Find LQ.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "The midpoint of QR",
+          "task": "Points Q and R are on opposite sides of L at distances 25/4 and 9/4. Find the distance from L to their midpoint."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your ratio on the trapezoid with AB = 6, CD = 10 and BC = 8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
