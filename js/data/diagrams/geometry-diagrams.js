@@ -357,7 +357,7 @@
       seg(a1, F, GLD, 1.8, "5 4"), rightAngle(F, a1, b2, 10, GLD),
       txt(add(mid(a1, a2), [0, -10]), "b₁", DIM, 12.5), txt(add(mid(b1, b2), [0, 18]), "b₂", DIM, 12.5),
       txt(add(mid(a1, F), [-12, 0]), "h", GLD, 12.5),
-      cap(430, 310, "trapezoid: A = ½(b₁ + b₂)h: average the parallel sides, times the height")
+      cap(430, 310, "trapezoid: A = ½(b₁ + b₂)h — average the parallel sides, times the height")
     ]);
   })()];
 
@@ -383,7 +383,7 @@
       txt(onC(cen, R + 16, -90), "12", FNT, 11.5), txt(onC(cen, R + 16, 90), "6", FNT, 11.5),
       txt(add(hour, [-14, 8]), "hour", GLD, 11), txt(add(minute, [4, -10]), "minute", ACC, 11),
       angleArc(cen, minute, hour, 34, GRN), txt(onC(cen, 52, 80), "100°", GRN, 12.5),
-      cap(420, 320, "7:20: hour hand at 30·7 + 0.5·20 = 220°, minute at 6·20 = 120°: angle |30H − 5.5M| = 100°")
+      cap(420, 320, "7:20 — hour hand at 30·7 + 0.5·20 = 220°, minute at 6·20 = 120°: angle |30H − 5.5M| = 100°")
     ]);
   })()];
 
@@ -802,7 +802,7 @@
       dot(Aa, ACC, 4), dot(Bb, ACC, 4), dot(Cc, GRN, 4), dot(Dd, GRN, 4),
       txt(away(Aa, cen, 14), "A", ACC), txt(away(Bb, cen, 14), "B", ACC),
       txt(away(Cc, cen, 14), "C", GRN), txt(away(Dd, cen, 14), "D", GRN),
-      cap(430, 330, "P inside: same invariant, now signed negative: PA · PB = PC · PD = r² − OP²")
+      cap(430, 330, "P inside: same invariant, now signed negative — PA · PB = PC · PD = r² − OP²")
     ]);
   })()];
 
@@ -2935,7 +2935,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(a1, [6, 18]), "line 1", ACC, 11.5, "start"),
       txt(add(b1, [2, -11]), "line 2", GLD, 11.5, "start"),
       txt(add(mid(s1, s2), [24, 15]), "its shadow", FNT, 10.5),
-      cap(430, 320, "the lines never meet: line 2 passes above line 1, and d is the only segment perpendicular to both: project P₂ − P₁ onto d₁ × d₂")
+      cap(430, 320, "the lines never meet — line 2 passes above line 1, and d is the only segment perpendicular to both: project P₂ − P₁ onto d₁ × d₂")
     ]);
   })()];
 
@@ -2952,7 +2952,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt([sqx + sq / 2, sqy + sq / 2 + 4], "25", GLD, 14),
       txt([rx + rw / 2, ry + rh / 2 + 4], "21", GRN, 13),
       txt([cC[0], 198], "circle", DIM, 11.5), txt([sqx + sq / 2, 198], "5 × 5", DIM, 11.5), txt([rx + rw / 2, 198], "7 × 3", DIM, 11.5),
-      cap(470, 250, "same perimeter 20: the circle wins (≈31.8), then the square (25): symmetry maximizes area")
+      cap(470, 250, "same perimeter 20: the circle wins (≈31.8), then the square (25) — symmetry maximizes area")
     ]);
   })()];
 
@@ -5202,7 +5202,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(Aa, [-2, -11]), "A", DIM, 12), txt(add(Bb, [-2, -11]), "B", DIM, 12), txt(add(Cc, [-2, -11]), "C", DIM, 12),
       txt(add(Dd, [-2, 18]), "D", DIM, 12), txt(add(Ee, [-2, 18]), "E", DIM, 12), txt(add(Ff, [-2, 18]), "F", DIM, 12),
       txt(add(pR, [47, -10]), "Pappus line", ACC, 11, "end"),
-      cap(430, 360, "three points on each of two lines, joined crosswise: the three crossing points are collinear: Pascal's theorem with the conic split into two lines")
+      cap(430, 360, "three points on each of two lines, joined crosswise: the three crossing points are collinear — Pascal's theorem with the conic split into two lines")
     ]);
   })()];
 
