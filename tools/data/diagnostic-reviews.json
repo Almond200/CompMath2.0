@@ -10899,5 +10899,185 @@
     "followUpsReviewed": true,
     "verification": "|u+v|^2 + |u-v|^2 = 31 + 21 = 52 = 4|u|^2, so |u|^2 = 13 and u.v = ±5/2. Squared volumes 3969/2 and 1922, ratio (63/62)^2, answer 125. The solution wrote 2|u|^2 = 52 before the correct 13; corrected to 4|u|^2 = 31 + 21 = 52. Key, tags and LIVE rating kept.",
     "sources": []
+  },
+  "2026-duke-math-meet-individual-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates A(0,0), P(10,4), Q(7,10) give (100 - 28)/2 = 36, the official answer.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 900,
+      "reason": "First rating, 900: subtract three right triangles from the square.."
+    }
+  },
+  "2026-duke-math-meet-individual-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of all 495 choices gives probability 5/33; official answer 38.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1700,
+      "reason": "First rating, 1700: the angle between chords turns the condition into a sum of opposite arcs, then a short count.."
+    }
+  },
+  "2026-duke-math-meet-individual-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "(a + c)(b + d) = 96 with sum 20 gives 12 and 8; 9 * 12 = 108, attained by 6, 4, 6, 4. Official answer 108.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1500,
+      "reason": "First rating, 1500: the four products factor as (a + c)(b + d), and the rest is one small quadratic.."
+    }
+  },
+  "2026-duke-math-meet-individual-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact derivation 21/5; a simulation of 60,000 games gives 4.197. Official answer 26.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: see that only the two neighbors matter, then find the expected time until both of two exclusive events have happened.."
+    }
+  },
+  "2026-duke-math-meet-individual-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All good integers below 4,000 end in 2 or 4 (2 only for n = 2). Official answer 6.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1700,
+      "reason": "First rating, 1700: parity, then a table modulo 5, with the prime 5 itself as the exception.."
+    }
+  },
+  "2026-duke-math-meet-individual-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact derivation 36/5; a simulation of 60,000 arrangements gives 7.203. Official answer 41.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2100,
+      "reason": "First rating, 2100: linearity over positions, after showing that an entry is missed only when all four neighbors lie on one side of it.."
+    }
+  },
+  "2026-duke-math-meet-individual-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computing all 2,026 gcds gives a maximum of 1621 at n = 810. Official answer 1621.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2000,
+      "reason": "First rating, 2000: reduce to a divisor of 8105, then rule out 8105 itself by size.."
+    }
+  },
+  "2026-duke-math-meet-individual-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The first 299 terms add to 0.49999996; the telescoping form gives exactly 1/2. Official answer 3.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2300,
+      "reason": "First rating, 2300: translate the waiting rule into equal or neighboring intervals, then find the telescoping form of the sum.."
+    }
+  },
+  "2026-duke-math-meet-individual-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation gives (12, -4) and 160, the official answer.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 1000,
+      "reason": "First rating, 1000: one identity, used five times.."
+    }
+  },
+  "2026-duke-math-meet-individual-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An exact convex-hull computation gives 1440 and the faces CDFG, BCD, AEF, AFG, DEF, ABDE, ABG, BCG. Official answer 1440.",
+    "sources": [
+      "https://dukemathmeet.org/2026/indiv.pdf",
+      "https://dukemathmeet.org/2026/indiv_sol.pdf"
+    ],
+    "ratingReview": {
+      "elo": 2500,
+      "reason": "First rating, 2500: trace seven bounces, then cut a seven-vertex solid into tetrahedra and find each volume.."
+    }
+  },
+  "2026-math-prize-for-girls-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Maximizing 10 + y + 2 sqrt(100 - y^2) numerically gives y^2 = 20, and the official solutions (posted since) give 20. They maximize with 10 sin A + 20 cos A, so the harmonic addition card replaces the derivative one: the contest needs no calculus. Rating kept at 2200.",
+    "sources": [
+      "https://mathprize.atfoundation.org/resources/past-tests/2026/mathprize2026solutions.pdf"
+    ]
+  },
+  "2026-math-prize-for-girls-13": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The same search on the grids of size 2 and 3 gives sqrt(10) and sqrt(17), which fit sqrt((N+1)^2 + 1), and the official solutions (posted since) give sqrt(530) for size 22. They use the point-to-line distance and a pigeonhole argument on fractional parts, so that card replaces the extremal principle and the topic is now the distance from a point to a line. Rating kept at 2600.",
+    "sources": [
+      "https://mathprize.atfoundation.org/resources/past-tests/2026/mathprize2026solutions.pdf"
+    ]
+  },
+  "2026-math-prize-for-girls-20": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A search over all plays gives best amounts after 20, 24, 28 and 32 turns whose successive ratios approach 3.538017 = (15 + sqrt(177))/8, and the official solutions (posted since) give 4 + 177 = 181 with the block X, X, Y, Y. The route is the larger eigenvalue of the block's matrix, so that card replaces backward induction. Rating raised from 2700 to 2900: the late arrivals and the choice of block make it the hardest of the paper, level with Problem 17.",
+    "sources": [
+      "https://mathprize.atfoundation.org/resources/past-tests/2026/mathprize2026solutions.pdf"
+    ]
   }
 }

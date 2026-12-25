@@ -1,5 +1,13 @@
 # Changelog
 
+**The 2026 papers (Claude, 2026-12-25; owner's request).**
+- *New:* the 2026 Duke Math Meet Individual round, 10 problems with statements, topics, cards, ratings, answers, brief solutions and Mark your mistake follow-ups. The contest's own archive (`dukemathmeet.org`) posts it with official solutions, and every answer was also computed here.
+- *2026 Math Prize for Girls:* the official solutions are out and are now linked. All twenty answers in the app agree with them. Three problems got a better card, topic or rating ([AUDITS](AUDITS.md), "Math Prize for Girls").
+- *2026 HMMT November:* the 20 General and Theme ratings come from the official results instead of an estimate.
+- *2026 MMATHS:* its solutions are still not posted; eight of its twelve answers were computed a second time and agree.
+- *Not posted anywhere yet:* PUMaC, SMT, Calgary Junior and MATHCOUNTS National 2026.
+- `tools/statements/dump-problems.cjs` works again; it looked for a line that had moved out of `js/app.js`.
+
 **The walk through the app is finished (Claude, 2026-12-25; owner's request).** Real study paths were followed on a computer and a phone, in both themes: home, a book, a lesson, a card and back, the searches, a topic set, a past paper as a mock, an Arena placement, the reviews, lists and Settings. Besides the card pages (below), this was mended:
 - *Results.* A finished practice set or mock opens at the top of its results, and "Review problems" starts at problem 1 instead of the last one worked on.
 - *Arena results.* The boxes and the bar under them count the same way: a wrong answer is incorrect, and a problem given up without an answer is unanswered. The rating is unchanged.

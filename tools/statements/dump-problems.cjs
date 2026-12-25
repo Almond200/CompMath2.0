@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
   const b = await chromium.launch(); const pg = await b.newPage();
   await pg.route(/js\/app\.js/, async r => {
     const res = await r.fetch(); const t = await res.text();
-    await r.fulfill({ response: res, body: t.replace('const hasProblemStatement =', 'window.__X = () => ({ PROBLEM_DB, loadProblems }); const hasProblemStatement =') });
+    await r.fulfill({ response: res, body: t.replace('  function loadProblems() {', '  window.__X = () => ({ PROBLEM_DB, loadProblems });\n  function loadProblems() {') });
   });
   await pg.goto(process.env.COMPMATH_URL || 'http://localhost:8765/'); await pg.waitForFunction(() => window.__X);
   const out = await pg.evaluate(async fams => {

@@ -51,6 +51,7 @@ function smtPdf(ref, which) {
 const DMM_NEW = "https://math.duke.edu/sites/math.duke.edu/files/documents/", DMM_OLD = "https://sites.math.duke.edu/dumu/mathmeet/prob/";
 const DMM_ARCHIVE = "https://dukemathmeet.org/";
 const DMM_FILES = {
+  2026: [DMM_ARCHIVE + "2026/indiv.pdf", DMM_ARCHIVE + "2026/indiv_sol.pdf"],
   2022: [DMM_NEW + "Individual%20Round.pdf", DMM_NEW + "Solution%20Booklet.pdf"],
   2021: [DMM_NEW + "DMM_2021_Individual_Round.pdf", DMM_NEW + "DMM_2021_Solutions_Updated.pdf"],
   2020: [DMM_NEW + "DMM_2020_Problems_And_Solutions.pdf", DMM_NEW + "DMM_2020_Problems_And_Solutions.pdf"],
@@ -154,10 +155,10 @@ function cmimcPdf(ref, which) {
 }
 // Math Prize for Girls: the Advantage Testing Foundation posts each year's 20-question test and
 // its solutions at mathprize.atfoundation.org/resources/past-tests/<year>/ (the 2009 files are
-// capitalized; 2026's solutions are not posted yet). There was no contest in 2020.
+// capitalized). There was no contest in 2020.
 function mathPrizePdf(ref, which) {
   const m = ref.match(/^(\d{4}) Math Prize for Girls,\s*Problem\s+\d+$/);
-  if (!m || (which === "solutions" && m[1] === "2026")) return null;
+  if (!m) return null;
   const y = m[1], stem = y === "2009" ? "MathPrize" : "mathprize";
   return `https://mathprize.atfoundation.org/resources/past-tests/${y}/${stem}${y}${which === "solutions" ? "solutions" : "problems"}.pdf`;
 }

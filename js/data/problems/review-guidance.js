@@ -30910,5 +30910,404 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2026-duke-math-meet-individual-1": {
+    "practiceCard": "area-by-pieces",
+    "insight": "No side of triangle APQ is horizontal or vertical, but everything around it in the square is a right triangle with legs along the sides.",
+    "check": "With A = (0, 0), P = (10, 4) and Q = (7, 10), the area is (10 · 10 − 7 · 4)/2 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding the area of the slanted triangle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing P and Q",
+          "task": "Draw the square and label all four pieces of the sides BC and CD with their lengths."
+        },
+        "concept": {
+          "label": "Adding and subtracting areas",
+          "task": "In a 6 by 6 square, find the area of the triangle that joins one corner to the midpoints of the two sides that don't meet it.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Computing the three corner areas",
+          "task": "Write the legs of each corner triangle before halving any product, then add the three areas."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on a unit square with P = C and Q = D, where the area should be 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-2": {
+    "practiceCard": "angle-chord-secant",
+    "insight": "Perpendicular diagonals depend only on the arcs: opposite arcs must add to half the circle.",
+    "check": "Fix one diagonal as a diameter to test the condition: 12, 3, 6, 9 has gaps 3, 3, 3, 3 and its diagonals are perpendicular.",
+    "diagnostic": {
+      "question": "Which step in counting the quadrilaterals with perpendicular diagonals needs practice?",
+      "choices": {
+        "concept": {
+          "label": "The angle between two chords",
+          "task": "Find the angle between the diagonals of the quadrilateral with vertices at 12, 1, 5 and 8 o'clock.",
+          "card": "angle-chord-secant"
+        },
+        "starting": {
+          "label": "Turning the angle into gaps",
+          "task": "Write the four gaps for one quadrilateral, and say which two add to 6 when the diagonals are perpendicular."
+        },
+        "carelessness": {
+          "label": "Dividing out the starting vertex",
+          "task": "List the quadrilaterals with gaps 1, 2, 5, 4 in order, and check that counting from each vertex counts each one four times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your count on a clock with 4 marks, where the one quadrilateral has perpendicular diagonals."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-3": {
+    "practiceCard": "two-variable-identities",
+    "insight": "The products around a square use only the two diagonal sums, so four unknowns are really two.",
+    "check": "The numbers 6, 4, 6, 4 have sum 20 and side products adding to 96. Changing a 4 to 5 gives 6(5) + 5(6) + 6(4) + 4(6) = 108.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest new sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the four products",
+          "task": "Factor ab + bc + cd + da by grouping, and say what each factor means on the square."
+        },
+        "starting": {
+          "label": "Finding the diagonal sums",
+          "task": "Find two numbers with sum 20 and product 96.",
+          "card": "two-variable-identities"
+        },
+        "concept": {
+          "label": "Choosing which number to increase",
+          "task": "For diagonal sums 12 and 8, compare adding 1 to the first sum with adding 1 to the second."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer on 4, 6, 4, 6 by trying the increase at each vertex."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-4": {
+    "practiceCard": "geometric-distribution",
+    "insight": "Only the two neighbors of the secret number matter, because a hint that rules out a neighbor rules out everything beyond it.",
+    "check": "The answer 4.2 lies between 3, the wait at the ends, and 4.5, the wait in the middle, and closer to 4.5.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of hints needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What one hint rules out",
+          "task": "Let a = 5. List the integers ruled out by the hints 5.4, 6.5 and 7.8."
+        },
+        "concept": {
+          "label": "Waiting for both events",
+          "task": "A fair die is rolled until both a 1 and a 2 have appeared. Find the expected number of rolls by splitting it at the first of them.",
+          "card": "geometric-distribution"
+        },
+        "carelessness": {
+          "label": "Treating the ends separately",
+          "task": "Say which neighbors exist for a = 1 and for a = 10, and find the expected wait for each."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method when a is chosen from 1 and 2 only, where the expected number of hints is 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-5": {
+    "practiceCard": "choose-modulus",
+    "insight": "A number that is always divisible by 5 can still be prime once, when it equals 5.",
+    "check": "The good integers begin 2, 4, 14, 24, and all after the first end in 4.",
+    "diagnostic": {
+      "question": "Which step in finding the possible last digits needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing the modulus",
+          "task": "Find n² + 1 modulo 5 for n = 0, 1, 2, 3, 4, and say when it is divisible by 5.",
+          "card": "choose-modulus"
+        },
+        "carelessness": {
+          "label": "The case where the prime is 5",
+          "task": "For which n > 1 is n² + 1 = 5? Check whether that n is good."
+        },
+        "starting": {
+          "label": "Combining with parity",
+          "task": "Find the even remainders modulo 10 for which neither n nor n + 2 is 2 or 3 modulo 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your remainders with the good integers 2, 4, 14 and 24."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-6": {
+    "practiceCard": "indicator-variables",
+    "insight": "Count the integers that are missed. An integer is missed only when it beats, or loses to, all four of its nearest neighbors.",
+    "check": "With 5 integers in the circle, only the least and the greatest are missed, and 5 · 3/5 = 3 agrees.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of recorded integers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting up one indicator for each position",
+          "task": "For one position, list the three triples that contain its entry.",
+          "card": "indicator-variables"
+        },
+        "recognition": {
+          "label": "When an entry is never a median",
+          "task": "Write a circle of six numbers in which one entry is never a median, and compare that entry with its four nearest neighbors."
+        },
+        "concept": {
+          "label": "The probability from symmetry",
+          "task": "Five different numbers are placed in a row at random. Find the probability that the middle one is the least or the greatest.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on the integers 1 to 5 in a circle, where exactly 2, 3 and 4 are recorded."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-7": {
+    "practiceCard": "euclidean-algorithm",
+    "insight": "Eliminate n: once d divides 2n + 1, multiplying by 4 turns n² into a square of 2n and leaves a constant.",
+    "check": "For n = 810, 810² + 2026 = 658126 = 1621 · 406 and 811² + 2026 = 659747 = 1621 · 407.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest gcd needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Subtracting the two numbers",
+          "task": "Find a linear expression in n that any common divisor of n² + 7 and (n + 1)² + 7 divides.",
+          "card": "euclidean-algorithm"
+        },
+        "concept": {
+          "label": "Eliminating n",
+          "task": "Use 4(n² + 7) and (2n + 1)(2n − 1) to find a constant that the gcd must divide."
+        },
+        "carelessness": {
+          "label": "Using the range of n",
+          "task": "Explain why the gcd can't be 8105 when n is at most 2026."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on n² + 7 and (n + 1)² + 7, whose gcd is at most 29."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-8": {
+    "practiceCard": "geometric-probability",
+    "insight": "Don't track the waiting times. The rule only depends on which interval between bells each person arrives in.",
+    "check": "The first interval alone gives 1/4, and it with the second gives 1/4 + 2 · 1/2 · 1/6 + 1/36 = 4/9, already close to 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability that they meet needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Translating the waiting rule",
+          "task": "Alice arrives at 12:10. Say which bells she hears, and during which intervals Bob can arrive and still meet her."
+        },
+        "concept": {
+          "label": "Squares and rectangles in the unit square",
+          "task": "Shade the region where they meet for the first three intervals, and find its area.",
+          "card": "geometric-probability"
+        },
+        "recognition": {
+          "label": "Finding the telescoping form",
+          "task": "Simplify 1/(n²(n + 1)) − 1/((n + 1)²(n + 2)).",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first four terms of your series and check that the sum is a little less than 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-9": {
+    "practiceCard": "two-variable-identities",
+    "insight": "Follow the quantity asked for. It doubles every time, so the pairs themselves aren't needed.",
+    "check": "The pairs are (3, −1), (2, 4), (6, −2), (4, 8), (12, −4), and 144 + 16 = 160.",
+    "diagnostic": {
+      "question": "Which step in finding the final value needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Following the sum of squares",
+          "task": "Expand (x + y)² + (x − y)² and compare it with x² + y².",
+          "card": "two-variable-identities"
+        },
+        "carelessness": {
+          "label": "Counting the doublings",
+          "task": "Write the value of x² + y² after each of the five replacements."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Carry out two replacements from (1, 2) and check that you reach (2, 4)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-duke-math-meet-individual-10": {
+    "practiceCard": "unfold-the-bounces",
+    "insight": "The coordinates bounce independently, and the finished path has a half-turn symmetry that halves the volume work.",
+    "check": "Every point satisfies x between 3 and 12, |y| ≤ 12 and |z| ≤ 12, so the volume is well below 9 · 24 · 24 = 5184.",
+    "diagnostic": {
+      "question": "Which step in finding the volume of the solid needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Tracing the beam",
+          "task": "Follow the coordinate z = 4t between −12 and 12, and list the times when it turns.",
+          "card": "unfold-the-bounces"
+        },
+        "recognition": {
+          "label": "Choosing the pieces",
+          "task": "Find the half-turn that takes the set of seven points to itself, and pair the points it swaps."
+        },
+        "concept": {
+          "label": "The volume of a tetrahedron from coordinates",
+          "task": "Find the volume of the tetrahedron with vertices (0,0,0), (1,2,0), (0,3,1) and (2,0,4).",
+          "card": "cross-product-area"
+        },
+        "carelessness": {
+          "label": "Checking a face",
+          "task": "Show that A, B and G lie on a plane that has the other four points on one side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the solid another way, for example from A, and compare the total with 1440."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-4": {
+    "practiceCard": "chord-length",
+    "insight": "The two pieces of the \"T\" can be treated one at a time. Sliding the circle along the line changes only the part of the ray inside it, so the center belongs on the ray's own line.",
+    "check": "At a distance of √20 the length is 10 + √20 + 2√80 = 10 + 10√5, about 32.36. At distances 4 and 5 it is a little less, about 32.33 and 32.32.",
+    "diagnostic": {
+      "question": "Which step in finding the best position of the center needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Putting the center on the ray's line",
+          "task": "Fix the distance from the center to the line of the \"T\". Explain which position along the line gives the ray its longest part inside the circle."
+        },
+        "concept": {
+          "label": "Writing the length",
+          "task": "For a center at distance 6 from the line, find the part of the line and the part of the ray that lie inside the circle.",
+          "card": "chord-length"
+        },
+        "recognition": {
+          "label": "Maximizing without calculus",
+          "task": "Put the distance equal to 10 sin A and write the varying part of the length as one sine or cosine.",
+          "card": "harmonic-addition"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer for a circle of radius 1, where the square of the distance is 1/5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-13": {
+    "practiceCard": "point-line-distance",
+    "insight": "A line fails to touch a second circle only if it stays far from every lattice point but the origin. Steep lines are the danger, because the grid stops at 22.",
+    "check": "The line y = 23x is at distance 1/√530 from (1, 22) and from (0, 1), and no grid point other than the origin is closer.",
+    "diagnostic": {
+      "question": "Which step in finding the largest c needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Turning circles into distances",
+          "task": "Write the distance from the point (a, b) to the line y = mx, and compare it with the radius.",
+          "card": "point-line-distance"
+        },
+        "recognition": {
+          "label": "Finding the worst line",
+          "task": "For the smaller grid with coordinates from −2 to 2, test the slopes 1/2, 1/3 and 1/4 and find which stays farthest from every other lattice point."
+        },
+        "concept": {
+          "label": "Proving that every line works",
+          "task": "Take the fractional parts of m, 2m, ..., 22m. Explain why two of them, or one of them and 0 or 1, are within 1/23 of each other.",
+          "card": "pigeonhole-argument"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer on the grid with coordinates from −2 to 2, where the largest c is √10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-math-prize-for-girls-20": {
+    "practiceCard": "eigenvalues-characteristic",
+    "insight": "Over a long game only the growth per turn matters. A repeated block of moves multiplies the pair of resources by a fixed matrix, and its larger eigenvalue is the growth of the whole block.",
+    "check": "The best amounts after 28 and 32 turns have the ratio 3.53802, which agrees with (15 + √177)/8.",
+    "diagnostic": {
+      "question": "Which step in finding the growth rate needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Playing a few turns",
+          "task": "Write the amounts after each turn for the moves B, B, A, A, remembering the A resources that arrive one turn late."
+        },
+        "concept": {
+          "label": "The growth of a repeated block",
+          "task": "A block of moves sends (x, y) to (x + 2y, x + y). Find the factor by which the amounts grow per block in the long run.",
+          "card": "eigenvalues-characteristic"
+        },
+        "recognition": {
+          "label": "Finding the best block",
+          "task": "Compare the growth per turn of the blocks \"B, A\" and \"B, B, A, A\"."
+        },
+        "carelessness": {
+          "label": "From the growth rate to m + z",
+          "task": "Explain why no power of the fourth root of (15 + √177)/8 below the fourth has the form x + y√z."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your growth rate is about 1.3715 per turn."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
