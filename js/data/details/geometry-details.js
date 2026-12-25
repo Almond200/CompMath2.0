@@ -1003,10 +1003,13 @@ An AIME tool, rarely alone. Its most frequent partner is power of a point, when 
 ## Key forms
 - $\frac{AF}{FB} \cdot \frac{BD}{DC} \cdot \frac{CE}{EA} = 1$ — for cevians $AD$, $BE$, $CF$ through a common point, ratios taken in order around the triangle
 - conversely, if the product is $1$ for points $D$, $E$, $F$ on the three sides, the cevians are concurrent
+- the product is also $1$ for a common point $P$ outside the triangle — then exactly one of $D$, $E$, $F$ is on a side and two are on extensions
 - with directed segments the product is $+1$, which also covers cevians that are parallel
 
 ## Conditions
-$D$, $E$, $F$ lie on the sides $BC$, $CA$, $AB$, different from the vertices. All three ratios are taken in the same direction around the triangle, $A \to F \to B \to D \to C \to E \to A$.
+$D$, $E$, $F$ lie on the lines $BC$, $CA$, $AB$, different from the vertices. All three are on the sides when the common point $P$ is inside the triangle, and exactly one is when $P$ is outside. All three ratios are taken in the same direction around the triangle, $A \to F \to B \to D \to C \to E \to A$.
+
+$P$ is not on a side line. If a cevian is parallel to the opposite side, it has no point there, and its ratio is taken as $1$.
 
 ## Why it works
 Each ratio along a side is a ratio of two triangles with a common apex, and for a point $P$ on the cevian the triangles can be taken from $P$ instead.
@@ -1019,7 +1022,17 @@ In the same way $\frac{CE}{EA} = \frac{[BCP]}{[BAP]}$ and $\frac{AF}{FB} = \frac
 
 For the converse, suppose the product is $1$ and let $BE$ and $CF$ meet at $P$. The line $AP$ meets $BC$ at a point $D'$ whose product is also $1$, so $\frac{BD'}{D'C} = \frac{BD}{DC}$ and $D' = D$.
 
+When $P$ is outside the triangle, compare the triangles $ABP$ and $ACP$ directly. They share the base $AP$, and their heights from $B$ and $C$ to that line are in the ratio $BD : DC$, whether $D$ is between $B$ and $C$ or not. So again $$\frac{BD}{DC} = \frac{[ABP]}{[ACP]},$$ and the three areas cancel in the same way.
+
+{{figure:outside}}
+
+Only one of the lines $AP$, $BP$, $CP$ enters the triangle. A line through $A$ does so exactly when it runs through angle $A$ or the angle opposite it at $A$, and a point outside the triangle and off its side lines lies in just one such region. So one of $D$, $E$, $F$ is on a side, and the other two are on extensions.
+
+With [[directed-lengths|directed lengths]], a point on an extension makes its ratio negative. Two negative ratios give the product $+1$, the same as none, and the converse then holds for points on the extensions too, unless the three lines are parallel.
+
 ## Useful observations
+- With plain lengths, a product of $1$ does not settle whether three lines meet or three points are on a line, because [[menelaus-theorem|Menelaus' Theorem]] has the same product. Count the points on extensions of the sides. None or two means that $AD$, $BE$, and $CF$ meet or are parallel, and one or three means that $D$, $E$, and $F$ are on a line.
+- The altitudes of an obtuse triangle meet at a point outside it: two of the feet are on extensions of the sides.
 - Medians, angle bisectors, and altitudes pass the test at once, which proves each set concurrent: for the bisectors the [[angle-bisector-theorem|Angle Bisector Theorem]] makes the product $\frac ba \cdot \frac cb \cdot \frac ac = 1$.
 - Taking the ratios in different directions around the triangle inverts the product, so the direction is the thing to check first.
 - When the cevians are given by angles rather than points, use the trigonometric form; for lengths along the cevians themselves, [[mass-points|mass points]] read off every ratio at once.
@@ -1049,7 +1062,7 @@ For the converse, suppose $D$, $E$, $F$ give the product $-1$, and let line $EF$
 
 ## Useful observations
 - Menelaus' Theorem is the collinearity counterpart of Ceva's: three points on a line instead of three cevians through a point.
-- It reaches ratios that Ceva cannot, because the points may lie outside the segments.
+- Both theorems allow points on extensions of the sides, and the number of such points tells them apart: one or three for Menelaus, none or two for [[cevas-theorem|Ceva's Theorem]].
 - The skill is choosing the triangle: pick the one whose three side lines the known line crosses, and a chain of intersection points often needs two applications.
 - [[mass-points|Mass points]] with a negative mass are Menelaus in disguise.
 - The unsigned converse needs the count of points outside the sides; the directed form needs nothing. The three midpoints show why: their unsigned product is $1$, yet they are not collinear.

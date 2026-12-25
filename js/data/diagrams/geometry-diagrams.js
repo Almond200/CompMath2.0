@@ -7526,6 +7526,23 @@ DIAGRAMS["trig-ceva"] = [(() => {
   };
 
   BODY["cevas-theorem"] = {
+    // P = (-A + 3B + 2C)/4, across BC from A: BD/DC = 2/3 on the side, CE/EA = 1/2 and AF/FB = 3 on extensions.
+    outside: (() => {
+      const A = [222, 30], B = [146, 158], C = [288, 158];
+      const P = mul(add(add(mul(A, -1), mul(B, 3)), mul(C, 2)), 1 / 4);
+      const D = lineInt(A, P, B, C), E = lineInt(B, P, C, A), F = lineInt(C, P, A, B);
+      const ok = Math.abs(dist(B, D) / dist(D, C) - 2 / 3) < 1e-9 && Math.abs(dist(C, E) / dist(E, A) - 1 / 2) < 1e-9 && Math.abs(dist(A, F) / dist(F, B) - 3) < 1e-9;
+      return wrap(430, 330, [
+        seg(B, F, FNT, 1.6, "5 4"), seg(C, E, FNT, 1.6, "5 4"),
+        seg(A, P, ACC, 1.8), seg(B, E, ACC, 1.8), seg(C, F, ACC, 1.8),
+        poly([A, B, C], DIM, 2),
+        dot(P, GLD, 4.5), dot(D, DIM, 3.5), dot(E, DIM, 3.5), dot(F, DIM, 3.5),
+        txt(add(A, [0, -9]), "A", DIM, 13), txt(add(B, [-10, 0]), "B", DIM, 13, "end"), txt(add(C, [11, 0]), "C", DIM, 13, "start"),
+        txt(add(D, [9, -7]), "D", DIM, 13, "start"), txt(add(E, [10, 6]), "E", DIM, 13, "start"), txt(add(F, [-10, 6]), "F", DIM, 13, "end"),
+        txt(add(P, [0, 22]), "P", GLD, 13),
+        cap(430, 330, "P is outside the triangle. D is on side BC, and E and F are on the extensions of AC and AB. Here BD/DC = 2/3, CE/EA = 1/2, and AF/FB = 3, so the product is still 1." + (ok ? "" : " MISMATCH"))
+      ]);
+    })(),
     // P = (2A + 3B + 4C)/9 on cevian AD, D = (3B + 4C)/7: BD/DC = 4/3 = [ABP]/[ACP].
     areas: (() => {
       const P = mul(add(add(mul(A, 2), mul(B, 3)), mul(C, 4)), 1 / 9), D = lineInt(A, P, B, C);
