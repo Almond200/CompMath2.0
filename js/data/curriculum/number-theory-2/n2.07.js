@@ -467,7 +467,7 @@ So $|w|\le2$. For $w=0$, $(u-4)^2=16$ and $u=0$ or $8$; for $w=\pm1$, $(u-4)^2=1
     "r-ahsme62": {
       kind: "practice", slug: "1962-ahsme-38",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the populations be $a^2$, $a^2+100=b^2+1$, $a^2+200=c^2$. Then $(b-a)(b+a)=99$, so $(a,b)=(49,50)$, $(15,18)$ or $(1,10)$. Only $a=49$ makes $a^2+200=2601=51^2$ a square. The original population $2401=7^4$ is a multiple of $7$, choice (B).`
+      solution: String.raw`Let the populations be $a^2$, $a^2+100=b^2+1$, $a^2+200=c^2$. Then $(b-a)(b+a)=99$, so $(a,b)=(49,50)$, $(15,18)$ or $(1,10)$. Only $a=49$ makes $a^2+200=2{,}601=51^2$ a square. The original population $2{,}401=7^4$ is a multiple of $7$, choice (B).`
     },
     "r-mbmt15": {
       kind: "practice", slug: "2015-mbmt-upper-number-theory-8",
@@ -500,9 +500,9 @@ The right side is an integer. Since $\sqrt2$, $\sqrt3$ and $\sqrt6$ are irration
     },
     "r-lat": {
       kind: "practice",
-      problem: String.raw`How many lattice points lie on the circle $x^2+y^2=1105$?`,
+      problem: String.raw`How many lattice points lie on the circle $x^2+y^2=1{,}105$?`,
       answer: "32", prompt: "Enter the number.",
-      solution: String.raw`$1105=5\cdot13\cdot17$, so {{ref:thm-r2}} gives $4\cdot2\cdot2\cdot2=32$.`
+      solution: String.raw`$1{,}105=5\cdot13\cdot17$, so {{ref:thm-r2}} gives $4\cdot2\cdot2\cdot2=32$.`
     },
     "ch-aime94": {
       kind: "practice", slug: "1994-aime-7",
@@ -533,13 +533,13 @@ The middle factor is a nonzero integer, and since $a+b>\sqrt{a^2+b^2}$ it must b
       kind: "practice", slug: "2026-lehigh-math-contest-23",
       answer: "5184", prompt: "Enter the number.",
       hints: [String.raw`How is the number of ways related to the number of divisors? Which divisor counts give exactly $13$?`],
-      solution: String.raw`By {{ref:thm-diff}}, an odd $n$ has $\left\lceil\frac{\tau(n)}2\right\rceil$ representations (one per factor pair $d\le e$), $n=4m$ has $\left\lceil\frac{\tau(m)}2\right\rceil$, and $n\equiv2\pmod4$ has none. Exactly $13$ means $\tau=25$ or $26$. The smallest odd number with $25$ or $26$ divisors is $3^4\cdot5^4=50625$. The smallest $m$ with $25$ divisors is $2^4\cdot3^4=1296$, and with $26$ it is $2^{12}\cdot3$; so the best multiple of $4$ is $4\cdot1296=5184$, which is the answer.`
+      solution: String.raw`By {{ref:thm-diff}}, an odd $n$ has $\left\lceil\frac{\tau(n)}2\right\rceil$ representations (one per factor pair $d\le e$), $n=4m$ has $\left\lceil\frac{\tau(m)}2\right\rceil$, and $n\equiv2\pmod4$ has none. Exactly $13$ means $\tau=25$ or $26$. The smallest odd number with $25$ or $26$ divisors is $3^4\cdot5^4=50{,}625$. The smallest $m$ with $25$ divisors is $2^4\cdot3^4=1{,}296$, and with $26$ it is $2^{12}\cdot3$; so the best multiple of $4$ is $4\cdot1{,}296=5{,}184$, which is the answer.`
     },
     "ch-bmt19": {
       kind: "practice", slug: "2019-bmt-algebra-10",
       answer: "1401", prompt: "Enter the number.",
       hints: [String.raw`Can the left side be written as a sum of squares? Which pairs of variables belong together?`],
-      solution: String.raw`The left side is $(x+y)^2+(x+z)^2+2(y-z)^2$. With $u=x+y$ and $v=x+z$, $y-z=u-v$, so the condition is $u^2+v^2+2(u-v)^2<5$, that is, $3u^2-4uv+3v^2<5$. This positive form allows only $(u,v)=(0,0)$, $(\pm1,0)$, $(0,\pm1)$, $(1,1)$, $(-1,-1)$ (each other small pair gives at least $7$). For each, $y=u-x$ and $z=v-x$, and $x$ ranges over the values with $|x|,|u-x|,|v-x|\le100$: $201$ values for $(0,0)$ and $200$ for each of the other six. The total is $201+6\cdot200=1401$.`
+      solution: String.raw`The left side is $(x+y)^2+(x+z)^2+2(y-z)^2$. With $u=x+y$ and $v=x+z$, $y-z=u-v$, so the condition is $u^2+v^2+2(u-v)^2<5$, that is, $3u^2-4uv+3v^2<5$. This positive form allows only $(u,v)=(0,0)$, $(\pm1,0)$, $(0,\pm1)$, $(1,1)$, $(-1,-1)$ (each other small pair gives at least $7$). For each, $y=u-x$ and $z=v-x$, and $x$ ranges over the values with $|x|,|u-x|,|v-x|\le100$: $201$ values for $(0,0)$ and $200$ for each of the other six. The total is $201+6\cdot200=1{,}401$.`
     },
     "ch-cmimc16": {
       kind: "practice", slug: "2016-cmimc-number-theory-5",

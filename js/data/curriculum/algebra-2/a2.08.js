@@ -298,7 +298,7 @@ __The whole function, if needed.__ With $u=3x-1$, $x=\tfrac{u+1}3$ and $f(u)=\tf
     "p-amc00": {
       kind: "practice", slug: "2000-amc-10-24",
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Since $3z=\tfrac{9z}3$, $f(3z)=(9z)^2+9z+1$. Setting this equal to $7$: $81z^2+9z-6=0$, whose roots are real (discriminant $81+1944>0$) and sum to $-\tfrac9{81}=-\tfrac19$, choice (B).`
+      solution: String.raw`Since $3z=\tfrac{9z}3$, $f(3z)=(9z)^2+9z+1$. Setting this equal to $7$: $81z^2+9z-6=0$, whose roots are real (discriminant $81+1{,}944>0$) and sum to $-\tfrac9{81}=-\tfrac19$, choice (B).`
     },
     "p-hmmt12": {
       kind: "practice", slug: "2012-hmmt-november-general-2",
@@ -452,7 +452,7 @@ Then $x=\sqrt{2022+x}$ means $x\ge0$ and $x^2-x-2022=0$, so $x=\dfrac{1+\sqrt{80
     "p-smt13": {
       kind: "practice", slug: "2013-smt-algebra-7",
       answer: "546/5", prompt: "Enter $x$.",
-      solution: String.raw`For a fixed $x$, let $h(t)=\sqrt[3]{20x+t}$, which is increasing in $t$. The equation says $h(h(13))=13$, and as in {{ref:p-smt22}} this forces $h(13)=13$: $20x+13=13^3=2197$, so $x=\tfrac{546}5$. (No squaring was needed, so no extraneous root can appear: cube roots are defined for every real number.)`
+      solution: String.raw`For a fixed $x$, let $h(t)=\sqrt[3]{20x+t}$, which is increasing in $t$. The equation says $h(h(13))=13$, and as in {{ref:p-smt22}} this forces $h(13)=13$: $20x+13=13^3=2{,}197$, so $x=\tfrac{546}5$. (No squaring was needed, so no extraneous root can appear: cube roots are defined for every real number.)`
     },
     "p-columbus02": {
       kind: "practice", slug: "2002-columbus-state-tournament-27",

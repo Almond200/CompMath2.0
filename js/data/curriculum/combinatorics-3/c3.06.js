@@ -334,7 +334,7 @@ $$\sum R^2=1024+3\cdot4608+18432=\boxed{33280}.$$`
       title: "Runs in three letters",
       answer: "3159",
       problem: String.raw`Find the total number of runs in all $3^6$ words of length $6$ in the letters $a$, $b$, $c$.`,
-      solution: String.raw`Mark the changes: the first letter has $3$ choices and each later letter repeats ($1$) or changes ($2y$), so $F(y)=3(1+2y)^5$. The total of the changes is $F'(1)=3\cdot5\cdot2\cdot3^4=2430$, and each word has one more run than changes: $729+2430=\boxed{3159}$.`
+      solution: String.raw`Mark the changes: the first letter has $3$ choices and each later letter repeats ($1$) or changes ($2y$), so $F(y)=3(1+2y)^5$. The total of the changes is $F'(1)=3\cdot5\cdot2\cdot3^4=2{,}430$, and each word has one more run than changes: $729+2{,}430=\boxed{3{,}159}$.`
     },
     "p-comp": {
       kind: "practice",
@@ -368,7 +368,7 @@ __Partial fractions.__
 $$\begin{aligned}&\frac1{(1-x)(1-x^2)(1-x^3)}\\&\quad=\frac1{6(1-x)^3}+\frac1{4(1-x)^2}+\frac{17}{72(1-x)}\\&\qquad+\frac1{8(1+x)}+\frac{2-x-x^2}{9(1-x^3)}.\end{aligned}$$
 By {{ref:pole}}, the first three terms give $\frac16\binom{n+2}2+\frac14(n+1)+\frac{17}{72}=\frac{(n+3)^2}{12}-\frac7{72}$, the fourth gives $\frac{(-1)^n}8$, and the last gives $\frac29$, $-\frac19$ or $-\frac19$ as $n\equiv0,1,2\pmod3$.
 
-__The rounding.__ The terms other than $\frac{(n+3)^2}{12}$, namely $-\frac7{72}$, $\frac{(-1)^n}8$ and the periodic term, add up to a number between $\frac{-7-9-8}{72}=-\frac13$ and $\frac{-7+9+16}{72}=\frac14$, so $p(n)$ is the integer nearest to $\frac{(n+3)^2}{12}$. For $n=30$: $\frac{1089}{12}=90.75$, so $p(30)=\boxed{91}$. The same function gives the recurrence $p(n)=p(n-1)+p(n-2)-p(n-4)-p(n-5)+p(n-6)$ by {{ref:inverse}}, a check that needs no fractions.`
+__The rounding.__ The terms other than $\frac{(n+3)^2}{12}$, namely $-\frac7{72}$, $\frac{(-1)^n}8$ and the periodic term, add up to a number between $\frac{-7-9-8}{72}=-\frac13$ and $\frac{-7+9+16}{72}=\frac14$, so $p(n)$ is the integer nearest to $\frac{(n+3)^2}{12}$. For $n=30$: $\frac{1{,}089}{12}=90.75$, so $p(30)=\boxed{91}$. The same function gives the recurrence $p(n)=p(n-1)+p(n-2)-p(n-4)-p(n-5)+p(n-6)$ by {{ref:inverse}}, a check that needs no fractions.`
     },
     "c-inv": {
       kind: "checkpoint",
@@ -494,7 +494,7 @@ All terms are positive, so the rearrangement is justified. The sum is $\boxed{\f
 
 __The values.__ $F(1)=2^{10}$. For $j=1,\dots,4$, $\omega^j$ is again a primitive fifth root of unity, so as $k$ runs over $1,\dots,10$ the powers $\omega^{jk}$ run twice over all fifth roots of unity. Since $x^5-1=\prod_r(x-\omega^r)$, putting $x=-1$ gives $\prod_r(1+\omega^r)=2$. So $F(\omega^j)=2^2=4$.
 
-So $S_0=\frac{1024+4\cdot4}5=\boxed{208}$.`
+So $S_0=\frac{1{,}024+4\cdot4}5=\boxed{208}$.`
     },
     "c-div": {
       kind: "checkpoint",
@@ -508,14 +508,14 @@ So $S_0=\frac{1024+4\cdot4}5=\boxed{208}$.`
       answer: "39",
       solution: String.raw`__The reduction.__ $S_r$ is the class sum of $(1+x)^{10000}$ for $m=502$, so by {{ref:cyclic}} it is the coefficient of $x^r$ in the remainder of $(1+x)^{10000}$ modulo $x^{502}-1$, and only its remainder modulo $503$ matters. By {{ref:frob}}, $(1+x)^{503}\equiv1+x^{503}$ modulo $503$, and $x^{503}=x\cdot x^{502}\equiv x$, so
 $$(1+x)^{503}\equiv1+x.$$
-Each block of $503$ factors can be replaced by one factor: the exponent drops by $502$. Since $10000=19\cdot502+462$, we get $(1+x)^{10000}\equiv(1+x)^{462}$.
+Each block of $503$ factors can be replaced by one factor: the exponent drops by $502$. Since $10{,}000=19\cdot502+462$, we get $(1+x)^{10000}\equiv(1+x)^{462}$.
 
 __Read the coefficients.__ This has degree $462<502$, so it is its own remainder: $S_r\equiv\binom{462}r$ for $r\le462$ and $S_r\equiv0$ for $463\le r\le501$. Each $\binom{462}r$ is a product of numbers below $503$ divided by others, so it is not divisible by $503$. The multiples of $503$ are the $\boxed{39}$ values $S_{463},\dots,S_{501}$. Every step multiplied; nothing was canceled.`
     },
     "c-cancel": {
       kind: "checkpoint",
       answer: "2",
-      q: String.raw`With the notation of {{ref:e-aime26}} but the exponent $502$ in place of $10000$, what is $S_0$? (A tempting shortcut writes $(1+x)^{502}=\frac{(1+x)^{503}}{1+x}\equiv\frac{1+x}{1+x}=1$, which would give $S_0\equiv1$.)`,
+      q: String.raw`With the notation of {{ref:e-aime26}} but the exponent $502$ in place of $10{,}000$, what is $S_0$? (A tempting shortcut writes $(1+x)^{502}=\frac{(1+x)^{503}}{1+x}\equiv\frac{1+x}{1+x}=1$, which would give $S_0\equiv1$.)`,
       solution: String.raw`$S_0=\binom{502}0+\binom{502}{502}=\boxed2$: the exponents $0$ and $502$ are the only ones in the class of $0$. The shortcut cancels $1+x$, which is not allowed modulo $x^{502}-1$: since $502$ is even, $1+x$ times $1-x+x^2-\cdots-x^{501}$ is $1-x^{502}\equiv0$, so $1+x$ is a factor of zero.`
     },
     "c-frob": {
@@ -536,7 +536,7 @@ $$H=n(n-1)u^{n-2}v^2+nu^n.$$
 __The filter.__ At $t=1$: $u=2$, $v=0$, $H=n2^n$. At $t=\omega$ or $\omega^2$: $u=-1$ and $v^2=-3$, and since $n$ is odd, $H=3n(n-1)-n$. By {{ref:filter}},
 $$S_0=\frac{n2^n+2\bigl(3n(n-1)-n\bigr)}3=\frac{n\bigl(2^n+6n-8\bigr)}3.$$
 
-__The answer.__ The sum of the squared windiness values is $\frac{S_0}9=\frac{2025}{27}\bigl(2^{2025}+12142\bigr)=75\bigl(2^{2025}+12142\bigr)$. Modulo $125$, $2^{100}\equiv1$, so $2^{2025}\equiv2^{25}\equiv57$; modulo $8$ it is $0$; so $2^{2025}\equiv432\pmod{1000}$. Then $75\cdot(432+12142)=75\cdot12574=943050$, and the remainder is $\boxed{50}$.`
+__The answer.__ The sum of the squared windiness values is $\frac{S_0}9=\frac{2025}{27}\bigl(2^{2025}+12{,}142\bigr)=75\bigl(2^{2025}+12{,}142\bigr)$. Modulo $125$, $2^{100}\equiv1$, so $2^{2025}\equiv2^{25}\equiv57$; modulo $8$ it is $0$; so $2^{2025}\equiv432\pmod{1000}$. Then $75\cdot(432+12{,}142)=75\cdot12{,}574=943{,}050$, and the remainder is $\boxed{50}$.`
     },
     "p-ahsme89": {
       kind: "practice",
@@ -551,7 +551,7 @@ __The answer.__ The sum of the squared windiness values is $\frac{S_0}9=\frac{20
       answer: "67",
       solution: String.raw`__The filter.__ With $p=\frac{6+2\sqrt3}{12}$ and $q=1-p$, the probability that the number of heads is a multiple of $4$ is $\frac14\sum_{j=0}^3(q+pi^j)^{100}$ by {{ref:filter}}. The term $j=0$ is $1$; $j=2$ gives $(q-p)^{100}=\bigl(\frac{\sqrt3}3\bigr)^{100}=3^{-50}$.
 
-__The complex terms.__ $|q+pi|^2=p^2+q^2=\frac23$, and $\tan\theta=\frac pq=\frac{3+\sqrt3}{3-\sqrt3}=2+\sqrt3$, so $\theta=75^\circ$. Then $(q+pi)^{100}$ has modulus $(2/3)^{50}$ and angle $7500^\circ\equiv300^\circ$, and with its conjugate it contributes $2\cdot(2/3)^{50}\cos300^\circ=(2/3)^{50}$.
+__The complex terms.__ $|q+pi|^2=p^2+q^2=\frac23$, and $\tan\theta=\frac pq=\frac{3+\sqrt3}{3-\sqrt3}=2+\sqrt3$, so $\theta=75^\circ$. Then $(q+pi)^{100}$ has modulus $(2/3)^{50}$ and angle $7{,}500^\circ\equiv300^\circ$, and with its conjugate it contributes $2\cdot(2/3)^{50}\cos300^\circ=(2/3)^{50}$.
 
 __The form.__ The probability is $\frac14+\frac{2^{50}+1}{4\cdot3^{50}}$. To minimize $a+b+c+d+e$, write $2^{50}=4^{25}$ ($a+b=29$ is the smallest choice) and $4\cdot3^{50}=4\cdot9^{25}$ ($c+d+e=38$). The total is $\boxed{67}$.`
     },
@@ -560,8 +560,8 @@ __The form.__ The probability is $\frac14+\frac{2^{50}+1}{4\cdot3^{50}}$. To min
       slug: "2023-pumac-division-a-algebra-5",
       answer: "91",
       solution: String.raw`With $\omega=e^{2\pi i/11}$, $3+2\cos\frac{2\pi k}{11}=3+\omega^k+\omega^{-k}$, so the sum is $\sum_{k=0}^{10}G(\omega^k)$ with $G(t)=(3+t+t^{-1})^{10}$. By {{ref:filter}} this is $11$ times the sum of the coefficients of $G$ at exponents divisible by $11$, and the exponents of $G$ lie between $-10$ and $10$, so only $t^0$ counts. Choosing $j$ factors $t$, $j$ factors $t^{-1}$ and $3$ from the rest,
-$$\begin{aligned}[t^0]G&=\sum_{j=0}^5\frac{10!}{j!\,j!\,(10-2j)!}3^{10-2j}\\&=59049+590490+918540\\&\quad+340200+28350+252\\&=1936881.\end{aligned}$$
-The sum is the integer $11\cdot1936881=21305691$, so the floor is itself and the remainder modulo $100$ is $\boxed{91}$.`
+$$\begin{aligned}[t^0]G&=\sum_{j=0}^5\frac{10!}{j!\,j!\,(10-2j)!}3^{10-2j}\\&=59{,}049+590{,}490+918{,}540\\&\quad+340{,}200+28{,}350+252\\&=1{,}936{,}881.\end{aligned}$$
+The sum is the integer $11\cdot1{,}936{,}881=21{,}305{,}691$, so the floor is itself and the remainder modulo $100$ is $\boxed{91}$.`
     },
     "p-umd21": {
       kind: "practice",
@@ -602,7 +602,7 @@ The first two factors give $9$ distinct exponents $\{0,4,8,32,36,40,64,68,72\}$.
       kind: "checkpoint",
       answer: "429",
       q: String.raw`What is $c_7$, the number of Dyck paths of semilength $7$?`,
-      solution: String.raw`$c_7=\frac18\binom{14}7=\frac{3432}8=\boxed{429}$. The recursion agrees: $c_7=\sum_{i=0}^6c_ic_{6-i}=2(c_0c_6+c_1c_5+c_2c_4)+c_3^2=2(132+42+28)+25=429$.`
+      solution: String.raw`$c_7=\frac18\binom{14}7=\frac{3{,}432}8=\boxed{429}$. The recursion agrees: $c_7=\sum_{i=0}^6c_ic_{6-i}=2(c_0c_6+c_1c_5+c_2c_4)+c_3^2=2(132+42+28)+25=429$.`
     },
     "p-total": {
       kind: "practice",
@@ -623,14 +623,14 @@ The first two factors give $9$ distinct exponents $\{0,4,8,32,36,40,64,68,72\}$.
       title: "Subset sums modulo seven",
       answer: "2344",
       problem: String.raw`How many subsets of $\{1,2,\dots,14\}$ (including the empty set) have a sum divisible by $7$?`,
-      solution: String.raw`As in {{ref:e-sub5}}: $\prod_{r=0}^6(1+\omega^r)=2$ for a primitive seventh root of unity $\omega$, and $k=1,\dots,14$ runs twice over the residues, so each of the six nontrivial values of $\prod(1+x^k)$ is $4$. The count is $\frac{2^{14}+6\cdot4}7=\frac{16408}7=\boxed{2344}$.`
+      solution: String.raw`As in {{ref:e-sub5}}: $\prod_{r=0}^6(1+\omega^r)=2$ for a primitive seventh root of unity $\omega$, and $k=1,\dots,14$ runs twice over the residues, so each of the six nontrivial values of $\prod(1+x^k)$ is $4$. The count is $\frac{2^{14}+6\cdot4}7=\frac{16{,}408}7=\boxed{2{,}344}$.`
     },
     "r-filter3": {
       kind: "practice",
       title: "Every third coefficient",
       answer: "1365",
       problem: String.raw`Compute $\displaystyle\sum_{k\equiv1\pmod3}\binom{12}k$.`,
-      solution: String.raw`By {{ref:filter}} with $\omega=e^{2\pi i/3}$, the sum is $\frac13\bigl(2^{12}+\omega^{-1}(1+\omega)^{12}+\omega^{-2}(1+\omega^2)^{12}\bigr)$. Since $1+\omega=-\omega^2$ and $1+\omega^2=-\omega$, both twelfth powers are $1$, and $\omega^{-1}+\omega^{-2}=-1$. So the sum is $\frac{4096-1}3=\boxed{1365}$.`
+      solution: String.raw`By {{ref:filter}} with $\omega=e^{2\pi i/3}$, the sum is $\frac13\bigl(2^{12}+\omega^{-1}(1+\omega)^{12}+\omega^{-2}(1+\omega^2)^{12}\bigr)$. Since $1+\omega=-\omega^2$ and $1+\omega^2=-\omega$, both twelfth powers are $1$, and $\omega^{-1}+\omega^{-2}=-1$. So the sum is $\frac{4{,}096-1}3=\boxed{1{,}365}$.`
     },
     "r-lucas3": {
       kind: "practice",
@@ -673,9 +673,9 @@ __Modulo 2017.__ By {{ref:frob}}, $(x^2-3x+1)^{2017}\equiv x^{4034}-3x^{2017}+1$
       problem: String.raw`How many $7$-element subsets of $\{1,2,\dots,14\}$ have a sum divisible by $7$?`,
       solution: String.raw`__Two markers.__ $F(x,y)=\prod_{k=1}^{14}(1+yx^k)$; the answer is $[y^7]$ of the class sum $S_0$ in $x$ for $m=7$, which by {{ref:filter}} is $\frac17\sum_{j=0}^6[y^7]F(\omega^j,y)$.
 
-__The values.__ At $x=1$, $[y^7](1+y)^{14}=\binom{14}7=3432$. For $j\ne0$, the residues $jk$ run twice over all classes, and $\prod_{r=0}^6(1+y\omega^r)=1+y^7$ (put $x=-1/y$ in $x^7-1=\prod(x-\omega^r)$ and multiply by $-y^7$). So $F(\omega^j,y)=(1+y^7)^2$, with $[y^7]=2$.
+__The values.__ At $x=1$, $[y^7](1+y)^{14}=\binom{14}7=3{,}432$. For $j\ne0$, the residues $jk$ run twice over all classes, and $\prod_{r=0}^6(1+y\omega^r)=1+y^7$ (put $x=-1/y$ in $x^7-1=\prod(x-\omega^r)$ and multiply by $-y^7$). So $F(\omega^j,y)=(1+y^7)^2$, with $[y^7]=2$.
 
-So the number is $\frac{3432+6\cdot2}7=\frac{3444}7=\boxed{492}$. The same computation for any odd prime $p$ gives $\frac1p\bigl(\binom{2p}p+2(p-1)\bigr)$.`
+So the number is $\frac{3{,}432+6\cdot2}7=\frac{3{,}444}7=\boxed{492}$. The same computation for any odd prime $p$ gives $\frac1p\bigl(\binom{2p}p+2(p-1)\bigr)$.`
     },
     "h-hmmt14": {
       kind: "practice",

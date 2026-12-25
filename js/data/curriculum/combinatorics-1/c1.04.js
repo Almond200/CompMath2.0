@@ -537,7 +537,7 @@ The coefficient is $240$. The number $2$ belongs to the base and is raised to th
       title: "Something is missing",
       solution: String.raw`The factors $1,6,15,20,15,6$ are row $6$ of the triangle without the last $1$. By {{ref:thm-bin}},
 $$\begin{aligned}(9+1)^6=\ &9^6+6\cdot9^5+15\cdot9^4+20\cdot9^3\\&+15\cdot9^2+6\cdot9+1.\end{aligned}$$
-So the given sum is $10^6-1=999999$.`
+So the given sum is $10^6-1=999{,}999$.`
     },
     "ex-07": {
       kind: "example", slug: "2007-lehigh-math-contest-36",
@@ -592,7 +592,7 @@ All further terms are multiples of $10^{10}$, so they do not touch the ninth dig
     },
     "b-19": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-3", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$y^4=(\sqrt y)^8$, so $-\sqrt y$ is taken $8$ times and $2x^2$ is taken $6$ times. The coefficient is $\binom{14}8\cdot2^6=3003\cdot64=192192$, choice (A).`
+      solution: String.raw`$y^4=(\sqrt y)^8$, so $-\sqrt y$ is taken $8$ times and $2x^2$ is taken $6$ times. The coefficient is $\binom{14}8\cdot2^6=3{,}003\cdot64=192{,}192$, choice (A).`
     },
     "b-64": {
       kind: "practice", slug: "1964-ahsme-20", answer: "B", prompt: "Enter the letter of your choice.",
@@ -629,7 +629,7 @@ All further terms are multiples of $10^{10}$, so they do not touch the ninth dig
     },
     "b-11a": {
       kind: "practice", slug: "2011-arml-local-individual-6", answer: "2160", prompt: "Enter a number.",
-      solution: String.raw`Let $\frac2x$ be taken $k$ times. The power is $2(6-k)-k=12-3k$, so $k=4$. The term is $\binom64\cdot3^2\cdot2^4=15\cdot9\cdot16=2160$.`
+      solution: String.raw`Let $\frac2x$ be taken $k$ times. The power is $2(6-k)-k=12-3k$, so $k=4$. The term is $\binom64\cdot3^2\cdot2^4=15\cdot9\cdot16=2{,}160$.`
     },
     "b-65": {
       kind: "practice", slug: "1965-ahsme-14", answer: "A", prompt: "Enter the letter of your choice.",
@@ -712,7 +712,7 @@ Now we count them person by person. Each of the $2009$ people stays at home, com
     "c-size": {
       kind: "practice", answer: "1024", prompt: "Enter a number.",
       problem: String.raw`What is the sum of the sizes of all subsets of a set with $8$ elements?`,
-      solution: String.raw`By {{ref:thm-chair}}, it is $8\cdot2^7=1024$. Or each of the $8$ elements lies in $2^7$ subsets, so it is counted $128$ times.`
+      solution: String.raw`By {{ref:thm-chair}}, it is $8\cdot2^7=1{,}024$. Or each of the $8$ elements lies in $2^7$ subsets, so it is counted $128$ times.`
     },
     "c-two": {
       kind: "practice", answer: "480", prompt: "Enter a number.",
@@ -722,7 +722,7 @@ Now we count them person by person. Each of the $2009$ people stays at home, com
     "c-half": {
       kind: "practice", answer: "386", prompt: "Enter a number.",
       problem: String.raw`A set has $10$ elements. How many of its subsets have more than five elements?`,
-      solution: String.raw`A subset with more than five elements matches its complement, which has fewer than five. So the two kinds are equally many. The subsets with exactly five elements are $\binom{10}5=252$. So there are $\frac{1024-252}2=386$.`
+      solution: String.raw`A subset with more than five elements matches its complement, which has fewer than five. So the two kinds are equally many. The subsets with exactly five elements are $\binom{10}5=252$. So there are $\frac{1{,}024-252}2=386$.`
     },
     "c-23": {
       kind: "practice", slug: "2023-smt-general-6", answer: "171", prompt: "Enter a number.",
@@ -781,7 +781,7 @@ Someone who sits out a game plays the next one, because the loser is replaced by
       title: "Match a set with its mirror image",
       solution: String.raw`We replace every element $x$ of a subset by $10-x$. This turns $1,2,\dots,9$ into $9,8,\dots,1$, and doing it twice brings us back. So it matches the nonempty subsets with each other. Some are matched with themselves.
 
-If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ be the sum of the medians of all $511$ nonempty subsets. The mirror images are again all the nonempty subsets, so their medians also have the sum $M$. We add the two sums. Each subset and its mirror image contribute $m+(10-m)=10$. So $2M=511\cdot10$ and $M=2555$.`
+If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ be the sum of the medians of all $511$ nonempty subsets. The mirror images are again all the nonempty subsets, so their medians also have the sum $M$. We add the two sums. Each subset and its mirror image contribute $m+(10-m)=10$. So $2M=511\cdot10$ and $M=2{,}555$.`
     },
     "d-94": {
       kind: "practice", slug: "1994-ajhsme-14", answer: "E", prompt: "Enter the letter of your choice.",
@@ -793,7 +793,7 @@ If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ 
     },
     "d-92": {
       kind: "practice", slug: "1992-ajhsme-12", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`On each mile four tires are used. So all tires together do $4\cdot30000=120000$ miles. Each of the five does $24000$ miles, choice (C).`
+      solution: String.raw`On each mile four tires are used. So all tires together do $4\cdot30{,}000=120{,}000$ miles. Each of the five does $24{,}000$ miles, choice (C).`
     },
     "d-ball": {
       kind: "practice", answer: "90", prompt: "Enter a number.",
@@ -823,7 +823,7 @@ If a subset has the median $m$, its mirror image has the median $10-m$. Let $M$ 
       title: "The same number of rows and columns",
       solution: String.raw`Every two of the points must be joined by a line with positive slope. So all $x$-coordinates are different, all $y$-coordinates are different, and if we order the points by $x$, the $y$-coordinates increase, too. So a set with $k$ points is fixed by the $k$ numbers used for $x$ and the $k$ numbers used for $y$. They are then matched in increasing order.
 
-There are $\binom7k$ ways for the $x$ and $\binom7k$ ways for the $y$. So the answer is $\binom70^2+\binom71^2+\cdots+\binom77^2$. By {{ref:thm-van}} it is $\binom{14}7=3432$. The empty set and the sets with one point are included.`
+There are $\binom7k$ ways for the $x$ and $\binom7k$ ways for the $y$. So the answer is $\binom70^2+\binom71^2+\cdots+\binom77^2$. By {{ref:thm-van}} it is $\binom{14}7=3{,}432$. The empty set and the sets with one point are included.`
     },
     "ex-shift": {
       kind: "example",
@@ -853,7 +853,7 @@ A check: $1\cdot6+6\cdot15+15\cdot20+20\cdot15+15\cdot6+6\cdot1=792$.`
     "e-7": {
       kind: "practice", answer: "5005", prompt: "Enter a number.",
       problem: String.raw`Compute $\binom70\binom82+\binom71\binom83+\binom72\binom84+\cdots+\binom76\binom88$.`,
-      solution: String.raw`The lower number of the second factor is always greater by $2$. We turn the second factor around: $\binom8{k+2}=\binom8{6-k}$. Now the lower numbers have the sum $6$. The sum is $\binom{15}6=5005$.`
+      solution: String.raw`The lower number of the second factor is always greater by $2$. We turn the second factor around: $\binom8{k+2}=\binom8{6-k}$. Now the lower numbers have the sum $6$. The sum is $\binom{15}6=5{,}005$.`
     },
     "e-w": {
       kind: "practice", answer: "630", prompt: "Enter a number.",
@@ -904,7 +904,7 @@ The coefficients are $4^6$, $4^5$, $4^3$, then $2\cdot2^1=4$ for $k=1$, and $4^0
     "f-abc": {
       kind: "practice", answer: "210", prompt: "Enter a number.",
       problem: String.raw`What is the coefficient of $a^2b^3c^2$ in $(a+b+c)^7$?`,
-      solution: String.raw`$\frac{7!}{2!\,3!\,2!}=\frac{5040}{24}=210$.`
+      solution: String.raw`$\frac{7!}{2!\,3!\,2!}=\frac{5{,}040}{24}=210$.`
     },
     "f-25": {
       kind: "practice", slug: "2025-mbmt-upper-counting-7", answer: "455", prompt: "Enter a number.",
@@ -985,7 +985,7 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     "g-3080": {
       kind: "practice", answer: "3080", prompt: "Enter a number.",
       problem: String.raw`Compute $1\cdot2+2\cdot3+3\cdot4+\cdots+20\cdot21$.`,
-      solution: String.raw`$k(k+1)=2\binom{k+1}2$. So the sum is $2\left(\binom22+\binom32+\cdots+\binom{21}2\right)=2\binom{22}3=2\cdot1540=3080$.`
+      solution: String.raw`$k(k+1)=2\binom{k+1}2$. So the sum is $2\left(\binom22+\binom32+\cdots+\binom{21}2\right)=2\binom{22}3=2\cdot1{,}540=3{,}080$.`
     },
     "g-165": {
       kind: "practice", answer: "165", prompt: "Enter a number.",
@@ -995,13 +995,13 @@ The coefficient of $y^2$ in $(1-y)^k$ is $\binom k2$. So $a_2=\binom22+\binom32+
     "g-21": {
       kind: "practice", slug: "2021-smt-algebra-6", answer: "6160", prompt: "Enter a number.",
       hints: [String.raw`What is $-2x$ in terms of $y$?`],
-      solution: String.raw`The polynomial is $1+(-2x)+(-2x)^2+\cdots+(-2x)^{21}$. From $x=y-\frac12$ we get $-2x=1-2y$. The coefficient of $y^2$ in $(1-2y)^k$ is $4\binom k2$. So $c_2=4\left(\binom22+\cdots+\binom{21}2\right)=4\binom{22}3=6160$.`
+      solution: String.raw`The polynomial is $1+(-2x)+(-2x)^2+\cdots+(-2x)^{21}$. From $x=y-\frac12$ we get $-2x=1-2y$. The coefficient of $y^2$ in $(1-2y)^k$ is $4\binom k2$. So $c_2=4\left(\binom22+\cdots+\binom{21}2\right)=4\binom{22}3=6{,}160$.`
     },
     "g-mid": {
       kind: "practice", answer: "1540", prompt: "Enter a number.",
       problem: String.raw`Compute $1\cdot20+2\cdot19+3\cdot18+\cdots+20\cdot1$.`,
       hints: [String.raw`For a fixed middle number, how many choices are there for the smaller one and for the larger one?`],
-      solution: String.raw`We choose three different numbers from $1,2,\dots,22$ and sort by the middle one. If the middle one is $m$, there are $m-1$ choices for the smaller number and $22-m$ for the larger one. For $m=2,\dots,21$ the products are $1\cdot20,2\cdot19,\dots,20\cdot1$. So the sum is $\binom{22}3=1540$.`
+      solution: String.raw`We choose three different numbers from $1,2,\dots,22$ and sort by the middle one. If the middle one is $m$, there are $m-1$ choices for the smaller number and $22-m$ for the larger one. For $m=2,\dots,21$ the products are $1\cdot20,2\cdot19,\dots,20\cdot1$. So the sum is $\binom{22}3=1{,}540$.`
     },
     "pf-stick": {
       kind: "practice", proof: true,
@@ -1035,7 +1035,7 @@ It is the same identity as {{ref:thm-stick}}, with $r-1$ in place of $r$ and $n-
     "r-o3": {
       kind: "practice", answer: "5120", prompt: "Enter a number.",
       problem: String.raw`Ten people choose a committee of any size with one chair. How many ways are there?`,
-      solution: String.raw`The chair first, $10$ ways, and then $2^9$ ways for the others: $5120$.`
+      solution: String.raw`The chair first, $10$ ways, and then $2^9$ ways for the others: $5{,}120$.`
     },
     "r-claim": {
       kind: "practice", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1073,7 +1073,7 @@ It is the same identity as {{ref:thm-stick}}, with $r-1$ in place of $r$ and $n-
     "r-o8": {
       kind: "practice", answer: "1792", prompt: "Enter a number.",
       problem: String.raw`What is the coefficient of $x^2$ in $(x+2)^8$?`,
-      solution: String.raw`$\binom82\cdot2^6=28\cdot64=1792$. It is also the number of words with $8$ letters from $A,B,C$ that have exactly two $A$s: we choose the places of the $A$s, and each other place has two choices.`
+      solution: String.raw`$\binom82\cdot2^6=28\cdot64=1{,}792$. It is also the number of words with $8$ letters from $A,B,C$ that have exactly two $A$s: we choose the places of the $A$s, and each other place has two choices.`
     },
     "r-pf": {
       kind: "practice", proof: true,
@@ -1094,7 +1094,7 @@ It begins with six nines, then a $7$, then three nines. That is $9$ nines.`
 
 A sphere lies on an outer face if one of the letters does not occur. An internal sphere belongs to words in which all three letters occur. So in layer $m+1$ the internal spheres have as sum the number of these words. There are $3^m$ words in all. For $m\ge1$, three of them use only one letter, and $3(2^m-2)$ use exactly two. So the number of words with all three letters is $3^m-3\cdot2^m+3$.
 
-We add for $m=1,\dots,12$. The powers of $3$ give $\frac{3^{13}-3}2=797160$. The powers of $2$ give $2^{13}-2=8190$, so we subtract $24570$. The last terms give $36$. The sum is $797160-24570+36=772626$, choice (E).`
+We add for $m=1,\dots,12$. The powers of $3$ give $\frac{3^{13}-3}2=797{,}160$. The powers of $2$ give $2^{13}-2=8190$, so we subtract $24{,}570$. The last terms give $36$. The sum is $797{,}160-24{,}570+36=772{,}626$, choice (E).`
     },
     "ch-f25": {
       kind: "practice", slug: "2010-fermat-contest-25", answer: "E", prompt: "Enter the letter of your choice.",

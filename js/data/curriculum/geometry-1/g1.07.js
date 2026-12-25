@@ -750,7 +750,7 @@ Let the inner half be $x$, so the outer half is $2x$, and let $d$ be the distanc
 
 {{fig:inner}}
 
-The right triangle $OKP$ has the hypotenuse $41$ and the leg $5+4=9$. The tangent is $\sqrt{1681-81}=40$, choice (E).`
+The right triangle $OKP$ has the hypotenuse $41$ and the leg $5+4=9$. The tangent is $\sqrt{1{,}681-81}=40$, choice (E).`
     },
     "p-bm19": {
       kind: "practice", slug: "2013-bmmt-individual-19", answer: "2sqrt(65)", prompt: "Enter an exact value.",
@@ -1401,7 +1401,7 @@ In right triangle $ONA$ we have $R^2=(R-3)^2+16$, so $6R=25$ and $R=\frac{25}6$.
 
 The region between $X_{20}$ and $X_{21}$ has area
 $$12(21-20)+\pi(21^2-20^2)=12+41\pi.$$
-So $a=41$, $b=12$, and $100a+b=4112$.`
+So $a=41$, $b=12$, and $100a+b=4{,}112$.`
     },
     "ch-15": {
       kind: "practice", slug: "2015-amc-10a-14", answer: "C", prompt: "Enter the letter of your choice.",

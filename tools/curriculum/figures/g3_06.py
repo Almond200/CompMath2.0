@@ -463,7 +463,7 @@ keep(f)
 A,B=(0,0),(9,0); k=40/41; Cn=(9/(1-k*k),0); rA=k*9/(1-k*k)
 assert close(rA,1640/9,1e-9) and close(dist((Cn[0],rA),B)/dist((Cn[0],rA),A),k)
 f=Fig("aime92","The points A and B nine units apart and the large Apollonius circle of points C with BC to AC equal to 40 to 41, with its top point marked",
-      "The points $C$ with $41\\,BC=40\\,AC$ form a circle of radius $\\frac{1640}9$ centered on line $AB$. The height of $C$ over $AB$ is at most that radius, reached at the top point $C_0$.",
+      "The points $C$ with $41\\,BC=40\\,AC$ form a circle of radius $\\frac{1{,}640}9$ centered on line $AB$. The height of $C$ over $AB$ is at most that radius, reached at the top point $C_0$.",
       (-30,380,-200,200),width=380)
 f.circle(Cn,rA,"key"); f.seg((-25,0),(375,0),"aux"); f.seg(Cn,(Cn[0],rA),"aux")
 f.point(A,"A",at=180); f.point(B,"B",at=-60); f.point((Cn[0],rA),"C₀",at=90); f.point(Cn,"",at=0)

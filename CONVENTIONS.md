@@ -257,6 +257,10 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
 - **American spellings** everywhere: `center`, `-ize`, `canceled`. The cards and the textbooks were all brought to
   them on 2026-12-25 (owner), so fix a British form where you meet one. Contest statements, published titles, and
   British search words in `keywords` stay as they are.
+- **Large numbers get a comma**, from four digits up, written `{,}` in math: `$1{,}274$` (owner, 2026-12-25).
+  Not on years, exponents and subscripts, digit strings and numbers in other bases, items of a comma-separated
+  list, or ratings. A contest statement stays as printed, and a solution writes the numbers of that length the way
+  its statement or choices do. Never a thin space (`10\,080`).
 - **`### ` subheadings** may split a long section into named parts (First-Step Analysis splits How by the kind of question); they render like a pattern's "Methods to try" label. Only the `##` headings are fixed by the kind's template.
 - **Tables** are a block of `| a | b |` lines, header row first and an optional `|---|---|` row under it; cells take math and [[links]]. Use one when a computation runs in rounds or cases (the step-by-step probability table on First-Step Analysis), and introduce it in prose so the page reads as an explanation, not a list of numbers.
 - **Do not point at the page you are on.** A sentence never refers to its own section or card ("at the end of this section", "as below", "as the figure on this card shows", "(the last kind is handled below)"): the reader is already reading it, and the sections are in order. `scan-conventions.py` flags these phrases ("a sentence pointing at its own section or card").

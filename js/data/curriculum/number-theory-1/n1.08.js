@@ -530,10 +530,10 @@ In Chapter N1.9 there is no new method. The problems mix factors, remainders, di
     "ex-43": {
       kind: "example",
       title: "From Euclid to the positive solutions",
-      problem: String.raw`Find all pairs of positive integers with $43x+18y=1000$.`,
+      problem: String.raw`Find all pairs of positive integers with $43x+18y=1{,}000$.`,
       solution: String.raw`$43=2\cdot18+7$, $18=2\cdot7+4$, $7=4+3$, $4=3+1$. Backward:
 $$\begin{aligned}1&=4-3=2\cdot4-7\\&=2\cdot18-5\cdot7=12\cdot18-5\cdot43.\end{aligned}$$
-Times $1000$ this is a solution: $x_0=-5000$, $y_0=12000$. So $x=-5000+18t$ and $y=12000-43t$. We look for $t$ with both numbers positive: $t>277.7\dots$ and $t<279.06\dots$ So $t=278$ or $t=279$. This gives $(4,46)$ and $(22,3)$. Check: $172+828=1000$ and $946+54=1000$.`
+Times $1{,}000$ this is a solution: $x_0=-5{,}000$, $y_0=12{,}000$. So $x=-5{,}000+18t$ and $y=12{,}000-43t$. We look for $t$ with both numbers positive: $t>277.7\dots$ and $t<279.06\dots$ So $t=278$ or $t=279$. This gives $(4,46)$ and $(22,3)$. Check: $172+828=1{,}000$ and $946+54=1{,}000$.`
     },
     "ex-00a": {
       kind: "example", slug: "2000-amc-12-16",
@@ -982,7 +982,7 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     },
     "c-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-8", answer: "1000", prompt: "Enter a number.",
-      solution: String.raw`For each $m$ with $m^3<10^9+8$ there is exactly one $n$. $1000^3=10^9$ is small enough, and $1001^3$ is larger by more than $3$ million. So $m=1,\dots,1000$, and there are $1000$ pairs.`
+      solution: String.raw`For each $m$ with $m^3<10^9+8$ there is exactly one $n$. $1{,}000^3=10^9$ is small enough, and $1{,}001^3$ is larger by more than $3$ million. So $m=1,\dots,1000$, and there are $1{,}000$ pairs.`
     },
     "c-02a": {
       kind: "practice", slug: "2002-amc-10a-4", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1188,7 +1188,7 @@ Then $x-1$ is a square, $x=k^2+1$ and $y=2k$. The perimeter is $p=2+2x+y=2k^2+2k
       title: "One parameter and a remainder condition",
       solution: String.raw`An apple costs $a$ cents and a box of blueberries $b$ cents. The difference of the two trips is $9a-3b=60$, so $b=3a-20$. The first trip costs
 $$22a+7(3a-20)=43a-140\text{ cents}.$$
-She used only dollar bills, so $43a\equiv140\equiv40\pmod{100}$. Since $43\cdot7=301\equiv1$, we get $a\equiv280\equiv80\pmod{100}$. For $a=80$ the first trip costs $3300$ cents and both together $6660$ cents. For $a=180$ the first trip alone costs $7600$ cents, so both cost more than $100$ dollars. So she spent $33$ dollars.`
+She used only dollar bills, so $43a\equiv140\equiv40\pmod{100}$. Since $43\cdot7=301\equiv1$, we get $a\equiv280\equiv80\pmod{100}$. For $a=80$ the first trip costs $3{,}300$ cents and both together $6{,}660$ cents. For $a=180$ the first trip alone costs $7{,}600$ cents, so both cost more than $100$ dollars. So she spent $33$ dollars.`
     },
     "ex-18h": {
       kind: "example", slug: "2018-hmmt-november-theme-4",
@@ -1322,12 +1322,12 @@ Let $N=15q+s$ with $0\le s\le14$. For $t\le q-1$ the condition holds, because $3
     },
     "r-02u": {
       kind: "practice", slug: "2002-umd-hsmc-part-i-15", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let a pen cost $p$ cents. Then $1100\le9p\le1199$ and $1500\le13p\le1599$. The first gives $123\le p\le133$, and the second $116\le p\le123$. So $p=123$, and $9p=1107$, $13p=1599$. So $(x,y)=(7,99)$, choice (D).`
+      solution: String.raw`Let a pen cost $p$ cents. Then $1{,}100\le9p\le1{,}199$ and $1{,}500\le13p\le1{,}599$. The first gives $123\le p\le133$, and the second $116\le p\le123$. So $p=123$, and $9p=1{,}107$, $13p=1{,}599$. So $(x,y)=(7,99)$, choice (D).`
     },
     "r-o1": {
       kind: "practice", answer: "22", prompt: "Enter a number.",
       problem: String.raw`How many pairs of positive integers $x<y$ satisfy $\frac1x+\frac1y=\frac1{60}$?`,
-      solution: String.raw`$(x-60)(y-60)=3600$ with positive factors, because $x>60$. $3600=2^4\cdot3^2\cdot5^2$ has $5\cdot3\cdot3=45$ divisors. One of them is $60$, which gives $x=y$. The other $44$ make $22$ pairs with $x<y$.`
+      solution: String.raw`$(x-60)(y-60)=3{,}600$ with positive factors, because $x>60$. $3{,}600=2^4\cdot3^2\cdot5^2$ has $5\cdot3\cdot3=45$ divisors. One of them is $60$, which gives $x=y$. The other $44$ make $22$ pairs with $x<y$.`
     },
     "r-o2": {
       kind: "practice", answer: "17", prompt: "Enter a number.",
@@ -1407,7 +1407,7 @@ because $a=b=-1$ does not make the first square $0$. So the fraction is greater 
       hints: [String.raw`If the value is $n$, what is $r^2$, and when is it the square of a rational number?`, String.raw`When is $n(4n+404)$ a square? Which square is close to it?`],
       solution: String.raw`From $\frac{404}{r^2-4}=n$ we get $r^2=4+\frac{404}n=\frac{4n(n+101)}{n^2}$. This is the square of a rational number exactly when $n(n+101)$ is a perfect square $s^2$. Times $4$: $(2n+101)^2-101^2=4s^2$, so
 $$(2n+101-2s)(2n+101+2s)=101^2.$$
-$101$ is prime. The factors $101\cdot101$ give $s=0$ and $n=0$. So they are $1$ and $10201$, and $2(2n+101)=10202$. This gives $n=2500$.`
+$101$ is prime. The factors $101\cdot101$ give $s=0$ and $n=0$. So they are $1$ and $10{,}201$, and $2(2n+101)=10{,}202$. This gives $n=2{,}500$.`
     },
     "h-13a": {
       kind: "practice", slug: "2013-aime-ii-7", answer: "945", prompt: "Enter a number.",

@@ -651,11 +651,11 @@ __The solid.__ Every face passing is not enough, by {{ref:exists}}. With $\mathb
       solution: String.raw`The foot of $D$ is no longer the center, so use {{ref:gram}}. At $A$: $|\mathbf u|^2=|\mathbf v|^2=12$, $|\mathbf w|^2=4$, $\mathbf u\cdot\mathbf v=6$, and
 $$\mathbf u\cdot\mathbf w=\mathbf v\cdot\mathbf w=\tfrac12\left(12+4-\tfrac{25}4\right)=\tfrac{39}8.$$
 With $c=\tfrac{39}8$, expanding along the first row,
-$$\begin{aligned}\det G&=12\left(48-c^2\right)-6\left(24-c^2\right)-6c^2\\&=432-12c^2=\tfrac{2349}{16}.\end{aligned}$$
+$$\begin{aligned}\det G&=12\left(48-c^2\right)-6\left(24-c^2\right)-6c^2\\&=432-12c^2=\tfrac{2{,}349}{16}.\end{aligned}$$
 It is positive, so the solid exists, and
-$$V=\frac{\sqrt{2349}}{4\cdot6}=\frac{9\sqrt{29}}{24}=\boxed{\frac{3\sqrt{29}}8}.$$
+$$V=\frac{\sqrt{2{,}349}}{4\cdot6}=\frac{9\sqrt{29}}{24}=\boxed{\frac{3\sqrt{29}}8}.$$
 
-__Check.__ The height is $\sqrt{\det G/\det G_2}=\sqrt{\tfrac{2349}{1728}}=\tfrac{\sqrt{87}}8$, and $\tfrac13\cdot3\sqrt3\cdot\tfrac{\sqrt{87}}8=\tfrac{\sqrt{261}}8=\tfrac{3\sqrt{29}}8$. The foot of $D$ has moved from the center toward $A$ ({{ref:fig:short}}).
+__Check.__ The height is $\sqrt{\det G/\det G_2}=\sqrt{\tfrac{2{,}349}{1{,}728}}=\tfrac{\sqrt{87}}8$, and $\tfrac13\cdot3\sqrt3\cdot\tfrac{\sqrt{87}}8=\tfrac{\sqrt{261}}8=\tfrac{3\sqrt{29}}8$. The foot of $D$ has moved from the center toward $A$ ({{ref:fig:short}}).
 
 {{fig:short}}`
     },
@@ -686,7 +686,7 @@ The four points always lie in a plane, since three of them are collinear, and $B
 $$\begin{aligned}\tfrac12(80+89-41)&=64,\\\tfrac12(41+89-80)&=25,\\\tfrac12(41+80-89)&=16,\end{aligned}$$
 so it is $8\times5\times4$ ({{ref:fig:box24}}). The box has volume $160$ and the tetrahedron $V=\tfrac{160}3$.
 
-Each face cuts a corner off the box: its three vertices are the neighbors of one corner of the box. For a box $p\times q\times r$ with that corner at the origin they are $(p,0,0)$, $(0,q,0)$, $(0,0,r)$, and the cross product of $(-p,q,0)$ and $(-p,0,r)$ is $(qr,pr,pq)$, so its area is $\tfrac12\sqrt{q^2r^2+p^2r^2+p^2q^2}$. Here that is $\tfrac12\sqrt{400+1024+1600}=\tfrac12\sqrt{3024}=6\sqrt{21}$. By {{ref:heights}} the inradius is
+Each face cuts a corner off the box: its three vertices are the neighbors of one corner of the box. For a box $p\times q\times r$ with that corner at the origin they are $(p,0,0)$, $(0,q,0)$, $(0,0,r)$, and the cross product of $(-p,q,0)$ and $(-p,0,r)$ is $(qr,pr,pq)$, so its area is $\tfrac12\sqrt{q^2r^2+p^2r^2+p^2q^2}$. Here that is $\tfrac12\sqrt{400+1{,}024+1{,}600}=\tfrac12\sqrt{3{,}024}=6\sqrt{21}$. By {{ref:heights}} the inradius is
 $$r=\frac{3V}S=\frac{160}{24\sqrt{21}}=\frac{20\sqrt{21}}{63},$$
 and $m+n+p=20+21+63=\boxed{104}$. The center of the box is the incenter, and it is inside, as the problem requires.
 
@@ -732,7 +732,7 @@ __The smallest sides.__ Acute means $a^2+b^2>c^2\ge(b+1)^2$, so $a^2>2b+1\ge2a+3
 
 __The least area.__ For fixed $a$ and $b$ the area $\tfrac12ab\sin C$ is least when $c$ is least, $c=b+1$, since the largest angle $C$ lies between $60^\circ$ and $90^\circ$, where the sine increases. With $c=b+1$, Heron's formula gives
 $$16K^2=\left((2b+1)^2-a^2\right)\left(a^2-1\right).$$
-This increases with $b$. As a function of $a^2$ it is a parabola whose peak is at $a^2=2b^2+2b+1$, beyond the allowed $a^2<b^2$, so it increases with $a$ too. The least area is at $(4,5,6)$, with $16K^2=(121-16)\cdot15=1575$ and $K=\tfrac{15\sqrt7}4$ ({{ref:fig:amc24a}}). The surface area is $4K=15\sqrt7$, choice $\boxed{\text{(D)}}$.
+This increases with $b$. As a function of $a^2$ it is a parabola whose peak is at $a^2=2b^2+2b+1$, beyond the allowed $a^2<b^2$, so it increases with $a$ too. The least area is at $(4,5,6)$, with $16K^2=(121-16)\cdot15=1{,}575$ and $K=\tfrac{15\sqrt7}4$ ({{ref:fig:amc24a}}). The surface area is $4K=15\sqrt7$, choice $\boxed{\text{(D)}}$.
 
 The tempting $3$, $4$, $5$ triangle is right, and its box is flat, as in {{ref:c-acute}}.
 
@@ -810,7 +810,7 @@ So $CD=\boxed{2\sqrt5}$ when $\theta$ is acute and $\boxed{2\sqrt{14}}$ when it 
 
 The area vector of a triangle has as components the areas of its projections onto the three coordinate planes, so its squared area is the sum of their squares ({{ref:fig:aime13}}). The projections are triangles with legs $6$ and $8$, $6$ and $\tfrac h2$, and $8$ and $\tfrac h2$, of areas $24$, $\tfrac{3h}2$ and $2h$. So
 $$30^2=24^2+\tfrac94h^2+4h^2=576+\tfrac{25}4h^2,$$
-which gives $h^2=\tfrac{1296}{25}$ and $h=\tfrac{36}5$. So $m+n=\boxed{41}$.
+which gives $h^2=\tfrac{1{,}296}{25}$ and $h=\tfrac{36}5$. So $m+n=\boxed{41}$.
 
 {{fig:aime13}}`
     },
@@ -1136,7 +1136,7 @@ choice $\boxed{\text{(B)}}$. Both medians are perpendicular to $AB$, so $\angle 
       slug: "2000-aime-ii-12",
       answer: "118",
       solution: String.raw`The foot $F$ of the perpendicular from $O$ to the plane $ABC$ has $FA^2=OA^2-OF^2$, and likewise for $B$ and $C$, so $F$ is equidistant from the three points: it is the circumcenter of $ABC$ ({{ref:fig:aime00}}). The $13$-$14$-$15$ triangle has area $84$ and circumradius $\tfrac{13\cdot14\cdot15}{4\cdot84}=\tfrac{65}8$. So
-$$\begin{aligned}OF^2&=400-\frac{4225}{64}=\frac{21375}{64},\\OF&=\frac{15\sqrt{95}}8,\end{aligned}$$
+$$\begin{aligned}OF^2&=400-\frac{4{,}225}{64}=\frac{21{,}375}{64},\\OF&=\frac{15\sqrt{95}}8,\end{aligned}$$
 and $m+n+k=15+95+8=\boxed{118}$.
 
 {{fig:aime00}}`
@@ -1196,7 +1196,7 @@ choice $\boxed{\text{(A)}}$.
 
 __The box.__ The midpoint triangle is acute ($225+208>289$), so {{ref:box}} applies with $a^2=289$, $b^2=225$, $c^2=208$:
 $$\begin{aligned}\tfrac12(225+208-289)&=72,\\\tfrac12(289+208-225)&=136,\\\tfrac12(289+225-208)&=153.\end{aligned}$$
-The box has volume $\sqrt{72\cdot136\cdot153}=\sqrt{1498176}=1224$, and the pyramid has volume $\tfrac{1224}3=\boxed{408}$.
+The box has volume $\sqrt{72\cdot136\cdot153}=\sqrt{1{,}498{,}176}=1{,}224$, and the pyramid has volume $\tfrac{1{,}224}3=\boxed{408}$.
 
 {{fig:aime99}}`
     },
@@ -1351,7 +1351,7 @@ __The witness.__ The ball of radius $\tfrac{15}{\sqrt{73}}$ about the origin wor
       solution: String.raw`__The box.__ Four congruent faces mean equal opposite edges, and the face is acute, so by {{ref:box}} the tetrahedron sits in a box with squared edges $X$, $Y$, $Z$; the sides of the face have squares $X+Y$, $Y+Z$, $Z+X$. The volume is $\tfrac13\sqrt{XYZ}=4$, so $XYZ=144$. Each face has area $6$, and by the cross product of {{ref:e-aime24}}, $\tfrac14(XY+YZ+ZX)=36$. Let the side $3$ be the one with $X+Y=9$.
 
 __Solving.__ With $P=XY$, $Z=\tfrac{144}P$, and $XY+Z(X+Y)=144$ becomes
-$$P+\frac{1296}P=144,\qquad P^2-144P+1296=0,$$
+$$P+\frac{1{,}296}P=144,\qquad P^2-144P+1{,}296=0,$$
 so $P=72\pm36\sqrt3$. Real $X$, $Y$ with sum $9$ need $P\le\tfrac{81}4$, which rules out the plus sign. So $P=72-36\sqrt3$ and $Z=\tfrac{144}P=\tfrac4{2-\sqrt3}=8+4\sqrt3$.
 
 __The circumradius.__ For the face $\mathcal T$, $R=\tfrac{abc}{4K}=\tfrac{abc}{24}$, and

@@ -339,7 +339,7 @@ __All solutions.__ Every solution is $2k-2+\dfrac C{2^k}$. At $k=2$, $2=2+\dfrac
 $$\begin{aligned}f(n)&=2f(n-1)-2(n-2)+2(n-1)\\&=2f(n-1)+2.\end{aligned}$$
 __Solve.__ $f(n)+2=2\bigl(f(n-1)+2\bigr)$ and $f(1)=0$, so $f(n)=2^n-2$.
 
-__The remainder.__ $2^{100}\equiv0\pmod4$, and $2^{20}=(2^{10})^2\equiv(-1)^2=1\pmod{25}$ since $2^{10}=1024\equiv-1$, so $2^{100}\equiv1\pmod{25}$. Hence $2^{100}\equiv76\pmod{100}$ and $f(100)\equiv74$, choice $\boxed{\text{(E)}}$.`
+__The remainder.__ $2^{100}\equiv0\pmod4$, and $2^{20}=(2^{10})^2\equiv(-1)^2=1\pmod{25}$ since $2^{10}=1{,}024\equiv-1$, so $2^{100}\equiv1\pmod{25}$. Hence $2^{100}\equiv76\pmod{100}$ and $f(100)\equiv74$, choice $\boxed{\text{(E)}}$.`
     },
     "p-own-norm": {
       kind: "practice",
@@ -417,7 +417,7 @@ __The next term.__ $s_5=-14\cdot42+38\cdot16=-588+608=\boxed{20}$.`
       title: "A repeated root",
       answer: "11264",
       problem: String.raw`A sequence has $a_0=1$, $a_1=4$ and $a_{n+2}=4a_{n+1}-4a_n$. Find $a_{10}$.`,
-      solution: String.raw`The characteristic polynomial is $(X-2)^2$, so try $a_n=(A+Bn)2^n$. Then $a_0=A=1$ and $a_1=2(1+B)=4$, so $B=1$ and $a_n=(n+1)2^n$. This solves the recurrence and starts correctly, so it is the sequence: $a_{10}=11\cdot1024=\boxed{11264}$.`
+      solution: String.raw`The characteristic polynomial is $(X-2)^2$, so try $a_n=(A+Bn)2^n$. Then $a_0=A=1$ and $a_1=2(1+B)=4$, so $B=1$ and $a_n=(n+1)2^n$. This solves the recurrence and starts correctly, so it is the sequence: $a_{10}=11\cdot1{,}024=\boxed{11{,}264}$.`
     },
     "p-ahsme92": {
       kind: "practice",
@@ -443,7 +443,7 @@ __Check.__ With $a_k=2^k+k$,
 $$\begin{aligned}a_na_{n-2}-a_{n-1}^2&=2^{n-2}(n-4)-1,\\ a_n-na_{n-2}&=2^{n-2}(4-n)-n^2+3n,\end{aligned}$$
 and the sum is $-n^2+3n-1$, as required.
 
-__Uniqueness.__ Each $a_n$ is determined by $a_{n-1}$ and $a_{n-2}$, because $a_{n-2}+1>0$, so the formula is the sequence: $a_{20}=2^{20}+20=\boxed{1048596}$.`
+__Uniqueness.__ Each $a_n$ is determined by $a_{n-1}$ and $a_{n-2}$, because $a_{n-2}+1>0$, so the formula is the sequence: $a_{20}=2^{20}+20=\boxed{1{,}048{,}596}$.`
     },
     "p-cmimc22": {
       kind: "practice",
@@ -521,7 +521,7 @@ So $\dfrac{b_{32}}{a_{32}}=\dfrac{34!}{2\cdot32!}=\dfrac{33\cdot34}2=\boxed{561}
       kind: "practice",
       slug: "2005-aime-ii-11",
       answer: "889",
-      solution: String.raw`Multiply by $a_k$: $a_{k+1}a_k=a_ka_{k-1}-3$. So the product of neighbors drops by $3$ each step, from $a_0a_1=37\cdot72=2664$. It reaches $a_{m-1}a_m=0$ when $2664-3(m-1)=0$, that is $m=889$; before that every product, and so every term, is nonzero. The answer is $\boxed{889}$.`
+      solution: String.raw`Multiply by $a_k$: $a_{k+1}a_k=a_ka_{k-1}-3$. So the product of neighbors drops by $3$ each step, from $a_0a_1=37\cdot72=2{,}664$. It reaches $a_{m-1}a_m=0$ when $2{,}664-3(m-1)=0$, that is $m=889$; before that every product, and so every term, is nonzero. The answer is $\boxed{889}$.`
     },
     "e-aime18": {
       kind: "example",
@@ -550,7 +550,7 @@ and then $x_5=x_0$ and $x_6=x_1$. So the sequence has period $5$, and $x_{2018}=
 
 __The equation.__ $\dfrac{1+x_0+x_1}{x_0x_1}=\dfrac1{1000}$ becomes $x_0x_1-1000x_0-1000x_1=1000$, that is
 $$(x_0-1000)(x_1-1000)=1000\cdot1001.$$
-Both factors are negative only if $x_0,x_1<1000$, and then their product is less than $1000^2$, too small. So both factors are positive divisors, one pair for each divisor of $1001000=2^3\cdot5^3\cdot7\cdot11\cdot13$: there are $4\cdot4\cdot2\cdot2\cdot2=\boxed{128}$ pairs.`
+Both factors are negative only if $x_0,x_1<1000$, and then their product is less than $1000^2$, too small. So both factors are positive divisors, one pair for each divisor of $1{,}001{,}000=2^3\cdot5^3\cdot7\cdot11\cdot13$: there are $4\cdot4\cdot2\cdot2\cdot2=\boxed{128}$ pairs.`
     },
     "p-own-mod": {
       kind: "practice",
@@ -575,7 +575,7 @@ Both factors are negative only if $x_0,x_1<1000$, and then their product is less
 $$x,\ 2000,\ \frac{2001}x,\ \frac{2001+x}{2000x},\ \frac{1+x}{2000},\ x,\ 2000,\ldots$$
 so the sequence has period $5$ and its values are these five.
 
-__Each value equal to $2001$.__ $x=2001$; $\frac{2001}x=2001$ gives $x=1$; $\frac{2001+x}{2000x}=2001$ gives $x=\frac{2001}{4001999}$; $\frac{1+x}{2000}=2001$ gives $x=4001999$. These four values are distinct and positive: choice $\boxed{\text{(D)}}$.`
+__Each value equal to $2001$.__ $x=2001$; $\frac{2001}x=2001$ gives $x=1$; $\frac{2001+x}{2000x}=2001$ gives $x=\frac{2001}{4{,}001{,}999}$; $\frac{1+x}{2000}=2001$ gives $x=4{,}001{,}999$. These four values are distinct and positive: choice $\boxed{\text{(D)}}$.`
     },
     "p-gimy23": {
       kind: "practice",
@@ -627,7 +627,7 @@ __The failing step.__ In the proof, $w=u-v$ satisfies $p(E)q(E)w=0$ only for ind
       title: "A coefficient by partial fractions",
       answer: "2047",
       problem: String.raw`Find the coefficient of $x^{10}$ in $\dfrac1{(1-x)(1-2x)}$.`,
-      solution: String.raw`$\dfrac1{(1-x)(1-2x)}=\dfrac2{1-2x}-\dfrac1{1-x}$, so the coefficient of $x^n$ is $2^{n+1}-1$. For $n=10$ it is $\boxed{2047}$. (It is also $1+2+\cdots+2^{10}$, the product of the two series.)`
+      solution: String.raw`$\dfrac1{(1-x)(1-2x)}=\dfrac2{1-2x}-\dfrac1{1-x}$, so the coefficient of $x^n$ is $2^{n+1}-1$. For $n=10$ it is $\boxed{2{,}047}$. (It is also $1+2+\cdots+2^{10}$, the product of the two series.)`
     },
     "p-own-order": {
       kind: "practice",
@@ -671,14 +671,14 @@ Modulo $1000$ the terms are $280$, $480$, $680$, $330$ and $5$, and their sum is
       kind: "example",
       title: "Ratios of Fibonacci numbers",
       answer: "9",
-      problem: String.raw`Let $x_1=1$ and $x_{n+1}=1+\dfrac1{x_n}$. Show that $x_n$ converges to $\varphi=\frac{1+\sqrt5}2$, and find the least $n$ with $\lvert x_n-\varphi\rvert<\frac1{1000}$.`,
+      problem: String.raw`Let $x_1=1$ and $x_{n+1}=1+\dfrac1{x_n}$. Show that $x_n$ converges to $\varphi=\frac{1+\sqrt5}2$, and find the least $n$ with $\lvert x_n-\varphi\rvert<\frac1{1{,}000}$.`,
       solution: String.raw`__The terms stay at least $1$.__ $x_1=1$, and if $x_n>0$ then $x_{n+1}=1+\frac1{x_n}>1$. So every denominator is at least $1$.
 
 __Contraction.__ Since $\varphi=1+\frac1\varphi$,
 $$x_{n+1}-\varphi=\frac1{x_n}-\frac1\varphi=-\frac{x_n-\varphi}{\varphi x_n},$$
 so $\lvert x_{n+1}-\varphi\rvert\le\dfrac{\lvert x_n-\varphi\rvert}\varphi$. The error shrinks by the factor $\frac1\varphi\approx0.618$ at least, and changes sign each time, as {{ref:fig:cobweb}} shows. So $x_n\to\varphi$.
 
-__The exact error.__ By induction $x_n=\dfrac{F_{n+1}}{F_n}$ (with $F_1=F_2=1$), and Cassini's identity $F_{n+1}^2-F_{n+1}F_n-F_n^2=(-1)^n$ gives $(x_n-\varphi)(x_n-\psi)=\dfrac{(-1)^n}{F_n^2}$ with $\psi=\frac{1-\sqrt5}2$. For $n\ge3$, $x_n-\psi$ is between $2.1$ and $2.3$. At $n=8$, $F_8=21$ and the error is about $\dfrac1{441\cdot2.24}\approx\dfrac1{987}$, just too big; at $n=9$, $F_9=34$ and it is about $\dfrac1{2584}$. The least $n$ is $\boxed{9}$.`
+__The exact error.__ By induction $x_n=\dfrac{F_{n+1}}{F_n}$ (with $F_1=F_2=1$), and Cassini's identity $F_{n+1}^2-F_{n+1}F_n-F_n^2=(-1)^n$ gives $(x_n-\varphi)(x_n-\psi)=\dfrac{(-1)^n}{F_n^2}$ with $\psi=\frac{1-\sqrt5}2$. For $n\ge3$, $x_n-\psi$ is between $2.1$ and $2.3$. At $n=8$, $F_8=21$ and the error is about $\dfrac1{441\cdot2.24}\approx\dfrac1{987}$, just too big; at $n=9$, $F_9=34$ and it is about $\dfrac1{2{,}584}$. The least $n$ is $\boxed{9}$.`
     },
     "e-amc26": {
       kind: "example",
@@ -722,14 +722,14 @@ __The limit.__ All entries tend to $N$, so the weighted sum tends to $6N$. Hence
       title: "Two distinct roots",
       answer: "341",
       problem: String.raw`A sequence has $a_0=0$, $a_1=1$ and $a_{n+2}=a_{n+1}+2a_n$. Find $a_{10}$.`,
-      solution: String.raw`The characteristic roots are $2$ and $-1$, and fitting $a_0$ and $a_1$ gives $a_n=\dfrac{2^n-(-1)^n}3$. So $a_{10}=\dfrac{1024-1}3=\boxed{341}$.`
+      solution: String.raw`The characteristic roots are $2$ and $-1$, and fitting $a_0$ and $a_1$ gives $a_n=\dfrac{2^n-(-1)^n}3$. So $a_{10}=\dfrac{1{,}024-1}3=\boxed{341}$.`
     },
     "r-own-norm": {
       kind: "practice",
       title: "A forced first step",
       answer: "1023/10",
       problem: String.raw`A sequence satisfies $(n+1)a_{n+1}=na_n+2^n$ for every $n\ge0$, and $a_0$ is not known. Find $a_{10}$.`,
-      solution: String.raw`At $n=0$ the multiplier of $a_0$ is $0$, so $a_1=1$ whatever $a_0$ is. Put $b_n=na_n$: then $b_{n+1}=b_n+2^n$ and $b_1=1$, so $b_n=2^n-1$. Hence $a_{10}=\dfrac{1023}{10}$.`
+      solution: String.raw`At $n=0$ the multiplier of $a_0$ is $0$, so $a_1=1$ whatever $a_0$ is. Put $b_n=na_n$: then $b_{n+1}=b_n+2^n$ and $b_1=1$, so $b_n=2^n-1$. Hence $a_{10}=\dfrac{1{,}023}{10}$.`
     },
     "r-own-period": {
       kind: "practice",
@@ -804,7 +804,7 @@ and $\lvert\cos\theta_n\rvert=\cos\theta_n$, so $\sin\theta_{n+1}=\sin(\theta_n+
 
 __The angles.__ From $\theta_0=0$ the angle grows to $\alpha$ and $2\alpha\approx73.7^\circ$. One more step gives $\sin3\alpha$, and $3\alpha\approx110.6^\circ$ has the same sine as $180^\circ-3\alpha\approx69.4^\circ$, so $\theta_3=\pi-3\alpha$. Then $\theta_4$ has sine $\sin(\pi-2\alpha)=\sin2\alpha$, so $\theta_4=2\alpha$, and the angle alternates: $\theta_n=2\alpha$ for even $n\ge2$.
 
-Then $a_{10}=2^{10}\sin2\alpha=1024\cdot\frac{24}{25}=983.04$, so the greatest integer is $\boxed{983}$.`
+Then $a_{10}=2^{10}\sin2\alpha=1{,}024\cdot\frac{24}{25}=983.04$, so the greatest integer is $\boxed{983}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-own-fib", "r-own-norm", "r-own-period", "r-ahsme77", "r-bmt20", "r-lehigh08"] },

@@ -691,11 +691,11 @@ In the second problem the units are again $5+4=9=b+2$, so only $b=7$ is possible
     },
     "a-12p": {
       kind: "practice", slug: "2012-pascal-contest-5", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$800000+4000+90+5=804095$, choice (A).`
+      solution: String.raw`$800{,}000+4{,}000+90+5=804{,}095$, choice (A).`
     },
     "a-25a": {
       kind: "practice", slug: "2025-amc-8-2", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`There is one sign for $10000$, four for $100$, two for $10$ and three for $1$. Together this is $10423$, choice (B). There is no sign for "no thousands". The Egyptians did not need a zero, because their signs have no places.`
+      solution: String.raw`There is one sign for $10{,}000$, four for $100$, two for $10$ and three for $1$. Together this is $10{,}423$, choice (B). There is no sign for "no thousands". The Egyptians did not need a zero, because their signs have no places.`
     },
     "a-99f": {
       kind: "practice", slug: "1999-fermat-contest-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1468,7 +1468,7 @@ $$\begin{aligned}&121,132;\ 144,156;\ 169,182;\\&225,240;\ 256,272;\ 324,342;\\&
     },
     "f-71a": {
       kind: "practice", slug: "1971-ahsme-25", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let the father be $F$ and the boy $B$ years old. Then $100F+B-(F-B)=99F+2B=4289$. $F$ is odd, since $4289$ is odd. For $F=43$ we get $2B=32$ and $B=16$. For $F=41$ the boy would be $115$. So the sum is $59$, choice (D).`
+      solution: String.raw`Let the father be $F$ and the boy $B$ years old. Then $100F+B-(F-B)=99F+2B=4{,}289$. $F$ is odd, since $4{,}289$ is odd. For $F=43$ we get $2B=32$ and $B=16$. For $F=41$ the boy would be $115$. So the sum is $59$, choice (D).`
     },
     "f-73a": {
       kind: "practice", slug: "1973-ahsme-31", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1545,9 +1545,9 @@ For example $\frac18=\frac{18}{144}=\frac1{12}+\frac6{144}=0.16_{12}$. With $\fr
     },
     "g-99a": {
       kind: "practice", slug: "1999-ahsme-25", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Multiply by $7!=5040$:
-$$\begin{aligned}3600={}&2520a_2+840a_3+210a_4\\&+42a_5+7a_6+a_7.\end{aligned}$$
-Each place is an integer number of the next smaller units, and $a_i<i$ means that the rest is always smaller than one unit. So we take as many as possible: $a_2=1$ (rest $1080$), $a_3=1$ (rest $240$), $a_4=1$ (rest $30$), $a_5=0$, $a_6=4$ (rest $2$), $a_7=2$. The sum is $9$, choice (B).`
+      solution: String.raw`Multiply by $7!=5{,}040$:
+$$\begin{aligned}3{,}600={}&2{,}520a_2+840a_3+210a_4\\&+42a_5+7a_6+a_7.\end{aligned}$$
+Each place is an integer number of the next smaller units, and $a_i<i$ means that the rest is always smaller than one unit. So we take as many as possible: $a_2=1$ (rest $1{,}080$), $a_3=1$ (rest $240$), $a_4=1$ (rest $30$), $a_5=0$, $a_6=4$ (rest $2$), $a_7=2$. The sum is $9$, choice (B).`
     },
     "ex-10l": {
       kind: "example", slug: "2010-lehigh-math-contest-34",

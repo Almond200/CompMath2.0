@@ -344,7 +344,7 @@ Chapter C2.5 sets up recurrences from counting problems. Chapter A2.11 turns to 
       kind: "checkpoint",
       q: String.raw`A sequence starts with $a_1=1$, and each term is one more than twice the term before: $a_{n+1}=2a_n+1$. Find $a_{10}$.`,
       answer: "1023",
-      solution: String.raw`The terms are $1,3,7,15,31,\dots$, each one less than a power of $2$. Indeed, adding $1$ to both sides of the rule gives $a_{n+1}+1=2(a_n+1)$: the numbers $a_n+1$ double at each step, starting from $2$. So $a_n+1=2^n$, and $a_{10}=2^{10}-1=1023$.`
+      solution: String.raw`The terms are $1,3,7,15,31,\dots$, each one less than a power of $2$. Indeed, adding $1$ to both sides of the rule gives $a_{n+1}+1=2(a_n+1)$: the numbers $a_n+1$ double at each step, starting from $2$. So $a_n+1=2^n$, and $a_{10}=2^{10}-1=1{,}023$.`
     },
     "c-diff": {
       kind: "checkpoint",
@@ -356,7 +356,7 @@ Chapter C2.5 sets up recurrences from counting problems. Chapter A2.11 turns to 
       kind: "example", slug: "2016-lehigh-math-contest-15",
       title: "Adding the differences",
       solution: String.raw`The differences are $a_{k+1}-a_k=4k-1$. By {{ref:thm-telescope}},
-$$\begin{aligned}a_{1000}&=5+\sum_{k=1}^{999}(4k-1)\\&=5+4\cdot\frac{999\cdot1000}2-999\\&=5+1998000-999=1997006.\end{aligned}$$
+$$\begin{aligned}a_{1000}&=5+\sum_{k=1}^{999}(4k-1)\\&=5+4\cdot\frac{999\cdot1000}2-999\\&=5+1{,}998{,}000-999=1{,}997{,}006.\end{aligned}$$
 
 __Check with a small case.__ The formula $a_n=5+\sum_{k=1}^{n-1}(4k-1)=2n^2-3n+6$ gives $a_1=5$, $a_2=8$, $a_3=15$, and the rule gives $5+3=8$ and $8+7=15$.`
     },
@@ -396,8 +396,8 @@ Choice (D). (In fact $a_n=\frac{n(n+1)}2$.)`
     "ex-umd11": {
       kind: "example", slug: "2011-umd-hsmc-part-i-17",
       title: "Running a machine backward",
-      solution: String.raw`The machine's rule $x\mapsto2x+1$ has fixed point $c=-1$, and $x+1$ doubles at each application. After $12$ applications, $827391+1=2^{12}(n+1)$, so
-$$n+1=\frac{827392}{4096}=202,$$
+      solution: String.raw`The machine's rule $x\mapsto2x+1$ has fixed point $c=-1$, and $x+1$ doubles at each application. After $12$ applications, $827{,}391+1=2^{12}(n+1)$, so
+$$n+1=\frac{827{,}392}{4{,}096}=202,$$
 and $n=201$, choice (C).
 
 __The slow route.__ Without the shift we would have to undo the machine twelve times, $x\mapsto\frac{x-1}2$, and the same answer would appear only at the end.`
@@ -415,7 +415,7 @@ The smallest $a_0$ is $1028$, and its digits add up to $11$: choice (D).`
       kind: "checkpoint",
       q: String.raw`A number starts at $a_0=5$ and is alternately doubled and decreased by $3$: $a_1=2a_0$, $a_2=a_1-3$, $a_3=2a_2$, $a_4=a_3-3$, and so on. Find $a_{20}$.`,
       answer: "2051",
-      solution: String.raw`Two steps send $x$ to $2x-3$. Its fixed point is $3$, while doubling alone fixes only $0$ and subtracting $3$ fixes nothing. So $a_{2k}-3=2^k(a_0-3)=2^{k+1}$, and $a_{20}=3+2^{11}=2051$. By hand: $5,10,7,14,11$, and $a_4-3=8=2^3$.`
+      solution: String.raw`Two steps send $x$ to $2x-3$. Its fixed point is $3$, while doubling alone fixes only $0$ and subtracting $3$ fixes nothing. So $a_{2k}-3=2^k(a_0-3)=2^{k+1}$, and $a_{20}=3+2^{11}=2{,}051$. By hand: $5,10,7,14,11$, and $a_4-3=8=2^3$.`
     },
     "p-lehigh26": {
       kind: "practice", slug: "2026-lehigh-math-contest-8",
@@ -447,7 +447,7 @@ If $10-11x<0$, the right side is negative and grows without bound, so eventually
       q: String.raw`Let $a_0=1$ and $a_{n+1}=3a_n+2^n$. Find $a_{10}$.`,
       answer: "117074",
       solution: String.raw`Try a particular solution $C\cdot2^n$: $C\cdot2^{n+1}=3C\cdot2^n+2^n$, so $2C=3C+1$ and $C=-1$. Every solution is $D\cdot3^n-2^n$, and $a_0=1$ gives $D=2$. So $a_n=2\cdot3^n-2^n$ and
-$$a_{10}=2\cdot59049-1024=117074.$$
+$$a_{10}=2\cdot59{,}049-1{,}024=117{,}074.$$
 Check: the rule gives $a_1=4$ and $a_2=14$, and the formula gives $6-2$ and $18-4$.`
     },
     "ex-pumac17": {
@@ -494,8 +494,8 @@ So $\frac1{r_k}=\frac1{2015}+\frac13+\frac14+\dots+\frac1k$, and $a_k<a_{k-1}$ e
       solution: String.raw`__Normalize.__ Multiply by $n(n-1)$: $n(a_n-1)=(n-1)(a_{n-1}+1)$, that is, $na_n=(n-1)a_{n-1}+2n-1$. So $c_n=na_n$ has known differences, $c_n-c_{n-1}=2n-1$, and $c_1=2$. Adding, $c_n=2+(3+5+\dots+(2n-1))=n^2+1$, so $a_n=n+\frac1n$.
 
 __The sum.__ $a_n^2=n^2+2+\frac1{n^2}$, so
-$$\sum_{n=1}^{100}a_n^2=338350+200+\sum_{n=1}^{100}\frac1{n^2}.$$
-The last sum is more than $1$ and less than $1+\sum_{n=2}^{100}\frac1{n(n-1)}=2-\frac1{100}<2$ (the second sum telescopes). So the floor is $338551$, choice (B).`
+$$\sum_{n=1}^{100}a_n^2=338{,}350+200+\sum_{n=1}^{100}\frac1{n^2}.$$
+The last sum is more than $1$ and less than $1+\sum_{n=2}^{100}\frac1{n(n-1)}=2-\frac1{100}<2$ (the second sum telescopes). So the floor is $338{,}551$, choice (B).`
     },
     "c-char": {
       kind: "checkpoint",
@@ -538,8 +538,8 @@ __The nearest integer.__ $\lvert\psi\rvert=\frac{\sqrt5-1}2<1$, so $\left\lvert\
 __Look at the differences.__ With $d_n=a_n-a_{n-1}$, the rule $6a_n-6a_{n-1}=5a_{n-1}-5a_{n-2}+20$ says $6d_n=5d_{n-1}+20$. This recurrence of order one has fixed point $20$, and $d_2=1$, so
 $$d_n-20=-19\left(\tfrac56\right)^{n-2}.$$
 __Add them up.__
-$$\begin{aligned}a_{2011}&=a_1+\sum_{n=2}^{2011}d_n\\&=20\cdot2010-19\cdot\frac{1-\left(\frac56\right)^{2010}}{1-\frac56}\\&=40086+114\left(\tfrac56\right)^{2010}.\end{aligned}$$
-Since $\left(\frac56\right)^4=\frac{625}{1296}<\frac12$, the last term is less than $114\cdot2^{-502}$, far below $\frac12$. The nearest integer is $40086$.`
+$$\begin{aligned}a_{2011}&=a_1+\sum_{n=2}^{2011}d_n\\&=20\cdot2010-19\cdot\frac{1-\left(\frac56\right)^{2010}}{1-\frac56}\\&=40{,}086+114\left(\tfrac56\right)^{2010}.\end{aligned}$$
+Since $\left(\frac56\right)^4=\frac{625}{1296}<\frac12$, the last term is less than $114\cdot2^{-502}$, far below $\frac12$. The nearest integer is $40{,}086$.`
     },
     "ex-hmmt07": {
       kind: "example", slug: "2007-hmmt-february-algebra-7",
@@ -620,7 +620,7 @@ $t_n$ grows without bound, and $a_n=2+\frac1{t_n-1}$ decreases to $2$. The other
       kind: "practice", slug: "2022-mbmt-upper-algebra-8",
       answer: "10004+200sqrt(3)", prompt: "Enter the exact value.",
       solution: String.raw`Subtract $1$ from both sides: $x_{n+1}-1=(x_n-1)+2\sqrt{x_n-1}+1=\left(\sqrt{x_n-1}+1\right)^2$. So $y_n=\sqrt{x_n-1}$ satisfies $y_{n+1}=y_n+1$, an arithmetic sequence with $y_0=\sqrt3$. Then $y_{100}=100+\sqrt3$, and
-$$x_{100}=1+\left(100+\sqrt3\right)^2=10004+200\sqrt3.$$`
+$$x_{100}=1+\left(100+\sqrt3\right)^2=10{,}004+200\sqrt3.$$`
     },
     "p-umd23": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-22",
@@ -818,7 +818,7 @@ __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=1
       kind: "practice",
       problem: String.raw`Let $a_0=1$ and $a_{n+1}=2a_n+n$. Find $a_{10}$.`,
       answer: "2037",
-      solution: String.raw`A particular solution $An+B$ needs $A(n+1)+B=2An+2B+n$, so $A=-1$ and $B=A=-1$. Then $a_n=C\cdot2^n-n-1$, and $a_0=1$ gives $C=2$: $a_n=2^{n+1}-n-1$. So $a_{10}=2048-11=2037$. Check: $a_1=2$, $a_2=5$, and the formula gives $4-2=2$ and $8-3=5$.`
+      solution: String.raw`A particular solution $An+B$ needs $A(n+1)+B=2An+2B+n$, so $A=-1$ and $B=A=-1$. Then $a_n=C\cdot2^n-n-1$, and $a_0=1$ gives $C=2$: $a_n=2^{n+1}-n-1$. So $a_{10}=2{,}048-11=2{,}037$. Check: $a_1=2$, $a_2=5$, and the formula gives $4-2=2$ and $8-3=5$.`
     },
     "r-utah26": {
       kind: "practice", slug: "2016-utah-state-math-contest-senior-26",
@@ -839,7 +839,7 @@ __The inequality.__ $R-y>7$ means $\sqrt{1+4a}>13+2y$. For $a=42$, $\sqrt{169}=1
 {{fig:bug-states}}
 
 The fixed point is $\frac13$, and $P_n-\frac13=\left(-\frac12\right)^n\cdot\frac23$. Then
-$$P_{10}=\frac13+\frac23\cdot\frac1{1024}=\frac{1026}{3072}=\frac{171}{512},$$
+$$P_{10}=\frac13+\frac23\cdot\frac1{1{,}024}=\frac{1{,}026}{3{,}072}=\frac{171}{512},$$
 and $m+n=683$.`
     },
     "r-umd21": {
@@ -949,7 +949,7 @@ A truncation stops inside some block $K$, and there $0<V_K<K+3$; so the last ter
 $$V_1=\sum_{k\ge1}\frac k{2^{k-1}}+\frac12\sum_{k\ge1}\frac1{2^{k-1}}=4+1=5.$$
 (The linear solution $V_k=2k+3$ of the block relation gives the same value.)
 
-$u(v)=5$, so $v=1+\frac15=\frac65$, and $\frac pq=\frac{2017\cdot5}6=\frac{10085}6$. These are coprime, and $p+q=10091$.`
+$u(v)=5$, so $v=1+\frac15=\frac65$, and $\frac pq=\frac{2017\cdot5}6=\frac{10{,}085}6$. These are coprime, and $p+q=10{,}091$.`
     }
   },
   review: { title: "Review Problems", items: ["r-aime85", "r-amc08", "r-umd99", "r-smt11", "r-poly", "r-utah26", "r-lehigh00", "r-aime03", "r-umd21", "r-hmmt99", "r-utah17", "r-pumac25", "rp-fibsum", "rp-bound"] },

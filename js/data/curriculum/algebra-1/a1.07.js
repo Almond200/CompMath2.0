@@ -951,7 +951,7 @@ Multiply by $90$: $10h+9h-900=18h$. So $h=900$, choice (B).`
       kind: "practice", slug: "2013-umd-hsmc-part-i-13", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let $r$ be the speed of Road Runner. Then
 $$\frac{100}{r-10}-\frac{100}r=1.$$
-Multiply by $r(r-10)$: $1000=r^2-10r$. So $r=5\pm\sqrt{1025}=5\pm5\sqrt{41}$. The speed is positive, so it is $5+5\sqrt{41}$, choice (A).`
+Multiply by $r(r-10)$: $1{,}000=r^2-10r$. So $r=5\pm\sqrt{1{,}025}=5\pm5\sqrt{41}$. The speed is positive, so it is $5+5\sqrt{41}$, choice (A).`
     },
     "p-10m": {
       kind: "practice", slug: "2010-lehigh-math-contest-21", answer: "5/4", prompt: "Enter a fraction.",
@@ -1276,7 +1276,7 @@ Such numbers exist: $x=4$, $y=2$, $z=3$ gives $\frac21=\frac63=\frac42$.`
       solution: String.raw`Let $r$, $b$ and $d$ be the parts of the sink per minute for the red faucet, the blue faucet and the drain. Then $r-d=\frac15$ and $b-d=\frac1{10}$. The $15$ seconds are $\frac14$ minute, so $r+b=4$.
 
 Add the first two: $r+b-2d=\frac3{10}$. So $2d=\frac{37}{10}$ and $d=\frac{37}{20}$. A third of the sink is emptied in
-$$\frac13\div\frac{37}{20}=\frac{20}{111}\text{ minutes}=\frac{1200}{111}\text{ seconds}.$$
+$$\frac13\div\frac{37}{20}=\frac{20}{111}\text{ minutes}=\frac{1{,}200}{111}\text{ seconds}.$$
 This is about $10.8$ seconds, so the answer is $11$.`
     },
     "ch-99f": {

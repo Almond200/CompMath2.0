@@ -401,7 +401,7 @@ __The table.__ After an even number of seconds Annie is at distance $0$ or $2$, 
 | $d_0$ | $1$ | $2$ | $6$ | $22$ | $86$ | $342$ |
 | $d_2$ | $0$ | $2$ | $10$ | $42$ | $170$ | $682$ |
 
-(The odd columns are $(d_1,d_3)=(2,0),(6,2),(22,10),(86,42),(342,170)$.) So $342$ of the $2^{10}$ equally likely walks end at the start, and the probability is $\dfrac{342}{1024}=\dfrac{171}{512}$.`
+(The odd columns are $(d_1,d_3)=(2,0),(6,2),(22,10),(86,42),(342,170)$.) So $342$ of the $2^{10}$ equally likely walks end at the start, and the probability is $\dfrac{342}{1{,}024}=\dfrac{171}{512}$.`
     },
     "p-red": {
       kind: "practice",
@@ -409,7 +409,7 @@ __The table.__ After an even number of seconds Annie is at distance $0$ or $2$, 
       answer: "4920", prompt: "Enter the number of colorings.",
       solution: String.raw`The state could be the last color, but the three colors other than red play the same role, so merge them ({{ref:thm-merge}}): let $r$ count the colorings ending in red and $n$ those ending in another color. From red there are $3$ arrows into "not red"; from a non-red color there is $1$ arrow into red and $2$ into "not red". So
 $$r'=n,\qquad n'=3r+2n,$$
-starting from $(r,n)=(1,0)$ at the first square. The pairs are $(1,0),(0,3),(3,6),(6,21),(21,60),(60,183),(183,546),(546,1641),(1641,4920)$ for squares $1$ to $9$, and $r_{10}=n_9=4920$.`
+starting from $(r,n)=(1,0)$ at the first square. The pairs are $(1,0),(0,3),(3,6),(6,21),(21,60),(60,183),(183,546),(546,1641),(1641,4920)$ for squares $1$ to $9$, and $r_{10}=n_9=4{,}920$.`
     },
     "p-aime15": {
       kind: "practice", slug: "2015-aime-ii-12",
@@ -651,7 +651,7 @@ The same reasoning works in any strip: the state graph is fixed, so a long walk 
 
 {{fig:tri-grid}}
 
-So, counting move sequences, $o'=n$ and $n'=6o+2n$. From $(o,n)=(1,0)$: $(0,6)$, $(6,12)$, $(12,60)$, $(60,192)$, $(192,744)$. After $5$ moves $192+744=936$ of the $6^5=7776$ sequences stay in the region, and $\dfrac{936}{7776}=\dfrac{13}{108}$, choice (A).`
+So, counting move sequences, $o'=n$ and $n'=6o+2n$. From $(o,n)=(1,0)$: $(0,6)$, $(6,12)$, $(12,60)$, $(60,192)$, $(192,744)$. After $5$ moves $192+744=936$ of the $6^5=7{,}776$ sequences stay in the region, and $\dfrac{936}{7{,}776}=\dfrac{13}{108}$, choice (A).`
     },
     "c-mod3": {
       kind: "checkpoint",
@@ -702,7 +702,7 @@ Each $T$ entry is the sum of both entries with the same $j$ in the previous colu
     "p-chmmc17": {
       kind: "practice", slug: "2017-chmmc-individual-10",
       answer: "1111", prompt: "Enter the number of tuples.",
-      solution: String.raw`The state is the sum so far modulo $7$. From residue $r$, the values $1,\dots,6$ lead to every residue except $r$ itself. So if $N_k$ is the count with residue $t$, then $N_{k+1}(t)=6^k-N_k(t)$. For $t=1$: $N_1=1$, $N_2=6-1=5$, $N_3=36-5=31$, $N_4=216-31=185$, $N_5=1296-185=1111$.`
+      solution: String.raw`The state is the sum so far modulo $7$. From residue $r$, the values $1,\dots,6$ lead to every residue except $r$ itself. So if $N_k$ is the count with residue $t$, then $N_{k+1}(t)=6^k-N_k(t)$. For $t=1$: $N_1=1$, $N_2=6-1=5$, $N_3=36-5=31$, $N_4=216-31=185$, $N_5=1{,}296-185=1111$.`
     },
     "p-bmt24": {
       kind: "practice", slug: "2024-bmt-discrete-math-4",
@@ -747,7 +747,7 @@ __By hand: cut the ring.__ Let $s$ be the total number of off bulbs at the two e
     "r-pumac18": {
       kind: "practice", slug: "2018-pumac-division-a-combinatorics-1",
       answer: "2800", prompt: "Enter the number of colorings.",
-      solution: String.raw`The colors merge by symmetry, and the state is whether the last two dots have the same color ($S$) or not ($D$; this includes the first dot). A new dot of the same color is allowed only from $D$ and gives $S$; a new dot of one of the $4$ other colors gives $D$ from either state. So $S'=D$ and $D'=4(S+D)$, from $(S,D)=(0,5)$. Then $(5,20)$, $(20,100)$, $(100,480)$, $(480,2320)$, and the answer is $480+2320=2800$.`
+      solution: String.raw`The colors merge by symmetry, and the state is whether the last two dots have the same color ($S$) or not ($D$; this includes the first dot). A new dot of the same color is allowed only from $D$ and gives $S$; a new dot of one of the $4$ other colors gives $D$ from either state. So $S'=D$ and $D'=4(S+D)$, from $(S,D)=(0,5)$. Then $(5,20)$, $(20,100)$, $(100,480)$, $(480,2320)$, and the answer is $480+2{,}320=2{,}800$.`
     },
     "r-chmmc18": {
       kind: "practice", slug: "2018-chmmc-individual-9",
@@ -817,7 +817,7 @@ __Avoiding $HHT$.__ Reverse a string and swap $H$ with $T$. This is a bijection 
 
 __One ring.__ No two adjacent greens on a ring of $n$ is a closed walk of $n$ arrows in the two-state graph of {{ref:r-amc15}}, so the count is $\operatorname{tr}T^n=L_n$ with $L_1=1$, $L_2=3$, $L_n=L_{n-1}+L_{n-2}$: $1,3,4,7,11,18,29,47,76,123,199$. A ring of $11$ has $199$ colorings.
 
-The answer is $199^2=39601$.`
+The answer is $199^2=39{,}601$.`
     },
     "ch-aime25": {
       kind: "practice", slug: "2025-aime-ii-10",
@@ -859,11 +859,11 @@ $$e'=2e+a+f,\qquad a'=4e+a,\qquad f'=e.$$
 __The table.__ After the first slice $(e,a,f)=(2,4,1)$, and the box is complete when the profile after slice $8$ is empty:
 
 | slices | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ |
-| $e$ | $2$ | $9$ | $32$ | $121$ | $450$ | $1681$ | $6272$ | $23409$ |
-| $a$ | $4$ | $12$ | $48$ | $176$ | $660$ | $2460$ | $9184$ | |
-| $f$ | $1$ | $2$ | $9$ | $32$ | $121$ | $450$ | $1681$ | |
+| $e$ | $2$ | $9$ | $32$ | $121$ | $450$ | $1{,}681$ | $6{,}272$ | $23{,}409$ |
+| $a$ | $4$ | $12$ | $48$ | $176$ | $660$ | $2{,}460$ | $9{,}184$ | |
+| $f$ | $1$ | $2$ | $9$ | $32$ | $121$ | $450$ | $1{,}681$ | |
 
-The answer is $23409$. Curiously, $9$, $121$, $1681$, $23409$ are the squares of $3$, $11$, $41$, $153$, the $3\times n$ domino counts of {{ref:ex-hmmt99}}; the table computes the numbers but does not explain that.`
+The answer is $23{,}409$. Curiously, $9$, $121$, $1{,}681$, $23{,}409$ are the squares of $3$, $11$, $41$, $153$, the $3\times n$ domino counts of {{ref:ex-hmmt99}}; the table computes the numbers but does not explain that.`
     },
     "ch-aime18b": {
       kind: "practice", slug: "2018-aime-i-12",
@@ -873,7 +873,7 @@ The answer is $23409$. Curiously, $9$, $121$, $1681$, $23409$ are the squares of
 $$x_r'=4x_r+2x_{r-1}+2x_{r-2}.$$
 
 __Two quantities.__ Starting from $(1,0,0)$ the counts at residues $1$ and $2$ stay equal, the total multiplies by $8$ per block, and the difference $d=x_0-x_1$ obeys $d'=(4x_0+2x_2+2x_1)-(4x_1+2x_0+2x_2)=2d$. After $6$ blocks the total is $8^6=2^{18}$ and $d=2^6$, so $x_0=\dfrac{2^{18}+2\cdot2^6}{3}$. The probability is
-$$\frac{x_0}{2^{18}}=\frac{2^{12}+2}{3\cdot2^{12}}=\frac{2^{11}+1}{3\cdot2^{11}}=\frac{683}{2048},$$
+$$\frac{x_0}{2^{18}}=\frac{2^{12}+2}{3\cdot2^{12}}=\frac{2^{11}+1}{3\cdot2^{11}}=\frac{683}{2{,}048},$$
 so $m=683$.`
     },
     "ch-aime18": {

@@ -114,12 +114,12 @@ The product is $\frac{21}{55}\cdot\frac5{14}\cdot\frac34=\frac9{88}$. It does no
     "rv-dice": {
       kind: "review", slug: "2022-amc-12b-12", uses: ["C1.1", "C1.5"],
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`"At least one" and "at least two" together: we count what fails. Each die shows $1,2$ (low), $3,4$ (middle) or $5,6$ (high). There are $6^4=1296$ rolls. A roll fails in one of two ways that cannot both happen.
+      solution: String.raw`"At least one" and "at least two" together: we count what fails. Each die shows $1,2$ (low), $3,4$ (middle) or $5,6$ (high). There are $6^4=1{,}296$ rolls. A roll fails in one of two ways that cannot both happen.
 
 - No die is high: $4^4=256$ rolls.
 - There is a high die, but only one die is not low. So one die is high and three are low: $4\cdot2\cdot2^3=64$ rolls.
 
-Together $320$, and $\frac{320}{1296}=\frac{20}{81}$. The probability is $1-\frac{20}{81}=\frac{61}{81}$, choice (D).`
+Together $320$, and $\frac{320}{1{,}296}=\frac{20}{81}$. The probability is $1-\frac{20}{81}=\frac{61}{81}$, choice (D).`
     },
     "rv-squares": {
       kind: "review", slug: "2026-amc-10b-16", uses: ["C1.1", "C1.3"],
@@ -136,11 +136,11 @@ The sum is $35$, choice (E). If we went around the square instead, the last one 
     "rv-hats": {
       kind: "review", slug: "2025-mbmt-upper-counting-8", uses: ["C1.1", "C1.3", "C1.5"],
       answer: "55/2048", prompt: "Enter a fraction.",
-      solution: String.raw`There are $16$ subsets, so $16^3=4096$ equally likely triples. For a chain of sets it is better to ask each element than each set: in which sets does it lie? In a chain $D\subseteq L\subseteq H$ there are $4$ answers: in none, only in $H$, in $L$ and $H$, or in all three. So $4^4=256$ chains.
+      solution: String.raw`There are $16$ subsets, so $16^3=4{,}096$ equally likely triples. For a chain of sets it is better to ask each element than each set: in which sets does it lie? In a chain $D\subseteq L\subseteq H$ there are $4$ answers: in none, only in $H$, in $L$ and $H$, or in all three. So $4^4=256$ chains.
 
 Equal neighbors are not allowed. With $D=L$ each element has $3$ answers: $3^4=81$ chains. With $L=H$ it is $81$, too. With both, $2^4=16$ chains. By the rule for {{go:C1.3:thm-two|two overlapping sets}} there are
 $$256-81-81+16=110$$
-chains with proper subsets. The probability is $\frac{110}{4096}=\frac{55}{2048}$.`
+chains with proper subsets. The probability is $\frac{110}{4{,}096}=\frac{55}{2{,}048}$.`
     },
     "rv-tosses": {
       kind: "review", uses: ["C1.4", "C1.5"],
@@ -148,7 +148,7 @@ chains with proper subsets. The probability is $\frac{110}{4096}=\frac{55}{2048}
       answer: "1331/1728", prompt: "Enter a fraction.",
       solution: String.raw`The number of dice is random, so we split by it. $k$ heads have the probability $\binom3k\cdot\frac18$, and then no six appears with the probability $\left(\frac56\right)^k$. The sum is
 $$\tfrac18\left(1+3\cdot\tfrac56+3\cdot\tfrac{25}{36}+\tfrac{125}{216}\right).$$
-In the brackets we see the {{go:C1.4:thm-bin|binomial theorem}} for $\left(1+\frac56\right)^3$. So the result is $\left(\frac12\cdot\frac{11}6\right)^3=\left(\frac{11}{12}\right)^3=\frac{1331}{1728}$.
+In the brackets we see the {{go:C1.4:thm-bin|binomial theorem}} for $\left(1+\frac56\right)^3$. So the result is $\left(\frac12\cdot\frac{11}6\right)^3=\left(\frac{11}{12}\right)^3=\frac{1{,}331}{1{,}728}$.
 
 This form shows a shorter way. Think of a die for each toss. A toss brings a six with the probability $\frac12\cdot\frac16=\frac1{12}$, and the three tosses are independent.`
     },
@@ -244,7 +244,7 @@ If we do the exchange twice, we have the old table again. No table stays the sam
 
 Now we have a path of three corners, say $a$, $b$, $c$ with $b$ in the middle. Let $d$ be the fourth corner of their face, and let $a',b',c',d'$ be the opposite corners. Of the five that are left, $d$, $a'$, $b'$ and $c'$ are already joined to a placed cube. They can come at any time. Only $d'$ is not. It needs one of its neighbors $a'$, $c'$ or $d$ before it.
 
-So of the $5!$ orders of the last five cubes, only those are bad in which $d'$ comes before $a'$, $c'$ and $d$. Among these four cubes each one comes first equally often. So $\frac14$ of the orders are bad, and $\frac34\cdot120=90$ are good. Together $8\cdot3\cdot4\cdot90=8640$.`
+So of the $5!$ orders of the last five cubes, only those are bad in which $d'$ comes before $a'$, $c'$ and $d$. Among these four cubes each one comes first equally often. So $\frac14$ of the orders are bad, and $\frac34\cdot120=90$ are good. Together $8\cdot3\cdot4\cdot90=8{,}640$.`
     },
     "rv-buckets": {
       kind: "review", slug: "2018-fermat-contest-24", uses: ["C1.1", "C1.5"],
@@ -307,7 +307,7 @@ First we find $n$. A rook that attacks nobody needs a row and a column for itsel
 With $8$ rooks all are in pairs, and all lines are used. Let $r$ pairs be in a row and $c$ pairs in a column. The rows give $r+2c=6$ and the columns $2r+c=6$. So $r=c=2$.
 
 Now we count the arrangements. We choose the $2$ rows for the row pairs, $\binom62=15$, and the $2$ columns for the column pairs, again $15$. The $4$ other columns are divided between the two row pairs: $\binom42=6$ ways, since the two rows are different. In the same way the $4$ other rows are divided between the two column pairs in $6$ ways. The number is
-$$15\cdot15\cdot6\cdot6=8100.$$`
+$$15\cdot15\cdot6\cdot6=8{,}100.$$`
     },
     "rv-cookie": {
       kind: "review", slug: "2023-bmt-discrete-math-7", uses: ["C1.6", "C1.7"],

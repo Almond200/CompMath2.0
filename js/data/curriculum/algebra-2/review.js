@@ -110,7 +110,7 @@ Find $a_{10}$.`,
 
 The step is $\begin{pmatrix}a_{n+1}\\b_{n+1}\end{pmatrix}=M\begin{pmatrix}a_n\\b_n\end{pmatrix}$ with
 $$\begin{aligned}M&=\begin{pmatrix}1&-\sqrt3\\\sqrt3&1\end{pmatrix}\\&=2\begin{pmatrix}\cos60^\circ&-\sin60^\circ\\\sin60^\circ&\cos60^\circ\end{pmatrix}=2R_{60^\circ}\end{aligned}$$
-({{go:A2.21:thm-rot|rotation matrices}}). So $M^{10}=2^{10}R_{600^\circ}=1024R_{240^\circ}$, which sends $(1,0)$ to $1024\left(\cos240^\circ,\sin240^\circ\right)=\left(-512,-512\sqrt3\right)$. Hence $a_{10}=-512$.
+({{go:A2.21:thm-rot|rotation matrices}}). So $M^{10}=2^{10}R_{600^\circ}=1{,}024R_{240^\circ}$, which sends $(1,0)$ to $1{,}024\left(\cos240^\circ,\sin240^\circ\right)=\left(-512,-512\sqrt3\right)$. Hence $a_{10}=-512$.
 
 __With complex numbers.__ Put $z_n=a_n+b_ni$. The step says $z_{n+1}=\left(1+\sqrt3\,i\right)z_n$, and $1+\sqrt3\,i=2\left(\cos60^\circ+i\sin60^\circ\right)$, so by {{go:A2.20:thm-dm|de Moivre's formula}} $z_{10}=2^{10}\left(\cos600^\circ+i\sin600^\circ\right)=-512-512\sqrt3\,i$.`
     },
@@ -326,8 +326,8 @@ __Reducing powers.__ By induction, $\varphi^n=F_n\varphi+F_{n-1}$ for $n\ge1$, w
 __The system.__ So $a\varphi^{17}+b\varphi^{16}+1=0$ becomes
 $$\left(aF_{17}+bF_{16}\right)\varphi+\left(aF_{16}+bF_{15}+1\right)=0.$$
 The coefficients are integers and $\varphi$ is irrational, so both are $0$:
-$$1597a+987b=0,\qquad987a+610b=-1.$$
-The determinant is $F_{17}F_{15}-F_{16}^2=1$ ({{go:A2.21:thm-fib|Cassini's identity}}), so by Cramer's rule $a=\frac{0\cdot610-987\cdot(-1)}1=987$ and $b=\frac{1597\cdot(-1)-0}1=-1597$. These also make the polynomial vanish at $\psi$, since $\psi$ satisfies the same equation $\psi^2=\psi+1$. So $a=987$.`
+$$1{,}597a+987b=0,\qquad987a+610b=-1.$$
+The determinant is $F_{17}F_{15}-F_{16}^2=1$ ({{go:A2.21:thm-fib|Cassini's identity}}), so by Cramer's rule $a=\frac{0\cdot610-987\cdot(-1)}1=987$ and $b=\frac{1{,}597\cdot(-1)-0}1=-1{,}597$. These also make the polynomial vanish at $\psi$, since $\psi$ satisfies the same equation $\psi^2=\psi+1$. So $a=987$.`
     }
   }
 };

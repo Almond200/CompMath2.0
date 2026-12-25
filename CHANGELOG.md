@@ -1,5 +1,11 @@
 # Changelog
 
+**Commas in large numbers (Claude, 2026-12-25; owner's request).** About 2,100 numbers in the textbooks and on the cards now have a comma, as in $1{,}274$, and the thin spaces are gone.
+
+- *Without a comma, on purpose:* years, exponents and subscripts, lists of numbers, digit strings, numbers in problems about digits or bases, and numbers that a contest statement prints without one. The rule is in CONVENTIONS §2.
+- *Not touched:* Number Theory III, contest statements, and the explanations of contest problems outside the books.
+- Typed answers were already accepted with or without commas.
+
 **One style for spelling, dashes and apostrophes (Claude, 2026-12-25; owner's request).**
 
 - *Titles:* 23 textbook titles had curly apostrophes and 15 had an em dash ("Applications — optimization" is now "Applications: optimization"), as did the cards Engineer's Induction and Trigonometric Sums and Products. The titles were changed in `curriculum/books/`, from which the index and the shelf are generated.

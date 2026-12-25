@@ -306,7 +306,7 @@ So $c=5,11,\ldots,95$, which are $16$ values. Indeed $\frac{x^3-x}6=\binom{x+1}3
       kind: "checkpoint",
       q: String.raw`The running totals are $S_k=k^2$ for $k=0,1,\ldots,10$. Using only them, find $\sum_{k=1}^{10}k\,a_k$.`,
       answer: "715",
-      solution: String.raw`$10S_{10}-(S_1+\cdots+S_9)=1000-285=715$. Directly, $a_k=2k-1$ and $\sum k(2k-1)=2\cdot385-55=715$.`
+      solution: String.raw`$10S_{10}-(S_1+\cdots+S_9)=1{,}000-285=715$. Directly, $a_k=2k-1$ and $\sum k(2k-1)=2\cdot385-55=715$.`
     },
     "c-open2": {
       kind: "checkpoint",
@@ -319,7 +319,7 @@ So $c=5,11,\ldots,95$, which are $16$ values. Indeed $\frac{x^3-x}6=\binom{x+1}3
       kind: "checkpoint",
       q: String.raw`Evaluate $1\cdot1!+2\cdot2!+\cdots+9\cdot9!$.`,
       answer: "3628799",
-      solution: String.raw`$k\cdot k!=(k+1)!-k!$, so the sum telescopes to $10!-1!=3628799$.`
+      solution: String.raw`$k\cdot k!=(k+1)!-k!$, so the sum telescopes to $10!-1!=3{,}628{,}799$.`
     },
     "e-lehigh08": {
       kind: "example",
@@ -446,7 +446,7 @@ __The answer.__ $P_7(-3)+P_6(-4)=129-794=\boxed{-665}$.`
       title: "Rising products",
       answer: "53130",
       problem: String.raw`Evaluate $\displaystyle\sum_{k=1}^{20}k(k+1)(k+2)$.`,
-      solution: String.raw`$k(k+1)(k+2)=6\binom{k+2}3$, and $\sum_{k=1}^{20}\binom{k+2}3=\binom{23}4$ by {{ref:antidiff}}. So the sum is $6\binom{23}4=\dfrac{20\cdot21\cdot22\cdot23}4=\boxed{53130}$.`
+      solution: String.raw`$k(k+1)(k+2)=6\binom{k+2}3$, and $\sum_{k=1}^{20}\binom{k+2}3=\binom{23}4$ by {{ref:antidiff}}. So the sum is $6\binom{23}4=\dfrac{20\cdot21\cdot22\cdot23}4=\boxed{53{,}130}$.`
     },
     "p-smt19": {
       kind: "practice",
@@ -459,15 +459,15 @@ __The answer.__ $P_7(-3)+P_6(-4)=129-794=\boxed{-665}$.`
       slug: "2007-aime-i-11",
       answer: "955",
       solution: String.raw`$b(p)=k$ exactly when $\left(k-\frac12\right)^2<p<\left(k+\frac12\right)^2$, that is $k^2-k+1\le p\le k^2+k$: $2k$ values of $p$. Since $44^2+44=1980\le2007<45^2+45$, the sum is
-$$\begin{aligned}&\sum_{k=1}^{44}2k\cdot k+45\cdot(2007-1980)\\&\quad=2\cdot29370+1215=59955,\end{aligned}$$
-using $\sum_{k=1}^{44}k^2=\frac{44\cdot45\cdot89}6=29370$. The remainder is $\boxed{955}$.`
+$$\begin{aligned}&\sum_{k=1}^{44}2k\cdot k+45\cdot(2007-1980)\\&\quad=2\cdot29{,}370+1215=59{,}955,\end{aligned}$$
+using $\sum_{k=1}^{44}k^2=\frac{44\cdot45\cdot89}6=29{,}370$. The remainder is $\boxed{955}$.`
     },
     "e-aime098": {
       kind: "example",
       slug: "2009-aime-i-8",
       solution: String.raw`__Reverse the order.__ $N=\sum_{0\le i<j\le10}\left(2^j-2^i\right)$. Instead of adding pair by pair, ask how often each power appears. The power $2^k$ is the larger element in $k$ pairs (with $i<k$) and the smaller element in $10-k$ pairs. So
 $$N=\sum_{k=0}^{10}\bigl(k-(10-k)\bigr)2^k=2\sum_{k=0}^{10}k\,2^k-10\sum_{k=0}^{10}2^k.$$
-__Evaluate.__ By shift and subtract (Section A3.7.4), $\sum_{k=0}^{10}k\,2^k=9\cdot2^{11}+2=18434$, and $\sum_{k=0}^{10}2^k=2047$. So $N=36868-20470=16398$, and the remainder is $\boxed{398}$.`
+__Evaluate.__ By shift and subtract (Section A3.7.4), $\sum_{k=0}^{10}k\,2^k=9\cdot2^{11}+2=18{,}434$, and $\sum_{k=0}^{10}2^k=2047$. So $N=36{,}868-20{,}470=16{,}398$, and the remainder is $\boxed{398}$.`
     },
     "e-stress": {
       kind: "example",
@@ -501,7 +501,7 @@ $$\sum_{k=1}^\infty\frac k{2^k}\cdot\frac1{2^k}=\sum_{k=1}^\infty\frac k{4^k}=\f
       hints: [String.raw`Which pairs of positive integers does $d(n)$ count?`],
       solution: String.raw`Group the double sum by products, as described above:
 $$\sum_{n\ge1}\frac{d(n)}{n^2}=\sum_{a,b\ge1}\frac1{a^2b^2}=\left(\sum_{a\ge1}\frac1{a^2}\right)^2=\frac{\pi^4}{36}.$$
-The terms are positive, so the regrouping is safe. So $p(x)=\dfrac{x^4}{36}$; it is the only such polynomial with rational coefficients because $\pi$ is not a root of any nonzero one, as the problem's word "unique" also says. Then $p(6)=\dfrac{1296}{36}=\boxed{36}$.`
+The terms are positive, so the regrouping is safe. So $p(x)=\dfrac{x^4}{36}$; it is the only such polynomial with rational coefficients because $\pi$ is not a root of any nonzero one, as the problem's word "unique" also says. Then $p(6)=\dfrac{1{,}296}{36}=\boxed{36}$.`
     },
     "c-alt": {
       kind: "checkpoint",
@@ -546,7 +546,7 @@ using $\sum\frac n{2^n}=2$ and $\sum\frac1{2^n}=1$. So $S=\boxed6$.`
       answer: "341",
       solution: String.raw`__The filter.__ By {{ref:filter}} with $A(x)=(1+x)^{10}$ and $r=0$, the sum is $\dfrac{2^{10}+2\cos\frac{10\pi}3}3$.
 
-__The cosine.__ $\frac{10\pi}3=2\pi+\frac{4\pi}3$, and $\cos\frac{4\pi}3=-\frac12$. So the sum is $\dfrac{1024-1}3=\boxed{341}$.
+__The cosine.__ $\frac{10\pi}3=2\pi+\frac{4\pi}3$, and $\cos\frac{4\pi}3=-\frac12$. So the sum is $\dfrac{1{,}024-1}3=\boxed{341}$.
 
 __Check.__ $1+120+210+10=341$.`
     },
@@ -561,7 +561,7 @@ __Check.__ $1+120+210+10=341$.`
       title: "Alternating squares",
       answer: "5050",
       problem: String.raw`Evaluate $-1^2+2^2-3^2+4^2-\cdots-99^2+100^2$.`,
-      solution: String.raw`Pair neighbors: $(2j)^2-(2j-1)^2=4j-1$. The sum is $\sum_{j=1}^{50}(4j-1)=4\cdot1275-50=\boxed{5050}$. It equals $1+2+\cdots+100$, because each pair is $(2j)+(2j-1)$.`
+      solution: String.raw`Pair neighbors: $(2j)^2-(2j-1)^2=4j-1$. The sum is $\sum_{j=1}^{50}(4j-1)=4\cdot1{,}275-50=\boxed{5{,}050}$. It equals $1+2+\cdots+100$, because each pair is $(2j)+(2j-1)$.`
     },
     "p-aime14": {
       kind: "practice",
@@ -673,7 +673,7 @@ So $c-a=1$, $b=c$ and $2a=b$, giving $a=1$, $b=c=2$. Check: $(1-x)(x^2+2x+2)=2-x
       title: "Summing a column of Pascal's triangle",
       answer: "1330",
       problem: String.raw`Evaluate $\dbinom22+\dbinom32+\dbinom42+\cdots+\dbinom{20}2$.`,
-      solution: String.raw`By Pascal's rule $\binom j2=\binom{j+1}3-\binom j3$, and the sum telescopes to $\binom{21}3-\binom23=\binom{21}3=\boxed{1330}$.`
+      solution: String.raw`By Pascal's rule $\binom j2=\binom{j+1}3-\binom j3$, and the sum telescopes to $\binom{21}3-\binom23=\binom{21}3=\boxed{1{,}330}$.`
     },
     "r-own-geo": {
       kind: "practice",
@@ -693,7 +693,7 @@ So $c-a=1$, $b=c$ and $2a=b$, giving $a=1$, $b=c=2$. Check: $(1-x)(x^2+2x+2)=2-x
       slug: "1992-ahsme-21",
       prompt: "Enter the letter of your choice.",
       answer: "A",
-      solution: String.raw`The running totals of the new sequence are $1$, then $1+S_1,1+S_2,\ldots,1+S_{99}$. Their sum is $100+(S_1+\cdots+S_{99})=100+99\cdot1000=99100$, and the Cesàro sum is $991$, choice $\boxed{\text{(A)}}$.`
+      solution: String.raw`The running totals of the new sequence are $1$, then $1+S_1,1+S_2,\ldots,1+S_{99}$. Their sum is $100+(S_1+\cdots+S_{99})=100+99\cdot1000=99{,}100$, and the Cesàro sum is $991$, choice $\boxed{\text{(A)}}$.`
     },
     "h-smt22": {
       kind: "practice",

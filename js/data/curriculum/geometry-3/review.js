@@ -155,7 +155,7 @@ $$\begin{aligned}y-z&=\frac{c-b}2-\frac i2(2a-b-c)\\&=i\left(\frac{b+c-2a}2-\fra
 so $YZ$ is $AX$ turned through $90^\circ$ ({{go:G3.8:tests|the perpendicular test}}): $YZ=AX$ and $YZ\perp AX$. In the same way $ZX=BY$ and $XY=CZ$.
 
 __Heron.__ So $XYZ$ has sides $6$, $7$, $8$, and with $s=\frac{21}2$ its area is
-$$\sqrt{\tfrac{21}2\cdot\tfrac92\cdot\tfrac72\cdot\tfrac52}=\frac{\sqrt{6615}}4=\frac{21\sqrt{15}}4.$$
+$$\sqrt{\tfrac{21}2\cdot\tfrac92\cdot\tfrac72\cdot\tfrac52}=\frac{\sqrt{6{,}615}}4=\frac{21\sqrt{15}}4.$$
 
 __In transformations.__ The identity $y-z=i(x-a)$ says that a quarter-turn carries segment $AX$ onto segment $ZY$, so the two are related by a rotation through $90^\circ$ about some center ({{go:G3.4:direct|the map of one ordered segment onto another}}). Locating that center is unnecessary here: the lengths are all the problem asks for.
 
@@ -255,14 +255,14 @@ Here $s=9$, $s-b=3$, $s-c=4$, $\sin^2\frac B2=\frac{(s-a)(s-c)}{ac}=\frac8{35}$ 
       answer: "24200", prompt: "Enter the area.",
       solution: String.raw`Three vertices on two circles: two of them share a circle. The useful case is a leg that is a chord, and an auxiliary construction, the foot of the perpendicular from the center to that chord, turns the area into twice the area of a triangle at the center, which is easy to bound.
 
-__Two vertices on one circle.__ Call that circle's center $O$ and radius $\rho$. If the two are the ends of the hypotenuse, the hypotenuse is a chord, at most $2\rho\le200$, and a right triangle with hypotenuse $h$ has area at most $\frac{h^2}4\le10000$.
+__Two vertices on one circle.__ Call that circle's center $O$ and radius $\rho$. If the two are the ends of the hypotenuse, the hypotenuse is a chord, at most $2\rho\le200$, and a right triangle with hypotenuse $h$ has area at most $\frac{h^2}4\le10{,}000$.
 
 __A leg as a chord.__ Otherwise the two are the right-angle vertex $R$ and a vertex $Q$; let $P$ be the third. The chord $RQ$ is perpendicular to $RP$, and its half-length is the projection of $\overrightarrow{RO}$ on the direction of $RQ$, which is the distance from $O$ to line $RP$. So
 $$\begin{aligned}[PQR]&=\tfrac12\,RP\cdot RQ=RP\cdot d(O,RP)\\&=2[ORP]=OR\cdot OP\sin\angle ROP\\&\le\rho\cdot OP.\end{aligned}$$
 
-__The bound.__ With $O$ the center of the circle of radius $100$, $OP\le100+71+71=242$ (the far end of the small circle), giving $24200$; $P$ on the large circle gives at most $100\cdot200$. With $O$ the center of the small circle, $OP\le71+200$, giving $71\cdot271=19241$. So the area is at most $24200$.
+__The bound.__ With $O$ the center of the circle of radius $100$, $OP\le100+71+71=242$ (the far end of the small circle), giving $24{,}200$; $P$ on the large circle gives at most $100\cdot200$. With $O$ the center of the small circle, $OP\le71+200$, giving $71\cdot271=19{,}241$. So the area is at most $24{,}200$.
 
-__Equality.__ Take $P$ at the far end of the small circle's diameter on the line of centers, $R$ on the large circle with $OR\perp OP$, and $Q$ the second point where the perpendicular to $RP$ at $R$ meets the large circle. Every inequality above is then an equality, so the largest area is $24200$. A bound is an answer only once a configuration attains it.
+__Equality.__ Take $P$ at the far end of the small circle's diameter on the line of centers, $R$ on the large circle with $OR\perp OP$, and $Q$ the second point where the perpendicular to $RP$ at $R$ meets the large circle. Every inequality above is then an equality, so the largest area is $24{,}200$. A bound is an answer only once a configuration attains it.
 
 {{fig:review-hmmt21}}`
     },

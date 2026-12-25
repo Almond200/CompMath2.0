@@ -692,7 +692,7 @@ __What the midpoint gives.__ Let $O$ be the center of $\Omega$. The perpendicula
 
 __The power of $B$ with respect to $\Omega$.__ $B$ is inside $\Omega$, so by the {{ref:cor-inside}} $BA\cdot BD=123^2-OB^2=123^2-122^2=245$. But $BA\cdot BD=k\cdot5k=5k^2$, so $k^2=49$, $k=7$ and the chord is $6k=42$.
 
-__Checking the configuration.__ With $k=7$, $C$ is the chord's midpoint, so $OC^2=123^2-21^2=14688$, and $OB^2=OC^2+CB^2=14688+14^2=14884=122^2$. Consistent. (In the excluded case $C=O$, the same ratio conditions give the diameter $246$.)`
+__Checking the configuration.__ With $k=7$, $C$ is the chord's midpoint, so $OC^2=123^2-21^2=14{,}688$, and $OB^2=OC^2+CB^2=14{,}688+14^2=14{,}884=122^2$. Consistent. (In the excluded case $C=O$, the same ratio conditions give the diameter $246$.)`
     },
     "ch3": {
       kind: "practice", slug: "2024-aime-i-5",
@@ -779,7 +779,7 @@ __The equation.__ $AP\cdot AM=\left(\tfrac12\right)^2$, so $AP=\dfrac{1/4}{\sqrt
 
 __Finding $CA$.__ $AB$ is a diameter, so $\angle ADB=90^\circ$; and $\angle ABC=90^\circ$ because $BC$ is tangent at $B$. In the right triangle $ABC$, $BD$ is the altitude to the hypotenuse, so $AB^2=AD\cdot AC$ (G1.4.3): $36^2=24\cdot AC$ and $AC=54$.
 
-Hence $CD=54-24=30$, so $CB^2=30\cdot54=1620$ and $CB=18\sqrt5$. Check: $AC^2-AB^2=2916-1296=1620$.
+Hence $CD=54-24=30$, so $CB^2=30\cdot54=1{,}620$ and $CB=18\sqrt5$. Check: $AC^2-AB^2=2{,}916-1{,}296=1{,}620$.
 
 {{fig:p-smt12}}`
     },
@@ -855,7 +855,7 @@ __The inside point $D$.__ $D$ is on chord $CE$, so $DC\cdot DE=r^2-OD^2$: $3\cdo
 {{fig:equilateral-tangent}}
 
 __Solving without squaring twice.__ Let $u=BT$ and $v=CT$. Then $u^2-v^2=s(s-10)-s(s-11)=s$ and $u+v=s$, so $u-v=1$ and $u=\tfrac{s+1}{2}$. Substituting into $u^2=s(s-10)$: $(s+1)^2=4s^2-40s$, that is, $3s^2-42s-1=0$, so
-$$s=\frac{42+\sqrt{1776}}{6}=7+\frac{2\sqrt{111}}{3}$$
+$$s=\frac{42+\sqrt{1{,}776}}{6}=7+\frac{2\sqrt{111}}{3}$$
 (the other root is negative).
 
 __Check.__ $s\approx 14.02>11$, so $E$ and $F$ are on the sides, and $u\approx7.51$, $v\approx6.51$ are positive with $u+v=s$.`
@@ -897,7 +897,7 @@ __Check.__ With $T=(0,0)$, $\ell$ the $x$-axis and $P=(5,12)$, the center is $(0
     "rv-hmmt02": {
       kind: "practice", slug: "2002-hmmt-february-geometry-9",
       answer: "41", prompt: String.raw`Enter $OC$.`,
-      solution: String.raw`$C$ is outside the circle on line $AB$, so $CB\cdot CA=OC^2-OA^2$: $28\cdot52=1456=OC^2-225$, so $OC^2=1681$ and $OC=41$ ({{ref:fig:rv-hmmt02}}).
+      solution: String.raw`$C$ is outside the circle on line $AB$, so $CB\cdot CA=OC^2-OA^2$: $28\cdot52=1{,}456=OC^2-225$, so $OC^2=1{,}681$ and $OC=41$ ({{ref:fig:rv-hmmt02}}).
 
 {{fig:rv-hmmt02}}`
     },
@@ -975,7 +975,7 @@ __Check.__ With $A=(0,0)$, $B=(6,0)$ and $C=(0,6\sqrt3)$: $X=(4,2\sqrt3)$, $Y=(\
 
 __The midpoint.__ The circles are distinct, so $P\ne Q$, and $M$ is the midpoint of $PQ$: $MP=210$. Hence $MA\cdot MB=210^2$.
 
-__The ratio.__ The heights of $A$ and $B$ above the axis are $12$ and $3$, and $M$ is on the axis, so by similar triangles $MA=4\,MB$. Then $4\,MB^2=44100$, $MB=105$, $MA=420$ and $AB=MA-MB=315$.`
+__The ratio.__ The heights of $A$ and $B$ above the axis are $12$ and $3$, and $M$ is on the axis, so by similar triangles $MA=4\,MB$. Then $4\,MB^2=44{,}100$, $MB=105$, $MA=420$ and $AB=MA-MB=315$.`
     },
     "ch-aime23": {
       kind: "practice", slug: "2023-aime-ii-9",

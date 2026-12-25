@@ -316,7 +316,7 @@ __Realness decides.__ For $c=\frac{10}3$, $ab=6$ while $a+b=-3$; since $9<24$, $
 - $s=4$, $p=-3$: $a^2+b^2=22$, $a^4+b^4=22^2-2\cdot9=466$, and $(a^4+1)(b^4+1)=81+466+1=548$.
 - $s=-4$, $p=5$: $a^2+b^2=6$, $a^4+b^4=36-50=-14$, and the value is $625-14+1=612$.
 
-Complex numbers are allowed, so both cases occur. The sum is $548+612=\boxed{1160}$.`
+Complex numbers are allowed, so both cases occur. The sum is $548+612=\boxed{1{,}160}$.`
     },
     "p-smt21": {
       kind: "practice",
@@ -342,8 +342,8 @@ __The range of $g$.__ $g\ge0$ there, with $g(0)=g(3)=0$. On $[0,3]$, AM–GM giv
       answer: "40",
       problem: String.raw`Numbers $x$, $y$, $z$ have $e_1=7$, $e_2=14$, $e_3=8$. Without finding them, find the two possible values of $x^2y+y^2z+z^2x$, and give the larger.`,
       solution: String.raw`By {{ref:cyclic}}, $A+B=7\cdot14-3\cdot8=74$ and
-$$AB=14^3+7^3\cdot8-6\cdot7\cdot14\cdot8+9\cdot8^2=1360.$$
-So $A$ and $B$ are the roots of $T^2-74T+1360=(T-34)(T-40)$. The cyclic sum is $34$ or $40$ depending on the cyclic order, and the larger is $\boxed{40}$. For the order $(1,2,4)$, part 3 gives $A-B=-(1-2)(2-4)(4-1)=-6$, so $A=34$, as the opening found. As a check, $(A-B)^2=74^2-4\cdot1360=36$.`
+$$AB=14^3+7^3\cdot8-6\cdot7\cdot14\cdot8+9\cdot8^2=1{,}360.$$
+So $A$ and $B$ are the roots of $T^2-74T+1{,}360=(T-34)(T-40)$. The cyclic sum is $34$ or $40$ depending on the cyclic order, and the larger is $\boxed{40}$. For the order $(1,2,4)$, part 3 gives $A-B=-(1-2)(2-4)(4-1)=-6$, so $A=34$, as the opening found. As a check, $(A-B)^2=74^2-4\cdot1{,}360=36$.`
     },
     "c-equal": {
       kind: "checkpoint",

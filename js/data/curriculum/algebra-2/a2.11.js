@@ -380,11 +380,11 @@ So $x=\frac43$ inches: choice (d).`
     "ex-smt22": {
       kind: "example", slug: "2022-smt-algebra-5",
       title: "Splitting a term",
-      solution: String.raw`__The target.__ Since $xyz=10$, the expression is $1000-\left(3x^4+12y^2+12z^4\right)$, so we must minimize $3x^4+12y^2+12z^4$.
+      solution: String.raw`__The target.__ Since $xyz=10$, the expression is $1{,}000-\left(3x^4+12y^2+12z^4\right)$, so we must minimize $3x^4+12y^2+12z^4$.
 
-__Split.__ The product of the three terms is $432x^4y^2z^4$, which is not constant. Split $12y^2$ into two equal halves: the four terms $3x^4$, $6y^2$, $6y^2$, $12z^4$ have product $3\cdot6\cdot6\cdot12\,x^4y^4z^4=1296\cdot10^4$. By {{ref:thm-opt}},
-$$3x^4+12y^2+12z^4\ge4\sqrt[4]{1296\cdot10^4}=4\cdot60=240.$$
-__Equality.__ All four terms equal $60$: $x^4=20$, $y^2=10$, $z^4=5$. Then $\lvert xyz\rvert=\sqrt[4]{20}\cdot\sqrt{10}\cdot\sqrt[4]5=\sqrt{10}\cdot\sqrt{10}=10$, and positive signs give $xyz=10$. The maximum is $1000-240=760$.
+__Split.__ The product of the three terms is $432x^4y^2z^4$, which is not constant. Split $12y^2$ into two equal halves: the four terms $3x^4$, $6y^2$, $6y^2$, $12z^4$ have product $3\cdot6\cdot6\cdot12\,x^4y^4z^4=1{,}296\cdot10^4$. By {{ref:thm-opt}},
+$$3x^4+12y^2+12z^4\ge4\sqrt[4]{1{,}296\cdot10^4}=4\cdot60=240.$$
+__Equality.__ All four terms equal $60$: $x^4=20$, $y^2=10$, $z^4=5$. Then $\lvert xyz\rvert=\sqrt[4]{20}\cdot\sqrt{10}\cdot\sqrt[4]5=\sqrt{10}\cdot\sqrt{10}=10$, and positive signs give $xyz=10$. The maximum is $1{,}000-240=760$.
 
 __Why split $y^2$.__ We needed exponents that match: $x^4$ and $z^4$ have exponent $4$, and two copies of $y^2$ make $y^4$.`
     },
@@ -431,8 +431,8 @@ Equality needs $\frac{18b}a=\frac{8a}b$, that is, $\frac ba=\frac23$, and then $
     "p-gmy26": {
       kind: "practice", slug: "2026-girls-in-math-at-yale-individual-3",
       answer: "240", prompt: "Enter the price in dollars.",
-      solution: String.raw`With legs of height $h$ and a tabletop $a\times b$, the wire has length $4h+2a+2b$, and $abh\ge500$ ({{ref:fig:p-gmy26}}). The three terms $4h$, $2a$, $2b$ have product $16abh\ge8000$, so by {{ref:thm-opt}}
-$$4h+2a+2b\ge3\sqrt[3]{8000}=60.$$
+      solution: String.raw`With legs of height $h$ and a tabletop $a\times b$, the wire has length $4h+2a+2b$, and $abh\ge500$ ({{ref:fig:p-gmy26}}). The three terms $4h$, $2a$, $2b$ have product $16abh\ge8{,}000$, so by {{ref:thm-opt}}
+$$4h+2a+2b\ge3\sqrt[3]{8{,}000}=60.$$
 Equality needs $4h=2a=2b=20$: $h=5$ and $a=b=10$, a volume of exactly $500$. So the wire costs at least $4\cdot60=240$ dollars.
 
 {{fig:p-gmy26}}`
@@ -518,7 +518,7 @@ __A second route.__ Apply {{ref:ex-sq}} twice: first to $a^2,b^2,c^2$, which giv
     "r-utah15": {
       kind: "practice", slug: "2015-utah-state-math-contest-senior-25",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The three pair sums add up to $4+5+\dots+9=39$, so their product is at most $13^3=2197$, and the pairs $(4,9)$, $(5,8)$, $(6,7)$ attain it. That is more than $2100$: choice (e).`
+      solution: String.raw`The three pair sums add up to $4+5+\dots+9=39$, so their product is at most $13^3=2{,}197$, and the pairs $(4,9)$, $(5,8)$, $(6,7)$ attain it. That is more than $2{,}100$: choice (e).`
     },
     "r-amc16b": {
       kind: "practice", slug: "2016-amc-10b-17",

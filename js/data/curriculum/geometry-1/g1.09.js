@@ -740,7 +740,7 @@ The new level is $42$ cm, so nothing spills.`
     },
     "p-corner": {
       kind: "practice", slug: "2003-amc-10a-3", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Eight cubes with volume $27$ are removed ({{ref:fig:p-corner}}). They do not overlap, because every edge is at least $8$ and two cubes take only $6$ of it. So $216$ of $15\cdot10\cdot8=1200$ is removed, which is $18\%$, choice (D).
+      solution: String.raw`Eight cubes with volume $27$ are removed ({{ref:fig:p-corner}}). They do not overlap, because every edge is at least $8$ and two cubes take only $6$ of it. So $216$ of $15\cdot10\cdot8=1{,}200$ is removed, which is $18\%$, choice (D).
 
 {{fig:p-corner}}`
     },
@@ -1044,7 +1044,7 @@ Choice (A) turns the argument around: we know the $13$ only after using the righ
 
 We want the surface area $2(ab+bc+ca)$, and we do not need the edges for that. Square the sum:
 $$(a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca).$$
-So the surface area is $35^2-21^2=1225-441=784$, choice (B).
+So the surface area is $35^2-21^2=1{,}225-441=784$, choice (B).
 
 {{fig:ex-140}}`
     },
@@ -1150,7 +1150,7 @@ From $P$ there are three face diagonals, one on each face at $P$. The ends of an
 
 From $Y$ to $Z$ we go half the length and half the width of the box, and not up or down. So $YZ^2=\frac{a^2+b^2}4$, and the other two sides are similar. This gives, in some order,
 $$a^2+b^2=64,\quad b^2+c^2=100,\quad c^2+a^2=144.$$
-The sum of all three is $308$, so $a^2+b^2+c^2=154$. Then $c^2=90$, $a^2=54$, $b^2=10$. The volume is $\sqrt{90\cdot54\cdot10}=\sqrt{48600}=90\sqrt6$, choice (C).`
+The sum of all three is $308$, so $a^2+b^2+c^2=154$. Then $c^2=90$, $a^2=54$, $b^2=10$. The volume is $\sqrt{90\cdot54\cdot10}=\sqrt{48{,}600}=90\sqrt6$, choice (C).`
     },
     "p-far": {
       kind: "practice", slug: "1987-aime-2", answer: "137", prompt: "Enter a number.",
@@ -1208,9 +1208,9 @@ In step $8$, $A$ goes east and $B$ goes west. The difference becomes $7$, $7$, $
 
 {{fig:fold11}}
 
-Triangle $SCD$ is isosceles with $NC=60$, so $SN^2=6400-3600=2800$. In the paper, $MN=80$. By symmetry, $H$ is on $MN$. Let $HM=x$. The triangles $SHM$ and $SHN$ have right angles at $H$ and share $SH$:
-$$3600-x^2=2800-(80-x)^2.$$
-This gives $3600=2800-6400+160x$, so $x=\frac{7200}{160}=45$.`
+Triangle $SCD$ is isosceles with $NC=60$, so $SN^2=6{,}400-3{,}600=2{,}800$. In the paper, $MN=80$. By symmetry, $H$ is on $MN$. Let $HM=x$. The triangles $SHM$ and $SHN$ have right angles at $H$ and share $SH$:
+$$3{,}600-x^2=2{,}800-(80-x)^2.$$
+This gives $3{,}600=2{,}800-6{,}400+160x$, so $x=\frac{7{,}200}{160}=45$.`
     },
     "p-amc06o": {
       kind: "practice", slug: "2006-amc-10a-24", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1540,7 +1540,7 @@ In a regular tetrahedron with edge $1$, the foot of the height is the center of 
     },
     "p-drain": {
       kind: "practice", slug: "1998-hmmt-february-geometry-4", answer: "1/pi", prompt: "Enter an exact value.",
-      solution: String.raw`In one second, $100\cdot100\cdot1=10000$ cm³ of water leave the cube ({{ref:fig:p-drain}}). In the cylinder this is a layer over the area $\pi\cdot100^2=10000\pi$ cm². So the level rises by $\frac1\pi$ cm each second.
+      solution: String.raw`In one second, $100\cdot100\cdot1=10{,}000$ cm³ of water leave the cube ({{ref:fig:p-drain}}). In the cylinder this is a layer over the area $\pi\cdot100^2=10{,}000\pi$ cm². So the level rises by $\frac1\pi$ cm each second.
 
 {{fig:p-drain}}`
     },
@@ -1567,7 +1567,7 @@ Without the cone, this is the fraction of the height, choice (B).`
     "p-bmt4": {
       kind: "practice", slug: "2013-bmt-geometry-4", answer: "7776", prompt: "Enter a number.",
       solution: String.raw`Let the edges be $a$ and $b$. Then $a^3=6b^2$ and $6a^2=6b$, so $b=a^2$. The first equation becomes $a^3=6a^4$, so $a=\frac16$ and $b=\frac1{36}$. The ratio is
-$$\frac{6a^2}{b^3}=\frac{6b}{b^3}=\frac6{b^2}=6\cdot36^2=7776.$$`
+$$\frac{6a^2}{b^3}=\frac{6b}{b^3}=\frac6{b^2}=6\cdot36^2=7{,}776.$$`
     },
     "p-dual": {
       kind: "practice", slug: "2006-columbus-state-tournament-54", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1833,7 +1833,7 @@ The increase is $\frac4{24}\approx16.7\%$, closest to $17$, choice (C).`
     },
     "p-1000": {
       kind: "practice", slug: "1973-ahsme-2", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Count the opposite. The cubes with no paint form a cube with edge $8$, and there are $512$. So $1000-512=488$ have at least one painted face, choice (C).`
+      solution: String.raw`Count the opposite. The cubes with no paint form a cube with edge $8$, and there are $512$. So $1{,}000-512=488$ have at least one painted face, choice (C).`
     },
     "p-cake": {
       kind: "practice", slug: "2020-amc-8-9", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1918,7 +1918,7 @@ The total is $144+48=192$, choice (E).`
       kind: "practice", slug: "1990-ahsme-10", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`From one point we can see at most three faces of the cube, and these three meet at a corner ({{ref:fig:p-see}}). They have $3\cdot121=363$ squares. But cubes on the three common edges are seen twice: subtract $3\cdot11=33$. The corner cube was counted three times and subtracted three times, so add $1$. This gives $331$, choice (D).
 
-Check it in another way: the cubes that are not seen form a cube with edge $10$, and $1331-1000=331$.
+Check it in another way: the cubes that are not seen form a cube with edge $10$, and $1{,}331-1{,}000=331$.
 
 {{fig:p-see}}`
     },
@@ -2043,8 +2043,8 @@ The cone holds $\frac13\pi\cdot8r^2\cdot8r=\frac{64}3\pi r^3$. The spheres take 
 The plane through $G$, $P$ and $K$ is a plane of symmetry of the pyramid. So the foot of the perpendicular from $G$ to the triangle $PFM$ is on $PK$. In the triangle $PGK$ the angle at $G$ is right, $GK=100\sqrt2$, and the altitude to $PK$ is $100$.
 
 Let $GP=x$. The area of $PGK$, calculated in two ways, gives
-$$100\sqrt2\,x=100\sqrt{x^2+20000}.$$
-So $2x^2=x^2+20000$ and $x=100\sqrt2\approx141.4$. Then $HP\approx200-141.4=58.6$, closest to $59$, choice (D).`
+$$100\sqrt2\,x=100\sqrt{x^2+20{,}000}.$$
+So $2x^2=x^2+20{,}000$ and $x=100\sqrt2\approx141.4$. Then $HP\approx200-141.4=58.6$, closest to $59$, choice (D).`
     },
     "ch-leash": {
       kind: "practice", slug: "2015-pumac-division-b-geometry-4", answer: "14", prompt: "Enter a number.",

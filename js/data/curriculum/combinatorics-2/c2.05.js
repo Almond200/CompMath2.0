@@ -227,7 +227,7 @@ Person $1$ receives some other person's object, say person $j$'s: $n-1$ choices 
 The second form follows by induction: if $D_{n-1}=(n-1)D_{n-2}+(-1)^{n-1}$, then $D_n=(n-1)D_{n-1}+(n-1)D_{n-2}=(n-1)D_{n-1}+D_{n-1}-(-1)^{n-1}=nD_{n-1}+(-1)^n$.
 
 | $n$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |
-| $D_n$ | $1$ | $0$ | $1$ | $2$ | $9$ | $44$ | $265$ | $1854$ |
+| $D_n$ | $1$ | $0$ | $1$ | $2$ | $9$ | $44$ | $265$ | $1{,}854$ |
 
 Inclusion–exclusion gives a formula, $D_n=n!\sum_{k=0}^n\frac{(-1)^k}{k!}$; the formula shows that $D_n$ is the integer nearest $\frac{n!}e$ for $n\ge1$, and the recurrence gives the table faster.
 
@@ -321,7 +321,7 @@ Chapter C2.6 makes the table a general method: it asks what must be recorded at 
 
 __One row.__ A $1\times10$ strip tiled by $1\times1$ and $1\times2$ tiles: the last tile has length $1$ or $2$, so the counts satisfy the domino recurrence, $1,1,2,3,5,\dots$, and the strip of length $10$ has $89$ tilings.
 
-So the count is $89^2=7921$. A recurrence for the whole $2\times n$ grid would also work, but it needs states for a half-filled column; noticing the independence makes them unnecessary.`
+So the count is $89^2=7{,}921$. A recurrence for the whole $2\times n$ grid would also work, but it needs states for a half-filled column; noticing the independence makes them unnecessary.`
     },
     "p-amc8": {
       kind: "practice", slug: "2010-amc-8-25",
@@ -672,9 +672,9 @@ __The pattern.__ Exactly $j$ fixed points: $\binom njD_{n-j}$ permutations.`
     },
     "p-hats": {
       kind: "practice",
-      problem: String.raw`Eight guests check their hats, which are returned at random. Given that $D_7=1854$, what is the probability that no guest gets the right hat? Enter it as a fraction in lowest terms.`,
+      problem: String.raw`Eight guests check their hats, which are returned at random. Given that $D_7=1{,}854$, what is the probability that no guest gets the right hat? Enter it as a fraction in lowest terms.`,
       answer: "2119/5760",
-      solution: String.raw`By the second form of {{ref:thm-derange}}, $D_8=8D_7+(-1)^8=8\cdot1854+1=14833$, so the probability is $\dfrac{14833}{8!}=\dfrac{14833}{40320}$. Here $14833=7\cdot13\cdot163$ and $40320=2^7\cdot3^2\cdot5\cdot7$, so the fraction reduces to $\dfrac{2119}{5760}$. It is already within $10^{-5}$ of $\frac1e\approx0.36788$.`
+      solution: String.raw`By the second form of {{ref:thm-derange}}, $D_8=8D_7+(-1)^8=8\cdot1{,}854+1=14{,}833$, so the probability is $\dfrac{14{,}833}{8!}=\dfrac{14{,}833}{40{,}320}$. Here $14{,}833=7\cdot13\cdot163$ and $40{,}320=2^7\cdot3^2\cdot5\cdot7$, so the fraction reduces to $\dfrac{2{,}119}{5{,}760}$. It is already within $10^{-5}$ of $\frac1e\approx0.36788$.`
     },
     "c-runs": {
       kind: "checkpoint",
@@ -833,7 +833,7 @@ __A check by runs.__ With $k$ blocks, of total length $18-k$, each $1$ or $2$: $
 
 __The recurrence.__ Let $a_n$ and $c_n$ be the probabilities of being at $A$ and at the opposite vertex after $n$ moves; the ant is in the middle with probability $1-a_n-c_n$. Then $a_{n+1}=c_{n+1}=\tfrac14(1-a_n-c_n)$. From the first move on, $a_n=c_n$, so $a_{n+1}=\tfrac14(1-2a_n)$ with $a_1=0$.
 
-__The table.__ $a_2=\tfrac14$, $a_3=\tfrac18$, $a_4=\tfrac3{16}$, $a_5=\tfrac5{32}$, $a_6=\tfrac{11}{64}$, $a_7=\tfrac{21}{128}$, $a_8=\tfrac{43}{256}$, $a_9=\tfrac{85}{512}$, $a_{10}=\tfrac{171}{1024}$. (The values approach $\tfrac16$, as they must: in the long run each of the six vertices is equally likely.)`
+__The table.__ $a_2=\tfrac14$, $a_3=\tfrac18$, $a_4=\tfrac3{16}$, $a_5=\tfrac5{32}$, $a_6=\tfrac{11}{64}$, $a_7=\tfrac{21}{128}$, $a_8=\tfrac{43}{256}$, $a_9=\tfrac{85}{512}$, $a_{10}=\tfrac{171}{1{,}024}$. (The values approach $\tfrac16$, as they must: in the long run each of the six vertices is equally likely.)`
     },
     "ch-hmmt22": {
       kind: "practice", slug: "2022-hmmt-february-combinatorics-3",

@@ -487,7 +487,7 @@ Arjun wins in all four cases, so Beth can win only with $(6,2,1)$, choice (B). T
       problem: String.raw`Two players take turns removing stones from a pile of $n$ stones. The number removed must be a power of $2$, that is, $1,2,4,8,\dots$, and whoever takes the last stone wins. For how many of the integers $n=1,2,\dots,1000$ can the second player force a win?`,
       solution: String.raw`Small cases give the losing sizes $0,3,6,9$. The set of moves is infinite, so the theorem about repeating marks does not apply, and the pattern needs its own proof.
 
-No power of $2$ is divisible by $3$, so no move leads from a multiple of $3$ to a multiple of $3$. From any other size, removing $1$ or $2$ stones leaves a multiple of $3$. So the losing sizes are exactly the multiples of $3$, and there are $333$ of them from $1$ to $1000$.`
+No power of $2$ is divisible by $3$, so no move leads from a multiple of $3$ to a multiple of $3$. From any other size, removing $1$ or $2$ stones leaves a multiple of $3$. So the losing sizes are exactly the multiples of $3$, and there are $333$ of them from $1$ to $1{,}000$.`
     },
     "ch-hmmt11": {
       kind: "practice", slug: "2011-hmmt-february-algebra-and-combinatorics-10", answer: "4022", prompt: "Enter a number.",

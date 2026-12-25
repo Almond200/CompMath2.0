@@ -203,7 +203,7 @@ A statement claims something for all integers, all triangles, or all functions, 
 3. Check that the candidate satisfies every hypothesis.
 4. Show by direct computation that the conclusion fails.
 
-The polynomial $n^2 + n + 41$ is prime for $n = 0, 1, \ldots, 39$, yet $n = 40$ gives $1600 + 40 + 41 = 1681 = 41^2$.
+The polynomial $n^2 + n + 41$ is prime for $n = 0, 1, \ldots, 39$, yet $n = 40$ gives $1{,}600 + 40 + 41 = 1{,}681 = 41^2$.
 
 ## Why it works
 A statement about all objects is false exactly when at least one object fails it, so exhibiting one such object settles the question.

@@ -732,8 +732,8 @@ Let the crease be at height $y$. The tip was $H-y$ above the crease, and it is n
 {{fig:city}}
 
 Two right triangles share the angle at the tree. The small one has legs $30$ and $\frac s2$ (from the gate to the corner). The large one has legs $30+s+30$ and $1485$. So
-$$\frac{s/2}{30}=\frac{1485}{s+60},\qquad s(s+60)=89100.$$
-Try the choices: $270\cdot330=89100$. The city is $270$ by $270$ meters, choice (C). A larger $s$ makes the left side larger, so there is no other positive solution.`
+$$\frac{s/2}{30}=\frac{1485}{s+60},\qquad s(s+60)=89{,}100.$$
+Try the choices: $270\cdot330=89{,}100$. The city is $270$ by $270$ meters, choice (C). A larger $s$ makes the left side larger, so there is no other positive solution.`
     },
     "r-cor": {
       kind: "practice", proof: true,

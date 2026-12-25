@@ -720,7 +720,7 @@ So $-35$ is the only good integer, and the sum is $-35$.`
       problem: String.raw`For $x\star y=x+y+xy$, show that $(x\star y)+1=(x+1)(y+1)$. Use it to compute $1\star2\star3\star\dots\star10$, and to find the identity of $\star$ and the numbers that have inverses.`,
       solution: String.raw`__The disguise.__ $(x\star y)+1=x+y+xy+1=(x+1)(y+1)$. Write $\hat x=x+1$. Then $\widehat{x\star y}=\hat x\,\hat y$: the operation is ordinary multiplication, seen through the shift by $1$.
 
-__Consequences.__ Multiplication is commutative and associative, so $\star$ is too, and parentheses do not matter. Hence $1\star2\star\dots\star10=2\cdot3\cdots11-1=11!-1=39916799$.
+__Consequences.__ Multiplication is commutative and associative, so $\star$ is too, and parentheses do not matter. Hence $1\star2\star\dots\star10=2\cdot3\cdots11-1=11!-1=39{,}916{,}799$.
 
 __Identity and inverses.__ $e$ is an identity when $(e+1)(y+1)=y+1$ for every $y$, that is, $e=0$. An inverse of $x$ is a $y$ with $(x+1)(y+1)=1$, that is, $y=\frac1{x+1}-1=-\frac x{x+1}$; it exists unless $x=-1$. The number $-1$ has the opposite property: $(-1)\star y=-1$ for every $y$.`
     },
@@ -827,7 +827,7 @@ Solving the system, $f(2)=\frac{31}{24}$ (with $f\left(\frac12\right)=-\frac{23}
       kind: "practice",
       problem: String.raw`Compute $1\cdot1!+2\cdot2!+3\cdot3!+\dots+7\cdot7!$.`,
       answer: "40319",
-      solution: String.raw`Small cases suggest $\sum_{k=1}^nk\cdot k!=(n+1)!-1$: $1$, $5$, $23$. By induction, $(n+1)!-1+(n+1)(n+1)!=(n+2)(n+1)!-1=(n+2)!-1$. At $n=7$: $8!-1=40319$.`
+      solution: String.raw`Small cases suggest $\sum_{k=1}^nk\cdot k!=(n+1)!-1$: $1$, $5$, $23$. By induction, $(n+1)!-1+(n+1)(n+1)!=(n+2)(n+1)!-1=(n+2)!-1$. At $n=7$: $8!-1=40{,}319$.`
     },
     "rp-cubes": {
       kind: "practice", proof: true,

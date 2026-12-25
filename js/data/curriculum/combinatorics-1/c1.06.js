@@ -414,7 +414,7 @@ We used weights to find the mean of a list. If a result is random, the probabili
       q: String.raw`One class has $20$ students and a mean score of $75$. Another class has $30$ students and a mean score of $85$. What is the mean score of all $50$ students?`,
       choices: [String.raw`$80$`, String.raw`$81$`, String.raw`$79$`, String.raw`$82$`],
       answer: "B",
-      solution: String.raw`The first class has $20\cdot75=1500$ points in all, and the second one has $30\cdot85=2550$. So the mean is $\frac{4050}{50}=81$. The value $80$ would be right if both classes had the same size. Here more students are in the better class.`
+      solution: String.raw`The first class has $20\cdot75=1{,}500$ points in all, and the second one has $30\cdot85=2{,}550$. So the mean is $\frac{4{,}050}{50}=81$. The value $80$ would be right if both classes had the same size. Here more students are in the better class.`
     },
     "ex-91": {
       kind: "example", slug: "1991-ahsme-16",
@@ -465,7 +465,7 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-20": {
       kind: "practice", slug: "2020-amc-8-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The dashed line is a little below $5000$, at about $4750$. The total is the mean times the number of cities: $20\cdot4750=95\,000$, choice (D).`
+      solution: String.raw`The dashed line is a little below $5000$, at about $4750$. The total is the mean times the number of cities: $20\cdot4750=95{,}000$, choice (D).`
     },
     "a-93": {
       kind: "practice", slug: "1993-ajhsme-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -622,7 +622,7 @@ If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, 
     },
     "b-90": {
       kind: "practice", slug: "1990-ajhsme-20", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only one number is wrong, by $980\,000-98\,000=882\,000$ dollars. This is divided by the $1000$ families: $882$ dollars, choice (A).`
+      solution: String.raw`Only one number is wrong, by $980{,}000-98{,}000=882{,}000$ dollars. This is divided by the $1000$ families: $882$ dollars, choice (A).`
     },
     "b-58": {
       kind: "practice", slug: "1958-ahsme-26", answer: "B", prompt: "Enter the letter of your choice.",
@@ -994,8 +994,8 @@ Together $\frac38+\frac1{16}=\frac7{16}$, choice (D).`
       kind: "practice", slug: "2021-pumac-division-b-combinatorics-2", answer: "67", prompt: "Enter a number.",
       hints: [String.raw`Let Neel come $x$ minutes after 5:30 and Roshan $y$ minutes after 5:40. What is the difference of their times?`],
       solution: String.raw`Let Neel come $x$ minutes after 5:30 and Roshan $y$ minutes after 5:40, both between $0$ and $60$. The difference is $y+10-x$. They do not meet if $y-x>n-10$ or $x-y>n+10$. These are right triangles with the legs $60-(n-10)=70-n$ and $60-(n+10)=50-n$. Together they may have at most half of the square:
-$$(70-n)^2+(50-n)^2\le3600.$$
-With $m=60-n$ this is $(m+10)^2+(m-10)^2=2m^2+200\le3600$, so $m^2\le1700$. The smallest $n$ is $60-10\sqrt{17}$, about $18.8$. So $a+b+c=60-10+17=67$.`
+$$(70-n)^2+(50-n)^2\le3{,}600.$$
+With $m=60-n$ this is $(m+10)^2+(m-10)^2=2m^2+200\le3{,}600$, so $m^2\le1{,}700$. The smallest $n$ is $60-10\sqrt{17}$, about $18.8$. So $a+b+c=60-10+17=67$.`
     },
     "e-11p": {
       kind: "practice", slug: "2011-pumac-division-a-combinatorics-3", answer: "35", prompt: "Enter a number.",
@@ -1076,7 +1076,7 @@ For five days we take the complement of "no day or one day": $1-\left(\frac23\ri
     "r-82": {
       kind: "practice", slug: "1982-ahsme-28", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The mean of $1,2,\dots,n$ is $\frac{n+1}2$. How much can it change if one number is erased? And what must divide $n-1$?`],
-      solution: String.raw`If one of $1,\dots,n$ is erased, the mean of the rest lies between $\frac n2$ and $\frac{n+2}2$. So $\frac n2\le35\frac7{17}\le\frac n2+1$, and $n$ is $69$ or $70$. The sum of the $n-1$ numbers is $(n-1)\cdot\frac{602}{17}$, so $17$ divides $n-1$. So $n=69$. The sum of all is $\frac{69\cdot70}2=2415$, and the rest has $68\cdot\frac{602}{17}=2408$. So $7$ was erased, choice (B).`
+      solution: String.raw`If one of $1,\dots,n$ is erased, the mean of the rest lies between $\frac n2$ and $\frac{n+2}2$. So $\frac n2\le35\frac7{17}\le\frac n2+1$, and $n$ is $69$ or $70$. The sum of the $n-1$ numbers is $(n-1)\cdot\frac{602}{17}$, so $17$ divides $n-1$. So $n=69$. The sum of all is $\frac{69\cdot70}2=2{,}415$, and the rest has $68\cdot\frac{602}{17}=2{,}408$. So $7$ was erased, choice (B).`
     },
     "r-19": {
       kind: "practice", slug: "2019-amc-8-7", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1134,7 +1134,7 @@ These terms decrease, and $x_4=2021$. The first three can be $2026,2025,2024$. T
     "ch-21p": {
       kind: "practice", slug: "2021-spring-amc-10a-22", answer: "B", prompt: "Enter the letter of your choice.",
       hints: [String.raw`If $k$ sheets are taken, what is the sum of the borrowed pages? What is the sum of the pages that are left, by their average?`],
-      solution: String.raw`All pages have the sum $1275$. If $k$ sheets are taken, the other $50-2k$ pages have the sum $19(50-2k)$. So the taken pages have $1275-950+38k=325+38k$.
+      solution: String.raw`All pages have the sum $1{,}275$. If $k$ sheets are taken, the other $50-2k$ pages have the sum $19(50-2k)$. So the taken pages have $1{,}275-950+38k=325+38k$.
 
 If the sheets before them are $a$, the taken pages are $2a+1$ to $2a+2k$. Their mean is $\frac{4a+2k+1}2$, and their sum is $k(4a+2k+1)$. So $k(4a+2k-37)=325$, and $k$ divides $325=5^2\cdot13$.
 - $k=13$: $4a-11=25$, so $a=9$. That is possible.

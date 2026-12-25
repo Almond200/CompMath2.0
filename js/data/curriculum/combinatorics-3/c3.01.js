@@ -388,7 +388,7 @@ The first route follows the definition; the second notices that the third card i
 __Every record gives $m=5$.__ After that row, three numbers below $5$ and three above remain for the other two rows. A row of three of them has median below $5$ exactly when it holds at least two of the small numbers. The three small numbers split between the two rows as $3+0$ or $2+1$, in some order, so one row has at least two of them and the other at most one. One median is below $5$ and the other above, and the median of the three medians is $5$. Conversely, if $5$ is not a row median, $m\ne5$.
 
 There are $3$ rows for the $5$, $4\cdot4$ choices of its partners, $3!$ orders of that row and $6!$ ways to place the other six numbers:
-$$Q=3\cdot16\cdot6\cdot720=207360.$$
+$$Q=3\cdot16\cdot6\cdot720=207{,}360.$$
 The remainder is $\boxed{360}$. The proof that every record works is what allowed the product; without it, the rows would have needed cases.`
     },
     "p-groups": {
@@ -396,7 +396,7 @@ The remainder is $\boxed{360}$. The proof that every record works is what allowe
       title: "Groups of three and two",
       answer: "6300",
       problem: String.raw`In how many ways can ten people be divided into two groups of three and two groups of two? The groups are not labeled.`,
-      solution: String.raw`Label the groups first: the people can be assigned to a first and second group of three and a first and second group of two in $\frac{10!}{3!\,3!\,2!\,2!}=25200$ ways. Record each labeled division by the unlabeled one. Exchanging the two groups of three, or the two groups of two, is a bijection of labeled divisions, and every fiber has exactly $2!\cdot2!=4$ elements, since the groups are disjoint and so never equal. By part 3 of {{ref:record}} the count is $25200/4=\boxed{6300}$.`
+      solution: String.raw`Label the groups first: the people can be assigned to a first and second group of three and a first and second group of two in $\frac{10!}{3!\,3!\,2!\,2!}=25{,}200$ ways. Record each labeled division by the unlabeled one. Exchanging the two groups of three, or the two groups of two, is a bijection of labeled divisions, and every fiber has exactly $2!\cdot2!=4$ elements, since the groups are disjoint and so never equal. By part 3 of {{ref:record}} the count is $25{,}200/4=\boxed{6{,}300}$.`
     },
     "p-ms15": {
       kind: "practice",
@@ -462,7 +462,7 @@ __The last three rows.__
 - From $(2,2)$: this is {{ref:p-margin}}, $15$.
 - From $(3,0)$: each row omits one of the three columns and each column is omitted once, $3!=6$.
 
-Altogether that is $10\,(3\cdot36+6\cdot15+1\cdot6)=10\cdot204=\boxed{2040}$.`
+Altogether that is $10\,(3\cdot36+6\cdot15+1\cdot6)=10\cdot204=\boxed{2{,}040}$.`
     },
     "e-aime18": {
       kind: "example",
@@ -641,7 +641,7 @@ and the answer is $2\cdot16+3\cdot10+5\cdot1+7\cdot2=\boxed{81}$.`
 
 __The right half__ needs its rows to have sets $T_1,T_2,T_3$ that partition $\{1,\dots,9\}$ with $T_i$ disjoint from row $i$ of the left half. This is the second row of {{ref:e-band}}, which had $56$ choices, and each set can be ordered in $3!$ ways. So $N=9!\cdot56\cdot6^3$.
 
-__The power of $2$.__ $9!=2^7\cdot2835$, $56=2^3\cdot7$ and $6^3=2^3\cdot27$, so $k=7+3+3=\boxed{13}$.`
+__The power of $2$.__ $9!=2^7\cdot2{,}835$, $56=2^3\cdot7$ and $6^3=2^3\cdot27$, so $k=7+3+3=\boxed{13}$.`
     },
     "e-pairs": {
       kind: "example",
@@ -669,7 +669,7 @@ __A first-object count instead.__ Pairing the first boy first, his partner is a 
       answer: "100800",
       solution: String.raw`__The record is forced.__ Let $x$, $y$, $z$ be the numbers of cow–pig, cow–horse and pig–horse pairs. Every cow is in one pair, so $x+y=5$; similarly $x+z=4$ and $y+z=7$. So $x=1$, $y=4$, $z=3$: every admissible pairing has the same record.
 
-Choose the cow and the pig of the cow–pig pair, $5\cdot4=20$ ways. The other four cows and three pigs must all be paired with horses: choose which four horses go with cows, $\binom74=35$ ways, match them in $4!$ ways, and the other three horses with the pigs in $3!$ ways. The count is $20\cdot35\cdot24\cdot6=\boxed{100800}$.
+Choose the cow and the pig of the cow–pig pair, $5\cdot4=20$ ways. The other four cows and three pigs must all be paired with horses: choose which four horses go with cows, $\binom74=35$ ways, match them in $4!$ ways, and the other three horses with the pigs in $3!$ ways. The count is $20\cdot35\cdot24\cdot6=\boxed{100{,}800}$.
 
 The system of equations was the record, and solving it showed that there is only one fiber, so no case split was needed.`
     },
@@ -854,7 +854,7 @@ __The other letters.__ Each block contains exactly two non-$M$ cells, which must
 - Alternating rows, not a checkerboard: each block holds one non-$M$ cell from each of its two rows. If two adjacent rows have the same pattern, the non-$M$ cells are stacked and each must differ from the one below. If they have opposite patterns, each non-$M$ cell differs from both diagonal neighbors below, which forces both rows to be constant. If all rows have the same pattern ($2$ patterns), the first row's four letters are free and the rest follow: $2\cdot16=32$. Otherwise ($2^8-4=252$ patterns) some adjacent pair is opposite, so all rows are constant and the first letter decides: $252\cdot2=504$. Together $536$.
 - Alternating columns, not a checkerboard: $536$ by symmetry.
 
-The total is $4+536+536=\boxed{1076}$.`
+The total is $4+536+536=\boxed{1{,}076}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-margin2", "r-mixed", "r-dist", "r-tri53", "r-smt14", "r-tower", "r-hmmt17"] },

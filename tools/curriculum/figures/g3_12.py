@@ -352,7 +352,7 @@ names(f, ((A, "A", 90), (B, "B", 200), (C, "C", -20), (D, "D", -90), (E, "E", 15
 bf = 250 + 50 * S7; A, B, Cs, Ds = V(0, 0), V(900, 0), V(900, 900), V(0, 900); O = V(450, 450); E, Fq = V(900 - bf - 400, 0), V(900 - bf, 0)
 assert close(angd(O, E, Fq), 45) and d(A, E) < d(B, Fq); G = V(450, 0)
 f = fig("square", "Square ABCD of side 900 with center O, the points E and F on AB with EF = 400 and angle EOF = 45 degrees, and the foot G of the perpendicular from O",
-        r"With $GE=m$ and $GF=n$: $m+n=400$ and the angle condition gives $mn=-22500$, one on each side of $G$.", [A, B, Cs, Ds], width=300)
+        r"With $GE=m$ and $GF=n$: $m+n=400$ and the angle condition gives $mn=-22{,}500$, one on each side of $G$.", [A, B, Cs, Ds], width=300)
 poly(f, [A, B, Cs, Ds]); seg(f, O, E, "key"); seg(f, O, Fq, "key"); seg(f, O, G, "aux"); right(f, G, O, B); ang(f, O, E, Fq, "45°", r=60)
 names(f, ((A, "A", 200), (B, "B", -20), (Cs, "C", 20), (Ds, "D", 160), (O, "O", 90), (E, "E", -90), (Fq, "F", -90), (G, "G", -90))); keep(f)
 

@@ -255,8 +255,8 @@ __Proof.__ By {{ref:cor-none}} with $N=n!$ and $S_j=\frac{n!}{j!}$. $\square$
 
 | $n$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |
 |---|---|---|---|---|---|---|---|
-| $D_n$ | $0$ | $1$ | $2$ | $9$ | $44$ | $265$ | $1854$ |
-| $n!$ | $1$ | $2$ | $6$ | $24$ | $120$ | $720$ | $5040$ |
+| $D_n$ | $0$ | $1$ | $2$ | $9$ | $44$ | $265$ | $1{,}854$ |
+| $n!$ | $1$ | $2$ | $6$ | $24$ | $120$ | $720$ | $5{,}040$ |
 
 The proportion $D_n/n!$ settles quickly near $0.368$: from $n=4$ on, a little over a third of all permutations are derangements. Chapter C2.5 (Section C2.5.6) finds the recurrences $D_n=(n-1)(D_{n-1}+D_{n-2})$ and $D_n=nD_{n-1}+(-1)^n$, which compute the table faster.
 
@@ -361,7 +361,7 @@ Counting $A$ and $B$ separately is easy; the only thought is what the overlap lo
     "p-amc05": {
       kind: "practice", slug: "2005-amc-10a-22",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$S$ is the multiples of $4$ up to $8020$, and $T$ the multiples of $6$ up to $12030$. A common element is a multiple of $\operatorname{lcm}(4,6)=12$ that is at most $8020$: there are $\lfloor 8020/12\rfloor=668$, (D).`
+      solution: String.raw`$S$ is the multiples of $4$ up to $8020$, and $T$ the multiples of $6$ up to $12{,}030$. A common element is a multiple of $\operatorname{lcm}(4,6)=12$ that is at most $8020$: there are $\lfloor 8020/12\rfloor=668$, (D).`
     },
     "p-aime01": {
       kind: "practice", slug: "2001-aime-ii-2",
@@ -473,14 +473,14 @@ $$\begin{aligned}&7^4-3\cdot6^4+3\cdot5^4-4^4\\&\qquad=2401-3888+1875-256=132,\e
       hints: [String.raw`Given where Ang's blocks went, when is box $i$ monochrome? And how likely is that for $j$ given boxes at once?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`By symmetry fix Ang's placement. Box $i$ is monochrome when Ben and Jasmin both put Ang's color there. For $j$ given boxes, each of Ben and Jasmin must place $j$ given blocks in given boxes, which happens with probability $\frac{(5-j)!}{5!}$ each. By inclusion–exclusion the probability that some box is monochrome is
-$$\begin{aligned}&\sum_{j=1}^{5}(-1)^{j+1}\binom5j\left(\frac{(5-j)!}{120}\right)^2\\&\quad=\frac5{25}-\frac{10}{400}+\frac{10}{3600}-\frac5{14400}+\frac1{14400}\\&\quad=\frac{2556}{14400}=\frac{71}{400}.\end{aligned}$$
+$$\begin{aligned}&\sum_{j=1}^{5}(-1)^{j+1}\binom5j\left(\frac{(5-j)!}{120}\right)^2\\&\quad=\frac5{25}-\frac{10}{400}+\frac{10}{3{,}600}-\frac5{14{,}400}+\frac1{14{,}400}\\&\quad=\frac{2{,}556}{14{,}400}=\frac{71}{400}.\end{aligned}$$
 So $m+n=471$, (D).`
     },
     "c-floor": {
       kind: "checkpoint",
       q: String.raw`How many of the integers $1,2,\dots,1000$ are divisible by both $7$ and $11$?`,
       answer: "12",
-      solution: String.raw`Divisible by both means divisible by $\operatorname{lcm}(7,11)=77$, and $\lfloor1000/77\rfloor=12$ (since $77\cdot12=924$ and $77\cdot13=1001$).`
+      solution: String.raw`Divisible by both means divisible by $\operatorname{lcm}(7,11)=77$, and $\lfloor1{,}000/77\rfloor=12$ (since $77\cdot12=924$ and $77\cdot13=1001$).`
     },
     "ex-hmmt98": {
       kind: "example", slug: "1998-hmmt-february-advanced-topics-5",
@@ -492,12 +492,12 @@ The floors are where the work is. Each must be checked, because $1997$ is not a 
     "ex-1000th": {
       kind: "example",
       title: "Far along a periodic list",
-      problem: String.raw`The positive integers that are relatively prime to $30$ are listed in increasing order: $1,7,11,13,17,\dots$ Find the $1000$th number in the list.`,
+      problem: String.raw`The positive integers that are relatively prime to $30$ are listed in increasing order: $1,7,11,13,17,\dots$ Find the $1{,}000$th number in the list.`,
       solution: String.raw`The pattern repeats with period $30$: $n$ is coprime to $30$ exactly when $n+30$ is, since they have the same remainders mod $2$, $3$ and $5$. So count one block. Among $1,\dots,30$, the numbers divisible by none of $2$, $3$, $5$ number
 $$30-(15+10+6)+(5+3+2)-1=8,$$
-namely $1,7,11,13,17,19,23,29$. Each block of $30$ consecutive numbers starting after a multiple of $30$ holds $8$ of them, and $1000=125\cdot8$. So the $1000$th is the last one in the $125$th block, the largest number up to $3750$ coprime to $30$: $3750-1=3749$.
+namely $1,7,11,13,17,19,23,29$. Each block of $30$ consecutive numbers starting after a multiple of $30$ holds $8$ of them, and $1{,}000=125\cdot8$. So the $1{,}000$th is the last one in the $125$th block, the largest number up to $3{,}750$ coprime to $30$: $3{,}750-1=3{,}749$.
 
-A check: $3749=29+30\cdot124$ is the last member $29$ shifted by $124$ blocks.`
+A check: $3{,}749=29+30\cdot124$ is the last member $29$ shifted by $124$ blocks.`
     },
     "ex-amc05p": {
       kind: "example", slug: "2005-amc-12a-18",
@@ -517,7 +517,7 @@ Of these, $1$ is the number $1$, and $168-3=165$ are primes other than $2,3,5$. 
       kind: "practice",
       problem: String.raw`How many of the integers $1,2,\dots,1000$ are neither perfect squares nor perfect cubes?`,
       answer: "962",
-      solution: String.raw`There are $31$ squares ($31^2=961$, $32^2=1024$) and $10$ cubes. A number that is both a square and a cube is a sixth power: $1$, $64$, $729$, so $3$ of them. The answer is $1000-31-10+3=962$.`
+      solution: String.raw`There are $31$ squares ($31^2=961$, $32^2=1{,}024$) and $10$ cubes. A number that is both a square and a cube is a sixth power: $1$, $64$, $729$, so $3$ of them. The answer is $1{,}000-31-10+3=962$.`
     },
     "p-hmmt01": {
       kind: "practice", slug: "2001-hmmt-february-algebra-8",
@@ -548,7 +548,7 @@ Of these, $1$ is the number $1$, and $168-3=165$ are primes other than $2,3,5$. 
       title: "Fractions in lowest terms",
       solution: String.raw`A rational number with denominator $30$ in lowest terms is $\frac k{30}$ with $\gcd(k,30)=1$, and it is less than $10$ when $k<300$. So we need the sum of the $k<300$ coprime to $30$, divided by $30$.
 
-The coprime $k$ in $1,\dots,300$ pair as $k$ and $300-k$ (both coprime to $30$, never equal), and $300$ itself is not one of them. There are $10\varphi(30)=80$ of them, so $40$ pairs with sum $300$: the total is $12000$. Dividing by $30$ gives $400$. This is the pairing behind {{ref:thm-phisum}}, run over ten periods at once.`
+The coprime $k$ in $1,\dots,300$ pair as $k$ and $300-k$ (both coprime to $30$, never equal), and $300$ itself is not one of them. There are $10\varphi(30)=80$ of them, so $40$ pairs with sum $300$: the total is $12{,}000$. Dividing by $30$ gives $400$. This is the pairing behind {{ref:thm-phisum}}, run over ten periods at once.`
     },
     "ex-aime14": {
       kind: "example", slug: "2014-aime-i-3",
@@ -560,7 +560,7 @@ So we count the $a<500$ coprime to $1000$. The map $a\mapsto1000-a$ pairs the co
     "p-mbmt25": {
       kind: "practice", slug: "2025-mbmt-upper-number-theory-8",
       answer: "5040", prompt: "Enter the integer answer.",
-      solution: String.raw`$210=2\cdot3\cdot5\cdot7$, so $\varphi(210)=210\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67=48$, and by {{ref:thm-phisum}} the sum is $\frac{210\cdot48}2=5040$.`
+      solution: String.raw`$210=2\cdot3\cdot5\cdot7$, so $\varphi(210)=210\cdot\frac12\cdot\frac23\cdot\frac45\cdot\frac67=48$, and by {{ref:thm-phisum}} the sum is $\frac{210\cdot48}2=5{,}040$.`
     },
     "p-phi1001": {
       kind: "practice",
@@ -661,7 +661,7 @@ Count $j$ pairwise disjoint neighboring pairs on the circle of $8$ seats by whet
       kind: "practice",
       problem: String.raw`In how many ways can six different books be given to four students so that each student receives at least one book?`,
       answer: "1560",
-      solution: String.raw`These are the onto functions from the $6$ books to the $4$ students: $4^6-4\cdot3^6+6\cdot2^6-4\cdot1^6=4096-2916+384-4=1560$.`
+      solution: String.raw`These are the onto functions from the $6$ books to the $4$ students: $4^6-4\cdot3^6+6\cdot2^6-4\cdot1^6=4{,}096-2{,}916+384-4=1{,}560$.`
     },
     "r-cop": {
       kind: "practice",
@@ -678,9 +678,9 @@ When does equality hold?`,
     },
     "r-hats": {
       kind: "practice",
-      problem: String.raw`Seven people check their hats, and the hats are handed back in a random order. In how many of the $5040$ possible orders do at least two people get their own hats back?`,
+      problem: String.raw`Seven people check their hats, and the hats are handed back in a random order. In how many of the $5{,}040$ possible orders do at least two people get their own hats back?`,
       answer: "1331",
-      solution: String.raw`Count the complement. No one gets their own hat: $D_7=1854$. Exactly one: $7D_6=7\cdot265=1855$. So $5040-1854-1855=1331$.`
+      solution: String.raw`Count the complement. No one gets their own hat: $D_7=1{,}854$. Exactly one: $7D_6=7\cdot265=1{,}855$. So $5{,}040-1{,}854-1{,}855=1{,}331$.`
     },
     "r-amc14": {
       kind: "practice", slug: "2014-amc-12a-13",
@@ -711,7 +711,7 @@ $$121+64+276-8-11-8+1=435.$$`
       kind: "practice", slug: "2014-hmmt-february-combinatorics-4",
       hints: [String.raw`Once $A$ and $B$ are chosen, how do they split the eight elements, and how many from each part can $C$ take?`],
       answer: "45360", prompt: "Enter the integer answer.",
-      solution: String.raw`Choose $A$: $\binom84=70$. Choose $B$ with two elements in $A$ and two outside: $\binom42^2=36$. Now the eight elements fall into four regions of two each: $A\cap B$, $A$ only, $B$ only, neither. Let $C$ take $x$, $y$, $z$, $w$ elements from them. The conditions say $x+y=2$, $x+z=2$ and $x+y+z+w=4$, so $y=z=2-x$ and $w=x$. For $x=0,1,2$ the number of choices is $\binom20^2\binom22^2=1$, $\binom21^4=16$ and $1$, so $18$. The answer is $70\cdot36\cdot18=45360$.`
+      solution: String.raw`Choose $A$: $\binom84=70$. Choose $B$ with two elements in $A$ and two outside: $\binom42^2=36$. Now the eight elements fall into four regions of two each: $A\cap B$, $A$ only, $B$ only, neither. Let $C$ take $x$, $y$, $z$, $w$ elements from them. The conditions say $x+y=2$, $x+z=2$ and $x+y+z+w=4$, so $y=z=2-x$ and $w=x$. For $x=0,1,2$ the number of choices is $\binom20^2\binom22^2=1$, $\binom21^4=16$ and $1$, so $18$. The answer is $70\cdot36\cdot18=45{,}360$.`
     },
     "ch-aime12": {
       kind: "practice", slug: "2012-aime-i-3",
@@ -727,7 +727,7 @@ For $k=0,1,2$: $1\cdot3\cdot1=3$, $2\cdot3\cdot3=18$, $1\cdot1\cdot3=3$, so $24$
       kind: "practice", slug: "2010-aime-i-7",
       hints: [String.raw`Each pairwise intersection is a single element. Are those three elements different?`],
       answer: "760", prompt: "Enter the integer answer.",
-      solution: String.raw`$A\cap B=\{x\}$, $B\cap C=\{y\}$, $C\cap A=\{z\}$, and these three elements are different: if $x=y$, it would lie in all three sets. Choose them in order: $7\cdot6\cdot5=210$ ways. Every other element lies in at most one of the sets (two would create a second element of a pairwise intersection): $4$ choices each, $4^4=256$. So $N=210\cdot256=53760$, and the remainder is $760$.`
+      solution: String.raw`$A\cap B=\{x\}$, $B\cap C=\{y\}$, $C\cap A=\{z\}$, and these three elements are different: if $x=y$, it would lie in all three sets. Choose them in order: $7\cdot6\cdot5=210$ ways. Every other element lies in at most one of the sets (two would create a second element of a pairwise intersection): $4$ choices each, $4^4=256$. So $N=210\cdot256=53{,}760$, and the remainder is $760$.`
     },
     "ch-menage": {
       kind: "practice",
@@ -741,7 +741,7 @@ List the forbidden squares around a ring, $(1,1),(1,2),(2,2),(2,3),\dots,(6,6),(
 {{fig:menage-board}}
 
 In a row of $m$ places, $k$ pairwise non-neighboring places can be chosen in $\binom{m-k+1}k$ ways: remove one unchosen place after each chosen place but the last, and any $k$ of the remaining $m-k+1$ places can be chosen freely. If the place $(1,1)$ is not used, we choose $j$ places in a row of $11$, $\binom{12-j}j$ ways. If it is used, its two neighbors are not, which leaves $j-1$ places in a row of $9$, $\binom{11-j}{j-1}$ ways. For $j=0,\dots,6$ the counts are $1,12,54,112,105,36,2$. So
-$$\begin{aligned}&720-12\cdot120+54\cdot24-112\cdot6\\&\quad+105\cdot2-36\cdot1+2\cdot1\\&\qquad=720-1440+1296-672\\&\qquad\quad+210-36+2=80.\end{aligned}$$`
+$$\begin{aligned}&720-12\cdot120+54\cdot24-112\cdot6\\&\quad+105\cdot2-36\cdot1+2\cdot1\\&\qquad=720-1{,}440+1{,}296-672\\&\qquad\quad+210-36+2=80.\end{aligned}$$`
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-cop", "r-smt11", "r-dig", "r-smt18", "rp-bonf", "r-amc14", "r-aime02", "r-surj", "r-hats", "r-amc06", "r-hmmt11"] },

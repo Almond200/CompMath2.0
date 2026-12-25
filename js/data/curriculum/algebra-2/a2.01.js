@@ -458,7 +458,7 @@ In a chain, once an element is in $T$, everything after it must be in $T$. So $T
       hints: [String.raw`Once the smallest element is chosen, which elements are free to be in or out?`],
       answer: "1365",
       solution: String.raw`Let the smallest element be $a$; then the largest is $13-a$, which needs $a<13-a$, so $a\le6$ (a one-element set would need $2a=13$). The elements strictly between $a$ and $13-a$, of which there are $12-2a$, are each in or out freely. So the count is
-$$\begin{aligned}\sum_{a=1}^{6}2^{12-2a}&=2^{10}+2^8+2^6+2^4+2^2+2^0\\&=1365.\end{aligned}$$`
+$$\begin{aligned}\sum_{a=1}^{6}2^{12-2a}&=2^{10}+2^8+2^6+2^4+2^2+2^0\\&=1{,}365.\end{aligned}$$`
     },
     "c-demorgan": {
       kind: "checkpoint",
@@ -523,7 +523,7 @@ Dividing by $2$ is right only because no pair has $A=B$; in {{ref:ch-aime93}} th
     "p-mmaths24": {
       kind: "practice", slug: "2024-mmaths-individual-5",
       answer: "3125",
-      solution: String.raw`Decide, for each element, which of $A,B,C$ contain it. If it is in $B$, it is in neither $A$ nor $C$: one option. If it is not in $B$, it can be in $A$ or not and in $C$ or not: four options. So each element has $5$ options and there are $5^5=3125$ triples.`
+      solution: String.raw`Decide, for each element, which of $A,B,C$ contain it. If it is in $B$, it is in neither $A$ nor $C$: one option. If it is not in $B$, it can be in $A$ or not and in $C$ or not: four options. So each element has $5$ options and there are $5^5=3{,}125$ triples.`
     },
     "p-amc19": {
       kind: "practice", slug: "2019-amc-10a-11",
@@ -571,7 +571,7 @@ The condition looked like a statement about composing $f$ with itself; it became
     "p-mmaths15": {
       kind: "practice", slug: "2015-mmaths-individual-8",
       answer: "131071",
-      solution: String.raw`$700=2^2\cdot5^2\cdot7$ has $3\cdot3\cdot2=18$ divisors, and $1$ is one of them. Toggling $1$ is a one-to-one correspondence between subsets of even sum and of odd sum, as in {{ref:ex-utah12}}, so exactly half of the $2^{18}$ subsets have an even sum. Removing the empty set leaves $2^{17}-1=131071$.`
+      solution: String.raw`$700=2^2\cdot5^2\cdot7$ has $3\cdot3\cdot2=18$ divisors, and $1$ is one of them. Toggling $1$ is a one-to-one correspondence between subsets of even sum and of odd sum, as in {{ref:ex-utah12}}, so exactly half of the $2^{18}$ subsets have an even sum. Removing the empty set leaves $2^{17}-1=131{,}071$.`
     },
     "p-onto": {
       kind: "practice",
@@ -685,7 +685,7 @@ This is Russell's argument again, with one difference: $D$ selects its elements 
       kind: "practice", slug: "2006-aime-i-2",
       hints: [String.raw`What does a $90$-element subset leave out?`],
       answer: "901",
-      solution: String.raw`Let $B$ be the complement of $\mathcal A$, a $10$-element subset; then $S=5050-\Sigma(B)$, where $\Sigma(B)$ is the sum of $B$. The sum $\Sigma(B)$ ranges from $1+\dots+10=55$ to $91+\dots+100=955$, and takes every value in between: from any $10$-element set other than $\{91,\dots,100\}$, raise by $1$ the largest element $b$ with $b<100$ and $b+1\notin B$ (one exists, or $B$ would be $\{91,\dots,100\}$). This gives another $10$-element set whose sum is one larger, so the sums climb from $55$ to $955$ in steps of $1$. So $\Sigma(B)$, and with it $S$, takes $955-55+1=901$ values.`
+      solution: String.raw`Let $B$ be the complement of $\mathcal A$, a $10$-element subset; then $S=5{,}050-\Sigma(B)$, where $\Sigma(B)$ is the sum of $B$. The sum $\Sigma(B)$ ranges from $1+\dots+10=55$ to $91+\dots+100=955$, and takes every value in between: from any $10$-element set other than $\{91,\dots,100\}$, raise by $1$ the largest element $b$ with $b<100$ and $b+1\notin B$ (one exists, or $B$ would be $\{91,\dots,100\}$). This gives another $10$-element set whose sum is one larger, so the sums climb from $55$ to $955$ in steps of $1$. So $\Sigma(B)$, and with it $S$, takes $955-55+1=901$ values.`
     },
     "r-ahsme59": {
       kind: "practice", slug: "1959-ahsme-46",
@@ -705,7 +705,7 @@ This is Russell's argument again, with one difference: $D$ selects its elements 
     "r-umd17": {
       kind: "practice", slug: "2017-umd-hsmc-part-i-15",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $k=|X\cap Y|$. Sums of elements add like sizes: the sum over $X\cup Y$ is the sum over $X$ plus the sum over $Y$ minus the sum over $X\cap Y$. So $1\cdot(200-k)=-1000+1000-(-4k)$, that is, $200-k=4k$, and $k=40$, choice (C).`
+      solution: String.raw`Let $k=|X\cap Y|$. Sums of elements add like sizes: the sum over $X\cup Y$ is the sum over $X$ plus the sum over $Y$ minus the sum over $X\cap Y$. So $1\cdot(200-k)=-1{,}000+1{,}000-(-4k)$, that is, $200-k=4k$, and $k=40$, choice (C).`
     },
     "r-amc8": {
       kind: "practice", slug: "2010-amc-8-20",

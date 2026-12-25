@@ -348,7 +348,7 @@ By {{ref:burnside}}, $\frac{84+48+24}{12}=\frac{156}{12}=\boxed{13}$ bracelets. 
       slug: "2009-pumac-division-a-combinatorics-8",
       answer: "198",
       solution: String.raw`By {{ref:rings}}, the identity fixes $3^7$ colorings and each of the $6$ other rotations (one cycle, since $7$ is prime) fixes $3$. By {{ref:reflect}}, each of the $7$ reflections fixes one bead and swaps $3$ pairs: $3^4$ colorings. By {{ref:burnside}},
-$$\frac{2187+6\cdot3+7\cdot81}{14}=\frac{2772}{14}=\boxed{198}.$$`
+$$\frac{2{,}187+6\cdot3+7\cdot81}{14}=\frac{2{,}772}{14}=\boxed{198}.$$`
     },
     "p-aime06": {
       kind: "practice",
@@ -373,7 +373,7 @@ $$\begin{aligned}\frac{2^9+2\cdot2^3+2^5+4\cdot2^6}8&=\frac{512+16+32+256}8\\&=\
       answer: "57",
       problem: String.raw`In how many ways can the faces of a cube be colored with $3$ colors (not all need be used), up to rotation?`,
       solution: String.raw`By {{ref:cube}} and the face cycles listed after it, the fixed counts are: identity $3^6=729$; $6$ quarter turns, $3$ cycles, $27$ each; $3$ face half turns, $4$ cycles, $81$ each; $8$ vertex turns, $2$ cycles, $9$ each; $6$ edge half turns, $3$ cycles, $27$ each. By {{ref:burnside}},
-$$\frac{729+162+243+72+162}{24}=\frac{1368}{24}=\boxed{57}.$$`
+$$\frac{729+162+243+72+162}{24}=\frac{1{,}368}{24}=\boxed{57}.$$`
     },
     "c-vertex": {
       kind: "checkpoint",
@@ -509,9 +509,9 @@ The average is $\frac{114+3\cdot18+8\cdot24}{24}=\frac{360}{24}=\boxed{15}$. {{r
       hints: [String.raw`The symmetries of the diagram permute the three circles in all $6$ ways. Which regions does each one fix, and does it preserve the condition that every color is used?`],
       solution: String.raw`__The group.__ The rotations and reflections of the symmetric three-circle diagram ({{ref:fig:venn}}) permute the circles $A,B,C$ in all $6$ ways, and a region is named by the set of circles containing it. The outside region and the center are fixed by every symmetry. "Each color is used at least once" is preserved by every symmetry, so {{ref:burnside}} applies to the colorings that use all three colors.
 
-__Fixed counts.__ A coloring fixed by $g$ is a coloring of the cycles of $g$ on the $8$ regions, and it uses all three colors exactly when the cycle coloring does, so the count is $3^c-3\cdot2^c+3$ for $c$ cycles. The identity has $8$ cycles: $5796$. A swap of two circles, say $A$ and $B$, fixes $\varnothing$, $C$, $AB$, $ABC$ and swaps $A$ with $B$ and $AC$ with $BC$: $6$ cycles, $540$. A rotation of the circles fixes $\varnothing$ and $ABC$ and has two $3$-cycles: $4$ cycles, $36$.
+__Fixed counts.__ A coloring fixed by $g$ is a coloring of the cycles of $g$ on the $8$ regions, and it uses all three colors exactly when the cycle coloring does, so the count is $3^c-3\cdot2^c+3$ for $c$ cycles. The identity has $8$ cycles: $5{,}796$. A swap of two circles, say $A$ and $B$, fixes $\varnothing$, $C$, $AB$, $ABC$ and swaps $A$ with $B$ and $AC$ with $BC$: $6$ cycles, $540$. A rotation of the circles fixes $\varnothing$ and $ABC$ and has two $3$-cycles: $4$ cycles, $36$.
 
-The average is $\frac{5796+3\cdot540+2\cdot36}6=\frac{7488}6=\boxed{1248}$.
+The average is $\frac{5{,}796+3\cdot540+2\cdot36}6=\frac{7{,}488}6=\boxed{1{,}248}$.
 
 {{fig:venn}}`
     },

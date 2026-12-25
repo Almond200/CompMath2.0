@@ -8,7 +8,7 @@ window.MATH_CURRICULUM["algebra-1/A1.10"] = {
   opening: {
     body: String.raw`Here is a trick for you and a friend. Your friend secretly writes down an expression such as $5x^4+x+2$. The coefficients must be integers, and none of them may be negative. You may ask only two questions.
 
-First you ask: "What is the value for $x=1$?" The answer is $9$. Then you ask: "What is the value for $x=10$?" The answer is $2043$. Now you know the whole expression:
+First you ask: "What is the value for $x=1$?" The answer is $9$. Then you ask: "What is the value for $x=10$?" The answer is $2{,}043$. Now you know the whole expression:
 $$2x^3+4x+3.$$
 
 How does it work? For $x=1$ every power of $x$ is $1$, so the first answer is the sum of all coefficients. This sum is $9$, so each coefficient is at most $9$. For $x=10$ we get
@@ -1008,7 +1008,7 @@ Now square twice. From $x+\frac1x=\sqrt5$ we get $x^2+\frac1{x^2}=5-2=3$ and $x^
       title: "Two blocks",
       solution: String.raw`Let $a=x+\frac1x$ and $b=y+\frac1y$. The first equation is $a+b=12$. The second is $(a^2-2)+(b^2-2)=70$, so $a^2+b^2=74$. Then
 $$2ab=12^2-74=70,\qquad ab=35.$$
-We need $(a^3-3a)+(b^3-3b)$. The cubes give $a^3+b^3=12^3-3\cdot35\cdot12=1728-1260=468$. So the answer is $468-36=432$.
+We need $(a^3-3a)+(b^3-3b)$. The cubes give $a^3+b^3=12^3-3\cdot35\cdot12=1{,}728-1{,}260=468$. So the answer is $468-36=432$.
 
 There are two layers here. The inner blocks are $x+\frac1x$ and $y+\frac1y$. In the outer layer only their sum and product count. (The blocks are $5$ and $7$, and both are possible for real numbers.)`
     },
@@ -1030,7 +1030,7 @@ There are two layers here. The inner blocks are $x+\frac1x$ and $y+\frac1y$. In 
     },
     "y-10c": {
       kind: "practice", slug: "2010-chmmc-winter-individual-5", answer: "2207", prompt: "Enter a number.",
-      solution: String.raw`$\frac1x=\frac{3+\sqrt5}2$, because $\frac{9-5}4=1$. So $x+\frac1x=3$. Square three times: $9-2=7$, $49-2=47$, $47^2-2=2207$.`
+      solution: String.raw`$\frac1x=\frac{3+\sqrt5}2$, because $\frac{9-5}4=1$. So $x+\frac1x=3$. Square three times: $9-2=7$, $49-2=47$, $47^2-2=2{,}207$.`
     },
     "y-18b": {
       kind: "practice", slug: "2018-bmmt-individual-18", answer: "21sqrt(5)", prompt: "Enter an exact value.",
@@ -1076,7 +1076,7 @@ $$\frac xy+\frac yx=\frac{x^2+y^2}{xy}=\frac9{10}\cdot20=18.$$`
     "y-09c": {
       kind: "practice", slug: "2009-columbus-state-tournament-46", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Multiply out $(1+2+\dots+100)^2$. We get all squares, and each product of two different numbers twice. So twice the sum is
-$$\begin{aligned}&5050^2-\frac{100\cdot101\cdot201}6\\&\quad=25{,}502{,}500-338{,}350\\&\quad=25{,}164{,}150.\end{aligned}$$
+$$\begin{aligned}&5{,}050^2-\frac{100\cdot101\cdot201}6\\&\quad=25{,}502{,}500-338{,}350\\&\quad=25{,}164{,}150.\end{aligned}$$
 Half of it is $12{,}582{,}075$, choice (D).`
     },
     "y-16u": {
@@ -1386,7 +1386,7 @@ The second remainder is the value $q_1(a)$. Each of the $8$ terms becomes $a^7$.
     },
     "r-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-15", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The leading coefficient is $5$. If the solutions are $r_1,\dots,r_5$, then the constant term is $5(-r_1)(-r_2)\cdots(-r_5)=-5r_1\cdots r_5$. It is also the value at $0$: $-(1+32+243+1024+3125)=-4425$. So the product is $885$, choice (B).`
+      solution: String.raw`The leading coefficient is $5$. If the solutions are $r_1,\dots,r_5$, then the constant term is $5(-r_1)(-r_2)\cdots(-r_5)=-5r_1\cdots r_5$. It is also the value at $0$: $-(1+32+243+1{,}024+3{,}125)=-4{,}425$. So the product is $885$, choice (B).`
     },
     "r-99f": {
       kind: "practice", slug: "1999-fermat-contest-18", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1515,7 +1515,7 @@ So $r^2-9$ divides $18r$. Then it divides $18r\cdot r-18(r^2-9)=162$, too. For $
 $$\begin{aligned}&-8,\;-5,\;7,\;16,\;27,\;40,\\&55,\;72,\;91,\;112,\;135,\;160,\end{aligned}$$
 and for larger $|r|$ it is greater than $162$. Only $27$ divides $162$. So $r=\pm6$ and $s=\frac{18r}{27}=\pm4$ with the same sign.
 
-This gives $a=-(12+4)=-16$ or $a=16$, and $b=36+48=84$. So $|ab|=16\cdot84=1344$.`
+This gives $a=-(12+4)=-16$ or $a=16$, and $b=36+48=84$. So $|ab|=16\cdot84=1{,}344$.`
     },
     "ch-24b": {
       kind: "practice", slug: "2024-bmt-algebra-6", answer: "3", prompt: "Enter a number.",
@@ -1531,7 +1531,7 @@ Now write the target with these letters. $2B+3M+4T=ux+vy+wz$ means $v+w=2$, $u+w
     "ch-20p": {
       kind: "practice", slug: "2020-pumac-division-b-algebra-4", answer: "101", prompt: "Enter a number.",
       hints: [String.raw`The line gives $y=mx+k$. Two of the three common points are known.`, String.raw`What are $a^2$ and $d^2$? Which of $m$ and $k$ do you need?`],
-      solution: String.raw`For $x=\frac12$ we get $a^2=\frac16\cdot\frac12\cdot\frac32\cdot2=\frac14$. For $x=24$ we get $d^2=\frac{24\cdot25\cdot49}6=4900$. The signs of $a$ and $d$ are different. The curve is symmetric to the $x$-axis, so let $a=\frac12$ and $d=-70$. The slope of the line is
+      solution: String.raw`For $x=\frac12$ we get $a^2=\frac16\cdot\frac12\cdot\frac32\cdot2=\frac14$. For $x=24$ we get $d^2=\frac{24\cdot25\cdot49}6=4{,}900$. The signs of $a$ and $d$ are different. The curve is symmetric to the $x$-axis, so let $a=\frac12$ and $d=-70$. The slope of the line is
 $$m=\frac{-70-\frac12}{24-\frac12}=-\frac{141}{47}=-3.$$
 Put $y=-3x+k$ into the equation of the curve and multiply by $6$:
 $$2x^3+3x^2+x=6(9x^2-6kx+k^2).$$

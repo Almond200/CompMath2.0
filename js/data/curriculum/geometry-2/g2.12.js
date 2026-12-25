@@ -507,7 +507,7 @@ The slope $\frac{19}{92}$ never mattered: every line through the origin has the 
       title: "Finding the center and the angle",
       solution: String.raw`__The angle.__ The segment $AB$ points straight up (from $(0,0)$ to $(0,12)$) and its image $A'B'$ points right (from $(24,18)$ to $(36,18)$): a clockwise turn of $90^\circ$. So $m=90$. (Check with $AC$: it points right and $A'C'$ points down, also clockwise by $90^\circ$.)
 
-__The center.__ It is equidistant from $A$ and $A'$ and from $B$ and $B'$. Equidistant from $(0,0)$ and $(24,18)$: $24x+18y=450$, that is, $4x+3y=75$. Equidistant from $(0,12)$ and $(36,18)$: $72x+12y=36^2+18^2-12^2=1476$, that is, $6x+y=123$. Solving, $(x,y)=(21,-3)$ ({{ref:fig:aime20}}).
+__The center.__ It is equidistant from $A$ and $A'$ and from $B$ and $B'$. Equidistant from $(0,0)$ and $(24,18)$: $24x+18y=450$, that is, $4x+3y=75$. Equidistant from $(0,12)$ and $(36,18)$: $72x+12y=36^2+18^2-12^2=1{,}476$, that is, $6x+y=123$. Solving, $(x,y)=(21,-3)$ ({{ref:fig:aime20}}).
 
 Check: the clockwise quarter turn about $(21,-3)$ sends $(0,0)$, which is $(-21,3)$ from the center, to $(3,21)$ from the center, that is, $(24,18)$. So $m+x+y=90+21-3=108$.
 
@@ -824,7 +824,7 @@ and $a+b+c+d=9+25+4+3=41$.
 $$\begin{aligned}\angle DCD'&=\angle ACD+\angle ACD'\\&=\angle ACD+\angle ABD=90^\circ.\end{aligned}$$
 Triangle $ADD'$ is isosceles with apex angle $\angle DAD'=\angle BAC$, similar to $ABC$, so $DD'=19\cdot\frac{BC}{AB}=19\cdot\frac{11}{22}=\frac{19}2$. In the right triangle $DCD'$,
 $$BD^2+CD^2=CD'^2+CD^2=DD'^2=\frac{361}4,$$
-and $100a+b=36104$.
+and $100a+b=36{,}104$.
 
 {{fig:ch-hmmt22}}`
     },

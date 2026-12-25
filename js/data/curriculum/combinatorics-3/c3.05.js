@@ -328,7 +328,7 @@ __The values.__ $g_2=2$, $f_2=2$; $g_3=4$, $f_3=5$; $g_4=9$, $f_4=11$; $g_5=20$,
       answer: "1597",
       solution: String.raw`__Two choices, sometimes one.__ Given $a_{n-2},a_{n-1}$, the next term is $a_{n-1}+a_{n-2}$ or $a_{n-1}-a_{n-2}$, and the second is allowed only when it is positive, that is when $a_{n-1}>a_{n-2}$. Call a pair __rising__ if $a_{n-1}>a_{n-2}$ and __falling__ otherwise.
 
-__States.__ After a rising pair both choices are allowed: the sum gives a rising pair, the difference a falling one. After a falling pair only the sum is allowed, and it gives a rising pair (since $a_{n-1}+a_{n-2}>a_{n-1}$). Starting from the falling pair $(1,1)$, with $r_k$ and $f_k$ the sequences of length $k$ ending rising or falling, $r_{k+1}=r_k+f_k$ and $f_{k+1}=r_k$: Fibonacci numbers, $r_2=0$, $f_2=1$, and the total for length $18$ is $F_{17}=\boxed{1597}$.`
+__States.__ After a rising pair both choices are allowed: the sum gives a rising pair, the difference a falling one. After a falling pair only the sum is allowed, and it gives a rising pair (since $a_{n-1}+a_{n-2}>a_{n-1}$). Starting from the falling pair $(1,1)$, with $r_k$ and $f_k$ the sequences of length $k$ ending rising or falling, $r_{k+1}=r_k+f_k$ and $f_{k+1}=r_k$: Fibonacci numbers, $r_2=0$, $f_2=1$, and the total for length $18$ is $F_{17}=\boxed{1{,}597}$.`
     },
     "p-hmmt14": {
       kind: "practice",
@@ -404,7 +404,7 @@ __The merger.__ Each vertex has three choices per step, so merging gives one sta
       answer: "182",
       solution: String.raw`__Two classes.__ The vertices other than $A$ are interchangeable, so by {{ref:modes}} with $k=4$, $a=0$, $b=1$, the closed walks of length $n$ over all starts number $3^n+3(-1)^n$, and by symmetry each start has a quarter of them.
 
-__The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=546$, out of $3^7$ walks, so $p=\frac{546}{2187}=\frac{182}{729}$ and $n=\boxed{182}$. {{ref:fig:tetra}} shows the tetrahedron.
+__The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=546$, out of $3^7$ walks, so $p=\frac{546}{2{,}187}=\frac{182}{729}$ and $n=\boxed{182}$. {{ref:fig:tetra}} shows the tetrahedron.
 
 {{fig:tetra}}`
     },
@@ -413,7 +413,7 @@ __The count.__ The walks of length $7$ that return to $A$ number $\frac{3^7-3}4=
       title: "Returning on five vertices",
       answer: "204",
       problem: String.raw`A walk on the complete graph with $5$ vertices moves along an edge at each step. How many walks of length $5$ start and end at a given vertex?`,
-      solution: String.raw`By {{ref:modes}} with $k=5$, $a=0$, $b=1$, the closed walks over all starts number $4^5+4(-1)^5=1020$, and each vertex has a fifth of them: $\boxed{204}$.`
+      solution: String.raw`By {{ref:modes}} with $k=5$, $a=0$, $b=1$, the closed walks over all starts number $4^5+4(-1)^5=1{,}020$, and each vertex has a fifth of them: $\boxed{204}$.`
     },
     "e-aime23": {
       kind: "example",
@@ -538,7 +538,7 @@ __A ring of four.__ Going around the center, the four inner segments and the fou
       title: "No ab on a ring",
       answer: "15127",
       problem: String.raw`How many rooted cyclic words of length $10$ in the letters $a$, $b$, $c$ avoid the block $ab$, read around the ring (so $w_{10}w_1=ab$ is not allowed either)?`,
-      solution: String.raw`The last letter is a sufficient state, and the matrix (rows from, columns to, in the order $a,b,c$) is $\begin{pmatrix}1&0&1\\1&1&1\\1&1&1\end{pmatrix}$. Each ring has one consistent start, its letter $w_{10}$, so the count is $\operatorname{tr}A^{10}$. The characteristic polynomial is $\lambda^3-3\lambda^2+\lambda$, so $p_n=3p_{n-1}-p_{n-2}$ with $p_1=3$, $p_2=7$: $18,47,123,322,843,2207,5778,15127$. The answer is $\boxed{15127}$.`
+      solution: String.raw`The last letter is a sufficient state, and the matrix (rows from, columns to, in the order $a,b,c$) is $\begin{pmatrix}1&0&1\\1&1&1\\1&1&1\end{pmatrix}$. Each ring has one consistent start, its letter $w_{10}$, so the count is $\operatorname{tr}A^{10}$. The characteristic polynomial is $\lambda^3-3\lambda^2+\lambda$, so $p_n=3p_{n-1}-p_{n-2}$ with $p_1=3$, $p_2=7$: $18,47,123,322,843,2207,5778,15127$. The answer is $\boxed{15{,}127}$.`
     },
     "r-tile": {
       kind: "practice",
@@ -565,7 +565,7 @@ __A ring of four.__ Going around the center, the four inner segments and the fou
 
 __The steps.__ From $(n_0,n_1)$, a row may take two columns with $0$ ($\binom{n_0}2$ ways, to $(n_0-2,n_1+2)$), one with $0$ and one with $1$ ($n_0n_1$ ways, to $(n_0-1,n_1)$), or two with $1$ ($\binom{n_1}2$ ways, to $(n_0,n_1-2)$). Start at $(6,0)$ and end at $(0,0)$ after six rows.
 
-__The table.__ After row $1$: $(4,2)$ with weight $15$. After row $2$: $(2,4)$: $90$; $(3,2)$: $120$; $(4,0)$: $15$. After row $3$: $(0,6)$: $90$; $(1,4)$: $1080$; $(2,2)$: $1350$; $(3,0)$: $120$. After row $4$: $(0,4)$: $7020$; $(1,2)$: $12240$; $(2,0)$: $1350$. After row $5$: $(0,2)$: $67950$; $(1,0)$: $12240$. The last row must finish two columns with $1$ red each, which only $(0,2)$ allows, in one way: $\boxed{67950}$. {{ref:fig:hmmt12}} shows one coloring and its state after row $3$.
+__The table.__ After row $1$: $(4,2)$ with weight $15$. After row $2$: $(2,4)$: $90$; $(3,2)$: $120$; $(4,0)$: $15$. After row $3$: $(0,6)$: $90$; $(1,4)$: $1{,}080$; $(2,2)$: $1{,}350$; $(3,0)$: $120$. After row $4$: $(0,4)$: $7{,}020$; $(1,2)$: $12{,}240$; $(2,0)$: $1{,}350$. After row $5$: $(0,2)$: $67{,}950$; $(1,0)$: $12{,}240$. The last row must finish two columns with $1$ red each, which only $(0,2)$ allows, in one way: $\boxed{67{,}950}$. {{ref:fig:hmmt12}} shows one coloring and its state after row $3$.
 
 {{fig:hmmt12}}`
     },

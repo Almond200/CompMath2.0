@@ -450,7 +450,7 @@ __The numbers exist.__ $P(t)=(t-1)\left(t^2+1\right)$, so they are $1,i,-i$: eac
       answer: "16384",
       solution: String.raw`__An invariant.__ If $c=2ab-a-b+1$, then $2c-1=4ab-2a-2b+1=(2a-1)(2b-1)$. So the product of $2x-1$ over the numbers on the board never changes, and the final number $F$ does not depend on the choices.
 
-__Its value.__ $2F-1=\prod\left(2\zeta_{15}^k-1\right)=2^{15}\prod\left(\zeta_{15}^k-\frac12\right)$. The last product is $(-1)^{15}\left(\frac1{2^{15}}-1\right)=1-\frac1{2^{15}}$. So $2F-1=2^{15}-1$ and $F=2^{14}=\boxed{16384}$.`
+__Its value.__ $2F-1=\prod\left(2\zeta_{15}^k-1\right)=2^{15}\prod\left(\zeta_{15}^k-\frac12\right)$. The last product is $(-1)^{15}\left(\frac1{2^{15}}-1\right)=1-\frac1{2^{15}}$. So $2F-1=2^{15}-1$ and $F=2^{14}=\boxed{16{,}384}$.`
     },
     "p-bmt15": {
       kind: "practice",
@@ -466,7 +466,7 @@ The power sums satisfy $s_{k+1}=s_k+s_{k-1}$ with $s_0=2$, $s_1=1$: $2,1,3,4,7,1
       answer: "15625",
       solution: String.raw`Let $P(x)=x^7-5=\prod(x-r_j)$. For each $i$,
 $$\begin{aligned}\prod_{j=1}^7\left(r_i+r_j\right)&=(-1)^7P(-r_i)\\&=-(-5-5)=10.\end{aligned}$$
-Multiplying over all $i$ gives $10^7$. This counts every pair $i<j$ twice, which is the square we want, and also the diagonal factors $2r_i$, whose product is $2^7\cdot5=640$. So the answer is $\dfrac{10^7}{640}=\boxed{15625}$.`
+Multiplying over all $i$ gives $10^7$. This counts every pair $i<j$ twice, which is the square we want, and also the diagonal factors $2r_i$, whose product is $2^7\cdot5=640$. So the answer is $\dfrac{10^7}{640}=\boxed{15{,}625}$.`
     },
     "p-pumac19": {
       kind: "practice",
@@ -477,7 +477,7 @@ Multiplying over all $i$ gives $10^7$. This counts every pair $i<j$ twice, which
 __A row $b\ne0$.__ All $2017$ values of $a$ occur, and
 $$\prod_{a}\left(\omega^a-\zeta^b\right)=-\left(\zeta^{2017b}-1\right)=1-\zeta^{2017b}.$$
 
-__All rows.__ Since $2017$ and $2019$ are relatively prime, $2017b$ runs over the nonzero residues modulo $2019$ as $b$ does. So the rows $b\ne0$ multiply to $\prod_{b=1}^{2018}\left(1-\zeta^b\right)=2019$. The product is $2017\cdot2019=\boxed{4072323}$.`
+__All rows.__ Since $2017$ and $2019$ are relatively prime, $2017b$ runs over the nonzero residues modulo $2019$ as $b$ does. So the rows $b\ne0$ multiply to $\prod_{b=1}^{2018}\left(1-\zeta^b\right)=2019$. The product is $2017\cdot2019=\boxed{4{,}072{,}323}$.`
     },
     "p-aime23": {
       kind: "practice",
@@ -505,7 +505,7 @@ $$\operatorname{Im}s^2=2\cdot\frac{\sqrt3}2\cdot\sqrt5=\sqrt{15}$$
 and, since $\bar sp=\left(-\frac{\sqrt3}2+i\sqrt5\right)\left(\sqrt3+i\sqrt5\right)$,
 $$\operatorname{Im}\bar sp=-\frac{\sqrt{15}}2+\sqrt{15}=\frac{\sqrt{15}}2.$$
 
-The sum is $\frac12\left(\sqrt{15}-\frac{\sqrt{15}}2\right)=\frac{\sqrt{15}}4$, its square is $\frac{15}{16}$, and $100a+b=\boxed{1516}$.`
+The sum is $\frac12\left(\sqrt{15}-\frac{\sqrt{15}}2\right)=\frac{\sqrt{15}}4$, its square is $\frac{15}{16}$, and $100a+b=\boxed{1{,}516}$.`
     },
     "c-recip": {
       kind: "checkpoint",
@@ -647,7 +647,7 @@ __Count.__ For $n=4$ the points are $i,-1,-i$, with product $\sqrt2\cdot2\cdot\s
       answer: "850",
       hints: [String.raw`The question asks about reciprocals. What equation does $\frac1x$ satisfy?`],
       solution: String.raw`$x=0$ is not a root. Dividing by $x^{10}$ gives $\left(13-\frac1x\right)^{10}=-1$. So $\frac1r=13-\varepsilon$, where $\varepsilon$ runs over the ten roots of $\varepsilon^{10}=-1$. These have modulus $1$ and sum $0$. Over all ten roots,
-$$\begin{aligned}\sum\frac1{|r|^2}&=\sum|13-\varepsilon|^2\\&=\sum\left(169+1-26\operatorname{Re}\varepsilon\right)=1700.\end{aligned}$$
+$$\begin{aligned}\sum\frac1{|r|^2}&=\sum|13-\varepsilon|^2\\&=\sum\left(169+1-26\operatorname{Re}\varepsilon\right)=1{,}700.\end{aligned}$$
 Each conjugate pair $r,\bar r$ is counted twice here and once in the problem, so the answer is $\boxed{850}$.`
     },
     "p-aime04": {
@@ -689,9 +689,9 @@ __Solve.__ Let $s=\sin\theta$. Squaring $7\cos\theta=2\sqrt2(2+s)$ gives $49\lef
 
 __Average.__ With $r=0$,
 $$\sum_{4\mid k}\binom Nk=\frac{2^N+2\cdot2^{N/2}\cos45N^\circ}4.$$
-For $N=20$, $\cos900^\circ=-1$, and the sum is $\dfrac{1048576-2048}4=\boxed{261632}$.
+For $N=20$, $\cos900^\circ=-1$, and the sum is $\dfrac{1{,}048{,}576-2{,}048}4=\boxed{261{,}632}$.
 
-__How far from equal?__ A quarter of all subsets of a $20$-element set would be $262144$. The class differs from that by $512$, which is about $2^{N/2}$ while the class itself is about $2^N$: the larger $N$ is, the more evenly the four classes share the total.`
+__How far from equal?__ A quarter of all subsets of a $20$-element set would be $262{,}144$. The class differs from that by $512$, which is about $2^{N/2}$ while the class itself is about $2^N$: the larger $N$ is, the more evenly the four classes share the total.`
     },
     "e-own-radius": {
       kind: "example",
@@ -728,7 +728,7 @@ __Add.__ $S_9=2S_8+144i=-352-128i+144i=-352+16i$, so $|p|+|q|=\boxed{368}$.`
       slug: "2007-columbus-state-tournament-48",
       prompt: "Enter the letter of your choice.",
       answer: "D",
-      solution: String.raw`Let $P(x)=\left(1+2x+3x^2-4x^3\right)^9$. The coefficients of the even powers add to $\dfrac{P(1)+P(-1)}2$. Here $P(1)=2^9=512$ and $P(-1)=(1-2+3+4)^9=6^9=10077696$. The mean is $5039104$, choice $\boxed{\text{(D)}}$.`
+      solution: String.raw`Let $P(x)=\left(1+2x+3x^2-4x^3\right)^9$. The coefficients of the even powers add to $\dfrac{P(1)+P(-1)}2$. Here $P(1)=2^9=512$ and $P(-1)=(1-2+3+4)^9=6^9=10{,}077{,}696$. The mean is $5{,}039{,}104$, choice $\boxed{\text{(D)}}$.`
     },
     "p-ahsme66": {
       kind: "practice",
@@ -927,7 +927,7 @@ choice $\boxed{\text{(B)}}$ ({{ref:fig:spiral}}).
 
 __Modulo $31$.__ In $(3-i)^{31}$ every binomial coefficient except the first and last is divisible by $31$. So $(3-i)^{31}\equiv3^{31}+(-i)^{31}$. Fermat's little theorem gives $3^{31}\equiv3$, and $(-i)^{31}=(-i)^3=i$. So $(3-i)^{31}\equiv3+i$.
 
-__Finish.__ $a_{32}+b_{32}i\equiv(3+i)(3+i)(3-i)=10(3+i)=30+10i$. So $r=30$, $s=10$, and $100r+s=\boxed{3010}$.`
+__Finish.__ $a_{32}+b_{32}i\equiv(3+i)(3+i)(3-i)=10(3+i)=30+10i$. So $r=30$, $s=10$, and $100r+s=\boxed{3{,}010}$.`
     },
     "p-own-walk": {
       kind: "practice",
@@ -937,7 +937,7 @@ __Finish.__ $a_{32}+b_{32}i\equiv(3+i)(3+i)(3-i)=10(3+i)=30+10i$. So $r=30$, $s=
 $$\frac15\sum_{r=0}^4\left(2\cos\frac{2\pi r}5\right)^{10}=\frac{2^{10}+2\left(\beta^{10}+\gamma^{10}\right)}5,$$
 where $\beta=2\cos72^\circ$ and $\gamma=2\cos144^\circ$.
 
-__The power sum.__ $\beta$ and $\gamma$ are the roots of $x^2+x-1$, since the four fifth roots of unity other than $1$ add to $-1$ and $\beta\gamma=-1$. So $\beta^{10}+\gamma^{10}$ is the power sum $123$ of $x^2-x-1$ (the sequence $2,1,3,4,7,\dots$ continues $11,18,29,47,76,123$, and an even power ignores the sign). The count is $\dfrac{1024+246}5=\boxed{254}$.
+__The power sum.__ $\beta$ and $\gamma$ are the roots of $x^2+x-1$, since the four fifth roots of unity other than $1$ add to $-1$ and $\beta\gamma=-1$. So $\beta^{10}+\gamma^{10}$ is the power sum $123$ of $x^2-x-1$ (the sequence $2,1,3,4,7,\dots$ continues $11,18,29,47,76,123$, and an even power ignores the sign). The count is $\dfrac{1{,}024+246}5=\boxed{254}$.
 
 __By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bug ends at $A$ when $5\mid10-2k$, that is $k=0,5,10$: $1+252+1=254$. {{ref:fig:ownwalk}} shows the two moves from $A$.
 
@@ -960,7 +960,7 @@ __By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bu
       kind: "practice",
       problem: String.raw`Find $\displaystyle\binom{12}2+\binom{12}6+\binom{12}{10}$ by sampling $(1+x)^{12}$ at four points.`,
       answer: "1056",
-      solution: String.raw`The values at $1,i,-1,-i$ are $4096$, $(1+i)^{12}=-64$, $0$ and $-64$. For the class $r=2$ the multipliers are $1,-1,1,-1$, so the sum is $\dfrac{4096+64+0+64}4=\boxed{1056}$. Directly, $66+924+66=1056$.`
+      solution: String.raw`The values at $1,i,-1,-i$ are $4{,}096$, $(1+i)^{12}=-64$, $0$ and $-64$. For the class $r=2$ the multipliers are $1,-1,1,-1$, so the sum is $\dfrac{4{,}096+64+0+64}4=\boxed{1{,}056}$. Directly, $66+924+66=1{,}056$.`
     },
     "r-own-image": {
       kind: "practice",
@@ -989,13 +989,13 @@ __When it exists.__ Write $m=3^sm'$ and $n=3^tn'$ with $3\nmid m',n'$.
 - Conversely, if $s=t$ and $m'\equiv-n'\pmod3$, take $x=\cos\frac{2\pi}{3^{s+1}}+i\sin\frac{2\pi}{3^{s+1}}$. Then $x^m=\omega^{m'}$ and $x^n=\omega^{n'}$ are $\omega$ and $\omega^2$ in some order.
 
 __Count.__ For each $s$, count pairs with one $m'\equiv1$ and the other $\equiv2$, both at most $\frac{100}{3^s}$:
-- $s=0$: up to $100$ there are $34$ and $33$, giving $1122$;
+- $s=0$: up to $100$ there are $34$ and $33$, giving $1{,}122$;
 - $s=1$: up to $33$, $11$ and $11$, giving $121$;
 - $s=2$: up to $11$, $4$ and $4$, giving $16$;
 - $s=3$: up to $3$, $1$ and $1$, giving $1$;
 - $s=4$: up to $1$, none.
 
-Each unordered pair gives one pair with $n<m$. The total is $\boxed{1260}$.`
+Each unordered pair gives one pair with $n<m$. The total is $\boxed{1{,}260}$.`
     },
     "r-aime11": {
       kind: "practice",
@@ -1023,7 +1023,7 @@ So the numbers $w=\frac1{1+z}$ have sum $\frac n2$, and their squares add to $\f
 
 __Absolute squares.__ $\bar w=\dfrac1{1+\frac1z}=\dfrac z{1+z}=1-w$, so $|w|^2=w-w^2$ and $\sum|w|^2=\frac n2-\frac{2n-n^2}4=\frac{n^2}4$.
 
-So the double sum is $2n\cdot\dfrac{n^2}4=\dfrac{n^3}2=\boxed{\dfrac{1030301}2}$. For $n=1$ the formula gives $\frac12$, and the only term is $\frac1{1+1}$.`
+So the double sum is $2n\cdot\dfrac{n^2}4=\dfrac{n^3}2=\boxed{\dfrac{1{,}030{,}301}2}$. For $n=1$ the formula gives $\frac12$, and the only term is $\frac1{1+1}$.`
     },
     "h-pumac23": {
       kind: "practice",
@@ -1035,15 +1035,15 @@ $$\begin{aligned}f(0)&=5f(1)-10f(2)+10f(3)\\&\qquad-5f(4)+f(5).\end{aligned}$$
 Here $f(1)=1$, and $f(2)=\alpha$, $f(3)=\beta$, $f(4)=\gamma$, $f(5)=\delta$ run independently over the square, cube, fourth and fifth roots of unity: $120$ choices.
 
 __The mean over all choices.__ Expand $(5-10\alpha+10\beta-5\gamma+\delta)^5$. The mean of a power of $\alpha$ is $1$ if the exponent is even and $0$ otherwise, and similarly for the others with $3$, $4$ and $5$. In a term of total degree $5$ the exponents of $\alpha,\beta,\gamma,\delta$ must be multiples of $2,3,4,5$, so the surviving terms are
-- no variables: $5^5=3125$;
-- $\alpha^2$: $\binom52\cdot100\cdot5^3=125000$;
-- $\alpha^4$: $\binom54\cdot10^4\cdot5=250000$;
-- $\beta^3$: $\binom53\cdot10^3\cdot5^2=250000$;
-- $\alpha^2\beta^3$: $\binom52\cdot100\cdot1000=1000000$;
-- $\gamma^4$: $\binom54\cdot625\cdot5=15625$;
+- no variables: $5^5=3{,}125$;
+- $\alpha^2$: $\binom52\cdot100\cdot5^3=125{,}000$;
+- $\alpha^4$: $\binom54\cdot10^4\cdot5=250{,}000$;
+- $\beta^3$: $\binom53\cdot10^3\cdot5^2=250{,}000$;
+- $\alpha^2\beta^3$: $\binom52\cdot100\cdot1{,}000=1{,}000{,}000$;
+- $\gamma^4$: $\binom54\cdot625\cdot5=15{,}625$;
 - $\delta^5$: $1$.
 
-The mean is $1643751$.
+The mean is $1{,}643{,}751$.
 
 __The degree must be exactly $4$.__ The leading coefficient is $\frac1{24}$ of the fourth difference $1-4\alpha+6\beta-4\gamma+\delta$. When is it $0$?
 - If $\alpha=-1$, then $\delta=-5-6\beta+4\gamma$. For $\beta=1$ this has modulus at least $11-4=7$. For $\beta=\omega^{\pm1}$ it is $-2\mp3\sqrt3\,i+4\gamma$, and for $\gamma=1,-1,i,-i$ its modulus is never $1$: the real part is $\pm2$ or $-6$, already more than $1$.
@@ -1052,7 +1052,7 @@ __The degree must be exactly $4$.__ The leading coefficient is $\frac1{24}$ of t
 So exactly one choice fails, the constant polynomial $f=1$. Its constant term is $1$, and it must be left out.
 
 The average over the remaining choices is
-$$\frac{120\cdot1643751-1}{119}=\boxed{\frac{197250119}{119}}.$$`
+$$\frac{120\cdot1{,}643{,}751-1}{119}=\boxed{\frac{197{,}250{,}119}{119}}.$$`
     },
     "h-pumac24": {
       kind: "practice",

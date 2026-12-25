@@ -339,7 +339,7 @@ A sum of factorials looks as if we had to calculate. But $n!$ divides $(n+1)!$ a
       body: String.raw`Until now $n$ was given and we counted. Now we know the number of divisors and look for $n$.
 
 The smallest number with $12$ divisors: how do we find it? We write $12$ as a product of the numbers $e_i+1$. There are only four ways: $12$, $6\cdot2$, $4\cdot3$ and $3\cdot2\cdot2$. So the exponents are $11$ or $5,1$ or $3,2$ or $2,1,1$. For each of them we take the smallest primes, and the largest exponent belongs to the prime $2$:
-$$\begin{aligned}2^{11}&=2048,&2^5\cdot3&=96,\\2^3\cdot3^2&=72,&2^2\cdot3\cdot5&=60.\end{aligned}$$
+$$\begin{aligned}2^{11}&=2{,}048,&2^5\cdot3&=96,\\2^3\cdot3^2&=72,&2^2\cdot3\cdot5&=60.\end{aligned}$$
 The smallest is $60$.
 
 Why does the largest exponent belong to the smallest prime? If $p<q$ and $a<b$, then exchanging the exponents in $p^aq^b$ gives $p^bq^a$. The new number is smaller, because we replaced $b-a$ factors $q$ by factors $p$.
@@ -570,7 +570,7 @@ $10!=3628800$ ends in two zeros, and we can say why. But zeros at the end belong
     "ex-18a": {
       kind: "example", slug: "2018-amc-8-18",
       title: "First the primes, then the choices",
-      solution: String.raw`$23232=2^6\cdot363=2^6\cdot3\cdot11^2$. So there are $7\cdot2\cdot3=42$ divisors, choice (E).`
+      solution: String.raw`$23{,}232=2^6\cdot363=2^6\cdot3\cdot11^2$. So there are $7\cdot2\cdot3=42$ divisors, choice (E).`
     },
     "ex-05a": {
       kind: "example", slug: "2005-amc-10a-15",
@@ -699,7 +699,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-19s": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-26", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The primes below $40$ are $2,3,5,7,11,13,17,19,23,29,31,37$. There are $12$, each with the exponent $1$. So $m$ has $2^{12}=4096$ divisors, choice (C).`
+      solution: String.raw`The primes below $40$ are $2,3,5,7,11,13,17,19,23,29,31,37$. There are $12$, each with the exponent $1$. So $m$ has $2^{12}=4{,}096$ divisors, choice (C).`
     },
     "a-97a": {
       kind: "practice", slug: "1997-ajhsme-11", answer: "A", prompt: "Enter the letter of your choice.",
@@ -743,7 +743,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-23u": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-8", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$5$ is prime, so the number is $p^4$. From $p^4<10^6$ we get $p^2<1000$ and $p\le31$. There are $11$ primes up to $31$, choice (C).`
+      solution: String.raw`$5$ is prime, so the number is $p^4$. From $p^4<10^6$ we get $p^2<1{,}000$ and $p\le31$. There are $11$ primes up to $31$, choice (C).`
     },
     "a-07l": {
       kind: "practice", slug: "2007-lehigh-math-contest-7", answer: "6", prompt: "Enter a number.",
@@ -751,7 +751,7 @@ The numbers $200,201,202,203,204$ leave the remainders $2,0,1,2,0$. Only $202$ i
     },
     "a-16u": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-11", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$243000000=3^5\cdot2^6\cdot5^6$. Only the exponent of $3$ matters. It can be $0,1,2,3,4,5$, and four of these six values are at least $2$. For each of them the other choices are equally many. So the probability is $\frac46=\frac23$, choice (E).`
+      solution: String.raw`$243{,}000{,}000=3^5\cdot2^6\cdot5^6$. Only the exponent of $3$ matters. It can be $0,1,2,3,4,5$, and four of these six values are at least $2$. For each of them the other choices are equally many. So the probability is $\frac46=\frac23$, choice (E).`
     },
     "a-03a": {
       kind: "practice", slug: "2003-amc-10a-8", answer: "E", prompt: "Enter the letter of your choice.",
@@ -794,7 +794,7 @@ Joey is $37$ years older than Zoe, and $37$ is prime. So the next time is when Z
     "a-12p": {
       kind: "practice", slug: "2012-pumac-division-b-number-theory-3", answer: "288", prompt: "Enter a number.",
       hints: [String.raw`How are the divisors of $N^2$ distributed below and above $N$?`],
-      solution: String.raw`Let $N=20^{12}=2^{24}\cdot5^{12}$. Then $N^2=2^{48}\cdot5^{24}$ has $49\cdot25=1225$ divisors. The divisor pairs of $N^2$ consist of a number below $N$ and one above, and $N$ is alone. So $612$ divisors are less than $N$.
+      solution: String.raw`Let $N=20^{12}=2^{24}\cdot5^{12}$. Then $N^2=2^{48}\cdot5^{24}$ has $49\cdot25=1{,}225$ divisors. The divisor pairs of $N^2$ consist of a number below $N$ and one above, and $N$ is alone. So $612$ divisors are less than $N$.
 
 Among these are the divisors of $N$ except $N$ itself. There are $25\cdot13-1=324$. So the answer is $612-324=288$.`
     },
@@ -824,7 +824,7 @@ Together there are $22$.`
     },
     "a-00l": {
       kind: "practice", slug: "2000-lehigh-math-contest-36", answer: "2911", prompt: "Enter a number.",
-      solution: String.raw`$10^{50}=2^{50}\cdot5^{50}$ has $51\cdot51=2601$ divisors, and $20^{30}=2^{60}\cdot5^{30}$ has $61\cdot31=1891$. We counted the common divisors twice. They are the divisors of the gcd $2^{50}\cdot5^{30}$, and there are $51\cdot31=1581$. So the answer is $2601+1891-1581=2911$.`
+      solution: String.raw`$10^{50}=2^{50}\cdot5^{50}$ has $51\cdot51=2{,}601$ divisors, and $20^{30}=2^{60}\cdot5^{30}$ has $61\cdot31=1{,}891$. We counted the common divisors twice. They are the divisors of the gcd $2^{50}\cdot5^{30}$, and there are $51\cdot31=1{,}581$. So the answer is $2{,}601+1{,}891-1{,}581=2{,}911$.`
     },
     "ex-21b": {
       kind: "example", slug: "2021-spring-amc-12b-7",
@@ -883,7 +883,7 @@ The sum of the odd divisors is the product $M$ of all brackets except the one fo
     },
     "b-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-21", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$1648=2^4\cdot103$. The sum is $31\cdot104=3224$, choice (D).`
+      solution: String.raw`$1{,}648=2^4\cdot103$. The sum is $31\cdot104=3{,}224$, choice (D).`
     },
     "b-07a": {
       kind: "practice", slug: "2007-amc-8-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -913,7 +913,7 @@ These are $585\cdot28\cdot15751\cdot344$. For the last two digits we only need t
     },
     "b-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-20", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The product of all six divisors is $N^3$. So $N^3=648x$ with $648=2^3\cdot3^4$, where $x$ is the missing divisor. So $2$ and $3$ divide $N$. With $6$ divisors only $N=2^2\cdot3$ or $N=2\cdot3^2$ is possible. $12^3=1728$ is not a multiple of $648$, and $18^3=5832=648\cdot9$. So $x=9$, choice (B).`
+      solution: String.raw`The product of all six divisors is $N^3$. So $N^3=648x$ with $648=2^3\cdot3^4$, where $x$ is the missing divisor. So $2$ and $3$ divide $N$. With $6$ divisors only $N=2^2\cdot3$ or $N=2\cdot3^2$ is possible. $12^3=1{,}728$ is not a multiple of $648$, and $18^3=5{,}832=648\cdot9$. So $x=9$, choice (B).`
     },
     "b-24s": {
       kind: "practice", slug: "2024-smt-discrete-1", answer: "100", prompt: "Enter a number.",
@@ -1032,7 +1032,7 @@ From $8975$ to $8978$ the only multiple of $3$ is $8976=3\cdot2992$, and it is n
     },
     "d-00l": {
       kind: "practice", slug: "2000-lehigh-math-contest-15", answer: "10", prompt: "Enter a number.",
-      solution: String.raw`Six weeks have $6\cdot7\cdot24\cdot60\cdot60$ seconds. This product has exactly two factors $5$, one in each $60$. $n!$ has two factors $5$ for $n$ from $10$ to $14$. The prime $11$ does not occur, so only $n=10$ is possible. Check: $42\cdot86400=3628800=10!$.`
+      solution: String.raw`Six weeks have $6\cdot7\cdot24\cdot60\cdot60$ seconds. This product has exactly two factors $5$, one in each $60$. $n!$ has two factors $5$ for $n$ from $10$ to $14$. The prime $11$ does not occur, so only $n=10$ is possible. Check: $42\cdot86{,}400=3{,}628{,}800=10!$.`
     },
     "d-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-senior-12", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1166,7 +1166,7 @@ With three primes, the patterns $5,2,1$ and $3,3,1$ and $3,2,2$ need at least $2
       kind: "practice", slug: "2020-chmmc-individual-5", answer: "2345", prompt: "Enter a number.",
       solution: String.raw`Let $n=2^a3^b$. It has $(a+1)(b+1)$ divisors, and $ab$ of them are multiples of $6$. So $5ab=3(a+1)(b+1)$, which is $2ab-3a-3b=3$. Multiply by $2$ and add $9$: $(2a-3)(2b-3)=15$.
 
-So $2a-3$ is $1,3,5$ or $15$, and $a,b$ are $2,9$; $3,4$; $4,3$; $9,2$. (Negative factors would give $a$ or $b$ below $1$.) The numbers divided by $36=2^2\cdot3^2$ are $3^7=2187$, $2\cdot9=18$, $4\cdot3=12$ and $2^7=128$. The sum is $2345$.`
+So $2a-3$ is $1,3,5$ or $15$, and $a,b$ are $2,9$; $3,4$; $4,3$; $9,2$. (Negative factors would give $a$ or $b$ below $1$.) The numbers divided by $36=2^2\cdot3^2$ are $3^7=2{,}187$, $2\cdot9=18$, $4\cdot3=12$ and $2^7=128$. The sum is $2{,}345$.`
     },
     "f-12p": {
       kind: "practice", slug: "2012-pumac-division-b-number-theory-2", answer: "1012", prompt: "Enter a number.",
@@ -1290,7 +1290,7 @@ $$\frac{\sigma(m)}m=\frac{63}{32}\cdot\frac{40}{27}\cdot\frac65\cdot\frac87=4.$$
     "h-17r": {
       kind: "practice", slug: "2017-arml-individual-9", answer: "5040", prompt: "Enter a number.",
       hints: [String.raw`What do $67\cdot9!$ and $27\cdot8!$ have in common?`],
-      solution: String.raw`$67\cdot9!+27\cdot8!=8!(603+27)=8!\cdot630$. With $8!=2^7\cdot3^2\cdot5\cdot7$ and $630=2\cdot3^2\cdot5\cdot7$ the number is $2^8\cdot3^4\cdot5^2\cdot7^2$. This is a square, so it has an odd number of divisors, and the root stands in the middle. The median is $2^4\cdot3^2\cdot5\cdot7=5040$.`
+      solution: String.raw`$67\cdot9!+27\cdot8!=8!(603+27)=8!\cdot630$. With $8!=2^7\cdot3^2\cdot5\cdot7$ and $630=2\cdot3^2\cdot5\cdot7$ the number is $2^8\cdot3^4\cdot5^2\cdot7^2$. This is a square, so it has an odd number of divisors, and the root stands in the middle. The median is $2^4\cdot3^2\cdot5\cdot7=5{,}040$.`
     },
     "ex-05l": {
       kind: "example", slug: "2005-lehigh-math-contest-34",
@@ -1331,7 +1331,7 @@ The other $24$ have three different numbers, and each set was counted $6$ times.
     },
     "k-22m": {
       kind: "practice", slug: "2022-mbmt-upper-number-theory-7", answer: "1593", prompt: "Enter a number.",
-      solution: String.raw`The exponents are $29$ and $13$. So there are $59\cdot27=1593$ pairs.`
+      solution: String.raw`The exponents are $29$ and $13$. So there are $59\cdot27=1{,}593$ pairs.`
     },
     "k-10c": {
       kind: "practice", slug: "2010-chmmc-winter-individual-3", answer: "243", prompt: "Enter a number.",
@@ -1358,7 +1358,7 @@ So the number of pairs is $(1008\cdot2015)^3$. On division by $2013$ the number 
 
 If two numbers are equal, their square divides the product. So this number is a product of some of the $8$ primes, which gives $2^8=256$ possibilities, and the third number is fixed. All three are never equal, because the product is not a cube. With $3$ orders these are $768$ triples.
 
-So $N=\frac{6^8-768}6=6^7-128=279936-128=279808$. The remainder is $8$, choice (C).`
+So $N=\frac{6^8-768}6=6^7-128=279{,}936-128=279{,}808$. The remainder is $8$, choice (C).`
     },
     "k-22y": {
       kind: "practice", slug: "2022-mmaths-individual-8", answer: "240", prompt: "Enter a number.",
@@ -1374,7 +1374,7 @@ If we multiply out $(3+2)(3+3)(3+5)$, each pair $(a,b)$ appears with its gcd. So
     "k-19a": {
       kind: "practice", slug: "2019-amc-10b-19", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which products can only be written with two equal factors?`],
-      solution: String.raw`$100000=2^5\cdot5^5$. A product of two divisors has the form $2^a5^b$ with $0\le a,b\le10$. These are $121$ numbers. Which of them need two equal factors?
+      solution: String.raw`$100{,}000=2^5\cdot5^5$. A product of two divisors has the form $2^a5^b$ with $0\le a,b\le10$. These are $121$ numbers. Which of them need two equal factors?
 
 If the exponent of $2$ is between $1$ and $9$, we can split it in two different ways, so we can choose different factors. (For $a=4$, for example, $2+2$ or $1+3$.) The same holds for $5$. Only when both exponents are $0$ or $10$ there is one way, and then the factors are equal. So $1$, $2^{10}$, $5^{10}$ and $10^{10}$ are lost. There are $117$, choice (C).`
     },
@@ -1417,7 +1417,7 @@ If the exponent of $2$ is between $1$ and $9$, we can split it in two different 
     "r-sq": {
       kind: "practice", answer: "36", prompt: "Enter a number.",
       problem: String.raw`How many divisors of $10!$ are multiples of $360$, but not multiples of $7$?`,
-      solution: String.raw`Write the divisor as $360k$. Then $k$ divides $\frac{10!}{360}=10080=2^5\cdot3^2\cdot5\cdot7$. The number $360$ has no factor $7$, so $k$ must not have one. There are $6\cdot3\cdot2=36$ choices for $k$.`
+      solution: String.raw`Write the divisor as $360k$. Then $k$ divides $\frac{10!}{360}=10{,}080=2^5\cdot3^2\cdot5\cdot7$. The number $360$ has no factor $7$, so $k$ must not have one. There are $6\cdot3\cdot2=36$ choices for $k$.`
     },
     "r-zero": {
       kind: "practice", answer: "60", prompt: "Enter a number.",
@@ -1505,7 +1505,7 @@ So only $n=48$ is possible, and the sum is $48$.`
       hints: [String.raw`Each divisor is $3^a5^b$ with $0\le a,b\le6$. In a table of these exponents, when does one divisor divide another?`, String.raw`Can two of the four numbers have the same exponent of $3$?`],
       solution: String.raw`The divisors are $3^i5^j$ with $0\le i,j\le6$. If two of the numbers have the same exponent of $3$, then the one with the smaller exponent of $5$ divides the other. So the four exponents of $3$ are different, and so are the four exponents of $5$. Order the numbers by growing $i$. If $j$ grew somewhere, too, then one would divide the other. So $j$ must fall.
 
-So we choose four values for $i$ and four values for $j$, and then the pairs are fixed. How many ways are there to choose $4$ of $7$ values? One after the other there are $7\cdot6\cdot5\cdot4$, and each choice is counted $4!=24$ times. This gives $35$. The answer is $35^2=1225$.`
+So we choose four values for $i$ and four values for $j$, and then the pairs are fixed. How many ways are there to choose $4$ of $7$ values? One after the other there are $7\cdot6\cdot5\cdot4$, and each choice is counted $4!=24$ times. This gives $35$. The answer is $35^2=1{,}225$.`
     },
     "ch-20b": {
       kind: "practice", slug: "2020-amc-10b-25", answer: "A", prompt: "Enter the letter of your choice.",

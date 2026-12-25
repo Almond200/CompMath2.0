@@ -387,9 +387,9 @@ __Counting $w$.__ Multiplying every digit by a unit $u$ modulo $7$ permutes $1,\
       kind: "practice",
       slug: "1995-aime-6",
       answer: "589",
-      solution: String.raw`__The pairing.__ Match each divisor $d$ of $n^2$ with $n^2/d$. Apart from $d=n$, exactly one of the two is less than $n$. Since $n^2=2^{62}3^{38}$ has $63\cdot39=2457$ divisors, $\frac{2457-1}2=1228$ of them are less than $n$.
+      solution: String.raw`__The pairing.__ Match each divisor $d$ of $n^2$ with $n^2/d$. Apart from $d=n$, exactly one of the two is less than $n$. Since $n^2=2^{62}3^{38}$ has $63\cdot39=2{,}457$ divisors, $\frac{2{,}457-1}2=1{,}228$ of them are less than $n$.
 
-__Removing the divisors of $n$.__ Every divisor of $n$ other than $n$ is a divisor of $n^2$ less than $n$, and there are $32\cdot20-1=639$ of them. So $1228-639=\boxed{589}$ divisors of $n^2$ are less than $n$ and do not divide $n$.`
+__Removing the divisors of $n$.__ Every divisor of $n$ other than $n$ is a divisor of $n^2$ less than $n$, and there are $32\cdot20-1=639$ of them. So $1{,}228-639=\boxed{589}$ divisors of $n^2$ are less than $n$ and do not divide $n$.`
     },
     "p-aime10": {
       kind: "practice",
@@ -399,7 +399,7 @@ __Removing the divisors of $n$.__ Every divisor of $n$ other than $n$ is a divis
       solution: String.raw`__The forced elements.__ Let $|\mathcal A|=k$, so $|\mathcal B|=12-k$ and $1\le k\le11$. Since $k\notin\mathcal A$, $k\in\mathcal B$; since $12-k\notin\mathcal B$, $12-k\in\mathcal A$. These are different elements unless $k=6$, which is impossible.
 
 __The bijection.__ For $k\ne6$, remove the two forced elements. What is left is a free choice of $k-1$ of the other $10$ elements for $\mathcal A$, and every such choice gives a valid pair. So
-$$\begin{aligned}N&=\sum_{k\ne6}\binom{10}{k-1}=2^{10}-\binom{10}5\\&=1024-252=\boxed{772}.\end{aligned}$$`
+$$\begin{aligned}N&=\sum_{k\ne6}\binom{10}{k-1}=2^{10}-\binom{10}5\\&=1{,}024-252=\boxed{772}.\end{aligned}$$`
     },
     "e-squares": {
       kind: "example",
@@ -408,11 +408,11 @@ $$\begin{aligned}N&=\sum_{k\ne6}\binom{10}{k-1}=2^{10}-\binom{10}5\\&=1024-252=\
       problem: String.raw`Compute $\sum|S|^2$ over all $2^{10}$ subsets $S$ of $\{1,2,\dots,10\}$.`,
       solution: String.raw`__Two marks.__ $|S|^2$ counts ordered pairs ($p$, $q$) of elements of $S$, the two allowed to coincide. So the sum counts triples ($S$, $p$, $q$) with $p,q\in S$; the blocks of {{ref:incidence}} are the subsets.
 
-__Coincident marks.__ For $p=q$, choose $p$ ($10$ ways) and the rest of $S$ freely ($2^9$): $10\cdot512=5120$.
+__Coincident marks.__ For $p=q$, choose $p$ ($10$ ways) and the rest of $S$ freely ($2^9$): $10\cdot512=5{,}120$.
 
-__Different marks.__ Choose $p\ne q$ in order ($90$ ways) and the rest of $S$ ($2^8$): $90\cdot256=23040$.
+__Different marks.__ Choose $p\ne q$ in order ($90$ ways) and the rest of $S$ ($2^8$): $90\cdot256=23{,}040$.
 
-The sum is $5120+23040=\boxed{28160}$. In general $\sum_S|S|^2=n2^{n-1}+n(n-1)2^{n-2}=n(n+1)2^{n-2}$.`
+The sum is $5{,}120+23{,}040=\boxed{28{,}160}$. In general $\sum_S|S|^2=n2^{n-1}+n(n-1)2^{n-2}=n(n+1)2^{n-2}$.`
     },
     "c-pairs": {
       kind: "checkpoint",
@@ -428,7 +428,7 @@ The sum is $5120+23040=\boxed{28160}$. In general $\sum_S|S|^2=n2^{n-1}+n(n-1)2^
       solution: String.raw`__What $ijk$ counts.__ For a triple $(i,j,k)$ with $i+j+k=17$, line up $17$ objects in three blocks of sizes $i$, $j$ and $k$, and mark one object in each block: there are $ijk$ ways. So the sum counts pairs (triple, marking).
 
 __The bijection.__ Line up $19$ positions and choose $5$ of them, $a_1<a_2<a_3<a_4<a_5$ ({{ref:fig:dividers}}). Use $a_2$ and $a_4$ as dividers: they split the other $17$ positions into blocks of sizes $i=a_2-1$, $j=a_4-a_2-1$ and $k=19-a_4$, each at least $1$ because $a_1$, $a_3$ and $a_5$ lie in them, and $a_1$, $a_3$, $a_5$ are the marks. Conversely a triple with its marking determines the dividers (after the first block and after the second) and the marks. So the sum is
-$$\binom{19}5=\boxed{11628}.$$`
+$$\binom{19}5=\boxed{11{,}628}.$$`
     },
     "e-agree": {
       kind: "example",
@@ -473,7 +473,7 @@ __The last term.__ $g(256)=1$, so the total is $\boxed{577}$.`
 
 __By depth.__ Each split cuts an interval into two whose sizes differ by at most one, so the intervals at depth $d$ have sizes $\lfloor1000/2^d\rfloor$ or $\lceil1000/2^d\rceil$. At depth $8$ the sizes are $3$ or $4$, so every interval splits again and the intervals at depth $9$ cover all $1000$ integers, with sizes $1$ or $2$. So the depths $0$ to $9$ each contribute $1000$. At depth $9$ there are $512$ intervals of total length $1000$: $488$ of size $2$ and $24$ of size $1$. Only the $488$ of size $2$ split, contributing $976$ at depth $10$.
 
-__The answer.__ $\sum|I|=10\cdot1000+976=10976$, and the expected number is $\boxed{10.976}$.`
+__The answer.__ $\sum|I|=10\cdot1000+976=10{,}976$, and the expected number is $\boxed{10.976}$.`
     },
     "e-signed": {
       kind: "example",
@@ -510,8 +510,8 @@ __The even ones.__ Since $|B|=6-|A|$, $|B|$ is even exactly when $|A|$ is. The p
       slug: "2000-aime-ii-7",
       answer: "137",
       solution: String.raw`Multiply by $19!$: the left side becomes $\sum_{k=2}^9\binom{19}k$ and the right side $19N$. By the symmetry $\binom{19}k=\binom{19}{19-k}$, the sum for $k=0,\dots,9$ is half of $2^{19}$, so
-$$\begin{aligned}19N&=2^{18}-\binom{19}0-\binom{19}1\\&=262144-20=262124.\end{aligned}$$
-So $N=13796$, and the greatest integer less than $\frac N{100}=137.96$ is $\boxed{137}$.`
+$$\begin{aligned}19N&=2^{18}-\binom{19}0-\binom{19}1\\&=262{,}144-20=262{,}124.\end{aligned}$$
+So $N=13{,}796$, and the greatest integer less than $\frac N{100}=137.96$ is $\boxed{137}$.`
     },
     "p-aime03": {
       kind: "practice",
@@ -526,7 +526,7 @@ __The numbers above $2003$.__ The numbers $2004,\dots,2047$ all begin $11111$ (s
       title: "A weighted sum",
       answer: "2772",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^6k\binom6k^2$.`,
-      solution: String.raw`Write $\binom6k^2=\binom6k\binom6{6-k}$: the sum counts pairs ($A$, $B$) with $A$ a subset of one set of $6$ people, $B$ a subset of another set of $6$, $|A|+|B|=6$, together with a marked member of $A$. The weight $k$ does not cancel; it is a mark. Choose the marked person first ($6$ ways) and then the other $5$ chosen people from the remaining $11$: $6\binom{11}5=\boxed{2772}$.`
+      solution: String.raw`Write $\binom6k^2=\binom6k\binom6{6-k}$: the sum counts pairs ($A$, $B$) with $A$ a subset of one set of $6$ people, $B$ a subset of another set of $6$, $|A|+|B|=6$, together with a marked member of $A$. The weight $k$ does not cancel; it is a mark. Choose the marked person first ($6$ ways) and then the other $5$ chosen people from the remaining $11$: $6\binom{11}5=\boxed{2{,}772}$.`
     },
     "p-aime22": {
       kind: "practice",
@@ -535,7 +535,7 @@ __The numbers above $2003$.__ The numbers $2004,\dots,2047$ all begin $11111$ (s
       hints: [String.raw`What does $\binom{\binom n2}2$ count in a complete graph on $n$ vertices, and how many vertices can two of those objects share?`],
       solution: String.raw`__Double count.__ $\binom{\binom n2}2$ counts unordered pairs of different edges among $n$ points. Two edges share one vertex or none. Sharing one: choose the $3$ vertices and the middle one, $3\binom n3$. Sharing none: choose $4$ vertices and one of their $3$ splittings into two pairs, $3\binom n4$. So $\binom{\binom n2}2=3\binom n3+3\binom n4=3\binom{n+1}4$.
 
-__The sum.__ By the hockey stick, $\sum_{n=3}^{40}3\binom{n+1}4=3\binom{42}5=3\cdot850668=2552004$, and the remainder is $\boxed4$.`
+__The sum.__ By the hockey stick, $\sum_{n=3}^{40}3\binom{n+1}4=3\binom{42}5=3\cdot850{,}668=2{,}552{,}004$, and the remainder is $\boxed4$.`
     },
     "e-cycle": {
       kind: "example",
@@ -682,7 +682,7 @@ __The count.__ Compositions of $10$ into $3$ and into $2$ positive parts: $\bino
       answer: "1020",
       solution: String.raw`__Increasing then decreasing.__ Such a permutation has its largest entry $10$ at the turn, and is determined by the set of entries before $10$: $2^9$ sets. The split with $a,b\ge2$ exists unless the permutation is monotone, which removes the $2$ sets $\varnothing$ and $\{1,\dots,9\}$. (If $10$ is in position $9$, take $a=8$ and $b=2$.) So $2^9-2=510$ permutations.
 
-__Decreasing then increasing.__ By the same argument with the smallest entry, another $510$; no permutation of length $10$ is of both kinds. The total is $\boxed{1020}$.`
+__Decreasing then increasing.__ By the same argument with the smallest entry, another $510$; no permutation of length $10$ is of both kinds. The total is $\boxed{1{,}020}$.`
     },
     "r-lehigh": {
       kind: "practice",
@@ -695,14 +695,14 @@ __Decreasing then increasing.__ By the same argument with the smallest entry, an
       title: "Equal sizes",
       answer: "3003",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^6\binom8k\binom6k$.`,
-      solution: String.raw`Replace $\binom6k$ by $\binom6{6-k}$: the sum counts choices of $k$ people from a group of $8$ and $6-k$ from a group of $6$, that is, $6$ people from all $14$. It equals $\binom{14}6=\boxed{3003}$.`
+      solution: String.raw`Replace $\binom6k$ by $\binom6{6-k}$: the sum counts choices of $k$ people from a group of $8$ and $6-k$ from a group of $6$, that is, $6$ people from all $14$. It equals $\binom{14}6=\boxed{3{,}003}$.`
     },
     "r-pairs": {
       kind: "practice",
       title: "Common elements",
       answer: "1280",
       problem: String.raw`Compute $\sum|A\cap B|$ over all ordered pairs ($A$, $B$) of subsets of $\{1,2,3,4,5\}$.`,
-      solution: String.raw`The sum counts triples ($A$, $B$, $x$) with $x\in A\cap B$. Choose $x$ ($5$ ways); each of the other four elements is in $A$ or not and in $B$ or not ($4^4$ ways). The sum is $5\cdot256=\boxed{1280}$.`
+      solution: String.raw`The sum counts triples ($A$, $B$, $x$) with $x\in A\cap B$. Choose $x$ ($5$ ways); each of the other four elements is in $A$ or not and in $B$ or not ($4^4$ ways). The sum is $5\cdot256=\boxed{1{,}280}$.`
     },
     "r-prime": {
       kind: "practice",
@@ -739,7 +739,7 @@ __The values.__ The period-$6$ values $1,0,-1,-1,0,1$ give $f(19)=f(1)=0$ and $f
       answer: "253",
       hints: [String.raw`For a student with $k$ right answers, on how many pairs of questions are both answers right, or both wrong? How many such incidences can the $45$ pairs of questions hold?`],
       problem: String.raw`$n$ students take a test with $10$ questions, and each answer is right or wrong. The results are called laughable if for some pair of questions there are $57$ students who all answered both of them correctly, or $57$ students who all answered both of them incorrectly. Find the least $n$ for which the results are always laughable.`,
-      solution: String.raw`__The bound.__ Suppose the results are not laughable. Then each of the $45$ pairs of questions has at most $56$ students right on both and at most $56$ wrong on both. A student with $k$ right answers is right on both for $\binom k2$ pairs and wrong on both for $\binom{10-k}2$ pairs, and $\binom k2+\binom{10-k}2\ge20$, with equality at $k=5$ (by {{ref:balance}} with two numbers of sum $10$). Counting these incidences two ways, $20n\le45\cdot112=5040$, so $n\le252$.
+      solution: String.raw`__The bound.__ Suppose the results are not laughable. Then each of the $45$ pairs of questions has at most $56$ students right on both and at most $56$ wrong on both. A student with $k$ right answers is right on both for $\binom k2$ pairs and wrong on both for $\binom{10-k}2$ pairs, and $\binom k2+\binom{10-k}2\ge20$, with equality at $k=5$ (by {{ref:balance}} with two numbers of sum $10$). Counting these incidences two ways, $20n\le45\cdot112=5{,}040$, so $n\le252$.
 
 __The equality pattern.__ Take $252=\binom{10}5$ students whose sets of right answers are the $5$-element sets of questions. For a pair of questions, $\binom83=56$ students are right on both and $\binom85=56$ are wrong on both, so these results are not laughable.
 
@@ -769,7 +769,7 @@ __Modulo $43$.__ By Lucas's theorem (N2.5.6; also Section C3.6.4) ($84=1\cdot43+
 
 __Modulo $41$.__ $84=2\cdot41+2$ and $42=41+1$, so $\binom{84}{42}\equiv\binom21\binom21=4$; and $\binom{42}{21}\equiv\binom10\binom1{21}=0$. So $N\equiv2$.
 
-__Together.__ $42^2-1=41\cdot43=1763$, and the residue that is $2$ modulo $41$ and $22$ modulo $43$ is $\boxed{1355}$.`
+__Together.__ $42^2-1=41\cdot43=1{,}763$, and the residue that is $2$ modulo $41$ and $22$ modulo $43$ is $\boxed{1{,}355}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-vdm", "r-pairs", "r-prime", "r-hmmt23", "r-smt12", "r-lehigh", "r-rlgv"] },

@@ -206,7 +206,7 @@ so it is the solution. $\square$
 
 {{fig:ruin}}
 
-{{ref:fig:ruin}} shows the walk for $N=5$. A fair walk is a fair game: the gambler who starts with $k$ dollars and bets a dollar at a time until reaching $N$ or $0$ expects to end with $k$, and indeed $N\cdot\frac kN=k$. The expected duration is larger than the intuition suggests: a walk started in the middle of $0,\dots,100$ takes $2500$ steps on average.
+{{ref:fig:ruin}} shows the walk for $N=5$. A fair walk is a fair game: the gambler who starts with $k$ dollars and bets a dollar at a time until reaching $N$ or $0$ expects to end with $k$, and indeed $N\cdot\frac kN=k$. The expected duration is larger than the intuition suggests: a walk started in the middle of $0,\dots,100$ takes $2{,}500$ steps on average.
 
 {{item:c-ruin}}
 
@@ -483,7 +483,7 @@ The expected number is $29\cdot\frac2{87}=\frac23$: (A).`
       solution: String.raw`__Boxes.__ The $10$ colors are boxes and the $4$ independent draws are balls placed uniformly, so the number of colors seen is the number of occupied boxes.
 
 __Apply.__ By {{ref:thm-occ}}, a color is missed with probability $0.9^4=0.6561$, and the expected number of colors is
-$$10\,(1-0.6561)=3.439=\frac{3439}{1000}.$$`
+$$10\,(1-0.6561)=3.439=\frac{3{,}439}{1{,}000}.$$`
     },
     "p-hmmt09": {
       kind: "practice", slug: "2009-hmmt-february-combinatorics-2",
@@ -518,8 +518,8 @@ $$7+\frac12(5+1+12+5)=7+\frac{23}2=\frac{37}2.$$`
       answer: "35/1296", prompt: "Enter the expected number.",
       solution: String.raw`A run of exactly three sixes occupies rolls $i,i+1,i+2$ for some $1\le i\le8$, with the rolls just outside (where they exist) not sixes. Use one indicator for each $i$.
 
-For $i=1$ and $i=8$ only one neighbor exists: probability $\bigl(\frac16\bigr)^3\cdot\frac56=\frac5{1296}$. For $2\le i\le7$ both neighbors must fail: $\bigl(\frac16\bigr)^3\bigl(\frac56\bigr)^2=\frac{25}{7776}$. The expected number is
-$$\begin{aligned}2\cdot\frac5{1296}+6\cdot\frac{25}{7776}&=\frac{10}{1296}+\frac{25}{1296}\\&=\frac{35}{1296}.\end{aligned}$$`
+For $i=1$ and $i=8$ only one neighbor exists: probability $\bigl(\frac16\bigr)^3\cdot\frac56=\frac5{1{,}296}$. For $2\le i\le7$ both neighbors must fail: $\bigl(\frac16\bigr)^3\bigl(\frac56\bigr)^2=\frac{25}{7{,}776}$. The expected number is
+$$\begin{aligned}2\cdot\frac5{1{,}296}+6\cdot\frac{25}{7{,}776}&=\frac{10}{1{,}296}+\frac{25}{1{,}296}\\&=\frac{35}{1{,}296}.\end{aligned}$$`
     },
     "c-six": {
       kind: "checkpoint",
@@ -731,9 +731,9 @@ __Variance.__ By {{ref:thm-varsum}} and {{ref:c-var}}, $\operatorname{Var}(S)=\o
       problem: String.raw`Four balls are placed independently, each in one of four boxes chosen uniformly. Let $N$ be the number of empty boxes. Find $\operatorname{Var}(N)$.`,
       answer: "1695/4096", prompt: "Enter the variance as a fraction.",
       solution: String.raw`Let $Y_i$ indicate that box $i$ is empty. $P(Y_i=1)=\bigl(\frac34\bigr)^4=\frac{81}{256}$, and for $i\ne j$, $P(Y_i=Y_j=1)=\bigl(\frac24\bigr)^4=\frac1{16}$. So
-$$\begin{aligned}\operatorname{Cov}(Y_i,Y_j)&=\frac1{16}-\Bigl(\frac{81}{256}\Bigr)^2\\&=\frac{4096-6561}{65536}\\&=-\frac{2465}{65536},\end{aligned}$$
+$$\begin{aligned}\operatorname{Cov}(Y_i,Y_j)&=\frac1{16}-\Bigl(\frac{81}{256}\Bigr)^2\\&=\frac{4{,}096-6{,}561}{65{,}536}\\&=-\frac{2{,}465}{65{,}536},\end{aligned}$$
 negative: one empty box makes another less likely. By {{ref:thm-varsum}},
-$$\begin{aligned}\operatorname{Var}(N)&=4\cdot\frac{81}{256}\cdot\frac{175}{256}-12\cdot\frac{2465}{65536}\\&=\frac{56700-29580}{65536}=\frac{1695}{4096}.\end{aligned}$$`
+$$\begin{aligned}\operatorname{Var}(N)&=4\cdot\frac{81}{256}\cdot\frac{175}{256}-12\cdot\frac{2{,}465}{65{,}536}\\&=\frac{56{,}700-29{,}580}{65{,}536}=\frac{1{,}695}{4{,}096}.\end{aligned}$$`
     },
     "ex-hh": {
       kind: "example",
@@ -826,7 +826,7 @@ The eight values sum to $30+3\cdot16+3\cdot18+20=152$, so the average over all s
       title: "Given that the largest die is a five",
       solution: String.raw`__The event.__ The highest roll is $5$ when all three dice lie in $\{1,\dots,5\}$ but not all in $\{1,\dots,4\}$: $5^3-4^3=61$ equally likely outcomes. The conditional expectation is the average of the sum over these.
 
-__Total of the sums.__ Over all of $\{1,\dots,5\}^3$, each die takes each value $25$ times, so the sums total $3\cdot25\cdot15=1125$. Over $\{1,\dots,4\}^3$ they total $3\cdot16\cdot10=480$. The difference is $645$.
+__Total of the sums.__ Over all of $\{1,\dots,5\}^3$, each die takes each value $25$ times, so the sums total $3\cdot25\cdot15=1{,}125$. Over $\{1,\dots,4\}^3$ they total $3\cdot16\cdot10=480$. The difference is $645$.
 
 $E[\text{sum}\mid\max=5]=\frac{645}{61}$, and $a+b=706$. Subtracting the outcomes with maximum at most $4$ from those with maximum at most $5$ is the same move as for probabilities of a maximum.`
     },
@@ -895,8 +895,8 @@ and $m+n=137$.`
     "r-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-3",
       answer: "651222", prompt: "Enter the expected number.",
-      solution: String.raw`Use one indicator for each pair of positions $(i,j)$ with $i-j>155$. The number of such pairs is $\sum_{d=156}^{2014}(2015-d)=\frac{1859\cdot1860}2=1728870$. For each, $(a_i,a_j)$ is equally likely to be any of the $2015\cdot2014$ ordered pairs of distinct values, and $\frac{1748\cdot1749}2=1528626$ of these have $a_i-a_j>266$. By {{ref:thm-ind}},
-$$E=\frac{1728870\cdot1528626}{2015\cdot2014}=651222.$$`
+      solution: String.raw`Use one indicator for each pair of positions $(i,j)$ with $i-j>155$. The number of such pairs is $\sum_{d=156}^{2014}(2015-d)=\frac{1859\cdot1860}2=1{,}728{,}870$. For each, $(a_i,a_j)$ is equally likely to be any of the $2015\cdot2014$ ordered pairs of distinct values, and $\frac{1748\cdot1749}2=1{,}528{,}626$ of these have $a_i-a_j>266$. By {{ref:thm-ind}},
+$$E=\frac{1{,}728{,}870\cdot1{,}528{,}626}{2015\cdot2014}=651{,}222.$$`
     },
     "r-hmmt08": {
       kind: "practice", slug: "2008-hmmt-february-combinatorics-2",
@@ -942,7 +942,7 @@ so $P(\text{at least two})=\frac{71}{120}$ and $m+n=191$.`
       kind: "practice", slug: "2003-lehigh-math-contest-30",
       answer: "2652", prompt: "Enter the sum.",
       solution: String.raw`Number the $104$ positions from the top. If card $C$ is at position $i_C$ in the top deck and position $52+j_C$ in the bottom deck, there are $52+j_C-i_C-1$ cards between them. Adding over the $52$ cards,
-$$\begin{aligned}\sum_C(51+j_C-i_C)&=52\cdot51+\sum_Cj_C-\sum_Ci_C\\&=2652,\end{aligned}$$
+$$\begin{aligned}\sum_C(51+j_C-i_C)&=52\cdot51+\sum_Cj_C-\sum_Ci_C\\&=2{,}652,\end{aligned}$$
 because the $i_C$ and the $j_C$ are both $1,2,\dots,52$ in some order. The sum is the same for every shuffle: linearity, with no probability needed.`
     },
     "r-aime26": {
@@ -1029,7 +1029,7 @@ and $0$ for $s\ge8$. {{ref:fig:rooks6}} shows the case $s=4$.
 {{fig:rooks6}}
 
 The score is always at least $2$, so $P(\text{score}\ge1)=P(\text{score}\ge2)=1$, and by {{ref:thm-tail}}
-$$\begin{aligned}E&=2+\frac{600+384+162+32+1}{720}\\&=2+\frac{1179}{720}=\frac{291}{80},\end{aligned}$$
+$$\begin{aligned}E&=2+\frac{600+384+162+32+1}{720}\\&=2+\frac{1{,}179}{720}=\frac{291}{80},\end{aligned}$$
 so $p+q=371$.`
     },
     "ch-pumac22": {
@@ -1038,11 +1038,11 @@ so $p+q=371$.`
       answer: "7420", prompt: "Enter the sum of the absolute values.",
       solution: String.raw`__Indicators.__ $X$ is the sum of the indicators $Y_S$ of the $\binom84=70$ four-sets, each with $E[Y_S]=p^6$. By {{ref:thm-varsum}}, $\operatorname{Var}(X)=\sum_{S,T}\operatorname{Cov}(Y_S,Y_T)$ over ordered pairs.
 
-__Covariances by overlap.__ If $|S\cap T|\le1$, the two sets share no edge, the indicators are independent, and the covariance is $0$. If $|S\cap T|=2$ they share one edge, need $11$ edges, and $\operatorname{Cov}=p^{11}-p^{12}$; there are $70\cdot\binom42\binom42=2520$ such ordered pairs. If $|S\cap T|=3$ they share three edges ({{ref:fig:overlap}}): $p^9-p^{12}$, for $70\cdot4\cdot4=1120$ pairs. If $S=T$: $p^6-p^{12}$, for $70$ pairs.
+__Covariances by overlap.__ If $|S\cap T|\le1$, the two sets share no edge, the indicators are independent, and the covariance is $0$. If $|S\cap T|=2$ they share one edge, need $11$ edges, and $\operatorname{Cov}=p^{11}-p^{12}$; there are $70\cdot\binom42\binom42=2{,}520$ such ordered pairs. If $|S\cap T|=3$ they share three edges ({{ref:fig:overlap}}): $p^9-p^{12}$, for $70\cdot4\cdot4=1{,}120$ pairs. If $S=T$: $p^6-p^{12}$, for $70$ pairs.
 
 {{fig:overlap}}
 
-__Total.__ $f(p)=70p^6+1120p^9+2520p^{11}-3710p^{12}$, and the sum of the absolute values of the coefficients is $70+1120+2520+3710=7420$.`
+__Total.__ $f(p)=70p^6+1{,}120p^9+2{,}520p^{11}-3{,}710p^{12}$, and the sum of the absolute values of the coefficients is $70+1{,}120+2{,}520+3{,}710=7{,}420$.`
     }
   },
   review: {

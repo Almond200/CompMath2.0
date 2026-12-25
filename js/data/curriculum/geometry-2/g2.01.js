@@ -303,7 +303,7 @@ Chapters G2.2–G2.4 find circles hidden in figures and measure with them; Chapt
       kind: "checkpoint",
       q: String.raw`How many degrees is each interior angle of a regular dodecagon (twelve sides)?`,
       answer: "150",
-      solution: String.raw`The interior angles sum to $10\cdot180^\circ=1800^\circ$, and there are twelve equal ones: $150^\circ$. Equivalently, each exterior angle is $\frac{360^\circ}{12}=30^\circ$, and $180^\circ-30^\circ=150^\circ$.`
+      solution: String.raw`The interior angles sum to $10\cdot180^\circ=1{,}800^\circ$, and there are twelve equal ones: $150^\circ$. Equivalently, each exterior angle is $\frac{360^\circ}{12}=30^\circ$, and $180^\circ-30^\circ=150^\circ$.`
     },
     "ex-hex4": {
       kind: "example",
@@ -351,7 +351,7 @@ __The arc.__ The angle $\angle P_1P_7P_8$ is inscribed and stands on the arc fro
 
 {{fig:arc}}
 
-__Solve.__ $\frac{(n-7)180}n=178$ gives $180n-1260=178n$, so $n=630$.
+__Solve.__ $\frac{(n-7)180}n=178$ gives $180n-1{,}260=178n$, so $n=630$.
 
 __A check.__ The angle is close to $180^\circ$ because $P_1,P_7,P_8$ are almost collinear: $P_1$ and $P_8$ are on either side of $P_7$, $6$ and $1$ steps away, in a polygon so large that the boundary near $P_7$ is nearly straight.`
     },
@@ -656,7 +656,7 @@ __(b) Regions.__ Add the three concurrent lines first: $1+1+2+2=6$ regions (the 
     "r-lehigh14": {
       kind: "practice", slug: "2014-lehigh-math-contest-16",
       answer: "114", prompt: "Enter the angle in degrees.",
-      solution: String.raw`The angles at $B,C,D,E$ are $144^\circ$ (decagon) and at $G,H$ are $120^\circ$ (hexagon) ({{ref:fig:r-lehigh14}}). The octagon's angles sum to $1080^\circ$, so $\angle A+\angle F=1080^\circ-576^\circ-240^\circ=264^\circ$; the figure is symmetric about the perpendicular bisector of $AF$, so $\angle A=132^\circ$. Triangle $ABC$ is isosceles with apex $144^\circ$, so $\angle BAC=18^\circ$, and $\angle CAH=132^\circ-18^\circ=114^\circ$.
+      solution: String.raw`The angles at $B,C,D,E$ are $144^\circ$ (decagon) and at $G,H$ are $120^\circ$ (hexagon) ({{ref:fig:r-lehigh14}}). The octagon's angles sum to $1{,}080^\circ$, so $\angle A+\angle F=1{,}080^\circ-576^\circ-240^\circ=264^\circ$; the figure is symmetric about the perpendicular bisector of $AF$, so $\angle A=132^\circ$. Triangle $ABC$ is isosceles with apex $144^\circ$, so $\angle BAC=18^\circ$, and $\angle CAH=132^\circ-18^\circ=114^\circ$.
 
 {{fig:r-lehigh14}}`
     },

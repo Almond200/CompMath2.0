@@ -321,7 +321,7 @@ Each step is {{ref:thm-mono}} (base $10$) or the fact that $\sqrt u\ge c$ exactl
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Peeling the equation as in Chapter A2.3: $\log_3(\log_5(\log_{10}x))=1$, $\log_5(\log_{10}x)=3$, $\log_{10}x=125$. Now apply $\log_{10}$ repeatedly to $x$ and track only the size, with {{ref:thm-mono}}:
 - once: $125$;
-- twice: $\log125$, between $2$ and $3$ because $100<125<1000$;
+- twice: $\log125$, between $2$ and $3$ because $100<125<1{,}000$;
 - three times: the logarithm of a number between $2$ and $3$, which is between $0$ and $1$ (above $\log 2>0$);
 - four times: the logarithm of a number between $0$ and $1$, which is negative but real;
 - five times: the logarithm of a negative number, which is not real.
@@ -513,12 +513,12 @@ The size bound $b\le2005$, not the equation, decided the count: monotonicity of 
     "p-umd21": {
       kind: "practice", slug: "2021-umd-hsmc-part-i-13",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Both sides are positive for $x>0$; taking $\log_{10}$, $(\log x)^2=25$, so $\log x=\pm5$ and $x=10^5$ or $x=10^{-5}$. Their sum is $100000.00001>10^5$: choice (E).`
+      solution: String.raw`Both sides are positive for $x>0$; taking $\log_{10}$, $(\log x)^2=25$, so $\log x=\pm5$ and $x=10^5$ or $x=10^{-5}$. Their sum is $100{,}000.00001>10^5$: choice (E).`
     },
     "p-ahsme62": {
       kind: "practice", slug: "1962-ahsme-28",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`For $x>0$, take $\log_{10}$ of both sides: $(\log x)^2=3\log x-2$, so $(\log x-1)(\log x-2)=0$ and $x=10$ or $x=100$. Both check: $10^1=\frac{1000}{100}$ and $100^2=\frac{10^6}{100}$. Choice (D).`
+      solution: String.raw`For $x>0$, take $\log_{10}$ of both sides: $(\log x)^2=3\log x-2$, so $(\log x-1)(\log x-2)=0$ and $x=10$ or $x=100$. Both check: $10^1=\frac{1{,}000}{100}$ and $100^2=\frac{10^6}{100}$. Choice (D).`
     },
     "p-aime95": {
       kind: "practice", slug: "1995-aime-2",
@@ -601,7 +601,7 @@ __Is the approximation safe?__ The given value is correct to five decimals, so $
     "r-arml13l": {
       kind: "practice", slug: "2013-arml-local-individual-7",
       answer: "6017", prompt: "Enter the sum.",
-      solution: String.raw`By {{ref:thm-mono}}, $\log_2n>1$ exactly when $n>2$; $\log_2\log_2n>1$ exactly when $\log_2n>2$, that is, $n>4$; three iterations exceed $1$ exactly when $n>2^4=16$; four exactly when $n>2^{16}=65536$. So for $2\le n\le2013$:
+      solution: String.raw`By {{ref:thm-mono}}, $\log_2n>1$ exactly when $n>2$; $\log_2\log_2n>1$ exactly when $\log_2n>2$, that is, $n>4$; three iterations exceed $1$ exactly when $n>2^4=16$; four exactly when $n>2^{16}=65{,}536$. So for $2\le n\le2013$:
 - $f(2)=0$;
 - $f(n)=1$ for $n=3,4$;
 - $f(n)=2$ for $5\le n\le16$ ($12$ values);
@@ -704,7 +704,7 @@ __Making it an integer.__ This is an integer exactly when $m^7n^6$ is the eighth
       hints: [String.raw`For which $k$ is $\lceil t\rceil-\lfloor t\rfloor$ equal to $0$, where $t=\log_{\sqrt2}k$?`],
       answer: "477", prompt: "Enter the remainder.",
       solution: String.raw`For any real $t$, $\lceil t\rceil-\lfloor t\rfloor$ is $0$ when $t$ is an integer and $1$ otherwise. Here $t=\log_{\sqrt2}k=2\log_2k$, which is an integer $m$ exactly when $k=2^{m/2}$. For odd $m$, $2^{m/2}=2^{(m-1)/2}\sqrt2$ is irrational, so the integers $k$ with integer $t$ are exactly the powers of $2$: $1,2,4,\dots,512$, whose sum is $1023$. So
-$$N=\sum_{k=1}^{1000}k-1023=500500-1023=499477,$$
+$$N=\sum_{k=1}^{1000}k-1023=500{,}500-1023=499{,}477,$$
 and the remainder is $477$.`
     },
     "ch-amc09": {

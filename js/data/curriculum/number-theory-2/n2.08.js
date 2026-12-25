@@ -324,7 +324,7 @@ Chapter N2.9 finds the fundamental solution of Pell's equation with continued fr
       kind: "practice", slug: "2019-bmt-discrete-math-4",
       answer: "72", prompt: "Enter the number.",
       hints: [String.raw`With the fractions cleared, which product of two linear factors is the equation one step away from?`],
-      solution: String.raw`$35(a+b)=2ab$, so $4ab-70a-70b=0$ and $(2a-35)(2b-35)=1225=5^2\cdot7^2$. Both factors are positive (as in {{ref:thm-recip}}), odd, and below $2\cdot100-35=165$. With $a>b$ the pair is $(2a-35,2b-35)=(49,25)$; the pairs $(245,5)$ and $(1225,1)$ are too large, and $(35,35)$ has $a=b$. So $a=42$, $b=30$, and $a+b=72$.`
+      solution: String.raw`$35(a+b)=2ab$, so $4ab-70a-70b=0$ and $(2a-35)(2b-35)=1{,}225=5^2\cdot7^2$. Both factors are positive (as in {{ref:thm-recip}}), odd, and below $2\cdot100-35=165$. With $a>b$ the pair is $(2a-35,2b-35)=(49,25)$; the pairs $(245,5)$ and $(1225,1)$ are too large, and $(35,35)$ has $a=b$. So $a=42$, $b=30$, and $a+b=72$.`
     },
     "c-frob": {
       kind: "checkpoint",
@@ -379,14 +379,14 @@ with remainders $0,4,10,8,1,7,12,5,11,3,4,9,2,7,8,0,1$. Every class except $6$ a
       kind: "checkpoint",
       q: String.raw`The solutions of $x^2-2y^2=1$ in positive integers begin $(3,2)$, $(17,12)$, $(99,70)$, $(577,408)$. What is $x$ in the next one?`,
       answer: "3363", prompt: "Enter the number.",
-      solution: String.raw`By {{ref:thm-pell}}, $x_5=3\cdot577+2\cdot2\cdot408=3363$ and $y_5=2\cdot577+3\cdot408=2378$. Check: $3363^2-2\cdot2378^2=11309769-11309768=1$.`
+      solution: String.raw`By {{ref:thm-pell}}, $x_5=3\cdot577+2\cdot2\cdot408=3{,}363$ and $y_5=2\cdot577+3\cdot408=2{,}378$. Check: $3{,}363^2-2\cdot2{,}378^2=11{,}309{,}769-11{,}309{,}768=1$.`
     },
     "ex-lehigh04": {
       kind: "example", slug: "2004-lehigh-math-contest-39",
       title: "Squaring a solution",
       solution: String.raw`Square $649+180\sqrt{13}$ ({{ref:thm-pell}}):
-$$\begin{aligned}\left(649+180\sqrt{13}\right)^2&=649^2+13\cdot180^2\\&\quad+2\cdot649\cdot180\sqrt{13}\\&=842401+233640\sqrt{13}.\end{aligned}$$
-So $a=842401$, $b=233640$ works, and $649<842401<10^8$. This is the only answer: $649+180\sqrt{13}$ is the smallest solution, and the next power, about $1.09\cdot10^9$, is above $10^8$.`
+$$\begin{aligned}\left(649+180\sqrt{13}\right)^2&=649^2+13\cdot180^2\\&\quad+2\cdot649\cdot180\sqrt{13}\\&=842{,}401+233{,}640\sqrt{13}.\end{aligned}$$
+So $a=842{,}401$, $b=233{,}640$ works, and $649<842{,}401<10^8$. This is the only answer: $649+180\sqrt{13}$ is the smallest solution, and the next power, about $1.09\cdot10^9$, is above $10^8$.`
     },
     "ex-pell3": {
       kind: "example",
@@ -409,19 +409,19 @@ For $x$ alone: $x_{k+1}+y_{k+1}\sqrt3$ and $x_{k-1}+y_{k-1}\sqrt3$ are $\left(2+
       kind: "practice",
       problem: String.raw`The smallest solution of $x^2-6y^2=1$ in positive integers is $(5,2)$. Find $x$ in the next solution.`,
       answer: "49", prompt: "Enter the number.",
-      solution: String.raw`$\left(5+2\sqrt6\right)^2=25+24+20\sqrt6=49+20\sqrt6$ ({{ref:thm-pell}}). Check: $49^2-6\cdot20^2=2401-2400=1$.`
+      solution: String.raw`$\left(5+2\sqrt6\right)^2=25+24+20\sqrt6=49+20\sqrt6$ ({{ref:thm-pell}}). Check: $49^2-6\cdot20^2=2{,}401-2{,}400=1$.`
     },
     "p-pell3": {
       kind: "practice",
       problem: String.raw`List the solutions of $x^2-3y^2=1$ in positive integers in increasing order. What is $x+y$ for the fifth one?`,
       answer: "571", prompt: "Enter the number.",
-      solution: String.raw`From the example, the fourth is $(97,56)$. The fifth is $x=2\cdot97+3\cdot56=362$, $y=97+2\cdot56=209$ ({{ref:thm-pell}}); check: $362^2-3\cdot209^2=131044-131043=1$. Since every solution is a power of $2+\sqrt3$ (quoted in the text), none was skipped. So $x+y=571$.`
+      solution: String.raw`From the example, the fourth is $(97,56)$. The fifth is $x=2\cdot97+3\cdot56=362$, $y=97+2\cdot56=209$ ({{ref:thm-pell}}); check: $362^2-3\cdot209^2=131{,}044-131{,}043=1$. Since every solution is a power of $2+\sqrt3$ (quoted in the text), none was skipped. So $x+y=571$.`
     },
     "p-pellcount": {
       kind: "practice",
-      problem: String.raw`For how many positive integers $n\le1000$ is $2n^2+1$ a perfect square?`,
+      problem: String.raw`For how many positive integers $n\le1{,}000$ is $2n^2+1$ a perfect square?`,
       answer: "4", prompt: "Enter the number.",
-      solution: String.raw`$2n^2+1=m^2$ is $m^2-2n^2=1$. Its solutions with $n\ge1$ are exactly the powers of $3+2\sqrt2$ (the descent in the text), with $n=2,12,70,408,2378,\dots$ Four of them are at most $1000$.`
+      solution: String.raw`$2n^2+1=m^2$ is $m^2-2n^2=1$. Its solutions with $n\ge1$ are exactly the powers of $3+2\sqrt2$ (the descent in the text), with $n=2,12,70,408,2378,\dots$ Four of them are at most $1{,}000$.`
     },
     "c-egypt": {
       kind: "checkpoint",
@@ -460,7 +460,7 @@ The total is $10$, choice (B).`
     "p-pumac23": {
       kind: "practice", slug: "2023-pumac-division-a-number-theory-1",
       answer: "172", prompt: "Enter the number.",
-      solution: String.raw`Factor the sum of cubes: with $a=135$ and $b=138$, $a^3+b^3=(a+b)\left(a^2-ab+b^2\right)$ and $a^2-ab+b^2=(b-a)^2+ab=9+18630=18639$. So $x^3=273\cdot18639+1=5088448$. Then $170^3=4913000<x^3<175^3$, and a cube ending in $8$ has a root ending in $2$, so $x=172$; indeed $172^3=5088448$.`
+      solution: String.raw`Factor the sum of cubes: with $a=135$ and $b=138$, $a^3+b^3=(a+b)\left(a^2-ab+b^2\right)$ and $a^2-ab+b^2=(b-a)^2+ab=9+18{,}630=18{,}639$. So $x^3=273\cdot18{,}639+1=5{,}088{,}448$. Then $170^3=4{,}913{,}000<x^3<175^3$, and a cube ending in $8$ has a root ending in $2$, so $x=172$; indeed $172^3=5{,}088{,}448$.`
     },
     "p-ahsme69": {
       kind: "practice", slug: "1969-ahsme-19",
@@ -492,8 +492,8 @@ Since $x^2+xy+y^2\ge0$, $d^2+3xy\ge0$, so $xy\ge-\frac{d^2}3$. For $d\ge4$, $61-
       kind: "example", slug: "2001-amc-12-21",
       title: "A chain of factored equations",
       solution: String.raw`Factor each equation: $(a+1)(b+1)=525$, $(b+1)(c+1)=147$, $(c+1)(d+1)=105$. Now $b+1$ divides $\gcd(525,147)=21$, and $c+1$ divides $\gcd(147,105)=21$, with $(b+1)(c+1)=147=7\cdot21$. So $\{b+1,c+1\}=\{7,21\}$.
-- If $b+1=21$, $c+1=7$: then $a+1=25$, $d+1=15$, so $(a,b,c,d)=(24,20,6,14)$, with product $24\cdot20\cdot6\cdot14=40320=8!$.
-- If $b+1=7$, $c+1=21$: then $a+1=75$, $d+1=5$, giving $(74,6,20,4)$, with product $35520\ne8!$.
+- If $b+1=21$, $c+1=7$: then $a+1=25$, $d+1=15$, so $(a,b,c,d)=(24,20,6,14)$, with product $24\cdot20\cdot6\cdot14=40{,}320=8!$.
+- If $b+1=7$, $c+1=21$: then $a+1=75$, $d+1=5$, giving $(74,6,20,4)$, with product $35{,}520\ne8!$.
 
 So $a-d=24-14=10$, choice (D). The condition $abcd=8!$ was needed to choose between the two factorizations.`
     },
@@ -546,7 +546,7 @@ Each satisfies both original equations: $3$ triples, choice (B).`
     "ex-aime96": {
       kind: "example", slug: "1996-aime-8",
       title: "A parity condition on the factors",
-      solution: String.raw`The harmonic mean is $\frac{2xy}{x+y}=n$ with $n=6^{20}$. Then $2xy=nx+ny$, and $(2x-n)(2y-n)=n^2$ (the method of the text with $c=2$). Since $x,y>\frac n2$, both factors are positive, and since $n$ is even both factors are even. Writing them as $2u$, $2v$: $uv=\frac{n^2}4=2^{38}\cdot3^{40}$, with $39\cdot41=1599$ ordered solutions. Exactly one has $x=y$, so the number with $x<y$ is $\frac{1599-1}2=799$.`
+      solution: String.raw`The harmonic mean is $\frac{2xy}{x+y}=n$ with $n=6^{20}$. Then $2xy=nx+ny$, and $(2x-n)(2y-n)=n^2$ (the method of the text with $c=2$). Since $x,y>\frac n2$, both factors are positive, and since $n$ is even both factors are even. Writing them as $2u$, $2v$: $uv=\frac{n^2}4=2^{38}\cdot3^{40}$, with $39\cdot41=1{,}599$ ordered solutions. Exactly one has $x=y$, so the number with $x<y$ is $\frac{1{,}599-1}2=799$.`
     },
     "p-amc15": {
       kind: "practice", slug: "2015-amc-10a-15",
@@ -619,7 +619,7 @@ The pairs are $(2,2)$ and $(1,4)$, with sums $4$ and $5$, and the answer is $9$.
     "r-ahsme68": {
       kind: "practice", slug: "1968-ahsme-19",
       answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`In cents, $10d+25q=1000$, that is, $2d+5q=200$. So $q$ is even, $q=2t$, $d=100-5t$, with $q\ge1$ and $d\ge1$: $t=1,\dots,19$. That is $19$ ways, choice (E).`
+      solution: String.raw`In cents, $10d+25q=1{,}000$, that is, $2d+5q=200$. So $q$ is even, $q=2t$, $d=100-5t$, with $q\ge1$ and $d\ge1$: $t=1,\dots,19$. That is $19$ ways, choice (E).`
     },
     "r-ahsme58": {
       kind: "practice", slug: "1958-ahsme-32",
@@ -632,7 +632,7 @@ The pairs are $(2,2)$ and $(1,4)$, with sums $4$ and $5$, and the answer is $9$.
       hints: [String.raw`What does the difference of two of the equations look like?`],
       solution: String.raw`Subtract the second equation from the first: $ab-bc+c-a=13$, that is, $(a-c)(b-1)=13$. So $b-1\in\{1,-1,13,-13\}$; in each case use the first equation with $c=a-(a-c)$:
 - $b=2$, $c=a-13$: $3a-13=100$, no integer $a$.
-- $b=0$, $c=a+13$: then $c=100$, $a=87$, but $ca+b=8700\ne60$.
+- $b=0$, $c=a+13$: then $c=100$, $a=87$, but $ca+b=8{,}700\ne60$.
 - $b=14$, $c=a-1$: $15a-1=100$, no integer $a$.
 - $b=-12$, $c=a+1$: $-11a+1=100$, so $a=-9$, $c=-8$. Check: $bc+a=96-9=87$ and $ca+b=72-12=60$.
 
@@ -737,7 +737,7 @@ Conversely, suppose $2010=(m-1)q$. Start from $m^q$ and split one term $m^j$ wit
 - $r=3,5$: $y_0=1$ and $y=1,3,\dots,2k+1$ (since $3(2k+1)\le6k+3\le n$): $k+1$ solutions.
 - $r=1$: $y_0=1$ and $y=1,3,\dots,2k-1$ (since $3(2k+1)=6k+3>n$): $k$ solutions.
 
-So there are exactly $2011$ solutions when $k=2010$ and $r\ne1$, that is, $n=12060,12062,12063,12064,12065$, or when $k=2011$ and $r=1$, that is, $n=12067$. The sum is $5\cdot12060+14+12067=72381$.`
+So there are exactly $2011$ solutions when $k=2010$ and $r\ne1$, that is, $n=12060,12062,12063,12064,12065$, or when $k=2011$ and $r=1$, that is, $n=12{,}067$. The sum is $5\cdot12{,}060+14+12{,}067=72{,}381$.`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme58", "r-lehigh06", "r-ahsme63", "r-ahsme68", "r-amc24", "r-duke15", "r-pumac20", "r-aime26", "r-bmt20", "r-aime84", "r-ahsme89"] },

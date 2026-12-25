@@ -57,7 +57,7 @@ __A check in coordinates.__ Place the vertices at $(\pm1,0,0)$, $(0,\pm1,0)$, $(
 
 __The range of the sum.__ Let $S=PF_1+PF_2$ for $P$ on the circle, of radius $10\sqrt2$; the foci are inside it, at distance $5\sqrt2$ from the center $O$. With $k=\overrightarrow{OP}\cdot\overrightarrow{OF_1}$,
 $$\begin{aligned}PF_1^2&=200+50-2k=250-2k,\\PF_2^2&=250+2k,\end{aligned}$$
-so $S^2=500+2\sqrt{250^2-4k^2}$. As $P$ goes around the circle, $k=100\cos\varphi$, where $\varphi$ is the angle between $OP$ and $OF_1$. The sum is smallest, $S^2=800$, where $k=\pm100$ (at $(10,10)$ and $(-10,-10)$, on the line of the foci), and largest, $S^2=1000$, where $k=0$ (at $(10,-10)$ and $(-10,10)$). So $20\sqrt2\le S\le10\sqrt{10}$, about $28.3\le S\le31.6$.
+so $S^2=500+2\sqrt{250^2-4k^2}$. As $P$ goes around the circle, $k=100\cos\varphi$, where $\varphi$ is the angle between $OP$ and $OF_1$. The sum is smallest, $S^2=800$, where $k=\pm100$ (at $(10,10)$ and $(-10,-10)$, on the line of the foci), and largest, $S^2=1{,}000$, where $k=0$ (at $(10,-10)$ and $(-10,10)$). So $20\sqrt2\le S\le10\sqrt{10}$, about $28.3\le S\le31.6$.
 
 __Counting.__ On each of the four quarter-arcs between those extreme points, $|k|$ moves steadily between $0$ and $100$, so $S$ moves steadily between its extremes and takes each value strictly between them exactly once. The whole numbers in the range are $29$, $30$ and $31$, all strictly inside. Each is taken at $4$ points, so there are $3\cdot4=12$ ordered pairs.
 
@@ -98,7 +98,7 @@ and $[ABC]=2\sqrt3+6\sqrt3-3\sqrt3=5\sqrt3$. In pictures: the pole lies outside 
 
 __A check with the side lengths.__ The {{go:G2.11:thm-polar-distance|polar distance}} formula, the law of cosines at the pole, gives
 $$\begin{aligned}AB^2&=4+16-16\cos\tfrac\pi3=12,\\ BC^2&=16+36-48\cos\tfrac\pi3=28,\\ CA^2&=4+36-24\cos\tfrac{2\pi}3=52.\end{aligned}$$
-Then {{go:G2.7:thm-heron|Heron's formula}} in the form $16K^2=2(a^2b^2+b^2c^2+c^2a^2)-(a^4+b^4+c^4)$ gives $16K^2=2\cdot2416-3632=1200$, so $K^2=75$ and $K=5\sqrt3$.`
+Then {{go:G2.7:thm-heron|Heron's formula}} in the form $16K^2=2(a^2b^2+b^2c^2+c^2a^2)-(a^4+b^4+c^4)$ gives $16K^2=2\cdot2{,}416-3{,}632=1{,}200$, so $K^2=75$ and $K=5\sqrt3$.`
     },
     "rv-lehigh26": {
       kind: "review", slug: "2026-lehigh-math-contest-22", uses: ["G2.1", "G2.12"],
@@ -323,12 +323,12 @@ $$\frac16\cdot\frac{729}{\sqrt{900}}=\frac{729}{180}=\frac{81}{20}.$$`
       answer: "378", prompt: "Enter $m+n+d$.",
       solution: String.raw`A point inside a circle at a known distance from the center, on chords of known length: the power of the point ({{go:G2.2:cor-inside|chord products from the center}}) gives the pieces.
 
-__The pieces.__ Let the chords cross at $P$. The pieces of each chord have product $42^2-18^2=1440$ and sum $78$, so they are the roots of $x^2-78x+1440=0$: $48$ and $30$.
+__The pieces.__ Let the chords cross at $P$. The pieces of each chord have product $42^2-18^2=1{,}440$ and sum $78$, so they are the roots of $x^2-78x+1{,}440=0$: $48$ and $30$.
 
 __The angle between the chords.__ Each chord is at distance $\sqrt{42^2-39^2}=9\sqrt3$ from the center $O$, so it makes with $OP$ an angle whose sine is $\frac{9\sqrt3}{18}=\frac{\sqrt3}2$: $60^\circ$. The chords are reflections of each other in line $OP$, and the long pieces both point toward the side of $O$, so the angle between a long piece and a short piece is $60^\circ$. These are the two regions with unequal sides.
 
-__The region.__ One of them is triangle $PXY$ with $PX=48$, $PY=30$, $\angle XPY=60^\circ$, plus the circular segment on $XY$. By the {{go:G2.7:thm-loc|law of cosines}}, $XY^2=48^2+30^2-48\cdot30=1764$, so $XY=42$, a chord equal to the radius, with central angle $60^\circ$. The area is
-$$\begin{aligned}&\tfrac12\cdot48\cdot30\cdot\tfrac{\sqrt3}2+\left(\tfrac{1764\pi}6-\tfrac{\sqrt3}4\cdot1764\right)\\&\quad=360\sqrt3+294\pi-441\sqrt3\\&\quad=294\pi-81\sqrt3,\end{aligned}$$
+__The region.__ One of them is triangle $PXY$ with $PX=48$, $PY=30$, $\angle XPY=60^\circ$, plus the circular segment on $XY$. By the {{go:G2.7:thm-loc|law of cosines}}, $XY^2=48^2+30^2-48\cdot30=1{,}764$, so $XY=42$, a chord equal to the radius, with central angle $60^\circ$. The area is
+$$\begin{aligned}&\tfrac12\cdot48\cdot30\cdot\tfrac{\sqrt3}2+\left(\tfrac{1{,}764\pi}6-\tfrac{\sqrt3}4\cdot1{,}764\right)\\&\quad=360\sqrt3+294\pi-441\sqrt3\\&\quad=294\pi-81\sqrt3,\end{aligned}$$
 and $m+n+d=294+81+3=378$.`
     },
     "rv-aime21": {

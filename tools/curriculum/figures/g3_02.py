@@ -394,7 +394,7 @@ draw('aime','The tangents at $B$ and $C$','The line from $A$ to the tangent poin
 Ao,Bo,Co=(5,12),(0,0),(14,0)
 Do,Eo,Fo=foot(Ao,Bo,Co),foot(Bo,Ao,Co),foot(Co,Ao,Bo)
 assert close(dist(Do,Eo)+dist(Eo,Fo)+dist(Fo,Do),1344/65)
-gallery.draw('perimeter','The orthic triangle of the 13, 14, 15 triangle','$D$, $E$, $F$ are the feet of the altitudes of the triangle with sides $13$, $14$, $15$. The perimeter of $DEF$ is $\\frac{1344}{65}$.',
+gallery.draw('perimeter','The orthic triangle of the 13, 14, 15 triangle','$D$, $E$, $F$ are the feet of the altitudes of the triangle with sides $13$, $14$, $15$. The perimeter of $DEF$ is $\\frac{1{,}344}{65}$.',
      dict(A=Ao,B=Bo,C=Co,D=Do,E=Eo,F=Fo),'ABCA','DEFD','','AD BE CF',width=330,prefs={'D':-90})
 
 # ---- problems drawn in the figure pass (2026-12-23) ----

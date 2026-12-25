@@ -102,15 +102,15 @@ where $m_j$ is the number of blocks of size $j$ (equal blocks are unordered). Th
 
 | Sizes $k_i$ | Placements |
 |---|---|
-| $8$ | $101606400$ |
-| $6,2$ | $33868800$ |
-| $5,3$ | $27095040$ |
-| $4,4$ | $12700800$ |
-| $4,2,2$ | $6350400$ |
-| $3,3,2$ | $5644800$ |
-| $2,2,2,2$ | $264600$ |
+| $8$ | $101{,}606{,}400$ |
+| $6,2$ | $33{,}868{,}800$ |
+| $5,3$ | $27{,}095{,}040$ |
+| $4,4$ | $12{,}700{,}800$ |
+| $4,2,2$ | $6{,}350{,}400$ |
+| $3,3,2$ | $5{,}644{,}800$ |
+| $2,2,2,2$ | $264{,}600$ |
 
-The total is $187530840$, and the remainder is $840$. The same number comes from filling the board row by row and recording how many columns still need two rooks and how many need one ({{go:C3.1:profile|the capacity profile}}).
+The total is $187{,}530{,}840$, and the remainder is $840$. The same number comes from filling the board row by row and recording how many columns still need two rooks and how many need one ({{go:C3.1:profile|the capacity profile}}).
 
 {{fig:review-pumac17}}`
     },
@@ -141,8 +141,8 @@ $$x=2\left(\varepsilon_j-\varepsilon_{j-1}+\varepsilon_{j-2}-\cdots\pm\varepsilo
 Changing the sign of every other $\varepsilon_i$ is a bijection of the sign sequences, so $x$ returns to $0$ for as many sequences as there are $\pm1$ sequences of length $j$ with sum $0$: $\binom j{j/2}$ for even $j$, none for odd $j$. Two reflections in parallel lines make a translation, the same bookkeeping as the images of {{go:C3.4:images|walks between two walls}}.
 
 So the number of returning sequences of $8$ reflections is
-$$\begin{aligned}&\sum_{j\text{ even}}\binom8j\binom j{j/2}\binom{8-j}{(8-j)/2}\\&\quad=70+1120+2520+1120+70\\&\quad=4900=\binom84^2,\end{aligned}$$
-which is the identity $\sum_i\binom{2n}{2i}\binom{2i}i\binom{2n-2i}{n-i}=\binom{2n}n^2$ at $n=4$: a sequence of $2n$ steps in four directions corresponds to a pair of $\pm1$ sequences by rotating the plane through $45^\circ$ (Section C3.3.3 proves identities of this kind by such correspondences). The probability is $\frac{4900}{4^8}=\frac{1225}{16384}$.
+$$\begin{aligned}&\sum_{j\text{ even}}\binom8j\binom j{j/2}\binom{8-j}{(8-j)/2}\\&\quad=70+1{,}120+2{,}520+1{,}120+70\\&\quad=4{,}900=\binom84^2,\end{aligned}$$
+which is the identity $\sum_i\binom{2n}{2i}\binom{2i}i\binom{2n-2i}{n-i}=\binom{2n}n^2$ at $n=4$: a sequence of $2n$ steps in four directions corresponds to a pair of $\pm1$ sequences by rotating the plane through $45^\circ$ (Section C3.3.3 proves identities of this kind by such correspondences). The probability is $\frac{4{,}900}{4^8}=\frac{1{,}225}{16{,}384}$.
 
 {{fig:review-hmmt19}}`
     },
@@ -323,7 +323,7 @@ and the inner-to-inner entry of $M(z)^{15}$ is a sum of powers of $z$, one for e
 $$n=\frac15\sum_{j=0}^4\left[M(\omega^j)^{15}\right]_{11}.$$
 Now $\det M(z)=0$ and $\operatorname{tr}M(z)=z+z^{-1}$, so $M^2=(z+z^{-1})M$ and $M^{15}=(z+z^{-1})^{14}M$, whose inner entry is $(z+z^{-1})^{14}z$. With $t_j=\omega^j+\omega^{-j}=2\cos\frac{2\pi j}5$, the terms for $j$ and $5-j$ add to $t_j^{14}\cdot t_j$, so
 $$\begin{gathered}n=\frac15\left(2^{14}+t_1^{15}+t_2^{15}\right),\\t_1=\frac{\sqrt5-1}2,\quad t_2=-\frac{1+\sqrt5}2.\end{gathered}$$
-These are $-\psi$ and $-\varphi$, where $\varphi,\psi$ are the roots of $x^2=x+1$, so $t_1^{15}+t_2^{15}=-(\varphi^{15}+\psi^{15})=-L_{15}=-1364$, a Lucas number ($2,1,3,4,7,\dots$). So $n=\frac{16384-1364}5=3004$, and the remainder is $4$.
+These are $-\psi$ and $-\varphi$, where $\varphi,\psi$ are the roots of $x^2=x+1$, so $t_1^{15}+t_2^{15}=-(\varphi^{15}+\psi^{15})=-L_{15}=-1364$, a Lucas number ($2,1,3,4,7,\dots$). So $n=\frac{16{,}384-1364}5=3004$, and the remainder is $4$.
 
 Counting directly also works: a path is a choice of an even number of spoke moves and a distribution of the circle moves into the stretches between them (Section C3.4.1), restricted by the net turn modulo $5$. It takes longer.`
     },
@@ -352,11 +352,11 @@ On $m$ given pairs, the cycles of length $2m$ whose opposite elements are pairs 
 | $1,1,1,1,1,1$ | $1$ | $1$ | $1$ |
 | $3,1,1,1$ | $20$ | $8$ | $160$ |
 | $3,3$ | $10$ | $64$ | $640$ |
-| $5,1$ | $6$ | $384$ | $2304$ |
+| $5,1$ | $6$ | $384$ | $2{,}304$ |
 | $2,2,2$ | $15$ | $8$ | $120$ |
-| $6$ | $1$ | $3840$ | $3840$ |
+| $6$ | $1$ | $3{,}840$ | $3{,}840$ |
 
-The total is $7065$.`
+The total is $7{,}065$.`
     },
 
     "rv-hmmt20": {

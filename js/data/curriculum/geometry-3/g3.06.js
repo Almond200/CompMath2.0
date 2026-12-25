@@ -772,7 +772,7 @@ The count of lines and the count of parameters differ, and a question has to say
 $$PF_1^2=250-2d,\qquad PF_2^2=250+2d,$$
 and $d$ runs over $[-100,100]$, since $|d|\le|OP|\cdot|OF_1|=100$. With $S=PF_1+PF_2$,
 $$S^2=500+2\sqrt{250^2-4d^2}.$$
-As $d$ runs from $0$ to $\pm100$, $S^2$ falls from $1000$ to $800$. So $S$ runs over $[20\sqrt2,10\sqrt{10}]$, about $[28.3,31.6]$, and the integer values are $29$, $30$, $31$.
+As $d$ runs from $0$ to $\pm100$, $S^2$ falls from $1{,}000$ to $800$. So $S$ runs over $[20\sqrt2,10\sqrt{10}]$, about $[28.3,31.6]$, and the integer values are $29$, $30$, $31$.
 
 For each such $n$, the equation $S=n$ gives $4d^2=250^2-\bigl(\tfrac{n^2-500}2\bigr)^2$, which has two solutions $d=\pm d_n$ with $0<d_n<100$. Each line $5x+5y=d$ with $|d|<100$ meets the circle in two points. So each $n$ gives $4$ points, and the answer is $3\cdot4=12$. In the language of this chapter, the ellipse with foci $F_1$, $F_2$ and focal sum $n$ meets the circle in four points ({{ref:fig:pumac08}}).
 
@@ -897,9 +897,9 @@ Conversely, every point of that ellipse is a center. Set $r=XI-1$. On the ellips
       kind: "practice",
       slug: "1992-aime-13",
       answer: "820",
-      solution: String.raw`Put $A=(0,0)$, $B=(9,0)$ and $C=(x,y)$. The condition $41\,BC=40\,AC$ becomes $1681\bigl((x-9)^2+y^2\bigr)=1600(x^2+y^2)$, or
-$$81x^2+81y^2-30258x+136161=0.$$
-This is a circle with center $(\tfrac{1681}9,0)$ on line $AB$ and radius $\tfrac{1640}9$ ({{ref:fig:aime92}}). The height of $C$ above $AB$ is at most the radius, and the top point $C_0$ of the circle is a genuine triangle vertex, since it is off line $AB$. So the largest area is $\tfrac12\cdot9\cdot\tfrac{1640}9=820$.
+      solution: String.raw`Put $A=(0,0)$, $B=(9,0)$ and $C=(x,y)$. The condition $41\,BC=40\,AC$ becomes $1{,}681\bigl((x-9)^2+y^2\bigr)=1{,}600(x^2+y^2)$, or
+$$81x^2+81y^2-30{,}258x+136{,}161=0.$$
+This is a circle with center $(\tfrac{1{,}681}9,0)$ on line $AB$ and radius $\tfrac{1{,}640}9$ ({{ref:fig:aime92}}). The height of $C$ above $AB$ is at most the radius, and the top point $C_0$ of the circle is a genuine triangle vertex, since it is off line $AB$. So the largest area is $\tfrac12\cdot9\cdot\tfrac{1{,}640}9=820$.
 
 {{fig:aime92}}`
     },

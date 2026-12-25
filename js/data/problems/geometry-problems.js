@@ -95,7 +95,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "circumradius-area": [
   {
     q: String.raw`Find the circumradius of the triangle with sides $9$, $10$, $17$.`,
-    s: String.raw`With $A = 36$ from Heron: $R = \frac{abc}{4A} = \frac{9 \cdot 10 \cdot 17}{4 \cdot 36} = \frac{1530}{144} = \frac{85}{8}$. One Heron computation feeds both radii ($r = 2$ from $A = rs$, and this $R$).`
+    s: String.raw`With $A = 36$ from Heron: $R = \frac{abc}{4A} = \frac{9 \cdot 10 \cdot 17}{4 \cdot 36} = \frac{1{,}530}{144} = \frac{85}{8}$. One Heron computation feeds both radii ($r = 2$ from $A = rs$, and this $R$).`
   }
 ],
 
@@ -137,7 +137,7 @@ Object.assign(window.MATH_PROBLEMS, {
 "stewarts-theorem": [
   {
     q: String.raw`In the $13$-$14$-$15$ triangle ($AB = 13$, $AC = 15$, $BC = 14$), point $D$ lies on $BC$ with $BD = 5$. Find $AD$.`,
-    s: String.raw`Here $a = 14$, $m = BD = 5$ (adjacent to $c = 13$), $n = DC = 9$ (adjacent to $b = 15$). Stewart: $14(d^2 + 5 \cdot 9) = 15^2 \cdot 5 + 13^2 \cdot 9 = 1125 + 1521 = 2646$. So $d^2 + 45 = 189$, giving $d^2 = 144$ and $AD = 12$. (In fact $D$ is the foot of the altitude: $13^2 - 5^2 = 144$ confirms it.)`
+    s: String.raw`Here $a = 14$, $m = BD = 5$ (adjacent to $c = 13$), $n = DC = 9$ (adjacent to $b = 15$). Stewart: $14(d^2 + 5 \cdot 9) = 15^2 \cdot 5 + 13^2 \cdot 9 = 1{,}125 + 1{,}521 = 2{,}646$. So $d^2 + 45 = 189$, giving $d^2 = 144$ and $AD = 12$. (In fact $D$ is the foot of the altitude: $13^2 - 5^2 = 144$ confirms it.)`
   }
 ],
 

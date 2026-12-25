@@ -964,7 +964,7 @@ so $p+q=3\sqrt3\,m=900$ and $d=450$.
 
 __The broken tripod.__ Keep the tripod rigid and move the ground instead: the broken leg now ends at $S=T+\frac45(F_1-T)=\left(\frac{12}5,0,\frac45\right)$, and the new ground is the plane through $S$, $F_2$, $F_3$. That plane contains the line $x=-\frac32$, $z=0$ (through $F_2$ and $F_3$), so it is $z=k\left(x+\frac32\right)$, and $S$ gives $k=\frac{4/5}{39/10}=\frac8{39}$: the plane $8x-39z+12=0$.
 
-__The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+1521}}=\frac{144}{\sqrt{1585}}$. Then $\lfloor144+\sqrt{1585}\rfloor=144+39=183$, since $39^2=1521<1585<1600$.
+__The height.__ $h$ is the distance from $T$ to it: $\frac{|0-156+12|}{\sqrt{64+1{,}521}}=\frac{144}{\sqrt{1{,}585}}$. Then $\lfloor144+\sqrt{1{,}585}\rfloor=144+39=183$, since $39^2=1{,}521<1{,}585<1{,}600$.
 
 {{fig:ch-aime06}}`
     }

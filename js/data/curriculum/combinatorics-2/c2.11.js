@@ -741,7 +741,7 @@ safe moves, however the players choose.
 
 __Who wins.__ The player who must move at a tree loses. So Alice wins exactly when the number of safe moves is odd, and she makes the last one. Now $\frac{(n-1)(n-2)}2$ is odd exactly when $(n-1)(n-2)\equiv2\pmod4$, which happens for $n\equiv0$ or $3\pmod4$ (check $n=0,1,2,3$ modulo $4$: the products are $2$, $0$, $0$, $2$).
 
-__Sum.__ For $2\le n\le100$: $4+8+\dots+100=1300$ and $3+7+\dots+99=1275$, so the answer is $2575$.`
+__Sum.__ For $2\le n\le100$: $4+8+\dots+100=1{,}300$ and $3+7+\dots+99=1{,}275$, so the answer is $2{,}575$.`
     },
     "p-leaves": {
       kind: "practice",
@@ -853,7 +853,7 @@ __Integer counts.__ Counting (vertex, triangle) pairs, $VT=3t$, and likewise $VP
       solution: String.raw`__Count the polyhedron.__ Each vertex lies on exactly one square, and the squares have $12\cdot4=48$ vertices, so $V=48$. The faces have $12\cdot4+8\cdot6+6\cdot8=144$ edges in all, each counted twice, so $E=72$. (Check: $48-72+26=2$.)
 
 __Segments on the surface.__ Two vertices on a common face are joined by an edge or a face diagonal. The diagonals number $2$ in a square, $9$ in a hexagon and $20$ in an octagon. So
-$$\begin{aligned}\binom{48}2-72-12\cdot2-8\cdot9-6\cdot20&=1128-288\\&=840.\end{aligned}$$
+$$\begin{aligned}\binom{48}2-72-12\cdot2-8\cdot9-6\cdot20&=1{,}128-288\\&=840.\end{aligned}$$
 The other segments lie in the interior, since the polyhedron is convex.`
     },
     "p-hmmtnov17": {
@@ -1077,7 +1077,7 @@ which is $\frac{29}{31}\cdot\frac{12+264}{435}=\frac{92}{155}$. Then $m+n=247$.`
       kind: "practice", slug: "2012-aime-ii-14",
       answer: "16", prompt: "Enter the remainder.",
       solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in Section C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
-$$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20160+5040+4536+280=30016,\end{aligned}$$
+$$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20{,}160+5040+4536+280=30{,}016,\end{aligned}$$
 and the remainder is $16$.`
     },
     "r-hmmtnov19": {
@@ -1132,7 +1132,7 @@ __No cyclic triangle.__ Then by {{ref:thm-transitive}} the tournament is a ranki
 
 __A cyclic triangle__ $a\to b\to c\to a$, and no $4$-cycle. Let $x$ be another player. If $a$ beat $x$, then $b$ beat $x$, since otherwise $a\to x\to b\to c\to a$; in the same way $c$ beat $x$. So a player who lost to one of $a,b,c$ lost to all three, and a player who beat one beat all three. If $x$ beat all three and $y$ lost to all three, then $x$ beat $y$, since otherwise $x\to a\to b\to y\to x$. Then the tournament is a ranking of three blocks, the triangle and the two other players, each block beating the later ones, and such a tournament has no $4$-cycle, since a cycle cannot leave a block and come back. Choose the triangle's players ($\binom53=10$), its direction ($2$) and the order of the three blocks ($3!=6$): $120$.
 
-So $240$ of the $2^{10}=1024$ tournaments have no $4$-cycle, and the probability of one is $1-\frac{240}{1024}=\frac{49}{64}$.`
+So $240$ of the $2^{10}=1{,}024$ tournaments have no $4$-cycle, and the probability of one is $1-\frac{240}{1{,}024}=\frac{49}{64}$.`
     },
     "r-ahsme78": {
       kind: "practice", slug: "1978-ahsme-30",
@@ -1176,7 +1176,7 @@ __Equality.__ The count is exact, so any coloring in which fourteen cities have 
 $$x_{uw}\equiv1+x_{vu}+x_{vw}\pmod2,$$
 so $uw$ is marked exactly when $u$ and $w$ have the same label; and $vu$ is marked exactly when $u$ has label $1$, the label of $v$. So the marked edges are exactly the edges inside the two label classes. Conversely, marking all edges inside two classes works: a triangle has all three vertices in one class (three marked edges) or two in one and one in the other (one marked edge).
 
-__The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\binom{2020-a}2$ marked edges, least for $a=1010$: $2\binom{1010}2=1010\cdot1009=1019090$.`
+__The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\binom{2020-a}2$ marked edges, least for $a=1010$: $2\binom{1010}2=1010\cdot1009=1{,}019{,}090$.`
     },
     "ch-bmt21": {
       kind: "practice", slug: "2021-bmt-discrete-math-10",
@@ -1188,9 +1188,9 @@ So a triangle-free graph with $22$ edges is bipartite.
 
 __Its sides.__ A bipartite graph with sides of $a$ and $10-a$ vertices has at most $a(10-a)$ edges, so $22$ edges need sides $5,5$ or $4,6$. The graph is connected: if it split into pieces of $c$ and $10-c$ vertices, each piece would be bipartite, with at most $\bigl\lfloor\frac{c^2}4\bigr\rfloor+\bigl\lfloor\frac{(10-c)^2}4\bigr\rfloor\le20$ edges in all. So its sides are determined, as the proof of {{ref:thm-bip}} shows, and each graph is counted once.
 
-__Count.__ Sides $5,5$: $\frac12\binom{10}5=126$ splits, and $22$ of the $25$ edges, $\binom{25}3=2300$ ways. Sides $4,6$: $\binom{10}4=210$ splits and $\binom{24}2=276$ ways. So
-$$\begin{aligned}N&=126\cdot2300+210\cdot276\\&=289800+57960=347760,\end{aligned}$$
-and $\dfrac N{9!}=\dfrac{347760}{362880}=\dfrac{23}{24}$.`
+__Count.__ Sides $5,5$: $\frac12\binom{10}5=126$ splits, and $22$ of the $25$ edges, $\binom{25}3=2{,}300$ ways. Sides $4,6$: $\binom{10}4=210$ splits and $\binom{24}2=276$ ways. So
+$$\begin{aligned}N&=126\cdot2{,}300+210\cdot276\\&=289{,}800+57{,}960=347{,}760,\end{aligned}$$
+and $\dfrac N{9!}=\dfrac{347{,}760}{362{,}880}=\dfrac{23}{24}$.`
     },
     "ch-hmmt25": {
       kind: "practice", slug: "2025-hmmt-february-combinatorics-5",
@@ -1215,7 +1215,7 @@ __Dominant sets.__ If some town $v$ cannot be reached from a town $u$, the set $
 __Recursion.__ So a tournament on $n$ towns that is not strongly connected is described by its smallest dominant set $S$ of size $k<n$, a strongly connected tournament on $S$, and any tournament on the other $n-k$ towns. With $s_n$ strongly connected tournaments on $n$ labeled towns,
 $$s_n=2^{\binom n2}-\sum_{k=1}^{n-1}\binom nks_k2^{\binom{n-k}2}.$$
 From $s_1=1$: $s_2=2-2=0$, $s_3=8-6=2$, $s_4=64-(32+8)=24$, and
-$$s_5=1024-(5\cdot64+10\cdot2\cdot2+5\cdot24)=544.$$`
+$$s_5=1{,}024-(5\cdot64+10\cdot2\cdot2+5\cdot24)=544.$$`
     },
     "ch-hmmt14": {
       kind: "practice", slug: "2014-hmmt-february-combinatorics-7",
@@ -1225,7 +1225,7 @@ $$s_5=1024-(5\cdot64+10\cdot2\cdot2+5\cdot24)=544.$$`
 
 __Regular tournaments.__ On $1$ player there is $1$, and on $3$ players $2$ (the two directions of a cyclic triangle). On $5$ players: player $1$ beats two of the others, $\binom42=6$ ways, say $2$ and $3$. Among $2,3,4,5$, players $2$ and $3$ need $2$ more wins each and $4$ and $5$ need $1$ each. If $2$ beat $3$, then $3$ beat $4$ and $5$, and $2$ beat exactly one of $4,5$, which then lost to the other: $2$ ways; the same if $3$ beat $2$. So there are $6\cdot4=24$.
 
-__Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gives $6!=720$; one $3$ and three $1$s gives $4$ places for the $3$, $\frac{6!}{3!}=120$ ways to fill the groups, and $2$ for the triangle, $960$; two $3$s gives $\binom63\cdot2\cdot2=80$; a $5$ and a $1$ gives $2$ orders, $6$ ways to fill and $24$, $288$. The total is $720+960+80+288=2048$.`
+__Count.__ The group sizes, in order, are odd and add up to $6$: all six $1$s gives $6!=720$; one $3$ and three $1$s gives $4$ places for the $3$, $\frac{6!}{3!}=120$ ways to fill the groups, and $2$ for the triangle, $960$; two $3$s gives $\binom63\cdot2\cdot2=80$; a $5$ and a $1$ gives $2$ orders, $6$ ways to fill and $24$, $288$. The total is $720+960+80+288=2{,}048$.`
     }
   },
   review: {

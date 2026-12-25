@@ -619,7 +619,7 @@ Across a boundary, $n$ ends in $0$ or in $01$, so $n+1$ differs from $n$ only in
     "r-aime97": {
       kind: "practice", slug: "1997-aime-2",
       answer: "125", prompt: "Enter the integer answer.",
-      solution: String.raw`A rectangle is chosen by two of the $9$ vertical lines and two of the $9$ horizontal ones ({{ref:fig:checker-rect}}): $r=\binom92^2=1296$. A $k\times k$ square fits in $(9-k)^2$ positions: $s=1^2+2^2+\cdots+8^2=204$. So $\frac sr=\frac{204}{1296}=\frac{17}{108}$, and $m+n=125$.
+      solution: String.raw`A rectangle is chosen by two of the $9$ vertical lines and two of the $9$ horizontal ones ({{ref:fig:checker-rect}}): $r=\binom92^2=1{,}296$. A $k\times k$ square fits in $(9-k)^2$ positions: $s=1^2+2^2+\cdots+8^2=204$. So $\frac sr=\frac{204}{1{,}296}=\frac{17}{108}$, and $m+n=125$.
 
 {{fig:checker-rect}}`
     },

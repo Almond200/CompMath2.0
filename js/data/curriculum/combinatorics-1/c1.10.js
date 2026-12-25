@@ -987,7 +987,7 @@ The distances of $x$ and $y$ from $z$ differ by $1$. They are $4,3$ or $6,5$. In
     },
     "r-01l": {
       kind: "practice", slug: "2001-lehigh-math-contest-14", answer: "4096", prompt: "Enter a number.",
-      solution: String.raw`The three rows contain all nine numbers ({{ref:fig:r-01l}}). Their product is $2^{0+1+\dots+8}=2^{36}$. So each row has the product $2^{12}=4096$. The exponents form a magic square, so this is possible.
+      solution: String.raw`The three rows contain all nine numbers ({{ref:fig:r-01l}}). Their product is $2^{0+1+\dots+8}=2^{36}$. So each row has the product $2^{12}=4{,}096$. The exponents form a magic square, so this is possible.
 
 {{fig:r-01l}}`
     },
@@ -1107,7 +1107,7 @@ $C$ is also connected with $D$ and $E$, and $F$ with $E$ and $G$. The grades $3$
     "ch-04": {
       kind: "practice", slug: "2004-amc-12b-22", answer: "C", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Which entry plays the role that the center plays in an ordinary magic square?`],
-      solution: String.raw`We multiply the four lines through the center ({{ref:fig:ch-04}}). As with sums, we get $P^4=P^3\cdot e^3$, so $P=e^3$. The diagonal gives $50\cdot e\cdot2=P=e^3$. So $e=10$ and $P=1000$.
+      solution: String.raw`We multiply the four lines through the center ({{ref:fig:ch-04}}). As with sums, we get $P^4=P^3\cdot e^3$, so $P=e^3$. The diagonal gives $50\cdot e\cdot2=P=e^3$. So $e=10$ and $P=1{,}000$.
 
 The other diagonal gives $cg=100$. From the first row, $bc=20$, and from the first column, $dg=20$. So $c$ and $g$ both divide $20$ and have the product $100$: $g=5$, $10$ or $20$. Then $f=\frac{500}c$ and $h=\frac{500}g$ are integers as well. The sum is $35$, choice (C).
 
@@ -1140,7 +1140,7 @@ We branch with $51545$. The other match is the first, third or last $5$.
 - __Third digit $5$.__ $21531$ has its match. $59135$ needs one: the second digit is $9$. $58342$ needs one more: the last digit is $2$. $37348$ needs one more: the first digit is $3$. So $39542$.
 - __Last digit $5$.__ $59135$ has its match. $21531$ needs one: the first digit is $2$. $58342$ needs a second digit $8$ or a third digit $3$, and $37348$ needs a second digit $7$ or a third digit $3$. So the third digit is $3$, and the second one is not $1$, $7$, $8$ or $9$: $2{*}345$ with $0,2,3,4,5,6$.
 
-The sums are $6\cdot57\,041+2900=345\,146$, then $39\,542$, then $6\cdot20\,345+20\,000=142\,070$. Together $526\,758$, choice (E).`
+The sums are $6\cdot57{,}041+2900=345{,}146$, then $39{,}542$, then $6\cdot20{,}345+20{,}000=142{,}070$. Together $526{,}758$, choice (E).`
     },
     "ch-22f": {
       kind: "practice", slug: "2022-fermat-contest-25", answer: "73", prompt: "Enter a number.",

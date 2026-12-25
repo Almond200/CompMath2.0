@@ -51,7 +51,7 @@ __Proof.__ $m$ divides $a-b$ and $c-d$. So it divides their sum $(a+c)-(b+d)$ an
 $$ac-bd=c(a-b)+b(c-d).$$
 Both terms are multiples of $m$. If we use the rule for products again and again with $c=a$ and $d=b$, we get the powers. A polynomial with integer coefficients consists of powers, products with integers, and sums. $\square$
 
-Let us try it. What is the remainder of $1234\cdot5678$ on division by $11$? We have $1234=112\cdot11+2$ and $5678=516\cdot11+2$, so the product is congruent to $2\cdot2=4$. Or $99^{101}$ on division by $100$: here $99\equiv-1$, and so $99^{101}\equiv(-1)^{101}=-1\equiv99$.
+Let us try it. What is the remainder of $1{,}234\cdot5{,}678$ on division by $11$? We have $1{,}234=112\cdot11+2$ and $5{,}678=516\cdot11+2$, so the product is congruent to $2\cdot2=4$. Or $99^{101}$ on division by $100$: here $99\equiv-1$, and so $99^{101}\equiv(-1)^{101}=-1\equiv99$.
 
 {{item:c-cong}}
 
@@ -508,7 +508,7 @@ From a date to the same date in the next year the weekday moves ahead by $1$. It
 
 __Proof.__ Without a February $29$ there are $365\equiv1\pmod7$ days between the dates. With one there are $366\equiv2$. $\square$
 
-A year is a leap year if its number is a multiple of $4$. But there is an exception: a multiple of $100$ is a leap year only if it is a multiple of $400$. So $2000$ was a leap year, and $1900$ was not.
+A year is a leap year if its number is a multiple of $4$. But there is an exception: a multiple of $100$ is a leap year only if it is a multiple of $400$. So $2000$ was a leap year, and $1{,}900$ was not.
 
 For the theorem it does not matter if one of the two years is a leap year. It matters if the extra day lies __between__ the dates.
 
@@ -667,7 +667,7 @@ So the first year is a leap year. In such a problem we write the number of days 
     },
     "f-18a": {
       kind: "practice", slug: "2018-amc-10a-3", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`One day has $24\cdot60\cdot60$ seconds. We divide: $\frac{10!}{60\cdot60\cdot24}=\frac{3628800}{86400}=42$. So exactly $42$ days pass after January $1$, and we reach the $43$rd day of the year. January has $31$ days, so it is February $12$, choice (E). If we count January $1$ as a passed day, we get February $11$, which is also among the choices.`
+      solution: String.raw`One day has $24\cdot60\cdot60$ seconds. We divide: $\frac{10!}{60\cdot60\cdot24}=\frac{3{,}628{,}800}{86{,}400}=42$. So exactly $42$ days pass after January $1$, and we reach the $43$rd day of the year. January has $31$ days, so it is February $12$, choice (E). If we count January $1$ as a passed day, we get February $11$, which is also among the choices.`
     },
     "f-16b": {
       kind: "practice", slug: "2016-amc-10b-4", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1589,9 +1589,9 @@ We need $n\equiv4\pmod5$ and $n\equiv10\pmod{12}$. The second list is $10,22,34$
       hints: [String.raw`Let $de=n\cdot2^{17}+1$ with $d\equiv-1\pmod{2^{12}}$. What is $e$ modulo $2^{12}$?`, String.raw`What is $de$ if $d$ and $e$ are both one less than a multiple of $2^{12}$?`],
       solution: String.raw`Let $de=n\cdot2^{17}+1$. Modulo $2^{12}$ we have $de\equiv1$ and $d\equiv-1$. So $e\equiv-1$, too. We write $d=2^{12}a-1$ and $e=2^{12}b-1$ with positive integers $a,b$. Then
 $$de=2^{24}ab-2^{12}(a+b)+1.$$
-So $n\cdot2^{17}=2^{24}ab-2^{12}(a+b)$, and after dividing by $2^{12}$ we get $32n=4096ab-(a+b)$. So $a+b$ is a multiple of $32$, and
+So $n\cdot2^{17}=2^{24}ab-2^{12}(a+b)$, and after dividing by $2^{12}$ we get $32n=4{,}096ab-(a+b)$. So $a+b$ is a multiple of $32$, and
 $$n=128ab-\frac{a+b}{32}.$$
-Let $a+b=32t$. Then $ab\ge1\cdot(32t-1)$, because the product is smallest when one number is $1$. So $n\ge128(32t-1)-t=4095t-128$. This is smallest for $t=1$, with $a=1$ and $b=31$. The answer is $3967$.`
+Let $a+b=32t$. Then $ab\ge1\cdot(32t-1)$, because the product is smallest when one number is $1$. So $n\ge128(32t-1)-t=4{,}095t-128$. This is smallest for $t=1$, with $a=1$ and $b=31$. The answer is $3{,}967$.`
     },
     "h-19y": {
       kind: "practice", slug: "2019-girls-in-math-at-yale-individual-12", answer: "323", prompt: "Enter a number.",
@@ -1604,8 +1604,8 @@ Class $1$: the start $4$. Class $0$: only $x^2+2$ can lead into it, from a numbe
       kind: "practice", slug: "1983-aime-6", answer: "35", prompt: "Enter a number.",
       hints: [String.raw`$6=7-1$ and $8=7+1$. What are the powers of $8$ modulo $49$?`, String.raw`Which terms of $(7+1)^k$ are left modulo $49$, and which of $(7-1)^k$?`],
       solution: String.raw`We claim $8^k\equiv1+7k\pmod{49}$. This holds for $k=0$. If it holds for $k$, then $8^{k+1}\equiv(1+7k)(1+7)=1+7(k+1)+49k\equiv1+7(k+1)$. So it holds step by step for every $k$. In the same way $(-6)^k=(1-7)^k\equiv1-7k$. For odd $k$ this gives $6^k\equiv-1+7k$. So for $k=83$
-$$\begin{aligned}6^{83}+8^{83}&\equiv(-1+7\cdot83)+(1+7\cdot83)\\&=14\cdot83=1162.\end{aligned}$$
-Since $1162=23\cdot49+35$, the remainder is $35$.`
+$$\begin{aligned}6^{83}+8^{83}&\equiv(-1+7\cdot83)+(1+7\cdot83)\\&=14\cdot83=1{,}162.\end{aligned}$$
+Since $1{,}162=23\cdot49+35$, the remainder is $35$.`
     },
     "h-21t": {
       kind: "practice", slug: "2021-fall-amc-10b-22", answer: "B", prompt: "Enter the letter of your choice.",

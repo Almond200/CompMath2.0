@@ -260,14 +260,14 @@ Then $e_0=24-8-6-0-1=9$, the derangements of four objects. The triangular system
       kind: "example",
       title: "Exactly two of three divisors",
       answer: "233",
-      problem: String.raw`How many integers from $1$ to $1000$ are divisible by exactly two of $2$, $3$ and $5$? How many by exactly one, and how many by none?`,
+      problem: String.raw`How many integers from $1$ to $1{,}000$ are divisible by exactly two of $2$, $3$ and $5$? How many by exactly one, and how many by none?`,
       solution: String.raw`__Marked counts.__ With $A_p$ the multiples of $p$:
-$$\begin{aligned}S_1&=500+333+200=1033,\\S_2&=166+100+66=332,\\S_3&=33,\end{aligned}$$
-using $\left\lfloor\frac{1000}6\right\rfloor$, $\left\lfloor\frac{1000}{10}\right\rfloor$, $\left\lfloor\frac{1000}{15}\right\rfloor$ and $\left\lfloor\frac{1000}{30}\right\rfloor$.
+$$\begin{aligned}S_1&=500+333+200=1{,}033,\\S_2&=166+100+66=332,\\S_3&=33,\end{aligned}$$
+using $\left\lfloor\frac{1{,}000}6\right\rfloor$, $\left\lfloor\frac{1{,}000}{10}\right\rfloor$, $\left\lfloor\frac{1{,}000}{15}\right\rfloor$ and $\left\lfloor\frac{1{,}000}{30}\right\rfloor$.
 
-__Inversion.__ By part 2 of {{ref:marked}}, $e_2=S_2-3S_3=332-99=\boxed{233}$, $e_1=S_1-2S_2+3S_3=1033-664+99=468$, and $e_0=1000-1033+332-33=266$.
+__Inversion.__ By part 2 of {{ref:marked}}, $e_2=S_2-3S_3=332-99=\boxed{233}$, $e_1=S_1-2S_2+3S_3=1{,}033-664+99=468$, and $e_0=1{,}000-1{,}033+332-33=266$.
 
-__Checks.__ The total is $266+468+233+33=1000$, and the first moment is $468+2\cdot233+3\cdot33=1033=S_1$. {{ref:fig:venn235}} shows the eight regions.
+__Checks.__ The total is $266+468+233+33=1{,}000$, and the first moment is $468+2\cdot233+3\cdot33=1{,}033=S_1$. {{ref:fig:venn235}} shows the eight regions.
 
 A count region by region would need seven separate counts; the inversion needs only the intersections.`
     },
@@ -297,15 +297,15 @@ and by part 2 of {{ref:marked}} the count is $S_2-3S_3=336-168=\boxed{168}$. Sin
       kind: "practice",
       slug: "2007-aime-ii-10",
       answer: "710",
-      solution: String.raw`Count the ordered pairs $(A,B)$. Pairs with $B\subseteq A$: each element is in $B$ (and so in $A$), in $A$ only, or in neither, $3^6=729$. Pairs with $B\subseteq S-A$: also $729$. Both happen only when $B=\varnothing$: $2^6=64$ pairs. So $729+729-64=1394$ of the $4^6=4096$ pairs qualify, and the probability is $\frac{1394}{4096}=\frac{697}{2^{11}}$. With $697=17\cdot41$, $m+n+r=697+2+11=\boxed{710}$.`
+      solution: String.raw`Count the ordered pairs $(A,B)$. Pairs with $B\subseteq A$: each element is in $B$ (and so in $A$), in $A$ only, or in neither, $3^6=729$. Pairs with $B\subseteq S-A$: also $729$. Both happen only when $B=\varnothing$: $2^6=64$ pairs. So $729+729-64=1{,}394$ of the $4^6=4{,}096$ pairs qualify, and the probability is $\frac{1{,}394}{4{,}096}=\frac{697}{2^{11}}$. With $697=17\cdot41$, $m+n+r=697+2+11=\boxed{710}$.`
     },
     "p-aime02": {
       kind: "practice",
       slug: "2002-aime-ii-9",
       answer: "501",
-      solution: String.raw`__Ordered pairs.__ A pair $(A,B)$ of disjoint subsets puts each element in $A$, in $B$ or in neither: $3^{10}$ pairs. Remove those with $A$ empty ($2^{10}$) or $B$ empty ($2^{10}$), and add back the one with both empty: $3^{10}-2^{11}+1=57002$.
+      solution: String.raw`__Ordered pairs.__ A pair $(A,B)$ of disjoint subsets puts each element in $A$, in $B$ or in neither: $3^{10}$ pairs. Remove those with $A$ empty ($2^{10}$) or $B$ empty ($2^{10}$), and add back the one with both empty: $3^{10}-2^{11}+1=57{,}002$.
 
-__Unordered.__ Two disjoint nonempty sets are never equal, so every set $\{A,B\}$ comes from exactly two ordered pairs: $n=28501$, and the remainder is $\boxed{501}$.`
+__Unordered.__ Two disjoint nonempty sets are never equal, so every set $\{A,B\}$ comes from exactly two ordered pairs: $n=28{,}501$, and the remainder is $\boxed{501}$.`
     },
     "e-boxes": {
       kind: "example",
@@ -313,12 +313,12 @@ __Unordered.__ Two disjoint nonempty sets are never equal, so every set $\{A,B\}
       answer: "240",
       problem: String.raw`Five distinguishable balls are put into four distinguishable boxes in all $4^5$ ways. In how many distributions are exactly two of the boxes singletons (boxes with exactly one ball)?`,
       solution: String.raw`__Marked counts.__ By part 2 of {{ref:singletons}} with $n=5$, $k=4$:
-$$\begin{aligned}T_0&=1024,&T_1&=4\cdot5\cdot3^4=1620,\\T_2&=6\cdot20\cdot2^3=960,&T_3&=4\cdot60\cdot1=240,\end{aligned}$$
+$$\begin{aligned}T_0&=1{,}024,&T_1&=4\cdot5\cdot3^4=1{,}620,\\T_2&=6\cdot20\cdot2^3=960,&T_3&=4\cdot60\cdot1=240,\end{aligned}$$
 and $T_4=1\cdot120\cdot0^1=0$, since four singletons leave the fifth ball no box.
 
-__Exactly two.__ By part 3, $e_2=T_2-3T_3+6T_4=960-720=\boxed{240}$. The same formula gives $e_3=240$, $e_1=1620-1920+720=420$ and $e_0=1024-1620+960-240=124$.
+__Exactly two.__ By part 3, $e_2=T_2-3T_3+6T_4=960-720=\boxed{240}$. The same formula gives $e_3=240$, $e_1=1{,}620-1{,}920+720=420$ and $e_0=1{,}024-1{,}620+960-240=124$.
 
-__Checks.__ $124+420+240+240=1024$, and $420+2\cdot240+3\cdot240=1620=T_1$. Exactly four singletons is impossible, as part 4 says, and the formula gives $e_4=T_4=0$.`
+__Checks.__ $124+420+240+240=1{,}024$, and $420+2\cdot240+3\cdot240=1{,}620=T_1$. Exactly four singletons is impossible, as part 4 says, and the formula gives $e_4=T_4=0$.`
     },
     "c-onto": {
       kind: "checkpoint",
@@ -348,13 +348,13 @@ __Counting.__ By part 1 of {{ref:singletons}}, five numbers onto one color: $1$ 
       problem: String.raw`Six distinguishable dice are rolled. In how many of the $6^6$ outcomes does exactly one of the numbers $1,\dots,6$ appear exactly once?`,
       hints: [String.raw`The dice are the balls and the numbers are the boxes. What does it cost to mark $j$ numbers that each appear once?`],
       solution: String.raw`__Marked counts.__ By part 2 of {{ref:singletons}} with $n=k=6$, $T_j=\binom6j\cdot\frac{6!}{(6-j)!}\cdot(6-j)^{6-j}$:
-$$T_1=112500,\ T_2=115200,\ T_3=64800,$$
-$$T_4=21600,\ T_5=4320,\ T_6=720.$$
+$$T_1=112{,}500,\ T_2=115{,}200,\ T_3=64{,}800,$$
+$$T_4=21{,}600,\ T_5=4{,}320,\ T_6=720.$$
 
 __Exactly one.__ By part 3,
-$$\begin{aligned}e_1&=T_1-2T_2+3T_3-4T_4+5T_5-6T_6\\&=\boxed{7380}.\end{aligned}$$
+$$\begin{aligned}e_1&=T_1-2T_2+3T_3-4T_4+5T_5-6T_6\\&=\boxed{7{,}380}.\end{aligned}$$
 
-__A check.__ Part 4 says no outcome has exactly five numbers appearing once, and indeed $T_5-6T_6=4320-4320=0$.`
+__A check.__ Part 4 says no outcome has exactly five numbers appearing once, and indeed $T_5-6T_6=4{,}320-4{,}320=0$.`
     },
     "e-stress": {
       kind: "example",
@@ -427,7 +427,7 @@ The total is $256$, and the probability is $\frac{256}{720}=\boxed{\frac{16}{45}
       solution: String.raw`__The board.__ A marking is a permutation of the $8$ rows to the $8$ columns that avoids the four corner cells ({{ref:fig:corners}}). The corners lie in rows $1,8$ and columns $1,8$: they form a full $2\times2$ board, with $r_0=1$, $r_1=4$ and $r_2=2$ (the two diagonals).
 
 __Inversion.__ By part 3 of {{ref:rook}},
-$$\begin{aligned}8!-4\cdot7!+2\cdot6!&=40320-20160+1440\\&=\boxed{21600}.\end{aligned}$$`
+$$\begin{aligned}8!-4\cdot7!+2\cdot6!&=40{,}320-20{,}160+1{,}440\\&=\boxed{21{,}600}.\end{aligned}$$`
     },
     "c-rook": {
       kind: "checkpoint",
@@ -472,7 +472,7 @@ By part 3 the count is $24-42+30-10+2=\boxed4$ ({{ref:fig:p-blocks}}). The rook 
       hints: [String.raw`Which rows and columns are odd, and how many of the eight squares can lie in an odd row and an odd column?`],
       solution: String.raw`__Parities.__ Color so that a square is black when its row and column have different parities ({{ref:fig:checker}}; swapping the colors changes nothing below). The eight chosen squares form a permutation. Let $x$ be the number in odd rows and odd columns. The four odd rows then have $4-x$ squares in even columns, and the four odd columns have $4-x$ squares in even rows, so there are $2(4-x)$ black squares. Four black squares means $x=2$.
 
-__Counting.__ Choose the two odd rows and two odd columns of the white squares there and match them: $\binom42^2\cdot2=72$. The other two odd rows go to two of the four even columns: $\binom42\cdot2=12$. The two unused odd columns take two of the even rows: $\binom42\cdot2=12$. The last two even rows and even columns match in $2$ ways. The count is $72\cdot12\cdot12\cdot2=\boxed{20736}$.`
+__Counting.__ Choose the two odd rows and two odd columns of the white squares there and match them: $\binom42^2\cdot2=72$. The other two odd rows go to two of the four even columns: $\binom42\cdot2=12$. The two unused odd columns take two of the even rows: $\binom42\cdot2=12$. The last two even rows and even columns match in $2$ ways. The count is $72\cdot12\cdot12\cdot2=\boxed{20{,}736}$.`
     },
     "c-pattern": {
       kind: "checkpoint",
@@ -501,13 +501,13 @@ The colorings with no red $2\times2$ square number $512-128+40-8+1=417$, so the 
 __Pattern.__ For a set $J$ of pairs, the chosen pairs form runs of consecutive pairs, and a run of $r$ pairs glues $r+1$ people into a block that reads forwards or backwards. If $J$ has $j$ pairs in $b$ runs, there are $6-j$ units, so $\left|\bigcap_JA_i\right|=(6-j)!\,2^b$. The number of such $J$ is $\binom{j-1}{b-1}\binom{6-j}b$: split $j$ into $b$ run lengths, and place the runs among the $5-j$ unchosen pairs.
 
 __Marked counts.__ By {{ref:pattern}}:
-- $j=1$: $5\cdot120\cdot2=1200$;
+- $j=1$: $5\cdot120\cdot2=1{,}200$;
 - $j=2$: $4\cdot24\cdot2+6\cdot24\cdot4=768$;
 - $j=3$: $3\cdot6\cdot2+6\cdot6\cdot4+1\cdot6\cdot8=228$;
 - $j=4$: $2\cdot2\cdot2+3\cdot2\cdot4=32$;
 - $j=5$: $1\cdot1\cdot2=2$.
 
-So the number of seatings is $720-1200+768-228+32-2=\boxed{90}$.
+So the number of seatings is $720-1{,}200+768-228+32-2=\boxed{90}$.
 
 __Why not the first violation.__ Counting by the first pair that sits together (C3.1.3) leaves a seating in which the later pairs are still restricted, so the remainder is not free; the marked counts have no such problem.`
     },
@@ -516,11 +516,11 @@ __Why not the first violation.__ Counting by the first pair that sits together (
       slug: "2017-cmimc-combinatorics-5",
       answer: "1773",
       hints: [String.raw`Two red triangles among only five red segments: how must they sit?`],
-      solution: String.raw`__Events.__ There are $\binom{15}5=3003$ colorings ({{ref:fig:k6}}). For each of the $\binom63=20$ triangles, let $A_t$ be the colorings in which its three sides are red: $\binom{12}2=66$ each, so $S_1=1320$.
+      solution: String.raw`__Events.__ There are $\binom{15}5=3{,}003$ colorings ({{ref:fig:k6}}). For each of the $\binom63=20$ triangles, let $A_t$ be the colorings in which its three sides are red: $\binom{12}2=66$ each, so $S_1=1{,}320$.
 
 __Two triangles.__ Two red triangles need $5$ red segments only if they share a side (two disjoint ones need $6$). Pairs of triangles sharing a side: $15$ sides and $\binom42=6$ pairs of third vertices, so $90$ pairs, each forcing all five red segments: $S_2=90$. Three triangles need at least $6$ segments: $S_3=0$.
 
-So the number is $3003-1320+90=\boxed{1773}$. The pairs of triangles of the same size split by pattern, sharing a side or not, and only one pattern contributes.`
+So the number is $3{,}003-1{,}320+90=\boxed{1{,}773}$. The pairs of triangles of the same size split by pattern, sharing a side or not, and only one pattern contributes.`
     },
     "r-onto": {
       kind: "practice",
@@ -541,7 +541,7 @@ So the number is $3003-1320+90=\boxed{1773}$. The pairs of triangles of the same
       title: "Three letters in the right envelopes",
       answer: "2464",
       problem: String.raw`Eight letters are put at random into their eight addressed envelopes, one in each. In how many of the $8!$ ways are exactly three letters in their own envelopes?`,
-      solution: String.raw`Choose the three, $\binom83=56$ ways; the other five form a derangement, $D_5=44$ (C2.2.6). The count is $56\cdot44=\boxed{2464}$.`
+      solution: String.raw`Choose the three, $\binom83=56$ ways; the other five form a derangement, $D_5=44$ (C2.2.6). The count is $56\cdot44=\boxed{2{,}464}$.`
     },
     "r-hmmt05": {
       kind: "practice",
@@ -581,9 +581,9 @@ For each $k$, each person chooses which $k$ of their socks go to the next person
       answer: "1140",
       problem: String.raw`How many permutations of $\{1,\dots,7\}$ have no fixed point and no two-cycle?`,
       hints: [String.raw`How many permutations have a given set of fixed points and a given set of disjoint two-cycles?`],
-      solution: String.raw`__By marking.__ By {{ref:cycles2}} with $n=7$ and $a=b=0$, the count is $\sum_{i,j}(-1)^{i+j}\frac{5040}{i!\,j!\,2^j}$ over $i+2j\le7$. For a fixed $j$ the sum over $i$ is $\frac{5040}{j!\,2^j\,(7-2j)!}D_{7-2j}$, a derangement number times a constant: $1854$, $924$, $210$ and $0$ for $j=0,1,2,3$. So the count is $1854-924+210-0=\boxed{1140}$.
+      solution: String.raw`__By marking.__ By {{ref:cycles2}} with $n=7$ and $a=b=0$, the count is $\sum_{i,j}(-1)^{i+j}\frac{5{,}040}{i!\,j!\,2^j}$ over $i+2j\le7$. For a fixed $j$ the sum over $i$ is $\frac{5{,}040}{j!\,2^j\,(7-2j)!}D_{7-2j}$, a derangement number times a constant: $1{,}854$, $924$, $210$ and $0$ for $j=0,1,2,3$. So the count is $1{,}854-924+210-0=\boxed{1{,}140}$.
 
-__By cycle type, as a check.__ The cycles all have length at least $3$, so the type is a single seven-cycle ($6!=720$) or a four-cycle and a three-cycle ($\binom74\cdot3!\cdot2!=420$). The total is $720+420=1140$. Here the cycle types are few and the direct count is shorter; the marking route does not depend on how many types there are.`
+__By cycle type, as a check.__ The cycles all have length at least $3$, so the type is a single seven-cycle ($6!=720$) or a four-cycle and a three-cycle ($\binom74\cdot3!\cdot2!=420$). The total is $720+420=1{,}140$. Here the cycle types are few and the direct count is shorter; the marking route does not depend on how many types there are.`
     },
     "h-smt19": {
       kind: "practice",
@@ -597,7 +597,7 @@ where $N(a,b)$ counts the colorings with $a$ given rows and $b$ given columns on
 __The pattern.__ When $a,b\ge1$, every chosen row meets every chosen column, so all the chosen lines have one common color. They cover $3a+3b-ab$ cells, so $N(a,b)=3\cdot3^{9-3a-3b+ab}$: for $(a,b)=(1,1),(1,2),(2,2),(1,3),(2,3),(3,3)$ this is $243,27,9,3,3,3$.
 
 __The sum.__
-$$\begin{aligned}&9\cdot243-2\cdot9\cdot27+9\cdot9\\&\quad+2\cdot3\cdot3-2\cdot3\cdot3+3=\boxed{1785}.\end{aligned}$$
+$$\begin{aligned}&9\cdot243-2\cdot9\cdot27+9\cdot9\\&\quad+2\cdot3\cdot3-2\cdot3\cdot3+3=\boxed{1{,}785}.\end{aligned}$$
 
 {{fig:board3}}`
     },
@@ -623,9 +623,9 @@ The total is $164+46=\boxed{210}$.
       hints: [String.raw`When does a delegate fail the condition, and what does that say about the three delegates of that country?`],
       solution: String.raw`__The complement.__ A delegate has no neighbor from another country exactly when both neighbors are compatriots, that is, when the three delegates of that country sit together. So the condition fails exactly when some country's three delegates are consecutive ({{ref:fig:table9}}).
 
-__Events by country.__ Count the $\frac{9!}{3!\,3!\,3!}=1680$ assignments of countries to the nine labeled chairs. Country $X$ consecutive: $9$ positions for its block and $\binom63=20$ for the rest, so $180$, and $S_1=540$. Two countries consecutive: $9$ positions for the first block, and the second block is one of the $4$ runs of three among the other six chairs (a path of six): $36$, so $S_2=3\cdot36=108$. All three: the second block must be at an end of that path, $2$ ways: $S_3=18$.
+__Events by country.__ Count the $\frac{9!}{3!\,3!\,3!}=1{,}680$ assignments of countries to the nine labeled chairs. Country $X$ consecutive: $9$ positions for its block and $\binom63=20$ for the rest, so $180$, and $S_1=540$. Two countries consecutive: $9$ positions for the first block, and the second block is one of the $4$ runs of three among the other six chairs (a path of six): $36$, so $S_2=3\cdot36=108$. All three: the second block must be at an end of that path, $2$ ways: $S_3=18$.
 
-The assignments in which every delegate qualifies number $1680-540+108-18=1230$, so the probability is $\frac{1230}{1680}=\frac{41}{56}$ and $m+n=\boxed{97}$.
+The assignments in which every delegate qualifies number $1{,}680-540+108-18=1{,}230$, so the probability is $\frac{1{,}230}{1{,}680}=\frac{41}{56}$ and $m+n=\boxed{97}$.
 
 {{fig:table9}}`
     }

@@ -493,7 +493,7 @@ The same care is needed for spirals. The spiral $r=\theta$, for all real $\theta
     "p-roll": {
       kind: "practice", slug: "1987-ahsme-13",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The paper's layers form a spiral with evenly spaced turns, which the problem replaces by $600$ circles with diameters evenly spaced from $2$ to $10$ cm ({{ref:fig:p-roll}}). Their average diameter is $6$ cm, so the total length is $600\cdot6\pi=3600\pi$ cm $=36\pi$ m, choice (A).
+      solution: String.raw`The paper's layers form a spiral with evenly spaced turns, which the problem replaces by $600$ circles with diameters evenly spaced from $2$ to $10$ cm ({{ref:fig:p-roll}}). Their average diameter is $6$ cm, so the total length is $600\cdot6\pi=3{,}600\pi$ cm $=36\pi$ m, choice (A).
 
 {{fig:p-roll}}`
     },
@@ -849,7 +849,7 @@ __In Cartesian coordinates.__ $2r=6+r\cos\theta$ gives $4(x^2+y^2)=(x+6)^2$, tha
     "r-aime03": {
       kind: "practice", slug: "2003-aime-i-2",
       answer: "301", prompt: "Enter $m+n$.",
-      solution: String.raw`The regions alternate, starting red, so the green ones are the rings between radii $k-1$ and $k$ for even $k$, of area $\pi\left(k^2-(k-1)^2\right)=\pi(2k-1)$ ({{ref:fig:r-aime03}}). Their total is $\pi(3+7+\dots+199)=\pi\cdot50\cdot101=5050\pi$, and the ratio to $10000\pi$ is $\frac{101}{200}$. So $m+n=301$.
+      solution: String.raw`The regions alternate, starting red, so the green ones are the rings between radii $k-1$ and $k$ for even $k$, of area $\pi\left(k^2-(k-1)^2\right)=\pi(2k-1)$ ({{ref:fig:r-aime03}}). Their total is $\pi(3+7+\dots+199)=\pi\cdot50\cdot101=5{,}050\pi$, and the ratio to $10{,}000\pi$ is $\frac{101}{200}$. So $m+n=301$.
 
 {{fig:r-aime03}}`
     },

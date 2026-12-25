@@ -1562,9 +1562,9 @@ Then the sum is at least $AB'=\sqrt{12^2+5^2}=13$, and it is $13$ when $X$ is on
       hints: [String.raw`What does the path become if the box is unfolded at every side the beam hits?`, String.raw`In the picture with many copies of the box, where are the corners?`],
       solution: String.raw`When the beam hits a side, reflect the whole box in this side ({{ref:fig:ch-laser}}). In the new copy the beam simply goes straight on. So the broken path becomes one straight segment with slope $1$ through a grid of copies of the box, and it has the same length.
 
-Put the starting corner at the origin. The corners of all copies are the points $(48m,126n)$ with whole numbers $m$ and $n$. The beam goes through the points $(t,t)$, so it first meets a corner when $t$ is the smallest common multiple of $48$ and $126$. Since $48=2^4\cdot3$ and $126=2\cdot3^2\cdot7$, this is $t=2^4\cdot3^2\cdot7=1008$.
+Put the starting corner at the origin. The corners of all copies are the points $(48m,126n)$ with whole numbers $m$ and $n$. The beam goes through the points $(t,t)$, so it first meets a corner when $t$ is the smallest common multiple of $48$ and $126$. Since $48=2^4\cdot3$ and $126=2\cdot3^2\cdot7$, this is $t=2^4\cdot3^2\cdot7=1{,}008$.
 
-The path has length $1008\sqrt2$.
+The path has length $1{,}008\sqrt2$.
 
 {{fig:ch-laser}}`
     },

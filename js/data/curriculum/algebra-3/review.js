@@ -93,7 +93,7 @@ The new sum is $3s-2s=s$, so $s$ is conserved ({{go:A3.6.6|conserved quantities 
 __Three steps.__ The places return and the deviations are multiplied by $-8$: the new roots are $\frac s3-8u_i$, where $s=4$ and $u_i=r_i-\frac43$.
 
 __The coefficient.__ For numbers $\frac s3+w_i$ with $\sum w_i=0$, the sum of products in pairs is $\frac{s^2}3+\sum w_iw_j$. For the original roots this is $0=\frac{16}3+\sum u_iu_j$, so $\sum u_iu_j=-\frac{16}3$. The new deviations have pair sum $64$ times this:
-$$a_1=\frac{16}3-\frac{64\cdot16}3=-\frac{1008}3=-336.$$`
+$$a_1=\frac{16}3-\frac{64\cdot16}3=-\frac{1{,}008}3=-336.$$`
     },
     "rv-smt21": {
       kind: "review", slug: "2021-smt-algebra-9", uses: ["A3.1", "A3.4"],
@@ -156,9 +156,9 @@ __The target is an area.__ The areas are $[AOB]=\frac{\sqrt3}2xy$, $[BOC]=\frac{
 $$\begin{gathered}2xy+yz-4zx\\=\frac4{\sqrt3}\bigl([AOB]+[BOC]-[AOC]\bigr).\end{gathered}$$
 The bracket is $[ABC]$ if $B$ and $O$ are on opposite sides of $AC$, and $-[ABC]$ if they are on the same side. By Heron's formula with half-perimeter $\frac{21}2$,
 $$[ABC]=\sqrt{\tfrac{21}2\cdot\tfrac52\cdot\tfrac92\cdot\tfrac72}=\frac{21\sqrt{15}}4.$$
-The largest possible value is $\frac4{\sqrt3}\cdot\frac{21\sqrt{15}}4=21\sqrt5=\sqrt{2205}$.
+The largest possible value is $\frac4{\sqrt3}\cdot\frac{21\sqrt{15}}4=21\sqrt5=\sqrt{2{,}205}$.
 
-__It is reached.__ Fix a triangle $ABC$ with these sides, which is acute, and move $O$ along the semicircle with diameter $AC$ on the side away from $B$, so that $\angle AOC=90^\circ$. Near $A$ the angle $AOB$ is close to $90^\circ-\angle A$, and near $C$ it is close to $\angle C$. Here $\cos A=\frac{11}{16}$ and $\cos C=\frac14$, so these are about $43^\circ$ and $76^\circ$, and in between some $O$ has $\angle AOB=60^\circ$. The answer is $2205$.`
+__It is reached.__ Fix a triangle $ABC$ with these sides, which is acute, and move $O$ along the semicircle with diameter $AC$ on the side away from $B$, so that $\angle AOC=90^\circ$. Near $A$ the angle $AOB$ is close to $90^\circ-\angle A$, and near $C$ it is close to $\angle C$. Here $\cos A=\frac{11}{16}$ and $\cos C=\frac14$, so these are about $43^\circ$ and $76^\circ$, and in between some $O$ has $\angle AOB=60^\circ$. The answer is $2{,}205$.`
     },
     "rv-smt20": {
       kind: "review", slug: "2020-smt-algebra-7", uses: ["A3.6", "A3.8"],
@@ -231,7 +231,7 @@ So $t-\frac{240}t=-30+14i$, a {{go:A3.1.1|reciprocal equation}}, that is, $t^2+(
 
 __Solve.__ A quarter of the discriminant is $(15-7i)^2+240=416-210i$. To find its square root $a+bi$, use $a^2-b^2=416$, $2ab=-210$ and $a^2+b^2=\sqrt{416^2+210^2}=466$: $a^2=441$ and $b^2=25$, so the root is $\pm(21-5i)$. Hence
 $$\begin{gathered}t=-15+7i\pm(21-5i),\\t=6+2i\quad\text{or}\quad t=-36+12i.\end{gathered}$$
-The values of $|t|^2$ are $40$ and $1440$.
+The values of $|t|^2$ are $40$ and $1{,}440$.
 
 __Is $t=6+2i$ possible?__ Multiplying lost information, so go back. The first equation times $w$ is $t+20i=(5+i)w$, which gives $w=\frac{6+22i}{5+i}\ne0$; put $z=\frac tw$. The first equation then holds, and since the product of the two equations holds and $5+i\ne0$, so does the second. The least value is $40$.`
     },
@@ -260,7 +260,7 @@ $$\begin{aligned}F(x)&=\sum_{a_1,\dots,a_7\ge0}x^{a_1+\dots+a_7}\\&=\left(\frac1
 __The factor $n$.__ Absorb it into the binomial: $n\binom{n+6}6=7\binom{n+6}7$. The sum is then
 $$7\sum_{n\ge1}\binom{n+6}7x^n=\frac{7x}{(1-x)^8}.$$
 
-__At $x=\frac13$.__ $\dfrac73\cdot\left(\dfrac32\right)^8=\dfrac73\cdot\dfrac{6561}{256}=\dfrac{15309}{256}$.
+__At $x=\frac13$.__ $\dfrac73\cdot\left(\dfrac32\right)^8=\dfrac73\cdot\dfrac{6{,}561}{256}=\dfrac{15{,}309}{256}$.
 
 __A second route.__ By symmetry the sum is $7$ times the sum with $a_1$ alone in the numerator. That is $7\cdot\left(\sum a\,3^{-a}\right)\left(\sum3^{-a}\right)^6=7\cdot\frac34\cdot\left(\frac32\right)^6$, an {{go:A3.7.4|arithmetic–geometric series}} times a sixth power, and it has the same value.`
     },
@@ -304,7 +304,7 @@ Either $x=0$ or the bracket equals $x-11$.
 __Center the variable.__ The numbers $3,5,17,19$ are symmetric about $11$. With $y=x-11$ the denominators are $y\pm8$ and $y\pm6$ ({{go:A3.1.6|paired factors}}):
 $$\frac{2y}{y^2-64}+\frac{2y}{y^2-36}=y.$$
 Either $y=0$ or, with $v=y^2$,
-$$\begin{gathered}2(v-36)+2(v-64)=(v-64)(v-36),\\v^2-104v+2504=0,\\v=52\pm\sqrt{200}.\end{gathered}$$
+$$\begin{gathered}2(v-36)+2(v-64)=(v-64)(v-36),\\v^2-104v+2{,}504=0,\\v=52\pm\sqrt{200}.\end{gathered}$$
 
 __The largest solution.__ Neither value of $v$ is $64$ or $36$, so no denominator is $0$ ({{go:A3.2.3|rational systems}}). The solutions are $0$, $11$ and $11\pm\sqrt{52\pm\sqrt{200}}$, and the largest is $11+\sqrt{52+\sqrt{200}}$. The answer is $11+52+200=263$.`
     },
@@ -357,7 +357,7 @@ __These are all the roots.__ The five numbers $z^2$ satisfy the equation, and th
 $$P(w)=c\left(w\left(w^2+2004\right)^2-1\right)\quad\text{with }c\ne0.$$
 
 __The quotient.__ The constant $c$ cancels:
-$$\begin{aligned}\frac{P(1)}{P(-1)}&=\frac{2005^2-1}{-2005^2-1}\\&=-\frac{4020024}{4020026}=-\frac{2010012}{2010013}.\end{aligned}$$`
+$$\begin{aligned}\frac{P(1)}{P(-1)}&=\frac{2005^2-1}{-2005^2-1}\\&=-\frac{4{,}020{,}024}{4{,}020{,}026}=-\frac{2{,}010{,}012}{2{,}010{,}013}.\end{aligned}$$`
     },
     "rv-aime03": {
       kind: "review", slug: "2003-aime-ii-15", uses: ["A3.7", "A3.8", "A3.9"],

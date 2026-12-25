@@ -582,7 +582,7 @@ Consecutive image circles touch, so their centers are $\tfrac12$ apart along $x=
 $$\frac9{16}+\frac{n^2}4-\frac1{16}=\frac{n^2+2}4,$$
 so by {{ref:images}} the radius of $\omega_n$ is
 $$\frac{1/4}{(n^2+2)/4}=\frac1{n^2+2}.$$
-For $n=100$ the radius is $\boxed{\tfrac1{10002}}$. As a check, $n=0$ gives $\tfrac12$.
+For $n=100$ the radius is $\boxed{\tfrac1{10{,}002}}$. As a check, $n=0$ gives $\tfrac12$.
 
 {{fig:mmaths}}`
     },
@@ -736,9 +736,9 @@ $$s=\tfrac12\left(\tfrac1{20}+\tfrac1{26}\right)=\tfrac{23}{520},$$
 and its center is on the middle line $x=-\tfrac3{520}$. Angles are kept ({{ref:angles}}), so the image is orthogonal to the line $y=\tfrac1{4\sqrt2}$, which puts its center on that line.
 
 The power of $P$ with respect to the image is
-$$\frac{9}{520^2}+\frac1{32}-\frac{529}{520^2}=\frac1{32}-\frac1{520}=\frac{488}{16640}.$$
+$$\frac{9}{520^2}+\frac1{32}-\frac{529}{520^2}=\frac1{32}-\frac1{520}=\frac{488}{16{,}640}.$$
 By {{ref:images}} the radius of $\omega_4$ is
-$$\frac{23}{520}\cdot\frac{16640}{488}=\frac{23\cdot32}{488}=\boxed{\frac{92}{61}}.$$
+$$\frac{23}{520}\cdot\frac{16{,}640}{488}=\frac{23\cdot32}{488}=\boxed{\frac{92}{61}}.$$
 
 {{fig:hmmt14}}`
     },
@@ -989,8 +989,8 @@ which gives $3d^2=156$, $d^2=52$ and $d=\boxed{2\sqrt{13}}$. This is less than $
 Now $\cos A=\dfrac{100+196-256}{280}=\dfrac17$, so $\cos\tfrac A2=\tfrac2{\sqrt7}$ and $\tan\tfrac A2=\tfrac{\sqrt3}2$. The center $O_1$ of $\omega_1$ is on the bisector with $AO_1=\tfrac{10}{\cos(A/2)}=5\sqrt7$, and its radius is $10\tan\tfrac A2=5\sqrt3$. The chord $XY$ is perpendicular to $AO_1$. If $\theta=\angle XAO_1$, the law of cosines in triangle $AXO_1$ gives
 $$\begin{gathered}140+175-2\sqrt{140}\cdot5\sqrt7\cos\theta=75,\\\cos\theta=\frac{12}{7\sqrt5}.\end{gathered}$$
 So $\sin^2\theta=\tfrac{101}{245}$ and $XY=2\sqrt{140}\sin\theta=4\sqrt{\tfrac{101}7}$. The perimeter is $4\sqrt{35}+4\sqrt{\tfrac{101}7}$, and its square is
-$$16\left(35+\frac{101}7+2\sqrt{505}\right)=\frac{5536+224\sqrt{505}}7.$$
-So $a+b+c+d=5536+224+505+7=\boxed{6272}$.
+$$16\left(35+\frac{101}7+2\sqrt{505}\right)=\frac{5{,}536+224\sqrt{505}}7.$$
+So $a+b+c+d=5{,}536+224+505+7=\boxed{6{,}272}$.
 
 {{fig:pumac22}}`
     }

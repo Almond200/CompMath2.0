@@ -515,7 +515,7 @@ Then $p+q+r+s=6+2+2+10=20$: (A).
     "p-chmmc14": {
       kind: "practice", slug: "2014-chmmc-individual-9",
       answer: "2", prompt: "Enter the integer answer.",
-      solution: String.raw`$z+\frac1z=1=2\cos60^\circ$, so, as in 1981 AHSME 24 above, $z=\cos60^\circ\pm i\sin60^\circ$ and $z^{96}+\frac1{z^{96}}=2\cos\left(96\cdot60^\circ\right)=2\cos5760^\circ=2$, since $5760=16\cdot360$.`
+      solution: String.raw`$z+\frac1z=1=2\cos60^\circ$, so, as in 1981 AHSME 24 above, $z=\cos60^\circ\pm i\sin60^\circ$ and $z^{96}+\frac1{z^{96}}=2\cos\left(96\cdot60^\circ\right)=2\cos5{,}760^\circ=2$, since $5{,}760=16\cdot360$.`
     },
     "p-pumac17": {
       kind: "practice", slug: "2017-pumac-division-a-algebra-2",

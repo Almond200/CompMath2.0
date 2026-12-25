@@ -719,7 +719,7 @@ $$N(n,k)=\sum_{j=1}^n\binom nj k^jN(n-j,j).$$
 This gives
 $$\begin{gathered}N(1,k)=k,\qquad N(2,k)=k^2+2k,\\N(3,k)=k^3+6k^2+9k,\\N(4,1)=1+4\cdot3+6\cdot8+4\cdot16=125.\end{gathered}$$
 We start with the layer $\{1\}$ and five elements:
-$$\begin{aligned}N(5,1)&=1+5\cdot4+10\cdot15+10\cdot50+5\cdot125\\&=\boxed{1296}.\end{aligned}$$
+$$\begin{aligned}N(5,1)&=1+5\cdot4+10\cdot15+10\cdot50+5\cdot125\\&=\boxed{1{,}296}.\end{aligned}$$
 This is $6^4$, a case of Cayley's formula for labeled trees (Chapter C3.8).`
     },
     "h-amc24": {
@@ -747,7 +747,7 @@ __Total.__ $120+1172=1292$, choice $\boxed{\text{(B)}}$.`
 
 __The pattern.__ The zeros of $f_1$, $f_2$, $f_3$ are $\{1\}$, $\{1,3\}$, $\{0,2,4,6\}$. Let $T_m=\frac{m(m+1)}2$. Claim: for $n\ge2$ the zeros of $f_n$ are the numbers from $n-T_{n-1}$ to $n+T_{n-1}=T_n$ in steps of $2$, and the smallest is at most $1$. If this holds for $f_{n-1}$, its nonnegative zeros are the numbers from $0$ or $1$ up to $T_{n-1}$ in steps of $2$, and $n\pm$ these fill the numbers from $n-T_{n-1}$ to $n+T_{n-1}$ in steps of $2$, the center included or straddled. The smallest, $n-T_{n-1}$, is at most $1$ for every $n\ge2$.
 
-__Count.__ There are $T_{n-1}+1$ zeros, so their sum is $n\left(\frac{n(n-1)}2+1\right)$. For $n=100$ this is $495100$, and for $n=101$ it is $510151$. The least $n$ is $\boxed{101}$.`
+__Count.__ There are $T_{n-1}+1$ zeros, so their sum is $n\left(\frac{n(n-1)}2+1\right)$. For $n=100$ this is $495{,}100$, and for $n=101$ it is $510{,}151$. The least $n$ is $\boxed{101}$.`
     },
     "h-aime25": {
       kind: "practice",

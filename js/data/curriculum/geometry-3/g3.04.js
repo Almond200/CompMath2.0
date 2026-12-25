@@ -461,7 +461,7 @@ Check: $A-S=\big(-\tfrac32,-\tfrac72\big)$ turned by $90^\circ$ is $\big(\tfrac7
 $$a=\tfrac{\sqrt2}2(a-b)+10,\qquad b=\tfrac{\sqrt2}2(a+b).$$
 The second gives $a=(\sqrt2-1)b$, and then the first gives $b=5+5\sqrt2$ and $a=5$. So $c=(5,5+5\sqrt2)$.
 
-After $150$ moves the particle has turned $150\cdot45^\circ=6750^\circ$ about $c$, which is $270^\circ$ after removing whole turns. Turning $P-c=(0,-5-5\sqrt2)$ by $270^\circ$ gives $(-5-5\sqrt2,0)$, so the particle is at $(-5\sqrt2,\,5+5\sqrt2)$ ({{ref:fig:aime08}}).
+After $150$ moves the particle has turned $150\cdot45^\circ=6{,}750^\circ$ about $c$, which is $270^\circ$ after removing whole turns. Turning $P-c=(0,-5-5\sqrt2)$ by $270^\circ$ gives $(-5-5\sqrt2,0)$, so the particle is at $(-5\sqrt2,\,5+5\sqrt2)$ ({{ref:fig:aime08}}).
 
 {{fig:aime08}}
 
@@ -650,7 +650,7 @@ From $\cos A=-\tfrac{\sqrt2}4$ we get $\sin A=\tfrac{\sqrt{14}}4$, and the area 
 
 The quadrilateral is cyclic, so $\angle ADG=\angle ABC=180^\circ-\angle ADC$. Thus $G$ lies on line $CD$ beyond $D$, and $CG=4+3=7$. This is the third image that rules out a mirror placement: $G$ must land on the line, and it does. Triangle $ABC$ became triangle $ADG$, so
 $$[ABCD]=[ACD]+[ADG]=[ACG].$$
-Triangle $ACG$ is isosceles with apex angle $\angle CAG=\angle BAD=\angle EAF$. So it is similar to triangle $AEF$ with ratio $CG:EF=7:20$, and the ratio of areas is $\tfrac{49}{400}$. The answer is $4900+400=5300$.
+Triangle $ACG$ is isosceles with apex angle $\angle CAG=\angle BAD=\angle EAF$. So it is similar to triangle $AEF$ with ratio $CG:EF=7:20$, and the ratio of areas is $\tfrac{49}{400}$. The answer is $4{,}900+400=5{,}300$.
 
 Ptolemy's theorem gives part of this directly: with $AB=AD=s$, it reads $AC\cdot BD=s(3+4)$, so $AC=\tfrac{7s}{BD}=\tfrac{7\cdot21}{20}=\tfrac{147}{20}$, using $s/BD=21/20$ from the similar triangles $ABD$ and $AEF$. The rotation explains where the $7$ comes from, and gives the area as well.`
     },

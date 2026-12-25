@@ -544,7 +544,7 @@ Multiplying by $d$: $a\left(d^2+mn\right)=b^2m+c^2n$.
 
 __The cyclic condition.__ $IA$ bisects the angle at $A$ ({{ref:fig:bicentric}}), so the right triangle formed by $I$, $A$ and a point of tangency has legs $r$ and $p$ and an angle $\tfrac12\angle A$ at $A$. The same holds at the opposite vertex with $u$ and $\tfrac12\angle C$. The quadrilateral is cyclic, so $\tfrac12\angle A+\tfrac12\angle C=90^\circ$: the angle at $I$ in one triangle equals the angle at the vertex in the other, and the two right triangles are similar, with $\dfrac pr=\dfrac ru$. So $pu=r^2$, and likewise $qv=r^2$, giving $pu=qv$.
 
-__Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110-t)$ gives $200t=7700$, $t=38.5$. The side of length $130$ is cut into $u=58.5$ and $v=71.5$, and $|x-y|=13$, choice (B).`
+__Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110-t)$ gives $200t=7{,}700$, $t=38.5$. The side of length $130$ is cut into $u=58.5$ and $v=71.5$, and $|x-y|=13$, choice (B).`
     },
     "p-bmt16": {
       kind: "practice", slug: "2016-bmt-geometry-2",
@@ -620,7 +620,7 @@ __Solving.__ With $p=t$: $q=70-t$, $u=20+t$, $v=110-t$. Then $t(20+t)=(70-t)(110
     "r-chmmc14": {
       kind: "practice", slug: "2014-chmmc-individual-14",
       answer: "sqrt(19)", prompt: "Enter the area.",
-      solution: String.raw`Let the roots be $a$, $b$, $c$, $d$, so $f(x)=x^4-10x^3+34x^2-45x+19=(x-a)(x-b)(x-c)(x-d)$. Their sum is $10$, so $s=5$, and {{ref:thm-brahmagupta}} gives $K^2=(5-a)(5-b)(5-c)(5-d)=f(5)=625-1250+850-225+19=19$. So $K=\sqrt{19}$. (The four roots are real and positive, and each is less than the sum of the others, so the quadrilateral exists.)`
+      solution: String.raw`Let the roots be $a$, $b$, $c$, $d$, so $f(x)=x^4-10x^3+34x^2-45x+19=(x-a)(x-b)(x-c)(x-d)$. Their sum is $10$, so $s=5$, and {{ref:thm-brahmagupta}} gives $K^2=(5-a)(5-b)(5-c)(5-d)=f(5)=625-1{,}250+850-225+19=19$. So $K=\sqrt{19}$. (The four roots are real and positive, and each is less than the sum of the others, so the quadrilateral exists.)`
     },
     "r-amc13": {
       kind: "practice", slug: "2013-amc-10b-23",

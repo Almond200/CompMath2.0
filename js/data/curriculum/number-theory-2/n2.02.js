@@ -252,7 +252,7 @@ Eight multiplications replaced forty-four. Nothing about $101$ was used except t
       kind: "practice",
       problem: String.raw`Find the remainder when $2^{50}$ is divided by $101$.`,
       answer: "100",
-      solution: String.raw`$2^{10}=1024=10\cdot101+14$, so $2^{10}\equiv14$. Then $2^{20}\equiv196\equiv95\equiv-6$, $2^{40}\equiv36$, and $2^{50}=2^{40}\cdot2^{10}\equiv36\cdot14=504=5\cdot101-1$. So $2^{50}\equiv-1\equiv100$.`
+      solution: String.raw`$2^{10}=1{,}024=10\cdot101+14$, so $2^{10}\equiv14$. Then $2^{20}\equiv196\equiv95\equiv-6$, $2^{40}\equiv36$, and $2^{50}=2^{40}\cdot2^{10}\equiv36\cdot14=504=5\cdot101-1$. So $2^{50}\equiv-1\equiv100$.`
     },
     "p-columbus05": {
       kind: "practice", slug: "2005-columbus-state-tournament-23",
@@ -282,9 +282,9 @@ Eight multiplications replaced forty-four. Nothing about $101$ was used except t
       title: "The gcd of all values of a polynomial",
       solution: String.raw`The question is which primes, and which powers of them, divide $n^{13}-n$ for every integer $n$.
 
-__Which primes divide every value.__ By {{ref:thm-flt}}, if $(p-1)\mid12$, then $n^{13}=n\cdot\left(n^{p-1}\right)^{12/(p-1)}\equiv n\pmod p$ for $p\nmid n$, and trivially for $p\mid n$. The primes with $p-1\in\{1,2,3,4,6,12\}$ are $2,3,5,7,13$, so their product $2730$ divides every value.
+__Which primes divide every value.__ By {{ref:thm-flt}}, if $(p-1)\mid12$, then $n^{13}=n\cdot\left(n^{p-1}\right)^{12/(p-1)}\equiv n\pmod p$ for $p\nmid n$, and trivially for $p\mid n$. The primes with $p-1\in\{1,2,3,4,6,12\}$ are $2,3,5,7,13$, so their product $2{,}730$ divides every value.
 
-__Nothing else divides every value.__ One value already limits the gcd: $2^{13}-2=8190=3\cdot2730$. So the gcd is $2730$ or $8190$. But $9\nmid3^{13}-3$, since $3^{13}-3=3\left(3^{12}-1\right)$ and $3\nmid3^{12}-1$. So the gcd is $2730$.
+__Nothing else divides every value.__ One value already limits the gcd: $2^{13}-2=8{,}190=3\cdot2{,}730$. So the gcd is $2{,}730$ or $8{,}190$. But $9\nmid3^{13}-3$, since $3^{13}-3=3\left(3^{12}-1\right)$ and $3\nmid3^{12}-1$. So the gcd is $2{,}730$.
 
 The same remark shows that no square of a prime divides every value: $p^2\nmid p^{13}-p$. The signal was "for every integer $n$" together with a power of $n$ minus $n$ itself, which is the form $a^p\equiv a$ of Fermat's theorem.`
     },
@@ -356,7 +356,7 @@ A question about which exponents work becomes a question about one residue class
       kind: "practice",
       problem: String.raw`Find the smallest prime $p$ for which the order of $2$ modulo $p$ is $10$.`,
       answer: "11",
-      solution: String.raw`If $\operatorname{ord}_p(2)=10$, then $p\mid2^{10}-1=1023=3\cdot11\cdot31$. Modulo $3$ the order is $2$, and modulo $31$ it is $5$ ($2^5=32\equiv1$). Modulo $11$, $2^5=32\equiv-1$, so the order divides $10$ but not $5$, and is not $2$ ($2^2=4$): it is $10$. So $p=11$.`
+      solution: String.raw`If $\operatorname{ord}_p(2)=10$, then $p\mid2^{10}-1=1{,}023=3\cdot11\cdot31$. Modulo $3$ the order is $2$, and modulo $31$ it is $5$ ($2^5=32\equiv1$). Modulo $11$, $2^5=32\equiv-1$, so the order divides $10$ but not $5$, and is not $2$ ($2^2=4$): it is $10$. So $p=11$.`
     },
     "p-mbmt19": {
       kind: "practice", slug: "2019-mbmt-upper-number-theory-7",
@@ -379,8 +379,8 @@ so $6^k+2\cdot5^k-1\equiv15,\ 54\equiv23,\ 0,\ 3,\ 44\equiv13,\ 2$. Only $k\equi
       kind: "practice", slug: "2008-pumac-division-a-number-theory-7",
       answer: "50", prompt: "Enter $n$.",
       solution: String.raw`The condition is $2^{5n}\equiv2\pmod{167}$, that is $2^{5n-1}\equiv1$. The order of $2$ divides $166=2\cdot83$, and it is not $1$ or $2$, so it is $83$ or $166$. Test $2^{83}$ by repeated squaring, with $83=64+16+2+1$:
-$$\begin{gathered}2^8=256\equiv89,\quad2^{16}\equiv89^2=7921\equiv72,\\2^{32}\equiv72^2=5184\equiv7,\quad2^{64}\equiv49,\end{gathered}$$
-$$2^{83}\equiv49\cdot72\cdot4\cdot2=28224=169\cdot167+1\equiv1.$$
+$$\begin{gathered}2^8=256\equiv89,\quad2^{16}\equiv89^2=7{,}921\equiv72,\\2^{32}\equiv72^2=5{,}184\equiv7,\quad2^{64}\equiv49,\end{gathered}$$
+$$2^{83}\equiv49\cdot72\cdot4\cdot2=28{,}224=169\cdot167+1\equiv1.$$
 So the order is $83$, and we need $83\mid5n-1$: $5n\equiv1\pmod{83}$. Since $5\cdot50=250=3\cdot83+1$, $n\equiv50\pmod{83}$, and the smallest positive $n$ is $50$.`
     },
     "c-period": {
@@ -466,19 +466,19 @@ So the order is $100$, and the smallest $n$ is $100$. A period from Euler or a s
       hints: [String.raw`Modulo $29$, which exponents give the same power? Can the power $15$ be undone?`],
       solution: String.raw`Since $\gcd(15,28)=1$ and $15\cdot15=225=8\cdot28+1$, raising $n^{15}\equiv20$ to the $15$th power gives $n^{225}=n\cdot\left(n^{28}\right)^8\equiv n$, so $n\equiv20^{15}\pmod{29}$. Conversely, that $n$ works, because the map $x\mapsto x^{15}$ is undone by $x\mapsto x^{15}$.
 
-Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\equiv7$, $(-9)^8\equiv49\equiv20$, and $(-9)^{15}=(-9)^8(-9)^4(-9)^2(-9)\equiv20\cdot7\cdot(-6)\cdot(-9)=7560\equiv20$. So $n\equiv20$, and the smallest positive $n$ is $20$.`
+Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\equiv7$, $(-9)^8\equiv49\equiv20$, and $(-9)^{15}=(-9)^8(-9)^4(-9)^2(-9)\equiv20\cdot7\cdot(-6)\cdot(-9)=7{,}560\equiv20$. So $n\equiv20$, and the smallest positive $n$ is $20$.`
     },
     "p-common": {
       kind: "practice",
       problem: String.raw`Find the smallest positive integer $k$ such that $a^k\equiv1\pmod{100}$ for every integer $a$ coprime to $100$.`,
       answer: "20",
-      solution: String.raw`The split in Section N2.2.5 shows $k=20$ works. It is the smallest: $k$ must be a multiple of every order, and $\operatorname{ord}_{100}(3)=20$, since $3^{20}\equiv1$ while $3^{10}=59049\equiv49$ and $3^4=81$ are not $1$ (the divisors $10$ and $4$ cover every proper divisor of $20$).`
+      solution: String.raw`The split in Section N2.2.5 shows $k=20$ works. It is the smallest: $k$ must be a multiple of every order, and $\operatorname{ord}_{100}(3)=20$, since $3^{20}\equiv1$ while $3^{10}=59{,}049\equiv49$ and $3^4=81$ are not $1$ (the divisors $10$ and $4$ cover every proper divisor of $20$).`
     },
     "p-1003": {
       kind: "practice",
       problem: String.raw`Find the remainder when $3^{1003}$ is divided by $100$.`,
       answer: "27",
-      solution: String.raw`$3^{20}\equiv1\pmod{100}$ ({{ref:c-euler}}), and $1003=20\cdot50+3$, so $3^{1003}\equiv3^3=27$. (Euler's exponent $40$ would also do: $1003\equiv3\pmod{40}$.)`
+      solution: String.raw`$3^{20}\equiv1\pmod{100}$ ({{ref:c-euler}}), and $1{,}003=20\cdot50+3$, so $3^{1003}\equiv3^3=27$. (Euler's exponent $40$ would also do: $1{,}003\equiv3\pmod{40}$.)`
     },
     "r-columbus11": {
       kind: "practice", slug: "2011-columbus-state-tournament-44",
@@ -506,7 +506,7 @@ Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\eq
       kind: "practice",
       problem: String.raw`Find the order of $7$ modulo $1000$.`,
       answer: "20",
-      solution: String.raw`$7^2=49$ and $7^4=2401\equiv401$. Expanding $(1+400)^k$, every term after $1+400k$ contains $400^2=160000\equiv0$, so $401^k\equiv1+400k\pmod{1000}$. Then $7^{20}=\left(7^4\right)^5\equiv1+2000\equiv1$, and the order divides $20$. It is not a divisor of $10$, since $7^{10}=7^8\cdot7^2\equiv801\cdot49=39249\equiv249$, nor of $4$, since $7^4\equiv401$. So the order is $20$.`
+      solution: String.raw`$7^2=49$ and $7^4=2401\equiv401$. Expanding $(1+400)^k$, every term after $1+400k$ contains $400^2=160{,}000\equiv0$, so $401^k\equiv1+400k\pmod{1000}$. Then $7^{20}=\left(7^4\right)^5\equiv1+2000\equiv1$, and the order divides $20$. It is not a divisor of $10$, since $7^{10}=7^8\cdot7^2\equiv801\cdot49=39{,}249\equiv249$, nor of $4$, since $7^4\equiv401$. So the order is $20$.`
     },
     "r-pumacb15": {
       kind: "practice", slug: "2015-pumac-division-b-number-theory-5",

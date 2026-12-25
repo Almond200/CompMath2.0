@@ -337,7 +337,7 @@ The sixty-one nested sums were never evaluated. The first step was to say what o
       kind: "example", slug: "1989-aime-2",
       title: "Polygons as subsets",
       solution: String.raw`Points on a circle are in convex position, so any $3$ or more of them, joined in order around the circle, form a convex polygon with exactly those vertices ({{ref:fig:circle-polygon}}). Different sets of points give polygons with different vertex sets. So the polygons correspond to the subsets of size at least $3$:
-$$\begin{aligned}2^{10}-\binom{10}0-\binom{10}1-\binom{10}2&=1024-1-10-45\\&=968.\end{aligned}$$
+$$\begin{aligned}2^{10}-\binom{10}0-\binom{10}1-\binom{10}2&=1{,}024-1-10-45\\&=968.\end{aligned}$$
 
 {{fig:circle-polygon}}`
     },
@@ -371,7 +371,7 @@ Map each list to the word of $9$ letters that records, for $a_2,\dots,a_{10}$, w
     "p-aime01": {
       kind: "practice", slug: "2001-aime-i-6",
       answer: "79", prompt: "Enter the integer answer.",
-      solution: String.raw`The condition says that the four rolls are nondecreasing, and a nondecreasing list of four rolls is the same as a multiset of four values from $\{1,\dots,6\}$. There are $\binom{6+4-1}4=\binom94=126$ of them, by the shift that adds $0,1,2,3$. The probability is $\frac{126}{1296}=\frac7{72}$, and $m+n=79$.`
+      solution: String.raw`The condition says that the four rolls are nondecreasing, and a nondecreasing list of four rolls is the same as a multiset of four values from $\{1,\dots,6\}$. There are $\binom{6+4-1}4=\binom94=126$ of them, by the shift that adds $0,1,2,3$. The probability is $\frac{126}{1{,}296}=\frac7{72}$, and $m+n=79$.`
     },
     "p-aime11": {
       kind: "practice", slug: "2011-aime-ii-6",
@@ -397,8 +397,8 @@ Since $0\le x\le p$, we have $36\le7p\le36+p$. That gives $\frac{36}7\le p\le6$,
     "ex-hmmt03": {
       kind: "example", slug: "2003-hmmt-february-combinatorics-4",
       title: "Two double counts, one total",
-      solution: String.raw`Let there be $a$ committees of $5$ senators, $b$ of $4$ senators and $4$ aides, and $c$ of $2$ senators and $12$ aides. Count the pairs (senator, committee the senator is on): by senators $100\cdot5=500$, by committees $5a+4b+2c$. Count the pairs (aide, committee): by aides $400\cdot3=1200$, by committees $4b+12c$. So
-$$5a+4b+2c=500,\qquad 4b+12c=1200.$$
+      solution: String.raw`Let there be $a$ committees of $5$ senators, $b$ of $4$ senators and $4$ aides, and $c$ of $2$ senators and $12$ aides. Count the pairs (senator, committee the senator is on): by senators $100\cdot5=500$, by committees $5a+4b+2c$. Count the pairs (aide, committee): by aides $400\cdot3=1{,}200$, by committees $4b+12c$. So
+$$5a+4b+2c=500,\qquad 4b+12c=1{,}200.$$
 The second equation is $b+3c=300$. Adding it to the first gives $5a+5b+5c=800$, so there are $160$ committees.
 
 The numbers $a$, $b$, $c$ are not determined: both $(60,0,100)$ and $(10,75,75)$ fit. Only their sum is.`
@@ -471,7 +471,7 @@ In words: equal numbers of heads means that the heads of coin $A$ and the tails 
 
 The same step as a bijection: describe a committee by the men who are on it and the women who are not. That is $k+(12-(k+1))=11$ people, any $11$ of the $23$, and the committee can be recovered from them.
 
-Finally $\binom{23}{11}=1352078=2\cdot7\cdot13\cdot17\cdot19\cdot23$, and the primes add to $81$.`
+Finally $\binom{23}{11}=1{,}352{,}078=2\cdot7\cdot13\cdot17\cdot19\cdot23$, and the primes add to $81$.`
     },
     "p-mmaths14": {
       kind: "practice", slug: "2014-mmaths-individual-7",
@@ -484,7 +484,7 @@ since the lower indices add to $29$. So the numerator is $\binom{60}{29}-20\bino
       kind: "practice", slug: "2003-amc-12a-22",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`Each step raises $x+y$ for $A$ by $1$ and lowers it for $B$ by $1$; they start at $0$ and $12$, so they can meet only after $6$ steps each ({{ref:fig:meet-paths}}). Then $A$ is at $(k,6-k)$ and $B$, after $j$ steps left, at $(5-j,1+j)$; they meet when $j=5-k$, for $k=0,\dots,5$. So the probability is
-$$\sum_{k=0}^{5}\frac{\binom6k}{2^6}\cdot\frac{\binom6{5-k}}{2^6}=\frac{\binom{12}5}{4096}=\frac{792}{4096}\approx0.193.$$
+$$\sum_{k=0}^{5}\frac{\binom6k}{2^6}\cdot\frac{\binom6{5-k}}{2^6}=\frac{\binom{12}5}{4{,}096}=\frac{792}{4{,}096}\approx0.193.$$
 The closest choice is $0.20$, (C).
 
 {{fig:meet-paths}}`
@@ -493,15 +493,15 @@ The closest choice is $0.20$, (C).
       kind: "practice", slug: "2021-spring-amc-12a-15",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Describe a group by the $t$ tenors chosen and the $8-b$ basses left out. The condition $4\mid t-b$ is the same as $4\mid t+(8-b)$, since the two differ by $8$. By {{ref:thm-vand}}, the number of groups with $t+(8-b)=j$ is $\binom{14}j$. So the groups, the empty one included, number
-$$\begin{aligned}&\binom{14}0+\binom{14}4+\binom{14}8+\binom{14}{12}\\&\quad=1+1001+3003+91=4096.\end{aligned}$$
-Without the empty group there are $4095$, with remainder $95$, (D).`
+$$\begin{aligned}&\binom{14}0+\binom{14}4+\binom{14}8+\binom{14}{12}\\&\quad=1+1001+3{,}003+91=4{,}096.\end{aligned}$$
+Without the empty group there are $4{,}095$, with remainder $95$, (D).`
     },
     "p-hmmt07": {
       kind: "practice", slug: "2007-hmmt-february-combinatorics-5",
       hints: [String.raw`Once the rows and the columns used are known, how many choices are left?`],
       answer: "12869", prompt: "Enter the integer answer.",
       solution: String.raw`Suppose $k$ squares are chosen, in different rows and columns. If one is below another, it may not be to its left, so it is to its right. So going up the rows, the columns move left. Hence the chosen rows and columns determine the squares: the lowest row gets the rightmost column, and so on ({{ref:fig:staircase}}). Conversely, any $k$ rows and $k$ columns, matched this way, give an allowed choice. So the answer is
-$$\sum_{k=1}^{8}\binom8k^2=\binom{16}8-1=12869.$$
+$$\sum_{k=1}^{8}\binom8k^2=\binom{16}8-1=12{,}869.$$
 
 {{fig:staircase}}`
     },
@@ -534,13 +534,13 @@ The total is $1+1+3+4+3+1+1=14$. The mirror-image patterns count separately beca
     "ex-aime96": {
       kind: "example", slug: "1996-aime-7",
       title: "Separating the symmetric configurations",
-      solution: String.raw`There are $\binom{49}2=1176$ schemes and $4$ rotations. Find the schemes that some rotation other than the identity fixes.
+      solution: String.raw`There are $\binom{49}2=1{,}176$ schemes and $4$ rotations. Find the schemes that some rotation other than the identity fixes.
 
 A quarter turn moves every square except the center around a cycle of $4$ squares ({{ref:fig:board7}}). A set of $2$ squares that it fixes would be made of such cycles and the center, which is impossible. A half turn fixes a scheme exactly when the two yellow squares are symmetric about the center. The $48$ other squares form $24$ such pairs, so $24$ schemes. A half turn fixes each of them, so the four rotations give only $2$ schemes, and they form $12$ classes of $2$.
 
 {{fig:board7}}
 
-No rotation other than the identity fixes the other $1176-24=1152$ schemes. They form classes of $4$, by {{ref:thm-classes}} applied to them alone: $288$ classes. The answer is $12+288=300$.`
+No rotation other than the identity fixes the other $1{,}176-24=1{,}152$ schemes. They form classes of $4$, by {{ref:thm-classes}} applied to them alone: $288$ classes. The answer is $12+288=300$.`
     },
     "ex-ajhsme90": {
       kind: "example", slug: "1990-ajhsme-25",
@@ -598,15 +598,15 @@ and the sum asked for is $2^{1998}$.`
       kind: "example",
       title: "Marking a common element",
       problem: String.raw`For every ordered pair $(A,B)$ of subsets of $\{1,2,3,4,5\}$, write down $|A\cap B|$. What is the total of all these numbers?`,
-      solution: String.raw`The total counts the triples $(A,B,x)$ with $x\in A\cap B$. Sorted by $x$: there are $5$ choices of $x$, which must lie in both sets. Each of the other $4$ elements can be in $A$ or not and in $B$ or not, $4$ ways each. So the total is $5\cdot4^4=1280$.
+      solution: String.raw`The total counts the triples $(A,B,x)$ with $x\in A\cap B$. Sorted by $x$: there are $5$ choices of $x$, which must lie in both sets. Each of the other $4$ elements can be in $A$ or not and in $B$ or not, $4$ ways each. So the total is $5\cdot4^4=1{,}280$.
 
-Counting by pairs first would need the distribution of $|A\cap B|$ over all $1024$ pairs. Marking the element replaces that with one product.`
+Counting by pairs first would need the distribution of $|A\cap B|$ over all $1{,}024$ pairs. Marking the element replaces that with one product.`
     },
     "p-ksq": {
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^{10}k^2\binom{10}k$.`,
       answer: "28160",
-      solution: String.raw`Write $k^2=k(k-1)+k$. Marking a chair and a different secretary gives $\sum k(k-1)\binom{10}k=10\cdot9\cdot2^8=23040$, and marking one member gives $\sum k\binom{10}k=10\cdot2^9=5120$. The total is $28160$.`
+      solution: String.raw`Write $k^2=k(k-1)+k$. Marking a chair and a different secretary gives $\sum k(k-1)\binom{10}k=10\cdot9\cdot2^8=23{,}040$, and marking one member gives $\sum k\binom{10}k=10\cdot2^9=5{,}120$. The total is $28{,}160$.`
     },
     "p-lehigh03": {
       kind: "practice", slug: "2003-lehigh-math-contest-37",
@@ -618,7 +618,7 @@ Counting by pairs first would need the distribution of $|A\cap B|$ over all $102
       problem: String.raw`For each nonempty subset of $\{1,2,\dots,10\}$, write down its largest element. What is the total of all these numbers?`,
       answer: "9217",
       solution: String.raw`Sort by the largest element. The number $m$ is the largest element of exactly $2^{m-1}$ subsets: $m$ together with any subset of $\{1,\dots,m-1\}$. So the total is
-$$\begin{aligned}\sum_{m=1}^{10}m\cdot2^{m-1}&=1+4+12+32+80+192\\&\quad+448+1024+2304+5120\\&=9217.\end{aligned}$$`
+$$\begin{aligned}\sum_{m=1}^{10}m\cdot2^{m-1}&=1+4+12+32+80+192\\&\quad+448+1{,}024+2{,}304+5{,}120\\&=9{,}217.\end{aligned}$$`
     },
     "c-order": {
       kind: "checkpoint",
@@ -639,11 +639,11 @@ $$\begin{aligned}\sum_{m=1}^{10}m\cdot2^{m-1}&=1+4+12+32+80+192\\&\quad+448+1024
 
 We may use only powers of different primes. A length $L=ab$ with $a,b>1$ coprime can be replaced by lengths $a$ and $b$, plus $ab-a-b\ge0$ fixed points: the lcm is unchanged. Of two powers of the same prime, the smaller can be replaced by fixed points. So the order is a product of prime powers $q_1,q_2,\dots$ of different primes with $q_1+q_2+\cdots\le29$.
 
-The choice $8,9,5,7$ has sum $29$ and product $2520$. Any other choice does worse:
-- Without a prime of at least $11$, the primes are among $2,3,5,7$. With $5$ and $7$ both used, $2^a+3^b\le17$, and $8\cdot9$ is the largest product. Leaving out $5$ or $7$ loses a factor of at least $5$, and the space it frees cannot make up for it (for instance $16\cdot9\cdot7=1008$ uses $32$).
-- With a prime $p\ge11$, the other prime powers add up to at most $29-p\le18$. The largest product with sum at most $18$ is $2\cdot3\cdot5\cdot7=210$, so the order is at most $11\cdot210=2310$. For $p\ge13$ it is smaller still: $13\cdot140$, $17\cdot60$ and so on.
+The choice $8,9,5,7$ has sum $29$ and product $2{,}520$. Any other choice does worse:
+- Without a prime of at least $11$, the primes are among $2,3,5,7$. With $5$ and $7$ both used, $2^a+3^b\le17$, and $8\cdot9$ is the largest product. Leaving out $5$ or $7$ loses a factor of at least $5$, and the space it frees cannot make up for it (for instance $16\cdot9\cdot7=1{,}008$ uses $32$).
+- With a prime $p\ge11$, the other prime powers add up to at most $29-p\le18$. The largest product with sum at most $18$ is $2\cdot3\cdot5\cdot7=210$, so the order is at most $11\cdot210=2{,}310$. For $p\ge13$ it is smaller still: $13\cdot140$, $17\cdot60$ and so on.
 
-So the maximum is $2520$, from cycles of lengths $5$, $7$, $8$ and $9$.`
+So the maximum is $2{,}520$, from cycles of lengths $5$, $7$, $8$ and $9$.`
     },
     "ex-hmmt21": {
       kind: "example", slug: "2021-hmmt-february-combinatorics-4",
@@ -672,7 +672,7 @@ $$\frac1{10}\sum_{k=1}^{10}\frac k{10}=\frac{55}{100}=\frac{11}{20}.$$`
       hints: [String.raw`Which functions satisfy $f^6=$ identity, and what do rows $2$ to $6$ say?`],
       answer: "1470", prompt: "Enter the integer answer.",
       solution: String.raw`Row $r$ shows $f^{r-1}$ applied to the top row, so the conditions say that $f^6$ is the identity and $f,f^2,\dots,f^5$ are not. Then $f^5$ undoes $f$, so $f$ is a permutation, and its order is exactly $6$: the lcm of its cycle lengths is $6$. The cycle types of $7$ elements with lcm $6$ are $6+1$, $3+2+1+1$ and $3+2+2$, and {{ref:thm-type}} counts them:
-$$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2!}\\&\quad=840+420+210=1470.\end{aligned}$$`
+$$\begin{aligned}&\frac{7!}6+\frac{7!}{3\cdot2\cdot2!}+\frac{7!}{3\cdot2^2\cdot2!}\\&\quad=840+420+210=1{,}470.\end{aligned}$$`
     },
     "r-amc04": {
       kind: "practice", slug: "2004-amc-10a-13",
@@ -724,7 +724,7 @@ A rotation can carry any labeling to one with $8$ at a chosen corner and $1$ at 
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{k=0}^{8}\binom{10}k\binom{10}{k+2}$.`,
       answer: "125970",
-      solution: String.raw`Write $\binom{10}{k+2}=\binom{10}{8-k}$. The lower indices add to $8$, so by {{ref:thm-vand}} the sum is $\binom{20}8=125970$.`
+      solution: String.raw`Write $\binom{10}{k+2}=\binom{10}{8-k}$. The lower indices add to $8$, so by {{ref:thm-vand}} the sum is $\binom{20}8=125{,}970$.`
     },
     "r-inv": {
       kind: "practice",
@@ -765,15 +765,15 @@ using {{ref:cor-ksum}}.`
       answer: "564", prompt: "Enter the integer answer.",
       solution: String.raw`Group the terms by $s=a+b$:
 $$S=\sum_{s=0}^{6}\binom6s\sum_{a+b=s}\binom6a\binom6b=\sum_{s=0}^{6}\binom6s\binom{12}s,$$
-by {{ref:thm-vand}}. Write $\binom{12}s=\binom{12}{12-s}$; the lower indices add to $12$, so $S=\binom{18}{12}=18564$. The remainder is $564$.`
+by {{ref:thm-vand}}. Write $\binom{12}s=\binom{12}{12-s}$; the lower indices add to $12$, so $S=\binom{18}{12}=18{,}564$. The remainder is $564$.`
     },
     "ch-amc17": {
       kind: "practice", slug: "2017-amc-12b-25",
       hints: [String.raw`In how many of the $9$-person subsets does a given team lie?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let there be $T$ teams. Count the pairs (subset of $9$ people, team contained in it): each team lies in $\binom{n-5}4$ of the $9$-subsets. So the average over $9$-subsets is $T\binom{n-5}4/\binom n9$, and likewise over $8$-subsets $T\binom{n-5}3/\binom n8$. With $P=n(n-1)(n-2)(n-3)(n-4)$ these are $\frac{T\cdot9\cdot8\cdot7\cdot6\cdot5}{P}$ and $\frac{T\cdot8\cdot7\cdot6\cdot5\cdot4}{P}$. Their product is $1$ when
-$$T^2=\frac{P^2}{15120\cdot6720}=\left(\frac P{10080}\right)^2,$$
-so $T=\frac P{10080}$. This is at most $\binom n5=\frac P{120}$, so it is possible exactly when $10080=2^5\cdot3^2\cdot5\cdot7$ divides $P$.
+$$T^2=\frac{P^2}{15{,}120\cdot6720}=\left(\frac P{10{,}080}\right)^2,$$
+so $T=\frac P{10{,}080}$. This is at most $\binom n5=\frac P{120}$, so it is possible exactly when $10{,}080=2^5\cdot3^2\cdot5\cdot7$ divides $P$.
 
 Five consecutive integers always include a multiple of $5$. Seven divides $P$ when $n\equiv0,1,2,3,4\pmod7$: $5$ residues of $7$. Nine divides $P$ when $n\equiv0,1,2,3,4,6,7\pmod9$: $7$ of $9$. Checking the residues mod $32$ shows $32\mid P$ for exactly $16$ of the $32$ residues. These conditions are independent, so $5\cdot7\cdot16=560$ of any $2016=7\cdot9\cdot32$ consecutive values of $n$ work. The values $9,\dots,2024$ hold $560$. Of $2018,\dots,2024$, exactly $2018$, $2019$ and $2020$ work, so $9\le n\le2017$ gives $557$, (D).`
     },
@@ -784,8 +784,8 @@ Five consecutive integers always include a multiple of $5$. Seven divides $P$ wh
       solution: String.raw`Read the arrangement as a permutation, and let $c(\sigma)$ be its number of cycles, fixed points included. Swapping two entries of the same cycle splits it into two cycles, and swapping entries of different cycles merges them. So each transposition changes $c$ by exactly $1$. The identity has $7$ cycles, so $f(\sigma)\ge7-c(\sigma)$, and splitting off one entry at a time reaches the identity in that many steps. So $f(\sigma)=7-c(\sigma)$.
 
 Now total $c(\sigma)$ over all $\sigma$ by counting pairs ($\sigma$, cycle of $\sigma$). A cycle of length $k$ is chosen in $\binom7k(k-1)!$ ways and the rest permuted in $(7-k)!$ ways, which is $\frac{7!}k$. So
-$$\begin{aligned}\sum_\sigma c(\sigma)&=7!\left(1+\frac12+\cdots+\frac17\right)\\&=5040\cdot\frac{363}{140}=13068,\end{aligned}$$
-and $\sum f(\sigma)=7\cdot5040-13068=22212$.`
+$$\begin{aligned}\sum_\sigma c(\sigma)&=7!\left(1+\frac12+\cdots+\frac17\right)\\&=5{,}040\cdot\frac{363}{140}=13{,}068,\end{aligned}$$
+and $\sum f(\sigma)=7\cdot5{,}040-13{,}068=22{,}212$.`
     },
     "ch-aime22": {
       kind: "practice", slug: "2022-aime-i-12",
@@ -795,7 +795,7 @@ and $\sum f(\sigma)=7\cdot5040-13068=22212$.`
 
 Then
 $$\begin{aligned}\frac{S_{2022}}{S_{2021}}&=\frac{2022}{2021}\cdot\frac{\binom{4042}{2021}}{\binom{4040}{2020}}\\&=\frac{2022}{2021}\cdot\frac{4042\cdot4041}{2021\cdot2021}\\&=\frac{4044\cdot4041}{2021^2}.\end{aligned}$$
-Here $2021=43\cdot47$, and neither prime divides $4044=2^2\cdot3\cdot337$ or $4041=3^2\cdot449$. So $p+q=16341804+4084441=20426245$, and the remainder is $245$.`
+Here $2021=43\cdot47$, and neither prime divides $4044=2^2\cdot3\cdot337$ or $4041=3^2\cdot449$. So $p+q=16{,}341{,}804+4{,}084{,}441=20{,}426{,}245$, and the remainder is $245$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-vand", "r-amc21", "r-amc09", "rp-toggle", "r-inv", "r-amc12b03", "r-smt21", "r-amc24", "r-order", "r-amc07", "r-amc16"] },

@@ -233,7 +233,7 @@ __Second way: digits first.__ $10a+b-(10b+a)=9(a-b)=18$, so $a=b+2$. The number 
 
 Both ways are complete. The first tests a finite list, the second has a family with one parameter. The second also shows what happens if we change the numbers. A difference of $20$ is impossible, since $9$ does not divide it. And if we ask for a multiple of $11$, then $11$ divides $11b+20$, so it divides $20$. So no such number exists.
 
-The same is true for divisors. "What is the smallest number that is a multiple of $20$ and has exactly $15$ divisors?" A list would be long. But $15=5\cdot3$ allows only the forms $p^{14}$ and $p^4q^2$. With the factors $2$ and $5$ we get $2^4\cdot5^2=400$ and $2^2\cdot5^4=2500$. So it is $400$.
+The same is true for divisors. "What is the smallest number that is a multiple of $20$ and has exactly $15$ divisors?" A list would be long. But $15=5\cdot3$ allows only the forms $p^{14}$ and $p^4q^2$. With the factors $2$ and $5$ we get $2^4\cdot5^2=400$ and $2^2\cdot5^4=2{,}500$. So it is $400$.
 
 {{item:ex-14a}}
 
@@ -476,7 +476,7 @@ $$(3m)^2-(2n+1)^2=2024=2^3\cdot11\cdot23.$$
 The two factors $3m-(2n+1)$ and $3m+(2n+1)$ have the same parity, so both are even: $2\cdot1012$, $4\cdot506$, $22\cdot92$ or $44\cdot46$. Half of the sum is $3m=507,255,57,45$. These are all multiples of $3$, with $m=169,85,19,15$. Half of the difference is $2n+1=505,251,35,1$.
 
 Now we check the candidates. The last one has $n=0$, and the four numbers would begin with $-1$. So it is excluded. The others have $n\ge2$. So
-$$\begin{aligned}S&=3(169^2+85^2+19^2)+6\\&=3\cdot36147+6=108447.\end{aligned}$$
+$$\begin{aligned}S&=3(169^2+85^2+19^2)+6\\&=3\cdot36{,}147+6=108{,}447.\end{aligned}$$
 The remainder is $447$.`
     },
     "pf-converse": {
@@ -758,7 +758,7 @@ The smallest is $768=2^8\cdot3$. (The first entry, $2^{10}$, is not even a divis
     },
     "r-14c": {
       kind: "practice", slug: "2014-columbus-state-tournament-31", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$1+2+\cdots+50=1275$. So we look for squares from $1225$ to $1274$. $35^2=1225$ is one, and $36^2=1296$ is too large. So there is $1$ such $k$, namely $50$, choice (B).`
+      solution: String.raw`$1+2+\cdots+50=1{,}275$. So we look for squares from $1{,}225$ to $1{,}274$. $35^2=1{,}225$ is one, and $36^2=1{,}296$ is too large. So there is $1$ such $k$, namely $50$, choice (B).`
     },
     "r-24l": {
       kind: "practice", slug: "2024-lehigh-math-contest-2", answer: "296", prompt: "Enter a number.",
@@ -821,8 +821,8 @@ and this means $89.5a\ge0.5b+9.5c$. The digits $b$ and $c$ are different. So the
     },
     "r-o1": {
       kind: "practice", answer: "6", prompt: "Enter a number.",
-      problem: String.raw`How many positive integers $n\le1000$ are multiples of $6$ and perfect squares, or multiples of $6$ and perfect cubes?`,
-      solution: String.raw`A square that is a multiple of $6$ is $(6k)^2=36k^2$. From $36k^2\le1000$ we get $k\le5$, so $5$ squares. A cube is $216k^3$, and only $216$ is at most $1000$. ($8\cdot216=1728$.) $216$ is not a square. So there are $6$.`
+      problem: String.raw`How many positive integers $n\le1{,}000$ are multiples of $6$ and perfect squares, or multiples of $6$ and perfect cubes?`,
+      solution: String.raw`A square that is a multiple of $6$ is $(6k)^2=36k^2$. From $36k^2\le1{,}000$ we get $k\le5$, so $5$ squares. A cube is $216k^3$, and only $216$ is at most $1{,}000$. ($8\cdot216=1{,}728$.) $216$ is not a square. So there are $6$.`
     },
     "r-pf": {
       kind: "practice", proof: true,

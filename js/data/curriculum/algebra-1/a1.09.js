@@ -73,7 +73,7 @@ Two sums are used very often:
 $$\begin{aligned}1+2+3+\dots+n&=\frac{n(n+1)}2,\\1+3+5+\dots+(2n-1)&=n^2.\end{aligned}$$
 The numbers $\frac{n(n+1)}2$ are the __triangular numbers__ $1,3,6,10,15,\dots$
 
-Now we can answer the question of the opening. The cuts add $1+2+\dots+100=5050$ pieces, and we start with one cake. So $100$ cuts give at most $5051$ pieces.
+Now we can answer the question of the opening. The cuts add $1+2+\dots+100=5{,}050$ pieces, and we start with one cake. So $100$ cuts give at most $5{,}051$ pieces.
 
 ### From the sum back to the terms
 
@@ -554,7 +554,7 @@ For a geometric sequence we know $S_n$. For $r\ne1$ we write it in two parts:
 $$S_n=a_1\cdot\frac{1-r^n}{1-r}=\frac{a_1}{1-r}-\frac{a_1}{1-r}\cdot r^n.$$
 The first part does not depend on $n$. The second part is the error, and everything depends on $r^n$.
 
-Do the powers of $0.9$ really become as small as we like? They shrink slowly: $0.9^7\approx0.478$. But this is less than $\frac12$. So every seven steps halve the power at least once more, and $0.9^{70}<\frac1{2^{10}}<\frac1{1000}$.
+Do the powers of $0.9$ really become as small as we like? They shrink slowly: $0.9^7\approx0.478$. But this is less than $\frac12$. So every seven steps halve the power at least once more, and $0.9^{70}<\frac1{2^{10}}<\frac1{1{,}000}$.
 
 :::theorem thm-inf | Infinite geometric sums
 Let $a_1\ne0$. If $|r|<1$, then
@@ -785,7 +785,7 @@ We never found the common difference. The problem does not tell us enough to do 
     },
     "p-16j": {
       kind: "practice", slug: "2016-amc-8-19", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The middle number is $\frac{10000}{25}=400$. There are $12$ even integers after it, so the largest is $400+12\cdot2=424$, choice (E).`
+      solution: String.raw`The middle number is $\frac{10{,}000}{25}=400$. There are $12$ even integers after it, so the largest is $400+12\cdot2=424$, choice (E).`
     },
     "p-04t": {
       kind: "practice", slug: "2004-amc-10b-10", answer: "D", prompt: "Enter the letter of your choice.",
@@ -839,7 +839,7 @@ For $r=1$ this is $5=S_1$. The answer is choice (C).`
       kind: "practice", slug: "1990-ahsme-13", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`$X$ takes the values $5,7,9,\dots$ After $n$ rounds $X=3+2n$, and $S$ is the sum of these $n$ numbers:
 $$S=n\cdot\frac{5+(3+2n)}2=n(n+4).$$
-For $n=98$ this is $98\cdot102=9996$, which is too small. For $n=99$ it is $99\cdot103>10000$. So the computer prints $X=3+2\cdot99=201$, choice (E).`
+For $n=98$ this is $98\cdot102=9{,}996$, which is too small. For $n=99$ it is $99\cdot103>10000$. So the computer prints $X=3+2\cdot99=201$, choice (E).`
     },
     "p-05f": {
       kind: "practice", slug: "2005-fermat-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
@@ -859,7 +859,7 @@ This gives $21k+7=20k+10$ and $k=3$. Then $m=\frac{320}{10}=32$ and $n=19$. The 
     },
     "p-13i": {
       kind: "practice", slug: "2013-aime-ii-3", answer: "350", prompt: "Enter a number.",
-      solution: String.raw`The first $m$ centimeters take $10(1+2+\dots+m)=5m(m+1)$ seconds. So $T=5\cdot119\cdot120$, and half of it is $5\cdot119\cdot60$. We need $m(m+1)=119\cdot60=7140$. Since $84\cdot85=7140$, exactly $84$ centimeters have burned down. So $h=119-84=35$ and $10h=350$.`
+      solution: String.raw`The first $m$ centimeters take $10(1+2+\dots+m)=5m(m+1)$ seconds. So $T=5\cdot119\cdot120$, and half of it is $5\cdot119\cdot60$. We need $m(m+1)=119\cdot60=7{,}140$. Since $84\cdot85=7{,}140$, exactly $84$ centimeters have burned down. So $h=119-84=35$ and $10h=350$.`
     },
     "p-05i": {
       kind: "practice", slug: "2005-aime-i-2", answer: "12", prompt: "Enter a number.",
@@ -931,7 +931,7 @@ All three together have the sum $380+162=542$.`
 
 For the sum we need odd exponents. We have $2^{15}+1=32^3+1^3$, a multiple of $33=3\cdot11$. So $3$ and $11$ are prime factors.
 
-Test: $7\cdot31\cdot151=32767$ and $3\cdot11\cdot993=32769$.
+Test: $7\cdot31\cdot151=32{,}767$ and $3\cdot11\cdot993=32{,}769$.
 
 This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then {{ref:thm-fac}} can be used with $a^k$ instead of $a$.`
     },
@@ -981,11 +981,11 @@ This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then {{ref:thm-
     },
     "g-11f": {
       kind: "practice", slug: "2011-fermat-contest-20", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From $ac=b^2$ we get $abc=b^3=46656=36^3$. So $b=36$, and $a+c=114-36=78$, choice (A).`
+      solution: String.raw`From $ac=b^2$ we get $abc=b^3=46{,}656=36^3$. So $b=36$, and $a+c=114-36=78$, choice (A).`
     },
     "g-09b": {
       kind: "practice", slug: "2009-amc-12b-12", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`From the fifth to the eighth term there are three steps: $r^3=\frac{8!}{7!}=8$, so $r=2$. Here $7!=1\cdot2\cdots7=5040$. The first term is $\frac{5040}{2^4}=315$, choice (E).`
+      solution: String.raw`From the fifth to the eighth term there are three steps: $r^3=\frac{8!}{7!}=8$, so $r=2$. Here $7!=1\cdot2\cdots7=5{,}040$. The first term is $\frac{5{,}040}{2^4}=315$, choice (E).`
     },
     "g-13l": {
       kind: "practice", slug: "2013-lehigh-math-contest-13", answer: "3", prompt: "Enter a number.",
@@ -1055,7 +1055,7 @@ The start is $2$ grams, so after $n$ aliens the total is $2\cdot3^n$. This passe
       hints: [String.raw`What does the arithmetic sequence at the end tell you about Betty's peanuts?`],
       solution: String.raw`They eat $5+9+25=39$ peanuts, so $405$ are left. The three numbers are arithmetic, so the middle one is $\frac{405}3=135$. Betty had $135+9=144$ before.
 
-So Alex and Charlie had $a+c=444-144=300$ and $ac=144^2=20{,}736$. The difference satisfies $(c-a)^2=300^2-4\cdot20736=7056=84^2$. So $a=\frac{300-84}2=108$ and $c=192$. At the end the numbers are $103,135,167$, which is arithmetic. Alex had $108$ peanuts.`
+So Alex and Charlie had $a+c=444-144=300$ and $ac=144^2=20{,}736$. The difference satisfies $(c-a)^2=300^2-4\cdot20{,}736=7{,}056=84^2$. So $a=\frac{300-84}2=108$ and $c=192$. At the end the numbers are $103,135,167$, which is arithmetic. Alex had $108$ peanuts.`
     },
     "c-tel": {
       kind: "checkpoint",
@@ -1100,7 +1100,7 @@ Now add with the formulas for $n=9$:
 $$\begin{aligned}\sum_{k=1}^9k^2&=\frac{9\cdot10\cdot19}6=285,\\\sum_{k=1}^9k&=45.\end{aligned}$$
 The value is $12\cdot285-6\cdot45+9=3159$, choice (D).
 
-Another way uses the sum of cubes. All cubes up to $18^3$ have the sum $171^2$. The even ones have the sum $8\cdot45^2$ and are added, the odd ones are subtracted. So the value is $2\cdot8\cdot45^2-171^2=32400-29241=3159$.`
+Another way uses the sum of cubes. All cubes up to $18^3$ have the sum $171^2$. The even ones have the sum $8\cdot45^2$ and are added, the odd ones are subtracted. So the value is $2\cdot8\cdot45^2-171^2=32{,}400-29{,}241=3159$.`
     },
     "t-85j": {
       kind: "practice", slug: "1985-ajhsme-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1176,8 +1176,8 @@ Another way uses the sum of cubes. All cubes up to $18^3$ have the sum $171^2$. 
     },
     "t-16m": {
       kind: "practice", slug: "2016-mbmt-upper-algebra-5", answer: "84575", prompt: "Enter a number.",
-      solution: String.raw`The products are $(50+k)(50-k)=2500-k^2$ for $k=0,1,\dots,50$. There are $51$ of them. So the sum is
-$$\begin{aligned}51\cdot2500-\frac{50\cdot51\cdot101}6&=127500-42925\\&=84575.\end{aligned}$$`
+      solution: String.raw`The products are $(50+k)(50-k)=2{,}500-k^2$ for $k=0,1,\dots,50$. There are $51$ of them. So the sum is
+$$\begin{aligned}51\cdot2{,}500-\frac{50\cdot51\cdot101}6&=127{,}500-42{,}925\\&=84{,}575.\end{aligned}$$`
     },
     "t-11c": {
       kind: "practice", slug: "2011-columbus-state-tournament-15", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1185,7 +1185,7 @@ $$\begin{aligned}51\cdot2500-\frac{50\cdot51\cdot101}6&=127500-42925\\&=84575.\e
     },
     "t-11d": {
       kind: "practice", slug: "2011-columbus-state-tournament-22", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The conjugate gives $\frac1{\sqrt{k+1}+\sqrt k}=\sqrt{k+1}-\sqrt k$. So $S_n=\sqrt{n+1}-1$. We need $\sqrt{n+1}\ge101$, so $n+1\ge10201$ and $n\ge10200$, choice (A).`
+      solution: String.raw`The conjugate gives $\frac1{\sqrt{k+1}+\sqrt k}=\sqrt{k+1}-\sqrt k$. So $S_n=\sqrt{n+1}-1$. We need $\sqrt{n+1}\ge101$, so $n+1\ge10{,}201$ and $n\ge10{,}200$, choice (A).`
     },
     "t-26a": {
       kind: "practice", slug: "2026-amc-12b-6", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1213,9 +1213,9 @@ This is $650+78-12=716$.`
       hints: [String.raw`What is the average at the end of a complete group of equal numbers?`],
       solution: String.raw`After the complete group of the number $m$ we have $\frac{m(m+1)}2$ numbers with the sum $1^2+2^2+\dots+m^2$. The average is $\frac{m(m+1)(2m+1)}6\div\frac{m(m+1)}2=\frac{2m+1}3$.
 
-For $m=22$ this is $\frac{45}3=15$, and for $m=23$ it is $\frac{47}3$. We want $\frac{46}3$, so we stop inside the group of the number $23$. After the group of $22$ there are $253$ numbers with the sum $253\cdot15=3795$. Add $j$ times the number $23$:
-$$\frac{3795+23j}{253+j}=\frac{46}3.$$
-This gives $11385+69j=11638+46j$, so $23j=253$ and $j=11$. The answer is $n=264$.`
+For $m=22$ this is $\frac{45}3=15$, and for $m=23$ it is $\frac{47}3$. We want $\frac{46}3$, so we stop inside the group of the number $23$. After the group of $22$ there are $253$ numbers with the sum $253\cdot15=3{,}795$. Add $j$ times the number $23$:
+$$\frac{3{,}795+23j}{253+j}=\frac{46}3.$$
+This gives $11{,}385+69j=11{,}638+46j$, so $23j=253$ and $j=11$. The answer is $n=264$.`
     },
     "c-rec": {
       kind: "checkpoint",
@@ -1229,16 +1229,16 @@ This gives $11385+69j=11638+46j$, so $23j=253$ and $j=11$. The answer is $n=264$
       title: "Can the machine show this number?",
       problem: String.raw`A machine starts with the number $2$. In each step it doubles the number and adds $3$.
 
-Which number does it show after six steps? Can it ever show $1277$? Can it ever show $1278$? Find a test that works for every positive integer.`,
+Which number does it show after six steps? Can it ever show $1{,}277$? Can it ever show $1{,}278$? Find a test that works for every positive integer.`,
       solution: String.raw`The first numbers are $2,7,17,37,\dots$ The fixed number satisfies $c=2c+3$, so $c=-3$. The distance from $-3$ is the number plus $3$: $5,10,20,40,\dots$ It doubles in each step. So after $n$ steps the machine shows
 $$5\cdot2^n-3.$$
 {{ref:thm-one}} confirms it: for $n=0$ we get $2$, and $2(5\cdot2^n-3)+3=5\cdot2^{n+1}-3$.
 
 After six steps it shows $5\cdot64-3=317$.
 
-A number $T$ occurs exactly when $\frac{T+3}5$ is one of the numbers $1,2,4,8,\dots$ For $T=1277$ we get $\frac{1280}5=256=2^8$, so the machine shows $1277$ after eight steps. For $T=1278$ the quotient $\frac{1281}5$ is not an integer, so $1278$ never occurs.
+A number $T$ occurs exactly when $\frac{T+3}5$ is one of the numbers $1,2,4,8,\dots$ For $T=1{,}277$ we get $\frac{1{,}280}5=256=2^8$, so the machine shows $1{,}277$ after eight steps. For $T=1{,}278$ the quotient $\frac{1{,}281}5$ is not an integer, so $1{,}278$ never occurs.
 
-A list of numbers would answer the question about $1277$, too. But only the formula gives a test for every $T$.`
+A list of numbers would answer the question about $1{,}277$, too. But only the formula gives a test for every $T$.`
     },
     "ex-01f": {
       kind: "example", slug: "2001-fermat-contest-23",
@@ -1550,7 +1550,7 @@ So $B=\frac4{(1-x)(1-10x)}$. The condition $B=4A$ becomes $\frac1{1-10x}=4$. So 
     "i-05i": {
       kind: "practice", slug: "2005-aime-ii-3", answer: "802", prompt: "Enter a number.",
       hints: [String.raw`The two sums have the denominators $1-r$ and $1-r^2$. What do these denominators have in common?`],
-      solution: String.raw`Let $a$ be the first term. The sums are $\frac a{1-r}=2005$ and $\frac{a^2}{1-r^2}=20050$. Their quotient is $\frac a{1+r}=10$. So
+      solution: String.raw`Let $a$ be the first term. The sums are $\frac a{1-r}=2005$ and $\frac{a^2}{1-r^2}=20{,}050$. Their quotient is $\frac a{1+r}=10$. So
 $$2005(1-r)=a=10(1+r).$$
 This gives $1995=2015r$ and $r=\frac{1995}{2015}=\frac{399}{403}$. Since $399=3\cdot7\cdot19$ and $403=13\cdot31$, the fraction is in lowest terms. So $m+n=802$.`
     },
@@ -1592,11 +1592,11 @@ For example, $r_1=\frac13$ and $r_2=\frac23$ belong to $a=\frac29$.`
     },
     "r-20t": {
       kind: "practice", slug: "2020-amc-10a-8", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All numbers from $1$ to $200$ have the sum $\frac{200\cdot201}2=20100$. The multiples of $4$ are subtracted instead of added, so we lose them twice. Their sum is $4\cdot\frac{50\cdot51}2=5100$. The result is $20100-10200=9900$, choice (B).`
+      solution: String.raw`All numbers from $1$ to $200$ have the sum $\frac{200\cdot201}2=20{,}100$. The multiples of $4$ are subtracted instead of added, so we lose them twice. Their sum is $4\cdot\frac{50\cdot51}2=5{,}100$. The result is $20{,}100-10{,}200=9{,}900$, choice (B).`
     },
     "r-05l": {
       kind: "practice", slug: "2005-lehigh-math-contest-19", answer: "1000", prompt: "Enter a number.",
-      solution: String.raw`The first nine groups contain $1+2+\dots+9=45$ odd numbers, and the first ten contain $55$. The first $n$ odd numbers have the sum $n^2$. So the tenth group has the sum $55^2-45^2=10\cdot100=1000$. In general the $n$th group has the sum $n^3$.`
+      solution: String.raw`The first nine groups contain $1+2+\dots+9=45$ odd numbers, and the first ten contain $55$. The first $n$ odd numbers have the sum $n^2$. So the tenth group has the sum $55^2-45^2=10\cdot100=1{,}000$. In general the $n$th group has the sum $n^3$.`
     },
     "r-24b": {
       kind: "practice", slug: "2024-bmt-algebra-3", answer: "-22", prompt: "Enter a number.",
@@ -1660,7 +1660,7 @@ For $a=1$ this is $9$ for every $n$. For any other $a$ it changes: the value $c$
     "r-14t": {
       kind: "practice", slug: "2014-amc-10a-24", answer: "A", prompt: "Enter the letter of your choice.",
       hints: [String.raw`Every number up to the answer is either listed or skipped. How many are skipped?`],
-      solution: String.raw`After $n$ iterations $4+5+\dots+(n+3)=\frac{n(n+7)}2$ numbers are listed. For $n=996$ this is $\frac{996\cdot1003}2=499{,}494$. For $n=997$ it is $\frac{997\cdot1004}2=500{,}494$, which is too many. So the $500{,}000$th number belongs to iteration $997$. Before it, $1+2+\dots+996=\frac{996\cdot997}2=496{,}506$ numbers were skipped.
+      solution: String.raw`After $n$ iterations $4+5+\dots+(n+3)=\frac{n(n+7)}2$ numbers are listed. For $n=996$ this is $\frac{996\cdot1{,}003}2=499{,}494$. For $n=997$ it is $\frac{997\cdot1{,}004}2=500{,}494$, which is too many. So the $500{,}000$th number belongs to iteration $997$. Before it, $1+2+\dots+996=\frac{996\cdot997}2=496{,}506$ numbers were skipped.
 
 Up to our number there are $500{,}000$ listed and $496{,}506$ skipped integers. So it is $996{,}506$, choice (A).`
     },
@@ -1735,7 +1735,7 @@ This means $u_{i+1}=u_i^2$. Each step squares. We start with $u_1=2^{-1/4}$, and
 The term becomes
 $$\frac1{2^a3^{a+i}5^{a+i+j}}=\frac1{30^a}\cdot\frac1{15^i}\cdot\frac1{5^j}.$$
 So the sum is a product of three geometric sums. Each has the form $\frac1q+\frac1{q^2}+\cdots=\frac1{q-1}$:
-$$\frac1{29}\cdot\frac1{14}\cdot\frac14=\frac1{1624}.$$`
+$$\frac1{29}\cdot\frac1{14}\cdot\frac14=\frac1{1{,}624}.$$`
     },
     "ch-19h": {
       kind: "practice", slug: "2019-hmmt-november-theme-8", answer: "49/3", prompt: "Enter a fraction.",

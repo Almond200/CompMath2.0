@@ -208,7 +208,7 @@ Algebra II's notation is used without change: $\mathbb R$ and intervals, $f\circ
     "pre-rec": { kind: "checkpoint",
       q: String.raw`Let $a_1=1$ and $a_{n+1}=2a_n+3$. Find $a_{10}$.`,
       answer: "2045",
-      solution: String.raw`The fixed value of the rule is $-3$, and $a_{n+1}+3=2(a_n+3)$ (A2.10). So $a_{10}+3=4\cdot2^9=2048$ and $a_{10}=2045$.` },
+      solution: String.raw`The fixed value of the rule is $-3$, and $a_{n+1}+3=2(a_n+3)$ (A2.10). So $a_{10}+3=4\cdot2^9=2{,}048$ and $a_{10}=2{,}045$.` },
     "pre-amgm": { kind: "checkpoint",
       q: String.raw`Find the least value of $x+\dfrac{32}{x^2}$ for $x>0$.`,
       answer: "6",

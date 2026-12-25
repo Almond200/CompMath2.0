@@ -61,7 +61,7 @@ The two primes are $23$ and $29$, with sum $52$.`
       solution: String.raw`The largest fraction below $\frac{1257}{2009}$ with a bounded denominator is its left neighbor. By {{go:N2.9:thm-neighbors|Farey neighbors}}, a fraction $\frac pq$ with $1257q-2009p=1$ has no fraction between it and $\frac{1257}{2009}$ unless that fraction's denominator is at least $q+2009$. So finding the answer means solving one linear congruence, $1257q\equiv1\pmod{2009}$: $q$ is the {{go:N2.1:def-inverse|inverse}} of $1257$.
 
 First, $2009=7^2\cdot41$ and $1257=3\cdot419$ are coprime, so the inverse exists. The Euclidean algorithm gives
-$$1257\cdot366-2009\cdot229=460062-460061=1.$$
+$$1257\cdot366-2009\cdot229=460{,}062-460{,}061=1.$$
 So $\frac{229}{366}<\frac{1257}{2009}$, and every fraction strictly between them has denominator at least $366+2009>2009$. No element of $S$ is larger than $\frac{229}{366}$, which is in lowest terms because $229$ and $366$ satisfy an equation with right side $1$. So $p_0+q_0=229+366=595$.`
     },
     "rv-pumac08": {
@@ -101,7 +101,7 @@ The prime $7$ divides $d\cdot10^k$ and is coprime to $10$, so $7\mid d$, and sin
 $$\sigma\left(37^p\right)=1+37+\cdots+37^p=\frac{37^{p+1}-1}{36}.$$
 If $p$ is not $2$, $3$ or $37$, then $p\nmid36$, so $p$ divides this exactly when $p\mid37^{p+1}-1$. By Fermat, $37^{p+1}=37^p\cdot37\equiv37^2$, so the condition is $p\mid37^2-1=2^3\cdot3^2\cdot19$, that is, $p=19$.
 
-The three exceptions fail. For $p=2$, both factors are odd: $1+37+37^2=1407$ and $2^{38}-1$. For $p=3$, $37\equiv1$ gives $\sigma\left(37^3\right)\equiv4\equiv1\pmod3$. For $p=37$, $S_{37}=\sigma\left(37^{74}\right)\equiv1\pmod{37}$. So the only prime is $19$, and the sum is $19$.`
+The three exceptions fail. For $p=2$, both factors are odd: $1+37+37^2=1{,}407$ and $2^{38}-1$. For $p=3$, $37\equiv1$ gives $\sigma\left(37^3\right)\equiv4\equiv1\pmod3$. For $p=37$, $S_{37}=\sigma\left(37^{74}\right)\equiv1\pmod{37}$. So the only prime is $19$, and the sum is $19$.`
     },
     "rv-aime10": {
       kind: "review", slug: "2010-aime-i-5", uses: ["N2.7", "N2.8"],
@@ -154,16 +154,16 @@ so $e=990$.`
 - If $n\equiv2\pmod4$, there are none.
 - If $n=4m$, both factors must be even, $d=2d'$ and $e=2e'$ with $d'e'=m$, so there are $\left\lfloor\frac{\tau(m)}2\right\rfloor$.
 
-So we need $\tau(n)\ge24$ for odd $n$, or $\tau(m)\ge24$ for $n=4m$. The least $m$ with $24$ divisors is $360=2^3\cdot3^2\cdot5$, giving $n=1440$. The least odd number with at least $24$ divisors is $3^2\cdot5\cdot7\cdot11=3465$, which is larger. So $n=1440$.`
+So we need $\tau(n)\ge24$ for odd $n$, or $\tau(m)\ge24$ for $n=4m$. The least $m$ with $24$ divisors is $360=2^3\cdot3^2\cdot5$, giving $n=1{,}440$. The least odd number with at least $24$ divisors is $3^2\cdot5\cdot7\cdot11=3{,}465$, which is larger. So $n=1{,}440$.`
     },
     "rv-aime13": {
       kind: "review", slug: "2013-aime-ii-6", uses: ["N2.7", "N2.8"],
       answer: "282", prompt: "Enter $N$.",
       solution: String.raw`A block of $1000$ integers misses every square only if the gap around it, $(k+1)^2-k^2=2k+1$ ({{go:N2.7.1|consecutive squares}}), exceeds $1000$. That bounds $k\ge500$ from below, and from there the squares can be tracked block by block.
 
-For $k\le499$ the gaps are at most $999$, so every block below $250000$ contains a square. For $k=500+j$,
+For $k\le499$ the gaps are at most $999$, so every block below $250{,}000$ contains a square. For $k=500+j$,
 $$(500+j)^2=1000(250+j)+j^2,$$
-so $(500+j)^2$ lies in block $250+j+\left\lfloor\frac{j^2}{1000}\right\rfloor$. As $j$ goes up by $1$, the block number goes up by $1$ until $\left\lfloor\frac{j^2}{1000}\right\rfloor$ jumps, which first happens from $j=31$ ($961$) to $j=32$ ($1024$). So $531^2=281961$ lies in block $281$ and $532^2=283024$ in block $283$, and block $282$, from $282000$ to $282999$, contains no square. So $N=282$.`
+so $(500+j)^2$ lies in block $250+j+\left\lfloor\frac{j^2}{1000}\right\rfloor$. As $j$ goes up by $1$, the block number goes up by $1$ until $\left\lfloor\frac{j^2}{1000}\right\rfloor$ jumps, which first happens from $j=31$ ($961$) to $j=32$ ($1024$). So $531^2=281{,}961$ lies in block $281$ and $532^2=283{,}024$ in block $283$, and block $282$, from $282{,}000$ to $282{,}999$, contains no square. So $N=282$.`
     },
     "rv-aime04": {
       kind: "review", slug: "2004-aime-ii-8", uses: ["N2.4", "N2.11"],
@@ -203,9 +203,9 @@ So the number of pairs is $4\cdot11\cdot23=1012$.`
       answer: "1311/2017", prompt: "Enter the fraction.",
       solution: String.raw`Let $M=2025!$. A remainder modulo $M$ is found one prime power at a time. For every prime power $q^e$ exactly dividing $M$ with $q\ne2017$, both $q^{e-1}$ and $q-1$ divide $M$ and are coprime, so $\varphi\left(q^e\right)\mid M$, and {{go:N2.2:thm-euler|Euler's theorem}} gives $2017^M\equiv1\pmod{q^e}$. Only the factor $2017$ is left, and there the {{go:N2.1:thm-crt|Chinese remainder theorem}} and {{go:N2.3:thm-wilson|Wilson's theorem}} finish the job.
 
-Let $A=\frac M{2017}$, which is coprime to $2017$. The work so far says $r\equiv0\pmod A$, and modulo $2017$, $r\equiv0-1=-1$. So $r=At$ with $0\le t<2017$ and $At\equiv-1\pmod{2017}$. Modulo $2017$, Wilson's theorem gives $2016!\equiv-1$, and $2018\cdot2019\cdots2025\equiv8!=40320\equiv-20$, so
+Let $A=\frac M{2017}$, which is coprime to $2017$. The work so far says $r\equiv0\pmod A$, and modulo $2017$, $r\equiv0-1=-1$. So $r=At$ with $0\le t<2017$ and $At\equiv-1\pmod{2017}$. Modulo $2017$, Wilson's theorem gives $2016!\equiv-1$, and $2018\cdot2019\cdots2025\equiv8!=40{,}320\equiv-20$, so
 $$A=2016!\cdot2018\cdots2025\equiv(-1)(-20)=20.$$
-Since $20\cdot706=14120=7\cdot2017+1$, $20^{-1}\equiv706$, and $t\equiv-706\equiv1311$. Then
+Since $20\cdot706=14{,}120=7\cdot2017+1$, $20^{-1}\equiv706$, and $t\equiv-706\equiv1311$. Then
 $$\frac r{2025!}=\frac{At}{2017A}=\frac{1311}{2017}.$$`
     },
     "rv-cmimc16": {
@@ -225,7 +225,7 @@ CMIMC's published answer, $833$, counts $0$ and $1$ as well.`
 As $x$ runs over all residues, so does $2x+1$, and $r\mapsto4r+1$ is a bijection, so $\psi(n)=s(n)$, the number of squares modulo $n$. Modulo $p^k$ with $p$ odd, $x^2\equiv y^2$ for units exactly when $\left(xy^{-1}\right)^2\equiv1$, that is, $x\equiv\pm y$, so there are $\frac{\varphi\left(p^k\right)}2$ unit squares. A square $x^2$ with $p\mid x$ is $p^2$ times a square modulo $p^{k-2}$. So for $k\ge2$
 $$s\left(p^k\right)=\frac{\varphi\left(p^k\right)}2+s\left(p^{k-2}\right),$$
 with $s(1)=1$ and $s(p)=\frac{p+1}2$. This gives $1,2,4,11,31$ for $3^0,\dots,3^4$, with sum $49$, and $1,3,11,53,261$ for $5^0,\dots,5^4$, with sum $329$. Since $s$ is multiplicative, the double sum is
-$$49\cdot329=16121=7^3\cdot47,$$
+$$49\cdot329=16{,}121=7^3\cdot47,$$
 and the sum of its distinct prime factors is $7+47=54$.`
     },
     "rv-pumac18": {

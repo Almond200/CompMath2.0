@@ -492,9 +492,9 @@ The sides $14$, $5$, $16$ form a triangle, and the relation is linear in $a$, so
       title: String.raw`A balanced center in space`,
       solution: String.raw`__A box.__ Opposite edges are equal in pairs, so the tetrahedron sits in a box with its edges as face diagonals (G3.11.3). With box edges $p$, $q$, $r$,
 $$\begin{aligned}p^2+q^2&=52^2,\\q^2+r^2&=28^2,\\r^2+p^2&=44^2.\end{aligned}$$
-Adding, $p^2+q^2+r^2=2712$, so $p^2=1928$, $q^2=776$ and $r^2=8$.
+Adding, $p^2+q^2+r^2=2{,}712$, so $p^2=1{,}928$, $q^2=776$ and $r^2=8$.
 
-__A candidate.__ Symmetry suggests the center $G$ of the box. With $G$ at the origin and the box edges along the axes, the vertices are $\tfrac12(p,q,r)$, $\tfrac12(p,-q,-r)$, $\tfrac12(-p,q,-r)$ and $\tfrac12(-p,-q,r)$ ({{ref:fig:balance}}). Each is at distance $\tfrac12\sqrt{2712}=\sqrt{678}$ from $G$.
+__A candidate.__ Symmetry suggests the center $G$ of the box. With $G$ at the origin and the box edges along the axes, the vertices are $\tfrac12(p,q,r)$, $\tfrac12(p,-q,-r)$, $\tfrac12(-p,q,-r)$ and $\tfrac12(-p,-q,r)$ ({{ref:fig:balance}}). Each is at distance $\tfrac12\sqrt{2{,}712}=\sqrt{678}$ from $G$.
 
 __The certificate.__ The four position vectors add to zero and have equal lengths, so the four unit vectors from $G$ toward the vertices add to zero. By {{ref:space}}, $G$ minimizes $f$, and the least value is
 $$f(G)=4\sqrt{678}.$$
@@ -532,8 +532,8 @@ Then $r_i-r_o=\tfrac{33}4-\tfrac{33}7=\tfrac{99}{28}$, and $m+n=\boxed{127}$.`
       solution: String.raw`__The bisecting plane.__ Each sphere touches both $\mathcal P$ and $\mathcal Q$, so its center is equidistant from them and lies on the half-plane bisecting the dihedral angle between them. Let that angle be $\varphi$. A center at distance $d$ from $\ell$ has radius $d\sin\tfrac\varphi2$.
 
 __The planar figure.__ In the bisecting half-plane, take $\ell$ as the horizontal axis. The two large centers are at the same distance $d_1=\dfrac{36}{\sin\varphi/2}$ from $\ell$ and $72$ apart, at $(\pm36,d_1)$. The small center is $49$ from each, so it is on the perpendicular bisector, at $(0,d_3)$ with $d_3=\dfrac{13}{\sin\varphi/2}$. Then $36^2+(d_1-d_3)^2=49^2$, so
-$$d_1-d_3=\sqrt{1105}=\frac{23}{\sin\varphi/2},$$
-and $\sin\tfrac\varphi2=\tfrac{23}{\sqrt{1105}}$, $\cos\tfrac\varphi2=\tfrac{24}{\sqrt{1105}}$.
+$$d_1-d_3=\sqrt{1{,}105}=\frac{23}{\sin\varphi/2},$$
+and $\sin\tfrac\varphi2=\tfrac{23}{\sqrt{1{,}105}}$, $\cos\tfrac\varphi2=\tfrac{24}{\sqrt{1{,}105}}$.
 
 __Back to space.__ The small sphere touches $\mathcal P$ at the foot of its center. In the section perpendicular to $\ell$ through that center ({{ref:fig:wedge}}), the foot is at distance $13\cot\tfrac\varphi2=13\cdot\tfrac{24}{23}=\tfrac{312}{23}$ from $\ell$. So $m+n=\boxed{335}$.
 
@@ -653,13 +653,13 @@ So $m+n=\boxed{23}$.`
       title: String.raw`Inversion or coordinates`,
       solution: String.raw`__The general tool.__ The circle $\omega$ is the $C$-mixtilinear incircle. The [[sqrt-bc-inversion]] at $C$ (inversion of radius $\sqrt{ab}$ followed by reflection in the bisector of $\angle C$) swaps $A$ and $B$, keeps the pair of lines $CA$, $CB$, and maps the circumcircle to line $AB$ (G3.9.2). A circle inside the angle, tangent to both lines and to the circumcircle, goes to a circle tangent to both lines and to line $AB$ on the far side of $AB$: the $C$-excircle. The point where $\omega$ touches $CA$ is at distance $\rho\cot\tfrac C2$ from $C$, and it goes to the point where the excircle touches line $CB$, at distance $s$ from $C$. Distances from $C$ multiply to $ab$, so
 $$\rho=\frac{ab\tan\frac C2}s.$$
-Here $s=77$ and $ab=33\cdot56=1848$, and the angle $C$ is still needed.
+Here $s=77$ and $ab=33\cdot56=1{,}848$, and the angle $C$ is still needed.
 
-__The plain route.__ Since $33^2+56^2=1089+3136=4225=65^2$, $C=90^\circ$. Put $C=(0,0)$, $A=(56,0)$, $B=(0,33)$. The circumcircle has center $\left(28,\tfrac{33}2\right)$ and radius $\tfrac{65}2$, and $\omega$ has center $(\rho,\rho)$ ({{ref:fig:mixt}}). Internal tangency says
+__The plain route.__ Since $33^2+56^2=1{,}089+3{,}136=4{,}225=65^2$, $C=90^\circ$. Put $C=(0,0)$, $A=(56,0)$, $B=(0,33)$. The circumcircle has center $\left(28,\tfrac{33}2\right)$ and radius $\tfrac{65}2$, and $\omega$ has center $(\rho,\rho)$ ({{ref:fig:mixt}}). Internal tangency says
 $$(28-\rho)^2+\left(\tfrac{33}2-\rho\right)^2=\left(\tfrac{65}2-\rho\right)^2.$$
 The constant terms cancel, because $28^2+\left(\tfrac{33}2\right)^2=\left(\tfrac{65}2\right)^2$, leaving $\rho^2-24\rho=0$. So $\rho=\boxed{24}$; the root $\rho=0$ is the point $C$.
 
-__Which to use.__ The inversion gives $\rho=\tfrac{1848}{77}\tan45^\circ=24$ as well, but it needed three facts to set up. The right angle, which the general tool never used, made the coordinates almost free.`
+__Which to use.__ The inversion gives $\rho=\tfrac{1{,}848}{77}\tan45^\circ=24$ as well, but it needed three facts to set up. The right angle, which the general tool never used, made the coordinates almost free.`
     },
     "c-plain": {
       kind: "checkpoint",
@@ -928,7 +928,7 @@ closest to $0.2$, choice $\boxed{\text{C}}$.
       slug: "2026-aime-i-3",
       answer: "79",
       solution: String.raw`A sphere of radius $42$ resting on the disk at $P$ has its center $42$ above $P$. It lies inside the hemisphere exactly when its center is within $200-42=158$ of the common center $O$, since the flat face of the hemisphere is the disk itself ({{ref:fig:aime26}}). So $OP^2+42^2\le158^2$, that is, $OP^2\le158^2-42^2=116\cdot200$. The region is a disk, and
-$$\frac{[\mathcal T]}{\pi\cdot200^2}=\frac{23200}{40000}=\frac{29}{50},$$
+$$\frac{[\mathcal T]}{\pi\cdot200^2}=\frac{23{,}200}{40{,}000}=\frac{29}{50},$$
 so $p+q=\boxed{79}$.
 
 {{fig:aime26}}`
@@ -1128,7 +1128,7 @@ $$\tfrac7{10}QR^2=PQ\cdot QR=AQ\cdot QB=3t^2,$$
 so $QR^2=\tfrac{30}7t^2$ and $h^2=QR^2-QM^2=\tfrac{23}7t^2$. The chord through $R$ perpendicular to $AB$ is a diameter, so $h(34-h)=AM^2=4t^2=\tfrac{28}{23}h^2$. Then $34=\tfrac{51}{23}h$, $h=\tfrac{46}3$, and $t^2=\tfrac{644}9$.
 
 __The circumradius.__ $AR^2=4t^2+h^2=\tfrac{51}7t^2$, and $[AQR]=\tfrac12\cdot3t\cdot h$. So
-$$\begin{aligned}\frac{AQ\cdot QR\cdot AR}{4[AQR]}&=\frac{\sqrt{1530}}7\cdot\frac{t^2}{2h}\\&=\frac{\sqrt{1530}}{46}\,h=\boxed{\sqrt{170}}.\end{aligned}$$
+$$\begin{aligned}\frac{AQ\cdot QR\cdot AR}{4[AQR]}&=\frac{\sqrt{1{,}530}}7\cdot\frac{t^2}{2h}\\&=\frac{\sqrt{1{,}530}}{46}\,h=\boxed{\sqrt{170}}.\end{aligned}$$
 
 {{fig:hmmt17}}`
     },
@@ -1219,7 +1219,7 @@ giving $d_x^2=30$, $d_y^2=19$, $d_z^2=6$. Since $n_x^2+n_y^2+n_z^2=1$,
 $$\frac1{D^2}=\frac1{d_x^2}+\frac1{d_y^2}+\frac1{d_z^2}=\frac{19+30+95}{570}=\frac{24}{95}.$$
 So $D=\boxed{\sqrt{\dfrac{95}{24}}}$, about $1.99$.
 
-__A box with this section.__ The box with half-edges $\sqrt{600}$, $\sqrt{1900}$, $\sqrt{3000}$ and a plane at this distance has the six sides $45,66,63,55,54,77$ in order.
+__A box with this section.__ The box with half-edges $\sqrt{600}$, $\sqrt{1{,}900}$, $\sqrt{3{,}000}$ and a plane at this distance has the six sides $45,66,63,55,54,77$ in order.
 
 {{fig:hmmt25}}`
     }

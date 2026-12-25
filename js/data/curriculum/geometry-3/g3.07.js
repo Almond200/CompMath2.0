@@ -767,7 +767,7 @@ By {{ref:isotomic}}, its isotomic conjugate is $N=(s-a:s-b:s-c)$, the __Nagel po
 
 {{fig:sym}}`,
       solution: String.raw`The reflected median is the symmedian from $A$, which passes through $K=(a^2:b^2:c^2)=(196:225:169)$ ({{ref:fig:sym}}). It meets $BC$ at $D=(0:225:169)$. The weight of $B$ is proportional to $DC$, so $BD:DC=169:225=c^2:b^2$, and
-$$BD=14\cdot\frac{169}{394}=\frac{1183}{197}.$$
+$$BD=14\cdot\frac{169}{394}=\frac{1{,}183}{197}.$$
 Since $c<b$, the symmedian meets $BC$ nearer to $B$ than the median does.`
     },
     "c-side": {
@@ -830,8 +830,8 @@ and $m+n=\boxed{113}$ ({{ref:fig:pumac18}}).
       solution: String.raw`Write $S_A=\tfrac12(b^2+c^2-a^2)$, and similarly $S_B$, $S_C$. The foot of the altitude from $A$ is $(0:S_C:S_B)$, so the altitude from $A$ is the set of points with $y:z=\tfrac1{S_B}:\tfrac1{S_C}$. The same holds for the other altitudes, so
 $$\begin{gathered}H=\Bigl(\frac1{S_A}:\frac1{S_B}:\frac1{S_C}\Bigr),\\Q=(a^2S_A:b^2S_B:c^2S_C).\end{gathered}$$
 Here $a=14$, $b=15$, $c=13$, so $S_A=99$, $S_B=70$, $S_C=126$, and
-$$Q=(19404:15750:21294).$$
-The sum is $56448$, so $[QBC]/[ABC]=\tfrac{19404}{56448}=\boxed{\tfrac{11}{32}}$.
+$$Q=(19{,}404:15{,}750:21{,}294).$$
+The sum is $56{,}448$, so $[QBC]/[ABC]=\tfrac{19{,}404}{56{,}448}=\boxed{\tfrac{11}{32}}$.
 
 Since $S_A=bc\cos A$, dividing each weight of $Q$ by $abc$ gives $(a\cos A:b\cos B:c\cos C)=(\sin2A:\sin2B:\sin2C)$. These are the weights of the circumcenter, because $[OBC]=\tfrac12R^2\sin2A$. So $Q=O$ ({{ref:fig:HO}}).
 
@@ -1024,7 +1024,7 @@ that is, $x-2y+z=0$ ({{ref:fig:rline}}). With $x=0$ this gives $z=2y$, so $X=(0:
 {{fig:rcircle}}`,
       answer: "18/23",
       solution: String.raw`$D=(0:25:16)$, so $m=25$, $n=16$, and the second point has
-$$a^2mn\,s+(b^2n+c^2m)=14400s+800=0,$$
+$$a^2mn\,s+(b^2n+c^2m)=14{,}400s+800=0,$$
 so $s=-\tfrac1{18}$ ({{ref:fig:rcircle}}).
 Then $X=(1:-\tfrac{25}{18}:-\tfrac{16}{18})=(18:-25:-16)$, with sum $-23$. Its first normalized weight is $-\tfrac{18}{23}$. The first weight is $1$ at $A$ and $0$ at $D$, so
 $$\frac{DX}{AD}=\boxed{\frac{18}{23}}.$$`
