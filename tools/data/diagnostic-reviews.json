@@ -2945,7 +2945,7 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "Stanford gives 39. A search over all digit pairs for every base 2 to 100 finds exactly 39 neat bases, and they are exactly the non-squarefree integers in that range.",
+    "verification": "Stanford gives 39. A search over all digit pairs for every base 2 to 100 finds exactly 39 neat bases, and they are exactly the non-squarefree integers in that range. Solved again on 2026-12-25 with the same result; a doubled-looking \"by by\" in the first exercise was reworded.",
     "sources": [
       "https://www.stanfordmathtournament.com/pdfs/smt2013/advanced-solutions.pdf"
     ],
@@ -10855,5 +10855,21 @@
       "elo": 2050,
       "reason": "900 to 2050. Solved again and compared with AMC problems of the same kind when ten contests moved onto the AMC scale."
     }
+  },
+  "2004-amc-10b-21": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listing both progressions by computer gives 286 common terms, the first 16 and the last 6001, and 3722 numbers in the union (A). The explanation gave the last common term as 5995; corrected to 6001.",
+    "sources": []
+  },
+  "2014-aime-ii-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Running the recursion by computer reaches 2090 for the first time at t=149. The explanation's wording of the matching was corrected.",
+    "sources": []
   }
 }

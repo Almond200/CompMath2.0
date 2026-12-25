@@ -2205,7 +2205,7 @@
   );
   add("corner-circle-chain",
     { q: String.raw`Circles fill a right angle, each touching both sides and the one before. The first has radius $1$. Find the second.`,
-      s: String.raw`The half-angle is $45^\circ$, so the ratio is $\frac{1 + \sin45^\circ}{1 - \sin45^\circ} = \frac{2 + \sqrt2}{2 - \sqrt2} = 3 + 2\sqrt2$, and the second radius is $3 + 2\sqrt2 \approx 5.83$. Check: the centers are $\sqrt2$ and $\sqrt2(3 + 2\sqrt2)$ from the corner, which differ by $2 + 2\sqrt2 = 1 + (3 + 2\sqrt2)$.` }
+      s: String.raw`The half-angle is $45^\circ$, so the ratio is $\frac{1 + \sin45^\circ}{1 - \sin45^\circ} = \frac{2 + \sqrt2}{2 - \sqrt2} = 3 + 2\sqrt2$, and the second radius is $3 + 2\sqrt2 \approx 5.83$. Check: the centers are $\sqrt2$ and $\sqrt2(3 + 2\sqrt2)$ from the corner, which differ by $4 + 2\sqrt2 = 1 + (3 + 2\sqrt2)$.` }
   );
   add("caseys-theorem",
     { q: String.raw`Shrink all four circles in Casey's Theorem to points on a circle. What does it become? Check it on a $3 \times 4$ rectangle.`,

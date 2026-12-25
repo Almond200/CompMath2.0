@@ -1,5 +1,12 @@
 # Changelog
 
+**Quick content fixes, part 1 (Claude, 2026-12-25; owner's request).**
+
+- *Wrong math in a line, final answers unchanged:* the class count in C3.7's example on words of length 12 (the first fraction is 2/1, so the sum is 17), the closing check in Corner Circle Chain's first practice problem (4 + 2√2), and the last common term in 2004 AMC 10B Problem 21's explanation (6001, not 5995).
+- *Wording:* C2.5, C3.3 and N1.5, 2014 AIME II Problem 15's explanation, 2013 SMT Advanced 6's follow-up, the tooltip on a contest paper's difficulty rank, and "color" in the Pascal's triangle tool.
+- *Follow-ups:* the two AMC and AIME problems got their Mark your mistake questions and register entries. Both answers were recomputed, and both keep their measured ratings.
+- *Study lists:* 14 notes or cards that did not match their section, and Extremal Principle and Probabilistic Method moved to "Something Must Exist".
+
 **One style for choice buttons, and no more waiting for checks (Claude, 2026-12-25; owner's request).**
 
 - Practice's choice buttons were bold and Arena's were regular, a little smaller and gray. Both now have the same semi-bold text, size, color and corners, from one rule in `css/styles.css`.

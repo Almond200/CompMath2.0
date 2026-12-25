@@ -5197,7 +5197,7 @@ window.MATH_REVIEW_GUIDANCE = {
         },
         "starting": {
           "label": "Clearing the fractions",
-          "task": "Multiply x+y/b=kx/y by by and collect the terms containing k."
+          "task": "Multiply both sides of x+y/b=kx/y by the product b·y, then collect the terms containing k."
         },
         "recognition": {
           "label": "Building the digits",
@@ -30727,6 +30727,77 @@ window.MATH_REVIEW_GUIDANCE = {
         "different": {
           "label": "I attempted a different approach.",
           "task": "Compute the time for walks of 10, 15 and 20 km and see which one makes all three arrive together."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2004-amc-10b-21": {
+    "practiceCard": "crt",
+    "insight": "Two arithmetic progressions meet in a third one, whose common difference is the lcm of theirs. The shorter progression decides where it ends.",
+    "check": "The common terms run from 16 to 6001, because 6001 ≤ 6010 < 6022. That is (6001−16)/21+1=286 terms.",
+    "diagnostic": {
+      "question": "Which step in counting the union of the two progressions needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Common terms of two progressions",
+          "task": "Find the numbers that are 1 modulo 3 and 2 modulo 7, and give their common difference.",
+          "card": "crt"
+        },
+        "starting": {
+          "label": "Where each progression ends",
+          "task": "Compute the 2004th term of each progression and say which one is smaller."
+        },
+        "carelessness": {
+          "label": "The number of common terms",
+          "task": "Find the largest number of the form 16+21t that is at most 6010, then count the terms from 16 up to it.",
+          "card": "arithmetic-series"
+        },
+        "connect": {
+          "label": "From two sizes to the union",
+          "task": "Explain why 2004+2004 counts the common terms twice, then correct it.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the terms of the second progression that are at most 6010 and are 1 modulo 3, and compare that number with 286."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-aime-ii-15": {
+    "practiceCard": "base-conversion",
+    "insight": "Read a squarefree number as a binary string, one digit for each prime. Dividing out all the primes below p(x) and multiplying by p(x) is then the carry when 1 is added.",
+    "check": "2090=2·5·11·19 uses the 1st, 3rd, 5th and 8th primes, so t=1+4+16+128=149.",
+    "diagnostic": {
+      "question": "Which step in turning the recursion into binary counting needs practice?",
+      "choices": {
+        "concept": {
+          "label": "What p(x) and X(x) do",
+          "task": "Find p(x), X(x) and the next term for x=1, 2, 3, 6 and 30."
+        },
+        "recognition": {
+          "label": "Seeing the binary pattern",
+          "task": "Write x₀ to x₈ as products of primes, and next to each a string with a 1 for each prime that appears.",
+          "card": "base-conversion"
+        },
+        "starting": {
+          "label": "Why each term is squarefree",
+          "task": "Assume x is squarefree and p(x)=5. Explain why X(x)=6 divides x, and why the next term is squarefree again."
+        },
+        "carelessness": {
+          "label": "Positions of the primes",
+          "task": "List the first eight primes with the powers of two 1, 2, 4 and so on beside them, then add the powers for 2, 5, 11 and 19.",
+          "card": "bijection-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method on x=30: it should first appear at t=7."
         },
         "none": {
           "label": "None of these describes my difficulty."
