@@ -64,7 +64,7 @@ __Residue states.__ When no such shortcut appears, count by states. Start with o
 
 {{item:e-six}}
 
-The 2026 AIME I problem 8 (Number Theory II, N2.11) is the same count: the primes $7,11,13,17$ of $17017$ are $7,11,1,5$ modulo $12$, and since $17\equiv5\equiv7\cdot11$, a divisor $7^a11^b13^c17^d$ is $\equiv7^{a+d}11^{b+d}\pmod{12}$: two parity bits decide the residue. If one of the primes divided $12$, the unit argument would fail, and a table of that prime's residues would be needed, as in {{ref:e-six}}.
+The 2026 AIME I problem 8 (Number Theory II, N2.11) is the same count: the primes $7,11,13,17$ of $17{,}017$ are $7,11,1,5$ modulo $12$, and since $17\equiv5\equiv7\cdot11$, a divisor $7^a11^b13^c17^d$ is $\equiv7^{a+d}11^{b+d}\pmod{12}$: two parity bits decide the residue. If one of the primes divided $12$, the unit argument would fail, and a table of that prime's residues would be needed, as in {{ref:e-six}}.
 
 {{item:e-hmmt16}}
 
@@ -359,7 +359,7 @@ In general $S\left(2^k\right)=\frac{4^k-1}3+1=\frac{4^k+2}3$. For large $N$ the 
       problem: String.raw`Find the sum of the largest odd divisors of $1,2,\dots,100$.`,
       solution: String.raw`By {{ref:oddpart}},
 $$\begin{aligned}S(100)&=50^2+S(50),\\S(50)&=25^2+S(25),\\S(25)&=25+S(24)=25+12^2+S(12),\\S(12)&=6^2+3^2+S(3).\end{aligned}$$
-And $S(3)=1+1+3=5$. So $S(12)=50$, $S(25)=219$, $S(50)=844$ and $S(100)=3344$.`
+And $S(3)=1+1+3=5$. So $S(12)=50$, $S(25)=219$, $S(50)=844$ and $S(100)=3{,}344$.`
     },
     "p-three27": {
       kind: "practice", answer: "274", prompt: "Enter a number.",
@@ -373,7 +373,7 @@ $$\begin{aligned}T(27)&=3\cdot81+3\cdot9+3\cdot1+T(1)\\&=243+27+3+1=274.\end{ali
       title: "A sum of odd parts",
       problem: String.raw`Every positive integer $n$ is $2^a\cdot b$ with $b$ odd in exactly one way. Find the sum of the numbers $b$ for $n=1,2,\dots,63$.`,
       solution: String.raw`The number $b$ is the largest odd divisor of $n$. The odd $n$ contribute $1+3+\dots+63=32^2$. The even $n=2m$ with $m\le31$ contribute the same sum up to $31$, and there the odd numbers give $16^2$. Continuing,
-$$32^2+16^2+8^2+4^2+2^2+1^2=\frac{4^6-1}3=1365.$$`
+$$32^2+16^2+8^2+4^2+2^2+1^2=\frac{4^6-1}3=1{,}365.$$`
     },
     "e-open": {
       kind: "example",
@@ -445,7 +445,7 @@ For $1\le a\le20$ each residue of $a$ modulo $4$ occurs five times. The $b$ in $
 
 __Count by prime.__ For exponent $e$ the pairs $(i,j)$ with $i+j\le e$ number $\binom{e+2}2$: $15$, $6$ and $3$ for $e=4,2,1$. So $15\cdot6\cdot3=270$ positive pairs have $ab\mid720$, and $900-270=630$ do not.
 
-__Signs.__ The problem allows negative integers. The signs of $a$ and $b$ are free, so the answer is $4\cdot630=\boxed{2520}$.`
+__Signs.__ The problem allows negative integers. The signs of $a$ and $b$ are free, so the answer is $4\cdot630=\boxed{2{,}520}$.`
     },
     "p-pumac15": {
       kind: "practice",
@@ -455,7 +455,7 @@ __Signs.__ The problem allows negative integers. The signs of $a$ and $b$ are fr
 
 __Divisibility.__ The product is divisible by $35$ exactly when some $T_{e+1}$ is a multiple of $5$ and some (possibly the same) is a multiple of $7$. With $k=e+1$: $5\mid\frac{k(k+1)}2$ first at $k=4$, and $7\mid\frac{k(k+1)}2$ first at $k=6$; both at once first at $k=14$.
 
-__Least $n$.__ One prime with $e=13$ gives at least $2^{13}=8192$. Two primes with exponents $3$ and $5$ give at least $2^5\cdot3^3=864$; exponents $3$ and $6$ give more. So $n=\boxed{864}$.`
+__Least $n$.__ One prime with $e=13$ gives at least $2^{13}=8{,}192$. Two primes with exponents $3$ and $5$ give at least $2^5\cdot3^3=864$; exponents $3$ and $6$ give more. So $n=\boxed{864}$.`
     },
     "p-bmt23": {
       kind: "practice",
@@ -476,7 +476,7 @@ __Combine.__ $x\equiv1\pmod{77}$ and $x\equiv11\pmod{13}$: $x=1+77t$ with $77\eq
       answer: "248",
       solution: String.raw`__The fractions.__ $1000=2^3\cdot5^3$. If $a$ and $b$ are coprime, each prime divides at most one of them, so $\frac ab=2^x5^y$ with $-3\le x,y\le3$, and each such $(x,y)$ comes from exactly one pair $(a,b)$.
 
-__Factor.__ $S=\sum_x2^x\sum_y5^y=\left(15+\tfrac78\right)\left(156+\tfrac{31}{125}\right)=\frac{127}8\cdot\frac{19531}{125}=\frac{2480437}{1000}$.
+__Factor.__ $S=\sum_x2^x\sum_y5^y=\left(15+\tfrac78\right)\left(156+\tfrac{31}{125}\right)=\frac{127}8\cdot\frac{19{,}531}{125}=\frac{2{,}480{,}437}{1000}$.
 
 Then $S/10=248.04\ldots$, so the answer is $\boxed{248}$.`
     },
@@ -537,8 +537,8 @@ __Add.__ $1-5-6-6-4-5-6+2+4+3=-22$, so the absolute value is $\boxed{22}$.`
     "c-blocks": {
       kind: "checkpoint",
       answer: "62",
-      q: String.raw`How many different values does $\lfloor1000/d\rfloor$ take for $d=1,2,\dots,1000$?`,
-      solution: String.raw`$s=31$, and $s^2+s=992\le1000$, so the values are $1,\dots,31$ and the $31$ different values $\lfloor1000/d\rfloor$ for $d\le31$, the smallest of which is $\lfloor1000/31\rfloor=32$. That is $\boxed{62}$.`
+      q: String.raw`How many different values does $\lfloor1{,}000/d\rfloor$ take for $d=1,2,\dots,1000$?`,
+      solution: String.raw`$s=31$, and $s^2+s=992\le1{,}000$, so the values are $1,\dots,31$ and the $31$ different values $\lfloor1{,}000/d\rfloor$ for $d\le31$, the smallest of which is $\lfloor1{,}000/31\rfloor=32$. That is $\boxed{62}$.`
     },
     "p-lehigh25": {
       kind: "practice",
@@ -579,7 +579,7 @@ __Odd $m$.__ Every divisor is odd, so $h(m)=-\sum_{n\mid m}\varphi(n)=-m$.
 
 __Even $m$.__ Let $o$ be the odd part of $m$. The odd divisors of $m$ are the divisors of $o$, with $\sum\varphi=o$; the even divisors carry the rest, $m-o$. So $h(m)=(m-o)-o=m-2o$.
 
-__Add.__ The odd $m\le64$ give $-(1+3+\dots+63)=-1024$. The even $m=2k$, $k\le32$, give $\sum2k-2\sum_{k\le32}o(k)=1056-2\,O(32)$, where $O(x)=\sum_{k\le x}o(k)$. Splitting off the odd $k$, $O(2y)=y^2+O(y)$, so $O(32)=256+64+16+4+1+O(1)=342$. Total $-1024+1056-684=\boxed{-652}$.`
+__Add.__ The odd $m\le64$ give $-(1+3+\dots+63)=-1{,}024$. The even $m=2k$, $k\le32$, give $\sum2k-2\sum_{k\le32}o(k)=1{,}056-2\,O(32)$, where $O(x)=\sum_{k\le x}o(k)$. Splitting off the odd $k$, $O(2y)=y^2+O(y)$, so $O(32)=256+64+16+4+1+O(1)=342$. Total $-1{,}024+1{,}056-684=\boxed{-652}$.`
     },
     "e-stress": {
       kind: "example",
@@ -632,7 +632,7 @@ $$S(pq)=Q(pq)-p^2Q(q)-q^2Q(p).$$
 __Divide by $\frac{p^2q^2}6$.__ The three terms become $\frac{(n-1)(2n-1)}n=2n-3+\frac1n$, $\frac{(q-1)(2q-1)}q=2q-3+\frac1q$ and $2p-3+\frac1p$. So
 $$\frac{6S}{p^2q^2}=2pq-2p-2q+3-\frac{p+q-1}{pq}.$$
 
-__Read off.__ $\frac{p+q-1}{pq}=\frac{157}{3937}$ is in lowest terms and less than $1$, so $a=2\cdot3937-2\cdot158+3=\boxed{7561}$.`
+__Read off.__ $\frac{p+q-1}{pq}=\frac{157}{3{,}937}$ is in lowest terms and less than $1$, so $a=2\cdot3{,}937-2\cdot158+3=\boxed{7{,}561}$.`
     },
     "p-hmmt24": {
       kind: "practice",
@@ -658,10 +658,10 @@ __The prime $2$.__ For odd $p$, $p+k(p-1)$ is odd. If $n$ were odd, the left sid
 
 __Cases.__ Divide by $4$: $\frac{a+2}4\prod_{p\text{ odd}}\left(1+k_p\frac{p-1}p\right)=3$, with $\frac{a+2}4$ odd.
 - $\frac{a+2}4\ge5$ is too big, since every factor is at least $1$.
-- $\frac{a+2}4=3$, $a=10$: the odd product is $1$, so there are no odd primes: $n=1024$.
+- $\frac{a+2}4=3$, $a=10$: the odd product is $1$, so there are no odd primes: $n=1{,}024$.
 - $\frac{a+2}4=1$, $a=2$: the odd factors multiply to $3$. Each is at least $\frac53$ (at $p=3$), $\frac95$ (at $p=5$), $\frac{13}7,\ldots$, increasing in $k$. Two factors give at least $\frac53\cdot\frac95=3$, with equality only for $3\cdot5$; three give more. One factor: $1+k\frac{p-1}p=3$ needs $p\mid k$, $k=pj$, $j(p-1)=2$, so $p=3$, $k=3$. That gives $n=4\cdot15=60$ and $n=4\cdot27=108$.
 
-The sum is $60+108+1024=\boxed{1192}$.`
+The sum is $60+108+1{,}024=\boxed{1{,}192}$.`
     },
     "e-notmult": {
       kind: "example",
@@ -753,9 +753,9 @@ __Size is not enough.__ The answer is $\boxed{135}$. The plain search of {{ref:l
       answer: "432",
       solution: String.raw`__Forced primes.__ $75=3\cdot5^2$ divides $n$, so $3$ and $5$ appear, $5$ with exponent at least $2$.
 
-__Factorizations of $75$.__ $75$, $25\cdot3$, $15\cdot5$ and $5\cdot5\cdot3$, giving exponent lists $(74)$, $(24,2)$, $(14,4)$ and $(4,4,2)$. One exponent cannot cover two primes, so $(74)$ fails. $(24,2)$ and $(14,4)$ put an exponent of at least $14$ on $3$ or $5$. The list $(4,4,2)$ needs a third prime, best $2$; its least arrangement with $5^2\mid n$ puts the $2$ on $5$ and gives $2^4\cdot3^4\cdot5^2=32400$, far smaller.
+__Factorizations of $75$.__ $75$, $25\cdot3$, $15\cdot5$ and $5\cdot5\cdot3$, giving exponent lists $(74)$, $(24,2)$, $(14,4)$ and $(4,4,2)$. One exponent cannot cover two primes, so $(74)$ fails. $(24,2)$ and $(14,4)$ put an exponent of at least $14$ on $3$ or $5$. The list $(4,4,2)$ needs a third prime, best $2$; its least arrangement with $5^2\mid n$ puts the $2$ on $5$ and gives $2^4\cdot3^4\cdot5^2=32{,}400$, far smaller.
 
-So $n/75=32400/75=\boxed{432}$. The plain theorem would also put the $2$ on the largest of three primes; the condition removes $(74)$ and forces the primes $3$ and $5$ in.`
+So $n/75=32{,}400/75=\boxed{432}$. The plain theorem would also put the $2$ on the largest of three primes; the condition removes $(74)$ and forces the primes $3$ and $5$ in.`
     },
     "e-amc21": {
       kind: "example",
@@ -793,7 +793,7 @@ Each maximum is strict, so $N=2^3\cdot3^2\cdot5\cdot7=2520$ is unique, and its d
 
 __Splitting helps.__ For factors $x,y\ge2$, $(2x-1)(2y-1)=4xy-2x-2y+1\ge2xy-1$, since $2xy-2x-2y+2=2(x-1)(y-1)\ge0$. So splitting a factor $e+1=xy$ never lowers the count, and the finest factorization $7\cdot7\cdot43$ wins.
 
-So $(e_i)=(6,6,42)$ and $\tau\left(n^2\right)=13\cdot13\cdot85=\boxed{14365}$.`
+So $(e_i)=(6,6,42)$ and $\tau\left(n^2\right)=13\cdot13\cdot85=\boxed{14{,}365}$.`
     },
     "p-arml14": {
       kind: "practice",
@@ -802,11 +802,11 @@ So $(e_i)=(6,6,42)$ and $\tau\left(n^2\right)=13\cdot13\cdot85=\boxed{14365}$.`
       solution: String.raw`__Compare the factors.__ $214=2\cdot107$ and $2014=2\cdot19\cdot53$. Write $n=2^a19^b53^c107^dm$ with $m$ prime to these. The factors of $\tau$ from $2$ and from $m$ agree, so the condition is
 $$(b+1)(c+1)(d+2)=(b+2)(c+2)(d+1).$$
 
-__$d=0$.__ $2(b+1)(c+1)=(b+2)(c+2)$ simplifies to $bc=2$: $(b,c)=(2,1)$ or $(1,2)$, giving $19^2\cdot53=19133$ or $19\cdot53^2$.
+__$d=0$.__ $2(b+1)(c+1)=(b+2)(c+2)$ simplifies to $bc=2$: $(b,c)=(2,1)$ or $(1,2)$, giving $19^2\cdot53=19{,}133$ or $19\cdot53^2$.
 
-__$d\ge1$.__ Then $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}\le\frac32$. Each factor $\frac{b+2}{b+1}$ is at least $\frac54$ when $b\le3$, and $\left(\frac54\right)^2>\frac32$, so $b\ge4$ or $c\ge4$, and $n\ge19^4\cdot107$. That does not beat $19133$.
+__$d\ge1$.__ Then $\frac{(b+2)(c+2)}{(b+1)(c+1)}=\frac{d+2}{d+1}\le\frac32$. Each factor $\frac{b+2}{b+1}$ is at least $\frac54$ when $b\le3$, and $\left(\frac54\right)^2>\frac32$, so $b\ge4$ or $c\ge4$, and $n\ge19^4\cdot107$. That does not beat $19{,}133$.
 
-So $n=\boxed{19133}$.`
+So $n=\boxed{19{,}133}$.`
     },
     "p-smt22": {
       kind: "practice",
@@ -814,7 +814,7 @@ So $n=\boxed{19133}$.`
       answer: "44100",
       solution: String.raw`__One prime.__ With exponents $x$ in $m$ and $e$ in $n$, the condition is $2\min(x,e)=\max(x,e)$. If $x\le e$, then $x=e/2$, which needs $e$ even. If $x>e$, then $x=2e$, which needs $e\ge1$. A prime not dividing $n$ allows only $x=0$.
 
-So each prime of $n$ allows $2$ choices if its exponent is even and $1$ if odd, and $f(n)=2^j$, where $j$ is the number of primes with even exponent. $f(n)>10$ needs $j\ge4$, and the least such $n$ is $2^2\cdot3^2\cdot5^2\cdot7^2=\boxed{44100}$.`
+So each prime of $n$ allows $2$ choices if its exponent is even and $1$ if odd, and $f(n)=2^j$, where $j$ is the number of primes with even exponent. $f(n)>10$ needs $j\ge4$, and the least such $n$ is $2^2\cdot3^2\cdot5^2\cdot7^2=\boxed{44{,}100}$.`
     },
     "p-bmt24": {
       kind: "practice",
@@ -828,7 +828,7 @@ __One prime at a time.__ $f(n)/n=\prod\binom{e+5}5/p^e$. Going from $e$ to $e+1$
 - $p=5$: $\frac65,\frac7{10}$: $e=1$.
 - $p\ge7$: $\frac6p<1$: $e=0$.
 
-So $n=2^4\cdot9\cdot5=720$ or $1440$, with sum $\boxed{2160}$.`
+So $n=2^4\cdot9\cdot5=720$ or $1{,}440$, with sum $\boxed{2{,}160}$.`
     },
     "p-hmmtn25": {
       kind: "practice",
@@ -846,7 +846,7 @@ __Attained.__ $M=2^4\cdot5^8\cdot101^{28}$ has $\tau=1305$, and its divisors up 
       kind: "practice",
       slug: "2009-arml-local-individual-9",
       answer: "5",
-      solution: String.raw`By {{ref:least}}: $a_1=1$, $a_2=6$ ($4$ divisors), $a_3=2^2\cdot3^2=36$, $a_4=2^3\cdot3\cdot5=120$ (against $2^3\cdot3^3=216$ and $2\cdot3\cdot5\cdot7=210$), $a_5=2^4\cdot3^4=1296$ (the only other shape is $2^{24}$). For $36$ divisors, $2^2\cdot3^2\cdot5\cdot7=1260<1296$, so $a_6\le1260<a_5$. The sequence increases up to $a_5$, so the answer is $\boxed{5}$.`
+      solution: String.raw`By {{ref:least}}: $a_1=1$, $a_2=6$ ($4$ divisors), $a_3=2^2\cdot3^2=36$, $a_4=2^3\cdot3\cdot5=120$ (against $2^3\cdot3^3=216$ and $2\cdot3\cdot5\cdot7=210$), $a_5=2^4\cdot3^4=1{,}296$ (the only other shape is $2^{24}$). For $36$ divisors, $2^2\cdot3^2\cdot5\cdot7=1{,}260<1{,}296$, so $a_6\le1{,}260<a_5$. The sequence increases up to $a_5$, so the answer is $\boxed{5}$.`
     },
     "r-aime25": {
       kind: "practice",
@@ -855,9 +855,9 @@ __Attained.__ $M=2^4\cdot5^8\cdot101^{28}$ has $\tau=1305$, and its divisors up 
       solution: String.raw`__The condition.__ $2025=3^4\cdot5^2$ has $15$ divisors. A subset has lcm $2025$ exactly when it contains a divisor with $3^4$ and one with $5^2$; this rules out the empty set.
 
 __Inclusion–exclusion.__ The subsets missing all multiples of $3^4$ are the subsets of the $12$ divisors of $675$; missing all multiples of $5^2$, of the $10$ divisors of $405$; both, of the $8$ divisors of $135$. So the good subsets number
-$$2^{15}-2^{12}-2^{10}+2^8=27904.$$
+$$2^{15}-2^{12}-2^{10}+2^8=27{,}904.$$
 
-So the probability is $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed{237}$.`
+So the probability is $\frac{27{,}904}{32{,}768}=\frac{109}{128}$, and $109+128=\boxed{237}$.`
     },
     "r-amc16": {
       kind: "practice",
@@ -868,9 +868,9 @@ So the probability is $\frac{27904}{32768}=\frac{109}{128}$, and $109+128=\boxed
 $$(g+1)^4-2g^4+(g-1)^4=2\left(6g^2+1\right),$$
 which is $14,50,110,194,302$ for $g=1,\dots,5$.
 
-__Factor $77000$.__ Each factor is twice an odd number, and $77000=2^3\cdot9625$ with $9625=5^3\cdot7\cdot11$. So $m$ has exactly three primes, and three numbers $6g^2+1$ multiply to $9625$. The divisors of $9625$ of that form are $7$, $25$, $55$ and $385$ ($g=1,2,3,8$), and $385$ leaves $25$, which is not a product of two of them. So the three are $7\cdot25\cdot55$, and the exponents of $m$ are $3,2,1$.
+__Factor $77{,}000$.__ Each factor is twice an odd number, and $77{,}000=2^3\cdot9{,}625$ with $9{,}625=5^3\cdot7\cdot11$. So $m$ has exactly three primes, and three numbers $6g^2+1$ multiply to $9{,}625$. The divisors of $9{,}625$ of that form are $7$, $25$, $55$ and $385$ ($g=1,2,3,8$), and $385$ leaves $25$, which is not a product of two of them. So the three are $7\cdot25\cdot55$, and the exponents of $m$ are $3,2,1$.
 
-__Least $n$.__ $m=2^3\cdot3^2\cdot5=360$ and $n=77\cdot360=27720$: $\boxed{\text{D}}$.`
+__Least $n$.__ $m=2^3\cdot3^2\cdot5=360$ and $n=77\cdot360=27{,}720$: $\boxed{\text{D}}$.`
     },
     "r-aime19ii": {
       kind: "practice",
@@ -939,7 +939,7 @@ $$\begin{aligned}f(n)-f(n-1)&=\sum_{k\mid n}\varphi(k)\left(\frac{2n}k-1\right)\
 
 __Gcd classes.__ $\sum_{k\mid n}\varphi(k)\,\frac nk=\sum_{i\le n}\gcd(i,n)$, which at $p^e$ is $(e+1)p^e-ep^{e-1}$, and at a prime $2p-1$.
 
-__At $2019=3\cdot673$.__ $(2\cdot3-1)(2\cdot673-1)=5\cdot1345=6725$, and the answer is $2\cdot6725-2019=\boxed{11431}$.`
+__At $2019=3\cdot673$.__ $(2\cdot3-1)(2\cdot673-1)=5\cdot1345=6725$, and the answer is $2\cdot6725-2019=\boxed{11{,}431}$.`
     },
     "e-hmmt19": {
       kind: "example",
@@ -1016,9 +1016,9 @@ __Total.__ $5+10=\boxed{15}$.`
 $$100f(10)=\sum_m\frac1{m^2}\cdot\sum_{i\ge0}\frac{4^{\min(i,1)}}{4^i}\cdot\sum_{j\ge0}\frac{25^{\min(j,1)}}{25^j}.$$
 
 __Each factor.__ Every $k$ is $2^i5^jm$ in exactly one way, so $\frac{\pi^2}6=\sum_k\frac1{k^2}=\sum_i\frac1{4^i}\sum_j\frac1{25^j}\sum_m\frac1{m^2}=\frac43\cdot\frac{25}{24}\sum_m\frac1{m^2}$, and $\sum_m\frac1{m^2}=\frac{\pi^2}6\cdot\frac34\cdot\frac{24}{25}$. $\sum_i=1+4\cdot\frac13=\frac73$ and $\sum_j=1+25\cdot\frac1{24}=\frac{49}{24}$. So $100f(10)=\frac{\pi^2}6\cdot\frac{343}{100}$ and
-$$f(10)=\frac{343\,\pi^2}{60000}.$$
+$$f(10)=\frac{343\,\pi^2}{60{,}000}.$$
 
-__The square.__ $m\cdot\frac{343}{60000}$ must be the square of a rational. $\frac{343}{60000}=\frac{7^3}{2^5\cdot3\cdot5^4}$, so $m$ must supply odd powers of $2$, $3$ and $7$: the least is $2\cdot3\cdot7=\boxed{42}$.`
+__The square.__ $m\cdot\frac{343}{60{,}000}$ must be the square of a rational. $\frac{343}{60{,}000}=\frac{7^3}{2^5\cdot3\cdot5^4}$, so $m$ must supply odd powers of $2$, $3$ and $7$: the least is $2\cdot3\cdot7=\boxed{42}$.`
     },
     "h-hmmt23": {
       kind: "practice",
@@ -1029,7 +1029,7 @@ __The square.__ $m\cdot\frac{343}{60000}$ must be the square of a rational. $\fr
 
 __Gcd classes.__ $(A,B)=(ka,kb)$ runs over every pair of positive integers exactly once ({{ref:gcdclass}}). So the sum is the number of positive $(A,B)$ with $2A+3B\le300$.
 
-__Pairs on the plane.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\frac{300-3B}2\right\rfloor$ values of $A$. For $B=2t$, $t\le49$: $150-3t$, total $7350-3675=3675$. For $B=2t-1$, $t\le50$: $151-3t$, total $7550-3825=3725$. The answer is $\boxed{7400}$.`
+__Pairs on the plane.__ For each $B$ from $1$ to $99$ there are $\left\lfloor\frac{300-3B}2\right\rfloor$ values of $A$. For $B=2t$, $t\le49$: $150-3t$, total $7{,}350-3{,}675=3{,}675$. For $B=2t-1$, $t\le50$: $151-3t$, total $7{,}550-3{,}825=3{,}725$. The answer is $\boxed{7{,}400}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-cop", "r-lcm", "r-odd63", "r-armlloc", "r-aime25", "r-amc16", "r-aime19ii", "r-aime19i", "r-aime26", "r-aime16"] },

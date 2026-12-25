@@ -578,12 +578,12 @@ __The repunit.__ $R_n=\frac{10^n-1}9$, and by the lifting lemma $v_3\left(10^n-1
       kind: "example",
       title: String.raw`An order that does not grow at once`,
       answer: "55",
-      problem: String.raw`Find the order of $3$ modulo $11$, $121$ and $1331$.`,
+      problem: String.raw`Find the order of $3$ modulo $11$, $121$ and $1{,}331$.`,
       solution: String.raw`Modulo $11$: $3^5=243=22\cdot11+1$, and $3\not\equiv1$, so $d=5$.
 
 Modulo $121$: $243-1=242=2\cdot11^2$, so $s=v_{11}\left(3^5-1\right)=2$. By {{ref:olift}} the order is $5$ modulo $11$ and $121$, and $5\cdot11^{k-2}$ modulo $11^k$ for $k\ge2$.
 
-Modulo $1331$ the order is $5\cdot11=\boxed{55}$.
+Modulo $1{,}331$ the order is $5\cdot11=\boxed{55}$.
 
 Most primes have $s=1$; a prime with $a^{p-1}\equiv1\pmod{p^2}$ is rare, but the theorem does not assume it away. Always compute $s$.`
     },
@@ -614,7 +614,7 @@ __No order $512$.__ For odd $a$, $a^2\equiv1\pmod8$, so $v_2\left(a^2-1\right)\g
       kind: "practice",
       answer: "12500",
       problem: String.raw`Find the least positive $n$ with $2^n\equiv1\pmod{5^6}$.`,
-      solution: String.raw`The order of $2$ modulo $5$ is $4$, and $s=v_5\left(2^4-1\right)=v_5(15)=1$. By {{ref:olift}}, the order modulo $5^6$ is $4\cdot5^5=\boxed{12500}$. This is $\varphi\left(5^6\right)$, so $2$ is a primitive root modulo every power of $5$.`
+      solution: String.raw`The order of $2$ modulo $5$ is $4$, and $s=v_5\left(2^4-1\right)=v_5(15)=1$. By {{ref:olift}}, the order modulo $5^6$ is $4\cdot5^5=\boxed{12{,}500}$. This is $\varphi\left(5^6\right)$, so $2$ is a primitive root modulo every power of $5$.`
     },
     "p-period": {
       kind: "practice",
@@ -625,7 +625,7 @@ __No order $512$.__ For odd $a$, $a^2\equiv1\pmod8$, so $v_2\left(a^2-1\right)\g
     "p-minus": {
       kind: "practice",
       answer: "6",
-      problem: String.raw`For how many positive integers $n\le1000$ is $2^n+1$ divisible by $3^5$?`,
+      problem: String.raw`For how many positive integers $n\le1{,}000$ is $2^n+1$ divisible by $3^5$?`,
       solution: String.raw`For even $n$, $2^n+1\equiv2\pmod3$. For odd $n$, the lifting lemma with $b=-1$ gives $v_3\left(2^n+1\right)=v_3(2+1)+v_3(n)=1+v_3(n)$. So we need $n$ odd and $81\mid n$: $n=81\cdot1,81\cdot3,\dots,81\cdot11$, which is $\boxed{6}$ values. (Equivalently, $2$ has order $2\cdot3^4=162$ modulo $3^5$, and $2^n\equiv-1$ exactly when $n\equiv81\pmod{162}$.)`
     },
     "p-gimy": {
@@ -647,7 +647,7 @@ So $100!\mid P_{99}$, and the answer is $\boxed{99}$.`
       title: String.raw`Two sums of powers of $2$`,
       answer: "4097",
       problem: String.raw`Find $\gcd\left(2^{60}+1,2^{84}+1\right)$ and $\gcd\left(2^{60}+1,2^{90}+1\right)$.`,
-      solution: String.raw`__First pair.__ $v_2(60)=v_2(84)=2$ and $\gcd(60,84)=12$, so by {{ref:gcdsum}} the gcd is $2^{12}+1=\boxed{4097}$. Directly: $60/12=5$ and $84/12=7$ are odd, so $2^{12}+1$ divides both, and nothing larger does.
+      solution: String.raw`__First pair.__ $v_2(60)=v_2(84)=2$ and $\gcd(60,84)=12$, so by {{ref:gcdsum}} the gcd is $2^{12}+1=\boxed{4{,}097}$. Directly: $60/12=5$ and $84/12=7$ are odd, so $2^{12}+1$ divides both, and nothing larger does.
 
 __Second pair.__ $v_2(90)=1\ne2$, so the gcd is $1$. Note that $\gcd(60,90)=30$, and $2^{30}+1$ divides $2^{90}+1$ but not $2^{60}+1$: $2^{60}\equiv(-1)^2=1\pmod{2^{30}+1}$.`
     },
@@ -781,9 +781,9 @@ __$k=1$.__ $d=a!b!$ and $a+b=38-2d\ge2$, so $d\le18$, and $a!b!\in\{1,2,4,6,12\}
 
 __$k=2$.__ $d(d-1)=a!b!$ with $a+b=39-2d$. Among $d(d-1)$ for $d\le18$, the products of two factorials are $2,6,12$ and $240=2!\cdot5!$. Only $d=16$ fits $a+b=39-32=7$: $(a,b,c,d)=(2,5,14,16)$, and $2!\,5!\,14!=240\cdot14!=16!$.
 
-__$k\ge3$.__ Now $2c\le32$, so $c\le16$. Three consecutive composites with $c\le16$ start at $c=7$ ($8,9,10$) or $c=13$ ($14,15,16$), and four do not occur. The products $720$ and $3360$ would need $a+b=20$ and $8$; with $a+b=20$ the product $a!b!$ is far larger than $720$, and with $a+b=8$ the products are $5040,1440,720,576$, none $3360$.
+__$k\ge3$.__ Now $2c\le32$, so $c\le16$. Three consecutive composites with $c\le16$ start at $c=7$ ($8,9,10$) or $c=13$ ($14,15,16$), and four do not occur. The products $720$ and $3{,}360$ would need $a+b=20$ and $8$; with $a+b=20$ the product $a!b!$ is far larger than $720$, and with $a+b=8$ the products are $5040,1440,720,576$, none $3{,}360$.
 
-So $abcd=2\cdot5\cdot14\cdot16=\boxed{2240}$.`
+So $abcd=2\cdot5\cdot14\cdot16=\boxed{2{,}240}$.`
     },
     "e-maxcarry": {
       kind: "example",
@@ -854,7 +854,7 @@ The count stays at $5$, the generator count $\gcd\left(5,\varphi(625)\right)=\gc
       kind: "practice",
       answer: "53",
       problem: String.raw`Find the unique $x$ with $0\le x<125$ and $x^3\equiv2\pmod{125}$.`,
-      solution: String.raw`Modulo $5$: $3^3=27\equiv2$, and the cube map is a bijection on the units modulo $5$ (as $\gcd(3,4)=1$), so $x\equiv3$. Since $5\nmid3x^2$, each step has one lift. Modulo $25$: $27\equiv2$ already, so $x\equiv3$. Modulo $125$: put $x=3+25t$, so $x^3\equiv27+3\cdot9\cdot25t=27+675t\equiv27+50t$. We need $27+50t\equiv2$, that is $50t\equiv-25$, or $2t\equiv-1\pmod5$, so $t=2$. Then $x=\boxed{53}$, and indeed $53^3=148877=1191\cdot125+2$.`
+      solution: String.raw`Modulo $5$: $3^3=27\equiv2$, and the cube map is a bijection on the units modulo $5$ (as $\gcd(3,4)=1$), so $x\equiv3$. Since $5\nmid3x^2$, each step has one lift. Modulo $25$: $27\equiv2$ already, so $x\equiv3$. Modulo $125$: put $x=3+25t$, so $x^3\equiv27+3\cdot9\cdot25t=27+675t\equiv27+50t$. We need $27+50t\equiv2$, that is $50t\equiv-25$, or $2t\equiv-1\pmod5$, so $t=2$. Then $x=\boxed{53}$, and indeed $53^3=148{,}877=1{,}191\cdot125+2$.`
     },
     "p-image": {
       kind: "practice",
@@ -936,7 +936,7 @@ Then $2^{-505}\equiv3^{505}=3^{4\cdot126+1}\equiv3$, and $4\cdot3=12\equiv2\pmod
       problem: String.raw`Find the least positive $n$ with $7^n\equiv1\pmod{10^5}$.`,
       solution: String.raw`__Modulo $2^5$.__ $7\equiv3\pmod4$ and $s=v_2(48)=4$, so by {{ref:olift2}} the order is $2^{5-4+1}=4$.
 
-__Modulo $5^5$.__ $7\equiv2$ has order $4$ modulo $5$, and $7^4-1=2400=96\cdot25$, so $s=2$. By {{ref:olift}} the order is $4\cdot5^{5-2}=500$.
+__Modulo $5^5$.__ $7\equiv2$ has order $4$ modulo $5$, and $7^4-1=2{,}400=96\cdot25$, so $s=2$. By {{ref:olift}} the order is $4\cdot5^{5-2}=500$.
 
 The order modulo $10^5$ is $\operatorname{lcm}(4,500)=\boxed{500}$.`
     },
@@ -975,9 +975,9 @@ __The day.__ The quotient stays an integer through day $1011$, since every ratio
 __Check them.__
 - $p=337$: $q_1=5$, $M_1=2022$, ratio $1011$. Fails.
 - $p=17$: $M_1=M_2=2023$, ratio $1011.5$. Fails.
-- $p=7$: $M_1=2023$ with weight $288$, but $M_2=M_3=2058$ with weights $41$ and $5$, ratio $\frac{338646}{334}\approx1013.9$.
-- $p=3$: $M_1=2022$ with weight $673$, but $M_2=M_3=M_4=2025$ and $M_5=M_6=2187$, ratio $\frac{1017363}{1005}\approx1012.3$.
-- $p=2$: $M_1=2022$ with weight $1010$, but $M_j\ge2024$ after, ratio $\frac{2038090}{2013}\approx1012.5$.
+- $p=7$: $M_1=2023$ with weight $288$, but $M_2=M_3=2058$ with weights $41$ and $5$, ratio $\frac{338{,}646}{334}\approx1013.9$.
+- $p=3$: $M_1=2022$ with weight $673$, but $M_2=M_3=M_4=2025$ and $M_5=M_6=2187$, ratio $\frac{1{,}017{,}363}{1005}\approx1012.3$.
+- $p=2$: $M_1=2022$ with weight $1010$, but $M_j\ge2024$ after, ratio $\frac{2{,}038{,}090}{2013}\approx1012.5$.
 
 So $b$ has prime factors $17$ and $337$, with sum $\boxed{354}$.`
     },
@@ -1037,12 +1037,12 @@ __Search.__ $a+b=3$: $a+b+1=4$ and $Q=1$. $a+b=4$: $a+b+1=5$ and $Q\in\{4,1\}$. 
 - $v_3(a)\ge3$ ($27$ numbers): $a^3\equiv0$.
 
 __Count by the smallest valuation.__
-- All three $v_3\ge3$: $27^3=19683$.
-- A unit is present. One unit alone gives a sum $\equiv\pm1\pmod9$; three units give $\pm1$ or $\pm3$ modulo $9$. With exactly two units, choose the place of the nonunit ($3$ ways), the nonunit ($243$) and one unit ($486$); then $b^3\equiv-a^3-c^3$, which is $\mp1$ modulo $9$, fixes the other unit uniquely. That gives $3\cdot243\cdot486=354294$.
-- Smallest valuation $1$. Divide by $27$ and work modulo $81$. One or three numbers with $v_3=1$ fail modulo $9$, as before. With exactly two, the third has $v_3\ge2$ and contributes $0$ or $\pm27$; given the first ($162$ ways) and the third ($81$ ways), the class of $w$ for the second is fixed, and $9$ numbers have it. That gives $3\cdot162\cdot81\cdot9=354294$.
-- Smallest valuation $2$. The cubes are $\pm3^6$ or $0$, and the signs of the $v_3=2$ terms must add up to a multiple of $3$. Two of them with opposite signs and one with $v_3\ge3$: $3\cdot2\cdot27\cdot27\cdot27=118098$. Three with equal signs: $2\cdot27^3=39366$.
+- All three $v_3\ge3$: $27^3=19{,}683$.
+- A unit is present. One unit alone gives a sum $\equiv\pm1\pmod9$; three units give $\pm1$ or $\pm3$ modulo $9$. With exactly two units, choose the place of the nonunit ($3$ ways), the nonunit ($243$) and one unit ($486$); then $b^3\equiv-a^3-c^3$, which is $\mp1$ modulo $9$, fixes the other unit uniquely. That gives $3\cdot243\cdot486=354{,}294$.
+- Smallest valuation $1$. Divide by $27$ and work modulo $81$. One or three numbers with $v_3=1$ fail modulo $9$, as before. With exactly two, the third has $v_3\ge2$ and contributes $0$ or $\pm27$; given the first ($162$ ways) and the third ($81$ ways), the class of $w$ for the second is fixed, and $9$ numbers have it. That gives $3\cdot162\cdot81\cdot9=354{,}294$.
+- Smallest valuation $2$. The cubes are $\pm3^6$ or $0$, and the signs of the $v_3=2$ terms must add up to a multiple of $3$. Two of them with opposite signs and one with $v_3\ge3$: $3\cdot2\cdot27\cdot27\cdot27=118{,}098$. Three with equal signs: $2\cdot27^3=39{,}366$.
 
-__Total.__ $N=19683+354294+354294+118098+39366=885735$, and the remainder is $\boxed{735}$.`
+__Total.__ $N=19{,}683+354{,}294+354{,}294+118{,}098+39{,}366=885{,}735$, and the remainder is $\boxed{735}$.`
     },
     "h-pumac21": {
       kind: "practice",

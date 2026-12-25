@@ -197,7 +197,7 @@ Number Theory II's notation is used without change: $a\mid b$, $\gcd$ and $\oper
     "pre-order": { kind: "checkpoint",
       q: String.raw`Find the order of $2$ modulo $41$.`,
       answer: "20",
-      solution: String.raw`The order divides $40$ (N2.2). $2^{10}=1024=25\cdot41-1\equiv-1$, so $2^{20}\equiv1$ and $2^{10}\not\equiv1$. The divisors of $20$ other than $20$ divide $10$ or $4$, and $2^4=16\not\equiv1$, so the order is $20$.` },
+      solution: String.raw`The order divides $40$ (N2.2). $2^{10}=1{,}024=25\cdot41-1\equiv-1$, so $2^{20}\equiv1$ and $2^{10}\not\equiv1$. The divisors of $20$ other than $20$ divide $10$ or $4$, and $2^4=16\not\equiv1$, so the order is $20$.` },
     "pre-euler": { kind: "checkpoint",
       q: String.raw`Find the last two digits of $3^{2026}$.`,
       answer: "29", prompt: "Enter the last two digits as a number from 0 to 99.",

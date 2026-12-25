@@ -57,8 +57,8 @@ __Modulo $4$ and $25$.__ Modulo $4$ the value is $0$. Modulo $25$, $2^{10}=1024\
 __One divisor.__ For $d\mid n$, the units modulo $n$ reduce onto the units modulo $d$, each unit modulo $d$ being hit $\frac{\varphi(n)}{\varphi(d)}$ times. For $d\ge2$ the units modulo $d$ pair off as $u$ and $d-u$, so they add up to $\frac{d\varphi(d)}2$; for $d=1$ every remainder is $0$. So $d$ contributes
 $$\frac{\varphi(n)}{\varphi(d)}\cdot\frac{d\,\varphi(d)}2=\frac{\varphi(n)}2\,d.$$
 
-__All divisors.__ $S_n=\frac{\varphi(n)}2\left(\sigma(n)-1\right)$. For $396=2^2\cdot3^2\cdot11$, $\varphi=2\cdot6\cdot10=120$ and $\sigma=7\cdot13\cdot12=1092$, so
-$$S_{396}=60\cdot1091=65460.$$`
+__All divisors.__ $S_n=\frac{\varphi(n)}2\left(\sigma(n)-1\right)$. For $396=2^2\cdot3^2\cdot11$, $\varphi=2\cdot6\cdot10=120$ and $\sigma=7\cdot13\cdot12=1{,}092$, so
+$$S_{396}=60\cdot1{,}091=65{,}460.$$`
     },
     "rv-cmimc17g": {
       kind: "review", slug: "2017-cmimc-number-theory-5", uses: ["N3.3", "N3.4"],
@@ -165,7 +165,7 @@ __$n\ne7$.__ Suppose seven work, in increasing order. Without $3$, the largest p
 - without $9$: $\frac1{11}+\cdots+\frac1{17}<0.30$, so $a_4=9$, leaving $\frac{67}{315}$;
 - without $11$: $\frac1{13}+\frac1{15}+\frac1{17}<0.21$, so $a_5=11$, leaving $\frac{422}{3465}$.
 
-The last two satisfy $\frac1{a_6}+\frac1{a_7}=\frac{422}{3465}$ with $13\le a_6<\frac{2\cdot3465}{422}<17$, so $a_6=13$ or $15$. Then $\frac1{a_7}$ is $\frac{2021}{45045}$ or $\frac{191}{3465}$, neither a unit fraction.
+The last two satisfy $\frac1{a_6}+\frac1{a_7}=\frac{422}{3465}$ with $13\le a_6<\frac{2\cdot3465}{422}<17$, so $a_6=13$ or $15$. Then $\frac1{a_7}$ is $\frac{2021}{45{,}045}$ or $\frac{191}{3465}$, neither a unit fraction.
 
 __$n=9$ works.__ Continuing from $\frac{422}{3465}$ with $15$, $35$, $45$: $422-231-99-77=15$, and $\frac{15}{3465}=\frac1{231}$. So
 $$\begin{gathered}\tfrac13+\tfrac15+\tfrac17+\tfrac19+\tfrac1{11}\\+\tfrac1{15}+\tfrac1{35}+\tfrac1{45}+\tfrac1{231}=1,\end{gathered}$$
@@ -232,12 +232,12 @@ __The size of $r$.__ $r^3<p^3+q^3+r^3=249(p+q+r)<747r$, so $r^2<747$ and $r\le23
 __A congruence.__ $t^3\equiv t\pmod3$ and $3\mid249$, so $3\mid p+q+r$.
 
 __The search.__ Let $h(t)=t^3-249t$; the equation is $h(p)+h(q)=-h(r)$. For the small primes, $h$ takes the values
-$$\begin{aligned}&h(2)=-490,\ h(3)=-720,\ h(5)=-1120,\\&h(7)=-1400,\ h(11)=-1408,\\&h(13)=-1040,\ h(17)=680,\ h(19)=2128.\end{aligned}$$
-- $r=17$: $-h(17)=-680$, but any two of the values for $p,q\le13$ sum to less than $-1200$.
-- $r=23$: $-h(23)=-6440$, below every sum of two.
-- $r=19$: $-h(19)=-2128=-720-1408$, so $(p,q)=(3,11)$, and $3+11+19=33$ is a multiple of $3$, as it must be.
+$$\begin{aligned}&h(2)=-490,\ h(3)=-720,\ h(5)=-1{,}120,\\&h(7)=-1{,}400,\ h(11)=-1{,}408,\\&h(13)=-1{,}040,\ h(17)=680,\ h(19)=2{,}128.\end{aligned}$$
+- $r=17$: $-h(17)=-680$, but any two of the values for $p,q\le13$ sum to less than $-1{,}200$.
+- $r=23$: $-h(23)=-6{,}440$, below every sum of two.
+- $r=19$: $-h(19)=-2{,}128=-720-1{,}408$, so $(p,q)=(3,11)$, and $3+11+19=33$ is a multiple of $3$, as it must be.
 
-So $r=19$: $\frac{27+1331+6859}{33}=\frac{8217}{33}=249$.`
+So $r=19$: $\frac{27+1{,}331+6{,}859}{33}=\frac{8{,}217}{33}=249$.`
     },
     "rv-aime23": {
       kind: "review", slug: "2023-aime-ii-5", uses: ["N3.1", "N3.6"],
@@ -272,12 +272,12 @@ $$2200\cdot7499\equiv7800\pmod{10^4}.$$`
       answer: "1321", prompt: "Enter the prime.",
       solution: String.raw`Rewritten in powers of $2$, the number is $x^2-x+1$ with $x=2^{10}$, a factor of $2^{30}+1$. The primes of such a factor are controlled by the order of $2$ ({{go:N3.2:exact|exact orders}}, {{go:N3.3.4|prime divisors of powers}}), and that leaves only a few candidates.
 
-__The number.__ $13^4-172^2=169^2-172^2=-3\cdot341=-1023$, so the number is
+__The number.__ $13^4-172^2=169^2-172^2=-3\cdot341=-1{,}023$, so the number is
 $$2^{20}-2^{10}+1=x^2-x+1=\frac{x^3+1}{x+1}.$$
 
-__Which primes.__ Let $q$ divide it. Then $q\mid x^3+1=2^{30}+1$, so $2^{30}\equiv-1$ and the order $d$ of $2$ modulo $q$ divides $60$ but not $30$: $d\in\{4,12,20,60\}$. The primes of order $4$ or $20$ divide $2^{20}-1=3\cdot5^2\cdot11\cdot31\cdot41$, and they are $5$ and $41$. Both divide $x+1=1025$, and at $x\equiv-1$ the value is $3$, not $0$. The order $12$ means $q\mid2^{12}-1=3^2\cdot5\cdot7\cdot13$, and only $13$ has that order. The order $60$ means $q\equiv1\pmod{60}$.
+__Which primes.__ Let $q$ divide it. Then $q\mid x^3+1=2^{30}+1$, so $2^{30}\equiv-1$ and the order $d$ of $2$ modulo $q$ divides $60$ but not $30$: $d\in\{4,12,20,60\}$. The primes of order $4$ or $20$ divide $2^{20}-1=3\cdot5^2\cdot11\cdot31\cdot41$, and they are $5$ and $41$. Both divide $x+1=1{,}025$, and at $x\equiv-1$ the value is $3$, not $0$. The order $12$ means $q\mid2^{12}-1=3^2\cdot5\cdot7\cdot13$, and only $13$ has that order. The order $60$ means $q\equiv1\pmod{60}$.
 
-__The factorization.__ $x=1024\equiv-3\pmod{13}$ gives $9+3+1=13$, so $13$ divides it: $1047553=13\cdot80581$. The cofactor's primes are $\equiv1\pmod{60}$, and $61$ works: $80581=61\cdot1321$, with $1321=22\cdot60+1$ prime (no prime up to $36$ divides it). The largest prime divisor is $1321$.`
+__The factorization.__ $x=1{,}024\equiv-3\pmod{13}$ gives $9+3+1=13$, so $13$ divides it: $1{,}047{,}553=13\cdot80{,}581$. The cofactor's primes are $\equiv1\pmod{60}$, and $61$ works: $80{,}581=61\cdot1{,}321$, with $1{,}321=22\cdot60+1$ prime (no prime up to $36$ divides it). The largest prime divisor is $1{,}321$.`
     },
     "rv-amc26": {
       kind: "review", slug: "2026-amc-12b-25", uses: ["N3.2", "N3.4"],
