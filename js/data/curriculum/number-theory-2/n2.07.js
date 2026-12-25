@@ -234,7 +234,7 @@ Chapter N2.8 combines these tools with bounding and factoring for harder Diophan
     "open-sq": {
       kind: "checkpoint",
       q: String.raw`How many of the numbers $1,2,\dots,10$ can be written as $x^2+y^2$ with integers $x$ and $y$? (Zero is allowed.)`,
-      answer: "7", prompt: "Enter the number.",
+      answer: "7",
       solution: String.raw`$1=1^2+0^2$, $2=1^2+1^2$, $4=2^2+0^2$, $5=2^2+1^2$, $8=2^2+2^2$, $9=3^2+0^2$ and $10=3^2+1^2$: seven numbers. The others, $3$, $6$ and $7$, are not; $3$ and $7$ are $\equiv3\pmod4$, and $6$ fails by {{ref:thm-two-sq}} because $3$ divides it once.`
     },
     "c-2022": {
@@ -288,7 +288,7 @@ Chapter N2.8 combines these tools with bounding and factoring for harder Diophan
     "c-85": {
       kind: "checkpoint",
       q: String.raw`How many ordered pairs of positive integers $(x,y)$ satisfy $x^2+y^2=85$?`,
-      answer: "4", prompt: "Enter the number.",
+      answer: "4",
       solution: String.raw`$85=5\cdot17=\left(1^2+2^2\right)\left(1^2+4^2\right)$, so {{ref:thm-bf}} gives $85=7^2+6^2=9^2+2^2$, and trying $x=1,\dots,9$ finds no others. The ordered pairs are $(2,9)$, $(9,2)$, $(6,7)$, $(7,6)$: $4$ of them.`
     },
     "ex-smt21": {
@@ -330,7 +330,7 @@ So $a^2+c^2=1+b^2$, and $a^2-b^2+c^2=1$, choice (B).`
     "c-r2": {
       kind: "checkpoint",
       q: String.raw`How many ordered pairs of integers $(x,y)$ satisfy $x^2+y^2=325$?`,
-      answer: "24", prompt: "Enter the number.",
+      answer: "24",
       solution: String.raw`$325=5^2\cdot13$, with both primes $\equiv1\pmod4$, so {{ref:thm-r2}} gives $4\cdot3\cdot2=24$. They come from $325=1^2+18^2=6^2+17^2=10^2+15^2$, each with $8$ signs and orders.`
     },
     "ex-col20": {
@@ -410,7 +410,7 @@ The familiar $8$-$15$-$17$ triangle does not count: there $17$ is the hypotenuse
     "c-bound": {
       kind: "checkpoint",
       q: String.raw`How many ordered pairs of integers $(x,y)$ satisfy $x^2+2y^2=18$?`,
-      answer: "6", prompt: "Enter the number.",
+      answer: "6",
       solution: String.raw`$2y^2\le18$ gives $|y|\le3$. Then $x^2=18-2y^2$ is $18,16,10,0$ for $|y|=0,1,2,3$; the squares are $16$ and $0$. So the pairs are $(\pm4,\pm1)$ and $(0,\pm3)$: $6$ of them.`
     },
     "ex-pumac09": {

@@ -1211,7 +1211,7 @@ And $k=648$ works: $72\cdot648=2^6\cdot3^6=216^2=36^3$.`
     "c-rep": {
       kind: "checkpoint",
       q: String.raw`For how many of the numbers $n=8,\ 9,\ 64$ is the least $k$ for which $nk$ is a square and a cube equal to $1$?`,
-      answer: "1", prompt: "Enter a number.",
+      answer: "1",
       solution: String.raw`We need all exponents to be multiples of $6$ already. For $8=2^3$ and $9=3^2$ this is false: they are a cube and a square, but not both. For $64=2^6=8^2=4^3$ nothing is missing. So there is $1$ such number.`
     },
     "h-11l": {

@@ -261,7 +261,7 @@ __By lengths.__ Triangle $A'B'C'$ is equilateral, by the same symmetry, so the r
     "rv-chords": {
       kind: "review", uses: ["G1.4", "G1.5", "G1.7"],
       problem: String.raw`A trapezoid has parallel sides of lengths $30$ and $16$, and all four of its vertices are on a circle of radius $17$. Find all possible areas of the trapezoid.`,
-      answer: "161,529", prompt: "Enter every possible area, separated by commas.",
+      answer: "161, 529", prompt: "Enter every possible area, separated by commas.",
       solution: String.raw`The parallel sides are parallel chords, and "all possible" suggests that the figure can be drawn in more than one way.
 
 __The distances.__ The perpendicular from the center to a chord bisects it ({{go:G1.7:thm-chord|chord theorem}}). The chords are at distances

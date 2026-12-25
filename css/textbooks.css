@@ -18,6 +18,7 @@
 
 /* Running text: inline math keeps its trailing punctuation; a wide display scrolls by itself. */
 .cp-root .cp-nw, .cp-root .katex.cp-nobr { white-space: nowrap; }
+.cp-root .katex.cp-wide { display: inline-block; max-width: 100%; padding: 2px 0; overflow-x: auto; overflow-y: hidden; vertical-align: middle; }
 .cp-root .cp-display { margin: 6px 0 16px; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 /* A display in a solution or prose that is still too wide for a phone scrolls instead of being cut off. */
 .cp-root .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
@@ -96,14 +97,15 @@ span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical
 .cp-choice { display: flex; align-items: baseline; gap: 10px; width: 100%; text-align: left; font: inherit; font-size: calc(15px * var(--tx));
   line-height: 1.5; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); color: var(--text); cursor: pointer;
   user-select: none; -webkit-user-select: none; touch-action: manipulation; }
-.cp-choice:hover { border-color: var(--bk-ink); background: var(--bk-soft); }
+.cp-choice:hover { border-color: var(--bk-ink); background: var(--bg-card-hover); }
 .cp-choice-l { flex: none; font-weight: 750; color: var(--bk-ink); }
-.cp-choice.is-right { border-color: var(--bk-ink); background: var(--bk-soft); }
+/* A graded answer looks the same in every book: green for right and the app's orange for wrong, never the book's color. */
+.cp-choice.is-right { border-color: var(--c-learn); background: var(--cs-learn); }
+.cp-choice.is-right .cp-choice-l { color: var(--c-learn); }
 .cp-choice.is-wrong { border-color: var(--c-patterns); background: var(--cs-patterns); }
+.cp-choice.is-wrong .cp-choice-l { color: var(--c-patterns); }
 .cp-work-choice { margin-top: 6px; }
 .cp-root .lc-result { margin: var(--sp-2) 0 0; }
-.cp-root .lc-right strong { color: var(--bk-ink); }
-.cp-root .lc-right { background: var(--bk-soft); }
 .cp-root .cp-sol { margin-top: var(--sp-3); }
 /* The student's own note at the bottom of a solution: the look of a list's "+ Add a description",
    with the book's colour under the box. */

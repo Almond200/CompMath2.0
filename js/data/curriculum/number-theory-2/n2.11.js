@@ -221,7 +221,7 @@ This chapter ends Number Theory II. Number Theory III returns to each of its thr
     "open-synth": {
       kind: "checkpoint",
       q: String.raw`How many integers $n$ with $1\le n\le1{,}000$ are coprime to $30$?`,
-      answer: "266", prompt: "Enter the number.",
+      answer: "266",
       solution: String.raw`By inclusion and exclusion on the multiples of $2$, $3$ and $5$:
 $$\begin{aligned}1{,}000&-500-333-200\\&+166+100+66-33=266.\end{aligned}$$
 By blocks: $1{,}000=33\cdot30+10$, each block of $30$ holds $\varphi(30)=8$, and $1,\dots,10$ holds $1$ and $7$. So $33\cdot8+2=266$.`
@@ -229,7 +229,7 @@ By blocks: $1{,}000=33\cdot30+10$, each block of $30$ holds $\varphi(30)=8$, and
     "c-crt": {
       kind: "checkpoint",
       q: String.raw`How many integers $n$ with $1\le n\le2026$ are coprime to $30$ and satisfy $n\equiv1\pmod7$?`,
-      answer: "78", prompt: "Enter the number.",
+      answer: "78",
       solution: String.raw`The conditions are modulo $30$ and $7$, which are coprime, so by {{ref:thm-periodic}} they are satisfied by $8\cdot1=8$ residues modulo $210$. Since $2026=9\cdot210+136$, the full blocks give $72$. In $1,\dots,136$ the numbers $\equiv1\pmod7$ are $1,8,15,\dots,134$, and those coprime to $30$ are $1$, $29$, $43$, $71$, $113$ and $127$. The total is $72+6=78$.`
     },
     "ex-mbmt16": {
@@ -290,7 +290,7 @@ $$\begin{aligned}N&=503\cdot2010\cdot2011-503\cdot2009\\&\equiv-503\cdot2009\equ
     "c-pow": {
       kind: "checkpoint",
       q: String.raw`What is the least positive integer $n$ such that $\frac n2$ is a perfect square and $\frac n3$ is a perfect cube?`,
-      answer: "648", prompt: "Enter the number.",
+      answer: "648",
       solution: String.raw`By {{ref:thm-least}}, choose each exponent separately. For $2$: $e_2-1$ even and $e_2$ a multiple of $3$, least $e_2=3$. For $3$: $e_3$ even and $e_3-1$ a multiple of $3$, least $e_3=4$. Every other prime: even and a multiple of $3$, least $0$. So $n=2^3\cdot3^4=648$; indeed $\frac n2=324=18^2$ and $\frac n3=216=6^3$.`
     },
     "ex-aime84": {
@@ -437,7 +437,7 @@ The sum is $2+4+8+16+3+9=42$.`
     "c-repair": {
       kind: "checkpoint",
       q: String.raw`A student solves $6x\equiv4\pmod{10}$ by dividing by $2$: "$3x\equiv2\pmod{10}$, so $x\equiv4$." How many solutions does the congruence really have with $0\le x\le9$?`,
-      answer: "2", prompt: "Enter the number.",
+      answer: "2",
       solution: String.raw`Dividing a congruence by $2$ also divides the modulus by $\gcd(2,10)=2$: $6x\equiv4\pmod{10}$ is $3x\equiv2\pmod5$, so $x\equiv4\pmod5$. That gives $x=4$ and $x=9$, and indeed $6\cdot9=54\equiv4\pmod{10}$. The student lost $x=9$.`
     },
     "ex-aime15": {
@@ -504,7 +504,7 @@ and $N\equiv-t$ gives $4t\equiv2$, so $t\equiv4$. That makes $a\equiv5$, $b\equi
     "c-period": {
       kind: "checkpoint",
       q: String.raw`How many digits are in the repeating block of the decimal of $\frac1{41}$?`,
-      answer: "5", prompt: "Enter the number.",
+      answer: "5",
       solution: String.raw`The block length is $\operatorname{ord}_{41}(10)$ (N2.10). Since $99999=3^2\cdot41\cdot271$, $10^5\equiv1\pmod{41}$, so the order divides $5$. It is not $1$, so it is $5$: $\frac1{41}=0.\overline{02439}$.`
     },
     "ex-power": {

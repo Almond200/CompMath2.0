@@ -321,7 +321,7 @@ The four points $(0,0)$, $(0,1)$, $(1,0)$, $(1,1)$ lie in different classes, so 
       kind: "checkpoint",
       q: String.raw`There are $2021$ people in a room, each with a name tag showing only their two initials, each chosen from the $26$ letters. What is the largest $x$ such that at least $x$ people are guaranteed to have identical name tags?`,
       choices: [String.raw`$2$`, String.raw`$3$`, String.raw`$4$`, String.raw`$5$`, String.raw`$6$`],
-      answer: "B", prompt: "Enter the letter of your choice.",
+      answer: "B",
       solution: String.raw`The boxes are the $26^2=676$ possible tags. Since $2\cdot676=1{,}352<2021$, some tag is worn by at least $\left\lceil\dfrac{2021}{676}\right\rceil=3$ people. Four is not guaranteed: $3\cdot676=2028\ge2021$, so the people can be spread with at most three per tag. The answer is $3$, (B).`
     },
     "ex-umd02": {
@@ -420,7 +420,7 @@ The $n$ even numbers $2,4,\dots,2n$ share the factor $2$, so no two of them are 
       kind: "checkpoint",
       q: String.raw`The rows of an $8\times8$ board are $a$ to $h$ from top to bottom, and the columns $1$ to $8$ from left to right. Two squares are removed. Can the rest be covered by $31$ dominoes when the removed squares are (1) $1a$ and $8a$; (2) $1a$ and $8b$; (3) $1a$ and $8h$?`,
       choices: [String.raw`yes, yes, yes`, String.raw`yes, no, no`, String.raw`no, yes, no`, String.raw`no, no, yes`, String.raw`no, no, no`],
-      answer: "B", prompt: "Enter the letter of your choice.",
+      answer: "B",
       solution: String.raw`Color the board like a chessboard ({{ref:fig:c-board}}). A domino covers one square of each color, so the two removed squares must have different colors. In (2) and (3) they have the same color: from $1a$ to $8b$ is $7$ columns and $1$ row, and from $1a$ to $8h$ is $7$ columns and $7$ rows, an even number of steps in each case. So (2) and (3) are impossible.
 
 In (1) the colors differ, but that alone proves nothing: an invariant proves only impossibility, and a covering must be shown. The squares $2a$ to $7a$ take three horizontal dominoes, and each of the seven full rows $b$ to $h$ takes four. The answer is yes, no, no, (B).
@@ -451,7 +451,7 @@ Add $1$ to the five candidates: $1728=2^63^3$, $2304=2^83^2$, $2468=4\cdot617$, 
       kind: "checkpoint",
       q: String.raw`The numbers $1,2,\dots,10$ are written on a board. A move erases two numbers $a$ and $b$ and writes $|a-b|$. After nine moves one number is left. Which of these could it be?`,
       choices: [String.raw`$0$`, String.raw`$2$`, String.raw`$4$`, String.raw`$7$`, String.raw`$10$`],
-      answer: "D", prompt: "Enter the letter of your choice.",
+      answer: "D",
       solution: String.raw`Since $|a-b|\equiv a+b\pmod2$, a move does not change the parity of the sum of the numbers. The sum starts at $55$, which is odd, so the last number is odd. That rules out (A), (B), (C) and (E).
 
 The parity shows only what is impossible, so $7$ needs a sequence of moves. Pair $10,9$; $8,6$; $5,4$; $3,2$ to get $1,2,1,1$, leaving $1,7,1,2,1,1$. Then $2,1\to1$ leaves $7,1,1,1,1$; two moves $1,1\to0$ leave $7,0,0$; then $0,0\to0$ and $7,0\to7$. That is nine moves, and the answer is __(D)__.`

@@ -4972,14 +4972,31 @@ The owner made a follow-up the default for every edited problem on 2026-12-24. E
 
 Three reports on a snapshot of the app: technical and interface (T), learning (L), repository (C). Each finding is checked for correctness first, and in the subjective ones only what is safe and helpful is done (owner).
 
-Confirmed so far, by running the code:
-- **T1:** five list answers in the books, such as "161, 529" in the Geometry I review, are read as one number (161,529), so the right list is refused and 161529 is accepted.
-- **T2:** four answers with named places (N1.6 `b-98h`, two in the Algebra III review, one in the Number Theory III review) are accepted in the wrong order.
-- **T3:** the books refuse `sqrt(2)^2-1` for 1, because of rounding.
-- **T4:** "Correct" stays on the screen while the checked answer is edited.
-- **T12:** 64 checkpoints have an instruction, such as "Enter the angle in radians", that is never shown.
+**What was done with the technical and learning findings** (each was tried in the app or in the code first):
 
-Reported, not checked yet:
-- **T5** a solution's formula runs past the edge at 360 px (N1.6). **T6** the book's color doubles as the color of a right answer, and hovering looks the same. **T7** in Arena, pressing Submit twice uses up the second try. **T8** subject totals overlap without a note. **T9** a partial export resets the backup reminder. **T10** Practice does not open if `review-guidance.js` fails to load. **T11** the home page loads about 12 MB.
-- **L1** A2.9.1 says a correct proof uses every hypothesis. **L3** wrong answers get no hint about format. **L4** opening a page marks it "Read" and its Examples as seen. **L5** long sets have no jump to the next essential problem. **L6** 24 sections have no checkpoint. **L7** 179 problems have neither a solution nor a link to one. **L8** follow-ups are uneven between contests. **L9** 169 cards have no lesson link. **L10** 101 cards have no contest problem to practice. **L11** "Practice this more" shows only four links.
+| Finding | Correct? | Outcome |
+|---|---|---|
+| T1 joined lists ("161, 529" read as 161,529) | yes, five keys | fixed in `js/learn-answer.js`; lists are stored with spaces, and `check-chapters.cjs` checks it |
+| T2 answers with named places accepted in any order | yes, four | `ordered: true` on the item, checked too |
+| T3 `sqrt(2)^2-1` refused for 1 | yes | rounding of worked arithmetic is allowed for; a typed 1.0001 is still wrong |
+| T4 "Correct" stays while the answer is edited | yes | the verdict goes away, and returns if the checked answer is typed again |
+| T5 a solution cut off at 360 px | yes, about ten formulas | long formulas break or scroll; a sweep of most sections found the others |
+| T6 the book's color doubles as "right" | yes | green and orange in every book; hovering looks different |
+| T7 Submit twice uses up Arena's second try | yes | the first answer is not accepted as the second |
+| T8 subject totals overlap | yes | a note under the bars when they do |
+| T9 a partial export resets the reminder | yes | only a complete export does |
+| T10 Practice needs `review-guidance.js` | yes | Practice opens without it; Mark your mistake is left out until the app is opened again |
+| T11 the home page loads 12 MB | yes, but on purpose | kept: it loads after the page is ready, so that Practice opens at once (owner, 2026-11-22), and not with a data saver |
+| T12 checkpoint instructions not shown | yes, 64 | shown; 30 that said nothing were removed |
+| L1 "every hypothesis is used" (A2.9.1) | yes, the sentence was false | rewritten, in the chapter's summary too |
+| L3 wrong answers give no hint about format | partly: an unreadable answer already does | the instructions of T12 cover the rest |
+| L4 opening a page marks it Read, and its Examples as met | yes | Visited after 20 seconds or an answer; Examples once on the screen |
+| L5 long sets have no way to the next essential problem | yes | a count and a link under Practice |
+| L6 24 sections have no checkpoint | yes | being added where a section teaches something new |
+| L7, L8 brief solutions and follow-ups | yes | long-term work, on hold by the owner |
+| L9 169 cards have no lesson | the count is right, but nearly all are outside the books on purpose | six cards got a related section (`related` in `section-links.json`) |
+| L10 a card without contest problems offers a topic as if it were the card | yes | the link says it is broader practice |
+| L11 "Practice this more" stops at four links | yes | cards come up earlier, and the rest open under "more"; the set-up page already shows the Elo range |
+
+Still to do:
 - **C1** `browser-checks.cjs` passes when a check's name is misspelled. **C2** answer checks test only the stored key. **C3** `practice-gaps.js` counts and the picker's counts differ. **C4** the README overstates card links. **C5 to C7** generated files, `bump-versions.py` failures and old formats. **C8 to C11** splitting shared code.

@@ -147,6 +147,13 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
       // A typed answer must be one the answer box can grade: the key compared with itself by the preview's own
       // comparison (a complex number such as -1+2i cannot be, so such a question asks for a real part instead).
       if (it.answer && !it.choices && !/^[A-E]$/.test(it.answer) && !(it.variable ? LA.sameExpression(it.answer, it.answer, it.variable) : LA.same(it.answer, it.answer))) err(`${id}: the answer ${it.answer} cannot be graded by the answer box`);
+      if (it.answer && !it.choices && !it.variable && !LA.entries(it.answer)) {
+        // "161,529" reads as one number: a list is written with spaces. A prompt that names the places needs `ordered`.
+        let one = 0, list = 0; try { one = LA.parse(it.answer).length; list = LA.parse(it.answer, false).length; } catch (e) { /* reported above */ }
+        if (one !== list && !/^\d{1,3}(,\d{3})+$/.test(it.answer)) err(`${id}: the answer ${it.answer} mixes commas inside and between numbers`);
+        if (one === 1 && list > 1 && /separated by|every|all /i.test(it.prompt || "")) err(`${id}: the list ${it.answer} reads as one number: put a space after each comma`);
+        if (one > 1 && /Enter \$\w\$(, \$\w\$)*,? (and )?\$\w\$/.test(it.prompt || "") && !it.ordered) err(`${id}: the prompt names the places of the list, so the answer needs ordered: true`);
+      }
       if (verify && !new RegExp(`(V\\[|let\\()"${id}"`).test(verify)) err(`${id}: answer ${it.answer} is not recomputed in ${path.basename(verifyPath)}`);
     }
     // Hints (AUTHORING-STANDARD §14): only on Practice, Review and Challenge Problems, one or two, never

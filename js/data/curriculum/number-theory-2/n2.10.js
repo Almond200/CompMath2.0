@@ -266,19 +266,19 @@ Chapter N2.11 brings the whole volume together: counting, construction, valuatio
     "open-period": {
       kind: "checkpoint",
       q: String.raw`How many digits are in the repeating block of the decimal of $\frac1{27}$?`,
-      answer: "3", prompt: "Enter the number.",
+      answer: "3",
       solution: String.raw`Long division: the remainders are $1$, $10$, $19$ (since $100=3\cdot27+19$), and then $190=7\cdot27+1$ brings back $1$. So $\frac1{27}=0.\overline{037}$, with $3$ digits in the block. Equivalently, $27\cdot37=999$, so $\frac1{27}=\frac{37}{999}$.`
     },
     "c-long13": {
       kind: "checkpoint",
       q: String.raw`Divide $1$ by $13$. How many digits are in the repeating block of its decimal?`,
-      answer: "6", prompt: "Enter the number.",
+      answer: "6",
       solution: String.raw`The remainders are $1,10,9,12,3,4$, and then $40=3\cdot13+1$ brings back $1$. The digits are $0,7,6,9,2,3$, so $\frac1{13}=0.\overline{076923}$, with $6$ digits in the block. The remainders are the powers $10^k\bmod13$, and $10^6\equiv1$ is the first power of $10$ that returns to $1$.`
     },
     "c-pre": {
       kind: "checkpoint",
       q: String.raw`How many digits come before the repeating block in the decimal of $\frac1{96}$?`,
-      answer: "5", prompt: "Enter the number.",
+      answer: "5",
       solution: String.raw`$96=2^5\cdot3$, so by {{ref:thm-preperiod}} the delay is $\max(5,0)=5$ and the block has $\operatorname{ord}_3(10)=1$ digit: $\frac1{96}=0.01041\overline6$.`
     },
     "c-term": {
@@ -401,7 +401,7 @@ From $5$ to $2024$: $b\equiv3\pmod4$ gives $7,11,\dots,2023$, which is $505$ val
     "c-carry": {
       kind: "checkpoint",
       q: String.raw`How many carries occur when $3876$ and $5249$ are added in base ten? Use digit sums rather than column addition.`,
-      answer: "3", prompt: "Enter the number.",
+      answer: "3",
       solution: String.raw`$3876+5249=9125$. The digit sums are $24$, $20$ and $17$, so there are $\frac{24+20-17}9=3$ carries. Column check: $6+9$, $7+4+1$ and $8+2+1$ carry, and $3+5+1=9$ does not.`
     },
     "ex-aime22": {
@@ -535,7 +535,7 @@ __Check.__ The two leading digits give $\frac14$, and the block gives $\frac14\c
     "c-base6": {
       kind: "checkpoint",
       q: String.raw`How many digits follow the point in the base-$6$ expansion of $\frac1{12}$?`,
-      answer: "2", prompt: "Enter the number.",
+      answer: "2",
       solution: String.raw`$12=2^2\cdot3$, and both primes divide $6$ once. By {{ref:thm-baseperiod}}, $t=\max(2,1)=2$ and $q'=1$, so the expansion ends after $2$ digits: $\frac1{12}=\frac3{36}=0.03_6$.`
     },
     "ex-amc19": {

@@ -807,7 +807,7 @@ In the figure, $B$, $D$, $F$ are the reflections of the circumcenter of $ACE$ in
 $$\begin{aligned}x:&\quad6-\tfrac{s_3}{\sqrt2}-s_4=0,\\ y:&\quad2+\tfrac{s_3}{\sqrt2}-5=0.\end{aligned}$$
 So $s_3=3\sqrt2$ and $s_4=3$. The edges are $e_1=(6,0)$, $e_2=(0,2)$, $e_3=(-3,3)$, $e_4=(-3,0)$, $e_5=(0,-5)$. The ten determinants $\det(e_i,e_j)$ with $i<j$ are
 $$\begin{aligned}&12,\ 18,\ 0,\ -30,\ 6,\\&6,\ 0,\ 9,\ 15,\ 15,\end{aligned}$$
-taken in the order $(1,2),(1,3),(1,4),(1,5),(2,3),(2,4),(2,5),(3,4),(3,5),(4,5)$. Their sum is $51$, so the area is $\tfrac{51}2$.
+taken in the order $(1,2)$, $(1,3)$, $(1,4)$, $(1,5)$, $(2,3)$, $(2,4)$, $(2,5)$, $(3,4)$, $(3,5)$, $(4,5)$. Their sum is $51$, so the area is $\tfrac{51}2$.
 
 The lengths could also have been read off a triangle: extending $BC$ and $ED$ cuts off a right isosceles triangle with hypotenuse $CD$, so the sines of $45^\circ$ give the same lengths.`
     },

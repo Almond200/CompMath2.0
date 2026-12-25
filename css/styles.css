@@ -3678,6 +3678,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 /* Study links follow the typography of the app's cross-references. */
 .study-links, .card-resources .resource-list, .chain-study-links { font-size: calc(14.5px * var(--tx)); line-height: 1.6; }
 .study-links, .card-resources .resource-list { overflow-wrap: anywhere; }
+.practice-more summary { width: fit-content; margin: var(--sp-1) 0; font-size: calc(14.5px * var(--tx)); color: var(--accent); cursor: pointer; }
 .lesson-practice .resource-list, .topic-lessons .resource-list { font-size: calc(14.5px * var(--tx)); overflow-wrap: anywhere; }
 .study-link-sep { margin: 0 2px; color: var(--text-faint); }
 
@@ -3875,6 +3876,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .practice-insights .insight-charts h3 { margin: 0 0 var(--sp-2); font-size: calc(15px * var(--tx)); color: var(--text); }
 .insight-bar-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(36px, 1fr) auto; gap: var(--sp-2); align-items: center; margin: var(--sp-1) 0; }
 .insight-track { display: flex; height: 9px; border-radius: 4px; overflow: hidden; }
+.insight-bars-note { margin: var(--sp-2) 0 0; font-size: var(--fs-ui); }
 .insight-cells, .insight-legend { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
 .insight-cells a { display: grid; place-items: center; min-width: 27px; min-height: 27px; border-radius: 4px; color: white; font-size: var(--fs-ui); text-decoration: none; font-variant-numeric: tabular-nums; }
 .insight-cells a:hover { filter: var(--btn-hover); }

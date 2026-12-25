@@ -148,6 +148,8 @@ The stages of §2 are a toolbox, not a template. A section uses those its purpos
 
 **Answers that are points** (2026-12-22). A point or ordered tuple is stored as `(2,3)` and typed as (2, 3); `LearnAnswer.same` compares it entry by entry, so $(3\sqrt5,2)$ may be typed in any equal form. Give the item the prompt "Enter the point in the form $(x,y)$."
 
+**Answers that are lists** (2026-12-25). A list is stored with a space after each comma, `answer: "161, 529"`, since `161,529` is one number. Its prompt says what to enter: "Enter all values, separated by commas." The values count in any order. Where the prompt names the places ("Enter $r$ and $s$ in that order"), the item also has `ordered: true`, and only that order is right. `check-chapters.cjs` checks both. A checkpoint shows its prompt as an exercise does, so write one only where it says something the question doesn't.
+
 **Answers must be real numbers** (2026-12-12). The answer box compares real values, so a question whose answer is a complex number asks for something real about it (its real or imaginary part, $a+b$, its modulus or argument). `check-chapters.cjs` fails on a typed answer the box cannot grade.
 
 Students become independent through the progression of problem difficulty and structure, not through partial solutions. Each chapter therefore has substantial independent practice, mostly from the contest archive, with our own problems where they serve a purpose the archive cannot (a reverse problem with chosen numbers, a conceptual contrast, a small first application).

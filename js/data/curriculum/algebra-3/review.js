@@ -27,7 +27,7 @@ __The sum.__ It telescopes ({{go:A3.7.1|telescoping through differences}}). The 
     },
     "rv-bmt22": {
       kind: "review", slug: "2022-bmt-algebra-8", uses: ["A3.3", "A3.10"],
-      answer: "2022, 2022, 1", prompt: "The answer has the form $a!+2^b-c$ with positive integers $a$, $b$, $c$. Enter $a$, $b$, $c$.",
+      answer: "2022, 2022, 1", ordered: true, prompt: "The answer has the form $a!+2^b-c$ with positive integers $a$, $b$, $c$. Enter $a$, $b$, $c$ in that order.",
       solution: String.raw`The numbers $x_i$ cannot be found and are not wanted. All the data concern one polynomial, $P(t)=(t+x_1)(t+x_2)\cdots(t+x_{2022})$: it is monic of degree $2022$ and $P(k)=2^k$ for $k=0,1,\dots,2021$. The question is $P(2022)$, the next value.
 
 __Values and one coefficient.__ There are $2022$ values, one fewer than a polynomial of degree $2022$ needs, and the known leading coefficient supplies the missing condition. Consecutive integers suggest finite differences ({{go:A3.3:thm-diff|differences of a polynomial}}): the $2022$nd difference of $P$ is the constant $2022!$.
@@ -126,7 +126,7 @@ $$p(4)=-64+64-4-1=-5.$$`
     },
     "rv-hmmt12a": {
       kind: "review", slug: "2012-hmmt-february-algebra-6", uses: ["A3.2", "A3.6"],
-      answer: "1006, 2010, 2011", prompt: String.raw`The answer has the form $2^a\sqrt{2^b+2}-2^c$ with positive integers $a$, $b$, $c$. Enter $a$, $b$, $c$.`,
+      answer: "1006, 2010, 2011", ordered: true, prompt: String.raw`The answer has the form $2^a\sqrt{2^b+2}-2^c$ with positive integers $a$, $b$, $c$. Enter $a$, $b$, $c$ in that order.`,
       solution: String.raw`The two rules differ only in the sign of a square root, so the sum and the product of $a_{n+1}$ and $b_{n+1}$ are free of radicals. That suggests following the sum and product instead of the terms.
 
 __Two simple recurrences.__ Let $s_n=a_n+b_n$ and $p_n=a_nb_n$. Then

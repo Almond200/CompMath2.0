@@ -39,10 +39,11 @@ module.exports = async function checkProgress(browser, base) {
     assert.equal(await field.inputValue(), 'pp-trapezoid');
     await other.close();
 
-    for (const section of ['g1.2/2','g1.1/1','g1.2/2']) {
-      await page.goto(base + '/#/learn/geometry-1/' + section);
-      await page.waitForFunction(c => JSON.parse(localStorage.getItem('mq-learn2'))?.read[c], 'geometry-1/' + section.replace('g', 'G'));
-    }
+    // A page counts as visited once it has been open for 20 seconds (js/textbooks.js, VISIT).
+    await page.goto(base + '/#/learn/geometry-1/g1.2/2');
+    await page.waitForTimeout(1000);
+    assert.equal((await record(books)).read['geometry-1/G1.2/2'], undefined);
+    await page.waitForFunction(() => JSON.parse(localStorage.getItem('mq-learn2'))?.read['geometry-1/G1.2/2']);
     assert.equal(await record(earlier), null);
 
     {

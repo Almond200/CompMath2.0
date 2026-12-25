@@ -305,7 +305,7 @@ __Realness decides.__ For $c=\frac{10}3$, $ab=6$ while $a+b=-3$; since $9<24$, $
     "p-hmmt04": {
       kind: "practice",
       slug: "2004-hmmt-february-algebra-6",
-      answer: "1+sqrt(2),1-sqrt(2)",
+      answer: "1+sqrt(2), 1-sqrt(2)", prompt: "Enter all values, separated by commas.",
       solution: String.raw`Let $y=2-x$, so $s=x+y=2$ and $p=xy$. Then $x^4+y^4=\left(s^2-2p\right)^2-2p^2=2p^2-16p+16=34$, so $p^2-8p-9=0$ and $p=9$ or $p=-1$. Real $x$ and $y$ need $s^2\ge4p$, that is $p\le1$, so $p=-1$, and $x$ is a root of $t^2-2t-1$: $x=\boxed{1\pm\sqrt2}$. The value $p=9$ gives the nonreal roots $1\pm2\sqrt2\,i$.`
     },
     "p-cmimc21": {
@@ -664,7 +664,7 @@ __Real sums.__ The imaginary part of $\omega^i+2\omega^j+3\omega^k$ is a multipl
     "r-smt18": {
       kind: "practice",
       slug: "2018-smt-algebra-9",
-      answer: "18,21,25",
+      answer: "18, 21, 25", prompt: "Enter all values, separated by commas.",
       solution: String.raw`__The system is a product.__ The five equations say that
 $$\begin{aligned}&\left(x^3+ax^2+bx+c\right)\left(x^2+dx+e\right)\\&\quad=x^5+12x^4+57x^3+134x^2+156x+72,\end{aligned}$$
 since the left side has coefficients $a+d$, $b+ad+e$, $c+bd+ae$, $cd+be$, $ce$.
@@ -717,7 +717,7 @@ __The ratio.__ Then $x^2+y^2+z^2=-2e_2$, so the first equation says $2\left(-2e_
     "h-smt12": {
       kind: "practice",
       slug: "2012-smt-algebra-8",
-      answer: "2,cbrt(1/2)",
+      answer: "2, cbrt(1/2)", prompt: "Enter all values, separated by commas.",
       hints: [String.raw`Which symmetric quantities do the three equations determine?`],
       solution: String.raw`__Two equations in $e_1$, $e_2$.__ Here $A=-1$, $B=5$, $e_3=-2$. By {{ref:cyclic}}, $A+B=4=e_1e_2+6$, so $e_1e_2=-2$, and
 $$\begin{aligned}AB=-5&=e_2^3-2e_1^3-6e_1e_2e_3+36\\&=e_2^3-2e_1^3+12.\end{aligned}$$

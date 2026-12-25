@@ -898,7 +898,7 @@ From $a^2=2b^2$ we get $b<a<2b$, so $2b-a$ and $a-b$ are positive integers. And 
       solution: String.raw`$(a-b)^2=(a+b)^2-4ab$ is an integer. If $a$ and $b$ are rational, $a-b$ is a rational root of an integer, so $a-b$ is an integer. Its parity is the parity of $a+b$, because $4ab$ is even. So $a=\frac{(a+b)+(a-b)}2$ and then also $b$ are integers. That is why choice (C) cannot occur. The others can: $-1,-1$ for (A), and $2+\sqrt2$, $2-\sqrt2$ for (B), (D) and (E).`
     },
     "b-98h": {
-      kind: "practice", slug: "1998-hmmt-february-algebra-4", answer: "4,5", prompt: "Enter $r$ and $s$, separated by a comma.",
+      kind: "practice", slug: "1998-hmmt-february-algebra-4", answer: "4, 5", ordered: true, prompt: "Enter $r$ and $s$ in that order, separated by a comma.",
       hints: [String.raw`What happens to the root of a root when you square the top and the bottom?`],
       solution: String.raw`$(\sqrt2+\sqrt{10})^2=12+2\sqrt{20}=12+4\sqrt5=4(3+\sqrt5)$. So $\sqrt2+\sqrt{10}=2\sqrt{3+\sqrt5}$, and the quotient is $\frac{2\cdot2}5=\frac45$. So $r=4$ and $s=5$.`
     },

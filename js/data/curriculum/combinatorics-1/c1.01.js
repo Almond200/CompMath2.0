@@ -639,7 +639,7 @@ Since each of the four statements fails in some world that satisfies the hypothe
     "c-fence": {
       kind: "checkpoint",
       q: String.raw`Pages $38$ to $112$ of a book are torn out, both pages included. How many pages are torn out?`,
-      answer: "75", prompt: "Enter a number.",
+      answer: "75",
       solution: String.raw`The numbers from $38$ to $112$ are $112-38+1=75$ in number. Subtracting the ends gives $74$, which counts the steps between the numbers and loses one page.`
     },
     "ex-sum4": {

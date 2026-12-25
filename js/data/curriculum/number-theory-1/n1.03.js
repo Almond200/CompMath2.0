@@ -705,7 +705,7 @@ So $n$ is a square or $n=3m^2$ with $3\nmid m$. There are $31$ squares up to $10
       solution: String.raw`Let $m=gx$ and $n=gy$ with $\gcd(x,y)=1$. The equation becomes $gxy=3gx\cdot g$, so $y=3g$ and $n=3g^2$. From $3g^2<1000$ we get $g\le18$, and $n=3\cdot324=972$. With $x=1$ we have $m=18$, and $\gcd(18,972)=18$ is right. The answer is $972$.`
     },
     "a-17i": {
-      kind: "practice", slug: "2017-cmimc-number-theory-2", answer: "21,105,309", prompt: "Enter all values, separated by commas.",
+      kind: "practice", slug: "2017-cmimc-number-theory-2", answer: "21, 105, 309", prompt: "Enter all values, separated by commas.",
       solution: String.raw`Let $m=gx$ and $n=gy$ with $\gcd(x,y)=1$. Then $g(xy-1)=103$, and $103$ is prime.
 
 If $g=1$, then $xy=104=2^3\cdot13$. Without a common factor the pairs are $1,104$ and $8,13$. The sums are $105$ and $21$. If $g=103$, then $xy=2$ and the sum is $103\cdot3=309$. So the values are $21,105,309$.`

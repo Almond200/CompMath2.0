@@ -724,7 +724,7 @@ So $x=-7$ and $y=-24$, and indeed $49-105+32=-24$ and $576-1{,}176+593=-7$ ({{re
     "p-lehigh18": {
       kind: "practice",
       slug: "2018-lehigh-math-contest-21",
-      answer: "17,44",
+      answer: "17, 44", prompt: "Enter all values, separated by commas.",
       hints: [String.raw`The four denominators in $y=\sqrt{x-8}$ have shifts $\pm9$ and $\pm4$. Which two fractions belong together?`],
       solution: String.raw`__Pairing opposite shifts.__ Let $y=\sqrt{x-8}\ge0$. Then
 $$\begin{gathered}\frac6{y-9}+\frac{12}{y+9}=\frac{18(y-3)}{y^2-81},\\\frac1{y-4}+\frac7{y+4}=\frac{8(y-3)}{y^2-16}.\end{gathered}$$
