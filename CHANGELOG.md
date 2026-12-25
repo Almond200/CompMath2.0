@@ -1,5 +1,11 @@
 # Changelog
 
+**69 card openings (Claude, 2026-12-25; owner's request).**
+
+- The section grid and the search results show only a card's first two sentences, and on these 69 cards the first was a fragment ("Always divisible by $a - b$.") or made sense only beside the formula. Each now opens by saying what the card is about, as CONVENTIONS §1 asks. Conditions and variants follow as before.
+- Erdős–Szekeres said "run", which sounds like neighboring terms; the theorem is about subsequences, and the card, its formula box and its practice problem now say so.
+- The search by meaning still uses the old wording of these cards until its index is rebuilt (CONVENTIONS §13), which this session could not do; the search by words uses the new one.
+
 **Ceva's Theorem with the common point outside the triangle (Claude, 2026-12-25; owner's request).**
 
 - The Ceva's Theorem card now covers a common point outside the triangle: exactly one of the three points is on a side, two are on extensions, and the product is still 1. It has the proof, a figure with numbers, the obtuse triangle's altitudes as the everyday example, and the count of points on extensions that tells Ceva from Menelaus when the lengths are unsigned.

@@ -2130,7 +2130,7 @@ Multi-pile games on AIME and olympiad problems. The single-pile version is the l
 
 "erdos-szekeres": String.raw`
 ## Key forms
-- $mn + 1$ distinct terms contain an increasing run of length $m + 1$ or a decreasing run of length $n + 1$
+- $mn + 1$ distinct terms contain an increasing subsequence of length $m + 1$ or a decreasing one of length $n + 1$
 - with $m = n$: any $n^2 + 1$ distinct reals contain a monotone subsequence of length $n + 1$
 - the bound is sharp: $mn$ terms can avoid both
 
@@ -2145,7 +2145,7 @@ With $mn + 1$ terms but only $mn$ tags satisfying $u \le m$ and $d \le n$, the [
 For sharpness, write $m$ blocks, each a decreasing run of $n$ terms, with every term of a later block larger than every term of an earlier one: $n, n - 1, \ldots, 1,\ 2n, \ldots, n + 1, \ldots$. An increasing subsequence takes at most one term from each block, so at most $m$, and a decreasing one stays inside one block, so at most $n$.
 
 ## Useful observations
-- The proof is the technique worth carrying: to each term is attached the pair (longest increasing run ending there, longest decreasing run ending there), and any two terms have different labels, because whichever comes first extends one of the other's runs.
+- The proof is the technique worth carrying: to each term is attached the pair (length of the longest increasing subsequence ending there, length of the longest decreasing one), and any two terms have different labels, because the later term extends one of the earlier term's subsequences.
 - The trigger is a problem asking to guarantee a monotone subsequence, or to show a sequence cannot avoid one.
 - The labeling idea generalizes: pairing each element with two extremal statistics and counting the available pairs is a reusable pigeonhole setup.
 
@@ -2153,7 +2153,7 @@ For sharpness, write $m$ blocks, each a decreasing run of $n$ terms, with every 
 Guaranteeing a long monotone subsequence, and showing that a sequence cannot avoid one.
 
 ## Contest profile
-Olympiad combinatorics, typically as a lemma, and a natural companion to the Pigeonhole Principle. The bound is sharp, achieved by blocks arranged so that runs are short in both directions.
+Olympiad combinatorics, typically as a lemma, and a natural companion to the Pigeonhole Principle. The bound is sharp, achieved by blocks arranged so that both kinds of subsequence are short.
 `,
 
 "planar-graph-bound": String.raw`
