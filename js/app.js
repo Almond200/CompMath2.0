@@ -60,7 +60,6 @@
     get ELO_LO() { return ELO_LO; },
     get escapeAttr() { return escapeAttr; },
     get FAM_BY_SLUG() { return FAM_BY_SLUG; },
-    get FAM_LENGTH() { return FAM_LENGTH; },
     get famCount() { return famCount; },
     get famDot() { return famDot; },
     get FAMILIES() { return FAMILIES; },
@@ -117,7 +116,6 @@
     get paperSlug() { return paperSlug; },
     get pastPaperCatalog() { return pastPaperCatalog; }, set pastPaperCatalog(value) { pastPaperCatalog = value; },
     get pastPapers() { return pastPapers; },
-    get PERMITTED_STATEMENTS() { return PERMITTED_STATEMENTS; },
     get practiceConceptMode() { return practiceConceptMode; }, set practiceConceptMode(value) { practiceConceptMode = value; },
     get practiceEligible() { return practiceEligible; },
     get practiceSaveFailed() { return practiceSaveFailed; }, set practiceSaveFailed(value) { practiceSaveFailed = value; },
@@ -145,7 +143,6 @@
     get renderMath() { return renderMath; },
     get renderTopicPracticeSet() { return renderTopicPracticeSet; },
     get resourceList() { return resourceList; },
-    get ROUNDED() { return ROUNDED; },
     get runCommand() { return runCommand; },
     get savedStrategy() { return savedStrategy; },
     get saveLists() { return saveLists; },
@@ -3104,14 +3101,15 @@
   }
 
   // ---------- Problem database (tags + link only) ----------
+  const { contest, nameRe } = window.ContestFacts;
   // The display form of a reference. Round names are long ("2019 HMMT February Algebra and Number
   // Theory, Problem 3"), so the month, the round and the division are shortened: "2019 HMMT Feb Alg & NT #3",
   // "2021 CMIMC Combo & CS Div 1 #4", "2022 PUMaC A NT #2", "2015 Utah Senior #7" (owner: abbreviate titles).
   // `refInGroup` drops the contest's own name as well, for a row under that contest's heading.
   const ROUND_SHORT = { "Advanced Topics": "Adv Topics", "General": "Gen", "Algebra and Combinatorics": "Alg & Combo", "Algebra and Geometry": "Alg & Geo", "Combinatorics and Geometry": "Combo & Geo", "Algebra and Number Theory": "Alg & NT", "Combinatorics and Computer Science": "Combo & CS", "Combinatorics": "Combo", "Number Theory": "NT", "Computer Science": "CS", "Discrete Math": "Discrete" };
   const shortRound = r => { const d = r.match(/^(.*?) Division (\d)$/); return d ? `${shortRound(d[1])} Div ${d[2]}` : ROUND_SHORT[r] || r; };
-  const ROUNDED = "HMMT (?:February|November)|CMIMC|CHMMC|CMM|SMT|BMT|PUMaC Division [AB]|Utah State Math Contest|MATHCOUNTS (?:Chapter|State|National)|MBMT (?:Lower|Upper)";
-  const shortFam = f => f.replace(/^HMMT (February|November)$/, (_, m) => "HMMT " + m.slice(0, 3)).replace(/^PUMaC Division /, "PUMaC ").replace(/^Utah State Math Contest$/, "Utah");
+  const ROUNDED = nameRe(c => c.rounds);
+  const shortFam = f => contest(f).short || f;
   function refShort(ref) {
     const m = ref.match(new RegExp(`^(\\d{4}) (${ROUNDED}) (.+?),\\s*Problem\\s+(\\d+)$`));
     if (m) return `${m[1]} ${shortFam(m[2])} ${shortRound(m[3])} #${m[4]}`;
@@ -3183,7 +3181,6 @@
     return problemsLoading;
   }
   const TWIN_OF = {};
-  const FAM_LENGTH = { "AIME": 15, "AMC 8": 25, "AMC 10": 25, "AMC 12": 25 };
   const contestKey = p => p.year + " " + p.cname;
   const ELO_BIN = 200;
   let RATED_FAMS = [], ELO_LO = 200, ELO_HI = 3800;
@@ -5301,7 +5298,7 @@
   let browseKey = "", browseOpen = new Set();   // groups opened in full on the current page
   // Contest and year pages, problem statements, the topic and difficulty lists, and written solutions. In js/contest-pages.js.
   const {
-    paperKey, renderProblems, MAA_RE, MAA_CREDIT, PERMITTED_STATEMENTS, problemSourceLabel, archiveStatement,
+    paperKey, renderProblems, MAA_RE, MAA_CREDIT, problemSourceLabel, archiveStatement,
     hasProblemStatement, statementFile, loadStatements, showStatement, TOPIC_NODES, TOPIC_ROOTS, topicPath,
     topicLabel, topicHtml, topicProblems, topicHash, famColor, famDot, eloChartHtml, ctGroupsOf, contestFinderHtml,
     contestGroupsHtml, contestMatches, wireContestFinder, CONTEST_PREVIEW, contestExpansions, famMoreBtn, famExtra,

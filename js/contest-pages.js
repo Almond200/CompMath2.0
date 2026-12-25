@@ -4,11 +4,12 @@
 window.AppContestPages = function (app) {
   const {
     activity, uiIcon, state, $content, BY_ID, getRoute, renderMath, kindOf, resourceList, inlineStudyLinks, ordinal,
-    quantile, topicProfileHtml, savedStrategy, ROUNDED, refShort, refInGroup, stepChevron, famSlug, paperSlug,
-    paperHref, FAM_LENGTH, contestKey, ELO_BIN, famCount, CT_YEARS, ctYearsOpen, detailBodyHtml, noteRecent,
+    quantile, topicProfileHtml, savedStrategy, refShort, refInGroup, stepChevron, famSlug, paperSlug,
+    paperHref, contestKey, ELO_BIN, famCount, CT_YEARS, ctYearsOpen, detailBodyHtml, noteRecent,
     mathHtml, escapeAttr, practiceEligible, pastPapers, renderTopicPracticeSet, textbookPage, sectionSummary,
     contestSearchWords, contestAliasWords, contestWordScorer, render, updatePageTitle
   } = app;
+  const { contest, contestNames, nameRe, GROUPS } = window.ContestFacts;
 
   // ---------- Problem Database: competition/year navigator + per-problem detail ----------
   // A contest's papers in the order they were sat. A sitting is a year, except in 2021, when the
@@ -28,9 +29,7 @@ window.AppContestPages = function (app) {
   const roundOf = p => /^HMMT/.test(p.fam) ? p.cname.replace(/^HMMT \w+ /, "").replace(/^Algebra and Number Theory$/, "Algebra")
     // SMT's third subject was Advanced, then Discrete (Combinatorics and Number Theory in 2021): one series.
     : p.fam === "SMT" ? p.cname.replace(/^SMT /, "").replace(/^Advanced$/, "Discrete")
-    : p.fam === "CMIMC" ? p.cname.replace(/^CMIMC /, "")
-    : p.fam === "Utah State Math Contest" ? p.cname.replace(/^Utah State Math Contest /, "")
-    : /^(BMT|BmMT|PUMaC Division [AB]|MATHCOUNTS (?:Chapter|State|National)|MBMT (?:Lower|Upper))$/.test(p.fam) ? p.cname.slice(p.fam.length + 1) : "";
+    : contest(p.fam).byRound ? p.cname.slice(p.fam.length + 1) : "";
   const roundSlug = slug => String(slug || "").replace(/algebra-and-number-theory$/, "algebra").replace(/^smt-advanced$/, "smt-discrete");
   function famPapers(fam, round = "") {
     const id = fam + "|" + round;
@@ -262,7 +261,7 @@ window.AppContestPages = function (app) {
         <select class="ct-yb-select" aria-label="Year">${years.map(y => `<option value="${y}"${y === year ? " selected" : ""}>${y}</option>`).join("")}</select>
         ${newer ? `<a class="ct-yb-step" href="${ystep(newer)}" data-step-year="${newer}" aria-label="${newer}">${stepChevron(1)}</a>` : `<span class="ct-yb-step is-off" aria-hidden="true">${stepChevron(1)}</span>`}
       </div>
-      ${gnames.length > 1 ? `<div class="ct-papers" role="tablist" aria-label="Contest papers">${gnames.map((gn, k) => `<button type="button" role="tab" id="ct-paper-tab-${k}" aria-controls="ct-paper-panel-${k}" data-g="${k}" aria-selected="${k === shownG}">${escapeAttr(gn.replace(new RegExp("^" + year + "\\s*"), "").replace(/^(Spring|Fall) AMC /, "$1 ").replace(new RegExp(`^(?:${ROUNDED}|BmMT) (.+)$`), (_, r) => r))}</button>`).join("")}</div>${twoSittings ? `<p class="pp-twice">${escapeAttr(fam)} was held twice in 2021: in spring, the contest moved from fall 2020, and again in fall.</p>` : ""}` : ""}
+      ${gnames.length > 1 ? `<div class="ct-papers" role="tablist" aria-label="Contest papers">${gnames.map((gn, k) => `<button type="button" role="tab" id="ct-paper-tab-${k}" aria-controls="ct-paper-panel-${k}" data-g="${k}" aria-selected="${k === shownG}">${escapeAttr(gn.replace(new RegExp("^" + year + "\\s*"), "").replace(/^(Spring|Fall) AMC /, "$1 ").replace(new RegExp(`^(?:${nameRe(c => c.rounds || c.byRound)}) (.+)$`), (_, r) => r))}</button>`).join("")}</div>${twoSittings ? `<p class="pp-twice">${escapeAttr(fam)} was held twice in 2021: in spring, the contest moved from fall 2020, and again in fall.</p>` : ""}` : ""}
       ${body}
       <nav class="topic-nav" aria-label="Neighbouring years">
         ${older ? `<a class="topic-step" href="${ystep(older)}" data-step-year="${older}"><span class="ts-dir">${uiIcon("arrow-left")} Earlier</span><span class="ts-name">${escapeAttr(fam)} ${older}</span></a>` : "<span></span>"}
@@ -295,7 +294,7 @@ window.AppContestPages = function (app) {
     const prev = i > 0 ? sibs[i - 1] : null;
     const next = i >= 0 && i < sibs.length - 1 ? sibs[i + 1] : null;
     const bySlot = {}; sibs.forEach(q => { bySlot[q.num] = q; });
-    const total = Math.max(FAM_LENGTH[p.fam] || 0, sibs[sibs.length - 1].num);
+    const total = Math.max(contest(p.fam).format?.count || 0, sibs[sibs.length - 1].num);
     const cells = [];
     for (let k = 1; k <= total; k++) {
       const q = bySlot[k];
@@ -319,48 +318,16 @@ window.AppContestPages = function (app) {
   // ---------- Problem statements ----------
   // Keep the MAA files at the root so the existing importer can refresh them independently.
   const MAA_RE = /\b(AMC|AIME|AJHSME)\b/;
-  const HMMT_STATEMENTS = {
-    dir: "hmmt",
-    credit: "© HMMT"
-  };
-  const CEMC_STATEMENTS = {
-    dir: "cemc",
-    credit: "© University of Waterloo (CEMC)"
-  };
   const MAA_CREDIT = "© Mathematical Association of America";
   const AHSME_STATEMENTS = { dir: "ahsme", credit: MAA_CREDIT };
-  // Statements reproduced with the organizers' permission (owner, 2026-11-20).
-  const PERMITTED_STATEMENTS = {
-    "SMT": { dir: "smt", credit: "© Stanford Math Tournament" },
-    "BMT": { dir: "bmt", credit: "© Berkeley Math Tournament" },
-    "BmMT": { dir: "bmmt", credit: "© Berkeley Math Tournament" },
-    "ARML": { dir: "arml", credit: "© American Regions Mathematics League" },
-    "ARML Local": { dir: "arml", credit: "© American Regions Mathematics League" },
-    "CMIMC": { dir: "cmimc", credit: "© Carnegie Mellon Informatics and Mathematics Competition" },
-    "CHMMC": { dir: "chmmc", credit: "© Caltech Harvey Mudd Math Competition" },
-    "CMM": { dir: "chmmc", credit: "© Caltech Math Meet" },
-    "Duke Math Meet": { dir: "duke", credit: "© Duke Math Meet" },
-    "MMATHS": { dir: "mmaths", credit: "© Yale Math Competitions" },
-    "Girls in Math at Yale": { dir: "gmay", credit: "© Yale Math Competitions" },
-    "UMD HSMC": { dir: "umd", credit: "© University of Maryland High School Mathematics Competition" },
-    "Lehigh": { dir: "lehigh", credit: "© Lehigh University High School Math Contest" },
-    "Utah State Math Contest": { dir: "utah", credit: "© Utah State Math Contest" },
-    "Columbus State Tournament": { dir: "columbus", credit: "© Columbus State Invitational Mathematics Tournament" },
-    "MBMT Lower": { dir: "mbmt", credit: "© Montgomery Blair Math Tournament" },
-    "MBMT Upper": { dir: "mbmt", credit: "© Montgomery Blair Math Tournament" },
-    "Calgary Junior Math Contest": { dir: "calgary", credit: "© University of Calgary Junior Mathematics Contest" },
-    "PUMaC Division A": { dir: "pumac", credit: "© Princeton University Mathematics Competition" },
-    "PUMaC Division B": { dir: "pumac", credit: "© Princeton University Mathematics Competition" }
-  };
   function problemSourceLabel(p) {
     if (p.sourceMirror) return "Open the original paper (mirror)";
     return p.urlLabel === "archive" ? "Open in archive" : "Open on AoPS";
   }
   function archiveStatement(p) {
-    if (p.year >= 1998 && p.year <= 2026 && /^HMMT (February|November)$/.test(p.fam)) return HMMT_STATEMENTS;
-    if (p.year >= 1998 && /^(Pascal|Cayley|Fermat) Contest$/.test(p.fam)) return CEMC_STATEMENTS;
     if (/\bAHSME\b/.test(p.ref)) return AHSME_STATEMENTS;
-    return PERMITTED_STATEMENTS[p.fam] || null;
+    const s = contest(p.fam).statements;
+    return s && p.year >= (s.from || 0) && p.year <= (s.to || Infinity) ? s : null;
   }
   const hasProblemStatement = p => MAA_RE.test(p.ref) || !!archiveStatement(p);
   // The statement file a problem lives in: its contest's folder and year, or the MAA year file. Sets graded from
@@ -509,8 +476,7 @@ window.AppContestPages = function (app) {
   }
   // Difficulty: Elo ratings in bins of 200. Each contest has its own colour (the level tokens),
   // so one chart can stack every contest and still show which is which.
-  const FAM_COLOR = { "AMC 8": "var(--level-mc)", "AMC 10": "var(--level-10)", "AMC 12": "var(--level-12)", "AIME": "var(--level-aime)", "HMMT November": "var(--level-hmmtn)", "PUMaC Division A": "var(--level-pumac-a)", "PUMaC Division B": "var(--level-pumac-b)", "BMT": "var(--level-bmt)", "BmMT": "var(--level-bmmt)", "ARML": "var(--level-arml)", "ARML Local": "var(--level-arml-local)", "SMT": "var(--level-smt)", "Duke Math Meet": "var(--level-dmm)", "CHMMC": "var(--level-chmmc)", "CMM": "var(--level-chmmc)", "UMD HSMC": "var(--level-umd)", "CMIMC": "var(--level-cmimc)", "Math Prize for Girls": "var(--level-mpfg)", "MMATHS": "var(--level-mmaths)", "Girls in Math at Yale": "var(--level-gim)", "Lehigh": "var(--level-lehigh)", "Utah State Math Contest": "var(--level-utah)", "MATHCOUNTS Chapter": "var(--level-mcc)", "MATHCOUNTS State": "var(--level-mcs)", "MATHCOUNTS National": "var(--level-mcn)", "MBMT Lower": "var(--level-mbl)", "MBMT Upper": "var(--level-mbu)", "Calgary Junior Math Contest": "var(--level-calg)", "Columbus State Tournament": "var(--level-cols)", "Fermat Contest": "var(--level-fermat)", "Cayley Contest": "var(--level-cayley)", "Pascal Contest": "var(--level-pascal)", "UKMT SMC": "var(--level-ukmt)", "UKMT IMC": "var(--level-ukmti)", "UKMT JMC": "var(--level-ukmtj)" };
-  const famColor = f => FAM_COLOR[f] || "var(--level-oly)";
+  const famColor = f => `var(${contest(f).color || "--level-oly"})`;
 
   // The scale ends at 3800 unless a problem is rated above that (owner, 2026-11-12: harder
   // contests than the AIME may be added); both ends grow to include every actual rating.
@@ -579,17 +545,10 @@ window.AppContestPages = function (app) {
   // ---------- Practice's Contests list: groups, a finder and jump chips (owner, 2026-11-21) ----------
   // The list grew to some forty contests, so it is grouped under headings that open and close, with a finder
   // for a contest name or a year and a chip per group to jump to it.
-  const CT_GROUPS = [
-    ["maa", "AMC and AIME", f => /^(AMC \d+|AIME)$/.test(f)],
-    ["college", "College tournaments", f => /^(HMMT (February|November)|PUMaC|CMIMC|SMT|BMT|BmMT|CHMMC|CMM|Duke Math Meet|MMATHS|Girls in Math|UMD HSMC|Lehigh|Math Prize)/.test(f)],
-    ["middle", "Middle school", f => /^(MATHCOUNTS|MBMT)/.test(f)],
-    ["regional", "Regional and state", f => /^(ARML|Utah State|Columbus State|Calgary)/.test(f)],
-    ["intl", "Canada and the UK", f => /^(Pascal|Cayley|Fermat|UKMT)/.test(f)]
-  ];
   const ctGroupsOpen = new Set();
   const ctGroupsOf = fams => {
-    const out = CT_GROUPS.map(([key, label, test]) => ({ key, label, items: fams.filter(test) })).filter(g => g.items.length);
-    const rest = fams.filter(f => !CT_GROUPS.some(g => g[2](f)));
+    const out = GROUPS.map(([key, label]) => ({ key, label, items: fams.filter(f => contest(f).group === key) })).filter(g => g.items.length);
+    const rest = fams.filter(f => !contest(f).group);
     if (rest.length) out.push({ key: "other", label: "Other contests", items: rest });
     return out;
   };
@@ -722,7 +681,7 @@ window.AppContestPages = function (app) {
   // Contest filters feature the AMC and AIME. Profiles and card problems show the first three
   // available contests. Expansions reset on navigation unless Settings opens them by default.
   const CONTEST_PREVIEW = 3;
-  const CORE_FAMS = new Set(["AMC 8", "AMC 10", "AMC 12", "AIME"]);
+  const CORE_FAMS = new Set(contestNames(c => c.group === "maa"));
   const contestExpansions = new Map();
   const famsOpen = key => contestExpansions.get(key) ?? state.contestLists === "show";
   // n counts the contests hidden when the list is folded.
@@ -734,7 +693,7 @@ window.AppContestPages = function (app) {
   const famExtra = (extra, key) => extra ? ` data-fam-extra="${key}"${famsOpen(key) ? "" : " hidden"}` : "";
   // Papers of one contest (the AMC 8, 10 and 12; HMMT February and November; ARML and ARML Local;
   // PUMaC's two divisions) sit together in the Contests list, without a rule between them (owner, 2026-11-14).
-  const famSeries = f => f.replace(/^(?:CHMMC|CMM)$/, "Caltech Math Meet").replace(/^AMC \d+$/, "AMC").replace(/^MATHCOUNTS (Chapter|State|National)$/, "MATHCOUNTS").replace(/^(Fermat|Cayley|Pascal) Contest$/, "CEMC").replace(/^UKMT [SIJ]MC$/, "UKMT").replace(/^(MMATHS|Girls in Math at Yale)$/, "Yale Math Competitions").replace(/^(BMT|BmMT)$/, "Berkeley Math Tournament").replace(/ (February|November|Local|Division [AB]|Lower|Upper)$/, "");
+  const famSeries = f => contest(f).series || f;
   const extraFams = list => list.filter(f => !CORE_FAMS.has(f)).length;
   document.addEventListener("click", e => {
     const b = e.target.closest(".fam-more-btn");
@@ -1135,7 +1094,7 @@ window.AppContestPages = function (app) {
   }
 
   return {
-    paperKey, renderProblems, MAA_RE, MAA_CREDIT, PERMITTED_STATEMENTS, problemSourceLabel, archiveStatement,
+    paperKey, renderProblems, MAA_RE, MAA_CREDIT, problemSourceLabel, archiveStatement,
     hasProblemStatement, statementFile, loadStatements, showStatement, TOPIC_NODES, TOPIC_ROOTS, topicPath,
     topicLabel, topicHtml, topicProblems, topicHash, famColor, famDot, eloChartHtml, ctGroupsOf, contestFinderHtml,
     contestGroupsHtml, contestMatches, wireContestFinder, CONTEST_PREVIEW, contestExpansions, famMoreBtn, famExtra,

@@ -32,10 +32,10 @@ window.AppPracticePage = function (app) {
   const externalPracticePrompt = p => !!p.url && (practiceSessions.exactKey(p.slug)?.external ||
     (officialKey(p.slug) != null && !app.hasProblemStatement(p)));
   const practiceEligible = p => (hasMockAnswer(p) || paperProblem(p)) && !isVoidedProblem(p);
-  // Contests whose papers are multiple choice with five options, like the AMC; the others take a
-  // short answer. A problem with an official letter key is multiple choice whatever its contest.
-  const MC_FAMS = new Set(["AMC 8", "AMC 10", "AMC 12", "UKMT JMC", "UKMT IMC", "UKMT SMC", "Pascal Contest", "Cayley Contest", "Fermat Contest", "UMD HSMC", "Columbus State Tournament", "Utah State Math Contest"]);
-  const multipleChoice = p => { const k = officialKey(p.slug); return k != null ? /^[A-F]$/.test(k) : !practiceSessions.exactKey(p.slug) && MC_FAMS.has(p.fam); };
+  // A problem with an official letter key is multiple choice whatever its contest. The rest go by the
+  // contest: some papers have five options, like the AMC (`choice` in js/contest-facts.js), the others
+  // take a short answer.
+  const multipleChoice = p => { const k = officialKey(p.slug); return k != null ? /^[A-F]$/.test(k) : !practiceSessions.exactKey(p.slug) && window.ContestFacts.contest(p.fam).choice === true; };
   const loadPracticeStatements = problems => Promise.all([...new Set(problems
     .filter(p => !paperProblem(p) && !externalPracticePrompt(p) && !window.MATH_MOCK_EXTRAS?.[p.slug])
     .map(app.statementFile))].map(app.loadStatements));

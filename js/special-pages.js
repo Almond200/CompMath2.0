@@ -422,6 +422,7 @@ window.AppSpecialPages = function (app) {
   // Contest names drawn from the problem references: families ("AIME", "AMC 12"), exact contests
   // ("AIME II", "HMMT February Geometry") and, when a year is typed, single sittings.
   let contestNames = null;
+  const NAMED = new RegExp(`^(Fall )?(${window.ContestFacts.nameRe()})`);
   function getContests() {
     if (!app.problemsReady) return [];
     if (contestNames) return contestNames;
@@ -430,7 +431,7 @@ window.AppSpecialPages = function (app) {
       const sitting = p.ref.replace(/,?\s*Problem.*$/, "").trim();
       const base = sitting.replace(/\b(19|20)\d\d\b/, "").replace(/\s+/g, " ").trim();
       bump(sitting); bump(base);
-      const m = base.match(/^(Fall )?(AMC 1[02]|AIME|HMMT February|HMMT November|HMMT|ARML Local|ARML|SMT|Duke Math Meet|CHMMC|CMM|UMD HSMC|CMIMC|Math Prize for Girls|MMATHS|Girls in Math at Yale|Lehigh|Utah State Math Contest|BMT|BmMT|PUMaC Division [AB]|MATHCOUNTS (?:Chapter|State|National)|MBMT (?:Lower|Upper)|Calgary Junior Math Contest|Columbus State Tournament|Fermat Contest|Cayley Contest|Pascal Contest|UKMT SMC|UKMT IMC|UKMT JMC)/);
+      const m = base.match(NAMED);
       if (m && m[2] !== base) bump(m[2]);
       if (/^HMMT (February|November)/.test(base) && base !== "HMMT") bump("HMMT");
     });
