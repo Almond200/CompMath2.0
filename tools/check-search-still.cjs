@@ -19,8 +19,8 @@ const NO_CSS = 'html:has(.topbar :focus) { scroll-padding-top: calc(var(--topbar
     catch (e) { console.log(`${engine} is not installed here, so it was not checked.`); continue; }
     for (const variant of probe ? ['both', 'css only', 'holds only', 'neither'] : ['both']) for (const [width, height] of [[1280, 900], [375, 760]]) {
       const phone = width < 700, ways = phone ? ['tap', 'tab', 'click'] : ['click', 'slash', 'tab'];
-      const cases = (probe ? PAGES.slice(0, 3) : PAGES).flatMap(hash => [true, false].flatMap(far => ways.map(way => ({ hash, far, way }))));
-      const worker = async () => {
+      const cases = (probe ? PAGES.slice(0, 2) : PAGES).flatMap(hash => (probe ? [true] : [true, false]).flatMap(far => ways.map(way => ({ hash, far, way }))));
+      const worker = async () => { try {
       const context = await browser.newContext({ viewport: { width, height }, hasTouch: phone });
       const page = await context.newPage(), errors = [];
       page.on('pageerror', e => errors.push(e.message));
@@ -61,17 +61,18 @@ const NO_CSS = 'html:has(.topbar :focus) { scroll-padding-top: calc(var(--topbar
           await page.keyboard.press('Escape'); await page.waitForTimeout(500);
           const closed = Math.abs(await y() - start);
           const row = { engine, variant, width, hash, far: far ? start : 0, way, focused, typed, back, closed };
-          rows.push(row);
+          rows.push(row); if (probe) console.log(JSON.stringify(row));
           if (typed > 2 || back > 60 || closed > 60) failures.push(row);
       }
       if (errors.length) failures.push({ engine, width, errors });
       await context.close();
+      } catch (e) { failures.push({ engine, variant, width, error: String(e).slice(0, 400) }); console.log(JSON.stringify(failures.at(-1))); }
       };
       await Promise.all([1, 2, 3, 4].map(worker));   // four pages at a time
     }
     await browser.close();
   }
-  if (probe) { for (const r of rows) if (r.typed > 2 || r.back > 2 || r.closed > 2) console.log(JSON.stringify(r)); console.log(rows.length, 'cases'); return; }
+  if (probe) return;
   assert.deepEqual(failures, [], 'the page moved behind the search box');
   console.log(`${rows.length} ways into and through the search box left the page where it was.`);
 })().catch(e => { console.error(e); process.exit(1); });
