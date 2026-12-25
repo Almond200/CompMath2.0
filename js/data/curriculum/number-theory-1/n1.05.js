@@ -1691,7 +1691,7 @@ If $n=2m$, then $n-m=m$, and we are done. If $n=3m$, then $n-m=2m$ is a multiple
     },
     "r-01c": {
       kind: "practice", slug: "2020-columbus-state-tournament-29", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`After $n$ steps the numbers of balls in the boxes are the digits of $n$ in base $6$: a box is full with $5$, and then the next step adds one in the next box and empties those before. $2020=1296+3\cdot216+2\cdot36+0\cdot6+4$, so $13204_6$. The sum is $10$, choice (D).`
+      solution: String.raw`After $n$ steps the numbers of balls in the boxes are the digits of $n$ in base $6$: a box is full when it holds $5$ balls, and then the next step adds one in the next box and empties those before. $2020=1296+3\cdot216+2\cdot36+0\cdot6+4$, so $13204_6$. The sum is $10$, choice (D).`
     },
     "r-18m": {
       kind: "practice", slug: "2018-mmaths-individual-3", answer: "4", prompt: "Enter a number.",

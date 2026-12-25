@@ -232,7 +232,7 @@ __Why not 64/6.__ Dividing assumes every class has $6$ members. The periodic wor
       solution: String.raw`__Period by period.__ By {{ref:primitive}}, $P(1)=2$, $P(2)=4-2=2$, $P(3)=8-2=6$, $P(4)=16-2-2=12$, $P(6)=64-2-2-6=54$, and
 $$P(12)=4096-(2+2+6+12+54)=4020.$$
 
-__The classes.__ Each primitive word of length $12$ has a class of $12$ words, all primitive, so they form $\frac{4020}{12}=\boxed{335}$ classes. Adding the classes of the other periods, $\frac22+\frac22+\frac63+\frac{12}4+\frac{54}6=17$, gives $352$ necklaces of length $12$ in all.`
+__The classes.__ Each primitive word of length $12$ has a class of $12$ words, all primitive, so they form $\frac{4020}{12}=\boxed{335}$ classes. Adding the classes of the other periods, $\frac21+\frac22+\frac63+\frac{12}4+\frac{54}6=17$, gives $352$ necklaces of length $12$ in all.`
     },
     "c-restrict": {
       kind: "checkpoint",

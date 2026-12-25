@@ -107,7 +107,7 @@
     var N = 12;
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Pascal&rsquo;s triangle</div>' +
-      '<div class="tool-row">colour: <select class="tool-in pt-mode"><option value="0">values</option><option value="2">mod 2 (Sierpiński)</option><option value="3">mod 3</option><option value="5">mod 5</option></select></div>' +
+      '<div class="tool-row">color: <select class="tool-in pt-mode"><option value="0">values</option><option value="2">mod 2 (Sierpiński)</option><option value="3">mod 3</option><option value="5">mod 5</option></select></div>' +
       '<div class="pt-grid"></div><div class="tool-cap pt-cap">Hover a cell to see Pascal&rsquo;s identity.</div></div>';
     var grid = host.querySelector(".pt-grid"), cap = host.querySelector(".pt-cap");
     var C = []; for (var n = 0; n <= N; n++) { C[n] = []; for (var k = 0; k <= n; k++) C[n][k] = (k === 0 || k === n) ? 1 : C[n - 1][k - 1] + C[n - 1][k]; }

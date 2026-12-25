@@ -268,7 +268,7 @@ A second transformation changes what a step means. A step that changes two coord
 
 - __Involutions.__ A sign-reversing involution leaves only its fixed points; it is built by toggling the first available defect, and the proof must show the defect is still first after the toggle.
 - __Incidences.__ Counting (point, block) and (two marks, block) two ways gives the mean and the second factorial moment; balancing gives the least number of pairs, and the bound is the answer only when its equality pattern occurs.
-- __Signed convolutions.__ Matching at the first singly selected index leaves the pairs with $A=B$; half the sum of the unsigned and signed counts counts the even objects.
+- __Signed convolutions.__ Matching at the first singly selected index leaves the pairs with $A=B$; half the sum of the unsigned and signed counts is the number of even objects.
 - __Cycle lemma.__ Steps at most one with total $k$ give exactly $k$ good cyclic shifts; counting shifts with their positions gives the ballot and Catalan counts, strict and weak.
 - __Switching tails.__ Swapping at the first common vertex gives the $2\times2$ determinant for disjoint pairs of paths, which counts the straight pairs when the order forces crossed pairs to meet.
 

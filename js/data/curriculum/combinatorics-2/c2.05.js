@@ -614,7 +614,7 @@ __The table.__ $s_4=6$, $s_5=9$, $s_6=13$, $s_7=19$, $s_8=28$, $s_9=41$, $s_{10}
       kind: "example",
       title: "The lost boarding pass",
       problem: String.raw`Five passengers board a plane with five seats, each holding a ticket for a different seat. The first has lost her pass and sits in a seat chosen at random. Each later passenger takes their own seat if it is free, and otherwise a random free seat. What is the probability that the last passenger gets their own seat?`,
-      solution: String.raw`__The state.__ Call the first passenger's seat seat $1$ and the last passenger's seat seat $n$. Whenever a passenger is displaced, the situation is the same as at the start, with fewer seats: one displaced passenger choosing at random among the free seats, which include seat $1$ and seat $n$. So let $p_n$ be the probability of success with $n$ seats.
+      solution: String.raw`__The state.__ Number the first passenger's seat $1$ and the last passenger's seat $n$. Whenever a passenger is displaced, the situation is the same as at the start, with fewer seats: one displaced passenger choosing at random among the free seats, which include seat $1$ and seat $n$. So let $p_n$ be the probability of success with $n$ seats.
 
 __The recurrence.__ The first passenger takes seat $1$ (then everyone, including the last, sits correctly), seat $n$ (failure), or seat $k$ for some $1<k<n$, each with probability $\tfrac1n$. In the last case passengers $2,\dots,k-1$ sit correctly and passenger $k$ is displaced among $n-k+1$ free seats, still including seats $1$ and $n$: probability $p_{n-k+1}$. So
 $$p_n=\frac1n\Bigl(1+0+\sum_{k=2}^{n-1}p_{n-k+1}\Bigr),\qquad p_2=\tfrac12.$$
