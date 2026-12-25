@@ -279,6 +279,36 @@ keep(draw("ch-hmmt07", "Quadrilateral ABCD with diagonal AC bisecting angle A, d
 Z = cyc("ABCD", (150, 235, 325, 40)); a1 = 150; Z = {"A": deg(125), "C": deg(265), "B": deg(190)}; ph = 125 + 265 - 190 - 180; Z["D"] = deg(ph); Z["P"] = meet(Z["A"], Z["C"], Z["B"], Z["D"]); assert near(dot(sub(Z["A"], Z["C"]), sub(Z["B"], Z["D"])), 0)
 Z["M"], Z["N"], Z["O"] = mid(Z["A"], Z["D"]), mid(Z["B"], Z["C"]), O; assert near(dist(O, Z["N"]) * 2, dist(Z["A"], Z["D"]))
 keep(draw("ch-brahmagupta2", "A cyclic quadrilateral ABCD with perpendicular diagonals meeting at P, the center O, and the midpoints M of AD and N of BC", "$PMON$ is a parallelogram, so $ON=PM$.", Z, given="ABCDA", aux="AC BD", key="ON PM", key2="PN OM", circ=[("O", 1, "given")], right="P:AB N:OB", at={"P": 200, "O": 0}))
+# more figures, 2026-12-25
+O = (0.0, 0.0)
+Z = {"C": (0.0, 0.0), "A": (0.0, 9.0), "B": (12.0, 0.0)}; Z["O"] = mid(Z["A"], Z["B"]); assert near(dist(Z["O"], Z["C"]), 7.5)
+keep(draw("c-circumradius", "A right triangle with legs 9 and 12 in the circle whose diameter is its hypotenuse", "The hypotenuse $AB=15$ is a diameter.", Z, given="BCA", key="AB", aux="OC", circ=[("O", 7.5, "given")], right="C:AB", lens="AC=9; CB=12", at={"C": -140, "O": 45}))
+Z = cyc("ABCD", (100, 190, 0, 0)); A_, B_ = 73, 96                    # arcs: BCD=146, CDA=192
+Z = cyc("ABCD", (110, 110 + 360 - 146 - 128, 110 + 168, 110 - 128)); assert near(angle_at(Z["A"], Z["D"], Z["B"]), 73)and near(angle_at(Z["B"], Z["A"], Z["C"]), 96)
+keep(draw("c-opposite", "Cyclic quadrilateral ABCD with angles 73 degrees at A and 96 degrees at B", "Opposite angles of a cyclic quadrilateral add to $180^\\circ$.", Z, given="ABCDA", circ=[(O, 1, "given")], ang="A:DB=73° C:BD", ang2="B:AC*2=96° D:AC*2"))
+def cross(a, b, c, d, t):                                            # AC and BD cross at P: PA = a, PC = b, PB = c, PD = d
+    Z = {"P": (0.0, 0.0), "A": (-a, 0.0), "C": (b, 0.0), "B": mul(deg(t), -c), "D": mul(deg(t), d)}; o = circum(Z["A"], Z["B"], Z["C"]); assert near(dist(o, Z["D"]), dist(o, Z["A"])); return Z, o
+Z, o_ = cross(4.0, 9.0, 6.0, 6.0, 72)
+keep(draw("c-products", "Segments AC and BD crossing at P, with their endpoints on one circle", "$A$, $B$, $C$, $D$ are on one circle when the two products are equal.", Z, key="AC", key2="BD", circ=[(o_, dist(o_, Z["A"]), "aux")], lens="AP=4; PC=9; PB+=6; PD!=x", at={"P": 135}))
+Z = cyc("ADBC", (205, 335, 120, 50)); al = angle_at(Z["B"], Z["A"], Z["D"])
+Z = cyc("ADBC", (235, 305, 150, 60)); assert near(angle_at(Z["B"], Z["A"], Z["D"]), 35) and near(angle_at(Z["C"], Z["A"], Z["D"]), 35)
+keep(draw("c-choose", "Points B and C on one circle see segment AD under equal angles of 35 degrees", "$B$ and $C$ see $AD$ under the same angle. Double arcs: the angles on arc $BC$.", Z, given="ABCD AC BD", key2="AD", circ=[(O, 1, "aux")], ang2="B:AD C:AD", ang="A:BC*2 D:BC*2"))
+Z = {"B": (0.0, 0.0), "C": (10.0, 0.0)}; Z["A"] = meet(Z["B"], deg(66), Z["C"], add(Z["C"], deg(130))); Z["H"] = orth(Z["A"], Z["B"], Z["C"]); Z["E"] = foot(Z["B"], Z["A"], Z["C"]); Z["F"] = foot(Z["C"], Z["A"], Z["B"])
+assert near(angle_at(Z["A"], Z["B"], Z["C"]), 64) and near(angle_at(Z["H"], Z["B"], Z["C"]), 116)
+keep(draw("c-bhc", "Triangle ABC with altitudes BE and CF meeting at H", "The altitudes $BE$ and $CF$ meet at $H$. The angles of $AFHE$ at $E$ and $F$ are right.", Z, given="ABCA", key="BE CF", right="E:BA F:CA", ang2="A:BC=64°", ang="H:BC", at={"H": 90}))
+Z = cyc("ABCD", (105, 180, 300, 60)); assert near(angle_at(Z["A"], Z["B"], Z["D"]), 120)
+keep(draw("r-twice", "Cyclic quadrilateral ABCD whose angle at A is twice the angle at C", "Opposite angles $A$ and $C$ add to $180^\\circ$, and $\\angle A=2\\angle C$.", Z, given="ABCDA", circ=[(O, 1, "given")], ang="A:BD=2x", ang2="C:BD=x"))
+Z = {"A": (-3.0, 4.0), "B": (3.0, 4.0), "C": (3.0, -4.0), "D": (-3.0, -4.0)}
+keep(draw("r-parallelogram", "A rectangle ABCD in a circle, with its diagonal AC a diameter", "A cyclic parallelogram is a rectangle, and its diagonal $AC$ is a diameter.", Z, given="ABCDA", key="AC", circ=[(O, 5, "given")], right="B:AC", lens="AB!=6; AC=10"))
+Z = {"A": (0.0, 0.0), "B": (5.0, 0.0)}; Z["C"] = pt(Z["B"], deg(85), 4.2); Z["D"] = meet(Z["A"], deg(80), Z["C"], add(Z["C"], deg(85 + 75))); o_ = circum(Z["A"], Z["B"], Z["C"])
+assert near(angle_at(Z["B"], Z["A"], Z["C"]), 95) and near(angle_at(Z["C"], Z["B"], Z["D"]), 105) and near(angle_at(Z["D"], Z["A"], Z["C"]), 80) and dist(o_, Z["D"]) > dist(o_, Z["A"])
+keep(draw("r-not-cyclic", "Quadrilateral ABCD with the circle through A, B and C, which misses D", "The circle through $A$, $B$ and $C$ misses $D$.", Z, given="ABCDA", circ=[(o_, dist(o_, Z["A"]), "aux")], ang="A:DB=80° C:BD=105°", ang2="B:AC=95°"))
+Z = None
+def tri_angle(t): q, _ = cross(3.0, 8.0, 4.0, 6.0, t); return angle_at(q["A"], q["B"], q["C"]) - 40
+Z, o_ = cross(3.0, 8.0, 4.0, 6.0, bisect(tri_angle, 90, 150)); assert near(angle_at(Z["D"], Z["B"], Z["C"]), 40, 1e-5)
+keep(draw("r-products", "Segments AC and BD crossing at P with their endpoints on one circle; angles BAC and BDC stand on arc BC", "$\\angle BAC$ and $\\angle BDC$ stand on the same arc $BC$.", Z, given="AC BD", key="AB DC", circ=[(o_, dist(o_, Z["A"]), "aux")], ang2="A:BC D:BC", at={"P": 60}))
+Z = {"C": (0.0, 0.0), "A": (0.0, 10.0), "B": (24.0, 0.0)}; Z["M"] = mid(Z["A"], Z["B"]); assert near(dist(Z["M"], Z["C"]), 13)
+keep(draw("r-hypotenuse", "A right triangle with legs 10 and 24 in the circle on its hypotenuse, and the segment from the right angle to the midpoint M", "$M$ is the center of the circle through $A$, $B$ and $C$.", Z, given="ABCA", key="CM", circ=[("M", 13, "aux")], right="C:AB", ticks="AM MB", lens="AC=10; CB=24", at={"M": 60, "C": -150}))
 # ---- end of the figure pass ----
 js = ("// Generated by tools/curriculum/figures/g2_03.py from exact coordinates; do not edit by hand.\n"
       "window.MATH_CURRICULUM_FIGURES = window.MATH_CURRICULUM_FIGURES || {};\n"

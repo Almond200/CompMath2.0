@@ -1,5 +1,10 @@
 # Changelog
 
+**The figure pass, second round (Claude, 2026-12-25; owner's request).** The items that the first round left without a figure, where a picture helps. Pure computations stay without one.
+
+- *Geometry II:* G2.2 (11 figures) and G2.3 (10).
+- *Captions that name a color:* 33 named the wrong one. The preview tool drew every figure in blue and red, while the app uses the color of the book (red for algebra, blue for geometry, green for combinatorics) and orange. The captions now agree with the page, and the tool shows the real colors.
+
 **The search reads the % sign as "percent" (Claude, 2026-12-25; owner's request).** It used to drop the sign, so "20% of a number" led with the dodecahedron. Searches with a percent sign now lead with Percent Change & Compound Growth. The benchmark is unchanged (167 of the old 187, 60 of the new 60). New rule from the owner: a search is mended when it is off by a lot or the change helps many searches, not for one phrase (CLAUDE.md, Standing preferences).
 
 **The 11 benchmark searches that missed now find their card (Claude, 2026-12-25; owner's request).** Twelve cards gained one to three everyday keywords each, and the search index was rebuilt.

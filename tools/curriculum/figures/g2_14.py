@@ -394,7 +394,7 @@ keep(draw("p-ahsme96b", "The corner D of the box with the plane ABC and the perp
 T4 = {"A": (0, 0, 2), "B": (2, 2, 2), "C": (2, 0, 0), "D": (0, 2, 0)}; m3 = lambda a, b: tuple((x + y) / 2 for x, y in zip(T4[a], T4[b])); h = 2 * r2
 R4 = {"A": (0, 0, h), "B": (-2, -1.2, 0), "C": (2, -1.2, 0), "D": (1.6, 3.0, 0)}; m4 = lambda a, b: tuple((x + y) / 2 for x, y in zip(R4[a], R4[b]))
 Z = sp(cube, **R4, p=m4("A", "B"), q=m4("A", "C"), r=m4("A", "D"), t=m4("B", "D"), u=m4("C", "D"))
-keep(draw("p-umd13", "A tetrahedron ABCD with one plane parallel to face BCD and one plane parallel to AD and BC", "Blue: a plane parallel to a face. Red: a plane parallel to two opposite edges. Both are halfway.", Z, given="ABCA AD CD", aux="BD", key="pqrp", key2="pqutp", fill="pqr", fill2="pqut", hide="p q r t u"))
+keep(draw("p-umd13", "A tetrahedron ABCD with one plane parallel to face BCD and one plane parallel to AD and BC", "Blue: a plane parallel to a face. Orange: a plane parallel to two opposite edges. Both are halfway.", Z, given="ABCA AD CD", aux="BD", key="pqrp", key2="pqutp", fill="pqr", fill2="pqut", hide="p q r t u"))
 w1, w2 = (2 / Q3(5), -1 / Q3(5), 0.0), tuple(x / Q3(105) for x in (4, 8, -5)); th = math.radians(38); w = tuple(math.cos(th) * a - math.sin(th) * b for a, b in zip(w1, w2)); kk = (1 / Q3(21), 2 / Q3(21), 4 / Q3(21)); a = Q3(21)
 vw = lambda p: (sum(x * y for x, y in zip(w, p)), sum(x * y for x, y in zip(kk, p))); Z = box3(vw, a, a, a); nm = {"v%d%d%d" % (i, j, k): str(1 + i + 2 * j + 4 * k) for i in (0, 1) for j in (0, 1) for k in (0, 1)}; assert all(near(Z[k][1] + 1, int(nm[k])) for k in nm)
 gx = min(p[0] for p in Z.values()) - .4, max(p[0] for p in Z.values()) + .4; Z["a"], Z["b"] = (gx[0], -1.0), (gx[1], -1.0)

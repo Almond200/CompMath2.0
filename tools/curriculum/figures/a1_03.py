@@ -127,12 +127,12 @@ def two(name, title, cap, times, labs):
     P |= {"~l": (0, -1.5)}
     return draw(name, title, cap, P, circ=ci, given=" ".join(giv), key=" ".join(key), ang="; ".join(an), names={k: "" for k in P}, hide=" ".join(k for k in P if k[1] != "o"), text=tx, rad=14, width=430)
 m1 = (330 - 27) / 5.5; m2 = m1 + 20; assert near(6 * m1 - (330 + m1 / 2), -27) and near(6 * m2 - 360 - (m2 / 2 - 30), 83)
-keep(two("p-23n", "Two clocks; first the minute hand is 27 degrees behind the hour hand, 20 minutes later it is 83 degrees ahead", "The minute hand (blue) is first $27^\\circ$ behind and then $83^\\circ$ ahead.", ((11, m1), (12, m2 - 60)), ("27° behind", "83° ahead")))
+keep(two("p-23n", "Two clocks; first the minute hand is 27 degrees behind the hour hand, 20 minutes later it is 83 degrees ahead", "The minute hand (red) is first $27^\\circ$ behind and then $83^\\circ$ ahead.", ((11, m1), (12, m2 - 60)), ("27° behind", "83° ahead")))
 m1 = 70 / 5.5; m2 = 290 / 5.5; assert near(m2 - m1, 40)
-keep(two("p-62c", "Two clocks between six and seven; first the minute hand is 110 degrees behind the hour hand, later it is 110 degrees ahead", "The minute hand (blue) is first $110^\\circ$ behind and then $110^\\circ$ ahead.", ((6, m1), (6, m2)), ("110° behind", "110° ahead")))
+keep(two("p-62c", "Two clocks between six and seven; first the minute hand is 110 degrees behind the hour hand, later it is 110 degrees ahead", "The minute hand (red) is first $110^\\circ$ behind and then $110^\\circ$ ahead.", ((6, m1), (6, m2)), ("110° behind", "110° ahead")))
 f_ = lambda d: deg(90 - 360 * d / 350)
 P = {"B": f_(0), "S": f_(175), "M": f_(100), "N": f_(-50 - 0)}
 assert (100 - 150) % 350 == (100 + 200) % 350 == 300 and near(f_(300)[0], P["N"][0])
-keep(draw("p-04b", "A circular track; Brenda starts at B, Sally at the opposite point S; they first meet at M, 100 meters from B, and next at N, 150 meters past M on Sally's way", "The first meeting at $M$ and the second at $N$. Sally runs the blue arc of $150$ meters, Brenda the red arc of $200$ meters.", P, circ=[(O, 1, g)], curves=[(arcp(O, 1, 90 - 360 * 100 / 350, 90 + 360 * 50 / 350), "key"), (arcp(O, 1, 90 - 360 * 300 / 350, 90 - 360 * 100 / 350), "key2")]))
+keep(draw("p-04b", "A circular track; Brenda starts at B, Sally at the opposite point S; they first meet at M, 100 meters from B, and next at N, 150 meters past M on Sally's way", "The first meeting at $M$ and the second at $N$. Sally runs the red arc of $150$ meters, Brenda the orange arc of $200$ meters.", P, circ=[(O, 1, g)], curves=[(arcp(O, 1, 90 - 360 * 100 / 350, 90 + 360 * 50 / 350), "key"), (arcp(O, 1, 90 - 360 * 300 / 350, 90 - 360 * 100 / 350), "key2")]))
 # ---- end of the figure pass ----
 done()

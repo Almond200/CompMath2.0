@@ -123,7 +123,7 @@ keep(draw("c-type", "The triangle with sides 5, 6 and 8", "The angle opposite th
 Z = {"A": O, "B": (5.0, 0.0), "C": (0.0, 5.25)}
 keep(draw("p-lehigh03", "The right triangle with base 5, third side y and hypotenuse y + 2", "The hypotenuse is $2$ longer than the third side $y$.", Z, given="ABCA", right="A:BC", lens="AB=5; CA=y; BC=y + 2", names={k: "" for k in "ABC"}))
 Z = {"O": O, "A": (0.0, 24.0), "B": (7.0, 0.0), "C": (0.0, 20.0), "D": (15.0, 0.0), "a": (0.0, 27.0), "b": (19.0, 0.0)}
-keep(draw("p-ladder", "The ladder before and after its top slips 4 feet", "The ladder before (blue) and after (red).", Z, given="aOb", key="AB", key2="CD", right="O:AB", lens="AB=25; CD=25; OB=7; CA=4", names={k: "" for k in Z}, hide="a b O"))
+keep(draw("p-ladder", "The ladder before and after its top slips 4 feet", "The ladder before (blue) and after (orange).", Z, given="aOb", key="AB", key2="CD", right="O:AB", lens="AB=25; CD=25; OB=7; CA=4", names={k: "" for k in Z}, hide="a b O"))
 Z = {"A": (-3.0, 0.0), "B": (3.0, 0.0), "C": mul(deg(40), 3), "D": mul(deg(-110), 3)}
 keep(draw("p-ahsme52", "Right triangles ABC and ABD on the two sides of their common hypotenuse AB", "Both right triangles have the hypotenuse $AB$.", Z, given="AB", key="ACB", key2="ADB", right="C:AB D:AB", lens="BC=1; AC=b; AD=2"))
 Z = {"A": O, "B": (2 * s, 0.0), "C": (0.0, 6.0)}

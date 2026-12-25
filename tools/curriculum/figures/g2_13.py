@@ -316,7 +316,7 @@ keep(draw("c-cos", "The vectors u = (3, 1) and v = (1, 2) from O with the segmen
 Z = {"O": O, "U": (3.0, 0.0), "V": mul(deg(125), 2.2)}
 keep(draw("c-sign", "Two vectors u and v with an obtuse angle between them", "$\\mathbf u\\cdot\\mathbf v<0$: the angle is obtuse.", Z, arrows="OU OV", ang="O:UV", names={"U": "u", "V": "v"}, at={"O": -100}))
 Z = {"O": O, "U": (3.4, 0.0), "V": (0.0, 2.0), "W": (3.4, 2.0)}
-keep(draw("c-parallel", "Perpendicular vectors u and v with the diagonals u + v and u - v of their rectangle", "The diagonals $\\mathbf u+\\mathbf v$ (red) and $\\mathbf u-\\mathbf v$ (dashed) are equal when the parallelogram is a rectangle.", Z, given="UWV", key2="OW", aux="UV", arrows="OU OV", right="O:UV", names={"U": "u", "V": "v", "W": ""}))
+keep(draw("c-parallel", "Perpendicular vectors u and v with the diagonals u + v and u - v of their rectangle", "The diagonals $\\mathbf u+\\mathbf v$ (orange) and $\\mathbf u-\\mathbf v$ (dashed) are equal when the parallelogram is a rectangle.", Z, given="UWV", key2="OW", aux="UV", arrows="OU OV", right="O:UV", names={"U": "u", "V": "v", "W": ""}))
 Z = {"A": (7.0, 3.0), "B": (12.0, 3.0), "C₁": (7.0, 15.0), "C₂": (12.0, 15.0)}
 keep(draw("p-utah17", "The segment from (7, 3) to (12, 3) with the two right triangles", "The right angle is at $(7,3)$ or at $(12,3)$.", Z, given="AB", key="A-C₁-B", key2="B-C₂-A", right="A:B-C₁ B:A-C₂", names={"A": "(7, 3)", "B": "(12, 3)", "C₁": "c = 0", "C₂": "c = 5"}, at={"A": 220, "B": -40, "C₁": 100, "C₂": 80}))
 Z = {"O": O, "N": (3.0, 4.0), "V": (8.0, -6.0), "W": (-8.0, 6.0)}

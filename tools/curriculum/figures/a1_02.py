@@ -100,6 +100,6 @@ def tilings(w, h, tiles):
     go([], set()); return out
 L4 = [lambda x: x + 2, lambda x: 4 - 3 * x, lambda x: 2 - x, lambda x: (2 * x + 7) / 5]
 Q = [(0, 2), (-1, 1), (1, 1)]; X4 = (13 / 17, 4 - 39 / 17); assert near(L4[1](X4[0]), L4[3](X4[0])) and near(L4[1](X4[0]), X4[1])
-keep(plot("r-69", "Two lines of the first graph and two lines of the second graph; they meet in four different points", "The first graph is blue, the second one red. They have four common points.", (-3, 3, -1, 5), (L4[0], "key"), (L4[1], "key"), (L4[2], "key2"), (L4[3], "key2"), pts={(0, 2): None, (-1, 1): None, (1, 1): None, X4: None}, sy=1))
+keep(plot("r-69", "Two lines of the first graph and two lines of the second graph; they meet in four different points", "The first graph is red, the second one orange. They have four common points.", (-3, 3, -1, 5), (L4[0], "key"), (L4[1], "key"), (L4[2], "key2"), (L4[3], "key2"), pts={(0, 2): None, (-1, 1): None, (1, 1): None, X4: None}, sy=1))
 # ---- end of the figure pass ----
 done()

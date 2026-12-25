@@ -405,7 +405,7 @@ keep(draw("r-green", "A face with the white square centered on it and the border
 Z = {"T": (0.0, -12.0), "L": (-9.0, 0.0), "R": (9.0, 0.0), "M": O}
 keep(draw("r-iris", "The hemisphere of ice cream on the cone with height 12", "The cone has the height $12$ and the radius $r$.", Z, given="LTR", aux="MT MR", curves=[(arcp(O, 9, 0, 180), "key")] + half(O, 9, g, .2), lens="MR!=r; MT=12", names={"M": ""}, hide="T L R"))
 Z = {"000": O}; Z = bx(3.0, 3.0, 3.0)
-keep(draw("r-42", "A cube with one edge and the four edges that are in no plane with it", "The blue edge and the $4$ edges (red) that neither meet it nor are parallel to it.", Z, given=vis, aux=inv, key="000-100", key2="110-111 010-011 101-111 001-011", hide=hd(Z)))
+keep(draw("r-42", "A cube with one edge and the four edges that are in no plane with it", "The blue edge and the $4$ edges (orange) that neither meet it nor are parallel to it.", Z, given=vis, aux=inv, key="000-100", key2="110-111 010-011 101-111 001-011", hide=hd(Z)))
 # ---- regular solids (2026-12-24) ----
 def solids(a, k_, d_):
     c_ = lambda p: cube(p, k_, d_); C_ = {"%d%d%d" % (i, j, k): (a * i, a * j, a * k) for i in (0, 1) for j in (0, 1) for k in (0, 1)}

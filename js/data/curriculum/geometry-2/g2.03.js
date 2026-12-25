@@ -290,7 +290,9 @@ __Why it matters.__ A right angle at $C$ on segment $AB$ is a circle in disguise
       kind: "checkpoint",
       q: String.raw`A triangle has sides $9$, $12$ and $15$. Find the radius of the circle through its three vertices.`,
       answer: "15/2",
-      solution: String.raw`$9^2+12^2=225=15^2$, so the triangle has a right angle opposite the side $15$. By {{ref:ex-right}} the vertex of the right angle lies on the circle with diameter $15$, so the radius is $\tfrac{15}{2}$.`
+      solution: String.raw`$9^2+12^2=225=15^2$, so the triangle has a right angle opposite the side $15$ ({{ref:fig:c-circumradius}}). By {{ref:ex-right}} the vertex of the right angle lies on the circle with diameter $15$, so the radius is $\tfrac{15}{2}$.
+
+{{fig:c-circumradius}}`
     },
     "pp-two-right": {
       kind: "practice",
@@ -322,7 +324,9 @@ Three types: choice (C).`
       kind: "checkpoint",
       q: String.raw`In cyclic quadrilateral $ABCD$, $\angle A=73^\circ$ and $\angle B=96^\circ$. Find $\angle C$ in degrees.`,
       answer: "107",
-      solution: String.raw`$\angle C=180^\circ-\angle A=107^\circ$. (And $\angle D=180^\circ-96^\circ=84^\circ$; the four add to $360^\circ$, as they must.)`
+      solution: String.raw`$\angle C=180^\circ-\angle A=107^\circ$ ({{ref:fig:c-opposite}}). (And $\angle D=180^\circ-96^\circ=84^\circ$; the four add to $360^\circ$, as they must.)
+
+{{fig:c-opposite}}`
     },
     "ex-hmmt17": {
       kind: "example", slug: "2017-hmmt-february-geometry-1",
@@ -376,14 +380,18 @@ __What to notice.__ The same two similarities give the general rule $\dfrac{AP}{
       kind: "checkpoint",
       q: String.raw`Segments $AC$ and $BD$ cross at $P$, with $PA=4$, $PC=9$ and $PB=6$. For which length $PD$ are $A$, $B$, $C$, $D$ concyclic?`,
       answer: "6",
-      solution: String.raw`By the {{ref:thm-products}} (and its converse, the intersecting chords theorem of G2.2), they are concyclic exactly when $PB\cdot PD=PA\cdot PC=36$, that is, $PD=6$.`
+      solution: String.raw`By the {{ref:thm-products}} (and its converse, the intersecting chords theorem of G2.2), they are concyclic exactly when $PB\cdot PD=PA\cdot PC=36$, that is, $PD=6$ ({{ref:fig:c-products}}).
+
+{{fig:c-products}}`
     },
     "c-choose": {
       kind: "checkpoint",
       q: String.raw`In quadrilateral $ABCD$, $\angle ABD=\angle ACD=35^\circ$, and $B$, $C$ lie on the same side of line $AD$. Which statement must be true?`,
       choices: [String.raw`$ABCD$ is cyclic, so $\angle BAC=\angle BDC$`, String.raw`$ABCD$ is cyclic, so $\angle ABC=\angle ADC$`, String.raw`$AB=CD$`, "Nothing more can be concluded"],
       answer: "A",
-      solution: String.raw`$B$ and $C$ see segment $AD$ under equal angles from the same side, so $ABCD$ is cyclic by the {{ref:thm-equal}}. Inside the circle, $\angle BAC$ and $\angle BDC$ stand on the same arc $BC$, so they are equal. Opposite angles add to $180^\circ$; they are not equal in general, and no side lengths follow.`
+      solution: String.raw`$B$ and $C$ see segment $AD$ under equal angles from the same side, so $ABCD$ is cyclic by the {{ref:thm-equal}} ({{ref:fig:c-choose}}). Inside the circle, $\angle BAC$ and $\angle BDC$ stand on the same arc $BC$, so they are equal. Opposite angles add to $180^\circ$; they are not equal in general, and no side lengths follow.
+
+{{fig:c-choose}}`
     },
     "ex-amc22": {
       kind: "example", slug: "2022-amc-10a-15",
@@ -441,7 +449,9 @@ __Where this recurs.__ Every acute triangle carries these six hidden circles (tw
       kind: "checkpoint",
       q: String.raw`Acute triangle $ABC$ has $\angle A=64^\circ$ and orthocenter $H$. Find $\angle BHC$ in degrees.`,
       answer: "116",
-      solution: String.raw`By {{ref:ex-altitudes}}, $\angle BHC=180^\circ-64^\circ=116^\circ$.`
+      solution: String.raw`By {{ref:ex-altitudes}}, $\angle BHC=180^\circ-64^\circ=116^\circ$ ({{ref:fig:c-bhc}}).
+
+{{fig:c-bhc}}`
     },
     "ex-amc19": {
       kind: "example", slug: "2019-amc-10a-13",
@@ -506,7 +516,9 @@ __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{
       kind: "practice",
       problem: String.raw`In cyclic quadrilateral $ABCD$, $\angle A=2\angle C$. Find $\angle A$ in degrees.`,
       answer: "120",
-      solution: String.raw`$\angle A+\angle C=180^\circ$ and $\angle A=2\angle C$, so $3\angle C=180^\circ$, $\angle C=60^\circ$ and $\angle A=120^\circ$.`
+      solution: String.raw`$\angle A+\angle C=180^\circ$ and $\angle A=2\angle C$, so $3\angle C=180^\circ$, $\angle C=60^\circ$ and $\angle A=120^\circ$ ({{ref:fig:r-twice}}).
+
+{{fig:r-twice}}`
     },
     "r-isosceles": {
       kind: "practice",
@@ -520,20 +532,26 @@ __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{
       kind: "practice",
       problem: String.raw`Parallelogram $ABCD$ is inscribed in a circle of radius $5$, and $AB=6$. Find $BC$.`,
       answer: "8",
-      solution: String.raw`A cyclic parallelogram is a rectangle ({{ref:cor-shapes}}), so its diagonal $AC$ stands on a right angle at $B$ and is a diameter, $10$. Then $BC=\sqrt{10^2-6^2}=8$.`
+      solution: String.raw`A cyclic parallelogram is a rectangle ({{ref:cor-shapes}}), so its diagonal $AC$ stands on a right angle at $B$ and is a diameter, $10$ ({{ref:fig:r-parallelogram}}). Then $BC=\sqrt{10^2-6^2}=8$.
+
+{{fig:r-parallelogram}}`
     },
     "r-not-cyclic": {
       kind: "practice",
       problem: String.raw`Convex quadrilateral $ABCD$ has $\angle A=80^\circ$, $\angle B=95^\circ$ and $\angle C=105^\circ$. Is it cyclic?`,
       choices: [String.raw`Yes, because $\angle B+\angle D=180^\circ$`, String.raw`No, because $\angle A+\angle C\ne180^\circ$`, "It cannot be decided from the angles", String.raw`Yes, because no angle is $90^\circ$`],
       answer: "B",
-      solution: String.raw`$\angle D=360^\circ-80^\circ-95^\circ-105^\circ=80^\circ$. A cyclic quadrilateral has $\angle A+\angle C=180^\circ$ ({{ref:thm-opposite}}), but here $\angle A+\angle C=185^\circ$, so it is not cyclic. (And $\angle B+\angle D=175^\circ$, not $180^\circ$, so the first choice is false too.)`
+      solution: String.raw`$\angle D=360^\circ-80^\circ-95^\circ-105^\circ=80^\circ$ ({{ref:fig:r-not-cyclic}}). A cyclic quadrilateral has $\angle A+\angle C=180^\circ$ ({{ref:thm-opposite}}), but here $\angle A+\angle C=185^\circ$, so it is not cyclic. (And $\angle B+\angle D=175^\circ$, not $180^\circ$, so the first choice is false too.)
+
+{{fig:r-not-cyclic}}`
     },
     "r-products": {
       kind: "practice",
       problem: String.raw`Segments $AC$ and $BD$ cross at $P$, with $PA=3$, $PC=8$, $PB=4$ and $PD=6$, and $\angle BAC=40^\circ$. Find $\angle BDC$ in degrees.`,
       answer: "40",
-      solution: String.raw`$PA\cdot PC=24=PB\cdot PD$, so $A$, $B$, $C$, $D$ are concyclic ({{ref:thm-products}}). $\angle BAC$ and $\angle BDC$ stand on the same arc $BC$, so $\angle BDC=40^\circ$.`
+      solution: String.raw`$PA\cdot PC=24=PB\cdot PD$, so $A$, $B$, $C$, $D$ are concyclic ({{ref:thm-products}}) ({{ref:fig:r-products}}). $\angle BAC$ and $\angle BDC$ stand on the same arc $BC$, so $\angle BDC=40^\circ$.
+
+{{fig:r-products}}`
     },
     "r-trapezoid": {
       kind: "practice",
@@ -547,7 +565,9 @@ __The bisector.__ $F$ is where the bisector from $A$ meets $BD$, so $\dfrac{BF}{
       kind: "practice",
       problem: String.raw`A right triangle has legs $10$ and $24$. Find the distance from the vertex of its right angle to the midpoint of its hypotenuse.`,
       answer: "13",
-      solution: String.raw`The hypotenuse is $\sqrt{100+576}=26$, and the right-angle vertex lies on the circle with the hypotenuse as diameter ({{ref:ex-right}}), whose center is the midpoint. So the distance is the radius, $13$.`
+      solution: String.raw`The hypotenuse is $\sqrt{100+576}=26$, and the right-angle vertex lies on the circle with the hypotenuse as diameter ({{ref:ex-right}}), whose center is the midpoint ({{ref:fig:r-hypotenuse}}). So the distance is the radius, $13$.
+
+{{fig:r-hypotenuse}}`
     },
     "r-reim": {
       kind: "practice", proof: true,

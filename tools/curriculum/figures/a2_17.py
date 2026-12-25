@@ -181,7 +181,7 @@ for j in range(3):
         if pairs(a)[j] * pairs(b)[j] < 0: r0 = bisect(lambda x: pairs(x)[j], a, b); rts.append((j, r0))
 good = [(j, x) for j, x in rts if near(sn(2 * x), 2 - 2 * r2, 1e-5)]; assert good, rts
 j, x = good[0]; F = {"P": cs(x), "Q": 1 / tn(x), "R": sn(x), "S": tn(x)}; pr = [("PQ", "RS"), ("PS", "RQ"), ("PR", "QS")][j]
-keep(plot("r-amc13", "Four points on the parabola y = t^2 with the two parallel chords drawn", "The four points on the parabola $y=t^2$. The two blue chords are parallel.", (-2.1, 1.3, -.2, 4), (lambda t: t * t, "given"), segs=[((F[w[0]], F[w[0]] ** 2), (F[w[1]], F[w[1]] ** 2), "key") for w in pr], pts={(F[k], F[k] ** 2): (k, 180 if F[k] < 0 else -20) for k in F}, names=("t", "y")))
+keep(plot("r-amc13", "Four points on the parabola y = t^2 with the two parallel chords drawn", "The four points on the parabola $y=t^2$. The two red chords are parallel.", (-2.1, 1.3, -.2, 4), (lambda t: t * t, "given"), segs=[((F[w[0]], F[w[0]] ** 2), (F[w[1]], F[w[1]] ** 2), "key") for w in pr], pts={(F[k], F[k] ** 2): (k, 180 if F[k] < 0 else -20) for k in F}, names=("t", "y")))
 ad = 2 ** (1 / 3) - 1; ab = 1 + ad; ac = math.sqrt(1 - ad * ad); P = {"A": O, "B": (ab, 0), "C": (0, ac), "D": (ad, 0)}; P["E"] = foot(O, P["B"], P["C"]); assert near(dist(P["B"], P["E"]), 1)
 keep(draw("r-hmmt07", "Right triangle ABC with the right angle at A, D on AB with BD = CD = 1 and the altitude AE with BE = 1", "$BD=CD=BE=1$.", P, given="ABCA", key="CD AE", right="A:BC E:AB", lens="BD=1; CD=1; BE=1", ang="B:AC=β; C:DB=β", at={"D": -90}))
 t = math.degrees(math.atan(1 / math.sqrt(5))); P = {"C": O, "A": (0, 1), "D": (tn(2 * t), 0), "B": (tn(3 * t), 0)}; assert near(dist(P["A"], P["D"]), 1.5)

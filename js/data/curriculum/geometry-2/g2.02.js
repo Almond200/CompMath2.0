@@ -405,13 +405,17 @@ The equation says $\dfrac{PA}{PC}=\dfrac{PD}{PB}$, and the angles at $P$ are ver
       q: String.raw`Chords $AB$ and $CD$ cross at $P$. Chord $AB$ stays fixed while chord $CD$ turns about $P$. Which of these quantities stays constant?`,
       choices: [String.raw`$PA\cdot PC$`, String.raw`$PC\cdot PD$`, String.raw`$PC+PD$`, String.raw`$CD$`],
       answer: "B",
-      solution: String.raw`$PC\cdot PD$ stays equal to $PA\cdot PB$, which does not move. The others change: $PA$ is fixed while $PC$ changes, so $PA\cdot PC$ changes; and the opening table shows chords through $P$ of lengths $10$, $9.5$, $9.25$ and $2\sqrt{21}$, so neither $CD$ nor $PC+PD$ is constant.`
+      solution: String.raw`$PC\cdot PD$ stays equal to $PA\cdot PB$, which does not move ({{ref:fig:ch-rotate}}). The others change: $PA$ is fixed while $PC$ changes, so $PA\cdot PC$ changes; and the opening table shows chords through $P$ of lengths $10$, $9.5$, $9.25$ and $2\sqrt{21}$, so neither $CD$ nor $PC+PD$ is constant.
+
+{{fig:ch-rotate}}`
     },
     "c-basic": {
       kind: "checkpoint",
       q: String.raw`Chords $AB$ and $CD$ meet at $P$ inside a circle, with $PA=4$, $PB=6$ and $PC=3$. Find $PD$.`,
       answer: "8",
-      solution: String.raw`$PC\cdot PD=PA\cdot PB=24$, so $PD=24/3=8$.`
+      solution: String.raw`$PC\cdot PD=PA\cdot PB=24$, so $PD=24/3=8$ ({{ref:fig:c-basic}}).
+
+{{fig:c-basic}}`
     },
     "ex-diameter": {
       kind: "example",
@@ -446,14 +450,18 @@ __A check by another route.__ Half of $GH$ is a leg of the right triangle with h
       kind: "checkpoint",
       q: String.raw`Test the conjecture before it is proved. From an outside point $P$, a secant meets a circle at $A$ and $B$ with $PA=4$ and $PB=9$. If the conjecture is true, how long is a tangent from $P$ to the circle?`,
       answer: "6",
-      solution: String.raw`$PT^2=PA\cdot PB=36$, so $PT=6$. The proof that follows shows the conjecture is true, so this is the tangent length.`
+      solution: String.raw`$PT^2=PA\cdot PB=36$, so $PT=6$ ({{ref:fig:c-tangent}}). The proof that follows shows the conjecture is true, so this is the tangent length.
+
+{{fig:c-tangent}}`
     },
     "ch-outside": {
       kind: "checkpoint",
       q: String.raw`Which step of the proof of the {{ref:thm-tangent}} uses the fact that $P$ is outside the circle?`,
       choices: [String.raw`$PM^2=OP^2-OM^2$, from triangle $OMP$`, String.raw`$PA=PM-MA$ and $PB=PM+MA$`, String.raw`$MA^2=r^2-OM^2$, from triangle $OMA$`, String.raw`No step: the proof is the same for any $P$`],
       answer: "B",
-      solution: String.raw`Only the position of $A$ between $P$ and $M$ depends on $P$ being outside. The two Pythagorean steps hold for any point $P$ on the line. When $P$ is inside, $P$ lies between $A$ and $B$, the pieces become $MA-PM$ and $MA+PM$, and the same computation gives $r^2-OP^2$, as the next paragraph shows.`
+      solution: String.raw`Only the position of $A$ between $P$ and $M$ depends on $P$ being outside ({{ref:fig:ch-outside}}). The two Pythagorean steps hold for any point $P$ on the line. When $P$ is inside, $P$ lies between $A$ and $B$, the pieces become $MA-PM$ and $MA+PM$, and the same computation gives $r^2-OP^2$, as the next paragraph shows.
+
+{{fig:ch-outside}}`
     },
     "p-ahsme56": {
       kind: "example", slug: "1956-ahsme-14",
@@ -518,13 +526,17 @@ __The mistake.__ It is tempting to multiply the outside piece by the chord, writ
       kind: "checkpoint",
       q: String.raw`A circle has radius $5$, and $P$ is at distance $13$ from its center. Find the length of a tangent from $P$.`,
       answer: "12",
-      solution: String.raw`$\operatorname{pow}(P)=13^2-5^2=144$, and the tangent length is $\sqrt{144}=12$.`
+      solution: String.raw`$\operatorname{pow}(P)=13^2-5^2=144$, and the tangent length is $\sqrt{144}=12$ ({{ref:fig:c-power-out}}).
+
+{{fig:c-power-out}}`
     },
     "c-power-in": {
       kind: "checkpoint",
       q: String.raw`A circle has radius $7$, and $P$ is at distance $3$ from its center. A chord through $P$ has one piece of length $5$. Find the other piece.`,
       answer: "8",
-      solution: String.raw`$\operatorname{pow}(P)=3^2-7^2=-40$, so the pieces multiply to $\lvert-40\rvert=40$, and the other piece is $40/5=8$.`
+      solution: String.raw`$\operatorname{pow}(P)=3^2-7^2=-40$, so the pieces multiply to $\lvert-40\rvert=40$, and the other piece is $40/5=8$ ({{ref:fig:c-power-in}}).
+
+{{fig:c-power-in}}`
     },
     "p-amc20b12": {
       kind: "example", slug: "2020-amc-12b-12",
@@ -624,25 +636,33 @@ __What would finish it.__ One more independent fact: the radius, or the distance
       kind: "practice",
       problem: String.raw`Chords $AB$ and $CD$ of a circle meet at $P$, with $PA=5$, $PB=8$ and $CD=14$. If $PC<PD$, find $PC$.`,
       answer: "4",
-      solution: String.raw`$PC\cdot PD=PA\cdot PB=40$ and $PC+PD=14$, so $PC$ and $PD$ are the roots of $t^2-14t+40=0$, namely $4$ and $10$. With $PC<PD$, $PC=4$.`
+      solution: String.raw`$PC\cdot PD=PA\cdot PB=40$ and $PC+PD=14$, so $PC$ and $PD$ are the roots of $t^2-14t+40=0$, namely $4$ and $10$ ({{ref:fig:r1}}). With $PC<PD$, $PC=4$.
+
+{{fig:r1}}`
     },
     "r2": {
       kind: "practice",
       problem: String.raw`From a point $P$, a tangent to a circle has length $12$, and a secant through $P$ meets the circle at $A$ and $B$, with $A$ between $P$ and $B$ and $AB=7$. Find $PA$.`,
       answer: "9",
-      solution: String.raw`Let $PA=x$, so $PB=x+7$. Then $x(x+7)=144$, so $x^2+7x-144=(x-9)(x+16)=0$ and $x=9$.`
+      solution: String.raw`Let $PA=x$, so $PB=x+7$ ({{ref:fig:r2}}). Then $x(x+7)=144$, so $x^2+7x-144=(x-9)(x+16)=0$ and $x=9$.
+
+{{fig:r2}}`
     },
     "r3": {
       kind: "practice",
       problem: String.raw`A chord through a point $P$ inside a circle of radius $10$ is cut by $P$ into pieces of lengths $4$ and $9$. How far is $P$ from the center?`,
       answer: "8",
-      solution: String.raw`$r^2-OP^2=4\cdot9=36$, so $OP^2=100-36=64$ and $OP=8$.`
+      solution: String.raw`$r^2-OP^2=4\cdot9=36$, so $OP^2=100-36=64$ and $OP=8$ ({{ref:fig:r3}}).
+
+{{fig:r3}}`
     },
     "r4": {
       kind: "practice",
       problem: String.raw`A circle has radius $9$, and $P$ is at distance $15$ from its center. A line through $P$ meets the circle at $A$ and $B$, with $A$ between $P$ and $B$ and $AB=3\,PA$. Find $PA$.`,
       answer: "6",
-      solution: String.raw`$\operatorname{pow}(P)=15^2-9^2=144=PA\cdot PB$. With $PA=x$, $PB=x+3x=4x$, so $4x^2=144$ and $x=6$. (Then $PB=24=15+9$: the line passes through the center, as it must, since $AB=PB-PA=18$ is a diameter.)`
+      solution: String.raw`$\operatorname{pow}(P)=15^2-9^2=144=PA\cdot PB$ ({{ref:fig:r4}}). With $PA=x$, $PB=x+3x=4x$, so $4x^2=144$ and $x=6$. (Then $PB=24=15+9$: the line passes through the center, as it must, since $AB=PB-PA=18$ is a diameter.)
+
+{{fig:r4}}`
     },
     "r5": {
       kind: "practice",
@@ -794,7 +814,9 @@ Hence $CD=54-24=30$, so $CB^2=30\cdot54=1{,}620$ and $CB=18\sqrt5$. Check: $AC^2
       kind: "practice",
       problem: String.raw`Two secants are drawn from a point $P$ outside a circle. One meets the circle at $A$ and $B$, with $PA=5$ and $AB=7$. The other meets it at $C$ and $D$, with $C$ nearer to $P$, and $CD=4$. Find $PC$.`,
       answer: "6",
-      solution: String.raw`This reverses {{ref:c-secants}}: now a chord is known and a distance from $P$ is not. The distances from $P$ on the first secant are $5$ and $12$, so the common product is $60$. With $PC=x$, $PD=x+4$ and $x(x+4)=60$, so $x^2+4x-60=(x-6)(x+10)=0$ and $PC=6$. Check: $6\cdot10=60$.`
+      solution: String.raw`This reverses {{ref:c-secants}}: now a chord is known and a distance from $P$ is not ({{ref:fig:pp-reverse}}). The distances from $P$ on the first secant are $5$ and $12$, so the common product is $60$. With $PC=x$, $PD=x+4$ and $x(x+4)=60$, so $x^2+4x-60=(x-6)(x+10)=0$ and $PC=6$. Check: $6\cdot10=60$.
+
+{{fig:pp-reverse}}`
     },
     "p-mbmt16": {
       kind: "practice", slug: "2016-mbmt-upper-geometry-4",
