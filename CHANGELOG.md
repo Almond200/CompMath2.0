@@ -1,5 +1,10 @@
 # Changelog
 
+**Ceva's Theorem with the common point outside the triangle (Claude, 2026-12-25; owner's request).**
+
+- The Ceva's Theorem card now covers a common point outside the triangle: exactly one of the three points is on a side, two are on extensions, and the product is still 1. It has the proof, a figure with numbers, the obtuse triangle's altitudes as the everyday example, and the count of points on extensions that tells Ceva from Menelaus when the lengths are unsigned.
+- The Menelaus card said that it reaches ratios Ceva cannot. It now says what really tells the two apart. G2.8 already agrees with both.
+
 **Quick content fixes, part 1 (Claude, 2026-12-25; owner's request).**
 
 - *Wrong math in a line, final answers unchanged:* the class count in C3.7's example on words of length 12 (the first fraction is 2/1, so the sum is 17), the closing check in Corner Circle Chain's first practice problem (4 + 2√2), and the last common term in 2004 AMC 10B Problem 21's explanation (6001, not 5995).
