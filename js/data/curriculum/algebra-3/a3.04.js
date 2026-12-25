@@ -459,7 +459,7 @@ $$21x+17y+10z=2\cdot84=168.$$
 Conversely, every positive $x$, $y$, $z$ with this sum are the distances from some interior point, since the three small areas then add to the whole.
 
 __Equal parts.__ The product $xyz$ is $\frac{(21x)(17y)(10z)}{21\cdot17\cdot10}$, and the three numbers $21x$, $17y$, $10z$ have fixed sum $168$. By AM–GM their product is at most $56^3$, with equality when each is $56$. So
-$$xyz\le\frac{56^3}{3570}=\boxed{\frac{12544}{255}},$$
+$$xyz\le\frac{56^3}{3{,}570}=\boxed{\frac{12{,}544}{255}},$$
 attained at $x=\frac83$, $y=\frac{56}{17}$, $z=\frac{28}5$ ({{ref:fig:chmmc10}}). The weights were chosen so that the equality case of AM–GM is reachable.
 
 {{fig:chmmc10}}`
@@ -855,7 +855,7 @@ __Sharp.__ Fifty numbers equal to $-\frac{51}{50}$ and fifty-one equal to $1$ ad
 $$g(k)\ge F_k(m)=\max\left(m,\;k^2+1-m\right).$$
 Conversely, for any integer $m$ with $1\le m\le221$, the function equal to $F_k(m)$ at $k\le20$ and to $x^2$ at $x\ge21$ is tenuous. So the least possible sum is the least value of $F(m)=\sum_{k=1}^{20}F_k(m)$, and a function with the least sum must equal $F_k(m)$ at every $k\le20$, where $m$ is its own least value there.
 
-__Balance the two kinds of term.__ When $m$ rises by $1$, a term with $k^2+1\le2m$ rises by $1$, and a term with $k^2+1\ge2m+2$ falls by $1$. For $51\le m\le60$, the ten terms $k\le10$ rise ($k^2+1\le101$) and the ten terms $k\ge11$ fall ($k^2+1\ge122$), so $F$ is constant from $m=51$ to $m=61$. Below $51$ more terms fall than rise, and above $61$ more rise, so these are exactly the minimizing values. The least sum is $F(51)=10\cdot51+\sum_{k=11}^{20}\left(k^2-50\right)=510+1985=2495$.
+__Balance the two kinds of term.__ When $m$ rises by $1$, a term with $k^2+1\le2m$ rises by $1$, and a term with $k^2+1\ge2m+2$ falls by $1$. For $51\le m\le60$, the ten terms $k\le10$ rise ($k^2+1\le101$) and the ten terms $k\ge11$ fall ($k^2+1\ge122$), so $F$ is constant from $m=51$ to $m=61$. Below $51$ more terms fall than rise, and above $61$ more rise, so these are exactly the minimizing values. The least sum is $F(51)=10\cdot51+\sum_{k=11}^{20}\left(k^2-50\right)=510+1{,}985=2{,}495$.
 
 __The value at $14$.__ For $51\le m\le61$, $g(14)=\max(m,197-m)=197-m$, which is least at $m=61$: $g(14)=\boxed{136}$.`
     },

@@ -769,7 +769,7 @@ So $t_{n+2}=-\dfrac1{t_n}$, and $t_{n+4}=t_n$. The terms are $2$, $\frac13$, $-\
       kind: "practice",
       problem: String.raw`Let $f(x)=\dfrac{4^x}{4^x+2}$. Compute $f\left(\tfrac1{2027}\right)+f\left(\tfrac2{2027}\right)+\cdots+f\left(\tfrac{2026}{2027}\right)$.`,
       answer: "1013",
-      solution: String.raw`$f(1-x)=\dfrac{4\cdot4^{-x}}{4\cdot4^{-x}+2}=\dfrac4{4+2\cdot4^x}=\dfrac2{2+4^x}$, so $f(x)+f(1-x)=1$: the graph is symmetric about $\left(\tfrac12,\tfrac12\right)$. The $2026$ inputs pair as $\frac k{2027}$ and $\frac{2027-k}{2027}$, giving $1013$ pairs with sum $1$. The total is $1013$.`
+      solution: String.raw`$f(1-x)=\dfrac{4\cdot4^{-x}}{4\cdot4^{-x}+2}=\dfrac4{4+2\cdot4^x}=\dfrac2{2+4^x}$, so $f(x)+f(1-x)=1$: the graph is symmetric about $\left(\tfrac12,\tfrac12\right)$. The $2026$ inputs pair as $\frac k{2027}$ and $\frac{2027-k}{2027}$, giving $1{,}013$ pairs with sum $1$. The total is $1{,}013$.`
     },
     "r-proof": {
       kind: "practice", proof: true,

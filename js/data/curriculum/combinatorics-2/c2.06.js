@@ -409,7 +409,7 @@ __The table.__ After an even number of seconds Annie is at distance $0$ or $2$, 
       answer: "4920", prompt: "Enter the number of colorings.",
       solution: String.raw`The state could be the last color, but the three colors other than red play the same role, so merge them ({{ref:thm-merge}}): let $r$ count the colorings ending in red and $n$ those ending in another color. From red there are $3$ arrows into "not red"; from a non-red color there is $1$ arrow into red and $2$ into "not red". So
 $$r'=n,\qquad n'=3r+2n,$$
-starting from $(r,n)=(1,0)$ at the first square. The pairs are $(1,0),(0,3),(3,6),(6,21),(21,60),(60,183),(183,546),(546,1641),(1641,4920)$ for squares $1$ to $9$, and $r_{10}=n_9=4{,}920$.`
+starting from $(r,n)=(1,0)$ at the first square. The pairs are $(1,\ 0),\ (0,\ 3),\ (3,\ 6),\ (6,\ 21),\ (21,\ 60),\ (60,\ 183),\ (183,\ 546),\ (546,\ 1{,}641),\ (1{,}641,\ 4{,}920)$ for squares $1$ to $9$, and $r_{10}=n_9=4{,}920$.`
     },
     "p-aime15": {
       kind: "practice", slug: "2015-aime-ii-12",
@@ -702,7 +702,7 @@ Each $T$ entry is the sum of both entries with the same $j$ in the previous colu
     "p-chmmc17": {
       kind: "practice", slug: "2017-chmmc-individual-10",
       answer: "1111", prompt: "Enter the number of tuples.",
-      solution: String.raw`The state is the sum so far modulo $7$. From residue $r$, the values $1,\dots,6$ lead to every residue except $r$ itself. So if $N_k$ is the count with residue $t$, then $N_{k+1}(t)=6^k-N_k(t)$. For $t=1$: $N_1=1$, $N_2=6-1=5$, $N_3=36-5=31$, $N_4=216-31=185$, $N_5=1{,}296-185=1111$.`
+      solution: String.raw`The state is the sum so far modulo $7$. From residue $r$, the values $1,\dots,6$ lead to every residue except $r$ itself. So if $N_k$ is the count with residue $t$, then $N_{k+1}(t)=6^k-N_k(t)$. For $t=1$: $N_1=1$, $N_2=6-1=5$, $N_3=36-5=31$, $N_4=216-31=185$, $N_5=1{,}296-185=1{,}111$.`
     },
     "p-bmt24": {
       kind: "practice", slug: "2024-bmt-discrete-math-4",
@@ -747,7 +747,7 @@ __By hand: cut the ring.__ Let $s$ be the total number of off bulbs at the two e
     "r-pumac18": {
       kind: "practice", slug: "2018-pumac-division-a-combinatorics-1",
       answer: "2800", prompt: "Enter the number of colorings.",
-      solution: String.raw`The colors merge by symmetry, and the state is whether the last two dots have the same color ($S$) or not ($D$; this includes the first dot). A new dot of the same color is allowed only from $D$ and gives $S$; a new dot of one of the $4$ other colors gives $D$ from either state. So $S'=D$ and $D'=4(S+D)$, from $(S,D)=(0,5)$. Then $(5,20)$, $(20,100)$, $(100,480)$, $(480,2320)$, and the answer is $480+2{,}320=2{,}800$.`
+      solution: String.raw`The colors merge by symmetry, and the state is whether the last two dots have the same color ($S$) or not ($D$; this includes the first dot). A new dot of the same color is allowed only from $D$ and gives $S$; a new dot of one of the $4$ other colors gives $D$ from either state. So $S'=D$ and $D'=4(S+D)$, from $(S,D)=(0,5)$. Then $(5,20)$, $(20,100)$, $(100,480)$, $(480,\ 2{,}320)$, and the answer is $480+2{,}320=2{,}800$.`
     },
     "r-chmmc18": {
       kind: "practice", slug: "2018-chmmc-individual-9",
@@ -792,7 +792,7 @@ and the accepting states are $z$ and $w$. From $(1,0,0)$ for the empty string th
     "r-aime14": {
       kind: "practice", slug: "2014-aime-ii-9",
       answer: "581", prompt: "Enter the integer answer.",
-      solution: String.raw`Count the complement: subsets with no three adjacent chosen chairs. Cut the ring as in {{ref:p-cmimc18}} ({{ref:fig:bulbs}}). Such a subset has an unchosen chair; let $s\le2$ be the number of chosen chairs at the two ends of the row $1,\dots,10$, split between the ends in $s+1$ ways. The middle part is an unchosen chair, a string of length $8-s$ with no three consecutive chosen, and an unchosen chair. Those strings of length $k$ number $1,2,4,7,13,24,44,81,149$ for $k=0,\dots,8$ (each is the sum of the three before). So the complement has $149+2\cdot81+3\cdot44=443$ subsets (the trace of $T^{10}$ for the three run-length states, $274+125+44$), and the answer is $1024-443=581$.`
+      solution: String.raw`Count the complement: subsets with no three adjacent chosen chairs. Cut the ring as in {{ref:p-cmimc18}} ({{ref:fig:bulbs}}). Such a subset has an unchosen chair; let $s\le2$ be the number of chosen chairs at the two ends of the row $1,\dots,10$, split between the ends in $s+1$ ways. The middle part is an unchosen chair, a string of length $8-s$ with no three consecutive chosen, and an unchosen chair. Those strings of length $k$ number $1,2,4,7,13,24,44,81,149$ for $k=0,\dots,8$ (each is the sum of the three before). So the complement has $149+2\cdot81+3\cdot44=443$ subsets (the trace of $T^{10}$ for the three run-length states, $274+125+44$), and the answer is $1{,}024-443=581$.`
     },
     "r-elim": {
       kind: "practice", proof: true,

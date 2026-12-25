@@ -12,7 +12,7 @@ First you ask: "What is the value for $x=1$?" The answer is $9$. Then you ask: "
 $$2x^3+4x+3.$$
 
 How does it work? For $x=1$ every power of $x$ is $1$, so the first answer is the sum of all coefficients. This sum is $9$, so each coefficient is at most $9$. For $x=10$ we get
-$$2\cdot1000+0\cdot100+4\cdot10+3=2043.$$
+$$2\cdot1{,}000+0\cdot100+4\cdot10+3=2{,}043.$$
 The coefficients are smaller than $10$, so they are just the digits of the second answer. If the first answer is $57$, ask for $x=100$ instead.
 
 An expression of this kind is called a polynomial. The trick shows the main idea of the chapter: a few values can tell us a lot about the whole expression. A value of $0$ gives a factor. Some values together give all coefficients. And often we can answer a question without finding the polynomial at all.
@@ -621,10 +621,10 @@ This is the end of Algebra I. The Algebra I Review mixes all ten chapters. Algeb
   items: {
     "c-open": {
       kind: "checkpoint",
-      q: String.raw`Another friend answers $9$ for $x=1$ and $2043$ for $x=10$, too, but used negative coefficients. Which of these polynomials fits?`,
+      q: String.raw`Another friend answers $9$ for $x=1$ and $2{,}043$ for $x=10$, too, but used negative coefficients. Which of these polynomials fits?`,
       choices: [String.raw`$2x^3+4x^2+3$`, String.raw`$2x^3+x^2-7x+13$`, String.raw`$2x^3+5x-6$`, String.raw`$3x^3-957$`],
       answer: "B",
-      solution: String.raw`For $x=1$ it gives $2+1-7+13=9$, and for $x=10$ it gives $2000+100-70+13=2043$. So without the rule about negative coefficients two values are not enough. The difference from $2x^3+4x+3$ is $x^2-11x+10=(x-1)(x-10)$. It is $0$ exactly at the two numbers that you asked for.`
+      solution: String.raw`For $x=1$ it gives $2+1-7+13=9$, and for $x=10$ it gives $2{,}000+100-70+13=2{,}043$. So without the rule about negative coefficients two values are not enough. The difference from $2x^3+4x+3$ is $x^2-11x+10=(x-1)(x-10)$. It is $0$ exactly at the two numbers that you asked for.`
     },
     "c-deg": {
       kind: "checkpoint",

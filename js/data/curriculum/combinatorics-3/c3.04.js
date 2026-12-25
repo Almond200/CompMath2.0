@@ -404,7 +404,7 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       title: "Fourteen steps",
       answer: "1458",
       problem: String.raw`How many walks of $14$ steps $\pm1$ from $0$ to $0$ stay between $-2$ and $2$ inclusive?`,
-      solution: String.raw`As in {{ref:e-twelve}}, with $n=14$: $N_{14}(0)-2N_{14}(6)+2N_{14}(12)-2N_{14}(18)=3{,}432-2\cdot1001+2\cdot14-0=\boxed{1{,}458}$.`
+      solution: String.raw`As in {{ref:e-twelve}}, with $n=14$: $N_{14}(0)-2N_{14}(6)+2N_{14}(12)-2N_{14}(18)=3{,}432-2\cdot1{,}001+2\cdot14-0=\boxed{1{,}458}$.`
     },
     "e-hmmt06": {
       kind: "example",
@@ -413,7 +413,7 @@ The two images at distance $12$ add back the two walks of {{ref:c-open}}.`
       solution: String.raw`__The gaps.__ Mark the six freshmen with handouts. A freshman without one can read a neighbor's exactly when the run of freshmen without handouts containing them has length at most $2$. So the condition is that each of the six gaps between consecutive handouts, around the circle, has size $0$, $1$ or $2$ ({{ref:fig:handouts}}).
 
 __Mark and compose.__ Count pairs (distribution, marked freshman with a handout). Put the mark on any of the $15$ seats; reading the gaps clockwise from it gives $h_1+\cdots+h_6=9$ with $0\le h_i\le2$, which by {{ref:caps}} has
-$$\begin{aligned}&\binom{14}5-6\binom{11}5+15\binom85-20\binom55\\&\quad=2002-2772+840-20=50\end{aligned}$$
+$$\begin{aligned}&\binom{14}5-6\binom{11}5+15\binom85-20\binom55\\&\quad=2{,}002-2{,}772+840-20=50\end{aligned}$$
 solutions.
 
 __Divide by the marks.__ Each distribution has six marks, so the count is $\frac{15\cdot50}6=\boxed{125}$.`
@@ -506,7 +506,7 @@ A second route pairs $2j-1$ with $2j$: swapping them in a subset that contains e
       kind: "practice",
       slug: "2021-duke-math-meet-individual-4",
       answer: "32768",
-      solution: String.raw`Split $\{1,\dots,20\}$ into $P=\{1,2,4,8,16\}$ and the other $15$ numbers. The subsets of $P$ have the sums $0,1,\dots,31$, each once (binary). So for each choice of the part outside $P$, exactly one subset of $P$ brings the total to $10$ modulo $32$. The count is $2^{15}=\boxed{32768}$.`
+      solution: String.raw`Split $\{1,\dots,20\}$ into $P=\{1,2,4,8,16\}$ and the other $15$ numbers. The subsets of $P$ have the sums $0,1,\dots,31$, each once (binary). So for each choice of the part outside $P$, exactly one subset of $P$ brings the total to $10$ modulo $32$. The count is $2^{15}=\boxed{32{,}768}$.`
     },
     "e-classes": {
       kind: "example",

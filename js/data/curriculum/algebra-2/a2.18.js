@@ -599,7 +599,7 @@ The number $\pi$ is a period: the domain is unchanged by adding $\pi$, and $\fra
     "r-amc03": {
       kind: "practice", slug: "2003-amc-12b-23",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\sin\frac1x=0$ exactly when $\frac1x=k\pi$. For $x$ in $(0.0001,0.001)$, $\frac1x$ runs over $(1000,10000)$, so we count integers $k$ with $\frac{1000}\pi<k<\frac{10{,}000}\pi$, that is, $318.3<k<3183.1$: $k=319,\dots,3183$, which is $2865$ values. Closest: $2900$, (A).`
+      solution: String.raw`$\sin\frac1x=0$ exactly when $\frac1x=k\pi$. For $x$ in $(0.0001,0.001)$, $\frac1x$ runs over $(1{,}000,\ 10{,}000)$, so we count integers $k$ with $\frac{1{,}000}\pi<k<\frac{10{,}000}\pi$, that is, $318.3<k<3{,}183.1$: $k=319,\dots,3{,}183$, which is $2{,}865$ values. Closest: $2{,}900$, (A).`
     },
     "r-ahsme85": {
       kind: "practice", slug: "1985-ahsme-10",

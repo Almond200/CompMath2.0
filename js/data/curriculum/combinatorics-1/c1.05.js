@@ -1016,7 +1016,7 @@ A cube is put in randomly, so its painted face is a hidden one with the probabil
     },
     "d-18b": {
       kind: "practice", slug: "2018-bmmt-individual-10", answer: "49/400", prompt: "Enter a fraction.",
-      solution: String.raw`Heads and tails have the probability $\frac9{20}$ each. Equal numbers in three flips means none of each or one of each. All three on the side: $\frac1{1000}$. One head, one tail and one side, in $3!=6$ orders: $6\cdot\frac9{20}\cdot\frac9{20}\cdot\frac1{10}=\frac{486}{4000}$. The sum is $\frac{4+486}{4000}=\frac{49}{400}$.`
+      solution: String.raw`Heads and tails have the probability $\frac9{20}$ each. Equal numbers in three flips means none of each or one of each. All three on the side: $\frac1{1{,}000}$. One head, one tail and one side, in $3!=6$ orders: $6\cdot\frac9{20}\cdot\frac9{20}\cdot\frac1{10}=\frac{486}{4{,}000}$. The sum is $\frac{4+486}{4{,}000}=\frac{49}{400}$.`
     },
     "d-15u": {
       kind: "practice", slug: "2015-utah-state-math-contest-senior-5", answer: "B", prompt: "Enter the letter of your choice.",

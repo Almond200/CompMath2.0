@@ -354,7 +354,7 @@ If we place the rooks one after another, we get $36\cdot25\cdot16=14{,}400$. Thi
     },
     "a-16": {
       kind: "practice", slug: "2016-bmt-discrete-math-3", answer: "3744", prompt: "Enter a number.",
-      solution: String.raw`The two ranks have different roles. So $13$ ranks for the three cards, $\binom43=4$ choices of suits, $12$ ranks for the pair and $\binom42=6$ choices: $13\cdot4\cdot12\cdot6=3744$.`
+      solution: String.raw`The two ranks have different roles. So $13$ ranks for the three cards, $\binom43=4$ choices of suits, $12$ ranks for the pair and $\binom42=6$ choices: $13\cdot4\cdot12\cdot6=3{,}744$.`
     },
     "a-02": {
       kind: "practice", slug: "2002-umd-hsmc-part-i-16", answer: "E", prompt: "Enter the letter of your choice.",
@@ -906,11 +906,11 @@ With another way of choosing we would get another answer. If somebody starts at 
     "ch-24m": {
       kind: "practice", slug: "2024-mbmt-upper-counting-6", answer: "7410", prompt: "Enter a number.",
       hints: [String.raw`If you treat "sense" as one letter, which words are counted twice?`],
-      solution: String.raw`The word has six letters S, four E, two N and one L. We treat SENSE as one block. Then S, S, S, S, E, E, N, L are left: $\frac{9!}{4!\,2!}=7560$ arrangements. Words that contain SENSE twice are counted twice.
+      solution: String.raw`The word has six letters S, four E, two N and one L. We treat SENSE as one block. Then S, S, S, S, E, E, N, L are left: $\frac{9!}{4!\,2!}=7{,}560$ arrangements. Words that contain SENSE twice are counted twice.
 
 If the two pieces do not overlap, we have two blocks and S, S, L: $\frac{5!}{2!\,2!}=30$. They can also overlap, because SENSE begins and ends with SE: SENSENSE. Then S, S, S, E, L are left: $\frac{6!}{3!}=120$. More than two pieces would need three N.
 
-So $7560-150=7410$.`
+So $7{,}560-150=7{,}410$.`
     },
     "ch-19": {
       kind: "practice", slug: "2019-arml-individual-4", answer: "9/32", prompt: "Enter a fraction.",

@@ -473,7 +473,7 @@ This is a square, so $11$ divides $(a-b)(a+b)$. Since $a-b<11$, we have $a+b=11$
       hints: [String.raw`What do both sums look like around their middle number, and which products appear?`, String.raw`One of the candidates does not come from four positive integers.`],
       solution: String.raw`With the middle number $m$ we have $G=(m-1)^2+m^2+(m+1)^2=3m^2+2$. For the four numbers $n-1,n,n+1,n+2$ we have $E=4n^2+4n+6=(2n+1)^2+5$. So $3G-E=2025$ becomes
 $$(3m)^2-(2n+1)^2=2024=2^3\cdot11\cdot23.$$
-The two factors $3m-(2n+1)$ and $3m+(2n+1)$ have the same parity, so both are even: $2\cdot1012$, $4\cdot506$, $22\cdot92$ or $44\cdot46$. Half of the sum is $3m=507,255,57,45$. These are all multiples of $3$, with $m=169,85,19,15$. Half of the difference is $2n+1=505,251,35,1$.
+The two factors $3m-(2n+1)$ and $3m+(2n+1)$ have the same parity, so both are even: $2\cdot1{,}012$, $4\cdot506$, $22\cdot92$ or $44\cdot46$. Half of the sum is $3m=507,255,57,45$. These are all multiples of $3$, with $m=169,85,19,15$. Half of the difference is $2n+1=505,251,35,1$.
 
 Now we check the candidates. The last one has $n=0$, and the four numbers would begin with $-1$. So it is excluded. The others have $n\ge2$. So
 $$\begin{aligned}S&=3(169^2+85^2+19^2)+6\\&=3\cdot36{,}147+6=108{,}447.\end{aligned}$$
@@ -687,7 +687,7 @@ This gives $672+8=680$. (No number of the set occurs twice among these cubes.)`
       q: String.raw`How many of the integers from $1$ to $2000$ are squares or cubes?`,
       choices: [String.raw`$53$`, String.raw`$56$`, String.raw`$50$`, String.raw`$55$`],
       answer: "A",
-      solution: String.raw`There are $44$ squares, since $44^2=1936$, and $12$ cubes, since $12^3=1728$. A number that is both has exponents that are multiples of $6$, so it is a sixth power: $1,64,729$. So there are $44+12-3=53$. If we forget the sixth powers, we get $56$ and count three numbers twice.`
+      solution: String.raw`There are $44$ squares, since $44^2=1936$, and $12$ cubes, since $12^3=1{,}728$. A number that is both has exponents that are multiples of $6$, so it is a sixth power: $1,64,729$. So there are $44+12-3=53$. If we forget the sixth powers, we get $56$ and count three numbers twice.`
     },
     "e-02f": {
       kind: "practice", slug: "2002-fermat-contest-12", answer: "B", prompt: "Enter the letter of your choice.",

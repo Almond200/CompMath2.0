@@ -1094,7 +1094,7 @@ It begins with six nines, then a $7$, then three nines. That is $9$ nines.`
 
 A sphere lies on an outer face if one of the letters does not occur. An internal sphere belongs to words in which all three letters occur. So in layer $m+1$ the internal spheres have as sum the number of these words. There are $3^m$ words in all. For $m\ge1$, three of them use only one letter, and $3(2^m-2)$ use exactly two. So the number of words with all three letters is $3^m-3\cdot2^m+3$.
 
-We add for $m=1,\dots,12$. The powers of $3$ give $\frac{3^{13}-3}2=797{,}160$. The powers of $2$ give $2^{13}-2=8190$, so we subtract $24{,}570$. The last terms give $36$. The sum is $797{,}160-24{,}570+36=772{,}626$, choice (E).`
+We add for $m=1,\dots,12$. The powers of $3$ give $\frac{3^{13}-3}2=797{,}160$. The powers of $2$ give $2^{13}-2=8{,}190$, so we subtract $24{,}570$. The last terms give $36$. The sum is $797{,}160-24{,}570+36=772{,}626$, choice (E).`
     },
     "ch-f25": {
       kind: "practice", slug: "2010-fermat-contest-25", answer: "E", prompt: "Enter the letter of your choice.",

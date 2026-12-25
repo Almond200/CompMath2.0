@@ -809,7 +809,7 @@ So $t_n=t_{n-1}+2t_{n-2}$ with $t_0=t_1=1$: $1,1,3,5,11,21,43,85,171$.`
 
 If $n$ is even, $nD_{n-1}$ is even and $D_n=nD_{n-1}+1$ is odd.
 
-If $n$ is odd, then $n-1$ is even, so $D_{n-1}$ is odd: by the case just proved when $n-1\ge2$, and because $D_0=1$ when $n=1$. Then $nD_{n-1}$ is a product of two odd numbers, so it is odd, and $D_n=nD_{n-1}-1$ is even. $\square$ (The table agrees: $0,1,2,9,44,265,1854$ for $n=1,\dots,7$.)`
+If $n$ is odd, then $n-1$ is even, so $D_{n-1}$ is odd: by the case just proved when $n-1\ge2$, and because $D_0=1$ when $n=1$. Then $nD_{n-1}$ is a product of two odd numbers, so it is odd, and $D_n=nD_{n-1}-1$ is even. $\square$ (The table agrees: $0,\ 1,\ 2,\ 9,\ 44,\ 265,\ 1{,}854$ for $n=1,\dots,7$.)`
     },
     "ch-amc19": {
       kind: "practice", slug: "2019-amc-10b-25",

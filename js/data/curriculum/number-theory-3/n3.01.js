@@ -382,7 +382,7 @@ The four classes modulo $200$, for $(n\bmod8,\ n\bmod25)=(0,0),(0,24),(7,0),(7,2
       problem: String.raw`For how many integers $n$ with $1\le n\le1{,}000$ is $n^2+n+1$ divisible by $91$?`,
       solution: String.raw`$91=7\cdot13$. Modulo $7$ the roots of $n^2+n+1$ are $2$ and $4$ ($7$ and $21$). Modulo $13$ they are $3$ and $9$ ($13$ and $91$). The four pairs give four classes modulo $91$:
 $$\begin{gathered}(2,3)\to16,\quad(2,9)\to9,\\(4,3)\to81,\quad(4,9)\to74.\end{gathered}$$
-Since $1{,}000=10\cdot91+90$, the ten full blocks contain $40$ solutions, and the last block $911,\dots,1000$ covers the residues $1$ to $90$, which include all four classes. Total $\boxed{44}$.`
+Since $1{,}000=10\cdot91+90$, the ten full blocks contain $40$ solutions, and the last block $911,\dots,1{,}000$ covers the residues $1$ to $90$, which include all four classes. Total $\boxed{44}$.`
     },
     "p-aime17": {
       kind: "practice",
@@ -493,7 +493,7 @@ __Answer.__ $N=2^4\cdot3\cdot5\cdot7\cdot131$, and the sum of its distinct prime
       hints: [String.raw`Which residues modulo $p$ make $n$ $p$-safe, and how many are there for each of the three primes?`],
       solution: String.raw`$n$ is $p$-safe exactly when $n\bmod p\in\{3,4,\dots,p-3\}$, a set of $p-5$ residues. So the three conditions are sets of $2$, $6$ and $8$ residues modulo the coprime numbers $7$, $11$, $13$, and they merge into $2\cdot6\cdot8=96$ classes modulo $1{,}001$.
 
-$10{,}000=9\cdot1{,}001+991$. The nine full blocks contain $864$ safe numbers. The last block $9010,\dots,10000$ covers the residues $1$ to $991$, so it misses the residues $992,\dots,1000$ and $0$, which are $-9,\dots,0$. Of these, $-4$ and $-3$ are safe for all three primes ($-4\equiv3,7,9$ and $-3\equiv4,8,10$ modulo $7,11,13$), and the others fail modulo $7$. So the last block has $96-2=94$, and the total is $864+94=\boxed{958}$.`
+$10{,}000=9\cdot1{,}001+991$. The nine full blocks contain $864$ safe numbers. The last block $9{,}010,\ \dots,\ 10{,}000$ covers the residues $1$ to $991$, so it misses the residues $992,\dots,1{,}000$ and $0$, which are $-9,\dots,0$. Of these, $-4$ and $-3$ are safe for all three primes ($-4\equiv3,7,9$ and $-3\equiv4,8,10$ modulo $7,11,13$), and the others fail modulo $7$. So the last block has $96-2=94$, and the total is $864+94=\boxed{958}$.`
     },
     "p-aime01": {
       kind: "practice",
@@ -529,11 +529,11 @@ since $625\cdot120=75000$, and $9376\cdot1248-1248=(15\cdot625)(16\cdot78)$ is a
       kind: "practice",
       slug: "2019-chmmc-individual-6",
       answer: "945516",
-      solution: String.raw`The modulus is $M=3\cdot11\cdot13\cdot19=8151$, and $f(a,b,c,d)$ is the residue in $[0,8150]$ given by the Chinese remainder theorem. Pair each quadruple with
+      solution: String.raw`The modulus is $M=3\cdot11\cdot13\cdot19=8{,}151$, and $f(a,b,c,d)$ is the residue in $[0,\ 8{,}150]$ given by the Chinese remainder theorem. Pair each quadruple with
 $$(a',b',c',d')=(3-a,\ 11-b,\ 13-c,\ 19-d).$$
 The ranges are preserved, and $a'+b'+c'+d'=46-23=23$, so this is a pairing of the quadruples in the sum (no quadruple is its own partner, since $3-a=a$ is impossible). Since $f'\equiv-f$ modulo each prime, $f+f'\equiv0\pmod M$. Neither is $0$, because $a\not\equiv0\pmod3$, so $f+f'=M$, and the sum is $M/2$ times the number of quadruples.
 
-Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]\cap[1,12]$, giving $10,11,12,12,12,12,12,12,12,11$ for $b=1,\dots,10$: $116$ in all. For $a=2$, $c\in[3-b,20-b]\cap[1,12]$ gives $11,12,12,12,12,12,12,12,11,10$: also $116$. So there are $232$ quadruples, and the sum is $116\cdot8151=\boxed{945{,}516}$.`
+Count them by $a$. For $a=1$, $b+c+d=22$ with $d\in[1,18]$ means $c\in[4-b,21-b]\cap[1,12]$, giving $10,11,12,12,12,12,12,12,12,11$ for $b=1,\dots,10$: $116$ in all. For $a=2$, $c\in[3-b,20-b]\cap[1,12]$ gives $11,12,12,12,12,12,12,12,11,10$: also $116$. So there are $232$ quadruples, and the sum is $116\cdot8{,}151=\boxed{945{,}516}$.`
     },
     "e-aime85": {
       kind: "example",
@@ -880,8 +880,8 @@ $$\frac1{a_{n+1}}=\frac{(a_n+1)^2}{a_n}=a_n+2+\frac1{a_n}.$$
 __Telescope.__ Summing $\frac1{a_{n+1}}-\frac1{a_n}=a_n+2$ for $n=0,\dots,2025$:
 $$a_0+\dots+a_{2025}+2\cdot2026\equiv\frac19-1\pmod{397}.$$
 Since $397=9\cdot44+1$, $\frac19\equiv-44\equiv353$. So
-$$\begin{aligned}a_0+\dots+a_{2026}&\equiv352-4052+9\\&\equiv352-82+9=279,\end{aligned}$$
-using $4052=10\cdot397+82$. The answer is $\boxed{279}$.`
+$$\begin{aligned}a_0+\dots+a_{2026}&\equiv352-4{,}052+9\\&\equiv352-82+9=279,\end{aligned}$$
+using $4{,}052=10\cdot397+82$. The answer is $\boxed{279}$.`
     },
     "h-pumac16": {
       kind: "practice",

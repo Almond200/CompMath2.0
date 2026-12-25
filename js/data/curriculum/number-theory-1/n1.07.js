@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["number-theory-1/N1.7"] = {
 
 {{fig:ring}}
 
-Which lamp is on after $1000$ jumps? The last jump alone has a length of $2^{999}$, a number with $301$ digits. But the light does not care about full rounds. A jump of $8$ is the same as a jump of $1$, and a jump of $16$ is the same as a jump of $2$. So the lengths are $1,2,4,1,2,4,\dots$, as {{ref:fig:ring}} shows. Three jumps together make $1+2+4=7$ steps, and the light is back at lamp $0$. After $999=3\cdot333$ jumps it is there again, and one more jump takes it to lamp $1$.
+Which lamp is on after $1{,}000$ jumps? The last jump alone has a length of $2^{999}$, a number with $301$ digits. But the light does not care about full rounds. A jump of $8$ is the same as a jump of $1$, and a jump of $16$ is the same as a jump of $2$. So the lengths are $1,2,4,1,2,4,\dots$, as {{ref:fig:ring}} shows. Three jumps together make $1+2+4=7$ steps, and the light is back at lamp $0$. After $999=3\cdot333$ jumps it is there again, and one more jump takes it to lamp $1$.
 
 We never needed the large numbers. Only their remainders on division by $7$ mattered. This chapter makes a method out of this. We calculate with remainders as if they were numbers, and we find out which of the usual rules still hold and which one fails.
 
@@ -925,7 +925,7 @@ If $a_1\equiv1\pmod4$, then $3a_1+1\equiv0\pmod4$. So $a_3$ is even and $a_4=\fr
     "ex-09b": {
       kind: "example", slug: "2009-amc-10b-21",
       title: "A sum of powers in pairs",
-      solution: String.raw`Modulo $8$ the powers of $3$ are $1,3,1,3,\dots$, because $3^2=9\equiv1$. From $3^0$ to $3^{2009}$ there are $2010$ terms, so $1005$ pairs with the sum $4$ each. Now $1005\cdot4\equiv1\cdot4=4\pmod8$, since an odd multiple of $4$ leaves $4$. The remainder is $4$, choice (D).`
+      solution: String.raw`Modulo $8$ the powers of $3$ are $1,3,1,3,\dots$, because $3^2=9\equiv1$. From $3^0$ to $3^{2009}$ there are $2010$ terms, so $1{,}005$ pairs with the sum $4$ each. Now $1{,}005\cdot4\equiv1\cdot4=4\pmod8$, since an odd multiple of $4$ leaves $4$. The remainder is $4$, choice (D).`
     },
     "ex-14u": {
       kind: "example", slug: "2014-umd-hsmc-part-i-14",
@@ -987,7 +987,7 @@ The period is $16$, and $2003=125\cdot16+3$. The third term is $4$, choice (E).`
     },
     "b-06u": {
       kind: "practice", slug: "2006-umd-hsmc-part-i-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Modulo $7$ the terms are $1,2,4,1,2,4,\dots$, and each block has the sum $7\equiv0$. There are $1001=333\cdot3+2$ terms. The two terms at the end give $1+2=3$, choice (D). These are the jumps of the light from the beginning of the chapter.`
+      solution: String.raw`Modulo $7$ the terms are $1,2,4,1,2,4,\dots$, and each block has the sum $7\equiv0$. There are $1{,}001=333\cdot3+2$ terms. The two terms at the end give $1+2=3$, choice (D). These are the jumps of the light from the beginning of the chapter.`
     },
     "b-23u": {
       kind: "practice", slug: "2023-umd-hsmc-part-i-2", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1013,7 +1013,7 @@ The pair $2,4$ comes back after four steps, so the period is $4$ from $a_2$ on. 
     },
     "b-20t": {
       kind: "practice", slug: "2020-smt-general-21", answer: "5", prompt: "Enter a number.",
-      solution: String.raw`We put equal bases together: $3\cdot2^{10}+6\cdot5^{10}+11\cdot10^{10}$. Modulo $13$ we have $2^{10}=1024\equiv10$, so the first part is $30\equiv4$. Next $5^2\equiv-1$, so $5^{10}\equiv-1$ and the second part is $-6$. And $10\equiv-3$, with $(-3)^3=-27\equiv-1$. So $10^{10}\equiv(-1)^3\cdot(-3)=3$, and the third part is $33\equiv7$. The sum is $4-6+7=5$.`
+      solution: String.raw`We put equal bases together: $3\cdot2^{10}+6\cdot5^{10}+11\cdot10^{10}$. Modulo $13$ we have $2^{10}=1{,}024\equiv10$, so the first part is $30\equiv4$. Next $5^2\equiv-1$, so $5^{10}\equiv-1$ and the second part is $-6$. And $10\equiv-3$, with $(-3)^3=-27\equiv-1$. So $10^{10}\equiv(-1)^3\cdot(-3)=3$, and the third part is $33\equiv7$. The sum is $4-6+7=5$.`
     },
     "b-16l": {
       kind: "practice", slug: "2016-lehigh-math-contest-19", answer: "5", prompt: "Enter a number.",

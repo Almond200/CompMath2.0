@@ -538,7 +538,7 @@ __A ring of four.__ Going around the center, the four inner segments and the fou
       title: "No ab on a ring",
       answer: "15127",
       problem: String.raw`How many rooted cyclic words of length $10$ in the letters $a$, $b$, $c$ avoid the block $ab$, read around the ring (so $w_{10}w_1=ab$ is not allowed either)?`,
-      solution: String.raw`The last letter is a sufficient state, and the matrix (rows from, columns to, in the order $a,b,c$) is $\begin{pmatrix}1&0&1\\1&1&1\\1&1&1\end{pmatrix}$. Each ring has one consistent start, its letter $w_{10}$, so the count is $\operatorname{tr}A^{10}$. The characteristic polynomial is $\lambda^3-3\lambda^2+\lambda$, so $p_n=3p_{n-1}-p_{n-2}$ with $p_1=3$, $p_2=7$: $18,47,123,322,843,2207,5778,15127$. The answer is $\boxed{15{,}127}$.`
+      solution: String.raw`The last letter is a sufficient state, and the matrix (rows from, columns to, in the order $a,b,c$) is $\begin{pmatrix}1&0&1\\1&1&1\\1&1&1\end{pmatrix}$. Each ring has one consistent start, its letter $w_{10}$, so the count is $\operatorname{tr}A^{10}$. The characteristic polynomial is $\lambda^3-3\lambda^2+\lambda$, so $p_n=3p_{n-1}-p_{n-2}$ with $p_1=3$, $p_2=7$: $18,\ 47,\ 123,\ 322,\ 843,\ 2{,}207,\ 5{,}778,\ 15{,}127$. The answer is $\boxed{15{,}127}$.`
     },
     "r-tile": {
       kind: "practice",

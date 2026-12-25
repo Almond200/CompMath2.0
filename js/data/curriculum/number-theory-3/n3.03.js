@@ -781,7 +781,7 @@ __$k=1$.__ $d=a!b!$ and $a+b=38-2d\ge2$, so $d\le18$, and $a!b!\in\{1,2,4,6,12\}
 
 __$k=2$.__ $d(d-1)=a!b!$ with $a+b=39-2d$. Among $d(d-1)$ for $d\le18$, the products of two factorials are $2,6,12$ and $240=2!\cdot5!$. Only $d=16$ fits $a+b=39-32=7$: $(a,b,c,d)=(2,5,14,16)$, and $2!\,5!\,14!=240\cdot14!=16!$.
 
-__$k\ge3$.__ Now $2c\le32$, so $c\le16$. Three consecutive composites with $c\le16$ start at $c=7$ ($8,9,10$) or $c=13$ ($14,15,16$), and four do not occur. The products $720$ and $3{,}360$ would need $a+b=20$ and $8$; with $a+b=20$ the product $a!b!$ is far larger than $720$, and with $a+b=8$ the products are $5040,1440,720,576$, none $3{,}360$.
+__$k\ge3$.__ Now $2c\le32$, so $c\le16$. Three consecutive composites with $c\le16$ start at $c=7$ ($8,9,10$) or $c=13$ ($14,15,16$), and four do not occur. The products $720$ and $3{,}360$ would need $a+b=20$ and $8$; with $a+b=20$ the product $a!b!$ is far larger than $720$, and with $a+b=8$ the products are $5{,}040,\ 1{,}440,\ 720,\ 576$, none $3{,}360$.
 
 So $abcd=2\cdot5\cdot14\cdot16=\boxed{2{,}240}$.`
     },
@@ -797,7 +797,7 @@ __Who reaches it.__ $2026=11111101010_2$, so from the right $n_0,\dots,n_{10}$ a
 - columns $1$ to $9$: $k_j+l_j=n_j+1$, which is $1$ (two ways) when $n_j=0$ and $2$ (one way) when $n_j=1$;
 - column $10$: $k_{10}+l_{10}=1-1=0$: one way.
 
-Columns $2$ and $4$ hold the zeros among $1,\dots,9$, so $2\cdot2=4$ entries reach the maximum: $k=1003,1007,1019,1023$. Even the middle entry falls short, with $v_2\binom{2026}{1013}=8$.`
+Columns $2$ and $4$ hold the zeros among $1,\dots,9$, so $2\cdot2=4$ entries reach the maximum: $k=1{,}003,\ 1{,}007,\ 1{,}019,\ 1{,}023$. Even the middle entry falls short, with $v_2\binom{2026}{1{,}013}=8$.`
     },
     "p-lehigh01": {
       kind: "practice",
@@ -827,7 +827,7 @@ __One digit does not matter.__ Here $j=p=3$, so we are in case 2 of {{ref:lift}}
 
 __Exactly how many.__ The units modulo $81$ have a generator and $\varphi(81)=54$, so cubing takes $54/\gcd(3,54)=18$ values, each $3$ times (N3.2.4). There are exactly $18$ units modulo $81$ that are $\pm1$ modulo $9$, and every cube is one of them. So the unit cubes are precisely the $\boxed{18}$ residues $\equiv\pm1\pmod9$, each with $3$ cube roots.
 
-__The roots of $1$.__ Follow the lifts ({{ref:fig:tree}}). Modulo $3$: $x\equiv1$. Modulo $9$: all three lifts $1,4,7$ work, since the cube modulo $9$ depends only on $x\bmod3$. Modulo $27$ the cube depends on $x\bmod9$: $1^3=1$, $4^3=64\equiv10$, $7^3=343\equiv19$. Only the class of $1$ survives, and all its lifts $1,10,19$ work. Modulo $81$: $1^3=1$, $10^3=1000\equiv28$, $19^3=6859\equiv55$, so the solutions are $1,28,55$. At each level one class survives and splits into three, and the other two die.`
+__The roots of $1$.__ Follow the lifts ({{ref:fig:tree}}). Modulo $3$: $x\equiv1$. Modulo $9$: all three lifts $1,4,7$ work, since the cube modulo $9$ depends only on $x\bmod3$. Modulo $27$ the cube depends on $x\bmod9$: $1^3=1$, $4^3=64\equiv10$, $7^3=343\equiv19$. Only the class of $1$ survives, and all its lifts $1,10,19$ work. Modulo $81$: $1^3=1$, $10^3=1{,}000\equiv28$, $19^3=6{,}859\equiv55$, so the solutions are $1,28,55$. At each level one class survives and splits into three, and the other two die.`
     },
     "c-cube": {
       kind: "checkpoint",
@@ -968,16 +968,16 @@ __Combine.__ $N\equiv0\pmod4$ and $N\equiv14\pmod{25}$ give $N\equiv64\pmod{100}
       hints: [String.raw`For each prime $p$, how does $v_p(n)$ compare with $v_p(2021!)$? Which sums over $j$ of terms built from $\lfloor2021/p^j\rfloor$ give the two?`],
       solution: String.raw`__A formula.__ Let $N=2021$ and $q_j=\lfloor N/p^j\rfloor$. Counting each factor $p^j$ of $k$ separately,
 $$\begin{aligned}v_p(n)&=\sum_{k\le N}k\,v_p(k)=\sum_{j\ge1}\ \sum_{p^j\mid k\le N}k\\&=\sum_{j\ge1}p^j\frac{q_j(q_j+1)}2,\end{aligned}$$
-while $v_p(N!)=\sum_jq_j$. So the ratio $v_p(n)/v_p(N!)$ is the average of the numbers $\frac{p^j(q_j+1)}2$ with weights $q_j$. Here $M_j=p^j(q_j+1)$ is the least multiple of $p^j$ greater than $N$, so $M_j\ge2022$ and every ratio is at least $1011$.
+while $v_p(N!)=\sum_jq_j$. So the ratio $v_p(n)/v_p(N!)$ is the average of the numbers $\frac{p^j(q_j+1)}2$ with weights $q_j$. Here $M_j=p^j(q_j+1)$ is the least multiple of $p^j$ greater than $N$, so $M_j\ge2022$ and every ratio is at least $1{,}011$.
 
-__The day.__ The quotient stays an integer through day $1011$, since every ratio is at least $1011$. On day $1012$ the primes with ratio below $1012$ fail. That needs some $M_j<2024$, that is $p^j\mid2022=2\cdot3\cdot337$ or $p^j\mid2023=7\cdot17^2$. So only $p=2,3,7,17,337$ can fail.
+__The day.__ The quotient stays an integer through day $1{,}011$, since every ratio is at least $1{,}011$. On day $1{,}012$ the primes with ratio below $1{,}012$ fail. That needs some $M_j<2024$, that is $p^j\mid2022=2\cdot3\cdot337$ or $p^j\mid2023=7\cdot17^2$. So only $p=2,3,7,17,337$ can fail.
 
 __Check them.__
-- $p=337$: $q_1=5$, $M_1=2022$, ratio $1011$. Fails.
-- $p=17$: $M_1=M_2=2023$, ratio $1011.5$. Fails.
-- $p=7$: $M_1=2023$ with weight $288$, but $M_2=M_3=2058$ with weights $41$ and $5$, ratio $\frac{338{,}646}{334}\approx1013.9$.
-- $p=3$: $M_1=2022$ with weight $673$, but $M_2=M_3=M_4=2025$ and $M_5=M_6=2187$, ratio $\frac{1{,}017{,}363}{1005}\approx1012.3$.
-- $p=2$: $M_1=2022$ with weight $1010$, but $M_j\ge2024$ after, ratio $\frac{2{,}038{,}090}{2013}\approx1012.5$.
+- $p=337$: $q_1=5$, $M_1=2022$, ratio $1{,}011$. Fails.
+- $p=17$: $M_1=M_2=2023$, ratio $1{,}011.5$. Fails.
+- $p=7$: $M_1=2023$ with weight $288$, but $M_2=M_3=2{,}058$ with weights $41$ and $5$, ratio $\frac{338{,}646}{334}\approx1{,}013.9$.
+- $p=3$: $M_1=2022$ with weight $673$, but $M_2=M_3=M_4=2025$ and $M_5=M_6=2{,}187$, ratio $\frac{1{,}017{,}363}{1{,}005}\approx1{,}012.3$.
+- $p=2$: $M_1=2022$ with weight $1{,}010$, but $M_j\ge2024$ after, ratio $\frac{2{,}038{,}090}{2013}\approx1{,}012.5$.
 
 So $b$ has prime factors $17$ and $337$, with sum $\boxed{354}$.`
     },

@@ -231,7 +231,7 @@ __Triangular squares.__ When is $\frac{n(n+1)}2=m^2$? Multiply by $8$ and comple
 $$4n^2+4n=8m^2\iff(2n+1)^2-2(2m)^2=1.$$
 So $x=2n+1$, $y=2m$ solve $x^2-2y^2=1$. Reverse the step: every solution with $y>0$ has $x$ odd, since $x^2=1+2y^2$, and $y$ even, since $x^2\equiv1\pmod8$ forces $2y^2\equiv0\pmod8$. So every solution gives $n=\frac{x-1}2$, $m=\frac y2$, and by the completeness proved in Section N2.8.3 these are all:
 
-| $(x,y)$ | $(3,2)$ | $(17,12)$ | $(99,70)$ | $(577,408)$ | $(3363,2378)$ |
+| $(x,y)$ | $(3,2)$ | $(17,12)$ | $(99,70)$ | $(577,408)$ | $(3{,}363,\ 2{,}378)$ |
 | $n$ | $1$ | $8$ | $49$ | $288$ | $1{,}681$ |
 | $m$ | $1$ | $6$ | $35$ | $204$ | $1{,}189$ |
 
@@ -241,7 +241,7 @@ Each solution is the previous one times $3+2\sqrt2$: $x'=3x+4y$, $y'=2x+3y$. A s
 
 __Consecutive legs.__ When are $a$ and $a+1$ the legs of a right triangle with integer hypotenuse $b$? From $a^2+(a+1)^2=b^2$, multiply by $2$: $(2a+1)^2+1=2b^2$, so $x=2a+1$ solves the __negative Pell equation__
 $$x^2-2b^2=-1.$$
-Every solution has $x$ odd, so it gives $a=\frac{x-1}2$. All solutions are found as follows: if $x^2-2b^2=-1$ with $x,b>0$, then $(x+b\sqrt2)(1+\sqrt2)=(x+2b)+(x+b)\sqrt2$ has norm $(-1)(-1)=1$, so it is a power $\left(3+2\sqrt2\right)^j=\left(1+\sqrt2\right)^{2j}$ as we saw for Pell's equation (N2.8.3). Hence $x+b\sqrt2=\left(1+\sqrt2\right)^{2j-1}$, an odd power: $(1,1)$, $(7,5)$, $(41,29)$, $(239,169)$, $(1393,985)$, giving $a=0,3,20,119,696$.
+Every solution has $x$ odd, so it gives $a=\frac{x-1}2$. All solutions are found as follows: if $x^2-2b^2=-1$ with $x,b>0$, then $(x+b\sqrt2)(1+\sqrt2)=(x+2b)+(x+b)\sqrt2$ has norm $(-1)(-1)=1$, so it is a power $\left(3+2\sqrt2\right)^j=\left(1+\sqrt2\right)^{2j}$ as we saw for Pell's equation (N2.8.3). Hence $x+b\sqrt2=\left(1+\sqrt2\right)^{2j-1}$, an odd power: $(1,1)$, $(7,5)$, $(41,29)$, $(239,169)$, $(1{,}393,\ 985)$, giving $a=0,3,20,119,696$.
 
 A negative Pell equation need not have solutions. $x^2-3y^2=-1$ has none, because $-1$ is not a square modulo $3$; for $D=34$ there is no such obstruction, and still none, because the period of $\sqrt{34}=\left[5;\overline{1,4,1,10}\right]$ is even ({{ref:thm-pellcf}}).
 
@@ -526,7 +526,7 @@ So $y=180$. The trap is to stop at $\frac{18}5$: it is the end of the first peri
     },
     "c-tri": {
       kind: "checkpoint",
-      q: String.raw`The next solution of $x^2-2y^2=1$ after the table is $(19601,13860)$. Which $n$ does it give, with $\frac{n(n+1)}2$ a perfect square?`,
+      q: String.raw`The next solution of $x^2-2y^2=1$ after the table is $(19{,}601,\ 13{,}860)$. Which $n$ does it give, with $\frac{n(n+1)}2$ a perfect square?`,
       answer: "9800", prompt: "Enter $n$.",
       solution: String.raw`$x=2n+1$, so $n=\frac{19{,}601-1}2=9{,}800$; and $m=\frac{13{,}860}2=6{,}930$. Check: $\frac{9{,}800\cdot9{,}801}2=48{,}024{,}900=6{,}930^2$.`
     },
@@ -576,7 +576,7 @@ Expanding $\left(\sqrt3+\sqrt2\right)^6$ by the binomial theorem gives $485+198\
       answer: "8", prompt: "Enter the number.",
       hints: [String.raw`How does $n$ grow from one triangular square to the next?`],
       solution: String.raw`The values of $n$ come from the solutions of $x^2-2y^2=1$ (N2.9.5), all of which are powers of $3+2\sqrt2$, with $n=\frac{x-1}2$. With $n'=3n+4m+1$ and $m'=2n+3m+1$:
-$$\begin{gathered}n=1,\ 8,\ 49,\ 288,\ 1681,\ 9800,\\57121,\ 332928,\ 1940449,\dots\end{gathered}$$
+$$\begin{gathered}n=1,\ 8,\ 49,\ 288,\ 1{,}681,\ 9{,}800,\\57{,}121,\ 332{,}928,\ 1{,}940{,}449,\ \dots\end{gathered}$$
 Each $n$ is about $5.83$ times the last. Eight values are at most $10^6$.`
     },
     "r-col08": {
@@ -625,7 +625,7 @@ Each $n$ is about $5.83$ times the last. Eight values are at most $10^6$.`
       kind: "practice",
       problem: String.raw`How many right triangles have integer sides, legs that are consecutive integers, and hypotenuse less than $1{,}000$?`,
       answer: "4", prompt: "Enter the number.",
-      solution: String.raw`Legs $a$, $a+1$ and hypotenuse $b$ mean $(2a+1)^2-2b^2=-1$, and the positive solutions are the odd powers of $1+\sqrt2$ (N2.9.5): $b=1,5,29,169,985,5741,\dots$. The first gives $a=0$. The next four give the triangles $(3,4,5)$, $(20,21,29)$, $(119,120,169)$, $(696,697,985)$. There are $4$.`
+      solution: String.raw`Legs $a$, $a+1$ and hypotenuse $b$ mean $(2a+1)^2-2b^2=-1$, and the positive solutions are the odd powers of $1+\sqrt2$ (N2.9.5): $b=1,\ 5,\ 29,\ 169,\ 985,\ 5{,}741,\ \dots$. The first gives $a=0$. The next four give the triangles $(3,4,5)$, $(20,21,29)$, $(119,120,169)$, $(696,697,985)$. There are $4$.`
     },
     "r-bezout": {
       kind: "practice",

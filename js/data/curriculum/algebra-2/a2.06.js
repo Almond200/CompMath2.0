@@ -324,8 +324,8 @@ whatever $p$ is: choice (D). As a check, $p=1$ gives $y=-2(x-1)^2+1=-2x^2+4x-1$,
       solution: String.raw`Write $f(x)=(x-h)^2+k$. The condition $|f(x)|=2020$ means $f(x)=2020$ or $f(x)=-2020$, and each of these equations has at most two solutions, symmetric about $h$. Four distinct solutions require two of each, so $k<-2020$, and then
 $$\begin{aligned}f(x)=-2020&\iff x=h\pm u,\\f(x)=2020&\iff x=h\pm v,\end{aligned}$$
 with $u=\sqrt{-2020-k}$ and $v=\sqrt{2020-k}$, so $0<u<v$. In increasing order the four solutions are $h-v$, $h-u$, $h+u$, $h+v$ ({{ref:fig:abs-levels}}). The gaps are $v-u$, $2u$, $v-u$, so the progression needs $v-u=2u$, that is, $v=3u$:
-$$\begin{gathered}2020-k=9(-2020-k),\\8k=-20{,}200,\qquad k=-2525.\end{gathered}$$
-The roots of $f$ are $h\pm\sqrt{2525}$, and their difference is $2\sqrt{2525}=10\sqrt{101}$. As a check, $u^2=505$ and $v^2=4545=9\cdot505$.
+$$\begin{gathered}2020-k=9(-2020-k),\\8k=-20{,}200,\qquad k=-2{,}525.\end{gathered}$$
+The roots of $f$ are $h\pm\sqrt{2{,}525}$, and their difference is $2\sqrt{2{,}525}=10\sqrt{101}$. As a check, $u^2=505$ and $v^2=4{,}545=9\cdot505$.
 
 The vertex form made the symmetry visible; the rest was one equation in $k$.
 
@@ -743,7 +743,7 @@ Now $c-9=-s^2$, so $-3-s=-s^2$, that is, $s^2-s-3=0$, and $s=\frac{1+\sqrt{13}}2
       answer: "195", prompt: "Enter the integer answer.",
       solution: String.raw`Let $n^2+85n+2017=m^2$ with $m>0$. Multiply by $4$ and complete the square: $(2n+85)^2+843=4m^2$, so
 $$(2m-2n-85)(2m+2n+85)=843=3\cdot281,$$
-with $281$ prime. The second factor is positive, so the first is too, and it is the smaller: the pairs are $(1,843)$ and $(3,281)$. Subtracting, $4n+170=842$ or $278$, so $n=168$ or $n=27$. Both work: $27^2+85\cdot27+2017=5041=71^2$ and $168^2+85\cdot168+2017=44{,}521=211^2$. The sum is $195$.`
+with $281$ prime. The second factor is positive, so the first is too, and it is the smaller: the pairs are $(1,843)$ and $(3,281)$. Subtracting, $4n+170=842$ or $278$, so $n=168$ or $n=27$. Both work: $27^2+85\cdot27+2017=5{,}041=71^2$ and $168^2+85\cdot168+2017=44{,}521=211^2$. The sum is $195$.`
     },
     "ch-own-abc": {
       kind: "practice",

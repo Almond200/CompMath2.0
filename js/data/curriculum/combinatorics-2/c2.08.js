@@ -679,7 +679,7 @@ __The roots.__ $\binom{x-1}{2008}=\frac{(x-1)(x-2)\cdots(x-2008)}{2008!}$ vanish
       kind: "practice",
       problem: String.raw`Compute $\displaystyle\sum_{j=0}^{10}\binom{j+3}{3}$ by generating functions.`,
       answer: "1001", prompt: "Enter the value.",
-      solution: String.raw`$\binom{j+3}3=[x^j](1-x)^{-4}$, and multiplying by $\frac1{1-x}=1+x+x^2+\cdots$ adds up the coefficients so far: the sum is $[x^{10}](1-x)^{-5}=\binom{14}4=1001$.`
+      solution: String.raw`$\binom{j+3}3=[x^j](1-x)^{-4}$, and multiplying by $\frac1{1-x}=1+x+x^2+\cdots$ adds up the coefficients so far: the sum is $[x^{10}](1-x)^{-5}=\binom{14}4=1{,}001$.`
     },
     "r-binary": {
       kind: "practice", proof: true,
@@ -729,7 +729,7 @@ __The ways.__ Giving exactly $i$ loaves to a set of customers, each receiving a 
 
 __The expectation.__
 $$\begin{aligned}\sum_i P(i)w_i&=\frac1Z\sum_iw_i2^{-i}=\frac{G(1/2)}{Z}\\&=\frac{\bigl(\frac32\cdot\frac54\cdot\frac98\bigr)^{125}}{Z}\\&=\frac{135^{125}/2^{750}}{(2^{751}-1)/2^{750}}\\&=\frac{135^{125}}{2^{751}-1}.\end{aligned}$$
-So $a+b+c=135+125+751=1011$.`
+So $a+b+c=135+125+751=1{,}011$.`
     },
     "ch-lehigh17": {
       kind: "practice", slug: "2017-lehigh-math-contest-34",

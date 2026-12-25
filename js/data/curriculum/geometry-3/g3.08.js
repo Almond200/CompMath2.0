@@ -494,7 +494,7 @@ Now $|\omega|=2016$ gives
 $$\frac{(1+\lambda)^2+3(\lambda-1)^2}4=2016^2,$$
 that is, $\lambda^2-\lambda+1=2016^2$. The root larger than $1$ is
 $$\lambda=\frac{1+\sqrt{4\cdot2016^2-3}}2=\frac{1+\sqrt{16{,}257{,}021}}2,$$
-and $16{,}257{,}021$ is squarefree. So $a+b+c=16{,}257{,}024=4032^2$, and the answer is $\boxed{4032}$.
+and $16{,}257{,}021$ is squarefree. So $a+b+c=16{,}257{,}024=4{,}032^2$, and the answer is $\boxed{4{,}032}$.
 
 {{fig:cmimc16}}`
     },
@@ -517,7 +517,7 @@ to be real: $16-4x=0$, so $x=\boxed{4}$ ({{ref:fig:concyc}}). Check: the circle 
       solution: String.raw`Multiplying $\frac1{z+w}=\frac1z+\frac1w$ by $zw(z+w)$ gives $zw=(z+w)^2$, that is,
 $$z^2+zw+w^2=0.$$
 So $w/z$ is a primitive cube root of unity, $w=z\omega$ or $w=z\omega^2$ with $\omega=e^{2\pi i/3}$. The polygon is the triangle $z$, $z\omega$, $z\omega^2$: each vertex is the previous one turned by $120^\circ$ about $0$, so it is equilateral with circumradius $2014$ ({{ref:fig:aime14ii}}). Its area is $\tfrac{3\sqrt3}4\cdot2014^2$, so
-$$n=3\cdot1007^2=3{,}042{,}147,$$
+$$n=3\cdot1{,}007^2=3{,}042{,}147,$$
 and the remainder is $\boxed{147}$.
 
 {{fig:aime14ii}}`

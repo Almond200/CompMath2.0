@@ -238,7 +238,7 @@ Negative representatives, such as $-20$ for $81$, keep the numbers small.
 
 Now multiply the powers that $45$ uses:
 $$\begin{aligned}3^{45}&=3^{32}\cdot3^8\cdot3^4\cdot3\\&\equiv54\cdot(-4)\cdot(-20)\cdot3=54\cdot240.\end{aligned}$$
-Here $240=2\cdot101+38$, so this is $54\cdot38=2052=20\cdot101+32$. The remainder is $32$.
+Here $240=2\cdot101+38$, so this is $54\cdot38=2{,}052=20\cdot101+32$. The remainder is $32$.
 
 Eight multiplications replaced forty-four. Nothing about $101$ was used except the reductions, which is why the method works for any modulus.`
     },
@@ -504,9 +504,9 @@ Compute $20^{15}$: $20\equiv-9$, $(-9)^2=81\equiv23\equiv-6$, $(-9)^4\equiv36\eq
     },
     "r-ord7": {
       kind: "practice",
-      problem: String.raw`Find the order of $7$ modulo $1000$.`,
+      problem: String.raw`Find the order of $7$ modulo $1{,}000$.`,
       answer: "20",
-      solution: String.raw`$7^2=49$ and $7^4=2401\equiv401$. Expanding $(1+400)^k$, every term after $1+400k$ contains $400^2=160{,}000\equiv0$, so $401^k\equiv1+400k\pmod{1000}$. Then $7^{20}=\left(7^4\right)^5\equiv1+2000\equiv1$, and the order divides $20$. It is not a divisor of $10$, since $7^{10}=7^8\cdot7^2\equiv801\cdot49=39{,}249\equiv249$, nor of $4$, since $7^4\equiv401$. So the order is $20$.`
+      solution: String.raw`$7^2=49$ and $7^4=2{,}401\equiv401$. Expanding $(1+400)^k$, every term after $1+400k$ contains $400^2=160{,}000\equiv0$, so $401^k\equiv1+400k\pmod{1{,}000}$. Then $7^{20}=\left(7^4\right)^5\equiv1+2{,}000\equiv1$, and the order divides $20$. It is not a divisor of $10$, since $7^{10}=7^8\cdot7^2\equiv801\cdot49=39{,}249\equiv249$, nor of $4$, since $7^4\equiv401$. So the order is $20$.`
     },
     "r-pumacb15": {
       kind: "practice", slug: "2015-pumac-division-b-number-theory-5",
@@ -562,7 +562,7 @@ In both cases position $i$ goes to $2i\bmod9$ ($2\cdot5=10\equiv1$, and so on). 
       answer: "344", prompt: "Enter the sum.",
       hints: [String.raw`Modulo $p$, what are the two bases, and what are the exponents worth?`],
       solution: String.raw`__Primes not dividing $20\cdot22$.__ Modulo $p$ the bases are $20$ and $22$, and exponents reduce modulo $p-1$: $p^2+p+2\equiv1+1+2=4$ and $p^2-p+4\equiv1-1+4=4$. So $p$ divides the expression exactly when it divides $20^4+4\cdot22^4$. By the identity $x^4+4y^4=\left(x^2+2y^2+2xy\right)\left(x^2+2y^2-2xy\right)$,
-$$20^4+4\cdot22^4=2248\cdot488=\left(2^3\cdot281\right)\left(2^3\cdot61\right).$$
+$$20^4+4\cdot22^4=2{,}248\cdot488=\left(2^3\cdot281\right)\left(2^3\cdot61\right).$$
 The odd primes here are $61$ and $281$.
 
 __Primes dividing $20\cdot22$.__ For $p=2$ both terms are even, so $2$ works. For $p=5$ the first term is $\equiv0$ and the second is $4\cdot52^{24}\equiv4\cdot2^{24}\equiv4\not\equiv0$. For $p=11$ the second is $\equiv0$ and the first is $152^{134}\equiv9^{4}\equiv5\not\equiv0$.

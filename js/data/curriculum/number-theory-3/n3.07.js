@@ -421,7 +421,7 @@ and $99+70\sqrt2\approx198$, which is too large. So there are $\boxed{5}$. They 
 __Least.__ For $y=1$ and $y=2$, $7y^2+1=8$ and $29$ are not squares. So $\varepsilon_1=8+3\sqrt7$.
 
 __All solutions.__ By {{ref:fund}} the positive solutions are $\varepsilon_1^k$ with $k\ge1$ (powers with $k\le0$ are at most $1$). Multiplying by $8+3\sqrt7$, that is, $(x,y)\to(8x+21y,\ 3x+8y)$:
-$$\begin{gathered}(8,3),\ (127,48),\ (2024,765),\\(32257,12192),\ (514088,194307),\end{gathered}$$
+$$\begin{gathered}(8,\ 3),\ (127,\ 48),\ (2{,}024,\ 765),\\(32{,}257,\ 12{,}192),\ (514{,}088,\ 194{,}307),\end{gathered}$$
 and the next has $x=8{,}193{,}151$. So there are $\boxed{5}$.`
     },
     "c-thirteen": {
@@ -439,7 +439,7 @@ and the next has $x=8{,}193{,}151$. So there are $\boxed{5}$.`
 
 __The split.__ The positive solutions of $x^2-3y^2=1$ are $\varepsilon_1^k$, $k\ge1$:
 $$(2,1),\ (7,4),\ (26,15),\ (97,56),\ (362,209),$$
-then $(1351,780)$. By part 3 of {{ref:fund}}, the powers of $\varepsilon_1^2$ give only the even $k$: $(7,4)$ and $(97,56)$. The missed ones are the odd powers, $(2,1)$, $(26,15)$ and $(362,209)$, so $\boxed{3}$. They are exactly the solutions with $y$ odd, which cannot be $2y'$.`
+then $(1{,}351,\ 780)$. By part 3 of {{ref:fund}}, the powers of $\varepsilon_1^2$ give only the even $k$: $(7,4)$ and $(97,56)$. The missed ones are the odd powers, $(2,1)$, $(26,15)$ and $(362,209)$, so $\boxed{3}$. They are exactly the solutions with $y$ odd, which cannot be $2y'$.`
     },
     "c-ten": {
       kind: "checkpoint",
@@ -452,7 +452,7 @@ then $(1351,780)$. By part 3 of {{ref:fund}}, the powers of $\varepsilon_1^2$ gi
       title: "When $x^2-Dy^2=-1$ has no solution",
       answer: "35",
       problem: String.raw`Find the least solution of $x^2-34y^2=1$ with $y\ge1$, and decide whether $x^2-34y^2=-1$ has a solution.`,
-      solution: String.raw`__The fundamental unit.__ For $y=1,\dots,6$, $34y^2+1=35,137,307,545,851,1225$, and only $1{,}225=35^2$ is a square. So $\varepsilon_1=35+6\sqrt{34}$, and the answer to the first part is $x=\boxed{35}$.
+      solution: String.raw`__The fundamental unit.__ For $y=1,\dots,6$, $34y^2+1=35,\ 137,\ 307,\ 545,\ 851,\ 1{,}225$, and only $1{,}225=35^2$ is a square. So $\varepsilon_1=35+6\sqrt{34}$, and the answer to the first part is $x=\boxed{35}$.
 
 __The test.__ If a unit of norm $-1$ exists, part 2 of {{ref:fund}} gives $\varepsilon_1=\varepsilon_0^2$. Conversely, if $\varepsilon_1=\eta^2$ for a unit $\eta>1$, then $N(\eta)=-1$, since a norm-one unit $\eta$ with $1<\eta<\varepsilon_1$ cannot exist. So $x^2-34y^2=-1$ is solvable exactly when $35+6\sqrt{34}$ is the square of some $a+b\sqrt{34}$ with $a,b\ge1$. That needs $2ab=6$ and $a^2+34b^2=35$. The pairs $(a,b)=(1,3)$ and $(3,1)$ give $307$ and $43$. So there is no solution.
 
@@ -607,7 +607,7 @@ A check: the recurrence gives $F_3=\frac74+3=\frac{19}4$, and the invariant at $
 
 __The filter.__ $y_{k+1}=6y_k-y_{k-1}\equiv-y_{k-1}\pmod3$. In the first chain $y_0=1$ and $y_1=9$; in the second $y_0=-1$ and $y_1=3$. In both, $y_1\equiv0$ and $y_0\not\equiv0$, so $3\mid y_k$ exactly for odd $k$.
 
-__The count.__ The first chain has $x_k=3,13,75,437,2547,14845,86523,504293$ for $k=0,\dots,7$, then $2{,}939{,}235$. The second has $x_k=5,27,157,915,5333,31083,181165$ for $k=1,\dots,7$, then $1{,}055{,}907$. The odd $k$ are $1,3,5,7$ in each chain, so there are $\boxed{8}$.`
+__The count.__ The first chain has $x_k=3,\ 13,\ 75,\ 437,\ 2{,}547,\ 14{,}845,\ 86{,}523,\ 504{,}293$ for $k=0,\dots,7$, then $2{,}939{,}235$. The second has $x_k=5,\ 27,\ 157,\ 915,\ 5{,}333,\ 31{,}083,\ 181{,}165$ for $k=1,\dots,7$, then $1{,}055{,}907$. The odd $k$ are $1,3,5,7$ in each chain, so there are $\boxed{8}$.`
     },
     "p-bmt16": {
       kind: "practice",
@@ -658,8 +658,8 @@ The total is $\boxed{9}$.`
       kind: "practice",
       slug: "1998-aime-8",
       answer: "618",
-      solution: String.raw`__The terms.__ With $a_1=1000$ and $a_2=x$, the rule $a_{n+2}=a_n-a_{n+1}$ gives
-$$\begin{gathered}1000-x,\ 2x-1000,\ 2000-3x,\\5x-3000,\ \dots,\ a_{12}=89x-55{,}000,\\a_{13}=89{,}000-144x,\end{gathered}$$
+      solution: String.raw`__The terms.__ With $a_1=1{,}000$ and $a_2=x$, the rule $a_{n+2}=a_n-a_{n+1}$ gives
+$$\begin{gathered}1{,}000-x,\ 2x-1{,}000,\ 2{,}000-3x,\\5x-3{,}000,\ \dots,\ a_{12}=89x-55{,}000,\\a_{13}=89{,}000-144x,\end{gathered}$$
 with Fibonacci coefficients of alternating sign.
 
 __The window.__ A sequence with at least $13$ nonnegative terms needs every inequality up to $a_{13}\ge0$. The last two give
@@ -794,7 +794,7 @@ __Count.__ The four-place decimals in that interval run from $0.2679$ to $0.3095
       title: "$x^2-6y^2=1$",
       answer: "4",
       problem: String.raw`How many solutions of $x^2-6y^2=1$ in positive integers have $x<10^4$?`,
-      solution: String.raw`$y=1$ gives $7$ and $y=2$ gives $25=5^2$, so $\varepsilon_1=5+2\sqrt6$ ({{ref:fund}}). By {{ref:trace}}, $x_{k+1}=10x_k-x_{k-1}$: $x=5,49,485,4801$, then $47{,}525$. So there are $\boxed{4}$.`
+      solution: String.raw`$y=1$ gives $7$ and $y=2$ gives $25=5^2$, so $\varepsilon_1=5+2\sqrt6$ ({{ref:fund}}). By {{ref:trace}}, $x_{k+1}=10x_k-x_{k-1}$: $x=5,\ 49,\ 485,\ 4{,}801$, then $47{,}525$. So there are $\boxed{4}$.`
     },
     "r-gen5": {
       kind: "practice",
@@ -818,7 +818,7 @@ __The seeds.__ In $[1,17.95)$ lie $2$, $3+\sqrt5\approx5.24$ and $7+3\sqrt5\appr
       answer: "6",
       problem: String.raw`How many solutions of $x^2-2y^2=-1$ in positive integers have $x<10^4$?`,
       solution: String.raw`By part 2 of {{ref:fund}}, the units of norm $-1$ greater than $1$ are the odd powers of $1+\sqrt2$. Multiplying by $\left(1+\sqrt2\right)^2=3+2\sqrt2$:
-$$\begin{gathered}(1,1),\ (7,5),\ (41,29),\\(239,169),\ (1393,985),\ (8119,5741),\end{gathered}$$
+$$\begin{gathered}(1,\ 1),\ (7,\ 5),\ (41,\ 29),\\(239,\ 169),\ (1{,}393,\ 985),\ (8{,}119,\ 5{,}741),\end{gathered}$$
 and the next has $x=47{,}321$. So there are $\boxed{6}$.`
     },
     "h-amc22": {
@@ -866,7 +866,7 @@ __Modulo $100$.__ The exponent $e=\frac{F_{2012}-1}2$ is large, so $2^e\equiv0\p
       slug: "2008-aime-ii-15",
       answer: "181",
       hints: [String.raw`What does condition (i) say about the product $(2n-1)(2n+1)$?`],
-      solution: String.raw`__A Pell family.__ $n^2=(m+1)^3-m^3=3m^2+3m+1$ is $(2n)^2-3(2m+1)^2=1$. By {{ref:fund}} with $\varepsilon_1=2+\sqrt3$, the solutions with $2n$ even and $2m+1$ odd are the odd powers: $n=1,13,181,2521,\dots$. That is infinitely many, so condition (ii) must cut it down.
+      solution: String.raw`__A Pell family.__ $n^2=(m+1)^3-m^3=3m^2+3m+1$ is $(2n)^2-3(2m+1)^2=1$. By {{ref:fund}} with $\varepsilon_1=2+\sqrt3$, the solutions with $2n$ even and $2m+1$ odd are the odd powers: $n=1,\ 13,\ 181,\ 2{,}521,\ \dots$. That is infinitely many, so condition (ii) must cut it down.
 
 __One factor is a square.__ $(2n-1)(2n+1)=3(2m+1)^2$, with coprime odd factors. So one of them is a square and the other $3$ times a square. If $2n+1=t^2$ and $2n-1=3s^2$, then $t^2=3s^2+2\equiv2\pmod3$, impossible. So $2n-1=t^2$ with $t$ odd.
 
@@ -883,7 +883,7 @@ __The ratio.__ From $a_{n+1}a_{n-1}=a_n^2+2007$ and $a_{n+1}=225a_n-a_{n-1}$:
 $$a_n^2+a_{n-1}^2=225a_na_{n-1}-2007.$$
 So $\frac{a_{2007}^2+a_{2006}^2}{a_{2007}a_{2006}}=225-\frac{2007}{a_{2007}a_{2006}}$.
 
-__The floor.__ The terms grow ($3,3,672,151197,\dots$), so $a_{2007}a_{2006}>2007$ and the fraction lies strictly between $0$ and $1$. The floor is $\boxed{224}$.`
+__The floor.__ The terms grow ($3,\ 3,\ 672,\ 151{,}197,\ \dots$), so $a_{2007}a_{2006}>2007$ and the fraction lies strictly between $0$ and $1$. The floor is $\boxed{224}$.`
     }
   },
   review: { title: "Review Problems", items: ["r-pell6", "r-neg2", "r-gen5", "r-z100", "r-aime97", "r-aime02"] },

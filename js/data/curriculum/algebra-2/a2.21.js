@@ -660,7 +660,7 @@ In all, $6+4+2=12$: (A).
       problem: String.raw`Find $B^{10}$ for $B=\begin{pmatrix}3&-2\\1&0\end{pmatrix}$.`,
       solution: String.raw`Here $t=3$ and $\Delta=2$, so $p_{n+1}=3p_n-2p_{n-1}$ with $p_0=0$, $p_1=1$. The roots of $r^2-3r+2=0$ are $1$ and $2$, and $p_n=2^n-1$ fits both starting values. By {{ref:thm-ch}},
 $$\begin{aligned}B^n&=(2^n-1)B-2(2^{n-1}-1)I\\&=(2^n-1)B+(2-2^n)I,\end{aligned}$$
-so $B^{10}=1{,}023B-1{,}022I=\begin{pmatrix}2{,}047&-2{,}046\\1023&-1{,}022\end{pmatrix}$. The matrix $B$ is the step of the recurrence $a_{n+1}=3a_n-2a_{n-1}$, whose characteristic equation is the same quadratic.`
+so $B^{10}=1{,}023B-1{,}022I=\begin{pmatrix}2{,}047&-2{,}046\\1{,}023&-1{,}022\end{pmatrix}$. The matrix $B$ is the step of the recurrence $a_{n+1}=3a_n-2a_{n-1}$, whose characteristic equation is the same quadratic.`
     },
     "ex-amc08": {
       kind: "example", slug: "2008-amc-12a-25",

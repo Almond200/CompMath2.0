@@ -533,8 +533,8 @@ Chapter G3.11 proves bounds for solids with supporting planes and checks first t
       kind: "checkpoint",
       answer: "A",
       q: String.raw`What is the radius of the smallest disk that contains a triangle with sides $4$, $5$ and $8$?`,
-      choices: [String.raw`$4$`, String.raw`$\dfrac{160}{\sqrt{1071}}$, the circumradius`, String.raw`$\dfrac8{\sqrt3}$`, String.raw`$5$`],
-      solution: String.raw`Any disk containing the ends of the side of length $8$ has diameter at least $8$, so its radius is at least $4$ ({{ref:fig:c-open}}). The disk with that side as diameter has radius exactly $4$, and it contains the third vertex because $4^2+5^2<8^2$ makes the angle there obtuse, so the vertex lies inside the circle on that diameter. The answer is $4$. The circumradius is $\dfrac{abc}{4K}=\dfrac{160}{\sqrt{1071}}\approx4.89$, larger, because the circumcircle passes through a vertex that did not need to be on the boundary.
+      choices: [String.raw`$4$`, String.raw`$\dfrac{160}{\sqrt{1{,}071}}$, the circumradius`, String.raw`$\dfrac8{\sqrt3}$`, String.raw`$5$`],
+      solution: String.raw`Any disk containing the ends of the side of length $8$ has diameter at least $8$, so its radius is at least $4$ ({{ref:fig:c-open}}). The disk with that side as diameter has radius exactly $4$, and it contains the third vertex because $4^2+5^2<8^2$ makes the angle there obtuse, so the vertex lies inside the circle on that diameter. The answer is $4$. The circumradius is $\dfrac{abc}{4K}=\dfrac{160}{\sqrt{1{,}071}}\approx4.89$, larger, because the circumcircle passes through a vertex that did not need to be on the boundary.
 
 {{fig:c-open}}`
     },

@@ -381,7 +381,7 @@ The case of two broken caps is empty: two people with $9$ shares each would need
 __Turn two over.__ With $a'=9-a$ and $c'=9-c$, also digits, the equation becomes $a'+b+c'+d=27$, four variables in $\{0,\dots,9\}$. This is a bijection, so the count is unchanged.
 
 __Count__ by {{ref:thm-cap}} with $k=4$, $c=9$, $n=27$; $j$ broken caps leave $27-10j$:
-$$\begin{aligned}&\binom{30}3-4\binom{20}3+6\binom{10}3\\&\quad=4060-4560+720=220.\end{aligned}$$
+$$\begin{aligned}&\binom{30}3-4\binom{20}3+6\binom{10}3\\&\quad=4{,}060-4{,}560+720=220.\end{aligned}$$
 Three broken caps would need $30>27$. The answer is $220$, (D).`
     },
     "p-amc19": {
@@ -397,7 +397,7 @@ Three broken caps would need $30>27$. The answer is $220$, (D).`
     "p-hmmt13": {
       kind: "practice", slug: "2013-hmmt-november-general-3",
       answer: "1164", prompt: "Enter the number of times.",
-      solution: String.raw`The second $s=h+m$ must be at most $59$, so the condition is $h+m\le59$ with $0\le h\le23$ (then $m\le59$ automatically). Add a slack $t=59-h-m\ge0$: count $h+m+t=59$ in nonnegative integers with $h\le23$. Without the cap, $\binom{61}2=1830$; with $h\ge24$, shift to total $35$: $\binom{37}2=666$. The answer is $1830-666=1164$.`
+      solution: String.raw`The second $s=h+m$ must be at most $59$, so the condition is $h+m\le59$ with $0\le h\le23$ (then $m\le59$ automatically). Add a slack $t=59-h-m\ge0$: count $h+m+t=59$ in nonnegative integers with $h\le23$. Without the cap, $\binom{61}2=1{,}830$; with $h\ge24$, shift to total $35$: $\binom{37}2=666$. The answer is $1{,}830-666=1{,}164$.`
     },
     "p-mmaths14": {
       kind: "practice", slug: "2014-mmaths-individual-6",
@@ -469,7 +469,7 @@ __A path.__ The boundary of a staircase, from the top-left corner of the board t
       kind: "practice",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(9,6)$ never go below the line $y=x-3$?`,
       answer: "2002", prompt: "Enter the number of paths.",
-      solution: String.raw`A bad path touches $y=x-4$, and $(9,6)$, with $6-9=-3$, is above that line, as is the start ({{ref:fig:p-river}}). The reflection of $(0,0)$ in $y=x-4$ is $(4,-4)$, and the paths from $(4,-4)$ to $(9,6)$ have $5$ steps $R$ and $10$ steps $U$. So the answer is $\binom{15}6-\binom{15}5=5005-3003=2002$.
+      solution: String.raw`A bad path touches $y=x-4$, and $(9,6)$, with $6-9=-3$, is above that line, as is the start ({{ref:fig:p-river}}). The reflection of $(0,0)$ in $y=x-4$ is $(4,-4)$, and the paths from $(4,-4)$ to $(9,6)$ have $5$ steps $R$ and $10$ steps $U$. So the answer is $\binom{15}6-\binom{15}5=5{,}005-3{,}003=2{,}002$.
 
 {{fig:p-river}}`
     },
@@ -556,8 +556,8 @@ __Count.__ By {{ref:thm-multi}}, $\frac{8!}{3!\,3!\,2!}=560$.`
       title: "Counting monomials that survive",
       solution: String.raw`__Which terms survive.__ By {{ref:thm-multi}}, $(x+y+z)^{2006}$ has a positive coefficient on every $x^ay^bz^c$ with $a+b+c=2006$. In $(x-y-z)^{2006}$ the same term has the same coefficient times $(-1)^{b+c}$. So the terms with $b+c$ odd cancel and those with $b+c$ even double. The answer is the number of exponent triples with $a+b+c=2006$ and $b+c$ even, that is, $a$ even.
 
-__Count.__ For $a=2006-2j$, with $0\le j\le1003$, the pairs $(b,c)$ with $b+c=2j$ number $2j+1$. So the count is
-$$\sum_{j=0}^{1003}(2j+1)=1004^2=1{,}008{,}016,$$
+__Count.__ For $a=2006-2j$, with $0\le j\le1{,}003$, the pairs $(b,c)$ with $b+c=2j$ number $2j+1$. So the count is
+$$\sum_{j=0}^{1003}(2j+1)=1{,}004^2=1{,}008{,}016,$$
 (D).`
     },
     "p-amc19b": {
@@ -626,7 +626,7 @@ possible output permutations.`
       kind: "practice",
       problem: String.raw`How many lattice paths from $(0,0)$ to $(7,7)$ never go above the line $y=x+1$?`,
       answer: "1430", prompt: "Enter the number of paths.",
-      solution: String.raw`By {{ref:cor-shift}} with $s=1$: a bad path touches $y=x+2$, the start reflects to $(-2,2)$, and the bad paths have $9$ steps $R$ and $5$ steps $U$ ({{ref:fig:p-shift}}). So $\binom{14}7-\binom{14}5=3432-2002=1430$. (This is $C_8$: adding a step $R$ at the start and a step $U$ at the end turns these paths into the Dyck paths of semilength $8$.)
+      solution: String.raw`By {{ref:cor-shift}} with $s=1$: a bad path touches $y=x+2$, the start reflects to $(-2,2)$, and the bad paths have $9$ steps $R$ and $5$ steps $U$ ({{ref:fig:p-shift}}). So $\binom{14}7-\binom{14}5=3{,}432-2{,}002=1{,}430$. (This is $C_8$: adding a step $R$ at the start and a step $U$ at the end turns these paths into the Dyck paths of semilength $8$.)
 
 {{fig:p-shift}}`
     },
@@ -730,7 +730,7 @@ __Find $a_{333}$.__ There are $330$ with at most five digits, so $a_{333}$ is th
       kind: "practice", slug: "2011-smt-advanced-4",
       answer: "1006^2", prompt: "Enter the value.",
       solution: String.raw`By {{ref:thm-multi}}, $T_n=\binom{n+2}{2}$. Pair each even term with the odd term before it: $T_{2j}-T_{2j-1}=\binom{2j+2}2-\binom{2j+1}2=2j+1$. So the sum is
-$$T_0+\sum_{j=1}^{1005}(2j+1)=\sum_{j=0}^{1005}(2j+1)=1006^2.$$`
+$$T_0+\sum_{j=1}^{1005}(2j+1)=\sum_{j=0}^{1005}(2j+1)=1{,}006^2.$$`
     },
     "r-aime08": {
       kind: "practice", slug: "2008-aime-i-9",

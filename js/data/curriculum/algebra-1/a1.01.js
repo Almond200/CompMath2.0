@@ -701,8 +701,8 @@ The value is $\frac{63}{64}-1=-\frac1{64}$, choice (A).`
     },
     "p-095": {
       kind: "practice", slug: "2009-amc-10a-5", answer: "E", prompt: "Enter the letter of your choice.",
-      hints: [String.raw`What are the squares of $11$, $111$ and $1111$, and why does a pattern appear?`],
-      solution: String.raw`Small cases: $11^2=121$ and $111^2=12321$. To multiply by $111{,}111{,}111$ we add nine copies of it, each shifted by one place. The columns then contain $1,2,\ldots,8,9,8,\ldots,2,1$ ones. No column has a sum over $9$, so nothing is carried, and these are the digits.
+      hints: [String.raw`What are the squares of $11$, $111$ and $1{,}111$, and why does a pattern appear?`],
+      solution: String.raw`Small cases: $11^2=121$ and $111^2=12{,}321$. To multiply by $111{,}111{,}111$ we add nine copies of it, each shifted by one place. The columns then contain $1,2,\ldots,8,9,8,\ldots,2,1$ ones. No column has a sum over $9$, so nothing is carried, and these are the digits.
 
 For the digit sum we do not even need the digits: nine copies of nine ones give $81$, choice (E).`
     },
@@ -920,7 +920,7 @@ choice (A). The $3$ plays no role.`
     },
     "p-bmt": {
       kind: "practice", slug: "2016-bmt-analysis-1", answer: "3003001", prompt: "Enter a number.",
-      solution: String.raw`Put $n=1000$. Then $(n+1)^3-n^3=3n^2+3n+1=3{,}000{,}000+3000+1=3{,}003{,}001$.`
+      solution: String.raw`Put $n=1{,}000$. Then $(n+1)^3-n^3=3n^2+3n+1=3{,}000{,}000+3{,}000+1=3{,}003{,}001$.`
     },
     "p-18m": {
       kind: "practice", slug: "2018-mbmt-lower-algebra-8", answer: "16", prompt: "Enter a number.",

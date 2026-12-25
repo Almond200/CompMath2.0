@@ -328,7 +328,7 @@ Chapter C2.3 counts one set through another by a one-to-one correspondence, and 
     },
     "c-two": {
       kind: "checkpoint",
-      q: String.raw`How many of the integers $1,2,\dots,1000$ are multiples of $4$ or of $6$?`,
+      q: String.raw`How many of the integers $1,2,\dots,1{,}000$ are multiples of $4$ or of $6$?`,
       answer: "333",
       solution: String.raw`There are $250$ multiples of $4$ and $166$ of $6$. A common multiple of $4$ and $6$ is a multiple of $\operatorname{lcm}(4,6)=12$, not of $24$: there are $83$ of them. So $250+166-83=333$. Subtracting the multiples of $24$ ($41$) would wrongly give $375$.`
     },
@@ -361,7 +361,7 @@ Counting $A$ and $B$ separately is easy; the only thought is what the overlap lo
     "p-amc05": {
       kind: "practice", slug: "2005-amc-10a-22",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$S$ is the multiples of $4$ up to $8020$, and $T$ the multiples of $6$ up to $12{,}030$. A common element is a multiple of $\operatorname{lcm}(4,6)=12$ that is at most $8020$: there are $\lfloor 8020/12\rfloor=668$, (D).`
+      solution: String.raw`$S$ is the multiples of $4$ up to $8{,}020$, and $T$ the multiples of $6$ up to $12{,}030$. A common element is a multiple of $\operatorname{lcm}(4,6)=12$ that is at most $8{,}020$: there are $\lfloor 8{,}020/12\rfloor=668$, (D).`
     },
     "p-aime01": {
       kind: "practice", slug: "2001-aime-ii-2",
@@ -387,8 +387,8 @@ Trying the three-set formula first would stall: it needs the three pairwise inte
       title: "Four sets, counted by contributions",
       solution: String.raw`Everyone owns candy hearts, so a resident owns $1$, $2$, $3$ or $4$ things; let $E_k$ be the number owning exactly $k$. Then $E_1+E_2+E_3+E_4=900$, with $E_2=437$ and $E_3=234$, so $E_1=229-E_4$.
 
-Count the things owned in two ways. By item, there are $195+367+562+900=2024$. By resident, each owner of $k$ things contributes $k$:
-$$\begin{aligned}&E_1+2E_2+3E_3+4E_4\\&\qquad=(229-E_4)+874+702+4E_4\\&\qquad=1805+3E_4.\end{aligned}$$
+Count the things owned in two ways. By item, there are $195+367+562+900=2{,}024$. By resident, each owner of $k$ things contributes $k$:
+$$\begin{aligned}&E_1+2E_2+3E_3+4E_4\\&\qquad=(229-E_4)+874+702+4E_4\\&\qquad=1{,}805+3E_4.\end{aligned}$$
 So $3E_4=219$ and $E_4=73$.
 
 No intersection of the four sets was needed, only the total number of times residents were counted, which is the first equation of Section C2.2.2 with four sets.`
@@ -478,9 +478,9 @@ So $m+n=471$, (D).`
     },
     "c-floor": {
       kind: "checkpoint",
-      q: String.raw`How many of the integers $1,2,\dots,1000$ are divisible by both $7$ and $11$?`,
+      q: String.raw`How many of the integers $1,2,\dots,1{,}000$ are divisible by both $7$ and $11$?`,
       answer: "12",
-      solution: String.raw`Divisible by both means divisible by $\operatorname{lcm}(7,11)=77$, and $\lfloor1{,}000/77\rfloor=12$ (since $77\cdot12=924$ and $77\cdot13=1001$).`
+      solution: String.raw`Divisible by both means divisible by $\operatorname{lcm}(7,11)=77$, and $\lfloor1{,}000/77\rfloor=12$ (since $77\cdot12=924$ and $77\cdot13=1{,}001$).`
     },
     "ex-hmmt98": {
       kind: "example", slug: "1998-hmmt-february-advanced-topics-5",
@@ -515,7 +515,7 @@ Of these, $1$ is the number $1$, and $168-3=165$ are primes other than $2,3,5$. 
     },
     "p-sqcube": {
       kind: "practice",
-      problem: String.raw`How many of the integers $1,2,\dots,1000$ are neither perfect squares nor perfect cubes?`,
+      problem: String.raw`How many of the integers $1,2,\dots,1{,}000$ are neither perfect squares nor perfect cubes?`,
       answer: "962",
       solution: String.raw`There are $31$ squares ($31^2=961$, $32^2=1{,}024$) and $10$ cubes. A number that is both a square and a cube is a sixth power: $1$, $64$, $729$, so $3$ of them. The answer is $1{,}000-31-10+3=962$.`
     },
@@ -564,9 +564,9 @@ So we count the $a<500$ coprime to $1000$. The map $a\mapsto1000-a$ pairs the co
     },
     "p-phi1001": {
       kind: "practice",
-      problem: String.raw`How many of the integers $1,2,\dots,1001$ have no common factor greater than $1$ with $1001$?`,
+      problem: String.raw`How many of the integers $1,2,\dots,1{,}001$ have no common factor greater than $1$ with $1{,}001$?`,
       answer: "720",
-      solution: String.raw`$1001=7\cdot11\cdot13$, so the count is $\varphi(1001)=6\cdot10\cdot12=720$.`
+      solution: String.raw`$1{,}001=7\cdot11\cdot13$, so the count is $\varphi(1{,}001)=6\cdot10\cdot12=720$.`
     },
     "p-bmt19": {
       kind: "practice", slug: "2019-bmt-discrete-math-8",
@@ -667,7 +667,7 @@ Count $j$ pairwise disjoint neighboring pairs on the circle of $8$ seats by whet
       kind: "practice",
       problem: String.raw`How many of the integers $1,2,\dots,2026$ are divisible by none of $2$, $3$ and $5$?`,
       answer: "540",
-      solution: String.raw`The single counts are $1013$, $675$, $405$; the pairs (multiples of $6$, $10$, $15$) $337$, $202$, $135$; the triple (multiples of $30$) $67$. So $2026-2093+674-67=540$. As a check by blocks: $2026=67\cdot30+16$, the $67$ full blocks hold $8$ each, and $1,\dots,16$ holds $1,7,11,13$: $536+4=540$.`
+      solution: String.raw`The single counts are $1{,}013$, $675$, $405$; the pairs (multiples of $6$, $10$, $15$) $337$, $202$, $135$; the triple (multiples of $30$) $67$. So $2026-2{,}093+674-67=540$. As a check by blocks: $2026=67\cdot30+16$, the $67$ full blocks hold $8$ each, and $1,\dots,16$ holds $1,7,11,13$: $536+4=540$.`
     },
     "rp-bonf": {
       kind: "practice", proof: true,

@@ -445,7 +445,7 @@ The answer is $\sqrt{x^2+y^2+z^2}$: the square of the slanted face's area is the
       title: "A volume of zero",
       solution: String.raw`Take $(2,5,4)$ as the base vertex. The other three vertices give the edge vectors $\mathbf u=(3,3,6)$, $\mathbf v=(8,5,13)$ and $\mathbf w=(2,40,42)$. Then
 $$\begin{aligned}\mathbf v\times\mathbf w&=(5\cdot42-13\cdot40,\;13\cdot2-8\cdot42,\\&\qquad8\cdot40-5\cdot2)\\&=(-310,-310,310),\end{aligned}$$
-and $\mathbf u\cdot(\mathbf v\times\mathbf w)=-930-930+1860=0$. The volume is $0$: the four points lie in one plane, and the "tetrahedron" is flat.
+and $\mathbf u\cdot(\mathbf v\times\mathbf w)=-930-930+1{,}860=0$. The volume is $0$: the four points lie in one plane, and the "tetrahedron" is flat.
 
 The answer is not a trick of the formula; it is the coplanarity test at work. A quick check confirms it: $(-310,-310,310)$ is a multiple of $(1,1,-1)$, and the four points all satisfy $x+y-z=3$. A problem that asks for a volume and gives integer coordinates may be testing exactly this degenerate case, so compute before assuming a solid exists.`
     },

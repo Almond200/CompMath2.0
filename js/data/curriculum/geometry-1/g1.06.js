@@ -1111,7 +1111,7 @@ The sides are in the ratio $3:4:5$, so the triangle has a right angle and $K=\fr
       solution: String.raw`The sides are $\frac{2K}{210}$, $\frac{2K}{195}$ and $\frac{2K}{182}$. All three altitudes divide $2{,}730$: it is $210\cdot13$, $195\cdot14$ and $182\cdot15$. So the sides are $13k$, $14k$ and $15k$.
 
 Heron's formula gives $K=\sqrt{21\cdot8\cdot7\cdot6}\,k^2=84k^2$. The altitude to the side $13k$ gives $2K=13k\cdot210=2{,}730k$. So $168k^2=2{,}730k$, and $k=16.25$. Then
-$$K=\tfrac12\cdot2{,}730\cdot16.25=22181.25,$$
+$$K=\tfrac12\cdot2{,}730\cdot16.25=22{,}181.25,$$
 choice (E).`
     },
     "r-bmt": {

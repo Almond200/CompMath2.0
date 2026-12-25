@@ -668,7 +668,7 @@ The third gives $6e=2k+o$, and with the first, $e=\frac5{11}k$ and $o=\frac8{11}
 | $a=1$ | $\frac13$ | $\frac19$ | $\frac1{27}$ | $\frac1{81}$ |
 | $a=2$ | $\frac19$ | $\frac5{27}$ | $\frac19$ | $\frac{13}{243}$ |
 | $a=3$ | $\frac1{27}$ | $\frac19$ | $\frac{11}{81}$ | $\frac{73}{729}$ |
-| $a=4$ | $\frac1{81}$ | $\frac{13}{243}$ | $\frac{73}{729}$ | $\frac{245}{2187}$ |
+| $a=4$ | $\frac1{81}$ | $\frac{13}{243}$ | $\frac{73}{729}$ | $\frac{245}{2{,}187}$ |
 
 So the probability is $\frac{245}{3^7}$, with $245$ not divisible by $3$, and $m+n=252$.`
     },
@@ -895,7 +895,7 @@ and $m+n=137$.`
     "r-pumac15": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-3",
       answer: "651222", prompt: "Enter the expected number.",
-      solution: String.raw`Use one indicator for each pair of positions $(i,j)$ with $i-j>155$. The number of such pairs is $\sum_{d=156}^{2014}(2015-d)=\frac{1859\cdot1860}2=1{,}728{,}870$. For each, $(a_i,a_j)$ is equally likely to be any of the $2015\cdot2014$ ordered pairs of distinct values, and $\frac{1748\cdot1749}2=1{,}528{,}626$ of these have $a_i-a_j>266$. By {{ref:thm-ind}},
+      solution: String.raw`Use one indicator for each pair of positions $(i,j)$ with $i-j>155$. The number of such pairs is $\sum_{d=156}^{2014}(2015-d)=\frac{1{,}859\cdot1{,}860}2=1{,}728{,}870$. For each, $(a_i,a_j)$ is equally likely to be any of the $2015\cdot2014$ ordered pairs of distinct values, and $\frac{1{,}748\cdot1{,}749}2=1{,}528{,}626$ of these have $a_i-a_j>266$. By {{ref:thm-ind}},
 $$E=\frac{1{,}728{,}870\cdot1{,}528{,}626}{2015\cdot2014}=651{,}222.$$`
     },
     "r-hmmt08": {

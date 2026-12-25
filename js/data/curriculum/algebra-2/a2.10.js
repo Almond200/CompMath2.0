@@ -356,7 +356,7 @@ Chapter C2.5 sets up recurrences from counting problems. Chapter A2.11 turns to 
       kind: "example", slug: "2016-lehigh-math-contest-15",
       title: "Adding the differences",
       solution: String.raw`The differences are $a_{k+1}-a_k=4k-1$. By {{ref:thm-telescope}},
-$$\begin{aligned}a_{1000}&=5+\sum_{k=1}^{999}(4k-1)\\&=5+4\cdot\frac{999\cdot1000}2-999\\&=5+1{,}998{,}000-999=1{,}997{,}006.\end{aligned}$$
+$$\begin{aligned}a_{1000}&=5+\sum_{k=1}^{999}(4k-1)\\&=5+4\cdot\frac{999\cdot1{,}000}2-999\\&=5+1{,}998{,}000-999=1{,}997{,}006.\end{aligned}$$
 
 __Check with a small case.__ The formula $a_n=5+\sum_{k=1}^{n-1}(4k-1)=2n^2-3n+6$ gives $a_1=5$, $a_2=8$, $a_3=15$, and the rule gives $5+3=8$ and $8+7=15$.`
     },
@@ -539,7 +539,7 @@ __Look at the differences.__ With $d_n=a_n-a_{n-1}$, the rule $6a_n-6a_{n-1}=5a_
 $$d_n-20=-19\left(\tfrac56\right)^{n-2}.$$
 __Add them up.__
 $$\begin{aligned}a_{2011}&=a_1+\sum_{n=2}^{2011}d_n\\&=20\cdot2010-19\cdot\frac{1-\left(\frac56\right)^{2010}}{1-\frac56}\\&=40{,}086+114\left(\tfrac56\right)^{2010}.\end{aligned}$$
-Since $\left(\frac56\right)^4=\frac{625}{1296}<\frac12$, the last term is less than $114\cdot2^{-502}$, far below $\frac12$. The nearest integer is $40{,}086$.`
+Since $\left(\frac56\right)^4=\frac{625}{1{,}296}<\frac12$, the last term is less than $114\cdot2^{-502}$, far below $\frac12$. The nearest integer is $40{,}086$.`
     },
     "ex-hmmt07": {
       kind: "example", slug: "2007-hmmt-february-algebra-7",

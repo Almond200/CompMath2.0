@@ -464,7 +464,7 @@ So (D) is the largest.`
       solution: String.raw`__The conditions.__ $x-40>0$ and $60-x>0$, so $40<x<60$.
 
 __One logarithm, then the arguments.__ For such $x$ the inequality is $\log_{10}\big((x-40)(60-x)\big)<2=\log_{10}100$, and the base exceeds $1$, so
-$$\begin{aligned}&(x-40)(60-x)<100\\\iff{}&x^2-100x+2500>0\\\iff{}&(x-50)^2>0.\end{aligned}$$
+$$\begin{aligned}&(x-40)(60-x)<100\\\iff{}&x^2-100x+2{,}500>0\\\iff{}&(x-50)^2>0.\end{aligned}$$
 That holds for every $x\ne50$.
 
 __Intersect.__ The solutions are $40<x<60$ with $x\ne50$; the integers are $41,\dots,59$ without $50$, which is $18$: choice (B).
@@ -607,7 +607,7 @@ __Is the approximation safe?__ The given value is correct to five decimals, so $
 - $f(n)=2$ for $5\le n\le16$ ($12$ values);
 - $f(n)=3$ for $17\le n\le2013$ ($1997$ values).
 
-The sum is $0+2+24+5991=6017$.`
+The sum is $0+2+24+5{,}991=6{,}017$.`
     },
     "r-amc22": {
       kind: "practice", slug: "2022-amc-12b-16",
@@ -667,7 +667,7 @@ Taking $n=2$ and $n=3$ gives $\log_23>\log_34$ and $\log_34>\log_45$.`
       answer: "441", prompt: "Enter the number of divisors.",
       solution: String.raw`Both sides are positive for $x>0$. Taking $\log_{2026}$ and writing $t=\log_{2026}x$, the left side gives $\frac1{20}t^2$, so
 $$t^2-20t-20\log_{2026}26=0.$$
-The constant term is negative, so there are two real roots, of opposite signs, and each gives one positive $x$. Their sum is $20$, so $P=2026^{t_1+t_2}=2026^{20}$. Since $2026=2\cdot1013$ and $1013$ is prime (no prime up to $31$ divides it, and $37^2>1013$), $P=2^{20}\cdot1013^{20}$ has $21\cdot21=441$ divisors.`
+The constant term is negative, so there are two real roots, of opposite signs, and each gives one positive $x$. Their sum is $20$, so $P=2026^{t_1+t_2}=2026^{20}$. Since $2026=2\cdot1{,}013$ and $1{,}013$ is prime (no prime up to $31$ divides it, and $37^2>1{,}013$), $P=2^{20}\cdot1{,}013^{20}$ has $21\cdot21=441$ divisors.`
     },
     "ch-arml13": {
       kind: "practice", slug: "2013-arml-individual-5",
@@ -703,8 +703,8 @@ __Making it an integer.__ This is an integer exactly when $m^7n^6$ is the eighth
       kind: "practice", slug: "2007-aime-i-7",
       hints: [String.raw`For which $k$ is $\lceil t\rceil-\lfloor t\rfloor$ equal to $0$, where $t=\log_{\sqrt2}k$?`],
       answer: "477", prompt: "Enter the remainder.",
-      solution: String.raw`For any real $t$, $\lceil t\rceil-\lfloor t\rfloor$ is $0$ when $t$ is an integer and $1$ otherwise. Here $t=\log_{\sqrt2}k=2\log_2k$, which is an integer $m$ exactly when $k=2^{m/2}$. For odd $m$, $2^{m/2}=2^{(m-1)/2}\sqrt2$ is irrational, so the integers $k$ with integer $t$ are exactly the powers of $2$: $1,2,4,\dots,512$, whose sum is $1023$. So
-$$N=\sum_{k=1}^{1000}k-1023=500{,}500-1023=499{,}477,$$
+      solution: String.raw`For any real $t$, $\lceil t\rceil-\lfloor t\rfloor$ is $0$ when $t$ is an integer and $1$ otherwise. Here $t=\log_{\sqrt2}k=2\log_2k$, which is an integer $m$ exactly when $k=2^{m/2}$. For odd $m$, $2^{m/2}=2^{(m-1)/2}\sqrt2$ is irrational, so the integers $k$ with integer $t$ are exactly the powers of $2$: $1,2,4,\dots,512$, whose sum is $1{,}023$. So
+$$N=\sum_{k=1}^{1000}k-1{,}023=500{,}500-1{,}023=499{,}477,$$
 and the remainder is $477$.`
     },
     "ch-amc09": {

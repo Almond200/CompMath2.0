@@ -580,7 +580,7 @@ Take $360=2^3\cdot3^2\cdot5$ and $84=2^2\cdot3\cdot7$. Which is the greatest num
     "ex-11a": {
       kind: "example", slug: "2011-amc-8-24",
       title: "One of them must be 2",
-      solution: String.raw`The sum $10001$ is odd. So one of the primes is even and one is odd. The only even prime is $2$, so the other number is $9{,}999$. But $9{,}999=9\cdot1{,}111$ is not prime. There is no way at all, choice (A).
+      solution: String.raw`The sum $10{,}001$ is odd. So one of the primes is even and one is odd. The only even prime is $2$, so the other number is $9{,}999$. But $9{,}999=9\cdot1{,}111$ is not prime. There is no way at all, choice (A).
 
 We had to check one number and not five thousand.`
     },
@@ -1013,7 +1013,7 @@ There are $8$ triples, choice (B).`
     },
     "d-17f": {
       kind: "practice", slug: "2017-fermat-contest-20", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The exponent $n$ divides $25$ and $40$. With $n>1$ it must be $5$, because the divisors of $25$ are $1,5,25$ and $25\nmid40$. So $m=2^5\cdot3^8=32\cdot6561=209{,}952$, and $m+n=209{,}957$, choice (C).`
+      solution: String.raw`The exponent $n$ divides $25$ and $40$. With $n>1$ it must be $5$, because the divisors of $25$ are $1,5,25$ and $25\nmid40$. So $m=2^5\cdot3^8=32\cdot6{,}561=209{,}952$, and $m+n=209{,}957$, choice (C).`
     },
     "d-18c": {
       kind: "practice", slug: "2018-columbus-state-tournament-14", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1172,7 +1172,7 @@ If $7\nmid b$, then $7\mid a$. For $a=7$ the factors $2^5\cdot3^2$ come from $b^
       hints: [String.raw`What does the first equation become after dividing by $p$?`],
       solution: String.raw`Divide the first equation by $p$: $2qr+50q=7qr+55r$, so $5qr=50q-55r$ and $qr+11r=10q$. The right side is $10q$, so $q\mid11r$. The primes $q$ and $r$ are different, so $q=11$. Then $22r=110$ and $r=5$.
 
-Now use the last expression: $2\cdot55p+550p=660p$ and $8\cdot55p+12\cdot55=440p+660$. So $220p=660$ and $p=3$. The value is $A=660\cdot3=1980$. Check the middle one: $7\cdot3\cdot11\cdot5+55\cdot3\cdot5=1155+825=1980$.`
+Now use the last expression: $2\cdot55p+550p=660p$ and $8\cdot55p+12\cdot55=440p+660$. So $220p=660$ and $p=3$. The value is $A=660\cdot3=1{,}980$. Check the middle one: $7\cdot3\cdot11\cdot5+55\cdot3\cdot5=1{,}155+825=1{,}980$.`
     },
     "f-69a": {
       kind: "practice", slug: "1969-ahsme-23", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1290,7 +1290,7 @@ We are told that there are at most two prime factors. So these two are the prime
       q: String.raw`A student wants to know if $2^{15}-1$ is prime. Which argument is correct?`,
       choices: [String.raw`It is odd and does not end in $5$, so it is prime.`, String.raw`It is prime, because $2^3-1=7$ and $2^5-1=31$ are prime.`, String.raw`It is composite, because $2^{15}-1=(2^3)^5-1$ is divisible by $7$.`, String.raw`It is composite, because $15$ is odd.`],
       answer: "C",
-      solution: String.raw`By the {{ref:thm-anbn}} with $a=2^3=8$ and $b=1$ the number $7$ divides $8^5-1$. Indeed $32767=7\cdot4681$. A few prime examples do not prove anything about the next one. And $2^7-1=127$ is prime, although $7$ is odd.`
+      solution: String.raw`By the {{ref:thm-anbn}} with $a=2^3=8$ and $b=1$ the number $7$ divides $8^5-1$. Indeed $32{,}767=7\cdot4{,}681$. A few prime examples do not prove anything about the next one. And $2^7-1=127$ is prime, although $7$ is odd.`
     },
     "k-19c": {
       kind: "practice", slug: "2019-columbus-state-tournament-5", answer: "D", prompt: "Enter the letter of your choice.",
@@ -1330,7 +1330,7 @@ We are told that there are at most two prime factors. So these two are the prime
     },
     "k-22b": {
       kind: "practice", slug: "2022-amc-10b-6", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$121=11\cdot11$, $11211=111\cdot101$, $1112111=1{,}111\cdot1{,}001$. In general let there be $k$ ones on each side of the $2$. Take a number of $k+1$ ones, shift it by $k$ places and add the two copies. They overlap in one place, and there we get the $2$. So the term is $11\dots1\cdot10\dots01$, a product of two numbers greater than $1$. Every term is composite, choice (A).`
+      solution: String.raw`$121=11\cdot11$, $11{,}211=111\cdot101$, $1{,}112{,}111=1{,}111\cdot1{,}001$. In general let there be $k$ ones on each side of the $2$. Take a number of $k+1$ ones, shift it by $k$ places and add the two copies. They overlap in one place, and there we get the $2$. So the term is $11\dots1\cdot10\dots01$, a product of two numbers greater than $1$. Every term is composite, choice (A).`
     },
     "k-12h": {
       kind: "practice", slug: "2012-hmmt-november-general-1", answer: "28", prompt: "Enter a number.",
@@ -1470,7 +1470,7 @@ So $m^2=5184=2^6\cdot3^4$ and $m=72$. The primes are $71$ and $73$. The next pri
     },
     "r-14b": {
       kind: "practice", slug: "2014-amc-10b-12", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The largest divisors belong to the smallest ones: the divisor $d$ has the partner $\frac nd$. The number is $2014\cdot10^6$. The digit sum is $7$, so $3$ does not divide it, and then $6$ does not, either. Also $7$ does not, because $2014=2\cdot19\cdot53$. So the smallest divisors are $1,2,4,5,8$, and the fifth-largest one is $\frac{2014000000}8=251750000$, choice (C).`
+      solution: String.raw`The largest divisors belong to the smallest ones: the divisor $d$ has the partner $\frac nd$. The number is $2{,}014\cdot10^6$. The digit sum is $7$, so $3$ does not divide it, and then $6$ does not, either. Also $7$ does not, because $2{,}014=2\cdot19\cdot53$. So the smallest divisors are $1,2,4,5,8$, and the fifth-largest one is $\frac{2{,}014{,}000{,}000}8=251{,}750{,}000$, choice (C).`
     },
     "r-06l": {
       kind: "practice", slug: "2006-lehigh-math-contest-9", answer: "159", prompt: "Enter a number.",
@@ -1535,7 +1535,7 @@ A denominator $1\cdot2\cdots j$ has only factors that $1925\cdot12^j$ contains: 
       hints: [String.raw`How can you write both sums with $c$ alone?`],
       solution: String.raw`The numbers are $c-2,\dots,c+2$. So $b+c+d=3c$ is a square and $a+b+c+d+e=5c$ is a cube.
 
-Let $c=3^x5^y\cdots$. For the prime $3$: $x+1$ is even and $3\mid x$, so $x\ge3$. For the prime $5$: $y$ is even and $3\mid y+1$, so $y\ge2$. Other primes are not needed. So $c=27\cdot25=675$. Check: $3c=2025=45^2$ and $5c=3375=15^3$.`
+Let $c=3^x5^y\cdots$. For the prime $3$: $x+1$ is even and $3\mid x$, so $x\ge3$. For the prime $5$: $y$ is even and $3\mid y+1$, so $y\ge2$. Other primes are not needed. So $c=27\cdot25=675$. Check: $3c=2{,}025=45^2$ and $5c=3{,}375=15^3$.`
     },
     "ch-16h": {
       kind: "practice", slug: "2016-hmmt-february-algebra-2", answer: "1,2,4", prompt: "Enter all values, separated by commas.",

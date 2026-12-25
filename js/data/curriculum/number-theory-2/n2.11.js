@@ -465,11 +465,11 @@ The answer is $10+361=371$.`
     "ex-pumac08": {
       kind: "example", slug: "2008-pumac-division-a-number-theory-6",
       title: "Positive or nonnegative",
-      solution: String.raw`__Shift to nonnegative.__ With $x=x'+1$, $y=y'+1$, $z=z'+1$, the question is which $n-6027$ are $2008x'+2009y'+2010z'$ with nonnegative $x',y',z'$.
+      solution: String.raw`__Shift to nonnegative.__ With $x=x'+1$, $y=y'+1$, $z=z'+1$, the question is which $n-6{,}027$ are $2008x'+2009y'+2010z'$ with nonnegative $x',y',z'$.
 
-__The nonnegative problem.__ Let $s=x'+y'+z'$. Then $2008x'+2009y'+2010z'=2008s+(y'+2z')$, and for fixed $s$ the quantity $y'+2z'$ takes every value from $0$ to $2s$. So the representable numbers are the union of the intervals $[2008s,2010s]$. Consecutive intervals leave a gap when $2010s+1<2008(s+1)$, that is, $s\le1003$. The last gap is between $2010\cdot1003=2{,}016{,}030$ and $2008\cdot1004=2{,}016{,}032$; from $s=1004$ on, each interval reaches the start of the next. So the largest number that is not representable is $2{,}016{,}031$.
+__The nonnegative problem.__ Let $s=x'+y'+z'$. Then $2008x'+2009y'+2010z'=2008s+(y'+2z')$, and for fixed $s$ the quantity $y'+2z'$ takes every value from $0$ to $2s$. So the representable numbers are the union of the intervals $[2008s,2010s]$. Consecutive intervals leave a gap when $2010s+1<2008(s+1)$, that is, $s\le1{,}003$. The last gap is between $2010\cdot1{,}003=2{,}016{,}030$ and $2008\cdot1{,}004=2{,}016{,}032$; from $s=1{,}004$ on, each interval reaches the start of the next. So the largest number that is not representable is $2{,}016{,}031$.
 
-__Back to positive.__ The answer is $2{,}016{,}031+6027=2{,}022{,}058$. The answer $2{,}016{,}031$ is what a solution gets if it forgets that $x,y,z$ must be positive.`
+__Back to positive.__ The answer is $2{,}016{,}031+6{,}027=2{,}022{,}058$. The answer $2{,}016{,}031$ is what a solution gets if it forgets that $x,y,z$ must be positive.`
     },
     "p-odd": {
       kind: "practice",
@@ -628,13 +628,13 @@ So the answer is $\min(1009,1010)=1009$. Here the $2$s, not the $3$s, run out fi
       answer: "118", prompt: "Enter the number.",
       hints: [String.raw`How many steps from label $1$ is label $k$? When do two labels land on the same point, and what does the difference of their positions factor into?`],
       solution: String.raw`Label $k$ is at position $\frac{k(k+1)}2-1$ modulo $2000$. Labels $k$ and $1993$ coincide when $2000\mid\frac{1993\cdot1994-k(k+1)}2$, that is,
-$$4000=2^5\cdot5^3\mid(1993-k)(1994+k).$$
-The two factors add up to $3987$, which is odd and not a multiple of $5$, so one factor is odd and $5$ divides at most one of them. So $2^5$ divides one factor and $5^3$ one factor. For $1\le k\le1992$ neither factor is $0$ or $4000$, so they are split:
+$$4{,}000=2^5\cdot5^3\mid(1993-k)(1994+k).$$
+The two factors add up to $3{,}987$, which is odd and not a multiple of $5$, so one factor is odd and $5$ divides at most one of them. So $2^5$ divides one factor and $5^3$ one factor. For $1\le k\le1992$ neither factor is $0$ or $4{,}000$, so they are split:
 
 - $125\mid1993-k$ and $32\mid1994+k$: $k\equiv118\pmod{125}$ and $k\equiv22\pmod{32}$, solved by $k=118$;
-- $32\mid1993-k$ and $125\mid1994+k$: $k\equiv9\pmod{32}$ and $k\equiv6\pmod{125}$, whose least solution is $3881$.
+- $32\mid1993-k$ and $125\mid1994+k$: $k\equiv9\pmod{32}$ and $k\equiv6\pmod{125}$, whose least solution is $3{,}881$.
 
-So the answer is $118$. Check: $\frac{1993\cdot1994}2-\frac{118\cdot119}2=1{,}987{,}021-7021=1{,}980{,}000$.`
+So the answer is $118$. Check: $\frac{1993\cdot1994}2-\frac{118\cdot119}2=1{,}987{,}021-7{,}021=1{,}980{,}000$.`
     },
     "ch-aime26": {
       kind: "practice", slug: "2026-aime-i-8",
@@ -675,7 +675,7 @@ So the pairs are $(2,3)$ and $(2,17)$, and the sum is $5+19=24$.`
       hints: [String.raw`Which odd $M$ have $\varphi(M)$ a power of $2$? What do products of such primes look like in binary?`],
       solution: String.raw`$M=\sigma(2^k)=2^{k+1}-1$ is odd. If $\varphi(M)$ is a power of $2$, every prime of $M$ appears once and is $1$ more than a power of $2$, so it is a Fermat prime $F_i=2^{2^i}+1$ (N2.4). So $M=\prod_{i\in I}F_i$ and $k=\sum_{i\in I}2^i$.
 
-Multiplying out, $\prod_{i\in I}\left(2^{2^i}+1\right)$ is a sum of distinct powers of $2$, one for each subset of $I$, so in binary it has $2^{|I|}$ ones, at the subset sums of $\{2^i\}$. For this to be $2^{k+1}-1$, all ones from place $0$ to $k$, the subset sums must fill $0,1,\dots,k$, which forces $I=\{0,1,\dots,r\}$ and $k=2^{r+1}-1$. Since $641\mid F_5$, $F_5$ is not prime, so $r\le4$ and $k\le31$. And $k=31$ works: $2^{32}-1=3\cdot5\cdot17\cdot257\cdot65537$, with $\varphi=2^{1+2+4+8+16}=2^{31}$.`
+Multiplying out, $\prod_{i\in I}\left(2^{2^i}+1\right)$ is a sum of distinct powers of $2$, one for each subset of $I$, so in binary it has $2^{|I|}$ ones, at the subset sums of $\{2^i\}$. For this to be $2^{k+1}-1$, all ones from place $0$ to $k$, the subset sums must fill $0,1,\dots,k$, which forces $I=\{0,1,\dots,r\}$ and $k=2^{r+1}-1$. Since $641\mid F_5$, $F_5$ is not prime, so $r\le4$ and $k\le31$. And $k=31$ works: $2^{32}-1=3\cdot5\cdot17\cdot257\cdot65{,}537$, with $\varphi=2^{1+2+4+8+16}=2^{31}$.`
     },
     "ch-aime02": {
       kind: "practice", slug: "2002-aime-i-14",

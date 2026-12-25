@@ -520,7 +520,7 @@ The law of cosines in triangle $MPN$ gives the same value, $\frac{5+5-2}{2\cdot5
       kind: "example", slug: "2006-amc-10b-20",
       title: "A right angle with an unknown coordinate",
       solution: String.raw`The only unknown is $y$, and the only condition that can fix it is the right angle at $A$: $\overrightarrow{AB}\perp\overrightarrow{AD}$ ({{ref:fig:amc06}}). With $\overrightarrow{AB}=(2000,200)$ and $\overrightarrow{AD}=(2,\,y+22)$,
-$$\overrightarrow{AB}\cdot\overrightarrow{AD}=4000+200(y+22)=0,$$
+$$\overrightarrow{AB}\cdot\overrightarrow{AD}=4{,}000+200(y+22)=0,$$
 so $y+22=-20$ and $\overrightarrow{AD}=(2,-20)$. The area is
 $$|\overrightarrow{AB}|\cdot|\overrightarrow{AD}|=200\sqrt{101}\cdot2\sqrt{101}=40{,}400,$$
 choice (E).
@@ -990,9 +990,9 @@ so $x^2=507$. The answer has a reason: the rotation about $B$ through $60^\circ$
 
 __The right angle at $C$:__ $(A-C)\cdot(B-C)=(2A+B)\cdot(A+2B)=2|A|^2+5A\cdot B+2|B|^2=4a^2+15ab+10b^2=0$.
 
-__The hypotenuse:__ $|A-B|^2=2a^2-6ab+5b^2=3600$, so $4a^2+10b^2=7200+12ab$.
+__The hypotenuse:__ $|A-B|^2=2a^2-6ab+5b^2=3{,}600$, so $4a^2+10b^2=7{,}200+12ab$.
 
-Substituting into the first equation, $7200+27ab=0$, so $ab=-\frac{800}3$. The triangle $ABG$ is a third of $ABC$, so $[ABC]=3\cdot\frac12|\det(A,B)|=\frac32|ab|\cdot|\det((1,1),(1,2))|=\frac32\cdot\frac{800}3=400$. (Real $a$, $b$ exist: $2a^2+5b^2=2000$ with $ab=-\frac{800}3$ is possible because $2a^2+5b^2\ge2\sqrt{10}\,|ab|\approx1687$.)
+Substituting into the first equation, $7{,}200+27ab=0$, so $ab=-\frac{800}3$. The triangle $ABG$ is a third of $ABC$, so $[ABC]=3\cdot\frac12|\det(A,B)|=\frac32|ab|\cdot|\det((1,1),(1,2))|=\frac32\cdot\frac{800}3=400$. (Real $a$, $b$ exist: $2a^2+5b^2=2{,}000$ with $ab=-\frac{800}3$ is possible because $2a^2+5b^2\ge2\sqrt{10}\,|ab|\approx1{,}687$.)
 
 {{fig:ch-aime86}}`
     },

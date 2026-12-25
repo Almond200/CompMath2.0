@@ -285,7 +285,7 @@ Chapter N2.5 follows single prime exponents, $v_p$, through factorials and expre
     "ex-sigmaodd": {
       kind: "example", 
       title: "Counting odd divisor sums",
-      problem: String.raw`For how many of the integers $n=1,2,\dots,1000$ is $\sigma(n)$ odd?`,
+      problem: String.raw`For how many of the integers $n=1,2,\dots,1{,}000$ is $\sigma(n)$ odd?`,
       solution: String.raw`By {{ref:thm-sigmaodd}} count the squares and the doubled squares up to $1{,}000$. There are $31$ squares, since $31^2=961$ and $32^2=1{,}024$. A doubled square $2k^2\le1{,}000$ needs $k^2\le500$, so $k\le22$.
 
 No number is of both kinds, since the exponent of $2$ is even in a square and odd in a doubled square. The count is $31+22=53$.`
@@ -293,7 +293,7 @@ No number is of both kinds, since the exponent of $2$ is even in a square and od
     "p-proper": {
       kind: "practice", answer: "521", prompt: "Enter a number.",
       title: "Proper divisors",
-      problem: String.raw`The proper divisors of $n$ are its positive divisors other than $n$ itself. For how many of the integers $n=1,2,\dots,1000$ is the sum of the proper divisors odd? (For $n=1$ the sum is $0$.)`,
+      problem: String.raw`The proper divisors of $n$ are its positive divisors other than $n$ itself. For how many of the integers $n=1,2,\dots,1{,}000$ is the sum of the proper divisors odd? (For $n=1$ the sum is $0$.)`,
       solution: String.raw`The sum is $\sigma(n)-n$, which is odd exactly when $\sigma(n)$ and $n$ have different parity.
 
 - $n$ even and $\sigma(n)$ odd: $n$ is an even square or twice a square. There are $15$ even squares up to $1{,}000$ and $22$ doubled squares, together $37$.
@@ -365,7 +365,7 @@ The symmetry $k\leftrightarrow n-k$ will return in Section N2.4.4 as the sum of 
       kind: "practice",
       problem: String.raw`How many integers from $1$ to $1{,}000$ are coprime to $30$?`,
       answer: "266",
-      solution: String.raw`Each block of $30$ consecutive integers contains $\varphi(30)=8$. Now $1{,}000=33\cdot30+10$: the $33$ full blocks give $264$, and among $991,\dots,1000$ (the same residues as $1,\dots,10$) the coprime ones are $\equiv1,7$. Total $266$.`
+      solution: String.raw`Each block of $30$ consecutive integers contains $\varphi(30)=8$. Now $1{,}000=33\cdot30+10$: the $33$ full blocks give $264$, and among $991,\dots,1{,}000$ (the same residues as $1,\dots,10$) the coprime ones are $\equiv1,7$. Total $266$.`
     },
     "p-phipk": {
       kind: "practice",
@@ -468,7 +468,7 @@ The exponent $\varphi(2013)=1200$ would also work here, since $30^5$ is a multip
       kind: "practice",
       problem: String.raw`Find the remainder when $7^{2026}$ is divided by $72$.`,
       answer: "25",
-      solution: String.raw`By {{ref:thm-lcmexp}}, $7^{12}\equiv1\pmod{72}$, and here even $7^6\equiv1$: $7^2=49$, $7^4\equiv49^2=2401=33\cdot72+25$, and $7^6\equiv25\cdot49=1225=17\cdot72+1$. Since $2026=6\cdot337+4$, $7^{2026}\equiv7^4\equiv25$.`
+      solution: String.raw`By {{ref:thm-lcmexp}}, $7^{12}\equiv1\pmod{72}$, and here even $7^6\equiv1$: $7^2=49$, $7^4\equiv49^2=2{,}401=33\cdot72+25$, and $7^6\equiv25\cdot49=1{,}225=17\cdot72+1$. Since $2026=6\cdot337+4$, $7^{2026}\equiv7^4\equiv25$.`
     },
     "p-pr61": {
       kind: "practice",
@@ -663,7 +663,7 @@ For $n=1$, $n\varphi(n)=1$ is a square. So $n=1$ is the only, and largest, such 
 
 Count $p^e\le10^4$ with $e\ge2$ and $p\equiv3\pmod4$:
 - $p=3$: $3^2,\dots,3^8$, that is $7$;
-- $p=7$: $49,343,2401$; $p=11$: $121,1331$; $p=19$: $361,6859$; $p=23$: $529$; that is $8$;
+- $p=7$: $49,\ 343,\ 2{,}401$; $p=11$: $121,\ 1{,}331$; $p=19$: $361,\ 6{,}859$; $p=23$: $529$; that is $8$;
 - $p=31,43,47,59,67,71,79,83$: only $p^2$ (all below $10^4$, and $103^2>10^4$); that is $8$.
 
 The total is $7+8+8=23$.`
@@ -671,8 +671,8 @@ The total is $7+8+8=23$.`
     "ch-hmmt17": {
       kind: "practice", slug: "2017-hmmt-february-algebra-and-number-theory-5",
       answer: "49140", prompt: "Enter the sum.",
-      hints: [String.raw`How does the symmetry in $a$, $b$ and $c$ simplify the sum? Since $2310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
-      solution: String.raw`By symmetry among $a,b,c$, the sum is $3\sum_{abc=2310}a$. Now $2310=2\cdot3\cdot5\cdot7\cdot11$, and a triple is a choice, for each prime, of which of $a,b,c$ it goes into. The value of $a$ is the product of the primes sent to $a$. So
+      hints: [String.raw`How does the symmetry in $a$, $b$ and $c$ simplify the sum? Since $2{,}310$ is a product of distinct primes, what choices make up a triple $(a,b,c)$?`],
+      solution: String.raw`By symmetry among $a,b,c$, the sum is $3\sum_{abc=2310}a$. Now $2{,}310=2\cdot3\cdot5\cdot7\cdot11$, and a triple is a choice, for each prime, of which of $a,b,c$ it goes into. The value of $a$ is the product of the primes sent to $a$. So
 $$\sum a=\prod_{p}(p+1+1)=4\cdot5\cdot7\cdot9\cdot13=16{,}380,$$
 each factor being $p$ (sent to $a$) plus $1$ (sent to $b$) plus $1$ (sent to $c$). The answer is $3\cdot16{,}380=49{,}140$.`
     },

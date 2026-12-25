@@ -500,7 +500,7 @@ so $1+31u\equiv0\pmod3$ and $u\equiv2$. The solution is $x\equiv5+162=\boxed{167
 
 __Modulo $9$.__ $16$ is a unit modulo $9$, and $16\left(4x^2+x+4\right)=(8x+1)^2+63$. So the condition is $(8x+1)^2\equiv0\pmod9$, that is, $3\mid8x+1$, or $x\equiv1\pmod3$: $3$ residues modulo $9$. The discriminant $-63$ is divisible by $9$, so the root is double, and the free digit gives three solutions.
 
-__Modulo $8$.__ By {{ref:complete}}, $y=8x+1$ must satisfy $y^2\equiv-63\equiv65\pmod{128}$, with $y\equiv1\pmod8$ and $y$ read modulo $64$. Since $33^2=1089=8\cdot128+65$ and $33$ is a unit, the roots modulo $128$ are the $y=33z$ with $z^2\equiv1$, that is, $z\equiv\pm1$ or $\pm1+64$ (N2.6.2). Modulo $64$ they are $\pm33$. Only $33$ is $\equiv1\pmod8$: one solution, $x=4$.
+__Modulo $8$.__ By {{ref:complete}}, $y=8x+1$ must satisfy $y^2\equiv-63\equiv65\pmod{128}$, with $y\equiv1\pmod8$ and $y$ read modulo $64$. Since $33^2=1{,}089=8\cdot128+65$ and $33$ is a unit, the roots modulo $128$ are the $y=33z$ with $z^2\equiv1$, that is, $z\equiv\pm1$ or $\pm1+64$ (N2.6.2). Modulo $64$ they are $\pm33$. Only $33$ is $\equiv1\pmod8$: one solution, $x=4$.
 
 That makes $1\cdot3=\boxed{3}$: $x\equiv4,28,52$.`
     },
@@ -515,7 +515,7 @@ __Solve.__ With $A=(5,5)$, $B=(2,6)$, $C=(7,11)$ the two conditions are $-6x+2y\
 
 __The common value.__
 $$d(O,A)\equiv\left(\tfrac92-5\right)^2+\left(\tfrac{17}2-5\right)^2=\tfrac14+\tfrac{49}4=\tfrac{25}2.$$
-Since $2\cdot1009=2018\equiv1$, $\frac{25}2\equiv25\cdot1009=25{,}225=12\cdot2017+1021$. The answer is $\boxed{1021}$.`
+Since $2\cdot1{,}009=2018\equiv1$, $\frac{25}2\equiv25\cdot1{,}009=25{,}225=12\cdot2017+1{,}021$. The answer is $\boxed{1{,}021}$.`
     },
     "e-729": {
       kind: "example",
@@ -713,7 +713,7 @@ __Modulo $125$.__ $2^2\equiv-1\pmod5$. Lift: $7^2=49\equiv-1\pmod{25}$; then $x=
 
 __Modulo $13$.__ $5^2=25\equiv-1$: the roots are $\pm5$.
 
-__Match the classes to integers.__ The least positive integers in the classes $\pm57\pmod{125}$ are $57$ and $68$. Now $57=4\cdot13+5\equiv5\pmod{13}$, a root, while $68\equiv3$ is not. So $\boxed{57}$ is the least: $57^2+1=3{,}250=2\cdot1{,}625$. (The four residues modulo $1{,}625$ are $57,307,1318,1568$.)`
+__Match the classes to integers.__ The least positive integers in the classes $\pm57\pmod{125}$ are $57$ and $68$. Now $57=4\cdot13+5\equiv5\pmod{13}$, a root, while $68\equiv3$ is not. So $\boxed{57}$ is the least: $57^2+1=3{,}250=2\cdot1{,}625$. (The four residues modulo $1{,}625$ are $57,\ 307,\ 1{,}318,\ 1{,}568$.)`
     },
     "c-650": {
       kind: "checkpoint",
@@ -785,7 +785,7 @@ __The prime $5$.__ $n\pm30\equiv n\pmod5$; $m\equiv\pm4\equiv\pm1$, or $m^2\equi
 __The prime $7$.__ $n\pm30\equiv n\pm2\pmod7$, and $7$ divides $p(m)$ when $m\equiv\pm4$ or $m^2\equiv-10\equiv4$, that is, $m\equiv\pm2$ or $\pm3$ (as $\pm4\equiv\mp3$). So $m\equiv2,3,4,5$. Then $n+2\in\{2,3,4,5\}$ or $n-2\in\{2,3,4,5\}$ covers $n\equiv0,1,2,3$ and $n\equiv4,5,6,0$: every $n$. So $a_n\le7$ always.
 
 There are $672$ multiples of $3$ up to $2017$. Writing $n=3j$ with $1\le j\le672$, $n\equiv0,\pm1\pmod5$ exactly when $j\equiv0,2,3\pmod5$: $134+135+134=403$ values. So the sum is
-$$3\cdot1345+5\cdot403+7\cdot269=\boxed{7933}.$$`
+$$3\cdot1{,}345+5\cdot403+7\cdot269=\boxed{7{,}933}.$$`
     },
     "r-aime94": {
       kind: "practice",
@@ -837,7 +837,7 @@ __Lifting a point.__ Let $(x,y)$ solve the congruence modulo $17$; then $x$ and 
 $$\begin{aligned}&(x+17s)^2+(y+17t)^2\\&\qquad\equiv x^2+y^2+34(xs+yt)\pmod{289}.\end{aligned}$$
 So the lift is a solution exactly when $2(xs+yt)\equiv-\frac{x^2+y^2-1}{17}\pmod{17}$: one linear congruence in $(s,t)$ whose coefficients $2x,2y$ are not both $0$. It has exactly $17$ solutions. Different points modulo $17$ have different lifts, so there are $16\cdot17=272$ solutions modulo $289$.
 
-That makes $8\cdot272=\boxed{2176}$.
+That makes $8\cdot272=\boxed{2{,}176}$.
 
 The lifting is the two-variable form of the rule of Section N3.3.6: a point where the coefficients $2x,2y$ of the linear congruence are not both $0$ modulo $p$ lifts to exactly $p$ points at each step.`
     },

@@ -354,7 +354,7 @@ For areas and volumes the factor is used more than once. A square yard is $3\cdo
 
 ### Size first
 
-Before an exact calculation, round to one digit: $2.46\cdot8.163\cdot9.999$ is about $2.5\cdot8\cdot10=200$. In a problem with answer choices far apart this can be the whole solution. For close choices it still finds a lost factor of $60$ or $1000$.
+Before an exact calculation, round to one digit: $2.46\cdot8.163\cdot9.999$ is about $2.5\cdot8\cdot10=200$. In a problem with answer choices far apart this can be the whole solution. For close choices it still finds a lost factor of $60$ or $1{,}000$.
 
 ### What a rounded number tells
 
@@ -1045,7 +1045,7 @@ So $\frac23t-\frac14t=1$, that is $\frac5{12}t=1$ and $t=\frac{12}5=2\frac25$ ho
     },
     "p-52p": {
       kind: "practice", slug: "1952-ahsme-25", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Sound travels $1080$ feet or $360$ yards per second. He hears the blast at the time $t$ when the sound has caught him: $8t=360(t-30)$. So $352t=10{,}800$ and $t\approx30.68$. He has run $8t\approx245$ yards, choice (D).`
+      solution: String.raw`Sound travels $1{,}080$ feet or $360$ yards per second. He hears the blast at the time $t$ when the sound has caught him: $8t=360(t-30)$. So $352t=10{,}800$ and $t\approx30.68$. He has run $8t\approx245$ yards, choice (D).`
     },
     "p-23n": {
       kind: "practice", slug: "2023-bmmt-individual-11", answer: "83", prompt: "Enter a number.",
@@ -1299,9 +1299,9 @@ With the exact speed $80$ the bus would need $2$ hours $52\frac12$ minutes. With
       title: "Units that do not fit together",
       solution: String.raw`The data have feet, inches and feet per hour. The swath counts only $28-4=24$ inches, because $4$ inches are cut twice. This is $2$ feet. Now everything is in feet.
 
-The lawn has $90\cdot150=13{,}500$ square feet. With a strip $2$ feet wide Moe has to walk $6750$ feet. At $5000$ feet per hour this takes $1.35$ hours, choice (C).
+The lawn has $90\cdot150=13{,}500$ square feet. With a strip $2$ feet wide Moe has to walk $6{,}750$ feet. At $5{,}000$ feet per hour this takes $1.35$ hours, choice (C).
 
-A shorter view: in an hour the mower cuts $2\cdot5000=10{,}000$ square feet, and $13{,}500$ divided by this is $1.35$. The units are $\text{ft}^2$ divided by $\text{ft}^2$ per hour, so hours. That is what we want.`
+A shorter view: in an hour the mower cuts $2\cdot5{,}000=10{,}000$ square feet, and $13{,}500$ divided by this is $1.35$. The units are $\text{ft}^2$ divided by $\text{ft}^2$ per hour, so hours. That is what we want.`
     },
     "ex-15r": {
       kind: "example", slug: "2015-amc-12a-5",
@@ -1364,11 +1364,11 @@ If we took $10\%$ of $60{,}000$ in Boston, we would get $66{,}000$ and the wrong
     },
     "p-21w": {
       kind: "practice", slug: "2021-umd-hsmc-part-i-2", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`A mile has $5280\div2.5=2112$ steps. The number of steps is about $2800\cdot2100=5{,}880{,}000$. The exact product $2774\cdot2112$ is $5{,}858{,}688$, choice (A).`
+      solution: String.raw`A mile has $5{,}280\div2.5=2{,}112$ steps. The number of steps is about $2{,}800\cdot2{,}100=5{,}880{,}000$. The exact product $2{,}774\cdot2{,}112$ is $5{,}858{,}688$, choice (A).`
     },
     "p-95j": {
       kind: "practice", slug: "1995-ahsme-7", answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The way is $2\pi\cdot4000$ miles, about $25{,}000$. At $500$ miles per hour it takes about $50$ hours, choice (C).`
+      solution: String.raw`The way is $2\pi\cdot4{,}000$ miles, about $25{,}000$. At $500$ miles per hour it takes about $50$ hours, choice (C).`
     },
     "p-84d": {
       kind: "practice", slug: "1984-ahsme-7", answer: "C", prompt: "Enter the letter of your choice.",
@@ -1387,7 +1387,7 @@ minutes, choice (C).`
     },
     "p-08w": {
       kind: "practice", slug: "2008-amc-10b-12", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Each of the $44$ flips stands for $100{,}000$ steps. Together with the last $50{,}000$ there are $4{,}450{,}000$ steps. Divided by $1800$ this is about $2470$, closest to $2500$, choice (A).`
+      solution: String.raw`Each of the $44$ flips stands for $100{,}000$ steps. Together with the last $50{,}000$ there are $4{,}450{,}000$ steps. Divided by $1{,}800$ this is about $2{,}470$, closest to $2{,}500$, choice (A).`
     },
     "p-51e": {
       kind: "practice", slug: "1951-ahsme-7", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1600,7 +1600,7 @@ So $x=20$, choice (C).`
     "p-10c": {
       kind: "practice", slug: "2010-columbus-state-tournament-12", answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`The two factors have the product $1$: $\left(1+\frac x{100}\right)\left(1-\frac y{100}\right)=1$. Expand:
-$$\frac{x-y}{100}=\frac{xy}{10000}.$$
+$$\frac{x-y}{100}=\frac{xy}{10{,}000}.$$
 So $\frac{x-y}{xy}=\frac1{100}=0.01$, choice (D).`
     },
     "p-53d": {
@@ -1990,12 +1990,12 @@ We assumed that each train is faster than the rider it passes. This is what the 
       solution: String.raw`Let the unit of time be the planned time for one quarter of the work. The whole work must be done in $4$ units. The number of workers and the time for a quarter are inversely proportional.
 
 - First quarter: $1$ unit.
-- Second quarter with $900$ workers: $\frac{1000}{900}=\frac{10}9$ units.
-- Third quarter with $800$ workers: $\frac{1000}{800}=\frac54$ units.
+- Second quarter with $900$ workers: $\frac{1{,}000}{900}=\frac{10}9$ units.
+- Third quarter with $800$ workers: $\frac{1{,}000}{800}=\frac54$ units.
 
 There remain
 $$4-1-\frac{10}9-\frac54=\frac{144-36-40-45}{36}=\frac{23}{36}$$
-units. For the last quarter we need $w$ workers with $\frac{1000}w\le\frac{23}{36}$, so $w\ge\frac{36{,}000}{23}\approx1565.2$. So at least $1566$ workers are needed, and $1566-800=766$ have to be hired.`
+units. For the last quarter we need $w$ workers with $\frac{1{,}000}w\le\frac{23}{36}$, so $w\ge\frac{36{,}000}{23}\approx1{,}565.2$. So at least $1{,}566$ workers are needed, and $1{,}566-800=766$ have to be hired.`
     }
   },
   review: { title: "Review Problems", items: ["r-price", "r-10", "r-61", "r-98", "r-72", "r-54", "r-90", "r-88", "r-07", "r-20", "r-90x", "r-66", "r-08", "r-12", "r-87"] },

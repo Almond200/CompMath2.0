@@ -536,7 +536,7 @@ $$H=n(n-1)u^{n-2}v^2+nu^n.$$
 __The filter.__ At $t=1$: $u=2$, $v=0$, $H=n2^n$. At $t=\omega$ or $\omega^2$: $u=-1$ and $v^2=-3$, and since $n$ is odd, $H=3n(n-1)-n$. By {{ref:filter}},
 $$S_0=\frac{n2^n+2\bigl(3n(n-1)-n\bigr)}3=\frac{n\bigl(2^n+6n-8\bigr)}3.$$
 
-__The answer.__ The sum of the squared windiness values is $\frac{S_0}9=\frac{2025}{27}\bigl(2^{2025}+12{,}142\bigr)=75\bigl(2^{2025}+12{,}142\bigr)$. Modulo $125$, $2^{100}\equiv1$, so $2^{2025}\equiv2^{25}\equiv57$; modulo $8$ it is $0$; so $2^{2025}\equiv432\pmod{1000}$. Then $75\cdot(432+12{,}142)=75\cdot12{,}574=943{,}050$, and the remainder is $\boxed{50}$.`
+__The answer.__ The sum of the squared windiness values is $\frac{S_0}9=\frac{2025}{27}\bigl(2^{2025}+12{,}142\bigr)=75\bigl(2^{2025}+12{,}142\bigr)$. Modulo $125$, $2^{100}\equiv1$, so $2^{2025}\equiv2^{25}\equiv57$; modulo $8$ it is $0$; so $2^{2025}\equiv432\pmod{1{,}000}$. Then $75\cdot(432+12{,}142)=75\cdot12{,}574=943{,}050$, and the remainder is $\boxed{50}$.`
     },
     "p-ahsme89": {
       kind: "practice",

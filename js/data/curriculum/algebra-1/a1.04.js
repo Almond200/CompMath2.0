@@ -983,7 +983,7 @@ choice (C).`
       kind: "practice", slug: "2014-umd-hsmc-part-i-1", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`Write everything with the base $2$. The exponents are
 
-- (A) $3^8=6561$,
+- (A) $3^8=6{,}561$,
 - (B) $3\cdot8=24$,
 - (C) $3\cdot2\cdot3=18$,
 - (D) $9\cdot3=27$,
@@ -1001,7 +1001,7 @@ The largest is (A).`
     },
     "p-05u": {
       kind: "practice", slug: "2005-umd-hsmc-part-i-8", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`All exponents are multiples of $20$. So compare the bases of the $20$th powers: $10^5=100000$, $20^4=160000$, $30^3=27000$, $40^2=1600$ and $50$. The largest is $20^{80}$, choice (B).`
+      solution: String.raw`All exponents are multiples of $20$. So compare the bases of the $20$th powers: $10^5=100{,}000$, $20^4=160{,}000$, $30^3=27{,}000$, $40^2=1{,}600$ and $50$. The largest is $20^{80}$, choice (B).`
     },
     "p-04z": {
       kind: "practice", slug: "2004-amc-12a-6", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1479,7 +1479,7 @@ For $s=8$ and $p=10$ we get $64-40=24$. This is not a square.`
     "ex-83": {
       kind: "example", slug: "1983-ahsme-21",
       title: "Sign first, then the reciprocal",
-      solution: String.raw`Compare each pair by squares: $100>99$, so (A) is positive and (B) negative. $324<325$, so (C) is negative. $2601>2600$, so (D) is positive and (E) negative. Only (A) and (D) are left.
+      solution: String.raw`Compare each pair by squares: $100>99$, so (A) is positive and (B) negative. $324<325$, so (C) is negative. $2{,}601>2{,}600$, so (D) is positive and (E) negative. Only (A) and (D) are left.
 
 As decimals both are close to $0$. Take the conjugates:
 $$\begin{aligned}10-3\sqrt{11}&=\frac1{10+3\sqrt{11}},\\51-10\sqrt{26}&=\frac1{51+10\sqrt{26}}.\end{aligned}$$
@@ -1590,7 +1590,7 @@ The order is $c<a<b$, choice (E).`
     },
     "p-11l": {
       kind: "practice", slug: "2011-lehigh-math-contest-13", answer: "0.000167", prompt: "Enter a number.",
-      solution: String.raw`$\sqrt{9000000}=3000$. The difference is $\frac1{\sqrt{9000001}+3000}$. The denominator is $6000$ plus a number less than $0.0002$. So the value is $\frac1{6000}=0.0001666\ldots$ to many places, rounded $0.000167$.`
+      solution: String.raw`$\sqrt{9{,}000{,}000}=3{,}000$. The difference is $\frac1{\sqrt{9{,}000{,}001}+3{,}000}$. The denominator is $6{,}000$ plus a number less than $0.0002$. So the value is $\frac1{6{,}000}=0.0001666\ldots$ to many places, rounded $0.000167$.`
     },
     "p-78": {
       kind: "practice", slug: "1978-ahsme-18", answer: "C", prompt: "Enter the letter of your choice.",
@@ -2092,9 +2092,9 @@ The last two terms are tiny. For $n=18$ the right side is $0.972+0.000054+\cdots
 $$\left(k+\tfrac12\right)^4-\left(k-\tfrac12\right)^4=4k^3+k.$$
 Both bounds have the same fractional part: $\left(k\pm\frac12\right)^4=k^4+\frac32k^2+\frac1{16}\pm\left(2k^3+\frac k2\right)$, and the difference is an integer. So exactly $4k^3+k$ integers belong to $k$.
 
-In the sum they contribute $\frac{4k^3+k}k=4k^2+1$. How far do we get? $\left(6\frac12\right)^4=42.25^2=1785.0625$. So $k=1,\ldots,6$ use the numbers up to $1785$, and they give
+In the sum they contribute $\frac{4k^3+k}k=4k^2+1$. How far do we get? $\left(6\frac12\right)^4=42.25^2=1{,}785.0625$. So $k=1,\ldots,6$ use the numbers up to $1{,}785$, and they give
 $$4(1+4+9+16+25+36)+6=370.$$
-The other $1995-1785=210$ numbers have $f(n)=7$, since $7.5^4>3000$. They give $\frac{210}7=30$. The sum is $400$.`
+The other $1995-1{,}785=210$ numbers have $f(n)=7$, since $7.5^4>3{,}000$. They give $\frac{210}7=30$. The sum is $400$.`
     }
   },
   review: { title: "Review Problems", items: ["r-19q", "r-03k", "r-sum", "r-22p", "r-61g", "r-50x", "r-10u", "r-15b", "r-22t", "r-17b", "r-09m", "r-22b", "r-09c", "r-19c", "r-15m", "r-25f"] },

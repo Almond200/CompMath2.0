@@ -360,7 +360,7 @@ $$\begin{aligned}N&=120-10\cdot24+35\cdot6-50\cdot2+25\cdot1-2\cdot1\\&=\boxed{1
       title: "Two vertices of degree two",
       answer: "38880",
       problem: String.raw`How many trees on the vertices $1,\dots,8$ have both vertex $1$ and vertex $2$ of degree $2$?`,
-      solution: String.raw`The code has length $6$, with $1$ and $2$ each appearing exactly once: $6\cdot5$ ways to place them, and the other $4$ positions take labels from $\{3,\dots,8\}$, $6^4$ ways. The count is $30\cdot1296=\boxed{38880}$.`
+      solution: String.raw`The code has length $6$, with $1$ and $2$ each appearing exactly once: $6\cdot5$ ways to place them, and the other $4$ positions take labels from $\{3,\dots,8\}$, $6^4$ ways. The count is $30\cdot1{,}296=\boxed{38{,}880}$.`
     },
     "e-wheel": {
       kind: "example",
@@ -409,7 +409,7 @@ __The count.__ The $5$-cycles on $5$ labeled vertices number $\frac{4!}2=\boxed{
       answer: "1019090",
       solution: String.raw`__The structure.__ Fix a vertex $v$, and let $X$ be the other vertices joined to $v$ by a marked edge and $Y$ the rest. For $u,w\ne v$, the triangle $vuw$ has an odd number of marked edges, so $uw$ is marked exactly when $vu$ and $vw$ are both marked or both unmarked: when $u$ and $w$ lie in the same class. So the marked edges are the edges inside $X\cup\{v\}$ and the edges inside $Y$. Conversely, for any split of the vertices into two classes, marking the edges inside each class gives every triangle $1$ or $3$ marked edges.
 
-__The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2+\binom{2020-a}2$, smallest when $a=1010$: $2\binom{1010}2=1010\cdot1009=\boxed{1{,}019{,}090}$. Here the parity condition, not a matching or an extremal theorem, gives the right model. {{ref:fig:parity}} shows the structure for seven vertices.
+__The minimum.__ With classes of sizes $a$ and $2020-a$, the count is $\binom a2+\binom{2020-a}2$, smallest when $a=1{,}010$: $2\binom{1{,}010}2=1{,}010\cdot1{,}009=\boxed{1{,}019{,}090}$. Here the parity condition, not a matching or an extremal theorem, gives the right model. {{ref:fig:parity}} shows the structure for seven vertices.
 
 {{fig:parity}}`
     },

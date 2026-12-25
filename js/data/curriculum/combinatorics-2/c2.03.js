@@ -493,7 +493,7 @@ The closest choice is $0.20$, (C).
       kind: "practice", slug: "2021-spring-amc-12a-15",
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Describe a group by the $t$ tenors chosen and the $8-b$ basses left out. The condition $4\mid t-b$ is the same as $4\mid t+(8-b)$, since the two differ by $8$. By {{ref:thm-vand}}, the number of groups with $t+(8-b)=j$ is $\binom{14}j$. So the groups, the empty one included, number
-$$\begin{aligned}&\binom{14}0+\binom{14}4+\binom{14}8+\binom{14}{12}\\&\quad=1+1001+3{,}003+91=4{,}096.\end{aligned}$$
+$$\begin{aligned}&\binom{14}0+\binom{14}4+\binom{14}8+\binom{14}{12}\\&\quad=1+1{,}001+3{,}003+91=4{,}096.\end{aligned}$$
 Without the empty group there are $4{,}095$, with remainder $95$, (D).`
     },
     "p-hmmt07": {
@@ -772,7 +772,7 @@ by {{ref:thm-vand}}. Write $\binom{12}s=\binom{12}{12-s}$; the lower indices add
       hints: [String.raw`In how many of the $9$-person subsets does a given team lie?`],
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Let there be $T$ teams. Count the pairs (subset of $9$ people, team contained in it): each team lies in $\binom{n-5}4$ of the $9$-subsets. So the average over $9$-subsets is $T\binom{n-5}4/\binom n9$, and likewise over $8$-subsets $T\binom{n-5}3/\binom n8$. With $P=n(n-1)(n-2)(n-3)(n-4)$ these are $\frac{T\cdot9\cdot8\cdot7\cdot6\cdot5}{P}$ and $\frac{T\cdot8\cdot7\cdot6\cdot5\cdot4}{P}$. Their product is $1$ when
-$$T^2=\frac{P^2}{15{,}120\cdot6720}=\left(\frac P{10{,}080}\right)^2,$$
+$$T^2=\frac{P^2}{15{,}120\cdot6{,}720}=\left(\frac P{10{,}080}\right)^2,$$
 so $T=\frac P{10{,}080}$. This is at most $\binom n5=\frac P{120}$, so it is possible exactly when $10{,}080=2^5\cdot3^2\cdot5\cdot7$ divides $P$.
 
 Five consecutive integers always include a multiple of $5$. Seven divides $P$ when $n\equiv0,1,2,3,4\pmod7$: $5$ residues of $7$. Nine divides $P$ when $n\equiv0,1,2,3,4,6,7\pmod9$: $7$ of $9$. Checking the residues mod $32$ shows $32\mid P$ for exactly $16$ of the $32$ residues. These conditions are independent, so $5\cdot7\cdot16=560$ of any $2016=7\cdot9\cdot32$ consecutive values of $n$ work. The values $9,\dots,2024$ hold $560$. Of $2018,\dots,2024$, exactly $2018$, $2019$ and $2020$ work, so $9\le n\le2017$ gives $557$, (D).`
@@ -794,8 +794,8 @@ and $\sum f(\sigma)=7\cdot5{,}040-13{,}068=22{,}212$.`
       solution: String.raw`$S_n$ counts the triples $(A,B,x)$ with $|A|=|B|$ and $x\in A\cap B$. Choose $x$ in $n$ ways. Then $A=\{x\}\cup A'$ and $B=\{x\}\cup B'$, where $A'$ and $B'$ are subsets of the other $n-1$ elements with $|A'|=|B'|$. By {{ref:cor-squares}} there are $\sum_j\binom{n-1}j^2=\binom{2n-2}{n-1}$ such pairs, so $S_n=n\binom{2n-2}{n-1}$. As a check, $S_2=2\binom21=4$.
 
 Then
-$$\begin{aligned}\frac{S_{2022}}{S_{2021}}&=\frac{2022}{2021}\cdot\frac{\binom{4042}{2021}}{\binom{4040}{2020}}\\&=\frac{2022}{2021}\cdot\frac{4042\cdot4041}{2021\cdot2021}\\&=\frac{4044\cdot4041}{2021^2}.\end{aligned}$$
-Here $2021=43\cdot47$, and neither prime divides $4044=2^2\cdot3\cdot337$ or $4041=3^2\cdot449$. So $p+q=16{,}341{,}804+4{,}084{,}441=20{,}426{,}245$, and the remainder is $245$.`
+$$\begin{aligned}\frac{S_{2022}}{S_{2021}}&=\frac{2022}{2021}\cdot\frac{\binom{4{,}042}{2021}}{\binom{4{,}040}{2020}}\\&=\frac{2022}{2021}\cdot\frac{4{,}042\cdot4{,}041}{2021\cdot2021}\\&=\frac{4{,}044\cdot4{,}041}{2021^2}.\end{aligned}$$
+Here $2021=43\cdot47$, and neither prime divides $4{,}044=2^2\cdot3\cdot337$ or $4{,}041=3^2\cdot449$. So $p+q=16{,}341{,}804+4{,}084{,}441=20{,}426{,}245$, and the remainder is $245$.`
     }
   },
   review: { title: "Review Problems", items: ["r-amc04", "r-vand", "r-amc21", "r-amc09", "rp-toggle", "r-inv", "r-amc12b03", "r-smt21", "r-amc24", "r-order", "r-amc07", "r-amc16"] },
