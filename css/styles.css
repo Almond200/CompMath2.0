@@ -2563,9 +2563,6 @@ body.is-landing .content { padding: 0 0 70px; }
 .space-home-head :is(h1, h2) { margin: 0; font-size: calc(30px * var(--tx)); font-weight: 800; letter-spacing: -0.02em; color: var(--space); }
 .sh-ask { margin: 2px 0 0; font-size: calc(15px * var(--tx)); font-weight: 650; color: var(--text); }
 .sh-intro { margin: 6px 0 0; max-width: 780px; font-size: calc(14.5px * var(--tx)); line-height: 1.55; color: var(--text-dim); }
-/* The one place whose links always have a line: they keep the text's color, so the line is what shows them. */
-.sh-intro a { color: var(--text); font-weight: 650; text-decoration: underline; text-decoration-color: var(--border-light); }
-.sh-intro a:is(:hover, :focus-visible) { color: var(--space); text-decoration-color: currentColor; }
 .sh-recent { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
 .sh-recent .hp-label { margin: 0; }
 .rc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -2764,9 +2761,7 @@ body.is-landing .content { padding: 0 0 70px; }
 .cy-grid tbody tr:last-child th, .cy-grid tbody tr:last-child td { border-bottom: none; }
 .cy-grid thead th { font-size: var(--fs-sm); font-weight: 700; color: var(--text-faint); }
 .cy-grid tbody th { text-align: left; font-weight: 700; }
-.cy-grid a { color: var(--text); font-weight: 650; }
-.cy-grid tbody th a:hover { color: var(--space); }
-.cy-grid td a { display: inline-block; min-width: 30px; padding: 2px 8px; border-radius: 7px; background: var(--space-soft); color: var(--space); text-decoration: none; }
+.cy-grid td a { font-weight: 650; display: inline-block; min-width: 30px; padding: 2px 8px; border-radius: 7px; background: var(--space-soft); color: var(--space); text-decoration: none; }
 .cy-grid td a:hover { filter: brightness(1.15); }
 /* On a phone the study routes are one row per subject with a chip per level, not a table that
    scrolls sideways (owner, 2026-10-31). */
@@ -3540,7 +3535,7 @@ html[data-text="larger"] .try-block .try-sub, html[data-text="larger"] .detail-b
   .tp-imp,                                     /* the HIGH / MED / LOW half of the tag */
   .lead-title,                                 /* Overview */
   .nav-section-btn,                            /* sidebar */
-  .card-name, .grp-title, .sh-ask, .sh-intro a, .info-ask, .st-head,
+  .card-name, .grp-title, .sh-ask, .info-ask, .st-head,
   .detail h4, .detail-body h4, .prob-chain h4, .prob-think h4,
   .interactive h4, .detail h3, h1, h2, h3, .ts-name,   /* headers */
   .pf-row .pf-k,        /* contest profile labels */
