@@ -269,7 +269,7 @@ for _w, _k in _lt[:8]:
 # Every way a [[link]] can be written and silently not become a link. Both of these have
 # actually shipped: math in a label (linkifyCards splits the prose on $...$ first, so the
 # pattern never matches) and a link in a "## heading" line (headings are interpolated raw).
-# Neither trips the validator or renders .card-link-broken, because no link is ever attempted.
+# Neither trips the validator or renders a red link (.red-link), because no link is ever attempted.
 # A link in a card `description` used to be a third; since 2026-09-27 the card page linkifies
 # its description (a card is linked at its first mention on the page, often the intro), and
 # everywhere else shows the plain text.

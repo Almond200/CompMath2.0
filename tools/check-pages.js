@@ -13,7 +13,7 @@ const { chromium } = require(process.env.PLAYWRIGHT || '/opt/node22/lib/node_mod
       await pg.goto('http://localhost:8765/index.html?n=' + Date.now() + h); await pg.waitForTimeout(1500);
       const r = await pg.evaluate(() => ({
         katex: document.querySelectorAll('.katex-error').length,
-        broken: document.querySelectorAll('.card-link-broken').length,
+        broken: document.querySelectorAll('.red-link').length,
         stars: /\*\*/.test(document.querySelector('#content, main, body').innerText),
         over: document.documentElement.scrollWidth - document.documentElement.clientWidth,
         title: (document.querySelector('.card-name') || {}).textContent }));
