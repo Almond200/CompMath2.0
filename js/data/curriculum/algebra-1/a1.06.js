@@ -1479,7 +1479,7 @@ How many solutions does $f(x)=3$ have?`,
     },
     "p-99g": {
       kind: "practice", slug: "1999-lehigh-math-contest-11", answer: "0.6", prompt: "Enter a number.",
-      solution: String.raw`For a positive input we may go one step back until the input is not positive any more. So $f(2.4)=f(1.4)=f(0.4)=f(-0.6)=0.6$ and $f(2)=f(1)=f(0)=0$. The difference is $0.6$.`
+      solution: String.raw`For a positive input we may go one step back until the input is no longer positive. So $f(2.4)=f(1.4)=f(0.4)=f(-0.6)=0.6$ and $f(2)=f(1)=f(0)=0$. The difference is $0.6$.`
     },
     "p-05c": {
       kind: "practice", slug: "2005-columbus-state-tournament-36", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1578,7 +1578,7 @@ The highest point shows the most money, not the highest rate.`
     },
     "p-01w": {
       kind: "practice", slug: "2001-pascal-contest-11", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Walking at a constant rate gives a straight rising piece. Resting gives a horizontal piece, because the distance does not change any more. Choice (D).`
+      solution: String.raw`Walking at a constant rate gives a straight rising piece. Resting gives a horizontal piece, because the distance no longer changes. Choice (D).`
     },
     "p-04n": {
       kind: "practice", slug: "2004-pascal-contest-13", answer: "C", prompt: "Enter the letter of your choice.",

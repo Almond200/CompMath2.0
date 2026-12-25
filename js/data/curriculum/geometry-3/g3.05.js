@@ -482,7 +482,7 @@ Stewart's theorem checks the result: $AB^2\cdot DC+AC^2\cdot BD=245+387=632$ and
       answer: "B",
       q: String.raw`How many angles $A$ of a triangle satisfy $3\cos A+4\sin A=2$?`,
       choices: [String.raw`None`, String.raw`One`, String.raw`Two`, String.raw`Four`],
-      solution: String.raw`One. With $t=\tan\tfrac A2$ the equation becomes $5t^2-8t-1=0$ by {{ref:half}}. The product of its roots is $-\tfrac15$, so one root is positive and one is negative, and only the positive root is an angle between $0^\circ$ and $180^\circ$. Having two real roots isn't enough: check their signs.`
+      solution: String.raw`One. With $t=\tan\tfrac A2$ the equation becomes $5t^2-8t-1=0$ by {{ref:half}}. The product of its roots is $-\tfrac15$, so one root is positive and one is negative, and only the positive root is an angle between $0^\circ$ and $180^\circ$. Having two real roots is not enough: check their signs.`
     },
     "e-half": {
       kind: "example",

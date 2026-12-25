@@ -340,7 +340,7 @@ Check: $f(B)=(1,2)+(2,4)=(3,6)=D$, and $|f(E)-C|=\sqrt{4+\tfrac{49}4}=\tfrac{\sq
       answer: "130",
       prompt: "Enter the number of degrees.",
       q: String.raw`The direct similarity taking $A$ to $C$ and $B$ to $D$ turns by $50^\circ$ counterclockwise. By how many degrees counterclockwise, from $0$ to $360$, does the direct similarity taking $C$ to $B$ and $D$ to $A$ turn?`,
-      solution: String.raw`The map in the question takes $D-C$ to $A-B$. The first map turns $B-A$ by $50^\circ$ to the direction of $D-C$, so going back from $D-C$ to $B-A$ is a turn of $-50^\circ$. The vector $A-B$ points the opposite way, another $180^\circ$. The turn is $180^\circ-50^\circ=130^\circ$. It isn't the inverse map, which would take $C$ to $A$ and $D$ to $B$.`
+      solution: String.raw`The map in the question takes $D-C$ to $A-B$. The first map turns $B-A$ by $50^\circ$ to the direction of $D-C$, so going back from $D-C$ to $B-A$ is a turn of $-50^\circ$. The vector $A-B$ points the opposite way, another $180^\circ$. The turn is $180^\circ-50^\circ=130^\circ$. It is not the inverse map, which would take $C$ to $A$ and $D$ to $B$.`
     },
     "e-mirror": {
       kind: "example",

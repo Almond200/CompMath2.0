@@ -481,7 +481,7 @@ The cube versions expand the same way, with more cancellation: $$(a - b)(a^2 + a
 All three are cases of one pattern. As a polynomial in $a$, $a^n - b^n$ is zero when $a = b$, so it always has the factor $a - b$; and for odd $n$, $a^n + b^n$ is zero when $a = -b$, so it has the factor $a + b$. That is why a sum of two cubes factors but a sum of two squares does not.
 
 ## Useful observations
-- The identity does one thing everywhere: it converts a subtraction into a product, and a product can be counted, cancelled, or bounded.
+- The identity does one thing everywhere: it converts a subtraction into a product, and a product can be counted, canceled, or bounded.
 - Against a Diophantine equation it turns solving into counting: $n = a^2 - b^2 = (a - b)(a + b)$ makes every representation a factorization of $n$, so the question becomes how many factor pairs $n$ has, filtered by parity.
 - Against a radical it clears the denominator, since $(\sqrt a - \sqrt b)(\sqrt a + \sqrt b) = a - b$ leaves no radical behind; that is all [[rationalizing|rationalizing]] is.
 - Against a product it telescopes: multiplying the chain of conjugates by $1 - x$ collapses it completely, because each factor is the conjugate the previous step was waiting for.
@@ -506,7 +506,7 @@ Rarely the whole problem, because it is a move rather than a result. Its standin
 The sum factorization needs an odd exponent; for even $n$, $a^n + b^n$ has no factor $a + b$, though it can factor in other ways, for example $a^4 + 4b^4 = (a^2 + 2ab + 2b^2)(a^2 - 2ab + 2b^2)$.
 
 ## Why it works
-The geometric-series identity: multiplying $(a - b)$ by the sum $a^{n-1} + a^{n-2}b + \cdots + b^{n-1}$ makes everything telescope, each product cancelling the next, and leaves $a^n - b^n$. For odd $n$, substituting $-b$ for $b$ gives the $a^n + b^n$ version, since $(-b)^n = -b^n$. For even exponents, $a^{2m} - b^{2m}$ is a difference of squares, $(a^m - b^m)(a^m + b^m)$.
+The geometric-series identity: multiplying $(a - b)$ by the sum $a^{n-1} + a^{n-2}b + \cdots + b^{n-1}$ makes everything telescope, each product canceling the next, and leaves $a^n - b^n$. For odd $n$, substituting $-b$ for $b$ gives the $a^n + b^n$ version, since $(-b)^n = -b^n$. For even exponents, $a^{2m} - b^{2m}$ is a difference of squares, $(a^m - b^m)(a^m + b^m)$.
 
 Step 1, divisibility of $a^n - 1$ (with $a \ge 2$). If $n = mq$, then $a^n - 1 = (a^m)^q - 1$, which the first Key form makes a multiple of $a^m - 1$. Conversely, write $n = qm + r$ with $0 \le r \lt m$:
 $$a^n - 1 = a^r\left(a^{qm} - 1\right) + \left(a^r - 1\right).$$
@@ -629,7 +629,7 @@ Usually the first step of an AIME Diophantine problem, after which listing or co
 ## Key forms
 - $a^3 + b^3 + c^3 - 3abc = (a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)$ — the factorization
 - $a^2 + b^2 + c^2 - ab - bc - ca = \frac12\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]$ — the second factor, a sum of squares
-- $a^3 + b^3 + c^3 \ge 3abc$ for $a, b, c \ge 0$, with equality exactly when $a = b = c$ — the cubic AM-GM inequality
+- $a^3 + b^3 + c^3 \ge 3abc$ for $a, b, c \ge 0$, with equality exactly when $a = b = c$ — the cubic AM–GM inequality
 - the special case $a + b + c = 0 \implies a^3 + b^3 + c^3 = 3abc$
 
 ## Conditions
@@ -646,11 +646,11 @@ The second factor is $\frac12\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]$, ma
 
 ## Useful observations
 - Two directions are used. If $a + b + c = 0$ the cubes sum to $3abc$, which applies to differences such as $x - y$, $y - z$, $z - x$ that always sum to zero; the zero-sum consequences are collected on [[sum-zero-identities|their own card]]. The factorization itself serves Diophantine and symmetric-system problems.
-- With $a = u^{1/3}$ and similar, the inequality is the three-variable AM-GM inequality.
+- With $a = u^{1/3}$ and similar, the inequality is the three-variable AM–GM inequality.
 - The numbers $a$, $b$, $c$ may be multiples of the variables: $x^3 + 8y^3 + 27z^3 - 18xyz$ is the case $a = x$, $b = 2y$, $c = 3z$.
 
 ## Applications
-Factoring expressions with three cubes, symmetric systems, Diophantine equations, and the three-variable AM-GM inequality.
+Factoring expressions with three cubes, symmetric systems, Diophantine equations, and the three-variable AM–GM inequality.
 
 ## Contest profile
 Cube sums of $x - y$, $y - z$, $z - x$, and systems giving $a + b + c$, $ab + bc + ca$, and $abc$, where cube sums come from this identity together with [[newtons-sums|Newton's Sums]]. The zero-sum special case is the single most reused fragment.
@@ -1047,7 +1047,7 @@ GM $\ge$ HM. Apply the AM $\ge$ GM inequality just proved to the positive number
 Both sides are positive, so taking reciprocals reverses the inequality: $\left(\prod a_i\right)^{1/n} \ge \frac{n}{\sum 1/a_i}$, which is GM $\ge$ HM. Chaining the three gives QM $\ge$ AM $\ge$ GM $\ge$ HM, with a single equality case: $a_1 = a_2 = \cdots = a_n$.
 
 ## Useful observations
-- The pair of means matching the given data and the target is chosen: given a sum of squares, QM-AM converts to a sum bound; given a sum of reciprocals, HM enters.
+- The pair of means matching the given data and the target is chosen: given a sum of squares, QM–AM converts to a sum bound; given a sum of reciprocals, HM enters.
 - The chain settles "which is bigger" comparison questions instantly.
 - The harmonic mean appears as the [[average-speed|average speed]] over equal distances, the classic "drive there at 30, back at 60" trap, where the answer is $40$ and not $45$.
 
@@ -1105,7 +1105,7 @@ Take $a_1 \le \cdots \le a_n$ and $b_1 \le \cdots \le b_n$, and a pairing $\sigm
 Each such swap removes at least one out-of-order pair, so after finitely many swaps the pairing is the sorted one, and the sum never went down. Hence the sorted pairing is the largest. Applying this to the sequence $-b_n \le \cdots \le -b_1$ shows the reversed pairing is the smallest. Nothing used positivity or convexity, only the ordering.
 
 ## Useful observations
-- It makes "pair large with large" rigorous, and it is the honest engine behind several results: averaging the same-order and reverse-order versions gives Chebyshev's Sum Inequality, and it underlies many bounds that look like forced AM-GM.
+- It makes "pair large with large" rigorous, and it is the honest engine behind several results: averaging the same-order and reverse-order versions gives Chebyshev's Sum Inequality, and it underlies many bounds that look like forced AM–GM.
 - When a cyclic sum resists, the question is whether its terms are two sorted sequences in disguise.
 - Applied to a sequence and itself, it gives $\sum a_i^2 \ge \sum a_ia_{\sigma(i)}$, the base of many symmetric inequalities.
 
@@ -1131,7 +1131,7 @@ A real number and its negative have the same square, and the square of a positiv
 
 Applied to a difference, it gives the two-variable form $(a - b)^2 \ge 0 \iff a^2 + b^2 \ge 2ab$, with equality exactly when $a = b$. Adding the three such inequalities for the pairs from $a$, $b$, $c$ and halving gives $a^2 + b^2 + c^2 - ab - bc - ca = \frac12\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right] \ge 0$.
 
-The two-variable form with $a = \sqrt x$ and $b = \sqrt y$ is already [[am-gm|AM-GM]] for two numbers, and [[cauchy-schwarz|Cauchy–Schwarz]] and [[mean-chain|the mean inequalities]] are sums of such squares.
+The two-variable form with $a = \sqrt x$ and $b = \sqrt y$ is already [[am-gm|AM–GM]] for two numbers, and [[cauchy-schwarz|Cauchy–Schwarz]] and [[mean-chain|the mean inequalities]] are sums of such squares.
 
 ## Useful observations
 - For an expression in several variables, [[completing-the-square|completing the square]] in each variable leaves a constant: $x^2 - 6x + y^2 + 4y + 20 = (x - 3)^2 + (y + 2)^2 + 7 \ge 7$, with equality at $(3, -2)$.
@@ -1139,7 +1139,7 @@ The two-variable form with $a = \sqrt x$ and $b = \sqrt y$ is already [[am-gm|AM
 - The equality case matters as much as the bound: every square must vanish at once, which finds the point where the minimum occurs and confirms that it is reached.
 
 ## Applications
-Minima of expressions in several variables, the base of AM-GM and Cauchy–Schwarz, and sums of squares.
+Minima of expressions in several variables, the base of AM–GM and Cauchy–Schwarz, and sums of squares.
 
 ## Contest profile
 Minimization questions in two or three free variables usually end as a sum of squares plus a constant, and the equality case gives the point where the minimum occurs.
@@ -1193,7 +1193,7 @@ $f$ is convex for $r \ge 1$ and lies above the tangent, and concave for $0 \le r
 ## Useful observations
 - It is a fast, calculus-free bound on a power: it estimates compound growth, shows a power clears a linear target, or sandwiches limits like $\left(1 + \frac1n\right)^n$.
 - For exponents in $[0, 1]$ the inequality flips, so $(1 + x)^r \le 1 + rx$ bounds roots from above.
-- It is often an early step that turns a power into something linear before AM-GM or telescoping finishes.
+- It is often an early step that turns a power into something linear before AM–GM or telescoping finishes.
 
 ## Applications
 Estimation and bounding, limits of powers, and the standard lemma in olympiad inequalities.
@@ -1260,7 +1260,7 @@ The last two forms are one line each. Over a common base, $\log_{a^m}(b^n) = \fr
 
 ## Useful observations
 - Normalizing every logarithm to one base makes the other rules usable, and after that the chain rule collapses products like $\log_2 3 \cdot \log_3 4 \cdots \log_{63} 64$ to $\log_2 64 = 6$ at once.
-- The reciprocal rule handles symmetric pairs: with $t = \log_a b$, the expression $\log_a b + \log_b a$ is $t + \frac1t$, which is at least $2$ when $a, b > 1$ by [[am-gm|AM-GM]], and a system in $\log_a b$ and $\log_b a$ becomes a rational equation in $t$.
+- The reciprocal rule handles symmetric pairs: with $t = \log_a b$, the expression $\log_a b + \log_b a$ is $t + \frac1t$, which is at least $2$ when $a, b > 1$ by [[am-gm|AM–GM]], and a system in $\log_a b$ and $\log_b a$ becomes a rational equation in $t$.
 - A change of base to the base of the argument gives the reciprocal at once, and a change to a common power gives the rule $\log_{a^m}(b^n) = \frac nm\log_a b$.
 
 ## Applications
@@ -2750,7 +2750,7 @@ Object.assign(window.MATH_DETAILS, {
 - $f$ convex $\implies f\!\left(\frac{x_1 + \cdots + x_n}{n}\right) \le \frac{f(x_1) + \cdots + f(x_n)}{n}$ — the value at the average is at most the average of the values
 - $f$ concave $\implies$ the inequality reverses
 - $\alt{f\Big(\sum\lambda_ix_i\Big) \le \sum\lambda_if(x_i)}{f(\lambda_1x_1 + \cdots + \lambda_nx_n) \le \lambda_1f(x_1) + \cdots + \lambda_nf(x_n)}$ with nonnegative weights $\lambda_i$ that add to $1$ — the weighted version
-- AM-GM is Jensen applied to the concave $\ln x$
+- AM–GM is Jensen applied to the concave $\ln x$
 
 ## Conditions
 The function is convex or concave on an interval containing every $x_i$; for twice-differentiable $f$, convex means $f'' \ge 0$ and concave means $f'' \le 0$. Equality needs all the $x_i$ equal unless $f$ is linear on the relevant stretch.
@@ -2764,11 +2764,11 @@ and the induction hypothesis bounds $f(y)$ by $\sum_{i \lt n}\frac{\lambda_i}{1 
 
 Step 2, the derivative test. If $f'' \ge 0$, then $f'$ is increasing, so for $x \lt z \lt y$ the mean value theorem makes the slope of the chord from $x$ to $z$ at most the slope from $z$ to $y$; that is the chord inequality at $z$. Strict convexity makes it strict unless the points coincide, which is the equality case.
 
-The specializations are this applied once. Jensen for the concave $\ln$ says the log of the mean is at least the mean of the logs, which is AM-GM. For the convex $\frac1x$ it says $\frac1{\text{AM}}$ is at most the mean of the reciprocals, which is AM-HM.
+The specializations are this applied once. Jensen for the concave $\ln$ says the log of the mean is at least the mean of the logs, which is AM–GM. For the convex $\frac1x$ it says $\frac1{\text{AM}}$ is at most the mean of the reciprocals, which is AM–HM.
 
 ## Useful observations
 - Convexity is checked with the second derivative: $f'' \ge 0$ convex (inequality as stated), $f'' \le 0$ concave (flip it).
-- The classical specializations are worth knowing cold: $\ln$ concave gives AM-GM; $x^2$ convex gives the QM-AM step; $\frac1x$ convex on $(0, \infty)$ gives AM-HM; $\sin$ concave on $(0, \pi)$ bounds angle sums; $\tan$ convex on $\left(0, \frac\pi2\right)$ bounds the tangents of the angles of an acute triangle.
+- The classical specializations are worth knowing cold: $\ln$ concave gives AM–GM; $x^2$ convex gives the QM–AM step; $\frac1x$ convex on $(0, \infty)$ gives AM–HM; $\sin$ concave on $(0, \pi)$ bounds angle sums; $\tan$ convex on $\left(0, \frac\pi2\right)$ bounds the tangents of the angles of an acute triangle.
 - When the constraint fixes $x_1 + \cdots + x_n$, Jensen immediately locates the extremum at "all equal"; if the extremum is instead at an endpoint, that signals the function is convex or concave the other way.
 
 ## Applications
@@ -2839,15 +2839,15 @@ Here $x^t \ge y^t$ and $x - z \ge y - z \ge 0$, so the bracket is nonnegative, a
 For $t = 1$, expanding $\sum x(x - y)(x - z)$ gives $\sum x^3 - \sum_{\text{sym}}x^2y + 3xyz$, the second Key form. In $s$, $q$, $r$, $\sum x^3 = s^3 - 3sq + 3r$ and $\sum_{\text{sym}}x^2y = sq - 3r$, so the inequality reads $s^3 - 3sq + 6r \ge sq - 3r$, which is $s^3 + 9r \ge 4sq$.
 
 ## Useful observations
-- The $t = 1$ expansion is used when a symmetric degree-$3$ inequality has the "wrong direction" for AM-GM: the $+3xyz$ on the small side is Schur's signature, and no bunching argument produces it, since [[muirheads-inequality|Muirhead's Inequality]] can never yield it.
+- The $t = 1$ expansion is used when a symmetric degree-$3$ inequality has the "wrong direction" for AM–GM: the $+3xyz$ on the small side is Schur's signature, and no bunching argument produces it, since [[muirheads-inequality|Muirhead's Inequality]] can never yield it.
 - The form in $s$, $q$, $r$ combines cleanly with $q^2 \ge 3sr$ and similar relations.
 - The equality cases, $x = y = z$ and the degenerate $(k, k, 0)$, are the tell that Schur, not Muirhead, is intended.
 
 ## Applications
-Symmetric three-variable inequalities that resist AM-GM and Cauchy-Schwarz.
+Symmetric three-variable inequalities that resist AM–GM and Cauchy-Schwarz.
 
 ## Contest profile
-An olympiad tool: it settles many symmetric three-variable inequalities that resist AM-GM and Cauchy-Schwarz.
+An olympiad tool: it settles many symmetric three-variable inequalities that resist AM–GM and Cauchy-Schwarz.
 `,
 
 "muirheads-inequality": String.raw`
@@ -2875,7 +2875,7 @@ Step 2, reaching $a$. If $a \succ b$, then $a$ can be reached from $b$ by finite
 Bunching steps in olympiad inequalities, and comparisons of symmetric sums of monomials.
 
 ## Contest profile
-The rigorous stamp for "bunching" steps in olympiad solutions: a chain of majorizations handles most degree-3 comparisons in one line. Below the olympiad level, writing out the two or three AM-GMs it encodes is safer and just as fast. It pairs constantly with [[schurs-inequality|Schur's Inequality]], which covers exactly the direction Muirhead cannot.
+The rigorous stamp for "bunching" steps in olympiad solutions: a chain of majorizations handles most degree-3 comparisons in one line. Below the olympiad level, writing out the two or three AM–GMs it encodes is safer and just as fast. It pairs constantly with [[schurs-inequality|Schur's Inequality]], which covers exactly the direction Muirhead cannot.
 `,
 
 "maclaurin-inequality": String.raw`
@@ -3329,12 +3329,12 @@ and taking $q$th roots gives $M_p \le M_q$.
 
 Step 2, $p \lt q \lt 0$. Now $\frac qp$ is between $0$ and $1$, so $f$ is concave and the inequality above reverses. Taking the power $\frac1q$, which is negative, reverses it again, so $M_p \le M_q$ still.
 
-Step 3, through $0$. [[am-gm|AM-GM]] on the numbers $a_i^{\,q}$ gives $G^q \le \frac1n\sum a_i^{\,q}$, so $G \le M_q$ for $q \gt 0$, where $G$ is the geometric mean. On the numbers $a_i^{\,p}$ with $p \lt 0$ it gives $G^p \le \frac1n\sum a_i^{\,p}$, and the negative power $\frac1p$ turns this into $G \ge M_p$. As $p \to 0$, $a^p = e^{p\ln a} \approx 1 + p\ln a$, so $\ln M_p \to \frac1n\sum\ln a_i = \ln G$, which is why $M_0$ is defined as $G$.
+Step 3, through $0$. [[am-gm|AM–GM]] on the numbers $a_i^{\,q}$ gives $G^q \le \frac1n\sum a_i^{\,q}$, so $G \le M_q$ for $q \gt 0$, where $G$ is the geometric mean. On the numbers $a_i^{\,p}$ with $p \lt 0$ it gives $G^p \le \frac1n\sum a_i^{\,p}$, and the negative power $\frac1p$ turns this into $G \ge M_p$. As $p \to 0$, $a^p = e^{p\ln a} \approx 1 + p\ln a$, so $\ln M_p \to \frac1n\sum\ln a_i = \ln G$, which is why $M_0$ is defined as $G$.
 
-Equality: Jensen and AM-GM are strict unless all the $a_i$ are equal, and equal values make every mean the same number.
+Equality: Jensen and AM–GM are strict unless all the $a_i$ are equal, and equal values make every mean the same number.
 
 ## Useful observations
-- The two exponents are matched to the data: $M_2 \ge M_1$ compares $\sum a_i^2$ with $(\sum a_i)^2$; $M_1 \ge M_{-1}$ is AM-HM; $M_1 \ge M_0$ is AM-GM.
+- The two exponents are matched to the data: $M_2 \ge M_1$ compares $\sum a_i^2$ with $(\sum a_i)^2$; $M_1 \ge M_{-1}$ is AM–HM; $M_1 \ge M_0$ is AM–GM.
 - When a problem mixes, say, cubes and first powers, the general $M_p \le M_q$ for $p \lt q$ is quoted directly.
 - It is often the cleanest finish after normalizing $n$ or $\sum a_i$.
 
@@ -3348,16 +3348,16 @@ The workhorse behind "compare these symmetric sums" inequalities on the AIME and
 "weighted-am-gm": String.raw`
 ## Key forms
 - $\alt{\sum w_ia_i \ge \prod a_i^{\,w_i}}{w_1a_1 + \cdots + w_na_n \ge a_1^{\,w_1}\cdots a_n^{\,w_n}}$ with positive weights $w_i$ that add to $1$ and positive $a_i$ — the weighted arithmetic mean dominates the weighted geometric mean
-- rational weights recover plain AM-GM by repeating terms
+- rational weights recover plain AM–GM by repeating terms
 - equality holds exactly when all the $a_i$ are equal
 
 ## Conditions
-The weights are positive and add to $1$, and the $a_i$ are positive. Equal weights give the ordinary AM-GM inequality.
+The weights are positive and add to $1$, and the $a_i$ are positive. Equal weights give the ordinary AM–GM inequality.
 
 ## Why it works
 It is [[jensens-inequality|Jensen's Inequality]] in its weighted form for the concave logarithm:
 $$\ln\Big(\sum w_ia_i\Big) \ge \sum w_i\ln a_i = \ln\Big(\prod a_i^{\,w_i}\Big),$$
-and exponentiating gives the inequality for any positive weights adding to $1$. Since $\ln$ is strictly concave, equality needs all the $a_i$ equal. For rational weights $w_i = \frac{m_i}M$ the same result is plain AM-GM on $M$ numbers, with $a_i$ repeated $m_i$ times.
+and exponentiating gives the inequality for any positive weights adding to $1$. Since $\ln$ is strictly concave, equality needs all the $a_i$ equal. For rational weights $w_i = \frac{m_i}M$ the same result is plain AM–GM on $M$ numbers, with $a_i$ repeated $m_i$ times.
 
 ## Useful observations
 - The weights are chosen to produce the exponents wanted. To bound a product $\prod a_i^{c_i}$, weights $w_i \propto c_i$ make the weighted geometric mean the product and the weighted arithmetic mean a sum that is under control. This is how targeted bounds like $a^3 + a^3 + b^3 \ge 3a^2b$ are proved.
@@ -3368,7 +3368,7 @@ and exponentiating gives the inequality for any positive weights adding to $1$. 
 Maximizing a product with a fixed weighted sum, bounds with unequal exponents, and proofs of Young's and Hölder's inequalities.
 
 ## Contest profile
-The weighted form is what unequal exponents demand; equal weights (plain AM-GM) handle symmetric sums.
+The weighted form is what unequal exponents demand; equal weights (plain AM–GM) handle symmetric sums.
 `,
 
 "eisenstein-criterion": String.raw`
@@ -3461,7 +3461,7 @@ Object.assign(window.MATH_DETAILS, {
 
 "sos-method": String.raw`
 ## When to use
-Olympiad inequalities in three variables, symmetric or cyclic, with equality at $a = b = c$: polynomial inequalities after clearing denominators, inequalities where AM-GM and Cauchy-Schwarz lose too much, and inequalities with a second equality case such as $a = b,\ c = 0$, which points to Schur's Inequality. It is a mechanical method, so it is also the fallback when no clever idea appears. When the extremes may sit at the boundary instead, the [[uvw-method|uvw method]] is the companion check.
+Olympiad inequalities in three variables, symmetric or cyclic, with equality at $a = b = c$: polynomial inequalities after clearing denominators, inequalities where AM–GM and Cauchy-Schwarz lose too much, and inequalities with a second equality case such as $a = b,\ c = 0$, which points to Schur's Inequality. It is a mechanical method, so it is also the fallback when no clever idea appears. When the extremes may sit at the boundary instead, the [[uvw-method|uvw method]] is the companion check.
 
 ## How
 1. Move everything to one side, so the claim is $F(a, b, c) \ge 0$ with $F(t, t, t) = 0$.
@@ -3537,7 +3537,7 @@ Take a split with the largest product and look at its parts. A $1$ is wasteful: 
 
 Three $2$'s lose to two $3$'s, which have the same sum $6$ but $8 \lt 9$, so there are at most two $2$'s. The count of $2$'s is then forced by $n \bmod 3$: none when $r = 0$, two when $r = 1$ (that is, $4 \cdot 3^{q-1}$), and one when $r = 2$.
 
-For real parts, [[am-gm|AM-GM]] makes $k$ parts with sum $s$ best when all equal $\frac sk$, giving $\left(\frac sk\right)^k$. As a function of a real $k$ this peaks where $\frac sk = e$, which explains why $3$, the integer nearest $e \approx 2.718$, is the best integer part.
+For real parts, [[am-gm|AM–GM]] makes $k$ parts with sum $s$ best when all equal $\frac sk$, giving $\left(\frac sk\right)^k$. As a function of a real $k$ this peaks where $\frac sk = e$, which explains why $3$, the integer nearest $e \approx 2.718$, is the best integer part.
 
 ## Useful observations
 - Writing $n = 3q + r$ gives the split at once: $r = 0$ gives $3^q$; $r = 1$ gives $4 \cdot 3^{q-1}$, since a leftover $1$ and a $3$ become a $4$ (or two $2$'s); $r = 2$ gives $2 \cdot 3^q$.
@@ -3696,7 +3696,7 @@ The excluded case is $r = 1$, where $x \mapsto x + d$ has no fixed point at all 
 
 ## Useful observations
 - The process is: solve $L = rL + d$, write $a_n = r^n(a_0 - L) + L$, and read off what the question wants, a specific term, the limit $L$, or the step at which a threshold is crossed, which is a logarithm away.
-- The shape is rarely written as a recurrence. "Each year the population grows by $8\%$ and $500$ more arrive" is $r = 1.08$ and $d = 500$. "Half the liquid in a $6$-litre tank is removed and replaced with $3$ litres of water", tracking the water, is $r = \frac12$ and $d = 3$.
+- The shape is rarely written as a recurrence. "Each year the population grows by $8\%$ and $500$ more arrive" is $r = 1.08$ and $d = 500$. "Half the liquid in a $6$-liter tank is removed and replaced with $3$ liters of water", tracking the water, is $r = \frac12$ and $d = 3$.
 - Two checks prevent the usual errors: $r = 1$ is ruled out before dividing by $1 - r$, and whether the sequence starts at $a_0$ or $a_1$ is confirmed, since the exponent in $r^n$ shifts with it.
 
 ## Applications
@@ -4149,7 +4149,7 @@ Estimate $\sqrt{53}$. Here $53 = 7^2 + 4$. The bounds give $7 + \frac{4}{15} \le
 ## Why it works
 With $x = \sqrt{a^2 + b}$, the difference of squares gives $(x - a)(x + a) = b$, so $x = a + \frac{b}{x + a}$ exactly. Replacing $x$ on the right by $a$ makes the denominator too small and the estimate too large: $a + \frac{b}{2a}$. Replacing it by $a + 1$, which is at least $x$ when $b \le 2a + 1$, makes the denominator too large and the estimate too small: $a + \frac{b}{2a + 1}$.
 
-The figure shows both bounds as lines. The upper bound is the tangent to $y = \sqrt x$ at $x = a^2$, which lies above the curve because the curve bends down. The lower bound is the chord from $(a^2, a)$ to $((a + 1)^2, a + 1)$, which lies below it for the same reason. The refinement step is the Babylonian method: if $x$ is too large, then $\frac Nx$ is too small, and their average is closer than either, never below $\sqrt N$ by AM-GM.
+The figure shows both bounds as lines. The upper bound is the tangent to $y = \sqrt x$ at $x = a^2$, which lies above the curve because the curve bends down. The lower bound is the chord from $(a^2, a)$ to $((a + 1)^2, a + 1)$, which lies below it for the same reason. The refinement step is the Babylonian method: if $x$ is too large, then $\frac Nx$ is too small, and their average is closer than either, never below $\sqrt N$ by AM–GM.
 
 ## Formulas it uses
 - [[difference-of-squares]]: $(x - a)(x + a) = b$, which gives the exact identity $x = a + \frac{b}{x + a}$.
@@ -5226,7 +5226,7 @@ Inverses show up in three forms: an inverse that must be evaluated at a point wh
 
 "injectivity-surjectivity": String.raw`
 ## When to use
-Functional equations in which $f$ is nested inside itself, such as $f(f(x)) = x + 1$ or $f(x + f(y)) = f(x) + y$, where plugging in special values only produces more unknown values of $f$. Two signs point to this method. A variable that appears outside every $f$ on one side can be made to take any value, which proves surjectivity; and an equation that would be solved by "cancelling $f$" needs injectivity first.
+Functional equations in which $f$ is nested inside itself, such as $f(f(x)) = x + 1$ or $f(x + f(y)) = f(x) + y$, where plugging in special values only produces more unknown values of $f$. Two signs point to this method. A variable that appears outside every $f$ on one side can be made to take any value, which proves surjectivity; and an equation that would be solved by "canceling $f$" needs injectivity first.
 
 ## How
 1. Look for surjectivity: find a side that runs over all reals as one variable varies, while the other side is a value of $f$. Then every real is a value of $f$.
@@ -5236,14 +5236,14 @@ Functional equations in which $f$ is nested inside itself, such as $f(f(x)) = x 
 5. Solve what remains, often a Cauchy-type equation, and check every candidate in the original equation.
 
 ## Why it works
-Injectivity is exactly the statement that $f$ can be cancelled: $f(A) = f(B)$ with $A \ne B$ is what it rules out. Surjectivity is exactly the statement that $f(y)$ takes every value, so an identity that holds for all $f(y)$ holds for every real number in its place. Both properties pass from a composition to the inner function: if $f \circ f$ is injective, so is $f$, since $f(a) = f(b)$ gives $f(f(a)) = f(f(b))$ and so $a = b$; and if $f \circ f$ is surjective, so is $f$, since every value of $f(f(x))$ is a value of $f$. A bijective $f$ has an inverse, and the facts about [[inverse-function-properties|inverse functions]] then apply.
+Injectivity is exactly the statement that $f$ can be canceled: $f(A) = f(B)$ with $A \ne B$ is what it rules out. Surjectivity is exactly the statement that $f(y)$ takes every value, so an identity that holds for all $f(y)$ holds for every real number in its place. Both properties pass from a composition to the inner function: if $f \circ f$ is injective, so is $f$, since $f(a) = f(b)$ gives $f(f(a)) = f(f(b))$ and so $a = b$; and if $f \circ f$ is surjective, so is $f$, since every value of $f(f(x))$ is a value of $f$. A bijective $f$ has an inverse, and the facts about [[inverse-function-properties|inverse functions]] then apply.
 
 ## Formulas it uses
 - [[inverse-function-properties]]: a bijection has an inverse, and $f(f(x)) = x$ means $f$ is its own inverse, with a graph symmetric in $y = x$.
-- [[cauchy-functional-equations]]: the equation that often remains once $f$ has been cancelled or its values freed, with its solutions and the conditions they need.
+- [[cauchy-functional-equations]]: the equation that often remains once $f$ has been canceled or its values freed, with its solutions and the conditions they need.
 
 ## Common traps
-- Cancelling $f$ before injectivity is proved.
+- Canceling $f$ before injectivity is proved.
 - Claiming surjectivity onto all reals from an expression that only covers part of them, such as $x^2$, or forgetting that for $f : \mathbb{N} \to \mathbb{N}$ the target is only the positive integers.
 - Proving injectivity at a single pair of points instead of for all $a$ and $b$.
 - Skipping the final check that each candidate satisfies the original equation.
@@ -5573,7 +5573,7 @@ For Schur's Inequality put $a = x^t$, $b = y^t$, $c = z^t$ with $x \ge y \ge z \
 Schur-like symmetric inequalities in three variables whose weights are not powers, including weights such as $y + z$ or $\tfrac1x$.
 
 ## Contest profile
-An olympiad tool in the same family as Schur's Inequality and the sum-of-squares method, for the symmetric three-variable inequalities that need more than AM-GM.
+An olympiad tool in the same family as Schur's Inequality and the sum-of-squares method, for the symmetric three-variable inequalities that need more than AM–GM.
 `
 });
 Object.assign(window.MATH_DETAILS, {
@@ -5810,7 +5810,7 @@ This method uses no formula card of the library, which has no calculus cards; th
 - Differentiating with respect to the wrong variable after a substitution.
 
 ## Contest profile
-An occasional AIME shortcut for one-variable optimization, and a check on an algebraic answer from AM-GM or completing the square. Contest solutions usually present the algebraic proof; the derivative finds where to look.
+An occasional AIME shortcut for one-variable optimization, and a check on an algebraic answer from AM–GM or completing the square. Contest solutions usually present the algebraic proof; the derivative finds where to look.
 `
 });
 Object.assign(window.MATH_DETAILS, {
@@ -6095,7 +6095,7 @@ Addition is associative and commutative, so the terms may be bracketed in any bl
 
 ## Formulas it uses
 - [[arithmetic-series]]: when the block values are evenly spaced rather than equal.
-- [[difference-of-squares]]: a pair of neighbouring squares is a sum times a difference.
+- [[difference-of-squares]]: a pair of neighboring squares is a sum times a difference.
 
 ## Common traps
 - Miscounting the blocks: from $1$ to $2018$ there are $1009$ pairs, and an odd number of terms leaves one over.
@@ -6539,7 +6539,7 @@ Choose the operation that sends the angles already on the page to another angle 
 - [[trig-telescoping-product]]: supply $\sin x$ to a chain of doubling cosines. Three uses of [[double-angle|the sine double-angle identity]] give $8\sin x\cos x\cos 2x\cos 4x=\sin 8x$.
 - [[reduction-identities]]: with denominator $n$, reduce the numerator modulo $2n$ and reflect about $0$ or $\pi$. For example, $\cos(8\pi/7)=\cos(6\pi/7)$, while $\cos(8\pi/7)=-\cos(\pi/7)$.
 - [[trig-power-reduction]]: if $S=a+b+c$ is known, then $ab+bc+ca=(S^2-a^2-b^2-c^2)/2$. For $a,b,c$ equal to the cosines of $2\pi/7,4\pi/7,6\pi/7$, doubling permutes the three cosine values. Thus $a^2+b^2+c^2=(3+S)/2$.
-- [[chebyshev-polynomials]]: look for an integer $m$ for which all the angles have the same $\cos(m\theta)$. For $20^\circ,100^\circ,140^\circ$, tripling gives cosine $1/2$ each time. By [[triple-angle|the triple-angle identity]], their three distinct cosines are precisely the roots of $8u^3-6u-1=0$. Now [[vietas-general|Vieta’s formulas]] give their product as $1/8$.
+- [[chebyshev-polynomials]]: look for an integer $m$ for which all the angles have the same $\cos(m\theta)$. For $20^\circ,100^\circ,140^\circ$, tripling gives cosine $1/2$ each time. By [[triple-angle|the triple-angle identity]], their three distinct cosines are precisely the roots of $8u^3-6u-1=0$. Now [[vietas-general|Vieta's formulas]] give their product as $1/8$.
 
 ## Common traps
 - When dividing by $\sin d$ or $\sin x$, check the angles that make the divisor zero in the original expression.

@@ -77,7 +77,7 @@ for x in (4, 8): f.seg((x, .6), (x, 1.6), "key")
 keep(f)
 
 f = Fig("stripe", "A cube with one stripe that runs over the front, the right side, the back and the left side, all at half the height, so that it closes to a ring.",
-        "A ring over four faces. The top and the bottom don't matter for it.", (-0.2, 1.7, -0.2, 1.6), width=230)
+        "A ring over four faces. The top and the bottom do not matter for it.", (-0.2, 1.7, -0.2, 1.6), width=230)
 V = cube(f); h = .5
 q = lambda x, y: cubept(x, y, h)
 f.seg(q(0, 0), q(1, 0), "key"); f.seg(q(1, 0), q(1, 1), "key"); f.seg(q(1, 1), q(0, 1), "aux"); f.seg(q(0, 1), q(0, 0), "aux")

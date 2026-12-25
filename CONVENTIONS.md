@@ -254,8 +254,9 @@ full proof" button. "Pattern and method anatomy" at the end of this file says wh
   2026-09-27; 303 series were corrected by hand review (a pattern cannot tell a series from a
   pair inside a longer phrase, so there is no gate: "a sum or difference" and "right and up"
   take no comma).
-- **American spellings** in anything you write: `center`, `-ize`. 31 existing write-ups carry British
-  forms; leave those alone rather than sweeping a file.
+- **American spellings** everywhere: `center`, `-ize`, `canceled`. The cards and the textbooks were all brought to
+  them on 2026-12-25 (owner), so fix a British form where you meet one. Contest statements, published titles, and
+  British search words in `keywords` stay as they are.
 - **`### ` subheadings** may split a long section into named parts (First-Step Analysis splits How by the kind of question); they render like a pattern's "Methods to try" label. Only the `##` headings are fixed by the kind's template.
 - **Tables** are a block of `| a | b |` lines, header row first and an optional `|---|---|` row under it; cells take math and [[links]]. Use one when a computation runs in rounds or cases (the step-by-step probability table on First-Step Analysis), and introduce it in prose so the page reads as an explanation, not a list of numbers.
 - **Do not point at the page you are on.** A sentence never refers to its own section or card ("at the end of this section", "as below", "as the figure on this card shows", "(the last kind is handled below)"): the reader is already reading it, and the sections are in order. `scan-conventions.py` flags these phrases ("a sentence pointing at its own section or card").

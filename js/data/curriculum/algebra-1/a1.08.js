@@ -579,7 +579,7 @@ The whole region is a square that stands on a corner ({{ref:fig:diamond}}). Its 
 
 ### Only integer points
 
-Often $x$ and $y$ count something, and only integers are allowed. Then the region is a set of separate points, and a corner with fractions is not allowed any more. It seems natural to round the best corner. This can fail in two ways: the rounded point may lie outside the region, or a point farther away may be better. The value at the best corner is still useful. It is a bound that no integer point can pass.
+Often $x$ and $y$ count something, and only integers are allowed. Then the region is a set of separate points, and a corner with fractions is no longer allowed. It seems natural to round the best corner. This can fail in two ways: the rounded point may lie outside the region, or a point farther away may be better. The value at the best corner is still useful. It is a bound that no integer point can pass.
 
 {{item:c-half}}
 

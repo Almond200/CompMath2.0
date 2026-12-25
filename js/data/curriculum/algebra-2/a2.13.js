@@ -10,7 +10,7 @@ window.MATH_CURRICULUM["algebra-2/A2.13"] = {
 
 {{item:open-exp}}
 
-The coefficients of a polynomial are built from its roots, and the expressions in the roots that the coefficients determine are exactly the __symmetric__ ones: those that do not change when the roots are relabelled. This chapter extends Volume I's quadratics to any degree. It finds symmetric expressions in roots without solving (A2.13.1–A2.13.2), shows how few values determine a polynomial (A2.13.3), restricts roots and factors when the coefficients are integers (A2.13.4–A2.13.5), reads the graph from the factored form (A2.13.6), and builds factorizations that are engineered to exist (A2.13.7).
+The coefficients of a polynomial are built from its roots, and the expressions in the roots that the coefficients determine are exactly the __symmetric__ ones: those that do not change when the roots are relabeled. This chapter extends Volume I's quadratics to any degree. It finds symmetric expressions in roots without solving (A2.13.1–A2.13.2), shows how few values determine a polynomial (A2.13.3), restricts roots and factors when the coefficients are integers (A2.13.4–A2.13.5), reads the graph from the factored form (A2.13.6), and builds factorizations that are engineered to exist (A2.13.7).
 
 ### What you need
 

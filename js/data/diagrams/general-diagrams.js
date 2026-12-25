@@ -1815,7 +1815,7 @@
       });
       parts.push(txt([46, yT + 4], "k", FNT, 13, "end"), txt([46, yB + 5], "3k", FNT, 13, "end"));
       const perm = img.slice().sort().join() === "1,2,3,4,5,6";
-      parts.push(cap(430, 210, `Multiplying 1, 2, …, 6 by 3 mod 7 gives ${img.join(", ")}: the same six numbers in a new order. So the two products agree, 3⁶ · 6! ≡ 6! (mod 7), and cancelling 6! leaves 3⁶ ≡ 1.` + (perm ? "" : " MISMATCH")));
+      parts.push(cap(430, 210, `Multiplying 1, 2, …, 6 by 3 mod 7 gives ${img.join(", ")}: the same six numbers in a new order. So the two products agree, 3⁶ · 6! ≡ 6! (mod 7), and canceling 6! leaves 3⁶ ≡ 1.` + (perm ? "" : " MISMATCH")));
       return wrap(430, 210, parts);
     })()
   };
@@ -3073,7 +3073,7 @@
       parts.push(txt(add(m.pt(1, 0), [-9, 17]), "(1, 0)", GRN, 12, "end"));
       parts.push(seg(m.pt(-1, 9.2), m.pt(7, 9.2), DIM, 1.4), seg(m.pt(-1, 8.5), m.pt(-1, 9.9), DIM, 1.4), seg(m.pt(7, 8.5), m.pt(7, 9.9), DIM, 1.4));
       parts.push(txt(add(m.pt(3, 9.2), [0, -6]), "period 8", DIM, 12));
-      parts.push(cap(430, 252, "A function with f(6 − x) = f(x) and f(2 − x) = −f(x): mirror lines at x = −1, 3, 7 (gold) and centers at x = −3, 1, 5, 9 (green). Neighbouring axes are 4 apart and the graph repeats every 8, twice that gap." + (ok ? "" : " MISMATCH")));
+      parts.push(cap(430, 252, "A function with f(6 − x) = f(x) and f(2 − x) = −f(x): mirror lines at x = −1, 3, 7 (gold) and centers at x = −3, 1, 5, 9 (green). Neighboring axes are 4 apart and the graph repeats every 8, twice that gap." + (ok ? "" : " MISMATCH")));
       return ok ? wrap(430, 252, parts) : "";
     })()
   };
@@ -3358,7 +3358,7 @@
       nodes.forEach(v => parts.push(txt(add(P[v], name[v]), v, DIM, 14)));
       parts.push(txt([x0 + side / 2, y0 + side + 50], k === 0 ? "start" : "after " + k + (k === 1 ? " step" : " steps"), k === 3 ? ACC : FNT, 14));
     }
-    parts.push(cap(W, H, "Walks that start at A on a square with the diagonal AC. Each round, every vertex takes the sum of its neighbours' numbers from the round before; after three steps there are 4 walks back to A and 5 to each other vertex, 19 in all." + (ok ? "" : " MISMATCH")));
+    parts.push(cap(W, H, "Walks that start at A on a square with the diagonal AC. Each round, every vertex takes the sum of its neighbors' numbers from the round before; after three steps there are 4 walks back to A and 5 to each other vertex, 19 in all." + (ok ? "" : " MISMATCH")));
     return wrap(W, H, parts);
   })()];
 
@@ -3405,7 +3405,7 @@
       const col = { corner: GLD, edge: ACC, center: GRN };
       const parts = edges.map(([a, b]) => seg(at[a], at[b], FNT, 1.6));
       nodes.forEach(v => parts.push(walkNode(at[v], R[1][v], col[kind(v)])));
-      parts.push(cap(430, 300, "After one jump, starting anywhere: each pad holds the sum of its neighbours' 1s, its number of neighbours, 2 at a corner, 4 at an edge pad and 6 at the center. Every later round multiplies these by 4." + (ok ? "" : " MISMATCH")));
+      parts.push(cap(430, 300, "After one jump, starting anywhere: each pad holds the sum of its neighbors' 1s, its number of neighbors, 2 at a corner, 4 at an edge pad and 6 at the center. Every later round multiplies these by 4." + (ok ? "" : " MISMATCH")));
       return wrap(430, 300, parts);
     })()
   };

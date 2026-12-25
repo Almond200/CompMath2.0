@@ -57,7 +57,7 @@ keep(f)
 
 # the square of 2013 AIME I 3
 x = (1 + sqrt(1 - 4 / 20)) / 2; y = 1 - x; assert isclose(x * x + y * y, .9); W = 5; k = .68
-f = Fig("square", "The square ABCD is cut by a line through E parallel to BC and a line through F parallel to AB into two shaded squares and two rectangles", "Here $AE=x$ and $EB=y$. (The drawing isn't to scale.)", (-.7, 5.7, -.9, 5.6), width=230)
+f = Fig("square", "The square ABCD is cut by a line through E parallel to BC and a line through F parallel to AB into two shaded squares and two rectangles", "Here $AE=x$ and $EB=y$. (The drawing is not to scale.)", (-.7, 5.7, -.9, 5.6), width=230)
 e = k * W; f.poly([(0, W - e), (e, W - e), (e, W), (0, W)], "ff"); f.poly([(e, 0), (W, 0), (W, W - e), (e, W - e)], "ff")
 polygon(f, [(0, 0), (W, 0), (W, W), (0, W)], "given"); f.seg((e, 0), (e, W), "key"); f.seg((0, W - e), (W, W - e), "key")
 for p, s in (((-.35, -.3), "A"), ((W + .35, -.3), "B"), ((W + .35, W + .3), "C"), ((-.35, W + .3), "D"), ((e, -.4), "E"), ((W + .4, W - e), "F")): put(f, p, s)

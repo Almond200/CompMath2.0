@@ -443,7 +443,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["homothety-monge", "rotation-trick", "reflect-across-the-line", "unfold-the-bounces"] }
     ] },
   { id: "config-triangle-centers", name: "Triangle Center Properties", kind: "configuration", subject: "Recognize",
-    blurb: "What the centers DO, rather than how to find them. Every card here states a property of a triangle center or a relation between two of them — a distance, a ratio, a reflection, a concurrency — which is the form these facts actually arrive in on a contest. 34 cards across 6 groups. Definitions and the radius formulas live in the routes; this is the layer above them.",
+    blurb: "What the centers DO, rather than how to find them. Every card here states a property of a triangle center or a relation between two of them, such as a distance, a ratio, a reflection, or a concurrency. That is the form these facts actually arrive in on a contest. 34 cards across 6 groups. Definitions and the radius formulas live in the routes; this is the layer above them.",
     sections: [
       { title: "The Euler Line & the Nine-Point Circle",
         note: "The spine of the subject: four centers on one line in a fixed ratio, and the circle that carries nine named points. Start here, because most relations between two centers are read off this picture.",
@@ -465,7 +465,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["medial-triangle", "pedal-triangle", "incenter-coordinates", "barycentric-coordinates", "fermat-point"] }
     ] },
   { id: "config-geometry-deep", name: "Deeper Configurations", kind: "configuration", subject: "Recognize",
-    blurb: "The named-configuration catalogue: results that are genuinely lovely and occasionally decisive, but that you will not meet often. Most cards here are of low importance, and many are olympiad-only. 57 cards across 8 groups. Work Geometry Configurations first; this is what is left after it.",
+    blurb: "The named-configuration catalog: results that are genuinely lovely and occasionally decisive, but that you will not meet often. Most cards here are of low importance, and many are olympiad-only. 57 cards across 8 groups. Work Geometry Configurations first; this is what is left after it.",
     sections: [
       { title: "Circle Configurations",
         note: "Named results about points on a circle. Beautiful, and worth knowing exist, but rarely the step a problem is waiting for.",
@@ -515,7 +515,7 @@ window.MATH_BUILTIN_LISTS = [
         ids: ["projected-area-cosine", "cone-formulas", "sphere-formulas", "de-guas-theorem", "cavalieris-principle"] }
     ] },
   { id: "config-lengths", name: "Lengths in a Triangle & Circle", kind: "configuration", subject: "Recognize",
-    blurb: "One page per kind of segment. A problem asking for a length has usually already told you which segment it is — a median, an altitude, a bisector, a tangent, a chord — and each of those has its own formula that the general ones only reproduce the long way. 24 cards across 6 groups.",
+    blurb: "One page per kind of segment. A problem asking for a length has usually already told you which segment it is, such as a median, an altitude, a bisector, a tangent, or a chord. Each of those has its own formula, which the general ones only reproduce the long way. 24 cards across 6 groups.",
     sections: [
       { title: "Cevians in General",
         note: "Any segment from a vertex to the opposite side. Stewart's covers every case, which is exactly why it is worth checking whether the cevian is special first.",

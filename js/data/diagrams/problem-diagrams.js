@@ -643,7 +643,7 @@
       seg(a, b, ACC, 2), seg(a, f, ACC, 2), seg(a, t, ACC, 2), seg(b, f, ACC, 2), seg(b, t, ACC, 2), seg(f, t, ACC, 2),
       ...[a, b, f, t].map(q => dot(q, ACC, 3.5)),
       txt(add(a, [0, 18]), "A", ACC), txt(add(mid(a, b), [6, 16]), "12", DIM, 12.5), txt(add(mid(a, t), [-8, 4]), "h", DIM, 13, "end"),
-      cap(430, 300, "The right prism on a regular hexagon of side 12, height h. The pyramid (blue) has apex A and its three neighbours; the shaded face is the one not containing A." + MM(ok))
+      cap(430, 300, "The right prism on a regular hexagon of side 12, height h. The pyramid (blue) has apex A and its three neighbors; the shaded face is the one not containing A." + MM(ok))
     ]);
   })();
 
@@ -1790,7 +1790,7 @@
     return wrap(430, 290, [
       circ(O, 30 * k, DIM, 2, ACCS), ...small.map(c => circ(c, 10 * k, ACC, 1.8, "var(--bg, #fff)")), ...small.map(c => circ(c, 10 * k, ACC, 1.8)),
       seg(O, onC(O, 30 * k, -30), FNT, 1.3, "4 3"), txt(add(mid(O, onC(O, 30 * k, -30)), [4, -8]), "30", DIM, 12.5),
-      cap(430, 290, "Six equal circles in a ring, each touching its two neighbours and the circle of radius 30; the region inside the big circle and outside the six is shaded." + MM(ok))
+      cap(430, 290, "Six equal circles in a ring, each touching its two neighbors and the circle of radius 30; the region inside the big circle and outside the six is shaded." + MM(ok))
     ]);
   })();
 

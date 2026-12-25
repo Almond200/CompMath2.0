@@ -54,7 +54,7 @@ Check it: $12\cdot2520=30240=360\cdot84$. For three numbers it is false. For $2,
 
 ### Two numbers from their gcd
 
-Divide $360$ and $84$ by their gcd. We get $30$ and $7$, and these have no common factor any more. This is always so.
+Divide $360$ and $84$ by their gcd. We get $30$ and $7$, and these no longer have a common factor. This is always so.
 
 :::theorem thm-gxgy | Splitting off the gcd
 Let $g=\gcd(a,b)$ and write $a=gx$ and $b=gy$. Then $\gcd(x,y)=1$, $\operatorname{lcm}(a,b)=gxy$ and $ab=g^2xy$.
@@ -368,7 +368,7 @@ Every common divisor of two numbers divides their difference. So consecutive int
       essential: ["h-99u", "h-13b", "h-17m", "h-18m", "h-15a"],
       body: String.raw`Two weights of $84$ g and $30$ g are given, as many as we like of each. On a scale with two pans we may put them on both sides. Which differences can we weigh? A weight on the left counts positive and one on the right negative. So the question is: which numbers have the form $84x+30y$ with integers $x$ and $y$?
 
-On an old note we find three lines. In each of them one number cannot be read any more:
+On an old note we find three lines. In each of them one number can no longer be read:
 $$\begin{aligned}84\cdot1+30\cdot\square&=24,\\84\cdot2+30\cdot\square&=42,\\84\cdot2+30\cdot\square&=40.\end{aligned}$$
 In the first line the missing number is $\frac{24-84}{30}=-2$. In the second line it would have to be $-\frac{126}{30}$, which is not an integer. So the line is wrong. But maybe the first number is wrong, and $42$ is possible with another one? Indeed $84\cdot3-30\cdot7=252-210=42$. In the third line no change helps. Both $84$ and $30$ are multiples of $6$, and $40$ is not.
 
@@ -384,7 +384,7 @@ __Proof.__ The number $g$ divides $a$ and $b$, so it divides $ax+by$. In the oth
 
 {{item:ex-06a}}
 
-### No negative numbers any more
+### Without negative numbers
 
 Now all weights must stand on the same side. Then $x\ge0$ and $y\ge0$. The number $18$ was possible, but now it is smaller than both weights, so it is not.
 

@@ -63,7 +63,7 @@ f.seg((-4.7, -4.7), (4.9, 4.9), "aux"); f.dot((1, 2)); f.dot((-1, -2)); put(f, (
 
 # identify
 m = lambda x: -3 / (x + 1) + 2; assert m(0) == -1 and m(2) == 1 and m(-4) == 3 and m(-2) == 5
-f = Fig("match", "A hyperbola with dashed asymptotes x = −1 and y = 2; the right branch rises from below through (0, −1), the left branch rises towards the vertical asymptote", "The dashed asymptotes are $x=-1$ and $y=2$.", (-7.1, 6.3, -4.6, 7.9), width=330)
+f = Fig("match", "A hyperbola with dashed asymptotes x = −1 and y = 2; the right branch rises from below through (0, −1), the left branch rises toward the vertical asymptote", "The dashed asymptotes are $x=-1$ and $y=2$.", (-7.1, 6.3, -4.6, 7.9), width=330)
 axes(f, -6.8, 6, -4.3, 7.7, d=.45); hyp(f, -3, -1, 2, (-6.5, 5.6, -4, 7.3)); f.seg((-1, -4.2), (-1, 7.5), "aux"); f.seg((-6.7, 2), (5.7, 2), "aux"); f.dot((0, -1)); put(f, (2, -1.35), "(0, −1)"); put(f, (-1.8, -.6), "−1"); put(f, (.4, 2.5), "2"); keep(f)
 
 # from the asymptotes

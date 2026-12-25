@@ -4920,7 +4920,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       txt(add(mid(A, C), [10, -2]), "b = 14", DIM, 12, "start"),
       txt([mid(B, C)[0], 305], "a = 13", DIM, 12),
       txt(add(A, [-9, 40]), "\u2220A", ORG, 12, "end"),
-      cap(430, 340, "cot A = (b² + c² − a²) / 4K: the law of cosines over the sine area formula, with the bc cancelling")
+      cap(430, 340, "cot A = (b² + c² − a²) / 4K: the law of cosines over the sine area formula, with the bc canceling")
     ]);
   })()];
 
@@ -5181,7 +5181,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
       ...[I1, I2, I3, I4].map(q => dot(q, ACC, 4.2)),
       ...V.map((v, k) => dot(v, DIM, 4)),
       ...V.map((v, k) => txt(add(add(v, mul(norm(sub(v, O)), 16)), [0, 4]), "ABCD"[k], DIM, 13)),
-      cap(430, 360, "the four incentres are computed independently, one per triangle cut off by a diagonal — and they come out as a rectangle")
+      cap(430, 360, "the four incenters are computed independently, one per triangle cut off by a diagonal — and they come out as a rectangle")
     ]);
   })()];
 
@@ -7270,7 +7270,7 @@ DIAGRAMS["trig-ceva"] = [(() => {
         seg(O, A_, GLD, 1.2), seg(O, C_, GLD, 1.2), seg(O, E_, GLD, 1.2),
         poly(V, DIM, 2), dot(O, DIM, 3), txt(add(O, [10, 16]), "O", DIM, 12),
         lab(A_, "A", DIM), lab(B_, "B", DIM), lab(C_, "C", DIM), lab(D_, "D", DIM), lab(E_, "E", DIM), lab(F_, "F", DIM),
-        cap(430, 300, "The long diagonals (dashed) cut the hexagon into six equilateral triangles, and each pair of neighbours forms a rhombus. Triangle ACE (gold) is made of the halves AOC, COE and EOA of three such rhombi, so it is half the hexagon; each corner triangle such as ABC (blue) is the other half of a rhombus, one sixth of the hexagon." + (ok ? "" : " MISMATCH"))
+        cap(430, 300, "The long diagonals (dashed) cut the hexagon into six equilateral triangles, and each pair of neighbors forms a rhombus. Triangle ACE (gold) is made of the halves AOC, COE and EOA of three such rhombi, so it is half the hexagon; each corner triangle such as ABC (blue) is the other half of a rhombus, one sixth of the hexagon." + (ok ? "" : " MISMATCH"))
       ]);
     })()
   };

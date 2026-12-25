@@ -16,7 +16,7 @@ window.MATH_CONNECTED = {
   ],
   "mean-chain": [
     { id: "am-gm", note: "The AM $\\ge$ GM link, with its equality case." },
-    { id: "weighted-am-gm", note: "AM-GM with unequal weights." },
+    { id: "weighted-am-gm", note: "AM–GM with unequal weights." },
     { id: "power-mean-inequality", note: "The whole chain as one family: $M_p$ increases with $p$." },
     { id: "cauchy-schwarz", note: "QM $\\ge$ AM and AM $\\ge$ HM both follow from it." },
     { id: "jensens-inequality", note: "Each link is Jensen's inequality for a suitable convex function." }
