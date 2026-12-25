@@ -606,7 +606,7 @@ So $96+18=114$ words come before USAMO, and it is in position $115$, choice (D).
     "a-code": {
       kind: "practice", answer: "15600", prompt: "Enter a number.",
       problem: String.raw`How many three-letter codes, using the $26$ letters of the alphabet, have three different letters?`,
-      solution: String.raw`An ordered list of $3$ different letters from $26$: $P(26,3)=26\cdot25\cdot24=15600$.`
+      solution: String.raw`An ordered list of $3$ different letters from $26$: $P(26,3)=26\cdot25\cdot24=15{,}600$.`
     },
     "a-18c": {
       kind: "practice", slug: "2018-calgary-junior-math-contest-1", answer: "18", prompt: "Enter a number.",
@@ -1022,7 +1022,7 @@ Now a tempting count: choose a red card ($3$ ways), a black card ($3$ ways) and 
       title: "Two people who refuse",
       solution: String.raw`We sort by David and Juan. If exactly one of them serves, we choose him in $2$ ways and the other $4$ members from the remaining $12$ men: $2\binom{12}4$. If neither serves, all $5$ come from the $12$ others: $\binom{12}5$. So the number is
 $$2\cdot\frac{12!}{4!\,8!}+\frac{12!}{5!\,7!},$$
-choice (D). With the complement: all committees minus those with both, $\binom{14}5-\binom{12}3=2002-220=1782$. And $2\cdot495+792=1782$, too.`
+choice (D). With the complement: all committees minus those with both, $\binom{14}5-\binom{12}3=2{,}002-220=1{,}782$. And $2\cdot495+792=1{,}782$, too.`
     },
     "ex-00p": {
       kind: "example", slug: "2000-pascal-contest-24",
@@ -1091,7 +1091,7 @@ No other three numbers from $0,1,2$ have the sum $3$. The conditions on the wome
     },
     "d-20u5": {
       kind: "practice", slug: "2020-utah-state-math-contest-junior-5", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The rank for the three cards: $13$ ways, and three of its four cards: $\binom43=4$. The rank for the two cards: $12$ ways, and two of its four cards: $\binom42=6$. So there are $13\cdot4\cdot12\cdot6=3744$ hands, choice (D). The two ranks have different roles, so we do not divide by $2$.`
+      solution: String.raw`The rank for the three cards: $13$ ways, and three of its four cards: $\binom43=4$. The rank for the two cards: $12$ ways, and two of its four cards: $\binom42=6$. So there are $13\cdot4\cdot12\cdot6=3{,}744$ hands, choice (D). The two ranks have different roles, so we do not divide by $2$.`
     },
     "d-15u": {
       kind: "practice", slug: "2015-utah-state-math-contest-junior-29", answer: "A", prompt: "Enter the letter of your choice.",

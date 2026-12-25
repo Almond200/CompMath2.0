@@ -731,7 +731,7 @@ Its values lie in $[0,1]$; $f(80)=0$ since $80\cdot81=18\cdot360$, and $f(35)=1$
       answer: "2018", prompt: "Enter $a+b$.",
       solution: String.raw`By {{ref:thm-dbl}}, $1-\tan^2x=\frac{2\tan x}{\tan2x}$ whenever both tangents are defined. With $x=\left(2^i\right)^\circ$ the product telescopes:
 $$\prod_{i=6}^{2021}\frac{2\tan\left(2^i\right)^\circ}{\tan\left(2^{i+1}\right)^\circ}=2^{2016}\,\frac{\tan64^\circ}{\tan\left(2^{2022}\right)^\circ}.$$
-Now $2^{2022}-2^6=2^6\left(2^{2016}-1\right)$, and $2^{12}-1=4095=45\cdot91$ with $12\mid2016$, so $45\mid2^{2016}-1$ and $180\mid2^{2022}-2^6$. The tangent has period $180^\circ$, so the last fraction is $1$. (No $2^i$ is a multiple of $45$ modulo $180$, so every tangent in the product is defined and nonzero.) The product is $2^{2016}$, and $a+b=2+2016=2018$.`
+Now $2^{2022}-2^6=2^6\left(2^{2016}-1\right)$, and $2^{12}-1=4{,}095=45\cdot91$ with $12\mid2016$, so $45\mid2^{2016}-1$ and $180\mid2^{2022}-2^6$. The tangent has period $180^\circ$, so the last fraction is $1$. (No $2^i$ is a multiple of $45$ modulo $180$, so every tangent in the product is defined and nonzero.) The product is $2^{2016}$, and $a+b=2+2016=2018$.`
     },
     "pp-tel": {
       kind: "practice", proof: true,

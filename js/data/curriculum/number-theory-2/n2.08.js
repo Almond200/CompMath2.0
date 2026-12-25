@@ -324,7 +324,7 @@ Chapter N2.9 finds the fundamental solution of Pell's equation with continued fr
       kind: "practice", slug: "2019-bmt-discrete-math-4",
       answer: "72", prompt: "Enter the number.",
       hints: [String.raw`With the fractions cleared, which product of two linear factors is the equation one step away from?`],
-      solution: String.raw`$35(a+b)=2ab$, so $4ab-70a-70b=0$ and $(2a-35)(2b-35)=1{,}225=5^2\cdot7^2$. Both factors are positive (as in {{ref:thm-recip}}), odd, and below $2\cdot100-35=165$. With $a>b$ the pair is $(2a-35,2b-35)=(49,25)$; the pairs $(245,5)$ and $(1225,1)$ are too large, and $(35,35)$ has $a=b$. So $a=42$, $b=30$, and $a+b=72$.`
+      solution: String.raw`$35(a+b)=2ab$, so $4ab-70a-70b=0$ and $(2a-35)(2b-35)=1{,}225=5^2\cdot7^2$. Both factors are positive (as in {{ref:thm-recip}}), odd, and below $2\cdot100-35=165$. With $a>b$ the pair is $(2a-35,2b-35)=(49,25)$; the pairs $(245,5)$ and $(1{,}225,\ 1)$ are too large, and $(35,35)$ has $a=b$. So $a=42$, $b=30$, and $a+b=72$.`
     },
     "c-frob": {
       kind: "checkpoint",
@@ -421,7 +421,7 @@ For $x$ alone: $x_{k+1}+y_{k+1}\sqrt3$ and $x_{k-1}+y_{k-1}\sqrt3$ are $\left(2+
       kind: "practice",
       problem: String.raw`For how many positive integers $n\le1{,}000$ is $2n^2+1$ a perfect square?`,
       answer: "4", prompt: "Enter the number.",
-      solution: String.raw`$2n^2+1=m^2$ is $m^2-2n^2=1$. Its solutions with $n\ge1$ are exactly the powers of $3+2\sqrt2$ (the descent in the text), with $n=2,12,70,408,2378,\dots$ Four of them are at most $1{,}000$.`
+      solution: String.raw`$2n^2+1=m^2$ is $m^2-2n^2=1$. Its solutions with $n\ge1$ are exactly the powers of $3+2\sqrt2$ (the descent in the text), with $n=2,\ 12,\ 70,\ 408,\ 2{,}378,\ \dots$ Four of them are at most $1{,}000$.`
     },
     "c-egypt": {
       kind: "checkpoint",
@@ -737,7 +737,7 @@ Conversely, suppose $2010=(m-1)q$. Start from $m^q$ and split one term $m^j$ wit
 - $r=3,5$: $y_0=1$ and $y=1,3,\dots,2k+1$ (since $3(2k+1)\le6k+3\le n$): $k+1$ solutions.
 - $r=1$: $y_0=1$ and $y=1,3,\dots,2k-1$ (since $3(2k+1)=6k+3>n$): $k$ solutions.
 
-So there are exactly $2011$ solutions when $k=2010$ and $r\ne1$, that is, $n=12060,12062,12063,12064,12065$, or when $k=2011$ and $r=1$, that is, $n=12{,}067$. The sum is $5\cdot12{,}060+14+12{,}067=72{,}381$.`
+So there are exactly $2011$ solutions when $k=2010$ and $r\ne1$, that is, $n=12{,}060,\ 12{,}062,\ 12{,}063,\ 12{,}064,\ 12{,}065$, or when $k=2011$ and $r=1$, that is, $n=12{,}067$. The sum is $5\cdot12{,}060+14+12{,}067=72{,}381$.`
     }
   },
   review: { title: "Review Problems", items: ["r-ahsme58", "r-lehigh06", "r-ahsme63", "r-ahsme68", "r-amc24", "r-duke15", "r-pumac20", "r-aime26", "r-bmt20", "r-aime84", "r-ahsme89"] },

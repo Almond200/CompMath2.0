@@ -658,7 +658,7 @@ This is Russell's argument again, with one difference: $D$ selects its elements 
     "r-amc04": {
       kind: "practice", slug: "2004-amc-10b-21",
       answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The first progression is $1,4,\dots,6010$ (the numbers $\equiv1\pmod3$), the second $9,16,\dots,14030$ (the numbers $\equiv2\pmod7$ from $9$ on). A common term is $\equiv16\pmod{21}$, lies in both ranges, so between $16$ and $6010$: these are $16+21t$ for $0\le t\le285$, $286$ numbers. So $|S|=2004+2004-286=3722$, choice (A).`
+      solution: String.raw`The first progression is $1,4,\dots,6{,}010$ (the numbers $\equiv1\pmod3$), the second $9,16,\dots,14{,}030$ (the numbers $\equiv2\pmod7$ from $9$ on). A common term is $\equiv16\pmod{21}$, lies in both ranges, so between $16$ and $6{,}010$: these are $16+21t$ for $0\le t\le285$, $286$ numbers. So $|S|=2004+2004-286=3{,}722$, choice (A).`
     },
     "r-aime90": {
       kind: "practice", slug: "1990-aime-1",

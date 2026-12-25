@@ -976,7 +976,7 @@ __By counting.__ With $k$ moves in one direction and $10-k$ in the other, the bu
       answer: "252/1009",
       solution: String.raw`If the angle between $v$ and $w$ is $\alpha\le180^\circ$, then $|v+w|=2\cos\frac\alpha2$, the diagonal of a rhombus with side $1$. The bound squared gives $2+2\cos\alpha\ge2+\sqrt2$, so $\alpha\le45^\circ$.
 
-Fix $v$. The other $2018$ roots are at angles $\frac{360^\circ k}{2019}$ on either side, for $k=1,\dots,1009$. The condition is $k\le\frac{2019}8$, so $k\le252$. The probability is $\dfrac{2\cdot252}{2018}=\boxed{\dfrac{252}{1009}}$.`
+Fix $v$. The other $2018$ roots are at angles $\frac{360^\circ k}{2019}$ on either side, for $k=1,\dots,1{,}009$. The condition is $k\le\frac{2019}8$, so $k\le252$. The probability is $\dfrac{2\cdot252}{2018}=\boxed{\dfrac{252}{1{,}009}}$.`
     },
     "r-chmmc22": {
       kind: "practice",

@@ -1077,7 +1077,7 @@ which is $\frac{29}{31}\cdot\frac{12+264}{435}=\frac{92}{155}$. Then $m+n=247$.`
       kind: "practice", slug: "2012-aime-ii-14",
       answer: "16", prompt: "Enter the remainder.",
       solution: String.raw`The handshake graph is $2$-regular on $9$ labeled vertices, so it is a set of disjoint cycles of lengths at least $3$ adding up to $9$: $9$, $6+3$, $5+4$ or $3+3+3$. As in Section C2.3.6, $k$ labeled vertices form an (undirected) cycle in $\frac{(k-1)!}2$ ways. So
-$$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20{,}160+5040+4536+280=30{,}016,\end{aligned}$$
+$$\begin{aligned}N&=\frac{8!}2+\binom93\cdot1\cdot\frac{5!}2+\binom94\cdot\frac{3!}2\cdot\frac{4!}2+\frac{9!}{3!^3\,3!}\\&=20{,}160+5{,}040+4{,}536+280=30{,}016,\end{aligned}$$
 and the remainder is $16$.`
     },
     "r-hmmtnov19": {
@@ -1176,7 +1176,7 @@ __Equality.__ The count is exact, so any coloring in which fourteen cities have 
 $$x_{uw}\equiv1+x_{vu}+x_{vw}\pmod2,$$
 so $uw$ is marked exactly when $u$ and $w$ have the same label; and $vu$ is marked exactly when $u$ has label $1$, the label of $v$. So the marked edges are exactly the edges inside the two label classes. Conversely, marking all edges inside two classes works: a triangle has all three vertices in one class (three marked edges) or two in one and one in the other (one marked edge).
 
-__The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\binom{2020-a}2$ marked edges, least for $a=1010$: $2\binom{1010}2=1010\cdot1009=1{,}019{,}090$.`
+__The count.__ With classes of sizes $a$ and $2020-a$ there are $\binom a2+\binom{2020-a}2$ marked edges, least for $a=1{,}010$: $2\binom{1{,}010}2=1{,}010\cdot1{,}009=1{,}019{,}090$.`
     },
     "ch-bmt21": {
       kind: "practice", slug: "2021-bmt-discrete-math-10",

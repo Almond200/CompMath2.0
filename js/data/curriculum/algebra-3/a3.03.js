@@ -920,9 +920,9 @@ __Multiply over $i$.__ $K^2=\prod_i\tfrac7{r_i}=\tfrac{7^7}{r_1\cdots r_7}=\tfra
       answer: "1005",
       prompt: "Enter the maximum.",
       hints: [String.raw`What sign does a polynomial with no real roots and positive leading coefficient have at $x=1$?`, String.raw`Which polynomial with alternating signs has a short closed form?`],
-      solution: String.raw`__A bound.__ $p$ has positive leading coefficient and no real roots, so $p(x)>0$ for every $x$. In particular $p(1)>0$. If $k$ coefficients are $-1$, then $p(1)=2011-2k>0$, so $k\le1005$.
+      solution: String.raw`__A bound.__ $p$ has positive leading coefficient and no real roots, so $p(x)>0$ for every $x$. In particular $p(1)>0$. If $k$ coefficients are $-1$, then $p(1)=2011-2k>0$, so $k\le1{,}005$.
 
-__A construction.__ The alternating polynomial $x^{2010}-x^{2009}+\dots-x+1=\dfrac{x^{2011}+1}{x+1}$ has $1005$ minus signs. Its only possible real root would be a real root of $x^{2011}=-1$, namely $x=-1$, but there the polynomial equals $2011$. So $1005$ is attained.`,
+__A construction.__ The alternating polynomial $x^{2010}-x^{2009}+\dots-x+1=\dfrac{x^{2011}+1}{x+1}$ has $1{,}005$ minus signs. Its only possible real root would be a real root of $x^{2011}=-1$, namely $x=-1$, but there the polynomial equals $2011$. So $1{,}005$ is attained.`,
     },
     "ch-pumac16": {
       kind: "practice",

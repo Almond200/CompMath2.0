@@ -712,13 +712,13 @@ $$2009+43+11+5+3+2+4\cdot1=2077.$$`
     "a-12p": {
       kind: "practice", slug: "2012-pumac-division-b-algebra-5", answer: "1995", prompt: "Enter a number.",
       hints: [String.raw`How large is the step from $\frac{k^3}{2012}$ to $\frac{(k+1)^3}{2012}$, and when is it less than $1$?`],
-      solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2107$. So up to $k=26$ each step is less than $1$, and the floors do not jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17{,}576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
+      solution: String.raw`From $k$ to $k+1$ the fraction grows by $\frac{3k^2+3k+1}{2012}$. For $k=25$ the numerator is $1951$, and for $k=26$ it is $2{,}107$. So up to $k=26$ each step is less than $1$, and the floors do not jump over an integer. They start with $0$ and end with $\lfloor\frac{26^3}{2012}\rfloor=\lfloor\frac{17{,}576}{2012}\rfloor=8$. These are $9$ values. From $k=26$ on each step is greater than $1$, and every floor is new. That gives one more value for each $k=27,\dots,2012$, so $1986$ values. Together there are $1995$.`
     },
     "a-15c": {
       kind: "practice", slug: "2015-chmmc-individual-8", answer: "1015055", prompt: "Enter a number.",
       hints: [String.raw`Call the common value $q$. In which interval must $n$ lie?`],
-      solution: String.raw`Let both floors be $q$. Then $n\ge2016q$ and $n<2014(q+1)$. The integers from $2016q$ to $2014q+2013$ are $2014-2q$ numbers, as long as this is positive, so for $q=0,\dots,1006$. Their total is
-$$\begin{aligned}2014+2012+\cdots+2&=2\cdot\frac{1007\cdot1008}2\\&=1{,}015{,}056.\end{aligned}$$
+      solution: String.raw`Let both floors be $q$. Then $n\ge2016q$ and $n<2014(q+1)$. The integers from $2016q$ to $2014q+2013$ are $2014-2q$ numbers, as long as this is positive, so for $q=0,\dots,1{,}006$. Their total is
+$$\begin{aligned}2014+2012+\cdots+2&=2\cdot\frac{1{,}007\cdot1{,}008}2\\&=1{,}015{,}056.\end{aligned}$$
 The number $n=0$ is not positive, so we take away $1$ and get $1{,}015{,}055$.`
     },
     "pf-half": {
@@ -1171,8 +1171,8 @@ With $m$ digits there are $2^m$ such numbers. From $3$ on we need $m\ge2$. For $
       kind: "practice", slug: "2022-duke-math-meet-individual-6", answer: "1173", prompt: "Enter a number.",
       hints: [String.raw`What happens to the binary digits in one step?`],
       solution: String.raw`In base $2$ the step $4x+1$ appends $01$, and $8x+1$ appends $001$. So the last number is a $1$ followed by blocks $01$ and $001$. A number with ten binary digits that starts with $10$ is less than $768$. So the last number has at least eleven digits, a $1$ and ten more. With blocks of length $2$ and $3$ ten digits can be made from five blocks $01$, or from two blocks of each kind. To make the number small, the ones should come as late as possible. So the long blocks come first:
-$$\begin{aligned}1{,}001{,}001\,01\,01_2&=1024+128+16+4+1\\&=1173.\end{aligned}$$
-The number before it is $\frac{1173-1}4=293$, so the game does not end earlier.`
+$$\begin{aligned}10010010101_2&=1{,}024+128+16+4+1\\&=1{,}173.\end{aligned}$$
+The number before it is $\frac{1{,}173-1}4=293$, so the game does not end earlier.`
     },
     "c-18s": {
       kind: "practice", slug: "2018-smt-discrete-5", answer: "4028", prompt: "Enter a number.",
@@ -1381,9 +1381,9 @@ On division by $3$ the numbers $84$ and $27$ leave $0$, $133$ leaves $1$, and $1
     "d-20l": {
       kind: "practice", slug: "2020-lehigh-math-contest-21", answer: "1020101", prompt: "Enter a number.",
       hints: [String.raw`Between $m^2$ and the first integer after it there must be room. When does the upper bound pass $m^2+1$?`],
-      solution: String.raw`The interval begins just above $m^2$. The upper end is $m^2+\frac{2m}{2020}+\frac1{2020^2}$. For $m\le1009$ this is at most $m^2+\frac{2018}{2020}+\frac1{2020^2}$, which is less than $m^2+1$. So there is no integer in the interval. For $m=1010$ it is $m^2+1+\frac1{2020^2}$, so it is greater than $m^2+1$. The lower end is
+      solution: String.raw`The interval begins just above $m^2$. The upper end is $m^2+\frac{2m}{2020}+\frac1{2020^2}$. For $m\le1{,}009$ this is at most $m^2+\frac{2018}{2020}+\frac1{2020^2}$, which is less than $m^2+1$. So there is no integer in the interval. For $m=1{,}010$ it is $m^2+1+\frac1{2020^2}$, so it is greater than $m^2+1$. The lower end is
 $$m^2+\frac{2020}{2021}+\frac1{2021^2}<m^2+1,$$
-because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1{,}020{,}101$.`
+because $\frac1{2021}>\frac1{2021^2}$. So $N=1{,}010^2+1=1{,}020{,}101$.`
     },
     "r-24f": {
       kind: "practice", slug: "2024-fermat-contest-6", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1421,7 +1421,7 @@ because $\frac1{2021}>\frac1{2021^2}$. So $N=1010^2+1=1{,}020{,}101$.`
     },
     "r-19l": {
       kind: "practice", slug: "2019-lehigh-math-contest-19", answer: "1807", prompt: "Enter a number.",
-      solution: String.raw`If $\lfloor\sqrt n\rfloor=k$, then $k^2\le n\le k^2+2k$. In this block $k^2$, $k^2+k$ and $k^2+2k$ are multiples of $k$, so three numbers. $603^2=363609$ is less than $363636$. The blocks $k=1,\dots,602$ are complete and give $1{,}806$. In the last block $363609$ counts, but $363609+603$ is too large. The count is $1{,}807$.`
+      solution: String.raw`If $\lfloor\sqrt n\rfloor=k$, then $k^2\le n\le k^2+2k$. In this block $k^2$, $k^2+k$ and $k^2+2k$ are multiples of $k$, so three numbers. $603^2=363{,}609$ is less than $363{,}636$. The blocks $k=1,\dots,602$ are complete and give $1{,}806$. In the last block $363{,}609$ counts, but $363{,}609+603$ is too large. The count is $1{,}807$.`
     },
     "r-pf": {
       kind: "practice", proof: true,
@@ -1438,10 +1438,10 @@ The number of prizes is $6+9+9+8+8+1=41$.`
     "r-12c": {
       kind: "practice", slug: "2012-chmmc-spring-individual-12", answer: "6975", prompt: "Enter a number.",
       hints: [String.raw`What does each square $j^2$ contribute to the sum, and for which $k$?`],
-      solution: String.raw`Every square $j^2$ with $0\le j\le999$ is counted for exactly one $k$, because $100^3=1000^2$. It contributes $\lfloor\sqrt k\rfloor$. Let this be $i$. Then $i^2\le k<(i+1)^2$, and with $k^3\le j^2<(k+1)^3$ this says $i^6\le j^2<(i+1)^6$, since $k+1\le(i+1)^2$. So $i^3\le j<(i+1)^3$, and $i=\lfloor\sqrt[3]j\rfloor$.
+      solution: String.raw`Every square $j^2$ with $0\le j\le999$ is counted for exactly one $k$, because $100^3=1{,}000^2$. It contributes $\lfloor\sqrt k\rfloor$. Let this be $i$. Then $i^2\le k<(i+1)^2$, and with $k^3\le j^2<(k+1)^3$ this says $i^6\le j^2<(i+1)^6$, since $k+1\le(i+1)^2$. So $i^3\le j<(i+1)^3$, and $i=\lfloor\sqrt[3]j\rfloor$.
 
 There are $3i^2+3i+1$ numbers $j$ with this value, and $i$ goes from $1$ to $9$. The sum is
-$$\begin{aligned}\sum_{i=1}^9(3i^3+3i^2+i)&=3\cdot2025+3\cdot285+45\\&=6975.\end{aligned}$$`
+$$\begin{aligned}\sum_{i=1}^9(3i^3+3i^2+i)&=3\cdot2{,}025+3\cdot285+45\\&=6{,}975.\end{aligned}$$`
     },
     "r-16r": {
       kind: "practice", slug: "2016-arml-individual-3", answer: "5/16", prompt: "Enter a fraction.",

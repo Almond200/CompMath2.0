@@ -458,7 +458,7 @@ The points at the border between two rings have the area $0$ and do not matter.`
     },
     "b-08": {
       kind: "practice", slug: "2008-columbus-state-tournament-22", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The expected prize is $\frac{5000}{10{,}000}=0.5$ dollars. With the cost of $1$ dollar it is $-0.5$, choice (E).`
+      solution: String.raw`The expected prize is $\frac{5{,}000}{10{,}000}=0.5$ dollars. With the cost of $1$ dollar it is $-0.5$, choice (E).`
     },
     "b-10": {
       kind: "practice", slug: "2010-columbus-state-tournament-30", answer: "A", prompt: "Enter the letter of your choice.",
@@ -806,7 +806,7 @@ choice (C). One round of both players is the trial here. In other words, only th
     },
     "h-16c": {
       kind: "practice", slug: "2016-cmimc-combinatorics-2", answer: "4825", prompt: "Enter a number.",
-      solution: String.raw`Each person ends with heads with $\frac34$. So $\left(\frac34\right)^6=\frac{729}{4096}$, and $m+n=4825$.`
+      solution: String.raw`Each person ends with heads with $\frac34$. So $\left(\frac34\right)^6=\frac{729}{4{,}096}$, and $m+n=4{,}825$.`
     },
     "h-10d": {
       kind: "practice", slug: "2010-duke-math-meet-individual-3", answer: "5/13", prompt: "Enter a fraction.",
@@ -912,7 +912,7 @@ So $m+n=28$.`
       hints: [String.raw`What is the probability that Marko moves up in one given second and right in another one? And that he does both in the same second?`],
       solution: String.raw`Let $X_i$ be $1$ if Marko moves right in second $i$, and $Y_j$ be $1$ if he moves up in second $j$. Then $A\cdot B$ is the sum of all products $X_iY_j$. There are $2019^2$ of them.
 
-$X_i$ is $1$ with $\frac29+\frac49=\frac23$, and the same holds for $Y_j$. For $i\ne j$ the seconds are independent, so $X_iY_j=1$ with $\frac49$. For $i=j$ he must move both right and up, and that also has the probability $\frac49$. So the expected value is $2019^2\cdot\frac49=(2\cdot673)^2=1346^2=1{,}811{,}716$.`
+$X_i$ is $1$ with $\frac29+\frac49=\frac23$, and the same holds for $Y_j$. For $i\ne j$ the seconds are independent, so $X_iY_j=1$ with $\frac49$. For $i=j$ he must move both right and up, and that also has the probability $\frac49$. So the expected value is $2019^2\cdot\frac49=(2\cdot673)^2=1{,}346^2=1{,}811{,}716$.`
     },
     "ch-15": {
       kind: "practice", slug: "2015-pumac-division-a-combinatorics-4", answer: "308253", prompt: "Enter a number.",
@@ -923,7 +923,7 @@ The first three digits are a random set of three numbers from $1$ to $9$ in orde
 
 The last three digits read backward are $a\le b\le c$. Then $a,b+1,c+2$ are three different numbers from $1$ to $11$. In the same way their averages are $3$, $6$ and $9$. So $a,b,c$ have the averages $3,5,7$. The digits in the number are $c,b,a$.
 
-The average is $250{,}000+50{,}000+7500+700+50+3=308{,}253$.`
+The average is $250{,}000+50{,}000+7{,}500+700+50+3=308{,}253$.`
     },
     "ch-18": {
       kind: "practice", slug: "2018-smt-discrete-7", answer: "2019/1001", prompt: "Enter a fraction.",

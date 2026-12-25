@@ -242,7 +242,7 @@ Chapter N2.8 combines these tools with bounding and factoring for harder Diophan
       q: String.raw`Exactly one of these numbers is not a difference of two squares of integers. Which?`,
       choices: [String.raw`$2022$`, String.raw`$2023$`, String.raw`$2024$`, String.raw`$2025$`],
       answer: "A",
-      solution: String.raw`$2022\equiv2\pmod4$, so it is not one ({{ref:thm-diff}}). The others are: $2023=1012^2-1011^2$, $2024=507^2-505^2$, $2025=45^2-0^2$.`
+      solution: String.raw`$2022\equiv2\pmod4$, so it is not one ({{ref:thm-diff}}). The others are: $2023=1{,}012^2-1{,}011^2$, $2024=507^2-505^2$, $2025=45^2-0^2$.`
     },
     "ex-aime97": {
       kind: "example", slug: "1997-aime-1",
@@ -494,9 +494,9 @@ The right side is an integer. Since $\sqrt2$, $\sqrt3$ and $\sqrt6$ are irration
     "r-1105": {
       kind: "practice",
       problem: String.raw`Exactly one of these numbers is a sum of two squares of integers. Which?`,
-      choices: [String.raw`$1001$`, String.raw`$1105$`, String.raw`$1155$`, String.raw`$2013$`],
+      choices: [String.raw`$1{,}001$`, String.raw`$1{,}105$`, String.raw`$1{,}155$`, String.raw`$2013$`],
       answer: "B",
-      solution: String.raw`$1001=7\cdot11\cdot13$, $1155=3\cdot5\cdot7\cdot11$ and $2013=3\cdot11\cdot61$ each have a prime $\equiv3\pmod4$ to the first power. But $1105=5\cdot13\cdot17$ has only primes $\equiv1\pmod4$, so it is a sum of two squares ({{ref:thm-two-sq}}); for example $1105=33^2+4^2$.`
+      solution: String.raw`$1{,}001=7\cdot11\cdot13$, $1{,}155=3\cdot5\cdot7\cdot11$ and $2013=3\cdot11\cdot61$ each have a prime $\equiv3\pmod4$ to the first power. But $1{,}105=5\cdot13\cdot17$ has only primes $\equiv1\pmod4$, so it is a sum of two squares ({{ref:thm-two-sq}}); for example $1{,}105=33^2+4^2$.`
     },
     "r-lat": {
       kind: "practice",

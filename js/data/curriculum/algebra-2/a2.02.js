@@ -285,7 +285,7 @@ Chapter A2.3 inverts the exponential function: $\log_bx$ is the exponent to whic
       kind: "checkpoint",
       q: String.raw`For how many integers $n$ with $1\le n\le10$ is $2^n>n^2$?`,
       answer: "7",
-      solution: String.raw`The pairs $(2^n,n^2)$ are $(2,1)$, $(4,4)$, $(8,9)$, $(16,16)$, $(32,25)$, $(64,36)$, $(128,49)$, $(256,64)$, $(512,81)$, $(1024,100)$. The inequality holds for $n=1$ and for $n=5,6,\dots,10$: seven values.`
+      solution: String.raw`The pairs $(2^n,n^2)$ are $(2,1)$, $(4,4)$, $(8,9)$, $(16,16)$, $(32,25)$, $(64,36)$, $(128,49)$, $(256,64)$, $(512,81)$, $(1{,}024,\ 100)$. The inequality holds for $n=1$ and for $n=5,6,\dots,10$: seven values.`
     },
     "c-which": {
       kind: "checkpoint",
@@ -586,7 +586,7 @@ $t=1$ is a root, and $t^3-19t^2+50t-32=(t-1)(t^2-18t+32)=(t-1)(t-2)(t-16)$. All 
     "r-umd13": {
       kind: "practice", slug: "2013-umd-hsmc-part-i-14",
       answer: "C", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Bound $10^{10^n}$ by powers of $2$: since $2^3<10<2^4$, we have $2^{3\cdot10^n}<10^{10^n}<2^{4\cdot10^n}$. If $2^{2^n}\le3\cdot10^n$, the inequality holds; if $2^{2^n}\ge4\cdot10^n$, it fails. For $n=1,2,3$, $2^{2^n}=4,16,256$ is at most $30,300,3000$: it holds. For $n=4$, $2^{16}=65{,}536\ge40{,}000$, and from then on squaring keeps the left side ahead: if $2^{2^n}\ge4\cdot10^n$, then $2^{2^{n+1}}=\left(2^{2^n}\right)^2\ge16\cdot10^{2n}\ge4\cdot10^{n+1}$. So exactly $3$ values: choice (C).`
+      solution: String.raw`Bound $10^{10^n}$ by powers of $2$: since $2^3<10<2^4$, we have $2^{3\cdot10^n}<10^{10^n}<2^{4\cdot10^n}$. If $2^{2^n}\le3\cdot10^n$, the inequality holds; if $2^{2^n}\ge4\cdot10^n$, it fails. For $n=1,2,3$, $2^{2^n}=4,16,256$ is at most $30,\ 300,\ 3{,}000$: it holds. For $n=4$, $2^{16}=65{,}536\ge40{,}000$, and from then on squaring keeps the left side ahead: if $2^{2^n}\ge4\cdot10^n$, then $2^{2^{n+1}}=\left(2^{2^n}\right)^2\ge16\cdot10^{2n}\ge4\cdot10^{n+1}$. So exactly $3$ values: choice (C).`
     },
     "r-amc18": {
       kind: "practice", slug: "2018-amc-10a-14",

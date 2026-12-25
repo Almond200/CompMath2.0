@@ -1092,11 +1092,11 @@ The ratio is $\frac6{2\sqrt3}=\sqrt3$, choice (B).`
       kind: "practice", slug: "2010-columbus-state-tournament-16", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`The longest segment is the space diagonal. Compare the squares:
 
-- A: $625+1369+16=2010$
-- B: $784+1225+1=2010$
-- C: $529+1225+256=2010$
-- D: $49+361+1600=2010$
-- E: $441+49+1521=2011$
+- A: $625+1{,}369+16=2{,}010$
+- B: $784+1{,}225+1=2{,}010$
+- C: $529+1{,}225+256=2{,}010$
+- D: $49+361+1{,}600=2{,}010$
+- E: $441+49+1{,}521=2{,}011$
 
 Box E wins, choice (E).`
     },
@@ -1444,9 +1444,9 @@ In the side face, $A'N\parallel AC$, so the triangles $AKC$ and $NKA'$ are simil
     "c-dim": {
       kind: "checkpoint",
       q: String.raw`All lengths of a statue are to be made $3$ times as large. The old statue needed $2$ cans of paint and $40$ kg of bronze (it is solid). What does the new one need?`,
-      choices: [String.raw`$6$ cans and $120$ kg`, String.raw`$18$ cans and $1080$ kg`, String.raw`$18$ cans and $360$ kg`, String.raw`$54$ cans and $1080$ kg`],
+      choices: [String.raw`$6$ cans and $120$ kg`, String.raw`$18$ cans and $1{,}080$ kg`, String.raw`$18$ cans and $360$ kg`, String.raw`$54$ cans and $1{,}080$ kg`],
       answer: "B",
-      solution: String.raw`Paint covers an area, so it is multiplied by $3^2=9$, which gives $18$ cans. Bronze fills a volume, so it is multiplied by $3^3=27$, which gives $1080$ kg. Choice (B).`
+      solution: String.raw`Paint covers an area, so it is multiplied by $3^2=9$, which gives $18$ cans. Bronze fills a volume, so it is multiplied by $3^3=27$, which gives $1{,}080$ kg. Choice (B).`
     },
     "ex-marble": {
       kind: "example", slug: "2021-spring-amc-10a-12",

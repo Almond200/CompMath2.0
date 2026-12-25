@@ -435,9 +435,9 @@ __Checking the configuration.__ The similarity also gives $DE\cdot DA=DB^2$, the
 
 __An isosceles trapezoid.__ So $AEDF$ is a cyclic quadrilateral with $DE\parallel AF$: an isosceles trapezoid (Section G2.3.2), and $DF=AE=11$.
 
-__Similar triangles at $P$.__ $PD$ is tangent to $\omega$ and $PEF$ is a secant, so triangles $PDE$ and $PFD$ share the angle at $P$, and $\angle PDE=\angle PFD$ (the {{ref:thm-tc}} again, on chord $DE$). Hence $\dfrac{PD}{PF}=\dfrac{PE}{PD}=\dfrac{DE}{FD}=\dfrac{10}{11}$. With $PE=x$: $PD=\tfrac{11}{10}x$ and $PF=\tfrac{121}{100}x$, and $PF-PE=EF=20$ gives $\tfrac{21}{100}x=20$, so $x=\tfrac{2000}{21}$.
+__Similar triangles at $P$.__ $PD$ is tangent to $\omega$ and $PEF$ is a secant, so triangles $PDE$ and $PFD$ share the angle at $P$, and $\angle PDE=\angle PFD$ (the {{ref:thm-tc}} again, on chord $DE$). Hence $\dfrac{PD}{PF}=\dfrac{PE}{PD}=\dfrac{DE}{FD}=\dfrac{10}{11}$. With $PE=x$: $PD=\tfrac{11}{10}x$ and $PF=\tfrac{121}{100}x$, and $PF-PE=EF=20$ gives $\tfrac{21}{100}x=20$, so $x=\tfrac{2{,}000}{21}$.
 
-__The perimeter.__ $PD+PF+DF=\tfrac{2200}{21}+\tfrac{2420}{21}+11=220+11=231$.
+__The perimeter.__ $PD+PF+DF=\tfrac{2{,}200}{21}+\tfrac{2{,}420}{21}+11=220+11=231$.
 
 {{fig:p-gmy24}}`
     },

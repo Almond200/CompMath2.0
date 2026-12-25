@@ -474,9 +474,9 @@ __Combine.__ $x\equiv1\pmod{77}$ and $x\equiv11\pmod{13}$: $x=1+77t$ with $77\eq
       kind: "practice",
       slug: "2000-aime-i-11",
       answer: "248",
-      solution: String.raw`__The fractions.__ $1000=2^3\cdot5^3$. If $a$ and $b$ are coprime, each prime divides at most one of them, so $\frac ab=2^x5^y$ with $-3\le x,y\le3$, and each such $(x,y)$ comes from exactly one pair $(a,b)$.
+      solution: String.raw`__The fractions.__ $1{,}000=2^3\cdot5^3$. If $a$ and $b$ are coprime, each prime divides at most one of them, so $\frac ab=2^x5^y$ with $-3\le x,y\le3$, and each such $(x,y)$ comes from exactly one pair $(a,b)$.
 
-__Factor.__ $S=\sum_x2^x\sum_y5^y=\left(15+\tfrac78\right)\left(156+\tfrac{31}{125}\right)=\frac{127}8\cdot\frac{19{,}531}{125}=\frac{2{,}480{,}437}{1000}$.
+__Factor.__ $S=\sum_x2^x\sum_y5^y=\left(15+\tfrac78\right)\left(156+\tfrac{31}{125}\right)=\frac{127}8\cdot\frac{19{,}531}{125}=\frac{2{,}480{,}437}{1{,}000}$.
 
 Then $S/10=248.04\ldots$, so the answer is $\boxed{248}$.`
     },
@@ -537,7 +537,7 @@ __Add.__ $1-5-6-6-4-5-6+2+4+3=-22$, so the absolute value is $\boxed{22}$.`
     "c-blocks": {
       kind: "checkpoint",
       answer: "62",
-      q: String.raw`How many different values does $\lfloor1{,}000/d\rfloor$ take for $d=1,2,\dots,1000$?`,
+      q: String.raw`How many different values does $\lfloor1{,}000/d\rfloor$ take for $d=1,2,\dots,1{,}000$?`,
       solution: String.raw`$s=31$, and $s^2+s=992\le1{,}000$, so the values are $1,\dots,31$ and the $31$ different values $\lfloor1{,}000/d\rfloor$ for $d\le31$, the smallest of which is $\lfloor1{,}000/31\rfloor=32$. That is $\boxed{62}$.`
     },
     "p-lehigh25": {
@@ -789,7 +789,7 @@ Each maximum is strict, so $N=2^3\cdot3^2\cdot5\cdot7=2520$ is unique, and its d
       kind: "practice",
       slug: "2013-lehigh-math-contest-35",
       answer: "14365",
-      solution: String.raw`__Shapes.__ $2107=7^2\cdot43$. The exponent lists $(e_i)$ come from writing $2107$ as a product of factors $e_i+1$, and $\tau\left(n^2\right)=\prod(2e_i+1)$.
+      solution: String.raw`__Shapes.__ $2{,}107=7^2\cdot43$. The exponent lists $(e_i)$ come from writing $2{,}107$ as a product of factors $e_i+1$, and $\tau\left(n^2\right)=\prod(2e_i+1)$.
 
 __Splitting helps.__ For factors $x,y\ge2$, $(2x-1)(2y-1)=4xy-2x-2y+1\ge2xy-1$, since $2xy-2x-2y+2=2(x-1)(y-1)\ge0$. So splitting a factor $e+1=xy$ never lowers the count, and the finest factorization $7\cdot7\cdot43$ wins.
 
@@ -939,7 +939,7 @@ $$\begin{aligned}f(n)-f(n-1)&=\sum_{k\mid n}\varphi(k)\left(\frac{2n}k-1\right)\
 
 __Gcd classes.__ $\sum_{k\mid n}\varphi(k)\,\frac nk=\sum_{i\le n}\gcd(i,n)$, which at $p^e$ is $(e+1)p^e-ep^{e-1}$, and at a prime $2p-1$.
 
-__At $2019=3\cdot673$.__ $(2\cdot3-1)(2\cdot673-1)=5\cdot1345=6725$, and the answer is $2\cdot6725-2019=\boxed{11{,}431}$.`
+__At $2019=3\cdot673$.__ $(2\cdot3-1)(2\cdot673-1)=5\cdot1{,}345=6{,}725$, and the answer is $2\cdot6{,}725-2019=\boxed{11{,}431}$.`
     },
     "e-hmmt19": {
       kind: "example",

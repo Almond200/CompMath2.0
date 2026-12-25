@@ -307,7 +307,7 @@ By {{ref:beatty}} the missing integers are exactly the numbers $\left\lfloor n\l
     "p-root3": {
       kind: "practice", answer: "423", prompt: "Enter a number.",
       title: "Counting the gaps",
-      problem: String.raw`How many of the integers $1,2,\dots,1000$ are not of the form $\left\lfloor n\sqrt3\right\rfloor$ for a positive integer $n$?`,
+      problem: String.raw`How many of the integers $1,2,\dots,1{,}000$ are not of the form $\left\lfloor n\sqrt3\right\rfloor$ for a positive integer $n$?`,
       solution: String.raw`It is enough to count the terms that do occur. We have $\left\lfloor n\sqrt3\right\rfloor\le1{,}000$ exactly when $n\sqrt3<1{,}001$, that is, $3n^2<1{,}002{,}001$, or $n^2\le334{,}000$. Since $577^2=332{,}929$ and $578^2=334{,}084$, there are $577$ such $n$. The terms are different because $\sqrt3>1$. So $1{,}000-577=423$ integers are missing.
 
 As a check, the partner is $\beta=\frac{\sqrt3}{\sqrt3-1}=\frac{3+\sqrt3}2\approx2.366$, and $\frac{1{,}001}\beta\approx423.1$.`
@@ -318,9 +318,9 @@ As a check, the partner is $\beta=\frac{\sqrt3}{\sqrt3-1}=\frac{3+\sqrt3}2\appro
       problem: String.raw`Let $a_n=\left\lfloor n\alpha\right\rfloor$ with $\alpha=\frac{1+\sqrt5}2$, and let $b_n=a_n+n$. The pairs $(a_n,b_n)$ begin with $(1,2),(3,5),(4,7),(6,10)$. For which $n$ is $2026$ equal to $a_n$ or $b_n$?`,
       solution: String.raw`Since $\alpha^2=\alpha+1$, we have $b_n=\lfloor n(\alpha+1)\rfloor=\left\lfloor n\alpha^2\right\rfloor$, and $\frac1\alpha+\frac1{\alpha^2}=\frac{\alpha+1}{\alpha^2}=1$. So by {{ref:beatty}} exactly one of the two cases occurs, for exactly one $n$.
 
-If $a_n=2026$, then $\frac{2026}\alpha<n<\frac{2027}\alpha$. With $\frac1\alpha=0.6180340\dots$ the bounds are $1252.14$ and $1252.75$, and no integer lies between them. So $b_n=2026$, and $\frac{2026}{\alpha^2}<n<\frac{2027}{\alpha^2}$. With $\frac1{\alpha^2}=0.3819660\dots$ the bounds are $773.86$ and $774.25$. So $n=774$.
+If $a_n=2026$, then $\frac{2026}\alpha<n<\frac{2027}\alpha$. With $\frac1\alpha=0.6180340\dots$ the bounds are $1{,}252.14$ and $1{,}252.75$, and no integer lies between them. So $b_n=2026$, and $\frac{2026}{\alpha^2}<n<\frac{2027}{\alpha^2}$. With $\frac1{\alpha^2}=0.3819660\dots$ the bounds are $773.86$ and $774.25$. So $n=774$.
 
-Check: $774\alpha=1252.35\dots$, so $a_{774}=1252$ and $b_{774}=1252+774=2026$.`
+Check: $774\alpha=1{,}252.35\dots$, so $a_{774}=1{,}252$ and $b_{774}=1{,}252+774=2026$.`
     },
     "p-partner": {
       kind: "practice", answer: "\\frac{\\sqrt{13}-1}{2}", prompt: "Enter an exact value.",
@@ -377,7 +377,7 @@ The denominators went $10,7,3,1$, the remainders of the Euclidean algorithm on $
       kind: "example",
       slug: "2011-lehigh-math-contest-37",
       answer: "363636",
-      solution: String.raw`$[.729n]=\left\lfloor\frac{729n}{1{,}000}\right\rfloor$, and $\gcd(729,1000)=1$ because $729=3^6$. Part 4 of {{ref:floorsum}} with $a=729$, $m=1{,}000$, $d=1$ gives
+      solution: String.raw`$[.729n]=\left\lfloor\frac{729n}{1{,}000}\right\rfloor$, and $\gcd(729,\ 1{,}000)=1$ because $729=3^6$. Part 4 of {{ref:floorsum}} with $a=729$, $m=1{,}000$, $d=1$ gives
 $$\sum_{n=1}^{999}\left\lfloor\frac{729n}{1{,}000}\right\rfloor=\frac{728\cdot999}2=\boxed{363{,}636}.$$
 The sum runs over exactly one period, $n=0,\dots,999$, with the term $n=0$ equal to $0$.`
     },
@@ -391,10 +391,10 @@ The sum runs over exactly one period, $n=0,\dots,999$, with the term $n=0$ equal
       kind: "example",
       slug: "2025-lehigh-math-contest-14",
       answer: "100010",
-      solution: String.raw`__Inverse functions.__ Let $g(x)=x^{3/2}$ on $[0,100]$. It is increasing with $g(0)=0$ and $g(100)=1000$, and $g^{-1}(y)=y^{2/3}$. The terms with $i=0$ are $0$, so the expression is
+      solution: String.raw`__Inverse functions.__ Let $g(x)=x^{3/2}$ on $[0,100]$. It is increasing with $g(0)=0$ and $g(100)=1{,}000$, and $g^{-1}(y)=y^{2/3}$. The terms with $i=0$ are $0$, so the expression is
 $$\sum_{i=1}^{100}\lfloor g(i)\rfloor+\sum_{j=1}^{1000}\left\lfloor g^{-1}(j)\right\rfloor.$$
 
-__Part 5.__ By part 5 of {{ref:floorsum}} it equals $100\cdot1000+L$, where $L$ counts the $i$ from $1$ to $100$ with $i^{3/2}$ an integer. That happens exactly when $i$ is a perfect square, $i=1,4,\dots,100$, so $L=10$. The value is $\boxed{100{,}010}$.`
+__Part 5.__ By part 5 of {{ref:floorsum}} it equals $100\cdot1{,}000+L$, where $L$ counts the $i$ from $1$ to $100$ with $i^{3/2}$ an integer. That happens exactly when $i$ is a perfect square, $i=1,4,\dots,100$, so $L=10$. The value is $\boxed{100{,}010}$.`
     },
     "p-gcd": {
       kind: "practice",

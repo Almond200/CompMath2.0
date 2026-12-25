@@ -833,13 +833,13 @@ For $r=1$ this is $5=S_1$. The answer is choice (C).`
     },
     "p-97a": {
       kind: "practice", slug: "1997-ahsme-20", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Let $a$ be the first integer. The sum is $100a+(1+2+\dots+99)=100a+4950$. So it ends in the digits $50$. This is true only for (A). There $a=\frac{1627384950-4950}{100}=16{,}273{,}800$ is a positive integer.`
+      solution: String.raw`Let $a$ be the first integer. The sum is $100a+(1+2+\dots+99)=100a+4{,}950$. So it ends in the digits $50$. This is true only for (A). There $a=\frac{1{,}627{,}384{,}950-4{,}950}{100}=16{,}273{,}800$ is a positive integer.`
     },
     "p-90a": {
       kind: "practice", slug: "1990-ahsme-13", answer: "E", prompt: "Enter the letter of your choice.",
       solution: String.raw`$X$ takes the values $5,7,9,\dots$ After $n$ rounds $X=3+2n$, and $S$ is the sum of these $n$ numbers:
 $$S=n\cdot\frac{5+(3+2n)}2=n(n+4).$$
-For $n=98$ this is $98\cdot102=9{,}996$, which is too small. For $n=99$ it is $99\cdot103>10000$. So the computer prints $X=3+2\cdot99=201$, choice (E).`
+For $n=98$ this is $98\cdot102=9{,}996$, which is too small. For $n=99$ it is $99\cdot103>10{,}000$. So the computer prints $X=3+2\cdot99=201$, choice (E).`
     },
     "p-05f": {
       kind: "practice", slug: "2005-fermat-contest-24", answer: "C", prompt: "Enter the letter of your choice.",
@@ -961,7 +961,7 @@ This works because an exponent $n=k\cdot m$ gives $a^n=(a^k)^m$. Then {{ref:thm-
     },
     "g-59a": {
       kind: "practice", slug: "1959-ahsme-12", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Add $k$. We need $(50+k)^2=(20+k)(100+k)$, so $2500+100k=2000+120k$ and $k=25$. The numbers are $45,75,125$ with the ratio $\frac53$, choice (A).`
+      solution: String.raw`Add $k$. We need $(50+k)^2=(20+k)(100+k)$, so $2{,}500+100k=2{,}000+120k$ and $k=25$. The numbers are $45,75,125$ with the ratio $\frac53$, choice (A).`
     },
     "g-09a": {
       kind: "practice", slug: "2009-amc-10a-9", answer: "B", prompt: "Enter the letter of your choice.",
@@ -1098,9 +1098,9 @@ There is a shortcut. The sum of the coefficients of a polynomial is its value fo
 $$8k^3-(8k^3-12k^2+6k-1)=12k^2-6k+1.$$
 Now add with the formulas for $n=9$:
 $$\begin{aligned}\sum_{k=1}^9k^2&=\frac{9\cdot10\cdot19}6=285,\\\sum_{k=1}^9k&=45.\end{aligned}$$
-The value is $12\cdot285-6\cdot45+9=3159$, choice (D).
+The value is $12\cdot285-6\cdot45+9=3{,}159$, choice (D).
 
-Another way uses the sum of cubes. All cubes up to $18^3$ have the sum $171^2$. The even ones have the sum $8\cdot45^2$ and are added, the odd ones are subtracted. So the value is $2\cdot8\cdot45^2-171^2=32{,}400-29{,}241=3159$.`
+Another way uses the sum of cubes. All cubes up to $18^3$ have the sum $171^2$. The even ones have the sum $8\cdot45^2$ and are added, the odd ones are subtracted. So the value is $2\cdot8\cdot45^2-171^2=32{,}400-29{,}241=3{,}159$.`
     },
     "t-85j": {
       kind: "practice", slug: "1985-ajhsme-9", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1635,7 +1635,7 @@ Since $a<c$, we have $a=-2c$. Then $c$ is positive and $b=\frac{a+c}2=-\frac c2$
     },
     "r-08l": {
       kind: "practice", slug: "2008-lehigh-math-contest-11", answer: "1004", prompt: "Enter a number.",
-      solution: String.raw`Take pairs $1-2,3-4,\dots$ So $S_n=-\frac n2$ for even $n$, and $S_n=S_{n-1}+n=\frac{n+1}2$ for odd $n$. The sums are $1,-1,2,-2,3,-3,\dots$ Up to $S_{2006}$ they cancel in pairs. The last one remains: $S_{2007}=1004$.`
+      solution: String.raw`Take pairs $1-2,3-4,\dots$ So $S_n=-\frac n2$ for even $n$, and $S_n=S_{n-1}+n=\frac{n+1}2$ for odd $n$. The sums are $1,-1,2,-2,3,-3,\dots$ Up to $S_{2006}$ they cancel in pairs. The last one remains: $S_{2007}=1{,}004$.`
     },
     "r-18f": {
       kind: "practice", slug: "2018-fermat-contest-21", answer: "E", prompt: "Enter the letter of your choice.",

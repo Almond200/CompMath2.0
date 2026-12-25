@@ -469,11 +469,11 @@ __The last term.__ $g(256)=1$, so the total is $\boxed{577}$.`
       slug: "2020-hmmt-february-combinatorics-5",
       answer: "10.976",
       hints: [String.raw`What is the total length of all the intervals at each depth of the splitting?`],
-      solution: String.raw`__Double count.__ The pairs (interval, integer in it) number $\sum_{I\in S}|I|$, so the expected number of intervals containing $i$ is $\frac1{1000}\sum|I|$.
+      solution: String.raw`__Double count.__ The pairs (interval, integer in it) number $\sum_{I\in S}|I|$, so the expected number of intervals containing $i$ is $\frac1{1{,}000}\sum|I|$.
 
-__By depth.__ Each split cuts an interval into two whose sizes differ by at most one, so the intervals at depth $d$ have sizes $\lfloor1000/2^d\rfloor$ or $\lceil1000/2^d\rceil$. At depth $8$ the sizes are $3$ or $4$, so every interval splits again and the intervals at depth $9$ cover all $1000$ integers, with sizes $1$ or $2$. So the depths $0$ to $9$ each contribute $1000$. At depth $9$ there are $512$ intervals of total length $1000$: $488$ of size $2$ and $24$ of size $1$. Only the $488$ of size $2$ split, contributing $976$ at depth $10$.
+__By depth.__ Each split cuts an interval into two whose sizes differ by at most one, so the intervals at depth $d$ have sizes $\lfloor1{,}000/2^d\rfloor$ or $\lceil1{,}000/2^d\rceil$. At depth $8$ the sizes are $3$ or $4$, so every interval splits again and the intervals at depth $9$ cover all $1{,}000$ integers, with sizes $1$ or $2$. So the depths $0$ to $9$ each contribute $1{,}000$. At depth $9$ there are $512$ intervals of total length $1{,}000$: $488$ of size $2$ and $24$ of size $1$. Only the $488$ of size $2$ split, contributing $976$ at depth $10$.
 
-__The answer.__ $\sum|I|=10\cdot1000+976=10{,}976$, and the expected number is $\boxed{10.976}$.`
+__The answer.__ $\sum|I|=10\cdot1{,}000+976=10{,}976$, and the expected number is $\boxed{10.976}$.`
     },
     "e-signed": {
       kind: "example",
@@ -638,7 +638,7 @@ __The power of two.__ The factor $\frac7{37}$ is odd over odd, so $m$ is the exp
       solution: String.raw`__The order.__ Let $a_1=(0,0)$, $b_1=(4,4)$, $a_2=(2,0)$, $b_2=(6,4)$ ({{ref:fig:hmmt14}}). All the paths stay in the strip $0\le y\le4$. A path from $a_2$ to $b_1$ runs from the bottom edge of the strip to the top edge, so it cuts the strip into a left part and a right part; a path from $a_1$ to $b_2$ starts in the left part and ends in the right part, so the two meet, at a lattice point. Here a path is a sequence of lattice points, so sharing a point means sharing a lattice point.
 
 __The determinant.__ By {{ref:planar}},
-$$\begin{aligned}D&=e(a_1,b_1)e(a_2,b_2)-e(a_1,b_2)e(a_2,b_1)\\&=\binom84\binom84-\binom{10}4\binom62\\&=4900-210\cdot15=\boxed{1750}.\end{aligned}$$`
+$$\begin{aligned}D&=e(a_1,b_1)e(a_2,b_2)-e(a_1,b_2)e(a_2,b_1)\\&=\binom84\binom84-\binom{10}4\binom62\\&=4{,}900-210\cdot15=\boxed{1{,}750}.\end{aligned}$$`
     },
     "e-rotate": {
       kind: "example",

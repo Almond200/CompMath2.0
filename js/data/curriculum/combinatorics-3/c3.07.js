@@ -288,8 +288,8 @@ $$\begin{aligned}&2\cdot81+2\cdot16+6\cdot9+12\cdot4\\&\quad+(30+54+126+240+504)
       solution: String.raw`__The classes.__ A chord is a subset of the $12$ pitches, a binary word on a ring of $12$, and transpositions are the rotations. Count all subsets up to rotation, then remove the empty set and the singletons, which form one class each.
 
 __The fixed counts.__ By {{ref:rings}}, rotation by $r$ fixes $2^{\gcd(r,12)}$ subsets. The number of $r$ with $\gcd(r,12)=g$ is $\varphi(\frac{12}g)$, so the sum of the fixed counts is
-$$\begin{aligned}&2^{12}+2^6+2\cdot2^4+2\cdot2^3+2\cdot2^2+4\cdot2\\&\quad=4096+64+32+16+8+8=4224.\end{aligned}$$
-By {{ref:burnside}} there are $\frac{4224}{12}=352$ classes, and $352-2=\boxed{350}$ chords. {{ref:fig:pitches}} shows a chord and one of its transpositions.
+$$\begin{aligned}&2^{12}+2^6+2\cdot2^4+2\cdot2^3+2\cdot2^2+4\cdot2\\&\quad=4{,}096+64+32+16+8+8=4{,}224.\end{aligned}$$
+By {{ref:burnside}} there are $\frac{4{,}224}{12}=352$ classes, and $352-2=\boxed{350}$ chords. {{ref:fig:pitches}} shows a chord and one of its transpositions.
 
 {{fig:pitches}}`
     },

@@ -220,12 +220,12 @@ This is the idea of every test. We take away a large multiple that does not matt
 
 ### The last digits
 
-The number $10$ is a multiple of $2$ and $5$, the number $100$ is a multiple of $4$ and $25$, and $1000=8\cdot125$ is a multiple of $8$ and $125$. So for $2$ and $5$ only the last digit matters, for $4$ and $25$ the last two digits, and for $8$ and $125$ the last three.
+The number $10$ is a multiple of $2$ and $5$, the number $100$ is a multiple of $4$ and $25$, and $1{,}000=8\cdot125$ is a multiple of $8$ and $125$. So for $2$ and $5$ only the last digit matters, for $4$ and $25$ the last two digits, and for $8$ and $125$ the last three.
 
 ### The sum of the digits
 
-For $9$ the last digits do not help. But the powers of ten are neighbors of multiples of $9$: $10=9+1$, $100=99+1$, $1000=999+1$. So
-$$\begin{aligned}5274&=5\cdot1000+2\cdot100+7\cdot10+4\\&=(5\cdot999+2\cdot99+7\cdot9)\\&\quad+(5+2+7+4).\end{aligned}$$
+For $9$ the last digits do not help. But the powers of ten are neighbors of multiples of $9$: $10=9+1$, $100=99+1$, $1{,}000=999+1$. So
+$$\begin{aligned}5{,}274&=5\cdot1{,}000+2\cdot100+7\cdot10+4\\&=(5\cdot999+2\cdot99+7\cdot9)\\&\quad+(5+2+7+4).\end{aligned}$$
 The first bracket is a multiple of $9$. The number and its digit sum $18$ leave the same remainder on division by $9$, here $0$. The same is true for $3$, because $3\mid9$.
 
 {{fig:nines}}
@@ -246,7 +246,7 @@ Let $n$ be a positive integer.
 - $n$ is divisible by $11$ exactly when its __alternating digit sum__ is: last digit minus the one before it plus the one before that, and so on.
 :::
 
-__Proof.__ The calculations above work for every number. For the first part $n$ minus its last one, two or three digits is a multiple of $10$, $100$ or $1000$. For the second part $10^k-1$ consists of $k$ nines. If the digits are $d_k$, then $n$ minus its digit sum is a sum of terms $d_k(10^k-1)$, all of them multiples of $9$. For the third part $10^k-1$ is a multiple of $11$ for even $k$, and $10^k+1$ for odd $k$. So $n$ minus the alternating sum is a multiple of $11$. $\square$
+__Proof.__ The calculations above work for every number. For the first part $n$ minus its last one, two or three digits is a multiple of $10$, $100$ or $1{,}000$. For the second part $10^k-1$ consists of $k$ nines. If the digits are $d_k$, then $n$ minus its digit sum is a sum of terms $d_k(10^k-1)$, all of them multiples of $9$. For the third part $10^k-1$ is a multiple of $11$ for even $k$, and $10^k+1$ for odd $k$. So $n$ minus the alternating sum is a multiple of $11$. $\square$
 
 The digit sum does not only tell us whether $9$ divides $n$, it also gives the remainder. For $11$ this works, too, as long as we start at the last digit. If the result is negative, we add $11$ until it is not.
 
@@ -977,9 +977,9 @@ Together there are $50$ numbers, choice (E).`
     },
     "d-06y": {
       kind: "practice", slug: "2006-calgary-junior-math-contest-9", answer: "1002", prompt: "Enter a number.",
-      solution: String.raw`Dividing $1111$ by $11$ gives $101$, and dividing $111{,}111$ by $11$ gives $10{,}101$. In general each pair of ones gives a $1$ in the quotient, and between two neighboring ones of the quotient there is one $0$.
+      solution: String.raw`Dividing $1{,}111$ by $11$ gives $101$, and dividing $111{,}111$ by $11$ gives $10{,}101$. In general each pair of ones gives a $1$ in the quotient, and between two neighboring ones of the quotient there is one $0$.
 
-There are $2006\div2=1003$ pairs. So the quotient has $1003$ ones and $1002$ zeros. The answer is $1002$.`
+There are $2006\div2=1{,}003$ pairs. So the quotient has $1{,}003$ ones and $1{,}002$ zeros. The answer is $1{,}002$.`
     },
     "d-86a": {
       kind: "practice", slug: "1986-ahsme-4", answer: "B", prompt: "Enter the letter of your choice.",
@@ -991,7 +991,7 @@ There are $2006\div2=1003$ pairs. So the quotient has $1003$ ones and $1002$ zer
     },
     "d-19u": {
       kind: "practice", slug: "2019-utah-state-math-contest-junior-14", answer: "E", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The digit sum is $1+3+5+8+0+2+3+7=29$, so $3$, $6$ and $9$ fail. The alternating sum from the right is $7-3+2-0+8-5+3-1=11$. So $11$ is a factor, choice (E). For $7$: $13{,}580{,}237=13{,}580{,}000+237$, and $1358=7\cdot194$, but $237=7\cdot33+6$. So $7$ is not a factor.`
+      solution: String.raw`The digit sum is $1+3+5+8+0+2+3+7=29$, so $3$, $6$ and $9$ fail. The alternating sum from the right is $7-3+2-0+8-5+3-1=11$. So $11$ is a factor, choice (E). For $7$: $13{,}580{,}237=13{,}580{,}000+237$, and $1{,}358=7\cdot194$, but $237=7\cdot33+6$. So $7$ is not a factor.`
     },
     "d-07y": {
       kind: "practice", slug: "2007-calgary-junior-math-contest-8", answer: "5", prompt: "Enter a number.",
@@ -1227,7 +1227,7 @@ So $x=42$, choice (B). Listing the sets would also work, because the pattern rep
       kind: "practice", slug: "2015-utah-state-math-contest-junior-15", answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Whether a number is divisible by $2$, $3$ or $5$ does not change when we add $30$. So look at a block of $30$. The numbers without the factors $2,3,5$ are $1,7,11,13,17,19,23,29$, eight numbers.
 
-We have $1{,}000=33\cdot30+10$. The $33$ blocks give $33\cdot8=264$. The numbers $991,\dots,1000$ behave like $1,\dots,10$, and there we find $1$ and $7$. The total is $266$, choice (B).`
+We have $1{,}000=33\cdot30+10$. The $33$ blocks give $33\cdot8=264$. The numbers $991,\dots,1{,}000$ behave like $1,\dots,10$, and there we find $1$ and $7$. The total is $266$, choice (B).`
     },
     "e-16u": {
       kind: "practice", slug: "2016-utah-state-math-contest-junior-18", answer: "C", prompt: "Enter the letter of your choice.",

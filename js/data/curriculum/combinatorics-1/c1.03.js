@@ -766,7 +766,7 @@ The two circles are different, so there are $2$ bad arrangements, choice (B).
     "ex-17": {
       kind: "example", slug: "2017-bmmt-individual-18",
       title: "At least two in each bin",
-      solution: String.raw`We put $2$ balls into each of the five bins. The other $10$ balls are distributed freely among the $5$ bins, so there are $\binom{14}4=\frac{14\cdot13\cdot12\cdot11}{24}=1001$ ways.`
+      solution: String.raw`We put $2$ balls into each of the five bins. The other $10$ balls are distributed freely among the $5$ bins, so there are $\binom{14}4=\frac{14\cdot13\cdot12\cdot11}{24}=1{,}001$ ways.`
     },
     "ex-14": {
       kind: "example", slug: "2014-lehigh-math-contest-32",
@@ -810,7 +810,7 @@ __Directly.__ For a fixed $a$ there are $11-a$ lists, because $b$ can be anythin
     },
     "c-07": {
       kind: "practice", slug: "2007-columbus-state-tournament-31", answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$\binom{2009}2=\frac{2009\cdot2008}2=2009\cdot1004=2{,}017{,}036$, choice (B).`
+      solution: String.raw`$\binom{2009}2=\frac{2009\cdot2008}2=2009\cdot1{,}004=2{,}017{,}036$, choice (B).`
     },
     "c-24": {
       kind: "practice", slug: "2024-mbmt-upper-counting-5", answer: "286", prompt: "Enter a number.",
@@ -996,7 +996,7 @@ No integer is counted twice, because two blocks $178$ do not fit into five digit
     },
     "d-98": {
       kind: "practice", slug: "1998-umd-hsmc-part-i-16", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`We write the numbers from $0$ to $999$ with three digits. Without a $7$ there are $9^3=729$. So $1000-729=271$ numbers have at least one $7$, and $0$ is not among them. This lies between $225$ and $275$, choice (D).`
+      solution: String.raw`We write the numbers from $0$ to $999$ with three digits. Without a $7$ there are $9^3=729$. So $1{,}000-729=271$ numbers have at least one $7$, and $0$ is not among them. This lies between $225$ and $275$, choice (D).`
     },
     "d-16": {
       kind: "practice", slug: "2016-mbmt-upper-counting-5", answer: "513", prompt: "Enter a number.",

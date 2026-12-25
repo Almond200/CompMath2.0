@@ -627,7 +627,7 @@ Now $\operatorname{lcm}(2,c)=42$, so $c$ is $21$ or $42$. Since $\gcd(30,c)=3$, 
     },
     "a-18b": {
       kind: "practice", slug: "2018-bmmt-individual-17", answer: "599", prompt: "Enter a number.",
-      solution: String.raw`$16500=2^2\cdot3\cdot5^3\cdot11$ and $990=2\cdot3^2\cdot5\cdot11$. So $ab=2^2\cdot3^2\cdot5^3\cdot11$. Since $a$ and $b$ have no common factor, each prime power belongs completely to one of them. $b\mid990$ cannot have $2^2$ or $5^3$, so these belong to $a$. And $a\mid16500$ cannot have $3^2$, so it belongs to $b$. Only $11$ is free.
+      solution: String.raw`$16{,}500=2^2\cdot3\cdot5^3\cdot11$ and $990=2\cdot3^2\cdot5\cdot11$. So $ab=2^2\cdot3^2\cdot5^3\cdot11$. Since $a$ and $b$ have no common factor, each prime power belongs completely to one of them. $b\mid990$ cannot have $2^2$ or $5^3$, so these belong to $a$. And $a\mid16{,}500$ cannot have $3^2$, so it belongs to $b$. Only $11$ is free.
 
 The possible sums are $500+99=599$ and $5{,}500+9$. The minimum is $599$.`
     },
@@ -737,14 +737,14 @@ The minimum volume is $2^4\cdot3^3=432$ and the maximum is $2^5\cdot3^4=2{,}592$
     },
     "a-19c": {
       kind: "practice", slug: "2019-cmimc-algebra-and-number-theory-2", answer: "11", prompt: "Enter a number.",
-      solution: String.raw`If $f(n)>k$, then $1,2,\dots,k$ all divide $n$, so $n$ is a multiple of their lcm. For $k=10$ the lcm is $2520$, which is at most $3000$. For $k=11$ it is $27{,}720$, which is too large. So $f(n)\le11$, and $f(2520)=11$. The answer is $11$.`
+      solution: String.raw`If $f(n)>k$, then $1,2,\dots,k$ all divide $n$, so $n$ is a multiple of their lcm. For $k=10$ the lcm is $2{,}520$, which is at most $3{,}000$. For $k=11$ it is $27{,}720$, which is too large. So $f(n)\le11$, and $f(2{,}520)=11$. The answer is $11$.`
     },
     "c-euc": {
       kind: "checkpoint",
-      q: String.raw`What is $\gcd(1000,\,999\cdot1000+7)$?`,
-      choices: [String.raw`$1$`, String.raw`$7$`, String.raw`$999$`, String.raw`$1000$`],
+      q: String.raw`What is $\gcd(1{,}000,\,999\cdot1{,}000+7)$?`,
+      choices: [String.raw`$1$`, String.raw`$7$`, String.raw`$999$`, String.raw`$1{,}000$`],
       answer: "A",
-      solution: String.raw`We take away $999\cdot1000$. So the gcd is $\gcd(1000,7)=1$. The remainder $7$ is tempting, but it is only the next number in the algorithm and not the end. The end comes when the remainder is $0$: $1000=142\cdot7+6$, $7=1\cdot6+1$, $6=6\cdot1$.`
+      solution: String.raw`We take away $999\cdot1{,}000$. So the gcd is $\gcd(1{,}000,\ 7)=1$. The remainder $7$ is tempting, but it is only the next number in the algorithm and not the end. The end comes when the remainder is $0$: $1{,}000=142\cdot7+6$, $7=1\cdot6+1$, $6=6\cdot1$.`
     },
     "ex-12d": {
       kind: "example", slug: "2012-duke-math-meet-individual-3",
@@ -847,11 +847,11 @@ So the gcd is $\gcd(2^{16}-1,2^4-1)$. The number $2^4-1$ divides $(2^4)^4-1$. Th
     },
     "b-15l": {
       kind: "practice", slug: "2015-lehigh-math-contest-27", answer: "179", prompt: "Enter a number.",
-      solution: String.raw`$193499-180253=13246$ and $180253-160921=19332$. Now $19332-13246=6{,}086$ and $13246-2\cdot6{,}086=1{,}074$. Next $6{,}086-5\cdot1{,}074=716$ and $1{,}074-716=358$, and $716=2\cdot358$. So the common prime divides $358=2\cdot179$. The numbers are odd, so it is $179$. (It divides all three: $193499=179\cdot1{,}081$, and the differences are multiples of $179$.)`
+      solution: String.raw`$193{,}499-180{,}253=13{,}246$ and $180{,}253-160{,}921=19{,}332$. Now $19{,}332-13{,}246=6{,}086$ and $13{,}246-2\cdot6{,}086=1{,}074$. Next $6{,}086-5\cdot1{,}074=716$ and $1{,}074-716=358$, and $716=2\cdot358$. So the common prime divides $358=2\cdot179$. The numbers are odd, so it is $179$. (It divides all three: $193{,}499=179\cdot1{,}081$, and the differences are multiples of $179$.)`
     },
     "b-25p": {
       kind: "practice", slug: "2025-pumac-division-a-number-theory-1", answer: "409860", prompt: "Enter a number.",
-      solution: String.raw`$2n+1$ is odd, so we may multiply by $4$: $4(n^2+1)=(2n+1)(2n-1)+5$. So the gcd is $1$ or $5$, and it is $5$ exactly when $5\mid2n+1$. This is true for $n=2,7,12,\dots,2022$. These are $405$ numbers with the average $1012$. The sum is $405\cdot1012=409{,}860$.`
+      solution: String.raw`$2n+1$ is odd, so we may multiply by $4$: $4(n^2+1)=(2n+1)(2n-1)+5$. So the gcd is $1$ or $5$, and it is $5$ exactly when $5\mid2n+1$. This is true for $n=2,7,12,\dots,2022$. These are $405$ numbers with the average $1{,}012$. The sum is $405\cdot1{,}012=409{,}860$.`
     },
     "b-25a": {
       kind: "practice", slug: "2025-amc-10b-10", answer: "A", prompt: "Enter the letter of your choice.",
@@ -1147,7 +1147,7 @@ For $2a+3b\ge200$ we have $a+b\ge\frac{200}3>66$, and the total is larger. The a
     },
     "r-gcd": {
       kind: "practice", answer: "97", prompt: "Enter a number.",
-      problem: String.raw`What is $\gcd(9991,8051)$?`,
+      problem: String.raw`What is $\gcd(9{,}991,\ 8{,}051)$?`,
       solution: String.raw`$9{,}991-8{,}051=1{,}940$. Then $8{,}051-4\cdot1{,}940=291$, and $1{,}940-6\cdot291=194$, and $291-194=97$, and $194=2\cdot97$. So the gcd is $97$.`
     },
     "f-12c": {

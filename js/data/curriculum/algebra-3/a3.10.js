@@ -699,7 +699,7 @@ __Three overlapping families.__ If $a=100$, then $b+c=200$, with $201$ solutions
     "c-pos": {
       kind: "checkpoint",
       q: String.raw`In {{ref:e-aime24}}, replace "nonnegative integers" by "integers". How many triples are there?`,
-      choices: [String.raw`$601$`, String.raw`$1201$`, String.raw`Infinitely many`, String.raw`None beyond those with a zero`],
+      choices: [String.raw`$601$`, String.raw`$1{,}201$`, String.raw`Infinitely many`, String.raw`None beyond those with a zero`],
       answer: "C",
       solution: String.raw`(C). The factorization did not use signs, so the condition is still that one number is $100$. Then $b+c=200$ has infinitely many integer solutions, such as $(100,200+k,-k)$. Nonnegativity was used only in the count. The tempting (A) assumes that the answer came from the equation alone.`
     },
@@ -865,7 +865,7 @@ __Bounds.__ Let $\delta=\frac\pi{2\left(m^2-1\right)}$, and let $m\ge4$. Since $
 $$\frac1{2m^2}<|\text{median}|<\frac2{m^2},$$
 that is, between $2^{-2N-1}$ and $2^{-2N+1}$.
 
-__The threshold.__ For $N=1013$ the upper bound is $2^{-2025}$, so the condition holds. For $2\le N\le1012$ the lower bound is at least $2^{-2025}$, so it fails. For $N=1$ the roots are $1$ and $-\frac12$, with median $\frac14$. The answer is $\boxed{1013}$.`
+__The threshold.__ For $N=1{,}013$ the upper bound is $2^{-2025}$, so the condition holds. For $2\le N\le1{,}012$ the lower bound is at least $2^{-2025}$, so it fails. For $N=1$ the roots are $1$ and $-\frac12$, with median $\frac14$. The answer is $\boxed{1{,}013}$.`
     },
     "h-hmmt16": {
       kind: "practice",

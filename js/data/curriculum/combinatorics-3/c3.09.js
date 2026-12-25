@@ -362,7 +362,7 @@ and this is at least $1$ exactly when $(N-20)(N-15)\ge N(N-32)$, that is, $300\g
       title: "A tie for the mode",
       answer: "14",
       problem: String.raw`An urn holds $5$ red balls and some blue ones, and $6$ are drawn without replacement. Exactly $1$ red and exactly $2$ red are equally likely, and both are possible. How many blue balls are there?`,
-      solution: String.raw`By {{ref:ratio}} with $k=1$, $K=5$, $n=6$: the tie means $2(N+2)=6\cdot7$, so $N=19$ and there are $\boxed{14}$ blue. Check: $5\binom{14}5=10\binom{14}4=10010$.`
+      solution: String.raw`By {{ref:ratio}} with $k=1$, $K=5$, $n=6$: the tie means $2(N+2)=6\cdot7$, so $N=19$ and there are $\boxed{14}$ blue. Check: $5\binom{14}5=10\binom{14}4=10{,}010$.`
     },
     "p-pond": {
       kind: "practice",
@@ -418,7 +418,7 @@ __The complement.__ Bob is wrong exactly when his second smallest is below Alice
       slug: "2018-chmmc-individual-13",
       answer: "16/429",
       solution: String.raw`The intervals share a point exactly when every left endpoint lies below every right endpoint, that is, when each pair $\{a_{2k-1},a_{2k}\}$ has one point among the $7$ smallest of the $14$ and one among the $7$ largest. All orders of the $14$ points are equally likely. Choose which point of each pair is low ($2^7$ ways), and order the low and the high points ($7!$ ways each):
-$$P=\frac{2^7\cdot7!\cdot7!}{14!}=\frac{2^7}{\binom{14}7}=\frac{128}{3432}=\boxed{\frac{16}{429}}.$$`
+$$P=\frac{2^7\cdot7!\cdot7!}{14!}=\frac{2^7}{\binom{14}7}=\frac{128}{3{,}432}=\boxed{\frac{16}{429}}.$$`
     },
     "p-second": {
       kind: "practice",

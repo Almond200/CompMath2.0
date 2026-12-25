@@ -293,7 +293,7 @@ Since $\lambda(m)$ is the order of some unit, a generator exists exactly when $\
 
 For every integer $a$, unit or not, and every $n\ge e_{\max}$, the largest exponent in $m$,
 $$a^{n+\lambda(m)}\equiv a^n\pmod m.$$
-By {{ref:eventual}}, the onset is at most $e_{\max}$, and the period divides $\lambda(m_1)$, which divides $\lambda(m)$. So a tower can be computed with the single pair $\left(\lambda(m),e_{\max}\right)$ for every base, without finding each order. An exponent $E\ge e_{\max}$ is replaced by a residue modulo $\lambda(m)$ that is at least $e_{\max}$. An exponent below $e_{\max}$ is unsaturated, and it is kept exactly, never replaced by its residue. For $1000$ the chain of exponents is $\lambda(1000)=100$, $\lambda(100)=20$, $\lambda(20)=4$, $\lambda(4)=2$, $\lambda(2)=1$.
+By {{ref:eventual}}, the onset is at most $e_{\max}$, and the period divides $\lambda(m_1)$, which divides $\lambda(m)$. So a tower can be computed with the single pair $\left(\lambda(m),e_{\max}\right)$ for every base, without finding each order. An exponent $E\ge e_{\max}$ is replaced by a residue modulo $\lambda(m)$ that is at least $e_{\max}$. An exponent below $e_{\max}$ is unsaturated, and it is kept exactly, never replaced by its residue. For $1{,}000$ the chain of exponents is $\lambda(1{,}000)=100$, $\lambda(100)=20$, $\lambda(20)=4$, $\lambda(4)=2$, $\lambda(2)=1$.
 
 {{item:e-smt24}}
 
@@ -380,14 +380,14 @@ __The far power.__ $2026\ge3$ and $2026\equiv2\pmod4$, so $12^{2026}\equiv12^6$,
       kind: "checkpoint",
       answer: "56",
       q: String.raw`Find the onset and the period of $6^n$ modulo $200$, and then find $6^{2026}\bmod200$.`,
-      solution: String.raw`$200=2^3\cdot5^2$ and $6=2\cdot3$, so $m_0=8$ with $s=3$, and $m_1=25$. Since $6^5=7776=311\cdot25+1$ and $6\not\equiv1$, the order of $6$ modulo $25$ is $5$, so $t=5$. As $2026\equiv1\pmod5$, $6^{2026}\equiv0\pmod8$ and $\equiv6\pmod{25}$, which gives $\boxed{56}$. The exponent $1$ itself is below the onset: $6^1=6$ is not the answer.`
+      solution: String.raw`$200=2^3\cdot5^2$ and $6=2\cdot3$, so $m_0=8$ with $s=3$, and $m_1=25$. Since $6^5=7{,}776=311\cdot25+1$ and $6\not\equiv1$, the order of $6$ modulo $25$ is $5$, so $t=5$. As $2026\equiv1\pmod5$, $6^{2026}\equiv0\pmod8$ and $\equiv6\pmod{25}$, which gives $\boxed{56}$. The exponent $1$ itself is below the onset: $6^1=6$ is not the answer.`
     },
     "e-exact": {
       kind: "example",
       title: String.raw`Three powers certify an order`,
-      problem: String.raw`Show that the order of $3$ modulo $1000$ is $100$.`,
+      problem: String.raw`Show that the order of $3$ modulo $1{,}000$ is $100$.`,
       solution: String.raw`By {{ref:exact}} with $d=100=2^2\cdot5^2$, it is enough to show $3^{100}\equiv1$, $3^{50}\not\equiv1$ and $3^{20}\not\equiv1$. Square repeatedly, keeping three digits:
-$$\begin{aligned}3^{10}&=59049\equiv49,\\3^{20}&\equiv49^2=2401\equiv401,\\3^{40}&\equiv401^2=160801\equiv801,\\3^{50}&\equiv801\cdot49=39249\equiv249,\\3^{100}&\equiv249^2=62001\equiv1.\end{aligned}$$
+$$\begin{aligned}3^{10}&=59{,}049\equiv49,\\3^{20}&\equiv49^2=2{,}401\equiv401,\\3^{40}&\equiv401^2=160{,}801\equiv801,\\3^{50}&\equiv801\cdot49=39{,}249\equiv249,\\3^{100}&\equiv249^2=62{,}001\equiv1.\end{aligned}$$
 So $3^{100}\equiv1$, while $3^{50}\equiv249$ and $3^{20}\equiv401$. The order is $100$. Euler's theorem only gives $3^{400}\equiv1$, and the other six divisors of $100$ never need checking.`
     },
     "e-aime21": {
@@ -476,12 +476,12 @@ $$6+12+24+30+48+66+78+96=\boxed{360}.$$`
     "e-ladder": {
       kind: "example",
       title: String.raw`Climbing down a tower`,
-      problem: String.raw`Find $2^{3^{4^5}}\bmod1000$.`,
-      solution: String.raw`__The bottom level.__ $1000=8\cdot125$. For the base $2$ the onset is $3$, and the period is the order of $2$ modulo $125$. That order is $100$, by {{ref:exact}}: $2^{100}\equiv1$ by Euler's theorem, while $2^{20}\equiv76$ and $2^{50}\equiv-1\pmod{125}$. So we need $E=3^{4^5}$ modulo $100$, and whether $E\ge3$. Clearly it is.
+      problem: String.raw`Find $2^{3^{4^5}}\bmod1{,}000$.`,
+      solution: String.raw`__The bottom level.__ $1{,}000=8\cdot125$. For the base $2$ the onset is $3$, and the period is the order of $2$ modulo $125$. That order is $100$, by {{ref:exact}}: $2^{100}\equiv1$ by Euler's theorem, while $2^{20}\equiv76$ and $2^{50}\equiv-1\pmod{125}$. So we need $E=3^{4^5}$ modulo $100$, and whether $E\ge3$. Clearly it is.
 
-__The middle level.__ $3$ is a unit modulo $100$, of order $20$: $3^{10}=59049\equiv49$ and $3^{20}\equiv49^2\equiv1$, while $3^{10}\not\equiv1$ and $3^4=81\not\equiv1$. So we need $4^5$ modulo $20$, and this is small enough to compute: $4^5=1024\equiv4$. Hence $E\equiv3^4=81\pmod{100}$.
+__The middle level.__ $3$ is a unit modulo $100$, of order $20$: $3^{10}=59{,}049\equiv49$ and $3^{20}\equiv49^2\equiv1$, while $3^{10}\not\equiv1$ and $3^4=81\not\equiv1$. So we need $4^5$ modulo $20$, and this is small enough to compute: $4^5=1{,}024\equiv4$. Hence $E\equiv3^4=81\pmod{100}$.
 
-__Climb back up__ ({{ref:fig:ladder}}). Since $E\ge3$ and $81\ge3$, {{ref:tower}} gives $2^E\equiv2^{81}\pmod{1000}$. Modulo $125$:
+__Climb back up__ ({{ref:fig:ladder}}). Since $E\ge3$ and $81\ge3$, {{ref:tower}} gives $2^E\equiv2^{81}\pmod{1{,}000}$. Modulo $125$:
 $$\begin{aligned}2^{10}&\equiv24,\quad2^{20}\equiv76,\quad2^{40}\equiv26,\\2^{80}&\equiv51,\quad2^{81}\equiv102.\end{aligned}$$
 Modulo $8$ the power is $0$. The number $102+125k$ is divisible by $8$ for $k=2$, so the answer is $\boxed{352}$.`
     },
@@ -600,14 +600,14 @@ with sum $94$. The hundred terms are five periods, so the sum is $5\cdot94=470$,
       hints: [String.raw`How far is $\left\lfloor2^i/25\right\rfloor$ from $2^i/25$, and what do those gaps add up to over a period?`],
       solution: String.raw`__Remove the floors.__ With $r_i=2^i\bmod25$,
 $$\sum_{i=0}^{2015}\left\lfloor\frac{2^i}{25}\right\rfloor=\frac{2^{2016}-1-R}{25},\quad R=\sum_{i=0}^{2015}r_i.$$
-To know this modulo $100$ we need the numerator modulo $2500$.
+To know this modulo $100$ we need the numerator modulo $2{,}500$.
 
 __The remainders.__ The order of $2$ modulo $25$ is $20=\varphi(25)$, so every block of $20$ consecutive $r_i$ is the list of all $20$ units modulo $25$, which pair as $u,25-u$ and sum to $250$. With $2016=100\cdot20+16$ and $r_0,\dots,r_{15}$ equal to $1,2,4,8,16,7,14,3,6,12,24,23,21,17,9,18$, summing to $185$,
 $$R=100\cdot250+185=25{,}185.$$
 
-__The power.__ Modulo $625$ the order of $2$ is $500$, and $2016\equiv16\pmod{500}$, so $2^{2016}\equiv2^{16}=65{,}536\equiv536\pmod{625}$. It is also $0$ modulo $4$, and $536$ is divisible by $4$, so $2^{2016}\equiv536\pmod{2500}$.
+__The power.__ Modulo $625$ the order of $2$ is $500$, and $2016\equiv16\pmod{500}$, so $2^{2016}\equiv2^{16}=65{,}536\equiv536\pmod{625}$. It is also $0$ modulo $4$, and $536$ is divisible by $4$, so $2^{2016}\equiv536\pmod{2{,}500}$.
 
-__Combine.__ The numerator is $\equiv536-1-25{,}185\equiv350\pmod{2500}$, so the sum is $\equiv350/25=\boxed{14}\pmod{100}$.`
+__Combine.__ The numerator is $\equiv536-1-25{,}185\equiv350\pmod{2{,}500}$, so the sum is $\equiv350/25=\boxed{14}\pmod{100}$.`
     },
     "p-amc16": {
       kind: "practice",
@@ -853,7 +853,7 @@ __Reduce.__ $\lambda(1000)=100$ and $e_{\max}=3$, so $2^{192}\equiv2^{92}\pmod{1
 
 __$677$ divides both.__ $a_0,\dots,a_4=1,2,5,26,677$. Modulo $677$ the period is $5$, and $999\equiv4$, $2004\equiv4\pmod5$, so $a_{999}\equiv a_{2004}\equiv a_4\equiv0$.
 
-__Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence has periods $1000$ and $2005$ from the start, so it also has period $\gcd(1000,2005)=5$: indeed $5=2005-2\cdot1000$, and $a_{n+5}\equiv a_{n+2005}\equiv a_n$, the first step by the period $1000$ used twice. Then $a_4\equiv a_{999}\equiv0\pmod g$, so $g\mid677$. Hence $g=\boxed{677}$.`
+__Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence has periods $1{,}000$ and $2005$ from the start, so it also has period $\gcd(1{,}000,\ 2005)=5$: indeed $5=2005-2\cdot1{,}000$, and $a_{n+5}\equiv a_{n+2005}\equiv a_n$, the first step by the period $1{,}000$ used twice. Then $a_4\equiv a_{999}\equiv0\pmod g$, so $g\mid677$. Hence $g=\boxed{677}$.`
     },
     "r-umd10": {
       kind: "practice",
@@ -865,8 +865,8 @@ __Nothing larger does.__ Let $g=\gcd(a_{999},a_{2004})$. Modulo $g$ the sequence
     "r-onset": {
       kind: "practice",
       answer: "675",
-      problem: String.raw`Find $15^{2027}\bmod2700$.`,
-      solution: String.raw`$2700=2^2\cdot3^3\cdot5^2$ and $15=3\cdot5$, so $m_0=675$ with onset $\max(3,2)=3$, and $m_1=4$, where $15\equiv-1$ has order $2$. As $2027\ge3$ is odd, $15^{2027}\equiv15^3=3375\equiv\boxed{675}$. Check: $675\equiv0\pmod{675}$ and $675\equiv3\equiv-1\pmod4$.`
+      problem: String.raw`Find $15^{2027}\bmod2{,}700$.`,
+      solution: String.raw`$2{,}700=2^2\cdot3^3\cdot5^2$ and $15=3\cdot5$, so $m_0=675$ with onset $\max(3,2)=3$, and $m_1=4$, where $15\equiv-1$ has order $2$. As $2027\ge3$ is odd, $15^{2027}\equiv15^3=3{,}375\equiv\boxed{675}$. Check: $675\equiv0\pmod{675}$ and $675\equiv3\equiv-1\pmod4$.`
     },
     "r-tower": {
       kind: "practice",
@@ -983,7 +983,7 @@ __Assemble.__ $n\equiv2^{97}\pmod{125}$, and $2^{97}=2^{100}/8\equiv8^{-1}\equiv
 
 __One unit.__ Let $x=\varepsilon5^k$ with $\varepsilon=\pm1$. Then $x^n\equiv161$ means $\varepsilon^n=1$ and $kn\equiv8u\pmod{64}$. Let $v=v_2(k)$. If $v\ge4$ (including $k=0$), $v_2(kn)\ge4$, impossible. If $v\le3$, the solutions are $n\equiv2^{3-v}w\pmod{2^{6-v}}$, where $w\equiv u\left(k/2^v\right)^{-1}\pmod8$ is odd. The least is $n_0=2^{3-v}w$ with $w\in\{1,3,5,7\}$. For $\varepsilon=-1$ we also need $n$ even: for $v\le2$ $n_0$ is even, and for $v=3$ every solution is odd, so $\phi=0$.
 
-__Sum.__ For a fixed $v\le3$ there are $2^{5-v}$ residues $k$ with $v_2(k)=v$, and as $k/2^v$ runs over the odd residues modulo $2^{6-v}$, each $w$ occurs $2^{3-v}$ times. So the $n_0$ for these $k$ sum to $2^{3-v}\cdot2^{3-v}(1+3+5+7)=16\cdot4^{3-v}$: that is $1024,256,64,16$ for $v=0,1,2,3$. Both signs count for $v\le2$ and only $+$ for $v=3$:
+__Sum.__ For a fixed $v\le3$ there are $2^{5-v}$ residues $k$ with $v_2(k)=v$, and as $k/2^v$ runs over the odd residues modulo $2^{6-v}$, each $w$ occurs $2^{3-v}$ times. So the $n_0$ for these $k$ sum to $2^{3-v}\cdot2^{3-v}(1+3+5+7)=16\cdot4^{3-v}$: that is $1{,}024,\ 256,\ 64,\ 16$ for $v=0,1,2,3$. Both signs count for $v\le2$ and only $+$ for $v=3$:
 $$2(1{,}024+256+64)+16=\boxed{2{,}704}.$$`
     }
   },

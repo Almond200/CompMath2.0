@@ -586,7 +586,7 @@ So $S$ and $T$ are the roots of $t^2+t+2=0$, namely $\frac{-1\pm i\sqrt7}2$. The
       title: "Pairing a root with its reciprocal",
       solution: String.raw`The roots are the $2021$st roots of unity other than $1$ (they are the roots of $\frac{z^{2021}-1}{z-1}$), so $z_i^{2020}=z_i^{-1}$. The reciprocals of the roots are the same set of roots. Let $S=\sum\frac1{1-z_i}$; then also $S=\sum\frac1{1-z_i^{-1}}$, which is the requested sum. Adding the two forms term by term,
 $$\frac1{1-z}+\frac1{1-z^{-1}}=\frac1{1-z}+\frac z{z-1}=\frac{1-z}{1-z}=1,$$
-so $2S=2020$ and the sum is $1010$.`
+so $2S=2020$ and the sum is $1{,}010$.`
     },
     "ex-smt11": {
       kind: "example", slug: "2011-smt-algebra-5",

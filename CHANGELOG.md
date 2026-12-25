@@ -1,5 +1,11 @@
 # Changelog
 
+**Large numbers written one way in each textbook passage (Claude, 2026-12-25; owner's request).** Some lessons and solutions still had both 1,000 and 1000, sometimes in one line. In about 230 of them every large number now has its comma. Only the way numbers are written changed.
+
+- *Lists:* the end of a range has its comma ($1,2,\dots,1{,}000$), and lists and pairs of large numbers have a space between their items. CONVENTIONS §2 has the new rule.
+- *Without a comma, on purpose:* years, exponents, numbers in other bases, problems about digits, and solutions that only repeat short numbers the way their contest prints them.
+- *One slip fixed:* a number in base 2 in a checkpoint of Section N1.6 had commas in it.
+
 **Suggestions can be clicked in Safari, and what GitHub's checks caught today (Claude, 2026-12-25; owner's request).**
 
 - In Safari, pressing the mouse on a suggestion took focus out of the search box, so the list closed before the click landed. This was so in the contest finder, Practice's paper, topic and card pickers, and "Search this book...". The shared list (`js/suggest-list.js`) now keeps focus in the box while a row is pressed, as the main and settings searches already did. Tried with an imitation of Safari's focus rule, not in Safari itself.

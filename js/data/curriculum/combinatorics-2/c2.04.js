@@ -484,7 +484,7 @@ Arjun wins in all four cases, so Beth can win only with $(6,2,1)$, choice (B). T
     "r-pow2": {
       kind: "practice", answer: "333", prompt: "Enter a number.",
       title: "Powers of two",
-      problem: String.raw`Two players take turns removing stones from a pile of $n$ stones. The number removed must be a power of $2$, that is, $1,2,4,8,\dots$, and whoever takes the last stone wins. For how many of the integers $n=1,2,\dots,1000$ can the second player force a win?`,
+      problem: String.raw`Two players take turns removing stones from a pile of $n$ stones. The number removed must be a power of $2$, that is, $1,2,4,8,\dots$, and whoever takes the last stone wins. For how many of the integers $n=1,2,\dots,1{,}000$ can the second player force a win?`,
       solution: String.raw`Small cases give the losing sizes $0,3,6,9$. The set of moves is infinite, so the theorem about repeating marks does not apply, and the pattern needs its own proof.
 
 No power of $2$ is divisible by $3$, so no move leads from a multiple of $3$ to a multiple of $3$. From any other size, removing $1$ or $2$ stones leaves a multiple of $3$. So the losing sizes are exactly the multiples of $3$, and there are $333$ of them from $1$ to $1{,}000$.`
@@ -574,9 +574,9 @@ Ten do not: $1,3,7,15,31,63,127,255,511,1023$ each exceed twice the one before. 
       kind: "practice",
       problem: String.raw`What is the least $n$ such that among any $n$ integers there are two whose sum or difference is divisible by $2026$?`,
       answer: "1015", prompt: "Enter the integer answer.",
-      solution: String.raw`As in {{ref:ex-sumdiff}}, put the remainders modulo $2026$ into boxes: $\{0\}$, $\{1013\}$, and the $1012$ pairs $\{r,2026-r\}$ for $r=1,\dots,1012$. That is $1014$ boxes. Two integers whose remainders lie in one box have equal remainders, so their difference is divisible by $2026$, or remainders adding up to $2026$, so their sum is.
+      solution: String.raw`As in {{ref:ex-sumdiff}}, put the remainders modulo $2026$ into boxes: $\{0\}$, $\{1{,}013\}$, and the $1{,}012$ pairs $\{r,2026-r\}$ for $r=1,\dots,1{,}012$. That is $1{,}014$ boxes. Two integers whose remainders lie in one box have equal remainders, so their difference is divisible by $2026$, or remainders adding up to $2026$, so their sum is.
 
-So $1015$ integers are enough. The $1014$ integers $0,1,2,\dots,1013$ are not: any two have a difference between $1$ and $1013$ and a sum between $1$ and $2025$. The answer is $1015$.`
+So $1{,}015$ integers are enough. The $1{,}014$ integers $0,1,2,\dots,1{,}013$ are not: any two have a difference between $1$ and $1{,}013$ and a sum between $1$ and $2025$. The answer is $1{,}015$.`
     },
     "p-lehigh02": {
       kind: "practice", slug: "2002-lehigh-math-contest-39",

@@ -120,7 +120,7 @@ In the true statement, evenness is a __necessary__ condition for being a multipl
 
 How many integers are there from $17$ to $83$, both ends included? Subtracting gives $83-17=66$, but this counts the steps from $17$ to $83$, not the numbers. Shift the list down by $16$: the numbers $17,18,\dots,83$ become $1,2,\dots,67$. So there are $67$.
 
-In general, the integers from $a$ to $b$, both included, are $b-a+1$ in number. The $+1$ is the number at the start. A fence of $10$ meters with a post every meter has $11$ posts, and a line of people in which someone is $1{,}013$th from the left and $1010$th from the right is counted the same way.
+In general, the integers from $a$ to $b$, both included, are $b-a+1$ in number. The $+1$ is the number at the start. A fence of $10$ meters with a post every meter has $11$ posts, and a line of people in which someone is $1{,}013$th from the left and $1{,}010$th from the right is counted the same way.
 
 {{item:c-fence}}
 
@@ -1406,7 +1406,7 @@ __The count, split by $k$.__ For $k=1,\dots,9$ the odd factor is $1,3,7,15,31,63
 - $2$: the second has $11$ players on the field and $10$ unused substitutes, so $121\cdot110=13{,}310$.
 - $3$: then $11\cdot9$, so $13{,}310\cdot99=1{,}317{,}690$.
 
-The total is $1+121+13{,}310+1{,}317{,}690=1{,}331{,}122$, and the remainder on division by $1000$ is $122$.`
+The total is $1+121+13{,}310+1{,}317{,}690=1{,}331{,}122$, and the remainder on division by $1{,}000$ is $122$.`
     }
   },
   review: { title: "Review Problems", items: ["r-23f6", "r-06p", "r-02f", "r-14col", "r-10b3", "r-04u", "r-08b", "r-08a11", "r-claim", "r-09a22", "r-25u", "r-11h", "r-24a19", "r-21bt", "r-03b16", "r-20a18"] },

@@ -416,7 +416,7 @@ Chapter A2.17 takes $\beta=\alpha$ and $\beta=-\alpha$ in the sum formulas and d
       kind: "checkpoint",
       q: String.raw`Find the angle in $[0^\circ,360^\circ)$ coterminal with $-2026^\circ$.`,
       answer: "134",
-      solution: String.raw`$-2026^\circ+6\cdot360^\circ=-2026^\circ+2160^\circ=134^\circ$, in Quadrant II. (For comparison, $2026^\circ-5\cdot360^\circ=226^\circ$, in Quadrant III. An angle and its negative are mirror images in the $x$-axis, and indeed $134^\circ+226^\circ=360^\circ$.)`
+      solution: String.raw`$-2026^\circ+6\cdot360^\circ=-2026^\circ+2{,}160^\circ=134^\circ$, in Quadrant II. (For comparison, $2026^\circ-5\cdot360^\circ=226^\circ$, in Quadrant III. An angle and its negative are mirror images in the $x$-axis, and indeed $134^\circ+226^\circ=360^\circ$.)`
     },
     "ex-sector": {
       kind: "example",

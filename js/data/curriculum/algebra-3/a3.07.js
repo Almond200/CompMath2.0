@@ -459,7 +459,7 @@ __The answer.__ $P_7(-3)+P_6(-4)=129-794=\boxed{-665}$.`
       slug: "2007-aime-i-11",
       answer: "955",
       solution: String.raw`$b(p)=k$ exactly when $\left(k-\frac12\right)^2<p<\left(k+\frac12\right)^2$, that is $k^2-k+1\le p\le k^2+k$: $2k$ values of $p$. Since $44^2+44=1980\le2007<45^2+45$, the sum is
-$$\begin{aligned}&\sum_{k=1}^{44}2k\cdot k+45\cdot(2007-1980)\\&\quad=2\cdot29{,}370+1215=59{,}955,\end{aligned}$$
+$$\begin{aligned}&\sum_{k=1}^{44}2k\cdot k+45\cdot(2007-1980)\\&\quad=2\cdot29{,}370+1{,}215=59{,}955,\end{aligned}$$
 using $\sum_{k=1}^{44}k^2=\frac{44\cdot45\cdot89}6=29{,}370$. The remainder is $\boxed{955}$.`
     },
     "e-aime098": {
@@ -467,7 +467,7 @@ using $\sum_{k=1}^{44}k^2=\frac{44\cdot45\cdot89}6=29{,}370$. The remainder is $
       slug: "2009-aime-i-8",
       solution: String.raw`__Reverse the order.__ $N=\sum_{0\le i<j\le10}\left(2^j-2^i\right)$. Instead of adding pair by pair, ask how often each power appears. The power $2^k$ is the larger element in $k$ pairs (with $i<k$) and the smaller element in $10-k$ pairs. So
 $$N=\sum_{k=0}^{10}\bigl(k-(10-k)\bigr)2^k=2\sum_{k=0}^{10}k\,2^k-10\sum_{k=0}^{10}2^k.$$
-__Evaluate.__ By shift and subtract (Section A3.7.4), $\sum_{k=0}^{10}k\,2^k=9\cdot2^{11}+2=18{,}434$, and $\sum_{k=0}^{10}2^k=2047$. So $N=36{,}868-20{,}470=16{,}398$, and the remainder is $\boxed{398}$.`
+__Evaluate.__ By shift and subtract (Section A3.7.4), $\sum_{k=0}^{10}k\,2^k=9\cdot2^{11}+2=18{,}434$, and $\sum_{k=0}^{10}2^k=2{,}047$. So $N=36{,}868-20{,}470=16{,}398$, and the remainder is $\boxed{398}$.`
     },
     "e-stress": {
       kind: "example",
@@ -693,7 +693,7 @@ So $c-a=1$, $b=c$ and $2a=b$, giving $a=1$, $b=c=2$. Check: $(1-x)(x^2+2x+2)=2-x
       slug: "1992-ahsme-21",
       prompt: "Enter the letter of your choice.",
       answer: "A",
-      solution: String.raw`The running totals of the new sequence are $1$, then $1+S_1,1+S_2,\ldots,1+S_{99}$. Their sum is $100+(S_1+\cdots+S_{99})=100+99\cdot1000=99{,}100$, and the Cesàro sum is $991$, choice $\boxed{\text{(A)}}$.`
+      solution: String.raw`The running totals of the new sequence are $1$, then $1+S_1,1+S_2,\ldots,1+S_{99}$. Their sum is $100+(S_1+\cdots+S_{99})=100+99\cdot1{,}000=99{,}100$, and the Cesàro sum is $991$, choice $\boxed{\text{(A)}}$.`
     },
     "h-smt22": {
       kind: "practice",

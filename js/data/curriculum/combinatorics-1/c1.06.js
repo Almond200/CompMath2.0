@@ -465,7 +465,7 @@ So only $x=-5$ works, and the sum is $-5$, choice (A). In each case we have to c
     },
     "a-20": {
       kind: "practice", slug: "2020-amc-8-14", answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The dashed line is a little below $5000$, at about $4750$. The total is the mean times the number of cities: $20\cdot4750=95{,}000$, choice (D).`
+      solution: String.raw`The dashed line is a little below $5{,}000$, at about $4{,}750$. The total is the mean times the number of cities: $20\cdot4{,}750=95{,}000$, choice (D).`
     },
     "a-93": {
       kind: "practice", slug: "1993-ajhsme-11", answer: "C", prompt: "Enter the letter of your choice.",
@@ -622,7 +622,7 @@ If $m$ becomes $m-8$, the median is $m-4$. This number must now be in the list, 
     },
     "b-90": {
       kind: "practice", slug: "1990-ajhsme-20", answer: "A", prompt: "Enter the letter of your choice.",
-      solution: String.raw`Only one number is wrong, by $980{,}000-98{,}000=882{,}000$ dollars. This is divided by the $1000$ families: $882$ dollars, choice (A).`
+      solution: String.raw`Only one number is wrong, by $980{,}000-98{,}000=882{,}000$ dollars. This is divided by the $1{,}000$ families: $882$ dollars, choice (A).`
     },
     "b-58": {
       kind: "practice", slug: "1958-ahsme-26", answer: "B", prompt: "Enter the letter of your choice.",

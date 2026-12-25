@@ -548,9 +548,9 @@ Hence $a_{2018}=a_8=7$, $a_{2020}=a_0=2$, $a_{2022}=a_2=8$, and the product is $
 $$x_2=\frac{1+x_1}{x_0},\quad x_3=\frac{1+x_0+x_1}{x_0x_1},\quad x_4=\frac{1+x_0}{x_1},$$
 and then $x_5=x_0$ and $x_6=x_1$. So the sequence has period $5$, and $x_{2018}=x_3$ since $2018\equiv3\pmod5$. With positive starting terms every later term is positive, so nothing is undefined.
 
-__The equation.__ $\dfrac{1+x_0+x_1}{x_0x_1}=\dfrac1{1000}$ becomes $x_0x_1-1000x_0-1000x_1=1000$, that is
-$$(x_0-1000)(x_1-1000)=1000\cdot1001.$$
-Both factors are negative only if $x_0,x_1<1000$, and then their product is less than $1000^2$, too small. So both factors are positive divisors, one pair for each divisor of $1{,}001{,}000=2^3\cdot5^3\cdot7\cdot11\cdot13$: there are $4\cdot4\cdot2\cdot2\cdot2=\boxed{128}$ pairs.`
+__The equation.__ $\dfrac{1+x_0+x_1}{x_0x_1}=\dfrac1{1{,}000}$ becomes $x_0x_1-1{,}000x_0-1{,}000x_1=1{,}000$, that is
+$$(x_0-1{,}000)(x_1-1{,}000)=1{,}000\cdot1{,}001.$$
+Both factors are negative only if $x_0,x_1<1{,}000$, and then their product is less than $1{,}000^2$, too small. So both factors are positive divisors, one pair for each divisor of $1{,}001{,}000=2^3\cdot5^3\cdot7\cdot11\cdot13$: there are $4\cdot4\cdot2\cdot2\cdot2=\boxed{128}$ pairs.`
     },
     "p-own-mod": {
       kind: "practice",

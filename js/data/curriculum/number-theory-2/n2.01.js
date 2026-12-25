@@ -385,7 +385,7 @@ __Note the modulus.__ The answer is unique modulo $\operatorname{lcm}(4,6)=12$, 
 
 __Merge.__ The moduli are not coprime, but the conditions agree (they all say the same thing), so by {{ref:thm-compat}} they merge into $n\equiv3\pmod L$ with $L=\operatorname{lcm}(3,4,\dots,9)=2^3\cdot3^2\cdot5\cdot7=2{,}520$.
 
-The solutions are $3, 2523, 5043,\dots$; the next after $3$ is $2{,}523$.`
+The solutions are $3,\ 2{,}523,\ 5{,}043,\ \dots$; the next after $3$ is $2{,}523$.`
     },
     "p-ahsme51": {
       kind: "practice", slug: "1951-ahsme-37",
@@ -419,15 +419,15 @@ __Verify.__ $23=7\cdot3+2=4\cdot5+3=3\cdot7+2$.
 
 __Compare.__ Substitution keeps the numbers small and handles one new condition at a time, so it is the method of choice by hand. The formula treats the conditions symmetrically: it is better when the same moduli are used with many different remainders, since $M_iu_i$ is computed once.
 
-__Count.__ The solutions are $23+105k$. Those in $[1,1000]$ have $0\le k\le\frac{977}{105}$, so $k=0,\dots,9$: $10$ solutions.
+__Count.__ The solutions are $23+105k$. Those in $[1,\ 1{,}000]$ have $0\le k\le\frac{977}{105}$, so $k=0,\dots,9$: $10$ solutions.
 
 __A contrast.__ Replace the moduli $3,5,7$ by $6,10,14$, keeping the remainders $2,3,2$. Now $x\equiv2\pmod6$ makes $x$ even and $x\equiv3\pmod{10}$ makes it odd: no solution. Uniqueness modulo the product, and even existence, needs the coprime moduli.`
     },
     "c-range": {
       kind: "checkpoint",
-      q: String.raw`How many integers between $1000$ and $2000$ satisfy $x\equiv23\pmod{105}$?`,
+      q: String.raw`How many integers between $1{,}000$ and $2000$ satisfy $x\equiv23\pmod{105}$?`,
       answer: "9",
-      solution: String.raw`$x=23+105k$ with $1000\le x\le2000$: $k\ge\frac{977}{105}$, so $k\ge10$ ($x=1073$), and $k\le\frac{1977}{105}$, so $k\le18$ ($x=1913$). That is $k=10,\dots,18$: $9$ values.`
+      solution: String.raw`$x=23+105k$ with $1{,}000\le x\le2000$: $k\ge\frac{977}{105}$, so $k\ge10$ ($x=1{,}073$), and $k\le\frac{1977}{105}$, so $k\le18$ ($x=1913$). That is $k=10,\dots,18$: $9$ values.`
     },
     "ex-pumac12": {
       kind: "example", slug: "2012-pumac-division-b-number-theory-4",
@@ -560,7 +560,7 @@ __Combine.__ $n\equiv67\pmod{125}$ and $n$ even: $n\equiv192\pmod{250}$. Check: 
     "r-smt23": {
       kind: "practice", slug: "2023-smt-general-9",
       answer: "1996", prompt: "Enter the number of candy bars.",
-      solution: String.raw`Family C: each of $7$ children gets an even number, so $n=14q+8$: $n\equiv8\pmod{14}$. With $n\equiv7\pmod{13}$: $8+14t\equiv7$, $t\equiv-1$, $n\equiv-6\equiv176\pmod{182}$. With $n\equiv5\pmod{11}$: $176=16\cdot11$ and $182\equiv6$, so $6s\equiv5$, $s\equiv10$ ($6^{-1}\equiv2$), and $n=176+1820=1996$.`
+      solution: String.raw`Family C: each of $7$ children gets an even number, so $n=14q+8$: $n\equiv8\pmod{14}$. With $n\equiv7\pmod{13}$: $8+14t\equiv7$, $t\equiv-1$, $n\equiv-6\equiv176\pmod{182}$. With $n\equiv5\pmod{11}$: $176=16\cdot11$ and $182\equiv6$, so $6s\equiv5$, $s\equiv10$ ($6^{-1}\equiv2$), and $n=176+1{,}820=1{,}996$.`
     },
     "r-mmaths18": {
       kind: "practice", slug: "2018-mmaths-individual-4",

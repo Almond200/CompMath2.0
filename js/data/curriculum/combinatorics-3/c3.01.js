@@ -678,13 +678,13 @@ The system of equations was the record, and solving it showed that there is only
       slug: "2025-aime-i-7",
       answer: "821",
       hints: [String.raw`The last word is the one whose first letter is largest. Which letters could be the first letter of that word if it contains $G$?`],
-      solution: String.raw`__The last word.__ Each word begins with the smaller letter of its pair, and the last word is the pair whose smaller letter is largest. There are $11!!=10395$ pairings.
+      solution: String.raw`__The last word.__ Each word begins with the smaller letter of its pair, and the last word is the pair whose smaller letter is largest. There are $11!!=10{,}395$ pairings.
 
-__$G$ begins the last word.__ $G$ is paired with one of $H,\dots,L$ ($5$ ways), and the other four of $H,\dots,L$ must begin no word, so each is paired with one of $A,\dots,F$: $6\cdot5\cdot4\cdot3=360$ ways; the last two of $A,\dots,F$ pair together. So $1800$ pairings.
+__$G$ begins the last word.__ $G$ is paired with one of $H,\dots,L$ ($5$ ways), and the other four of $H,\dots,L$ must begin no word, so each is paired with one of $A,\dots,F$: $6\cdot5\cdot4\cdot3=360$ ways; the last two of $A,\dots,F$ pair together. So $1{,}800$ pairings.
 
 __$G$ ends the last word.__ $G$ is paired with a smaller letter $X$, and no other word begins with a letter larger than $X$. So every letter larger than $X$ other than $G$ is paired with a letter smaller than $X$. If $X=F$, the letters $H,\dots,L$ are paired with $A,\dots,E$ in $5!=120$ ways. If $X<F$, the letters larger than $X$ other than $G$ number at least $6$, but fewer than $6$ letters are smaller than $X$: impossible.
 
-__The probability.__ $\frac{1920}{10395}=\frac{128}{693}$, so $m+n=\boxed{821}$.`
+__The probability.__ $\frac{1{,}920}{10{,}395}=\frac{128}{693}$, so $m+n=\boxed{821}$.`
     },
     "e-hmmt02": {
       kind: "example",

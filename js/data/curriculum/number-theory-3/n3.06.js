@@ -334,7 +334,7 @@ Chapter N3.7 replaces the integer descent step by multiplication by a unit: the 
 
 __The search.__ $x=1$ gives $1$ and $y=1$ or $2$. $x=2$ gives $16$ and $y=1$ or $5$. $x=5$ gives $121$ and $y=2$ or $13$. $x=13$ gives $841=29^2$ and $y=5$ or $34$. Checking every $x\le1{,}000$ finds $5x^2-4$ square only for $x=1,2,5,13,34,89,233,610$, and the pairs with $x\le y\le1{,}000$ are
 $$\begin{gathered}(1,1),(1,2),(2,5),(5,13),\\(13,34),(34,89),(89,233),(233,610),\end{gathered}$$
-so there are $\boxed{8}$. The next pair, $(610,1597)$, is too large.
+so there are $\boxed{8}$. The next pair, $(610,\ 1{,}597)$, is too large.
 
 __A pattern.__ In each pair the larger entry of one pair is the smaller entry of the next, and the new entry is $3y-x$: $3\cdot5-2=13$, $3\cdot13-5=34$. The entries are the Fibonacci numbers $F_1,F_3,F_5,\dots$. A check up to $1{,}000$ cannot show that the pattern continues forever, or that nothing else appears; Section 4 proves both.`
     },
@@ -496,11 +496,11 @@ __Unordered.__ $m=5$, so there is no diagonal, and there are $\boxed{15}$ unorde
       answer: "220",
       solution: String.raw`__Size.__ $\frac{2018}{2017}=1+\frac1{2017}$. Two entries equal to $1$ would make the sum exceed $2$. If no entry is $1$, all are at least $2$.
 
-__One entry equal to $1$.__ The others satisfy $\frac1y+\frac1z=\frac1{2017}$, so $(y-2017)(z-2017)=2017^2$, with positive factors. As $2017$ is prime, $d\in\left\{1,2017,2017^2\right\}$, giving $(y,z)=(2018,2017\cdot2018)$, $(4034,4034)$ and $(2017\cdot2018,2018)$. The entry $1$ can sit in any of the three places: $9$ triples.
+__One entry equal to $1$.__ The others satisfy $\frac1y+\frac1z=\frac1{2017}$, so $(y-2017)(z-2017)=2017^2$, with positive factors. As $2017$ is prime, $d\in\left\{1,2017,2017^2\right\}$, giving $(y,z)=(2018,2017\cdot2018)$, $(4{,}034,\ 4{,}034)$ and $(2017\cdot2018,2018)$. The entry $1$ can sit in any of the three places: $9$ triples.
 
 __No entry equal to $1$.__ If all entries are at least $3$, the sum is at most $1$. So some entry is $2$, say $x=2$, and $\frac1y+\frac1z=\frac12+\frac1{2017}$ with $2\le y\le z$. If $y\ge4$, the left side is at most $\frac12$. If $y=3$, then $\frac1z=\frac16+\frac1{2017}$, so $z<6$; but $\frac1z-\frac16$ is $\frac16$, $\frac1{12}$ or $\frac1{30}$ for $z=3,4,5$. So $y=2$ and $z=2017$: $3$ triples, the arrangements of $(2,2,2017)$.
 
-__The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\left(1+8068\right)\right]=3\cdot8{,}152{,}719=24{,}458{,}157$, and the second gives $3\cdot2021=6063$. The total $24{,}464{,}220$ leaves remainder $\boxed{220}$.`
+__The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\left(1+8{,}068\right)\right]=3\cdot8{,}152{,}719=24{,}458{,}157$, and the second gives $3\cdot2021=6{,}063$. The total $24{,}464{,}220$ leaves remainder $\boxed{220}$.`
     },
     "p-chmmc26": {
       kind: "practice",
@@ -508,11 +508,11 @@ __The sum.__ The first case gives $3\left[2\left(1+2018+2017\cdot2018\right)+\le
       answer: "3",
       solution: String.raw`__Clear denominators.__ $\frac1c=\frac1{2026}-\frac a{b^2}=\frac D{2026b^2}$ with $D=b^2-2026a$. So $D>0$ and $D\mid2026b^2$. Since $b^2=D+2026a$, $D\mid2026\left(D+2026a\right)$ gives $D\mid2026^2a$.
 
-__$a=1$.__ $D$ divides $2026^2=4\cdot1013^2$ ($1013$ is prime), and $b^2=2026+D$. The nine divisors give $b^2\in\{2027,2028,2030,3039,4052,6078,1028195,2054364,4106702\}$, and none is a square ($45^2=2025$, $46^2=2116$, $55^2=3025$, $56^2=3136$, $63^2=3969$, $64^2=4096$, $77^2=5929$, $78^2=6084$, $1014^2=1{,}028{,}196$, $1433^2=2{,}053{,}489$, $1434^2=2{,}056{,}356$, $2026^2=4{,}104{,}676$, $2027^2=4{,}108{,}729$).
+__$a=1$.__ $D$ divides $2026^2=4\cdot1{,}013^2$ ($1{,}013$ is prime), and $b^2=2026+D$. The nine divisors give $b^2\in\{2027,\ 2028,\ 2030,\ 3{,}039,\ 4{,}052,\ 6{,}078,\ 1{,}028{,}195,\ 2{,}054{,}364,\ 4{,}106{,}702\}$, and none is a square ($45^2=2025$, $46^2=2{,}116$, $55^2=3{,}025$, $56^2=3{,}136$, $63^2=3{,}969$, $64^2=4{,}096$, $77^2=5{,}929$, $78^2=6{,}084$, $1{,}014^2=1{,}028{,}196$, $1{,}433^2=2{,}053{,}489$, $1{,}434^2=2{,}056{,}356$, $2026^2=4{,}104{,}676$, $2027^2=4{,}108{,}729$).
 
-__$a=2$.__ $D\mid8\cdot1013^2$ and $b^2=4052+D$. The twelve divisors give $4053$, $4054$, $4056$, $4060$, $5065$, $6078$, $8104$, $12{,}156$, $1{,}030{,}221$, $2{,}056{,}390$, $4{,}108{,}728$ and $8{,}213{,}404$. None is a square: they lie strictly between $63^2$ and $64^2$, $71^2$ and $72^2$, $77^2$ and $78^2$, $90^2$ and $91^2$, $110^2$ and $111^2$, $1014^2$ and $1015^2$, $1434^2$ and $1435^2$, $2026^2$ and $2027^2$, $2865^2$ and $2866^2$.
+__$a=2$.__ $D\mid8\cdot1{,}013^2$ and $b^2=4{,}052+D$. The twelve divisors give $4{,}053$, $4{,}054$, $4{,}056$, $4{,}060$, $5{,}065$, $6{,}078$, $8{,}104$, $12{,}156$, $1{,}030{,}221$, $2{,}056{,}390$, $4{,}108{,}728$ and $8{,}213{,}404$. None is a square: they lie strictly between $63^2$ and $64^2$, $71^2$ and $72^2$, $77^2$ and $78^2$, $90^2$ and $91^2$, $110^2$ and $111^2$, $1{,}014^2$ and $1{,}015^2$, $1{,}434^2$ and $1{,}435^2$, $2026^2$ and $2027^2$, $2{,}865^2$ and $2{,}866^2$.
 
-__$a=3$.__ $b=78$ gives $D=6084-6078=6$, and $c=\frac{2026\cdot6084}6=2{,}054{,}364$. So the least $a$ is $\boxed{3}$.`
+__$a=3$.__ $b=78$ gives $D=6{,}084-6{,}078=6$, and $c=\frac{2026\cdot6{,}084}6=2{,}054{,}364$. So the least $a$ is $\boxed{3}$.`
     },
     "p-umd18": {
       kind: "practice",
@@ -612,7 +612,7 @@ The total is $\boxed{23}$; the first few are $(1,2,3)$, $(7,4,9)$, $(7,6,11)$, $
       hints: [String.raw`What do Vieta's formulas say about $a+b+c$ and $ab+bc+ca$? Once $c$ is gone, which quadratic form in $a$ and $b$ is fixed?`],
       solution: String.raw`__The form.__ By Vieta's formulas $a+b+c=0$ and $ab+bc+ca=-2011$. With $c=-a-b$, $ab+c(a+b)=ab-(a+b)^2=-\left(a^2+ab+b^2\right)$, so $a^2+ab+b^2=2011$.
 
-__Complete the square.__ $4\cdot2011=(2a+b)^2+3b^2=8044$, so $3b^2\le8044$ and $|b|\le51$. By symmetry take $b\ge0$. Among $b=0,\dots,51$, $8044-3b^2$ is a square only for $b=10$ ($7744=88^2$), $b=39$ ($3481=59^2$) and $b=49$ ($841=29^2$).
+__Complete the square.__ $4\cdot2011=(2a+b)^2+3b^2=8{,}044$, so $3b^2\le8{,}044$ and $|b|\le51$. By symmetry take $b\ge0$. Among $b=0,\dots,51$, $8{,}044-3b^2$ is a square only for $b=10$ ($7{,}744=88^2$), $b=39$ ($3{,}481=59^2$) and $b=49$ ($841=29^2$).
 
 __The roots.__ $b=10$ and $2a+10=\pm88$ give $a=39$ or $a=-49$; in both cases the three roots are $\{39,10,-49\}$. The other values of $b$ give the same set, up to order and sign. So $|a|+|b|+|c|=39+10+49=\boxed{98}$, and $m=-abc=-(39\cdot10\cdot(-49))=19{,}110$.`
     },
@@ -644,7 +644,7 @@ __Descent.__ Let $x<y$. For $x\ge3$, $y'\le\frac{x^2+2}{x+1}=x-1+\frac3{x+1}<x$.
 
 __The seed.__ $2x^2+2=kx^2$ gives $x^2\mid2$, so $x=1$ and $k=4$.
 
-__The chain.__ From $(1,1)$ the reverse move $(x,y)\to(y,4y-x)$ gives $(1,3)$, $(3,11)$, $(11,41)$, $(41,153)$, $(153,571)$, $(571,2131)$. Together with $(1,1)$, six pairs have $y\le1{,}000$: $\boxed{6}$.`
+__The chain.__ From $(1,1)$ the reverse move $(x,y)\to(y,4y-x)$ gives $(1,3)$, $(3,11)$, $(11,41)$, $(41,153)$, $(153,571)$, $(571,\ 2{,}131)$. Together with $(1,1)$, six pairs have $y\le1{,}000$: $\boxed{6}$.`
     },
     "e-markov": {
       kind: "example",
@@ -667,7 +667,7 @@ __The tree.__ Run the moves backwards. From a sorted triple $(x,y,z)$ the new tr
 - from $(2,29,169)$: $(2,169,985)$;
 - along the edge $x=1$: $(1,34,89)$, $(1,89,233)$, $(1,233,610)$.
 
-Every other new triple exceeds $1{,}000$; for instance $(13,34,1325)$ and $(1,610,1597)$. With the two seeds the count is $\boxed{13}$.`
+Every other new triple exceeds $1{,}000$; for instance $(13,\ 34,\ 1{,}325)$ and $(1,\ 610,\ 1{,}597)$. With the two seeds the count is $\boxed{13}$.`
     },
     "c-markov": {
       kind: "checkpoint",
@@ -871,7 +871,7 @@ and $N$ is not a square. So the largest $n$ is $1962$, answer $\boxed{\text{(C)}
 __$x\ge2$.__ The right side must exceed $1$, so $y>x$. For each prime $p$, $(x+y)v_p(x)=(y-x)v_p(y)$, so $x$ and $y$ have the same primes and $v_p(y)=r\,v_p(x)$ with $r=\frac{x+y}{y-x}>1$ the same for every $p$. So $y=x^r$, and $r(y-x)=x+y$ gives $y=x\cdot\frac{r+1}{r-1}$. With $s=r-1$, $x^s=1+\frac2s$.
 
 __The rational exponent.__ Write $s=\frac uv$ in lowest terms. Then $x^u=\left(\frac{u+2v}u\right)^v$, and the right side must be an integer.
-- If $u$ is odd, $\gcd(u+2v,u)=\gcd(2v,u)=1$, so $u=1$ and $x=(2v+1)^v$: $3,25,343,6561,\dots$
+- If $u$ is odd, $\gcd(u+2v,u)=\gcd(2v,u)=1$, so $u=1$ and $x=(2v+1)^v$: $3,\ 25,\ 343,\ 6{,}561,\ \dots$
 - If $u=2w$ is even, $v$ is odd, the fraction is $\frac{w+v}w$ in lowest terms, so $w=1$ and $x^2=(v+1)^v$. With $v$ odd, $v+1$ must be a square: $v=3$ gives $x=8$; the next, $v=15$, gives $x=2^{30}$.
 
 The smallest five are $1,3,8,25,343$, with sum $\boxed{380}$. For example $x=8$, $y=32$: $8^{40}=2^{120}=32^{24}$.`

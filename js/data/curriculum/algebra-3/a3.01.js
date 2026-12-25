@@ -681,7 +681,7 @@ Expanding to a quartic and minimizing it would need the methods of a later chapt
       kind: "example",
       slug: "2009-lehigh-math-contest-38",
       answer: "4034036",
-      solution: String.raw`__What signaled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1296=36^2$. Let $v=2000\cdot2017=4{,}034{,}000$. Then $2008\cdot2009=4{,}034{,}072=v+72$, so the radicand is
+      solution: String.raw`__What signaled the pairing.__ The four numbers $2000$, $2008$, $2009$, $2017$ satisfy $2000+2017=2008+2009$, and $1{,}296=36^2$. Let $v=2000\cdot2017=4{,}034{,}000$. Then $2008\cdot2009=4{,}034{,}072=v+72$, so the radicand is
 $$v(v+72)+36^2=(v+36)^2.$$
 The square root is $v+36=\boxed{4{,}034{,}036}$.
 

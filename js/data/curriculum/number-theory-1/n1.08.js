@@ -982,7 +982,7 @@ The question counts ordered triples. $(2,5,20),(2,6,12)$ and $(3,4,6)$ have thre
     },
     "c-10l": {
       kind: "practice", slug: "2010-lehigh-math-contest-8", answer: "1000", prompt: "Enter a number.",
-      solution: String.raw`For each $m$ with $m^3<10^9+8$ there is exactly one $n$. $1{,}000^3=10^9$ is small enough, and $1{,}001^3$ is larger by more than $3$ million. So $m=1,\dots,1000$, and there are $1{,}000$ pairs.`
+      solution: String.raw`For each $m$ with $m^3<10^9+8$ there is exactly one $n$. $1{,}000^3=10^9$ is small enough, and $1{,}001^3$ is larger by more than $3$ million. So $m=1,\dots,1{,}000$, and there are $1{,}000$ pairs.`
     },
     "c-02a": {
       kind: "practice", slug: "2002-amc-10a-4", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1105,7 +1105,7 @@ Both factors are greater than $-12$. So the only negative pair is $-8,-9$ with t
     },
     "d-25f": {
       kind: "practice", slug: "2025-fermat-contest-21", answer: "15", prompt: "Enter a number.",
-      solution: String.raw`$ab=108$. The pairs of factors are $1\cdot108,2\cdot54,3\cdot36,4\cdot27,6\cdot18,9\cdot12$. For $9$ and $12$ we get $81+144=225=15^2$. The others give $11665,2920,1305,745,360$, and none of these is a square. So $c=15$.`
+      solution: String.raw`$ab=108$. The pairs of factors are $1\cdot108,2\cdot54,3\cdot36,4\cdot27,6\cdot18,9\cdot12$. For $9$ and $12$ we get $81+144=225=15^2$. The others give $11{,}665,\ 2{,}920,\ 1{,}305,\ 745,\ 360$, and none of these is a square. So $c=15$.`
     },
     "d-03c": {
       kind: "practice", slug: "2003-columbus-state-tournament-50", answer: "E", prompt: "Enter the letter of your choice.",
@@ -1270,7 +1270,7 @@ It gets smaller only for $t\ge3$. Then $y=-1-3t\le-10$, so Bill needs at least $
     "e-18u": {
       kind: "practice", slug: "2018-umd-hsmc-part-i-16", answer: "E", prompt: "Enter the letter of your choice.",
       hints: [String.raw`The points lie in a rectangle. What happens to them if you turn the rectangle by $180^\circ$?`],
-      solution: String.raw`$m$ goes from $0$ to $99$ and $n$ from $0$ to $10$. This rectangle has $100\cdot11=1100$ points. We turn it by $180^\circ$: $(m,n)$ goes to $(99-m,10-n)$. The value $10m+99n$ becomes $1980-(10m+99n)$. So as many points lie below $990$ as above. On the line $10m+99n=990$ the number $n$ is a multiple of $10$, so there are only $(99,0)$ and $(0,10)$. The number of points with a value of at most $990$ is $\frac{1100-2}2+2=551$, choice (E).`
+      solution: String.raw`$m$ goes from $0$ to $99$ and $n$ from $0$ to $10$. This rectangle has $100\cdot11=1{,}100$ points. We turn it by $180^\circ$: $(m,n)$ goes to $(99-m,10-n)$. The value $10m+99n$ becomes $1{,}980-(10m+99n)$. So as many points lie below $990$ as above. On the line $10m+99n=990$ the number $n$ is a multiple of $10$, so there are only $(99,0)$ and $(0,10)$. The number of points with a value of at most $990$ is $\frac{1{,}100-2}2+2=551$, choice (E).`
     },
     "pf-each": {
       kind: "practice", proof: true,

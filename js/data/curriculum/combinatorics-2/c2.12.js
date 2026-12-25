@@ -322,7 +322,7 @@ The four points $(0,0)$, $(0,1)$, $(1,0)$, $(1,1)$ lie in different classes, so 
       q: String.raw`There are $2021$ people in a room, each with a name tag showing only their two initials, each chosen from the $26$ letters. What is the largest $x$ such that at least $x$ people are guaranteed to have identical name tags?`,
       choices: [String.raw`$2$`, String.raw`$3$`, String.raw`$4$`, String.raw`$5$`, String.raw`$6$`],
       answer: "B", prompt: "Enter the letter of your choice.",
-      solution: String.raw`The boxes are the $26^2=676$ possible tags. Since $2\cdot676=1352<2021$, some tag is worn by at least $\left\lceil\dfrac{2021}{676}\right\rceil=3$ people. Four is not guaranteed: $3\cdot676=2028\ge2021$, so the people can be spread with at most three per tag. The answer is $3$, (B).`
+      solution: String.raw`The boxes are the $26^2=676$ possible tags. Since $2\cdot676=1{,}352<2021$, some tag is worn by at least $\left\lceil\dfrac{2021}{676}\right\rceil=3$ people. Four is not guaranteed: $3\cdot676=2028\ge2021$, so the people can be spread with at most three per tag. The answer is $3$, (B).`
     },
     "ex-umd02": {
       kind: "example", slug: "2002-umd-hsmc-part-i-25",
@@ -505,16 +505,16 @@ So $M-m=2017-3=2014$.`
       answer: "4950", prompt: "Enter the least number of moves.",
       solution: String.raw`Adding a penny to $99$ stacks changes the differences between stacks exactly as taking a penny from the one stack left out would. Only the differences matter for "all equal", so think of each move as lowering the left-out stack by $1$ relative to the others.
 
-Stack $k$ starts $k-1$ above stack $1$. For all to be equal, stack $k$ must be left out $k-1$ more times than stack $1$, so at least $k-1$ times, and the number of moves is at least $\sum_{k=1}^{100}(k-1)=\frac{99\cdot100}2=4950$.
+Stack $k$ starts $k-1$ above stack $1$. For all to be equal, stack $k$ must be left out $k-1$ more times than stack $1$, so at least $k-1$ times, and the number of moves is at least $\sum_{k=1}^{100}(k-1)=\frac{99\cdot100}2=4{,}950$.
 
-That many suffice: leave out stack $k$ exactly $k-1$ times, in any order. Stack $k$ then receives $4950-(k-1)$ pennies and ends with $k+4950-(k-1)=4951$. So the least number of moves is $4950$.`
+That many suffice: leave out stack $k$ exactly $k-1$ times, in any order. Stack $k$ then receives $4{,}950-(k-1)$ pennies and ends with $k+4{,}950-(k-1)=4{,}951$. So the least number of moves is $4{,}950$.`
     },
     "p-nuts": {
       kind: "practice", slug: "2026-amc-10a-25",
       answer: "B", prompt: "Enter the letter of your choice.",
       solution: String.raw`Suppose it takes $D$ days and every room ends with $T$ nuts. Room $i$ receives $T-i$ nuts, at most one a day, so $T-1\le D$ (room $1$ needs the most). The nuts collected total $18D=\sum_{i=1}^{20}(T-i)=20T-210$.
 
-From $18D=20T-210$ and $D\ge T-1$: $20T-210\ge18T-18$, so $T\ge96$. Also $D=\frac{20T-210}{18}$ must be an integer, which needs $2T\equiv12\pmod{18}$, that is $T\equiv6\pmod9$. The least such $T$ is $96$, giving $D=\frac{1710}{18}=95$.
+From $18D=20T-210$ and $D\ge T-1$: $20T-210\ge18T-18$, so $T\ge96$. Also $D=\frac{20T-210}{18}$ must be an integer, which needs $2T\equiv12\pmod{18}$, that is $T\equiv6\pmod9$. The least such $T$ is $96$, giving $D=\frac{1{,}710}{18}=95$.
 
 $95$ days suffice. Each day Chris leaves out $2$ of the $20$ rooms, and room $i$ must be left out $D-(T-i)=i-1$ times, $190=2\cdot95$ omissions in all. Write the list of omissions in order: room $2$ once, room $3$ twice, and so on up to room $20$ nineteen times. On day $d$ leave out the rooms in places $d$ and $95+d$ of the list. These are two different rooms, since one room fills at most $19$ consecutive places. So the least number of days is $95$, (B).`
     },
@@ -648,7 +648,7 @@ The probability is $\frac{174}{512}=\frac{87}{256}$, and $100a+b=8{,}956$.`
       answer: "D", prompt: "Enter the letter of your choice.",
       solution: String.raw`Count the colorings of the $10$ segments with __no__ triangle of one color. At each vertex, the four segments must split $2$ and $2$: if three had the same color, say red, to $u,v,w$, then $uv$, $vw$, $uw$ would all be blue, or one of them red would complete a red triangle. So each color class is a graph on $5$ vertices in which every vertex has degree $2$ with no triangle, which means a single $5$-cycle (C2.11).
 
-The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle ({{ref:fig:penta-cycles}}). There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1{,}024}=\frac{253}{256}$, (D).
+The red segments form a $5$-cycle, and then the blue ones form the complementary $5$-cycle, which also has no triangle ({{ref:fig:penta-cycles}}). There are $\frac{4!}2=12$ cycles through five labeled points, so $12$ colorings have no one-color triangle. The probability is $1-\frac{12}{1024}=\frac{253}{256}$, (D).
 
 {{fig:penta-cycles}}`
     },
@@ -692,7 +692,7 @@ So the least $n$ is $45$.`
       answer: "9900", prompt: "Enter $N+M$.",
       solution: String.raw`__The minimum.__ Order $A$ as $a_1<\dots<a_{99}$. The differences $a_1-a_{99}<a_1-a_{98}<\dots<a_1-a_1=0<a_2-a_1<\dots<a_{99}-a_1$ are $197$ different numbers, so $|A-A|\ge197$; and $A=\{1,\dots,99\}$ gives exactly the $197$ numbers $-98,\dots,98$. So $N=197$.
 
-__The maximum.__ $A-A$ contains $0$ and at most $99\cdot98$ other differences $a_i-a_j$ with $i\ne j$, so $|A-A|\le9703$. For $A=\{1,2,4,\dots,2^{98}\}$ all these differences are different: $2^i-2^j$ determines $i$ and $j$ (its binary form). So $M=9703$, and $N+M=9900$.`
+__The maximum.__ $A-A$ contains $0$ and at most $99\cdot98$ other differences $a_i-a_j$ with $i\ne j$, so $|A-A|\le9{,}703$. For $A=\{1,2,4,\dots,2^{98}\}$ all these differences are different: $2^i-2^j$ determines $i$ and $j$ (its binary form). So $M=9{,}703$, and $N+M=9{,}900$.`
     },
     "p-amc24": {
       kind: "practice", slug: "2024-amc-10a-20",

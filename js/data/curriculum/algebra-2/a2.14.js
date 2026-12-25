@@ -444,7 +444,7 @@ $$\frac{2m}{m^4+m^2+1}=\frac1{m^2-m+1}-\frac1{m^2+m+1}.$$
 
 __The telescope.__ With $g(m)=m^2-m+1$, we have $g(m+1)=m^2+m+1$, so the term is $\frac1{g(m)}-\frac1{g(m+1)}$, and the sum is
 $$\frac1{g(1)}-\frac1{g(2024)}=1-\frac1{4{,}094{,}553}=\frac{4{,}094{,}552}{4{,}094{,}553}.$$
-Consecutive integers are coprime, so $a+b=8{,}189{,}105$, which leaves $105$ on division by $1000$.
+Consecutive integers are coprime, so $a+b=8{,}189{,}105$, which leaves $105$ on division by $1{,}000$.
 
 Neither quadratic factor has a real root, and the full decomposition with linear numerators gives the same split: here the coefficients happen to be constants.`
     },
@@ -639,7 +639,7 @@ $$\begin{aligned}&\frac12\left(g(1)+g(2)-g(49)-g(50)\right)\\&\quad=\frac12\left
     "r-ahsme91": {
       kind: "practice", slug: "1991-ahsme-25",
       answer: "D", prompt: "Enter the letter of your choice.",
-      solution: String.raw`$T_k=\frac{k(k+1)}2$ and $T_k-1=\frac{k^2+k-2}2=\frac{(k-1)(k+2)}2$, so $\frac{T_k}{T_k-1}=\frac k{k-1}\cdot\frac{k+1}{k+2}$. The two products telescope: $\prod_{k=2}^n\frac k{k-1}=n$ and $\prod_{k=2}^n\frac{k+1}{k+2}=\frac3{n+2}$. So $P_n=\frac{3n}{n+2}$ and $P_{1991}=\frac{5973}{1993}\approx2.997$, closest to $2.9$: choice (D).`
+      solution: String.raw`$T_k=\frac{k(k+1)}2$ and $T_k-1=\frac{k^2+k-2}2=\frac{(k-1)(k+2)}2$, so $\frac{T_k}{T_k-1}=\frac k{k-1}\cdot\frac{k+1}{k+2}$. The two products telescope: $\prod_{k=2}^n\frac k{k-1}=n$ and $\prod_{k=2}^n\frac{k+1}{k+2}=\frac3{n+2}$. So $P_n=\frac{3n}{n+2}$ and $P_{1991}=\frac{5{,}973}{1993}\approx2.997$, closest to $2.9$: choice (D).`
     },
     "r-chmmc16": {
       kind: "practice", slug: "2016-chmmc-individual-4",

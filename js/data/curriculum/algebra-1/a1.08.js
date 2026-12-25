@@ -1567,9 +1567,9 @@ The corners are on the lines $y=0$ and $x=y$. For $y=0$ we get $2|x|=2$, so $(1,
       hints: [String.raw`What happens to $|x+y|$ if $x$ and $y$ have the same sign, and if they have different signs?`],
       solution: String.raw`{{fig:hex}}
 
-If $x$ and $y$ are both at least $0$, then the condition is $2(x+y)\le1000$, so $x+y\le500$. This is a right triangle with the legs $500$ and the area $125{,}000$. By symmetry the same is true if both are at most $0$.
+If $x$ and $y$ are both at least $0$, then the condition is $2(x+y)\le1{,}000$, so $x+y\le500$. This is a right triangle with the legs $500$ and the area $125{,}000$. By symmetry the same is true if both are at most $0$.
 
-If they have different signs, let $m$ be the larger one of $|x|$ and $|y|$ and $s$ the smaller one. Then $|x+y|=m-s$, and the condition is $m+s+(m-s)=2m\le1000$. So $|x|\le500$ and $|y|\le500$. In each of the two quadrants this is a square with the area $250{,}000$.
+If they have different signs, let $m$ be the larger one of $|x|$ and $|y|$ and $s$ the smaller one. Then $|x+y|=m-s$, and the condition is $m+s+(m-s)=2m\le1{,}000$. So $|x|\le500$ and $|y|\le500$. In each of the two quadrants this is a square with the area $250{,}000$.
 
 The total area is $2\cdot125{,}000+2\cdot250{,}000=750{,}000$. The region is the hexagon in {{ref:fig:hex}}.`
     },
