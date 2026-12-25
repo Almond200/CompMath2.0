@@ -5,6 +5,7 @@
 - *The cause:* the page tells the browser that a strip at its top is hidden by the top bar. The search box is in that strip, so the browser scrolled the page up to bring the box out, when it got the focus and again at every key typed. The bar moves with the page, so it never got there. Earlier fixes (2026-10-12, 2026-11-08 and 2026-12-24) each held the page still for one way into the box and missed the typing.
 - *The fix:* while something in the top bar has the focus, no strip counts as hidden (`css/styles.css`). The code that held the page still is gone, since nothing moves it now.
 - `tools/check-search-still.cjs` tries clicks, taps, Tab and "/", then typing, deleting, clearing and closing, from the top and from far down seven kinds of page, wide and phone, in Chrome's engine and Safari's.
+- *Back to the same place:* when the top of the view fell between two cards, the page remembered the whole section instead of a card, so Back could come out some 50 pixels off. It now remembers the card on screen.
 - *Two checks caught up with the app:* `check-focus-archives` and `check-search-address`.
 
 **One set of rules for links (Claude, 2026-12-25; owner's request).**

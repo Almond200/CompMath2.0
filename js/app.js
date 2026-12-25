@@ -1725,6 +1725,13 @@
       el = [...$content.querySelectorAll("[id]")].find(e => e.getBoundingClientRect().bottom > yTop) || null;
       if (!el) return null;
     }
+    // The point can fall in the gap between two cards, on the section that holds them all. Its top may be
+    // far above, past cards that come out taller or shorter next time, so take what is on screen in it.
+    const inner = [...el.querySelectorAll("[id]")].find(e => {
+      const r = e.getBoundingClientRect();
+      return r.height && r.bottom > yTop && !e.closest("svg");
+    });
+    if (inner && inner.getBoundingClientRect().top < window.innerHeight) el = inner;
     return { a: el.id, o: el.getBoundingClientRect().top };
   }
   function saveScrollPlace() {
