@@ -465,6 +465,8 @@ window.AppCardFace = function (app) {
   // whole page per card.
   function fitBatch(els) {
     if (!els.length) return;
+    // The formula at the top of a card's own page is larger, and only its width is fitted.
+    const isMain = el => el.classList.contains("detail-formula"), size = el => isMain(el) ? 1.45 : 1.18;
     els.forEach(el => {
       el.classList.remove("fd-scroll");
       const k = el.querySelector(".katex");
@@ -478,12 +480,12 @@ window.AppCardFace = function (app) {
       if (!k || w <= 0) return null;
       const d = el.querySelector(".katex-display") || k;
       // A full formula on a large card may be as tall as it needs; only its width is fitted.
-      const wide = (el.scrollWidth - pad) / w;
-      return { el, k, over: el.dataset.full ? wide : Math.max(wide, d.offsetHeight / CARD_FORMULA_MAX_H) };
+      const wide = isMain(el) ? d.scrollWidth / w : (el.scrollWidth - pad) / w;
+      return { el, k, over: el.dataset.full || isMain(el) ? wide : Math.max(wide, d.offsetHeight / CARD_FORMULA_MAX_H) };
     }).filter(x => x && x.over > 1.002);
     const scaleAll = items => items.forEach(x => {
       x.scale = Math.max(0.55, 0.96 / x.over);
-      x.k.style.fontSize = (1.18 * x.scale).toFixed(3) + "em";
+      x.k.style.fontSize = (size(x.el) * x.scale).toFixed(3) + "em";
     });
     const first = measure(els);
     scaleAll(first);
@@ -491,7 +493,7 @@ window.AppCardFace = function (app) {
     // horizontal scrollbar instead of being cut short. Thumbnails are written to fit, so this
     // is a fallback.
     first.filter(x => x.scale < CARD_FORMULA_MIN && !x.el.dataset.full).forEach(x => {
-      x.k.style.fontSize = (1.18 * CARD_FORMULA_MIN).toFixed(3) + "em";
+      x.k.style.fontSize = (size(x.el) * CARD_FORMULA_MIN).toFixed(3) + "em";
       x.el.classList.add("fd-scroll");
     });
   }
@@ -500,6 +502,7 @@ window.AppCardFace = function (app) {
   let fitObserver = null;
   function fitCardFormulas(container) {
     const cards = container.querySelectorAll(".cards > .card");
+    fitBatch([...container.querySelectorAll(".detail-formula[data-latex]")]);
     if (!("IntersectionObserver" in window)) {
       container.querySelectorAll('.card[data-math="0"]').forEach(c => { c.dataset.math = "1"; renderMath(c); });
       fitBatch([...container.querySelectorAll(".card .formula-display[data-latex]")]);

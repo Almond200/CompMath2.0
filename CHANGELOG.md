@@ -1,5 +1,10 @@
 # Changelog
 
+**Card pages answer taps again on a phone (Claude, 2026-12-25; found on the walk through the app).**
+- *Taps.* On a touch screen, the invisible area around "Copy LaTeX" and "Copy Asymptote" covered the whole screen of a card's page, so a tap on a link, the star or an example copied code instead. A leftover `position: static` caused it and is gone. `check-phone.cjs` now fails on any button whose tap area spreads far past it.
+- *Formulas.* The formula at the top of a card's page shrinks to fit a narrow screen, down to 72%, and only then scrolls sideways. It used to run past the edge.
+- *Home.* On a phone the sections of the home page have one width instead of each its own.
+
 **The figure pass is finished (Claude, 2026-12-25).** The last 97 diagrams: 24 in Geometry III (mostly its Checkpoints), 30 graphs in A1.5 and A1.6, 12 in A2.6 and A2.21 (parabolas, reflections and turns), 23 in C1.7, C1.8, C2.11 and C3.7 (paths, tilings, graphs and tournaments, necklaces) and 8 in Number Theory II and III (exponents on a circle, the odd numbers of Pascal's triangle, lattice points under a line). The items still without a figure are computation, algebra and counting, which AUTHORING-STANDARD §9 leaves without one.
 
 **The figure pass, second round: Geometry I (Claude, 2026-12-25).** 53 new diagrams in the solutions of Geometry I: triangles that a count or an inequality allows (G1.2), similar figures (G1.3), right triangles (G1.4), areas and centers (G1.5, G1.6), polygons and arcs (G1.7), lines and lattice polygons (G1.8) and solids (G1.9). What is left without one there is counting and algebra. The owner also settled the list of open work: no chapter on limits, Flashcards, Quiz and Formula Web on hold indefinitely, and after the figure pass a walk through the app and the 2026 papers (PLAN.md).
