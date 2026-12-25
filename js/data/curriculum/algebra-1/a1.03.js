@@ -1635,7 +1635,7 @@ In the other order the same two factors are multiplied. The result is the same.`
     "c-avg": {
       kind: "checkpoint",
       q: String.raw`Ben wants to run two laps with an average speed of $10$ kilometers per hour. He ran the first lap at only $5$ kilometers per hour. How fast must he run the second lap?`,
-      choices: [String.raw`$10$ kilometers per hour`, String.raw`$15$ kilometers per hour`, String.raw`$20$ kilometers per hour`, String.raw`It is not possible any more.`],
+      choices: [String.raw`$10$ kilometers per hour`, String.raw`$15$ kilometers per hour`, String.raw`$20$ kilometers per hour`, String.raw`It is no longer possible.`],
       answer: "D",
       solution: String.raw`For two laps at $10$ kilometers per hour he has a certain time. One lap at half of this speed takes exactly this time. So nothing is left for the second lap. The answer $15$ would be right if he ran for equal times and not for equal distances.`
     },
@@ -1907,7 +1907,7 @@ where the second equation has $2b$ instead of $b$. The first gives $b^2=c^2+6c$.
 - In the fifth round it grows to $100$ and falls to $-50$: second meeting.
 - In the sixth round it grows from $-50$ to $50$ and falls to $-100$: two more meetings.
 - In the seventh round it grows from $-100$ exactly to $0$ and falls again: fifth meeting.
-- After that it does not reach $0$ any more.
+- After that it does not reach $0$ again.
 
 They meet $5$ times, choice (B).`
     },

@@ -140,7 +140,7 @@ keep(f)
 p, step, pts = 0j, 1 + 0j, [0j]
 for _ in range(12): p += step; pts.append(p); step *= 0.5j
 assert close(p, 0.8 + 0.4j, 1e-3)
-f = Fig("spiral", "A path of segments from 0 to 1, then up by one half, left by one quarter, down by one eighth, spiralling in to a point at (4/5, 2/5).",
+f = Fig("spiral", "A path of segments from 0 to 1, then up by one half, left by one quarter, down by one eighth, spiraling in to a point at (4/5, 2/5).",
         r"The path of the bug. Each segment is the previous one multiplied by $\frac i2$, and the path closes in on $\frac45+\frac25i$.",
         (-0.15, 1.2, -0.15, 0.65), width=340)
 for a, b in zip(pts, pts[1:7]): f.arrow(P(a), P(b), "key", head=6)

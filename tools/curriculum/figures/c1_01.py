@@ -19,7 +19,7 @@ def disk(f, p, r, role="key", fill="ff"): f.poly([ray(p, 10 * j, r) for j in ran
 S = {(r, b) for r in range(1, 7) for b in range(1, 7)}
 assert len(S) == 36 and len({(min(p), max(p)) for p in S}) == 21 and len({r + b for r, b in S}) == 11
 f = Fig("dice", "A 6 by 6 table: the rows are the red numbers 1 to 6, the columns the blue numbers 1 to 6, and each cell shows the sum; the 21 cells on and above the diagonal are shaded",
-        "Each cell is an ordered pair (red, blue) and shows its sum. The $21$ shaded cells, on and above the diagonal, are the outcomes when the dice can't be told apart.", (-1.6, 6.3, -0.3, 7.5), width=380)
+        "Each cell is an ordered pair (red, blue) and shows its sum. The $21$ shaded cells, on and above the diagonal, are the outcomes when the dice cannot be told apart.", (-1.6, 6.3, -0.3, 7.5), width=380)
 for r in range(1, 7):
     for b in range(1, 7):
         x, y = b - 1, 6 - r

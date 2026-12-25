@@ -65,12 +65,11 @@ it and On contests; none does now.
   Key forms bullet is a structural separator and does not count. The corpus measured a median
   of 2 per write-up when this was first written; on 2026-10-23 it is a median of 0, a 90th
   percentile of 4, and 375 write-ups use none (`scan-conventions.py` prints the current figures).
-- **American spellings.** `center`, not `centre` (the corpus runs about 4:1 American, and the
-  problem database was 100% American before it drifted). Likewise `-ize`, not `-ise`:
-  `recognize`, `normalize`, `minimize`. That axis is messier — 221 `-ize` against 75 `-ise`, and
-  nearly even on `recognize`/`recognise` — so apply it to what you write and leave the rest. In
-  both cases, if you are editing a long-standing card that uses a British spelling, leave it; do
-  not sweep a whole file to fix one word you introduced.
+- **American spellings.** `center`, not `centre`. Likewise `-ize`, not `-ise`:
+  `recognize`, `normalize`, `minimize`; one `l` in `canceled`, `labeled`, `traveling`; `toward`,
+  not `towards`. Every card and textbook was brought to American spelling on 2026-12-25 (owner),
+  so fix a British form wherever you meet one in them. Leave contest statements, published
+  titles, and British search words in `keywords` as they are.
 
 ## Checklist for a new or edited card
 

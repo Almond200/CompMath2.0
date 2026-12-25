@@ -148,7 +148,7 @@ Negative exponents are the same thing in another notation. For $x^{-2}$ write $\
 
 A number and its reciprocal give the same sum. The least value in the table is $2$. For negative $x$ all signs change. So it seems that $x+\frac1x$ is never between $-2$ and $2$.
 
-When we square the sum, the product $x\cdot\frac1x=1$ has no $x$ any more:
+When we square the sum, the product $x\cdot\frac1x=1$ no longer contains $x$:
 $$\left(x+\frac1x\right)^2=x^2+2+\frac1{x^2}.$$
 
 :::theorem thm-u | A number plus its reciprocal
@@ -841,7 +841,7 @@ So the equation has no solution for $m=13$, $m=3$ and $m=-2$. Only the first of 
       title: "There and back along a moving line",
       solution: String.raw`Choose units: the army has the length $1$ and the speed $1$. It passes the bomb in the time $1$. Let $r$ be the speed of the runner.
 
-On the way to the rear the two move towards each other, with the relative speed $r+1$ (A1.3.2). On the way back the relative speed is $r-1$. In both cases the runner covers the length $1$ relative to the army. So
+On the way to the rear the two move toward each other, with the relative speed $r+1$ (A1.3.2). On the way back the relative speed is $r-1$. In both cases the runner covers the length $1$ relative to the army. So
 $$\frac1{r+1}+\frac1{r-1}=1.$$
 We solved this equation at the beginning of the section: $r=1\pm\sqrt2$. The runner must be faster than the army, so the ratio is $1+\sqrt2$.`
     },
@@ -1108,7 +1108,7 @@ The smallest $c$ gives the smallest denominator and the largest value. This is t
       kind: "practice", slug: "2005-columbus-state-tournament-26", answer: "A", prompt: "Enter the letter of your choice.",
       solution: String.raw`After $t$ minutes $20t$ liters of brine have come in, with $40\cdot20t=800t$ grams of salt. The tank holds $4000+20t$ liters. So
 $$C(t)=\frac{800t}{4000+20t}=\frac{40t}{200+t},$$
-choice (A). Since $C(t)=40-\frac{8000}{200+t}$, the concentration rises towards $40$, which is the concentration of the brine.`
+choice (A). Since $C(t)=40-\frac{8000}{200+t}$, the concentration rises toward $40$, which is the concentration of the brine.`
     },
     "p-line": {
       kind: "practice", answer: "7", prompt: "Enter a number.",

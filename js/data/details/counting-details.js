@@ -941,7 +941,7 @@ The counting formula comes from writing permutations down. List the $n$ elements
 ## Useful observations
 - A condition on an iterate becomes a list of allowed cycle lengths at once: $$f^{\,k}(x) = x \text{ for every } x \iff \text{every cycle length divides } k.$$ The count is then a sum over the partitions of $n$ into allowed parts, each type counted by the formula.
 - The largest order of a permutation of $n$ elements is the largest $\operatorname{lcm}$ of a partition of $n$; for $n = 8$ it is $15$, from $3 + 5$.
-- The sign is an invariant for swapping puzzles. In the $15$-puzzle every move swaps the blank with a neighbour, and the blank changes colour on a checkerboard each time, so a position with the blank back in its corner was reached by an even number of swaps: the tiles $14$ and $15$ alone exchanged, an odd permutation, can never be reached.
+- The sign is an invariant for swapping puzzles. In the $15$-puzzle every move swaps the blank with a neighbor, and the blank changes color on a checkerboard each time, so a position with the blank back in its corner was reached by an even number of swaps: the tiles $14$ and $15$ alone exchanged, an odd permutation, can never be reached.
 - Moving $k$ places at a time around $n$ positions splits them into $\gcd(n, k)$ cycles, each of length $\frac{n}{\gcd(n, k)}$. A position returns after $m$ steps exactly when $n$ divides $mk$, which first happens at $m = \frac{n}{\gcd(n, k)}$.
 
 ## Applications
@@ -2196,9 +2196,9 @@ The graph is bipartite, with the applicants $X$ on one side and the jobs on the 
 ## Why it works
 The condition $\lvert N(S)\rvert \ge \lvert S\rvert$ for every $S \subseteq X$ is clearly necessary: a group of applicants adjacent to fewer jobs than its size cannot all be matched.
 
-Sufficiency, by induction on $\lvert X\rvert$; one applicant is matched to any neighbour. Case 1: every nonempty $S \ne X$ has $\lvert N(S)\rvert \ge \lvert S\rvert + 1$. Match any $x$ to any neighbour $y$ and delete both. Every $N(S)$ loses at most $y$, so the condition still holds and the rest is matched by induction.
+Sufficiency, by induction on $\lvert X\rvert$; one applicant is matched to any neighbor. Case 1: every nonempty $S \ne X$ has $\lvert N(S)\rvert \ge \lvert S\rvert + 1$. Match any $x$ to any neighbor $y$ and delete both. Every $N(S)$ loses at most $y$, so the condition still holds and the rest is matched by induction.
 
-Case 2: some nonempty $S_0 \ne X$ has $\lvert N(S_0)\rvert = \lvert S_0\rvert$. Within $S_0$ and $N(S_0)$ the condition holds, so $S_0$ is matched by induction. For the rest, take $T \subseteq X \setminus S_0$; its new neighbourhood, outside $N(S_0)$, has size
+Case 2: some nonempty $S_0 \ne X$ has $\lvert N(S_0)\rvert = \lvert S_0\rvert$. Within $S_0$ and $N(S_0)$ the condition holds, so $S_0$ is matched by induction. For the rest, take $T \subseteq X \setminus S_0$; its new neighborhood, outside $N(S_0)$, has size
 $$\lvert N(T \cup S_0)\rvert - \lvert N(S_0)\rvert \ge \lvert T\rvert + \lvert S_0\rvert - \lvert S_0\rvert = \lvert T\rvert,$$
 so $X \setminus S_0$ is matched into the remaining jobs by induction, and the two matchings together saturate $X$.
 
@@ -2399,11 +2399,11 @@ Olympiad combinatorics on grids and bipartite structures. The min-max duality is
 The graph is simple and has no clique on $r + 1$ vertices. The exact maximum, when $r$ does not divide $n$, is the number of edges of the Turán graph with parts of sizes differing by at most one.
 
 ## Why it works
-Step 1, Mantel ($r = 2$). In a triangle-free graph the two ends of an edge $uv$ have no common neighbour, so $d(u) + d(v) \le n$. Adding over the $e$ edges, each vertex $v$ is counted $d(v)$ times:
+Step 1, Mantel ($r = 2$). In a triangle-free graph the two ends of an edge $uv$ have no common neighbor, so $d(u) + d(v) \le n$. Adding over the $e$ edges, each vertex $v$ is counted $d(v)$ times:
 $$\sum_v d(v)^2 \le ne, \qquad \sum_v d(v)^2 \ge \frac{\left(\sum d(v)\right)^2}n = \frac{4e^2}n,$$
 by [[cauchy-schwarz|Cauchy-Schwarz]], so $e \le \frac{n^2}4$.
 
-Step 2, the general bound, by induction on $n$. For $n \le r$ even the complete graph has $\frac{n(n-1)}2 \le \left(1 - \frac1r\right)\frac{n^2}2$ edges. Otherwise, if $G$ has no $K_r$, the bound for $r - 1$ is smaller and applies. If it has a $K_r$ on a set $A$, then $A$ holds $\binom r2$ edges, each outside vertex has at most $r - 1$ neighbours in $A$, and the other $n - r$ vertices hold at most $\left(1 - \frac1r\right)\frac{(n - r)^2}2$ edges by induction.
+Step 2, the general bound, by induction on $n$. For $n \le r$ even the complete graph has $\frac{n(n-1)}2 \le \left(1 - \frac1r\right)\frac{n^2}2$ edges. Otherwise, if $G$ has no $K_r$, the bound for $r - 1$ is smaller and applies. If it has a $K_r$ on a set $A$, then $A$ holds $\binom r2$ edges, each outside vertex has at most $r - 1$ neighbors in $A$, and the other $n - r$ vertices hold at most $\left(1 - \frac1r\right)\frac{(n - r)^2}2$ edges by induction.
 
 Adding, $e \le \binom r2 + (r - 1)(n - r) + \frac{r - 1}{2r}(n - r)^2 = \frac{r - 1}{2r}\left(r^2 + 2r(n - r) + (n - r)^2\right) = \left(1 - \frac1r\right)\frac{n^2}2$. The Turán graph with $r$ parts of size $\frac nr$ misses exactly the edges inside parts, so it has $\binom n2 - r\binom{n/r}2 = \left(1 - \frac1r\right)\frac{n^2}2$ edges.
 
@@ -3360,7 +3360,7 @@ An identity of formal power series: the coefficients of each power of $x$ agree.
 ## Why it works
 Expanding the product, each term picks distinct exponents, so the coefficient of $x^n$ counts the partitions of $n$ into distinct parts, each with sign $(-1)^{\text{number of parts}}$. The theorem says these cancel in pairs, except at pentagonal $n$.
 
-Franklin's pairing does the cancelling. Draw a partition into distinct parts as rows of dots, longest first. Let $s$ be the smallest part, and let $\sigma$ be the length of the slope: the number of rows, starting from the top, whose lengths go down by exactly $1$ each step. If $s \le \sigma$, remove the bottom row and add one dot to each of the top $s$ rows; if $s \gt \sigma$, remove the last dot of each of the $\sigma$ rows on the slope and make them a new bottom row. Each move changes the number of parts by one, so it flips the sign, and doing it twice returns the original partition.
+Franklin's pairing does the canceling. Draw a partition into distinct parts as rows of dots, longest first. Let $s$ be the smallest part, and let $\sigma$ be the length of the slope: the number of rows, starting from the top, whose lengths go down by exactly $1$ each step. If $s \le \sigma$, remove the bottom row and add one dot to each of the top $s$ rows; if $s \gt \sigma$, remove the last dot of each of the $\sigma$ rows on the slope and make them a new bottom row. Each move changes the number of parts by one, so it flips the sign, and doing it twice returns the original partition.
 
 The move fails only when the bottom row is itself part of the slope and $s = \sigma$ or $s = \sigma + 1$. Those are the shapes with $k$ rows of lengths $2k - 1, \ldots, k$, which add to $\frac{k(3k - 1)}{2}$, and with rows $2k, \ldots, k + 1$, which add to $\frac{k(3k + 1)}{2}$. Each is left alone with sign $(-1)^k$, which is the theorem.
 
@@ -3926,18 +3926,18 @@ A late AIME problem asks for the fewest stamps of a few denominations that make 
 Object.assign(window.MATH_DETAILS, {
 "polya-urn": String.raw`
 ## Key forms
-- every order of $k$ red and $n - k$ blue draws has probability $\frac{r^{(k)}\, b^{(n - k)}}{(r + b)^{(n)}}$ — the probability depends only on how many of each colour are drawn
+- every order of $k$ red and $n - k$ blue draws has probability $\frac{r^{(k)}\, b^{(n - k)}}{(r + b)^{(n)}}$ — the probability depends only on how many of each color are drawn
 - $P(k \text{ red in } n \text{ draws}) = \frac{1}{n + 1}$ for $k = 0, 1, \ldots, n$, starting from one red and one blue — every split is equally likely
 - $P(k \text{ red in } n \text{ draws}) = \frac{2(k + 1)}{(n + 1)(n + 2)}$, starting from two red and one blue — linear in $k$
 - $P(\text{draw } m \text{ is red}) = \frac{r}{r + b}$ for every $m$ — each single draw has the starting odds
 
 ## Conditions
-After each draw the ball goes back with exactly one more ball of the same colour, and each draw is uniform over the balls in the urn. The rising product is $x^{(m)} = x(x + 1)\cdots(x + m - 1)$, with $x^{(0)} = 1$. With more colours the same argument gives a product of rising products for each colour.
+After each draw the ball goes back with exactly one more ball of the same color, and each draw is uniform over the balls in the urn. The rising product is $x^{(m)} = x(x + 1)\cdots(x + m - 1)$, with $x^{(0)} = 1$. With more colors the same argument gives a product of rising products for each color.
 
 ## Why it works
 Take one order of draws with $k$ reds and $n - k$ blues. Before each draw the urn holds $r + b$ balls plus one for every earlier draw, so the denominators of the $n$ step probabilities are $r + b, r + b + 1, \ldots, r + b + n - 1$, whatever the order; their product is $(r + b)^{(n)}$.
 
-The numerators come from the colour drawn. The first red draw finds $r$ red balls, the second $r + 1$, and the $j$th finds $r + j - 1$, because exactly $j - 1$ reds have been added. So the red draws contribute $r(r + 1)\cdots(r + k - 1) = r^{(k)}$ wherever they fall, and the blue draws contribute $b^{(n - k)}$. The probability of the order is $\frac{r^{(k)} b^{(n - k)}}{(r + b)^{(n)}}$, the same for all $\binom{n}{k}$ orders, and adding them gives the formula.
+The numerators come from the color drawn. The first red draw finds $r$ red balls, the second $r + 1$, and the $j$th finds $r + j - 1$, because exactly $j - 1$ reds have been added. So the red draws contribute $r(r + 1)\cdots(r + k - 1) = r^{(k)}$ wherever they fall, and the blue draws contribute $b^{(n - k)}$. The probability of the order is $\frac{r^{(k)} b^{(n - k)}}{(r + b)^{(n)}}$, the same for all $\binom{n}{k}$ orders, and adding them gives the formula.
 
 With $r = b = 1$, $1^{(k)} = k!$ and $2^{(n)} = (n + 1)!$, so the probability is $\binom{n}{k} \frac{k!\,(n - k)!}{(n + 1)!} = \frac{1}{n + 1}$. With $r = 2$, $b = 1$, $2^{(k)} = (k + 1)!$ and $3^{(n)} = \frac{(n + 2)!}{2}$, giving $\binom{n}{k} \frac{2 (k + 1)!\,(n - k)!}{(n + 2)!} = \frac{2(k + 1)}{(n + 1)(n + 2)}$.
 
@@ -3952,13 +3952,13 @@ For a single draw, the order argument shows the draws are exchangeable: the prob
 The final contents of an urn after a fixed number of draws, the distribution of votes or group sizes in a reinforcing process, and the probability of a particular draw late in the sequence.
 
 ## Contest profile
-Rare: an AMC 10/12 urn that adds a ball of the drawn colour, where noticing that every order is equally likely replaces a tree of cases, and HMMT versions in which the urn is disguised as votes or groups.
+Rare: an AMC 10/12 urn that adds a ball of the drawn color, where noticing that every order is equally likely replaces a tree of cases, and HMMT versions in which the urn is disguised as votes or groups.
 `
 });
 Object.assign(window.MATH_DETAILS, {
 "bound-and-construct": String.raw`
 ## When to use
-The problem asks for the maximum or minimum of a quantity over all configurations that obey some rule: how many pieces fit on a board with no two attacking, the fewest weighings or moves that always suffice, the largest set with no forbidden pair, the smallest $n$ for which something is forced, or the best constant $c$ in an inequality. A question that asks for the extreme value of a formula in one or two real variables is usually optimization instead, with [[am-gm|AM-GM]] or completing the square, though the same two halves are still needed.
+The problem asks for the maximum or minimum of a quantity over all configurations that obey some rule: how many pieces fit on a board with no two attacking, the fewest weighings or moves that always suffice, the largest set with no forbidden pair, the smallest $n$ for which something is forced, or the best constant $c$ in an inequality. A question that asks for the extreme value of a formula in one or two real variables is usually optimization instead, with [[am-gm|AM–GM]] or completing the square, though the same two halves are still needed.
 
 ## How
 1. Try small cases or a smaller board to guess the answer $M$ and to see what the best configurations look like.
@@ -4026,7 +4026,7 @@ A rule is stated in words, "if a student gets every multiple-choice question rig
 4. Negate compound parts with De Morgan's laws: not ($A$ and $B$) is (not $A$) or (not $B$); not ($A$ or $B$) is (not $A$) and (not $B$). "Not every $x$ is $A$" is "some $x$ is not $A$".
 5. Chain rules: from $P \Rightarrow Q$ and $Q \Rightarrow R$, conclude $P \Rightarrow R$, and so also $\neg R \Rightarrow \neg P$.
 
-Take the rule "if it rains, the game is cancelled". The game was played, so it did not rain. The game was cancelled tells us nothing about the rain: it might have been cancelled for another reason.
+Take the rule "if it rains, the game is canceled". The game was played, so it did not rain. The game was canceled tells us nothing about the rain: it might have been canceled for another reason.
 
 ## Why it works
 An implication $P \Rightarrow Q$ is false in exactly one situation: $P$ true and $Q$ false. The contrapositive $\neg Q \Rightarrow \neg P$ is false exactly when $\neg Q$ is true and $\neg P$ is false, that is, when $Q$ is false and $P$ is true: the same single situation. Two statements false in the same situations and true in all the others say the same thing, so they are equivalent. The converse $Q \Rightarrow P$ is false when $Q$ is true and $P$ is false, a different situation, which the rule allows; so the converse does not follow, and neither does the inverse, which is the converse's contrapositive.

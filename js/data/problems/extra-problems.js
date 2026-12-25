@@ -330,7 +330,7 @@
     { q: String.raw`Positive reals satisfy $a + b + c = 1$. Find the least value of $\tfrac1a + \tfrac1b + \tfrac1c$.`,
       s: String.raw`The function $f(x) = \tfrac1x$ has $f''(x) = \tfrac2{x^3} \gt 0$, so it is convex for $x \gt 0$. Jensen gives $\tfrac13\left(\tfrac1a + \tfrac1b + \tfrac1c\right) \ge f\left(\tfrac{a + b + c}3\right) = 3$, so the sum is at least $9$, with equality at $a = b = c = \tfrac13$.` },
     { q: String.raw`Use Jensen's Inequality on $\ln x$ to prove that positive reals with $a + b + c = 3$ have $abc \le 1$.`,
-      s: String.raw`The logarithm has second derivative $-\tfrac1{x^2} \lt 0$, so it is concave and Jensen reverses: $\tfrac{\ln a + \ln b + \ln c}3 \le \ln\tfrac{a + b + c}3 = \ln1 = 0$. So $\ln(abc) \le 0$ and $abc \le 1$, with equality at $a = b = c = 1$. This is AM-GM for three numbers.` }
+      s: String.raw`The logarithm has second derivative $-\tfrac1{x^2} \lt 0$, so it is concave and Jensen reverses: $\tfrac{\ln a + \ln b + \ln c}3 \le \ln\tfrac{a + b + c}3 = \ln1 = 0$. So $\ln(abc) \le 0$ and $abc \le 1$, with equality at $a = b = c = 1$. This is AM–GM for three numbers.` }
   );
   add("power-mean-inequality",
     { q: String.raw`Positive reals satisfy $a + b + c = 6$. Find the least value of $a^2 + b^2 + c^2$.`,
@@ -654,7 +654,7 @@
     { q: String.raw`A triangle has incircle tangent lengths $1$, $2$, $3$. Find its sides and its area.`,
       s: String.raw`The sides are $2 + 3 = 5$, $3 + 1 = 4$ and $1 + 2 = 3$. Heron's Formula in tangent lengths is $\sqrt{xyz(x + y + z)} = \sqrt{1\cdot2\cdot3\cdot6} = 6$, the area of the $3$-$4$-$5$ right triangle.` },
     { q: String.raw`Prove that the sides of every triangle satisfy $abc \ge (a + b - c)(b + c - a)(c + a - b)$.`,
-      s: String.raw`With $a = y + z$, $b = z + x$, $c = x + y$ the right side is $2z\cdot2x\cdot2y = 8xyz$, and the left is $(y + z)(z + x)(x + y)$. AM-GM gives $y + z \ge 2\sqrt{yz}$ and so on, and multiplying, the left side is at least $8xyz$. Equality holds for the equilateral triangle.` }
+      s: String.raw`With $a = y + z$, $b = z + x$, $c = x + y$ the right side is $2z\cdot2x\cdot2y = 8xyz$, and the left is $(y + z)(z + x)(x + y)$. AM–GM gives $y + z \ge 2\sqrt{yz}$ and so on, and multiplying, the left side is at least $8xyz$. Equality holds for the equilateral triangle.` }
   );
   add("directed-lengths",
     { q: String.raw`On a number line $A = 2$, $B = 7$, $C = -3$. Find $\overline{AB}$, $\overline{BC}$, $\overline{AC}$ and the ratio $\tfrac{\overline{AC}}{\overline{CB}}$.`,
@@ -873,7 +873,7 @@
   );
   add("nesbitt-inequality",
     { q: String.raw`Prove Nesbitt's Inequality by adding $1$ to each fraction.`,
-      s: String.raw`With $S = a + b + c$, each fraction plus $1$ is $\tfrac{S}{b + c}$ and so on, so the sum plus $3$ is $S\left(\tfrac1{b + c} + \tfrac1{c + a} + \tfrac1{a + b}\right)$. The three denominators add to $2S$, and AM-HM gives $\left(\sum(b + c)\right)\left(\sum\tfrac1{b + c}\right) \ge 9$, so the bracket is at least $\tfrac9{2S}$. The sum plus $3$ is at least $\tfrac92$, so the sum is at least $\tfrac32$.` },
+      s: String.raw`With $S = a + b + c$, each fraction plus $1$ is $\tfrac{S}{b + c}$ and so on, so the sum plus $3$ is $S\left(\tfrac1{b + c} + \tfrac1{c + a} + \tfrac1{a + b}\right)$. The three denominators add to $2S$, and AM–HM gives $\left(\sum(b + c)\right)\left(\sum\tfrac1{b + c}\right) \ge 9$, so the bracket is at least $\tfrac9{2S}$. The sum plus $3$ is at least $\tfrac92$, so the sum is at least $\tfrac32$.` },
     { q: String.raw`If $a$, $b$, $c$ are the sides of a triangle, show that $\dfrac a{b + c} + \dfrac b{c + a} + \dfrac c{a + b} \lt 2$.`,
       s: String.raw`The triangle inequality $a \lt b + c$ gives $a + b + c \lt 2(b + c)$, so $\tfrac a{b + c} \lt \tfrac{2a}{a + b + c}$, and likewise for the others. Adding, the sum is less than $\tfrac{2(a + b + c)}{a + b + c} = 2$. So for triangles the sum lies in $\left[\tfrac32, 2\right)$.` }
   );
@@ -897,7 +897,7 @@
   );
   add("weighted-am-gm",
     { q: String.raw`Show that $a^{1/3}b^{2/3} \le \tfrac{a + 2b}3$ for positive reals.`,
-      s: String.raw`Weighted AM-GM with weights $\tfrac13$ and $\tfrac23$ gives $\tfrac13a + \tfrac23b \ge a^{1/3}b^{2/3}$, with equality at $a = b$.` },
+      s: String.raw`Weighted AM–GM with weights $\tfrac13$ and $\tfrac23$ gives $\tfrac13a + \tfrac23b \ge a^{1/3}b^{2/3}$, with equality at $a = b$.` },
     { q: String.raw`Find the least value of $x + \dfrac4{x^2}$ for $x \gt 0$.`,
       s: String.raw`Split $x$ into two halves so the product is constant: $\tfrac x2 + \tfrac x2 + \tfrac4{x^2} \ge 3\sqrt[3]{\tfrac x2\cdot\tfrac x2\cdot\tfrac4{x^2}} = 3$. Equality needs $\tfrac x2 = \tfrac4{x^2}$, that is $x = 2$, where the value is $2 + 1 = 3$.` }
   );
@@ -1044,7 +1044,7 @@
       s: String.raw`Here $s = 3$ and $r = \tfrac{\text{area}}s = \tfrac{\sqrt3}3$, so $\rho = \sqrt{\tfrac13 + 9} = \sqrt{\tfrac{28}3} = \tfrac{2\sqrt{21}}3$.` }
   );
   add("squares-on-triangle-flanks",
-    { q: String.raw`On each side of the $13$-$14$-$15$ triangle stands a square, and between neighbouring squares lies a flank triangle. How big is each flank, and the whole outer hexagon?`,
+    { q: String.raw`On each side of the $13$-$14$-$15$ triangle stands a square, and between neighboring squares lies a flank triangle. How big is each flank, and the whole outer hexagon?`,
       s: String.raw`Each flank triangle has the triangle's area, $84$. The hexagon is the triangle, the three squares and the three flanks: $169 + 196 + 225 + 4\cdot84 = 926$.` },
     { q: String.raw`Squares are erected outward on the sides of an equilateral triangle of side $1$. Find the third side of a flank triangle and the hexagon's area.`,
       s: String.raw`The third side is $2m_a = \sqrt{2 + 2 - 1} = \sqrt3$, as the flank has sides $1$, $1$ around an angle of $120^\circ$. The hexagon has area $3 + 4\cdot\tfrac{\sqrt3}4 = 3 + \sqrt3$.` }
@@ -1210,7 +1210,7 @@
       s: String.raw`Clear the fraction: $r - r\cos\theta = 2$, that is $\sqrt{x^2 + y^2} = x + 2$. Squaring, $x^2 + y^2 = x^2 + 4x + 4$, so $y^2 = 4x + 4$: a parabola with vertex $(-1, 0)$ and focus at the origin.` }
   );
   add("conic-reflective-property",
-    { q: String.raw`A ray travelling straight down, parallel to the axis of the parabola $y = \tfrac{x^2}4$, strikes it at $(2, 1)$. Where does the reflected ray go?`,
+    { q: String.raw`A ray traveling straight down, parallel to the axis of the parabola $y = \tfrac{x^2}4$, strikes it at $(2, 1)$. Where does the reflected ray go?`,
       s: String.raw`The parabola is $x^2 = 4y$ with focus $(0, 1)$. A ray parallel to the axis reflects through the focus, so it leaves $(2, 1)$ heading straight to $(0, 1)$, horizontally.` }
   );
   add("focal-radii",
@@ -1238,7 +1238,7 @@
       s: String.raw`The map sends it to $\left(\tfrac{a^2}{\tan A} : \tfrac{b^2}{\tan B} : \tfrac{c^2}{\tan C}\right)$. By the Law of Sines $a^2 \propto \sin^2A$, and $\tfrac{\sin^2A}{\tan A} = \sin A\cos A = \tfrac12\sin2A$. So the image is $(\sin2A : \sin2B : \sin2C)$, the circumcenter.` }
   );
   add("gliding-principle",
-    { q: String.raw`Two squares with the same orientation are drawn anywhere in the plane, corresponding corners labelled alike. Joining corresponding corners and taking midpoints gives four points. Prove that they form a square or a single point.`,
+    { q: String.raw`Two squares with the same orientation are drawn anywhere in the plane, corresponding corners labeled alike. Joining corresponding corners and taking midpoints gives four points. Prove that they form a square or a single point.`,
       s: String.raw`Apply the gliding principle with ratio $\tfrac12$ to the directly similar triangles $ABC$ and $A'B'C'$: the midpoints $P$, $Q$, $R$ form a triangle directly similar to $ABC$, a right isosceles triangle with the right angle at $Q$. Doing the same for $ACD$ and $A'C'D'$ puts the fourth midpoint $S$ where it completes $PQRS$ to a square. If the scale factor is $0$, all four midpoints coincide.` }
   );
   add("regular-tetrahedron",
@@ -1249,7 +1249,7 @@
     { q: String.raw`Of the segments joining two of the $12$ vertices of an icosahedron, how many are neither edges nor lie in a face?`,
       s: String.raw`There are $\binom{12}2 = 66$ segments. The faces are triangles, so a segment in a face is an edge, and the $30$ edges are the only ones to remove: $66 - 30 = 36$ pass through the interior.` },
     { q: String.raw`Check Euler's formula for the dodecahedron and the icosahedron, and explain why they have the same number of edges.`,
-      s: String.raw`$20 - 30 + 12 = 2$ and $12 - 30 + 20 = 2$. The two solids are dual: putting a vertex at the center of each face of one and joining neighbouring faces gives the other, so the dodecahedron's $20$ vertices match the icosahedron's $20$ faces and its $12$ faces the $12$ vertices, while each edge crosses exactly one edge of the dual.` }
+      s: String.raw`$20 - 30 + 12 = 2$ and $12 - 30 + 20 = 2$. The two solids are dual: putting a vertex at the center of each face of one and joining neighboring faces gives the other, so the dodecahedron's $20$ vertices match the icosahedron's $20$ faces and its $12$ faces the $12$ vertices, while each edge crosses exactly one edge of the dual.` }
   );
   add("pappus-centroid",
     { q: String.raw`A circle of radius $2$ whose center is $5$ from an axis is revolved about it. Find the volume and surface area of the torus.`,
@@ -1431,13 +1431,13 @@
     { q: String.raw`Using the half-angle tangent, find every angle in $[0, 2\pi)$ at which sine and cosine add to exactly $1$, and say which angle the substitution can miss.`,
       s: String.raw`The equation becomes $\tfrac{2t + 1 - t^2}{1 + t^2} = 1$, that is $2t = 2t^2$, so $t = 0$ or $t = 1$: $\theta = 0$ or $\tfrac\pi2$. The substitution misses $\theta = \pi$, where $t$ is undefined, so check it separately: $0 - 1 \ne 1$.` },
     { q: String.raw`Find the smallest value of $\dfrac{2 - \cos\theta}{\sin\theta}$ for $0 \lt \theta \lt \pi$.`,
-      s: String.raw`With $t = \tan\tfrac\theta2 \gt 0$ the expression is $\tfrac{2(1 + t^2) - (1 - t^2)}{2t} = \tfrac1{2t} + \tfrac{3t}2$, at least $2\sqrt{\tfrac34} = \sqrt3$ by AM-GM, with equality at $t = \tfrac1{\sqrt3}$, that is $\theta = \tfrac\pi3$.` }
+      s: String.raw`With $t = \tan\tfrac\theta2 \gt 0$ the expression is $\tfrac{2(1 + t^2) - (1 - t^2)}{2t} = \tfrac1{2t} + \tfrac{3t}2$, at least $2\sqrt{\tfrac34} = \sqrt3$ by AM–GM, with equality at $t = \tfrac1{\sqrt3}$, that is $\theta = \tfrac\pi3$.` }
   );
   add("normalization",
     { q: String.raw`Prove that $(a + b + c)\left(\tfrac1a + \tfrac1b + \tfrac1c\right) \ge 9$ for positive reals by normalizing.`,
-      s: String.raw`Scaling $a, b, c$ by the same factor leaves the expression unchanged, so assume $a + b + c = 3$. Then $\tfrac1a + \tfrac1b + \tfrac1c \ge \tfrac9{a + b + c} = 3$ by AM-HM, and the product is at least $9$.` },
+      s: String.raw`Scaling $a, b, c$ by the same factor leaves the expression unchanged, so assume $a + b + c = 3$. Then $\tfrac1a + \tfrac1b + \tfrac1c \ge \tfrac9{a + b + c} = 3$ by AM–HM, and the product is at least $9$.` },
     { q: String.raw`Prove $(x + y + z)^3 \ge 27xyz$ for positive reals, assuming $xyz = 1$ first.`,
-      s: String.raw`Both sides have degree $3$, so scaling all three variables scales both sides alike, and $xyz = 1$ may be assumed. Then AM-GM gives $x + y + z \ge 3$, so the left side is at least $27 = 27xyz$.` }
+      s: String.raw`Both sides have degree $3$, so scaling all three variables scales both sides alike, and $xyz = 1$ may be assumed. Then AM–GM gives $x + y + z \ge 3$, so the left side is at least $27 = 27xyz$.` }
   );
   add("homogenization",
     { q: String.raw`Three positive numbers add to $1$. Show that their squares add to at least one third, by first making both sides the same degree.`,
@@ -1488,8 +1488,8 @@
       s: String.raw`There is one chain for each odd number up to $29$, so $15$ chains. The longest is the chain of powers of $2$: $1, 2, 4, 8, 16$, of length $5$.` }
   );
   add("monovariant",
-    { q: String.raw`A list of integers is rearranged by repeatedly swapping two neighbours that are out of order (the left one larger). Show that this must stop, and describe the final list.`,
-      s: String.raw`Count the pairs of positions $i \lt j$ whose entries are out of order. A swap of out-of-order neighbours fixes that pair and changes no other, so the count drops by exactly $1$. It cannot drop forever, so the process stops, and it stops only when no neighbours are out of order: the list is sorted.` },
+    { q: String.raw`A list of integers is rearranged by repeatedly swapping two neighbors that are out of order (the left one larger). Show that this must stop, and describe the final list.`,
+      s: String.raw`Count the pairs of positions $i \lt j$ whose entries are out of order. A swap of out-of-order neighbors fixes that pair and changes no other, so the count drops by exactly $1$. It cannot drop forever, so the process stops, and it stops only when no neighbors are out of order: the list is sorted.` },
     { q: String.raw`Positive integers are on a board. A move takes two numbers $a \gt b$ and replaces $a$ by $a - b$. Show that the moves stop, and find the final numbers when the board starts with $12$ and $18$.`,
       s: String.raw`The total is a positive integer that drops by $b \ge 1$ each move, so the moves stop, and they stop when all numbers are equal. The gcd never changes, since $\gcd(a - b, b) = \gcd(a, b)$, so $12, 18$ ends at $6, 6$: $(12, 18) \to (12, 6) \to (6, 6)$.` }
   );
@@ -1549,7 +1549,7 @@
   );
   add("subset-avoiding-relation",
     { q: String.raw`What is the largest subset of $\{1, 2, \ldots, 15\}$ with no two elements differing by $3$?`,
-      s: String.raw`The difference $3$ splits the set into three chains, $1, 4, 7, 10, 13$ and $2, 5, \ldots, 14$ and $3, 6, \ldots, 15$, each of length $5$. Within a chain no two neighbours may both be chosen, so at most $3$ per chain, $9$ in all, reached by the first, third and fifth of each chain.` },
+      s: String.raw`The difference $3$ splits the set into three chains, $1, 4, 7, 10, 13$ and $2, 5, \ldots, 14$ and $3, 6, \ldots, 15$, each of length $5$. Within a chain no two neighbors may both be chosen, so at most $3$ per chain, $9$ in all, reached by the first, third and fifth of each chain.` },
     { q: String.raw`What is the largest subset of $\{1, 2, \ldots, 20\}$ in which no element is twice another?`,
       s: String.raw`Doubling links the chains $m, 2m, 4m, \ldots$ for odd $m$: $\{1, 2, 4, 8, 16\}$ allows $3$, $\{3, 6, 12\}$ and $\{5, 10, 20\}$ allow $2$ each, $\{7, 14\}$ and $\{9, 18\}$ allow $1$ each, and the five single chains $11, 13, 15, 17, 19$ allow $1$ each. The largest subset has $3 + 2 + 2 + 1 + 1 + 5 = 14$ elements.` }
   );
@@ -1714,7 +1714,7 @@
   add("cayleys-formula",
     { q: String.raw`Check Cayley's formula for $4$ labeled vertices by counting paths and stars.`,
       s: String.raw`A tree on $4$ vertices is a path or a star. Paths: $\tfrac{4!}2 = 12$ (orderings up to reversal). Stars: $4$ (choice of center). Total $16 = 4^2$.` },
-    { q: String.raw`Among the $125$ labeled trees on the vertices $1$ to $5$, how many give vertex $1$ a single neighbour?`,
+    { q: String.raw`Among the $125$ labeled trees on the vertices $1$ to $5$, how many give vertex $1$ a single neighbor?`,
       s: String.raw`In the Prüfer code a vertex appears $(\text{degree} - 1)$ times, so leaves are the vertices that do not appear. Codes of length $3$ avoiding $1$ number $4^3 = 64$, out of $5^3 = 125$ trees.` }
   );
   add("matrix-tree-theorem",
@@ -1834,7 +1834,7 @@
       s: String.raw`The left side is $0 + 0 + 36 + 3\cdot2^2 = 48$, and the right side is $2(0 + 3^2 + 3^2) = 36$. Indeed $48 \ge 36$.` }
   );
   add("stirling-first-kind",
-    { q: String.raw`Expand $x(x+1)(x+2)(x+3)$ and read off how many arrangements of four labelled items split into two cycles.`,
+    { q: String.raw`Expand $x(x+1)(x+2)(x+3)$ and read off how many arrangements of four labeled items split into two cycles.`,
       s: String.raw`Expand $x(x + 1)(x + 2)(x + 3) = x^4 + 6x^3 + 11x^2 + 6x$; the coefficient of $x^2$ is $\left[{4 \atop 2}\right] = 11$. Check: $8$ are a $3$-cycle with a fixed point and $3$ are two $2$-cycles.` },
     { q: String.raw`Why do the Stirling numbers of the first kind in row $n$ add to $n!$? Check $n = 4$.`,
       s: String.raw`Every permutation has some number of cycles, so summing over that number counts all $n!$ permutations; in the product, this is $x = 1$, giving $1\cdot2\cdots n$. For $n = 4$: $6 + 11 + 6 + 1 = 24$.` }
@@ -1900,7 +1900,7 @@
       s: String.raw`$FC = 5$. Next $AC^2 = 9 + 49 + 21 = 79$. The angle $\angle AMC$ equals $\angle ABC = 120^\circ$, and $MA = MC$, so $AC = \sqrt3\,MC$ and $MC^2 = \frac{79}3$. Then $MF^2 = \frac{79}3 - 25 = \frac43$, so $MF = \frac{2\sqrt3}{3}$. Coordinates with $B$ at the origin and $C = (7, 0)$ confirm $F = (2, 0)$ and this height.` }
   );
   add("reims-theorem",
-    { q: String.raw`Two radius-$5$ circles centred at the origin and at $(8, 0)$ share the points $P = (4, 3)$, $Q = (4, -3)$. Extend chord $AP$ of the left one, from $A = (-3, 4)$, and chord $BQ$, from $B = (-5, 0)$, until each hits the right one, at $C$ and $D$. Without solving for those points, give the gradient of $CD$.`,
+    { q: String.raw`Two radius-$5$ circles centered at the origin and at $(8, 0)$ share the points $P = (4, 3)$, $Q = (4, -3)$. Extend chord $AP$ of the left one, from $A = (-3, 4)$, and chord $BQ$, from $B = (-5, 0)$, until each hits the right one, at $C$ and $D$. Without solving for those points, give the gradient of $CD$.`,
       s: String.raw`Reim's Theorem makes $CD$ parallel to $AB$, whose slope is $\frac{4 - 0}{-3 + 5} = 2$. Check: $C = \left(\frac{317}{25}, \frac{44}{25}\right)$ and $D = \left(\frac{47}5, -\frac{24}5\right)$, and $\frac{44/25 + 120/25}{317/25 - 235/25} = \frac{164}{82} = 2$.` },
     { q: String.raw`Circles meet at $P$ and $Q$; $A, P, C$ and $B, Q, D$ are collinear with $A, B$ on the first circle and $C, D$ on the second, and $\angle PAB = 70^\circ$. Find $\angle PCD$ and deduce that $AB \parallel CD$.`,
       s: String.raw`In cyclic $ABQP$, $\angle PQB = 180^\circ - 70^\circ = 110^\circ$. In cyclic $PQDC$, $\angle PCD = 180^\circ - \angle PQD = \angle PQB = 110^\circ$. Then $\angle CAB + \angle ACD = 70^\circ + 110^\circ = 180^\circ$, co-interior angles on the transversal $AC$, so $AB \parallel CD$.` }

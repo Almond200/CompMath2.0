@@ -62,7 +62,7 @@ keep(f)
 
 # ten numbered chairs: the man on chair 1
 f = Fig("ten", "Ten chairs around a table numbered 1 to 10 clockwise; chair 1 is marked M; dashed lines lead to the chairs 2, 10 and 6, solid lines to the chairs 4 and 8",
-        "A man sits on chair $1$. His wife can't sit on $2$, $10$ or $6$ (dashed). Chairs $4$ and $8$ remain.", (-3.3, 3.3, -3.2, 3.3), width=290)
+        "A man sits on chair $1$. His wife cannot sit on $2$, $10$ or $6$ (dashed). Chairs $4$ and $8$ remain.", (-3.3, 3.3, -3.2, 3.3), width=290)
 T = [ray((0, 0), 90 - 36 * i, 2.5) for i in range(10)]
 f.circle((0, 0), 1.9, "aux")
 for j in (1, 9, 5): f.seg(T[0], T[j], "aux")
@@ -134,7 +134,7 @@ def clash(p, q):
     return False
 assert len(set(R9)) == 9 and not any(clash(p, q) for p, q in itertools.combinations(R9, 2))
 f = Fig("rook", "An 8 by 8 board with a pawn on column 3, row 4; the row and the column of the pawn are shaded; two rooks stand in that row, two in that column, and five on other squares",
-        "Nine rooks (R) that don't attack each other. The pawn (P) separates the two rooks in its row and the two in its column.", (-0.2, 8.2, -0.2, 8.2), width=290)
+        "Nine rooks (R) that do not attack each other. The pawn (P) separates the two rooks in its row and the two in its column.", (-0.2, 8.2, -0.2, 8.2), width=290)
 for x in range(1, 9):
     for y in range(1, 9): cell(f, x - 1, y - 1, fill="ff" if x == 3 or y == 4 else None)
 for x, y in R9: put(f, (x - .5, y - .5), "R", 16)

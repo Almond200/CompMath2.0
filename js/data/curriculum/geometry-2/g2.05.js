@@ -4,7 +4,7 @@
 // Every number is checked by tools/curriculum/verify/g2_05.py; figures by figures/g2_05.py.
 window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["geometry-2/G2.5"] = {
-  title: "Ptolemy’s Theorem and Stewart’s Theorem",
+  title: "Ptolemy's Theorem and Stewart's Theorem",
   opening: {
     body: String.raw`Chapters G2.3 and G2.4 found circles and used them to move angles. Every length came from similar triangles built by hand, one pair at a time. This chapter gives two equations that do that work once and for all. Ptolemy's theorem relates the four sides and two diagonals of a cyclic quadrilateral. Stewart's theorem gives the length of any segment from a vertex of a triangle to the opposite side.
 
@@ -488,7 +488,7 @@ __Parallel.__ So $\angle EDQ=\angle AQD$. The points $E$ and $A$ are on opposite
     "ex-lehigh05": {
       kind: "example", slug: "2005-lehigh-math-contest-31",
       title: "A cevian from three sides",
-      solution: String.raw`__Recognising the data.__ A segment from a vertex to the opposite side, with the two sides from that vertex and the two pieces of the opposite side known: exactly the data of {{ref:thm-stewart}} ({{ref:fig:lehigh05}}).
+      solution: String.raw`__Recognizing the data.__ A segment from a vertex to the opposite side, with the two sides from that vertex and the two pieces of the opposite side known: exactly the data of {{ref:thm-stewart}} ({{ref:fig:lehigh05}}).
 
 {{fig:lehigh05}}
 

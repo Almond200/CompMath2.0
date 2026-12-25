@@ -23,7 +23,7 @@ Geometry II found shortest paths by reflection (G2.12.3), the largest area of a 
 - Weighted centers and the zero-sum identity (G3.7.1), and barycentric weights (G3.7.2).
 - The distance from the circumcenter (G3.2.2) and the Fermat point (the optional Section G3.1.6, which this chapter does not assume).
 - Edge vectors of a polygon (G3.5.6) and feasible angles (G3.5.4).
-- AM-GM (A2.11.3) and the relations between roots and coefficients (A2.13.1, A2.13.4–5).`
+- AM–GM (A2.11.3) and the relations between roots and coefficients (A2.13.1, A2.13.4–5).`
   },
   sections: {
     "G3.10.1": {
@@ -763,7 +763,7 @@ The weights are the certificate. By {{ref:center}} with them, every point $P$ ha
       answer: "D",
       q: String.raw`A point $P$ is added to a finite set $S$, and the smallest disk that contains the set changes. What must be true?`,
       choices: [String.raw`The center stays where it was.`, String.raw`Every old contact is still a contact.`, String.raw`The new radius is half the distance from $P$ to the farthest point of $S$.`, String.raw`$P$ is a contact of the new disk.`],
-      solution: String.raw`$P$ must be a contact. Suppose it isn't. Then all contacts of the new disk are in $S$, and the center lies in their convex hull by {{ref:contacts}}. So the new disk was already the smallest disk for $S$, and nothing changed. The other statements hold for some sets only: the center usually moves, old contacts can end up strictly inside, and the new disk can have three contacts instead of a diameter.`
+      solution: String.raw`$P$ must be a contact. Suppose it is not. Then all contacts of the new disk are in $S$, and the center lies in their convex hull by {{ref:contacts}}. So the new disk was already the smallest disk for $S$, and nothing changed. The other statements hold for some sets only: the center usually moves, old contacts can end up strictly inside, and the new disk can have three contacts instead of a diameter.`
     },
     "e-hmmt17": {
       kind: "example",
@@ -1057,7 +1057,7 @@ Then $4r^2=\left(\tfrac{39}4\right)^2-54=\tfrac{657}{16}$ and $r^2=\tfrac{657}{6
       answer: "B",
       q: String.raw`Fix $xy+yz+zx=q$ and $xyz=p$. For which triple do other positive triples with the same $q$ and $p$ reach both a larger and a smaller sum?`,
       choices: [String.raw`$1,1,5$`, String.raw`$1,2,3$`, String.raw`$2,3,3$`, String.raw`$2,2,2$`],
-      solution: String.raw`Only $1,2,3$. Its three numbers are distinct, so by {{ref:split}} the sum can move a little in either direction. The other three have a repeated number. The triple $1,1,5$ has the largest sum for its $q$ and $p$, and $2,3,3$ the smallest. For $2,2,2$, $q=12$ and $p=8$ give $q^3=27p^2$, the equality case of AM-GM for $xy,yz,zx$, so no other triple exists.`
+      solution: String.raw`Only $1,2,3$. Its three numbers are distinct, so by {{ref:split}} the sum can move a little in either direction. The other three have a repeated number. The triple $1,1,5$ has the largest sum for its $q$ and $p$, and $2,3,3$ the smallest. For $2,2,2$, $q=12$ and $p=8$ give $q^3=27p^2$, the equality case of AM–GM for $xy,yz,zx$, so no other triple exists.`
     },
     "e-cap": {
       kind: "example",
@@ -1118,7 +1118,7 @@ Solving the vertex formula without checking its interval gives a second, false a
       answer: "C",
       q: String.raw`Among the triangles with perimeter $1$ that are not equilateral, is there one of largest area?`,
       choices: [String.raw`Yes, with area $\tfrac{\sqrt3}{36}$.`, String.raw`Yes, an isosceles triangle with a slightly different apex angle.`, String.raw`No: the areas come arbitrarily close to $\tfrac{\sqrt3}{36}$ but never reach it.`, String.raw`No: the areas are unbounded.`],
-      solution: String.raw`Every triangle of perimeter $1$ has area at most $\tfrac{\sqrt3}{36}$, with equality only for the equilateral one, by Heron's formula and AM-GM. Isosceles triangles with sides $\tfrac13+\varepsilon$, $\tfrac13+\varepsilon$, $\tfrac13-2\varepsilon$ are admissible for small $\varepsilon>0$, and their areas approach $\tfrac{\sqrt3}{36}$. Excluding the equality shape turns the maximum into a least upper bound that is not attained.`
+      solution: String.raw`Every triangle of perimeter $1$ has area at most $\tfrac{\sqrt3}{36}$, with equality only for the equilateral one, by Heron's formula and AM–GM. Isosceles triangles with sides $\tfrac13+\varepsilon$, $\tfrac13+\varepsilon$, $\tfrac13-2\varepsilon$ are admissible for small $\varepsilon>0$, and their areas approach $\tfrac{\sqrt3}{36}$. Excluding the equality shape turns the maximum into a least upper bound that is not attained.`
     },
     "p-box": {
       kind: "practice",
@@ -1132,7 +1132,7 @@ If $s>7$, the right side is negative for $0<t\le5$, so all three roots exceed $5
       kind: "practice",
       slug: "2018-bmt-geometry-3",
       answer: "1/432",
-      solution: String.raw`With $s=\tfrac12$, Heron's formula gives $A^2=s(s-a)(s-b)(s-c)$. The three factors $s-a$, $s-b$, $s-c$ are positive and add to $3s-2s=\tfrac12$, so by AM-GM their product is at most $\left(\tfrac16\right)^3$. So $A^2\le\tfrac12\cdot\tfrac1{216}=\boxed{\tfrac1{432}}$, with equality for the equilateral triangle of side $\tfrac13$ ({{ref:fig:perim}}).
+      solution: String.raw`With $s=\tfrac12$, Heron's formula gives $A^2=s(s-a)(s-b)(s-c)$. The three factors $s-a$, $s-b$, $s-c$ are positive and add to $3s-2s=\tfrac12$, so by AM–GM their product is at most $\left(\tfrac16\right)^3$. So $A^2\le\tfrac12\cdot\tfrac1{216}=\boxed{\tfrac1{432}}$, with equality for the equilateral triangle of side $\tfrac13$ ({{ref:fig:perim}}).
 
 {{fig:perim}}`
     },
@@ -1166,7 +1166,7 @@ As $a$ increases from $0$ to $5\pi$, both $b$ and $d$ decrease, so $n$ decreases
       kind: "practice",
       slug: "2017-hmmt-february-geometry-2",
       answer: "1323/26",
-      solution: String.raw`The cut triangle has a vertex $V$ of $ABC$ and two sides $p$, $q$ along the sides at $V$. Both pieces share the cut, so equal perimeters mean $p+q=21$, half the perimeter of $ABC$. The area is $\tfrac12pq\sin V$, and $pq\le\left(\tfrac{21}2\right)^2$ by AM-GM, attained at $p=q=\tfrac{21}2$ when both sides at $V$ are longer than $\tfrac{21}2$.
+      solution: String.raw`The cut triangle has a vertex $V$ of $ABC$ and two sides $p$, $q$ along the sides at $V$. Both pieces share the cut, so equal perimeters mean $p+q=21$, half the perimeter of $ABC$. The area is $\tfrac12pq\sin V$, and $pq\le\left(\tfrac{21}2\right)^2$ by AM–GM, attained at $p=q=\tfrac{21}2$ when both sides at $V$ are longer than $\tfrac{21}2$.
 
 Compare the three vertices. $\sin B=\tfrac{12}{13}$, $\sin C=\tfrac45$, $\sin A=\tfrac{56}{65}$, and every side exceeds $\tfrac{21}2$, so each vertex allows $p=q=\tfrac{21}2$. The largest sine is at $B$ ({{ref:fig:hmmt17f}}). The maximum is
 $$\frac12\cdot\frac{441}4\cdot\frac{12}{13}=\boxed{\frac{1323}{26}}.$$
@@ -1206,7 +1206,7 @@ and the least value is $\boxed{\sqrt7}$.
       answer: "D",
       solution: String.raw`Let the short base be $b$ and the long one $2b$. Each leg of length $1$ spans a horizontal distance $\tfrac b2$, so the height is $h=\sqrt{1-\tfrac{b^2}4}$ and the area is $\tfrac{3b}2h$ ({{ref:fig:amc23}}). Then
 $$\text{area}^2=\frac{9b^2}4\left(1-\frac{b^2}4\right)=9u(1-u),\qquad u=\frac{b^2}4,$$
-and $u(1-u)\le\tfrac14$ by AM-GM, with equality at $u=\tfrac12$, that is $b=\sqrt2$, an admissible trapezoid. The largest area is $\tfrac32$, choice $\boxed{\text{(D)}}$.
+and $u(1-u)\le\tfrac14$ by AM–GM, with equality at $u=\tfrac12$, that is $b=\sqrt2$, an admissible trapezoid. The largest area is $\tfrac32$, choice $\boxed{\text{(D)}}$.
 
 {{fig:amc23}}`
     },

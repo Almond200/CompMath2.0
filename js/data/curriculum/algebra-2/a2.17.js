@@ -419,7 +419,7 @@ $$\begin{aligned}\cos112.5^\circ&=-\sqrt{\frac{1+\cos225^\circ}2}\\&=-\sqrt{\fra
     "c-halfsign": {
       kind: "checkpoint",
       q: String.raw`If $\cos\theta=\frac12$, what is $\cos\frac\theta2$?`,
-      choices: [String.raw`$\frac{\sqrt3}2$`, String.raw`$-\frac{\sqrt3}2$`, String.raw`Either $\frac{\sqrt3}2$ or $-\frac{\sqrt3}2$; the data don't decide`, String.raw`$\frac12$`],
+      choices: [String.raw`$\frac{\sqrt3}2$`, String.raw`$-\frac{\sqrt3}2$`, String.raw`Either $\frac{\sqrt3}2$ or $-\frac{\sqrt3}2$; the data do not decide`, String.raw`$\frac12$`],
       answer: "C",
       solution: String.raw`By {{ref:thm-half}}, $\cos^2\frac\theta2=\dfrac{1+\frac12}2=\frac34$, so $\cos\frac\theta2=\pm\frac{\sqrt3}2$, and the sign is the sign of the cosine at $\frac\theta2$, which $\cos\theta$ alone does not fix. Both happen: $\theta=60^\circ$ gives $\cos30^\circ=\frac{\sqrt3}2$, and the coterminal angle $\theta=420^\circ$ gives $\cos210^\circ=-\frac{\sqrt3}2$. Choice (A) is the tempting one: it drops the $\pm$ in the half-angle formula, as if $\theta$ were known to be $60^\circ$. But $\cos\theta$ determines $\theta$ only up to a multiple of $360^\circ$ (and a sign), and halving turns a full turn into a half-turn, which changes the sign. Choice (D) assumes that halving the angle leaves its cosine unchanged.`
     },

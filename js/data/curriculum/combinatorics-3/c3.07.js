@@ -1,7 +1,7 @@
 // Combinatorics & Probability III · curriculum/packets/C3.7.md and tools/curriculum/verify/c3_07.py
 window.MATH_CURRICULUM = window.MATH_CURRICULUM || {};
 window.MATH_CURRICULUM["combinatorics-3/C3.7"] = {
-  title: "Symmetry, Burnside’s Lemma and Counting up to Equivalence",
+  title: "Symmetry, Burnside's Lemma and Counting up to Equivalence",
   opening: {
     body: String.raw`Section C2.3.4 counted classes of equal size by dividing, and named Burnside's lemma. This chapter proves the lemma for classes of different sizes and asks the question that every application turns on: for this symmetry, with these restrictions, which colorings does it fix?
 

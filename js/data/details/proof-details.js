@@ -278,7 +278,7 @@ An olympiad tool, especially for recurrences, factorizations, and games where a 
 
 "forward-backward-induction": String.raw`
 ## When to use
-The statement is about $n$ numbers or objects, and instances combine naturally into a bigger one: two instances of size $n$ into one of size $2n$, or $k$ groups of size $n$ into one of size $kn$. Going from $n$ to $n + 1$ has no such natural move. Inequalities with equal weights, such as AM-GM, Jensen's Inequality from midpoint convexity, and the power mean inequality, are the standard examples.
+The statement is about $n$ numbers or objects, and instances combine naturally into a bigger one: two instances of size $n$ into one of size $2n$, or $k$ groups of size $n$ into one of size $kn$. Going from $n$ to $n + 1$ has no such natural move. Inequalities with equal weights, such as AM–GM, Jensen's Inequality from midpoint convexity, and the power mean inequality, are the standard examples.
 
 ## How
 1. Base case: prove the smallest case that starts the forward jumps, usually $P(2)$.
@@ -291,7 +291,7 @@ Doubling is only the most famous forward jump. Others work the same way:
 - a product rule, $P(m)$ and $P(n) \Rightarrow P(mn)$: split $mn$ objects into $m$ groups of $n$, apply $P(n)$ inside each group and $P(m)$ across the groups;
 - any other jump whose covered sizes grow without bound.
 
-For AM-GM, the product rule started from the bases $P(2)$ and $P(3)$ covers every size $2^a3^b$. Any unbounded set of covered sizes is enough, since the backward step fills in everything below.
+For AM–GM, the product rule started from the bases $P(2)$ and $P(3)$ covers every size $2^a3^b$. Any unbounded set of covered sizes is enough, since the backward step fills in everything below.
 
 ## Why it works
 The forward step only has to make the set of covered sizes unbounded; it does not matter whether that set is the powers of $2$, the powers of $3$, or the numbers $2^a3^b$. For any $m$ there is a covered size $N \ge m$, and finitely many backward steps go from $N$ down to $m$.

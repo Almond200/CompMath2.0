@@ -616,7 +616,7 @@ That is a [[difference-of-squares|difference of squares]], and it factors as $$\
 ## Useful observations
 - The factors $s - a$, $s - b$, $s - c$ are the [[incircle-tangent-lengths|incircle tangent lengths]], so the formula reads $A^2 = s \cdot xyz$ in the tangent lengths $x$, $y$, $z$, which is why integer tangent lengths give tidy areas.
 - A side tending to the sum of the other two sends one factor to $0$, so a degenerate triangle has area $0$, and the formula itself encodes the triangle inequality.
-- For fixed perimeter the product $(s - a)(s - b)(s - c)$ is largest when the three are equal, by [[am-gm|AM-GM]], so the equilateral triangle has the largest area.
+- For fixed perimeter the product $(s - a)(s - b)(s - c)$ is largest when the three are equal, by [[am-gm|AM–GM]], so the equilateral triangle has the largest area.
 - Different triangles can share an area: $5, 5, 6$ and $5, 5, 8$ both give $12$, since swapping the base between $6$ and $8$ keeps the half-base and height as $3, 4$ or $4, 3$.
 
 ## Applications
@@ -1730,7 +1730,7 @@ Rewrite this with the chord $T_iT_j$, for which $2(1 - \cos\theta) = \dfrac{T_iT
 
 A common external tangent of two circles satisfies $t_{ij}^2 = O_iO_j^2 - (r_i - r_j)^2$, so $$t_{ij} = \frac{T_iT_j}{R}\sqrt{(R - r_i)(R - r_j)}.$$ For external tangency the center distance is $R + r_i$, and the same computation gives $R + r_i$ and $R + r_j$ in the root.
 
-Step 2, substitute. Each term of Casey's identity, such as $t_{12}t_{34}$, uses all four indices once, so every term carries the same factor $\frac{1}{R^2}\sqrt{(R - r_1)(R - r_2)(R - r_3)(R - r_4)}$. Cancelling it leaves $$T_1T_2 \cdot T_3T_4 + T_1T_4 \cdot T_2T_3 = T_1T_3 \cdot T_2T_4,$$ and that is Ptolemy's Theorem for the cyclic quadrilateral $T_1T_2T_3T_4$, listed in order around $\Gamma$.
+Step 2, substitute. Each term of Casey's identity, such as $t_{12}t_{34}$, uses all four indices once, so every term carries the same factor $\frac{1}{R^2}\sqrt{(R - r_1)(R - r_2)(R - r_3)(R - r_4)}$. Canceling it leaves $$T_1T_2 \cdot T_3T_4 + T_1T_4 \cdot T_2T_3 = T_1T_3 \cdot T_2T_4,$$ and that is Ptolemy's Theorem for the cyclic quadrilateral $T_1T_2T_3T_4$, listed in order around $\Gamma$.
 
 ## Useful observations
 - Points are circles of radius $0$, so mixed configurations of points and circles work: three vertices of a triangle plus a circle tangent to the circumcircle give a relation among tangent lengths, which is how $AE = \frac{bc}{s}$ arises for the [[mixtilinear-incircle|mixtilinear incircle]].
@@ -3038,7 +3038,7 @@ $P$ is a point inside the triangle, and $d_a$, $d_b$, $d_c$ are its distances to
 ## Why it works
 Start with the inequality at $A$. Reflect $P$ across the bisector of angle $A$ to a point $P'$, so $AP' = AP$ and the distances from $P'$ to $AB$ and $AC$ are $d_b$ and $d_c$. The ray $AP'$ lies inside the angle, so $B$ and $C$ are on opposite sides of the line $AP'$, and the two triangles $ABP'$ and $ACP'$ have total area $$\tfrac12\bigl(c\,d_b + b\,d_c\bigr) = \tfrac12\,AP' \cdot \bigl(\text{distance from } B + \text{distance from } C\bigr) \le \tfrac12\,AP \cdot a,$$ because the two distances to a line from points on opposite sides add to at most the segment $BC$ between them. Hence $a \cdot PA \ge b\,d_c + c\,d_b$.
 
-Divide by $a$ and add the three cyclic versions: $$PA + PB + PC \ge d_a\left(\tfrac bc + \tfrac cb\right) + d_b\left(\tfrac ca + \tfrac ac\right) + d_c\left(\tfrac ab + \tfrac ba\right) \ge 2\left(d_a + d_b + d_c\right),$$ since each bracket is at least $2$ by AM-GM. Equality needs $a = b = c$ and each $AP'$ perpendicular to its side, which puts $P$ at the center.
+Divide by $a$ and add the three cyclic versions: $$PA + PB + PC \ge d_a\left(\tfrac bc + \tfrac cb\right) + d_b\left(\tfrac ca + \tfrac ac\right) + d_c\left(\tfrac ab + \tfrac ba\right) \ge 2\left(d_a + d_b + d_c\right),$$ since each bracket is at least $2$ by AM–GM. Equality needs $a = b = c$ and each $AP'$ perpendicular to its side, which puts $P$ at the center.
 
 ## Useful observations
 - The intermediate inequalities $a \cdot PA \ge b\,d_c + c\,d_b$ are sharper and often used on their own.
@@ -3094,7 +3094,7 @@ The ratio itself is the usable half at AIME level, since the squared side ratio 
 The quadrilateral is cyclic and its diagonals are perpendicular. The equality of the two opposite-side pairs needs only perpendicular diagonals.
 
 ## Why it works
-Two chords crossing inside a circle meet at an angle equal to half the sum of the two arcs they cut off. Demanding a right angle therefore says those two arcs total $180^\circ$, and conversely arcs totalling $180^\circ$ make the angle $90^\circ$.
+Two chords crossing inside a circle meet at an angle equal to half the sum of the two arcs they cut off. Demanding a right angle therefore says those two arcs total $180^\circ$, and conversely arcs totaling $180^\circ$ make the angle $90^\circ$.
 
 Write the arc under $AB$ as $2\beta$; then the arc under $CD$ is $2(90^\circ - \beta)$, and the [[chord-length|chord length formula]] gives $AB = 2R\sin\beta$ and $CD = 2R\cos\beta$. Squaring and adding, the trigonometry cancels and leaves $AB^2 + CD^2 = 4R^2$. The other pair of arcs also totals $180^\circ$, so $BC^2 + DA^2 = 4R^2$ as well.
 
@@ -3634,10 +3634,10 @@ Inequalities in the sides of a triangle, such as $abc \ge (a + b - c)(b + c - a)
 ## How
 1. Set $x = s - a$, $y = s - b$, $z = s - c$, so $a = y + z$, $b = z + x$, $c = x + y$ and $s = x + y + z$.
 2. Translate every expression; the triangle inequality becomes simply $x, y, z > 0$.
-3. Solve the new problem with free positive variables, using AM-GM, symmetric inequalities, or stars and bars.
+3. Solve the new problem with free positive variables, using AM–GM, symmetric inequalities, or stars and bars.
 4. Translate back, checking equality cases: $x = y = z$ is an equilateral triangle.
 
-Prove that $abc \ge (a + b - c)(b + c - a)(c + a - b)$ for any triangle. Since $a + b - c = 2z$, $b + c - a = 2x$ and $c + a - b = 2y$, the claim is $(y + z)(z + x)(x + y) \ge 8xyz$. By AM-GM, $y + z \ge 2\sqrt{yz}$, and multiplying the three such bounds gives exactly that, with equality for the equilateral triangle.
+Prove that $abc \ge (a + b - c)(b + c - a)(c + a - b)$ for any triangle. Since $a + b - c = 2z$, $b + c - a = 2x$ and $c + a - b = 2y$, the claim is $(y + z)(z + x)(x + y) \ge 8xyz$. By AM–GM, $y + z \ge 2\sqrt{yz}$, and multiplying the three such bounds gives exactly that, with equality for the equilateral triangle.
 
 ## Why it works
 The incircle touches the three sides, and the two tangent segments from a vertex are equal. Calling them $x$, $y$, $z$ for the vertices $A$, $B$, $C$, each side is the sum of the two tangent lengths at its ends. Adding all three sides gives $2(x + y + z) = 2s$, so $x = s - a$ and so on.
@@ -4092,9 +4092,9 @@ AIME three-dimensional problems: the distance between skew edges or face diagona
 The perimeter is fixed. Equality holds only for the symmetric shape, and the statement is about closed curves in the plane; a wall or a missing side changes the optimum.
 
 ## Why it works
-Rectangle: with sides $x$ and $y$ and $x + y = \frac P2$, AM-GM gives $xy \le \left(\frac{x + y}{2}\right)^2 = \frac{P^2}{16}$, with equality for the square.
+Rectangle: with sides $x$ and $y$ and $x + y = \frac P2$, AM–GM gives $xy \le \left(\frac{x + y}{2}\right)^2 = \frac{P^2}{16}$, with equality for the square.
 
-Triangle: Heron's Formula gives $A^2 = s(s - a)(s - b)(s - c)$, and the three factors after $s$ add to $3s - 2s = s$, so AM-GM gives $(s - a)(s - b)(s - c) \le \left(\frac s3\right)^3$. Then $A^2 \le \frac{s^4}{27}$, so $A \le \frac{s^2}{3\sqrt3} = \frac{P^2}{12\sqrt3}$, with equality for the equilateral triangle.
+Triangle: Heron's Formula gives $A^2 = s(s - a)(s - b)(s - c)$, and the three factors after $s$ add to $3s - 2s = s$, so AM–GM gives $(s - a)(s - b)(s - c) \le \left(\frac s3\right)^3$. Then $A^2 \le \frac{s^4}{27}$, so $A \le \frac{s^2}{3\sqrt3} = \frac{P^2}{12\sqrt3}$, with equality for the equilateral triangle.
 
 Quadrilateral with given sides: [[bretschneiders-formula|Bretschneider's Formula]] gives $K^2 = (s - a)(s - b)(s - c)(s - d) - abcd\cos^2\frac{A + C}{2}$, where $A$ and $C$ are opposite angles. The subtracted term is never negative, so $K^2 \le (s - a)(s - b)(s - c)(s - d)$, with equality exactly when $\cos\frac{A + C}{2} = 0$, that is $A + C = 180^\circ$, which is when the quadrilateral is [[cyclic-opposite-angles|cyclic]]. The bound is attained, since four lengths that can form a quadrilateral can always be hinged into a cyclic one, and the maximum is then [[brahmaguptas-formula|Brahmagupta's Formula]].
 
@@ -5958,7 +5958,7 @@ One side of the rectangle lies on a side of the triangle chosen as the base, and
 ## Why it works
 Slide a rectangle up from the base: at a fraction $t$ of the way to the apex the triangle's width has shrunk to $(1 - t)b$, and because the altitude's foot lies on the base the narrower cross-sections sit inside the wider ones below, so the whole rectangle fits and the rectangle's area is $(th)\,(1 - t)b = bh\,t(1 - t)$. That is largest at $t = \frac12$, giving $\frac{bh}{4} = \frac12[\triangle]$, because $t(1 - t) = \frac14 - \left(t - \frac12\right)^2$. At $t = \frac12$ the width is $\frac b2$ and the top edge is the midline.
 
-In the right-angle version, the free corner $(x, y)$ lies on the hypotenuse $\frac xa + \frac yb = 1$, and AM-GM gives $\frac{xy}{ab} = \frac xa \cdot \frac yb \le \frac14$, so $xy \le \frac{ab}4$, half of $\frac{ab}2$.
+In the right-angle version, the free corner $(x, y)$ lies on the hypotenuse $\frac xa + \frac yb = 1$, and AM–GM gives $\frac{xy}{ab} = \frac xa \cdot \frac yb \le \frac14$, so $xy \le \frac{ab}4$, half of $\frac{ab}2$.
 
 ## Useful observations
 - The same $t(1 - t)$ maximization handles a rectangle inscribed under any straight slanted boundary.
@@ -6907,7 +6907,7 @@ so $X$, $Y$, $Z$ are collinear by the converse of Menelaus.
 Collinearity of three crossing points in a figure of two lines with three marked points each.
 
 ## Contest profile
-Olympiad, in projective-flavoured problems, paired with [[desargues-theorem|Desargues's Theorem]] as the two incidence results used without coordinates. Seeing it as a degenerate Pascal is the cleanest way to remember both.
+Olympiad, in projective-flavored problems, paired with [[desargues-theorem|Desargues's Theorem]] as the two incidence results used without coordinates. Seeing it as a degenerate Pascal is the cleanest way to remember both.
 `,
 
 
@@ -8870,7 +8870,7 @@ Equality needs $p = q = r$, so $x = y = z$, the equilateral triangle. Dropping t
 The largest area of a triangle with a given sum of squared sides, the smallest sum of squares for a given area, and lower bounds for symmetric expressions in the sides.
 
 ## Contest profile
-It is an olympiad inequality comparing the area with the sides; AMC and AIME questions about the largest area are usually settled by [[am-gm|AM-GM]] or the sine area formula instead.
+It is an olympiad inequality comparing the area with the sides; AMC and AIME questions about the largest area are usually settled by [[am-gm|AM–GM]] or the sine area formula instead.
 `,
 "steiner-lehmus": String.raw`
 ## Key forms
@@ -9465,7 +9465,7 @@ Step 1, the setup. Put $H$ at the origin with $\ell_1$ and $\ell_2$ as the axes,
 
 Step 2, the orthocenter. The vertex opposite side $i$ lies on the altitude through $H$, the line along the normal $n_i = (u_i, v_i)$, so it is $t_i n_i$. Lying on the other two side lines gives $t_i(n_i \cdot n_j) = 1 = t_i(n_i \cdot n_k)$, so all three dot products $n_1 \cdot n_2$, $n_2 \cdot n_3$, $n_3 \cdot n_1$ are equal. In particular $n_k \cdot (n_i - n_j) = 0$, which says
 $$\frac{u_i - u_j}{v_i - v_j} = -\frac{v_k}{u_k}$$
-for each labelling $i, j, k$ of $1, 2, 3$.
+for each labeling $i, j, k$ of $1, 2, 3$.
 
 Step 3, the collinearity. The midpoints are collinear exactly when the points $Q_i = \left(\tfrac1{u_i}, \tfrac1{v_i}\right)$ are. The slope from $Q_i$ to $Q_j$ is
 $$\frac{\frac1{v_j} - \frac1{v_i}}{\frac1{u_j} - \frac1{u_i}} = \frac{u_iu_j}{v_iv_j}\cdot\frac{v_i - v_j}{u_i - u_j} = -\frac{u_1u_2u_3}{v_1v_2v_3},$$
@@ -9635,7 +9635,7 @@ Object.assign(window.MATH_DETAILS, {
 The figure is in the plane, and a symmetry must carry the whole figure onto itself, shading and markings included. Rotations are about a fixed center, counted up to a full turn.
 
 ## Why it works
-Step 1, the regular $n$-gon. A symmetry sends vertices to vertices and neighbours to neighbours, so it is fixed by where one vertex goes, $n$ choices, and whether the order around the polygon is kept or reversed, $2$ choices. The $n$ order-keeping ones are the rotations by multiples of $\frac{360^\circ}{n}$; the $n$ order-reversing ones are reflections, one in each line through the center and a vertex or a side midpoint.
+Step 1, the regular $n$-gon. A symmetry sends vertices to vertices and neighbors to neighbors, so it is fixed by where one vertex goes, $n$ choices, and whether the order around the polygon is kept or reversed, $2$ choices. The $n$ order-keeping ones are the rotations by multiples of $\frac{360^\circ}{n}$; the $n$ order-reversing ones are reflections, one in each line through the center and a vertex or a side midpoint.
 
 Step 2, the shape of the lines. A mirror line through the center meets the boundary twice, on opposite sides. For odd $n$ the point opposite a vertex is a side midpoint, so each of the $n$ lines passes through one of each. For even $n$ opposite vertices pair up, giving $\frac n2$ lines, and opposite side midpoints give the other $\frac n2$.
 
@@ -9650,7 +9650,7 @@ Step 3. Reflecting in one line and then another at angle $\theta$ is a rotation 
 Counting lines of symmetry and rotational symmetries of polygons and grid figures, completing a figure to be symmetric, and reflections of a picture in a line.
 
 ## Contest profile
-An AMC 8 favourite with figures, and an early AMC 10 and 12 question about regular polygons and symmetric shadings of grids.
+An AMC 8 favorite with figures, and an early AMC 10 and 12 question about regular polygons and symmetric shadings of grids.
 `
 });
 Object.assign(window.MATH_DETAILS, {
@@ -9659,8 +9659,8 @@ Object.assign(window.MATH_DETAILS, {
 A pattern of six squares (five for an open box) is folded along its edges, and the question asks which face is opposite a given one, which patterns close up, which faces meet at a corner, or what sum of dots is hidden on a die. The same tracking works for nets of other solids, such as a strip of faces of an octahedron.
 
 ## How
-1. Choose a floor square, preferably one with many neighbours in the net.
-2. Fold its edge-neighbours up into walls. A square attached to the far edge of a wall folds over onto the face beyond that wall: the opposite wall or the lid.
+1. Choose a floor square, preferably one with many neighbors in the net.
+2. Fold its edge-neighbors up into walls. A square attached to the far edge of a wall folds over onto the face beyond that wall: the opposite wall or the lid.
 3. Read off opposite faces: in any straight row of three squares, the two ends are opposite; in a straight row of four, the first and third, and the second and fourth.
 4. If two squares land on the same face, the pattern is not a net.
 5. A corner of the cube is where three mutually adjacent faces meet, one from each opposite pair.
@@ -9840,7 +9840,7 @@ Object.assign(window.MATH_DETAILS, {
 - the line through points of degrees $a$ and $b$ has degree at most $a + b$, and two moving lines of degrees $a$ and $b$ meet in a point of degree at most $a + b$ — degrees add under joining and meeting
 
 ## Conditions
-A point is written in homogeneous coordinates $(x : y : z)$, with an ordinary point $(x, y)$ as $(x : y : 1)$, and its degree is the largest degree in $t$ of the three coordinates after any common factor is cancelled. A point given by ordinary coordinates that are fractions $\frac{p(t)}{r(t)}$ and $\frac{q(t)}{r(t)}$ has degree at most the largest of $\deg p$, $\deg q$, $\deg r$. The positions checked must be genuine collinearities; a position where two of the three points coincide counts as a collinear one. The conclusion covers every $t$, including positions that look degenerate in the figure.
+A point is written in homogeneous coordinates $(x : y : z)$, with an ordinary point $(x, y)$ as $(x : y : 1)$, and its degree is the largest degree in $t$ of the three coordinates after any common factor is canceled. A point given by ordinary coordinates that are fractions $\frac{p(t)}{r(t)}$ and $\frac{q(t)}{r(t)}$ has degree at most the largest of $\deg p$, $\deg q$, $\deg r$. The positions checked must be genuine collinearities; a position where two of the three points coincide counts as a collinear one. The conclusion covers every $t$, including positions that look degenerate in the figure.
 
 ## Why it works
 Three points $(x_i : y_i : z_i)$ are collinear exactly when the determinant

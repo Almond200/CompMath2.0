@@ -98,7 +98,7 @@ put(f, (-.38, 2), "2"); keep(f)
 
 # half-plane
 L = lambda x, y: 3 * x + 4 * y; assert L(4, 0) == L(0, 3) == 12 and L(4, 3) == 24
-f = Fig("half", "The dashed line 3x + 4y = 12 through (4, 0) and (0, 3); the side with the origin is shaded; the point (4, 3) lies on the other side", "The half-plane $3x+4y<12$. The dashed line doesn't belong to it.", (-3.5, 6.7, -2.9, 5.9), width=310)
+f = Fig("half", "The dashed line 3x + 4y = 12 through (4, 0) and (0, 3); the side with the origin is shaded; the point (4, 3) lies on the other side", "The half-plane $3x+4y<12$. The dashed line does not belong to it.", (-3.5, 6.7, -2.9, 5.9), width=310)
 f.poly([(-3, 5.25), (-3, -2.5), (6, -2.5), (6, -1.5)], "ff"); axes(f, -3.2, 6.4, -2.7, 5.7); f.seg((-3, 5.25), (6, -1.5), "aux"); f.dot((4, 3)); f.dot((0, 0)); put(f, (4, 3.55), "(4, 3)"); put(f, (.5, -.5), "0"); put(f, (4.3, .45), "4"); put(f, (.4, 3.3), "3"); keep(f)
 
 # 2007 Columbus 7

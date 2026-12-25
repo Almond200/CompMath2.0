@@ -1,5 +1,13 @@
 # Changelog
 
+**One style for spelling, dashes and apostrophes (Claude, 2026-12-25; owner's request).**
+
+- *Titles:* 23 textbook titles had curly apostrophes and 15 had an em dash ("Applications — optimization" is now "Applications: optimization"), as did the cards Engineer's Induction and Trigonometric Sums and Products. The titles were changed in `curriculum/books/`, from which the index and the shelf are generated.
+- *Books:* 11 contractions written out, "any more" replaced in nine sentences, and the last British spellings gone.
+- *Cards:* the British spellings that old cards still had are American now, in the write-ups, examples, practice problems and figure captions. The rule that said to leave them is replaced (CONTRIBUTING, CONVENTIONS).
+- *AM–GM* and its relatives have the dash everywhere in the cards and books.
+- *Left alone:* Number Theory III, contest statements, published titles, and search keywords.
+
 **Browser checks for what had none, and two repairs to the last change (Claude, 2026-12-25; owner's request).**
 
 - GitHub now also checks Flashcards and Quiz (`tools/check-study-pages.cjs`: a whole session of each, in Chrome's and Safari's engines), all 116 interactive tools on the cards with known answers (`tools/check-math-tools.cjs`), printing (`tools/check-print.cjs`), and the app in Firefox's engine (`tools/check-firefox.cjs`).

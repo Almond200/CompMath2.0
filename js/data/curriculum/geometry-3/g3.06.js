@@ -458,7 +458,7 @@ In {{ref:fig:maxtri}} the vertex $C$ is at the top of the ellipse, and $A$ and $
       answer: "D",
       q: String.raw`Which question about the ellipse $\tfrac{x^2}9+\tfrac{y^2}4=1$ can be answered by stretching it to the unit circle and answering the same question there?`,
       choices: [String.raw`The largest perimeter of an inscribed quadrilateral`, String.raw`The longest chord at $45^\circ$ to the $x$-axis`, String.raw`The largest angle at which a chord is seen from the center`, String.raw`The largest area of an inscribed quadrilateral`],
-      solution: String.raw`The area question ({{ref:fig:c-stretch}}). The stretch $(x,y)\mapsto(\tfrac x3,\tfrac y2)$ multiplies every area by $\tfrac16$, so the quadrilateral of largest area goes to the one of largest area. In the unit circle that is a square, area $2$, so the answer for the ellipse is $12$. Lengths are divided by different numbers in different directions, so perimeters, chords and angles don't carry over.
+      solution: String.raw`The area question ({{ref:fig:c-stretch}}). The stretch $(x,y)\mapsto(\tfrac x3,\tfrac y2)$ multiplies every area by $\tfrac16$, so the quadrilateral of largest area goes to the one of largest area. In the unit circle that is a square, area $2$, so the answer for the ellipse is $12$. Lengths are divided by different numbers in different directions, so perimeters, chords and angles do not carry over.
 
 {{fig:c-stretch}}`
     },

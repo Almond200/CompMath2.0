@@ -402,7 +402,7 @@ window.MATH_SECTIONS.push({
           id: "difference-of-squares",
           name: "Difference of Squares & Cubes",
           latex: String.raw`a^2 - b^2 = (a-b)(a+b), \qquad a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)`,
-          description: String.raw`A difference of squares, $a^2 - b^2$, always factors into the difference times the sum of $a$ and $b$, and a sum or difference of two cubes factors too, into $a \pm b$ times a quadratic factor with the opposite middle sign. These are the most-used factorizations in competition math because they turn a subtraction into a product, and a product can be counted, cancelled, or bounded: $x^2 - y^2 = n$ becomes a question about the [[factor-pair-counting|factor pairs]] of $n$. They also clear square roots from denominators and turn $99 \cdot 101$ into $100^2 - 1$. A sum of two squares, $a^2 + b^2$, does not factor over the real numbers.`,
+          description: String.raw`A difference of squares, $a^2 - b^2$, always factors into the difference times the sum of $a$ and $b$, and a sum or difference of two cubes factors too, into $a \pm b$ times a quadratic factor with the opposite middle sign. These are the most-used factorizations in competition math because they turn a subtraction into a product, and a product can be counted, canceled, or bounded: $x^2 - y^2 = n$ becomes a question about the [[factor-pair-counting|factor pairs]] of $n$. They also clear square roots from denominators and turn $99 \cdot 101$ into $100^2 - 1$. A sum of two squares, $a^2 + b^2$, does not factor over the real numbers.`,
           keywords: ["factoring", "sum of cubes", "difference of cubes", "difference of two squares", "factor a^2-b^2", "sum and difference of cubes"],
           importance: "high",
           tier: "AMC",

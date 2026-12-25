@@ -1083,7 +1083,7 @@ $n$ is a positive integer. The postulate guarantees existence only; the number o
 ## Why it works
 The proof compares two estimates of $N = \binom{2n}{n}$. From below, $N$ is the largest of the $2n + 1$ terms of $(1 + 1)^{2n}$, so $N \ge \frac{4^n}{2n + 1}$.
 
-From above, look at its prime factors. By Kummer's Theorem every prime power dividing $N$ is at most $2n$, so primes above $\sqrt{2n}$ appear at most once. Primes $p$ with $\frac{2n}{3} \lt p \le n$ do not divide $N$ at all, since $p$ and $2p$ are the only multiples of $p$ up to $2n$ and they are cancelled by the two copies of $p$ in $n! \cdot n!$.
+From above, look at its prime factors. By Kummer's Theorem every prime power dividing $N$ is at most $2n$, so primes above $\sqrt{2n}$ appear at most once. Primes $p$ with $\frac{2n}{3} \lt p \le n$ do not divide $N$ at all, since $p$ and $2p$ are the only multiples of $p$ up to $2n$ and they are canceled by the two copies of $p$ in $n! \cdot n!$.
 
 ## Useful observations
 - The guarantee is weak, as the interval usually holds many primes: between $10$ and $20$ there are four, $11$, $13$, $17$, and $19$.
@@ -1314,7 +1314,7 @@ Step 1, the gap lemma. Let $\frac ab \lt \frac cd$ with $bc - ad = 1$, and let $
 $$\frac1{bd} = \frac cd - \frac ab = \frac{cy - dx}{dy} + \frac{bx - ay}{by} \ge \frac1{dy} + \frac1{by} = \frac{b + d}{bdy},$$
 which gives $y \ge b + d$. Equality forces $bx - ay = cy - dx = 1$, whose only solution is $x = a + c$, $y = b + d$: the mediant, already in lowest terms.
 
-Step 2, induction on $n$. $F_1$ is $\frac01, \frac11$, with $1 \cdot 1 - 0 \cdot 1 = 1$. Passing from $F_{n-1}$ to $F_n$, by Step 1 the only fraction that can enter between neighbours $\frac ab$, $\frac cd$ is their mediant, exactly when $b + d = n$, and it forms determinant-$1$ pairs with both, since $b(a + c) - a(b + d) = bc - ad$. So neighbours always have $bc - ad = 1$; conversely, a pair with $bc - ad = 1$ is adjacent in $F_{\max(b, d)}$, by Step 1. The geometric reading is that the two lattice vectors span an empty triangle, as [[picks-theorem|Pick's Theorem]] confirms.
+Step 2, induction on $n$. $F_1$ is $\frac01, \frac11$, with $1 \cdot 1 - 0 \cdot 1 = 1$. Passing from $F_{n-1}$ to $F_n$, by Step 1 the only fraction that can enter between neighbors $\frac ab$, $\frac cd$ is their mediant, exactly when $b + d = n$, and it forms determinant-$1$ pairs with both, since $b(a + c) - a(b + d) = bc - ad$. So neighbors always have $bc - ad = 1$; conversely, a pair with $bc - ad = 1$ is adjacent in $F_{\max(b, d)}$, by Step 1. The geometric reading is that the two lattice vectors span an empty triangle, as [[picks-theorem|Pick's Theorem]] confirms.
 
 Step 3, the count. $F_n$ holds $\frac01$ and, for each $k \le n$, the $\varphi(k)$ fractions $\frac jk$ with $\gcd(j, k) = 1$ and $1 \le j \le k$. The estimate $\frac{3n^2}{\pi^2}$ is the coprime-pair density $\frac6{\pi^2}$ applied to the roughly $\frac{n^2}2$ pairs $j \le k \le n$.
 
@@ -2094,7 +2094,7 @@ Division is where it stops: $6 \cdot 5 \equiv 6 \cdot 0 \pmod{15}$, since $15 \m
 
 ## Useful observations
 - $x^2 \equiv 0, 1 \pmod 4$ and $x^2 \equiv 0, 1, 4 \pmod 8$, so a sum of two squares is never $3 \bmod 4$.
-- Cancelling a factor that shares primes with the modulus divides the modulus by their gcd: $6x \equiv 6y \pmod{15}$ gives only $x \equiv y \pmod 5$.
+- Canceling a factor that shares primes with the modulus divides the modulus by their gcd: $6x \equiv 6y \pmod{15}$ gives only $x \equiv y \pmod 5$.
 - Reducing any number to its remainder before an operation keeps every value smaller than $m$.
 
 ## Applications
@@ -2125,7 +2125,7 @@ The Fibonacci numbers used are $F_2 = 1, F_3 = 2, F_4 = 3, \ldots$, each at most
 ## Why it works
 Step 1, the lemma. A sum of non-consecutive Fibonacci numbers whose largest term is $F_k$ is less than $F_{k+1}$. By induction on $k$: the rest of the sum has largest term at most $F_{k-2}$, so it is less than $F_{k-1}$, and the whole sum is less than $F_k + F_{k-1} = F_{k+1}$.
 
-Step 2, existence. Take the largest $F_k \le n$. The remainder $n - F_k$ is less than $F_{k+1} - F_k = F_{k-1}$, so the next term chosen is at most $F_{k-2}$, never the neighbour $F_{k-1}$. Repeating ends at $0$ with non-consecutive terms.
+Step 2, existence. Take the largest $F_k \le n$. The remainder $n - F_k$ is less than $F_{k+1} - F_k = F_{k-1}$, so the next term chosen is at most $F_{k-2}$, never the neighbor $F_{k-1}$. Repeating ends at $0$ with non-consecutive terms.
 
 Step 3, uniqueness. Suppose two different representations have the same value, and cancel the terms they share. If something is left, let $F_k$ be the largest remaining term, say in the first. The second then has all its remaining terms at most $F_{k-1}$, so by Step 1 its sum is less than $F_k$, while the first is at least $F_k$: a contradiction.
 
@@ -2421,7 +2421,7 @@ $p$ is an odd prime and $p \nmid a$.
 ## Why it works
 Let $r_k$ be the remainder of $ka$, for $1 \le k \le \frac{p-1}{2}$, and replace each $r_k \gt \frac p2$ by $p - r_k$. The resulting numbers all lie in $1, \ldots, \frac{p-1}{2}$, and they are distinct: equal values would give $ka \equiv \pm ja$, so $p \mid k \mp j$, impossible for distinct $k, j \le \frac{p-1}{2}$ since $0 \lt k + j \lt p$. So they are $1, 2, \ldots, \frac{p-1}{2}$ in some order.
 
-Multiplying all $ka$ therefore gives $a^{\frac{p-1}{2}}\left(\frac{p-1}{2}\right)! \equiv (-1)^\mu\left(\frac{p-1}{2}\right)!$, one sign for each replaced remainder. Cancelling the factorial and applying Euler's Criterion gives $\left(\frac ap\right) = (-1)^\mu$.
+Multiplying all $ka$ therefore gives $a^{\frac{p-1}{2}}\left(\frac{p-1}{2}\right)! \equiv (-1)^\mu\left(\frac{p-1}{2}\right)!$, one sign for each replaced remainder. Canceling the factorial and applying Euler's Criterion gives $\left(\frac ap\right) = (-1)^\mu$.
 
 ## Useful observations
 - Counting remainders above $\frac p2$ settles small cases by hand: for $\left(\frac 27\right)$, the remainders $2, 4, 6$ have two above $3.5$, so the symbol is $1$, and indeed $3^2 \equiv 2$.
@@ -2643,7 +2643,7 @@ The proof runs through Bézout's Identity: since $\gcd(a, b) = 1$, there are int
 The prime version is the case $b = p$. If $p \nmid a$, then $\gcd(p, a) = 1$, because the only divisors of $p$ are $1$ and $p$, so $p \mid ab$ forces $p \mid b$.
 
 ## Useful observations
-- A coprime factor can be cancelled from a divisibility: if $a \mid bc$ and $\gcd(a, b) = 1$, then $a \mid c$. So if $\frac{13n}{6}$ is an integer, then $6 \mid n$.
+- A coprime factor can be canceled from a divisibility: if $a \mid bc$ and $\gcd(a, b) = 1$, then $a \mid c$. So if $\frac{13n}{6}$ is an integer, then $6 \mid n$.
 - A prime dividing a product of several factors divides one of them, by induction on the number of factors.
 - Unique factorization follows: a prime dividing a product of primes equals one of them, so two factorizations match prime by prime.
 
@@ -2773,7 +2773,7 @@ AMC and AIME problems asking for all $n$ that make a polynomial quotient an inte
 
 "subtract-equal-remainders": String.raw`
 ## When to use
-"$701$, $1107$, and $1658$ leave the same remainder on division by $d$", or "$n$ leaves remainder $3$ when divided by $4$, $4$ when divided by $5$, and $5$ when divided by $6$". The same subtraction shows that a sequence with $a_{k+1} \equiv a_k$ has constant remainder, finds which modulus makes a congruence hold, and explains why $a \equiv b$ lets equal remainders be cancelled from both sides of an equation. Unrelated remainders, not the same one, call for the Chinese Remainder Theorem.
+"$701$, $1107$, and $1658$ leave the same remainder on division by $d$", or "$n$ leaves remainder $3$ when divided by $4$, $4$ when divided by $5$, and $5$ when divided by $6$". The same subtraction shows that a sequence with $a_{k+1} \equiv a_k$ has constant remainder, finds which modulus makes a congruence hold, and explains why $a \equiv b$ lets equal remainders be canceled from both sides of an equation. Unrelated remainders, not the same one, call for the Chinese Remainder Theorem.
 
 ## How
 1. If several numbers share an unknown remainder modulo an unknown $d$, subtract them in pairs; $d$ divides every difference.
@@ -3210,7 +3210,7 @@ For an expression that is always even: among $n$ and $n + 1$ one is even, so $n(
 Primes with a given odd sum or difference, expressions in primes that must be prime, and counting the ways to write a number as a sum of two primes.
 
 ## Contest profile
-An AMC 8 and AJHSME favourite, often the whole problem; on the AMC 10 and 12 it is the first step that fixes one prime as $2$.
+An AMC 8 and AJHSME favorite, often the whole problem; on the AMC 10 and 12 it is the first step that fixes one prime as $2$.
 `
 });
 Object.assign(window.MATH_DETAILS, {

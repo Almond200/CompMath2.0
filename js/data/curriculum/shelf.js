@@ -146,7 +146,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A1.5.4",
-       "title": "Vieta’s formulas"
+       "title": "Vieta's formulas"
       },
       {
        "id": "A1.5.5",
@@ -340,7 +340,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.1.7",
-       "title": "Russell’s paradox (Optional)"
+       "title": "Russell's paradox (Optional)"
       }
      ]
     },
@@ -413,7 +413,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.4.3",
-       "title": "Applications — advanced logarithmic equations and inequalities"
+       "title": "Applications: advanced logarithmic equations and inequalities"
       },
       {
        "id": "A2.4.4",
@@ -502,7 +502,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.7.6",
-       "title": "Applications — maximum and minimum functions"
+       "title": "Applications: maximum and minimum functions"
       }
      ]
     },
@@ -591,7 +591,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.10.6",
-       "title": "Applications — recursive modeling"
+       "title": "Applications: recursive modeling"
       },
       {
        "id": "A2.10.7",
@@ -618,11 +618,11 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.11.3",
-       "title": "Applications — optimization"
+       "title": "Applications: optimization"
       },
       {
        "id": "A2.11.4",
-       "title": "Applications — advanced inequality proofs"
+       "title": "Applications: advanced inequality proofs"
       }
      ]
     },
@@ -746,7 +746,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.15.6",
-       "title": "Applications — geometric modeling"
+       "title": "Applications: geometric modeling"
       }
      ]
     },
@@ -781,11 +781,11 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.16.7",
-       "title": "Applications — combining trigonometric functions"
+       "title": "Applications: combining trigonometric functions"
       },
       {
        "id": "A2.16.8",
-       "title": "Applications — systems of trigonometric equations"
+       "title": "Applications: systems of trigonometric equations"
       },
       {
        "id": "A2.16.9",
@@ -824,7 +824,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.17.7",
-       "title": "Applications — trigonometric summations and telescoping"
+       "title": "Applications: trigonometric summations and telescoping"
       }
      ]
     },
@@ -901,7 +901,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "A2.20.3",
-       "title": "De Moivre’s theorem and roots"
+       "title": "De Moivre's theorem and roots"
       },
       {
        "id": "A2.20.4",
@@ -1428,7 +1428,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G1.6.5",
-       "title": "Heron’s formula and triangle area synthesis"
+       "title": "Heron's formula and triangle area synthesis"
       }
      ]
     },
@@ -1587,7 +1587,7 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "G2.2.1",
-       "title": "Review — central and inscribed angles"
+       "title": "Review: central and inscribed angles"
       },
       {
        "id": "G2.2.2",
@@ -1630,7 +1630,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.3.4",
-       "title": "Applications — angle chasing and geometric proofs"
+       "title": "Applications: angle chasing and geometric proofs"
       }
      ]
     },
@@ -1663,12 +1663,12 @@ window.MATH_CURRICULUM_SHELF = {
     },
     {
      "id": "G2.5",
-     "title": "Ptolemy’s Theorem and Stewart’s Theorem",
+     "title": "Ptolemy's Theorem and Stewart's Theorem",
      "status": "core",
      "sections": [
       {
        "id": "G2.5.1",
-       "title": "Ptolemy’s theorem"
+       "title": "Ptolemy's theorem"
       },
       {
        "id": "G2.5.2",
@@ -1676,15 +1676,15 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.5.3",
-       "title": "Converse of Ptolemy’s theorem"
+       "title": "Converse of Ptolemy's theorem"
       },
       {
        "id": "G2.5.4",
-       "title": "Advanced applications of Ptolemy’s theorem"
+       "title": "Advanced applications of Ptolemy's theorem"
       },
       {
        "id": "G2.5.5",
-       "title": "Stewart’s theorem"
+       "title": "Stewart's theorem"
       },
       {
        "id": "G2.5.6",
@@ -1723,15 +1723,15 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.6.7",
-       "title": "Applications — two circles"
+       "title": "Applications: two circles"
       },
       {
        "id": "G2.6.8",
-       "title": "Applications — loci and trajectory curves"
+       "title": "Applications: loci and trajectory curves"
       },
       {
        "id": "G2.6.9",
-       "title": "Applications — optimization"
+       "title": "Applications: optimization"
       },
       {
        "id": "G2.6.10",
@@ -1770,7 +1770,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "G2.7.7",
-       "title": "Heron’s formula and radius relations"
+       "title": "Heron's formula and radius relations"
       },
       {
        "id": "G2.7.8",
@@ -2524,7 +2524,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N1.3.3",
-       "title": "Bézout and Euclid’s lemma"
+       "title": "Bézout and Euclid's lemma"
       },
       {
        "id": "N1.3.4",
@@ -2756,7 +2756,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N2.2.2",
-       "title": "Fermat’s little theorem"
+       "title": "Fermat's little theorem"
       },
       {
        "id": "N2.2.3",
@@ -2774,12 +2774,12 @@ window.MATH_CURRICULUM_SHELF = {
     },
     {
      "id": "N2.3",
-     "title": "Wilson’s Theorem, Residue Products and Primitive Roots",
+     "title": "Wilson's Theorem, Residue Products and Primitive Roots",
      "status": "core",
      "sections": [
       {
        "id": "N2.3.1",
-       "title": "Inverse pairing and Wilson’s theorem"
+       "title": "Inverse pairing and Wilson's theorem"
       },
       {
        "id": "N2.3.2",
@@ -2801,7 +2801,7 @@ window.MATH_CURRICULUM_SHELF = {
     },
     {
      "id": "N2.4",
-     "title": "Euler’s Totient Function and Arithmetic Functions",
+     "title": "Euler's Totient Function and Arithmetic Functions",
      "status": "core",
      "sections": [
       {
@@ -2814,7 +2814,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N2.4.3",
-       "title": "Euler’s theorem and orders"
+       "title": "Euler's theorem and orders"
       },
       {
        "id": "N2.4.4",
@@ -2837,7 +2837,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "N2.5.2",
-       "title": "Legendre’s formula and digit sums"
+       "title": "Legendre's formula and digit sums"
       },
       {
        "id": "N2.5.3",
@@ -3402,7 +3402,7 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "C1.4.1",
-       "title": "Pascal’s identity and triangle"
+       "title": "Pascal's identity and triangle"
       },
       {
        "id": "C1.4.2",
@@ -3650,7 +3650,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C2.2.5",
-       "title": "Euler’s totient function"
+       "title": "Euler's totient function"
       },
       {
        "id": "C2.2.6",
@@ -3731,7 +3731,7 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "C2.5.1",
-       "title": "Classic recursive counting problems — tiling"
+       "title": "Classic recursive counting problems: tiling"
       },
       {
        "id": "C2.5.2",
@@ -3859,7 +3859,7 @@ window.MATH_CURRICULUM_SHELF = {
      "sections": [
       {
        "id": "C2.9.1",
-       "title": "Total probability and Bayes’ theorem"
+       "title": "Total probability and Bayes' theorem"
       },
       {
        "id": "C2.9.2",
@@ -4176,7 +4176,7 @@ window.MATH_CURRICULUM_SHELF = {
     },
     {
      "id": "C3.7",
-     "title": "Symmetry, Burnside’s Lemma and Counting up to Equivalence",
+     "title": "Symmetry, Burnside's Lemma and Counting up to Equivalence",
      "status": "core",
      "sections": [
       {
@@ -4185,7 +4185,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.7.2",
-       "title": "Burnside’s lemma by double counting"
+       "title": "Burnside's lemma by double counting"
       },
       {
        "id": "C3.7.3",
@@ -4278,7 +4278,7 @@ window.MATH_CURRICULUM_SHELF = {
       },
       {
        "id": "C3.10.4",
-       "title": "Hitting probabilities, random walks and gambler’s ruin"
+       "title": "Hitting probabilities, random walks and gambler's ruin"
       },
       {
        "id": "C3.10.5",
