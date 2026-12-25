@@ -562,29 +562,15 @@ window.AppSpecialPages = function (app) {
   $search.setAttribute("aria-autocomplete", "list");
   $search.setAttribute("aria-controls", "cmd-suggest");
   $search.setAttribute("aria-expanded", "false");
-  function markActive(row) {
-    $suggest.querySelectorAll(".cs-item").forEach(r => { const on = r === row; r.classList.toggle("is-active", on); r.setAttribute("aria-selected", on); });
-    if (row) $search.setAttribute("aria-activedescendant", row.id); else $search.removeAttribute("aria-activedescendant");
-  }
+  const menu = window.SuggestList($search, $suggest, { scroll: true, current: "is-active" });
   function showSuggest(items) {
-    $suggest.innerHTML = items.map((it, i) => `<button type="button" role="option" id="cs-opt-${i}" tabindex="-1" aria-selected="${i === 0}" class="cs-item${i === 0 ? " is-active" : ""}" ${
+    menu.show(items.map((it, i) => `<button type="button" role="option" id="cs-opt-${i}" tabindex="-1" aria-selected="${i === 0}" class="cs-item" ${
       it.text.startsWith("#/") ? `data-href="${escapeAttr(it.text)}"` : `data-command="${escapeAttr(it.text)}"`}>
-      <span class="cs-title">${it.label || escapeAttr(it.text)}</span><span class="cs-desc">${it.note || ""}</span></button>`).join("");
-    $suggest.hidden = !items.length;
-    $search.setAttribute("aria-expanded", String(!!items.length));
-    markActive(items.length ? $suggest.querySelector(".cs-item") : null);
+      <span class="cs-title">${it.label || escapeAttr(it.text)}</span><span class="cs-desc">${it.note || ""}</span></button>`).join(""));
     if (window.renderMathInElement) renderMathInElement($suggest, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false });
   }
-  function hideSuggest() { $suggest.hidden = true; $search.setAttribute("aria-expanded", "false"); $search.removeAttribute("aria-activedescendant"); }
-  function moveSuggestion(step) {
-    const rows = [...$suggest.querySelectorAll(".cs-item")];
-    if (!rows.length || $suggest.hidden) return;
-    let i = rows.findIndex(r => r.classList.contains("is-active"));
-    i = (i + step + rows.length) % rows.length;
-    markActive(rows[i]);
-    rows[i].scrollIntoView({ block: "nearest" });
-  }
-  function activeSuggestion() { return $suggest.hidden ? null : $suggest.querySelector(".cs-item.is-active"); }
+  const hideSuggest = menu.close, moveSuggestion = menu.step;
+  function activeSuggestion() { return $suggest.hidden ? null : menu.row(); }
   // Keep focus in the box while a row is pressed, so the click lands before the box blurs.
   $suggest.addEventListener("mousedown", e => e.preventDefault());
   document.addEventListener("mousedown", e => { if (!$search.parentElement.contains(e.target)) hideSuggest(); });

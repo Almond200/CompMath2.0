@@ -1493,41 +1493,39 @@
     return out;
   }
   function searchBook(b, q, k) { return searchRank(searchEntries(b, k), norm(q), searchCode(b)); }
-  const searchState = new WeakMap();
+  // Each field's list (js/suggest-list.js) and the results it shows.
+  const searchMenus = new WeakMap();
+  function searchMenu(box) {
+    let menu = searchMenus.get(box);
+    if (!menu) {
+      const list = box.querySelector('[role="listbox"]');
+      menu = root.SuggestList(box.querySelector("input"), list, {
+        suggest: () => searchUpdate(box), choose: (row, i) => searchGo(box, menu.results[i]),
+        // The list may scroll: the arrow keys keep the chosen result in view.
+        scroll: () => list.scrollHeight > list.clientHeight
+      });
+      menu.results = [];
+      searchMenus.set(box, menu);
+    }
+    return menu;
+  }
   function searchUpdate(box) {
-    const input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');
-    if (!input.value.trim()) { searchClose(box); return; }
+    const input = box.querySelector("input"), list = box.querySelector('[role="listbox"]'), menu = searchMenu(box);
+    if (!input.value.trim()) { menu.close(); return; }
     if (wholeBook(book).length) {
       const b = book;
-      list.innerHTML = '<div class="set-find-none" role="status">Loading this book\'s search…</div>';
-      list.hidden = false; input.setAttribute("aria-expanded", "true");
+      menu.show('<div class="set-find-none" role="status">Loading this book\'s search…</div>');
       loadBook(b).then(() => { if (box.isConnected && book === b && box.contains(document.activeElement)) searchUpdate(box); },
         () => { list.innerHTML = '<div class="set-find-none">The search couldn\'t load. Check your connection and try again.</div>'; });
       return;
     }
-    const results = searchBook(book, input.value);
-    searchState.set(box, { results, active: 0 });
-    list.innerHTML = results.length ? results.map((r, i) => `<button type="button" class="set-find-opt book-search-option" role="option" id="${list.id}-${i}" data-i="${i}" aria-selected="${i === 0}"><span class="bks-main"><span>${inline(r.title)}</span>${r.snip ? `<small class="bks-snip">${inline(r.snip)}</small>` : ""}</span><span class="set-find-group">${esc(r.group)}</span></button>`).join("")
-      : '<div class="set-find-none">Nothing in this book matches. Try a topic, a label such as Theorem 2.3, or a contest such as 2019 AIME I 5.</div>';
-    list.hidden = false; input.setAttribute("aria-expanded", "true");
-    searchSelect(box);
+    const results = menu.results = searchBook(book, input.value);
+    menu.show(results.length ? results.map((r, i) => `<button type="button" class="set-find-opt book-search-option" role="option" id="${list.id}-${i}" data-i="${i}" aria-selected="${i === 0}"><span class="bks-main"><span>${inline(r.title)}</span>${r.snip ? `<small class="bks-snip">${inline(r.snip)}</small>` : ""}</span><span class="set-find-group">${esc(r.group)}</span></button>`).join("")
+      : '<div class="set-find-none">Nothing in this book matches. Try a topic, a label such as Theorem 2.3, or a contest such as 2019 AIME I 5.</div>');
     if (root.renderMathInElement) root.renderMathInElement(list, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false });
   }
-  function searchSelect(box, scroll) {
-    const st = searchState.get(box) || { results: [], active: 0 }, input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');
-    [...list.querySelectorAll('[role="option"]')].forEach((el, i) => {
-      el.classList.toggle("is-cur", i === st.active); el.setAttribute("aria-selected", String(i === st.active));
-      // The list may scroll: the arrow keys keep the chosen result in view.
-      if (scroll && i === st.active && list.scrollHeight > list.clientHeight) el.scrollIntoView({ block: "nearest" });
-    });
-    if (st.results[st.active]) input.setAttribute("aria-activedescendant", list.id + "-" + st.active); else input.removeAttribute("aria-activedescendant");
-  }
-  function searchClose(box) {
-    const input = box.querySelector("input"), list = box.querySelector('[role="listbox"]');
-    list.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant");
-  }
   function searchGo(box, r) {
-    searchClose(box);
+    searchMenu(box).close();
     if (!r) return;
     if (r.anchor) { pendingAnchor = r.anchor; pendingFlash = true; }
     if (location.hash === r.href) {
@@ -1550,12 +1548,11 @@
     });
     document.addEventListener("focusout", e => {
       const box = e.target.closest && e.target.closest(".cp-root .cp-search");
-      if (box) setTimeout(() => { if (!box.contains(document.activeElement)) searchClose(box); }, 0);
+      if (box) setTimeout(() => { if (!box.contains(document.activeElement)) searchMenu(box).close(); }, 0);
     });
     document.addEventListener("mousemove", e => {
       const opt = e.target.closest && e.target.closest(".cp-search .book-search-option"); if (!opt) return;
-      const box = opt.closest(".cp-search"), st = searchState.get(box);
-      if (st && st.active !== +opt.dataset.i) { st.active = +opt.dataset.i; searchSelect(box); }
+      searchMenu(opt.closest(".cp-search")).follow(e);
     });
     document.addEventListener("click", e => {
       const art = e.target.closest && e.target.closest(".cp-root"); if (!art) return;
@@ -1567,7 +1564,7 @@
           anchor: review.closest(".cp-refresher").id };
       }
       const opt = e.target.closest(".cp-search .book-search-option");
-      if (opt) { const box = opt.closest(".cp-search"), st = searchState.get(box); searchGo(box, st && st.results[+opt.dataset.i]); return; }
+      if (opt) { const box = opt.closest(".cp-search"); searchGo(box, searchMenu(box).results[+opt.dataset.i]); return; }
       if (e.target.closest("[data-cp-reset]")) { if (book) resetBook(book); return; }
       const det = e.target.closest("[data-cp-detail]");
       if (det) {
@@ -1609,16 +1606,7 @@
     });
     document.addEventListener("keydown", e => {
       const sbox = e.target.closest && e.target.closest(".cp-root .cp-search");
-      if (sbox && e.target.matches("input")) {
-        const list = sbox.querySelector('[role="listbox"]'), st = searchState.get(sbox);
-        if (e.key === "Escape") { e.preventDefault(); searchClose(sbox); }
-        else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-          e.preventDefault();
-          if (list.hidden) searchUpdate(sbox);
-          else if (st && st.results.length) { st.active = (st.active + (e.key === "ArrowDown" ? 1 : -1) + st.results.length) % st.results.length; searchSelect(sbox, true); }
-        } else if (e.key === "Enter" && !list.hidden && st && st.results[st.active]) { e.preventDefault(); searchGo(sbox, st.results[st.active]); }
-        return;
-      }
+      if (sbox && e.target.matches("input")) { searchMenu(sbox).keys(e); return; }
       const nbox = e.target.closest && e.target.closest(".cp-root [data-cp-note-box]");
       if (nbox) {   // the app's bullet keys (js/app.js) have already had their turn
         if (e.isComposing) return;

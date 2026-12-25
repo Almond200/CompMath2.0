@@ -632,31 +632,20 @@ window.AppContestPages = function (app) {
   function wireContestFinder(root) {
     const input = root.querySelector("#ct-find"); if (!input) return;
     const options = root.querySelector("#ct-find-options"), groups = [...root.querySelectorAll(".ct-group")], foldAll = root.querySelector("#ct-fold-all");
-    let choices = [], active = -1;
-    const matches = () => contestMatches(input.value);
-    function close() { options.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); active = -1; }
-    function highlight() {
-      [...options.children].forEach((b, i) => { b.classList.toggle("is-cur", i === active); b.setAttribute("aria-selected", String(i === active)); });
-      if (choices[active]) input.setAttribute("aria-activedescendant", "ct-find-opt-" + active); else input.removeAttribute("aria-activedescendant");
-    }
+    let choices = [];
+    const menu = window.SuggestList(input, options, {
+      suggest, choose: (row, i) => { location.hash = choices[i].href; }, escapeClosed: () => { input.value = ""; }
+    });
     function suggest() {
-      choices = matches();
-      options.innerHTML = input.value.trim() && !choices.length ? `<div class="set-find-empty">No contest matches.</div>`
-        : choices.map((c, i) => `<button type="button" class="set-find-opt" id="ct-find-opt-${i}" role="option" aria-selected="false">${escapeAttr(c.label)}</button>`).join("");
-      active = choices.length ? 0 : -1; options.hidden = !options.innerHTML; input.setAttribute("aria-expanded", String(!options.hidden)); highlight();
-      [...options.querySelectorAll("button")].forEach((b, i) => {
-        b.addEventListener("mousemove", () => { active = i; highlight(); });
-        b.addEventListener("click", () => { location.hash = choices[i].href; });
-      });
+      choices = contestMatches(input.value);
+      menu.show(input.value.trim() && !choices.length ? `<div class="set-find-empty">No contest matches.</div>`
+        : choices.map((c, i) => `<button type="button" class="set-find-opt" id="ct-find-opt-${i}" role="option" aria-selected="false">${escapeAttr(c.label)}</button>`).join(""));
     }
     input.addEventListener("input", suggest);
     input.addEventListener("focus", () => { if (input.value.trim()) suggest(); });
-    input.addEventListener("keydown", e => {
-      if (e.key === "Escape") { e.preventDefault(); if (options.hidden) input.value = ""; close(); }
-      else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (options.hidden) suggest(); else if (choices.length) active = (active + (e.key === "ArrowDown" ? 1 : -1) + choices.length) % choices.length; highlight(); }
-      else if (e.key === "Enter" && !options.hidden && choices[active]) { e.preventDefault(); location.hash = choices[active].href; }
-    });
-    root.querySelector(".ct-find").addEventListener("focusout", e => { if (!e.relatedTarget?.closest(".ct-find")) close(); });
+    input.addEventListener("keydown", menu.keys);
+    menu.pointer();
+    menu.closeOnLeave(root.querySelector(".ct-find"), ".ct-find");
     const syncFold = () => { foldAll.textContent = groups.some(g => g.open) ? "Collapse all" : "Expand all"; };
     groups.forEach(g => g.addEventListener("toggle", () => {
       if (!g.isConnected) return;

@@ -154,6 +154,7 @@ js/list-editor.js              saved lists: automatic sections, their pages and 
 js/contest-facts.js            one row per contest: color, group, short name, time, statements, archive
 js/contest-pages.js            contest and year pages, problem statements, written solutions
 js/special-pages.js            special pages and the special: commands
+js/suggest-list.js             the suggestion list under a search box: keys, pointer, screen readers
 js/ui-icons.js                 shared font-independent SVG UI symbols
 js/accessibility.js            shared radio/tab keyboard behavior, skip navigation and motion helpers
 js/data/geometry.js            formula cards, one file per subject

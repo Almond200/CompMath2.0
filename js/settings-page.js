@@ -316,30 +316,14 @@ window.AppSettingsPage = function (app) {
         if (!strong && !total) return 0;
         return total * (found / ws.length) + (strong ? 2 : 0);
       };
-      let hits = [], cur = -1;
-      const close = () => {
-        list.hidden = true;
-        box.setAttribute("aria-expanded", "false");
-        box.removeAttribute("aria-activedescendant");
-      };
-      const highlight = () => {
-        list.querySelectorAll(".set-find-opt").forEach((option, index) => {
-          option.classList.toggle("is-cur", index === cur);
-          option.setAttribute("aria-selected", String(index === cur));
-        });
-        if (cur === -1) box.removeAttribute("aria-activedescendant");
-        else box.setAttribute("aria-activedescendant", "setting-option-" + cur);
-      };
+      let hits = [];
+      const menu = window.SuggestList(box, list, { choose: row => go(+row.dataset.find) }), close = menu.close;
       const draw = () => {
         const q = box.value.trim();
-        if (!q) { close(); list.innerHTML = ""; return; }
+        if (!q) { menu.show(""); return; }
         hits = items.map(it => ({ it, s: score(it, q) })).filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 7).map(x => x.it);
-        cur = hits.length ? 0 : -1;
-        list.innerHTML = hits.length ? hits.map((it, k) => `<button type="button" class="set-find-opt${k === cur ? " is-cur" : ""}" role="option" tabindex="-1" id="setting-option-${k}" data-find="${it.i}"><span class="set-find-name">${escapeAttr(it.name)}</span><span class="set-find-group">${escapeAttr(it.group)}</span></button>`).join("")
-          : `<div class="set-find-none">No setting matches.</div>`;
-        list.hidden = false;
-        box.setAttribute("aria-expanded", "true");
-        highlight();
+        menu.show(hits.length ? hits.map((it, k) => `<button type="button" class="set-find-opt" role="option" tabindex="-1" id="setting-option-${k}" data-find="${it.i}"><span class="set-find-name">${escapeAttr(it.name)}</span><span class="set-find-group">${escapeAttr(it.group)}</span></button>`).join("")
+          : `<div class="set-find-none">No setting matches.</div>`);
       };
       const go = i => {
         const row = $content.querySelector(`[data-find-id="${i}"]`);
@@ -373,21 +357,10 @@ window.AppSettingsPage = function (app) {
       box.addEventListener("input", draw);
       box.addEventListener("focus", draw);
       box.addEventListener("keydown", e => {
-        if (!list.hidden && e.key === "Escape") { e.preventDefault(); close(); return; }
-        if (list.hidden || !hits.length) return;
-        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-          e.preventDefault();
-          cur = (cur + (e.key === "ArrowDown" ? 1 : hits.length - 1)) % hits.length;
-          highlight();
-        } else if (e.key === "Enter") { e.preventDefault(); go(hits[cur].i); }
+        if (!list.hidden && (hits.length || e.key === "Escape")) menu.keys(e);
       });
       list.addEventListener("mousedown", e => e.preventDefault());
-      list.addEventListener("click", e => { const b = e.target.closest("[data-find]"); if (b) { go(+b.dataset.find); } });
-      // The pointer moves the selection, so only one option is ever highlighted (owner, 2026-11-07).
-      list.addEventListener("mousemove", e => {
-        const b = e.target.closest(".set-find-opt"), opts = [...list.querySelectorAll(".set-find-opt")], k = opts.indexOf(b);
-        if (k >= 0 && k !== cur) { cur = k; highlight(); }
-      });
+      menu.pointer();
       box.addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== box) close(); }, 120));
     })();
     // Pointing at a setting dims the preview screens it does not change.

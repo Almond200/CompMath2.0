@@ -266,7 +266,7 @@ window.AppPracticePage = function (app) {
     const modelCatalog=mockPapers(), catalog=pastPapers();
     const papersByLabel=new Map(catalog.map(p=>[p.label.toLowerCase(),p]));
     const selectedPaper=()=>papersByLabel.get(input.value.trim().toLowerCase());
-    let family='AMC 8',mode='paper',active=-1,busy=false,choices=[];
+    let family='AMC 8',mode='paper',busy=false,choices=[];
     let sourceOff;try{sourceOff=new Set(JSON.parse(localStorage.getItem('mq-mock-sources-off')||'[]'));}catch(e){sourceOff=new Set();}
     const sourceBox=form.querySelector('.mock-source-field'), sameBox=form.querySelector('#mock-same-format'), advBox=form.querySelector('.mock-advanced-field');
     const trigBox=form.querySelector('#mock-no-trig'), calcBox=form.querySelector('#mock-no-calc'), stmtBox=form.querySelector('#mock-statements');
@@ -290,19 +290,16 @@ window.AppPracticePage = function (app) {
     // The questions a generated mock may use: eligible, and in the chosen format's answer style when asked.
     const mockEligible=p=>practiceEligible(p)&&(!sameBox.checked||sameAnswerFormat(p,family))&&!(trigBox.checked&&trigApplies()&&isTrig(p))&&!(calcBox.checked&&isCalc(p))&&(!adv.statementsOnly||inApp(p));
     const chosenSources=()=>app.FAMILIES.filter(f=>!sourceOff.has(f));
-    function close(){options.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');active=-1;}
-    function highlight(){[...options.querySelectorAll('[role="option"]')].forEach((b,i)=>{b.classList.toggle('is-cur',i===active);b.setAttribute('aria-selected',String(i===active));});if(choices[active])input.setAttribute('aria-activedescendant','mock-paper-'+active);else input.removeAttribute('aria-activedescendant');}
+    const menu=window.SuggestList(input,options,{suggest,choose:(row,i)=>{input.value=choices[i].label;update();input.focus();menu.close();}});
     function suggest(){
       const q=input.value.trim().toLowerCase();
-      if(!q){choices=[];options.innerHTML='';close();return;}
+      if(!q){choices=[];menu.show('');return;}
       const words=app.contestSearchWords(q);
       const score=app.contestWordScorer(words);
       const exact=selectedPaper();
       choices=exact?[exact]:catalog.map(p=>({p,rank:score(p.words,p.aliases)})).filter(x=>Number.isFinite(x.rank))
         .sort((a,b)=>a.rank-b.rank).slice(0,8).map(x=>x.p);
-      options.innerHTML=choices.length?choices.map((g,i)=>`<button type="button" class="set-find-opt" id="mock-paper-${i}" role="option" aria-selected="false">${escapeAttr(g.label)}</button>`).join(''):'<div class="set-find-empty">No contest matches.</div>';
-      active=choices.length?0:-1;options.hidden=false;input.setAttribute('aria-expanded','true');highlight();
-      [...options.querySelectorAll('[role="option"]')].forEach((b,i)=>{b.addEventListener('mousemove',()=>{active=i;highlight();});b.addEventListener('click',()=>{input.value=choices[i].label;update();input.focus();close();});});
+      menu.show(choices.length?choices.map((g,i)=>`<button type="button" class="set-find-opt" id="mock-paper-${i}" role="option" aria-selected="false">${escapeAttr(g.label)}</button>`).join(''):'<div class="set-find-empty">No contest matches.</div>');
     }
     function update(clearStatus=true){
       const f=window.MockContests.formats[family],paper=selectedPaper();
@@ -360,10 +357,10 @@ window.AppPracticePage = function (app) {
     function setFamily(f){family=f;form.querySelectorAll('[data-mock-family]').forEach(b=>b.setAttribute('aria-checked',String(b.dataset.mockFamily===f)));update();}
     form.querySelectorAll('[data-mock-family]').forEach(b=>b.addEventListener('click',()=>setFamily(b.dataset.mockFamily)));
     sameBox.addEventListener('change',()=>{try{localStorage.setItem('mq-mock-same-format',sameBox.checked?'1':'0');}catch(e){}update();});
-    form.querySelectorAll('[data-mock-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mockMode;form.querySelectorAll('[data-mock-mode]').forEach(x=>x.setAttribute('aria-checked',String(x===b)));close();update();}));
+    form.querySelectorAll('[data-mock-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mockMode;form.querySelectorAll('[data-mock-mode]').forEach(x=>x.setAttribute('aria-checked',String(x===b)));menu.close();update();}));
     input.addEventListener('focus',suggest);input.addEventListener('input',()=>{update();suggest();});
-    input.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();close();}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(options.hidden)suggest();else if(choices.length)active=(active+(e.key==='ArrowDown'?1:-1)+choices.length)%choices.length;highlight();}else if(e.key==='Enter'&&!options.hidden&&active>=0){e.preventDefault();options.children[active]?.click();}});
-    form.addEventListener('focusout',e=>{if(!e.relatedTarget?.closest('.mock-paper-search'))close();});
+    input.addEventListener('keydown',menu.keys);menu.pointer();
+    menu.closeOnLeave(form,'.mock-paper-search');
     form.addEventListener('submit',async e=>{
       e.preventDefault();if(busy)return;
       const paper=selectedPaper();if(mode==='paper'&&!paper)return;
@@ -1297,7 +1294,7 @@ window.AppPracticePage = function (app) {
     const suggestions = form.querySelector("#practice-topic-options");
     const status = root.querySelector("#topic-practice-status");
     const difficulty = form.elements.difficulty;
-    let generating = false, selectedTopicId = initialId, activeTopic = -1;
+    let generating = false, selectedTopicId = initialId;
     const similar = app.PROBLEM_BY_SLUG[similarTo];
     const original = similar?.identity;
     let desiredCount = similar ? 1 : count.valueAsNumber;
@@ -1327,16 +1324,6 @@ window.AppPracticePage = function (app) {
         const context = node.path.slice(0, -1).join(' › ');
         return `<button type="button" class="set-find-opt practice-topic-option${i === 0 ? ' is-cur' : ''}" role="option" id="practice-topic-${i}" data-topic-id="${node.id}" aria-selected="${i === 0}"><span class="practice-topic-name">${mathHtml(node.name)}</span><span class="practice-topic-context">${escapeAttr(context)}${context ? ' · ' : ''}${size.toLocaleString('en-US')} problem${size === 1 ? '' : 's'}</span></button>`;
       }).join('');
-      suggestions.querySelectorAll('button').forEach((b,i) => {
-        b.addEventListener('click', () => { selectedTopicId = choices[i].id; topic.value = choices[i].label; topic.focus({preventScroll:true}); update(); closeTopics(); });
-        // The pointer moves the selection, so only one option is ever highlighted (owner, 2026-11-07).
-        b.addEventListener('mousemove', () => {
-          if (activeTopic === i) return;
-          activeTopic = i;
-          suggestions.querySelectorAll('button').forEach((o,j) => { o.classList.toggle('is-cur', j === i); o.setAttribute('aria-selected', String(j === i)); });
-          topic.setAttribute('aria-activedescendant', b.id);
-        });
-      });
       renderMath(suggestions);
       const match = findTopic(), pool = matchingProblems();
       count.max = match ? Math.max(1, Math.min(30, pool.length)) : 30;
@@ -1369,37 +1356,22 @@ window.AppPracticePage = function (app) {
       const match = findTopic(), band = DIFFS[difficulty.valueAsNumber];
       return match ? problemDifficulty.filter(selectedPool(match.id), band) : [];
     }
-    function closeTopics() { suggestions.hidden = true; topic.setAttribute('aria-expanded','false'); topic.removeAttribute('aria-activedescendant'); activeTopic = -1; }
-    function openTopics() {
-      suggestions.hidden = !suggestions.children.length;
-      topic.setAttribute('aria-expanded', String(!suggestions.hidden));
-      if (!suggestions.hidden && activeTopic < 0) activeTopic = 0;
-      const options = [...suggestions.querySelectorAll('button')];
-      options.forEach((b,i) => { b.classList.toggle('is-cur', i === activeTopic); b.setAttribute('aria-selected', String(i === activeTopic)); });
-      if (options[activeTopic]) topic.setAttribute('aria-activedescendant', options[activeTopic].id);
-    }
-    topic.addEventListener('focus', () => { update(); openTopics(); });
-    topic.addEventListener('keydown', e => {
-      const options = [...suggestions.querySelectorAll('button')];
-      if (e.key === 'Escape') { closeTopics(); e.preventDefault(); }
-      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-        e.preventDefault(); openTopics(); if (!options.length) return;
-        activeTopic = (activeTopic + (e.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length;
-        options.forEach((b,i) => { b.setAttribute('aria-selected',String(i === activeTopic)); b.classList.toggle('is-cur',i === activeTopic); });
-        topic.setAttribute('aria-activedescendant',options[activeTopic].id); options[activeTopic].scrollIntoView({block:'nearest'});
-      }
-      if (e.key === 'Enter' && !suggestions.hidden && activeTopic >= 0) { e.preventDefault(); options[activeTopic]?.click(); }
+    // The rows are drawn by update(), with the counts for the chosen contests and difficulty.
+    const menu = window.SuggestList(topic, suggestions, {
+      suggest: by => { menu.open(); menu.step(by); }, scroll: true,
+      choose: (row, i) => { selectedTopicId = row.dataset.topicId; topic.value = topics.nodes.get(selectedTopicId).label; topic.focus({preventScroll:true}); update(); menu.close(); }
     });
-    form.addEventListener('focusout', e => { if (!e.relatedTarget?.closest('.practice-topic-search')) closeTopics(); });
+    topic.addEventListener('focus', () => { update(); menu.open(); });
+    topic.addEventListener('keydown', menu.keys);
+    menu.pointer();
+    menu.closeOnLeave(form, '.practice-topic-search');
     form.addEventListener('input', e => {
-      if (e.target === topic) { selectedTopicId = null; activeTopic = -1; }
+      if (e.target === topic) selectedTopicId = null;
       if (e.target === count) desiredCount = count.valueAsNumber;
       update();
-      if (e.target === topic) openTopics();
-      else if (!suggestions.hidden) openTopics();
+      if (e.target === topic) menu.open(0);
+      else if (!suggestions.hidden) menu.open();
     });
-    // Close on blur, including clicks outside the form; defer so a suggestion click can finish.
-    topic.addEventListener('blur', () => setTimeout(() => { if (!form.querySelector('.practice-topic-search').contains(document.activeElement)) closeTopics(); }, 0));
     form.addEventListener("submit", async e => {
       e.preventDefault();
       const pool = matchingProblems(), requested = count.valueAsNumber;
@@ -1477,7 +1449,7 @@ window.AppPracticePage = function (app) {
     })();
     // One search over every kind of card (owner, 2026-11-14); each suggestion names its kind.
     const KIND_NAME = { formula: "Formula", method: "Method", pattern: "Pattern" };
-    let chosen = initialId, active = -1, choices = [], desired = count.valueAsNumber, generating = false;
+    let chosen = initialId, choices = [], desired = count.valueAsNumber, generating = false;
     if (chosen) input.value = plain(BY_ID[chosen].formula.name);
     const selectedPool = id => practiceTopicIndex.unique((pools[id] || []).filter(practiceFamOn));
     // Ordered by the number shown beside each card (shared AMC 10/12 problems counted once), then by name.
@@ -1485,18 +1457,17 @@ window.AppPracticePage = function (app) {
       return Object.keys(pools).sort((a, b) => n.get(b) - n.get(a) || plain(BY_ID[a].formula.name).localeCompare(plain(BY_ID[b].formula.name))); };
     const level = () => problemDifficulty.levels[band.valueAsNumber].label;
     const pool = () => chosen ? problemDifficulty.filter(selectedPool(chosen), DIFFS[band.valueAsNumber]) : [];
-    function close() { options.hidden = true; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); active = -1; }
-    function highlight() {
-      [...options.children].forEach((b, i) => { b.classList.toggle("is-cur", i === active); b.setAttribute("aria-selected", String(i === active)); });
-      if (choices[active]) input.setAttribute("aria-activedescendant", "card-practice-" + active); else input.removeAttribute("aria-activedescendant");
-    }
+    const menu = window.SuggestList(input, options, {
+      suggest, scroll: true,
+      choose: (row, i) => { chosen = choices[i]; input.value = plain(BY_ID[chosen].formula.name); update(); input.focus({ preventScroll: true }); menu.close(); }
+    });
     // Nothing is offered until something is typed (owner, 2026-11-11). Then the cards whose names
     // contain the words, names that start with them first and the most used next; after them the
     // reference search's own answers among these cards (owner, 2026-11-15: a typo, a keyword or a
     // plain description, "pythagoren", "ways to choose", "angle half split", still finds the card).
     function suggest() {
       const q = input.value.trim().toLowerCase();
-      if (!q || (chosen && plain(BY_ID[chosen].formula.name).toLowerCase() === q)) { choices = []; options.innerHTML = ""; close(); return; }
+      if (!q || (chosen && plain(BY_ID[chosen].formula.name).toLowerCase() === q)) { choices = []; menu.show(""); return; }
       const ids = allCards(), name = id => plain(BY_ID[id].formula.name).toLowerCase();
       const named = ids.filter(id => name(id).includes(q)).sort((a, b) => name(b).startsWith(q) - name(a).startsWith(q));
       let found = [];
@@ -1505,14 +1476,9 @@ window.AppPracticePage = function (app) {
         catch (err) { found = []; }
       }
       choices = named.concat(found).slice(0, 8);
-      options.innerHTML = choices.map((id, i) => { const n = problemDifficulty.filter(selectedPool(id), DIFFS[band.valueAsNumber]).length;
-        return `<button type="button" class="set-find-opt practice-topic-option" id="card-practice-${i}" role="option" aria-selected="false"><span class="practice-topic-name">${BY_ID[id].formula.name}</span><span class="practice-topic-context">${KIND_NAME[kindOf(BY_ID[id].formula)] || "Card"} · ${n.toLocaleString("en-US")} problem${n === 1 ? "" : "s"}</span></button>`; }).join("");
-      [...options.children].forEach((b, i) => {
-        b.addEventListener("mousemove", () => { if (active !== i) { active = i; highlight(); } });
-        b.addEventListener("click", () => { chosen = choices[i]; input.value = plain(BY_ID[chosen].formula.name); update(); input.focus({ preventScroll: true }); close(); });
-      });
+      menu.show(choices.map((id, i) => { const n = problemDifficulty.filter(selectedPool(id), DIFFS[band.valueAsNumber]).length;
+        return `<button type="button" class="set-find-opt practice-topic-option" id="card-practice-${i}" role="option" aria-selected="false"><span class="practice-topic-name">${BY_ID[id].formula.name}</span><span class="practice-topic-context">${KIND_NAME[kindOf(BY_ID[id].formula)] || "Card"} · ${n.toLocaleString("en-US")} problem${n === 1 ? "" : "s"}</span></button>`; }).join(""));
       renderMath(options);
-      active = choices.length ? 0 : -1; options.hidden = !choices.length; input.setAttribute("aria-expanded", String(!options.hidden)); highlight();
     }
     function update() {
       const ps = pool();
@@ -1530,14 +1496,9 @@ window.AppPracticePage = function (app) {
     }
     input.addEventListener("focus", suggest);
     input.addEventListener("input", () => { chosen = null; update(); suggest(); });
-    input.addEventListener("keydown", e => {
-      if (e.key === "Escape") { e.preventDefault(); close(); }
-      else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-        e.preventDefault();
-        if (options.hidden) suggest(); else if (choices.length) { active = (active + (e.key === "ArrowDown" ? 1 : -1) + choices.length) % choices.length; highlight(); options.children[active]?.scrollIntoView({ block: "nearest" }); }
-      } else if (e.key === "Enter" && !options.hidden && active >= 0) { e.preventDefault(); options.children[active]?.click(); }
-    });
-    form.addEventListener("focusout", e => { if (!e.relatedTarget?.closest?.("#card-practice-form .practice-topic-search")) close(); });
+    input.addEventListener("keydown", menu.keys);
+    menu.pointer();
+    menu.closeOnLeave(form, "#card-practice-form .practice-topic-search");
     count.addEventListener("input", () => { desired = count.valueAsNumber; update(); });
     band.addEventListener("input", update);
     const onFams = () => form.isConnected ? update() : document.removeEventListener("practice-fams", onFams);
