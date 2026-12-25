@@ -430,14 +430,16 @@
   const statusLabel = outcome => ({
     correct:'Correct', incorrect:'Incorrect', seen:'Previously seen', unanswered:'Unanswered'
   })[outcome] || 'Unanswered';
-  function arenaAnswerBreakdown(ctx, events, label) {
+  // A problem given up without an answer is a miss for the rating, but it counts as unanswered here.
+  function answerCounts(events) {
     const counts = {first:0,second:0,incorrect:0,unanswered:0};
     for (const event of events) {
       if (event.outcome === 'correct') counts[event.firstMiss ? 'second' : 'first']++;
       else if (event.outcome !== 'seen') counts[hasAnswer(event) ? 'incorrect' : 'unanswered']++;
     }
-    return ctx.answerBreakdown(counts,label);
+    return counts;
   }
+  const arenaAnswerBreakdown = (ctx, events, label) => ctx.answerBreakdown(answerCounts(events),label);
   const navButton = (label, href) => href ? `<a class="hp-btn hp-btn-soft" href="${href}">${label}</a>` :
     `<button type="button" class="hp-btn hp-btn-soft" disabled>${label}</button>`;
   function gradeAnswer(slug, draft) {
@@ -533,7 +535,8 @@
         summary:responseText(ctx,event,false)});
     }).join('');
     const rated = events.length - counts['Previously seen'];
-    const figures = [[counts.Correct + '/' + rated,'Correct'],[counts.Incorrect,'Incorrect'],[counts.Unanswered,'Unanswered']];
+    const given = answerCounts(events);
+    const figures = [[counts.Correct + '/' + rated,'Correct'],[given.incorrect,'Incorrect'],[given.unanswered,'Unanswered']];
     if (placement && Number.isFinite(rating)) figures.unshift([number(rating),
       startedHere ? 'Provisional starting Elo' : 'Placement estimate']);
     const placementCount = stats.points.filter(p => p.calibration && p.event.at <= events.at(-1).at).length;

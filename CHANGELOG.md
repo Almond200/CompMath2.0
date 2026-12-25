@@ -1,5 +1,11 @@
 # Changelog
 
+**The walk through the app is finished (Claude, 2026-12-25; owner's request).** Real study paths were followed on a computer and a phone, in both themes: home, a book, a lesson, a card and back, the searches, a topic set, a past paper as a mock, an Arena placement, the reviews, lists and Settings. Besides the card pages (below), this was mended:
+- *Results.* A finished practice set or mock opens at the top of its results, and "Review problems" starts at problem 1 instead of the last one worked on.
+- *Arena results.* The boxes and the bar under them count the same way: a wrong answer is incorrect, and a problem given up without an answer is unanswered. The rating is unchanged.
+- *AIME answers.* In Practice and mocks the answer field says "Whole number from 0 to 999".
+- *Answer choices.* A letter stays with its value when the line breaks, as in "(E) 96".
+
 **Card pages answer taps again on a phone (Claude, 2026-12-25; found on the walk through the app).**
 - *Taps.* On a touch screen, the invisible area around "Copy LaTeX" and "Copy Asymptote" covered the whole screen of a card's page, so a tap on a link, the star or an example copied code instead. A leftover `position: static` caused it and is gone. `check-phone.cjs` now fails on any button whose tap area spreads far past it.
 - *Formulas.* The formula at the top of a card's page shrinks to fit a narrow screen, down to 72%, and only then scrolls sideways. It used to run past the edge.

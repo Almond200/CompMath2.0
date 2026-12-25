@@ -2662,7 +2662,8 @@
   }
   // Punctuation stays with the math it touches, as a word keeps its comma: ", so" after $D$
   // could otherwise wrap alone to the start of the next line, and an opening bracket could hang
-  // at the end of one. The math and its touching punctuation go into one unbreakable span.
+  // at the end of one. The math and its touching punctuation go into one unbreakable span, and
+  // so does an answer choice's letter, as in "(E) 96".
   function bindMathPunctuation(container) {
     container.querySelectorAll(".katex:not(.katex-display .katex)").forEach(k => {
       if (k.closest(".katex-display") || k.closest(".math-glue")) return;
@@ -2673,7 +2674,7 @@
       const box = par && par.tagName === "SPAN" && !par.className && par.childNodes.length === 1 ? par : k;
       const next = box.nextSibling, prev = box.previousSibling;
       const after = next && next.nodeType === 3 ? next.nodeValue.match(/^[,.;:!?)\]’”'"]+/) : null;
-      const before = prev && prev.nodeType === 3 ? prev.nodeValue.match(/[(\[“‘]+$/) : null;
+      const before = prev && prev.nodeType === 3 ? prev.nodeValue.match(/(?:\([A-E]\) |[(\[“‘]+)$/) : null;
       if (!after && !before) return;
       const glue = document.createElement("span");
       glue.className = "math-glue";

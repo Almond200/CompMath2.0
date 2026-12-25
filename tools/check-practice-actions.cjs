@@ -238,7 +238,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.deepEqual(await p.locator('[data-result-index] [data-result]').allInnerTexts(),['Correct','Correct']);
  for(const slug of ['2018-aime-i-1','2019-hmmt-february-geometry-1']){
   const numeric=await set([slug],slug.includes('hmmt'));const input=p.locator('#practice-answer');
-  assert.equal(await p.locator('label[for="practice-answer"]').innerText(),'Exact value (fractions, sqrt, pi, !)');
+  assert.equal(await p.locator('label[for="practice-answer"]').innerText(),slug.includes('aime')?'Whole number from 0 to 999':'Exact value (fractions, sqrt, pi, !)');
   assert.notEqual(await input.getAttribute('inputmode'),'numeric');
   await input.scrollIntoViewIfNeeded();
   const r=await input.boundingBox();
