@@ -1,5 +1,14 @@
 # Changelog
 
+**A preview for every setting (Claude, 2026-12-25; owner's request).**
+
+- *What was missing:* five settings had no preview (Hover captions, Scroll speed, the two Arena recommendation settings, Arena problem pool), and two pointed at a screen that they don't change: Angles on cards at a card with no angle, and Notation at the cards while browsing.
+- *New Arena screen,* the ninth: what Arena recommends from a made-up history, drawn by Arena's own code, and a question read in the app or in the original paper.
+- *Hover captions* shows the star's caption on the card page. *Angles on cards* now shows on Tests for a Cyclic Quadrilateral, which takes Altitude to the Hypotenuse's place among the cards while browsing.
+- Pointing at a setting now lights every screen that it changes. Card size, for example, changes the subject page and search results too.
+- A formula in a preview could be drawn smaller after the arrows were used; it is now fitted when its screen shows.
+- Scroll speed still has none, since a still picture can't show it. `tools/check-settings-preview.cjs` now presses every option and compares the pictures.
+
 **Saved progress is safer, and popups close with their page (Claude, 2026-12-25; owner's request).**
 
 - *Kept by the browser:* once a reader has something to lose, the app asks the browser to keep it (`js/keep-progress.js`). Where the browser hasn't agreed, and always in Safari, one line at most once a month reminds them to export a copy; not in the first week, nor within a month of an export. Settings, Your progress says which it is and when progress was last exported.

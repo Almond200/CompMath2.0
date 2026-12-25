@@ -3281,13 +3281,19 @@ html[data-density="compact"] .set-row { padding: var(--sp-2) 0; }
 .set-preview[data-focus~="lesson"] .pv-screen[data-pv="lesson"],
 .set-preview[data-focus~="contests"] .pv-screen[data-pv="contests"],
 .set-preview[data-focus~="space"] .pv-screen[data-pv="space"],
-.set-preview[data-focus~="search"] .pv-screen[data-pv="search"] { opacity: 1; }
+.set-preview[data-focus~="search"] .pv-screen[data-pv="search"],
+.set-preview[data-focus~="arena"] .pv-screen[data-pv="arena"] { opacity: 1; }
 /* In the lesson preview the drawer sits in the grid beside the text, never floating, and nothing
    sticks: the screen is a still picture. */
 .pv-inner .lp-drawer { position: static; max-height: none; box-shadow: none; }
 .pv-inner .lp-grid.has-drawer { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 22px; }
 .pv-inner .bk-rail { position: static; }
 .pv-inner .content, .pv-inner .bk-view { margin: 0; }
+.pv-arena { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+.pv-arena > .sh-section { margin: 0; }
+/* A caption drawn under the button it names, not at the pointer. */
+.pv-inner .detail-actions { position: relative; }
+.pv-inner .app-tip { position: absolute; top: calc(100% + 8px); left: 0; white-space: nowrap; }
 .pv-track { display: flex; flex-direction: column; gap: var(--sp-2); align-self: stretch; align-items: center; }
 .pv-screen[hidden] { display: none; }
 /* The arrows that step through the screens, one on each side of the panel. */

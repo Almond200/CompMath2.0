@@ -56,19 +56,19 @@ window.AppSettingsPage = function (app) {
       <div class="settings-page">
         <section class="set-panel">
           <h3 class="set-panel-title">Appearance</h3>
-          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]], "browse page subject space problem search")}
-          ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]], "browse page subject space problem search")}
+          ${settingRow("Theme", "Light or dark. Dark is easier at night.", "theme", theme, [["light", "Light"], ["dark", "Dark"]], PV_ALL)}
+          ${settingRow("Density", "How tightly the whole app is spaced: page margins, the gaps between cards and sections, and the padding inside panels. Spacious gives everything more room; Compact fits more on each screen. Neither changes text size or card size.", "density", state.density, [["comfortable", "Comfortable"], ["spacious", "Spacious"], ["compact", "Compact"]], PV_ALL)}
           ${settingRow("Study sidebars", "Show section navigation beside Learn, Practice, and Arena.", "studySidebars", state.studySidebars, [["show", "Show"], ["hide", "Hide"]], "space")}
-          ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse")}
-          ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], "browse page subject space problem search")}
-          ${settingRow("Hover captions", "The small captions that pop up when you rest the pointer on a button or link and say what it does. Charts and the chapter tabs keep their labels either way.", "hoverLabels", state.hoverLabels, [["off", "Off"], ["on", "On"]])}
+          ${settingRow("Card size", "How big each card is while browsing. Large cards are wider, so fewer fit across.", "cols", state.cols, [["regular", "Regular"], ["spacious", "Large"]], "browse subject search")}
+          ${settingRow("Text size", "Adjusts the size of reading text, headings, and math.", "text", state.text, [["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]], PV_ALL)}
+          ${settingRow("Hover captions", "The small captions that pop up when you rest the pointer on a button or link and say what it does. Charts and the chapter tabs keep their labels either way.", "hoverLabels", state.hoverLabels, [["off", "Off"], ["on", "On"]], "page")}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Reading the math</h3>
-          ${settingRow("Formula lines", "The most rows of a card's formulas to show while browsing, so the cards in a grid stay even. A card's own page always shows all of them. Card thumbnails are written with the most important formula first.", "lines", state.lines, [["1", "1"], ["2", "2"], ["3", "3"], ["all", "All"]], "browse")}
+          ${settingRow("Formula lines", "The most rows of a card's formulas to show while browsing, so the cards in a grid stay even. A card's own page always shows all of them. Card thumbnails are written with the most important formula first.", "lines", state.lines, [["1", "1"], ["2", "2"], ["3", "3"], ["all", "All"]], "browse subject")}
           ${settingRow("Keyword tags", "The tag chips on a card's page. Search uses them either way.", "tags", state.tags ? "on" : "off", [["on", "Show"], ["off", "Hide"]], "page")}
-          ${settingRow("Notation", "Expanded writes out the first few terms instead of \u2211 or \u220f in formula boxes and key forms. Explanations keep sigma notation, where the index is usually the point.", "notation", state.notation, [["sigma", "Sigma"], ["expanded", "Expanded"]], "browse page")}
-          ${settingRow("Angles on cards", "How angle measures are written on cards: 60\u00b0 or \u03c0/3. Only the cards change; textbooks, examples, contest problems and figures keep degrees.", "angles", state.angles, [["degrees", "Degrees"], ["radians", "Radians"]], "page")}
+          ${settingRow("Notation", "Expanded writes out the first few terms instead of \u2211 or \u220f in formula boxes and key forms. Explanations keep sigma notation, where the index is usually the point.", "notation", state.notation, [["sigma", "Sigma"], ["expanded", "Expanded"]], "page")}
+          ${settingRow("Angles on cards", "How angle measures are written on cards: 60\u00b0 or \u03c0/3. Only the cards change; textbooks, examples, contest problems and figures keep degrees.", "angles", state.angles, [["degrees", "Degrees"], ["radians", "Radians"]], "browse")}
           ${settingRow("Figures on cards", "Figures always appear on a card's own page. On also shows each card's figure while browsing.", "diagrams", state.diagrams, [["none", "Off"], ["on", "On"]], "browse")}
           ${settingRow("Page tools", "Show page tools on card pages and in list sidebars, including links and printing.", "tools", state.tools, [["off", "Off"], ["on", "On"]], "page")}
           ${settingRow("Scroll speed", "How far a page moves for each turn of the mouse wheel or swipe on the trackpad. Normal leaves your browser's own scrolling as it is.", "scroll", state.scroll, [["slow", "Slow"], ["normal", "Normal"], ["fast", "Fast"]])}
@@ -88,16 +88,16 @@ window.AppSettingsPage = function (app) {
           <h3 class="set-panel-title">Practice</h3>
           ${settingRow("Mock contests in Arena recommendations", state.mockStudy === "on"
             ? "Arena uses your finished mock contests, mistake reasons and follow-up answers to recommend skills to study."
-            : "Your mock contest results and review answers stay in Practice.", "mockStudy", state.mockStudy, [["off", "Off"], ["on", "On"]])}
+            : "Your mock contest results and review answers stay in Practice.", "mockStudy", state.mockStudy, [["off", "Off"], ["on", "On"]], "arena")}
           ${settingRow("Practice sets in Arena recommendations", state.setStudy === "on"
             ? "Arena uses your finished card and topic Practice sets, mistake reasons and follow-up answers to recommend skills to study."
-            : "Your card and topic Practice set results and review answers stay in Practice.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]])}
+            : "Your card and topic Practice set results and review answers stay in Practice.", "setStudy", state.setStudy, [["off", "Off"], ["on", "On"]], "arena")}
           ${settingRow("Strategy", "On a problem's page, the strategy and the cards it uses. Click to show keeps them closed until you press Show, so you can try the problem first; Shown opens them at once. Either way, Show and Hide beside the heading open and close them.<br><button type='button' class='strategy-reset' data-reset-strategies>Reset opened strategies</button> Closes strategies you previously opened on problem pages.", "strategy", state.strategy, [["show", "Shown"], ["click", "Click to show"]], "problem")}
           ${settingRow("Problem results in search", "What a problem shows in search results. Name only gives the problem, its contest and year, so a result never hints at the method; With cards and strategy also lists the cards it uses and the start of its strategy.", "searchSpoilers", state.searchSpoilers, [["off", "Name only"], ["on", "With cards and strategy"]], "search")}
         </section>
         <section class="set-panel">
           <h3 class="set-panel-title">Arena</h3>
-          ${settingRow("Arena problem pool", "Arena uses automatically graded problems. Allow external statements to include questions you read in the original paper.", "arenaProblems", state.arenaProblems, [["automatic", "In-app statements"], ["all", "Include external statements"]])}
+          ${settingRow("Arena problem pool", "Arena uses automatically graded problems. Allow external statements to include questions you read in the original paper.", "arenaProblems", state.arenaProblems, [["automatic", "In-app statements"], ["all", "Include external statements"]], "arena")}
         </section>
         <section class="set-panel" id="set-commands">
           <h3 class="set-panel-title">Commands</h3>
@@ -610,17 +610,19 @@ window.AppSettingsPage = function (app) {
   // width and scaled down to fit, so card size changes how many cards fit across exactly as
   // it does in the app.
   const PV_W = 1100, PV_H = 640, PV_MEDIA = "(min-width: 1280px)";
+  const PV_ALL = "browse page subject space contests lesson problem search arena";
   let pvStart = 0;   // the first screen of the preview set shown, kept while Settings re-draws
-  // Chosen so every setting changes something: several formula rows (Formula lines), a sigma
-  // in the first row (Notation), and figures (Figures on cards).
+  // Chosen so every setting changes something: four formula rows (Formula lines), an
+  // angle in the first row (Angles on cards) and figures (Figures on cards); the card page has a sum
+  // (Notation). tools/check-settings-preview.cjs presses every option and sees that it does.
   // No card here is also the card-page screen's card (owner, 2026-10-31: no screen repeats another).
-  const PV_CARDS = ["altitude-hypotenuse", "stars-and-bars", "linear-recurrence", "power-of-a-point"];
+  const PV_CARDS = ["concyclicity-tests", "stars-and-bars", "linear-recurrence", "power-of-a-point"];
   const PV_PAGE = "hockey-stick", PV_SUBJECT = "number-theory", PV_PROBLEM = "2025 AMC 10A, Problem 9";
   let pvResize = null;
   // A screen may be laid out wider than the others (the subject page carries the sidebar too),
   // keeping the same proportions, so all three frames are the same size.
   function pvScreen(key, label, inner, w) {
-    const space = { problem: "practice", search: "practice", space: "practice", lesson: "learn" }[key] || "formulas";
+    const space = { problem: "practice", search: "practice", space: "practice", lesson: "learn", arena: "arena" }[key] || "formulas";
     return `<figure class="pv-screen" data-pv="${key}"><div class="pv-frame"><div class="pv-inner" data-space="${space}" style="--space:var(--c-${space});--space-soft:var(--cs-${space})"${w ? ` data-w="${w}"` : ""}>${inner}</div></div><figcaption class="pv-label">${label}</figcaption></figure>`;
   }
   function pvBrowseHtml() {
@@ -687,6 +689,19 @@ window.AppSettingsPage = function (app) {
       </div></div>`;
     return `<div class="pv-shell">${side}<div class="pv-main">${page}</div></div>`;
   }
+  // Arena, for its problem pool and the two recommendation settings: what it recommends after one missed
+  // problem each in Arena, a mock contest and a practice set, each marked as a concept not known, as the
+  // page itself works it out, and a question, read in the app or in the original paper.
+  const PV_MISSED = { arena: "2024-amc-10a-9", mock: "2023-amc-10a-13", topic: "2022-amc-10a-7" };
+  const PV_ARENA_TEXT = "2024-amc-10a-3", PV_ARENA_PAPER = "2026-mathcounts-state-sprint-20";
+  const pvArenaProblem = () => app.PROBLEM_BY_SLUG[state.arenaProblems === "all" ? PV_ARENA_PAPER : PV_ARENA_TEXT];
+  function pvArenaHtml() {
+    const p = pvArenaProblem();
+    if (!window.ArenaView || !p) return "";
+    const history = Object.entries(PV_MISSED).map(([kind, item], i) => ({ id: "preview-" + kind, source: kind === "arena" ? "arena" : "practice",
+      setKind: kind, type: "attempt", kind: "problem", item, session: "preview", reviewNumber: 1, outcome: "incorrect", mistakes: ["concept"], at: Date.now() - (i + 1) * 36e5 }));
+    return window.ArenaView.settingsPreview(app.arenaContext(), history, p, state.arenaProblems === "all");
+  }
   function pvProblemHtml() {
     const p = app.PROBLEM_DB.find(x => x.ref === PV_PROBLEM);
     return p ? app.problemDetailHtml(p, true) : "";
@@ -732,7 +747,7 @@ window.AppSettingsPage = function (app) {
     const aside = $content.querySelector(".set-preview");
     if (!aside || !window.matchMedia(PV_MEDIA).matches) return;
     // Three screens at a time, large enough to read, with an arrow on each side that turns to a whole
-    // new set of them: 3, 3 and 2 (owner, 2026-10-31 and 2026-12-24); pointing at a setting brings the
+    // new set of them (owner, 2026-10-31 and 2026-12-24); pointing at a setting brings the
     // set with the screen it changes into view.
     aside.innerHTML = `<div class="pv-title">Preview</div>
       <button type="button" class="pv-nav pv-prev" aria-label="Earlier previews">${uiIcon("chevron-left")}</button>
@@ -745,16 +760,24 @@ window.AppSettingsPage = function (app) {
       pvScreen("lesson", "A textbook page", pvLessonHtml(), PV_W + 260) +
       pvScreen("problem", "A problem page", pvProblemHtml()) +
       pvScreen("search", "Problems in search results", pvSearchHtml()) +
+      pvScreen("arena", "Arena", pvArenaHtml()) +
       `</div>
       <button type="button" class="pv-nav pv-next" aria-label="More previews">${uiIcon("chevron-right")}</button>`;
     const SHOW = 3, screens = [...aside.querySelectorAll(".pv-screen")];
-    let start = pvStart;
+    let start = pvStart, ready = false;
+    // A formula is fitted to its box when its screen first shows, since a hidden one has no size.
+    const fitShown = () => screens.forEach(sc => {
+      if (!ready || sc.hidden || sc.dataset.fitted) return;
+      sc.dataset.fitted = "1";
+      fitBatch([...sc.querySelectorAll(".card .formula-display[data-latex], .lp-preview .formula-display[data-latex]")]);
+    });
     const showFrom = k => {
       const page = Math.floor(Math.max(0, Math.min(screens.length - 1, k)) / SHOW);
       start = pvStart = page * SHOW;
       screens.forEach((sc, i) => { sc.hidden = i < start || i >= start + SHOW; });
       aside.querySelector(".pv-prev").disabled = start === 0;
       aside.querySelector(".pv-next").disabled = start + SHOW >= screens.length;
+      fitShown();
     };
     aside.querySelector(".pv-prev").addEventListener("click", () => showFrom(start - SHOW));
     aside.querySelector(".pv-next").addEventListener("click", () => showFrom(start + SHOW));
@@ -764,6 +787,9 @@ window.AppSettingsPage = function (app) {
       const i = screens.findIndex(sc => want.includes(sc.dataset.pv));
       if (i >= 0) showFrom(i);
     };
+    // Hover captions: the star's own caption, as it shows when the pointer rests on it.
+    const star = aside.querySelector('[data-pv="page"] .star-btn');
+    if (star && state.hoverLabels === "on") star.insertAdjacentHTML("afterend", `<span class="app-tip">${star.title}</span>`);
     showFrom(pvStart);   // a setting changed re-draws the page; the preview stays where it was
     renderMath(aside);
     // Lay the panel out from what is left of the window right of the settings: the screens are
@@ -806,10 +832,13 @@ window.AppSettingsPage = function (app) {
       });
     };
     scale();
-    fitBatch([...aside.querySelectorAll(".card .formula-display[data-latex], .lp-preview .formula-display[data-latex]")]);
+    ready = true;
+    fitShown();
     // The problem screen's statement and solution load as on the page itself.
     const pvp = app.PROBLEM_DB.find(x => x.ref === PV_PROBLEM);
     if (pvp) { if (app.hasProblemStatement(pvp)) app.showStatement(pvp, ".pv-st"); if (app.SOLUTION_YEARS.has(String(pvp.year))) app.showSolution(pvp, ".pv-sol"); }
+    const arenaProblem = pvArenaProblem();
+    if (arenaProblem && app.hasProblemStatement(arenaProblem)) app.showStatement(arenaProblem, '.set-preview .arena-st', true, true);
     if (pvResize) window.removeEventListener("resize", pvResize);
     pvResize = scale;
     window.addEventListener("resize", pvResize);
