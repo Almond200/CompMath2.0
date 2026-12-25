@@ -1,10 +1,12 @@
 # Changelog
 
+**The search reads the % sign as "percent" (Claude, 2026-12-25; owner's request).** It used to drop the sign, so "20% of a number" led with the dodecahedron. Searches with a percent sign now lead with Percent Change & Compound Growth. The benchmark is unchanged (167 of the old 187, 60 of the new 60). New rule from the owner: a search is mended when it is off by a lot or the change helps many searches, not for one phrase (CLAUDE.md, Standing preferences).
+
 **The 11 benchmark searches that missed now find their card (Claude, 2026-12-25; owner's request).** Twelve cards gained one to three everyday keywords each, and the search index was rebuilt.
 
 - *The cards:* Percent Change & Compound Growth, Coins and Prices, Sign Chart, Proving Uniqueness, Area of a Neighborhood, Integer-Valued Polynomials, Common Multiples, Several Tangent Circles, Joining the Centers of Tangent Circles, Pisano Periods, Sums of Fourth and Higher Powers, and Subtracting Equal Remainders. Their topic chips are the same.
 - *The benchmark:* the 60 new searches all come first (49 before), and the 187 old ones stay at 167 first and 181 in the first three. The cards were adjusted to those 60, so the first run is the fairer measure.
-- *Still missed:* other wordings tried on the side, such as "shirt is 30% off then another 10% off" and "two buses leave together when do they next leave together". The search ignores the % sign.
+- *Still missed:* other wordings tried on the side, such as "shirt is 30% off then another 10% off" and "two buses leave together when do they next leave together".
 
 **Eight displays and seven figures in the textbooks fit a phone (Claude, 2026-12-25; owner's request).** A run of every textbook page on GitHub found them once its measurements were right.
 

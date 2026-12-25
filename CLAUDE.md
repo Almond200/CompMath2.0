@@ -103,6 +103,7 @@ $JSC tools/validate-problem-db.js
 - Every card, new ones included, has at least two practice problems (linked contest problems, else exercises in `extra-problems.js`); `gates.sh` fails otherwise. A new card follows the checklist in CONVENTIONS ("New cards are registered").
 - A "tag" on a problem is a formula, method or pattern card it cites (`cards`, `alternateCards`).
 - Rebuild the search index once at the end of a step, not after each small card edit (owner, 2026-10-25).
+- Don't correct every search that ranks badly (owner, 2026-12-25): change the search or a card's keywords when a result is off by a lot, or when the change helps many searches, not to mend one phrase. The benchmark doesn't have to be perfect.
 - Be critical, not passive (owner, 2026-11-07): when tagging or filing a problem, look for errors and say so. If no card or tree node really fits, or a strategy, tag, card or node is wrong, record it (fix it, or add a `QUESTIONS.md` row) instead of settling for the best-fitting tag.
 - Tag a card only where the problem's route really uses it (never to give a new card a problem); a tag on a shared AMC 10/12 problem goes on both twins.
 - No sticky headers: a page's header scrolls away with the page (a side rail may stay beside it) (owner, 2026-10-31). On a phone the top bar stays pinned, at the owner's word, except in a textbook, where it scrolls away and the page menu and the book's search stay (owner, 2026-12-23).
