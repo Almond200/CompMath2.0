@@ -15,9 +15,16 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   await page.goto(base + '/#/formulas/geometry/circles');
   await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
   // The math is typeset as it comes near, which moves the page a little; the place is read once it is still.
+  // A place is the card at the top of the view and where it sits: the pixels above it change with what is typeset.
+  const spot = () => page.evaluate(() => {
+    const top = document.querySelector('.topbar').getBoundingClientRect().bottom + 8;
+    const card = [...document.querySelectorAll('#content [id^="f-"]')].find(e => e.getBoundingClientRect().bottom > top);
+    return card ? { card: card.id, top: Math.round(card.getBoundingClientRect().top), y: Math.round(scrollY), state: history.state } : null;
+  });
   await page.evaluate(() => window.scrollTo(0, 900));
   await page.waitForTimeout(1500);
-  const place = await page.evaluate(() => scrollY);
+  const place = await spot();
+  assert(place, 'a card stands at the top of the view');
   await box.pressSequentially('power of a point', { delay: 40 });
   await at('#/search/power%20of%20a%20point');
   await results.waitFor();
@@ -30,14 +37,20 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
   await page.goBack();
   await page.getByRole('heading', { name: 'Geometry Formulas', level: 1 }).waitFor();
   assert.equal(await box.inputValue(), '', 'one Back leaves the search, however it was typed');
-  await page.waitForFunction(y => Math.abs(scrollY - y) < 60, place, { timeout: 4000 }).catch(async () => {
-    assert.fail('Back returns to the same place: ' + JSON.stringify(await page.evaluate(() => [scrollY, document.documentElement.scrollHeight, history.state])));
-  });
+  let back;
+  for (let i = 0; i < 40; i++) {
+    back = await spot();
+    if (back && back.card === place.card && Math.abs(back.top - place.top) < 60) break;
+    await page.waitForTimeout(100);
+  }
+  assert(back && back.card === place.card && Math.abs(back.top - place.top) < 60, 'Back returns to the same place: ' + JSON.stringify([place, back]));
 
   // Emptying the box returns to where the search began, and the box keeps the focus.
+  // The address names the group in view, so it is read here rather than taken from the first visit.
+  const from = await page.evaluate(() => location.hash);
   await box.click(); await box.pressSequentially('ptolemy', { delay: 30 }); await results.waitFor();
   await box.fill('');
-  await at('#/formulas/geometry/circles');
+  await at(from);
   assert.equal(await page.evaluate(() => document.activeElement.id), 'search-input');
 
   await page.goto(base + '/#/special/search/angle%20bisector');
