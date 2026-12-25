@@ -10871,5 +10871,25 @@
     "followUpsReviewed": true,
     "verification": "Running the recursion by computer reaches 2090 for the first time at t=149. The explanation's wording of the matching was corrected.",
     "sources": []
+  },
+  "1998-hmmt-february-advanced-topics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Three states (the lead -2, 0 or 2 before a San Francisco game) give x = 34/73, y = 133/146, z = 4/73; running the process by computer until it settles gives 0.46575 = 34/73. The statement read \"serios\", which is not in the official paper; corrected to \"series\". Rating kept at 2950: the last problem of its round, between the 2900 and 3200 of the next two years' last problems.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/1998/feb/adv/problems.pdf"
+    ]
+  },
+  "2017-cmimc-combinatorics-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "M(200) = 199 (collinear points need a plane in each of the 199 gaps, and parallel planes always suffice). The sum C(k,0)+C(k,1)+C(k,2)+C(k,3) is 176 at k = 10 and 232 at k = 11, so m(200) = 11 and the product is 2189. The statement read \"miniumum\"; the official paper prints \"mininum\", so the word is now spelled correctly. The card on regions was added, since the fewest planes come from it. Rating kept at 2600.",
+    "sources": [
+      "https://github.com/howard36/cmimc-official/blob/master/public/assets/docs/past-tests/2017_Combinatorics.pdf"
+    ]
   }
 }

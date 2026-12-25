@@ -1,5 +1,12 @@
 # Changelog
 
+**Contest typos checked against the official papers, part 1 (Claude, 2026-12-25; owner's request).**
+
+- Of the 22 contest statements with a misspelled or doubled word, seven have been compared with the official paper so far. Five print it that way and stay as they are: 2003 HMMT February Geometry 4 and 9, 2008 HMMT February Geometry 5, and the problem that 2011 HMMT February uses twice (Algebra and Combinatorics 18, Combinatorics and Geometry 17).
+- Two were not in the paper and are fixed: "serios" in 1998 HMMT February Advanced Topics 10, and "miniumum" in 2017 CMIMC Combinatorics 7 (the paper has a different typo there, "mininum"; the app now says "minimum").
+- Both were solved again (34/73 and 2189), keep their ratings, and got their Mark your mistake questions and register entries. The CMIMC problem is now also filed under Regions from Lines and Circles, whose count its second half needs.
+- The other 15 wait: their papers are on sites that this session cannot open (PLAN.md, "Start here", 8).
+
 **69 card openings (Claude, 2026-12-25; owner's request).**
 
 - The section grid and the search results show only a card's first two sentences, and on these 69 cards the first was a fragment ("Always divisible by $a - b$.") or made sense only beside the formula. Each now opens by saying what the card is about, as CONVENTIONS §1 asks. Conditions and variants follow as before.

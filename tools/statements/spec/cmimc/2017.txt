@@ -44,7 +44,7 @@ Emily draws six dots on a piece of paper such that no three lie on a straight li
 === combinatorics-6
 Boris plays a game in which he rolls two standard four-sided dice independently and at random, and at the end of the game receives a number of dollars equal to the product of the two rolled numbers. After the initial roll of both dice, however, he can pay two dollars to reroll one die of choice, and he is allowed to pay to reroll as many times as he wishes. If Boris plays to maximize his expected gain, how much money, in dollars, can he expect to win by playing once?
 === combinatorics-7
-Given a finite set $S\subset\mathbb{R}^3$, define $f(S)$ to be the miniumum integer $k$ such that there exist $k$ planes that divide $\mathbb{R}^3$ into a set of regions, where no region contains more than one point in $S$. Suppose that
+Given a finite set $S\subset\mathbb{R}^3$, define $f(S)$ to be the minimum integer $k$ such that there exist $k$ planes that divide $\mathbb{R}^3$ into a set of regions, where no region contains more than one point in $S$. Suppose that
 $$M(n)=\max\{f(S):|S|=n\}\quad\text{and}\quad m(n)=\min\{f(S):|S|=n\}.$$
 Evaluate $M(200)\cdot m(200)$.
 === combinatorics-8

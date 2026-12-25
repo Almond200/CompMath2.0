@@ -6646,7 +6646,7 @@ window.MATH_PROBLEM_DB = [
   { ref: "2017 CMIMC Combinatorics, Problem 4", cards: ["complementary-counting", "inclusion-exclusion"], strategy: "", tree: ["cp.basic.comb.subsets"] },
   { ref: "2017 CMIMC Combinatorics, Problem 5", cards: ["complementary-counting", "inclusion-exclusion"], strategy: "", tree: ["cp.struct.tile.color"] },
   { ref: "2017 CMIMC Combinatorics, Problem 6", cards: ["expected-value", "states-recursion-prob"], strategy: "", tree: ["cp.exp.states"] },
-  { ref: "2017 CMIMC Combinatorics, Problem 7", cards: ["bound-and-construct"], strategy: "", tree: ["geo.comb.count.regions"] },
+  { ref: "2017 CMIMC Combinatorics, Problem 7", cards: ["bound-and-construct", "plane-regions"], strategy: "", tree: ["geo.comb.count.regions"] },
   { ref: "2017 CMIMC Combinatorics, Problem 8", cards: ["states-recursion-prob", "grid-paths"], strategy: "", tree: ["cp.prob.process.walk"] },
   { ref: "2017 CMIMC Combinatorics, Problem 9", cards: ["permutation-cycle-structure", "derangements"], strategy: "", tree: ["cp.struct.seat.derange"] },
   { ref: "2017 CMIMC Combinatorics, Problem 10", cards: ["recursive-counting", "grid-paths"], strategy: "", tree: ["cp.struct.paths.obstacle"] },
