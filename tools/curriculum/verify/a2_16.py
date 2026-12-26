@@ -337,10 +337,10 @@ V["c-tanper"] = "C"
 _z = lambda k: mp.e ** (2j * mp.pi * k / 7)
 _d1, _d2 = _z(1) - _z(4), _z(2) - _z(6)
 _a = abs(mp.arg(_d2 / _d1)); assert abs(_a - 3 * mp.pi / 7) < 1e-12; V["pp-hmmt10"] = 3 * sp.pi / 7
-# 2004 Columbus State 32: the angle between the tangent at the point of contact and an outer common tangent.
-# Centers (0,0), r = 9, and (12,0), r = 3; the outer tangent has unit normal (cos u, sin u) with 12 cos u = 9 - 3.
-_u = sp.acos(sp.Rational(9 - 3, 9 + 3)); _n1, _n2 = (sp.cos(_u), sp.sin(_u)), (1, 0)
-_A = sp.acos(abs(_n1[0] * _n2[0] + _n1[1] * _n2[1])); assert _A == sp.pi / 3
-LETTER["2004-columbus-state-tournament-32"] = ("D", _A); V["pp-columbus04"] = "D"
+# 1986 AHSME 21, r = 1: the area right of BD and left of the circle by integration, against the sector, at the root of tan t = 2t.
+_t = mp.findroot(lambda t: mp.tan(t) - 2 * t, 1.17); assert 0 < _t < mp.pi / 2
+_region = mp.quad(lambda u: (1 / mp.cos(u) ** 2 - 1) / 2, [0, _t])   # polar area about C between the circle and the tangent
+assert abs(_region - _t / 2) < 1e-10
+LETTER["1986-ahsme-21"] = ("B", 0); V["pp-ahsme86"] = "B"
 
 finish("algebra-2/A2.16", V, LETTER)

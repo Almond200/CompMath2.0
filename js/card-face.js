@@ -196,7 +196,7 @@ window.AppCardFace = function (app) {
       const stroke = (el.getAttribute("stroke") || "").toLowerCase();
       if (el.tagName.toLowerCase() !== "path" && fill !== "none" && fill !== "") return;
       if (stroke === "none") return;
-      let len = 0;
+      let len;
       try { len = el.getTotalLength ? el.getTotalLength() : 0; } catch (e) { return; }
       if (!len || !isFinite(len)) return;
       const n = Math.max(8, Math.min(160, Math.round(len / 6)));

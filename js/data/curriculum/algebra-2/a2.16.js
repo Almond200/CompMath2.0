@@ -53,7 +53,7 @@ In degrees the same facts read $\frac{\pi r\theta}{180}$ and $\frac{\pi r^2\thet
 
 {{item:pp-hmmt10}}
 
-{{item:pp-columbus04}}`
+{{item:pp-ahsme86}}`
     },
     "A2.16.2": {
       body: String.raw`In Section A2.15.1 an acute angle $\theta$ put the point $(\cos\theta,\sin\theta)$ on the unit circle. The definition for every angle keeps that picture and lets the ray turn as far as it likes.
@@ -455,16 +455,16 @@ Join $P_2P_4$. In triangle $XP_2P_4$ the angle $a$ is an exterior angle, so it i
 
 So $a=\frac{2\pi}7+\frac\pi7=\frac{3\pi}7$.`
     },
-    "pp-columbus04": {
+    "pp-ahsme86": {
       kind: "practice",
-      slug: "2004-columbus-state-tournament-32",
+      slug: "1986-ahsme-21",
       prompt: "Enter the letter of your choice.",
-      answer: "D",
-      solution: String.raw`One of the two lines touches the circles at different points. The other goes through the point where the circles touch, so it is perpendicular to the line of centers.
+      answer: "B",
+      solution: String.raw`Let the radius be $r$. The line $BD$ passes through $C$, so $\angle ECD=\angle ACB=\theta$ (vertical angles), and the shaded sector has area $\frac12r^2\theta$ ({{ref:thm-arc}}).
 
-Draw the radii to the points where the first line touches the circles. They are perpendicular to that line, and their lengths are $3$ and $9$. Through the center of the small circle draw a parallel to the line. It cuts off a right triangle whose hypotenuse is the distance between the centers, $3+9=12$, and whose leg along the large radius is $9-3=6$. The cosine of the angle at the large center is $\frac6{12}$, so that angle is $\frac\pi3$.
+The other shaded region is triangle $ABC$ without a sector of the circle that also has angle $\theta$. The tangent $AB$ is perpendicular to the radius $CA$, so $AB=r\tan\theta$ and the triangle has area $\frac12r^2\tan\theta$. The region has area $\frac12r^2\tan\theta-\frac12r^2\theta$.
 
-Now look at the quadrilateral formed by the large center, the two points of contact on the large circle and the point where the lines meet. It has two right angles, so its angle where the lines meet is $\pi-\frac\pi3=\frac{2\pi}3$. The angle $A$ is next to it along a line, so $A=\frac\pi3$, choice (D).`
+The two areas are equal exactly when $\tan\theta-\theta=\theta$, that is, $\tan\theta=2\theta$, choice (B). In degrees the sector areas would carry a factor $\frac\pi{180}$, and the condition would not be this simple.`
     },
     "pp-seg": {
       kind: "practice",

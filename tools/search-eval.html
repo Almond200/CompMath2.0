@@ -36,7 +36,8 @@
 <body>
 <h1>Search relevance eval</h1>
 <p class="sub">Runs <code>tools/eval-queries.json</code> against the live search in
-<code>index.html?debug=1</code>. Not linked from the app.</p>
+<code>index.html?debug=1</code>. Not linked from the app. Two harder sets to explore with, not to pass:
+<a href="?set=probe">described theorems</a> and <a href="?set=probe2">short queries and notation</a>.</p>
 
 <div>
   <button id="run">Run</button>
@@ -76,6 +77,12 @@ function ready() {
 // the run looks like a real regression. This has cost two false alarms already.
 const nocache = u => u + "?cb=" + Date.now();
 async function load() {
+  const set = (location.search.match(/[?&]set=(probe2?)(?:&|$)/) || [])[1];
+  if (set) {   // an exploration set: [query, [ids]] pairs, with no baseline to compare with
+    CASES = (await (await fetch(nocache(set + "-queries.json"))).json()).probes.map(([q, want]) => [q, want, set]);
+    BASE = null;
+    return;
+  }
   CASES = (await (await fetch(nocache("eval-queries.json"))).json()).cases;
   try { BASE = await (await fetch(nocache("eval-baseline.json"))).json(); } catch (e) { BASE = null; }
 }

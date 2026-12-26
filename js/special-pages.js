@@ -330,7 +330,7 @@ window.AppSpecialPages = function (app) {
           row("Built-in study lists", BUILTIN_LISTS.length);
         // The reader's own use, from this browser.
         const starred = liveIds(getList("starred")).length, mine = app.lists.items.filter(l => l.id !== "starred").length;
-        let sets = [];
+        let sets;
         try { sets = window.PracticeSessions ? window.PracticeSessions.read(localStorage) : []; } catch (e) { sets = []; }
         const mocks = sets.filter(x => x.kind === "mock"), done = sets.filter(x => x.status === "finished");
         const answered = sets.reduce((n, x) => n + Object.keys(x.answers || {}).length, 0);
