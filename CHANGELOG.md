@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Seven red browser checks (Claude, 2026-12-26; asked for by the owner).** The newest finished run on `main` had 7 of 25 browser checks red, all since the clearer words of the same day (pull requests #866 and #868). Longer words had broken three things in the app, and the rest of the checks expected the old words.
+- *Card pages on phones:* on the narrowest phones (320 pixels) Copy formula code and Copy drawing code ran past the edge of the screen. They wrap to a second line now. The lines "1 in every 67 AIME problems" were too long for half a phone, so "Show 20 more contests" and the end of the longer lines were cut off on phones as wide as an iPhone 15 Pro and narrower. These lines stand below the other figures now, over the full width, on card pages and topic pages.
+- *Answer box:* the longer line above the answer box wraps on phones, and a tap on the empty space after its last word opened the keyboard, against CONVENTIONS §16, "Text fields". Only its words answer a tap now, in Practice and Arena.
+- *Checks:* `check-browse`, `check-contest-page`, `check-contest-profile`, `check-practice-card`, `check-practice-topics` and `check-practice-actions` expect the new words and test the same things as before; the contest page's also names the contest ("past 10 AMC 10s"). `check-devices` opens every contest in a card's odds too, where the longest lines are.
+
 **Degrees inside sin, cos and tan count in Learn too (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).** The textbooks marked sin(60°) wrong, or sent it back, where the key was √3/2. Learn, Practice and Arena now use one reader for degrees inside sin, cos and tan (`trigDegrees` in `js/learn-answer.js`; Practice had its own, which is gone).
 - *Also read now, in all three:* sin 60° without brackets, \sin 60^\circ, 2sin(60°), and an angle that mixes both, such as sin(π/6+30°).
 - *Unchanged:* sin(60) without a mark is in radians, and an answer that is itself an angle goes by its key.

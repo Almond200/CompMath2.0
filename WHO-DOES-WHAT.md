@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | Seven red browser checks: three repairs on phones, and checks that expected the old words | CHANGELOG | 2026-12-26 |
 | Claude | Clear instructions across the app; generated mocks from their own contest | CHANGELOG | 2026-12-26 |
 | Claude | Wording that claimed more than the app knows | CHANGELOG | 2026-12-26 |
 | Claude | Radians practice, Rarer trig values, and a heading in See all | CHANGELOG | 2026-12-26 |

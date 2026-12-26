@@ -2978,7 +2978,8 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
 /* On a card page the tag sits right after the name (and drops under it when there is no room);
    the star, add, and copy buttons are pushed to the right end of the line. */
 .detail .detail-head .detail-meta { margin-left: 0; }
-.detail .detail-head .detail-actions { margin-left: auto; }
+/* On a narrow phone the two copy buttons don't fit on one line, so they wrap instead of leaving the screen. */
+.detail .detail-head .detail-actions { flex: 0 1 auto; flex-wrap: wrap; justify-content: flex-end; margin-left: auto; }
 /* Displayed (centred) maths reads a step larger than the prose around it. The card's own
    formula box keeps its larger size. */
 .detail :not(.formula-display) > .katex-display > .katex { font-size: 1.22em; }
@@ -3021,6 +3022,10 @@ html[data-text="large"] .card-lead p { font-size: 15px; }
 @media (max-width: 640px) {
   .pf-stats { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-3) var(--sp-4); margin-left: 0; clip-path: none; }
   .pf-stat { padding: 0; border-left: 0; }
+  /* The odds are sentences, too long for half a phone: they stand below the other figures, over the full width. */
+  .pf-stat.pf-odds { grid-column: 1 / -1; order: 1; align-items: flex-start; }
+  .pf-stat.pf-odds .pf-odd { white-space: normal; }
+  .pf-stat.pf-odds .pf-odd b { flex: none; }
   .pf-table .pf-meter-cell { display: none; }
   .pf-table th, .pf-table td { padding-left: var(--sp-3); }
   .pf-long { display: none; }
@@ -3805,7 +3810,8 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-answer { border-top: 1px solid var(--border); padding-top: var(--sp-4); margin-top: 20px; }
 .practice-question h4 { margin: 18px 0 10px; }
 .practice-answer > label { display: block; font-size: var(--fs-md); color: var(--text-dim); }
-.practice-answer > label[for="practice-answer"] { width: fit-content; }
+/* Inline, so that a label that wraps on a phone answers a tap on its words and not on the space after its last line. */
+.practice-answer > label[for="practice-answer"] { display: inline; }
 #practice-answer { display: block; width: min(100%, 280px); box-sizing: border-box; font: inherit; color: var(--text); background: var(--bg-panel); border: 1px solid var(--border); border-radius: var(--r-3); padding: 10px 12px; margin-top: var(--sp-2); }
 #practice-answer:focus { border-color: var(--accent); box-shadow: none; }
 .practice-preview { margin-top: 10px; }
