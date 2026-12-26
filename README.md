@@ -43,7 +43,9 @@ Almost every question is graded automatically. On 2026-12-25, 39 of the 19,677 w
 Sources, corrections and exceptions are recorded in the [short-answer audit](tools/answer-keys/short-answers.md) and [multiple-choice audit](tools/answer-keys/README.md).
 
 Topic practice sets have no timer or timer setting. Export progress and Import progress include
-saved practice and mock sets, keeping the newest version of each. Clearing browser data removes the local copy.
+saved practice and mock sets. When a set is both here and in the file, a finished set stays finished and an
+answer that only one copy has is kept. If the two copies have different answers, both are kept, one named
+"(other copy)". Clearing browser data removes the local copy.
 
 ## Mock a contest
 
