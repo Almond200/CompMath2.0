@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Brief solutions for HMMT February 2011 to 2013, and two corrected answers (Claude, 2026-12-26; asked for by the owner).** 75 problems have a brief solution, a Mark your mistake follow-up and a register entry; every key was checked by computation. Two published answers of 2011 were wrong and are corrected with a grading note: Algebra and Combinatorics 14 is 504509 (the published count includes one impossible case) and 17 is $2011^{2008}(1005^{2011}-1004^{2011})$ (the published exponent is one too large). Both also appear in a second paper of that day.
+
 **Brief solutions for HMMT February 2014 to 2017, and a repaired check (Claude, 2026-12-26; asked for by the owner).** 45 problems have a brief solution, a Mark your mistake follow-up and a register entry; every key was checked by computation and none was wrong. `check-hmmt-archive` expected HMMT problems to have no brief solution; it now expects one exactly where the data has one.
 
 **Brief solutions for HMMT (Claude, 2026-12-26; asked for by the owner).** The problems of the February rounds of 2018 to 2026 and the November rounds of 2021 to 2025 that had a solution neither on their page nor in a lesson, 184 in all, now have a brief solution, a Mark your mistake follow-up and a register entry. Each answer was solved for again and checked by computation, and no key was wrong. Cards changed on 51 problems, to the ones the solution uses. Ratings are unchanged. The older years follow.

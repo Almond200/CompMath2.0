@@ -8117,10 +8117,16 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "The 18 published cases include x^2(x^2 - 3) twice, for y = pi/3 and 2 pi/3, which leaves 17.",
+    "verification": "All 18 polynomials were computed numerically and compared; 17 are different.",
     "sources": [
-      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/alg/solutions.pdf"
-    ]
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/alg/solutions.pdf",
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/alg/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3230,
+      "elo": 3230,
+      "reason": "Keep 3230. Solved again, and the level fits the route."
+    }
   },
   "2012-pumac-division-a-algebra-6": {
     "subject": "number theory",
@@ -17900,6 +17906,738 @@
       "previous": 2510,
       "elo": 2510,
       "reason": "Keep 2510. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cases ending with 3 and 4 gave 23 and 119, as the formula says.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/algcomb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer check of all x from -3000 to 3000 found only these three.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/algcomb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-17": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The products for 5, 7, 11 and 13 in place of 2011 were computed exactly by computer and match N^(N-3) times (m^N - (m-1)^N).",
+    "ratingReview": {
+      "previous": 3650,
+      "elo": 3650,
+      "reason": "Keep 3650. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-19": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sequences were computed exactly from their rules, and both numbers were converted to base 3 by computer.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/algcomb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3550,
+      "elo": 3550,
+      "reason": "Keep 3550. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-algebra-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The cases of one and two copies were worked out: sqrt(5) and sqrt(17).",
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2280,
+      "reason": "Keep 2280. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-algebra-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both operations were applied to the result, and the point (1, -1) came out.",
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-algebra-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both triples were put into the equations with their floors, and the third case was ruled out by its floor.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/alg/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2890,
+      "elo": 2890,
+      "reason": "Keep 2890. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-algebra-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer tested all 512 sets of points in the 3 by 3 square; 126 have only even corners together with the origin.",
+    "ratingReview": {
+      "previous": 4070,
+      "elo": 4070,
+      "reason": "Keep 4070. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 4320 outcomes were counted by computer and gave 19/40.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2280,
+      "reason": "Keep 2280. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer counted all paths for the targets (1,1), (2,2) and (3,3) and got 1, 9 and 82, as the formula predicts.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Keep 2990. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact state equations for patterns of length 2, 4, 6 and 8 gave 4, 20, 84 and 340, as the formula predicts.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3620,
+      "elo": 3620,
+      "reason": "Keep 3620. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact computer calculations for 5, 6, 8, 10, 11 and 13 spots agree with this method.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3520,
+      "elo": 3520,
+      "reason": "Keep 3520. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-combinatorics-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The exact distribution after 2012 flips was computed for a general start, for 2 and for a root of x^2 - x + 1, working modulo a prime.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4100,
+      "elo": 4100,
+      "reason": "Keep 4100. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The coordinates B = (0,0), D = (1,0), E = (2/3, 4/3) give the area and the length.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1610,
+      "elo": 1610,
+      "reason": "Keep 1610. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The distance was computed from coordinates and from AE and AF.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Keep 1590. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A triangle with these angles was built in coordinates, and DA = DI held there.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2590,
+      "elo": 2590,
+      "reason": "Keep 2590. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The smallest angle and the distance were computed; the covering of the outside was argued as above.",
+    "ratingReview": {
+      "previous": 2820,
+      "elo": 2820,
+      "reason": "Keep 2820. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The path was simulated for 3000 starting angles; the largest sum was 0.816496 against sqrt(6)/3 = 0.816497.",
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The case of two dimensions was checked by a drawing, and the conditions were derived for every vertex.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sums 9 + 2 + 4 = 6 + 9 and the products 9 * 2 * 4 = 6 * 12 were checked.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3450,
+      "elo": 3450,
+      "reason": "Keep 3450. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The best quadrilateral was built in coordinates: it is convex, its sides pass through A, B, C, D, and its area is 13.656854.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3620,
+      "elo": 3620,
+      "reason": "Keep 3620. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The given sequence was checked by computer: all circumcenters have distance 1 from the origin.",
+    "ratingReview": {
+      "previous": 4100,
+      "elo": 4100,
+      "reason": "Keep 4100. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-algebra-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer checked every fraction with a denominator below 95 and found the block first at 89.",
+    "ratingReview": {
+      "previous": 3770,
+      "elo": 3770,
+      "reason": "Keep 3770. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The formula was compared with the direct cases of one and two steps: 2/3 and 5/9.",
+    "ratingReview": {
+      "previous": 2410,
+      "elo": 2410,
+      "reason": "Keep 2410. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The formula was compared with a full list for two values and two choices.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2710,
+      "elo": 2710,
+      "reason": "Keep 2710. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer search over all tournaments with 8 players gave 8; the bound and the construction were checked by hand.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 216 triplets were tested by computer; 99 allow exactly one culprit, in the groups given.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2910,
+      "elo": 2910,
+      "reason": "Keep 2910. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The formula was compared with full lists for 1, 3, 5, 7 and 9 flips.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4140,
+      "elo": 4140,
+      "reason": "Keep 4140. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The three altitudes are 4.8, 6 and 8.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1330,
+      "elo": 1330,
+      "reason": "Keep 1330. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The difference of squares was worked out exactly and agrees with Ptolemy's theorem.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The ratios were checked by hand; the squares of the parts and the remaining area add to 36.",
+    "ratingReview": {
+      "previous": 2160,
+      "elo": 2160,
+      "reason": "Keep 2160. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both ratios were put into coordinates, and AB = O1A held for one choice of B each time.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2680,
+      "elo": 2680,
+      "reason": "Keep 2680. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates were solved numerically for the angle and gave 35 degrees.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The figure was built in coordinates with the given lengths; it gave AP = 10.5 and AQ = 3.230769, which is 42/13.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The lengths PB = 5 and PD = 7 and the final distance 6.244998 were computed from the given data.",
+    "ratingReview": {
+      "previous": 3830,
+      "elo": 3830,
+      "reason": "Keep 3830. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates gave FC' = 3.229672, which equals 2 sqrt(13 - 6 sqrt(3)).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4150,
+      "elo": 4150,
+      "reason": "Keep 4150. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The room of 2 rows of 2 desks was counted by hand: 8 = 2 * 2! * 2!.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1350,
+      "elo": 1350,
+      "reason": "Keep 1350. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The bounds and the count were checked by hand.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The equation was solved with exact fractions.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates gave 0 up to rounding.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2150,
+      "elo": 2150,
+      "reason": "Keep 2150. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The bad squares of the four blocks were counted on the board: 32, with 16 safe squares left.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3150,
+      "elo": 3150,
+      "reason": "Keep 3150. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-12": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A computer tried every order for 3, 4, 5 and 6 pairs and found 2, 5, 9 and 14 results, one less than the published formula each time.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3350,
+      "elo": 3350,
+      "reason": "Keep 3350. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-15": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "An example with r2 = 2.0000000000000000000067 was computed with 1500 digits: it alternates for more than 4024 steps and then grows without bound.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4150,
+      "elo": 4150,
+      "reason": "Keep 4150. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-14": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Full lists for n = 2 to 7 gave 1, 4, 11, 26, 57 and 120, as the formula says.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3150,
+      "elo": 3150,
+      "reason": "Keep 3150. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-17": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All votes were listed by computer for n = 3, 5 and 7 and gave 7/12, 31/80 and 127/448.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-19": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 42 grids of size 3 by 3 were compared by computer: each of the three grids of this kind loses only to itself.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3800,
+      "elo": 3800,
+      "reason": "Keep 3800. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The heights were worked out for both cases; the strict inequality covers x = 4 itself.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Keep 3200. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With DF = sqrt(13) and the area 169 the line EF was computed, and it passes 6 above B.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-11": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The hexagon was built in coordinates; the angles of HAD came out as 3, 89 and 88 degrees.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-18": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All points were computed; A, D, C, E have the same distance from the center, and the ratio of the lengths is 7.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3350,
+      "elo": 3350,
+      "reason": "Keep 3350. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-20": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates gave the angle 142.5 degrees.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/feb/combgeo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3900,
+      "elo": 3900,
+      "reason": "Keep 3900. Solved again, and the level fits the route."
     }
   }
 }

@@ -46831,5 +46831,1647 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-5": {
+    "practiceCard": "sfft",
+    "insight": "Adding 1 turns the operation into a product.",
+    "check": "1 * (2 * 3) = 1 * 11 = 23 = 4! - 1.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the rule",
+          "task": "Add 1 to ab + a + b and factor.",
+          "card": "sfft"
+        },
+        "starting": {
+          "label": "Combining many steps",
+          "task": "Follow the value plus 1 through two operations.",
+          "card": "defined-operation"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the expression that ends with 3 and with 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-7": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Two factors of a prime power that are not 1 must share that prime.",
+    "check": "The values are 9, 4 and 49.",
+    "diagnostic": {
+      "question": "Which step in finding all x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring",
+          "task": "Write the expression as a product of two linear factors.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "concept": {
+          "label": "Bounding the common divisor",
+          "task": "Combine the factors so that x disappears.",
+          "card": "euclidean-algorithm"
+        },
+        "carelessness": {
+          "label": "Covering negative factors",
+          "task": "Remember that both factors can be negative.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the expression for all x from -10 to 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-17": {
+    "practiceCard": "triangular-numbers",
+    "insight": "Multiplying by x - 1 twice turns the triangular numbers into a short expression.",
+    "check": "With 5 in place of 2011, P(x) = x^2 + 3x + 6 and the product is 775 = 25 * 31.",
+    "diagnostic": {
+      "question": "Which step in evaluating the product needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Simplifying P",
+          "task": "Multiply P(x) by x - 1 and look at the differences of the coefficients.",
+          "card": "triangular-numbers"
+        },
+        "starting": {
+          "label": "Using the roots",
+          "task": "Put a root of unity into the simplified expression.",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "Multiplying over all roots",
+          "task": "Write a product of linear terms with the polynomial that has these roots.",
+          "card": "products-over-roots"
+        },
+        "carelessness": {
+          "label": "Counting the factors",
+          "task": "Count the factors 2011 above and below the fraction line.",
+          "card": "products-over-roots"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the whole calculation with 5 in place of 2011."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-algebra-and-combinatorics-19": {
+    "practiceCard": "complex-basics",
+    "insight": "The two rules are one multiplication of complex numbers, and the square root is always a power of 3.",
+    "check": "3^15 = 14348907 is just below a4, so a4 has 16 ternary digits and starts with 1000.",
+    "diagnostic": {
+      "question": "Which step in finding a4 and b4 needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Joining the sequences",
+          "task": "Write a + bi for the pair and factor the rule.",
+          "card": "complex-basics"
+        },
+        "starting": {
+          "label": "Finding the square roots",
+          "task": "Compute the first two square roots and prove the pattern.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Changing the base",
+          "task": "Divide by 3 again and again and collect the remainders.",
+          "card": "base-conversion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute a1, b1, a2, b2 directly from the rules."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-algebra-1": {
+    "practiceCard": "induction",
+    "insight": "Every new copy of f doubles the number of pieces but keeps their height.",
+    "check": "For one copy the length is 2 * sqrt(1/4 + 1) = sqrt(5) = sqrt(4 + 1).",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing small cases",
+          "task": "Draw the graph for one and for two copies of f and count the pieces.",
+          "card": "induction"
+        },
+        "concept": {
+          "label": "Measuring one piece",
+          "task": "Find the width and the height of one piece and its length.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the length for two copies and compare with sqrt(17)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-algebra-3": {
+    "practiceCard": "working-backwards",
+    "insight": "Undo the outer operation first, then the inner one.",
+    "check": "The distance from x to the origin is sqrt(3) - 1, the same as the length of c.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Undoing the outer step",
+          "task": "Name the inner result c and place it with the two known points.",
+          "card": "working-backwards"
+        },
+        "concept": {
+          "label": "Using the orientation",
+          "task": "Decide on which side the third corner lies when the order is clockwise.",
+          "card": "rotation-trick"
+        },
+        "carelessness": {
+          "label": "Finding x",
+          "task": "Compute the height of the smaller triangle.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Apply the operation twice to your x and compare with (1, -1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-algebra-5": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "A number divided by its floor lies between 1 and 2, which bounds the product.",
+    "check": "For the first solution bc = 30/10 = 3, 2ac = 4 and ab = 5.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Multiplying the equations",
+          "task": "Name the product abc and the product of the floors.",
+          "card": "substitute-repeated-block"
+        },
+        "concept": {
+          "label": "Bounding the product",
+          "task": "Use that a number divided by its floor is at least 1 and less than 2.",
+          "card": "floor-basics"
+        },
+        "carelessness": {
+          "label": "Testing the cases",
+          "task": "Find a, b, c for each place of the factor 2 and check the floors.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put both of your triples into the three equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-algebra-10": {
+    "practiceCard": "extremal-principle",
+    "insight": "Only the corners of the set of exponents decide whether the polynomial is bounded below.",
+    "check": "For example 1 + x^2 + c xy + y^2 with a small c is allowed, but x or xy alone is not.",
+    "diagnostic": {
+      "question": "Which step in counting the settings needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Looking at exponents",
+          "task": "Mark the exponents as points and find the terms that dominate far away.",
+          "card": "extremal-principle"
+        },
+        "starting": {
+          "label": "Controlling the other terms",
+          "task": "Bound a term by a weighted average of corner terms.",
+          "card": "weighted-am-gm"
+        },
+        "concept": {
+          "label": "Proving both directions",
+          "task": "Show that an odd corner makes the polynomial unbounded.",
+          "card": "proving-both-directions"
+        },
+        "carelessness": {
+          "label": "Counting by hull",
+          "task": "Count the free points for each possible hull.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Decide the cases x^2 + xy and x^2 + xy + y^2 with your criterion."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-combinatorics-2": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Turning over all dice exchanges the two outcomes.",
+    "check": "The average of both totals is 10.5, so a chance slightly below one half is expected.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the symmetry",
+          "task": "Turn every die over and compare the two totals.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "Finding the chance of a tie",
+          "task": "Fix George's sum and look at Brian's die.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the probability directly for a few sums of George."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-combinatorics-5": {
+    "practiceCard": "constructive-counting",
+    "insight": "The path is determined by the lines on which she travels, and these move outward.",
+    "check": "For the target (2,2) the same formula gives 1 + 8 = 9 paths.",
+    "diagnostic": {
+      "question": "Which step in counting the paths needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the shape",
+          "task": "Draw a few legal paths and describe how they grow.",
+          "card": "constructive-counting"
+        },
+        "starting": {
+          "label": "Choosing lines",
+          "task": "Say which lines may be used in each of the four directions.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "Counting for k turns",
+          "task": "Count the choices of k lines in each direction, and treat x = 6 separately.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all paths to (2, 2)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-combinatorics-7": {
+    "practiceCard": "bijection-method",
+    "insight": "Only the ways in which the pattern overlaps itself matter.",
+    "check": "For the pattern HT the formula gives 4, the known average.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Appending the pattern",
+          "task": "Take flips without the pattern, add it at the end, and ask when it first appears.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "Using tail sums",
+          "task": "Write the expected value as the sum of the chances that T is larger than n.",
+          "card": "tail-sum-expectation"
+        },
+        "carelessness": {
+          "label": "Adding up",
+          "task": "Sum the powers of 4 from 4 to 4^1006.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the expected time for HTHT with states and compare with 20."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-combinatorics-9": {
+    "practiceCard": "extremal-principle",
+    "insight": "Once every free spot is next to a car, the rest is filled in random order.",
+    "check": "For 5 spots the same reasoning gives 1/5 * 1/3 = 1/15.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing the first cars",
+          "task": "Say where the first car must park and where the second one goes.",
+          "card": "extremal-principle"
+        },
+        "concept": {
+          "label": "Halving the gap",
+          "task": "Follow the sizes of the gaps when each is cut in the middle.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Counting the free spots",
+          "task": "Find how many spots are free when all of them touch a car.",
+          "card": "floor-basics"
+        },
+        "connect": {
+          "label": "Using symmetry",
+          "task": "Say why every remaining spot is equally likely to be last.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out the case of 5 or 6 spots completely."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-combinatorics-10": {
+    "practiceCard": "cycle-hunting",
+    "insight": "The two operations only ever produce six numbers, arranged in a circle.",
+    "check": "The second value is just above 1/3: at even distances there are three places.",
+    "diagnostic": {
+      "question": "Which step in finding the possible probabilities needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding the cycle",
+          "task": "Apply the two operations in turn until the number comes back.",
+          "card": "cycle-hunting"
+        },
+        "starting": {
+          "label": "Setting up the walk",
+          "task": "Say what each flip does on the circle and when it returns.",
+          "card": "cycle-hunting"
+        },
+        "concept": {
+          "label": "Counting returns",
+          "task": "Add the binomials binom(2012, R) with R = 1 mod 3.",
+          "card": "roots-of-unity-filter"
+        },
+        "carelessness": {
+          "label": "Checking special starts",
+          "task": "Find the starting numbers for which some of the six values agree.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 2 flips in place of 2012 and list all four cases."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-1": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The area fixes the height of E above BC.",
+    "check": "The area of ECD is 1/2 * 1 * 4/3 = 2/3, one third of 2.",
+    "diagnostic": {
+      "question": "Which step in finding DE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the small area",
+          "task": "Split the area of ABC in the ratio 2 to 1.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "Finding the height",
+          "task": "Use the base CD = 1 to find how high E is.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Finding DE",
+          "task": "Find the horizontal distance from D to E as well.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put B at the origin and compute the coordinates of E."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-2": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Both bisectors are parallel to a leg, so E and F are easy to place.",
+    "check": "AE = sqrt(5)/4 and AF = sqrt(5), and their difference is 3 sqrt(5)/4.",
+    "diagnostic": {
+      "question": "Which step in finding EF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the triangle",
+          "task": "Put the right angle at the origin and write the two bisectors.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "Finding E and F",
+          "task": "Use the direction of the line through A to find both points.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Finding the length",
+          "task": "Compute the distance from its two parts.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AE and AF from similar triangles and subtract."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-3": {
+    "practiceCard": "perpendicular-bisector-locus",
+    "insight": "Two isosceles triangles at D carry the angle at A over to B.",
+    "check": "The other two angles are 360/7 degrees each, and 540/7 + 720/7 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding angle BAC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the bisector",
+          "task": "Say which two lengths from D are equal.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "concept": {
+          "label": "Using the circle around B",
+          "task": "Find the angles of triangle BDI.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Adding the angles",
+          "task": "Write B and C with the angle at A and use the sum.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the triangle with your angle and check that DA = DI."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-5": {
+    "practiceCard": "invariants-coloring",
+    "insight": "Every reflected chord keeps the same distance from the center.",
+    "check": "The dark disk has half the radius, so a quarter of the area.",
+    "diagnostic": {
+      "question": "Which step in finding the lit fraction needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding what stays the same",
+          "task": "Compare the distance of a chord from the center before and after a reflection.",
+          "card": "invariants-coloring"
+        },
+        "starting": {
+          "label": "Finding the distance",
+          "task": "Write the distance of a chord with the angle at the flashlight.",
+          "card": "chord-length"
+        },
+        "concept": {
+          "label": "Reading the beam",
+          "task": "Find the smallest and the largest angle of the beam.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw five reflections of one ray and look at the middle of the circle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-6": {
+    "practiceCard": "bound-and-construct",
+    "insight": "All pieces in one direction add up to one projection of the segment X0A.",
+    "check": "The bound is about 0.816, while the straight distance to A is about 0.577.",
+    "diagnostic": {
+      "question": "Which step in finding the largest sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing two directions",
+          "task": "List the directions of the first four pieces.",
+          "card": "bound-and-construct"
+        },
+        "starting": {
+          "label": "Adding projections",
+          "task": "Write the sum with the angle between X0X1 and X0A.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Maximizing",
+          "task": "Find the largest value of cos + sin.",
+          "card": "cauchy-schwarz"
+        },
+        "carelessness": {
+          "label": "Using the center",
+          "task": "Find the distance from the center to a corner.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the path for the angle 45 degrees and add the first few pieces."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-7": {
+    "practiceCard": "vector-dot-product",
+    "insight": "A vertex is closest when every edge from it leads away from the point.",
+    "check": "In two dimensions the middle half of each side of the square belongs to a vertex, so the chance is 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Testing a vertex",
+          "task": "Write the condition that moving from the vertex toward any other point doesn't help.",
+          "card": "vector-dot-product"
+        },
+        "concept": {
+          "label": "Reading the conditions",
+          "task": "Put the other vertices into the condition and bound the coordinates.",
+          "card": "vector-dot-product"
+        },
+        "carelessness": {
+          "label": "Comparing areas",
+          "task": "Find the part of one face that satisfies all bounds.",
+          "card": "geometric-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the case of two dimensions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-8": {
+    "practiceCard": "incircle-tangent-lengths",
+    "insight": "One circle gives the sum of the two sides, and both together give the product.",
+    "check": "The two lengths are about 7.37 and 1.63, with sum 9 and product 12.",
+    "diagnostic": {
+      "question": "Which step in finding DE and FA needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the inscribed circle",
+          "task": "Compare the two sums of alternate sides.",
+          "card": "incircle-tangent-lengths"
+        },
+        "recognition": {
+          "label": "Finding the common point",
+          "task": "Say what the inscribed circle tells about the three long diagonals.",
+          "card": "brianchon-theorem"
+        },
+        "concept": {
+          "label": "Finding the product",
+          "task": "Multiply the ratios from three pairs of similar triangles.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Find two numbers from their sum and product.",
+          "card": "vietas-quadratic"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that alternate sides have equal products with your values."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-9": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "The angles at O do not depend on the choice of the quadrilateral.",
+    "check": "The diagonals of the best quadrilateral are 2 + 2 sqrt(2) and 8 long with an angle of 45 degrees, which gives the same area.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Fixing the angles at O",
+          "task": "Compare triangle OP1P2 with triangle OO1O2.",
+          "card": "inscribed-angle-theorem"
+        },
+        "starting": {
+          "label": "Bounding the areas",
+          "task": "Write the area as four triangles with a corner at O.",
+          "card": "trig-area"
+        },
+        "concept": {
+          "label": "Reaching the bound",
+          "task": "Choose diameters and show that A, B, C, D lie on the sides.",
+          "card": "thales-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area from the two diagonals and their angle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-february-geometry-10": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Two steps can increase the distance from the origin by at most 2.",
+    "check": "The distance of the points from the origin is 1006 * 2 = 2012.",
+    "diagnostic": {
+      "question": "Which step in finding the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bounding one double step",
+          "task": "Use the triangle inequality twice through the circumcenter.",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "Using equality",
+          "task": "Say where the four points must lie when the bound is reached.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "Finding the first center",
+          "task": "Use its distances to A0 and A1.",
+          "card": "perpendicular-bisector-locus"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the first five points of an extremal sequence."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-algebra-10": {
+    "practiceCard": "repeating-decimals",
+    "insight": "The number asked for is the denominator of a repeating decimal.",
+    "check": "10/89 = 0.11235955..., which starts with 11235.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading the expression",
+          "task": "Say which fraction has the digits of N as its repeating block.",
+          "card": "repeating-decimals"
+        },
+        "starting": {
+          "label": "Finding a fraction",
+          "task": "Add up the Fibonacci numbers divided by powers of 10.",
+          "card": "generating-function-method"
+        },
+        "concept": {
+          "label": "Proving it is smallest",
+          "task": "Compare two different fractions that agree in five decimals.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the decimal expansion of 1/89 and look for the block."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-combinatorics-5": {
+    "practiceCard": "binomial-probability",
+    "insight": "Only the parity of the number of cuts between the two points matters.",
+    "check": "After one step the formula gives 2/3, the chance that the cut misses the middle third.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding what matters",
+          "task": "Say how one cut changes the types at the two points.",
+          "card": "binomial-probability"
+        },
+        "starting": {
+          "label": "Adding even cases",
+          "task": "Add and subtract two powers of a binomial.",
+          "card": "binomial-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work out one and two steps by hand and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-combinatorics-6": {
+    "practiceCard": "indicator-variables",
+    "insight": "Ask for each value separately whether it appears.",
+    "check": "With 2 in place of 2013 the formula gives (4 - 1)/2 = 3/2, which is the average of 1, 2, 2, 1.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using indicators",
+          "task": "Write the number of distinct values as a sum of zeros and ones.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "Finding one probability",
+          "task": "Find the chance that a fixed value never appears.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your formula with two values and two choices."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-combinatorics-7": {
+    "practiceCard": "extremal-principle",
+    "insight": "Each round lets the best remaining seed get worse by at most 3, and the last two rounds need extra care.",
+    "check": "With 8 players the same count gives 3 * 3 - 1 = 8, and a computer search agrees that all 8 can win.",
+    "diagnostic": {
+      "question": "Which step in counting the possible winners needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Following a chain",
+          "task": "Say how far the seed can rise in one round.",
+          "card": "extremal-principle"
+        },
+        "starting": {
+          "label": "Studying the semifinals",
+          "task": "Bound the champion by the two best seeds left there.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Building a tournament",
+          "task": "Choose three chains that start at 1, 2 and 3.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the tournaments with 4 and with 8 players completely."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-combinatorics-8": {
+    "practiceCard": "proving-uniqueness",
+    "insight": "Count the false statements for each possible culprit; exactly one culprit may give one lie.",
+    "check": "All 216 triplets were listed by computer, and 99 of them name one culprit.",
+    "diagnostic": {
+      "question": "Which step in counting the triplets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Setting the test",
+          "task": "For each of the three possible culprits, count the false statements.",
+          "card": "proving-uniqueness"
+        },
+        "concept": {
+          "label": "Splitting into kinds",
+          "task": "Sort triplets by how many different people they mention.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting orders",
+          "task": "Count the people and the orders for each kind that works.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take one triplet of each kind and test all three culprits."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-combinatorics-10": {
+    "practiceCard": "tail-sum-expectation",
+    "insight": "Reflection turns the maximum into the final position.",
+    "check": "With 3 flips the formula gives -1/2 + 2 * 3/4 = 1, and the eight sequences have maxima adding up to 8.",
+    "diagnostic": {
+      "question": "Which step in finding the expected maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using tail sums",
+          "task": "Write the expectation as a sum of the chances that the maximum is at least a.",
+          "card": "tail-sum-expectation"
+        },
+        "concept": {
+          "label": "Reflecting the walk",
+          "task": "Pair the walks that end below a with those that end above a.",
+          "card": "reflection-principle"
+        },
+        "carelessness": {
+          "label": "Summing the binomials",
+          "task": "Find a term whose difference is binom(2j, j)/4^j.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all sequences of three flips and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-1": {
+    "practiceCard": "bound-and-construct",
+    "insight": "The least height of a triangle is its altitude to the longest side.",
+    "check": "The other two altitudes are the legs 6 and 8, which are larger than 4.8.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest k needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing a position",
+          "task": "Say which side should lie on the x-axis.",
+          "card": "bound-and-construct"
+        },
+        "starting": {
+          "label": "Finding the altitude",
+          "task": "Write the area of the right triangle in two ways.",
+          "card": "altitude-hypotenuse"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute all three altitudes and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The unknown height cancels in the difference of the two squares.",
+    "check": "Ptolemy's theorem gives the same: AC^2 - BC^2 = AB * CD = 24.",
+    "diagnostic": {
+      "question": "Which step in finding AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the right angle",
+          "task": "Write AE^2 with AC and BC.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Splitting the base",
+          "task": "Find the two parts of CD below A.",
+          "card": "isosceles-trapezoid"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose a height, compute AC and BC, and test your answer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-3": {
+    "practiceCard": "triangle-similarity",
+    "insight": "The square roots 1, 2, 3 of the areas are the three parts of one side.",
+    "check": "In the big triangle the corners take 1/36, 9/36 and 4/36 of the area, which leaves 22/36.",
+    "diagnostic": {
+      "question": "Which step in finding the hexagon's area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding similar triangles",
+          "task": "Say why the corner triangles are similar to the big ones.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Turning areas into lengths",
+          "task": "Take square roots of the area ratios along one side.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Subtracting corners",
+          "task": "Find the area of the corner at A5 before subtracting.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the figure with parts 1, 2, 3 on every side of the big triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-4": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The angle at O2 has the same cosine, up to sign, for both choices of B.",
+    "check": "The two ratios are 0.618 and 1.618, whose product is 1.",
+    "diagnostic": {
+      "question": "Which step in finding the ratios needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Marking equal lengths",
+          "task": "Name every segment that equals r1 or r2.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "Writing the equation",
+          "task": "Find the cosine of the angle at O2 and apply the cosine rule to triangle ABO2.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Covering both points",
+          "task": "Do the calculation for the second choice of B as well.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw both cases with r2 = 1 and measure AB."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-7": {
+    "practiceCard": "power-of-a-point",
+    "insight": "Comparing the condition with the power of D shows that BD is a radius.",
+    "check": "Then the angle at A is 130 degrees, which is obtuse as required.",
+    "diagnostic": {
+      "question": "Which step in finding angle C needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the condition",
+          "task": "Write R^2 - OD^2 with the chord through D.",
+          "card": "power-of-a-point"
+        },
+        "concept": {
+          "label": "Using central angles",
+          "task": "Write the angle AOB with the angle at C.",
+          "card": "inscribed-angle-theorem"
+        },
+        "carelessness": {
+          "label": "Chasing angles",
+          "task": "Compare the angles at B in triangles OBD and OBA.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the condition with your angle in coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-8": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Both lines through C give the same quantity 2 cos(gamma)/AC, which cancels.",
+    "check": "1/AB + 1/AP = 37/42 and 1/AD + 1/AQ = 24/42 + 13/42 = 37/42.",
+    "diagnostic": {
+      "question": "Which step in finding AQ needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Placing P and Q",
+          "task": "Decide on which side of A the points P and Q lie.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Splitting a triangle",
+          "task": "Write the area of PAC as a sum of two areas.",
+          "card": "trig-area"
+        },
+        "concept": {
+          "label": "Simplifying",
+          "task": "Replace the sine of the double angle and divide by all three lengths.",
+          "card": "double-angle"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose an angle at A, build the figure, and measure AQ."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-9": {
+    "practiceCard": "phantom-point",
+    "insight": "One new point P collects both outer triangles inside triangle ABD.",
+    "check": "The lengths 5, 7 and sqrt(39) with an angle of 60 degrees satisfy the cosine rule: 25 + 49 - 35 = 39.",
+    "diagnostic": {
+      "question": "Which step in finding BD needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Moving the triangles",
+          "task": "Look for a point P that makes a copy of triangle AED on side AB.",
+          "card": "phantom-point"
+        },
+        "starting": {
+          "label": "Finding PB and PD",
+          "task": "Use both similarities to get the two lengths.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Finding the angle at P",
+          "task": "Add the angles at C and E and subtract from 360 degrees.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Finishing",
+          "task": "Apply the cosine rule in triangle BPD.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that condition (c) is really used in your route."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-february-geometry-10": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "The unknown length is the mirror image of a length that can be computed directly.",
+    "check": "2 sqrt(13 - 6 sqrt(3)) is about 3.23.",
+    "diagnostic": {
+      "question": "Which step in finding FC' needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding equal sides",
+          "task": "Compare the angles of triangle PAE at A and at E.",
+          "card": "tangent-chord-angle"
+        },
+        "concept": {
+          "label": "Using the circle",
+          "task": "Carry the equal sides over to triangle EFD'.",
+          "card": "power-of-a-point"
+        },
+        "recognition": {
+          "label": "Seeing the mirror",
+          "task": "Reflect A across B and look for a common line of symmetry.",
+          "card": "isosceles-trapezoid"
+        },
+        "carelessness": {
+          "label": "Computing EB'",
+          "task": "Use the cosine rule with sides 6 and 4 and the half angle.",
+          "card": "law-of-cosines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the figure in coordinates with A at the origin and measure FC'."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-1": {
+    "practiceCard": "graph-coloring",
+    "insight": "The rule forces the pattern of a chessboard.",
+    "check": "For 2 rows of 1 desk with one boy and one girl the same formula gives 2.",
+    "diagnostic": {
+      "question": "Which step in counting the seatings needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the pattern",
+          "task": "Put a boy on one desk and find who must sit next to him.",
+          "card": "graph-coloring"
+        },
+        "starting": {
+          "label": "Counting the arrangements",
+          "task": "Choose a color for the boys, then place the boys and the girls.",
+          "card": "permutations-combinations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count a small room with 2 rows of 2 desks completely."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-2": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "The areas only fix the ratio of AC to AB, so BC is free within the triangle inequality.",
+    "check": "From 8 to 20 there are 20 - 8 + 1 = 13 whole numbers.",
+    "diagnostic": {
+      "question": "Which step in counting the values of BC needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using equal areas",
+          "task": "Compare the areas of the two triangles that AD cuts off.",
+          "card": "same-base-area-ratio"
+        },
+        "concept": {
+          "label": "Finding AC",
+          "task": "Turn the ratio on BC into a ratio of sides.",
+          "card": "angle-bisector-theorem"
+        },
+        "carelessness": {
+          "label": "Counting whole numbers",
+          "task": "Write both bounds for BC and leave out the ends.",
+          "card": "triangle-inequality"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a triangle with sides 7, 14 and 10 and mark the three parts."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-6": {
+    "practiceCard": "modular-basics",
+    "insight": "All tallies that are not multiples of 7 are equally good for the player to roll.",
+    "check": "6/11 = 1/6 + 5/6 * 5/11 = 11/66 + 25/66 = 36/66.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reducing the states",
+          "task": "Count the rolls that win from a tally that is not a multiple of 7.",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "Setting up the equation",
+          "task": "Write x with the chance of winning now and the chance that the opponent fails.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Starting at 0",
+          "task": "Treat Nathaniel's first roll separately.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a coin game with multiples of 3 and rolls 1 and 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-7": {
+    "practiceCard": "area-by-pieces",
+    "insight": "The signs in the expression match what two large quadrilaterals miss and cover twice.",
+    "check": "The rectangle ACDF covers four of the six equal triangles' areas, so 2/3.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the overlap",
+          "task": "Find two large quadrilaterals that overlap in MXZY.",
+          "card": "area-by-pieces"
+        },
+        "starting": {
+          "label": "Splitting a quadrilateral",
+          "task": "Cut ACDM along AD and find both areas.",
+          "card": "same-base-area-ratio"
+        },
+        "concept": {
+          "label": "Using the hexagon",
+          "task": "Write the areas of ACD and ADE as parts of the hexagon.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the four areas from coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-10": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Each letter M can spoil at most two squares, one for its row and one for its column.",
+    "check": "With 15 letters Harry has at least 64 - 45 = 19 safe squares and needs 16.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest k needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting bad squares",
+          "task": "Bound the squares that one run of letters M spoils in a row.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Comparing numbers",
+          "task": "Compare the safe squares with the k + 1 letters that Harry must place.",
+          "card": "pigeonhole-argument"
+        },
+        "carelessness": {
+          "label": "Reaching the bound",
+          "task": "Find a shape of four letters M that spoils eight squares.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the four blocks and mark all bad squares."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-12": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Only how often each end takes part matters, because products and quotients are squared.",
+    "check": "With 3 pairs there are 2 possible results, and with 4 pairs there are 5.",
+    "diagnostic": {
+      "question": "Which step in counting the final pairs needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding what is kept",
+          "task": "Compute the product and the quotient of the new pair.",
+          "card": "substitute-repeated-block"
+        },
+        "starting": {
+          "label": "Counting steps",
+          "task": "Say how often the first and the last pair can take part.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Counting pairs (k, n)",
+          "task": "Add up the number of choices of n for each k.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Testing the smallest case",
+          "task": "Check whether both ends can wait until the last step.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Carry out the process completely with 3 and with 4 pairs."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-15": {
+    "practiceCard": "vietas-quadratic",
+    "insight": "To escape, the sequence must first dip below the lower fixed point by more than 1.",
+    "check": "At the limit the fixed points are at distance 3, as for X^2 - 2 with fixed points -1 and 2.",
+    "diagnostic": {
+      "question": "Which step in finding A needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using fixed points",
+          "task": "Write f(x) - x with its two roots and find their sum and product.",
+          "card": "vietas-quadratic"
+        },
+        "concept": {
+          "label": "Studying the escape",
+          "task": "Find from where f can jump above the larger fixed point.",
+          "card": "quadratic-root-location"
+        },
+        "carelessness": {
+          "label": "Using the minimum",
+          "task": "Compare the lowest value of f with a - 1.",
+          "card": "vertex-form"
+        },
+        "connect": {
+          "label": "Reaching the bound",
+          "task": "Build a sequence backwards from its escape.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try f(x) = x^2 - 2.1x + r3 on a computer with a small positive r3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-14": {
+    "practiceCard": "recursive-counting",
+    "insight": "Remove the largest number and ask whether it is taken as a value.",
+    "check": "For n = 3 the count is 4 = 8 - 4.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting by the last value",
+          "task": "Separate f(n) = n from f(n) smaller than n.",
+          "card": "recursive-counting"
+        },
+        "concept": {
+          "label": "Finding the forced values",
+          "task": "Say which values the first n - 1 numbers must take when f(n) is smaller than n.",
+          "card": "counting-functions"
+        },
+        "carelessness": {
+          "label": "Solving the recursion",
+          "task": "Compute five terms, guess a formula and prove it.",
+          "card": "induction"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all functions for n = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-17": {
+    "practiceCard": "symmetry-probability",
+    "insight": "The opposite case is easy, and symmetry gives the average of both cases.",
+    "check": "For n = 3 the formula gives 7/12.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using symmetry",
+          "task": "Find Hermia's chance when Lysander votes randomly as well.",
+          "card": "symmetry-probability"
+        },
+        "starting": {
+          "label": "Splitting by Lysander's vote",
+          "task": "Write that chance as the average of two conditional chances.",
+          "card": "total-expectation"
+        },
+        "concept": {
+          "label": "Solving the easy case",
+          "task": "Find when Hermia can win with at most one vote.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the four possible votes of the other two members for n = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-19": {
+    "practiceCard": "bound-and-construct",
+    "insight": "A grid only fails against itself, so Bob just needs a grid that Alice does not have.",
+    "check": "For 3 by 3 grids there are 42 fillings, and each of the three grids of this kind fails only against itself.",
+    "diagnostic": {
+      "question": "Which step in finding the number of swaps needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a bad case",
+          "task": "Say what happens when Alice has the same grid as Bob.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Choosing a strong grid",
+          "task": "Show that the grid in reading order beats every other grid.",
+          "card": "forced-entries"
+        },
+        "carelessness": {
+          "label": "Counting neighbors",
+          "task": "Count the grids one swap away and compare with Alice's grids.",
+          "card": "pigeonhole-argument"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work through the case of 2 by 2 grids."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-5": {
+    "practiceCard": "special-right-triangles",
+    "insight": "Only the height of one corner over the line through its neighbors matters.",
+    "check": "At x = 4 this height is 2, exactly the two movements of length 1 together.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the height",
+          "task": "Compute the distance from a corner to the line through its neighbors.",
+          "card": "special-right-triangles"
+        },
+        "concept": {
+          "label": "Proving it is enough",
+          "task": "Compare the possible heights of the three moved points.",
+          "card": "convex-position"
+        },
+        "carelessness": {
+          "label": "Proving it is needed",
+          "task": "Choose three movements that make a dent when x is smaller.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the movements for x = 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-9": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Equal areas mean that two small triangles together equal a third one of the same shape.",
+    "check": "CX = 13 - 6 = 7 and 49 - 36 = 13.",
+    "diagnostic": {
+      "question": "Which step in finding DF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing the figures",
+          "task": "Remove the common part of the square and the triangle.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "Using similar triangles",
+          "task": "Say why the three small triangles have the same shape.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "Choosing matching sides",
+          "task": "Name the side in each triangle that is parallel to BC.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put A at the origin and find E and F from your value of DF."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-11": {
+    "practiceCard": "isosceles-trapezoid",
+    "insight": "The hexagon is made of two equal trapezoids, so all angles follow from the 4 degrees.",
+    "check": "89 + 88 + 3 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the hexagon",
+          "task": "Cut it along AD and compare the two trapezoids.",
+          "card": "isosceles-trapezoid"
+        },
+        "concept": {
+          "label": "Finding the angles of ABD",
+          "task": "Use the isosceles triangle BCD.",
+          "card": "isosceles-triangle"
+        },
+        "carelessness": {
+          "label": "Using the altitudes",
+          "task": "Write the angles at A and D as 90 degrees minus an angle of ABD.",
+          "card": "orthocenter-properties"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the angles of HAD from coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-18": {
+    "practiceCard": "section-formula",
+    "insight": "All points are fixed by one scale, so set a = 1.",
+    "check": "The y-coordinates give the same ratio: (1/4) / (2/7 - 1/4) = 7.",
+    "diagnostic": {
+      "question": "Which step in finding AE/EF needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding C",
+          "task": "Write B as a weighted average of A and C and use y = x.",
+          "card": "section-formula"
+        },
+        "concept": {
+          "label": "Finding E",
+          "task": "Write the circle with diameter AC and intersect it with y = x.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Finding F",
+          "task": "Write the line AE and intersect it with y = 2x.",
+          "card": "line-forms"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the ratios of the x-coordinates and of the y-coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-february-combinatorics-and-geometry-20": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "Two rotations carry P and Q to A, and their product turns around O.",
+    "check": "22.5 + 15 + 142.5 = 180.",
+    "diagnostic": {
+      "question": "Which step in finding angle COD needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding equal angles",
+          "task": "Compare angle PCA with the angle between PA and the tangent.",
+          "card": "tangent-chord-angle"
+        },
+        "recognition": {
+          "label": "Seeing a rotation",
+          "task": "Find a rotation about C that sends P to A, and find the image of Q.",
+          "card": "composing-rotations"
+        },
+        "concept": {
+          "label": "Combining rotations",
+          "task": "Find the center and the angle of the product of the two rotations.",
+          "card": "composing-rotations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Build the figure in coordinates with P and Q on the x-axis."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
