@@ -26,9 +26,15 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 
 1. **Build what the change needs.** `python3 tools/bump-versions.py --changed` raises the version numbers in `index.html` for every changed file and rebuilds the files generated from the textbooks and the problem data.
 2. **Don't run the test suites yourself, and don't wait for GitHub's.** Take one quick look at a page whose looks or behavior you changed. For code that the whole app shares (`js/app.js`, `js/learn-answer.js`, `index.html` beyond its version numbers), open the app and try the changed feature before merging. This comes before every list of checks in these files.
-3. **Merge your own pull request right away,** after each chapter or other finished piece of work, so that pull requests don't pile up and clash. First pull `main` into your branch and keep both sides of any conflict. Then push, open the pull request and merge it. `main` is what the live app shows, so a merged change is live. Bring your branch up to date with `main` before the next piece of work. If the last pull request has merged, open a new one from the same branch. Never merge another agent's pull request.
-4. **Describe it fully, in plain English.** Pull requests are how the owner follows the work: say what changed and why, for every commit in it. If a pull request gets another push after it is opened, update its title and description, and add a short comment that says what the new commit changed and why.
-5. **Look at GitHub's results on `main` now and then,** and fix anything red in a later push.
+3. **Compare before and after for a significant change to the architecture** (owner, 2026-12-26). That is a change to something many pages are built on: the shared layout or styles, the structure of a kind of page, or a reorganization of the app's code. Do this before merging, on top of step 2:
+   - run `node tools/compare-pages.cjs`, which opens the same pages in the old and the new version, at a laptop's width (1512px) and a phone's;
+   - press through the dialogs, sets and menus the change touches, in both versions;
+   - explain or repair every difference, also on pages the change was not meant for, and say in the pull request what was compared.
+
+   It isn't needed for a card, a problem, a textbook chapter, wording, or a change to one page.
+4. **Merge your own pull request right away,** after each chapter or other finished piece of work, so that pull requests don't pile up and clash. First pull `main` into your branch and keep both sides of any conflict. Then push, open the pull request and merge it. `main` is what the live app shows, so a merged change is live. Bring your branch up to date with `main` before the next piece of work. If the last pull request has merged, open a new one from the same branch. Never merge another agent's pull request.
+5. **Describe it fully, in plain English.** Pull requests are how the owner follows the work: say what changed and why, for every commit in it. If a pull request gets another push after it is opened, update its title and description, and add a short comment that says what the new commit changed and why.
+6. **Look at GitHub's results on `main` now and then,** and fix anything red in a later push.
 
 ## Problems and answers
 

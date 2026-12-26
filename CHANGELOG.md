@@ -2,6 +2,13 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Search, tag pages and Settings have their full width back (Claude, 2026-12-26; reported by the owner).**
+- *What went wrong:* the audit gave every page without a sidebar the same narrow column (1080px), so that titles would line up. That squeezed search results, tag pages and Special pages, dropped tag pages from three cards in a row to two on a wide screen, and shrank the previews beside Settings to about half their size. It was checked on a 1280px window only, where tag pages show two cards in a row either way, and not compared with the page before.
+- *Repair:* the rule is removed, so these pages are as they were before the audit. The new text sizes of headings stay.
+- *Looked for anything else:* about 60 pages compared with the version before the audit at seven widths from 375 to 1728px, and dialogs, lists, a practice set and its results. Nothing else moved by mistake.
+- *New rule, asked for by the owner:* a significant change to the architecture is compared before and after, page by page, before it is merged (CLAUDE.md, "Publish a change"). `tools/compare-pages.cjs` does the comparison.
+- *Textbooks:* six long formulas in the solutions added today are broken into lines that fit a phone. They had turned GitHub's checks red.
+
 **A card for Landau's Theorem (Claude, 2026-12-26; asked for by the owner).** It says which lists of wins a round robin can have. Until now only the optional section C3.8.6 had it.
 - *The card* is a formula in Graph Theory (Olympiad, Lower), with a full proof through Hall's Marriage Theorem, a worked example and two exercises, all checked by listing every tournament of up to six players. No contest problem in the archive needs the full theorem, so none is tagged with it.
 - *Where it is linked:* the pattern Round-Robin Tournaments, section C3.8.6 and its chapter's card list, the glossary of Combinatorics & Probability III, and the route Olympiad Counting & Probability.

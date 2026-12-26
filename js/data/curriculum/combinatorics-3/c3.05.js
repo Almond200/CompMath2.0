@@ -347,7 +347,7 @@ with $a_0=b_0=1$ for stopping, and $0$ for a negative sum. He starts at $1$, so 
 Substitute the second rule into the first. For $n\ge5$,
 $$a_n=a_{n-3}+2a_{n-5}+a_{n-7},$$
 except that $b_0=1$ is a separate value. It enters only $a_2$ and $a_4$, so the rule holds from $n=5$ on (with $a_m=0$ for $m<0$). The first values are $a_0=1$, $a_1=0$, $a_2=1$, $a_3=1$, $a_4=1$. Then, for $n=5,6,\dots,20$,
-$$3,\ 1,\ 4,\ 5,\ 4,\ 11,\ 8,\ 15,\ 22,\ 20,\ 42,\ 42,\ 61,\ 94,\ 97,\ 167.$$
+$$\begin{gathered}3,\ 1,\ 4,\ 5,\ 4,\ 11,\ 8,\ 15,\\22,\ 20,\ 42,\ 42,\ 61,\ 94,\ 97,\ 167.\end{gathered}$$
 The last step is $a_{20}=a_{17}+2a_{15}+a_{13}=61+84+22=\boxed{167}$.`
     },
     "p-hmmt14": {

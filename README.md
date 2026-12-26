@@ -235,6 +235,7 @@ tools/check-md-links.cjs       every link between the Markdown files leads to a 
 tools/old/                     scripts from finished work, not part of any check
 tools/gates.sh                 runs every gate above but check-labels, in order, stopping at the first failure
 tools/bump-versions.py         bumps ?v= in index.html for changed files (--changed) and syncs the lab pages
+tools/compare-pages.cjs        the app before and after a change, page by page: blocks that moved, appeared or disappeared
 tools/check-pages.js           browser check of pages: KaTeX errors, broken links, overflow, at 1280 and 375, light and dark
 tools/add-cards.py             inserts a batch of new cards with write-ups, examples and registrations
 tools/add-to-list.py           adds cards to a section of a built-in list and keeps its blurb's count true

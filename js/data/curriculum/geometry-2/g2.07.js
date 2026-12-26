@@ -863,7 +863,7 @@ __Equality.__ Take the cyclic quadrilateral with these sides, of area $42\sqrt6$
       solution: String.raw`Let $N$ be the midpoint of $AC$, so $AN=6$, and let $AB=c$. The point $X$ is on the perpendicular bisector of $AB$, so $BX=AX=5$.
 
 __Triangle $ABN$.__ Its bisector from $A$ is $AX$. So $\frac{XN}{XB}=\frac{AN}{AB}=\frac6c$ and $XN=\frac{30}c$. Stewart's theorem for a bisector says $AX^2=AB\cdot AN-XB\cdot XN$:
-$$25=6c-\frac{150}c,\qquad 6c^2-25c-150=0,\qquad (2c-15)(3c+10)=0.$$
+$$\begin{gathered}25=6c-\frac{150}c,\\6c^2-25c-150=0,\\(2c-15)(3c+10)=0.\end{gathered}$$
 So $c=\frac{15}2$, $XN=4$ and the median is $BN=9$.
 
 __The side $BC$.__ The angles of triangles $ABN$ and $CBN$ at $N$ are supplementary, so the cosines cancel when the law of cosines is written in both and added:

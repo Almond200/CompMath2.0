@@ -630,7 +630,7 @@ $$n=2\cdot120+4\cdot24+3\cdot6+2\cdot2+1=\boxed{359}.$$`
       proof: true,
       problem: String.raw`The numbers $48$, $49$, $50$ are three consecutive integers that are each divisible by a perfect square greater than $1$. Prove that for every $k$ there are $k$ consecutive positive integers with this property.`,
       solution: String.raw`Choose $k$ different primes $p_1,\dots,p_k$, and ask that $p_i^2$ divide the $i$-th number:
-$$x\equiv-1\pmod{p_1^2},\quad x\equiv-2\pmod{p_2^2},\quad\dots,\quad x\equiv-k\pmod{p_k^2}.$$
+$$\begin{aligned}x&\equiv-1\pmod{p_1^2},\\x&\equiv-2\pmod{p_2^2},\\&\ \ \vdots\\x&\equiv-k\pmod{p_k^2}.\end{aligned}$$
 The moduli are squares of different primes, so any two of them are coprime, and by the Chinese remainder theorem the system has a solution. Adding a multiple of the product of the moduli makes $x$ positive. Then $x+1,x+2,\dots,x+k$ are consecutive, and $x+i$ is divisible by $p_i^2$. $\square$
 
 We never needed to know where the run is. The Chinese remainder theorem lets each number have its own reason.`
