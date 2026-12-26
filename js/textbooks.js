@@ -496,15 +496,26 @@
   const starsOf = id => { const m = (chapter && chapter.marks) || {}; return (m.veryHard || []).includes(id) ? "veryHard" : (m.hard || []).includes(id) ? "hard" : ""; };
   const marksHtml = id => [essential.has(id) ? "essential" : "", starsOf(id)].filter(Boolean).map(markHtml).join("");
   // A practice set with essential problems says so at its top; the stars have no such line (owner, 2026-12-24).
-  const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note">This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest. <span class="cp-pass" role="status">${passHtml()}</span></p>` : "";
+  // Once every essential problem is correct the note has nothing left to say and goes away (2026-12-26).
+  const firstPassDone = () => [...essential].every(id => savedFor(id, chapter.items[id]).ok === true);
+  const essentialNote = () => essential.size ? `<p class="learn-note cp-marks-note"${firstPassDone() ? " hidden" : ""}>This is a long set. Do the problems marked ${markSign("essential")} on your first pass, and come back later for the rest. <span class="cp-pass" role="status">${passHtml()}</span></p>` : "";
   // How far the first pass has come, with the next essential problem not tried yet, or once all are tried,
   // the first one whose answer is not correct yet.
   function passHtml() {
-    const ids = [...essential], left = ids.filter(id => { const c = progress().checks[answerKey(id)] || {}; return !c.a && !c.open; });
+    const ids = [...essential], left = ids.filter(id => savedFor(id, chapter.items[id]).ok === undefined);
     if (left.length === ids.length) return `Start with ${passLink(left[0])}.`;
     const missed = ids.filter(id => savedFor(id, chapter.items[id]).ok === false);
     return `You have tried ${ids.length - left.length} of ${ids.length} first pass problems. ${left.length ? `Next: ${passLink(left[0])}.`
       : missed.length ? `${missed.length} ${missed.length === 1 ? "is" : "are"} not correct yet. Start by reviewing ${passLink(missed[0])}.` : ""}`;
+  }
+  // Keeps the note in step with every answer checked or cleared. Where the browser doesn't hold the page
+  // still when something above the reader appears or goes (Safari), the page is scrolled by the difference.
+  function updatePass(id, art) {
+    const note = art.querySelector(".cp-marks-note"); if (!note) return;
+    const at = art.querySelector(`#cp-${CSS.escape(id)}`), top = at && at.getBoundingClientRect().top;
+    note.querySelector(".cp-pass").innerHTML = passHtml();
+    note.hidden = firstPassDone();
+    if (at && !CSS.supports("overflow-anchor", "auto")) root.scrollBy({ top: at.getBoundingClientRect().top - top, behavior: "instant" });
   }
   const passLink = id => `<a class="cp-ref" href="${hashFor(book, chap, curPage)}" data-cp-anchor="cp-${id}">${esc(labels[id])}</a>`;
   function itemHtml(id) {
@@ -1204,7 +1215,7 @@
     if (it.slug) progress().problems[it.slug] ||= Date.now();
     kit.answered(key, ok);
     noteVisit();
-    const pass = art.querySelector(".cp-pass"); if (pass) pass.innerHTML = passHtml();
+    updatePass(id, art);
     const res = art.querySelector(`[data-cp-result="${id}"]`);
     res.hidden = false;
     res.className = "lc-result lc-" + (ok ? "right" : "wrong");
@@ -1217,9 +1228,10 @@
     });
     if (ok) setOpen(id, art, true); else save();
   }
-  // Double-clicking the chosen answer (or Delete or Backspace on it) takes the choice back: the
-  // checkpoint returns to unanswered, with no feedback and the solution closed (owner, 2026-11-29).
-  function unpick(id, art) {
+  // Double-clicking the chosen answer (or Delete or Backspace on it) takes the choice back, and emptying a
+  // box takes a typed answer back: the problem returns to unanswered, with no feedback and the solution
+  // closed (owner, 2026-11-29; typed answers 2026-12-26).
+  function clearAnswer(id, art) {
     const key = answerKey(id);
     progress().checks[key] = Object.assign({}, progress().checks[key], { open: false });
     delete progress().checks[key].a; delete progress().checks[key].ok;
@@ -1230,6 +1242,7 @@
     });
     setOpen(id, art, false);
     const show = art.querySelector(`[data-cp-show="${id}"]`); if (show) show.disabled = true;
+    updatePass(id, art);
   }
   function check(id, art) {
     const input = art.querySelector(`[data-cp-input="${id}"]`);
@@ -1688,7 +1701,7 @@
       else if (p) {
         // The first click of a double-click remembers whether the choice was already chosen; the
         // second click takes it back only then, so double-clicking a new choice still chooses it.
-        if (e.detail === 2 && p === pickedBefore.btn && pickedBefore.was) unpick(p.dataset.cpPick, art);
+        if (e.detail === 2 && p === pickedBefore.btn && pickedBefore.was) clearAnswer(p.dataset.cpPick, art);
         else if (e.detail < 2) { pickedBefore = { btn: p, was: p.getAttribute("aria-pressed") === "true" }; record(p.dataset.cpPick, p.dataset.choice, art); }
       }
       else if (s && !s.disabled) setOpen(s.dataset.cpShow, art, !s.classList.contains("is-open"));
@@ -1715,7 +1728,7 @@
       }
       if (e.key === "Delete" || e.key === "Backspace") {
         const ch = e.target.closest && e.target.closest(".cp-root [data-cp-pick][aria-pressed=\"true\"]"); if (!ch) return;
-        e.preventDefault(); unpick(ch.dataset.cpPick, ch.closest(".cp-root")); return;
+        e.preventDefault(); clearAnswer(ch.dataset.cpPick, ch.closest(".cp-root")); return;
       }
       if (e.key !== "Enter") return;
       const inp = e.target.closest && e.target.closest("[data-cp-input]"); if (!inp) return;
@@ -1733,11 +1746,12 @@
       proofTimer = setTimeout(flushProofs, 300);
     });
     // A verdict belongs to the answer that was checked: editing the box puts it away, and typing the
-    // checked answer again brings it back.
+    // checked answer again brings it back. Emptying the box deletes the answer.
     document.addEventListener("input", e => {
       const box = e.target.closest && e.target.closest(".cp-root [data-cp-input]"); if (!box) return;
       const id = box.dataset.cpInput, it = chapter && chapter.items[id]; if (!it) return;
       const saved = savedFor(id, it), a = box.value.trim();
+      if (!a && saved.a) { clearAnswer(id, box.closest(".cp-root")); return; }
       const res = box.closest(".cp-root").querySelector(`[data-cp-result="${id}"]`); if (!res) return;
       const back = !!a && a === saved.a && saved.ok !== undefined;
       res.hidden = !back;

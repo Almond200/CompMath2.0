@@ -239,6 +239,26 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (c.wrong.join() !== "A") fail("double-clicking a new choice did not choose it: " + JSON.stringify(c));
   await pg.focus('[data-cp-pick="ch-rotate"][data-choice="A"]'); await pg.keyboard.press("Delete"); await pg.waitForTimeout(200); c = await cstate("ch-rotate");
   if (c.wrong.length) fail("Delete on the chosen answer did not clear it");
+  // Emptying a box deletes a typed answer, also after a reload, and the first pass note follows every
+  // change: it counts the answers, and goes away while every essential problem is correct.
+  await go("#/learn/algebra-1/a1.3/3");
+  const essentials = await pg.evaluate(() => { const ch = MATH_CURRICULUM["algebra-1/A1.3"]; return Object.values(ch.sections)[2].essential.map(id => [id, ch.items[id].answer]); });
+  const typeIn = async (id, a) => { await pg.fill(`[data-cp-input="${id}"]`, a); if (a) await pg.click(`[data-cp-check="${id}"]`); };
+  const passState = id => pg.evaluate(id => ({ box: document.querySelector(`[data-cp-input="${id}"]`).value, res: document.querySelector(`[data-cp-result="${id}"]`).hidden,
+    sol: document.querySelector(`[data-cp-sol="${id}"]`).hidden, show: document.querySelector(`[data-cp-show="${id}"]`).disabled,
+    note: document.querySelector(".cp-marks-note").hidden, line: document.querySelector(".cp-pass").textContent }), id);
+  for (const [id, a] of essentials) await typeIn(id, a);
+  const [firstId, firstKey] = essentials[0], n = essentials.length;
+  let ps = await passState(firstId);
+  if (ps.res || ps.sol || !ps.note) fail("the first pass note stays when every essential problem is correct: " + JSON.stringify(ps));
+  await typeIn(firstId, "");
+  for (const when of ["at once", "after a reload"]) {
+    ps = await passState(firstId);
+    if (ps.box || !ps.res || !ps.sol || !ps.show || ps.note || !ps.line.startsWith(`You have tried ${n - 1} of ${n} `)) fail(`emptying a box did not delete its answer ${when}: ` + JSON.stringify(ps));
+    if (when === "at once") { await pg.reload(); await pg.waitForSelector(".cp-pass", { state: "attached" }); }
+  }
+  await typeIn(firstId, firstKey);
+  if (!(await passState(firstId)).note) fail("the first pass note stays after the deleted answer is given again");
   // Hints (AUTHORING-STANDARD §14): one "Hint" line per hint, between the statement and the answer box. Clicking a
   // line shows its hint with "Hint" in italics; clicking again hides it and restores the plain word. Each line is
   // independent, the open state survives a reload, and another problem's hints stay closed.

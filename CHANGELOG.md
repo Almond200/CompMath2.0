@@ -2,6 +2,11 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Deleting an answer in the textbooks works (Claude, 2026-12-26; asked for by the owner).**
+- *Typed answers:* emptying an answer box now deletes the saved answer, its feedback and its open solution. Before, only the feedback was hidden, and the old answer came back after a reload. An answer that is changed but not checked is still not saved, so a reload brings back the last checked one.
+- *The first pass line* changes as soon as an answer is deleted, for example from 6 of 6 to 5 of 6. It counts only answers that were marked right or wrong.
+- *The note about a long set* goes away once every first pass problem is correct, and returns if one of those answers is deleted.
+
 **Clearer words for the first pass through a long textbook set (Claude, 2026-12-26; asked for by the owner).** The line under Practice now reads "You have tried 6 of 6 first pass problems. 2 are not correct yet. Start by reviewing Practice Problem 2.101."
 
 **The final audits from the owner's friend, checked and worked through (Claude, 2026-12-26; asked for by the owner).** Every reported fault was real and was reproduced first. What was left out, and why, is in [the audit record](docs/history/audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26).
