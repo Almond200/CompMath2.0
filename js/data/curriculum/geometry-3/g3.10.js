@@ -209,7 +209,9 @@ If two smallest disks had different centers, the midpoint construction would giv
 
 {{item:p-cell}}
 
-{{item:p-mid}}`
+{{item:p-mid}}
+
+{{item:p-turned}}`
     },
     "G3.10.4": {
       body: String.raw`Section 3 proves that the smallest enclosing disk exists, but running through every cell is slow. In practice we guess the disk and then prove the guess. This section says what makes a guess right: which points of the set the circle touches, and where the center sits among them.
@@ -464,7 +466,9 @@ If the problem excludes the shape that attains the bound, such as three differen
 
 {{item:p-box}}
 
-{{item:p-bmt18}}`
+{{item:p-bmt18}}
+
+{{item:p-boxvol}}`
     },
     "G3.10.9": {
       body: String.raw`The problems of this section do not announce their method. Each one has a parameter, and the extreme value can come from different regimes on different intervals of the parameter. The work is the same in every case:
@@ -739,6 +743,18 @@ $PA^2-PB^2=-8x+4y+12$, so the cell of $A$ is $\{x\le2,\ 2x-y\le3\}$. The foot of
 The radius is $\boxed{\sqrt5}$, with center $(2,1)$, the midpoint of the hypotenuse $AB$.
 
 {{fig:pcell}}`
+    },
+    "p-turned": {
+      kind: "practice",
+      proof: true,
+      problem: String.raw`A finite set $S$ of at least two points is carried to itself by a turn of $72^\circ$ about a point $O$. Prove that $O$ is the center of the smallest disk containing $S$.`,
+      solution: String.raw`By {{ref:exist}} there is a smallest disk $D$ that contains $S$. Let $Q$ be its center and $r$ its radius.
+
+Turn the disk by $72^\circ$ about $O$. The image $D'$ is a disk of the same radius $r$. It contains the image of $S$, and that is $S$ itself. So $D'$ is also a smallest disk containing $S$. By {{ref:unique}} there is only one, so $D'=D$, and the two disks have the same center.
+
+The center of $D'$ is the image of $Q$. So the turn leaves $Q$ in place. A turn by $72^\circ$ moves every point except its center $O$, and therefore $Q=O$. $\square$
+
+The proof used only that the motion keeps $S$, keeps radii, and fixes a single point. A reflection that keeps $S$ fixes a whole line, and the same argument shows only that the center is on that line.`
     },
     "p-mid": {
       kind: "practice",
@@ -1131,6 +1147,21 @@ Solving the vertex formula without checking its interval gives a second, false a
       solution: String.raw`With $x=y$: $x^2+2xz=11$ and $x^2z=5$ give $x^3-11x+10=0$, that is $(x-1)(x^2+x-10)=0$. The root $x=1$ gives $1,1,5$ with sum $7$; the root $x=\tfrac{\sqrt{41}-1}2\approx2.70$ gives a sum of about $6.09$. For the proof,
 $$t^3-st^2+11t-5=(t-1)^2(t-5)-(s-7)t^2.$$
 If $s>7$, the right side is negative for $0<t\le5$, so all three roots exceed $5$ and their product exceeds $125>5$. So the largest sum is $\boxed7$, at $1,1,5$.`
+    },
+    "p-boxvol": {
+      kind: "practice",
+      answer: "16, 20", prompt: "Enter both values, separated by a comma.",
+      problem: String.raw`The twelve edges of a rectangular box have total length $36$, and its surface area is $48$. Find the smallest and the largest possible volume of the box.`,
+      solution: String.raw`Let the edges be $x$, $y$, $z$. Then $x+y+z=9$ and $xy+yz+zx=24$ are fixed, and the volume $V=xyz$ varies. The edges are the roots of
+$$t^3-9t^2+24t-V=0.$$
+
+__The candidates.__ This time a change of $V$ moves the cubic by a constant, and three distinct roots survive a small change just as in {{ref:split}}. So look for two equal edges. With $x=y$, $z=9-2x$ and $x^2+2x(9-2x)=24$, which is $x^2-6x+8=0$. So $x=2$, with the box $2,2,5$ and $V=20$, or $x=4$, with the box $4,4,1$ and $V=16$.
+
+__Proof of the bounds.__ Write the cubic at each candidate. Every edge $t$ of a box with volume $V$ satisfies
+$$\begin{aligned}(t-2)^2(t-5)&=t^3-9t^2+24t-20=V-20,\\(t-4)^2(t-1)&=t^3-9t^2+24t-16=V-16.\end{aligned}$$
+If $V>20$, the first line makes $t>5$ for all three edges, and their sum would be more than $15$. If $V<16$, the second line makes $t<1$ for all three, and their sum would be less than $3$. Both contradict the sum $9$.
+
+So $16\le V\le20$, and both ends occur.`
     },
     "p-bmt18": {
       kind: "practice",

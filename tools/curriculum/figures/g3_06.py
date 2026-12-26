@@ -728,4 +728,26 @@ for i, a in enumerate((-1 + r2 / 2, -1 - r2 / 2)):
     Z["P"] = (-1.0, .5); assert near(2 * a * -1 - a * a, .5); q = (a, a * a); w_ = sorted([lerp(q, Z["P"], -.5 if i else -.8), lerp(q, Z["P"], 1.9 if i else 2.6)]); Z["c%d" % i], Z["d%d" % i] = w_
 keep(draw("c-family2", "The parabola Y = X squared, lines of the family for a from 0 to 1, and the two tangents through the point (-1, 1/2)", "The blue lines belong to the family. The two dashed tangents through $P=(-1,\\frac12)$ have negative $a$.", Z, key=" ".join(ks), aux="c0-d0 c1-d1", curves=[(graph(lambda x: x * x, -1.9, 1.5), "given")], hide=" ".join(k for k in Z if k != "P"), at={"P": 0}))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+def el(a, b): return param(lambda t: (a * math.cos(t), b * math.sin(t)), 0, 2 * math.pi)
+def cc3(t):
+    u, v = 6 * math.cos(t), 6 * math.sin(t); A, B = u / 3, v / 2; n = math.hypot(A, B); k = math.sqrt(n * n - 1)   # on the circle X = x/3, Y = y/2
+    return [(3 * (A - s * k * B) / n ** 2, 2 * (B + s * k * A) / n ** 2) for s in (1, -1)]
+E3 = {"P": mul(deg(40), 6.0)}; E3["S"], E3["T"] = cc3(math.radians(40)); assert near((E3["S"][0] / 3) ** 2 + (E3["S"][1] / 2) ** 2, 1)
+cv = [(el(3, 2), "given"), (el(1.5, 2 / 3), "key")]
+for k in range(1, 12): cv.append((cc3(math.radians(40 + 30 * k)), "aux"))
+keep(draw("p-envelope", "The circle of radius 6, the ellipse with semi-axes 3 and 2, twelve chords of contact and the inner ellipse that they all touch", "Twelve chords of contact; $ST$ belongs to $P$.", E3, given="PS PT", key2="ST", circ=(((0.0, 0.0), 6.0, "aux"),), curves=tuple(cv), at={"S": 100, "T": -40}))
+g4 = lambda x: (x * x - 5) ** 2 - 4 * (x * x - 5) - 1 - x; r4 = [bisect(g4, a, b) for a, b in ((-3.2, -2.6), (-2.6, -2), (2, 2.5), (2.5, 3.5))]
+assert all(near(dist((t, t * t - 5), (.5, 2.5)), math.sqrt(12.5)) for t in r4)
+keep(plot("p-fourcircle", "Two parabolas, one opening up and one opening right, meeting in four points on a circle", "The four common points and their circle.", (-5.5, 6.5, -5.5, 7.5), (lambda x: x * x - 5, "given"), ([(y * y - 4 * y - 1, y) for y in [-1.4 + 6.8 * i / 200 for i in range(201)]], "given"), (param(lambda t: (.5 + math.sqrt(12.5) * math.cos(t), 2.5 + math.sqrt(12.5) * math.sin(t)), 0, 2 * math.pi), "key"), pts={(t, t * t - 5): None for t in r4}, sy=1))
+I7 = {"O": (0.0, 0.0), "S": (2.0, 0.0), "T": (2.0, 2 * math.sqrt(3)), "P": (2.0, 2 * math.tan(math.radians(35))), "N": (3.0, 0.0), "R": (6.0, 0.0), "U": mul(deg(60), 3.0)}; I7["Q"] = mul(deg(35), 6 * math.cos(math.radians(35)))
+assert near(dist(I7["O"], I7["P"]) * dist(I7["O"], I7["Q"]), 12) and near(dist(I7["Q"], I7["N"]), 3)
+keep(draw("p-inverse", "The segment on the line x = 2 and the arc traced by Q on the circle with center (3, 0) and radius 3", "$P$ runs over the segment and $Q$ over the colored arc.", I7, given="ST", aux="OR OQ OT", circ=(("N", 3.0, "aux"),), curves=((param(lambda t: add((3.0, 0.0), mul(deg(t), 3)), 0, 120), "key"),), names={"S": "", "T": "", "R": "", "U": ""}, at={"O": 200, "P": -20, "Q": 45, "N": -90}, ang="O:RQ=θ"))
+k8 = 1.2; q8 = (3 - k8, 8 * k8, 3 * k8 * k8 - 25 * k8); d8 = math.sqrt(q8[1] ** 2 - 4 * q8[0] * q8[2]); hs = [(-q8[1] + s * d8) / (2 * q8[0]) for s in (1, -1)]; rs = [((h - 4) ** 2 + 9) / 6 for h in hs]
+assert all(near(dist((h, r), (0, k8)), r) and near(dist((h, r), (4, 3)), r) for h, r in zip(hs, rs)); tx = -k8 * 4 / (3 - k8)
+assert near((hs[0] + hs[1]) / 2, tx)
+O8 = {"A": (0.0, k8), "B": (4.0, 3.0), "T": (tx, 0.0), "U": (hs[0], 0.0), "V": (hs[1], 0.0), "L": (-14.0, 0.0), "R": (6.0, 0.0)}
+big = param(lambda t: add((hs[1], rs[1]), mul(deg(t), rs[1])), -100, -55)
+keep(draw("p-onecircle", "Two circles through the same two points that touch the x-axis at equal distances on either side of T", "For $k=\\frac65$ the tangent points $U$ and $V$ are at equal distances from $T$.", O8, given="LR", aux="TB", curves=((param(lambda t: add((hs[0], rs[0]), mul(deg(t), rs[0])), 0, 360), "key"), (big, "key2")), hide="LR", at={"T": -90, "U": -90, "V": -90, "A": 130, "B": 40}, width=460))
+# ---- end of the added practice ----
 gallery.write()

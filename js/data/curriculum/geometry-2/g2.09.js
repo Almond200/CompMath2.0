@@ -170,7 +170,9 @@ Some equations of higher degree split into conics. If an expression factors, or 
 
 {{item:p-utah09}}
 
-{{item:p-utah11}}`
+{{item:p-utah11}}
+
+{{item:p-kinds}}`
     },
     "G2.9.5": {
       body: String.raw`How many times does a line meet a conic? Take the ellipse $\frac{x^2}9+\frac{y^2}4=1$ and the lines through $A=(0,3.4)$ above it ({{ref:fig:tangency}}). A steep line through $A$ cuts the ellipse twice, a nearly horizontal one misses it, and between them one line just touches it. Algebra sees the same thing: substituting $y=mx+3.4$ into the ellipse's equation gives a quadratic in $x$, and its discriminant is positive, zero or negative.
@@ -533,6 +535,21 @@ The rearrangement was chosen to make perfect squares appear: the terms $y^4$ and
       kind: "practice", slug: "2009-utah-state-math-contest-senior-38",
       answer: "C", prompt: "Enter the letter of your choice.",
       solution: String.raw`$2\left(x-\frac92\right)^2+3(y-3)^2=\frac{81}2+27-B=\frac{135}2-B$. The left side is at least $0$, so there is a real solution exactly when $B\le\frac{135}2$, choice (c). At $B=\frac{135}2$ the graph is a single point.`
+    },
+    "p-kinds": {
+      kind: "practice",
+      answer: "13",
+      problem: String.raw`For how many integers $k$ from $-10$ to $10$ is the graph of
+$$kx^2+(6-k)y^2-2kx=4$$
+a hyperbola?`,
+      solution: String.raw`For $k\ne0$, completing the square in $x$ gives
+$$k(x-1)^2+(6-k)y^2=k+4.$$
+The graph is a hyperbola when the two coefficients have opposite signs and the right side is not $0$.
+- For $0<k<6$ both coefficients are positive, so the graph is an ellipse (a circle at $k=3$).
+- For $k=0$ the equation is $6y^2=4$, two parallel lines, and for $k=6$ it is $6(x-1)^2=10$, again two parallel lines.
+- For $k<0$ and for $k>6$ the signs are opposite. The right side is $0$ only at $k=-4$, where $-4(x-1)^2+10y^2=0$ is a pair of crossing lines.
+
+That leaves $k=-10,\ldots,-1$ without $-4$, which is $9$ values, and $k=7,8,9,10$. The total is $13$.`
     },
     "p-utah11": {
       kind: "practice", slug: "2011-utah-state-math-contest-senior-31",

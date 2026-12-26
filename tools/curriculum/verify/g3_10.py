@@ -526,4 +526,14 @@ for slug, ks, v in pairs:
     ok = any(res[i:i + len(ks)]); i += len(ks)
     assert ok, f"example {slug}: live key {ks} != verified {v}"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _far72(S, q): return max(math.dist(p, q) for p in S)
+_S = [(r * math.cos(math.radians(a + 72 * k)), r * math.sin(math.radians(a + 72 * k))) for r, a in ((1, 0), (2, 20), (1.7, 50)) for k in range(5)]
+assert all(_far72(_S, (0, 0)) <= _far72(_S, (i / 20, j / 20)) + 1e-12 for i in range(-20, 21) for j in range(-20, 21))
+_vals = []
+for i in range(1, 9000):
+    x = i / 1000; s, q = 9 - x, 24 - x * (9 - x); d = s * s - 4 * q
+    if d >= -1e-12 and q > 0: _vals.append(x * q)
+assert abs(min(_vals) - 16) < 1e-9 and abs(max(_vals) - 20) < 1e-9; V["p-boxvol"] = "16, 20"
+
 finish("geometry-3/G3.10", V, L)

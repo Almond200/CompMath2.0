@@ -329,4 +329,14 @@ C = Cc.subs(t, F(1, 2)); assert C[1] > 0
 Gg = meet(B, D, Fq, C)
 V["h-hmmt99"] = simplify(sqrt(sq(Gg - B)) / sqrt(sq(Gg - Fq))); assert V["h-hmmt99"] == F(27, 17)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_P3 = [Matrix([0, 0]), Matrix([7, 0]), Matrix([2, 5])]; _A, _B, _C = _P3; _D = _C + (_B - _C) / 3; _E = _A + (_C - _A) / 3; _F = _B + (_A - _B) / 3
+def _mt(p, q, r, s):
+    u, v, w = q - p, s - r, r - p; d = u[0] * v[1] - u[1] * v[0]; return p + u * ((w[0] * v[1] - w[1] * v[0]) / d)
+def _ar(p, q, r): return abs((q - p)[0] * (r - p)[1] - (q - p)[1] * (r - p)[0]) / 2
+# three cevians to the points one third along the sides, taken in order around the triangle
+_N = [_mt(_A, _D, _B, _E), _mt(_B, _E, _C, _F), _mt(_C, _F, _A, _D)]; assert _ar(*_N) / _ar(_A, _B, _C) == F(1, 7)
+V["p-ahsme52"] = "C"
+_s = [(b, 28 - b) for b in range(1, 28) if 21 * 7 * (21 - b) * (b - 7) == 84 ** 2]; assert _s == [(13, 15), (15, 13)]; V["p-parallel"] = 15
+
 finish("geometry-3/G3.7", V, L)

@@ -758,4 +758,9 @@ for n in "pq":
     P = mul(add(add(Z[n + "A"], mul(Z[n + "B"], 2)), mul(Z[n + "C"], 3)), 1 / 6); Z[n + "P"] = P; Z[n + "D"] = meet(Z[n + "A"], P, Z[n + "B"], Z[n + "C"]); t_ = lambda *k: polyarea([Z[n + q] for q in k]); assert near(t_("P", "C", "A"), 2 * t_("P", "B", "C")) and near(t_("P", "A", "B"), 3 * t_("P", "B", "C")) and near(dist(Z[n + "B"], Z[n + "D"]) * 2, dist(Z[n + "D"], Z[n + "C"]) * 3)
 keep(draw("c-choose", "Triangle ABC with sides 8, 7, 5 and an equilateral triangle, each with the point P with weights 1, 2, 3", "In both triangles $AP$ divides $BC$ in the ratio $3:2$.", Z, given=cl_("p", "ABCA") + " " + cl_("q", "ABCA"), key="pA-pD qA-qD", aux="pB-pP-pC qB-qP-qC", lens=ol_("p", "AB=5 BC=8 CA=7"), names={n + k: ("" if k == "D" else k) for n in "pq" for k in "ABCPD"}, at={"pP": 62, "qP": 165, "pA": 90, "qA": 90, "pB": 200, "qB": 200, "pC": -20, "qC": -20}, width=460))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+P76 = tri(14, 15, 13); P76["I"] = incen(P76["A"], P76["B"], P76["C"]); P76["G"] = mul(add(add(P76["A"], P76["B"]), P76["C"]), 1 / 3); assert near(P76["I"][1], 4) and near(P76["G"][1], 4)
+P76["U"] = lerp(P76["B"], P76["A"], 1 / 3); P76["V"] = lerp(P76["C"], P76["A"], 1 / 3)
+keep(draw("p-parallel", "The triangle with sides 13, 14 and 15; the incenter and the centroid lie on a line parallel to BC", "$I$ and $G$ are both at height $4$.", P76, given="ABCA", key="UV", circ=(("I", 4.0, "aux"),), names={"U": "", "V": ""}, at={"I": 160, "G": 60}, lens="BC=14; CA=15; AB=13"))
+# ---- end of the added practice ----
 gallery.write()

@@ -343,4 +343,11 @@ AP=simplify(t*(Dt-A).norm())
 assert AP==F(100,13)
 V["h-aime"]=100+13
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+import math
+_A, _B, _C = (0.0, 12.0), (0.0, 0.0), (16.0, 0.0)   # b = CA = 20, c = AB = 12, a = 16
+_O = (8.0, 6.0); _I = (4.0, 4.0); _s = 24; _J = tuple((-16 * _A[i] + 20 * _B[i] + 12 * _C[i]) / 16 for i in (0, 1))
+assert abs(math.dist(_O, _I) ** 2 - 20) < 1e-9 and abs(math.dist(_O, _J) ** 2 - 340) < 1e-9 and abs(math.dist(_O, _A) - 10) < 1e-12
+V["p-twocenters"] = 16
+
 finish("geometry-3/G3.2",V,L)

@@ -334,4 +334,11 @@ assert abs(c1 - c2) < 1e-6 and abs((big - small) / (big + small) - math.sin(math
 assert abs((10 + dd) * (10 - dd) / ((8 + dd) * (8 - dd)) - ((big + small) / (big - small)) ** 2) < 1e-9 and abs((100 - 52) / (64 - 52) - 4) < 1e-12
 V["h-steiner"] = 2 * sqrt(13)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+import math as _m
+for (h, k), r, ext in (((-1, 8 / 3), 5 / 3, 1), ((3, 0), 5, -1)):
+    assert abs(_m.hypot(h, k - 4) - r) < 1e-12 and abs(_m.hypot(h + 1, k) - abs(r + ext)) < 1e-12 and abs(_m.hypot(h - 4, k) - abs(r + 4 * ext)) < 1e-12
+from fractions import Fraction as _F
+V["p-tworeturns"] = _F(5, 16) / (_F(9, 256) + _F(1, 4) - _F(25, 256)); assert V["p-tworeturns"] == _F(5, 3)
+
 finish("geometry-3/G3.9", V, L)

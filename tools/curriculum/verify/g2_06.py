@@ -238,4 +238,14 @@ def _add_least():
     assert abs(m - math.sqrt(91)) < 1e-6; return sp.sqrt(91)
 V["p-own-least"] = _add_least()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _two(k):
+    r2 = 100 - k
+    if r2 <= 0: return False
+    # common points lie on 12x + 16y = 16 + k, at distance |16 + k|/20 from the origin
+    return (16 + k) ** 2 < 16 * 400
+V["p-concentric"] = sum(_two(k) for k in range(-2000, 100))
+_h = math.sqrt(36 - 6.25)   # O = (0, h) with A, B = (-+5/2, 0): the largest value of PA^2 - PB^2 on the circle
+_m = max((6 * math.cos(t) + 2.5) ** 2 - (6 * math.cos(t) - 2.5) ** 2 for t in [k * math.pi / 5000 for k in range(10000)]); assert abs(_m - 60) < 1e-9; V["p-pumac11"] = 60
+
 finish("geometry-2/G2.6", V, LETTER)

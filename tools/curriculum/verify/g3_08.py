@@ -317,4 +317,10 @@ V["h-aime12"] = sp.Integer(round(sum(abs(e_ - Cc) ** 2 for e_ in Es))); assert V
 
 for kx in [k_ for k_, v_ in V.items() if v_ is None]: del V[kx]
 for kx in [k_ for k_, v_ in L.items() if v_ is None]: del L[kx]
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+import cmath as _cmp
+_a = 0j; _b = 6 + 0j; _c = 8 * _cmp.exp(1j * math.pi / 6); _x = (_a + _b) / 2 - 1j * (_b - _a) / 2; _y = (_a + _c) / 2 + 1j * (_c - _a) / 2; _mm = (_b + _c) / 2
+_w = (_y - _mm) / (_x - _mm); assert abs(abs(_w) - 1) < 1e-12 and abs(_w.real) < 1e-12; assert abs(abs(_x - _mm) ** 2 / 2 - 18.5) < 1e-12; V["p-squares"] = F(37, 2)
+
 finish("geometry-3/G3.8", V, L)

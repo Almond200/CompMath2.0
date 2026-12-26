@@ -307,4 +307,7 @@ assert close(dist(Bv, Pp_), math.sqrt(6) - 1) and close(dist(Bv, Qq_), math.sqrt
 for a_, b_ in ((Cv, Dv), (Dv, Ev)):   # lines CD and DE are 2 sqrt3 from A
     assert close(abs((b_[0] - a_[0]) * (Av[1] - a_[1]) - (b_[1] - a_[1]) * (Av[0] - a_[0])) / dist(a_, b_), 2 * math.sqrt(3))
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_p = (6 * math.cos(math.pi / 12), 6 * math.sin(math.pi / 12)); _q = (-4 * math.cos(-math.pi / 4), -4 * math.sin(-math.pi / 4)); V["p-names"] = 2 * sp.sqrt(19); assert abs(math.dist(_p, _q) - float(V["p-names"])) < 1e-12
+
 finish("geometry-2/G2.11", V, LETTER)

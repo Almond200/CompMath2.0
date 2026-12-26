@@ -48,6 +48,8 @@ So every regular polygon is inscribed in a circle of radius $R$ and circumscribe
 
 {{item:p-utah11}}
 
+{{item:p-umd02}}
+
 {{item:p-amc09}}`
     },
     "G2.1.2": {
@@ -337,6 +339,17 @@ __The area, two ways.__ By $\frac12Pa$: $\frac12\cdot24\cdot2\sqrt3=24\sqrt3$. B
       solution: String.raw`The inscribed circle has radius equal to the apothem, $\frac{\sqrt3}2s$, and the circumscribed circle radius $s$ ({{ref:thm-hex}}) ({{ref:fig:p-utah11}}). The ratio of areas is the square of the ratio of radii: $\frac34$, choice (e).
 
 {{fig:p-utah11}}`
+    },
+    "p-umd02": {
+      kind: "practice", slug: "2002-umd-hsmc-part-i-13",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`By {{ref:thm-center}}, the area is $\frac12Pa=\frac a2$, because the perimeter is $1$. So the question is the size of the apothem $a$.
+
+The polygon lies between its two circles. The circumference $2\pi a$ of the inner circle is less than the perimeter and the circumference $2\pi R$ of the outer circle is more, so
+$$a<\frac1{2\pi}<R.$$
+The two radii are almost equal: $R^2-a^2=\left(\frac s2\right)^2$ with $s=\frac1{2002}$. So $a\approx\frac1{2\pi}$, and
+$$\text{Area}\approx\frac1{4\pi}\approx\frac1{12.6}.$$
+The closest choice is $\frac1{12}$: choice (D).`
     },
     "p-amc09": {
       kind: "practice", slug: "2009-amc-12a-19",

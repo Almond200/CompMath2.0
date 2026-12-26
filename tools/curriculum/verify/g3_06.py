@@ -488,4 +488,19 @@ def _add():   # sides 8, 10 and BC chosen so that MN touches the incircle where 
     x = 1 / ((F(1, 4) + F(1, 10)) / 2); m = 1 / (2 / x - F(1, 8)); assert x == 9 - F(46, 14); return m.p + m.q
 V["p-pumac15"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _tan(t):   # the discriminant of the chord of contact with x^2/(9/4) + y^2/(4/9) = 1
+    A, B = 6 * math.cos(t) / 9, 6 * math.sin(t) / 4; return abs(A * A * 9 / 4 + B * B * 4 / 9 - 1)
+assert max(_tan(k / 50) for k in range(315)) < 1e-12; V["p-envelope"] = sympy.pi * F(3, 2) * F(2, 3)
+import numpy as _np
+_r = [z.real for z in _np.roots([1, 0, -14, -1, 44]) if abs(z.imag) < 1e-9]   # (x^2-5)^2 - 4(x^2-5) - 1 - x = x^4 - 14x^2 - x + 44
+assert len(_r) == 4 and all(abs((t - .5) ** 2 + (t * t - 5 - 2.5) ** 2 - 12.5) < 1e-9 for t in _r); V["p-fourcircle"] = F(25, 2) * sympy.pi
+_n = 20000; _q = []
+for i in range(_n + 1):
+    p = (2.0, 2 * math.sqrt(3) * i / _n); k = 12 / (p[0] ** 2 + p[1] ** 2); _q.append((k * p[0], k * p[1]))
+assert abs(sum(math.dist(_q[i], _q[i + 1]) for i in range(_n)) - 2 * math.pi) < 1e-6; V["p-inverse"] = 2 * sympy.pi
+_k = sympy.symbols("k", positive=True); _h = sympy.symbols("h", real=True)
+assert sympy.expand(sympy.discriminant((3 - _k) * _h ** 2 + 8 * _k * _h + 3 * _k ** 2 - 25 * _k, _h) - 12 * _k * ((_k - 3) ** 2 + 16)) == 0
+_hh = 2; V["p-onecircle"] = F((_hh - 4) ** 2 + 9, 6); assert _hh ** 2 + (3 - V["p-onecircle"]) ** 2 == V["p-onecircle"] ** 2
+
 finish("geometry-3/G3.6",V,L)

@@ -46,7 +46,9 @@ Two points given in polar form, together with the pole, form a triangle $OPQ$ wh
 
 {{item:p-conv1}}
 
-{{item:p-ferris}}`
+{{item:p-ferris}}
+
+{{item:p-names}}`
     },
     "G2.11.2": {
       body: String.raw`Which equations in $r$ and $\theta$ describe the simplest figures? Fixing one coordinate gives the first answers. The equation $r=2$ says "distance $2$, any direction": the circle of radius $2$ about the pole. The equation $\theta=\frac\pi4$ says "direction $\frac\pi4$, any distance", and since $r$ may be negative it is the whole line through the pole at $45^\circ$, not just a ray.
@@ -374,6 +376,20 @@ The Cartesian route works too ($P$ and $Q$ involve $\cos\frac{5\pi}{12}=\frac{\s
       solution: String.raw`$x=r\cos\theta=-4\cos\frac{5\pi}6=-4\cdot\left(-\frac{\sqrt3}2\right)=2\sqrt3$ ({{ref:fig:p-conv1}}). The negative radius sends the point in the direction $\frac{5\pi}6+\pi=\frac{11\pi}6$, into the fourth quadrant.
 
 {{fig:p-conv1}}`
+    },
+    "p-names": {
+      kind: "practice",
+      answer: "2sqrt(19)",
+      problem: String.raw`The points $P$ and $Q$ have polar coordinates $\left(6,\frac\pi{12}\right)$ and $\left(-4,-\frac\pi4\right)$. Find $PQ$.`,
+      solution: String.raw`Give $Q$ a name with a positive radius: turning by $\pi$ and changing the sign of $r$, $\left(-4,-\frac\pi4\right)$ is the same point as $\left(4,\frac{3\pi}4\right)$ ({{ref:fig:p-names}}).
+
+{{fig:p-names}}
+
+Now the angle at the pole is $\frac{3\pi}4-\frac\pi{12}=\frac{2\pi}3$, between sides $OP=6$ and $OQ=4$. The law of cosines gives
+$$PQ^2=36+16-2\cdot6\cdot4\cos\tfrac{2\pi}3=52+24=76,$$
+so $PQ=2\sqrt{19}$.
+
+The angle must be measured between the rays that contain the points. The difference of the given angles, $\frac\pi3$, is the angle between $OP$ and the ray opposite $OQ$.`
     },
     "p-ferris": {
       kind: "practice", slug: "2002-amc-10b-24",

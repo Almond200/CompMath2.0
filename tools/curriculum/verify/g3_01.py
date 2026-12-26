@@ -256,4 +256,19 @@ A,P=meet_angles(50,50),meet_angles(10,30)
 import math
 f=lambda z:[float(c) for c in z.evalf(30)]
 (ax,ay),(px,py)=f(A),f(P); ang=math.degrees(math.atan2(-ay,-ax)-math.atan2(py-ay,px-ax)); V["p-ten"]=round(abs(ang)); assert abs(abs(ang)-round(abs(ang)))<1e-9
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+import cmath as _cm, math as _m
+def _dir(p, q): return _m.degrees(_cm.phase(q - p)) % 180
+def _far(p, d):   # the second point of the unit circle on the line through p in direction d
+    u = _cm.exp(1j * _m.radians(d)); return p - 2 * (p * u.conjugate()).real * u
+_XX = _cm.exp(1j * _m.radians(200)); _AA = _far(_XX, 25); _BB = _far(_XX, 140)
+_XX, _AA, _BB = [z * _cm.exp(1j * _m.radians(0)) for z in (_XX, _AA, _BB)]
+# the shape is fixed by the directions of XA and XB; choose X so that AB has the direction 100
+_lo = min(range(0, 3600), key=lambda t: (lambda X: abs(((_dir(_far(X, 25), _far(X, 140)) - 100 + 90) % 180) - 90))(_cm.exp(1j * _m.radians(t / 10))))
+_XX = _cm.exp(1j * _m.radians(_lo / 10)); _AA = _far(_XX, 25); _BB = _far(_XX, 140); _YY = _far(_AA, 70)
+assert abs(_dir(_AA, _BB) - 100) < 1e-9 and abs(_dir(_XX, _YY) - 110) < 1e-9; V["p-direction"] = 110
+_pb = math.sqrt(48); _A = 8 + 0j; _w = complex(-.5, math.sqrt(3) / 2); _B = _pb * _w; _C = 6 * _w * _w
+_z = (_A - _B) / (_C - _B); assert abs(abs(math.degrees(math.atan2(_z.imag, _z.real))) - 60) < 1e-9; V["p-columbus14"] = "D"; assert abs(_pb - 4 * math.sqrt(3)) < 1e-12
+
 finish("geometry-3/G3.1",V,L)

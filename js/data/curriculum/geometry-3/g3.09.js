@@ -368,7 +368,9 @@ Sometimes no return calculation is needed at all. In {{ref:e-lehigh19}} the inve
 
 {{item:p-ret1}}
 
-{{item:p-ret2}}`
+{{item:p-ret2}}
+
+{{item:p-tworeturns}}`
     }
   },
   close: {
@@ -845,6 +847,24 @@ $$r=\frac{4R\rho(R-\rho)}{(R+\rho)^2}.$$
 
 {{fig:ret1}}`,
       solution: String.raw`With pole at the contact point of {{ref:fig:ret1}} and radius $1$, the image strip is $\tfrac16<x<\tfrac12$, so the image circle has radius $\tfrac16$ and center $\left(\tfrac13,\tfrac16\right)$. The power of the pole is $\tfrac19$, so the radius is $\dfrac{1/6}{1/9}=\boxed{\tfrac32}$. The formula of {{ref:e-arb}} gives $\tfrac{4\cdot3\cdot1\cdot2}{16}$, the same.`
+    },
+    "p-tworeturns": {
+      kind: "practice",
+      answer: "5/3",
+      problem: String.raw`Circles of radii $1$ and $4$ touch externally at $T$, and $P$ is the point on their common tangent at $T$ with $PT=4$. Exactly two circles pass through $P$ and touch both given circles. Find the radius of the smaller one.`,
+      solution: String.raw`__The image.__ Put $T$ at the origin, the common tangent along the $y$-axis, and the centers at $(-1,0)$ and $(4,0)$. Invert about $T$ with radius $1$. The circles become the lines $x=-\frac12$ and $x=\frac18$, and $P=(0,4)$ becomes $P'=\left(0,\frac14\right)$.
+
+A circle that touches both given circles and does not pass through $T$ becomes a circle that touches both lines. It has radius $\rho=\frac5{16}$ and center $\left(-\frac3{16},c\right)$. It passes through $P'$ when
+$$\tfrac9{256}+\left(\tfrac14-c\right)^2=\tfrac{25}{256},$$
+so $c=0$ or $c=\frac12$. (A circle through $T$ that touches both would touch the common tangent at $T$, and could not pass through $P$.)
+
+__The return.__ A circle of radius $\rho$ whose center is at distance $d$ from the pole comes from one of radius $\frac\rho{|d^2-\rho^2|}$.
+- $c=0$: $d^2-\rho^2=\frac{9-25}{256}=-\frac1{16}$. The pole is inside the image circle, so the inside and the outside change places. The original has radius $\frac5{16}\cdot16=5$, and both given circles are inside it.
+- $c=\frac12$: $d^2-\rho^2=\frac{9+64-25}{256}=\frac3{16}$. The pole is outside, and the original has radius $\frac5{16}\cdot\frac{16}3=\frac53$. It touches both given circles from outside.
+
+{{fig:p-tworeturns}}
+
+The smaller radius is $\frac53$ ({{ref:fig:p-tworeturns}}). As a check, the center $\left(-1,\frac83\right)$ is at distance $\frac83=1+\frac53$ from $(-1,0)$ and at distance $\frac{17}3=4+\frac53$ from $(4,0)$.`
     },
     "p-ret2": {
       kind: "practice",

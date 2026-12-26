@@ -288,4 +288,8 @@ V["ch-pumac21"] = pr.numerator + pr.denominator
 V = {kk: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else sp.Integer(v))) for kk, v in V.items()}
 LETTER = {kk: (l, sp.nsimplify(v)) for kk, (l, v) in LETTER.items()}
 import math as _m; assert abs(1 / _m.tan(_m.pi / 8) * 2 - (2 + 2 * _m.sqrt(2))) < 1e-9; V["c-width"] = 2 + 2*sp.sqrt(2)
+
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_a = 1 / (4 * 2002 * math.tan(math.pi / 2002)); assert min((abs(_a - 1 / d), l) for l, d in zip("ABCDE", (2, 3, 6, 12, 24)))[1] == "D"; V["p-umd02"] = "D"; LETTER["2002-umd-hsmc-part-i-13"] = ("D", Fr(1, 12))
+
 finish("geometry-2/G2.1", V, LETTER)
