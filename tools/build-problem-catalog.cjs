@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const { createHash } = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 const sources = require('../js/contest-sources.js');
 
 const root = path.resolve(__dirname, '..');
@@ -34,6 +35,35 @@ const prose = new Map();
 // page can show it without loading the answer keys.
 const keyFiles = [window.MATH_ANSWER_KEYS, window.MATH_EXTRA_KEYS, window.MATH_SHORT_ANSWER_KEYS];
 const gradingNote = slug => keyFiles.map(k => k.voided?.[slug]).find(Boolean) || keyFiles.map(k => k.notes?.[slug]).find(Boolean) || '';
+// Where the textbooks solve a problem: the page's number and the problem's name on it, "A1.4.1#ex-09".
+// A volume's own review set has no number, so the book stands there, "algebra-1#r-19q".
+// Papers that share a problem share its place. A section comes before a problem set, an Example first.
+const places = new Map();
+{
+  const load = file => vm.runInThisContext(fs.readFileSync(path.join(root, 'js/data/curriculum', file), 'utf8'));
+  const place = (items, id, page, rank) => {
+    const item = items[id], problem = item?.slug && (aliases[item.slug] || item.slug);
+    if (!problem || !item.solution) return;
+    if (item.kind === 'example') rank -= 1;
+    if (!places.has(problem) || places.get(problem).rank > rank) places.set(problem, { rank, at: `${page}#${id}` });
+  };
+  for (const book of window.MATH_CURRICULUM_SHELF.books) {
+    load(`${book.id}/review.js`);
+    const { items } = window.MATH_CURRICULUM_REVIEW[book.id];
+    for (const id of Object.keys(items)) place(items, id, book.id, 6);
+    for (const chapter of book.chapters) {
+      const [prefix, number] = chapter.id.split('.');
+      load(`${book.id}/${prefix.toLowerCase()}.${number.padStart(2, '0')}.js`);
+      const data = window.MATH_CURRICULUM[`${book.id}/${chapter.id}`];
+      for (const [page, { body }] of Object.entries(data.sections)) {
+        for (const [, id] of body.matchAll(/\{\{item:([\w-]+)\}\}/g)) place(data.items, id, page, 2);
+      }
+      ['review', 'challenge'].forEach((set, i) => {
+        for (const id of data[set].items) place(data.items, id, `${chapter.id}.${chapter.sections.length + 2 + i}`, 4);
+      });
+    }
+  }
+}
 const tagSet = ids => intern(tags, tagIds, ids || []);
 const append = (index, key, row) => {
   if (!index.has(key)) index.set(key, []);
@@ -71,11 +101,11 @@ const rows = db.map((entry, i) => {
   }
   for (const id of topics) append(byTopic, id, i);
   const hints = (entry.hints || []).filter(hint => typeof hint === 'string' && hint.trim());
-  const note = gradingNote(slug);
-  if (entry.strategy || entry.alternateStrategy || hints.length || note) {
+  const note = gradingNote(slug), place = places.get(aliases[slug] || slug)?.at;
+  if (entry.strategy || entry.alternateStrategy || hints.length || note || place) {
     const group = Math.floor(year / 10) * 10;
     if (!prose.has(group)) prose.set(group, {});
-    prose.get(group)[slug] = [entry.strategy || '', entry.alternateStrategy || '', hints, ...(note ? [note] : [])];
+    prose.get(group)[slug] = [entry.strategy || '', entry.alternateStrategy || '', hints, ...(note || place ? [note] : []), ...(place ? [place] : [])];
   }
   const ratingSource = rating?.source ?? null;
   if (!sourcesOfRating.includes(ratingSource)) sourcesOfRating.push(ratingSource);

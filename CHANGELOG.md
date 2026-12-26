@@ -1,5 +1,7 @@
 # Changelog
 
+**Problem pages link to their textbook solution (Claude, 2026-12-26; owner's request).** A contest problem that a textbook solves step by step says so on its own page and in the practice review: "Full solution in the textbook", with a link that opens the section at that problem. It covers 9,983 contest appearances, papers that share a problem included. `tools/build-problem-catalog.cjs` finds the places, so a new chapter edit needs only the usual rebuild. An empty Pattern or Method box shows a dash instead of "Not classified yet", since most problems simply use none.
+
 **Fixes from the audit of 2026-12-26, part 4: the same things look and read the same (Claude, 2026-12-26; owner's request).**
 - *Page titles* are 26 px everywhere (they were 24, 25, 26 or 32); the four spaces, the home page and the labs keep their own size. Settings, tags, the search results and the Special pages start at the same left edge as the other pages.
 - *Practice results and review:* the unanswered share is no longer a second headline figure, the four tiles have one size, "Back to Results overview" is the only way back, and only the official solution has the solid button.
