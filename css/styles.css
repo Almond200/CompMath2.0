@@ -5025,7 +5025,7 @@ html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes th
 .qf-done > p { margin: var(--sp-2) 0 0; color: var(--text-dim); font-size: calc(var(--fs-md) * var(--tx)); }
 .qf-done ul { list-style: none; margin: var(--sp-4) 0 0; padding: 0; border-top: 1px solid var(--border); }
 .qf-done li { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: calc(var(--fs-body) * var(--tx)); }
-.qf-fact { flex: 0 1 60%; min-width: 0; text-align: right; font-size: calc(var(--fs-xl) * var(--tx)); }
+.qf-fact { flex: 0 1 50%; min-width: 0; text-align: right; font-size: calc(var(--fs-xl) * var(--tx)); }
 .qf-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 @media (max-width: 1000px) {
   .qf-quizzes, .qf-packs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -5045,7 +5045,7 @@ html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes th
   .qf-list li { padding-left: 28px; }
   .qf-list p .katex { white-space: normal; }   /* a long formula breaks at its equals sign */
   .qf-row:has(> .qf-fit) { flex-direction: column; align-items: flex-start; }
-  .qf-row > strong.qf-fit { max-width: 100%; text-align: left; }
+  .qf-row > strong.qf-fit { margin-top: 4px; max-width: 100%; text-align: left; }
   .qf-steps { gap: 3px; margin: var(--sp-2) 0 10px; }
   .qf-ask { gap: var(--sp-1); padding: var(--sp-1) 0 var(--sp-2); }
   .qf-ask h2 { transform: translateY(60px); }
