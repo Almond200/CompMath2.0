@@ -935,7 +935,7 @@
       return parse("#/learn/" + id) ? "#/learn/" + id : "#/learn";
     }
     if (!(m = hash.match(/^#\/learn\/([a-z0-9-]+)(?:\/([^/]+))?/))) return null;
-    return [`#/learn/${m[1]}/${m[2]}`, `#/learn/${m[1]}`].find(parse) || "#/learn";
+    return [`#/learn/${m[1]}/${m[2]}`, `#/learn/${m[1]}`].find(parse) || null;
   }
   // A page by its number: "A1.2.3", or "A1.2.0" for the chapter's introduction.
   const codes = new Map();
