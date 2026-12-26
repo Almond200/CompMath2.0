@@ -39,7 +39,9 @@ papers.json: {"2026 BMT Algebra": {"url": ..., "solUrl": ..., "place": "before 2
 
 The script writes problem-db.js, manual-difficulty-ratings.json, difficulty-ratings.js (its manual rows only; the
 LIVE snapshot is untouched), the answer keys, contest-papers.js, problem-aliases.json, review-guidance.js and
-diagnostic-reviews.json. Then run tools/build-problem-catalog.cjs and the tests in CLAUDE.md. --check only validates.
+diagnostic-reviews.json. Then run tools/build-problem-catalog.cjs, tools/check-twins.cjs (is a new problem already here
+in another paper?) and the tests in CLAUDE.md. --check only validates; with --finish it also puts every file together and
+writes none of them.
 """
 import json, re, sys, argparse
 from pathlib import Path
@@ -115,6 +117,29 @@ def followup(b, have):
             'diagnostic': {'question': f'Which step in {b["q"]} needs practice?', 'choices': choices}}
 
 
+def fields(row):
+    """A problem's line in problem-db.js as {field: its value as written}, and what stands after the closing brace."""
+    out, at = {}, row.index('{') + 1
+    value = re.compile(r'\s*(\w+):\s*("(?:[^"\\]|\\.)*"|\[(?:[^"\]]|"(?:[^"\\]|\\.)*")*\])\s*(,?)')
+    while m := value.match(row, at):
+        out[m.group(1)] = m.group(2); at = m.end()
+    end = re.fullmatch(r'\s*(\}.*)', row[at:])
+    if not end: raise SystemExit('cannot read this line of problem-db.js: ' + row[:120])
+    return out, end.group(1)
+
+
+def write_all(files):
+    """Write every file, or none: each goes beside its place first, and the places change only when all are there."""
+    ready = []
+    try:
+        for f, text in files.items():
+            spare = f.with_name(f.name + '.new'); ready.append((spare, f)); spare.write_text(text)
+    except OSError:
+        for spare, _ in ready: spare.unlink(missing_ok=True)
+        raise
+    for spare, f in ready: spare.replace(f)
+
+
 def finish(blocks, check):
     """Complete problems of the archive that had no solution (see the opening comment)."""
     db = (DATA / 'problem-db.js').read_text(); cards, nodes = known(); problems = []
@@ -128,15 +153,17 @@ def finish(blocks, check):
         for b in blocks:
             m = re.search(r'^"?' + re.escape(slug(b['ref'])) + r'"?: \{.*?\bu: "([^"]+)"', t, re.M)
             if m: urls[b['ref']] = m.group(1)
-    ids = lambda row, k: re.findall(r'"([^"]+)"', (re.search(r'(?<![A-Za-z])' + k + r': \[([^\]]*)\]', row) or re.match('()', '')).group(1))
-    new, short, notes = {}, {}, {}
+    ids = lambda have, k: json.loads(have.get(k, '[]'))
+    aliases = json.loads((DATA / 'problem-aliases.json').read_text())
+    new, short, notes, letters = {}, {}, {}, {}
     if len({b['ref'] for b in blocks}) < len(blocks): raise SystemExit('a problem has two blocks')
     for b in blocks:
         s = b['slug'] = slug(b['ref'])
         m = re.search(r'^  \{ ref: "' + re.escape(b['ref']) + r'", .*$', db, re.M)
         if not m: err(b, 'not in the database'); continue
-        row = m.group(0); b['row'] = row
-        if re.search(r'strategy: "[^"]', row) and 'redo' not in b: err(b, 'has a solution already')
+        b['row'] = m.group(0); row, b['tail'] = fields(m.group(0)); b['fields'] = row
+        if b.get('redo', 'no') not in ('yes', 'no'): err(b, 'redo: is yes or no')
+        if json.loads(row.get('strategy', '""')) and b.get('redo') != 'yes': err(b, 'has a solution already')
         if 'same' in b: err(b, 'same: does not go with --finish; use also:')
         if 's' not in b: err(b, 'missing s')
         b['have'] = [c for c in b['cards'].split() if c != 'none'] if 'cards' in b else ids(row, 'cards')
@@ -144,6 +171,7 @@ def finish(blocks, check):
         b['second'] = b['alt'].split() if 'alt' in b else ids(row, 'alternateCards')
         for c in b['have'] + b['second'] + b.get('main', '').split():
             if c not in cards: err(b, 'unknown card ' + c)
+        if 'main' not in b and set(ids(row, 'mainCards')) - set(b['have']): err(b, 'its main card is no longer among its cards: give main:')
         for n in b['nodes']:
             if n not in nodes: err(b, 'unknown topic ' + n)
         b['level'] = b['elo'].split()[0] if 'elo' in b else str((manual['ratings'].get(b['ref']) or [''])[0])
@@ -156,7 +184,7 @@ def finish(blocks, check):
         for k in ('s', 'as'):
             if k in b: b[k] = re.sub(r'\$[^$]*\$', lambda m: re.sub(r'<\s*', r'\\lt ', m.group(0)), b[k])
         if 'v' not in b: err(b, 'missing v')
-        guided = f'\n  "{s}": {{' in guide
+        guided = f'\n  "{aliases.get(s, s)}": {{' in guide
         if b['steps'] or not guided:
             for k in 'icqD':
                 if k not in b: err(b, 'missing ' + k)
@@ -175,18 +203,17 @@ def finish(blocks, check):
             elif not old: err(b, 'its rating is not one of ours')
     if problems: raise SystemExit('\n'.join(problems))
     print(len(blocks), 'blocks are valid')
-    if check: return
     for b in blocks:
         s, row = b['slug'], b['row']
-        f = [f'ref: {J(b["ref"])}', f'cards: {J(b["have"])}']
-        if 'main' in b: f.append(f'mainCards: {J(b["main"].split())}')
-        elif ids(row, 'mainCards'): f.append(f'mainCards: {J(ids(row, "mainCards"))}')
-        if 'alt' in b: f += [f'alternateCards: {J(b["second"])}', f'alternateStrategy: {J(b["as"])}']
-        f += [f'strategy: {J(b["s"])}'] + ([f'tree: {J(b["nodes"])}'] if b['nodes'] else [])
-        rest = [m.group(0) for m in re.finditer(r'(' + ('' if b['nodes'] else 'offtree|') + r'sources?): ("[^"]*"|\[[^\]]*\])', row)]
-        tail = re.search(r'\},?\s*(//.*)?$', row).group(0)
-        db = db.replace(row, '  { ' + ', '.join(f + rest) + ' ' + tail)
-        old = manual['ratings'].get(b['ref']); r = reg.get(s, {})
+        # Only the fields the block gives change; an alternate solution, hints or an address it leaves out stay.
+        f = dict(b['fields']); f['cards'] = J(b['have']); f['strategy'] = J(b['s'])
+        if b['nodes']: f['tree'] = J(b['nodes']); f.pop('offtree', None)
+        if 'main' in b: f['mainCards'] = J(b['main'].split())
+        if 'alt' in b:
+            f['alternateCards'], f['alternateStrategy'] = J(b['second']), J(b['as'])
+            if set(ids(f, 'alternateMainCards')) - set(b['second']): f.pop('alternateMainCards')
+        db = db.replace(row, '  { ' + ', '.join(f'{k}: {v}' for k, v in f.items()) + ' ' + b['tail'])
+        old = manual['ratings'].get(b['ref']); lead = aliases.get(s, s); r = reg.get(lead, {})
         r.update(subject=b.get('sub') or (SUBJECT[b['nodes'][0].split('.')[0]] if b['nodes'] else r['subject']), mathVerified=True,
                  cardsReviewed=True, followUpsReviewed=True, verification=b['v'],
                  sources=b['src'].split() if 'src' in b else [urls[b['ref']]] if b['ref'] in urls else r.get('sources', []))
@@ -197,24 +224,32 @@ def finish(blocks, check):
             manual['ratings'][b['ref']] = [n, 'Author estimate: ' + why + '.']; new[s] = f'{{"elo":{n},"source":"manual"}}'
         elif old and 'ratingReview' not in r:
             r['ratingReview'] = {'previous': old[0], 'elo': old[0], 'reason': f'Keep {old[0]}. Solved again, and the level fits the route.'}
-        reg[s] = r
+        # Copies of one question share one review and one follow-up, kept under the problem the others link to.
+        if lead == s or lead not in reg: reg[lead] = r
+        if 'letter' in b: letters[s] = J(b['letter'])
         if 'ans' in b: short[s] = '{' + (f'"format": {J(b["fmt"])}, ' if 'fmt' in b else '') + f'"answers": {J(b["ans"].split(" || "))}' + '}'
         if 'note' in b: notes[s] = J(b['note'])
-        if b['steps']:
-            text = f'\n  "{s}": ' + json.dumps(followup(b, b['have']), indent=2, ensure_ascii=False).replace('\n', '\n  ')
+        if b['steps'] and (lead == s or lead not in {x['slug'] for x in blocks}):
+            s = lead; text = f'\n  "{s}": ' + json.dumps(followup(b, b['have']), indent=2, ensure_ascii=False).replace('\n', '\n  ')
             at = guide.find(f'\n  "{s}": {{')
             if at >= 0: guide = guide[:at] + text + guide[guide.index('\n  }', at) + 4:]
             else: guide = guide.rstrip()[:-3] + ',' + text + '\n};\n'
-    (DATA / 'problem-db.js').write_text(db); (DATA / 'review-guidance.js').write_text(guide)
-    reg_f.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + '\n')
-    man_f.write_text(json.dumps(manual, indent=2, ensure_ascii=False) + '\n')
+    files = {DATA / 'problem-db.js': db, DATA / 'review-guidance.js': guide}
+    files |= {f: json.dumps(v, indent=2, ensure_ascii=False) + '\n' for f, v in ((reg_f, reg), (man_f, manual))}
     if new:
-        f = DATA / 'difficulty-ratings.js'; t = f.read_text(); f.write_text(insert_sorted(t, t.index('  "ratings": {'), new))
+        f = DATA / 'difficulty-ratings.js'; t = f.read_text(); files[f] = insert_sorted(t, t.index('  "ratings": {'), new)
     if short or notes:
         f = DATA / 'answer-keys-short.js'; t = f.read_text()
         if short: t = insert_sorted(t, t.index('  answers: {'), short)
         if notes: t = insert_sorted(t, t.index('  notes: {'), notes)
-        f.write_text(t)
+        files[f] = t
+    for s, letter in letters.items():   # a letter stays in the file that has it
+        for f in (DATA / 'answer-keys-more.js', DATA / 'answer-keys.js'):
+            t = files.get(f) or f.read_text(); n = re.sub(r'("' + re.escape(s) + r'": )"[A-E]"', lambda m: m.group(1) + letter, t, count=1)
+            if n != t: files[f] = n; break
+    print(f'{len(files)} files are ready')
+    if check: return
+    write_all(files)
     print('finished', len(blocks), 'problems')
 
 

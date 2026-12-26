@@ -752,6 +752,7 @@ are untouched.
   and change only the `ref`.
 - Detect sharing by comparing the stored statements before writing, not after (`node tools/near-twins.js` lists AMC 12 problems whose statement nearly matches an AMC 10 one), and tag both with `node tools/add-tag.js`. `tools/scan-conventions.py`
   gates on the consequence: two entries with identical strategy text must carry identical `cards`.
+- **The same holds for every contest that asks one question in two papers** (2026-12-26): divisions of one day (MBMT, PUMaC, CMIMC, Utah, the CEMC contests, SMT's General round) and a question an organizer uses again in a later year. `problem-aliases.json` links the copies, so a set never holds both, an attempt on one counts for the other, and both contests keep their own copy. Copies share topics, cards, a brief solution where the wording allows it, an estimated rating, one review and one follow-up, kept under the problem the others link to. `node tools/check-twins.cjs` lists the copies that are not linked; `--check` is in `gates.sh`. Two questions that differ in a number are two problems.
 
 ---
 

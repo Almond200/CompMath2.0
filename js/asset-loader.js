@@ -31,15 +31,21 @@
     return assetRequests.get(src);
   }
   // A file marked data-optional (the Mark your mistake questions) is asked for with its group, but the page
-  // works without it, so one that fails counts as done until the app is opened again.
+  // works without it: one that fails, or takes longer than this after the others are there, counts as done.
+  // A review that is open when a slow one arrives takes it in then (wireMistakeReview, through lateAssets).
+  const OPTIONAL_WAIT = 1500;
   function loadAssets(group) {
-    return Promise.all(assetGroups.get(group).map(src => optionalAssets.has(src) ? loadAsset(src).catch(() => { loadedAssets.add(src); }) : loadAsset(src)));
+    const srcs = assetGroups.get(group), needed = Promise.all(srcs.filter(src => !optionalAssets.has(src)).map(loadAsset));
+    const late = needed.then(() => new Promise(resolve => setTimeout(resolve, OPTIONAL_WAIT)));
+    return Promise.all([needed, ...srcs.filter(src => optionalAssets.has(src)).map(src =>
+      Promise.race([loadAsset(src).catch(() => {}), late]).then(() => { loadedAssets.add(src); }))]);
   }
+  const lateAssets = group => Promise.all(assetGroups.get(group).filter(src => optionalAssets.has(src)).map(loadAsset));
   // The files a textbook's chapter ("a1.01"), its "matter" or its "review" still lacks; without a unit, the whole book's.
   const missingTextbook = (book, unit) => textbookAssets.get(book).filter(x => (!unit || x.unit === unit) && !loadedAssets.has(x.src)).map(x => x.src);
   function solutionRequirements(years) {
     const assets = years ? [...new Set(years.map(year => solutionAssets.get(Math.floor(year / 10) * 10)))] : [...solutionAssets.values()];
     return assets.filter(src => src && !loadedAssets.has(src)).map(loadAsset);
   }
-  root.AppAssets = { loadAsset, loadAssets, loadedAssets, assetGroups, missingTextbook, solutionRequirements };
+  root.AppAssets = { loadAsset, loadAssets, lateAssets, loadedAssets, assetGroups, missingTextbook, solutionRequirements };
 })(window);

@@ -622,6 +622,19 @@ window.AppPracticePage = function (app) {
   function wireMistakeReview(panel, slug, {source, setId, initial}) {
     const details = panel.querySelector(".review-mistake");
     if (!details) return;
+    if (!window.MATH_REVIEW_GUIDANCE) {
+      // The follow-up questions are still on their way: build the panel again when they arrive.
+      window.AppAssets.lateAssets("practice").then(() => {
+        const next = panel.querySelector(".review-next");
+        if (!details.isConnected || !next || !activity.guidanceFor(slug)) return;
+        const parts = "summary, button, input", at = [...details.querySelectorAll(parts)].indexOf(document.activeElement);
+        const fresh = details.cloneNode(true);
+        details.replaceWith(fresh);
+        next.querySelector("h4").insertAdjacentHTML("afterend", '<div data-review-guidance hidden></div>');
+        wireMistakeReview(panel, slug, {source, setId});
+        if (at >= 0) fresh.querySelectorAll(parts)[at]?.focus({preventScroll:true});
+      }, () => {});
+    }
     const buttons = [...details.querySelectorAll("[data-mistake-reason]")];
     const selection = details.querySelector("[data-mistake-selection]");
     const clear = details.querySelector(".review-mistake-clear");

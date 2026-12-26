@@ -302,7 +302,7 @@
       ${placed ? `<div class="arena-metrics">
         <div><strong>${number(setPoints(stats.points).reduce((max,p) => Math.max(max, p.rating), stats.baseline.rating))}</strong><small>Peak Elo</small></div>
         ${postPlacement.length ? `<div><strong>${new Set(postPlacement.map(p => p.event.session)).size}</strong><small>Rated sets</small></div>` : ''}</div>
-        ${arenaAnswerBreakdown(ctx,postPlacement.map(point => point.event),'Overall accuracy on submitted rated answers')}` : ''}
+        ${arenaAnswerBreakdown(ctx,postPlacement.map(point => point.event),'Rated problems solved within two tries')}` : ''}
       </section>
       <section class="sh-section" id="arena-session"><h3>${rated ? 'Rated session' : 'Placement set'}</h3>
       ${suggestion ? `<p class="arena-note">Suggested next topic: <strong>${suggestion}</strong></p>` : ''}
@@ -315,7 +315,7 @@
         `<p class="arena-note">Work at your own pace.</p>${t.count ? '' : selector('level','Your experience',[['easy','I’m new to math competition'],['usual','I have some experience']],'usual')}${t.count ? '' : '<p class="arena-note">If you’re new, your first problems will be easier, and they get harder as you solve them. Your final rating should come out about the same whichever you pick.</p>'}`}
         <button class="hp-btn arena-primary">${placed ? 'Start rated session' : t.count ? 'Continue placement' : 'Start placement'} ${ctx.icon('arrow-right')}</button></form>`}${rules}</section>
       <section class="sh-section" id="arena-subjects"><h3>Subject ratings</h3>
-        <div class="arena-table-wrap"><table class="arena-subject-table"><thead><tr><th>Subject</th><th>Elo</th><th>Accuracy on submitted answers</th></tr></thead><tbody>
+        <div class="arena-table-wrap"><table class="arena-subject-table"><thead><tr><th>Subject</th><th>Elo</th><th>Solved within two tries</th></tr></thead><tbody>
         ${[...opts].map(([id, label]) => { const r = stats.subjects.get(id);
           return `<tr><th scope="row"><button type="button" class="arena-subject-toggle" data-subject-toggle aria-expanded="false" aria-controls="arena-subject-${id}">${label}</button></th><td>${placed && r ? number(r.rating) : '—'}${placed && r && r.wins < A.SUBJECT_PROVISIONAL ? '<small>Provisional</small>' : ''}</td>
           <td>${accuracy(stats.points.filter(p => hasAnswer(p.event) && p.event.subjects.includes(id)))}</td></tr>
@@ -547,7 +547,7 @@
     ].filter(Boolean).join(' ');
     ctx.container.innerHTML = ctx.reviewResults({back:back(ctx), title, subtitle, arena:true, stats:figures, rows,
       reviewUrl:detailUrl(0), insights:ctx.reviewInsights(outcomes,counts,detailUrl,
-        arenaAnswerBreakdown(ctx,events,'Accuracy on submitted answers')),
+        arenaAnswerBreakdown(ctx,events,'Solved within two tries')),
       intro:ratingChange, meta:note ? `<p class="practice-results-meta">${note}</p>` : ''});
     const heading = ctx.container.querySelector('h1');
     heading.tabIndex = -1;

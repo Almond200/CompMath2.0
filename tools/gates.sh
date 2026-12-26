@@ -11,6 +11,7 @@ node tools/build-problem-text-index.cjs --check || exit 1   # finding a problem 
 node tools/curriculum/build-lesson-index.cjs --check || exit 1   # what the main search knows about the lessons matches the chapters
 node tools/build-problem-catalog.cjs --check
 node tests/problem-catalog.cjs
+node tools/check-twins.cjs --check || exit 1   # one question in two papers is linked, with one topic, card list and rating
 node tests/learning-activity.cjs
 node tests/arena.cjs
 python3 tools/build-topic-tree.py --check || exit 1   # js/data/topic-tree.js matches TOPIC-TREE.md
