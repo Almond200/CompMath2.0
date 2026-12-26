@@ -1584,7 +1584,7 @@
     return true;
   }
   // A number typed with a unit, a word or a variable ("12 ways", "y=2x") for a key made only of
-  // numbers. Practice and Arena ask for the number alone instead of marking it wrong without a word.
+  // numbers. Practice and Arena say so under the answer box; Arena doesn't let it be submitted.
   const NUMBER_FORMATS = [undefined, 'set', 'sequence', 'tuple', 'tuple-set', 'percent', 'complex', 'complex-set'];
   const NAMED_NOTATIONS = ['letter-list', 'fibonacci', 'repunit', 'smt-2014-recurrence'];
   function wantsNumberOnly(slug, value) {
@@ -1595,6 +1595,19 @@
       parts.forEach(part => exactValues(part, exact.format, exact.notation));
       return false;
     } catch (err) { return !!symbolicTex(text); }
+  }
+  // Typing that stops in the middle of something readable: a sign, a bracket, a LaTeX command, the
+  // start of a name ("sq", "an") or of "x = 12". The line about the form waits for a pause then.
+  const ANSWER_NAMES = ['pi', 'sqrt', 'cbrt', 'root', 'choose', 'ln', 'log', 'exp', 'arctan', 'sin', 'cos', 'tan', 'and', 'or', 'infinity'];
+  // A key that takes a unit or its own notation ("20 mph", "38 <= x < 88") always waits.
+  function unfinishedAnswer(slug, value) {
+    const exact = exactKey(slug), text = String(value || '').trim();
+    if (exact && (exact.notation || !NUMBER_FORMATS.includes(exact.format))) return true;
+    if (/[-+*/^_=,;:.<>×÷−±√∛|&]$/.test(text) || /\\[A-Za-z]*$/.test(text) || /^(?:[A-Za-z]|\$|-?\d+ \d+)$/.test(text)) return true;
+    const count = pattern => (text.match(pattern) || []).length;
+    if (count(/[([{]/g) > count(/[)\]}]/g)) return true;
+    const word = /[A-Za-z]+$/.exec(text)?.[0].toLowerCase();
+    return !!word && ANSWER_NAMES.some(name => name.startsWith(word));
   }
   function result(set, slug) {
     if (voidReason(slug)) return 'Voided';
@@ -1621,7 +1634,7 @@
     return true;
   }
   const api = { KEY, read, open, sync, save, create, createMock, checkpoint, pause, resume, finish, timeLeft, pairWindow, submitPair, exactKey, voidReason,
-    officialKey, choiceAnswers, allowsMultipleChoices, needsSelfCheck, exactTex, answer, wantsNumberOnly, result, selfMark };
+    officialKey, choiceAnswers, allowsMultipleChoices, needsSelfCheck, exactTex, answer, wantsNumberOnly, unfinishedAnswer, result, selfMark };
   if (typeof module !== 'undefined') module.exports = api;
   else root.PracticeSessions = api;
 })(typeof window === 'undefined' ? globalThis : window);

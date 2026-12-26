@@ -655,10 +655,10 @@
       <p class="arena-note" role="status">${locked ? (retry ? 'Try 2 of 2' : 'Try 1 of 2') :
         retry ? 'First try was incorrect. You have one try left.' : 'Try 1 of 2'}</p>
       ${exact || numeric ? `<label for="practice-answer">${ctx.escape(ctx.exactLabel(exact))}</label>
-        <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status practice-number-tip" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
+        <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status practice-answer-error" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
         ctx.choices({answers:{[p.slug]:visibleAnswer}},p.slug,locked)}
       <button type="button" class="practice-answer-clear" data-clear ${locked || !slot.draft ? 'disabled' : ''}>Clear answer</button>
-      <div class="arena-actions"><button type="submit" class="hp-btn arena-primary" ${locked || !slot.draft.trim() ? 'disabled' : ''}>Submit answer</button>
+      <div class="arena-actions"><button type="submit" class="hp-btn arena-primary" ${locked || !gradeAnswer(p.slug, slot.draft) ? 'disabled' : ''}>Submit answer</button>
         ${isPlacement ? '<button type="button" class="hp-btn hp-btn-soft" data-giveup>Give up</button>' : ''}</div>
       <p id="arena-answer-status" class="arena-status arena-result-status" data-result="${locked ? slot.outcome : retry ? 'retry' : ''}" role="status">${locked ? statusLabel(slot.outcome) : ''}</p></form>`;
     if (locked) {
@@ -677,12 +677,17 @@
     const clear = form.querySelector('[data-clear]');
     if (!opened) (input || choices[0])?.focus({preventScroll:true});
     let draft = slot.draft, busy = false;
+    // An answer in the wrong form can't be submitted, so it never uses up a try.
+    const showAnswerForm = input && ctx.watchAnswerForm(input, p.slug);
+    const canSubmit = () => !!gradeAnswer(p.slug, draft);
+    const showForm = () => showAnswerForm?.(!draft.trim() || canSubmit());
+    showForm();
     function writeDraft(value) {
       draft = value;
       clear.disabled = !value;
-      submit.disabled = !value.trim();
+      submit.disabled = !canSubmit();
       status.textContent = '';
-      ctx.showNumberTip(false);
+      showForm();
       choices.forEach(b => b.setAttribute('aria-checked', String(draft.includes(b.dataset.practiceAnswer))));
       A.saveDraft(id, p.slug, value, retry).catch(() => saveError(form));
     }
@@ -701,17 +706,12 @@
       busy = true;
       submit.disabled = true;
       try { await commit(result); } catch { saveError(form); }
-      finally { busy = false; submit.disabled = !draft.trim(); }
+      finally { busy = false; submit.disabled = !canSubmit(); }
     }
     form.onsubmit = e => {
       e.preventDefault();
       const result = gradeAnswer(p.slug,draft);
-      if (!result) {
-        if (grade.wantsNumberOnly(p.slug, draft)) ctx.showNumberTip(true, ' This didn’t use up a try.');
-        else status.textContent = 'Check the answer format before submitting.';
-        input?.focus();
-        return;
-      }
+      if (!result) return;
       // Pressing Submit again on the first answer would only throw the second try away.
       if (retry && result.answer.replace(/\s/g,'') === slot.firstMiss.replace(/\s/g,'')) {
         status.textContent = 'That was your first try. Change your answer before you submit again.';

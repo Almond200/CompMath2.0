@@ -399,12 +399,12 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await p.locator('.practice-answer-preview .katex').waitFor();
  assert.equal(await p.locator('.practice-answer-preview').evaluate(el=>getComputedStyle(el).overflowX),'visible');
  await p.locator('#practice-answer').fill(String.raw`\log(3)`);
- assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t supported.*previous answer is still saved/);
+ assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t in the right form.*previous answer is still saved/);
  await p.locator('.practice-answer-preview .katex').waitFor();
  await p.locator('.cn-nums [data-practice-index="2"]').click();
  await p.locator('#practice-answer').fill('y=2x');
- assert.equal(await p.locator('#practice-answer-error').innerText(),'');
- assert.equal(await p.locator('#practice-answer').getAttribute('aria-invalid'),'false');
+ assert.match(await p.locator('#practice-answer-error').innerText(),/isn’t in the right form.*Leave out units, words and variables/);
+ assert.equal(await p.locator('#practice-answer').getAttribute('aria-invalid'),'true');
  assert.equal(await p.locator('.practice-answer-preview .katex annotation').textContent(),'y=2x');
  await p.reload();
  assert.equal(await p.locator('#practice-answer').inputValue(),'y=2x');

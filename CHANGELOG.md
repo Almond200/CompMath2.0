@@ -2,6 +2,12 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**One red line for an answer in the wrong form (Claude, 2026-12-26; asked for by the owner).** Practice already had a red line for a format it can't read, so the gray tip of the same day is gone and both cases use that line, in Practice and in Arena.
+- *When:* as soon as the typed answer can't be right, such as "12 w" where the answer is a number. Typing that may still become a good answer ("3/", "sqrt(", or a unit the key accepts) gets it after a pause of 0.7 seconds.
+- *Wording:* "This answer isn’t in the right form and can’t be marked correct.", with "Leave out units, words and variables." where that is the reason, and in Practice "Your previous answer is still saved." where it is.
+- *Arena* keeps Submit answer off until the form is right, so such an answer never uses up a try. Moving on, giving up in placement and the end of the time work as before.
+- *Checked:* none of 9,123 typed answers, every key and every accepted spelling in the grading tests, gets the line when complete.
+
 **A third set of audits from the owner's friend, checked and worked through (Claude, 2026-12-26; asked for by the owner).** Each point was reproduced before anything was changed.
 - *Answers in the textbooks:* "s=4, r=5" counted as right when the answer was r=4 and s=5, because the names were dropped. Names are now matched to the ones the question asks for, in either order; a missing or repeated name is sent back without a try. "8%" and "8°" no longer count for a difference of 8, nor "1%00" and "1$00" for 100. The three questions that ask for a percentage say so in their prompt and take both 15 and 15%.
 - *Arena:* restoring an old backup could drop one answer of a finished placement, when two of its problems had since been linked as the same question, and placement then opened again. Both answers now stay.
