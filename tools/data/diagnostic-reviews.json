@@ -15681,5 +15681,1598 @@
       "elo": 2710,
       "reason": "Keep 2710. Solved again, and the level fits the route."
     }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact substitution by computer: both conditions hold and P(5) = -95.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1290,
+      "elo": 1290,
+      "reason": "Keep 1290. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all nonzero digits by computer: only E = 4, V = 5, I = 9, L = 9.",
+    "ratingReview": {
+      "previous": 2260,
+      "elo": 2260,
+      "reason": "Keep 2260. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Newton's sums run in exact fractions for all k up to 200: the sum equals 14849 - 9999 C(200,99)/200.",
+    "ratingReview": {
+      "previous": 4020,
+      "elo": 4020,
+      "reason": "Keep 4020. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-combinatorics-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all placements by computer: 40 tilings.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1760,
+      "elo": 1760,
+      "reason": "Keep 1760. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search of all reachable numbers by computer: 163, each with at most four ones.",
+    "ratingReview": {
+      "previous": 2640,
+      "elo": 2640,
+      "reason": "Keep 2640. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Full listing for grids of size 2, 3 and 4 by computer agrees with the formula 1 - 2(m-1)(m-2)/((2m-1)(2m-2)) for size m.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3080,
+      "elo": 3080,
+      "reason": "Keep 3080. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulation with 200,000 trials for n = 2 and n = 3: 0.5001 and 0.1406 against 1/2 and 5/36.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3720,
+      "elo": 3720,
+      "reason": "Keep 3720. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution along AM: the two points are at 0.4 and 0.8944 of AM, with ratio 2.23607.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2280,
+      "reason": "Keep 2280. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact solution in coordinates: center at -35/2, height 42.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2350,
+      "elo": 2350,
+      "reason": "Keep 2350. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical construction with BD = 1: angle BCD = 68.0 degrees.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2690,
+      "elo": 2690,
+      "reason": "Keep 2690. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with ACD equilateral in a circle of radius 3: BD = 5.89188 = 9 sqrt(21)/7.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3200,
+      "elo": 3200,
+      "reason": "Keep 3200. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A triangle built numerically with G at 20/3, A = (1.3, 2.7), and Y, Z on its sides: line BC passes through X.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4040,
+      "elo": 4040,
+      "reason": "Keep 4040. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A triangle built numerically from R = 3, r = 11/12 and AI = 3 has ID = 2 and IX = 4.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4040,
+      "elo": 4040,
+      "reason": "Keep 4040. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-november-general-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: center (sqrt 5, 2 below AB), radius 3, distance to A is 3, AT^2 = 5 + 25.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1480,
+      "elo": 1480,
+      "reason": "Keep 1480. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-november-general-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both triples substituted by computer into all three equations.",
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-november-theme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Decimal check: the two areas multiply to 414.0.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1410,
+      "elo": 1410,
+      "reason": "Keep 1410. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-november-theme-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all n and a by computer: the first n is 1287, with a = 14.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2200,
+      "elo": 2200,
+      "reason": "Keep 2200. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-november-theme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution with OW = 3 sqrt(122/5): a triangle exists with EP = EK = 5 and EA = ES = 6.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2960,
+      "elo": 2960,
+      "reason": "Keep 2960. Solved again, and the level fits the route."
+    }
+  },
+  "2023-hmmt-november-theme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact listing of all fractions t by computer: 5700 times.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2023/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2960,
+      "elo": 2960,
+      "reason": "Keep 2960. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "By computer f(n) = nL meets all 484 conditions, and 20L has 2016 divisors.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2870,
+      "elo": 2870,
+      "reason": "Keep 2870. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-algebra-and-number-theory-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The degree 3 case solved exactly by computer gives 9/5; the residue 406 recomputed with 2023! modulo 2027.",
+    "ratingReview": {
+      "previous": 4090,
+      "elo": 4090,
+      "reason": "Keep 4090. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Partial sums for all primes below 400 by computer: the first n that works for two primes is 229, with 5 and 23.",
+    "ratingReview": {
+      "previous": 3770,
+      "elo": 3770,
+      "reason": "Keep 3770. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The seven part sizes were computed for x = 6, 7, 16 and 17: negative only for 6 and 17.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1690,
+      "elo": 1690,
+      "reason": "Keep 1690. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact distribution after three swaps by computer: the expected value is 50308.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct count by computer for n = 3 to 8 agrees with the recurrence, which gives 13/90 for n = 10.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3100,
+      "elo": 3100,
+      "reason": "Keep 3100. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct search over all paths by computer: 646634.",
+    "ratingReview": {
+      "previous": 3600,
+      "elo": 3600,
+      "reason": "Keep 3600. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Simulation of steps from 0 to 3 with 200,000 trials: 3.753 against the formula 15/4.",
+    "ratingReview": {
+      "previous": 3430,
+      "elo": 3430,
+      "reason": "Keep 3430. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct counts for (7,3), (9,4), (11,5) and (10,3) in place of (2022,625) give 5, 14, 42 and 12, as the formula does.",
+    "ratingReview": {
+      "previous": 3600,
+      "elo": 3600,
+      "reason": "Keep 3600. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Full listing for 4 points with 4 steps and 3 points with 6 steps agrees with the formula: 83/256 and 22/243.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3750,
+      "elo": 3750,
+      "reason": "Keep 3750. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked with t = 20 and t = 10: 20 + 0 + 1 and 10 + 5 + 6 are both 21.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1070,
+      "elo": 1070,
+      "reason": "Keep 1070. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The figure was read, and the areas recomputed from the sides 5 and 12/5 for R1; each step repeats the same argument.",
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1490,
+      "reason": "Keep 1490. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The overlap of the two squares computed by clipping for tan = 41/840: 0.952381 = 20/21.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2160,
+      "elo": 2160,
+      "reason": "Keep 2160. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numbers r = 0.8694 and s = 0.5406 satisfy both conditions, and a simulation gives 0.532 for the area.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2540,
+      "elo": 2540,
+      "reason": "Keep 2540. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution of the three product conditions: area 10.08948 = 208 sqrt(17)/85.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2790,
+      "elo": 2790,
+      "reason": "Keep 2790. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with P on AC and PB = 13/sqrt 2: sum of distances 23 sqrt 2, area 50, sides 12.94, 9.192, 9.192, 1.197.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3270,
+      "elo": 3270,
+      "reason": "Keep 3270. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution: for two positions of F on the ellipse the conditions hold, and the sum is 2402.0 in both.",
+    "ratingReview": {
+      "previous": 3460,
+      "elo": 3460,
+      "reason": "Keep 3460. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The identity 9 f(centroid) = 4(sum at midpoints) - (sum at vertices) was checked coefficient by coefficient; the value is 8253/9 = 917.",
+    "ratingReview": {
+      "previous": 3780,
+      "elo": 3780,
+      "reason": "Keep 3780. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution of the two tangency conditions in coordinates: OP = 1.016133 = 32 - sqrt(960).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3780,
+      "elo": 3780,
+      "reason": "Keep 3780. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-general-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct count of the solutions of t + 5t = constant modulo 12 hours within 24 hours: 12.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1320,
+      "elo": 1320,
+      "reason": "Keep 1320. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-general-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Segment areas from arccos values: 2(11.18) + 2(4.09) = 30.54 = 25 pi - 48.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-general-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computer listing of the pair at every change point: 4495 different pairs.",
+    "ratingReview": {
+      "previous": 2480,
+      "elo": 2480,
+      "reason": "Keep 2480. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All first round pairings and results were gone through by hand; the only loss for Alice is the pairing with Bob, 1/7.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 970,
+      "elo": 970,
+      "reason": "Keep 970. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Decimal check of both equations with x = 3^(9/4) and y = 16/9.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all integer heights by computer: only 7 and 15, in either order.",
+    "ratingReview": {
+      "previous": 1660,
+      "elo": 1660,
+      "reason": "Keep 1660. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Check of all 1000 triples by computer: 15 work.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2020,
+      "elo": 2020,
+      "reason": "Keep 2020. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listing of the 16 sets with their gaps: 8 of each kind; both areas recomputed from the sines.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2010,
+      "elo": 2010,
+      "reason": "Keep 2010. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all positive integers by computer: only (1, 4, 6, 16).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2060,
+      "elo": 2060,
+      "reason": "Keep 2060. Solved again, and the level fits the route."
+    }
+  },
+  "2022-hmmt-november-theme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The ratio along line AD computed at 100,000 points: least 0.57735 and largest 1.03923, at distance 8 from A on both sides.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2022/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2860,
+      "elo": 2860,
+      "reason": "Keep 2860. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "x_n computed directly for n up to 521: the solutions are 4, 19, 44, ..., 499, all with n + 1 = 5k^2.",
+    "ratingReview": {
+      "previous": 2950,
+      "elo": 2950,
+      "reason": "Keep 2950. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Sums of divisors for all t up to 100 by computer: the largest is 252, at t = 96 only.",
+    "ratingReview": {
+      "previous": 4100,
+      "elo": 4100,
+      "reason": "Keep 4100. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact recursion over all sets of numbers seen, by computer: 1/4.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2310,
+      "elo": 2310,
+      "reason": "Keep 2310. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-combinatorics-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Regions counted by Euler's formula from the exact crossing points for six pairs (A, B), all equal to (A+1)(B+1)/2; the factor pairs of 4042 searched.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 3432 paths checked by computer: 637 enclose exactly one region.",
+    "ratingReview": {
+      "previous": 3120,
+      "elo": 3120,
+      "reason": "Keep 3120. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct computation over 200,000 heads gives 0.264237, against 1 - 2/e = 0.264241; 180p is about 47.56.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4100,
+      "elo": 4100,
+      "reason": "Keep 4100. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution in coordinates with CL = 7 and BM = 12: BN^2 = 193.0.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1790,
+      "elo": 1790,
+      "reason": "Keep 1790. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: the second intersection of the circles has EN^2 = 81.8182 = 900/11.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical solution in coordinates with BC = 27, CD = 25 and AP = 10: MP = 5.4000.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3770,
+      "elo": 3770,
+      "reason": "Keep 3770. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates for r^2 = 16/3 and r^2 = 7: S lies on PQ in both, and PQ = 3.479671 = 8 sqrt(7/37).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4100,
+      "elo": 4100,
+      "reason": "Keep 4100. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-general-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 720 times checked by computer: only 1:09 works, and the later sum is 11.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1170,
+      "elo": 1170,
+      "reason": "Keep 1170. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-general-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Ten applications of f by computer give 1 for both x = 1 and x = -(1 + sqrt 3)/2.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-general-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The side lengths and the area ratios 9/4, 9/4 and 27/2 were recomputed; 18T = 52.285.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all n up to 99 and b below 5000 by computer: only n = 19, with b = 6 or 57.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Keep 1360. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed with h = 36, CD = 108, AC = 144: areas 2592 and 15552, total 20736 = 8 * 2592.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 365 dates counted by computer: only the digit sum 15 has as many dates as its value.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Keep 1400. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked by hand: 0 to 4 roots occur for n = 10, for example x^10 + 1, x^10, x^10 - 1, x^10 - x^2 and x^10 - 3x^2 + 1.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all even n up to 100,000 by computer: only 720.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1940,
+      "elo": 1940,
+      "reason": "Keep 1940. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct count of the triangles for every perimeter up to 399 by computer: only 48 has as many triangles as its perimeter.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all n from 24 to 399 by computer: only 50.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2290,
+      "elo": 2290,
+      "reason": "Keep 2290. Solved again, and the level fits the route."
+    }
+  },
+  "2021-hmmt-november-theme-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates with J on line BC at angle 75 degrees: turning J about H by 90 degrees puts I on line CD for every H on line AC.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2021/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2460,
+      "elo": 2460,
+      "reason": "Keep 2460. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all a below 2020 by computer: only (505, 1212).",
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct numerical sum for n and k up to 59: 167.00687.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Checked numerically that t is a root of x^6 - 9x^4 - 9x^2 + 1 and that 8/(t^2 - 1) = 0.899 is less than 1.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2840,
+      "elo": 2840,
+      "reason": "Keep 2840. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical test with n = 4: the sum is 32.000 = 4 * 2^3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4110,
+      "elo": 4110,
+      "reason": "Keep 4110. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Cycles of multiplication by 101 modulo 1001 counted by computer: 47.",
+    "ratingReview": {
+      "previous": 3790,
+      "elo": 3790,
+      "reason": "Keep 3790. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The coloring with rows RGRG and BBBB was checked block by block: each of the 9 blocks contains R, G, B, B.",
+    "ratingReview": {
+      "previous": 1510,
+      "elo": 1510,
+      "reason": "Keep 1510. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact count by computer for 5, 7 and 9 letters agrees with the formula 3/4 - 1/(4 * 3^(m-2)).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3070,
+      "elo": 3070,
+      "reason": "Keep 3070. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Listing of all colorings of ten arcs up to rotation by computer: 93.",
+    "ratingReview": {
+      "previous": 3780,
+      "elo": 3780,
+      "reason": "Keep 3780. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical sum of 2000 terms: 3.428571 = 24/7.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3530,
+      "elo": 3530,
+      "reason": "Keep 3530. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed in coordinates: heights 1, 1.8660 and 0.1340; product of the areas 0.03125.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The six vertices in coordinates along AB and AC recomputed: (1,0), (2,0), (2,1), (1,2), (0,2), (0,1) times s, and 2/5 + 1/8 = 21/40.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Keep 1770. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computer search over pairs of points on the boundary with equal areas: the longest segment is 2.5, from (3/2, 0) to (0, 2).",
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Keep 1750. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Decimal check with r = 1: AE = 2.618, AB = 5.236, BE = 5.854 satisfy the Pythagorean theorem and BE = a + b.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates: the square of the circumradius of DEF is 83.6667 = 251/3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2840,
+      "elo": 2840,
+      "reason": "Keep 2840. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Decimal check with d = 36/13: 2 X1T1 = X2T2 = 5.43493, and AB = 23.35220.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3250,
+      "elo": 3250,
+      "reason": "Keep 3250. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both ratios are 4/3 for R = 15/2; the other root 5.1 is less than VA' = 7.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3440,
+      "elo": 3440,
+      "reason": "Keep 3440. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "phi(2020) = 800 recomputed, and the invariant tested on a numerical inversion of two concentric circles; 800 * 5/36 = 1000/9.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4100,
+      "elo": 4100,
+      "reason": "Keep 4100. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact sequences for both ratios by computer: fourth products 49/25 and 37/4.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 400 pairs checked numerically by computer: 16 work.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Eigenvalues of the adjacency matrix of the cubes of dimension 3, 4 and 5 by computer: -d, -d+2, ..., d.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3330,
+      "elo": 3330,
+      "reason": "Keep 3330. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "By computer the recurrence holds for the first terms, and the partial sum to n = 4 is 0.200136, which plus a_4/a_5 = 0.002763 is 14/69.",
+    "ratingReview": {
+      "previous": 3810,
+      "elo": 3810,
+      "reason": "Keep 3810. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 90 arrangements checked by computer: 6 have no palindromic substring.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1560,
+      "elo": 1560,
+      "reason": "Keep 1560. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-combinatorics-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Complete game search by computer, with each player maximizing the own chance: 5/16 for both.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-combinatorics-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Linear system for all 36 points modulo 6 solved by computer: 0.590909 = 13/22 at (1, 1).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2430,
+      "elo": 2430,
+      "reason": "Keep 2430. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-combinatorics-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Full count by computer: 96 for N = 6, 192 for N = 12 and 18, and 0 for N = 24 and 30.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2990,
+      "elo": 2990,
+      "reason": "Keep 2990. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct count by computer for 4 steps to (1, 1, 1, 1): 864 = C(4,1) C(4,2)^3.",
+    "ratingReview": {
+      "previous": 4120,
+      "elo": 4120,
+      "reason": "Keep 4120. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact average over all 256 sequences by computer: 134.77297.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2650,
+      "elo": 2650,
+      "reason": "Keep 2650. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Full listing by computer: 49 for length 2 and 225 for length 3 with two binary digits, as (2^(n+1) - 1)^2 gives.",
+    "ratingReview": {
+      "previous": 3380,
+      "elo": 3380,
+      "reason": "Keep 3380. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical check with the roots 2, t, t, 1: the condition holds and the expression is 1.25.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3210,
+      "elo": 3210,
+      "reason": "Keep 3210. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-algebra-and-number-theory-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact count of all 12^6 residue patterns by computer: 10015/20736.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/algnt/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3810,
+      "elo": 3810,
+      "reason": "Keep 3810. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-combinatorics-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 729 grids checked by computer: 9 work.",
+    "ratingReview": {
+      "previous": 1530,
+      "elo": 1530,
+      "reason": "Keep 1530. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-combinatorics-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All five-digit palindromes listed by computer: the differences are 11, 100 and 110.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-combinatorics-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact solution of the game by computer, with mixed strategies at every position: 63/64.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2510,
+      "elo": 2510,
+      "reason": "Keep 2510. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-combinatorics-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Full check by computer for n = 2, 4, 6, 8: 2, 12, 144 and 2880, which are (n/2)! (n/2 + 1)!.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2730,
+      "elo": 2730,
+      "reason": "Keep 2730. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-combinatorics-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact count by computer with the sum modulo 10, for each possible last digit: 9^36 + 4.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3400,
+      "elo": 3400,
+      "reason": "Keep 3400. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-combinatorics-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The coloring was built by computer for the full board: no checkerboard square, and 49998 pairs.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/comb/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4110,
+      "elo": 4110,
+      "reason": "Keep 4110. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed by hand: the intervals 5 to 9 and 7 to 17 meet in 7 to 9, and both ends give real figures.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1730,
+      "elo": 1730,
+      "reason": "Keep 1730. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Decimal check: RM = 1.88562, heights 2/3 each, area 1.25708 = 8 sqrt(2)/9.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The area of the hexagon computed in coordinates for x = 0.1 and x = 0.3: 0.265194 and 0.062699, equal to the formula.",
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical averages at sqrt(70) - 0.05, sqrt(70) and sqrt(70) + 0.05: 7.51100, 7.51120, 7.51100.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2520,
+      "elo": 2520,
+      "reason": "Keep 2520. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates by computer: KX * KQ = 304.000.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3550,
+      "elo": 3550,
+      "reason": "Keep 3550. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recomputed by hand for 4 points: 2 pairs of opposite chords, each crossing with probability 1/3, give 1 + 2/3, which agrees with listing the 6 circular orders.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 3110,
+      "elo": 3110,
+      "reason": "Keep 3110. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-february-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates by computer with YZ = 3 CY: AK = 14.7000.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/feb/geo/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 4130,
+      "elo": 4130,
+      "reason": "Keep 4130. Solved again, and the level fits the route."
+    }
   }
 }
