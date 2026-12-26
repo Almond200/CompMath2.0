@@ -142,6 +142,7 @@ Start with `CLAUDE.md` and `PLAN.md` (`TOPIC-TREE.md` holds the topic tree and i
 ```
 index.html                     HTML fallback, startup scripts, and versioned on-demand assets
 reference/index.html           quick formula sheet in plain HTML
+vercel.json                    Vercel publishes main only, no other branch
 css/styles.css                 theme, layout, card and diagram styling
 js/app.js                      start-up, routing, sidebar, home and card pages, and the search engine
 js/card-face.js                a card's face: figure labels, badges, formulas fitted to the width

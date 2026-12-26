@@ -18,7 +18,7 @@ git commit -m "Describe the change"
 git push
 ```
 
-Do not include another task's staged changes accidentally. Deployment depends on the host's configured branch and build workflow; pushing a feature branch does not guarantee an immediate production update. The recorded hosts are GitHub Pages and Vercel (see PLAN.md).
+Do not include another task's staged changes accidentally. Deployment depends on the host's configured branch and build workflow; pushing a feature branch does not guarantee an immediate production update. The recorded hosts are GitHub Pages and Vercel (see PLAN.md). Vercel publishes only `main` (`vercel.json`; owner, 2026-12-26), because its free plan allows 100 deployments a day and every pushed branch used some of them.
 
 ## Shared files and merges
 
