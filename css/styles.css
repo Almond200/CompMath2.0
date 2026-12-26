@@ -4876,7 +4876,7 @@ dialog.qf-dialog[open] { grid-template-rows: auto auto minmax(0, 1fr); }
 .qf-all { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-top: var(--sp-4); }
 .qf-all:has(> .qf-tile-cards) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: var(--sp-4) 8px 8px 0; }
 .qf-dialog .study-filter { font-size: var(--fs-md); }
-.qf-page { --qf-high: 400px; }
+.qf-page { --qf-high: 420px; }
 /* The page before a set starts: what it is and how to take it on the left, what is in it on the right. */
 .qf-columns { display: grid; grid-template-columns: 320px minmax(0, 1fr); align-items: start; gap: var(--sp-4); }
 .qf-columns .sh-section { margin-top: 0; }
@@ -5041,7 +5041,7 @@ html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes th
   .qf-all:has(> .qf-tile-cards) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
   .qf-dialog .study-filter { flex: 1 1 100%; min-height: 40px; }
   .qf-tile-cards { padding: 12px; }
-  .qf-page { --qf-high: 420px; }
+  .qf-page { --qf-high: 440px; }
   .qf-list li { padding-left: 28px; }
   .qf-list p .katex { white-space: normal; }   /* a long formula breaks at its equals sign */
   .qf-row:has(> .qf-fit) { flex-direction: column; align-items: flex-start; }
@@ -5051,7 +5051,7 @@ html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes th
   .qf-ask h2 { transform: translateY(60px); }
   .qf-ask .qf-drawn { flex-direction: column; }
   .qf-drawn > span { text-align: center; }
-  .qf-drawn .sf { max-width: 200px; }
+  .qf-drawn .sf { width: 170px; }
   .qf-big { margin-top: var(--sp-2); font-size: 40px; }
   .qf-verdict { min-height: 128px; }
   .qf-answers { flex-grow: 1; grid-auto-rows: minmax(80px, 1fr); }
@@ -5077,5 +5077,6 @@ html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes th
   .qf-stage { gap: 30px; }
   .qf-side { gap: 12px; padding-block: 12px; }
   .qf-card .sf { width: 212px; }
+  .qf-drawn .sf { width: 160px; }
 }
 @media (prefers-reduced-motion: reduce) { :is(.qf-sides, .qf-ask h2) { transition: none; } }

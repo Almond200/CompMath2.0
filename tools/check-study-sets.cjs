@@ -8,6 +8,7 @@
 const fs = require("fs"), path = require("path"), root = path.dirname(__dirname);
 global.window = {};
 require(path.join(root, "js/data/study-sets.js"));
+require(path.join(root, "js/data/study-figures.js"));
 const { quizzes, packs } = window.MATH_STUDY_SETS;
 const s = d => Math.sin(d * Math.PI / 180), c = d => Math.cos(d * Math.PI / 180), t = d => Math.tan(d * Math.PI / 180);
 const isPrime = n => { if (n < 2) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
@@ -316,6 +317,19 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
     if (process.argv.includes("--tried") && item.why && !/\$[^$]*=/.test(text) && !said) console.log("  by eye:", id, "|", item.q, "|", text);
   });
   if (process.argv.includes("--tried")) console.log(tried, "equations tried");
+}
+// The drawings: each one is used, exists, and stays inside the canvas that all of them share.
+{
+  const figures = window.MATH_STUDY_FIGURES, used = new Set([...quizzes, ...packs].flatMap(set => set.items.map(item => item.fig).filter(Boolean)));
+  used.forEach(name => { if (!figures[name]) fail(name, "is not a drawing in js/data/study-figures.js"); });
+  Object.entries(figures).forEach(([name, svg]) => {
+    if (!used.has(name)) fail(name, "is a drawing that nothing uses");
+    const [, w, h] = svg.match(/viewBox="0 0 (\d+) (\d+)"/).map(Number), xs = [], ys = [], put = (x, y, far) => { xs.push(+x - far, +x + far); ys.push(+y - far, +y + far); };
+    for (const [, x, y, r] of svg.matchAll(/cx="([^"]+)" cy="([^"]+)" r="([^"]+)"/g)) put(x, y, +r);
+    for (const [, x, y] of svg.matchAll(/<text[^>]* x="([^"]+)" y="([^"]+)"/g)) put(x, y, 7);
+    for (const [, d] of svg.matchAll(/ d="([^"]+)"/g)) for (const [, x, y] of d.replace(/A\S+ \S+ \S+ \S+ \S+ /g, "L").matchAll(/[ML](-?[\d.]+) (-?[\d.]+)/g)) put(x, y, 0);
+    if (w !== 260 || h !== 160 || Math.min(...xs) < 0 || Math.min(...ys) < 0 || Math.max(...xs) > w || Math.max(...ys) > h) fail(name, `leaves its canvas: ${[Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)].map(Math.round)}`);
+  });
 }
 console.log(bad ? `${bad} wrong` : `OK - ${questions} quiz questions and ${packs.reduce((n, pack) => n + pack.items.length, 0)} flashcards checked`);
 process.exit(bad ? 1 : 0);

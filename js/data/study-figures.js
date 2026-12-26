@@ -39,7 +39,7 @@ window.MATH_STUDY_FIGURES = (() => {
   // ---------- Triangles ----------
   {
     const D = lerp(B, C, .4);
-    figures.stewart = draw(abc, line(A, D, "sf-blue"), dots(D), names, beside(A, C, "b", 1), beside(B, A, "c", -1), beside(A, D, "d", -1, .55), beside(B, D, "m", -1), beside(D, C, "n", -1));
+    figures.stewart = draw(abc, line(A, D, "sf-blue"), dots(D), names, beside(A, C, "b", 1), beside(B, A, "c", 1), beside(A, D, "d", -1, .62), beside(B, D, "m", -1), beside(D, C, "n", -1));
   }
   {
     const P = add(add(mul(A, .3), mul(B, .36)), mul(C, .34)), D = meet(A, P, B, C), E = meet(B, P, C, A), F = meet(C, P, A, B);
@@ -47,12 +47,12 @@ window.MATH_STUDY_FIGURES = (() => {
   }
   {
     const A = [84, 20], B = [20, 132], C = [162, 132], F = lerp(A, B, .45), E = lerp(A, C, .7), D = meet(F, E, B, C);
-    figures.menelaus = draw(shape([A, B, C]), line(C, add(D, [10, 0]), "sf-dash"), line(lerp(F, D, -.12), lerp(F, D, 1.06), "sf-blue"), dots(D, E, F), corners([A, B], "AB"), label(C, "C", [-.3, 1]), label(D, "D", [0, 1]), label(E, "E", [1, -.7]), label(F, "F", [-.55, -1]));
+    figures.menelaus = draw(shape([A, B, C]), line(C, add(D, [10, 0]), "sf-dash"), line(lerp(F, D, -.12), lerp(F, D, 1.06), "sf-blue"), dots(D, E, F), corners([A, B], "AB"), label(C, "C", [-.3, 1]), label(D, "D", [0, 1]), label(E, "E", [1, -.7]), label(F, "F", [-1, .5]));
   }
   {
     const b = len(sub(C, A)), c = len(sub(B, A)), D = lerp(B, C, c / (b + c)), half = angle(A, B, D, 20, "sf-thin") + angle(A, D, C, 24, "sf-thin");
     figures.bisector = draw(abc, half, line(A, D, "sf-blue"), dots(D), names, label(D, "D", [0, 1]));
-    figures["bisector-length"] = draw(abc, half, line(A, D, "sf-blue"), dots(D), names, beside(A, C, "b", 1), beside(B, A, "c", -1), beside(B, D, "m", -1), beside(D, C, "n", -1));
+    figures["bisector-length"] = draw(abc, half, line(A, D, "sf-blue"), dots(D), names, beside(A, C, "b", 1), beside(B, A, "c", 1), beside(B, D, "m", -1), beside(D, C, "n", -1));
   }
   {
     const [a, b, c] = [len(sub(C, B)), len(sub(C, A)), len(sub(B, A))], I = mul(add(add(mul(A, a), mul(B, b)), mul(C, c)), 1 / (a + b + c)), P = foot(I, A, B), Q = foot(I, A, C);
@@ -60,7 +60,7 @@ window.MATH_STUDY_FIGURES = (() => {
   }
   {
     // The excircle beside BC: its center is (-aA + bB + cC) / (-a + b + c).
-    const A = [14, 104], B = [96, 28], C = [122, 122], [a, b, c] = [len(sub(C, B)), len(sub(C, A)), len(sub(B, A))], J = mul(add(add(mul(A, -a), mul(B, b)), mul(C, c)), 1 / (b + c - a)), T = foot(J, B, C), r = len(sub(T, J));
+    const A = [26, 108], B = [104, 52], C = [116, 128], [a, b, c] = [len(sub(C, B)), len(sub(C, A)), len(sub(B, A))], J = mul(add(add(mul(A, -a), mul(B, b)), mul(C, c)), 1 / (b + c - a)), T = foot(J, B, C), r = len(sub(T, J));
     figures.excircle = draw(shape([A, B, C]), line(B, add(foot(J, A, B), mul(unit(sub(B, A)), 14)), "sf-dash"), line(C, add(foot(J, A, C), mul(unit(sub(C, A)), 14)), "sf-dash"), circle(J, r), line(J, T, "sf-blue"), dots(J), beside(B, C, "a", -1, .45, 12), beside(J, T, "r_a", 1, .5, 13));
   }
   {
@@ -81,13 +81,13 @@ window.MATH_STUDY_FIGURES = (() => {
   }
   {
     const c = [174, 84], r = 58, P = [18, 128], d = len(sub(c, P)), T = add(P, mul(turn(unit(sub(c, P)), -Math.asin(r / d)), Math.sqrt(d * d - r * r))), [A, B] = cut(P, [174, 104], c, r);
-    figures["tangent-secant"] = draw(circle(c, r), line(P, lerp(P, T, 1.25)), line(P, lerp(P, B, 1.06)), dots(P, T, A, B), label(P, "P", [-.4, 1], 13), label(T, "T", sub(T, c), 13), label(A, "A", [-.6, -1], 14), label(B, "B", [.6, 1], 15));
+    figures["tangent-secant"] = draw(circle(c, r), line(P, lerp(P, T, 1.25)), line(P, lerp(P, B, 1.06)), dots(P, T, A, B), label(P, "P", [-.4, 1], 13), label(T, "T", sub(T, c), 13), label(A, "A", [-.6, 1], 14), label(B, "B", [.6, 1], 15));
     const [K, L] = cut(P, [174, 58], c, r), [M, N] = cut(P, [174, 122], c, r);
     figures["angle-outside"] = draw(circle(c, r), line(P, lerp(P, L, 1.05)), line(P, lerp(P, N, 1.05)), angle(P, L, N, 34), dots(P, K, L, M, N));
   }
   {
-    const [A, B, C] = [214, 78, 338].map(d => on(O, R, d));
-    figures.inscribed = draw(ring, line(A, B), line(B, C), angle(B, A, C, 24), dots(A, B, C), ...[[A, "A"], [B, "B"], [C, "C"]].map(([p, name]) => label(p, name, sub(p, O), 13)));
+    const O = [130, 84], [A, B, C] = [214, 78, 338].map(d => on(O, R, d));
+    figures.inscribed = draw(circle(O, R), line(A, B), line(B, C), angle(B, A, C, 24), dots(A, B, C), ...[[A, "A"], [B, "B"], [C, "C"]].map(([p, name]) => label(p, name, sub(p, O), 13)));
   }
   {
     const c = [130, 72], r = 58, A = on(c, r, 270), B = on(c, r, 34);
@@ -99,21 +99,21 @@ window.MATH_STUDY_FIGURES = (() => {
   }
   {
     const R = 48, r = 27, P = [66, 66], Q = [204, 104], u = unit(sub(Q, P)), w = turn(u, Math.acos((R + r) / len(sub(Q, P)))), S = add(P, mul(w, R)), T = add(Q, mul(w, -r));
-    figures["inner-tangent"] = draw(circle(P, R), circle(Q, r), line(P, Q, "sf-dash"), line(P, S, "sf-thin"), line(Q, T, "sf-thin"), line(lerp(S, T, -.28), lerp(S, T, 1.28)), line(S, T, "sf-blue"), dots(P, Q, S, T), beside(P, S, "R", 1, .55), beside(Q, T, "r", 1, .5, 11), beside(P, Q, "d", 1, .42, 12));
+    figures["inner-tangent"] = draw(circle(P, R), circle(Q, r), line(P, Q, "sf-dash"), line(P, S, "sf-thin"), line(Q, T, "sf-thin"), line(lerp(S, T, -.28), lerp(S, T, 1.28)), line(S, T, "sf-blue"), dots(P, Q, S, T), beside(P, S, "R", 1, .55), beside(Q, T, "r", -1, .5, 11), beside(P, Q, "d", 1, .42, 12));
   }
   {
-    const [A, B] = [28, 152].map(d => on(O, R, d)), M = lerp(A, B, .5);
-    figures.chord = draw(ring, line(A, B, "sf-blue"), line(O, M, "sf-dash"), line(O, A, "sf-thin"), square(M, O, B), dots(O, A, B), beside(O, M, "d", -1, .55, 12), beside(O, A, "r", 1, .55, 13));
+    const [A, B] = [40, 140].map(d => on(O, R, d)), M = lerp(A, B, .5);
+    figures.chord = draw(ring, line(A, B, "sf-blue"), line(O, M, "sf-dash"), line(O, A, "sf-thin"), square(M, O, B), dots(O, A, B), beside(O, M, "d", 1, .45, 11), beside(O, A, "r", -1, .55, 13));
   }
   {
-    const [A, B] = [32, 148].map(d => on(O, R, d));
-    figures.segment = draw(`<path class="sf-area" d="M${at(A)}A${R} ${R} 0 0 0 ${at(B)}Z"/>`, ring, line(A, B, "sf-blue"), line(O, A, "sf-thin"), line(O, B, "sf-thin"), angle(O, A, B, 16, "sf-thin"), dots(O), label(O, "θ", [0, 1], 14), beside(O, A, "r", 1, .6, 13));
+    const [A, B] = [38, 142].map(d => on(O, R, d));
+    figures.segment = draw(`<path class="sf-area" d="M${at(A)}A${R} ${R} 0 0 0 ${at(B)}Z"/>`, ring, line(A, B, "sf-blue"), line(O, A, "sf-thin"), line(O, B, "sf-thin"), angle(O, A, B, 13, "sf-thin"), dots(O), label(O, "θ", [0, -1], 23), beside(O, A, "r", -1, .6, 13));
   }
   {
     const q = [118, 206, 322, 48].map(d => on(O, R, d));
     figures.ptolemy = draw(ring, shape(q), line(q[0], q[2], "sf-blue"), line(q[1], q[3], "sf-blue"), dots(...q), ...q.map((p, i) => label(p, "ABCD"[i], sub(p, O), 13)));
     // Four tangents: the corner between the points of contact at x and y is r / cos((x - y) / 2) away.
-    const c = [126, 84], r = 50, touch = [128, 212, 292, 398], corner = touch.map((x, i) => { const y = i ? touch[i - 1] : touch[3] - 360; return on(c, r / Math.cos((x - y) / 2 * RAD), (x + y) / 2); });
+    const c = [126, 84], r = 44, touch = [128, 212, 292, 398], corner = touch.map((x, i) => { const y = i ? touch[i - 1] : touch[3] - 360; return on(c, r / Math.cos((x - y) / 2 * RAD), (x + y) / 2); });
     figures.pitot = draw(circle(c, r), shape(corner), dots(...touch.map(d => on(c, r, d))), corners(corner, "ABCD"));
   }
 
