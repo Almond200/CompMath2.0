@@ -110,7 +110,10 @@
   function parseOne(toks, symbolic) {
     let k = 0;
     const peek = () => toks[k] && toks[k].t;
-    const eat = t => { if (peek() !== t) throw new Error("A bracket is not closed."); k++; };
+    const eat = t => {
+      if (peek() !== t) throw new Error(peek() === "," ? "There is a comma inside the brackets." : "A bracket is not closed.");
+      k++;
+    };
     const startsAtom = () => peek() === "i" || atomTokens.includes(peek());
     function expr() {
       let a = term();
@@ -371,6 +374,38 @@
     } catch (e) { return false; }
   }
 
+  // What a student types in a textbook's answer box, brought to the forms the key is compared in, so that the
+  // books take what Practice takes: a mixed number (5 1/2), a degree mark, a percent sign, and a list in
+  // brackets, with semicolons or with its unknown named again (x = 2, x = 5). `key` says what is meant: a
+  // point keeps its brackets, 30° is π/6 when the key has π, and 25% is 1/4 unless the key is more than 1.
+  const listBrackets = /^(?:\\?\{(.*?)\\?\}|\[(.*)\]|\((.*)\))$/s;
+  function tidy(src, key) {
+    let s = String(src).trim().replace(/\$/g, "");
+    if (entries(key)) return s;
+    const list = readsAsList(key);
+    if (list) s = s.replace(/\s*;\s*/g, ", ").replace(/((?:,|\band|\bor)\s*)[a-z]\s*=/gi, "$1");
+    const inside = s.match(listBrackets);
+    // Only a pair of brackets around everything is dropped: (1+2), (3+4) has two pairs.
+    if (inside && s.includes(",")) {
+      const text = inside.slice(1).find(x => x !== undefined);
+      let depth = 0;
+      if ([...text].every(c => (depth += "([{".includes(c) ? 1 : ")]}".includes(c) ? -1 : 0) >= 0)) s = text.trim();
+    }
+    s = s.replace(/(?<![\w.^/])(\d+)\s+(\d+)\s*\/\s*(\d+)(?![\w./^]|\s+\d)/g,
+      (mixed, whole, top, bottom) => +top < +bottom ? `(${whole}+${top}/${bottom})` : mixed);
+    const mark = /\s*(?:\^\s*\{\s*\\circ\s*\}|\^\s*\\circ|[°∘◦]|\bdeg(?:rees?)?\b\.?)/gi;
+    if (mark.test(s)) {
+      s = /pi|π/.test(key) ? s.replace(new RegExp("([\\d.]+|\\([^()]*\\))" + mark.source, "gi"), "($1*pi/180)") : s.replace(mark, "");
+    }
+    if (/%/.test(s)) {
+      let most = 0; try { most = Math.max(...readValues(key).map(Math.abs)); } catch (e) { /* no number to compare */ }
+      const share = s.replace(/([\d.]+|\([^()]*\))\s*\\?%/g, "($1/100)"), plain = s.replace(/\s*\\?%/g, "");
+      s = most <= 1 || sameValues(share, key) ? share : plain;
+    }
+    return s;
+  }
+  const readsAsList = key => { try { return parse(key).length > 1; } catch (e) { return false; } };
+
   // Two expressions in one variable agree when they agree at several sample points (used by the new
   // curriculum's preview for answers such as (3x+1)/(4x+1); "same" above is unchanged). Points where
   // both are undefined are skipped; at least three points must be compared. This is a numerical test of
@@ -393,7 +428,7 @@
     return compared >= 3;
   }
 
-  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, incomplete, sameExpression, entries, binomial, fibonacci };
+  const api = { parse, value, values, toTex, toSymbolicTex, closeOpen, same, tidy, incomplete, sameExpression, entries, binomial, fibonacci };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.LearnAnswer = api;
 })(typeof window !== "undefined" ? window : this);
