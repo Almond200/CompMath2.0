@@ -4,7 +4,7 @@ On December 17 the owner approved the Volume III plan (CR-12: "I approve all the
 
 ## What the student is training for
 
-The same aim as Geometry III (Batch 24): difficult problems with exact answers, chosen for the idea they teach, from the whole archive and our own problems. AUTHORING-STANDARD §12.2 states the Number Theory test: a modular restriction must lead to a complete list or a valid obstruction. Each packet records what the reader can now establish beyond N2, what the reader must decide without a cue, and the chapter's stress test from [N3-STRESS-TESTS.md](../N3-STRESS-TESTS.md).
+The same aim as Geometry III (Batch 24): difficult problems with exact answers, chosen for the idea they teach, from the whole archive and our own problems. AUTHORING-STANDARD §12.2 states the Number Theory test: a modular restriction must lead to a complete list or a valid obstruction. Each packet records what the reader can now establish beyond N2, what the reader must decide without a cue, and the chapter's stress test from [N3-STRESS-TESTS.md](../history/N3-STRESS-TESTS.md).
 
 ## How each chapter is made
 

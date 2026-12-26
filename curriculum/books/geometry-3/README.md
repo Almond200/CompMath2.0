@@ -4,7 +4,7 @@
 
 **TEXTBOOK G3 · 12 teaching chapters · 81 concept sections**
 
-**CR-11 (approved by the owner on 2026-12-17; written by 2026-12-22 and live in the app since 2026-12-23).** [Audit and G2 boundary](../../G3-AUDIT.md) · [Architecture, prerequisites and acceptance](../../G3-ARCHITECTURE.md) · [Stress tests](../../G3-STRESS-TESTS.md) · [Lesson plans and acceptance problems](../../G3-PILOTS.md)
+**CR-11 (approved by the owner on 2026-12-17; written by 2026-12-22 and live in the app since 2026-12-23).** [Audit and G2 boundary](../../history/G3-AUDIT.md) · [Architecture, prerequisites and acceptance](../../history/G3-ARCHITECTURE.md) · [Stress tests](../../history/G3-STRESS-TESTS.md) · [Lesson plans and acceptance problems](../../history/G3-PILOTS.md)
 
 **Volume direction.** Advance both the mathematics students can justify and their independence in choosing and combining it. Treat the fourteen approved Geometry II chapters as prerequisites. Use exact-answer problems from varied sources and original tasks, with proof where a construction, branch or extremum needs justification.
 

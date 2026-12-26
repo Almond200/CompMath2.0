@@ -1,6 +1,6 @@
 # Batch 30 · Number Theory I
 
-On December 23 the owner asked Claude to write the last two books of Volume I: Number Theory I, then Combinatorics & Probability I. Later that day the owner gave the second book to a separate Claude Duet task ([Batch 31](B31-combinatorics-i.md)), so this batch is Number Theory I alone. The plan is the one approved in CR-13 and completed in [CR-17](../FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
+On December 23 the owner asked Claude to write the last two books of Volume I: Number Theory I, then Combinatorics & Probability I. Later that day the owner gave the second book to a separate Claude Duet task ([Batch 31](B31-combinatorics-i.md)), so this batch is Number Theory I alone. The plan is the one approved in CR-13 and completed in [CR-17](../history/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
 
 ## What the student is training for
 

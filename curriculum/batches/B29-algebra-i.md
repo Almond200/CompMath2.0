@@ -1,6 +1,6 @@
 # Batch 29 · Algebra I
 
-On December 22 the owner asked Claude to write Geometry I and then Algebra I ("finish G1 and then finish A1"). Geometry I is [Batch 28](B28-geometry-i.md). The plan is the one approved in CR-13 and completed in [CR-17](../FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
+On December 22 the owner asked Claude to write Geometry I and then Algebra I ("finish G1 and then finish A1"). Geometry I is [Batch 28](B28-geometry-i.md). The plan is the one approved in CR-13 and completed in [CR-17](../history/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
 
 ## What the student is training for
 

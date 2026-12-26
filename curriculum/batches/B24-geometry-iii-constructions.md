@@ -24,7 +24,7 @@ G3.4–6 compare transformations, trigonometry and coordinates. G3.7–9 develop
 
 ## Status
 
-- The owner approved [CR-11](../G3-ARCHITECTURE.md) on 2026-12-17. Drafting resumes in plan order.
+- The owner approved [CR-11](../history/G3-ARCHITECTURE.md) on 2026-12-17. Drafting resumes in plan order.
 - G3.1 written and verified in preview, reviewed by Claude on 2026-12-17. See [packet](../packets/G3.1.md).
 - G3.2 written and verified in preview by Claude on 2026-12-17 (seven sections, 15 Examples, 20 Practice, 18 Review, 8 Challenge). See [packet](../packets/G3.2.md).
 - G3.3 written and verified in preview by Claude on 2026-12-17 (nine sections, 15 Examples, 20 Practice, 17 Review, 5 Challenge). See [packet](../packets/G3.3.md).

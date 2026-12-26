@@ -208,6 +208,7 @@ js/geo-interactive.js          draggable geometry widgets
 js/search-semantic.js          semantic channel (loads js/data/search-vectors.*)
 js/data/built-in-lists.js      curated study lists: routes, configurations, curiosities
 js/data/connected.js           the Connected formulas rows on broad cards
+docs/history/                  records of finished work: old plans, changelog, audits and settled questions
 archive/old-textbooks/         the thirteen earlier textbooks, kept but not loaded by the app
 lab/                           experimental pages (formula web, quiz, flashcards, topic tree) + their shared loader
 tools/build-search-index.py    offline: rebuilds the embeddings and glossary
@@ -230,6 +231,8 @@ tools/check-topic-tree.js      the tree is well formed, every card has a home, p
 tools/check-statements.py      every statement key and figure resolves, the credit header is present
 tools/find-duplicate-forms.py  lists formulas stated on two cards (a report for rule 17)
 tools/jsc-node                 stands in for macOS jsc under Node, for the JS checks
+tools/check-md-links.cjs       every link between the Markdown files leads to a file and a heading that exist
+tools/old/                     scripts from finished work, not part of any check
 tools/gates.sh                 runs every gate above but check-labels, in order, stopping at the first failure
 tools/bump-versions.py         bumps ?v= in index.html for changed files (--changed) and syncs the lab pages
 tools/check-pages.js           browser check of pages: KaTeX errors, broken links, overflow, at 1280 and 375, light and dark

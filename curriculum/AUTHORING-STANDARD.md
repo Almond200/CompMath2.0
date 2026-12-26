@@ -44,7 +44,7 @@ A new-idea section usually moves through these stages. They are a progression, n
 
 ## 4. Volumes
 
-- **Volume I.** [Start from the basics and finish with independent use](TIER-I.md). Build the model in words before giving a formula. Derive the rule, practice it directly, change a condition and remove the method cue. Include an unfamiliar mixed task that needs only elementary mathematics. Require a reason for the first choice and a check on the answer. Revisit the skill in a different setting on the [volume assessment](TIER-I-ASSESSMENTS.md).
+- **Volume I.** [Start from the basics and finish with independent use](history/TIER-I.md). Build the model in words before giving a formula. Derive the rule, practice it directly, change a condition and remove the method cue. Include an unfamiliar mixed task that needs only elementary mathematics. Require a reason for the first choice and a check on the answer. Revisit the skill in a different setting on the [volume assessment](TIER-I-ASSESSMENTS.md).
 - **Volume II.** Derive the tools, establish their conditions, compare representations, use them in non-routine problems from a recognisable family.
 - **Volume III.** Remove method labels gradually; compare at least two strategies when it teaches something; ask for the first useful step; require verification of the exact answer.
 
@@ -191,7 +191,7 @@ In practice: each section's Examples are mostly contest problems or competition-
 
 ### 12.1 From Geometry II to Geometry III (owner, 2026-12-14)
 
-Use the [G2 boundary map](G3-AUDIT.md) to check what readers already know. The [proposed G3 architecture](G3-ARCHITECTURE.md) gives the individual prerequisites and the evidence to collect for chapter review.
+Use the [G2 boundary map](history/G3-AUDIT.md) to check what readers already know. The [proposed G3 architecture](history/G3-ARCHITECTURE.md) gives the individual prerequisites and the evidence to collect for chapter review.
 
 Geometry II builds a toolkit and shows what each tool can do. Geometry III develops **mathematical depth** and **independent problem solving** together. Plan for both in every chapter. A high difficulty rating alone establishes neither. The aim is to solve unfamiliar, difficult problems with exact answers. Contest names indicate a rough level of difficulty. Choose freely across the archive and write original problems where they teach the idea better.
 
@@ -199,9 +199,9 @@ Geometry II builds a toolkit and shows what each tool can do. Geometry III devel
 
 **Independent problem solving.** Identify what the reader must decide without a cue. Work backward from the target to an intermediate result worth creating. Give students room to propose a construction before revealing it in a heading, diagram or set of choices. Compare plausible routes on the same data. Show which unknowns each introduces, which conditions it uses and what change to the givens could make the other route preferable. After initial direct practice, remove the cues. Keep later problems mixed and unlabeled, with solution-only constructions in the solution.
 
-**Transfer.** Begin with an obstruction, ask for a prediction and derive the new relationship. After a direct application change a hypothesis, then remove the method cue and revisit the decision later with a different target. Record whether G2 already suffices, a new result is needed or distinct G3 methods compete. Use the [G3 assessment roles](G3-ARCHITECTURE.md#chapter-acceptance--both-tests-must-pass) to track Mixed items in the packet without revealing a technique to the reader.
+**Transfer.** Begin with an obstruction, ask for a prediction and derive the new relationship. After a direct application change a hypothesis, then remove the method cue and revisit the decision later with a different target. Record whether G2 already suffices, a new result is needed or distinct G3 methods compete. Use the [G3 assessment roles](history/G3-ARCHITECTURE.md#chapter-acceptance--both-tests-must-pass) to track Mixed items in the packet without revealing a technique to the reader.
 
-**Evidence in the packet.** For a direct task and a later unlabeled one, record the earliest sufficient tools and any cue that disclosed the key step. Use the [G3 reasoning rubric](G3-PILOTS.md#reading-the-work) to distinguish selection, derivation, validity and transfer. Give full credit for a sound short solution from G2. If it bypasses the new claim, use another task to assess that claim. Keep student observations separate from author predictions and automated answer checks.
+**Evidence in the packet.** For a direct task and a later unlabeled one, record the earliest sufficient tools and any cue that disclosed the key step. Use the [G3 reasoning rubric](history/G3-PILOTS.md#reading-the-work) to distinguish selection, derivation, validity and transfer. Give full credit for a sound short solution from G2. If it bypasses the new claim, use another task to assess that claim. Keep student observations separate from author predictions and automated answer checks.
 
 **Example of the progression.** G2.12 explains how a rotation joins separated lengths. In G3.1.4, decide which length to keep fixed and which two endpoints must coincide. Both senses of a turn can produce an equilateral triangle. Only one produces the chosen correspondence. Then check whether cyclicity supplies an even shorter route. In G3.1.5, the problem gives no instruction to rotate and a different representation may win.
 
@@ -214,7 +214,7 @@ A chapter that only raises the difficulty of familiar exercises still needs math
 
 ### 12.2 Applying the standard across Volume III
 
-Before writing, use the [four-book plan](VOLUME-III.md) to check the strongest earlier lesson, including its Review and Challenge problems. Give each proposed result a reason to exist and a derivation. State the independent decision students will have to make when the cue disappears. In Algebra, an elimination test must recover admissible inputs. In Number Theory, a modular restriction must lead to a complete list or a valid obstruction. In Combinatorics & Probability, a state must preserve the correct counts or weights. For Geometry see §12.1.
+Before writing, use the [four-book plan](history/VOLUME-III.md) to check the strongest earlier lesson, including its Review and Challenge problems. Give each proposed result a reason to exist and a derivation. State the independent decision students will have to make when the cue disappears. In Algebra, an elimination test must recover admissible inputs. In Number Theory, a modular restriction must lead to a complete list or a valid obstruction. In Combinatorics & Probability, a state must preserve the correct counts or weights. For Geometry see §12.1.
 
 Stress-test each chapter on an actual competition problem and on a changed case designed to defeat an unjustified shortcut. Compare plausible routes, record a shorter Volume II solution if it works, and reserve an unfamiliar problem for delayed transfer. Collect separate evidence of mathematical advancement and independent choice. An answer check establishes neither on its own. Keep author diagnostics out of student-facing headings and exercise labels.
 

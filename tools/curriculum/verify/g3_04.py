@@ -102,7 +102,7 @@ k,th=symbols("k theta",positive=True)
 M=Matrix([[k*cos(th),-k*sin(th)],[k*sin(th),k*cos(th)]])
 assert simplify((eye(2)-M).det()-(1-2*k*cos(th)+k**2))==0
 V["c-det"]=1-2*F(1,2)*cos(pi/2)+F(1,4)
-# the ordered segment check of PROGRESSION.md
+# the ordered segment check of curriculum/history/PROGRESSION.md
 A,B,C,D=P(0,0),P(2,0),P(1,1),P(1,5)
 S1,S2=center(A,B,C,D),center(A,B,D,C)
 assert S1==P(F(-1,5),F(3,5)) and S2==P(F(11,5),F(3,5))

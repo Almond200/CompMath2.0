@@ -2,9 +2,9 @@
 
 **Status (2026-12-25): finished and in use.** The tree has 457 nodes in 28 areas, 314 of them leaves. Every problem of the archive is filed in it except 77 outside it on purpose (calculus, physics and trivia questions of mixed rounds). 755 of the 793 cards have a home node; the other 38 are general methods. Practice, the problem pages, the topic pages and the contest profiles all use it.
 
-- *How a problem is filed:* "How problems get their nodes" below, and the full procedure in [PLAN-HISTORY.md](PLAN-HISTORY.md), "The tagging pass (T3)".
+- *How a problem is filed:* "How problems get their nodes" below, and the full procedure in [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md), "The tagging pass (T3)".
 - *The app keeps no calculus* (owner, 2026-11-17): the area `alg.calc`, added on 2026-11-13, was removed with its problems.
-- *Records:* the sections on pruning and regrouping, the test filings and "Steps" describe work that is done; their counts are of their dates. The later reviews are in AUDITS.md: [tree finalization](AUDITS.md#tree-finalization-after-the-full-tagging-pass), [repair log](AUDITS.md#tree-repair-log), [depth and practice capacity](AUDITS.md#tree-depth-and-practice-capacity), [tree-only Practice](AUDITS.md#tree-only-practice-a-topic).
+- *Records:* the sections on pruning and regrouping, the test filings and "Steps" describe work that is done; their counts are of their dates. The later reviews are in AUDITS.md: [tree finalization](docs/history/audits/topic-tree.md#tree-finalization-after-the-full-tagging-pass), [repair log](docs/history/audits/topic-tree.md#tree-repair-log), [depth and practice capacity](docs/history/audits/topic-tree.md#tree-depth-and-practice-capacity), [tree-only Practice](docs/history/audits/topic-tree.md#tree-only-practice-a-topic).
 
 ## Why
 
@@ -29,7 +29,7 @@ Before T4, Practice a topic offered every card name and keyword as a topic. That
 
 ## How problems get their nodes
 
-`js/data/topic-tree.js` is generated from this file by `tools/build-topic-tree.py`, every card's home is in `js/data/topic-homes.js`, and `tools/check-topic-tree.js` is the gate (CONVENTIONS §15). The procedure for filing a problem is in `PLAN-HISTORY.md`, "The tagging pass (T3)".
+`js/data/topic-tree.js` is generated from this file by `tools/build-topic-tree.py`, every card's home is in `js/data/topic-homes.js`, and `tools/check-topic-tree.js` is the gate (CONVENTIONS §15). The procedure for filing a problem is in `docs/history/PLAN-HISTORY.md`, "The tagging pass (T3)".
 
 - **Read proposals from cards.** Subject-specific cards have home nodes; general methods may have no home. A problem’s cards suggest nodes, but the written best route and the problem’s subject decide the filing. Never accept a most-cited node without reading the problem.
 - **Fill the rest by reading.** A problem with no card tag, or whose cards are all general methods (casework, complementary counting), is filed by reading its statement and solution.
@@ -73,11 +73,11 @@ Retired empty wrappers: `alg.word` (children distributed among `alg.arithmetic`,
 
 This changes 486 nodes to 482 and 31 areas to 28, preserving all 337 leaves. The builder, gate and audit now follow explicit parents rather than inferring ancestry from id prefixes; regression checks enforce valid moves, roots, cycles, subjects, depth and nonredundant filings. The experimental viewer already derives its hierarchy from indentation. The later geometry and semantic leaf pruning are complete in AUDITS.md (Tree repair log).
 
-Further targeted reviews: [Accuracy review 1: common tree labels](AUDITS.md#accuracy-review-1-common-tree-labels) records the four common-label pools; [Accuracy review 2: geometry and progression controls](AUDITS.md#accuracy-review-2-geometry-and-progression-controls) records area/spatial/right-triangle and progression controls. [Accuracy review 3: progressions, solids and transformations](AUDITS.md#accuracy-review-3-progressions-solids-and-transformations) adds AP cofilings, nets/polyhedra and mixed-transformation controls. Heron is retired as a problem kind; its cards survive at Triangle area.
+Further targeted reviews: [Accuracy review 1: common tree labels](docs/history/audits/topic-tree.md#accuracy-review-1-common-tree-labels) records the four common-label pools; [Accuracy review 2: geometry and progression controls](docs/history/audits/topic-tree.md#accuracy-review-2-geometry-and-progression-controls) records area/spatial/right-triangle and progression controls. [Accuracy review 3: progressions, solids and transformations](docs/history/audits/topic-tree.md#accuracy-review-3-progressions-solids-and-transformations) adds AP cofilings, nets/polyhedra and mixed-transformation controls. Heron is retired as a problem kind; its cards survive at Triangle area.
 
 ## Semantic repairs (owner-authorized)
 
-[Tree repair log](AUDITS.md#tree-repair-log) records the per-problem decisions and every affected card home. The first batch leaves 479 nodes. Retired ids: `alg.eq.system.combine` and `alg.eq.system.sub` → `alg.eq.system`; `alg.fn.feq.sub` → `alg.fn.feq`. Literal wrong-kind filings move separately to their actual subjects. Retired ids are never reused. Historical test filings below are not current assignments.
+[Tree repair log](docs/history/audits/topic-tree.md#tree-repair-log) records the per-problem decisions and every affected card home. The first batch leaves 479 nodes. Retired ids: `alg.eq.system.combine` and `alg.eq.system.sub` → `alg.eq.system`; `alg.fn.feq.sub` → `alg.fn.feq`. Literal wrong-kind filings move separately to their actual subjects. Retired ids are never reused. Historical test filings below are not current assignments.
 
 ## The four trees
 

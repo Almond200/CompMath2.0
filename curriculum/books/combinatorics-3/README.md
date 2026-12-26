@@ -12,7 +12,7 @@
 
 **Instructional approach.** Each chapter develops a problem family through small examples, a reusable representation and increasingly subtle variations. Use proofs to establish a counting model and avoid overcounting.
 
-**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../VOLUME-III.md) · [Worked diagnostics and competition checks](../../C3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All chapters are written, and they are live in the app.
+**Architecture approved by the owner on 2026-12-17 (CR-12).** [Series plan and acceptance criteria](../../history/VOLUME-III.md) · [Worked diagnostics and competition checks](../../history/C3-STRESS-TESTS.md). Each chapter opens with its prerequisite audit. Each section lists dependencies and the argument or decision to develop. All chapters are written, and they are live in the app.
 
 ## Chapter contents
 
