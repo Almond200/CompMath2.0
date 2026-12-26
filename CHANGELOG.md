@@ -2,6 +2,10 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**No outline left behind after a click (Claude, 2026-12-26; asked for by the owner).** The blue outline is for the keyboard, but three cases slipped through. A dropdown kept it after a choice with the mouse, because dropdowns were left out of the rule that hides it. Arena's rating graph got one from the browser itself, which outlines any drawing that is clicked. And whatever was clicked last got it as soon as any key was pressed, even Shift. Now it comes back only when a key moves the focus: Tab, or an arrow key that lands on another control. Someone who uses the keyboard sees it as before. The rule is in CONVENTIONS §16, "The focus ring".
+
+In the See all popups of Quizzes and Flashcards, the search box and filter are now below the line under the title, as in Browse by Tag. On the page before a set, the slider is below its label, "Number of questions" or "Number of cards", and a pack's button reads "Start flashcards". The lines that explained the keys are gone; the keys still work.
+
 **Quizzes and Flashcards, polished (Claude, 2026-12-26; asked for by the owner).**
 - *After an answer* the cursor stays a normal arrow and nothing is outlined. The line under the explanation is plain text now; it was a button, so the first Enter could only outline it. Enter and Space go on.
 - *Keys:* flashcards have keys too: Space turns a card, left is Again, right is Got it. On the page before a set, Enter starts it.

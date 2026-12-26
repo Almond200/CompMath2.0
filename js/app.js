@@ -2019,10 +2019,19 @@
   }
 
   let toastTimer = null;
-  // A mouse or touch press never leaves a focus ring; any key brings keyboard focus rings back
-  // (owner, 2026-12-14). The CSS hides :focus-visible while the root carries data-pointer.
+  // A mouse or touch press never leaves a focus ring (owner, 2026-12-14). The CSS hides :focus-visible while the root
+  // carries data-pointer. The rings come back once a key moves the focus: Tab, or an arrow, Home or End that lands on
+  // another control. Any other key, such as Enter after a click or Shift in a shortcut, does not outline what was
+  // clicked (owner, 2026-12-26).
   document.addEventListener("pointerdown", () => { document.documentElement.dataset.pointer = ""; }, true);
-  document.addEventListener("keydown", e => { if (!e.metaKey && !e.ctrlKey && !e.altKey) delete document.documentElement.dataset.pointer; }, true);
+  document.addEventListener("keydown", e => {
+    if (e.metaKey || e.ctrlKey) return;
+    if (e.key === "Tab") delete document.documentElement.dataset.pointer;
+    else if (/^(Arrow|Home$|End$)/.test(e.key)) {
+      const before = document.activeElement;
+      setTimeout(() => { if (document.activeElement !== before) delete document.documentElement.dataset.pointer; });
+    }
+  }, true);
 
   // Hover labels (owner, 2026-12-14): a control's title shows in the app's own label, the look of
   // the textbook rail's chapter labels, rather than the browser's plain one. The title moves to
