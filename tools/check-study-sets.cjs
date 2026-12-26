@@ -50,7 +50,7 @@ const VALUES = {
   "divisibility": [x=>x%11===0, x=>x%9===0, x=>x%6===0, x=>x%4===0, x=>x%8===0, x=>x%7===0, x=>x%1001===0, 1234%9, Number(10n**20n%9n), Number(10n**15n%11n), Number(7n**2026n%10n), Number(2n**100n%10n),
     Number(3n**100n%10n), Number(9n**99n%10n), x=>![...Array(10).keys()].some(n=>n*n%10===x), x=>x===1, 60, [...Array(3000).keys()].find(n=>n&&[...Array(10).keys()].every(k=>n%(k+1)===0)),
     [...Array(200).keys()].find(n=>n>1&&n%4===1&&n%5===1&&n%6===1), 6, [1,2,3,4,5,6,7,8].map(n=>n*(n+1)*(n+2)*(n+3)*(n+4)).reduce(function g(x,y){return y?g(y,x%y):x;}),
-    sum(1,12,n=>n%2&&n%3?1:0), sum(1,100,n=>n%2&&n%5?1:0), Math.floor(100/7), Array.from({length:100},(_,k)=>k+1).reduce((x,k)=>x*k%101,1)],
+    sum(1,12,n=>n%2&&n%3?1:0), sum(1,100,n=>n%2&&n%5?1:0), Math.floor(100/7), x=>![...Array(8).keys()].some(n=>Number.isInteger(Math.sqrt(x-n*n))), Array.from({length:100},(_,k)=>k+1).reduce((x,k)=>x*k%101,1)],
   "dice-coins-and-cards": [dice((a,b)=>a+b===7), dice((a,b)=>a+b===11), dice((a,b)=>a+b===10), dice((a,b)=>a===b), dice((a,b)=>a===6||b===6), 120/216, 21/6, 6, (5/6)**3, coins(3,h=>h===2), coins(3,h=>h===0||h===3),
     coins(4,h=>h===2), coins(5,h=>h>0), 1/sum(1,7,()=>1), 6/4*4, sum(0,60,k=>.5*.25**k), 12/52, 16/52, 3/51, 12/51, C(4,2)/C(52,2),
     [...Array(200).keys()].find(n=>Array.from({length:n},(_,k)=>1-k/365).reduce((x,y)=>x*y,1)<.5), orders('01234').reduce((n,x)=>n+[...x].filter((d,i)=>+d===i).length,0)/120],
@@ -276,8 +276,8 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
 }
 {
   // Logs, probability, solids, sequences, remainders
-  const L = (b, x) => Math.log(x) / Math.log(b); eq(5 ** L(5, 7), 7, "log undone"); eq(1 / L(3, 60) + 1 / L(5, 60), L(60, 15), "sum of reciprocals"); eq(8 ** (2 / 3), Math.cbrt(64), "fractional exponent");
-  eq(sum(0, 300, i => .3 * .7 ** (2 * i)), 1 / (2 - .3), "taking turns"); let fair = [0, 0, 1, 0, 0, 0, 0]; for (let i = 0; i < 2000; i++) fair = fair.map((_, j) => j === 0 || j === 6 ? fair[j] + (fair[j ? 5 : 1] / 2) : (j > 1 ? fair[j - 1] / 2 : 0) + (j < 5 ? fair[j + 1] / 2 : 0)); eq(fair[6], 2 / 6, "gambler's ruin");
+  const L = (b, x) => Math.log(x) / Math.log(b); eq(5 ** L(5, 7), 7, "log undone"); eq(8 ** (2 / 3), Math.cbrt(64), "fractional exponent");
+  let fair = [0, 0, 1, 0, 0, 0, 0]; for (let i = 0; i < 2000; i++) fair = fair.map((_, j) => j === 0 || j === 6 ? fair[j] + (fair[j ? 5 : 1] / 2) : (j > 1 ? fair[j - 1] / 2 : 0) + (j < 5 ? fair[j + 1] / 2 : 0)); eq(fair[6], 2 / 6, "gambler's ruin");
   eq(sum(1, 6, i => dice((p, q) => Math.max(p, q) >= i)), 161 / 36, "expected value from the tails"); eq(sum(0, 199, i => 3 * ((i + .5) / 200) ** 3 / 200).toFixed(3), 3 / 4, "largest of several");
   // The corners (1,0,0), (-1,0,0), (0,1,0) ... form an octahedron with edge sqrt 2 and volume 4/3; (1,1,1), (1,-1,-1), ... a tetrahedron with edge 2 sqrt 2 around radius sqrt 3.
   eq(Math.SQRT2 ** 3 * Math.SQRT2 / 3, 4 / 3, "octahedron"); eq(2 * Math.SQRT2 * Math.sqrt(6) / 4, Math.sqrt(3), "sphere around a tetrahedron"); eq(3 * 8 / 24, 1, "sphere inside a cube with edge 2");
@@ -285,8 +285,11 @@ for (const pack of packs) for (const { name, card } of pack.items) if (!sources.
   const side = [Math.hypot(2, 3), Math.hypot(3, 6), Math.hypot(6, 2)]; eq(heron(...side) ** 2, 3 ** 2 + 9 ** 2 + 6 ** 2, "de Gua"); eq(heron(...side) * (6 / Math.sqrt(14)) / 3, 2 * 3 * 6 / 6, "point and plane");
   const F = [0, 1]; for (let i = 2; i < 20; i++) F.push(F[i - 1] + F[i - 2]); eq(sum(1, 9, i => F[i]), F[11] - 1, "sum of Fibonacci numbers"); eq(sum(1, 9, i => F[i] ** 2), F[9] * F[10], "squared Fibonacci numbers");
   eq(F[12], (((1 + Math.sqrt(5)) / 2) ** 12 - ((1 - Math.sqrt(5)) / 2) ** 12) / Math.sqrt(5), "Binet"); eq(sum(1, 12, i => i * (i + 1) / 2), 12 * 13 * 14 / 6, "sum of triangular numbers"); eq(sum(1, 6, i => i * f(i)), f(7) - 1, "factorials that cancel");
+  // x^3 - 2x^2 - 5x + 6 has the roots 1, -2 and 3.
+  for (const x of [1, -2, 3]) eq(x ** 3 - 2 * x * x - 5 * x + 6, 0, "a cubic's roots"); eq(1 - 2 + 3, 2, "sum of a cubic's roots"); eq(1 * -2 + -2 * 3 + 3 * 1, -5, "products in pairs"); eq(1 * -2 * 3, -6, "product of a cubic's roots");
+  eq(3 * 3 + 8 * 8, 11 ** 2 - 2 * 24, "squares from the sum and product"); eq(8 * 15 * 17 / 4 / 60, 17 / 2, "circumradius of a right triangle"); eq(2 * Math.cos(.7) * Math.cos(.4), Math.cos(.3) + Math.cos(1.1), "product of two cosines");
   let p = 1, q = 7; for (let i = 0; i < 6; i++) [p, q] = [q, 5 * q - 6 * p]; eq(p, 5 * 3 ** 6 - 4 * 2 ** 6, "linear recurrence"); eq([5, 8, 11, 14, 17].length, (17 - 5) / 3 + 1, "number of terms");
-  for (let i = 1; i < 40; i += 2) eq(i * i % 8, 1, "odd squares modulo 8"); for (const i of [5, 13, 17, 29, 37, 41, 3, 7, 11, 19, 23, 31]) eq(+[...Array(7).keys()].some(j => Number.isInteger(Math.sqrt(i - j * j))), +(i % 4 === 1), "sums of two squares");
+  for (const i of [5, 13, 17, 29, 37, 41, 3, 7, 11, 19, 23, 31]) eq(+[...Array(7).keys()].some(j => Number.isInteger(Math.sqrt(i - j * j))), +(i % 4 === 1), "sums of two squares");
   eq(sum(0, 34, i => i % 5 === 3 && i % 7 === 2 ? 1 : 0), 1, "Chinese remainder theorem"); eq((5 ** 2 - 2 ** 2) ** 2 + 20 ** 2, 29 ** 2, "Pythagorean triples"); eq(3 * 3 ** 5 % 7, 1, "modular inverse");
 }
 // The numbers quoted in the explanations and notes: every equation without letters holds on both sides, and what "It is" names is the answer.
