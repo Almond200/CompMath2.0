@@ -951,7 +951,12 @@ window.AppContestPages = function (app) {
     if (p.alternateStrategy) solutions.push({ text: chainTextHtml(p.alternateStrategy), cards: p.alternateCards });
     const routes = solutions.map(({ text, cards }) => `<div class="chain-solution">${text}${chainCardsHtml(cards)}</div>`).join("");
     return `<div class="chain-duo">${chainSec("Topic", topicTreeHtml(p))}${chainSec("Difficulty", difficultyHtml(p))}</div>
-        ${chainSec("Brief solution(s)", `${official}${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
+        ${chainSec("Brief solution(s)", `${official}${bookSolutionHtml(p)}${ownFigureHtml(p)}${routes}${afterChain}`)}${includeStudy ? studyMoreHtml(p) : ""}`;
+  }
+  // A problem worked in the textbooks is solved there step by step; the link opens the page at the problem.
+  function bookSolutionHtml(p) {
+    const at = p.textbookPlace && Textbooks.solvedAt(p.textbookPlace);
+    return at ? `<p class="chain-strategy chain-book">Full solution in the textbook: <a class="chain-study-link" href="${at.href}" data-cp-anchor="${at.anchor}"${at.code ? ` data-lesson-preview="${at.code}"` : ""}>${escapeAttr(at.b.title)} · ${mathHtml(at.title)}${at.code ? ` <span class="chain-study-l">${at.code}</span>` : ""}</a></p>` : "";
   }
   // Study a concept more (owner, 2026-11-01): under the three columns, one link per card the problem
   // uses, to the textbook section that teaches that card. An AIME problem prefers Volume II, then III;
@@ -1016,7 +1021,9 @@ window.AppContestPages = function (app) {
   function studyMoreHtml(p) {
     const aime = /AIME/.test(p.ref || p.cname || "");
     const ids = [...new Set([...p.cards, ...p.alternateCards])];
-    const lessons = ids.map(fid => lessonForCard(fid, aime)).filter(Boolean);
+    // The section that solves the problem is already linked beside the solution.
+    const solved = String(p.textbookPlace).split("#")[0];
+    const lessons = ids.map(fid => lessonForCard(fid, aime)).filter(x => x && x.code !== solved);
     const links = [...new Set(lessons.map(studyLessonLink))];
     return links.length ? `<div class="chain-study"><h4 class="chain-study-h">Study a concept more</h4><div class="chain-study-links">${links.join("")}</div></div>` : "";
   }
@@ -1025,11 +1032,11 @@ window.AppContestPages = function (app) {
     const chain = { pattern: [], method: [], formula: [] };
     cards.forEach(fid => chain[kindOf(BY_ID[fid].formula)].push(fid));
     const chainChip = fid => `<a class="related-item" href="#/f/${fid}">${BY_ID[fid].formula.name}</a>`;
-    const chainCol = (label, ids, empty) => `<div class="chain-col"><div class="chain-label">${label}</div><div class="chain-cards">${ids.length ? ids.map(chainChip).join("") : `<span class="chain-empty">${empty}</span>`}</div></div>`;
+    const chainCol = (label, ids) => `<div class="chain-col"><div class="chain-label">${label}</div><div class="chain-cards">${ids.length ? ids.map(chainChip).join("") : `<span class="chain-empty">&mdash;</span>`}</div></div>`;
     return `<div class="chain-grid">
-      ${chainCol("Pattern", chain.pattern, "Not classified yet")}
-      ${chainCol("Method", chain.method, "Not classified yet")}
-      ${chainCol("Formulas", chain.formula, "&mdash;")}
+      ${chainCol("Pattern", chain.pattern)}
+      ${chainCol("Method", chain.method)}
+      ${chainCol("Formulas", chain.formula)}
     </div>`;
   }
   function chainBoxHtml(p, preview) {

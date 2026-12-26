@@ -36,7 +36,8 @@
         get strategy() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[0] || ""; },
         get alternateStrategy() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[1] || ""; },
         get hints() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[2] || []; },
-        get gradingNote() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[3] || ""; }
+        get gradingNote() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[3] || ""; },
+        get textbookPlace() { return root.MATH_PROBLEM_SOLUTIONS?.[slug]?.[4] || ""; }
       };
       bySlug[slug] = problem;
       // Historical addresses and saved sets continue to refer to their original appearance.

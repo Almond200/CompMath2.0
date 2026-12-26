@@ -946,6 +946,15 @@
     return codes.get(code);
   }
 
+  // Where a book solves a contest problem (tools/build-problem-catalog.cjs): "A1.4.1#ex-09", or
+  // "algebra-1#r-19q" in the volume's own review set.
+  function solvedAt(place) {
+    const [page, id] = String(place).split("#");
+    const volume = root.MATH_CURRICULUM_SHELF.books.find(b => b.id === page);
+    const at = volume ? { b: volume, code: "", title: root.MATH_TEXTBOOK_SUMMARY.books[page].review, href: `${contentsHash(volume)}/back/review` } : byCode(page);
+    return at ? { ...at, anchor: "cp-" + id } : null;
+  }
+
   // ---------- the files a page needs ----------
   const fileOf = ch => ch.id.toLowerCase().replace(/\.(\d)$/, ".0$1");
   const missing = (b, unit) => root.AppAssets.missingTextbook(b.id, unit);
@@ -964,6 +973,13 @@
   const loadBook = b => Promise.all(wholeBook(b).map(root.AppAssets.loadAsset));
 
   let pendingAnchor = null, pendingFlash = false;
+  // A link into a book from another page (a problem's full solution) opens at its target. It is read
+  // here because the books' own clicks are only listened for once a book has been opened.
+  root.document?.addEventListener("click", e => {
+    const into = e.target.closest?.("a[data-cp-anchor]");
+    if (!into || into.closest(".cp-root") || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    pendingAnchor = into.dataset.cpAnchor; pendingFlash = true;
+  });
   let reviewTrip = null;
   // A page counts as visited, and Continue leads back to it, once it has been open for this long, one of
   // its problems is answered or a proof is begun on it. A quick look at another section leaves Continue where the work was.
@@ -1736,7 +1752,7 @@
     });
   }
 
-  root.Textbooks = { parse, redirect, byCode, needs, use, render, previewHtml, progress, shelfHtml, coverHtml, contentsHash, continueIn, pageLabel, pageCount, volumeOf, STORE,
+  root.Textbooks = { parse, redirect, byCode, solvedAt, needs, use, render, previewHtml, progress, shelfHtml, coverHtml, contentsHash, continueIn, pageLabel, pageCount, volumeOf, STORE,
     // For tools/curriculum/check-matter.cjs and tests/textbook-search.cjs.
     matter: { resolveLoc, indexLocations, labelsOf, unitsOf, matterUnits }, search: { book: searchBook, entries: searchEntries, rank: searchRank, norm, word: searchWordScore, acronyms: searchAcronyms } };
 })(window);
