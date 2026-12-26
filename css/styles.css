@@ -95,6 +95,8 @@ html[data-text="larger"] { --tx: 1.3; }
 :where(a), :where(a:visited) { color: var(--accent); }
 /* A card's name in running text, on hover (CONVENTIONS, "Links"). */
 :root { --link-hover: color-mix(in srgb, var(--accent) 60%, var(--text)); }
+/* The gray behind a small icon button without a border, on hover (CONVENTIONS, "Color on hover"). */
+:root { --icon-hover: color-mix(in srgb, var(--text) 10%, transparent); }
 
 /* Light theme — toggled via data-theme="light" on <html>. Everything is driven
    by these variables, so only the palette changes. */
@@ -1255,14 +1257,17 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .star-btn {
   background: none;
   border: none;
+  border-radius: var(--r-2);
   color: var(--text-faint);
   font-size: var(--fs-xl);
   line-height: 1;
   cursor: pointer;
   padding: 0 2px;
-  transition: color 0.15s, transform 0.1s;
+  transition: color 0.15s;
 }
-.star-btn:hover { color: var(--gold); transform: scale(1.15); }
+.star-btn .ui-icon { transition: transform 0.1s; }
+.star-btn:hover { color: var(--gold); }
+.star-btn:hover .ui-icon { transform: scale(1.15); }
 .star-btn.starred { color: var(--gold); }
 
 /* ---------- At-a-glance diagrams on cards ---------- */
@@ -1514,7 +1519,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 .modal-head h3 { margin: 0; font-size: var(--fs-lg); }
 .modal-close {
   background: none; border: none; color: var(--text-dim);
-  font-size: var(--fs-5xl); line-height: 1; cursor: pointer; padding: 0 var(--sp-1);
+  font-size: var(--fs-5xl); line-height: 1; cursor: pointer;
 }
 .modal-close:hover { color: var(--text); }
 .settings-body { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 20px; }
@@ -2509,7 +2514,7 @@ body.is-landing .layout { max-width: none; }
 /* A bare ×, the height of the tags beside it (owner, 2026-10-31). */
 .lp-drawer-close { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 22px; padding: 0; border: none; border-radius: var(--r-2);
   background: none; color: var(--text-dim); font-size: var(--fs-3xl); line-height: 1; cursor: pointer; }
-.lp-drawer-close:hover { background: var(--bg-panel); color: var(--text); }
+.lp-drawer-close:hover { color: var(--text); }
 /* The card preview in a lesson's drawer: the card page's own drawing, at the drawer's width. */
 .lp-drawer .lp-drawer-head { margin-bottom: var(--sp-2); }
 .lp-preview { max-width: none; margin: 0; padding: 0; font-size: var(--fs-md); }
@@ -3128,7 +3133,7 @@ html[data-text="large"] .try-block .try-sub, html[data-text="large"] .detail-bod
    was recently opened in it (Formulas, Methods and Patterns have no main page). */
 .nav-space-head { position: relative; display: grid; grid-template-columns: auto auto 1fr; align-items: center; column-gap: 7px; }
 .nav-space-head .nsh-ask { grid-column: 1 / -1; }
-.nsh-info { padding: 0; border-radius: 50%; background: none;
+.nsh-info { padding: 0; border-radius: var(--r-2); background: none;
   font: italic 700 10.5px/14px Georgia, "Times New Roman", serif; color: var(--text-faint); cursor: pointer; text-align: center;
 }
 .nsh-info:hover, .nsh-info[aria-expanded="true"] { border-color: var(--space); color: var(--space); }
@@ -4031,7 +4036,7 @@ body[data-space="practice"] .sh-recent .hp-label { display: block; margin: 0 0 1
 .ge-row-tools { display: flex; gap: 2px; }
 .ge-ico { width: 24px; height: 24px; border: none; border-radius: var(--r-2); background: transparent; color: var(--text-faint);
   font: inherit; font-size: var(--fs-md); line-height: 1; cursor: pointer; }
-.ge-ico:hover:not([disabled]) { background: var(--bg-panel); color: var(--text); }
+.ge-ico:hover:not([disabled]) { color: var(--text); }
 .ge-ico[disabled] { opacity: var(--btn-disabled); cursor: not-allowed; }
 .ge-del:hover:not([disabled]) { color: var(--danger); }
 .ge-rename, .ge-note-input { width: 100%; box-sizing: border-box; font: inherit; font-size: var(--fs-md); color: var(--text); }
@@ -4279,8 +4284,14 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .nav-toggle .ui-icon { display: block; width: 20px; height: 20px; }
 .star-btn .ui-icon { display: block; width: 18px; height: 18px; }
 .modal-close, .ge-ico, .pl-new-btn { display: inline-flex; align-items: center; justify-content: center; }
-.modal-close { min-width: 24px; min-height: 24px; }
+/* 30px, for its gray on hover; the negative margins keep the header's height and the X's place. */
+.modal-close { width: 30px; height: 30px; margin: -3px -2px; padding: 0; border-radius: var(--r-3); }
 .modal-close .ui-icon { display: block; width: 18px; height: 18px; }
+/* A small icon button without a border gets the same gray behind it on hover (owner, 2026-12-26).
+   A new one joins this list. Only where a pointer can hover, so no gray stays behind after a tap. */
+@media (hover: hover) {
+  :is(.modal-close, .lp-drawer-close, .ge-ico, .tt-tw, .nsh-info, .star-btn, .cp-mark):is(button):hover:not(:disabled) { background: var(--icon-hover); }
+}
 .pv-nav .ui-icon { display: block; width: 20px; height: 20px; }
 .bk-arrow .ui-icon { display: block; width: 18px; height: 18px; }
 .bk-foot-a { display: inline-flex; align-items: center; }
@@ -4381,7 +4392,7 @@ dialog.app-confirm { inset-block: 0 12vh; }
 .tt-row.is-cur :is(.tt-name, .br-count) { color: var(--space-ink); }
 .tt-row.is-cur .tt-name { font-weight: 700; }
 .tt-tw { width: 22px; height: 22px; flex: none; display: inline-flex; align-items: center; justify-content: center; padding: 0; border: 0; border-radius: var(--r-2); background: none; color: var(--text-faint); cursor: pointer; }
-button.tt-tw:hover { background: var(--border); color: var(--text); }
+button.tt-tw:hover { color: var(--text); }
 .tt-tw svg { width: 12px; height: 12px; transition: transform 0.12s; }
 .tt-tw[aria-expanded="true"] svg { transform: rotate(90deg); }
 .tt-name { flex: 1; min-width: 0; padding: 5px 4px; font-size: var(--fs-ui); line-height: 1.3; color: var(--text); text-decoration: none; }
@@ -4762,7 +4773,6 @@ dialog.arena-study-dialog[open] { display: grid; grid-template-rows: auto minmax
 .arena-study-dialog-head { padding: 16px 20px 12px; border-bottom: 1px solid var(--border); }
 .arena-study-dialog-head > div:first-child { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); }
 .arena-study-dialog-head h2 { margin: 0; font-size: calc(var(--fs-3xl) * var(--tx)); }
-.arena-study-dialog-head button { margin: 0; }
 .arena-study-dialog-body { overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; padding: 0 20px 16px; }
 .arena-study-dialog-body > .arena-note { margin-top: var(--sp-4); }
 .study-filters { display: flex; flex-wrap: wrap; gap: var(--sp-2); }

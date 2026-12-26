@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Small icon buttons get a gray background on hover (Claude, 2026-12-26; asked for by the owner).** The X on every popup only turned darker. It now gets a soft gray square behind it, and so do the "i" beside a space's name and the star on a card. The buttons that already had a background (a problem's flag and stars, the X on a textbook's card preview, the list editor's icons, the topic tree's arrows) use the same gray instead of three different shades, some of which could hardly be seen. Icons with a border, such as the top bar's, are unchanged. No icon moved and no popup changed size. The rule is in CONVENTIONS §16, "Color on hover, focus and choice".
+
 **The app's icon is round (Claude, 2026-12-26; asked for by the owner).** `favicon.svg` is a dark circle with the gold sigma in its center, in place of a rounded square, which looked boxed in inside the round frame that Google puts around it. Google adds the pale ring itself, so the ring stays. Browser tabs use the same icon. Google shows the new one after it next visits the home page, which can take days or weeks.
 
 **A quick check of the day's new features, with two repairs (Claude, 2026-12-26; asked for by the owner).** The features of pull requests #833 to #848 were tried together in the app, in the orders a student might meet them: leaving a set halfway, reloading, two tabs, full storage, and importing the same file twice.

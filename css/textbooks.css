@@ -66,7 +66,7 @@
 .cp-mark svg { width: 14px; height: 14px; fill: currentColor; }
 .cp-mark-veryHard svg { width: 18px; height: 18px; }
 button.cp-mark { position: relative; min-width: 24px; min-height: 24px; justify-content: center; margin: -2px 0; padding: 0 5px; border: 0; border-radius: var(--r-2); background: none; font: inherit; cursor: pointer; }
-button.cp-mark:is(:hover, [aria-expanded="true"]) { background: var(--bg-card-hover); }
+button.cp-mark[aria-expanded="true"] { background: var(--icon-hover); }
 button.cp-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 @media (pointer: coarse) { button.cp-mark::after { content: ""; position: absolute; inset: -8px -5px; } }
 span.cp-mark { justify-content: center; width: 20px; margin-right: 4px; vertical-align: -3px; }
