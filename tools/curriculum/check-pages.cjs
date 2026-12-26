@@ -163,6 +163,11 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!/lc-right/.test(s.cls)) fail("a multiple-choice letter answer (lower case) is not accepted");
   await answer("p-ahsme59", "D"); s = await state("p-ahsme59");
   if (!/lc-wrong/.test(s.cls)) fail("a wrong letter is accepted");
+  // Something that isn't a letter is not a try, and the usual ways to write the letter count.
+  await answer("p-ahsme59", "12"); s = await state("p-ahsme59");
+  if (!/lc-unread/.test(s.cls)) fail("a value typed for a letter is graded: " + JSON.stringify(s));
+  for (const typed of ["C.", "(C)", "choice c"]) { await answer("p-ahsme59", typed); if (!/lc-right/.test((await state("p-ahsme59")).cls)) fail(`${typed} is not read as the letter C`); }
+  await answer("p-ahsme59", "D");
   // Editing a checked answer puts its verdict away, and the checked answer brings it back.
   await pg.fill('[data-cp-input="p-ahsme59"]', "C"); if (!(await state("p-ahsme59")).resHidden) fail("a verdict stays while the answer is edited");
   await pg.fill('[data-cp-input="p-ahsme59"]', "D"); if ((await state("p-ahsme59")).resHidden) fail("a checked answer's verdict does not come back");

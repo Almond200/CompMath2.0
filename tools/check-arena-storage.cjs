@@ -400,6 +400,7 @@ async function checkPoolAndSubmission(browser) {
     }
     return false;
   }));
+  await page.locator('#mq-toast.show',{hasText:'Time is up. Your rated set has been graded.'}).waitFor();
   await open('#/arena/review/' + expired.session.id);
   await page.getByText('Submitted when time ran out.',{exact:false}).waitFor();
   await page.locator('.practice-result-row').first().click();
