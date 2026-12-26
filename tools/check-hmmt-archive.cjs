@@ -93,7 +93,9 @@ for (const refs of sharedPapers) {
               `https://hmmt-archive.s3.amazonaws.com/tournaments/${year}/feb/${folder}/problems.pdf`,
               `https://hmmt-archive.s3.amazonaws.com/tournaments/${year}/feb/${folder}/solutions.pdf`
             ]);
-            assert.equal(await page.locator('.chain-strategy:not(.chain-official, .chain-book)').count(), 0);
+            // A brief solution shows exactly when the problem has one.
+            const written = !!context.window.MATH_PROBLEM_DB.find(p => p.ref === ref).strategy;
+            assert.equal(await page.locator('.chain-strategy:not(.chain-official, .chain-book)').count() > 0, written, ref);
             assert(await page.locator('.ptree-node.is-filed').count() >= 1);
             assert.match(await page.locator('.elo-box .elo-num').innerText(), /^\d+$/);
             const note = await page.locator('.chain-official-note').innerText();
@@ -111,7 +113,7 @@ for (const refs of sharedPapers) {
         }
       }
       assert.deepEqual(errors, []);
-      console.log(theme, width, 'official archive folders, three paper tabs, source links, empty strategies, ratings, tree filings and layout: passed');
+      console.log(theme, width, 'official archive folders, three paper tabs, source links, brief solutions, ratings, tree filings and layout: passed');
       await page.close();
     }
   } finally { await browser.close(); }
