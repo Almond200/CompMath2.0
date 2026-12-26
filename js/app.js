@@ -6759,7 +6759,7 @@
 
   // ---------- Lists as files (owner, 2026-11-08) ----------
   // Export saves one list as a small JSON file holding everything about it: name, description,
-  // cards in order, its sections and their descriptions, sections set aside by Ungroup, and its
+  // cards in order, its sections and their descriptions, hidden sections, and its
   // automatic grouping. Import, from the + beside Your lists, makes a new list from such a file,
   // exactly as it was; an exported Starred comes in as an ordinary list named Starred, beside the
   // one you have. (Sharing lists by link would need a server; see PLAN.)
@@ -6824,7 +6824,7 @@
   }
   function openListExport(l) {
     appDialog(`<h3>Export &ldquo;${escapeAttr(l.name)}&rdquo;</h3>
-      <p>Save this list as a file. Importing it, from the + beside Your lists on any device, brings back the list exactly: its cards, description, sections and their descriptions, including sections set aside by Ungroup.</p>
+      <p>Save this list as a file. Importing it, from the + beside Your lists on any device, brings back the list exactly: its cards, description, sections and their descriptions, even sections that are hidden.</p>
       <div class="app-confirm-actions"><button type="button" class="hp-btn" data-dlg="file">Download file</button></div>`, d => {
       d.addEventListener("click", e => {
         const b = e.target.closest("[data-dlg]"); if (!b) return;
