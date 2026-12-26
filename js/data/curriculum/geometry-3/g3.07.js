@@ -361,7 +361,9 @@ The next example is drawn before and after a stretch in {{ref:fig:stretch}}.
 
 {{item:p-locus2}}
 
-{{item:p-ellipse}}`
+{{item:p-ellipse}}
+
+{{item:p-ahsme52}}`
     },
     "G3.7.6": {
       body: String.raw`The chapter has given several encodings of a triangle problem. Vectors handle closure and parallel lines. Weights handle incidence, area and ratios. The zero-sum identity turns weights into lengths. The circle equation and the conjugations handle the rest. A solution usually needs only one of these, and the first decision is which.
@@ -392,7 +394,9 @@ The synthetic route and the weighted route often meet at the same number, and se
 
 {{item:p-unlabeled}}
 
-{{item:p-mixed}}`
+{{item:p-mixed}}
+
+{{item:p-parallel}}`
     }
   },
   close: {
@@ -925,6 +929,19 @@ The points $A$ and $D$ themselves are excluded, since they have zero weights. So
 
 {{fig:locus2}}`
     },
+    "p-ahsme52": {
+      kind: "practice", slug: "1952-ahsme-49",
+      answer: "C", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The data are ratios along lines and the question is a ratio of areas, so an affine map changes nothing. Send the triangle to an equilateral one with side $3$.
+
+__The better triangle.__ There the three segments are cut off in the same way at each vertex, so a turn of $120^\circ$ about the center carries the figure to itself. Hence $N_1N_2N_3$ is equilateral, and one of its sides is enough.
+
+__One side.__ In triangle $ADC$, $AC=3$, $CD=1$ and $\angle C=60^\circ$, so $AD^2=9+1-3=7$. By the given ratio, $N_2N_1$ is $\frac3{3+3+1}=\frac37$ of $AD$, so
+$$N_1N_2^2=\frac9{49}\cdot7=\frac97.$$
+Equilateral triangles have areas in the ratio of the squares of their sides:
+$$\frac{[N_1N_2N_3]}{[ABC]}=\frac{9/7}9=\frac17.$$
+This ratio returns to the original triangle unchanged: choice (C).`
+    },
     "p-ellipse": {
       kind: "practice",
       problem: String.raw`A triangle has its three vertices on the ellipse $\dfrac{x^2}9+\dfrac{y^2}4=1$ and its centroid at the center of the ellipse. Find its area.`,
@@ -986,6 +1003,20 @@ Both give $AI=\sqrt{65}$. The weighted route gives the general formula at no ext
 $$\frac{AK}{KD}=\frac{74}{64}=\boxed{\frac{37}{32}}.$$
 
 {{fig:unlabeled}}`
+    },
+    "p-parallel": {
+      kind: "practice",
+      answer: "15",
+      problem: String.raw`In triangle $ABC$, $BC=14$ and the inradius is $4$. The line through the incenter and the centroid is parallel to $BC$. Find the length of the longest side.`,
+      solution: String.raw`__The incidence fixes a weight.__ A line parallel to $BC$ is a set of points with the same weight at $A$. The centroid has the weight $\frac13$ there, and the incenter $\frac a{2s}$, where $2s$ is the perimeter. So $2s=3a=42$, and $b+c=28$. No length but $BC$ was needed so far.
+
+__The metric does the rest.__ The area is $rs=4\cdot21=84$. By Heron's formula,
+$$84^2=21\cdot7\,(21-b)(21-c),$$
+so $(21-b)(21-c)=48$. The two factors add to $42-28=14$, so they are $6$ and $8$, and the sides are $15$ and $13$. The longest side is $15$ ({{ref:fig:p-parallel}}).
+
+{{fig:p-parallel}}
+
+As a check, the altitude from $A$ is $\frac{2\cdot84}{14}=12$, three times the inradius, so the incenter and the centroid are at the same height above $BC$.`
     },
     "p-mixed": {
       kind: "practice",

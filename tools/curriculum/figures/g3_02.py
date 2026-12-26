@@ -443,4 +443,8 @@ def lnx(p, q, a, b): return (lerp(p, q, a), lerp(p, q, b))
 T = {"A": (2.0, 5.0), "B": O, "C": (6.0, 0.0)}; Z = dict(T); Z["E"] = foot(T["B"], T["A"], T["C"]); Z["F"] = foot(T["C"], T["A"], T["B"]); ca = math.cos(math.radians(angle_at(T["A"], T["B"], T["C"]))); assert near(dist(Z["E"], Z["F"]), 6 * ca) and near(dist(Z["A"], Z["E"]), dist(T["A"], T["B"]) * ca)
 keep(draw("c-scale", "An acute triangle ABC with the feet E and F of two altitudes and triangle AEF", "Triangle $AEF$ is similar to $ABC$, with the ratio $\\cos A$.", Z, given="ABCA", key="EF", aux="BE CF", fill="AEF", right="E:BC F:CB"))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+C16 = {"A": (0.0, 12.0), "B": (0.0, 0.0), "C": (16.0, 0.0), "O": (8.0, 6.0), "I": (4.0, 4.0)}; C16["J"] = excen(C16["A"], C16["B"], C16["C"]); assert near(dist(C16["O"], C16["J"]) ** 2, 340)
+keep(draw("p-twocenters", "The triangle with sides 12, 16 and 20, its incircle, its excircle opposite A and the three centers", "The incenter $I$, the excenter $J$ and the circumcenter $O$.", C16, given="ABCA", key="OI OJ", aux="", circ=(("I", 4.0, "aux"), ("J", 12.0, "aux")), at={"O": 40, "I": 200, "J": -60, "A": 150, "B": 200, "C": 20}))
+# ---- end of the added practice ----
 gallery.write()

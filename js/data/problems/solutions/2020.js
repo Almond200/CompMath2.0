@@ -1261,6 +1261,7 @@ Object.assign(window.MATH_PROBLEM_SOLUTIONS ||= {}, {
 "2025-girls-in-math-at-yale-individual-5": ["","",[],"","N1.2.2#b-25g"],
 "2025-girls-in-math-at-yale-individual-9": ["","",[],"","C3.9.3#e-gimy"],
 "2025-girls-in-math-at-yale-individual-10": ["","",[],"","A2.12.5#p-gmy25"],
+"2025-girls-in-math-at-yale-individual-11": ["","",[],"","G3.3.6#p-yale25"],
 "2026-girls-in-math-at-yale-individual-2": ["","",[],"","G1.5.4#p-girls26"],
 "2026-girls-in-math-at-yale-individual-3": ["","",[],"","A2.11.3#p-gmy26"],
 "2026-girls-in-math-at-yale-individual-5": ["","",[],"","C2.12.4#p-gimy26"],

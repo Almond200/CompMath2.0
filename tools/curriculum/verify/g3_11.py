@@ -546,4 +546,9 @@ for slug, ks, v in pairs:
     ok = any(res[i:i + len(ks)]); i += len(ks)
     assert ok, f"example {slug}: live key {ks} != verified {v}"
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _solids(p2, q2):   # squared diagonals; count sign classes with a positive Gram determinant
+    a, c = F(p2 + q2, 4), F(abs(q2 - p2), 4); return [d for d in ((a - c) ** 2 * (a + 2 * c), (a + c) ** 2 * (a - 2 * c)) if d > 0]
+V["p-howmany"] = sum(1 for n in range(1, 200) if n != 10 and len(set(_solids(100, n * n))) == 2)
+
 finish("geometry-3/G3.11", V, L)

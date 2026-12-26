@@ -225,7 +225,9 @@ Both common points satisfy it, so it is the line through them: the common chord.
 
 {{item:p-amc23}}
 
-{{item:p-tangent-param}}`
+{{item:p-tangent-param}}
+
+{{item:p-concentric}}`
     },
     "G2.6.8": {
       body: String.raw`A __locus__ is the set of all points satisfying a condition. To find one with coordinates, write the condition as an equation in $x$ and $y$, simplify, and recognize the curve. When the moving point is described through another moving object, express its coordinates through a parameter and eliminate the parameter.
@@ -251,6 +253,8 @@ Let $P$ be a point inside a circle with center $C$, $P\ne C$. The midpoints of t
 __Proof.__ If $M$ is the midpoint of a chord through $P$ and $M\ne C$, then $CM$ is perpendicular to the chord (G1.7.2), so $\angle CMP=90^\circ$ and $M$ lies on the circle with diameter $CP$ (or $M=P$). The diameter through $P$ has midpoint $C$. Conversely, every point $M$ of that circle other than $P$ and $C$ gives the chord through $P$ perpendicular to $CM$, whose midpoint is $M$; $P$ is the midpoint of the chord perpendicular to $CP$. So the whole circle is the locus ({{ref:fig:chord-midpoints}}). $\square$
 
 ### Practice
+
+{{item:p-pumac11}}
 
 {{item:p-ahsme75}}
 
@@ -674,6 +678,18 @@ __Why it works.__ Both common points satisfy both equations, hence their differe
 
 {{fig:p-amc23}}`
     },
+    "p-concentric": {
+      kind: "practice",
+      answer: "159",
+      problem: String.raw`For how many integers $k$ do the circles $x^2+y^2=16$ and $x^2+y^2-12x-16y+k=0$ meet in exactly two points?`,
+      solution: String.raw`Completing the squares, the second equation is $(x-6)^2+(y-8)^2=100-k$. So for every $k<100$ it is a circle with center $(6,8)$ and radius $r=\sqrt{100-k}$: only the size changes with $k$. The first circle has center $(0,0)$ and radius $4$, and the centers are $d=10$ apart.
+
+The circles meet in two points exactly when $|r-4|<10<r+4$, that is, when $6<r<14$ ({{ref:fig:p-concentric}}). At $r=6$ they touch from outside, and at $r=14$ the first lies inside the second and touches it.
+
+{{fig:p-concentric}}
+
+Squaring, $36<100-k<196$, so $-96<k<64$. The integers from $-95$ to $63$ number $159$.`
+    },
     "p-tangent-param": {
       kind: "practice",
       problem: String.raw`For which $a>0$ are the circles $x^2+y^2=9$ and $(x-a)^2+(y-4)^2=4$ tangent?`,
@@ -716,6 +732,17 @@ __A check.__ The circle meets the axis at $(2,0)$ and $(6,0)$; for both, the dis
       solution: String.raw`By {{ref:thm-midpoints}}, the midpoints form the whole circle with diameter $CP$, where $C$ is the center of $K$: choice (E) ({{ref:fig:p-ahsme75}}). (The chord perpendicular to $CP$ has midpoint $P$, and the diameter through $P$ has midpoint $C$, so no point is missing.)
 
 {{fig:p-ahsme75}}`
+    },
+    "p-pumac11": {
+      kind: "practice", slug: "2011-pumac-division-b-geometry-4",
+      answer: "60",
+      solution: String.raw`__The locus.__ Put $A=\left(-\frac52,0\right)$ and $B=\left(\frac52,0\right)$. Then for $P=(x,y)$,
+$$PA^2-PB^2=\left(x+\tfrac52\right)^2-\left(x-\tfrac52\right)^2=10x.$$
+The squares of $y$ cancel, so $\mathcal L(c)$ is the line $x=\frac c{10}$, perpendicular to $AB$ ({{ref:fig:p-pumac11}}).
+
+{{fig:p-pumac11}}
+
+__The circle.__ The center $O$ is on the perpendicular bisector of $AB$, which is $x=0$. So the line $x=\frac c{10}$ is at distance $\frac{|c|}{10}$ from $O$. It meets the circle in just one point when it is tangent, that is, when $\frac{|c|}{10}=6$. The largest such $c$ is $60$.`
     },
     "p-midlocus": {
       kind: "practice",

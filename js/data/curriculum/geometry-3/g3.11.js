@@ -405,7 +405,9 @@ and the second solid exists exactly when $q^2<3p^2$, that is, when the rhombus h
 
 {{item:p-rhomb}}
 
-{{item:p-ambig}}`
+{{item:p-ambig}}
+
+{{item:p-howmany}}`
     }
   },
   close: {
@@ -1117,6 +1119,16 @@ So $m+n=\boxed{125}$. Expanding the two $3\times3$ determinants directly gives t
 The second class is flat: three edges of length $2$ at $120^\circ$ to each other lie in a plane, as in the figure ({{ref:fig:rhomb}}). So there is one solid, with volume $\sqrt{32}=\boxed{4\sqrt2}$. It is the class with three $60^\circ$ angles at a vertex, six times the regular tetrahedron of edge $2$, which has volume $\tfrac{2\sqrt2}3$.
 
 {{fig:rhomb}}`
+    },
+    "p-howmany": {
+      kind: "practice",
+      answer: "11",
+      problem: String.raw`A rhombus has diagonals of lengths $10$ and $n$, where $n$ is a positive integer different from $10$. For how many $n$ are there two noncongruent parallelepipeds all of whose faces are congruent to this rhombus?`,
+      solution: String.raw`By {{ref:rhombic}}, with diagonals $p<q$ the solid with sign product $+1$ always exists, and the second one exists exactly when $q^2<3p^2$. When both exist their volumes differ, so they are not congruent. The number $n$ can be the longer or the shorter diagonal.
+- If $n>10$, then $p=10$ and $q=n$: $n^2<300$, so $n=11,\ldots,17$, which is $7$ values.
+- If $n<10$, then $p=n$ and $q=10$: $3n^2>100$, so $n\ge6$ and $n=6,7,8,9$, which is $4$ values.
+
+The total is $11$. (To see that the volumes differ, take squares: $V_+^2=(a-c)^2(a+2c)=a^3-3ac^2+2c^3$ and $V_-^2=(a+c)^2(a-2c)=a^3-3ac^2-2c^3$.)`
     },
     "p-ambig": {
       kind: "practice",

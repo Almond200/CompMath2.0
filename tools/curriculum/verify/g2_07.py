@@ -484,4 +484,11 @@ def _add_pumac24():
 V["p-pumac24"] = _add_pumac24()
 V["p-own-altitude"] = sum(sp.Rational(12, 2) * abs(e * 5 + 9) for e in (1, -1))
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_ok = [x for x in (1350, 960, 1400, 1050, 85) if 2010 ** 2 == 2310 ** 2 + x * x - 2310 * x and 2010 ** 2 + x * x > 2310 ** 2]; assert _ok == [1350]; V["p-columbus10"] = "A"; LETTER["2010-columbus-state-tournament-38"] = ("A", 1350)
+_B = (0.0, 0.0); _A = (3.0, 0.0); _C = (4 * math.cos(math.radians(120)), 4 * math.sin(math.radians(120)))
+_y = (16 - _C[0] * 3) / _C[1]; _cd = math.hypot(3 - _C[0], _y - _C[1]); assert abs(_cd - 10 / math.sqrt(3)) < 1e-12; V["p-ahsme92"] = "E"; LETTER["1992-ahsme-25"] = ("E", 10 / sp.sqrt(3))
+_x = 2 ** (1 / 3); _bc = math.sqrt(_x * _x - 1)   # A = (1, 0) from B, C = (0, bc); D beyond C with CD = 1
+_D = (-1 / _x, _bc + _bc / _x); assert abs(math.degrees(math.atan2(-_D[0], _D[1])) - 30) < 1e-9; V["p-umd14"] = "A"; LETTER["2014-umd-hsmc-part-i-25"] = ("A", sp.cbrt(2))
+
 finish("geometry-2/G2.7", V, LETTER, {})

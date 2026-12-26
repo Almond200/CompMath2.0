@@ -165,7 +165,9 @@ The plus sign says every excenter lies outside the circumcircle.
 
 {{item:p-radii}}
 
-{{item:p-reflection}}`
+{{item:p-reflection}}
+
+{{item:p-twocenters}}`
     },
     "G3.2.3": {
       body: String.raw`Drop perpendiculars from a point $P$ to the three side lines. The feet $D,E,F$ on $BC,CA,AB$ form the __pedal triangle__ of $P$. Section G2.5.4 showed that the three feet are collinear when $P$ is on the circumcircle; this is the Simson line. Collinear feet make a triangle of area zero. Does the area grow in a controlled way as $P$ moves off the circle?
@@ -585,6 +587,24 @@ To see that a triangle really exists, try isosceles shapes. Take equal sides $1$
       solution: String.raw`Euler's relation gives $R^2-\tfrac{24}5R-1=0$, so $R=5$ or $R=-1/5$ ({{ref:fig:p-radii}}). Only $5$ is positive, and $5\ge 2\cdot\tfrac{12}5$, so the inequality allows it. The isosceles family of {{ref:e-center}} contains a shape with $r/R=12/25$.
 
 {{fig:p-radii}}`
+    },
+    "p-twocenters": {
+      kind: "practice",
+      answer: "16",
+      problem: String.raw`Triangle $ABC$ has circumradius $10$. Its incenter $I$ and the excenter $J$ opposite $A$ satisfy $OI=2\sqrt5$ and $OJ=2\sqrt{85}$, where $O$ is the circumcenter. Find $BC$.`,
+      solution: String.raw`__The two radii.__ {{ref:euler}} gives $20=100-20r$, so $r=4$. {{ref:euler-ex}} gives $340=100+20r_a$, so $r_a=12$.
+
+__The perimeter and $BC$.__ The area is $K=rs$ and also $K=(s-a)r_a$, so
+$$4s=12(s-a),\qquad a=\tfrac23s.$$
+A second relation comes from the angle at $A$. The incircle touches line $AB$ at distance $s-a$ from $A$ and the excircle touches it at distance $s$, so
+$$\tan\frac A2=\frac r{s-a}=\frac{r_a}s=\frac{12}s.$$
+With $a=2R\sin A$ and $\sin A=\dfrac{2t}{1+t^2}$ for $t=\tan\frac A2=\frac{12}s$,
+$$\tfrac23s=20\cdot\frac{24s}{s^2+144}.$$
+So $s^2+144=720$, $s=24$ and $a=16$.
+
+__The triangle exists.__ Here $K=96$, $b+c=32$ and $\sin A=\frac45$, so $bc=240$, and $b$, $c$ are $12$ and $20$. The triangle is $12$, $16$, $20$, with a right angle and circumradius $10$ ({{ref:fig:p-twocenters}}).
+
+{{fig:p-twocenters}}`
     },
     "p-reflection": {
       kind: "practice",

@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**More practice for the thin sections of Geometry II and III (Claude, 2026-12-26; asked for by the owner).** All 25 sections with two Practice Problems have a third: 9 from the archive and 16 of our own, one of them a proof (G3.10.3, that a symmetry of a set fixes the center of its smallest disk). 17 of the solutions have a new diagram. Three hard problems of this day have a star: 2003 HMMT Geometry 9, 2021 AIME II 15 and 2008 AIME I 14.
+
 **More practice for the thin sections of Algebra II and III (Claude, 2026-12-26; asked for by the owner).** 20 sections of these two books had only two Practice Problems. 19 of them have a third now: 12 from the archive and 7 of our own. Each one uses the section in a way that its other two do not, and its packet says how.
 - *Left as it is:* A2.1.7 (optional), which already has a computation, a proof and a new Example.
 - *2023 HMMT February, Algebra and Number Theory 4* asked for P(P(P(1))) with a stray parenthesis. The official paper has one more P, P(P(P(P(1)))), and the key, 1/9, belongs to that question. It has a Mark your mistake follow-up.

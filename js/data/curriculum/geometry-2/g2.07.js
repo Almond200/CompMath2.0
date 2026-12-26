@@ -221,6 +221,8 @@ The law of cosines handles the ambiguity automatically. Written at the given ang
 
 {{item:p-lehigh04}}
 
+{{item:p-columbus10}}
+
 {{item:p-hmmt18}}`
     },
     "G2.7.7": {
@@ -330,7 +332,9 @@ When the lengths are unknowns that change with time or position, the triangle st
 
 {{item:p-umd10}}
 
-{{item:p-amc23b}}`
+{{item:p-amc23b}}
+
+{{item:p-ahsme92}}`
     },
     "G2.7.10": {
       body: String.raw`The laws are also tools of proof: they turn a configuration of angles into an equation that can be solved or compared. This section uses them twice. First it locates a point from angles alone, which plain angle chasing often cannot do. Then it finds extreme values.
@@ -391,7 +395,9 @@ The law of cosines, read as an equation in a side, decides which lengths are pos
 
 {{item:p-pumac13}}
 
-{{item:p-maxarea}}`
+{{item:p-maxarea}}
+
+{{item:p-umd14}}`
     }
   },
   close: {
@@ -746,6 +752,19 @@ __The areas.__ Each area is $\frac12\cdot BC\cdot CA\sin45^\circ=\frac12\cdot12\
 
 The law of sines also works: it gives $\sin A=\frac{12\sqrt2\sin45^\circ}{13}=\frac{12}{13}$, so $A$ is acute with $\cos A=\frac5{13}$ or obtuse with $\cos A=-\frac5{13}$. Both satisfy $A+45^\circ<180^\circ$, so both are triangles, but each still needs $B$ and then a side. The quadratic finds both triangles at once.`
     },
+    "p-columbus10": {
+      kind: "practice", slug: "2010-columbus-state-tournament-38",
+      answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Let $x=CA$. The given angle $A$ is opposite $BC=2010$, so write the {{ref:thm-loc}} at $A$:
+$$2010^2=2310^2+x^2-2310x.$$
+Since $2310^2-2010^2=300\cdot4320=1{,}296{,}000$, this is
+$$\begin{gathered}x^2-2310x+1{,}296{,}000=0,\\x=\frac{2310\pm390}2.\end{gathered}$$
+So two triangles have these sides and this angle, with $x=1350$ and $x=960$ ({{ref:fig:p-columbus10}}), and both numbers are among the choices. The word "acute" decides.
+
+{{fig:p-columbus10}}
+
+The largest side is $AB=2310$, so the triangle is acute when $2010^2+x^2>2310^2$, that is, when $x^2>1{,}296{,}000$. For $x=1350$ this holds, since $1350^2=1{,}822{,}500$. For $x=960$ it fails, since $960^2=921{,}600$. The third side is $1350$: choice (A).`
+    },
     "p-hmmt18": {
       kind: "practice", slug: "2018-hmmt-february-geometry-3",
       hints: [
@@ -867,7 +886,7 @@ $$\begin{gathered}25=6c-\frac{150}c,\\6c^2-25c-150=0,\\(2c-15)(3c+10)=0.\end{gat
 So $c=\frac{15}2$, $XN=4$ and the median is $BN=9$.
 
 __The side $BC$.__ The angles of triangles $ABN$ and $CBN$ at $N$ are supplementary, so the cosines cancel when the law of cosines is written in both and added:
-$$AB^2+BC^2=2\left(BN^2+AN^2\right)=2(81+36)=234.$$
+$$\begin{aligned}AB^2+BC^2&=2\left(BN^2+AN^2\right)\\&=2(81+36)=234.\end{aligned}$$
 So $BC^2=234-\frac{225}4=\frac{711}4$, and $711+4=715$.`
     },
     "p-aime01": {
@@ -915,6 +934,21 @@ __A check.__ At $t=20$, Billie skates $140$: $100^2+160^2-100\cdot160=19{,}600=1
       solution: String.raw`Let $h$ be the height and $d$ the horizontal distance from the second point to the foot of the mountain ({{ref:fig:p-umd10}}). Then $h=d\tan\beta=(d+1)\tan\alpha$, so $d=\frac{\tan\alpha}{\tan\beta-\tan\alpha}$ and $h=\frac{\tan\alpha\tan\beta}{\tan\beta-\tan\alpha}$, choice (D). The right triangles were enough here; the law of sines in the oblique triangle formed by the two observation points and the summit gives the same answer with more work.
 
 {{fig:p-umd10}}`
+    },
+    "p-ahsme92": {
+      kind: "practice", slug: "1992-ahsme-25",
+      answer: "E", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The wanted length $CD$ is a leg of the right triangle $BCD$, whose other leg is $BC=4$. So the length to find is $BD$ ({{ref:fig:p-ahsme92}}).
+
+{{fig:p-ahsme92}}
+
+__Which triangle first.__ Triangle $ABC$ has two sides and the angle between them, so its data are complete. By the {{ref:thm-loc}},
+$$AC^2=9+16-2\cdot3\cdot4\cos120^\circ=37.$$
+
+__Where $BD$ appears.__ The angles at $A$ and $C$ are right, so $A$ and $C$ lie on the circle with diameter $BD$. That circle is the circumcircle of triangle $ABC$, and the {{ref:thm-2R}} gives
+$$BD=2R=\frac{AC}{\sin120^\circ}=\frac{2\sqrt{37}}{\sqrt3}.$$
+
+__The last triangle.__ $CD^2=BD^2-BC^2=\frac{148}3-16=\frac{100}3$, so $CD=\frac{10}{\sqrt3}$: choice (E).`
     },
     "p-amc23b": {
       kind: "practice", slug: "2023-amc-10a-13",
@@ -978,6 +1012,20 @@ The plain law of sines also works, one triangle at a time, but it needs a length
 If $x$ is the longest side, the angle opposite it is obtuse when $x^2>4^2+10^2=116$, that is, $x>2\sqrt{29}\approx10.8$. If $10$ is the longest side, the angle opposite it is obtuse when $10^2>4^2+x^2$, that is, $x<2\sqrt{21}\approx9.2$. The side $4$ is never the longest.
 
 So the triangle is obtuse for $6<x<2\sqrt{21}$ and for $2\sqrt{29}<x<14$, acute for $2\sqrt{21}<x<2\sqrt{29}$, and right at the two boundary values. As $x$ grows from $6$ to $14$, the angle between the sides $4$ and $10$ grows from $0^\circ$ to $180^\circ$; the angle test reads off where the largest angle crosses $90^\circ$, without computing a single angle. {{ref:ch-aime21}} turns this into a question about areas.`
+    },
+    "p-umd14": {
+      kind: "practice", slug: "2014-umd-hsmc-part-i-25",
+      answer: "A", prompt: "Enter the letter of your choice.",
+      solution: String.raw`Let $x=AC$ and $y=BD$.
+
+__The ratio lemma.__ In triangle $ABD$ the cevian $BC$ splits the angle at $B$ into $90^\circ$ and $30^\circ$. So
+$$\frac{AC}{CD}=\frac{AB\sin90^\circ}{BD\sin30^\circ},\quad\text{that is,}\quad x=\frac2y.$$
+
+__A second equation.__ The whole angle is $\angle ABD=120^\circ$, and $AD=x+1$. By the {{ref:thm-loc}},
+$$(x+1)^2=1+y^2+y.$$
+Put $y=\frac2x$ and simplify: $x^2+2x=\frac4{x^2}+\frac2x$. Multiplying by $x^2$,
+$$x^4+2x^3=4+2x,\quad\text{or}\quad x^3(x+2)=2(x+2).$$
+Since $x+2>0$, $x^3=2$ and $AC=\sqrt[3]2$: choice (A).`
     },
     "p-maxarea": {
       kind: "practice",

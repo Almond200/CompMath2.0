@@ -374,6 +374,8 @@ The second problem is the power of a point (G2.2.5) in disguise: $PA\cdot PB=OP^
 
 {{item:p-diff}}
 
+{{item:p-squares}}
+
 {{item:p-smt11}}`
     }
   },
@@ -974,6 +976,24 @@ The center origin would have left $p$ on a line not through $0$, with a linear t
       solution: String.raw`With the center at $0$,
 $$\begin{aligned}PA^2-PB^2&=-2\operatorname{Re}(\bar pa)+2\operatorname{Re}(\bar pb)\\&=2\operatorname{Re}\bigl(\bar p(b-a)\bigr).\end{aligned}$$
 Here $|p|=5$ and $|b-a|=8$, so the value is at most $2\cdot5\cdot8=\boxed{80}$, attained when $p$ points along $b-a$, that is, at the end of the diameter parallel to $AB$ on the side of $B$ ({{ref:fig:diff}}).`
+    },
+    "p-squares": {
+      kind: "practice",
+      answer: "37/2",
+      problem: String.raw`Triangle $ABC$ has $AB=6$, $AC=8$ and $\angle A=30^\circ$. Squares are built outward on the sides $AB$ and $AC$, with centers $X$ and $Y$, and $M$ is the midpoint of $BC$. Find the area of triangle $MXY$.`,
+      solution: String.raw`The target is about $M$, so put the origin there: $B=-m$ and $C=m$ with $m>0$ real, and let $A=a$ be above line $BC$ ({{ref:fig:p-squares}}).
+
+{{fig:p-squares}}
+
+__The centers.__ The center of a square is reached from the midpoint of a side by a quarter turn of half that side. The square on $AB$ lies to the left of the way from $B$ to $A$, and the square on $AC$ to the right of the way from $C$ to $A$. So
+$$\begin{aligned}x&=\tfrac12(a-m)+\tfrac i2(a+m),\\y&=\tfrac12(a+m)-\tfrac i2(a-m).\end{aligned}$$
+Then $-ix=\frac12(a+m)-\frac i2(a-m)=y$. So $MX$ and $MY$ are equal and perpendicular, for every triangle.
+
+__The length.__ Factor $x=\frac{1+i}2(a+im)$, so
+$$\begin{aligned}|x|^2&=\tfrac12|a+im|^2\\&=\tfrac12\left(|a|^2+m^2+2m\operatorname{Im}a\right).\end{aligned}$$
+Here $m\operatorname{Im}a$ is the area $K$ of the triangle, half the base times the height. Also $AB^2+AC^2=|a+m|^2+|a-m|^2=2|a|^2+2m^2$. Hence
+$$\begin{aligned}MX^2&=\tfrac14\left(AB^2+AC^2\right)+K\\&=\tfrac{36+64}4+\tfrac12\cdot6\cdot8\cdot\tfrac12=37.\end{aligned}$$
+The area of the right triangle $MXY$ is $\frac{37}2$.`
     },
     "p-smt11": {
       kind: "practice",

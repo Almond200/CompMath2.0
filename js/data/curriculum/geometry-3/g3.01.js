@@ -71,7 +71,9 @@ The exclusion of points on $AB$ matters: four collinear points can give two zero
 
 {{item:p-rotate-lines}}
 
-{{item:p-circle}}`
+{{item:p-circle}}
+
+{{item:p-direction}}`
     },
     "G3.1.2": {
       body: String.raw`Suppose the target is a ratio along a side. A line through an interior point might create several similar triangles. Which pair would have the two parts of the requested side as their edges?
@@ -300,7 +302,9 @@ At $A=120^\circ$ the enlarged angle at $A$ reaches $180^\circ$. The line $CK$ no
 
 {{item:p-min}}
 
-{{item:p-threshold}}`
+{{item:p-threshold}}
+
+{{item:p-columbus14}}`
     }
   },
   close: {
@@ -416,6 +420,20 @@ Why can a short chase inside the circle give the wrong answer? The {{ref:chord}}
 
 {{fig:lines}}`,
       answer: "5", solution: String.raw`Take $l$ as direction zero. Then $m$ has direction $133^\circ$, so $n$ has direction $85^\circ$, and $k$ has direction $175^\circ$. Turning back to $l$ takes $5^\circ$ modulo a half-turn.`
+    },
+    "p-direction": {
+      kind: "practice",
+      answer: "110",
+      problem: String.raw`Four distinct points $A$, $B$, $X$, $Y$ lie on a circle, in an unknown order. Measured counterclockwise from the horizontal, the directions of the lines $XA$, $XB$, $YA$ and $AB$ are $25^\circ$, $140^\circ$, $70^\circ$ and $100^\circ$. Find the direction of the line $XY$, from $0^\circ$ up to $180^\circ$.`,
+      solution: String.raw`All angles are modulo $180^\circ$, so the order of the points does not matter.
+
+__The line $YB$.__ The chord $AB$ is seen under the same directed angle from $X$ and from $Y$. From $X$ it is $140^\circ-25^\circ=115^\circ$. So $YB$ has direction $70^\circ+115^\circ=185^\circ$, that is, $5^\circ$.
+
+__The line $XY$.__ Now use the chord $YA$, seen from $X$ and from $B$: $\measuredangle YXA=\measuredangle YBA$. At $B$ the turn from $BY$ to $BA$ is $100^\circ-5^\circ=95^\circ$. So the turn from $XY$ to $XA$ is $95^\circ$ too, and $XY$ has direction $25^\circ-95^\circ=-70^\circ$, that is, $110^\circ$.
+
+{{fig:p-direction}}
+
+As a check, the chord $XY$ from $A$ and from $B$: $70^\circ-25^\circ=45^\circ$, and $5^\circ-140^\circ=-135^\circ$, which is the same turn. {{ref:fig:p-direction}} shows the four points.`
     },
     "p-circle": {
       kind: "practice", slug: "2011-amc-10b-17", prompt: "Enter the letter of your choice.", answer: "C",
@@ -713,6 +731,19 @@ As a check, a cosine-law computation uses sides $3,4$ and included angle $150^\c
       solution: String.raw`Since $15^2<13^2+14^2$ the triangle is acute. On $BC$ place the exterior equilateral apex $K$ ({{ref:fig:base-min}}). Its horizontal offset from $A$ is $7-5=2$ and the vertical separation is $12+7\sqrt3$. Thus $m^2=4+(12+7\sqrt3)^2=295+168\sqrt3$.
 
 {{fig:base-min}}`
+    },
+    "p-columbus14": {
+      kind: "practice", slug: "2014-columbus-state-tournament-49",
+      answer: "D", prompt: "Enter the letter of your choice.",
+      solution: String.raw`The three equal angles at $P$ add to $360^\circ$, so each is $120^\circ$: $P$ is the point that minimizes the sum of the distances to the vertices.
+
+__Two similar triangles.__ In triangle $APB$ the angles at $A$ and $B$ add to $60^\circ$. The angle $\angle ABC=60^\circ$ is made of $\angle PBA$ and $\angle PBC$, so
+$$\angle PAB=60^\circ-\angle PBA=\angle PBC.$$
+Triangles $APB$ and $BPC$ also share the angle $120^\circ$ at $P$, so they are similar, with $A\to B$ and $B\to C$. Hence
+$$\frac{PA}{PB}=\frac{PB}{PC},\qquad PB^2=8\cdot6=48,$$
+and $PB=4\sqrt3$: choice (D).
+
+__The same point on the straight path.__ The least sum is $8+6+4\sqrt3$. The equality construction gives the length of $CK$ as this sum, for the equilateral triangle $ABK$ built outside on $AB$.`
     },
     "p-threshold": {
       kind: "practice", answer: "sqrt(37)",

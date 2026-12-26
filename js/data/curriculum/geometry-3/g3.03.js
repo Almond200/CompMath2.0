@@ -291,7 +291,9 @@ Because the proof used directed angles, it holds when $D,E,F$ lie on the extensi
 
 {{item:p-recover}}
 
-{{item:p-miquel-ext}}`
+{{item:p-miquel-ext}}
+
+{{item:p-yale25}}`
     },
     "G3.3.7": {
       body: String.raw`Write a circle in normalized form $F(x,y)=x^2+y^2+Dx+Ey+G=0$ and a line as $L(x,y)=ax+by+c=0$ with $a,b$ not both zero. For each real number $t$, the equation $F+tL=0$ is again normalized, so it describes a circle, a single point or nothing.
@@ -383,7 +385,9 @@ When many circles are drawn, their radical axes form a family of lines with forc
 
 {{item:p-inc}}
 
-{{item:p-bmt21}}`
+{{item:p-bmt21}}
+
+{{item:p-hmmt03}}`
     }
   },
   close: {
@@ -890,6 +894,19 @@ Both circles rest on $BC$ and touch each other, so their contacts are $2\sqrt{r\
 
 {{fig:recover}}`
     },
+    "p-yale25": {
+      kind: "practice", slug: "2025-girls-in-math-at-yale-individual-11",
+      answer: "205",
+      solution: String.raw`__Which triangle.__ The two given circles go through $B,F,E$ and through $C,F,D$. In triangle $ABC$ the points $D,E,F$ would call for the circles $BFD$ and $CFE$ instead, so look for another triangle. Let $G$ be the intersection of $BE$ and $CD$, the centroid. In triangle $GBC$ the point $F$ is on line $BC$, $E$ is on line $GB$ and $D$ is on line $GC$ ({{ref:fig:p-yale25}}). The circles $BFE$ and $CFD$ are two of its three linked circles.
+
+{{fig:p-yale25}}
+
+__Miquel's theorem.__ By {{ref:miquel}}, $P$ also lies on the circle $GDE$. Since $\angle DPE=90^\circ$, the segment $DE$ is a diameter of that circle, and so $\angle DGE=90^\circ$. The medians from $B$ and $C$ are perpendicular.
+
+__The side.__ Let $GE=u$ and $GD=v$, so $GB=2u$ and $GC=2v$. The four right triangles at $G$ give
+$$\begin{gathered}BC^2=4u^2+4v^2,\\BD^2=4u^2+v^2=100,\\CE^2=u^2+4v^2=\tfrac{625}4.\end{gathered}$$
+Adding the last two, $5\left(u^2+v^2\right)=\frac{1025}4$, so $d^2=4\left(u^2+v^2\right)=\frac{1025}5=205$.`
+    },
     "p-miquel-ext": {
       kind: "practice", proof: true,
       problem: String.raw`Prove {{ref:miquel}} when $D$ lies on line $BC$ beyond $C$, and $E,F$ lie inside sides $CA,AB$. Assume, as in the theorem, that the second common point $M$ of circles $AEF$ and $BFD$ is none of $D,E,F$.`,
@@ -908,7 +925,7 @@ using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M
       answer: "12sqrt(29)/5",
       problem: String.raw`Find the sum of the radii of all members of the family $x^2+y^2-2tx+1=0$ that are tangent to the circle $(x-3)^2+(y-4)^2=4$.`,
       solution: String.raw`The member has center $(t,0)$ and radius $r$ with $r^2=t^2-1$. The square of the distance to the center $(3,4)$ is $d^2=(t-3)^2+16=t^2-6t+25$. The circles are tangent when $d=r+2$ or $d=|r-2|$, that is, when $d^2=(r\pm2)^2$:
-$$t^2-6t+25=t^2-1\pm4r+4,\qquad 11-3t=\pm2r.$$
+$$\begin{gathered}t^2-6t+25=t^2-1\pm4r+4,\\11-3t=\pm2r.\end{gathered}$$
 Squaring with $r^2=t^2-1$ covers both signs:
 $$\begin{gathered}(11-3t)^2=4t^2-4,\\5t^2-66t+125=0,\\t=\frac{33\pm4\sqrt{29}}5.\end{gathered}$$
 
@@ -960,6 +977,21 @@ The chord is an external tangent, so $P$ and $Q$ are on the same side of it, at 
       answer: "B",
       slug: "2006-amc-10a-23",
       solution: String.raw`$E$ is the internal center of similarity, so $AE:EB=3:8$ by {{ref:hom}}. The radius $AC$ is perpendicular to the tangent, so $CE=\sqrt{25-9}=4$. Triangles $ACE$ and $BDE$ are similar with ratio $3:8$, so $DE=32/3$ and $CD=4+32/3=44/3$, choice (B).`
+    },
+    "p-hmmt03": {
+      kind: "practice", slug: "2003-hmmt-february-geometry-9",
+      answer: "70", prompt: "Enter the angle in degrees.",
+      hints: [String.raw`How far from $D$ does each circle touch $AD$?`],
+      solution: String.raw`Name the circles $\omega_B$ (tangent to $BC$ at $B$) and $\omega_C$ (tangent to $BC$ at $C$).
+
+__Which circles, and which point.__ Both circles touch line $BC$ and line $AD$, and $D$ is on both lines. The two tangents from $D$ to $\omega_B$ are equal, so $\omega_B$ touches $AD$ at distance $DB$ from $D$. In the same way $\omega_C$ touches $AD$ at distance $DC$ from $D$. As $DB=DC$, both touch segment $AD$ at the same point $X$ ({{ref:fig:p-hmmt03}}). So line $AD$ is the radical axis of the two circles, and $A$ is on it.
+
+{{fig:p-hmmt03}}
+
+__Equal powers at $A$.__ Line $AB$ meets $\omega_B$ at $P$ and $B$, and line $AC$ meets $\omega_C$ at $Q$ and $C$, so
+$$AP\cdot AB=AX^2=AQ\cdot AC.$$
+Hence $P$, $B$, $C$, $Q$ lie on one circle. In the quadrilateral $PBCQ$ the exterior angle at $P$ equals the opposite interior angle:
+$$\angle APQ=\angle ACB=70^\circ.$$`
     },
     "p-bmt21": {
       kind: "practice",
@@ -1178,5 +1210,5 @@ This gives $q+6\sqrt q-26=0$, so $\sqrt q=\sqrt{35}-3$ and $q=44-6\sqrt{35}$. Th
   },
   review: { title: "Review Problems", items: ["r-chord", "r-kp", "r-heptagon", "r-chain", "r-family", "r-feet", "r-coaxial", "r-four", "r-hidden", "r-tangents", "r-gimy", "r-amc09", "r-tan-dist", "r-mid", "r-medial", "r-hom", "r-perp"] },
   challenge: { title: "Challenge Problems", items: ["h-amc15", "h-cmimc17", "h-aime08", "h-aime05", "h-aime19"] },
-  marks: { hard: ["p-cmimc22", "h-aime05"], veryHard: ["h-aime19"] }
+  marks: { hard: ["p-hmmt03", "p-cmimc22", "h-aime05"], veryHard: ["h-aime19"] }
 };

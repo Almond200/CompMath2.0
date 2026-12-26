@@ -530,4 +530,25 @@ def _add_given():
     x = 12 * sqrt(29) / 5; assert abs(N(tot - x)) < 1e-9; return x
 V["p-own-given"] = _add_given()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+import math
+_a = sympy.sqrt(205); _ax = (400 + 205 - 625) / (2 * _a); _ay = sympy.sqrt(400 - _ax ** 2)
+_Af, _Bf, _Cf = [tuple(map(float, p)) for p in ((_ax, _ay), (0, 0), (_a, 0))]
+_Df = tuple((_Af[i] + _Bf[i]) / 2 for i in (0, 1)); _Ef = tuple((_Af[i] + _Cf[i]) / 2 for i in (0, 1)); _Ff = (.37 * _Cf[0], 0.0)
+def _cc(p, q, r):
+    ax, ay, bx, by, cx, cy = *p, *q, *r; d = 2 * (ax * (by - cy) + bx * (cy - ay) + cx * (ay - by))
+    return (((ax * ax + ay * ay) * (by - cy) + (bx * bx + by * by) * (cy - ay) + (cx * cx + cy * cy) * (ay - by)) / d, ((ax * ax + ay * ay) * (cx - bx) + (bx * bx + by * by) * (ax - cx) + (cx * cx + cy * cy) * (bx - ax)) / d)
+_o1, _o2 = _cc(_Bf, _Ff, _Ef), _cc(_Cf, _Ff, _Df)   # P is F reflected in the line of centers
+_dx, _dy = _o2[0] - _o1[0], _o2[1] - _o1[1]; _t = ((_Ff[0] - _o1[0]) * _dx + (_Ff[1] - _o1[1]) * _dy) / (_dx ** 2 + _dy ** 2)
+_Pf = (2 * (_o1[0] + _t * _dx) - _Ff[0], 2 * (_o1[1] + _t * _dy) - _Ff[1])
+assert abs((_Df[0] - _Pf[0]) * (_Ef[0] - _Pf[0]) + (_Df[1] - _Pf[1]) * (_Ef[1] - _Pf[1])) < 1e-8; V["p-yale25"] = 205
+import math
+_Bh, _Ch = (0.0, 0.0), (2.0, 0.0); _tb, _tc = math.tan(math.radians(50)), math.tan(math.radians(70)); _xa = 2 * _tc / (_tb + _tc); _Ah = (_xa, _xa * _tb); _Dh = (1.0, 0.0)
+_th = math.atan2(_Ah[1], _Ah[0] - 1); _rb = math.tan((math.pi - _th) / 2); _rc = math.tan(_th / 2)
+_pw = lambda u: 2 * _rb * u[1]   # along a unit vector u from B, the second point is at 2 r u_y
+_uB = (math.cos(math.radians(50)), math.sin(math.radians(50))); _uC = (-math.cos(math.radians(70)), math.sin(math.radians(70)))
+_Ph = tuple(2 * _rb * _uB[1] * c for c in _uB); _Qh = (2 + 2 * _rc * _uC[1] * _uC[0], 2 * _rc * _uC[1] * _uC[1])
+_v = lambda p, q: (q[0] - p[0], q[1] - p[1]); _a1, _a2 = _v(_Ph, _Ah), _v(_Ph, _Qh)
+assert abs(math.degrees(math.acos((_a1[0] * _a2[0] + _a1[1] * _a2[1]) / (math.hypot(*_a1) * math.hypot(*_a2)))) - 70) < 1e-9; V["p-hmmt03"] = 70
+
 finish("geometry-3/G3.3",V,L)

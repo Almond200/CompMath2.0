@@ -418,4 +418,13 @@ Z = {"O": O, "Q": (3.0, 0.0), "u": (1.5, 2.6), "v": (1.5, -2.6), "p": (2.0, 2.6)
 for x, r_ in ((1.5, 1.0), (2.0, 2.0)): assert near(x * x - r_ ** 2, (x - 3) ** 2 - 1)
 keep(draw("c-empty", "The circles with center O and radii 1 and 2, the circle with center (3, 0) and radius 1, and two parallel radical axes", "The third circle has a radical axis with each of the other two. These axes are parallel.", Z, aux="uv pq", circ=[("O", 1, g), ("O", 2, "key"), ("Q", 1, "key2")], hide="u v p q", names={"O": "", "Q": ""}))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+a5 = math.sqrt(205); Y25 = tri(a5, 25, 20); Y25["D"] = mid(Y25["A"], Y25["B"]); Y25["E"] = mid(Y25["A"], Y25["C"]); Y25["F"] = (.7 * a5, 0.0); Y25["G"] = meet(Y25["B"], Y25["E"], Y25["C"], Y25["D"])
+o1, o2 = circum(Y25["B"], Y25["F"], Y25["E"]), circum(Y25["C"], Y25["F"], Y25["D"]); Y25["P"] = refl(Y25["F"], o1, o2); assert near(dot(sub(Y25["D"], Y25["P"]), sub(Y25["E"], Y25["P"])), 0) and near(dot(sub(Y25["D"], Y25["G"]), sub(Y25["E"], Y25["G"])), 0)
+keep(draw("p-yale25", "Triangle ABC with midpoints D and E, the medians BE and CD meeting at G, the circles BFE and CFD, and the circle through G, D, E and P", "The circles $BFE$ and $CFD$ meet again at $P$, on the circle $GDE$.", Y25, given="ABCA", key="BE CD", circ=((o1, "B", "aux"), (o2, "C", "aux"), (circum(Y25["G"], Y25["D"], Y25["E"]), "G", "key2")), width=460))
+H3 = {"B": (0.0, 0.0), "C": (2.0, 0.0), "D": (1.0, 0.0)}; H3["A"] = meet(H3["B"], deg(50), H3["C"], add(H3["C"], deg(110))); th = math.atan2(H3["A"][1], H3["A"][0] - 1)
+rb, rc = math.tan((math.pi - th) / 2), math.tan(th / 2); cB, cC = (0.0, rb), (2.0, rc); H3["X"] = add(H3["D"], unit(sub(H3["A"], H3["D"])))
+H3["P"] = mul(deg(50), 2 * rb * math.sin(math.radians(50))); H3["Q"] = add(H3["C"], mul(deg(110), 2 * rc * math.sin(math.radians(70)))); assert near(dist(cB, H3["X"]), rb) and near(dist(cC, H3["X"]), rc) and near(angle_at(H3["P"], H3["A"], H3["Q"]), 70)
+keep(draw("p-hmmt03", "Triangle ABC with the median AD, the two circles touching BC at B and C and touching AD at the same point X, and the points P and Q", "Both circles touch $AD$ at $X$.", H3, given="ABCA AD", key="PQ", circ=((cB, "B", "aux"), (cC, "C", "aux")), at={"X": 60, "D": -90, "P": 120, "Q": 30, "B": -110, "C": -70}, width=430))
+# ---- end of the added practice ----
 gallery.write()

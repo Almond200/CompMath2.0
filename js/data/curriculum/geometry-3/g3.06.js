@@ -177,7 +177,9 @@ A stretch keeps tangency but not right angles. The normal to the ellipse at a po
 
 {{item:p-ellpolar}}
 
-{{item:p-recip}}`
+{{item:p-recip}}
+
+{{item:p-envelope}}`
     },
     "G3.6.4": {
       body: String.raw`Let $O$ be a point and let $\ell$ and $m$ be two lines, neither through $O$. The __projection__ from $O$ sends a point $X$ of $\ell$ to the point where line $OX$ meets $m$. Projection changes lengths and ratios of lengths. One combination of four points survives.
@@ -319,7 +321,9 @@ For two circles the pencil is simpler: subtracting the equations cancels $x^2+y^
 
 {{item:p-swap}}
 
-{{item:p-ahsme56}}`
+{{item:p-ahsme56}}
+
+{{item:p-fourcircle}}`
     },
     "G3.6.7": {
       body: String.raw`A __locus__ is the set of points produced by a moving construction. Finding an equation that the points satisfy is half the work. The other half is to decide which points of that curve the construction really produces.
@@ -341,7 +345,9 @@ Polar coordinates help when the construction is a rotation about a fixed point, 
 
 {{item:p-bmt25}}
 
-{{item:p-aime92}}`
+{{item:p-aime92}}
+
+{{item:p-inverse}}`
     },
     "G3.6.8": {
       body: String.raw`A question that asks for the configuration with a unique point, or for how many configurations exist, needs a proof of the count. Finding one configuration is not enough. We must also show that no other configuration exists.
@@ -360,7 +366,9 @@ A unique point often means a tangency, but not always. For a restricted family, 
 
 {{item:p-quarter}}
 
-{{item:p-twoway}}`
+{{item:p-twoway}}
+
+{{item:p-onecircle}}`
     }
   },
   close: {
@@ -626,6 +634,24 @@ $$\sqrt{\Bigl(\frac{24}5\Bigr)^2+\Bigl(\frac85\Bigr)^2}=\frac{8\sqrt{10}}5.$$
 
 {{fig:p-ellpolar}}`
     },
+    "p-envelope": {
+      kind: "practice",
+      answer: "pi",
+      problem: String.raw`From each point $P$ of the circle $x^2+y^2=36$, the two tangents to the ellipse $\frac{x^2}9+\frac{y^2}4=1$ are drawn. The lines joining their points of contact are all tangent to one fixed ellipse. Find its area.`,
+      solution: String.raw`For $P=(u,v)$ with $u^2+v^2=36$, {{ref:ellpolar}} says that the contacts lie on the line
+$$\frac{ux}9+\frac{vy}4=1.$$
+
+__When is it tangent to an ellipse?__ The tangent to $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ at a point $(p,q)$ of that ellipse is $\frac{px}{a^2}+\frac{qy}{b^2}=1$, by the same theorem. The two equations are the same line when $p=\frac{a^2u}9$ and $q=\frac{b^2v}4$, and $(p,q)$ is on the ellipse when
+$$\frac{a^2u^2}{81}+\frac{b^2v^2}{16}=1.$$
+
+__One ellipse for every $P$.__ This has to follow from $\frac{u^2}{36}+\frac{v^2}{36}=1$. So take $\frac{a^2}{81}=\frac{b^2}{16}=\frac1{36}$, that is, $a=\frac96=\frac32$ and $b=\frac46=\frac23$. With these values every one of the lines is tangent to
+$$\frac{x^2}{9/4}+\frac{y^2}{4/9}=1,$$
+which is drawn in {{ref:fig:p-envelope}}. Its area is $\pi ab=\pi\cdot\frac32\cdot\frac23=\pi$.
+
+{{fig:p-envelope}}
+
+No other ellipse is touched by all these lines: a tangent line moves around the curve and determines it point by point.`
+    },
     "p-recip": {
       kind: "practice",
       answer: "1",
@@ -856,6 +882,21 @@ The two pairs lie on perpendicular lines that cross at $(-\tfrac12,-\tfrac12)$, 
 
 {{fig:swap}}`
     },
+    "p-fourcircle": {
+      kind: "practice",
+      answer: "25pi/2",
+      problem: String.raw`The parabolas $y=x^2-5$ and $x=y^2-4y-1$ meet in four points, and one circle passes through all four. Find the area of the circle.`,
+      solution: String.raw`Finding the four points leads to a quartic. The pencil gives the circle without them.
+
+Write the curves as $x^2-y-5=0$ and $y^2-4y-x-1=0$. A common point satisfies every combination of the two equations. In a circle $x^2$ and $y^2$ have equal coefficients, so add the equations with equal weights:
+$$x^2+y^2-x-5y-6=0,$$
+that is,
+$$\left(x-\tfrac12\right)^2+\left(y-\tfrac52\right)^2=6+\tfrac14+\tfrac{25}4=\tfrac{25}2.$$
+
+This circle contains all four points ({{ref:fig:p-fourcircle}}), and only one circle can pass through more than two given points. Its area is $\frac{25\pi}2$.
+
+{{fig:p-fourcircle}}`
+    },
     "p-ahsme56": {
       kind: "practice",
       slug: "1956-ahsme-29",
@@ -915,6 +956,20 @@ Conversely, every point of that ellipse is a center. Set $r=XI-1$. On the ellips
 
 {{fig:bmt25}}`
     },
+    "p-inverse": {
+      kind: "practice",
+      answer: "2pi",
+      problem: String.raw`Let $O=(0,0)$. The point $P$ moves along the segment from $(2,0)$ to $(2,2\sqrt3)$, and $Q$ is the point of the ray $OP$ with $OP\cdot OQ=12$. Find the length of the path of $Q$.`,
+      solution: String.raw`The construction turns about $O$, so use polar coordinates. If $P$ is in the direction $\theta$, then $OP=\frac2{\cos\theta}$, and $Q$ has $r=6\cos\theta$.
+
+__The curve.__ Multiplying by $r$, $x^2+y^2=6x$, that is, $(x-3)^2+y^2=9$. So $Q$ is always on the circle with center $N=(3,0)$ and radius $3$.
+
+__Which part.__ $P$ covers only a segment. Its ends have directions $0^\circ$ and $60^\circ$, since $\tan60^\circ=\frac{2\sqrt3}2$. So $\theta$ takes exactly the values from $0^\circ$ to $60^\circ$, and $Q$ goes from $(6,0)$ to the point at distance $6\cos60^\circ=3$ from $O$ ({{ref:fig:p-inverse}}).
+
+{{fig:p-inverse}}
+
+__Its length.__ The angle $\theta$ at $O$ is an inscribed angle of the circle, so the central angle at $N$ is twice as large. The arc has central angle $120^\circ$ and length $\frac13\cdot6\pi=2\pi$.`
+    },
     "p-aime92": {
       kind: "practice",
       slug: "1992-aime-13",
@@ -962,6 +1017,26 @@ The geometric route gives the same count. By {{ref:contact}}, the two tangents o
 Geometrically, by {{ref:polar}} the tangents through $(2,1)$ touch at the points of the polar $2x+y=1$, namely $(0,1)$ and $(\tfrac45,-\tfrac35)$, and only $(0,1)$ is on the quarter arc ({{ref:fig:quarter}}).
 
 {{fig:quarter}}`
+    },
+    "p-onecircle": {
+      kind: "practice",
+      answer: "13/6",
+      problem: String.raw`For exactly one number $k>0$ there is only one circle that passes through $(0,k)$ and $(4,3)$ and is tangent to the $x$-axis. Find the radius of that circle.`,
+      solution: String.raw`A circle tangent to the $x$-axis and passing through a point above it has its center at $(h,r)$ with $r>0$, where $r$ is the radius. The two points give
+$$\begin{gathered}h^2+(k-r)^2=r^2,\\(h-4)^2+(3-r)^2=r^2,\end{gathered}$$
+that is, $2kr=h^2+k^2$ and $6r=(h-4)^2+9$.
+
+__One equation for $h$.__ Eliminate $r$: $3\left(h^2+k^2\right)=k\left((h-4)^2+9\right)$, or
+$$(3-k)h^2+8kh+3k^2-25k=0.$$
+Each real root $h$ gives one circle, since $r$ is then determined and positive.
+
+__When is there only one root?__ If $k\ne3$, a quarter of the discriminant is
+$$\begin{aligned}&16k^2-(3-k)\left(3k^2-25k\right)\\&\quad=3k\left(k^2-6k+25\right)=3k\left((k-3)^2+16\right).\end{aligned}$$
+This is positive for every $k>0$, so there are always two circles and never a tangency of the usual kind. The single circle appears at $k=3$, where the equation has degree one: $24h-48=0$ and $h=2$. Then $6r=4+9$ and $r=\frac{13}6$.
+
+{{fig:p-onecircle}}
+
+The picture says why. For $k\ne3$ the line through the two points meets the $x$-axis at a point $T$, and by the power of $T$ the tangent point can lie at the same distance on either side of $T$ ({{ref:fig:p-onecircle}}). When the line is parallel to the axis there is no $T$, and one of the circles is lost.`
     },
     "p-twoway": {
       kind: "practice",

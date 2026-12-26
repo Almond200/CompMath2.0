@@ -502,4 +502,10 @@ def _add():   # right triangle, AD altitude, F midpoint, AE bisector: D = 0, B =
     return 20
 V["p-hmmt24"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_P = (0.0, 0.0)   # sides at distances 2, 3, 7 from the origin in directions 0, 120, 240; the center is at distance 4 from each
+_u = [(math.cos(math.radians(120 * k)), math.sin(math.radians(120 * k))) for k in range(3)]
+_c = (2 - 4, (3 - 4 + .5 * (2 - 4)) / _u[1][1]); assert abs(7 - (_c[0] * _u[2][0] + _c[1] * _u[2][1]) - 4) < 1e-12
+V["p-center"] = 2 * sp.sqrt(21) / 3; assert abs(math.hypot(*_c) - float(V["p-center"])) < 1e-12
+
 finish("geometry-2/G2.8", V, LETTER)

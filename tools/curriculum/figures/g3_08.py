@@ -701,4 +701,11 @@ keep(draw("c-zero", "The arrow from A to B and the arrow from C to D, twice as l
 Z = cyc("ABC", (100, 215, 330), 3.0); Z["O"] = O; Z["P"] = (4.4, 2.0)
 keep(draw("c-origin", "A, B, C on a circle with center O and a point P with its three distances", "With the origin at $O$ all three radii are $R$.", Z, given="ABCA", key="PA PB PC", aux="OA OB OC", circ=[("O", 3, g)], lens="OA!=R", at={"O": -90, "P": 30}))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+bc = math.sqrt(100 - 96 * math.cos(math.radians(30))); W8 = tri(bc, 8, 6)
+def sqr(p, q): v = perp(sub(q, p)); return add(q, v), add(p, v)
+W8["D"], W8["E"] = sqr(W8["B"], W8["A"]); W8["F"], W8["G"] = sqr(W8["A"], W8["C"]); W8["X"] = mid(W8["B"], W8["D"]); W8["Y"] = mid(W8["A"], W8["F"]); W8["M"] = mid(W8["B"], W8["C"])
+assert near(dist(W8["M"], W8["X"]) ** 2, 37) and near(dot(sub(W8["X"], W8["M"]), sub(W8["Y"], W8["M"])), 0)
+keep(draw("p-squares", "Triangle ABC with outward squares on AB and AC, their centers X and Y and the midpoint M of BC", "$MX$ and $MY$ are equal and perpendicular.", W8, given="ABCA ADEB AGFC", key="MX MY", aux="XY", right="M:XY", hide="DEFG", at={"M": -90, "X": 180, "Y": 40}, width=400))
+# ---- end of the added practice ----
 gallery.write()

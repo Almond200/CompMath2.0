@@ -310,4 +310,9 @@ def _add_par():   # points at equal distance from (2,5) and 5x+2y=0: each axis m
     return 20 * sp.sqrt(29) / 29
 V["p-own-parabola"] = _add_par()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _kind(k):   # the 3 x 3 determinant and the signs of the square terms
+    M = sp.Matrix([[k, 0, -k], [0, 6 - k, 0], [-k, 0, -4]]); return M.det() != 0 and k * (6 - k) < 0
+V["p-kinds"] = sum(_kind(k) for k in range(-10, 11))
+
 finish("geometry-2/G2.9", V, LETTER)

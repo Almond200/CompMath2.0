@@ -366,7 +366,9 @@ The second fact is new: it ties the three distances to the distance from the cen
 
 {{item:p-pumac13v}}
 
-{{item:p-weighted}}`
+{{item:p-weighted}}
+
+{{item:p-center}}`
     },
     "G2.8.8": {
       body: String.raw`Draw the median $AM$ and the bisector from $A$ in a scalene triangle. Reflect the median in the bisector. The reflected line still passes through $A$ and meets $BC$ at some point $D$. Is $D$ special?
@@ -857,6 +859,20 @@ The data $7$, $30$, $40$ enter only through their sum. Any three points on the s
 With distances $1$, $4$ and $3r-5$: $(1-r)^2+(4-r)^2+(2r-5)^2=\frac32r^2$, which simplifies to $3r^2-20r+28=0$, so $r=\frac{14}3$ or $r=2$. For $r=2$ the third distance is $1$, and the two smallest distances would be $1$ and $1$, not $1$ and $4$. So $r=\frac{14}3$, the third distance is $9$, and the side is $2\sqrt3\,r=\frac{28\sqrt3}3$: $a+b+c=28+3+3=34$.
 
 {{fig:p-pumac13v}}`
+    },
+    "p-center": {
+      kind: "practice",
+      answer: "2sqrt(21)/3",
+      problem: String.raw`A point $P$ inside an equilateral triangle is at distances $2$, $3$ and $7$ from the three sides. How far is $P$ from the center of the triangle?`,
+      solution: String.raw`By {{ref:thm-viviani}}, the height of the triangle is $2+3+7=12$, so the inradius is $r=\frac{12}3=4$.
+
+Let $\rho$ be the distance from $P$ to the center. The three distances differ from $r$ by $-2$, $-1$ and $3$, and by the second fact about directions
+$$\tfrac32\rho^2=(-2)^2+(-1)^2+3^2=14.$$
+So $\rho^2=\frac{28}3$ and $\rho=\frac{2\sqrt{21}}3$, about $3.06$ ({{ref:fig:p-center}}).
+
+{{fig:p-center}}
+
+The three differences add to $0$, as they must.`
     },
     "p-weighted": {
       kind: "practice",

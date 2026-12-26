@@ -303,4 +303,12 @@ keep(draw("c-locus", "The equilateral triangle ABK and its circumcircle with P o
 Z = {"A": (1.4, 4.0), "B": O, "C": (5.0, 0.0)}; Z["D"] = lerp(Z["B"], Z["C"], .4); Z["E"] = mid(Z["A"], Z["D"]); Z["F"] = meet(Z["B"], Z["E"], Z["A"], Z["C"]); Z["G"] = meet(Z["D"], add(Z["D"], sub(Z["F"], Z["B"])), Z["A"], Z["C"]); assert near(dist(Z["A"], Z["F"]), dist(Z["F"], Z["G"]))
 keep(draw("c-parallel", "Triangle ABC with the line through D parallel to BE, meeting AC at G", "With $DG\\parallel BF$, the point $F$ is the midpoint of $AG$.", Z, given="ABCA AD", key="BF DG", ticks="AE ED AF*2 FG*2", at={"E": -50, "G": 40, "F": 40}))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+def farp(p, d): u = deg(d); k = dot(p, u); return sub(p, mul(u, 2 * k))
+tX = min((k / 2 for k in range(720)), key=lambda t: abs((math.degrees(math.atan2(*reversed(sub(farp(deg(t), 140), farp(deg(t), 25))))) - 100 + 90) % 180 - 90))
+D11 = {"X": deg(tX)}; D11["A"] = farp(D11["X"], 25); D11["B"] = farp(D11["X"], 140); D11["Y"] = farp(D11["A"], 70)
+dr = lambda p, q: math.degrees(math.atan2(q[1] - p[1], q[0] - p[0])) % 180
+assert near(dr(D11["A"], D11["B"]), 100) and near(dr(D11["X"], D11["Y"]), 110) and near(dr(D11["Y"], D11["B"]), 5)
+keep(draw("p-direction", "The four points on their circle with the six lines through them", "The four points on their circle, with line $XY$ in color.", D11, given="XA XB YA AB", key="XY", aux="YB", circ=(((0.0, 0.0), 1.0, "aux"),)))
+# ---- end of the added practice ----
 book.write()

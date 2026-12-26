@@ -515,4 +515,8 @@ Z = {"B": O, "A": (-32.0, 0.0), "C": (-20.0, 0.0), "l": (-20.0, 17.0), "m": (-20
 assert near(dist(Z["P"], (-16, 0)), 16 - 3.75) and near(dist(Z["P"], (-10, 0)), 10 + 3.75) and near(-16.25 + 20, 3.75)
 keep(draw("c-admit", "The full circles on AB and CB with the line through C and the two circles of radius 15/4, mirror images in AB", "The two circles that touch the line and both full circles, inside the larger one.", Z, given="AB lm", circ=[((-16.0, 0.0), 16, g), ((-10.0, 0.0), 10, g), ("P", 3.75, "key"), ("Q", 3.75, "key")], hide="l m P Q", at={"A": 180, "B": 0, "C": 215}, tags=[((-20.0, 17.0), "\u2113", 60)]))
 # ---- end of the figure pass ----
+# ---- more practice for thin sections (2026-12-26) ----
+Z9 = {"T": (0.0, 0.0), "P": (0.0, 4.0), "S": (0.0, -3.4), "U": (0.0, 5.6)}; assert near(dist((-1, 8 / 3), Z9["P"]), 5 / 3) and near(dist((3, 0), Z9["P"]), 5)
+keep(draw("p-tworeturns", "Two circles touching at T, the point P on their common tangent, a small circle touching both from outside and a large one containing both", "The two circles through $P$ have radii $\\frac53$ and $5$.", Z9, aux="SU", circ=(((-1.0, 0.0), 1.0, "given"), ((4.0, 0.0), 4.0, "given"), ((-1.0, 8 / 3), 5 / 3, "key"), ((3.0, 0.0), 5.0, "key2")), hide="SU", at={"T": -45, "P": 30}))
+# ---- end of the added practice ----
 gallery.write()
