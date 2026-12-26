@@ -16,7 +16,7 @@ window.AppStudySets = function (app) {
 
   const artHtml = set => {
     const [thin, line, dots] = set.art;
-    return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="${thin}" stroke-width="2.6" opacity=".6"></path><path d="${line}" stroke-width="4.6"></path><path d="${dots}" stroke-width="10"></path></svg></span>`;
+    return `<span class="qf-icon qf-${set.subject}" aria-hidden="true"><svg viewBox="0 0 100 100" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="${thin}" stroke-width="2.6" opacity=".6"></path><path d="${line}" stroke-width="4.6"></path><path d="${dots}" stroke-width="10"></path></svg></span>`;
   };
   const POINTER = matchMedia("(hover: none)").matches ? "Tap" : "Click";
   const big = tex => mathHtml("$\\displaystyle " + tex + "$");
@@ -102,7 +102,7 @@ window.AppStudySets = function (app) {
             <div class="qf-start">${going ? `<a class="hp-btn" href="${address(kind, set)}/play">Continue, ${place}</a>` : ""}
               <button type="button" class="hp-btn${going ? " hp-btn-soft" : ""}" data-qf="start">${going ? "Start over" : quiz ? "Start quiz" : "Start flashcards"}</button></div>
           </section>
-          <div class="qf-inside">${quiz ? "" : `<section class="sh-section qf-browse" aria-label="Look through the cards"></section>`}
+          <div class="qf-inside">${quiz ? "" : `<section class="qf-browse" aria-label="Look through the cards"></section>`}
             <section class="sh-section qf-list"></section></div>
         </div>
       </div>`;
@@ -200,7 +200,8 @@ window.AppStudySets = function (app) {
     const total = run.items.length, known = total - new Set(run.queue.slice(run.at)).size;
     const count = run.done ? "" : quiz ? `${run.time ? '<span class="qf-clock" role="timer"></span>' : ""}${run.at + 1} of ${total}` : `${known} of ${total} known`;
     $content.innerHTML = `<div class="qf-page qf-play${run.done ? " qf-page-done" : ""}">
-        <div class="back-row"><a class="back-link" href="#/learn" data-goto="${KINDS[kind].panel}">${uiIcon("arrow-left")} Back to Learn</a><a class="back-link" href="${address(kind, set)}">${quiz ? "About this quiz" : "About this pack"}</a></div>
+        <div class="back-row"><a class="back-link" href="${address(kind, set)}">${uiIcon("arrow-left")} ${quiz ? "About this quiz" : "About this pack"}</a>
+          <a class="back-link" href="#/learn" data-goto="${KINDS[kind].panel}">${uiIcon("arrow-left")} Back to Learn</a></div>
         <div class="qf-bar"><h1>${escapeAttr(set.name)}</h1><span class="qf-count">${count}</span></div>
         ${run.done ? doneHtml() : `<div class="qf-steps" aria-hidden="true">${run.items.map((item, i) => `<i${quiz ? i === run.at ? ' class="qf-now"' : "" : i < known ? ' class="qf-yes"' : ""}></i>`).join("")}</div>
         ${quiz ? questionHtml() : cardHtml()}`}
@@ -325,7 +326,7 @@ window.AppStudySets = function (app) {
     return `<section class="sh-section qf-done">
         <h2 tabindex="-1" data-qf-focus>${quiz ? `${n - missed.length} of ${n}` : n === 1 ? "1 card done" : `All ${n} cards done`}</h2>
         <p>${!missed.length ? quiz ? "You knew every one." : "You knew every one the first time."
-          : quiz ? "Here is what to look at again." : "These took more than one try. A name opens its reference card."}</p>
+          : quiz ? "Here is what to look at again." : `These took more than one try. ${POINTER} a formula's name to read its full explanation.`}</p>
         ${rows ? `<ul>${rows}</ul>` : ""}
         <div class="qf-actions">${missed.length ? `<button type="button" class="hp-btn" data-qf="missed">${missed.length === 1 ? "Practice the one you missed" : `Practice the ${missed.length} you missed`}</button>` : ""}
           <button type="button" class="hp-btn hp-btn-soft" data-qf="restart">Start over</button>
