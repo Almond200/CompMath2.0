@@ -4,6 +4,7 @@ export JSC=${JSC:-$PWD/tools/jsc-node} CHROME=${CHROME:-/opt/pw-browsers/chromiu
 set -e
 python3 tools/scan-conventions.py > /tmp/gate-scan.txt || { tail -30 /tmp/gate-scan.txt; exit 1; }
 python3 tools/check-topics.py > /tmp/gate-topics.txt || { tail /tmp/gate-topics.txt; exit 1; }
+node tools/check-md-links.cjs || exit 1   # every link between the Markdown files leads somewhere
 python3 tools/check-lists.py > /tmp/gate-lists.txt || { tail /tmp/gate-lists.txt; exit 1; }
 node tools/check-doubled-styles.cjs || exit 1   # no style value that a later rule for the same style always replaces
 node tools/curriculum/build-summary.cjs --check || exit 1   # the section list the app loads matches the textbooks

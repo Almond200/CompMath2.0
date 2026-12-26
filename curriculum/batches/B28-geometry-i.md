@@ -1,10 +1,10 @@
 # Batch 28 · Geometry I
 
-On December 22 the owner asked Claude to write Geometry I and then Algebra I ("finish G1 and then finish A1"). The plan is the one approved in CR-13 and completed in [CR-17](../FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
+On December 22 the owner asked Claude to write Geometry I and then Algebra I ("finish G1 and then finish A1"). The plan is the one approved in CR-13 and completed in [CR-17](../history/FLOW-REVIEW.md#cr-17--final-audit-of-volume-i-before-it-is-written-2026-12-22). New material stays on the preview shelf until the owner decides a release.
 
 ## What the student is training for
 
-AMC 8 at the start, substantial AMC 10 and accessible AMC 12 problems at the end, and a few AIME problems with a complete elementary route. [TIER-I.md](../TIER-I.md) states the main risk of this book: the diagram already contains the solution. So each chapter separates what is marked from what only looks true, asks the student to supply a missing line, and removes the method cue in the Review and Challenge sets. The [exit assessments](../TIER-I-ASSESSMENTS.md) say what a finished student can do.
+AMC 8 at the start, substantial AMC 10 and accessible AMC 12 problems at the end, and a few AIME problems with a complete elementary route. [TIER-I.md](../history/TIER-I.md) states the main risk of this book: the diagram already contains the solution. So each chapter separates what is marked from what only looks true, asks the student to supply a missing line, and removes the method cue in the Review and Challenge sets. The [exit assessments](../TIER-I-ASSESSMENTS.md) say what a finished student can do.
 
 ## How each chapter is made
 

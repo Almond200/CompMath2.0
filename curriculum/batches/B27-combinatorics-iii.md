@@ -4,7 +4,7 @@ On December 17 the owner approved the Volume III plan (CR-12: "I approve all the
 
 ## What the student is training for
 
-The same aim as Geometry III (Batch 24) and Number Theory III (Batch 26): difficult problems with exact answers, chosen for the idea they teach, from the whole archive and our own problems. AUTHORING-STANDARD §12.2 states the Combinatorics & Probability test: a state must preserve the correct counts or weights. Each packet records what the reader can now establish beyond C2, what the reader must decide without a cue, and the chapter's stress test from [C3-STRESS-TESTS.md](../C3-STRESS-TESTS.md).
+The same aim as Geometry III (Batch 24) and Number Theory III (Batch 26): difficult problems with exact answers, chosen for the idea they teach, from the whole archive and our own problems. AUTHORING-STANDARD §12.2 states the Combinatorics & Probability test: a state must preserve the correct counts or weights. Each packet records what the reader can now establish beyond C2, what the reader must decide without a cue, and the chapter's stress test from [C3-STRESS-TESTS.md](../history/C3-STRESS-TESTS.md).
 
 ## How each chapter is made
 

@@ -12,7 +12,7 @@
 
 **Instructional approach.** Use explicit examples and small counterexamples. Require students to explain why a divisibility claim follows, not merely verify it for examples.
 
-**Progression into Volume II.** See the [curriculum audit](../../TIER-I.md) and [exit assessments](../../TIER-I-ASSESSMENTS.md). Each chapter ends with an independent check for later mixed practice. The lessons are written, and they are live in the app.
+**Progression into Volume II.** See the [curriculum audit](../../history/TIER-I.md) and [exit assessments](../../TIER-I-ASSESSMENTS.md). Each chapter ends with an independent check for later mixed practice. The lessons are written, and they are live in the app.
 
 ## Chapter contents
 

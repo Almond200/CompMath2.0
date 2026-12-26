@@ -6,9 +6,9 @@
 - approvals waiting on the owner: `QUESTIONS.md`;
 - what each textbook, chapter and section contains: `curriculum/README.md`;
 - the topic tree and its rules: `TOPIC-TREE.md`;
-- finished work, with the procedures it used: [PLAN-HISTORY.md](PLAN-HISTORY.md). There is no need to read it first.
+- finished work, with the procedures it used: [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md). There is no need to read it first.
 
-**The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push. A finished entry moves to `PLAN-HISTORY.md`, so that this file stays about two pages.
+**The handoff rule.** After every major change, every finished step, and the start of every new step: update "Current state", add an entry to `CHANGELOG.md`, commit and push. A finished entry moves to `docs/history/PLAN-HISTORY.md`, so that this file stays about two pages.
 
 ## Current state (updated 2026-12-26)
 
@@ -19,9 +19,9 @@
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
 **Running:** the fixes from the technical, learning and cleanup audit of 2026-12-26 (owner's request), in this order: technical and interface, then learning, then cleanup. Done: technical and interface; learning (solution links, study suggestions, practice for the thinnest sections). Open:
-1. Cleanup: leftovers, then history folders and tools, then a fixed scale of styles. The shorter CLAUDE.md goes to the owner before it is merged.
+1. Cleanup: a shorter CLAUDE.md, then a fixed scale of styles. Done: leftovers, history folders. The shorter CLAUDE.md goes to the owner before it is merged.
 
-Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](AUDITS.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](PLAN-HISTORY.md)).
+Finished before it, 2026-12-26: the friend's follow-up audit ([AUDITS.md](docs/history/audits/app.md#follow-up-audit-by-the-owners-friend-2026-12-26)), and before it brief solutions with the full treatment for all 232 problems that had neither a solution of ours nor a linked one ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)).
 
 *How to work:* start no work the owner has not asked for, and never resume after a usage limit unless the owner says so (CLAUDE.md, Standing preferences). Write and edit textbook pages to AUTHORING-STANDARD (§16 for house style). Push, open a pull request with a description, merge it yourself without running the test suites, and look at GitHub's checks now and then.
 
@@ -40,7 +40,7 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 ### Not wanted (owner)
 
-A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/WRITE-LATER.md)).
+A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [curriculum/WRITE-LATER.md](curriculum/history/WRITE-LATER.md)).
 
 **On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; `QUESTIONS.md`, LQ9).
 

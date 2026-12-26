@@ -1,6 +1,6 @@
 # Contributing: reasons and procedures
 
-This file holds the reasons and working procedures behind the cards, the tags and the interface: how to upload and merge, how a write-up is written, how a problem is tagged, and what has gone wrong before. **Adding a card? Start with [CONVENTIONS.md](CONVENTIONS.md),** the short checklist. What is open is in [PLAN.md](PLAN.md). Finished work of September 2026 that used to stand here (the register of missing coverage, moves between subsections, search measurements) is in [CONTRIBUTING-HISTORY.md](CONTRIBUTING-HISTORY.md).
+This file holds the reasons and working procedures behind the cards, the tags and the interface: how to upload and merge, how a write-up is written, how a problem is tagged, and what has gone wrong before. **Adding a card? Start with [CONVENTIONS.md](CONVENTIONS.md),** the short checklist. What is open is in [PLAN.md](PLAN.md). Finished work of September 2026 that used to stand here (the register of missing coverage, moves between subsections, search measurements) is in [CONTRIBUTING-HISTORY.md](docs/history/CONTRIBUTING-HISTORY.md).
 
 A count with a date is evidence of its day, not the size of the app now.
 
@@ -214,7 +214,7 @@ new cards and registers them (CONVENTIONS, "New cards are registered").
 
 ### Recording missing coverage
 
-A missing formula, method or pattern found while tagging goes in `QUESTIONS.md`, "Open questions", as the next P-row, with every problem that needs it, so the owner can judge it; a missing kind of problem goes there as a topic-tree candidate (the next TQ-row). How a problem is filed is in `PLAN-HISTORY.md`, "The tagging pass (T3)". The first bar below still applies: a candidate must be statable without the problem that produced it.
+A missing formula, method or pattern found while tagging goes in `QUESTIONS.md`, "Open questions", as the next P-row, with every problem that needs it, so the owner can judge it; a missing kind of problem goes there as a topic-tree candidate (the next TQ-row). How a problem is filed is in `docs/history/PLAN-HISTORY.md`, "The tagging pass (T3)". The first bar below still applies: a candidate must be statable without the problem that produced it.
 
 When a problem's best solution uses something the library has no card for, **record it there**
 before moving on, with the sighting that produced it. Two bars it has to clear first.
@@ -240,7 +240,7 @@ Then classify it, because that decides where a card would go:
   attached, which is a different thing, and putting an expression in the latex field does not make
   it a formula.
 
-The register of 2026-09, with every gap found then and the card that closed it, is in [CONTRIBUTING-HISTORY.md](CONTRIBUTING-HISTORY.md).
+The register of 2026-09, with every gap found then and the card that closed it, is in [CONTRIBUTING-HISTORY.md](docs/history/CONTRIBUTING-HISTORY.md).
 
 ## Propose, do not build, for coverage gaps
 
@@ -484,7 +484,7 @@ Three rules from the search work of September 2026 still hold:
 
 ## Renaming or moving a subsection
 
-Cards in `patterns.js` carry `type` and `subject`; cards in the four subject files carry neither. So moving a card between subsections of one file is cheap, while moving it to another file changes its kind and needs a rebuild of the search index. `tools/check-topics.py` fails if a subsection's title gives a card a topic chip it does not deserve (CONVENTIONS §8), and `tools/check-lists.py` if a card appears twice in one list. The reorganization of September 2026, with what breaks when a subsection is renamed, is in [CONTRIBUTING-HISTORY.md](CONTRIBUTING-HISTORY.md).
+Cards in `patterns.js` carry `type` and `subject`; cards in the four subject files carry neither. So moving a card between subsections of one file is cheap, while moving it to another file changes its kind and needs a rebuild of the search index. `tools/check-topics.py` fails if a subsection's title gives a card a topic chip it does not deserve (CONVENTIONS §8), and `tools/check-lists.py` if a card appears twice in one list. The reorganization of September 2026, with what breaks when a subsection is renamed, is in [CONTRIBUTING-HISTORY.md](docs/history/CONTRIBUTING-HISTORY.md).
 
 ## Learning features, and why Connected formulas looks like Related
 

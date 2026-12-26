@@ -113,12 +113,12 @@ A card's `tier` says where it is **first needed**; later stages still use the ea
 | `Olympiad` | beyond the AMC and AIME | no AMC or AIME problem needs it; olympiad level tags only |
 
 - Judge a new card by the problems it would be tagged on and by the rubric, not by how hard it feels: a short fact can be AMC and a long method AIME Late.
-- **Importance is judged inside the card's own subsection** (a formula topic; for methods and patterns, the subject), never globally, and never by tier: an important Olympiad formula is High, an unimportant AMC formula is Low. Five values: `high`, `medium`, `low` (roughly the top quarter, the middle half, the bottom quarter of the subsection), `lower`, and `lowest`. **Lower** is marginal use: something that might be needed once in ten years (Chebyshev's Sum Inequality). **Lowest** is for a card that is confidently never used on a contest and is in the app only for completeness or beauty (Cardano's Cubic Formula, Morley's Trisector Theorem). A card with even one tagged problem is Lower at the most, never Lowest, unless the owner decides otherwise by name. The first reviewed assignment is `tools/notes/importance-proposal.md`; the Lowest level was added on 2026-10-10 and 21 cards moved down to it from Lower (the list is in `CHANGELOG.md`). This replaces the old pre-2026 `lowest` tier, which was retired and meant something else.
+- **Importance is judged inside the card's own subsection** (a formula topic; for methods and patterns, the subject), never globally, and never by tier: an important Olympiad formula is High, an unimportant AMC formula is Low. Five values: `high`, `medium`, `low` (roughly the top quarter, the middle half, the bottom quarter of the subsection), `lower`, and `lowest`. **Lower** is marginal use: something that might be needed once in ten years (Chebyshev's Sum Inequality). **Lowest** is for a card that is confidently never used on a contest and is in the app only for completeness or beauty (Cardano's Cubic Formula, Morley's Trisector Theorem). A card with even one tagged problem is Lower at the most, never Lowest, unless the owner decides otherwise by name. The first reviewed assignment is `docs/history/notes/importance-proposal.md`; the Lowest level was added on 2026-10-10 and 21 cards moved down to it from Lower (the list is in `CHANGELOG.md`). This replaces the old pre-2026 `lowest` tier, which was retired and meant something else.
 - Tier and importance are shown together as **one split oval**: the contest tier on the left, the importance (HIGH, MED, LOW, LOWER, LOWEST) on the right in a lighter tint of the same color. There is no setting to switch labels (removed 2026-10-10: two label systems were confusing).
 - A card shows exactly one tag beside its kind, the split oval. The `level` array is not shown as text (no MATHCOUNTS / Olympiad wording beside the badge) and is no longer a filter; it remains in the data for Special:Browse and the lab. Nothing on a card may say the same thing twice.
 - **The filter is one global filter** (contest tier and importance), stored under `mq-settings.filter`, applied identically to subject, group, and topic pages, the sidebar (counts and greyed links follow it), and a card listed in two subjects (`ALSO_LISTED_IN`). It is never per section.
 - A subject page uses the chosen card order, Curated (file order, the default) or Most used (the cards the most practice problems use first). The By contest tier order was removed on 2026-10-23 at the owner's request; a stored "tier" reads back as Curated. Lists a reader curated, search results, and tag matches keep their own order.
-- The reviewed assignment of every card, with its problem evidence, is `tools/notes/tier-proposal.md`. A new card's tier goes in the card and, when the table is regenerated, in that file.
+- The reviewed assignment of every card, with its problem evidence, is `docs/history/notes/tier-proposal.md`. A new card's tier goes in the card and, when the table is regenerated, in that file.
 - `scan-conventions.py` fails on a card with a missing or unknown tier.
 
 ### Field values
@@ -886,7 +886,7 @@ Every batch of new cards adds one entry to `js/data/new-cards.js` (a label, the 
 9. `?v=` bumped (`python3 tools/bump-versions.py --changed`), every gate passing, then `CHANGELOG.md`, "Current state" and a push. The search index is rebuilt once at the end of a step, not after each card (owner, 2026-10-25).
 
 ## Rules recorded from the previous chat (2026-10-16)
-See `MIGRATION-NOTES.md` for the full answers.
+See `docs/history/MIGRATION-NOTES.md` for the full answers.
 - **Figures:**
   - every figure shows the fact, never a bare shape;
   - a figure appears only where a picture helps, never as decoration;
@@ -908,7 +908,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 - One idea per card. A card shows its kind and one split-oval tag (tier left, importance right), and level text is never repeated beside it.
 - Calculus uses an upright, thin-spaced differential: `\int A(h)\,\mathrm{d}h`.
 - Prose formula boxes are rewritten only after the owner approves the list; a box that cannot be shortened stays as it is.
-- LIVE's concept tags were compared with the cards on 2026-10-11, and the cards that were missing are written (`tools/notes/live-missing.md`).
+- LIVE's concept tags were compared with the cards on 2026-10-11, and the cards that were missing are written (`docs/history/notes/live-missing.md`).
 
 **Problems.**
 - A problem page gets a strategy paragraph, plus "Alternatively, ..." when a second good route exists. The page shows it under Brief solution(s). Full written solutions are deferred (2026-10-16).
@@ -1044,7 +1044,7 @@ An address of an old textbook opens the new book of the same subject: AMC books 
 
 ## 15. The topic tree (Step T, owner, 2026-11-06)
 
-One classification of contest mathematics, used by Practice sets, problem labels and contest profiles. The plan and the tagging procedure are in `PLAN-HISTORY.md` (the order of work, step 1, and "The tagging pass (T3)"); the tree, its rules and the test filings are in `TOPIC-TREE.md`; open candidates are in `QUESTIONS.md`.
+One classification of contest mathematics, used by Practice sets, problem labels and contest profiles. The plan and the tagging procedure are in `docs/history/PLAN-HISTORY.md` (the order of work, step 1, and "The tagging pass (T3)"); the tree, its rules and the test filings are in `TOPIC-TREE.md`; open candidates are in `QUESTIONS.md`.
 
 **The files.**
 - `TOPIC-TREE.md` is the source of the tree: four subjects, Subject › Area › Topic › Subtopic, with a fifth level only where a subtopic still splits. Each node is a list item ending in its dotted id in brackets.
