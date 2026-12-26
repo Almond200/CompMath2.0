@@ -125,7 +125,7 @@ window.MATH_STUDY_FIGURES = (() => {
   }
   {
     const O = [66, 146], R = 132, r = R / (1 + Math.SQRT2);
-    figures["quarter-circle"] = draw(`<path d="M${at(O)}L${at([O[0] + R, O[1]])}A${R} ${R} 0 0 0 ${at([O[0], O[1] - R])}Z"/>`, circle([O[0] + r, O[1] - r], r, "sf-blue"), beside(O, [O[0], O[1] - R], "1", -1, .5, 13));
+    figures["quarter-circle"] = draw(`<path d="M${at(O)}L${at([O[0] + R, O[1]])}A${R} ${R} 0 0 0 ${at([O[0], O[1] - R])}Z"/>`, circle([O[0] + r, O[1] - r], r, "sf-blue"), beside(O, [O[0], O[1] - R], "1", 1, .5, 13));
   }
   {
     // The pieces of the hypotenuse are 4 and 9, so the altitude is 6 on the same scale.

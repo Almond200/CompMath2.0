@@ -345,7 +345,7 @@ window.AppStudySets = function (app) {
     const { set, items, missed } = run, quiz = run.kind === "quiz", n = items.length;
     const rows = missed.map(i => {
       const item = set.items[i], name = !quiz ? askedHtml(item) : set.ask ? big(item.q) : mathHtml(item.q);
-      return `<li${quiz && !set.ask ? ' class="qf-words"' : ""}><span>${name}${figHtml(item)}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
+      return `<li${quiz && set.ask ? "" : ' class="qf-words"'}><span>${name}${figHtml(item)}</span><span class="qf-fact qf-fit">${big(quiz ? item.a[0] : item.f)}</span></li>`;
     }).join("");
     return `<section class="sh-section qf-done">
         <h2 tabindex="-1" data-qf-focus>${quiz ? `${n - missed.length} of ${n} correct` : n === 1 ? "1 card done" : `All ${n} cards done`}</h2>
