@@ -18,6 +18,8 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 - **The problems** are filed in the topic tree, rated and, except for a few, keyed. Special:Statistics in the app has the current counts.
 - **Practice, Arena, the search** and the rest of the app work; the reviews of the interface, the code and the content of December 2026 are done.
 
+**New on Learn:** Quizzes (six, of ten questions) and Flashcards (four packs, of eight formulas), approved and asked for by the owner on 2026-12-26 (CONVENTIONS §16, "Quizzes and Flashcards"). The owner expects to refine them later; start nothing more on them, new sets included, until asked.
+
 **Running:** nothing here. Other chats' work is in WHO-DOES-WHAT.md. The four repairs from the student walk-through of 2026-12-26 are done, and so are the tests of what it left out, with three repairs (CHANGELOG); only Safari itself is still untried.
 
 The technical, learning and cleanup audit of 2026-12-26 is worked through ([PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md)). Its small remaining points are done too (pull requests #825 to #831, in CHANGELOG): practice for the thin sections, a worked example for A2.1.7, the corrected key of 2018 CMIMC Computer Science #8, a card for Landau's Theorem, and the full width of search, tag pages and Settings. Then every guide was read against the others and against the app, and corrected (CHANGELOG, "Every guide read in full"). The owner decided the choices from the scan of the textbooks on 2026-12-26: every section stays as it is.
@@ -45,7 +47,7 @@ The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior an
 
 A proof-writing book (2026-12-24); a study history page and links for sharing lists, since Completed sets, Arena's contest history and a list's Export already do the job (2026-12-25); separate screen reader descriptions for the figures in contest statements (2026-12-25); proof-based contests, rankings and accounts; a chapter on limits, continuity and convergence (planned as A2.22; 2026-12-25; what else the books leave out is in [WRITE-LATER.md](curriculum/history/WRITE-LATER.md)).
 
-**On hold indefinitely:** Flashcards, Quiz and Formula Web stay in Settings → Experimental and are not developed further, since the app is not about memorizing formulas (owner, 2026-12-25; [LQ9](docs/history/QUESTIONS-SETTLED.md)).
+**On hold indefinitely:** the experimental Formula Web, Flashcards and Quiz stay in Settings → Experimental and are not developed further (owner, 2026-12-25; [LQ9](docs/history/QUESTIONS-SETTLED.md)). The new Quizzes and Flashcards on Learn are separate from them. Whether the two old pages go is a question in `QUESTIONS.md`.
 
 ## The model
 

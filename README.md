@@ -74,7 +74,7 @@ the material into textbooks and lists. The top bar has Arena, Reference (the thr
 | **Formulas** | one fact: a theorem, identity or standard result | Theorems and identities | blue |
 | **Methods** | one reusable move, made once you are inside a problem | Moves that make progress | teal |
 | **Patterns** | one recurring problem shape, recognizable from the statement | Problem shapes to recognize | amber |
-| **Learn** | textbooks (books, chapters, sections) and the study lists | Textbooks, section by section | green |
+| **Learn** | textbooks (books, chapters, sections), quizzes, flashcards and the study lists | Textbooks, section by section | green |
 | **Practice** | real contest problems | Real contest problems | purple |
 | **Arena** | adaptive rated problems and personal progress | Track your solving strength | burnt orange |
 
@@ -182,8 +182,10 @@ js/data/problems/mock-extras.js  ten separately attributed HMMT prompts/answer v
 js/data/topic-tree.js          the topic tree, generated from TOPIC-TREE.md by tools/build-topic-tree.py
 js/textbooks.js                the textbooks (Learn): pages, answers and book search
 js/textbook-progress.js        the textbooks' saved progress
+js/study-sets.js               Quizzes and Flashcards (Learn): their panels and pages
+js/data/study-sets.js          their questions, answers and formulas
 js/arena.js, js/arena-view.js  Arena: its ratings and choice of problems, and its pages
-js/learning-activity.js        one record of what was practised, across Practice, Flashcards and Quiz
+js/learning-activity.js        one record of what was practised, across Practice and the experimental Flashcards and Quiz
 js/study-storage.js            saved study activity (IndexedDB), shared by Arena and Practice
 js/keep-progress.js            asks the browser to keep saved progress, and reminds the reader to export it
 js/tab-sync.js                 keeps two open tabs in step
@@ -223,6 +225,7 @@ tools/check-ui-icons.cjs       browser checks for SVG centering and icon interac
 tools/check-links.cjs          browser check that every kind of link underlines or changes its box on hover
 tools/check-practice-actions.cjs browser checks for finish confirmation and answer clearing
 tools/label-audit.html         the page check-labels drives; #show draws every offending figure
+tools/check-study-sets.cjs     computes every quiz answer and flashcard formula on Learn again
 tools/check-lists.py           list ids resolve, every route is complete, Connected formulas resolve
 tools/check-topics.py          every card carries a topic chip, and no subsection title awards a wrong one
 tools/check-lab.sh             parse-checks the inline script of each lab page
