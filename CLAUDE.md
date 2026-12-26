@@ -1,128 +1,90 @@
 # Competition Math Reference: read this first
 
-1. **Read `PLAN.md`, "Current state" and "What is left", before doing anything.** They say where things stand, what is in progress and what is still open. The app is complete in its main parts: the cards, the twelve textbooks, the topic tree and the tagging are finished, so do not restart any of them because an old record or a count in a data file looks unfinished.
-   Every problem that is added or edited gets a Mark your mistake follow-up. Only the separate project of going back over older, untouched problems is paused. The exceptions for bulk moves, voided problems and spelling fixes stay (owner, 2026-12-26).
-   The problem diagnostics stopped at PR #515 and are paused: Claude does not resume them unless the owner asks (owner, 2026-12-06: only what the textbook work needs). If they resume, use the live register to exclude finished identities. [Audit checkpoint](AUDITS.md#problem-diagnostics-through-pr-515) · [Review register](tools/data/diagnostic-reviews.json)
-2. **The handoff rule.** After every major change, every finished step, and the start of every new step:
+These are the owner's rules for every agent, Claude or Codex. The checks and the app's code are in [CHECKS.md](CHECKS.md), and the rules for the interface are in [CONVENTIONS.md](CONVENTIONS.md) §16; nothing there is less binding for being in another file.
+
+The app is complete in its main parts: the cards, the twelve textbooks (live in the app since 2026-12-23), the topic tree and the tagging. Don't restart any of them because an old record or a count in a data file looks unfinished. Whatever you change, the reference cards, the problem database, Practice and Arena must keep working.
+
+## Start, and hand over
+
+1. **Read `PLAN.md`, "Current state" and "What is left", before doing anything.** They say where things stand, what is in progress and what is still open. Start no work that the owner has not asked for. After a usage limit resets, don't resume on your own: wait until the owner says to go on.
+2. **Ask when a request is unclear.** If what the owner asks can be read in more than one way, ask which is meant before acting, instead of assuming. Small development decisions that a request leaves open are yours to make.
+3. **Changing a rule.** A rule the owner asks to change is changed, without asking again. Ask first only when the owner is vague about what the rule should say. Never change a rule silently: say in your answer which rules you changed.
+4. **Keep the record as you go.** Credits can run out at any time, and the next chat starts from these files. At the end of each step, and in long work about every 30 cards or 25 problems:
    - update "Current state" in `PLAN.md` (what is open; a finished entry moves to `docs/history/PLAN-HISTORY.md`);
    - add an entry to `CHANGELOG.md`;
    - commit and push.
+5. **Say who does what in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md),** the one place that records it. Add your row when you start a piece of work, and update it when you open a pull request, finish or stop.
+6. **Remind the owner to switch chats** after about 15 to 20 of their messages, once "Current state" is up to date and pushed.
 
-   Credits can run out at any time, and the next chat starts from that block.
-3. **Remind the owner to switch chats** after about 15 to 20 of their messages, once "Current state" is up to date and pushed.
-4. **How things are done** is in `CONVENTIONS.md`: card anatomy, figure rules, the gates in §7. Approvals waiting on the owner are in `QUESTIONS.md`. Past audits, reviews and repair logs are listed in `AUDITS.md`, by subject.
-5. **Who does what is in [WHO-DOES-WHAT.md](WHO-DOES-WHAT.md), the one place that records it (owner, 2026-12-14). Every agent, Claude or Codex, adds its row there when it starts a piece of work and updates it when it opens a pull request, finishes or stops.** Every issue an agent finds is fixed by that agent and marked: a corrected answer key always gets a grading note explaining the difference (AUTHORING-STANDARD §11). Scope (owner, 2026-12-06): Claude fixes the database items the textbook work needs (a wrong key, tag or figure found while selecting problems for a chapter), not the general diagnostics program. Database revisions follow the established procedure (CONTRIBUTING, "Cards, solution routes and follow-up questions"; CONVENTIONS §11): re-solve, correct the key or wording, record the derivation and rating decision in `tools/data/diagnostic-reviews.json`, write the Mark your mistake follow-up in `js/data/problems/review-guidance.js` where it changes what a student practises, rebuild the catalog, run the tests. Claude keeps the shared Markdown (`PLAN.md`, `CHANGELOG.md`, `CONVENTIONS.md`, `CONTRIBUTING.md`, `README.md`, `TOPIC-TREE.md`, `QUESTIONS.md`, `AUDITS.md`) and the twelve textbooks (`curriculum/` and `js/data/curriculum/`), on a `claude/` branch; Codex works on `codex/` branches; each agent merges its own pull request (Standing preferences). The books are live in the app since 2026-12-23, so a merged change is live. The thirteen old textbooks are kept in `archive/old-textbooks/` (owner, 2026-12-23): never load, link to, edit or delete them. The reference system, problem database, Practice and Arena must keep working. The Think Academy Year 2 PDFs the owner supplies are copyrighted: use them only as a guide to structure, never copy their text, exercises or figures, and never commit them. Claude bumps asset versions in `index.html` (CONTRIBUTING, "Shared files and merges").
+## Branches and shared files
 
-**Topics and tagging are done** (every problem is filed in the topic tree, every card has practice problems). The files listed in AUDITS.md hold every tree decision, repair, accuracy review and capacity count, and the interface and accessibility reviews; how a contest is added is in [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md), "The order of work", step 0. The textbooks are described in `curriculum/README.md`, and how the app uses them in CONVENTIONS §14.
+- Claude works on `claude/` branches and Codex on `codex/` branches. When two tasks run at once, each has a branch of its own, edits only its own lines in the shared files, and says which shared files it changed. A branch that was deleted is made again from current `main` when new work needs it.
+- **Textbook work goes to Claude, not Codex:** `curriculum/` and `js/data/curriculum/`.
+- **Any agent may edit the shared files:** `PLAN.md`, `CHANGELOG.md`, `QUESTIONS.md`, the other guides, `curriculum/TRACKER.md` and the `?v=` version numbers in `index.html`. When branches meet, keep both sides' changes.
 
-## Running the checks in a cloud session
+## Publish a change
 
-**Don't run the test suites yourself, and don't wait for GitHub's (owner, 2026-12-25: "just occasionally look back at GitHub tests"; this replaces the rule of December 22).** This rule comes before every list of checks in these files.
+1. **Build what the change needs.** `python3 tools/bump-versions.py --changed` raises the version numbers in `index.html` for every changed file and rebuilds the files generated from the textbooks and the problem data.
+2. **Don't run the test suites yourself, and don't wait for GitHub's.** Take one quick look at a page whose looks or behavior you changed. For code that the whole app shares (`js/app.js`, `js/learn-answer.js`, `index.html` beyond its version numbers), open the app and try the changed feature before merging. This comes before every list of checks in these files.
+3. **Merge your own pull request right away,** after each chapter or other finished piece of work, so that pull requests don't pile up and clash. First pull `main` into your branch and keep both sides of any conflict. Then push, open the pull request and merge it. `main` is what the live app shows, so a merged change is live. Bring your branch up to date with `main` before the next piece of work. If the last pull request has merged, open a new one from the same branch. Never merge another agent's pull request.
+4. **Describe it fully, in plain English.** Pull requests are how the owner follows the work: say what changed and why, for every commit in it. If a pull request gets another push after it is opened, update its title and description, and add a short comment that says what the new commit changed and why.
+5. **Look at GitHub's results on `main` now and then,** and fix anything red in a later push.
 
-- **Make the change, push, open the pull request with a description, merge it and go on.** Take one quick look at a page whose looks or behavior you changed.
-- **Look at GitHub's results now and then,** and fix what they show in a later push. GitHub runs the gates and the browser checks on `main`.
-- **What a change needs before a push** is only what it is built with: the version bump, and any file that another is generated from, such as `node tools/curriculum/build-summary.cjs` for a chapter, or `node tools/build-problem-catalog.cjs` for problem data.
-- The lists below say which check covers what. Use them to find the one that GitHub reports failing, or when the owner asks for checks:
-  - *A chapter or matter page:* its own verify script, `check-chapters.cjs` or `check-matter.cjs`, `check-display-width.cjs`, its figure script if a figure changed, and `check-pages.cjs` with `PART=pages` and `CHAPTERS` naming only those pages (about ten seconds; the other part, `PART=app`, tests answering, saving and the links to the books, so it runs only when `js/textbooks.js` or `js/app.js` changes). A changed chapter also needs `node tools/curriculum/build-summary.cjs` and `node tools/build-problem-catalog.cjs` (the bump tool runs both).
-  - *An answer key, tag or statement:* `tests/problem-catalog.cjs`, `tests/answer-keys.cjs`, `tools/validate-problem-db.js`, and the verify scripts of the chapters that place the problem (none if no chapter does).
-  - *App code:* the browser checks and tests of the feature you touched.
-  - *Markdown only:* nothing, except `build-topic-tree.py --check` after `TOPIC-TREE.md` and `check-spec.py` after a chapter specification.
+## Problems and answers
 
-`./tools/gates.sh` runs the convention, topic, list, shelf, topic-tree, practice-gap, diagram, statement, lab and database checks, stopping at the first failure. It does not run `check-labels.py` or every regression suite below. It also runs the curriculum checks (`tools/curriculum/`), whose verification scripts need Python's `sympy` and `numpy` (`python3 -m pip install sympy numpy`; CI installs them in `.github/workflows/checks.yml`). Those scripts were about 16 of the 17.5 minutes of a CI run, so `tools/curriculum/run-verify.py` runs only the chapters a change touches (the script or its chapter's data file; all of them when `verify/common.py`, `js/learn-answer.js` or an answer key changes), side by side; a change that touches no textbook runs none and needs no `sympy`. `GATES_FULL=1 ./tools/gates.sh` runs every chapter, as CI does on each push to `main`; a pull request's CI run checks only its changed chapters (owner, 2026-12-14). It writes logs to `/tmp`; if that path is unavailable, run the constituent commands with logs in a writable directory.
+- **Mark your mistake.** Every problem that is added, or edited in its key, statement, solution or tags, gets a Mark your mistake follow-up if it has none.
+  - Not needed: a bulk move or renaming of many problems, topics or cards (check that the move is right, and write follow-ups only where an answer, statement or solution really changed), a voided problem, a spelling fix, or placing a problem in a textbook.
+  - It belongs to Practice and Arena only. The textbooks have no Mark your mistake panel.
+  - Paused: going back over older problems that nobody has touched, and the problem diagnostics, which stopped at PR #515. Resume either only when the owner asks. If the diagnostics resume, use the live [register](tools/data/diagnostic-reviews.json) to leave out problems already done ([checkpoint](AUDITS.md#problem-diagnostics-through-pr-515)).
+- **The agent that finds an issue fixes it and marks it.** That includes a wrong key, tag or figure found while choosing problems for a textbook. A corrected answer key always gets a grading note that explains the difference (AUTHORING-STANDARD §11).
+- **How to correct a problem** (CONTRIBUTING, "Cards, solution routes and follow-up questions"; CONVENTIONS §11):
+  1. solve it again;
+  2. correct the key or the wording;
+  3. record the derivation and the rating decision in `tools/data/diagnostic-reviews.json`;
+  4. write the follow-up in `js/data/problems/review-guidance.js`;
+  5. rebuild the catalog with `node tools/build-problem-catalog.cjs`.
+- **Every number is checked by computation,** not only by reading.
+- How a contest is added: [PLAN-HISTORY.md](docs/history/PLAN-HISTORY.md), "The order of work", step 0.
 
-```bash
-export JSC=$PWD/tools/jsc-node
-# Set CHROME to an installed Chromium executable before browser-dependent checks.
-python3 tools/scan-conventions.py && python3 tools/check-topics.py && python3 tools/check-lists.py
-python3 tools/check-diagrams.py && python3 tools/check-statements.py && ./tools/check-lab.sh
-python3 tools/check-labels.py          # 7 font-related far-move findings are known (2026-10-24)
-node tools/curriculum/build-summary.cjs --check   # the app's list of textbook sections matches the chapters
-python3 tools/build-topic-tree.py --check   # topic-tree.js matches TOPIC-TREE.md
-python3 tools/hmmt-results.py --check    # HMMT ratings match the official solve counts (also in gates.sh)
-node tools/check-topic-tree.js              # tree, card homes, problem tree tags (CONVENTIONS §15)
-node tests/practice-sessions.cjs
-node tests/practice-topics.cjs        # tree-only pools, ancestry, eligibility and search (also in gates.sh)
-node tests/answer-keys.cjs
-node tests/textbook-search.cjs      # Search this book...
-node tests/search-index.cjs         # the card search's semantic index covers every card
-node tests/problem-difficulty.cjs
-node tests/mock-contests.cjs
-node tests/card-text.cjs             # raw LaTeX comparisons and linked prose survive HTML insertion
-node tools/practice-gaps.js --check     # every card has two practice problems
-$JSC tools/validate-problem-db.js
-```
+## Cards, tags and topics
 
-- **All the browser checks:** `node tools/browser-checks.cjs` runs them with its own server (no names: all; a name such as `check-browse`: that one; `pages 1/6`: a share of every textbook page). GitHub runs them on every push to `main` that touches the app (`.github/workflows/browser.yml`, started by hand with `gh workflow run browser.yml --ref <branch>`), so a session without a browser reads the result there.
-- **Styles:** `node tools/check-doubled-styles.cjs` after changing `css/` (no browser, about a second; also in `gates.sh`) fails when a later rule sets the same property again for the same style, so that the earlier value never applies. Change the value where it stands instead of adding a second one.
-- **Phone width:** `tools/check-phone.cjs` opens every kind of page at 375 px in both themes.
-- **Two tabs, search addresses:** `tools/check-two-tabs.cjs` after changing how lists, settings or practice sets are saved; `tools/check-search-address.cjs` after changing the search box or `getRoute`.
-- **Flashcards, Quiz, the cards' tools, printing, Firefox:** `tools/check-study-pages.cjs`, `check-math-tools.cjs`, `check-print.cjs` and `check-firefox.cjs`, each after a change to what its name says.
-- **Saved progress and popups:** `tools/check-saved-progress.cjs` after changing `js/study-storage.js`, `js/keep-progress.js`, Export or Import progress, or how a popup opens and closes.
-- **Textbooks:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/curriculum/check-pages.cjs` checks every page of the books, and with `PART=app` answering, saving, export and import, the links to the books from the rest of the app, and the old books' addresses.
-- **Settings previews / math rendering:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-settings-preview.cjs` compares the problem preview with Practice and the textbook screen with its page, in both themes, then presses every option of every setting and checks that exactly the screens it names change.
-- **Tree topic picker:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8895 node tools/check-practice-topics.cjs` checks tree-only options, ancestor pools, counts/difficulty, sparse topics, keyboard/scroll, old/new saved sets and untimed exact-value grading in both themes at desktop/mobile sizes. See AUDITS.md (Tree-only Practice a topic).
-- **Practice a card:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-practice-card.cjs` checks the card view of Practice a concept, the Formula/Method/Pattern chooser, the card search and counts, the difficulty note, and that a generated set has the asked number of problems, each citing the card and none twice as an AMC 10/12 twin, in both themes at desktop/mobile sizes.
-- **Mock settings:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-mock-settings.cjs` checks Mock a contest, Generate a mock: No trigonometry (AMC 8 and 10 only), No calculus, Only problems whose statement is shown in the app (beside them since 2026-11-22), the closed-by-default More settings panel (contest and subject variety, difficulty), the pool counts, the options saved with the set, and that a generated paper obeys them, in both themes at desktop/mobile sizes.
-- **Browse pages / problem sections:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-browse.cjs` checks a problem page's Topic, Difficulty and Brief solution sections (arrow alignment included), the Contests buttons, Problems by topic (tree rail, contest groups) and Problems by difficulty (stacked chart, contest chips, ranges) in both themes at desktop/mobile sizes.
-- **Contest finder:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-contest-finder.cjs` checks the Practice finder's placeholder, word-start matching ("hmmt feb geom 2025", "amc10a 2023"), round-by-round choices that open the subtest itself, a year alone listing its papers, and that a problem page's contest links open its own paper.
-- **Contest year pages:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-contest-page.cjs` checks the paper toggle (every width, address, reload), the plain problem tiles, and each paper's figures, Compare with yardsticks (all years, past ten papers, the sitting before), difficulty-by-question chart, subjects, years chart and topics against figures recomputed from the data files, including 2021's two AMC sittings, in both themes at desktop/mobile sizes.
-- **Contest profile:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-contest-profile.cjs` recomputes a card's profile figures (count, share, median and quartile ratings, contest shares, top topic, recent period) and a topic's (its subtree's problems, ratings, contests and most-cited card) from the data files and compares them with the page, for large, mid-sized and small cards and two topics in both themes at desktop/mobile sizes.
-- **Practice actions:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-practice-actions.cjs` checks unanswered-submit confirmation, Cancel/Escape, one-click completed submission, visible clearing/persistence, locked review, numeric/exact inputs and mock timeout/route cleanup.
-- **List sidebars and the letter row:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-list-sidebar.cjs` checks that a list page keeps "On this list" and its page tools under either Study sidebars setting (that setting hides only a space's section navigation), that Learn still follows it, and that All cards (Special:AllCards, formerly Special:AllPages) has the plain letter row and its jumps, in both themes at desktop/mobile sizes.
-- **SVG UI icons:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-ui-icons.cjs` checks drawn/box centering, font independence, star/list-menu synchronization and persistence, menus, tags, book/source links and experimental-page symbols.
-- **Lessons in the main search:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-lesson-search.cjs` checks that everyday queries, typos and lesson numbers find their lesson, that contest and nonsense queries find none, how many lessons show and where, and that the search works without the lesson index.
-- **Problems by their text:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-problem-text.cjs` checks that a quoted or described problem leads the main search, that a formula query keeps its cards first, that short, named and nonsense queries show no such problem, and that the search works without the index.
-- **Topics in the main search:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-topic-search.cjs` checks that a query naming or describing a topic shows that one topic after the first cards, that a described study list is found, that the word "topic" asks for topics, and that formula names, vague words, contests and nonsense show none (CONVENTIONS, "Topics in the main search"). Run it after changing `js/practice-topics.js`, the topic names or the main search.
-- **Special: commands:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-commands.cjs` checks Random/Problem's suggestions (every contest family with the count it draws from, then the five difficulty levels), Special:Contest, Special:Topic and Special:Book, and the Statistics tables, in both themes at desktop/mobile sizes.
-- **Accessibility:** `CHROME=/path/to/chromium COMPMATH_URL=http://localhost:8765 node tools/check-accessibility.cjs` checks the verified keyboard/contrast fixes; see docs/history/audits/app.md (Accessibility review).
-- **Serving and checking pages:** `python3 -m http.server 8765` serves the app. Check pages in headless Chromium (check that Playwright and Chromium are installed; use `CHROME` as `executablePath`): 0 KaTeX errors, no overflow at 375 px, light and dark.
-- **The app's code** (split 2026-12-24): `js/app.js` starts everything. The areas in `js/card-face.js`, `asymptote.js`, `settings-page.js`, `practice-page.js`, `learn-search.js`, `list-editor.js`, `contest-pages.js` and `special-pages.js` are each one function that `js/app.js` calls once while it starts, at the place where the code used to stand. What an area shares goes through the `app` object near the top of `js/app.js`. In an area's file, a name that changes later, or that `js/app.js` sets after the call, is written `app.name`; anything else is taken from `app` at the top of the file. A new name shared with an area needs a line in `app`, and what an area hands back is in its closing `return`. These files load with `defer`, before `js/app.js`, so the app still opens from disk. What the app knows about each contest (its color, group, short name, time limit, statements folder and credit line, archive) is one row in `js/contest-facts.js`. A search box with suggestions under it uses `js/suggest-list.js` for opening, closing, the arrow keys, Enter, Escape, the pointer and the screen reader attributes, and keeps only its own search and rows.
-- **Versions:** `python3 tools/bump-versions.py --changed` bumps `?v=` in `index.html` for every changed file and syncs the lab pages. By hand: bump `?v=` for every touched file, then run `python3 tools/sync-lab-versions.py` so the lab pages load the same versions; `check-lab.sh` fails if they drift. Bump `STATEMENTS_V` in `js/contest-pages.js` when statement files change.
-- **On-demand assets.** Keep chapter and deferred contest assets in the inert template in `index.html` so the version tool can still find their URLs. When editing a chapter, run the version tool to refresh `js/data/textbook-summary.js`, `js/data/lesson-index.js` and `js/data/problems/lesson-links.js`, or regenerate them with `node tools/curriculum/build-summary.cjs`, `node tools/curriculum/build-lesson-index.cjs` and `node tools/build-problem-catalog.cjs` before bumping versions manually. `tools/gates.sh` checks the summary. Statement imports still use `STATEMENTS_V` and the contest's statement folder in `js/contest-pages.js`.
+- **One fact, one home.** A fact is written in full in one place; other places link to it.
+- **Before editing any card, reread CONVENTIONS §1 and §2.** A Key forms bullet is the maths, then ` — `, then a short lowercase gloss, never a paragraph. Every Key form is proved in Why it works.
+- **Every card has at least two practice problems:** linked contest problems, or else exercises in `extra-problems.js`. `gates.sh` fails otherwise. A new card follows the checklist in CONVENTIONS, "New cards are registered".
+- **A tag** on a problem is a formula, method or pattern card that it cites (`cards`, `alternateCards`). Tag a card only where the problem's route really uses it, never to give a new card a problem. A tag on a problem shared by an AMC 10 and an AMC 12 goes on both.
+- **Be critical, not passive.** When you tag or file a problem, look for errors and say so. If no card or topic really fits, or a strategy, tag, card or topic is wrong, fix it or add a row to `QUESTIONS.md`. Don't settle for the best-fitting tag.
+- **A missing formula or card** found on the way goes into `QUESTIONS.md` for approval, with the next P-number, newest first. Until it is decided, the problem cites the nearest card.
+- **Filter candidates with common sense first.** Propose what AMC, AIME or olympiad problems actually use. A result used only in olympiads belongs when it is shown to matter there: name the kind of problem it solves. A result never used in contests, such as Dirac's theorem or the Prime Number Theorem estimate, stays out.
+- **LIVE's concept tags** (`tools/live-cache/`) are hints for finding problems and gaps, never a source of tags or text.
+- **Search.** Rebuild the search index once, at the end of a step, not after each small card edit. Don't correct every search that ranks badly: change the search or a card's keywords when a result is off by a lot, or when the change helps many searches. The benchmark doesn't have to be perfect.
 
-## Standing preferences
-- **Ask when a request is unclear (owner, 2026-12-26).** If what the owner asks can be read in more than one way, ask which is meant before acting, instead of assuming. Small development decisions that a request leaves open are the agent's to make.
-- Shared files (`PLAN.md`, `CHANGELOG.md`, `curriculum/TRACKER.md`, `QUESTIONS.md` and the `?v=` version numbers in `index.html`): any agent may edit them, and when branches meet both sides' changes are kept (WHO-DOES-WHAT.md, "Standing arrangements"; this replaces the one-editor rule of 2026-12-12). When two book tasks run at once, each edits only its own lines and tells the other which shared files it changed (the owner's Claude Duet channel "1" keeps that log).
-- Branches: the owner's Claude Duet channel "1" and the jobs it starts commit on the lasting branch `claude/channel-1` (owner, 2026-12-12); since each book became its own task (owner, 2026-12-20), a second book task running at the same time works on its own `claude/` branch, as Algebra III did on `claude/algebra-iii`. A branch the owner has deleted is recreated from current `main` when new work needs it (owner, 2026-12-14).
-- **Each agent merges its own pull request right after each chapter** or other finished piece of work, so that pull requests do not pile up and clash in the shared files (owner, 2026-12-22; this replaces "only the owner merges into `main`"). First pull `main` into the branch and keep both sides of any conflict. Push, open the pull request and merge it right away, without running the test suites or waiting for GitHub's (owner, 2026-12-25). Look at GitHub's checks on `main` now and then, and fix anything red in a later push. This holds for every change. For code the whole app shares (`js/app.js`, `js/learn-answer.js`, `index.html` beyond its `?v=` numbers), open the app and try the changed feature before merging, because `main` is what the live app deploys from. Bring the branch up to date with `main` before the next chapter. Never merge another agent's pull request.
-- **How the textbook work runs (owner, channel "1")**:
-  - Never resume or restart work on your own after a usage limit resets; wait until the owner says to go on (2026-12-18).
-  - All twelve books are written (2026-12-23). If the owner ever starts another, two book tasks run at once, each its own task (2026-12-20).
-  - After each book is written, read the whole book through, chapter by chapter, for teaching mistakes and readability; this is separate from the short review at the end of each chapter (2026-12-20).
-  - Textbook work goes to Claude, not Codex (2026-12-17).
-  - Where there isn't a good option that is both easy to use and keeps the rules, do something sensible and say what you chose, rather than ask (2026-12-15).
-- After each push, the branch has an open PR with a full description (owner, 2026-12-11): update the open PR's title and body to cover every commit on it, or open a new PR from the same branch if the last one has merged. Pull requests are how the owner follows the work (owner, 2026-12-12), so after each push also add a short plain-English comment on the PR saying what that commit changed and why.
-- Update the files regularly, but not too often (owner, 2026-10-24): update "Current state" in `PLAN.md` and `CHANGELOG.md`, and commit and push, about every 30 cards or 25 problems, and at the end of a step.
-- Mark your mistake is a Practice and Arena feature only (owner, 2026-12-06): the new books get no Mark your mistake panel, and placing a problem in a book does not call for a follow-up. Any problem that is edited (key, statement, solution or tags) gets a follow-up by default if it has none (owner, 2026-12-24). A bulk change, such as moving or renaming many problems, topics or cards at once, does not call for one on each problem: check that the move is right, and write follow-ups only where an answer, statement or solution really changed. Voided problems and spelling fixes need none either (owner, 2026-12-25). Follow-ups are written by the diagnostics procedure (CONTRIBUTING, "Cards, solution routes and follow-up questions").
-- Filter candidates with common sense before they go into `QUESTIONS.md`: propose what AMC, AIME or olympiad problems actually use. An olympiad-only result belongs when it is shown to be significant there (cite the kind of problem it solves); results never used in contests, such as Dirac's theorem or the Prime Number Theorem estimate, stay out (owner, 2026-10-30).
-- Every missing formula or card found while tagging goes into `QUESTIONS.md` ("Candidate new cards from the practice pass", next P-number, at the top of the table) for approval; the problem cites the nearest card meanwhile.
-- Never put the owner's name in the app's files.
-- Problems are found by their text only inside the main search, in the subtle form of 2026-12-24 (owner): at most three, for a query of three telling words or more, leading only when the query quotes or closely describes a problem (CONVENTIONS, "Problems by their text"). Do not grow it into a problem search page or box.
-- Never re-add a separate problem search, the in-app find, hints, a label setting, or a level filter. Exception (owner, 2026-11-29): the textbooks may give a hard Practice, Review or Challenge Problem (only hard ones; most have none) one or two short hints, each behind a line reading Hint that toggles it (curriculum/AUTHORING-STANDARD.md §14); Practice and the archive stay hint-free. The book-scoped chapter search is explicitly requested (2026-11-06); keep it separate from the main reference search.
-- Before editing any card, reread CONVENTIONS §1 and §2: a Key forms bullet is the maths, then ` — `, then a short lowercase gloss, never a paragraph; every Key form is proved in Why it works (owner, 2026-11-01).
-- One fact, one home.
-- Every number is checked by computation.
-- Every card, new ones included, has at least two practice problems (linked contest problems, else exercises in `extra-problems.js`); `gates.sh` fails otherwise. A new card follows the checklist in CONVENTIONS ("New cards are registered").
-- A "tag" on a problem is a formula, method or pattern card it cites (`cards`, `alternateCards`).
-- Rebuild the search index once at the end of a step, not after each small card edit (owner, 2026-10-25).
-- Don't correct every search that ranks badly (owner, 2026-12-25): change the search or a card's keywords when a result is off by a lot, or when the change helps many searches, not to mend one phrase. The benchmark doesn't have to be perfect.
-- Be critical, not passive (owner, 2026-11-07): when tagging or filing a problem, look for errors and say so. If no card or tree node really fits, or a strategy, tag, card or node is wrong, record it (fix it, or add a `QUESTIONS.md` row) instead of settling for the best-fitting tag.
-- Tag a card only where the problem's route really uses it (never to give a new card a problem); a tag on a shared AMC 10/12 problem goes on both twins.
-- No sticky headers: a page's header scrolls away with the page (a side rail may stay beside it) (owner, 2026-10-31). On a phone the top bar stays pinned, at the owner's word, except in a textbook, where it scrolls away and the page menu and the book's search stay (owner, 2026-12-23).
-- Every modal dialog is centred across and sits slightly above the middle of the screen (6vh up), never pinned near the top; popups tied to something (dropdowns, previews, menus, drawers) stay by it. A destructive confirmation button (Clear, Delete) is solid red (owner, 2026-11-08; CONVENTIONS, "Dialogs sit just above the middle of the screen").
-- UI action/navigation icons use SVG and inherit existing colours; shared symbols are in `js/ui-icons.js`. Center the drawn bounds and icon box, preserve accessible names and hit areas, and keep math notation as text/KaTeX.
-- Dense full-row links keep their keyboard outline inside their own bounds, preserving content alignment and row height; ordinary buttons and inline links keep visible surrounding focus space.
-- Compact text-entry fields use a single border or editor underline; the Practice answer input uses one 1px blue border with no inset reinforcement; blank space outside it must not focus it through expanded mobile touch targeting (owner, 2026-11-09). Ordinary keyboard outlines use a 1px gap. Keep the card + button square and popup Create in the shared soft-button style, like Cancel (owner, 2026-11-09).
-- Search fields use a single focus border, without the extra outer accessibility ring (owner, 2026-11-08). Browse by Tag focuses its heading on opening rather than auto-focusing search; explicit search shortcuts still work.
-- Secondary soft actions, including Results overview, Cancel and Practice navigation, keep blue hover; inactive list toolbar buttons keep neutral hover. See CONVENTIONS for the explicit secondary-button rule.
-- Hover and focus colours follow where a control lives: inside a space (Learn, Practice, a reference space) a tile or choice lights up in the space's colour (`--space`, `--space-soft`); app-wide controls (top bar, tags, links) use the blue `--accent` (owner, 2026-11-08; CONVENTIONS, "Hover and focus colours follow where a control lives").
-- A brief note at the foot of the screen uses the app's toast (`toast()` in `js/app.js`, the look of "Opened strategies reset" in Settings), with a light shadow; no other bottom popup style, and no note for actions as frequent as Undo and Redo (owner, 2026-11-08).
-- Prefer app-styled searchable suggestions and dialogs to native browser dropdowns, prompts and confirmation popups. Practice sets save on exit without a confirmation; Finish and review submits directly when all non-voided questions are answered; otherwise it asks for confirmation (owner, 2026-11-09). Active answers have a small visible Clear answer button. Mock timeout always submits automatically and dismisses any pending manual-finish confirmation. Keep the top-left Back to Practice link and Save and exit during practice; do not duplicate the back link as a review button. Topic practice sets have no timer or timer setting (owner, 2026-11-05). The explicitly requested mock contests are timed, pause on exit/tab hiding, and auto-submit at zero (owner, 2026-11-08; MOCK-CONTESTS.md).
-- No boxes inside boxes: a subsection inside a panel is a heading over its content, not a second bordered box (owner, 2026-10-31).
-- Our own design language: rounded bordered cards, soft tints, pill buttons, hairlines. Take another site's structure when it is easier to use, never its look (owner, 2026-10-31).
-- Links are always the app's blue, never purple after a visit (owner, 2026-11-01).
-- No gradients on buttons (or other controls): solid colours only. The book covers are the one exception (owner, 2026-10-31).
-- The textbooks stay at a high level and are not too easy. Basic is not easy: a basic problem uses relatively simple techniques but can be hard to solve. An Introduction's Exercises are basic, not easy (owner, 2026-10-31).
-- No chapter or lesson title names the AMC 10 or AMC 12: an advanced chapter is "Advanced counting", not "Counting for the AMC 12" (owner, 2026-11-01).
-- Card order has two values, Curated and Most used; do not bring back "By contest tier". Ramsey $R(3,3)=6$ was removed on purpose (2026-10-23).
-- LIVE's concept tags (`tools/live-cache/`) are hints for finding problems and gaps, never a source of tags or text.
+## Textbooks
+
+- **How they are written** is in [AUTHORING-STANDARD.md](curriculum/AUTHORING-STANDARD.md), described in [curriculum/README.md](curriculum/README.md); how the app uses them is in CONVENTIONS §14.
+- **They stay at a high level and are not too easy.** Basic is not easy: a basic problem uses relatively simple techniques but can be hard to solve. An Introduction's Exercises are basic, not easy.
+- **A chapter has as many problems as its sections need,** each one there because it teaches or tests something the others don't.
+- **No chapter or lesson title names the AMC 10 or AMC 12.** An advanced chapter is "Advanced counting", not "Counting for the AMC 12".
+- **Hints:** only a hard Practice, Review or Challenge Problem may have one or two short hints, each behind a line that reads Hint; most have none (AUTHORING-STANDARD §14).
+- **If the owner ever starts another book,** two book tasks run at once, each its own task. When a book is written, read the whole book through afterwards, chapter by chapter, for teaching mistakes and readability. This is separate from the short review at the end of each chapter.
+- **Where no good option is both easy to use and within the rules,** do something sensible and say what you chose, rather than ask.
+
+## Never
+
+- **Never put the owner's name in the app's files.**
+- **Never copy from the Think Academy Year 2 PDFs** that the owner supplies: no text, exercises or figures, and never commit them. They are copyrighted; use them only as a guide to structure.
+- **Never load, link to, edit or delete `archive/old-textbooks/`,** where the thirteen old books are kept.
+- **Never bring back** a separate problem search, the in-app find, a label setting, a level filter, or hints in Practice and the archive. The search inside a textbook was asked for: keep it, separate from the main search. Problems found by their text stay a small part of the main search (CONVENTIONS §16).
+- **Never bring back** the card order "By contest tier" (the orders are Curated and Most used), or the card for Ramsey $R(3,3)=6$, which was removed on purpose.
+
+## Where things are
+
+| Question | File |
+|---|---|
+| What is running and what is open | `PLAN.md` |
+| How cards, figures, tags and pages are made; the gates (§7) | `CONVENTIONS.md` |
+| How the interface looks and behaves | `CONVENTIONS.md` §16 |
+| How to add a card or a problem, and shared files | `CONTRIBUTING.md` |
+| Which check covers what, and how the app's code is laid out | `CHECKS.md` |
+| Decisions waiting for the owner | `QUESTIONS.md` |
+| The topic tree and its rules | `TOPIC-TREE.md` |
+| Finished work, old audits and old changelogs | `docs/history/`, `AUDITS.md` |
