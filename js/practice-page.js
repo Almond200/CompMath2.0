@@ -193,6 +193,7 @@ window.AppPracticePage = function (app) {
   }
   // The red line under the answer box, the same in Practice and Arena, for an answer whose form can't
   // be right. It shows at once, or after a pause when the typing may be on its way to a good answer.
+  // Leaving the box doesn't hurry it: a line that appears during a press moves the button being pressed.
   // Returns a function to call after each change: whether the answer could be read, and a note to add.
   function watchAnswerForm(input, slug) {
     const line = $content.querySelector('#practice-answer-error');
@@ -201,7 +202,6 @@ window.AppPracticePage = function (app) {
       clearTimeout(timer);
       if (input.isConnected) line.textContent = text;
     };
-    input.addEventListener('blur', show);
     return (readable, note = '') => {
       clearTimeout(timer);
       const wordy = practiceSessions.wantsNumberOnly(slug, input.value), wrong = wordy || !readable;
