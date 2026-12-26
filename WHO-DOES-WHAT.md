@@ -17,6 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
+| Claude | Wording that claimed more than the app knows | CHANGELOG | 2026-12-26 |
 | Claude | Quick quizzes and flashcards: instant recall, clearer cards, drawings | `claude/quick-study-sets`, `claude/study-diagrams` | 2026-12-26 | In progress |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.

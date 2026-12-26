@@ -351,7 +351,7 @@ window.AppPracticePage = function (app) {
       const pairs=paper?.minutesPerPair ? ' · '+paper.minutesPerPair+' minutes per pair' : '';
       info.textContent=mode==='paper'
         ? paper ? `${paper.problems.length} problems · ${paper.minutes ? paper.minutes+' minutes' : 'Untimed'}${pairs}${selfChecks ? ' · '+selfChecks+' you check yourself' : ''}` : ''
-        : `${f.count} problems · ${f.minutes} minutes · ${adv.difficulty<0?'Easier than':adv.difficulty>0?'Harder than':'As hard as'} the ${model.startYear}–${model.endYear} papers`;
+        : `${f.count} problems · ${f.minutes} minutes · ${adv.difficulty<0?'Easier than':adv.difficulty>0?'Harder than':'About as hard as'} the ${model.startYear}–${model.endYear} papers`;
       info.hidden=!info.textContent;
       let pool=[],ownShort=false;
       if(model){
@@ -368,8 +368,8 @@ window.AppPracticePage = function (app) {
         ownShort=own()&&sources.length>1;
         pool=window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem,sources);
         form.querySelector('.mock-generation-info').textContent=own()
-          ? `The problems come from older ${family} papers${oldName?` (called ${oldName[0]} until ${oldName[1]})`:''}, starting with ones you haven’t tried. The ${model.startYear}–${model.endYear} papers are left out, so you can still take those as mocks.`
-          : `The problems come from the contests you choose, starting with ones you haven’t tried, and keep their own kind of answer. ${SELF_CHECK_NOTE}`;
+          ? `The problems come from older ${family} papers${oldName?` (called ${oldName[0]} until ${oldName[1]})`:''}, starting with ones you haven’t tried in this app. The ${model.startYear}–${model.endYear} papers are left out, so you can still take those as mocks.`
+          : `The problems come from the contests you choose, starting with ones you haven’t tried in this app, and keep their own kind of answer. ${SELF_CHECK_NOTE}`;
       }
       if(mode==='generated'){
         const openAdv=advBox.querySelector('details')?.open, n=advChanged();
@@ -502,7 +502,7 @@ window.AppPracticePage = function (app) {
     }
     const group = (finished, title) => {
       const items = sets.filter(s => (s.status === 'finished') === finished);
-      if (!items.length) return `<p class="prob-note">${finished ? 'No completed sets yet.' : 'No unfinished sets.'}</p>`;
+      if (!items.length) return `<p class="prob-note">${finished ? 'No finished sets yet.' : 'No unfinished sets.'}</p>`;
       const listId = 'practice-history-' + (finished ? 'completed' : 'unfinished');
       const rows = items.map(s => {
         const score = finished ? mockScore(s) : null;
@@ -518,7 +518,7 @@ window.AppPracticePage = function (app) {
       }).join('');
       return `<div class="pl-list practice-history-list" id="${listId}">${rows}</div><button type="button" class="show-more-btn practice-history-more" aria-controls="${listId}" aria-expanded="false" hidden>Show all</button>`;
     };
-    return `<section class="sh-section" id="resume-practice-sets"><h3>Resume a set</h3>${group(false)}</section><section class="sh-section" id="past-practice-sets"><h3>Completed sets</h3>${group(true)}</section>`;
+    return `<section class="sh-section" id="resume-practice-sets"><h3>Resume a set</h3>${group(false)}</section><section class="sh-section" id="past-practice-sets"><h3>Finished sets</h3>${group(true)}</section>`;
   }
   let practiceHistoryObserver;
   function wirePracticeHistory(root) {
@@ -1099,7 +1099,7 @@ window.AppPracticePage = function (app) {
     ].filter(Boolean).map(value => `<p class="practice-results-meta">${value}</p>`).join('');
     $content.innerHTML = practiceResultsHtml({
       back:`<a class="back-link" href="#/practice">${uiIcon("arrow-left")} Back to Practice</a>`,
-      title:mock ? 'Mock complete' : 'Practice complete',
+      title:mock ? 'Mock finished' : 'Practice finished',
       subtitle:`${escapeAttr(practiceSetLabel(set))} · ${total} problem${total === 1 ? '' : 's'}${mock ? (set.mock.mode==='paper' ? ' · Past paper' : '') : ' · '+escapeAttr(levelText(set))}`,
       intro:'<p id="practice-save-status" role="status"></p>', meta, stats, insights:practiceInsightsHtml(set,outcomes,counts,detailUrl), reviewUrl, rows
     });

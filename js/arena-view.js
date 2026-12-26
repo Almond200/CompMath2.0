@@ -179,7 +179,7 @@
       pointsBySession.get(point.event.session).push(point);
     });
     const groups = [...sessions.values()].reverse();
-    if (!groups.length) { box.textContent = 'Completed sets will appear here for review.'; return; }
+    if (!groups.length) { box.textContent = 'Finished sets will appear here for review.'; return; }
     const previewSize = 4;
     function appendRows(rows) {
       for (const events of rows) {
@@ -302,9 +302,9 @@
       <section class="sh-section arena-hero" id="arena-overview"><div><h3>${title}</h3>
       ${placed ? `<div class="arena-big">${number(t.rating)} <small>Elo</small></div>
         ${established < ctx.roots.length ? '<p class="arena-note">Early estimate: ' + established + ' of ' + ctx.roots.length + ' subjects settled</p>' : ''}
-        <p class="arena-note">${!postPlacement.length ? 'Starting rating from placement' : signed(delta) + ' overall Elo in your latest rated set'}</p>` :
+        <p class="arena-note">${!postPlacement.length ? 'Starting rating from placement' : (number(delta) === '0' ? 'No change in overall Elo' : signed(delta) + ' overall Elo') + ' in your latest rated set'}</p>` :
         `<p>Take one set of ${placementTotal} problems across a range of difficulties. Your starting rating applies to all four subjects.</p>
-        ${placementCompleted ? `<small>${placementCompleted} of ${placementTotal} placement problems completed</small>` : ''}`}</div>
+        ${placementCompleted ? `<small>${placementCompleted} of ${placementTotal} placement problems done</small>` : ''}`}</div>
       ${placed ? trendPlot('Overall') :
         `<div class="arena-placement"><h4>How placement works</h4><ul>
           <li>There is no clock. Save and exit whenever you need a break.</li>
@@ -489,7 +489,7 @@
     const points = stats.points.filter(p => p.event.session === id);
     const placement = events.some(e => e.placement) || (points.length > 0 && points.every(p => p.calibration));
     const startedHere = stats.baseline?.event.session === id;
-    const title = placement ? (startedHere ? 'Placement complete' : 'Placement incomplete') : 'Rated set complete';
+    const title = placement ? (startedHere ? 'Placement complete' : 'Placement incomplete') : 'Rated set finished';
     const focus = focusOf(state,events);
     const topic = ctx.roots.find(root => root.id === focus);
     const subjectName = topic ? ctx.topicLabel(topic) : 'Mixed subjects';
@@ -555,8 +555,8 @@
     const placementCount = stats.points.filter(p => p.calibration && p.event.at <= events.at(-1).at).length;
     const note = [
       events.some(e => e.timedOut) ? 'Submitted when time ran out.' : '',
-      placement ? startedHere ? `Your starting rating applies to all four subjects. Textbooks at this level: ${inSentence(ctx.startingBooks(rating))}.` :
-        `${placementCount} of ${A.PLACEMENT_SIZE} placement problems completed. Return to Arena to continue.` : '',
+      placement ? startedHere ? `Your starting rating applies to all four subjects. Textbooks to start with: ${inSentence(ctx.startingBooks(rating))}.` :
+        `${placementCount} of ${A.PLACEMENT_SIZE} placement problems done. Return to Arena to continue.` : '',
       ctx.oldNames(events.map(event => event.slug))
     ].filter(Boolean).join(' ');
     ctx.container.innerHTML = ctx.reviewResults({back:back(ctx), title, subtitle, arena:true, stats:figures, rows,
@@ -986,7 +986,7 @@
               // Next stays available either way (audit item 150): after a wider pool is chosen in
               // Settings, the same press draws from it, so placement never gets stuck.
               note.textContent = status === 'offline' ? 'The next problem could not load. Try again.'
-                : 'You have seen every problem Arena can use here. In Settings, under Arena problems, you can also allow problems on other sites. Then press Next problem again. Save and exit keeps your progress.';
+                : 'You have already opened or tried every problem Arena can use here. In Settings, under Arena problems, you can also allow problems on other sites. Then press Next problem again. Save and exit keeps your progress.';
               nextButton.disabled = false;
               return;
             }

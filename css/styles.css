@@ -4679,6 +4679,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-options { border: 0; margin: var(--sp-3) 0; padding: 0; }
 .arena-options legend { padding: 0; color: var(--text-dim); font-size: calc(var(--fs-ui) * var(--tx)); font-weight: 700; margin-bottom: var(--sp-1); }
 .arena-options div, .arena-actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.arena-note[data-arena-target] { margin-bottom: var(--sp-3); }
 .arena-options + .arena-note:not([data-arena-target]) { margin-bottom: var(--sp-3); }
 .arena-options label { position: relative; }
 .arena-options input { position: absolute; opacity: 0; width: 1px; height: 1px; }
@@ -4691,6 +4692,7 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
 .arena-table-wrap { overflow-x: auto; }
 .arena-subject-table { width: 100%; border-collapse: collapse; text-align: right; font-variant-numeric: tabular-nums; font-size: calc(var(--fs-md) * var(--tx)); margin-top: 10px; }
 .arena-subject-table th:first-child { text-align: left; }
+.arena-subject-table small { white-space: nowrap; }
 .arena-subject-table td, .arena-subject-table th { padding: var(--sp-2) var(--sp-1); }
 .arena-subject-table tr + tr, .arena-subject-table tbody, .arena-study-row + .arena-study-row, .arena-log + .arena-log { border-top: 1px solid var(--border); }
 .arena-subject-table thead { color: var(--text-dim); font-size: calc(var(--fs-sm) * var(--tx)); }
