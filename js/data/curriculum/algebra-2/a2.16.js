@@ -378,7 +378,9 @@ Two cautions. Squaring loses signs, so a value found this way must be checked ag
 
 {{item:p-pumac09}}
 
-{{item:p-lehigh21}}`
+{{item:p-lehigh21}}
+
+{{item:p-chmmc18}}`
     }
   },
   close: {
@@ -867,7 +869,7 @@ so $\cos(\alpha-\beta)=-\frac12$. By symmetry the same holds for every pair: the
       answer: "-3/5",
       problem: String.raw`Angles $\alpha$ and $\beta$ satisfy $\cos\alpha+\cos\beta=\frac12$ and $\sin\alpha+\sin\beta=1$. Find $\cos(\alpha+\beta)$.`,
       solution: String.raw`Call the two sums $C=\frac12$ and $S=1$. Squaring and adding gave $C^2+S^2=2+2\cos(\alpha-\beta)$. Squaring and subtracting brings in the sum of the angles:
-$$\begin{aligned}C^2-S^2&=\cos2\alpha+\cos2\beta+2\cos(\alpha+\beta)\\&=2\cos(\alpha+\beta)\cos(\alpha-\beta)+2\cos(\alpha+\beta)\\&=\cos(\alpha+\beta)\left(2+2\cos(\alpha-\beta)\right).\end{aligned}$$
+$$\begin{aligned}&C^2-S^2\\&=\cos2\alpha+\cos2\beta+2\cos(\alpha+\beta)\\&=2\cos(\alpha+\beta)\cos(\alpha-\beta)+2\cos(\alpha+\beta)\\&=\cos(\alpha+\beta)\left(2+2\cos(\alpha-\beta)\right).\end{aligned}$$
 Here $\cos2\alpha+\cos2\beta=2\cos(\alpha+\beta)\cos(\alpha-\beta)$ is the sum of the formulas for the cosine of $(\alpha+\beta)\pm(\alpha-\beta)$.
 
 Dividing the two results,
@@ -916,6 +918,20 @@ $$\frac{2/\sqrt5}{\sqrt{1+4/5}}=\frac{2/\sqrt5}{3/\sqrt5}=\frac23.$$`
       solution: String.raw`__Odd $n$ fail.__ At $x=225^\circ$, $\sin x=\cos x=-\frac{\sqrt2}2$, and for odd $n$ the sum $\sin^nx+\cos^nx$ is negative, below $\frac1n$.
 
 __Even $n=2k$.__ With $a=\sin^2x$ and $b=\cos^2x$, $a+b=1$ and $a,b\ge0$. By the power mean inequality (A2.12.3), $\frac{a^k+b^k}2\ge\left(\frac{a+b}2\right)^k$, so $\sin^nx+\cos^nx=a^k+b^k\ge2^{1-k}$, with equality at $x=45^\circ$. The condition holds for all $x$ exactly when $2^{1-k}\ge\frac1{2k}$, that is, $2^k\le4k$. This holds for $k=1,2,3,4$ (at $k=4$, $16=16$) and fails for $k=5$, where $32>20$; and once $2^k>4k$ with $k\ge5$, then $2^{k+1}>8k\ge4(k+1)$, so it fails for every larger $k$. The largest $n$ is $8$.`
+    },
+    "p-chmmc18": {
+      kind: "practice", slug: "2018-chmmc-individual-14",
+      answer: "72",
+      solution: String.raw`__Rewrite both parts with half angles.__ Since $A+B+C=180^\circ$, $\sin C=\sin(A+B)$ and $\sin\frac{A+B}2=\cos\frac C2$. So
+$$\begin{aligned}&\sin A+\sin B+\sin C\\&=2\sin\tfrac{A+B}2\left(\cos\tfrac{A-B}2+\cos\tfrac{A+B}2\right)\\&=4\cos\tfrac A2\cos\tfrac B2\cos\tfrac C2.\end{aligned}$$
+Also $\sin A\sin B\sin C$ is $8$ times the product of the three sines and the three cosines of the half angles. The condition becomes
+$$2\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2=\tfrac14.$$
+
+__The largest value of the left side.__ Let $s=\sin\frac C2=\cos\frac{A+B}2$. Then
+$$\begin{aligned}2\sin\tfrac A2\sin\tfrac B2\sin\tfrac C2&=\left(\cos\tfrac{A-B}2-s\right)s\\&\le(1-s)s\le\tfrac14.\end{aligned}$$
+The condition asks for equality in both places, so $A=B$ and $s=\frac12$, that is, $C=60^\circ$. The only triangles that qualify are equilateral.
+
+__The perimeter.__ With side $a$, $\frac{\sqrt3}4a^2=144\sqrt3$ gives $a=24$, and the perimeter is $72$.`
     },
     "p-lehigh21": {
       kind: "practice", slug: "2021-lehigh-math-contest-26",

@@ -227,7 +227,9 @@ The same pattern appears whenever a symmetric quantity is reduced to one paramet
 
 {{item:p-ahsme84}}
 
-{{item:p-own-vary}}` },
+{{item:p-own-vary}}
+
+{{item:p-chmmc26}}` },
     "A3.4.6": { body: String.raw`### Moving one unit at a time
 
 Two whole numbers add to $8$. The pair $2,6$ has squares adding to $40$; moving one unit gives $3,5$ and $34$; one more gives $4,4$ and $32$. Each move from a larger entry to a smaller one lowered the sum of squares, until the entries were within one of each other. To see when this works for other costs, look at the cost of each additional unit.
@@ -300,7 +302,9 @@ A symmetric constraint with a weighted objective needs care: the constraint may 
 
 {{item:p-chmmc20}}
 
-{{item:p-own-schur}}` },
+{{item:p-own-schur}}
+
+{{item:p-sixabc}}` },
   },
   close: { body: String.raw`### What this chapter established
 
@@ -627,6 +631,19 @@ The symmetric guess $p=q$ is right here, but only because $t$ is monotonic in $u
       answer: "E",
       solution: String.raw`Real roots need $a^2\ge8b$ and $4b^2\ge4a$, that is $b^2\ge a$. Then $a^4\ge64b^2\ge64a$, so $a\ge4$, and $b\ge\sqrt a\ge2$. Hence $a+b\ge6$. Both equalities hold at $a=4$, $b=2$, where $16=8\cdot2$ and $4=4$. The smallest value is $6$, choice $\boxed{\text{(E)}}$.`
     },
+    "p-chmmc26": {
+      kind: "practice", slug: "2026-chmmc-individual-11",
+      answer: "14",
+      solution: String.raw`__Name the quantities.__ The coefficients are real, so the roots are two conjugate pairs. Let their absolute values be $r$ and $s$ and their real parts $u$ and $v$. The polynomial is
+$$\left(x^2-2ux+r^2\right)\left(x^2-2vx+s^2\right).$$
+The constant term gives $r^2s^2=100$, so $rs=10$. The coefficient of $x^2$ gives
+$$r^2+s^2+4uv=69.$$
+
+__What is feasible.__ The roots are not real exactly when $|u|<r$ and $|v|<s$. Then $4uv$ lies strictly between $-4rs=-40$ and $40$, and every value in between occurs. So $r$ and $s$ are possible exactly when $rs=10$ and
+$$29<r^2+s^2<109.$$
+
+__The objective.__ The sum of the four absolute values is $T=2(r+s)$, and $(r+s)^2=r^2+s^2+20$. So $(r+s)^2$ takes exactly the values between $49$ and $129$. (Here $r^2+s^2$ must also be at least $2rs=20$, which holds.) As $T$ increases with $r+s$, it fills the open interval from $2\cdot7$ to $2\sqrt{129}$, and $m=14$.`
+    },
     "p-own-vary": {
       kind: "practice",
       title: "A turning point inside",
@@ -755,6 +772,23 @@ $$\begin{aligned}L&\ge3S^3-(3S-24)\frac{S^2}3=2S^3+8S^2\\&>2\cdot512+8\cdot64=15
 So $L=1536$ forces $S\le8$.
 
 __Attained.__ At $S=8$ the gaps $(8,0,0)$ give $L=3\cdot512=1536$. So $d-a=-S\ge-8$, and the minimum is $\boxed{-8}$, for example at $a=8$, $b=c=d=0$.`
+    },
+    "p-sixabc": {
+      kind: "practice",
+      answer: "1/4",
+      problem: String.raw`Find the largest number $k$ such that
+$$a^3+b^3+c^3+6abc\ge k(a+b+c)^3$$
+for all $a,b,c\ge0$.`,
+      solution: String.raw`Both sides have degree $3$, so assume $a+b+c=1$ (the case where all three are $0$ is clear). Let $P=ab+bc+ca$ and $r=abc$. From $a^3+b^3+c^3=1-3P+3r$, the left side is
+$$L=1-3P+9r.$$
+
+__An upper bound for $k$.__ At $\left(\frac12,\frac12,0\right)$, $P=\frac14$ and $r=0$, so $L=\frac14$. Hence $k\le\frac14$. The equal case $a=b=c$ gives only $L=\frac39=\frac13$, so it is not the worst case here.
+
+__The bound holds.__ Two estimates are available: $r\ge0$ gives $L\ge1-3P$, and Schur's inequality, $1-4P+9r\ge0$, gives $L\ge P$.
+- If $P\le\frac14$, then $L\ge1-3P\ge\frac14$.
+- If $P\ge\frac14$, then $L\ge P\ge\frac14$.
+
+So the largest $k$ is $\frac14$. (Equality needs $r=0$ and $P=\frac14$, that is, two equal numbers and a third equal to $0$.)`
     },
     "p-own-schur": {
       kind: "practice",

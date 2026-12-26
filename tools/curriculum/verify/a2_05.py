@@ -309,4 +309,12 @@ for dd in cands:
     assert sp.simplify(fb.subs(x, 8) + 24) == 0
 V["ch-bmt14"] = -24
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_c = 0
+for n in range(-10, 30):
+    D = Fr(19) ** 2 - 80 * n
+    if D < 0: continue
+    r = [(19 - math.sqrt(D)) / 10, (19 + math.sqrt(D)) / 10]; _c += sum(1 for u in set(r) if -1e-12 <= u < 4)
+V["p-humps"] = _c
+
 finish("algebra-2/A2.5", V, LETTER)

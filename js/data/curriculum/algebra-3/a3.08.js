@@ -242,7 +242,9 @@ On a closed arc a continuous function reaches its largest and smallest values. O
 
 {{item:p-own-arc}}
 
-{{item:p-amc02b}}` }
+{{item:p-amc02b}}
+
+{{item:p-aime08}}` }
   },
   close: { body: String.raw`### What this chapter established
 
@@ -667,6 +669,20 @@ __The range__ is $\left[0,\frac43\right]$. The ends are reached: $m=0$ at $t=-1$
       q: String.raw`For the same $f$, what is the greatest lower bound of $f(\theta)$ for $0<\theta<\pi$?`,
       answer: "1/3",
       solution: String.raw`On $(0,\pi)$, $t$ runs over $(0,\infty)$. The value $m$ is taken there when the quadratic has a positive root. Near $t=0$, $f$ is close to $\frac13$, and $f(t)>\frac13$ for $t>0$ since $3(1+t)^2-(t^2+3)=2t^2+6t>0$. So the greatest lower bound is $\frac13$, approached as $\theta\to0$ but not reached.`
+    },
+    "p-aime08": {
+      kind: "practice", slug: "2008-aime-i-14",
+      answer: "432",
+      solution: String.raw`Let $O$ be the center, so the radius is $9$, and let $\theta=\angle AOT$. Every position of $C$ gives one acute angle $\theta$, since $\cos\theta=\frac9{OC}$ ({{ref:fig:p-aime08}}).
+
+{{fig:p-aime08}}
+
+__Two legs for $BP$.__ The line $CT$ is perpendicular to $OT$. Measure along $OT$ and along $CT$. The foot of $A$ on line $OT$ is at distance $9\cos\theta$ from $O$ on the side of $T$, and the foot $D$ of $B$ is at the same distance on the other side. The distances of $A$ and $B$ from line $OT$ are both $9\sin\theta$, on opposite sides of it. As $P$ lies on the tangent at the same distance from line $OT$ as $A$, the segment $BP$ is the hypotenuse of a right triangle with legs
+$$9+9\cos\theta\quad\text{and}\quad18\sin\theta.$$
+
+__One variable.__ With $u=\cos\theta$,
+$$\begin{aligned}BP^2&=81(1+u)^2+324\left(1-u^2\right)\\&=405+162u-243u^2\\&=432-243\left(u-\tfrac13\right)^2.\end{aligned}$$
+The largest value would be $432$, at $u=\frac13$. The angle is acute, so $u$ takes every value between $0$ and $1$, and $\frac13$ is allowed: it is $OC=27$. So $m^2=432$.`
     },
     "p-amc02b": {
       kind: "practice",

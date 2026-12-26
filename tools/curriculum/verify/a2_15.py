@@ -257,4 +257,7 @@ assert all(h(u) >= 3 + 2 * mp.sqrt(2) - mp.mpf(10) ** -25 for u in g) and near(h
 # own proof: tan(t/2) = (1 - cos t)/sin t
 assert all(near(mp.tan(u / 2), (1 - mp.cos(u)) / mp.sin(u)) for u in g[::37])
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_h = 20 + 150 * math.sqrt(1 - .2 ** 2); assert abs(_h - (20 + 60 * math.sqrt(6))) < 1e-9; V["p-fermat22"] = round(_h) - 100
+
 finish("algebra-2/A2.15", V, LETTER)

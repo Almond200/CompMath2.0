@@ -354,4 +354,10 @@ def _add():
     return v
 V["p-hmmt07"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_s = 0; _n = 1
+while _s < 100000:
+    _n += 1; _m = 2 ** (_n - 1) - 1; _s = 3 * _s + _m * (_m + 1) // 2; assert _s == 2 ** (_n - 1) * (2 ** _n + 1) - 3 ** _n
+assert (_n, _s) == (9, 111645); V["p-fermat21"] = "B"; LETTER["2021-fermat-contest-23"] = ("B", 9)
+
 finish("algebra-2/A2.10", V, LETTER)

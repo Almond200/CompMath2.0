@@ -258,7 +258,9 @@ A function defined in pieces raises two checks. Each piece must send its inputs 
 
 {{item:p-amc12}}
 
-{{item:p-amc21}}` }
+{{item:p-amc21}}
+
+{{item:p-aime21}}` }
   },
   close: { body: String.raw`### What this chapter established
 
@@ -666,6 +668,29 @@ $$2\sum_{n=1}^{10}\frac{n(n+1)}2=2\cdot220=\boxed{440}.$$`
       solution: String.raw`__Two turns at a time.__ A round (Bernardo, then Silvia) is $x\mapsto2x+50$. Starting from $N$, Bernardo's $k$th number is $2^kN+50\left(2^k-2\right)$ and Silvia's is $2^kN+50\left(2^k-1\right)$.
 
 __Bernardo wins in round $k$__ when his $k$th number is below $1000$ and Silvia's is not. For $k\ge5$ Bernardo's number exceeds $1000$, so $k\le4$, and a smaller $N$ needs a larger $k$. For $k=4$: $16N+700<1000\le16N+750$, so $250\le16N<300$, and the smallest $N$ is $16$. (Round $3$ needs $8N\ge650$.) The digit sum is $7$, choice $\boxed{\text{(A)}}$.`
+    },
+    "p-aime21": {
+      kind: "practice", slug: "2021-aime-ii-15",
+      answer: "258",
+      hints: [String.raw`Which perfect squares can the recursion for $g$ reach from $n$?`],
+      solution: String.raw`__What the recursions compute.__ The rule for $f$ moves up by $1$ until it meets a square, adding $1$ each time. If $k^2$ is the least square with $k^2\ge n$, then
+$$f(n)=k+\left(k^2-n\right).$$
+The rule for $g$ moves up by $2$ and adds $2$ each time, so it meets only squares of the same parity as $n$. If $m^2$ is the least such square with $m^2\ge n$, then $g(n)=m+\left(m^2-n\right)$.
+
+__Which square $g$ reaches.__ If $k$ and $n$ have the same parity, then $m=k$ and the ratio is $1$. So $k$ and $n$ have different parities, and $m=k+1$.
+
+__The equation.__ From $7f(n)=4g(n)$,
+$$7\left(k+k^2-n\right)=4\left(k+1+(k+1)^2-n\right),$$
+which gives $3n=3k^2-5k-8$, so
+$$k^2-n=\frac{5k+8}3.$$
+Three conditions remain.
+- The right side is an integer: $k\equiv2\pmod3$.
+- $k^2$ is the first square: $(k-1)^2<n$, so $\frac{5k+8}3<2k-1$, that is, $k>11$.
+- $k$ and $n$ have different parities, so $\frac{5k+8}3$ is odd.
+
+The first two leave $k=14,17,20,\ldots$. For $k=14$ the difference is $26$, which is even. For $k=17$ it is $31$, which is odd, and $n=289-31=258$. Since $n>(k-1)^2$, a larger $k$ gives a larger $n$, so the least $n$ is $258$.
+
+__Check.__ $f(258)=17+31=48$ and $g(258)=18+(324-258)=84$, and $\frac{48}{84}=\frac47$.`
     },
     "p-amc21": {
       kind: "practice",

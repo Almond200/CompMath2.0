@@ -309,4 +309,21 @@ V["ch-aime05"] = 113
 from math import gcd as _gcd
 V["p-twelfths"] = sum(1 for k in range(1, 61) if (12 // _gcd(k, 12)) % 2)
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+_al = sp.Rational(-3, 5); assert sp.simplify(sp.Integer(32) ** _al - sp.Rational(1, 8)) == 0
+assert (-3) ** 5 == -243; V["p-fifthroot"] = sp.Rational(-3) ** -3
+def _three(k):
+    q = Fr(k, 12)
+    if q == 2: return False
+    return q.denominator % 2 == 1 and q.numerator % 2 == 0   # -1 is a solution exactly when the function is even
+for k in range(1, 101):
+    if k == 24: continue
+    q = Fr(k, 12); found = {Fr(0)}
+    for t in {Fr(a, b) for a in range(-4, 5) for b in (1, 2, 3) if a}:
+        if t < 0 and q.denominator % 2 == 0: continue
+        if t ** q.numerator == t ** (2 * q.denominator): found.add(t)
+    assert (len(found) == 3) == _three(k) and len(found) in (2, 3)
+V["p-threemeet"] = sum(_three(k) for k in range(1, 101))
+_t = 16; assert sp.simplify(sp.Integer(2) ** sp.Rational(_t, 3) - 4 * 64 * sp.Integer(2) ** sp.Rational(-_t, 6)) == 0; V["p-cultures"] = _t
+
 finish("algebra-2/A2.2", V, LETTER)

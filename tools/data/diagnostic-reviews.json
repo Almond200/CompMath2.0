@@ -14254,5 +14254,17 @@
       "elo": 1500,
       "reason": "1260 to 1500: one inequality on a segment, counted from both ends."
     }
+  },
+  "2023-hmmt-february-algebra-and-number-theory-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The statement asked for P(P(P(1))) with a stray parenthesis; the official paper asks for P(P(P(P(1)))). With P(t)=at^2+bt+c: c=-b, a^3=b(2-a), b^2(a+1)=0, so P=0 or P=-t^2-t/3+1/3. Then P(1/3)=1/9, the key.",
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100: three substitutions into one identity, and a short case split."
+    }
   }
 }

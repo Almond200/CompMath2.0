@@ -428,4 +428,11 @@ def _add():
     return n
 V["p-aime26"] = _add()
 
+# ---------------- added 2026-12-26: more practice for thin sections ----------------
+def _fg(n, d):
+    s = 0
+    while math.isqrt(n) ** 2 != n: n += d; s += d
+    return s + math.isqrt(n)
+V["p-aime21"] = next(n for n in range(1, 2000) if 7 * _fg(n, 1) == 4 * _fg(n, 2))
+
 finish("algebra-3/A3.5", V, LETTER)
