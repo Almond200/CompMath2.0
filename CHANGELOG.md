@@ -1,5 +1,7 @@
 # Changelog
 
+**Mark your mistake rule clarified (owner, 2026-12-26).** `CLAUDE.md` now says it in one place: every added or edited problem gets a follow-up, and only the pass over older, untouched problems is paused.
+
 **Fixes from the audit of 2026-12-26, part 3: word answers, readable colors, narrow screens (Claude, 2026-12-26; owner's request).**
 - *Word answers in Practice:* "Jan. 18", "Thu", "2 Feb 2008", "18th floor" and "H A M T" count when they name the right answer; months, days, spaces, commas and full stops are read alike (`normalizeTextAnswer`).
 - *Colors:* words on a soft tint (the chosen space in the top bar, sidebar rows, topic chips, chosen settings) and the small labels of Flashcards, Quiz and the two maps reach 4.5:1 in both themes (`--space-ink`, `--accent-ink`).
