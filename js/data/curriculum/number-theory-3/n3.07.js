@@ -412,7 +412,7 @@ and $149^2-3\cdot86^2=22{,}201-22{,}188=13$. So $x=\boxed{149}$.`
       proof: true,
       problem: String.raw`Prove that an integer $n$ can be written as $x^2-2y^2$ with integers $x$, $y$ if and only if $-n$ can. Is the same true for $x^2-3y^2$?`,
       solution: String.raw`The number $1+\sqrt2$ has norm $-1$. If $n=N(x+y\sqrt2)$, then by {{ref:norm}}
-$$-n=N\left(\left(x+y\sqrt2\right)\left(1+\sqrt2\right)\right)=(x+2y)^2-2(x+y)^2.$$
+$$\begin{aligned}-n&=N\left(\left(x+y\sqrt2\right)\left(1+\sqrt2\right)\right)\\&=(x+2y)^2-2(x+y)^2.\end{aligned}$$
 So $-n$ has the same form. Starting from $-n$ instead gives the other direction.
 
 For $x^2-3y^2$ it is false. The number $1=1^2-3\cdot0^2$ has the form. If $-1=x^2-3y^2$, then $x^2\equiv-1\equiv2\pmod3$, but squares are $0$ or $1$ modulo $3$. So $-1$ does not have the form. $\square$

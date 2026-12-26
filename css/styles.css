@@ -4710,8 +4710,10 @@ body[data-space="practice"] .ct-years a[aria-current="page"] {
 :root[data-theme="dark"] body[data-space="practice"] .ct-years a[aria-current="page"] { color: color-mix(in srgb, var(--space) 80%, #fff); }
 
 /* Center reading and problem-solving surfaces within their available column. */
-/* A book page sets its own width, so its text can be centered with the rail beside it. */
-body:is([data-space="learn"], [data-space="practice"], [data-space="arena"], [data-space="none"]) .layout.no-sidebar > .content:not(:has(.browse-topics)):not(:has(> .bk-view)):not(:has(> .home)) {
+/* A book page sets its own width, so its text can be centered with the rail beside it. Pages of no
+   space (data-space="none": search results, tag pages, Settings, Special pages) are left out on purpose: they need
+   the whole width, for three cards in a row and for the previews beside Settings. */
+body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)):not(:has(> .bk-view)) {
   box-sizing: border-box;
   width: min(100%, 1124px);
   margin-inline: auto;

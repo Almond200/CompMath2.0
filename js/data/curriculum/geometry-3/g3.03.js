@@ -910,7 +910,7 @@ using circle $AEFM$ in the second step and circle $BFDM$ in the fourth. Hence $M
       solution: String.raw`The member has center $(t,0)$ and radius $r$ with $r^2=t^2-1$. The square of the distance to the center $(3,4)$ is $d^2=(t-3)^2+16=t^2-6t+25$. The circles are tangent when $d=r+2$ or $d=|r-2|$, that is, when $d^2=(r\pm2)^2$:
 $$t^2-6t+25=t^2-1\pm4r+4,\qquad 11-3t=\pm2r.$$
 Squaring with $r^2=t^2-1$ covers both signs:
-$$(11-3t)^2=4t^2-4,\qquad 5t^2-66t+125=0,\qquad t=\frac{33\pm4\sqrt{29}}5.$$
+$$\begin{gathered}(11-3t)^2=4t^2-4,\\5t^2-66t+125=0,\\t=\frac{33\pm4\sqrt{29}}5.\end{gathered}$$
 
 Test the roots. They are about $10.9$ and $2.3$. Both are greater than $1$, so both members are real circles, and each satisfies one of the two conditions. For the larger root $11-3t<0$ and $d=r-2$: the given circle is inside the member. For the smaller root $11-3t>0$ and $d=r+2$: the circles touch from outside.
 

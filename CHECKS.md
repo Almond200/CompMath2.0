@@ -7,6 +7,7 @@ Moved from [CLAUDE.md](CLAUDE.md) on 2026-12-26. The rule at the top is the one 
 **Don't run the test suites yourself, and don't wait for GitHub's (owner, 2026-12-25: "just occasionally look back at GitHub tests"; this replaces the rule of December 22).** This rule comes before every list of checks in these files.
 
 - **Make the change, push, open the pull request with a description, merge it and go on.** Take one quick look at a page whose looks or behavior you changed.
+- **A significant change to the architecture is compared before and after** with `node tools/compare-pages.cjs` before it is merged. CLAUDE.md, "Publish a change", says when.
 - **Look at GitHub's results now and then,** and fix what they show in a later push. GitHub runs the gates and the browser checks on `main`.
 - **What a change needs before a push** is only what it is built with: the version bump, and any file that another is generated from, such as `node tools/curriculum/build-summary.cjs` for a chapter, or `node tools/build-problem-catalog.cjs` for problem data.
 - The lists below say which check covers what. Use them to find the one that GitHub reports failing, or when the owner asks for checks:

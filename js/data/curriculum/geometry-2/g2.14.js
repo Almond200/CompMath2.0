@@ -742,7 +742,7 @@ As a check, the center is $(r,r,r)$, at distance $r$ from the three coordinate p
       solution: String.raw`Let $u=x+y$, $v=y+z$, $w=z+x$. This linear map sends the solid onto the solid $|u|+|v|+|w|\le1$, which is a regular octahedron with its vertices at distance $1$ from the origin on the axes. Each octant holds a tetrahedron with three perpendicular edges of length $1$, so its volume is $8\cdot\frac16=\frac43$.
 
 The map sends $\mathbf e_1,\mathbf e_2,\mathbf e_3$ to $(1,0,1)$, $(1,1,0)$, $(0,1,1)$. Its determinant is
-$$(1,0,1)\cdot\left((1,1,0)\times(0,1,1)\right)=(1,0,1)\cdot(1,-1,1)=2.$$
+$$\begin{aligned}&(1,0,1)\cdot\left((1,1,0)\times(0,1,1)\right)\\&\quad=(1,0,1)\cdot(1,-1,1)=2.\end{aligned}$$
 So it doubles volumes, and it is one-to-one since the determinant is not $0$. The volume of the original solid is $\frac12\cdot\frac43=\frac23$.`
     },
     "p-compose": {
