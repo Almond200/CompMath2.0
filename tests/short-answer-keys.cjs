@@ -633,6 +633,9 @@ check('2025-hmmt-february-algebra-and-number-theory-7', '9sqrt(23)/23', 'Correct
 check('2025-hmmt-february-algebra-and-number-theory-3', '0.001736111111', 'Incorrect');
 check('2025-hmmt-february-combinatorics-7', '2^24*26!*2', 'Correct');
 check('2025-hmmt-february-combinatorics-7', '2^25*26!+1', 'Incorrect');
+check('2025-pumac-division-a-geometry-4', '5sqrt(58)/2', 'Correct');
+check('2025-pumac-division-b-geometry-6', 'sqrt(362.5)', 'Correct');
+check('2025-pumac-division-a-geometry-4', 'sqrt(139)/2', 'Incorrect');
 check('2019-hmmt-february-geometry-5', '(sqrt(2)+1)/2', 'Correct');
 check('2019-hmmt-february-geometry-5', '(sqrt(2)-1)/2', 'Correct');
 answers['radical-test'] = { answers: ['(sqrt(6)+sqrt(2))/4'] };
