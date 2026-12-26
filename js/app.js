@@ -91,6 +91,8 @@
     get learnDrawerInnerHtml() { return learnDrawerInnerHtml; },
     get LESSON_LINK_MODES() { return LESSON_LINK_MODES; },
     get lessonForCard() { return lessonForCard; },
+    get lessonForTopic() { return lessonForTopic; },
+    get problemVolume() { return problemVolume; },
     get levBounded() { return levBounded; },
     get linkifyCards() { return linkifyCards; },
     get LIST_KINDS() { return LIST_KINDS; },
@@ -4863,18 +4865,21 @@
       // focus moves to the new page's heading only when it was lost (audit item 179).
       didRender: () => { markSpaceSection(); updatePageTitle(getRoute());
         if (!document.activeElement || document.activeElement === document.body) window.AppAccessibility.focusMain(); },
-      studyLink: (id, missedSlug) => {
-        const code = (window.MATH_LESSON_LINKS.topic[id] || [])[0];
-        if (code) return studyLessonLink(textbookPage(code));
-        const p = PROBLEM_BY_SLUG[missedSlug];
+      // The section at the student's level, or at the missed problem's before placement.
+      studyLink: (id, missedSlug, rating) => {
+        const p = PROBLEM_BY_SLUG[missedSlug], volume = Textbooks.volumeFor(rating) || p && problemVolume(p);
+        const byTopic = lessonForTopic(id, volume);
+        if (byTopic) return studyLessonLink(byTopic);
         const matching = p?.cards.find(fid => {
           const home = window.MATH_TOPIC_HOMES[fid];
           return home && (topicPath(id).some(n => n.id === home) || topicPath(home).some(n => n.id === id));
         });
         if (!matching || !BY_ID[matching]) return "";
-        const section = lessonForCard(matching, p.fam === "AIME");
+        const section = lessonForCard(matching, volume);
         return section ? studyLessonLink(section) : cardTextLink(matching);
       },
+      startingBooks: rating => TEXTBOOKS.filter(b => Textbooks.volumeOf(b) === Textbooks.volumeFor(rating))
+        .map(b => `<a href="${Textbooks.contentsHash(b)}">${escapeAttr(b.title)}</a>`),
       subjectsOf: p => [...new Set(p.tree.map(id => topicPath(id)[0]?.id).filter(Boolean))],
       async loadPrompt(p, allowExternal = false) {
         const paper = allowExternal && p.url ? "external" : "missing";
@@ -5317,7 +5322,7 @@
     hasProblemStatement, statementFile, loadStatements, showStatement, TOPIC_NODES, TOPIC_ROOTS, topicPath,
     topicLabel, topicHtml, topicProblems, topicHash, famColor, famDot, eloChartHtml, ctGroupsOf, contestFinderHtml,
     contestGroupsHtml, contestMatches, wireContestFinder, CONTEST_PREVIEW, contestExpansions, famMoreBtn, famExtra,
-    renderBrowse, SOLUTION_YEARS, showSolution, chainInnerHtml, lessonForCard, studyLessonLink, topicPracticeLink,
+    renderBrowse, SOLUTION_YEARS, showSolution, chainInnerHtml, lessonForCard, lessonForTopic, problemVolume, studyLessonLink, topicPracticeLink,
     cardPracticeLink, cardPracticeResource, cardLessonsHtml, sectionPracticeHtml, backToLearnHtml, problemDetailHtml,
     renderProblemDetail
   } = window.AppContestPages(app);

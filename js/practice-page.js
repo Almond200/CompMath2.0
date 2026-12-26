@@ -546,11 +546,11 @@ window.AppPracticePage = function (app) {
   function nextStepsHtml(p) {
     const cards = [...new Set([...p.mainCards, ...p.cards, ...p.alternateCards])].filter(id => BY_ID[id]);
     const paths = p.tree.map(id => [...app.topicPath(id)].reverse());
-    const lessons = cards.map(id => app.lessonForCard(id, p.fam === "AIME")).filter(Boolean);
+    const lessons = cards.map(id => app.lessonForCard(id, app.problemVolume(p))).filter(Boolean);
     if (!lessons.length) {
       for (const node of paths[0] || []) {
-        const code = (window.MATH_LESSON_LINKS.topic[node.id] || [])[0];
-        if (code) { lessons.push(app.textbookPage(code)); break; }
+        const section = app.lessonForTopic(node.id, app.problemVolume(p));
+        if (section) { lessons.push(section); break; }
       }
     }
     const relatedTopics = p.tree.map(id => app.topicPracticeLink(id, "Topic: ")).filter(Boolean);

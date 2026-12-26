@@ -1,5 +1,10 @@
 # Changelog
 
+**Study suggestions at the student's level (Claude, 2026-12-26; owner's request).**
+- *Which section:* Arena's "What to study" opens the textbook section nearest the student's rating in that subject; a problem page and the practice review use the problem's own rating. Below 1600 is Volume I, below 2100 Volume II, then Volume III (`Textbooks.volumeFor`), which is about halfway between the median ratings of the books' own problems. Before, an AIME problem always began at Volume II and any other at the first section listed.
+- *Broad topics* such as Distance, speed and time and Combinations and committees listed only one volume's section, sometimes Volume III. They now list sections of their subtopics from the other volumes too (32 of them had no early section).
+- *After placement* the results name the four textbooks at that level.
+
 **Problem pages link to their textbook solution (Claude, 2026-12-26; owner's request).** A contest problem that a textbook solves step by step says so on its own page and in the practice review: "Full solution in the textbook", with a link that opens the section at that problem. It covers 9,983 contest appearances, papers that share a problem included. `tools/build-problem-catalog.cjs` finds the places, so a new chapter edit needs only the usual rebuild. An empty Pattern or Method box shows a dash instead of "Not classified yet", since most problems simply use none.
 
 **Fixes from the audit of 2026-12-26, part 4: the same things look and read the same (Claude, 2026-12-26; owner's request).**
