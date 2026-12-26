@@ -4879,9 +4879,10 @@ input:is([type="checkbox"], [type="radio"], [type="range"]) { accent-color: var(
 dialog.arena-study-dialog.qf-dialog { height: min(680px, calc(88dvh - 32px)); inset-block: 0 12vh; }
 dialog.qf-dialog[open] { grid-template-rows: auto auto auto minmax(0, 1fr); }
 .qf-dialog .study-filters { padding: var(--sp-4) 20px 0; }
-/* The line that says what is listed stays with the search box, as in Browse by tag, so the tiles scroll away below it. */
-.qf-dialog .adv-pick-label { margin: var(--sp-4) 20px 6px; }
-.qf-dialog .arena-study-dialog-body::before { content: ""; position: sticky; top: 0; z-index: 1; display: block; height: 12px; background: linear-gradient(var(--bg-card) 25%, transparent); pointer-events: none; }
+/* The line that says what is listed stays with the search box, and the tiles are cut off below it, without a fade, with the
+   same distances as in Browse by tag (owner, 2026-12-26). */
+.qf-dialog .adv-pick-label { margin: var(--sp-4) 20px var(--sp-2); }
+.qf-dialog .arena-study-dialog-body { padding-top: 2px; }
 .qf-dialog .arena-study-dialog-body > .arena-note { margin-top: 0; }
 .qf-dialog .set-find-input { flex: 1 1 260px; width: auto; }
 .qf-all { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }

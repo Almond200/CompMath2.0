@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**No fade in the quiz and flashcard popups (Claude, 2026-12-26; asked for by the owner).** In See all quizzes and See all flashcards, the tiles faded out under the line "All flashcards". Now they are cut off with a clear edge, at the same distances as in Browse by tag. No other popup had a fade.
+
 **Brief solutions for HMMT February 2011 to 2013, and two corrected answers (Claude, 2026-12-26; asked for by the owner).** 75 problems have a brief solution, a Mark your mistake follow-up and a register entry; every key was checked by computation. Two published answers of 2011 were wrong and are corrected with a grading note: Algebra and Combinatorics 14 is 504509 (the published count includes one impossible case) and 17 is $2011^{2008}(1005^{2011}-1004^{2011})$ (the published exponent is one too large). Both also appear in a second paper of that day.
 
 **Brief solutions for HMMT February 2014 to 2017, and a repaired check (Claude, 2026-12-26; asked for by the owner).** 45 problems have a brief solution, a Mark your mistake follow-up and a register entry; every key was checked by computation and none was wrong. `check-hmmt-archive` expected HMMT problems to have no brief solution; it now expects one exactly where the data has one.
