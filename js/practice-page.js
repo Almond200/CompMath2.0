@@ -462,6 +462,7 @@ window.AppPracticePage = function (app) {
   }
   // An answer that has no verdict yet: it is neither right nor wrong in a score.
   const isPending = result => result === 'Check yourself' || result === 'Answer unavailable';
+  const pendingLabel = counts => counts['Answer unavailable'] ? 'Awaiting grading' : 'Awaiting self-check';
   function practiceCorrectFraction(correct, total) {
     return total ? `${correct}/${total}` : '—';
   }
@@ -859,7 +860,7 @@ window.AppPracticePage = function (app) {
     return `<div class="rand-btns" role="${multi ? 'group' : 'radiogroup'}" aria-label="${finished ? 'Submitted answer' : 'Your answer'}">${choices.map(a =>
       `<button type="button" ${finished ? 'aria-disabled="true"' : `data-practice-answer="${a}"`} role="${multi ? 'checkbox' : 'radio'}" aria-checked="${multi ? selected.includes(a) : selected === a}">${a}</button>`).join('')}</div>`;
   }
-  function answerBreakdown({first, second = null, incorrect, unanswered, pending = 0}, accuracyLabel) {
+  function answerBreakdown({first, second = null, incorrect, unanswered, pending = 0, pendingLabel = 'Awaiting grading'}, accuracyLabel) {
     const correct = first + (second || 0), attempted = correct + incorrect;
     const total = attempted + unanswered + pending;
     if (!total) return '';
@@ -868,7 +869,7 @@ window.AppPracticePage = function (app) {
     if (second !== null) stats.unshift([percent(first,attempted),'First-try accuracy']);
     const groups = second === null ? [['right','Correct',first]] : [['right','Correct on first try',first],['retry','Correct on second try',second]];
     groups.push(['wrong','Incorrect',incorrect],['blank','Unanswered',unanswered]);
-    if (pending) groups.push(['pending','Awaiting grading',pending]);
+    if (pending) groups.push(['pending',pendingLabel,pending]);
     const description = groups.map(([, label, count]) => count + ' ' + label.toLowerCase()).join(', ');
     return `<div class="answer-breakdown">
       <div class="answer-breakdown-stats">${stats.map(([value,label]) => `<div><strong>${value}</strong><small>${label}</small></div>`).join('')}</div>
@@ -978,7 +979,7 @@ window.AppPracticePage = function (app) {
   }
   function practiceInsightsHtml(set, outcomes, counts, reviewUrl, breakdown) {
     const accuracy = breakdown ?? answerBreakdown({first:counts.Correct, incorrect:counts.Incorrect, unanswered:counts.Unanswered,
-      pending:(counts['Answer unavailable'] || 0) + (counts['Check yourself'] || 0)}, 'Accuracy on graded answers');
+      pending:(counts['Answer unavailable'] || 0) + (counts['Check yourself'] || 0), pendingLabel:pendingLabel(counts)}, 'Accuracy on graded answers');
     const styles = { Correct: 'right', Incorrect: 'wrong', Unanswered: 'blank', Voided: 'void', 'Check yourself': 'pending', 'Answer unavailable': 'pending', 'Previously seen': 'void' };
     const subjects = new Map();
     const sequence = outcomes.map(([slug, result], i) => {
@@ -1037,7 +1038,7 @@ window.AppPracticePage = function (app) {
     const stats = [[practiceCorrectFraction(counts.Correct, gradedTotal), 'Correct'], [counts.Incorrect, 'Incorrect'], [counts.Unanswered, 'Unanswered']];
     if (score) stats.unshift([score.points+'/'+score.max,pending?'Score so far':'Mock score']);
     // No percentage while an answer has no verdict: it would count as wrong.
-    else if (pending) stats.splice(0, 1, [counts.Correct, 'Correct'], [pending, counts['Answer unavailable'] ? 'Awaiting grading' : 'Awaiting self-check']);
+    else if (pending) stats.splice(0, 1, [counts.Correct, 'Correct'], [pending, pendingLabel(counts)]);
     else if (!mock && gradedTotal) stats.splice(1, 0, [Math.round(100 * counts.Correct / gradedTotal) + '%', 'Score']);
     const rows = outcomes.map(([slug, result], i) => {
         const p = app.PROBLEM_BY_SLUG[slug];

@@ -4640,12 +4640,15 @@
     const subject = TOPIC_NODES.get(session.focus);
     board.querySelector(".hm-resume .rc-list").insertAdjacentHTML("afterbegin", `<a class="rc-row" data-tint="arena" href="#/arena/session">
       ${uiIcon("arrow-right")}
-      <span class="rc-name">Resume rated set<small>${subject ? topicLabel(subject) : "Mixed subjects"}<span data-home-clock></span></small></span></a>`);
+      <span class="rc-name"><span data-home-set>Resume rated set</span><small>${subject ? topicLabel(subject) : "Mixed subjects"}<span data-home-clock></span></small></span></a>`);
     if (!session.round) return;
     const clock = board.querySelector("[data-home-clock]");
+    // A set whose problems are all finished is submitted a few seconds later, wherever the student is.
+    const finished = window.Arena.roundComplete(session);
     const tick = () => {
-      const seconds = Math.ceil(window.Arena.remainingMs(session) / 1000);
-      clock.textContent = seconds > 0 ? ` · ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")} left` : " · Time is up, see your results";
+      const seconds = finished ? 0 : Math.ceil(window.Arena.remainingMs(session) / 1000);
+      if (seconds <= 0) board.querySelector("[data-home-set]").textContent = "View rated set results";
+      clock.textContent = seconds > 0 ? ` · ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")} left` : finished ? " · Finished" : " · Time is up";
       return seconds > 0;
     };
     if (!tick()) return;
