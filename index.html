@@ -11,7 +11,7 @@
        as cards near the screen, and text in a font still loading is drawn invisible. -->
   <link rel="preload" href="vendor/katex/fonts/KaTeX_Main-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="vendor/katex/fonts/KaTeX_Math-Italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=655">
+  <link rel="stylesheet" href="css/styles.css?v=656">
   <link rel="stylesheet" href="css/textbooks.css?v=61">
   <script>
     (() => {
@@ -69,7 +69,7 @@
       </div>
       <div class="topbar-tools">
         <button class="tool-btn" id="filters-btn" title="Filter by contest tier and importance" aria-label="Filters"><span class="tb-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"></path></svg></span><span class="tb-label">Filters</span></button>
-        <button class="tool-btn" id="adv-btn" title="Browse by tag" aria-label="Browse by tag"><span class="tb-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.5" y2="16.5"></line></svg></span><span class="tb-label">By tag</span></button>
+        <button class="tool-btn" id="adv-btn" title="Browse by tag" aria-label="Browse by tag"><span class="tb-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M3.5 4.5v6.6l9.4 9.4 7.6-7.6-9.4-9.4H4.5a1 1 0 0 0-1 1Z" stroke-linejoin="round"></path><circle cx="8" cy="8" r="1.2" fill="currentColor" stroke="none"></circle></svg></span><span class="tb-label">By tag</span></button>
         <button class="tool-btn" id="db-btn" title="Problem database" aria-label="Problem database"><span class="tb-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path></svg></span><span class="tb-label">Problems</span></button>
         <button class="tool-btn" id="lists-btn" title="Study lists and your lists (Learn)"><span class="tb-icon"><svg class="ui-icon ui-icon-star" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 3.4 14.8 9.1 21.1 10 16.55 14.45 17.62 20.7 12 17.75 6.38 20.7 7.45 14.45 2.9 10 9.2 9.1Z" fill="currentColor" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg></span><span class="tb-label">Lists</span></button>
         <button class="tool-btn tool-btn-icon" id="settings-btn" title="Settings" aria-label="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M8.94 4.61 L10.34 4.17 L9.92 2.22 L14.08 2.22 L13.66 4.17 L15.06 4.61 L16.36 5.29 L17.45 3.61 L20.39 6.55 L18.71 7.64 L19.39 8.94 L19.83 10.34 L21.78 9.92 L21.78 14.08 L19.83 13.66 L19.39 15.06 L18.71 16.36 L20.39 17.45 L17.45 20.39 L16.36 18.71 L15.06 19.39 L13.66 19.83 L14.08 21.78 L9.92 21.78 L10.34 19.83 L8.94 19.39 L7.64 18.71 L6.55 20.39 L3.61 17.45 L5.29 16.36 L4.61 15.06 L4.17 13.66 L2.22 14.08 L2.22 9.92 L4.17 10.34 L4.61 8.94 L5.29 7.64 L3.61 6.55 L6.55 3.61 L7.64 5.29 Z M12 8.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"></path></svg></button>
@@ -114,7 +114,7 @@
     <script data-group="practice" src="js/data/problems/answer-keys-more.js?v=25"></script>
     <script data-group="practice" src="js/data/problems/answer-keys-short.js?v=135"></script>
     <script data-group="problems" src="js/data/problems/mock-extras.js?v=4"></script>
-    <script data-group="arena" src="js/arena-view.js?v=43"></script>
+    <script data-group="arena" src="js/arena-view.js?v=44"></script>
     <script data-group="practice" src="js/mock-contests.js?v=13"></script>
     <!-- The textbooks (js/textbooks.js): a chapter's files load when one of its pages opens. -->
     <script data-group="textbooks" src="js/data/curriculum/algebra-1/a1.01.js?v=13"></script>
@@ -460,7 +460,7 @@
   <script defer src="js/practice-topics.js?v=9"></script>
   <script defer src="js/textbook-progress.js?v=5"></script>
   <script defer src="js/suggest-list.js?v=2"></script>
-  <script defer src="js/textbooks.js?v=35"></script>
+  <script defer src="js/textbooks.js?v=36"></script>
   <script defer src="js/lesson-search.js?v=1"></script>
   <script defer src="js/learn-answer.js?v=23"></script>
   <script defer src="js/tab-sync.js?v=1"></script>
@@ -478,11 +478,11 @@
   <script defer src="js/asymptote.js?v=1"></script>
   <script defer src="js/card-face.js?v=3"></script>
   <script defer src="js/list-editor.js?v=4"></script>
-  <script defer src="js/contest-pages.js?v=20"></script>
+  <script defer src="js/contest-pages.js?v=21"></script>
   <script defer src="js/special-pages.js?v=6"></script>
   <script defer src="js/settings-page.js?v=15"></script>
   <script defer src="js/learn-search.js?v=8"></script>
-  <script defer src="js/practice-page.js?v=12"></script>
-  <script defer src="js/app.js?v=1109"></script>
+  <script defer src="js/practice-page.js?v=13"></script>
+  <script defer src="js/app.js?v=1110"></script>
 </body>
 </html>

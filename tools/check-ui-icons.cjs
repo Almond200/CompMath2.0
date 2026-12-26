@@ -38,7 +38,7 @@ if(artifacts)fs.mkdirSync(artifacts,{recursive:true});
   assert.equal(await p.locator('#space-ref-current').textContent(),'Formulas is the current section.');
   await reference.focus();await reference.press('Enter');
   assert.equal(await reference.getAttribute('aria-expanded'),'true');
-  assert.deepEqual(await menu.locator('button:visible').allInnerTexts(),['Formulas','Methods','Patterns']);
+  assert.deepEqual(await menu.locator('a:visible').allInnerTexts(),['Formulas','Methods','Patterns']);
   assert.equal(await menu.locator('[data-space-go="formulas"]:focus').count(),1);
   await p.keyboard.press('Tab');
   assert.equal(await menu.locator('[data-space-go="methods"]:focus').count(),1);

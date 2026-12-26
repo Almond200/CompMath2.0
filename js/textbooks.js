@@ -1232,7 +1232,7 @@
   let searchSerial = 0;
   function bookSearchHtml(place) {
     const id = `cp-search-${place}-${++searchSerial}`;
-    return `<div class="book-search set-find cp-search"><input class="set-find-input" type="search" placeholder="Search this book..." aria-label="Search this book" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="${id}" autocomplete="off" spellcheck="false"><div class="set-find-list" id="${id}" role="listbox" hidden></div></div>`;
+    return `<div class="book-search set-find cp-search"><input class="set-find-input" type="search" placeholder="Search this book…" aria-label="Search this book" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="${id}" autocomplete="off" spellcheck="false"><div class="set-find-list" id="${id}" role="listbox" hidden></div></div>`;
   }
   const searchCache = new Map();
   // Normalised text: lower case, math markup and punctuation dropped, dashes as spaces, and the dots

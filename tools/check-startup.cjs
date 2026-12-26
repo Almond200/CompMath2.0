@@ -13,7 +13,9 @@ async function verifyFallback(page) {
   await page.getByRole('link', { name: 'Read the formula reference' }).click();
   await page.getByRole('heading', { name: 'Competition Math Formula Sheet', level: 1 }).waitFor();
   assert.equal(await page.locator('main section').count(), 4);
-  assert.equal(await page.locator('script').count(), 0);
+  // One small inline script picks the saved theme; the page needs no other and reads the same without it.
+  assert.equal(await page.locator('script[src]').count(), 0);
+  assert.ok(await page.locator('script').count() <= 1);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
 }
 

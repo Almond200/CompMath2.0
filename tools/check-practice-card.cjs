@@ -41,7 +41,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  assert.equal(new Set(set.slugs.map(s=>cites.get(s).ref.slice(0,4)+'|'+(cites.get(s).strategy||cites.get(s).ref))).size,7,'no problem appears as both its AMC 10 and AMC 12 copy');
  await fits();
  // Methods and patterns come from the same search; a card with few problems caps the count.
- await page.goto(base+'/#/practice');await page.locator('#concept-card-tab').click();await form.waitFor();assert.equal(await input.getAttribute('placeholder'),"Search the reference's cards...");
+ await page.goto(base+'/#/practice');await page.locator('#concept-card-tab').click();await form.waitFor();assert.equal(await input.getAttribute('placeholder'),"Search the reference's cards…");
  await input.fill('casework');assert.equal(await opts.first().locator('.practice-topic-name').innerText(),'Casework');assert.match(await opts.first().locator('.practice-topic-context').innerText(),/^Method · /);
  await opts.first().click();assert.match(await page.locator('#card-practice-status').innerText(),/^[\d,]+ matching problems? available\.$/);
  await input.fill('hook');await opts.first().click();const n=parseInt(await page.locator('#card-practice-status').innerText());

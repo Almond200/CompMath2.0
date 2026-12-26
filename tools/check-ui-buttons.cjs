@@ -126,7 +126,7 @@ for(const theme of ['light','dark']){
     const page=await open(browser,{theme,prefs:{tools:'on'}});
     await page.goto(base+'/#/f/pythagorean-theorem');await page.locator('.page-tools').waitFor();
     const chosen=page.locator('.page-tools [role="radiogroup"][aria-label="Text size"] [aria-checked="true"]');
-    eq(await style(chosen,'color'),await varColor(page,'--accent'),`the chosen text size is blue (${theme})`);
+    eq(await style(chosen,'color'),await varColor(page,theme==='dark'?'--accent-ink':'--accent'),`the chosen text size is blue (${theme})`);
     assert.deepEqual(page.errors,[]);await page.close();
   }
   // 7. The contest box on a problem page: the current problem is filled in Practice's color.

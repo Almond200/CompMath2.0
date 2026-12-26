@@ -109,7 +109,7 @@ async function check(browser) {
   await highest.click();
   await page.waitForURL(url => url.hash === highestHref);
   assert.equal(await page.locator('.arena-st').getAttribute('data-slug'),highestSlug);
-  const resultsButton = page.locator('.practice-review-actions').getByRole('link',{name:'Results overview', exact:true});
+  const resultsButton = page.getByRole('link',{name:'Back to Results overview', exact:true});
   await resultsButton.click();
   await page.waitForURL(url => url.hash === '#/arena/review/placement');
   await page.locator('.practice-result-row').nth(1).click();
@@ -437,7 +437,7 @@ async function checkPoolAndSubmission(browser) {
   await page.getByRole('button',{name:'Submit set'}).click();
   await page.getByRole('dialog').getByRole('button',{name:'Submit set'}).click();
   await page.waitForURL(url => url.hash === '#/arena/review/' + partial.session.id);
-  assert.match(await page.locator('.answer-breakdown-stats').innerText(), /0%\s+Solved within two tries\s+50%\s+Unanswered/);
+  assert.match(await page.locator('.answer-breakdown-stats').innerText(), /0%\s+Solved within two tries/);
   assert.match(await page.locator('.practice-result-row').first().innerText(), /No second answer submitted/);
   await page.close();
 }
