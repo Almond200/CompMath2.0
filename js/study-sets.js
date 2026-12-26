@@ -156,7 +156,7 @@ window.AppStudySets = function (app) {
     if (at < 0 || at >= shown.set.items.length) return;
     shown.at = at;
     shown.turned = false;
-    slideTo(change, drawBrowse);
+    changeCard(change, drawBrowse);
     if (!focused) return;
     const same = $content.querySelector(`.qf-browse [data-qf="${focused}"]`);
     (same?.disabled ? $content.querySelector('.qf-browse [data-qf="flip"]') : same)?.focus({ preventScroll: true });
@@ -281,7 +281,7 @@ window.AppStudySets = function (app) {
     run.left = run.time;
     run.at++;
     if (run.at >= run.queue.length) run.done = true;
-    slideTo(1, () => draw(true));
+    changeCard(1, () => draw(true));
   }
 
   // ---------- Flashcards ----------
@@ -292,15 +292,16 @@ window.AppStudySets = function (app) {
         <span class="qf-side qf-back" aria-hidden="${!turned}"><strong>${escapeAttr(item.name)}</strong><span class="qf-formula qf-fit">${big(item.f)}</span><span class="qf-note">${mathHtml(item.note)}</span></span></span></span></button>`;
   }
   function turnCard(turned) {
-    const card = $content.querySelector(".qf-card"), slide = card.lastElementChild;   // not the one that may still be sliding out
+    const card = $content.querySelector(".qf-card"), slide = card.lastElementChild;   // not the one that may still be on its way
     card.classList.toggle("qf-turned", turned);
     slide.querySelector(".qf-front").setAttribute("aria-hidden", String(turned));
     slide.querySelector(".qf-back").setAttribute("aria-hidden", String(!turned));
   }
-  // From one card to another: `redraw` puts the new one there, and the old one slides out beside it, inside the card's
-  // outline. Forward (1) goes to the left. Every press draws the card anew, so quick presses never pile up.
-  function slideTo(change, redraw) {
-    const before = $content.querySelector(".qf-card"), turned = before?.classList.contains("qf-turned"), old = before?.querySelector(".qf-slide:last-child");
+  // From one card to another: `redraw` puts the new one there. Forward (1), the old one lies on it and goes to the back of
+  // the stack; backward, the new one comes from the back and lands on the old one (css/styles.css, qf-to-back). Every press
+  // draws the card anew, so quick presses never pile up.
+  function changeCard(change, redraw) {
+    const before = $content.querySelector(".qf-card"), turned = before?.classList.contains("qf-turned"), old = before?.lastElementChild;
     redraw();
     const card = $content.querySelector(".qf-card");
     if (!old || !card || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -308,7 +309,7 @@ window.AppStudySets = function (app) {
     old.setAttribute("aria-hidden", "true");
     card.prepend(old);
     card.classList.add(change > 0 ? "qf-forward" : "qf-backward");
-    card.lastElementChild.addEventListener("animationend", () => { old.remove(); card.classList.remove("qf-forward", "qf-backward"); }, { once: true });
+    card.addEventListener("animationend", () => { old.remove(); card.classList.remove("qf-forward", "qf-backward"); }, { once: true });
   }
   const rateHtml = () => run.turned
     ? '<button type="button" class="hp-btn hp-btn-soft" data-qf="again">Show again later</button><button type="button" class="hp-btn" data-qf="got">Got it</button>'
