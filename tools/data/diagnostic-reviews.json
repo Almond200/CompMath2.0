@@ -21263,5 +21263,950 @@
       "elo": 1720,
       "reason": "Keep 1720. Solved again, and the level fits the route."
     }
+  },
+  "2020-hmmt-november-general-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The areas were computed from the parallel sides: 4.25, 4.25, 4.75 and 4.75, together 18.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Keep 1550. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-general-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All divisions into connected pieces were listed by computer: 1690 with the undivided bar, so 1689.",
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-general-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "45 is the first n with 88n divisible by 360, 45 times 88 is 22 times 180, and 22n = 45 + 90k has no solution, since the left side is even.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The two inequalities give 75, and the example with 50 and 25 bags was checked for weights 13 and 10.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1300,
+      "elo": 1300,
+      "reason": "Keep 1300. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The crossing was computed in coordinates: 76.8 meters from the Green Building at height 57.6; the times are 12.8 and 5.4 seconds.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1450,
+      "elo": 1450,
+      "reason": "Keep 1450. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For n = 13 the share was computed: 182/520 = 0.35.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For both values of x the side lengths of the pentagon and the areas were computed numerically; the sum is 1.43934.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Keep 1750. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The number of points was computed for many positions of the segment: the smallest is 49.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The recursion was computed exactly for 2020 terms: a - b = 2017 + 1/2^2018.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2300,
+      "elo": 2300,
+      "reason": "Keep 2300. Solved again, and the level fits the route."
+    }
+  },
+  "2020-hmmt-november-theme-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The product was computed numerically: 681751.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2020/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2500,
+      "elo": 2500,
+      "reason": "Keep 2500. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-general-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The example was checked: 10000 strips of area 100 times 0.01 = 1.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1480,
+      "elo": 1480,
+      "reason": "Keep 1480. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-general-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The largest angle was computed as 60.049 degrees; 2 times 150 + 60.049 is more than 360, and 2 times 147.27 + 60.049 is less.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1330,
+      "elo": 1330,
+      "reason": "Keep 1330. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-general-6": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All pairs up to 299 were tried by computer: only these three work.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1810,
+      "elo": 1810,
+      "reason": "Keep 1810. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-general-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In coordinates AN = 120, BC = 255 and angle MBC is 90 degrees; the tangent is 0.339943, which is 120/353.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1940,
+      "elo": 1940,
+      "reason": "Keep 1940. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-theme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The condition was tested by computer for all lattice points: 21 holes.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Keep 1180. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-theme-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 18 four-digit orders were tested by computer: the largest multiple of 7 is 1092.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 910,
+      "elo": 910,
+      "reason": "Keep 910. Solved again, and the level fits the route."
+    }
+  },
+  "2019-hmmt-november-theme-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The quadrilateral with these data was computed in coordinates; its area is 57.735027, which is 100 sqrt(3)/3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2019/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1990,
+      "elo": 1990,
+      "reason": "Keep 1990. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-november-general-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All arrangements of arcs were listed by computer, up to turning and reflecting: 13 around the center and 1 with the center outside.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2170,
+      "elo": 2170,
+      "reason": "Keep 2170. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-november-general-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum of the 19 probabilities was computed exactly: 4.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1910,
+      "elo": 1910,
+      "reason": "Keep 1910. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-november-theme-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both polygons were placed at random 3000 times by computer: there were always 8 intersections.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 570,
+      "elo": 570,
+      "reason": "Keep 570. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "In coordinates with D = (-1, 0), A = (1, 0), H = (0, sqrt(3)) and B = (12, 0), HB is 12.1244, which is 7 sqrt(3).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1500,
+      "elo": 1500,
+      "reason": "Keep 1500. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-november-theme-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The chance was computed with one equation for each remainder modulo 10: 0.645161, which is 20/31.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2018/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2230,
+      "elo": 2230,
+      "reason": "Keep 2230. Solved again, and the level fits the route."
+    }
+  },
+  "2018-hmmt-november-theme-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The pattern was checked by computer: each buck's statement fits, and there are 1.2 buckaroo pairs per cell.",
+    "ratingReview": {
+      "previous": 2790,
+      "elo": 2790,
+      "reason": "Keep 2790. Solved again, and the level fits the route."
+    }
+  },
+  "2017-hmmt-november-theme-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The distance 6 cos 60 = 3 and the height 9 were computed; 12.5 times 9 is 112.5.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Solved again, and the level fits the route."
+    }
+  },
+  "2017-hmmt-november-theme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The mixture was checked: 7 percent hydroxide, 2 percent francium and 1 percent rubidium.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1470,
+      "elo": 1470,
+      "reason": "Keep 1470. Solved again, and the level fits the route."
+    }
+  },
+  "2017-hmmt-november-theme-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "m_b was computed for all bases from 2 to 4999: the largest is 2188, for b = 3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2017-hmmt-november-theme-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The four chances were computed with exact fractions; the total is 409/125.",
+    "ratingReview": {
+      "previous": 2460,
+      "elo": 2460,
+      "reason": "Keep 2460. Solved again, and the level fits the route."
+    }
+  },
+  "2017-hmmt-november-theme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The representations were counted by computer for n up to 7: 1, 24, 599, 14951, ..., with ratio 24.95993579, and (25 + 3 sqrt(69))/2 is 24.95993579.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2017/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2016-hmmt-november-general-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The crossings with x = 12, 24, 36, 48 and y = 10, 20, 30, 40, 50 were listed: nine different points before (60, 60).",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1040,
+      "elo": 1040,
+      "reason": "Keep 1040. Solved again, and the level fits the route."
+    }
+  },
+  "2016-hmmt-november-general-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The quadrilateral with BE : ED = 1 : 2 was found numerically: AC = 9.43398, the only solution, and the area is 60.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2016-hmmt-november-theme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both distances were computed: 6 times 50 and 5 times 60 are 300.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 480,
+      "elo": 480,
+      "reason": "Keep 480. Solved again, and the level fits the route."
+    }
+  },
+  "2016-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The points were computed in coordinates: DF = 0.5.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1550,
+      "elo": 1550,
+      "reason": "Keep 1550. Solved again, and the level fits the route."
+    }
+  },
+  "2016-hmmt-november-theme-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All squares with numbers up to 29 were tried by computer: the smallest sum is 60.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2016-hmmt-november-theme-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The smallest number was found by computer for 2 to 6 points: 2, 4, 7, 11 and 16, which is 1 + N(N - 1)/2; for N = 10 this is 46.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2016/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1910,
+      "elo": 1910,
+      "reason": "Keep 1910. Solved again, and the level fits the route."
+    }
+  },
+  "2015-hmmt-november-general-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "A quadrilateral with these four distances was built numerically by solving for r (the four half angles must add to 180 degrees); AB/CD came out as 0.97222, which is 35/36.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1870,
+      "elo": 1870,
+      "reason": "Keep 1870. Solved again, and the level fits the route."
+    }
+  },
+  "2015-hmmt-november-general-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "101^100 - 99! was computed modulo 103: 43. The formula for N was checked by listing all functions for n = 3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2610,
+      "elo": 2610,
+      "reason": "Keep 2610. Solved again, and the level fits the route."
+    }
+  },
+  "2015-hmmt-november-theme-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The center was found on the diagonal by equal distances to A and B, at (4/3, 4/3); R is 1.178511 and r is 0.678511.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1810,
+      "elo": 1810,
+      "reason": "Keep 1810. Solved again, and the level fits the route."
+    }
+  },
+  "2015-hmmt-november-theme-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The whole game was searched by computer: Aziraphale can force 6 but not 7. Crowley's pairs were checked for all 256 outcomes: no region has more than 6 squares.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1240,
+      "elo": 1240,
+      "reason": "Keep 1240. Solved again, and the level fits the route."
+    }
+  },
+  "2015-hmmt-november-theme-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The mean distance of two random columns was computed from all 100 pairs: 3.3; the total is 71.8.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2015/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2710,
+      "elo": 2710,
+      "reason": "Keep 2710. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-general-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The distances 3 and 17 were found by measuring all pairs of points of the two circles in steps of 1 degree.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 790,
+      "elo": 790,
+      "reason": "Keep 790. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-general-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For a rectangle with sides 1 and 1 and XY = 1/1007 the trapezoid was computed: 504/1007.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Keep 1150. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-general-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 3125 tuples were tested by computer: 780 are perfect.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2050,
+      "elo": 2050,
+      "reason": "Keep 2050. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-general-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The sum was computed for 2^3, 2^6 and 2^10 numbers: 28, 2016 and 523776, as the formula says.",
+    "ratingReview": {
+      "previous": 1840,
+      "elo": 1840,
+      "reason": "Keep 1840. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-theme-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The game was computed with exact fractions from the rules: 1/3.",
+    "ratingReview": {
+      "previous": 860,
+      "elo": 860,
+      "reason": "Keep 860. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-theme-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The game was computed with exact fractions: 1/3, 7/15 and 19/35 for n = 1, 2 and 3.",
+    "ratingReview": {
+      "previous": 1350,
+      "elo": 1350,
+      "reason": "Keep 1350. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-theme-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The game was computed from the rules with exact fractions: 0.01154 for n = 5 and 0.00533 for n = 6.",
+    "ratingReview": {
+      "previous": 1490,
+      "elo": 1490,
+      "reason": "Keep 1490. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-theme-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The rules were followed with exact fractions for 101 townspeople and 100 people in jail: 3/103, as the same product gives.",
+    "ratingReview": {
+      "previous": 1780,
+      "elo": 1780,
+      "reason": "Keep 1780. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-theme-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The game was computed from the rules with exact fractions for two, four and eight townspeople: 1/3 each time.",
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720. Solved again, and the level fits the route."
+    }
+  },
+  "2014-hmmt-november-theme-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The parabola through the four points for r = 1/sqrt(3) was fitted numerically: a = 0.33333, with third-order term 0.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2014/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2370,
+      "elo": 2370,
+      "reason": "Keep 2370. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-november-general-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With BC = 2 and AB = 2 sqrt(2) the point F was placed on ray DE at distance 2 from D: BF = 2.828427 = BA and FA = 2 = BC.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1650,
+      "elo": 1650,
+      "reason": "Keep 1650. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-november-theme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "With speeds 2 and 1 the cars meet after 4/3 hours; 2 times 4/3 is 8/3.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 950,
+      "elo": 950,
+      "reason": "Keep 950. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-november-theme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The 99 rounds were computed step by step: 5050.",
+    "ratingReview": {
+      "previous": 1900,
+      "elo": 1900,
+      "reason": "Keep 1900. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-november-theme-8": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All numbers from 1 to 2013 were converted by computer; the numbers of digits add up to 12345.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1800,
+      "elo": 1800,
+      "reason": "Keep 1800. Solved again, and the level fits the route."
+    }
+  },
+  "2013-hmmt-november-theme-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All n up to 20000 and all bases from -60 to 60 were tried by computer; the numbers found have the sum 1026.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2013/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-general-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The points (5, 0), (-5, 0), (4, 3) and (-4, 3) were checked on the circle; the area is 27.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-general-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The small parallelogram was built in coordinates with AC as its long diagonal: its other two corners are inside ABCD, and the ratio of the areas is 39/67.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1660,
+      "elo": 1660,
+      "reason": "Keep 1660. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-general-7": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The tuples were counted by computer for 2, 3, 4 and 5 in place of 2012: 2, 9, 64 and 625.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2190,
+      "elo": 2190,
+      "reason": "Keep 2190. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-theme-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The exponents were computed: 65536 / 128 = 512 = 2 times 256.",
+    "ratingReview": {
+      "previous": 1310,
+      "elo": 1310,
+      "reason": "Keep 1310. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-theme-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The exponents were compared exactly: 2012 times 2012^2012 equals 2012^2013.",
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-theme-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The logarithms were computed: 3^27 times log2(3) is about 1.2 times 10^13, between 65536 and 2^65536.",
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Keep 1400. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-theme-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "For sides 2 and 5 the pieces were computed: 2 and 8, with ratio 4.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2012/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1150,
+      "elo": 1150,
+      "reason": "Keep 1150. Solved again, and the level fits the route."
+    }
+  },
+  "2012-hmmt-november-theme-8": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All 125 choices were listed by computer: 60 have one player who beats both others, and 60/125 is 12/25.",
+    "ratingReview": {
+      "previous": 1720,
+      "elo": 1720,
+      "reason": "Keep 1720. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-november-general-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both pairs were put into both equations.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1020,
+      "elo": 1020,
+      "reason": "Keep 1020. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-november-general-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The triangle was put in coordinates and the bisectors intersected: the angle is 61.000 degrees.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/gen/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-november-theme-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "All paths of the process were followed by computer with exact fractions: 5/6 for 48 cards.",
+    "ratingReview": {
+      "previous": 1670,
+      "elo": 1670,
+      "reason": "Keep 1670. Solved again, and the level fits the route."
+    }
+  },
+  "2011-hmmt-november-theme-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The region was measured on a grid from the definition: about 364.8, and 164 + 64 pi is 365.06.",
+    "sources": [
+      "https://hmmt-archive.s3.amazonaws.com/tournaments/2011/nov/thm/problems.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2210,
+      "elo": 2210,
+      "reason": "Keep 2210. Solved again, and the level fits the route."
+    }
   }
 }

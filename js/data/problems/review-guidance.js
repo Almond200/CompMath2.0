@@ -54154,5 +54154,2076 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2020-hmmt-november-general-2": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The segment joining the midpoints of the bases cuts both halves into equal areas.",
+    "check": "The four areas add up to 2 times 17/4 plus 2 times 19/4, which is 18, the area of T.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The shape of T",
+          "task": "Decide which sides are parallel by using the length root 17.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "The middle segment",
+          "task": "Find its length and say how it is divided.",
+          "card": "trapezoid-special-segments"
+        },
+        "carelessness": {
+          "label": "Four small trapezoids",
+          "task": "Find their areas with height 2.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put T into coordinates and find the corners of the four regions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-general-8": {
+    "practiceCard": "bijection-method",
+    "insight": "Count the broken edges instead of the pieces, and look only at the two inner points.",
+    "check": "Without any condition there would be 2^11 = 2048 sets, so most sets are allowed.",
+    "diagnostic": {
+      "question": "Which step in counting the divisions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Broken edges",
+          "task": "Say which sets of inner edges come from a division.",
+          "card": "bijection-method"
+        },
+        "concept": {
+          "label": "The edge XY",
+          "task": "Treat the two cases of the middle edge.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Edges at one inner point",
+          "task": "Count the choices and leave out the forbidden ones.",
+          "card": "complementary-counting"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a hexagon cut into six triangles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-general-9": {
+    "practiceCard": "unfold-the-bounces",
+    "insight": "Unfold the half disk into a full disk and count the two kinds of reflections separately.",
+    "check": "There are about twice as many chords as half turns: 45 chords of 88 degrees and 22 half turns of 180.",
+    "diagnostic": {
+      "question": "Which step in counting the reflections needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Unfolding the room",
+          "task": "Say what a reflection on the diameter becomes in the full circle.",
+          "card": "unfold-the-bounces"
+        },
+        "starting": {
+          "label": "Arc of one chord",
+          "task": "Find it from the angle of 46 degrees.",
+          "card": "inscribed-angle-theorem"
+        },
+        "concept": {
+          "label": "Back at the start",
+          "task": "Find the first multiple of 88 that is a multiple of 360.",
+          "card": "lcm-common-multiples"
+        },
+        "carelessness": {
+          "label": "Crossing the axis",
+          "task": "Count half turns and do not count the return."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try an angle of 45 degrees, where the path closes quickly."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-1": {
+    "practiceCard": "casework-method",
+    "insight": "Count the fruits and count the honeydews, then add the two conditions.",
+    "check": "50 bags use 100 coconuts and 50 honeydews, and 25 bags hold the other 50 honeydews.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of bags needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What fits into a bag",
+          "task": "List the possible contents of a bag.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "A lower bound",
+          "task": "Write one inequality for all fruits and one for the honeydews.",
+          "card": "bound-and-construct"
+        },
+        "carelessness": {
+          "label": "An example",
+          "task": "Fill 75 bags.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Explain why the total weight alone gives only a weaker bound."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-2": {
+    "practiceCard": "pythagorean-triples",
+    "insight": "The crossing divides both lines in the same ratio as the heights.",
+    "check": "At the crossing the height is 160 times 9/25 = 57.6 for Ben and 90 times 16/25 = 57.6 for Jerry.",
+    "diagnostic": {
+      "question": "Which step in finding the waiting time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The two lengths",
+          "task": "Find both ziplines from right triangles.",
+          "card": "pythagorean-triples"
+        },
+        "concept": {
+          "label": "The crossing",
+          "task": "Find in which ratio it divides the lines.",
+          "card": "triangle-similarity"
+        },
+        "carelessness": {
+          "label": "The times",
+          "task": "Take care which part each of them slides.",
+          "card": "average-speed"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the buildings into coordinates and intersect the two lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-3": {
+    "practiceCard": "arithmetic-series",
+    "insight": "Seen from above, the rings of all levels together form one full disk.",
+    "check": "For n = 13 the lateral part is 182 and the total 182 + 338 = 520, and 182/520 is 0.35.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Lateral surfaces",
+          "task": "Add the walls of all levels.",
+          "card": "arithmetic-series"
+        },
+        "concept": {
+          "label": "Horizontal surfaces",
+          "task": "Look at the building from above.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "The equation",
+          "task": "Write 35 percent of the total and divide by n."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both parts for n = 1, 2, 3 and watch the share change."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-4": {
+    "practiceCard": "casework-method",
+    "insight": "Two sides of the pentagon have length 1 and two are shorter, so only the side GN is free.",
+    "check": "The areas are about 0.793 and 0.646, together 1.439, and (10 - 4.243)/4 is 1.439.",
+    "diagnostic": {
+      "question": "Which step in finding the areas needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Which sides are equal",
+          "task": "Say which sides have length 1 and which are shorter.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "The side GN",
+          "task": "Write it with x.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Two areas",
+          "task": "Use the formula for a trapezoid for both values of x.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw both pentagons to scale."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-8": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "Along a line, the squared distance from a fixed point is a constant plus a square.",
+    "check": "With k = 5 exactly there would be 25 points on each side, 50 in all.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Squared distances",
+          "task": "Write the squared distance of a point of the segment from the statue.",
+          "card": "pythagorean-theorem"
+        },
+        "concept": {
+          "label": "Two positions",
+          "task": "Treat the cases with the foot inside and outside the segment.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Rounding down",
+          "task": "Bound the sum of the two floors.",
+          "card": "floor-basics"
+        },
+        "connect": {
+          "label": "Reaching the bound",
+          "task": "Choose the position so that both parts lose as much as possible.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the points for k = 4 and for k = 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-9": {
+    "practiceCard": "exponent-laws",
+    "insight": "In the exponents the geometric means become ordinary means.",
+    "check": "For three terms the values are a = 1.25 and b = 0.75, as the formulas say.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Exponents",
+          "task": "Turn the geometric means into means of exponents.",
+          "card": "exponent-laws"
+        },
+        "starting": {
+          "label": "Alesha's exponent",
+          "task": "Find a rule from one step to the next, starting with 0, 1, 2, 3.",
+          "card": "telescoping"
+        },
+        "concept": {
+          "label": "When is the ratio a whole number?",
+          "task": "Look at the denominator of a - b.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Counting factors",
+          "task": "Count the factors of a power of 2.",
+          "card": "number-of-divisors"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do everything for four terms instead of 2020."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2020-hmmt-november-theme-10": {
+    "practiceCard": "base-conversion",
+    "insight": "Each kept 0 multiplies the value by 3.",
+    "check": "With two digits the value is 3 or 1 with equal chances, so the mean is 2 = 4/2.",
+    "diagnostic": {
+      "question": "Which step in finding the expected value needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One digit at a time",
+          "task": "Say what keeping or erasing the nth digit does to the value.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "A rule for the mean",
+          "task": "Express the mean after n digits with the one before.",
+          "card": "total-expectation"
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Cancel in the product and keep what is left at both ends.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the expected value for 100 by listing the four cases."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-general-1": {
+    "practiceCard": "plane-regions",
+    "insight": "To make many cuts, each cut should make as few new pieces as possible.",
+    "check": "One cut gives 2 pieces, two parallel cuts give 3, and so on.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number of cuts needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Pieces from cuts",
+          "task": "Say how many pieces k cuts give at least.",
+          "card": "plane-regions"
+        },
+        "concept": {
+          "label": "The area bound",
+          "task": "Bound the number of pieces with their areas.",
+          "card": "bound-and-construct"
+        },
+        "recognition": {
+          "label": "An example",
+          "task": "Choose cuts that do not cross.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what goes wrong if two cuts cross inside the square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-general-4": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Twelve-gons would fit exactly around an equilateral triangle, and this triangle is not quite equilateral.",
+    "check": "The largest angle is about 60.05 degrees, so 12-gons would need 360.05 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at one vertex",
+          "task": "Add the three angles that meet there.",
+          "card": "polygon-angle-sums"
+        },
+        "concept": {
+          "label": "The largest angle",
+          "task": "Say why it is more than 60 degrees.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Angle of the n-gon",
+          "task": "Compare the angles for n = 11 and n = 12.",
+          "card": "polygon-angle-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Answer the question for an equilateral triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-general-6": {
+    "practiceCard": "bounding-diophantine",
+    "insight": "Multiply the two quotients: their product must be small.",
+    "check": "For (12, 17), 25 divides 50 and 35 divides 35.",
+    "diagnostic": {
+      "question": "Which step in finding the pairs needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Quotients",
+          "task": "Name the two quotients c and d."
+        },
+        "concept": {
+          "label": "Bounding cd",
+          "task": "Bound each fraction by 3/2.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Three systems",
+          "task": "Solve the linear equations for each pair c, d.",
+          "card": "linear-elimination"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the pairs (2, 2) and (12, 17) in the conditions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-general-9": {
+    "practiceCard": "altitude-hypotenuse",
+    "insight": "The right angle at B gives the height as a geometric mean.",
+    "check": "The angle is about 18.8 degrees, the difference of 46.8 and 28.1 degrees.",
+    "diagnostic": {
+      "question": "Which step in finding the tangent needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The height",
+          "task": "Use the right triangle MBC with its height from B.",
+          "card": "altitude-hypotenuse"
+        },
+        "carelessness": {
+          "label": "Solving for the lengths",
+          "task": "Solve the quadratic equation by completing the square.",
+          "card": "completing-the-square"
+        },
+        "concept": {
+          "label": "The angle as a difference",
+          "task": "Compare BN and BM with the height from B.",
+          "card": "angle-between-lines"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Reflect A in CD and look for a circle through N, B and C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-theme-2": {
+    "practiceCard": "circle-equation",
+    "insight": "A square lies inside the circle when its outermost corner does.",
+    "check": "The 21 holes have area 21, less than the circle's area of about 28.3.",
+    "diagnostic": {
+      "question": "Which step in counting the holes needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The outermost corner",
+          "task": "Find its distance from the center.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Testing by symmetry",
+          "task": "Test only points with x at least y and both not negative.",
+          "card": "symmetry-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the circle and the squares on grid paper."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-theme-4": {
+    "practiceCard": "modular-basics",
+    "insight": "Fix the first digit and compare remainders of what is left.",
+    "check": "7 times 156 is 1092.",
+    "diagnostic": {
+      "question": "Which step in finding the largest multiple of 7 needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Remainders of the places",
+          "task": "Find 1000 modulo 7 and use it.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Searching from the top",
+          "task": "Go through the first digits 9, 2 and 1 in this order.",
+          "card": "placing-digits-extremes"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide the six numbers beginning with 9 by 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2019-hmmt-november-theme-9": {
+    "practiceCard": "fit-copies",
+    "insight": "Two angles with sum 60 degrees and two equal sides suggest three copies around a triangle.",
+    "check": "The area is about 57.7. A strip of length 20 and height 3 has area 60, which is close.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using copies",
+          "task": "Say where the angles at E and P can meet.",
+          "card": "fit-copies"
+        },
+        "starting": {
+          "label": "The two triangles",
+          "task": "Describe the outer and the inner border of the ring.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Subtract the areas and divide by 3.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the ring with a compass, with sides 25, 6 and 15."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-hmmt-november-general-6": {
+    "practiceCard": "chord-length",
+    "insight": "Every allowed side length belongs to a simple arc, so count ways to fill the circle with arcs.",
+    "check": "Turning 60, 90, 120, 180 into 2, 3, 4, 6 twelfths, the arcs must add up to 12.",
+    "diagnostic": {
+      "question": "Which step in counting the polygons needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Arcs of the sides",
+          "task": "Find the arc for each possible side length.",
+          "card": "chord-length"
+        },
+        "concept": {
+          "label": "Orders of the arcs",
+          "task": "List the ways to fill 360 degrees by the largest arc.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "The center outside",
+          "task": "Do not forget polygons that lie in less than half of the circle."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the six polygons whose longest side is the square root of 3 and whose center is inside."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-hmmt-november-general-9": {
+    "practiceCard": "conditional-probability",
+    "insight": "Look at the ten games that are not played.",
+    "check": "The two parts are 1 and 3, so on average one pair consists of players who miss each other.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The missing games",
+          "task": "Describe the games that are not played."
+        },
+        "starting": {
+          "label": "Who can be equal",
+          "task": "Find the possible numbers of wins of player n.",
+          "card": "conditional-probability"
+        },
+        "concept": {
+          "label": "One pair of neighbors",
+          "task": "Find the chance that n and n + 1 win equally often.",
+          "card": "indicator-variables"
+        },
+        "carelessness": {
+          "label": "Adding",
+          "task": "Sum over all n with the formulas for sums and squares.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for 4 players and 2 missing games."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-hmmt-november-theme-1": {
+    "insight": "Count the crossings on each side of the square.",
+    "check": "Each corner of the square cuts one side of the pentagon twice, which also gives 8.",
+    "diagnostic": {
+      "question": "Which step in counting the intersections needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One side of the square",
+          "task": "Say how many corners of the pentagon lie in its arc."
+        },
+        "carelessness": {
+          "label": "All sides",
+          "task": "Count the crossings on one side and multiply. Why is nothing counted twice?"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw both polygons with a small turn between them and count."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-hmmt-november-theme-3": {
+    "practiceCard": "equilateral-triangle-facts",
+    "insight": "The height of the small triangle makes a right angle with the line DAB.",
+    "check": "1, 11 and the height root 3 give AB = 11, and HB^2 = 144 + 3 = 147.",
+    "diagnostic": {
+      "question": "Which step in finding BA needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Where B is",
+          "task": "Say why B and H are different points, and find HB.",
+          "card": "equilateral-triangle-facts"
+        },
+        "concept": {
+          "label": "The height of the small triangle",
+          "task": "Drop it from H to line DA.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "The right triangle",
+          "task": "Use HB as the hypotenuse and mind the order of the points.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use the law of cosines in triangle HAB with the angle of 120 degrees at A."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-hmmt-november-theme-8": {
+    "practiceCard": "modular-basics",
+    "insight": "Only the difference between the numbers of the two kinds of jumps matters.",
+    "check": "Both starting directions contribute 10/31.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What to follow",
+          "task": "Say when the position is a multiple of 5 and when of 10.",
+          "card": "modular-basics"
+        },
+        "starting": {
+          "label": "First jump up",
+          "task": "Write the equations for the chance to come back before reaching 5.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "First jump down",
+          "task": "Do the same with the chances exchanged.",
+          "card": "states-recursion-prob"
+        },
+        "connect": {
+          "label": "Combining",
+          "task": "Weigh the two cases with the first jump.",
+          "card": "conditional-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the last digit of the position instead and write one equation for each digit."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2018-hmmt-november-theme-10": {
+    "practiceCard": "double-counting",
+    "insight": "Count the mixed pairs once from the honest and once from the dishonest side.",
+    "check": "In the example the dishonest side gives 600000 times 2 = 1200000 as well.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "What each buck says",
+          "task": "Turn both kinds of statements into numbers of honest neighbors."
+        },
+        "concept": {
+          "label": "Counting pairs twice",
+          "task": "Write two bounds for the number of mixed pairs.",
+          "card": "double-counting"
+        },
+        "carelessness": {
+          "label": "Combining the bounds",
+          "task": "Remove the unknown number of honest bucks.",
+          "card": "bound-and-construct"
+        },
+        "connect": {
+          "label": "An example",
+          "task": "Look for a pattern with remainders modulo 5.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a 5 by 5 part of the pattern and check every cell."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-hmmt-november-theme-2": {
+    "practiceCard": "tangent-facts",
+    "insight": "The height is the sum of two distances from the center.",
+    "check": "The arc of 120 degrees is less than half the circle, so the center is on the inner side of CD.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Distance to AB",
+          "task": "Use the tangent.",
+          "card": "tangent-facts"
+        },
+        "concept": {
+          "label": "Distance to CD",
+          "task": "Use the right triangle with half of the chord.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Add the distances and use the formula for a trapezoid.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the length of the chord on CD."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-hmmt-november-theme-3": {
+    "practiceCard": "weighted-average",
+    "insight": "The two equations tie the amount of rubidium to the amount of francium.",
+    "check": "0.1 times 10 + 0.5 times 8 + 0.4 times 5 = 1 + 4 + 2 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding the highest concentration needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The mixture",
+          "task": "Write two equations with the parts of the three solutions.",
+          "card": "weighted-average"
+        },
+        "concept": {
+          "label": "Rubidium and francium",
+          "task": "Remove cesium from the equations.",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "The limit",
+          "task": "Use the largest part of francium that is allowed.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what the answer would be without any francium."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-hmmt-november-theme-4": {
+    "practiceCard": "exponent-laws",
+    "insight": "The sequence of 2018 numbers must fit between two neighboring powers of b.",
+    "check": "For b = 3 the numbers 2188 to 4205 are all between 2187 and 6561.",
+    "diagnostic": {
+      "question": "Which step in finding the largest number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Integer logarithms",
+          "task": "Say for which numbers the logarithm is an integer.",
+          "card": "exponent-laws"
+        },
+        "starting": {
+          "label": "Gaps between powers",
+          "task": "Find the condition on the gap after b^k.",
+          "card": "bounding-diophantine"
+        },
+        "carelessness": {
+          "label": "Trying bases",
+          "task": "Find m_b for the bases 2, 3, 4 and 5, and bound the others.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find m_b for b = 45 and for b = 2019."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-hmmt-november-theme-9": {
+    "practiceCard": "indicator-variables",
+    "insight": "Count the points player by player instead of turn by turn.",
+    "check": "On average 5 players come to bat, and each scores with a chance of about 0.65.",
+    "diagnostic": {
+      "question": "Which step in finding the expected number of points needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Points by player",
+          "task": "Say why the expected number is a sum over the players.",
+          "card": "indicator-variables"
+        },
+        "starting": {
+          "label": "One player",
+          "task": "Find the chance of scoring from each base, starting with base 3.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "All players",
+          "task": "Sum the chances that the players come to bat.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the expected number of players who come to bat."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-hmmt-november-theme-10": {
+    "practiceCard": "bijection-method",
+    "insight": "Every representation comes from the simplest one by changing 100 into 011.",
+    "check": "The value is about 24.96, slightly less than 25, because few sequences are forbidden.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing representations",
+          "task": "Use the equation for the golden ratio to replace digits.",
+          "card": "bijection-method"
+        },
+        "starting": {
+          "label": "One block",
+          "task": "Say how often a one can be replaced when 47 zeros follow it."
+        },
+        "concept": {
+          "label": "A recurrence",
+          "task": "Count the sequences without the forbidden pair.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "The limit",
+          "task": "Solve the quadratic equation of the recurrence.",
+          "card": "linear-recurrence"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same with 4 in place of 48 and count the first few representations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-hmmt-november-general-4": {
+    "practiceCard": "unfold-the-bounces",
+    "insight": "In the unfolded grid the path is a straight line to the point (60, 60).",
+    "check": "No two crossings are at the same point, since 60 is the first common multiple of 12 and 10.",
+    "diagnostic": {
+      "question": "Which step in counting the bounces needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Unfolding the table",
+          "task": "Say what a bounce becomes in the grid of tables.",
+          "card": "unfold-the-bounces"
+        },
+        "starting": {
+          "label": "Reaching a pocket",
+          "task": "Find the first common multiple of the two lengths.",
+          "card": "lcm-common-multiples"
+        },
+        "carelessness": {
+          "label": "Counting lines",
+          "task": "Count the lines before the end point, without the end point itself."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the ball on the real table and list the points where it hits the walls."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-hmmt-november-general-10": {
+    "practiceCard": "same-base-area-ratio",
+    "insight": "Turn one triangle over, so that the sides 5 and 10 meet at the same point.",
+    "check": "8, 15 and 17 are the sides of a right triangle.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Ratio of the areas",
+          "task": "Compare the triangles on both sides of AC.",
+          "card": "same-base-area-ratio"
+        },
+        "recognition": {
+          "label": "Turning a triangle over",
+          "task": "Exchange the ends of AC for triangle ACD.",
+          "card": "fit-copies"
+        },
+        "concept": {
+          "label": "Angles at C",
+          "task": "Compare the areas with sines at C.",
+          "card": "trig-area"
+        },
+        "carelessness": {
+          "label": "The large triangle",
+          "task": "Find its sides and look for a right angle.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find AC from the large triangle, and check the two heights to AC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-hmmt-november-theme-2": {
+    "practiceCard": "relative-motion",
+    "insight": "The meeting point and the time of the meeting are both fixed by the first car.",
+    "check": "5 hours at 60 miles per hour make 300 miles.",
+    "diagnostic": {
+      "question": "Which step in finding the speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Time of the meeting",
+          "task": "Find when the first car is halfway.",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "The second car",
+          "task": "Use its own driving time, one hour less.",
+          "card": "relative-motion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Make a table of both positions for every hour."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-hmmt-november-theme-3": {
+    "practiceCard": "perp-to-angle-bisector",
+    "insight": "Extend BE to AC; then E is a midpoint.",
+    "check": "Both D and F are near the middle of BC, with D closer to B, because AB is shorter than AC.",
+    "diagnostic": {
+      "question": "Which step in finding DF needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "An isosceles triangle",
+          "task": "Extend BE and compare the two triangles at A.",
+          "card": "perp-to-angle-bisector"
+        },
+        "concept": {
+          "label": "The point F",
+          "task": "Use the parallel through a midpoint.",
+          "card": "midsegment-theorem"
+        },
+        "carelessness": {
+          "label": "The point D",
+          "task": "Divide BC in the ratio of the sides.",
+          "card": "angle-bisector-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place A at the origin with the bisector on the x-axis and compute E, D and F."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-hmmt-november-theme-4": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Each side of the square needs a prime of its own.",
+    "check": "14 + 10 + 15 + 21 = 60, and 14 and 15 as well as 10 and 21 are relatively prime.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "A prime on each side",
+          "task": "Say what neighbors share and why the four primes are different.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "recognition": {
+          "label": "Factoring the sum",
+          "task": "Write the sum of the four products as one product."
+        },
+        "carelessness": {
+          "label": "Placing the primes",
+          "task": "Compare the ways to pair 2, 3, 5 and 7.",
+          "card": "rearrangement"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try to build a square with 6 at one corner."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-hmmt-november-theme-10": {
+    "practiceCard": "monovariant",
+    "insight": "Give each chip its position as a value; then the best moves keep the total.",
+    "check": "For 3 points the same count gives 4 chips, and for 4 points 7.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of chips needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Values of the chips",
+          "task": "Find a value that the second move does not change.",
+          "card": "monovariant"
+        },
+        "concept": {
+          "label": "Why 46 is enough",
+          "task": "Find the largest total when the process is stuck.",
+          "card": "arithmetic-series"
+        },
+        "recognition": {
+          "label": "Why 45 is not",
+          "task": "Say which chips are left over when a chip reaches the last point.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the smallest number for 3 and for 4 points by trying."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-hmmt-november-general-8": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "Triangles AIB and CID have the same height from I, and their angles at I are supplementary.",
+    "check": "The products 35 and 36 are close, so AB and CD are nearly equal.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Equal heights",
+          "task": "Compare the areas of AIB and CID.",
+          "card": "triangle-area-standard"
+        },
+        "concept": {
+          "label": "Angles at I",
+          "task": "Show that the two angles add up to 180 degrees.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Areas with sines",
+          "task": "Write both areas with the angle at I.",
+          "card": "trig-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the ratio of BC to DA in the same way."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-hmmt-november-general-10": {
+    "practiceCard": "counting-functions",
+    "insight": "Counting the functions with f^101(1) = 1 is easy, and all other values are alike.",
+    "check": "For n = 3 the formula gives 9 - 1 = 8 functions with the third iterate of 1 equal to 2.",
+    "diagnostic": {
+      "question": "Which step in finding the remainder needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "An easier count",
+          "task": "Count the functions that take 1 back to 1 after 101 steps.",
+          "card": "counting-functions"
+        },
+        "starting": {
+          "label": "Using symmetry",
+          "task": "Say why the other values are equally frequent.",
+          "card": "complementary-counting"
+        },
+        "concept": {
+          "label": "The power modulo 103",
+          "task": "Use Fermat's theorem with 101 = -2.",
+          "card": "fermats-little-theorem"
+        },
+        "carelessness": {
+          "label": "The factorial modulo 103",
+          "task": "Go back from 102! to 99!.",
+          "card": "wilsons-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the count for n = 3 by listing the functions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-hmmt-november-theme-3": {
+    "practiceCard": "triangle-of-centers",
+    "insight": "Add the radius of the small circles, and the circle O passes through their centers.",
+    "check": "r is about 0.68, a little more than the radius of the small circles.",
+    "diagnostic": {
+      "question": "Which step in finding r needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The three centers",
+          "task": "Say which circle passes through them.",
+          "card": "triangle-of-centers"
+        },
+        "starting": {
+          "label": "The triangle of centers",
+          "task": "Find its sides and its height.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "The circumradius",
+          "task": "Use the product of the sides and the area.",
+          "card": "circumradius-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "The center lies on the diagonal of the grid: find it from two equal distances."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-hmmt-november-theme-4": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Crowley needs only to keep the upper and the lower half apart.",
+    "check": "Aziraphale has 8 squares in all, and Crowley's plan leaves 6 + 6 as the limit of the two halves.",
+    "diagnostic": {
+      "question": "Which step in finding the score needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Separating the halves",
+          "task": "Find an answer for Crowley to each move in the two middle rows.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "The largest region",
+          "task": "Count the red squares that one half can have under this plan.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Play the game a few times with Crowley's plan and count the regions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-hmmt-november-theme-10": {
+    "practiceCard": "indicator-variables",
+    "insight": "The expected values of the single distances can be added, although the paths depend on each other.",
+    "check": "A typical distance is 6.6 steps, so nine of them make about 60 minutes.",
+    "diagnostic": {
+      "question": "Which step in finding the expected time needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Bites and walks",
+          "task": "Split the time into minutes for bites and minutes for steps."
+        },
+        "recognition": {
+          "label": "Adding expected values",
+          "task": "Say why rows, columns and throws can be treated separately.",
+          "card": "indicator-variables"
+        },
+        "concept": {
+          "label": "The mean distance",
+          "task": "Find it for the first throw and for the later ones.",
+          "card": "expected-value"
+        },
+        "carelessness": {
+          "label": "Computing the sum",
+          "task": "Sum k(10 - k) for k from 1 to 9.",
+          "card": "power-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a 2 by 2 grid and two bites."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-general-1": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Both distances lie on the line through the two centers.",
+    "check": "3 times 17 is 100 - 49 = 51, the square of 10 minus the square of 7.",
+    "diagnostic": {
+      "question": "Which step in finding the two distances needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The line of the centers",
+          "task": "Draw it and mark where it meets both circles.",
+          "card": "triangle-inequality"
+        },
+        "carelessness": {
+          "label": "Shortest and longest",
+          "task": "Subtract or add both radii.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Say what the shortest distance would be if the circles crossed."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-general-4": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The trapezoid is made of half the rectangle and a triangle as large as MXY.",
+    "check": "The area is a little more than one half, because XY is very short.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The small triangle",
+          "task": "Write its area with XY and the height of the rectangle.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "The trapezoid",
+          "task": "Split its area into two parts.",
+          "card": "area-by-pieces"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Cut the trapezoid along the diagonal AY."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-general-7": {
+    "practiceCard": "casework-method",
+    "insight": "Sort the tuples by how many different numbers they have.",
+    "check": "780 of the 3125 tuples are perfect, about a quarter.",
+    "diagnostic": {
+      "question": "Which step in counting the perfect tuples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Progressions",
+          "task": "List the arithmetic progressions, and remember three equal numbers."
+        },
+        "concept": {
+          "label": "Cases",
+          "task": "Say how often numbers can repeat in five places.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Counting orders",
+          "task": "Count the orders when one or two numbers appear twice.",
+          "card": "multiset-permutations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the perfect triples first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-general-9": {
+    "practiceCard": "base-conversion",
+    "insight": "Add place by place: each binary digit is 1 for half of the numbers.",
+    "check": "The sum equals the sum of all k from 0 to 2^2014 - 1, so the results are the same numbers in another order.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Digits of the result",
+          "task": "Say when the digit in place i is 1.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "One place at a time",
+          "task": "Count for how many k it is 1.",
+          "card": "indicator-variables"
+        },
+        "carelessness": {
+          "label": "Adding the powers of 2",
+          "task": "Sum the powers and multiply.",
+          "card": "geometric-series"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the sum for k from 0 to 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-theme-1": {
+    "practiceCard": "basic-probability",
+    "insight": "The townspeople have only one chance, the first morning.",
+    "check": "Each of the three people is equally likely to be jailed first.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The first morning",
+          "task": "Say what happens in each of the three cases.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "The first evening",
+          "task": "Say who is left when a townsperson was jailed.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a tree with the first morning and the first evening."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-theme-2": {
+    "practiceCard": "complementary-counting",
+    "insight": "It is easier to compute the chance that the goon is never jailed in the morning.",
+    "check": "For n = 3 the townspeople win with probability 19/35, about 54 percent.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The opposite event",
+          "task": "Say what must happen for the goon to win.",
+          "card": "complementary-counting"
+        },
+        "starting": {
+          "label": "One day",
+          "task": "Say how many people are left after a morning and an evening.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Multiply the chances for n = 1, 2, 3.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the chance for n with the chance for n - 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-theme-3": {
+    "practiceCard": "conditional-probability",
+    "insight": "The townspeople cannot afford a single bad morning.",
+    "check": "The chance is a little less than halved from one n to the next.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One bad morning",
+          "task": "Say what happens if a townsperson is jailed in the morning.",
+          "card": "conditional-probability"
+        },
+        "concept": {
+          "label": "From n to n - 1",
+          "task": "Write the chance with the chance for one goon less.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Computing the chances",
+          "task": "Multiply until the result is below 0.01.",
+          "card": "states-recursion-prob"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the chance as one fraction with a product of odd numbers below."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-theme-4": {
+    "practiceCard": "invariants-coloring",
+    "insight": "The number of people in jail shows who has won and that both goons are still free.",
+    "check": "With 5 townspeople and two goons the same product is 5/7 times 3/5, which is 3/7.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading the end",
+          "task": "Use the even number of arrests to say when and how the game ended.",
+          "card": "invariants-coloring"
+        },
+        "starting": {
+          "label": "Which path leads there",
+          "task": "Say what must happen every morning.",
+          "card": "conditional-probability"
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Multiply the chances and cancel.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw the tree for 5 townspeople and two goons, with 4 people in jail at the end."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-theme-5": {
+    "practiceCard": "conditional-probability",
+    "insight": "The chance is the same for every even number of townspeople.",
+    "check": "With eight townspeople the first morning alone gives 1/9.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The smallest case",
+          "task": "Find the chance with two townspeople.",
+          "card": "conditional-probability"
+        },
+        "concept": {
+          "label": "One day",
+          "task": "Follow one morning and one evening, and say when the Jester is still in the game.",
+          "card": "states-recursion-prob"
+        },
+        "carelessness": {
+          "label": "Going up",
+          "task": "Put the value for the smaller case into the rule.",
+          "card": "induction"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the chance for four townspeople from the case of two."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-hmmt-november-theme-10": {
+    "practiceCard": "de-moivre",
+    "insight": "Four equally spaced points lie on a parabola when the third difference is zero.",
+    "check": "The parabola through (0, 1), (1, 0), (2, -1/3), (3, 0) has its lowest point at n = 2.",
+    "diagnostic": {
+      "question": "Which step in finding a needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The powers of z",
+          "task": "Write the real part of z^n with r and the angle.",
+          "card": "de-moivre"
+        },
+        "recognition": {
+          "label": "Four points on a parabola",
+          "task": "Turn the condition into one equation.",
+          "card": "finite-differences"
+        },
+        "carelessness": {
+          "label": "Trying k",
+          "task": "Solve the equation for k = 1, 2, 3 and 4 and throw out r = 1.",
+          "card": "polar-form"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the parabola through the first three points for k = 4 and test the fourth."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-november-general-5": {
+    "practiceCard": "isosceles-triangle",
+    "insight": "The parallel through D makes a second small triangle with the same angles.",
+    "check": "With sides 2, 2 and root 2, the distance FA is root 2 and DF is root 2 as well.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the similarity",
+          "task": "Match the corners in order and find the equal sides.",
+          "card": "isosceles-triangle"
+        },
+        "concept": {
+          "label": "The parallel line",
+          "task": "Find a second triangle with two base angles.",
+          "card": "midsegment-theorem"
+        },
+        "carelessness": {
+          "label": "The ratio",
+          "task": "Compare leg and base in both triangles.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place B and C on the x-axis, compute F, and check BF = BA."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-november-theme-1": {
+    "practiceCard": "relative-motion",
+    "insight": "In the same time the faster car goes twice as far.",
+    "check": "The slower car has gone 4/3 miles, half of 8/3.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Same time",
+          "task": "Say how the two distances compare.",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "Dividing 4 miles",
+          "task": "Split the distance in the ratio of the speeds.",
+          "card": "relative-motion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose speeds of 1 and 2 miles per hour and find the time."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-november-theme-2": {
+    "practiceCard": "relative-motion",
+    "insight": "The way back takes as long as the way there.",
+    "check": "After Round 1 the snail is at 3 meters and after Round 2 at 6 meters: the triangular numbers.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Catching the snail",
+          "task": "Find the time to reach the snail in Round n.",
+          "card": "relative-motion"
+        },
+        "concept": {
+          "label": "One whole round",
+          "task": "Say how far the snail moves while you go there and back.",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "The product",
+          "task": "Multiply the factors and cancel.",
+          "card": "telescoping"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the distance at the start of Rounds 2, 3 and 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-november-theme-8": {
+    "practiceCard": "base-conversion",
+    "insight": "Find the largest number with 1, 3 and 5 digits; then every longer number adds two digits.",
+    "check": "4 is written as 130: 16 - 12 + 0.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Places with signs",
+          "task": "Write the values of the places and find the possible numbers of digits.",
+          "card": "base-conversion"
+        },
+        "concept": {
+          "label": "Largest numbers",
+          "task": "Find the largest number with 3 and with 5 digits.",
+          "card": "placing-digits-extremes"
+        },
+        "carelessness": {
+          "label": "Adding up",
+          "task": "Count how many numbers have each length.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the numbers from 1 to 10 in base -4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2013-hmmt-november-theme-10": {
+    "practiceCard": "numeral-as-polynomial",
+    "insight": "Compare the two values place by place; only the bases 2 and 3 can balance.",
+    "check": "For example 110 is 16 - 4 = 12 in base -4 and 9 + 3 = 12 in base 3.",
+    "diagnostic": {
+      "question": "Which step in finding all numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing places",
+          "task": "Write the difference of the two values as a sum over the digits.",
+          "card": "numeral-as-polynomial"
+        },
+        "concept": {
+          "label": "Which bases",
+          "task": "Rule out large bases and negative ones by the signs of the terms.",
+          "card": "proof-by-contradiction"
+        },
+        "carelessness": {
+          "label": "Going through the lengths",
+          "task": "Solve the equations for three and five digits in base 3.",
+          "card": "bounding-diophantine"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that 12110 has the same value in both bases."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-general-3": {
+    "practiceCard": "chord-length",
+    "insight": "Two of the points lie on DC and two on AB.",
+    "check": "27 is less than half of the circle, about 39.3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Points on DC",
+          "task": "Use the radius on the line through the center."
+        },
+        "concept": {
+          "label": "Points on AB",
+          "task": "Use the distance 3 and a right triangle.",
+          "card": "chord-length"
+        },
+        "carelessness": {
+          "label": "The area",
+          "task": "Say what kind of quadrilateral it is.",
+          "card": "trapezoid-parallelogram-areas"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put M at the origin and write the coordinates of the four points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-general-6": {
+    "practiceCard": "law-of-cosines",
+    "insight": "The short diagonal of the large parallelogram is the long diagonal of the small one.",
+    "check": "67 + 39 = 106 = 2(49 + 4), the parallelogram law.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio of areas needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The common diagonal",
+          "task": "Say which diagonal of the small parallelogram AC is."
+        },
+        "starting": {
+          "label": "Both diagonals",
+          "task": "Find their squares from the sides and the angle.",
+          "card": "law-of-cosines"
+        },
+        "carelessness": {
+          "label": "Areas",
+          "task": "Square the ratio of the lengths.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the sides of the small parallelogram."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-general-7": {
+    "practiceCard": "modular-basics",
+    "insight": "The first number has the coefficient 1, so it can always repair the sum in exactly one way.",
+    "check": "For 2 in place of 2012 there are 2 pairs: x_1 + 2x_2 is even exactly when x_1 is 0.",
+    "diagnostic": {
+      "question": "Which step in counting the tuples needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The free numbers",
+          "task": "Say which numbers can be chosen freely.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "The last choice",
+          "task": "Count the values of the remaining number.",
+          "card": "modular-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the tuples for 3 in place of 2012."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-theme-1": {
+    "practiceCard": "exponent-laws",
+    "insight": "Taking the 128th root lowers an exponent of 2 by 7.",
+    "check": "For n = 4: 2^(2^16) has the exponent 65536, and 65536/128 = 512.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The left side",
+          "task": "Work from the top and write it as a power of 2.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "The root",
+          "task": "Turn it into a division of the exponent.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare the exponents for n = 3 and n = 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-theme-2": {
+    "practiceCard": "exponent-laws",
+    "insight": "Split one factor 2012 off the large exponent.",
+    "check": "In the same way x^x = 2^(2^3) = 256 has the solution x = 2^2 = 4.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The form of x",
+          "task": "Say why x should be a power of 2012.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Comparing exponents",
+          "task": "Write 2012^2013 as a product that fits.",
+          "card": "exponent-laws"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve x^x = 3^(3^4)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-theme-3": {
+    "practiceCard": "exponent-laws",
+    "insight": "Compare the exponents; the base 2 or 3 hardly matters.",
+    "check": "3^27 is about 7.6 times 10^12, far above 65536 and far below 2^65536.",
+    "diagnostic": {
+      "question": "Which step in finding n needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The towers of 2",
+          "task": "Write the first six towers.",
+          "card": "exponent-laws"
+        },
+        "concept": {
+          "label": "Why 5 is not enough",
+          "task": "Compare exponents with 3^27.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Why 6 is enough",
+          "task": "Replace 3 by 4 to compare powers of 2.",
+          "card": "bound-and-construct"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Take logarithms to the base 2 twice on both sides."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-theme-6": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The cut-off triangle is half of a square with the shorter side.",
+    "check": "For a paper of 2 by 5 the triangle has area 2 and the rest 8.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "The triangle",
+          "task": "Describe the piece that is cut off.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "The areas",
+          "task": "Compare the triangle with the whole paper.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Draw a paper of 2 by 5 and the cut."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2012-hmmt-november-theme-8": {
+    "practiceCard": "symmetry-probability",
+    "insight": "Fix the winner; then the other two are independent.",
+    "check": "Of the 125 choices of moves, 60 have a player who beats both others.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "One pair of players",
+          "task": "Find the chance that a given player beats another.",
+          "card": "symmetry-probability"
+        },
+        "concept": {
+          "label": "Both others",
+          "task": "Multiply for the two independent opponents.",
+          "card": "independent-events"
+        },
+        "carelessness": {
+          "label": "Three possible winners",
+          "task": "Say why the three chances can be added.",
+          "card": "basic-probability"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the choices in which a player with rock beats both others."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-november-general-1": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "The numbers x and xy have the sum 4 and the product 3.",
+    "check": "For (3, 1/3): 9 times 1/3 is 3, and 3 + 1 is 4.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Sum and product",
+          "task": "Find the product of the two terms x and xy.",
+          "card": "substitute-repeated-block"
+        },
+        "carelessness": {
+          "label": "Solving",
+          "task": "Solve the quadratic and find y for each x.",
+          "card": "transforming-equations"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the second equation for y and put it into the first."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-november-general-2": {
+    "practiceCard": "midsegment-theorem",
+    "insight": "All angles at D are angles of the triangle ABC, because the midlines are parallel to the sides.",
+    "check": "The result is 90 minus half of angle C: 90 - 29 = 61.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Angles at D",
+          "task": "Use the midlines and find angle FDE and angle BDF.",
+          "card": "midsegment-theorem"
+        },
+        "carelessness": {
+          "label": "Triangle BPD",
+          "task": "Add half of one angle to the other, and use the angle sum.",
+          "card": "angle-chasing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the answer in terms of angle C."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-november-theme-3": {
+    "practiceCard": "invariants-coloring",
+    "insight": "The rule keeps the numbers of cards almost equal, so only the last round is random.",
+    "check": "The same argument gives 5/6 for 6 cards.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "What stays true",
+          "task": "Follow a few rounds and compare the largest and the smallest number.",
+          "card": "invariants-coloring"
+        },
+        "starting": {
+          "label": "After 47 cards",
+          "task": "Say how the cards must be divided.",
+          "card": "induction"
+        },
+        "carelessness": {
+          "label": "The last card",
+          "task": "Treat the two cases for the player who gets it.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Follow the process with 3 players and 3 cards."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2011-hmmt-november-theme-10": {
+    "practiceCard": "zonogon-minkowski",
+    "insight": "Moving a rectangle around a circle is the same as moving the circle's disk around the rectangle.",
+    "check": "Without the rectangle the area would be 64 pi, and without the circle it would be 20.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "The shape",
+          "task": "Draw some of the rectangles and the outer border.",
+          "card": "zonogon-minkowski"
+        },
+        "starting": {
+          "label": "Cutting the shape",
+          "task": "Cut it into rectangles and quarter disks.",
+          "card": "area-by-pieces"
+        },
+        "carelessness": {
+          "label": "Adding",
+          "task": "Add the strips and the quarter disks.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for a square of side 2 moving around a circle of radius 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
