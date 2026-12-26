@@ -347,7 +347,7 @@ positives and should be rejected every time they reappear:
 
 **One example key for every card. Zero cards lack one.**
 
-Shape is `{ q, s }`: a clean question, and its solution behind a Show solution button. A printed card shows every solution, and hides the buttons, the AoPS links and the back links (owner, 2026-10-17).
+Shape is `{ q, s }`: a clean question, and its solution behind a Show Solution button. A printed card shows every solution, and hides the buttons, the AoPS links and the back links (owner, 2026-10-17).
 
 ```js
 window.MATH_EXAMPLES["your-card-id"] = { q: String.raw`...`, s: String.raw`...` };
@@ -996,7 +996,7 @@ See `MIGRATION-NOTES.md` for the full answers.
 - **Brief solution(s)** opens with the official solution's button and its note, wherever one is linked, on the problem page and in the review alike. Our own solutions follow, each directly above its Pattern, Method and Formulas boxes (owner, 2026-12-25). An official answer key without solutions is linked only when we have no solution, or beside a grading note. An AMC or AIME problem has the button **Open the solutions on AoPS** in the same place, with its own note; it opens the same wiki page as **Open on AoPS** under the statement (owner, 2026-12-25).
 - Review separates the statement from the result and explanation. Keep the paper's choice labels visible with the submitted selection and typeset supported typed answers. Use **Incorrect** as the grade. Documented self-check questions show manual marking controls after submission. Voided items show the reason. The grading note, or a voided problem's ruling, also stands on the problem's own page, inside How this problem works beside the official solution (owner, 2026-12-22); it travels in the generated solution files, so rebuild the catalog after editing a note. The textbooks show no grading note. How this problem works reuses the problem page's strategy and Pattern/Method/Formulas chain, with matching blue Open in app and source buttons. In textbook solutions, keep Study a concept more links to other lessons and omit self-links using the canonical lesson address, including Introduction aliases. Omit the section when no links remain. Contest problem tiles count all cited kinds as “N cards”, with singular “1 card”.
 - Answered navigation buttons use a small checkmark, flagged problems use a corner dot, and the current problem uses a single blue border. Results tint Correct green and Incorrect red. Marking or answering updates controls in place without scrolling or re-rendering the statement.
-- The topic field starts empty with Search a topic... as its placeholder. Render LaTeX in suggestions, but retain the original string as the selected topic value. This applies only to topic search, not the main search.
+- The topic field starts empty with Search a topic… as its placeholder. Render LaTeX in suggestions, but retain the original string as the selected topic value. This applies only to topic search, not the main search.
 
 
 **A card's practice problems** (owner, 2026-11-07) are grouped by contest, and within a contest run newest year first, then by problem number.

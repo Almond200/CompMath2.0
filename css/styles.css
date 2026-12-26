@@ -691,7 +691,7 @@ html[data-density="compact"] .subsection { margin-top: var(--sp-5); }
 html[data-tags="off"] .card .tag-row { display: none; }
 
 /* Text size. Every override below MIRRORS THE SELECTOR OF THE RULE IT SCALES, which is the
-   whole trick: `.detail-head .card-name` is 25px while a list card's `.card-name` is 15.5px, so
+   whole trick: `.detail-head .card-name` is 26px while a list card's `.card-name` is 15.5px, so
    a single `html[data-text="large"] .card-name` rule outranks the two-class detail rule and
    shrinks the page title instead of growing it. Same name, two sizes, so two overrides.
 
@@ -708,7 +708,7 @@ html[data-tags="off"] .card .tag-row { display: none; }
 
 /* headings */
 html[data-text="large"] .section-header :is(h1, h2) { font-size: 29px; }
-html[data-text="large"] .detail-head .card-name { font-size: 28px; }
+html[data-text="large"] .detail-head .card-name { font-size: 29px; }
 html[data-text="large"] .subsection > h3,
 html[data-text="large"] .wiki-letter > h3,
 html[data-text="large"] .list-section-title{ font-size: 19px; }
@@ -1015,7 +1015,7 @@ body.nav-open ::-webkit-scrollbar-thumb { background: var(--scrollbar-dim); }
   margin: 0 0 var(--sp-3);
 }
 
-.detail-head .card-name { font-size: 25px; margin: 0; }
+.detail-head .card-name { font-size: 26px; font-weight: 750; letter-spacing: -0.02em; margin: 0; }
 
 .detail-formula { padding: 22px 18px; }
 .detail-formula .katex { font-size: 1.45em; }
@@ -1425,7 +1425,7 @@ html[data-text="larger"] .prob-statement { font-size: 21px; }
 
 /* ---------- List detail ---------- */
 .list-detail-head { display: flex; align-items: baseline; gap: var(--sp-3); flex-wrap: wrap; margin: 4px 0 2px; }
-.list-detail-head :is(h1, h2) { margin: 0; font-size: 24px; }
+.list-detail-head :is(h1, h2) { margin: 0; font-size: 26px; }
 /* margin-left:auto pushes the group to the far right of the header row, so the two
    destructive buttons sit away from the list body rather than just above it. */
 .list-head-tools { display: flex; gap: var(--sp-2); flex-wrap: wrap; margin-left: auto; }
@@ -2224,7 +2224,7 @@ body[data-space="none"] { --space: var(--text-dim); --space-soft: var(--bg-panel
 /* Words in a space's color on its own soft tint: the color alone is about 4:1, this shade is 4.8:1 or better
    in both themes. --accent-ink is the same for the app's blue. */
 :root { --accent-ink: color-mix(in srgb, var(--accent) 74%, var(--text)); }
-body, .hm-progress, .app-wide, .listmenu, .cmd-suggest { --space-ink: color-mix(in srgb, var(--space) 74%, var(--text)); }
+body, .pv-shell, .pv-inner, .hm-progress, .app-wide, .listmenu, .cmd-suggest { --space-ink: color-mix(in srgb, var(--space) 74%, var(--text)); }
 /* The button color follows the area; pages with no area use the accent. Set where --space is set,
    so a block with its own area color (the book preview, the home progress) carries it too. */
 body, .pv-shell, .pv-inner, .hm-progress { --btn-hi: var(--space); --btn-hi-soft: var(--space-soft); }
@@ -2403,7 +2403,7 @@ body.is-landing .layout { max-width: none; }
 
 /* ---------- Learn: book, chapter, lesson and review pages (PLAN step L5) ---------- */
 .learn-page { max-width: 1180px; }
-.learn-h { margin: var(--sp-1) 0 var(--sp-3); font-size: calc(24px * var(--tx)); line-height: 1.3; }
+.learn-h { margin: var(--sp-1) 0 var(--sp-3); font-size: calc(26px * var(--tx)); font-weight: 750; letter-spacing: -0.02em; line-height: 1.3; }
 .learn-h .lb-code { font-size: inherit; min-width: 0; margin-right: var(--sp-1); }
 .lb-chapter-page { padding: 0; margin: 10px 0; }
 .lb-chapter-page li { padding: var(--sp-2) 0; border-top: 1px solid var(--border); font-size: var(--fs-body); }
@@ -2809,7 +2809,7 @@ html[data-cols="spacious"] .content .cards.search-results { grid-template-column
 .rand-btns button:where(:not(:disabled):not([aria-disabled="true"])):hover, .arena-options label:hover span { border-color: var(--space); }
 .rand-btns button[aria-checked="true"], .concept-modes button[aria-selected="true"] { background: var(--space); border-color: var(--space); color: #fff; }
 .rand-diff { display: flex; align-items: center; gap: var(--sp-3); margin-top: 14px; font-size: var(--fs-ui); font-weight: 650; color: var(--text-dim); }
-#topic-practice-form .hp-btn, #card-practice-form .hp-btn { white-space: nowrap; }
+#topic-practice-form .hp-btn, #card-practice-form .hp-btn { white-space: nowrap; border: 1px solid transparent; line-height: 18px; }
 #past-practice-sets > h3 + p { margin: 6px 0 10px; }
 #topic-practice-form fieldset, #card-practice-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 #topic-practice-form label, #card-practice-form label { font-size: var(--fs-ui); font-weight: 650; }
@@ -2861,6 +2861,7 @@ body.app-pending .layout { display: block; }
 .static-reference nav ul { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); padding: 0; list-style: none; }
 .static-reference dd { margin: 0 0 1rem; }
 .route-status { margin: 2rem auto; max-width: 42rem; }
+.route-status h1 { font-size: 26px; font-weight: 750; letter-spacing: -0.02em; }
 .static-reference dt { font-weight: 700; }
 /* Card size: Regular is two across on a laptop (three on a wide screen), Large one across on
    a laptop (two on a wide screen), with room for every form of a formula. */
@@ -3275,7 +3276,7 @@ html[data-density="spacious"] .key-forms .detail-list li, html[data-density="spa
 
 /* ---------- Text size: Larger (about 1.18 times Large; 2026-10-10) ---------- */
 html[data-text="larger"] .section-header :is(h1, h2) { font-size: 34px; }
-html[data-text="larger"] .detail-head .card-name { font-size: 33px; }
+html[data-text="larger"] .detail-head .card-name { font-size: 34px; }
 html[data-text="larger"] .subsection > h3,
 html[data-text="larger"] .wiki-letter > h3,
 html[data-text="larger"] .list-section-title{ font-size: 22.5px; }
@@ -3750,6 +3751,7 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-session-top, .practice-session-actions { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-4); flex-wrap: wrap; }
 .practice-session-top :is(h1, h2) { margin: 0; font: inherit; font-size: calc(18px * var(--tx)); font-weight: 700; }
 .practice-session-top p { color: var(--text-dim); margin: 4px 0 10px; font-size: var(--fs-md); }
+.practice-session .cn-nums:last-child { margin-bottom: 0; padding-bottom: 0; }
 .practice-session .cn-nums { justify-content: flex-start; gap: 6px; margin: 0 0 14px; padding: var(--sp-3) 0 var(--sp-2); flex-wrap: wrap; }
 .practice-session .cn-num { position: relative; display: grid; place-items: center; box-sizing: border-box; width: 36px; height: 36px; min-width: 36px; padding: 0; border-radius: 8px; font: inherit; line-height: 1; cursor: pointer; }
 /* The number row of a practice set, an Arena set and a mock contest: one look for each state.
@@ -3771,8 +3773,6 @@ a.bk-bar-t:hover { color: var(--bk-ink); }
 .practice-session .practice-reviewed[data-result="Incorrect"]:is(:hover, .cn-here) { border-color: #b7444e; }
 .practice-session .cn-num:focus-visible { outline: 2px solid var(--btn-hi); outline-offset: 3px; }
 .practice-session-actions { font-size: var(--fs-md); color: var(--text-dim); }
-.practice-session .cn-nums:has(+ .practice-review-actions) { margin-bottom: 10px; padding-bottom: 6px; }
-.practice-review-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
 .practice-session-actions > div { display: flex; gap: 10px; flex-wrap: wrap; }
 .practice-session .hp-btn { font-family: inherit; cursor: pointer; margin-top: 0; }
 .practice-session button.hp-btn { border: 1px solid transparent; }
@@ -4678,9 +4678,6 @@ a.pq-bar:hover .pq-n { color: var(--text); font-weight: 700; }
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
-.practice-play .practice-results-stats > :first-child strong {
-  font-size: calc(30px * var(--tx));
-}
 .practice-play .practice-result-row strong { font-size: calc(15px * var(--tx)); }
 
 .arena-actions { gap: 10px; margin-top: 14px; }
@@ -4711,7 +4708,7 @@ body[data-space="practice"] .ct-years a[aria-current="page"] {
 
 /* Center reading and problem-solving surfaces within their available column. */
 /* A book page sets its own width, so its text can be centered with the rail beside it. */
-body:is([data-space="learn"], [data-space="practice"], [data-space="arena"]) .layout.no-sidebar > .content:not(:has(.browse-topics)):not(:has(> .bk-view)) {
+body:is([data-space="learn"], [data-space="practice"], [data-space="arena"], [data-space="none"]) .layout.no-sidebar > .content:not(:has(.browse-topics)):not(:has(> .bk-view)):not(:has(> .home)) {
   box-sizing: border-box;
   width: min(100%, 1124px);
   margin-inline: auto;
@@ -4778,7 +4775,7 @@ input:is([type="checkbox"], [type="radio"], [type="range"]) { accent-color: var(
   .ct-yb-select, .ge-rename, .ge-note-input, .ge-find-input, .lm-new input, .lists-new input, .study-filter, .cp-input,
   #practice-answer, .adv-tag-search) { border-radius: var(--field-radius); }
 :is(.list-add-input, .rs-in, .tool-in, .mb-in, .command-input, .set-find-input, .ct-yb-select,
-  .ge-find-input, .lm-new input, .lists-new input, .study-filter, #practice-answer, .adv-tag-search) { background: var(--bg-card); }
+  .ge-find-input, .lm-new input, .lists-new input, .study-filter, #practice-answer, .adv-tag-search) { background-color: var(--bg-card); }
 /* Small menus and popovers under a box or button: one border, corner and inner spacing. */
 :is(.listmenu, .cmd-suggest, .space-ref-menu, .set-find-list) { border: 1px solid var(--border); border-radius: var(--menu-radius); padding: 6px; }
 .card-preview { border-radius: var(--menu-radius); }

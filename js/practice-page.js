@@ -553,8 +553,8 @@ window.AppPracticePage = function (app) {
         if (code) { lessons.push(app.textbookPage(code)); break; }
       }
     }
-    const relatedTopics = p.tree.map(app.topicPracticeLink).filter(Boolean);
-    const relatedCards = cards.map(id => app.cardPracticeLink(id, `Practice ${BY_ID[id].formula.name}`)).filter(Boolean);
+    const relatedTopics = p.tree.map(id => app.topicPracticeLink(id, "Topic: ")).filter(Boolean);
+    const relatedCards = cards.map(id => app.cardPracticeLink(id, `Card: ${BY_ID[id].formula.name}`, "Topic: ")).filter(Boolean);
     const similar = Number.isFinite(p.elo) && paths.flat().find(node =>
       app.topicProblems(node.id).some(other => Number.isFinite(other.elo) && practiceEligible(other) && other.identity !== p.identity));
     const timing = similar && `<a href="#/practice/topic/${similar.id}?similar=${p.slug}">Set up one practice problem at a similar Elo</a>`;
@@ -779,8 +779,8 @@ window.AppPracticePage = function (app) {
   }
   // Open in app and Open in AoPS under a solution's three columns (practice review, textbooks).
   function solutionLinksHtml(p, showSource = true) {
-    const ext = showSource && p.url ? `<a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${p.urlLabel === "archive" ? "Open in archive" : "Open in AoPS"} ${uiIcon("arrow-up-right")}</a>` : "";
-    return `<div class="practice-solution-links"><a class="hp-btn aops-btn" href="#/problem/${p.slug}">Open in app</a>${ext}</div>`;
+    const ext = showSource && p.url ? `<a class="hp-btn hp-btn-soft aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${p.urlLabel === "archive" ? "Open in archive" : "Open in AoPS"} ${uiIcon("arrow-up-right")}</a>` : "";
+    return `<div class="practice-solution-links"><a class="hp-btn hp-btn-soft aops-btn" href="#/problem/${p.slug}">Open in app</a>${ext}</div>`;
   }
   function practiceExactLabel(exact) {
     const alternativeLabel = exact?.alternatives ? (exact.format === 'sequence'
@@ -826,7 +826,7 @@ window.AppPracticePage = function (app) {
     const total = attempted + unanswered + pending;
     if (!total) return '';
     const percent = (count, base) => base ? Math.round(count * 100 / base) + '%' : '—';
-    const stats = [[percent(correct,attempted),accuracyLabel],[percent(unanswered,total),'Unanswered']];
+    const stats = [[percent(correct,attempted),accuracyLabel]];
     if (second !== null) stats.unshift([percent(first,attempted),'First-try accuracy']);
     const groups = second === null ? [['right','Correct',first]] : [['right','Correct on first try',first],['retry','Correct on second try',second]];
     groups.push(['wrong','Incorrect',incorrect],['blank','Unanswered',unanswered]);
@@ -974,9 +974,6 @@ window.AppPracticePage = function (app) {
   function practiceResultRow({href, index, number, problem, summary, result}) {
     return `<a class="practice-result-row" href="${href}" data-result-index="${index}"><span><strong>Problem ${number}${problem ? ' · ' + escapeAttr(refShort(problem.ref)) : ''}</strong>${summary ? '<small>' + summary + '</small>' : ''}</span><span class="practice-result-badge" data-result="${result}">${result}</span></a>`;
   }
-  function practiceReviewActionsHtml(resultsUrl) {
-    return `<div class="practice-review-actions"><a class="hp-btn hp-btn-soft" href="${resultsUrl}">Results overview</a></div>`;
-  }
   function practiceResultsHtml({back, title, subtitle, intro = "", meta = "", stats, insights, reviewUrl, rows, arena = false}) {
     return `<div class="space-home practice-session practice-results${arena ? ' arena arena-play' : ' practice-play'}">${back}
       <section class="sh-section"><h1>${title}</h1><p class="practice-results-subtitle">${subtitle}</p>${intro}
@@ -1083,7 +1080,6 @@ window.AppPracticePage = function (app) {
         <div class="practice-session-top"><div><h1>${mock ? 'Mock set' : 'Practice set'} · ${escapeAttr(practiceSetLabel(set))}</h1><p>${set.slugs.length} problem${set.slugs.length === 1 ? '' : 's'}${mock ? (set.clock ? ' · '+set.clock.limitMs/60000+' minutes' : ' · Untimed') : ' · '+escapeAttr(set.difficulty)+' difficulty'}${finished ? ' · Review' : ''}</p></div>
           ${set.clock && !finished ? `<div class="mock-clock" role="timer" aria-label="${pair ? `Time remaining for pair ${pair.number} of ${pair.count}` : 'Time remaining'}"><span>${pair ? `Pair ${pair.number} of ${pair.count}` : 'Time remaining'}</span><strong class="mock-clock-value">${mockTime(pair?.remainingMs ?? practiceSessions.timeLeft(set))}</strong></div>` : ''}</div>
         <nav class="cn-nums" aria-label="Practice problems">${nav}</nav>
-        ${finished ? practiceReviewActionsHtml('#/practice/set/' + encodeURIComponent(set.id)) : ''}
         ${finished ? '' : `<div class="practice-session-actions"><span>${answeredSummary()}</span><div><a class="hp-btn hp-btn-soft" href="#/practice">Save and exit</a><button type="button" class="hp-btn${canSubmitPair ? ' hp-btn-soft' : ''}" id="finish-practice">Finish and review</button>${canSubmitPair ? '<button type="button" class="hp-btn" id="submit-practice-pair">Submit pair</button>' : ''}</div></div>`}
         <p class="prob-note" id="practice-save-status" role="status"></p>
       </section>
@@ -1420,7 +1416,7 @@ window.AppPracticePage = function (app) {
       <p class="practice-panel-intro">Choose one of the reference's cards (a formula, method or pattern) to build an untimed set from the contest problems that use it.</p>
       <form id="card-practice-form" novalidate><fieldset aria-label="Card practice options">
         <label for="card-practice-name">Reference card</label>
-        <div class="practice-topic-search"><input id="card-practice-name" class="set-find-input" type="search" placeholder="Search the reference's cards..." autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="card-practice-options" aria-describedby="card-practice-status">
+        <div class="practice-topic-search"><input id="card-practice-name" class="set-find-input" type="search" placeholder="Search the reference's cards…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="card-practice-options" aria-describedby="card-practice-status">
         <div id="card-practice-options" class="set-find-list" role="listbox" aria-label="Cards" hidden></div></div>
         ${practiceFamsHtml()}
         <div class="rand-diff"><label for="card-count">Questions</label>
@@ -1548,7 +1544,7 @@ window.AppPracticePage = function (app) {
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,
     practiceAnswerChoices, answerBreakdown, studyItem, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
-    practiceResultRow, practiceReviewActionsHtml, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
+    practiceResultRow, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
     answeredPracticeSlugs, wireTopicPractice, cardPracticePanelHtml, wireConceptPractice, wireCardPractice
   };
 };

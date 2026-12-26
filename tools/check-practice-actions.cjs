@@ -21,7 +21,7 @@ for(const theme of ['light','dark'])for(const width of [1280,375]){
  await credit.waitFor();assert.equal(await credit.innerText(),'© Mathematical Association of America');
  assert.equal(await p.locator('.practice-set-st .statement-credit').count(),1);
  const partial=await set(['2018-amc-10a-1','2018-amc-10a-2']);await p.locator('[data-practice-answer="A"]').click();await p.locator('#finish-practice').click();await dialog.locator('[value="ok"]').click();await p.locator('.practice-results').waitFor();assert.equal((await stored(partial)).status,'finished');assert.equal(await p.locator('[data-result-index]').count(),2);
- assert.match(await p.locator('.answer-breakdown-stats').innerText(), /0%\s+Accuracy on graded answers\s+50%\s+Unanswered/, 'accuracy excludes the unanswered problem');
+ assert.match(await p.locator('.answer-breakdown-stats').innerText(), /0%\s+Accuracy on graded answers/, 'accuracy excludes the unanswered problem');
  const notes = p.locator('.insight-notes');
  const updateNote = notes.getByText('Recommendations updated',{exact:true});
  assert.equal(await notes.getByRole('heading',{name:'Recommended review'}).count(),0);

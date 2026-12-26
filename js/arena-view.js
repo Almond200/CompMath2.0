@@ -294,8 +294,8 @@
       <section class="sh-section arena-hero" id="arena-overview"><div><h3>${title}</h3>
       ${placed ? `<div class="arena-big">${number(t.rating)} <small>Elo</small></div>
         ${established < ctx.roots.length ? '<p class="arena-note">Provisional · ' + established + '/' + ctx.roots.length + ' subjects established</p>' : ''}
-        <p class="arena-note">${!postPlacement.length ? 'Starting Elo from placement' : signed(delta) + ' overall Elo in your latest rated set'}</p>` :
-        `<p>Take one set of ${placementTotal} problems across a range of difficulties. Your starting Elo applies to all four subjects.</p>
+        <p class="arena-note">${!postPlacement.length ? 'Starting rating from placement' : signed(delta) + ' overall Elo in your latest rated set'}</p>` :
+        `<p>Take one set of ${placementTotal} problems across a range of difficulties. Your starting rating applies to all four subjects.</p>
         ${placementCompleted ? `<small>${placementCompleted} of ${placementTotal} placement problems completed</small>` : ''}`}</div>
       ${placed ? trendPlot('Overall') :
         `<div class="arena-placement"><h4>How placement works</h4><p>You get two tries per problem. A second-try solve earns half credit toward your placement rating. On a multiple-choice question a first-try solve earns half the usual gain, and a second-try solve lowers the estimate a little, less than a miss. Save and exit whenever you need a break.</p></div>`}
@@ -493,8 +493,7 @@
         <section class="sh-section"><div class="practice-session-top"><div><h1>${title}</h1><p>${subtitle} · Review</p></div></div>
           <nav class="cn-nums" aria-label="Review problems">${events.map((row,i) =>
             `<a class="cn-num practice-reviewed${i === index ? ' cn-here' : ''}" data-result="${statusLabel(row.outcome)}" href="${detailUrl(i)}"
-              aria-label="Problem ${i+1}, ${statusLabel(row.outcome)}" ${i === index ? 'aria-current="step"' : ''}>${i+1}</a>`).join('')}</nav>
-          ${ctx.reviewActions(reviewUrl(id))}</section>
+              aria-label="Problem ${i+1}, ${statusLabel(row.outcome)}" ${i === index ? 'aria-current="step"' : ''}>${i+1}</a>`).join('')}</nav></section>
         <section class="sh-section practice-question"><h3 tabindex="-1">Problem ${index+1}${p ?
           ' · <a class="practice-prob-link" href="#/problem/' + p.slug + '">' + ctx.escape(ctx.refShort(p.ref)) + '</a>' : ''}</h3>
           ${!p ? '<p>This problem is no longer available.</p>' : event.external && p.url ? ctx.paperPrompt(p) :
@@ -538,11 +537,11 @@
     const given = answerCounts(events);
     const figures = [[counts.Correct + '/' + rated,'Correct'],[given.incorrect,'Incorrect'],[given.unanswered,'Unanswered']];
     if (placement && Number.isFinite(rating)) figures.unshift([number(rating),
-      startedHere ? 'Provisional starting Elo' : 'Placement estimate']);
+      startedHere ? 'Provisional starting rating' : 'Placement estimate']);
     const placementCount = stats.points.filter(p => p.calibration && p.event.at <= events.at(-1).at).length;
     const note = [
       events.some(e => e.timedOut) ? 'Submitted when time ran out.' : '',
-      placement ? startedHere ? 'Your starting Elo applies to all four subjects.' :
+      placement ? startedHere ? 'Your starting rating applies to all four subjects.' :
         `${placementCount} of ${A.PLACEMENT_SIZE} placement problems completed. Return to Arena to continue.` : ''
     ].filter(Boolean).join(' ');
     ctx.container.innerHTML = ctx.reviewResults({back:back(ctx), title, subtitle, arena:true, stats:figures, rows,

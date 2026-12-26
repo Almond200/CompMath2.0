@@ -819,14 +819,14 @@ window.AppContestPages = function (app) {
         main = `<div class="detail-head"><h1 class="card-name">Problems by topic</h1></div>
           <p class="practice-panel-intro">Every problem is filed in one tree of topics, from a subject down to a specific kind of problem. Choose a topic to see its problems, grouped by contest.</p>
           <div class="br-subjects">${TOPIC_ROOTS.map(r => `<section class="br-subject"><h3><a href="${topicHash(r.id)}">${topicHtml(r)}</a><span class="br-count">${topicProblems(r.id).length.toLocaleString("en-US")} problems</span></h3>
-            <ul>${r.children.map(c => TOPIC_NODES.get(c)).map(c => `<li><a href="${topicHash(c.id)}">${topicHtml(c)}</a><span class="br-count">${topicProblems(c.id).length}</span></li>`).join("")}</ul></section>`).join("")}</div>`;
+            <ul>${r.children.map(c => TOPIC_NODES.get(c)).map(c => `<li><a href="${topicHash(c.id)}">${topicHtml(c)}</a><span class="br-count">${topicProblems(c.id).length.toLocaleString("en-US")}</span></li>`).join("")}</ul></section>`).join("")}</div>`;
       } else {
         const all = topicProblems(node.id), kids = node.children.map(c => TOPIC_NODES.get(c));
         const crumbs = [`<a href="#/browse/topics">Topics</a>`, ...topicPath(node.id).slice(0, -1).map(n => `<a href="${topicHash(n.id)}">${topicHtml(n)}</a>`)].join(` <span aria-hidden="true">›</span> `);
         main = `<div class="br-crumbs">${crumbs}</div>
           <div class="detail-head"><h1 class="card-name">${node.name}</h1></div>
           <p class="practice-panel-intro">${all.length.toLocaleString("en-US")} problem${all.length === 1 ? "" : "s"}${kids.length ? ", including its subtopics" : ""}. Each contest's problems run from easiest to hardest.</p>
-          ${kids.length ? `<div class="br-kids"><span class="br-kids-l">Subtopics</span>${kids.map(c => `<a class="br-kid" href="${topicHash(c.id)}">${topicHtml(c)}<span class="br-count">${topicProblems(c.id).length}</span></a>`).join("")}</div>` : ""}
+          ${kids.length ? `<div class="br-kids"><span class="br-kids-l">Subtopics</span>${kids.map(c => `<a class="br-kid" href="${topicHash(c.id)}">${topicHtml(c)}<span class="br-count">${topicProblems(c.id).length.toLocaleString("en-US")}</span></a>`).join("")}</div>` : ""}
           ${topicProfileHtml(node, all)}
           ${topicLessonsHtml(node.id)}
           <h3 class="pp-h tp-problems-h">Problems</h3>
@@ -970,14 +970,15 @@ window.AppContestPages = function (app) {
     const links = (window.MATH_LESSON_LINKS.topic[id] || []).map(code => studyLessonLink(textbookPage(code)));
     return links.length ? `<section class="topic-lessons"><h3 class="pp-h">Textbook sections</h3>${resourceList(links)}</section>` : "";
   }
-  function topicPracticeLink(id) {
+  // A list that holds both kinds of link names each one's kind: "Topic: ", "Card: ".
+  function topicPracticeLink(id, prefix = "Practice ") {
     if (!TOPIC_NODES.has(id)) return "";
     const topic = [...topicPath(id)].reverse().find(n => !app.problemsReady || topicProblems(n.id).some(practiceEligible));
-    return topic ? `<a data-topic-preview="${topic.id}" href="#/practice/topic/${topic.id}">Practice ${topicLabel(topic)}</a>` : "";
+    return topic ? `<a data-topic-preview="${topic.id}" href="#/practice/topic/${topic.id}">${prefix}${topicLabel(topic)}</a>` : "";
   }
-  function cardPracticeLink(id, label) {
+  function cardPracticeLink(id, label, topicPrefix) {
     if (app.problemsReady && !(app.PROBLEMS_BY_CARD[id] || []).some(practiceEligible)) {
-      return topicPracticeLink(window.MATH_TOPIC_HOMES[id]);
+      return topicPracticeLink(window.MATH_TOPIC_HOMES[id], topicPrefix);
     }
     return `<a data-practice-card="${id}" href="#/practice/card/${id}">${label}</a>`;
   }
@@ -1004,9 +1005,9 @@ window.AppContestPages = function (app) {
   // The foot of a textbook section: practice sets on its topics and its cards.
   function sectionPracticeHtml(code) {
     const { cards, mentioned, topics } = sectionSummary(code);
-    const links = [...cards, ...mentioned].filter(id => BY_ID[id]).map(id => cardPracticeLink(id, BY_ID[id].formula.name));
+    const links = [...cards, ...mentioned].filter(id => BY_ID[id]).map(id => cardPracticeLink(id, `Card: ${BY_ID[id].formula.name}`, "Topic: "));
     // Four at first, two of them cards where the section has some; the rest open under them.
-    const byTopic = [...new Set(topics.map(topicPracticeLink).filter(Boolean))], byCard = [...new Set(links.filter(Boolean))].filter(x => !byTopic.includes(x));
+    const byTopic = [...new Set(topics.map(id => topicPracticeLink(id, "Topic: ")).filter(Boolean))], byCard = [...new Set(links.filter(Boolean))].filter(x => !byTopic.includes(x));
     const few = byTopic.slice(0, Math.max(2, 4 - byCard.length)), options = [...few, ...byCard, ...byTopic.slice(few.length)], more = options.slice(4);
     return `<section class="lesson-practice"><h3 class="lp-h3">Practice this more</h3>${options.length
       ? `<p class="learn-note">Choose a focus for a contest problem set.</p>${resourceList(options.slice(0, 4))}${more.length ? `<details class="practice-more"><summary>${more.length} more</summary>${resourceList(more)}</details>` : ""}`

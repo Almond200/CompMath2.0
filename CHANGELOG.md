@@ -1,5 +1,13 @@
 # Changelog
 
+**Fixes from the audit of 2026-12-26, part 4: the same things look and read the same (Claude, 2026-12-26; owner's request).**
+- *Page titles* are 26 px everywhere (they were 24, 25, 26 or 32); the four spaces, the home page and the labs keep their own size. Settings, tags, the search results and the Special pages start at the same left edge as the other pages.
+- *Practice results and review:* the unanswered share is no longer a second headline figure, the four tiles have one size, "Back to Results overview" is the only way back, and only the official solution has the solid button.
+- *Icons:* By tag has a tag instead of a magnifying glass. The phone's year menu has its arrow again.
+- *Wording:* "Starting rating", "Show Solution", "Search this book…"; practice links in a review and at the foot of a textbook section say "Topic:" or "Card:".
+- *Home:* the first book of each subject, and a link to all twelve.
+- *Settings preview:* the button in the problem preview had the wrong text color since part 3. Four browser checks follow the changes of part 3.
+
 **Wrong answers are red, and unrelated contests stay separate (Claude, 2026-12-26; owner's request).**
 - *Red:* a wrong answer in the textbooks is red instead of orange, as in Practice and Arena, in both themes (`--c-wrong`).
 - *Separate problems:* 2018 Utah Junior #33 and 2025 Lehigh #7 were joined to the same question in an unrelated contest (2017 AMC 10A #2 and 2015 CHMMC Individual #7). Each is its own problem now, and the Utah one has its own Mark your mistake follow-up. Papers of one organizer (AMC 10/12, Pascal/Cayley/Fermat, divisions of a day) still share one. `check-twins.cjs` fails on a link between unrelated contests.

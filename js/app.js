@@ -3109,7 +3109,7 @@
       <div class="problem">
         <p class="problem-q"><strong>Example ${i + 1}.</strong> ${p.q}</p>
         ${figHtml(p.figQ)}
-        ${p.s ? `<button class="sol-toggle" data-target="sol-${f.id}-${i}">${history.state?.solutions?.[`sol-${f.id}-${i}`] ? "Hide" : "Show"} solution</button>
+        ${p.s ? `<button class="sol-toggle" data-target="sol-${f.id}-${i}">${history.state?.solutions?.[`sol-${f.id}-${i}`] ? "Hide" : "Show"} Solution</button>
         <div class="problem-sol" id="sol-${f.id}-${i}" ${history.state?.solutions?.[`sol-${f.id}-${i}`] ? "" : "hidden"}><strong>Solution.</strong> ${p.s}${figHtml(p.figS)}</div>` : ""}
       </div>`);
     return `<div class="practice"><h4>Examples</h4>${blocks.join("")}</div>`;
@@ -4649,7 +4649,7 @@
       const answered = activePlacement ? arena.placementStats(arenaState).overall.count : stats.overall.count;
       const total = activePlacement ? stats.overall.count + arena.placementLength(arenaState) : arena.PLACEMENT_SIZE;
       const started = answered > 0 || activePlacement;
-      progress.innerHTML = `<h3 class="hm-placement-title">${started ? "Finish your placement" : "Find your starting Elo"}</h3>
+      progress.innerHTML = `<h3 class="hm-placement-title">${started ? "Finish your placement" : "Find your starting rating"}</h3>
         <p class="arena-note">${started ? `${answered} of ${total} placement problems answered.` : `Try ${total} untimed contest problems to get your Arena rating.`}</p>
         <a class="hp-btn arena-primary" href="${activePlacement ? "#/arena/session" : "#/arena"}">${started ? "Continue placement" : "Get rated"} ${uiIcon("arrow-right")}</a>`;
       recommendations.innerHTML = '<p class="hp-empty">After placement, Arena results help you find topics and cards to review.</p>';
@@ -4693,7 +4693,7 @@
             <span class="hm-space-n">${detail}</span>
           </a>`;
     // The homepage strip matches the top bar's space order, followed by a main column and a rail.
-    const bookRows = TEXTBOOKS.slice(0, 6).map(b => `<a class="hm-book" href="${Textbooks.contentsHash(b)}">${Textbooks.coverHtml(b, "s")}<span class="hm-book-t">${escapeAttr(b.title)}</span><span class="hm-book-n">${textbookSections(b)} sections</span></a>`).join("");
+    const bookRows = TEXTBOOKS.slice(0, 4).map(b => `<a class="hm-book" href="${Textbooks.contentsHash(b)}">${Textbooks.coverHtml(b, "s")}<span class="hm-book-t">${escapeAttr(b.title)}</span><span class="hm-book-n">${textbookSections(b)} sections</span></a>`).join("");
     $content.innerHTML = `
       <div class="home">
         <div class="hm-intro">
@@ -4733,7 +4733,7 @@
               <div data-home-progress><p class="hp-empty">Loading Arena progress…</p></div>
             </section>
             <section class="hm-sec hm-textbooks">
-              <div class="hm-h-row"><h2 class="hm-h">Textbooks</h2><a class="hm-more" href="#/learn">See all ${uiIcon("arrow-right")}</a></div>
+              <div class="hm-h-row"><h2 class="hm-h">Textbooks</h2><a class="hm-more" href="#/learn">All ${TEXTBOOKS.length} ${uiIcon("arrow-right")}</a></div>
               <div class="hm-books">${bookRows}</div>
             </section>
             ${landingCardHtml(dailyCard())}
@@ -4795,7 +4795,7 @@
     pastPracticeHtml, wirePracticeHistory, studyEventIncluded, studyReviewHash, mistakeReviewHtml,
     studyTypeFilterHtml, nextStepsHtml, wireMistakeReview, practiceExplanationHtml, practiceExactLabel,
     practiceAnswerChoices, answerBreakdown, studyItem, notifyStudyUpdate, wireResultStudy, practiceInsightsHtml,
-    practiceResultRow, practiceReviewActionsHtml, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
+    practiceResultRow, practiceResultsHtml, renderTopicPracticeSet, markPaperProblems,
     answeredPracticeSlugs, wireTopicPractice, cardPracticePanelHtml, wireConceptPractice, wireCardPractice
   } = window.AppPracticePage(app);
 
@@ -4885,7 +4885,7 @@
       },
       paperPrompt: p => `<div class="practice-paper"><p>Read ${p.num ? "Problem " + p.num : "the problem"} in the original source.</p>
         <a class="hp-btn aops-btn" href="${escapeAttr(p.url)}" target="_blank" rel="noopener noreferrer">${problemSourceLabel(p)} ${uiIcon("arrow-up-right")}</a></div>`,
-      reviewResults: practiceResultsHtml, reviewRow: practiceResultRow, reviewActions: practiceReviewActionsHtml,
+      reviewResults: practiceResultsHtml, reviewRow: practiceResultRow,
       answerBreakdown,
       reviewInsights: (outcomes, counts, href, breakdown) => practiceInsightsHtml({marks:{}},outcomes,counts,href,breakdown),
       wireResultStudy: (id, outcomes, href, initial) => wireResultStudy($content, "arena", id, outcomes, href,
@@ -4956,7 +4956,7 @@
           <p class="practice-panel-intro">Choose a topic to build an untimed set. Broader topics include all their subtopics.</p>
           <form id="topic-practice-form" novalidate><fieldset aria-label="Practice set options">
             <label for="topic-name">Topic</label>
-            <div class="practice-topic-search"><input id="topic-name" class="set-find-input" type="search" name="topic" placeholder="Search a topic..." required autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="practice-topic-options" aria-describedby="topic-practice-status">
+            <div class="practice-topic-search"><input id="topic-name" class="set-find-input" type="search" name="topic" placeholder="Search a topic…" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="practice-topic-options" aria-describedby="topic-practice-status">
             <div id="practice-topic-options" class="set-find-list" role="listbox" aria-label="Topics" hidden></div></div>
             ${practiceFamsHtml()}
             <div class="rand-diff"><label for="topic-count">Questions</label>
@@ -6551,7 +6551,7 @@
       const panel = document.getElementById(sol.dataset.target);
       panel.hidden = !panel.hidden;
       rememberSolution(sol.dataset.target, !panel.hidden);
-      sol.textContent = panel.hidden ? "Show solution" : "Hide solution";
+      sol.textContent = panel.hidden ? "Show Solution" : "Hide Solution";
       return;
     }
     const tag = e.target.closest(".tag");
