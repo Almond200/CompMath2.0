@@ -2,6 +2,15 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**Quizzes and Flashcards, polished (Claude, 2026-12-26; asked for by the owner).**
+- *After an answer* the cursor stays a normal arrow and nothing is outlined. The line under the explanation is plain text now; it was a button, so the first Enter could only outline it. Enter and Space go on.
+- *Keys:* flashcards have keys too: Space turns a card, left is Again, right is Got it. On the page before a set, Enter starts it.
+- *Drawings:* each of the 26 sets has its own, drawn again where lines ran into each other. `tools/check-study-sets.cjs` fails when two sets share one.
+- *See all* is separate for quizzes and flashcards, without a count on the button.
+- *Links:* Back to Learn is at the top while a set runs, beside the link to the set's own page.
+- *Flipping:* a card turns over in both directions, also while a pack runs, and the stack behind it stays still. Hovering outlines the whole stack.
+- *Options:* a slider chooses how many questions or cards, from 3 to all. The other options are buttons like Practice's.
+
 **Quizzes and Flashcards, second version (Claude, 2026-12-26; asked for by the owner).** The owner tried the first version and asked for a page before each set, less color, more sets, options, and a quiz that waits.
 - *A page before each set:* pressing a quiz or pack no longer starts it. Its page says what it is and shows what is in it: a quiz's ten questions, with Show answers; a pack's cards, to turn over and leaf through with Previous and Next or the arrow keys, and a list of the eight formulas. Start is beside it. A set left halfway offers Continue and Start over.
 - *Options:* all the questions or half, shuffled or as listed, a limit of 20 or 10 seconds for each question (off at first), and for flashcards a question or only the formula's name on the front.
