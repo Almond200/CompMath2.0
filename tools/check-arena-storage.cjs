@@ -23,6 +23,8 @@ async function check(browser) {
     localStorage.setItem('mq-learning-activity', JSON.stringify(activity));
   }, [oldArena, oldActivity]);
 
+  // A student's old records are there before the app opens, and the app reads them as it starts.
+  await page.reload();
   await page.goto(base + '/#/arena/session');
   await page.locator('.arena-st .prob-statement:not(:empty)').waitFor();
   assert.equal(await page.locator('.arena-st').getAttribute('data-slug'), nextProblem);
