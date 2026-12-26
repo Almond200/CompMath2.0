@@ -1581,7 +1581,7 @@
   }
   function legacyRedirect() {
     const h = location.hash;
-    let to = null, m;
+    let to, m;
     if (h === "#/reference") to = spaceEntry("formulas");
     else if (h === "#/solving") to = spaceEntry("methods");
     else if ((m = h.match(/^#\/(formulas|methods|patterns)$/))) to = spaceEntry(m[1]);
@@ -1758,7 +1758,7 @@
         try { if (localStorage.getItem("mq-lists-unreadable") == null) localStorage.setItem("mq-lists-unreadable", raw); } catch (e) {}
         setTimeout(() => toast("Your saved lists couldn't be read, so they start fresh. The old record is kept in this browser under mq-lists-unreadable.", 8000), 600);
       }
-      let migrated = [];
+      let migrated;
       try { migrated = JSON.parse(localStorage.getItem("mq-stars") || "[]"); } catch (e) { migrated = []; }
       lists = { items: [{ id: "starred", name: "Starred", ids: migrated, builtin: true }] };
       saveLists();

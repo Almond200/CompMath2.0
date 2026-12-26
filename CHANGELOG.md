@@ -1,5 +1,12 @@
 # Changelog
 
+**Small cleanup after the audit (Claude, 2026-12-26; owner's request).**
+- `js/data/problems/contest-problems.js`, a list from the early app that every visit downloaded and nothing read, is gone.
+- `README.md` lists the eight app files and the data files it left out. Two links to its Practice section work again.
+- `tools/search-eval.html?set=probe` and `?set=probe2` run the two sets of test searches that no page loaded.
+- GitHub's workflows use current versions of their steps, so the warning about an old Node version stops.
+- Textbook A2.16.1: 1986 AHSME 21 (sector areas in radians) replaces a problem that was really about tangents. The standard now says that a chapter has as many Practice Problems as its sections need, each there for a reason (owner).
+
 **More practice in the thinnest textbook sections (Claude, 2026-12-26; owner's request).** Twelve chapters gain 22 problems, each with a full solution of ours and a recomputed answer: 18 contest problems no book used before and four of our own.
 - *Practice* in sections that had one problem: G2.2.1, A2.2.1, A2.16.1, A3.8.5, G3.3.7 to G3.3.9, C3.1.7, C3.1.8, C3.2.5, C3.4.2, C3.5.4, C3.7.5, C3.10.6, C3.10.9 and C3.11.2.
 - *Worked examples* in two sections that had none: 2017 AMC 10B 22 in G2.2.1 and 2023 HMMT November Theme 7 in C3.11.4.
@@ -1024,7 +1031,7 @@
 
 **Problem diagnostics through PR #514 (2026-12-02).** The register grew from 12 identities at #502 to 68 across 91 appearances, including the four pilots. PR #508 finished at 27, #510 at 39, #511 at 42 and #513 at 57. The next eleven include tangencies, rounded roots, modular products, cubic roots, prefix sums, area ratios, a circular game and decimal digit counts. The 2022 Princeton radical problem was also withdrawn from app scoring on both papers because its printed objective is unbounded. Confirmed duplicates share reviewed answers, ratings, cards and follow-ups. The audit log lists every completed identity and the plan tracks the remaining work. [Audit and grading decisions](AUDITS.md#problem-diagnostics-through-pr-515) · [Tricycle wording](QUESTIONS.md#bmt-tricycle-wording) · [Princeton radical domain](QUESTIONS.md#pumac-radical-domain)
 
-**Filtered Practice sets (PR #512).** Topic and Card sets draw new matching problems before previously worked matches. Shared contest appearances count as the same problem. Browser checks cover all-new sets, mixed sets and exhausted filters, alongside the desktop and mobile Topic and Card flows. [Practice instructions](README.md#practice-a-topic) · [PR #512](https://github.com/Almond200/CompMath2.0/pull/512)
+**Filtered Practice sets (PR #512).** Topic and Card sets draw new matching problems before previously worked matches. Shared contest appearances count as the same problem. Browser checks cover all-new sets, mixed sets and exhausted filters, alongside the desktop and mobile Topic and Card flows. [Practice instructions](README.md#practice-a-concept) · [PR #512](https://github.com/Almond200/CompMath2.0/pull/512)
 
 **Diagnostics audit, PR #508 (Codex, 2026-11-29).** The completed PR added nine BMT, PUMaC and SMT identities, bringing the register from 18 to 27. [PR #508](https://github.com/Almond200/CompMath2.0/pull/508)
 

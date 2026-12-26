@@ -1,4 +1,4 @@
-// Additional, harder practice problems for the cards built/enriched this session.
+// Additional, harder practice problems for cards that few or no contest problems use.
 // Each entry is appended (not overwritten) to window.MATH_PROBLEMS[id] as { q, s },
 // so they render as extra numbered Examples beneath the lead example.
 (function () {

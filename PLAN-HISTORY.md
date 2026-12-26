@@ -173,7 +173,7 @@ Open an incorrect result in Practice or Arena and expand **Mark your mistake** t
 
 **Audit procedure.** Solve from the statement before opening the stored answer, exact rating, solution, topics or cards. Verify against the contest source, compare the shortest verified route to the rating anchors, and record the derivation. Synchronize confirmed duplicates. Test each problem’s follow-up choices in both Practice and Arena, including switching activities, opening the selected card and clearing the recommendation. Student-performance calibration and evidence of learning gains remain pending. [Rating anchors](tools/data/initial-rating-anchors.json) · [Tricycle wording](QUESTIONS.md#bmt-tricycle-wording) · [Princeton radical domain](QUESTIONS.md#pumac-radical-domain)
 
-**Filtered Practice sets.** Topic and Card sets now use unattempted matching identities first. Once those run out, previously worked matches fill the remaining places. Each group runs from lower to higher Elo. [Practice instructions](README.md#practice-a-topic) · [PR #512](https://github.com/Almond200/CompMath2.0/pull/512)
+**Filtered Practice sets.** Topic and Card sets now use unattempted matching identities first. Once those run out, previously worked matches fill the remaining places. Each group runs from lower to higher Elo. [Practice instructions](README.md#practice-a-concept) · [PR #512](https://github.com/Almond200/CompMath2.0/pull/512)
 
 The audit goal covers all indexed BMT, PUMaC, and SMT papers. Solve each problem and compare its shortest verified route with the existing Elo estimate. Record the derivation and review the statement, answer, cards, and topics before marking a paper complete.
 
