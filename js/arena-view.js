@@ -447,7 +447,7 @@
     if (!draft.trim()) return null;
     const numeric = !grade.exactKey(slug) && /^\d+$/.test(grade.officialKey(slug) || '');
     const set = {answers:{}, status:'active'};
-    if (!grade.answer(set, slug, draft, numeric)) return null;
+    if (grade.wantsNumberOnly(slug, draft) || !grade.answer(set, slug, draft, numeric)) return null;
     const outcome = grade.result(set, slug).toLowerCase();
     return ['correct','incorrect'].includes(outcome) ? {outcome, answer:set.answers[slug]} : null;
   }
@@ -655,7 +655,7 @@
       <p class="arena-note" role="status">${locked ? (retry ? 'Try 2 of 2' : 'Try 1 of 2') :
         retry ? 'First try was incorrect. You have one try left.' : 'Try 1 of 2'}</p>
       ${exact || numeric ? `<label for="practice-answer">${ctx.escape(ctx.exactLabel(exact))}</label>
-        <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
+        <input id="practice-answer" type="text" maxlength="120" autocomplete="off" value="${ctx.escape(visibleAnswer)}" aria-describedby="arena-answer-status practice-number-tip" ${locked ? 'readonly' : ''}>${ctx.keypad()}` :
         ctx.choices({answers:{[p.slug]:visibleAnswer}},p.slug,locked)}
       <button type="button" class="practice-answer-clear" data-clear ${locked || !slot.draft ? 'disabled' : ''}>Clear answer</button>
       <div class="arena-actions"><button type="submit" class="hp-btn arena-primary" ${locked || !slot.draft.trim() ? 'disabled' : ''}>Submit answer</button>
@@ -682,6 +682,7 @@
       clear.disabled = !value;
       submit.disabled = !value.trim();
       status.textContent = '';
+      ctx.showNumberTip(false);
       choices.forEach(b => b.setAttribute('aria-checked', String(draft.includes(b.dataset.practiceAnswer))));
       A.saveDraft(id, p.slug, value, retry).catch(() => saveError(form));
     }
@@ -706,7 +707,8 @@
       e.preventDefault();
       const result = gradeAnswer(p.slug,draft);
       if (!result) {
-        status.textContent = 'Check the answer format before submitting.';
+        if (grade.wantsNumberOnly(p.slug, draft)) ctx.showNumberTip(true, ' This didn’t use up a try.');
+        else status.textContent = 'Check the answer format before submitting.';
         input?.focus();
         return;
       }

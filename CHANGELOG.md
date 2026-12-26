@@ -9,6 +9,11 @@ This month's changes, newest first. Earlier: [November 2026](docs/history/change
 - *Headings:* the section headings on contest, topic and difficulty pages are 17px, as on other pages (15px before), and the title of a practice or Arena set is 26px, as other page titles are (24px before).
 - *Textbooks* may look different where it suits the book, and each difference is marked as an exception, in CONVENTIONS §16 and in the stylesheet. The first three are the Check button, the answer box in use and the answer choices.
 
+**A tip for number answers with a unit, a word or a variable (Claude, 2026-12-26; asked for by the owner).** The fourth repair from the student walk-through. Arena and Practice marked "12 ways" incorrect when the answer was 12, without a word, and Arena took a try for it.
+- *Arena* now says on Submit that the answer uses only numbers and to leave out units, words and variables. No try is used. A set that runs out of time with such an answer shows it as an unaccepted format.
+- *Practice* shows the same tip after a pause in typing. Finish and review names the problems with such answers and asks first.
+- *Look:* the neutral box the textbooks use for an answer that can't be read. Answers whose key itself has a variable or a word are graded as before; none of the 7,688 typed keys sets off the tip.
+
 **Three repairs from the student walk-through (Claude, 2026-12-26; asked for by the owner).** The app was used as a beginner, an AMC student and an AIME student would.
 - *Recommended practice* starts at the student's level. The links in Home's Recommended for you and Arena's What to study opened Practice at Any difficulty, so a student rated 777 got problems up to 3400. They open at the difficulty nearest the student's rating now, and the slider can still be moved.
 - *A timed Arena set that is still running* is the first row under Continue studying on the home page, with the time left. Its clock ran on unseen before, and unanswered problems cost rating.
