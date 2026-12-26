@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The number beside the slider (Claude, 2026-12-26; asked for by the owner).** On the page before a quiz or pack, the number of questions or cards stands to the right of the slider, in the same place and color as in Practice.
+
 **Better icons for quizzes and flashcards, and a line under "Formulas in this pack" (Claude, 2026-12-26; asked for by the owner).** Twelve weak icons were redrawn to show something from their topic, such as the squares on the sides of a right triangle, a factor tree, "log", and stars and a bar, and eleven others got a light filled area. The new line says that the numbers match the flashcards above and what the pack teaches.
 
 **Quizzes and Flashcards: solid icons, stacks in the popup, clearer captions (Claude, 2026-12-26; asked for by the owner).** The icons are filled with the subject's color and have a light, thicker drawing. In See all flashcards a pack looks like a stack of cards, as on Learn. An audit compared every part of the feature with the same part in Practice, Arena and Lists: panel spacing, the space under back links, green and red, the popup's filter, Previous and Next, and what prints now follow the app. Unclear captions were reworded, such as "Not quite" (Incorrect), "Again" (Show again later), "On the front" (Front of the card) and ten descriptions of sets.

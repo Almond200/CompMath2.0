@@ -95,8 +95,8 @@ window.AppStudySets = function (app) {
           <section class="sh-section qf-about">
             ${artHtml(set)}<h1>${escapeAttr(set.name)}</h1><p>${escapeAttr(set.about)}</p>
             <p class="qf-size">${set.items.length} ${KINDS[kind].item}s &middot; ${escapeAttr(SUBJECTS[set.subject])}</p>
-            <div class="qf-options"><div class="qf-amount"><label for="qf-count">Number of ${KINDS[kind].item}s</label><output for="qf-count"></output>
-                <div class="rand-diff"><input id="qf-count" type="range" min="${FEWEST}" max="${set.items.length}" value="${Math.min(chosen[kind].count, set.items.length)}"></div></div>
+            <div class="qf-options"><div class="qf-amount"><label for="qf-count">Number of ${KINDS[kind].item}s</label>
+                <div class="rand-diff"><input id="qf-count" type="range" min="${FEWEST}" max="${set.items.length}" value="${Math.min(chosen[kind].count, set.items.length)}"><output for="qf-count"></output></div></div>
               ${OPTIONS[kind].map(([name, label, values]) => `<div><span id="qf-option-${name}">${label}</span>
               <div class="rand-btns" role="radiogroup" aria-labelledby="qf-option-${name}">${values.map(([value, text]) => `<button type="button" role="radio" data-qf-option="${name}" data-qf-value="${value}">${text}</button>`).join("")}</div></div>`).join("")}</div>
             <div class="qf-start">${going ? `<a class="hp-btn" href="${address(kind, set)}/play">Continue, ${place}</a>` : ""}
