@@ -1,5 +1,6 @@
 // Every link between the repository's Markdown files leads somewhere: the file exists, and so does the heading
 // after "#". Prints the broken ones and fails.   node tools/check-md-links.cjs
+// A rule may also be named in words, as in: CONVENTIONS §4, or CLAUDE.md, "Publish a change". Those have to exist too.
 // Left out: archive/, and curriculum/source/, whose text was converted from the owner's Word file.
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const root = path.join(__dirname, "..");
@@ -48,9 +49,32 @@ function broken() {
   }
   return bad;
 }
+// Where rules are kept, and what may name them: the current documents, the code and the tools, but no records of finished work.
+const RULES = { CLAUDE: "CLAUDE.md", CONVENTIONS: "CONVENTIONS.md", CONTRIBUTING: "CONTRIBUTING.md", CHECKS: "CHECKS.md", "AUTHORING-STANDARD": "curriculum/AUTHORING-STANDARD.md" };
+const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+function named() {
+  const bad = [], sections = {}, titles = {};
+  for (const [name, file] of Object.entries(RULES)) {
+    const text = fs.readFileSync(path.join(root, file), "utf8");
+    sections[name] = new Set([...text.matchAll(/^#{2,3} (\d+[a-z]?(?:\.\d+)?)\.? /gm)].map(m => m[1]));
+    titles[name] = [...text.matchAll(/^#{1,4} (.+)$|\*\*(.+?)\*\*|^ *- \*(.+?):?\*/gms)].map(m => plain(m[1] || m[2] || m[3]));
+  }
+  const from = execFileSync("git", ["ls-files", "*.md", "*.css", "js/*.js", "tools/*"], { cwd: root, encoding: "utf8" }).split("\n")
+    .filter(f => /\.(md|css|c?js|py|sh|html)$/.test(f) && fs.existsSync(path.join(root, f)) &&
+      !/^(archive|docs\/history|js\/data|tools\/(old|live-cache)|curriculum\/(source|history|packets|batches|reviews|books|spec))\/|^(CHANGELOG|AUDITS|curriculum\/REVIEW-NOTES|curriculum\/TRACKER)\.md$/.test(f));
+  const ref = new RegExp(`\\b(${Object.keys(RULES).join("|")})(?:\\.md)?\`?(?:\\]\\([^)]*\\))?,?\\s+(?:§\\s?(\\d+[a-z]?(?:\\.\\d+)?)|"([^"\\n]{4,80})")`, "g");
+  for (const f of from) {
+    const text = fs.readFileSync(path.join(root, f), "utf8");
+    for (const [all, name, section, title] of text.matchAll(ref)) {
+      if (section ? sections[name].has(section) : titles[name].some(t => t.includes(plain(title)))) continue;
+      bad.push(`${f}:${text.slice(0, text.indexOf(all)).split("\n").length}: ${RULES[name]} has no ${section ? "§" + section : `part named "${title}"`}`);
+    }
+  }
+  return bad;
+}
 module.exports = { files, anchors, links, root };
 if (require.main === module) {
-  const bad = broken();
-  if (bad.length) { console.log(bad.join("\n")); console.log(`${bad.length} broken links between Markdown files`); process.exit(1); }
-  console.log(`links between ${files.length} Markdown files: all good`);
+  const bad = [...broken(), ...named()];
+  if (bad.length) { console.log(bad.join("\n")); console.log(`${bad.length} links or named sections that lead nowhere`); process.exit(1); }
+  console.log(`links between ${files.length} Markdown files, and the rules named in words: all good`);
 }

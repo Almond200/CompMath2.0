@@ -229,7 +229,7 @@ tools/check-lab.sh             parse-checks the inline script of each lab page
 tools/build-topic-tree.py      builds js/data/topic-tree.js from TOPIC-TREE.md (--check: in step)
 tools/check-topic-tree.js      the tree is well formed, every card has a home, problems' tree tags are valid
 tools/check-statements.py      every statement key and figure resolves, the credit header is present
-tools/find-duplicate-forms.py  lists formulas stated on two cards (a report for rule 17)
+tools/find-duplicate-forms.py  lists formulas stated on two cards (a report, not a gate)
 tools/jsc-node                 stands in for macOS jsc under Node, for the JS checks
 tools/check-md-links.cjs       every link between the Markdown files leads to a file and a heading that exist
 tools/old/                     scripts from finished work, not part of any check
@@ -251,8 +251,7 @@ tools/practice-gaps.js         cards under two practice problems (--check is a g
 tools/live-cache/              LIVE's concept tags for every paper (hints only, never a source of tags)
 ```
 
-Run the checkers that apply to what you changed before committing (CHECKS.md); the list is in CONVENTIONS §7; each gate exits non-zero on a
-finding.
+When to run a check is in CLAUDE.md, "Publish a change"; which check covers what is in CHECKS.md and CONVENTIONS §7. Each gate exits non-zero on a finding.
 
 A card's write-up, examples and diagram are all keyed by its id in flat maps, so **moving a
 card between files only moves the card object**; nothing else needs to follow it.
@@ -274,26 +273,7 @@ card between files only moves the card object**; nothing else needs to follow it
 }
 ```
 
-Drop it into the appropriate subsection's `formulas` array and reload; nav counts, search
-index and filters pick it up automatically. Multi-formula `latex` separated by `\qquad`
-(or `,`/`;` plus `\quad`) is stacked onto separate lines automatically, and
-`\begin{cases}` / `\begin{gathered}` work for explicit layout.
-
-The `subject` field matters: topic chips and the symbol-to-concept rules are gated on it,
-so a method filed under Methods or Patterns still resolves against its home subject.
-
-Longer content goes in the id-keyed side files: the write-up in `js/data/details/`, whose
-headings depend on the card's kind (CONVENTIONS §2), and a `{ q, s }` pair in
-`examples-supplement.js`. A leading `## Key forms` block is pulled out and rendered under the
-description; each bullet may carry an explanation after a ` — `, shown as gray subtext. Register
-the card in `tools/data/rewrite-register.json` and in a batch of `js/data/new-cards.js`
-(CONVENTIONS, "New cards are registered").
-
-If the `latex` uses `\sum` or `\prod`, add a `latexPlain` right after it with the terms written
-out ($a_1 + a_2 + \cdots + a_n$); a Key forms bullet with a sigma writes both forms as
-`\alt{sigma form}{written-out form}`. The notation setting picks one, and `scan-conventions.py`
-fails on a sigma with no written-out twin. To give a broad card a Connected formulas row, add it
-to `js/data/connected.js` (CONVENTIONS §12).
+Use `tools/add-cards.py`, which inserts the card and registers it. The rules for every field, the write-up, the example and the figure, and the checklist for a finished card, are in [CONVENTIONS.md](CONVENTIONS.md) §1 to §6.
 
 ## Uploading to GitHub
 

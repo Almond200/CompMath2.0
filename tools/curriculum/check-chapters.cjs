@@ -123,7 +123,7 @@ for (const key of MATH_CURRICULUM_SHELF.written) {
   }
   for (const [id, it] of Object.entries(data.items || {})) for (const f of ["prompt", "title"]) if (it[f]) for (const e of markupErrors(it[f], true)) err(`${id}.${f}: ${e}`);
   for (const f of Object.keys(figs)) if (!figsUsed.has(f)) err(`figure ${f} is defined but not used`);
-  // AUTHORING-STANDARD §9.7: each figure is numbered and the text cites it by number.
+  // AUTHORING-STANDARD §9, item 7: each figure is numbered and the text cites it by number.
   for (const f of figsUsed) if (!figsCited.has(f)) err(`figure ${f} is placed but never cited with {{ref:fig:${f}}}`);
   // items
   const packetPath = path.join(ROOT, "curriculum/packets", chId + ".md");

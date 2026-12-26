@@ -1,13 +1,13 @@
 # Competition Math Reference: read this first
 
-These are the owner's rules for every agent, Claude or Codex. The checks and the app's code are in [CHECKS.md](CHECKS.md), and the rules for the interface are in [CONVENTIONS.md](CONVENTIONS.md) §16; nothing there is less binding for being in another file.
+These are the owner's rules for every agent, Claude or Codex: how to work, publish and hand over, and the rules that hold everywhere. The rules for one kind of work are in the file that "Where a rule is kept" names, at the end, and they bind as much as these.
 
 The app is complete in its main parts: the cards, the twelve textbooks (live in the app since 2026-12-23), the topic tree and the tagging. Don't restart any of them because an old record or a count in a data file looks unfinished. Whatever you change, the reference cards, the problem database, Practice and Arena must keep working.
 
 ## Start, and hand over
 
 1. **Read `PLAN.md`, "Current state" and "What is left", before doing anything.** They say where things stand, what is in progress and what is still open. Start no work that the owner has not asked for. After a usage limit resets, don't resume on your own: wait until the owner says to go on.
-2. **Ask when a request is unclear.** If what the owner asks can be read in more than one way, ask which is meant before acting, instead of assuming. Small development decisions that a request leaves open are yours to make.
+2. **Ask when a request is unclear.** If what the owner asks can be read in more than one way, ask which is meant before acting, instead of assuming. Small development decisions that a request leaves open are yours to make, and plain writing and fixes go ahead without asking. A new card or topic, or a real choice about the app, waits for the owner in `QUESTIONS.md`.
 3. **Changing a rule.** A rule the owner asks to change is changed, without asking again. Ask first only when the owner is vague about what the rule should say. Never change a rule silently: say in your answer which rules you changed.
 4. **Keep the record as you go.** Credits can run out at any time, and the next chat starts from these files. At the end of each step, and in long work about every 30 cards or 25 problems:
    - update "Current state" in `PLAN.md` (what is open; a finished entry moves to `docs/history/PLAN-HISTORY.md`);
@@ -19,7 +19,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 ## Branches and shared files
 
 - Claude works on `claude/` branches and Codex on `codex/` branches. When two tasks run at once, each has a branch of its own, edits only its own lines in the shared files, and says which shared files it changed. A branch that was deleted is made again from current `main` when new work needs it.
-- **Textbook work goes to Claude, not Codex:** `curriculum/` and `js/data/curriculum/`.
+- **Textbook work goes to Claude, not Codex** (`curriculum/` and `js/data/curriculum/`), unless the owner hands a book, chapter or review to Codex by name.
 - **Any agent may edit the shared files:** `PLAN.md`, `CHANGELOG.md`, `QUESTIONS.md`, the other guides, `curriculum/TRACKER.md` and the `?v=` version numbers in `index.html`. When branches meet, keep both sides' changes.
 
 ## Publish a change
@@ -61,7 +61,7 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 ## Textbooks
 
 - **How they are written** is in [AUTHORING-STANDARD.md](curriculum/AUTHORING-STANDARD.md), described in [curriculum/README.md](curriculum/README.md); how the app uses them is in CONVENTIONS §14.
-- **They stay at a high level and are not too easy.** Basic is not easy: a basic problem uses relatively simple techniques but can be hard to solve. An Introduction's Exercises are basic, not easy.
+- **They stay at a high level and are not too easy.** Basic is not easy: a basic problem uses relatively simple techniques but can be hard to solve. The practice of a Volume I is basic in this sense, not easy.
 - **A chapter has as many problems as its sections need,** each one there because it teaches or tests something the others don't.
 - **No chapter or lesson title names the AMC 10 or AMC 12.** An advanced chapter is "Advanced counting", not "Counting for the AMC 12".
 - **Hints:** only a hard Practice, Review or Challenge Problem may have one or two short hints, each behind a line that reads Hint; most have none (AUTHORING-STANDARD §14).
@@ -76,15 +76,29 @@ The app is complete in its main parts: the cards, the twelve textbooks (live in 
 - **Never bring back** a separate problem search, the in-app find, a label setting, a level filter, or hints in Practice and the archive. The search inside a textbook was asked for: keep it, separate from the main search. Problems found by their text stay a small part of the main search (CONVENTIONS §16).
 - **Never bring back** the card order "By contest tier" (the orders are Curated and Most used), or the card for Ramsey $R(3,3)=6$, which was removed on purpose.
 
-## Where things are
+## Where a rule is kept
+
+A rule is written out in one file, and other files point to it. Before you add a rule, look for it in its file: change the one that is there instead of writing it a second time. If two files disagree, the one named here is right; fix the other.
+
+Write a rule so that a new chat understands it alone: say what to do, when it applies and its exceptions, in whole sentences, and name the file, tool or section it means.
+
+| Rules about | File |
+|---|---|
+| how to work, branches, publishing, handing over, what never to do | this file |
+| cards, figures, tags, problems and their answers | [CONVENTIONS.md](CONVENTIONS.md) §0 to §15 (its first table says which section) |
+| how the interface looks and behaves | [CONVENTIONS.md](CONVENTIONS.md) §16 |
+| writing a textbook | [curriculum/AUTHORING-STANDARD.md](curriculum/AUTHORING-STANDARD.md) |
+| the topic tree, and filing a problem in it | [TOPIC-TREE.md](TOPIC-TREE.md) |
+| difficulty ratings; mock contests | [DIFFICULTY-RATINGS.md](DIFFICULTY-RATINGS.md); [MOCK-CONTESTS.md](MOCK-CONTESTS.md) |
+
+These files hold no rules of their own, or only procedures and records:
 
 | Question | File |
 |---|---|
 | What is running and what is open | `PLAN.md` |
-| How cards, figures, tags and pages are made; the gates (§7) | `CONVENTIONS.md` |
-| How the interface looks and behaves | `CONVENTIONS.md` §16 |
-| How to add a card or a problem, and shared files | `CONTRIBUTING.md` |
-| Which check covers what, and how the app's code is laid out | `CHECKS.md` |
+| Who is doing it | `WHO-DOES-WHAT.md` |
 | Decisions waiting for the owner | `QUESTIONS.md` |
-| The topic tree and its rules | `TOPIC-TREE.md` |
+| Which check covers what, and how the app's code is laid out | `CHECKS.md` |
+| Reasons, longer procedures, and settling a merge conflict | `CONTRIBUTING.md` |
+| What the app has, and every file and tool | `README.md` |
 | Finished work, old audits and old changelogs | `docs/history/`, `AUDITS.md` |
