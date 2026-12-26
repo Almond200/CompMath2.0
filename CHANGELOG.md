@@ -1,5 +1,7 @@
 # Changelog
 
+**Textbooks (Claude, 2026-12-26).** Formulas are measured again when a phone is turned or the window changes width, so none is cut off. GitHub's browser check for the textbooks found it.
+
 **Settings (Claude, 2026-12-26; owner's request).** The note under Import progress ("Exported.") has more room above and below it.
 
 **The friend's audit, last part (Claude, 2026-12-26; owner's request).** Ten textbook sections that taught something new without a checkpoint now have one. In the repository, a misspelled browser check, an unreadable data file and a failed version bump now stop with a message instead of passing; the textbook checks try what a student types; the README's counts are right; and CONTRIBUTING lists how each kind of file reaches the browser. Rule for edited problems (owner): bulk moves and renames, voided problems and spelling fixes need no follow-up on each problem.

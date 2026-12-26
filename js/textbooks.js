@@ -1107,9 +1107,22 @@
     // since a phone would cut off the end.
     el.querySelectorAll(".cp-nw").forEach(tie => {
       const line = lineOf(tie);
-      if (line && line.clientWidth && tie.getBoundingClientRect().width > line.clientWidth) tie.classList.remove("cp-nw");
+      if (line && line.clientWidth && tie.getBoundingClientRect().width > line.clientWidth) tie.classList.replace("cp-nw", "cp-loose");
     });
   }
+  // Turning a phone or resizing the window changes the lines' width, so the formulas are measured again.
+  let fitTimer, fitWidth = root.innerWidth;
+  root.addEventListener("resize", () => {
+    clearTimeout(fitTimer);
+    fitTimer = setTimeout(() => {
+      const art = document.querySelector(".cp-root");
+      if (!art || root.innerWidth === fitWidth) return;
+      fitWidth = root.innerWidth;
+      art.querySelectorAll(".cp-loose").forEach(tie => tie.classList.replace("cp-loose", "cp-nw"));
+      art.querySelectorAll(".katex.cp-nobr, .katex.cp-wide").forEach(k => k.classList.remove("cp-nobr", "cp-wide"));
+      keepShortMath(art);
+    }, 150);
+  });
   // Archive statements arrive after the page renders (the app's own loader): treat their math the same way.
   let statementWatch = null;
   function watchStatements(art) {
