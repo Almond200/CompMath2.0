@@ -1824,7 +1824,7 @@
         if (Array.isArray(l[key])) l[key].forEach(sec => { sec.ids = sec.ids.filter(id => id !== fid); });
       }
     }
-    saveLists();
+    return saveLists();
   }
   function addManyToList(listId, fids) {
     const l = getList(listId); if (!l) return 0;
@@ -1998,9 +1998,10 @@
     const cb = e.target.closest("[data-lm-toggle]");
     if (!cb || !menuEl) return;
     const fid = menuEl._fid;
-    toggleMembership(cb.dataset.lmToggle, fid);   // toggle = can never add twice
+    const saved = toggleMembership(cb.dataset.lmToggle, fid);   // toggle = can never add twice
     refreshAddListButtons(fid);
     syncStarButtons(fid);
+    if (cb.dataset.lmToggle === "starred") noteStar(fid, saved, menuEl);
   }
   function onMenuSubmit(e) {
     e.preventDefault();
@@ -2018,7 +2019,7 @@
     if (rt.type === "list" || rt.type === "lists") render();
   }
 
-  let toastTimer = null;
+  let toastTimer = null, toastNow = null;   // toastNow: the note on the screen, { minor }
   // A mouse or touch press never leaves a focus ring (owner, 2026-12-14). The CSS hides :focus-visible while the root
   // carries data-pointer. The rings come back once a key moves the focus: Tab, or an arrow, Home or End that lands on
   // another control. Any other key, such as Enter after a click or Shift in a shortcut, does not outline what was
@@ -2089,15 +2090,33 @@
 
   // A short note at the bottom of the screen. It is a polite live region, so screen readers say it
   // without moving focus; a failure (ms given) stays longer than a quick confirmation.
-  function toast(msg, ms = 1900) {
+  // There is one note at a time, and a new one replaces the last. A minor one (a card starred) never
+  // replaces another kind of note, and goes above `clearOf`, the control in use, if it would cover it.
+  function toast(msg, ms = 1900, { minor = false, clearOf = null } = {}) {
+    if (minor && toastNow && !toastNow.minor) return;
+    const now = toastNow = { minor };
     let t = document.getElementById("mq-toast");
     const fresh = !t;
     if (fresh) { t = document.createElement("div"); t.id = "mq-toast"; t.className = "toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); document.body.appendChild(t); }
-    const show = () => { t.innerHTML = msg; t.classList.add("show"); };
+    const show = () => {
+      if (toastNow !== now) return;
+      t.innerHTML = msg;
+      t.style.bottom = "";
+      const r = clearOf?.getBoundingClientRect(), side = (document.documentElement.clientWidth - t.offsetWidth) / 2;
+      if (r && r.right > side && r.left < side + t.offsetWidth && r.bottom > innerHeight - t.offsetHeight - 34 && r.top > t.offsetHeight + 16)
+        t.style.bottom = innerHeight - r.top + 8 + "px";
+      t.classList.add("show");
+    };
     // A region that is new to the page is announced only when its text changes after it exists.
     if (fresh) requestAnimationFrame(show); else show();
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => t.classList.remove("show"), ms);
+    toastTimer = setTimeout(() => { t.classList.remove("show"); toastNow = null; }, ms);
+  }
+  // A card starred gets a note; taking a star off gets none, nor does adding a card to another list (owner, 2026-12-26).
+  // Without a save there is no note, since the storage warning speaks then. A star taken off ends the note about it.
+  function noteStar(fid, saved, clearOf) {
+    if (inList("starred", fid)) { if (saved) toast(`Added to ${listGlyph(getList("starred"))} Starred`, 1900, { minor: true, clearOf }); }
+    else if (toastNow?.minor) { clearTimeout(toastTimer); toastNow = null; document.getElementById("mq-toast")?.classList.remove("show"); }
   }
 
   // A search has an address, so it can be reloaded, bookmarked and shared, and Back returns to
@@ -6627,7 +6646,8 @@
     const starBtn = e.target.closest(".star-btn");
     if (starBtn) {
       const id = starBtn.dataset.star;
-      toggleMembership("starred", id);
+      const saved = toggleMembership("starred", id);
+      noteStar(id, saved, starBtn);
       const route = getRoute();
       if (route.type === "list" || route.type === "lists") {
         render();
