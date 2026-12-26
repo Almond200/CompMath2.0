@@ -2,6 +2,18 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The final audits from the owner's friend, checked and worked through (Claude, 2026-12-26; asked for by the owner).** Every reported fault was real and was reproduced first. What was left out, and why, is in [the audit record](docs/history/audits/app.md#final-set-of-audits-by-the-owners-friend-2026-12-26).
+- *Exact answers in the textbooks:* fractions and whole numbers are compared exactly, as in Practice. Before, 0 counted for 1/2^2012 and 2/3 for 2/3 + (1/4)^2013/3, because both were rounded first. So a decimal such as 0.3333333333 no longer counts for 1/3. An answer checked earlier is graded again when it is shown.
+- *Percentages:* 1500% no longer counts where the answer is 15 percent; 15 and 15% do.
+- *Powers of negative numbers:* (-243)^(-3/5) is read as -1/27, in Practice too. 1/0 and (-4)^(1/2) are sent back without a try.
+- *Importing progress:* a finished set is no longer replaced by a later, emptier copy. If two copies have different answers, both are kept, one named "(other copy)".
+- *A save that fails* (storage full) is now shown on a set's results and review too, with a Save again button. Before, the results looked saved and were gone after a reload.
+- *Recommended practice* starts at the level closest to the student's rating, even if the set is shorter than five. Before, a student rated 1208 could be given problems from 2550 to 3000.
+- *Results* name the task chosen under Mark your mistake when it has no card, and show answers that wait for a self-check as waiting, not as 0%.
+- *The first pass through a long textbook set* ends with a link to the first essential problem that is not correct yet.
+- *The quadratic tool* finds the double root of 0.1x² + 0.6x + 0.9 and the like.
+- *Checked:* the grading tests of Practice, every key in the textbooks and all 162 scripts that recompute the books' answers.
+
 **A lesson can stand under Study a concept more as well as beside the solution (Claude, 2026-12-26; asked for by the owner).** A problem page left a lesson out of Study a concept more when "Full solution in the textbook" already linked it. The two links serve different readers: the one beside the solution opens the lesson at the problem, and the one at the foot opens it at the start, to learn the idea. So the lesson is now listed in both places. On pages like 2016 AMC 12A #12, where it was the only lesson, the whole section had been missing.
 
 **Three repairs from testing what had not been tested (Claude, 2026-12-26; asked for by the owner).** A full AIME placement, timers running out, every textbook section and Safari's engine (WebKitGTK, not Safari itself) were tried first. What they turned up:

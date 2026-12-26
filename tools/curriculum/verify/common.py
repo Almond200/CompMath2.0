@@ -49,10 +49,13 @@ def live_keys():
 
 def _same_all(pairs):
     """[(a, b) or (a, b, variable)] -> [bool], using the app's own comparison in one node process: exact values,
-    or for an answer in a variable, agreement at sample points (LearnAnswer.sameExpression)."""
+    or for an answer in a variable, agreement at sample points (LearnAnswer.sameExpression). The app compares
+    rational values exactly, so a value that a script has only as a rounded decimal agrees within rounding."""
     if not pairs: return []
     js = subprocess.run(["node", "-e", "const A=require('./js/learn-answer.js');const P=JSON.parse(process.argv[1]);"
-                         "process.stdout.write(JSON.stringify(P.map(([a,b,v])=>{try{return v?A.sameExpression(a,b,v):A.same(a,b)}catch(e){return false}})))",
+                         "const near=(a,b)=>{if(!/\\.\\d{9}/.test(a+' '+b)||A.entries(a)||A.entries(b))return false;const x=A.values(a),y=A.values(b);"
+                         "return x.length===y.length&&x.every((v,i)=>Math.abs(v-y[i])<=1e-9*Math.max(1,Math.abs(v)))};"
+                         "process.stdout.write(JSON.stringify(P.map(([a,b,v])=>{try{return v?A.sameExpression(a,b,v):A.same(a,b)||near(a,b)}catch(e){return false}})))",
                          json.dumps([[str(p_[0]), str(p_[1])] + ([p_[2]] if len(p_) > 2 and p_[2] else []) for p_ in pairs])], cwd=ROOT, capture_output=True, text=True, check=True)
     return json.loads(js.stdout)
 
@@ -60,6 +63,7 @@ def num(v):
     """A sympy value as a high-precision decimal string the answer comparison can read."""
     if isinstance(v, str): return v
     if isinstance(v, int) or isinstance(v, sp.Integer): return str(int(v))   # exact, however large
+    if isinstance(v, sp.Rational): return str(v)
     return str(sp.N(v, 15))
 
 def finish(chapter_key, V, LETTER=None, KNOWN_KEY_ISSUES=None, KEY_FORMS=None):

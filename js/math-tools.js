@@ -352,6 +352,17 @@
   function plotAxes(W, H, x0, y0) { var s = ""; if (y0 != null) s += '<line x1="24" y1="' + r2(y0) + '" x2="' + (W - 8) + '" y2="' + r2(y0) + '" class="gl-ax"/>'; if (x0 != null) s += '<line x1="' + r2(x0) + '" y1="10" x2="' + r2(x0) + '" y2="' + (H - 18) + '" class="gl-ax"/>'; return s; }
 
   // ---------- quadratic formula ----------
+  // b² − 4ac worked out in whole numbers from the decimals typed, so 0.1x² + 0.6x + 0.9 has
+  // discriminant 0 and not −5.6 × 10⁻¹⁷, which would turn a double root into no root or two.
+  function discriminant(a, b, c) {
+    var parts = [a, b, c].map(function (v) {
+      var m = /^(-?\d+)(?:\.(\d+))?(?:e([+-]\d+))?$/.exec(String(v)), decimals = m[2] || "";
+      return { digits: BigInt(m[1] + decimals), power: Number(m[3] || 0) - decimals.length };
+    });
+    var low = Math.min(parts[0].power, parts[1].power, parts[2].power);
+    var whole = parts.map(function (p) { return p.digits * 10n ** BigInt(p.power - low); });
+    return Number((whole[1] * whole[1] - 4n * whole[0] * whole[2]) + "e" + 2 * low);
+  }
   W["quadratic-formula"] = { mount: function (host) {
     host.innerHTML =
       '<div class="tool"><div class="tool-title">Roots, vertex &amp; discriminant</div>' +
@@ -362,7 +373,7 @@
       var a = numIn(host, ".q-a"), b = numIn(host, ".q-b"), c = numIn(host, ".q-c");
       if (!isFinite(a) || !isFinite(b) || !isFinite(c)) { out.innerHTML = '<div class="tool-err">Fill in a, b and c (use 0 for a missing term).</div>'; svg.innerHTML = ""; return; }
       if (!a) { out.innerHTML = '<div class="tool-err">a can’t be 0 (that’s a line, not a parabola).</div>'; svg.innerHTML = ""; return; }
-      var disc = b * b - 4 * a * c, vx = -b / (2 * a), vy = c - b * b / (4 * a);
+      var disc = discriminant(a, b, c), vx = -b / (2 * a), vy = c - b * b / (4 * a);
       var f = function (x) { return a * x * x + b * x + c; };
       var span = disc > 0 ? Math.sqrt(disc) / Math.abs(a) : 4; var lo = vx - span - 2, hi = vx + span + 2;
       var Wd = 440, Ht = 300, xs = [], ys = [];

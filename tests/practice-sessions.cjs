@@ -71,4 +71,27 @@ assert.equal(P.result(typed, 'numbers'), 'Correct');
   assert(after.some(r => r.id === 'broken'));
   assert.equal(P.read(box).length, 1);
 }
+// A progress file and this browser hold the same set (mergeImported): finished work is never lost to a later, emptier copy.
+{
+  const at = (answers, updated, more = {}) => ({ id: 'x', label: 'Arithmetic', slugs: ['a', 'b', 'c'], answers, marks: {}, current: 0, status: 'paused', updated, ...more });
+  const finished = { status: 'finished', finishedAt: 5 };
+  const done = at({ a: '8', b: '16' }, 5, finished), blank = at({ a: '' }, 9), one = at({ a: '8' }, 9);
+  for (const later of [blank, one]) for (const pair of [[done, later], [later, done]]) {
+    const kept = P.mergeImported(...pair);
+    assert.equal(kept.length, 1); assert.equal(kept[0].status, 'finished'); assert.deepEqual(kept[0].answers, done.answers);
+  }
+  const other = at({ a: '9' }, 9);
+  const [kept, copy] = P.mergeImported(done, other);
+  assert.deepEqual([kept.answers, kept.status, copy.answers, copy.status, copy.copy], [done.answers, 'finished', other.answers, 'paused', true]);
+  assert.notEqual(copy.id, 'x');
+  assert.equal(P.mergeImported(kept, other)[1].id, copy.id, 'the same file again gives the same copy');
+  assert.equal(P.mergeImported(done, { ...done, updated: 20 }).length, 1);
+  assert.equal(P.mergeImported(done, at({ a: '8' }, 9, finished)).length, 2, 'two different results are both kept');
+  assert.deepEqual(P.mergeImported({ ...done, self: { a: 'Correct' } }, { ...done, updated: 20 })[0].self, { a: 'Correct' });
+  const [joined, none] = P.mergeImported(at({ a: '8' }, 1), at({ b: '16' }, 2));
+  assert.deepEqual(joined.answers, { a: '8', b: '16' }); assert.equal(none, undefined);
+  assert.equal(P.mergeImported(at({ a: '8' }, 1), at({ a: '7' }, 2)).length, 2);
+  const timed = ms => at({}, ms, { clock: { limitMs: 90, remainingMs: ms, deadline: null } });
+  assert.equal(P.mergeImported(timed(30), timed(60))[0].clock.remainingMs, 30, 'time used in either copy is used');
+}
 console.log('Practice sessions: automatic grades, leading zeros, rapid edits, persistence, legacy migration, storage failures and unreadable records kept passed.');

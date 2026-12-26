@@ -35,6 +35,9 @@ const base = process.env.COMPMATH_URL || 'http://localhost:8765';
       ['number-of-divisors', { '.nd-n': '360' }, '.nd-go', '.nd-out', /= 24\b[\s\S]*= 1170\b/],
       ['base-conversion', { '.bc-v': '2024', '.bc-from': '10', '.bc-to': '2' }, '.bc-go', '.bc-out', /11111101000/],
       ['modular-inverse', { '.mi-a': '17', '.mi-m': '43' }, '.mi-go', '.mi-out', /≡ 38 \(mod 43\)/],
+      ['quadratic-formula', { '.q-a': '0.1', '.q-b': '0.6', '.q-c': '0.9' }, '.q-go', '.q-out', /= 0 → one \(double\) root: -3\b/],
+      ['quadratic-formula', { '.q-a': '0.1', '.q-b': '0.6', '.q-c': '0.899' }, '.q-go', '.q-out', /= 0\.0004 → two real roots/],
+      ['quadratic-formula', { '.q-a': '0.1', '.q-b': '0.6', '.q-c': '0.901' }, '.q-go', '.q-out', /= -0\.0004 → no real roots/],
       ['first-order-recurrence', { '.rs-r': '2', '.rs-f': '3', '.rs-n0': '0', '.rs-a0': '1' }, '.rs-go', '.rs-out', /formula matches the recurrence/]
     ]) {
       const tool = await open(id);

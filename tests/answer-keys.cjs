@@ -165,7 +165,7 @@ for (const [typed, key, correct] of [
   ['{9,169}', '9169', true], ['(1+2), (3+4)', '3, 7', true], ['(2, 3)', '(2, 3)', true], ['2, 3', '(2, 3)', false],
   ['540°', '540', true], ['540 degrees', '540', true], ['30°', 'pi/6', true], ['30', 'pi/6', false],
   ['5 1/2', '11/2', true], ['-5 1/2', '-11/2', true], ['1 1/2', '11/2', false],
-  ['12%', '12', true], ['25%', '1/4', true], ['0.25%', '1/4', false], ['150%', '3/2', true]
+  ['25%', '1/4', true], ['0.25%', '1/4', false], ['150%', '3/2', true]
 ]) assert.equal(learn.same(learn.tidy(typed, key), key), correct, `${typed} for ${key}`);
 // What a textbook item takes (read): true or false is the verdict, null an answer sent back without a try.
 const places = { answer: '4, 5', ordered: true, prompt: 'Enter $r$ and $s$ in that order, separated by a comma.' };
@@ -176,10 +176,27 @@ for (const [item, typed, verdict] of [
   [places, 's=5, r=4', true], [places, 's=4, r=5', false], [places, 'r=4, 5', null], [places, 'r=4, r=5', null], [places, 'a=4, b=5', null], [places, 's=5', null],
   [point, '(2,3)', true], [point, '(y=3, x=2)', true], [point, '(y=2, x=3)', false], [point, '2, 3', null],
   [{ answer: '8' }, '8', true], [{ answer: '8' }, '$8$', true], [{ answer: '8' }, '8%', null], [{ answer: '8' }, '8°', null],
-  [{ answer: '8', solution: 'The angle is $8^\\circ$.' }, '8°', true], [{ answer: '1/4' }, '25%', true], [share, '15%', true], [share, '15', true],
+  [{ answer: '8', solution: 'The angle is $8^\\circ$.' }, '8°', true], [{ answer: '1/4' }, '25%', true], [share, '15%', true], [share, '15', true], [share, '1500%', false], [{ answer: '12' }, '12%', null],
+  [{ answer: '2' }, '1/0', null], [{ answer: '2' }, '(-4)^(1/2)', null], [{ answer: '-1/27' }, '(-243)^(-3/5)', true], [{ answer: '-1/27' }, '(-243)^(-6/10)', true],
   [{ answer: '100' }, '1$00', null], [{ answer: '100' }, '1%00', null], [{ answer: '100' }, '1°00', null], [{ answer: '9, 169' }, 'x = 9 or x = 169', true]
 ]) {
   let got = null;
   try { got = learn.same(learn.read(typed, item), item.answer, item.ordered); } catch (e) { /* sent back */ }
   assert.equal(got, verdict, `${typed} for ${item.answer}`);
 }
+// Rational values are compared exactly, so a term too small or too large for Number still counts (audit, 2026-12-26).
+for (const [key, wrong, equivalent] of [
+  ['1/2^2012', '0', '2^(-2012)'], ['2/3 + (1/4)^2013/3', '2/3', '(2+(1/4)^2013)/3'], ['3 + 1/2^99', '3', '(3*2^99+1)/2^99'],
+  ['5*2^98', '5*2^98+1', '10*2^97'], ['3^43-2^43-1', '3^43-2^43', '-1-2^43+3^43'], ['(1+(1/3)^50)/2', '1/2', '1/2+1/(2*3^50)'],
+  ['(1009, 2^1009-2)', '(1009, 2^1009)', '(1009, 2(2^1008-1))'], ['1/3+1/(3*2^2003)', '1/3', '(1+2^(-2003))/3']
+]) {
+  assert.equal(learn.same(wrong, key), false, `${wrong} for ${key}`);
+  assert(learn.same(key, key) && learn.same(equivalent, key), `${equivalent} for ${key}`);
+}
+for (let n = 1; n <= 200; n++) {
+  assert(!learn.same('0', `1/3^${n}`) && !learn.same(`7^${n}+1`, `7^${n}`) && learn.same(`14^${n}/2^${n}`, `7^${n}`), `power ${n}`);
+}
+// A negative base has a real power when the exponent in lowest terms has an odd denominator.
+assert(learn.same('(-8)^(1/3)', '-2') && learn.same('(-2)^(1/3)', '-cbrt(2)') && learn.same('8^(2/3)', '4'));
+assert(!learn.same('(-4)^(1/2)', '2') && !learn.same('(-4)^(1/2)', '-2'));
+assert(learn.sameExpression('x^(1/3)', 'cbrt(x)', 'x'));
