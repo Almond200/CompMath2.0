@@ -297,7 +297,9 @@ window.AppPracticePage = function (app) {
     try{sameBox.checked=localStorage.getItem('mq-mock-same-format')==='1';}catch(e){}
     // Settings under the format buttons (owner, 2026-11-21): no trigonometry (AMC 8 and 10), no calculus, and a closed
     // "More settings" panel: contest and subject variety, and difficulty. "Only problems shown in the app"
-    // sits with the other checkboxes (owner, 2026-11-22); it is still saved as adv.statementsOnly.
+    // sits with the other checkboxes (owner, 2026-11-22); it is still saved as adv.statementsOnly. The three boxes show
+    // and count only with Contests you choose (owner, 2026-12-26): the AMC and AIME have no calculus, all their
+    // statements are in the app, and their trigonometry belongs to them. A saved tick waits until then.
     const ADV_DEFAULT={contestVariety:'any',subjectVariety:'any',statementsOnly:false,difficulty:0};
     let adv={...ADV_DEFAULT};
     // Where a generated mock's problems come from: the contest's own papers ('own', the default since 2026-12-26) or the
@@ -316,14 +318,13 @@ window.AppPracticePage = function (app) {
     const contestVariety=()=>own()?'any':adv.contestVariety;   // one contest has no variety to balance
     const advChanged=()=>(contestVariety()!==ADV_DEFAULT.contestVariety)+(adv.subjectVariety!==ADV_DEFAULT.subjectVariety)+(adv.difficulty!==ADV_DEFAULT.difficulty);
     // Problems the student hasn't tried go first. In a mock from the contest's own papers, papers under its old name
-    // (AHSME, AJHSME) come after that, then problems tried before, and other contests last (ownSources below).
-    const rankOf=worked=>p=>{const tried=worked.has(p.identity);return !own()?Number(tried):p.fam!==family?3:tried?2:window.ContestFacts.oldNames([p.ref]).length?1:0;};
+    // (AHSME, AJHSME) come after that, and problems tried before come last.
+    const rankOf=worked=>p=>{const tried=worked.has(p.identity);return !own()?Number(tried):tried?2:window.ContestFacts.oldNames([p.ref]).length?1:0;};
     const genOptions=worked=>({difficultyShift:adv.difficulty,contestVariety:contestVariety(),subjectVariety:adv.subjectVariety,areaOf,rank:rankOf(worked)});
     // The problems a generated mock may use: eligible, and in the chosen format's answer style when asked.
-    const mockEligible=p=>practiceEligible(p)&&(!(sameBox.checked||own())||sameAnswerFormat(p,family))&&!(trigBox.checked&&trigApplies()&&isTrig(p))&&!(calcBox.checked&&isCalc(p))&&(!adv.statementsOnly||inApp(p));
-    // The contest alone, or every contest when its own papers can't fill a mock with these settings.
-    const ownPool=model=>window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem,[family]);
-    const mockSources=model=>!own()?app.FAMILIES.filter(f=>!sourceOff.has(f)):ownPool(model).length<window.MockContests.formats[family].count?app.FAMILIES.slice():[family];
+    const mockEligible=p=>practiceEligible(p)&&(!(sameBox.checked||own())||sameAnswerFormat(p,family))&&(own()||!(trigBox.checked&&trigApplies()&&isTrig(p))&&!(calcBox.checked&&isCalc(p))&&(!adv.statementsOnly||inApp(p)));
+    // Each of the four contests has hundreds of older problems of its own, so its papers alone always fill a mock.
+    const mockSources=()=>own()?[family]:app.FAMILIES.filter(f=>!sourceOff.has(f));
     const menu=window.SuggestList(input,options,{suggest,choose:(row,i)=>{input.value=choices[i].label;update();input.focus();menu.close();}});
     function suggest(){
       const q=input.value.trim().toLowerCase();
@@ -345,7 +346,7 @@ window.AppPracticePage = function (app) {
       form.querySelector('.mock-paper-field').hidden=mode!=='paper';form.querySelector('.mock-generation-info').hidden=mode!=='generated';sourceBox.hidden=mode!=='generated';
       form.querySelector('.mock-format-field').hidden=mode!=='generated';
       form.querySelector('.mock-same-format').hidden=mode!=='generated'||own();
-      form.querySelector('[data-mock-check="trig"]').hidden=mode!=='generated'||!trigApplies();form.querySelector('[data-mock-check="calc"]').hidden=mode!=='generated';form.querySelector('[data-mock-check="statements"]').hidden=mode!=='generated';advBox.hidden=mode!=='generated';
+      form.querySelector('[data-mock-check="trig"]').hidden=mode!=='generated'||own()||!trigApplies();form.querySelector('[data-mock-check="calc"]').hidden=mode!=='generated'||own();form.querySelector('[data-mock-check="statements"]').hidden=mode!=='generated'||own();advBox.hidden=mode!=='generated';
       form.querySelector('#mock-same-format-text').textContent=family==='AIME'?'Only typed-answer problems, like the AIME':'Only multiple-choice problems, like the AMC';
       const selfChecks=paper?.problems.filter(paperProblem).length;
       const pairs=paper?.minutesPerPair ? ' · '+paper.minutesPerPair+' minutes per pair' : '';
@@ -353,7 +354,7 @@ window.AppPracticePage = function (app) {
         ? paper ? `${paper.problems.length} problems · ${paper.minutes ? paper.minutes+' minutes' : 'Untimed'}${pairs}${selfChecks ? ' · '+selfChecks+' you check yourself' : ''}` : ''
         : `${f.count} problems · ${f.minutes} minutes · ${adv.difficulty<0?'Easier than':adv.difficulty>0?'Harder than':'About as hard as'} the ${model.startYear}–${model.endYear} papers`;
       info.hidden=!info.textContent;
-      let pool=[],ownShort=false;
+      let pool=[];
       if(model){
         const available=window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem);
         const fams=app.FAMILIES.filter(f=>available.some(p=>p.fam===f)),on=fams.filter(f=>!sourceOff.has(f)).length;
@@ -364,8 +365,7 @@ window.AppPracticePage = function (app) {
           ${own()?'':`<details class="pr-fams"${open?' open':''}><summary><span class="pr-fams-label">Contests</span><span class="pr-fams-sum">${on===fams.length?'All contests':on?`${on} of ${fams.length} contests`:'No contests'}</span></summary>
           <div class="fam-bulk"><button type="button" class="fam-bulk-btn" data-mock-source-all="on"${on===fams.length?' disabled':''}>Select all</button><button type="button" class="fam-bulk-btn" data-mock-source-all="off"${on?'':' disabled'}>Deselect all</button></div>
           <div class="fam-chips" role="group" aria-label="Contests to draw from">${fams.map(f=>`<button type="button" class="fam-chip" data-mock-source="${escapeAttr(f)}" aria-pressed="${!sourceOff.has(f)}">${app.famDot(f)}${f}</button>`).join('')}</div></details>`}`;
-        const sources=mockSources(model),oldName=window.ContestFacts.contest(family).was;
-        ownShort=own()&&sources.length>1;
+        const sources=mockSources(),oldName=window.ContestFacts.contest(family).was;
         pool=window.MockContests.sourcePool(app.PROBLEM_DB,model,mockEligible,isVoidedProblem,sources);
         form.querySelector('.mock-generation-info').textContent=own()
           ? `The problems come from older ${family} papers${oldName?` (called ${oldName[0]} until ${oldName[1]})`:''}, starting with ones you haven’t tried in this app. The ${model.startYear}–${model.endYear} papers are left out, so you can still take those as mocks.`
@@ -381,9 +381,7 @@ window.AppPracticePage = function (app) {
       }
       submit.textContent=mode==='paper'?'Start mock':'Generate mock';submit.disabled=busy||(mode==='paper'?!paper:pool.length<f.count);
       if(!busy&&clearStatus){
-        status.textContent=mode!=='generated'?'':ownShort
-          ? `${ownPool(model).length} ${family} problems fit these settings. A mock needs ${f.count}, so the rest come from other contests.`
-          : `${pool.length.toLocaleString("en-US")} ${own()?family+' ':''}problems to choose from.${pool.length<f.count?` Choose more contests to reach ${f.count} problems.`:''}`;
+        status.textContent=mode!=='generated'?'':`${pool.length.toLocaleString("en-US")} ${own()?family+' ':''}problems to choose from.${pool.length<f.count?` Choose more contests to reach ${f.count} problems.`:''}`;
         if(model&&pool.length>=f.count&&model.targets.some(t=>!pool.some(p=>Math.abs(p.elo-t-(Number(adv.difficulty)||0))<=350)))status.textContent+=` Some of the ${f.count} have no problem of the right difficulty, so the closest one is used.`;
       }
     }
@@ -419,7 +417,7 @@ window.AppPracticePage = function (app) {
       const paper=selectedPaper();if(mode==='paper'&&!paper)return;
       busy=true;form.querySelector('fieldset').disabled=true;status.textContent='Loading mock problems...';
       try{
-        const sources=mode==='paper'?null:mockSources(window.MockContests.curve(modelCatalog,family,isVoidedProblem));
+        const sources=mode==='paper'?null:mockSources();
         const plan=mode==='paper'?{problems:paper.problems}:window.MockContests.generate(app.PROBLEM_DB,modelCatalog,family,mockEligible,isVoidedProblem,Math.random,sources,genOptions(await workedProblems()));
         await loadPracticeStatements(plan.problems);
         if(!form.isConnected)return;
@@ -429,7 +427,7 @@ window.AppPracticePage = function (app) {
           ? {mode,family:paper.family,durationMs:paper.minutes ? paper.minutes*60000 : null}
           : {mode,family,durationMs:window.MockContests.formats[family].minutes*60000};
         if (mode === 'paper' && paper.minutesPerPair) mock.pairDurationMs = paper.minutesPerPair * 60000;
-        if(plan.model){mock.modelStartYear=plan.model.startYear;mock.modelEndYear=plan.model.endYear;mock.targets=plan.model.targets;mock.sources=sources;mock.usedSources=plan.sources;mock.hmmtException=true;if(sameBox.checked||own())mock.sameFormat=true;mock.options={noTrig:trigBox.checked&&trigApplies(),noCalc:calcBox.checked,...adv,contestVariety:contestVariety()};}
+        if(plan.model){mock.modelStartYear=plan.model.startYear;mock.modelEndYear=plan.model.endYear;mock.targets=plan.model.targets;mock.sources=sources;mock.usedSources=plan.sources;mock.hmmtException=true;if(sameBox.checked||own())mock.sameFormat=true;mock.options={...adv,noTrig:!own()&&trigBox.checked&&trigApplies(),noCalc:!own()&&calcBox.checked,statementsOnly:!own()&&adv.statementsOnly,contestVariety:contestVariety()};}
         app.topicPracticeSet=practiceSessions.createMock(label,plan.problems.map(p=>p.slug),mock);markPaperProblems(app.topicPracticeSet,plan.problems);savePractice();location.hash='#/practice/set/'+app.topicPracticeSet.id;
       }catch(err){status.textContent=err.message;}finally{busy=false;form.querySelector('fieldset').disabled=false;update(false);}
     });
