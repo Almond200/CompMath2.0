@@ -175,6 +175,8 @@ __Proof.__ Each removed corner has hypotenuse $s$ (a side of the octagon) and an
 
 The same picture gives the octagon's other lengths. The distance between opposite sides is $(1+\sqrt2)s$, the side of the square. A "middle" diagonal joining vertices three apart, such as $BE$, has the same length: $BE$ is perpendicular to the opposite sides $AB$ and $EF$, so it runs straight across the square.
 
+{{item:c-width}}
+
 {{item:ex-amc01}}
 
 ### Practice
@@ -299,6 +301,12 @@ Chapters G2.2–G2.4 find circles hidden in figures and measure with them; Chapt
 - [[equiangular-hexagon-area]] An equiangular hexagon extended to an equilateral triangle.`
   },
   items: {
+    "c-width": {
+      kind: "checkpoint",
+      q: String.raw`A regular octagon has side $2$. How far apart are two opposite sides?`,
+      answer: "2+2sqrt(2)",
+      solution: String.raw`The distance is the side of the square: $(1+\sqrt2)\cdot2=2+2\sqrt2$.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`How many degrees is each interior angle of a regular dodecagon (twelve sides)?`,

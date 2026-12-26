@@ -2,8 +2,8 @@
 
 A searchable reference for AMC 10/12, AIME and olympiad training: 793 cards covering formulas,
 methods, and patterns (560 formulas, 183 methods, 50 patterns); twelve textbooks (138 chapters); and a database of past contest
-problems from 1950 to 2026, every one rated, filed in a topic tree and cross-linked to the cards its solution
-uses, most with their statements shown in the app. **Special:Statistics in the app has the current counts.** How
+problems from 1950 to 2026, every one rated, most filed in a topic tree and linked to the cards their solutions
+use, and most with their statements shown in the app. **Special:Statistics in the app has the current counts.** How
 the textbooks are planned and written is in `curriculum/README.md`.
 
 Static, with no server or required deployment build. KaTeX 0.16.11 and its fonts are
@@ -67,7 +67,7 @@ Arena excludes previously opened or rated problems and known duplicate appearanc
 > are looking at; Problems teach you to connect the three.
 
 Cards are formulas, methods or patterns; problems are separate database entries. Learn organizes
-the material into textbooks and lists. The top bar groups the three Reference spaces together, followed by Learn, Practice and Arena.
+the material into textbooks and lists. The top bar has Arena, Reference (the three card spaces together), Learn and Practice.
 
 | Space | Kind | Subtitle | Colour |
 |---|---|---|---|

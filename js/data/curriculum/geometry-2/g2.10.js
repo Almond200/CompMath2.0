@@ -139,6 +139,8 @@ Hyperbolas have a parametrization of the same kind, built from a sum and a diffe
 
 The squared distance $|Q(t)-P(t)|^2$ is then a quadratic in $t$. Its vertex gives the time of closest approach (or, if that time is not allowed, the nearer end of the allowed interval), and the two times at which the distance equals a given value are the roots of a quadratic, whose average is the vertex.
 
+{{item:c-closest}}
+
 {{item:ex-aime97}}
 
 A motion that bounces off walls is not along one line, but it is still simple if the coordinates are followed separately. A bounce off a vertical wall reverses the horizontal velocity and keeps the vertical one, so each coordinate moves back and forth between its two walls on its own schedule.
@@ -218,6 +220,12 @@ Chapter G2.11 describes points by direction and distance, a parametrization of t
 - [[pythagorean-triples]] The rational parametrization of the circle and the triples it gives.`
   },
   items: {
+    "c-closest": {
+      kind: "checkpoint",
+      q: String.raw`At time $t\ge0$ two points are at $P=(2t,0)$ and $Q=(10,t)$. At what time are they closest together?`,
+      answer: "4",
+      solution: String.raw`$Q-P=(10-2t,\,t)$, so the squared distance is $(10-2t)^2+t^2=5t^2-40t+100$. Its vertex is at $t=\frac{40}{10}=4$.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`At time $t$ the bug is at $(2t,\,3t-1)$. At what time does it cross the line $y=x$?`,

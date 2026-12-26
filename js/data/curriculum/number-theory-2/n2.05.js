@@ -158,6 +158,8 @@ __Proof.__ Write $n=p^km$ with $p\nmid m$. Applying {{ref:lem-ltestep}} (2) $k$ 
 
 Each hypothesis matters. Without $p\mid a-b$ it fails ($v_5\left(3^4-1\right)=v_5(80)=1$, while the formula would give $0$); without $p\nmid ab$ it fails ($v_3\left(6^3-3^3\right)=v_3(189)=3$, not $v_3(3)+v_3(3)=2$); and for $p=2$ the step (2) fails ($v_2\left(3^2-1\right)=3$, not $2$). The even prime needs its own statement.
 
+{{item:c-lte}}
+
 :::theorem thm-lte2 | Lifting the exponent for p = 2 | ; lifting the exponent for 2
 Let $a,b$ be odd with $a\ne\pm b$. If $n$ is odd, $v_2\left(a^n-b^n\right)=v_2(a-b)$. If $n$ is even,
 $$\begin{aligned}v_2\left(a^n-b^n\right)&=v_2(a-b)+v_2(a+b)\\&\quad+v_2(n)-1.\end{aligned}$$
@@ -231,6 +233,8 @@ So $\binom{68}{12}\bmod5$: $68=233_5$ and $12=22_5$, giving $\binom20\binom32\bi
 
 {{fig:pascal2}}
 
+{{item:c-lucas}}
+
 Kummer and Lucas answer different questions. Kummer gives the exact power of $p$, which a residue modulo $p$ cannot show beyond "zero or not"; Lucas gives the residue, which the power of $p$ cannot show when the power is $0$.
 
 {{item:ex-lehigh15}}
@@ -273,6 +277,19 @@ Chapter N2.6 turns from exponents to residues of squares. Lucas's theorem return
 - [[lucas-theorem]] $\binom nk$ modulo $p$, from the base-$p$ digits.`
   },
   items: {
+    "c-lucas": {
+      kind: "checkpoint",
+      q: String.raw`Find the remainder when $\binom{13}6$ is divided by $5$.`,
+      answer: "1",
+      solution: String.raw`In base $5$, $13=23_5$ and $6=11_5$. So $\binom{13}6\equiv\binom21\binom31=6\equiv1\pmod5$. Check: $\binom{13}6=1716$.`
+    },
+    "c-lte": {
+      kind: "checkpoint",
+      q: String.raw`To which of these does {{ref:thm-lte}} apply with $p=5$?`,
+      choices: [String.raw`$7^{10}-2^{10}$`, String.raw`$8^{10}-2^{10}$`, String.raw`$10^{10}-5^{10}$`, String.raw`$6^{10}+1$`],
+      answer: "A",
+      solution: String.raw`In (A), $5\mid7-2$ and $5\nmid7\cdot2$, so $v_5\left(7^{10}-2^{10}\right)=v_5(5)+v_5(10)=2$. In (B), $5\nmid8-2$. In (C), $5$ divides both numbers. In (D) the sign is wrong: $6^{10}+1$ is not of the form $6^{10}-b^{10}$ for an integer $b$.`
+    },
     "open-5": {
       kind: "checkpoint",
       q: String.raw`What is the largest $e$ such that $5^e$ divides $30!=1\cdot2\cdots30$?`,

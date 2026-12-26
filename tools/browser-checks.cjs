@@ -12,6 +12,7 @@ const TYPES = { html: 'text/html', js: 'text/javascript', css: 'text/css', json:
 const LIMIT = 12 * 60000;   // one script's time limit
 
 const share = (list, part) => { const [i, n] = part.split('/').map(Number); return list.filter((_, k) => k % n === i - 1); };
+const SHARED = ['js/textbooks.js', 'js/learn-answer.js', 'css'], SAMPLE = ['A1.4', 'G2.2', 'N1.6', 'C2.5'];
 function chapters() {
   global.window = {}; require('../js/data/curriculum/shelf.js');
   const shelf = window.MATH_CURRICULUM_SHELF;
@@ -25,6 +26,9 @@ function changedChapters(ref) {
     const id = m && all.get(m[2] ? `${m[2]}.${+m[3]}` : `${m[1]} matter`);
     if (id) out.add(id);
   }
+  // The renderer and the styles are shared by every chapter: a change to them alone checks a few that hold
+  // between them long solutions, choices, wide formulas and figures.
+  if (execFileSync('git', ['diff', '--name-only', ref, '--', ...SHARED], { cwd: root, encoding: 'utf8' }).trim()) SAMPLE.forEach(id => out.add(id));
   return [...out];
 }
 function jobs() {
@@ -35,6 +39,9 @@ function jobs() {
     .map(f => ({ name: f.replace('.cjs', ''), file: 'tools/' + f, env: {} }));
   all.push({ name: 'textbook app checks', file: 'tools/curriculum/check-pages.cjs', env: { PART: 'app' } });
   if (/^\d+\/\d+$/.test(args[0] || '')) return share(all, args[0]);
+  // A misspelled name would check nothing and still pass.
+  const unknown = args.filter(a => !all.some(j => j.name === a));
+  if (unknown.length) { console.error(`No browser check is called ${unknown.join(', ')}. The names: ${all.map(j => j.name).join(', ')}`); process.exit(1); }
   return args.length ? all.filter(j => args.includes(j.name)) : all;
 }
 const server = http.createServer((req, res) => {

@@ -177,4 +177,5 @@ assert not any(sum(x * x for x in t) % 8 == 0 and any(x % 2 for x in t) for t in
 V["ch-pumac12"] = 1
 
 LETTER = {k: (l, sp.nsimplify(val)) for k, (l, val) in LETTER.items()}
+assert [m for m in (3, 4, 5, 9) if not any((x**3 + 9*y - 4) % m == 0 for x in range(m) for y in range(m))] == [9]; V["c-modulus"] = "D"
 finish("number-theory-2/N2.6", V, LETTER)

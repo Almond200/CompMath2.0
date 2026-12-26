@@ -176,6 +176,8 @@ __Proof.__ If $7\nmid x$, then $\left(x^3\right)^2=x^6\equiv1\pmod7$ by Fermat, 
 
 So a sum of three cubes is never $\equiv4$ or $5\pmod9$, and a sum of fewer than $15$ fourth powers can never be $\equiv15\pmod{16}$.
 
+{{item:c-modulus}}
+
 {{item:ex-utah17}}
 
 {{item:ex-lehigh08}}
@@ -244,6 +246,13 @@ Chapter N2.7 decides exactly which numbers are sums of two squares and counts th
 - [[infinite-descent]] Turning a solution into a smaller one, to show there is none.`
   },
   items: {
+    "c-modulus": {
+      kind: "checkpoint",
+      q: String.raw`Which modulus shows that $x^3+9y=4$ has no integer solutions?`,
+      choices: [String.raw`$3$`, String.raw`$4$`, String.raw`$5$`, String.raw`$9$`],
+      answer: "D",
+      solution: String.raw`Modulo $9$ the term $9y$ vanishes, and a cube is $0$ or $\pm1$, never $4$ ({{ref:lem-powres}}). The others leave solutions: $x=1$, $y=0$ works modulo $3$, $x=0$, $y=0$ modulo $4$, and $x=0$, $y=1$ modulo $5$.`
+    },
     "open-11": {
       kind: "checkpoint",
       q: String.raw`Square each of $0,1,2,\dots,10$ and reduce modulo $11$. How many different remainders appear?`,

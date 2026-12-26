@@ -184,4 +184,6 @@ for m in range(1, 8100):
 V["ch-aime92"] = sum(1 for t in range(1, 1992) if t not in tails)
 
 LETTER = {k: (l, sp.nsimplify(val)) for k, (l, val) in LETTER.items()}
+assert (7**10 - 2**10) % 25 == 0 and (7**10 - 2**10) % 125; V["c-lte"] = "A"
+import math as _m; assert _m.comb(13, 6) % 5 == 1; V["c-lucas"] = 1
 finish("number-theory-2/N2.5", V, LETTER)
