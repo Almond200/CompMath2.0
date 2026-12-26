@@ -35036,5 +35036,1432 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2022-columbus-state-tournament-1": {
+    "insight": "Measure along the axis of rotation: the radius is the distance to the line, and the thickness is a step along the line.",
+    "check": "1/4 − 2/5 + 1/6 = 1/60. The solid has length √2 and greatest radius √2/4, so its volume is less than that of a cylinder with these measures, about 0.56. It is about 0.30.",
+    "diagnostic": {
+      "question": "Which step in finding the volume needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the radius",
+          "task": "Find the distance from a point of the parabola to the line y = x."
+        },
+        "concept": {
+          "label": "Finding the thickness",
+          "task": "Express the position along the line with x, and find its derivative."
+        },
+        "carelessness": {
+          "label": "Not using dx as the thickness",
+          "task": "Say why slices at right angles to the line do not have the thickness dx."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Rotate the picture by 45° and check your radius at x = 1/2, which is √2/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-2": {
+    "practiceCard": "coprime-residue-sum",
+    "insight": "Pair each number n with 2022 − n. Every pair adds up to 2022.",
+    "check": "For 6 in place of 2022: 1 + 5 = 6, and φ(6)/2 = 1.",
+    "diagnostic": {
+      "question": "Which step in finding N needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing the numbers",
+          "task": "Say why n and 2022 − n are both in A.",
+          "card": "coprime-residue-sum"
+        },
+        "concept": {
+          "label": "Computing the totient",
+          "task": "Factor 2022 and find φ(2022).",
+          "card": "eulers-totient"
+        },
+        "carelessness": {
+          "label": "Checking that 337 is prime",
+          "task": "Test 337 with the primes up to 17."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try your method with 10 in place of 2022. Then N is 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-3": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Turning the small triangle by 90° makes its sides parallel to those of the big one, so the two are similar.",
+    "check": "FB = 180/43 and FA = 35/43, with sum 215/43 = 5.",
+    "diagnostic": {
+      "question": "Which step in finding FA needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the similar triangles",
+          "task": "Compare the directions of the sides of DEF with those of ABC.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Finding the angles' sines",
+          "task": "Find sin B and cos A from the sides 5, 5, 6.",
+          "card": "law-of-cosines"
+        },
+        "starting": {
+          "label": "Splitting AB",
+          "task": "Write AF and FB with the sides of triangle DEF."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you started with BD = x, check that x = 108/43."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-4": {
+    "practiceCard": "sum-of-two-squares",
+    "insight": "The area between two parallel segments is proportional to the difference of their squares.",
+    "check": "(625 − 121)/(121 − 49) = 504/72 = 7.",
+    "diagnostic": {
+      "question": "Which step in finding x needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a and b",
+          "task": "Find two squares with sum 674.",
+          "card": "sum-of-two-squares"
+        },
+        "concept": {
+          "label": "Comparing the areas",
+          "task": "Express the areas of the trapezoids with the squares of the parallel sides.",
+          "card": "trapezoid-special-segments"
+        },
+        "carelessness": {
+          "label": "Keeping the order of the ratio",
+          "task": "Say which of the two trapezoids is seven times the other."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute both areas with heights h and k, and check their ratio for x = 11."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-5": {
+    "insight": "Take logarithms: a power with exponent 1/r of something near 1 is governed by a derivative at 0.",
+    "check": "At x = 0.1, ln f(x)/x² is about 0.5008.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Taking the logarithm",
+          "task": "Write ln f(x) as a limit, and recognize a derivative."
+        },
+        "concept": {
+          "label": "Differentiating with respect to r",
+          "task": "Find the derivative of (1 + x) to the power r + 1 at r = 0."
+        },
+        "carelessness": {
+          "label": "Expanding far enough",
+          "task": "Expand both logarithms up to x² and collect the terms."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check numerically with x = 0.1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-6": {
+    "practiceCard": "pythagorean-identities",
+    "insight": "After expanding, the squares add up to 1, and what is left factors.",
+    "check": "At x = π both sides are 4.",
+    "diagnostic": {
+      "question": "Which step in finding the constants needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Expanding the square",
+          "task": "Expand the square of the three terms, and count six products.",
+          "card": "pythagorean-identities"
+        },
+        "recognition": {
+          "label": "Factoring by grouping",
+          "task": "Factor 1 − s − c + sc."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find a, b, c from special values such as x = 0, π/2 and π."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-7": {
+    "practiceCard": "geometric-probability",
+    "insight": "Two unknown integers can come from one equation, because π is irrational. So one easy value of r is enough.",
+    "check": "For r = 0.85 the formula with m = 3 and n = 2 gives 0.2854, and a simulation agrees.",
+    "diagnostic": {
+      "question": "Which step in finding m and n needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing a special value",
+          "task": "Say what is special about a square with side 1/√2."
+        },
+        "concept": {
+          "label": "Counting covered corners by area",
+          "task": "Say why the average number of covered corners is the area of the square.",
+          "card": "geometric-probability"
+        },
+        "carelessness": {
+          "label": "Separating the multiples of π",
+          "task": "Collect the terms with π and those without."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you integrated over the angle, check your result at r = 1/√2, where P = 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-8": {
+    "practiceCard": "bound-and-construct",
+    "insight": "Follow x + y. Its growth in one hop is at most 7, which bounds the number of hops from below.",
+    "check": "3 · 291 + 4 · 286 + 5 = 873 + 1144 + 5 = 2022.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number of hops needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Bounding the progress",
+          "task": "Find the greatest change of x + y in one hop.",
+          "card": "bound-and-construct"
+        },
+        "starting": {
+          "label": "Listing the hops",
+          "task": "Write down the 12 possible hops."
+        },
+        "carelessness": {
+          "label": "Reaching the target exactly",
+          "task": "Say by how much 578 hops of sum 7 overshoot, and repair it."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the target (12, 12) first. It takes 4 hops."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-9": {
+    "practiceCard": "homothety-monge",
+    "insight": "A circle that touches the big circle at A and the chord BC at D always has AD as the bisector of angle A.",
+    "check": "Check with the law of cosines in triangle ABD: cos B = 1/8, so AD² = 25 + 16 − 2 · 5 · 4 · 1/8 = 36.",
+    "diagnostic": {
+      "question": "Which step in finding AD needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the angle bisector",
+          "task": "Enlarge the small circle from A until it becomes the big one, and follow the tangent at D.",
+          "card": "homothety-monge"
+        },
+        "concept": {
+          "label": "Finding the length of the bisector",
+          "task": "Find BD and DC, and use the formula for the bisector.",
+          "card": "angle-bisector-length"
+        },
+        "carelessness": {
+          "label": "Matching sides and segments",
+          "task": "Say which segment, BD or DC, belongs to the side 5."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used the law of cosines, check that cos B = 1/8."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-10": {
+    "insight": "The two functions differ by only x to the n over n, so the big powers cancel almost completely.",
+    "check": "L is about 0.6534. For n = 60 a numerical integral already gives 0.6534.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting off one factor",
+          "task": "Write the fraction as one factor times an n-th power."
+        },
+        "recognition": {
+          "label": "Recognizing the series",
+          "task": "Name the function with the series x + x²/2 + x³/3 + ...."
+        },
+        "concept": {
+          "label": "Integrating the logarithm",
+          "task": "Find an antiderivative of ln(1 − x) and check it by differentiating."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your value with a rough estimate: the integrand runs from 1 to about 1.69."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-11": {
+    "practiceCard": "simulate-the-process",
+    "insight": "The number 210 has the four smallest primes, so the next number coprime to it is far away.",
+    "check": "Of 212 to 220, the odd ones are 213 = 3 · 71, 215 = 5 · 43, 217 = 7 · 31 and 219 = 3 · 73.",
+    "diagnostic": {
+      "question": "Which step in finding the term needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Continuing the sequence",
+          "task": "Write the terms up to x₂₀.",
+          "card": "simulate-the-process"
+        },
+        "recognition": {
+          "label": "Describing the leaps",
+          "task": "Say when the sequence can't simply go on with x + 1, and where it goes then.",
+          "card": "consecutive-coprime"
+        },
+        "carelessness": {
+          "label": "Leaving the number 210",
+          "task": "Test the numbers from 212 on for a common factor with 210."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare with the leap after 30, which goes to 37."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-12": {
+    "practiceCard": "complementary-counting",
+    "insight": "Color along a path, and take away the cases where the ends clash. These are colorings of a shorter cycle.",
+    "check": "The formula for a cycle gives the same: 4⁵ − 4 = 1020.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Coloring along a path",
+          "task": "Count the colorings when the last corner is only compared with the one before it."
+        },
+        "concept": {
+          "label": "Removing the clashes",
+          "task": "Say what it means when the first and the last corner have the same color.",
+          "card": "complementary-counting"
+        },
+        "carelessness": {
+          "label": "Handling the square",
+          "task": "Count the proper colorings of a square with 5 colors. There are 260."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used casework by equal colors, check your method on the triangle and the square."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-13": {
+    "practiceCard": "rotation-trick",
+    "insight": "Rotating one of the outer triangles puts BM and DN on one line, and their sum equals MN.",
+    "check": "BM = 1/2 and DN = 1/3 fit: tan 45° = (1/2 + 1/3)/(1 − 1/6) = 1.",
+    "diagnostic": {
+      "question": "Which step in finding the product needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Rotating a triangle",
+          "task": "Turn triangle ADN about A until D meets B, and compare two triangles.",
+          "card": "rotation-trick"
+        },
+        "starting": {
+          "label": "Using the right triangle at C",
+          "task": "Write MC and CN with x and y.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Finding xy from two sums",
+          "task": "Express xy with x + y and x² + y²."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used tangents, check that x + y = 1 − xy."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-14": {
+    "practiceCard": "subtract-swapped-equations",
+    "insight": "A root of f(f(x)) = x that is not a fixed point comes with a partner, and f swaps the two.",
+    "check": "f(2/3) = 4/9 − 2/3 − 4/9 = −2/3, and f(−2/3) = 2/3.",
+    "diagnostic": {
+      "question": "Which step in finding the difference of the roots needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the swap",
+          "task": "Say where f sends 2/3, if f(f(2/3)) = 2/3 but f(2/3) is not 2/3."
+        },
+        "starting": {
+          "label": "Solving for b and c",
+          "task": "Write the two equations and subtract them.",
+          "card": "subtract-swapped-equations"
+        },
+        "concept": {
+          "label": "Finding the difference of the roots",
+          "task": "Express |x₁ − x₂| with the discriminant.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you divided f(f(x)) − x by f(x) − x, check that the quotient is x² − 4/9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-15": {
+    "practiceCard": "roots-of-unity",
+    "insight": "The conjugate consists of the three other powers, so the sum and the product of the two are easy.",
+    "check": "The imaginary part sin(2π/7) + sin(4π/7) + sin(8π/7) is about 1.32, which is √7/2, so the sign is plus.",
+    "diagnostic": {
+      "question": "Which step in finding the value needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the conjugate",
+          "task": "Write the conjugates of z, z² and z⁴ as powers of z.",
+          "card": "roots-of-unity"
+        },
+        "concept": {
+          "label": "Building the quadratic",
+          "task": "Find the sum and the product of w and its conjugate.",
+          "card": "vietas-quadratic"
+        },
+        "carelessness": {
+          "label": "Expanding the product",
+          "task": "Reduce all nine exponents modulo 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your value with decimal approximations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-16": {
+    "practiceCard": "product-of-divisors",
+    "insight": "The positions of two divisors that multiply to N give the total number of divisors.",
+    "check": "d₂₀ = 2¹⁹ and d₂₂ = 2²¹, with product 2⁴⁰.",
+    "diagnostic": {
+      "question": "Which step in finding N modulo 7 needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing the divisors",
+          "task": "Say which divisor is the partner of the 20th when there are k divisors.",
+          "card": "product-of-divisors"
+        },
+        "concept": {
+          "label": "Using the number of divisors",
+          "task": "Say which numbers have exactly 41 divisors.",
+          "card": "number-of-divisors"
+        },
+        "carelessness": {
+          "label": "Reducing the power",
+          "task": "Find the remainders of 2, 4, 8 and 16 on division by 7."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the smaller case N = d₂ · d₄ with N even. Then N = 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-17": {
+    "practiceCard": "cubes-minus-3abc",
+    "insight": "On the plane the cubic surface becomes a sphere, because x² + y² + z² is constant there.",
+    "check": "The surface is a surface of revolution about the line x = y = z, and Q − s²/3 = 2(Q − p)/3 = 1 is the squared distance from this line.",
+    "diagnostic": {
+      "question": "Which step in finding the radius needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Factoring the cubic",
+          "task": "Factor x³ + y³ + z³ − 3xyz.",
+          "card": "cubes-minus-3abc"
+        },
+        "starting": {
+          "label": "Finding the sum of the squares",
+          "task": "Find x² + y² + z² from the two equations."
+        },
+        "concept": {
+          "label": "Cutting the sphere",
+          "task": "Find the distance from the origin to the plane, and then the radius of the circle.",
+          "card": "point-plane-distance"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the points of the circle with x = y and check their distance from (6, 6, 6)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-19": {
+    "practiceCard": "modular-inverse",
+    "insight": "Sort by the number of digits after 2022. Each case is one condition modulo 2021.",
+    "check": "382 · 2021 = 772022.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest N needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the product with place values",
+          "task": "Write a number that ends in 2022 with an unknown front part A."
+        },
+        "concept": {
+          "label": "Solving the congruence",
+          "task": "Find the inverse of 105 modulo 2021 with the Euclidean algorithm.",
+          "card": "modular-inverse"
+        },
+        "carelessness": {
+          "label": "Checking the other places",
+          "task": "Say why the block must also be tried with one or two digits after it.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Multiply your N by 2021 and find the block."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-20": {
+    "practiceCard": "trivial-inequality",
+    "insight": "The condition says that a square equals 4xy, so x and y can't have opposite signs.",
+    "check": "Positive solutions of the second condition exist, for example (1, 1, 4), but the first condition fails for them.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Completing a square",
+          "task": "Move terms so that one side is (x + y − z)².",
+          "card": "trivial-inequality"
+        },
+        "concept": {
+          "label": "Reading the signs",
+          "task": "Say what xy ≥ 0, yz ≥ 0 and zx ≥ 0 mean together."
+        },
+        "carelessness": {
+          "label": "Using the first condition",
+          "task": "Say why numbers of the same sign can't satisfy it unless they are all 0."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Think of √x, √y and √z: the condition says that one of them is the sum of the other two."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-21": {
+    "insight": "Look at the sequence e to the a sub n itself. Its steps approach 1.",
+    "check": "After 200,000 steps the ratio is 1.00004.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing the sequence",
+          "task": "Put b = e to the a, and write the rule for b."
+        },
+        "concept": {
+          "label": "Finding the step size",
+          "task": "Expand e to the power 1/b for large b."
+        },
+        "carelessness": {
+          "label": "From steps to the average",
+          "task": "Say why steps that tend to 1 make b divided by n tend to 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare with the differential equation y' = e to the −y, whose solution is ln(t + c)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-22": {
+    "insight": "The derivative of the equation is a perfect square, which leaves a simple differential equation.",
+    "check": "1/f(x) = 674 − x/3 becomes 0 at x = 2022, exactly where the problem stops.",
+    "diagnostic": {
+      "question": "Which step in finding 1/f(3) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Differentiating",
+          "task": "Differentiate both sides, using the chain rule on the left."
+        },
+        "recognition": {
+          "label": "Seeing the square",
+          "task": "Bring all terms to one side and factor."
+        },
+        "concept": {
+          "label": "Solving for 1/f",
+          "task": "Find the derivative of 1/f."
+        },
+        "carelessness": {
+          "label": "Finding the starting value",
+          "task": "Put x = 0 into the given equation."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your function in the differentiated equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-23": {
+    "practiceCard": "sfft",
+    "insight": "After factoring, the solutions are factor pairs with a condition modulo 5.",
+    "check": "The pairs (u, v) are (3, 1362828), (18, 227138) and (1348, 3033), which give a = 405, 408 and 674.",
+    "diagnostic": {
+      "question": "Which step in counting the solutions needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Factoring the equation",
+          "task": "Multiply by 5 so that the left side becomes a product.",
+          "card": "sfft"
+        },
+        "concept": {
+          "label": "Filtering modulo 5",
+          "task": "Say what remainder the factors must have, and check the divisors.",
+          "card": "choose-modulus"
+        },
+        "carelessness": {
+          "label": "Counting pairs once",
+          "task": "Say how a < b turns divisors into pairs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the small divisors of 2022² that leave remainder 3 on division by 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-24": {
+    "practiceCard": "farey-sequences",
+    "insight": "The mediant gives one n that works for all m. The narrowest gap, at m = 2021, shows that nothing smaller does.",
+    "check": "The smaller case with 2 and 3 in place of 2022 and 2023: m = 1 needs 1/2 < k/n < 2/3, and the least n is 5 = 2 + 3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest n needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the mediant",
+          "task": "Add the numerators and the denominators of the two fractions.",
+          "card": "farey-sequences"
+        },
+        "concept": {
+          "label": "Proving the bound",
+          "task": "Take the last m, subtract from 1, and compare with 1/2023 and 1/2022."
+        },
+        "carelessness": {
+          "label": "Checking j = 1",
+          "task": "Say why n can't lie between 2022 and 2023."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your answer with 3 and 4 in place of 2022 and 2023. Then n is 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-25": {
+    "insight": "Each odd integer gives a wedge of the square, and the wedge areas form a well-known series for π/4.",
+    "check": "(π − 1)/4 is about 0.535, and a simulation agrees. It is a little more than 5/12 = 0.417 from the first wedge.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the regions",
+          "task": "Draw the lines x/y = 1/2 and x/y = 3/2 in the unit square, and find the area between them."
+        },
+        "concept": {
+          "label": "Adding the wedges",
+          "task": "Find the area between the lines x/y = 5/2 and x/y = 7/2."
+        },
+        "recognition": {
+          "label": "Recognizing the series",
+          "task": "Write down the series of 1/1 − 1/3 + 1/5 − ... and its sum."
+        },
+        "carelessness": {
+          "label": "Treating the first wedge apart",
+          "task": "Say why the first wedge does not follow the pattern of the others."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the probability that the closest integer is even. It is (5 − π)/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-26": {
+    "insight": "The equation is like a swing with friction: the energy f² + f'² falls on both sides of x = 0.",
+    "check": "At 0, f''(0) = −f(0) = −2, so f has a local maximum there.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Building an energy",
+          "task": "Multiply the equation by 2f'(x) and look for a derivative."
+        },
+        "concept": {
+          "label": "Reading the sign",
+          "task": "Find the sign of x³ − x² + x for positive and for negative x."
+        },
+        "carelessness": {
+          "label": "From the energy to f",
+          "task": "Say why f² is at most V, and where equality holds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your maximum is reached at the point where the starting values are given."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-27": {
+    "practiceCard": "area-by-pieces",
+    "insight": "Two of the three pieces are symmetric about the same vertical line, so only the triangle pulls the center to the left.",
+    "check": "31/24 is about 1.29, a little to the left of 1.5, as the picture shows.",
+    "diagnostic": {
+      "question": "Which step in finding the center of mass needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Cutting the figure",
+          "task": "Cut the octagon into pieces whose areas and centers you know.",
+          "card": "area-by-pieces"
+        },
+        "concept": {
+          "label": "Weighting by area",
+          "task": "Average the three centers, each counted with its area.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Finding the centroid of the triangle",
+          "task": "Average the x-coordinates of A, B and H.",
+          "card": "centroid-division"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Do the same for the y-coordinate. It is 3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-29": {
+    "practiceCard": "space-diagonal",
+    "insight": "Three right angles at one corner: complete the tetrahedron to a box for R, and use the volume for r.",
+    "check": "The point (1/4, 1/4, 1/4) is 1/4 from the coordinate planes, and from the plane 2x + 2y + z = 2 it is (2 − 5/4)/3 = 1/4 as well.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Completing the box",
+          "task": "Say which box has these three edges, and find its space diagonal.",
+          "card": "space-diagonal"
+        },
+        "concept": {
+          "label": "Finding the inradius",
+          "task": "Write the volume as a sum of four pyramids with height r.",
+          "card": "insphere-radius"
+        },
+        "carelessness": {
+          "label": "Finding the slanted face",
+          "task": "Find the area of the face opposite the origin.",
+          "card": "de-guas-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Find the center of the sphere through the four points. It is (1/2, 1/2, 1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2022-columbus-state-tournament-30": {
+    "insight": "Build the stack from the top down: the bricks so far act like one body that balances on the next edge.",
+    "check": "The whole overhang is 1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6 = 2.45, more than the length of a brick.",
+    "diagnostic": {
+      "question": "Which step in finding the overhang needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Starting at the top",
+          "task": "Say how far one brick can stick out over the one below it."
+        },
+        "concept": {
+          "label": "Finding the common center of mass",
+          "task": "Find the center of mass of the two top bricks, measured from the edge of the second."
+        },
+        "carelessness": {
+          "label": "Counting the bricks",
+          "task": "Count the bricks in the figure and the overhangs between them."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the second overhang by balancing two bricks on the third. It is 1/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-1": {
+    "insight": "Add up each color separately.",
+    "check": "The stripes alternate, beginning and ending with white: 6 white and 5 black.",
+    "diagnostic": {
+      "question": "Which step in finding the length needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Grouping by color",
+          "task": "Find the total length of the white segments."
+        },
+        "carelessness": {
+          "label": "Multiplying by 1.5",
+          "task": "Write 6 · 1.5 as 6 and a half of 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer by adding the segments one after the other."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-2": {
+    "practiceCard": "similar-figures-ratios",
+    "insight": "The quotient of area and circumference is half the radius, so only the new radius is needed.",
+    "check": "The new area is 16π and the new circumference 8π.",
+    "diagnostic": {
+      "question": "Which step in finding the quotient needs practice?",
+      "choices": {
+        "concept": {
+          "label": "From area to radius",
+          "task": "Say what happens to the radius when the area is multiplied by 4.",
+          "card": "similar-figures-ratios"
+        },
+        "carelessness": {
+          "label": "Using the radius, not the diameter",
+          "task": "Find the radius of a circle with diameter 4.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Simplify area over circumference with r before putting in a number."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-3": {
+    "insight": "Put the result of the bracket in the first place of the second operation.",
+    "check": "The other way of bracketing gives a different value: 5 ⊘ 7 = 3 and 3 ⊘ 3 = 3.",
+    "diagnostic": {
+      "question": "Which step in evaluating the expression needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the definition",
+          "task": "Say which of the two numbers is doubled."
+        },
+        "carelessness": {
+          "label": "Keeping the order",
+          "task": "Compute 3 ⊘ 5 and 5 ⊘ 3 and compare."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the whole expression without the symbol: 2(2 · 3 − 5) − 7."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-4": {
+    "insight": "Compute a few steps before you worry about 2026 of them.",
+    "check": "A number stays the same when n² − n = n, which means n = 0 or n = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Trying the first steps",
+          "task": "Find the numbers after 1, 2 and 3 minutes."
+        },
+        "carelessness": {
+          "label": "Subtracting a negative number",
+          "task": "Compute (−1)² − (−1)."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Start with 1 instead, and say what happens. It becomes 0 and stays there."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-5": {
+    "practiceCard": "counting-blocks",
+    "insight": "Letters that must stay together act like a single letter.",
+    "check": "The six are BMMT, BTMM, MMBT, MMTB, TBMM and TMMB.",
+    "diagnostic": {
+      "question": "Which step in counting the orders needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Gluing the M's",
+          "task": "Say how many objects are to be ordered when MM is one block.",
+          "card": "counting-blocks"
+        },
+        "carelessness": {
+          "label": "Not doubling",
+          "task": "Say whether swapping the two M's gives a new order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count all orders of the letters, 12, and those with the M's apart, 6."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-6": {
+    "practiceCard": "pythagorean-theorem",
+    "insight": "The outer square gives the sum of the sides and the hole gives their difference.",
+    "check": "Areas: 4 · 48 + 4 = 196 = 14².",
+    "diagnostic": {
+      "question": "Which step in finding the diagonal needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the figure",
+          "task": "Write the sides of the large square and of the hole with a and b."
+        },
+        "concept": {
+          "label": "Finding the diagonal",
+          "task": "Use the right triangle in one rectangle.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use areas instead: find ab from 14² − 2², and then a² + b²."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-7": {
+    "practiceCard": "percent-change",
+    "insight": "The question asks only for the sum, and adding the equations gives both dishes the same factor.",
+    "check": "Subtracting gives 0.10(r − s) = 0.60, so r − s = 6, s = 20 and r = 26. Then 23 + 32.50 = 55.50.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the two bills",
+          "task": "Write the first evening with 15% and 25% tips.",
+          "card": "percent-change"
+        },
+        "recognition": {
+          "label": "Adding the equations",
+          "task": "Say what the coefficients of s and r are after adding.",
+          "card": "add-all-equations"
+        },
+        "carelessness": {
+          "label": "Dividing decimals",
+          "task": "Compute 110.40 divided by 2.40."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you found both prices, check them in the second equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-8": {
+    "practiceCard": "difference-of-squares",
+    "insight": "Equal squares mean equal numbers or opposite numbers, so there are two cases.",
+    "check": "x = 19: 4 · 900 = 9 · 400. x = −5: 4 · 36 = 9 · 16.",
+    "diagnostic": {
+      "question": "Which step in finding the solutions needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing two squares",
+          "task": "Write both sides as squares of a linear expression.",
+          "card": "difference-of-squares"
+        },
+        "carelessness": {
+          "label": "Taking both signs",
+          "task": "Say which solution is lost when you only take the root with plus."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Expand everything and use the sum of the roots of the quadratic 5x² − 70x − 475 = 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-9": {
+    "practiceCard": "fundamental-theorem-arithmetic",
+    "insight": "Fewer digits come first, then a small first digit.",
+    "check": "3 · 5 · 8 = 120. The other sets of three digits are 4, 5, 6 with 456 and none with 1 or 2.",
+    "diagnostic": {
+      "question": "Which step in finding the number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the number of digits",
+          "task": "Find the greatest product of two digits."
+        },
+        "concept": {
+          "label": "Splitting 120 into digits",
+          "task": "Say which digits can contain the prime factor 5.",
+          "card": "fundamental-theorem-arithmetic"
+        },
+        "carelessness": {
+          "label": "Testing small first digits",
+          "task": "Say why the first digit can't be 1 or 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List all sets of three digits with the product 120."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-10": {
+    "practiceCard": "time-per-leg",
+    "insight": "A trip with two boxes may take twice as long as a trip with one. The way back is part of the trip.",
+    "check": "With two boxes the way there takes 25/21 = 1.19 and the way back 0.36, together 1.55. Two single trips take 2 · 0.774 = 1.55.",
+    "diagnostic": {
+      "question": "Which step in finding the speed needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the time of a round trip",
+          "task": "Write the time for a trip with one box and the walk back.",
+          "card": "time-per-leg"
+        },
+        "recognition": {
+          "label": "Comparing the numbers of trips",
+          "task": "Say how many trips are needed for 10 boxes in each way."
+        },
+        "carelessness": {
+          "label": "Turning the time into a speed",
+          "task": "Say how v follows from 1/v = 25/21."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Choose a convenient distance, such as 8.4 miles, and compute all times."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-11": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Drift is linear, so it respects midpoints: the two diagonals have equal sums.",
+    "check": "The other two possible values are 8 + 25 − 11 = 22 and 8 + 11 − 25 = −6.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest drift needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the diagonals",
+          "task": "Say how the drifts of opposite corners are related.",
+          "card": "parallelogram-vertices"
+        },
+        "starting": {
+          "label": "Choosing the opposite corner",
+          "task": "List the three possible values for the fourth corner."
+        },
+        "carelessness": {
+          "label": "Checking that a square exists",
+          "task": "Find perpendicular sides of equal length with drifts 3 and 17."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the rule on the square (0,0), (1,0), (1,1), (0,1)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-12": {
+    "practiceCard": "periodic-sequences",
+    "insight": "Look for a moment when the same player faces a multiple of 12 again.",
+    "check": "The 97th term is 192, and then come 195, 196 and 198.",
+    "diagnostic": {
+      "question": "Which step in finding the 100th number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Continuing the list",
+          "task": "Write the first 13 terms, and mark who writes each."
+        },
+        "recognition": {
+          "label": "Finding the repeating block",
+          "task": "Say after how many terms the pattern starts again, and by how much the numbers grow.",
+          "card": "periodic-sequences"
+        },
+        "carelessness": {
+          "label": "Counting the places",
+          "task": "Say which place in the block the 100th term has."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your rule on the 10th term, which is 18."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-13": {
+    "practiceCard": "triangular-numbers",
+    "insight": "After the division the numerator is smaller, and each factor of the denominator gives its own condition.",
+    "check": "m = 13: T(15) + T(17) = 120 + 153 = 273 = 3 · 91, and T(13) = 91.",
+    "diagnostic": {
+      "question": "Which step in finding all m needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing the quotient",
+          "task": "Use the formula for T and cancel the 2.",
+          "card": "triangular-numbers"
+        },
+        "concept": {
+          "label": "Splitting off the whole part",
+          "task": "Write the numerator as 2m(m + 1) plus a rest.",
+          "card": "reduce-divisibility-constant"
+        },
+        "carelessness": {
+          "label": "Combining the conditions",
+          "task": "List the m with m | 26 and check m + 1 | 14 for each."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your values of m in the original fraction."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-14": {
+    "practiceCard": "burnsides-lemma",
+    "insight": "A 2 × 3 grid turned by 90° becomes a 3 × 2 grid, so only the half turn counts.",
+    "check": "The 12 other colorings form 6 pairs, and 6 + 3 = 9.",
+    "diagnostic": {
+      "question": "Which step in counting the colorings needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the rotations",
+          "task": "Say which turns bring the grid back to itself."
+        },
+        "concept": {
+          "label": "Counting unchanged colorings",
+          "task": "Find the colorings that a half turn leaves unchanged.",
+          "card": "burnsides-lemma"
+        },
+        "carelessness": {
+          "label": "Not dividing 15 by 2",
+          "task": "Say why some colorings have no partner."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the nine colorings."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-15": {
+    "practiceCard": "casework-method",
+    "insight": "Fix the first row by renaming the digits. After that, one choice in the second row decides everything.",
+    "check": "There are 288 ordinary 4 × 4 solutions, 12 for each first row, and 2 of these 12 are super.",
+    "diagnostic": {
+      "question": "Which step in counting the grids needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Fixing the first row",
+          "task": "Say why the count for each first row is the same, and how many first rows there are."
+        },
+        "concept": {
+          "label": "Following a diagonal",
+          "task": "With the first row 1 2 3 4 and a 4 on the diagonal in row 2, find the rest of that diagonal.",
+          "card": "casework-method"
+        },
+        "carelessness": {
+          "label": "Checking both diagonals",
+          "task": "Check rows, columns, blocks and both diagonals of your grids."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the two grids above against your list."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-16": {
+    "practiceCard": "wlog-symmetry",
+    "insight": "Compare the greatest number with the greatest difference. They are equal only when the smallest number is 0.",
+    "check": "(5, 5, 0) has the differences 0, 5, 5.",
+    "diagnostic": {
+      "question": "Which step in counting the triples needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Putting the numbers in order",
+          "task": "Name them x ≥ y ≥ z and write the three differences without absolute values.",
+          "card": "wlog-symmetry"
+        },
+        "recognition": {
+          "label": "Comparing the greatest entries",
+          "task": "Say which difference is the greatest, and what it must equal."
+        },
+        "carelessness": {
+          "label": "Counting the orders",
+          "task": "Count the orders of k, k, 0, and treat k = 0 apart.",
+          "card": "casework-method"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the triples with sum at most 6. There are 10."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-17": {
+    "practiceCard": "tangent-chord-angle",
+    "insight": "P is the circle around triangle ABD and O the circle around ABC. If these triangles are similar, the ratio of the radii is a ratio of sides.",
+    "check": "The radii are 16/3 and 16/√3.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the angles",
+          "task": "Use the tangent-chord angle at C and the right angle between the tangent and AB.",
+          "card": "tangent-chord-angle"
+        },
+        "concept": {
+          "label": "Locating D",
+          "task": "Find CD from the right triangle CED, and then AD and BD."
+        },
+        "recognition": {
+          "label": "Comparing the two triangles",
+          "task": "Find the angles of triangle ABD, and match its sides with those of ABC.",
+          "card": "similar-figures-ratios"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you used the law of sines, check that both radii are side over twice the sine of the opposite angle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-18": {
+    "practiceCard": "bijection-method",
+    "insight": "One of the two ends is always 1, so only the parity of the other end matters.",
+    "check": "Check with 7 numbers: 62 mountainous permutations, of which 42 have an odd sum, about 0.677.",
+    "diagnostic": {
+      "question": "Which step in finding the fraction needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Describing it by a subset",
+          "task": "Say what decides the permutation once the 10 is placed.",
+          "card": "bijection-method"
+        },
+        "starting": {
+          "label": "Finding the ends",
+          "task": "Say which numbers stand first and last."
+        },
+        "concept": {
+          "label": "Counting for each k",
+          "task": "Count the permutations whose ends are 1 and 4.",
+          "card": "geometric-series"
+        },
+        "carelessness": {
+          "label": "Excluding empty sides",
+          "task": "Say why 2 must be subtracted from 2 to the 9th."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your method for the set 1 to 4, where 4 of the 6 mountainous permutations have an odd sum."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-19": {
+    "practiceCard": "tangency-condition",
+    "insight": "The tangent of slope c at the first parabola touches it on the y-axis, so its equation can be written down at once.",
+    "check": "For c = 0 and d = 4 the parabolas are y = x² + 4 and y = −x² + 4x. The line y = 4 touches both, at x = 0 and x = 2.",
+    "diagnostic": {
+      "question": "Which step in finding c − d needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the tangent of slope c",
+          "task": "Find the point of the first parabola where the slope is c."
+        },
+        "recognition": {
+          "label": "Turning tangency into one solution",
+          "task": "Say what the equation for the common points must satisfy.",
+          "card": "tangency-condition"
+        },
+        "concept": {
+          "label": "Using the discriminant",
+          "task": "Write the discriminant with c − d.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your answer with c = 0 and d = 4, and draw the parabolas."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2026-bmmt-individual-20": {
+    "practiceCard": "inscribed-angle-theorem",
+    "insight": "The two angles of 60° make ACE equilateral with D in the middle of an arc. Then everything can be measured along CE and AE.",
+    "check": "Coordinates with radius 12 give AG = 12.9427, which is 9√3 − √7.",
+    "diagnostic": {
+      "question": "Which step in finding AG needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Reading the arcs",
+          "task": "Find the arcs AC, CE, CD and DE.",
+          "card": "inscribed-angle-theorem"
+        },
+        "recognition": {
+          "label": "Finding the radius",
+          "task": "Find two similar triangles with the common angle at D.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Finding F on CE",
+          "task": "Use the power of F for the chords BD and CE.",
+          "card": "power-of-a-point"
+        },
+        "carelessness": {
+          "label": "Choosing the longer part",
+          "task": "Say whether F is closer to C or to E."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Place the circle in coordinates with A = (12, 0) and D = (−12, 0), and check your answer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };
