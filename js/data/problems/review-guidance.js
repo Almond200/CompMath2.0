@@ -36463,5 +36463,2262 @@ window.MATH_REVIEW_GUIDANCE = {
         }
       }
     }
+  },
+  "2017-bmt-analysis-1": {
+    "practiceCard": "averages-to-totals",
+    "insight": "To give as many students as possible a 7, give the others as little as possible.",
+    "check": "Four 7s and six 1s already add up to 34.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "From the average to the total",
+          "task": "Find the sum of all ten scores.",
+          "card": "averages-to-totals"
+        },
+        "recognition": {
+          "label": "Using the lowest scores",
+          "task": "Find the smallest total with k scores of 7."
+        },
+        "carelessness": {
+          "label": "Showing that 3 works",
+          "task": "Write down ten scores with three 7s and the right sum."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Give everyone 1 point first, and count how many points are left to hand out."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-2": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Both powers can be written with 3 to the x, and that leaves a quadratic.",
+    "check": "x = 1: 3 − 1 = 2. For 3 to the x equal to 6: 6 − 36/9 = 2.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Substituting",
+          "task": "Write 9 to the power x − 1 with u, where u is 3 to the x.",
+          "card": "substitute-repeated-block"
+        },
+        "concept": {
+          "label": "Dividing by the right number",
+          "task": "Say what the −1 in the exponent does to a power of 9.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Going back to x",
+          "task": "Solve 3 to the x equal to 6."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put your solutions into the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-3": {
+    "practiceCard": "odd-even-functions",
+    "insight": "Test the symmetry of the function before you look for an antiderivative.",
+    "check": "x³ changes its sign with x, and cos(x²) does not.",
+    "diagnostic": {
+      "question": "Which step in finding the integral needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Checking for symmetry",
+          "task": "Compare the values of the function at x and at −x.",
+          "card": "odd-even-functions"
+        },
+        "carelessness": {
+          "label": "Checking the interval",
+          "task": "Say why the symmetry helps on the interval from −9 to 9 but not from 0 to 9."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "If you integrated by parts, check that your antiderivative has the same value at 9 and at −9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-4": {
+    "practiceCard": "arithmetico-geometric",
+    "insight": "Doubling and subtracting lowers the degree of the numerators by one each time.",
+    "check": "The first ten terms add up to about 5.86.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Doubling and subtracting",
+          "task": "Write 2S − S with the terms lined up by denominators.",
+          "card": "arithmetico-geometric"
+        },
+        "concept": {
+          "label": "Finding the simpler sum",
+          "task": "Find 1/2 + 2/4 + 3/8 + ...."
+        },
+        "carelessness": {
+          "label": "Lining up the terms",
+          "task": "Write the first three terms of 2S under the first three terms of S."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your value with the first ten terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-5": {
+    "practiceCard": "absolute-value-rules",
+    "insight": "An absolute value equation has exactly one solution only when its right side is 0.",
+    "check": "For y = 4: x = 1 gives |0 − 4| = 4, and x = 9 and x = −7 give |8 − 4| = 4.",
+    "diagnostic": {
+      "question": "Which step in finding y needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Removing the outer bars",
+          "task": "Write the two equations for |x − 1|.",
+          "card": "absolute-value-rules"
+        },
+        "recognition": {
+          "label": "Counting solutions",
+          "task": "Say how many solutions |x − 1| = c has for c > 0, c = 0 and c < 0."
+        },
+        "carelessness": {
+          "label": "Using the graph",
+          "task": "Sketch the graph of the left side and find the height of its middle peak.",
+          "card": "abs-value-graphing"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the solutions for y = 0, 2, 4 and 5."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-6": {
+    "practiceCard": "root-transformations",
+    "insight": "The sum of the three numbers never changes, so each step is the same simple rule for every root.",
+    "check": "The new roots add up to 36 − 32 = 4, as they should.",
+    "diagnostic": {
+      "question": "Which step in finding the coefficient needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the simple rule",
+          "task": "Write x − y + z with the sum x + y + z."
+        },
+        "starting": {
+          "label": "Applying it three times",
+          "task": "Follow one root r through three steps.",
+          "card": "root-transformations"
+        },
+        "concept": {
+          "label": "Using Vieta's formulas",
+          "task": "Read off the sum and the pair sum of the roots of the given cubic.",
+          "card": "vietas-general"
+        },
+        "carelessness": {
+          "label": "Counting the pairs",
+          "task": "Say how often each root occurs in the three pair products."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your new roots numerically: their sum must be 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-7": {
+    "practiceCard": "partial-fractions",
+    "insight": "The signs keep the split fractions from cancelling. They add up instead, to the series for π/4.",
+    "check": "The first terms −1/3 + 1/15 − 1/35 are about −0.295, and (2 − π)/4 is about −0.285.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting the fraction",
+          "task": "Write 1/((2k − 1)(2k + 1)) as a difference.",
+          "card": "partial-fractions"
+        },
+        "recognition": {
+          "label": "Recognizing the series",
+          "task": "Name the sum of 1 − 1/3 + 1/5 − 1/7 + ...."
+        },
+        "carelessness": {
+          "label": "Keeping the signs",
+          "task": "Write out the first three terms of both series."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compare your value with the sum of the first four terms."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-9": {
+    "practiceCard": "generating-function-method",
+    "insight": "Sort the pairs by their common remainder. That gives M as one short fraction, and the limit is then an expansion near t = 1.",
+    "check": "P(1) = 0, as it must be: for n = 1 every pair counts and M is exactly 1/(1 − t)².",
+    "diagnostic": {
+      "question": "Which step in finding P(0) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Building the generating function",
+          "task": "Write a and b with a common remainder r.",
+          "card": "generating-function-method"
+        },
+        "concept": {
+          "label": "Adding the series",
+          "task": "Add the powers of t for the multiples of n, and then for r.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Expanding near 1",
+          "task": "Put t = e to the −s, and find the terms up to the constant one."
+        },
+        "carelessness": {
+          "label": "Checking with n = 1",
+          "task": "Say what M(t) is when n = 1, and what P(1) must be."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check P(2) by partial fractions: it is 1/4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-analysis-10": {
+    "practiceCard": "double-summation",
+    "insight": "Harmonic numbers are sums themselves. Writing them out and swapping the sums leaves only binomial coefficients.",
+    "check": "For N = 2: −2 · 1 + 1 · 3/2 = −1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Swapping the sums",
+          "task": "Write H as a sum over k and say which n go with a fixed k.",
+          "card": "double-summation"
+        },
+        "concept": {
+          "label": "Collapsing the inner sum",
+          "task": "Use Pascal's identity on each term.",
+          "card": "pascals-identity"
+        },
+        "carelessness": {
+          "label": "Using the alternating row sum",
+          "task": "Say what the alternating sum of a row of Pascal's triangle is, and which term is missing here.",
+          "card": "binomial-row-sums"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula with N = 1, 2 and 3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-1": {
+    "practiceCard": "basic-probability",
+    "insight": "The first sock can be any color. Only the second one has to match.",
+    "check": "Counting pairs gives the same: 9 · 10 / 990 = 1/11.",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Fixing the first sock",
+          "task": "Say how many socks are left, and how many of them match.",
+          "card": "basic-probability"
+        },
+        "carelessness": {
+          "label": "Removing the first sock",
+          "task": "Say why the numbers are 4 and 44, not 5 and 45."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count all pairs of socks and the pairs of equal color."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-2": {
+    "practiceCard": "constructive-counting",
+    "insight": "Four years and three rounds: exactly one round is repeated.",
+    "check": "Inclusion-exclusion gives 81 − 3 · 16 + 3 = 36.",
+    "diagnostic": {
+      "question": "Which step in counting the choices needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the pattern",
+          "task": "Say how often each round is taken.",
+          "card": "constructive-counting"
+        },
+        "concept": {
+          "label": "Choosing the two years",
+          "task": "Count the pairs of years that can share a round.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Counting each plan once",
+          "task": "Say why choosing three different years for the three rounds first, and then filling the last year, counts some plans twice."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count all 81 plans, and take away those that miss a round."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-3": {
+    "practiceCard": "number-of-divisors",
+    "insight": "Seven proper divisors and the number itself make eight divisors.",
+    "check": "The proper divisors of 24 are 1, 2, 3, 4, 6, 8 and 12.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest number needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting all divisors",
+          "task": "Say how many divisors the number has when it is counted too.",
+          "card": "number-of-divisors"
+        },
+        "concept": {
+          "label": "Listing the forms",
+          "task": "Write 8 as a product in all ways, and turn each into exponents.",
+          "card": "exponent-tracking"
+        },
+        "carelessness": {
+          "label": "Comparing the smallest numbers",
+          "task": "Find the smallest number of each form."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the divisors of your answer."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-4": {
+    "practiceCard": "divisibility-rules",
+    "insight": "More digits make a bigger number, so drop as few digits as possible.",
+    "check": "9531 = 9 · 1059.",
+    "diagnostic": {
+      "question": "Which step in finding the greatest multiple needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using the digit sum",
+          "task": "Say which digit sums a multiple of 9 can have.",
+          "card": "divisibility-rules"
+        },
+        "starting": {
+          "label": "Dropping a digit",
+          "task": "Find which digit to leave out so that the sum becomes 18."
+        },
+        "carelessness": {
+          "label": "Ordering the digits",
+          "task": "Say in which order the digits give the greatest number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide your answer by 9."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-5": {
+    "practiceCard": "recursive-counting",
+    "insight": "Ask whether the last number is in the subset. This leads back to two smaller cases.",
+    "check": "By size: 1 + 9 + 28 + 35 + 15 + 1 = 89.",
+    "diagnostic": {
+      "question": "Which step in counting the subsets needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Splitting by the last number",
+          "task": "Count the subsets with 9 and those without 9.",
+          "card": "recursive-counting"
+        },
+        "carelessness": {
+          "label": "Counting the empty set",
+          "task": "Say whether the empty set counts, and find the first two values."
+        },
+        "concept": {
+          "label": "Counting by size",
+          "task": "Count the subsets with exactly 3 numbers and no two neighbors.",
+          "card": "non-adjacent-selection"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "List the subsets for {1, 2, 3} and compare with your formula."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-6": {
+    "practiceCard": "tree-basics",
+    "insight": "Repeating the function always leads to 1, so its arrows form a tree with root 1.",
+    "check": "With S = {1, 2, 3} and f² there are 3 functions, and 3 to the power 1 is 3.",
+    "diagnostic": {
+      "question": "Which step in counting the functions needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Drawing arrows",
+          "task": "Draw the arrows from s to f(s) for one such function.",
+          "card": "tree-basics"
+        },
+        "starting": {
+          "label": "Finding f(1)",
+          "task": "Say why f(1) must be 1."
+        },
+        "concept": {
+          "label": "Counting trees",
+          "task": "State Cayley's formula, and say what the number is for 6 points.",
+          "card": "cayleys-formula"
+        },
+        "carelessness": {
+          "label": "Checking the number of steps",
+          "task": "Say why the exponent 5 excludes no tree on 6 points."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the functions for {1, 2, 3} by hand."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-9": {
+    "practiceCard": "indicator-variables",
+    "insight": "Read the fourth power as a count of lists of four balls. Then expected values just add up.",
+    "check": "The same method gives 1 for b and 2 for b², the first two Bell numbers.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reading the power as a count",
+          "task": "Say what b² counts, and split it by whether the two balls are equal.",
+          "card": "indicator-variables"
+        },
+        "starting": {
+          "label": "Finding the probability",
+          "task": "Say how likely it is that k given balls are all in the box."
+        },
+        "concept": {
+          "label": "Splitting four places into groups",
+          "task": "Find the number of ways to split 4 places into 2 groups.",
+          "card": "stirling-bell"
+        },
+        "carelessness": {
+          "label": "Taking the limit",
+          "task": "Say what n(n − 1)/n² tends to."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the limit for b² in both ways."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-discrete-math-10": {
+    "practiceCard": "double-summation",
+    "insight": "The floor counts multiples, so the sum can be rearranged by those multiples.",
+    "check": "With 4 in place of 64 the sum is −4 + 2 − 2 + 2 = −2, and 10 − 2 · (1 + 1 + 3 + 1) = −2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Rearranging by multiples",
+          "task": "Say what the floor of 64/n counts.",
+          "card": "double-summation"
+        },
+        "concept": {
+          "label": "Adding φ over divisors",
+          "task": "State the sum of φ(d) over all divisors d of m.",
+          "card": "totient-divisor-sum"
+        },
+        "starting": {
+          "label": "Separating odd and even divisors",
+          "task": "Express the sum over the odd divisors with the largest odd divisor of m."
+        },
+        "carelessness": {
+          "label": "Adding the largest odd divisors",
+          "task": "Find the sum of the largest odd divisors of 1 to 8. It is 22.",
+          "card": "largest-odd-divisor-sum"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your formula with 4 or 8 in place of 64."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-geometry-1": {
+    "practiceCard": "polygon-angle-sums",
+    "insight": "Exterior angles always add up to 360°, which is easier to bound than the interior angles.",
+    "check": "325 + 35 = 360.",
+    "diagnostic": {
+      "question": "Which step in finding the largest n needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing to exterior angles",
+          "task": "Say what the exterior angles of a convex polygon add up to.",
+          "card": "polygon-angle-sums"
+        },
+        "concept": {
+          "label": "Finding the smallest sum",
+          "task": "Add the first n positive whole numbers.",
+          "card": "arithmetic-series"
+        },
+        "carelessness": {
+          "label": "Showing that 26 works",
+          "task": "Find 26 different whole numbers with the sum 360."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the same problem with interior angles: they are at most 179, 178, 177 and so on."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-geometry-2": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "The given triangle is the midpoint triangle of the one we want.",
+    "check": "The three points are (1, −3), (−3, 3) and (3, 9), and the shoelace formula gives 30.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the fourth points",
+          "task": "Find the point opposite (0, 6) in a parallelogram.",
+          "card": "parallelogram-vertices"
+        },
+        "recognition": {
+          "label": "Comparing the triangles",
+          "task": "Say where the given points lie on the sides of the new triangle."
+        },
+        "concept": {
+          "label": "Computing the area",
+          "task": "Find the area of the triangle with the given points.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area of the big triangle from its coordinates."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-geometry-3": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The square and the hexagon share a diagonal. Only two small corners of the square stick out.",
+    "check": "The value is about 0.634, against 2.598 for the hexagon and 2 for the square.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the square",
+          "task": "Find the area of a square with diagonal 2."
+        },
+        "concept": {
+          "label": "Finding the corners that stick out",
+          "task": "Find the distance from the center to a side of the hexagon.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Subtracting the right areas",
+          "task": "Say why the answer is not simply the hexagon minus the square.",
+          "card": "regular-polygon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put the center at the origin and find where the square crosses the line y = √3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-geometry-4": {
+    "practiceCard": "casework-method",
+    "insight": "No coordinate can be larger than 3, and large entries leave little room for the others.",
+    "check": "The same method with 2 coordinates gives 29, the number of lattice points in a circle of radius 3.",
+    "diagnostic": {
+      "question": "Which step in counting the points needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Sorting the cases",
+          "task": "Say how many entries can be 3 and how many can be 2.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Counting one case",
+          "task": "Count the points with exactly two entries of absolute value 2.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Including the inside",
+          "task": "Say why sums of squares below 9 count as well."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method in the plane: there are 29 points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-geometry-7": {
+    "practiceCard": "axis-stretch-area",
+    "insight": "A stretch multiplies all areas by the same factor, so the ellipse can be replaced by a circle.",
+    "check": "The general formula is 3√3/4 times the product of the half axes: 3√3/4 · 12 = 9√3.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Stretching to a circle",
+          "task": "Say by which factor areas change when the ellipse becomes a circle.",
+          "card": "axis-stretch-area"
+        },
+        "concept": {
+          "label": "Finding the area in the circle",
+          "task": "Find the area of an equilateral triangle in a circle of radius 4.",
+          "card": "trig-area-circumradius"
+        },
+        "carelessness": {
+          "label": "Stretching back",
+          "task": "Say whether to multiply by 3/4 or by 4/3."
+        },
+        "timing": {
+          "label": "Justifying the equilateral triangle",
+          "task": "Say why equal angles give the largest product of sines.",
+          "card": "jensens-inequality"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that a triangle with a horizontal base at y = −2 and its top at (0, 4) has your area."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2017-bmt-geometry-10": {
+    "practiceCard": "sphere-formulas",
+    "insight": "The area of a zone depends only on its height, measured along the axis of the sphere.",
+    "check": "The value is about 0.94. Wyoming is a little smaller, because it is farther north.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using zones",
+          "task": "State the area of the part of a sphere between two parallel planes.",
+          "card": "sphere-formulas"
+        },
+        "concept": {
+          "label": "Finding the heights",
+          "task": "Find the height of latitude 41° above the plane of the equator."
+        },
+        "carelessness": {
+          "label": "Cancelling the common factors",
+          "task": "Say why the width in longitude and R do not matter."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate the ratio by the width of the middle parallels: cos 43° divided by cos 39°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-1": {
+    "practiceCard": "binomial-theorem",
+    "insight": "The two cubes are neighbors, so expanding with 1000 cancels the big part.",
+    "check": "The factored form gives the same: 1 · (1001² + 1001 · 1000 + 1000²) = 1002001 + 1001000 + 1000000.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Writing 1001 as 1000 + 1",
+          "task": "Expand (n + 1)³.",
+          "card": "binomial-theorem"
+        },
+        "carelessness": {
+          "label": "Placing the digits",
+          "task": "Add 3000000, 3000 and 1 with the places lined up."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the formula with 11³ − 10³ = 331."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-2": {
+    "practiceCard": "log-rules",
+    "insight": "The logarithm of a power is a product. Powers of 2 make both logarithms whole numbers.",
+    "check": "2 to the 16th has logarithm 16, and 16² = 256 has logarithm 8.",
+    "diagnostic": {
+      "question": "Which step in solving the system needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the power rule",
+          "task": "Write both equations without exponents inside the logarithm.",
+          "card": "log-rules"
+        },
+        "recognition": {
+          "label": "Trying powers of 2",
+          "task": "Say which x go with y = 2, 4 and 16."
+        },
+        "carelessness": {
+          "label": "Keeping the order",
+          "task": "Put your pair into both equations and see which is x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your pair in the original equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-3": {
+    "practiceCard": "relative-motion",
+    "insight": "Use the speed over the ground to find the time, and his running speed to find the distance along the train.",
+    "check": "3/20 = 0.15 mile is less than the length of the train, so he does not reach the front.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the way over the ground",
+          "task": "Say where Steve is when the front enters the tunnel, and where he leaves it."
+        },
+        "concept": {
+          "label": "Adding the speeds",
+          "task": "Find Steve's speed over the ground.",
+          "card": "relative-motion"
+        },
+        "carelessness": {
+          "label": "Using the right speed",
+          "task": "Say which speed gives the distance along the train.",
+          "card": "several-rates"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "In the same time the train moves 1.35 miles. Add Steve's 0.15 and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-4": {
+    "practiceCard": "geometric-series",
+    "insight": "The last term gives a power of r, and the difference then becomes a linear equation.",
+    "check": "12 + 192 + 3072 + 49152 − (3 + 48 + 768 + 12288) = 52428 − 13107 = 39321.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Adding every other term",
+          "task": "Write the sum of the even indexed terms as a geometric series.",
+          "card": "geometric-series"
+        },
+        "recognition": {
+          "label": "Using the last term",
+          "task": "Find r to the power 2m − 1 from the second condition."
+        },
+        "concept": {
+          "label": "Solving for r",
+          "task": "Replace r to the power 2m, and solve the linear equation."
+        },
+        "carelessness": {
+          "label": "Checking the number of terms",
+          "task": "Say which power of 4 is 16384, and whether the exponent is odd."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write out all 8 terms and check both conditions."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-5": {
+    "practiceCard": "reduction-identities",
+    "insight": "Pair the first term with the last. The tangents of the two angles are reciprocals.",
+    "check": "The average of the 89 terms is exactly 1/2.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Pairing the terms",
+          "task": "Write tan 89° with tan 1°.",
+          "card": "reduction-identities"
+        },
+        "concept": {
+          "label": "Adding one pair",
+          "task": "Simplify the sum of the two fractions.",
+          "card": "fx-pairing"
+        },
+        "carelessness": {
+          "label": "Counting the pairs",
+          "task": "Say which term has no partner, and find its value."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the same with only 30°, 45° and 60°. The sum is 3/2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-7": {
+    "practiceCard": "comparing-coefficients",
+    "insight": "The coefficient of x² is a sum over pairs, which follows from the sum and the sum of the squares.",
+    "check": "For (1 − x)²(1 + 2x)² the formula gives (4 − 10)/2 = −3, and (1 + x − 2x²)² has 1 − 4 = −3.",
+    "diagnostic": {
+      "question": "Which step in finding the coefficient needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing linear factors",
+          "task": "Say how x² can arise when all brackets are multiplied out.",
+          "card": "comparing-coefficients"
+        },
+        "starting": {
+          "label": "Using sum and squares",
+          "task": "Write the sum over pairs with the sum and the sum of squares.",
+          "card": "two-variable-identities"
+        },
+        "carelessness": {
+          "label": "Counting each factor twice",
+          "task": "Find the sum of all 22 numbers and of their squares."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test your method with the first two squares only."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-8": {
+    "insight": "The series has a short closed form, and then the limit is a form of the one that defines e.",
+    "check": "At x = 0.01 the value is about 7.46, and e² is about 7.39.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the series",
+          "task": "Multiply 1 + 2x + 3x² + ... by 1 − x twice."
+        },
+        "concept": {
+          "label": "Taking the logarithm",
+          "task": "Find the limit of ln(1 − x) divided by x."
+        },
+        "carelessness": {
+          "label": "Going back from the logarithm",
+          "task": "Say what the limit is when its logarithm tends to 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check numerically with x = 0.01."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-analysis-10": {
+    "practiceCard": "generalized-binomial-series",
+    "insight": "Central binomial coefficients are the coefficients of a power of 1 − 4z with exponent −1/2.",
+    "check": "The first terms 1 − 1/4 + 3/32 − 5/128 + ... come near 0.8165.",
+    "diagnostic": {
+      "question": "Which step in finding the sum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Recognizing the series",
+          "task": "State the series with the coefficients 1, 2, 6, 20.",
+          "card": "generalized-binomial-series"
+        },
+        "carelessness": {
+          "label": "Putting in a negative number",
+          "task": "Compute 1 − 4z for z = −1/8."
+        },
+        "timing": {
+          "label": "Checking that the series converges",
+          "task": "Say for which z the formula holds."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Add the first five terms and compare."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-1": {
+    "practiceCard": "weighted-average",
+    "insight": "Compare each coin with the average. What is above and what is below must cancel.",
+    "check": "25 + 3 · 5 = 40 cents for 4 coins, which is 10 cents each.",
+    "diagnostic": {
+      "question": "Which step in finding the number of nickels needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Measuring from the average",
+          "task": "Say how far a quarter and a nickel are from 10 cents.",
+          "card": "weighted-average"
+        },
+        "carelessness": {
+          "label": "Using at least one of each",
+          "task": "Say why there must be a quarter in the bag."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the average with q quarters and n nickels, and solve for n."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-2": {
+    "practiceCard": "floor-multiples",
+    "insight": "Numbers divisible by both are not wanted, so take them away twice.",
+    "check": "In every 21 numbers there are 6 + 2 = 8 of them, and 96 · 8 = 768.",
+    "diagnostic": {
+      "question": "Which step in counting the numbers needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Counting the multiples",
+          "task": "Find the numbers of multiples of 3, 7 and 21.",
+          "card": "floor-multiples"
+        },
+        "recognition": {
+          "label": "Removing the overlap",
+          "task": "Say how often the multiples of 21 are counted, and how often they should be.",
+          "card": "inclusion-exclusion"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Count the numbers from 1 to 21 by hand, and multiply by 96."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-3": {
+    "practiceCard": "permutations-combinations",
+    "insight": "The two ranks play different parts, so their order matters.",
+    "check": "52 · 72 = 3744.",
+    "diagnostic": {
+      "question": "Which step in counting the hands needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Building a hand",
+          "task": "Choose the rank for the three cards, and then the rank for the pair.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Not dividing by 2",
+          "task": "Say why three kings with two fives differ from three fives with two kings."
+        },
+        "concept": {
+          "label": "Choosing the cards",
+          "task": "Count the ways to choose 2 of the 4 cards of a rank."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try a small deck with 2 ranks. There are 2 · 4 · 6 = 48 full houses."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-4": {
+    "practiceCard": "casework-method",
+    "insight": "One number decides how many socks go where. After that, each owner's socks are split independently.",
+    "check": "For k = 0 all socks move around in a circle, and for k = 3 in the other direction.",
+    "diagnostic": {
+      "question": "Which step in counting the ways needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Following the socks",
+          "task": "Say A gets k of B's socks, and find all other numbers.",
+          "card": "casework-method"
+        },
+        "concept": {
+          "label": "Choosing the socks",
+          "task": "For a fixed k, count the ways to choose which socks go to whom.",
+          "card": "permutations-combinations"
+        },
+        "carelessness": {
+          "label": "Multiplying for all three",
+          "task": "Say why the binomial coefficient appears three times."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try one sock each: 2 ways. Your formula should give 1 + 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-5": {
+    "practiceCard": "multiplicative-order",
+    "insight": "Go up the tower one floor at a time. Each floor needs only the remainder that its period asks for.",
+    "check": "9⁸ = 43046721.",
+    "diagnostic": {
+      "question": "Which step in finding the last two digits needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the first period",
+          "task": "Find how the last two digits of the powers of 9 repeat.",
+          "card": "multiplicative-order"
+        },
+        "recognition": {
+          "label": "Climbing the tower",
+          "task": "Say modulo what number the exponent of 9 is needed, and then the exponent of 8.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Reading the tower",
+          "task": "Say why the exponent of 7 is even."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the short tower 9 to the power 8 to the power 7 with your rules."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-6": {
+    "practiceCard": "bound-and-construct",
+    "insight": "The number taken twice at each step should be the biggest one, so the largest number is doubled in every move.",
+    "check": "For n = 3: 2 · 3 + 2 = 8, and then 2 · 8 + 1 = 17. The formula gives (3 − 1) · 8 + 1 = 17 as well.",
+    "diagnostic": {
+      "question": "Which step in finding the maximum needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Trying small cases",
+          "task": "Find the best result for {1, 2} and {1, 2, 3}."
+        },
+        "recognition": {
+          "label": "Following the factors",
+          "task": "Say by which power of 2 each starting number is multiplied in your best play.",
+          "card": "bound-and-construct"
+        },
+        "concept": {
+          "label": "Adding the series",
+          "task": "Find 1 + 2 · 2 + 3 · 4 + ... + n · 2 to the power n − 1.",
+          "card": "arithmetico-geometric"
+        },
+        "carelessness": {
+          "label": "Proving that nothing is better",
+          "task": "Say how large the factors can be, when they are put in order."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula with n = 1, 2 and 3: 1, 5 and 17."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-7": {
+    "practiceCard": "graph-coloring",
+    "insight": "A long chain of divisors gives the lower bound, and counting prime factors gives a coloring.",
+    "check": "The colors of 1, 2, 4, ..., 512 are 0, 1, 2, ..., 9.",
+    "diagnostic": {
+      "question": "Which step in finding the number of colors needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a chain",
+          "task": "Find as many numbers as you can in which each divides the next.",
+          "card": "graph-coloring"
+        },
+        "recognition": {
+          "label": "Coloring all numbers",
+          "task": "Find a quantity that always differs for i and j when i divides j."
+        },
+        "carelessness": {
+          "label": "Proving both sides",
+          "task": "Say why fewer colors fail, and why 10 are enough."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Solve the problem for the numbers from 1 to 10. It needs 4 colors."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-8": {
+    "practiceCard": "trivial-inequality",
+    "insight": "Products are bounded by squares. Every vertex takes part in exactly n edges.",
+    "check": "For n = 2, a square with the labels 1, −1, 1, −1 gives −4/4 = −1.",
+    "diagnostic": {
+      "question": "Which step in finding the minimum needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Using squares",
+          "task": "Write a square that contains the product of the labels at the ends of an edge.",
+          "card": "trivial-inequality"
+        },
+        "concept": {
+          "label": "Adding over all edges",
+          "task": "Say how often each x² occurs in the sum."
+        },
+        "carelessness": {
+          "label": "Finding equality",
+          "task": "Color the vertices with two colors so that neighbors differ.",
+          "card": "graph-coloring"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the case n = 1, an edge with the labels 1 and −1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-9": {
+    "practiceCard": "linear-recurrence",
+    "insight": "Add the tiny conjugate power to get an integer, and take 1 away at the end.",
+    "check": "Without the conjugate: α² is about 673.9985, and a₂ = 674.",
+    "diagnostic": {
+      "question": "Which step in finding the last two digits needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Adding the conjugate",
+          "task": "Find a number whose powers, added to those of 13 + 2√42, give integers."
+        },
+        "starting": {
+          "label": "Finding the recurrence",
+          "task": "Use the sum and the product of the two numbers.",
+          "card": "linear-recurrence"
+        },
+        "concept": {
+          "label": "Finding the period",
+          "task": "Compute the sequence modulo 100 until it repeats.",
+          "card": "modular-basics"
+        },
+        "carelessness": {
+          "label": "Subtracting the tiny part",
+          "task": "Say why the integer part is one less than a₅₀₀."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the square of 13 + 2√42 on a calculator, and look at its last digits before the point."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-discrete-math-10": {
+    "practiceCard": "tiling-a-board",
+    "insight": "Count how many dominoes the lines need, and compare with how many dominoes there are.",
+    "check": "For 5 × 6 the lines need 1 + 2 + 1 + 2 + 1 = 7 and 4 · 2 = 8 dominoes, together 15, which is exactly the number of dominoes.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest area needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Counting crossings",
+          "task": "Say how many lines one domino can cross."
+        },
+        "concept": {
+          "label": "Using parity",
+          "task": "Say why a line with an even number of cells on one side is crossed by an even number of dominoes."
+        },
+        "starting": {
+          "label": "Ruling out thin rectangles",
+          "task": "Compare the needed dominoes with the available ones for the width 4."
+        },
+        "carelessness": {
+          "label": "Building the example",
+          "task": "Find a 5 × 6 tiling in which every line is crossed.",
+          "card": "tiling-a-board"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your tiling by looking at all 9 lines."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-1": {
+    "practiceCard": "cube",
+    "insight": "The common volume gives the edge of the cube.",
+    "check": "Among boxes with the same volume the cube has the smallest surface, so the prism's must be the larger one.",
+    "diagnostic": {
+      "question": "Which step in finding the difference needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the cube",
+          "task": "Find the edge of a cube with volume 64.",
+          "card": "cube"
+        },
+        "concept": {
+          "label": "Finding the surface of the prism",
+          "task": "List the three different faces and their areas.",
+          "card": "prism-pyramid-volumes"
+        },
+        "carelessness": {
+          "label": "Counting all six faces",
+          "task": "Say how often each face occurs."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Halve both surface areas and compare: 56 and 48."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-2": {
+    "practiceCard": "brahmaguptas-formula",
+    "insight": "The quadrilateral is a kite, and in a circle its two equal angles must be right angles.",
+    "check": "BD is then a diameter of length √85.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "concept": {
+          "label": "Using Brahmagupta's formula",
+          "task": "Find s and the four differences.",
+          "card": "brahmaguptas-formula"
+        },
+        "recognition": {
+          "label": "Seeing right angles",
+          "task": "Say why the angles at A and C are equal, and what they add up to."
+        },
+        "carelessness": {
+          "label": "Halving the perimeter",
+          "task": "Say what s stands for in the formula."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the area in the other way as well."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-3": {
+    "practiceCard": "triangle-inequality",
+    "insight": "Only the angle opposite the longest side can be obtuse, and the longest side is either 20 or the third side.",
+    "check": "c = 12 gives a right triangle, 12² + 16² = 20².",
+    "diagnostic": {
+      "question": "Which step in finding the probability needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Listing all triangles",
+          "task": "Find the possible whole numbers for the third side.",
+          "card": "triangle-inequality"
+        },
+        "concept": {
+          "label": "Testing for acute",
+          "task": "Say what the squares of the sides must satisfy in an acute triangle.",
+          "card": "triangle-type-by-sides"
+        },
+        "carelessness": {
+          "label": "Checking both longest sides",
+          "task": "Say what happens for small c, when 20 is the longest side."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the borders c = 12, 13, 25 and 26."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-4": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The corner B of the triangle cuts a 30-60-90 triangle off beside the square.",
+    "check": "The ratio is about 1.077. The square is a little smaller than the triangle, though part of it lies outside.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Drawing the square",
+          "task": "Say which sides of the square meet at D, and what the angle there is."
+        },
+        "concept": {
+          "label": "Finding BD",
+          "task": "Use the angles of triangle BDE.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Computing the area",
+          "task": "Find the area of the equilateral triangle from AB.",
+          "card": "equilateral-triangle-facts"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check with a sketch that the corner F lies outside the triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-5": {
+    "practiceCard": "angle-chasing",
+    "insight": "The four given angles and the unknown one are the five tips of a star, and their sum is always 180°.",
+    "check": "In a regular star each tip is 36°, and 5 · 36° = 180°.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Seeing the star",
+          "task": "Draw the pentagon with all five diagonals, and mark the given angles."
+        },
+        "starting": {
+          "label": "Finding the sum of the tips",
+          "task": "Use exterior angles to bring all five tips into one triangle.",
+          "card": "angle-chasing"
+        },
+        "carelessness": {
+          "label": "Naming the angles",
+          "task": "Say at which vertex each of the five angles lies."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the sum with a regular pentagon. [polygon-angle-sums]"
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-6": {
+    "practiceCard": "herons-formula",
+    "insight": "Reflecting the centroid in the middle of a side puts the three segments into one triangle.",
+    "check": "The medians form a triangle with 3/4 of the area. Shrinking by 2/3 gives 3/4 · 4/9 = 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the area of ABC",
+          "task": "Use the sides 13, 14, 15.",
+          "card": "herons-formula"
+        },
+        "recognition": {
+          "label": "Building the triangle",
+          "task": "Find a triangle with the sides AG, BG and CG in the picture.",
+          "card": "centroid-division"
+        },
+        "concept": {
+          "label": "Comparing areas",
+          "task": "Say what part of the triangle ABC the triangle BGC is.",
+          "card": "median-triangle-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the ratio 1/3 on an equilateral triangle."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-7": {
+    "practiceCard": "special-right-triangles",
+    "insight": "The condition on the angle BCD only says on which side of AC the point D lies.",
+    "check": "The other position would give the angle 15° and the area (√3 − 1)/2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing D",
+          "task": "Say on which side of AC the point D lies, and find the angle BCD."
+        },
+        "concept": {
+          "label": "Finding CD",
+          "task": "Use the 30-60-90 triangle with hypotenuse AC.",
+          "card": "special-right-triangles"
+        },
+        "carelessness": {
+          "label": "Finding the height",
+          "task": "Find sin 105° from 45° and 60°.",
+          "card": "triangle-area-standard"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates: B = (0, 0), A = (0, 2), C = (2, 0)."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-8": {
+    "insight": "One more dimension makes the coordinates simple: put one vertex on each axis.",
+    "check": "The same formula with 3 points gives 1/√3, the circumradius of an equilateral triangle, and with 4 points √6/4.",
+    "diagnostic": {
+      "question": "Which step in finding the distance needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing coordinates",
+          "task": "Place an equilateral triangle in space with one corner on each axis."
+        },
+        "concept": {
+          "label": "Finding the center",
+          "task": "Average the vertices, and find the distance to one of them."
+        },
+        "carelessness": {
+          "label": "Scaling to side 1",
+          "task": "Say how far apart (1, 0, ..., 0) and (0, 1, 0, ..., 0) are."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula with the triangle and the tetrahedron."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2016-bmt-geometry-9": {
+    "practiceCard": "law-of-cosines",
+    "insight": "The three outer triangles have two sides of ABC and an angle that adds up to 180° with one of its angles.",
+    "check": "a² = 64 and b² = 105 fit: 3 · 64 + 169 = 361 and 3 · 105 + 169 = 484.",
+    "diagnostic": {
+      "question": "Which step in finding FH needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the outer angles",
+          "task": "Find the angle DBG with the angle B of the triangle."
+        },
+        "concept": {
+          "label": "Finding DG and EI",
+          "task": "Write DG² with a, b and c.",
+          "card": "law-of-cosines"
+        },
+        "recognition": {
+          "label": "Adding the equations",
+          "task": "Say what happens to a² and b² when the two equations are added.",
+          "card": "pythagorean-theorem"
+        },
+        "carelessness": {
+          "label": "Finding FH",
+          "task": "Find the angle FCH and compare FH with AB."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put C at the origin and write the coordinates of all points."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-1": {
+    "practiceCard": "triangle-center-angles",
+    "insight": "Only the sum of the two half angles matters, and the angle at A fixes it.",
+    "check": "The general rule is 90° plus half the angle at A: 90° + 40°.",
+    "diagnostic": {
+      "question": "Which step in finding the angle needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using triangle BDC",
+          "task": "Find the sum of the angles DBC and DCB."
+        },
+        "recognition": {
+          "label": "Not needing B and C alone",
+          "task": "Say why the single angles at B and C do not matter.",
+          "card": "triangle-center-angles"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Try the angles 50° and 50°, and then 30° and 70°."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-2": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "The overlap is what is left of the triangle ACE when its three small corners are cut off.",
+    "check": "R is a regular hexagon whose side is 1/√3 of the big one, so its area is 1/3.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Comparing ACE with the hexagon",
+          "task": "Say what part of the hexagon triangle ACE covers.",
+          "card": "regular-hexagon-area"
+        },
+        "concept": {
+          "label": "Cutting off the corners",
+          "task": "Find what part of ACE each corner is.",
+          "card": "equilateral-triangle-facts"
+        },
+        "carelessness": {
+          "label": "Combining the fractions",
+          "task": "Multiply the two fractions, and say what each refers to."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Divide the whole figure into equal small triangles, and count them."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-3": {
+    "practiceCard": "triangle-area-standard",
+    "insight": "The base is fixed, so only the height matters, and no point 3 away from M is higher than 3.",
+    "check": "With the right angle at M the sides are AB = 5 and AC = √34, so this triangle exists.",
+    "diagnostic": {
+      "question": "Which step in finding the largest area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing the base",
+          "task": "Find BC.",
+          "card": "triangle-area-standard"
+        },
+        "recognition": {
+          "label": "Bounding the height",
+          "task": "Compare the height from A with the segment AM."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the area with the angle between AM and BC."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-4": {
+    "practiceCard": "tangent-circles",
+    "insight": "Only the sum of the radii appears, so there is one unknown.",
+    "check": "The triangle between the centers has the sides 5, 12 and 13.",
+    "diagnostic": {
+      "question": "Which step in finding the sum of the radii needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Placing the centers",
+          "task": "Write the horizontal and the vertical distance of the centers with s."
+        },
+        "concept": {
+          "label": "Using tangency",
+          "task": "Say what the distance of the centers is when the circles touch from outside.",
+          "card": "tangent-circles"
+        },
+        "carelessness": {
+          "label": "Choosing the root",
+          "task": "Say why 73 is impossible.",
+          "card": "pythagorean-theorem"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look for a Pythagorean triple with legs 18 − s and 25 − s."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-5": {
+    "practiceCard": "parallelogram-vertices",
+    "insight": "Each of the three points can be opposite the new one, which gives three parallelograms.",
+    "check": "The area is 4 times that of ABC: 4 · 1/2 = 2.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the three points",
+          "task": "Find the fourth point when C is opposite to it.",
+          "card": "parallelogram-vertices"
+        },
+        "concept": {
+          "label": "Computing the area",
+          "task": "Find the area of the triangle with your three points.",
+          "card": "shoelace-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that A, B and C are the midpoints of the sides of PQR."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-6": {
+    "practiceCard": "thales-theorem",
+    "insight": "The origin is the point opposite P on the sphere, and that puts a right angle at Q'.",
+    "check": "Q' is close to P, because the line PQ is almost horizontal.",
+    "diagnostic": {
+      "question": "Which step in finding PQ' needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Finding the diameter",
+          "task": "Say which point of the sphere is opposite P, and what angle it gives at Q'.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Using the right triangle",
+          "task": "Relate PQ', PQ and PO.",
+          "card": "altitude-hypotenuse"
+        },
+        "starting": {
+          "label": "Finding PQ",
+          "task": "Compute the distance from P to Q.",
+          "card": "distance-3d"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Write the points of the line PQ with a parameter and put them into the equation of the sphere."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-7": {
+    "practiceCard": "reflect-across-the-line",
+    "insight": "Reflect one of the points in the plane. The shortest broken path then becomes a straight segment.",
+    "check": "A and B are √2 apart and both 1/√3 from the plane: d² = 2 + (2/√3)² = 2 + 4/3 = 10/3.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest value needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Reflecting a point",
+          "task": "Say why PB can be replaced by PB'.",
+          "card": "reflect-across-the-line"
+        },
+        "concept": {
+          "label": "Finding the image",
+          "task": "Find the foot of the perpendicular from B to the plane.",
+          "card": "vector-projection"
+        },
+        "carelessness": {
+          "label": "Checking the sides",
+          "task": "Say how you know that A and B are on the same side of the plane."
+        },
+        "starting": {
+          "label": "Computing the distance",
+          "task": "Find AB'².",
+          "card": "distance-3d"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Work in the plane through A and B at right angles to the given plane."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-8": {
+    "practiceCard": "axis-stretch-area",
+    "insight": "Squeeze the ellipse into a circle. There the largest quadrilateral is a square.",
+    "check": "3/4 + (1/2)² = 1, so B lies on the ellipse.",
+    "diagnostic": {
+      "question": "Which step in finding B needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Changing to a circle",
+          "task": "Say which stretch turns the ellipse into a circle, and where A goes.",
+          "card": "axis-stretch-area"
+        },
+        "concept": {
+          "label": "Finding the largest quadrilateral",
+          "task": "Write the area with the diagonals and the angle between them.",
+          "card": "quadrilateral-diagonal-area"
+        },
+        "carelessness": {
+          "label": "Turning the right way",
+          "task": "Say which quarter turn takes (x, y) to (−y, x), and whether it is counterclockwise."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your B lies on the ellipse."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2015-bmt-geometry-9": {
+    "practiceCard": "thales-theorem",
+    "insight": "The same line AD cuts two triangles with the angle A. Its two angles are the same in both.",
+    "check": "The side BC = √11 is not needed, except that it makes the triangle acute, so E and F lie on the sides.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding E and F",
+          "task": "Say what the circle with diameter BC tells you about E and F.",
+          "card": "thales-theorem"
+        },
+        "recognition": {
+          "label": "Using the line AD twice",
+          "task": "Write the ratio in which AD cuts BC with sines, and then the ratio on EF.",
+          "card": "ratio-lemma"
+        },
+        "concept": {
+          "label": "Finding AE and AF",
+          "task": "Write AE and AF with cos A."
+        },
+        "carelessness": {
+          "label": "Keeping E and F apart",
+          "task": "Say which of E and F lies on AC."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your formula with AB = AC, where the ratio must be 1."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-1": {
+    "practiceCard": "substitute-repeated-block",
+    "insight": "Both powers can be written with 2 to the x.",
+    "check": "x = 0: 1 − 4 + 3 = 0. For 2 to the x equal to 3: 9 − 12 + 3 = 0.",
+    "diagnostic": {
+      "question": "Which step in solving the equation needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Substituting",
+          "task": "Write 4 to the x and 2 to the x + 2 with u.",
+          "card": "substitute-repeated-block"
+        },
+        "concept": {
+          "label": "Using exponent rules",
+          "task": "Say what the +2 in the exponent does.",
+          "card": "exponent-laws"
+        },
+        "carelessness": {
+          "label": "Going back to x",
+          "task": "Solve 2 to the x equal to 1 and to 3."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put both solutions into the original equation."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-2": {
+    "practiceCard": "rational-root-theorem",
+    "insight": "Find one whole-number root first. The rest is a quadratic.",
+    "check": "The three roots add up to 2 + 7 = 9.",
+    "diagnostic": {
+      "question": "Which step in finding the smallest root needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding a whole root",
+          "task": "Test the divisors of 16.",
+          "card": "rational-root-theorem"
+        },
+        "concept": {
+          "label": "Solving the quadratic",
+          "task": "Divide by x − 2 and use the formula.",
+          "card": "quadratic-formula"
+        },
+        "carelessness": {
+          "label": "Comparing the roots",
+          "task": "Compare (7 − √17)/2 with 2."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check the sum and the product of your three roots: 9 and 16."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-4": {
+    "practiceCard": "vietas-general",
+    "insight": "The roots are symmetric about 4, and 8 is the mirror image of 0, where the value is known.",
+    "check": "The value of d is not needed, nor are a, b and c.",
+    "diagnostic": {
+      "question": "Which step in finding f(8) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the middle root",
+          "task": "Use the sum of the five roots.",
+          "card": "vietas-general"
+        },
+        "recognition": {
+          "label": "Using the symmetry",
+          "task": "Compare f(4 + t) with f(4 − t).",
+          "card": "odd-even-functions"
+        },
+        "carelessness": {
+          "label": "Getting the sign right",
+          "task": "Say how many factors change their sign."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Test the idea on the cubic (x − 1)(x − 2)(x − 3): compare its values at 0 and 4."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-5": {
+    "insight": "For very large x the 2014 no longer matters, and both roots are about the same.",
+    "check": "At x = 1000000 the value is about 0.50025.",
+    "diagnostic": {
+      "question": "Which step in finding the limit needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Comparing sizes",
+          "task": "Say what the ratio of √(x + 2014) to √x tends to."
+        },
+        "concept": {
+          "label": "Dividing by the largest term",
+          "task": "Divide every term by √x."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Put in a very large x and compute."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-6": {
+    "practiceCard": "functional-substitution",
+    "insight": "Follow the inner value x − 2/x: from 2 it goes to 1, from 1 to −1, and from −1 back to 1.",
+    "check": "f(−1) = −1/3: 4 · 2/3 + 2 · (−1/3) = 2.",
+    "diagnostic": {
+      "question": "Which step in finding f(2) needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Choosing values",
+          "task": "Find x − 2/x for x = 2, and use the result as the next x.",
+          "card": "functional-substitution"
+        },
+        "concept": {
+          "label": "Solving the system",
+          "task": "Solve the equations for f(1) and f(−1).",
+          "card": "linear-elimination"
+        },
+        "carelessness": {
+          "label": "Computing the factor",
+          "task": "Find 2/3 · (x² + 2) for x = 2 and x = 1."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check your three values in all three equations."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-7": {
+    "practiceCard": "products-over-roots",
+    "insight": "The 4 cancels with the real part of the roots of g, so only small imaginary numbers are left.",
+    "check": "The four roots of h are 4 ± (3√2 ± 1)i. The product of the four distances to 4 is ((3√2 + 1)(3√2 − 1))² = 17².",
+    "diagnostic": {
+      "question": "Which step in finding h(4) needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Writing h as a product",
+          "task": "Write h(4) with the four roots.",
+          "card": "products-over-roots"
+        },
+        "concept": {
+          "label": "Finding the roots of g",
+          "task": "Solve x² − 8x + 17 = 0.",
+          "card": "complex-basics"
+        },
+        "carelessness": {
+          "label": "Pairing the factors",
+          "task": "Multiply the two factors that belong to the same root of f.",
+          "card": "difference-of-squares"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Avoid the roots of g as well: h(4) is a product of values of g at 4 − r."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-9": {
+    "insight": "Rescale the variable so that the exponential no longer contains x. The power of x then stands in front.",
+    "check": "The limit is √π/2, about 0.886.",
+    "diagnostic": {
+      "question": "Which step in finding the exponent needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Rescaling the variable",
+          "task": "Choose a new variable u that turns the exponential into e to the −u."
+        },
+        "concept": {
+          "label": "Collecting the powers of x",
+          "task": "Take the power of x out of the square root and out of dt."
+        },
+        "carelessness": {
+          "label": "Checking that the limit is not 0",
+          "task": "Say why the integral that is left tends to a positive number."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Estimate directly: the integral reaches to about t = 1/x, where the root is about 1/√x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-analysis-10": {
+    "practiceCard": "intermediate-value-theorem",
+    "insight": "The tiny constant moves each of the roots −1, 0, 1 a little. Find each shift from the leading terms.",
+    "check": "The roots must add up to 0: (−10⁸ − 50) + 100 + (10⁸ − 50) = 0.",
+    "diagnostic": {
+      "question": "Which step in finding the integers needs practice?",
+      "choices": {
+        "recognition": {
+          "label": "Starting from the simple equation",
+          "task": "Solve x³ − x = 0, and say why the real roots are close to these.",
+          "card": "intermediate-value-theorem"
+        },
+        "concept": {
+          "label": "Finding the shifts",
+          "task": "Put x = 1 + δ into the equation and keep only the largest terms."
+        },
+        "carelessness": {
+          "label": "Bounding the error",
+          "task": "Say how large the neglected terms are after multiplying by 10⁸."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that your three numbers add up to 0."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-geometry-1": {
+    "practiceCard": "regular-hexagon-area",
+    "insight": "The radius of the incircle is the height of one of the six triangles.",
+    "check": "The value is about 0.907. The circle fills most of the hexagon.",
+    "diagnostic": {
+      "question": "Which step in finding the ratio needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Relating the radius and the side",
+          "task": "Find the height of an equilateral triangle with side s.",
+          "card": "regular-hexagon-area"
+        },
+        "concept": {
+          "label": "Finding the area of the circle",
+          "task": "Write the area of the incircle with the side of the hexagon.",
+          "card": "circle-basics"
+        },
+        "carelessness": {
+          "label": "Using the incircle",
+          "task": "Say which circle would have the side of the hexagon as its radius."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute with side 2, where the radius is √3."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-geometry-2": {
+    "practiceCard": "figure-symmetries",
+    "insight": "P is the middle of OB, because O, A, B and C form a rhombus.",
+    "check": "The hexagon has area 6√3, and OPCD is one and a half of its six triangles: 6√3/4.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Locating P",
+          "task": "Say what kind of quadrilateral OABC is, and where its diagonals meet.",
+          "card": "figure-symmetries"
+        },
+        "concept": {
+          "label": "Splitting the quadrilateral",
+          "task": "Cut OPCD along OC and find both areas.",
+          "card": "triangle-area-standard"
+        },
+        "carelessness": {
+          "label": "Counting in triangles",
+          "task": "Express the area in the six equal triangles of the hexagon.",
+          "card": "regular-hexagon-area"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Use coordinates with O at the origin."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-geometry-3": {
+    "practiceCard": "thales-theorem",
+    "insight": "The square of CE is a product of two lengths on BC, and that product follows from the isosceles triangle.",
+    "check": "Take AB = BC = CA = 2: then CD = 1 and CE² = 1 · 2.",
+    "diagnostic": {
+      "question": "Which step in finding CE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Using the circle",
+          "task": "Say what the angle BEC is, and why.",
+          "card": "thales-theorem"
+        },
+        "concept": {
+          "label": "Finding CE²",
+          "task": "Write CE² as a product of two segments of BC.",
+          "card": "altitude-hypotenuse"
+        },
+        "recognition": {
+          "label": "Finding the product",
+          "task": "Find a triangle with a right angle on AC that is similar to ADC.",
+          "card": "triangle-similarity"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute everything for the equilateral triangle with side 2."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-geometry-6": {
+    "practiceCard": "line-forms",
+    "insight": "Put the center of the arc at the origin. Then the arc and the line have simple equations.",
+    "check": "4² + 3² = 25 and 2 · 4 − 5 = 3.",
+    "diagnostic": {
+      "question": "Which step in finding FG needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Choosing coordinates",
+          "task": "Write the equations of the line CE and of the circle.",
+          "card": "line-forms"
+        },
+        "concept": {
+          "label": "Finding the intersection",
+          "task": "Put the line into the equation of the circle.",
+          "card": "circle-equation"
+        },
+        "carelessness": {
+          "label": "Choosing the right point",
+          "task": "Say which of the two solutions lies on the arc BD."
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Look for a right triangle with the sides 3, 4, 5 in the figure."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-geometry-7": {
+    "practiceCard": "triangle-similarity",
+    "insight": "Write both segments as parts of the whole segment BE. The parallel sides give the two fractions.",
+    "check": "AE is 3 times the golden ratio, about 4.854. Then both fractions are about 0.382.",
+    "diagnostic": {
+      "question": "Which step in finding AE needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding BF as a part of BE",
+          "task": "Find two similar triangles that meet at F.",
+          "card": "triangle-similarity"
+        },
+        "concept": {
+          "label": "Finding EG as a part of BE",
+          "task": "Find two similar triangles with the common angle at E."
+        },
+        "carelessness": {
+          "label": "Solving for x",
+          "task": "Solve the quadratic equation and choose the root.",
+          "card": "quadratic-formula"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Check that both fractions are equal for your x."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
+  },
+  "2014-bmt-geometry-8": {
+    "practiceCard": "equal-chords-arcs",
+    "insight": "The point D can slide to O along a line parallel to BC without changing the area.",
+    "check": "The segment alone is 4.5π − 9√2, about 1.41, and the triangle adds 9√2, about 12.73.",
+    "diagnostic": {
+      "question": "Which step in finding the area needs practice?",
+      "choices": {
+        "starting": {
+          "label": "Finding the central angles",
+          "task": "Find the angles AOD, DOC and COB.",
+          "card": "equal-chords-arcs"
+        },
+        "recognition": {
+          "label": "Moving D to O",
+          "task": "Show that OD is parallel to BC, and compare two triangles.",
+          "card": "same-base-area-ratio"
+        },
+        "concept": {
+          "label": "Finding the sector",
+          "task": "Find the area of a sector of 45° with radius 6.",
+          "card": "circle-basics"
+        },
+        "different": {
+          "label": "I attempted a different approach.",
+          "task": "Compute the triangle DCB directly from its sides and angles."
+        },
+        "none": {
+          "label": "None of these describes my difficulty."
+        }
+      }
+    }
   }
 };

@@ -8743,10 +8743,15 @@
     "mathVerified": true,
     "cardsReviewed": true,
     "followUpsReviewed": true,
-    "verification": "A chord at distance 7 has length 48, and 48*32/2 = 768; the common region is a disk of radius 7.",
+    "verification": "(25+d) sqrt(625-d^2) = 768 at d = 7 and is smaller for d < 7; the disk of radius 7 follows.",
     "sources": [
-      "https://berkeley.mt/archives/bmt-2017/GeoS2017A.pdf"
-    ]
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2940,
+      "elo": 2940,
+      "reason": "Keep 2940. Solved again, and the level fits the route."
+    }
   },
   "2017-bmt-geometry-9": {
     "subject": "geometry",
@@ -13564,6 +13569,1044 @@
       "previous": 2160,
       "elo": 2160,
       "reason": "Keep 2160. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Bound 10 + 6k <= 30, with the example 7,7,7,3 and six 1s.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/AnaS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1270,
+      "elo": 1270,
+      "reason": "Keep 1270. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both solutions checked numerically.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/AnaS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Odd integrand on a symmetric interval.",
+    "ratingReview": {
+      "previous": 1100,
+      "elo": 1100,
+      "reason": "Keep 1100. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Partial sums tend to 6.",
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "y = 4 gives x = -7, 1, 9.",
+    "ratingReview": {
+      "previous": 1710,
+      "elo": 1710,
+      "reason": "Keep 1710. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical roots give -336.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/AnaS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Partial sums tend to -0.285398.",
+    "ratingReview": {
+      "previous": 2420,
+      "elo": 2420,
+      "reason": "Keep 2420. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Symbolic expansion for n = 1, 2, 3 gives (n^2 - 1)/12.",
+    "ratingReview": {
+      "previous": 3230,
+      "elo": 3230,
+      "reason": "Keep 3230. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-analysis-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Exact sums for N = 5 and 8 give -1/N.",
+    "ratingReview": {
+      "previous": 2840,
+      "elo": 2840,
+      "reason": "Keep 2840. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-1": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "90/990 = 1/11.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/DisS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-2": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of 81 plans gives 36.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/DisS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1210,
+      "elo": 1210,
+      "reason": "Keep 1210. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-3": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search gives 24.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/DisS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all choices gives 9531.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/DisS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-5": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of 512 subsets gives 89.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2017/DisS2017.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1580,
+      "elo": 1580,
+      "reason": "Keep 1580. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of the functions with f(1) = 1 gives 1296.",
+    "ratingReview": {
+      "previous": 2560,
+      "elo": 2560,
+      "reason": "Keep 2560. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-9": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Poisson moment: sum k^4/k! / e = 15.",
+    "ratingReview": {
+      "previous": 2670,
+      "elo": 2670,
+      "reason": "Keep 2670. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-discrete-math-10": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Direct sum gives -652.",
+    "ratingReview": {
+      "previous": 2910,
+      "elo": 2910,
+      "reason": "Keep 2910. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "26*27/2 = 351 and 27*28/2 = 378.",
+    "sources": [
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1770,
+      "elo": 1770,
+      "reason": "Keep 1770. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Shoelace on (1,-3), (-3,3), (3,9) gives 30.",
+    "sources": [
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Areas recomputed: overlap 2 sqrt 3 - 3/2.",
+    "sources": [
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1890,
+      "elo": 1890,
+      "reason": "Keep 1890. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-geometry-4": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration of 7^5 points gives 1343.",
+    "sources": [
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2340,
+      "elo": 2340,
+      "reason": "Keep 2340. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Base at y = -2 has length 3 sqrt 3, height 6, area 9 sqrt 3.",
+    "sources": [
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2360,
+      "elo": 2360,
+      "reason": "Keep 2360. Solved again, and the level fits the route."
+    }
+  },
+  "2017-bmt-geometry-10": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Ratio 0.9411; cos 43/cos 39 = 0.9411.",
+    "sources": [
+      "https://oss.linstitute.net/wechatimg/2019/10/bmt2017geometry.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1001^3 - 1000^3 = 3003001.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/AnaS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 880,
+      "elo": 880,
+      "reason": "Keep 880. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Divisors x = 1, 2, 4, 8, 16 checked; only 16 works.",
+    "ratingReview": {
+      "previous": 1520,
+      "elo": 1520,
+      "reason": "Keep 1520. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-3": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1.35 + 0.15 = 1.5 miles.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/AnaS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "r = 4 with 8 terms gives 39321 and 49155.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/AnaS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Keep 2130. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Numerical sum 44.5.",
+    "ratingReview": {
+      "previous": 1640,
+      "elo": 1640,
+      "reason": "Keep 1640. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Expansion gives -434.",
+    "ratingReview": {
+      "previous": 2090,
+      "elo": 2090,
+      "reason": "Keep 2090. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Value 7.4639 at x = 0.01; e^2 = 7.3891.",
+    "ratingReview": {
+      "previous": 2000,
+      "elo": 2000,
+      "reason": "Keep 2000. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-analysis-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Partial sums tend to 0.816497.",
+    "ratingReview": {
+      "previous": 2540,
+      "elo": 2540,
+      "reason": "Keep 2540. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "40/4 = 10.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-2": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration gives 768.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Keep 1180. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-3": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "13*4*12*6 = 3744.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1360,
+      "elo": 1360,
+      "reason": "Keep 1360. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-4": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration gives 56.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1940,
+      "elo": 1940,
+      "reason": "Keep 1940. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-5": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Computed with 8^(7^6) mod 10 = 8; 9^8 mod 100 = 21.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2130,
+      "elo": 2130,
+      "reason": "Keep 2130. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-6": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search over all plays for n = 3, 4, 5 gives 17, 49, 129.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2780,
+      "elo": 2780,
+      "reason": "Keep 2780. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-7": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Lower bound by the powers of 2, upper bound by the number of prime factors.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2310,
+      "elo": 2310,
+      "reason": "Keep 2310. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-8": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "n = 2 and n = 1 checked; equality for the parity labeling.",
+    "ratingReview": {
+      "previous": 2510,
+      "elo": 2510,
+      "reason": "Keep 2510. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-9": {
+    "subject": "number theory",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Recurrence run to n = 500: a_500 - 1 ends in 73.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/DisS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2700,
+      "elo": 2700,
+      "reason": "Keep 2700. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-discrete-math-10": {
+    "subject": "combinatorics",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Search: no fault-free tiling for 2 < mn < 30 with both sides up to 5 rows; 5 x 6 has 6 such tilings.",
+    "ratingReview": {
+      "previous": 3000,
+      "elo": 3000,
+      "reason": "Keep 3000. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "112 - 96 = 16.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 980,
+      "elo": 980,
+      "reason": "Keep 980. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "42 both ways.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Enumeration gives 13 of 31.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1640,
+      "elo": 1640,
+      "reason": "Keep 1640. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1.07735 numerically.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1750,
+      "elo": 1750,
+      "reason": "Keep 1750. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "180 - 51 = 129.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2110,
+      "elo": 2110,
+      "reason": "Keep 2110. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "84/3 = 28.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2090,
+      "elo": 2090,
+      "reason": "Keep 2090. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/2 * 2 * sqrt 2 * sin 105 = 1.36603.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2240,
+      "elo": 2240,
+      "reason": "Keep 2240. Solved again, and the level fits the route."
+    }
+  },
+  "2016-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt(7)/4 = 0.661438 from the coordinates.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2530,
+      "elo": 2300,
+      "reason": "2530 to 2300: one good choice of coordinates turns it into a short computation."
+    }
+  },
+  "2016-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "a^2 = 64, b^2 = 105, c = 13 reproduce 19 and 22.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2016/GeoS2016.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2430,
+      "elo": 2430,
+      "reason": "Keep 2430. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "180 - 50 = 130.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1180,
+      "elo": 1180,
+      "reason": "Keep 1180. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/2 * 2/3 = 1/3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1620,
+      "elo": 1620,
+      "reason": "Keep 1620. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "1/2 * 9 * 3 = 13.5.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1400,
+      "elo": 1400,
+      "reason": "Keep 1400. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-4": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "5^2 + 12^2 = 13^2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1980,
+      "elo": 1980,
+      "reason": "Keep 1980. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-5": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Points (1,1), (1,-1), (-1,1); area 2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "The point P + (4/225)(Q - P) lies on the sphere, at distance 4/15.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1850,
+      "elo": 1850,
+      "reason": "Keep 1850. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "25/9 + 1/9 + 4/9 = 10/3.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "B' = (-sqrt3/2, 1/2); B satisfies the equation.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2440,
+      "elo": 2440,
+      "reason": "Keep 2440. Solved again, and the level fits the route."
+    }
+  },
+  "2015-bmt-geometry-9": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Coordinates give 0.9.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2015/GeoS2015.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2600,
+      "elo": 2600,
+      "reason": "Keep 2600. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-1": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Both solutions check.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/AnaS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-2": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Roots 1.438, 2, 5.562.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/AnaS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1460,
+      "elo": 1460,
+      "reason": "Keep 1460. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-4": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(4+t) is odd in t, so f(8) = -f(0) = -24.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/AnaS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2450,
+      "elo": 2450,
+      "reason": "Keep 2450. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-5": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Value 0.50025 at x = 10^6.",
+    "ratingReview": {
+      "previous": 1050,
+      "elo": 1050,
+      "reason": "Keep 1050. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-6": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "f(1) = 2/3, f(-1) = -1/3, f(2) = 19/12.",
+    "ratingReview": {
+      "previous": 2100,
+      "elo": 2100,
+      "reason": "Keep 2100. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-7": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Product of the four factors is 289.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/AnaS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2280,
+      "elo": 2280,
+      "reason": "Keep 2280. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-9": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Substitution; the limit integral is sqrt(pi)/2.",
+    "ratingReview": {
+      "previous": 2900,
+      "elo": 2900,
+      "reason": "Keep 2900. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-analysis-10": {
+    "subject": "algebra",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "High-precision roots times 10^8: -100000050.0000, 100.0000, 99999950.0000.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/AnaS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2800,
+      "elo": 2800,
+      "reason": "Keep 2800. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-geometry-1": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3 pi/(6 sqrt 3) = 0.9069.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1390,
+      "elo": 1390,
+      "reason": "Keep 1390. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-geometry-2": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "sqrt3/2 + sqrt3 = 3 sqrt3/2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1590,
+      "elo": 1590,
+      "reason": "Keep 1590. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-geometry-3": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "CD*CB = CA*CM = 2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1920,
+      "elo": 1920,
+      "reason": "Keep 1920. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-geometry-6": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "F = (4,3), FG = 1.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 1820,
+      "elo": 1820,
+      "reason": "Keep 1820. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-geometry-7": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "3/(x+3) = (x-3)/x = 0.381966 at x = 4.8541.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2400,
+      "elo": 2400,
+      "reason": "Keep 2400. Solved again, and the level fits the route."
+    }
+  },
+  "2014-bmt-geometry-8": {
+    "subject": "geometry",
+    "mathVerified": true,
+    "cardsReviewed": true,
+    "followUpsReviewed": true,
+    "verification": "Polygon approximation gives 14.1372 = 9 pi/2.",
+    "sources": [
+      "https://berkeley.mt/archives/bmt-2014/GeoS2014.pdf"
+    ],
+    "ratingReview": {
+      "previous": 2250,
+      "elo": 2250,
+      "reason": "Keep 2250. Solved again, and the level fits the route."
     }
   }
 }
