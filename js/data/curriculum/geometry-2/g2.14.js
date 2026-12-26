@@ -201,6 +201,8 @@ Two cautions decide whether the straight segment is really the answer. Different
 
 {{item:ex-aime00}}
 
+{{item:c-cut}}
+
 ### Frustums
 
 Cutting a pyramid or a cone by a plane parallel to its base leaves, below the cut, a __frustum__. Its volume is the difference of two similar solids ({{ref:fig:frustum}}). Let the bases have areas $A_1<A_2$ and let the frustum have height $h$. The small top solid is the large one scaled by $k=\sqrt{A_1/A_2}$, so if the large solid has height $H$ then the small one has height $kH$, and $h=(1-k)H$. Then
@@ -324,6 +326,12 @@ Geometry III returns to space for harder metric problems, where the tools are th
 - [[similar-figures-ratios]] Lengths, areas and volumes of similar solids.`
   },
   items: {
+    "c-cut": {
+      kind: "checkpoint",
+      q: String.raw`A plane parallel to the base cuts a pyramid halfway between the base and the top. What fraction of the volume lies below the cut?`,
+      answer: "7/8",
+      solution: String.raw`The part above the cut is the whole pyramid scaled by $\frac12$, so it has $\left(\frac12\right)^3=\frac18$ of the volume. The part below has $\frac78$, although it is only half as high as the pyramid.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`A unit square $ABCD$ stands in a vertical plane above a horizontal line, with $A$ its lowest vertex. The neighbor $B$ is $0.6$ higher than $A$. How much higher than $A$ is the other neighbor $D$?`,

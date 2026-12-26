@@ -4992,11 +4992,22 @@ Three reports on a snapshot of the app: technical and interface (T), learning (L
 | L3 wrong answers give no hint about format | partly: an unreadable answer already does | the instructions of T12 cover the rest |
 | L4 opening a page marks it Read, and its Examples as met | yes | Visited after 20 seconds or an answer; Examples once on the screen |
 | L5 long sets have no way to the next essential problem | yes | a count and a link under Practice |
-| L6 24 sections have no checkpoint | yes | being added where a section teaches something new |
+| L6 24 sections have no checkpoint | yes | ten that teach something new have one (G2.1.6, G2.10.5, G2.12.7, G2.14.5, G3.3.8, N2.3.4, N2.5.4, N2.5.6, N2.6.4, C2.5.4); the others apply or mix earlier methods, and stay as they are |
 | L7, L8 brief solutions and follow-ups | yes | long-term work, on hold by the owner |
 | L9 169 cards have no lesson | the count is right, but nearly all are outside the books on purpose | six cards got a related section (`related` in `section-links.json`) |
 | L10 a card without contest problems offers a topic as if it were the card | yes | the link says it is broader practice |
 | L11 "Practice this more" stops at four links | yes | cards come up earlier, and the rest open under "more"; the set-up page already shows the Elo range |
 
-Still to do:
-- **C1** `browser-checks.cjs` passes when a check's name is misspelled. **C2** answer checks test only the stored key. **C3** `practice-gaps.js` counts and the picker's counts differ. **C4** the README overstates card links. **C5 to C7** generated files, `bump-versions.py` failures and old formats. **C8 to C11** splitting shared code.
+**What was done with the repository findings:**
+
+| Finding | Correct? | Outcome |
+|---|---|---|
+| C1 a misspelled browser check passes | yes | `browser-checks.cjs` stops and lists the names |
+| C2 checks test the stored answer, not what a student does | yes | the textbook app checks type wrong and right lists, edit a checked answer and open a solution at 360 px; a pull request that changes the textbooks' code or styles opens four sample chapters |
+| C3 `practice-gaps.js` skips files it can't read | yes | it stops. Its counts include the app's own exercises, so they differ from the picker's on purpose |
+| C4 the README overstates card links and misplaces Arena | yes: 3,514 problems have no card | corrected |
+| C5 how files reach the browser is not written down | yes | a table in CONTRIBUTING, "How each file reaches the browser"; `fetch-live-statements.py` says so if it can't raise the version |
+| C6 `bump-versions.py` goes on after a failure | yes | it stops, and reads renamed files and names with spaces |
+| C7 keep both search formats and the old progress key | yes | nothing changed |
+| C8 to C10 splitting the grader, `app.js` and the lesson choices | matters of taste | not done: large rewrites with nothing to gain for a student, and a risk to saved progress |
+| C11 hovering and grading share a style | yes | fixed with T6 |

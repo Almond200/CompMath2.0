@@ -30,6 +30,21 @@ Claude and Codex both work on the repository. Who is doing what is recorded only
 - **Don't rerun the checks**; read over any place where you settled a conflict, and let GitHub test the result (CLAUDE.md, "Running the checks in a cloud session").
 - **Additive commits only** on a branch that is already shared: a merge commit or a new commit, never an amend, rebase or force-push over pushed commits.
 
+### How each file reaches the browser
+
+`python3 tools/bump-versions.py --changed` does the steps marked *tool*. It stops with a message when Git, a build step or the lab pages fail.
+
+| You change | What has to follow | Done by |
+|---|---|---|
+| a script or stylesheet | its `?v=` in `index.html`, the same number in the lab pages and, for `css/styles.css`, in `reference/index.html` | tool |
+| a chapter, its figures or `section-links.json` | `textbook-summary.js`, `lesson-index.js`, `lesson-links.js`; a new file also needs its line in the `on-demand-scripts` template of `index.html` | tool; the template line by hand |
+| `problem-db.js`, ratings, twins or papers | the problem catalog and its solution files, versioned by their content | tool |
+| answer keys, grading notes or follow-ups | their `?v=`; for a grading note also `node tools/build-problem-catalog.cjs`, since the note comes with the solution | tool; the catalog by hand |
+| a statement file | `STATEMENTS_V` in `js/contest-pages.js` and `problem-text-index.js` | the version by hand (`fetch-live-statements.py` raises it itself, and says so if it can't); the index by the tool |
+| a card's text or keywords | the search index, once at the end of a step (CONVENTIONS) | by hand |
+
+A file marked `data-optional` in the template may fail to load without stopping its page.
+
 ## Write-up style
 
 **The headings depend on the card's kind** (CONVENTIONS §2 is the rule, and `scan-conventions.py`
@@ -139,7 +154,7 @@ Check the answer, tags and guidance for duplicate appearances. Record the deriva
 
 - **A new contest round** goes in with `tools/add-problems.py` (its opening comment has the format): one block per problem with its cards, topic, rating, answer, brief solution and follow-up. It checks the blocks and writes the database, ratings, keys, paper links, twins, follow-ups and the review register. Then rebuild the catalog and bump the versions. `--followups-only` adds follow-ups to problems already in the archive.
 - **Statements** come from `tools/statements/` (`build.py` for most contests; `cemc-import.py` for a year of the Pascal, Cayley and Fermat). Open a few of the new problems in Practice afterwards: a contest or year the app does not know shows only a link to its paper.
-- **An edited problem gets a follow-up by default (owner, 2026-12-24).** Whoever corrects or changes a problem's key, statement, solution or tags also writes its Mark your mistake follow-up if it has none.
+- **An edited problem gets a follow-up by default (owner, 2026-12-24).** Whoever corrects or changes a problem's key, statement, solution or tags also re-solves it, checks its tags, rating and solution, writes its Mark your mistake follow-up if it has none (or updates it), and records it in the review register. A bulk change, such as moving or renaming many problems, topics or cards at once, does not call for one on each problem: check that the move is right, and write follow-ups only where an answer, statement or solution really changed. Voided problems and spelling fixes need none either (owner, 2026-12-25).
 
 ### The rule, in order
 

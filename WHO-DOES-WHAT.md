@@ -17,7 +17,7 @@ Edit this file on your own branch, in the same commit as the work it describes, 
 
 | Agent | Work | Branch | Started | Status |
 |---|---|---|---|---|
-| Claude | The audit by the owner's friend: checking each finding and fixing what holds (PLAN.md, "What is left", 1) | `claude/ecstatic-ramanujan-iyg5te` | 2026-12-25 | In progress |
+| | Nothing running | | | |
 
 All twelve books are written, audited and live in the app; PLAN.md, "What is left", lists the open work.
 
@@ -25,6 +25,7 @@ All twelve books are written, audited and live in the app; PLAN.md, "What is lef
 
 | Agent | Work | Pull requests | Finished |
 |---|---|---|---|
+| Claude | The audit by the owner's friend: each finding checked, and what holds fixed | [#798](https://github.com/Almond200/CompMath2.0/pull/798) and the one after it | 2026-12-26 |
 | Claude | Duke Math Meet 2023 to 2025 added; AMC and AIME problems link to the AoPS solutions | the one after [#796](https://github.com/Almond200/CompMath2.0/pull/796) | 2026-12-25 |
 | Claude | The 2026 papers: Duke Math Meet added, Math Prize for Girls checked against its official solutions, HMMT November rated from its results | the one after [#793](https://github.com/Almond200/CompMath2.0/pull/793) | 2026-12-25 |
 | Claude | A walk through the app as a student, mending what got in the way | [#792](https://github.com/Almond200/CompMath2.0/pull/792) and the one after | 2026-12-25 |

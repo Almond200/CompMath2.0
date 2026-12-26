@@ -169,6 +169,8 @@ Chapter C2.6 takes the method further: it asks in general what must be recorded 
 
 A sequence of two kinds of events, such as goals by two teams, votes for two candidates or heads and tails, is a right/up path: the point $(i,j)$ records $i$ events of the first kind and $j$ of the second. A condition on every beginning of the sequence, such as "the home team is never behind", is a set of forbidden points.
 
+{{item:c-behind}}
+
 {{item:ex-score}}
 
 ### Paths with a boundary
@@ -298,6 +300,13 @@ Chapter C2.6 makes the table a general method: it asks what must be recorded at 
 - [[derangements]] The recurrence for permutations with no fixed point.`
   },
   items: {
+    "c-behind": {
+      kind: "checkpoint",
+      q: String.raw`Let $(i,j)$ mean that the home team has $i$ goals and the visitors have $j$. Which points are forbidden if the home team is never behind?`,
+      choices: [String.raw`$i<j$`, String.raw`$i\le j$`, String.raw`$i>j$`, String.raw`$i=j$`],
+      answer: "A",
+      solution: String.raw`The home team is behind when it has fewer goals, so when $i<j$. A tie, $i=j$, is allowed. On the grid, the forbidden points are the ones above the diagonal.`
+    },
     "open-list": {
       kind: "checkpoint",
       q: String.raw`In how many ways can a $2\times4$ board be tiled by four $1\times2$ dominoes? List them.`,

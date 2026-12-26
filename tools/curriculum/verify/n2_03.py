@@ -181,4 +181,5 @@ V["ch-chmmc22"] = tot % 2022
 
 V = {k: (v if isinstance(v, str) else sp.Integer(v)) for k, v in V.items()}
 LETTER = {k: (l, sp.nsimplify(v)) for k, (l, v) in LETTER.items()}
+assert pow(2, 6, 13) == 77 % 13; V["c-index"] = 6
 finish("number-theory-2/N2.3", V, LETTER)

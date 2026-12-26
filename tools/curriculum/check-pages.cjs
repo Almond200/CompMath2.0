@@ -163,6 +163,18 @@ const fail = m => { fails.push(m); console.log("FAIL", m); };
   if (!/lc-right/.test(s.cls)) fail("a multiple-choice letter answer (lower case) is not accepted");
   await answer("p-ahsme59", "D"); s = await state("p-ahsme59");
   if (!/lc-wrong/.test(s.cls)) fail("a wrong letter is accepted");
+  // Editing a checked answer puts its verdict away, and the checked answer brings it back.
+  await pg.fill('[data-cp-input="p-ahsme59"]', "C"); if (!(await state("p-ahsme59")).resHidden) fail("a verdict stays while the answer is edited");
+  await pg.fill('[data-cp-input="p-ahsme59"]', "D"); if ((await state("p-ahsme59")).resHidden) fail("a checked answer's verdict does not come back");
+  // A list in any order, one number that only looks like it, and a list whose places have names.
+  const graded = async (page, id, cases) => { await go(page); for (const [typed, right] of cases) { await answer(id, typed); if (/lc-right/.test((await state(id)).cls) !== right) fail(`${id}: ${typed} is ${right ? "refused" : "accepted"}`); } };
+  await graded("#/learn/geometry-1/back/review", "rv-chords", [["161529", false], ["161, 529", true], ["529,161", true]]);
+  await graded("#/learn/number-theory-1/n1.6/2", "b-98h", [["5, 4", false], ["4, 5", true]]);
+  await pg.setViewportSize({ width: 360, height: 800 }); await go("#/learn/number-theory-1/n1.6/2");
+  const cut = await pg.evaluate(() => { const sol = document.querySelector('[data-cp-sol="b-98h"]'), edge = sol.getBoundingClientRect().right;
+    return sol.hidden || [...sol.querySelectorAll(".katex:not(.katex-display .katex, .cp-wide) .base")].some(b => b.getBoundingClientRect().right > edge + 1); });
+  if (cut) fail("a solution's formula is cut off on a phone 360 px wide");
+  await pg.setViewportSize({ width: 1280, height: 900 });
   await go("#/learn/geometry-2/g2.2/review");
   await answer("r6", "4sqrt(2)"); s = await state("r6");
   if (!/lc-right/.test(s.cls)) fail("review problem 6 rejects 4sqrt(2)");

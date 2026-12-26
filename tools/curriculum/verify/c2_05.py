@@ -303,4 +303,5 @@ def frog39():   # every move sequence from 0 to 39, listed
     return out
 V["ch-aime07"] = frog39()
 V = {k: (v if isinstance(v, str) else (v if isinstance(v, sp.Basic) else S(v))) for k, v in V.items()}
+V["c-behind"] = "A"
 finish("combinatorics-2/C2.5", V, LETTER)

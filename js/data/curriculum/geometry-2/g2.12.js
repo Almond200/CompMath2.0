@@ -238,6 +238,8 @@ Folding a sheet so that a point $A$ lands on a point $D$ reflects the folded fla
 
 A polygon rolling along a line pivots about one vertex at a time: each stage is a rotation about the vertex on the ground. A point of the polygon moves on an arc about that vertex, and its path is a chain of arcs.
 
+{{item:c-roll}}
+
 {{item:ex-lehigh20}}
 
 A disk rolling without slipping is the limit of such pivoting. Its center moves parallel to the surface, and the disk turns through $\frac{s}{r}$ radians when its center has moved a distance $s$ along a flat surface. Rolling around a curved surface adds the turning of the line from the center to the contact point. A disk of radius $R$ rolling on the outside of a fixed circle of radius $r$ ({{ref:fig:tubes}}), with its center sweeping the angle $\alpha$ about the fixed center, turns through $\frac{R+r}R\,\alpha$: the angle $\alpha$ by which the contact direction turns, plus $\frac{r\alpha}R$ for the arc rolled. {{ref:ch-aime07}} depends on exactly this.
@@ -287,6 +289,13 @@ Chapter G2.13 writes translations as added vectors and dilations as scaled ones,
 - [[folded-paper]] A fold as a reflection across the crease.`
   },
   items: {
+    "c-roll": {
+      kind: "checkpoint",
+      q: String.raw`A square $ABCD$ stands on a line on its side $AB$, with $B$ to the right of $A$ and $C$ above $B$. It rolls to the right. Which corner stays fixed during the first quarter turn, and which during the second?`,
+      choices: [String.raw`$A$, then $B$`, String.raw`$B$, then $C$`, String.raw`$B$, then $D$`, String.raw`the center of the square both times`],
+      answer: "B",
+      solution: String.raw`The square turns about the corner that is on the line and farthest in the direction of the motion. That is first $B$. The quarter turn puts the side $BC$ on the line, with $C$ to the right of $B$, so the next turn is about $C$. The center moves on an arc in every turn, so it is never the fixed point.`
+    },
     "c-open": {
       kind: "checkpoint",
       q: String.raw`Suppose $AP=3$, and the rotation about $A$ through $60^\circ$ sends $P$ to $P'$. How long is $PP'$?`,

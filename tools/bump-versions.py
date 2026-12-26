@@ -11,8 +11,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 files = sys.argv[1:]
 if files == ["--changed"]:
-    out = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True).stdout
-    files = [l[3:].strip() for l in out.splitlines()]
+    # Entries end in a zero byte, so names with spaces come as they are; a renamed file's old name follows its new one.
+    entries = iter(subprocess.run(["git", "status", "--porcelain", "-z", "--untracked-files=all"], capture_output=True, text=True, check=True).stdout.split("\0"))
+    files = []
+    for entry in entries:
+        if entry:
+            files.append(entry[3:])
+            if entry[0] in "RC": next(entries, None)
 if any(f.startswith("js/data/curriculum/") and f.endswith(".js") or f == "curriculum/data/section-links.json" for f in files):
     summary = "js/data/textbook-summary.js"
     before = open(summary, "rb").read() if os.path.exists(summary) else b""
@@ -51,7 +56,8 @@ for f in files:
 open("index.html", "w").write(html)
 if catalog_sources.intersection(files):
     subprocess.run(["node", "tools/build-problem-catalog.cjs"], check=True)
-subprocess.run([sys.executable, "tools/sync-lab-versions.py"])
+if subprocess.run([sys.executable, "tools/sync-lab-versions.py"]).returncode:
+    sys.exit("index.html has its new versions, but tools/sync-lab-versions.py failed: the lab pages may still load old files.")
 
 ref = "reference/index.html"
 css = re.search(r'css/styles\.css\?v=(\d+)', html)

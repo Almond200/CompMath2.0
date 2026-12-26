@@ -58,6 +58,8 @@ for (const [slug, review] of Object.entries(reviews)) {
   assert.equal(problem.identity,slug);
   assert(review.mathVerified && review.cardsReviewed && review.followUpsReviewed && review.verification);
   if (review.ratingReview) assert.equal(problem.elo, review.ratingReview.elo, slug);
+  // A voided problem has no answer to miss, so it needs no follow-up.
+  if (!activity.guidanceFor(slug) && keyFiles.some(keys => keys.voided?.[slug])) continue;
   const {choices} = activity.guidanceFor(slug).diagnostic;
   for (const [id, choice] of Object.entries(choices)) {
     if (choice.card) assert([...problem.cards,...problem.alternateCards].includes(choice.card), choice.card);

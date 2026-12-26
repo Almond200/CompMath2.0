@@ -252,4 +252,5 @@ assert corner == (12, (4, 0)) and len(hits) == 5
 pos, _, _ = bounce((R(1), R(0)), (2, 1), 6, 4, 15)
 assert pos == (5, 1); V["p-bounce"] = sp.Integer(5)
 
+assert min(range(1000), key=lambda k: (10 - 2*k/100)**2 + (k/100)**2) == 400; V["c-closest"] = 4
 finish("geometry-2/G2.10", V, LETTER)

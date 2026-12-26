@@ -415,4 +415,10 @@ for k in range(1, 3600000):
         if side_of(A2, B2, C2) * side_of(B6, B2, C2) < 0: found.append(round(area([A6, A2, C6, C2, B6, B2])))
 assert found and set(found) == {156}; V["ch-aime26b"] = sp.Integer(156)
 
+# rolling right: turn clockwise about the lowest, rightmost corner
+_sq = {"A": (0, 0), "B": (1, 0), "C": (1, 1), "D": (0, 1)}; _piv = []
+for _ in range(2):
+    _c = max((p for p in _sq if abs(_sq[p][1]) < 1e-9), key=lambda p: _sq[p][0]); _piv.append(_c); _x, _y = _sq[_c]
+    _sq = {p: (_x + (b - _y), _y - (a - _x)) for p, (a, b) in _sq.items()}
+assert _piv == ["B", "C"]; V["c-roll"] = "B"
 finish("geometry-2/G2.12", V, LETTER)

@@ -318,8 +318,9 @@ def main():
     # A browser may have cached an older statement file: bump the version the page asks for.
     app = os.path.join(ROOT, "js", "contest-pages.js"); src = open(app, encoding="utf-8").read()
     m = re.search(r"const STATEMENTS_V = (\d+);", src)
-    if m:
-        open(app, "w", encoding="utf-8").write(src.replace(m.group(0), "const STATEMENTS_V = %d;" % (int(m.group(1)) + 1), 1))
+    if not m:
+        sys.exit("The statements are written, but js/contest-pages.js has no line 'const STATEMENTS_V = <number>;': raise the version there by hand.")
+    open(app, "w", encoding="utf-8").write(src.replace(m.group(0), "const STATEMENTS_V = %d;" % (int(m.group(1)) + 1), 1))
     n = sum(len(v) for v in by_year.values())
     print("statements written: %d  missing: %d  problems: %d" % (n, len(missing), len(bad)))
     for r in missing[:20]: print("  missing:", r)

@@ -434,4 +434,5 @@ Bk = lerp(T, feet[0], 4 / 5)
 nrm = cross(sub(feet[1], Bk), sub(feet[2], Bk)); hh = abs(dot(nrm, sub(T, Bk))) / norm(nrm)
 assert close(hh, 144 / math.sqrt(1585), 1e-9) and math.floor(144 + math.sqrt(1585)) == 183; V["ch-aime06"] = sp.Integer(183)
 
+V["c-cut"] = 1 - sp.Rational(1, 2)**3
 finish("geometry-2/G2.14", V, LETTER)

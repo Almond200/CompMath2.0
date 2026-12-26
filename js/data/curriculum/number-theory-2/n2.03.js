@@ -158,6 +158,8 @@ Since $g^sg^t=g^{s+t}$ and exponents of $g$ matter only modulo $p-1$,
 $$\begin{gathered}\operatorname{ind}(ab)\equiv\operatorname{ind}a+\operatorname{ind}b\pmod{p-1},\\\operatorname{ind}\left(a^k\right)\equiv k\,\operatorname{ind}a\pmod{p-1}.\end{gathered}$$
 Multiplication modulo $p$ becomes addition modulo $p-1$, as logarithms turn products into sums. The likeness stops there: an index is a whole number defined only modulo $p-1$, it depends on the choice of $g$, and it does not grow with $a$ (in the table, $\operatorname{ind}12=6$ but $\operatorname{ind}5=9$). For small $p$ a table finds it; for primes with hundreds of digits no fast method is known, which is why modern cryptography relies on it.
 
+{{item:c-index}}
+
 ### Solving $x^k\equiv a$
 
 Write $x=g^t$ and $a=g^s$. Then $x^k\equiv a$ becomes the linear congruence $kt\equiv s\pmod{p-1}$, which Section N2.1.2 solves completely.
@@ -252,6 +254,12 @@ Chapter N2.4 counts the units, $\varphi(m)$, and names the number of primitive r
 - [[fermats-little-theorem]] The exponent $p-1$, which every order modulo $p$ divides.`
   },
   items: {
+    "c-index": {
+      kind: "checkpoint",
+      q: String.raw`Use the table modulo $13$. What is the index of $7\cdot11$, as a number from $0$ to $11$?`,
+      answer: "6",
+      solution: String.raw`Add the indices: $11+7=18\equiv6\pmod{12}$. In the table, $6$ is the index of $12$, and indeed $77=5\cdot13+12$.`
+    },
     "open-wil": {
       kind: "checkpoint",
       q: String.raw`Find the remainder when $10!=3{,}628{,}800$ is divided by $11$.`,

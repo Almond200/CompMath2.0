@@ -493,4 +493,5 @@ Qc=Matrix([4*q/3,q])
 assert N(Qc[0]+q)<28
 V["h-aime08"]=44+6*35
 
+assert (10 - 3, 10 + 3) == (7, 13); V["c-contacts"] = "7, 13"
 finish("geometry-3/G3.3",V,L)

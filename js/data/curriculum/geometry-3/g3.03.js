@@ -336,6 +336,8 @@ To find a member with an extra property, write that property as an equation in $
 
 Squaring a center-distance equation gives $u^2+v^2$ plus lower terms, and every such equation has the same quadratic part. Subtracting two of them leaves a linear equation, just as subtracting two powers gave the radical axis. After solving, each solution must be checked. The radius must be positive, the center must lie on the assumed side of each line, a contact with a segment must land on the segment, and two cases can produce the same circle.
 
+{{item:c-contacts}}
+
 {{item:e-amc22}}
 
 ### Centers of similarity
@@ -403,6 +405,12 @@ Centers of similarity were the first transformations to appear here. Chapter G3.
 - [[homothety-monge]] The centers of similarity of two circles.`
   },
   items: {
+    "c-contacts": {
+      kind: "checkpoint",
+      q: String.raw`A circle of radius $3$ is tangent to a circle with center $O$ and radius $10$. How far can its center be from $O$?`,
+      answer: "7, 13", prompt: "Enter all values, separated by commas.",
+      solution: String.raw`If the circles touch from outside, the distance is $10+3=13$. If the small circle is inside, it is $10-3=7$.`
+    },
     "c-open": {
       kind: "checkpoint",
       answer: "B",
