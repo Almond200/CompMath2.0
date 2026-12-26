@@ -2,6 +2,8 @@
 
 This month's changes, newest first. Earlier: [November 2026](docs/history/changelog/2026-11.md) · [September and October 2026](docs/history/changelog/2026-10.md). When a month ends, its entries move to a file of their own there.
 
+**The site's name for Google (Claude, 2026-12-26; asked for by the owner).** Google shows "Vercel" above the app's search results. The home page now has a short `WebSite` record, which nobody sees in the app, that gives the name as Competition Math Reference. Google decides which name it shows, and may take days or weeks to change it.
+
 **Arena in two tabs, and three repairs to quizzes (Claude, 2026-12-26; from the friend's updated audits, asked for by the owner).**
 - *Arena:* with one rated set open in two tabs, a tab could show 8 while the other had saved 7, and Submit set graded the 7. A tab now shows the answer saved last, when it changes, when the reader comes back to the tab, and before Submit set asks. Answers typed in one tab are never undone by the other.
 - *The numbers above an Arena set* say Draft saved or Unanswered as soon as an answer is typed or cleared, in color and to a screen reader. Before, they changed only on the next visit to the problem.
