@@ -74,7 +74,7 @@ the material into textbooks and lists. The top bar has Arena, Reference (the thr
 | **Formulas** | one fact: a theorem, identity or standard result | Theorems and identities | blue |
 | **Methods** | one reusable move, made once you are inside a problem | Moves that make progress | teal |
 | **Patterns** | one recurring problem shape, recognizable from the statement | Problem shapes to recognize | amber |
-| **Learn** | textbooks (books, chapters, sections), quizzes, flashcards and the study lists | Textbooks, section by section | green |
+| **Learn** | textbooks (books, chapters, sections), the study lists, quizzes and flashcards | Textbooks, section by section | green |
 | **Practice** | real contest problems | Real contest problems | purple |
 | **Arena** | adaptive rated problems and personal progress | Track your solving strength | burnt orange |
 

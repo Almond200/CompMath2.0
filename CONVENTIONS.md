@@ -1161,7 +1161,7 @@ Exceptions that stand with their own subject: the covers' gradients ("The look")
 
 ### Learn and the textbooks
 
-- **Quizzes and Flashcards** (owner, 2026-12-26): Learn has a white panel for each, between Textbooks and Lists, because Practice has enough in it.
+- **Quizzes and Flashcards** (owner, 2026-12-26): Learn has a white panel for each, below Textbooks and Lists, because Practice has enough in it.
   - *A quiz* is for facts a student should know at sight, such as trig values and special right triangles: ten questions, four large answers, three of them tempting mistakes. A right answer goes on by itself after a moment; a wrong one shows a one-line reason and waits for Next.
   - *A pack of flashcards* is for formulas a student recalls alone and then checks: eight cards on one topic, chosen by us, never every card of a subject. A card marked Again returns at the end of the pack.
   - Both are only for learning. There are no points, streaks or rewards, nothing is saved, and Practice and Arena don't count them.
