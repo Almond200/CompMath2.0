@@ -32,7 +32,7 @@ How and when to update this file is in [CLAUDE.md](CLAUDE.md), "Start, and hand 
 
 **Brief solutions for the problems with none anywhere** (owner, 2026-12-26). 7,549 problems had none on their page or in a textbook lesson, not counting voided ones. The owner's order: HMMT, PUMaC, SMT and BMT, then the rest of the AHSME; the other contests after that. Each gets a solution, checked cards and topic, a Mark your mistake follow-up and a register entry (`tools/add-problems.py --finish`). Done so far:
 - AHSME 1993 to 1999: 60 problems.
-- HMMT: 379 of 525 problems (February 2004 to 2026 and November 2021 to 2025).
+- HMMT: 459 of 525 problems (all February rounds and November 2021 to 2025).
 
 The 2026 papers not posted anywhere on 2026-12-25: PUMaC, SMT, Calgary Junior and MATHCOUNTS National; the 2026 BMT, BmMT and MMATHS have no official solutions yet.
 
