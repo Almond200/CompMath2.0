@@ -4964,18 +4964,25 @@ html .content:has(> .qf-page) { padding-bottom: 24px; }
 .qf-rest .qf-key { background: var(--border); }
 /* A card: its front is white like the app's panels, its back has a light tint of the subject's color. The two sides
    turn over together, left to right, and the rest of the stack, drawn as shadows (--x and --y apart), stays where it is.
-   Going to another card, the old one slides out while the new one slides in, inside the card's outline. */
+   The top card goes to the back of the stack: out to the right, then in under it. The next one already lies there. */
 .qf-stage { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; padding: var(--sp-2) 14px var(--sp-4) 0; }
 .qf-card { --edge: var(--border); --x: 7px; --y: 8px; display: grid; width: min(760px, 100%); min-height: min(400px, 52vh); padding: 0; border: 0; border-radius: var(--r-5); background: var(--bg-card); color: var(--text); font: inherit; text-align: center; cursor: pointer;
   box-shadow: 0 0 0 1px var(--edge), var(--x) var(--y) 0 -1px var(--bg-card), var(--x) var(--y) 0 0 var(--edge), calc(2 * var(--x)) calc(2 * var(--y)) 0 -1px var(--bg-card), calc(2 * var(--x)) calc(2 * var(--y)) 0 0 var(--edge); }
 @media (hover: hover) { .qf-card:hover { --edge: var(--space); } }
 .qf-slide { grid-area: 1 / 1; display: grid; min-width: 0; perspective: 2400px; }
-:is(.qf-forward, .qf-backward) { --far: 100%; position: relative; overflow: hidden; }
-.qf-backward { --far: -100%; }
-:is(.qf-forward, .qf-backward) .qf-slide { animation: qf-in .28s cubic-bezier(.3, 0, .2, 1); }
-:is(.qf-forward, .qf-backward) .qf-slide:not(:last-child) { position: absolute; inset: 0; animation-name: qf-out; animation-fill-mode: forwards; }
-@keyframes qf-in { from { transform: translateX(var(--far)); } }
-@keyframes qf-out { to { transform: translateX(calc(-1 * var(--far))); } }
+html:has(.qf-stage, .qf-browse) { overflow-x: clip; }   /* a card that passes the window's edge adds no scrolling */
+.qf-stage, .qf-browse { isolation: isolate; }   /* a card on its way to the back passes under the stack, not under the page */
+:is(.qf-forward, .qf-backward) { position: relative; }
+:is(.qf-forward, .qf-backward) .qf-slide { position: relative; }
+:is(.qf-forward, .qf-backward) .qf-slide:not(:last-child) { position: absolute; inset: 0; }
+.qf-forward .qf-slide:not(:last-child), .qf-backward .qf-slide:last-child { animation: qf-to-back .42s linear both; }
+.qf-backward .qf-slide:last-child { animation-direction: reverse; }
+@keyframes qf-to-back {
+  0% { z-index: 1; animation-timing-function: cubic-bezier(.35, 0, .3, 1); }
+  45% { z-index: 1; transform: translateX(60%) rotate(2deg); }
+  45.1% { z-index: -1; transform: translateX(60%) rotate(2deg); animation-timing-function: cubic-bezier(.6, 0, .3, 1); }
+  100% { z-index: -1; transform: translate(calc(2 * var(--x)), calc(2 * var(--y))); }
+}
 .qf-sides { display: grid; min-width: 0; transform-style: preserve-3d; transition: transform .4s ease-in-out; }
 .qf-side { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(16px, 3vh, 28px); padding: clamp(20px, 4vw, 40px);
   border-radius: var(--r-5); box-shadow: 0 0 0 1px var(--edge); -webkit-backface-visibility: hidden; backface-visibility: hidden; }
